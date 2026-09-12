@@ -4,8 +4,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 STATE_DIR = ROOT / "docs/research/integer-admissibility/state-packets"
-PACKET = STATE_DIR / "ia-state-packet-12.2.md"
-PROVENANCE = STATE_DIR / "ia-state-provenance-12.2.md"
+PACKET = STATE_DIR / "archive/packet-12.2/ia-state-packet-12.2.md"
+PROVENANCE = STATE_DIR / "archive/packet-12.2/ia-state-provenance-12.2.md"
 FROZEN_SHA256 = "0620634957077baa14531378f2fbd06dc288f5a4491f049b5a22da841c183f00"
 
 

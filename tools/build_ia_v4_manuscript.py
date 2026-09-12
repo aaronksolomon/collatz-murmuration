@@ -8,7 +8,7 @@ from pathlib import Path
 from assemble_ia_v4_manuscript import write_draft
 
 ROOT = Path(__file__).resolve().parents[1]
-WORKSPACE = ROOT / "docs" / "research" / "integer-admissibility" / "manuscript-v4"
+WORKSPACE = ROOT / "docs/research/integer-admissibility/archive/manuscripts/manuscript-v4"
 DRAFT = WORKSPACE / "manuscript-draft.md"
 BIBLIOGRAPHY = WORKSPACE / "references.bib"
 EQUATION_FILTER = ROOT / "tools" / "pandoc_equation_numbering.lua"

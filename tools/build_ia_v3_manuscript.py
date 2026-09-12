@@ -6,7 +6,7 @@ from pathlib import Path
 from assemble_ia_v3_manuscript import main as assemble
 
 ROOT = Path(__file__).resolve().parents[1]
-WORKSPACE = ROOT / "docs" / "research" / "integer-admissibility" / "manuscript-v3"
+WORKSPACE = ROOT / "docs/research/integer-admissibility/archive/manuscripts/manuscript-v3"
 DRAFT = WORKSPACE / "manuscript-draft.md"
 BIBLIOGRAPHY = WORKSPACE / "references.bib"
 QED_FILTER = ROOT / "tools" / "pandoc_qed_filter.lua"

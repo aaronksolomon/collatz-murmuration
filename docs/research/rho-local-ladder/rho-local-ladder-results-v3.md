@@ -37,7 +37,7 @@ filters.  It is not an immediate integer-cycle exclusion theorem, and an RLL
 ladder is not intended to be a path through words all satisfying
 $D\mid\rho$.  Divisibility, parity-cylinder supply, and integer closure remain
 conditions on the original IA candidate.  The canonical placement is
-[`../integer-admissibility/integer-admissibility-directions.md`](../integer-admissibility/integer-admissibility-directions.md),
+[`../integer-admissibility/integer-admissibility-directions.md`](../integer-admissibility/directions/integer-admissibility-directions.md),
 and the current RLL strategy is
 [`rho-ll-directions.md`](./rho-ll-directions.md).
 

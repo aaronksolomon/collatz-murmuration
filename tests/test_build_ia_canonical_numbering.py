@@ -14,9 +14,9 @@ from tools.build_ia_canonical_numbering import (
 ROOT = Path(__file__).resolve().parents[1]
 IA_ROOT = ROOT / "docs" / "research" / "integer-admissibility"
 WORKSPACE = IA_ROOT / "canonical-results-consolidation"
-CHILDREN = WORKSPACE / "canonical-child-topology.csv"
-CANONICAL_RESULTS = IA_ROOT / "ia-canonical-results.md"
-NUMBERING = WORKSPACE / "canonical-live-numbering.csv"
+CHILDREN = WORKSPACE / "reference/canonical-child-topology.csv"
+CANONICAL_RESULTS = IA_ROOT / "results/ia-canonical-results.md"
+NUMBERING = WORKSPACE / "reference/canonical-live-numbering.csv"
 
 
 def _tracked_rows() -> list[dict[str, str]]:

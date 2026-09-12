@@ -6,8 +6,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 WORKSPACE = ROOT / "docs" / "research" / "integer-admissibility" / "canonical-results-consolidation"
-TOPOLOGY = WORKSPACE / "canonical-family-topology.csv"
-DEPENDENCIES = WORKSPACE / "canonical-family-dependencies.csv"
+TOPOLOGY = WORKSPACE / "reference/canonical-family-topology.csv"
+DEPENDENCIES = WORKSPACE / "reference/canonical-family-dependencies.csv"
 DECISIONS = (
     WORKSPACE
     / "archive"

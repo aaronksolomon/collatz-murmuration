@@ -812,21 +812,21 @@ These should be discussed only as context or later directions unless a separatel
 
 The reader-facing draft and proof-development sources are:
 
-- [`manuscript-draft.md`](../research/integer-admissibility/manuscript/manuscript-draft.md)
-- [`manuscript-outline.md`](../research/integer-admissibility/manuscript/manuscript-outline.md)
-- [`formal-derivation-context.md`](../research/integer-admissibility/manuscript/formal-derivation-context.md)
-- [`formal-derivation-f0.md`](../research/integer-admissibility/manuscript/formal-derivation-f0.md)
-- [`formal-derivation-a.md`](../research/integer-admissibility/manuscript/formal-derivation-a.md)
-- [`formal-derivation-b.md`](../research/integer-admissibility/manuscript/formal-derivation-b.md)
-- [`formal-derivation-c.md`](../research/integer-admissibility/manuscript/formal-derivation-c.md)
-- [`formal-derivation-d.md`](../research/integer-admissibility/manuscript/formal-derivation-d.md)
-- [`formal-derivation-e.md`](../research/integer-admissibility/manuscript/formal-derivation-e.md)
+- [`manuscript-draft.md`](../research/integer-admissibility/archive/manuscripts/manuscript/manuscript-draft.md)
+- [`manuscript-outline.md`](../research/integer-admissibility/archive/manuscripts/manuscript/manuscript-outline.md)
+- [`formal-derivation-context.md`](../research/integer-admissibility/archive/manuscripts/manuscript/formal-derivation-context.md)
+- [`formal-derivation-f0.md`](../research/integer-admissibility/archive/manuscripts/manuscript/formal-derivation-f0.md)
+- [`formal-derivation-a.md`](../research/integer-admissibility/archive/manuscripts/manuscript/formal-derivation-a.md)
+- [`formal-derivation-b.md`](../research/integer-admissibility/archive/manuscripts/manuscript/formal-derivation-b.md)
+- [`formal-derivation-c.md`](../research/integer-admissibility/archive/manuscripts/manuscript/formal-derivation-c.md)
+- [`formal-derivation-d.md`](../research/integer-admissibility/archive/manuscripts/manuscript/formal-derivation-d.md)
+- [`formal-derivation-e.md`](../research/integer-admissibility/archive/manuscripts/manuscript/formal-derivation-e.md)
 
 The canonical result sources are:
 
-- [`resonant-extension-results.md`](../research/integer-admissibility/resonant-extension/resonant-extension-results.md)
-- [`constrained-rho-families-results.md`](../research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md)
-- [`reciprocal-band-norm-results.md`](../research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md)
-- [`central-bridge-results.md`](../research/integer-admissibility/central-bridge/central-bridge-results.md)
+- [`resonant-extension-results.md`](../research/integer-admissibility/resonant-extension/results/resonant-extension-results.md)
+- [`constrained-rho-families-results.md`](../research/integer-admissibility/constrained-rho-families/results/constrained-rho-families-results.md)
+- [`reciprocal-band-norm-results.md`](../research/integer-admissibility/reciprocal-band-norm/results/reciprocal-band-norm-results.md)
+- [`central-bridge-results.md`](../research/integer-admissibility/central-bridge/results/central-bridge-results.md)
 
-The manuscript proof and claim boundaries are governed by its [`README.md`](../research/integer-admissibility/manuscript/README.md), [`result-nucleus.md`](../research/integer-admissibility/manuscript/result-nucleus.md), [`style-guide.md`](../research/integer-admissibility/manuscript/style-guide.md), and [`attribution-ledger.md`](../research/integer-admissibility/manuscript/attribution-ledger.md). The broader IA strategy is governed separately by the stable [`integer-admissibility-directions.md`](../research/integer-admissibility/integer-admissibility-directions.md) pointer.
+The manuscript proof and claim boundaries are governed by its [`README.md`](../research/integer-admissibility/archive/manuscripts/manuscript/README.md), [`result-nucleus.md`](../research/integer-admissibility/archive/manuscripts/manuscript/result-nucleus.md), [`style-guide.md`](../research/integer-admissibility/archive/manuscripts/manuscript/style-guide.md), and [`attribution-ledger.md`](../research/integer-admissibility/archive/manuscripts/manuscript/attribution-ledger.md). The broader IA strategy is governed separately by the stable [`integer-admissibility-directions.md`](../research/integer-admissibility/directions/integer-admissibility-directions.md) pointer.

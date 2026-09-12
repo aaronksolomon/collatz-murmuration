@@ -82,7 +82,7 @@ T_1(x)=\frac{3x+1}{2}.
 
 Symbols local to one theorem are defined in that theorem. The maintained
 repository glossary is the
-[`IA canonical symbol registry`](integer-admissibility/ia-canonical-symbol-glossary.md);
+[`IA canonical symbol registry`](integer-admissibility/reference/ia-canonical-symbol-glossary.md);
 the unqualified glossary is retained only for pre-canonical documents.
 
 ---
@@ -175,7 +175,7 @@ Source: [`cycle-bounds-results.md`](cycle-bounds/cycle-bounds-results.md), Part 
 ### 1.2a Resonant-extension class identifications
 
 Source:
-[`resonant-extension-results.md`](integer-admissibility/resonant-extension/resonant-extension-results.md).
+[`resonant-extension-results.md`](integer-admissibility/resonant-extension/results/resonant-extension-results.md).
 
 - **Cyclic obstruction and canonical carry class (RE-R1).** — *Proved.*  For
   $1\le u<n$ and $D>0$,
@@ -282,7 +282,7 @@ Source:
 ### 1.2b Resonant-transfer representative system
 
 Source:
-[`resonant-transfer-results.md`](integer-admissibility/resonant-transfer/resonant-transfer-results.md).
+[`resonant-transfer-results.md`](integer-admissibility/resonant-transfer/results/resonant-transfer-results.md).
 
 - **Functorial cyclic transfer circuit (RT-R1).** — *Proved.*  A cyclic
   dyadic--ternary first-order system has associative interval contraction,
@@ -435,7 +435,7 @@ Source:
 ### 1.2c Integer-admissibility canonical consolidation
 
 Source:
-[`ia-canonical-results.md`](integer-admissibility/ia-canonical-results.md).
+[`ia-canonical-results.md`](integer-admissibility/results/ia-canonical-results.md).
 The source is the complete nine-family integration of the 62 accepted live
 results from the frozen 311-result survey and named 2026-07-24 low-rank
 delta. Later RE/RT/CTF results remain authoritative in their source files
@@ -531,7 +531,7 @@ until an explicit reconciliation.
   bound, not a global cycle exclusion.
 
 Canonical historical companion:
-[`ia-canonical-historical-results.md`](integer-admissibility/ia-canonical-historical-results.md).
+[`ia-canonical-historical-results.md`](integer-admissibility/results/ia-canonical-historical-results.md).
 It exposes complete bounded statements for the already indexed source codes
 CBR-R1, CBR-C2, CRF-R23, CRF-R30, and SP-R13. Their original index entries
 remain the single discovery records; historical provenance no longer
@@ -542,7 +542,7 @@ classification rather than duplicated here.
 ### 1.2d Cap-tower first-return geometry
 
 Source:
-[`cap-tower-first-return-results.md`](integer-admissibility/cap-tower-first-return/cap-tower-first-return-results.md).
+[`cap-tower-first-return-results.md`](integer-admissibility/cap-tower-first-return/results/cap-tower-first-return-results.md).
 
 - **Exact cap descent and modular cap determination (CTF-R1).** — *Proved for
   coprime positive-$D$ legal bridges with positive integral dense repayment.*
@@ -980,7 +980,7 @@ Source:
 ### 1.2e Negative-determinant cycle contrast
 
 Source:
-[`negative-determinant-cycles-results.md`](integer-admissibility/negative-determinant-cycles/negative-determinant-cycles-results.md).
+[`negative-determinant-cycles-results.md`](integer-admissibility/negative-determinant-cycles/results/negative-determinant-cycles-results.md).
 
 - **Oriented cyclic-character criterion (NDC-R1).** — *Proved for every
   nonzero row determinant.* If
@@ -1095,7 +1095,7 @@ Source:
 ### 1.2f Signed descent polygon
 
 Source:
-[`signed-descent-polygon-results.md`](integer-admissibility/signed-descent-polygon/signed-descent-polygon-results.md).
+[`signed-descent-polygon-results.md`](integer-admissibility/signed-descent-polygon/results/signed-descent-polygon-results.md).
 
 - **Signed top-peel background identity (SDP-R1).** — *Proved for every
   signed integer-admissible legal bridge.* The geometry-localized top peel
@@ -1472,7 +1472,7 @@ Source:
 ### 1.2g Signed descent noncoprime
 
 Source:
-[`signed-descent-noncoprime-results.md`](integer-admissibility/signed-descent-noncoprime/signed-descent-noncoprime-results.md).
+[`signed-descent-noncoprime-results.md`](integer-admissibility/signed-descent-noncoprime/results/signed-descent-noncoprime-results.md).
 
 - **Torsion-sheet semimodule and legal-profile bijection
   (SDN-R1--SDN-R1a).** — *Proved for every normalized noncoprime legal
@@ -1752,7 +1752,7 @@ Source:
 ### 1.2h Order-Apéry carry
 
 Source:
-[`order-apery-carry-results.md`](integer-admissibility/order-apery-carry/order-apery-carry-results.md).
+[`order-apery-carry-results.md`](integer-admissibility/order-apery-carry/results/order-apery-carry-results.md).
 
 - **Common positive weighted-Ferrers model (OAC-R1).** — *Proved from
   SDP-R18e--SDP-R18g and SDN-R1a/SDN-R3a on every positive loss-ladder row
@@ -2023,7 +2023,7 @@ Source:
 ### 1.2i Green envelope and integer shadowing
 
 Source:
-[`green-envelope-shadowing-results.md`](integer-admissibility/green-envelope-shadowing/green-envelope-shadowing-results.md).
+[`green-envelope-shadowing-results.md`](integer-admissibility/green-envelope-shadowing/results/green-envelope-shadowing-results.md).
 
 - **Common-clock normal form and ordered zero pulses (`GES-R1`).** — *Proved
   for every positive integer-admissible legal bridge on a positive
@@ -2103,7 +2103,7 @@ premises.
 ### 1.2j Adversarial nearest-lattice pseudocycle
 
 Source:
-[`adversarial-pseudocycle-results.md`](integer-admissibility/adversarial-pseudocycle/adversarial-pseudocycle-results.md).
+[`adversarial-pseudocycle-results.md`](integer-admissibility/adversarial-pseudocycle/results/adversarial-pseudocycle-results.md).
 
 - **Canonical nearest-lattice shadow and quantized residual (`APS-R1`).** —
   *Proved for every legal bridge on a binary-clock row with $D>1$.* The
@@ -2649,7 +2649,7 @@ Source:
 ### 1.2k Sparse zero-avoidance
 
 Source:
-[`sparse-zero-avoidance-results.md`](integer-admissibility/sparse-zero-avoidance/sparse-zero-avoidance-results.md).
+[`sparse-zero-avoidance-results.md`](integer-admissibility/sparse-zero-avoidance/results/sparse-zero-avoidance-results.md).
 
 - **Sparse-support total-variation and Fourier-energy barrier (`SZA-R1`).** —
   *Proved for every exact obstruction map on the coprime positive legal
@@ -3133,7 +3133,7 @@ Source:
 ### 1.2m Actual-orbit packing
 
 Source:
-[`actual-orbit-packing-results.md`](integer-admissibility/actual-orbit-packing/actual-orbit-packing-results.md).
+[`actual-orbit-packing-results.md`](integer-admissibility/actual-orbit-packing/results/actual-orbit-packing-results.md).
 
 - **Positive-gap rank equals local-minimum count (AOP-R1).** — *Proved for
   every least-period nontrivial positive integer cycle; the numerical floor
@@ -3783,7 +3783,7 @@ Source:
 ### 1.2n Tractability boundary
 
 Source:
-[`tractability-boundary-results.md`](integer-admissibility/tractability-boundary/tractability-boundary-results.md).
+[`tractability-boundary-results.md`](integer-admissibility/tractability-boundary/results/tractability-boundary-results.md).
 
 - **Exact order-ideal specialization of the legal flat-core language
   (TB-R1).** — *Proved on positive coprime rows with $0<z<u$ and $D>1$.*
@@ -3909,7 +3909,7 @@ Source:
 ### 1.2o Catalan cofactor avoidance
 
 Source:
-[`catalan-cofactor-avoidance-results.md`](integer-admissibility/catalan-cofactor-avoidance/catalan-cofactor-avoidance-results.md).
+[`catalan-cofactor-avoidance-results.md`](integer-admissibility/catalan-cofactor-avoidance/results/catalan-cofactor-avoidance-results.md).
 
 - **Positive lift and complete $z=u-1$ exclusion (CCA-R1).** — *Proved for
   every integer $u\ge3$ and every legal profile on the primitive row
@@ -4106,7 +4106,7 @@ Source:
 ### 1.2p Cross-row structure
 
 Source:
-[`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+[`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/results/cross-row-structure-results.md).
 
 - **Shared-factor order foliation and prime-power spectrum (`XRS-R1`).** —
   *Proved for a primitive base row, every determinant divisor $M>1$, and an
@@ -4600,7 +4600,7 @@ Source:
   $108{,}988{,}397{,}310$, so this is a strict extension beyond `XRS-R25`.
   The theorem does not force every cycle-facing bridge to fail the phase
   cover or exclude the displayed row. Source:
-  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/results/cross-row-structure-results.md).
 
 - **Fixed-support phase fibers and rigidity boundary (`XRS-R27`).** —
   *Proved on every positive coprime legal row; the zero reduction is
@@ -4616,7 +4616,7 @@ Source:
   on every singleton fiber. If the distinguished zero predicate factors
   through that carrier, all zeros must lie in the monomer--dimer branch.
   Source:
-  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/results/cross-row-structure-results.md).
 
 - **Complete-cover legal aliases (`XRS-R28`).** — *Proved on the displayed
   first-surviving strict upper-record row at $\ell_0=z+24$.* The support
@@ -4629,7 +4629,7 @@ Source:
   enrichment. This proves complete cover plus legality consistent; it does
   not decide the distinguished zero predicate, cofactor, aligned-fiber
   exclusion, or target-conditioned descent. Source:
-  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/results/cross-row-structure-results.md).
 
 - **Distinguished-zero support-factorization criterion (`XRS-R29`).** —
   *Proved on every positive coprime legal row.* The exact fibers of
@@ -4641,7 +4641,7 @@ Source:
   nonzero alias. The criterion includes height-one minima of deformable
   fibers; it is not merely an exclusion of bridges whose own height exceeds
   one. Source:
-  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/results/cross-row-structure-results.md).
 
 - **Boundary-jet state gate and terminal overflow (`XRS-R30`).** — *The
   prefix/suffix congruence gate is proved on every positive coprime legal
@@ -4657,7 +4657,7 @@ Source:
   its zero predicate is trivially constant zero. Conditional on `XRS-R29`
   factorization, every zero reduces to a final-48-one monomer--dimer word of
   length at most 144 with a uniquely pinned quotient. Source:
-  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/results/cross-row-structure-results.md).
 
 - **Boundary-completion lattices and unit-fiber firewall (`XRS-R31`).** —
   *Proved on the full positive legal language and carrier-saturated
@@ -4671,7 +4671,7 @@ Source:
   same criterion holds after observing any declared subset of exact bridge
   heights. This classifies these connected-unit carriers, not every possible
   genealogical enrichment. Source:
-  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/results/cross-row-structure-results.md).
 
 - **Saturated boundary decoder and completion envelope (`XRS-R32`).** —
   *Proved when $2^b3^c>X_{\mathrm{mech}}$ on a zero-complete,
@@ -4685,7 +4685,7 @@ Source:
   numerator-envelope exclusion gate, but no theorem makes it fail for every
   hard carrier value. Since a saturated fiber contains at most one zero, any
   proper neutral legal descent must change carrier. Source:
-  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/results/cross-row-structure-results.md).
 
 - **Target-covariant boundary-lift law (`XRS-R33`).** — *Proved on every
   positive coprime legal row for every target residue and nonempty boundary
@@ -4694,7 +4694,7 @@ Source:
   lifts; the zero lift is structurally absent, and the realized lift fixes the
   next-gap parity. Target translation preserves the relative lift digits but
   not the target-dependent envelope outcome. Source:
-  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/results/cross-row-structure-results.md).
 
 - **Normalized coupled-slack recurrence (`XRS-R34`).** — *Proved on every
   positive coprime legal row for every hard carrier and compatible child.*
@@ -4704,7 +4704,7 @@ Source:
   positive when both legal bit-children exist; a one-child debit may vanish.
   Normalized width contracts, but this alone does not force pre-reconstructive
   loss. Source:
-  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/results/cross-row-structure-results.md).
 
 - **Mixed-radix path envelopes and endpoint addresses (`XRS-R35`).** —
   *Proved on every positive coprime legal row for every nonempty boundary
@@ -4715,7 +4715,7 @@ Source:
   normalized query $q$. A complete traversal decides
   $q\in\operatorname{Addr}_M(C)$ and therefore becomes exact endpoint
   membership; proper content requires an earlier path-envelope miss. Source:
-  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/results/cross-row-structure-results.md).
 
 - **Envelope no-middle and exact-state anti-recurrence (`XRS-R36`).** —
   *Proved on every positive coprime legal row in the coupled-slack carrier
@@ -4727,7 +4727,7 @@ Source:
   projective ratio obeys
   $\theta'=(\theta-\alpha)/(1-\alpha-\beta)$ on positive-width children,
   without asserting an invariant projective type. Source:
-  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/results/cross-row-structure-results.md).
 
 - **Determinant-phase shrinking targets and leaf certificates (`XRS-R37`).**
   — *Proved on every positive coprime legal row for finite legal refinement
@@ -4738,7 +4738,7 @@ Source:
   phase exceeds that width. For a quotient window $B\le x\le U$, the sharp
   carrier pinning condition is $M>U-B$; the theorem constructs no uniform
   rejecting policy. Source:
-  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/results/cross-row-structure-results.md).
 
 - **Critical internal-edge phase firewall (`XRS-R38`).** — *Proved for every
   internal completion-lattice cover edge in a positive coprime boundary
@@ -4748,7 +4748,7 @@ Source:
   a target-selective carrier satisfies the resulting exact boundary-depth/
   bridge-height inequality. The theorem does not force such edges to exist or
   prove a global freezing contradiction. Source:
-  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/results/cross-row-structure-results.md).
 
 - **Two-root determinant and slack coupling (`XRS-R39`).** — *Proved for
   every binary split and synchronized pair of target-zero boundary carriers.*
@@ -4758,7 +4758,7 @@ Source:
   coupled low/high slack equations. The $j=1$ specialization recovers the
   existing adjacent-rotation detector; no root-selection or strict coupled
   contraction theorem is claimed. Source:
-  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/results/cross-row-structure-results.md).
 
 - **Determinant-factor lift capacity and refinement (`XRS-R40`).** — *Proved
   on positive coprime boundary carriers for coprime factor pairs $Q,R>1$ with
@@ -4768,7 +4768,7 @@ Source:
   hits. The joint CRT lift digit has an exact interval-capacity test and an
   affine boundary-refinement cocycle. Exact factor lift reconstructs the
   composite phase; no one-sided bound or uniform policy is claimed. Source:
-  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/results/cross-row-structure-results.md).
 
 - **Critical-edge structural limits and rank width (`XRS-R41`).** — *Proved
   for positive coprime boundary-completion carriers.* An explicit infinite
@@ -4778,7 +4778,7 @@ Source:
   actual-cycle-window strengthening remains open. Generally, variable count
   is bounded by lattice rank diameter and normalized width, with a further
   exact critical-depth coordinate bound. Source:
-  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/results/cross-row-structure-results.md).
 
 - **Exponential legal-cube phase-quotient lower bound (`XRS-R42`).** —
   *Proved on $(n,u,z)=(2u-1,u,u-1)$ for $u\ge7$, across every translated
@@ -4787,7 +4787,7 @@ Source:
   exact occupancy throughout the translation orbit is therefore injective
   and has at least $D$ states. This is an all-target method bound, not a
   fixed-zero lower bound. Source:
-  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/results/cross-row-structure-results.md).
 
 - **Two-root projection contraction and aligned no-gain family (`XRS-R43`).**
   — *Proved for arbitrary binary blocks and finite marginal integer state
@@ -4797,7 +4797,7 @@ Source:
   two-root identity yields no contraction. This is a block-arithmetic method
   limit, not a synchronized legal-carrier or actual-window counterfamily.
   Source:
-  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/results/cross-row-structure-results.md).
 
 - **Quotient odometer and prime adaptive homomorphism firewall (`XRS-R44`).**
   — *Proved.* On the canonical rung ladder $x_j=X_\star-4j$, reduction
@@ -4807,12 +4807,12 @@ Source:
   every adaptive homomorphic phase policy deciding a nonconstant predicate
   reconstructs the full phase at its first informative query. Nonlinear,
   legality-dependent target policies remain outside the theorem. Source:
-  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/results/cross-row-structure-results.md).
 
 ### 1.2q Endpoint coverage and synchronization
 
 Source:
-[`endpoint-image-results.md`](integer-admissibility/endpoint-image-tractability/endpoint-image-results.md).
+[`endpoint-image-results.md`](integer-admissibility/endpoint-image-tractability/results/endpoint-image-results.md).
 
 - **Canonical necklace section and rotation coverage (`EIS-R1`).** —
   *Proved on positive coprime rows with $0<z<u$ and $D>1$.* Legal profiles
@@ -5502,7 +5502,7 @@ Source:
 ### 1.2q.1 Target-fiber positive-mass connector
 
 Source:
-[`target-fiber-testing-results.md`](integer-admissibility/target-fiber-testing/target-fiber-testing-results.md).
+[`target-fiber-testing-results.md`](integer-admissibility/target-fiber-testing/results/target-fiber-testing-results.md).
 
 - **Exact cell-transcript interval (`TFT-R1`).** — *Proved on every positive
   coprime row.* Cell-membership observations define forced ideals
@@ -5786,7 +5786,7 @@ Source:
 
 ### 1.2q.2 Tractable-row cut games and root carriers
 
-Source: [`tra-results.md`](integer-admissibility/tractable-row-atlas/tra-results.md).
+Source: [`tra-results.md`](integer-admissibility/tractable-row-atlas/results/tra-results.md).
 
 - **Complete-cut equivalence (`TRA-R1`).** — *Proved for a finite positively
   integer-weighted ideal lattice and every positive integer modulus.* Two
@@ -5823,7 +5823,7 @@ Source: [`tra-results.md`](integer-admissibility/tractable-row-atlas/tra-results
   does not imply a partition or a tree; none of these claims proves
   target absence.
 
-Source: [`tra-sync-results.md`](integer-admissibility/tractable-row-atlas/tra-sync-results.md).
+Source: [`tra-sync-results.md`](integer-admissibility/tractable-row-atlas/results/tra-sync-results.md).
 
 - **One hidden interval and reconstruction gate (`TRA-S1`).** — **Bound
   Result.** *Proved for the exact common-critical-type, two-arc observation
@@ -5991,10 +5991,576 @@ Source: [`tra-sync-results.md`](integer-admissibility/tractable-row-atlas/tra-sy
   alone cannot bound circuit arity within these charts; outside-chart bypasses
   and simultaneous hard-carrier legality/window constraints remain unaddressed.
 
+- **Forward entrance sieve and extension budget (`TRA-S27`).** — *Proved
+  in the singleton-component context.* A finite interval in the incoming
+  congruence class, followed by actual forward terminal, weight and prior
+  checks, generates the exact physical hidden language. For positive hidden
+  weight its size is at most $\lceil2^{n-q}x_*/3^{u-A}\rceil$; extending
+  the component at the same earliest root halves the unrounded budget per
+  added bit, not the actual family size. Zero hidden weight is separate.
+- **Upper-window upper-cone invariance (`TRA-S28`).** — *Proved.* The
+  window-surviving hidden language is an incoming-order upper set. Every
+  surviving word retains its entire strict upper cone and minimum outgoing
+  excursion arity. Upper windows can remove an obstructed starting word but
+  cannot create a monotone bypass above one that survives.
+- **Upper-cone monotone reachability (`TRA-S28a`).** — *Proved from
+  `TRA-S28`.* Upper-window filtering preserves every bounded-excursion
+  monotone reachability set from a surviving history. The underlying cone,
+  maximality and minimum-arity identities are imported from `TRA-S28`.
+- **Thin complete-fiber covers (`TRA-S29`).** — *Proved for unrestricted
+  fixed-composition words.* If every moving one shifts by one except the
+  last, which shifts by two, same-residue endpoints have no intermediate
+  word in the complete residue fiber. Any prior retaining both preserves
+  this cover; no splice closure is needed.
+- **Unbounded whole-fiber interpolation arity (`TRA-S30`).** — *Proved
+  for complete residue fibers and compatible positive integer histories.*
+  At every surplus and every excursion count $m\ge3$, an explicit thin
+  cover forces an $m$-excursion edge on any monotone path between its
+  endpoints. Joint hard-carrier realization is not established.
+- **One-excursion escape from the cover family (`TRA-S31`).** — *Proved
+  in the constructed fibers; ordinary canonical-cut transfer conditional
+  on embedding.* Moving the first one by $2\cdot3^{\operatorname{Surp}}$
+  gives an upward escape outside the endpoint interval. Every admitted
+  ordinary canonical embedding retains this escape, which also survives
+  upper windows whenever the starting history does.
+- **Two-spaced upper-word rigidity (`TRA-S32`).** — *Proved for thin
+  same-residue pairs.* Upper one-position gaps at most two force zero
+  surplus and precisely a leading scaled unit-gap switch with one balanced
+  excursion. This applies to an upper word at the mechanical suffix ceiling,
+  not to every word lying below that ceiling.
+
+- **Physical zero budget for exchange arity (`TRA-S33`).** — *Proved for
+  binary block charts.* With $m$ nontrivial blocks, hidden length/weight
+  $(N,U)$ and denominator depth $k$, one has $m\le\min(U,N-U)$ and
+  $m<k+1+\sqrt{2(N-U)/\log_2 3}$. Circuit arity also obeys `TRA-S25`.
+  This is a physical support bound, not an algorithmic lower bound.
+- **Unchanged sparse-family transfer obstructions (`TRA-S34`).** —
+  *Proved using CC-R11.* First-critical geometry forces
+  $n<4(U+\operatorname{Surp})+2d_2+4$. The unchanged `TRA-S26`
+  construction can fit this context only at its base parameters
+  $(k,\operatorname{Surp},m)=(1,0,3)$; the explicit `TRA-S30` construction
+  requires $m+\operatorname{Surp}\le6$. These necessary restrictions
+  precede state-window and canonical tests and do not cover denser variants.
+- **Coarse-precision properness frontier (`TRA-S35`).** — *Proved for
+  the complete full-rooted row prior.* With
+  $\beta=\lfloor(n+u-\lfloor\log_2D\rfloor-z)/2\rfloor$,
+  dyadic precision $b\ge\beta$ has a singleton answer at every ternary
+  precision. All-answer properness is downward closed in both precisions;
+  ternary precision saturates at $u$. Thus $b<\beta$ and the first failure
+  in each finite ternary column exactly determine the properness frontier.
+- **One-bit connected-query normalization (`TRA-S36`).** — *Proved.*
+  Consecutive critical types disclose exactly zero, one, or two bits beyond
+  the first critical endpoint. On row $(22,13)$, the root-zero $(1,4)$
+  answer followed by root-one $(1,5+w_0)$ is exactly same-root $(2,5)$
+  plus that boundary word. Shared G1 transport is the corresponding actual
+  boundary-bit/window test, with at most 18 children and two surviving
+  integers per first answer. No extra arithmetic coupling or physical
+  reconstruction follows merely from state pinning.
+- **One-bit transport absorbed by marginals (`TRA-S36a`).** — *Proved
+  in the row-22 query model.* Nonempty shared transport is equivalent to
+  nonemptiness of both the refined root-zero and root-one G1 sets. The
+  physical residue constraints force the edge residual to be divisible by
+  a modulus larger than its entire allowed interval. No joint-only miss
+  beyond those marginals is possible.
+- **Dense one-defect thin covers (`TRA-S37`).** — *Proved for complete
+  residue fibers.* The words $(101)^k1001100$ and $(011)^k0100101$ have
+  numerator difference $3^{2k+4}$ and form surplus-zero/one covers with
+  $k+2$ excursions. Exactly one upper one-position gap is three; all others
+  are at most two. Common trailing-zero padding preserves the cover, while
+  canonical embedding requires positive padding and the stated density bound.
+- **Matched block-translation mechanism (`TRA-S37a`).** — *Proved for
+  affine branch maps.* A common block translation and compensating tail
+  preserve a fixed entrance difference under arbitrary repetition. An
+  ordered repeating block with positive translation necessarily has negative
+  determinant. The dense cover family uses two cuts of the negative cycle
+  $-7\to-10\to-5\to-7$; global positive-row transfer is separate.
+- **Numerator-progression fiber sieve (`TRA-S38`).** — *Proved.* The
+  exact fixed-composition residue fiber is recovered by enumerating its
+  extremal numerator interval modulo $3^{U+\operatorname{Surp}}$, decoding
+  each dyadic parity cylinder, and checking weight, exact numerator and prior.
+  At most $\lceil2^{N-U}/3^{\operatorname{Surp}}\rceil$ numerators are
+  tested. The auxiliary zero decoder state is not a positive cycle state.
+- **Canonical critical covers with empty states (`TRA-S39`).** — *Proved
+  for an explicit canonical two-root family.* Trailing-zero padding embeds
+  the dense covers into positive coprime rows $(n,u)=(7k+9,4k+5)$,
+  $k\ge3$, with one observed component, surplus one and distinct canonical
+  phases. Their cover arity is $k+2$, but their common observed prefix
+  already violates the universal state window. This is not a
+  window-surviving hard-carrier construction or a minimum-escape bound.
+- **Dense-fiber finite-defect reduction (`TRA-S40`).** — *Proved.* Every
+  unpadded dense-fiber word has affine terminal $-35/32$ from an integer
+  entrance $-\ell$, with $\ell\equiv7\pmod{3^{\operatorname{Surp}}}$.
+  Its first $3k+2$ bits are actual negative parity dynamics and its next
+  bit is the first mismatch. A fixed five-bit tail set therefore gives an
+  exact prehistory/weight/congruence characterization. A third explicit
+  surplus-zero word is incomparable with the lower cover endpoint. This
+  reduction alone does not classify the full fiber; `TRA-S41` does.
+- **Exact dense fibers and unbounded upward escape (`TRA-S41`).** —
+  *Proved for the unpadded complete arithmetic fibers.* Surplus one has
+  exactly the two dense endpoints for every $k\ge0$; surplus zero has
+  exactly those endpoints and the incomparable $K_k$ for $k\ge1$,
+  with the four-word $k=0$ exception stated separately. Every surplus at
+  least two is a singleton. At surplus zero for $k\ge1$, or surplus
+  one for $k\ge0$, the lower endpoint's unique strict upward successor
+  requires $k+2=(N-1)/3$ excursions. This refutes a uniform bounded-excursion escape claim in
+  these full fibers, including compatible positive prehistories without
+  upper windows; canonical hard-carrier transfer remains separate.
+- **Constant-padding collapse of escape resistance (`TRA-S42`).** —
+  *Proved.* For every $k\ge2$, adding any common padding of at least six
+  zeros admits an explicit one-excursion escape at surplus zero, one or
+  two, with numerator difference $49\cdot3^{U+2}$. Thus the minimum
+  escape becomes one independently of rank, including restoration of a
+  nontrivial surplus-two fiber. In the `TRA-S39` canonical embedding this
+  bypass is physical and phase-distinct for $k\ge6$, but the common
+  component state remains empty. No minimal-padding claim is made.
+- **Positive cost of a negative-cycle shadow (`TRA-S43`).** — *Proved
+  for actual integer parity histories.* Following $k$ repetitions of a
+  negative periodic word of length $m$, weight $b$ and periodic point $-a$
+  forces entrance $2^{mk}j-a$ and exit $3^{bk}j-a$, $j\ge1$.
+  For the dense lower family, a surviving upper window necessarily has
+  $V\ge6\cdot9^k-10$; compatible positive terminals have the exact
+  parametrization in the result. No row or closure hypothesis is needed.
+- **Finite critical-window domain for the dense lower family
+  (`TRA-S44`).** — *Proved using imported CC-R11.* On a positive coprime
+  row with $0<z<u$ and $D>1$, a hidden word $H_k^-0^\ell$ after a
+  decoded component containing its earliest critical prefix, at surplus
+  zero or one, can have a positive prehistory inside the universal row
+  window only if $n\le4095$ and $k\le376$. This is a necessary finite
+  reduction for that family; it neither certifies a surviving carrier nor
+  bounds escape arity for arbitrary hidden words.
+- **Negative-shadow odd-mass dilution (`TRA-S45`).** — *Proved.* A
+  window-surviving hidden word containing a repeated fixed negative integer
+  period must have additional odd mass plus surplus proportional to the
+  repeated block's odd mass, up to the explicit determinant-deficit term.
+  With bounded additional odd mass and surplus, CC-R11 makes its ambient
+  row domain effectively finite even under arbitrary zero padding. This
+  does not constrain distributed or nonperiodic sources of large arity.
+- **Uniform dense critical-window exclusion (`TRA-S46`).** — *Proved
+  with exact finite certificate.* For every positive coprime row, no padded
+  dense lower history $(101)^k1001100\,0^\ell$, $k\ge1$, can satisfy
+  both hidden/component upper windows, the required component weight and
+  surplus zero or one at its first-critical prefix. TRA-S44 reduces the
+  problem to $n\le4095$, $k\le376$; independent finite coverage and
+  terminal-progression replay discharge TW-DENSE-WINDOW. No canonicality,
+  properness, extra ternary-residue or zero-fiber assumption is needed.
+
+- **Exact odd-suffix interface (`TRA-S47`).** — *Proved for unrestricted
+  upward residue cones.* Nondecreasing suffix displacements are recognized
+  by a reverse ternary carry recurrence, with a finite slack-dependent
+  head-length/carry interface and the exact shifted head congruence retained.
+- **Two-mode suffix stabilization (`TRA-S48`).** — *Proved.* The only
+  reachable recurrent modes are frozen displacements and $1^{m-1}2$.
+  At fixed trailing slack all other displacement paths form a finite
+  exceptional language; suffix length two suffices for stabilization at
+  slack zero through five. No uniform bound over growing slack follows.
+- **Dense one-slot head barrier (`TRA-S49`).** — *Proved.* No ordered
+  one-slot extension of the dense lower core realizes the shifted residue
+  required by the nontrivial recurrent suffix mode, even at surplus zero.
+- **Complete odd-suffix persistence (`TRA-S50`).** — *Proved.* For each
+  fixed slack and sufficiently long odd suffix, the dense lower upward cone
+  consists exactly of the two inherited endpoints at surplus zero or one,
+  giving minimum escape arity $k+2$; higher surpluses leave only the baseline.
+  Actual prior admission and integer-window realization remain separate.
+- **Critical root/exit capacity (`TRA-S51`).** — *Proved.* Joint root
+  and first-critical-exit windows bound the root logarithm with exact
+  residual-odd-mass, determinant-deficit and overshoot coefficients.
+- **Two-shadow slack inequality (`TRA-S52`).** — *Proved under actual
+  hidden and component window survival.* Simultaneous dense-core and odd-run
+  growth forces a positive rate gap to be paid by trailing slack or
+  determinant deficit, without bounded remaining odd mass as a hypothesis.
+- **Fixed-slack effective finiteness (`TRA-S52a`).** — *Proved using
+  `CC-R11`.* At surplus zero or one, each fixed trailing slack permits only
+  an effectively finite domain of joint critical/window realizations of the
+  odd-suffix family. Emptiness of that domain is not proved.
+
+- **Signed suffix/defect correspondence (`TRA-S53`).** — *Proved for
+  isolated suffix codes.* An admissible carry determines an exact signed
+  parity prefix and a unique defect tail whose odd count equals the prefix's
+  even count and whose numerator is prescribed exactly. This is an auxiliary
+  encoding of incoming-word arithmetic, not a negative-row closure result.
+- **Formal room and positive lift (`TRA-S54`).** — *Proved; positive
+  interpretation conditional on actual terminal-compatible histories.* Room
+  follows from the dyadic valuation of the isolated numerator. For room less
+  than suffix length, the physical positive suffix is an exact dyadic lift
+  of the residual signed seed; the first opposite parity occurs at the stated
+  length. Formal padding is not identified with physical bits.
+- **Slack-uniform signed capture barrier (`TRA-S55`).** — *Proved.* An
+  admissible carry whose signed prefix reaches minus one by the suffix length
+  is necessarily the frozen carry zero or shifted carry one, independently
+  of trailing slack. No universal capture conjecture is assumed.
+- **Small-escape noncapture condition (`TRA-S55a`).** — *Proved for
+  complete dense-head cones and retained-prior intersections.* An escape
+  with fewer than $k+2$ excursions must avoid signed capture through its
+  first $m$ steps. Noncapture alone supplies neither a tail nor an escape.
+- **Carry-55 head lift and bypass (`TRA-S56`).** — *Proved in unrestricted
+  residue cones; physical transfer conditional.* A uniform head identity
+  converts any matching exact defect tail into a one-excursion escape with
+  entrance shift minus 441. An explicit tail works at odd length five and
+  trailing slack at least eight. Canonicality, critical-window realization
+  and exact closing entrance remain separate obligations.
+- **Rational defect first arrival (`TRA-S57`).** — *Proved.* A binary
+  ending-in-one word of weight $b$ has numerator $\operatorname{Mag}3^b-1$
+  exactly when it is the actual first-arrival word to zero from
+  $-\operatorname{Mag}+3^{-b}$. Such a word is unique across all lengths.
+- **Rational sign barrier (`TRA-S57a`).** — *Proved on rationals with odd
+  denominator.* Inputs in $(-1/3,0)\cup(0,\infty)$ never reach zero under
+  the actual parity map.
+- **Successful-exponent isolation (`TRA-S58`).** — *Proved.* A successful
+  defect weight $b$ with tail length $\operatorname{DefLen}$ is the only
+  successful weight in its congruence class modulo
+  $2^{\max(1,\operatorname{DefLen}-2)}$. The proof uses forced parity replay
+  followed by the rational sign barrier, not finite-search extrapolation.
+- **Carry-55 failure progression (`TRA-S59`).** — *Proved.* At every
+  $m=5+192j$, $j\ge1$, the exact carry-55 suffix target has no word at any
+  length or slack. Other carries and physical critical-row admission remain
+  outside this conclusion.
+- **Defect arithmetic avoidance (`TRA-S60`).** — *Proved.* Every positive
+  arithmetic progression contains an infinite subprogression of failed
+  defect weights for a fixed positive integer magnitude. No density or
+  effective discovery bound is asserted.
+- **Finite affine-ray avoidance (`TRA-S60a`).** — *Proved.* Finitely many
+  defect weights affine in one integer parameter, each with positive integer
+  slope and fixed positive integer magnitude, fail simultaneously on an
+  infinite subprogression of any parameter progression.
+- **Finite periodic-carry obstruction (`TRA-S61`).** — *Proved conditional
+  on certified eventual periodicity of the supplied signed orbits.* Every
+  progression of suffix lengths contains a subprogression on which all
+  carries in a fixed finite set of integers at least two lack isolated
+  suffix codes at every slack. Head and physical admission remain separate.
+- **Finite-state authorization limit (`TRA-S61a`).** — *Proved for a
+  deterministic finite-state scanner with time-homogeneous rules and
+  eventually periodic inputs.* Sound authorization from the finite carry
+  set occurs only finitely often. Arbitrary external inputs or unbounded
+  arithmetic storage are not included.
+- **Complete-cone finite-repertoire limit (`TRA-S62`).** — *Proved under
+  `TRA-S61`'s periodicity hypothesis.* For surplus zero or one, a common
+  arithmetic failure progression defeats every fixed excursion budget
+  below $k+2$ when carries are restricted to the supplied repertoire plus
+  zero and one. The inherited $k+2$ partner remains in the unrestricted cone;
+  no actual critical-window survivor or exclusion of other carries follows.
+- **Valuation ladder and exact minimum slack (`TRA-S63`).** — *Proved.*
+  Successive positive residual valuations recover the forced one-positions
+  of a defect tail; exact exhaustion after its prescribed odd count is
+  equivalent to existence. Every longer solution merely appends zeros.
+  Combined with `TRA-S53`, this gives the exact minimum slack for isolated
+  suffix admission, with the zero-even-count case stated separately.
+- **Late carry-55 tail and uniform bypass (`TRA-S64`).** — *Proved by an
+  explicit algebraic word identity and `TRA-S56`.* At suffix length 146,
+  the minimal defect word has length 80 and weight 51, yielding a tail of
+  length 223 and a one-excursion bypass for every $k\ge2$, $\ell\ge80$,
+  at surpluses zero, one and two. This rules out no-success extrapolation
+  beyond 128, not eventual absence after an unspecified larger threshold;
+  canonical and critical-window admission remain unproved.
+
+
+- **Dense-history canonical slack (`TRA-S65`).** — *Proved; existing import.*
+  Exact one-position envelope and geometric slack threshold for a canonical
+  component prefix; no actual-history or tail-existence conclusion.
+- **Odd-root valuation and history progression (`TRA-S66`).** — *Proved;
+  existing import.* Canonical rooting fixes the slack by an exact dyadic
+  valuation. The two CRT classes and peak caps parametrize the declared
+  positive hidden histories, with component/prior/closure tests still separate.
+- **Specified carry-55 head penalty (`TRA-S67`).** — *Proved; existing import.*
+  The audited head costs strictly more than five units over the baseline
+  geometric envelope. This is not a lower bound for all heads at carry 55.
+- **Cheaper same-carry heads (`TRA-S68`).** — *Proved; physical admission
+  conditional.* Early two-position corrections give normalized increments
+  392 and 399, preserve respectively surplus zero and surplus at most one,
+  and have respectively one and two excursions. Positive integer histories
+  and their upper windows inherit from the baseline by terminal order.
+- **Exact canonical facet removal (`TRA-S69`).** — *Proved.* Both corrected
+  heads have exactly the common later-position envelope; the old head adds
+  the initial facet. Later/tail obstructions and realization remain separate.
+- **Two-position precision frontier (`TRA-S69a`).** — *Proved by modular
+  identities.* The complete bounded position rectangle has eight, three and
+  one allowed pairs at surpluses zero, one and two. No nontrivial surplus-two
+  correction exists in this rectangle; no complete-fiber exclusion follows.
+- **Padding rotation and target transport (`TRA-S70`).** — *Proved.* Fixed
+  integral lifts force all available padding cuts onto one initial-zero
+  rotation family, with equal component weights/exits and combined state
+  windows. Canonicality permits only the odd-terminal cut; the full determinant
+  defect scales by the same power of two. Critical observations need not agree.
+- **Translated-splice headroom/precision budget (`TRA-S71`).** — *Proved for
+  a fixed equal-composition splice.* Odd context bits trade ternary precision
+  for canonical headroom; zeros lose headroom. The resulting placement bound
+  does not cover redesigned or compensated exchanges.
+- **Conditional canonical escape (`TRA-S72`).** — *Proved under explicit
+  baseline, envelope and retained-prior admission hypotheses.* The surplus-one
+  correction yields a two-excursion canonical escape with no additional upper
+  window obligation. If the determinant does not divide 399, the two canonical
+  words witness proper physical ambiguity. No survivor or zero completion is
+  constructed.
+- **Four-position surplus-two repair (`TRA-S73`).** — *Proved; physical
+  admission conditional.* A uniform head correction at every $k\ge4$ retains
+  carry 55 and every supplied tail, has one excursion and normalized increment
+  369, and preserves surplus at most two. Its initial envelope drops from
+  $8-x$ to $8-2x$; later facets and original-prior admission remain. The
+  two-position rigidity does not extend to this larger correction class.
+- **Complete fixed-carry head reduction (`TRA-S74`).** — *Proved.* Every
+  incoming head at room three and carry 55 is captured by a tail-independent
+  numerator progression with at most $\lceil2^{k+7}/3^{\operatorname{Surp}}\rceil$
+  candidates and a unique exact word decoder. This is the complete fixed-head-
+  length class, not all carries or the whole incoming cone.
+- **Head–tail canonical cost separation (`TRA-S75`).** — *Proved.* The exact
+  optimized canonical slack is the maximum of the head and fixed-tail costs.
+  The tail floor is independent of rank and exceeds its minimum padding by
+  at least one. Excess above the combined baseline/tail floor isolates the
+  remaining head cost; no physical realization is inferred.
+- **Fixed-connector rank extension (`TRA-S76`).** — *Proved.* Inserting
+  $101$ immediately before the connector $1001101111$ preserves a head's
+  gap, precision and whole-word excursion count. Its exact canonical demand
+  reaches a rank-independent plateau after six insertions on positive-$D$
+  slopes. This does not prove stabilization of the complete head class.
+- **Canonical-budget numerator cap (`TRA-S77`).** — *Proved.* Exact ordered
+  position maxima give a complete bounded numerator search for affordable
+  heads. With bounded headroom and $x-\lambda_3=O(1/U_0)$, the candidate
+  count is $O(U_0/3^{\operatorname{Surp}}+1)$, an algorithmic upper bound
+  for that budget, not an unrestricted complexity claim.
+- **Fixed-template slack periodicity (`TRA-S78`).** — *Proved for a declared
+  finite repertoire.* Beyond explicit plateau/tail thresholds, rational slope
+  $a/b$ gives excess-cost and minimizing-label period dividing
+  $b/\gcd(2a-3b,b)$. Precision and arity restrictions preserve this statement.
+  It does not exclude later heads outside the repertoire.
+
+
+- **Exact negative-integer mismatch depth (`TRA-S79`).** — *Proved.* Every
+  fixed-carry head is an actual negative-integer itinerary for exactly
+  $3k+2$ bits before its first wrong branch; its full affine endpoint is
+  $-1795/256$ from $-(\operatorname{Gap}(P)+7)$.
+- **Seventeen-block negative-prehistory normal form (`TRA-S80`).** — *Proved.*
+  The compatible prefix ends at one of 17 fixed eight-bit interfaces.
+  Negative start, endpoint, weight, surplus congruence and full incoming
+  bounds give an exact bijection with the head class; terminal possibilities
+  alone do not imply realization.
+- **Positive–negative prefix coupling (`TRA-S81`).** — *Proved conditional
+  on a positive replacement history.* The prefix endpoint is
+  $3^{2k+3-|B|_1}\operatorname{CoreLift}-\operatorname{TermMag}(B)$.
+  Its start-difference valuation restates the existing odd-lift relation.
+- **Constant-gap insertions are negative cycles (`TRA-S82`).** — *Proved
+  for insertions within the actual integer prefix.* One-rank repetitions
+  are the three phases of the negative cycle $\{-5,-7,-10\}$.
+  Capture is equivalent to terminal block `01101111`; neither capture nor
+  extension closure proves budget-preserving deletion or seed completeness.
+- **Uniform terminal-demand disappearance (`TRA-S83`).** — *Proved.*
+  For every catalogue block and $\lambda_3\le x<2$, terminal demand is at
+  most $17-k(2\lambda_3-3)$. In particular, $k\ge102$ suffices for the
+  full head's canonical demand to equal that of its true negative prefix.
+- **Near-critical negative starting-magnitude bound (`TRA-S84`).** — *Proved.*
+  A fixed head budget and $0\le x-\lambda_3\le C/U_0$ imply an explicit
+  $O_{\operatorname{Budget},C}(k)$ bound on the negative starting magnitude.
+  This is `TRA-S77` in orbit coordinates, not a bound on cycle-capture time.
+- **Captured-head deletion has one terminal budget gate (`TRA-S85`).** —
+  *Proved.* Capture by time $3k-1$ makes one-turn deletion preserve the
+  complete incoming head class and gap. At a fixed source budget and
+  predecessor slope $x'\ge x$, affordability is equivalent to
+  $(k-1)(3-2x')+3+3x'\le\operatorname{Budget}$. For $x\ge\lambda_3$,
+  budget six and $k\ge12$, or budget eight and $k\ge3$, suffice.
+  This deletion criterion alone supplies neither capture nor physical admission;
+  the later finite-seed reduction is `TRA-S86`–`S88`.
+- **Captured-head absolute start and entry bounds (`TRA-S86`).** — *Proved.*
+  In the complete fixed-room carry-55 head class, a captured head starts at
+  magnitude at most 448 and first enters the negative three-cycle by step
+  322. Its exact odd-density defect fixes the two first-entry phase counts;
+  no affordability or general negative-orbit convergence is assumed.
+- **Avoiding-head finite rank and magnitude (`TRA-S87`).** — *Proved.*
+  Avoiding heads have rank at most 107 and starting magnitude at most 554.
+  Every head therefore has gap at most 547, giving at most
+  $\lfloor547/3^{\operatorname{Surp}}\rfloor$ heads per rank and no heads
+  at surplus six or greater. The proof uses the strict expansion rate
+  $(26/9)^2/8>1$ and the fixed terminal catalogue.
+- **Complete head stabilization and finite seed reduction (`TRA-S88`).** —
+  *Proved.* Every full head class at rank $k\ge108$ is the fixed-connector
+  extension of its rank-108 class, preserving gap, surplus, excursion count
+  and head demand for $\lambda_3\le x<2$. The complete base class is
+  decidable from 441 exact numerator candidates; that finite test has not
+  been performed here. This is not a theorem about other carries or physical
+  zero-witness coverage.
+
+
+- **Nonrepeating negative-path growth (`TRA-S89`).** — *Proved.* A finite
+  loss factor for distinct small odd magnitudes bounds every nonrepeating
+  path below by its start times $(3-1/K)^U/2^N$, for any fixed odd cutoff
+  $K\ge3$. No carry, room or affordability assumption is used.
+- **Supercritical capture with controlled terminals (`TRA-S90`).** — *Proved.*
+  Uniform affine length/weight with odd density greater than $1/\lambda_3$
+  and subexponential terminal magnitudes force repetition by the endpoint
+  at sufficiently large rank, without a starting-magnitude cap.
+- **Terminal-cycle density trichotomy (`TRA-S91`).** — *Proved.* For a finite
+  terminal set, less dense cycles allow only bounded ranks; matched cycles
+  force bounded transients. Denser cycles permit a compensating transient
+  defect, without asserting existence of that mode for every cycle.
+- **Finite renewal containment and exact grading (`TRA-S92`).** — *Proved
+  with explicit closure hypotheses.* Excluding denser periodic terminals
+  gives finite-template containment. Exact semilinearity holds for the
+  complete history class with a fixed finite set of affine grading offsets;
+  branch compatibility and a length congruence determine its rank step.
+  Extra admission filters require separate preservation arguments.
+- **Bounded affine errors do not imply semilinearity (`TRA-S92a`).** —
+  *Unrestricted inference falsified by a proved counterexample.* Selecting
+  $(101)^k1$ at powers-of-two ranks and $(101)^k$ otherwise gives bounded
+  grading errors and matched periodic terminals but nonsemilinear grading.
+- **Denser-cycle transient counterfamily (`TRA-S93`).** — *Proved.* The
+  negative history $0^k1^{2k}$ from $-2^k$ to $-1$ has total odd density
+  $2/3$ and transient length $k$, compensated by the density-one fixed cycle.
+- **Corrected drift and positive-row boundary (`TRA-S94`).** — *Proved.*
+  A sufficient recurrence gate compares drift minus the explicit odd-step
+  loss with log terminal magnitude. Uncorrected divergent drift alone is
+  not the proved gate. Full positive-$D$ rows have drift
+  $-\varepsilon_{n,u}<0$, so any subsegment transfer remains additional.
+- **Cutoff-free distinct-departure bound (`TRA-S95`).** — *Proved.*
+  Nonrepeating negative paths satisfy
+  $y_N/y_0\ge2^{-N}\prod_{j=1}^U(3-1/(2j+1))$,
+  dominating every TRA-S89 cutoff bound. The normalized odd-factor product
+  is at most $(3/(2U+3))^{1/6}$.
+- **Balanced-row segment allowance (`TRA-S96`).** — *Proved.*
+  On every positive-$D$ row the canonical ceiling-mechanical word has
+  every finite cyclic-segment score below $8/3$, including repeated laps.
+  Bounded odd-count discrepancy gives an explicit polynomial/exponential
+  allowance bound. No surviving-prior or zero-fiber membership is asserted.
+
+- **Fixed-channel composition and reconstruction boundary (`TRA-S97`).** —
+  *Proved.* A fixed odd-phase channel's drift and DistinctScore depend on
+  its bridge only through the endpoint-height difference. Equal channel
+  endpoints can retain different exact numerators and full-row residues.
+  All indexed adjacent-channel lengths reconstruct the bridge, so the
+  statement is not a limitation on all segment methods or a proved
+  zero/nonzero collision.
+
+Source for the following phase-minimality results:
+[`tra-phase-minimal-results.md`](integer-admissibility/tractable-row-atlas/results/tra-phase-minimal-results.md).
+
+- **Phase-injective principal downset and geometry (`TRA-S98`).** — *Proved.*
+  A mechanical-prefix principal downset is injective in full raw phase when
+  its prefix power exceeds the mechanical root ceiling. Every member is
+  fully phase-minimal. Exact cap geometry and a bounded-error meet
+  retraction are proved; the retraction does not preserve phase.
+- **Retained population (`TRA-S99`).** — *Proved.* A necklace construction
+  bounds the downset population from below and gives the stated relative
+  bound against the coprime legal language, without a coprime suffix assumption.
+- **Uniform logarithmic trimming (`TRA-S100`).** — *Proved using Bugeaud's
+  Theorem 1.1 (1.2).* Every sufficiently large positive coprime row admits
+  logarithmic trimming, near-maximal support/height/bottom/area and an
+  inverse-polynomial retained fraction. No complexity lower bound follows.
+- **Near-critical unbounded exposure (`TRA-S101`).** — *Proved.* Upper
+  convergents admit fully minimal caps with normalized proper-filter
+  exposure growing at least quadratically. This refutes ambient no-wrap
+  necessity, not a zero-restricted hypothesis.
+- **Height-two cube and rational-state window (`TRA-S102`).** — *Proved.*
+  An exponential cube occupies distinct minimal phases, with large support,
+  bottom count, defect and a selected linear plateau bound. On sufficiently
+  large upper-convergent rows all its rational states meet the retained lower
+  window; integral genealogy is not established.
+- **Strict-record specialization (`TRA-S103`).** — *Proved using stated
+  packet imports.* Trimming 27 levels after the 75-bit prefix certifies the
+  displayed-row downset. Its maximal member has explicit nonzero phase by
+  the primitive positive-cycle defect floor; no primality assumption is used.
+- **Remaining zero compatibility (`TRA-S104`).** — *Proved.* The prefix
+  fixes at most one integral root in the certified downset; zero existence
+  is exactly membership of that root times the determinant in its numerator
+  image. This is a decoder boundary, not zero exclusion.
+
+Source for the following rejection and coverage results:
+[`tra-phase-rejection-results.md`](integer-admissibility/tractable-row-atlas/results/tra-phase-rejection-results.md).
+
+- **Cofactor–factor multiplicity (`TRA-S105`).** — *Proved.* A rational
+  height-sensitive state envelope and distinct cofactor-scaled states bound
+  the multiplicity of equal cyclic factors. At cofactor one, sufficiently
+  long factors must distinguish all physical starts; no minimum-root
+  identification or determinant primality is assumed.
+- **Uniform cube rejection (`TRA-S106`).** — *Proved.* The isolated-swap
+  height-two cube has the stated uniform factor-count ceiling. On the
+  displayed row, length 79 rejects all its members analytically. The
+  scalable row-family corollary retains an explicit strict exponent condition.
+- **Odd-run cofactor bound (`TRA-S107`).** — *Proved.* A long odd run from
+  a low-height state forces a large full cofactor. The maximal prefix cap
+  is zero-excluded on the displayed row and has exponential cofactor growth
+  under logarithmic trimming on sufficiently large rows.
+- **Constant-height run restriction (`TRA-S108`).** — *Proved.* Repeated
+  mechanical gap blocks give a cofactor-sensitive run bound. Every zero
+  has short constant-height runs at the stated exact cutoff; runs count
+  distinct cyclic odd indices, not repeated laps.
+- **Zero-complete distributed support (`TRA-S109`).** — *Proved.* Every
+  zero has support and bottom count of order at least $u/\log u$.
+  On the displayed row their floors are $1403347402$ and $701673701$,
+  and zero-height runs have length at most 97. Deep prefix downsets are
+  rejected; coverage by the earlier shorter head downset is not proved.
+  The support-to-bottom conversion is the existing SDP-R18l.8.
+- **Tail-anchored minimal counterfamily (`TRA-S110`).** — *Proved.* A
+  fixed mechanical odd suffix certifies full phase-minimality. Displayed-row
+  height-two members satisfy the 97-site zero-run restriction but fall
+  outside the prior head downset; this is not an actual-zero counterexample.
+- **Persistent extra height outside the cube (`TRA-S111`).** — *Proved.*
+  A legal $1,2,2,1$ pattern in the certified head downset refutes cube
+  coverage from minimality, fixed support and height two alone. No extension
+  or counterexample to the factor estimate on the larger class is asserted.
+- **Temporal localization of neutral zero removals (`TRA-S112`).** —
+  *Proved corollary of RWZ-R6 and RWZ-R29b.* The retained root window forces
+  displayed-row ordinary removal span at least $u-121$. This is measured
+  in the canonical cut and is neither a cardinality bound nor an exclusion
+  of short cyclic intervals crossing that cut.
+
+Source for the following head-rejection and adjacent-root results:
+[`tra-head-closure-results.md`](integer-admissibility/tractable-row-atlas/results/tra-head-closure-results.md).
+These assume the stated positive coprime domain, $u\ge64$,
+$19/12<n/u<65/41$, and $m_{\mathrm{mech}}<2^{75}$.
+
+- **Reference head and first legal departure (`TRA-S113`).** — *Proved.*
+  The specified 19-bit rational reference matches the required mechanical
+  head; its exact dyadic mismatch valuation combines with the legal
+  first-departure orientation. No negative-integer realization is imported.
+- **Enlarged head-downset rejection (`TRA-S114`).** — *Proved.* Four exact
+  candidate-root certificates reject the entire 73-bit mechanical head
+  downset, hence also the original 75-bit downset, on the displayed row
+  and throughout the stated uniform domain. No tail geometry, height,
+  minimality or lower-state-window assumption is used.
+- **Twenty-six first-departure classes (`TRA-S115`).** — *Proved.* Every
+  zero first departs by odd index 45 and has one of the 26 specified
+  mismatch valuations. Coverage by the now-rejected original head downset
+  is equivalent to full-row exclusion in this domain and remains unproved.
+- **Adjacent-layer root progression (`TRA-S116`).** — *Proved necessary
+  conditions.* The adjacent head layer has 16 candidate roots spaced by
+  $2^{71}$, with the stated residue modulo 81. The actual root ceiling and
+  legal realization remain required; the optional lower window removes
+  the base candidate.
+- **Three-terminal-position rejection (`TRA-S117`).** — *Proved.* The
+  adjacent head class with three fixed terminal mechanical odd positions
+  is zero-excluded by an absent ternary lift, at every legal middle geometry.
+- **Two-terminal-position restrictions (`TRA-S118`).** — *Proved necessary
+  conditions.* Fixing two terminal mechanical odd positions leaves two
+  candidate roots and the stated two tail-height residue classes for each.
+  Occupancy is not established.
+- **Conditional full minimality and neutral endpoints (`TRA-S119`).** —
+  *Proved implications about hypothetical zeros.* Any realization of the
+  larger root is fully minimal and unique. A proper zero descendant of a
+  smaller-root realization must have the larger root and change coordinates
+  from 46 to $u-3$, with the specified first height drop. No realization or
+  neutral-removal existence is proved.
+
+- **MCC and minimal-zero reduction (`TRA-S120`).** — Exact equivalence of MCC with no-wrap minimal zeros; independent no-wrap rejection makes it equivalent to full-row exclusion.
+  [Statement and proof](integer-admissibility/tractable-row-atlas/results/tra-mcc-results.md).
+
+- **First-crossing cofactor separation (`TRA-S121`).** — Zero-parent crossing and restoration children have explicit denominator lower bounds; no neutral endpoint is inferred.
+  [Statement and proof](integer-admissibility/tractable-row-atlas/results/tra-mcc-results.md).
+
+- **Early parity disagreement (`TRA-S122`).** — On the binary-seam strip, a crossing child differs from the nearby integer at parity position 2, 3 or 4.
+  [Statement and proof](integer-admissibility/tractable-row-atlas/results/tra-mcc-results.md).
+
+- **Fixed-boundary carry admission (`TRA-S123`).** — Shared rational-root boundaries give a necessary carry progression and width test, without legal completion.
+  [Statement and proof](integer-admissibility/tractable-row-atlas/results/tra-mcc-results.md).
+
+- **Global clean-window packing (`TRA-S124`).** — Integral-state separation gives the global support/component bound and the stronger support floor.
+  [Statement and proof](integer-admissibility/tractable-row-atlas/results/tra-mcc-results.md).
+
+- **Support-forced exposure and rung (`TRA-S125`).** — Explicit no-wrap rejection criterion and rung floor from clean-window support; strict exposure requires support at least two.
+  [Statement and proof](integer-admissibility/tractable-row-atlas/results/tra-mcc-results.md).
+
+- **Height-one component rejection (`TRA-S126`).** — A factor-language bound rejects height-one zeros with too few support components, regardless of minimality or exposure.
+  [Statement and proof](integer-admissibility/tractable-row-atlas/results/tra-mcc-results.md).
+
 ### 1.2r Borel–Hall categorification
 
 Source:
-[`borel-hall-results.md`](integer-admissibility/borel-hall-categorification/borel-hall-results.md)
+[`borel-hall-results.md`](integer-admissibility/borel-hall-categorification/results/borel-hall-results.md)
 
 - **Exact affine-Borel categorification of the Pascal presentation
   (`BHC-R1`).** — *Proved over an algebraically closed field of
@@ -6144,7 +6710,7 @@ Source:
 ### 1.2s Root-word zero exclusion
 
 Source:
-[`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+[`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/results/root-word-zero-exclusion-results.md).
 
 - **Adjacent-rotation zero projector (`RWZ-R1`).** — *Proved for every rooted
   fixed-weight word with $|D|>1$.* If $\operatorname{rot}(w)$ is the one-step
@@ -6423,7 +6989,7 @@ Source:
   relaxation, not legal-filter realization sets. The certificate is local to
   the displayed two-generator branch; it does not exclude higher-generator
   filters or the row. Source:
-  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/results/root-word-zero-exclusion-results.md).
 
 - **Proper multiplier-factor rigidity (`RWZ-R17`).** — *Proved under a
   logarithmic determinant gate; displayed-row corollary independent of
@@ -6444,7 +7010,7 @@ Source:
   affine identity. The displayed gate $D^2>2^z3^u$ from `RWZ-R13` implies
   the logarithmic gate strictly. This is a multiplier-projection rigidity
   theorem, not a translation-zero or positive-girth exclusion. Source:
-  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/results/root-word-zero-exclusion-results.md).
 
 - **Terminal-plateau congruence and edge-$21$ analytic reduction
   (`RWZ-R18`).** — *Proved for full-$D$ neutral two-generator filters in the
@@ -6465,7 +7031,7 @@ Source:
   screens reduce $17$ geometric cells and $77$ multiplier cases to $14$
   cells and $46$ cases unexcluded by those necessary screens. No
   realizability or $r=21$ exclusion is claimed. Source:
-  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/results/root-word-zero-exclusion-results.md).
 
 - **Displayed-row two-generator edge-$21$ exclusion (`RWZ-R19`).** —
   *Computer-assisted proved for full-$D$ neutral two-generator upper filters
@@ -6483,7 +7049,7 @@ Source:
   The certified sets are local prefix relaxations, not legal-filter
   realization sets. This does not exclude the two-generator branch or the
   row. Source:
-  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/results/root-word-zero-exclusion-results.md).
 
 - **Long-factor translation-repetition rigidity (`RWZ-R20`).** — *Proved in
   the positive coprime context; displayed-row bound independent of verified
@@ -6502,7 +7068,7 @@ Source:
   Thus every hypothetical target identity return has maximal cyclic
   long-factor complexity. This is arrangement-sensitive translation
   rigidity, not affine positive-girth closure. Source:
-  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/results/root-word-zero-exclusion-results.md).
 
 - **Primitive-block jump contraction (`RWZ-R21`).** — *Proved for full-$D$
   neutral two-generator filters in the positive coprime domain; displayed-row
@@ -6527,7 +7093,7 @@ Source:
   analytic exclusion of the fixed $\mu=1,3$ cell formerly discharged by the
   new target certificate. The theorem is truncation-safe and does not close
   $r=20$, exclude $k=2$, or prove the row. Source:
-  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/results/root-word-zero-exclusion-results.md).
 
 - **Last-cap run barrier and low-generator exclusion (`RWZ-R22`).** —
   *Proved for nonempty proper full-$D$ neutral upper filters contained in
@@ -6547,7 +7113,7 @@ Source:
   decoded full-zero parent to yield a decoded legal child on the displayed
   row. This does not force filter existence, handle $k\ge3$, exclude the
   parent affine identity word, or prove MCC. Source:
-  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/results/root-word-zero-exclusion-results.md).
 
 - **Multi-cap endpoint rigidity and three-generator exclusion (`RWZ-R23`).**
   — *Proved for nonempty proper full-$D$ neutral upper filters in the positive
@@ -6578,7 +7144,7 @@ Source:
   has at least four irredundant generators. This does not force such a
   containment, handle $k\ge4$, exclude the parent identity word, or prove
   MCC. Source:
-  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/results/root-word-zero-exclusion-results.md).
 
 - **Canonical-root containment firewall (`RWZ-R24`).** — *Proved in the
   positive coprime domain; the final survivor interface is displayed-row and
@@ -6604,7 +7170,7 @@ Source:
 
   Rotation multiplicity supplies neither the second necklace nor the required
   canonical-root ballot alignment. Source:
-  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/results/root-word-zero-exclusion-results.md).
 
 - **Positive wrap-quotient chain and near-resonant cut corridors
   (`RWZ-R25`).** — *Proved for every full-$D$ neutral upper filter in the
@@ -6636,7 +7202,7 @@ Source:
   intermediate-residual obstruction but does not exclude rank four: three
   internal odd quotients remain uncontrolled, and the current one-run cap
   forces no large intermediate separator. Source:
-  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/results/root-word-zero-exclusion-results.md).
 
 - **Strict-record ordering of the wrap chain (`RWZ-R26`).** — *Proved for
   every full-$D$ neutral upper filter satisfying `RWZ-R25` on a strict
@@ -6661,7 +7227,7 @@ Source:
   $\lambda_3$. This fixes relative order but not absolute quotient size; by
   itself `RWZ-R26` does not exclude rank four, while `RWZ-R30` does so in the
   narrower decoded strict-record domain. Source:
-  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/results/root-word-zero-exclusion-results.md).
 
 - **One-sided exchange-component zero-sum criterion (`RWZ-R27`).** —
   *Proved as an exact reformulation in the coprime-positive canonical zero
@@ -6693,7 +7259,7 @@ Source:
   This identifies the arrangement-sensitive datum absent from raw collision
   multiplicity and signed mass equality, but does not force a second zero,
   a one-sided zero-sum, containment, row exclusion, or MCC. Source:
-  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/results/root-word-zero-exclusion-results.md).
 
 - **Skew-component integer dissociation and zero-free compression
   (`RWZ-R28`).** — *Proved for arbitrary legal-ideal pairs on a fixed
@@ -6725,7 +7291,7 @@ Source:
   stronger arithmetic-progression floor. The theorem does not force a second
   zero, a one-sided zero-sum, containment, row exclusion, or MCC; it still
   needs an independent lobe-mass upper bound. Source:
-  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/results/root-word-zero-exclusion-results.md).
 
 - **Mechanical entrance localization (`RWZ-R29`).** —
   *`RWZ-R29a`--`RWZ-R29d` are proved in the positive coprime decoded
@@ -6750,7 +7316,7 @@ Source:
   localization theorem, not an exclusion. The one-, two-, and
   three-generator state-free displayed-row exclusions remain proved; the
   stronger state-dependent rank floor is `RWZ-R30`. Source:
-  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/results/root-word-zero-exclusion-results.md).
 
 - **Mechanical rank amplification and contact-state normal form
   (`RWZ-R30`).** — *Proved for supplied decoded positive full-$D$
@@ -6786,7 +7352,7 @@ Source:
   positive correlated structural slack. The theorem does not force a second
   zero or containment, exclude rank at least $23$, empty the endpoint zero
   fiber, or prove MCC. Source:
-  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/results/root-word-zero-exclusion-results.md).
 
 - **Mechanical edit-span dispersion (`RWZ-R31`).** — *Proved on every
   positive coprime row through the localized-factor bound; the absolute
@@ -6814,7 +7380,7 @@ Source:
   bridges have band two. The theorem excludes the small-band family but does
   not control two or more separated edit bands or empty the globally
   dispersed zero population. Source:
-  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/results/root-word-zero-exclusion-results.md).
 
 - **Mechanical absolute-phase path classification (`RWZ-R32`).** — *Proved
   on every positive coprime row.* The inverse-$u$ physical shift changes only
@@ -6834,7 +7400,7 @@ Source:
   $\mathcal B_\ell^{\mathrm{mech}}$ is itself a contiguous perfect
   transversal, so the aggregate clean-start bound is sharp and only absolute
   placement or additional legal structure can strengthen it. Source:
-  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/results/root-word-zero-exclusion-results.md).
 
 - **Displayed-row mechanical path spectrum (`RWZ-R33`).** — *Proved by exact
   Euclidean arithmetic on the displayed row.* At $\ell_0=z+24$, the
@@ -6849,7 +7415,7 @@ Source:
   Covering all but at most one vertex per component requires at least
   $u-25=137{,}528{,}045{,}287$ start phases, with the stronger individually
   anchored occupancies $1$, $6$, and $8$. Source:
-  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/results/root-word-zero-exclusion-results.md).
 
 - **Exact pre-onset rank, multiplier, and binary-seam window (`RWZ-R34`).** —
   *Proved for every full-$D$ neutral upper filter in a coprime legal ideal on
@@ -6862,12 +7428,12 @@ Source:
   the parent-child pair to five explicit nested seam transitions. The result
   does not prove that any transition extends to a full legal pair and does
   not constrain the common absolute endpoint. Source:
-  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/results/root-word-zero-exclusion-results.md).
 
 
 ### Relative-Response Theory
 
-Source: [`relative-response-results.md`](integer-admissibility/relative-response/relative-response-results.md).
+Source: [`relative-response-results.md`](integer-admissibility/relative-response/results/relative-response-results.md).
 Common domain: $n=u+z$, $0<z<u$, $\gcd(u,z)=1$, $D=2^n-3^u>1$;
 legal bridges use the unique maximum-walk root. Relative profiles are
 integer $\mathbf k=L-K$ with $K\le L$ legal. Minimum-state rooting is
@@ -7011,7 +7577,7 @@ u(n)=\max\{u\in\mathbb Z_{\ge0}:2^n-3^u>0\}.
 
 ## 2. Canonical AB-Relative Floor Loss
 
-Source: [`constrained-rho-families-results.md`](integer-admissibility/constrained-rho-families/constrained-rho-families-results.md).
+Source: [`constrained-rho-families-results.md`](integer-admissibility/constrained-rho-families/results/constrained-rho-families-results.md).
 
 Fix $D>0$ in the AB strip. Define
 
@@ -7071,9 +7637,9 @@ L_0=L_u=0.
   L\text{ encodes no nontrivial positive integer cycle}.
   ```
 
-  Source: [`constrained-rho-families-results.md`](integer-admissibility/constrained-rho-families/constrained-rho-families-results.md), CRF-F7.1.
+  Source: [`constrained-rho-families-results.md`](integer-admissibility/constrained-rho-families/results/constrained-rho-families-results.md), CRF-F7.1.
   The manuscript's
-  [`formal-derivation-exclusion.md`](integer-admissibility/manuscript/low-rank-extensions/formal-derivation-exclusion.md)
+  [`formal-derivation-exclusion.md`](integer-admissibility/archive/manuscripts/manuscript/low-rank-extensions/formal-derivation-exclusion.md)
   retains an alternative boundary-character derivation under the canonical
   theorem label.
 
@@ -7669,7 +8235,7 @@ L_0=L_u=0.
   ```
 
   The exact basin test still requires the product with $m_A$. Source:
-  [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md).
+  [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/results/word-floor-exclusion-results.md).
 
 - **Low-height mass identity (WFE-W2).** — *Proved.* For
   $N_h(L)=|\{p:L_p<h\}|$,
@@ -7679,7 +8245,7 @@ L_0=L_u=0.
   ```
 
   Source:
-  [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md).
+  [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/results/word-floor-exclusion-results.md).
 
 - **Exact two-block necklace floor (WFE-W3).** — *Proved.* For
   $w=[1^a0^b1^c0^d]$ with positive block lengths and $u=a+c$,
@@ -7692,7 +8258,7 @@ L_0=L_u=0.
   ```
 
   Source:
-  [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md).
+  [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/results/word-floor-exclusion-results.md).
 
 - **Uniform two-block floor ceiling (WFE-W4).** — *Proved from WFE-W3.* Every
   positive-denominator two-one-run necklace in the AB strip satisfies
@@ -7707,7 +8273,7 @@ L_0=L_u=0.
   Its exact sufficient basin predicate is
   $(1+\sqrt{\Lambda_{n,u}})/(\Lambda_{n,u}-1)<X_{\mathrm{IA}}$.
   Source:
-  [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md).
+  [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/results/word-floor-exclusion-results.md).
 
 - **Cyclic block-count ceiling (WFE-W5).** — *Proved.* If a necklace has $k$
   cyclic one-runs, then
@@ -7722,7 +8288,7 @@ L_0=L_u=0.
   The proof roots after a maximal centered log-multiplier prefix.  For bounded
   $\Lambda_{n,u}$, every $k=o(u)$ family has vanishing relative floor
   $O(k/u)$. Source:
-  [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md).
+  [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/results/word-floor-exclusion-results.md).
 
 - **Few-low-contact bridge ceiling (WFE-W6).** — *Proved from WFE-W1–WFE-W2.* If a legal
   canonical bridge has at most $B$ phases below height $H$, then
@@ -7740,7 +8306,7 @@ L_0=L_u=0.
 
   Its contrapositive forces every higher-floor survivor to have more than
   $B$ low bridge contacts. Source:
-  [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md).
+  [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/results/word-floor-exclusion-results.md).
 
 - **Exact canonical-root Green measure and sharpened dyadic ceiling (WFE-W8).** —
   *Proved from CRF-R36.* At the canonical trough,
@@ -7766,7 +8332,7 @@ L_0=L_u=0.
   ```
 
   This improves WFE-W1's convenient row coefficient by a factor of two. Source:
-  [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md).
+  [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/results/word-floor-exclusion-results.md).
 
 - **Exact weighted low-height localization (WFE-W9).** — *Proved from WFE-W8.* With
   $\mu_0(E)=\sum_{t\in E}\pi_0(t)$ and $E_h=\{t:L_t<h\}$,
@@ -7779,7 +8345,7 @@ L_0=L_u=0.
   Hence a bound $\mu_0(E_H)\le\eta$ gives the exact ceiling
   $m(L)/m_A\le\eta+(1-\eta)2^{-H}$, with a converse weighted-contact lower
   bound for every high-score survivor. Source:
-  [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md).
+  [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/results/word-floor-exclusion-results.md).
 
 - **Plateau compression and block-to-dyadic bridge (WFE-W10).** — *Proved.* If
   $k=|\{t:\gamma_t>0\}|$ is the cyclic one-run count, then the exact weighted root
@@ -7791,7 +8357,7 @@ L_0=L_u=0.
 
   Thus bounded or sublinear block count automatically implies the
   corresponding dyadic-mass bound. Source:
-  [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md).
+  [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/results/word-floor-exclusion-results.md).
 
 - **Knight one-defect reverse-root residual (CRF-R37).** — *Proved from Knight's
   exact cancellation and CRF-R34.* In a coprime row, let $q=u^{-1}\pmod n$ be the
@@ -8042,7 +8608,7 @@ L_0=L_u=0.
 
 ### 3.1 Parity cylinders and closure gaps
 
-Source: [`closure-gap-results.md`](integer-admissibility/wall-unification/closure-gap-results.md).
+Source: [`closure-gap-results.md`](integer-admissibility/wall-unification/results/closure-gap-results.md).
 
 - **Finite Parity-Cylinder Theorem.** — *Proved.* For each
   $w\in\{0,1\}^n$, there is a unique $R(w)\in[0,2^n)$ such that every
@@ -8081,7 +8647,7 @@ Source: [`closure-gap-results.md`](integer-admissibility/wall-unification/closur
 ### 3.1a Wall-unification results
 
 Source:
-[`wall-unification-results.md`](integer-admissibility/wall-unification/wall-unification-results.md).
+[`wall-unification-results.md`](integer-admissibility/wall-unification/results/wall-unification-results.md).
 
 - **Universal integral-lift gap (WU-R1).** — *Proved.* With
   $\upsilon_j=-g_j/2$, every nonintegral positive fixed profile satisfies
@@ -8432,7 +8998,7 @@ Source:
 ### 3.1b Reciprocal-band and local-norm results
 
 Canonical source:
-[`reciprocal-band-norm-results.md`](integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md).
+[`reciprocal-band-norm-results.md`](integer-admissibility/reciprocal-band-norm/results/reciprocal-band-norm-results.md).
 
 - **All-root reciprocal-cut band (RBN-R1).** — *Proved for hypothetical
   positive integer cycles in positive-$D$ rows.*  With
@@ -8697,7 +9263,7 @@ Canonical source:
 ### 3.1c Central bridge results
 
 Canonical source:
-[`central-bridge-results.md`](integer-admissibility/central-bridge/central-bridge-results.md).
+[`central-bridge-results.md`](integer-admissibility/central-bridge/results/central-bridge-results.md).
 
 - **Singleton counterfamily to the universal loss bounds (CBR-R1).** —
   *Proved.*  For every $u\ge4$, the coprime positive-$D$ row
@@ -8955,9 +9521,9 @@ Canonical source:
 ### 3.2 Triangular address and shadow
 
 Canonical source:
-[`selector-phase-results.md`](integer-admissibility/selector-phase/selector-phase-results.md).
+[`selector-phase-results.md`](integer-admissibility/selector-phase/results/selector-phase-results.md).
 Historical derivation source:
-[`proof-outline-v4.md`](integer-admissibility/selector-phase/proof-outline-v4.md).
+[`proof-outline-v4.md`](integer-admissibility/selector-phase/proofs/proof-outline-v4.md).
 
 Let $R=\sum_{t=0}^{n-1}\ell_t2^t$ be the least parity-cylinder residue of a
 rooted word $w$, let $R^{<t}=\sum_{j<t}\ell_j2^j$, and put
@@ -9059,7 +9625,7 @@ where $A_t^{\mathrm{pref}}$ is defined by
 
 ## 4. Sturmian Cylinder Theorems
 
-Source: [`abc-layer1-results.md`](integer-admissibility/abc/layer1/abc-layer1-results.md).
+Source: [`abc-layer1-results.md`](integer-admissibility/abc/layer1/results/abc-layer1-results.md).
 
 Put $r=n/u$, $s=r-1$, and suppose $1<r<2$. Define the mechanical support-gap
 word and phase by
@@ -9171,7 +9737,7 @@ d_j=jn-\nu_ju\in[0,u).
 
 ## 5. Parent-Anchor Endpoint Arithmetic
 
-Source: [`abc-layer2-results.md`](integer-admissibility/abc/layer2/abc-layer2-results.md).
+Source: [`abc-layer2-results.md`](integer-admissibility/abc/layer2/results/abc-layer2-results.md).
 
 Let $c=(c_0,\ldots,c_{m-1})\in\{0,1\}^m$ be a cyclic balanced skeleton with
 $k=\sum_i c_i$ and $\alpha=k/m$. Put
@@ -9481,7 +10047,7 @@ Source: [`cycle-bounds-results.md`](cycle-bounds/cycle-bounds-results.md), Part 
 
 ### 9.3 Canonical constrained-$\rho$ foundations and certificates
 
-Source: [`constrained-rho-families-results.md`](integer-admissibility/constrained-rho-families/constrained-rho-families-results.md).
+Source: [`constrained-rho-families-results.md`](integer-admissibility/constrained-rho-families/results/constrained-rho-families-results.md).
 
 | Canonical name | Exact statement or proof status |
 |---|---|
@@ -9494,7 +10060,7 @@ Source: [`constrained-rho-families-results.md`](integer-admissibility/constraine
 
 ### 9.4 ABC Layer 0
 
-Source: [`abc-layer0-results.md`](integer-admissibility/abc/layer0/abc-layer0-results.md).
+Source: [`abc-layer0-results.md`](integer-admissibility/abc/layer0/results/abc-layer0-results.md).
 
 | Canonical name | Exact statement | Proof status |
 |---|---|---|
@@ -9504,7 +10070,7 @@ Source: [`abc-layer0-results.md`](integer-admissibility/abc/layer0/abc-layer0-re
 
 ### 9.5 ABC Layer 1 results not separately stated above
 
-Source: [`abc-layer1-results.md`](integer-admissibility/abc/layer1/abc-layer1-results.md).
+Source: [`abc-layer1-results.md`](integer-admissibility/abc/layer1/results/abc-layer1-results.md).
 
 | Canonical name | Exact statement | Proof status |
 |---|---|---|
@@ -9516,7 +10082,7 @@ Source: [`abc-layer1-results.md`](integer-admissibility/abc/layer1/abc-layer1-re
 
 ### 9.6 ABC Layer 2 algebra and endpoint chain
 
-Source: [`abc-layer2-results.md`](integer-admissibility/abc/layer2/abc-layer2-results.md).
+Source: [`abc-layer2-results.md`](integer-admissibility/abc/layer2/results/abc-layer2-results.md).
 
 | Canonical name | Proof status |
 |---|---|
@@ -9559,7 +10125,7 @@ table.
 
 ### 9.7 Formal AB-mechanical proof-label crosswalk
 
-Source: [`ab-obstruction-proof-full.md`](integer-admissibility/ab-mechanical-obstruction-proof/ab-obstruction-proof-full.md).
+Source: [`ab-obstruction-proof-full.md`](integer-admissibility/ab-mechanical-obstruction-proof/proofs/ab-obstruction-proof-full.md).
 
 These formal labels restate results indexed in §§1, 4, 5, and 9.4–9.6; they
 are listed to preserve proof-chain name coverage without duplicating their
@@ -9586,16 +10152,16 @@ citation targets; historical labels remain aliases there.
 
 | Canonical codes | Contents | Proof status | Source |
 |---|---|---|---|
-| SP-R1--SP-R5 | Triangular address, zero-tail itinerary, suffix singleton, affine suffix, global shadow and lift | Proved | [`selector-phase-results.md`](integer-admissibility/selector-phase/selector-phase-results.md) |
-| SP-R6--SP-R9 | Stability-cell fence, pullback fence, witness damage, explicit linear-cap low-entry supply | Proved in their stated scopes | [`selector-phase-results.md`](integer-admissibility/selector-phase/selector-phase-results.md) |
-| SP-R10--SP-R12 | Exact branch partition, same-branch cancellation, local shifted-margin/no-shield lemma with explicit internal transition tables | Proved as routing/local results; SP-R12 excludes singleton suffixes and gives no global D3/L5B lift | [`selector-phase-results.md`](integer-admissibility/selector-phase/selector-phase-results.md) |
-| SP-R13--SP-R23 | Selector alignment and floor-phase normal forms, Beatty/Christoffel/Hensel/ray/logarithm reductions, LD/$M$ sufficient exclusion | Proved in their displayed domains; SP-R20 is an intrinsic shifted-deficit congruence lemma, and SP-R22 requires $m\ge3$ and subgroup membership | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/selector-phase-arithmetic-results.md) |
-| SP-R24--SP-R27 | Signed-window, terminal decomposition, exact carry transition, boundary-pair localization and suffix forcing | Proved under the recorded terminal hypotheses; signed-window use requires $L-1<2^{m-1}$ | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/selector-phase-arithmetic-results.md) |
-| SP-R28--SP-R29 | Symbolic descent and terminal-boundary exclusion | Computer-assisted proved only for the certified observed-factor language on the 19 certified positive-$D$ canonical convergent rows with $4\le n\le10000$ | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/selector-phase-arithmetic-results.md) |
-| SP-R30--SP-R31 | Transport collapse, primary-floor D1, harmless ties | Proved for the exact $h_p=0$ primary phase; finite floor gate external | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/selector-phase-arithmetic-results.md) |
-| SP-R32--SP-R34 | Cap contact-height identity, singleton-range branch, P-side interval equivalence | Proved in their stated one-window/transport scopes | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/selector-phase-arithmetic-results.md) |
-| SP-R35--SP-R37 | Two-contact cancellation, negative-reset exit, positive-reset shield | Identity/local or conditional as stated; routing the latter two to global exclusion remains open | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/selector-phase-arithmetic-results.md) |
-| SP-N1 | Corrected floor-phase valuation: $X$ is odd and the historical $v_2(X)=1$ claim is false | Falsified historical claim; corrected result proved | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/selector-phase-arithmetic-results.md) |
+| SP-R1--SP-R5 | Triangular address, zero-tail itinerary, suffix singleton, affine suffix, global shadow and lift | Proved | [`selector-phase-results.md`](integer-admissibility/selector-phase/results/selector-phase-results.md) |
+| SP-R6--SP-R9 | Stability-cell fence, pullback fence, witness damage, explicit linear-cap low-entry supply | Proved in their stated scopes | [`selector-phase-results.md`](integer-admissibility/selector-phase/results/selector-phase-results.md) |
+| SP-R10--SP-R12 | Exact branch partition, same-branch cancellation, local shifted-margin/no-shield lemma with explicit internal transition tables | Proved as routing/local results; SP-R12 excludes singleton suffixes and gives no global D3/L5B lift | [`selector-phase-results.md`](integer-admissibility/selector-phase/results/selector-phase-results.md) |
+| SP-R13--SP-R23 | Selector alignment and floor-phase normal forms, Beatty/Christoffel/Hensel/ray/logarithm reductions, LD/$M$ sufficient exclusion | Proved in their displayed domains; SP-R20 is an intrinsic shifted-deficit congruence lemma, and SP-R22 requires $m\ge3$ and subgroup membership | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/results/selector-phase-arithmetic-results.md) |
+| SP-R24--SP-R27 | Signed-window, terminal decomposition, exact carry transition, boundary-pair localization and suffix forcing | Proved under the recorded terminal hypotheses; signed-window use requires $L-1<2^{m-1}$ | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/results/selector-phase-arithmetic-results.md) |
+| SP-R28--SP-R29 | Symbolic descent and terminal-boundary exclusion | Computer-assisted proved only for the certified observed-factor language on the 19 certified positive-$D$ canonical convergent rows with $4\le n\le10000$ | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/results/selector-phase-arithmetic-results.md) |
+| SP-R30--SP-R31 | Transport collapse, primary-floor D1, harmless ties | Proved for the exact $h_p=0$ primary phase; finite floor gate external | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/results/selector-phase-arithmetic-results.md) |
+| SP-R32--SP-R34 | Cap contact-height identity, singleton-range branch, P-side interval equivalence | Proved in their stated one-window/transport scopes | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/results/selector-phase-arithmetic-results.md) |
+| SP-R35--SP-R37 | Two-contact cancellation, negative-reset exit, positive-reset shield | Identity/local or conditional as stated; routing the latter two to global exclusion remains open | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/results/selector-phase-arithmetic-results.md) |
+| SP-N1 | Corrected floor-phase valuation: $X$ is odd and the historical $v_2(X)=1$ claim is false | Falsified historical claim; corrected result proved | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/results/selector-phase-arithmetic-results.md) |
 
 The earlier table overstated D3.5 and the reduced-gap criterion as proved.
 Their source still contains explicit proof obligations, so the canonical audit

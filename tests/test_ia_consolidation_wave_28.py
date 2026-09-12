@@ -2,6 +2,8 @@ import csv
 import re
 from pathlib import Path
 
+from tools.ia_layout import resolve_path
+
 from tools.build_ia_consolidation_crosswalk import ALLOWED_DISPOSITIONS
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -34,5 +36,5 @@ def test_wave_28_has_exact_run_skeleton_population() -> None:
     assert by_result["L2-R21"]["canonical_target"] == "conjecture:IA-CJ2"
     for row in rows:
         assert row["source_anchor"] in _anchors(
-            (ROOT / row["source_path"]).read_text(encoding="utf-8")
+            (resolve_path(ROOT / row["source_path"])).read_text(encoding="utf-8")
         )

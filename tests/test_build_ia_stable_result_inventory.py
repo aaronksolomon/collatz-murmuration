@@ -59,7 +59,7 @@ def test_frozen_inventory_matches_generator_and_has_unique_theorem_labels() -> N
         baseline_commit=BASELINE,
         disposed=disposed,
     )
-    with (WORKSPACE / "stable-result-inventory.csv").open(newline="", encoding="utf-8") as handle:
+    with (WORKSPACE / "reference/stable-result-inventory.csv").open(newline="", encoding="utf-8") as handle:
         frozen = list(csv.DictReader(handle))
 
     assert [row.inventory_key for row in generated] == [row["inventory_key"] for row in frozen]

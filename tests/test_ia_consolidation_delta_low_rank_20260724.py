@@ -2,6 +2,8 @@ import csv
 import re
 from pathlib import Path
 
+from tools.ia_layout import resolve_path
+
 ROOT = Path(__file__).resolve().parents[1]
 WORKSPACE = ROOT / (
     "docs/research/integer-admissibility/canonical-results-consolidation/"
@@ -35,5 +37,5 @@ def test_low_rank_delta_uses_existing_canonical_families() -> None:
     } == {"family:sparse-cap-complexity-exclusion"}
     for row in rows:
         assert row["source_anchor"] in _anchors(
-            (ROOT / row["source_path"]).read_text(encoding="utf-8")
+            (resolve_path(ROOT / row["source_path"])).read_text(encoding="utf-8")
         )

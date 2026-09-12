@@ -50,7 +50,7 @@ For an external convergence verification, let $X_{\mathrm{known}}$ denote a thre
 
    reaches $\{1,2\}$.
 
-The exact source locators and convention checks are recorded in the reviewed [literature matrix](../../manuscript-v2/literature-matrix.md).
+The exact source locators and convention checks are recorded in the reviewed [literature matrix](../../archive/manuscripts/manuscript-v2/literature-matrix.md).
 
 ## IA-R9.0 — Hercher–Bařina Positive-Cycle Length Bound
 
@@ -102,4 +102,4 @@ IA-R9.0 is an externally imported global cycle-length bound. It is not derived f
 |---|---|---|
 | `IA-R9.0` | [CB-R11](../../../cycle-bounds/cycle-bounds-results.md#cb-r11--hercherbarina-combined-lower-bound) | Hercher's odd-member lower bound under the verified-convergence premise, Bařina's published verification supplying that premise, and the positive-$D$ conversion to total parity length |
 
-CB-R10's weaker total-length bound is numerically subsumed by IA-R9.0 and remains in the provenance crosswalk rather than receiving a second IA-R9 code. The source files and [`ia-canonical-results.md`](../../ia-canonical-results.md) remain unchanged for side-by-side comparison.
+CB-R10's weaker total-length bound is numerically subsumed by IA-R9.0 and remains in the provenance crosswalk rather than receiving a second IA-R9 code. The source files and [`ia-canonical-results.md`](../../results/ia-canonical-results.md) remain unchanged for side-by-side comparison.

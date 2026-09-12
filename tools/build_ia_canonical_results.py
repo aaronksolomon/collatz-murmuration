@@ -37,7 +37,7 @@ Status: complete proved nine-family canonical consolidation through the
 frozen 311-result survey and named 2026-07-24 low-rank delta
 
 This file follows
-[`results-file-standard.md`](../results-file-standard.md). It contains the
+[`results-file-standard.md`](../../results-file-standard.md). It contains the
 dependency-ordered `IA-R1`--`IA-R9` theorem families with exact hypotheses,
 derivations, and mathematical boundaries. Only proved, imported-proved, and
 computer-assisted-proved statements are admitted. Unproved positive claims
@@ -58,7 +58,7 @@ to this frozen nine-family consolidation.
 
 Direction-shaping negative, closed, and reusable historical statements are
 canonicalized separately in
-[`ia-canonical-historical-results.md`](./ia-canonical-historical-results.md).
+[`ia-canonical-historical-results.md`](ia-canonical-historical-results.md).
 Historical origin is provenance metadata rather than a theorem-admission
 decision.
 """
@@ -169,8 +169,8 @@ def default_paths(repo_root: Path) -> dict[str, Path]:
     workspace = ia_root / "canonical-results-consolidation"
     return {
         "family_dir": workspace / "family-drafts",
-        "numbering": workspace / "canonical-live-numbering.csv",
-        "output": ia_root / "ia-canonical-results.md",
+        "numbering": workspace / "reference/canonical-live-numbering.csv",
+        "output": ia_root / "results/ia-canonical-results.md",
     }
 
 

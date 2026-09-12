@@ -19,17 +19,17 @@ from tools.unwrap_markdown import unwrap_markdown
 ROOT = Path(__file__).resolve().parents[1]
 IA_ROOT = ROOT / "docs" / "research" / "integer-admissibility"
 WORKSPACE = IA_ROOT / "canonical-results-consolidation"
-CSV_OUTPUT = WORKSPACE / "canonical-historical-classification.csv"
-MARKDOWN_OUTPUT = WORKSPACE / "canonical-historical-classification.md"
-CANONICAL_RESULTS = IA_ROOT / "ia-canonical-historical-results.md"
+CSV_OUTPUT = WORKSPACE / "reference/canonical-historical-classification.csv"
+MARKDOWN_OUTPUT = WORKSPACE / "reference/canonical-historical-classification.md"
+CANONICAL_RESULTS = IA_ROOT / "results/ia-canonical-historical-results.md"
 
 
 def _rows():
     return build_rows(
-        csv_rows(WORKSPACE / "stable-result-inventory.csv"),
-        csv_rows(WORKSPACE / "canonical-child-topology.csv"),
-        parse_crosswalk(WORKSPACE / "canonical-provenance-crosswalk.md"),
-        source_historical_codes(WORKSPACE / "canonical-source-historical-codes.csv"),
+        csv_rows(WORKSPACE / "reference/stable-result-inventory.csv"),
+        csv_rows(WORKSPACE / "reference/canonical-child-topology.csv"),
+        parse_crosswalk(WORKSPACE / "reference/canonical-provenance-crosswalk.md"),
+        source_historical_codes(WORKSPACE / "reference/canonical-source-historical-codes.csv"),
     )
 
 

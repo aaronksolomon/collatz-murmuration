@@ -18,12 +18,12 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).parent.parent
-OUTPUT_DIR = ROOT / "docs" / "research" / "integer-admissibility" / "manuscript-v5" / "new-introduction-v2"
+OUTPUT_DIR = ROOT / "docs/research/integer-admissibility/manuscript-v5/source/new-introduction-v2"
 BRIDGE_OUTPUT = OUTPUT_DIR / "fig01_canonical_bridge.png"
 BOUNDARY_OUTPUT = OUTPUT_DIR / "fig02_profile_boundary.png"
 ZENODO_OUTPUT_DIR = ROOT / "output" / "zenodo"
 ZENODO_BOUNDARY_OUTPUT = ZENODO_OUTPUT_DIR / "profile-boundary-1000.png"
-RELEASE_METADATA = ROOT / "docs" / "research" / "integer-admissibility" / "manuscript-v5" / "release.json"
+RELEASE_METADATA = ROOT / "docs/research/integer-admissibility/manuscript-v5/release/release.json"
 
 N = 8
 U = 5

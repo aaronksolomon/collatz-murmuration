@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 WORKSPACE = ROOT / "docs" / "research" / "integer-admissibility" / "manuscript-v5"
-CANONICAL = WORKSPACE / "manuscript-review.md"
+CANONICAL = WORKSPACE / "source/manuscript-review.md"
 RECONSTRUCTION = ROOT / "tmp" / "ia-v5-reassembled.md"
 
 
@@ -48,7 +48,7 @@ CANONICAL_HEADINGS = (
 
 def manuscript_part(source: SourcePart) -> str:
     """Extract manuscript text beginning at the selected heading."""
-    path = WORKSPACE / source.filename
+    path = WORKSPACE / "archive/assembly" / source.filename
     text = path.read_text(encoding="utf-8")
     marker = f"{source.start_heading}\n"
     if marker not in text:

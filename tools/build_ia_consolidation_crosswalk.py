@@ -9,6 +9,11 @@ from collections import defaultdict
 from dataclasses import dataclass
 from pathlib import Path
 
+try:
+    from tools.ia_layout import resolve_path
+except ModuleNotFoundError:  # Direct execution from tools/.
+    from ia_layout import resolve_path
+
 REQUIRED_FIELDS = (
     "source_result",
     "source_path",
@@ -116,7 +121,7 @@ def load_dispositions(path: Path, *, repo_root: Path, require_pilot_coverage: bo
             raise ValueError(f"invalid disposition for {row.source_result}: {row.canonical_disposition}")
         if row.canonical_target not in {*TARGETS, "none"}:
             raise ValueError(f"invalid canonical target for {row.source_result}: {row.canonical_target}")
-        source = repo_root / row.source_path
+        source = resolve_path(repo_root / row.source_path, repo_root)
         if not source.is_file():
             raise FileNotFoundError(f"missing source path for {row.source_result}: {source}")
         if row.source_result not in source.read_text(encoding="utf-8"):

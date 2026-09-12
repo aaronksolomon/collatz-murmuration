@@ -4,7 +4,7 @@ Date: 2026-07-26
 
 Status: comparison-audited canonical-family draft; source files and monolithic canonical file remain unchanged
 
-This file follows [`results-file-standard.md`](../../../results-file-standard.md), including its stable-label, status, scope, derivation, and reusable-named-subresult rules. It is the contained canonical draft for the `IA-R6` family and uses [`ia-canonical-symbol-glossary.md`](../../ia-canonical-symbol-glossary.md).
+This file follows [`results-file-standard.md`](../../../results-file-standard.md), including its stable-label, status, scope, derivation, and reusable-named-subresult rules. It is the contained canonical draft for the `IA-R6` family and uses [`ia-canonical-symbol-glossary.md`](../../reference/ia-canonical-symbol-glossary.md).
 
 ## Definitions And Scope
 
@@ -1649,13 +1649,13 @@ unit, but it does not merge the hypotheses of its branches:
 
 | Canonical result | Governing source | Exact role |
 |---|---|---|
-| IA-R6.1--IA-R6.4 | [CBR-R10](../../central-bridge/central-bridge-results.md#cbr-r10--knight-chord-determinants-and-prime-resonance) | Coprime chord determinants and full prime-power resonance |
-| IA-R6.5--IA-R6.9a | [CBR-R11](../../central-bridge/central-bridge-results.md#cbr-r11--rational-chord-blocks-and-all-chord-octave-discrepancy) | Positive rational inverse-boundary geometry and all-chord discrepancy |
-| IA-R6.10--IA-R6.14a | [CBR-R12](../../central-bridge/central-bridge-results.md#cbr-r12--rank-one-span-obstruction-and-partial-depth-rigidity) | Contracted rank-one kernels, distinguished depth, and scalar integrality |
-| IA-R6.15--IA-R6.19 | [CBR-R15](../../central-bridge/central-bridge-results.md#cbr-r15--exact-chord-order-and-low-cardinality-coset-criteria) | Exact Knight order and one-/two-chord coset criteria |
-| IA-R6.20 | [RBN-R3](../../reciprocal-band-norm/reciprocal-band-norm-results.md#4-rbn-r3--tame-distinguished-root-norm-decomposition) | Tame distinguished/off-distinguished norm decomposition |
-| IA-R6.21 | [RBN-R5](../../reciprocal-band-norm/reciprocal-band-norm-results.md#6-rbn-r5--all-prime-diagonaloff-diagonal-decomposition-and-degree-budget) | All-prime factor split and tame degree budget |
-| IA-R6.22 | [RBN-R6](../../reciprocal-band-norm/reciprocal-band-norm-results.md#7-rbn-r6--modulus-prime-linear-factor-and-row-gate-vacuity) | Negative boundary for unmodified least-factor row gates |
+| IA-R6.1--IA-R6.4 | [CBR-R10](../../central-bridge/results/central-bridge-results.md#cbr-r10--knight-chord-determinants-and-prime-resonance) | Coprime chord determinants and full prime-power resonance |
+| IA-R6.5--IA-R6.9a | [CBR-R11](../../central-bridge/results/central-bridge-results.md#cbr-r11--rational-chord-blocks-and-all-chord-octave-discrepancy) | Positive rational inverse-boundary geometry and all-chord discrepancy |
+| IA-R6.10--IA-R6.14a | [CBR-R12](../../central-bridge/results/central-bridge-results.md#cbr-r12--rank-one-span-obstruction-and-partial-depth-rigidity) | Contracted rank-one kernels, distinguished depth, and scalar integrality |
+| IA-R6.15--IA-R6.19 | [CBR-R15](../../central-bridge/results/central-bridge-results.md#cbr-r15--exact-chord-order-and-low-cardinality-coset-criteria) | Exact Knight order and one-/two-chord coset criteria |
+| IA-R6.20 | [RBN-R3](../../reciprocal-band-norm/results/reciprocal-band-norm-results.md#4-rbn-r3--tame-distinguished-root-norm-decomposition) | Tame distinguished/off-distinguished norm decomposition |
+| IA-R6.21 | [RBN-R5](../../reciprocal-band-norm/results/reciprocal-band-norm-results.md#6-rbn-r5--all-prime-diagonaloff-diagonal-decomposition-and-degree-budget) | All-prime factor split and tame degree budget |
+| IA-R6.22 | [RBN-R6](../../reciprocal-band-norm/results/reciprocal-band-norm-results.md#7-rbn-r6--modulus-prime-linear-factor-and-row-gate-vacuity) | Negative boundary for unmodified least-factor row gates |
 
 The master also imports the exact repayment Green identity and distinguished
 depth from the RBN-R7 family, the bridge boundary and odd-integral recovery

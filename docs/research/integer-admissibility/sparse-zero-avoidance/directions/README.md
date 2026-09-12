@@ -9,7 +9,7 @@ This folder separates current strategy from historical direction epochs.
 - `sza-old-directions.md` preserves historical material extracted from the
   pre-sequential mixed directions document. It is not itself an active epoch.
 - The stable pointer is
-  [`../sparse-zero-avoidance-directions.md`](../sparse-zero-avoidance-directions.md).
+  [`../sparse-zero-avoidance-directions.md`](sparse-zero-avoidance-directions.md).
 
 Current closure epoch: [`sza-directions-04.md`](./sza-directions-04.md).  
 Frozen predecessors: [`sza-directions-03.md`](./sza-directions-03.md),

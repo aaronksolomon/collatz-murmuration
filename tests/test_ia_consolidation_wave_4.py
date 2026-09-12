@@ -2,6 +2,8 @@ import csv
 import re
 from pathlib import Path
 
+from tools.ia_layout import resolve_path
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / (
     "docs/research/integer-admissibility/canonical-results-consolidation/archive/process-through-2026-07-27/"
@@ -27,7 +29,7 @@ def test_wave_4_has_exact_non_coprime_crf_coverage() -> None:
     assert {row["canonical_target"] for row in rows} == {"IA-R3"}
 
     for row in rows:
-        source = ROOT / row["source_path"]
+        source = resolve_path(ROOT / row["source_path"])
         text = source.read_text(encoding="utf-8")
         assert row["source_anchor"] in _anchors(text)
         assert row["relation_proof"]
@@ -39,7 +41,7 @@ def test_wave_4_has_exact_non_coprime_crf_coverage() -> None:
 
 def test_wave_4_is_absorbed_into_ia_r3_and_resolves_crf_r49() -> None:
     canonical = (
-        ROOT / "docs/research/integer-admissibility/ia-canonical-results.md"
+        ROOT / "docs/research/integer-admissibility/results/ia-canonical-results.md"
     ).read_text(encoding="utf-8")
     tags = set(re.findall(r"\\tag\{(IA-R3\.[^}]+)\}", canonical))
     assert {f"IA-R3.{index}" for index in range(29, 34)} <= tags

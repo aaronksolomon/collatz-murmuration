@@ -9,12 +9,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 STATE_DIR = ROOT / "docs/research/integer-admissibility/state-packets"
-PACKET_10 = STATE_DIR / "ia-state-packet-10.md"
-PACKET_11 = STATE_DIR / "ia-state-packet-11.md"
+PACKET_10 = STATE_DIR / "archive/packet-10/ia-state-packet-10.md"
+PACKET_11 = STATE_DIR / "archive/packet-11/ia-state-packet-11.md"
 APS_RESULTS = (
-    ROOT / "docs/research/integer-admissibility/adversarial-pseudocycle" / "adversarial-pseudocycle-results.md"
+    ROOT / "docs/research/integer-admissibility/adversarial-pseudocycle/results/adversarial-pseudocycle-results.md"
 )
-SZA_RESULTS = ROOT / "docs/research/integer-admissibility/sparse-zero-avoidance" / "sparse-zero-avoidance-results.md"
+SZA_RESULTS = ROOT / "docs/research/integer-admissibility/sparse-zero-avoidance/results/sparse-zero-avoidance-results.md"
 PACKET_10_SHA256 = "702a48ee1ac8e84d8d9d20481f71bee55ab4ff497ddcbcba696b6690c8bab6a1"
 
 

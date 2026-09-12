@@ -7,10 +7,10 @@ ROOT = Path(__file__).resolve().parents[1]
 IA = ROOT / "docs" / "research" / "integer-admissibility"
 WORKSPACE = IA / "canonical-results-consolidation"
 PROCESS_ARCHIVE = WORKSPACE / "archive" / "process-through-2026-07-27"
-GLOSSARY = IA / "ia-canonical-symbol-glossary.md"
+GLOSSARY = IA / "reference/ia-canonical-symbol-glossary.md"
 HISTORICAL_GLOSSARY = ROOT / "docs" / "research" / "symbol-glossary.md"
-RESULTS = IA / "ia-canonical-results.md"
-PACKET_10 = IA / "state-packets" / "ia-state-packet-10.md"
+RESULTS = IA / "results/ia-canonical-results.md"
+PACKET_10 = IA / "state-packets/archive/packet-10/ia-state-packet-10.md"
 
 
 def test_glossary_covers_live_symbol_architecture() -> None:
@@ -94,13 +94,13 @@ def test_post_integration_shared_symbols_are_registered() -> None:
 
 def test_post_integration_results_avoid_retired_shared_aliases() -> None:
     current_files = (
-        IA / "negative-determinant-cycles" / "negative-determinant-cycles-results.md",
-        IA / "cap-tower-first-return" / "cap-tower-first-return-results.md",
-        IA / "signed-descent-polygon" / "signed-descent-polygon-results.md",
-        IA / "signed-descent-noncoprime" / "signed-descent-noncoprime-results.md",
-        IA / "order-apery-carry" / "order-apery-carry-results.md",
-        IA / "green-envelope-shadowing" / "green-envelope-shadowing-results.md",
-        IA / "adversarial-pseudocycle" / "adversarial-pseudocycle-results.md",
+        IA / "negative-determinant-cycles/results/negative-determinant-cycles-results.md",
+        IA / "cap-tower-first-return/results/cap-tower-first-return-results.md",
+        IA / "signed-descent-polygon/results/signed-descent-polygon-results.md",
+        IA / "signed-descent-noncoprime/results/signed-descent-noncoprime-results.md",
+        IA / "order-apery-carry/results/order-apery-carry-results.md",
+        IA / "green-envelope-shadowing/results/green-envelope-shadowing-results.md",
+        IA / "adversarial-pseudocycle/results/adversarial-pseudocycle-results.md",
     )
     retired = (
         r"D_0",

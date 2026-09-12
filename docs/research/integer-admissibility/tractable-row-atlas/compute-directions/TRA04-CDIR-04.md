@@ -2,7 +2,8 @@
 
 Date: 2026-09-07
 
-Status: active local design under [TRA-04](../directions/tra-directions-04.md).
+Status: frozen; superseded by [TRA05-CDIR-05](./TRA05-CDIR-05.md).
+Original design under [TRA-04](../directions/tra-directions-04.md).
 Supersedes [TRA03-CDIR-03](./TRA03-CDIR-03.md). No implementation, numerical
 run or external submission is authorized by this document.
 

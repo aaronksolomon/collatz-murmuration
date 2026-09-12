@@ -6,7 +6,7 @@ current RLL proof program in
 [`rho-ll-directions.md`](../rho-local-ladder/rho-ll-directions.md).
 
 The canonical broader IA synthesis is
-[`../integer-admissibility/integer-admissibility-directions.md`](../integer-admissibility/integer-admissibility-directions.md).
+[`../integer-admissibility/integer-admissibility-directions.md`](../integer-admissibility/directions/integer-admissibility-directions.md).
 
 The goal is not to claim that the local-ladder theorem by itself excludes
 cycles.  The goal is to preserve the structural ideas that may transfer:

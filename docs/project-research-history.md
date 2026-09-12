@@ -93,7 +93,7 @@ context and the author's account of AI use are preserved separately in
 
 - **July 2026 — current manuscript and independent comparison.** The project
   developed the bridge--boundary--factorization manuscript now summarized in
-  [`research-synopsis.md`](research/integer-admissibility/manuscript-v4/research-synopsis.md).
+  [`research-synopsis.md`](research/integer-admissibility/archive/manuscripts/manuscript-v4/research-synopsis.md).
   The same fixed-row extremal phenomenon is stated independently, in broader
   combinatorial scope, in Theorem 7.3 of the July 24, 2026 arXiv preprint by
   Carlos Fernández and Santiago Ibáñez. This comparison should be described

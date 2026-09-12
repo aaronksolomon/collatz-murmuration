@@ -11,6 +11,13 @@ from collections import Counter
 from dataclasses import asdict, dataclass
 from pathlib import Path
 
+try:
+    from tools.ia_layout import ROOT as LAYOUT_ROOT
+    from tools.ia_layout import relocate_markdown, resolve_path
+except ModuleNotFoundError:  # Direct execution from tools/.
+    from ia_layout import ROOT as LAYOUT_ROOT
+    from ia_layout import relocate_markdown, resolve_path
+
 FIELDS = (
     "source_result",
     "provenance_family",
@@ -510,16 +517,17 @@ def render_markdown(rows: list[TranslationRow]) -> str:
             "",
         ]
     )
-    return "\n".join(lines)
+    original = LAYOUT_ROOT / "docs/research/integer-admissibility/canonical-results-consolidation/canonical-historical-symbol-translation.md"
+    return relocate_markdown("\n".join(lines), original, resolve_path(original))
 
 
 def default_paths(repo_root: Path) -> dict[str, Path]:
     """Return repository-default input and output paths."""
     workspace = repo_root / "docs" / "research" / "integer-admissibility" / "canonical-results-consolidation"
     return {
-        "classification": workspace / "canonical-historical-classification.csv",
-        "csv_output": workspace / "canonical-historical-symbol-translation.csv",
-        "markdown_output": workspace / "canonical-historical-symbol-translation.md",
+        "classification": workspace / "reference/canonical-historical-classification.csv",
+        "csv_output": workspace / "reference/canonical-historical-symbol-translation.csv",
+        "markdown_output": workspace / "reference/canonical-historical-symbol-translation.md",
     }
 
 

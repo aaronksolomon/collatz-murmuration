@@ -9,6 +9,13 @@ from collections import Counter, defaultdict
 from dataclasses import dataclass, replace
 from pathlib import Path
 
+try:
+    from tools.ia_layout import ROOT as LAYOUT_ROOT
+    from tools.ia_layout import relocate_markdown, resolve_path
+except ModuleNotFoundError:  # Direct execution from tools/.
+    from ia_layout import ROOT as LAYOUT_ROOT
+    from ia_layout import relocate_markdown, resolve_path
+
 PROMOTION_CLASS = {
     "Equivalent realization": "absorbed",
     "Corollary": "corollary",
@@ -79,7 +86,7 @@ def _load_dispositions(workspace: Path, repo_root: Path) -> list[Row]:
                 disposition = source["canonical_disposition"]
                 if disposition not in PROMOTION_CLASS:
                     raise ValueError(f"invalid disposition for {source['source_result']}: {disposition}")
-                source_path = repo_root / source["source_path"]
+                source_path = resolve_path(repo_root / source["source_path"], repo_root)
                 if not source_path.is_file():
                     raise FileNotFoundError(source_path)
                 rows.append(
@@ -116,7 +123,7 @@ def load_workspace(workspace: Path, repo_root: Path) -> tuple[Row, ...]:
         row["source_result"]: row
         for row in _csv_rows(process_archive / "independent-result-attachment-decisions.csv")
     }
-    children = {row["source_result"]: row for row in _csv_rows(workspace / "canonical-child-topology.csv")}
+    children = {row["source_result"]: row for row in _csv_rows(workspace / "reference/canonical-child-topology.csv")}
     independent = {
         row.source_result for row in rows if PROMOTION_CLASS[row.disposition] == "independent IA code required"
     }
@@ -364,7 +371,12 @@ def render(rows: tuple[Row, ...]) -> str:
     _append_conjecture_routing(lines, conjectural)
     _append_historical_routing(lines, historical)
     lines.append("")
-    return "\n".join(lines)
+    original = (
+        LAYOUT_ROOT
+        / "docs/research/integer-admissibility/canonical-results-consolidation"
+        / "canonical-provenance-crosswalk.md"
+    )
+    return relocate_markdown("\n".join(lines), original, resolve_path(original))
 
 
 def parse_args() -> argparse.Namespace:

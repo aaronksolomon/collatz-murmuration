@@ -16,7 +16,7 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).parent.parent
-OUTPUT_DIR = ROOT / "docs" / "research" / "integer-admissibility" / "manuscript-v5" / "new-introduction-v1"
+OUTPUT_DIR = ROOT / "docs/research/integer-admissibility/manuscript-v5/archive/assembly/new-introduction-v1"
 BRIDGE_OUTPUT = OUTPUT_DIR / "fig01_canonical_bridge.png"
 BOUNDARY_OUTPUT = OUTPUT_DIR / "fig02_profile_boundary.png"
 

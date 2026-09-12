@@ -4,7 +4,7 @@ import argparse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-WORKSPACE = ROOT / "docs" / "research" / "integer-admissibility" / "manuscript-v4"
+WORKSPACE = ROOT / "docs/research/integer-admissibility/archive/manuscripts/manuscript-v4"
 COMPONENTS = (
     "collatz_manuscript_abstract_section_1_draft.md",
     "collatz_manuscript_sections_2_3_draft.md",

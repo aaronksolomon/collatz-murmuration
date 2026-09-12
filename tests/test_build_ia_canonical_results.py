@@ -14,8 +14,8 @@ ROOT = Path(__file__).resolve().parents[1]
 IA_ROOT = ROOT / "docs" / "research" / "integer-admissibility"
 WORKSPACE = IA_ROOT / "canonical-results-consolidation"
 FAMILY_DIR = WORKSPACE / "family-drafts"
-NUMBERING = WORKSPACE / "canonical-live-numbering.csv"
-RESULTS = IA_ROOT / "ia-canonical-results.md"
+NUMBERING = WORKSPACE / "reference/canonical-live-numbering.csv"
+RESULTS = IA_ROOT / "results/ia-canonical-results.md"
 LINK_PATTERN = re.compile(r"\]\(([^)]+)\)")
 
 

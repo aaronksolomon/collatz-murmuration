@@ -6,5 +6,5 @@ Sequential local strategy epochs for the EIS workspace.
   target-fiber, affine-return, and macroscopic-neutrality program.
 
 The stable pointer is
-[`../endpoint-image-directions.md`](../endpoint-image-directions.md).
+[`../endpoint-image-directions.md`](endpoint-image-directions.md).
 

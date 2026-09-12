@@ -1,0 +1,470 @@
+# Integer Admissibility Canonical Historical And Negative Results
+
+Date: 2026-07-27
+
+Status: canonical companion results for five direction-shaping historical, negative, closed, or reusable statements
+
+This file follows [`results-file-standard.md`](../../results-file-standard.md), including its stable-label, status, scope, derivation, and reusable-named-subresult rules. It complements the live nine-family [`ia-canonical-results.md`](ia-canonical-results.md) without changing that file's frozen 62-result integration boundary.
+
+Historical is provenance metadata, not a truth status. The five statements below retain their globally unique source codes as canonical import names; no duplicate `IAH-R*` aliases are created. Their source files remain authoritative for the original formulations, detailed derivations, and computation artifacts.
+
+The complete 60-result Phase C treatment is recorded in [`canonical-historical-classification.md`](../canonical-results-consolidation/reference/canonical-historical-classification.md) and its machine-readable companion. The completed Phase D [`typed symbol and RT/RE audit`](../canonical-results-consolidation/reference/canonical-historical-symbol-translation.md) records the exact connector and projection boundary for every admitted historical statement. It promotes no theorem-for-theorem equivalence or corollary.
+
+## CBR-R1 — Universal All-Legal Loss Bounds Are False
+
+**Status: Falsified; explicit counterfamily proved for every integer $u\ge4$.**
+
+For every integer $u\ge4$, set
+
+```math
+n=2u-1,
+\qquad
+z=u-1,
+\qquad
+D=2^{2u-1}-3^u>0,
+```
+
+and take the rooted zero-gap word and legal singleton bridge
+
+```math
+\mathbf g_u=(0,0,2,1,\ldots,1),
+\qquad
+L_u=e_2=(0,0,1,0,\ldots,0).
+```
+
+The row is coprime, the bridge is nonzero and legal, and
+
+```math
+\operatorname{plat}_{\mathrm K}(L_u)=3,
+\qquad
+\operatorname{ht}(L_u)=1,
+\qquad
+Q_{L_u}^{\mathrm K}(X)=2+X-X^2.
+\tag{CBR-R1.1}
+```
+
+Its mechanical numerator and exact rooted and rotational losses are
+
+```math
+\rho_{\mathrm{mech}}(n,u)
+=
+2\cdot4^{u-1}-3^{u-1},
+```
+
+```math
+\Delta_{\mathrm{mech}}^{\mathrm{root}}(L_u)
+=
+4\cdot3^{u-3},
+\qquad
+\Delta_{\mathrm{rot}}(L_u)=0.
+\tag{CBR-R1.2}
+```
+
+Consequently,
+
+```math
+\frac{\Delta_{\mathrm{mech}}^{\mathrm{root}}(L_u)}
+{\rho_{\mathrm{mech}}(n,u)}
+\left[
+\min\left\{
+\frac{\operatorname{plat}_{\mathrm K}(L_u)}u,
+\frac{\operatorname{ht}(L_u)^2}{u^2}
+\right\}
+\right]^{-1}
+=
+\frac{4u^2 3^{u-3}}
+{2\cdot4^{u-1}-3^{u-1}}
+\longrightarrow0,
+\tag{CBR-R1.3}
+```
+
+and, for $u\ge6$,
+
+```math
+\frac{
+\Delta_{\mathrm{mech}}^{\mathrm{root}}(L_u)
++
+\Delta_{\mathrm{rot}}(L_u)
+}{
+\rho_{\mathrm{mech}}(n,u)
+}
+\left[
+\min\left\{
+1,
+\frac{
+\operatorname{plat}_{\mathrm K}(L_u)
+(\operatorname{ht}(L_u)+1)
+}{u}
+\right\}
+\right]^{-1}
+=
+\frac{2u3^{u-3}}
+{3(2\cdot4^{u-1}-3^{u-1})}
+\longrightarrow0.
+\tag{CBR-R1.4}
+```
+
+Thus neither proposed ratio admits an absolute positive lower-bound constant over all nonzero legal bridges.
+
+### Derivation
+
+Since $z=u-1$,
+
+```math
+\left\lfloor\frac{tz}{u}\right\rfloor=t-1
+\qquad(1\le t<u).
+```
+
+The prefix-height calculation gives $L_u=e_2$; its only rise is legal because the relevant mechanical increment is one. The singleton occupies Knight position $u-2$, which gives the plateau count, height, and boundary polynomial in (CBR-R1.1).
+
+The mechanical numerator is
+
+```math
+3^{u-1}
++
+\frac12
+\sum_{t=1}^{u-1}
+4^t3^{u-1-t}
+=
+2\cdot4^{u-1}-3^{u-1}.
+```
+
+Only bridge phase $2$ contributes to the rooted loss, with mechanical weight $8\cdot3^{u-3}$ and height factor $1-2^{-1}$, proving the first identity in (CBR-R1.2).
+
+For the cyclic numerator profile $F_i$, direct substitution in
+
+```math
+F_{i+1}
+=
+\frac{3F_i+D}{2^{\gamma_i+1}}
+```
+
+shows that $F_1,F_2,F_3>F_0$ for $u\ge4$. All remaining gaps equal one, so $F_{i+1}-D=\tfrac34(F_i-D)>0$ and the profile decreases to its cyclic endpoint $F_u=F_0$. Hence $F_0=\rho_{\min}$ and $\Delta_{\mathrm{rot}}=0$. Substitution gives (CBR-R1.3)--(CBR-R1.4); each limit is zero because its polynomial factor is dominated by $(3/4)^u$. $\square$
+
+### Exact Boundary
+
+The counterfamily is not integer admissible, and singleton bridges are independently excluded by the constrained-$\rho$ singleton chain. The weakest refuted implication is
+
+```math
+\text{nonzero legal bridge}
+\Longrightarrow
+\text{either proposed absolute loss-versus-complexity bound}.
+```
+
+No admissible-only, same-bridge closure, or independently high-complexity lower bound is refuted.
+
+## CBR-C2 — The Universal Strict Span–Pin Target Is False
+
+**Status: Computer-assisted proved on the declared deterministic finite population; the universal all-legal target is falsified.**
+
+Let $\mathcal P_{\mathrm{LH}}$ be the deterministic low-height population formed by:
+
+- seed `20260719`: 155,220 unique exact-height-one-or-two legal bridges on the closest coprime positive-$D$ row for every $40\le n\le300$, generated by 100 requests per row from each of the named height-one and height-two policies; and
+- seed `20260720`: 144,000 unique bridges from the same six policies on 24 declared rows with $301\le n\le600$, chosen by the exact small-prime-support ranking in the source computation.
+
+For each bridge, let $B_L^{\mathbb Q}$ be the unique degree-$<u$ rational repayment satisfying
+
+```math
+(2X^z-3)B_L^{\mathbb Q}
+\equiv
+Q_L^{\mathrm K}
+\pmod{X^u-2}.
+```
+
+The exact source-profile and coefficientwise-positive-response filters leave 5,874 residuals: 1,345 height-one and 4,529 height-two legal bridges, with 407,037 contracted edges.
+
+Put $\theta=2^{1/u}$. For a bridge with contracted spans indexed by $i$, let $\mu_i^{\mathrm{pin}}$ be the least positive adjacent-CRT representative and define the rearranged proposed gap by
+
+```math
+\operatorname{gap}_{\mathrm{rearr}}(L)
+:=
+\sum_{j=1}^{K}
+\theta^{j-1}
+\left[
+\mu_i^{\mathrm{pin}}3^{\ell_i}
+\left(
+\Lambda_{n,u}^{\ell_i/u}-1
+\right)
+\right]_{(j)}^\downarrow
+-
+\operatorname{budget}(L).
+```
+
+The bracketed values are arranged in nonincreasing order. Exact certification gives
+
+```math
+\#\{\operatorname{gap}_{\mathrm{rearr}}>0\}=5{,}844,
+\qquad
+\#\{\operatorname{gap}_{\mathrm{rearr}}<0\}=30,
+\qquad
+\#\{\operatorname{gap}_{\mathrm{rearr}}=0\}=0.
+\tag{CBR-C2.1}
+```
+
+The 30 negative cases occur only on rows $(46,29)$, $(65,41)$, and $(317,200)$, with counts 12, 17, and one. Base-panel ordinal 743 is an exact height-one witness on $(46,29)$ with certified interval
+
+```math
+-0.08983829117747893808612868081872535256
+<
+\operatorname{gap}_{\mathrm{rearr}}(L)
+<
+-0.08983829117747893808612868081872535124.
+\tag{CBR-C2.2}
+```
+
+A second exact pass restored each pin cost to its actual Knight exponent. Eight gaps became positive, but 22 height-two gaps remained negative: nine on $(46,29)$ and thirteen on $(65,41)$. Base-panel ordinal 921 is a witness with
+
+```math
+-0.013439008067167340437470289885060701
+<
+\operatorname{gap}_{\mathrm{actual}}(L)
+<
+-0.013439008067167340437470289885060696.
+\tag{CBR-C2.3}
+```
+
+Therefore
+
+```math
+\text{legal low height with positive rational repayment}
+\centernot\Longrightarrow
+\text{the proposed strict span--pin budget inequality}
+\tag{CBR-C2}
+```
+
+on the declared population.
+
+### Verification
+
+The checker used exact bridge generation, exact CRT reconstruction, and integer-polynomial reduction modulo $X^u-2$. It bracketed the positive root of $X^u-2$ by rational decimal endpoints and used directed rounding for every ordering and sign. No evaluated sign was numerically uncertain. The implementations are [`probe_cbr_span_pin.py`](../../../../tools/probe_cbr_span_pin.py) and [`probe_cbr_span_pin_orientation.py`](../../../../tools/probe_cbr_span_pin_orientation.py); the governing [CBR-C2 source statement](../central-bridge/results/central-bridge-results.md#cbr-c2--exact-counterexamples-to-the-universal-spanpin-target) links the raw rows, certificates, logs, summaries, and reproduction commands.
+
+### Exact Boundary
+
+No residual in the population is asserted integer admissible. The certificate refutes the all-legal theorem that was proposed; it does not refute a stronger inequality whose hypotheses are derived specifically from integer admissibility. It also makes no claim outside the two deterministic seeded panels.
+
+## CRF-R23 — Direct Backward Evaluation Has Linear Precision Cost
+
+**Status: Proved implementation law for the displayed direct recurrence.**
+
+For the mechanical suffix after odd block $k$, let $r_k$ be its binary-cylinder entrance and let $d_k$ be the intervening physical length. The direct ternary backward recurrence is
+
+```math
+r_k
+=
+\frac{
+2^{d_k}
+\left(
+r_{k+1}+q_k2^{\ell_{k+1}}
+\right)-1
+}{3},
+\qquad
+q_k\in\{0,1,2\},
+```
+
+where $\ell_{k+1}$ is the remaining physical length.
+
+To compute a residue modulo $3^J$ through $c=u-t$ remaining odd blocks, the terminal working modulus must be
+
+```math
+3^{J+c}.
+```
+
+For a proposed zero-carry interval from $k$ through $t-1$ of length $L=t-k$, direct evaluation therefore requires exponent
+
+```math
+\boxed{
+J+c
+=
+L+(u-t)
+=
+u-k.}
+\tag{CRF-R23}
+```
+
+### Proof
+
+At each step, exact division by $3$ maps knowledge of the numerator modulo $3^{j+1}$ to knowledge of the quotient modulo $3^j$. Iterating through $c$ backward blocks raises the required terminal exponent from $J$ to $J+c$. For the zero-carry test, $J=L=t-k$, so
+
+```math
+J+c=(t-k)+(u-t)=u-k.
+```
+
+This proves the claim. $\square$
+
+### Exact Boundary
+
+The exact closed mechanism is the displayed direct modular architecture: it cannot keep a fixed ternary working depth while $u-k$ grows. This is not an impossibility theorem for a compressed evaluator, a different representation, or a candidate family with additional structure.
+
+## CRF-R30 — The Standard-Pair Favorable-Node Route Has No Coverage
+
+**Status: Proved for every node of the declared ordered standard-pair trace.**
+
+In the ordered standard-pair trace based at parity blocks $(1,10)$, define
+
+```math
+n(W):=|W|,
+\qquad
+u(W):=|W|_1,
+\qquad
+\mathsf A_W:=3^{u(W)},
+\qquad
+\mathsf B_W:=2^{n(W)},
+\qquad
+D_W:=\mathsf B_W-\mathsf A_W.
+```
+
+For neighboring words, let
+
+```math
+\Omega(U,V)
+:=
+D_V\rho(U)-D_U\rho(V),
+```
+
+and write
+
+```math
+\Omega(U_{\mathrm L},U_{\mathrm R})
+=
+2^\alpha3^\beta.
+```
+
+At every grammar node,
+
+```math
+\boxed{
+\alpha=n(U_{\mathrm R})-1,
+\qquad
+\beta=u(U_{\mathrm L})-1.}
+\tag{CRF-R30}
+```
+
+Consequently neither orientation of the neighboring pair can satisfy both
+
+```math
+u_U>u_V,
+\qquad
+v_3(\Omega(U,V))\ge u_U.
+```
+
+Thus the CRF-R29 $3$-favorable criterion has no coverage on the ordered neighboring standard-pair grammar.
+
+### Proof
+
+At the base pair, $\alpha=1=n(10)-1$ and $\beta=0=u(1)-1$. A right update appends $U_{\mathrm L}$ to $U_{\mathrm R}$ and adds $n(U_{\mathrm L})$ to $\alpha$, preserving the first identity while leaving $U_{\mathrm L}$ and $\beta$ unchanged. A left update replaces $U_{\mathrm L}$ by $U_{\mathrm L}U_{\mathrm R}$ and adds $u(U_{\mathrm R})$ to $\beta$, preserving the second identity while leaving $U_{\mathrm R}$ and $\alpha$ unchanged.
+
+If the CRF-R29 orientation takes $U=U_{\mathrm L}$, then
+
+```math
+v_3(\Omega(U,V))
+=
+\beta
+=
+u_U-1
+<
+u_U.
+```
+
+If it takes $U=U_{\mathrm R}$ and $\beta\ge u_U$, then
+
+```math
+u(U_{\mathrm L})-1
+\ge
+u(U_{\mathrm R}),
+```
+
+so $u_U<u_V$. In either orientation one favorable-node inequality fails. $\square$
+
+### Exact Boundary
+
+The weakest refuted implication is that a neighboring ordered standard pair can satisfy both displayed CRF-R29 predicates. The proof depends irreducibly on the ordered standard-pair grammar and does not exclude a different intercept-aware factor grammar, a non-neighboring factorization, or another structured obstruction.
+
+## SP-R13 — One-Residue Selector Alignment
+
+**Status: Proved equivalence in the one-residue active-window regime.**
+
+Let
+
+```math
+0\le\alpha_p\le\beta_p,
+\qquad
+o_p,\ell_p\in\mathbb Z_{\ge0},
+\qquad
+c_p\in\mathbb Z,
+```
+
+and define
+
+```math
+I_p=[\alpha_p,\beta_p]\cap\mathbb Z,
+\qquad
+W_p=\beta_p-\alpha_p+1,
+\qquad
+\Pi_p=3^{o_p},
+```
+
+```math
+r_Q
+\equiv
+2^{-\ell_p}c_p
+\pmod{\Pi_p},
+\qquad
+\tau_p=[\beta_p-r_Q]_{\Pi_p}.
+```
+
+Here $r_Q$ and $\tau_p$ are least nonnegative residues. In the one-residue active-window regime, the harmful-middle set is
+
+```math
+\mathcal M_p
+=
+I_p\cap(r_Q+\Pi_p\mathbb Z).
+```
+
+Then
+
+```math
+\boxed{
+\mathcal M_p=\varnothing
+\Longleftrightarrow
+\tau_p\ge W_p.}
+\tag{SP-R13}
+```
+
+### Proof
+
+Parametrize the active cell backward from $\beta_p$. Its $W_p$ integer points are
+
+```math
+\beta_p-s,
+\qquad
+0\le s<W_p.
+```
+
+Such a point lies in $r_Q+\Pi_p\mathbb Z$ exactly when
+
+```math
+s
+\equiv
+\beta_p-r_Q
+\equiv
+\tau_p
+\pmod{\Pi_p}.
+```
+
+In the one-residue regime, at most one such offset occurs. The least nonnegative candidate is $s=\tau_p$, so the intersection is nonempty exactly when $\tau_p<W_p$. Taking the complement proves the equivalence. $\square$
+
+### Exact Boundary
+
+SP-R13 is a reusable selector interface, not an exclusion theorem. Every application must separately prove the one-residue active-window hypotheses and the inequality $\tau_p\ge W_p$. The result does not identify this selector cell with an RT interval, transfer operator, or lifted-cylinder state.
+
+## Source Map
+
+| Canonical code | Source authority | Canonical treatment |
+|---|---|---|
+| `CBR-R1` | [Central Bridge CBR-R1](../central-bridge/results/central-bridge-results.md#cbr-r1--singleton-counterfamily-to-the-universal-loss-bounds) | Full negative statement in canonical bridge, loss, height, and plateau notation; stable source code retained. |
+| `CBR-C2` | [Central Bridge CBR-C2](../central-bridge/results/central-bridge-results.md#cbr-c2--exact-counterexamples-to-the-universal-spanpin-target) | Full finite certificate and exact non-admissibility boundary; stable source code retained. |
+| `CRF-R23` | [Constrained-$\rho$ CRF-R23](../constrained-rho-families/results/constrained-rho-families-results.md#crf-r23--direct-backward-recurrence-precision-law) | Full closed direct-recurrence mechanism; no claim about alternate representations. |
+| `CRF-R30` | [Constrained-$\rho$ CRF-R30](../constrained-rho-families/results/constrained-rho-families-results.md#crf-r30--standard-pair-favorable-node-incompatibility) | Full ordered-grammar no-coverage theorem; no forced RT/RE translation. |
+| `SP-R13` | [Selector Phase SP-R13](../selector-phase/results/selector-phase-arithmetic-results.md#sp-r13--selector-alignment-equivalence) | Full reusable one-residue selector equivalence; source-local selector objects defined explicitly. |
+
+The source files preserve their original notation and proof context. This companion makes the five statements discoverable from the canonical bundle without promoting any conjecture, empirical extrapolation, or research recommendation.

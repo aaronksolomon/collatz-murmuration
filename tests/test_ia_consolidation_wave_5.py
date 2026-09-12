@@ -2,6 +2,8 @@ import csv
 import re
 from pathlib import Path
 
+from tools.ia_layout import resolve_path
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / (
     "docs/research/integer-admissibility/canonical-results-consolidation/archive/process-through-2026-07-27/"
@@ -31,7 +33,7 @@ def test_wave_5_has_exact_dependency_closed_population() -> None:
         "family:rank-zero-singleton-exclusion"
     }
     for row in rows:
-        source = ROOT / row["source_path"]
+        source = resolve_path(ROOT / row["source_path"])
         assert row["source_anchor"] in _anchors(source.read_text(encoding="utf-8"))
         assert all(row[field] for field in (
             "relation_proof", "generic_exclusion", "exception_class",

@@ -54,7 +54,7 @@ uv run pytest tests/test_probe_<name>.py -v
 
 **Manuscript release versioning**
 
-- Treat `docs/research/integer-admissibility/manuscript-v5/release.json` as the
+- Treat `docs/research/integer-admissibility/manuscript-v5/release/release.json` as the
   canonical manuscript version and release date. Keep the manuscript version
   independent of the Python package version in `pyproject.toml`.
 - Typographic corrections and genuinely minor editorial fixes may retain the
@@ -79,6 +79,21 @@ uv run pytest tests/test_probe_<name>.py -v
 | `data/` | Small reviewed datasets/summaries tracked with the repo |
 | `tmp/` | Disposable scratch only |
 
+- Research workspace roots are directory-only containers: save all files in
+  purpose-specific subdirectories, including navigation in `navigation/`,
+  work ledgers in `work/`, and cleanup plans in `planning/`. This applies to
+  the IA program root and constituent workspace roots, including nested
+  workspaces; document folders such as `results/`, `directions/`, and
+  `planning/` are leaf containers and may hold files. Do not create root-level
+  README or pointer-file exceptions. Apply prospectively; migrate existing
+  files through a reviewed path/dependency plan, preserving frozen records.
+  Repository infrastructure roots retain their required configuration files.
+- Routine compute reports and intermediate returns belong under the owning
+  `working_data/` directory. The tracked work ledger preserves the condensed
+  mathematical outcome and scope, with a link to the operational manifest.
+  Do not create or extend tracked per-run compute reports by default. Reviewed
+  promoted empirical findings, exceptional theorem-level certificates, and
+  explicitly requested tracked handoff reports retain their existing rules.
 - Keep new filenames compact for navigation and editor usability:
   - target at most 40 characters before the extension;
   - use at most six hyphen-separated semantic units;
@@ -108,8 +123,9 @@ uv run pytest tests/test_probe_<name>.py -v
   notes there.
 - Store probe preregistrations in the workspace's `preregistrations/` folder.
   When a compact intermediate compute return is useful in addition to the
-  required `working_data/` manifest and work-ledger entry, store it under the
-  workspace's `compute-returns/` folder. Create either folder as needed.
+  required manifest and work-ledger entry, store it under the owning
+  `working_data/<workspace>/compute-returns/` folder. Existing tracked returns
+  are migration candidates, not authorization to delete historical evidence.
 
 **Branch-complete research strategy**
 
@@ -192,8 +208,9 @@ uv run pytest tests/test_probe_<name>.py -v
   and terminal counters. Avoid extended narrative interpretation there.
 - After every completed compute round, update the durable `working_data/`
   manifest and add one compact factual work-ledger entry. If a separate
-  intermediate return is needed, put it in the workspace `compute-returns/`
-  folder and follow the established APS format: compact mathematical compute
+  intermediate return is needed, put it in the owning
+  `working_data/<workspace>/compute-returns/` folder and follow the established
+  APS format: compact mathematical compute
   statement, exact statistics, selected interesting cases if any, and scope
   boundary. Keep operational provenance in the manifest or a separate
   provenance companion. Include no proof-route choice or strategic
@@ -476,7 +493,7 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
   freezes the predecessor.  Keep completed computation programs and other
   superseded strategy out of the active epoch; preserve pre-sequential material
   in one clearly historical local directions file when needed.
-- For fast-moving IA strategy, keep the canonical root directions path as a
+- For fast-moving IA strategy, keep `directions/integer-admissibility-directions.md` as a
   stable pointer to sequential files under `integer-admissibility/directions/`.
   Maintain one active epoch with its debts embedded; freeze superseded epochs,
   and reconcile broader research summaries only at an explicit checkpoint.
@@ -507,7 +524,7 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
 
 Research notes use `$...$` inline and fenced ` ```math ``` ` display blocks.
 For project-wide Collatz notation and reserved symbols, read
-`docs/research/integer-admissibility/ia-canonical-symbol-glossary.md` before
+`docs/research/integer-admissibility/reference/ia-canonical-symbol-glossary.md` before
 introducing new central symbols. `docs/research/symbol-glossary.md` is the
 frozen reference for pre-canonical documents and is not maintained.
 

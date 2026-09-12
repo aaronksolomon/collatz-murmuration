@@ -9,8 +9,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 STATE_DIR = ROOT / "docs/research/integer-admissibility/state-packets"
-PACKET_12 = STATE_DIR / "ia-state-packet-12.md"
-FRAGMENT_DIR = STATE_DIR / "packet-12-sections"
+PACKET_12 = STATE_DIR / "archive/packet-12/ia-state-packet-12.md"
+FRAGMENT_DIR = STATE_DIR / "archive/packet-12/packet-12-sections"
 FRAGMENT_NAMES = (
     "00-front-matter.md",
     "01-fast-orientation.md",

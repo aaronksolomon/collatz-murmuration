@@ -19,20 +19,20 @@ literal debt atlas
 
 **Proposal index:** [`README.md`](README.md)
 
-**Predecessor:** [`CTF Geometry and Mechanics Research Proposal`](../ctf-geometry-mechanics-proposal-2026-07-28.md)
+**Predecessor:** [`CTF Geometry and Mechanics Research Proposal`](../reference/ctf-geometry-mechanics-proposal-2026-07-28.md)
 
-**Governing proved results:** [`cap-tower-first-return-results.md`](../cap-tower-first-return-results.md)
+**Governing proved results:** [`cap-tower-first-return-results.md`](../results/cap-tower-first-return-results.md)
 
-**Finite evidence:** [`cap-tower-first-return-emp-results.md`](../cap-tower-first-return-emp-results.md)
+**Finite evidence:** [`cap-tower-first-return-emp-results.md`](../results/cap-tower-first-return-emp-results.md)
 
-**Active provenance ledger:** [`cap-tower-first-return-work-04.md`](../cap-tower-first-return-work-04.md)
+**Active provenance ledger:** [`cap-tower-first-return-work-04.md`](../work/cap-tower-first-return-work-04.md)
 
 **Originating theory returns:**
 [`post-pilot review`](../snapshots/ctf-post-pilot-review-theory-return-2026-07-29.txt)
 and
 [`structural-phase follow-up`](../snapshots/ctf-structural-phase-followup-theory-return-2026-07-29.txt)
 
-**Canonical notation:** [`IA canonical symbol glossary`](../../ia-canonical-symbol-glossary.md)
+**Canonical notation:** [`IA canonical symbol glossary`](../../reference/ia-canonical-symbol-glossary.md)
 and [`project symbol glossary`](../../../symbol-glossary.md)
 
 **Broader accepted direction:** [`IA Directions 05`](../../directions/ia-directions-05.md)
@@ -337,7 +337,7 @@ minimal-zero profiles?
    height hypotheses explicit.
 
 **Artifact.**
-[`ctf-legal-ideal-interfaces-proof-audit.md`](../ctf-legal-ideal-interfaces-proof-audit.md).
+[`ctf-legal-ideal-interfaces-proof-audit.md`](../archive/audits/ctf-legal-ideal-interfaces-proof-audit.md).
 The passed reusable statements were promoted as CTF-R13a--CTF-R13b after
 results-file and theory-index checks.
 
@@ -393,13 +393,13 @@ topology or a small recursively generated class of legal exchanges?
    failure to lift as a quotient fact, not a full-zero theorem.
 
 **Artifacts.** The frozen first schema is
-[`ctf-closure-structure-preregistration.md`](../ctf-closure-structure-preregistration.md).
+[`ctf-closure-structure-preregistration.md`](../preregistrations/ctf-closure-structure-preregistration.md).
 Its exact preflight found that none of the 13 M3 representatives is
 fixed-height neutral and none of the 25 M4b same-source depth pairs is a raw
 cap collision. The accepted replacement contracts are
-[`ctf-closure-adaptive-preregistration.md`](../ctf-closure-adaptive-preregistration.md)
+[`ctf-closure-adaptive-preregistration.md`](../preregistrations/ctf-closure-adaptive-preregistration.md)
 and
-[`ctf-closure-atom-preregistration.md`](../ctf-closure-atom-preregistration.md).
+[`ctf-closure-atom-preregistration.md`](../preregistrations/ctf-closure-atom-preregistration.md).
 They governed the completed full-E1 incidence and fiber analysis summarized
 in Section 15.
 
@@ -896,7 +896,7 @@ incidence determines the next bounded analyzer, and locally empty or
 reconstructive branches are retired without pausing the remaining round.
 
 The governing execution contract is
-[`ctf-closure-adaptive-preregistration.md`](../ctf-closure-adaptive-preregistration.md).
+[`ctf-closure-adaptive-preregistration.md`](../preregistrations/ctf-closure-adaptive-preregistration.md).
 It authorizes:
 
 1. one complete, independently reconstructed common-height census of the
@@ -948,7 +948,7 @@ equalities are retained only through their exact full-lift versus
 The authoritative artifacts and exact boundaries are summarized in
 [`ctf_closure_adaptive_round_20260730_summary.md`](../../../../../working_data/cap_tower_first_return/ctf_closure_adaptive_round_20260730_summary.md),
 and the program-shaping finite result is CTF-E15 in
-[`cap-tower-first-return-emp-results.md`](../cap-tower-first-return-emp-results.md).
+[`cap-tower-first-return-emp-results.md`](../results/cap-tower-first-return-emp-results.md).
 The first atom output was preserved but superseded after an independent
 recording-contract audit; the hardened v2 run is authoritative.
 

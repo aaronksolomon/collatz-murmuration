@@ -8,7 +8,7 @@ This file preserves the completed A--F computation program and its decision
 checkpoint as extracted from the pre-sequential mixed SZA directions file.
 It is not an exact reconstruction of every earlier state of that file; the
 append-only
-[`work ledger`](../sparse-zero-avoidance-work.md) remains the complete record
+[`work ledger`](../work/sparse-zero-avoidance-work.md) remains the complete record
 of strategy evolution. The live successor is
 [`sza-directions-01.md`](./sza-directions-01.md).
 

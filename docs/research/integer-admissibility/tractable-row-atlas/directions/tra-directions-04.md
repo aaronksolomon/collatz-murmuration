@@ -2,8 +2,8 @@
 
 Date: 2026-09-07
 
-Status: active local theory/compute design from the requested reconciliation;
-no new probe authorized. Supersedes [TRA-03](./tra-directions-03.md).
+Status: frozen; superseded by [TRA-05](./tra-directions-05.md).
+Originally superseded [TRA-03](./tra-directions-03.md).
 Companion: [TRA04-CDIR-04](../compute-directions/TRA04-CDIR-04.md).
 Record: [work ledger](../tractable-row-atlas-work.md).
 Theory: [TRA-S6–S13](../tra-sync-results.md).

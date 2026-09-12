@@ -4,7 +4,7 @@ Date: 2026-07-26
 
 Status: comparison-audited canonical-family draft; source files and monolithic canonical file remain unchanged
 
-This file follows [`results-file-standard.md`](../../../results-file-standard.md), including its stable-label, status, scope, derivation, and reusable-named-subresult rules. It is the contained canonical draft for the `IA-R5` family and uses [`ia-canonical-symbol-glossary.md`](../../ia-canonical-symbol-glossary.md).
+This file follows [`results-file-standard.md`](../../../results-file-standard.md), including its stable-label, status, scope, derivation, and reusable-named-subresult rules. It is the contained canonical draft for the `IA-R5` family and uses [`ia-canonical-symbol-glossary.md`](../../reference/ia-canonical-symbol-glossary.md).
 
 ## Definitions And Scope
 
@@ -1212,4 +1212,4 @@ Closest-row localization is not a cycle exclusion. This family does not prove a 
 | `IA-R5.16` | CBR-R18.3 | Baseline span and divisibility cost |
 | `IA-R5.17` | CBR-R18.4 | Three-level area--pin incidence |
 
-The source files and [`ia-canonical-results.md`](../../ia-canonical-results.md) remain unchanged for side-by-side comparison.
+The source files and [`ia-canonical-results.md`](../../results/ia-canonical-results.md) remain unchanged for side-by-side comparison.

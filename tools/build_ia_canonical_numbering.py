@@ -197,9 +197,9 @@ def default_paths(repo_root: Path) -> dict[str, Path]:
     ia_root = repo_root / "docs" / "research" / "integer-admissibility"
     workspace = ia_root / "canonical-results-consolidation"
     return {
-        "children": workspace / "canonical-child-topology.csv",
-        "canonical_results": ia_root / "ia-canonical-results.md",
-        "output": workspace / "canonical-live-numbering.csv",
+        "children": workspace / "reference/canonical-child-topology.csv",
+        "canonical_results": ia_root / "results/ia-canonical-results.md",
+        "output": workspace / "reference/canonical-live-numbering.csv",
     }
 
 

@@ -13,11 +13,11 @@ computation round, but it is not itself canonical program direction.
 The governing mathematical and historical records remain:
 
 - the active
-  [`cap-tower-first-return-results.md`](../cap-tower-first-return-results.md);
+  [`cap-tower-first-return-results.md`](../results/cap-tower-first-return-results.md);
 - the
-  [`cap-tower-first-return-emp-results.md`](../cap-tower-first-return-emp-results.md);
+  [`cap-tower-first-return-emp-results.md`](../results/cap-tower-first-return-emp-results.md);
 - the append-only
-  [`cap-tower-first-return-work-04.md`](../cap-tower-first-return-work-04.md);
+  [`cap-tower-first-return-work-04.md`](../work/cap-tower-first-return-work-04.md);
   and
 - the canonical
   [`IA Directions 05`](../../directions/ia-directions-05.md).
@@ -44,7 +44,7 @@ the completed-round status.
 
 | Proposal | Date | Status | Scope |
 |---|---|---|---|
-| [`CTF Geometry and Mechanics`](../ctf-geometry-mechanics-proposal-2026-07-28.md) | 2026-07-28 | **Completed** | First mechanism-development round through the formal audits, M1--M4, Step 5, and the controlled M7 genealogy pass; this does not assert that every optional probe in the original proposal ran. |
+| [`CTF Geometry and Mechanics`](../reference/ctf-geometry-mechanics-proposal-2026-07-28.md) | 2026-07-28 | **Completed** | First mechanism-development round through the formal audits, M1--M4, Step 5, and the controlled M7 genealogy pass; this does not assert that every optional probe in the original proposal ran. |
 | [`Closure Structure`](closure-structure-2026-07-29.md) | 2026-07-29 | **Completed** | Adaptive full-E1 closure incidence and atom round completed through CTF-E15; all authorized finite branches have exact dispositions and the next theory handoff is prepared. |
 | [`Exceptional Skeleton`](exceptional-skeleton-2026-07-30.md) | 2026-07-30 | **Draft** | Low-slack full-modulus theory unit beginning with the corrected slack-one/rank-one frontier; no computation or handoff is authorized by the draft. |
 

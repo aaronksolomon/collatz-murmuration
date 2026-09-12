@@ -5081,11 +5081,11 @@ For the class-level obstruction, read §§1–2 and §6, using §§3–5 for the
 ## Related documents
 
 - [V1 explainer](../integer-admissibility-explainer.md) — parity-word formalism, the AB mechanical construction, triangular address, and shadow decomposition.
-- [Resonant Extension results](../../research/integer-admissibility/resonant-extension/resonant-extension-results.md)
-- [V2 manuscript](../../research/integer-admissibility/manuscript-v2/manuscript-draft.md)
-- [Resonant Transfer results](../../research/integer-admissibility/resonant-transfer/resonant-transfer-results.md)
-- [Canonical IA results](../../research/integer-admissibility/ia-canonical-results.md) — the frozen nine-family consolidation; it predates RE-R4a and RT-R14a, so the named source files and theorem index remain authoritative for later results.
+- [Resonant Extension results](../../research/integer-admissibility/resonant-extension/results/resonant-extension-results.md)
+- [V2 manuscript](../../research/integer-admissibility/archive/manuscripts/manuscript-v2/manuscript-draft.md)
+- [Resonant Transfer results](../../research/integer-admissibility/resonant-transfer/results/resonant-transfer-results.md)
+- [Canonical IA results](../../research/integer-admissibility/results/ia-canonical-results.md) — the frozen nine-family consolidation; it predates RE-R4a and RT-R14a, so the named source files and theorem index remain authoritative for later results.
 - [Theory result index](../../research/theory-result-index.md) — stable labels, proof status, and source locations.
-- [Canonical symbol registry](../../research/integer-admissibility/ia-canonical-symbol-glossary.md)
+- [Canonical symbol registry](../../research/integer-admissibility/reference/ia-canonical-symbol-glossary.md)
 - [Current integer-admissibility directions](../../research/integer-admissibility/directions/ia-directions-05.md) — current strategy, not a theorem source.
 - [Archived compact draft](archive/ia-v2-explainer-compact-2026-07-30.md)

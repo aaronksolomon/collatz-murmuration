@@ -4,8 +4,8 @@ from pathlib import Path
 from tools.unwrap_markdown import unwrap_markdown
 
 ROOT = Path(__file__).resolve().parents[1]
-CANONICAL = ROOT / "docs/research/integer-admissibility/ia-canonical-results.md"
-PROVENANCE = ROOT / "docs/research/integer-admissibility/ia-canonical-results-provenance.md"
+CANONICAL = ROOT / "docs/research/integer-admissibility/results/ia-canonical-results.md"
+PROVENANCE = ROOT / "docs/research/integer-admissibility/results/ia-canonical-results-provenance.md"
 
 
 def test_canonical_results_contains_only_scope_and_result_sections() -> None:

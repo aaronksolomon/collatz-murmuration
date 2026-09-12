@@ -4,14 +4,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 STATE_DIR = ROOT / "docs/research/integer-admissibility/state-packets"
-PACKET = STATE_DIR / "ia-state-packet-12.3.md"
-PROVENANCE = STATE_DIR / "ia-state-provenance-12.3.md"
+PACKET = STATE_DIR / "archive/packet-12.3/ia-state-packet-12.3.md"
+PROVENANCE = STATE_DIR / "archive/packet-12.3/ia-state-provenance-12.3.md"
 PROMPT = (
     ROOT
     / "docs/research/integer-admissibility/prompts"
     / "2026-08-14-IA-D10-exact-identity-prompt.md"
 )
-FROZEN_12_2 = STATE_DIR / "ia-state-packet-12.2.md"
+FROZEN_12_2 = STATE_DIR / "archive/packet-12.2/ia-state-packet-12.2.md"
 FROZEN_12_2_SHA256 = "0620634957077baa14531378f2fbd06dc288f5a4491f049b5a22da841c183f00"
 FROZEN_12_3_SHA256 = "b7bf11875c992a4da99336817b23828240f356e9b1b87d97d043fb76ad3e5d87"
 FROZEN_PROMPT_SHA256 = "cb6058742a92e5b1a546a670b1af28a5824e35af6f2700a5853a0ba739cf370c"

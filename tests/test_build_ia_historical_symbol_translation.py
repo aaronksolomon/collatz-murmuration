@@ -17,10 +17,10 @@ from tools.build_ia_historical_symbol_translation import (
 ROOT = Path(__file__).resolve().parents[1]
 IA_ROOT = ROOT / "docs" / "research" / "integer-admissibility"
 WORKSPACE = IA_ROOT / "canonical-results-consolidation"
-CLASSIFICATION = WORKSPACE / "canonical-historical-classification.csv"
-CSV_OUTPUT = WORKSPACE / "canonical-historical-symbol-translation.csv"
-MARKDOWN_OUTPUT = WORKSPACE / "canonical-historical-symbol-translation.md"
-GLOSSARY = IA_ROOT / "ia-canonical-symbol-glossary.md"
+CLASSIFICATION = WORKSPACE / "reference/canonical-historical-classification.csv"
+CSV_OUTPUT = WORKSPACE / "reference/canonical-historical-symbol-translation.csv"
+MARKDOWN_OUTPUT = WORKSPACE / "reference/canonical-historical-symbol-translation.md"
+GLOSSARY = IA_ROOT / "reference/ia-canonical-symbol-glossary.md"
 
 
 def _rows():

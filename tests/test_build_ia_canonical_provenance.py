@@ -8,8 +8,8 @@ from tools.build_ia_canonical_provenance import load_workspace, render
 
 ROOT = Path(__file__).resolve().parents[1]
 WORKSPACE = ROOT / "docs/research/integer-admissibility/canonical-results-consolidation"
-CHILDREN = WORKSPACE / "canonical-child-topology.csv"
-CROSSWALK = WORKSPACE / "canonical-provenance-crosswalk.md"
+CHILDREN = WORKSPACE / "reference/canonical-child-topology.csv"
+CROSSWALK = WORKSPACE / "reference/canonical-provenance-crosswalk.md"
 
 
 def _child_rows() -> list[dict[str, str]]:

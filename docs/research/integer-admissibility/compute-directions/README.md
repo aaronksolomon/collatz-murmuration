@@ -28,12 +28,10 @@ index.
 
 ## Current Selection
 
-- [IA 16.3](../directions/ia-directions-16.3.md) selects the existing local
-  [TRA04-CDIR-04](../tractable-row-atlas/compute-directions/TRA04-CDIR-04.md):
-  replay, hidden-window fast failure and conditional scaling feasibility,
-  with a prospective two-sided forecast. No duplicate cross-workspace
-  companion is active; the sequential program history below is preserved.
-  These are design documents, not run authorization.
+Under [IA 16.5](../directions/ia-directions-16.5.md), no new program companion
+or run is active. The first theory task must supply a testable phase-minimality
+predicate and certificates before a local computation is specified.
+Completed TRA programs remain evidence, not a queue.
 
 ## Completed Sequence
 
@@ -78,6 +76,12 @@ index.
   carrier emerged.
 
 ## Frozen Sequence
+
+- [IA16.4-CDIR-18](IA16.4-CDIR-18.md) — retained broad admissibility,
+  repair and coverage framework. Superseded in program selection by 16.5's
+  theory-first gate; no mathematical front is closed. Its original historical
+  active header is unchanged. The local [TRA05-CDIR-05](../tractable-row-atlas/compute-directions/TRA05-CDIR-05.md)
+  retains completed history and its independently scoped local interfaces.
 
 - [`IA16.2-CDIR-17.md`](./IA16.2-CDIR-17.md) — population preflight completed
   at `TFT-ZS0U` (underpowered); target features, classifiers and later phases

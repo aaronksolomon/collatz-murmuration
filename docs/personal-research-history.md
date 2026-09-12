@@ -50,16 +50,16 @@ are the author's recollections rather than claims established by Git history.
   ordering eventually produced the dyadic profile and boundary-polynomial
   formulation used in the manuscript. The intermediate recurrence-to-Green
   step is summarized in
-  [`discovery-context.md`](research/integer-admissibility/manuscript/discovery-context.md),
+  [`discovery-context.md`](research/integer-admissibility/archive/manuscripts/manuscript/discovery-context.md),
   and the boundary itself is defined in
-  [`central-bridge-results.md`](research/integer-admissibility/central-bridge/central-bridge-results.md).
+  [`central-bridge-results.md`](research/integer-admissibility/central-bridge/results/central-bridge-results.md).
 
 - **A related, distinct modular normalization.** A July 16 AI theory update
   introduced the Bézout unit that places the powers of $2$ and $3$ in one
   modular coordinate, with $\xi^u=2$ and $\xi^n=3$. It shares the recurrence
   work's underlying $2$--$3$ arithmetic but is not documented as a direct
   deduction from the 2023 recurrence. Its provenance is preserved in
-  [`constrained-rho-families-work-03.md`](research/integer-admissibility/constrained-rho-families/constrained-rho-families-work-03.md).
+  [`constrained-rho-families-work-03.md`](research/integer-admissibility/constrained-rho-families/work/constrained-rho-families-work-03.md).
 
 - **Human responsibility and AI contribution.** I have directed the research,
   selected which AI proposals to pursue, and made the final mathematical and

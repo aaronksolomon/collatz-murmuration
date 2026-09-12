@@ -16,7 +16,6 @@ from build_ia_v5_manuscript import (
     ROOT,
     SECTION_FILTER,
     SOURCE,
-    WORKSPACE,
     production_source,
     run,
     validate_source,
@@ -87,7 +86,7 @@ def main() -> None:
             "--citeproc",
             f"--csl={CSL}",
             f"--bibliography={BIBLIOGRAPHY}",
-            f"--resource-path={WORKSPACE}",
+            f"--resource-path={SOURCE.parent}",
             f"--lua-filter={ABSTRACT_FILTER}",
             f"--lua-filter={SECTION_FILTER}",
             f"--lua-filter={RESULT_FILTER}",
@@ -126,9 +125,9 @@ def main() -> None:
         f"-output-directory={TMP}",
         str(PRODUCTION_TEX),
     ]
-    run(latex_command, log, cwd=WORKSPACE)
-    run(latex_command, log, cwd=WORKSPACE)
-    run(latex_command, log, cwd=WORKSPACE)
+    run(latex_command, log, cwd=SOURCE.parent)
+    run(latex_command, log, cwd=SOURCE.parent)
+    run(latex_command, log, cwd=SOURCE.parent)
 
     generated_pdf = TMP / "manuscript-letter.pdf"
     shutil.copyfile(generated_pdf, OUTPUT)

@@ -5,7 +5,7 @@ Status: source direction note; subsumed into the canonical current IA
 directions on 2026-07-14; not a proof claim
 
 Current synthesis:
-[`../integer-admissibility/integer-admissibility-directions.md`](../integer-admissibility/integer-admissibility-directions.md)
+[`../integer-admissibility/integer-admissibility-directions.md`](../integer-admissibility/directions/integer-admissibility-directions.md)
 
 ## Purpose
 
@@ -242,9 +242,9 @@ $\mathcal H_i$ carries a Layer-2-like obstruction.
 
 Primary sources:
 
-- [`../integer-admissibility/ab-mechanical-obstruction-proof/abc-layer1-formal-proof-v2.md`](../integer-admissibility/ab-mechanical-obstruction-proof/abc-layer1-formal-proof-v2.md)
-- [`../integer-admissibility/ab-mechanical-obstruction-proof/abc-layer2-formal-proof.md`](../integer-admissibility/ab-mechanical-obstruction-proof/abc-layer2-formal-proof.md)
-- [`../integer-admissibility/integer-admissibility-directions.md`](../integer-admissibility/integer-admissibility-directions.md)
+- [`../integer-admissibility/ab-mechanical-obstruction-proof/abc-layer1-formal-proof-v2.md`](../integer-admissibility/ab-mechanical-obstruction-proof/proofs/abc-layer1-formal-proof-v2.md)
+- [`../integer-admissibility/ab-mechanical-obstruction-proof/abc-layer2-formal-proof.md`](../integer-admissibility/ab-mechanical-obstruction-proof/proofs/abc-layer2-formal-proof.md)
+- [`../integer-admissibility/integer-admissibility-directions.md`](../integer-admissibility/directions/integer-admissibility-directions.md)
 
 ## 6. Missing bridges
 

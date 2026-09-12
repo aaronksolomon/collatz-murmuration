@@ -2,6 +2,8 @@ import csv
 import re
 from pathlib import Path
 
+from tools.ia_layout import resolve_path
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / (
     "docs/research/integer-admissibility/canonical-results-consolidation/archive/process-through-2026-07-27/"
@@ -57,7 +59,7 @@ def test_wave_3_has_exact_coverage_compatibility_metadata_and_sources() -> None:
     for row in rows:
         assert row["canonical_target"] == EXPECTED_TARGETS[row["source_result"]]
         assert all(row[field] for field in COMPATIBILITY_FIELDS)
-        source = ROOT / row["source_path"]
+        source = resolve_path(ROOT / row["source_path"])
         assert source.is_file()
         text = source.read_text(encoding="utf-8")
         assert row["source_result"] in text
@@ -97,7 +99,7 @@ def test_rt_r15_disposition_admits_only_the_proved_core() -> None:
 
 def test_canonical_results_have_verified_statuses_and_conjectures_are_not_indexed() -> None:
     canonical = (
-        ROOT / "docs/research/integer-admissibility/ia-canonical-results.md"
+        ROOT / "docs/research/integer-admissibility/results/ia-canonical-results.md"
     ).read_text(encoding="utf-8")
     family_headings = re.findall(r"^## (IA-R\d+) —", canonical, flags=re.MULTILINE)
     assert family_headings == [f"IA-R{family}" for family in range(1, 10)]
@@ -126,7 +128,7 @@ def test_wave_3_minimality_audit_rejects_a_duplicate_ia_r7() -> None:
 
 def test_wave_3_is_absorbed_into_existing_canonical_families() -> None:
     canonical = (
-        ROOT / "docs/research/integer-admissibility/ia-canonical-results.md"
+        ROOT / "docs/research/integer-admissibility/results/ia-canonical-results.md"
     ).read_text(encoding="utf-8")
     tags = re.findall(r"\\tag\{(IA-R[34]\.[^}]+)\}", canonical)
 
@@ -136,7 +138,7 @@ def test_wave_3_is_absorbed_into_existing_canonical_families() -> None:
     assert "For `IA-R3.20`--`IA-R3.23`, assume $z_0<u_0$." in canonical
 
     provenance = (
-        ROOT / "docs/research/integer-admissibility/ia-canonical-results-provenance.md"
+        ROOT / "docs/research/integer-admissibility/results/ia-canonical-results-provenance.md"
     ).read_text(encoding="utf-8")
     assert "## 5. Historical Canonical Source Map Through Wave 4" in provenance
     assert "RT-R11 — Computer-assisted proved" in provenance

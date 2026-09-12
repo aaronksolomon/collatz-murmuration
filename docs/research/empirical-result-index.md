@@ -340,7 +340,7 @@ C_{0.90}(n,u)\in[28.65,40.73].
 ```
 
 - result file:
-  [`integer-admissibility/word-floor-exclusion/word-floor-exclusion-emp-results.md`](./integer-admissibility/word-floor-exclusion/word-floor-exclusion-emp-results.md)
+  [`integer-admissibility/word-floor-exclusion/word-floor-exclusion-emp-results.md`](integer-admissibility/word-floor-exclusion/results/word-floor-exclusion-emp-results.md)
 - reviewed data:
   [`../../data/ia_supplied_floor_quantiles_20260613.csv`](../../data/ia_supplied_floor_quantiles_20260613.csv)
 - generating tool: `tools/run_adversarial_trace_grid.py`
@@ -384,10 +384,10 @@ median dyadic proxy ratio obeys
 ```
 
 - program:
-  [`integer-admissibility/word-floor-exclusion/`](./integer-admissibility/word-floor-exclusion/)
+  [`integer-admissibility/word-floor-exclusion/`](integer-admissibility/word-floor-exclusion/navigation/README.md)
 - probe: `tools/probe_random_word_floor_distribution.py`
 - result file:
-  [`integer-admissibility/word-floor-exclusion/word-floor-exclusion-emp-results.md`](./integer-admissibility/word-floor-exclusion/word-floor-exclusion-emp-results.md)
+  [`integer-admissibility/word-floor-exclusion/word-floor-exclusion-emp-results.md`](integer-admissibility/word-floor-exclusion/results/word-floor-exclusion-emp-results.md)
 - reviewed data:
   [`../../data/ia_random_word_floor_baseline_20260716.csv`](../../data/ia_random_word_floor_baseline_20260716.csv)
 - reproduction command and raw record path: the result file's E1 artifact
@@ -446,7 +446,7 @@ $1.49\times10^{-8}$.  A replayed $n=10^4$ word agrees with an exact
 - engine: `collatz.rho_int`
 - probe: `tools/probe_large_row_log_floor.py`
 - result file:
-  [`integer-admissibility/word-floor-exclusion/word-floor-exclusion-emp-results.md`](./integer-admissibility/word-floor-exclusion/word-floor-exclusion-emp-results.md)
+  [`integer-admissibility/word-floor-exclusion/word-floor-exclusion-emp-results.md`](integer-admissibility/word-floor-exclusion/results/word-floor-exclusion-emp-results.md)
 - reviewed compact data:
   [`../../data/ia_uniform_large_row_log_floor_20260716.csv`](../../data/ia_uniform_large_row_log_floor_20260716.csv)
 - stable-median band table:
@@ -742,7 +742,7 @@ The five catalog rows with $B_{\mathrm{clump}}=0$ have
 ```
 
 - result file:
-  [`integer-admissibility/word-floor-exclusion/word-floor-exclusion-emp-results.md`](./integer-admissibility/word-floor-exclusion/word-floor-exclusion-emp-results.md)
+  [`integer-admissibility/word-floor-exclusion/word-floor-exclusion-emp-results.md`](integer-admissibility/word-floor-exclusion/results/word-floor-exclusion-emp-results.md)
 - evaluated catalog:
   [`../../data/convergents_log2_3.csv`](../../data/convergents_log2_3.csv)
 - reproduction: the result file's E3 `uv run python` block; catalog generator
@@ -792,7 +792,7 @@ Exact integer modular arithmetic gives
 ```
 
 - result file:
-  [`constrained-rho-families-emp-results.md`](./integer-admissibility/constrained-rho-families/constrained-rho-families-emp-results.md)
+  [`constrained-rho-families-emp-results.md`](integer-admissibility/constrained-rho-families/results/constrained-rho-families-emp-results.md)
 - reviewed compact row:
   [`singleton_knight_census_summary_20260716.csv`](../../data/singleton_knight_census_summary_20260716.csv)
 - raw summary and artifacts:
@@ -880,7 +880,7 @@ modular/cylinder incompatibility for high-return near-AB words, or a
 deterministic return-loss theorem for structurally remote words.
 
 - result file:
-  [`integer-admissibility/word-floor-exclusion/word-floor-exclusion-emp-results.md`](./integer-admissibility/word-floor-exclusion/word-floor-exclusion-emp-results.md)
+  [`integer-admissibility/word-floor-exclusion/word-floor-exclusion-emp-results.md`](integer-admissibility/word-floor-exclusion/results/word-floor-exclusion-emp-results.md)
 - reviewed compact table:
   [`../../data/ia_two_interval_mahler_screen_20260717.csv`](../../data/ia_two_interval_mahler_screen_20260717.csv)
 - probe: `tools/probe_two_interval_mahler.py`
@@ -961,7 +961,7 @@ The audit also corrects the earlier coordinate interpretation:
 ```
 
 - result file:
-  [`selector-phase-emp-results.md`](./integer-admissibility/selector-phase/selector-phase-emp-results.md)
+  [`selector-phase-emp-results.md`](integer-admissibility/selector-phase/results/selector-phase-emp-results.md)
   (SP-ER1)
 - reviewed compact table:
   [`../../data/ia_shadow_ab_displacement_profile_20260717.csv`](../../data/ia_shadow_ab_displacement_profile_20260717.csv)
@@ -1012,7 +1012,7 @@ generic $2$-adic finite null; neither address result proves an asymptotic
 bound.
 
 - canonical result file:
-  [`wall-unification-emp-results.md`](./integer-admissibility/wall-unification/wall-unification-emp-results.md)
+  [`wall-unification-emp-results.md`](integer-admissibility/wall-unification/results/wall-unification-emp-results.md)
 - raw artifacts and exact reproduction commands: linked within that result
   file
 - boundary: the declared catalog and canonical finite domains only.
@@ -1050,7 +1050,7 @@ repeated scarcity/nearest-miss pattern and the failure modes of naive probes;
 it does not establish a universal integer-supply wall.
 
 - canonical selector-phase result:
-  [`selector-phase-emp-results.md`](./integer-admissibility/selector-phase/selector-phase-emp-results.md)
+  [`selector-phase-emp-results.md`](integer-admissibility/selector-phase/results/selector-phase-emp-results.md)
 - frozen cross-program attrition synthesis:
   [`integer-supply-attrition-survey-2026-07-27.md`](./archive/integer-supply/integer-supply-attrition-survey-2026-07-27.md)
 - frozen synthesis and provenance: linked by SP-ER2
@@ -1116,9 +1116,9 @@ a prime power deficient for both resultants.  This is an exact finite
 common-prime statement, not an all-row theorem.
 
 - canonical result:
-  [`constrained-rho-families-emp-results.md`](./integer-admissibility/constrained-rho-families/constrained-rho-families-emp-results.md)
+  [`constrained-rho-families-emp-results.md`](integer-admissibility/constrained-rho-families/results/constrained-rho-families-emp-results.md)
   (E1), with prime-local refinement in
-  [`prime-local-coordination-emp-results.md`](./integer-admissibility/prime-local-coordination/prime-local-coordination-emp-results.md)
+  [`prime-local-coordination-emp-results.md`](integer-admissibility/prime-local-coordination/results/prime-local-coordination-emp-results.md)
   (PLC-E1)
 - exact tool and focused tests: `tools/probe_two_knight_resultants.py` and
   `tests/test_probe_two_knight_resultants.py`, plus
@@ -1190,7 +1190,7 @@ The adversarial-pseudocycle workspace promotes two durable finite findings:
    mismatch map is neither edge-injective nor uniformly local.
 
 - canonical empirical results:
-  [`adversarial-pseudocycle-emp-results.md`](./integer-admissibility/adversarial-pseudocycle/adversarial-pseudocycle-emp-results.md)
+  [`adversarial-pseudocycle-emp-results.md`](integer-admissibility/adversarial-pseudocycle/results/adversarial-pseudocycle-emp-results.md)
   (`APS-E1`--`APS-E2`)
 - exact tools and focused tests:
   `tools/analyze_aps_seam_spectrum.py`,
@@ -1217,7 +1217,7 @@ panel, and an unclassified frequency attains the full row envelope on every
 row.
 
 - canonical empirical result:
-  [`sparse-zero-avoidance-emp-results.md`](./integer-admissibility/sparse-zero-avoidance/sparse-zero-avoidance-emp-results.md)
+  [`sparse-zero-avoidance-emp-results.md`](integer-admissibility/sparse-zero-avoidance/results/sparse-zero-avoidance-emp-results.md)
   (`SZA-E1`)
 - boundary: the exact four-row panel and declared bounded threshold grid; no
   growing-complexity, asymptotic, or universal Fourier conclusion.
@@ -1235,7 +1235,7 @@ activity has positive deficit on $5{,}572$ chains and reaches deficit $50$.
 No terminal hit occurs in the census.
 
 - canonical empirical result:
-  [`space-scale-rigidity-emp-results.md`](./integer-admissibility/space-scale-rigidity/space-scale-rigidity-emp-results.md)
+  [`space-scale-rigidity-emp-results.md`](integer-admissibility/space-scale-rigidity/results/space-scale-rigidity-emp-results.md)
   (`SSR-E1`)
 - boundary: exactly the stated finite rows; no asymptotic near-injectivity,
   terminal exclusion, random-hash law, or universal carry theorem.
@@ -1250,7 +1250,7 @@ root/residual excluded-family census, and matched missing-target decision
 frontier.
 
 - canonical empirical report:
-  [`IA16-finite-report.md`](./integer-admissibility/compute-returns/IA16-finite-report.md)
+  [`IA16-finite-report.md`](integer-admissibility/results/IA16-finite-report.md)
 - boundary: exactly the four stated finite domains; no zero uniqueness,
   asymptotic row law, prime supply, actual-cycle obstruction, or generic
   Collatz exclusion.

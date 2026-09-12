@@ -11,6 +11,13 @@ from collections import Counter
 from dataclasses import asdict, dataclass
 from pathlib import Path
 
+try:
+    from tools.ia_layout import ROOT as LAYOUT_ROOT
+    from tools.ia_layout import relocate_markdown, resolve_path
+except ModuleNotFoundError:  # Direct execution from tools/.
+    from ia_layout import ROOT as LAYOUT_ROOT
+    from ia_layout import relocate_markdown, resolve_path
+
 FIELDS = (
     "source_result",
     "inventory_population",
@@ -446,7 +453,12 @@ def render_markdown(rows: list[HistoricalRow]) -> str:
             "",
         ]
     )
-    return "\n".join(lines)
+    original = (
+        LAYOUT_ROOT
+        / "docs/research/integer-admissibility/canonical-results-consolidation"
+        / "canonical-historical-classification.md"
+    )
+    return relocate_markdown("\n".join(lines), original, resolve_path(original))
 
 
 def default_paths(repo_root: Path) -> dict[str, Path]:
@@ -454,12 +466,12 @@ def default_paths(repo_root: Path) -> dict[str, Path]:
     ia_root = repo_root / "docs" / "research" / "integer-admissibility"
     workspace = ia_root / "canonical-results-consolidation"
     return {
-        "stable": workspace / "stable-result-inventory.csv",
-        "children": workspace / "canonical-child-topology.csv",
-        "crosswalk": workspace / "canonical-provenance-crosswalk.md",
-        "source_historical_codes": workspace / "canonical-source-historical-codes.csv",
-        "csv_output": workspace / "canonical-historical-classification.csv",
-        "markdown_output": workspace / "canonical-historical-classification.md",
+        "stable": workspace / "reference/stable-result-inventory.csv",
+        "children": workspace / "reference/canonical-child-topology.csv",
+        "crosswalk": workspace / "reference/canonical-provenance-crosswalk.md",
+        "source_historical_codes": workspace / "reference/canonical-source-historical-codes.csv",
+        "csv_output": workspace / "reference/canonical-historical-classification.csv",
+        "markdown_output": workspace / "reference/canonical-historical-classification.md",
     }
 
 

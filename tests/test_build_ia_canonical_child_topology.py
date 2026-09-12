@@ -16,9 +16,9 @@ WORKSPACE = ROOT / "docs" / "research" / "integer-admissibility" / "canonical-re
 PROCESS_ARCHIVE = WORKSPACE / "archive" / "process-through-2026-07-27"
 AUDIT = PROCESS_ARCHIVE / "independent-result-promotion-audit.md"
 DECISIONS = PROCESS_ARCHIVE / "independent-result-attachment-decisions.csv"
-FAMILIES = WORKSPACE / "canonical-family-topology.csv"
-CHILDREN = WORKSPACE / "canonical-child-topology.csv"
-IAH_REGISTER = WORKSPACE / "iah-family-register.md"
+FAMILIES = WORKSPACE / "reference/canonical-family-topology.csv"
+CHILDREN = WORKSPACE / "reference/canonical-child-topology.csv"
+IAH_REGISTER = WORKSPACE / "reference/iah-family-register.md"
 
 
 def _tracked_rows() -> list[dict[str, str]]:

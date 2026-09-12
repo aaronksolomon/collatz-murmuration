@@ -11,9 +11,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 WORKSPACE = ROOT / "docs/research/integer-admissibility/manuscript-v5"
-SOURCE = WORKSPACE / "manuscript-review.md"
-BIBLIOGRAPHY = WORKSPACE / "references.bib"
-RELEASE_METADATA = WORKSPACE / "release.json"
+SOURCE = WORKSPACE / "source/manuscript-review.md"
+BIBLIOGRAPHY = WORKSPACE / "source/references.bib"
+RELEASE_METADATA = WORKSPACE / "release/release.json"
 TMP = ROOT / "tmp/pdfs/ia-v5"
 OUTPUT_DIR = ROOT / "output/pdf"
 OUTPUT = OUTPUT_DIR / "ia-v5-review.pdf"
@@ -388,7 +388,7 @@ def main() -> None:
             "--to=latex",
             "--citeproc",
             f"--bibliography={BIBLIOGRAPHY}",
-            f"--resource-path={WORKSPACE}",
+            f"--resource-path={SOURCE.parent}",
             f"--lua-filter={SECTION_FILTER}",
             f"--lua-filter={RESULT_FILTER}",
             f"--lua-filter={PROOF_FILTER}",
@@ -420,8 +420,8 @@ def main() -> None:
         f"-output-directory={TMP}",
         str(PRODUCTION_TEX),
     ]
-    run(latex_command, log, cwd=WORKSPACE)
-    run(latex_command, log, cwd=WORKSPACE)
+    run(latex_command, log, cwd=SOURCE.parent)
+    run(latex_command, log, cwd=SOURCE.parent)
 
     generated_pdf = TMP / "manuscript-production.pdf"
     shutil.copyfile(generated_pdf, OUTPUT)

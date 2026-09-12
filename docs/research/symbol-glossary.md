@@ -6,9 +6,9 @@ reference for documents written against the pre-canonical symbol baseline; it
 is no longer maintained and must not receive new symbol entries.
 
 For current and new Collatz research, the sole maintained registry is
-[`integer-admissibility/ia-canonical-symbol-glossary.md`](./integer-admissibility/ia-canonical-symbol-glossary.md),
+[`integer-admissibility/ia-canonical-symbol-glossary.md`](integer-admissibility/reference/ia-canonical-symbol-glossary.md),
 with statement-level historical and RT/RE dispositions in the
-[`Phase D audit`](./integer-admissibility/canonical-results-consolidation/canonical-historical-symbol-translation.md).
+[`Phase D audit`](integer-admissibility/canonical-results-consolidation/reference/canonical-historical-symbol-translation.md).
 The historical entries below remain unchanged so older source results, proof
 files, ledgers, snapshots, and archives retain a stable reference. They do not
 override the maintained canonical registry.

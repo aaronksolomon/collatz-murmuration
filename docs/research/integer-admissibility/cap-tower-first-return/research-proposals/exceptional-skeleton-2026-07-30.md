@@ -6,13 +6,13 @@
 
 **Proposal index:** [`README.md`](README.md)
 
-**Governing proved results:** [`CTF-R15--CTF-R15c`](../cap-tower-first-return-results.md)
+**Governing proved results:** [`CTF-R15--CTF-R15c`](../results/cap-tower-first-return-results.md)
 
-**Finite evidence:** [`CTF-E18`](../cap-tower-first-return-emp-results.md)
+**Finite evidence:** [`CTF-E18`](../results/cap-tower-first-return-emp-results.md)
 
-**Proof audit:** [`ctf-exceptional-skeleton-proof-audit.md`](../ctf-exceptional-skeleton-proof-audit.md)
+**Proof audit:** [`ctf-exceptional-skeleton-proof-audit.md`](../archive/audits/ctf-exceptional-skeleton-proof-audit.md)
 
-**Active provenance ledger:** [`cap-tower-first-return-work-04.md`](../cap-tower-first-return-work-04.md)
+**Active provenance ledger:** [`cap-tower-first-return-work-04.md`](../work/cap-tower-first-return-work-04.md)
 
 ## 1. Decision in brief
 

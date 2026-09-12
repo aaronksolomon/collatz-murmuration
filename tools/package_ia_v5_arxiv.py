@@ -20,8 +20,8 @@ ARCHIVE = OUTPUT_DIR / "ia-v5-source.zip"
 MANIFEST = OUTPUT_DIR / "ia-v5-hashes.sha256"
 
 FIGURES = [
-    WORKSPACE / "new-introduction-v2/fig01_canonical_bridge.png",
-    WORKSPACE / "new-introduction-v2/fig02_profile_boundary.png",
+    WORKSPACE / "source/new-introduction-v2/fig01_canonical_bridge.png",
+    WORKSPACE / "source/new-introduction-v2/fig02_profile_boundary.png",
 ]
 
 

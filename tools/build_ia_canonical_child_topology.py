@@ -154,8 +154,8 @@ def default_paths(repo_root: Path) -> dict[str, Path]:
     return {
         "audit": process_archive / "independent-result-promotion-audit.md",
         "decisions": process_archive / "independent-result-attachment-decisions.csv",
-        "families": workspace / "canonical-family-topology.csv",
-        "output": workspace / "canonical-child-topology.csv",
+        "families": workspace / "reference/canonical-family-topology.csv",
+        "output": workspace / "reference/canonical-child-topology.csv",
     }
 
 
