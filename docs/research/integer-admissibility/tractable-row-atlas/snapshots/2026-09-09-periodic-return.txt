@@ -1,0 +1,528 @@
+An arithmetic obstruction to every finite periodic-carry repertoire
+
+The strongest step here is a method-limit theorem for fixed-carry bypasses.
+
+A successful defect tail does more than certify one escape. It also certifies an entire arithmetic progression on which the same defect mechanism fails at every slack. These failure progressions can be synchronized across any finite collection of fixed carries whose signed trajectories are certified eventually periodic.
+
+Consequently:
+
+\boxed{
+\begin{array}{c}
+\text{No finite repertoire of such carries can provide a universal}\\
+\text{bounded-excursion escape rule on the complete residue cones}\\
+\text{above }H_k^-1^m0^\ell.
+\end{array}}
+
+This is not yet a limitation on exclusion throughout the actual critical-window domain. The progression of non-firing lengths might itself be excluded by critical-state constraints. The theorem identifies precisely the unbounded family that such a transfer argument would have to discharge.
+
+The key mechanism is a coupling of two geometries:
+
+\boxed{
+\text{\(2\)-adic agreement forces replay of a successful prefix;}
+\quad
+\text{ordinary sign forces the replayed continuation to fail.}
+}
+
+No new numerical threshold or census is used.
+
+⸻
+
+1. The defect problem and its rational interpretation
+
+Use e for the local defect-tail weight, to distinguish it from the row parameter z=n-u. For an integer a\ge1, define
+
+\mathfrak D_a
+:=
+\left\{
+e\ge1:
+\exists R,\quad
+R\text{ ends in }1,\quad
+|R|_1=e,\quad
+\rho(R)=a3^e-1
+\right\}.
+\tag{1}
+
+If e\in\mathfrak D_a, the minimal tail R is unique by the retained valuation decoder. Appending zeros changes its length but not its numerator.
+
+The numerator convention and affine word action are those of the packet:
+
+T_R(x)=\frac{3^{|R|_1}x+\rho(R)}{2^{|R|}}.
+
+The full cycle target remains D\mid\rho(w); the auxiliary defect problem is not another independent cycle obstruction. 
+
+Introduce the rational point
+
+\xi_{a,e}:=-a+3^{-e}.
+\tag{2}
+
+Its denominator is odd, so parity and the shortcut map are well-defined. The defect identity is exactly
+
+\boxed{
+T_R(\xi_{a,e})=0.
+}
+\tag{3}
+
+Moreover, R is the actual parity itinerary of \xi_{a,e}, not merely a formal sequence of affine branches. To see this, the endpoint equation gives
+
+3^e\xi_{a,e}+\rho(R)\equiv0\pmod{2^{|R|}}.
+
+Reducing modulo 2 forces the first branch to match the parity of \xi_{a,e}; division by that first branch and induction give every subsequent parity.
+
+Thus the defect tails are first-arrival paths to 0 for the rational family -a+3^{-e}. Ending in 1 ensures that the arrival is not followed by redundant zeros.
+
+The use of congruent rational starting points to force equal parity prefixes is the finite-prefix part of the standard 2-adic parity correspondence. The new obstruction below comes from what happens after that common prefix. 
+
+⸻
+
+2. One successful tail isolates its exponent
+
+We first need a small dynamical fact.
+
+Lemma 1 — A rational interval with no return to zero
+
+Status: proved.
+
+For the shortcut map on rationals with odd denominator,
+
+\boxed{
+-\frac13<x<0
+\quad\Longrightarrow\quad
+T^j(x)\ne0\quad\text{for every }j\ge0.
+}
+\tag{4}
+
+The same non-return conclusion holds for x>0.
+
+Proof. An even step keeps a point of (-1/3,0) in that interval. Its first odd step, if one occurs, sends it to a strictly positive number. Positive numbers remain positive under either branch. If no odd step occurs, repeated halvings never reach zero. ∎
+
+Theorem 2 — Successful-tail isolation
+
+Status: proved.
+
+Suppose e\in\mathfrak D_a, witnessed by a minimal defect tail R of length L. Then L\ge2.
+
+For every nonzero integer h with e+h\ge1,
+
+\boxed{
+3^h\equiv1\pmod{2^L}
+\quad\Longrightarrow\quad
+e+h\notin\mathfrak D_a.
+}
+\tag{5}
+
+Negative powers in (5) are interpreted using the inverse of 3 modulo 2^L.
+
+In particular, put
+
+P_L:=2^{\max\{1,L-2\}}.
+\tag{6}
+
+Then
+
+\boxed{
+\mathfrak D_a\cap
+\bigl(e+P_L\mathbb Z\bigr)
+=
+\{e\}.
+}
+\tag{7}
+
+Proof
+
+A length-one tail ending in 1 has numerator 1 and weight 1. It would require 3a-1=1, impossible for integer a. Hence L\ge2.
+
+Let
+
+\xi=-a+3^{-e},
+\qquad
+\xi'=-a+3^{-(e+h)}.
+
+The congruence in (5) gives
+
+\xi'\equiv\xi\pmod{2^L}.
+
+Therefore their first L parity bits agree. Since R takes \xi to 0, the same actual prefix takes \xi' to
+
+\begin{aligned}
+T^L(\xi')
+&=
+\frac{3^e\xi'+\rho(R)}{2^L}\\
+&=
+\boxed{\frac{3^{-h}-1}{2^L}}.
+\end{aligned}
+\tag{8}
+
+If h>0, this lies in
+
+(-2^{-L},0)\subset(-1/3,0).
+
+If h<0, it is strictly positive. In either case Lemma 1 prevents any later arrival at 0.
+
+Nor could \xi' have arrived at 0 before time L: after such an arrival all later parity bits would be zero, whereas R ends in 1. Thus \xi' has no defect tail.
+
+Finally,
+
+3^{P_L}\equiv1\pmod{2^L},
+
+which follows directly by repeated squaring from 3^2=1+8. This proves (7). ∎
+
+The finite certificate behind the theorem
+
+For h>0, there is also a purely numerator-level description.
+
+The target at weight e+h is
+
+a3^{e+h}-1
+=
+3^h(a3^e-1)+(3^h-1).
+\tag{9}
+
+When 2^L\mid3^h-1, the first e steps of the valuation ladder replay the one-positions of R exactly. After those contributions are removed, the remaining mass is
+
+3^h-1.
+
+But the remaining h ones must all occur after position L-1. Their very first contribution would be at least
+
+2^L3^{h-1}\ge4\cdot3^{h-1}>3^h-1.
+
+So the continuation is impossible.
+
+A known successful tail therefore supplies a finite, reusable certificate of failure for infinitely many larger targets, without decoding those larger targets.
+
+⸻
+
+3. An explicit all-slack failure family for carry 55
+
+The known m=5 defect tail is
+
+R=00110101,
+\qquad
+|R|=8,\qquad |R|_1=4,
+\qquad
+\rho(R)=404=5\cdot3^4-1.
+\tag{10}
+
+Theorem 2 gives
+
+\boxed{
+4+64j\notin\mathfrak D_5
+\qquad(j\ge1).
+}
+\tag{11}
+
+For carry 55, the signed shadow satisfies
+
+m=3r+5
+\quad\Longrightarrow\quad
+\operatorname{ShMag}_m=5,\qquad
+\operatorname{ShEven}_m=r+4.
+
+Hence:
+
+Corollary 3 — Carry-55 non-firing progression
+
+Status: proved.
+
+For every j\ge1,
+
+\boxed{
+m=5+192j
+\quad\Longrightarrow\quad
+\nexists H_{\mathrm{tail},m}:
+\begin{cases}
+|H_{\mathrm{tail},m}|_1=m,\\
+\rho(H_{\mathrm{tail},m})
+=7\cdot3^m-2^{m-3}.
+\end{cases}
+}
+\tag{12}
+
+The nonexistence is over all lengths, so it holds at every slack \ell.
+
+This is not an extrapolation of the completed m\le128 probe. It is an exact infinite-family theorem obtained from its m=5 witness.
+
+The later m=146 success is compatible with (12): it lies in a different exponent class. Thus both facts survive simultaneously:
+
+\boxed{
+\text{late successful re-entry occurs;}
+\qquad
+\text{entire unbounded progressions are permanently unavailable.}
+}
+\tag{13}
+
+Neither observation determines whether the total success set is finite or infinite.
+
+⸻
+
+4. Every arithmetic progression contains an all-failure progression
+
+The isolation theorem has a stronger coverage consequence than one example.
+
+Theorem 4 — Arithmetic avoidance on a defect ray
+
+Status: proved.
+
+Fix a\ge1. Every infinite arithmetic progression of positive integers contains an infinite arithmetic subprogression disjoint from \mathfrak D_a.
+
+More explicitly, given
+
+\mathcal A=\{e_0+qt:t\ge0\},
+\qquad q\ge1,
+
+there are e_1,q_1\ge1 such that
+
+\boxed{
+\{e_1+q_1t:t\ge0\}
+\subseteq
+\mathcal A\setminus\mathfrak D_a.
+}
+\tag{14}
+
+Proof
+
+If \mathcal A\cap\mathfrak D_a=\varnothing, use \mathcal A itself.
+
+Otherwise choose one successful e_*\in\mathcal A, with tail length L. Put
+
+q_1:=\operatorname{lcm}(q,P_L).
+
+Then
+
+e_*+q_1(1+t)\in\mathcal A
+
+and is different from e_* while congruent to it modulo P_L. Theorem 2 excludes every such exponent. ∎
+
+This does not give a density estimate or an efficient procedure for discovering the subprogression. It gives a coverage obstruction: no arithmetic progression can consist entirely of successful defect exponents.
+
+The same conclusion holds for any finite collection of affine defect rays.
+
+Corollary 4.1 — Simultaneous avoidance of finitely many affine rays
+
+Status: proved.
+
+Fix finitely many triples
+
+(a_i,\alpha_i,\beta_i),
+\qquad
+a_i,\alpha_i\ge1,
+
+and consider, for sufficiently large t,
+
+e_i(t)=\alpha_i t+\beta_i.
+
+Every arithmetic progression of such t’s contains an arithmetic subprogression on which
+
+\boxed{
+e_i(t)\notin\mathfrak D_{a_i}
+\qquad\text{for every }i.
+}
+\tag{15}
+
+Proof. Apply Theorem 4 successively. At each step refine the current progression; previously established failures are preserved. There are only finitely many rays. ∎
+
+This finite-intersection statement is what makes the result relevant beyond carry 55.
+
+⸻
+
+5. No finite periodic-carry repertoire covers the growing-odd direction
+
+Let \mathcal P be a finite set of fixed carries C\ge2. Assume that for each C\in\mathcal P, the signed trajectory
+
+T^m(-(C+1))
+
+has a certified eventual period. No assertion is made about signed trajectories outside this supplied collection.
+
+Define the all-slack admissibility set
+
+\mathfrak A_C
+:=
+\left\{
+m\ge2:
+C\text{ is an admissible terminal suffix carry for some }\ell\ge1
+\right\}.
+\tag{16}
+
+The retained shadow–defect correspondence says that, once the shadow has at least one even step,
+
+\boxed{
+m\in\mathfrak A_C
+\iff
+\operatorname{ShEven}_m
+\in
+\mathfrak D_{\operatorname{ShMag}_m}.
+}
+\tag{17}
+
+Theorem 5 — Simultaneous all-slack failure of a finite carry repertoire
+
+Status: proved under the displayed certified-periodicity hypothesis.
+
+Every infinite arithmetic progression of sufficiently large m’s contains an infinite arithmetic subprogression \mathcal M such that
+
+\boxed{
+m\in\mathcal M
+\quad\Longrightarrow\quad
+m\notin\mathfrak A_C
+\qquad\text{for every }C\in\mathcal P.
+}
+\tag{18}
+
+Equivalently, all carries in the repertoire fail on \mathcal M, for every trailing slack.
+
+Proof
+
+First discard carries whose signed trajectories eventually reach -1. By the fixed-point capture barrier, any such carry other than 0 or 1 eventually has no defect tail.
+
+For each remaining carry, its eventual period contains a positive number of even steps. An all-odd negative integer period would be the fixed point -1, already handled.
+
+Refine the given progression so that its step is a common multiple of all the certified periods, and begin beyond their transients. On this progression, for each C,
+
+\operatorname{ShMag}_{m_0+Qt}=a_C
+
+is constant, while
+
+\operatorname{ShEven}_{m_0+Qt}
+=
+\alpha_Ct+\beta_C,
+\qquad \alpha_C\ge1.
+
+Apply Corollary 4.1 to these finitely many affine rays, then use (17). ∎
+
+Why adaptivity does not repair this particular failure
+
+The theorem does not restrict how a procedure chooses among the carries. It may perform arbitrary arithmetic, inspect the whole word, or choose adaptively.
+
+On \mathcal M, every permitted nontrivial carry lacks its required suffix at every slack. There is nothing for the selector to choose.
+
+This is a limitation of the fixed repertoire, not a runtime lower bound and not a restriction on procedures that introduce new carries.
+
+A related finite-state consequence is immediate. A time-homogeneous finite-state scanner of these periodic shadows and bounded residue data has eventually periodic output. If it soundly authorizes a carry in \mathcal P at infinitely many lengths, its authorization set contains an arithmetic progression, contradicting Theorem 5. Such a scanner can soundly authorize only finitely many lengths. Unbounded arithmetic registers or a defect-tail oracle lie outside that statement.
+
+⸻
+
+6. Transfer to the complete upward cone
+
+Specialize again to
+
+W=H_k^-1^m0^\ell,
+\qquad
+k\ge2,\quad
+\operatorname{Surp}\in\{0,1\}.
+
+The suffix interface applies to every upward same-residue word, not merely a selected chart.
+
+The two exceptional fixed carries have already been classified:
+
+\begin{array}{c|l}
+C=0&
+\text{the suffix is frozen; the only strict upward head is }H_k^+,\\
+&\text{with }k+2\text{ excursions};\\[1mm]
+C=1&
+\text{the required one-slot head is impossible}.
+\end{array}
+\tag{19}
+
+Thus the finite-repertoire theorem gives a bounded-arity obstruction directly in the complete cone.
+
+Corollary 6 — No universal bounded-arity escape from a fixed periodic repertoire
+
+Status: proved on the complete unrestricted residue cones.
+
+Fix an excursion budget r\ge1 and a finite repertoire \mathcal P as in Theorem 5. There is an unbounded arithmetic progression \mathcal M such that, whenever
+
+m\in\mathcal M,\qquad k+2>r,\qquad \ell\ge1,
+
+there is no strict upward same-residue word \widetilde W satisfying both
+
+\boxed{
+\#\operatorname{Exc}(W,\widetilde W)\le r
+}
+\tag{20}
+
+and
+
+\boxed{
+\operatorname{SufCarry}_m(\widetilde W)
+\in\mathcal P\cup\{0,1\}.
+}
+\tag{21}
+
+The cone itself is not empty: the inherited partner
+
+H_k^+1^m0^\ell
+
+remains present with its k+2 excursions.
+
+Proof
+
+Theorem 5 removes every carry in \mathcal P. Equation (19) removes carry 1 and makes the only strict carry-0 escape exceed the budget. ∎
+
+Intersecting with a retained canonical or other physical prior cannot create a missing escape. Likewise, extra padding cannot create a defect tail excluded by (18).
+
+However, this does not prove that the lower word survives the actual critical-component and hidden-state windows. It also does not rule out a small escape using a carry outside the repertoire. Those are essential limits, not optional qualifications.
+
+⸻
+
+7. What this forces at the actual hard frontier
+
+The result changes the next obligation for a fixed-carry strategy.
+
+Suppose a proposed generic argument uses a finite repertoire of certified periodic carries to supply small escapes whenever a critical carrier survives. Theorem 5 produces an arithmetic progression \mathcal M on which that escape arm is unavailable at every slack.
+
+The argument must therefore do one of the following on the corresponding actual carriers:
+
+\boxed{
+\begin{array}{l}
+\text{prove their critical-component/hidden-window incompatibility;}\\
+\text{produce a genuinely new carry outside the finite repertoire;}\\
+\text{or use another target-specific rejection mechanism.}
+\end{array}}
+\tag{22}
+
+In particular, adding finitely many more successful periodic carries cannot remove this obligation. It changes the missing progression, but another common missing progression remains.
+
+For the single carry 55, an explicit required test class is already
+
+\boxed{
+W=H_k^-1^{\,5+192j}0^\ell,
+\qquad
+k\ge2,\quad j\ge1,\quad \ell\ge1.
+}
+\tag{23}
+
+The theorem says that carry 55 cannot bypass these words. It does not say that they furnish cycles, that they have no other bypass, or that they survive the critical tests.
+
+The decisive unresolved intersection is therefore:
+
+\boxed{
+\begin{array}{c}
+\text{actual critical-window realization}\\
+\cap\ \text{retained canonical physical carrier}\\
+\cap\ \text{a simultaneous failure progression for the current repertoire}.
+\end{array}}
+\tag{24}
+
+The supplied window test can exclude a carrier, but its survival does not impose hidden closure. That distinction continues to govern this transfer. Pasted markdown.md
+
+No factorization of D was used. The auxiliary obstruction remains meaningful for prime D, but generic row exclusion still requires the full cycle-facing target and window conditions. Pasted markdown (4).md
+
+Net advance
+
+The new lemma is not another decoder. It shows that a successful decoding obstructs its own arithmetic continuations:
+
+\boxed{
+\rho(R)=a3^e-1,\quad |R|=L
+\Longrightarrow
+\mathfrak D_a\cap
+\left(e+2^{\max(1,L-2)}\mathbb Z\right)
+=\{e\}.
+}
+
+Its consequence is a precise method limit:
+
+\boxed{
+\text{A finite collection of fixed periodic shadows cannot cover
+the growing-odd direction with valid defect tails.}
+}
+
+The next useful advance must therefore couple the critical-window survivors to new, unbounded carry structure, or independently exclude the arithmetic failure families. More isolated successes within a fixed finite repertoire do not supply that coupling.

@@ -1,0 +1,894 @@
+# Odd-suffix stabilization and the remaining growing-slack obstruction
+
+There are two new conclusions.
+
+**First, growing odd suffix mass can preserve the complete escape obstruction.** In particular, for every \(k\ge1\), \(t\ge2\), and \(0\le\ell\le5\), the complete upward residue cone above
+
+$$
+H_k^-1^t0^\ell
+$$
+
+contains exactly the two inherited endpoints at surplus \(0\) or \(1\). Its minimum upward escape arity is still \(k+2\). This is not a declared-chart statement.
+
+**Second, fixed trailing-zero slack cannot carry this obstruction into an unbounded family of critical-window realizations.** A new two-shadow argument handles simultaneous growth of \(k\) and \(t\), rather than treating either as bounded remaining odd mass. For each fixed \(\ell\), it reduces all possible joint critical-component/hidden-window realizations to an effective finite domain.
+
+The useful abstraction is a **finite carry automaton for monotone deformations of a dense odd suffix**. Its state space depends on the trailing-zero budget \(\ell\), not on \(k\) or \(t\). More strongly, it has only two reachable recurrent modes. That classification explains both the persistence of the obstruction and where new bypasses must enter.
+
+The actual scalable question consequently moves to **growing \(\ell\)**. No realization or exclusion of that remaining branch is claimed below.
+
+---
+
+## 1. The suffix-extension problem as a whole-cone problem
+
+Let \(A\) be any binary word of length \(a\) and weight \(h\), and fix
+
+$$
+W=A1^t0^\ell,\qquad t\ge1.
+$$
+
+Write \(S=\operatorname{Surp}\). Define its complete upward residue cone by
+
+$$
+\mathcal U_S(W):=
+\left\{
+Z:
+\begin{array}{l}
+|Z|=a+t+\ell,\quad |Z|_1=h+t,\\
+W\preceq Z,\\
+\rho(Z)\equiv\rho(W)\pmod{3^{h+t+S}}
+\end{array}
+\right\}.
+\tag{1}
+$$
+
+The order is the retained one-position order: every one-position moves weakly right. A retained physical prior is imposed by intersecting (1) with that prior; it is not silently enlarged.
+
+For a carrier with observed component \(Q\), terminal state \(x_*\), and observed exit \(y_*\), the full-\(D\) target remains
+
+$$
+\rho(QW)-Dx_*
+=
+2^{|Q|}3^{|W|_1}
+\bigl(y_*-\operatorname{PreIn}(W)\bigr).
+\tag{2}
+$$
+
+Thus the residue cone describes admissible incoming aliases, not closure. The exact entrance equality remains necessary. This preserves the distinction between a pinned necessary integer and an actual zero completion. 
+
+### Theorem 1 — Exact finite-interface decomposition of the upward cone
+
+**Status: proved.**
+
+For \(Z\succeq W\), write the positions of its final \(t\) ones as
+
+$$
+a+i+\delta_i,\qquad 0\le i<t.
+$$
+
+Then necessarily
+
+$$
+\boxed{
+0\le\delta_0\le\delta_1\le\cdots\le\delta_{t-1}\le\ell.
+}
+\tag{3}
+$$
+
+Read these displacements from right to left. Starting with \(C_0=0\), define
+
+$$
+\boxed{
+C_{j+1}
+=
+\frac{2C_j+2^{\delta_{t-1-j}}-1}{3},
+\qquad 0\le j<t.
+}
+\tag{4}
+$$
+
+Let
+
+$$
+r:=\delta_0.
+$$
+
+The first \(h\) ones of \(Z\) form a word \(R\) of length \(a+r\), with
+
+$$
+A0^r\preceq R.
+$$
+
+Then
+
+$$
+\boxed{
+Z\in\mathcal U_S(W)
+}
+$$
+
+holds exactly when all carries in (4) are integers and
+
+$$
+\boxed{
+\rho(R)\equiv
+\rho(A)-2^aC_t
+\pmod{3^{h+S}}.
+}
+\tag{5}
+$$
+
+Every integer carry obeys
+
+$$
+\boxed{
+0\le C_j<2^\ell-1
+}
+\tag{6}
+$$
+
+when \(\ell\ge1\). The case \(\ell=0\) is the trivial all-zero displacement sequence.
+
+### Proof
+
+The lower bound in (3) is the upward-order condition. Strict increase of successive one-positions gives \(\delta_{i+1}\ge\delta_i\). The final available position gives \(\delta_{t-1}\le\ell\).
+
+The numerator difference splits exactly as
+
+$$
+\begin{aligned}
+\rho(Z)-\rho(W)
+={}&3^t\bigl(\rho(R)-\rho(A)\bigr)\\
+&+2^a\sum_{i=0}^{t-1}
+2^i(2^{\delta_i}-1)3^{t-1-i}.
+\end{aligned}
+\tag{7}
+$$
+
+The recurrence (4) gives
+
+$$
+C_t
+=
+\frac1{3^t}
+\sum_{i=0}^{t-1}
+2^i(2^{\delta_i}-1)3^{t-1-i}.
+\tag{8}
+$$
+
+If one intermediate carry has a nontrivial power of \(3\) in its denominator, every subsequent carry does too: multiplication by \(2\) and addition of an integer cannot remove that denominator. Hence integrality of the final carry is equivalent to integrality throughout.
+
+Equation (7) now becomes
+
+$$
+\boxed{
+\rho(Z)-\rho(W)
+=
+3^t\bigl(\rho(R)-\rho(A)+2^aC_t\bigr),
+}
+\tag{9}
+$$
+
+proving (5). Finally, (4) is a strict contraction toward a value at most \(2^\ell-1\), starting at zero, proving (6). ∎
+
+### What the decomposition retains
+
+The entire added odd run is represented at the head interface by
+
+$$
+(r,C_t),
+$$
+
+with both coordinates ranging over finite sets depending only on \(\ell\). The remaining head constraint still uses the full required modulus \(3^{h+S}\). No phase information needed for carrier membership has been discarded.
+
+This is a whole-cone decomposition. It does not assume that a bypass lies in a product chart or that the retained prior is splice-closed.
+
+---
+
+## 2. The carry automaton has only two recurrent modes
+
+Form the finite directed graph with states \((\Delta,C)\), where
+
+$$
+0\le\Delta\le\ell,\qquad
+0\le C<2^\ell-1,
+$$
+
+and transitions
+
+$$
+(\Delta,C)\longrightarrow
+\left(\Delta',
+\frac{2C+2^{\Delta'}-1}{3}\right)
+$$
+
+whenever
+
+$$
+\Delta'\le\Delta
+$$
+
+and the new carry is integral. The initial state is \((\ell,0)\).
+
+The displacement coordinate never increases. This restriction makes the graph much more rigid than an arbitrary finite transducer.
+
+### Theorem 2 — Two-mode suffix stabilization
+
+**Status: proved.**
+
+For each fixed \(\ell\), the set of displacement words satisfying (3)–(4) is
+
+$$
+\boxed{
+\{0^t:t\ge1\}
+\;\cup\;
+\begin{cases}
+\{1^{t-1}2:t\ge1\},&\ell\ge2,\\
+\varnothing,&\ell<2,
+\end{cases}
+\;\cup\;\mathcal E_\ell,
+}
+\tag{10}
+$$
+
+where \(\mathcal E_\ell\) is a finite set.
+
+In particular, there is an effectively defined \(T_\ell\ge2\) such that, for \(t\ge T_\ell\), only these two forms remain:
+
+$$
+\boxed{
+\begin{array}{c|c|c}
+\text{Displacement word}&r&C_t\\ \hline
+0^t&0&0\\
+1^{t-1}2&1&1
+\end{array}}
+\tag{11}
+$$
+
+The second row requires \(\ell\ge2\).
+
+For the small-slack range,
+
+$$
+\boxed{
+T_\ell=2\text{ suffices for every }0\le\ell\le5.
+}
+\tag{12}
+$$
+
+### Proof of the recurrent-mode classification
+
+Any directed cycle has constant displacement label, say \(\Delta=d\). On that cycle, the carry evolves by the contraction
+
+$$
+C\longmapsto\frac{2C+2^d-1}{3}.
+$$
+
+Therefore every cycle must be a fixed point,
+
+$$
+C=2^d-1.
+\tag{13}
+$$
+
+I claim no such fixed point with \(d\ge2\) is reachable.
+
+Suppose it is reached for the first time after \(r\) steps. A step using displacement \(d\) can reach this fixed carry only from the same carry, so the first arrival must use a displacement greater than \(d\). Monotonicity then implies that all preceding displacements are at least \(d+1\).
+
+Reducing the iterated recurrence modulo \(2^{d+1}\) gives
+
+$$
+3^r(C+1)\equiv2^r\pmod{2^{d+1}}.
+$$
+
+At \(C=2^d-1\), this forces
+
+$$
+r=d.
+\tag{14}
+$$
+
+But \(d\) steps, each using displacement at least \(d+1\), give
+
+$$
+C\ge
+(2^{d+1}-1)
+\left(1-\left(\frac23\right)^d\right)
+>
+2^d-1
+\qquad(d\ge2).
+\tag{15}
+$$
+
+The strict inequality is equivalent to
+
+$$
+2^{d+1}-1<3^d,
+$$
+
+which holds for every \(d\ge2\). This is a contradiction.
+
+The fixed carry \(0\) can only follow zero displacements. The fixed carry \(1\) is first reached by displacement \(2\), and thereafter the only permissible continuation is displacement \(1\). In forward displacement order these are precisely
+
+$$
+0^t,\qquad 1^{t-1}2.
+$$
+
+Every other path lies in a finite acyclic part of the graph, so the exceptional language is finite.
+
+For \(\ell\le5\), the first reverse displacement must be even: \(0,2\), or \(4\). The first two give the stated modes. Displacement \(4\) produces carry \(5\), from which no second integral transition exists, since
+
+$$
+2\cdot5+2^{\Delta'}-1
+=
+9+2^{\Delta'}
+$$
+
+is never divisible by \(3\). This proves (12). ∎
+
+### The outside model
+
+The useful external connection is to **finite-state arithmetic transducers and pumping through recurrent states**. Stérin and Woods develop coupled binary/ternary transducers for the Collatz process and identify base conversion within that dynamics. The automaton above is a separate, restricted construction: it recognizes monotone suffix deformations, and the order restriction forces every recurrent component to be one of two single-state loops. No complexity claim from the general Collatz transducer model is being imported. ([arXiv][1])
+
+Here the abstraction produces a concrete theorem: increasing \(t\) eventually only prolongs one of two suffix modes. It cannot keep creating new kinds of suffix bypass at fixed \(\ell\).
+
+---
+
+## 3. The only nontrivial recurrent mode is blocked for \(H_k^-\)
+
+The nontrivial mode in (11) would give a word of the form
+
+$$
+Z=R\,1^{t-1}01\,0^{\ell-2},
+\tag{16}
+$$
+
+where
+
+$$
+|R|=a+1,\qquad |R|_1=h,\qquad
+A0\preceq R,
+$$
+
+and
+
+$$
+\rho(R)\equiv\rho(A)-2^a
+\pmod{3^{h+S}}.
+\tag{17}
+$$
+
+For the current core \(A=H_k^-\), this head fiber is empty even at surplus zero.
+
+### Theorem 3 — The one-slot head barrier
+
+**Status: proved.**
+
+For
+
+$$
+A=H_k^-=(101)^k1001100,\qquad
+a=3k+7,\qquad h=2k+3,
+$$
+
+there is no word \(R\) satisfying
+
+$$
+\boxed{
+\begin{aligned}
+|R|&=a+1,\qquad |R|_1=h,\\
+A0&\preceq R,\\
+\rho(R)&\equiv\rho(A)-2^a\pmod{3^h}.
+\end{aligned}}
+\tag{18}
+$$
+
+### Proof
+
+The core has the exact numerator
+
+$$
+\rho(A)=7\cdot3^h-35\cdot2^{3k+2}.
+$$
+
+Thus the proposed head residue is
+
+$$
+\rho(A)-2^a
+=
+7\cdot3^h-67\cdot2^{3k+2}.
+\tag{19}
+$$
+
+Split
+
+$$
+R=CD,\qquad |C|=3k+2,\qquad |D|=6,
+$$
+
+and put \(d=|D|_1\). The order condition implies that \(C\) contains at most \(2k+1\) ones, so
+
+$$
+d\ge2.
+\tag{20}
+$$
+
+Concatenation and (19) require
+
+$$
+3^d\mid 67+\rho(D).
+\tag{21}
+$$
+
+The complete six-bit classification of (21) is
+
+$$
+\begin{array}{c|c|c}
+D&d&(67+\rho(D))/3^d\\ \hline
+000000&0&67\\
+000001&1&33\\
+000100&1&25\\
+010000&1&23\\
+010100&2&9\\
+110000&2&8
+\end{array}
+\tag{22}
+$$
+
+This table has a short exact verification: starting with \(b_0=67\), read the six bits backward. At reverse step \(j\), a zero leaves \(b_j\) unchanged, while a one requires and applies
+
+$$
+b_{j+1}=\frac{b_j+2^{5-j}}3.
+$$
+
+Retain only integral transitions. The six leaves are exactly (22).
+
+By (20), only the final two rows are possible. The suffix \(110000\) places the penultimate one at \(3k+2\), earlier than its lower-word position \(3k+3\), violating \(A0\preceq R\).
+
+Hence \(D=010100\), with \(\rho(D)=14\). Equation (19) then implies
+
+$$
+\rho(C)\equiv-9\cdot2^{3k+2}
+\pmod{3^{2k+1}}.
+\tag{23}
+$$
+
+But \(C\) has \(2k+1>0\) ones, and the numerator of every word containing a one is a unit modulo \(3\): its last-one term is a power of \(2\), and all earlier terms are divisible by \(3\). Equation (23) is impossible. ∎
+
+This is an algebraic obstruction at the head interface. It uses neither a state window nor a claim about negative-cycle classification.
+
+---
+
+## 4. Complete no-bypass persistence for odd suffixes
+
+Combining the preceding theorems with the supplied complete unpadded-fiber classification gives the main escape result.
+
+### Theorem 4 — Odd-suffix persistence of the complete upward cone
+
+**Status: proved.**
+
+Fix \(\ell\ge0\). For every \(k\ge1\) and \(t\ge T_\ell\),
+
+$$
+\boxed{
+\mathcal U_S(H_k^-1^t0^\ell)
+=
+\left\{
+C1^t0^\ell:C\in\mathcal U_S(H_k^-)
+\right\}.
+}
+\tag{24}
+$$
+
+Consequently,
+
+$$
+\boxed{
+\mathcal U_S(H_k^-1^t0^\ell)
+=
+\begin{cases}
+\{H_k^-1^t0^\ell,\ H_k^+1^t0^\ell\},&S=0,1,\\
+\{H_k^-1^t0^\ell\},&S\ge2.
+\end{cases}}
+\tag{25}
+$$
+
+At surplus \(0\) or \(1\),
+
+$$
+\boxed{
+\min_{\substack{H_k^-1^t0^\ell\prec Z\\
+Z\in\mathcal U_S(H_k^-1^t0^\ell)}}
+\#\operatorname{Exc}(H_k^-1^t0^\ell,Z)
+=
+k+2.
+}
+\tag{26}
+$$
+
+For \(0\le\ell\le5\), all these statements hold for every \(t\ge2\).
+
+### Proof
+
+For \(t\ge T_\ell\), Theorem 2 leaves only the frozen suffix and the recurrent shifted suffix. Theorem 3 eliminates the shifted suffix. In the frozen branch, (5) is exactly the original head residue condition.
+
+The supplied unpadded classification then leaves \(H_k^-\) and \(H_k^+\) in the upward cone at surplus \(0,1\); its third surplus-zero word is incomparable with \(H_k^-\). A common suffix does not change the balanced-excursion count of the endpoint pair. ∎
+
+### What transfers to the actual carrier
+
+Intersecting (25) with a retained prior cannot create a new bypass. If that prior admits both endpoints, the complete minimum-arity obstruction remains.
+
+If the lower incoming history survives the supplied upper state window, its upward partner does too, by terminal order. Thus windows do not resolve the exchange obstruction once that lower history survives.
+
+Canonical admission must still be checked at the physical cut. The ordinary canonical language has the exact one-position ceilings supplied in the packet; it is not a minimum-state condition.  
+
+**What has now been settled:** adding a long block of ones is not analogous to adding zeros. With fixed trailing-zero slack, odd suffix growth eventually preserves the entire upward cone, not merely the prescribed cover.
+
+---
+
+## 5. Joint-window transfer: a two-shadow obstruction
+
+The no-bypass theorem does not establish a critical-window realization. The next argument addresses that missing conjunction.
+
+Its intended exclusion mechanism is specific:
+
+$$
+\boxed{
+\begin{array}{c}
+\text{For each fixed }\ell,\text{ consider all standing rows and all}\\
+H_k^-1^t0^\ell,\quad k,t\ge1,\quad S\in\{0,1\}.\\
+\text{The following inequalities reduce every joint critical-component/}\\
+\text{hidden-window realization to an effective finite domain.}
+\end{array}}
+\tag{27}
+$$
+
+An empty exact audit of that domain would prove uniform family exclusion on all standing rows. No numerical threshold is calculated here.
+
+### 5.1 A capacity inequality at a critical root
+
+Set
+
+$$
+\lambda:=\lambda_3=\log_2 3,
+$$
+
+and define
+
+$$
+\gamma:=\lambda-\frac1\lambda,\qquad
+\beta:=2-\frac1\lambda,\qquad
+\kappa:=1-\frac1\lambda.
+\tag{28}
+$$
+
+Let \(p\) be the first critical prefix within the observed component, with length \(q_0\) and weight \(A\). Let the hidden word have weight \(U\), so the remaining odd mass after \(p\) is
+
+$$
+U_0=U+S.
+$$
+
+By first-critical stopping,
+
+$$
+q_0=U_0+d_2+\theta,\qquad 0\le\theta<2.
+\tag{29}
+$$
+
+Suppose the necessary root integer \(x_*\) and the critical-prefix exit both lie in \([1,V]\). These are already licensed necessary-state tests. 
+
+Then
+
+$$
+\boxed{
+\log_2x_*
+<
+\gamma U_0+\beta d_2+\kappa\theta.
+}
+\tag{30}
+$$
+
+**Proof.** The supplied \(V\) obeys
+
+$$
+V<2^{d_2}(3/2)^u.
+$$
+
+The root and exit windows give
+
+$$
+x_*\le V,\qquad
+x_*\le\frac{2^{q_0}}{3^A}V.
+$$
+
+Therefore
+
+$$
+\log_2x_*
+<
+d_2+(\lambda-1)(A+U_0)
++\min(0,q_0-\lambda A).
+$$
+
+The expression depending on \(A\) is maximized at \(\lambda A=q_0\). Substituting (29) gives (30). ∎
+
+This is used below to exclude a scalable realization mechanism, not as a standalone sharpening of the state window.
+
+### 5.2 The two growing shadows force a larger terminal scale
+
+For a positive history of
+
+$$
+H_k^-1^t0^\ell,
+$$
+
+the supplied core parametrization and the \(t\)-one suffix give positive integers \(j,m\) satisfying
+
+$$
+\boxed{
+3^{2k+2}j-2^{t+5}m=1,
+}
+\tag{31}
+$$
+
+and
+
+$$
+\boxed{
+x_*=\frac{3^{t+1}m-1}{2^\ell}.
+}
+\tag{32}
+$$
+
+Indeed, the core exit is
+
+$$
+z=\frac{3^{2k+3}j-35}{32},
+$$
+
+and its following \(t\) odd bits require
+
+$$
+z+1=3\cdot2^t m.
+$$
+
+The two integer parameters provide different necessary lower estimates. From \(m\ge1\),
+
+$$
+x_*\ge\frac{3^{t+1}}{2^{\ell+1}}.
+$$
+
+From \(j\ge1\) in (31),
+
+$$
+x_*\ge
+\frac{3^{2k+t+3}}{2^{t+\ell+7}}.
+$$
+
+Equivalently,
+
+$$
+\boxed{
+\max\left\{
+\lambda t,\;
+2\lambda k+(\lambda-1)t
+\right\}
+\le
+\log_2x_*+\ell+7-3\lambda.
+}
+\tag{33}
+$$
+
+The first term detects the growing \(-1\) shadow in the terminal odd run. The second retains the preceding growing core shadow through that run. Treating either block merely as “remaining odd mass” loses this simultaneous constraint.
+
+Define
+
+$$
+\chi:=\frac{\lambda^2}{\lambda+1}.
+$$
+
+A convex combination of the two terms in (33) gives
+
+$$
+\max\left\{
+\lambda t,\;
+2\lambda k+(\lambda-1)t
+\right\}
+\ge
+\chi(2k+t).
+\tag{34}
+$$
+
+The crucial strict gap is
+
+$$
+\boxed{
+\Delta:=\chi-\gamma
+=
+\frac{\lambda+1-\lambda^2}{\lambda(\lambda+1)}
+>0.
+}
+\tag{35}
+$$
+
+Positivity needs no decimal estimate: \(3^5<2^8\) gives \(\lambda<8/5\), and \((8/5)^2<8/5+1\).
+
+### Theorem 5 — Growing odd mass requires growing padding or determinant deficit
+
+**Status: proved.**
+
+Every joint critical-component/hidden-window realization of
+
+$$
+H_k^-1^t0^\ell,\qquad k,t\ge1,
+$$
+
+at surplus \(S\) satisfies
+
+$$
+\boxed{
+\Delta(2k+t)
+<
+\ell+\beta d_2+C_S,
+}
+\tag{36}
+$$
+
+where
+
+$$
+\boxed{
+C_S:=9+\lambda S-\frac{5+S}{\lambda}.
+}
+\tag{37}
+$$
+
+### Proof
+
+Here
+
+$$
+U=2k+t+3.
+$$
+
+Combine (30), (33), and (34), then use \(\theta<2\). The constant simplifies to (37). ∎
+
+This is the new coupling: **simultaneously increasing the core repetitions and the terminal odd run does not freely compensate their window cost.** The lower terminal rate \(\chi\) is strictly greater than the critical-root capacity rate \(\gamma\).
+
+### 5.3 Effective finiteness at fixed padding
+
+The component may extend beyond its first critical prefix. Let that extension have length \(e\) and weight \(S\). Along a positive integer history, an odd step increases a state by at most a factor \(2\), while an even step halves it. Hence
+
+$$
+e\le\log_2V+2S.
+\tag{38}
+$$
+
+Using \(A\le q_0\), (29), and the supplied expression for \(V\), one obtains
+
+$$
+\boxed{
+\begin{aligned}
+n<&\left(2\lambda+\frac12\right)(2k+t)
++\ell+(\lambda+1)d_2\\
+&+4+8\lambda+(2\lambda+1)S.
+\end{aligned}}
+\tag{39}
+$$
+
+Combining (36) and (39) gives explicit constants, independent of \(k,t,n\), for which
+
+$$
+n<C_1\ell+C_2d_2+C_3
+\qquad(S=0,1).
+\tag{40}
+$$
+
+Now use the supplied denominator estimate
+
+$$
+d_2<\log_2(1000)+13.3\log_2n.
+$$
+
+For every fixed \(\ell\), (40) permits only finitely many \(n\). Equation (36) then bounds \(k,t\), and (32) with \(x_*\le V\) leaves finitely many history parameters.
+
+### Corollary — Fixed-padding two-shadow finiteness
+
+**Status: proved, using the supplied denominator estimate.**
+
+For each fixed \(\ell\ge0\), there are only finitely many standing-row joint critical-component/hidden-window realizations of
+
+$$
+\boxed{
+H_k^-1^t0^\ell,\qquad k,t\ge1,\qquad S\in\{0,1\}.
+}
+\tag{41}
+$$
+
+This allows both growing odd masses. It is not the earlier fixed-negative-period argument with bounded \(\operatorname{RestOdd}\).
+
+It does **not** establish that the finite set is empty. That is a remaining exact certificate obligation.
+
+---
+
+## 6. Revised disposition and the precise next task
+
+The two conclusions fit together without closing the remaining case prematurely:
+
+$$
+\boxed{
+\begin{array}{c}
+\text{Fixed zero slack: sufficiently long odd suffixes preserve}\\
+\text{the complete large-arity obstruction;}\\[1mm]
+\text{but fixed zero slack admits only finitely many}\\
+\text{joint critical-window realizations.}
+\end{array}}
+\tag{42}
+$$
+
+The same family therefore continues to exhibit the expected separation between unrestricted synchronization geometry and the actual critical-window domain.
+
+### What the finite carry model adds
+
+For arbitrary trailing slack, every possible upward bypass is assigned an exact interface
+
+$$
+(r,C_t)
+$$
+
+and a shifted head condition
+
+$$
+\rho(R)\equiv\rho(H_k^-)-2^{3k+7}C_t
+\pmod{3^{2k+3+S}}.
+\tag{43}
+$$
+
+The recurrent shifted interface \((1,1)\) is uniformly impossible by Theorem 3.
+
+Therefore every genuinely new suffix-created bypass must come from a **transient carry path**, belonging to \(\mathcal E_\ell\). For fixed \(\ell\) there are finitely many such paths; for growing \(\ell\), their collective behavior remains open.
+
+This supplies a more focused target than searching arbitrary suffix words:
+
+$$
+\boxed{
+\begin{array}{c}
+\text{Which transient interfaces admit legal head completions,}\\
+\text{and can every critical-window-compatible growing-slack}\\
+\text{candidate be forced into an interface with a small escape?}
+\end{array}}
+\tag{44}
+$$
+
+No finite-state claim uniform in unbounded \(\ell\) follows. Nor does the automaton decide the exact entrance equality or imply efficient search.
+
+### One decisive realization audit
+
+The smallest complete follow-up is the fixed-padding range
+
+$$
+t\ge2,\qquad 1\le\ell\le5,\qquad S=0,1,
+$$
+
+using the finite domain proved by (36)–(40). The zero-padding case \(\ell=0\) can be retained for the full rooted prior, but not for an ordinary canonical physical cut ending in this odd run.
+
+The exact predicate is existence of a retained critical component \(Q\) and integer \(x_*\) such that:
+
+$$
+\begin{gathered}
+\widehat T(Q)=\{x_*\},\\
+QH_k^-1^t0^\ell
+\text{ and }QH_k^+1^t0^\ell
+\text{ belong to the declared physical prior},\\
+\text{all component and lower incoming states lie in }[1,V],\\
+\text{the surplus congruence and proper-carrier conditions hold}.
+\end{gathered}
+\tag{45}
+$$
+
+A positive witness would already have a **complete no-bypass certificate** from Theorem 4; no upward-cone enumeration would be needed. It would not, by itself, be a zero completion.
+
+An exhaustive empty result would prove uniform exclusion of this entire fixed-padding odd-suffix family on all standing rows. The historical 23 carriers are not the domain for that conclusion.
+
+**The scalable unresolved branch is now specifically growing trailing-zero slack, with transient carry interfaces coupled to actual critical-window states.** The recurrent suffix mechanisms have been classified, and the only nontrivial one has been excluded uniformly for the current core.
+
+[1]: https://arxiv.org/html/2007.06979 "https://arxiv.org/html/2007.06979"

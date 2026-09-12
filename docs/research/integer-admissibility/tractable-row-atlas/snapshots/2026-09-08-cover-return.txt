@@ -1,0 +1,849 @@
+# Whole-carrier covers versus escape from the synchronization frontier
+
+The declared-chart limitation can be removed for a specific counterfamily: **there are comparable histories in a complete ternary-residue carrier for which every monotone path between those endpoints must make an arbitrarily large balanced-excursion jump.** Intermediate words outside the original chart do not repair that obstruction.
+
+But this does **not** refute SC2. The same counterfamily admits a one-excursion upward escape to a word outside the endpoint interval. That escape remains canonical whenever the family is embedded in the ordinary canonical physical-cut language.
+
+A second conclusion sharpens the role of the supplied state windows:
+
+$$
+\boxed{
+\text{Above a surviving incoming history, upper-window filtering
+changes neither the available words nor monotone reachability.}
+}
+$$
+
+Thus the next hard question is not whether windows facilitate splitting. It is whether **canonical legality and the carrier residue permit a small upward escape from an otherwise indecomposable interval**.
+
+The 23 historical carriers are used here only as possible geometry probes. None is treated as an unresolved target.
+
+---
+
+## 1. Retained setup
+
+Fix one compatible physical carrier with decoded component \(Q\), pinned necessary state \(x_*>0\), and observed exit
+
+$$
+y_*:=T_Q(x_*).
+$$
+
+Write
+
+$$
+q=|Q|,\qquad B_Q=|Q|_1,\qquad
+N=n-q,\qquad U=u-B_Q,
+$$
+
+and retain
+
+$$
+\operatorname{Surp}=B_Q-A\ge0.
+$$
+
+Its hidden language is
+
+$$
+\mathscr H=
+\left\{
+H:
+\begin{array}{l}
+|H|=N,\quad |H|_1=U,\quad QH\in\Omega,\\
+\rho(H)\equiv\sigma\pmod{3^{U+\operatorname{Surp}}}
+\end{array}
+\right\},
+\tag{1}
+$$
+
+with the retained prior \(\Omega\) unchanged and
+
+$$
+\sigma\equiv 2^Nx_*-3^Uy_*
+\pmod{3^{U+\operatorname{Surp}}}.
+$$
+
+Use the integrated notation
+
+$$
+\operatorname{PreIn}(H)
+=
+\frac{2^Nx_*-\rho(H)}{3^U},
+\tag{2}
+$$
+
+$$
+\operatorname{PreState}_j(H)
+=
+\frac{2^{N-j}x_*-\rho(H[j:N))}
+{3^{|H[j:N)|_1}}.
+\tag{3}
+$$
+
+Every \(H\in\mathscr H\) supplies a genuine positive integer history ending at \(x_*\). Its entrance satisfies
+
+$$
+\operatorname{PreIn}(H)\equiv y_*
+\pmod{3^{\operatorname{Surp}}}.
+$$
+
+The full-determinant target remains
+
+$$
+\boxed{
+\rho(QH)-Dx_*
+=
+2^q3^U\bigl(y_*-\operatorname{PreIn}(H)\bigr).
+}
+\tag{4}
+$$
+
+Hence closure still requires the exact equality
+
+$$
+\operatorname{PreIn}(H)=y_*.
+$$
+
+None of the exchange results below replaces that equality by modular compatibility. Physical ambiguity and uniqueness of a necessary integer remain different notions. 
+
+For hidden words of fixed composition, write \(H\preceq K\) when every one-position of \(H\) is no later than the corresponding one-position of \(K\). The retained terminal-order theorem gives
+
+$$
+H\preceq K
+\Longrightarrow
+\operatorname{PreState}_j(K)
+\le
+\operatorname{PreState}_j(H)
+\qquad(0\le j\le N).
+\tag{5}
+$$
+
+---
+
+## 2. Upper-window filtering leaves surviving upward cones unchanged
+
+Define the analytically filtered set
+
+$$
+\mathscr H^V
+:=
+\left\{
+H\in\mathscr H:
+\operatorname{PreState}_j(H)\le V
+\text{ for every }j
+\right\}.
+\tag{6}
+$$
+
+Positivity is already automatic for \(\mathscr H\); thus (6) is exactly the supplied \([1,V]\) test. This is not a new physical observation or a claim that \(\mathscr H^V\) remains proper.
+
+### Theorem 1 — Window-invariance of the upward cone
+
+**Status: proved.**
+
+For every \(H\in\mathscr H^V\),
+
+$$
+\boxed{
+\{K\in\mathscr H^V:H\preceq K\}
+=
+\{K\in\mathscr H:H\preceq K\}.
+}
+\tag{7}
+$$
+
+Consequently:
+
+$$
+\boxed{
+H\text{ is maximal in }\mathscr H^V
+\iff
+H\text{ is maximal in }\mathscr H
+\qquad(H\in\mathscr H^V).
+}
+\tag{8}
+$$
+
+More generally, fix \(r\ge1\), and allow an edge \(H\to K\) when
+
+$$
+H\prec K,\qquad
+\#\operatorname{Exc}(H,K)\le r.
+$$
+
+Then the complete set reachable from a surviving \(H\) is unchanged by window filtering:
+
+$$
+\boxed{
+\operatorname{Reach}^{\mathscr H^V}_r(H)
+=
+\operatorname{Reach}^{\mathscr H}_r(H).
+}
+\tag{9}
+$$
+
+### Proof
+
+If \(H\in\mathscr H^V\) and \(H\preceq K\in\mathscr H\), terminal order gives
+
+$$
+0<
+\operatorname{PreState}_j(K)
+\le
+\operatorname{PreState}_j(H)
+\le V.
+$$
+
+Thus \(K\in\mathscr H^V\), proving (7). Every vertex on a monotone path beginning at \(H\) lies above \(H\), so the same argument proves (8)–(9). ∎
+
+### Implication for the current direction
+
+This is stronger than order-convexity between two surviving endpoints:
+
+$$
+\boxed{
+\text{A surviving starting history loses no upward escape
+when the complete upper state window is imposed.}
+}
+\tag{10}
+$$
+
+Therefore a failure of SC2 at a surviving history is already a failure in the unfiltered carrier. Windows can remove the starting history; they cannot create a smaller exchange, remove an existing upward bypass, or turn that history into a new maximal element.
+
+This statement uses the supplied window, without sharpening it. It does not extend automatically to additional lower bounds greater than \(1\), nonmonotone dynamical tests, or independently imposed restrictions.
+
+---
+
+## 3. A whole-carrier two-point interval theorem
+
+The next result eliminates the chart restriction for a specific exchange shape.
+
+Let \(H^-\prec H^+\) be two fixed-composition words. Suppose their one-position differences have the following form:
+
+$$
+\boxed{
+\begin{array}{l}
+\text{every moving one except the last moving one shifts right by }1;\\
+\text{the last moving one shifts right by }2;\\
+\text{all remaining one-positions are unchanged.}
+\end{array}}
+\tag{11}
+$$
+
+Call this a **thin positional interval**. This is a definition, not an assumption about how a pair was discovered.
+
+### Theorem 2 — Thin same-residue intervals contain only their endpoints
+
+**Status: proved.**
+
+Suppose (11) holds and
+
+$$
+\rho(H^-)\equiv\rho(H^+)
+\pmod{3^{U+\operatorname{Surp}}}.
+\tag{12}
+$$
+
+Then
+
+$$
+\boxed{
+\left\{
+H:
+H^-\preceq H\preceq H^+,\quad
+\rho(H)\equiv\rho(H^-)
+\pmod{3^{U+\operatorname{Surp}}}
+\right\}
+=
+\{H^-,H^+\}.
+}
+\tag{13}
+$$
+
+The set on the left ranges over **all** length-\(N\), weight-\(U\) words in the order interval, not just words in a chosen block chart.
+
+Consequently, if both endpoints belong to the retained physical carrier, they form a cover relation in its entire order:
+
+$$
+\boxed{
+[H^-,H^+]_{\mathscr H}=\{H^-,H^+\}.
+}
+\tag{14}
+$$
+
+No retained-prior splice-closure hypothesis is needed.
+
+### Proof
+
+First observe that if two words differ only by shifts of size at most \(1\) in their one-positions, and \(i\) is their greatest differing one-index, then
+
+$$
+\nu_3\bigl(\rho(H)-\rho(K)\bigr)=U-1-i.
+\tag{15}
+$$
+
+Indeed, the contribution from that index is
+
+$$
+\pm2^a3^{U-1-i},
+$$
+
+whereas all earlier-index contributions are divisible by the next power of \(3\). It cannot cancel.
+
+Now take \(H\) between \(H^-\) and \(H^+\). At the last moving one, it has three possible positions: the lower position, that position plus \(1\), or that position plus \(2\).
+
+If it uses the lower position, comparison with \(H^-\) involves only unit shifts. Equation (15) forces \(H=H^-\).
+
+If it uses the middle position, its difference from \(H^-\) at the last moving index has a unique lowest ternary valuation, so it cannot share the residue.
+
+If it uses the upper position, comparison with \(H^+\) involves only unit shifts. Equation (15) forces \(H=H^+\).
+
+This proves (13). Intersecting with any retained prior containing the two endpoints proves (14). ∎
+
+### Exact bypass consequence
+
+Every monotone path from \(H^-\) to \(H^+\), even one allowed to use arbitrary other members of the complete carrier, must take the direct step
+
+$$
+H^-\longrightarrow H^+.
+\tag{16}
+$$
+
+A monotone path cannot leave the order interval between its endpoints. Thus intermediate words outside a declared chart cannot bypass this cover.
+
+If the pair has \(m\) balanced excursions, every such path must therefore contain an \(m\)-excursion edge.
+
+This is **whole-carrier resistance to monotone interpolation between prescribed endpoints**. It is not yet resistance to all upward escapes from \(H^-\), and not resistance to nonmonotone paths.
+
+---
+
+## 4. Arbitrarily many excursions in a whole-carrier cover
+
+The hypothesis of Theorem 2 is realizable with unbounded excursion count at every fixed surplus.
+
+### Theorem 3 — Unbounded excursion arity for monotone interpolation
+
+**Status: proved for complete fixed-composition ternary-residue carriers.**
+
+For every
+
+$$
+m\ge3,\qquad \operatorname{Surp}\ge0,
+$$
+
+there are words \(H^-\prec H^+\), each of weight \(m\), such that:
+
+$$
+\rho(H^-)\equiv\rho(H^+)
+\pmod{3^{m+\operatorname{Surp}}},
+\tag{17}
+$$
+
+$$
+[H^-,H^+]_{\mathscr H}=\{H^-,H^+\},
+\tag{18}
+$$
+
+and
+
+$$
+\boxed{
+\#\operatorname{Exc}(H^-,H^+)=m.
+}
+\tag{19}
+$$
+
+They admit positive integer histories to the same positive terminal state.
+
+### Construction
+
+Set
+
+$$
+M:=3^{m+\operatorname{Surp}-1},
+\qquad
+\Pi:=2\cdot3^{m+\operatorname{Surp}-2},
+\qquad
+R_m:=\frac{3^{m-1}-1}{2}.
+$$
+
+Choose one-positions
+
+$$
+a_i=i\Pi
+\qquad(0\le i\le m-2),
+\tag{20}
+$$
+
+and choose \(a_{m-1}\ge a_{m-2}+3\) satisfying
+
+$$
+2^{a_{m-1}}\equiv-R_m\pmod M.
+\tag{21}
+$$
+
+Such an exponent exists. The identity
+
+$$
+\nu_3(4^t-1)=1+\nu_3(t)
+$$
+
+shows that \(2\) has order \(2\cdot3^{r-1}\) modulo \(3^r\); its powers therefore exhaust the units. Adding multiples of that order supplies the required physical spacing.
+
+Let \(H^-\) have one-positions
+
+$$
+(a_0,\ldots,a_{m-1}),
+$$
+
+and let \(H^+\) have one-positions
+
+$$
+(a_0+1,\ldots,a_{m-2}+1,a_{m-1}+2).
+\tag{22}
+$$
+
+Take any common word length containing these positions.
+
+Then
+
+$$
+\begin{aligned}
+\rho(H^+)-\rho(H^-)
+&=
+\sum_{i=0}^{m-2}2^{a_i}3^{m-1-i}
++
+3\cdot2^{a_{m-1}}\\
+&=
+3\left(
+\sum_{i=0}^{m-2}2^{a_i}3^{m-2-i}
++
+2^{a_{m-1}}
+\right).
+\end{aligned}
+\tag{23}
+$$
+
+Since \(2^{a_i}\equiv1\pmod M\) for \(i<m-1\), the parenthesized expression is congruent to
+
+$$
+R_m+2^{a_{m-1}}\equiv0\pmod M.
+$$
+
+This proves (17). Theorem 2 proves (18), and the physical spacing separates the \(m\) excursions.
+
+Choose a positive terminal state satisfying
+
+$$
+2^Nx_*\equiv\rho(H^-)\pmod{3^m}.
+$$
+
+Both words then have integral entrances. Backward parity recursion gives positive integer states throughout both histories. ∎
+
+For this family, the contextual exchanges are
+
+$$
+\operatorname{Exch}_i
+=
+\frac{2^{a_i}}{3^{i+1}}
+\quad(0\le i<m-1),
+\qquad
+\operatorname{Exch}_{m-1}
+=
+\frac{2^{a_{m-1}}}{3^{m-1}},
+\tag{24}
+$$
+
+so
+
+$$
+\operatorname{DenDepth}=m-1.
+$$
+
+Here compensation propagates through a sequence of ternary levels. It is not the earlier construction in which all normalized exchanges were arranged at one effective depth.
+
+### Small exact witness
+
+At \(m=3\), \(\operatorname{Surp}=0\), take
+
+$$
+\mathbf a^-=(0,6,11),
+\qquad
+\mathbf a^+=(1,7,13),
+\qquad N=14.
+$$
+
+Then
+
+$$
+\rho(H^-)=2249,\qquad
+\rho(H^+)=8594,
+$$
+
+and
+
+$$
+8594-2249=27\cdot235.
+$$
+
+The complete positional interval contains \(2\cdot2\cdot3=12\) words. Only these two endpoints have their common residue modulo \(27\).
+
+At terminal state \(x_*=20\),
+
+$$
+\operatorname{PreIn}(H^-)=12053,\qquad
+\operatorname{PreIn}(H^+)=11818.
+$$
+
+Both are genuine positive integer prehistories. This example is not asserted to satisfy any particular row’s licensed \(V\).
+
+### Scope
+
+This disproves a bounded-excursion **monotone interpolation theorem** on complete common-terminal residue carriers. It does not establish a family satisfying the joint critical-prefix, canonical, and cycle-facing window conditions. The generic transfer gate still requires those conditions together, including the actual quotient window. 
+
+---
+
+## 5. The counterfamily nevertheless has a one-excursion escape
+
+The preceding countertheorem survives outside-chart interpolation, but fails as a counterexample to SC2.
+
+### Theorem 4 — A one-excursion escape from every constructed lower endpoint
+
+**Status: proved.**
+
+For the family in Theorem 3, put
+
+$$
+h:=2\cdot3^{\operatorname{Surp}}.
+$$
+
+Let \(J\) be obtained from \(H^-\) by moving only its first one from position \(0\) to position \(h\).
+
+Then
+
+$$
+\boxed{
+H^-\prec J,\qquad
+\#\operatorname{Exc}(H^-,J)=1,
+}
+\tag{25}
+$$
+
+and
+
+$$
+\boxed{
+\rho(J)\equiv\rho(H^-)
+\pmod{3^{m+\operatorname{Surp}}}.
+}
+\tag{26}
+$$
+
+But
+
+$$
+J\npreceq H^+.
+\tag{27}
+$$
+
+### Proof
+
+The second one of \(H^-\) is at
+
+$$
+a_1=\Pi=3^{m-2}h>h,
+$$
+
+so the move is physically admissible and consists of one balanced excursion.
+
+Its numerator change is
+
+$$
+\rho(J)-\rho(H^-)
+=
+(2^h-1)3^{m-1}.
+$$
+
+Since
+
+$$
+\nu_3(2^h-1)=\operatorname{Surp}+1,
+$$
+
+equation (26) follows. Finally, the first one of \(H^+\) is at \(1\), whereas \(h\ge2\), proving (27). ∎
+
+Thus the large cover cannot be interpolated by smaller monotone steps **toward its specified upper endpoint**, yet its lower endpoint has an immediate small upward exit in a different direction.
+
+For the small witness above, that exit is
+
+$$
+(0,6,11)\longrightarrow(2,6,11).
+$$
+
+Its numerator changes by \(27\), so it remains in the same complete carrier.
+
+### Canonical legality does not block this escape in the ordinary cut language
+
+Suppose the constructed pair is embedded after a fixed canonical prefix \(Q\), with no additional nonlocal prior restrictions. The hidden one-position ceilings are
+
+$$
+C_i
+=
+\left\lfloor\frac{(B_Q+i)n}{u}\right\rfloor-q.
+\tag{28}
+$$
+
+Canonical physical cuts have exactly these one-position inequalities.  Because \(1<n/u<2\),
+
+$$
+C_{i+1}-C_i\in\{1,2\}.
+$$
+
+Admission of \(H^+\) gives
+
+$$
+C_1\ge a_1+1,
+$$
+
+and hence
+
+$$
+C_0\ge C_1-2\ge a_1-1\ge h.
+$$
+
+Therefore the first one of \(J\) remains below its canonical ceiling. All other one-positions are unchanged from the legal \(H^-\).
+
+Consequently,
+
+$$
+\boxed{
+\begin{array}{c}
+\text{Every ordinary canonical physical-cut embedding of this family}\\
+\text{also admits its one-excursion escape }J.
+\end{array}}
+\tag{29}
+$$
+
+By Theorem 1, if \(H^-\) survives the supplied upper state window, then \(J\) survives it as well.
+
+An independently retained nonlocal restriction could remove \(J\); equation (29) does not silently assume splice closure for such a prior.
+
+This gives a sharper disposition than “outside-chart bypass untested”:
+
+$$
+\boxed{
+\text{Prescribed-endpoint interpolation is obstructed;
+small upward escape is explicitly available.}
+}
+\tag{30}
+$$
+
+---
+
+## 6. A local rigidity theorem at the mechanical ceiling
+
+There is a further legality constraint on the same thin exchange shape.
+
+### Theorem 5 — Thin collisions under a two-spaced upper word collapse to one excursion
+
+**Status: proved.**
+
+Suppose \(H^-\prec H^+\) satisfy the thin-shift condition (11), share their residue modulo \(3^{U+\operatorname{Surp}}\), and the upper word has successive one-position gaps at most \(2\):
+
+$$
+p_{i+1}(H^+)-p_i(H^+)\le2.
+\tag{31}
+$$
+
+Then necessarily
+
+$$
+\boxed{\operatorname{Surp}=0,}
+\tag{32}
+$$
+
+and, for some \(a\ge0\), \(r\ge1\), and common suffix \(R\),
+
+$$
+\boxed{
+H^-=0^a1^r00R,
+\qquad
+H^+=0^a0\,1^{r-1}01R.
+}
+\tag{33}
+$$
+
+In particular,
+
+$$
+\boxed{
+\#\operatorname{Exc}(H^-,H^+)=1.
+}
+\tag{34}
+$$
+
+### Proof
+
+Write \(C_i=p_i(H^+)\), and let \(k\) be the index whose shift is \(2\). By the unique-lowest-valuation argument, no later index can move by \(1\); otherwise that later index would prevent residue equality.
+
+For \(i<k\), write the shift as \(\epsilon_i\in\{0,1\}\). Dividing the numerator difference by \(3^{U-k}\) gives
+
+$$
+S=
+2^{C_k-2}
++
+\sum_{\substack{i<k\\\epsilon_i=1}}
+2^{C_i-1}3^{k-i-1}.
+\tag{35}
+$$
+
+Residue equality requires
+
+$$
+3^{k+\operatorname{Surp}}\mid S.
+\tag{36}
+$$
+
+If \(k=0\), \(S\) is a power of \(2\), forcing \(\operatorname{Surp}=0\) and the \(r=1\) case of (33).
+
+Suppose \(k\ge1\). Cancellation modulo \(3\) forces \(\epsilon_{k-1}=1\). Validity of the lower word, together with (31), forces
+
+$$
+C_k-C_{k-1}=2.
+$$
+
+The first two terms therefore combine exactly as
+
+$$
+2^{C_k-2}+2^{C_{k-1}-1}
+=
+3\cdot2^{C_{k-1}-1}.
+$$
+
+At the next ternary level, cancellation forces \(\epsilon_{k-2}=1\). Since the next upper gap is \(1\) or \(2\), cancellation is possible only when it is \(1\); the two terms again combine into three times a power of \(2\).
+
+Continuing forces
+
+$$
+\epsilon_0=\cdots=\epsilon_{k-1}=1,
+$$
+
+$$
+C_{i+1}-C_i=1\quad(0\le i<k-1),
+\qquad
+C_k-C_{k-1}=2.
+$$
+
+The final expression is
+
+$$
+S=3^k2^{C_0-1}.
+$$
+
+Equation (36) forces \(\operatorname{Surp}=0\). Reading the positions gives (33), with \(r=k+1\). ∎
+
+### Canonical consequence
+
+The mechanical suffix ceiling (28) has gaps \(1\) or \(2\). Therefore:
+
+$$
+\boxed{
+\begin{array}{c}
+\text{A thin same-residue pair whose upper endpoint is the}\\
+\text{mechanical suffix ceiling cannot be a multi-excursion obstruction.}
+\end{array}}
+\tag{37}
+$$
+
+At positive surplus there is no such pair at all. At zero surplus it is precisely a leading, scaled unit-gap coalescence.
+
+This is a classification, not a numerical bound. It uses canonical one-position geometry, not minimum-state locking; canonical and minimum-state roots remain distinct without the additional locking hypothesis. 
+
+---
+
+## 7. The hard question has shifted from interpolation to constrained escape
+
+These results separate three propositions that should no longer be grouped together.
+
+**Bounded-excursion interpolation between every comparable pair is false** on complete common-terminal residue carriers. Theorem 3 provides whole-carrier covers with unbounded excursion count.
+
+**That does not imply failure of SC2.** The constructed lower endpoints have one-excursion upward escapes, including in ordinary canonical physical-cut embeddings.
+
+**Window filtering cannot repair or obstruct an upward escape from a history that survives.** Its entire upward cone is unchanged.
+
+The appropriate next statement is therefore an escape theorem, not a circuit-factorization theorem.
+
+### Small-escape obligation
+
+**Status: open on the actual retained hard-carrier class.**
+
+For a surviving history \(H\in\mathscr H^V\), suppose there exists some \(K\in\mathscr H\) with \(H\prec K\). Is there necessarily a \(J\in\mathscr H\) such that
+
+$$
+\boxed{
+H\prec J,\qquad
+\#\operatorname{Exc}(H,J)\le2?
+}
+\tag{38}
+$$
+
+For an indecomposable thin pair \(H\prec K\) with more than two excursions, such a \(J\) must satisfy
+
+$$
+J\npreceq K.
+\tag{39}
+$$
+
+Theorems 1 and 4 show exactly why an escape of this kind would suffice for the local reachability step. Theorem 5 shows why a thin obstruction cannot simply be pinned against the mechanical ceiling.
+
+The remaining exception is more specific:
+
+$$
+\boxed{
+\begin{array}{c}
+\text{a residue-induced obstruction below the mechanical ceiling,}\\
+\text{with every small upward escape blocked by canonical headroom}\\
+\text{or another explicitly retained physical constraint.}
+\end{array}}
+\tag{40}
+$$
+
+That is not yet a proved family, nor is its impossibility established.
+
+### Decisive discriminator for an experimenting agent
+
+For a declared carrier, the useful failure witness is now a surviving \(H\) satisfying
+
+$$
+\exists K\in\mathscr H:\ H\prec K,
+$$
+
+but
+
+$$
+\boxed{
+\nexists J\in\mathscr H:
+H\prec J,\quad
+\#\operatorname{Exc}(H,J)\le2.
+}
+\tag{41}
+$$
+
+The quantifier must range over the **entire retained carrier**, not an endpoint interval or product chart. By Theorem 1, there is no need to retest upper windows on every upward candidate once \(H\) has passed them.
+
+A certificate should preserve the larger compatible \(K\), all blocked one- and two-excursion exits, and the exact reason each exit fails: ternary residue, one-position legality, or a separate retained-prior restriction. The historical 23 carriers can test this geometry, but a result on them cannot be described as survival of an unresolved target.
+
+---
+
+## Net advance
+
+The declared-chart caveat is removed for a substantial monotone-interpolation counterfamily. But its explicit small escape prevents promotion to a stronger obstruction.
+
+The positive coupling is equally precise:
+
+$$
+\boxed{
+\text{Upper windows are inert on surviving upward cones,
+while canonical ceiling geometry restricts thin collisions.}
+}
+$$
+
+This leaves the next theoretical step well localized: **prove a small legal escape from residue-induced covers, or construct a surviving history whose entire upward carrier has no such escape.** Even a successful escape theorem would supply reachability only; frontier size, efficient search, and the exact entrance equality would remain separate obligations.

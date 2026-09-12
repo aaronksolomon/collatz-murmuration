@@ -1,0 +1,755 @@
+# Growing slack carries force a signed shadow
+
+The next useful restriction is **uniform in the trailing slack \(\ell\)**:
+
+$$
+\boxed{
+\begin{array}{c}
+\text{Every upward escape from }H_k^-1^m0^\ell
+\text{ using fewer than }k+2\text{ excursions}\\
+\text{must have a suffix carry whose associated signed integer trajectory}\\
+\text{avoids }-1\text{ throughout its first }m\text{ steps}.
+\end{array}}
+$$
+
+This is stronger than fixed-\(\ell\) stabilization: increasing \(\ell\) cannot rescue an interface whose signed trajectory has already reached \(-1\).
+
+The exception is substantive. I also obtain a **uniform head-compatible bypass construction** using a carry whose signed trajectory enters the \(-5\) cycle. One explicit specialization gives a one-excursion upward escape from
+
+$$
+H_k^-1^5 0^\ell
+\qquad(k\ge2,\ \ell\ge8)
+$$
+
+in the complete unrestricted residue cone. Canonical admission and joint critical-window realization remain additional conditions.
+
+The organizing structure is an exact conservation law: **each even step in the signed shadow requires one odd symbol in a complementary tail.** That tail must satisfy an exact numerator identity, not merely a congruence. This identifies a specific arithmetic condition remaining after signed-shadow pruning.
+
+No new numerical bound or row census is used.
+
+---
+
+## 1. Isolating the suffix without changing the physical cut
+
+Retain a head \(H_{\mathrm{head}}\) of head-local length and weight
+
+$$
+(N_0,U_0),
+$$
+
+and consider
+
+$$
+W=H_{\mathrm{head}}1^m0^\ell,
+\qquad m\ge2,\quad \ell\ge1.
+$$
+
+Let \(\widetilde W\succeq W\) be a same-composition upward word in the required residue class modulo
+
+$$
+3^{U_0+m+\operatorname{Surp}}.
+$$
+
+Use the integrated suffix interface. Write
+
+$$
+C:=\operatorname{SufCarry}_m,
+\qquad
+r:=\operatorname{Room}.
+$$
+
+The first \(U_0\) ones of \(\widetilde W\) lie in its extended head \(\widetilde H_{\mathrm{head}}\), of length \(N_0+r\). Let \(D_{\mathrm{suf}}\) be the actual suffix following that head. Thus
+
+$$
+|D_{\mathrm{suf}}|=m+\ell-r,\qquad
+|D_{\mathrm{suf}}|_1=m.
+$$
+
+Introduce the **isolated suffix code**
+
+$$
+S_{\mathrm{iso}}:=0^rD_{\mathrm{suf}}.
+\tag{1}
+$$
+
+It has length \(m+\ell\) and weight \(m\). Its initial \(r\) zeros are formal padding used to retain the last \(m\) one-positions relative to the original cut. **They need not be physical zero bits of \(\widetilde W\): earlier head ones may occupy those positions.**
+
+The accepted suffix identity becomes
+
+$$
+\boxed{
+\rho(S_{\mathrm{iso}})
+=
+3^m(C+1)-2^m.
+}
+\tag{2}
+$$
+
+The head interface remains
+
+$$
+\boxed{
+\rho(\widetilde H_{\mathrm{head}})
+\equiv
+\rho(H_{\mathrm{head}})-2^{N_0}C
+\pmod{3^{U_0+\operatorname{Surp}}}.
+}
+\tag{3}
+$$
+
+These are carrier conditions. They do not replace the full-\(D\) cycle equation. For an observed component \(Q\), its pinned state \(x_*\), and observed exit \(y_*\), closure still requires
+
+$$
+\rho(QW)-Dx_*
+=
+2^{|Q|}3^{|W|_1}
+\bigl(y_*-\operatorname{PreIn}(W)\bigr)
+=0.
+\tag{4}
+$$
+
+The distinction between physical ambiguity, a necessary integer state, and actual closure is retained throughout. 
+
+---
+
+## 2. The carry determines an integer shadow and a complementary tail
+
+Extend the same shortcut map to negative integers. Define
+
+$$
+a_j:=-T^j(-(C+1))\in\mathbb Z_{>0}.
+\tag{5}
+$$
+
+Equivalently, the positive magnitudes follow
+
+$$
+a_{j+1}=
+\begin{cases}
+a_j/2,&a_j\text{ even},\\[1mm]
+(3a_j-1)/2,&a_j\text{ odd}.
+\end{cases}
+\tag{6}
+$$
+
+Let \(P_{\mathrm{sh}}\) be the length-\(m\) parity word of this signed trajectory, and put
+
+$$
+z_{\mathrm{sh}}
+:=
+m-|P_{\mathrm{sh}}|_1.
+\tag{7}
+$$
+
+Thus \(z_{\mathrm{sh}}\) is its number of even steps.
+
+### Theorem 1 — Signed-shadow and defect-tail correspondence
+
+**Status: proved.**
+
+An integer \(C\ge0\) is an admissible terminal suffix carry for lengths \((m,\ell)\) exactly when there is a word \(R_{\mathrm{def}}\) satisfying
+
+$$
+\boxed{
+|R_{\mathrm{def}}|=\ell,\qquad
+|R_{\mathrm{def}}|_1=z_{\mathrm{sh}},\qquad
+\rho(R_{\mathrm{def}})
+=
+3^{z_{\mathrm{sh}}}a_m-1.
+}
+\tag{8}
+$$
+
+When it exists,
+
+$$
+\boxed{
+S_{\mathrm{iso}}=P_{\mathrm{sh}}R_{\mathrm{def}}.
+}
+\tag{9}
+$$
+
+Moreover, the first \(m\) bits of \(S_{\mathrm{iso}}\) agree with the signed integer itinerary of \(-(C+1)\), and the next bit disagrees:
+
+$$
+\boxed{
+(S_{\mathrm{iso}})_m
+=
+1-\bigl(a_m\bmod2\bigr).
+}
+\tag{10}
+$$
+
+The complementary tail is unique at fixed \(m,\ell,C\).
+
+### Proof
+
+Equation (2) gives
+
+$$
+3^m(-(C+1))+\rho(S_{\mathrm{iso}})=-2^m.
+\tag{11}
+$$
+
+For every \(j\le m\), the right-hand side is divisible by \(2^j\). Applying the concatenation identity at that prefix shows that its affine numerator at \(-(C+1)\) is divisible by \(2^j\). Hence the first \(m\) bits are the actual signed parity prefix \(P_{\mathrm{sh}}\).
+
+This uses the ordinary finite parity-cylinder property, with the same affine word map and numerator convention as the packet.  
+
+Write \(S_{\mathrm{iso}}=P_{\mathrm{sh}}R_{\mathrm{def}}\). Since the full word has \(m\) ones,
+
+$$
+|R_{\mathrm{def}}|_1=m-|P_{\mathrm{sh}}|_1=z_{\mathrm{sh}}.
+$$
+
+At the cut after \(m\) bits,
+
+$$
+3^{|P_{\mathrm{sh}}|_1}(-(C+1))
++\rho(P_{\mathrm{sh}})
+=-2^m a_m.
+$$
+
+Substituting this into (11) gives
+
+$$
+2^m\bigl(\rho(R_{\mathrm{def}})
+-3^{z_{\mathrm{sh}}}a_m\bigr)=-2^m,
+$$
+
+which is (8).
+
+Conversely, an \(R_{\mathrm{def}}\) satisfying (8) makes the concatenated word have length \(m+\ell\), weight \(m\), and numerator (2). Every such word lies above \(1^m0^\ell\). The accepted exact suffix interface therefore gives the integer carry \(C\).
+
+Reducing (8) modulo \(2\),
+
+$$
+\rho(R_{\mathrm{def}})\equiv a_m-1\pmod2.
+$$
+
+The parity of a word numerator is its first bit, proving (10). Uniqueness follows from fixed-composition numerator injectivity. ∎
+
+### What the theorem adds
+
+The growing-slack exception is not an arbitrary finite-state path. It contains an exact signed integer itinerary and a complementary word with
+
+$$
+\boxed{
+\#\{\text{even steps in the signed shadow}\}
+=
+\#\{\text{odd symbols in the defect tail}\}.
+}
+\tag{12}
+$$
+
+Allowing more trailing slack provides more positions for that tail. It does **not** remove its prescribed odd mass or its exact numerator requirement.
+
+This is related in form to binary–ternary transducer descriptions of Collatz arithmetic, but the signed-shadow correspondence and its consequences here follow directly from (2). No computational-complexity claim from those broader models is being transferred to this carrier problem. ([arXiv][1])
+
+---
+
+## 3. When the shadow is a physical part of the positive incoming history
+
+The formal padding in (1) must not be mistaken for physical genealogy. The distinction can be resolved exactly.
+
+### Lemma 2 — The room is determined by the carry
+
+**Status: proved.**
+
+Let
+
+$$
+\nu:=\nu_2(C+1).
+$$
+
+Then
+
+$$
+\boxed{
+r=
+\begin{cases}
+\nu,&\nu<m,\\
+m,&\nu>m,\\
+m+\nu_2(3^m a-1),&
+\nu=m,\quad a=(C+1)/2^m.
+\end{cases}}
+\tag{13}
+$$
+
+In particular,
+
+$$
+\boxed{
+r<m
+\Longrightarrow
+r=\nu_2(C+1),\qquad
+a:=\frac{C+1}{2^r}\text{ is odd}.
+}
+\tag{14}
+$$
+
+### Proof
+
+The first one-position of a nonzero word is the \(2\)-adic valuation of its numerator. Therefore
+
+$$
+r=\nu_2\bigl(3^m(C+1)-2^m\bigr).
+$$
+
+Separating the three possible comparisons between \(\nu\) and \(m\) gives (13). ∎
+
+In the branch \(r<m\), the first \(r\) steps of the signed shadow are precisely the formal halvings
+
+$$
+-(C+1)\longmapsto-a.
+$$
+
+The remaining \(m-r\) shadow bits occur in the **actual suffix** \(D_{\mathrm{suf}}\).
+
+For the current positive-history parametrization,
+
+$$
+3^{2k+2}j-2^{m+5}b=1,\qquad
+x_*=\frac{3^{m+1}b-1}{2^\ell},
+$$
+
+the actual incoming state at the extended-head cut is
+
+$$
+\boxed{
+\operatorname{PreState}_{N_0+r}(\widetilde W)
+=
+3\cdot2^{m-r}b-a.
+}
+\tag{15}
+$$
+
+Indeed, removing the formal padding from (2) gives
+
+$$
+\rho(D_{\mathrm{suf}})
+=
+3^m a-2^{m-r}.
+$$
+
+Backward evaluation from \(x_*\) proves (15).
+
+Because \(\ell\ge1\), integrality of \(x_*\) forces \(b\) odd. Thus the difference between (15) and the negative seed \(-a\) has **exactly** \(m-r\) factors of \(2\). The positive history follows that signed shadow for exactly \(m-r\) bits and then takes the opposite parity bit.
+
+This gives a precise joint interpretation:
+
+$$
+\boxed{
+\text{suffix geometry fixes the signed shadow;}
+\quad
+\text{the positive history parameter supplies its dyadic lift}.
+}
+\tag{16}
+$$
+
+In the branch \(r\ge m\), no physical signed prefix is implied by this argument: the entire length-\(m\) shadow lies in the isolated code’s formal padding. The algebraic correspondence remains valid, but its physical interpretation must not be extended across that boundary.
+
+---
+
+## 4. A fixed-point capture barrier independent of slack
+
+The defect-tail equation becomes particularly restrictive when the shadow reaches \(-1\).
+
+### Lemma 3 — The unit defect has only two realizations
+
+**Status: proved.**
+
+If a word \(R\) has weight \(b\) and
+
+$$
+\rho(R)=3^b-1,
+\tag{17}
+$$
+
+then exactly one of the following holds:
+
+$$
+\boxed{
+\begin{array}{ll}
+b=0:&R\text{ is all zeros};\\
+b=1:&R=01\,0^s\text{ for some }s\ge0.
+\end{array}}
+\tag{18}
+$$
+
+There is no solution with \(b\ge2\).
+
+### Proof
+
+For \(b\ge1\), the right-hand side of (17) is even, so the first one-position is at least \(1\). Consequently,
+
+$$
+\rho(R)\ge2(3^b-2^b).
+$$
+
+For \(b\ge2\),
+
+$$
+2(3^b-2^b)>3^b-1,
+$$
+
+because \(3^b>2^{b+1}-1\). This is a contradiction. The remaining cases give (18) directly. ∎
+
+### Theorem 4 — Uniform signed fixed-point barrier
+
+**Status: proved.**
+
+Suppose \(m\ge2\) and \(C\) is an admissible suffix carry. If
+
+$$
+T^j(-(C+1))=-1
+\qquad\text{for some }0\le j\le m,
+\tag{19}
+$$
+
+then the isolated suffix is one of the two established modes:
+
+$$
+\boxed{
+\begin{array}{c|c|c}
+C&S_{\mathrm{iso}}&(\operatorname{Room},\operatorname{SufCarry}_m)\\ \hline
+0&1^m0^\ell&(0,0)\\
+1&0\,1^{m-1}01\,0^{\ell-2}&(1,1).
+\end{array}}
+\tag{20}
+$$
+
+The second row requires \(\ell\ge2\).
+
+### Proof
+
+Once the signed trajectory reaches \(-1\), it remains there. Hence \(a_m=1\), and Theorem 1 requires
+
+$$
+\rho(R_{\mathrm{def}})=3^{z_{\mathrm{sh}}}-1.
+$$
+
+Lemma 3 gives \(z_{\mathrm{sh}}\in\{0,1\}\).
+
+With no even step, an integer trajectory ending at \(-1\) must have started at \(-1\). Thus \(C=0\), and the isolated suffix is \(1^m0^\ell\).
+
+With exactly one even step, the state immediately before it must be \(-2\), followed by \(-1\). There can be no preceding odd steps: an all-odd prefix of length \(s\) taking an integer \(x\) to \(-2\) would require
+
+$$
+x=-1-\left(\frac23\right)^s,
+$$
+
+which is integral only when \(s=0\). Thus the seed is \(-2\), the shadow word is \(0\,1^{m-1}\), and Lemma 3 gives the complementary tail \(01\,0^{\ell-2}\). ∎
+
+### Why this strengthens stabilization
+
+Fixed-\(\ell\) stabilization follows paths in a finite carry graph. Theorem 4 has no fixed-slack hypothesis and no stabilization threshold.
+
+For any \(C\notin\{0,1\}\) whose signed trajectory reaches \(-1\), define its first hitting time
+
+$$
+\tau_{-1}(C)
+:=
+\min\{j\ge0:T^j(-(C+1))=-1\}.
+$$
+
+Then
+
+$$
+\boxed{
+C\text{ admissible at }(m,\ell)
+\Longrightarrow
+m<\tau_{-1}(C),
+}
+\tag{21}
+$$
+
+for every \(\ell\), whenever that hitting time exists.
+
+Increasing slack cannot extend such an interface beyond the signed capture time.
+
+---
+
+## 5. Consequence for every small escape from the current core
+
+Now specialize to \(H_{\mathrm{head}}=H_k^-\).
+
+The integrated one-slot head barrier excludes the \((1,1)\) interface. The frozen \((0,0)\) interface leaves exactly the unpadded upward head problem. At surplus \(0\) or \(1\), its only strict upward member is \(H_k^+\), with \(k+2\) excursions.
+
+### Corollary 5 — Small escape requires signed noncapture
+
+**Status: proved.**
+
+For all
+
+$$
+k\ge1,\quad m\ge2,\quad \ell\ge1,\quad
+\operatorname{Surp}\in\{0,1\},
+$$
+
+suppose \(\widetilde W\) is a strict upward member of the complete required residue cone above
+
+$$
+W=H_k^-1^m0^\ell
+$$
+
+and
+
+$$
+\#\operatorname{Exc}(W,\widetilde W)<k+2.
+$$
+
+Then its carry satisfies
+
+$$
+\boxed{
+T^j\bigl(-(\operatorname{SufCarry}_m+1)\bigr)\ne-1
+\qquad(0\le j\le m).
+}
+\tag{22}
+$$
+
+The conclusion remains valid after imposing any retained physical prior.
+
+### Proof
+
+A hit of \(-1\) would force one of (20). The shifted mode is ruled out by the head barrier. In the frozen mode, the complete unpadded classification forces the strict upward word \(H_k^+\) with its common suffix, giving exactly \(k+2\) excursions. ∎
+
+This supplies a uniform restriction on the genuinely growing-slack branch. It is not a generic small-escape theorem: the signed trajectory may avoid \(-1\), and its defect tail may then be realizable.
+
+---
+
+## 6. A head-compatible escape in the noncapture branch
+
+The remaining branch is not merely formal. A fixed carry gives a uniform head construction.
+
+Put
+
+$$
+V_{\mathrm{head}}:=1001101111,
+\qquad
+\rho(V_{\mathrm{head}})=8129,
+$$
+
+and, for \(k\ge2\), define
+
+$$
+\widetilde H_{\mathrm{head}}
+:=
+0^6(101)^{k-2}V_{\mathrm{head}}.
+\tag{23}
+$$
+
+It has length \(N_0+3\) and weight \(U_0\). Direct concatenation gives
+
+$$
+\boxed{
+\rho(\widetilde H_{\mathrm{head}})
+-\rho(H_k^-)
++55\cdot2^{N_0}
+=
+441\cdot3^{U_0}.
+}
+\tag{24}
+$$
+
+Thus the head obligation for the interface
+
+$$
+\boxed{
+(\operatorname{Room},\operatorname{SufCarry}_m)=(3,55)
+}
+\tag{25}
+$$
+
+is discharged uniformly in \(k\), at surpluses \(0,1,2\).
+
+### Theorem 6 — Uniform head lift of a suffix defect
+
+**Status: proved.**
+
+Let \(k\ge2\), \(m\ge4\). Suppose a word \(D_m\) of weight \(m\), ending in one, satisfies
+
+$$
+\boxed{
+\rho(D_m)=7\cdot3^m-2^{m-3}.
+}
+\tag{26}
+$$
+
+Write \(L_m=|D_m|\), and suppose
+
+$$
+\ell\ge L_m+3-m.
+$$
+
+Define
+
+$$
+\widetilde W
+=
+0^6(101)^{k-2}1001101111\,
+D_m\,0^{\,\ell-(L_m+3-m)}.
+\tag{27}
+$$
+
+Then
+
+$$
+\boxed{
+W=H_k^-1^m0^\ell\prec\widetilde W,
+\qquad
+\#\operatorname{Exc}(W,\widetilde W)=1,
+}
+\tag{28}
+$$
+
+and
+
+$$
+\boxed{
+\rho(\widetilde W)-\rho(W)
+=
+441\cdot3^{U_0+m}
+=
+49\cdot3^{U_0+m+2}.
+}
+\tag{29}
+$$
+
+Hence this is a one-excursion escape in the complete unrestricted residue cone at surpluses \(0,1,2\).
+
+If both words belong to the retained physical prior, it is a same-carrier escape there. If \(W\)’s incoming history survives the supplied upper window, the escape’s incoming history does too.
+
+### Proof
+
+The length and weight agree by construction. From (26),
+
+$$
+\rho(0^3D_m)
+=
+56\cdot3^m-2^m,
+$$
+
+so its terminal suffix carry is \(55\), with room \(3\). Equations (24) and the exact suffix factorization give (29).
+
+For the order and excursion statement, compare the words directly. Replacing the initial \((101)^2\) by \(0^6\) creates a prefix-weight deficit of four. The following \((101)^{k-2}\) blocks agree. In the fixed connector, the deficit falls to three but stays positive.
+
+At the end of the extended head, the original word has \(m-3\) consecutive ones remaining, while the new suffix has \(m\) ones. During those original consecutive ones, the deficit cannot decrease below three. Afterwards it decreases to zero only when the last one of \(D_m\) is reached. Thus there is exactly one balanced excursion.
+
+Carrier membership follows from (29). Genuine positivity and integrality follow from the same-terminal carrier property; terminal order gives upper-window inheritance. ∎
+
+### An explicit specialization
+
+For \(m=5\),
+
+$$
+D_5=1000110101,
+\qquad
+\rho(D_5)=1697=7\cdot3^5-2^2.
+$$
+
+Therefore, for every \(k\ge2\), \(\ell\ge8\),
+
+$$
+\boxed{
+H_k^-1^5 0^\ell
+\ \prec\
+0^6(101)^{k-2}
+1001101111\,1000110101\,0^{\ell-8}
+}
+\tag{30}
+$$
+
+is a one-excursion same-residue escape at surpluses \(0,1,2\).
+
+Its isolated suffix code is
+
+$$
+0001000110101.
+$$
+
+The associated signed seed is \(-56\), with shadow
+
+$$
+-56\to-28\to-14\to-7\to-10\to-5.
+$$
+
+The first five parity bits are \(00010\). Their four even steps are matched by the four ones in the defect tail
+
+$$
+R_{\mathrm{def}}=00110101,
+\qquad
+\rho(R_{\mathrm{def}})=404=5\cdot3^4-1.
+$$
+
+This gives a fully joined head-and-tail example in the noncapture branch.
+
+**Scope:** (30) is not a critical-window realization. Canonical admission must be checked using the exact physical-cut ceilings; membership of the lower word does not automatically imply membership of this later-one word.  Properness is likewise not inferred from this pair alone.
+
+---
+
+## 7. The remaining tail problem is now explicit
+
+For the carry \(55\), the signed seed \(-56\) makes three halvings and then follows the period through \(-7,-10,-5\). Theorem 1 therefore reduces the remaining suffix question to three exact defect-numerator families:
+
+$$
+\begin{array}{c|c|c|c}
+m&a_m&z_{\mathrm{sh}}&
+\rho(R_{\mathrm{def}})\\ \hline
+3r+3&7&r+3&7\cdot3^{r+3}-1\\
+3r+4&10&r+3&10\cdot3^{r+3}-1\\
+3r+5&5&r+4&5\cdot3^{r+4}-1
+\end{array}
+\tag{31}
+$$
+
+with \(m\ge4\).
+
+Each row asks for a length-\(\ell\), weight-\(z_{\mathrm{sh}}\) word having the displayed **exact** numerator. Whenever it exists, the uniform head lift supplies the one-excursion escape, subject to retained physical admission.
+
+This is not a proof that the defect tails exist for all sufficiently large \(m\), or infinitely often. Following a negative period does not itself supply a valid defect tail. The second part of (8) remains an arithmetic condition.
+
+Nor is a bypass target-preserving. In a common-terminal carrier, the construction changes the entrance by
+
+$$
+\operatorname{PreIn}(\widetilde W)
+=
+\operatorname{PreIn}(W)-441.
+\tag{32}
+$$
+
+It supplies a different integer prehistory, not another closing word. The full-\(D\) entrance equality in (4) remains separate.
+
+---
+
+## 8. Disposition of the hard corner
+
+The completed computations do not establish emptiness outside their stated domains. The results here also do not explain their component-weight or critical-type failures by an unsupported statistical rule.
+
+They instead give a structural decomposition valid before choosing a numerical history parameter:
+
+$$
+\boxed{
+\begin{array}{c}
+\text{head residue compatibility}\\
++\ \text{signed integer shadow}\\
++\ \text{complementary odd-mass defect tail}.
+\end{array}}
+\tag{33}
+$$
+
+For an unsaturated interface \(\operatorname{Room}<m\), this decomposition has an exact positive-history lift through (15). Thus it can be coupled to the same \(b\)-progression and pinned critical state already used by the code agent; it does not require pretending that the isolated padding is an observed physical itinerary.
+
+The advances are:
+
+**A uniform pruning theorem.** A small escape from the current core cannot use a carry captured by \(-1\) within \(m\) steps, regardless of how much slack is added.
+
+**A nonempty exception.** The carry-\(55\) construction joins a noncaptured signed shadow to a head uniformly in \(k\), and an explicit defect tail gives a genuine one-excursion escape.
+
+**An exact remaining coupling.** In the noncapture branch, additional slack must accommodate a tail whose odd mass equals the shadow’s even mass and whose numerator is exactly \(3^{z_{\mathrm{sh}}}a_m-1\). Neither signed periodicity nor additional room guarantees that equality.
+
+The next useful theorem should address that coupling **together with canonical admission and the actual critical component**: either force an admitted defect-tail escape on every relevant growing-slack survivor, or preserve a complete no-bypass survivor after these conditions are imposed. Upper windows still cannot obstruct an upward escape once its starting history survives, but they may exclude the starting history itself.
+
+No determinant factorization was used. The structural statements remain valid for prime \(D\), while transfer to generic row exclusion still requires the full target and cycle-facing hypotheses rather than a residue-cone result alone. 
+
+[1]: https://arxiv.org/abs/2007.06979?utm_source=chatgpt.com "The Collatz process embeds a base conversion algorithm"

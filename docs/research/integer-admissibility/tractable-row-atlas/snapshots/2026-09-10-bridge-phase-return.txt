@@ -1,0 +1,463 @@
+Yes: the renewal/density line, by itself, has largely brought us back to a classical Collatz square. The more distinctive part of this project is elsewhere.
+
+Parity vectors determining rational cycles are classical—going back at least to Böhm–Sontacchi—and contemporary cycle work still uses essentially that numerator/denominator framework.  Christoffel/mechanical words themselves are also not new to Collatz: Knight’s recent high-cycle theorem explicitly uses the upper Christoffel word, and Fernández–Ibáñez now study Christoffel words as extremizers for Collatz parity dynamics. 
+
+So I would not regard the negative-prehistory renewal, density drift, repeated negative cycles, or DistinctScore machinery as the central novelty. Those may contain new lemmas, but conceptually they sit close to long-established multiplicative-drift/parity-vector methods.
+
+Where I think there is a genuinely different structure is the global canonical bridge / ideal / fixed-full-D phase framework. The quick literature search I did turns up Christoffel extremality and even partial orders on parity words, but I did not find the particular combination you have developed: canonical words as a finite distributive lattice over the mechanical word, Frobenius-gap order ideals, positive cell masses, exact endpoint fibers, coarea superlevels, and neutral descent. That is not a certification of novelty—a serious literature review would be needed—but it is the portion I would emphasize as plausibly distinct from standard Collatz cycle research.
+
+And there is an exact theorem here that clarifies the boundary.
+
+1. The scalar segment theory is completely absorbed by bridge endpoint heights
+
+The state packet gives
+
+p_t(L)=m_t-L_t,
+\qquad
+m_t=\left\lfloor\frac{tn}{u}\right\rfloor,
+
+so L is literally the displacement potential from the mechanical word. Pasted markdown (2)(9).md
+
+More importantly, for a temporal one-index block
+
+B=[t_0,t_1),
+
+the existing temporal-channel theorem writes
+
+d:=u(B)=t_1-t_0,
+
+N_B(L)
+=
+d+A_B+h_- -h_+,
+
+where
+
+h_-=L_{t_0},\qquad h_+=L_{t_1},
+
+and A_B depends only on the mechanical background. Pasted markdown (2)(9).md
+
+Let
+
+N_B^{\rm mech}=d+A_B.
+
+Then immediately:
+
+Theorem A — Bridge-potential absorption
+
+Status: proved.
+
+For every legal bridge L and every temporal block B,
+
+\boxed{
+\frac{3^d}{2^{N_B(L)}}
+=
+2^{\,h_+-h_-}
+\frac{3^d}{2^{N_B^{\rm mech}}}.
+}
+\tag{1}
+
+And for your DistinctScore,
+
+S(N,d)
+=
+2^{-N}
+\prod_{j=1}^d
+\left(3-\frac1{2j+1}\right),
+
+one has exactly
+
+\boxed{
+S\bigl(N_B(L),d\bigr)
+=
+2^{\,h_+-h_-}
+S\bigl(N_B^{\rm mech},d\bigr).
+}
+\tag{2}
+
+Proof
+
+Only the length changes:
+
+N_B(L)=N_B^{\rm mech}+h_- -h_+.
+
+Everything else follows by substitution.
+
+⸻
+
+This is more consequential than it first looks.
+
+All of the following block quantities:
+
+* odd density;
+* coefficient drift d\lambda_3-N;
+* 3^d/2^N;
+* DistinctScore;
+* any multiplicative bound depending only on (N,d);
+
+see the bridge only through
+
+\boxed{L_{t_1}-L_{t_0}.}
+\tag{3}
+
+They do not see the internal bridge path, the order ideal, its removable filters, its full endpoint phase, or the distribution of its cells.
+
+So the recent scalar-segment program has been measuring the gradient of the bridge potential.
+
+That gives a fairly sharp method statement:
+
+Any theory based solely on segment length/odd-count data is already a projection of the bridge theory onto endpoint height differences.
+
+The bridge coordinates do not magically strengthen such an argument. They tell us exactly what information it has discarded.
+
+This also explains why the renewal route keeps returning to familiar Collatz phenomena: once one throws away everything except N and U, one has intentionally collapsed the new geometry back onto classical parity-density dynamics.
+
+2. Zero lives in the potential, not merely its gradient
+
+There is a complementary exact identity.
+
+Put
+
+c_t:=2^{m_t}3^{u-1-t}.
+
+Since p_t=m_t-L_t,
+
+\rho(w(L))
+=
+\sum_{t=0}^{u-1}
+c_t\,2^{-L_t}.
+\tag{4}
+
+For the mechanical bridge L=0,
+
+\rho_{\rm mech}
+=
+\sum_t c_t.
+
+Using
+
+1-2^{-L_t}
+=
+\sum_{h=1}^{L_t}2^{-h},
+
+we obtain:
+
+Theorem B — Height-coarea phase identity
+
+Status: proved.
+
+Let
+
+J_h^{\rm temp}
+:=
+\{t:L_t\ge h\}.
+
+Then
+
+\boxed{
+\rho_{\rm mech}-\rho(w(L))
+=
+\sum_{h=1}^{H}
+2^{-h}
+\sum_{t\in J_h^{\rm temp}}
+2^{m_t}3^{u-1-t}.
+}
+\tag{5}
+
+Consequently,
+
+\boxed{
+D\mid\rho(w(L))
+\iff
+\rho_{\rm mech}
+\equiv
+\sum_{h=1}^{H}
+2^{-h}
+\sum_{t\in J_h^{\rm temp}}
+2^{m_t}3^{u-1-t}
+\pmod D.
+}
+\tag{6}
+
+This is equivalent information to the already proved positive-mass identity
+
+\rho_{\rm mech}-\rho(w(L))
+=
+4S_+(I(L)),
+
+so it is not a second obstruction. Pasted markdown (2)(9).md
+
+Its value is geometric: it writes the full-D zero target on exactly the same nested superlevel sets that appear in your bridge coarea theory.
+
+The retained coarea theorem says, after the Knight permutation,
+
+\sum_{h=1}^H|\partial_zJ_h|
+=
+2\,\operatorname{rise}(L),
+\qquad
+H\le\operatorname{rise}(L)\le z.
+\tag{7}
+
+Pasted markdown (2)(9).md
+
+So we now have a useful conceptual separation:
+
+\boxed{
+\begin{array}{rcl}
+\text{scalar orbit/renewal data}
+&=&
+\text{differences of the potential }L,\\[1mm]
+\text{fixed-zero endpoint phase}
+&=&
+\text{weighted occupancy of all levels of }L.
+\end{array}}
+\tag{8}
+
+That is, I think, one of the structural facts we had not been articulating clearly enough.
+
+3. An exact absorption boundary
+
+This gives a rigorous scope statement for the recent work.
+
+Fix a temporal block B and endpoint heights h_-,h_+.
+
+Every legal internal bridge joining those heights has the same:
+
+|W_B|,\qquad |W_B|_1,
+\qquad \frac{3^{|W_B|_1}}{2^{|W_B|}},
+\qquad S(|W_B|,|W_B|_1).
+
+Yet the temporal-channel theory retains a generally nontrivial set
+
+\operatorname{AttNum}_B(h_-,h_+)
+
+of possible exact numerators. Pasted markdown (2)(9).md
+
+Hence:
+
+Corollary C — Scalar-channel nonresolution
+
+Status: proved.
+
+Within a fixed temporal channel,
+
+\boxed{
+\text{all length/count segment scores are constant,
+while exact affine numerators may vary.}
+}
+\tag{9}
+
+Therefore a segment-growth theorem cannot by itself resolve the full-D target unless one additionally proves that its loss of the channel address is harmless.
+
+This is precisely the kind of “same old Collatz square” diagnosis that matters: it names the information lost.
+
+The project already has examples where legal carriers retain large internal freedom while apparently strong phase/support summaries agree, and endpoint residues still vary. Pasted markdown (2)(9).md So this is not merely philosophical.
+
+4. What the bridge/order-ideal machinery contributes that basic cycle work does not
+
+There are three things I would separate.
+
+First: a global parameter space of all canonical candidates
+
+Classical parity-vector work usually fixes or optimizes over words. Here the canonical legal words themselves form a finite distributive lattice; completion fibers also remain distributive lattices with explicit cover moves. 
+
+That creates notions that do not naturally occur in the usual scalar cycle equation:
+
+\text{containment},\quad
+\text{upper filters},\quad
+\text{neutral descent},\quad
+\text{fiber deformation}.
+
+Second: zero becomes a distinguished fiber problem
+
+The endpoint equation is not just
+
+x=\frac{\rho(w)}D.
+
+It becomes an occupancy problem in a structured legal lattice, with positive endpoint differences and an exact full-D phase. The legal/mass/endpoint models really do share one zero fiber. Pasted markdown (2)(9).md
+
+That is a substantial change in mathematical viewpoint.
+
+Third: there are already nonclassical structural consequences
+
+For a hypothetical positive cycle you have, among other things,
+
+\sigma(L)\ge1867,
+\qquad
+|\operatorname{Min}_\Gamma I(L)|\ge934,
+
+and a square-root-scale plateau-complexity floor. Pasted markdown (2)(9).md
+
+Those are not just the usual lower bound
+
+2^n\approx3^u.
+
+They constrain where an integral parity word can sit inside the canonical lattice.
+
+That is the direction where I think the project remains genuinely interesting even if the eventual Collatz exclusion does not close.
+
+5. But the difficult connector is now very clear
+
+Equation (8) says what a successful next theorem has to do.
+
+The recent renewal work constrains
+
+L_{t_1}-L_{t_0}.
+
+The zero equation constrains the nested sets
+
+J_1\supseteq J_2\supseteq\cdots
+
+through the modular sum (6).
+
+So the missing theorem is not another better segment score. It must couple height differences to height-level placement.
+
+There are two genuinely hard forms this could take.
+
+Route I — Phase–coarea incompatibility
+
+Prove that a nested legal level family satisfying the zero-necessary complexity conditions cannot satisfy
+
+\rho_{\rm mech}
+\equiv
+\sum_h2^{-h}C(J_h)
+\pmod D,
+\tag{10}
+
+where
+
+C(J):=\sum_{t\in J}2^{m_t}3^{u-1-t}.
+
+This is a full-D, prime-safe target statement.
+
+The coarea theorem gives
+
+\sum_h|\partial_zJ_h|
+=
+2\operatorname{rise}(L),
+
+while the plateau theorem gives substantial complexity in a different cyclic direction. That leaves an interesting two-direction geometry on \mathbb Z/u\mathbb Z:
+
+\boxed{
+\text{nested sets with controlled \(z\)-boundary
+but compulsory ordinary/Knight boundary complexity}.
+}
+\tag{11}
+
+A theorem coupling those two directional boundaries to the exponential sum (10) would be genuinely beyond ordinary parity-density arguments.
+
+I do not currently have that theorem.
+
+Route II — Phase-preserving removal
+
+Instead of showing (10) impossible, prove that any solution has a proper legal subconfiguration with the same phase.
+
+In ideal language this is exactly the neutral-descent target:
+
+I'\subsetneq I,
+\qquad
+S_+(I\setminus I')\equiv0\pmod D.
+\tag{12}
+
+Then repeat.
+
+This is the route the response theory reduced to integral dyadic-source intersection. It is much more specific to your framework than anything in standard cycle-density analysis.
+
+The bottom-layer version has already failed, so any theorem must use global compensated geometry.
+
+6. Why the recent DistinctScore results probably should not be the main front
+
+The score
+
+S(N,U)
+=
+2^{-N}
+\prod_{j=1}^{U}
+\left(3-\frac1{2j+1}\right)
+
+is a useful path bound.
+
+But Theorem A shows that on a legal temporal channel,
+
+S_B(L)
+=
+2^{L_{t_1}-L_{t_0}}S_B(0).
+
+So its bridge content is exactly endpoint height rise.
+
+That makes the finite observation that the mechanical word minimizes a maximum segment score conceptually unsurprising: Christoffel/mechanical words are balanced extremizers, a phenomenon already central in recent Collatz work. 
+
+A general theorem about the maximum of this score could still be mathematically clean. But unless it constrains the placement of the level sets J_h or the full-D phase, it is unlikely to advance the zero fiber materially.
+
+I would therefore treat S95–S96 as useful confirmation of the bridge potential picture, not as the new main route.
+
+7. My assessment of novelty
+
+I would separate it this way.
+
+Probably not substantially novel at the conceptual level: the rational cycle formula, parity vectors, 2^n-3^u, multiplicative drift, density near 1/\log_2 3, negative-cycle capture, and Christoffel extremality. These are all squarely in established Collatz territory. Böhm–Sontacchi already put cycles into an exact parity-vector arithmetic form, and the modern literature continues to exploit Christoffel extremizers. 
+
+Potentially novel technical results, but not yet a new route: some of the specific renewal/carry/tail classifications and method-limit theorems. They may well be new statements, but they still operate inside classical parity arithmetic.
+
+The portion I would currently regard as the strongest novelty candidate: the canonical bridge/Frobenius-poset/order-ideal formulation together with full-D endpoint mass, coarea geometry, complexity floors, and target-preserving descent. My search found current work on Christoffel extremality and parity-word ordering, but not this specific distributive-lattice/full-phase architecture. That deserves a much more systematic prior-art review before making any novelty claim.
+
+And importantly, that framework has not merely renamed the classical equation. It has created questions such as
+
+\text{Does every zero ideal admit a proper same-phase subideal?}
+
+and
+
+\text{Can the distinguished full-\(D\) coefficient occur on nested level sets
+with the proved coarea/complexity constraints?}
+
+Those are different mathematical objects from the standard “bound the cycle minimum using 3^u/2^n” problem.
+
+8. The direction I would push next
+
+I would stop trying to make scalar drift stronger.
+
+The next high-value object is the phase–coarea equation
+
+\boxed{
+\rho_{\rm mech}
+\equiv
+\sum_{h=1}^H
+2^{-h}C(J_h)
+\pmod D,
+}
+\tag{13}
+
+subject simultaneously to:
+
+J_{h+1}\subseteq J_h,
+
+\sum_h|\partial_zJ_h|=2\operatorname{rise}(L),
+
+the known Knight-direction plateau complexity, the support/minimal-generator floors, and canonical legality.
+
+That is one place where all of these ingredients actually meet:
+
+\boxed{
+\text{full determinant}
+\times
+\text{mechanical geometry}
+\times
+\text{nested order-ideal structure}
+\times
+\text{distinguished zero target}.
+}
+
+It also passes the prime-D test automatically.
+
+A small adversarial computation, if wanted, would not enumerate more cycles. It would take complete small-row zero-compatible/matched-hole bridges and record
+
+\left(
+(|\partial_zJ_h|)_h,\;
+(|\partial_1J_h|)_h,\;
+[C(J_h)]_D
+\right)
+
+for the distinguished zero and matched nonzero holes. The falsifiable question is whether full-D zero forces any coupling between directional boundary geometry and the level sums beyond what generic holes exhibit. A negative result would tell us that even the coarea geometry is target-blind; a positive result would identify exactly the sort of invariant worth proving.
+
+So my current answer to the big question is:
+
+The last several renewal rounds were approaching the familiar Collatz wall. But the project as a whole is not merely back at square one. The potentially different mathematics is the global legal-lattice/full-phase geometry. Theorem A now tells us exactly that scalar segment analysis projects that geometry down too far. The next serious push should operate on the nested height levels and the full-D phase together, or on same-phase legal descent—not on progressively sharper parity-density bounds.

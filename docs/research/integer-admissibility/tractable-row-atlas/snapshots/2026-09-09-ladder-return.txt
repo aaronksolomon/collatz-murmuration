@@ -1,0 +1,423 @@
+here is the preceding return: Hard-corner continuation: defect tails as a deterministic valuation ladder
+
+The carry-55 computation suggests rarity, but the most useful theoretical move is to remove the word-length/slack search entirely. The defect-tail condition is a deterministic 2-adic exhaustion process. Combined with the signed shadow, this turns the growing-slack problem into an intersection of two arithmetic dynamics.
+
+This stays at the hard carrier interface: the packet’s numerator is
+\rho(w)=\sum_{i:w_i=1}2^i3^{\#\{j>i:w_j=1\}},
+and the actual zero condition remains full-D divisibility, not any of the auxiliary congruences below. Pasted markdown (2).md
+
+1. Exact defect-tail valuation ladder
+
+Fix integers
+
+a\ge1,\qquad z\ge1,
+
+and consider the defect equation
+
+\boxed{\rho(R)=3^za-1,\qquad |R|_1=z,}
+\tag{1}
+
+where R is required to end in 1; trailing-zero extensions can then be added separately.
+
+Define recursively
+
+N_0:=3^za-1,
+\tag{2}
+
+and, whenever N_i>0,
+
+\boxed{
+p_i:=\nu_2(N_i),\qquad
+N_{i+1}:=
+N_i-2^{p_i}3^{z-1-i}.
+}
+\tag{3}
+
+Theorem 1 — Greedy valuation-ladder criterion
+
+Status: proved.
+
+Equation (1) has a solution iff
+
+\boxed{
+N_i>0\quad(0\le i<z),
+\qquad
+N_z=0.
+}
+\tag{4}
+
+If it exists, the solution is unique and its one-positions are exactly
+
+\boxed{p_0<p_1<\cdots<p_{z-1}.}
+\tag{5}
+
+Its minimal length is
+
+\boxed{L(a,z)=p_{z-1}+1.}
+\tag{6}
+
+Every binary word of weight z, of arbitrary greater length, satisfying the same numerator equation is therefore exactly
+
+\boxed{R_{a,z}0^s,\qquad s\ge0.}
+\tag{7}
+
+So for fixed (a,z), slack creates no new arithmetic solutions at all. It only appends zeros to the unique minimal tail.
+
+Proof
+
+Suppose R exists, with one-positions
+
+q_0<\cdots<q_{z-1}.
+
+After deleting the contributions of the first i ones,
+
+N_i=
+\sum_{j=i}^{z-1}
+2^{q_j}3^{z-1-j}.
+
+The first summand has strictly smaller 2-adic valuation than every later summand, hence
+
+\nu_2(N_i)=q_i.
+
+Subtracting that term gives exactly (3). Positivity holds until the last contribution is removed, and N_z=0.
+
+Conversely, suppose (4) holds. Write
+
+N_i=2^{p_i}u_i,
+\qquad u_i\ \text{odd}.
+
+Then
+
+N_{i+1}
+=
+2^{p_i}
+\left(u_i-3^{z-1-i}\right).
+
+The parenthesis is even. Whenever N_{i+1}>0,
+
+\nu_2(N_{i+1})>p_i,
+
+so the p_i are automatically strictly increasing. Telescoping (3) gives
+
+3^za-1
+=
+\sum_{i=0}^{z-1}
+2^{p_i}3^{z-1-i},
+
+which is precisely the numerator of the word having ones at the p_i. Determinism of (3) gives uniqueness. ∎
+
+An equivalent state form is sometimes more transparent. Put
+
+N_i=3^{z-i}A_i-1.
+
+Then
+
+\boxed{
+A_0=a,\qquad
+p_i=\nu_2(3^{z-i}A_i-1),\qquad
+A_{i+1}=3A_i-2^{p_i},
+}
+\tag{8}
+
+and defect-tail existence is exactly
+
+\boxed{A_z=1}
+\tag{9}
+
+with the corresponding residuals positive.
+
+This is essentially a specialized fixed-composition decoder, but the important new use here is the all-slack classification (7).
+
+⸻
+
+2. Shadow–ladder pullback
+
+The signed-shadow result from the previous round associates to a suffix carry C, after m shadow steps,
+
+a_m=\left|T^m(-(C+1))\right|,
+\qquad
+z_m=\#\{\text{even shadow steps among the first }m\}.
+
+The complementary defect tail must satisfy
+
+\rho(R)=3^{z_m}a_m-1,
+\qquad |R|_1=z_m.
+
+Theorem 1 therefore gives:
+
+Corollary 2 — Exact factorization of suffix admissibility
+
+Status: proved.
+
+For a fixed carry C,
+
+\boxed{
+\text{a defect tail exists at shadow length }m
+\iff
+(a_m,z_m)\in\mathfrak D,
+}
+\tag{10}
+
+where
+
+\mathfrak D
+:=
+\left\{
+(a,z):
+\text{the valuation ladder (2)--(3) terminates at }N_z=0
+\right\}.
+\tag{11}
+
+If (a_m,z_m)\in\mathfrak D, the minimal defect tail is unique.
+
+Thus the suffix problem is a pullback
+
+\boxed{
+m
+\longmapsto
+(a_m,z_m)
+\longmapsto
+\mathbf1_{\mathfrak D}(a_m,z_m).
+}
+\tag{12}
+
+Conceptually, this is a coupling of two deterministic systems:
+
+\text{signed Collatz shadow}
+\quad\times_{\,(a,z)}\quad
+\text{\(2\)-adic valuation ladder}.
+
+That is a cleaner abstraction than the finite carry automaton when \ell grows. The carry automaton describes how room can be used; (12) decides whether there is anything for that room to realize.
+
+It also identifies an exact method boundary:
+
+\boxed{
+\text{increasing trailing slack cannot turn a failed }
+(a_m,z_m)
+\text{ into a successful one.}
+}
+\tag{13}
+
+Only changing m—hence changing the signed-shadow state—can do that.
+
+⸻
+
+3. Carry 55 reduces to three arithmetic rays
+
+For C=55, the signed orbit is
+
+-56\to-28\to-14\to-7\to-10\to-5\to-7\to\cdots.
+
+Hence, for r\ge0,
+
+\boxed{
+\begin{array}{c|c|c}
+m&a_m&z_m\\ \hline
+3r+3&7&r+3\\
+3r+4&10&r+3\\
+3r+5&5&r+4.
+\end{array}}
+\tag{14}
+
+Therefore the complete carry-55 tail question for arbitrarily large m is
+
+\boxed{
+\begin{aligned}
+3r+3\text{ works}&\iff(7,r+3)\in\mathfrak D,\\
+3r+4\text{ works}&\iff(10,r+3)\in\mathfrak D,\\
+3r+5\text{ works}&\iff(5,r+4)\in\mathfrak D.
+\end{aligned}}
+\tag{15}
+
+This is materially sharper than “search all binary tails of every length.” There are no hidden tail multiplicities: each point on these three rays either has its unique minimal tail or has none at any slack.
+
+⸻
+
+4. A late exact recurrence: m=146
+
+The near-worst-case heuristic shows up immediately.
+
+The completed compute through m=128 found only
+
+m=5,14,15.
+
+The valuation ladder gives another exact solution just beyond that range.
+
+For
+
+a=5,\qquad z=51,
+
+the ladder terminates exactly. Its one-position set is
+
+\begin{aligned}
+\{&
+1,2,3,5,6,7,8,11,12,13,14,15,17,18,19,21,22,23,24,26,27,\\
+&30,31,32,33,34,35,36,37,38,39,42,45,46,47,48,53,56,58,59,60,61,\\
+&63,66,67,70,71,73,75,77,79
+\}.
+\end{aligned}
+\tag{16}
+
+Equivalently, the unique minimal defect tail is the length-80, weight-51 word
+
+01110111100111110111011110110011111111110010011110000100101111010011001101010101
+
+and it satisfies exactly
+
+\boxed{
+\rho(R)=5\cdot3^{51}-1
+=
+10768469815377788831553734.
+}
+\tag{17}
+
+Now
+
+146=3\cdot47+5,
+
+so (14) gives
+
+(a_{146},z_{146})=(5,51).
+
+Therefore:
+
+Corollary 3 — Exact late carry-55 tail
+
+Status: proved by the displayed witness.
+
+There exists
+
+H_{\mathrm{tail},146}
+
+ending in 1, of weight 146, satisfying
+
+\boxed{
+\rho(H_{\mathrm{tail},146})
+=
+7\cdot3^{146}-2^{143}.
+}
+\tag{18}
+
+Its minimal length is
+
+\boxed{\operatorname{TailLen}_{146}=223,}
+\tag{19}
+
+and therefore
+
+\boxed{\ell_{\min}=80.}
+\tag{20}
+
+Indeed, the first three bits of the -56 shadow are 000, so
+
+H_{\mathrm{tail},146}
+=
+P_{\mathrm{sh},146}[3:]\;R_{5,51},
+
+with lengths 143+80=223.
+
+An independent code replay of (16)–(20) would be appropriate before repository promotion, but no search is needed to establish the witness.
+
+⸻
+
+5. Consequence for the synchronization obstruction
+
+Combining this with the previously proved carry-55 head lift gives an immediate whole-cone consequence.
+
+Corollary 4 — Late scalable one-excursion bypass
+
+Status: proved, conditional only on the already integrated head-lift theorem.
+
+For every
+
+k\ge2,\qquad \ell\ge80,
+
+the baseline
+
+W=H_k^-1^{146}0^\ell
+
+has a one-excursion strict upward same-residue replacement in the complete unrestricted cone, preserving
+
+\operatorname{Surp}\in\{0,1,2\}.
+
+Thus the minimum-escape obstruction of the original H_k^- family is again bypassed at arbitrarily large k.
+
+This does not assert:
+
+* canonical admission;
+* critical-component survival;
+* a positive-cycle witness;
+* the exact entrance equality;
+* or row exclusion.
+
+Those remain the transfer gate. The general project requires exactly this distinction between a valid local carrier mechanism and its transport into full-D, canonical, integral cycle genealogy. Pasted markdown (5).md
+
+⸻
+
+6. Method-limit conclusion
+
+The bounded computation suggested strong sparsity, and that sparsity may be real. But a stronger extrapolation is now false:
+
+\boxed{
+\text{“carry-55 defect tails disappear after the small observed cases”}
+}
+
+cannot be used as an exclusion mechanism.
+
+The exact sequence already has a very late re-entry at m=146.
+
+This is unusually aligned with the project’s near-worst-case heuristic: a strong local obstruction survives for a long interval and then an exact structured exception reappears. It argues against trying to prove generic exclusion merely from eventual defect-tail rarity.
+
+More precisely, the open arithmetic problem has become
+
+\boxed{
+\mathfrak D
+\cap
+\left(
+\{(7,r+3)\}
+\cup
+\{(10,r+3)\}
+\cup
+\{(5,r+4)\}
+\right).
+}
+\tag{21}
+
+The computation through 128 only examined an initial segment of these three rays.
+
+⸻
+
+7. The next hard obligation
+
+I would not enlarge the m-census yet. The strongest next theorem target is to couple valuation-ladder termination to the actual critical/canonical interface.
+
+A useful statement would have the form:
+
+\boxed{
+(a_m,z_m)\in\mathfrak D
+\quad+\quad
+\text{critical-window integer realization}
+\quad\Longrightarrow\quad
+\text{canonical bypass or rejection}.
+}
+\tag{22}
+
+There are now only two genuinely difficult directions inside that implication:
+
+1. Transfer succeeds: show that a terminating ladder supplies enough positional structure that its carry-head replacement is canonically admitted whenever the lower critical history survives. Then late solutions such as m=146 become a generic bypass mechanism.
+2. Transfer fails structurally: show that ladder termination forces a prefix/type/absolute-state incompatibility in every cycle-facing critical embedding. That would convert the defect-tail machinery into an actual exclusion mechanism.
+
+The important point is that the variable \ell is no longer part of the arithmetic existence problem. It enters only at the physical realization/canonical headroom layer.
+
+So the surviving intersection has narrowed to
+
+\boxed{
+\text{signed shadow}
+\;\cap\;
+\text{valuation-ladder terminal}
+\;\cap\;
+\text{canonical critical realization}.
+}
+\tag{23}
+
+That appears to be the right hard object now, rather than either the suffix carry graph or another bounded tail search. if these are now superseded or less relevant they do not need to be recorded. only results that are genuinely still valid and potentially of value should get verified and promoted. also don't forget symbol reconciliation as required. any surviving result can be recorded in current order. GPT return can still be captured as snapshot.
