@@ -182,9 +182,8 @@ def production_source(source: str) -> tuple[str, dict[str, str]]:
     output = [
         "---",
         f'title: "{title}"',
-        "author: |",
-        f"  {author}",
-        f"  \\href{{mailto:{contact_address}}}{{\\texttt{{{contact_address}}}}}",
+        f"author: '{author}\\thanks{{Contact: "
+        f"\\href{{mailto:{contact_address}}}{{\\texttt{{{contact_address}}}}}}}'",
         f"date: 'Version {version} · {display_date} · DOI: {doi}'",
         "---",
         "",

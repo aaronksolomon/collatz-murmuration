@@ -35,16 +35,6 @@ CSL = ROOT / "tools/ia-v5-numeric.csl"
 def letter_source(source: str) -> tuple[str, dict[str, str]]:
     """Generate production Markdown with footnote author and inset abstract."""
     production, labels = production_source(source)
-    production = re.sub(
-        r"author: \|\n  Aaron Kyle Solomon\n"
-        r"  \\href\{mailto:aaron@deerparkmonastery\.org\}"
-        r"\{\\texttt\{aaron@deerparkmonastery\.org\}\}",
-        "author: 'Aaron Kyle Solomon\\\\thanks{Correspondence: "
-        "\\\\href{mailto:<email redacted>}"
-        "{\\\\texttt{<email redacted>}}}'",
-        production,
-        count=1,
-    )
 
     abstract_heading = "# Abstract {.unnumbered}\n"
     introduction_heading = "# Introduction\n"
