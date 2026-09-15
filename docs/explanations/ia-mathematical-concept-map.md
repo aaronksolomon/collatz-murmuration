@@ -824,7 +824,7 @@ The reader-facing draft and proof-development sources are:
 
 The canonical result sources are:
 
-- [`resonant-extension-results.md`](../research/integer-admissibility/general/resonant-extension/results/resonant-extension-results.md)
+- [`resonant-extension-results.md`](../research/integer-admissibility/shared-research/resonant-extension/results/resonant-extension-results.md)
 - [`constrained-rho-families-results.md`](../research/integer-admissibility/direct-exclusion/constrained-rho-families/results/constrained-rho-families-results.md)
 - [`reciprocal-band-norm-results.md`](../research/integer-admissibility/direct-exclusion/reciprocal-band-norm/results/reciprocal-band-norm-results.md)
 - [`central-bridge-results.md`](../research/integer-admissibility/direct-exclusion/central-bridge/results/central-bridge-results.md)

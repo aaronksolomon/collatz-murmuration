@@ -576,5 +576,5 @@ be divisible by three. Its actual lower-barrier failure must be established;
 mere exclusion of that representative as a cycle does not transfer.
 
 Sources: [RWZ](../../root-word-zero-exclusion/results/root-word-zero-exclusion-results.md),
-[TRA-S105–S106](../../../general/tractable-row-atlas/results/tra-phase-rejection-results.md),
-[TRA-S126](../../../general/tractable-row-atlas/results/tra-mcc-results.md).
+[TRA-S105–S106](../../../shared-research/tractable-row-atlas/results/tra-phase-rejection-results.md),
+[TRA-S126](../../../shared-research/tractable-row-atlas/results/tra-mcc-results.md).

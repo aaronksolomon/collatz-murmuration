@@ -182,7 +182,7 @@ development history.
 
 - [Sparse Zero-Avoidance](../../../direct-exclusion/sparse-zero-avoidance/navigation/README.md) for legal-language size,
   sparse-support bounds, and exact Fourier inversion.
-- [Space--Scale Rigidity](../../../general/space-scale-rigidity/navigation/README.md) for the mask-chain zero
+- [Space--Scale Rigidity](../../../shared-research/space-scale-rigidity/navigation/README.md) for the mask-chain zero
   fiber and exact small-row endpoint census.
 - [Tractability Boundary](../../tractability-boundary/navigation/README.md) for the verified limits
   of irreducibility, norms, and pairwise-resultant separation.

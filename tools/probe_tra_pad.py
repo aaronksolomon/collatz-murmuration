@@ -27,7 +27,7 @@ RANKS = (3, 4, 5, 6)
 SURPLUS = 1
 PREREG = (
     Path(__file__).resolve().parents[1]
-    / "docs/research/integer-admissibility/general/tractable-row-atlas/preregistrations/TRA-pad-01.md"
+    / "docs/research/integer-admissibility/shared-research/tractable-row-atlas/preregistrations/TRA-pad-01.md"
 )
 
 

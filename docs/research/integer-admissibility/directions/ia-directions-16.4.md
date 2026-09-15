@@ -40,15 +40,15 @@ does not prove absence of other replacements or exact closure.
 
 ## 2. Current Imports And Calibration
 
-The selected local laboratory is [TRA](../general/tractable-row-atlas/navigation/README.md),
-with [TRA-05](../general/tractable-row-atlas/directions/tra-directions-05.md), its
-[local companion](../general/tractable-row-atlas/compute-directions/TRA05-CDIR-05.md),
-and [current ledger](../general/tractable-row-atlas/work/tractable-row-atlas-work-02.md).
+The selected local laboratory is [TRA](../shared-research/tractable-row-atlas/navigation/README.md),
+with [TRA-05](../shared-research/tractable-row-atlas/directions/tra-directions-05.md), its
+[local companion](../shared-research/tractable-row-atlas/compute-directions/TRA05-CDIR-05.md),
+and [current ledger](../shared-research/tractable-row-atlas/work/tractable-row-atlas-work-02.md).
 The later local theory advances the retained TW question; completed local
 phases are history, not a queue to rerun. Detailed successors may evolve locally
 without replacing this program framework or mirroring its identifiers.
 
-The [TRA root/connection results](../general/tractable-row-atlas/results/tra-sync-results.md)
+The [TRA root/connection results](../shared-research/tractable-row-atlas/results/tra-sync-results.md)
 provide the following proved imports, under their exact stated hypotheses:
 
 - `TRA-S9`–`S13`: interior observation absorption, at most two observed
@@ -85,7 +85,7 @@ provide the following proved imports, under their exact stated hypotheses:
   rigidity theorem. Its later canonical facets remain independent costs.
 
 The completed finite evidence is condensed in
-[TRA work 01, Entries 40–47](../general/tractable-row-atlas/work/tractable-row-atlas-work.md#entry-40-fixed-slack-feasibility-pilot).
+[TRA work 01, Entries 40–47](../shared-research/tractable-row-atlas/work/tractable-row-atlas-work.md#entry-40-fixed-slack-feasibility-pilot).
 The latest targeted panel has no qualifying component survivor; long-tail
 branches are non-firing before physical bypass comparison. Successful arithmetic
 tails have additional canonical requirements, not guaranteed physical admission.
@@ -173,7 +173,7 @@ concrete runs remain separately scoped, not authorized merely by this direction
 or CDIR.
 
 This first bounded head investigation is now complete; [work 02, Entries
-3–4](../general/tractable-row-atlas/work/tractable-row-atlas-work-02.md#entry-3-complete-bounded-head-fiber-audit)
+3–4](../shared-research/tractable-row-atlas/work/tractable-row-atlas-work-02.md#entry-3-complete-bounded-head-fiber-audit)
 preserve its finite outcome and the symbolic `TRA-S73` continuation. The next
 live G-R question is the tradeoff among adjustable head weight, surplus and
 the fixed remainder's demand: prove persistence of a missing residue/cost,

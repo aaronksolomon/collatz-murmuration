@@ -34,7 +34,7 @@ from tools.probe_tra_sync import first_critical, numerator
 PREFIX = "TRA-couple-01"
 PREREG = (
     Path(__file__).resolve().parents[1]
-    / "docs/research/integer-admissibility/general/tractable-row-atlas/preregistrations/TRA-couple-01.md"
+    / "docs/research/integer-admissibility/shared-research/tractable-row-atlas/preregistrations/TRA-couple-01.md"
 )
 FRONTIER = BASE / "TRA-frontier-01-answers.csv"
 FRONTIER_HASH = "ab34e6157f2c22b46e9d7c008a46253237e0a51c339bca52feb67fef00f9d179"

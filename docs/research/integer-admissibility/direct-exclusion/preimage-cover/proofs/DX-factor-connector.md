@@ -40,7 +40,7 @@ is used.
   $p_{w(0)}^{\mathrm{cyc}}(\ell)=\ell+1$ for $1\le\ell<n$;
   a mechanical factor of length $s<n$ has at most $\lceil sz/n\rceil$
   zeros, by its mechanical floor representation.
-- [TRA-S105](../../../general/tractable-row-atlas/results/tra-phase-rejection-results.md#tra-s105--cofactorfactor-multiplicity):
+- [TRA-S105](../../../shared-research/tractable-row-atlas/results/tra-phase-rejection-results.md#tra-s105--cofactorfactor-multiplicity):
 
 ```math
 L\in\mathcal Z_{u,z},\quad
@@ -157,7 +157,7 @@ is valid. If $\ell<n$, apply C4--C5 and increase $H$ to
 $\operatorname{rise}$ on the right-hand side. If $\ell\ge n$, then
 $n\le H+b\le\operatorname{rise}+b$, which implies C6 directly.
 Under the effective polynomial mechanical-root bound of
-[TRA-S100](../../../general/tractable-row-atlas/results/tra-phase-minimal-results.md#tra-s100--uniform-logarithmic-trimming),
+[TRA-S100](../../../shared-research/tractable-row-atlas/results/tra-phase-minimal-results.md#tra-s100--uniform-logarithmic-trimming),
 $b=O(\log n)$, and C6 gives
 
 ```math
@@ -239,7 +239,7 @@ p_{w(L)}^{\mathrm{cyc}}(\ell)
    of C9. Apply C2 with $H\le1$ for rejection.
 
 This reuses the counting mechanism of
-[TRA-S106](../../../general/tractable-row-atlas/results/tra-phase-rejection-results.md#tra-s106--uniform-cube-rejection),
+[TRA-S106](../../../shared-research/tractable-row-atlas/results/tra-phase-rejection-results.md#tra-s106--uniform-cube-rejection),
 whose cube uses $01\mapsto10$ and has height at most two. It is an
 orientation-reversed family extension, not a new factor-counting principle.
 The two families must not be identified as sets of bridges.

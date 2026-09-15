@@ -1604,13 +1604,13 @@ cycles.
 
 | Canonical label | Source result | Source file | Exact role |
 |---|---|---|---|
-| `IA-R3.1`--`IA-R3.3` | `RT-R3`--`RT-R4` | [`resonant-transfer-results.md`](../../general/resonant-transfer/results/resonant-transfer-results.md) | inner–outer cofactor factorization and compatible boundary repayment |
-| `IA-R3.4`--`IA-R3.5` | `RT-R6` | [`resonant-transfer-results.md`](../../general/resonant-transfer/results/resonant-transfer-results.md) | augmentation/cofactor extension and splitting criterion |
+| `IA-R3.1`--`IA-R3.3` | `RT-R3`--`RT-R4` | [`resonant-transfer-results.md`](../../shared-research/resonant-transfer/results/resonant-transfer-results.md) | inner–outer cofactor factorization and compatible boundary repayment |
+| `IA-R3.4`--`IA-R3.5` | `RT-R6` | [`resonant-transfer-results.md`](../../shared-research/resonant-transfer/results/resonant-transfer-results.md) | augmentation/cofactor extension and splitting criterion |
 | `IA-R3.6`--`IA-R3.7` | `RBN-R7` | [`reciprocal-band-norm-results.md`](../../direct-exclusion/reciprocal-band-norm/results/reciprocal-band-norm-results.md) | unique coprime integral repayment quotient |
-| `IA-R3.8`--`IA-R3.17` | `RT-R9` | [`resonant-transfer-results.md`](../../general/resonant-transfer/results/resonant-transfer-results.md) | integral sheet potentials, work, oscillation, and short decoder |
-| `IA-R3.18`--`IA-R3.19` | `RT-R12` | [`resonant-transfer-results.md`](../../general/resonant-transfer/results/resonant-transfer-results.md) | lifted-cylinder seam factorization |
-| `IA-R3.20`--`IA-R3.25` | `RT-R13` | [`resonant-transfer-results.md`](../../general/resonant-transfer/results/resonant-transfer-results.md) | legal carry quantization, four-quantum alternative, envelope, and lift ceiling |
-| `IA-R3.26`--`IA-R3.28` | `RT-R14` | [`resonant-transfer-results.md`](../../general/resonant-transfer/results/resonant-transfer-results.md) | early divergence and finite lifted-cylinder graph |
+| `IA-R3.8`--`IA-R3.17` | `RT-R9` | [`resonant-transfer-results.md`](../../shared-research/resonant-transfer/results/resonant-transfer-results.md) | integral sheet potentials, work, oscillation, and short decoder |
+| `IA-R3.18`--`IA-R3.19` | `RT-R12` | [`resonant-transfer-results.md`](../../shared-research/resonant-transfer/results/resonant-transfer-results.md) | lifted-cylinder seam factorization |
+| `IA-R3.20`--`IA-R3.25` | `RT-R13` | [`resonant-transfer-results.md`](../../shared-research/resonant-transfer/results/resonant-transfer-results.md) | legal carry quantization, four-quantum alternative, envelope, and lift ceiling |
+| `IA-R3.26`--`IA-R3.28` | `RT-R14` | [`resonant-transfer-results.md`](../../shared-research/resonant-transfer/results/resonant-transfer-results.md) | early divergence and finite lifted-cylinder graph |
 | `IA-R3.29` | `CRF-R46` | [`constrained-rho-families-results.md`](../../direct-exclusion/constrained-rho-families/results/constrained-rho-families-results.md) | universal noncoprime cofactor gate |
 | `IA-R3.30` | `CRF-R42` | [`constrained-rho-families-results.md`](../../direct-exclusion/constrained-rho-families/results/constrained-rho-families-results.md) | noncoprime singleton exclusion |
 | `IA-R3.31` | `CRF-R49` | [`constrained-rho-families-results.md`](../../direct-exclusion/constrained-rho-families/results/constrained-rho-families-results.md) | identical unit-cell defects over a repeated background |
@@ -1623,5 +1623,5 @@ cycles.
 | `IA-R3.38` | `RBN-R12a` | [`reciprocal-band-norm-results.md`](../../direct-exclusion/reciprocal-band-norm/results/reciprocal-band-norm-results.md) | folded two-wall quotient and signs |
 | `IA-R3.39` | `RBN-R12b` | [`reciprocal-band-norm-results.md`](../../direct-exclusion/reciprocal-band-norm/results/reciprocal-band-norm-results.md) | reciprocal positive representatives and resultant transforms |
 | `IA-R3.40` | `RBN-R12d` | [`reciprocal-band-norm-results.md`](../../direct-exclusion/reciprocal-band-norm/results/reciprocal-band-norm-results.md) | reduced folded-operator negative boundary |
-| `IA-R3.41` | `RT-R11` | [`resonant-transfer-results.md`](../../general/resonant-transfer/results/resonant-transfer-results.md) | finite height-two wall and decoder certificate |
-| `IA-R3.42` | `RT-R15` | [`resonant-transfer-results.md`](../../general/resonant-transfer/results/resonant-transfer-results.md) | exact positive top-layer peel; absorption excluded |
+| `IA-R3.41` | `RT-R11` | [`resonant-transfer-results.md`](../../shared-research/resonant-transfer/results/resonant-transfer-results.md) | finite height-two wall and decoder certificate |
+| `IA-R3.42` | `RT-R15` | [`resonant-transfer-results.md`](../../shared-research/resonant-transfer/results/resonant-transfer-results.md) | exact positive top-layer peel; absorption excluded |

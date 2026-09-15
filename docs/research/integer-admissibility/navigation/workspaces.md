@@ -49,18 +49,18 @@ ABC retains its nested layer0, layer1, layer2, D1/D3 and floor-phase workspaces.
 - [borel-hall-categorification](../certificate-closure/borel-hall-categorification/navigation/README.md)
 - [fixed-row-noncompression](../certificate-closure/fixed-row-noncompression/navigation/README.md)
 
-## General and shared research
+## Shared research
 
-[Group navigation](../general/navigation/README.md)
+[Group navigation](../shared-research/navigation/README.md)
 
-- [resonant-extension](../general/resonant-extension/navigation/README.md)
-- [resonant-transfer](../general/resonant-transfer/navigation/README.md)
-- [space-scale-rigidity](../general/space-scale-rigidity/navigation/README.md)
-- [adversarial-pseudocycle](../general/adversarial-pseudocycle/navigation/README.md)
-- [tractable-row-atlas](../general/tractable-row-atlas/navigation/README.md)
-- [negative-determinant-cycles](../general/negative-determinant-cycles/navigation/README.md)
-- [signed-descent-noncoprime](../general/signed-descent-noncoprime/navigation/README.md)
-- [cycle-10pow20-bound-proof](../general/cycle-10pow20-bound-proof/navigation/README.md)
+- [resonant-extension](../shared-research/resonant-extension/navigation/README.md)
+- [resonant-transfer](../shared-research/resonant-transfer/navigation/README.md)
+- [space-scale-rigidity](../shared-research/space-scale-rigidity/navigation/README.md)
+- [adversarial-pseudocycle](../shared-research/adversarial-pseudocycle/navigation/README.md)
+- [tractable-row-atlas](../shared-research/tractable-row-atlas/navigation/README.md)
+- [negative-determinant-cycles](../shared-research/negative-determinant-cycles/navigation/README.md)
+- [signed-descent-noncoprime](../shared-research/signed-descent-noncoprime/navigation/README.md)
+- [cycle-10pow20-bound-proof](../shared-research/cycle-10pow20-bound-proof/navigation/README.md)
 
 ## Program infrastructure
 

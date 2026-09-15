@@ -21,7 +21,9 @@ from tools.probe_tra_cover import BASE, Run, check_equal
 from tools.probe_tra_horizon import scan
 
 PREFIX = "TRA-budget-01"
-PREREG = Path("docs/research/integer-admissibility/general/tractable-row-atlas/preregistrations/TRA-budget-01.md")
+PREREG = Path(
+    "docs/research/integer-admissibility/shared-research/tractable-row-atlas/preregistrations/TRA-budget-01.md"
+)
 ANSWERS = BASE / "TRA-scalar-01-answers.csv"
 ANSWERS_HASH = "58ab0081cd6dd8a67f0e4b1b7cd635d42e7f26422936b709127d7f03b10993f1"
 

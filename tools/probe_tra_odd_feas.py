@@ -19,7 +19,9 @@ from tools.probe_tra_sync import first_critical
 from tools.probe_tra_window import actual_path, canonical_failure
 
 PREFIX = "TRA-odd-feas-01"
-PREREG = Path("docs/research/integer-admissibility/general/tractable-row-atlas/preregistrations/TRA-odd-feas-01.md")
+PREREG = Path(
+    "docs/research/integer-admissibility/shared-research/tractable-row-atlas/preregistrations/TRA-odd-feas-01.md"
+)
 
 
 def parameters(rank: int, odd: int, slack: int, upper: int) -> range:

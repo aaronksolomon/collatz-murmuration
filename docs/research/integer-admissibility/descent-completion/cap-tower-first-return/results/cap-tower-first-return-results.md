@@ -6629,7 +6629,7 @@ CTF-R15 branch; the contraction algebra is the positive-$D$ specialization
 of NDC-R10.
 
 The sign-general imported interface is
-[`NDC-R10`](../../../general/negative-determinant-cycles/results/negative-determinant-cycles-results.md#ndc-r10-descent-compressed-exact-closure).
+[`NDC-R10`](../../../shared-research/negative-determinant-cycles/results/negative-determinant-cycles-results.md#ndc-r10-descent-compressed-exact-closure).
 
 Define the defect rank
 

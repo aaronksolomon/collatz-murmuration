@@ -127,8 +127,8 @@ Three distinct calibrations ground “near”; they are not one quantitative law
 The finite counts are supporting probe outcomes, not uniform claims; see the
 [atlas report](../../../../working_data/tractable-row-atlas/compute-returns/TRA-finite-01.md).
 Exact mechanisms and scope are in
-[TRA-S1--S5](../general/tractable-row-atlas/results/tra-sync-results.md),
-[TRA-R4--R5](../general/tractable-row-atlas/results/tra-results.md), and
+[TRA-S1--S5](../shared-research/tractable-row-atlas/results/tra-sync-results.md),
+[TRA-R4--R5](../shared-research/tractable-row-atlas/results/tra-results.md), and
 [RR-R9--R12](../descent-completion/relative-response/results/relative-response-results.md).
 Proper here means multiple necklaces and multiple canonical endpoint phases;
 pinning a hypothetical zero-state candidate is a different notion.
@@ -186,8 +186,8 @@ recent TRA chain sharpens where “near-worst” can occur:
   compensated head lies outside that class. A tradeoff may be exact and
   useful without being invariant under every redesign.
 
-Exact hypotheses are in [TRA-S46–S73](../general/tractable-row-atlas/results/tra-sync-results.md#tra-s46-dense-lower-histories-do-not-survive-the-critical-window);
-finite scope is in [TRA work, Entries 46–47](../general/tractable-row-atlas/work/tractable-row-atlas-work.md#entry-46-known-tail-canonical-transfer-audit).
+Exact hypotheses are in [TRA-S46–S73](../shared-research/tractable-row-atlas/results/tra-sync-results.md#tra-s46-dense-lower-histories-do-not-survive-the-critical-window);
+finite scope is in [TRA work, Entries 46–47](../shared-research/tractable-row-atlas/work/tractable-row-atlas-work.md#entry-46-known-tail-canonical-transfer-audit).
 
 **Working heuristic.** Look for an incompatibility or a forced resource
 tradeoff at the *joint* admission interface. Structure producing arithmetic
@@ -239,7 +239,7 @@ Recent findings also sharpen the comparison baseline. In the row-22 budget
 audit, seven declared proper-policy advantages over forward arithmetic
 became zero after power-of-two capture was added to the scalar controls.
 This is a scoped strong absorption outcome, not a universal scalar dominance
-theorem ([TRA work 02, Entries 23–24](../general/tractable-row-atlas/work/tractable-row-atlas-work-02.md)).
+theorem ([TRA work 02, Entries 23–24](../shared-research/tractable-row-atlas/work/tractable-row-atlas-work-02.md)).
 TRA-S97 similarly limits fixed-endpoint composition summaries, while complete
 indexed adjacent lengths reconstruct the bridge. It does not show that
 segment methods generally discard the gradient or cannot contribute to

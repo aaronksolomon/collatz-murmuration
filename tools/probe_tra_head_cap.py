@@ -19,7 +19,9 @@ from tools.probe_tra_head_full import Head, admitted_head, cost_data, decode_hea
 from tools.probe_tra_sync import numerator
 
 PREFIX = "TRA-head-cap-01"
-PREREG = Path("docs/research/integer-admissibility/general/tractable-row-atlas/preregistrations/TRA-head-cap-01.md")
+PREREG = Path(
+    "docs/research/integer-admissibility/shared-research/tractable-row-atlas/preregistrations/TRA-head-cap-01.md"
+)
 RANKS = tuple(range(2, 65)) + tuple(range(72, 129, 8))
 SLOPES = (Fraction(65, 41), Fraction(485, 306))
 CONNECTOR = "1001101111"

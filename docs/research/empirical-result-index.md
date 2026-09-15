@@ -1190,7 +1190,7 @@ The adversarial-pseudocycle workspace promotes two durable finite findings:
    mismatch map is neither edge-injective nor uniformly local.
 
 - canonical empirical results:
-  [`adversarial-pseudocycle-emp-results.md`](integer-admissibility/general/adversarial-pseudocycle/results/adversarial-pseudocycle-emp-results.md)
+  [`adversarial-pseudocycle-emp-results.md`](integer-admissibility/shared-research/adversarial-pseudocycle/results/adversarial-pseudocycle-emp-results.md)
   (`APS-E1`--`APS-E2`)
 - exact tools and focused tests:
   `tools/analyze_aps_seam_spectrum.py`,
@@ -1235,7 +1235,7 @@ activity has positive deficit on $5{,}572$ chains and reaches deficit $50$.
 No terminal hit occurs in the census.
 
 - canonical empirical result:
-  [`space-scale-rigidity-emp-results.md`](integer-admissibility/general/space-scale-rigidity/results/space-scale-rigidity-emp-results.md)
+  [`space-scale-rigidity-emp-results.md`](integer-admissibility/shared-research/space-scale-rigidity/results/space-scale-rigidity-emp-results.md)
   (`SSR-E1`)
 - boundary: exactly the stated finite rows; no asymptotic near-injectivity,
   terminal exclusion, random-hash law, or universal carry theorem.

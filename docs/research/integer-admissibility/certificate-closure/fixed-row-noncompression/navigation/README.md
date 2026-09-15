@@ -15,8 +15,8 @@ local arithmetic layers have not supplied a coercive mechanism.
 - [Work ledger](../work/fixed-row-noncompression-work.md)
 - [Theory snapshots](../snapshots/README.md)
 - [IA Direction 10](../../../directions/ia-directions-10.md)
-- [Source SSR results](../../../general/space-scale-rigidity/results/space-scale-rigidity-results.md)
-- [Source SSR empirical results](../../../general/space-scale-rigidity/results/space-scale-rigidity-emp-results.md)
+- [Source SSR results](../../../shared-research/space-scale-rigidity/results/space-scale-rigidity-results.md)
+- [Source SSR empirical results](../../../shared-research/space-scale-rigidity/results/space-scale-rigidity-emp-results.md)
 - [Source SZA empirical results](../../../direct-exclusion/sparse-zero-avoidance/results/sparse-zero-avoidance-emp-results.md)
 
 No positive-cycle exclusion, fixed-row analytic impossibility theorem, or

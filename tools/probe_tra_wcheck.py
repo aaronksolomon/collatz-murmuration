@@ -17,7 +17,9 @@ if __package__ in {None, ""}:
 from tools.probe_tra_cover import BASE, Run, check_equal
 
 PREFIX = "TRA-wcheck-01"
-PREREG = Path("docs/research/integer-admissibility/general/tractable-row-atlas/preregistrations/TRA-wcheck-01.md")
+PREREG = Path(
+    "docs/research/integer-admissibility/shared-research/tractable-row-atlas/preregistrations/TRA-wcheck-01.md"
+)
 PINS = {
     "rows.csv": "aa45074ab0267ab5aaffa99fbec05d885908870fa807b81313364e0a9fc8c351",
     "contexts.csv": "b95c9fd0985e8830283316c8f954b4ef6727d2c9210ae5dfbeb4556d13eaa25c",

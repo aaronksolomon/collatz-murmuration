@@ -9,7 +9,7 @@ without changing its mathematical claims; no run is active.
 Derive zero-necessary restrictions and reject legal classes or root fibers without constructing another zero. Retain geometric packing, support/height, arithmetic phase, reciprocal repayment, selector connectors, spectral/global avoidance and their scoped limits.
 
 TRA-S105 and S124–S126 give state/factor, support and height-one rejection. S113–S119 retain exact head/root-family restrictions. None supplies universal inclusion in a rejected class.
-See [sources](../../../general/tractable-row-atlas/results/tra-mcc-results.md) and the [intake ledger](../work/DX-work-01.md).
+See [sources](../../../shared-research/tractable-row-atlas/results/tra-mcc-results.md) and the [intake ledger](../work/DX-work-01.md).
 Imported theorems retain their displayed sign, gcd, legality, rooting and
 scale hypotheses. A scoped method limit is an independent successful outcome.
 

@@ -175,7 +175,7 @@ Source: [`cycle-bounds-results.md`](cycle-bounds/cycle-bounds-results.md), Part 
 ### 1.2a Resonant-extension class identifications
 
 Source:
-[`resonant-extension-results.md`](integer-admissibility/general/resonant-extension/results/resonant-extension-results.md).
+[`resonant-extension-results.md`](integer-admissibility/shared-research/resonant-extension/results/resonant-extension-results.md).
 
 - **Cyclic obstruction and canonical carry class (RE-R1).** — *Proved.*  For
   $1\le u<n$ and $D>0$,
@@ -282,7 +282,7 @@ Source:
 ### 1.2b Resonant-transfer representative system
 
 Source:
-[`resonant-transfer-results.md`](integer-admissibility/general/resonant-transfer/results/resonant-transfer-results.md).
+[`resonant-transfer-results.md`](integer-admissibility/shared-research/resonant-transfer/results/resonant-transfer-results.md).
 
 - **Functorial cyclic transfer circuit (RT-R1).** — *Proved.*  A cyclic
   dyadic--ternary first-order system has associative interval contraction,
@@ -980,7 +980,7 @@ Source:
 ### 1.2e Negative-determinant cycle contrast
 
 Source:
-[`negative-determinant-cycles-results.md`](integer-admissibility/general/negative-determinant-cycles/results/negative-determinant-cycles-results.md).
+[`negative-determinant-cycles-results.md`](integer-admissibility/shared-research/negative-determinant-cycles/results/negative-determinant-cycles-results.md).
 
 - **Oriented cyclic-character criterion (NDC-R1).** — *Proved for every
   nonzero row determinant.* If
@@ -1472,7 +1472,7 @@ Source:
 ### 1.2g Signed descent noncoprime
 
 Source:
-[`signed-descent-noncoprime-results.md`](integer-admissibility/general/signed-descent-noncoprime/results/signed-descent-noncoprime-results.md).
+[`signed-descent-noncoprime-results.md`](integer-admissibility/shared-research/signed-descent-noncoprime/results/signed-descent-noncoprime-results.md).
 
 - **Torsion-sheet semimodule and legal-profile bijection
   (SDN-R1--SDN-R1a).** — *Proved for every normalized noncoprime legal
@@ -2103,7 +2103,7 @@ premises.
 ### 1.2j Adversarial nearest-lattice pseudocycle
 
 Source:
-[`adversarial-pseudocycle-results.md`](integer-admissibility/general/adversarial-pseudocycle/results/adversarial-pseudocycle-results.md).
+[`adversarial-pseudocycle-results.md`](integer-admissibility/shared-research/adversarial-pseudocycle/results/adversarial-pseudocycle-results.md).
 
 - **Canonical nearest-lattice shadow and quantized residual (`APS-R1`).** —
   *Proved for every legal bridge on a binary-clock row with $D>1$.* The
@@ -5786,7 +5786,7 @@ Source:
 
 ### 1.2q.2 Tractable-row cut games and root carriers
 
-Source: [`tra-results.md`](integer-admissibility/general/tractable-row-atlas/results/tra-results.md).
+Source: [`tra-results.md`](integer-admissibility/shared-research/tractable-row-atlas/results/tra-results.md).
 
 - **Complete-cut equivalence (`TRA-R1`).** — *Proved for a finite positively
   integer-weighted ideal lattice and every positive integer modulus.* Two
@@ -5823,7 +5823,7 @@ Source: [`tra-results.md`](integer-admissibility/general/tractable-row-atlas/res
   does not imply a partition or a tree; none of these claims proves
   target absence.
 
-Source: [`tra-sync-results.md`](integer-admissibility/general/tractable-row-atlas/results/tra-sync-results.md).
+Source: [`tra-sync-results.md`](integer-admissibility/shared-research/tractable-row-atlas/results/tra-sync-results.md).
 
 - **One hidden interval and reconstruction gate (`TRA-S1`).** — **Bound
   Result.** *Proved for the exact common-critical-type, two-arc observation
@@ -6427,7 +6427,7 @@ Source: [`tra-sync-results.md`](integer-admissibility/general/tractable-row-atla
   zero/nonzero collision.
 
 Source for the following phase-minimality results:
-[`tra-phase-minimal-results.md`](integer-admissibility/general/tractable-row-atlas/results/tra-phase-minimal-results.md).
+[`tra-phase-minimal-results.md`](integer-admissibility/shared-research/tractable-row-atlas/results/tra-phase-minimal-results.md).
 
 - **Phase-injective principal downset and geometry (`TRA-S98`).** — *Proved.*
   A mechanical-prefix principal downset is injective in full raw phase when
@@ -6460,7 +6460,7 @@ Source for the following phase-minimality results:
   image. This is a decoder boundary, not zero exclusion.
 
 Source for the following rejection and coverage results:
-[`tra-phase-rejection-results.md`](integer-admissibility/general/tractable-row-atlas/results/tra-phase-rejection-results.md).
+[`tra-phase-rejection-results.md`](integer-admissibility/shared-research/tractable-row-atlas/results/tra-phase-rejection-results.md).
 
 - **Cofactor–factor multiplicity (`TRA-S105`).** — *Proved.* A rational
   height-sensitive state envelope and distinct cofactor-scaled states bound
@@ -6500,7 +6500,7 @@ Source for the following rejection and coverage results:
   of short cyclic intervals crossing that cut.
 
 Source for the following head-rejection and adjacent-root results:
-[`tra-head-closure-results.md`](integer-admissibility/general/tractable-row-atlas/results/tra-head-closure-results.md).
+[`tra-head-closure-results.md`](integer-admissibility/shared-research/tractable-row-atlas/results/tra-head-closure-results.md).
 These assume the stated positive coprime domain, $u\ge64$,
 $19/12<n/u<65/41$, and $m_{\mathrm{mech}}<2^{75}$.
 
@@ -6537,25 +6537,25 @@ $19/12<n/u<65/41$, and $m_{\mathrm{mech}}<2^{75}$.
   neutral-removal existence is proved.
 
 - **MCC and minimal-zero reduction (`TRA-S120`).** — Exact equivalence of MCC with no-wrap minimal zeros; independent no-wrap rejection makes it equivalent to full-row exclusion.
-  [Statement and proof](integer-admissibility/general/tractable-row-atlas/results/tra-mcc-results.md).
+  [Statement and proof](integer-admissibility/shared-research/tractable-row-atlas/results/tra-mcc-results.md).
 
 - **First-crossing cofactor separation (`TRA-S121`).** — Zero-parent crossing and restoration children have explicit denominator lower bounds; no neutral endpoint is inferred.
-  [Statement and proof](integer-admissibility/general/tractable-row-atlas/results/tra-mcc-results.md).
+  [Statement and proof](integer-admissibility/shared-research/tractable-row-atlas/results/tra-mcc-results.md).
 
 - **Early parity disagreement (`TRA-S122`).** — On the binary-seam strip, a crossing child differs from the nearby integer at parity position 2, 3 or 4.
-  [Statement and proof](integer-admissibility/general/tractable-row-atlas/results/tra-mcc-results.md).
+  [Statement and proof](integer-admissibility/shared-research/tractable-row-atlas/results/tra-mcc-results.md).
 
 - **Fixed-boundary carry admission (`TRA-S123`).** — Shared rational-root boundaries give a necessary carry progression and width test, without legal completion.
-  [Statement and proof](integer-admissibility/general/tractable-row-atlas/results/tra-mcc-results.md).
+  [Statement and proof](integer-admissibility/shared-research/tractable-row-atlas/results/tra-mcc-results.md).
 
 - **Global clean-window packing (`TRA-S124`).** — Integral-state separation gives the global support/component bound and the stronger support floor.
-  [Statement and proof](integer-admissibility/general/tractable-row-atlas/results/tra-mcc-results.md).
+  [Statement and proof](integer-admissibility/shared-research/tractable-row-atlas/results/tra-mcc-results.md).
 
 - **Support-forced exposure and rung (`TRA-S125`).** — Explicit no-wrap rejection criterion and rung floor from clean-window support; strict exposure requires support at least two.
-  [Statement and proof](integer-admissibility/general/tractable-row-atlas/results/tra-mcc-results.md).
+  [Statement and proof](integer-admissibility/shared-research/tractable-row-atlas/results/tra-mcc-results.md).
 
 - **Height-one component rejection (`TRA-S126`).** — A factor-language bound rejects height-one zeros with too few support components, regardless of minimality or exposure.
-  [Statement and proof](integer-admissibility/general/tractable-row-atlas/results/tra-mcc-results.md).
+  [Statement and proof](integer-admissibility/shared-research/tractable-row-atlas/results/tra-mcc-results.md).
 
 ### Geometric complexity
 

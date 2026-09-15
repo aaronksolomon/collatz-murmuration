@@ -36,7 +36,7 @@ X_t^{\mathrm{odd}}(L)=\frac{2^{L_t}}D
 \tag{GC-C.1}
 ```
 These are imported from
-[TRA-PR.3/S105](../../../general/tractable-row-atlas/results/tra-phase-rejection-results.md).
+[TRA-PR.3/S105](../../../shared-research/tractable-row-atlas/results/tra-phase-rejection-results.md).
 No orbit-minimum root, basin floor or phase-minimality is assumed.
 
 ## GC-R1 — Rearrangement ceiling from the height histogram

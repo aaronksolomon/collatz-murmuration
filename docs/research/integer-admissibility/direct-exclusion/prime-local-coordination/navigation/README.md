@@ -34,7 +34,7 @@ is justified until that table distinguishes the simplest theorem candidates.
   — exact finite prime-local refinement of the E1 two-Knight census.
 - [`../reciprocal-band-norm/reciprocal-band-norm-results.md`](../../reciprocal-band-norm/results/reciprocal-band-norm-results.md)
   — canonical RBN-R1--RBN-R12 theorem stack.
-- [`../resonant-extension/resonant-extension-results.md`](../../../general/resonant-extension/results/resonant-extension-results.md)
+- [`../resonant-extension/resonant-extension-results.md`](../../../shared-research/resonant-extension/results/resonant-extension-results.md)
   — imported class-level master theorem.
 - [`../snapshots/ia-low-complexity-one-resultant-reframe-2026-07-18.md`](../../../snapshots/ia-low-complexity-one-resultant-reframe-2026-07-18.md)
   — superseded cross-program proof path retained with the audited PLC-E1

@@ -11,7 +11,7 @@ Theory stack: [Packet 14](../state-packets/current/ia-state-packet-14.md),
 [Delta 02](../state-packets/current/ia-state-delta-14-02.md), and additive
 [Delta 03](../state-packets/current/ia-state-delta-14-03.md).
 The first two retain their submitted identities; Delta 03 is prepared for
-the [new theory request](../general/tractable-row-atlas/prompts/2026-09-11-TRA-phase-minimality.md).
+the [new theory request](../shared-research/tractable-row-atlas/prompts/2026-09-11-TRA-phase-minimality.md).
 
 No new compute companion or run is active for this question.
 
@@ -22,7 +22,7 @@ specialists are covered by the [organization map](../planning/IA-thrust-coverage
 This does not itself supersede 16.5 or select a new external theory round.
 
 The [compute index](../compute-directions/README.md) preserves prior programs.
-[TRA navigation](../general/tractable-row-atlas/navigation/README.md) selects its
+[TRA navigation](../shared-research/tractable-row-atlas/navigation/README.md) selects its
 local research record; completed phases do not restart.
 
 [16.4](ia-directions-16.4.md) and earlier epochs are superseded and frozen.

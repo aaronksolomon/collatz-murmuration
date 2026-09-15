@@ -8,7 +8,7 @@ new activation or a fresh theorem audit of every historical claim.
 
 The user-authorized [workspace relocation](IA-thrust-moves-01.md) is now implemented.
 The original no-move stage recorded below is historical. Source workspaces
-retain their contents and codes under their assigned thrust or `general/`;
+retain their contents and codes under their assigned thrust or `shared-research/`;
 see the [current directory index](../navigation/workspaces.md). No result-level
 split or research-direction change is implied.
 

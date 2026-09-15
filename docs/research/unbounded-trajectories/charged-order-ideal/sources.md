@@ -16,7 +16,7 @@ protocol is
 |---|---|
 | Common full-row positive weight, normalized mass, and cyclic ground | [`order-apery-carry-results.md`](../../integer-admissibility/descent-completion/order-apery-carry/results/order-apery-carry-results.md), OAC-R1--OAC-R2 |
 | Coprime ideal, positive loss, temporal exponent identity, and fixed-numerator decoding | [`signed-descent-polygon-results.md`](../../integer-admissibility/descent-completion/signed-descent-polygon/results/signed-descent-polygon-results.md), SDP-R18e--SDP-R18j |
-| Typed sheet ideal, positive lift, endpoint-zero cofactor ground, cell correspondence, and proper-power factorization | [`signed-descent-noncoprime-results.md`](../../integer-admissibility/general/signed-descent-noncoprime/results/signed-descent-noncoprime-results.md), SDN-R1, SDN-R3a, SDN-R7, and SDN-R7e |
+| Typed sheet ideal, positive lift, endpoint-zero cofactor ground, cell correspondence, and proper-power factorization | [`signed-descent-noncoprime-results.md`](../../integer-admissibility/shared-research/signed-descent-noncoprime/results/signed-descent-noncoprime-results.md), SDN-R1, SDN-R3a, SDN-R7, and SDN-R7e |
 | Open Smith form, endpoint charge, open mass balance, fixed-charge ladder, coprime translation source, target order, all-row carry, and physical cofactor gate | [`unbounded-trajectories-results.md`](../unbounded-trajectories-results.md), UT-R5 and UT-R12--UT-R15, UT-R18, UT-R29--UT-R30 |
 | Cyclic conditional use of neutral children and proper-period reduction | [`order-apery-carry-results.md`](../../integer-admissibility/descent-completion/order-apery-carry/results/order-apery-carry-results.md), OAC-R6 |
 
@@ -40,7 +40,7 @@ elsewhere in those larger theorem stacks:
 
 - [`order-apery-carry/sources.md`](../../integer-admissibility/descent-completion/order-apery-carry/references/sources.md)
 - [`signed-descent-polygon/sources.md`](../../integer-admissibility/descent-completion/signed-descent-polygon/references/sources.md)
-- [`signed-descent-noncoprime/sources.md`](../../integer-admissibility/general/signed-descent-noncoprime/references/sources.md)
+- [`signed-descent-noncoprime/sources.md`](../../integer-admissibility/shared-research/signed-descent-noncoprime/references/sources.md)
 - [`unbounded-trajectories/sources.md`](../sources.md)
 
 ## 4. Attribution Boundary

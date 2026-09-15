@@ -69,7 +69,7 @@ old modulus survives.
   results supply legal ideals, semimodules, and full-zero rungs.
 - [Prime-Local Coordination](../../../direct-exclusion/prime-local-coordination/navigation/README.md) supplies prior
   finite prime-power signatures and canonical local arithmetic.
-- [Adversarial Pseudocycle](../../../general/adversarial-pseudocycle/navigation/README.md) and
+- [Adversarial Pseudocycle](../../../shared-research/adversarial-pseudocycle/navigation/README.md) and
   [Cap-Tower First Return](../../../descent-completion/cap-tower-first-return/navigation/README.md) contain existing seam,
   coupled-parent, and Farey mechanics that must be checked for overlap.
 

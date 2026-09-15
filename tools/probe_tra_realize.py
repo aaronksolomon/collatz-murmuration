@@ -39,7 +39,9 @@ def main() -> int:  # noqa: C901
     cases.writerow(["n", "u", "x", "q", "status", "positive", "canonical", "phases", "window", "hard", "nodes"])
     try:
         run.tick(True)
-        preg = Path("docs/research/integer-admissibility/general/tractable-row-atlas/preregistrations/TRA-realize-01.md")
+        preg = Path(
+            "docs/research/integer-admissibility/shared-research/tractable-row-atlas/preregistrations/TRA-realize-01.md"
+        )
         for path in [Path(__file__), preg]:
             run.emit({"source": str(path), "sha256": hashlib.sha256(path.read_bytes()).hexdigest()})
         source = pinned_json(

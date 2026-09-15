@@ -94,13 +94,13 @@ def test_post_integration_shared_symbols_are_registered() -> None:
 
 def test_post_integration_results_avoid_retired_shared_aliases() -> None:
     current_files = (
-        IA / "general/negative-determinant-cycles/results/negative-determinant-cycles-results.md",
+        IA / "shared-research/negative-determinant-cycles/results/negative-determinant-cycles-results.md",
         IA / "descent-completion/cap-tower-first-return/results/cap-tower-first-return-results.md",
         IA / "descent-completion/signed-descent-polygon/results/signed-descent-polygon-results.md",
-        IA / "general/signed-descent-noncoprime/results/signed-descent-noncoprime-results.md",
+        IA / "shared-research/signed-descent-noncoprime/results/signed-descent-noncoprime-results.md",
         IA / "descent-completion/order-apery-carry/results/order-apery-carry-results.md",
         IA / "descent-completion/green-envelope-shadowing/results/green-envelope-shadowing-results.md",
-        IA / "general/adversarial-pseudocycle/results/adversarial-pseudocycle-results.md",
+        IA / "shared-research/adversarial-pseudocycle/results/adversarial-pseudocycle-results.md",
     )
     retired = (
         r"D_0",

@@ -8,7 +8,7 @@ complete positive-cycle exclusion claimed
 This workspace is the common cyclic full-zero theorem and strategy layer
 above the coprime
 [`signed-descent-polygon`](../../signed-descent-polygon/navigation/README.md) (`SDP`) and
-noncoprime [`signed-descent-noncoprime`](../../../general/signed-descent-noncoprime/navigation/README.md)
+noncoprime [`signed-descent-noncoprime`](../../../shared-research/signed-descent-noncoprime/navigation/README.md)
 (`SDN`) source workspaces. On the cyclic loss-ladder strip $0<z=n-u<u$ with
 $D=2^n-3^u>1$, it organizes every positive row as one full-$D$ weighted
 order-ideal problem while retaining sheet period, symmetry, and new decoding

@@ -1185,7 +1185,7 @@ The results above do not establish:
 ## Source Map
 
 - [BHC source register](../references/sources.md)
-- [RE results](../../../general/resonant-extension/results/resonant-extension-results.md)
+- [RE results](../../../shared-research/resonant-extension/results/resonant-extension-results.md)
 - [EIS results](../../endpoint-image-tractability/results/endpoint-image-results.md)
 - [SDP results](../../../descent-completion/signed-descent-polygon/results/signed-descent-polygon-results.md)
 - [BHC return audit](../archive/audits/BHC-return-audit.md)

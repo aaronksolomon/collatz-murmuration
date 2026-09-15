@@ -28,8 +28,8 @@ Phase D typed the 56 admitted statements and left the four archive-only provenan
 
 The initial canonical families imported the following source files under their exact local hypotheses:
 
-- [Resonant Extension](../general/resonant-extension/results/resonant-extension-results.md): RE-R1--RE-R6;
-- [Resonant Transfer](../general/resonant-transfer/results/resonant-transfer-results.md): RT-R1--RT-R14 and the proved RT-R15.1--RT-R15.5 identity, including RT-R7.7--RT-R7.9;
+- [Resonant Extension](../shared-research/resonant-extension/results/resonant-extension-results.md): RE-R1--RE-R6;
+- [Resonant Transfer](../shared-research/resonant-transfer/results/resonant-transfer-results.md): RT-R1--RT-R14 and the proved RT-R15.1--RT-R15.5 identity, including RT-R7.7--RT-R7.9;
 - [Constrained Rho Families](../direct-exclusion/constrained-rho-families/results/constrained-rho-families-results.md): CRF-R6, CRF-R6a, CRF-R8, CRF-R35, CRF-R42, CRF-R46--CRF-R50, and CRF-R53;
 - [Reciprocal Band And Norm](../direct-exclusion/reciprocal-band-norm/results/reciprocal-band-norm-results.md): RBN-R7, RBN-R9.3, and RBN-R12d; and
 - [Central Bridge](../direct-exclusion/central-bridge/results/central-bridge-results.md): CBR-R2--CBR-R4, CBR-R5--CBR-R15, CBR-R16.1--CBR-R17.6, CBR-R18.1--CBR-R19.4, and CBR-C2 on its exact finite domain.

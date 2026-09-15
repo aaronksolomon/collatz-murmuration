@@ -127,7 +127,7 @@ that it weakly increases exterior generator rank.
 - The positive ladder does not provide a monotone theorem on the negative
   branch; all-rank negative atomic classification remains separate.
 - Noncoprime period, new-decoding, and seam rigidity live in the existing
-  [`signed-descent-noncoprime`](../../../general/signed-descent-noncoprime/navigation/README.md) source
+  [`signed-descent-noncoprime`](../../../shared-research/signed-descent-noncoprime/navigation/README.md) source
   workspace and enter the common OAC branches through Direction 07.
 
 ## 6. Computation And Promotion Boundary

@@ -1,4 +1,4 @@
-# General and shared research
+# Shared research
 
 Updated: 2026-09-15. Shared laboratories, cross-thrust structures and independent signed-domain research. This is a storage group, not a fourth closure thrust.
 

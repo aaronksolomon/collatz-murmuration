@@ -19,7 +19,9 @@ from tools.probe_tra_odd_feas import parameters, replay
 
 PREFIX = "TRA-odd-sample-01"
 SEED = 20260909
-PREREG = Path("docs/research/integer-admissibility/general/tractable-row-atlas/preregistrations/TRA-odd-sample-01.md")
+PREREG = Path(
+    "docs/research/integer-admissibility/shared-research/tractable-row-atlas/preregistrations/TRA-odd-sample-01.md"
+)
 BANDS = [(309, 512), *[(2**i + 1, 2 ** (i + 1)) for i in range(9, 17)], (131073, 262143)]
 
 

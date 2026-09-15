@@ -124,7 +124,7 @@ def main() -> int:  # noqa: C901
     cases.writeheader()
     try:
         run.tick(True)
-        folder = Path("docs/research/integer-admissibility/general/tractable-row-atlas/preregistrations")
+        folder = Path("docs/research/integer-admissibility/shared-research/tractable-row-atlas/preregistrations")
         for path in [folder / "TRA04-forecast-01.md", folder / "TRA-hidden-01.md", Path(__file__)]:
             digest = hashlib.sha256(path.read_bytes()).hexdigest()
             if path.name == "TRA04-forecast-01.md":

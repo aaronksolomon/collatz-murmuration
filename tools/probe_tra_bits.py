@@ -17,7 +17,7 @@ from tools.probe_tra_couple import CHARGE, load_words, physical_observation, ste
 from tools.probe_tra_cover import BASE, Run, check_equal
 
 PREFIX = "TRA-bits-01"
-PREREG = Path("docs/research/integer-admissibility/general/tractable-row-atlas/preregistrations/TRA-bits-01.md")
+PREREG = Path("docs/research/integer-admissibility/shared-research/tractable-row-atlas/preregistrations/TRA-bits-01.md")
 LIMIT = 10**6
 
 

@@ -108,7 +108,7 @@ a completed finite front for every fixed interval length.
 The lead coprime boundary is therefore higher-rung comparability plus
 ground-rung exclusion. CTF-CF41 remains a stronger cap-ribbon sufficient
 theorem. The positive sheet ladder and no-new-decoding gates live in the
-existing [`signed-descent-noncoprime`](../../../general/signed-descent-noncoprime/navigation/README.md)
+existing [`signed-descent-noncoprime`](../../../shared-research/signed-descent-noncoprime/navigation/README.md)
 workspace; the formal noncoprime transport itself is closed. Universal
 CTF-C1, sharp CTF-C2, uniform tight-ray return, general-rank prime-power
 coordination, and all-rank negative atomic classification remain stronger or

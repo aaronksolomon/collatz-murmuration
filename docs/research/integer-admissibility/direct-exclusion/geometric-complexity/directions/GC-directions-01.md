@@ -11,8 +11,8 @@ geometric observation.
 
 The [shared legal core](../../../state-packets/pilots/IA-core-pilot-01.md)
 defines the positive coprime legal bridges. Import
-[TRA-S124–S126](../../../general/tractable-row-atlas/results/tra-mcc-results.md),
-[TRA-PR.3/S105](../../../general/tractable-row-atlas/results/tra-phase-rejection-results.md),
+[TRA-S124–S126](../../../shared-research/tractable-row-atlas/results/tra-mcc-results.md),
+[TRA-PR.3/S105](../../../shared-research/tractable-row-atlas/results/tra-phase-rejection-results.md),
 and [DX-R1–R7](../../preimage-cover/results/DX-factor-results.md) with their
 exact hypotheses. Previous probes already leave high-complexity controls
 under scalar, global-factor and localized-factor tests. Retain those

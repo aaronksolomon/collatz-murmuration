@@ -6,7 +6,7 @@ Force a proper legal descendant with the same full determinant phase, or exclude
 
 - [Local directions](../directions/DC-directions-01.md)
 - [Intake ledger](../work/DC-work-01.md)
-- [Primary source](../../general/tractable-row-atlas/results/tra-mcc-results.md)
+- [Primary source](../../shared-research/tractable-row-atlas/results/tra-mcc-results.md)
 - [Pilot theory selection](../state-packets/DC-pilot-01.md)
 
 Existing sources retain theorem ownership and stable codes. No local results

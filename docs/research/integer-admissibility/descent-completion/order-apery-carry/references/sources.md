@@ -17,9 +17,9 @@ sources below. OAC-R6 is a conditional internal reduction.
 | Local role | Governing source |
 |---|---|
 | Coprime triangle, weights, ladder, atoms, carry, and no-wrap floor | [`signed-descent-polygon-results.md`](../../signed-descent-polygon/results/signed-descent-polygon-results.md), SDP-R18e--SDP-R18l |
-| Sheet triangle, weights, periods, new decoding, transverse loss, atoms, carry, and bottom localization | [`signed-descent-noncoprime-results.md`](../../../general/signed-descent-noncoprime/results/signed-descent-noncoprime-results.md), SDN-R1a, SDN-R3a--SDN-R3c, SDN-R7--SDN-R7i |
+| Sheet triangle, weights, periods, new decoding, transverse loss, atoms, carry, and bottom localization | [`signed-descent-noncoprime-results.md`](../../../shared-research/signed-descent-noncoprime/results/signed-descent-noncoprime-results.md), SDN-R1a, SDN-R3a--SDN-R3c, SDN-R7--SDN-R7i |
 | Exact external-source details for the coprime library | [`signed-descent-polygon/sources.md`](../../signed-descent-polygon/references/sources.md) |
-| Exact external-source details for the noncoprime library | [`signed-descent-noncoprime/sources.md`](../../../general/signed-descent-noncoprime/references/sources.md) |
+| Exact external-source details for the noncoprime library | [`signed-descent-noncoprime/sources.md`](../../../shared-research/signed-descent-noncoprime/references/sources.md) |
 
 ## OAC-S1. Brox's Descent-Source Bound
 
