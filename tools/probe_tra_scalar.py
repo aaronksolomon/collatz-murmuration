@@ -17,7 +17,7 @@ from tools.probe_tra_couple import FRONTIER, FRONTIER_HASH, step
 from tools.probe_tra_cover import BASE, Run, check_equal
 
 PREFIX = "TRA-scalar-01"
-PREREG = Path("docs/research/integer-admissibility/tractable-row-atlas/preregistrations/TRA-scalar-01.md")
+PREREG = Path("docs/research/integer-admissibility/general/tractable-row-atlas/preregistrations/TRA-scalar-01.md")
 
 
 def full_trace(x: int, n: int, u: int, upper: int, ternary: int) -> dict:

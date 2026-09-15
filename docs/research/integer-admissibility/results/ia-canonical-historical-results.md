@@ -236,7 +236,7 @@ on the declared population.
 
 ### Verification
 
-The checker used exact bridge generation, exact CRT reconstruction, and integer-polynomial reduction modulo $X^u-2$. It bracketed the positive root of $X^u-2$ by rational decimal endpoints and used directed rounding for every ordering and sign. No evaluated sign was numerically uncertain. The implementations are [`probe_cbr_span_pin.py`](../../../../tools/probe_cbr_span_pin.py) and [`probe_cbr_span_pin_orientation.py`](../../../../tools/probe_cbr_span_pin_orientation.py); the governing [CBR-C2 source statement](../central-bridge/results/central-bridge-results.md#cbr-c2--exact-counterexamples-to-the-universal-spanpin-target) links the raw rows, certificates, logs, summaries, and reproduction commands.
+The checker used exact bridge generation, exact CRT reconstruction, and integer-polynomial reduction modulo $X^u-2$. It bracketed the positive root of $X^u-2$ by rational decimal endpoints and used directed rounding for every ordering and sign. No evaluated sign was numerically uncertain. The implementations are [`probe_cbr_span_pin.py`](../../../../tools/probe_cbr_span_pin.py) and [`probe_cbr_span_pin_orientation.py`](../../../../tools/probe_cbr_span_pin_orientation.py); the governing [CBR-C2 source statement](../direct-exclusion/central-bridge/results/central-bridge-results.md#cbr-c2--exact-counterexamples-to-the-universal-spanpin-target) links the raw rows, certificates, logs, summaries, and reproduction commands.
 
 ### Exact Boundary
 
@@ -461,10 +461,10 @@ SP-R13 is a reusable selector interface, not an exclusion theorem. Every applica
 
 | Canonical code | Source authority | Canonical treatment |
 |---|---|---|
-| `CBR-R1` | [Central Bridge CBR-R1](../central-bridge/results/central-bridge-results.md#cbr-r1--singleton-counterfamily-to-the-universal-loss-bounds) | Full negative statement in canonical bridge, loss, height, and plateau notation; stable source code retained. |
-| `CBR-C2` | [Central Bridge CBR-C2](../central-bridge/results/central-bridge-results.md#cbr-c2--exact-counterexamples-to-the-universal-spanpin-target) | Full finite certificate and exact non-admissibility boundary; stable source code retained. |
-| `CRF-R23` | [Constrained-$\rho$ CRF-R23](../constrained-rho-families/results/constrained-rho-families-results.md#crf-r23--direct-backward-recurrence-precision-law) | Full closed direct-recurrence mechanism; no claim about alternate representations. |
-| `CRF-R30` | [Constrained-$\rho$ CRF-R30](../constrained-rho-families/results/constrained-rho-families-results.md#crf-r30--standard-pair-favorable-node-incompatibility) | Full ordered-grammar no-coverage theorem; no forced RT/RE translation. |
-| `SP-R13` | [Selector Phase SP-R13](../selector-phase/results/selector-phase-arithmetic-results.md#sp-r13--selector-alignment-equivalence) | Full reusable one-residue selector equivalence; source-local selector objects defined explicitly. |
+| `CBR-R1` | [Central Bridge CBR-R1](../direct-exclusion/central-bridge/results/central-bridge-results.md#cbr-r1--singleton-counterfamily-to-the-universal-loss-bounds) | Full negative statement in canonical bridge, loss, height, and plateau notation; stable source code retained. |
+| `CBR-C2` | [Central Bridge CBR-C2](../direct-exclusion/central-bridge/results/central-bridge-results.md#cbr-c2--exact-counterexamples-to-the-universal-spanpin-target) | Full finite certificate and exact non-admissibility boundary; stable source code retained. |
+| `CRF-R23` | [Constrained-$\rho$ CRF-R23](../direct-exclusion/constrained-rho-families/results/constrained-rho-families-results.md#crf-r23--direct-backward-recurrence-precision-law) | Full closed direct-recurrence mechanism; no claim about alternate representations. |
+| `CRF-R30` | [Constrained-$\rho$ CRF-R30](../direct-exclusion/constrained-rho-families/results/constrained-rho-families-results.md#crf-r30--standard-pair-favorable-node-incompatibility) | Full ordered-grammar no-coverage theorem; no forced RT/RE translation. |
+| `SP-R13` | [Selector Phase SP-R13](../direct-exclusion/selector-phase/results/selector-phase-arithmetic-results.md#sp-r13--selector-alignment-equivalence) | Full reusable one-residue selector equivalence; source-local selector objects defined explicitly. |
 
 The source files preserve their original notation and proof context. This companion makes the five statements discoverable from the canonical bundle without promoting any conjecture, empirical extrapolation, or research recommendation.

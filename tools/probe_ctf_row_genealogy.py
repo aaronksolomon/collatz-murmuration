@@ -58,7 +58,7 @@ DEFAULT_CHILDREN: Rows = ((65, 41), (100, 63))
 DEFAULT_DEBT_DEPTH = 8
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 LEDGER_PATH = PROJECT_ROOT / (
-    "docs/research/integer-admissibility/cap-tower-first-return/work/cap-tower-first-return-work-03.md"
+    "docs/research/integer-admissibility/descent-completion/cap-tower-first-return/work/cap-tower-first-return-work-03.md"
 )
 TEST_PATH = PROJECT_ROOT / "tests/test_probe_ctf_row_genealogy.py"
 RUNTIME_WARNING_SECONDS = 120.0

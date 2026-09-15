@@ -18,7 +18,7 @@ from tools.probe_tra_order import excursions, incoming_less
 from tools.probe_tra_sync import numerator
 
 PREFIX = "TRA-c55-ceil-01"
-PREREG = Path("docs/research/integer-admissibility/tractable-row-atlas/preregistrations/TRA-c55-ceil-01.md")
+PREREG = Path("docs/research/integer-admissibility/general/tractable-row-atlas/preregistrations/TRA-c55-ceil-01.md")
 DEFECT = "01110111100111110111011110110011111111110010011110000100101111010011001101010101"
 TAILS = {
     5: "1000110101",

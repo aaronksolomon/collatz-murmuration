@@ -19,16 +19,31 @@ def read_layout(root: Path = ROOT) -> dict:
     return json.loads((root / LAYOUT).read_text())
 
 
+def mapped_path(relative: str, mapping: dict[str, str]) -> str:
+    """Apply an exact or longest-prefix relocation mapping."""
+    if relative in mapping:
+        return mapping[relative]
+    for origin in sorted(mapping, key=len, reverse=True):
+        if relative.startswith(origin + "/"):
+            return mapping[origin] + relative[len(origin) :]
+    return relative
+
+
 def resolve_path(path: Path, root: Path = ROOT) -> Path:
     """Resolve a repository path recorded before the IA reorganization."""
     absolute = Path(os.path.abspath(path if path.is_absolute() else root / path))
+    # A live path in a reused container namespace takes precedence over an
+    # older directory-prefix relocation.
+    if absolute.exists():
+        return absolute
     try:
         relative = str(absolute.relative_to(root.resolve()))
     except ValueError:
         return absolute
     layout = read_layout(root) if (root / LAYOUT).exists() else {}
-    moves = layout.get("moves", {})
-    destination = moves.get(relative, layout.get("directory_moves", {}).get(relative, relative))
+    destination = mapped_path(relative, layout.get("moves", {}))
+    if destination == relative:
+        destination = mapped_path(relative, layout.get("directory_moves", {}))
     return root / destination
 
 

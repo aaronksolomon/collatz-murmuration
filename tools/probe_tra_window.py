@@ -20,7 +20,7 @@ from tools.probe_tra_hidden import trajectory
 from tools.probe_tra_sync import ceil_div, first_critical, numerator
 
 PREFIX = "TRA-window-01"
-PREREG = Path("docs/research/integer-admissibility/tractable-row-atlas/preregistrations/TRA-window-01.md")
+PREREG = Path("docs/research/integer-admissibility/general/tractable-row-atlas/preregistrations/TRA-window-01.md")
 
 
 def actual_path(value: int, length: int) -> tuple[str, list[int]]:

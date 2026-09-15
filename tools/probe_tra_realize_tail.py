@@ -25,7 +25,7 @@ def main() -> int:  # noqa: C901
     out = run.open("words.jsonl")
     try:
         run.tick(True)
-        preg = Path("docs/research/integer-admissibility/tractable-row-atlas/preregistrations/TRA-realize-tail.md")
+        preg = Path("docs/research/integer-admissibility/general/tractable-row-atlas/preregistrations/TRA-realize-tail.md")
         for path in [Path(__file__), preg, BASE / "TRA-realize-02-cases.csv", BASE / "TRA-realize-02-words.jsonl"]:
             run.emit({"source": str(path), "sha256": hashlib.sha256(path.read_bytes()).hexdigest()})
         records = pinned_json(

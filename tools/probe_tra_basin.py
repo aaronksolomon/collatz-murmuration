@@ -17,7 +17,7 @@ from tools.probe_tra_couple import step
 from tools.probe_tra_cover import BASE, Run, check_equal
 
 PREFIX = "TRA-basin-01"
-PREREG = Path("docs/research/integer-admissibility/tractable-row-atlas/preregistrations/TRA-basin-01.md")
+PREREG = Path("docs/research/integer-admissibility/general/tractable-row-atlas/preregistrations/TRA-basin-01.md")
 PINS = {
     "answers.csv": "bb06f2d2ef780029673ce4e9ed913e666d794a19f1d3dafca7e2a0c1ad2cf440",
     "candidates.jsonl": "ad50ec27a89a78d2df3db470780114ca8e4083c530b2063d25cde9df62e11ed8",

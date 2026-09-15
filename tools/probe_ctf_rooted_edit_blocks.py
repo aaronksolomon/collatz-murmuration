@@ -63,13 +63,13 @@ RUNTIME_WARNING_SECONDS = 120.0
 OUTPUT_WARNING_BYTES = 50 * 1024 * 1024
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 PROOF_AUDIT_PATH = PROJECT_ROOT / (
-    "docs/research/integer-admissibility/cap-tower-first-return/archive/audits/ctf-rooted-edit-block-proof-audit.md"
+    "docs/research/integer-admissibility/descent-completion/cap-tower-first-return/archive/audits/ctf-rooted-edit-block-proof-audit.md"
 )
 
 OPCODE_SPEC: dict[str, object] = {
     "decoder_version": DECODER_VERSION,
     "encoding": ENCODING_NAME,
-    "proof_audit": ("docs/research/integer-admissibility/cap-tower-first-return/archive/audits/ctf-rooted-edit-block-proof-audit.md"),
+    "proof_audit": ("docs/research/integer-admissibility/descent-completion/cap-tower-first-return/archive/audits/ctf-rooted-edit-block-proof-audit.md"),
     "input_contract": {
         "row": ("u", "z", "increments"),
         "source": ("rooted_levels", "source_inverse_phase"),

@@ -4,6 +4,14 @@ Date: 2026-09-11. Adopted organizational mapping; not a research queue or
 independent debt register. Status labels below describe retained scope, not
 new activation or a fresh theorem audit of every historical claim.
 
+## Physical relocation continuation — 2026-09-15
+
+The user-authorized [workspace relocation](IA-thrust-moves-01.md) is now implemented.
+The original no-move stage recorded below is historical. Source workspaces
+retain their contents and codes under their assigned thrust or `general/`;
+see the [current directory index](../navigation/workspaces.md). No result-level
+split or research-direction change is implied.
+
 ## Coverage contract
 
 Every registered source workspace has a disposition below. D = descent and
@@ -92,7 +100,7 @@ files. These dispositions preserve the proposal's adverse branches.
 | Bundle | Exact attachment selection | Scope / excluded dependencies |
 |---|---|---|
 | Completion | [Shared core 01](../state-packets/pilots/IA-core-pilot-01.md) + [DC pilot 01](../descent-completion/state-packets/DC-pilot-01.md) | Legal-source equivalence, S120 carry/minimality logic, S121 first-crossing cofactor, S122 parity mismatch, S123 necessary boundary progression and selected S98 full-minimal controls. No claimed no-wrap exclusion without its explicit premise. |
-| Parent-only rejection | Same core + [DX pilot 01](../direct-exclusion/state-packets/DX-pilot-01.md) | S124 support packing, S125 loss/exposure/no-wrap criterion and rung bound, S126 height-one factor rejection. No completion premise or descent packet. |
+| Parent-only rejection | Same core + [DX pilot 01](../direct-exclusion/preimage-cover/state-packets/DX-pilot-01.md) | S124 support packing, S125 loss/exposure/no-wrap criterion and rung bound, S126 height-one factor rejection. No completion premise or descent packet. |
 
 The shared core defines row, root, ideal, masses, exposure, phase, state
 operator, support and component conventions. It states the exact imported

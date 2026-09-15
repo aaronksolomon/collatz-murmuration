@@ -16,7 +16,7 @@ if __package__ in {None, ""}:
 from tools.probe_tra_cover import BASE, Run, check_equal
 
 PREFIX = "TRA-segment-01"
-PREREG = Path("docs/research/integer-admissibility/tractable-row-atlas/preregistrations/TRA-segment-01.md")
+PREREG = Path("docs/research/integer-admissibility/general/tractable-row-atlas/preregistrations/TRA-segment-01.md")
 
 
 def score(length: int, ones: int) -> Fraction:

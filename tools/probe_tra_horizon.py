@@ -88,7 +88,7 @@ def main() -> int:  # noqa: C901
     rows.writerow(["n", "u", "ceiling", "tested", "complete_pool", "critical", "max_depth", "counts"])
     try:
         run.tick(True)
-        preg = Path("docs/research/integer-admissibility/tractable-row-atlas/preregistrations/TRA-horizon-01.md")
+        preg = Path("docs/research/integer-admissibility/general/tractable-row-atlas/preregistrations/TRA-horizon-01.md")
         for path in [Path(__file__), preg]:
             run.emit({"source": str(path), "sha256": hashlib.sha256(path.read_bytes()).hexdigest()})
         source = pinned_json(

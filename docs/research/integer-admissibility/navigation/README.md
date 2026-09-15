@@ -1,6 +1,6 @@
 # Integer admissibility
 
-Updated: 2026-09-11. Program navigation; theorem sources and sequential
+Updated: 2026-09-15. Program navigation; theorem sources and sequential
 strategy documents govern their own claims.
 
 ## Current reading
@@ -8,7 +8,7 @@ strategy documents govern their own claims.
 - [Current direction pointer](../directions/integer-admissibility-directions.md)
 - [IA Direction 16.5](../directions/ia-directions-16.5.md): phase-minimal
   structure first; joint admissibility, repair, coverage and broader fronts retained.
-- [Tractable row atlas](../tractable-row-atlas/navigation/README.md): the local
+- [Tractable row atlas](../general/tractable-row-atlas/navigation/README.md): the local
   laboratory retains TRA-05's open interfaces; its latest ledger records
   subsequent theory and bounded investigations selected by the program.
 - [State-packet navigation](../state-packets/navigation/README.md): submitted
@@ -33,8 +33,9 @@ selects active research; this directory index is not another research queue.
 ## Organization and history
 
 - [Adopted closure-thrust organization](../snapshots/ia-thrust-adoption-2026-09-11.md)
-- [Coverage and implementation audit](../planning/IA-thrust-coverage.md): three
-  new intake workspaces; proof sources retained in place; two pilot packets.
+- [Coverage and implementation audit](../planning/IA-thrust-coverage.md): adopted ownership assignments and the original packet pilot.
+- [Workspace relocation](../planning/IA-thrust-moves-01.md): specialist folders
+  now live under the three thrusts or [general research](../general/navigation/README.md).
 - [Descent/completion](../descent-completion/navigation/README.md),
   [direct exclusion](../direct-exclusion/navigation/README.md), and
   [certificates/method limits](../certificate-closure/navigation/README.md)

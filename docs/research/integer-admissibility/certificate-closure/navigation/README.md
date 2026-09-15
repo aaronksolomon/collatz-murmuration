@@ -6,8 +6,19 @@ Study sound rejection certificates, partitions, policies, enriched incidence and
 
 - [Local directions](../directions/CC-directions-01.md)
 - [Intake ledger](../work/CC-work-01.md)
-- [Primary source](../../target-fiber-testing/navigation/README.md)
+- [Primary source](../target-fiber-testing/navigation/README.md)
 
 Existing sources retain theorem ownership and stable codes. No local results
 file is created merely to duplicate imports. Research rounds select a bounded
 assignment; the directory is not authorization for probes or model calls.
+
+## Constituent source workspaces
+
+- [target-fiber-testing](../target-fiber-testing/navigation/README.md)
+- [endpoint-image-tractability](../endpoint-image-tractability/navigation/README.md)
+- [cross-row-structure](../cross-row-structure/navigation/README.md)
+- [tractability-boundary](../tractability-boundary/navigation/README.md)
+- [borel-hall-categorification](../borel-hall-categorification/navigation/README.md)
+- [fixed-row-noncompression](../fixed-row-noncompression/navigation/README.md)
+
+Whole workspaces retain their theorem codes, proof chains and specialist scope. Shared imports can cross group boundaries without duplicating sources.

@@ -37,6 +37,33 @@ def test_historical_link_uses_original_parent(tmp_path: Path) -> None:
     assert resolve_link(source, "#entry", tmp_path) == source
 
 
+def test_directory_move_resolves_descendants(tmp_path: Path) -> None:
+    workspace = seed(tmp_path)
+    layout_path = tmp_path / LAYOUT
+    layout = json.loads(layout_path.read_text())
+    old = str(workspace.relative_to(tmp_path) / "legacy")
+    new = str(workspace.relative_to(tmp_path) / "work")
+    layout["directory_moves"] = {old: new}
+    layout_path.write_text(json.dumps(layout))
+
+    assert resolve_path(workspace / "legacy/work.md", tmp_path) == workspace / "work/work.md"
+
+
+def test_live_path_wins_over_directory_move(tmp_path: Path) -> None:
+    workspace = seed(tmp_path)
+    layout_path = tmp_path / LAYOUT
+    layout = json.loads(layout_path.read_text())
+    old = str(workspace.relative_to(tmp_path) / "legacy")
+    new = str(workspace.relative_to(tmp_path) / "work")
+    layout["directory_moves"] = {old: new}
+    layout_path.write_text(json.dumps(layout))
+    live = workspace / "legacy/current.md"
+    live.parent.mkdir()
+    live.write_text("current")
+
+    assert resolve_path(live, tmp_path) == live
+
+
 def test_leaf_files_allowed_but_root_files_rejected(tmp_path: Path) -> None:
     workspace = seed(tmp_path)
     assert violations(tmp_path) == []

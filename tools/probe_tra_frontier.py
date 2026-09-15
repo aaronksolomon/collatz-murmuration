@@ -32,7 +32,7 @@ from tools.probe_tra_cover import BASE, Run, check_equal, root_inventory
 PREFIX = "TRA-frontier-01"
 PREREG = (
     Path(__file__).resolve().parents[1]
-    / "docs/research/integer-admissibility/tractable-row-atlas/preregistrations/TRA-frontier-01.md"
+    / "docs/research/integer-admissibility/general/tractable-row-atlas/preregistrations/TRA-frontier-01.md"
 )
 OLD_CASES = BASE / "TRA-coarse-01-cases.jsonl"
 OLD_CASES_HASH = "815fa0f41e650e4b48cdda63f39b42dbe0bba60742ee3070194844e052927223"

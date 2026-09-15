@@ -22,7 +22,7 @@ MEMBERS = BASE / "TRA-root-01-members.csv"
 CLASSES = BASE / "TRA-root-01-classes.csv"
 PREREG = (
     Path(__file__).resolve().parents[1]
-    / "docs/research/integer-admissibility/tractable-row-atlas/preregistrations/TRA-coarse-01.md"
+    / "docs/research/integer-admissibility/general/tractable-row-atlas/preregistrations/TRA-coarse-01.md"
 )
 MEMBERS_HASH = "e6c95f148c1dcdab8a53967dff9e10c503b512ffb038243ee53cea97d9673f1d"
 CLASSES_HASH = "adf924ac29df196efa298f123e6636cd95a5f33c8598dbecfa026d144dbba32b"

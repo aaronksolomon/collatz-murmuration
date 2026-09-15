@@ -1,6 +1,8 @@
 # IA Closure-Thrust Organization Proposal
 
-Date: 2026-09-11. Status: organization adopted; staged implementation.
+Date: 2026-09-11. Status: adopted proposal; original staged plan retained.
+Physical workspace relocation was subsequently authorized and implemented on
+2026-09-15; see the [move record](IA-thrust-moves-01.md).
 The [adoption record](../snapshots/ia-thrust-adoption-2026-09-11.md) accepts
 the architecture and source-preserving pilot. The original staged plan below
 is retained; physical result migration and a direction-epoch change remain
@@ -14,9 +16,9 @@ tailored theory handoffs. Merely adding more subject folders would not solve
 the context problem. Organize active work by the conclusion it seeks, while
 retaining existing theorem libraries and explicit cross-strategy imports.
 
-The latest [MCC return](../tractable-row-atlas/results/tra-mcc-results.md),
-[verification audit](../tractable-row-atlas/audits/TRA-mcc-audit.md) and
-[work Entry 32](../tractable-row-atlas/work/tractable-row-atlas-work-02.md#entry-32-mcc-audit-and-parent-only-bounds)
+The latest [MCC return](../general/tractable-row-atlas/results/tra-mcc-results.md),
+[verification audit](../general/tractable-row-atlas/audits/TRA-mcc-audit.md) and
+[work Entry 32](../general/tractable-row-atlas/work/tractable-row-atlas-work-02.md#entry-32-mcc-audit-and-parent-only-bounds)
 make the distinction concrete:
 
 - **S120:** MCC means every minimal zero is no-wrap. When no-wrap zeros are
@@ -183,10 +185,10 @@ The mixed TRA files demonstrate why classification must precede relocation.
 
 | Current material | Proposed maintained destination / treatment |
 |---|---|
-| [TRA-S98–S104](../tractable-row-atlas/results/tra-phase-minimal-results.md) | Descent: phase-minimal counterfamilies and downset controls. Direct imports the exact prefix/uniqueness interface. Candidate for whole-file relocation after dependency review. |
-| [TRA-S105–S112](../tractable-row-atlas/results/tra-phase-rejection-results.md) | Direct owns S105–S109 parent-only restrictions; descent owns S110–S112 minimal controls and neutral endpoint constraints. Initially keep the mixed source in place; split only with preserved common contexts and import map. |
-| [TRA-S113–S119](../tractable-row-atlas/results/tra-head-closure-results.md) | Direct primary owner for the complete head/adjacent-root chain. Descent imports S119 and its necessary root-class premises. Keep the proof chain together. |
-| [TRA-S120–S126](../tractable-row-atlas/results/tra-mcc-results.md) | Descent owns S120–S123; direct owns S124–S126. Review a two-file extraction with explicit shared imports. The return's ledger/audit remains intact. |
+| [TRA-S98–S104](../general/tractable-row-atlas/results/tra-phase-minimal-results.md) | Descent: phase-minimal counterfamilies and downset controls. Direct imports the exact prefix/uniqueness interface. Candidate for whole-file relocation after dependency review. |
+| [TRA-S105–S112](../general/tractable-row-atlas/results/tra-phase-rejection-results.md) | Direct owns S105–S109 parent-only restrictions; descent owns S110–S112 minimal controls and neutral endpoint constraints. Initially keep the mixed source in place; split only with preserved common contexts and import map. |
+| [TRA-S113–S119](../general/tractable-row-atlas/results/tra-head-closure-results.md) | Direct primary owner for the complete head/adjacent-root chain. Descent imports S119 and its necessary root-class premises. Keep the proof chain together. |
+| [TRA-S120–S126](../general/tractable-row-atlas/results/tra-mcc-results.md) | Descent owns S120–S123; direct owns S124–S126. Review a two-file extraction with explicit shared imports. The return's ledger/audit remains intact. |
 | TRA-S1–S97 and their mixed source files | No wholesale move. Select exact imports by thrust; future physical-realization work remains local to TRA. Any later extraction needs its own reviewed dependency plan. |
 | OAC/RR/TFT/EIS/XRS and other established libraries | Leave in place initially. New thrust packets import only needed statements. Do not rename codes or duplicate proofs to make folder names match. |
 | Submitted packets/deltas, historical directions, returns, prior ledgers, raw outputs | Preserve original identity and bytes except explicitly permitted append-only handoff entries. Do not move merely to make history appear strategy-pure. |

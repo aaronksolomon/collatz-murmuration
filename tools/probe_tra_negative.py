@@ -21,7 +21,7 @@ from tools.probe_tra_head_full import decode_head, head_target, ternary_precisio
 from tools.probe_tra_sync import numerator
 
 PREFIX = "TRA-negative-01"
-PREREG = Path("docs/research/integer-admissibility/tractable-row-atlas/preregistrations/TRA-negative-01.md")
+PREREG = Path("docs/research/integer-admissibility/general/tractable-row-atlas/preregistrations/TRA-negative-01.md")
 RANKS = tuple(range(2, 33)) + (40, 48, 64, 96, 102, 128, 192, 256, 384, 512)
 BUDGETS = (6, 8, 10)
 CYCLE = {-5, -7, -10}

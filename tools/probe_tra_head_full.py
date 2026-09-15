@@ -25,7 +25,7 @@ from tools.probe_tra_order import excursions, incoming_less
 from tools.probe_tra_sync import numerator
 
 PREFIX = "TRA-head-full-01"
-PREREG = Path("docs/research/integer-admissibility/tractable-row-atlas/preregistrations/TRA-head-full-01.md")
+PREREG = Path("docs/research/integer-admissibility/general/tractable-row-atlas/preregistrations/TRA-head-full-01.md")
 SLOPES = tuple(map(Fraction, ("65/41", "485/306", "8/5", "13/8", "5/3", "7/4", "19/10")))
 
 

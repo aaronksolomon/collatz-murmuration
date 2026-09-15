@@ -19,7 +19,7 @@ from tools.probe_tra_negative import audit_head, terminal_catalogue
 from tools.probe_tra_sync import numerator
 
 PREFIX = "TRA-seed-01"
-PREREG = Path("docs/research/integer-admissibility/tractable-row-atlas/preregistrations/TRA-seed-01.md")
+PREREG = Path("docs/research/integer-admissibility/general/tractable-row-atlas/preregistrations/TRA-seed-01.md")
 EXPECTED = {231, 259, 291, 316, 317, 327, 328, 355, 364, 365, 367, 369, 375, 392, 399, 401, 409, 420, 421, 425, 441}
 
 

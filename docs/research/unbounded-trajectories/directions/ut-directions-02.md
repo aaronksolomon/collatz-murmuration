@@ -67,8 +67,8 @@ The governing sources are:
 | [`unbounded-trajectories-emp-results.md`](../unbounded-trajectories-emp-results.md) | Durable finite and sampled findings only. |
 | [`unbounded-trajectories-work-02.md`](../unbounded-trajectories-work-02.md) | Active append-only theory, computation, audit, and reconciliation history. |
 | [`sources.md`](../sources.md) | External bibliography and exact import locators. |
-| [`signed-descent-polygon-results.md`](../../integer-admissibility/signed-descent-polygon/results/signed-descent-polygon-results.md) | Coprime positive mass, semimodule/filter, loss-ladder, and no-wrap mechanics. |
-| [`signed-descent-noncoprime-results.md`](../../integer-admissibility/signed-descent-noncoprime/results/signed-descent-noncoprime-results.md) | Full-sheet positive lift and noncoprime scope boundary. |
+| [`signed-descent-polygon-results.md`](../../integer-admissibility/descent-completion/signed-descent-polygon/results/signed-descent-polygon-results.md) | Coprime positive mass, semimodule/filter, loss-ladder, and no-wrap mechanics. |
+| [`signed-descent-noncoprime-results.md`](../../integer-admissibility/general/signed-descent-noncoprime/results/signed-descent-noncoprime-results.md) | Full-sheet positive lift and noncoprime scope boundary. |
 | [`charged-order-ideal-results.md`](../charged-order-ideal/charged-order-ideal-results.md) | All-row charged transport, ballot boundary, protected sheet seams, and the proper-power charge gate. |
 | [`theory-result-index.md`](../../theory-result-index.md) | Canonical discovery index for named proved results. |
 

@@ -4,14 +4,14 @@
 
 ### Added
 
-- `docs/research/integer-admissibility/green-envelope-shadowing/`: new GES workspace with
+- `docs/research/integer-admissibility/descent-completion/green-envelope-shadowing/`: new GES workspace with
   results GES-R1–R6 (common-clock normal form, comparison/pulse forcing, legal upper
   envelope, global crossing flux, strict uncrossing energy, carry overshoot pseudo-orbit).
-- `docs/research/integer-admissibility/order-apery-carry/directions/order-apery-carry-directions-03.md`:
+- `docs/research/integer-admissibility/descent-completion/order-apery-carry/directions/order-apery-carry-directions-03.md`:
   active OAC directions epoch; closes binary-seam / higher-skip reconciliation.
-- `docs/research/integer-admissibility/order-apery-carry/order-apery-binary-seam-proof-audit-2026-08-04.md`,
+- `docs/research/integer-admissibility/descent-completion/order-apery-carry/order-apery-binary-seam-proof-audit-2026-08-04.md`,
   `order-apery-exposed-carry-proof-audit-2026-08-04.md`: dated proof-audit records.
-- `docs/research/integer-admissibility/order-apery-carry/snapshots/`: four 2026-08-04
+- `docs/research/integer-admissibility/descent-completion/order-apery-carry/snapshots/`: four 2026-08-04
   theory-return snapshots (exposed-carry, second-minimum, higher-skip, transverse-repair).
 - `docs/research/integer-admissibility/state-packets/ia-state-packet-10.md`,
   `ia-state-provenance-10.md`: state packet current through 2026-08-04 (OAC-R1–R16, GES-R1–R6).
@@ -30,29 +30,29 @@
 - `docs/research/results-file-standard.md`: added §0 reserved terminology, formula-first
   requirement, `**Bound Result.**` and `**Compute Support.**` block labels.
 - `docs/research/empirical-result-index.md`: added selectivity note; date updated to 2026-08-04.
-- `docs/research/integer-admissibility/order-apery-carry/order-apery-carry-results.md`:
+- `docs/research/integer-admissibility/descent-completion/order-apery-carry/order-apery-carry-results.md`:
   OAC-R7b through OAC-R16 promoted (exact second stratum, integral state envelope,
   principal exact-carry exclusion, parity pin, comparable-carry rank growth,
   noncoprime transverse residue, binary-seam unit-carry obstruction, four-state seam
   compression, first-crossing budget trap, higher-carry defect walk).
-- `docs/research/integer-admissibility/order-apery-carry/order-apery-carry-work.md`:
+- `docs/research/integer-admissibility/descent-completion/order-apery-carry/order-apery-carry-work.md`:
   four 2026-08-04 theory-return entries appended.
 - `docs/research/theory-result-index.md`: OAC-R7b–R16 entries added; new §1.2i
   with GES-R1–R6 entries; GES-C1 and GES-C2 flagged as open conjectures.
 - `docs/research/README.md`, `docs/research/integer-admissibility/README.md`:
   GES workspace registered in navigation and workspace table.
-- `docs/research/integer-admissibility/order-apery-carry/directions/order-apery-carry-directions-02.md`:
+- `docs/research/integer-admissibility/descent-completion/order-apery-carry/directions/order-apery-carry-directions-02.md`:
   marked superseded; pointer to directions-03 added.
-- `docs/research/integer-admissibility/order-apery-carry/order-apery-carry-directions.md`:
+- `docs/research/integer-admissibility/descent-completion/order-apery-carry/order-apery-carry-directions.md`:
   stable pointer updated to directions-03.
 
-- `docs/research/integer-admissibility/abc-layer2-work-03.md`: blackboard ledger for
+- `docs/research/integer-admissibility/direct-exclusion/abc-layer2-work-03.md`: blackboard ledger for
   L2-R28 critical-window session work.
 - `tools/probe_abc_layer2_l2r28_critical_window_census.py`: compact L2-R28 critical-window census.
 - `tools/probe_abc_layer2_l2r28_cut_diagnostic.py`: reflected-root global-minimum cut diagnostic.
 - `tools/probe_abc_layer2_l2r28_lemma_a_check.py`: active lower-approximant selection rule (Lemma A) check.
 - `tools/probe_abc_layer2_l2r28_theorem_checklist.py`: theorem-facing finite critical-window checklist.
-- `docs/research/integer-admissibility/abc-layer2-results.md`: L2-R16 — Reflected
+- `docs/research/integer-admissibility/direct-exclusion/abc-layer2-results.md`: L2-R16 — Reflected
   Minimizer Law promoted from numerical-evidence section to a named theorem target,
   distinguished from the algebraic content of L2-R10.
 - `docs/research/integer-admissibility/archive/`: four superseded session-specific

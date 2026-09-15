@@ -21,7 +21,7 @@ from tools.probe_tra_odd_sample import top_weights
 from tools.probe_tra_window import canonical_failure
 
 PREFIX = "TRA-c55-phys-01"
-PREREG = Path("docs/research/integer-admissibility/tractable-row-atlas/preregistrations/TRA-c55-phys-01.md")
+PREREG = Path("docs/research/integer-admissibility/general/tractable-row-atlas/preregistrations/TRA-c55-phys-01.md")
 SUFFIXES = (5, 14, 15, 146, 197)
 MINIMUM = {5: 8, 14: 12, 15: 12, 146: 80, 197: 1}
 

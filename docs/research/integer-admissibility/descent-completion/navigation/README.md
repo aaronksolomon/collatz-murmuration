@@ -6,9 +6,19 @@ Force a proper legal descendant with the same full determinant phase, or exclude
 
 - [Local directions](../directions/DC-directions-01.md)
 - [Intake ledger](../work/DC-work-01.md)
-- [Primary source](../../tractable-row-atlas/results/tra-mcc-results.md)
+- [Primary source](../../general/tractable-row-atlas/results/tra-mcc-results.md)
 - [Pilot theory selection](../state-packets/DC-pilot-01.md)
 
 Existing sources retain theorem ownership and stable codes. No local results
 file is created merely to duplicate imports. Research rounds select a bounded
 assignment; the directory is not authorization for probes or model calls.
+
+## Constituent source workspaces
+
+- [order-apery-carry](../order-apery-carry/navigation/README.md)
+- [relative-response](../relative-response/navigation/README.md)
+- [signed-descent-polygon](../signed-descent-polygon/navigation/README.md)
+- [cap-tower-first-return](../cap-tower-first-return/navigation/README.md)
+- [green-envelope-shadowing](../green-envelope-shadowing/navigation/README.md)
+
+Whole workspaces retain their theorem codes, proof chains and specialist scope. Shared imports can cross group boundaries without duplicating sources.

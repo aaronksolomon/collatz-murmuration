@@ -7,7 +7,7 @@ Date: 2026-09-11. Current local scope; no run launched.
 Study sound rejection certificates, partitions, policies, enriched incidence and decision versus reconstruction under an explicit information model. Coverage as a mechanism belongs here; each other thrust still proves coverage for its own whole-row claims.
 
 Retain TFT/EIS/XRS and tractability-boundary limits with their exact model scopes. Borel–Hall enrichment is broader than an adaptive query game. Strategic retirement of fixed-row compression is not universal analytic impossibility.
-See [sources](../../target-fiber-testing/navigation/README.md) and the [intake ledger](../work/CC-work-01.md).
+See [sources](../target-fiber-testing/navigation/README.md) and the [intake ledger](../work/CC-work-01.md).
 Imported theorems retain their displayed sign, gcd, legality, rooting and
 scale hypotheses. A scoped method limit is an independent successful outcome.
 

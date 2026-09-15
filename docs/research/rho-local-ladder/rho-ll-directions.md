@@ -15,7 +15,7 @@ current purpose.  Its exact recurrences, plateau/return reductions, monodromy
 kernel, and convexity diagnostics remain available as structural
 infrastructure, but closure of the full local-ladder conjecture is not needed
 for the active arithmetic program.  New primary work has moved to
-[`../integer-admissibility/constrained-rho-families/`](../integer-admissibility/constrained-rho-families/navigation/README.md), which studies
+[`../integer-admissibility/constrained-rho-families/`](../integer-admissibility/direct-exclusion/constrained-rho-families/navigation/README.md), which studies
 one canonical AB-rooted representative per necklace, legal floor-defect
 bridges, and attainable $\rho$-loss residues.
 
@@ -400,7 +400,7 @@ No general RLL proof computation is currently scheduled.  Resume a listed
 RLL obligation only when the constrained-family program produces a residual
 family that specifically requires local-ladder comparison or rigidity.  The
 active order of work is maintained in
-[`../integer-admissibility/constrained-rho-families/constrained-rho-families-directions.md`](../integer-admissibility/constrained-rho-families/directions/constrained-rho-families-directions.md).
+[`../integer-admissibility/constrained-rho-families/constrained-rho-families-directions.md`](../integer-admissibility/direct-exclusion/constrained-rho-families/directions/constrained-rho-families-directions.md).
 
 ## 13. Governing Documents
 

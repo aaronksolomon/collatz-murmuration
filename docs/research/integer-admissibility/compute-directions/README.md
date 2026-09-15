@@ -80,7 +80,7 @@ Completed TRA programs remain evidence, not a queue.
 - [IA16.4-CDIR-18](IA16.4-CDIR-18.md) — retained broad admissibility,
   repair and coverage framework. Superseded in program selection by 16.5's
   theory-first gate; no mathematical front is closed. Its original historical
-  active header is unchanged. The local [TRA05-CDIR-05](../tractable-row-atlas/compute-directions/TRA05-CDIR-05.md)
+  active header is unchanged. The local [TRA05-CDIR-05](../general/tractable-row-atlas/compute-directions/TRA05-CDIR-05.md)
   retains completed history and its independently scoped local interfaces.
 
 - [`IA16.2-CDIR-17.md`](./IA16.2-CDIR-17.md) — population preflight completed

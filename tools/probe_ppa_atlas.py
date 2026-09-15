@@ -32,7 +32,7 @@ from tools.probe_ut_charged_bridge import rooted_numerator, translation_numerato
 
 SCHEMA_VERSION = "ppa-p1-v1"
 PREREGISTRATION_PATH = (
-    "docs/research/integer-admissibility/plateau-polynomial-atlas/preregistrations/2026-08-30-PPA-p1-01.md"
+    "docs/research/integer-admissibility/direct-exclusion/plateau-polynomial-atlas/preregistrations/2026-08-30-PPA-p1-01.md"
 )
 
 PROFILE_FIELDS = (

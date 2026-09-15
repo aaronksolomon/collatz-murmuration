@@ -83,7 +83,7 @@ For the current integer-admissibility route, start with
 directions are in
 `docs/research/integer-admissibility/integer-admissibility-directions.md`; the
 relocated ABC layer directions are in
-`docs/research/integer-admissibility/abc/abc-program-directions.md`.  The old
+`docs/research/integer-admissibility/direct-exclusion/abc/abc-program-directions.md`.  The old
 general IAP directions file is preserved under
 `docs/research/integer-admissibility/archive/` after the July 2026 scope
 correction.

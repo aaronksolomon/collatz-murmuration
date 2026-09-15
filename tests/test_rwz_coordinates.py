@@ -50,8 +50,8 @@ def test_temporal_cells_use_the_canonical_frobenius_coordinate() -> None:
 
 def test_current_rwz_stack_uses_only_the_canonical_unaccented_coordinate() -> None:
     paths = [
-        ROOT / "docs/research/integer-admissibility/root-word-zero-exclusion/results/root-word-zero-exclusion-results.md",
-        ROOT / "docs/research/integer-admissibility/root-word-zero-exclusion/proofs/root-word-zero-exclusion-proof.md",
+        ROOT / "docs/research/integer-admissibility/direct-exclusion/root-word-zero-exclusion/results/root-word-zero-exclusion-results.md",
+        ROOT / "docs/research/integer-admissibility/direct-exclusion/root-word-zero-exclusion/proofs/root-word-zero-exclusion-proof.md",
         ROOT / "docs/research/integer-admissibility/state-packets/archive/packet-13.2/ia-state-packet-13.2.md",
         ROOT / "docs/research/theory-result-index.md",
     ]

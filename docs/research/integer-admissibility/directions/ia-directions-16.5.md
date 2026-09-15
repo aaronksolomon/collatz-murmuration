@@ -85,14 +85,14 @@ not be uniquely separated from every other hole.
   strengthening scalar controls by power-of-two capture. Earlier segment
   panels have low-score mechanical survivors. These are scoped supporting
   outcomes, not statistical zero indistinguishability or an asymptotic
-  dominance theorem. See [TRA work 02](../tractable-row-atlas/work/tractable-row-atlas-work-02.md),
+  dominance theorem. See [TRA work 02](../general/tractable-row-atlas/work/tractable-row-atlas-work-02.md),
   Entries 21–26.
 
 **Finite calibration supplied to the round.** For each cyclic binary
 necklace $w$ of length $n$, weight $u$, let $M(w)$ be the maximum of
 $\operatorname{DistinctScore}(N,U)$ (Delta 03 §5) over all cyclic segments
 with $1\le N\le n$, where $U$ is the segment weight. The completed
-[segment audit](../tractable-row-atlas/work/tractable-row-atlas-work-02.md#entry-18-complete-segment-allowance-audit)
+[segment audit](../general/tractable-row-atlas/work/tractable-row-atlas-work-02.md#entry-18-complete-segment-allowance-audit)
 covered all $9690$ necklaces at $(21,13)$ and all $22610$ at $(22,13)$:
 
 ```math
@@ -172,9 +172,9 @@ M is the next requested theory round, not a monopoly on future work.
 | **Typed scope** | Proper-factor carry is conditional on composite structure. Prime determinants remain allowed in generic exclusion. Signed and noncoprime extensions keep separate hypotheses; auxiliary signed dynamics need a positive-domain transfer. |
 
 Prior completed local programs remain evidence, not an automatic run queue.
-The [TRA results](../tractable-row-atlas/results/tra-sync-results.md),
-[RR results](../relative-response/results/relative-response-results.md),
-[OAC results](../order-apery-carry/results/order-apery-carry-results.md)
+The [TRA results](../general/tractable-row-atlas/results/tra-sync-results.md),
+[RR results](../descent-completion/relative-response/results/relative-response-results.md),
+[OAC results](../descent-completion/order-apery-carry/results/order-apery-carry-results.md)
 and Packet 14's indexed sources retain their full proved scope.
 
 **V — Full-scale transfer.** Audit full-$D$ phase, canonical legality, prime
@@ -189,7 +189,7 @@ No infinite prime supply is assumed.
 
 ## 5. Theory-To-Compute Gate
 
-The [fresh-context request](../tractable-row-atlas/prompts/2026-09-11-TRA-phase-minimality.md)
+The [fresh-context request](../general/tractable-row-atlas/prompts/2026-09-11-TRA-phase-minimality.md)
 asks first for a structural lemma or a precise counterfamily. It is theory-only.
 Computation becomes useful once the claim specifies a row domain, phase
 quantifier, minimality certificate and falsifying predicate. Then prepare an

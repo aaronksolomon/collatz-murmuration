@@ -8,9 +8,9 @@ structure forced by phase-minimality, retaining the broader fronts.
 The original proposal below is context, not a second active strategy;
 its proposed routes remain unproved and authorize no computation.
 
-Basis: the [bridge-phase theory return](../tractable-row-atlas/snapshots/2026-09-10-bridge-phase-return.txt),
-its [claim and notation audit](../tractable-row-atlas/audits/TRA-bridge-phase-audit.md),
-and [TRA work 02, Entry 26](../tractable-row-atlas/work/tractable-row-atlas-work-02.md#entry-26-bridge-phase-synthesis-and-scope-reconciliation).
+Basis: the [bridge-phase theory return](../general/tractable-row-atlas/snapshots/2026-09-10-bridge-phase-return.txt),
+its [claim and notation audit](../general/tractable-row-atlas/audits/TRA-bridge-phase-audit.md),
+and [TRA work 02, Entry 26](../general/tractable-row-atlas/work/tractable-row-atlas-work-02.md#entry-26-bridge-phase-synthesis-and-scope-reconciliation).
 The corrected mathematics, rather than the return's broader rhetoric,
 governs this proposal.
 
@@ -106,11 +106,11 @@ phase/geometry connector by itself.
 | Input | Established content | Boundary to retain |
 |---|---|---|
 | [IA-R2.10–R2.11](../results/ia-canonical-results.md#exact-legal-language-and-coarea) | Exact legal language and additive rooted-loss decomposition on nested levels | A target representation is not an exclusion argument |
-| [TRA-S97](../tractable-row-atlas/results/tra-sync-results.md#tra-s97--fixed-channel-composition-and-reconstruction-boundary) | A fixed odd-phase channel's composition scores depend only on its endpoint-height difference; internal numerators can vary | All indexed adjacent lengths reconstruct the bridge; no limit on all segment methods follows |
-| [CBR-R3 and R5](../central-bridge/results/central-bridge-results.md) | Coarea budget and asymptotic Knight plateau floor for hypothetical coprime positive cycles | Distinct coordinate directions and different complexity measures |
-| [SDP-R18l](../signed-descent-polygon/results/signed-descent-polygon-results.md) | Nontrivial coprime positive cycles require support at least 1867 and at least 934 ideal minimal elements | These are necessary cycle conditions, not conditions on every legal laboratory word |
-| [RR-R8.3](../relative-response/results/relative-response-results.md#rr-r8-canonical-synchronization-and-reversed-descendant-order) | Proper zero descendants correspond to an integral dyadic-source intersection | Characterization does not force that intersection to be nonempty |
-| [OAC-R21](../order-apery-carry/results/order-apery-carry-results.md) | A particular exposed-ideal bottom-subset reduction fails | Its witness is not an actual zero ideal; all zero-restricted bottom arguments are not ruled out |
+| [TRA-S97](../general/tractable-row-atlas/results/tra-sync-results.md#tra-s97--fixed-channel-composition-and-reconstruction-boundary) | A fixed odd-phase channel's composition scores depend only on its endpoint-height difference; internal numerators can vary | All indexed adjacent lengths reconstruct the bridge; no limit on all segment methods follows |
+| [CBR-R3 and R5](../direct-exclusion/central-bridge/results/central-bridge-results.md) | Coarea budget and asymptotic Knight plateau floor for hypothetical coprime positive cycles | Distinct coordinate directions and different complexity measures |
+| [SDP-R18l](../descent-completion/signed-descent-polygon/results/signed-descent-polygon-results.md) | Nontrivial coprime positive cycles require support at least 1867 and at least 934 ideal minimal elements | These are necessary cycle conditions, not conditions on every legal laboratory word |
+| [RR-R8.3](../descent-completion/relative-response/results/relative-response-results.md#rr-r8-canonical-synchronization-and-reversed-descendant-order) | Proper zero descendants correspond to an integral dyadic-source intersection | Characterization does not force that intersection to be nonempty |
+| [OAC-R21](../descent-completion/order-apery-carry/results/order-apery-carry-results.md) | A particular exposed-ideal bottom-subset reduction fails | Its witness is not an actual zero ideal; all zero-restricted bottom arguments are not ruled out |
 
 For the two directional geometries, set $r=[zt]_u$,
 $t(r)=[z^{-1}r]_u$, $L_r^{\mathrm K}=L_{t(r)}$ and
@@ -249,7 +249,7 @@ Evaluate the proposal against three questions:
    realization/coverage debt rather than accumulate special families?
 
 The theory agent may recommend either route, another connector or retention
-of the current emphasis. The [literature comparison record](../tractable-row-atlas/references/sources.md)
+of the current emphasis. The [literature comparison record](../general/tractable-row-atlas/references/sources.md)
 keeps novelty provisional: classical parity arithmetic, Christoffel
 extremality and semimodule/path antecedents already exist. The evaluation
 concerns mathematical usefulness of the specific coupling, not a presumed

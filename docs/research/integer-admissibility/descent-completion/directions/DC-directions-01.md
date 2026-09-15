@@ -7,7 +7,7 @@ Date: 2026-09-11. Current local scope; no run launched.
 Force a proper legal descendant with the same full determinant phase, or exclude the exposed minimal class needed for completion. Retain MCC, higher carries, relative-response source existence, typed recurrence, cap first return and zero-specific minimality.
 
 TRA-S120–S123 separate MCC, crossing arithmetic and carry admission from legal realization. TRA-S98 supplies fully minimal occupied-phase controls. Parent-only rejection is an import, not a constructed move.
-See [sources](../../tractable-row-atlas/results/tra-mcc-results.md) and the [intake ledger](../work/DC-work-01.md).
+See [sources](../../general/tractable-row-atlas/results/tra-mcc-results.md) and the [intake ledger](../work/DC-work-01.md).
 Imported theorems retain their displayed sign, gcd, legality, rooting and
 scale hypotheses. A scoped method limit is an independent successful outcome.
 

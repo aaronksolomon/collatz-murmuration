@@ -36,7 +36,7 @@ text.
 
 - [x] Audit every `RE-R*` theorem label, hypothesis, and status in Parts I and
   III against
-  `docs/research/integer-admissibility/resonant-extension/resonant-extension-results.md`;
+  `docs/research/integer-admissibility/general/resonant-extension/resonant-extension-results.md`;
   distinguish class-level equivalence from representative-level geometry.
 - [x] Make the count and naming of the obstruction realizations consistent:
   do not alternate between “five faces” and six displayed realizations without

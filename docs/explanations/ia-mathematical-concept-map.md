@@ -824,9 +824,9 @@ The reader-facing draft and proof-development sources are:
 
 The canonical result sources are:
 
-- [`resonant-extension-results.md`](../research/integer-admissibility/resonant-extension/results/resonant-extension-results.md)
-- [`constrained-rho-families-results.md`](../research/integer-admissibility/constrained-rho-families/results/constrained-rho-families-results.md)
-- [`reciprocal-band-norm-results.md`](../research/integer-admissibility/reciprocal-band-norm/results/reciprocal-band-norm-results.md)
-- [`central-bridge-results.md`](../research/integer-admissibility/central-bridge/results/central-bridge-results.md)
+- [`resonant-extension-results.md`](../research/integer-admissibility/general/resonant-extension/results/resonant-extension-results.md)
+- [`constrained-rho-families-results.md`](../research/integer-admissibility/direct-exclusion/constrained-rho-families/results/constrained-rho-families-results.md)
+- [`reciprocal-band-norm-results.md`](../research/integer-admissibility/direct-exclusion/reciprocal-band-norm/results/reciprocal-band-norm-results.md)
+- [`central-bridge-results.md`](../research/integer-admissibility/direct-exclusion/central-bridge/results/central-bridge-results.md)
 
 The manuscript proof and claim boundaries are governed by its [`README.md`](../research/integer-admissibility/archive/manuscripts/manuscript/README.md), [`result-nucleus.md`](../research/integer-admissibility/archive/manuscripts/manuscript/result-nucleus.md), [`style-guide.md`](../research/integer-admissibility/archive/manuscripts/manuscript/style-guide.md), and [`attribution-ledger.md`](../research/integer-admissibility/archive/manuscripts/manuscript/attribution-ledger.md). The broader IA strategy is governed separately by the stable [`integer-admissibility-directions.md`](../research/integer-admissibility/directions/integer-admissibility-directions.md) pointer.

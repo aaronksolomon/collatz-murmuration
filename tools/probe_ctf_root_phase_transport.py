@@ -40,7 +40,7 @@ CapToken = tuple[int, int, int]
 ReturnToken = tuple[int, int]
 
 SCHEMA_VERSION = "ctf-m4a-root-phase-v1"
-PROOF_AUDIT = "docs/research/integer-admissibility/cap-tower-first-return/archive/audits/ctf-root-phase-transport-proof-audit.md"
+PROOF_AUDIT = "docs/research/integer-admissibility/descent-completion/cap-tower-first-return/archive/audits/ctf-root-phase-transport-proof-audit.md"
 DEFAULT_ROWS = ((5, 3), (7, 4), (8, 5))
 
 OBJECT_FIELDS = (

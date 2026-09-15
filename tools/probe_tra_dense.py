@@ -22,7 +22,7 @@ from tools.probe_tra_sync import ceil_div, numerator
 PREFIX = "TRA-dense-01"
 PREREG = (
     Path(__file__).resolve().parents[1]
-    / "docs/research/integer-admissibility/tractable-row-atlas/preregistrations/TRA-dense-01.md"
+    / "docs/research/integer-admissibility/general/tractable-row-atlas/preregistrations/TRA-dense-01.md"
 )
 
 

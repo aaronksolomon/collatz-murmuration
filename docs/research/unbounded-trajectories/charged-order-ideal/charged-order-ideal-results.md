@@ -9,7 +9,7 @@ This file follows the
 [`Research Results File Standard`](../../results-file-standard.md), including
 its stable-label, status, scope, derivation, and reusable-named-subresult
 rules.  It isolates the common finite order-ideal system beneath the cyclic
-[`Order-Apéry Carry`](../../integer-admissibility/order-apery-carry/navigation/README.md) (`OAC`)
+[`Order-Apéry Carry`](../../integer-admissibility/descent-completion/order-apery-carry/navigation/README.md) (`OAC`)
 and charged
 [`unbounded-trajectories`](../) (`UT`) programs.
 Chronology, rejected overstatements, and the program disposition are in the
