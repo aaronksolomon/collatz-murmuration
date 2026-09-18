@@ -1931,7 +1931,8 @@ Source:
   shifted threshold $D-e$ decompose the carry into principal multi-level
   leaps and nonprincipal one-level moves.  A nonprincipal rank-$r$ move obeys
   $0\le e'<(D-e)/(r-1)$ and
-  $e+(r-1)e'+r(r+1)/2\le D$.
+  $e+(r-1)e'+r(r+1)/2\le D$. Excluding an exact unit return on the first
+  move additionally requires the cycle-facing hypotheses of `OAC-R13`.
 
 - **Coprime support/rung floor and closest-row exposure (`OAC-R17`).** —
   *Proved for decoded coprime positive full-zero legal profiles; the
@@ -6588,12 +6589,24 @@ Domain: positive coprime canonical legal bridges, $0<z<u$, $D>1$.
   maximum admit an exact greedy solution in $O(u\log u)$ arithmetic/comparison
   operations. Neighboring legality and integer realization remain separate.
 
-- **Singleton fractional mixing (`GC-R6`, `GC-R6a`).** — *Proved.*
-  For one occupied height-one site, the adjacent-legality relaxation is
-  exactly the convex hull of legal singleton heads and eligible half-pairs.
-  Minimum mechanical-weight/pair-average formulas characterize the root
-  support gap; an explicit $(13,8)$ example gives a strict gap $54/1631$.
-  The discrete singleton cut is not valid for general support.
+- **Singleton fractional mixing (`GC-R6`).** — *Proved.*
+  The adjacent-legality singleton relaxation is the convex hull of legal
+  heads and eligible half-pairs; mechanical-weight minima determine its
+  exact root support gap. The singleton cut requires total occupancy one.
+  GC-R6a remains a local finite illustration, outside program result selection.
+
+- **Uniform singleton relaxation gap (`GC-R6b`).** — *Proved.*
+  For $q=|\mathcal T_F|\ge1$, the relative relaxed excess is at most
+  $1/(12q-6)$; $q>\bigl(1-(\log_2 3)^{-1}\bigr)n-|F|$.
+  Fixed forbidden-set size gives an $O(n^{-1})$ bound in this rational
+  singleton model, without asserting integer-cycle realization.
+
+- **Exact height-one placement (`GC-R7`).** — *Proved.*
+  Disjoint one/two-site legality blocks give an exact weighted-cardinality
+  recurrence for every height-one support size. Its minimum cost determines
+  the exact legal root-response maximum and an integer-state floor bound;
+  at most $(J+1)(k+1)$ states and three transitions per state are required.
+  This is an arithmetic-state count, not a bit-complexity or full-row closure.
 
 ### Direct-exclusion family laboratory
 

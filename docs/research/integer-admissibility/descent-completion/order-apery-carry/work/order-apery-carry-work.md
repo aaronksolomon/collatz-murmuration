@@ -666,3 +666,16 @@ The compact factual return is
 [`oac-rf1-20260905-certificate.json`](../../../../working_data/oac-rf1-20260905-certificate.json).
 The nonnegative side records non-firing of the `TB-R8` upper bound and does
 not assert a zero ideal.
+
+## Entry 21: First-Step Exclusion Scope Correction
+
+**Status: corrected 2026-09-17; hypothesis clarification in OAC-R16.**
+
+Review found that OAC-R16's final first-step exclusion invoked OAC-R13
+without carrying its cycle-facing hypotheses into the general defect-walk
+statement. The result and proof now require a removable filter on a
+cycle-facing nontrivial positive row for the conclusion
+$(q_1,e_1)\ne(1,0)$. The general decomposition and OAC-R16.1–OAC-R16.4
+retain their existing scope. No counterexample to those identities is
+claimed, and no computation was run. The theory-result index records the
+same scope distinction.

@@ -1,0 +1,29 @@
+# Geometric complexity work 02
+
+Date opened: 2026-09-15. Active append-only ledger.
+
+## Seed
+
+Continues [work 01](GC-work-01.md), whose bytes are pinned by the layout
+history manifest and remain unchanged. This successor carries the current
+packet-selection review and symbolic extension of GC-R6.
+[Results](../results/GC-response-results.md) supply the common positive
+coprime bridge context and proved imports; the established
+[local direction](../directions/GC-directions-01.md) is unchanged.
+
+## Entry 1 — Uniform gap bound and exact binary placement (2026-09-15)
+
+User-authorized packet review retains GC-R6's general relaxation geometry
+and excludes GC-R6a's $(13,8)$ illustration from the working packet.
+GC-R6a remains valid and locally qualified; Entry 8 is historical and unchanged.
+No broad cycle-scale obstruction follows from that example alone.
+
+New proved statements in [GC results](../results/GC-response-results.md):
+GC-R6b bounds the singleton relative relaxation excess by $1/(12q-6)$,
+with $q>\bigl(1-(\log_2 3)^{-1}\bigr)n-|F|$; GC-R7 gives exact
+height-one placement at every fixed support size by a weighted-cardinality
+recurrence on disjoint legality blocks. Proofs use the existing GC-R6
+geometry and positive-row Green formula. These are symbolic deductions;
+no numerical search or new compute outcome is involved. They do not prove
+integer realization, a high-complexity relaxation gap, or full-row exclusion.
+The derivations are available for independent review. No directions changed.

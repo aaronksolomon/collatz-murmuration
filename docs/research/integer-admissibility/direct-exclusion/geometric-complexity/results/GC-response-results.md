@@ -3,7 +3,7 @@
 Date: 2026-09-14. Status: proved symbolic bounds.
 This file follows the [results-file standard](../../../../results-file-standard.md):
 stable labels, explicit status/scope, derivations and reusable named subresults.
-[Work ledger](../work/GC-work-01.md).
+[Work ledger](../work/GC-work-02.md); [predecessor](../work/GC-work-01.md).
 
 ## Common Result Context
 
@@ -360,9 +360,9 @@ all linear methods or all zero-exclusion routes. The singleton family may
 already be excluded by other zero-necessary conditions; this is not evidence
 of a zero or of the same gap on high-complexity survivors.
 
-### GC-R6a — A hand-checkable strict gap
+### GC-R6a — Finite illustrative specialization
 
-**Bound Result.** **Status: proved.** On $(n,u)=(13,8)$, $D=1631$ and
+**Bound Result.** **Status: proved finite illustration of GC-R6.** On $(n,u)=(13,8)$, $D=1631$ and
 $F=\{0,1\}$ (prefix $11$),
 ```math
 a=(0,1,0,1,1,0,1,1),\quad
@@ -388,3 +388,145 @@ All four legal singletons have prefix $11$. The scaled dyadic profile of
 the fractional point is $(2,2,3/2,3/2,2,2,2,2)$.
 Both placements being mixed obey GC-R5's anchor caps, so those caps do not
 remove the witness.
+
+**Scope.** This single-row, singleton-support example witnesses a strict gap
+in the specified relaxation. It establishes neither a zero-fiber witness nor
+a gap on high-complexity survivors or rows of order $10^2$–$10^3$. It is
+retained locally as an illustration, excluded from working state packets by
+explicit selection decision; the row-uniform statements below carry the
+reusable bounds.
+
+### GC-R6b — Uniform singleton relaxation-gap bound
+
+**Bound Result.** **Status: proved in the GC-R6 domain.** Put
+$q=|\mathcal T_F|\ge1$, $S=\sum_t\omega_t$, and
+```math
+M_{\mathrm{disc}}=\frac{S-\mu_{\mathrm{disc}}/2}{D},\qquad
+M_{\mathrm{frac}}=\frac{S-\mu_{\mathrm{frac}}/2}{D}.
+```
+Then
+```math
+\frac56\mu_{\mathrm{disc}}\le\mu_{\mathrm{frac}}\le\mu_{\mathrm{disc}},\qquad
+0\le M_{\mathrm{frac}}-M_{\mathrm{disc}}
+\le\frac{\mu_{\mathrm{disc}}}{12D},
+\tag{GC-R6b.1}
+```
+```math
+0\le\frac{M_{\mathrm{frac}}}{M_{\mathrm{disc}}}-1
+\le\frac{\mu_{\mathrm{disc}}}{12S-6\mu_{\mathrm{disc}}}
+\le\frac1{12q-6}.
+\tag{GC-R6b.2}
+```
+Let $p=|F|$ and $\beta=1-(\log_2 3)^{-1}$. On the common positive row,
+```math
+q=z-|F\cap\{t:a_{t-1}=1\}|\ge z-p>\beta n-p.
+\tag{GC-R6b.3}
+```
+Consequently,
+```math
+\beta n-p>\tfrac12
+\Longrightarrow
+0\le\frac{M_{\mathrm{frac}}}{M_{\mathrm{disc}}}-1
+<\frac1{12(\beta n-p)-6}.
+\tag{GC-R6b.4}
+```
+
+**Derivation.** Since $\mathcal P_F\subseteq\mathcal T_F$,
+$\min_{t\in\mathcal P_F}\omega_t\ge\mu_{\mathrm{disc}}$;
+GC-R6 gives (GC-R6b.1), including $\mathcal P_F=\varnothing$.
+Divide the additive bound by $(S-\mu_{\mathrm{disc}}/2)/D>0$.
+The $q$ distinct terms indexed by $\mathcal T_F$ give
+$S\ge q\mu_{\mathrm{disc}}$, proving (GC-R6b.2).
+There are exactly $z$ indices with $a_{t-1}=1$.
+Finally $D>0\Longrightarrow u<n/\log_2 3$, hence $z>\beta n$.
+
+**Scope.** The bound concerns the rational singleton objective, with the same
+fixed forbidden set on both sides. It is uniform in row size; fixed $p$ gives
+relative excess $O(n^{-1})$. It supplies no zero-fiber occupancy or gap bound
+for multi-site histograms.
+
+## GC-R7 — Exact height-one placement at fixed support
+
+**Bound Result.** **Status: proved.** Retain the common positive coprime row.
+Let $F\subseteq\mathbb Z/u\mathbb Z$, $0\in F$, and $k\in\{0,\ldots,u\}$.
+Put $\omega_t=k_{0,t}$ and $S=\sum_t\omega_t$. Define
+```math
+\mathscr L_{F,k}^{(1)}
+=\{L\in\mathcal L_{u,z}:L_t\in\{0,1\},\ L|_F=0,\
+\sum_{t=0}^{u-1}L_t=k\}.
+\tag{GC-R7.1}
+```
+For every index with $a_t=0$, form the ordered block $(t,t+1)$, with indices
+modulo $u$. These blocks are disjoint. Every remaining index is a singleton
+block. Enumerate the resulting partition as $B_1,\ldots,B_J$.
+For a singleton and an ordered pair respectively, define
+```math
+\mathscr A_j=
+\begin{cases}
+\{(0),(1)\},&|B_j|=1,\\
+\{(0,0),(1,0),(1,1)\},&|B_j|=2,
+\end{cases}
+\qquad
+\mathscr A_j^F=\{b\in\mathscr A_j:b_i=0\ (i\in B_j\cap F)\}.
+\tag{GC-R7.2}
+```
+Put $|b|_1=\sum_{i\in B_j}b_i$, $c_j(b)=\sum_{i\in B_j}\omega_i b_i$, and
+```math
+\mathsf{Cost}_0(r)=
+\begin{cases}0,&r=0,\\+\infty,&r\ne0,\end{cases}
+\qquad
+\mathsf{Cost}_j(r)=
+\min_{b\in\mathscr A_j^F}
+\{\mathsf{Cost}_{j-1}(r-|b|_1)+c_j(b)\},
+\tag{GC-R7.3}
+```
+where negative indices have value $+\infty$. Then
+```math
+\mathscr L_{F,k}^{(1)}=\varnothing
+\iff\mathsf{Cost}_J(k)=+\infty,
+\tag{GC-R7.4}
+```
+and, when the class is nonempty,
+```math
+\min_{L\in\mathscr L_{F,k}^{(1)}}\sum_t\omega_tL_t
+=\mathsf{Cost}_J(k),\qquad
+\max_{L\in\mathscr L_{F,k}^{(1)}}X_0^{\mathrm{odd}}(L)
+=\frac{S-\mathsf{Cost}_J(k)/2}{D}.
+\tag{GC-R7.5}
+```
+In particular,
+```math
+L\in\mathscr L_{F,k}^{(1)}\cap\mathcal Z_{u,z}
+\Longrightarrow
+X_0^{\mathrm{odd}}(L)
+\le\left\lfloor\frac{S-\mathsf{Cost}_J(k)/2}{D}\right\rfloor.
+\tag{GC-R7.6}
+```
+For the unrounded GC-R6 objective,
+```math
+k=1,\quad\mathcal T_F\ne\varnothing\Longrightarrow\mathsf{Cost}_J(1)=\mu_{\mathrm{disc}};
+\qquad
+\#\text{recurrence states}\le(J+1)(k+1),\quad
+\#\text{transitions per state}\le3.
+\tag{GC-R7.7}
+```
+
+**Derivation.** $D>0\Longrightarrow z/u>\log_2 3-1>1/2$, so
+$a_t+a_{t+1}\ge1$. Thus the $a_t=0$ edges are disjoint.
+For binary heights, an $a_t=1$ edge imposes no additional restriction;
+an $a_t=0$ edge requires $L_{t+1}\le L_t$, giving exactly the three pair
+patterns in (GC-R7.2). The forbidden coordinates impose precisely the
+restriction to $\mathscr A_j^F$. Hence legal placements are in bijection
+with choices of these block patterns whose total weight is $k$.
+Induction over blocks proves the recurrence and (GC-R7.4).
+Since $L_0=0$ and $2^{-L_t}=1-L_t/2$,
+$DX_0^{\mathrm{odd}}(L)=\sum_t\omega_t2^{-L_t}
+=S-\frac12\sum_t\omega_tL_t$. This proves (GC-R7.5); integrality gives
+(GC-R7.6). At $k=1$ the permitted occupied sites are exactly $\mathcal T_F$.
+Restricting the recurrence to $0\le r\le k$ proves the state/transition bounds.
+
+**Scope.** This is exact optimization over legal height-one placements,
+for any row size and support size. The maximum need not be an integer-cycle
+state. Higher heights, other observed-prefix constraints, and full cyclic
+integer transition compatibility are not asserted solved. The recurrence
+bound counts arithmetic states, not bit complexity.

@@ -1337,7 +1337,8 @@ $d_i<D/(2r-1)$; otherwise $e$ itself proves (OAC-R15.4). $\square$
 
 **Status: Proved as a decomposition of any already-existing exact higher
 carry.  It does not prove higher-carry existence or return from an arbitrary
-first defect.**
+first defect. The final first-step exclusion additionally assumes the
+cycle-facing hypotheses of OAC-R13.**
 
 Let $\widehat F$ be an upper filter with $S_+(\widehat F)=mD$.  Starting
 from $P_0=\varnothing$, suppose
@@ -1389,9 +1390,11 @@ e+(r-1)e'+\frac{r(r+1)}2\le D.}
 ```
 
 If $r=1$, the move may cross several determinant levels and is a principal
-leap.  By OAC-R13, the first move from $(0,0)$ cannot finish at level one:
-it has either a nonzero intermediate defect or a principal leap to a level
-at least two.
+leap. If $\widehat F$ is a removable filter on a cycle-facing nontrivial
+positive row, OAC-R13 additionally excludes $(q_1,e_1)=(1,0)$:
+the first move has either a nonzero intermediate defect or a principal
+leap to a level at least two. This exclusion uses OAC-R13's hypotheses;
+the general defect-walk identities above do not require them.
 
 **Proof.** The remaining mass is $(m-q)D-e\ge D-e$, so $C$ exists.  An
 upper filter in the remaining induced poset joins the already removed upper
@@ -1407,8 +1410,10 @@ D-e\le S_+(C)<\frac r{r-1}(D-e).
 This makes $D\le e+S_+(C)<2D$, proving (OAC-R16.3).  For a minimal
 generator of $C$, subtracting the new defect $e'$ from its distinct weight
 gives a distinct positive integer.  Repeating the proof of OAC-R15.3 at the
-shifted threshold proves (OAC-R16.4).  The principal and first-step claims
-follow directly from (OAC-R16.1) and OAC-R13. $\square$
+shifted threshold proves (OAC-R16.4). The principal-leap claim follows
+from (OAC-R16.1). Under the additional cycle-facing hypotheses, the first
+chosen filter is removable on the same row, so OAC-R13 excludes its mass
+being $D$ and proves the first-step exclusion. $\square$
 
 ## OAC-R17. Coprime Support/Rung Floor And Closest-Row Exposure
 
