@@ -50,7 +50,13 @@
     "docs/research/integer-admissibility/manuscript-v5",
     "docs/research/integer-admissibility/state-packets",
     "docs/research/integer-admissibility/canonical-results-consolidation",
-    "docs/research/integer-admissibility/shared-research"
+    "docs/research/integer-admissibility/shared-research",
+    "docs/research/integer-admissibility/descent-completion/state-packets",
+    "docs/research/integer-admissibility/direct-exclusion/state-packets",
+    "docs/research/integer-admissibility/certificate-closure/state-packets",
+    "docs/research/integer-admissibility/shared-research/state-packets",
+    "docs/research/integer-admissibility/specialized-research",
+    "docs/research/integer-admissibility/specialized-research/state-packets"
   ],
   "moves": {
     "docs/research/integer-admissibility/direct-exclusion/directions/DX-directions-01.md": "docs/research/integer-admissibility/direct-exclusion/preimage-cover/directions/DX-directions-01.md",
@@ -1524,7 +1530,8 @@
     "docs/research/integer-admissibility/general/tractable-row-atlas/snapshots/2026-09-09-signed-return.txt": "docs/research/integer-admissibility/shared-research/tractable-row-atlas/snapshots/2026-09-09-signed-return.txt",
     "docs/research/integer-admissibility/general/tractable-row-atlas/snapshots/2026-09-10-bridge-phase-return.txt": "docs/research/integer-admissibility/shared-research/tractable-row-atlas/snapshots/2026-09-10-bridge-phase-return.txt",
     "docs/research/integer-admissibility/general/tractable-row-atlas/work/tractable-row-atlas-work-02.md": "docs/research/integer-admissibility/shared-research/tractable-row-atlas/work/tractable-row-atlas-work-02.md",
-    "docs/research/integer-admissibility/general/tractable-row-atlas/work/tractable-row-atlas-work.md": "docs/research/integer-admissibility/shared-research/tractable-row-atlas/work/tractable-row-atlas-work.md"
+    "docs/research/integer-admissibility/general/tractable-row-atlas/work/tractable-row-atlas-work.md": "docs/research/integer-admissibility/shared-research/tractable-row-atlas/work/tractable-row-atlas-work.md",
+    "docs/research/integer-admissibility/descent-completion/state-packets/DC-pilot-01.md": "docs/research/integer-admissibility/descent-completion/state-packets/pilots/DC-pilot-01.md"
   },
   "protected": {
     "working_data/ia-reorg/preserved-cache/docs/research/integer-admissibility/.DS_Store": "b61166054963d8830c0b074db0b9960d39b14fc0be9b0f7fd7e86bd21918d13c",
@@ -2598,7 +2605,6 @@
     "docs/research/integer-admissibility/archive/navigation-2026-09-09/README.md": "d20bfe657f2e99a9d66a089dd7a6e52be6ffd88d18785c93a1aca64fbfa93022",
     "docs/research/integer-admissibility/archive/navigation-2026-09-09/integer-admissibility-directions.md": "4f88b025dd61f848db53152da6dff9aabf86116277a98abc91c347695cdf43a2",
     "docs/research/integer-admissibility/certificate-closure/work/CC-work-01.md": "8fd6c662c7c625a99c33f56e5dfad59b6cc3c4bdde4ec40937438eea0a300e53",
-    "docs/research/integer-admissibility/descent-completion/state-packets/DC-pilot-01.md": "d6a02adc0633147d7cfa096370b27f8477c1eb19db9a37fbfc169a7f23be89dc",
     "docs/research/integer-admissibility/descent-completion/work/DC-work-01.md": "07ed6ff28bc31c5f06cccec5a39c80034e8e8e4482c6b4893b6b65d247d78200",
     "docs/research/integer-admissibility/direct-exclusion/geometric-complexity/work/GC-work-01.md": "646526d7f9a1bf9870aa22f209027dbbf4955d5a1d515ce8d6e117531e1dc661",
     "docs/research/integer-admissibility/direct-exclusion/preimage-cover/state-packets/DX-pilot-01.md": "fbb008e1815318fc35d6ac5abeb98324b43d8dc2c4edc854dbdf7eb2aad37681",
@@ -2610,7 +2616,10 @@
     "docs/research/integer-admissibility/state-packets/archive/README.md": "042624e3a418cc5a54d4e2ffb19d1091176d9f60ed1c9a29a71a33aba360e62b",
     "docs/research/integer-admissibility/state-packets/current/ia-state-delta-14-03-provenance.md": "162cd12b5de95df98346f1bc8c600a45e1bc06829cf5989763767517557fd6cc",
     "docs/research/integer-admissibility/state-packets/current/ia-state-delta-14-03.md": "266df9ee18d74a15a9416d246dd7de0fbb6d4b6ac2458454f506d3426a8f345f",
-    "docs/research/integer-admissibility/state-packets/pilots/IA-core-pilot-01.md": "81902cb44199b91533e4334f0ceb43d23951eaf55fd892825f802559b9e1e991"
+    "docs/research/integer-admissibility/state-packets/pilots/IA-core-pilot-01.md": "81902cb44199b91533e4334f0ceb43d23951eaf55fd892825f802559b9e1e991",
+    "docs/research/integer-admissibility/directions/ia-directions-16.5.md": "09022bda8aace7ac9df42c7a64ca8d87690b84d14a9c3404ac25f31715b76471",
+    "docs/research/integer-admissibility/snapshots/ia17-adoption-2026-09-15.md": "2bfb90426f78d9a7994fe39d4847d12da795f7bba52ca9b9cefe2f269023214a",
+    "docs/research/integer-admissibility/descent-completion/state-packets/pilots/DC-pilot-01.md": "d6a02adc0633147d7cfa096370b27f8477c1eb19db9a37fbfc169a7f23be89dc"
   },
   "historical_origin": {
     "working_data/ia-reorg/preserved-cache/docs/research/integer-admissibility/.DS_Store": "docs/research/integer-admissibility/.DS_Store",
@@ -3684,7 +3693,6 @@
     "docs/research/integer-admissibility/archive/navigation-2026-09-09/README.md": "docs/research/integer-admissibility/archive/navigation-2026-09-09/README.md",
     "docs/research/integer-admissibility/archive/navigation-2026-09-09/integer-admissibility-directions.md": "docs/research/integer-admissibility/archive/navigation-2026-09-09/integer-admissibility-directions.md",
     "docs/research/integer-admissibility/certificate-closure/work/CC-work-01.md": "docs/research/integer-admissibility/certificate-closure/work/CC-work-01.md",
-    "docs/research/integer-admissibility/descent-completion/state-packets/DC-pilot-01.md": "docs/research/integer-admissibility/descent-completion/state-packets/DC-pilot-01.md",
     "docs/research/integer-admissibility/descent-completion/work/DC-work-01.md": "docs/research/integer-admissibility/descent-completion/work/DC-work-01.md",
     "docs/research/integer-admissibility/direct-exclusion/geometric-complexity/work/GC-work-01.md": "docs/research/integer-admissibility/direct-exclusion/geometric-complexity/work/GC-work-01.md",
     "docs/research/integer-admissibility/direct-exclusion/preimage-cover/state-packets/DX-pilot-01.md": "docs/research/integer-admissibility/direct-exclusion/preimage-cover/state-packets/DX-pilot-01.md",
@@ -3696,7 +3704,10 @@
     "docs/research/integer-admissibility/state-packets/archive/README.md": "docs/research/integer-admissibility/state-packets/archive/README.md",
     "docs/research/integer-admissibility/state-packets/current/ia-state-delta-14-03-provenance.md": "docs/research/integer-admissibility/state-packets/current/ia-state-delta-14-03-provenance.md",
     "docs/research/integer-admissibility/state-packets/current/ia-state-delta-14-03.md": "docs/research/integer-admissibility/state-packets/current/ia-state-delta-14-03.md",
-    "docs/research/integer-admissibility/state-packets/pilots/IA-core-pilot-01.md": "docs/research/integer-admissibility/state-packets/pilots/IA-core-pilot-01.md"
+    "docs/research/integer-admissibility/state-packets/pilots/IA-core-pilot-01.md": "docs/research/integer-admissibility/state-packets/pilots/IA-core-pilot-01.md",
+    "docs/research/integer-admissibility/directions/ia-directions-16.5.md": "docs/research/integer-admissibility/directions/ia-directions-16.5.md",
+    "docs/research/integer-admissibility/snapshots/ia17-adoption-2026-09-15.md": "docs/research/integer-admissibility/snapshots/ia17-adoption-2026-09-15.md",
+    "docs/research/integer-admissibility/descent-completion/state-packets/pilots/DC-pilot-01.md": "docs/research/integer-admissibility/descent-completion/state-packets/DC-pilot-01.md"
   },
   "local_only": [
     "working_data/ia-reorg/preserved-cache/docs/research/integer-admissibility/.DS_Store",
@@ -3808,6 +3819,8 @@
     "docs/research/integer-admissibility/shared-research/tractable-row-atlas/snapshots/2026-09-09-signed-return.txt"
   ],
   "protected_prefix_bytes": {
+    "docs/research/integer-admissibility/descent-completion/order-apery-carry/work/order-apery-carry-work.md": 29569,
+    "docs/research/integer-admissibility/descent-completion/work/DC-work-01.md": 1354,
     "docs/research/integer-admissibility/shared-research/tractable-row-atlas/work/tractable-row-atlas-work.md": 130711
   },
   "directory_moves": {

@@ -99,7 +99,7 @@ files. These dispositions preserve the proposal's adverse branches.
 
 | Bundle | Exact attachment selection | Scope / excluded dependencies |
 |---|---|---|
-| Completion | [Shared core 01](../state-packets/pilots/IA-core-pilot-01.md) + [DC pilot 01](../descent-completion/state-packets/DC-pilot-01.md) | Legal-source equivalence, S120 carry/minimality logic, S121 first-crossing cofactor, S122 parity mismatch, S123 necessary boundary progression and selected S98 full-minimal controls. No claimed no-wrap exclusion without its explicit premise. |
+| Completion | [Shared core 01](../state-packets/pilots/IA-core-pilot-01.md) + [DC pilot 01](../descent-completion/state-packets/pilots/DC-pilot-01.md) | Legal-source equivalence, S120 carry/minimality logic, S121 first-crossing cofactor, S122 parity mismatch, S123 necessary boundary progression and selected S98 full-minimal controls. No claimed no-wrap exclusion without its explicit premise. |
 | Parent-only rejection | Same core + [DX pilot 01](../direct-exclusion/preimage-cover/state-packets/DX-pilot-01.md) | S124 support packing, S125 loss/exposure/no-wrap criterion and rung bound, S126 height-one factor rejection. No completion premise or descent packet. |
 
 The shared core defines row, root, ideal, masses, exposure, phase, state

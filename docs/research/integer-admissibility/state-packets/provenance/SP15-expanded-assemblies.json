@@ -1,0 +1,47 @@
+{
+  "date": "2026-09-15",
+  "status": "Expanded review drafts; not adopted or sent",
+  "shared_dependency": {
+    "id": "SP15-SH-01",
+    "path": "shared-research/state-packets/drafts/SP15-SH-01.md",
+    "sha256": "508b74b77dfeec5610f6f4c02fbbd095bfaae24cd0ee9c77568476387728e22d"
+  },
+  "packets": [
+    {
+      "id": "SP15-DC-02",
+      "path": "descent-completion/state-packets/drafts/SP15-DC-02.md",
+      "sha256": "6fb899f73527a26b57ad91bf1939bcac0f82b1d4637c1faffaa02a961292e57e",
+      "requires": [
+        "SP15-SH-01"
+      ],
+      "display_count": 159
+    },
+    {
+      "id": "SP15-DX-02",
+      "path": "direct-exclusion/state-packets/drafts/SP15-DX-02.md",
+      "sha256": "aaab62f5f706767edb7072ba66c989bcfd128be7c89c85c0b1a12b3d8292c954",
+      "requires": [
+        "SP15-SH-01"
+      ],
+      "display_count": 136
+    },
+    {
+      "id": "SP15-CC-02",
+      "path": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+      "sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+      "requires": [
+        "SP15-SH-01"
+      ],
+      "display_count": 380
+    },
+    {
+      "id": "SP15-SR-02",
+      "path": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+      "sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+      "requires": [
+        "SP15-SH-01"
+      ],
+      "display_count": 530
+    }
+  ]
+}

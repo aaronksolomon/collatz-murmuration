@@ -1,0 +1,96 @@
+{
+  "date": "2026-09-15",
+  "status": "Compressed review drafts; not adopted or sent; independent semantic review pending",
+  "shared_dependency": {
+    "id": "SP15-SH-01",
+    "path": "shared-research/state-packets/drafts/SP15-SH-01.md",
+    "sha256": "508b74b77dfeec5610f6f4c02fbbd095bfaae24cd0ee9c77568476387728e22d"
+  },
+  "predecessor": "SP15-expanded-assemblies.json",
+  "packets": [
+    {
+      "id": "SP15-DC-03",
+      "path": "descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "sha256": "95f81f6629adee6b23c523c8d7aa7c94e4d4cf935d50720de51c8fbe8cd60b49",
+      "requires": [
+        "SP15-SH-01"
+      ],
+      "display_count": 159,
+      "predecessor_words": 7750,
+      "words": 7814,
+      "added_tags": [],
+      "excluded_tags": [],
+      "review_correction": {
+        "date": "2026-09-17",
+        "prior_sha256": "6bd442e720714d5ec53fcb6846f2bd7ca6e224c259a72d2974bc24736865321c",
+        "scope": "Explicit full-row ideal, loss and filter-generator definitions; spacing repairs; OAC-R16 first-step exclusion restricted to OAC-R13 hypotheses.",
+        "source_path": "descent-completion/order-apery-carry/results/order-apery-carry-results.md",
+        "source_sha256": "b8ddcfa11a59e90e16148ee771b81923eb18a131f47826d483166bb4e58019d3"
+      }
+    },
+    {
+      "id": "SP15-DX-03",
+      "path": "direct-exclusion/state-packets/drafts/SP15-DX-03.md",
+      "sha256": "bcb2bef1c326e94f42ba0870a185c50377a94764b1558ef2d0a4b55969bd3cbe",
+      "requires": [
+        "SP15-SH-01"
+      ],
+      "display_count": 146,
+      "predecessor_words": 6287,
+      "words": 5822,
+      "added_tags": [
+        "GC-R6b.1",
+        "GC-R6b.2",
+        "GC-R6b.3",
+        "GC-R6b.4",
+        "GC-R7.1",
+        "GC-R7.2",
+        "GC-R7.3",
+        "GC-R7.4",
+        "GC-R7.5",
+        "GC-R7.6",
+        "GC-R7.7"
+      ],
+      "excluded_tags": [
+        "GC-R6a.1"
+      ]
+    },
+    {
+      "id": "SP15-CC-03",
+      "path": "certificate-closure/state-packets/drafts/SP15-CC-03.md",
+      "sha256": "c57b1eaa5e2dcea1edf375ea8f8f26817c980b462ba9c55383932954d5c1199f",
+      "requires": [
+        "SP15-SH-01"
+      ],
+      "display_count": 380,
+      "predecessor_words": 13610,
+      "words": 12614,
+      "added_tags": [],
+      "excluded_tags": []
+    },
+    {
+      "id": "SP15-SR-03",
+      "path": "specialized-research/state-packets/drafts/SP15-SR-03.md",
+      "sha256": "e9ad84a7408b2920dd4b04f51b269a0d15dbe12b2e825483fdc95e2cf272e7ef",
+      "requires": [
+        "SP15-SH-01"
+      ],
+      "display_count": 530,
+      "predecessor_words": 31751,
+      "words": 28309,
+      "added_tags": [],
+      "excluded_tags": []
+    }
+  ],
+  "new_theory_source": {
+    "path": "direct-exclusion/geometric-complexity/results/GC-response-results.md",
+    "sha256": "6e6d6b46c71bf321e4fe509a3e9342cf48abb2479816ef39be0bbeb980efe2a8",
+    "results": [
+      "GC-R6b",
+      "GC-R7"
+    ]
+  },
+  "approved_exclusions": [
+    "GC-R6a.1"
+  ]
+}

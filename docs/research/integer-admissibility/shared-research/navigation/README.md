@@ -16,3 +16,9 @@ Workspace ownership and theorem hypotheses remain local; placement does not acti
 - [cycle-10pow20-bound-proof](../cycle-10pow20-bound-proof/navigation/README.md)
 
 Whole workspaces retain their theorem codes, proof chains and specialist scope. Shared imports can cross group boundaries without duplicating sources.
+
+## Modular state-packet build
+
+[Packet navigation](../state-packets/navigation/README.md) records the proposed
+local packet family and build brief. The modular building rules are accepted;
+this is not a new theory packet release.

@@ -7,7 +7,7 @@ Force a proper legal descendant with the same full determinant phase, or exclude
 - [Local directions](../directions/DC-directions-01.md)
 - [Intake ledger](../work/DC-work-01.md)
 - [Primary source](../../shared-research/tractable-row-atlas/results/tra-mcc-results.md)
-- [Pilot theory selection](../state-packets/DC-pilot-01.md)
+- [Pilot theory selection](../state-packets/pilots/DC-pilot-01.md)
 
 Existing sources retain theorem ownership and stable codes. No local results
 file is created merely to duplicate imports. Research rounds select a bounded
@@ -22,3 +22,9 @@ assignment; the directory is not authorization for probes or model calls.
 - [green-envelope-shadowing](../green-envelope-shadowing/navigation/README.md)
 
 Whole workspaces retain their theorem codes, proof chains and specialist scope. Shared imports can cross group boundaries without duplicating sources.
+
+## Modular state-packet build
+
+[Packet navigation](../state-packets/navigation/README.md) records the proposed
+local packet family and build brief. The modular building rules are accepted;
+this is not a new theory packet release.

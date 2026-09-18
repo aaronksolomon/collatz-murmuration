@@ -1,0 +1,830 @@
+{
+  "status": "Draft extraction provenance; not an independent claim inventory",
+  "authorized_inputs": [
+    "state-packets/current/ia-state-packet-14.md",
+    "state-packets/current/ia-state-delta-14-02.md",
+    "state-packets/current/ia-state-delta-14-03.md"
+  ],
+  "ranges": [
+    {
+      "family": "DC",
+      "module": "DC-SDP",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 572,
+      "end": 588,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.15c"
+      ]
+    },
+    {
+      "family": "DC",
+      "module": "DC-SDP",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 634,
+      "end": 643,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.15h"
+      ]
+    },
+    {
+      "family": "DC",
+      "module": "DC-OAC",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 2833,
+      "end": 2939,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.OAC0",
+        "MW14.OAC0a",
+        "MW14.OAC1",
+        "MW14.OAC2",
+        "MW14.CTF1",
+        "MW14.OAC3",
+        "MW14.OAC4",
+        "MW14.OAC4a",
+        "MW14.OAC5"
+      ]
+    },
+    {
+      "family": "DC",
+      "module": "DC-OAC",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 3462,
+      "end": 3472,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.O2a"
+      ]
+    },
+    {
+      "family": "DC",
+      "module": "DC-RR-context",
+      "kind": "dependency",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 221,
+      "end": 242,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.10a",
+        "MW14.10b"
+      ]
+    },
+    {
+      "family": "DC",
+      "module": "DC-RR",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-delta-14-03.md",
+      "start": 80,
+      "end": 384,
+      "sha256": "266df9ee18d74a15a9416d246dd7de0fbb6d4b6ac2458454f506d3426a8f345f",
+      "source_tags": [
+        "SP14D3.5",
+        "SP14D3.6",
+        "SP14D3.7",
+        "SP14D3.7a",
+        "SP14D3.7b",
+        "SP14D3.7c",
+        "SP14D3.7d",
+        "SP14D3.7e",
+        "SP14D3.7f",
+        "SP14D3.7g",
+        "SP14D3.7h",
+        "SP14D3.7i",
+        "SP14D3.7j",
+        "SP14D3.7k",
+        "SP14D3.7l",
+        "SP14D3.7m",
+        "SP14D3.7n"
+      ]
+    },
+    {
+      "family": "DC",
+      "module": "DC-LIMIT",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-delta-14-03.md",
+      "start": 569,
+      "end": 588,
+      "sha256": "266df9ee18d74a15a9416d246dd7de0fbb6d4b6ac2458454f506d3426a8f345f",
+      "source_tags": [
+        "SP14D3.18"
+      ]
+    },
+    {
+      "family": "DX",
+      "module": "DX-CONTEXT",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 182,
+      "end": 218,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.9a",
+        "MW14.9b"
+      ]
+    },
+    {
+      "family": "DX",
+      "module": "DX-CONTEXT",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 1270,
+      "end": 1391,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.32a",
+        "MW14.32b",
+        "MW14.32b1",
+        "MW14.32c",
+        "MW14.32d",
+        "MW14.32d0",
+        "MW14.32i",
+        "MW14.32e",
+        "MW14.32f",
+        "MW14.32g"
+      ]
+    },
+    {
+      "family": "DX",
+      "module": "DX-CONTEXT",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 1412,
+      "end": 1427,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.XRS25.0"
+      ]
+    },
+    {
+      "family": "DX",
+      "module": "DX-CORE",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 622,
+      "end": 659,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.15g",
+        "MW14.15h",
+        "MW14.15i"
+      ]
+    },
+    {
+      "family": "DX",
+      "module": "DX-RWZ",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 1933,
+      "end": 2041,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.38",
+        "MW14.39",
+        "MW14.42",
+        "MW14.43",
+        "MW14.44",
+        "MW14.45",
+        "MW14.46",
+        "MW14.47",
+        "MW14.48"
+      ]
+    },
+    {
+      "family": "DX",
+      "module": "DX-RWZ",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 3567,
+      "end": 3576,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.O5a"
+      ]
+    },
+    {
+      "family": "DX",
+      "module": "DX-SZA",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 2042,
+      "end": 2150,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.49",
+        "MW14.50",
+        "MW14.50a",
+        "MW14.51",
+        "MW14.SZA0",
+        "MW14.SZA1",
+        "MW14.SZA2"
+      ]
+    },
+    {
+      "family": "DX",
+      "module": "DX-AOP",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 2558,
+      "end": 2749,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.AOP1",
+        "MW14.AOP2",
+        "MW14.AOP3",
+        "MW14.AOP3a",
+        "MW14.AOP5",
+        "MW14.AOP5a",
+        "MW14.AOP6",
+        "MW14.AOP6a",
+        "MW14.AOP6b",
+        "MW14.AOP7",
+        "MW14.AOP7a",
+        "MW14.AOP8",
+        "MW14.AOP9",
+        "MW14.AOP9a",
+        "MW14.AOP10",
+        "MW14.AOP12"
+      ]
+    },
+    {
+      "family": "DX",
+      "module": "DX-WALL",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 3034,
+      "end": 3150,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.WU1",
+        "MW14.WU1a",
+        "MW14.WU1b",
+        "MW14.WU2",
+        "MW14.RBN0",
+        "MW14.RBN1",
+        "MW14.CBR0",
+        "MW14.CBR1",
+        "MW14.CBR1a"
+      ]
+    },
+    {
+      "family": "DX",
+      "module": "DX-CCA",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 3188,
+      "end": 3198,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.CCA1"
+      ]
+    },
+    {
+      "family": "DX",
+      "module": "DX-COAREA",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-delta-14-03.md",
+      "start": 385,
+      "end": 430,
+      "sha256": "266df9ee18d74a15a9416d246dd7de0fbb6d4b6ac2458454f506d3426a8f345f",
+      "source_tags": [
+        "SP14D3.8",
+        "SP14D3.9"
+      ]
+    },
+    {
+      "family": "CC",
+      "module": "CC-CONTEXT",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 161,
+      "end": 173,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.8a"
+      ]
+    },
+    {
+      "family": "CC",
+      "module": "CC-CONTEXT",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 221,
+      "end": 288,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.10a",
+        "MW14.10b",
+        "MW14.10c",
+        "MW14.11",
+        "MW14.11a",
+        "MW14.12"
+      ]
+    },
+    {
+      "family": "CC",
+      "module": "CC-CONTEXT",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 323,
+      "end": 404,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.13b",
+        "MW14.13c",
+        "MW14.13d",
+        "MW14.14",
+        "MW14.14a",
+        "MW14.14b"
+      ]
+    },
+    {
+      "family": "CC",
+      "module": "CC-CONTEXT",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 405,
+      "end": 472,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.C1",
+        "MW14.C2",
+        "MW14.C2a",
+        "MW14.C2b",
+        "MW14.C3",
+        "MW14.C4",
+        "MW14.C5"
+      ]
+    },
+    {
+      "family": "CC",
+      "module": "CC-EIS",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 672,
+      "end": 1056,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.18a",
+        "MW14.18",
+        "MW14.EIS0a",
+        "MW14.EIS0b",
+        "MW14.19",
+        "MW14.19a",
+        "MW14.19b",
+        "MW14.19c",
+        "MW14.20",
+        "MW14.21a",
+        "MW14.21",
+        "MW14.22a",
+        "MW14.22b",
+        "MW14.22",
+        "MW14.23",
+        "MW14.24",
+        "MW14.24a",
+        "MW14.24c",
+        "MW14.24d",
+        "MW14.24e",
+        "MW14.24f",
+        "MW14.25",
+        "MW14.25a",
+        "MW14.25b",
+        "MW14.25c",
+        "MW14.25d",
+        "MW14.25e",
+        "MW14.25g",
+        "MW14.25h",
+        "MW14.25i",
+        "MW14.25j"
+      ]
+    },
+    {
+      "family": "CC",
+      "module": "CC-XRS",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 1057,
+      "end": 1932,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.26",
+        "MW14.27",
+        "MW14.27a",
+        "MW14.28",
+        "MW14.28a0",
+        "MW14.28a",
+        "MW14.28b",
+        "MW14.29a",
+        "MW14.29",
+        "MW14.29b",
+        "MW14.29c",
+        "MW14.30",
+        "MW14.31",
+        "MW14.X3",
+        "MW14.32",
+        "MW14.32a",
+        "MW14.32b",
+        "MW14.32b1",
+        "MW14.32c",
+        "MW14.32d",
+        "MW14.32d0",
+        "MW14.32i",
+        "MW14.32e",
+        "MW14.32f",
+        "MW14.32g",
+        "MW14.33",
+        "MW14.33a",
+        "MW14.XRS25.0",
+        "MW14.XRS25.1",
+        "MW14.XRS25.2",
+        "MW14.XRS26.1",
+        "MW14.XRS26.2",
+        "MW14.XRS26.3",
+        "MW14.XRS26.4",
+        "MW14.XRS26.5",
+        "MW14.XRS26.6",
+        "MW14.XRS26.7",
+        "MW14.XRS26.8",
+        "MW14.XRS27.1",
+        "MW14.XRS27.2",
+        "MW14.XRS27.3",
+        "MW14.XRS28.1",
+        "MW14.XRS28.2",
+        "MW14.XRS29.1",
+        "MW14.XRS29.2",
+        "MW14.34",
+        "MW14.35",
+        "MW14.C5a",
+        "MW14.C5b",
+        "MW14.C5c",
+        "MW14.XRS30.1",
+        "MW14.XRS30.2",
+        "MW14.XRS30.3",
+        "MW14.XRS30.4",
+        "MW14.XRS31.1",
+        "MW14.XRS31.2",
+        "MW14.XRS32.1",
+        "MW14.XRS32.2",
+        "MW14.XRS32.3",
+        "MW14.XRS32.4",
+        "MW14.C5e",
+        "MW14.XRS32.5"
+      ]
+    },
+    {
+      "family": "CC",
+      "module": "CC-BHC",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 2151,
+      "end": 2381,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.53",
+        "MW14.54",
+        "MW14.55",
+        "MW14.BHC0",
+        "MW14.BHC1",
+        "MW14.BHC2",
+        "MW14.BHC2a",
+        "MW14.56",
+        "MW14.BHC3",
+        "MW14.BHC4",
+        "MW14.BHC5",
+        "MW14.BHC6",
+        "MW14.57",
+        "MW14.58",
+        "MW14.BHC7",
+        "MW14.59",
+        "MW14.BHC8"
+      ]
+    },
+    {
+      "family": "CC",
+      "module": "CC-TB",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 3151,
+      "end": 3187,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.TB0",
+        "MW14.TB1",
+        "MW14.TB1a"
+      ]
+    },
+    {
+      "family": "CC",
+      "module": "CC-LIMIT",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 3199,
+      "end": 3412,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.F1",
+        "MW14.F2",
+        "MW14.F3",
+        "MW14.F4",
+        "MW14.F4a",
+        "MW14.F5",
+        "MW14.F5a",
+        "MW14.F6",
+        "MW14.F7",
+        "MW14.F8",
+        "MW14.F9",
+        "MW14.F10",
+        "MW14.F11",
+        "MW14.F12",
+        "MW14.F13",
+        "MW14.F14",
+        "MW14.F15"
+      ]
+    },
+    {
+      "family": "CC",
+      "module": "CC-CRITICAL",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 3450,
+      "end": 3461,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.O2"
+      ]
+    },
+    {
+      "family": "CC",
+      "module": "CC-CRITICAL",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 3488,
+      "end": 3518,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.O3",
+        "MW14.O3a"
+      ]
+    },
+    {
+      "family": "CC",
+      "module": "CC-CRITICAL",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 3634,
+      "end": 3647,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.O8"
+      ]
+    },
+    {
+      "family": "CC",
+      "module": "CC-DELTA",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-delta-14-02.md",
+      "start": 44,
+      "end": 1006,
+      "sha256": "20946799ce85076ea143f47b74a66788acd9fb023a8a807c0530f49f7b8565bc",
+      "source_tags": [
+        "SP14D2.4",
+        "SP14D2.5",
+        "SP14D2.6",
+        "SP14D2.7",
+        "SP14D2.8",
+        "SP14D2.9",
+        "SP14D2.10",
+        "SP14D2.10a",
+        "SP14D2.10b",
+        "SP14D2.11",
+        "SP14D2.11a",
+        "SP14D2.12",
+        "SP14D2.13",
+        "SP14D2.14",
+        "SP14D2.15",
+        "SP14D2.16",
+        "SP14D2.17",
+        "SP14D2.18",
+        "SP14D2.19",
+        "SP14D2.20",
+        "SP14D2.21",
+        "SP14D2.22",
+        "SP14D2.23",
+        "SP14D2.24",
+        "SP14D2.25",
+        "SP14D2.26",
+        "SP14D2.27",
+        "SP14D2.28",
+        "SP14D2.29",
+        "SP14D2.30",
+        "SP14D2.31",
+        "SP14D2.32",
+        "SP14D2.32a",
+        "SP14D2.33",
+        "SP14D2.33a",
+        "SP14D2.33b",
+        "SP14D2.34",
+        "SP14D2.34a",
+        "SP14D2.34b",
+        "SP14D2.34c",
+        "SP14D2.35",
+        "SP14D2.36",
+        "SP14D2.37",
+        "SP14D2.38",
+        "SP14D2.39",
+        "SP14D2.40",
+        "SP14D2.41",
+        "SP14D2.42",
+        "SP14D2.43",
+        "SP14D2.44",
+        "SP14D2.45",
+        "SP14D2.46",
+        "SP14D2.47",
+        "SP14D2.48",
+        "SP14D2.49",
+        "SP14D2.50",
+        "SP14D2.51",
+        "SP14D2.52"
+      ]
+    },
+    {
+      "family": "SR",
+      "module": "SR-CYCLIC",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 537,
+      "end": 571,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.15a",
+        "MW14.15b",
+        "MW14.15"
+      ]
+    },
+    {
+      "family": "SR",
+      "module": "SR-SHEET",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 289,
+      "end": 322,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.13a",
+        "MW14.13"
+      ]
+    },
+    {
+      "family": "SR",
+      "module": "SR-SHEET",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 473,
+      "end": 527,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.C6",
+        "MW14.C7",
+        "MW14.C8",
+        "MW14.C9",
+        "MW14.C10",
+        "MW14.C11"
+      ]
+    },
+    {
+      "family": "SR",
+      "module": "SR-SSR",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 2406,
+      "end": 2557,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.SSR0",
+        "MW14.SSR1",
+        "MW14.SSR2",
+        "MW14.SSR3",
+        "MW14.SSR4",
+        "MW14.SSR4a",
+        "MW14.SSR4b",
+        "MW14.SSR5",
+        "MW14.SSR5a",
+        "MW14.SSR6",
+        "MW14.SSR7",
+        "MW14.SSR7a",
+        "MW14.SSR8"
+      ]
+    },
+    {
+      "family": "SR",
+      "module": "SR-RE-context",
+      "kind": "dependency",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 3036,
+      "end": 3057,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.WU1",
+        "MW14.WU1a"
+      ]
+    },
+    {
+      "family": "SR",
+      "module": "SR-RE",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 2755,
+      "end": 2832,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.RE0",
+        "MW14.RE0a",
+        "MW14.RE1",
+        "MW14.RE2",
+        "MW14.RE2a",
+        "MW14.RT1"
+      ]
+    },
+    {
+      "family": "SR",
+      "module": "SR-NDC",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-packet-14.md",
+      "start": 2940,
+      "end": 3033,
+      "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+      "source_tags": [
+        "MW14.NDC0",
+        "MW14.NDC1",
+        "MW14.NDC1a",
+        "MW14.NDC2",
+        "MW14.NDC2a",
+        "MW14.NDC2b",
+        "MW14.NDC2c"
+      ]
+    },
+    {
+      "family": "SR",
+      "module": "SR-RENEW",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-delta-14-03.md",
+      "start": 465,
+      "end": 568,
+      "sha256": "266df9ee18d74a15a9416d246dd7de0fbb6d4b6ac2458454f506d3426a8f345f",
+      "source_tags": [
+        "SP14D3.12",
+        "SP14D3.13",
+        "SP14D3.14",
+        "SP14D3.15",
+        "SP14D3.16",
+        "SP14D3.17"
+      ]
+    },
+    {
+      "family": "SR",
+      "module": "SR-CHANNEL",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-delta-14-03.md",
+      "start": 431,
+      "end": 464,
+      "sha256": "266df9ee18d74a15a9416d246dd7de0fbb6d4b6ac2458454f506d3426a8f345f",
+      "source_tags": [
+        "SP14D3.10",
+        "SP14D3.11"
+      ]
+    },
+    {
+      "family": "SR",
+      "module": "SR-HISTORY",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-delta-14-03.md",
+      "start": 589,
+      "end": 648,
+      "sha256": "266df9ee18d74a15a9416d246dd7de0fbb6d4b6ac2458454f506d3426a8f345f",
+      "source_tags": [
+        "SP14D3.19",
+        "SP14D3.20",
+        "SP14D3.21",
+        "SP14D3.22"
+      ]
+    },
+    {
+      "family": "SR",
+      "module": "SR-CARRY",
+      "kind": "primary",
+      "source": "state-packets/current/ia-state-delta-14-03.md",
+      "start": 649,
+      "end": 695,
+      "sha256": "266df9ee18d74a15a9416d246dd7de0fbb6d4b6ac2458454f506d3426a8f345f",
+      "source_tags": [
+        "SP14D3.23",
+        "SP14D3.24"
+      ]
+    }
+  ]
+}

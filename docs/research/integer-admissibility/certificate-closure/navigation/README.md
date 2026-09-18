@@ -22,3 +22,9 @@ assignment; the directory is not authorization for probes or model calls.
 - [fixed-row-noncompression](../fixed-row-noncompression/navigation/README.md)
 
 Whole workspaces retain their theorem codes, proof chains and specialist scope. Shared imports can cross group boundaries without duplicating sources.
+
+## Modular state-packet build
+
+[Packet navigation](../state-packets/navigation/README.md) records the proposed
+local packet family and build brief. The modular building rules are accepted;
+this is not a new theory packet release.

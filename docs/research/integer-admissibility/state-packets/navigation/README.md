@@ -1,6 +1,30 @@
 # IA state packets
 
-Updated: 2026-09-11. Existing packet content and submitted identities are unchanged.
+Updated: 2026-09-15. Existing packet content and submitted identities are unchanged.
+
+## Modular successor
+
+[Modular building rules](../reference/packet-build-rules.md) define five
+composable theory packet families, lossless result accounting, exact limitation
+summaries and separately maintained empirical packets.
+
+| Family | Draft and review status |
+|---|---|
+| SP15-DC | [Descent/completion](../../descent-completion/state-packets/navigation/README.md) |
+| SP15-DX | [Direct exclusion](../../direct-exclusion/state-packets/navigation/README.md) |
+| SP15-CC | [Certificates/method limits](../../certificate-closure/state-packets/navigation/README.md) |
+| SP15-SH | [Shared Foundations](../../shared-research/state-packets/navigation/README.md) |
+| SP15-SR | [Specialized Research](../../specialized-research/state-packets/navigation/README.md) |
+
+The four local families have compressed revision-03 review drafts; Shared
+Foundations remains SP15-SH-01. [Selection review](../planning/SP15-removal-candidates.md),
+[discussion audit](../provenance/SP15-discussion-audit.json), and
+[assembly checkpoint](../provenance/SP15-compressed-assemblies.json) record this pass.
+GC-R6a's finite illustration is excluded by user decision; DX adds GC-R6b/R7.
+Other exclusion candidates remain for review. Revisions 01/02 remain unchanged.
+[Expanded scope audit](../provenance/SP15-scope-audit-02.md) records the prior intake.
+No SP15 packet is adopted/current; SP14 and its deltas remain available while
+independent semantic review is pending.
 
 ## Submitted baseline
 
@@ -46,3 +70,10 @@ recorded in the previous navigation. Archiving changes neither mathematical
 status nor the original submitted/unused distinction.
 
 Historical links can be resolved with `tools/ia_layout.py --resolve SOURCE --link LINK`.
+
+## Successor audit
+
+[SP15 contract and intake audit](../planning/SP15-contract-audit.md) compares
+the existing generation rules with the requested lossless consolidation,
+identifies later theory gaps, and defines the proposed promoted-empirical
+exception and coverage checks. It is an audit, not a new packet or promotion.

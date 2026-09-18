@@ -352,6 +352,7 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
   active work ledger first.  Promote it into current directions only after it
   has been explicitly reviewed and accepted as established program direction
   by the user or by a later requested synthesis.
+- Preserve every open research direction across reorganizations and strategy revisions unless its closure or demotion is explicitly recorded with the supporting outcome or decision.
 - Treat strategy reconciliation as a separate, user-initiated operation.
   Between explicit reconciliation points, record theory work in the designated
   work ledger, results file, and any directly required proof or result-index
@@ -396,16 +397,20 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
 
 **Research document types**
 
-- **State packets and theory deltas** are pure-theory handoff layers. They
+- **Theory state packets and theory deltas** are pure-theory handoff layers. They
   contain only exact definitions, hypotheses, and proved, conditional, or
   materially falsified mathematical statements needed for theorem use. They
   do not contain open interfaces, research debts, priorities, routes, broad
-  landscape interpretation, or empirical observations. Those belong in the
-  active directions file. State-packet and delta numbering is independent of
+  landscape interpretation, or empirical observations. Open interfaces and
+  program perspective belong in directions; eligible empirical findings belong
+  in separate empirical packets. State-packet and delta numbering is independent of
   direction epochs. Write formula-first and omit discussion unless a minimal
   truth-critical scope or nonimplication note is not evident from the formulas.
   Apply this boundary prospectively; do not rewrite frozen or explicitly
   preserved packets merely to conform.
+- **Composable packets** must account losslessly for results across explicit versioned dependencies; only results proved superseded, inaccurate, or unreachable throughout their retained scope may be removed entirely from working packet content. Accurate results of limited or demoted methods remain explicit or in mathematically faithful compact summaries.
+- Keep each workspace's primary packet presentation intact; Shared Foundations may additionally select definitions alone or foundational results from any workspace, with exact source/version, prerequisite and duplicate tracking.
+- **Empirical state packets** are separate optional handoff layers for promoted, persistent, still-relevant empirical findings. Exclude routine probe outcomes and findings obsolete, superseded, or retained solely for closed routes; state exact domains and non-extrapolation boundaries.
 - **Work files** are collaborative, append-only ledgers.  Begin with a seed
   context/intro section, then add sequentially numbered entries at EOF; do not
   rewrite earlier entries to reconcile later work.  When a ledger becomes too
