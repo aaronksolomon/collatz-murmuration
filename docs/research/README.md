@@ -189,9 +189,9 @@ Topic subfolders (each has its own `README.md`):
 - `integer-admissibility/archive/integer-admissability-program-directions.md`
   preserves the archived general IAP directions document (2026-06-26); the
   filename retains its historical misspelling.
-- `integer-admissibility/integer-admissibility-directions.md` is the stable
-  pointer to the sole active IA direction epoch; active debts are embedded in
-  that epoch rather than duplicated in a compatibility register.
+- [IA current direction](integer-admissibility/directions/integer-admissibility-directions.md)
+  selects the IA17 closure-thrust portfolio. Its embedded continuity audit
+  retains every open front from 16.5; active debts live in that direction.
 - `integer-admissibility/endpoint-image-tractability/` preserves the promoted
   EIS theorem layer, frozen local directions, and append-only ledger.
 - `integer-admissibility/root-word-zero-exclusion/` contains the verified

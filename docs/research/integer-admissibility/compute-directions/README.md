@@ -28,10 +28,15 @@ index.
 
 ## Current Selection
 
-Under [IA 16.5](../directions/ia-directions-16.5.md), no new program companion
-or run is active. The first theory task must supply a testable phase-minimality
-predicate and certificates before a local computation is specified.
-Completed TRA programs remain evidence, not a queue.
+Under [IA 17](../directions/ia-directions-17.md), no new program companion or
+concrete run is activated by the portfolio reconciliation. A proposed phase
+must name its owning thrust/workspace, exact predicate and certificates,
+controls, and the adverse/null/favored dispositions in the governing outcome
+tree before preregistration and explicit run authorization.
+
+Completed TRA, direct-exclusion preimage-cover and geometric-complexity rounds
+remain evidence for their current local theory interfaces. The old pending
+phase-minimality request is no longer the universal prerequisite for compute.
 
 ## Completed Sequence
 

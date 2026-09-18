@@ -1,30 +1,28 @@
 # Integer admissibility — current directions
 
-Updated: 2026-09-11. Stable pointer after user-approved reconciliation.
+Updated: 2026-09-15. Stable pointer after user-approved reconciliation.
 
-The active strategy is [Direction 16.5](ia-directions-16.5.md):
-phase-minimal structural restrictions, with every broader Direction-16 front
-retained. The [adoption record](../snapshots/ia-phase-minimality-2026-09-11.md)
-distinguishes the new theory question from established results.
+The active strategy is [Direction 17 — Closure-Thrust Portfolio](ia-directions-17.md).
+The [adoption record](../snapshots/ia17-adoption-2026-09-15.md) preserves the
+user's decision and claim statuses. The direction's continuity audit explicitly
+retains every open front and outcome branch from 16.5; no open area was newly
+closed or demoted by the transition.
 
-Theory stack: [Packet 14](../state-packets/current/ia-state-packet-14.md),
-[Delta 02](../state-packets/current/ia-state-delta-14-02.md), and additive
-[Delta 03](../state-packets/current/ia-state-delta-14-03.md).
-The first two retain their submitted identities; Delta 03 is prepared for
-the [new theory request](../shared-research/tractable-row-atlas/prompts/2026-09-11-TRA-phase-minimality.md).
+The three thrusts are descent/completion, direct exclusion, and certificates/
+method limits. Shared research retains joint admission and repair laboratories,
+cross-thrust structures and independent typed streams. Current interfaces,
+branch dispositions, theorem debts and compute gates live in Direction 17;
+[workspace navigation](../navigation/workspaces.md) locates their sources.
 
-No new compute companion or run is active for this question.
+[Packet navigation](../state-packets/navigation/README.md) preserves the
+submitted Packet 14/Delta 02 baseline, additive Delta 03 and narrow pilot
+selections. Later TRA, DX and GC sources must be selected explicitly for a
+handoff; the epoch does not imply a new or comprehensive packet release.
 
-The [closure-thrust organization](../snapshots/ia-thrust-adoption-2026-09-11.md)
-is adopted with a source-preserving packet pilot. New bounded intake lives in
-descent/completion, direct exclusion and certificates/method limits; retained
-specialists are covered by the [organization map](../planning/IA-thrust-coverage.md).
-This does not itself supersede 16.5 or select a new external theory round.
+The [compute index](../compute-directions/README.md) retains completed programs.
+No new IA17 companion, concrete run or external theory request is launched by
+this reconciliation.
 
-The [compute index](../compute-directions/README.md) preserves prior programs.
-[TRA navigation](../shared-research/tractable-row-atlas/navigation/README.md) selects its
-local research record; completed phases do not restart.
-
-[16.4](ia-directions-16.4.md) and earlier epochs are superseded and frozen.
+[16.5](ia-directions-16.5.md) and earlier epochs are superseded and frozen.
 Their original bytes and historical status headers remain unchanged;
-this pointer and 16.5 govern current selection.
+this pointer and Direction 17 govern current program selection.

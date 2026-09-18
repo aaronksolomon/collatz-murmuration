@@ -26,10 +26,10 @@ source mathematics.
 ## Program direction and current records
 
 The [program direction pointer](../directions/integer-admissibility-directions.md)
-still selects **Direction 16.5**. The adopted three-thrust organization and
-subsequent folder moves do not themselves replace that strategy. Read the
-pointer for program-level selection, then the relevant group and workspace
-directions for their local contracts.
+selects **[Direction 17 — Closure-Thrust Portfolio](../directions/ia-directions-17.md)**.
+Its embedded continuity audit retains every open research area from 16.5.
+Read that direction for program-level interfaces and selection, then the
+relevant group and workspace directions for their detailed local contracts.
 
 Recent research records are available through the [direct-exclusion portfolio](../direct-exclusion/directions/direct-exclusion-directions.md),
 [preimage-cover ledger](../direct-exclusion/preimage-cover/work/DX-work-01.md),
@@ -69,6 +69,7 @@ operational manifests stay under their existing `working_data/` owners.
 
 ## Organization and history
 
+- [IA17 reconciliation](../snapshots/ia17-adoption-2026-09-15.md).
 - [Thrust adoption](../snapshots/ia-thrust-adoption-2026-09-11.md) and
   [coverage map](../planning/IA-thrust-coverage.md).
 - [Workspace relocation record](../planning/IA-thrust-moves-01.md) and
