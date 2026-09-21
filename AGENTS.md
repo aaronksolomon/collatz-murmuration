@@ -271,28 +271,36 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
   a precise computation and its intended falsification target; Codex must
   implement and rerun accepted probes reproducibly inside the repository.
 
-**External GPT Pro theory handoff (current)**
+**Theory handoff modes (current)**
 
-- The current default is direct user submission to GPT Pro. When the user
-  explicitly requests a handoff, Codex prepares a dated prompt under the
-  relevant research workspace's `prompts/` subfolder; it does not submit the
-  prompt or invoke an external model.
-- “Prepare,” “draft,” or “package” means create or update prompt artifacts
+- Follow the program-level collaboration protocol at
+  `docs/research/integer-admissibility/coordination/README.md` for substantial
+  cross-agent IA rounds.
+- When the active theory interface has authenticated repository access, use
+  **connected-repository mode** by default. A task prompt may identify the
+  closure-facing question, relevant direction node or source, and requested
+  deliverable; the theory agent retrieves exact current repository sources
+  itself. Do not assemble a full self-contained state packet merely to repeat
+  material the connected agent can read directly.
+- Use a frozen packet or compiled context in connected mode when the task
+  specifically requires a reproducible checkpoint, independent review against
+  fixed bytes, a public handoff, or an audit of a historical state.
+- For an external/API theory agent without repository access, use
+  **disconnected mode**. Codex prepares a dated prompt under the relevant
+  research workspace's `prompts/` subfolder when the user explicitly requests
+  a handoff. The supplied context must be self-contained and dependency-closed:
+  current symbols and problem, exact proved imports with hypotheses, open
+  claims, known false routes, finite-data scope, and any relevant compact
+  theory-handoff compute report.
+- Prefer a compact task-specific module/dependency assembly over an omnibus
+  packet when it can be validated mechanically. Pin exact packet/module or
+  source identities when reproducibility matters.
+- “Prepare,” “draft,” or “package” means create or update handoff artifacts
   only. “Run,” “execute,” or “launch” means actually start a model or process,
   or execute a shell command, and requires an explicit user request.
-- A handoff may be a standalone prompt or a compact task prompt supplied with
-  an explicitly named current state packet. The complete material supplied to
-  GPT Pro must define the current symbols and problem, exact proved imports
-  with hypotheses, open claims, known false routes, finite-data scope, and
-  any relevant compact theory-handoff compute report. Do not attach operational
-  provenance or raw-artifact inventories unless the task is a reproduction or
-  audit. The handoff must not assume repository access, prior chat, or local
-  shorthand.
-- Prefer a compact task prompt plus the current canonical state packet when
-  that packet already supplies the needed context. Do not copy or edit the
-  canonical packet merely to package a handoff.
-- Do not create runner scripts, process logs, output placeholders, or detached
-  sessions for a direct prompt handoff.
+- Do not attach operational provenance or raw-artifact inventories unless the
+  task is a reproduction or audit. Do not create runner scripts, process logs,
+  output placeholders, or detached sessions for a direct prompt handoff.
 
 **`tnh-gen` (deprecated)**
 
@@ -322,14 +330,13 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
   Existing theorems may only be invoked under their proved hypotheses, while
   theory work may freely propose stronger statements or replacement
   architectures with new proof debts made explicit.
-- The complete theory-agent handoff—prompt alone or prompt plus its explicitly
-  named state packet—must be self-contained. Include current symbols and
-  problem definition, exact proved imports with hypotheses, open claims, known
-  false routes, finite-data scope, and the relevant compact theory-handoff
-  compute report. Raw paths, commands, hashes, logs, implementation details,
-  and audit history belong in a separate provenance companion and are omitted
-  unless the theory task concerns reproducibility. Do not assume the theory
-  agent can inspect the repository or reconstruct prior conversation.
+- Context requirements depend on the declared handoff mode above.
+  Repository-connected theory agents retrieve authoritative current sources
+  directly and should not rely on prior chat as the mathematical record.
+  Disconnected/API handoffs must be self-contained and dependency-closed.
+  Raw paths, commands, hashes, logs, implementation details, and audit history
+  belong in separate provenance unless the theory task concerns
+  reproducibility.
 - Keep computation agnostic.  A probe answers a stated structural question and
   reports exact definitions, domain, outputs, and counterexamples; its report
   must not choose the next proof route or infer program architecture.  Codex
