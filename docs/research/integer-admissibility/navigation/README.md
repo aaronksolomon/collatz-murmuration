@@ -23,6 +23,14 @@ it a primary home; results remain available to other groups under their proved
 hypotheses. Folder placement neither activates a dormant route nor retires its
 source mathematics.
 
+## Cross-agent coordination
+
+The [cross-agent coordination protocol](../coordination/README.md) governs
+substantial research rounds between the human maintainer, repository-connected
+theory agents, local Codex, and optional API agents. It uses the repository as
+the shared memory while leaving mathematical truth in the owning results/work
+files and current priorities in directions.
+
 ## Program direction and current records
 
 The [program direction pointer](../directions/integer-admissibility-directions.md)
