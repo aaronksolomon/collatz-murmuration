@@ -1,5 +1,12 @@
 # IA state packets
 
+Process status, 2026-09-21: routine packet maintenance/build/adoption is retired.
+The entries below preserve historical submission, draft and dependency identities.
+Use current authoritative source sections or task/reuse-triggered compacts under
+`docs/research/compact-theory-standard.md`; check review/source compatibility
+before reusing a packet selection. Historical build briefs do not reactivate work.
+
+
 Updated: 2026-09-15. Existing packet content and submitted identities are unchanged.
 
 ## Modular successor
@@ -16,15 +23,12 @@ summaries and separately maintained empirical packets.
 | SP15-SH | [Shared Foundations](../../shared-research/state-packets/navigation/README.md) |
 | SP15-SR | [Specialized Research](../../specialized-research/state-packets/navigation/README.md) |
 
-The four local families have compressed revision-03 review drafts; Shared
-Foundations remains SP15-SH-01. [Selection review](../planning/SP15-removal-candidates.md),
-[discussion audit](../provenance/SP15-discussion-audit.json), and
-[assembly checkpoint](../provenance/SP15-compressed-assemblies.json) record this pass.
-GC-R6a's finite illustration is excluded by user decision; DX adds GC-R6b/R7.
-Other exclusion candidates remain for review. Revisions 01/02 remain unchanged.
-[Expanded scope audit](../provenance/SP15-scope-audit-02.md) records the prior intake.
-No SP15 packet is adopted/current; SP14 and its deltas remain available while
-independent semantic review is pending.
+The family navigation above records exact historical revisions and dependency
+pins; do not infer a common revision number across families. The
+[selection review](../planning/SP15-removal-candidates.md),
+[discussion audit](../provenance/SP15-discussion-audit.json) and
+[assembly checkpoint](../provenance/SP15-compressed-assemblies.json) preserve
+past build scope. No SP15 draft is made reviewed, adopted or sent by retirement.
 
 ## Submitted baseline
 

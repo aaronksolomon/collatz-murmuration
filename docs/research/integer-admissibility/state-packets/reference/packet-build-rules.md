@@ -1,16 +1,15 @@
 # Compact theory, packet and prompt building rules
 
-Date: 2026-09-19. Status: accepted modular contract, including the user-approved
-compact-companion production and focused-prompt selection workflow.
-No new theory packet is drafted or declared current by this document.
+Status: historical packet-construction contract; routine production retired
+2026-09-21. Preserve the body for interpreting prior builds and review records.
 
-Maintainer update, 2026-09-21: routine packet production and maintenance are
-retired. The packet-family build/adoption provisions below are historical;
-preserve existing artifacts as scoped transitional sources. Mathematical
-fidelity, declared coverage, prerequisites and independent-review rules remain
-applicable to local compact theory and directly assembled API inputs under the
-[compact standard](../../../compact-theory-standard.md). Do not rebuild this
-collection merely to populate a new compact interface.
+For all new work use the [compact and selection standard](../../../compact-theory-standard.md),
+which now owns fidelity, declared coverage, prerequisite, limitation and independent
+review rules. Companions are task/reuse-triggered; connected readers can use
+source sections directly. The family builds, collection accounting, current-build
+labels and mandatory-companion language below describe historical workflow,
+not new obligations. Preserved packet selections require scope/review/source
+compatibility checks; none is promoted or sent by this notice.
 
 ## 0. Build compact theory at the source
 

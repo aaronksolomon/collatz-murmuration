@@ -1,8 +1,30 @@
-# Research Notes
+# Research navigation
 
-This directory holds the current written source of truth for the cycle-related
-research threads.  Notebooks remain research artifacts, but reusable formulas,
-named results, and status summaries should be reflected here.
+For current work, choose the authority you need and read only its relevant scope:
+
+| Need | Entry |
+|---|---|
+| Agent/process rules | [Root contract](../../AGENTS.md) and its task-specific guides |
+| Current IA research selection | [Stable direction pointer](integer-admissibility/directions/integer-admissibility-directions.md) |
+| IA workspace/source discovery | [Program navigation](integer-admissibility/navigation/README.md), then the owning workspace |
+| Cross-agent decisions and rounds | [Coordination](integer-admissibility/coordination/README.md) |
+| Exact theorem or empirical claim | Search [theory index](theory-result-index.md) or [empirical index](empirical-result-index.md) by ID; follow source |
+| Export/selection rules | [Compact standard](compact-theory-standard.md): direct source use; task/reuse-triggered companions |
+| Statement/promotion rules | [Results standard](results-file-standard.md) |
+| Literature imports | [Reference rules](references/README.md) |
+| Older notebook/theme context | [Thread map](thread-map.md), a historical survey |
+
+Results/proofs own mathematics; directions own selection; ledgers preserve
+chronology. New local work does not automatically revise the program direction.
+Do not load this entire catalog or the result index to onboard a narrow task.
+
+## Retained catalog — historical discovery
+
+The catalog below is preserved from before the September 21 workflow integration.
+Its status/priority language and old path-shaped text are historical, not competing
+current directions. Use the entry table above and resolve old paths through
+`tools/ia_layout.py --resolve OLD_PATH`. No open route is closed or demoted by
+this navigation clarification.
 
 ## Folder Structure
 

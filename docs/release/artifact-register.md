@@ -10,7 +10,7 @@ list.
 
 | Object | Version or revision | Public identifier | File identity | Status |
 |---|---|---|---|---|
-| Canonical manuscript source | `0.11.2` dated 2026-08-28 | — | `docs/research/integer-admissibility/manuscript-v5/manuscript-review.md` | Current local source |
+| Canonical manuscript source | `0.11.2` dated 2026-08-28 | — | `docs/research/integer-admissibility/manuscript-v5/source/manuscript-review.md` | Current local source |
 | Public paper repository/site | `0.11.2` dated 2026-08-28; commit `f6f21984dda3f81e11fbe58d2bb5f058f255e2b9` | `https://github.com/aaronksolomon/collatz-boundary` | PDF SHA-256 `d0f85af57613b27fc71a801036d305e1aa2e927e3fb0a1e253fbad5fbf446e81` | Corrected DOI synchronized and pushed to `main` |
 | Zenodo manuscript record | `0.11.2` candidate | Draft DOI: `10.5281/zenodo.22220729` | Verified replacement upload set under `output/zenodo/` | Ready for author upload and preview; not published |
 | arXiv record | Pending author action | Pending | Verified upload bundle exists locally | Submission candidate ready |

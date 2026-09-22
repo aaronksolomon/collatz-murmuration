@@ -13,7 +13,8 @@ Repository documents that rely on an external paper must provide:
 ## Workspace-Local Source Registers
 
 An active research workspace that uses external literature should maintain a
-`sources.md` file at the workspace root. It is the authoritative local
+`references/sources.md` file inside the workspace's references folder. Research
+workspace roots remain directory-only containers. It is the authoritative local
 bibliography and claim-locator map for that workspace.
 
 The local register must:

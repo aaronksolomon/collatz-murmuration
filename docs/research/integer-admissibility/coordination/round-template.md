@@ -1,82 +1,44 @@
-# IA coordination round NN — <short target>
+# Round <stable ID> — <target>
 
 Communication ID: YYYY-MM-DD-NN
 Created: YYYY-MM-DD HH:MM:SS ±HH:MM (America/Los_Angeles)
 From: <author / role>
 To: <recipient(s)>
-In reply to: <linked message, if applicable>
-Round ID: <stable round identifier; independent of daily communication sequence>
+In reply to: <message link, if applicable>
+Baseline: <commit; named local delta/unavailable evidence, if material>
+Round ID: <stable ID; independent of daily message number>
+Owner: <workspace; GPT theory owner; Codex integrator/owned paths>
+Program interface: <governing direction/node, when relevant>
 
-Status: proposed | active | returned | reviewed | parked
-Owner: <primary owning workspace>
-Program interface: <IA17 node or current successor>
+Delivery: proposed | active | returned
+Review: pending | reviewed | disputed (identify affected claim)
+Integration: not applicable | pending | <commit/source links>
+Disposition: continue | revise | park | audit | reconcile (authority reference)
+
+Use only applicable fields. Start updates with disposition, delta and next owner;
+use established IDs/symbols and source links, defining new shorthand once.
 
 ## Contract
 
-**Closure-facing target.**
-State the exact theorem, incompatibility, exclusion class or method boundary.
+- **Target / closure consequence:** exact question and what success would establish.
+- **Imports / mode:** connected source IDs + paths; or reviewed disconnected input
+  identity. State material unpublished deltas and unavailable evidence.
+- **Obstruction / novelty:** strongest known limit; what would add information.
+- **Authority / limits:** existing instruction reference, exact allowed work;
+  compute/API domains, calls/model/cost/time ceilings only if explicitly authorized.
+- **Branches:** discriminator → preserved payload → successor node or terminal
+  conclusion. Cover expected adverse/null/identity-only outcomes, not just success.
+- **Escalation:** precise scope/resource/scientific-choice boundary.
 
-**Closure consequence.**
-If the target succeeds exactly as stated, list the remaining implications
-between it and the intended positive-cycle exclusion.
+## Return and disposition
 
-**Required imports.**
-List only exact result/module IDs or authoritative source files needed for the
-round.
+- **Established / refuted / conditional:** exact claims and authoritative sources.
+- **Changed picture / debt:** only the new information and narrowest remaining gap.
+- **Evidence:** source receipt (baseline, direction/round, used IDs/paths, named
+  deltas, unavailable local evidence); links to preserved returns/compute manifest.
+- **Next:** action, owner, condition; at most three alternatives if a decision is needed.
+- **Decision:** maintainer/GPT disposition and scope; ordinary authorized continuation
+  needs no repeated approval. Keep review, adoption and delivery distinct.
 
-**Strongest known obstruction.**
-Name the current counterfamily, survivor, nonimplication or failed mechanism
-that the round must survive.
-
-**Authorized work.**
-State theory scope and any specifically authorized computation. New concrete
-probes outside this scope still require explicit authorization and the normal
-preregistration.
-
-**Adverse/null outcomes.**
-State what should be preserved if the favored theorem fails, aliases existing
-information, reconstructs the full object, or does not fire.
-
-## Agent returns
-
-Link the authoritative workspace records rather than copying full derivations.
-
-- Theory return:
-- Codex audit/integration:
-- Compute manifest/return, if any:
-- API/independent audits, if any:
-
-## Decision surface
-
-### Established
-
-Only audited findings, with links.
-
-### Refuted or limited
-
-Minimal counterexample, failed implication or exact scope boundary.
-
-### Changed picture
-
-What is genuinely different from the start of the round.
-
-### Narrowest remaining theorem debt
-
-One concise statement.
-
-### Proposed next targets
-
-At most three materially different options. For each state:
-
-- exact target;
-- closure consequence;
-- strongest expected adverse case;
-- whether theory, computation or both are needed.
-
-## Human disposition
-
-Decision: continue | revise | park | independent audit | strategy reconciliation
-
-Notes:
-
-Successor round or authoritative direction change:
+Full mathematics belongs in results/proofs; chronology in the owning ledger;
+operational detail and measured usage in the existing manifest/provenance.

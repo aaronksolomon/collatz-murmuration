@@ -1,10 +1,11 @@
-# IA Direction Sequence
+# IA direction sequence
 
-Current: [16.5 — Phase-minimal structure](ia-directions-16.5.md).
-The [stable pointer](integer-admissibility-directions.md) records selection
-and theory/compute status. All preceding epochs, including 16.4, are
-superseded and frozen. Their historical active headers do not advertise
-a second current strategy.
+The [stable pointer](integer-admissibility-directions.md) is the single authority
+for the selected epoch and its theory/compute status. Read it first; preceding
+epochs are frozen history, even where their original headers say active.
 
-The [phase/coarea proposal](ia-phase-coarea-proposal.md) is retained as
-reviewed context; 16.5 governs its adopted, narrowed emphasis.
+The [phase/coarea proposal](ia-phase-coarea-proposal.md) remains historical context
+for the 16.5 revision. Program selection is not inferred from filename order.
+
+The current [coordination protocol](../coordination/README.md) governs connected
+theory and packet retirement; historical epoch text does not reinstate old process.

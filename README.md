@@ -15,9 +15,9 @@ repository no longer maintains a global TODO; concrete implementation plans are 
 - `docs/`: notes, references, and archived research material.
 - `GraphViewer/`: legacy visualization experiment pending triage.
 
-See `docs/repository-materials.md` for how library code, experiments,
+See [repository materials](docs/repository-materials.md) for how library code, experiments,
 references, generated artifacts, and archived material are separated.
-See `docs/module-boundaries.md` for the current package-boundary map and split
+See [module boundaries](docs/module-boundaries.md) for the current package-boundary map and split
 targets.
 
 The outward manuscript, Zenodo, Lean, Palomar, and outreach sequence is
@@ -31,13 +31,15 @@ Install dependencies with `uv`:
 uv sync --dev
 ```
 
-Notebook, display, and plotting dependencies are optional:
+Notebook, display and plotting extras are available (see `pyproject.toml` for
+the actual dependency split):
 
 ```bash
 uv sync --dev --extra notebooks --extra display --extra viz
 ```
 
-Run the default test suite:
+Agents run affected test files only; the full suite requires an explicit user
+request. For that requested full run:
 
 ```bash
 uv run pytest
@@ -71,32 +73,23 @@ uv run python tools/notebook_inventory.py --format csv
 
 The current reviewed summary is committed at `docs/notebook-inventory.md`.
 
-## Research Notes
+## Research entry points
 
-`docs/research/README.md` is the indexed source of truth for all cycle-related
-research notes. `docs/research/thread-map.md` gives the high-level map of
-active and parked threads with current status summaries. `docs/research/priorities.md`
-is the epoch-independent pointer to the IA directions folder.
+- [Agent contract](AGENTS.md): short task router and preservation/authority rules.
+- [Research navigation](docs/research/README.md): discovery, not a duplicate strategy.
+- [IA program](docs/research/integer-admissibility/navigation/README.md) and
+  [stable direction pointer](docs/research/integer-admissibility/directions/integer-admissibility-directions.md):
+  current program selection; local directions may contain later accepted work.
+- [Coordination](docs/research/integer-admissibility/coordination/README.md):
+  maintainer/GPT/Codex decisions, source baselines and current exchanges.
+- [Theory index](docs/research/theory-result-index.md): search by result ID;
+  read the referenced source instead of loading the entire catalog.
+- [AB minimax](docs/research/ab-minimax/ab-minimax-proof.md) and
+  [cycle-bound source](docs/research/cycle-bounds/cycle-bounds-results.md):
+  established source libraries with their own exact scope.
 
-For the current integer-admissibility route, start with
-`docs/research/integer-admissibility/README.md`.  The canonical current
-directions are in
-`docs/research/integer-admissibility/integer-admissibility-directions.md`; the
-relocated ABC layer directions are in
-`docs/research/integer-admissibility/direct-exclusion/abc/abc-program-directions.md`.  The old
-general IAP directions file is preserved under
-`docs/research/integer-admissibility/archive/` after the July 2026 scope
-correction.
-
-Completed theorem notes: `docs/research/ab-minimax/ab-minimax-proof.md` (AB minimax),
-`docs/research/cycle-bounds/cycle-length-bound-proof.md` (finite cycle-length bound), and
-`docs/research/ab-minimax/ab-h2-large-row-deficit-proof.md` (Hamming-2 large-row deficit).
-Active IAP proof work lives in `docs/research/integer-admissibility/` — see
-`docs/research/integer-admissibility/README.md` for the folder index.
-The active floor-phase / carry ledgers remain
-`docs/research/integer-admissibility/floor-phase-work/floor-phase-selector-work.md`
-and
-`docs/research/integer-admissibility/floor-phase-work/terminal-carry-rigidity-proof-work.md`.
+Local raw data and logs in `working_data/` do not travel with Git. Tracked
+mathematical statements identify their evidence boundaries and certificate sources.
 
 ## Explainers
 
@@ -110,8 +103,9 @@ and
 
 ## Workflow
 
-This is a single-contributor research project. Use lightweight direct-to-main work; no release
-process, PR ceremony, or long-lived version branch workflow is required unless that changes later.
+Use lightweight direct-to-main integration under the [coordination protocol](docs/research/integer-admissibility/coordination/README.md);
+no PR ceremony is required. Manuscript/publication work follows the separate
+[release rules](docs/release/README.md) and manuscript submission gate.
 Simple `x.y` version numbers may be used as reference labels for research milestones.
 
 Before large rewrites:

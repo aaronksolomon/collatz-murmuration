@@ -55,6 +55,8 @@ Leave these imports alone until the corresponding module boundary is stable:
 - Prefer one notebook group at a time: cycles, parity ratios, sequence parity,
   symbolic cosets, trees, or partition layers.
 - Preserve outputs unless the notebook is explicitly in an output-cleanup pass.
+  New explainer notebooks may omit reproducible figure outputs at creation;
+  older explainer guidance is not authorization to strip existing outputs.
 - Convert copied helper functions into package code with tests before replacing
   notebook cells.
 - Keep notebook setup cells short: imports, data paths, and one or two local

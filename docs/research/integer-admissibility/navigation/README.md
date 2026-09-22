@@ -1,6 +1,6 @@
 # Integer admissibility
 
-Updated: 2026-09-15. Entry point for the IA research program.
+Updated: 2026-09-21. Entry point for the IA research program.
 
 IA studies the arithmetic and structural conditions under which Collatz cycle
 candidates can be integer-admissible. Research is organized by three closure
@@ -12,7 +12,7 @@ proofs and chronological work record.
 
 | Group | Main question | Where to begin |
 |---|---|---|
-| [Descent and completion](../descent-completion/navigation/README.md) | Can a hypothetical zero force a proper legal descendant, or can the exposed minimal parent required by completion be excluded? | [Local directions](../descent-completion/directions/DC-directions-01.md); legal carries, source existence and typed descent. |
+| [Descent and completion](../descent-completion/navigation/README.md) | Can a hypothetical zero force a proper legal descendant, or can the exposed minimal parent required by completion be excluded? | [Latest local directions](../descent-completion/directions/DC-directions-02.md); common-parent barriers. Program selection remains in the IA pointer below. |
 | [Direct exclusion](../direct-exclusion/navigation/README.md) | Can zero-necessary arithmetic or geometric restrictions reject a legal class without constructing another zero? | [Portfolio direction](../direct-exclusion/directions/direct-exclusion-directions.md); [preimage cover](../direct-exclusion/preimage-cover/navigation/README.md) and [geometric complexity](../direct-exclusion/geometric-complexity/navigation/README.md), alongside the retained specialist libraries. |
 | [Certificates and method limits](../certificate-closure/navigation/README.md) | Can sound rejection certificates cover every required candidate under an explicit observation model, and what limits does that model impose? | [Local directions](../certificate-closure/directions/CC-directions-01.md); target-sensitive observations, incidence, partitions and decision versus reconstruction. |
 | [Shared research](../shared-research/navigation/README.md) | Which structures, laboratories and separately typed domains support work across the thrusts? | [Tractable row atlas](../shared-research/tractable-row-atlas/navigation/README.md), resonant structures, scale questions, signed domains and shared bound proofs. |
@@ -34,8 +34,9 @@ files and current priorities in directions.
 ## Program direction and current records
 
 The [program direction pointer](../directions/integer-admissibility-directions.md)
-selects **[Direction 17 — Closure-Thrust Portfolio](../directions/ia-directions-17.md)**.
-Its embedded continuity audit retains every open research area from 16.5.
+selects the active epoch and is the authority for program selection.
+The selected direction contains its continuity audit; local revisions below do
+not silently change that selection.
 Read that direction for program-level interfaces and selection, then the
 relevant group and workspace directions for their detailed local contracts.
 
@@ -56,9 +57,11 @@ has become program direction.
 - [Canonical symbols](../reference/ia-canonical-symbol-glossary.md),
   [concept map](../reference/ia-canonical-concept-map.md) and
   [structural heuristics](../reference/ia-structural-heuristics.md).
-- [State-packet navigation](../state-packets/navigation/README.md): submitted
+- [Compact/selection standard](../../compact-theory-standard.md): read source
+  sections directly; create reviewed compacts only for task/reuse needs.
+- [Preserved state-packet navigation](../state-packets/navigation/README.md): submitted
   Packet 14 and Delta 02, prepared additive Delta 03, and the modular pilot
-  selections. Packets preserve their stated scope and submission identities;
+  selections. Routine packet maintenance is retired. Packets preserve their stated scope and submission identities;
   they do not automatically include later ledger work.
 - [Canonical consolidation](../canonical-results-consolidation/navigation/README.md)
   for the shared proof-library crosswalks and provenance.

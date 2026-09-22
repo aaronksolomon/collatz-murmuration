@@ -329,19 +329,15 @@ Surrogates require typed legal transfer; runtime, parameter growth and
 mathematical complexity are distinct. Reconstruction defeats claimed lossiness,
 not the possibility of analytic full-information theorems.
 
-Packet 14 and Delta 02 retain their submitted identities; additive Delta 03
-and the narrow shared/D/X pilot selections retain their documented scopes.
-Use the [packet navigation](../state-packets/navigation/README.md) and attach
-exact later source statements needed by a task. IA 17 does not claim these
-packets include S98–S126, DX or GC advances in full. No packet is rewritten
-merely to mirror the epoch. Maintain compact theorem companions at result
-production, compose packets from those interfaces, and select pertinent theory
-for each focused prompt under the
-[packet and prompt rules](../state-packets/reference/packet-build-rules.md).
-Independently review compact statements for source fidelity and the final
-prompt for correctness, relevance, compactness and self-containment. Supply
-definitions, precise imports, open targets, pertinent false routes and finite
-scope; derivations and whole-packet attachments require a task-specific reason.
+Process reconciliation, 2026-09-21: use the
+[coordination protocol](../coordination/README.md) and
+[compact/selection standard](../../compact-theory-standard.md). Connected theory
+reads authoritative sections or useful reviewed compacts directly; companions are
+task/reuse-triggered. Routine packet maintenance is retired. Packet 14/deltas
+and modular drafts preserve their original identities and may supply checked,
+scoped fallback selections; they do not implicitly contain later work. Disconnected
+inputs require selected definitions/imports, pertinent limitations/finite scope
+and independent assembly review. This updates process only, not IA17's portfolio.
 The research-investment test in §1.1 governs theory requests as well as probes.
 
 [Compute selection](../compute-directions/README.md): no new IA17 companion

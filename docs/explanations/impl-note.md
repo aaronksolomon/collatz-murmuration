@@ -57,8 +57,11 @@ context makes their meaning clear.
    `print` dumps in final cells.
 
 5. **Notebook size discipline.** Keep computation cells short. If a function is more than
-   ~15 lines of body, it belongs in the external module. Output cells (Bokeh figures) are
-   cleared before committing; figures regenerate on run.
+   ~15 lines of body, it belongs in the external module. For new explainer notebooks,
+   reproducible Bokeh figure outputs may be omitted
+   at creation. Preserve existing outputs unless an output-cleanup pass is
+   explicitly authorized; regenerate figures from saved data without silently
+   launching new research.
 
 ---
 

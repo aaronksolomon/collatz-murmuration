@@ -1,5 +1,12 @@
 # Specialized Research state packets
 
+Process status, 2026-09-21: routine packet maintenance/build/adoption is retired.
+The entries below preserve historical submission, draft and dependency identities.
+Use current authoritative source sections or task/reuse-triggered compacts under
+`docs/research/compact-theory-standard.md`; check review/source compatibility
+before reusing a packet selection. Historical build briefs do not reactivate work.
+
+
 Date: 2026-09-15. Status: compressed mathematical review draft; no adopted release.
 
 - [SP15-SR-03 draft](../drafts/SP15-SR-03.md)

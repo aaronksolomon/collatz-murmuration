@@ -1,5 +1,12 @@
 # Shared Foundations state packets
 
+Process status, 2026-09-21: routine packet maintenance/build/adoption is retired.
+The entries below preserve historical submission, draft and dependency identities.
+Use current authoritative source sections or task/reuse-triggered compacts under
+`docs/research/compact-theory-standard.md`; check review/source compatibility
+before reusing a packet selection. Historical build briefs do not reactivate work.
+
+
 Date: 2026-09-18. Status: compressed foundations draft available for review.
 
 Theory family: **SP15-SH**. `SP15-SH-02` is a standalone compression draft;

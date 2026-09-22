@@ -24,7 +24,7 @@ by their existing source files.
 ## 2. Current baseline
 
 - The local manuscript source is
-  `docs/research/integer-admissibility/manuscript-v5/manuscript-review.md`.
+  `docs/research/integer-admissibility/manuscript-v5/source/manuscript-review.md`.
 - `release.json` records manuscript version `0.11.2`, dated 2026-08-28.
 - The v5 workspace describes the arXiv bundle as machine verified and awaiting
   author upload/signoff.
@@ -34,8 +34,9 @@ by their existing source files.
   spine, including 10 core results.
 - Canonical symbols, consolidated results, state packets, exact computation,
   and manuscript-specific theorem inventories already exist.
-- No Zenodo identity, Lean project, or Palomar registration is yet recorded in
-  this repository.
+- Consult the [artifact register](artifact-register.md) for recorded Zenodo,
+  Lean and Palomar identities/status. A reserved DOI is not a published deposit;
+  verify external state as part of an actual release task.
 
 The first public site release means Zenodo will be the durable archival record
 for the current manuscript, not its first public appearance. That chronology

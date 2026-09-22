@@ -1,326 +1,195 @@
-# IA cross-agent research coordination
+# IA cross-agent coordination
 
-Status: active collaboration protocol. This file governs communication flow,
-not mathematical truth or program direction.
+Status: adopted process, 2026-09-21. Maintainer and GPT jointly lead theory;
+Codex owns canonical integration and execution. This channel records contracts,
+consequential decisions and returns; mathematics remains in results/proofs,
+chronology in work ledgers, selection in directions, and raw evidence in
+`working_data/`. It creates no global queue or second theorem authority.
 
-Shared baseline update: [September 21 worktree publication](2026-09-21-worktree-sync.md)
-records the newly synchronized theory/code, focused validation, one pre-existing
-manuscript preservation mismatch, and the remaining local-only evidence boundary.
+## Current exchange
 
-## Open workflow review
-
-- [GPT review 01](2026-09-21-01-gpt-review-suggestions.md) and
-  [Codex response](2026-09-21-02-codex-review.md) — workflow refinements and
-  proposed theory pilots; awaiting maintainer/GPT disposition, with no round
-  activated.
-- [Collaboration review 01: Codex → GPT](2026-09-21-codex-to-gpt.md) —
-  maintainer's clarified theory/operations lanes, synchronization findings,
-  and a [follow-on proposal](../planning/2026-09-21-collaboration-proposal.md)
-  for GPT review. Detailed mechanisms are proposed, not adopted amendments.
-  Next action: GPT responds via the maintainer or an isolated proposal branch;
-  Codex integrates the agreed disposition.
-
-Maintainer clarification, 2026-09-21: the maintainer and GPT jointly lead theory
-and directions. The maintainer reviews high-level findings with GPT in chat and
-leads broader scope, intuitive reframing and highest-level direction; GPT leads
-technical mathematics and critically develops proposed targets. Codex owns
-repository changes, execution and implementation. Routine state-packet
-maintenance is to stop in favor of local compact theory plus the theory index,
-with direct compact-based API inputs and preserved packet fallback during
-transition. The linked proposal specifies rollout and synchronization for review;
-these instructions do not authorize a research run or deletion of packet history.
-
-## Purpose
-
-Use the repository as the shared memory and communications bus for substantial
-integer-admissibility research rounds involving the human maintainer, a
-repository-connected theory agent, local Codex agents, and optional API theory
-or audit agents.
-
-The default unit of collaboration is a **research round**, not a sequence of
-small conversational turns. A round has one bounded closure-facing target,
-does significant work, preserves exact outcomes in the owning workspace, and
-returns a compact decision surface for human review.
-
-This protocol does not create a global research queue. Current mathematical
-priorities and open interfaces remain authoritative only in the active IA
-directions and constituent workspace directions.
-
-## Sources of truth
-
-Coordination records do not duplicate the mathematical record.
-
-- Proved or conditional mathematics belongs in the owning results/proof files.
-- Chronological research development belongs in the owning work ledger.
-- Probe data, logs and operational manifests remain under the owning
-  working_data path.
-- Current research selection belongs in directions.
-- State packets remain reviewed handoff artifacts and reproducible mathematical
-  snapshots.
-- The coordination folder records assignments, cross-agent handoffs,
-  round-level synthesis, human review questions and the resulting disposition.
-
-A coordination note may summarize a finding in a few lines, but it must link to
-the authoritative source rather than become a parallel theorem statement.
+- [GPT review](2026-09-21-01-gpt-review-suggestions.md) and
+  [Codex refinements](2026-09-21-02-codex-review.md): accepted by the maintainer,
+  including task/reuse-triggered compact companions.
+- [CE-01 pilot return](2026-09-21-03-first-edit-return.md): theory returned;
+  mathematical review/integration pending. The proposed finite check requires
+  its normal authorization/preregistration; no run is activated by this pointer.
+- [Process integration receipt](2026-09-21-04-process-adopted.md): adopted rules
+  and validation; process integration does not certify the pilot mathematics.
+- [Collaboration proposal](../planning/2026-09-21-collaboration-proposal.md) and
+  [original workflow audit](../planning/2026-09-19-workflow-proposal.md) preserve
+  the design rationale. This protocol and the linked task standards govern now.
+- [Shared baseline publication](2026-09-21-worktree-sync.md) records synchronized
+  theory/code and the local-only evidence boundary; baseline commits in later
+  messages identify subsequent revisions.
 
 ## Participants and default roles
 
-| Actor | Primary role | Default boundary |
-|---|---|---|
-| Human maintainer | Joint theory leadership: review high-level results with GPT in chat, contribute intuition and conceptual connections, propose targets/shifts, lead broader scope and highest-level direction; authorize computation | Need not verify every proof step, assemble model context or inspect routine implementation detail |
-| Repository-connected theory agent | Joint theory leadership: technical mathematics, precise target formulation, synthesis, theorem invention, adversarial critique and critical assessment of intuitive proposals | Works within maintainer-led scope; retrieves exact sources and distinguishes hypotheses from proved claims |
-| Local Codex | Repository audit, exact source reconciliation, implementation, symbolic checks, focused probes, tests, integration and provenance | Does not silently replace user/theory strategy with an autonomous research program |
-| API theory/audit agents | Cheap parallel scouting, independent attacks, proof criticism, extraction and bounded lemma work | Receive compiled task-specific context; no canonical repository mutation by default |
+| Actor | Authority and contribution |
+|---|---|
+| Maintainer | Joint theory leadership: broad scope, highest-level direction, intuition, connections and targets; resource permissions and final override. Reviews substantial findings with GPT in chat. |
+| Connected GPT | Joint theory leadership: technical mathematics, exact hypotheses, proof architecture, adversarial assessment and synthesis within agreed scope. Critically tests intuitive proposals. |
+| Codex agents | Source/scope verification, repository integrity, implementation, focused tests, authorized execution, provenance and canonical integration. |
+| API theory/audit agents | Assigned bounded lemma, alternative attack or independent review; no independent program, repository-write or execution authority. |
 
-The same model may occupy more than one role at different times. The role and
-evidence contract matter more than the model identity.
+Neither agreement nor role authority makes an unsupported claim proved. Codex
+may block affected promotion for a concrete evidence/hypothesis conflict, not
+scientific taste. Return the smallest issue to GPT; integrate unaffected accepted
+content. The maintainer need not referee every proof step. Route material changes
+of scope, direction, resources or unresolved priorities to maintainer/GPT chat.
 
-High-level theory review should occur naturally in maintainer–GPT chat. Either
-may originate a target; GPT translates intuition into precise claims, checks
-assumptions and identifies proof debts. Record consequential target or direction
-decisions once in coordination, distinguishing exploration from adoption.
-This shared leadership adds no mandatory signoff for every intermediate finding.
+## Canonical writes and synchronization
+
+GPT may create **new** dated/sequential files in this coordination folder directly
+on `main`. It does not edit published messages, shared round records, AGENTS,
+canonical results/directions, navigation or code. Supply other proposed changes
+in a new message or an isolated branch with baseline, owned paths and scope.
+Codex integrates those changes; one Codex integrator performs Git mutations in
+a shared checkout. No PR ceremony is required.
+
+Before integration, fetch and inspect incoming paths and instructions, compare
+with the named baseline and preserve dirty/untracked work. Prefer fast-forward
+when possible. On divergence, preserve both histories and reconcile the bounded
+diff; mathematical conflicts return to GPT. Do not select “ours/theirs” blindly.
+Fetch before pushing; normal non-force pushes detect concurrent advances. Inspect
+and integrate an advance rather than overwrite it. Report delivered commit and
+relevant artifact paths. Coordination is not a distributed lock.
 
 ## Repository-connected and disconnected theory modes
 
-### Connected-repository mode
+Connected assignments provide the target, baseline, relevant source/result IDs
+and requested deliverable. GPT reads authoritative sections directly and expands
+to proofs or method limits when needed. Compact companions are optional when
+useful for the task/reuse; follow the
+[compact and selection standard](../../compact-theory-standard.md).
+No full packet or copied self-contained prompt is needed for connected retrieval.
 
-When the active theory interface has authenticated access to this repository,
-the task prompt should normally identify:
+A substantial connected return needs one source receipt:
 
-1. the closure-facing question or direction node;
-2. the desired type of theory push or audit;
-3. any especially relevant source or recent outcome; and
-4. the requested deliverable.
+- baseline commit and active direction/round identifier;
+- exact result IDs and authoritative paths actually used;
+- named unpublished delta, if supplied;
+- material local-only evidence that was unavailable.
 
-The theory agent then retrieves the exact current sources itself. Do **not**
-repackage a full self-contained state packet merely to reproduce material that
-the connected agent can read directly.
+No per-file read receipt, repeated hash inventory or full-context manifest unless
+reproduction/audit is the task. Git access does not reveal ignored logs, local
+runtime artifacts or prior chat. A stale connector must name its visible revision
+and use an explicit supplied delta/fallback rather than silently mixing states.
 
-A frozen packet or compiled context is still appropriate when the task requires
-a reproducible checkpoint, independent review against fixed bytes, a public
-handoff, or an audit of a particular historical state.
+Disconnected/API inputs are dependency-closed selections of authoritative source
+sections or reviewed compacts, with the final independent assembly review required
+by the compact standard. Supply exact definitions, hypotheses, open claims,
+pertinent false routes and finite-data boundaries. Stable shared definitions may
+be reused across calls; paths or local shorthand alone do not supply them.
 
-### Disconnected/API mode
-
-An agent without repository access receives a self-contained, dependency-closed
-context. Prefer deterministic theorem/module selection over free-form summary.
-Pin exact source identities or hashes when reproducibility matters.
-
-Fixed foundations should be reused across parallel calls. Parallelize distinct
-mathematical attacks rather than repeatedly paying different agents to discover
-the same project state.
+Routine state-packet maintenance is retired. Existing packets retain frozen/sent
+identities and may supply checked selections; drafts are not made reviewed by
+age or availability. Never regenerate a family just to start a task. A frozen
+assembly remains appropriate for an actual send or reproducibility checkpoint.
 
 ## Research-round lifecycle
 
-~~~mermaid
-flowchart LR
-    U1[Human target review] --> C[Round contract]
-    C --> T[Theory work]
-    T --> X[Codex audit / implementation]
-    X --> P[Authorized compute or parallel scouts]
-    P --> S[Theory synthesis]
-    S --> U2[Human review and disposition]
-    U2 -->|continue or revise| C
-    U2 -->|adopt major change| R[Explicit strategy reconciliation]
-    U2 -->|park or refute| E[Preserve scoped outcome]
-~~~
+Use a bounded closure-facing target with substantial work between human
+checkpoints. A small task can use an existing ledger or short exchange without
+creating another round file. For substantial rounds use [the template](round-template.md).
 
-Not every round needs every middle phase. Pure theory can move directly from
-theory work to audit and synthesis; a computation-first round can omit an
-initial theory expansion. What should remain stable is the round contract and
-the human review checkpoint.
+1. **Frame:** target, closure consequence, baseline/imports, strongest obstruction,
+   theory owner, Codex integrator and exact permitted work. A scoped method limit
+   can be valuable even without immediate cycle exclusion.
+2. **Authorize:** record existing authorization and any explicit compute/API
+   limits. No new approval for continuations or predeclared branches already
+   covered; a general theory target is not a concrete-run authorization.
+3. **Work:** develop proofs, weaken claims, check overlap and attack alternatives
+   inside scope. Branch at genuine discriminators with preserved payload and
+   named successor/terminal conclusion; follow the
+   [research rules](../../../workflow/research.md).
+4. **Integrate:** Codex compares input baseline, current sources and returned
+   claims; checks domains, dependencies, novelty and proof versus finite evidence;
+   promotes under the [results standard](../../results-file-standard.md).
+5. **Synthesize:** GPT explains established findings, refuted/limited claims,
+   changed picture, narrowest remaining debt and at most three useful successors.
+6. **Disposition:** continue within scope, revise, park, audit, or request strategy
+   reconciliation. Record consequential maintainer/GPT decisions once with scope
+   and attribution. Substantial findings return to chat for theory discussion
+   even when no additional permission is required.
 
-### 1. Target framing
+For expected adverse/null outcomes, preserve the exact counterexample,
+counterfamily, free mode, bound or proof debt that makes the next action possible.
+A pause or “new idea needed” alone is not a productive successor. An unforeseen
+outcome pauses dependent compute until the strategy is reconciled. Ordinary
+returns do not automatically rewrite canonical directions or high-level summaries.
 
-A candidate round should answer:
+## Execution, API allocation and stop rules
 
-- What exact closure-facing statement or incompatibility is being pursued?
-- If it succeeds exactly as stated, what remains between it and positive-cycle
-  exclusion?
-- What is the strongest known obstruction or counterfamily?
-- What existing theorem dependencies are actually required?
-- What adverse or null outcome would still teach us something durable?
+Follow the [computation contract](../../../workflow/computation.md). Every concrete
+research run requires explicit user authorization and local preregistration;
+existing authorization can cover named runs/conditional branches within limits.
+Preparation, review, adoption and external delivery are distinct. `tnh-gen` is
+dormant unless explicitly reactivated for the named task; if reactivated use
+`../tnh-scholar/.venv/bin/tnh-gen`, confirm current model/settings, and apply
+streaming/detachment rules. A direct GPT prompt request creates only a dated
+workspace `prompts/` artifact, not scripts, logs, placeholders or sessions.
 
-Prefer targets one or two serious implications from exclusion over structurally
-interesting statements with several independent coverage debts.
+Every API assignment should distinguish outcomes that change the next action,
+claim status or theorem question. Independent validation can be worthwhile
+without changing the question. Use asymmetric attacks; do not pay multiple agents
+to reconstruct identical context. Model choice follows the mathematical role and
+authorized settings, accounting for review cost; no mandatory cheap-model stage.
+Stop/reframe when returns repeatedly collapse to the same identity, counterfamily
+or debt. Finite success does not authorize a larger numerical search.
 
-### 2. Human activation
+## Compact communication
 
-The human maintainer reviews or edits the target before a substantial round is
-activated. One approval may authorize a whole declared theory round and any
-specifically listed computations. New concrete probes outside that declared
-scope still require the existing explicit authorization and preregistration
-rules.
+Lead with **disposition → delta → next action/owner**. Omit fields that add no
+information. Use short bullets, exact source IDs and links instead of repeating
+background, theorem statements, operational inventories or prior messages.
+A return may be longer when its new mathematics or decision needs it.
 
-The point is not frequent permission checking. It is to spend human attention
-at the places where the research objective or computational commitment changes.
+Prefer established workspace acronyms (IA, DC, DX, CC, RR, TRA), source result IDs,
+canonical symbols and precise expressions such as `A ⇒ B under H`. Use the
+[canonical symbol glossary](../reference/ia-canonical-symbol-glossary.md) for
+mathematics. Keep equations, hypotheses and status together; compression must
+not turn conditional or finite evidence into an unconditional claim.
 
-### 3. Significant agent work
+Small shared communication vocabulary:
 
-Agents should normally work long enough to return a meaningful mathematical
-unit rather than surface every intermediate thought.
+| Label | Meaning |
+|---|---|
+| `ACK` | Received/understood; does not mean approved, proved or authorized. |
+| `Δ` | Change relative to the named baseline/message. |
+| `src` | Exact source IDs/paths actually used. |
+| `dep` | Required dependency/premise. |
+| `next` | Next action, owner and condition when applicable. |
 
-A theory round should attempt several things internally when useful:
-
-- prove the target or a useful weakening;
-- search for a counterfamily;
-- test whether the proposed mechanism aliases an existing identity;
-- isolate the minimum genuinely zero-sensitive hypothesis;
-- compare the theorem's closure consequence with alternative formulations.
-
-Parallel agents should receive deliberately different assignments. Five
-independent copies of the same open-ended prompt are usually less useful than
-five asymmetric attacks on one precise frontier.
-
-### 4. Codex audit and integration
-
-Codex checks returned mathematics against current repository scope before
-promotion:
-
-- notation and domains;
-- exact theorem dependencies and hypotheses;
-- overlap with existing results;
-- hidden use of an unproved implication;
-- finite evidence versus theorem claims;
-- whether a proposed computation actually discriminates branches.
-
-Accepted mathematics is recorded in the owning workspace using the existing
-results/work/proof rules. Rejected claims preserve the minimal counterexample
-or failed implication when it is program-relevant.
-
-### 5. Computation and API scouting
-
-Use computation to discriminate a precise structural question, not as a generic
-search for patterns. Use API agents similarly.
-
-For an expensive candidate theorem, the preferred funnel is:
-
-1. deterministic context/dependency compilation;
-2. cheap falsification and alias checks;
-3. diverse bounded attacks;
-4. high-capability synthesis;
-5. exact Codex implementation or symbolic check when needed;
-6. fresh adversarial proof audit.
-
-Do not automatically continue agent-to-agent loops merely because a new
-question was generated. Continuation should preserve a short credible route to
-cycle exclusion or establish a valuable scoped method boundary.
-
-### 6. Round synthesis for human review
-
-The human-facing return should be compact enough to review without reading all
-agent transcripts. It should contain:
-
-- **Established:** what survived audit, with authoritative links.
-- **Refuted/limited:** what failed and the strongest witness or reason.
-- **Changed picture:** what is genuinely different from the start of the round.
-- **Remaining theorem debt:** the narrowest unresolved implication.
-- **Proposed targets:** at most three materially different next moves, each with
-  its closure consequence and expected adverse case.
-- **Decision requested:** continue, revise, park, or reconcile strategy.
-
-Detailed derivations remain in the owning workspace. The synthesis is a
-decision surface, not a substitute for the record.
-
-### 7. Human disposition
-
-The maintainer can:
-
-- **continue** the same target with a sharper next round;
-- **revise** the target or assumptions;
-- **park** the route while preserving its established exports;
-- **adopt** a substantial architectural change through an explicit strategy
-  reconciliation; or
-- request another independent audit before deciding.
-
-Ordinary round findings do not modify canonical IA directions merely because
-an agent recommends doing so.
+Use these only when shorter and clear; no mandatory encoded message format.
+Define a new abbreviation once at first use, or link its existing local definition.
+Do not invent aliases for stable result codes or overload reserved math symbols.
+A disconnected recipient receives the definitions it needs. These are optional
+communication labels, not theorem-status labels. Never abbreviate away an unresolved
+hypothesis, domain, authorization limit or decision. Add shared terms only after
+repeated use shows value; avoid another large glossary or a separate rolling
+thread summary. Character savings are not automatically token savings.
 
 ## Round records
 
-Use a compact file in this folder only when cross-agent coordination itself
-needs a durable record. Name new round records and other communications using
-the convention below. A round's stable identifier is separate from a message's
-daily sequence; replies can reference the same round without sharing a filename.
-
-A round record is not the complete research ledger. It contains the contract,
-links to authoritative returns, the compact decision surface, and the human
-disposition. Use round-template.md.
-
-For work contained entirely inside one existing workspace, its ordinary work
-ledger may be sufficient and no coordination round file is required.
+A round record holds its contract, links to returns, decision and disposition;
+the owning work ledger remains the complete persistent research history.
+Round identity is separate from daily communication sequence. Keep delivery,
+review, integration and continuation state distinct without adding a parallel
+state registry. Reuse unchanged source reviews and record only affected deltas.
 
 ### Communication names and timestamps
 
-Adopted by the maintainer on 2026-09-21; see the
-[adoption notice](2026-09-21-00-comms-naming.md).
+- New communications: `YYYY-MM-DD-NN-short-topic.md`; README/templates exempt.
+- Date: `America/Los_Angeles`; shared daily sequence across authors, starting `00`,
+  then `01`, etc. At least two digits; continue `100` without wrapping.
+- Check shared repository and pending local messages; choose above that day's
+  maximum. Branch numbers are provisional. Codex resolves collisions by renumbering
+  unpublished incoming files/links; published names remain stable. No counter file.
+- Header: communication ID, author, recipient, full creation timestamp including
+  UTC offset/timezone, e.g. `2026-09-21 18:09:22 -07:00 (America/Los_Angeles)`.
+  Link the preceding message for replies; include baseline for substantial returns.
+- Keep creation time/filename stable. Timestamp substantive additions. Preserve
+  existing unnumbered filenames; they consume no sequence numbers.
 
-- Name new communications `YYYY-MM-DD-NN-short-topic.md`, for example
-  `2026-09-21-00-comms-naming.md`. This covers requests, replies, decisions,
-  receipts and round records; navigation and reusable templates are exempt.
-- Use the local calendar date in `America/Los_Angeles`. Share one sequence
-  across all authors in this folder each day, starting at `00`, then `01`,
-  `02`, and so on. Use at least two digits; continue to `100` without wrapping.
-- Check the current shared repository and pending local communications, then
-  take the next unused integer above that day's maximum. Codex checks for
-  collisions at integration; a proposed number on an unmerged branch is
-  provisional. Renumber an unpublished incoming file and its links if needed,
-  preserving already published names. No separate counter file is needed.
-- At the head of each communication include its ID (`YYYY-MM-DD-NN`), author,
-  recipient and full creation timestamp with UTC offset and timezone, e.g.
-  `2026-09-21 18:09:22 -07:00 (America/Los_Angeles)`. Seconds belong in this
-  header, not the filename. For a reply, link the preceding message.
-- Keep the filename and creation timestamp stable after publication; label
-  substantive later additions with their own local timestamp. Preserve
-  existing unnumbered filenames; they do not consume daily sequence numbers.
-
-## Context economy
-
-The repository is the long-term memory. Prompts should normally identify a
-proof obligation rather than reproduce the repository.
-
-For connected theory work:
-
-- retrieve only the current direction, exact dependencies, relevant
-  counterexamples and latest material controls;
-- expand outward only when the mathematics requires it;
-- prefer authoritative result files over historical ledgers for established
-  claims;
-- use work ledgers to recover development context or recent unpromoted outcomes.
-
-For disconnected agents:
-
-- compile a minimal dependency-closed context;
-- keep foundational prefixes stable for caching;
-- omit operational provenance unless the task is reproducibility or audit;
-- avoid large omnibus packets when only one module is needed.
-
-## Closure-value gate
-
-Before escalating a candidate to expensive reasoning, ask:
-
-> If this theorem were proved exactly as stated, what remaining unproved arrows
-> separate it from exclusion of the intended hypothetical positive cycle?
-
-A modest lemma that connects directly into an established contradiction can
-deserve more resources than a stronger-looking structural theorem with several
-independent inclusion or transfer debts.
-
-This gate is a research-allocation heuristic, not a theorem-status label or a
-ranking of mathematical value.
-
-## Communication principle
-
-Agents should do substantial work between human checkpoints. The human
-maintainer should normally see a small number of well-developed findings,
-counterarguments and proposed targets rather than a stream of micro-decisions.
-
-The preferred loop is therefore:
-
-**human target selection → substantial agent round → repository audit and
-integration → compact synthesis → human feedback → next round.**
-
-That preserves human mathematical judgment at the strategic level while using
-agents for the expensive search, falsification, computation and bookkeeping
-between review points.
+[Original naming adoption](2026-09-21-00-comms-naming.md).

@@ -5,7 +5,17 @@ tools, and research notes. The detailed notebook-by-notebook triage remains in
 `../notebook-theme-map.md`; this note records the durable themes that should
 guide documentation and extraction work.
 
-## IA Obstruction Program — Current Active Synthesis
+## Current entry
+
+For current IA selection use the [stable direction pointer](integer-admissibility/directions/integer-admissibility-directions.md)
+and [program navigation](integer-admissibility/navigation/README.md). Search the
+[theory index](theory-result-index.md) for authoritative sources by result ID.
+
+The survey below is preserved historical context. “Active,” “current,” priorities
+and suggested next steps describe the surveyed era, not today's adopted program.
+This clarification does not close or demote any retained research route.
+
+## IA Obstruction Program — Historical Direction 07 Synthesis
 
 On the strip $0<z=n-u<u$, $D=2^n-3^u>1$, Direction 07 organizes every
 positive gcd branch as one full-$D$ weighted order-ideal problem. The coprime

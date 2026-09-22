@@ -426,3 +426,20 @@ This is a workflow review, not a request to start a new theory campaign, execute
 code, or rewrite canonical directions. Codex will integrate agreed process
 changes after the maintainer/GPT review disposition. No independent review of
 this follow-on proposal is claimed yet; the requested GPT review is the next step.
+
+
+## Adopted process integration — 2026-09-21
+
+The maintainer accepted the GPT/Codex refinements and requested process integration
+while GPT conducts the first theory pilot. Current rules now live in the short
+[root contract](../../../../AGENTS.md), its task-specific workflow guides,
+[coordination](../coordination/README.md), and
+[compact/selection standard](../../compact-theory-standard.md). Companions are
+task/reuse-triggered; source sections may be read directly. Packet maintenance is
+retired. Compact communication uses established IDs, abbreviations and canonical
+symbols with explicit definitions where needed.
+
+The [implementation record](2026-09-21-process-integration.md) maps the earlier
+rules and audit findings to their owners and identifies deferred engineering.
+The proposal body above remains the dated design record; its old pending wording,
+publication inventory and mandatory packet/companion assumptions are historical.
