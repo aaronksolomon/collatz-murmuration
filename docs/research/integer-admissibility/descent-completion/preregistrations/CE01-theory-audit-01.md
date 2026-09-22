@@ -36,3 +36,16 @@ promoted S128 consequence needed to assess CE-d's final scope.
   proof debt; do not promote the affected claim. Unaffected claims proceed.
 - **Tool/model failure:** preserve status/logs and diagnose the workflow; do not
   treat absence of a review as mathematical evidence.
+
+## Execution addendum — bounded recovery
+
+Attempt 01 used the registered `gpt-5.5` model at medium reasoning and reached
+the provider successfully, but exhausted the 12,000 completion-token allowance
+without emitting answer text. `tnh-gen` terminated with
+`EMPTY_CONTENT_WITH_TOKENS`; this is a tool/model outcome and supplies no
+mathematical review.
+
+One recovery invocation keeps the same input, model and reasoning level while
+raising the completion allowance to 32,000 tokens. The effective total spend
+ceiling remains USD 1.50. The recovery uses a new local run directory and may
+not overwrite attempt 01. No further retry follows another empty response.
