@@ -49,3 +49,8 @@ One recovery invocation keeps the same input, model and reasoning level while
 raising the completion allowance to 32,000 tokens. The effective total spend
 ceiling remains USD 1.50. The recovery uses a new local run directory and may
 not overwrite attempt 01. No further retry follows another empty response.
+
+**Approval status:** proposed, not launched. Automatic approval review rejected
+the expanded recovery because the maintainer had explicitly selected the
+12,000-token run but had not explicitly approved a second paid transmission at
+32,000 completion tokens. The recovery requires that explicit approval.
