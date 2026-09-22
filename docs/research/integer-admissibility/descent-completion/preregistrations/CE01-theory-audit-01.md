@@ -1,0 +1,38 @@
+# CE-01 independent theory audit 01
+
+Date: 2026-09-21. Status: authorized; prepared for launch.
+
+## Question and fixed input
+
+Independently audit CE-a–CE-d from the connected-GPT CE-01 return against a
+dependency-closed selection of the authoritative RR and TRA sources. Check
+definitions, quantifiers, algebra, inequalities, endpoint attainment, legal
+descendant claims, exact response congruences, edge cases, and every asserted
+dependency. Do not perform computation or propose a replacement research
+program.
+
+The exact submitted input is
+[`2026-09-21-CE01-audit-01.md`](../prompts/2026-09-21-CE01-audit-01.md).
+It contains CE-a–CE-d and full authoritative sections RR-C.1–C.6, RR-R14,
+RR-R18, RR-R22, RR-R24, RR-R33, TRA-HC, TRA-S113, TRA-S116, TRA-S127 and
+TRA-S128. CE-e is already locally audited and is included only through the
+promoted S128 consequence needed to assess CE-d's final scope.
+
+## Model, limits, and dispositions
+
+- One `tnh-gen` invocation using `gpt-5.5`, reasoning `medium`, maximum 12,000
+  output tokens. The installed `tnh-gen` 0.4.2 registry does not yet recognize
+  the suggested GPT-5.6 Sol/Terra/Luna identifiers.
+- Existing effective spend ceiling: USD 1.50. No numerical search, tools, or
+  follow-up model call is authorized by this preregistration.
+- Detached `screen` execution with a live status JSONL, output file, combined
+  log, wrapper heartbeat, exit code, and manifest under
+  `working_data/descent-completion/ce01-audit-01/`.
+- **Pass:** preserve the per-claim dependency map and send CE-a–CE-d to local
+  source reconciliation/promotion.
+- **Repairable:** preserve the first invalid step and minimum corrected claim;
+  Codex checks the repair locally and routes material changes to GPT.
+- **Fail/unverifiable:** preserve the counterexample, missing premise, or exact
+  proof debt; do not promote the affected claim. Unaffected claims proceed.
+- **Tool/model failure:** preserve status/logs and diagnose the workflow; do not
+  treat absence of a review as mathematical evidence.
