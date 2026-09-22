@@ -21,7 +21,9 @@ and existing task authorization take precedence. Paths are repository-relative.
 - The maintainer and GPT jointly lead theory: the maintainer leads broad scope,
   intuition and highest-level direction; GPT leads technical mathematics.
   Codex owns repository integration, implementation, tests and execution.
-- GPT may create new dated/sequential coordination messages directly on `main`.
+- GPT may create new coordination messages and agent-owned return bundles
+  directly on `main`, following the scoped
+  [coordination instructions](docs/research/integer-admissibility/coordination/AGENTS.md).
   Codex integrates all other canonical surfaces. Published messages and shared
   round records are not a second concurrent editing channel.
 - Use the [coordination protocol](docs/research/integer-admissibility/coordination/README.md)
@@ -32,10 +34,14 @@ and existing task authorization take precedence. Paths are repository-relative.
 - Continue within existing authorization. Ask for a decision when scope, direction,
   resource commitment or an unresolved scientific choice changes. A proposed
   research round is not permission to run computations or external models.
-- Every concrete research run needs explicit user authorization and a local
-  preregistration. Already authorized runs/branches within their recorded limits
-  need no repeated confirmation. `tnh-gen` is dormant unless explicitly reactivated
-  for the named task. Preparing a handoff never authorizes submission or execution.
+- Connected GPT theory agents have standing permission to write and run bounded
+  code that directly supports an assigned active theory round, using an owned
+  coordination return bundle and its run record. Long, expensive or scope-expanding
+  searches still require explicit authorization. Other concrete research runs need
+  explicit user authorization and a local preregistration. Already authorized
+  runs/branches within their recorded limits need no repeated confirmation.
+  `tnh-gen` is dormant unless explicitly reactivated for the named task. Preparing
+  a handoff never authorizes submission or execution.
 - For a reasoning-model `tnh-gen` theory/audit call, explicitly set both model and
   reasoning effort and **use `--no-max-tokens-limit`; do not pass `--max-tokens`**.
   The provider's completion allowance includes hidden reasoning tokens, so a fixed
@@ -55,8 +61,10 @@ and existing task authorization take precedence. Paths are repository-relative.
   estimate; do not alter the shared/user configuration. Record the resolved model,
   effort, model maximum and preflight ceiling in the preregistration and manifest.
   An empty-content response is a failed run and supplies no mathematical evidence.
-- Theory agents do not run numerical searches/data generation unless explicitly
-  asked. Codex implements accepted computations reproducibly. Keep research
+- Connected GPT code and evidence remain candidate work until Codex reviews the
+  delivered artifacts and reproduces or independently verifies promotion-critical
+  claims. API/disconnected theory agents do not run numerical searches or data
+  generation unless their assignment explicitly authorizes it. Keep research
   subagent prompts open-ended unless a specific critique requires a proposed route.
 
 ## Evidence and preservation
@@ -104,7 +112,7 @@ and existing task authorization take precedence. Paths are repository-relative.
 | Small reviewed datasets/summaries | `data/` |
 | Disposable scratch | `tmp/` |
 | Research statements, ledgers, directions | Owning purpose-specific research folders |
-| Cross-agent decisions/returns | IA `coordination/`, using its date/sequence convention |
+| Cross-agent decisions/returns | IA `coordination/`; artifact-bearing work uses an owned bundle under `coordination/returns/` |
 
 Research workspace roots are directory-only containers; navigation goes in
 `navigation/`, ledgers in `work/`, plans in `planning/`. Infrastructure roots keep

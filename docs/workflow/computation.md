@@ -6,11 +6,19 @@ Paths in code spans are repository-relative.
 
 ## Authorization and operation class
 
-Every concrete research run requires explicit user authorization and an
-owning-workspace preregistration. An existing authorization may cover precisely
-listed runs or conditional branches with stated limits; do not ask again within
-that scope. A broad theory target, compute direction or agent proposal is not a
-run authorization. No generic campaign permission is created by this guide.
+Every concrete research run requires either explicit user authorization with an
+owning-workspace preregistration or the standing connected-GPT authorization in
+the IA [coordination agent contract](../research/integer-admissibility/coordination/AGENTS.md).
+An existing authorization may cover precisely listed runs or conditional branches
+with stated limits; do not ask again within that scope. A broad theory target,
+compute direction or agent proposal is not otherwise a run authorization.
+
+For connected GPT work, the owned bundle's `run.md` is the preregistration and
+manifest for bounded computation inside the assigned active theory round. Commit
+the exact code and compact evidence needed for review. Long, expensive,
+scope-expanding or externally connected work still needs explicit authorization.
+Codex-run probes and long jobs continue to use the owning workspace and the
+launch/preservation rules below.
 
 Distinguish a new search, rerun on a declared domain, fixed regression fixture,
 saved-data validation and rendering. Focused tests and saved-data checks within
@@ -20,8 +28,10 @@ model/run authorization and sandbox controls remain separate requirements.
 
 ## Run setup and preservation
 
-- Every probe must stream data and progress and launch detached from the start
-  using `screen`; an attached-only or silently running probe is unacceptable.
+- Every Codex/local probe must stream data and progress and launch detached from
+  the start using `screen`; an attached-only or silently running probe is
+  unacceptable. A connected GPT environment may use its platform's equivalent,
+  but must still stream progress and persist checkpoints and partial evidence.
 - Launch with `screen -dmS NAME /bin/zsh SCRIPT`. Redirect stdout and stderr to
   logs under the owning `working_data/` directory. Record session name, command,
   output/log paths and status-check command in the run's operational manifest;
@@ -82,6 +92,11 @@ only or unavailable to the recipient. A theorem relying on an exact certificate
 must identify a durable certificate/checker route; do not imply a clean clone
 contains missing raw evidence. Preserve existing owner paths and document any
 known backup/restore location rather than assuming backup exists.
+
+An artifact-bearing connected return must pass an evidence-completeness check:
+every named source manifest, checker, dataset and output exists at the cited path,
+or the affected claim is explicitly marked pending transfer and ineligible for
+promotion. Prose statistics do not substitute for a missing executable certificate.
 
 For authorized API work, record available usage, context estimates (label words
 or characters honestly), preparation/review effort and repeated returns in the
