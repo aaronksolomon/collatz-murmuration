@@ -1,5 +1,12 @@
 # IA coordination round NN — <short target>
 
+Communication ID: YYYY-MM-DD-NN
+Created: YYYY-MM-DD HH:MM:SS ±HH:MM (America/Los_Angeles)
+From: <author / role>
+To: <recipient(s)>
+In reply to: <linked message, if applicable>
+Round ID: <stable round identifier; independent of daily communication sequence>
+
 Status: proposed | active | returned | reviewed | parked
 Owner: <primary owning workspace>
 Program interface: <IA17 node or current successor>

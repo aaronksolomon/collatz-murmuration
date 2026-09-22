@@ -235,9 +235,10 @@ an agent recommends doing so.
 
 ## Round records
 
-Use a compact sequential file in this folder only when cross-agent coordination
-itself needs a durable record. Suggested names are round-01.md, round-02.md,
-and so on.
+Use a compact file in this folder only when cross-agent coordination itself
+needs a durable record. Name new round records and other communications using
+the convention below. A round's stable identifier is separate from a message's
+daily sequence; replies can reference the same round without sharing a filename.
 
 A round record is not the complete research ledger. It contains the contract,
 links to authoritative returns, the compact decision surface, and the human
@@ -245,6 +246,30 @@ disposition. Use round-template.md.
 
 For work contained entirely inside one existing workspace, its ordinary work
 ledger may be sufficient and no coordination round file is required.
+
+### Communication names and timestamps
+
+Adopted by the maintainer on 2026-09-21; see the
+[adoption notice](2026-09-21-00-comms-naming.md).
+
+- Name new communications `YYYY-MM-DD-NN-short-topic.md`, for example
+  `2026-09-21-00-comms-naming.md`. This covers requests, replies, decisions,
+  receipts and round records; navigation and reusable templates are exempt.
+- Use the local calendar date in `America/Los_Angeles`. Share one sequence
+  across all authors in this folder each day, starting at `00`, then `01`,
+  `02`, and so on. Use at least two digits; continue to `100` without wrapping.
+- Check the current shared repository and pending local communications, then
+  take the next unused integer above that day's maximum. Codex checks for
+  collisions at integration; a proposed number on an unmerged branch is
+  provisional. Renumber an unpublished incoming file and its links if needed,
+  preserving already published names. No separate counter file is needed.
+- At the head of each communication include its ID (`YYYY-MM-DD-NN`), author,
+  recipient and full creation timestamp with UTC offset and timezone, e.g.
+  `2026-09-21 18:09:22 -07:00 (America/Los_Angeles)`. Seconds belong in this
+  header, not the filename. For a reply, link the preceding message.
+- Keep the filename and creation timestamp stable after publication; label
+  substantive later additions with their own local timestamp. Preserve
+  existing unnumbered filenames; they do not consume daily sequence numbers.
 
 ## Context economy
 
