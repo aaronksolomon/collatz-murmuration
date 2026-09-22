@@ -36,6 +36,25 @@ and existing task authorization take precedence. Paths are repository-relative.
   preregistration. Already authorized runs/branches within their recorded limits
   need no repeated confirmation. `tnh-gen` is dormant unless explicitly reactivated
   for the named task. Preparing a handoff never authorizes submission or execution.
+- For a reasoning-model `tnh-gen` theory/audit call, explicitly set both model and
+  reasoning effort and **use `--no-max-tokens-limit`; do not pass `--max-tokens`**.
+  The provider's completion allowance includes hidden reasoning tokens, so a fixed
+  cap can be consumed before answer text is emitted (`EMPTY_CONTENT_WITH_TOKENS`).
+  Use this call shape:
+
+  ```bash
+  ../tnh-scholar/.venv/bin/tnh-gen \
+    --config RUN_CONFIG --prompt-dir PROMPT_CATALOG run \
+    --prompt PROMPT_KEY --input-file INPUT \
+    --model MODEL --reasoning EFFORT --no-max-tokens-limit \
+    --output-file OUTPUT --status-file STATUS_JSONL
+  ```
+
+  Model-max mode makes `tnh-gen` preflight the model's full possible output cost.
+  Set an authorized run-local `max_dollars` high enough for that conservative
+  estimate; do not alter the shared/user configuration. Record the resolved model,
+  effort, model maximum and preflight ceiling in the preregistration and manifest.
+  An empty-content response is a failed run and supplies no mathematical evidence.
 - Theory agents do not run numerical searches/data generation unless explicitly
   asked. Codex implements accepted computations reproducibly. Keep research
   subagent prompts open-ended unless a specific critique requires a proposed route.
