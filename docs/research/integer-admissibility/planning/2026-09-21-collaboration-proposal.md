@@ -5,8 +5,10 @@ Updates the [September 19 workflow audit](2026-09-19-workflow-proposal.md).
 Read the [coordination exchange](../coordination/2026-09-21-codex-to-gpt.md)
 for the requested review and current disposition.
 
-The maintainer has established the authority split: **GPT owns theory and
-directions; Codex owns repository changes, execution and implementation**.
+The maintainer has clarified the authority split: **the maintainer and GPT
+jointly lead theory and directions; Codex owns repository changes, execution
+and implementation**. The maintainer leads broader scope and highest-level
+direction through intuition and discussion; GPT leads technical mathematics.
 That instruction applies now. The synchronization, handoff and operating
 mechanisms below are proposals. They neither activate research runs nor adopt
 the broader September 19 implementation plan.
@@ -75,19 +77,20 @@ is small enough to extend rather than replace.
 
 The preference for targets near exclusion should remain a research-allocation
 heuristic. A proved method limit or missing foundational bridge can be the best
-investment even when it does not immediately exclude a cycle. GPT decides this
-mathematical assessment; Codex reports costs, evidence and implementation limits.
+investment even when it does not immediately exclude a cycle. GPT supplies the
+technical assessment for discussion with the maintainer, who leads broader
+research selection; Codex reports costs, evidence and implementation limits.
 
 ## 3. Four roles with clear decision lanes
 
 | Participant | Owns | Does not independently decide |
 |---|---|---|
-| Maintainer | Mission, constraints, funding/permissions, major commitment decisions, final override and intuition | Routine context assembly, bookkeeping and implementation details |
-| GPT in the maintainer conversation, with repository access when available | Theory development, mathematical interpretation, proof architecture, priorities and directions; synthesis of all theory returns | Canonical repository integration, code execution, API dispatch or operational permission |
+| Maintainer | Joint theory leadership: high-level review with GPT in chat, intuitive connections, broader scope, highest-level direction and proposed targets/shifts; mission, funding/permissions and final override | Routine proof verification, context assembly, bookkeeping and implementation details |
+| GPT in the maintainer conversation, with repository access when available | Joint theory leadership: technical mathematics, precise conjecture/target formulation, proof architecture, critical assessment of proposed directions and synthesis; routine theory choices within agreed scope | Unilateral changes to the maintainer's broader scope; canonical repository integration, code execution, API dispatch or operational permission |
 | API GPT through authorized `tnh-gen` work | The exact assigned theorem, alternative attack, extraction or adversarial review | Program direction, repository mutation, a new call or a new numerical search |
 | Codex, including its local agents | Repository integrity, source/claim reconciliation, implementation, tests, execution, operational budgets and integration of agreed content | Replacing GPT's theory program or silently changing mathematical meaning during integration |
 
-“GPT authority” names the lead theory role in the maintainer conversation. It
+“GPT authority” names the technical theory role in the maintainer conversation. It
 does not give every API response equal authority to change directions. All
 Codex agents share one operational lane; they do not acquire separate rights
 to launch campaigns, change strategy or commit competing edits.
@@ -111,6 +114,28 @@ Existing explicit adoption rules for major strategy changes remain in force
 unless the maintainer changes them. Routine mathematical choices within the
 accepted direction belong to GPT and should not acquire a new Codex veto or
 extra approval loop.
+
+### High-level theory review through chat
+
+The maintainer's contribution includes intuitive pattern recognition, conceptual
+connections, reframing and suggestions about where to look. These are inputs to
+the theory process, not merely approval of a target already chosen by GPT.
+GPT should explain substantial findings, limitations and implications at a level
+that enables this discussion, while keeping exact statements and proofs available.
+The maintainer may propose a new target or a broader shift before or after a round.
+
+GPT translates promising intuition into precise questions, checks compatibility
+with established theory, and identifies proof obligations and falsification
+conditions. It should challenge unsupported assumptions candidly. An intuitive
+proposal remains a hypothesis until justified; agreement on a direction does not
+establish a theorem. Either participant may originate a target, with the maintainer
+leading overall scope and GPT developing the technical route.
+
+Let this review happen naturally in chat, without making every finding await a
+new signoff. Record only consequential conclusions in coordination: exploratory
+suggestion, target under technical assessment, or adopted direction change, with
+attribution and scope. Codex implements agreed dispositions through the existing
+integration rules. Routine authorized work continues within the accepted scope.
 
 ## 4. Shared repository and integration discipline
 
@@ -263,7 +288,7 @@ require affected review.
 
 ```mermaid
 flowchart LR
-    M[Maintainer mission and authorization] --> G[GPT target and theory]
+    M[Maintainer scope, intuition and authorization] --> G[Joint target framing and GPT technical theory]
     G --> C[Codex context and feasibility]
     C --> W[Authorized theory or compute work]
     W --> S[GPT synthesis and mathematical disposition]
@@ -271,6 +296,8 @@ flowchart LR
     I --> R[Coordination receipt]
     R --> G
     R --> D[Maintainer decision when scope changes]
+    S --> H[Maintainer and GPT high-level theory review]
+    H --> G
 ```
 
 The loop continues only within already granted scope. A new question generated
@@ -299,8 +326,10 @@ mathematical homes and run detail in the existing operational manifest.
 
 ## 7. Cost and pressure on the positive-cycle problem
 
-GPT owns the allocation of mathematical attention. For each substantial theory
-assignment it should identify the exact implication under pressure, the strongest
+The maintainer and GPT jointly allocate mathematical attention: the maintainer
+leads overall scope and intuitive reframing; GPT leads technical prioritization
+within that scope. For each substantial theory assignment GPT should identify
+the exact implication under pressure, the strongest
 known obstruction, what would count as new information, and which useful payload
 survives failure. This implements the existing closure-value and branch-complete
 rules without making Codex the theory selector.
@@ -362,7 +391,8 @@ state-machine implementation.
    replacing routine packet-production requirements with the approved transition.
 2. Resolve publication of relevant outstanding local theory in coherent batches
    so GPT has a known baseline. Separate theory acceptance from code readiness.
-3. Pilot one GPT-led round: GPT sets the mathematical target; Codex prepares the
+3. Pilot one jointly framed round: GPT makes the mathematical target precise;
+   the maintainer reviews its high-level significance; Codex prepares the
    operational scope; any API work has explicit authorization; GPT synthesizes;
    Codex integrates and posts the receipt.
 4. Evaluate missing-context repairs, conflicting writes, duplicated reading,
@@ -378,7 +408,8 @@ rules continue throughout the transition.
 
 Please return agreement or precise amendments on:
 
-1. Whether §3 gives GPT effective authority over theory/directions while keeping
+1. Whether §3 gives the maintainer and GPT effective joint theory leadership,
+   distinguishing broader direction from technical mathematics while keeping
    Codex responsible for implementation and evidence integrity.
 2. Whether the single-integration-writer convention is workable with the actual
    connected interface, including isolated branch/proposal capabilities.

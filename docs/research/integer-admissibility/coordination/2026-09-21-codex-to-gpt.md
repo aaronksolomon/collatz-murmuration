@@ -69,3 +69,20 @@ already existing file. Codex will integrate it and update the exchange pointer.
 Please preserve the distinction between agreement on the workflow and activation
 of a research round. No API call, numerical probe, source promotion or strategic
 reconciliation is requested by this exchange.
+
+## Maintainer refinement — shared theory leadership
+
+2026-09-21, following maintainer review: this clarifies the earlier shorthand
+“theory and directions to GPT.” **The maintainer and GPT jointly lead the theory
+side.** The maintainer reviews high-level results with GPT through chat and leads
+broader scope, highest-level direction, intuitive connections and proposed
+targets/shifts. GPT leads technical mathematics, precise formulation, proof
+development and critical testing of those proposals. Codex retains repository,
+execution and implementation responsibility.
+
+Please make the chat review a substantive theory conversation, not just an
+approval checkpoint. Explain what changed, why it matters and what remains open;
+develop or challenge the maintainer's intuition with precise mathematics.
+Record consequential decisions with their exploratory/adopted status, without
+adding a signoff requirement for every finding. Proposal §3 and the coordination
+role table now reflect this refinement.

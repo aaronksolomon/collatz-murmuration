@@ -12,7 +12,10 @@ not mathematical truth or program direction.
   Next action: GPT responds via the maintainer or an isolated proposal branch;
   Codex integrates the agreed disposition.
 
-Maintainer clarification, 2026-09-21: GPT owns theory and directions; Codex owns
+Maintainer clarification, 2026-09-21: the maintainer and GPT jointly lead theory
+and directions. The maintainer reviews high-level findings with GPT in chat and
+leads broader scope, intuitive reframing and highest-level direction; GPT leads
+technical mathematics and critically develops proposed targets. Codex owns
 repository changes, execution and implementation. Routine state-packet
 maintenance is to stop in favor of local compact theory plus the theory index,
 with direct compact-based API inputs and preserved packet fallback during
@@ -56,13 +59,19 @@ the authoritative source rather than become a parallel theorem statement.
 
 | Actor | Primary role | Default boundary |
 |---|---|---|
-| Human maintainer | Select high-value targets, review round findings, redirect intuition, authorize computation, adopt major strategy changes | Need not assemble model context or inspect routine implementation detail |
-| Repository-connected theory agent | Deep theory, cross-workspace synthesis, theorem invention, adversarial mathematical critique, closure-distance analysis | Does not treat chat memory as authoritative; retrieves current repository sources |
+| Human maintainer | Joint theory leadership: review high-level results with GPT in chat, contribute intuition and conceptual connections, propose targets/shifts, lead broader scope and highest-level direction; authorize computation | Need not verify every proof step, assemble model context or inspect routine implementation detail |
+| Repository-connected theory agent | Joint theory leadership: technical mathematics, precise target formulation, synthesis, theorem invention, adversarial critique and critical assessment of intuitive proposals | Works within maintainer-led scope; retrieves exact sources and distinguishes hypotheses from proved claims |
 | Local Codex | Repository audit, exact source reconciliation, implementation, symbolic checks, focused probes, tests, integration and provenance | Does not silently replace user/theory strategy with an autonomous research program |
 | API theory/audit agents | Cheap parallel scouting, independent attacks, proof criticism, extraction and bounded lemma work | Receive compiled task-specific context; no canonical repository mutation by default |
 
 The same model may occupy more than one role at different times. The role and
 evidence contract matter more than the model identity.
+
+High-level theory review should occur naturally in maintainer–GPT chat. Either
+may originate a target; GPT translates intuition into precise claims, checks
+assumptions and identifies proof debts. Record consequential target or direction
+decisions once in coordination, distinguishing exploration from adoption.
+This shared leadership adds no mandatory signoff for every intermediate finding.
 
 ## Repository-connected and disconnected theory modes
 
