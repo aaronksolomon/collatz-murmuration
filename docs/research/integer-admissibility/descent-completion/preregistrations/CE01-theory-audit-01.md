@@ -54,3 +54,18 @@ not overwrite attempt 01. No further retry follows another empty response.
 the expanded recovery because the maintainer had explicitly selected the
 12,000-token run but had not explicitly approved a second paid transmission at
 32,000 completion tokens. The recovery requires that explicit approval.
+
+## Maintainer-approved model-max recovery
+
+The maintainer identified the fixed completion ceiling as the known failure
+mode and explicitly authorized an unconstrained trial using the newly registered
+GPT-5.6 family. The recovery therefore uses `gpt-5.6-sol`, reasoning `medium`,
+and `--no-max-tokens-limit`; the registry resolves this to the model's 128,000
+maximum safe output tokens.
+
+For Sol, `tnh-gen`'s conservative preflight prices the entire possible output,
+so the existing USD 1.50 setting would block model-max mode before transmission.
+A run-local USD 3.00 preflight ceiling permits the registry's approximately
+USD 2.61 worst-case estimate for this 51,759-character packet. This is a safety
+allowance, not a requested output length or expected charge. The input and task
+are unchanged. This is the only model-max recovery; no automatic retry follows.
