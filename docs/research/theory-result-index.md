@@ -6566,6 +6566,13 @@ $19/12<n/u<65/41$, and $m_{\mathrm{mech}}<2^{75}$.
   or minimum-state rooting is inferred.
   [Statement and proof](integer-admissibility/shared-research/tractable-row-atlas/results/tra-head-closure-results.md#tra-s127--exclusion-of-the-adjacent-mechanical-head-downset).
 
+- **Exceptional first-departure head exclusion (`TRA-S128`).** — **Bound
+  Result.** *Computer-assisted proved.* The $r=43,L_{44}=0$ first-departure
+  head gives one residue class modulo $2^{70}$. Thirty-two exact prefix-density
+  certificates cover every representative below the TRA-HC root ceiling and
+  exclude that head class. No persistence, MCC, or full-row exclusion follows.
+  [Statement and proof](integer-admissibility/shared-research/tractable-row-atlas/results/tra-head-closure-results.md#tra-s128--exceptional-first-departure-head-exclusion).
+
 ### Geometric complexity
 
 Source: [GC response bounds](integer-admissibility/direct-exclusion/geometric-complexity/results/GC-response-results.md).

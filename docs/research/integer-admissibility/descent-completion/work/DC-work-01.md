@@ -1045,3 +1045,66 @@ The dated [task](../prompts/2026-09-19-MCC-joint-03.md) and the
 preserve the full handoff and runtime. [Proof sequence 03](../proofs/MCC-proof-sequence-03.md)
 assembles the accepted pre-request conclusions and remaining hypotheses;
 canonical directions and state packets are unchanged.
+
+
+## Entry 23 — CE-01 exceptional-head finite obligation
+
+Date: 2026-09-21. Status: probe outcome independently replayed; analytic CE-a–CE-e
+source audit and theorem promotion remain pending.
+
+The [preregistered study](../preregistrations/CE01-head-cert-01.md) tested exactly
+the 32 roots proposed for CE-01's exceptional head class
+$\mathcal H=\{L:r=43,\ L_{44}=0\}$. For
+
+```math
+e=\frac{5969\,2^{67}-1568693}{7153},\qquad
+x_i=e+i2^{70},\quad 0\le i\le31,
+```
+
+exact arithmetic verifies that $e$ is an integer in $(0,2^{70})$ and that these
+are precisely the progression members below $2^{75}$. Every $x_i$ has a first
+physical-prefix witness $65A_N-41N\le0$ by depth 99: witness depths are 72–99
+and terminal values of $65A_N-41N$ are -30 to -2. The collector accepted 2,514
+transitions; none of the 32 roots is unresolved.
+
+The independent checker reconstructed the progression, replayed every integer
+transition without importing the collector, verified first-witness stopping,
+cross-checked the two data streams and final checkpoint/summary, and verified
+the process and source identities. The local
+[operational manifest](../../../../../working_data/descent-completion/ce01-head-01/manifest.md)
+links the raw records and `validation.json`.
+
+This discharges only the named finite root obligation. If the analytic CE-e
+reduction survives source review, TRA-S127.4–.5 excludes $\mathcal H$ on the
+stated R33/TRA gate. Even combined with CE-d, the strongest advertised
+consequence is uniform early first-edit admission. It does not supply later
+persistence, a neutral child, full-row exclusion or MCC. GPT's near-worst-case
+disposition therefore keeps the next theory target on the common-parent cost of
+killing all admissible first-edit trials, rather than cap-by-cap extension.
+
+
+## Entry 24 — CE-e source audit and narrow promotion
+
+Date: 2026-09-21. Status: CE-e promoted as `TRA-S128`; CE-a–CE-d remain
+pending independent theory and local source review.
+
+The local audit checked the exceptional head directly against TRA-S113,
+TRA-S116 and TRA-S127. The first-departure swap is `011` to `101` at physical
+positions 67–69, preserves the 70-bit weight, and changes the numerator by
+$-3\,2^{67}$. Affine inversion through the remaining 44 odd steps gives an
+entrance shift $3^{-44}2^{67}\equiv2^{67}\pmod {2^{70}}$. Its reduced
+entrance is exactly
+
+```math
+e=(5969\,2^{67}-1568693)/7153,
+```
+
+so the 32 certified roots exhaust the residue class below $2^{75}$.
+TRA-S127.4–.5 contradicts every certified first-prefix witness. The narrow
+exceptional-head class $\{L:r=43,L_{44}=0\}$ is therefore empty on TRA-HC.
+
+The [promoted result](../../shared-research/tractable-row-atlas/results/tra-head-closure-results.md#tra-s128--exceptional-first-departure-head-exclusion),
+[source audit](../../shared-research/tractable-row-atlas/audits/TRA-CE01-audit.md),
+and [portable certificate](../../shared-research/tractable-row-atlas/proofs/TRA-CE01-head-certificate.md)
+preserve the proof boundary. This promotion does not adopt CE-a–CE-d and does
+not yield uniform early admission, persistence, MCC or full-row exclusion.

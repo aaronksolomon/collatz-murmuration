@@ -12,8 +12,12 @@ chronology in work ledgers, selection in directions, and raw evidence in
   [Codex refinements](2026-09-21-02-codex-review.md): accepted by the maintainer,
   including task/reuse-triggered compact companions.
 - [CE-01 pilot return](2026-09-21-03-first-edit-return.md): theory returned;
-  mathematical review/integration pending. The proposed finite check requires
-  its normal authorization/preregistration; no run is activated by this pointer.
+  CE-e is integrated as TRA-S128 after local source review and exact
+  certification; CE-a–CE-d remain pending review.
+- [CE-01 disposition](2026-09-21-05-ce01-disposition.md) and
+  [certificate receipt](2026-09-21-06-cert-and-review.md): all 32 finite roots
+  certified and the narrow exceptional head excluded. Collective failure, not
+  cap-by-cap continuation, is the next theory target.
 - [Process integration receipt](2026-09-21-04-process-adopted.md): adopted rules
   and validation; process integration does not certify the pilot mathematics.
 - [Collaboration proposal](../planning/2026-09-21-collaboration-proposal.md) and

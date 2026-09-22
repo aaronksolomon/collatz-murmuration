@@ -561,6 +561,76 @@ The S118/S119 implications remain correct, but both root-fiber antecedents
 are now excluded on this common domain. No full-row exclusion or MCC is
 claimed.
 
+## TRA-S128 — Exceptional First-Departure Head Exclusion
+
+**Bound Result.** *Computer-assisted proved on TRA-HC.* Define
+
+```math
+\mathcal H=\{L\in\mathcal Z_{u,z}:r=\min\operatorname{supp}(L)=43,
+\ L_{44}=0\}.
+\tag{TRA-S128.1}
+```
+
+Then
+
+```math
+\mathcal H=\varnothing.
+\tag{TRA-S128.2}
+```
+
+**Proof.** The S113 reference physical word has block `011` in positions
+$67,68,69$. For $L\in\mathcal H$, the first-departure rules replace this
+block by `101`; all other positions below 70 agree. The weight remains 45,
+while the parity numerator changes by
+
+```math
+3\,2^{67}-3\,2^{68}=-3\,2^{67}.
+\tag{TRA-S128.3}
+```
+
+S116 gives the unswapped entrance
+$e_{\mathrm{ref}}=(7005\,2^{70}-1568693)/7153$. Affine inversion across
+the remaining 44 odd steps turns (S128.3) into an entrance change
+$3^{-44}2^{67}\equiv2^{67}\pmod {2^{70}}$. Reducing
+$e_{\mathrm{ref}}-7\,2^{67}$ gives
+
+```math
+x_L\equiv e:=\frac{5969\,2^{67}-1568693}{7153}\pmod {2^{70}},
+\qquad 0<e<2^{70}.
+\tag{TRA-S128.4}
+```
+
+The common ceiling $x_L<2^{75}$ leaves exactly
+
+```math
+x_i=e+i2^{70},\qquad 0\le i<32.
+\tag{TRA-S128.5}
+```
+
+The exact certificate gives, for every $i$, a first prefix depth
+$72\le N_i\le99$ with
+
+```math
+65\operatorname{OddCount}_{x_i}(N_i)-41N_i\le0.
+\tag{TRA-S128.6}
+```
+
+If $L\in\mathcal H$, its prescribed legal word is the actual periodic parity
+word of $x_L$. But TRA-S127.4–.5 gives
+$65\operatorname{OddCount}_{x_L}(N)-41N>0$ for every $N\ge1$, contradicting
+(S128.6).
+
+**Compute Support.** The complete witness table and a standalone exact checker
+are recorded in the
+[CE-01 certificate](../proofs/TRA-CE01-head-certificate.md). The
+[preregistration](../../../descent-completion/preregistrations/CE01-head-cert-01.md)
+fixes the finite domain and stopping rule. The
+[source audit](../audits/TRA-CE01-audit.md) reconciles the analytic reduction.
+
+**Discussion.** This removes only the $r=43,L_{44}=0$ exceptional head. It
+does not establish persistence of another first-edit trial, a neutral child,
+MCC, or full-row exclusion.
+
 ## Source Map And Scope Boundary
 
 S113 uses elementary legality and rational parity congruence; the chosen
@@ -571,14 +641,18 @@ S117–S118 specialize the existing prefix/suffix root congruences and the
 nonzero ternary-lift condition. S119 uses S112's exact neutral-difference
 valuation and fixed-row numerator injectivity. S127 combines S116's complete
 root reduction, a verified finite-prefix certificate, and the periodic
-extension of the canonical prefix inequality.
+extension of the canonical prefix inequality. S128 combines the S113
+first-departure head arithmetic with the S127 prefix inequality and an exact
+32-root finite certificate.
 
 Imports: [Packet 14](../../../state-packets/current/ia-state-packet-14.md),
 [Delta 02 §3.1](../../../state-packets/current/ia-state-delta-14-02.md), and
 [TRA-S112](tra-phase-rejection-results.md#tra-s112--temporal-localization-of-neutral-zero-removals).
 No new external theorem is imported. The exact constants and finite parity
 identities in S113–S119 are part of analytic proofs; S127 is an exhaustive
-computer-assisted certificate for the named sixteen-root obligation.
+computer-assisted certificate for the named sixteen-root obligation, and S128
+is an exhaustive computer-assisted certificate for the named 32-root
+exceptional-head obligation.
 
 The rejection of $\operatorname{PrefDown}_{25}$ includes the narrower
 $\operatorname{PrefDown}_{26}$, $\operatorname{PrefDown}_{27}$ and
