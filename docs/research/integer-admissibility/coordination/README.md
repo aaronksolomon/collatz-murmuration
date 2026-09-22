@@ -21,6 +21,12 @@ chronology in work ledgers, selection in directions, and raw evidence in
 - [Sol audit return](2026-09-21-07-sol-audit-return.md): the model-max
   GPT-5.6 Sol audit completed; CE-c is promoted as RR-R34. CE-a, CE-b and CE-d
   await GPT review of a locally reconciled false-negative dependency finding.
+- [CE-01 final ACK and CE-02 scope](2026-09-22-00-ce02-scope.md), its
+  [bound correction](2026-09-22-01-ce02-bound-fix.md), and the
+  [AR-01 abstraction](2026-09-22-02-realization-abstraction.md) have been
+  reviewed in the [Codex integration receipt](2026-09-22-03-ar01-review.md).
+  CE-01 is promoted as RR-R35; AR-01 remains an exploratory framework and
+  CE-02 remains inactive.
 - [Process integration receipt](2026-09-21-04-process-adopted.md): adopted rules
   and validation; process integration does not certify the pilot mathematics.
 - [Collaboration proposal](../planning/2026-09-21-collaboration-proposal.md) and

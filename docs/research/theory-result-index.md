@@ -7875,6 +7875,16 @@ not assumed.
   exclusion follows.
   [Statement and proof](integer-admissibility/descent-completion/relative-response/results/relative-response-results.md#rr-r34-exact-first-edit-response-gate).
 
+- **RR-R35 — First-Edit Mass Hull And Uniform Early Admission.** — **Bound
+  Result.** *Proved under the RR-R33 gate.* The greatest descendant removing
+  the first edited column gives an exact attained mass interval hull with
+  explicit endpoint bounds. The fixed multiplier fails on the early side and
+  enters the hull on the later side. After TRA-S128 removes the sole head
+  exception, every gated full zero admits some bounded odd-multiple trial that
+  satisfies RR-R34 and enters this hull. Neither interior mass occupancy nor
+  later response persistence is inferred.
+  [Statement and proof](integer-admissibility/descent-completion/relative-response/results/relative-response-results.md#rr-r35-first-edit-mass-hull-and-uniform-early-admission).
+
 ### 1.3 AB minimax
 
 Source: [`ab-minimax-results.md`](ab-minimax/ab-minimax-results.md).

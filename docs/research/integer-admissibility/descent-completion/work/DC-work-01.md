@@ -1142,3 +1142,57 @@ The CE-d conclusion is described as interval-hull admission rather than
 occupancy. Even if confirmed, it supplies only a bounded first-edit trial that
 survives through phase $r$; it gives no later persistence, neutral child, MCC or
 full-row exclusion.
+
+
+## Entry 26 — CE-01 closes at uniform early admission
+
+Date: 2026-09-22. Status: GPT reconciliation received; combined CE-a/CE-b/CE-d
+lemma promoted as `RR-R35`.
+
+GPT confirmed that the Sol `UNVERIFIABLE` labels for CE-a, CE-b and CE-d were a
+false-negative dependency read: RR-C.6 supplied the definitions used by the
+submitted argument. Local source review verifies the remaining order-ideal
+step, $\operatorname{Min}_\Gamma I(K^*)\subseteq
+\operatorname{Min}_\Gamma I(L)$, and hence $B\le E(I(L))$.
+
+The promoted result proves the exact attained minimum and maximum of the
+first-edit removal-mass family, calibrated endpoint bounds, the fixed-trial
+split, and a nonempty bounded family of odd-multiple trials satisfying RR-R34
+and entering the hull after TRA-S128 removes the exceptional head. It does not
+prove interior hull occupancy, later response persistence, periodic closing, a
+neutral child, MCC or full-row exclusion.
+
+The proposed CE-02 count remains unpromoted. Its final lower bound must be
+written with an explicit maximum with $1$: the raw floored expression is zero
+at the allowed exceptional shifts $s=65,67$, while nonemptiness is supplied by
+RR-R35. The [integration receipt](../../coordination/2026-09-22-03-ar01-review.md)
+also preserves a corrected mathematical rendering because the original two
+published coordination messages contain damaged TeX escapes.
+
+
+## Entry 27 — Ordered realization abstraction isolates the gluing debt
+
+Date: 2026-09-22. Status: source-supported framework recorded; no new theorem,
+direction activation or computation.
+
+GPT's AR-01 synthesis recasts the existing RE-R5/RR source-response machinery
+as a fixed operator with a moving integral lattice. For $K\le L$, the lattice
+inclusion, odd-order cokernel identification and normalized response identity
+are supported by the existing sources. This gives a useful common language for
+the RR hull-versus-spectrum, GC marginal-versus-common-placement and TRA
+prefix/suffix-versus-common-realization gaps.
+
+Exact relational gluing is presently conditional: the shared boundary must
+retain every constraint crossing the cut, including concrete root/trial
+identity and any relevant inventory or row data. Projecting that boundary
+automatically gives only an outer relation and can merge incompatible partial
+witnesses. No finite sufficient boundary or abstraction-completeness theorem is
+yet proved. Likewise, many admissible trials do not create a failure budget
+without actual assigned obstruction witnesses and a multiplicity bound.
+
+The next structural question is therefore to specify a minimal candidate
+boundary for one existing mechanism and either prove completeness or exhibit a
+concrete merged-witness failure, then seek a reusable separation inequality.
+The [AR-01 review](../../coordination/2026-09-22-03-ar01-review.md) returns this
+narrow debt to GPT. CE-02 remains inactive and canonical directions are
+unchanged.

@@ -3944,6 +3944,150 @@ $k_{r+1}=\nu_2(x_{r+1}+f_{r+1})\ge1>L_{r+1}$.
 **Discussion.** This is an exact local response gate. It supplies no later
 survival, periodic closing, neutral child, MCC, or zero-specific contradiction.
 
+## RR-R35. First-Edit Mass Hull And Uniform Early Admission
+
+**Bound Result.** **Status: Proved under the RR-R33 gate.** Let
+$L\in\mathcal Z_{u,z}$ satisfy (RR-R33.1), retain $r,s,m_0$ from
+(RR-R34.1), and let $h\ge1$ be determined by
+
+```math
+g_r=\cdots=g_{r+h-2}=0,\qquad g_{r+h-1}\ge1.
+\tag{RR-R35.1}
+```
+
+Put
+
+```math
+\begin{gathered}
+R=[r,r+h-1],\qquad K^*=L-\mathbf1_R,\qquad
+S_L=S_+(I(L)),\\
+\mu_*=\min_{a\in\operatorname{Min}_\Gamma I(K^*)}s_+(a),\\
+C=m_0\,3^{u-r-h}(3^h-2^h),\qquad B=S_L-\mu_*.
+\end{gathered}
+\tag{RR-R35.2}
+```
+
+Then $K^*$ is the greatest legal descendant with $K_r=0$, and $K^*\ne0$.
+For
+
+```math
+\mathcal F_r(L)=\{K\in\mathcal L_{u,z}:0<K<L,\ K_r=0\},\qquad
+M_L(K)=S_+(I(L)\setminus I(K)),
+```
+
+the exact interval hull is
+
+```math
+\min_{K\in\mathcal F_r(L)}M_L(K)=C,\qquad
+\max_{K\in\mathcal F_r(L)}M_L(K)=B,
+\tag{RR-R35.3}
+```
+
+and both extrema are attained. Interior mass occupancy is not asserted.
+
+The gate also gives
+
+```math
+\frac{3^u}{6}<\omega_t<\frac{\Lambda_{n,u}3^u}{3},\qquad
+\delta:=\Lambda_{n,u}-1>
+\frac{u}{6\,2^{75}}\ge\frac1{6\,2^{38}},
+\tag{RR-R35.4}
+```
+
+and
+
+```math
+0<\frac CD<\frac{\Lambda_{n,u}}{8\delta}<2^{38},\qquad
+\frac BD>\frac{\sigma(L)-2\Lambda_{n,u}}{48\delta}>5\,2^{63}.
+\tag{RR-R35.5}
+```
+
+For the fixed trial $m=m_0$,
+
+```math
+\begin{aligned}
+r\le24&\Longrightarrow C>m_0D,\\
+r=25&\Longrightarrow\text{no legal first support},\\
+r\ge26&\Longrightarrow C<m_0D<B.
+\end{aligned}
+\tag{RR-R35.6}
+```
+
+Finally define
+
+```math
+\mathcal Q(L)=\{q\in\mathbb Z_{>0}:q\text{ odd},\ q\text{ satisfies
+RR-R34.2},\ m_0qD\in[C,B],\ m_0q\le m_{\max}(L)\}.
+\tag{RR-R35.7}
+```
+
+Then
+
+```math
+\mathcal Q(L)\ne\varnothing.
+\tag{RR-R35.8}
+```
+
+Thus every gated full zero has a bounded first-edit trial that survives the
+RR-R18 response through phase $r$ and is admitted by the exact first-edit mass
+hull.
+
+**Proof.** Since $g_t=0$ along the internal part of $R$ and $L_r=1$,
+$L_t=1+U_t-U_r$ on $R$. If $K_r=0$, legality inductively forces
+$K_t\le L_t-1$ there, so $K\le K^*$. Subtracting one on $R$ is legal,
+including at the exit by (RR-R35.1), which proves maximality. Since
+$z/u>7/12$, one has $a_t+a_{t+1}\ge1$; subtraction can destroy at most two
+support positions. RR-R33.2 therefore gives $K^*\ne0$.
+
+The RR-R14 mass identity and $j_{r+i}=s+i$ on the zero-gap run give
+
+```math
+M_L(K^*)=\frac14\sum_{i=0}^{h-1}
+2^{s+i}3^{u-1-r-i}=C.
+\tag{RR-R35.9}
+```
+
+Every member of $\mathcal F_r(L)$ lies below $K^*$, so positivity makes this
+the attained minimum. Every nonempty subideal of $I(K^*)$ contains one of
+its poset minima, and each such minimum gives a singleton ideal. Hence
+$\mu_*$ is the attained least retained mass and $B$ is the attained maximum
+removal mass, proving (RR-R35.3). Since $I(K^*)\subseteq I(L)$ is an order
+ideal, its minima are also minima of $I(L)$; RR-C.6 therefore gives
+$B\le E(I(L))$.
+
+The weight bounds follow from
+$\omega_t=2^{\lfloor tn/u\rfloor}3^{u-1-t}$, $D=\delta3^u$, and
+$1<\Lambda_{n,u}<4/3$. Summing the lower bound and using
+$m_{\mathrm{mech}}<2^{75}$ proves the bound on $\delta$. Also
+$C<m_0 3^{u-r}<2^n/8$. Every ideal minimum has column height one, so
+$\mu_*<\Lambda_{n,u}3^u/24$, while every supported column contributes
+more than $3^u/48$ to $S_L$. RR-R33.2 and $u\ge2^{37}$ give
+$\sigma(L)-2\Lambda_{n,u}>15\,2^{27}$, proving (RR-R35.5).
+
+For $r\le24$, $3^h-2^h\ge3^{h-1}$ and
+$\delta3^{r+1}<1$, so $C\ge m_0 3^{u-r-1}>m_0D$. The TRA-S113 floors
+give $a_{24}=0$, excluding $r=25$. For $r\ge26$, they give $s\ge40$;
+TRA-S127 gives $s\le67$. Combining these with (RR-R35.5) proves
+(RR-R35.6).
+
+For (RR-R35.8), choose the least member $m=m_0q$ of the RR-R34 residue class
+with $m\ge C/D$. Its spacing is at most $8m_0$. If $s\le62$, then
+
+```math
+m<C/D+8m_0<2^{38}+2^{63}<B/D.
+```
+
+The only larger shifts allowed by the TRA-S113 floors and first support are
+$(s,r)=(65,42)$ and $(67,43)$. At $(65,42)$ an allowed odd representative
+has $q\le5$, hence $m\le5\,2^{63}<B/D$. At $(67,43)$, one has $a_r=0$:
+$g_r=0$ admits $q=1$, while $g_r=1$ is exactly the exceptional class
+excluded by TRA-S128. Thus in every case $mD\in[C,B]$. Since $B\le E(I(L))$,
+$m\le m_{\max}(L)$.
+
+**Discussion.** Hull admission and survival through the first edited phase do
+not establish an attained descendant mass, later persistence, periodic closing,
+a neutral child, MCC, or full-row exclusion.
+
 ## Open Boundary
 
 The displayed intersection characterizes a proposed proper zero descendant;
@@ -3993,3 +4137,4 @@ No unrestricted reconstruction or nonreconstruction guarantee follows.
 | `RR-R32` | `RR-R30`–`RR-R31`, the `RR-R26` reversal threshold, and finite arithmetic-progression run counting; saturated isolated failures force the symmetric double landing unless the collision bound excludes them; the unbounded two-chain family is only the explicitly defined affine/capacity relaxation and does not realize a legal parent or orbit |
 | `RR-R33` | `TRA-S124.1` with $k=48$ and `TRA-S125.1`–`.2` give the finite support, root-loss and exposure gate; the gate itself implies TRA-HC, so `TRA-S127.6` excludes the complete cheap-prefix class throughout the gated population; a finite rational logarithmic certificate verifies the displayed frontier row. This is an explicit finite corollary of existing packing and mass bounds, not a new packing theorem |
 | `RR-R34` | `RR-R18.1`, the parent odd-state equation, first-support geometry and the TRA-S113 head floors give the exact odd-multiplier residue gate and the stated fixed-$q$ early failure; no later persistence or neutral child is inferred |
+| `RR-R35` | `RR-C.6`, `RR-R14`, `RR-R33`–`RR-R34`, `TRA-S113`, `TRA-S127` and `TRA-S128` give the exact first-edit hull, its calibrated endpoints, the fixed-trial split and nonempty bounded early-admission family; no hull occupancy or later response persistence is inferred |
