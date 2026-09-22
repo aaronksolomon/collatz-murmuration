@@ -65,8 +65,8 @@ def physical_step(value: int) -> tuple[int, int]:
     return bit, (3 * value + 1) // 2 if bit else value // 2
 
 
-def source_hashes() -> dict[str, str]:
-    paths = ("tools/probe_mcc_pinned.py", "tests/test_probe_mcc_pinned.py", PREREG, ROOT_SOURCE)
+def source_hashes(paths: tuple[str, ...] | None = None) -> dict[str, str]:
+    paths = paths or ("tools/probe_mcc_pinned.py", "tests/test_probe_mcc_pinned.py", PREREG, ROOT_SOURCE)
     return {name: hashlib.sha256((REPO / name).read_bytes()).hexdigest() for name in paths}
 
 
@@ -79,7 +79,16 @@ def write_json(path: Path, value: Any) -> None:
 class Recorder:
     """Flush each row; serialize checkpoint snapshots with a one-second heartbeat."""
 
-    def __init__(self, output: Path, config: Config, roots: tuple[int, ...], *, toy: bool) -> None:
+    def __init__(
+        self,
+        output: Path,
+        config: Config,
+        roots: tuple[int, ...],
+        *,
+        toy: bool,
+        domain: str | None = None,
+        sources: tuple[str, ...] | None = None,
+    ) -> None:
         output.mkdir(parents=True, exist_ok=True)
         for name in (*ARTIFACTS, "summary.json.tmp"):
             if (output / name).exists():
@@ -95,9 +104,9 @@ class Recorder:
             current_root=None,
             root_summaries=[],
             config=asdict(config),
-            source_hashes=source_hashes(),
+            source_hashes=source_hashes(sources),
             roots=roots,
-            domain="toy_test_only" if toy else "TRA-S116 fixed sixteen roots",
+            domain="toy_test_only" if toy else domain or "TRA-S116 fixed sixteen roots",
         )
         with (output / "config.json").open("x") as handle:
             json.dump(self.state, handle, indent=2)
@@ -254,15 +263,27 @@ def run_probe(
     config: Config = Config(),
     *,
     test_roots: tuple[int, ...] | None = None,
+    registered_roots: tuple[int, ...] | None = None,
+    domain: str | None = None,
+    sources: tuple[str, ...] | None = None,
     cancel: threading.Event | None = None,
     callback: Callable[[dict[str, int]], None] | None = None,
 ) -> dict[str, Any]:
     config.validate()
-    roots = pinned_roots() if test_roots is None else test_roots
+    if test_roots is not None and registered_roots is not None:
+        raise ValueError("test_roots and registered_roots are mutually exclusive")
+    roots = test_roots if test_roots is not None else registered_roots or pinned_roots()
     if not roots or any(type(root) is not int or root <= 0 for root in roots):
         raise ValueError("roots must be positive integers")
     cancel = cancel if cancel is not None else threading.Event()
-    writer = Recorder(output, config, roots, toy=test_roots is not None)
+    writer = Recorder(
+        output,
+        config,
+        roots,
+        toy=test_roots is not None,
+        domain=domain,
+        sources=sources,
+    )
     try:
         process_roots(writer, config, roots, cancel, callback)
     except (Exception, KeyboardInterrupt) as error:

@@ -92,3 +92,17 @@ def test_overwrite_resource_expansion_and_corrupt_step_are_rejected(
     result = probe.run_probe(tmp_path / "corrupt", test_roots=(3,))
     assert result["status"] == "model_audit" and result["transitions"] == 0
     assert "recurrence disagreement" in records(tmp_path / "corrupt/errors.jsonl")[0]["error"]
+
+
+def test_registered_domain_metadata_and_mutual_exclusion(tmp_path: Path) -> None:
+    sources = ("tools/probe_mcc_pinned.py", "tests/test_probe_mcc_pinned.py")
+    result = probe.run_probe(
+        tmp_path / "registered",
+        registered_roots=(3,),
+        domain="registered fixture",
+        sources=sources,
+    )
+    assert result["domain"] == "registered fixture"
+    assert set(result["source_hashes"]) == set(sources)
+    with pytest.raises(ValueError, match="mutually exclusive"):
+        probe.run_probe(tmp_path / "invalid", test_roots=(3,), registered_roots=(5,))
