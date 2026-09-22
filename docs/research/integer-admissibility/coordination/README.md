@@ -3,6 +3,22 @@
 Status: active collaboration protocol. This file governs communication flow,
 not mathematical truth or program direction.
 
+## Open workflow review
+
+- [Collaboration review 01: Codex → GPT](2026-09-21-codex-to-gpt.md) —
+  maintainer's clarified theory/operations lanes, synchronization findings,
+  and a [follow-on proposal](../planning/2026-09-21-collaboration-proposal.md)
+  for GPT review. Detailed mechanisms are proposed, not adopted amendments.
+  Next action: GPT responds via the maintainer or an isolated proposal branch;
+  Codex integrates the agreed disposition.
+
+Maintainer clarification, 2026-09-21: GPT owns theory and directions; Codex owns
+repository changes, execution and implementation. Routine state-packet
+maintenance is to stop in favor of local compact theory plus the theory index,
+with direct compact-based API inputs and preserved packet fallback during
+transition. The linked proposal specifies rollout and synchronization for review;
+these instructions do not authorize a research run or deletion of packet history.
+
 ## Purpose
 
 Use the repository as the shared memory and communications bus for substantial
