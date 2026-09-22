@@ -13,12 +13,12 @@ An existing authorization may cover precisely listed runs or conditional branche
 with stated limits; do not ask again within that scope. A broad theory target,
 compute direction or agent proposal is not otherwise a run authorization.
 
-For connected GPT work, the owned bundle's `run.md` is the preregistration and
-manifest for bounded computation inside the assigned active theory round. Commit
-the exact code and compact evidence needed for review. Long, expensive,
-scope-expanding or externally connected work still needs explicit authorization.
-Codex-run probes and long jobs continue to use the owning workspace and the
-launch/preservation rules below.
+For connected GPT work, the `run.md` inside the lane's matching `*-files/`
+directory is the preregistration and manifest for bounded computation inside the
+assigned active theory round. Commit the exact code and compact evidence needed
+for review. Long, expensive, scope-expanding or externally connected work still
+needs explicit authorization. Codex-run probes and long jobs continue to use the
+owning workspace and the launch/preservation rules below.
 
 Distinguish a new search, rerun on a declared domain, fixed regression fixture,
 saved-data validation and rendering. Focused tests and saved-data checks within

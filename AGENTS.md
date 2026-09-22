@@ -21,7 +21,7 @@ and existing task authorization take precedence. Paths are repository-relative.
 - The maintainer and GPT jointly lead theory: the maintainer leads broad scope,
   intuition and highest-level direction; GPT leads technical mathematics.
   Codex owns repository integration, implementation, tests and execution.
-- GPT may create new coordination messages and agent-owned return bundles
+- GPT may create new coordination work files and matching artifact directories
   directly on `main`, following the scoped
   [coordination instructions](docs/research/integer-admissibility/coordination/AGENTS.md).
   Codex integrates all other canonical surfaces. Published messages and shared
@@ -36,7 +36,7 @@ and existing task authorization take precedence. Paths are repository-relative.
   research round is not permission to run computations or external models.
 - Connected GPT theory agents have standing permission to write and run bounded
   code that directly supports an assigned active theory round, using an owned
-  coordination return bundle and its run record. Long, expensive or scope-expanding
+  coordination work/file pair and its run record. Long, expensive or scope-expanding
   searches still require explicit authorization. Other concrete research runs need
   explicit user authorization and a local preregistration. Already authorized
   runs/branches within their recorded limits need no repeated confirmation.
@@ -112,7 +112,7 @@ and existing task authorization take precedence. Paths are repository-relative.
 | Small reviewed datasets/summaries | `data/` |
 | Disposable scratch | `tmp/` |
 | Research statements, ledgers, directions | Owning purpose-specific research folders |
-| Cross-agent decisions/returns | IA `coordination/`; artifact-bearing work uses an owned bundle under `coordination/returns/` |
+| Cross-agent decisions/returns | IA `coordination/`; each lane uses one `*-work.md` plus its optional matching `*-files/` directory |
 
 Research workspace roots are directory-only containers; navigation goes in
 `navigation/`, ledgers in `work/`, plans in `planning/`. Infrastructure roots keep

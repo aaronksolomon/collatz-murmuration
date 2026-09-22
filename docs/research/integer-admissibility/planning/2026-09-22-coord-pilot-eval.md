@@ -13,18 +13,20 @@ and let Codex promote one checked theorem without making the maintainer relay la
 context packets. The authority split also held: GPT led theory; Codex reconciled
 sources and canonical files; the maintainer set direction and resource policy.
 
-The system is ready for another round after one operational change: substantial
-returns need an agent-owned directory rather than a sequence of standalone prose
-messages. The AR-02 phase shows why. Parallel theory produced useful identities,
+The system is ready for another round after one operational change: each
+contribution needs one agent-owned work file and, when needed, one matching
+artifact directory rather than a sequence of standalone prose messages. The
+AR-02 phase shows why. Parallel theory produced useful identities,
 controls and a potentially important head exclusion, but supporting code and
 evidence did not travel with the strongest computational claim. Concurrent
 messages also collided on sequence `07`, a combined review preceded a late return,
 and unsafe text transport damaged TeX in another published message.
 
 The new scoped [coordination agent contract](../coordination/AGENTS.md) therefore
-uses lane-qualified return bundles, permits bounded connected-GPT computation,
-requires partial work and artifacts to be committed during the round, and keeps
-canonical promotion with Codex. The filename is `AGENTS.md`, rather than
+uses a required lane work file plus an optional same-stem files directory, permits
+bounded connected-GPT computation, requires partial work and artifacts to be
+committed during the round, and keeps canonical promotion with Codex. The filename
+is `AGENTS.md`, rather than
 `AGENTS-README.md`, so repository-aware agents load it automatically when they
 work in the coordination directory.
 
@@ -102,12 +104,12 @@ verbal reconstruction only when another agent can execute or inspect it.
 
 | Issue | Evidence | Consequence | Adopted correction |
 |---|---|---|---|
-| Artifactless computation | AR-02 T1 names four absent code/evidence files | Independent review must reconstruct or request the run; claimed reproducibility is false | Artifact-bearing work uses a return bundle with `run.md`, `code/`, `data/`, and `evidence/`; missing artifacts block promotion |
-| Global sequence race | Two immutable `2026-09-22-07-*` messages | Bare sequence IDs are ambiguous | Bundle IDs include a short owner lane; full ID is cited |
+| Artifactless computation | AR-02 T1 names four absent code/evidence files | Independent review must reconstruct or request the run; claimed reproducibility is false | Artifact-bearing work uses the lane's matching files directory with `run.md`, `code/`, `data/`, and `evidence/`; missing artifacts block promotion |
+| Global sequence race | Two immutable `2026-09-22-07-*` messages | Bare sequence IDs are ambiguous | Every agent chooses a stable codename and numbers only its own topic contributions |
 | Premature synthesis | Message 11 says combined verification; late Sol return 12 adds the strongest claim | Review state becomes stale immediately | Final synthesis lists active lanes and cannot close while a declared lane remains active |
 | Transport corruption | Messages 00, 01 and 04 contain control characters or lost TeX escapes | Equations become unsafe to reuse and require correction messages | Agents run control-character, TeX, local-link and named-artifact checks before commit |
-| Prose used as workspace | AR-02 added eleven files, 1,743 lines and 96,413 bytes in one phase | Partial work, evidence and final disposition are mixed; readers traverse chronology | One owned bundle per lane, append-only partial work, one compact final `return.md` |
-| Stale navigation | Coordination README stopped at message 03 while messages 04–13 accumulated | A new reader cannot identify the live/final return cheaply | Link the pilot evaluation and bundle contract now; future round closure updates one current-exchange pointer |
+| Prose used as workspace | AR-02 added eleven files, 1,743 lines and 96,413 bytes in one phase | Partial work, evidence and final disposition are mixed; readers traverse chronology | One append-only `*-work.md` per contribution and one optional same-stem `*-files/` directory |
+| Stale navigation | Coordination README stopped at message 03 while messages 04–13 accumulated | A new reader cannot identify the live/final return cheaply | Link the pilot evaluation and paired contract now; future round closure updates one current-exchange pointer |
 | Authorization mismatch | Root rules said theory agents do not compute, while connected GPT did a large exact run | Agents cannot tell whether execution was allowed or how to package it | Standing bounded connected-GPT permission is explicit; large/expensive expansions still require authorization |
 
 ## Context and expected token cost
@@ -125,9 +127,9 @@ remaining cost came from chronological overlap: partial returns restated imports
 joint reviews restated partial returns, and a late independent return arrived after
 the combined synthesis.
 
-The bundle design reduces expected cost in four ways:
+The paired work/files design reduces expected cost in four ways:
 
-- another agent reads the current `return.md` and only the relevant partial or
+- another agent reads the current `*-work.md` and only the relevant partial or
   artifact, rather than every communication in order;
 - stable source IDs replace copied context while exact baseline commits preserve
   meaning;
@@ -142,15 +144,17 @@ first counterexample or certificate needed for the next action.
 
 ## Operating model for the next pilot
 
-1. A theory round names its target, active lanes, baseline and limits once.
-2. Each substantial lane creates one directory under `coordination/returns/` and
-   records owner/scope before editing or execution.
-3. Partial mathematics and reusable code are committed to that directory as they
-   stabilize. Other agents inspect and cite them without editing the lane.
+1. A theory round names its target, active codenames, baseline and limits once.
+2. Each contribution creates `YYYY-MM-DD-TOPIC-CODE-NN-work.md` and records
+   owner/scope before editing or execution.
+3. Partial mathematics is appended to that file. Reusable code and evidence go in
+   the optional exact same-stem `*-files/` directory. Other agents inspect and cite
+   them without editing the lane.
 4. Any computation records its domain, predicate, resource bound and command in
-   `run.md` before launch. Compact evidence and a checker are part of the return.
-5. Each lane finishes with a compact `return.md`. One synthesis consumes every
-   returned lane or explicitly leaves a named lane pending.
+   the files directory's `run.md` before launch. Compact evidence and a checker
+   accompany the work file.
+5. Each work file ends with a compact synthesis. One synthesis consumes every
+   declared lane or explicitly leaves a named lane pending.
 6. Codex performs source, overlap and reproducibility review; only accepted claims
    move to canonical results, indexes, ledgers or shared code.
 7. The maintainer and GPT review the high-level consequence and choose continuation
@@ -161,11 +165,11 @@ first counterexample or certificate needed for the next action.
 
 - Pause further AR-02 theory expansion as requested by the maintainer.
 - Request or recover the missing Sol T1 source manifest, exact programs, compact
-  evidence and checker as one return bundle before mathematical integration.
+  evidence and checker in a codename work/file pair before mathematical integration.
 - Do not rerun the billion-root computation merely from the prose report. First
   inspect the delivered algorithms and certificate; choose the smallest adequate
   independent verification after that review.
 - Preserve messages 00, 01, 04 and both 07 files unchanged. Their correction and
   identity issues are now explicit historical evidence for the revised protocol.
-- Trial the bundle workflow on the next connected multi-agent round, then evaluate
+- Trial the paired workflow on the next connected multi-agent round, then evaluate
   whether partial-result visibility reduced duplicate work and synthesis size.

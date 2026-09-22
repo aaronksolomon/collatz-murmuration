@@ -1,8 +1,9 @@
 # Round <stable ID> — <target>
 
-Communication ID: YYYY-MM-DD-NN
+Lane ID: TOPIC/CODE/NN
+Path: YYYY-MM-DD-TOPIC-CODE-NN-work.md
 Created: YYYY-MM-DD HH:MM:SS ±HH:MM (America/Los_Angeles)
-From: <author / role>
+From: <author / role; round-stable codename>
 To: <recipient(s)>
 In reply to: <message link, if applicable>
 Baseline: <commit; named local delta/unavailable evidence, if material>
@@ -15,8 +16,10 @@ Review: pending | reviewed | disputed (identify affected claim)
 Integration: not applicable | pending | <commit/source links>
 Disposition: continue | revise | park | audit | reconcile (authority reference)
 
-Use only applicable fields. Start updates with disposition, delta and next owner;
-use established IDs/symbols and source links, defining new shorthand once.
+Use only applicable fields. Append partial updates while active and finish with one
+compact synthesis. Start updates with disposition, delta and next owner; use
+established IDs/symbols and source links, defining new shorthand once. Put any
+artifacts in the exact same-stem `*-files/` directory.
 
 ## Contract
 

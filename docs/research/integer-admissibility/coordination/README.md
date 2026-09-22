@@ -12,7 +12,7 @@ chronology in work ledgers, selection in directions, and raw evidence in
   connected coordination trial is complete. Research scoping was strong; missing
   computational artifacts, concurrent sequence collision, late-return synthesis
   and repeated TeX transport damage motivate the adopted
-  [agent-owned return-bundle contract](AGENTS.md).
+  [agent-owned work/file-pair contract](AGENTS.md).
 - [GPT review](2026-09-21-01-gpt-review-suggestions.md) and
   [Codex refinements](2026-09-21-02-codex-review.md): accepted by the maintainer,
   including task/reuse-triggered compact companions.
@@ -46,7 +46,7 @@ chronology in work ledgers, selection in directions, and raw evidence in
 | Actor | Authority and contribution |
 |---|---|
 | Maintainer | Joint theory leadership: broad scope, highest-level direction, intuition, connections and targets; resource permissions and final override. Reviews substantial findings with GPT in chat. |
-| Connected GPT | Joint theory leadership: technical mathematics, exact hypotheses, proof architecture, adversarial assessment and synthesis within agreed scope. May run bounded supporting code in an owned return bundle. Critically tests intuitive proposals. |
+| Connected GPT | Joint theory leadership: technical mathematics, exact hypotheses, proof architecture, adversarial assessment and synthesis within agreed scope. May run bounded supporting code in its owned work/file pair. Critically tests intuitive proposals. |
 | Codex agents | Source/scope verification, repository integrity, implementation, focused tests, authorized execution, provenance and canonical integration. |
 | API theory/audit agents | Assigned bounded lemma, alternative attack or independent review; no independent program, repository-write or execution authority. |
 
@@ -58,11 +58,11 @@ of scope, direction, resources or unresolved priorities to maintainer/GPT chat.
 
 ## Canonical writes and synchronization
 
-GPT may create **new** dated/sequential files and agent-owned artifact bundles in
-this coordination folder directly on `main`, following the scoped
+GPT may create **new** agent-owned coordination work files and matching artifact
+directories directly on `main`, following the scoped
 [agent contract](AGENTS.md). It does not edit published messages, another lane's
-bundle, shared round records, canonical results/directions, navigation or shared
-code. Supply other proposed changes in a new message, an owned return bundle or
+work/files, shared round records, canonical results/directions, navigation or
+shared code. Supply other proposed changes in an owned work/file pair or
 an isolated branch with baseline, owned paths and scope. Codex integrates those
 changes; one Codex integrator performs Git mutations on canonical surfaces in a
 shared checkout. No PR ceremony is required.
@@ -139,14 +139,15 @@ A pause or “new idea needed” alone is not a productive successor. An unfores
 outcome pauses dependent compute until the strategy is reconciled. Ordinary
 returns do not automatically rewrite canonical directions or high-level summaries.
 
-## Execution, return bundles, API allocation and stop rules
+## Execution, return files, API allocation and stop rules
 
 Follow the [computation contract](../../../workflow/computation.md) and scoped
 [agent contract](AGENTS.md). Connected GPT theory agents may write and run bounded
 code inside an assigned active theory round under the maintainer's standing
-authorization. Artifact-bearing or parallel work goes in one lane-owned directory
-under `returns/`; its `run.md` records the computation before launch, and its code,
-compact evidence and final `return.md` travel together. This permission does not
+authorization. Artifact-bearing or parallel work uses one lane-owned pair: a
+required `*-work.md` plus its optional matching `*-files/` directory. The
+directory's `run.md` records computation before launch; code and compact evidence
+travel with the work file. This permission does not
 cover paid API/model dispatch, external services, dependency installation,
 open-ended searches or material resource/scope expansion.
 
@@ -208,22 +209,17 @@ state registry. Reuse unchanged source reviews and record only affected deltas.
 
 ### Communication names and timestamps
 
-- New communications: `YYYY-MM-DD-NN-short-topic.md`; README/templates exempt.
-- Artifact-bearing or parallel returns:
-  `returns/YYYY-MM-DD-NN-LANE-short-topic/`. The full lane-qualified directory is
-  the return ID; see [AGENTS](AGENTS.md). Prefer a bundle to a chain of interim
-  messages when code, data, evidence or several partial results must travel.
-- Date: `America/Los_Angeles`; shared daily sequence across authors, starting `00`,
-  then `01`, etc. At least two digits; continue `100` without wrapping.
-- Check shared repository and pending local messages; choose above that day's
-  maximum. Branch numbers are provisional. Codex resolves collisions by renumbering
-  unpublished incoming files/links; published names remain stable. Concurrent
-  bundle lanes may share a provisional number because the lane-qualified IDs remain
-  distinct; cite the full ID. No counter file.
-- Header: communication ID, author, recipient, full creation timestamp including
-  UTC offset/timezone, e.g. `2026-09-21 18:09:22 -07:00 (America/Los_Angeles)`.
-  Link the preceding message for replies; include baseline for substantial returns.
-- Keep creation time/filename stable. Timestamp substantive additions. Preserve
-  existing unnumbered filenames; they consume no sequence numbers.
+- New work: `YYYY-MM-DD-TOPIC-CODE-NN-work.md`; optional artifacts use the exact
+  matching `YYYY-MM-DD-TOPIC-CODE-NN-files/` directory. See [AGENTS](AGENTS.md).
+- Date: `America/Los_Angeles`. `CODE` is the agent's self-selected round-stable
+  3–5 character codename. `NN` is that code's contribution sequence within the
+  topic, starting at `01`, independent of other lanes.
+- Use a compact citation such as `FOX1/01` only after linking the full path once.
+  Agent-local numbering removes the global allocation race; no counter file or
+  renumbering is needed.
+- Header: full lane ID, author/code, recipient, full creation timestamp including
+  UTC offset/timezone, baseline, topic/round, scope and status.
+- Preserve old communication names and their sequence identities. Apply the paired
+  format prospectively; do not rename published history.
 
 [Original naming adoption](2026-09-21-00-comms-naming.md).
