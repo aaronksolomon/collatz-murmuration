@@ -1,6 +1,6 @@
 # Physical-factor family exclusion
 
-Date: 2026-09-13. Status: proved symbolic results; no full-row exclusion.
+Date: 2026-09-19. Status: proved symbolic results; no full-row exclusion.
 This file follows the [results-file standard](../../../../results-file-standard.md),
 including stable labels, explicit status/scope, derivations and reusable
 named subresults. [Detailed derivation](../proofs/DX-factor-connector.md);
@@ -575,6 +575,298 @@ the integer $x_r$. An ancestral representative need not be cyclic and may
 be divisible by three. Its actual lower-barrier failure must be established;
 mere exclusion of that representative as a cycle does not transfer.
 
+## DX-R17 — Physical low-height occupancy and dyadic mass
+
+**Bound Result.** **Status: Proved.** Let $L\in\mathcal L_{u,z}$.
+Every physical position has a unique representation $j=j_t+k$,
+$0\le t<u$, $0\le k\le g_t$. Define the following operators only
+within this result:
+
+```math
+\begin{aligned}
+\operatorname{EffHt}_L(j_t+k)
+&:=\begin{cases}
+L_t,&k=0,\\
+L_t+1-k,&1\le k\le g_t,
+\end{cases}\\
+\operatorname{LowPhys}_h(L)
+&:=\#\{0\le j<n:\operatorname{EffHt}_L(j)\le h\}
+\qquad(h\in\mathbb Z_{\ge0}).
+\end{aligned}
+\tag{DX-R17.1}
+```
+
+Retain the base length defined in
+[DXF.C6](../proofs/DX-factor-connector.md#optional-elimination-of-height)
+and the unweighted temporal coordinate of
+[WFE-W2](../../word-floor-exclusion/results/word-floor-exclusion-results.md#wfe-w2--low-height-mass-identity):
+
+```math
+\begin{gathered}
+\operatorname{BaseLen}(n,u)
+:=\min\{b\in\mathbb Z_{\ge1}:2^b\ge3m_{\mathrm{mech}}+\tfrac12\},
+\qquad b:=\operatorname{BaseLen}(n,u),\\
+Q_2(L):=\sum_{t=0}^{u-1}2^{-L_t}.
+\tag{DX-R17.2}
+\end{gathered}
+```
+
+For every full-zero profile and every integer $h\ge0$,
+
+```math
+\boxed{
+L\in\mathcal Z_{u,z}\Longrightarrow
+\operatorname{LowPhys}_h(L)
+\le h+b+1+\operatorname{rise}(L)
+ +(h+b-1)\operatorname{chg}(L).}
+\tag{DX-R17.3}
+```
+
+Consequently,
+
+```math
+\boxed{
+L\in\mathcal Z_{u,z}\Longrightarrow
+Q_2(L)\le
+\bigl(\operatorname{chg}(L)+1\bigr)\operatorname{BaseLen}(n,u)
++\operatorname{rise}(L)+2.}
+\tag{DX-R17.4}
+```
+
+**Proof.**
+
+1. **Physical state envelope.** Legality and $a_t\le1$ give
+   $g_t\le L_t+1$, so $0\le\operatorname{EffHt}_L(j)\le H(L)$.
+   At an odd position, (DX-C.2) gives
+   $X_{j_t}^{\mathrm{ph}}<2^{L_t+1}m_{\mathrm{mech}}
+   <3\cdot2^{L_t}m_{\mathrm{mech}}+1/2$.
+   At a subsequent zero position, the physical recurrence gives
+
+   ```math
+   X_{j_t+k}^{\mathrm{ph}}
+   =\frac{3X_{j_t}^{\mathrm{ph}}+1}{2^k}
+   <3\cdot2^{L_t+1-k}m_{\mathrm{mech}}+\tfrac12
+   \qquad(1\le k\le g_t).
+   \tag{DX-R17.5}
+   ```
+
+   Thus every position counted by $\operatorname{LowPhys}_h(L)$ has
+   state strictly below $3\cdot2^h m_{\mathrm{mech}}+1/2$.
+2. **Integer separation.** Put $\ell=h+b\ge1$. The base-length
+   condition gives $2^\ell\ge3\cdot2^h m_{\mathrm{mech}}+1/2$.
+   On the full-zero branch the physical states are distinct positive
+   integers. If two counted positions had the same length-$\ell$ factor,
+   its affine identity would make their nonzero starting-state difference
+   divisible by $2^\ell$. Its absolute value is strictly below
+   $3\cdot2^h m_{\mathrm{mech}}+1/2\le2^\ell$, a contradiction.
+3. **Factor count.** When $\ell<n$, counted positions therefore have
+   distinct factors. Apply (DX-R1.1),
+   $p_{w(L)}^{\mathrm{cyc}}(\ell)
+   \le\ell+1+\operatorname{rise}(L)+(\ell-1)\operatorname{chg}(L)$,
+   to prove (DX-R17.3). If $\ell\ge n$, its right side is at least
+   $\ell+1\ge n$, while $\operatorname{LowPhys}_h(L)\le n$.
+4. **Temporal dyadic mass.** The odd starts form a subset of the
+   physical starts. With the following count local to this proof,
+
+   ```math
+   \begin{gathered}
+   \operatorname{LowOdd}_{<k}(L):=\#\{t:L_t<k\}\qquad(k\ge1),\\
+   \operatorname{LowOdd}_{<k}(L)
+   \le\operatorname{LowPhys}_{k-1}(L)
+   \le k+b+\operatorname{rise}(L)
+   +(k+b-2)\operatorname{chg}(L),\\
+   Q_2(L)=\sum_{k\ge1}2^{-k}\operatorname{LowOdd}_{<k}(L).
+   \tag{DX-R17.6}
+   \end{gathered}
+   ```
+
+   The last equality is WFE-W2's layer identity, also obtained directly
+   from $2^{-L_t}=\sum_{k>L_t}2^{-k}$. Sum the preceding bound and
+   use $\sum_{k\ge1}2^{-k}=1$ and $\sum_{k\ge1}k2^{-k}=2$
+   to obtain (DX-R17.4).
+
+**Discussion.** This extends DX-R3's odd-start localization to physical
+phases and derives an unweighted temporal dyadic-mass bound from DX-R1.
+No exposure, minimality, basin bound, or logarithmic-form estimate is a
+premise. For rational nonzero-phase profiles, integer separation instead
+applies to denominator-cleared states and does not imply (DX-R17.3).
+The result does not establish MCC or exclude profiles satisfying its bounds.
+
+The physical count uses a weak effective-height cutoff; WFE-W2's temporal
+odd count uses a strict cutoff. The unweighted $Q_2$ here is distinct from
+[WFE-W8](../../word-floor-exclusion/results/word-floor-exclusion-results.md#wfe-w8--exact-canonical-root-green-measure-and-sharpened-dyadic-ceiling)'s
+weighted $Q_{2,\pi_0}=\sum_t\pi_0(t)2^{-L_t}$, where
+$\pi_0(t)=2^{t+U_t}3^{u-1-t}/\rho(w(0))$. Any conversion to an orbit-floor or
+basin exclusion requires that result's separate weight and scope bounds.
+
 Sources: [RWZ](../../root-word-zero-exclusion/results/root-word-zero-exclusion-results.md),
 [TRA-S105–S106](../../../shared-research/tractable-row-atlas/results/tra-phase-rejection-results.md),
-[TRA-S126](../../../shared-research/tractable-row-atlas/results/tra-mcc-results.md).
+[TRA-S126](../../../shared-research/tractable-row-atlas/results/tra-mcc-results.md),
+[WFE-W2 and WFE-W8](../../word-floor-exclusion/results/word-floor-exclusion-results.md),
+[DC theory work, Entry 5](../../../descent-completion/work/DC-work-01.md#entry-5--minimality-return-and-factor-bound-overlap).
+
+## DX-R18 — Mechanical-Edit Incidence Packing
+
+**Bound Result.** **Status: Proved; the uniform support consequence
+additionally imports CC-R11.**
+
+Define the support cardinality and the theorem-local entropy function by
+
+```math
+\begin{gathered}
+\sigma(L):=\#\{0\le t<u:L_t>0\},\\
+\operatorname{EditEnt}(p):=
+\begin{cases}
+-2p\log_2p-(1-2p)\log_2(1-2p),&0\le p\le1/3,\\
+\log_2 3,&p\ge1/3,
+\end{cases}
+\qquad 0\log_2 0:=0.
+\end{gathered}
+\tag{DX-R18.1}
+```
+
+**Bound Result. Selected-start lemma.** For every legal $L$, every integer
+$\ell\ge1$ with $2\ell<n$, and every nonempty set $\mathcal A$ of physical starts,
+
+```math
+\begin{gathered}
+\mathcal A\subseteq\mathbb Z/n\mathbb Z,\quad N:=|\mathcal A|,\\
+\#\{w(L)[j:j+\ell]:j\in\mathcal A\}=N\\
+\Longrightarrow\quad
+\boxed{\log_2N\le\log_2(2\ell+1)
+ +\ell\operatorname{EditEnt}\!\left(\frac{\operatorname{rise}(L)}N\right).}
+\end{gathered}
+\tag{DX-R18.2}
+```
+
+All factor intervals are cyclic. No integrality or height bound is required
+in this lemma.
+
+**Bound Result. Zero-height specialization.** Put
+
+```math
+\ell_0:=\min\{\ell\in\mathbb Z_{\ge1}:2^\ell\ge2m_{\mathrm{mech}}\},
+\qquad N_{\mathrm{odd},0}:=u-\sigma(L)\ge1.
+\tag{DX-R18.3}
+```
+
+Then
+
+```math
+\boxed{
+L\in\mathcal Z_{u,z},\quad2\ell_0<n
+\Longrightarrow
+N_{\mathrm{odd},0}\le(2\ell_0+1)
+2^{\ell_0\operatorname{EditEnt}(\operatorname{rise}(L)/N_{\mathrm{odd},0})}.}
+\tag{DX-R18.4}
+```
+
+**Bound Result. Physical-low-height specialization.** With DX-R17's
+effective-height count and base length, set
+
+```math
+h\in\mathbb Z_{\ge0},\qquad
+N_h^{\mathrm{ph}}:=\operatorname{LowPhys}_h(L),\qquad
+\ell_h^{\mathrm{ph}}:=h+\operatorname{BaseLen}(n,u).
+\tag{DX-R18.5}
+```
+
+Then
+
+```math
+\boxed{
+L\in\mathcal Z_{u,z},\quad N_h^{\mathrm{ph}}>0,\quad2\ell_h^{\mathrm{ph}}<n
+\Longrightarrow
+N_h^{\mathrm{ph}}\le(2\ell_h^{\mathrm{ph}}+1)
+2^{\ell_h^{\mathrm{ph}}\operatorname{EditEnt}(\operatorname{rise}(L)/N_h^{\mathrm{ph}})}.}
+\tag{DX-R18.6}
+```
+
+**Bound Result. Uniform support density.** The imported
+[CC-R11 denominator bound](../../../../cycle-bounds/cycle-bounds-results.md#cc-r11--explicit-two-log-denominator-lower-bound)
+and [RR-R21.1 mechanical numerator ceiling](../../../descent-completion/relative-response/results/relative-response-results.md#rr-r21-logarithmic-matched-continuation-forces-closing)
+give
+
+```math
+\begin{gathered}
+D>\frac{2^n}{1000n^{13.3}},\qquad
+\rho(w(0))<\frac u3\,2^n,\\
+m_{\mathrm{mech}}<\frac{1000}{3}n^{14.3},\qquad
+\ell_0\le\frac{143}{10}\log_2 n+O(1),\qquad
+2\ell_0<n\quad(n\text{ sufficiently large}).
+\end{gathered}
+\tag{DX-R18.7}
+```
+
+Uniformly on the common domain,
+
+```math
+\boxed{
+\exists c>0\ \exists n_0\ \forall(n,u)\ \forall L\in\mathcal Z_{u,z}:
+\quad n\ge n_0\Longrightarrow\sigma(L)\ge cu.}
+\tag{DX-R18.8}
+```
+
+**Proof.**
+
+1. For $d_t=L_{t+1}-L_t$, legality gives $d_t\le a_t\le1$. A positive increment
+   deletes the one mechanical zero following that odd phase. A negative
+   increment inserts $-d_t$ zeros after the retained mechanical gap. The
+   zero total increment gives exactly $\operatorname{rise}(L)$ deletions and
+   $\operatorname{rise}(L)$ inserted zeros. Mark each inserted output zero by
+   $\mathtt i$, the retained one preceding each deleted zero by $\mathtt d$,
+   and every other retained output position by $\mathtt k$. Each of the first
+   two marker types has $\operatorname{rise}(L)$ occurrences.
+
+2. At any physical output start, choose the mechanical cursor at the next
+   original bit to be consumed. Given its length-$2\ell$ mechanical factor
+   and the next $\ell$ output labels, decode $\mathtt i$ by outputting zero and consuming
+   no mechanical bit; decode $\mathtt k$ by outputting and consuming one mechanical
+   bit; decode $\mathtt d$ by outputting the current mechanical one and consuming it
+   together with its following deleted zero. At most $2\ell$ mechanical bits
+   are needed. This includes starts inside inserted blocks and windows
+   crossing the canonical cut. RWZ-R31a supplies $2\ell+1$ possible mechanical
+   factors. Distinct output factors therefore have distinct chosen codes.
+
+3. Let $p=\operatorname{rise}(L)/N$. If $0<p<1/3$, assign label probabilities
+   $p,p,1-2p$ and use the uniform distribution on the $2\ell+1$ mechanical-factor values.
+   The distinct chosen codes have positive product weights $q_j$ with
+   $\sum_jq_j\le1$. Arithmetic-geometric mean gives
+   $\log_2N\le N^{-1}\sum_j(-\log_2q_j)$. Each marker belongs to at most $\ell$
+   selected windows, so the total count of each edit label is at most
+   $\ell\operatorname{rise}(L)$. An edit label costs more than $\mathtt k$ because $p<1-2p$.
+   Substitution bounds the mean code cost by
+   $\log_2(2\ell+1)+\ell\operatorname{EditEnt}(p)$, proving (DX-R18.2).
+   For $p\ge1/3$ use uniform label probabilities; for $p=0$ all labels are
+   $\mathtt k$ and $N\le2\ell+1$.
+   This product distribution is a counting device, not a claim that
+   overlapping observed factors are independent.
+
+4. The $N_{\mathrm{odd},0}$ odd starts with $L_t=0$ are distinct physical starts. On a full
+   zero, DX-C.2 places their distinct positive integer states below
+   $2m_{\mathrm{mech}}\le2^{\ell_0}$. Equal length-$\ell_0$ factors would make a positive
+   state difference, strictly less than $2^{\ell_0}$, divisible by $2^{\ell_0}$.
+   Thus those factors are distinct; apply (DX-R18.2). The bound $N_{\mathrm{odd},0}\ge1$
+   follows from $L_0=0$. Similarly DX-R17.5 bounds states counted by $N_h^{\mathrm{ph}}$
+   strictly below $3\cdot2^h m_{\mathrm{mech}}+1/2\le2^{\ell_h^{\mathrm{ph}}}$.
+   The same distinct-factor
+   argument gives (DX-R18.6).
+
+5. Divide the numerator ceiling by the CC-R11 denominator bound and use
+   $u<n$ to obtain (DX-R18.7). Its constants are uniform in the common
+   strip $u<n<2u$. The function $\operatorname{EditEnt}$ is continuous at zero and increasing
+   on $[0,1/3]$. Choose a fixed $c\in(0,1/4)$ sufficiently small that
+   $(143/10)\operatorname{EditEnt}(c/(1-c))<1$. If $\sigma(L)\le cu$ along arbitrarily large
+   zero rows, then $N_{\mathrm{odd},0}\ge(1-c)u$ and $\operatorname{rise}(L)\le\sigma(L)$ give
+   $\operatorname{rise}(L)/N_{\mathrm{odd},0}\le c/(1-c)$. The left side of (DX-R18.2) is at least
+   $\log_2n+O(1)$, while (DX-R18.7) bounds its right side by
+   $[(143/10)\operatorname{EditEnt}(c/(1-c))]\log_2n+O(\log\log n)$.
+   The fixed coefficient is below one, a contradiction for sufficiently
+   large $n$. This proves the uniform assertion (DX-R18.8).
+
+**Discussion.** The combinatorial estimate does not require a zero.
+Its integer-state specializations do. Neither exposure, phase minimality,
+maximum height nor a minimum-state root is assumed. The support bound
+does not assert existence of zeros or exclude the whole common domain.
+
+Source: [DC theory work, Entry 18](../../../descent-completion/work/DC-work-01.md#entry-18--mechanical-edit-packing-and-exclusion-inside-a-nonempty-root-fiber).

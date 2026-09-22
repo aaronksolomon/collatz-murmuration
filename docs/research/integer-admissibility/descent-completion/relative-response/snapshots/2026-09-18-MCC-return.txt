@@ -1,0 +1,1026 @@
+The direct calculation leads to three useful pieces: **an exact integer-carry construction for a neutral descendant, a descent certificate depending only on shallow bridge heights, and a closing lemma that does not assume a neutral endpoint.** None yet proves that the required construction exists for every hypothetical positive full zero.
+
+There is also an important correction: **I was wrong to say that the semigroup-gap poset disappears for negative cycles.** The poset is independent of the sign of \(D\). What changes sign is the associated periodic orbit—and the periodic response that will be central below. Correcting this gives us a concrete calibration against which to test the argument.
+
+I will distinguish proved identities and conditional lemmas from the implication that remains unproved. Some of these formulas unpack retained carry and first-difference results; I am not claiming novelty relative to every later repository ledger.
+
+## 1. The negative-cycle calibration actually exists in this poset
+
+The definitions
+
+$$
+\Gamma_{u,z}=\langle u,z\rangle,
+\qquad
+P_{u,z}=\mathbb Z_{\ge0}\setminus\Gamma_{u,z}
+$$
+
+make sense for coprime positive \(u,z\), independently of whether
+
+$$
+D=2^{u+z}-3^u
+$$
+
+is positive or negative. The retained research also explicitly recognizes a positive-height \(-17\) atom in the signed setting.  
+
+Here is its exact realization in the conventions we have been using:
+
+$$
+(u,z)=(7,4),\qquad D=2^{11}-3^7=-139,
+$$
+
+$$
+L=(0,0,1,1,1,1,2),
+\qquad
+w(L)=11110111000.
+$$
+
+Its odd positions are
+
+$$
+p=(0,1,2,3,5,6,7),
+$$
+
+and
+
+$$
+\begin{aligned}
+\rho(L)
+&=729+486+324+216+288+192+128\\
+&=2363=(-139)(-17).
+\end{aligned}
+$$
+
+The bridge ideal and weights are
+
+$$
+\begin{array}{c|rrrrrr}
+g&1&2&3&5&6&10\\ \hline
+s_+(g)&81&72&64&54&48&32 .
+\end{array}
+$$
+
+Thus
+
+$$
+S_+(I)=351,
+\qquad
+\rho_{\rm mech}=3767,
+\qquad
+3767-4(351)=2363.
+$$
+
+We can even check **by hand that this zero ideal has no neutral proper descendant**.
+
+Its induced poset has two disconnected components:
+
+$$
+1\prec5,
+$$
+
+and
+
+$$
+2\prec6\prec10,\qquad 3\prec10.
+$$
+
+The possible upper-filter masses in the first component are
+
+$$
+A=\{0,54,135\},
+$$
+
+and in the second they are
+
+$$
+B=\{0,32,80,96,144,152,216\}.
+$$
+
+Consequently every removable-filter mass belongs to \(A+B\). Since the total mass is \(351<3(139)\), a nonempty neutral filter would have to weigh \(139\) or \(278\). Neither occurs in \(A+B\).
+
+Moreover, a proper filter of mass \(287\) does exist: leave only the ideal \(\{3\}\), of weight \(64\). So the analogous exposure condition holds, yet no neutral descent exists.
+
+**This is a genuine counterexample to a sign-uniform version of MCC—not a hypothetical positive counterexample.**
+
+The positive theorem must use
+
+$$
+D>0,
+$$
+
+or equivalently the positivity of the periodic states, somewhere essential. It cannot use “the poset exists” as the distinction.
+
+---
+
+## 2. Put a generic hypothetical positive zero directly into cell coordinates
+
+From here onward, fix the positive coprime core
+
+$$
+0<z<u,\qquad \gcd(u,z)=1,\qquad n=u+z,\qquad D=2^n-3^u>1.
+$$
+
+This is a row-wise investigation. The noncoprime extension remains separate.
+
+Write
+
+$$
+U_t=\left\lfloor\frac{tz}{u}\right\rfloor,
+\qquad
+a_t=U_{t+1}-U_t,
+$$
+
+and let \(L\) be legal:
+
+$$
+L_0=L_u=0,\qquad L_t\ge0,\qquad L_{t+1}\le L_t+a_t.
+$$
+
+The odd positions and intervening zero counts are
+
+$$
+p_t=t+U_t-L_t,\qquad p_u=n,
+$$
+
+$$
+g_t=p_{t+1}-p_t-1.
+$$
+
+These are the retained bridge-to-word conventions. 
+
+Define the contribution of the \(t\)-th odd symbol by
+
+$$
+A_t:=2^{p_t}3^{u-1-t}.
+$$
+
+Then
+
+$$
+\rho(L)=\sum_{t=0}^{u-1}A_t.
+$$
+
+The temporal cell \((t,h)\), with \(1\le h\le L_t\), has gap label and weight
+
+$$
+g(t,h)=[tz]_u+u(h-1),
+$$
+
+$$
+s_+(t,h)=2^{t+U_t-h-2}3^{u-1-t}.
+$$
+
+This is the temporal version of the Frobenius-cell formula in the research packet. 
+
+### A removal profile describes the entire filter
+
+Suppose \(K\le L\). Set
+
+$$
+d_t:=L_t-K_t.
+$$
+
+Then \(d_t\) is the number of cells removed from column \(t\). The exact conditions for a legal removal are
+
+$$
+0\le d_t\le L_t,\qquad d_0=d_u=0,
+$$
+
+and
+
+$$
+\boxed{g_t-d_t+d_{t+1}\ge0.}
+\tag{1}
+$$
+
+The child’s odd positions are \(p_t+d_t\). Therefore, writing
+
+$$
+F=I(L)\setminus I(K),\qquad m=S_+(F),
+$$
+
+we obtain
+
+$$
+\boxed{
+4m=\rho(K)-\rho(L)
+=\sum_{t=0}^{u-1}A_t(2^{d_t}-1).
+}
+\tag{2}
+$$
+
+This is the basic formula I will use. It retains both the exact arithmetic and the legal-removal constraints.
+
+Now assume the parent is a full zero:
+
+$$
+\rho(L)=Dx_0,\qquad x_0\in\mathbb Z_{>0}.
+$$
+
+A neutral removal has
+
+$$
+m=rD,\qquad r\ge1,
+$$
+
+and its root would be
+
+$$
+\boxed{x_0'=x_0+4r.}
+\tag{3}
+$$
+
+Thus the proposed descent decreases the ideal but **increases its canonical root state**.
+
+### What full-zero divisibility already gives
+
+For an actual binary word, endpoint divisibility gives the entire integral periodic orbit; it is not necessary to postulate additional, independent prefix-integrality conditions.
+
+Indeed, for a first bit \(b\in\{0,1\}\),
+
+$$
+\rho(\operatorname{rot}w)
+=\frac{3^b\rho(w)+bD}{2}.
+$$
+
+Starting with \(\rho(w)=Dx_0\), and using the oddness of \(D\), each rotation supplies an integer successor with the required parity. With \(D>0\), every rotated numerator is positive, so all states are positive. This agrees with the retained integral-cycle criterion.  
+
+Let \(x_t\) denote the resulting odd states. They satisfy
+
+$$
+\boxed{
+2^{g_t+1}x_{t+1}=3x_t+1,
+\qquad x_t\in\mathbb Z_{>0}\text{ odd}.
+}
+\tag{4}
+$$
+
+The question is what these positive integers force about legal \(d\).
+
+---
+
+## 3. An exact constructive carry lemma
+
+Here is a direct formulation that does not start by assuming a child zero exists.
+
+Define the cyclic linear operator
+
+$$
+(\mathcal B_Lc)_t:=2^{g_t+1}c_{t+1}-3c_t.
+$$
+
+The parent orbit satisfies
+
+$$
+\mathcal B_Lx=\mathbf1.
+$$
+
+### Lemma 1 — Anchored integer-carry criterion
+
+For a full-zero parent \(L\), a nonzero legal removal profile \(d\) gives a neutral descendant **if and only if** there is a cyclic integer vector \(c\) satisfying
+
+$$
+\boxed{
+2^{g_t+1}c_{t+1}
+=
+3c_t+2^{d_t}-1.
+}
+\tag{5}
+$$
+
+For such a removal,
+
+$$
+c_t>0\quad\text{for every }t,
+\qquad
+c_0=4r.
+$$
+
+#### Forward proof
+
+Suppose the child has odd states \(y_t\). Define
+
+$$
+c_t:=2^{d_t}y_t-x_t.
+$$
+
+The child equation is
+
+$$
+2^{g_t-d_t+d_{t+1}+1}y_{t+1}=3y_t+1.
+$$
+
+Multiply by \(2^{d_t}\), subtract the parent equation, and obtain
+
+$$
+2^{g_t+1}c_{t+1}=3c_t+2^{d_t}-1.
+$$
+
+The coordinates are integers because both parent and child states are integers.
+
+#### Converse proof
+
+Suppose instead that we construct an integer vector \(c\) satisfying (5), with \(d\) satisfying the legal bounds (1). Define
+
+$$
+y_t:=\frac{x_t+c_t}{2^{d_t}}.
+$$
+
+The same calculation in reverse gives
+
+$$
+2^{g_t-d_t+d_{t+1}+1}y_{t+1}=3y_t+1.
+$$
+
+Thus \(y\) is the rational periodic orbit associated with \(K=L-d\).
+
+Each \(y_t\) has a denominator that is a power of \(2\), because \(x_t,c_t\) are integers. But a periodic orbit on this row has denominator dividing the odd integer \(D\). Hence
+
+$$
+y_t\in\mathbb Z.
+$$
+
+This intersection of denominator restrictions is useful:
+
+$$
+\boxed{
+\text{dyadic denominator}
+\quad+\quad
+\text{denominator dividing odd }D
+\quad\Longrightarrow\quad
+\text{integer}.
+}
+$$
+
+Finally, composing (5) around the cycle gives
+
+$$
+Dc_0=\sum_t A_t(2^{d_t}-1).
+$$
+
+For nonzero \(d\), the right side is positive. The analogous formula at every cyclic root gives \(c_t>0\). Since \(d_0=0\),
+
+$$
+y_0-x_0=c_0=\frac{4m}{D}=4r.
+$$
+
+This proves the lemma.
+
+This is an explicit odd-state version of the retained carry-integrality viewpoint, not an additional independent congruence. 
+
+### What we now have to construct
+
+The problem has become:
+
+$$
+\boxed{
+\begin{gathered}
+0\le d_t\le L_t,\quad d_0=0,\quad d\ne0,\\
+g_t-d_t+d_{t+1}\ge0,\\
+\mathcal B_Lc=2^d-\mathbf1,\qquad c\in\mathbb Z^u.
+\end{gathered}}
+\tag{6}
+$$
+
+Here \(2^d\) is coordinatewise.
+
+This is more explicit than “find a neutral filter,” but its equivalence alone does not establish existence.
+
+---
+
+## 4. Full-zero arithmetic supplies a carry—but initially only a gauge
+
+There is an immediate integer solution to the carry equation:
+
+$$
+d_t=1\quad\text{for every }t,
+\qquad
+c_t=x_t.
+$$
+
+Indeed,
+
+$$
+\mathcal B_Lx=\mathbf1=2^1-\mathbf1.
+$$
+
+**This is exactly where the full-zero hypothesis supplies an integral object.**
+
+But this solution is not a legal descent. It violates
+
+$$
+d_0\le L_0=0.
+$$
+
+More importantly, it is only a change of height origin:
+
+$$
+K=L-\mathbf1.
+$$
+
+All the gap counts remain unchanged, and
+
+$$
+y_t=\frac{x_t+x_t}{2}=x_t.
+$$
+
+So it represents the same word and the same orbit.
+
+More generally,
+
+$$
+d_t=h,\qquad c_t=(2^h-1)x_t
+$$
+
+is a uniform gauge solution for every \(h\ge1\).
+
+The constructive problem is therefore quite specific:
+
+> **Can the integral uniform carry be replaced by a nonuniform integral carry that respects the height obstacle \(d\le L\) and the anchor \(d_0=0\)?**
+
+Simply normalizing the uniform solution does not do this: normalization returns the original bridge.
+
+### Why interpolation is not enough
+
+The parent state vector is primitive:
+
+$$
+\gcd(x_0,\ldots,x_{u-1})=1.
+$$
+
+Any common divisor divides every
+
+$$
+2^{g_t+1}x_{t+1}-3x_t=1.
+$$
+
+Consequently there is no integer vector strictly between \(0\) and \(x\) obtained by proportional interpolation:
+
+$$
+sx\in\mathbb Z^u,\quad 0<s<1
+$$
+
+is impossible.
+
+For one-layer sources, the full linear relaxation is
+
+$$
+\mathcal B_L^{-1}[0,1]^u.
+$$
+
+Its volume is
+
+$$
+\frac1{|\det\mathcal B_L|}=\frac1D.
+$$
+
+Thus even though \(0\) and \(x\) are opposite integer vertices under the full-zero assumption, this is a very thin lattice body. Positivity and convexity alone do not force another integer point.
+
+This explains a real limitation of trying to localize the carry by averaging, interpolation, or a bare volume argument.
+
+---
+
+## 5. Two exact restrictions on any prospective neutral filter
+
+These do not construct a descendant. They tell us how far a successful construction must extend and how much it must remove.
+
+### Lemma 2 — The first changed position fixes the binary carry valuation
+
+Let
+
+$$
+t_-:=\min\{t:d_t>0\},
+\qquad
+t_+:=\max\{t:d_t>0\}.
+$$
+
+From (2),
+
+$$
+m=
+\sum_{d_t>0}
+2^{p_t-2}3^{u-1-t}(2^{d_t}-1).
+$$
+
+The \(p_t\) are strictly increasing, and every \(2^{d_t}-1\) is odd. Therefore the first nonzero term has a uniquely smallest \(2\)-adic valuation:
+
+$$
+\boxed{v_2(m)=p_{t_-}-2.}
+\tag{7}
+$$
+
+If the filter is neutral, \(m=rD\), and \(D\) is odd, so
+
+$$
+\boxed{v_2(r)=p_{t_-}-2.}
+\tag{8}
+$$
+
+Thus a carry of size \(r=1\) must first alter the odd symbol at binary position \(2\). A carry of size \(r=2\) must first alter position \(3\); a carry of size \(r=4\) must first alter position \(4\).
+
+This recovers the first-difference structure from the cell sum itself; corresponding comparable-rung first-difference results are already retained in the project. 
+
+There is also a ternary divisibility bound:
+
+$$
+\boxed{3^{u-1-t_+}\mid r.}
+\tag{9}
+$$
+
+When \(d_{t_+}\) is odd, this is exact:
+
+$$
+v_3(r)=u-1-t_+.
+$$
+
+The proof is to factor the smallest common power of \(3\). If the last removal depth is odd, its remaining factor \(2^{d_{t_+}}-1\) is nonzero modulo \(3\).
+
+Together,
+
+$$
+\boxed{
+r\ge 2^{p_{t_-}-2}3^{u-1-t_+}.
+}
+\tag{10}
+$$
+
+A filter confined far from both ends of the rooted word therefore requires a large carry multiplier.
+
+### A no-descent certificate
+
+Every removal satisfies \(m\le S_+(I)\). Hence
+
+$$
+r\le R_I:=\left\lfloor\frac{S_+(I)}D\right\rfloor.
+$$
+
+Let
+
+$$
+p_*:=\min\{p_t:L_t>0\}.
+$$
+
+Then
+
+$$
+\boxed{
+R_I<2^{p_*-2}
+\quad\Longrightarrow\quad
+I\text{ has no nonempty neutral removal}.
+}
+\tag{11}
+$$
+
+This can hold even when the ideal is large enough to have exposed filters. Such a condition is not a refutation of positive MCC, whose retained formulation allows direct exclusion of the parent. It identifies a class in which **the direct-exclusion branch would have to do the work**.
+
+### Lemma 3 — Removal depth, support span, and parent state are coupled
+
+Put
+
+$$
+h:=\max_t d_t.
+$$
+
+Since \(2^{d_t}-1\le2^h-1\), with strict inequality at the anchored column \(t=0\),
+
+$$
+\begin{aligned}
+4rD
+&=\sum_t A_t(2^{d_t}-1)\\
+&<(2^h-1)\sum_tA_t\\
+&=(2^h-1)Dx_0.
+\end{aligned}
+$$
+
+For \(D>0\), division preserves the inequality:
+
+$$
+\boxed{4r<(2^h-1)x_0.}
+\tag{12}
+$$
+
+Combining (10) and (12) yields
+
+$$
+\boxed{
+2^{p_{t_-}}3^{u-1-t_+}
+<
+(2^h-1)x_0.
+}
+\tag{13}
+$$
+
+This is a support–depth–state obstruction. A proposed filter cannot simultaneously be shallow, begin late, end early, and carry a multiple of \(D\).
+
+Notice that positivity enters decisively in this comparison. It is not an order-theoretic statement about arbitrary weighted ideals.
+
+---
+
+## 6. A genuine sufficient descent certificate from shallow-height data
+
+Now try to localize the uniform carry in the most natural way: remove one cell from every nonempty column.
+
+Set
+
+$$
+K^{(1)}_t:=\max(L_t-1,0).
+$$
+
+This is legal. Applying \(s\mapsto\max(s-1,0)\) preserves
+
+$$
+L_{t+1}\le L_t+a_t.
+$$
+
+The removal profile is
+
+$$
+d_t=\mathbf1_{\{L_t>0\}}.
+$$
+
+Let
+
+$$
+Z(L):=\{t:L_t=0\}
+$$
+
+be the contact set.
+
+### Lemma 4 — Contact-checksum descent
+
+Define
+
+$$
+\mathcal C_1(L)
+:=
+\sum_{t\in Z(L)}
+2^{t+U_t}3^{u-1-t}.
+$$
+
+For every full-zero parent,
+
+$$
+\boxed{
+D\mid\mathcal C_1(L)
+\quad\Longleftrightarrow\quad
+K^{(1)}\text{ is a full zero}.
+}
+\tag{14}
+$$
+
+#### Proof
+
+In a positive-height column, erasure doubles that column’s contribution to \(\rho\). At a contact, it leaves the contribution unchanged. Therefore
+
+$$
+\begin{aligned}
+\rho(K^{(1)})
+&=2\sum_{L_t>0}A_t+\sum_{L_t=0}A_t\\
+&=2\rho(L)-\sum_{L_t=0}A_t\\
+&=2\rho(L)-\mathcal C_1(L).
+\end{aligned}
+$$
+
+Since \(D\mid\rho(L)\), the equivalence follows.
+
+This is a useful reduction because **\(\mathcal C_1\) depends only on the contact set, not on the positive heights**. Conditional on the parent being a full zero, considerable geometric information has disappeared from the descent test.
+
+### The same result in carry language
+
+The uniform source is \(\mathbf1\). Clipping it to legal columns replaces it by
+
+$$
+\mathbf1_{\{L_t>0\}}.
+$$
+
+If
+
+$$
+\mathcal B_Lb=\mathbf1_{\{L_t=0\}},
+$$
+
+then the clipped carry is
+
+$$
+c=x-b.
+$$
+
+Because \(x\) is integral, the clipped carry is integral exactly when this **contact response** \(b\) is integral. Equation (14) is its scalar divisibility test.
+
+So we can identify precisely what goes wrong with naïve clipping: **the contact response need not be integral.**
+
+### A concrete obstruction to this particular mechanism
+
+Suppose the only contacts are
+
+$$
+Z(L)=\{0,1\}.
+$$
+
+Then
+
+$$
+\mathcal C_1(L)
+=3^{u-1}+2\cdot3^{u-2}
+=5\cdot3^{u-2}.
+$$
+
+Since \(D\) is coprime to \(3\),
+
+$$
+D\mid\mathcal C_1(L)
+\iff D\mid5.
+$$
+
+Therefore
+
+$$
+\boxed{
+D>5,\ Z(L)=\{0,1\}
+\quad\Longrightarrow\quad
+\text{one-layer erasure cannot be a neutral descent}.
+}
+\tag{15}
+$$
+
+This does not exclude other removals. But it proves that the most immediate localization of the integral gauge can fail for a simple structural reason.
+
+### Several layers give a shallow-boundary certificate
+
+For \(h\ge1\), define
+
+$$
+K^{(h)}_t:=\max(L_t-h,0).
+$$
+
+Set
+
+$$
+\mathcal C_h(L)
+:=
+\sum_{L_t<h}
+A_t\bigl(2^h-2^{L_t}\bigr).
+$$
+
+Then
+
+$$
+\boxed{
+\rho(K^{(h)})=2^h\rho(L)-\mathcal C_h(L).
+}
+\tag{16}
+$$
+
+Consequently,
+
+$$
+\boxed{
+L\text{ full zero and }D\mid\mathcal C_h(L)
+\quad\Longrightarrow\quad
+K^{(h)}\text{ full zero}.
+}
+\tag{17}
+$$
+
+The certificate uses only the columns below height \(h\); the actual heights of columns at or above \(h\) do not enter.
+
+These checksums also satisfy the explicit recurrence
+
+$$
+\boxed{
+\mathcal C_{h+1}(L)
+=
+2\mathcal C_h(L)
++
+\sum_{L_t\le h}2^{t+U_t}3^{u-1-t},
+\qquad \mathcal C_0=0.
+}
+\tag{18}
+$$
+
+Thus an inclusion-minimal full zero must satisfy
+
+$$
+\mathcal C_h(L)\not\equiv0\pmod D
+$$
+
+for every nontrivial erosion.
+
+**What remains missing is a theorem forcing one of these checksums to vanish, or excluding a full zero when they all fail.** The recurrence is exact, but modular residues have no intermediate-value property that would force a return to zero.
+
+---
+
+## 7. A deterministic construction and a closing lemma without an assumed endpoint
+
+The carry equation can be made into a direct construction from the parent’s integer states.
+
+Choose a candidate multiplier
+
+$$
+1\le r\le R_I,
+\qquad
+c_0=4r.
+$$
+
+At each odd index, define
+
+$$
+\boxed{
+d_t=v_2(x_t+c_t),
+\qquad
+c_{t+1}
+=
+\frac{3c_t+2^{d_t}-1}{2^{g_t+1}}.
+}
+\tag{19}
+$$
+
+Reject the candidate when \(d_t>L_t\) or when \(c_{t+1}\) is not an integer.
+
+This does not branch over removal profiles: **the initial \(r\) forces the successive \(d_t\).**
+
+Why is \(d_t\) forced? A child odd state would have to satisfy
+
+$$
+x_t+c_t=2^{d_t}y_t,
+\qquad y_t\text{ odd}.
+$$
+
+The legal-transition condition also follows automatically along an integral trajectory. Indeed,
+
+$$
+2^{g_t+1}(x_{t+1}+c_{t+1})
+=
+2^{d_t}(3y_t+1),
+$$
+
+so
+
+$$
+g_t-d_t+d_{t+1}+1=v_2(3y_t+1)\ge1.
+$$
+
+Thus the local bounds and integrality tests directly enforce legal odd-step timing.
+
+If after \(u\) steps
+
+$$
+c_u=c_0,
+$$
+
+Lemma 1 gives the neutral descendant. But we can sometimes prove closure **without imposing that equality**.
+
+### Lemma 5 — Quantized closing in a narrow mass interval
+
+Suppose the construction survives \(u\) steps and ends with
+
+$$
+d_u=0.
+$$
+
+It therefore produces a legal bridge \(K=L-d\) on the same row, although periodic closure has not yet been assumed.
+
+Let
+
+$$
+m=S_+\bigl(I(L)\setminus I(K)\bigr).
+$$
+
+Composing the carry recurrence gives
+
+$$
+2^n c_u=3^u c_0+4m.
+$$
+
+Since \(c_0=4r\),
+
+$$
+\boxed{
+m-rD=2^{n-2}(c_u-c_0).
+}
+\tag{20}
+$$
+
+Both \(c_u\) and \(c_0\) are integers. Hence the mass error is quantized in units of \(2^{n-2}\).
+
+If both \(m\) and \(rD\) lie in an interval of width strictly less than \(2^{n-2}\), then necessarily
+
+$$
+m=rD,\qquad c_u=c_0.
+$$
+
+In particular,
+
+$$
+\boxed{
+S_+(I)<2^{n-2}
+}
+\tag{21}
+$$
+
+is sufficient for automatic closure of every such surviving candidate with \(1\le r\le R_I\).
+
+More generally, the same conclusion holds inside any independently established legal mass corridor of width less than \(2^{n-2}\).
+
+This is an intermediate lemma of the kind we want: it **does not assume an existing neutral endpoint**. It says that legal, integral survival through a sufficiently narrow corridor forces the endpoint to close.
+
+Its remaining debt is explicit:
+
+> Find an \(r\) whose forced trajectory survives the height and integrality constraints and reaches the required terminal anchor.
+
+That survival is not proved here. In particular, a first-crossing filter of weight \(D+e\) does not guarantee it.
+
+---
+
+## 8. What the calculations establish—and what remains the MCC step
+
+I checked the mass and valuation identities on every proper comparable bridge pair in the finite panel
+
+$$
+3\le n\le15,\qquad 0<z<u,\qquad \gcd(u,z)=1,
+$$
+
+allowing either sign of \(D\). This comprised **35 rows, 1,228 bridges, and 59,252 proper nested pairs**, together with 2,382 erosion-identity checks.
+
+The carry equation was also checked on the explicit negative calibration and on an actual positive-\(D\) neutral containment in a **nonzero** phase fiber:
+
+$$
+(u,z)=(17,10),\qquad D=5{,}077{,}565,
+$$
+
+$$
+\rho(I)=240{,}396{,}043,
+\qquad
+\rho(J)=341{,}947{,}343.
+$$
+
+Here
+
+$$
+\rho(J)-\rho(I)=20D,
+\qquad
+S_+(I\setminus J)=5D,
+$$
+
+but both numerators have the nonzero residue
+
+$$
+1{,}750{,}488\pmod D.
+$$
+
+The exact bridges and carry coordinates are included in the [verification results](sandbox:/mnt/data/mcc_theory_push/verification_results.json); the [standalone verification script](sandbox:/mnt/data/mcc_theory_push/verify_mcc_lemmas.py) uses only Python’s standard library.
+
+These are identity checks and calibrations, not evidence establishing positive-cycle exclusion.
+
+The two calibrations matter for different reasons. The negative example shows that full-zero divisibility plus legal ideal geometry does not force descent without sign-sensitive input. The positive nonzero example shows that an integral neutral **pair carry** does not itself identify the zero phase.
+
+### The proof obligation is now a concrete boundary-value problem
+
+For an exposed hypothetical positive full zero, we have
+
+$$
+\boxed{
+x\in\mathbb Z_{>0}^u,\qquad \mathcal B_Lx=\mathbf1.
+}
+$$
+
+What MCC needs is either a direct contradiction or a **non-gauge** integer solution
+
+$$
+\boxed{
+\mathcal B_Lc=2^d-\mathbf1
+}
+$$
+
+with
+
+$$
+\boxed{
+0\le d\le L,\qquad d_0=0,\qquad d\ne0,
+}
+$$
+
+and legal transitions.
+
+The results above identify three distinct issues:
+
+**The arithmetic seed exists.** Full-zero integrality supplies the integer vector \(x\), hence the uniform unit-height carry. But that seed is a gauge, not a descendant.
+
+**Localization has an exact obstruction.** For uniform erosion, it is the shallow-boundary checksum \(\mathcal C_h(L)\). Clipping the seed does not automatically preserve integrality, and the two-contact calculation proves failure of the simplest clipping mechanism in a broad conditional class.
+
+**Closure can sometimes be forced after survival.** Equation (20) removes the need to assume an endpoint when a candidate remains inside a sufficiently narrow mass corridor. It does not yet produce a surviving candidate.
+
+The retained ER/MCC architecture must still be respected: no-wrap zeros require extremal rigidity or another direct exclusion, while exposed zeros require a valid completion or direct contradiction. Those hypotheses are not supplied merely by the existence of a first crossing. 
+
+So the most specific unresolved implication from this push is:
+
+$$
+\boxed{
+\begin{gathered}
+\text{positive integral parent response}\\
++\ \text{legal height obstacle and exposure}\\
+\Downarrow\ ?\\
+\text{nonuniform anchored integral response, or contradiction}.
+\end{gathered}}
+$$
+
+Your minimal-counterexample logic remains exactly right: assume a zero exists, choose a minimal one, and show its forced arithmetic produces a smaller zero. The calculation here locates where that proof must act. **The missing step is an integral localization theorem—not merely positivity, a modular crossing, or the existence of the uniform carry.**

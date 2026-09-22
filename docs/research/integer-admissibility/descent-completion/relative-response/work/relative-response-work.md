@@ -275,3 +275,101 @@ the declared coordinate boxes, not multicoordinate response geometry from
 every scalar congruence method. Its derivation uses only legal coordinates,
 four explicit positive cell weights, and one transfer equation; no finite
 census or absence-of-observation premise enters the theorem.
+
+## Entry 5: MCC Carry, Erosion, And Conditional Closing Return
+
+**Status: verified theory return with explicit conditional scope, 2026-09-18;
+`RR-R13`–`RR-R16`. No strategy reconciliation or exploratory probe.**
+
+The [received text](../snapshots/2026-09-18-MCC-return.txt) is preserved verbatim.
+The [claim and notation audit](../archive/audits/RR-MCC-return-audit.md) records
+all dispositions and the exact positive calibration. The received carry
+criterion, transfer determinant, uniform gauge, and first/last support
+valuations substantially overlap `RR-R1`–`RR-R4`, `OAC-R3`, and `RWZ-R6`.
+They are imported rather than claimed as new independent obstructions.
+Canonical translation uses physical odd position $j_t(L)$ for received $p_t$,
+relative height $k_t=L_t-K_t$ for received $d_t$, mass $S_+(F)$ for received
+$m$, and neutral multiplier $m=S_+(F)/D$ for received $r$. The received
+transfer is $\mathsf A_{\mathbf g(L)}^{\mathrm{odd}}$ and its cyclic carry is
+$\operatorname{Resp}_L(\mathbf k)$.
+
+**Verified and incorporated mathematics.** Under the existing positive coprime
+common context, legal erosion $\operatorname{Erode}_h(L)=(L-h)_+$ has
+
+```math
+\rho(\operatorname{Erode}_h(L))=2^h\rho(L)-\operatorname{Chk}^{\mathrm{er}}_h(L),
+\qquad
+\operatorname{Chk}^{\mathrm{er}}_{h+1}(L)
+=2\operatorname{Chk}^{\mathrm{er}}_h(L)+\sum_{t:L_t\le h}\omega_t.
+```
+
+Here $\operatorname{Chk}^{\mathrm{er}}_0=0$ and the checksum depends only on
+heights below $h$. Same-phase erosion requires
+$\operatorname{Chk}^{\mathrm{er}}_h(L)\equiv(2^h-1)\rho(L)\pmod D$;
+a zero checksum tests that condition only under a full-zero parent premise.
+A nonempty proper erosion requires $1\le h<\operatorname{ht}(L)$.
+These statements, including the two-contact checksum
+$5\cdot3^{u-2}$ and its conditional obstruction at $D>5$, are `RR-R13`.
+
+`RR-R14` translates the imported edge divisors and combines them with the
+strict bound $4m<(2^H-1)X_0^{\mathrm{odd}}(L)$, $H=\max k_t$.
+It obtains
+$2^{j_{t_{\mathrm{first}}(F)}(L)}3^{u-1-t_{\mathrm{last}}(F)}
+<(2^H-1)X_0^{\mathrm{odd}}(L)$ for any proper neutral pair, including
+nonzero parent phases. Proper-removal capacity gives the sharper upper
+bound $m\le\lfloor E(I(L))/D\rfloor$. A no-descendant certificate on an
+actual exposed positive full-zero parent would refute MCC; excluding such
+parents is a separate theorem obligation.
+
+`RR-R15` starts from positive integer parent states and $f_0=4m$ and forces
+$k_t=\nu_2(x_t+f_t)$ and
+$f_{t+1}=(3f_t+2^{k_t}-1)/2^{g_t(L)+1}$. It requires $k_t\le L_t$,
+integer responses, and the computed terminal valuation
+$\nu_2(x_0+f_u)=0$. A surviving trajectory defines a legal child and obeys
+$M-mD=2^{n-2}(f_u-f_0)$, where $M$ is its removed mass. Independently
+placing both masses in an interval of width below $2^{n-2}$ forces closure
+and a proper zero child. Neither survival nor the terminal anchor follows
+from exposure; the lemma is conditional and does not establish MCC.
+
+`RR-R16` gives an exact sign-scope counterexample: on $(n,u,z)=(11,7,4)$,
+$D=-139$, the profile $(0,0,1,1,1,1,2,0)$ has $\rho=D(-17)$ and
+proper-removal capacity $287>|D|$. Its filter masses are the sums of
+$\{0,54,135\}$ and $\{0,32,80,96,144,152,216\}$; neither $139$ nor
+$278$ occurs. This algebraic component factorization falsifies the
+sign-uniform completion implication, not positive MCC.
+
+**Additional verified limitations and open proposal.** For a full-zero
+parent the odd integer state vector is primitive: any common divisor divides
+$2^{g_t+1}x_{t+1}-3x_t=1$. Bezout then rules out integral $s\mathbf x$
+for $0<s<1$. The one-layer linear relaxation has volume
+$\operatorname{vol}((\mathsf A^{\mathrm{odd}})^{-1}[0,1]^u)=1/D$ by
+`RR-R1`; this is not a lattice-point existence argument. The received
+proposal is to localize the already integral uniform gauge into a nonzero
+anchored legal dyadic source. That existence assertion remains open and is
+not adopted as a new direction. For the forced-recurrence formulation the
+precise missing information is a multiplier with survival, terminal anchor,
+and an independent closing corridor. A failed candidate preserves its first
+height/integrality failure or terminal valuation; a surviving nonclosing
+candidate preserves $f_u-f_0$ and $M-mD$. Only uniform control of these
+alternatives, not an isolated success or failure, could supply the proposed
+existence implication. No new search phase is activated here.
+
+**Connection to the recent lab.** On row $(27,17,10)$ the received numerators
+reconstruct comparable legal profiles with 25 and 15 cells and a ten-cell,
+six-corner removed filter of mass $5D$. Their numerators are $240396043$
+and $341947343$; their common phase is $1750488\ne0$, and their integral
+relative response starts at $20=4\cdot5$. This is a positive success control
+outside the recent four seven-cell parents and their 15 live targets; it does
+not contradict those no-hit observations or supply a full-zero parent.
+The scalar plot defect $[S_+(F)]_D$ is related to the response by its root
+numerator $4S_+(F)$, but is not itself a vector response coordinate. Small
+scalar defects alone do not meet the forced-trajectory hypotheses.
+
+Reusable helpers now expose this pair, exact rational relative responses,
+legal erosion, and shallow checksums. Fixed-fixture tests independently check
+the positive pair, signed factorization, erosion identities, edge arithmetic,
+and noncyclic telescope. The notebook is not rewritten. The received external
+35-row / 1,228-bridge / 59,252-pair / 2,382-erosion panel remains unverified:
+its linked script and JSON were not supplied. No promoted statement depends
+on those counts. Results and the theory index receive the verified statements;
+directions, state packets, and manuscript remain outside this receipt's scope.

@@ -6529,13 +6529,13 @@ $19/12<n/u<65/41$, and $m_{\mathrm{mech}}<2^{75}$.
 - **Two-terminal-position restrictions (`TRA-S118`).** — *Proved necessary
   conditions.* Fixing two terminal mechanical odd positions leaves two
   candidate roots and the stated two tail-height residue classes for each.
-  Occupancy is not established.
+  TRA-S127 subsequently excludes both fibers on the same TRA-HC domain.
 - **Conditional full minimality and neutral endpoints (`TRA-S119`).** —
   *Proved implications about hypothetical zeros.* Any realization of the
   larger root is fully minimal and unique. A proper zero descendant of a
   smaller-root realization must have the larger root and change coordinates
-  from 46 to $u-3$, with the specified first height drop. No realization or
-  neutral-removal existence is proved.
+  from 46 to $u-3$, with the specified first height drop. TRA-S127 later
+  excludes these antecedents on TRA-HC; no neutral-removal existence follows.
 
 - **MCC and minimal-zero reduction (`TRA-S120`).** — Exact equivalence of MCC with no-wrap minimal zeros; independent no-wrap rejection makes it equivalent to full-row exclusion.
   [Statement and proof](integer-admissibility/shared-research/tractable-row-atlas/results/tra-mcc-results.md).
@@ -6557,6 +6557,14 @@ $19/12<n/u<65/41$, and $m_{\mathrm{mech}}<2^{75}$.
 
 - **Height-one component rejection (`TRA-S126`).** — A factor-language bound rejects height-one zeros with too few support components, regardless of minimality or exposure.
   [Statement and proof](integer-admissibility/shared-research/tractable-row-atlas/results/tra-mcc-results.md).
+
+- **Adjacent mechanical-head exclusion (`TRA-S127`).** — **Bound Result.**
+  *Computer-assisted proved.* Sixteen exact prefix-density certificates
+  close $\operatorname{PrefDown}_{25}$, including both S118 root fibers,
+  on the complete TRA-HC domain. Every remaining zero has first support
+  at most 43 and first physical departure at most 67. No full-row exclusion
+  or minimum-state rooting is inferred.
+  [Statement and proof](integer-admissibility/shared-research/tractable-row-atlas/results/tra-head-closure-results.md#tra-s127--exclusion-of-the-adjacent-mechanical-head-downset).
 
 ### Geometric complexity
 
@@ -6666,6 +6674,25 @@ Common domain: positive coprime canonical legal bridges, $0<z<u$, $D>1$.
   $x_y=2^hy-1$, $1\le y\le Y$, admits an explicit ancestral cover by
   $Y-\lfloor Y/3\rfloor$ representatives; their actual lower-barrier failure,
   not merely their nonperiodicity, is required.
+
+- **Physical low-height occupancy and dyadic mass (`DX-R17`).** — **Bound Result.** *Proved for full-zero profiles.* Extends the localized factor
+  separation to all physical starts with effective height at most $h$:
+  their count is at most $h+b+1+\operatorname{rise}(L)
+  +(h+b-1)\operatorname{chg}(L)$, with
+  $b=\operatorname{BaseLen}(n,u)$. Consequently the unweighted temporal
+  sum satisfies $Q_2(L)\le(\operatorname{chg}(L)+1)b
+  +\operatorname{rise}(L)+2$. This imports `DX-R1` rather than replacing
+  its factor bound; it does not establish MCC or exclude the surviving class.
+
+- **Mechanical-edit incidence packing (`DX-R18`).** — **Bound Result.**
+  *Proved; the asymptotic consequence imports CC-R11.* Any $N$ selected
+  distinct length-$\ell$ factors satisfy
+  $\log_2N\le\log_2(2\ell+1)+\ell\operatorname{EditEnt}(\operatorname{rise}(L)/N)$
+  when $2\ell<n$. Integer-state separation applies this to zero-height odd
+  and bounded-effective-height physical starts. The explicit polynomial
+  mechanical-root calibration yields the uniform full-zero support bound
+  $\sigma(L)=\Omega(u)$ without a height bound. The combinatorial lemma
+  itself needs no zero; its integer-state applications do.
 
 Source for the following general ancestry statements:
 [DX preimage results](integer-admissibility/direct-exclusion/preimage-cover/results/DX-preimage-results.md).
@@ -7665,6 +7692,172 @@ not assumed.
   without reconstructing the child. A finer scalar root-mass lattice already
   rejects the same class, so no superiority over arbitrary scalar congruence
   tests follows.
+
+- **RR-R13 — Clipped-Height Erosion And Shallow Checksum.** — *Proved.*
+  Legal erosion $(L-h)_+$ has numerator $2^h\rho(L)-\operatorname{Chk}^{\mathrm{er}}_h(L)$;
+  the checksum depends only on columns below $h$ and satisfies an exact layer
+  recurrence. Its vanishing tests a zero child only under the zero-parent
+  hypothesis; general relative neutrality has target $(2^h-1)\rho(L)$.
+  Proper nonempty erosions and the two-contact obstruction are scoped explicitly.
+- **RR-R14 — Temporal Edge Divisors And Support–Depth Bounds.** — **Bound
+  Result.** *Proved.* Re-expresses `OAC-R3`/`RWZ-R6` in relative heights and
+  combines their divisor lower bound with
+  $4m<(2^{\max k_t}-1)X_0^{\mathrm{odd}}(L)$ and the proper-removal ceiling
+  $m\le\lfloor E(I(L))/D\rfloor$. The resulting no-descendant certificate
+  does not itself exclude a full-zero parent.
+- **RR-R15 — Forced Integer Response And Quantized Closing.** — **Bound
+  Result.** *Proved conditional.* For a supplied positive integral parent,
+  initial response $4m$ forces each relative height by binary valuation.
+  Integer survival and terminal height zero give a legal child and mass error
+  $2^{n-2}(f_u-f_0)$. An independently established interval of width less
+  than $2^{n-2}$ forces closing. Neither survival nor the terminal anchor is proved.
+- **RR-R16 — Signed Exposed Zero Without A Neutral Descendant.** — *Proved
+  counterexample; explicit negative-sign override.* At $(n,u,z)=(11,7,4)$,
+  $D=-139$, the legal $-17$ profile has mass $351$ and exposure $287$,
+  but its two-component upper-filter spectra contain neither $139$ nor $278$.
+  This refutes the sign-uniform analogue, not positive MCC.
+
+- **RR-R17 — Support And Exposure Obstruct Global Mass Corridors.** — **Bound Result.** *Proved on exposed legal profiles.* The support lower bound
+  implies $E/2^{n-2}>4(\sigma-1)/(\sigma+47)$. At support $33$ and $97$,
+  respectively, neither $[0,E]$ nor $[0,S_+]$ can isolate an admitted
+  target $mD$ at lattice spacing $2^{n-2}$ or $2^{n-1}$. This excludes
+  the exact origin-interval mechanism at those spacings; translated
+  prefix intervals and larger spacings remain outside that conclusion.
+- **RR-R18 — Unanchored Forced Response And Parity-Refined Closing.** —
+  **Bound Result.** *Proved conditional.* Full local integer survival gives
+  a legal displayed child without a terminal anchor. Its mass defect is
+  $2^{n-2}(f_u-f_0)$; $b$ shared endpoint parity bits refine the lattice
+  to $2^{n-2+b}\mathbb Z$. Ordinary accelerated prefix bounds characterize
+  survival exactly. A separating mass interval forces closing, but neither
+  survival nor the additional parity agreement is supplied.
+- **RR-R19 — Terminal Completion Intervals And Conditional Descent.** —
+  **Bound Result.** *Proved.* Explicit minimum and maximum legal prefix
+  completions give attained mass endpoints. Four free terminal columns
+  have width $<(119/128)2^{n-2}$; eight have width
+  $<(15797/8192)2^{n-2}$. Target admission and full survival close in the
+  first case; the second additionally requires the terminal anchor.
+  A local source-hole example is not a globally reachable zero-parent witness.
+- **RR-R20 — Exact Dyadic Survivor Spectrum.** — *Proved conditional on a
+  full-zero parent.* Bounded survivors with $b$ shared endpoint parity bits
+  occupy exactly the disjoint legal-child residue classes
+  $[D^{-1}M_K]_{2^{n-2+b}}$, $b\ge1$. Distinct children are already
+  separated modulo $2^{n-2}$. When $m_{\max}<2^{n-1}$, changing the
+  multiplier while retaining the child cannot repair a failed higher lift.
+  The spectrum formula does not establish occupancy.
+- **RR-R21 — Logarithmic Matched Continuation Forces Closing.** — **Bound Result.** *Proved conditional.* The universal ceiling
+  $S_+<(u/3)2^{n-2}$ makes the bounded survivor set at
+  $b\ge\max\{1,\lceil\log_2(u/3)\rceil\}$ exactly the neutral-child
+  multiplier set. That many shared endpoint bits, or the stated matched
+  continuation, force closing without an extra mass bracket. Initial
+  occupancy plus lift persistence remains equivalent to neutral-child
+  existence. Only the additional $u\ge1024$ multiplier bound invokes CC-R11.
+- **RR-R22 — Exact Four-Column Completion From A Reachable Prefix.** —
+  *Proved conditional on a full-zero parent and surviving forced prefix.*
+  Exact global prefix identities reduce closing to a four-term numerator
+  with coefficients $27,9,3,1$ and strictly increasing, legally bounded
+  exponents. Interval admission bounds the target below the tail's dyadic
+  modulus and identifies its first valuation. Four forced extractions
+  decide exact completion uniquely. Cap failures and residual holes are
+  conditional obstruction systems; no globally reachable hole or passing
+  multiplier is asserted to exist.
+
+- **RR-R23 — Descendant-Prefix Corridor And Bounded Trial Occupancy.** —
+  *Proved.* A legal child's prefixes are exactly the one-count corridor
+  between the mechanical word and the specified parent. A local recurrence
+  counts them. **Bound Result.** Bounded common-parent trials occupy each
+  such prefix in one dyadic residue class, with exact floor/ceiling bounds;
+  supported early bottom cells give an exponential prefix-population floor.
+  The rational domain uses odd-denominator parity. This does not imply
+  terminal survival.
+- **RR-R24 — Sharp Cost Of Next-Bit Rejection And The Remaining Root Fiber.** —
+  **Bound Result.** *Proved in the declared observation models.* Complete
+  rejection trees count occupied unary nodes and obey the parent-prefix
+  population floor. Their minimum query count is
+  $1+\lfloor\log_2m_{\max}\rfloor$ exactly when the first shifted one
+  lies beyond its associated head depth. The zero branch also restricts
+  the root to a specified mechanical cylinder with a strict multiplier
+  margin. This is neither unrestricted proof complexity nor a new scalar
+  no-descendant criterion; the latter is already RR-R14.3.
+- **RR-R25 — Large Rational Parents With Optimal Logarithmic Prefix Covers.** —
+  **Bound Result.** *Proved using the stated TRA cap imports, including
+  TRA-S100's logarithmic-form-dependent polynomial bound.* Positive
+  nonintegral cap parents on sufficiently large upper-convergent rows
+  have $m_{\max}=\Omega(u^2)$ and optimal $\Theta(\log u)$ rejection
+  cost while support, height, rise and bottom count are within
+  $O(\log u)$ of their maxima. These are rational controls independently
+  excluded from the zero fiber, not MCC counterexamples.
+- **RR-R26 — Disjoint Trial Inventory And Conditional Cylinder Escape.** —
+  **Bound Result.** *Proved conditional.* Starts of bounded matched
+  survivors are disjoint from the parent orbit. A source-span threshold
+  prevents endpoint order reversal. Under that threshold, a finite
+  saturated cylinder with no parent landing forces a neutral child;
+  a minimal parent with no landing requires an extra unoccupied slot.
+  Neither the survivor population nor the incidence premises are supplied.
+- **RR-R27 — Saturated Nonlanding Failure Forces A Multiplied-Row Cycle.** —
+  **Bound Result.** *Proved conditional.* Minimality, saturation and no
+  landing, without the source-span bound, force an actual integer cycle
+  of least period $dn$, $d\ge2$, on $(dn,du,dz)$. Its reduced minimum
+  child is legal, proper and nonzero-phase on the original row. Necessary
+  reversal-width inequalities follow. This noncoprime cycle is not an
+  original-row neutral descendant or a contradiction.
+
+- **RR-R28 — Parent Landing Gives A Bounded First-Period Failure.** —
+  **Bound Result.** *Proved conditional.* If a bounded matched survivor
+  with nonempty child lands at physical parent phase $j$, its endpoint
+  is another bounded candidate's start. That candidate shares the
+  matched head but first violates the descendant corridor at a length
+  strictly between $b$ and $n$, at most $n-j$. The explicitly scoped
+  rational extension also holds. This identifies a failed candidate;
+  it neither excludes landings nor makes the correspondence injective.
+
+- **RR-R29 — Exposure And Root-Loss Constraints From Edit Packing.** —
+  **Bound Result.** *Proved.* Combines DX-R18 with first-support geometry
+  and mass bounds to give finite support/rise-cap exclusions. With the
+  stated CC-R11 calibration, full zeros have
+  $(\Lambda_{n,u}-1)(m_{\mathrm{mech}}-x_L)>\eta u$ for each fixed
+  $0<\eta<\eta_\circ$ on sufficiently large rows. Exposed cheap-prefix
+  zeros also require $(\Lambda_{n,u}-1)2^{\operatorname{FirstShift}(L)}>\eta u$.
+  The excluded cheap-prefix range has a nonempty RR-R24 arithmetic root
+  fiber. No numerical row cutoff, whole-class exclusion, or MCC follows.
+
+- **RR-R30 — Parent Overlap, Late-Prefix Capacity And Exact Vacancy.** —
+  **Bound Result.** *Proved.* Every bounded candidate that is a nonroot
+  parent state fails its first word before depth $n$. Exact overlap accounting
+  gives $N_P+A_{P,n-1}\le C_P$ and a vacancy decomposition. Under the
+  separately assumed saturation, all nonsource candidates are exactly the
+  failed parent slots. The capacity test does not require an anchored
+  survivor population to be supplied; no firing guarantee is asserted.
+
+- **RR-R31 — Adjacent Successors And The Unique External Double Fiber.** —
+  **Bound Result.** *Proved conditional.* For a supplied nonempty-child
+  matched population on an exposed minimal zero with exposure less than
+  twice its mass-defect spacing, endpoints move to adjacent bounded
+  candidates. Upward sources precede downward sources, permitting at most
+  one double external endpoint. A row-only mass condition excludes that
+  collision and makes landing injective. The empty-child exception and
+  additional costs in RR-R24's tree model retain their separate hypotheses.
+
+- **RR-R32 — Run Incidence, Forced Double Landing And A Scoped Counting Limit.** —
+  **Bound Result.** *Proved conditional; counterfamily proved only in the
+  declared relaxation.* Below the reversal threshold, every consecutive
+  source run has one exit. Saturated isolated failed slots with both ends
+  occupied force the unique symmetric double landing, and are excluded
+  when the collision bound fires. A two-chain affine counting family shows
+  why all sources cannot be charged to failed slots; it is not an actual
+  trajectory and is excluded by the row mass ceiling in the stated
+  injectivity regime.
+
+- **RR-R33 — Finite Support-To-Mass Gate And Cheap-Head Exclusion.** —
+  **Bound Result.** *Analytic support/mass bounds on the explicit gate;
+  cheap-head exclusion and frontier premise computer-assisted proved.*
+  For common rows with $u\ge2^{37}$,
+  $0<\Lambda-1\le2^{-40}$ and $m_{\mathrm{mech}}<2^{75}$, every full
+  zero is exposed, has $m_{\max}\ge2^{65}$ and root loss greater than
+  $2^{67}$. The gate implies TRA-HC, so TRA-S127 gives first shift at most
+  67 and excludes every cheap-prefix zero. The exact frontier row satisfies
+  the gate. This finite application uses TRA-S124/S125 and the new head
+  certificate; it is not full-row exclusion, global ER, or MCC.
+  [Statement and proof](integer-admissibility/descent-completion/relative-response/results/relative-response-results.md#rr-r33-finite-support-to-mass-gate-and-cheap-head-exclusion).
 
 ### 1.3 AB minimax
 

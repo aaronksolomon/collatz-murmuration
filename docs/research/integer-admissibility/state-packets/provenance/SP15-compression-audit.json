@@ -1,0 +1,665 @@
+{
+  "date": "2026-09-18",
+  "status": "Applied compression draft; not adopted",
+  "inputs": {
+    "DC": {
+      "path": "descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "sha256": "6f01648aa968604cc5bf0a6c177cdf80f3c5e39fc3f8580efe89bd3501fb9fc2"
+    },
+    "SH": {
+      "path": "shared-research/state-packets/drafts/SP15-SH-01.md",
+      "sha256": "508b74b77dfeec5610f6f4c02fbbd095bfaae24cd0ee9c77568476387728e22d"
+    }
+  },
+  "outputs": {
+    "DC": {
+      "path": "descent-completion/state-packets/drafts/SP15-DC-04.md",
+      "sha256": "33edca3bc6a426b8dc66bc502c54f7feb0640d90b3a005e4eb74fd0c2dbbb694",
+      "words_before": 7814,
+      "words_after": 6502
+    },
+    "SH": {
+      "path": "shared-research/state-packets/drafts/SP15-SH-02.md",
+      "sha256": "a531a5c607ecbe16acd9531af13744b07d52aaf3f6ce41d6b51f6eae27e20fb4",
+      "words_before": 1399,
+      "words_after": 1215
+    }
+  },
+  "blocks": [
+    {
+      "id": "DC-01",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 6,
+      "end": 9,
+      "section": "# SP15-DC-03 — Descent and completion",
+      "text": "Unless a module explicitly gives a different domain, use SH.B1's positive\ncoprime row, SH-B's canonical legal bridge and ideal, and SH-C's exact mass\nand raw phase. Different signed, noncoprime, finite-word and orbit-history\ndomains are local and do not inherit positive-coprime conclusions.",
+      "replacement": "Default domain: SH.B1; legal objects: SH-B; mass and raw phase: SH-C.\nExplicit module-local domains override this default without extending the\npositive-coprime conclusions.",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "DC-02",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 11,
+      "end": 15,
+      "section": "# SP15-DC-03 — Descent and completion",
+      "text": "The module notation is local: $\\Gamma_{u,z}=\\Gamma$,\n$\\mathcal J_{u,z}=J(P_{u,z})$, $w_{\\mathrm{mech}}=w(0)$,\n$\\rho_{\\mathrm{mech}}=\\rho(w(0))$, and\n$\\delta(L)=r_{\\mathrm{def}}(L)$. Prefix notation $P_b(W)=W[0:b]$\nuses zero-based, right-open indexing, and $|W|_1$ counts one-bits.",
+      "replacement": "Module-local aliases and word conventions:\n\n```math\n\\Gamma_{u,z}=\\Gamma,\\quad \\mathcal J_{u,z}=J(P_{u,z}),\\quad\nw_{\\mathrm{mech}}=w(0),\\quad \\rho_{\\mathrm{mech}}=\\rho(w(0)),\\quad\n\\delta(L)=r_{\\mathrm{def}}(L),\\quad\nP_b(W)=W[0:b],\\quad |W|_1=\\#\\{i:W_i=1\\}.\n```\n\nWord intervals are zero-based and right-open.",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "DC-03",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 56,
+      "end": 59,
+      "section": "## Module DC-OAC — Exposure and exact neutral descent",
+      "text": "**Cap-tower first return (`CTF`) and order-Apéry carry (`OAC`).** Status:\nimported proved descent plus conditional closure (`OAC-R1`, `OAC-R2`,\n`OAC-R4`, `OAC-R6`). Restrict this block to the coprime positive\ndomain",
+      "replacement": "**Imported proved descent; conditional closure\n(`OAC-R1`, `OAC-R2`, `OAC-R4`, `OAC-R6`).** Domain:",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "DC-04",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 257,
+      "end": 262,
+      "section": "### Transfer, Gauge And Composition",
+      "text": "**Imported proved: RR-R1, R3–R4, R8.** Abbreviate the already defined\noperator by $\\mathsf A_L:=\\mathsf A_{\\mathbf g(L)}^{\\mathrm{odd}}$ locally.\nPut $X^{\\mathrm{odd}}(L)=\\mathsf A_L^{-1}\\mathbf1$ and\n$\\operatorname{Lin}_L(\\mathbf f)=\\sum_t2^{j_t(L)}3^{u-1-t}f_t$.\nFor $0\\le\\ell<u$ set\n$\\operatorname{ArcLen}_{t,\\ell}=\\sum_{i=0}^{\\ell-1}(g_{t+i}(L)+1)$.",
+      "replacement": "**Imported proved: RR-R1, R3–R4, R8.** Locally, for $0\\le\\ell<u$,\n\n```math\n\\mathsf A_L:=\\mathsf A_{\\mathbf g(L)}^{\\mathrm{odd}},\\quad\nX^{\\mathrm{odd}}(L):=\\mathsf A_L^{-1}\\mathbf1,\\quad\n\\operatorname{Lin}_L(\\mathbf f):=\\sum_t2^{j_t(L)}3^{u-1-t}f_t,\\quad\n\\operatorname{ArcLen}_{t,\\ell}:=\\sum_{i=0}^{\\ell-1}(g_{t+i}(L)+1).\n```",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "DC-05",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 290,
+      "end": 294,
+      "section": "### Transfer, Gauge And Composition",
+      "text": "The gauge is not generally unimodular. On a supplied zero parent,\nan integral response is equivalent to a zero child; both fixed profiles\nthen have positive odd integer coordinates. For\n$J\\le K\\le L$ in the zero fiber, $\\mathbf k=L-K$,\n$\\boldsymbol\\ell=K-J$,",
+      "replacement": "The gauge need not be unimodular. For legal $K\\le L$ with $L\\in\\mathcal Z_{u,z}$,\n\n```math\n\\operatorname{Resp}_L(L-K)\\in\\mathbb Z^u\\iff K\\in\\mathcal Z_{u,z};\n```\n\nthen both odd-state profiles lie in $(2\\mathbb Z_{\\ge0}+1)^u$.\nFor $J\\le K\\le L$ in $\\mathcal Z_{u,z}$, put\n$\\mathbf k=L-K$, $\\boldsymbol\\ell=K-J$.",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "DC-06",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 307,
+      "end": 312,
+      "section": "### Transfer, Gauge And Composition",
+      "text": "The composition identity holds for every legal chain, without integrality;\nphase-preserving descent composition requires integral intermediate responses. A constant\nprofile $\\mathbf k\\equiv c$ before normalization gives only the same raw\nfixed profile, with response $(2^c-1)X^{\\mathrm{odd}}(L)$; canonical\n$k_0=0$ removes this constant gauge. Rotating a relative walk to a minimum\ndoes not ensure that either rotated word has its canonical maximum root.",
+      "replacement": "Composition holds for every legal chain; phase preservation requires integral\nintermediate responses. Before normalization, $\\mathbf k\\equiv c$ leaves\nthe raw fixed profile unchanged and gives response $(2^c-1)X^{\\mathrm{odd}}(L)$.\nThe condition $k_0=0$ forces $c=0$. A relative-walk minimum need not be either\nword's canonical maximum root.",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "DC-07",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 316,
+      "end": 319,
+      "section": "### Positive Averaging And State Reversal",
+      "text": "**Imported proved: RR-R5–R6.** For a proper legal descendant put\n$H_k=\\max_t k_t$,\n$\\operatorname{Avg}_{L,t}=1+\\operatorname{Resp}_{L,t}(\\mathbf k)/X_t^{\\mathrm{odd}}(L)$,\n$\\operatorname{Mix}_t=3X_t^{\\mathrm{odd}}(L)/(3X_t^{\\mathrm{odd}}(L)+1)$.",
+      "replacement": "**Imported proved: RR-R5–R6.** For a proper legal descendant, define\n\n```math\nH_k:=\\max_tk_t,\\quad\n\\operatorname{Avg}_{L,t}:=1+\\frac{\\operatorname{Resp}_{L,t}(\\mathbf k)}{X_t^{\\mathrm{odd}}(L)},\\quad\n\\operatorname{Mix}_t:=\\frac{3X_t^{\\mathrm{odd}}(L)}{3X_t^{\\mathrm{odd}}(L)+1}.\n```",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "DC-08",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 357,
+      "end": 361,
+      "section": "### Laminar Removal Identity",
+      "text": "**Imported proved: RR-R7.** Put $H_k=\\max_t k_t$ and let $\\operatorname{Comp}_h(\\mathbf k)$ be the\nordinary interval components of $\\{t\\in\\{1,\\ldots,u-1\\}:k_t\\ge h\\}$.\nFor $B_{L;t_-,t_+}=\\prod_{t=t_-}^{t_+}10^{g_t(L)}$, define\n$\\operatorname{Num}_W(X)=\\sum_iX^{j_i(W)}(X+1)^{|W|_1-1-i}$,\nwhere $j_i(W)$ are the one positions in $W$.",
+      "replacement": "**Imported proved: RR-R7.** Let $H_k=\\max_tk_t$ and\n$\\operatorname{Comp}_h(\\mathbf k)$ be the ordinary interval components of\n$\\{1\\le t<u:k_t\\ge h\\}$. Define\n\n```math\nB_{L;t_-,t_+}:=\\prod_{t=t_-}^{t_+}10^{g_t(L)},\\qquad\n\\operatorname{Num}_W(X):=\\sum_iX^{j_i(W)}(X+1)^{|W|_1-1-i},\n```\n\nwhere $j_i(W)$ are the one positions.",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "DC-09",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 374,
+      "end": 377,
+      "section": "### Laminar Removal Identity",
+      "text": "The quotient by $X-1$ has nonnegative integer coefficients. Components\nacross levels are disjoint or nested; every block is proper. At $X=2$,\nwith $\\operatorname{Chord}_t=2^{j_t(L)}3^{u-t}X_t^{\\mathrm{odd}}(L)$,\n$j_u=n$ and $X_u^{\\mathrm{odd}}=X_0^{\\mathrm{odd}}$,",
+      "replacement": "The quotient by $X-1$ lies in $\\mathbb Z_{\\ge0}[X]$; components are\ndisjoint or nested, and every block is proper. At $X=2$, define\n\n```math\n\\operatorname{Chord}_t:=2^{j_t(L)}3^{u-t}X_t^{\\mathrm{odd}}(L),\\qquad\nj_u=n,\\quad X_u^{\\mathrm{odd}}=X_0^{\\mathrm{odd}}.\n```",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "DC-10",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 432,
+      "end": 437,
+      "section": "### Response Boxes And Correlated Cell Masses",
+      "text": "**Imported proved: RR-R10–R11.** For any legal interval\n$K^-\\le K\\le K^+\\le L$, set\n$\\mathbf f^-=\\operatorname{Resp}_L(L-K^+)$ and\n$\\mathbf f^+=\\operatorname{Resp}_L(L-K^-)$.\nSuppose all responses have common residue $\\mathbf f^{[b]}$ modulo $2^b$\n($b=0$ always qualifies). Then",
+      "replacement": "**Imported proved: RR-R10–R11.** On a legal interval $K^-\\le K\\le K^+\\le L$, put\n\n```math\n\\mathbf f^-:=\\operatorname{Resp}_L(L-K^+),\\qquad\n\\mathbf f^+:=\\operatorname{Resp}_L(L-K^-).\n```\n\nAssume a common response residue $\\mathbf f^{[b]}\\pmod{2^b}$ throughout\nthe interval; $b=0$ always qualifies.",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "DC-11",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 585,
+      "end": 590,
+      "section": "### 1. Setting And Notation",
+      "text": "The SDP-R18e/SDN-R1a correspondence identifies legal profiles with order\nideals in the displayed reverse product order, with\n$I(K)\\subseteq I(L)\\iff K\\le L$. For $d=1$, the pair $(a,b)$ denotes\nthe gap $uz-au-bz$, agreeing with SH-B. For $d>1$, retain the pair itself\nas the sheet-gap coordinate; equal scalar values $uz-au-bz$ do not identify\ndistinct cells. Define the rooted mechanical loss on either gcd branch by",
+      "replacement": "**SDP-R18e/SDN-R1a dictionary.** The displayed reverse-product ideals\ncorrespond bijectively to legal profiles, with $I(K)\\subseteq I(L)\\iff K\\le L$.\nFor $d=1$, $(a,b)\\leftrightarrow uz-au-bz$ agrees with SH-B.\n\nFor $d>1$, distinct pairs remain distinct sheet gaps even when their scalar\nvalues $uz-au-bz$ coincide. On either gcd branch, define",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "DC-12",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 598,
+      "end": 603,
+      "section": "### 1. Setting And Notation",
+      "text": "using SH-A's general rooted-word numerator. Here **cycle-facing** means\nthat the profile is assumed\nto encode a hypothetical nontrivial positive integer cycle. Any use of the\ncoprime support floor under that label retains the exact `SDP-R18l`\nimports—`IA-R8.0c`, the `IA-R9.0` Hercher--Bařina bound, and the displayed\npositive-row hypotheses—not merely legality of the profile.",
+      "replacement": "Here $\\rho$ is SH-A's general word numerator. **Cycle-facing** means encoding\na hypothetical nontrivial positive integer cycle. The coprime support floor\nretains `SDP-R18l`'s `IA-R8.0c` and `IA-R9.0` Hercher–Bařina imports.",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "DC-13",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 622,
+      "end": 636,
+      "section": "### 2. Imported Foundations",
+      "text": "1. `SDP-R18e` and `SDN-R1a` give the coprime and sheet Frobenius coordinate\n   orders.\n2. `SDP-R18f`--`SDP-R18g` and `SDN-R3a` give the positive full-$D$ weight,\n   the identity $W_{+}(I(L))=6\\Delta_{\\mathrm{mech}}^{\\mathrm{root}}(L)$,\n   $24$-divisibility, and the quotient ladder.\n3. `SDP-R18j` and `SDN-R7e`--`SDN-R7f` give the typed ground residues and\n   zero-atom reformulations.\n4. `SDP-R18k` and `SDN-R7f` give the comparable-rung front/rear carry\n   corridor; `SDN-R7d` separately gives the exact binary carry at an internal\n   sheet seam.\n5. `SDP-R18l` gives the cycle-facing coprime support and bottom-gap floor.\n   `SDN-R7g` gives the exact noncoprime one-bottom exclusion.\n6. `SDN-R7`, `SDN-R7a`, `SDN-R7c`, and `SDN-R3b` give proper-period\n   reduction, the new-decoding gate, transverse loss, and pure-seam\n   exclusion.",
+      "replacement": "Source imports: `SDP-R18e–R18l`, `SDN-R1a–R3b`, and `SDN-R7–R7g`,\nunder their stated hypotheses. The needed identities and exclusions are\nstated below; internal binary-seam carry does not supply ternary rear contact.",
+      "disposition": "Compress import genealogy; preserve scope/nonimplications"
+    },
+    {
+      "id": "DC-14",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 826,
+      "end": 830,
+      "section": "### OAC-R3. Mixed-Radix First/Last Contact",
+      "text": "and legality makes the corresponding one-position exponents strictly\nincreasing. Thus OAC-R3.1--OAC-R3.2 recover the all-row comparable-rung\nfront/rear corridor of `SDP-R18k` and `SDN-R7f`. The exact internal-seam\nbinary prefix carry of `SDN-R7d` is a separate compatible specialization;\nit does not itself prove a ternary rear contact.",
+      "replacement": "Legality gives strictly increasing one-position exponents. OAC-R3.1–R3.2\ngive the SDP-R18k/SDN-R7f front/rear corridor; SDN-R7d's internal binary-seam\ncarry alone gives no ternary rear contact.",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "DC-15",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 893,
+      "end": 897,
+      "section": "### OAC-R4. Exact Exposure Dichotomy And All-Row No-Wrap Reduction",
+      "text": "**Proof.** If $F\\subsetneq I$ is upper, its nonempty complementary ideal\ncontains a global minimal cell of $I$, so\n$S_{+}(F)\\le S_{+}(I)-s_{+,\\min}^{\\mathrm{bot}}(I)$. If $m$ is a\nbottom cell of least weight, $I\\setminus\\{m\\}$ is an upper filter and\nattains equality, proving (OAC-R4.1).",
+      "replacement": "",
+      "disposition": "Omit routine proof; preceding statements retained"
+    },
+    {
+      "id": "DC-16",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 899,
+      "end": 904,
+      "section": "### OAC-R4. Exact Exposure Dichotomy And All-Row No-Wrap Reduction",
+      "text": "The sheet predecessor relation, specialized at height one, says that the\nbottom cell at phase $t$ is nonminimal exactly when $L_{t-1}>0$ and\n$a_{t-1}=0$. Since $D>0$ gives $z/u>1/2$, the mechanical word has no\nconsecutive zeros. Every nonbottom occupied phase is therefore the immediate\nsuccessor of a distinct bottom phase. This proves (OAC-R4.2), and one bottom\npermits only a singleton or one adjacent zero-increment pair.",
+      "replacement": "",
+      "disposition": "Omit routine proof; preceding statements retained"
+    },
+    {
+      "id": "DC-17",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 906,
+      "end": 910,
+      "section": "### OAC-R4. Exact Exposure Dichotomy And All-Row No-Wrap Reduction",
+      "text": "For $d>1$, the normalized masses of those two shapes are respectively a\n$2,3$-monomial and five times a $2,3$-monomial. Every decoded sheet mass is\ndivisible by $D_{\\mathrm{cof}}$, whereas\n$\\gcd(D_{\\mathrm{cof}},6)=1$ and $D_{\\mathrm{cof}}>5$. Thus neither shape\nis full zero.",
+      "replacement": "",
+      "disposition": "Omit routine proof; preceding statements retained"
+    },
+    {
+      "id": "DC-18",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 920,
+      "end": 923,
+      "section": "### OAC-R4. Exact Exposure Dichotomy And All-Row No-Wrap Reduction",
+      "text": "a contradiction. Hence $j\\ge2$ would force one bottom. The noncoprime\ncofactor argument excludes it exactly. On a coprime cycle-facing row,\n`SDP-R18l` gives at least $934$ bottoms and excludes it. This proves\n(OAC-R4.3). $\\square$",
+      "replacement": "",
+      "disposition": "Omit routine proof; preceding statements retained"
+    },
+    {
+      "id": "DC-19",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 945,
+      "end": 948,
+      "section": "### OAC-R5. First-Crossing Corner Bound",
+      "text": "**Status: The mass bound and the below-$2D$ consequence are proved for every\nfinite positively weighted ideal. The token, divisibility, and integrality\nconsequences are scoped to the OAC full-row triangle and import SDP-R18e and\nSDN-R2.**",
+      "replacement": "**Proved:** mass bounds for every finite positively weighted ideal;\ntoken, divisibility, and integrality conclusions for the OAC full-row\ntriangle (`SDP-R18e`, `SDN-R2`).",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "DC-20",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 973,
+      "end": 976,
+      "section": "### OAC-R5. First-Crossing Corner Bound",
+      "text": "For every finite positively weighted ideal, each nonprincipal first-crossing\ncore has $S_{+}(F)<2D$. When $I$ is a legal ideal in the OAC full-row\ntriangle, every such $r$-corner filter additionally has an exact ordered path\nexpression with at most $2r-1$ principal-cone tokens. In that OAC setting:",
+      "replacement": "For every finite positively weighted ideal, $r\\ge2\\Rightarrow S_+(F)<2D$.\nIn the OAC triangle, $F$ has an exact ordered path expression with at most\n$2r-1$ principal-cone tokens, and:",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "DC-21",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 1237,
+      "end": 1240,
+      "section": "### OAC-R10. Parity Pin And Paired Low-Rung Separation",
+      "text": "Equivalently it contains the ambient bottom cell\n$\\beta_1=(1,u-2)$, of weight $\\vartheta_1=3^{u-3}$.  Since $D$ is odd,\nexactly one of the ground and rung-one targets $G,G+D$ is odd, so this pins\none of the two targets.",
+      "replacement": "Equivalently, $\\beta_1=(1,u-2)\\in I$, with $\\vartheta_1=3^{u-3}$.\nExactly one of $G,G+D$ is odd; that target requires $\\beta_1\\in I$.",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "DC-22",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 1281,
+      "end": 1284,
+      "section": "### OAC-R11. Comparable Carry Components Force Growing Corner Rank",
+      "text": "In particular, no fixed filter-generator rank can occur along a\nhypothetical positive-cycle sequence with $u\\to\\infty$.  At the imported\ncycle floor $u\\ge1.375\\times10^{11}$, every such comparable exact carry\nhas $r\\ge14$.",
+      "replacement": "Along a hypothetical positive-cycle sequence, $u\\to\\infty\\Rightarrow r\\to\\infty$.\nAt the imported cycle floor $u\\ge1.375\\times10^{11}$, $r\\ge14$.",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "DC-23",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 1333,
+      "end": 1336,
+      "section": "### OAC-R13. Strict Binary-Seam Obstruction To Unit Carry",
+      "text": "**Status: Proved for every removable filter on a cycle-facing nontrivial\npositive row, on both gcd branches.  The row strip imports the signed\nminimum-state identity `NDC-R7.4`--`NDC-R7.6`; the cell model and convexity\nare internal to OAC-R1.**",
+      "replacement": "**Proved:** removable filters on cycle-facing nontrivial positive rows,\nboth gcd branches. The row strip imports `NDC-R7.4–R7.6`.",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "DC-24",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 1524,
+      "end": 1527,
+      "section": "### OAC-R15. First-Crossing Cover-Star Trap And Discrete Budget",
+      "text": "Put $M:=I_j\\setminus F$, let $c_1,\\ldots,c_r$ be the minimal generators of\n$F$, and write $w_i:=s_{+}(c_i)$ and $d_i:=w_i-e$.  Then each $d_i$ is a\ndistinct positive integer, every $M_i:=M\\cup\\{c_i\\}$ is a legal cover of\n$M$, and the rung-$(j-1)$ target $T_{j-1}:=G+(j-1)D$ is bracketed by",
+      "replacement": "Let $\\{c_1,\\ldots,c_r\\}=\\operatorname{Min}(F)$ and define\n\n```math\nM:=I_j\\setminus F,\\quad w_i:=s_+(c_i),\\quad d_i:=w_i-e\\in\\mathbb Z_{>0},\\quad\ni\\ne j\\Rightarrow d_i\\ne d_j,\\quad\nM_i:=M\\cup\\{c_i\\},\\quad T_{j-1}:=G+(j-1)D.\n```\n\nEach $M_i$ is a legal cover of $M$; the target is bracketed by",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "DC-25",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 1574,
+      "end": 1577,
+      "section": "### OAC-R16. Exact Higher Carries Admit An Apéry Defect Walk",
+      "text": "**Status: Proved as a decomposition of any already-existing exact higher\ncarry.  It does not prove higher-carry existence or return from an arbitrary\nfirst defect. The final first-step exclusion additionally assumes the\ncycle-facing hypotheses of OAC-R13.**",
+      "replacement": "**Proved for a supplied exact higher carry.** No carry-existence or arbitrary\ndefect-return claim. Only the final first-step exclusion requires OAC-R13's\ncycle-facing hypotheses.",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "DC-26",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 1628,
+      "end": 1633,
+      "section": "### OAC-R16. Exact Higher Carries Admit An Apéry Defect Walk",
+      "text": "If $r=1$, the move may cross several determinant levels and is a principal\nleap. If $\\widehat F$ is a removable filter on a cycle-facing nontrivial\npositive row, OAC-R13 additionally excludes $(q_1,e_1)=(1,0)$:\nthe first move has either a nonzero intermediate defect or a principal\nleap to a level at least two. This exclusion uses OAC-R13's hypotheses;\nthe general defect-walk identities above do not require them.",
+      "replacement": "For $r=1$, a principal leap may cross several determinant levels.\nIf $\\widehat F$ is removable on a cycle-facing nontrivial positive row,\nOAC-R13 gives $(q_1,e_1)\\ne(1,0)$: $e_1>0$ or a principal leap with $q_1\\ge2$.",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "DC-27",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 1772,
+      "end": 1776,
+      "section": "### OAC-R19. Coprime Quotient--Filter Spectrum And Bottom-Mass Exclusion",
+      "text": "**Status: The complement and bottom-spectrum statements are proved on every\npositive coprime row. The cycle quotient sieve and row-exclusion consequences\nare proved under the complete cycle-facing hypotheses of `AOP-R8` and\n`SDP-R18l`, including the imported Hercher--Bařina chain and the verified\nbasin below $2^{71}$.**",
+      "replacement": "**Proved:** complement and bottom-spectrum statements on positive coprime rows.\nThe cycle quotient sieve and exclusions require `AOP-R8` and `SDP-R18l`,\nincluding the Hercher–Bařina chain and verified basin below $2^{71}$.",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "DC-28",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 1794,
+      "end": 1798,
+      "section": "### OAC-R19. Coprime Quotient--Filter Spectrum And Bottom-Mass Exclusion",
+      "text": "and let $\\mathcal U(P)$ be the family of upper filters of $P$, including\n$\\varnothing$ and $P$. Put\n$S_+(\\mathcal U(P)):=\\{S_+(F):F\\in\\mathcal U(P)\\}$. For\n$L\\in\\mathcal L_{u,z}$ put $F_L:=P\\setminus I(L)$. Then `TFT-R6.2` and the\npositive endpoint-difference identity give",
+      "replacement": "Let $\\mathcal U(P)$ contain all upper filters, including $\\varnothing,P$;\n$S_+(\\mathcal U(P)):=\\{S_+(F):F\\in\\mathcal U(P)\\}$ and $F_L:=P\\setminus I(L)$.\nThen `TFT-R6.2` and the endpoint-difference identity give",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "DC-29",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 2298,
+      "end": 2301,
+      "section": "### 1. Setting And Reconciled Notation",
+      "text": "The pairwise crossing flux is denoted\n$\\Phi_{\\mathrm{cr}}(M,L)$ below.  The base $\\mathsf G$ remains reserved for\ngenuine rational source-to-response inverse operators; no integral cofactor\nor scaled trajectory introduced here is renamed a Green operator.",
+      "replacement": "Write $\\Phi_{\\mathrm{cr}}(M,L)$ for crossing flux. The scaled state\n$X^{\\mathrm{clk}}$ is not a Green inverse operator.",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "DC-30",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 2307,
+      "end": 2330,
+      "section": "### 2. Imported Foundations And Overlap Boundary",
+      "text": "1. `IA-R2.0` supplies the legal bridge language, odd/bridge transfer gauge,\n   genuine mechanical Green operator $\\mathsf G_a^{\\mathrm{br}}$, positive\n   response, mechanical character, and numerator identities.\n2. `IA-R2.14` gives arbitrary aligned same-row Green response.  The\n   comparison recurrence below is a common-clock refinement, not a\n   replacement theorem.\n3. `IA-R2.27` decomposes bridge loss into nested bridge-height superlevels.\n   GES-R1 instead decomposes the common-clock source into terminal zero-level\n   pulses; the two layer systems are not identified.\n4. `CTF-R7` and `CTF-R12a` give integral same-class coalescence and its finite\n   signed-digit code.  They do not prove response sign.\n5. `CTF-R13` proves that legal bridges form a distributive lattice under\n   pointwise bridge minimum and maximum.  It does not imply legality of an\n   envelope selected by response order at each phase.\n6. `IA-R3.22`--`IA-R3.23` use a coordinatewise legal height ceiling to bound\n   noncoprime reduced-block loss.  That static extremal bridge is not the\n   response-selected pairwise envelope of GES-R3.\n7. `IA-R3.37` gives a Fourier repayment-energy identity for canonical\n   boundary polynomials.  The crossing-energy identity below concerns a\n   different pairwise source redistribution and is not that theorem under a\n   new name.\n8. `OAC-R1`--`OAC-R2` give normalized positive ideal mass and the full-zero\n   ladder. `OAC-R5`, `OAC-R13`, and `OAC-R15` give the first-crossing defect,\n   strict unit-carry obstruction, and cover-star bounds used in GES-R6.",
+      "replacement": "Imports: `IA-R2.0`, `IA-R2.14`, and `OAC-R1–R2`, `R5`, `R13`, `R15`,\nat their stated scopes. Bridge-height layers and terminal zero-level pulses\nare distinct decompositions.\n\nCoalescence alone supplies no response sign; lattice closure alone supplies\nno response-selected envelope legality. GES-R3's envelope is distinct from\nthe static height ceiling; GES-R5's energy is distinct from boundary-polynomial energy.",
+      "disposition": "Compress import genealogy; preserve scope/nonimplications"
+    },
+    {
+      "id": "DC-31",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 2765,
+      "end": 2768,
+      "section": "### GES-R6. Carry Overshoot Is Exact Pseudo-Orbit Drift",
+      "text": "**Status: Proved for every decoded OAC parent and legal child obtained by\ndeleting a removable filter of the displayed mass.  The high-corner\ndeparture conclusion additionally assumes a strict inclusion-minimal first\ncrossing and uses OAC-R5/OAC-R13.**",
+      "replacement": "**Proved:** decoded OAC parent and legal child from a removable filter.\nThe high-corner departure conclusion additionally requires a strict\ninclusion-minimal first crossing (`OAC-R5`, `OAC-R13`).",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "DC-32",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 2888,
+      "end": 2891,
+      "section": "## Module DC-CAP — Cap flux and conditional descent",
+      "text": "Assume full-obstruction zero with positive integral dense repayment\n$\\eta\\in\\mathbb Z_{>0}^u$ and $\\nu_2(\\eta_t)=H-L_t$.\nHere $\\nu_2$ is the dyadic valuation, and multiplication $\\odot$ is coordinatewise.\nThe character and caps are",
+      "replacement": "Assume full-obstruction zero, $\\eta\\in\\mathbb Z_{>0}^u$, and\n$\\nu_2(\\eta_t)=H-L_t$. Here $\\nu_2$ is dyadic valuation and $\\odot$\nis coordinatewise multiplication. Define",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "DC-33",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 3061,
+      "end": 3070,
+      "section": "## Module DC-CAP — Cap flux and conditional descent",
+      "text": "Every flat defect counted by $f_1(L)$ is invisible in every cap boundary\nvector $e_t^{(h)}-e_{t+1}^{(h)}$. Hence high rank alone does not supply\nmany cap-flux terms. \n**Conditional closure (CTF-R19c).** On any branch whose empty profile has\nnonzero full obstruction, assume that every nonzero full-zero profile of\nrank $\\delta\\ge41$ has a compatible proper cap, and that legal cap lowering\npreserves $\\delta\\ge41$. Then no such profile exists: the compatible lowering\nstrictly reduces height, preserves full zero and positivity, and iterates to\nthe nonzero-obstruction empty profile. This conditional statement asserts\nneither cap existence nor an unconditional high-rank exclusion.",
+      "replacement": "Flat defects satisfy $e_t^{(h)}-e_{t+1}^{(h)}=0$ for every $h$;\nhigh rank alone does not bound the number of cap-flux terms below.\n\n**Conditional closure (CTF-R19c).** Assume nonzero empty-profile obstruction.\nIf every nonzero full-zero profile with $\\delta\\ge41$ has a compatible\nproper cap, and legal cap lowering preserves $\\delta\\ge41$, then no such\nprofile exists. Neither premise is asserted.",
+      "disposition": "Retain conditional theorem; omit elementary descent argument"
+    },
+    {
+      "id": "DC-34",
+      "path": "docs/research/integer-admissibility/descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "start": 3104,
+      "end": 3107,
+      "section": "### Coarse root-box dominance",
+      "text": "**Imported proved counterexample: RR-R12.** On $(n,u,D)=(13,8,1631)$,\n$L=(0,0,0,0,0,1,1,2,0)$ and $b=1$, the attained transcript\n$\\mathbf h=(0,0,0,0,0,1,1,1,0)$ has precisely two children,\n$K^-=0$, $K^+=(0,0,0,0,0,0,0,1,0)$, and",
+      "replacement": "**Imported proved counterexample: RR-R12.** Define\n\n```math\n(n,u,D)=(13,8,1631),\\quad b=1,\\quad L=(0,0,0,0,0,1,1,2,0),\\quad\n\\mathbf h=(0,0,0,0,0,1,1,1,0),\\quad\n\\operatorname{Child}_{L,1}(\\mathbf h)=\\{K^-,K^+\\},\\quad\nK^-=0,\\quad K^+=(0,0,0,0,0,0,0,1,0).\n```",
+      "disposition": "Excluded under later user small-row selection rule; intermediate compression retained in edit history"
+    },
+    {
+      "id": "SH-01",
+      "path": "docs/research/integer-admissibility/shared-research/state-packets/drafts/SP15-SH-01.md",
+      "start": 51,
+      "end": 56,
+      "section": "## Module SH-A — Row arithmetic and rooted words",
+      "text": "On the integral branch, reducing the recurrence modulo $2$ gives\n$X_j^{\\mathrm{ph}}\\equiv w_j\\pmod2$. Thus these are actual integer\nbranch orbits; positivity additionally requires $D>0$.\nThe reduced determinant in (SH.A2) is not the full determinant condition\nin (SH.A4). No ideal or positivity statement below is extended to $d>1$\nor $D<0$ by these algebraic definitions.",
+      "replacement": "On the integral branch, $X_j^{\\mathrm{ph}}\\equiv w_j\\pmod2$;\nthese are integer branch orbits, positive iff $D>0$.\nFull integrality requires $D\\mid\\rho(w)$, not merely $D_{\\mathrm{red}}\\mid\\rho(w)$.\n\nThe ideal and positivity results below retain their stated gcd/sign domains.",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "SH-02",
+      "path": "docs/research/integer-admissibility/shared-research/state-packets/drafts/SP15-SH-01.md",
+      "start": 88,
+      "end": 93,
+      "section": "## Module SH-B — Positive coprime legal objects",
+      "text": "Every length-$n$, weight-$u$ binary necklace is primitive and has exactly\none odd-rooted rotation with\n$\\sum_{i<t}g_i\\le\\lfloor tz/u\\rfloor$ for $0\\le t\\le u$.\nEquivalently, root a cyclic gap list at the unique maximum among\n$u\\sum_{i<t}g_i-tz$, $0\\le t<u$. This is maximum-walk rooting;\nit does not assume an orbit-minimum state.",
+      "replacement": "Every length-$n$, weight-$u$ necklace is primitive. Its unique canonical\nodd root satisfies $\\sum_{i<t}g_i\\le\\lfloor tz/u\\rfloor$ ($0\\le t\\le u$).\nFor any cyclic gap list, the rooting index is\n\n```math\n\\underset{0\\le t<u}{\\operatorname{argmax}}\\left(u\\sum_{i<t}g_i-tz\\right),\n```\n\na singleton. This maximum-walk root need not minimize the orbit state.",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "SH-03",
+      "path": "docs/research/integer-admissibility/shared-research/state-packets/drafts/SP15-SH-01.md",
+      "start": 102,
+      "end": 108,
+      "section": "## Module SH-B — Positive coprime legal objects",
+      "text": "**Definitions and proved ideal correspondence.** Put\n$\\Gamma=\\langle u,z\\rangle=\\{au+bz:a,b\\in\\mathbb Z_{\\ge0}\\}$,\n$P_{u,z}=\\mathbb Z_{\\ge0}\\setminus\\Gamma$ and\n$x\\preceq_\\Gamma y\\iff y-x\\in\\Gamma$.\nAn order ideal contains every predecessor of each of its elements.\nA normalized $\\Gamma$-semimodule is a subset $\\Delta\\subseteq\n\\mathbb Z_{\\ge0}$ with $0\\in\\Delta$ and $\\Delta+\\Gamma\\subseteq\\Delta$.",
+      "replacement": "**Definitions and proved ideal correspondence.**\n\n```math\n\\Gamma=\\langle u,z\\rangle=\\{au+bz:a,b\\in\\mathbb Z_{\\ge0}\\},\\quad\nP_{u,z}=\\mathbb Z_{\\ge0}\\setminus\\Gamma,\\quad\nx\\preceq_\\Gamma y\\iff y-x\\in\\Gamma.\n```\n\nAn ideal contains all predecessors of its elements. A normalized semimodule\nis $\\Delta\\subseteq\\mathbb Z_{\\ge0}$ with $0\\in\\Delta$ and $\\Delta+\\Gamma\\subseteq\\Delta$.",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "SH-04",
+      "path": "docs/research/integer-admissibility/shared-research/state-packets/drafts/SP15-SH-01.md",
+      "start": 217,
+      "end": 220,
+      "section": "## Module SH-D — Normalized endpoint and rotation",
+      "text": "Existence and uniqueness can also be checked directly: if $bu+cz=1$,\nset $\\alpha_D=(2^{-1})^b(2\\,3^{-1})^c$ and use\n$(2^{-1})^z=(2\\,3^{-1})^u$ modulo $D$.\nFor each $M\\mid D$, $M>1$, let $\\alpha_M$ be its reduction and define",
+      "replacement": "Explicitly, for $b,c\\in\\mathbb Z$ with $bu+cz=1$,\n$\\alpha_D=(2^{-1})^b(2\\,3^{-1})^c$ modulo $D$.\nFor $M\\mid D$, $M>1$, let $\\alpha_M$ be its reduction and define",
+      "disposition": "Retain explicit construction; omit verification"
+    },
+    {
+      "id": "SH-05",
+      "path": "docs/research/integer-admissibility/shared-research/state-packets/drafts/SP15-SH-01.md",
+      "start": 280,
+      "end": 284,
+      "section": "## Module SH-E — Transfer and rational state",
+      "text": "Write $\\mathsf A_L=\\mathsf A_{\\mathbf g(L)}^{\\mathrm{odd}}$ locally;\n$\\mathbf1$ is the all-one vector. Then\n$\\mathsf A_w^{\\mathrm{ph}}X^{\\mathrm{ph}}=w$ and\n$X^{\\mathrm{odd}}(L)=\\mathsf A_L^{-1}\\mathbf1$, with\n$X_t^{\\mathrm{odd}}(L)=X_{j_t(L)}^{\\mathrm{ph}}$.",
+      "replacement": "Locally, $\\mathsf A_L:=\\mathsf A_{\\mathbf g(L)}^{\\mathrm{odd}}$ and\n$\\mathbf1$ is the all-one vector. Then\n\n```math\n\\mathsf A_w^{\\mathrm{ph}}X^{\\mathrm{ph}}=w,\\qquad\nX^{\\mathrm{odd}}(L)=\\mathsf A_L^{-1}\\mathbf1,\\qquad\nX_t^{\\mathrm{odd}}(L)=X_{j_t(L)}^{\\mathrm{ph}}.\n```",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "SH-06",
+      "path": "docs/research/integer-admissibility/shared-research/state-packets/drafts/SP15-SH-01.md",
+      "start": 339,
+      "end": 342,
+      "section": "## Module SH-E — Transfer and rational state",
+      "text": "Indeed the parity rule makes the scaled recurrence deterministic; a repeated\nstate would give a repeated word with repetition factor dividing both $n$\nand $u$. Coprimality excludes that factor. Distinctness is stated only in\nthe common coprime domain.",
+      "replacement": "State distinctness requires the common coprime domain.",
+      "disposition": "Omit routine derivation; retain coprime scope"
+    },
+    {
+      "id": "SH-07",
+      "path": "docs/research/integer-admissibility/shared-research/state-packets/drafts/SP15-SH-01.md",
+      "start": 369,
+      "end": 373,
+      "section": "## Module SH-F — Geometry and coordinate order",
+      "text": "Here $\\operatorname{Min}_{\\Gamma}(I)$ is the set of minimal elements of\nthe ideal in the gap-poset order; its cardinality is zero for the empty ideal.\nThe histogram $c_h$ counts temporal phases; it carries no implicit\nrearrangement or exclusion theorem. The historical alias\n$\\delta(L)=r_{\\mathrm{def}}(L)$ is not a determinant gap.",
+      "replacement": "$\\operatorname{Min}_\\Gamma(I)$ denotes gap-poset minima;\n$b_{\\min}(\\varnothing)=0$. The histogram counts temporal phases only.\nThe alias $\\delta(L)=r_{\\mathrm{def}}(L)$ is not a determinant gap.",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "SH-08",
+      "path": "docs/research/integer-admissibility/shared-research/state-packets/drafts/SP15-SH-01.md",
+      "start": 385,
+      "end": 389,
+      "section": "## Module SH-F — Geometry and coordinate order",
+      "text": "The plateau count is linear in the displayed Knight order; temporal indices\nand Knight indices are distinct. For $J\\subseteq\\mathbb Z/u\\mathbb Z$\ndefine $\\partial_z(J)=\\sum_r|\\mathbf1_J(r)-\\mathbf1_J(r-z)|$ and\n$\\operatorname{rise}(L)=\\sum_t(L_{t+1}-L_t)_+$,\nwhere $(x)_+=\\max(x,0)$.",
+      "replacement": "The plateau count uses linear Knight order. For $J\\subseteq\\mathbb Z/u\\mathbb Z$,\n\n```math\n\\partial_z(J):=\\sum_r|\\mathbf1_J(r)-\\mathbf1_J(r-z)|,\\quad\n\\operatorname{rise}(L):=\\sum_t(L_{t+1}-L_t)_+,\\quad (x)_+:=\\max(x,0).\n```",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "SH-09",
+      "path": "docs/research/integer-admissibility/shared-research/state-packets/drafts/SP15-SH-01.md",
+      "start": 458,
+      "end": 461,
+      "section": "## Module SH-G — Legal removal and relative response",
+      "text": "These statements characterize a legal phase-preserving response; they do\nnot supply a nonzero source. On a supplied zero parent, integral response\nis equivalent to a zero child. Neither phase-zero nor integral-response\nexistence is assumed on an arbitrary legal parent.",
+      "replacement": "For $L\\in\\mathcal Z_{u,z}$ and $k\\in\\operatorname{Desc}(L)$,\n$\\operatorname{Resp}_L(k)\\in\\mathbb Z^u\\iff L-k\\in\\mathcal Z_{u,z}$.\nNo zero parent or nonzero integral response is asserted to exist.",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "SH-10",
+      "path": "docs/research/integer-admissibility/shared-research/state-packets/drafts/SP15-SH-01.md",
+      "start": 465,
+      "end": 468,
+      "section": "## Module SH-H — Observation vocabulary",
+      "text": "Dependencies: SH-B, SH-C. **Definitions only.** Let\n$\\mathcal K:\\mathcal L_{u,z}\\to\\mathcal C$ be any declared map to a set\n$\\mathcal C$, and let $\\Omega\\subseteq\\mathcal L_{u,z}$. Write\n$\\mathcal F_c=\\{L:\\mathcal K(L)=c\\}$ for $c\\in\\mathcal C$.",
+      "replacement": "Dependencies: SH-B, SH-C. **Definitions only.** Fix\n\n```math\n\\mathcal K:\\mathcal L_{u,z}\\to\\mathcal C,\\qquad\n\\Omega\\subseteq\\mathcal L_{u,z},\\qquad\n\\mathcal F_c:=\\{L\\in\\mathcal L_{u,z}:\\mathcal K(L)=c\\}\\quad(c\\in\\mathcal C).\n```",
+      "disposition": "Compress definitions, scope, or statement"
+    },
+    {
+      "id": "SH-11",
+      "path": "docs/research/integer-admissibility/shared-research/state-packets/drafts/SP15-SH-01.md",
+      "start": 489,
+      "end": 492,
+      "section": "## Module SH-H — Observation vocabulary",
+      "text": "This is a definition of soundness, not an asserted rejection theorem.\nThe bound “at most one” in zero reconstruction does not assert “zero.”\nNo information, complexity or model-limitation theorem is imported merely\nby introducing this vocabulary.",
+      "replacement": "These are definitions, not rejection or model-limitation theorems.\nZero reconstruction ($\\le1$) does not assert exclusion ($=0$).",
+      "disposition": "Compress definitions, scope, or statement"
+    }
+  ],
+  "additional_edits": [
+    {
+      "id": "EX-01",
+      "packet": "DC",
+      "before": "The following results are imported only under their exact source\nhypotheses.\n\n",
+      "after": "",
+      "reason": "Redundant with compressed import scope."
+    },
+    {
+      "id": "EX-02",
+      "packet": "DC",
+      "before": "The external chain behind the cycle-facing coprime support floor is recorded\nwith exact locators in `sources.md`. All common triangle,\nweight, atom, and first-crossing arguments below are project-specific.\n\n",
+      "after": "",
+      "reason": "Source-location and authorship prose belongs in provenance; floor hypotheses retained."
+    },
+    {
+      "id": "EX-03",
+      "packet": "DC",
+      "before": "The following results are imported only at their proved scope.\n\n",
+      "after": "",
+      "reason": "Redundant with compressed import scope."
+    },
+    {
+      "id": "EX-04",
+      "packet": "DC",
+      "before": "The accumulated zero prefix $\\mathfrak p_t(L)=U_t-L_t$ is already implicit\nin the canonical identity for the physical odd position\n$j_t=t+U_t-L_t$.  The common-clock state and envelope/flux identities use this coordinate.",
+      "after": "$j_t=t+\\mathfrak p_t(L)$.",
+      "reason": "Keep the coordinate relation; omit historical comparison."
+    },
+    {
+      "id": "EX-05",
+      "packet": "DC",
+      "before": "This replaces the use of bare $P_t$ for a suffix multiplier.  If $L$ is positive integer-admissible,\nlet $x_t(L)$ be its positive odd state at temporal phase $t$ and define the\ncommon-clock scaled state",
+      "after": "For positive integer-admissible $L$, let $x_t(L)$ be its positive odd state\nat temporal phase $t$. Define",
+      "reason": "Remove notation-migration history; retain state domain."
+    },
+    {
+      "id": "EX-06",
+      "packet": "DC",
+      "before": "Indeed the target is 266, smaller than every pair sum and different from\nevery singleton; total bottom mass is $1003<D$. This is an ambient legal\ncounterexample, not an actual-zero or cycle-facing counterexample.",
+      "after": "This is an ambient legal counterexample, not an actual-zero or cycle-facing witness.",
+      "reason": "Routine subset verification omitted; complete witness and nonimplication retained twice in assembly."
+    },
+    {
+      "id": "EX-07",
+      "packet": "DC",
+      "before": "**Status: Proved for every positive integer-admissible legal bridge on the\nstated row.  The recurrence is a direct diagonal refinement of `IA-R2.0`;\nthe ordered-pulse decomposition is an exact new normal form.**",
+      "after": "**Proved for every positive integer-admissible legal bridge on the stated row.**",
+      "reason": "Keep hypotheses/status; omit novelty and genealogy."
+    },
+    {
+      "id": "EX-08",
+      "packet": "DC",
+      "before": "**Status: Proved on every positive coprime row satisfying the displayed\nthreshold hypothesis, with an exhaustive directed specialization on the\nfirst basin-surviving strict upper-record row.**",
+      "after": "**Proved on every positive coprime row satisfying the displayed threshold hypothesis.**",
+      "reason": "Remove scope advertisement for excluded single-row specialization."
+    },
+    {
+      "id": "EX-09",
+      "packet": "DC",
+      "before": "no-wrap. ### OAC-R18.",
+      "after": "no-wrap.\n\n### OAC-R18.",
+      "reason": "Restore heading boundary after authorized numerical exclusion."
+    },
+    {
+      "id": "EX-10",
+      "packet": "DC",
+      "before": "i\\ne j\\Rightarrow d_i\\ne d_j",
+      "after": "i\\ne i'\\Rightarrow d_i\\ne d_{i'}",
+      "reason": "Avoid colliding with the fixed parent rung j."
+    },
+    {
+      "id": "EX-11",
+      "packet": "DC",
+      "before": "high rank alone does not bound the number of cap-flux terms below.",
+      "after": "High rank alone does not supply many cap-flux terms.",
+      "reason": "Preserve the original limited nonimplication."
+    },
+    {
+      "id": "EX-12",
+      "packet": "DC",
+      "before": "for $1\\le k\\le z-2$. Because $D>1$ and $n/u<2$ give $1<u/z<2$,\n$\\tau_{k+1}-\\tau_k\\in\\{1,2\\}$.  This gives a closed geometric\ninterpretation of the exact variational minimizer.",
+      "after": "For $1\\le k\\le z-2$, $1<u/z<2$ and $\\tau_{k+1}-\\tau_k\\in\\{1,2\\}$.",
+      "reason": "Retain interval/range; omit elementary proof and interpretation."
+    },
+    {
+      "id": "EX-13",
+      "packet": "DC",
+      "before": "coprime full-zero rungs on one positive row. Existence of such a pair and\nmonotone carry completion remain open.**",
+      "after": "coprime full-zero rungs on one positive row; no pair-existence or completion claim.**",
+      "reason": "Replace open-task wording by precise nonassertion."
+    },
+    {
+      "id": "EX-14",
+      "packet": "SH",
+      "before": "a singleton. This maximum-walk root need not minimize the orbit state.",
+      "after": "a singleton. No orbit-minimum assumption is imposed.",
+      "reason": "Keep absence of an assumption distinct from a proved counterexample."
+    },
+    {
+      "id": "EX-15",
+      "packet": "SH",
+      "before": "The last assertion follows from (SH.C5). Residue injectivity is not asserted.",
+      "after": "Residue injectivity is not asserted.",
+      "reason": "Omit routine justification of retained zero exclusion."
+    },
+    {
+      "id": "EX-16",
+      "packet": "SH",
+      "before": "The second equivalence follows from (SH.C4) in difference form and the\nunits $4,\\kappa_M$; it does not identify raw and normalized residue values.\nIn particular, for distinct legal ideals,",
+      "after": "Raw and normalized residue values are not identified. For distinct legal ideals,",
+      "reason": "Omit routine modular proof; preserve coordinate distinction."
+    },
+    {
+      "id": "EX-17",
+      "packet": "DC",
+      "before": "All coordinates encode the same full-$D$ divisibility on an individual\nlegal removal; their interval certificates can differ.",
+      "after": "All coordinates encode the same full-$D$ divisibility on an individual legal removal.",
+      "reason": "Do not retain the excluded RR-R12 separation claim indirectly."
+    }
+  ],
+  "omitted_routine_proof": "**Proof.** If $F\\subsetneq I$ is upper, its nonempty complementary ideal\ncontains a global minimal cell of $I$, so\n$S_{+}(F)\\le S_{+}(I)-s_{+,\\min}^{\\mathrm{bot}}(I)$. If $m$ is a\nbottom cell of least weight, $I\\setminus\\{m\\}$ is an upper filter and\nattains equality, proving (OAC-R4.1).\n\nThe sheet predecessor relation, specialized at height one, says that the\nbottom cell at phase $t$ is nonminimal exactly when $L_{t-1}>0$ and\n$a_{t-1}=0$. Since $D>0$ gives $z/u>1/2$, the mechanical word has no\nconsecutive zeros. Every nonbottom occupied phase is therefore the immediate\nsuccessor of a distinct bottom phase. This proves (OAC-R4.2), and one bottom\npermits only a singleton or one adjacent zero-increment pair.\n\nFor $d>1$, the normalized masses of those two shapes are respectively a\n$2,3$-monomial and five times a $2,3$-monomial. Every decoded sheet mass is\ndivisible by $D_{\\mathrm{cof}}$, whereas\n$\\gcd(D_{\\mathrm{cof}},6)=1$ and $D_{\\mathrm{cof}}>5$. Thus neither shape\nis full zero.\n\nNow let $S_{+}(I_j)=G+jD$ be no-wrap. Every bottom weight is greater than\n$S_{+}(I_j)-D=G+(j-1)D$. If $j\\ge2$ and there are at least two bottoms,\ntheir weights alone sum to more than\n\n```math\n2G+2(j-1)D\\ge G+jD=S_{+}(I_j),\n```\n\na contradiction. Hence $j\\ge2$ would force one bottom. The noncoprime\ncofactor argument excludes it exactly. On a coprime cycle-facing row,\n`SDP-R18l` gives at least $934$ bottoms and excludes it. This proves\n(OAC-R4.3). $\\square$\n\n",
+  "numerical_exclusions": [
+    {
+      "tags": [
+        "OAC-R17.5"
+      ],
+      "before": "On the upper-record row\n\n```math\n(n,u)=(217976794617,137528045312),\n```\n\nthe sharper exact integer conclusion is\n\n```math\n\\boxed{j\\ge43{,}282{,}281{,}768{,}545.}\n\\tag{OAC-R17.5}\n```\n\n\n",
+      "reason": "Single-row numerical rung floor; retain OAC-R17.1–R17.4."
+    },
+    {
+      "tags": [
+        "OAC-R22.1",
+        "OAC-R22.2",
+        "OAC-R22.3"
+      ],
+      "before": "### OAC-R22. First Basin-Surviving Row Is Exposed But Generator-Unexcluded\n\n**Status: Proved for the displayed first basin-surviving strict upper-record\nrow. The row is not asserted to have prime determinant.**\n\n**Bound Result.** On the `CCA-R11` row\n\n```math\n(n,u,z)=(217976794617,137528045312,80448749305),\n```\n\nlet $delta:=2^{\\varepsilon_{n,u}}-1=D/3^u$ and\n$X_{\\mathrm{lo}}:=2^{71}+3$. Then\n\n```math\nX_{\\mathrm{lo}}\\delta>2.1218888209\\times10^9>1,\n\\qquad\nm_{\\mathrm{mech}}-X_{\\mathrm{lo}}\n>34436597417287077393149,\n\\tag{OAC-R22.1}\n```\n\nso $X_{\\mathrm{lo}}=X_{u,z}^{\\mathrm{cyc,lo}}$ and the actual quotient\nwindow is nonempty. Moreover,\n\n```math\n\\varepsilon_{n,u}<1.296484925664\\times10^{-12}\n<\\log_2\\!\\left(1+\\frac{933}{36}\\right),\n\\tag{OAC-R22.2}\n```\n\nhence ER holds, while\n\n```math\n\\boxed{\n\\frac{\\rho_{\\mathrm{mech}}-X_{\\mathrm{lo}}D-4\n\\widetilde{\\mathcal E}^{\\mathrm S}_{934}}D\n>34436597244065219131305.58>0.}\n\\tag{OAC-R22.3}\n```\n\nThus the exact generator-window exclusion `OAC-R19.14` does not fire on this\nrow.\n\n\n",
+      "reason": "Single-row exposure/quotient-window/non-firing calibration; retain general OAC-R19 criteria."
+    },
+    {
+      "tags": [
+        "OAC-R23.2"
+      ],
+      "before": "On\n\n```math\n(n,u,z)=(217976794617,137528045312,80448749305),\n```\n\nthe complete integer frontier is\n\n```math\n\\boxed{\n\\begin{aligned}\n2^z\\operatorname{SqAv}_u(X_\\ell)^{u/2}&\\ge D,\n&&3\\le\\ell\\le58311678777,\\\\\n2^z\\operatorname{SqAv}_u(X_\\ell)^{u/2}&<D,\n&&58311678778\\le\\ell\\le z-1.\n\\end{aligned}}\n\\tag{OAC-R23.2}\n```\n\n",
+      "reason": "Single-row integer cutoff; retain OAC-R23.1, R23.3, R23.4."
+    }
+  ],
+  "residual_long_blocks": {
+    "DC": [
+      {
+        "start": 309,
+        "end": 313,
+        "section": "### Transfer, Gauge And Composition",
+        "text": "Composition holds for every legal chain; phase preservation requires integral\nintermediate responses. Before normalization, $\\mathbf k\\equiv c$ leaves\nthe raw fixed profile unchanged and gives response $(2^c-1)X^{\\mathrm{odd}}(L)$.\nThe condition $k_0=0$ forces $c=0$. A relative-walk minimum need not be either\nword's canonical maximum root."
+      },
+      {
+        "start": 2817,
+        "end": 2820,
+        "section": "## Module DC-CAP — Cap flux and conditional descent",
+        "text": "**Conditional closure (CTF-R19c).** Assume nonzero empty-profile obstruction.\nIf every nonzero full-zero profile with $\\delta\\ge41$ has a compatible\nproper cap, and legal cap lowering preserves $\\delta\\ge41$, then no such\nprofile exists. Neither premise is asserted."
+      }
+    ],
+    "SH": []
+  },
+  "small_row_exclusions": [
+    {
+      "tags": [
+        "OAC-R21.1",
+        "OAC-R21.2"
+      ],
+      "before": "#### OAC-R21. Legal Exposure Alone Does Not Force Bottom-Minimal Descent\n\n**Status: Proved by an explicit positive coprime Collatz-legal ideal. This is\nan ambient legal-geometry counterexample; the ideal is neither asserted\ncycle-facing nor full zero, so it does not refute the bottom-only zero-descent condition or `MCC`.**\n\nOn the row\n\n```math\n(n,u,z)=(13,8,5),\n\\qquad\nD=2^{13}-3^8=1631,\n```\n\nthe legal bridge\n\n```math\nL=(0,0,1,1,2,2,2,3,0)\n```\n\nhas gap composition $(0,0,0,0,1,0,0,4)$ and ideal\n\n```math\nI=\\{1,2,3,4,6,7,9,11,12,14,19\\}.\n```\n\nIts normalized positive cell masses, in the displayed ideal order, are\n\n```math\n(288,243,256,216,192,162,144,128,108,96,64),\n```\n\nand hence\n\n```math\nS_+(I)=1897,\n\\qquad\n\\operatorname{Min}(I)=\\{1,2,3,4\\},\n\\qquad\nE(I)=1897-216=1681>D.\n\\tag{OAC-R21.1}\n```\n\nNevertheless,\n\n```math\n\\boxed{\n\\nexists X\\subseteq\\operatorname{Min}(I):\n0<S_+(X)<S_+(I),\n\\quad\nS_+(X)\\equiv S_+(I)\\pmod D.}\n\\tag{OAC-R21.2}\n```\n\n",
+      "reason": "User scale-selection rule: n=13; no established extension to larger Collatz-legal rows located in source results or dependency audits."
+    },
+    {
+      "tags": [
+        "SP14D3.18",
+        "SP14D3.7n"
+      ],
+      "before": "## Method limitations\n\n## Module DC-LIMIT — Exposed bottom-subset limitation\n\nImport DC-OAC and SH-C.\n\n### Exposed Bottom-Subset Counterexample\n\n**Imported proved: OAC-R21.** On $(n,u,z)=(13,8,5)$, $D=1631$,\n\n```math\n\\begin{gathered}\nL=(0,0,1,1,2,2,2,3,0),\\quad\nI=\\{1,2,3,4,6,7,9,11,12,14,19\\},\\\\\nS_+(I)=1897,\\quad\\operatorname{Min}_\\Gamma I=\\{1,2,3,4\\},\\quad\n(s_+(1),s_+(2),s_+(3),s_+(4))=(288,243,256,216),\\\\\n\\nexists X\\subseteq\\operatorname{Min}_\\Gamma I:\n0<S_+(X)<S_+(I),\\quad S_+(X)\\equiv S_+(I)\\pmod D.\n\\end{gathered}\n\\tag{SP14D3.18}\n```\n\nThis is an ambient legal counterexample, not an actual-zero or cycle-facing witness.\n\n### Coarse root-box dominance\n\nImport the response-box definitions of DC-RR.\n\n**Imported proved counterexample: RR-R12.** Define\n\n```math\n(n,u,D)=(13,8,1631),\\quad b=1,\\quad L=(0,0,0,0,0,1,1,2,0),\\quad\n\\mathbf h=(0,0,0,0,0,1,1,1,0),\\quad\n\\operatorname{Child}_{L,1}(\\mathbf h)=\\{K^-,K^+\\},\\quad\nK^-=0,\\quad K^+=(0,0,0,0,0,0,0,1,0).\n```\n\n```math\n\\begin{gathered}\n\\operatorname{BoxInt}_0=[2432/1631,3456/1631]\\cap2\\mathbb Z=\\{2\\},\\\\\n\\operatorname{BoxInt}_1=[3648/1631,5184/1631]\\cap2\\mathbb Z=\\varnothing,\\\\\n[2432,3456]\\cap(2432+1024\\mathbb Z)\\cap1631\\mathbb Z=\\varnothing.\n\\end{gathered}\n\\tag{SP14D3.7n}\n```\n\nThis refutes coarse root-box dominance; the finer scalar mass lattice also\nrejects. It is a relative-phase example, not an absolute-zero witness.\n",
+      "reason": "Duplicate OAC-R21 witness and RR-R12 witness both have n=13, with no established larger-row extension located; omit now-empty DC-LIMIT module."
+    }
+  ],
+  "module_dispositions": {
+    "DC-LIMIT": "Omitted in DC-04: all member statements excluded under the user small-row selection rule; no mathematical subsumption claimed."
+  }
+}

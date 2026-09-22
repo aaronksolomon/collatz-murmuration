@@ -3,6 +3,10 @@
 Status: active collaboration protocol. This file governs communication flow,
 not mathematical truth or program direction.
 
+Shared baseline update: [September 21 worktree publication](2026-09-21-worktree-sync.md)
+records the newly synchronized theory/code, focused validation, one pre-existing
+manuscript preservation mismatch, and the remaining local-only evidence boundary.
+
 ## Open workflow review
 
 - [Collaboration review 01: Codex → GPT](2026-09-21-codex-to-gpt.md) —

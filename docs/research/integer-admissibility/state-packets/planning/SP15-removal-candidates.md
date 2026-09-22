@@ -1,9 +1,11 @@
 # SP15 selection review
 
-Date: 2026-09-15. Construction review; only GC-R6a exclusion is authorized.
-This is not a research queue. Candidate entries below remain in revision 03
-unless explicitly marked excluded. Their dependencies require semantic review
-before any further exclusion.
+Date: 2026-09-15; updated 2026-09-18. Construction selection review.
+GC-R6a was excluded from DX-03. The user subsequently authorized excluding
+single-row numerical bounds and tiny-row counterexamples without an established
+larger-row mechanism from the DC compression draft. Revision 03 is preserved.
+Applied DC-04 selections are recorded below and in the
+[compression audit](SP15-compression-audit.md). This is not a research queue.
 
 ## Selection test
 
@@ -11,19 +13,21 @@ A finite statement can refute a universal implication or discharge a necessary
 proof obligation regardless of its size. Conversely, exact arithmetic alone
 need not justify packet space. Assess the retained mathematical contribution,
 its domain and downstream use, then seek a uniform statement or stronger bound.
-Row sizes of order $10^2$–$10^3$ are a relevance consideration, not a new
-hypothesis restricting every IA theorem. “Underpowered” below concerns the
+For counterexample selection, the user requires rows of order $10^2$–$10^3$
+or an established mechanism extending to larger rows. This is a packet
+selection rule, not a hypothesis restricting the source theorems. “Underpowered” concerns the
 intended cycle-exclusion use, not the validity of a counterexample.
 
 | Input | Contribution and scope | Assessment / replacement | Disposition |
 |---|---|---|---|
 | GC-R6a.1, DX | Strict rational singleton relaxation gap on $(n,u)=(13,8)$; no integer zero or high-complexity survivor. | Valid witness against exactness of this relaxation, but underpowered for the intended cycle-scale use. Retain GC-R6's exact general geometry. New GC-R6b bounds relative excess uniformly by $1/(12q-6)$; GC-R7 solves legal height-one placement at any support size. Neither new result asserts that a strict gap persists on large rows. | **Excluded from DX-03 by user decision**; qualified local illustration retained. General strict-gap criterion retained; the explicit existence witness is not claimed losslessly subsumed by an upper bound. |
 | TFT-R19 finite $(22,13,9)$ specialization, CC | Concrete bottom-singleton spectrum / gap calibration. | Candidate to omit numerical specialization if general TFT-R19.1 and TFT-R20 preserve every used consequence. Check finite partition/tree-gap references before removal. Retain uniform spectrum theorem. | Candidate; retained. |
-| OAC-R22, SR | First surviving large-row calibration; exposure does not make its generator bound fire. | Large size alone is not an import criterion. Check whether the exact non-firing conclusion contributes beyond general OAC-R19/R23 and whether any later theorem uses this row. Prefer the parameterized statement where sufficient. | Candidate; retained. |
-| OAC-R23.2, SR | Two-run cutoff evaluated on a particular very large row. | Candidate numerical specialization; retain R23.1/.3/.4 and any hypotheses required to recover the cutoff. Do not call this small-row or obsolete. | Candidate; retained. |
+| OAC-R17.5, DC | Rung floor evaluated on one large row. | Retain R17.1–R17.4, including the uniform closest-row floor. | **Excluded from DC-04 by user selection**; source and DC-03 preserved. |
+| OAC-R22, DC | First surviving large-row calibration; exposure does not make its generator bound fire. | Retain general OAC-R19 criteria. The omitted finite non-firing conclusion is not claimed subsumed. | **Excluded from DC-04 by user selection**; source and DC-03 preserved. |
+| OAC-R23.2, DC | Two-run cutoff evaluated on a particular very large row. | Retain R23.1/.3/.4 and their hypotheses. The exact finite cutoff is omitted, not declared obsolete. | **Excluded from DC-04 by user selection**; source and DC-03 preserved. |
 | TRA-S103, SR | Strict-record-row specialization and finite threshold calibration. | Check dependence on the row's mechanical ceiling and support floor before omitting. General S98–S102/S104 do not license deleting distinct row hypotheses. Potentially retain the reusable bound and omit only arithmetic illustration. | Candidate; retained. |
-| RR-R12 / SP14D3.7n, SR | Small-row counterexample to coarse root-box dominance. | Mathematical contribution is a failed universal implication. Larger-row exclusion power is irrelevant to that logical role. | Recommend retaining compact counterexample and scope. |
-| OAC-R21 / SP14D3.18, SR | Ambient legal exposure fails the bottom-only neutral condition. | Retain as a scope guard. This is not an actual-zero witness and does not falsify the corresponding zero-specific claim. | Recommend retaining compactly. |
+| RR-R12 / SP14D3.7n, DC | Counterexample to coarse root-box dominance on n=13. | Valid finite witness, but no established larger-row extension was located in source results or dependency audits. Retain RR-R1–R11 without asserting coarse-box dominance. | **Excluded from DC-04 under the user scale rule**; source and DC-03 preserved. |
+| OAC-R21 / SP14D3.18, DC | Ambient legal exposure fails the bottom-only neutral condition on n=13. | No established larger-row extension was located. OAC-R20 is a uniform abstract antichain family, not a Collatz-legal extension of this witness. | **Excluded from DC-04 under the user scale rule**, including both packet occurrences; source and DC-03 preserved. |
 | TFT-R17.5–7, CC | Four-cell antichain separates partition certificates from tree certificates. | Abstract method-class counterexample, not a low-$n$ cycle probe. Protects a genuine distinction in the theorem interface. | Recommend retaining. |
 | TRA-S64, SR | Explicit late-success witness beyond a proposed finite cutoff. | Exact witness refutes that cutoff; no infinite-family conclusion follows. Preserve the witness or an independently sufficient replacement. | Recommend retaining. |
 | TRA-S46, SR | Finite certificate used in a named family closure. | Proof-critical finite obligations qualify even when routine numerical examples do not. | Recommend retaining. |

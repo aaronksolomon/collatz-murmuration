@@ -1,9 +1,13 @@
 # Relative-Response Results
 
-Date: 2026-09-06
+Date: 2026-09-19
 
 Status: proved response identities, conditional pair classifications,
-dyadic information bounds, and finite response-box criteria; no universal
+dyadic information bounds, finite response-box criteria, erosion checksums,
+conditional finite-response closing, legal completion intervals, exact dyadic
+survivor spectra, logarithmic terminal-agreement closing, descendant-prefix
+occupancy and observation costs, conditional joint-cylinder inventory and
+multiplied-row cycles, and a signed calibration; no universal
 zero-existence, zero-exclusion, or descent-completion theorem.
 
 This file follows the [Research Results File Standard](../../../../results-file-standard.md),
@@ -99,6 +103,31 @@ X_\star(n,u)=\max\{x\in\mathbb Z_{>0}:x\equiv3\pmod4,
 The imported decoded-rung law supplies existence of this arithmetic maximum
 and a nonnegative integer level on this zero domain. The normalized ideal
 mass in the import is $S_+(I(L))=(\rho_{\mathrm{mech}}-\rho(w(L)))/4$.
+
+For the mass and support conclusions below, use the imported positive-cell
+normalization and the following family-local quantities:
+
+```math
+\begin{gathered}
+\omega_t=2^{t+U_t}3^{u-1-t},\qquad
+\Lambda_{n,u}=2^n/3^u,\qquad m_{\mathrm{mech}}=\rho(w(0))/D,\\
+s_+([zt]_u+(h-1)u)=\omega_t2^{-h}/4
+\quad(1\le t<u,\ 1\le h\le L_t),\qquad S_+(F)=\sum_{g\in F}s_+(g),\\
+E(\varnothing)=0,\qquad E(I)=S_+(I)-\min_{g\in\operatorname{Min}_\Gamma I}s_+(g)
+\quad(I\ne\varnothing),\qquad
+\sigma(L)=\#\{t:L_t>0\}.
+\tag{RR-C.6}
+\end{gathered}
+```
+
+Here $\operatorname{Min}_\Gamma I$ denotes the minimal elements in the
+semigroup predecessor order. The exposure threshold is $E(I)\ge D$.
+The mass dictionary gives
+$\rho(w(K))-\rho(w(L))=4S_+(I(L)\setminus I(K))$ whenever $K\le L$.
+The [DC work ledger](../../work/DC-work-01.md) records the coordinated
+2026-09-18 theory push underlying `RR-R17`–`RR-R22` and the
+2026-09-19 coordinated returns underlying `RR-R23`–`RR-R27`, followed by the independently audited landing
+refinement `RR-R28`.
 
 ## RR-R1. Odd-Transfer Functional And Cyclic Obstruction
 
@@ -917,13 +946,2941 @@ already retains the decisive cell increment in this example. The
 counterexample concerns relative neutrality for a known legal parent and
 does not single out the absolute zero fiber.
 
+## RR-R13. Clipped-Height Erosion And Shallow Checksum
+
+**Status: Proved.** All operators in this section are family-local. For
+$L\in\mathcal L_{u,z}$ and $h\in\mathbb Z_{\ge0}$ define
+
+```math
+\begin{aligned}
+\operatorname{Erode}_h(L)_t&:=(L_t-h)_+,\\
+\omega_t&:=2^{t+U_t}3^{u-1-t},\\
+\operatorname{Chk}^{\mathrm{er}}_h(L)
+&:=\sum_{t:L_t<h}\omega_t2^{-L_t}(2^h-2^{L_t}).
+\end{aligned}
+\tag{RR-R13.1}
+```
+
+All sums have $0\le t<u$, not an additional terminal copy of $t=0$.
+Then
+
+```math
+\begin{gathered}
+\operatorname{Erode}_h(L)\in\mathcal L_{u,z},\qquad
+0\le\operatorname{Erode}_h(L)\le L,\\
+\rho(\operatorname{Erode}_h(L))
+=2^h\rho(L)-\operatorname{Chk}^{\mathrm{er}}_h(L),\\
+\operatorname{Chk}^{\mathrm{er}}_0(L)=0,\qquad
+\operatorname{Chk}^{\mathrm{er}}_{h+1}(L)
+=2\operatorname{Chk}^{\mathrm{er}}_h(L)
++\sum_{t:L_t\le h}\omega_t.
+\end{gathered}
+\tag{RR-R13.2}
+```
+
+The checksum depends only on the indices and values of heights below $h$.
+Its relative-neutrality and zero-parent specializations are
+
+```math
+\begin{gathered}
+\operatorname{EndRes}_D(\operatorname{Erode}_h(L))
+=\operatorname{EndRes}_D(L)
+\iff
+\operatorname{Chk}^{\mathrm{er}}_h(L)
+\equiv(2^h-1)\rho(L)\pmod D,\\
+L\in\mathcal Z_{u,z}\Longrightarrow
+\left(\operatorname{Erode}_h(L)\in\mathcal Z_{u,z}
+\iff D\mid\operatorname{Chk}^{\mathrm{er}}_h(L)\right).
+\end{gathered}
+\tag{RR-R13.3}
+```
+
+For $h=1$,
+
+```math
+\begin{gathered}
+\operatorname{Chk}^{\mathrm{er}}_1(L)
+=\sum_{t:L_t=0}\omega_t,\\
+L\in\mathcal Z_{u,z},\quad \{t:L_t=0\}=\{0,1\},\quad D>5
+\Longrightarrow
+\operatorname{EndRes}_D(\operatorname{Erode}_1(L))\ne0.
+\end{gathered}
+\tag{RR-R13.4}
+```
+
+**Proof.**
+
+1. For $a_t\in\{0,1\}$, the monotone map $s\mapsto(s-h)_+$ satisfies
+   $(L_{t+1}-h)_+\le(L_t-h)_++a_t$. Endpoints stay zero.
+2. A column with $L_t\ge h$ contributes $2^h\omega_t2^{-L_t}$ to the
+   child numerator. A column with $L_t<h$ contributes $\omega_t$;
+   its difference from that scaled contribution is the summand in
+   (RR-R13.1). This proves the numerator identity. For $L_t<h$,
+   subtracting twice its level-$h$ checksum from its level-$(h+1)$
+   checksum leaves $\omega_t$. The newly entering columns $L_t=h$
+   also contribute $\omega_t$, proving the recurrence.
+3. Reduce the numerator identity modulo $D$. If the contacts are exactly
+   $0,1$, then $\operatorname{Chk}^{\mathrm{er}}_1=3^{u-1}+2\cdot3^{u-2}
+   =5\cdot3^{u-2}$. Since $\gcd(D,3)=1$, its divisibility by $D$ is
+   equivalent to $D\mid5$.
+
+**Discussion.** A nonempty proper erosion requires
+$1\le h<\operatorname{ht}(L)$. For $h\ge\operatorname{ht}(L)$ the
+child is mechanical, whose numerator is a unit modulo $D$ by the imported
+`SDP-R18j`. A zero parent therefore cannot make that checksum vanish.
+Neither the recurrence nor positivity forces a vanishing checksum.
+The contact-only zero checksum test does not apply to nonzero parent phases.
+
+## RR-R14. Temporal Edge Divisors And Support–Depth Bounds
+
+**Bound Result.** **Status: Proved; the edge-divisor clauses re-express
+`OAC-R3` and `RWZ-R6` in the relative-height coordinates of `RR-R2`.**
+
+Let $0<K<L$ be legal, $\mathbf k=L-K$, $F=I(L)\setminus I(K)$,
+$H=\max_t k_t\ge1$, and let $t_{\mathrm{first}}(F)$ and
+$t_{\mathrm{last}}(F)$ be the first and last indices where $k_t>0$.
+Then
+
+```math
+\begin{gathered}
+4S_+(F)=\sum_{t:k_t>0}2^{j_t(L)}3^{u-1-t}(2^{k_t}-1),\\
+\nu_2(S_+(F))=j_{t_{\mathrm{first}}(F)}(L)-2,\qquad
+3^{u-1-t_{\mathrm{last}}(F)}\mid S_+(F),\\
+k_{t_{\mathrm{last}}(F)}\text{ odd}
+\Longrightarrow
+\nu_3(S_+(F))=u-1-t_{\mathrm{last}}(F).
+\end{gathered}
+\tag{RR-R14.1}
+```
+
+If $S_+(F)=mD$, $m\in\mathbb Z_{>0}$, then
+
+```math
+\begin{gathered}
+\nu_2(m)=j_{t_{\mathrm{first}}(F)}(L)-2,\qquad
+2^{j_{t_{\mathrm{first}}(F)}(L)-2}
+3^{u-1-t_{\mathrm{last}}(F)}\mid m,\\
+1\le m\le\left\lfloor\frac{E(I(L))}{D}\right\rfloor,
+\qquad
+4m<(2^H-1)X_0^{\mathrm{odd}}(L),\\
+2^{j_{t_{\mathrm{first}}(F)}(L)}3^{u-1-t_{\mathrm{last}}(F)}
+<(2^H-1)X_0^{\mathrm{odd}}(L).
+\end{gathered}
+\tag{RR-R14.2}
+```
+
+These statements do not require the parent phase to be zero. In particular,
+for nonempty $L$, put $j_*:=\min\{j_t(L):L_t>0\}$. Then
+
+```math
+\left\lfloor\frac{E(I(L))}{D}\right\rfloor<2^{j_*-2}
+\Longrightarrow
+\nexists\,K:\ 0<K<L,\quad
+\operatorname{EndRes}_D(K)=\operatorname{EndRes}_D(L).
+\tag{RR-R14.3}
+```
+
+**Proof.** The first equation is `RR-R2.2` and the mass identity.
+The strictly increasing $j_t(L)$ give a unique smallest binary valuation
+at the first changed column; its factor $2^{k_t}-1$ is odd. Every term
+contains the last-column power of three. If that last $k_t$ is odd, its
+remaining factor is nonzero modulo three and all earlier terms vanish
+modulo three. This proves (RR-R14.1), equivalently the imported edge laws.
+Legality gives $L_1=0$ and $j_t(L)\ge t$, so the binary exponent is
+nonnegative. Coprimality of $D$ with six transfers the divisors to $m$.
+The proper-removal definition of $E$ gives its upper bound.
+Since $k_0=0<H$ and every numerator coefficient is positive,
+
+```math
+4mD< (2^H-1)\sum_t2^{j_t(L)}3^{u-1-t}
+=(2^H-1)D X_0^{\mathrm{odd}}(L).
+```
+
+Divide by $D>0$ and combine with the divisor lower bound. For (RR-R14.3),
+every first changed column has $j_t\ge j_*$, contradicting the upper
+bound on $m$.
+
+**Discussion.** For a supplied exposed full-zero parent, (RR-R14.3) would
+exclude all proper zero descendants. Proving that no such parent exists
+would then be required to establish MCC; the certificate itself is not
+that exclusion. The first/last valuation data are not independent new
+full-$D$ congruences.
+
+## RR-R15. Forced Integer Response And Quantized Closing
+
+**Bound Result.** **Status: Proved conditional on a full-zero parent and
+survival of the explicitly stated finite recurrence.**
+
+Let $L\in\mathcal Z_{u,z}$ and write $x_t=X_t^{\mathrm{odd}}(L)$,
+$x_u=x_0$. Choose
+$1\le m\le\lfloor E(I(L))/D\rfloor$. The finite response variables
+$f_0,\ldots,f_u$ below are not initially assumed cyclic. Set
+
+```math
+\begin{gathered}
+f_0=4m,\qquad
+k_t=\nu_2(x_t+f_t),\qquad
+f_{t+1}=\frac{3f_t+2^{k_t}-1}{2^{g_t(L)+1}}\quad(0\le t<u).
+\end{gathered}
+\tag{RR-R15.1}
+```
+
+Reject when $k_t>L_t$ or $f_{t+1}\notin\mathbb Z$; after the last
+step put $k_u=\nu_2(x_0+f_u)$ and require $k_u=0$.
+For a surviving trajectory,
+
+```math
+\begin{gathered}
+f_t\in\mathbb Z_{>0},\qquad
+k_0=k_u=0,\qquad 0\le k_t\le L_t,\\
+g_t(L)-k_t+k_{t+1}\ge0,\qquad K:=L-\mathbf k\in\mathcal L_{u,z},\\
+M:=S_+(I(L)\setminus I(K)),\qquad
+M-mD=2^{n-2}(f_u-f_0).
+\end{gathered}
+\tag{RR-R15.2}
+```
+
+Here $M$ is a local mass scalar, not the neutral multiplier. If real
+numbers $a\le b$ satisfy
+
+```math
+M,mD\in[a,b],\qquad b-a<2^{n-2},
+```
+
+then
+
+```math
+f_u=f_0,\qquad M=mD>0,\qquad
+0<K<L,\qquad K\in\mathcal Z_{u,z}.
+\tag{RR-R15.3}
+```
+
+In particular $S_+(I(L))<2^{n-2}$ is a sufficient corridor bound.
+If the surviving child is independently known nonempty, the sharper bound
+$E(I(L))<2^{n-2}$ suffices. Every proper neutral child is recovered by
+(RR-R15.1) at its multiplier $m$; a surviving closing candidate therefore
+has no independent branching choice of $\mathbf k$.
+
+**Proof.**
+
+1. Positive odd $x_t$ and positive integer $f_t$ make $k_t$ defined and
+   nonnegative. The recurrence keeps $f_{t+1}>0$ when integral, and
+   $x_0+4m$ is odd, hence $k_0=0$. Put $y_t=(x_t+f_t)/2^{k_t}$,
+   including $t=u$; every $y_t$ is positive odd integral. Adding the
+   parent and response recurrences gives
+   $2^{g_t(L)+1+k_{t+1}}y_{t+1}=2^{k_t}(3y_t+1)$.
+   Taking binary valuations yields
+   $g_t(L)+1-k_t+k_{t+1}=\nu_2(3y_t+1)\ge1$.
+   Thus the terminal anchor completes the legal bridge.
+2. Multiply each response equation by $2^{j_t(L)}3^{u-1-t}$ and sum.
+   Internal terms telescope without a cyclicity assumption:
+   $2^n f_u-3^u f_0=4M$. Subtract $Df_0=4mD$ to obtain
+   (RR-R15.2). This is an identity for any finite response sequence with
+   the stated source; integrality is what quantizes its right side.
+3. The corridor gives $|M-mD|<2^{n-2}$, forcing $f_u=f_0$ and
+   $M=mD$. Hence $K\ne L$ and $\rho(K)=\rho(L)+4mD$ is divisible
+   by $D$. The mechanical child is nonzero in phase by `SDP-R18j`, so
+   $K\ne0$. For the first sufficient bound both masses lie in
+   $[0,S_+(I(L))]$. For the second they lie in $[0,E(I(L))]$.
+   Finally `RR-R3.2` supplies the forced valuations of any actual neutral
+   child and its root response $4m$, proving recovery by the recurrence.
+
+**Discussion.** Neither existence of a surviving multiplier nor the
+terminal-anchor condition follows from exposure or a first crossing.
+The interval hypothesis must be established independently of the desired
+endpoint equality. Integral pair responses at nonzero parent phases do not
+supply the positive integer states assumed in (RR-R15.1).
+
+## RR-R16. Signed Exposed Zero Without A Neutral Descendant
+
+**Status: Proved by an explicit algebraic counterexample. This section
+alone overrides the common sign assumption with $D=-139$.**
+
+Keep the same semigroup, legal-profile and positive cell-mass formulas at
+
+```math
+\begin{gathered}
+(n,u,z)=(11,7,4),\quad D=-139,\quad
+L=(0,0,1,1,1,1,2,0),\\
+w(L)=11110111000,\quad
+\rho(L)=2363=D(-17),\quad \rho(w(0))=3767,\\
+I(L)=\{1,2,3,5,6,10\},\qquad
+\bigl(s_+(g)\bigr)_{g\text{ in increasing order}}
+=(81,72,64,54,48,32),\\
+S_+(I(L))=351,\qquad E(I(L))=351-64=287>|D|,\\
+\nexists\,K:\ 0<K<L,\quad
+S_+(I(L)\setminus I(K))\equiv0\pmod{|D|}.
+\end{gathered}
+\tag{RR-R16.1}
+```
+
+Thus the implication “exposed full zero has a proper neutral child” is
+false if its positive sign hypothesis is replaced by $D\ne0$ and exposure
+is defined using $|D|$.
+
+**Proof.** The displayed profile gives odd positions
+$(0,1,2,3,5,6,7)$ and numerator
+$729+486+324+216+288+192+128=2363$; also $3767-4\cdot351=2363$.
+The ideal has two independent components: $1\prec5$, and
+$2\prec6\prec10$ with $3\prec10$. Their complete upper-filter mass
+sets are respectively
+
+```math
+\{0,54,135\},\qquad \{0,32,80,96,144,152,216\}.
+\tag{RR-R16.2}
+```
+
+All filter masses are sums of one entry from each set. The only possible
+positive multiples of $139$ below $351$ are $139,278$, and neither sum
+occurs. Retaining only $\{3\}$ is legal and removes mass $287$, proving
+exposure. This is a finite symbolic component factorization, not an
+inference from a sampled search.
+
+**Discussion.** The semigroup gap poset is independent of $\operatorname{sgn}D$.
+The signed cyclic inverse instead has sign $1/D$; a nonzero nonnegative
+source produces a negative response here. This example does not contradict
+positive MCC or exclude all possible sign-sensitive completion arguments.
+
+## RR-R17. Support And Exposure Obstruct Global Mass Corridors
+
+**Bound Result.** **Status: Proved.** Let $L\in\mathcal L_{u,z}$,
+$I=I(L)$, and $E(I)\ge D$. For every real $c>0$,
+
+```math
+E(I)>c3^u
+\Longrightarrow
+\frac{E(I)}{2^{n-2}}>\frac{4c}{1+c}.
+\tag{RR-R17.1}
+```
+
+In particular,
+
+```math
+\begin{gathered}
+\sigma(L)\ge2\Longrightarrow
+\frac{E(I)}{2^{n-2}}>
+\frac{4(\sigma(L)-1)}{\sigma(L)+47},\\
+\sigma(L)\ge17\Longrightarrow S_+(I)>E(I)>2^{n-2},\\
+\sigma(L)\ge49\Longrightarrow S_+(I)>E(I)>2^{n-1},\\
+\sigma(L)\ge1867\Longrightarrow
+\frac{E(I)}{2^{n-2}}>\frac{1244}{319}.
+\tag{RR-R17.2}
+\end{gathered}
+```
+
+The last hypothesis is supplied by `SDP-R18l.2` for a hypothetical
+nontrivial positive cycle in the stated coprime domain. Exposure remains
+an explicit hypothesis.
+
+**Bound Result.** The exact origin-interval isolation test also fails at
+the following support thresholds. For every integer
+$1\le m\le\lfloor E(I)/D\rfloor$,
+
+```math
+\begin{aligned}
+\sigma(L)\ge33&\Longrightarrow
+\#\bigl([0,E(I)]\cap(mD+2^{n-2}\mathbb Z)\bigr)\ge2,\\
+\sigma(L)\ge97&\Longrightarrow
+\#\bigl([0,E(I)]\cap(mD+2^{n-1}\mathbb Z)\bigr)\ge2.
+\end{aligned}
+\tag{RR-R17.3}
+```
+
+Both conclusions hold with $E(I)$ replaced by $S_+(I)$ as the interval
+endpoint. They assert multiplicity of lattice points, not attained legal
+filter masses.
+
+**Proof.**
+
+1. Write $\Lambda=\Lambda_{n,u}>1$. Then
+   $D=(\Lambda-1)3^u$ and $2^{n-2}=\Lambda3^u/4$. If
+   $\Lambda\le1+c$, the strict mass bound gives
+   $E(I)/2^{n-2}>4c/\Lambda\ge4c/(1+c)$. If
+   $\Lambda>1+c$, exposure gives
+   $E(I)/2^{n-2}\ge4(\Lambda-1)/\Lambda>4c/(1+c)$.
+2. `TRA-S125.1`, on every legal profile with $\sigma\ge2$, states
+   $E(I)/D>(\sigma-1)/(48(\Lambda-1))$. Equivalently,
+   $E(I)>(\sigma-1)3^u/48$. Apply (RR-R17.1) with
+   $c=(\sigma-1)/48$. Substitution of $17$, $49$, and $1867$
+   gives the stated constants. Exposure makes $I$ nonempty, so its
+   positive least minimal-cell mass gives $S_+(I)>E(I)$.
+3. An interval $[0,E(I)]$ containing $mD$ isolates it at spacing $q>0$
+   only if $mD<q$ and $E(I)<mD+q<2q$; otherwise a neighboring
+   lattice point is also in the interval. For $q=2^{n-2}$, the first
+   inequality and $m\ge1$ give $D<2^{n-2}$, hence $\Lambda<4/3$.
+   Isolation would then give $E(I)<2q<(2/3)3^u$, contrary to
+   $E(I)>(\sigma-1)3^u/48$ when $\sigma\ge33$.
+   For $q=2^{n-1}$ the same argument gives $\Lambda<2$ and
+   $E(I)<2q<2\cdot3^u$, contrary to $\sigma\ge97$.
+   The larger interval $[0,S_+(I)]$ retains both lattice points.
+
+**Discussion.** These bounds exclude the sufficient global conditions
+$S_+(I)<2^{n-2}$ and $E(I)<2^{n-2}$ on the first support range, and
+their $2^{n-1}$ analogues on the second. They do not exclude a translated
+narrow interval or a zero parent. The exact nonisolation conclusion
+(RR-R17.3) is stronger than failure of a sufficient width bound; no such
+nonisolation claim is made at spacing $2^n$.
+
+## RR-R18. Unanchored Forced Response And Parity-Refined Closing
+
+**Bound Result.** **Status: Proved conditional on the stated finite
+survival and, where used, additional parity agreement.**
+
+Let $L\in\mathcal Z_{u,z}$, $x_t=X_t^{\mathrm{odd}}(L)$, and
+$m\in\mathbb Z_{>0}$. Attempt the finite recurrence
+
+```math
+f_0=4m,\qquad
+k_t=\nu_2(x_t+f_t),\qquad
+f_{t+1}=\frac{3f_t+2^{k_t}-1}{2^{g_t(L)+1}}
+\quad(0\le t<u).
+\tag{RR-R18.1}
+```
+
+Local survival means $k_t\le L_t$ and $f_{t+1}\in\mathbb Z$ at
+every indicated step. No terminal-valuation requirement is included.
+For a locally surviving trajectory, define
+
+```math
+\begin{gathered}
+K_t=L_t-k_t\ (0\le t<u),\qquad K_u=0,\qquad
+F=I(L)\setminus I(K),\qquad M=S_+(F).\\
+f_t\in\mathbb Z_{>0}\ (0\le t\le u),\qquad
+K\in\mathcal L_{u,z},\qquad 0\le K\le L,\\
+M-mD=2^{n-2}(f_u-f_0)\in2^{n-2}\mathbb Z,\\
+\nu_2(x_0+f_u)=0
+\iff f_u\in2\mathbb Z
+\Longrightarrow M-mD\in2^{n-1}\mathbb Z.
+\tag{RR-R18.2}
+\end{gathered}
+```
+
+The imposed geometric endpoint $K_u=0$ is distinct from the computed
+valuation $\nu_2(x_0+f_u)$ until they are proved compatible.
+
+For an ordinary accelerated odd trajectory, define the local operator
+
+```math
+y_0=x_0+4m,\qquad v_t=\nu_2(3y_t+1),\qquad
+y_{t+1}=\frac{3y_t+1}{2^{v_t}},\qquad
+\operatorname{AccLen}_t(y_0)=\sum_{i<t}v_i.
+\tag{RR-R18.3}
+```
+
+Then local survival is equivalent to
+
+```math
+\begin{gathered}
+j_t(L)\le\operatorname{AccLen}_t(y_0)\le t+U_t
+\quad(0\le t<u),\qquad \operatorname{AccLen}_u(y_0)\ge n.\\
+\text{On survival:}\qquad
+k_t=\operatorname{AccLen}_t(y_0)-j_t(L)\quad(0\le t<u),\\
+f_t=2^{\operatorname{AccLen}_t(y_0)-j_t(L)}y_t-x_t
+\quad(0\le t\le u),\\
+\nu_2(x_0+f_u)=\operatorname{AccLen}_u(y_0)-n.
+\tag{RR-R18.4}
+\end{gathered}
+```
+
+Let $T(q)=q/2$ for even integers and $T(q)=(3q+1)/2$ for odd
+integers. The first $n$ physical parity bits of $y_0$ are $w(K)$,
+and $T^n(y_0)=x_0+f_u$. For $b\in\mathbb Z_{\ge0}$,
+
+```math
+\begin{gathered}
+\text{$T^n(y_0)$ and $y_0$ have the same first $b$ parity bits}
+\\
+\iff T^n(y_0)\equiv y_0\pmod{2^b}
+\Longrightarrow M-mD\in2^{n-2+b}\mathbb Z.
+\tag{RR-R18.5}
+\end{gathered}
+```
+
+The $b=0$ premise is empty; $b=1$ is exactly the terminal anchor.
+If this premise holds and independent real bounds satisfy
+
+```math
+M\in[c_-,c_+],\qquad
+[c_-,c_+]\cap\bigl(mD+2^{n-2+b}\mathbb Z\bigr)=\{mD\},
+```
+
+then
+
+```math
+f_u=f_0,\qquad M=mD>0,\qquad
+0<K<L,\qquad K\in\mathcal Z_{u,z}.
+\tag{RR-R18.6}
+```
+
+In particular $M,mD\in[c_-,c_+]$ and
+$c_+-c_-<2^{n-2+b}$ suffice.
+
+For an explicit additional-continuation condition, extend the parent
+periodically. If $\nu_2(x_0+f_u)=0$, the next response is integral,
+and
+
+```math
+\begin{gathered}
+f_{u+1}=3f_u/2,\qquad
+k_{u+1}:=\nu_2(x_1+f_{u+1}),\\
+k_{u+1}\le L_1=0
+\iff4\mid f_u
+\Longrightarrow M-mD\in2^n\mathbb Z.
+\tag{RR-R18.7}
+\end{gathered}
+```
+
+More generally, suppose an integral continuation through $u+s$,
+$0\le s\le u$, obeys the actual valuation identities and
+$k_{u+t}=\nu_2(x_t+f_{u+t})=k_t$ for $0\le t\le s$,
+where the first period uses the actual terminal value $k_u=0$.
+Then
+
+```math
+T^n(y_0)\equiv y_0\pmod{2^{j_s(K)+1}},\qquad
+M-mD\in2^{n-1+j_s(K)}\mathbb Z.
+\tag{RR-R18.8}
+```
+
+**Proof.**
+
+1. The parent states are positive odd integers. A positive integral $f_t$
+   gives a positive response numerator; hence integrality preserves
+   positivity. Also $k_0=0$. Put
+   $y_t=(x_t+f_t)/2^{k_t}$ for $t<u$. At every interior edge,
+   addition of parent and response equations gives
+   $2^{g_t(L)+1+k_{t+1}}y_{t+1}=2^{k_t}(3y_t+1)$.
+   Valuations yield $g_t(L)-k_t+k_{t+1}\ge0$. Thus the interior
+   inequalities for $K$ hold. The last inequality is automatic:
+   $a_{u-1}+K_{u-1}-K_u=a_{u-1}+K_{u-1}\ge0$.
+2. Multiply the response equations by
+   $2^{j_t(L)}3^{u-1-t}$ and sum. The exact finite telescope gives
+   $2^n f_u-3^u f_0=\sum_t2^{j_t(L)}3^{u-1-t}(2^{k_t}-1)=4M$,
+   by $j_t(K)=j_t(L)+k_t$ and the mass dictionary. Subtracting
+   $Df_0=4mD$ proves the defect identity. The terminal valuation is
+   zero exactly when $f_u$ is even, proving the doubled lattice.
+3. At a stage already integral, the accelerated next odd state in
+   (RR-R18.3) satisfies the rational identity
+   $x_{t+1}+f_{t+1}=2^{k_t+v_t-(g_t(L)+1)}y_{t+1}$.
+   Since $x_{t+1},y_{t+1}$ are integers and $y_{t+1}$ is odd,
+   the next response is integral exactly when this exponent is
+   nonnegative; its valuation is then that exponent. Summation gives
+   (RR-R18.4), and proves both directions of the survival equivalence.
+   The first $u$ odd positions are $j_t(K)$ for $t<u$; the next
+   odd position is at least $n$. Hence the first $n$ parity bits are
+   precisely $w(K)$, and $T^n(y_0)=x_0+f_u$.
+4. Two integers congruent modulo $2^b$ have the same first $b$ parity
+   bits: at a common branch the difference is divided by two and
+   multiplied by an odd integer. Conversely, a shared length-$b$
+   parity word with $r$ odd bits gives
+   $T^b(q)-T^b(q')=3^r(q-q')/2^b\in\mathbb Z$, so
+   $2^b\mid q-q'$. Apply this to $q=T^n(y_0)$ and $q'=y_0$,
+   whose difference is $f_u-f_0$. This proves (RR-R18.5).
+5. The singleton intersection forces $M=mD$, and the telescope forces
+   $f_u=f_0$. Then $\rho(w(K))=\rho(w(L))+4mD$ is divisible
+   by $D$. Positive removed mass excludes $K=L$; mechanical nonzero
+   phase excludes $K=0$. The stated width bound implies the singleton
+   intersection whenever it contains $mD$.
+6. Legality gives $L_1=0$ and $g_0(L)=0$. Under the anchor, $f_u$ is
+   even, so the extra response is $3f_u/2\in\mathbb Z$. Its next
+   cap holds exactly when $x_1+3f_u/2$ is odd, equivalently
+   $4\mid f_u$. Since $4\mid f_0$, this proves (RR-R18.7).
+   For a matched continuation, the first $s$ accelerated exponents of
+   the trajectories from $y_0$ and $T^n(y_0)$ coincide. Their
+   shared parity prefix extends through the next odd bit at position
+   $j_s(K)$, yielding (RR-R18.8) by (RR-R18.5).
+
+**Discussion.** No multiplier surviving these tests is asserted to exist.
+The higher parity agreements and continuation caps are extra hypotheses;
+arbitrary further legal survival does not imply a matched continuation.
+The multiplier restriction $1\le m\le\lfloor E(I(L))/D\rfloor$
+may be imposed for proper neutral descent but is not needed for the
+conditional identities.
+
+## RR-R19. Terminal Completion Intervals And Conditional Descent
+
+**Bound Result.** **Status: Proved; the descent conclusion is conditional on
+the specified forced-response tests.**
+
+Let $L\in\mathcal L_{u,z}$ and $1\le\ell<u$. Fix prefix heights
+$\widehat K_t$ for $0\le t<\ell$ satisfying
+$\widehat K_0=0$, $0\le\widehat K_t\le L_t$, and
+$\widehat K_{t+1}\le\widehat K_t+a_t$ whenever $t+1<\ell$.
+Define
+
+```math
+K_t^-=\begin{cases}
+\widehat K_t,&t<\ell,\\
+0,&\ell\le t\le u,
+\end{cases}
+\qquad
+K_t^+=\begin{cases}
+\widehat K_t,&t<\ell,\\
+\min\{L_t,\widehat K_{\ell-1}+U_t-U_{\ell-1}\},&\ell\le t<u,\\
+0,&t=u.
+\end{cases}
+\tag{RR-R19.1}
+```
+
+The full legal completion set is exactly the lattice interval
+
+```math
+\{K\in\mathcal L_{u,z}:K\le L,\ K_t=\widehat K_t\ (t<\ell)\}
+=[K^-,K^+]_{\mathcal L}.
+\tag{RR-R19.2}
+```
+
+Put
+
+```math
+\begin{gathered}
+c_-=S_+(I(L)\setminus I(K^+)),\qquad
+c_+=S_+(I(L)\setminus I(K^-)),\\
+K\in[K^-,K^+]_{\mathcal L}
+\Longrightarrow c_-\le S_+(I(L)\setminus I(K))\le c_+,\\
+c_+-c_-=\frac14\sum_{t=\ell}^{u-1}\omega_t(1-2^{-K_t^+})
+<\frac14\sum_{t=\ell}^{u-1}\omega_t.
+\tag{RR-R19.3}
+\end{gathered}
+```
+
+In particular,
+
+```math
+\begin{aligned}
+u-\ell=4&\Longrightarrow c_+-c_-<\frac{119}{128}\,2^{n-2}<2^{n-2},\\
+u-\ell=8&\Longrightarrow c_+-c_-<\frac{15797}{8192}\,2^{n-2}<2^{n-1}.
+\end{aligned}
+\tag{RR-R19.4}
+```
+
+For the descent application, let $L\in\mathcal Z_{u,z}$,
+$E(I(L))\ge D$, and
+$1\le m\le\lfloor E(I(L))/D\rfloor$. Use the recurrence
+(RR-R18.1). Choose either of the following two sets of hypotheses:
+
+```math
+\begin{array}{ll}
+u\ge5,\ \ell=u-4:&
+\text{local survival at all $u$ steps},\quad c_-\le mD\le c_+;\\[1mm]
+u\ge9,\ \ell=u-8:&
+\text{local survival at all $u$ steps},\quad c_-\le mD\le c_+,\quad f_u\in2\mathbb Z.
+\end{array}
+\tag{RR-R19.5}
+```
+
+Here the interval uses only the prefix
+$\widehat K_t=L_t-k_t$ for $t<\ell$, which is available after the
+first $\ell$ steps survive. Either line implies
+
+```math
+f_u=f_0,\qquad
+0<K<L,\qquad K\in\mathcal Z_{u,z},\qquad
+S_+(I(L)\setminus I(K))=mD.
+\tag{RR-R19.6}
+```
+
+No terminal anchor is required in the four-column case. In that case it
+follows from the conclusion.
+
+**Proof.**
+
+1. The minimum completion is legal because a drop to zero never violates
+   the one-sided increment inequality. On the tail, the ceiling
+   $\widehat K_{\ell-1}+U_t-U_{\ell-1}$ increments by $a_t$.
+   Its coordinatewise minimum with $L$ also obeys the legal increment
+   inequality, including the transition from the prefix; the final drop
+   to zero is legal. Any completion lies above $K^-$ and, by repeated
+   use of its increment inequalities, below $K^+$. Conversely every
+   legal profile between these endpoints has the fixed prefix and lies
+   below $L$. This proves (RR-R19.2).
+2. Mass is increasing under ideal containment. The two endpoint profiles
+   agree before $\ell$; summing their differing column masses gives
+   $\sum_{h=1}^{K_t^+}\omega_t2^{-h}/4
+   =\omega_t(1-2^{-K_t^+})/4$, proving (RR-R19.3).
+3. For $1\le s<u$,
+   $U_{u-s}=z-\lceil sz/u\rceil$, so
+   $\omega_{u-s}/2^{n-2}=2^{2-s-\lceil sz/u\rceil}3^{s-1}$.
+   Since $D>0$, $z/u>\log_2(3/2)>4/7$; the last strict
+   comparison follows from $3^7>2^{11}$. For $s=1,\ldots,8$,
+   valid upper bounds for these weight ratios are respectively
+   $1,3/4,9/8,27/32,81/64,243/256,729/1024,2187/2048$.
+   One quarter of the sum of the first four is $119/128$; one quarter
+   of the sum of all eight is $15797/8192$. Apply (RR-R19.3).
+4. Local survival gives a legal child by `RR-R18`; its mass lies in the
+   prefix interval. In the four-column case its mass also belongs to
+   $mD+2^{n-2}\mathbb Z$; in the anchored eight-column case it belongs
+   to $mD+2^{n-1}\mathbb Z$. The corresponding strict width bounds,
+   together with target admission, isolate $mD$. Apply (RR-R18.6).
+
+**Discussion.** Every actual proper neutral child is recovered at its
+multiplier by `RR-R3` and `RR-R15`, and therefore passes the applicable
+completion test. The theorem supplies no existence of a passing
+multiplier. Continuous interval admission alone does not settle a local
+suffix source constraint: the isolated terminal transfer
+
+```math
+\begin{gathered}
+x_{\mathrm{out}}=11+12h,\quad x_{\mathrm{in}}=117+128h,
+\quad h\in\mathbb Z_{\ge0},\quad 32x_{\mathrm{out}}-3x_{\mathrm{in}}=1,\\
+L_{\mathrm{in}}=3,\quad f_{\mathrm{in}}=84,\quad
+f_{\mathrm{out}}^{\mathrm{target}}=8,\qquad
+32\cdot8-3\cdot84=4\in[0,7]\setminus\{0,1,3,7\},\\
+\nu_2(x_{\mathrm{in}}+84)=0,\qquad
+f_{\mathrm{out}}^{\mathrm{forced}}=63/8\notin\mathbb Z
+\tag{RR-R19.7}
+\end{gathered}
+```
+
+has positive odd parent states, but the allowed sources
+$\{2^k-1:0\le k\le3\}$ omit its closing target. These are direct
+identities for a local system; global full-zero-parent realization and
+forced-prefix reachability are not asserted. The example therefore does
+not establish independence of tail survival from the complete global
+hypotheses of (RR-R19.5).
+
+## RR-R20. Exact Dyadic Survivor Spectrum
+
+**Status: Proved, conditional on a supplied full-zero parent.** Let
+$L\in\mathcal Z_{u,z}$, $x_0=X_0^{\mathrm{odd}}(L)$, and define
+
+```math
+\begin{gathered}
+m_{\max}(L):=\left\lfloor\frac{E(I(L))}{D}\right\rfloor,\qquad
+\operatorname{RemMass}_L(K):=S_+(I(L)\setminus I(K))\quad(K\le L),\\
+\operatorname{LiftRes}_{L,b}(K)
+:=\left[D^{-1}\operatorname{RemMass}_L(K)\right]_{2^{n-2+b}}
+\quad(b\in\mathbb Z_{\ge1},\ K\in\mathcal L_{u,z},\ K\le L).
+\end{gathered}
+\tag{RR-R20.1}
+```
+
+The inverse exists because $D$ is odd. Let $T$ be the ordinary Collatz
+branch map $T(q)=q/2$ for even positive integers and $T(q)=(3q+1)/2$
+for odd positive integers. Define $\operatorname{Surv}_b(L)$ as the set
+of integers $1\le m\le m_{\max}(L)$ such that the recurrence
+`RR-R18.1` locally survives all $u$ steps and
+$T^n(x_0+4m)\equiv x_0+4m\pmod{2^b}$. Since $b\ge1$, this includes
+the terminal anchor. The set is empty when $m_{\max}(L)=0$.
+
+Then
+
+```math
+\boxed{
+\operatorname{Surv}_b(L)
+=\coprod_{\substack{K\in\mathcal L_{u,z}\\K\le L}}
+\left([1,m_{\max}(L)]_{\mathbb Z}
+\cap\bigl(\operatorname{LiftRes}_{L,b}(K)+2^{n-2+b}\mathbb Z\bigr)\right).}
+\tag{RR-R20.2}
+```
+
+The union is disjoint, with the stronger injectivity statement
+
+```math
+\operatorname{LiftRes}_{L,b}(K)
+\equiv\operatorname{LiftRes}_{L,b}(K')\pmod{2^{n-2}}
+\iff K=K'.
+\tag{RR-R20.3}
+```
+
+The lift and bounded-range consequences are
+
+```math
+\begin{gathered}
+\operatorname{LiftRes}_{L,b+1}(K)
+\in\left\{\operatorname{LiftRes}_{L,b}(K),
+\operatorname{LiftRes}_{L,b}(K)+2^{n-2+b}\right\},\\
+m_{\max}(L)<2^{n-1}\Longrightarrow
+\operatorname{Surv}_b(L)
+=\left\{\operatorname{LiftRes}_{L,b}(K):K\le L\text{ legal},\
+1\le\operatorname{LiftRes}_{L,b}(K)\le m_{\max}(L)\right\}.
+\end{gathered}
+\tag{RR-R20.4}
+```
+
+In that bounded range each child has at most one anchored multiplier. If
+this multiplier fails the next terminal parity condition, no change of
+multiplier retaining that child can repair the failure within the range.
+Under the same range bound, no bounded anchored survivor has child $K=L$.
+
+**Proof.**
+
+1. For a surviving multiplier with child $K$, `RR-R18.2` and `.5` give
+
+   ```math
+   \operatorname{RemMass}_L(K)-mD
+   =2^{n-2}\bigl(T^n(x_0+4m)-(x_0+4m)\bigr)
+   \in2^{n-2+b}\mathbb Z.
+   ```
+
+   This proves inclusion in the displayed residue union.
+
+2. Conversely let $K\le L$ be legal and $m$ lie in its indicated
+   residue class. The rational periodic root of $K$ obeys
+
+   ```math
+   X_0^{\mathrm{odd}}(K)-(x_0+4m)
+   =\frac{4(\operatorname{RemMass}_L(K)-mD)}D
+   \equiv0\pmod{2^{n+b}}.
+   ```
+
+   Congruences here are in the localization of the integers at odd
+   denominators. The parity-prefix lemma applies to this rational root:
+   a shared branch divides its difference from the integer orbit by two
+   and multiplies it by an odd integer. Consequently the integer orbit
+   from $x_0+4m$ follows $w(K)$ for its first $n$ bits and is odd at
+   physical time $n$. Its cumulative accelerated lengths are $j_t(K)$
+   through $t=u$, with $j_u(K)=n$. Since
+   $j_t(L)\le j_t(K)\le t+U_t$, `RR-R18.4` gives local survival
+   and the terminal anchor. The affine identity then gives
+
+   ```math
+   T^n(x_0+4m)-(x_0+4m)
+   =\frac{4(\operatorname{RemMass}_L(K)-mD)}{2^n}
+   \in2^b\mathbb Z.
+   ```
+
+   Thus this multiplier belongs to $\operatorname{Surv}_b(L)$ and has
+   child $K$.
+
+3. If the residues of two children coincide modulo $2^{n-2}$, their
+   removed masses coincide modulo $2^{n-2}$. Their rational periodic
+   roots therefore coincide modulo $2^n$. The parity-prefix lemma makes
+   their complete length-$n$ rooted words equal, hence their legal
+   profiles equal. This proves (RR-R20.3) and disjointness.
+
+4. Reduction between consecutive power-of-two moduli gives the two
+   possible lifts. If $m_{\max}(L)<2^{n-1}$, each progression has
+   at most one representative in the bounded range, necessarily its
+   displayed least residue. Every positive anchored multiplier for
+   $K=L$ is a multiple of $2^{n-1}$ because its removed mass is zero.
+   These observations prove (RR-R20.4) and the stated same-child limit.
+
+**Discussion.** This is an exact presentation of legal attainment, not a
+residue-occupancy or equidistribution theorem. It uses the same finite
+response and parity coding as `RR-R18`; it introduces no independent
+full-$D$ congruence. Failure of a lift for one child does not exclude a
+different child or the parent.
+
+## RR-R21. Logarithmic Matched Continuation Forces Closing
+
+**Bound Result.** **Status: Proved conditional closing; the large-row
+multiplier bound additionally imports `CC-R11`.**
+
+For every legal profile in the common context,
+
+```math
+\omega_t<\frac{2^n}{3},\qquad
+\rho(w(0))<\frac{u2^n}{3},\qquad
+S_+(I(L))<\frac u3\,2^{n-2}.
+\tag{RR-R21.1}
+```
+
+For $L\in\mathcal Z_{u,z}$ retain the notation of `RR-R20` and define
+
+```math
+\begin{gathered}
+\operatorname{CloseBits}(u)
+:=\max\left\{1,\left\lceil\log_2(u/3)\right\rceil\right\},\\
+\operatorname{NeuMult}(L)
+:=\left\{\frac{\operatorname{RemMass}_L(K)}D:
+0<K<L,\ K\in\mathcal Z_{u,z}\right\}.
+\end{gathered}
+\tag{RR-R21.2}
+```
+
+For every integer $b\ge\operatorname{CloseBits}(u)$,
+
+```math
+\boxed{\operatorname{Surv}_b(L)=\operatorname{NeuMult}(L).}
+\tag{RR-R21.3}
+```
+
+In particular, for a bounded anchored survivor with child $K$, an integral
+continuation of `RR-R18.1` satisfying the actual valuation identities and
+$k_{u+t}=k_t$ for $0\le t\le s$ closes whenever
+
+```math
+j_s(K)+1\ge\operatorname{CloseBits}(u).
+\tag{RR-R21.4}
+```
+
+The uniform choice $s=\operatorname{CloseBits}(u)-1<u$ suffices. No
+separate mass-bracket hypothesis is required at this agreement length.
+For any bounded anchored survivor, before assuming closing, put
+$y_0=x_0+4m$ and $y_u=T^n(y_0)$. Then
+
+```math
+x_0<y_0<m_{\mathrm{mech}},\qquad
+x_0<y_u<m_{\mathrm{mech}}.
+\tag{RR-R21.5}
+```
+
+**Bound Result.** **Large-row range.** On the common positive row domain,
+using `CC-R11`,
+
+```math
+u\ge1024\Longrightarrow
+D>u,\qquad
+m_{\max}(L)<\frac{2^{n-2}}3<2^{n-1}
+\quad(L\in\mathcal L_{u,z}).
+\tag{RR-R21.6}
+```
+
+Here the same formula defines $m_{\max}$ for every legal profile, with
+$E(\varnothing)=0$.
+No cycle-scale basin/support theorem is required for (RR-R21.6); such an
+import may separately license its explicit lower bound on $u$ for cycles.
+
+**Proof.**
+
+1. Since $2^{n/u}/3>1$ and $t<u$,
+
+   ```math
+   \omega_t=3^{u-1}(2^{n/u}/3)^t2^{-\{tz/u\}}
+   <3^{u-1}(2^{n/u}/3)^u=2^n/3.
+   ```
+
+   Summation and
+   $4S_+(I(L))=\rho(w(0))-\rho(w(L))<\rho(w(0))$
+   prove (RR-R21.1).
+
+2. If $m\in\operatorname{Surv}_b(L)$, write
+   $M=\operatorname{RemMass}_L(K)$. Both $M$ and $mD$ lie in
+   $[0,S_+(I(L))]$: the former by containment and the latter because
+   $mD\le E(I(L))<S_+(I(L))$. For
+   $b\ge\operatorname{CloseBits}(u)$, (RR-R21.1) gives
+
+   ```math
+   S_+(I(L))<\frac u3\,2^{n-2}\le2^{n-2+b}.
+   ```
+
+   Their difference belongs to $2^{n-2+b}\mathbb Z$ by `RR-R18.5`,
+   and hence is zero. Positive removed mass makes $K<L$; the full-zero
+   parent and mass identity make $K$ full zero; mechanical nonzero phase
+   excludes $K=0$. Conversely every proper nonempty neutral child is
+   recovered by `RR-R3`/`RR-R15` at its multiplier, which lies in
+   $[1,m_{\max}(L)]$. Its endpoint equals its starting state, so that
+   multiplier belongs to every $\operatorname{Surv}_b(L)$. This proves
+   (RR-R21.3).
+
+3. The matched continuation in `RR-R18.8` gives $j_s(K)+1$ common
+   physical parity bits. Apply (RR-R21.3). Since $j_s(K)\ge s$, the
+   uniform value of $s$ suffices. For (RR-R21.5), $m>0$ and
+   $mD\le E<S$ give
+   $x_0<y_0<x_0+4S/D=m_{\mathrm{mech}}$.
+   The child affine identity gives
+
+   ```math
+   y_u=\frac{3^u}{2^n}y_0+
+   \frac D{2^n}X_0^{\mathrm{odd}}(K).
+   ```
+
+   These are positive weights summing to one. Since
+   $X_0^{\mathrm{odd}}(K)\le m_{\mathrm{mech}}$ and
+   $y_0<m_{\mathrm{mech}}$, the upper bound is strict. The finite
+   response has $y_u=x_0+f_u$ and $f_u>0$, giving the lower bound.
+
+4. `CC-R11` assumes positive integers $n,u$ with
+   $n\log2-u\log3>0$ and supplies
+   $D>2^n/(1000n^{13.3})$. In the common strip $u<n<2u$, for
+   $u\ge1024$,
+
+   ```math
+   1000n^{13.3}u<1000n^{14.3}
+   <2^{25}u^{15}<2^u<2^n.
+   ```
+
+   The penultimate power bound follows from
+   $25+15\log_2u<u$: it holds at $1024$ and its right-minus-left
+   derivative is positive thereafter. Thus $D>u$.
+   For nonempty $I(L)$, (RR-R21.1) gives
+   $m_{\max}(L)\le E/D<S_+(I(L))/D<2^{n-2}/3$;
+   for the empty ideal the conclusion is immediate.
+
+**Discussion.** The survivor sets are nested. Writing
+$b_*:=\operatorname{CloseBits}(u)$ only here, (RR-R21.3) gives the exact
+logical equivalence
+
+```math
+\begin{aligned}
+&\operatorname{Surv}_1(L)\ne\varnothing\quad\land\quad
+\bigwedge_{1\le b<b_*}
+\left(\operatorname{Surv}_b(L)\ne\varnothing
+\Longrightarrow\operatorname{Surv}_{b+1}(L)\ne\varnothing\right)\\
+&\qquad\iff\operatorname{Surv}_{b_*}(L)\ne\varnothing
+\iff\operatorname{NeuMult}(L)\ne\varnothing.
+\end{aligned}
+\tag{RR-R21.7}
+```
+
+Thus bounded initial occupancy plus lower-lift persistence is equivalent
+to neutral-child existence, not a weaker theorem debt. Applied to every
+exposed full-zero parent, it is MCC. The result supplies neither initial
+occupancy nor persistence. Matching continuation is an additional premise;
+unrestricted continuation alone does not supply it. Canonical rooting is
+not assumed to minimize the orbit state.
+
+## RR-R22. Exact Four-Column Completion From A Reachable Prefix
+
+**Status: Proved, conditional on the stated full-zero parent and
+surviving prefix.** Let $u\ge5$, $L\in\mathcal Z_{u,z}$,
+$x_t=X_t^{\mathrm{odd}}(L)$, and
+$1\le m\le m_{\max}(L)=\lfloor E(I(L))/D\rfloor$. Put
+
+```math
+\ell=u-4,\qquad j_*=j_\ell(L),\qquad
+\operatorname{TailLen}_L=n-j_*,\qquad y_0=x_0+4m.
+\tag{RR-R22.1}
+```
+
+Suppose the first $\ell$ steps of `RR-R18.1` survive: their actual
+valuations satisfy $0\le k_t=\nu_2(x_t+f_t)\le L_t$ for $t<\ell$,
+and their responses $f_1,\ldots,f_\ell$ are integral, starting at
+$f_0=4m$. No tail survival or terminal anchor is assumed.
+
+### Exact Global Prefix Constraints
+
+For $0\le t\le\ell$ define
+
+```math
+\begin{aligned}
+\operatorname{PrefNum}_L(t)
+&:=\sum_{i<t}2^{j_i(L)}3^{t-1-i},\\
+\operatorname{PrefNum}_{L,\mathbf k}(t)
+&:=\sum_{i<t}2^{j_i(L)+k_i}3^{t-1-i},\\
+\operatorname{PrefDiff}_{L,\mathbf k}(t)
+&:=\operatorname{PrefNum}_{L,\mathbf k}(t)
+  -\operatorname{PrefNum}_L(t).
+\end{aligned}
+\tag{RR-R22.2}
+```
+
+The exact reachability identities, including the bounded quotient, are
+
+```math
+\begin{gathered}
+2^{j_t(L)}x_t=3^t x_0+\operatorname{PrefNum}_L(t),\\
+2^{j_t(L)}f_t=4m\,3^t+\operatorname{PrefDiff}_{L,\mathbf k}(t),\\
+2^{j_t(L)}(x_t+f_t)=3^t y_0+
+  \operatorname{PrefNum}_{L,\mathbf k}(t),\\
+m=\frac{2^{j_*}f_\ell-
+  \operatorname{PrefDiff}_{L,\mathbf k}(\ell)}{4\,3^\ell}
+\in[1,m_{\max}(L)]_{\mathbb Z}.
+\end{gathered}
+\tag{RR-R22.3}
+```
+
+In particular the first three identities give their corresponding
+congruences modulo $3^t$. For prescribed integers
+$0\le k_t\le L_t$ ($t<\ell$), exact forced-prefix reachability is
+equivalently the following dyadic conditions:
+
+```math
+\begin{gathered}
+3^t y_0+\operatorname{PrefNum}_{L,\mathbf k}(t)
+\equiv 2^{j_t(L)+k_t}\pmod{2^{j_t(L)+k_t+1}}
+\quad(0\le t<\ell),\\
+3^\ell y_0+\operatorname{PrefNum}_{L,\mathbf k}(\ell)
+\equiv0\pmod{2^{j_*}}.
+\end{gathered}
+\tag{RR-R22.4}
+```
+
+Here responses in the converse are reconstructed by (RR-R22.3).
+
+### Exact Tail Spectrum And Target
+
+Define
+
+```math
+\begin{gathered}
+e_i=j_{\ell+i}(L)-j_*\quad(0\le i\le3),\\
+\operatorname{TargetNum}_{L,m}
+:=2^{\operatorname{TailLen}_L}y_0-3^4(x_\ell+f_\ell),\\
+2^{j_*}\operatorname{TargetNum}_{L,m}
+=Dy_0-3^4\operatorname{PrefNum}_{L,\mathbf k}(\ell).
+\end{gathered}
+\tag{RR-R22.5}
+```
+
+The target depends on the uniquely forced prefix for $L,m$. Let
+$K^-,K^+$ and $c_-,c_+$ be the `RR-R19` completion extrema and
+removal-mass endpoints for the fixed prefix
+$\widehat K_t=L_t-k_t$ ($t<\ell$). Legal completions
+$K\in[K^-,K^+]_{\mathcal L}$ are in bijection with integer tuples
+$(b_0,b_1,b_2,b_3)$ satisfying
+
+```math
+\begin{gathered}
+e_i\le b_i\le e_i+L_{\ell+i}\quad(0\le i\le3),\qquad
+b_0<b_1<b_2<b_3,\\
+b_0\ge\max\{0,k_{\ell-1}-g_{\ell-1}(L)\},\qquad
+k_{\ell+i}=b_i-e_i,\quad K_{\ell+i}=L_{\ell+i}-k_{\ell+i}.
+\end{gathered}
+\tag{RR-R22.6}
+```
+
+In particular $e_0=0$ and $b_3\le\operatorname{TailLen}_L-2$.
+Define the exact finite spectrum by
+
+```math
+\begin{gathered}
+\operatorname{TailNum}_L(K)
+:=\sum_{i=0}^3 3^{3-i}2^{j_{\ell+i}(K)-j_*},\\
+\operatorname{TailSpec}_{L,\mathbf k}
+:=\left\{\sum_{i=0}^3 3^{3-i}2^{b_i}:
+(b_0,b_1,b_2,b_3)\text{ satisfies (RR-R22.6)}\right\}.
+\end{gathered}
+\tag{RR-R22.7}
+```
+
+Then
+
+```math
+\begin{gathered}
+\operatorname{RemMass}_L(K)=mD
+\iff \operatorname{TailNum}_L(K)=\operatorname{TargetNum}_{L,m},\\
+mD\in[c_-,c_+]
+\iff
+\operatorname{TargetNum}_{L,m}\in
+[\operatorname{TailNum}_L(K^+),\operatorname{TailNum}_L(K^-)].
+\end{gathered}
+\tag{RR-R22.8}
+```
+
+The second equivalence does not replace the finite spectrum by its
+interval hull.
+
+### Target Range And First-Cap Obstruction
+
+**Bound Result.** The four-column ceiling gives
+
+```math
+0<\operatorname{TailNum}_L(K^+)
+\le\operatorname{TailNum}_L(K^-)
+=2^{-j_*}\sum_{t=\ell}^{u-1}\omega_t
+\le\frac{119}{128}\,2^{\operatorname{TailLen}_L}
+<2^{\operatorname{TailLen}_L}.
+\tag{RR-R22.9}
+```
+
+If $mD\in[c_-,c_+]$, then
+
+```math
+\begin{gathered}
+0<\operatorname{TargetNum}_{L,m}<2^{\operatorname{TailLen}_L},\\
+\nu_2(\operatorname{TargetNum}_{L,m})
+=\nu_2(x_\ell+f_\ell)<\operatorname{TailLen}_L,\\
+\nu_2(\operatorname{TargetNum}_{L,m})
+\ge\max\{0,k_{\ell-1}-g_{\ell-1}(L)\},\\
+2^{L_\ell+1}\mid\operatorname{TargetNum}_{L,m}
+\Longrightarrow
+\operatorname{TargetNum}_{L,m}\notin
+\operatorname{TailSpec}_{L,\mathbf k}.
+\end{gathered}
+\tag{RR-R22.10}
+```
+
+The last implication is conditional: it supplies no full-zero parent,
+globally reachable prefix, or admitted multiplier realizing this hole.
+
+### Four-Residual Completion Certificate
+
+Start $\operatorname{TailRes}_0=\operatorname{TargetNum}_{L,m}$.
+For $i=0,1,2,3$, require $\operatorname{TailRes}_i>0$, set
+$b_i=\nu_2(\operatorname{TailRes}_i)$, check the corresponding bounds,
+prefix constraint and strict ordering in (RR-R22.6), and set
+
+```math
+\operatorname{TailRes}_{i+1}
+=\operatorname{TailRes}_i-3^{3-i}2^{b_i}.
+\tag{RR-R22.11}
+```
+
+Then, under interval admission,
+
+```math
+\begin{gathered}
+\operatorname{TargetNum}_{L,m}\in\operatorname{TailSpec}_{L,\mathbf k}
+\iff \text{all four extractions pass and }\operatorname{TailRes}_4=0,\\
+\text{success}\Longrightarrow
+\exists!K\in[K^-,K^+]_{\mathcal L}:\quad
+\operatorname{RemMass}_L(K)=mD,\quad
+0<K<L,\quad K\in\mathcal Z_{u,z}.
+\end{gathered}
+\tag{RR-R22.12}
+```
+
+The decoder equivalence itself holds for any target integer and the same
+legal spectrum; interval admission supplies the additional range and
+incoming-valuation conclusions (RR-R22.10).
+
+**Proof.**
+
+1. Multiply the parent and response recurrences by $2^{j_t(L)}$ and
+   iterate, using $j_{t+1}(L)-j_t(L)=g_t(L)+1$. This proves
+   (RR-R22.3). Necessity of (RR-R22.4) is the exact valuation identity
+   and final integrality. Conversely those dyadic conditions reconstruct
+   integral $x_t+f_t$ throughout the prefix, with exactly the prescribed
+   valuations. The parent states are integral, hence so are all $f_t$;
+   moreover $4m\,3^t+\operatorname{PrefDiff}_{L,\mathbf k}(t)>0$.
+   Subtraction of successive prefix identities gives `RR-R18.1`.
+
+2. For any completion, $j_{\ell+i}(K)-j_*=e_i+k_{\ell+i}$.
+   Containment gives the individual bounds in (RR-R22.6); interior
+   legal gaps give strict increase. The edge from the prefix gives
+   $k_\ell\ge k_{\ell-1}-g_{\ell-1}(L)$. These implications reverse,
+   and the final drop to $K_u=0$ is automatically legal. Since
+   $U_{u-1}=z-1$, the last upper bound is
+   $b_3\le u-1+U_{u-1}-j_*=n-2-j_*$.
+
+3. Every such completion has
+
+   ```math
+   \rho(w(K))=3^4\operatorname{PrefNum}_{L,\mathbf k}(\ell)
+       +2^{j_*}\operatorname{TailNum}_L(K).
+   ```
+
+   The incoming prefix identity gives the last line of (RR-R22.5).
+   Since $\rho(w(L))=Dx_0$ and
+   $\rho(w(K))=Dx_0+4\operatorname{RemMass}_L(K)$, subtraction yields
+
+   ```math
+   2^{j_*}\bigl(\operatorname{TailNum}_L(K)
+          -\operatorname{TargetNum}_{L,m}\bigr)
+   =4\bigl(\operatorname{RemMass}_L(K)-mD\bigr).
+   ```
+
+   This proves both equivalences in (RR-R22.8).
+
+4. The four terminal weight estimates in the proof of `RR-R19.4` give
+   $\sum_{t=\ell}^{u-1}\omega_t\le(119/128)2^n$.
+   The zero tail of $K^-$ maximizes the tail numerator, proving
+   (RR-R22.9). Under interval admission the target therefore lies
+   strictly between $0$ and $2^{\operatorname{TailLen}_L}$.
+   Equation (RR-R22.5) gives
+   $\operatorname{TargetNum}_{L,m}\equiv-3^4(x_\ell+f_\ell)
+   \pmod{2^{\operatorname{TailLen}_L}}$, proving equality of their
+   valuations. At the last prefix step, with
+   $y_{\ell-1}=(x_{\ell-1}+f_{\ell-1})/2^{k_{\ell-1}}$ odd,
+
+   ```math
+   2^{g_{\ell-1}(L)+1}(x_\ell+f_\ell)
+   =2^{k_{\ell-1}}(3y_{\ell-1}+1).
+   ```
+
+   Thus the incoming valuation is at least
+   $k_{\ell-1}-g_{\ell-1}(L)$, and is nonnegative by integrality.
+   Every legal spectrum representation has first exponent equal to
+   the target's valuation and at most $L_\ell$, proving the
+   first-cap obstruction.
+
+5. In every legal spectrum representation, the smallest exponent is
+   unique and its coefficient is odd. It therefore equals the valuation
+   of the sum. Removing this term leaves the same assertion for the
+   remaining terms. Induction proves necessity of the four residual
+   tests and uniqueness. Conversely, successful tests and zero final
+   residual give exactly the legal representation (RR-R22.7).
+   Equation (RR-R22.8) then gives mass $mD$, so the full-zero parent
+   gives $D\mid\rho(w(K))$. Positive mass excludes $K=L$;
+   $\gcd(D,\rho(w(0)))=1$ and $D>1$ exclude $K=0$.
+
+**Discussion.** The conclusion is an exact source reconstruction and
+completion test. It proves neither that every interval-admitted globally
+reachable target passes the decoder nor that some bounded multiplier
+reaches and passes it. A hole for one multiplier would not refute MCC;
+MCC requires existence of a neutral child. The full-zero and actual-prefix
+hypotheses cannot be replaced by arbitrary local incoming states.
+
+## RR-R23. Descendant-Prefix Corridor And Bounded Trial Occupancy
+
+**Status: Proved.** The following operators are local to `RR-R23`–`RR-R25`.
+For $L\in\mathcal L_{u,z}$ and $0\le b\le n$, put
+
+```math
+\begin{gathered}
+x_L=X_0^{\mathrm{odd}}(L)=\rho(w(L))/D,\qquad
+m_{\max}(L)=\left\lfloor E(I(L))/D\right\rfloor,\\
+\operatorname{DescPref}_L(b)
+:=\{w(K)[0:b]:K\in\mathcal L_{u,z},\ 0\le K\le L\},\qquad
+\operatorname{PrefCnt}_L(b):=|\operatorname{DescPref}_L(b)|,\\
+\operatorname{EarlyBot}_L(b)
+:=\#\{t:1\le t<u,\ a_{t-1}=1,\ L_t>0,\ t+U_t\le b\}.
+\end{gathered}
+\tag{RR-R23.1}
+```
+
+For $y\in\mathbb Z_{(2),>0}$, where
+$\mathbb Z_{(2)}=\{a/d:a,d\in\mathbb Z,\ d\text{ odd}\}$,
+let $\operatorname{Par}_b(y)$ be its first $b$ bits under the parity-selected
+maps $T_0(y)=y/2$, $T_1(y)=(3y+1)/2$. Reduction modulo a power of two
+inverts the odd denominator. For a finite binary word $P$, let
+$\operatorname{ent}(P)\in[0,2^{|P|})_{\mathbb Z}$ be its unique entrance
+residue; equivalently,
+$\operatorname{ent}(P)=[-3^{-|P|_1}\rho(P)]_{2^{|P|}}$, using the finite-word
+numerator $\rho(P)=\sum_{i:P_i=1}2^i3^{\sum_{j>i}P_j}$.
+
+The exact descendant-prefix language is
+
+```math
+\operatorname{DescPref}_L(b)
+=\left\{P\in\{0,1\}^b:
+\left\lceil\frac{Nu}{n}\right\rceil
+\le |P[0:N]|_1\le |w(L)[0:N]|_1\quad(0\le N\le b)\right\}.
+\tag{RR-R23.2}
+```
+
+Its counts obey the local recurrence, with all out-of-range states zero,
+
+```math
+\begin{gathered}
+c_{0,0}=1,\qquad c_{0,q}=0\ (q\ne0),\\
+c_{h,q}=\mathbf1_{\{\lceil hu/n\rceil\le q\le|w(L)[0:h]|_1\}}
+             (c_{h-1,q}+c_{h-1,q-1})\quad(1\le h\le n),\\
+\operatorname{PrefCnt}_L(b)=\sum_qc_{b,q}.
+\end{gathered}
+\tag{RR-R23.3}
+```
+
+**Bound Result.** For $2\le b\le n$ and
+$P\in\operatorname{DescPref}_L(b)$, define
+
+```math
+\operatorname{MultRes}_{L,b}(P)
+:=\left[(\operatorname{ent}(P)-x_L)/4\right]_{2^{b-2}}.
+\tag{RR-R23.4}
+```
+
+The quotient belongs to $\mathbb Z_{(2)}$; it is an ordinary integer when
+$L\in\mathcal Z_{u,z}$. Distinct prefixes have distinct displayed residues,
+and
+
+```math
+\begin{gathered}
+\{m\in[1,m_{\max}(L)]_{\mathbb Z}:
+\operatorname{Par}_b(x_L+4m)=P\}\\
+=[1,m_{\max}(L)]_{\mathbb Z}\cap
+\bigl(\operatorname{MultRes}_{L,b}(P)+2^{b-2}\mathbb Z\bigr),\\
+\operatorname{PrefCnt}_L(b)
+\left\lfloor\frac{m_{\max}(L)}{2^{b-2}}\right\rfloor
+\le
+\#\{m\in[1,m_{\max}(L)]_{\mathbb Z}:
+\operatorname{Par}_b(x_L+4m)\in\operatorname{DescPref}_L(b)\}\\
+\le\operatorname{PrefCnt}_L(b)
+\left\lceil\frac{m_{\max}(L)}{2^{b-2}}\right\rceil,\\
+2^{b-2}\le m_{\max}(L)
+\Longrightarrow
+\forall P\in\operatorname{DescPref}_L(b)\ \exists m\in[1,m_{\max}(L)]_{\mathbb Z}:
+\operatorname{Par}_b(x_L+4m)=P.
+\end{gathered}
+\tag{RR-R23.5}
+```
+
+**Bound Result.** **Early-bottom population.**
+
+```math
+\operatorname{PrefCnt}_L(b)\ge2^{\operatorname{EarlyBot}_L(b)}
+\qquad(2\le b\le n).
+\tag{RR-R23.6}
+```
+
+**Proof.**
+
+1. Containment gives
+   $j_t(L)\le j_t(K)\le t+U_t=\lfloor tn/u\rfloor$, which gives
+   both barriers in (RR-R23.2). Conversely, list the one-positions of a
+   corridor prefix as $p_0<\cdots<p_{q-1}$. The barriers imply
+   $j_t(L)\le p_t\le t+U_t$. If $q<u$, append $p_t=t+U_t$ for
+   $q\le t<u$. Since $q\ge\lceil bu/n\rceil$, the next appended
+   position is at least $b$. Set $p_u=n$ and
+   $K_t=t+U_t-p_t$. The increasing positions give
+   $a_t+K_t-K_{t+1}=p_{t+1}-p_t-1\ge0$, with
+   $K_0=K_u=0$ and $0\le K\le L$. At $b=0$ use the mechanical word;
+   at $b=n$ the barriers force $q=u$ and the same endpoint argument
+   applies. This proves the corridor and its one-step counting recurrence.
+2. Every legal word starts $11$, since $L_1=a_0=0$; reduction of the
+   rational orbit identity modulo two shows that its rational root follows
+   that word. Thus $x_L\equiv3\pmod4$, and every legal prefix of length
+   at least two has entrance residue $3\pmod4$. Parity-prefix bijectivity
+   in $\mathbb Z_{(2)}$ gives
+   $\operatorname{Par}_b(x_L+4m)=P$ exactly when
+   $x_L+4m\equiv\operatorname{ent}(P)\pmod{2^b}$. Dividing by four
+   proves the progression and injectivity. Each residue class modulo
+   $2^{b-2}$ occurs in an interval of $m_{\max}(L)$ consecutive integers
+   either its floor or ceiling average number of times. Summing proves
+   (RR-R23.5).
+3. For any subset of the phases counted by $\operatorname{EarlyBot}_L(b)$,
+   take the profile of height one exactly at that subset. It is legal and
+   contained in $L$. Selecting $t$ swaps the mechanical bits at
+   $(t+U_t-1,t+U_t)$ from $01$ to $10$. Distinct such pairs are disjoint:
+   for selected $t<s$, $(s+U_s)-(t+U_t)\ge2$, because $a_{s-1}=1$.
+   The change at $t+U_t-1<b$ is visible even when $t+U_t=b$.
+   All subsets therefore give different length-$b$ prefixes.
+
+**Discussion.** The parity-cylinder floor/ceiling law is the interval
+arithmetic of `DX-R5`; `DX-R6` already counts the global canonical-prefix
+language. Here the upper barrier retains the specified parent. The
+population includes the empty child and unchanged parent; it asserts no
+terminal survival or neutral child. A global bottom-support floor does
+not locate bottom cells in this canonical head.
+
+## RR-R24. Sharp Cost Of Next-Bit Rejection And The Remaining Root Fiber
+
+**Bound Result.** **Status: Proved in the following observation model.** Assume
+
+```math
+\begin{gathered}
+L\in\mathcal L_{u,z},\qquad1\le m_{\max}(L)<2^{n-2},\\
+\operatorname{QueryFloor}(L):=1+\lfloor\log_2m_{\max}(L)\rfloor,\qquad
+\operatorname{HeadDepth}(L):=\operatorname{QueryFloor}(L)+1,\\
+\operatorname{FirstShift}(L):=\min\{j_t(L):L_t>0\}.
+\end{gathered}
+\tag{RR-R24.1}
+```
+
+The first-shift minimum exists because $m_{\max}(L)\ge1$.
+The candidates are the specified positive rational starts
+$x_L+4m$, $1\le m\le m_{\max}(L)$. A finite rooted binary tree reveals only their next
+physical parity bit, with the mandatory prefix $11$ known initially.
+A node is identified by its entire observed prefix. Nodes with one occupied
+branch are counted, paths are not contracted, and nodes are not merged
+into a directed acyclic graph. Rejection is permitted only as follows:
+
+- **Prefix model:** reject a prefix of length $b\le n$ outside
+  $\operatorname{DescPref}_L(b)$.
+- **Zero model:** additionally require $L\in\mathcal Z_{u,z}$ and allow
+  rejection when a first-period descendant word has an observed bit at
+  position $n+i$ different from its bit at $i$, for
+  $0\le i<\operatorname{CloseBits}(u)$.
+
+A complete tree rejects every candidate by those tests. Let
+$\mathfrak T_{\mathrm{pref}}(L)$ and $\mathfrak T_{\mathrm{zero}}(L)$
+be the respective sets of complete trees. Let $\operatorname{QueryCost}$,
+$\operatorname{LeafCost}$ and $\operatorname{DepthCost}$ count occupied
+internal query nodes, nonempty rejecting leaves, and maximum physical
+prefix length observed, respectively. For either available model
+$\eta\in\{\mathrm{pref},\mathrm{zero}\}$, define
+
+```math
+\operatorname{MinQuery}_{\eta}(L)
+:=\min_{\mathscr T\in\mathfrak T_{\eta}(L)}
+\operatorname{QueryCost}(\mathscr T),\qquad\min\varnothing:=+\infty.
+\tag{RR-R24.2}
+```
+
+**Imported closing equivalence (`RR-R18`, `RR-R21`).**
+
+```math
+L\in\mathcal Z_{u,z}\Longrightarrow
+\left(\mathfrak T_{\mathrm{zero}}(L)\ne\varnothing
+\iff\operatorname{NeuMult}(L)=\varnothing
+\iff\nexists K\in\mathcal Z_{u,z}:0<K<L\right).
+\tag{RR-R24.3}
+```
+
+For either available model, every complete tree
+$\mathscr T\in\mathfrak T_{\eta}(L)$ satisfies the first two lines below;
+the model minimum satisfies the last line, including when no complete
+tree exists:
+
+```math
+\begin{gathered}
+\operatorname{QueryCost}(\mathscr T)
+\ge\sum_{b=2}^{\operatorname{HeadDepth}(L)}\operatorname{PrefCnt}_L(b)
+\ge\sum_{b=2}^{\operatorname{HeadDepth}(L)}2^{\operatorname{EarlyBot}_L(b)}
+\ge\operatorname{QueryFloor}(L),\\
+\operatorname{LeafCost}(\mathscr T)\ge\operatorname{QueryFloor}(L),\qquad
+\operatorname{DepthCost}(\mathscr T)\ge\operatorname{QueryFloor}(L)+2,\\
+\operatorname{MinQuery}_{\eta}(L)=\operatorname{QueryFloor}(L)
+\iff\operatorname{FirstShift}(L)>\operatorname{HeadDepth}(L).
+\end{gathered}
+\tag{RR-R24.4}
+```
+
+When the last condition holds, a complete prefix tree rejects at first
+disagreement with $w(L)$. Its nonempty leaves and costs are
+
+```math
+\begin{gathered}
+\{m\in[1,m_{\max}(L)]_{\mathbb Z}:\nu_2(m)=a\},
+\qquad0\le a<\operatorname{QueryFloor}(L),\\
+\operatorname{QueryCost}(\mathscr T)
+=\operatorname{LeafCost}(\mathscr T)=\operatorname{QueryFloor}(L),\qquad
+\operatorname{DepthCost}(\mathscr T)=\operatorname{QueryFloor}(L)+2.
+\end{gathered}
+\tag{RR-R24.5}
+```
+
+**Bound Result.** **Root-fiber corollary.** Define the local quantities
+
+```math
+\begin{gathered}
+h_L:=\operatorname{HeadDepth}(L)+1,\qquad
+e_L:=\operatorname{ent}(w(0)[0:h_L]),\\
+\operatorname{RootFib}(L):=
+\{e_L+k2^{h_L}:k\in\mathbb Z_{\ge0},\
+e_L+k2^{h_L}+4m_{\max}(L)<m_{\mathrm{mech}}\}.
+\end{gathered}
+\tag{RR-R24.6}
+```
+
+Then
+
+```math
+\begin{gathered}
+\operatorname{FirstShift}(L)>\operatorname{HeadDepth}(L),\quad
+L\in\mathcal Z_{u,z}
+\Longrightarrow
+x_L\equiv e_L\pmod{2^{h_L}},\quad
+x_L+4m_{\max}(L)<m_{\mathrm{mech}},\quad
+x_L\in\operatorname{RootFib}(L),\\
+\operatorname{RootFib}(L)=\varnothing
+\iff e_L+4m_{\max}(L)\ge m_{\mathrm{mech}},\\
+\operatorname{FirstShift}(L)>\operatorname{HeadDepth}(L),\quad
+e_L+4m_{\max}(L)\ge m_{\mathrm{mech}}
+\Longrightarrow L\notin\mathcal Z_{u,z}.
+\end{gathered}
+\tag{RR-R24.7}
+```
+
+**Proof.**
+
+1. A trial passing through a first-period descendant word and the next
+   $\operatorname{CloseBits}(u)$ matching bits is precisely a bounded
+   anchored survivor of `RR-R18` and `RR-R20`. `RR-R21.3` identifies these
+   with $\operatorname{NeuMult}(L)$. All other candidates have a permitted
+   failure by that finite horizon, proving (RR-R24.3).
+2. For $2\le b\le\operatorname{HeadDepth}(L)$,
+   $2^{b-2}\le m_{\max}(L)$ and $b<n$. By (RR-R23.5), each legal
+   descendant prefix at that depth contains an admitted candidate. It has
+   no earlier prefix failure, and no return observation has occurred.
+   It must therefore be an occupied query node in a complete tree.
+   Summing and applying (RR-R23.6) gives the query bound.
+3. The candidates $m=2^a$,
+   $0\le a<\operatorname{QueryFloor}(L)$, share exactly their first
+   $a+2$ parity bits with the parent. Their first disagreement is at
+   position $a+2$. A prefix of the parent itinerary is never rejecting.
+   These candidates require distinct rejecting leaves, because their common
+   prefixes are parent prefixes; the largest displayed power requires
+   observation to depth $\operatorname{QueryFloor}(L)+2$. Their occupied
+   parent-spine nodes already give $\operatorname{QueryFloor}(L)$ queries.
+4. For any admitted $m$, its first disagreement is at
+   $s=2+\nu_2(m)\le\operatorname{HeadDepth}(L)$. Flipping a parent zero
+   to one violates the parent upper barrier. If
+   $\operatorname{FirstShift}(L)>\operatorname{HeadDepth}(L)$, a parent
+   one at $s=j_t(L)$ has $L_t=0$; it is at its mechanical deadline
+   $s=t+U_t$, and flipping it violates the lower barrier. Thus first
+   disagreement rejects. After the last spine query the continuing class
+   would require $2^{\operatorname{QueryFloor}(L)}\mid m$, impossible
+   in the bounded interval. This proves (RR-R24.5).
+5. Conversely, let $t$ be the first supported temporal phase and suppose
+   $\operatorname{FirstShift}(L)\le\operatorname{HeadDepth}(L)$.
+   Legality gives $L_t=1$, $a_{t-1}=1$, and
+   $\operatorname{FirstShift}(L)=t+U_t-1\ge2$. This is the first
+   parent/mechanical disagreement. The admitted candidate
+   $m=2^{\operatorname{FirstShift}(L)-2}$ follows the parent to that
+   position, then agrees with the mechanical prefix through it.
+   That prefix is legal and has length at most $n$, before any return
+   observation. It requires another occupied query node off the mandatory
+   parent spine. Every complete tree thus costs strictly more than
+   $\operatorname{QueryFloor}(L)$. The convention in (RR-R24.2) covers
+   cases with no complete tree.
+6. Under the first-shift condition, every descendant shares the mechanical
+   prefix of length $h_L$. On the zero branch, parity coding gives the
+   stated root congruence. The positive-cell mass identity gives
+   $4m_{\max}(L)\le4E(I(L))/D<4S_+(I(L))/D
+   =m_{\mathrm{mech}}-x_L$.
+   The entrance $e_L$ is positive because its prefix starts $11$.
+   Thus every positive integer root in that congruence class is
+   $e_L+k2^{h_L}$ with $k\ge0$. The least representative belongs to
+   the fiber exactly when $e_L+4m_{\max}(L)<m_{\mathrm{mech}}$.
+
+**Discussion.** These are next-bit observation costs, not arithmetic
+running time or unrestricted proof complexity. In particular, occupied
+unary nodes prevent use of the full-binary-tree identity
+$\operatorname{LeafCost}=\operatorname{QueryCost}+1$.
+The equivalent scalar condition
+$m_{\max}(L)<2^{\operatorname{FirstShift}(L)-2}$ as a phase-independent
+no-neutral-child certificate is already `RR-R14.3`.
+`DX-R5` already supplies root-cylinder interval arithmetic; the corollary
+selects its cylinder from the sharp-cost condition and retains the strict
+$4m_{\max}(L)$ root margin. A nonempty $\operatorname{RootFib}(L)$
+does not realize a legal profile or a full zero. Simultaneous failure alone
+does not imply minimum cost or the first-shift condition.
+`RR-R21.6` supplies the upper multiplier range when $u\ge1024$;
+$m_{\max}(L)\ge1$ remains an explicit hypothesis.
+
+## RR-R25. Large Rational Parents With Optimal Logarithmic Prefix Covers
+
+**Bound Result.** **Status: Proved using `TRA-S98`, `TRA-S100`, `TRA-S101`
+and `TRA-S107`; the polynomial bound uses `TRA-S100`'s imported
+logarithmic-form theorem.** Along sufficiently large upper continued-
+fraction convergents $n/u$ of $\log_2 3$, choose $c$ as in `TRA-S100`:
+
+```math
+\begin{gathered}
+0\le c\le z-2,\qquad
+\tau_c:=\left\lceil\frac{(c+1)u}{z}\right\rceil,\qquad b_c:=\tau_c+c,\\
+\max(c,\tau_c,b_c)=O(\log u),\qquad
+m_{\mathrm{mech}}\le(2u)^{C_1},\qquad
+2^{b_c}>m_{\mathrm{mech}},\\
+L_t=L_t^{\mathrm{cap},c}:=(U_t-c)_+\quad(0\le t<u),\qquad L_u=0.
+\end{gathered}
+\tag{RR-R25.1}
+```
+
+Here $C_1$ is the absolute effective exponent supplied by `TRA-S100`.
+Define
+$\operatorname{ht}(L)=\max_tL_t$,
+$\operatorname{rise}(L)=\sum_t(L_{t+1}-L_t)_+$ and
+$b_{\min}(I)=|I\cap\{1,\ldots,z-1\}|$ as in the cap imports.
+Then these legal parents satisfy
+
+```math
+\begin{gathered}
+\left\lfloor\frac{u(u-\tau_c-4)}{48}\right\rfloor
+\le m_{\max}(L)<\frac{m_{\mathrm{mech}}}{4}
+\le\frac{(2u)^{C_1}}4,\qquad m_{\max}(L)=\Omega(u^2),\\
+\operatorname{FirstShift}(L)=b_c>\operatorname{HeadDepth}(L),\qquad
+L\notin\mathcal Z_{u,z},\qquad x_L\in\mathbb Z_{(2),>0}\setminus\mathbb Z,\\
+\sigma(L)=u-\tau_c=u-O(\log u),\\
+\operatorname{ht}(L)=\operatorname{rise}(L)=b_{\min}(I(L))
+=z-c-1=z-O(\log u),\\
+|I(L)|=\frac{(u-1)(z-1)}2-O(u\log u).
+\end{gathered}
+\tag{RR-R25.2}
+```
+
+Every bounded rational trial is rejected at its first parent disagreement.
+The valuation-class prefix tree $\mathscr T_{\mathrm{val}}$ attains
+
+```math
+\begin{gathered}
+\operatorname{MinQuery}_{\mathrm{pref}}(L)
+=\operatorname{QueryCost}(\mathscr T_{\mathrm{val}})
+=\operatorname{LeafCost}(\mathscr T_{\mathrm{val}})
+=1+\lfloor\log_2m_{\max}(L)\rfloor=\Theta(\log u),\\
+\operatorname{DepthCost}(\mathscr T_{\mathrm{val}})
+=3+\lfloor\log_2m_{\max}(L)\rfloor.
+\end{gathered}
+\tag{RR-R25.3}
+```
+
+**Proof.** `TRA-S98` gives legality, the common descendant prefix of
+length $b_c$, and the stated exact cap geometry. Its first positive phase
+is $\tau_c$, with $L_{\tau_c}=1$, so
+$\operatorname{FirstShift}(L)=\tau_c+U_{\tau_c}-1=b_c$.
+The mass identity gives
+$4m_{\max}(L)<m_{\mathrm{mech}}-x_L<m_{\mathrm{mech}}<2^{b_c}$.
+Therefore $\operatorname{HeadDepth}(L)<b_c$. Also $b_c\le n-3$;
+thus the upper range required by `RR-R24` holds whenever $m_{\max}(L)\ge1$.
+Every first disagreement is before the shared length-$b_c$ prefix ends,
+and (RR-R24.5) supplies the optimal prefix tree.
+
+`TRA-S101.1` supplies the exposure lower bound, hence the floor bound
+and $m_{\max}(L)=\Omega(u^2)$. `TRA-S100.1` gives
+$m_{\mathrm{mech}}\le(2u)^{C_1}$ and $\tau_c,c=O(\log u)$.
+The multiplier is thus eventually positive and at most polynomial in $u$,
+which proves the logarithmic costs. The support, height, rise, bottom count
+and area statements are the geometry of `TRA-S98.4` with this logarithmic
+choice of $c$.
+
+Finally, `TRA-S107.2` gives
+$\operatorname{Cof}_D(w(L))>2^{u-\tau_c}/(4m_{\mathrm{mech}}+1)>1$
+eventually. Thus the cap has nonzero phase and a nonintegral, positive
+odd-denominator root. All trials in (RR-R25.3) are actual parity trajectories
+of those specified rational starts.
+
+**Discussion.** The cap geometry, exposure growth and eventual nonzero
+phase are imported facts; the added conclusion is their simultaneous
+realization with optimal common-parent prefix covers. Over positive rational
+parents, such covers do not force sublinear support, height, rise or bottom
+count. These caps are independently excluded from the zero fiber; they do
+not refute MCC or limit arguments using full-zero integrality.
+
+## RR-R26. Disjoint Trial Inventory And Conditional Cylinder Escape
+
+**Bound Result.** **Status: Proved conditional on the supplied survivor
+population and the stated incidence and source-span hypotheses.**
+
+Let $L\in\mathcal Z_{u,z}$, $E(I(L))\ge D$, and retain
+$\operatorname{Surv}_b(L)$ and $m_{\max}(L)$ from RR-R20.
+For $2\le b<n$ and $P\in\{0,1\}^b$, define
+
+```math
+\begin{gathered}
+x_0:=X_0^{\mathrm{odd}}(L),\qquad
+\operatorname{ent}(P):=[-3^{-|P|_1}\rho(P)]_{2^b},\\
+\mathscr C_P:=\{x\in\mathbb Z:x_0<x<m_{\mathrm{mech}},
+\ x\equiv\operatorname{ent}(P)\pmod{2^b}\},\\
+\mathscr O_P:=\mathscr C_P\cap
+\{X_j^{\mathrm{ph}}(w(L)):0\le j<n\},\qquad
+C_P:=|\mathscr C_P|,\quad N_P:=|\mathscr O_P|,\\
+\varnothing\ne\mathscr M\subseteq
+\{m\in\operatorname{Surv}_b(L):
+x_0+4m\equiv\operatorname{ent}(P)\pmod{2^b}\}.
+\end{gathered}
+\tag{RR-R26.1}
+```
+
+Here $\rho(P)=\sum_{j:P_j=1}2^j3^{\sum_{k>j}P_k}$, with indices
+restricted to $0,\ldots,b-1$. For the unique trial child $K_m$ supplied
+by RR-R18, put
+
+```math
+\begin{gathered}
+y_m:=x_0+4m,\qquad y_m^+:=T^n(y_m),\qquad
+M_m:=\operatorname{RemMass}_L(K_m),\\
+\operatorname{Starts}(\mathscr M):=\{y_m:m\in\mathscr M\},\qquad
+\operatorname{MassSpan}_L(\mathscr M)
+:=\max_{m\in\mathscr M}M_m-\min_{m\in\mathscr M}M_m.
+\end{gathered}
+\tag{RR-R26.2}
+```
+
+Then
+
+```math
+\begin{gathered}
+y_m,y_m^+\in\mathscr C_P,\qquad
+y_m^+=\Lambda_{n,u}^{-1}y_m+
+(1-\Lambda_{n,u}^{-1})x_0+2^{2-n}M_m,\\
+\operatorname{Starts}(\mathscr M)\cap
+\{X_j^{\mathrm{ph}}(w(L)):0\le j<n\}=\varnothing,\qquad
+N_P+|\mathscr M|\le C_P.
+\end{gathered}
+\tag{RR-R26.3}
+```
+
+**Bound Result.** **Order-reversal threshold.** For $m,m'\in\mathscr M$,
+
+```math
+y_m<y_{m'},\quad y_m^+>y_{m'}^+
+\Longrightarrow
+M_m-M_{m'}\ge2^{n-2+b}(1+\Lambda_{n,u}^{-1}).
+\tag{RR-R26.4}
+```
+
+Consequently,
+
+```math
+\begin{gathered}
+\operatorname{MassSpan}_L(\mathscr M)
+<2^{n-2+b}(1+\Lambda_{n,u}^{-1})\\
+\Longrightarrow
+\exists m\in\mathscr M:\quad
+\left[
+\begin{array}{l}
+y_m^+\in\mathscr O_P,\quad\text{or}\\
+y_m^+\in\mathscr C_P\setminus
+(\mathscr O_P\cup\operatorname{Starts}(\mathscr M)),\quad\text{or}\\
+y_m^+=y_m,\quad M_m=mD,\quad
+0<K_m<L,\quad K_m\in\mathcal Z_{u,z}.
+\end{array}
+\right]
+\end{gathered}
+\tag{RR-R26.5}
+```
+
+The first two alternatives are respectively a parent landing and an
+endpoint occupying a slot outside both recorded populations.
+
+**Bound Result.** **Minimal-parent inventory.** Under the same strict
+source-span bound,
+
+```math
+\begin{gathered}
+\operatorname{MassSpan}_L(\mathscr M)
+<2^{n-2+b}(1+\Lambda_{n,u}^{-1}),\\
+\{J\in\mathcal Z_{u,z}:J\le L\}=\{L\},\qquad
+\{y_m^+:m\in\mathscr M\}\cap\mathscr O_P=\varnothing\\
+\Longrightarrow N_P+|\mathscr M|\le C_P-1.
+\end{gathered}
+\tag{RR-R26.6}
+```
+
+Without the minimality premise, the saturated version is
+
+```math
+\begin{gathered}
+N_P+|\mathscr M|=C_P,\qquad
+\{y_m^+:m\in\mathscr M\}\cap\mathscr O_P=\varnothing,\qquad
+\operatorname{MassSpan}_L(\mathscr M)
+<2^{n-2+b}(1+\Lambda_{n,u}^{-1})\\
+\Longrightarrow
+\exists m\in\mathscr M:\quad
+y_m^+=y_m,\quad M_m=mD,\quad
+0<K_m<L,\quad K_m\in\mathcal Z_{u,z}.
+\end{gathered}
+\tag{RR-R26.7}
+```
+
+**Bound Result.** **Row-only sufficient threshold.**
+
+```math
+\begin{gathered}
+\operatorname{MassSpan}_L(\mathscr M)
+\le S_+(I(L))<\frac u3\,2^{n-2},\\
+2^b(1+\Lambda_{n,u}^{-1})\ge u/3
+\Longrightarrow
+\operatorname{MassSpan}_L(\mathscr M)
+<2^{n-2+b}(1+\Lambda_{n,u}^{-1}).
+\end{gathered}
+\tag{RR-R26.8}
+```
+
+**Proof.**
+
+1. The bounded anchored-survivor bounds RR-R21.5 give
+   $x_0<y_m,y_m^+<m_{\mathrm{mech}}$. RR-R20's terminal agreement
+   gives $y_m^+\equiv y_m\pmod{2^b}$, proving cylinder membership.
+   The first $n$ parity bits of $y_m$ are $w(K_m)$ by RR-R18.
+   Substitute $\rho(w(K_m))=Dx_0+4M_m$ into
+   $2^ny_m^+=3^uy_m+\rho(w(K_m))$ to obtain the affine identity.
+
+2. If $y_m$ were a parent state, its first $n$ parity bits would be a
+   rotation of $w(L)$ and simultaneously the canonical word $w(K_m)$.
+   Unique coprime maximum-walk rooting makes $w(K_m)=w(L)$.
+   Also $T^n(y_m)=y_m$, so its affine fixed-point identity gives
+   $y_m=x_0$, contrary to $m>0$. Parent physical states are distinct:
+   a shorter state period would repeat their parity word, contrary to
+   coprimality of $n,u$. The starts are distinct because $m\mapsto x_0+4m$
+   is injective. Their disjoint cylinder inventories prove (RR-R26.3).
+
+3. In a strict reversal both gaps are positive multiples of $2^b$.
+   Subtraction of the affine identities gives
+   $M_m-M_{m'}=
+   2^{n-2}(y_m^+-y_{m'}^+
+   +\Lambda_{n,u}^{-1}(y_{m'}-y_m))$.
+   Both gaps are at least $2^b$, proving (RR-R26.4).
+
+4. If neither a landing nor an outside slot occurs, all endpoints lie in
+   $\operatorname{Starts}(\mathscr M)$, giving its actual finite
+   self-map $F(y_m)=T^n(y_m)$. The strict source-span bound excludes
+   reversals, so $F$ is nondecreasing. Iteration from its least element
+   is nondecreasing and eventually constant; hence $F$ has a fixed point.
+   RR-R18 then gives $M_m=mD$ and the proper nonempty full-zero child.
+   This proves (RR-R26.5). Under minimality that alternative is excluded;
+   if landings are excluded as well, an endpoint outside both populations
+   supplies one extra cylinder element, proving (RR-R26.6).
+   Under saturation there is no outside slot; the same argument proves
+   (RR-R26.7) without minimality.
+
+5. Each $M_m$ lies in $[0,S_+(I(L))]$. Apply RR-R21.1 and the stated
+   dyadic inequality to obtain (RR-R26.8).
+
+**Discussion.** No supplied import guarantees $\mathscr M\ne\varnothing$,
+saturation, or absence of parent landings. Start disjointness does not
+exclude endpoints from the parent orbit. Relative to RR-R21's individual
+closing threshold, the row-only condition can gain at most one bit, since
+$1<1+\Lambda_{n,u}^{-1}<2$; it retains its additional incidence premises.
+
+For a possible landing state
+$X_j^{\mathrm{ph}}(w(L))=x_0+4r$ in the root interval,
+$r\in\mathbb Z_{>0}$, the exact mass and matching conditions are
+$M_m=2^nr-3^um$ and $r\equiv m\pmod{2^{b-2}}$.
+Conversely, a legal $K\le L$ attaining this mass gives
+$3^u(x_0+4m)+\rho(w(K))=2^nX_j^{\mathrm{ph}}(w(L))$;
+reducing this identity modulo $2^n$ gives the complete-word entrance
+congruence for $w(K)$. Together with legal containment and the odd endpoint,
+this gives the corresponding anchored trial by RR-R18. Its prescribed
+$b$-matching is exactly the displayed congruence. For the chosen cylinder,
+retain the parent's length-$b$ factor $P$ at $j$.
+This is a conditional landing interface, not an exclusion of its legal
+mass target.
+
+## RR-R27. Saturated Nonlanding Failure Forces A Multiplied-Row Cycle
+
+**Bound Result.** **Status: Proved conditional on the supplied survivor
+population, minimality, saturation, and absence of parent landings.**
+
+Retain the setting and definitions of RR-R26, without its source-span
+bound. Assume
+
+```math
+\{J\in\mathcal Z_{u,z}:J\le L\}=\{L\},\qquad
+N_P+|\mathscr M|=C_P,\qquad
+\{y_m^+:m\in\mathscr M\}\cap\mathscr O_P=\varnothing.
+\tag{RR-R27.1}
+```
+
+There exist an integer $d$ and distinct multipliers
+$m_0,\ldots,m_{d-1}\in\mathscr M$ such that
+
+```math
+2\le d\le|\mathscr M|,\qquad
+T^n(y_{m_s})=y_{m_{s+1}}
+\quad(s\bmod d).
+\tag{RR-R27.2}
+```
+
+For the concatenated word and its row,
+
+```math
+\begin{gathered}
+W:=w(K_{m_0})\cdots w(K_{m_{d-1}}),\qquad
+(n',u',z')=(dn,du,dz),\\
+\gcd(n',u')=d>1,\qquad
+D':=2^{dn}-3^{du}>1,\qquad
+D'\mid\rho(W),\\
+W\text{ and its positive integer orbit have least physical period }dn.
+\end{gathered}
+\tag{RR-R27.3}
+```
+
+The noncoprime row in (RR-R27.3) is an explicit exception to the
+coprime common context; the original parent row remains unchanged.
+Define its concatenated heights and reduced minimum sheet by
+
+```math
+\begin{gathered}
+\widehat L_{su+t}:=K_{m_s,t}
+\quad(0\le s<d,\ 0\le t<u),\qquad \widehat L_{du}:=0,\\
+J_t:=\min_{0\le s<d}K_{m_s,t}\quad(0\le t\le u).
+\end{gathered}
+\tag{RR-R27.4}
+```
+
+Then $\widehat L$ is legal on $(du,dz)$, $w(\widehat L)=W$, and
+
+```math
+J\in\mathcal L_{u,z},\qquad J<L,\qquad
+D\nmid\rho(w(J)).
+\tag{RR-R27.5}
+```
+
+**Bound Result.** The necessary source-span inequalities are
+
+```math
+\operatorname{MassSpan}_L(\mathscr M)
+\ge2^{n-2+b}(1+\Lambda_{n,u}^{-1}),\qquad
+2^b(1+\Lambda_{n,u}^{-1})<u/3.
+\tag{RR-R27.6}
+```
+
+**Proof.**
+
+1. By RR-R26.3 the parent states and starts form disjoint subsets of
+   $\mathscr C_P$. Saturation and no landing therefore put every endpoint
+   in the start set. This defines its finite self-map $F=T^n$.
+   A fixed point would give a proper zero child by RR-R18, contrary to
+   minimality. A finite self-map has a directed cycle; its exact length
+   $d$ is therefore at least two, proving (RR-R27.2).
+
+2. Concatenate the corresponding actual $n$-step trajectories. They form
+   a positive integer cycle with word $W$, length $dn$, and $du$ odd
+   departures. The full affine fixed-point identity gives
+   $\rho(W)=D'y_{m_0}$, proving full-$D'$ integrality.
+
+   If the least state period were smaller by a repetition factor $q$,
+   then $q\mid dn$ and $q\mid du$, hence $q\mid d$. The shorter period
+   would be $(d/q)n$, contradicting exact period $d$ under $T^n$.
+   Thus the least state period is $dn$. If the word itself were a proper
+   power $V^q$, the same divisibility gives $q\mid d$ and
+   $|V|=(d/q)n$. The affine slope of $T_V$ is
+   $\Lambda_{n,u}^{-d/q}\ne1$. A fixed point of $(T_V)^q$ must equal
+   the unique fixed point of $T_V$, since
+   $(T_V)^q(x)-x=(a^q-1)(x-x_*)$ for slope $a$ and fixed point $x_*$.
+   That would give a shorter state period, a contradiction.
+   This proves the word-period assertion too.
+
+3. On the multiplied row,
+   $\lfloor(su+t)dz/(du)\rfloor=sz+U_t$; its mechanical increments
+   repeat the original sequence every $u$ steps. Each constituent
+   $K_{m_s}$ starts and ends at zero and obeys the legal inequalities.
+   This proves legality and the word identity for $\widehat L$.
+   Coordinatewise minimum preserves those same inequalities, so
+   $J\in\mathcal L_{u,z}$ and $J\le L$.
+
+   At least one constituent is proper: otherwise every $M_{m_s}=0$ and
+   RR-R26.3 gives
+   $y_{m_{s+1}}-x_0=\Lambda_{n,u}^{-1}(y_{m_s}-x_0)$,
+   which cannot cycle with all differences positive. Thus $J<L$.
+   If $J\ne0$, minimality excludes its full-zero phase; if $J=0$,
+   the imported mechanical numerator is a unit modulo $D$.
+   This proves (RR-R27.5).
+
+4. A finite self-map without a fixed point cannot be nondecreasing, by
+   the iteration argument in RR-R26. Hence some ordered pair reverses.
+   Apply (RR-R26.4) to get the first inequality of (RR-R27.6).
+   Combining it with
+   $\operatorname{MassSpan}_L(\mathscr M)<(u/3)2^{n-2}$
+   gives the strict second inequality.
+
+**Discussion.** The conclusion is a conditional integer cycle on a
+different, noncoprime row. Its reduced minimum sheet has nonzero phase
+on the original row; it is not a proper neutral child of the parent.
+The result neither contradicts the imported foundations nor supplies
+the assumed saturated nonlanding population.
+
+## RR-R28. Parent Landing Gives A Bounded First-Period Failure
+
+**Bound Result.** **Status: Proved conditional on the supplied matched
+survivor with nonempty child and parent-orbit landing.**
+
+Retain the setting of RR-R26. Fix $m\in\mathscr M$ and assume
+
+```math
+K_m\ne0,\qquad
+y_m^+=X_j^{\mathrm{ph}}(w(L))
+\quad\text{for some }0\le j<n.
+\tag{RR-R28.1}
+```
+
+Define the landing multiplier and the first rejected prefix by
+
+```math
+\begin{gathered}
+\widehat m:=\frac{y_m^+-x_0}{4},\\
+\operatorname{FirstBad}_L(a):=
+\min\{N\in\{0,\ldots,n\}:
+\operatorname{Par}_N(x_0+4a)\notin\operatorname{DescPref}_L(N)\}
+\quad(a\in\mathbb Z_{>0}),\\
+\min\varnothing:=+\infty.
+\end{gathered}
+\tag{RR-R28.2}
+```
+
+Then
+
+```math
+\begin{gathered}
+\widehat m
+=\Lambda_{n,u}^{-1}m+
+(1-\Lambda_{n,u}^{-1})\frac{M_m}{D}
+=\frac{3^um+M_m}{2^n},\\
+1\le\widehat m\le m_{\max}(L),\qquad
+\widehat m\equiv m\pmod{2^{b-2}},\\
+b<\operatorname{FirstBad}_L(\widehat m)
+\le n-j<n,\qquad 1\le j<n-b,\\
+\widehat m\notin\operatorname{Surv}_1(L),\qquad
+\widehat m\ne m.
+\end{gathered}
+\tag{RR-R28.3}
+```
+
+In particular the rejected candidate has the same first $b$ parity bits
+as the original survivor and fails before the end of its first period.
+
+**Proof.**
+
+1. By RR-R26.3, $y_m^+>x_0$ and
+   $y_m^+\equiv y_m=x_0+4m\pmod{2^b}$. Since $b\ge2$ and both
+   states are integers, $\widehat m$ is a positive integer and has the
+   stated congruence. Dividing RR-R26.3's affine identity by four after
+   subtracting $x_0$ gives the two exact formulas in (RR-R28.3).
+
+2. Since $0<K_m\le L$, its removed mass satisfies
+   $0\le M_m\le E(I(L))$: the unchanged child has mass zero, and
+   every proper nonempty child is covered by the exposure maximum.
+   Both $m$ and $M_m/D$ are at most $E(I(L))/D$.
+   The displayed convex combination therefore gives
+   $\widehat m\le E(I(L))/D$, and its integrality yields
+   $\widehat m\le\lfloor E(I(L))/D\rfloor=m_{\max}(L)$.
+
+3. The strict inequality $y_m^+>x_0$ excludes the root phase $j=0$.
+   The canonical lower ballot barrier and coprimality give
+   $n|w(L)[0:j]|_1-uj>0$ for $0<j<n$.
+   Starting at the landing state, the next $n-j$ bits are the parent
+   suffix $w(L)[j:n]$, whose one-count obeys
+
+   ```math
+   n|w(L)[j:n]|_1-u(n-j)
+   =-\bigl(n|w(L)[0:j]|_1-uj\bigr)<0.
+   \tag{RR-R28.4}
+   ```
+
+   Thus that prefix violates the lower barrier in RR-R23.2, so
+   $\operatorname{FirstBad}_L(\widehat m)\le n-j<n$.
+
+   On the other hand, $b$-matching gives
+   $\operatorname{Par}_b(x_0+4\widehat m)
+   =\operatorname{Par}_b(y_m)=w(K_m)[0:b]$.
+   This is a legal descendant prefix, as are all its shorter prefixes.
+   Hence $\operatorname{FirstBad}_L(\widehat m)>b$, also proving
+   $j<n-b$.
+
+4. Any multiplier in $\operatorname{Surv}_1(L)$ has a complete legal
+   first-period descendant word by RR-R18. Its prefixes cannot fail
+   the corridor. Therefore $\widehat m\notin\operatorname{Surv}_1(L)$.
+   Since $m\in\operatorname{Surv}_b(L)\subseteq\operatorname{Surv}_1(L)$,
+   the two multipliers differ.
+
+**Bound Result.** **Rational-domain extension.** Explicitly replace the
+full-zero survivor hypotheses by
+
+```math
+\begin{gathered}
+L\in\mathcal L_{u,z},\quad 1\le m\le m_{\max}(L),\quad
+2\le b<n,\quad 0<K\le L,\\
+x_L=\rho(w(L))/D,\quad y=x_L+4m,\quad y^+=T^n(y),\\
+\operatorname{Par}_n(y)=w(K),\quad
+\operatorname{Par}_b(y^+)=\operatorname{Par}_b(y),\quad
+ y^+=X_j^{\mathrm{ph}}(w(L))\quad(0\le j<n).
+\end{gathered}
+\tag{RR-R28.5}
+```
+
+Define $\operatorname{FirstBad}_L$ by (RR-R28.2) with $x_L$ in place
+of $x_0$, and let $M_K=\operatorname{RemMass}_L(K)$. Then
+
+```math
+\begin{gathered}
+\widehat m:=\frac{y^+-x_L}{4}
+=\frac{3^um+M_K}{2^n}\in[1,m_{\max}(L)]_{\mathbb Z},\\
+\widehat m\equiv m\pmod{2^{b-2}},\quad \widehat m\ne m,\quad
+b<\operatorname{FirstBad}_L(\widehat m)\le n-j<n,\quad
+1\le j<n-b.
+\end{gathered}
+\tag{RR-R28.6}
+```
+
+**Proof of the extension.** The affine formula makes $\widehat m$
+dyadic. Matching gives
+$\widehat m-m\in2^{b-2}\mathbb Z_{(2)}$, so
+$\widehat m\in\mathbb Z[1/2]\cap\mathbb Z_{(2)}=\mathbb Z$
+and gives the stated congruence. Its convex expression from (RR-R28.3)
+is positive and at most $E(I(L))/D$. The parent-suffix ballot argument
+and the admitted first $b$ bits give the same rejection bounds.
+The original candidate has the complete legal word $w(K)$, so it differs
+from the rejected candidate.
+
+**Discussion.** The nonempty-child hypothesis is used for the bounded
+range, not for integrality or the rotated-prefix rejection.
+If $K_m=0$, then $M_m=S_+(I(L))$ rather than a mass bounded by $E(I(L))$.
+The same formulas give a positive integer $\widehat m<S_+(I(L))/D$
+and the same strict first-period rejection, but the proof above does not
+put it in $[1,m_{\max}(L)]$. No realized empty-child landing outside that
+range is asserted. The parity calculation for terminal oddness alone
+($b=1$) yields only $(y_m^+-x_0)/4\in\tfrac12\mathbb Z$; the integer
+landing multiplier above uses $b\ge2$. Distinct landing trials are not
+asserted to have distinct endpoints or distinct failed multipliers.
+
+The rational extension does not put the entire parent orbit into a single
+translated integer lattice. The landing-to-failure implication is therefore
+not an obstruction unique to the full-zero branch.
+
+## RR-R29. Exposure And Root-Loss Constraints From Edit Packing
+
+**Bound Result.** **Status: Proved.** Retain (RR-C.1)–(RR-C.6). For
+$0\ne L\in\mathcal L_{u,z}$ define the following quantities locally:
+
+```math
+\begin{gathered}
+x_L=\rho(w(L))/D,\qquad
+\operatorname{RootLoss}(L)
+:=m_{\mathrm{mech}}-x_L
+=\frac{4S_+(I(L))}{D}
+=\frac{\Delta_{\mathrm{mech}}^{\mathrm{root}}(L)}D,\\
+r:=\min\{t:L_t>0\},\qquad
+s:=\operatorname{FirstShift}(L),\qquad
+\sigma:=\sigma(L),\\
+\ell_0:=\min\{\ell\in\mathbb Z_{\ge1}:2^\ell\ge2m_{\mathrm{mech}}\}.
+\tag{RR-R29.1}
+\end{gathered}
+```
+
+Import $\operatorname{EditEnt}$ and zero-height packing from
+[DX-R18.1, .3–.4](../../../direct-exclusion/preimage-cover/results/DX-factor-results.md#dx-r18--mechanical-edit-incidence-packing); its polynomial calibration `DX-R18.7` is used
+only for (RR-R29.9). All cap operators below are local to this result.
+
+For every such nonzero legal profile,
+
+```math
+\begin{gathered}
+L_r=1,\quad a_{r-1}=1,\quad s=r+U_r-1,\quad
+\sigma\le u-r,\quad
+\operatorname{rise}(L)\le\min\{\sigma,z-U_r\},\\
+\operatorname{RootLoss}(L)>
+\max\left\{
+\frac{\sigma}{12(\Lambda_{n,u}-1)},
+\frac{\operatorname{rise}(L)}{9(\Lambda_{n,u}-1)}
+\right\}.
+\tag{RR-R29.2}
+\end{gathered}
+```
+
+On the exposed domain,
+
+```math
+\begin{gathered}
+E(I(L))\ge D\Longrightarrow\sigma\ge2,\\
+\frac{E(I(L))}{D}>
+\max\left\{
+\frac{\sigma-1}{48(\Lambda_{n,u}-1)},
+\frac{\operatorname{rise}(L)-1}{36(\Lambda_{n,u}-1)}
+\right\}.
+\tag{RR-R29.3}
+\end{gathered}
+```
+
+**Bound Result. Finite exposure and root-loss test.** For $E(I(L))\ge D$
+retain $m_{\max}(L)=\lfloor E(I(L))/D\rfloor$ and put
+
+```math
+\begin{aligned}
+\operatorname{SuppCap}(L)
+&:=\min\left\{
+u-r,\,
+\left\lceil48(\Lambda_{n,u}-1)(m_{\max}(L)+1)\right\rceil,\,
+\left\lceil12(\Lambda_{n,u}-1)\operatorname{RootLoss}(L)\right\rceil-1
+\right\},\\
+\operatorname{RiseCap}(L)
+&:=\min\left\{
+\operatorname{SuppCap}(L),\ z-U_r,\,
+\left\lceil36(\Lambda_{n,u}-1)(m_{\max}(L)+1)\right\rceil,\,
+\left\lceil9(\Lambda_{n,u}-1)\operatorname{RootLoss}(L)\right\rceil-1
+\right\}.
+\tag{RR-R29.4}
+\end{aligned}
+```
+
+Then
+
+```math
+\begin{gathered}
+2\le\sigma\le\operatorname{SuppCap}(L)\le u-r,\qquad
+1\le\operatorname{rise}(L)\le\operatorname{RiseCap}(L),\\
+L\in\mathcal Z_{u,z},\quad 2\ell_0<n\Longrightarrow\\
+u-\operatorname{SuppCap}(L)
+\le(2\ell_0+1)\,
+2^{\ell_0\operatorname{EditEnt}\left(
+\operatorname{RiseCap}(L)/(u-\operatorname{SuppCap}(L))\right)}.
+\tag{RR-R29.5}
+\end{gathered}
+```
+
+A strict reverse packing inequality excludes that legal parent from
+$\mathcal Z_{u,z}$.
+
+**Bound Result. Cheap-prefix first-shift test.** Assume
+
+```math
+1\le m_{\max}(L)<2^{n-2},\qquad
+m_{\max}(L)<2^{s-2},
+```
+
+and define
+
+```math
+\begin{aligned}
+\operatorname{SuppCap}_{\mathrm{head}}(L)
+&:=\min\{u-r,\ \lceil12(\Lambda_{n,u}-1)2^s\rceil\},\\
+\operatorname{RiseCap}_{\mathrm{head}}(L)
+&:=\min\{\operatorname{SuppCap}_{\mathrm{head}}(L),\ z-U_r,
+\ \lceil9(\Lambda_{n,u}-1)2^s\rceil\}.
+\tag{RR-R29.6}
+\end{aligned}
+```
+
+Then
+
+```math
+\begin{gathered}
+\sigma\le\operatorname{SuppCap}_{\mathrm{head}}(L),\qquad
+\operatorname{rise}(L)\le\operatorname{RiseCap}_{\mathrm{head}}(L),\\
+L\in\mathcal Z_{u,z},\quad 2\ell_0<n\Longrightarrow\\
+u-\operatorname{SuppCap}_{\mathrm{head}}(L)
+\le(2\ell_0+1)\,
+2^{\ell_0\operatorname{EditEnt}\left(
+\operatorname{RiseCap}_{\mathrm{head}}(L)/
+(u-\operatorname{SuppCap}_{\mathrm{head}}(L))\right)}.
+\tag{RR-R29.7}
+\end{gathered}
+```
+
+**Bound Result. Uniform asymptotic exclusions.** Define
+
+```math
+\operatorname{EditEnt}(p_\circ)=\frac{10}{143},\qquad
+0<p_\circ<\frac13,\qquad
+\eta_\circ:=\frac{p_\circ}{9+12p_\circ}\in(0,1/39).
+\tag{RR-R29.8}
+```
+
+The entropy equation has a unique solution. Import the CC-R11 estimate,
+under $n\log2-u\log3>0$,
+$D>2^n/(1000n^{13.3})$, as quoted in `RR-R21` and used in `DX-R18.7`.
+For every fixed $0<\eta<\eta_\circ$, there exists
+$\operatorname{RowCutoff}(\eta)$ such that every common row with
+$u\ge\operatorname{RowCutoff}(\eta)$ satisfies
+
+```math
+\begin{gathered}
+L\in\mathcal Z_{u,z}
+\Longrightarrow
+(\Lambda_{n,u}-1)\operatorname{RootLoss}(L)>\eta u,\\
+L\in\mathcal Z_{u,z},\quad E(I(L))\ge D,\quad
+m_{\max}(L)<2^{\operatorname{FirstShift}(L)-2}
+\Longrightarrow
+(\Lambda_{n,u}-1)2^{\operatorname{FirstShift}(L)}>\eta u.
+\tag{RR-R29.9}
+\end{gathered}
+```
+
+No exposure or ER hypothesis is required for the first implication.
+
+**Bound Result. Nonempty arithmetic root fiber.** On every common row,
+without a lower bound on $u$,
+
+```math
+\begin{gathered}
+L\in\mathcal L_{u,z},\quad
+1\le m_{\max}(L)<2^{n-2},\quad
+m_{\max}(L)<2^{s-2},\quad s=\operatorname{FirstShift}(L),\\
+0<\eta<\eta_\circ,\qquad
+(\Lambda_{n,u}-1)2^s\le\eta u\\
+\Longrightarrow\operatorname{RootFib}(L)\ne\varnothing.
+\tag{RR-R29.10}
+\end{gathered}
+```
+
+Here $\operatorname{RootFib}$ is exactly the progression in `RR-R24.6`.
+On the sufficiently large rows of (RR-R29.9), the same hypotheses imply
+$L\notin\mathcal Z_{u,z}$ despite this nonempty arithmetic progression.
+
+**Proof.**
+
+1. Before first support the profile is zero. Legality forces
+   $L_r=1$ and $a_{r-1}=1$; strictly increasing odd positions give
+   $s=r+U_r-1$. A positive height increase is one and ends at a supported
+   phase. Its possible endpoints are $r,\ldots,u-1$, with
+   $a_{t-1}=1$, numbering
+   $U_{u-1}-U_{r-1}=(z-1)-(U_r-1)=z-U_r$.
+   This proves the geometric bounds in (RR-R29.2).
+
+2. Each such increase supplies a distinct first-level ambient minimal
+   cell: its gap lies in $\{1,\ldots,z-1\}$. By `OAC-R19.9` its mass
+   is strictly greater than $3^u/36$. Hence
+   $S_+(I(L))>\operatorname{rise}(L)3^u/36$.
+   Subtracting the lightest minimal cell leaves at least
+   $\operatorname{rise}(L)-1$ such contributions. If there is only one
+   rise, the required exposed inequality is $E>0$. Together with
+   `TRA-S125.1`–`.2` and
+   $\operatorname{RootLoss}(L)=4S_+(I(L))/D$, these prove
+   (RR-R29.2)–(RR-R29.3). A profile supported at a single phase has
+   height one and a singleton ideal, so exposure implies $\sigma\ge2$.
+
+3. The floor identity gives
+   $E(I(L))<(m_{\max}(L)+1)D$. Combining it with (RR-R29.3) and using
+   integer rounding gives the two exposure terms in (RR-R29.4): for
+   example, $\sigma-1<48(\Lambda_{n,u}-1)(m_{\max}(L)+1)$ implies
+   $\sigma\le\lceil48(\Lambda_{n,u}-1)(m_{\max}(L)+1)\rceil$.
+   The strict root-loss bounds round to the displayed
+   ceiling-minus-one terms. Thus the first line of (RR-R29.5) holds.
+   In particular $u-\operatorname{SuppCap}(L)\ge r>0$.
+   On a zero, `DX-R18.4` gives
+
+   ```math
+   u-\sigma\le(2\ell_0+1)
+   2^{\ell_0\operatorname{EditEnt}(\operatorname{rise}(L)/(u-\sigma))}.
+   ```
+
+   Substitute $u-\sigma\ge u-\operatorname{SuppCap}(L)$ and
+   $\operatorname{rise}(L)\le\operatorname{RiseCap}(L)$, using
+   monotonicity of $\operatorname{EditEnt}$, to prove (RR-R29.5).
+   Cheapness gives the integer inequality
+   $m_{\max}(L)+1\le2^{s-2}$. Dropping the root-loss terms proves
+   (RR-R29.6)–(RR-R29.7) in the same way.
+
+4. `DX-R18.7` supplies
+   $\ell_0\le(143/10)\log_2n+O(1)$ uniformly, so $2\ell_0<n$
+   eventually. Suppose along unbounded common rows a cheap zero obeyed
+   $(\Lambda_{n,u}-1)2^s\le\eta u$. Since $s<n$, its cheapness also
+   implies $m_{\max}(L)<2^{n-2}$. The head caps give
+   $\sigma\le12\eta u+1$ and
+   $\operatorname{rise}(L)\le9\eta u+1$. Therefore
+
+   ```math
+   u-\sigma\ge(1-12\eta)u-1,\qquad
+   \limsup\frac{\operatorname{rise}(L)}{u-\sigma}
+   \le\frac{9\eta}{1-12\eta}<p_\circ.
+   ```
+
+   Since $u<n<2u$, the logarithm of the packing bound has left side
+   $\log_2n+O(1)$ and right side at most
+   $[(143/10)\operatorname{EditEnt}(9\eta/(1-12\eta))+o(1)]\log_2n$.
+   The coefficient is strictly below one, a contradiction. This proves
+   the second implication of (RR-R29.9). If instead
+   $(\Lambda_{n,u}-1)\operatorname{RootLoss}(L)\le\eta u$,
+   (RR-R29.2) gives the sharper strict bounds
+   $\sigma<12\eta u$ and $\operatorname{rise}(L)<9\eta u$; the same
+   contradiction proves the first implication. Continuity and strict
+   monotonicity of $\operatorname{EditEnt}$ on $(0,1/3)$ give the unique
+   threshold, and $p_\circ<1/3$ gives $\eta_\circ<1/39$.
+
+5. The mechanical weights obey $\omega_t>3^u/6$ by the calculation
+   in `TRA-S125`, so $m_{\mathrm{mech}}>u/[6(\Lambda_{n,u}-1)]$.
+   Set $h=3+\lfloor\log_2m_{\max}(L)\rfloor$ and
+   $e=\operatorname{ent}(w(0)[0:h])$. Cheapness gives $h\le s$ and
+
+   ```math
+   e+4m_{\max}(L)<2^h+2^s\le2^{s+1}
+   \le\frac{2\eta u}{\Lambda_{n,u}-1}
+   <\frac{u}{6(\Lambda_{n,u}-1)}<m_{\mathrm{mech}}.
+   ```
+
+   The strict comparison uses $\eta<\eta_\circ<1/12$.
+   `RR-R24.7` proves (RR-R29.10).
+
+**Discussion.** These are necessary zero-parent restrictions and exclusions
+when their strict reverse inequalities hold. The nonempty progression in
+(RR-R29.10) supplies no legal realization or integer orbit. Passing the
+packing tests does not assert occupancy of the surviving class, a neutral
+child, or MCC; the full cheap-prefix class is not excluded. No finite
+numerical cutoff is asserted for (RR-R29.9).
+
+## Local Context For RR-R30–RR-R32
+
+Retain the canonical RR common context and the operators of RR-R20, RR-R23, RR-R24, RR-R26 and RR-R28. For these three results only, write
+
+```math
+\begin{gathered}
+L\in\mathcal Z_{u,z},\qquad E(I(L))\ge D,\qquad
+x_0=X_0^{\mathrm{odd}}(L),\qquad
+S_L=S_+(I(L)),\quad E_L=E(I(L)),\\
+2\le b<n,\quad P\in\operatorname{DescPref}_L(b),\qquad
+\operatorname{Gap}_b=2^{b-2},\quad
+\operatorname{MassStep}_b=2^{n-2+b}=2^n\operatorname{Gap}_b.
+\end{gathered}
+\tag{RR-LC.1}
+```
+
+The new operators are local cylinder spacing and mass-defect spacing; neither is a cofactor. Retain $\mathscr C_P,\mathscr O_P,C_P,N_P$ from RR-R26 and set
+
+```math
+\begin{aligned}
+\mathscr A_P&=\{m\in[1,m_{\max}(L)]_{\mathbb Z}:
+  \operatorname{Par}_b(x_0+4m)=P\},& A_P&=|\mathscr A_P|,\\
+\mathscr A_{P,d}&=\{m\in\mathscr A_P:
+  \operatorname{Par}_d(x_0+4m)\in\operatorname{DescPref}_L(d)\},&
+  A_{P,d}&=|\mathscr A_{P,d}|\quad(b\le d\le n-1),\\
+\mathscr F_P&=\{m\in\mathscr A_P:b<\operatorname{FirstBad}_L(m)<n\},&F_P&=|\mathscr F_P|,\\
+\mathscr H_P&=\{m\in\mathscr A_P:x_0+4m\in\mathscr O_P\},&H_P&=|\mathscr H_P|.
+\end{aligned}
+\tag{RR-LC.2}
+```
+
+For a supplied population
+
+```math
+\mathscr M\subseteq\mathscr A_P\cap\operatorname{Surv}_b(L),\qquad
+M_m=\operatorname{RemMass}_L(K_m),\qquad
+\operatorname{NextMult}_L(m)=\frac{T^n(x_0+4m)-x_0}{4},
+\tag{RR-LC.3}
+```
+
+the population may be empty in RR-R30. RR-R31 and RR-R32 require it nonempty. Minimality and the nonempty-child condition are imposed only where stated. In this local context, RR-R23 gives that $\mathscr A_P$ is an interval of consecutive points in one residue class modulo $\operatorname{Gap}_b$.
+
+## RR-R30. Parent Overlap, Late-Prefix Capacity And Exact Vacancy
+
+**Bound Result. Status: Proved.** For $b\le d\le n-1$,
+
+```math
+\begin{gathered}
+A_{P,d}=\sum_{\substack{V\in\operatorname{DescPref}_L(d)\\V[0:b]=P}}
+\#\bigl([1,m_{\max}(L)]_{\mathbb Z}\cap
+(\operatorname{MultRes}_{L,d}(V)+2^{d-2}\mathbb Z)\bigr),\\
+\mathscr F_P=\mathscr A_P\setminus\mathscr A_{P,n-1},\qquad
+F_P=A_P-A_{P,n-1},\qquad
+\mathscr H_P\subseteq\mathscr F_P,\\
+A_P+N_P-H_P\le C_P,\qquad
+\boxed{N_P+A_{P,n-1}\le C_P.}
+\end{gathered}
+\tag{RR-R30.1}
+```
+
+Define
+
+```math
+\operatorname{OuterVac}_P=
+\#\bigl(\mathscr C_P\setminus
+(\mathscr O_P\cup\{x_0+4m:m\in\mathscr A_P\})\bigr).
+```
+
+Then every supplied population in (RR-LC.3) obeys
+
+```math
+\begin{gathered}
+\boxed{C_P-N_P-|\mathscr M|
+=A_P-|\mathscr M|-H_P+\operatorname{OuterVac}_P,}\\
+A_P-|\mathscr M|-H_P\ge0,\qquad\operatorname{OuterVac}_P\ge0,\\
+N_P+|\mathscr M|=C_P\Longrightarrow
+\left\{\begin{aligned}
+\mathscr A_P\setminus\mathscr M&=\mathscr H_P=\mathscr F_P,\\
+\mathscr A_{P,n-1}&=\mathscr M,\qquad\operatorname{OuterVac}_P=0.
+\end{aligned}\right.
+\end{gathered}
+\tag{RR-R30.2}
+```
+
+**Bound Result. Depth-sensitive capacity.** Put
+```math
+N^{\mathrm{bad}}_{P,d}
+=\#\{X\in\mathscr O_P:\operatorname{Par}_d(X)\notin\operatorname{DescPref}_L(d)\}.
+```
+Then
+```math
+\begin{gathered}
+N^{\mathrm{bad}}_{P,d}+A_{P,d}\le C_P,\\
+N^{\mathrm{bad}}_{P,d}\ge
+\#\{j:n-d\le j<n,\ X_j^{\mathrm{ph}}(w(L))\in\mathscr O_P\}.
+\end{gathered}
+\tag{RR-R30.3}
+```
+
+**Derivation.**
+
+1. RR-R23's disjoint prefix progressions give the population formula. A legal prefix extends only through legal earlier prefixes; thus failure before depth $n$ is equivalent to failure by depth $n-1$.
+2. If $x_0+4m=X_j^{\mathrm{ph}}$ with $m\in\mathscr H_P$, then $j\ne0$. Canonical legality and coprimality give
+   ```math
+   n|w(L)[0:j]|_1-uj>0,
+   \quad n|w(L)[j:n]|_1-u(n-j)<0.
+   ```
+   The parent suffix therefore violates the lower barrier by depth $n-j<n$. Its first $b$ bits are legal, so its first failure is after $b$. This proves $\mathscr H_P\subseteq\mathscr F_P$, by the same ballot argument used in RR-R28.
+3. Every bounded start is in $\mathscr C_P$: $x_0<x_0+4m\le x_0+4m_{\max}<x_0+4S_L/D=m_{\mathrm{mech}}$. Their overlap with the parent inventory has exactly $H_P$ elements. Inclusion–exclusion and $H_P\le A_P-A_{P,n-1}$ prove (RR-R30.1).
+4. RR-R26 makes survivor starts disjoint from all parent states; the empty population is trivial. Partition the cylinder into parent states, other bounded starts, and outer vacancies to obtain (RR-R30.2). Under saturation both nonnegative terms vanish, and
+   $\mathscr H_P\subseteq\mathscr F_P\subseteq\mathscr A_P\setminus\mathscr M$ yields the exact identities.
+5. Parent states failing by depth $d$ cannot equal bounded starts passing that depth, proving the first line of (RR-R30.3). A parent phase $j\ge n-d$ fails by $n-j\le d$, proving the second.
+
+**Discussion.** No survivor occupancy, saturation, or capacity violation is asserted. The exact joint counting is a corollary of RR-R23/R26 and RR-R28's ballot argument; it is not a new parity-coding principle.
+
+## RR-R31. Adjacent Successors And The Unique External Double Fiber
+
+**Bound Result. Status: Proved conditional on the stated population and mass regime.** Add
+
+```math
+\{J\in\mathcal Z_{u,z}:J\le L\}=\{L\},\quad
+\varnothing\ne\mathscr M\subseteq\mathscr A_P\cap\operatorname{Surv}_b(L),\quad
+K_m\ne0\ (m\in\mathscr M),\quad
+E_L<2\operatorname{MassStep}_b.
+\tag{RR-R31.1}
+```
+
+Then
+
+```math
+\begin{gathered}
+\operatorname{NextMult}_L(m)=\frac{3^um+M_m}{2^n}\in\mathscr A_P,\\
+\operatorname{NextMult}_L(m)\in\{m-\operatorname{Gap}_b,m+\operatorname{Gap}_b\},\\
+\operatorname{NextMult}_L(m)=m+\operatorname{Gap}_b
+\Longrightarrow M_m=Dm+\operatorname{MassStep}_b,\quad Dm\le E_L-\operatorname{MassStep}_b,\\
+\operatorname{NextMult}_L(m)=m-\operatorname{Gap}_b
+\Longrightarrow M_m=Dm-\operatorname{MassStep}_b,\quad Dm\ge\operatorname{MassStep}_b.
+\end{gathered}
+\tag{RR-R31.2}
+```
+
+Every upward source is strictly less than every downward source. Every endpoint fiber has at most two elements. A double fiber at $\widehat m$ has precisely
+
+```math
+\begin{gathered}
+\widehat m-\operatorname{Gap}_b,\ \widehat m+\operatorname{Gap}_b\in\mathscr M,\\
+M_{\widehat m-\operatorname{Gap}_b}=D\widehat m+3^u\operatorname{Gap}_b,\qquad
+M_{\widehat m+\operatorname{Gap}_b}=D\widehat m-3^u\operatorname{Gap}_b,\\
+\operatorname{MassSpan}_L(\mathscr M)\ge2\cdot3^u\operatorname{Gap}_b.
+\end{gathered}
+\tag{RR-R31.3}
+```
+
+Among endpoints in $\mathscr A_P\setminus\mathscr M$, at most one fiber is double. In particular,
+
+```math
+\operatorname{MassSpan}_L(\mathscr M)<2\cdot3^u\operatorname{Gap}_b
+\Longrightarrow\operatorname{NextMult}_L|_{\mathscr M}\text{ is injective}.
+\tag{RR-R31.4}
+```
+
+**Bound Result. Landing capacity.** Put
+
+```math
+\mathscr M_{\mathrm{hit}}=\{m\in\mathscr M:T^n(x_0+4m)\in\mathscr O_P\},\qquad
+\mathscr T_{\mathrm{hit}}=\{\operatorname{NextMult}_L(m):m\in\mathscr M_{\mathrm{hit}}\}.
+```
+
+There is $\epsilon_{\mathrm{hit}}\in\{0,1\}$ such that
+
+```math
+\begin{gathered}
+\mathscr T_{\mathrm{hit}}\subseteq\mathscr H_P\subseteq\mathscr F_P,\qquad
+|\mathscr T_{\mathrm{hit}}|=|\mathscr M_{\mathrm{hit}}|-\epsilon_{\mathrm{hit}}\le H_P\le F_P,\\
+A_{P,n-1}+|\mathscr M_{\mathrm{hit}}|-\epsilon_{\mathrm{hit}}\le A_P,\\
+\operatorname{MassSpan}_L(\mathscr M)<2\cdot3^u\operatorname{Gap}_b
+\Longrightarrow\epsilon_{\mathrm{hit}}=0.
+\end{gathered}
+\tag{RR-R31.5}
+```
+
+**Bound Result. Row-only collision exclusion.** Under the same population hypotheses,
+
+```math
+u\Lambda_{n,u}\le3\cdot2^{b+1}
+\Longrightarrow
+\operatorname{MassSpan}_L(\mathscr M)<2\cdot3^u\operatorname{Gap}_b
+<(2^n+3^u)\operatorname{Gap}_b.
+\tag{RR-R31.6}
+```
+
+The displayed row condition also implies $E_L<2\operatorname{MassStep}_b$, so it can replace that condition in (RR-R31.1). For the local choice $B=\operatorname{CloseBits}(u)\ge3$, $b=B-1$,
+
+```math
+\begin{gathered}
+S_L<2\operatorname{MassStep}_b,\\
+\Lambda_{n,u}-1\le1/u,\quad u<3\cdot2^B
+\Longrightarrow\text{the conclusion of (RR-R31.6).}
+\end{gathered}
+\tag{RR-R31.7}
+```
+
+The sufficient implication in the second line does not cover $u=3\cdot2^B$.
+
+**Bound Result. Separate empty-child exception.** For any bounded $m\in\mathscr A_P\cap\operatorname{Surv}_b(L)$ with $K_m=0$, assume $S_L<2\operatorname{MassStep}_b$, and put $\delta_L=S_L-E_L>0$. Then
+
+```math
+\begin{gathered}
+S_L=Dm+\operatorname{MassStep}_b,\quad
+\operatorname{NextMult}_L(m)=m+\operatorname{Gap}_b,\\
+\text{at most one such empty-child source exists},\\
+\operatorname{NextMult}_L(m)\le m_{\max}(L)
+\iff\delta_L\le3^u\operatorname{Gap}_b.
+\end{gathered}
+\tag{RR-R31.8}
+```
+
+If the endpoint is outside the bounded range, it is the immediately following cylinder point. This statement does not require minimality. It does not license dropping the empty-child source while retaining saturation.
+
+**Bound Result. Observation costs.** Retain (RR-R31.1), additionally $m_{\max}(L)<2^{n-2}$, and use exactly RR-R24's zero observation model. Define
+
+```math
+\operatorname{HitLeaf}_L(\mathscr M)
+=\#\{\operatorname{Par}_{\operatorname{FirstBad}_L(\widehat m)}(x_0+4\widehat m):
+\widehat m\in\mathscr T_{\mathrm{hit}}\}.
+```
+
+Every complete zero-model tree $\mathscr T$ satisfies
+
+```math
+\begin{gathered}
+\operatorname{QueryCost}(\mathscr T)
+\ge\sum_{d=2}^{\operatorname{HeadDepth}(L)}\operatorname{PrefCnt}_L(d)
++(b+1)|\mathscr M|,\\
+\operatorname{LeafCost}(\mathscr T)\ge|\mathscr M|+\operatorname{HitLeaf}_L(\mathscr M).
+\end{gathered}
+\tag{RR-R31.9}
+```
+
+**Derivation.**
+
+1. Terminal matching gives $\operatorname{NextMult}_L(m)\in\mathbb Z$ and its congruence to $m$ modulo $\operatorname{Gap}_b$. The affine formula in (RR-R31.2) is RR-R26. For nonempty children, $0\le M_m\le E_L$; its convex form with coefficients $3^u/2^n$ and $D/2^n$ gives a positive value at most $E_L/D$, hence an integer in $[1,m_{\max}(L)]$. This is RR-R28's boundedness argument without the unused landing assumption.
+2. The defect $M_m-Dm=2^n(\operatorname{NextMult}_L(m)-m)$ is a multiple of $\operatorname{MassStep}_b$, of magnitude strictly below twice that spacing. A zero defect gives a proper nonempty full-zero child, contradicting minimality. The two remaining cases give (RR-R31.2). The upward-source bound is strictly below the downward-source bound because $E_L<2\operatorname{MassStep}_b$.
+3. A common endpoint can only have sources one step to either side; substitution gives (RR-R31.3). If two distinct external endpoints were both double, order their values $\widehat m<\widehat m'$. The upward source $\widehat m'-\operatorname{Gap}_b$ precedes the downward source $\widehat m+\operatorname{Gap}_b$, so their endpoint difference is a positive multiple of $\operatorname{Gap}_b$ less than twice that spacing. It is exactly one spacing, making both endpoints source indices, a contradiction. A span below the exact double-fiber span excludes all collisions, proving (RR-R31.4).
+4. RR-R26 makes parent landings external; RR-R28 and RR-R30 put their targets in $\mathscr H_P\subseteq\mathscr F_P$. The unique possible double fiber gives (RR-R31.5).
+5. RR-R21.1 gives
+   ```math
+   \operatorname{MassSpan}_L(\mathscr M)\le E_L<S_L<\frac u3\,2^{n-2}.
+   ```
+   The row condition in (RR-R31.6) is exactly $(u/3)2^{n-2}\le2\cdot3^u\operatorname{Gap}_b$. The latter is strictly less than both $(2^n+3^u)\operatorname{Gap}_b$ and $2\operatorname{MassStep}_b$. For $b=B-1$, $2^B\ge u/3$ yields the first line of (RR-R31.7). Under its second-line hypotheses, $u\Lambda\le u+1\le3\cdot2^B$, proving the claim.
+6. For an empty child, $M_m=S_L>E_L\ge Dm$. Its positive defect is a multiple of $\operatorname{MassStep}_b$ strictly below twice that value, so it equals one spacing. This uniquely determines $m$. Also
+   $D\operatorname{NextMult}_L(m)=S_L-3^u\operatorname{Gap}_b$; comparison with $E_L$ proves (RR-R31.8).
+7. Equal masses for distinct sources in (RR-R31.2) would imply $D\mid2\operatorname{MassStep}_b$, impossible for odd $D>1$. Thus their children, and first full words, are distinct. Their returns differ from their starts by exactly $\pm2^b$, so they match for exactly $b$ bits and first disagree at return bit $b$. In RR-R24's model each requires distinct occupied query nodes at depths $n,\ldots,n+b$. The imported head nodes have depth less than $n$ under the stated multiplier bound. Their rejecting leaves are distinct and lie beyond the first word; the distinct first-failure prefixes of landed targets lie before depth $n$ and cannot be prefixes of any legal source word. This proves (RR-R31.9).
+
+**Discussion.** The generic collision estimate $1+\lfloor\operatorname{MassSpan}/(3^u\operatorname{Gap}_b)\rfloor$ is the interval-width principle of DX-R9. The extra conclusion here uses adjacent displacement and the direction ordering. All equations concern actual endpoints; DX-R8's free-quotient condition is not silently assumed. Observation costs retain RR-R24's uncontracted next-bit trees and do not bound unrestricted proof complexity. No nonempty population is supplied by these statements.
+
+## RR-R32. Run Incidence, Forced Double Landing And A Scoped Counting Limit
+
+**Bound Result. Status: Proved conditional on the stated population and span.** Retain (RR-R31.1). Let $\operatorname{RunCnt}_b(\mathscr M)$ count its maximal $\operatorname{Gap}_b$-consecutive runs. If
+
+```math
+\operatorname{MassSpan}_L(\mathscr M)<(2^n+3^u)\operatorname{Gap}_b,
+\tag{RR-R32.1}
+```
+
+each run has one direction and exactly one endpoint outside $\mathscr M$. For some $\epsilon_{\mathrm{out}}\in\{0,1\}$,
+
+```math
+\operatorname{RunCnt}_b(\mathscr M)-\epsilon_{\mathrm{out}}
+\le A_P-|\mathscr M|.
+\tag{RR-R32.2}
+```
+
+If $\operatorname{RunCnt}_b(\mathscr M)=A_P-|\mathscr M|+1$, then every missing candidate is an exit target, precisely one exit target is double, and
+
+```math
+2\cdot3^u\operatorname{Gap}_b
+\le\operatorname{MassSpan}_L(\mathscr M)
+<(2^n+3^u)\operatorname{Gap}_b.
+\tag{RR-R32.3}
+```
+
+**Bound Result. Saturated incidence and its exclusion.** If additionally $N_P+|\mathscr M|=C_P$, the missing candidates are exactly $\mathscr H_P=\mathscr F_P$. Hence
+
+```math
+\operatorname{RunCnt}_b(\mathscr M)=H_P+1
+\Longrightarrow
+\begin{cases}
+\text{every failed candidate is a parent landing target},\\
+\text{exactly one has two incoming landing sources},\\
+\text{every other failed candidate has one incoming landing source}.
+\end{cases}
+\tag{RR-R32.4}
+```
+
+The equality premise is equivalent to all missing candidates being isolated and both ends of $\mathscr A_P$ belonging to $\mathscr M$. For the unique double target $\widehat m$, (RR-R31.3) holds, and its parent phase obeys
+
+```math
+b<\operatorname{FirstBad}_L(\widehat m)\le n-j<n,\qquad1\le j<n-b.
+\tag{RR-R32.5}
+```
+
+If instead the collision-exclusion condition (RR-R31.4) holds, then
+
+```math
+\begin{gathered}
+\operatorname{RunCnt}_b(\mathscr M)\le A_P-|\mathscr M|,\\
+N_P+|\mathscr M|=C_P
+\Longrightarrow\operatorname{RunCnt}_b(\mathscr M)\le H_P.
+\end{gathered}
+\tag{RR-R32.6}
+```
+
+In particular, RR-R31.6 or RR-R31.7's sufficient near-critical condition excludes the saturated pattern in (RR-R32.4), conditional on the supplied nonempty, nonempty-child population.
+
+**Derivation.**
+
+1. All upward sources precede all downward sources by RR-R31. A mixed-direction consecutive run would contain adjacent sources moving toward one another. Their masses differ by
+   ```math
+   2\operatorname{MassStep}_b-D\operatorname{Gap}_b
+   =(2^n+3^u)\operatorname{Gap}_b,
+   ```
+   contradicting (RR-R32.1). Each uniform run has one exit; all other edges stay within that run. Bounded successor membership puts every exit at a missing candidate.
+2. RR-R31 permits at most one double external endpoint. Thus the number of distinct exits is $\operatorname{RunCnt}_b-\epsilon_{\mathrm{out}}$. Every subset of a finite arithmetic progression satisfies $\operatorname{RunCnt}_b\le A_P-|\mathscr M|+1$. At equality, (RR-R32.2) forces one double exit and use of every missing candidate; RR-R31.3 gives its mass span. Equality in the elementary run bound has exactly the stated isolated-interior-gap form.
+3. RR-R30 identifies all missing candidates with failed parent states under saturation. Their exit multiplicities therefore become landing multiplicities, and RR-R28 gives (RR-R32.5). When collisions are excluded, the exits are distinct, proving (RR-R32.6). The smaller span also implies (RR-R32.1).
+
+### Scoped affine counting family
+
+**Bound Result. Status: Proved in the following relaxation, not as an orbit realization.** Retain a positive coprime row with $3^u>D$, and choose $3\le b<n$. The relaxation retains one candidate cylinder, source/parent/failure labels, nonnegative integral mass labels, their exposure bounds, the affine endpoint equation, matching congruence, one-step direction rules, and the displayed cylinder inventory/span inequalities. It does not require actual legal children, the full descendant-prefix language, actual parity trajectories, a realized rejection tree, or the actual mechanical root ceiling.
+
+Define only within this construction
+
+```math
+\begin{gathered}
+h_*=\left\lfloor\frac{3^u}{D}\right\rfloor+1,\quad
+t_*=Dh_*-3^u,\qquad1\le t_*\le D-1,\\
+E^*=\operatorname{Gap}_b(Dh_*+3^u),\quad
+S^*=E^*+1,\quad m_{\max}^*=\lfloor E^*/D\rfloor,\\
+\mathscr A_P^*=\{i\operatorname{Gap}_b:1\le i\le2h_*-1\},\qquad
+\mathscr H_P^*=\mathscr F_P^*=\{h_*\operatorname{Gap}_b\},\qquad
+\mathscr M^*=\mathscr A_P^*\setminus\mathscr H_P^*,\\
+\operatorname{NextMult}^*(i\operatorname{Gap}_b)=
+\begin{cases}(i+1)\operatorname{Gap}_b,&i<h_*,\\
+(i-1)\operatorname{Gap}_b,&i>h_*,\end{cases}\\
+M^*_{i\operatorname{Gap}_b}=
+\begin{cases}\operatorname{Gap}_b(Di+2^n),&i<h_*,\\
+\operatorname{Gap}_b(Di-2^n),&i>h_*.
+\end{cases}
+\end{gathered}
+\tag{RR-R32.7}
+```
+
+Then
+
+```math
+\begin{gathered}
+2^n\operatorname{NextMult}^*(m)=3^um+M_m^*,\qquad
+0<\min M_m^*=\operatorname{Gap}_b t_*,\quad\max M_m^*=E^*,\\
+\max M_m^*-\min M_m^*=2\cdot3^u\operatorname{Gap}_b,\qquad
+S^*<(2^n+3^u)\operatorname{Gap}_b<2\operatorname{MassStep}_b,\\
+C_P^*=2h_*-1,\quad N_P^*=1,\quad |\mathscr M^*|=2h_*-2,\quad
+\operatorname{RunCnt}_b(\mathscr M^*)=2.
+\end{gathered}
+\tag{RR-R32.8}
+```
+
+The inventory is saturated, its two source runs exit at the single failed parent slot, and every other endpoint is a source start. Along upper-convergent rows with $3^u/D\to\infty$, fixed admissible $b$ gives
+
+```math
+|\mathscr M^*|\longrightarrow\infty,\qquad F_P^*=1.
+\tag{RR-R32.9}
+```
+
+Thus these retained observations alone do not bound the total source population by any row-independent function of the failed-slot count. They do not contradict the landing-source bound (RR-R31.5): only two sources in this family land on the parent slot.
+
+**Derivation and scope.** Coprimality gives $D\nmid3^u$, proving the bounds on $t_*$. Substitution gives the affine identity and the two extreme masses. Since $\operatorname{Gap}_b\ge2$,
+```math
+\operatorname{Gap}_b(D-t_*)>1,
+\quad
+(2h_*-1)\operatorname{Gap}_b<E^*/D<S^*/D<2h_*\operatorname{Gap}_b.
+```
+For any positive integral formal root $x_*\equiv3\pmod4$, the interval $(x_*,x_*+4S^*/D)$ in the cylinder $x_*+4\operatorname{Gap}_b\mathbb Z$ therefore has exactly the displayed slots. This formal upper boundary is not asserted to equal the row's actual $m_{\mathrm{mech}}$.
+
+The model does not automatically retain RR-R21's row-only mass ceiling. More precisely,
+
+```math
+\begin{gathered}
+u\Lambda_{n,u}\le3\cdot2^{b+1}
+\Longrightarrow S^*>2\cdot3^u\operatorname{Gap}_b
+\ge\frac u3\,2^{n-2},\\
+u\ge24\operatorname{Gap}_b
+\Longrightarrow S^*<2\operatorname{MassStep}_b
+\le\frac u3\,2^{n-2}.
+\end{gathered}
+\tag{RR-R32.10}
+```
+
+It is therefore excluded by that ceiling in RR-R31.6's parameter regime, while a fixed-depth family on sufficiently large rows can satisfy the ceiling. The family does not establish sharpness uniformly at $b=\operatorname{CloseBits}(u)-1$, and supplies neither a rational trajectory realization nor a full zero.
+
+**Discussion.** Without collision exclusion, (RR-R32.2) reduces to the elementary run bound. Saturation changes the interpretation of its exceptional target to a parent landing; it does not remove the exception. The incidence conclusions leave survivor occupancy, saturation, the empty-child case, and transition-compatible realization as separate hypotheses or obligations. No universal descent implication is obtained.
+
+## RR-R33. Finite Support-To-Mass Gate And Cheap-Head Exclusion
+
+**Bound Result.** **Status: Proved under the displayed row gate.** Retain
+(RR-C.1)–(RR-C.6) and assume
+
+```math
+u\ge2^{37},\qquad
+0<\Lambda_{n,u}-1\le2^{-40},\qquad
+m_{\mathrm{mech}}<2^{75},\qquad 152<n.
+\tag{RR-R33.1}
+```
+
+Use $\operatorname{RootLoss}(L)=m_{\mathrm{mech}}-x_L$ from (RR-R29.1)
+and $m_{\max}(L)=\lfloor E(I(L))/D\rfloor$. Every full zero satisfies
+
+```math
+L\in\mathcal Z_{u,z}
+\Longrightarrow
+\sigma(L)\ge\left\lceil\frac u{49}\right\rceil-1
+>12\,2^{27}.
+\tag{RR-R33.2}
+```
+
+Consequently,
+
+```math
+L\in\mathcal Z_{u,z}
+\Longrightarrow
+\begin{cases}
+\operatorname{RootLoss}(L)>2^{67},\\
+E(I(L))/D>2^{65},\\
+E(I(L))\ge D,\quad m_{\max}(L)\ge2^{65}.
+\end{cases}
+\tag{RR-R33.3}
+```
+
+In particular,
+
+```math
+L\in\mathcal Z_{u,z},\quad
+m_{\max}(L)<2^{\operatorname{FirstShift}(L)-2}
+\Longrightarrow\operatorname{FirstShift}(L)\ge68.
+\tag{RR-R33.4}
+```
+
+**Bound Result.** **Status: Computer-assisted proved under (RR-R33.1).**
+The row gate implies the complete TRA-HC domain. Import the exact head certificate
+[TRA-S127.6](../../../shared-research/tractable-row-atlas/results/tra-head-closure-results.md#tra-s127--exclusion-of-the-adjacent-mechanical-head-downset).
+Then
+
+```math
+\begin{gathered}
+L\in\mathcal Z_{u,z}
+\Longrightarrow
+\operatorname{FirstShift}(L)\le67,\qquad
+m_{\max}(L)\ge2^{\operatorname{FirstShift}(L)-2},\\
+\mathcal Z_{u,z}\cap
+\{L:m_{\max}(L)<2^{\operatorname{FirstShift}(L)-2}\}
+=\varnothing.
+\tag{RR-R33.5}
+\end{gathered}
+```
+
+**Proof.**
+
+1. The imported mechanical coprimality gives
+   $\gcd(D,\rho(w(0)))=1$. Since $D>1$, every full zero is nonzero.
+   Also $3^{12}>2^{19}$ and $D>0$ imply $n/u>19/12$. Thus $k=48<u$
+   satisfies
+   $\lfloor48n/u\rfloor\ge76$ and
+   $2^{\lfloor48n/u\rfloor}\ge2^{76}>2m_{\mathrm{mech}}$.
+   For the other slope endpoint, the exact integer inequality
+   $(2^{65}-3^{41})2^{40}>3^{41}$ gives
+   $2^{65}/3^{41}>1+2^{-40}$. If $n/u\ge65/41$, then $u\ge41$ gives
+   $\Lambda_{n,u}\ge(2^{65}/3^{41})^{u/41}\ge2^{65}/3^{41}$,
+   contradicting (RR-R33.1). Hence the row gate implies the strict TRA-HC
+   strip; all its other hypotheses are already present.
+2. Apply the existing clean-window bound
+   [TRA-S124.1](../../../shared-research/tractable-row-atlas/results/tra-mcc-results.md#tra-s124--global-clean-window-packing):
+   $\sigma(L)\ge\lceil u/49\rceil-1$.
+   Since $u\ge1024\,2^{27}$ and $436\,2^{27}>49$,
+   $u/49-1>12\,2^{27}$. This proves (RR-R33.2); integrality gives
+   $\sigma(L)-1\ge12\,2^{27}$.
+3. The support-to-mass bounds
+   [TRA-S125.1–.2](../../../shared-research/tractable-row-atlas/results/tra-mcc-results.md#tra-s125--support-forced-exposure-no-wrap-rejection-and-rung)
+   therefore yield
+
+   ```math
+   \begin{aligned}
+   \operatorname{RootLoss}(L)
+   &>\frac{\sigma(L)}{12(\Lambda_{n,u}-1)}
+   >\frac{2^{27}}{\Lambda_{n,u}-1}\ge2^{67},\\
+   \frac{E(I(L))}{D}
+   &>\frac{\sigma(L)-1}{48(\Lambda_{n,u}-1)}
+   \ge\frac{2^{27}}{4(\Lambda_{n,u}-1)}\ge2^{65}.
+   \end{aligned}
+   ```
+
+   Taking the floor proves (RR-R33.3). Strict cheapness then forces
+   $2^{\operatorname{FirstShift}(L)-2}>2^{65}$; the shift is integral,
+   proving (RR-R33.4).
+4. On TRA-HC, S127.6 gives the contrary upper bound
+   $\operatorname{FirstShift}(L)\le67$. This proves (RR-R33.5).
+
+**Bound Result.** **Frontier application — Status: Computer-assisted proved.**
+On the displayed row,
+
+```math
+\begin{gathered}
+(n,u,z)=(217976794617,137528045312,80448749305),\\
+0<\Lambda_{n,u}-1<\frac{1036079}{2^{60}}<2^{-40}.
+\tag{RR-R33.6}
+\end{gathered}
+```
+
+The imported mechanical ceiling is $m_{\mathrm{mech}}<2^{75}$, and this
+row satisfies the complete TRA-HC context. Thus (RR-R33.2)–(RR-R33.5)
+hold on this row.
+
+**Proof.** The finite rational logarithmic certificate proves (RR-R33.6).
+The second strict comparison is the integer inequality $1036079<2^{20}$.
+The displayed $u$ is at least $2^{37}$ and $n>152$; the remaining row
+hypotheses and mechanical ceiling are the imported TRA-HC frontier
+specialization. Apply the preceding implications.
+
+**Compute Support.** On the row in (RR-R33.6), the
+[fixed-row gate certificate](../../proofs/DC-entropy-gate.md) proves the
+displayed logarithmic bound. The TRA-HC head restriction used in
+(RR-R33.5) is certified by
+[TRA-S127](../../../shared-research/tractable-row-atlas/proofs/TRA-pinned-head-certificate.md).
+
+**Discussion.** This is a finite calibration of existing TRA-S124–S125,
+combined with the new S127 head restriction. It introduces no new packing
+mechanism. Exposure is proved throughout (RR-R33.1)'s gated population,
+not outside it. Neither the remaining non-cheap zeros nor MCC are settled;
+no minimum-state rooting or general convergence premise is used.
+
 ## Open Boundary
 
 The displayed intersection characterizes a proposed proper zero descendant;
 it does not force one. No exposure-to-intersection implication, response-atom
 classification, or second-zero-to-comparable-pair theorem is established.
 The response-box criteria supply finite interval decisions only when their
-stated tests fire; no uniform precision or nonreconstruction guarantee follows.
+stated tests fire. Logarithmic terminal parity agreement forces a bounded
+survivor to close, but no initial occupancy or lift-persistence theorem is
+established. The joint inventory requires a supplied survivor population;
+saturation and absence of parent landings remain additional hypotheses.
+The sharp observation costs apply only to the stated next-bit models.
+No unrestricted reconstruction or nonreconstruction guarantee follows.
 
 ## Source Map
 
@@ -939,3 +3896,24 @@ stated tests fire; no uniform precision or nonreconstruction guarantee follows.
 | `RR-R10` | `RR-R1`–`RR-R2`, `RR-R9`; attained response boxes and an exact unique-integral-candidate test on legal child intervals |
 | `RR-R11` | `RR-R1`–`RR-R2`, `RR-R10`, (RR-C.3); positive removed-cell response weights, exact progression-miss interpretation, and common full-$D$ obstruction |
 | `RR-R12` | `RR-R9`–`RR-R11`; exact two-child counterexample to coarse root-box dominance, also rejected by a finer scalar mass-lattice test |
+| `RR-R13` | Direct clipped-height numerator calculation; `RR-R2`, imported `SDP-R18j`; zero-parent checksum versus general same-phase test |
+| `RR-R14` | `OAC-R3`, `RWZ-R6`, `RR-R2`, `RR-R6`; temporal edge translation and anchored strict depth bound |
+| `RR-R15` | `RR-R3` valuation/recovery and noncyclic weighted telescoping; endpoint integrality plus an independent narrow corridor |
+| `RR-R16` | Direct signed profile and two-component filter factorization; explicit local override of $D>1$ |
+| `RR-R17` | [TRA](../../../shared-research/tractable-row-atlas/results/tra-mcc-results.md), `TRA-S125.1`; [SDP](../../signed-descent-polygon/results/signed-descent-polygon-results.md), `SDP-R18l.2`; support and exposure obstruct global mass corridors |
+| `RR-R18` | `RR-R3`, `RR-R15`, positive integer parent and parity coding; unanchored legality, ordinary-prefix equivalence and parity-refined defect lattices |
+| `RR-R19` | Legal bridge inequalities and `RR-R18`; prefix completion extrema, four/eight-column widths and conditional closing |
+| `RR-R20` | `RR-R18`, rational parity coding; exact disjoint bounded survivor spectrum and same-child lift limitation |
+| `RR-R21` | `RR-R18`, `RR-R20`, mechanical weight ceiling; logarithmic closing and exact neutral-multiplier stabilization; only the large-row multiplier bound invokes [CC-R11](../../../../cycle-bounds/cycle-bounds-results.md) |
+| `RR-R22` | `RR-R18`–`RR-R20`, exact prefix telescoping and binary valuation; globally constrained four-column target, unique tail decoder, and conditional first-cap obstruction without an occupancy assertion |
+| `RR-R23` | (RR-C.2), legal one-position dictionary and rational parity coding; `DX-R5` interval occupancy and `DX-R6` global prefix counting are overlap; exact descendant corridor, bounded trial occupancy and early-bottom population retain the specified parent |
+| `RR-R24` | `RR-R23`, `RR-R18`, `RR-R21`; sharp next-bit observation costs and minimum-cost root fiber; the scalar no-neutral-child threshold is already `RR-R14.3`, and cylinder arithmetic is already `DX-R5` |
+| `RR-R25` | `RR-R24`; `TRA-S98.1`–`.4`, `TRA-S100.1`, `TRA-S101.1`, `TRA-S107.2`; imported cap geometry, logarithmic-form-dependent polynomial root bound, exposure growth and nonzero phase yield actual rational families with optimal logarithmic prefix covers |
+| `RR-R26` | RR-R18–RR-R21; coprime canonical-root uniqueness; disjoint parent/trial-start inventory and conditional source-span cylinder escape or neutral descent |
+| `RR-R27` | RR-R26, full-word affine fixed-point identity, and coordinatewise minimum legality; saturated nonlanding failure forces a least-period noncoprime integer cycle with nonzero reduced minimum core |
+| `RR-R28` | `RR-R18`, `RR-R21`, `RR-R23`, `RR-R26`; nonempty-child landings give bounded multipliers with matching heads but strict first-period rejection; the rational extension has explicit trajectory hypotheses |
+| `RR-R29` | `DX-R18` selected-factor edit packing and zero-height separation; `TRA-S125.1`–`.2`, `OAC-R19.9` and first-support geometry give finite support/rise caps; explicit CC-R11 calibration gives the asymptotic root-loss/cheap-head exclusions; `RR-R24.6`–`.7` locates the latter inside a nonempty arithmetic root fiber |
+| `RR-R30` | `RR-R23` exact prefix progressions, `RR-R26` disjoint survivor starts, and the coprime ballot argument of `RR-R28`; exact overlap/vacancy identities and late-prefix capacity apply before anchored occupancy is supplied |
+| `RR-R31` | `RR-R18`, `RR-R20`, `RR-R21`, `RR-R26`, `RR-R28`, and `RR-R30`; one-step mass quantization and direction ordering give at most one external double fiber, with explicit empty-child scope; row-only collision exclusion is a direct `RR-R21.1` corollary; the cost bound uses exactly `RR-R24`'s observation model; generic endpoint-width overlap is `DX-R8/R9` |
+| `RR-R32` | `RR-R30`–`RR-R31`, the `RR-R26` reversal threshold, and finite arithmetic-progression run counting; saturated isolated failures force the symmetric double landing unless the collision bound excludes them; the unbounded two-chain family is only the explicitly defined affine/capacity relaxation and does not realize a legal parent or orbit |
+| `RR-R33` | `TRA-S124.1` with $k=48$ and `TRA-S125.1`–`.2` give the finite support, root-loss and exposure gate; the gate itself implies TRA-HC, so `TRA-S127.6` excludes the complete cheap-prefix class throughout the gated population; a finite rational logarithmic certificate verifies the displayed frontier row. This is an explicit finite corollary of existing packing and mass bounds, not a new packing theorem |

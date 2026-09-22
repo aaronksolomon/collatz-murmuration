@@ -1,12 +1,15 @@
 # Shared Foundations state packets
 
-Date: 2026-09-15. Status: first foundations draft available for review.
+Date: 2026-09-18. Status: compressed foundations draft available for review.
 
-Theory family: **SP15-SH**. `SP15-SH-01` is a standalone mathematical draft;
-it is not independently reviewed, adopted or current.
+Theory family: **SP15-SH**. `SP15-SH-02` is a standalone compression draft;
+it is not adopted or current. Revision 01 remains the pinned dependency of
+the earlier thrust drafts.
 
-- [SP15-SH-01 draft](../drafts/SP15-SH-01.md): eight modules, 42 tagged exports.
-- [Source and scope provenance](../provenance/SP15-SH-01-provenance.md)
+- [SP15-SH-02 draft](../drafts/SP15-SH-02.md): eight modules, 42 tagged exports.
+- [Compression provenance](../provenance/SP15-SH-02-provenance.md)
+- [Preserved revision 01](../drafts/SP15-SH-01.md)
+- [Original source and scope provenance](../provenance/SP15-SH-01-provenance.md)
 - [Collection intake and crosswalk](../../../state-packets/provenance/SP15-intake.md)
 - [Modular building rules](../../../state-packets/reference/packet-build-rules.md)
 - [Local build brief](../planning/build-brief.md)

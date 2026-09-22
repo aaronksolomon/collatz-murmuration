@@ -1,8 +1,38 @@
-# Modular state-packet building rules
+# Compact theory, packet and prompt building rules
 
-Date: 2026-09-15. Status: accepted modular contract, updated with the user-approved
-foundations/specialized split and foundational-import exception.
+Date: 2026-09-19. Status: accepted modular contract, including the user-approved
+compact-companion production and focused-prompt selection workflow.
 No new theory packet is drafted or declared current by this document.
+
+Maintainer update, 2026-09-21: routine packet production and maintenance are
+retired. The packet-family build/adoption provisions below are historical;
+preserve existing artifacts as scoped transitional sources. Mathematical
+fidelity, declared coverage, prerequisites and independent-review rules remain
+applicable to local compact theory and directly assembled API inputs under the
+[compact standard](../../../compact-theory-standard.md). Do not rebuild this
+collection merely to populate a new compact interface.
+
+## 0. Build compact theory at the source
+
+The production chain is results/proofs → compact companions → packets →
+focused prompts. Use the [compact theory standard](../../../compact-theory-standard.md)
+for companion placement and maintenance. This document supplies the shared
+mathematical compression rules; companions are not a second competing format.
+
+Apply §2's mathematical content boundary, §3's explicit context/import checks,
+§4's lossless accounting, §5's limitation-summary rules, and §8's semantic
+review to the companion's **declared covered statements** as they are produced.
+Preserve source IDs, statuses, domains and all reusable consequences. During
+incremental adoption a companion may cover only named results, without claiming
+whole-file or whole-packet completeness. Packet-family allocation and the
+collection crosswalk remain at the packet level.
+
+Results retain complete proofs and useful mathematical explanation. Companions
+state their minimal precise mathematical interfaces, omitting derivations by
+default. Independent source-to-statement review occurs when those interfaces
+are created or changed. Packet construction then composes reviewed statements,
+resolves shared setup and checks coverage; it does not routinely recompress
+the source proofs. Older sources are converted on demand for an actual handoff.
 
 ## 1. Five composable theory packets
 
@@ -132,11 +162,18 @@ dependency on any thrust or specialized packet. If a cycle appears, include
 the required authoritative prerequisite content in foundations or remove the
 foundational extract; do not split a workspace's primary home to break the cycle.
 
-Default handoff uses whole reviewed packets plus all dependencies. A smaller
-module selection is permitted only with a manifest and a fresh dependency/
-symbol check; it is not an ad hoc excerpt presented as a complete packet.
-Task selection may omit unrelated modules from that handoff, while all their
-results remain accounted for in the maintained five-packet collection.
+Default focused prompts select the pertinent reviewed modules/statements and
+their prerequisites for use, under §10. Attaching whole packets requires a
+task-relevance justification and the same final review. Selective assemblies
+have a provenance manifest and a fresh dependency/symbol check; they are not
+advertised as complete packets. All omitted results remain accounted for in
+the maintained five-packet collection.
+
+Prerequisites for use are the definitions, hypotheses, coordinate maps and
+referenced statements needed to interpret and apply a supplied theorem. Its
+proof-only dependencies are recorded in source provenance; they need not all
+be attached when its statement is already usable. A task auditing or extending
+the proof may require a specifically selected derivation and its dependencies.
 
 ## 4. Lossless result accounting and removal
 
@@ -292,9 +329,10 @@ theory packet or duplicate the Shared Foundations packet's mathematical content.
    packet home for each workspace across all five packets, then map every result
    within that home and record any foundational extracts. Preserve existing source and
    packet identities, including the narrow pilots.
-2. Build each packet additively against the complete inventory. Verify claims
-   found only in work/returns before intake. Resolve shared definitions and
-   dependency ownership before compression.
+2. Compose each packet from reviewed compact companions against the complete
+   inventory. For needed legacy material, produce and review its compact
+   statement first. Verify claims found only in work/returns before intake.
+   Resolve shared definitions and dependency ownership before composition.
 3. Perform claim-by-claim retention, grouping and obsolete-result review. Every
    removal needs evidence under §4; every grouped family passes §5. Check
    incoming theorem dependencies before removing a statement or definition.
@@ -302,10 +340,13 @@ theory packet or duplicate the Shared Foundations packet's mathematical content.
    quantifiers, status, sign/gcd branches, source fidelity, exact import versions,
    unique tags, balanced math, reference resolution and unchanged frozen bytes.
    Mechanically complete IDs are necessary but do not prove semantic coverage.
-5. Review each packet separately, then check the assembled collection for gaps,
+5. Independently review new/changed compact statements against their sources.
+   Review each packet separately, then check the assembled collection for gaps,
    duplicates, incompatible definitions and cyclic imports. Independent review
-   initiated by the user remains a promotion requirement for major rebuilt
-   packets; it need not be one simultaneous review of five large bodies.
+   remains a promotion requirement for major rebuilt packets; it need not be
+   one simultaneous review of five large bodies. Routine companion and prompt
+   reviews are required workflow, not an additional user-permission step.
+   Explicit packet adoption remains governed by step 7.
 6. Individual packets may be adopted after their own scope/import review even
    while other families are unfinished. Declare the **collection** a lossless
    SP14 successor only after every input row and inherited open/evidence
@@ -361,3 +402,61 @@ single-row numerical display, retain qualified local evidence and GC-R6,
 with GC-R6b/R7 supplying uniform bounds and exact height-one placement.
 Other candidates require a separate selection decision; no blanket finite-
 example exclusion is authorized.
+
+This restriction concerns removal from the maintained packet collection.
+Task-specific omission from a focused prompt follows §10 and needs no separate
+theorem-removal decision. Companion compression also follows the formula-first
+rules above within its declared coverage.
+
+## 10. Focused prompt building and review
+
+These rules apply equally to user-submitted and `tnh-gen` prompts. A packet is
+the reusable theory object from which a prompt selects; the prompt is the
+tailored task and its supplied mathematical foundation. Preserve source packets.
+
+1. State the structural question and the adversarial alternatives it should
+   discriminate. Apply the governing direction's research-investment rule to
+   AI reasoning rounds as well as bounded probes; finite bound extension is
+   not a default objective.
+2. Select the strongest applicable theory. Each inclusion must support the
+   target, define a used object, supply a necessary premise, or prevent a
+   specific known false route. Retain weaker/different-domain results when
+   their extra scope is needed. Recency, adjacency and available context space
+   are not selection reasons. Prefer pertinent general statements to lists
+   of row-specific specializations.
+3. Supply the prerequisites for use defined in §3. Resolve common contexts and
+   symbols once across the complete assembly. The receiving agent must need
+   neither repository access nor earlier chat. A link or unexplained source
+   code alone does not supply a missing premise.
+4. Omit derivations by default. Include one only when the task needs its
+   mechanism, requests its audit/extension, or otherwise cannot correctly use
+   the statement. Select only the necessary passage. Preserve exact witness
+   constructions and model restrictions when they are the result itself.
+5. Separate the tailored questions from pure theory. Add empirical/probe
+   material only when pertinent to the task's alternatives, with its exact
+   finite scope and non-extrapolation boundary; do not silently promote it to
+   a theorem premise. Keep operational history, paths, hashes and selection
+   rationale in provenance unless they are the subject of the task.
+6. Independently review the **final supplied assembly** for correctness,
+   relevance, compactness and self-containment. The reviewer must be distinct
+   from the author: a separate review agent or identified independent human.
+   Existing statement reviews may be reused for unchanged imports; they do
+   not replace this task-specific selection review. A single independent
+   reviewer may cover both gates if both verdicts are explicit.
+7. Record exact source/assembly versions, selected IDs and their roles, findings,
+   corrections and verdict in concise existing workspace review/provenance
+   records. Resolve material findings before marking the prompt ready. A
+   mathematics or selection change requires review of the affected assembly;
+   no unrelated unchanged work needs to be repeated. If independent review
+   is unavailable, label the artifact an unreviewed draft.
+
+There is no target compression ratio: retain everything needed for sound use,
+then remove what does not serve the task. Mathematical abstraction should
+reduce the reader's conceptual burden, not merely the character count.
+Scope qualifications take priority over brevity. Prompt selection does not
+delete or demote theory from the maintained packet collection.
+
+Preserve frozen/sent payloads. Changed selections receive a new handoff
+revision and affected review. Review is not authorization to invoke an external
+model, run a probe, or send revised private material; `AGENTS.md` and the user's
+existing task-specific authorization govern those actions.

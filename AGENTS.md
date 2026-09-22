@@ -8,6 +8,15 @@ Project guidance for code agents working in this repository.
 
 - `TODO.md` is obsolete and must not be used as a queue.
 - Treat the dirty worktree as user work unless proven otherwise.
+- Maintainer clarification (2026-09-21): the maintainer and GPT jointly lead
+  theory/directions: the maintainer leads broader scope and intuitive framing;
+  GPT leads technical mathematics. Codex owns repository integration and execution.
+- Routine state-packet production and maintenance are retired. Use reviewed local
+  compact theory and the theory index; assemble disconnected/API inputs directly
+  from needed compact components. Existing packets remain preserved, scoped
+  fallback sources while compact coverage is populated on demand. This supersedes
+  packet-production requirements below; source fidelity and independent review
+  still apply. See the IA coordination protocol for the transition.
 
 ---
 
@@ -129,6 +138,14 @@ uv run pytest tests/test_probe_<name>.py -v
 
 **Branch-complete research strategy**
 
+- Research investment includes AI reasoning tokens and rounds, human attention,
+  verification, documentation, and bounded numerical computation. Prioritize
+  structural theorems, elegant reductions, adversarial constructions and
+  precisely scoped method limits. Extending numerical bounds or excluded row
+  ranges is not an independent goal unless explicitly commissioned by the user.
+  Finite cases calibrate mechanisms, falsify claims, expose missing hypotheses,
+  or discharge named obligations in a general proof. After finite success,
+  identify the obstruction to generalization before commissioning another round.
 - Treat research directions and compute companions as compact outcome trees,
   not as linear statements of the favored route. At every genuine decision
   node, include the favored or closure outcome and the expected adversarial or
@@ -271,6 +288,50 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
   a precise computation and its intended falsification target; Codex must
   implement and rerun accepted probes reproducibly inside the repository.
 
+**Compact theory and focused prompts**
+
+- Maintain the pipeline: results/proofs → compact theory companions → theory
+  packets → focused prompts. Follow `docs/research/compact-theory-standard.md`
+  and the existing packet-building rules it imports. Results remain authoritative;
+  companions are maintained statement interfaces, not separate theorem authorities.
+- When creating or materially revising a theoretical result, maintain its
+  companion `results/<stem>-compact.md` alongside `<stem>-results.md` (or use
+  the established source stem). Preserve source IDs, statuses, exact domains,
+  quantifiers, hypotheses, definitions and reusable conclusions. Declare covered
+  IDs explicitly during incremental adoption. Convert older theory when needed
+  for a handoff; do not bulk-rewrite historical or frozen artifacts.
+- Compact companions omit derivations by default. Use precise canonical
+  notation and reusable mathematical abstractions, not opaque abbreviations
+  solely to shorten text. Results/proofs retain the full argument and useful
+  mathematical explanation. Update and review a covered companion whenever its
+  source claim changes; mark stale exports unusable as current until reconciled.
+- Build both user-submitted and `tnh-gen` prompts from a tailored target and
+  pertinent packet selections. Supply prerequisites for interpreting and using
+  each statement; do not automatically attach all lemmas used to prove it.
+  Include each shared definition once. Include a derivation only when the task
+  needs its mechanism, requests its audit/extension, or otherwise cannot use
+  the statement correctly; select the needed passage only.
+- Every prompt inclusion must serve the target, define a used object, supply a
+  necessary premise, or prevent a specific known false route. Recency, adjacency,
+  finite success and available context capacity do not justify inclusion.
+  Preserve pertinent method limits alongside positive theory. Questions belong
+  in the task; the selected theory body remains mathematical.
+- Require independent review of new/changed compact statements against their
+  authoritative sources, and of the final assembled prompt for correctness,
+  relevance, compactness and self-containment. Use a separate reviewer agent or
+  an identified independent human reviewer. Author rereads and mechanical checks
+  do not count as independent review. Review does not authorize external model
+  calls, new research rounds or numerical searches.
+- Reuse a concise workspace review/provenance record for exact source/assembly
+  revisions, covered/selected IDs, inclusion roles, findings, resolutions and
+  verdicts. Keep it outside the mathematical payload. Resolve material findings
+  before marking an artifact ready; otherwise label it draft/stale. Changes to
+  mathematics or selection require affected review again, not review of unchanged
+  unrelated content. Unavailable independent review is not a silent waiver.
+- Prompt omissions are task selection, not removal or demotion from the packet
+  collection. Preserve frozen/sent artifacts and create a new handoff revision
+  when selection changes. Revision does not broaden submission authorization.
+
 **Theory handoff modes (current)**
 
 - Follow the program-level collaboration protocol at
@@ -295,6 +356,10 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
 - Prefer a compact task-specific module/dependency assembly over an omnibus
   packet when it can be validated mechanically. Pin exact packet/module or
   source identities when reproducibility matters.
+- For disconnected handoffs, select pertinent reviewed packet modules or
+  statements and their prerequisites. Attach a whole packet only when its
+  entire scope is pertinent and final prompt review confirms that choice.
+  Preserve source packets and identify selections in provenance.
 - “Prepare,” “draft,” or “package” means create or update handoff artifacts
   only. “Run,” “execute,” or “launch” means actually start a model or process,
   or execute a shell command, and requires an explicit user request.
@@ -404,6 +469,10 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
 
 **Research document types**
 
+- **Compact theory companions** are maintained alongside results under
+  `docs/research/compact-theory-standard.md`. They retain source IDs and truth
+  conditions, omit proofs by default, and supply reusable packet modules. They
+  create no independent result promotion, strategy or empirical narrative.
 - **Theory state packets and theory deltas** are pure-theory handoff layers. They
   contain only exact definitions, hypotheses, and proved, conditional, or
   materially falsified mathematical statements needed for theorem use. They
@@ -451,8 +520,10 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
   route. Supporting computation must not be narrated in the statement or
   derivation; cite it only in a literal `**Compute Support.**` block giving the
   certified obligation/domain and durable certificate or report references.
-  Omit discussion by default; theory-critical commentary must be minimal and
-  placed in a literal `**Discussion.**` block. Apply these rules prospectively
+  Retain useful mathematical explanation in a literal `**Discussion.**` block;
+  strategy and chronology belong elsewhere. The compact companion supplies the
+  minimal statement interface, so do not sacrifice proof checkability to reduce
+  a future prompt's size. Apply these rules prospectively
   to new or materially revised results; do not rewrite existing results files
   solely for conformance.
   Before creating a research workspace or its results file, read

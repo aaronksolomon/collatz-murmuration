@@ -1,7 +1,7 @@
 # Mechanical-Head Rejection And The Adjacent Root Classes
 
-Date: 2026-09-11. Status: verified analytic rejection and conditional
-realization/minimality statements.
+Date: 2026-09-19. Status: verified analytic and computer-assisted head
+rejection; retained conditional realization/minimality statements.
 
 This file follows the [results-file standard](../../../../results-file-standard.md),
 including stable labels, explicit status and scope, derivations and reusable
@@ -468,6 +468,99 @@ would lie outside $\operatorname{PrefDown}_{27}$; its admission still requires
 $x^{(12)}\le\lfloor m_{\mathrm{mech}}\rfloor$ and realization of its numerator
 by a legal bridge with the stated boundary values.
 
+## TRA-S127 — Exclusion Of The Adjacent Mechanical-Head Downset
+
+**Bound Result.** **Status: Computer-assisted proved.** Retain the complete
+common context. For a positive integer $x$, put
+
+```math
+\operatorname{OddCount}_x(N)
+=\sum_{j=0}^{N-1}\bigl(T^j(x)\bmod2\bigr),\qquad
+T(x)=\begin{cases}(3x+1)/2,&x\text{ odd},\\x/2,&x\text{ even}.\end{cases}
+\tag{TRA-S127.1}
+```
+
+The sixteen roots $x^{(i)}$ of TRA-S116.1 satisfy
+
+```math
+\forall i\in\{0,\ldots,15\}\quad
+\exists N_i\in\{1,\ldots,108\}:\quad
+65\operatorname{OddCount}_{x^{(i)}}(N_i)-41N_i<0.
+\tag{TRA-S127.2}
+```
+
+Consequently,
+
+```math
+\operatorname{PrefDown}_{25}\cap\mathcal Z_{u,z}=\varnothing,
+\qquad
+\operatorname{HeadTail}_2\cap\mathcal Z_{u,z}=\varnothing.
+\tag{TRA-S127.3}
+```
+
+**Proof.**
+
+1. The exact finite certificate (S127.2) covers the complete sixteen-root
+   list, including $i=0$. The optional lower root window is not used.
+2. Suppose $L\in\operatorname{PrefDown}_{25}\cap\mathcal Z_{u,z}$.
+   S116 gives $x_L=x^{(i)}$ for some $i$. Its actual parity sequence is
+   the repetition of the legal word $w(L)$ of length $n$ and weight $u$.
+   If $A_t$ counts the ones in its first $t$ bits, legality gives
+   $nA_t-ut\ge0$ for $0\le t<n$: when $a=A_t<u$, the next one position
+   satisfies $t\le j_a(L)=\lfloor an/u\rfloor-L_a\le an/u$; when
+   $a=u$, the inequality is immediate.
+3. For arbitrary $N\ge0$, write $N=kn+t$ with $0\le t<n$. Periodicity
+   gives
+
+   ```math
+   \operatorname{OddCount}_{x_L}(N)=ku+A_t,\qquad
+   n\operatorname{OddCount}_{x_L}(N)-uN=nA_t-ut\ge0.
+   \tag{TRA-S127.4}
+   ```
+
+   Since $u/n>41/65$, every $N\ge1$ must satisfy
+
+   ```math
+   65\operatorname{OddCount}_{x_L}(N)-41N
+   \ge\left(\frac{65u}{n}-41\right)N>0.
+   \tag{TRA-S127.5}
+   ```
+
+   Applying this to $N_i$ from (S127.2) gives a contradiction.
+4. The second conclusion follows from
+   $\operatorname{HeadTail}_2\subseteq\operatorname{PrefDown}_{25}$.
+
+**Bound Result.** Every remaining hypothetical zero has
+
+```math
+\begin{gathered}
+L\in\mathcal Z_{u,z},\quad r=\min\operatorname{supp}(L)
+\Longrightarrow r\le43,\\
+\operatorname{FirstShift}(L):=\min\{j_t(L):L_t>0\}
+=j_r(L)=m_r-1
+=\nu_2(7153x_L+\rho_{\mathrm{ref}})\le67.
+\tag{TRA-S127.6}
+\end{gathered}
+```
+
+**Proof.** S115 gives $r\le45$, while (S127.3) excludes $r=45$.
+S113 gives $m_{43}=68$ and $m_{44}=69$, so
+$a_{43}=m_{44}-m_{43}-1=0$. The first-support condition
+$a_{r-1}=1$ therefore excludes $r=44$. Thus $r\le43$ and
+$m_r-1\le m_{43}-1=67$. S113 gives $L_r=1$, strict increase of the one
+positions gives the displayed minimum, and S115 identifies its valuation.
+
+**Compute Support.** The exact sixteen-root obligation (S127.2), its full
+parity-prefix witnesses, and independent integer verification are recorded
+in the [finite-prefix certificate](../proofs/TRA-pinned-head-certificate.md).
+
+**Discussion.** All TRA-HC hypotheses are retained, including the strict
+slope interval and mechanical root ceiling. The proof requires neither
+$N_i\le n$ nor minimum-state rooting, least period, or general convergence.
+The S118/S119 implications remain correct, but both root-fiber antecedents
+are now excluded on this common domain. No full-row exclusion or MCC is
+claimed.
+
 ## Source Map And Scope Boundary
 
 S113 uses elementary legality and rational parity congruence; the chosen
@@ -476,14 +569,18 @@ the complete legal tail class in the common context. S115 is the finite-poset
 and first-departure consequence; S116 is the adjacent prefix arithmetic.
 S117–S118 specialize the existing prefix/suffix root congruences and the
 nonzero ternary-lift condition. S119 uses S112's exact neutral-difference
-valuation and fixed-row numerator injectivity.
+valuation and fixed-row numerator injectivity. S127 combines S116's complete
+root reduction, a verified finite-prefix certificate, and the periodic
+extension of the canonical prefix inequality.
 
 Imports: [Packet 14](../../../state-packets/current/ia-state-packet-14.md),
 [Delta 02 §3.1](../../../state-packets/current/ia-state-delta-14-02.md), and
 [TRA-S112](tra-phase-rejection-results.md#tra-s112--temporal-localization-of-neutral-zero-removals).
 No new external theorem is imported. The exact constants and finite parity
-identities above are part of an analytic proof, not a sampled outcome.
+identities in S113–S119 are part of analytic proofs; S127 is an exhaustive
+computer-assisted certificate for the named sixteen-root obligation.
 
-The rejection of $\operatorname{PrefDown}_{26}$ closes the narrower
-$\operatorname{PrefDown}_{27}$ rejection question in this domain. It proves
-neither full-row exclusion nor coverage by any other rejected family.
+The rejection of $\operatorname{PrefDown}_{25}$ includes the narrower
+$\operatorname{PrefDown}_{26}$, $\operatorname{PrefDown}_{27}$ and
+$\operatorname{HeadTail}_2$ families in this domain. It proves neither
+full-row exclusion nor coverage by any other rejected family.

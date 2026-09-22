@@ -2,6 +2,13 @@
 
 Status: canonical documentation standard
 
+Maintainer update, 2026-09-21: local compact theory plus the theory index now
+supplies connected access and direct disconnected/API assemblies. Routine
+state-packet maintenance is retired; packet-production references below are
+transitional/historical. Preserve existing packets and use checked selections
+only while needed compact coverage is populated. Result/proof authority and
+independent semantic-review requirements are unchanged.
+
 Results files are the stable theorem-facing layer of the research repository.
 They primarily contain analytic or symbolic mathematics and admit only
 exceptional theorem-level exact computational certificates. They sit between
@@ -14,6 +21,13 @@ append-only work and formal proof files:
 \longrightarrow
 \text{formal proof or downstream import}.
 ```
+
+The [compact theory companion standard](compact-theory-standard.md) adds a
+maintained statement interface beside each newly created or materially revised
+theoretical result source. It reuses the packet-building compression rules.
+Results/proofs remain authoritative and derivation-bearing; companions supply
+precise statements for packets, from which focused prompts select pertinent
+theory. Adopt incrementally without rewriting frozen history.
 
 ## 0. Reserved Terminology
 
@@ -152,11 +166,12 @@ The governing test is independent checkability, not length.
   the supported obligation or bound, its exact domain, and links to the durable
   certificate/report. Exclude run history, exploratory discussion, census
   narration, tables, and raw counts from the results file.
-- Expository or interpretive commentary is omitted by default. When discussion
-  is theory-critical—for example, to prevent a known false implication or
-  delimit a reusable interface—place the minimum necessary text in a literal
-  `**Discussion.**` block. Unlabeled discussion is not permitted inside a
-  named result.
+- Results may retain useful mathematical explanation of the argument,
+  construction, abstraction or scope in a literal `**Discussion.**` block.
+  Research strategy and chronological narrative remain in their own layers.
+  The compact companion supplies the minimal theorem interface; do not remove
+  proof steps or helpful mathematical explanation merely to shorten a future
+  prompt. Unlabeled discussion is not permitted inside a named result.
 
 These layout and labeling requirements apply prospectively to new results and
 to results materially revised after adoption. Do not perform retroactive
@@ -184,6 +199,10 @@ finding across the empirical and theoretical result stacks.
 - **Results file:** polished, standalone analytic or symbolic mathematical
   statements and exceptional theorem-level exact certificates meeting the
   closure-critical or landmark threshold.
+- **Compact companion:** the same covered theorem identities and truth
+  conditions, stated minimally without derivations by default. Maintain and
+  independently review it with its source under the companion standard; this
+  is an export interface, not a new promotion or independent authority.
 - **Empirical-results file:** `<workspace-folder-name>-emp-results.md`, reserved
   for reviewed computational findings that future theory agents are expected
   to need as durable structural constraints. Its mathematical body contains
@@ -203,8 +222,10 @@ finding across the empirical and theoretical result stacks.
   those computational findings that meet the durable promotion threshold.
 
 When a theoretical or exceptional computer-assisted result is promoted,
-synchronize the relevant results file, formal proof if one governs the claim,
-theory result index, directions/debt documents, and navigation README. When an
+synchronize its results file, compact companion, formal proof if one governs
+the claim, and theory result index. Directions and navigation are reconciled
+only at an explicit user-initiated checkpoint, as required by `AGENTS.md`; a
+companion update does not trigger a packet release or strategy revision. When an
 empirical result is promoted, synchronize its empirical-results file and the
 empirical result index. Historical work entries remain unchanged.
 

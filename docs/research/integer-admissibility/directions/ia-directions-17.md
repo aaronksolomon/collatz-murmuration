@@ -2,6 +2,10 @@
 
 Date: 2026-09-15. Status: active, user-adopted program architecture.
 
+Policy clarification: 2026-09-19, user-adopted research-investment and focused
+handoff rules. The portfolio, node identities and retained open areas are
+unchanged; this clarifies selection within the existing architecture.
+
 [Adoption](../snapshots/ia17-adoption-2026-09-15.md) ·
 [Workspace index](../navigation/workspaces.md) ·
 [Canonical symbols](../reference/ia-canonical-symbol-glossary.md).
@@ -52,6 +56,44 @@ minimality; it is not a weaker intermediate lemma.
 This common domain does not restrict all research to positive coprime rows.
 Signed, noncoprime and sheet-domain streams remain separately typed. Transfer
 into the common domain is an additional theorem, not an organizational assumption.
+
+### 1.1 Research investment and the theoretical objective
+
+The objective is structural progress toward unrestricted exclusion/descent,
+or a sharp limit on a precisely defined method class. Prioritize the hardest
+surviving theoretical obstruction, elegant constructions and reductions, and
+adversarial tests of proposed mechanisms. A reusable counterfamily or proved
+method limit can be the principal achievement of a round; a positive exclusion
+is not required to justify the investment.
+
+**Research investment** includes AI reasoning tokens and repeated theory
+requests, human attention, verification and documentation, as well as bounded
+numerical probes. The rule applies to selecting an AI theory assignment even
+when no numerical computation is proposed.
+
+Finite row exclusions and larger numerical bounds are calibrations of the
+theory, not independent program objectives. Use them to falsify a mechanism,
+expose a missing hypothesis or extremal structure, compare theoretical strength,
+or discharge a named finite obligation in a general argument. Do not commission
+successive AI rounds or probes merely to enlarge the excluded range. A finite
+certificate can be mathematically valid and worth preserving without becoming
+a continuing research priority. A specifically user-commissioned bounding task
+is an explicit exception, not a default interpretation of “continue the push.”
+
+Before another research investment, state the general theoretical alternatives
+it can distinguish and the preserved structure each outcome contributes:
+
+| Outcome | Required continuation or conclusion |
+|---|---|
+| A finite specialization succeeds | Identify the exact hypothesis preventing generalization; pursue its structural removal or an adversarial family that explains the barrier. No automatic enlargement of the numerical range. |
+| The mechanism is absorbed by existing theory | Preserve the equivalence or sharper baseline, and target the first remaining nonredundant condition. A repackaged bound is not a new mechanism. |
+| The test does not fire or the adversary saturates it | Preserve the exact surviving constraints/witness and formulate the next distinguishing lemma, or prove a limit of the declared method class. |
+| Stronger observations reconstruct the object | Specify the observation/algorithm class and prove the information requirement. An expensive search does not establish that all analytic simplification requires reconstruction. |
+
+Prefer mathematical reach and explanatory compression over theorem count,
+number of excluded examples, or use of the available context/token budget.
+These selection rules do not remove finite results from the theory record,
+demote retained research areas, or presume that the adversarial outcome is true.
 
 ## 2. Portfolio ownership and current selection
 
@@ -292,8 +334,15 @@ and the narrow shared/D/X pilot selections retain their documented scopes.
 Use the [packet navigation](../state-packets/navigation/README.md) and attach
 exact later source statements needed by a task. IA 17 does not claim these
 packets include S98–S126, DX or GC advances in full. No packet is rewritten
-merely to mirror the epoch. A requested external handoff must define all
-symbols, imports with hypotheses, open claims, false routes and finite scope.
+merely to mirror the epoch. Maintain compact theorem companions at result
+production, compose packets from those interfaces, and select pertinent theory
+for each focused prompt under the
+[packet and prompt rules](../state-packets/reference/packet-build-rules.md).
+Independently review compact statements for source fidelity and the final
+prompt for correctness, relevance, compactness and self-containment. Supply
+definitions, precise imports, open targets, pertinent false routes and finite
+scope; derivations and whole-packet attachments require a task-specific reason.
+The research-investment test in §1.1 governs theory requests as well as probes.
 
 [Compute selection](../compute-directions/README.md): no new IA17 companion
 or concrete run is activated by this reconciliation. Completed TRA, preimage

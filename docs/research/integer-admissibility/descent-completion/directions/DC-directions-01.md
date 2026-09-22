@@ -1,6 +1,7 @@
 # Descent and completion — 01
 
-Date: 2026-09-11. Current local scope; no run launched.
+Date: 2026-09-11. Historical local scope; no run launched under this epoch.
+Superseded on 2026-09-18 by [02](DC-directions-02.md). The body below is frozen.
 
 ## Contract and imports
 
