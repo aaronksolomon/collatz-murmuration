@@ -18,6 +18,9 @@ chronology in work ledgers, selection in directions, and raw evidence in
   [certificate receipt](2026-09-21-06-cert-and-review.md): all 32 finite roots
   certified and the narrow exceptional head excluded. Collective failure, not
   cap-by-cap continuation, is the next theory target.
+- [Sol audit return](2026-09-21-07-sol-audit-return.md): the model-max
+  GPT-5.6 Sol audit completed; CE-c is promoted as RR-R34. CE-a, CE-b and CE-d
+  await GPT review of a locally reconciled false-negative dependency finding.
 - [Process integration receipt](2026-09-21-04-process-adopted.md): adopted rules
   and validation; process integration does not certify the pilot mathematics.
 - [Collaboration proposal](../planning/2026-09-21-collaboration-proposal.md) and

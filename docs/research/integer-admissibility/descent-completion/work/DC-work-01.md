@@ -1108,3 +1108,37 @@ The [promoted result](../../shared-research/tractable-row-atlas/results/tra-head
 and [portable certificate](../../shared-research/tractable-row-atlas/proofs/TRA-CE01-head-certificate.md)
 preserve the proof boundary. This promotion does not adopt CE-a–CE-d and does
 not yield uniform early admission, persistence, MCC or full-row exclusion.
+
+
+## Entry 25 — Independent CE-01 audit and first promotion
+
+Date: 2026-09-21. Status: CE-c promoted as `RR-R34`; CE-a, CE-b and CE-d
+locally reconciled and pending GPT confirmation.
+
+The first `tnh-gen` audit attempt used GPT-5.5/medium with a 12,000 completion
+ceiling. It consumed completion tokens without emitting text and terminated as
+`EMPTY_CONTENT_WITH_TOKENS`, supplying no mathematical evidence. The explicitly
+authorized recovery used GPT-5.6 Sol/medium in model-max mode and completed with
+an 18,156-character review. Its local
+[manifest](../../../../../working_data/descent-completion/ce01-audit-03/manifest.md)
+preserves the prompt identity, trace, logs and exact output.
+
+Sol independently passed CE-c, including the full odd-$q$ residue table and the
+$q=1$ failure by phase $r+1$ when $r$ is even and $a_r=0$. Local source review
+agreed, and the result is now
+[`RR-R34`](../relative-response/results/relative-response-results.md#rr-r34-exact-first-edit-response-gate).
+
+Sol labeled CE-a, CE-b and CE-d unverifiable because it claimed the packet did
+not define $\Lambda$, $s_+$, $S_+$, $E$, $\sigma$ or
+$\operatorname{Min}_\Gamma$. Those definitions and the mass dictionary occur
+explicitly in submitted RR-C.6. Local reconciliation also verifies the
+singleton-minimum endpoint argument, $B\le E(I(L))$, and the displayed mass
+bounds. The detailed model review otherwise confirms the legality, floors,
+residue cases and strict arithmetic. The tracked
+[receipt](../../coordination/2026-09-21-07-sol-audit-return.md) asks GPT to
+confirm this resolution before the combined CE-a/CE-b/CE-d lemma is promoted.
+
+The CE-d conclusion is described as interval-hull admission rather than
+occupancy. Even if confirmed, it supplies only a bounded first-edit trial that
+survives through phase $r$; it gives no later persistence, neutral child, MCC or
+full-row exclusion.

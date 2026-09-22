@@ -3869,6 +3869,81 @@ mechanism. Exposure is proved throughout (RR-R33.1)'s gated population,
 not outside it. Neither the remaining non-cheap zeros nor MCC are settled;
 no minimum-state rooting or general convergence premise is used.
 
+## RR-R34. Exact First-Edit Response Gate
+
+**Bound Result.** **Status: Proved under the RR-R33 gate.** Let
+$L\in\mathcal Z_{u,z}$ satisfy (RR-R33.1), and set
+
+```math
+r=\min\operatorname{supp}(L),\qquad
+s=j_r(L),\qquad m_0=2^{s-2},\qquad m=m_0q,
+\tag{RR-R34.1}
+```
+
+where $q>0$ is odd. Then $r\ge2$, $L_r=1$, $s\ge2$, and the RR-R18 response
+with $f_0=4m$ survives phases $0,\ldots,r$ exactly when
+
+```math
+k_r=\nu_2(x_r+3^rq)=1,\qquad
+2^{g_r(L)+1}\mid 3^{r+1}q+1.
+\tag{RR-R34.2}
+```
+
+Here $g_r(L)\in\{0,1,2\}$, and the admissible odd residue classes are
+
+| $r$ parity | $g_r=0$ | $g_r=1$ | $g_r=2$ |
+|---|---|---|---|
+| even | $q\equiv3\pmod4$ | $q\equiv1\pmod4$ | $q\equiv5\pmod8$ |
+| odd | $q\equiv1\pmod4$ | $q\equiv3\pmod4$ | $q\equiv7\pmod8$ |
+
+```math
+q=1\text{ survives through }r
+\iff
+(r\text{ odd},g_r=0)\ \text{or}\ (r\text{ even},g_r=1).
+\tag{RR-R34.3}
+```
+
+Moreover,
+
+```math
+r\text{ even},\quad a_r=0,\quad q=1
+\Longrightarrow
+\text{the response fails by phase }r+1.
+\tag{RR-R34.4}
+```
+
+**Proof.** First support gives $a_{r-1}=L_r=1$. Since $a_0=0$, $r\ge2$;
+the TRA-S113 floor identity then gives $s\ge j_2=2$. For $t<r$, iteration
+of RR-R18.1 with $k_t=0$ gives
+
+```math
+f_t=2^{s-j_t(L)}3^tq.
+\tag{RR-R34.5}
+```
+
+Strict increase of $j_t$ makes $f_t$ even, while $x_t$ is odd, so $k_t=0$
+and every earlier phase survives. At $r$, $f_r=3^rq$ is odd and $L_r=1$;
+survival therefore requires $k_r=1$. The next response is integral exactly
+when the divisibility condition in (R34.2) holds.
+
+The parent equation gives $\nu_2(3x_r+1)=g_r+1$, and
+$g_r=a_r+L_r-L_{r+1}\in\{0,1,2\}$. Reducing this relation and (R34.2)
+modulo four, or modulo eight when $g_r=2$, gives the displayed table and
+(R34.3).
+
+For (R34.4), $g_r=1-L_{r+1}\in\{0,1\}$. If $g_r=0$, (R34.3) rejects
+$q=1$ at $r$. If $g_r=1$, then $L_{r+1}=0$ and
+
+```math
+f_{r+1}=\frac{3^{r+1}+1}{4}
+```
+
+is odd because $r+1$ is odd. Hence
+$k_{r+1}=\nu_2(x_{r+1}+f_{r+1})\ge1>L_{r+1}$.
+
+**Discussion.** This is an exact local response gate. It supplies no later
+survival, periodic closing, neutral child, MCC, or zero-specific contradiction.
+
 ## Open Boundary
 
 The displayed intersection characterizes a proposed proper zero descendant;
@@ -3917,3 +3992,4 @@ No unrestricted reconstruction or nonreconstruction guarantee follows.
 | `RR-R31` | `RR-R18`, `RR-R20`, `RR-R21`, `RR-R26`, `RR-R28`, and `RR-R30`; one-step mass quantization and direction ordering give at most one external double fiber, with explicit empty-child scope; row-only collision exclusion is a direct `RR-R21.1` corollary; the cost bound uses exactly `RR-R24`'s observation model; generic endpoint-width overlap is `DX-R8/R9` |
 | `RR-R32` | `RR-R30`–`RR-R31`, the `RR-R26` reversal threshold, and finite arithmetic-progression run counting; saturated isolated failures force the symmetric double landing unless the collision bound excludes them; the unbounded two-chain family is only the explicitly defined affine/capacity relaxation and does not realize a legal parent or orbit |
 | `RR-R33` | `TRA-S124.1` with $k=48$ and `TRA-S125.1`–`.2` give the finite support, root-loss and exposure gate; the gate itself implies TRA-HC, so `TRA-S127.6` excludes the complete cheap-prefix class throughout the gated population; a finite rational logarithmic certificate verifies the displayed frontier row. This is an explicit finite corollary of existing packing and mass bounds, not a new packing theorem |
+| `RR-R34` | `RR-R18.1`, the parent odd-state equation, first-support geometry and the TRA-S113 head floors give the exact odd-multiplier residue gate and the stated fixed-$q$ early failure; no later persistence or neutral child is inferred |

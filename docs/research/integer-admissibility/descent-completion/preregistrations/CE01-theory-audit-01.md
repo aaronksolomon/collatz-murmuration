@@ -69,3 +69,12 @@ A run-local USD 3.00 preflight ceiling permits the registry's approximately
 USD 2.61 worst-case estimate for this 51,759-character packet. This is a safety
 allowance, not a requested output length or expected charge. The input and task
 are unchanged. This is the only model-max recovery; no automatic retry follows.
+
+## Outcome
+
+The model-max GPT-5.6 Sol recovery completed successfully in 151 seconds and
+returned an 18,156-character review. It passed CE-c and labeled CE-a, CE-b and
+CE-d unverifiable because it reported several RR-C.6 definitions as absent,
+although those definitions occur verbatim in the submitted packet. Local source
+reconciliation and the tracked coordination receipt resolve that discrepancy;
+only CE-c is promoted before GPT reviews the remaining dependency verdict.

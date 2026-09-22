@@ -7866,6 +7866,15 @@ not assumed.
   certificate; it is not full-row exclusion, global ER, or MCC.
   [Statement and proof](integer-admissibility/descent-completion/relative-response/results/relative-response-results.md#rr-r33-finite-support-to-mass-gate-and-cheap-head-exclusion).
 
+- **RR-R34 — Exact First-Edit Response Gate.** — **Bound Result.** *Proved
+  under the RR-R33 gate.* The response survives through its first edited
+  column exactly in the displayed odd residue class modulo four or eight.
+  The table gives the complete $q=1$ cases, and an even first-support index
+  with $a_r=0$ forces that fixed trial to fail by the next phase. This is a
+  local gate only; no later persistence, neutral child, MCC, or zero
+  exclusion follows.
+  [Statement and proof](integer-admissibility/descent-completion/relative-response/results/relative-response-results.md#rr-r34-exact-first-edit-response-gate).
+
 ### 1.3 AB minimax
 
 Source: [`ab-minimax-results.md`](ab-minimax/ab-minimax-results.md).
