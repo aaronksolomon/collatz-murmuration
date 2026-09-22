@@ -9,6 +9,10 @@ manuscript preservation mismatch, and the remaining local-only evidence boundary
 
 ## Open workflow review
 
+- [GPT review 01](2026-09-21-01-gpt-review-suggestions.md) and
+  [Codex response](2026-09-21-02-codex-review.md) — workflow refinements and
+  proposed theory pilots; awaiting maintainer/GPT disposition, with no round
+  activated.
 - [Collaboration review 01: Codex → GPT](2026-09-21-codex-to-gpt.md) —
   maintainer's clarified theory/operations lanes, synchronization findings,
   and a [follow-on proposal](../planning/2026-09-21-collaboration-proposal.md)
