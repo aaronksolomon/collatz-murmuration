@@ -1,0 +1,110 @@
+[start] 2026-09-22T21:16:23-07:00
+[audit] default arbitrary-precision audit
+PASS: exact seam control, reference arithmetic, retained histogram agreement,
+      all 640 thin-branch roots, and 1,002 sampled 45-bit-cylinder roots.
+The default audit does not rerun the exhaustive billion-root computations.
+Use --full to reproduce both complete enumerations from source.
+[compile] radix and flat implementations
+[radix] start
+[heartbeat] phase=radix elapsed_running=true time=2026-09-22T21:16:25-07:00
+[heartbeat] phase=radix elapsed_running=true time=2026-09-22T21:16:28-07:00
+[radix] complete
+[flat] start chunk=00 first=0 count=33554432
+[heartbeat] phase=flat chunk=00 time=2026-09-22T21:16:31-07:00
+[flat] complete chunk=00 covered=33554432
+[flat] start chunk=01 first=33554432 count=33554432
+[heartbeat] phase=flat chunk=01 time=2026-09-22T21:16:34-07:00
+[flat] complete chunk=01 covered=67108864
+[flat] start chunk=02 first=67108864 count=33554432
+[heartbeat] phase=flat chunk=02 time=2026-09-22T21:16:37-07:00
+[flat] complete chunk=02 covered=100663296
+[flat] start chunk=03 first=100663296 count=33554432
+[heartbeat] phase=flat chunk=03 time=2026-09-22T21:16:40-07:00
+[flat] complete chunk=03 covered=134217728
+[flat] start chunk=04 first=134217728 count=33554432
+[heartbeat] phase=flat chunk=04 time=2026-09-22T21:16:43-07:00
+[flat] complete chunk=04 covered=167772160
+[flat] start chunk=05 first=167772160 count=33554432
+[heartbeat] phase=flat chunk=05 time=2026-09-22T21:16:46-07:00
+[flat] complete chunk=05 covered=201326592
+[flat] start chunk=06 first=201326592 count=33554432
+[heartbeat] phase=flat chunk=06 time=2026-09-22T21:16:49-07:00
+[flat] complete chunk=06 covered=234881024
+[flat] start chunk=07 first=234881024 count=33554432
+[heartbeat] phase=flat chunk=07 time=2026-09-22T21:16:52-07:00
+[flat] complete chunk=07 covered=268435456
+[flat] start chunk=08 first=268435456 count=33554432
+[heartbeat] phase=flat chunk=08 time=2026-09-22T21:16:55-07:00
+[flat] complete chunk=08 covered=301989888
+[flat] start chunk=09 first=301989888 count=33554432
+[heartbeat] phase=flat chunk=09 time=2026-09-22T21:16:58-07:00
+[flat] complete chunk=09 covered=335544320
+[flat] start chunk=10 first=335544320 count=33554432
+[heartbeat] phase=flat chunk=10 time=2026-09-22T21:17:01-07:00
+[flat] complete chunk=10 covered=369098752
+[flat] start chunk=11 first=369098752 count=33554432
+[heartbeat] phase=flat chunk=11 time=2026-09-22T21:17:04-07:00
+[flat] complete chunk=11 covered=402653184
+[flat] start chunk=12 first=402653184 count=33554432
+[heartbeat] phase=flat chunk=12 time=2026-09-22T21:17:07-07:00
+[flat] complete chunk=12 covered=436207616
+[flat] start chunk=13 first=436207616 count=33554432
+[heartbeat] phase=flat chunk=13 time=2026-09-22T21:17:10-07:00
+[flat] complete chunk=13 covered=469762048
+[flat] start chunk=14 first=469762048 count=33554432
+[heartbeat] phase=flat chunk=14 time=2026-09-22T21:17:13-07:00
+[flat] complete chunk=14 covered=503316480
+[flat] start chunk=15 first=503316480 count=33554432
+[heartbeat] phase=flat chunk=15 time=2026-09-22T21:17:16-07:00
+[flat] complete chunk=15 covered=536870912
+[flat] start chunk=16 first=536870912 count=33554432
+[heartbeat] phase=flat chunk=16 time=2026-09-22T21:17:19-07:00
+[flat] complete chunk=16 covered=570425344
+[flat] start chunk=17 first=570425344 count=33554432
+[heartbeat] phase=flat chunk=17 time=2026-09-22T21:17:22-07:00
+[flat] complete chunk=17 covered=603979776
+[flat] start chunk=18 first=603979776 count=33554432
+[heartbeat] phase=flat chunk=18 time=2026-09-22T21:17:25-07:00
+[flat] complete chunk=18 covered=637534208
+[flat] start chunk=19 first=637534208 count=33554432
+[heartbeat] phase=flat chunk=19 time=2026-09-22T21:17:28-07:00
+[flat] complete chunk=19 covered=671088640
+[flat] start chunk=20 first=671088640 count=33554432
+[heartbeat] phase=flat chunk=20 time=2026-09-22T21:17:31-07:00
+[flat] complete chunk=20 covered=704643072
+[flat] start chunk=21 first=704643072 count=33554432
+[heartbeat] phase=flat chunk=21 time=2026-09-22T21:17:34-07:00
+[flat] complete chunk=21 covered=738197504
+[flat] start chunk=22 first=738197504 count=33554432
+[heartbeat] phase=flat chunk=22 time=2026-09-22T21:17:37-07:00
+[flat] complete chunk=22 covered=771751936
+[flat] start chunk=23 first=771751936 count=33554432
+[heartbeat] phase=flat chunk=23 time=2026-09-22T21:17:40-07:00
+[flat] complete chunk=23 covered=805306368
+[flat] start chunk=24 first=805306368 count=33554432
+[heartbeat] phase=flat chunk=24 time=2026-09-22T21:17:43-07:00
+[flat] complete chunk=24 covered=838860800
+[flat] start chunk=25 first=838860800 count=33554432
+[heartbeat] phase=flat chunk=25 time=2026-09-22T21:17:46-07:00
+[flat] complete chunk=25 covered=872415232
+[flat] start chunk=26 first=872415232 count=33554432
+[heartbeat] phase=flat chunk=26 time=2026-09-22T21:17:49-07:00
+[flat] complete chunk=26 covered=905969664
+[flat] start chunk=27 first=905969664 count=33554432
+[heartbeat] phase=flat chunk=27 time=2026-09-22T21:17:52-07:00
+[flat] complete chunk=27 covered=939524096
+[flat] start chunk=28 first=939524096 count=33554432
+[heartbeat] phase=flat chunk=28 time=2026-09-22T21:17:55-07:00
+[flat] complete chunk=28 covered=973078528
+[flat] start chunk=29 first=973078528 count=33554432
+[heartbeat] phase=flat chunk=29 time=2026-09-22T21:17:58-07:00
+[flat] complete chunk=29 covered=1006632960
+[flat] start chunk=30 first=1006632960 count=33554432
+[heartbeat] phase=flat chunk=30 time=2026-09-22T21:18:01-07:00
+[flat] complete chunk=30 covered=1040187392
+[flat] start chunk=31 first=1040187392 count=33554432
+[heartbeat] phase=flat chunk=31 time=2026-09-22T21:18:04-07:00
+[flat] complete chunk=31 covered=1073741824
+[compare] aggregate and verify
+{"checks": {"flat_coverage": true, "flat_matches_retained": true, "flat_max_depth": true, "flat_safe": true, "implementations_agree": true, "tree_coverage": true, "tree_matches_retained": true, "tree_max_depth": true, "tree_safe": true}, "status": "PASS"}
+[complete] 2026-09-22T21:18:07-07:00

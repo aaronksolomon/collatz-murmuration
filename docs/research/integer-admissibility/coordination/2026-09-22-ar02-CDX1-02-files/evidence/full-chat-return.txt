@@ -1,0 +1,844 @@
+I found **`aaronksolomon/Collatz_Project`** and reviewed AR-02, its corrected baseline, and the concurrent coordination returns **05–07**. I took a more direct route: **test the parent’s own integer realization rather than try to complete its counterfactual first-edit children.** The original proposal and subsequent returns make that distinction essential.
+
+That produced a new, locally verified computer-assisted exclusion:
+
+$$
+\boxed{
+\operatorname{PrefDown}_{17}\cap\mathcal Z_{u,z}=\varnothing,
+\qquad
+L\in\mathcal Z_{u,z}
+\Longrightarrow
+r=\min\operatorname{supp}(L)\le30,
+\quad
+\operatorname{FirstShift}(L)\le46.
+}
+$$
+
+This holds on the repository’s **TRA-HC domain**, hence also under the **RR-R33 gate**. It improves the existing bounds \(r\le43\), \(s\le67\), and excludes the proposed \(s=65,67\) branches **at the parent level**, not merely their first-edit descendants. The earlier first-support classes remain; this is **not full-row exclusion**. The previous bounds and their scope are recorded in TRA-S127.
+
+The deliverables are here:
+
+**[Research return, with proofs and scope](sandbox:/mnt/data/collatz_ar02/research-return.md)** · **[Complete certificate bundle and reproducible verifiers](sandbox:/mnt/data/collatz_ar02_research_bundle.zip)**
+
+These are local results prepared for independent review; I have not changed repository files.
+
+## 1. The parent exclusion
+
+The assumptions are precisely
+
+$$
+n=u+z,\qquad 0<z<u,\qquad \gcd(u,z)=1,\qquad D=2^n-3^u>1,
+$$
+
+$$
+u\ge64,\qquad \frac{19}{12}<\frac nu<\frac{65}{41},
+\qquad m_{\rm mech}<2^{75}.
+$$
+
+A hypothetical zero has a positive integer canonical root
+
+$$
+0<x_L\le m_{\rm mech}<2^{75}.
+$$
+
+This uses the **maximum-walk root**, not an assumed minimum orbit state. These are the TRA-HC hypotheses already used by the head-exclusion results.
+
+The existing reference is
+
+$$
+V_{\rm ref}=1101101101011011010,\qquad
+x_{\rm ref}=-\frac{1568693}{7153}.
+$$
+
+TRA-S113 gives agreement of the mechanical word with \(V_{\rm ref}^{\infty}\) through the required head, together with
+
+$$
+m_t=\left\lfloor\frac{19t}{12}\right\rfloor
+\quad(0\le t\le48).
+$$
+
+In particular, \(m_{30}=47\). Therefore, if the first supported column satisfies \(r\ge31\), the first 31 odd positions are mechanical, and the first **48 physical bits** are fixed.
+
+Write that head as
+
+$$
+P=V_{\rm ref}^{\infty}[0:48].
+$$
+
+Direct exact calculation gives
+
+$$
+|P|_1=31,\qquad
+\rho(P)=4657387907292887,
+$$
+
+$$
+\operatorname{ent}(P)
+=[-3^{-31}\rho(P)]_{2^{48}}
+=71106568281083=:e.
+$$
+
+The independent reference calculation agrees:
+
+$$
+7153e+1568693=1807\cdot2^{48}.
+$$
+
+Consequently, **every possible integer root** below the mechanical ceiling with that head belongs to the complete arithmetic progression
+
+$$
+\boxed{
+x_i=e+i2^{48},
+\qquad 0\le i<2^{27}.
+}
+$$
+
+There are exactly **134,217,728 candidates**. No suffix assumption or putative neutral child is involved.
+
+### The rejecting condition
+
+For the shortcut map, let \(C_x(N)\) count odd departures in its first \(N\) physical steps. A canonical full zero must obey
+
+$$
+C_{x_L}(N)\ge \frac{Nu}{n},
+$$
+
+and therefore, since \(n/u<65/41\),
+
+$$
+\boxed{65C_{x_L}(N)-41N>0\qquad(N\ge1).}
+$$
+
+This is the existing canonical prefix inequality from TRA-S127. Its periodic extension permits \(N>n\) when testing a hypothetical parent cycle; no general convergence assertion is being imported.
+
+The completed finite check establishes
+
+$$
+\boxed{
+\forall\,0\le i<2^{27},\quad
+\exists\,N_i\le482:
+65C_{x_i}(N_i)-41N_i\le0.
+}
+$$
+
+Every candidate therefore contradicts a necessary condition on the **parent itself**.
+
+Finally,
+
+$$
+\tau_{17}=\left\lceil\frac{18u}{z}\right\rceil=31
+$$
+
+on this slope interval. Thus the excluded class is exactly \(\operatorname{PrefDown}_{17}\). Any remaining zero has \(r\le30\), and
+
+$$
+s=m_r-1\le m_{30}-1=46.
+$$
+
+## 2. What was actually verified
+
+The distinction between a common-head class and an exact first-mismatch class matters:
+
+| Tested root class              | Complete candidate count | Largest first rejection depth |
+| ------------------------------ | -----------------------: | ----------------------------: |
+| Exact first mismatch \(s=67\)  |                      128 |                           137 |
+| Exact first mismatch \(s=65\)  |                      512 |                           183 |
+| Common first 48 reference bits |              134,217,728 |                           482 |
+
+The two thin classes were checked directly with arbitrary-precision Python. They alone already suffice to eliminate the two branches prioritized in AR-02.
+
+The larger 48-bit class was checked by **two complete exact-integer passes**: one starting directly from every root, and another initialized after the common head using the independent affine formula
+
+$$
+c_i=1807+7153i,\qquad
+T^{48}(x_i)=\frac{3^{31}c_i-3324010}{7153}.
+$$
+
+Both runs reject every candidate and produce identical rejection-depth histograms. They use different initializations but share the subsequent shortcut-step implementation. An independently implemented arbitrary-precision Python checker also verifies the entire nested 59-bit panel of 65,536 roots.
+
+The largest first-rejection depth occurs at
+
+$$
+i=24839804,\qquad
+x_i=6991783323503828032507,
+$$
+
+$$
+N_i=482,\qquad C_{x_i}(482)=304,
+$$
+
+$$
+65\cdot304-41\cdot482=-2.
+$$
+
+The full checker uses exact unsigned 128-bit arithmetic with explicit overflow guards, not floating-point arithmetic. The bundle contains the source, both execution logs, histograms, smaller-panel checks, and reproduction instructions. This is a reproducible computer-assisted result, **not a claim of formal proof-assistant verification**.
+
+## 3. What this changes about AR-02
+
+The concurrent returns identify the realization problem correctly.
+
+Return **05** establishes that \(\beta_1\) can merge distinct terminal edits even when the **exact carry \(q\)** agrees. Heights \(h\) and \(h+2\) can have the same projected signature but different concrete incoming responses. More digits of \(q\) cannot distinguish witnesses whose \(q\) is already identical.
+
+Return **06** then shows that, at \(s=67\), deleting the first support sends the child into an already excluded head downset. It obtains uniform first-edit prefix failure without claiming to exclude the parent.
+
+Return **07** supplies an exact seam decoder. That general result remains useful, and I have acknowledged it rather than presenting the same formula as a new contribution. Its \(s=67\)-specific surviving-tail analysis becomes unnecessary once the parent exclusion above is accepted.
+
+**The new contribution changes the logical conclusion:** the \(s=65,67\) parents do not merely lack the proposed first-edit children; they cannot satisfy their own integer-prefix constraints.
+
+That is a cleaner exclusion route because it does not incur the missing implication
+
+$$
+\text{early/hull admission}
+\Longrightarrow
+\text{some globally realized neutral child}.
+$$
+
+## 4. A structural consequence: the first-edit obstruction moves with the frontier
+
+The finite improvement also exposes a general issue with the proposed first-edit mechanism.
+
+### First-support frontier lemma
+
+Suppose a row has an independently proved bound
+
+$$
+J\in\mathcal Z_{u,z}\Longrightarrow r(J)\le R.
+$$
+
+If a hypothetical zero parent \(L\) lies at the frontier \(r(L)=R\), then
+
+$$
+\boxed{
+K\le L,\quad K\in\mathcal Z_{u,z}
+\Longrightarrow
+r(K)=R,\qquad K_R=L_R=1.
+}
+$$
+
+The proof is immediate but consequential. Containment gives \(r(K)\ge r(L)=R\), while the zero-specific bound gives \(r(K)\le R\). Thus **a zero descendant cannot delete the first supported column of a frontier parent**.
+
+This is a conditional theorem, not an assertion that such a parent exists and not a counterexample to MCC. It says that a universal first-edit completion theorem, applied at the frontier, would already have to exclude the parent class.
+
+The obstruction therefore does not disappear when the head bound improves. It moves inward.
+
+### At the new frontier
+
+For a hypothetical parent with \(r=30\), \(s=46\),
+
+$$
+K\le L,\quad K_{30}=0
+\Longrightarrow
+K\in\operatorname{PrefDown}_{17}
+\Longrightarrow
+K\notin\mathcal Z_{u,z}.
+$$
+
+There is also a stronger finite-prefix statement under RR-R33:
+
+$$
+\boxed{
+1\le m\le m_{\max}(L),\quad \nu_2(m)=44
+\Longrightarrow
+\operatorname{Par}_{482}(x_L+4m)
+\notin\operatorname{DescPref}_L(482).
+}
+$$
+
+Indeed, the trial first disagrees with the parent at physical bit 46, changing the parent’s \(1\) to \(0\). Any legal contained extension would have \(K_{30}=0\), hence the common 48-bit reference head. The certificate then rejects it by depth 482. Here \(482<n\), so this is a statement about actual trial prefixes, without assuming trial periodicity.
+
+**Thus the first-edit family remains uniformly rejected at the new outermost support branch.**
+
+## 5. The corrected count becomes large—but still does not imply realization
+
+Combining \(s\le46\) with the existing RR-R34 residue gate and RR-R35 hull bounds gives another consequence:
+
+$$
+\boxed{
+L\in\mathcal Z_{u,z}\text{ under RR-R33}
+\Longrightarrow
+|\mathcal Q(L)|\ge327680.
+}
+$$
+
+The inputs are already available:
+
+$$
+C/D<2^{38},\qquad B/D>5\cdot2^{63},
+$$
+
+and the admissible \(q\)’s occupy a residue class of period at most eight. For \(s\le45\), the corrected progression bound is already at least \(655359\). At \(s=46\), \(m_0=2^{44}>C/D\), and direct counting of the initial admissible progression gives \(327680\). The detailed endpoint calculation is in the report. The imported hull and gate statements are RR-R34–R35.
+
+This removes the numerical “possibly only one trial” difficulty on the remaining domain. **It does not repair the inference from trial count to an attained mass or neutral child.**
+
+Conditional on a frontier parent, the two statements coexist:
+
+$$
+|\mathcal Q(L)|\ge327680,
+\qquad
+\text{every first-edit trial fails}.
+$$
+
+Again, this is not an exhibited existing zero. It isolates why multiplicity is not the missing realization mechanism. CE-02’s witness-overlap problem remains, exactly as the corrected coordination review warns.
+
+### Where an actual neutral child would have to lie
+
+At the new frontier, a possible zero descendant must preserve the first support. Therefore it shares the parent’s first 47 physical bits, giving
+
+$$
+x_K-x_L=2^{47}d,\qquad
+1\le d<2^{28},\qquad
+m=2^{45}d.
+$$
+
+If \(t_*\) is its last edited odd phase, RR-R14 supplies
+
+$$
+3^{u-1-t_*}\mid d.
+$$
+
+Since \(3^{18}>2^{28}\),
+
+$$
+\boxed{t_*\ge u-18.}
+$$
+
+Thus a possible neutral descendant must **preserve the early support and edit among the final eighteen odd columns**. This is a necessary location constraint, not an occupancy assertion. The underlying edge-divisor law is already established in RR-R14.
+
+## 6. The route I would retain
+
+I would retain the general exact-seam result from **07**, but stop treating first-edit trial completion as the default route to exclusion.
+
+For a fixed parent and proposed last edit \(t\), write
+
+$$
+k=u-1-t,\qquad c_t=\min\{L_t,g_t(L)\},
+$$
+
+and consider a root increment \(2^p d\), with \(3^k\mid d\). If the **actual forward recurrence** reaches response \(F\) at that seam, then the exact terminal condition is
+
+$$
+\boxed{
+1+2^{n-j_t(L)+p}\frac d{3^k}-3F
+=2^h,\qquad 1\le h\le c_t.
+}
+$$
+
+Return 07 proves the corresponding decoder and interval-separation test. The important premise is that the forward response is **reached**; an interval containing a matching response does not establish that premise.
+
+The next substantive target should therefore be **a constraint on the parent’s own integer realization**, or a theorem forcing a neutral descendant that **preserves the necessary early support**. The new certificate demonstrates the advantage of the parent-side route: an empty outer candidate set directly excludes a parent class, without proving abstraction completeness or manufacturing a descendant witness.
+
+Further expansion of the same head enumeration has an exponential candidate-count cost. I would not present another few bits of brute-force improvement as the missing general mechanism.
+
+**The completed gain is concrete:** a larger excluded parent downset, \(s\le46\) instead of \(s\le67\), removal of both proposed thin branches, and a general frontier lemma explaining why larger first-edit populations still do not supply descent. The remaining row-exclusion problem is now more sharply located, but it is not closed by these results.
+
+
+I found `aaronksolomon/Collatz_Project` and worked from the September 22 AR-02 proposal, together with the AR-01 review and the relevant RR/TRA results. The latest proposal targets the gap between separately admitted head/tail data and a common legal realization, beginning with the thin \(s=65,67\) branches.
+
+**I obtained a stronger direct parent exclusion: throughout the existing TRA-HC domain, every hypothetical full zero must satisfy**
+
+$$
+\boxed{\operatorname{FirstShift}(L)\le43,\qquad
+\min\operatorname{supp}(L)\le28.}
+$$
+
+This improves the existing bound \(67\) and **eliminates both proposed thin branches outright**, without constructing a neutral child. I also obtained an exact seam formulation, a concrete projected-boundary collision in a legal **nonzero-phase control**, and a conditional two-ended closing inequality.
+
+I have **not** established full-row exclusion. The distinction between the new exclusion and that remaining goal is important.
+
+[Research return with proofs](sandbox:/mnt/data/collatz_ar02_return/AR02-research-return.md) · [Complete code and evidence package](sandbox:/mnt/data/collatz_ar02_return.zip)
+
+## 1. The stronger route: reject the parent directly
+
+The key was to apply the repository’s existing canonical-prefix obstruction to a substantially larger, but still exactly checkable, root class.
+
+Retain the TRA-HC assumptions:
+
+$$
+n=u+z,\quad 0<z<u,\quad \gcd(u,z)=1,\quad D=2^n-3^u>1,
+$$
+
+$$
+u\ge64,\qquad \frac{19}{12}<\frac nu<\frac{65}{41},
+\qquad m_{\rm mech}<2^{75}.
+$$
+
+These are the existing head-closure hypotheses; the stronger RR-R33 gate implies them. No minimum-state rooting or optional verified-basin lower bound is introduced.
+
+### The necessary parent inequality
+
+Let
+
+$$
+A_x(N)=\sum_{j=0}^{N-1}\bigl(T^j(x)\bmod2\bigr),
+$$
+
+where \(T\) is the shortcut Collatz map.
+
+For a full-zero parent rooted canonically, the repository proves
+
+$$
+nA_{x_L}(N)-uN\ge0
+\qquad\text{for every }N\ge0.
+$$
+
+Consequently,
+
+$$
+\boxed{65A_{x_L}(N)-41N>0\qquad(N\ge1).}
+\tag{1}
+$$
+
+This is TRA-S127’s parent-prefix obstruction, not an assumption about eventual convergence.
+
+The extension to arbitrary \(N\) matters. Writing \(N=kn+t\), periodicity gives
+
+$$
+nA_{x_L}(N)-uN=nA_{x_L}(t)-ut\ge0.
+$$
+
+Thus a rejecting prefix need not be shorter than the hypothetical period.
+
+### An exact finite root cylinder
+
+TRA-S113 supplies the reference word
+
+$$
+V_{\rm ref}=1101101101011011010
+$$
+
+and its rational fixed point
+
+$$
+x_{\rm ref}=-\frac{1568693}{7153}.
+$$
+
+Its repeated parity sequence agrees with the first 77 mechanical bits on this domain. Matching its first \(p\) bits is equivalent to
+
+$$
+x\equiv -1568693\,7153^{-1}\pmod{2^p}.
+$$
+
+For \(p=45\), the residue is
+
+$$
+e_{45}=737824103419.
+$$
+
+Therefore **every possible integer root below the existing ceiling that has the first 45 mechanical bits** belongs to the exact set
+
+$$
+\mathscr X_{45}
+=
+\left\{
+737824103419+i2^{45}:0\le i<2^{30}
+\right\}.
+\tag{2}
+$$
+
+That is exactly \(1,073,741,824\) roots—not a sample, and with no lower root cutoff.
+
+### What the exhaustive checks established
+
+I ran two independently structured exact-integer implementations: a flat traversal of every root and a radix traversal that rejects whole arithmetic-progression cylinders when their common prefix violates (1).
+
+They agree on the **complete histogram of first rejection depths**, not merely the final count.
+
+| Domain checked                         | Number of roots | Maximum first rejection depth | Unresolved |
+| -------------------------------------- | --------------: | ----------------------------: | ---------: |
+| Exact first shift \(s=67\)             |             128 |                           137 |          0 |
+| Exact first shift \(s=65\)             |             512 |                           183 |          0 |
+| Entire 45-bit mechanical-head cylinder |   1,073,741,824 |                           482 |          0 |
+
+Both exhaustive implementations reported zero arithmetic overflows. The radix calculation covered the billion-root cylinder with \(65,285,501\) visited nodes; its rejecting leaves carry exact population counts.
+
+The resulting finite statement is
+
+$$
+\boxed{
+\forall x\in\mathscr X_{45}\ \exists N\le482:
+65A_x(N)-41N\le0.
+}
+\tag{3}
+$$
+
+For a concrete maximum-depth witness,
+
+$$
+x=30849115749633042045947
+=e_{45}+876784604\,2^{45},
+$$
+
+the first failure is
+
+$$
+N=482,\qquad A_x(482)=304,
+$$
+
+and
+
+$$
+65\cdot304-41\cdot482=-2.
+$$
+
+I checked that witness, the two thin branches in full, and additional samples with Python’s arbitrary-precision arithmetic.
+
+The package contains both exhaustive implementations, their complete result histograms, arithmetic-safety bounds, and a reproduction command. It is a computer-assisted result, not a Lean formalization or a canonical repository promotion.
+
+### Why the compressed traversal is exact
+
+At a node with \(N\) fixed parity bits containing \(A\) odd departures, the represented seeds and states have the form
+
+$$
+x=r+2^N k,\qquad
+T^N(x)=y+3^A k.
+$$
+
+Splitting \(k=\epsilon+2\ell\), \(\epsilon\in\{0,1\}\), partitions the seed set exactly. Because \(3^A\) is odd, each branch has a definite next parity.
+
+A nonpositive score rejects that entire branch by (1). Once all 75 seed bits are fixed, the checker follows the individual integer. No probability estimate enters the argument.
+
+### Conversion to the new structural restriction
+
+Equations (1) and (3) exclude every full zero whose word begins with those 45 mechanical bits.
+
+At the first supported odd coordinate \(r\), TRA-S113 gives
+
+$$
+L_r=1,\qquad a_{r-1}=1,
+\qquad s=\operatorname{FirstShift}(L)=m_r-1,
+$$
+
+with a first physical change \(0\to1\). In this range,
+
+$$
+m_t=\left\lfloor\frac{19t}{12}\right\rfloor.
+$$
+
+Now
+
+$$
+m_{28}=44,\qquad m_{29}=45,\qquad
+a_{28}=m_{29}-m_{28}-1=0.
+$$
+
+So \(r=29\) cannot be the first support. Every \(r\ge30\) preserves the first 45 mechanical bits and is excluded by the certificate. Hence
+
+$$
+\boxed{r\le28,\qquad s\le43.}
+$$
+
+**This is the strongest completed result of this round.** It applies across TRA-HC and therefore to the displayed frontier row, rather than only to a supplied parent or a particular trial.
+
+## 2. What survives the AR-02 audit
+
+The proposed terminal ternary identity is correct.
+
+For an actual neutral first-edit pair, write
+
+$$
+h=L-K,\qquad m=2^{s-2}q,
+$$
+
+and let \(t_*\) be the last edited odd coordinate, with
+
+$$
+k=u-1-t_*.
+$$
+
+The mass identity gives
+
+$$
+2^s qD
+=
+\sum_t2^{j_t(L)}3^{u-1-t}(2^{h_t}-1).
+$$
+
+After dividing by \(2^s3^k\), reduction modulo \(3\) leaves
+
+$$
+\boxed{
+(q/3^k)D
+\equiv
+2^{j_{t_*}(L)-s}(2^{h_{t_*}}-1)
+\pmod3.
+}
+\tag{4}
+$$
+
+Thus an even terminal edit height forces an additional factor of \(3\) in \(q\); an odd height fixes the exact terminal valuation and its unit. This follows directly from RR-R14’s edge valuation argument.
+
+But (4) remains a **necessary boundary condition**. It does not turn an RR-R35 hull-admitted mass into an attained mass. RR-R35 explicitly stops at first-edit hull admission and survival through the first edited phase.
+
+The direct certificate changes the priority: there is no reason to continue trying to glue the \(s=65,67\) parents, because those parents are now excluded by their own required parity behavior.
+
+## 3. The exact separator is a seam state, not another carry label
+
+Here is the useful structural formulation.
+
+Fix the parent \(L\), the trial \(m\), the row and an odd-phase cut \(t\). For a legal source \(h=L-K\), the response equation is
+
+$$
+2^{g_i(L)+1}f_{i+1}-3f_i=2^{h_i}-1.
+$$
+
+Transport the prescribed root response \(4m\) forward from the head and backward from the terminal endpoint. Call the resulting cut values \(f_t^H\) and \(f_t^T\). With
+
+$$
+M=M_L(K)=S_+(I(L)\setminus I(K)),
+$$
+
+telescoping gives the exact defect
+
+$$
+\boxed{
+f_t^H-f_t^T
+=
+\frac{4(M-mD)}
+     {2^{j_t(L)}3^{u-t}}.
+}
+\tag{5}
+$$
+
+Therefore, for those fixed, locally admissible pieces,
+
+$$
+\boxed{
+\text{exact gluing}
+\iff f_t^H=f_t^T
+\iff M=mD.
+}
+\tag{6}
+$$
+
+This specializes the existing transfer machinery; it does not supersede RR-R22’s exact target/attained-spectrum decoder.
+
+For a **fixed full-zero parent**, the height at the cut is already determined by the exact integer response:
+
+$$
+h_t=\nu_2(x_t+f_t).
+$$
+
+Thus one exact integer \(f_t\) is a complete dynamical boundary at the specified cut, provided the segment relations retain the parent, grade, caps, legality and endpoint conditions. If heights are supplied independently rather than decoded, retain \((h_t,f_t)\).
+
+This is a scoped completeness result—not a claim that a bounded number of bits, uniform over all parents, suffices.
+
+The practical distinction is:
+
+$$
+\text{same projected carry}
+\quad\not\Rightarrow\quad
+\text{same concrete seam response}.
+$$
+
+## 4. A concrete collision—even with a unique admitted carry
+
+I constructed and checked an explicit legal relative-control example that makes this distinction tangible.
+
+**Its parent is nonzero in phase. It is not an integer Collatz cycle and does not refute MCC or prove incompleteness specifically on the full-zero population.**
+
+The row and parent root are
+
+$$
+(n,u,z,D)=(27,17,10,5077565),
+$$
+
+$$
+x_L=\frac{225389299}{5077565}\notin\mathbb Z.
+$$
+
+The full legal bridge vectors \(L,K\), with \(0<K<L\), are in the research packet. Their first-edit parameters are
+
+$$
+r=2,\quad s=2,\quad q=m=3.
+$$
+
+The first-edit residue gate passes. The exact mass-hull and budget data are
+
+$$
+C=7971615,\qquad
+B=E(I(L))=76983607,
+$$
+
+$$
+mD=15232695\in[C,B],\qquad
+1\le m\le\lfloor E/D\rfloor=15.
+$$
+
+So this is not merely an arbitrary pair of local numbers outside the admissible mass range.
+
+### The incompatible seam
+
+The forced head response reaches odd cut \(t=16\) with
+
+$$
+f_{16}^H=135.
+$$
+
+The final parent gap is \(g_{16}=4\), and the supplied last edit height is \(h_{16}=2\). Transporting the required endpoint \(f_{17}=12\) backward gives
+
+$$
+f_{16}^T
+=
+\frac{32\cdot12-(2^2-1)}3
+=127.
+$$
+
+Both values have the same admissible height:
+
+$$
+\nu_2(x_{16}+135)=\nu_2(x_{16}+127)=2.
+$$
+
+Every preceding head response is integral and passes its legal cap. But
+
+$$
+f_{16}^H-f_{16}^T=8.
+$$
+
+Using \(135\) forward would produce
+
+$$
+f_{17}=\frac{3\cdot135+3}{32}=\frac{51}{4},
+$$
+
+not the required endpoint \(12\).
+
+The mass check agrees exactly:
+
+$$
+M=40398519,\qquad M-mD=25165824,
+$$
+
+$$
+\frac{4(M-mD)}{2^{22}3}=8.
+$$
+
+### Why carry uniqueness does not repair it
+
+The candidate word is
+
+```text
+110110111101011010101101100
+```
+
+Take its first 25 physical bits as \(P\) and its final `00` as \(V\). The suffix has no odd departures, so the projected carry modulus is
+
+$$
+2^{25-2}=2^{23}.
+$$
+
+On the entire bounded range \(1\le m\le15\), the label
+
+$$
+\beta_0=3\pmod{2^{23}}
+$$
+
+already selects **one unique carry**, \(m=3\).
+
+The proposed terminal refinement also passes:
+
+$$
+q\bmod3=0,\qquad h_*\bmod2=0,
+\qquad \beta_1=(3,0,0).
+$$
+
+Nevertheless, putting \(y=x_L+12\), the actual rational head exit and backward tail entrance are
+
+$$
+Y_H=4y+3,\qquad Y_T=4y.
+$$
+
+They do not glue; their parity already differs.
+
+This establishes a useful scoped negative result: **legal source geometry, hull admission, a unique carry, and the proposed terminal digit still do not supply common realization in the relative-control model.**
+
+A theorem for full-zero parents must use an additional consequence of full-zero integrality that is absent here. The control identifies that obligation rather than hiding it.
+
+## 5. A reusable two-ended closing inequality
+
+There is also a constructive use for the terminal ternary factor once an actual trajectory has survived.
+
+Suppose a bounded RR trial from a full-zero parent survives through the row, has its terminal anchor, and produces a legal child \(K\). Assume:
+
+* Its final \(k\) odd phases are unedited.
+* \(3^k\mid m\).
+* Its start and endpoint share \(b\) physical parity bits.
+
+Then
+
+$$
+\boxed{
+M-mD\in2^{n-2+b}3^k\mathbb Z.
+}
+\tag{7}
+$$
+
+The proof is short. On the unchanged suffix,
+
+$$
+2^{n-j_{u-k}(L)}f_u=3^k f_{u-k},
+$$
+
+so integrality gives \(3^k\mid f_u\). The assumed divisibility of \(m\) gives \(3^k\mid f_0\). Actual \(b\)-bit agreement gives
+
+$$
+2^b\mid(f_u-f_0).
+$$
+
+Combine these with the finite response identity
+
+$$
+M-mD=2^{n-2}(f_u-f_0).
+$$
+
+Consequently, any independently established mass corridor of width less than
+
+$$
+2^{n-2+b}3^k
+$$
+
+forces exact closing.
+
+Using the existing RR-R21 bound
+
+$$
+S_L<\frac u3\,2^{n-2},
+$$
+
+a row-only sufficient condition is
+
+$$
+\boxed{
+2^b3^k\ge u/3
+\quad\Longrightarrow\quad
+M=mD,\quad f_u=f_0,\quad 0<K<L,\quad K\in\mathcal Z.
+}
+\tag{8}
+$$
+
+The imported mass bound and binary-only closing argument are already established in RR-R21; (7) adds the supplied unchanged ternary suffix to the quantization scale.
+
+This gives terminal depth an explicit closing value: it can replace some binary agreement. **It still does not manufacture the surviving trajectory or its unchanged suffix.**
+
+## 6. What this changes—and what remains
+
+The completed exclusion leaves only these possible first-support indices on TRA-HC:
+
+$$
+r\in
+\{2,4,6,7,9,11,12,14,16,18,19,21,23,24,26,28\}.
+$$
+
+That is a necessary restriction, not evidence that any listed class contains a full zero.
+
+My assessment is that the direct parent route was stronger than the proposed thin-branch gluing attack for this round. It produced a genuine exclusion without the missing realization premise. But it is an expanded application of the repository’s existing parent-prefix mechanism, **not yet a general structural breakthrough that excludes every row parent**.
+
+The next research priority should therefore change in two ways. First, audit and integrate the 45-bit certificate before spending further effort on \(s=65,67\). Second, on the remaining classes, use attained forward and backward seam states—with RR-R22’s existing exact decoder—rather than enlarge a generic carry-digit signature without identifying the zero-sensitive constraint it preserves.
+
+The central quantifier distinction remains:
+
+> Rejecting all proposed children of a hypothetical parent does not reject that parent. A direct parent obstruction, or an actual neutral realization, is needed.
+
+The new certificate is on the correct side of that distinction: it contradicts a parity inequality that the **parent itself** must satisfy. The seam control and closing corollary sharpen the realization problem but do not close it.
+
+The [research return](sandbox:/mnt/data/collatz_ar02_return/AR02-research-return.md) contains the detailed proofs and scope statements. The [reproducibility package](sandbox:/mnt/data/collatz_ar02_return.zip) contains both exhaustive checkers, complete result histograms, source-blob references, and an arbitrary-precision audit script. The repository is unchanged; the new results use local labels pending audit and promotion.

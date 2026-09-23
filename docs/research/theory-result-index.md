@@ -6573,6 +6573,14 @@ $19/12<n/u<65/41$, and $m_{\mathrm{mech}}<2^{75}$.
   exclude that head class. No persistence, MCC, or full-row exclusion follows.
   [Statement and proof](integer-admissibility/shared-research/tractable-row-atlas/results/tra-head-closure-results.md#tra-s128--exceptional-first-departure-head-exclusion).
 
+- **Exhaustive 45-bit mechanical-head exclusion (`TRA-S129`).** — **Bound
+  Result.** *Computer-assisted proved.* Two independently replayed exact
+  implementations exclude all $2^{30}$ roots below $2^{75}$ with the common
+  45-bit reference head. On TRA-HC every hypothetical zero has first support
+  at most 28 and first physical departure at most 43. This is not full-row
+  exclusion or MCC.
+  [Statement and proof](integer-admissibility/shared-research/tractable-row-atlas/results/tra-head-closure-results.md#tra-s129--exhaustive-45-bit-mechanical-head-exclusion).
+
 ### Geometric complexity
 
 Source: [GC response bounds](integer-admissibility/direct-exclusion/geometric-complexity/results/GC-response-results.md).

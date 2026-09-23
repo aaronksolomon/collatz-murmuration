@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "checks": {
+    "flat_coverage": true,
+    "flat_safe": true,
+    "flat_max_depth": true,
+    "flat_matches_retained": true,
+    "tree_coverage": true,
+    "tree_safe": true,
+    "tree_max_depth": true,
+    "tree_matches_retained": true,
+    "implementations_agree": true
+  }
+}

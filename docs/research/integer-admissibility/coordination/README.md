@@ -8,6 +8,13 @@ chronology in work ledgers, selection in directions, and raw evidence in
 
 ## Current exchange
 
+- [CDX1/02 full chat-return snapshot](2026-09-22-ar02-CDX1-02-work.md): the
+  maintainer-supplied transcript contains two separate returns. The first is the
+  reproduced $2^{27}$ certificate; the second explicitly reports completed flat
+  and radix $2^{30}$ runs underlying communication 12. Its subsequently supplied
+  package passes its hash manifest, Python audit and complete local replay of
+  both implementations. The resulting $r\le28$, FirstShift $\le43$ bound is
+  promoted as `TRA-S129`.
 - [CDX1/01 head-48 certificate review](2026-09-22-ar02-CDX1-01-work.md):
   the user-supplied $2^{27}$-root artifact bundle is complete and independently
   reproduced in affine and direct C++ modes. It verifies

@@ -1,6 +1,6 @@
 # Mechanical-Head Rejection And The Adjacent Root Classes
 
-Date: 2026-09-19. Status: verified analytic and computer-assisted head
+Date: 2026-09-19; updated 2026-09-22. Status: verified analytic and computer-assisted head
 rejection; retained conditional realization/minimality statements.
 
 This file follows the [results-file standard](../../../../results-file-standard.md),
@@ -51,11 +51,12 @@ Retain the S98 downsets
 \tag{TRA-HC.2}
 ```
 
-The present hypotheses give $\tau_{25}=45$, $\tau_{26}=47$,
-$\tau_{27}=48$; all three trim parameters are allowed since $z\ge38$.
+The present hypotheses give $\tau_{16}=30$, $\tau_{25}=45$, $\tau_{26}=47$,
+$\tau_{27}=48$; all four trim parameters are allowed since $z\ge38$.
 The inclusions are
 $\operatorname{PrefDown}_{27}\subsetneq\operatorname{PrefDown}_{26}
-\subsetneq\operatorname{PrefDown}_{25}$.
+\subsetneq\operatorname{PrefDown}_{25}
+\subsetneq\operatorname{PrefDown}_{16}$.
 
 **Imported proved.** Fixed-row numerator injectivity and strict increase of
 $x_K$ under $K<L$ are Packet 14 `MW14.19b`. S112 gives, for proper zero
@@ -631,6 +632,81 @@ fixes the finite domain and stopping rule. The
 does not establish persistence of another first-edit trial, a neutral child,
 MCC, or full-row exclusion.
 
+## TRA-S129 — Exhaustive 45-Bit Mechanical-Head Exclusion
+
+**Bound Result.** **Status: Computer-assisted proved.** Retain the complete
+common context and the definitions in TRA-S127.1. Set
+
+```math
+P_{45}=V_{\mathrm{ref}}^\infty[0:45],\qquad
+e_{45}=[-1568693\,7153^{-1}]_{2^{45}}=737824103419,
+\tag{TRA-S129.1}
+```
+
+and
+
+```math
+\mathscr X_{45}
+=\{e_{45}+i2^{45}:0\le i<2^{30}\}.
+\tag{TRA-S129.2}
+```
+
+The exact finite certificate establishes
+
+```math
+\forall x\in\mathscr X_{45}\quad
+\exists N\in\{1,\ldots,482\}:\quad
+65\operatorname{OddCount}_x(N)-41N\le0.
+\tag{TRA-S129.3}
+```
+
+Consequently,
+
+```math
+\operatorname{PrefDown}_{16}\cap\mathcal Z_{u,z}=\varnothing,
+\tag{TRA-S129.4}
+```
+
+and every remaining hypothetical zero satisfies
+
+```math
+L\in\mathcal Z_{u,z},\quad r=\min\operatorname{supp}(L)
+\Longrightarrow
+r\le28,\qquad \operatorname{FirstShift}(L)=m_r-1\le43.
+\tag{TRA-S129.5}
+```
+
+**Proof.** The strict slope interval gives
+$7/12<z/u<24/41$, hence
+$\tau_{16}=\lceil17u/z\rceil=30$. If
+$L\in\operatorname{PrefDown}_{16}$, then $L_t=0$ for $0\le t<30$.
+TRA-S113 therefore fixes the first 45 physical bits of $w(L)$ to $P_{45}$.
+The rational reference identity in TRA-S113 gives the exact entrance
+congruence $x_L\equiv e_{45}\pmod {2^{45}}$. Since a zero has
+$0<x_L\le m_{\mathrm{mech}}<2^{75}$ and $0<e_{45}<2^{45}$, its root belongs
+to the complete set $\mathscr X_{45}$ in (S129.2).
+
+For every root in that set, (S129.3) contradicts the strict canonical-prefix
+inequality TRA-S127.5. This proves (S129.4). A remaining nonzero bridge must
+have $r<30$. Moreover,
+
+```math
+m_{28}=44,\qquad m_{29}=45,\qquad
+a_{28}=m_{29}-m_{28}-1=0,
+\tag{TRA-S129.6}
+```
+
+so TRA-S113.3 forbids first support at $r=29$. Hence $r\le28$, and
+$\operatorname{FirstShift}(L)=m_r-1\le m_{28}-1=43$.
+
+**Compute Support.** The exact domain, coverage proof, arithmetic-safety
+conditions, two implementations and independent local replay are recorded in
+the [AR-02 head-45 certificate](../proofs/TRA-AR02-head45-certificate.md).
+
+**Discussion.** This excludes the complete 45-bit mechanical-head cylinder
+below the existing TRA-HC root ceiling. It does not exclude the remaining
+sixteen first-support classes, establish full-row exclusion or prove MCC.
+
 ## Source Map And Scope Boundary
 
 S113 uses elementary legality and rational parity congruence; the chosen
@@ -643,7 +719,9 @@ valuation and fixed-row numerator injectivity. S127 combines S116's complete
 root reduction, a verified finite-prefix certificate, and the periodic
 extension of the canonical prefix inequality. S128 combines the S113
 first-departure head arithmetic with the S127 prefix inequality and an exact
-32-root finite certificate.
+32-root finite certificate. S129 combines the S113 reference entrance and
+first-departure rule with the S127 prefix inequality and an independently
+replayed exhaustive $2^{30}$-root certificate.
 
 Imports: [Packet 14](../../../state-packets/current/ia-state-packet-14.md),
 [Delta 02 §3.1](../../../state-packets/current/ia-state-delta-14-02.md), and
@@ -652,9 +730,11 @@ No new external theorem is imported. The exact constants and finite parity
 identities in S113–S119 are part of analytic proofs; S127 is an exhaustive
 computer-assisted certificate for the named sixteen-root obligation, and S128
 is an exhaustive computer-assisted certificate for the named 32-root
-exceptional-head obligation.
+exceptional-head obligation. S129 is an exhaustive computer-assisted
+certificate for the complete 45-bit reference-head cylinder below $2^{75}$.
 
-The rejection of $\operatorname{PrefDown}_{25}$ includes the narrower
-$\operatorname{PrefDown}_{26}$, $\operatorname{PrefDown}_{27}$ and
-$\operatorname{HeadTail}_2$ families in this domain. It proves neither
-full-row exclusion nor coverage by any other rejected family.
+The rejection of $\operatorname{PrefDown}_{16}$ includes the narrower
+$\operatorname{PrefDown}_{25}$, $\operatorname{PrefDown}_{26}$,
+$\operatorname{PrefDown}_{27}$ and $\operatorname{HeadTail}_2$ families in
+this domain. It proves neither full-row exclusion nor coverage by any other
+rejected family.

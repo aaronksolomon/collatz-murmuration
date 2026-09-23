@@ -1240,3 +1240,35 @@ independent replay. The original agent identity is absent from the downloaded
 bundle, so it is not attributed to Sol. This result is stronger than the
 independently replayed $s\le62$ thin-class restriction and weaker than Sol's
 still-unverified $s\le43$ claim. Directions remain unchanged.
+
+
+## Entry 29 — Full AR-02 chat return resolves compute provenance
+
+Date: 2026-09-22. Status: primary chat snapshot and original package preserved;
+stronger computation independently replayed and promoted as `TRA-S129`.
+
+The maintainer supplied the complete chat text associated with the AR-02
+computer-assisted work. It contains two successive returns. The first reports
+the 48-bit/$2^{27}$ certificate whose separate artifact bundle was independently
+reproduced in Entry 28. The second reports two exhaustive implementations over
+the 45-bit cylinder
+
+```math
+x_i=737824103419+i2^{45},\qquad0\le i<2^{30},
+```
+
+including histogram agreement, maximum rejection depth 482, zero overflow and
+zero unresolved cases. The maintainer then supplied its distinct code/evidence
+package. All manifest hashes match. The Python arbitrary-precision audit passes,
+and Codex independently replayed the radix implementation and the flat
+implementation in 32 complete $2^{25}$-root chunks. Both cover all $2^{30}$
+roots and reproduce the retained complete histogram with zero overflow and zero
+unresolved cases.
+
+The [CDX1/02 provenance receipt](../../coordination/2026-09-22-ar02-CDX1-02-work.md)
+preserves the exact transcript, original package and replay evidence and
+cross-references communications 12--13 and the verified CDX1/01 bundle. The
+result gives the TRA-HC bounds $r\le28$ and
+$\operatorname{FirstShift}(L)\le43$ and is promoted as `TRA-S129`, the strongest
+finite parent-head exclusion verified in AR-02. No full-row exclusion or
+strategy change is claimed; directions remain unchanged.

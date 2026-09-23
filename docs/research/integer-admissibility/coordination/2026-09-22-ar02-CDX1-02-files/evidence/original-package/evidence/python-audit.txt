@@ -1,0 +1,4 @@
+PASS: exact seam control, reference arithmetic, retained histogram agreement,
+      all 640 thin-branch roots, and 1,002 sampled 45-bit-cylinder roots.
+The default audit does not rerun the exhaustive billion-root computations.
+Use --full to reproduce both complete enumerations from source.
