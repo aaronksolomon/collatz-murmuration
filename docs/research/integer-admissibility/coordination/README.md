@@ -24,6 +24,13 @@ agent contract and the round template at the coordination root.
   placement/integer cost, paired with a method-limit lane. The round is proposed,
   not launched; project selection, execution and strategy adoption remain
   separate maintainer/GPT decisions.
+- CR-01 review and bounded theory returns are now delivered in
+  [CREV1/01](rounds/cr01/2026-09-23-cr01-CREV1-01-work.md),
+  [CFOX1/01](rounds/cr01/2026-09-23-cr01-CFOX1-01-work.md),
+  [RABT1/01](rounds/cr01/2026-09-23-cr01-RABT1-01-work.md), and
+  [TIGR1/01](rounds/cr01/2026-09-23-cr01-TIGR1-01-work.md). They contain
+  candidate proofs, scoped method limits and bounded evidence awaiting Codex
+  review; no canonical promotion or final team synthesis is recorded here.
 - [CDX1/02 full chat-return snapshot](rounds/ar02/2026-09-22-ar02-CDX1-02-work.md): the
   maintainer-supplied transcript contains two separate returns. The first is the
   reproduced $2^{27}$ certificate; the second explicitly reports completed flat
