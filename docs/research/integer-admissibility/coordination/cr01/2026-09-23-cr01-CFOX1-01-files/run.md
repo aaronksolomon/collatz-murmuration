@@ -1,6 +1,6 @@
 # CFOX1/01 — bounded transport calibration
 
-Status: active; original phases 1–3 completed; the bounded phase-4 refinement below is preregistered before its execution.  
+Status: complete; all four scoped phases finished; exact sources and compact evidence delivered. Original preregistrations are retained below.  
 Owner: `cr01/CFOX1/01`; [work](../2026-09-23-cr01-CFOX1-01-work.md).  
 Source baseline: `b2ebdbb30d6f7d994e985fc1fe9f7d83c03bb55b`.  
 Authority: user-assigned CR-01 theory work; standing connected-GPT bounded-code authorization.
@@ -45,3 +45,24 @@ This is a new proved-model refinement, not a larger row/depth census. Revisit ON
 Source/command: `code/flow_check.py`, `python code/flow_check.py data`; it may import the exact phase-1 source for the unchanged generator and cylinder functions. Validate its atom counts and feasibility against direct endpoint enumeration on these 23 instances and at most six fixed small mixed-grade fixtures, with at most 100000 enumerated endpoints across the validation (not a new integer-root search). Persist `data/flow.json` after every instance. Same total 120-second/256-MiB ceilings apply; no further panel extension.
 
 Branches: strictness exports an actual old-feasible domain assignment plus an exact deficient union; no strictness exports complete scoped counters and the analytic compression/wide-domain limit; any flow/direct discrepancy halts the phase and preserves the first fixture. Neither outcome authorizes a larger search or implies a full-row exclusion. Baseline before this refinement: `7c4892976666ae11c39aa59bd9c13b73961773f3`; intervening changes concern only teammate-owned files and are preserved.
+
+## Terminal execution and evidence map
+
+**All phases complete.** Phase 4 took 1.928819 CPU seconds. The same 35058-word panel was regenerated, but full image-flow comparison ran only on the 23 retained word/depth instances. All 23 passed full image Hall. After removing multiples of three, exactly seven passed entrance Hall, and the SAME seven passed full image Hall. Thus transport supplied zero additional rejection in either comparison. Six fixed mixed-grade fixtures and 1164 enumerated endpoint values cross-checked the compressed construction and deficient-union counts. No discrepancy occurred.
+
+Recorded process CPU for the three commands totals 6.486178 seconds, excluding file-transfer/review time. Interpreter: Python 3.13.5, GCC 14.2.0, standard library only. No paid model/API, basin database, installation, or larger parameter domain was used. Peak working-memory RSS was not recorded; the durable output footprint is small. All jobs ended; none remains running.
+
+**Committed source and evidence:**
+
+- [transport_probe.py](code/transport_probe.py): exact first executed source, Git blob `8e99331a99034d28a7bfab099642f7c197e10e96`.
+- [repair_check.py](code/repair_check.py): exact fixed-family source, Git blob `45a7aaf29be630933785d16ae37c0c988e0d7b59`.
+- [flow_check.py](code/flow_check.py): exact phase-4 source, Git blob `9062d38665514a7342d82a972326159068e0ecbd`.
+- [receipt.json](data/receipt.json): all aggregate outcomes, the nine exact repair minima/optimizing inventories, every retained flow-control word, source SHA-256 hashes and original raw-output hashes.
+
+The three committed source blobs were checked against Git blob hashes computed from the actually executed local bytes; all match. The receipt is a compact projection of the original JSON records, not a new run. Column names specify its row schemas. There is no missing external input: every numeric domain, fixture and reconstruction rule is in the committed sources. The word/depth identities in the receipt reproduce all phase-4 domains, input witnesses and deficient-unit unions.
+
+**Raw-output availability:** full `transport.json`, `repair.json`, `flow.json`, `progress.jsonl`, `run.log`, `repair.log` and `flow.log` were preserved in the connected runtime. They are NOT represented as tracked repository files. Replaying the three commands regenerates the full JSON/checkpoints and stdout; timing/environment fields are not deterministic replay assertions. An accompanying conversation run bundle preserves the original full outputs. The compact committed receipt plus exact source is the repository's durable replay route; no ignored maintainer workspace is a premise.
+
+**Return classification:** finite calibration/self-check, not mathematical promotion, independent verification, new row exclusion, or evidence of general dominance. The work entry supplies analytic proofs of transport soundness, repair charging and compression; numerical checks are supporting audits only. The legal oracle-ceiling panel is additionally absorbed by exact repayment once that full-profile budget is imposed, as proved in the terminal work entry. This limitation is preserved rather than reported as a successful current-baseline separation.
+
+Pre-close main `ae07c4c6fa7dbf3a73df6681c81eedd30f2ce029` contains intervening TIGR1-owned additions; these are preserved. This lane wrote only its owned work file and matching files directory.
