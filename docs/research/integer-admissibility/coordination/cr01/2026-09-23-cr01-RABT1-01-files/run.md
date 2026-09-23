@@ -1,6 +1,6 @@
 # RABT1 inventory-gap audit — run record
 
-Owner: `cr01/RABT1/01`. Status: preregistered; not yet executed.  
+Owner: `cr01/RABT1/01`. Status: first audit completed; bounded transport supplement preregistered below.  
 Authority: assigned connected-GPT theory round plus standing bounded-code authorization.  
 Baseline mathematics: [work Entry 2](../2026-09-23-cr01-RABT1-01-work.md), commit `da612b09fac63f3cf41622a2877cbf52d82b0813`. This is one bounded audit/calibration, not a legal-bridge or cycle search.
 
@@ -38,3 +38,22 @@ Planned exact source: `code/inventory_gap.py`. Planned generated evidence: `data
 ## Terminal entry
 
 Pending execution and evidence transfer. Codex owns independent reproduction and any promotion.
+
+## Entry 2 — first audit completion and bounded supplement preregistration
+
+First audit completed in the container: Python 3.13.5, GCC 14.2.0; 0.544484 seconds measured by the program. Source SHA-256: `d70c4385afba0f8fd2c882ee9f35272f01e5967e5cc1d6508b1455cb2d19d6d0`. Detached unbuffered launch, PID 365. Exact output: 6,916 single systems (5,992 feasible, 135,744 feasible inventory visits), 392 joint systems (338 feasible, 3,200 visits), 154 row-policy cases; zero mismatches or cap exhaustions. The executable and compact evidence await transfer into this directory; no claim is promoted.
+
+**Supplement, declared before its execution:** audit [RABT-T1/T2/T3](results/transport-budget.md), published at `4c9bcacf7cdcbb16af82f0e90f1f746bd06bb74a`, in direct response to CFOX1's common-endpoint-fiber partial. This adds no row range or cap enlargement.
+
+- `Q=8`; `N=1,2,3,4`; all nondecreasing entrance tuples with repetition from `{1,3,5,7}`.
+- Two COMMON quotient grids: `(0,1,2,3)` and `(0,2,3,5)`. For each entrance tuple, all LABELED cap tuples with each cap chosen from the four grid members. Brute-force all injective quotient assignments satisfying the caps; compare exact minimum with RABT-T1. Expected system count: 20,832.
+- For common-cap tuples only, compare the exact second distinct product with RABT-T2's bottom-drop/adjacent-swap formula. Preserve any failure with exact grid, entrances, caps, greedy assignment and product values.
+- Check RABT-T3 at `h=1`, both words and `k=1,2`: four actual 20-step trajectories, entrances, odd count, parity word and endpoint. Also record the two feasible common-grid/K=2 repayment products and the entrance-only minimum.
+
+Same 60-second program/120-second external wall ceilings and 256 MiB intended memory; standard library only, detached unbuffered process, checkpoints after each grid/size group. Source will be `code/transport_budget.py`, importing the delivered `inventory_gap.py`; generated checkpoints `data/transport-summary.json` and `data/transport-progress.jsonl`. Command:
+
+```sh
+python3 -u code/transport_budget.py --output data
+```
+
+Mismatch → preserve and stop/correct dependent lemma; all pass → finite corroboration only; no automatic domain expansion. These are assignment-theorem audits, not true-cycle or legal-carrier searches. Final delivery may replace redundant verbose checkpoint streams with a named compact receipt plus the exact deterministic regenerating sources; any such choice must be explicit in the final artifact map.
