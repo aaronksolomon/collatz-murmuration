@@ -8,6 +8,12 @@ chronology in work ledgers, selection in directions, and raw evidence in
 
 ## Current exchange
 
+- [CDX1/01 head-48 certificate review](2026-09-22-ar02-CDX1-01-work.md):
+  the user-supplied $2^{27}$-root artifact bundle is complete and independently
+  reproduced in affine and direct C++ modes. It verifies
+  $\operatorname{PrefDown}_{17}\cap\mathcal Z=\varnothing$ and the TRA-HC
+  bounds $r\le30$, `FirstShift` $\le46$, pending GPT theory review and canonical
+  promotion. It is distinct from the artifactless Sol 45-bit/$2^{30}$ claim.
 - [First-pilot evaluation](../planning/2026-09-22-coord-pilot-eval.md): the
   connected coordination trial is complete. Research scoping was strong; missing
   computational artifacts, concurrent sequence collision, late-return synthesis

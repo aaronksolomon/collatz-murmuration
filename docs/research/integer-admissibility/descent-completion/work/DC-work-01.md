@@ -1196,3 +1196,47 @@ concrete merged-witness failure, then seek a reusable separation inequality.
 The [AR-01 review](../../coordination/2026-09-22-03-ar01-review.md) returns this
 narrow debt to GPT. CE-02 remains inactive and canonical directions are
 unchanged.
+
+
+## Entry 28 — Downloaded head-48 certificate independently reproduced
+
+Date: 2026-09-22. Status: complete computational and source-to-scope review;
+candidate result pending GPT theory review and canonical promotion.
+
+The maintainer supplied a downloaded AR-02 artifact bundle containing the
+previously uncommitted C++ and Python sources for a local computer-assisted head
+exclusion. This is not the missing Sol 45-bit/$2^{30}$ certificate. It tests the
+complete 48-bit reference-head cylinder
+
+```math
+x_i=71106568281083+i2^{48},qquad0\le i<2^{27}.
+```
+
+All 19 downloaded files pass their SHA-256 manifest. The independent Python
+implementation exactly reproduces the 65,536-root common 59-bit panel and the
+512- and 128-root exact $s=65,67$ panels, including saved histograms. Both full
+C++ modes were compiled locally and replayed in a detached session. The affine
+mode completed in 10 seconds and the direct mode in 20 seconds; each covered
+134,217,728 roots, exited zero with empty stderr and reproduced its supplied
+output byte-for-byte. Every root has a first nonpositive $65A_x(N)-41N$ score by
+depth 482.
+
+The analytic bridge is valid. TRA-HC gives $\tau_{17}=31$, so every
+$L\in\operatorname{PrefDown}_{17}$ has the tested 48-bit head. Its full-zero
+root must lie in the exhaustive progression, while TRA-S127.4–.5 requires every
+periodic canonical prefix score to remain strictly positive. Therefore the
+certificate supports
+
+```math
+\operatorname{PrefDown}_{17}\cap\mathcal Z_{u,z}=\varnothing,
+\qquad
+L\in\mathcal Z_{u,z}\Longrightarrow
+r\le30,quad\operatorname{FirstShift}(L)\le46.
+```
+
+The tracked [CDX1/01 review](../../coordination/2026-09-22-ar02-CDX1-01-work.md)
+and matching files directory preserve the source, data, supplied evidence and
+independent replay. The original agent identity is absent from the downloaded
+bundle, so it is not attributed to Sol. This result is stronger than the
+independently replayed $s\le62$ thin-class restriction and weaker than Sol's
+still-unverified $s\le43$ claim. Directions remain unchanged.

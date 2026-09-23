@@ -1,0 +1,6 @@
+{"event":"compiled","time":"2026-09-22T17:22:33-0700"}
+{"event":"mode_start","mode":"affine","time":"2026-09-22T17:22:33-0700"}
+{"event":"mode_end","mode":"affine","exit_code":0,"elapsed_seconds":10,"time":"2026-09-22T17:22:43-0700"}
+{"event":"mode_start","mode":"direct","time":"2026-09-22T17:22:43-0700"}
+{"event":"mode_end","mode":"direct","exit_code":0,"elapsed_seconds":20,"time":"2026-09-22T17:23:03-0700"}
+{"event":"complete","time":"2026-09-22T17:23:03-0700"}
