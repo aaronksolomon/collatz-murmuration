@@ -17,11 +17,11 @@ the certified statement is
 65\operatorname{OddCount}_{x_i}(N_i)-41N_i\le0.
 ```
 
-The [CDX1/02 run record](../../../coordination/2026-09-22-ar02-CDX1-02-files/run.md)
-and [verification outcome](../../../coordination/2026-09-22-ar02-CDX1-02-files/outcomes/verification.md)
+The [CDX1/02 run record](../../../coordination/rounds/ar02/2026-09-22-ar02-CDX1-02-files/run.md)
+and [verification outcome](../../../coordination/rounds/ar02/2026-09-22-ar02-CDX1-02-files/outcomes/verification.md)
 preserve the exact domain, original package, source, retained evidence and local
 replay. The package manifest validates all 19 named files. The independent
-[theory review](../../../coordination/2026-09-22-13-ar02-sol-review.md) checks
+[theory review](../../../coordination/rounds/ar02/2026-09-22-13-ar02-sol-review.md) checks
 the analytic reduction and held only the then-unavailable exhaustive evidence;
 the CDX1/02 replay discharges that condition.
 
@@ -56,8 +56,8 @@ unresolved seed invalidates the certificate rather than counting as rejection.
 Both counters are zero.
 
 The tracked compact replay outputs are
-[radix](../../../coordination/2026-09-22-ar02-CDX1-02-files/evidence/rerun-tree.json),
-[flat](../../../coordination/2026-09-22-ar02-CDX1-02-files/evidence/rerun-flat.json),
-and [comparison](../../../coordination/2026-09-22-ar02-CDX1-02-files/evidence/rerun-verification.json).
+[radix](../../../coordination/rounds/ar02/2026-09-22-ar02-CDX1-02-files/evidence/rerun-tree.json),
+[flat](../../../coordination/rounds/ar02/2026-09-22-ar02-CDX1-02-files/evidence/rerun-flat.json),
+and [comparison](../../../coordination/rounds/ar02/2026-09-22-ar02-CDX1-02-files/evidence/rerun-verification.json).
 The analytic reduction from this finite obligation to `TRA-S129` remains in the
 results file; the certificate alone makes no full-row or convergence claim.

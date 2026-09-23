@@ -694,7 +694,7 @@ The proposed changes make those practices cheaper to apply consistently.
 theory/directions authority to GPT and repository/execution/implementation
 authority to Codex. The [four-party follow-on proposal](2026-09-21-collaboration-proposal.md)
 updates this audit's handoff assumptions and adds remote synchronization and
-shared-state controls. The [coordination exchange](../coordination/2026-09-21-codex-to-gpt.md)
+shared-state controls. The [coordination exchange](../coordination/process/2026-09-21-codex-to-gpt.md)
 is the review entry point. The earlier audit and measurements remain a dated
 record; the follow-on mechanisms await GPT/maintainer review.
 

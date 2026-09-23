@@ -3,29 +3,43 @@
 These instructions apply inside this directory. Read the root `AGENTS.md` and
 this file; use `README.md` for the collaboration protocol and research lifecycle.
 
-## One lane, two parallel paths
+## One named round, one folder
 
-Every new coordination contribution uses a work file:
+Create each named research round under its stable lowercase ID:
 
 ```text
-YYYY-MM-DD-TOPIC-CODE-NN-work.md
+rounds/TOPIC/
+```
+
+Keep all communications, work files and artifact directories for that round in
+this folder. Do not create per-agent or per-date subfolders, and do not split a
+round across multiple folders. Non-round workflow and shared-baseline records
+belong in `process/`.
+
+## One lane, two parallel paths
+
+Every new coordination contribution uses a work file inside its round folder:
+
+```text
+rounds/TOPIC/YYYY-MM-DD-TOPIC-CODE-NN-work.md
 ```
 
 If it has supporting artifacts, use the exact same stem with `files`:
 
 ```text
-YYYY-MM-DD-TOPIC-CODE-NN-files/
+rounds/TOPIC/YYYY-MM-DD-TOPIC-CODE-NN-files/
 ```
 
 Example:
 
 ```text
-2026-09-22-ar03-FOX1-01-work.md
-2026-09-22-ar03-FOX1-01-files/
+rounds/ar03/2026-09-22-ar03-FOX1-01-work.md
+rounds/ar03/2026-09-22-ar03-FOX1-01-files/
 ```
 
 - `TOPIC` is the round's stable compact slug, preferably one established ID such
-  as `ar03` or `ce02`; do not rename it between agents.
+  as `ar03` or `ce02`; it must match the containing round folder and must not be
+  renamed between agents.
 - `CODE` is a self-selected or maintainer presented agent identifier: round-stable 3–5 character uppercase alphanumeric codename beginning with a letter, such as `FOX1`, `JJ2`, or `CDX1`. Check active files before claiming it. Record it in the round contract when one exists.
 - `NN` is that codename's two-digit contribution number within the topic, starting
   at `01` and increasing across dates. Continue `100` without wrapping.

@@ -6,16 +6,27 @@ consequential decisions and returns; mathematics remains in results/proofs,
 chronology in work ledgers, selection in directions, and raw evidence in
 `working_data/`. It creates no global queue or second theorem authority.
 
+## Directory layout
+
+Named research rounds live under `rounds/<round-id>/`. A round folder owns all
+of that round's communications, lane work files and matching artifact
+directories. Use the stable lowercase round ID for the folder, for example
+`rounds/ar02/`; do not split one round across date or agent directories.
+
+Process design, workflow reviews and shared-baseline notices that do not belong
+to a named research round live under `process/`. Keep only this protocol, the
+agent contract and the round template at the coordination root.
+
 ## Current exchange
 
-- [CDX1/02 full chat-return snapshot](2026-09-22-ar02-CDX1-02-work.md): the
+- [CDX1/02 full chat-return snapshot](rounds/ar02/2026-09-22-ar02-CDX1-02-work.md): the
   maintainer-supplied transcript contains two separate returns. The first is the
   reproduced $2^{27}$ certificate; the second explicitly reports completed flat
   and radix $2^{30}$ runs underlying communication 12. Its subsequently supplied
   package passes its hash manifest, Python audit and complete local replay of
   both implementations. The resulting $r\le28$, FirstShift $\le43$ bound is
   promoted as `TRA-S129`.
-- [CDX1/01 head-48 certificate review](2026-09-22-ar02-CDX1-01-work.md):
+- [CDX1/01 head-48 certificate review](rounds/ar02/2026-09-22-ar02-CDX1-01-work.md):
   the user-supplied $2^{27}$-root artifact bundle is complete and independently
   reproduced in affine and direct C++ modes. It verifies
   $\operatorname{PrefDown}_{17}\cap\mathcal Z=\varnothing$ and the TRA-HC
@@ -26,31 +37,31 @@ chronology in work ledgers, selection in directions, and raw evidence in
   computational artifacts, concurrent sequence collision, late-return synthesis
   and repeated TeX transport damage motivate the adopted
   [agent-owned work/file-pair contract](AGENTS.md).
-- [GPT review](2026-09-21-01-gpt-review-suggestions.md) and
-  [Codex refinements](2026-09-21-02-codex-review.md): accepted by the maintainer,
+- [GPT review](process/2026-09-21-01-gpt-review-suggestions.md) and
+  [Codex refinements](process/2026-09-21-02-codex-review.md): accepted by the maintainer,
   including task/reuse-triggered compact companions.
-- [CE-01 pilot return](2026-09-21-03-first-edit-return.md): theory returned;
+- [CE-01 pilot return](rounds/ce01/2026-09-21-03-first-edit-return.md): theory returned;
   CE-e is integrated as TRA-S128 after local source review and exact
   certification; CE-a–CE-d remain pending review.
-- [CE-01 disposition](2026-09-21-05-ce01-disposition.md) and
-  [certificate receipt](2026-09-21-06-cert-and-review.md): all 32 finite roots
+- [CE-01 disposition](rounds/ce01/2026-09-21-05-ce01-disposition.md) and
+  [certificate receipt](rounds/ce01/2026-09-21-06-cert-and-review.md): all 32 finite roots
   certified and the narrow exceptional head excluded. Collective failure, not
   cap-by-cap continuation, is the next theory target.
-- [Sol audit return](2026-09-21-07-sol-audit-return.md): the model-max
+- [Sol audit return](rounds/ce01/2026-09-21-07-sol-audit-return.md): the model-max
   GPT-5.6 Sol audit completed; CE-c is promoted as RR-R34. CE-a, CE-b and CE-d
   await GPT review of a locally reconciled false-negative dependency finding.
-- [CE-01 final ACK and CE-02 scope](2026-09-22-00-ce02-scope.md), its
-  [bound correction](2026-09-22-01-ce02-bound-fix.md), and the
-  [AR-01 abstraction](2026-09-22-02-realization-abstraction.md) have been
-  reviewed in the [Codex integration receipt](2026-09-22-03-ar01-review.md).
+- [CE-01 final ACK and CE-02 scope](rounds/ce02/2026-09-22-00-ce02-scope.md), its
+  [bound correction](rounds/ce02/2026-09-22-01-ce02-bound-fix.md), and the
+  [AR-01 abstraction](rounds/ar01/2026-09-22-02-realization-abstraction.md) have been
+  reviewed in the [Codex integration receipt](rounds/ar01/2026-09-22-03-ar01-review.md).
   CE-01 is promoted as RR-R35; AR-01 remains an exploratory framework and
   CE-02 remains inactive.
-- [Process integration receipt](2026-09-21-04-process-adopted.md): adopted rules
+- [Process integration receipt](process/2026-09-21-04-process-adopted.md): adopted rules
   and validation; process integration does not certify the pilot mathematics.
 - [Collaboration proposal](../planning/2026-09-21-collaboration-proposal.md) and
   [original workflow audit](../planning/2026-09-19-workflow-proposal.md) preserve
   the design rationale. This protocol and the linked task standards govern now.
-- [Shared baseline publication](2026-09-21-worktree-sync.md) records synchronized
+- [Shared baseline publication](process/2026-09-21-worktree-sync.md) records synchronized
   theory/code and the local-only evidence boundary; baseline commits in later
   messages identify subsequent revisions.
 
@@ -222,8 +233,9 @@ state registry. Reuse unchanged source reviews and record only affected deltas.
 
 ### Communication names and timestamps
 
-- New work: `YYYY-MM-DD-TOPIC-CODE-NN-work.md`; optional artifacts use the exact
-  matching `YYYY-MM-DD-TOPIC-CODE-NN-files/` directory. See [AGENTS](AGENTS.md).
+- New work: `rounds/TOPIC/YYYY-MM-DD-TOPIC-CODE-NN-work.md`; optional artifacts
+  use the exact matching `YYYY-MM-DD-TOPIC-CODE-NN-files/` directory in the same
+  round folder. See [AGENTS](AGENTS.md).
 - Date: `America/Los_Angeles`. `CODE` is the agent's self-selected round-stable
   3–5 character codename. `NN` is that code's contribution sequence within the
   topic, starting at `01`, independent of other lanes.
@@ -235,4 +247,4 @@ state registry. Reuse unchanged source reviews and record only affected deltas.
 - Preserve old communication names and their sequence identities. Apply the paired
   format prospectively; do not rename published history.
 
-[Original naming adoption](2026-09-21-00-comms-naming.md).
+[Original naming adoption](process/2026-09-21-00-comms-naming.md).

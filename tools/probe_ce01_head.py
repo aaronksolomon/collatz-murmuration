@@ -11,8 +11,8 @@ from pathlib import Path
 from tools.probe_mcc_pinned import Config, run_probe
 
 PREREG = "docs/research/integer-admissibility/descent-completion/preregistrations/CE01-head-cert-01.md"
-GPT_RETURN = "docs/research/integer-admissibility/coordination/2026-09-21-03-first-edit-return.md"
-GPT_DISPOSITION = "docs/research/integer-admissibility/coordination/2026-09-21-05-ce01-disposition.md"
+GPT_RETURN = "docs/research/integer-admissibility/coordination/rounds/ce01/2026-09-21-03-first-edit-return.md"
+GPT_DISPOSITION = "docs/research/integer-admissibility/coordination/rounds/ce01/2026-09-21-05-ce01-disposition.md"
 TRA_SOURCE = (
     "docs/research/integer-admissibility/shared-research/tractable-row-atlas/results/tra-head-closure-results.md"
 )

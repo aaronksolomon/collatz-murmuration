@@ -1,7 +1,7 @@
 # Round <stable ID> — <target>
 
 Lane ID: TOPIC/CODE/NN
-Path: YYYY-MM-DD-TOPIC-CODE-NN-work.md
+Path: rounds/TOPIC/YYYY-MM-DD-TOPIC-CODE-NN-work.md
 Created: YYYY-MM-DD HH:MM:SS ±HH:MM (America/Los_Angeles)
 From: <author / role; round-stable codename>
 To: <recipient(s)>

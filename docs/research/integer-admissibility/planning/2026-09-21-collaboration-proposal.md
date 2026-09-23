@@ -2,7 +2,7 @@
 
 Date: 2026-09-21. Status: **Codex proposal for GPT and maintainer review**.
 Updates the [September 19 workflow audit](2026-09-19-workflow-proposal.md).
-Read the [coordination exchange](../coordination/2026-09-21-codex-to-gpt.md)
+Read the [coordination exchange](../coordination/process/2026-09-21-codex-to-gpt.md)
 for the requested review and current disposition.
 
 The maintainer has clarified the authority split: **the maintainer and GPT
