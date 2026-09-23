@@ -1,6 +1,6 @@
 # RABT1 inventory-gap audit — run record
 
-Owner: `cr01/RABT1/01`. Status: first audit completed; bounded transport supplement preregistered below.  
+Owner: `cr01/RABT1/01`. Status: completed; both bounded audits and evidence transfer complete.  
 Authority: assigned connected-GPT theory round plus standing bounded-code authorization.  
 Baseline mathematics: [work Entry 2](../2026-09-23-cr01-RABT1-01-work.md), commit `da612b09fac63f3cf41622a2877cbf52d82b0813`. This is one bounded audit/calibration, not a legal-bridge or cycle search.
 
@@ -57,3 +57,22 @@ python3 -u code/transport_budget.py --output data
 ```
 
 Mismatch → preserve and stop/correct dependent lemma; all pass → finite corroboration only; no automatic domain expansion. These are assignment-theorem audits, not true-cycle or legal-carrier searches. Final delivery may replace redundant verbose checkpoint streams with a named compact receipt plus the exact deterministic regenerating sources; any such choice must be explicit in the final artifact map.
+
+## Entry 3 — completed supplement and final evidence map
+
+Supplement: completed, detached unbuffered PID 414; same Python environment; 0.268872 seconds measured by program. Exactly 20,832 systems, 11,082 feasible, 53,800 feasible assignment visits; 242 feasible common-cap systems checked for the exact second DISTINCT product. Four actual 20-step cylinder trajectories verified. Zero mismatches, timeouts, overflows, unresolved cases or dependency installations. Counts are program outcomes, not independent verification. The reference implementation uses simple eligibility scans, not the asymptotically optimized heap implementation mentioned in the analytic theorem.
+
+Across both assignment audits: 28,140 systems, 192,744 feasible inventory/assignment visits, zero mismatches. The separate row calibration has 77 rows and two policies: 20/77 first-gap-or-singleton rejections in the all-odd model, 34/77 after deleting multiples of three, zero equality minima and zero exhausted caps. These are outer-model calibration counts, NOT newly excluded rows or current full-baseline survivors.
+
+**Delivered and required for reproduction:**
+
+- [inventory source](code/inventory_gap.py), SHA-256 `d70c4385afba0f8fd2c882ee9f35272f01e5967e5cc1d6508b1455cb2d19d6d0`; Git blob `3c349c5abc5caa9f60dcdc6114b9fac29003e93d`.
+- [transport source](code/transport_budget.py), SHA-256 `77fef9d5f46dff42ca4d3818717e12c3e6cf6a8b02fe9bc143583eafd8aec8f5`; Git blob `37ccfc7510ad6c54333d2ed74307e003bf1481d3`.
+- [compact audit receipt](data/audit.json): terminal counters/environment/source hashes, all 77 paired row records, exact inventory witnesses, four exact trajectories and transport products. The rational arrays are `[numerator,denominator]`.
+- [analytic proofs](results/transport-budget.md), plus the owning work's Entry 2.
+
+The two source Git blob hashes were checked against the actual committed directory listing and exactly match the executed bytes. Source commits: `2b94d7a0ff317a3bf43637ecfaf2d21ca9185e9a`, `ab21752f49f37a967d370629c44a289e27c8fa26`; compact evidence commit `77be1aec2deb98cabd2bd5d0ee035a4d0c985ea2`.
+
+**Local-only, redundant:** the originally planned `data/summary.json`, `data/progress.jsonl`, `data/transport-summary.json`, `data/transport-progress.jsonl`, and launch stdout/stderr remain in the container copy, not Git. Their terminal semantics and exact witnesses are preserved in `data/audit.json`; the delivered sources regenerate the complete streams. Elapsed times/environment strings can differ on reproduction. Their hashes are recorded for provenance, not as missing premises. The pre-execution planned artifact map above is superseded by this explicit final map, rather than implying absent raw outputs were delivered.
+
+No larger search followed either calibration, and no canonical files were changed. Next owner: Codex for independent reproduction, proof/source review and promotion decision. The owned theory lane supplies its own final synthesis; teammates' ongoing work is not certified by this run record.
