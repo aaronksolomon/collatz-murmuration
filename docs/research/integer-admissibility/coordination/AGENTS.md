@@ -26,9 +26,7 @@ Example:
 
 - `TOPIC` is the round's stable compact slug, preferably one established ID such
   as `ar03` or `ce02`; do not rename it between agents.
-- `CODE` is a self-selected, round-stable 3–5 character uppercase alphanumeric
-  codename beginning with a letter, such as `FOX1`, `JJ2`, or `CDX1`. Check active
-  files before claiming it. Record it in the round contract when one exists.
+- `CODE` is a self-selected or maintainer presented agent identifier: round-stable 3–5 character uppercase alphanumeric codename beginning with a letter, such as `FOX1`, `JJ2`, or `CDX1`. Check active files before claiming it. Record it in the round contract when one exists.
 - `NN` is that codename's two-digit contribution number within the topic, starting
   at `01` and increasing across dates. Continue `100` without wrapping.
 - Cite a lane compactly as `FOX1/01` after its full path has been linked once.
