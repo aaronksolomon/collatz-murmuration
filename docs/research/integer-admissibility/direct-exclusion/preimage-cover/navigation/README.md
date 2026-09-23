@@ -15,6 +15,7 @@ multi-branch thrust container.
 - [Append-only work ledger](../work/DX-work-01.md)
 - [Factor and history results](../results/DX-factor-results.md)
 - [Preimage and ancestry results](../results/DX-preimage-results.md)
+- [Integer transport and repayment results](../results/DX-transport-results.md)
 - [Factor connector proof](../proofs/DX-factor-connector.md)
 - [Pilot theory selection](../state-packets/DX-pilot-01.md)
 - [Local laboratory sequence](../planning/DX-family-lab-01.md)

@@ -373,3 +373,17 @@ and noncyclic telescope. The notebook is not rewritten. The received external
 its linked script and JSON were not supplied. No promoted statement depends
 on those counts. Results and the theory index receive the verified statements;
 directions, state packets, and manuscript remain outside this receipt's scope.
+
+## Entry 6: CR-01 Affine Cycle-Kernel Integration
+
+**Status: accepted analytic results after independent CINT1 comparative review,
+2026-09-23; `RR-R36`–`RR-R39`.**
+
+The [canonical result file](../results/relative-response-cycle-kernel-results.md)
+records affine width and jump barriers, the strict-gate six-motif kernel,
+stationary variance, and arbitrarily long integer circuits in the declared
+11/10 attained legal parent-hull model. The last family is a scoped method
+limit: discrete middle attainment, compatible internal trajectories, and
+stronger simultaneous GC/DX/RR constraints are not supplied. It is not a
+Collatz-cycle construction or a universal method-impossibility result. Review
+provenance is [CINT1](../../../coordination/rounds/cr01/2026-09-23-cr01-CINT1-01-work.md).

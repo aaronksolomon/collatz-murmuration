@@ -6631,6 +6631,20 @@ Domain: positive coprime canonical legal bridges, $0<z<u$, $D>1$.
   at most $(J+1)(k+1)$ states and three transitions per state are required.
   This is an arithmetic-state count, not a bit-complexity or full-row closure.
 
+Source extension:
+[`GC-repayment-boundary-results.md`](integer-admissibility/direct-exclusion/geometric-complexity/results/GC-repayment-boundary-results.md).
+
+- **Reciprocal-product saturation of the signed Green hull (`GC-R8`).** —
+  *Proved for every positive source.* The complete reciprocal product
+  telescopes to the row expansion even for fractional Green sources; the
+  anchored partial product is already implied by the full signed common
+  placement projection. This does not apply to merely separate marginal caps.
+- **Exact-profile floor dominance (`GC-R9`).** — **Bound Result.** *Proved
+  for positive rational cyclic odd-state profiles.* Flooring all exact states
+  increases the reciprocal product strictly when any state is nonintegral.
+  Such fully specified controls are already rejected by repayment and cannot
+  demonstrate new transport superiority on unknown-parent carriers.
+
 ### Direct-exclusion family laboratory
 
 Source: [DX factor results](integer-admissibility/direct-exclusion/preimage-cover/results/DX-factor-results.md).
@@ -6708,6 +6722,38 @@ Common domain: positive coprime canonical legal bridges, $0<z<u$, $D>1$.
   mechanical-root calibration yields the uniform full-zero support bound
   $\sigma(L)=\Omega(u)$ without a height bound. The combinatorial lemma
   itself needs no zero; its integer-state applications do.
+
+Source extension:
+[`DX-transport-results.md`](integer-admissibility/direct-exclusion/preimage-cover/results/DX-transport-results.md).
+
+- **Transported Hall and common endpoint-fiber capacity (`DX-R19`).** —
+  **Bound Result.** *Proved for common-horizon finite cylinder domains.*
+  Distinct output representatives give exact nonmerging assignment; joining
+  equal endpoint/grade fibers adds cross-factor quotient demand. An odd,
+  unit-filtered integer-segment family strictly defeats entrance-only Hall.
+  It is not a simultaneous legal-cycle carrier.
+- **Maximal inventory and exact first repayment gap (`DX-R20`).** —
+  **Bound Result.** *Proved on disjoint ordered grids with nested caps.*
+  Backward greedy gives the exact decreasing-cost minimum and one-predecessor
+  moves give the next distinct product. Full-product gaps can reject a supplied
+  carrier; equality still requires deterministic cycle closure and alignment.
+- **Exact capped common-fiber optimization (`DX-R21`).** —
+  **Bound Result.** *Proved with a common quotient grid.* A Monge exchange
+  assigns largest available quotients to smallest eligible entrances. With
+  common caps, bottom-drop and adjacent unequal-entrance swaps give the exact
+  next product. The comparison count excludes grid construction and bit cost;
+  entrance-dependent unit filters do not generally share the required grid.
+- **Collision repair and two-map retained matching (`DX-R22`).** —
+  **Bound Result.** *Proved as a necessary integer-inventory cost.* Absent
+  maximal values incur distinct predecessor charges. Fiber deletion and a
+  two-map matching give sound repair factors without charging one deletion
+  twice. They need not be attained by a complete new nonmerging inventory.
+- **Ternary-atom image-flow compression (`DX-R23`).** —
+  **Bound Result.** *Proved for ceiling-cut ternary cylinders with at most one
+  excluded child each.* Laminar atoms and ceiling bins give an exact finite
+  capacity-flow test without expanding all endpoint integers. Domains of size
+  at least the demand count always pass this nonmerging model; repayment and
+  cyclic placement are separate.
 
 Source for the following general ancestry statements:
 [DX preimage results](integer-admissibility/direct-exclusion/preimage-cover/results/DX-preimage-results.md).
@@ -7892,6 +7938,30 @@ not assumed.
   satisfies RR-R34 and enters this hull. Neither interior mass occupancy nor
   later response persistence is inferred.
   [Statement and proof](integer-admissibility/descent-completion/relative-response/results/relative-response-results.md#rr-r35-first-edit-mass-hull-and-uniform-early-admission).
+
+Source extension:
+[`relative-response-cycle-kernel-results.md`](integer-admissibility/descent-completion/relative-response/results/relative-response-cycle-kernel-results.md).
+
+- **Affine cycle width and jump barriers (`RR-R36`).** — **Bound Result.**
+  *Proved on a scalar affine lattice relation.* Label width pays for state
+  span and every jump. The original two-state reversal threshold is the
+  RR-R26 overlap; the larger-jump and span bounds retain actual cycle scope.
+- **Six-motif circulation kernel (`RR-R37`).** — *Proved under its strict
+  label-width gate.* Only a loop, two two-cycle spacings, two triangle
+  orientations and one four-cycle remain. This reduces a supplied finite
+  relation; it neither constructs the relation nor eliminates loops.
+- **Stationary variance and sharp lattice cost (`RR-R38`).** —
+  **Bound Result.** *Proved for one common stationary edge distribution,
+  with the size bound specialized to a simple cycle.* Exact variance splits
+  into state variance and squared-jump cost. Consecutive zigzag states attain
+  the lower bound; a mixture's total support is not a simple-cycle size.
+- **Long integer circuits in the attained legal parent hull (`RR-R39`).** —
+  *Proved in the fixed 11/10 prefix/suffix hull model.* On the stated coprime
+  near-critical rows, arbitrarily long common-state circuits satisfy integer
+  cut pins and the actual legal numerator hull/root window. Their normalized
+  width and variance remain bounded. Exact discrete middle attainment and
+  stronger simultaneous GC/DX/RR constraints are absent; these are not cycles
+  of the Collatz map or a universal proof-method impossibility theorem.
 
 ### 1.3 AB minimax
 

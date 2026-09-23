@@ -947,3 +947,14 @@ A next broad review should compare those mechanisms on the strongest shared
 survivor conditions, preserving their distinct hypotheses and certificate
 languages. The present round provides an explicit baseline and limitation,
 not grounds to declare the entire direct-exclusion thrust exhausted.
+
+## Entry 20 — CR-01 transport integration
+
+Date: 2026-09-23. Accepted after the independent [CINT1 comparative
+review](../../../coordination/rounds/cr01/2026-09-23-cr01-CINT1-01-work.md).
+The complete statements and proofs are [DX-R19–DX-R23](../results/DX-transport-results.md):
+transported Hall capacity, exact ordered-grid inventory gaps, common-grid
+optimization, collision repair without double charging, and ternary-atom flow.
+Their finite-horizon, common-grid, and model-realization restrictions are part
+of the results. No zero-necessary congestion theorem, row exclusion, or
+uniform zero coverage is inferred.

@@ -320,3 +320,13 @@ case; extension to multiple occupied sites or multiple heights needs new
 cuts or a stronger assignment representation. G1b's integer realization
 debt on the high-complexity controls is unchanged by this small-row audit.
 No new IA epoch, larger-row run or external handoff was created.
+
+## Entry 9 — CR-01 repayment-boundary integration
+
+Date: 2026-09-23. Accepted after the independent [CINT1 comparative
+review](../../../coordination/rounds/cr01/2026-09-23-cr01-CINT1-01-work.md).
+[GC-R8–GC-R9](../results/GC-repayment-boundary-results.md) record reciprocal-
+product saturation for the full signed common-placement projection and strict
+repayment rejection from floors of a fully specified nonintegral rational
+profile. Separate marginal caps and unknown-parent carriers remain outside
+those conclusions; no new zero-exclusion bound is claimed.
