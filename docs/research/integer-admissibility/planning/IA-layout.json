@@ -1558,7 +1558,8 @@
     "docs/research/integer-admissibility/coordination/2026-09-22-12-ar02-sol-parent-head-return.md": "docs/research/integer-admissibility/coordination/rounds/ar02/2026-09-22-12-ar02-sol-parent-head-return.md",
     "docs/research/integer-admissibility/coordination/2026-09-22-13-ar02-sol-review.md": "docs/research/integer-admissibility/coordination/rounds/ar02/2026-09-22-13-ar02-sol-review.md",
     "docs/research/integer-admissibility/coordination/2026-09-22-ar02-CDX1-01-work.md": "docs/research/integer-admissibility/coordination/rounds/ar02/2026-09-22-ar02-CDX1-01-work.md",
-    "docs/research/integer-admissibility/coordination/2026-09-22-ar02-CDX1-02-work.md": "docs/research/integer-admissibility/coordination/rounds/ar02/2026-09-22-ar02-CDX1-02-work.md"
+    "docs/research/integer-admissibility/coordination/2026-09-22-ar02-CDX1-02-work.md": "docs/research/integer-admissibility/coordination/rounds/ar02/2026-09-22-ar02-CDX1-02-work.md",
+    "docs/research/integer-admissibility/coordination/cr01/2026-09-22-cr01-SYN1-01-work.md": "docs/research/integer-admissibility/coordination/rounds/cr01/2026-09-22-cr01-SYN1-01-work.md"
   },
   "protected": {
     "working_data/ia-reorg/preserved-cache/docs/research/integer-admissibility/.DS_Store": "b61166054963d8830c0b074db0b9960d39b14fc0be9b0f7fd7e86bd21918d13c",
@@ -2683,7 +2684,8 @@
     "docs/research/integer-admissibility/coordination/rounds/ce01/2026-09-21-06-cert-and-review.md": "8a0584137d0f9b18c14fd3fde6fdec3103cbf05df2418af45e1f91f2615d0442",
     "docs/research/integer-admissibility/coordination/rounds/ce01/2026-09-21-07-sol-audit-return.md": "695c5331ea7846d1b2f81d0b45aa70601417b90d77fef0cf2f4746fa63bdefc0",
     "docs/research/integer-admissibility/coordination/rounds/ce02/2026-09-22-00-ce02-scope.md": "b93b83adbc5cdc65c3f633be809db570e09255691e8fdf6db9c36157ad1f74b5",
-    "docs/research/integer-admissibility/coordination/rounds/ce02/2026-09-22-01-ce02-bound-fix.md": "588bd9049bda7f0773fe8a2c1242a6e737c707e4a4556fef2ff9d5d12f2c1544"
+    "docs/research/integer-admissibility/coordination/rounds/ce02/2026-09-22-01-ce02-bound-fix.md": "588bd9049bda7f0773fe8a2c1242a6e737c707e4a4556fef2ff9d5d12f2c1544",
+    "docs/research/integer-admissibility/coordination/rounds/cr01/2026-09-22-cr01-SYN1-01-work.md": "b02b1cc9a6728a6f4e71e5520f35fa1bb281e1a9c3cd0d9b6b82fec24aca3e8e"
   },
   "historical_origin": {
     "working_data/ia-reorg/preserved-cache/docs/research/integer-admissibility/.DS_Store": "docs/research/integer-admissibility/.DS_Store",
@@ -2714,6 +2716,7 @@
     "docs/research/integer-admissibility/coordination/rounds/ce01/2026-09-21-07-sol-audit-return.md": "docs/research/integer-admissibility/coordination/2026-09-21-07-sol-audit-return.md",
     "docs/research/integer-admissibility/coordination/rounds/ce02/2026-09-22-00-ce02-scope.md": "docs/research/integer-admissibility/coordination/2026-09-22-00-ce02-scope.md",
     "docs/research/integer-admissibility/coordination/rounds/ce02/2026-09-22-01-ce02-bound-fix.md": "docs/research/integer-admissibility/coordination/2026-09-22-01-ce02-bound-fix.md",
+    "docs/research/integer-admissibility/coordination/rounds/cr01/2026-09-22-cr01-SYN1-01-work.md": "docs/research/integer-admissibility/coordination/cr01/2026-09-22-cr01-SYN1-01-work.md",
     "docs/research/integer-admissibility/archive/intake-through-2026-09-09/IA-SP13.3-hard-edge-audit.md": "docs/research/integer-admissibility/IA-SP13.3-hard-edge-audit.md",
     "docs/research/integer-admissibility/archive/intake-through-2026-09-09/IA-SP13.3-unification-audit.md": "docs/research/integer-admissibility/IA-SP13.3-unification-audit.md",
     "docs/research/integer-admissibility/archive/intake-through-2026-09-09/IA-post-returns-theory-audit.md": "docs/research/integer-admissibility/IA-post-returns-theory-audit.md",

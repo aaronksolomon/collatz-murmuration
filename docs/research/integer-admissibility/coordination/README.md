@@ -19,6 +19,11 @@ agent contract and the round template at the coordination root.
 
 ## Current exchange
 
+- [CR-01 coherent integer-realization proposal](rounds/cr01/2026-09-22-cr01-SYN1-01-work.md):
+  GPT proposes coupling parent-side spectrum separation with joint
+  placement/integer cost, paired with a method-limit lane. The round is proposed,
+  not launched; project selection, execution and strategy adoption remain
+  separate maintainer/GPT decisions.
 - [CDX1/02 full chat-return snapshot](rounds/ar02/2026-09-22-ar02-CDX1-02-work.md): the
   maintainer-supplied transcript contains two separate returns. The first is the
   reproduced $2^{27}$ certificate; the second explicitly reports completed flat
