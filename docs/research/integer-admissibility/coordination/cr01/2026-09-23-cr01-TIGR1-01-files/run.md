@@ -22,3 +22,13 @@ Ceilings: at most 300,000 cycle/coefficient checks; no dependencies, network, ex
 Intended command: `python3 code/cycle_audit.py --output data/cycle-audit.jsonl` from this directory. The exact source and completed evidence will be committed before return. The script will log Python/platform identity and terminal counters; no unavailable local raw stream is a premise. `data/cycle-audit.jsonl` is append-only per batch, with a final terminal record when complete. Any separately used parent-hull checker and its compact witness will be linked here after it exists.
 
 No computation has run at this preregistration commit. Actual environment, counters, hashes, outcome and delivered artifact links will be appended after execution.
+
+## Checkpoint and bounded continuation, before the next execution
+
+The first checker completed 44,278 cycle/coefficient checks with zero discrepancies. Its source is retained unchanged as `code/cycle_audit.py`. The independently derived stronger motif proof is now in [cycle-kernel.md](results/cycle-kernel.md), commit `2fc094e602d7570ad384badc7d000868e89fd638`.
+
+Continuation uses the SAME coefficient/state domain, with no enlargement: `code/cycle_audit_v2.py` additionally checks the length-four and length-five span inequalities and the full six-motif classification. Expected checks remain 44,278, cumulative 88,556, below the original ceiling. This is an author regression, not an independent implementation.
+
+Phase 3 now has an explicit analytic construction: H1's zigzag states and CRT translation. Use the single calibration row `(n,u)=(485,306)` and at most three periods selected from `4,5,1000`, provided its exact fitting inequality passes. The general H1 theorem has `u>=400`; this smaller calibration is admitted ONLY by checking its exact hull-fitting inequality, not by claiming it satisfies that gate. Code `parent_hull.py` checks every edge, every cut congruence, positivity, the real root cap, exact middle-hull membership and the variance/width formulas. It may also compute the first prescribed block's actual `n` shortcut steps to exhibit the missing exact middle attainment; this bounded one-block check is diagnostic only, not a basin search or a full-row exclusion.
+
+Commands: `python3 code/cycle_audit_v2.py --output data/cycle-audit-v2.jsonl`; `python3 code/parent_hull.py --output data/parent-hull.jsonl`. Failure preserves the exact case before stopping. Raw per-batch streams remain local until the final artifact map is recorded; a compact transported summary plus the complete checkers is sufficient to reproduce every reported count and witness. No claim depends on an unavailable raw stream.
