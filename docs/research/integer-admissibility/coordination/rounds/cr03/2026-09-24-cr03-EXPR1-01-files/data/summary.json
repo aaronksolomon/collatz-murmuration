@@ -1,0 +1,10 @@
+{
+  "python": "3.13.5",
+  "status": "completed",
+  "rows": 16,
+  "admissible_rows": 15,
+  "enumerated_profiles": 83586,
+  "fixture_profiles": 58,
+  "phase_collisions": 0,
+  "elapsed_seconds": 0.443623
+}
