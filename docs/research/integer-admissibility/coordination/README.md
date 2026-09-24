@@ -19,17 +19,15 @@ agent contract and the round template at the coordination root.
 
 ## Current exchange
 
+- [CR-02 launch contract](rounds/cr02/cr02-launch.md): the sole live round
+  specification, consolidating the common-carrier proposal, current five-column
+  prior-result map and exact `CR02-R0` freeze gate. The contract is launched;
+  no worker lane or computation is active. Its three source proposals remain in
+  Git history rather than as parallel live specifications.
 - [REX1 coordination clarification](process/2026-09-23-process-REX1-01-int.md)
   makes agent identity explicitly lineage-based: a new chat/execution does not
-  inherit the author ID of work it continues. The paired
-  [CR-02 R0 clarification](rounds/cr02/2026-09-23-cr02-REX1-01-prop.md)
-  defines the exact `CR02-R0` shared-carrier freeze/claim-scoping gate without
-  changing CINT1/01's mathematics or CINT1/02's prior-result map.
-- [CR-02 common-carrier proposal](rounds/cr02/2026-09-23-cr02-CINT1-01-prop.md)
-  and its [current prior-result map and source update](rounds/cr02/2026-09-23-cr02-CINT1-02-prop.md):
-  a returned proposal for one shared zero-facing carrier and comparator; the
-  round is proposed, not launched. Read the addendum with the preserved opening
-  proposal. `CINT1` is the same agent instance that reviewed CR-01.
+  inherit the author ID of work it continues. Its shared-object revision rule is
+  instantiated for CR-02 by the launch contract above.
 - [Persistent-ID decision](process/2026-09-23-process-CINT1-02-int.md): one ID
   per agent instance across rounds and remits; typed primary documents and
   topic-local contribution sequences remain adopted. This supersedes the
@@ -285,6 +283,10 @@ state registry. Reuse unchanged source reviews and record only affected deltas.
 
 ### Communication names and timestamps
 
+- Adopted round contract: `rounds/TOPIC/TOPIC-launch.md`. This special shared
+  file has no date, `AGENTID` or contribution number and may supersede live
+  proposal files after maintainer authorization. It does not itself dispatch
+  work or authorize execution. See [AGENTS](AGENTS.md).
 - New contributions: `rounds/TOPIC/YYYY-MM-DD-TOPIC-AGENTID-NN-TYPE.md`, where
   `TYPE` is `work`, `rev`, `int`, `prop`, or `task`. Optional artifacts use the
   exact matching `YYYY-MM-DD-TOPIC-AGENTID-NN-files/` directory in the same

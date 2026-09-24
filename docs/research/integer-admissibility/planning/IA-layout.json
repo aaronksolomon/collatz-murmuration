@@ -2711,7 +2711,6 @@
     "docs/research/integer-admissibility/coordination/rounds/cr01/2026-09-23-cr01-CINT1-01-files/data/audit.json": "e5718dce48080abb414e5b395ae575f18fe98c6158c6dfa7d170e029f6915c0c",
     "docs/research/integer-admissibility/coordination/rounds/cr01/2026-09-23-cr01-CINT1-01-files/outcomes/integration-plan.md": "79ee07ba3dfb8e9a5595a4b73ba3b516fb8b3d14bc7819fd9ee2aefb34f28b64",
     "docs/research/integer-admissibility/coordination/rounds/cr01/2026-09-23-cr01-CINT1-01-files/run.md": "16b53a613d6d61b065ee99cf6a6a8c8e38adaf268755057032025a9f192aec21",
-    "docs/research/integer-admissibility/coordination/rounds/cr02/2026-09-23-cr02-CINT1-01-prop.md": "e153d5e4e8e61e7a84ce00d1b41a93917c9d1dd2abeab3418045bae16b14cd57",
     "docs/research/integer-admissibility/coordination/process/2026-09-23-process-CINT1-01-prop.md": "7abb5e757e14463b3c098b15baadb68ab476c4a004f084c085b022156b27a380",
     "docs/research/integer-admissibility/coordination/process/2026-09-23-process-NAME1-01-int.md": "9d0bda97f12275fec9fadc30c4420cdc1ee5a51370dd04ed6d10a14406bb5a89"
   },
@@ -2757,7 +2756,6 @@
     "docs/research/integer-admissibility/coordination/rounds/cr01/2026-09-23-cr01-CINT1-01-work.md": "docs/research/integer-admissibility/coordination/cr01/2026-09-23-cr01-CINT1-01-work.md",
     "docs/research/integer-admissibility/coordination/rounds/cr01/2026-09-23-cr01-CINT1-01-files/outcomes/integration-plan.md": "docs/research/integer-admissibility/coordination/cr01/2026-09-23-cr01-CINT1-01-files/outcomes/integration-plan.md",
     "docs/research/integer-admissibility/coordination/rounds/cr01/2026-09-23-cr01-CINT1-01-files/run.md": "docs/research/integer-admissibility/coordination/cr01/2026-09-23-cr01-CINT1-01-files/run.md",
-    "docs/research/integer-admissibility/coordination/rounds/cr02/2026-09-23-cr02-CINT1-01-prop.md": "docs/research/integer-admissibility/coordination/cr02/2026-09-23-cr02-CINT1-01-prop.md",
     "docs/research/integer-admissibility/archive/intake-through-2026-09-09/IA-SP13.3-hard-edge-audit.md": "docs/research/integer-admissibility/IA-SP13.3-hard-edge-audit.md",
     "docs/research/integer-admissibility/archive/intake-through-2026-09-09/IA-SP13.3-unification-audit.md": "docs/research/integer-admissibility/IA-SP13.3-unification-audit.md",
     "docs/research/integer-admissibility/archive/intake-through-2026-09-09/IA-post-returns-theory-audit.md": "docs/research/integer-admissibility/IA-post-returns-theory-audit.md",
@@ -4055,6 +4053,18 @@
     [
       "docs/research/integer-admissibility/direct-exclusion/plateau-polynomial-atlas/navigation/README.md",
       "notebooks/nb%20explainers/ppa-window-atlas.ipynb"
+    ],
+    [
+      "docs/research/integer-admissibility/coordination/process/2026-09-23-process-REX1-01-int.md",
+      "docs/research/integer-admissibility/coordination/rounds/cr02/2026-09-23-cr02-REX1-01-prop.md"
+    ],
+    [
+      "docs/research/integer-admissibility/coordination/process/2026-09-23-process-CINT1-02-int.md",
+      "docs/research/integer-admissibility/coordination/rounds/cr02/2026-09-23-cr02-CINT1-02-prop.md"
+    ],
+    [
+      "docs/research/integer-admissibility/coordination/rounds/cr01/2026-09-23-cr01-CINT1-02-int.md",
+      "docs/research/integer-admissibility/coordination/rounds/cr02/2026-09-23-cr02-CINT1-02-prop.md"
     ]
   ]
 }

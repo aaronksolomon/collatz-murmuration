@@ -1,5 +1,11 @@
 # Round <stable ID> — <target>
 
+This template is for an agent-owned contribution. Once a round is adopted,
+Codex may consolidate its live proposal set into the special shared
+`rounds/TOPIC/TOPIC-launch.md` contract described in [AGENTS](AGENTS.md). A
+launch file has no date, `AGENTID` or contribution number and is not an agent
+lane return.
+
 Lane ID: TOPIC/AGENTID/NN
 Type: work | rev | int | prop | task
 Path: rounds/TOPIC/YYYY-MM-DD-TOPIC-AGENTID-NN-TYPE.md

@@ -48,6 +48,31 @@ novelty. Each lane repeats or extends the relevant rows for claims it develops;
 the round reviewer consolidates final relationships and dispositions in its own
 return without rewriting another lane's published file.
 
+### Adopted round launch
+
+After the maintainer adopts or reconciles an opening proposal, Codex may replace
+the live proposal set with exactly one round-level launch contract:
+
+```text
+rounds/TOPIC/TOPIC-launch.md
+```
+
+`launch` is a special shared file type, not an agent contribution: it has no
+date, `AGENTID` or contribution number. It is the authoritative live round
+contract and contains the accepted target and scope, governing sources, compact
+claim-to-prior-result map, authority and execution limits, lane remits, shared-
+object revision gate when applicable, outcome tree and source receipt. It must
+state separately whether the contract is adopted, workers are assigned, and
+execution is active; creating it does not itself dispatch an agent, authorize a
+computation or external model call, promote a result, or change program strategy.
+
+Once the launch contract is dependency-closed, superseded `prop` files may be
+removed from the live tree only with maintainer authorization; Git history keeps
+their original contents and attribution. Repair current navigation to the launch
+file, but do not rewrite protected historical records. Agents do not edit the
+shared launch file concurrently. They publish proposed changes or results in
+their own typed documents, and Codex integrates accepted launch revisions.
+
 ### Shared-object freeze gate
 
 When parallel lanes are intended to prove claims about the SAME carrier,
@@ -143,7 +168,8 @@ rounds/ar03/2026-09-23-ar03-AGT1-01-files/
   process proposal, or `task` for a bounded assignment. Type states document
   purpose, not proof status, approval or write authority. Do not rename a file
   merely because its status changes. A `task` filename uses its author's ID;
-  name the assigned agent separately in the header.
+  name the assigned agent separately in the header. The round-level `launch`
+  file described above is the sole exception to this agent-owned naming pattern.
 - Cite a contribution compactly as `AGT1/01` after its full path has been linked
   once, with the round named when needed. `TOPIC/AGENTID/NN` is unambiguous.
 
