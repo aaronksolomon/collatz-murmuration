@@ -1,6 +1,6 @@
 # RABT1 CR-03 corridor audit
 
-Owner: `cr03/RABT1/01`. Shared model: `CR03-R0` at `32d5e452228f845071ddcc066934bcf8dd2f1ed1`. Candidate proofs: [corridor-allocation.md](results/corridor-allocation.md), first publication `f4be7bc`. Status: preregistered; no research execution yet.
+Owner: `cr03/RABT1/01`. Shared model: `CR03-R0` at `32d5e452228f845071ddcc066934bcf8dd2f1ed1`. Candidate proofs: [corridor-allocation.md](results/corridor-allocation.md), first publication `f4be7bc`. Status: completed; exact source and evidence delivered, independent reproduction pending.
 
 ## Frozen domain and predicates
 
@@ -26,4 +26,12 @@ Any mismatch: preserve complete inputs and stop dependent checks; correct the an
 
 ## Terminal receipt
 
-Pending execution and evidence delivery. No generated evidence is claimed present yet.
+Preregistration committed at `fe3a407353082f77b1b7b7b32fe566104773d213` before execution. Exact source was created locally and syntax-checked, then launched detached as `nohup timeout 60s python3 -u code/corridor_audit.py --output data`, PID 533. Container directory: `/mnt/data/cr03/2026-09-24-cr03-RABT1-01-files/`; redundant launch log `/mnt/data/cr03-corridor-audit.log`. Python **3.13.5**, standard library only. The project default Python 3.12 was not falsely reported as this run's interpreter. Wall duration recorded by the program: 0.668679 seconds; completed without either resource/counter ceiling being reached. Memory was not independently measured; 256 MiB was the intended bound, not a measured peak.
+
+**Run outcome:** 12 core rows; 4,085 legal profiles including 12 mechanical profiles; 4,024 positive-rise record groups; 4,073 positive-rise profile/table checks; 2,623 narrow record groups; 5,396 boundary-pattern count comparisons; 1,375 exact coordinate-range comparisons; 147,732 independently generated interval-allocation systems; 16,758 predecessor-height equivalence checks and 2,394 adjacent-height uniqueness sets. **Zero discrepancies.** These are finite author self-checks, not independent review, a seed-feasibility result, a cycle search or theorem promotion.
+
+**Delivered artifacts:** [source](code/corridor_audit.py), [summary](data/corridor-audit.json), [checkpoint stream](data/progress.jsonl). No unavailable raw evidence is required for reproduction. The published proof's subsequent endpoint-notation and per-witness-rigidity clarifications do not change any audited predicate or frozen model clause.
+
+Executed source SHA-256: `b2d4b0252f4d53fb7f2eb16070deb2c934995c983c1740cdf139b52c844b34bb`. Executed source Git blob: `627ecec7123879d8d9ab93d2b91e8959870fb5db`, equal to the connector-fetched committed blob. Summary Git blob: `f259baf10b34f34f3c012bece8a0cedd7a974efb`; checkpoints Git blob: `ccea8f6fc099adf033773086e1bf72685f53cb03`; both match local executed-output hashes. One manual summary-transport error in the n=12 row count was corrected before return by restoring exact executed bytes; no program result or aggregate counter changed.
+
+Source publication `ab3731b`; final summary correction `7c7aefe`; checkpoints `a986568`. The last pre-write head `84802b56a15bd003591dd601fd1a84a1f3b355e7` is preserved by this owned-file-only update. No rerun, domain expansion, dependency install, external model or full repository test suite followed completion.
