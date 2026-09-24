@@ -1,0 +1,69 @@
+{
+  "checks": {
+    "RABT_forbidden_mean": 9,
+    "RABT_geometric_third_height": 3,
+    "RABT_lower_moment_gap": 9,
+    "RABT_root_width": 3,
+    "RABT_three_sources": 3,
+    "RABT_zero_unfiltered_slack": 9,
+    "TIGR_lower_passes": 9,
+    "TIGR_remote_projection": 3,
+    "TIGR_root_width": 3,
+    "TIGR_seven_sources": 3,
+    "TIGR_source_cancel": 3,
+    "TIGR_upper_moment_gap": 9,
+    "WF_subunit_widths": 1,
+    "affine_arc_exact": 3,
+    "arc_distinct": 3,
+    "arc_integral_start": 3,
+    "arc_parity": 80,
+    "arc_positive_units": 3,
+    "arc_seam": 3,
+    "crt_exact": 3
+  },
+  "result": {
+    "WF_widths": [
+      "255/256",
+      "87/128"
+    ],
+    "finite_paths": [
+      {
+        "CRT": 478063,
+        "Q": 884736,
+        "entrance": 19311,
+        "name": "CFOX1",
+        "rhoP": 355627,
+        "rhoV": 7,
+        "states": 20,
+        "threshold": "272/13"
+      },
+      {
+        "CRT": 3100447,
+        "Q": 21233664,
+        "entrance": 216863,
+        "name": "TIGR1",
+        "rhoP": 3325043,
+        "rhoV": 23,
+        "states": 24,
+        "threshold": "2742/139"
+      },
+      {
+        "CRT": 35134371967,
+        "Q": 347892350976,
+        "entrance": 774633599,
+        "name": "RABT1",
+        "rhoP": 196700871371,
+        "rhoV": 31,
+        "states": 39,
+        "threshold": "837474/7153"
+      }
+    ],
+    "integer_row_witnesses": 0,
+    "rational_mixtures": 18,
+    "rows": 3
+  },
+  "seconds": 1.1933376540000609,
+  "source_sha256": "d6bdd4de59bb698a7eeab2efce247f19c0b954ce1798aa03892660f901695208",
+  "stage": "identities",
+  "status": "passed"
+}

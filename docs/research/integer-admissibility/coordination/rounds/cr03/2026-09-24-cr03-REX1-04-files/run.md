@@ -19,3 +19,28 @@ Python standard library only. One independent `code/verify_cr03.py` with separat
 Each stage flushes progress to an append-only local JSONL file and writes a compact stage result including actual counters, source assumptions and terminal status. Stop the affected stage at the first discrepancy or resource ceiling; preserve failure evidence. Optional corrections to the reviewer checker are recorded as such, never concealed as author defects. Completed verification code and compact outputs will be committed here. Command shape: `python verify_cr03.py STAGE OUTDIR`.
 
 The integration package additionally gets bounded non-research tests for safe path handling, source-hash guards, idempotence, prefix preservation and refusal of conflicts; these perform no mathematical search. The final receipt will distinguish proof review, independent fixture checks, author reports, unexecuted operations, and Codex's remaining mechanical placement.
+
+## Closeout — 2026-09-24
+
+The preregistration above was committed as `6cddcedc74494b4e6701238a9a6ad2b2efb9b558` before the independent code ran. It is preserved unchanged. Status: six bounded verification stages completed and passed; two preceding resource-limited implementation attempts preserved; no mathematical discrepancy. Final scope and analytic dispositions: [REX1/04](../2026-09-24-cr03-REX1-04-rev.md).
+
+Executed local source `/mnt/data/cr03_rex1_audit/code/verify_cr03.py`, outputs `/mnt/data/cr03_rex1_audit/data/`, Python 3.13.5, standard library only. Source SHA-256 `d6bdd4de59bb698a7eeab2efce247f19c0b954ce1798aa03892660f901695208`; Git blob `ae143fa93e34dfd340635cb5a509db62d298e616`. The exact source, stage outputs and progress history are all included here; no unavailable local-only input is needed.
+
+| Stage | Terminal counters / scope | Elapsed seconds |
+|---|---|---:|
+| small | 1511 legal profiles, 1493 positive-rise records, 3878 boundary assignments, 1065 narrow records; 7173 checks | 0.044 |
+| identities | 3 fixed row frames, 18 rational mixtures, 3 finite integer paths; 165 checks; no integer row-seed claim | 1.193 |
+| wide | CFOX1/02 fixed integer seed, four sources, 62404 vertex recurrence edges; 62517 checks | 1.124 |
+| narrow | CFOX1/01 fixed integer seed, whole-word roots and required 13-position head/tail arcs per source; 104 checks; no full common-edge replay | 21.075 |
+| spacer | 3 rows and 9 height-two profile controls plus ceiling/cutoff/alphabet checks; 76 checks; no exhaustive downset | 0.084 |
+| moments | 25 local row configurations, 304 first-moment-matched cases, 180 feasible lifts explicitly constructed; 540 checks | 0.035 |
+
+Timings are elapsed measurements from `time.monotonic`, not a separate process-CPU measurement; this table gives the precise interpretation of the review's timing shorthand. These independent counters do not replace or purport to reproduce every author counter.
+
+Two initial implementations stopped at their resource boundaries: the wide stage repeatedly reduced unnecessarily large rational expressions; the narrow stage attempted unnecessary full cyclic processing. The final checker memoizes finite source-value patterns and evaluates only the required short arcs for the larger narrow fixture from exact whole-word numerators. No row, search domain or mathematical hypothesis was enlarged. `data/wide-initial-timeout.json`, `data/narrow-initial-timeout.json` and `data/progress.jsonl` preserve the stopped attempts and subsequent successful runs. The wide outer tool timeout was45 seconds against a40-second planned stage ceiling; this overrun is disclosed, not called a completed check.
+
+`data/summary.json` summarizes the completed exact stage files. The principal asymptotic existence, whole-fiber uniqueness, phase-injectivity and growth theorems are assessed analytically in the review. Their validity is not inferred from finite counters. The two concrete integer-seed witnesses are distinct from the rational calibration mixtures for TIGR1/RABT1's separators.
+
+The non-research placement helper and its eight synthetic unit tests are included in `code/`; `data/placement-tests.txt` records their successful run. A local authenticated checkout was unavailable, so full real-repository rendering/link validation remains the explicit mechanical `--check`/`--stage` step for Codex. Neither that outstanding step nor canonical placement is reported completed here.
+
+Prepublication main refreshed to `3b342c3f7efd242bf0142e625a519607ae96d84e`. The intervening changes relative to the audited snapshot are this preregistration, one coordination publication-route line, and TED1's continuation proposal; none changes the audited mathematical source blobs. Those concurrent files are preserved, and TED1's new continuation is not silently certified by this completed-results audit.

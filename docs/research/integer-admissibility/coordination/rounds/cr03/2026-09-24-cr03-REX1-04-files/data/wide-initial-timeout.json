@@ -1,0 +1,8 @@
+{
+  "event": "resource_limit",
+  "stage": "wide",
+  "status": "stopped",
+  "ceiling_seconds": 40,
+  "outer_timeout_seconds": 45,
+  "reason": "Repeated large-rational coordinate operations; reviewer checker now memoizes finite source-level patterns. No mathematical domain or predicate change."
+}

@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "T3_allowed_support": 180,
+    "T3_exact_column_counts": 180,
+    "T3_nonnegative_rows": 180
+  },
+  "result": {
+    "feasible_cases_constructed": 180,
+    "first_moment_matched_cases": 304,
+    "row_configurations": 25
+  },
+  "seconds": 0.03470523900000444,
+  "source_sha256": "d6bdd4de59bb698a7eeab2efce247f19c0b954ce1798aa03892660f901695208",
+  "stage": "moments",
+  "status": "passed"
+}
