@@ -13,6 +13,7 @@ Baseline: <commit; named local delta/unavailable evidence, if material>
 Round ID: <stable ID; independent of daily message number>
 Owner: <workspace; GPT theory owner; Codex integrator/owned paths>
 Program interface: <governing direction/node, when relevant>
+Shared-object revision: <R0/R1/... when this lane depends on a frozen common object>
 
 Delivery: proposed | active | returned
 Review: pending | reviewed | disputed (identify affected claim)
@@ -54,6 +55,31 @@ Do not assign a new theorem ID while the relationship is unresolved. A new
 proof, notation, operation count, or presentation is not by itself a new claim.
 This is a repository-prior comparison, not an external-literature novelty
 certificate or a second global theorem registry.
+
+## Shared-object revision receipt (when applicable)
+
+For a multi-lane round whose claims must concern one common carrier/comparator,
+the designated owner freezes `R0` before any cross-lane strictness, coverage,
+forcing or method-limit claim is returned. `R0` is a mathematical revision
+label only; it is not a file number, agent identity or theorem ID.
+
+Record compactly:
+
+- domain/carrier and strata;
+- observation/selection policy and information budget;
+- candidate set/window and boundary pins;
+- common witness variables plus the target-to-witness soundness inclusion;
+- complete inherited-comparator ledger (`imposed` / `implied` /
+  `inapplicable` / `omitted`);
+- common objective, budgets/demands and no-double-charge convention;
+- deliberate omissions, controls/nonvacuity and coverage boundary;
+- baseline and applicable prior-result-map revision.
+
+Any change to the mathematical object, witness system, comparator inventory,
+objective/charging rule, observation policy or coverage boundary advances the
+revision to `R1`, `R2`, etc. Later revisions do not retroactively strengthen
+claims proved for earlier ones. Pure link/status/prose repairs need not advance
+the mathematical revision.
 
 ## Return and disposition
 
