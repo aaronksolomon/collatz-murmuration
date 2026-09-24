@@ -387,3 +387,10 @@ limit: discrete middle attainment, compatible internal trajectories, and
 stronger simultaneous GC/DX/RR constraints are not supplied. It is not a
 Collatz-cycle construction or a universal method-impossibility result. Review
 provenance is [CINT1](../../../coordination/rounds/cr01/2026-09-23-cr01-CINT1-01-work.md).
+
+
+## Entry 7 — Common-carrier strictness and seam limits (2026-09-24)
+
+Maintainer-authorized integration after [REX1 independent review](../../../coordination/rounds/cr02/2026-09-24-cr02-REX1-02-rev.md). The [canonical R0 definition](../results/RR-common-carrier-model.md) preserves RABT1's unchanged partial comparator, C6 composition and explicit omissions without allocating a new theorem ID. [RR-R40–RR-R42](../results/RR-common-carrier-results.md) integrate CFOX1's full common witness/exact saturation, TIGR1's height-two and the paired height-one discrete strictness constructions, and CFOX1's fixed-seam/one-generation survival theorem.
+
+Each strictness comparison uses the identical record/root on both sides. The fixed-window quantifiers hold b and ell fixed before moving to sufficiently far upper-approximant rows; no arbitrary adaptive-policy lower bound follows. GC-R11's all-rise selecting cover is not refuted or universally rejected. No neutral child, new whole-row exclusion or noncoprime transfer is established. The shared histogram/rise and forward/backward constraints remain an open mathematical interface, not an adopted strategy change. Original returns and evidence remain unchanged; [integration receipt](../../../coordination/rounds/cr02/2026-09-24-cr02-REX1-03-int.md) records separate post-integration verification.

@@ -11071,3 +11071,60 @@ The durable empirical findings are indexed as UT-E1--UT-E2 in
 the two-panel exact first-descent census and the exact sparse charged census
 through $u=500$. Historical July computations are retained there as
 `UT-C1`--`UT-C5`, with `U-C1`--`U-C5` as legacy aliases.
+
+
+## Common-carrier geometry, integer heights and finite-seam limits
+
+The common domain is $n=u+z$, $0<z<u$, $\gcd(n,u)=1$, $D=2^n-3^u>1$,
+with maximum-walk-rooted legal bridges. The unchanged partial model and its
+soundness inclusion are defined in
+[CR02-R0](integer-admissibility/descent-completion/relative-response/results/RR-common-carrier-model.md).
+Its deliberate omissions are part of every model-specific statement below.
+
+- **GC-R10 — Exact least-rise interpolation and two-sided envelopes. Proved.**
+  Consecutive anchored heights require exactly their total positive variation,
+  subject to mechanical upward capacities. A prescribed intermediate height
+  adds its distance outside the interval between its neighboring anchor heights.
+  The resulting one-point range is exact under rise at most $R$ before histogram
+  restrictions; joint points use joint variation, not independent charges.
+  [Source](integer-admissibility/direct-exclusion/geometric-complexity/results/GC-rise-results.md).
+- **GC-R11 — All-rise selection and monotone hidden corridors. Proved.**
+  Recording every rising edge with a two-bit 11 observation uses $|O|=R$ and
+  $|A|\le\min(u,2R+3)$, exhausts the exact rise budget, and forces unobserved
+  edges to be nonincreasing. It covers all positive-rise legal/zero profiles in
+  all terminal-gap strata at that cost; it is not a rejected cover. $R=0$ is
+  the separate mechanical case.
+  [Source](integer-admissibility/direct-exclusion/geometric-complexity/results/GC-rise-results.md).
+- **DX-R24 — Phase-aligned predecessor and successor height constraints. Proved.**
+  At anchored odd unit state $x_s$ and height $h_s$, predecessor height $h$ needs
+  $k=1+a_{s-1}+h-h_s\ge1$ and $[2^kx_s]_9\in\{4,7\}$. Successor height is
+  $h_t+1+a_t-\nu_2(3x_t+1)$. The same source, residual histogram and joint
+  variation budget yield necessary cuts. Full propagation is reconstructive.
+  [Source](integer-admissibility/direct-exclusion/preimage-cover/results/DX-phase-height-results.md).
+- **DX-R25 — Terminal height floors and last-peak localization. Proved.**
+  At $g=1$ and $n/u<5/3$, root residues $19,31,55,67,91,103$ modulo108
+  require last-two-height maxima at least $3,2,1,4,0,1$. Under GC-R11 these
+  also bound the last recorded peak. Other heights/root classes and terminal
+  strata are not uniformly rejected.
+  [Source](integer-admissibility/direct-exclusion/preimage-cover/results/DX-phase-height-results.md).
+- **RR-R40 — Sparse full common witnesses and exact repayment saturation. Proved.**
+  For $u\ge9$, $\log_2 3<n/u<8/5$ and $4096D\le3^u$, an explicit
+  nonreconstructing height-one record with $(\ell,K,M)=(2,3,2)$ has one
+  legal-source-hull/integer-anchor/actual-segment witness and exact
+  $\operatorname{Demand}=\operatorname{Budget}$ in frozen R0.
+  [Source](integer-admissibility/descent-completion/relative-response/results/RR-common-carrier-results.md).
+- **RR-R41 — Parameterized strictness of discrete predecessor cuts. Proved.**
+  A height-two family at $u\ge192$, $19/12<n/u<8/5$, $15000D\le3^u$
+  and paired height-one families at $u\ge9$, $\log_2 3<n/u<8/5$,
+  $8192D\le3^u$ are R0-feasible but rejected by the specified one/two-edge
+  cut at the identical record/root. Same-record legal populations are
+  exponential; no zero existence or whole-row rejection follows.
+  [Source](integer-admissibility/descent-completion/relative-response/results/RR-common-carrier-results.md).
+- **RR-R42 — Fixed finite seam-window survival. Proved.**
+  For each fixed seam span $b\ge1$ and physical horizon $\ell\ge1$,
+  sufficiently far upper approximants to $\log_2 3$ admit a common R0 witness
+  with $\operatorname{Demand}=\operatorname{Budget}$, also surviving the named
+  one-generation predecessor/successor source cuts. This is not survival of
+  arbitrary interior/adaptive observations, growing propagation or the
+  all-rise covering policy.
+  [Source](integer-admissibility/descent-completion/relative-response/results/RR-common-carrier-results.md).

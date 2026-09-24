@@ -27,3 +27,8 @@ geometry and positive-row Green formula. These are symbolic deductions;
 no numerical search or new compute outcome is involved. They do not prove
 integer realization, a high-complexity relaxation gap, or full-row exclusion.
 The derivations are available for independent review. No directions changed.
+
+
+## Entry 2 — Common-carrier rise geometry integration (2026-09-24)
+
+Maintainer-authorized integration after [REX1 independent review](../../../coordination/rounds/cr02/2026-09-24-cr02-REX1-02-rev.md). [GC-R10–GC-R11](../results/GC-rise-results.md) retain RABT1's exact least-rise/one-point envelope and all-rise observation cover with monotone hidden corridors. Exactness is before histogram restrictions; the selecting cover is not universally rejected. The R=0 mechanical branch is separate. No new numerical study, direction change or whole-row exclusion is claimed. The [integration receipt](../../../coordination/rounds/cr02/2026-09-24-cr02-REX1-03-int.md) separates source acceptance from post-integration verification.

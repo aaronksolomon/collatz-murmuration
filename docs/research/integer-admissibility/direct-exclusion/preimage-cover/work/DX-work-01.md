@@ -958,3 +958,8 @@ optimization, collision repair without double charging, and ternary-atom flow.
 Their finite-horizon, common-grid, and model-realization restrictions are part
 of the results. No zero-necessary congestion theorem, row exclusion, or
 uniform zero coverage is inferred.
+
+
+## Entry 21 — Phase-aligned integer-height integration (2026-09-24)
+
+Maintainer-authorized integration after [REX1 review](../../../coordination/rounds/cr02/2026-09-24-cr02-REX1-02-rev.md). [DX-R24–DX-R25](../results/DX-phase-height-results.md) consolidate TIGR1's predecessor-height cut, RABT1's phase-aware successor/rise/histogram screen, and their joint terminal table/last-peak localization. Elementary inverse arithmetic is imported, not rediscovered. The full common-model strictness constructions are kept together as [RR-R41](../../../descent-completion/relative-response/results/RR-common-carrier-results.md), rather than duplicated in DX. No root-class coverage, all-g terminal table or whole-row exclusion is asserted. No directions or original evidence were changed; [receipt](../../../coordination/rounds/cr02/2026-09-24-cr02-REX1-03-int.md) records the remaining verification boundary.
