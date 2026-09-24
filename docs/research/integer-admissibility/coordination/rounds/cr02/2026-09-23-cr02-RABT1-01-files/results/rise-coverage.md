@@ -1,6 +1,6 @@
 # RABT1 — Rise-budget coverage and phase-aware integer successors
 
-Date: 2026-09-23. Status: candidate analytic statements with proofs; independent review and canonical promotion pending. Follows the [results standard](../../../../../../../results-file-standard.md). Shared model: **CR02-R0**, frozen in [RABT1/01 Entry 2](../../2026-09-23-cr02-RABT1-01-work.md), commit `76a9d49d71cefe1cbd4a37b30a2c19ca5bd34c2a`. These are sound refinements of R0, NOT a silent revision of its base relation. No full-row exclusion or full-baseline strictness is asserted.
+Date: 2026-09-23. Status: candidate analytic statements with proofs; independent review and canonical promotion pending. Follows the [results standard](../../../../../../results-file-standard.md). Shared model: **CR02-R0**, frozen in [RABT1/01 Entry 2](../../2026-09-23-cr02-RABT1-01-work.md), commit `76a9d49d71cefe1cbd4a37b30a2c19ca5bd34c2a`. These are sound refinements of R0, NOT a silent revision of its base relation. No full-row exclusion or full-baseline strictness is asserted.
 
 ## Prior comparison before claims
 
@@ -172,3 +172,45 @@ Established analytically: an exact anchor/rise envelope; a quantified all-g cove
 Not established: a complete R0 integer witness removed by these cuts; uniform exclusion of the covered class; a small observation bound for every high-R zero; external novelty. The geometric extra-rise control is not substituted for S1. TIGR1 may test the discrete successor screen or a stronger internal source cut on R0; CFOX1 may seek a complete simultaneous witness. Any later adoption into the base relation requires R1, while the present sound-refinement and coverage statements stay pinned to R0.
 
 Sources: [GC-R3–R7](../../../../../direct-exclusion/geometric-complexity/results/GC-response-results.md), [DX-R18](../../../../../direct-exclusion/preimage-cover/results/DX-factor-results.md), [DX-R19–R23](../../../../../direct-exclusion/preimage-cover/results/DX-transport-results.md), [DXF.C5–C7](../../../../../direct-exclusion/preimage-cover/proofs/DX-factor-connector.md), and the [shared R0 receipt](../../2026-09-23-cr02-RABT1-01-work.md). Exact finite audits, if run, will use this contribution's preregistered run record; none is a proof premise.
+
+## 5. Collaboration extension — terminal root classes force the LAST peak
+
+**Bound Result. Status: proved candidate corollary.** Import [TIGR1/01 Entry 2, PRE/T1/T2](../../2026-09-23-cr02-TIGR1-01-work.md), inspected blob `d6714482efb8414d2b0bede5c6c327c31a63fe46`. Its inverse unit test is the arithmetic premise; the new contribution here is its complete first terminal root-class table and localization to the mandatory saturated-record tail. This is still a sound refinement of R0, not a change to R0 or a full-row exclusion.
+
+Take $g=1$ and $n/u<5/3$. The core gives $a_{u-2}=1$, and this slope gives $a_{u-3}=0$. Set $Y=(4x-1)/3$. The R0 terminal pins and unit condition leave exactly the following six root residues modulo 108:
+
+| $x\bmod108$ | $Y\bmod9$ | Allowed $L_{u-2}\bmod6$ | Necessary $\max(L_{u-3},L_{u-2})$ floor |
+|---|---:|---|---:|
+| 19 | 7 | 2, 4 | 3 |
+| 31 | 5 | 1, 3 | 2 |
+| 55 | 1 | 0, 2 | 1 |
+| 67 | 8 | 3, 5 | 4 |
+| 91 | 4 | 0, 4 | 0 |
+| 103 | 2 | 1, 5 | 1 |
+
+These are necessary floors, not claims of joint attainability or sufficiency. The 67-row is exactly TIGR1-T1/T2; it is credited, not reissued as a new result.
+
+**Proof.** The boundary class is $x\equiv7\pmod{12}$. Write $x=7+12j$ modulo108. Then $Y\equiv7j\pmod9$, so excluding $3\mid Y$ removes $j=0,3,6$, leaving the displayed classes. If $h=L_{u-2}$, the preceding odd exponent is $k=2+h$, and TIGR1-PRE requires $2^{2+h}Y\pmod9\in\{4,7\}$. The period-six table gives the displayed height residues and minima $h_*=2,1,0,3,0,1$.
+
+For the first four classes (19,31,55,67), the smallest permitted h is $h_*$ and $Z=(2^{2+h_*}Y-1)/3\equiv1\pmod3$. The next permitted h is at least $h_*+2$. If both last two heights were at most $h_*$, they would have to satisfy $L_{u-2}=h_*$ and $k'=1+L_{u-3}-h_*=1$ (positivity uses $a_{u-3}=0$). But $(2Z-1)/3$ is not an integer. Thus their maximum is at least $h_*+1$. For classes91 and103 the one-edge minima already give the displayed floors; no stronger second-edge claim is needed. This proves all six rows using only the same two physical odd edges.
+
+For an all-rise record with R>0, let $t_* =\max O$ and let $H_{\rm tail}=h_{t_*+1}$, the recorded height immediately after the last rise. There are no later rises in ANY legal completion of this record, so
+
+```math
+H_{\rm tail}\ge\max\{L_{u-3},L_{u-2}\}
+\quad(g=1,\ n/u<5/3).
+\tag{RC.11}
+```
+
+Indeed the last rise cannot be at u-2 because the terminal height is zero; it cannot be at u-3 because a_{u-3}=0. Both displayed phases therefore lie in the subsequent nonincreasing corridor. Consequently the table's final column is a necessary lower bound on the LAST recorded peak, even when much higher peaks occur earlier. For R=0 put H_tail=0; the same table is a necessary condition for the mechanical case.
+
+**Coverage consequence.** Every zero in the displayed slope/g stratum enters the all-rise record class of §2, and its candidate root must lie in one of the six table classes with the corresponding last-peak floor. For example, all saturated records with H_tail<=2 are rejected at roots19 and67 modulo108, even if their GLOBAL maximum height is arbitrarily larger. This is a genuine excluded record/root subclass and a mandatory localization law. It does not prove that every root class or every saturated record is rejected. The other g strata remain covered by §2's observation policy, but not by this specialized six-row table; the general PRE formula uses $Y=(2^{g+1}x-1)/3$ and $k=3+h-g$.
+
+The forward screen in §3 and TIGR1's backward screen may be combined on the SAME residual histogram and joint variation budget. Do not count the same predicted position or excursion twice. This extension changes no frozen R0 data field: t_* and H_tail are derived from the already recorded complete rise set.
+
+| Added claim | Strongest repository prior | Relationship | Genuine delta | Disposition / owner |
+|---|---|---|---|---|
+| Six-class terminal floors | TIGR1-PRE/T1/T2; PS terminal pins | corollary / finite residue completion | Complete current boundary-class coverage, not only root67 | Candidate analytic table; RABT1, credit TIGR1 |
+| Last-peak localization and rejected saturated subclasses | TIGR1 height floor + RC.4–RC.6 | strengthening of placement consequence / coverage corollary | Terminal demand cannot be paid by an unrelated earlier peak | Retain for joint coverage; RABT1 |
+
+The bounded audit registered before this extension checks §§1–3 and the fixed geometric controls, not this six-row table. The table has the direct modular proof above; no extra execution or unregistered extension was performed.
