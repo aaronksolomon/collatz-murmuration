@@ -21,3 +21,19 @@ Python standard library only; one small source `code/review_audit.py`, run in bo
 Each stage streams and flushes phase records to `OUTDIR/progress.jsonl` and writes a compact stage JSON result. The exact code and compact outputs will be committed in this matching directory. Local execution paths and interpreter version will be recorded at close. Logs may remain local only when every verification input, output and error needed for reproduction is in the committed record.
 
 Success supports the fixed checks only; analytic acceptance still rests on reviewed proofs. A discrepancy blocks only the affected claim pending diagnosis. Final status/counters will be appended after execution.
+
+## Closure — 2026-09-24
+
+**Current status: completed, zero discrepancies.** Preregistration was committed at `be6e8d3156b8948ba6c92e96d0ca9268389c587f` before either stage. The preregistration above is preserved as the original run contract.
+
+Execution environment: Python3.13.5, standard library only, local working directory `/mnt/data/rex1-review`. Commands were bounded by `timeout 40s`, using `python /mnt/data/rex1-review/code/review_audit.py small /mnt/data/rex1-review/data` and the corresponding `witness` command. Both stages finished without a timeout or failure. No separate resident-memory measurement was instrumented; do not treat the 1GiB planning ceiling as a measured peak.
+
+The exact [source](code/review_audit.py) has SHA-256 `43179745b22e4ff60b55626ed6376db435dea9b62812eeca6aa4c221b52dc1f8` and Git blob `1f888f7e58f364db78780c8fc4c393cb697221db`; the published source blob matches the executed bytes.
+
+[Small-domain result](data/small.json): 8 rows, 367 profiles, 6458 anchored-height groups, 47287 one-point envelope comparisons, 367 covering records, 3996 predecessor-equivalence checks, 1334 admissible two-edge checks, six terminal floors and three geometric controls. Status passed; wall time0.242084495 seconds.
+
+[Fixed-witness result](data/witness.json): four fixed source profiles and 12 direct anchor-kernel evaluations, four residue-selection recipes giving three distinct roots. CFOX1 original and paired recipes coincide at154642999; TIGR1-S1A gives94519615; TIGR1-S1B gives154643071. All anchor/segment/injection/metadata checks and declared rejecting filters passed. The fixed count formulas give exponent2650 for the height-one family and4556 bits for the height-two binomial count. Status passed; wall time1.866196160 seconds.
+
+[Flushed progress](data/progress.jsonl) preserves row, source and fixture checkpoints. No evidence needed for these checks remains solely in unavailable local logs. Source-cap and signed-hull feasibility use the checked legal same-record endpoint sources and the analytic convexity proof; the script is not a generic polytope solver. Exact repayment saturation uses constant anchored states and a verified ceiling-attaining tuple, not floating-point optimization.
+
+This verifier was independently written by REX1 from the declared formulas. It is not a byte-for-byte replay of the author programs and does not reproduce their complete counters. The finite-window asymptotic theorem was reviewed analytically only. No research-domain expansion, external model, dependency installation, full forward orbit or full repository tests were performed. Mathematical acceptance and Codex canonical integration remain separate.

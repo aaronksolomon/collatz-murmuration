@@ -1,0 +1,107 @@
+{
+  "height_one_toggle_exponent": 2650,
+  "height_two_count_bits": 4556,
+  "kernel_checks": 12,
+  "mechanical_root_floor": 206178386,
+  "phase": "witness",
+  "python": "3.13.5",
+  "row": [
+    24727,
+    15601,
+    9126
+  ],
+  "status": "passed",
+  "wall_seconds": 1.8661961600000154,
+  "witnesses": [
+    {
+      "anchors": [
+        154642999,
+        231964499,
+        206190665
+      ],
+      "exact_saturation": "constant anchors and ceiling-attaining feasible tuple",
+      "green_anchors_checked": 3,
+      "histogram": {
+        "0": 9127,
+        "1": 6474
+      },
+      "label": "CFOX-original",
+      "observed_endpoints": [
+        347946749,
+        154642999
+      ],
+      "pre_heights": [],
+      "rise": 6474,
+      "root": 154642999,
+      "two_edge_pairs": []
+    },
+    {
+      "anchors": [
+        154642999,
+        231964499,
+        206190665
+      ],
+      "exact_saturation": "constant anchors and ceiling-attaining feasible tuple",
+      "green_anchors_checked": 3,
+      "histogram": {
+        "0": 9127,
+        "1": 6474
+      },
+      "label": "CFOX-paired",
+      "observed_endpoints": [
+        347946749,
+        154642999
+      ],
+      "pre_heights": [],
+      "rise": 6474,
+      "root": 154642999,
+      "two_edge_pairs": []
+    },
+    {
+      "anchors": [
+        94519615,
+        141779423,
+        126026153
+      ],
+      "exact_saturation": "constant anchors and ceiling-attaining feasible tuple",
+      "green_anchors_checked": 3,
+      "histogram": {
+        "0": 3,
+        "1": 13317,
+        "2": 2281
+      },
+      "label": "TIGR-S1A",
+      "observed_endpoints": [
+        141779423
+      ],
+      "pre_heights": [],
+      "rise": 2282,
+      "root": 94519615,
+      "two_edge_pairs": []
+    },
+    {
+      "anchors": [
+        154643071,
+        231964607,
+        206190761
+      ],
+      "exact_saturation": "constant anchors and ceiling-attaining feasible tuple",
+      "green_anchors_checked": 3,
+      "histogram": {
+        "0": 9127,
+        "1": 6474
+      },
+      "label": "TIGR-S1B",
+      "observed_endpoints": [
+        347946911,
+        154643071
+      ],
+      "pre_heights": [
+        1
+      ],
+      "rise": 6474,
+      "root": 154643071,
+      "two_edge_pairs": []
+    }
+  ]
+}

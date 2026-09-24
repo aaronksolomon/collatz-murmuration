@@ -1,0 +1,18 @@
+{"n": 5, "phase": "small-row", "profiles": 2, "u": 3}
+{"n": 7, "phase": "small-row", "profiles": 5, "u": 4}
+{"n": 8, "phase": "small-row", "profiles": 7, "u": 5}
+{"n": 9, "phase": "small-row", "profiles": 14, "u": 5}
+{"n": 11, "phase": "small-row", "profiles": 42, "u": 6}
+{"n": 12, "phase": "small-row", "profiles": 66, "u": 7}
+{"n": 13, "phase": "small-row", "profiles": 132, "u": 7}
+{"n": 13, "phase": "small-row", "profiles": 99, "u": 8}
+{"phase": "small", "status": "passed", "wall_seconds": 0.2420844950000003}
+{"phase": "source-kernel", "source": "low7"}
+{"phase": "source-kernel", "source": "low6"}
+{"phase": "source-kernel", "source": "high4"}
+{"phase": "source-kernel", "source": "high6"}
+{"label": "CFOX-original", "phase": "witness", "root": 154642999, "status": "passed"}
+{"label": "CFOX-paired", "phase": "witness", "root": 154642999, "status": "passed"}
+{"label": "TIGR-S1A", "phase": "witness", "root": 94519615, "status": "passed"}
+{"label": "TIGR-S1B", "phase": "witness", "root": 154643071, "status": "passed"}
+{"phase": "witness", "status": "passed", "wall_seconds": 1.8661961600000154}

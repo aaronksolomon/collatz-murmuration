@@ -195,6 +195,7 @@ them. Label hypotheses, failed attempts, partial coverage and unverified
 computation. Each lane writes only its own primary document and files directory;
 read other lanes freely and cite them by full path or compact lane ID. Before
 every push, fetch and integrate concurrent advances without force.
+Before reporting publication blocked, check the available authorized GitHub write actions or authenticated Git route; a read-only checkout alone does not establish that your owned coordination files cannot be published.
 
 When a `work` contribution is complete, append a final synthesis and set status
 `returned`. Other types record their applicable terminal status without changing
