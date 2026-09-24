@@ -48,6 +48,38 @@ novelty. Each lane repeats or extends the relevant rows for claims it develops;
 the round reviewer consolidates final relationships and dispositions in its own
 return without rewriting another lane's published file.
 
+### Shared-object freeze gate
+
+When parallel lanes are intended to prove claims about the SAME carrier,
+comparator, relaxation, dataset or other mathematical object, the opening
+specification must name a shared-object revision gate. The designated owner
+publishes the first frozen mathematical specification as **R0** in that owner's
+typed primary document. `R0` is a local mathematical revision label, not an
+`AGENTID`, lane number, theorem/result ID or global registry entry.
+
+Exploration may begin before R0 is frozen, but a returned cross-lane strictness,
+coverage, forcing or method-limit claim must cite the exact shared revision
+(`R0`, `R1`, ...). The minimum shared-revision receipt is:
+
+1. domain/carrier family and any strata or parameter range;
+2. observation/selection policy and information or reconstruction accounting;
+3. candidate set/window and exact boundary pins;
+4. one common witness/state variable system and the soundness inclusion from
+   every genuine target object into that system;
+5. inherited comparator ledger: each relevant prior restriction marked
+   `imposed`, `implied`, `inapplicable` or `omitted`;
+6. common objective(s), budget/demand quantities and charging conventions;
+7. deliberate relaxations, nonvacuity/control conditions and coverage boundary;
+8. source baseline plus the applicable claim-to-prior-result-map revision.
+
+A mathematical change to items 1–7 creates the next shared revision (`R1`,
+`R2`, ...). Source-link repairs, proof-status updates or prose clarifications
+that leave the mathematical object unchanged need not advance the revision.
+Claims proved against an older revision retain that scope; later strengthening
+does not retroactively upgrade them. A lane may attack a proposed future
+revision, but it must say so explicitly rather than calling it the shared
+baseline.
+
 ## One lane, one typed primary document
 
 Every new coordination contribution uses one typed primary document inside its
@@ -86,6 +118,18 @@ rounds/ar03/2026-09-23-ar03-CINT1-01-files/
   or another unambiguous lineage reference. The round opener confirms each
   participating instance's existing ID and records its remit separately.
   Never recycle a retired ID or let two independent instances share one.
+- **Identity follows actor lineage, not project continuity.** Continuing the
+  same round, task, mathematical context, model family or remit does NOT make a
+  new chat/execution the same agent instance. Reading, reviewing or extending a
+  contribution also does not transfer its author's ID to the current actor.
+  Before writing a new primary document, ask: "Is this the same continuing
+  chat/execution lineage that already owns this ID?" If not, use an unused ID
+  or an explicit maintainer-assigned ID.
+- Never infer the current `AGENTID` from the file being continued. For example,
+  a new chat reading a `CINT1` proposal is not `CINT1` unless that chat is
+  independently known to be the continuing `CINT1` lineage. On an instance's
+  first contribution, the lineage field may say that it is a new independent
+  instance, how its ID was assigned, and "first contribution: this file."
 - A changed remit or model within the same continuing instance does not change
   `AGENTID`; record those changes in the header. A new execution instance does
   not inherit its predecessor's ID merely because it receives the same task or
