@@ -36,3 +36,21 @@ This phase is declared BEFORE its execution. Read CFOX1/01 Entry 2 at blob `11ce
 Inspect ONLY the same three fixed rows above, at most 16000 positions each. Verify both legal vertices, same histogram/rise, exact interpolation and PS hull, every R0 metadata gate, the three anchored states and their OddNext images, both actual two-step segments, and the absence of a two-predecessor integer realization with both heights at most one. Check the symbolic independent-toggle carrier construction by its local admissibility rules and generator, NOT by enumerating its exponential choices. At most three new constructed witnesses; no root scan or long trajectories. Use exact integers/Fraction and standard library only; <=45 seconds; checkpoint each row; preserve failure and stop if any clause fails.
 
 Intended second command: `python3 code/height_one_audit.py --output data/height-one-audit.jsonl`. The same favored/adverse/null dispositions apply. The arithmetic predecessor rule is inherited; the discriminator is strictness against the frozen full R0 witness system, including the exact GC-R7 height-one hull and actual observed segments. No phase-4 execution has occurred at this append.
+
+## Final terminal receipt and artifact map
+
+**Completed; delivery complete.** Phase 4 was preregistered at `2e19d6f1dcfd9ba35ae103ad5ef079dfda40d378` before execution. It completed in 0.367 seconds on the same Python/platform, checking the same three rows: two outside-gate records and one exact height-one R0 witness at (24727,15601), with zero discrepancies. Its root is 154643071, histogram (9127,6474), rise 6474, and its same-record legal family has at least 2^2650 profiles. Both observed two-step segments and all three OddNext images pass; the local two-predecessor realization with H=1 is empty. This is a self-check of S1, not independent review or a row-exclusion run.
+
+| Delivered artifact | Contents |
+|---|---|
+| [inverse_height_audit.py](code/inverse_height_audit.py) | Exact executed PRE/table and height-two R0 checker |
+| [height_one_audit.py](code/height_one_audit.py) | Exact executed paired height-one R0 checker; imports the preceding local module |
+| [audit.jsonl](data/audit.jsonl) | Original streamed first-run outcomes, including 95,498 local/table checks |
+| [witness-compact.json](data/witness-compact.json) | Exact height-two profile generator, root, interpolation formula, hashes and expected certificate |
+| [height-one-audit.jsonl](data/height-one-audit.jsonl) | Original streamed phase-4 outcomes |
+| [height-one-witness-24727-15601.json](data/height-one-witness-24727-15601.json) | Exact height-one generator, root, interpolation formula, hashes and expected certificate |
+| [inverse-height.md](results/inverse-height.md) | Analytic proofs and complete shared-model/prior comparison; no finite run is a premise |
+
+The first run also generates `data/witness-24727-15601.json` with the full hexadecimal interpolation fraction. That longer generated file is intentionally not committed: the compact certificate supplies its exact generator and fraction formula, and the delivered checker recreates it. Its filename in the preserved JSONL is a local-output event, not a claim that this generated file is tracked. No unavailable input or external raw stream is needed to reproduce either run.
+
+Second executed source: Git-blob SHA1 `d0d5af905c7b64ab596f55034aacf7ebabd1b89d`, SHA256 `9563321609b9d1cd398e2b31225a9ae973627bf575ec7a6483539b7ef6dac60c`. Both fetched GitHub source blob hashes match the executed source bytes. Exact source commits: `0eb7fdf` and `713b9bd`; proof `7317689`; last compact evidence `099a767`. All other paths are untouched. Reproduce to fresh output filenames to avoid appending duplicate run events. No dependency install, external model, root census, full repository test suite or domain enlargement was performed.
