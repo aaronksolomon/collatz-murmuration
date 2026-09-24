@@ -196,6 +196,7 @@ computation. Each lane writes only its own primary document and files directory;
 read other lanes freely and cite them by full path or compact lane ID. Before
 every push, fetch and integrate concurrent advances without force.
 Before reporting publication blocked, check the available authorized GitHub write actions or authenticated Git route; a read-only checkout alone does not establish that your owned coordination files cannot be published.
+Use the authenticated GitHub low-level write path: create blobs for owned or explicitly authorized files and verify their SHAs against the intended bytes; create one tree using the current `main` commit's tree as `base_tree` and one commit with that head as parent; re-check `main`, rebuild against any advance, and fast-forward its ref with `force=false`.
 
 When a `work` contribution is complete, append a final synthesis and set status
 `returned`. Other types record their applicable terminal status without changing
