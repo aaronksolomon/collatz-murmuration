@@ -11,17 +11,18 @@ Create each named research round under its stable lowercase ID:
 rounds/TOPIC/
 ```
 
-Keep all communications, work files and artifact directories for that round in
-this folder. Do not create per-agent or per-date subfolders, and do not split a
-round across multiple folders. Non-round workflow and shared-baseline records
-belong in `process/`.
+Keep all communications, typed primary documents and artifact directories for
+that round in this folder. Do not create per-agent or per-date subfolders, and
+do not split a round across multiple folders. Non-round workflow and shared-
+baseline records belong in `process/`.
 
 ## Opening a round
 
 The agent that creates a named round owns its opening specification. Before
-dispatching parallel lanes, create the round folder and the opening work file,
-identify the governing direction/result sources, and initialize a compact
-claim-to-prior-result map for every declared target or expected contribution.
+dispatching parallel lanes, create the round folder and the opening proposal or
+work document, identify the governing direction/result sources, and initialize
+a compact claim-to-prior-result map for every declared target or expected
+contribution.
 Use the theory result index for discovery, then confirm the comparison against
 the authoritative result statements; an index synopsis alone is not a semantic
 overlap check. External-literature novelty remains a separate review.
@@ -47,59 +48,78 @@ novelty. Each lane repeats or extends the relevant rows for claims it develops;
 the round reviewer consolidates final relationships and dispositions in its own
 return without rewriting another lane's published file.
 
-## One lane, two parallel paths
+## One lane, one typed primary document
 
-Every new coordination contribution uses a work file inside its round folder:
+Every new coordination contribution uses one typed primary document inside its
+round folder:
 
 ```text
-rounds/TOPIC/YYYY-MM-DD-TOPIC-CODE-NN-work.md
+rounds/TOPIC/YYYY-MM-DD-TOPIC-AGENTID-NN-TYPE.md
 ```
 
 If it has supporting artifacts, use the exact same stem with `files`:
 
 ```text
-rounds/TOPIC/YYYY-MM-DD-TOPIC-CODE-NN-files/
+rounds/TOPIC/YYYY-MM-DD-TOPIC-AGENTID-NN-files/
 ```
 
 Example:
 
 ```text
-rounds/ar03/2026-09-22-ar03-FOX1-01-work.md
-rounds/ar03/2026-09-22-ar03-FOX1-01-files/
+rounds/ar03/2026-09-22-ar03-CARR1-01-work.md
+rounds/ar03/2026-09-22-ar03-CARR1-01-files/
 ```
 
 - `TOPIC` is the round's stable compact slug, preferably one established ID such
   as `ar03` or `ce02`; it must match the containing round folder and must not be
   renamed between agents.
-- `CODE` is a self-selected or maintainer presented agent identifier: round-stable 3–5 character uppercase alphanumeric codename beginning with a letter, such as `FOX1`, `JJ2`, or `CDX1`. Check active files before claiming it. Record it in the round contract when one exists.
-- `NN` is that codename's two-digit contribution number within the topic, starting
-  at `01` and increasing across dates. Continue `100` without wrapping.
-- Cite a lane compactly as `FOX1/01` after its full path has been linked once.
-  Thus `JJ2/01 refutes FOX1/01 §3` is unambiguous inside the named topic.
+- `AGENTID` is a round-scoped, purpose-bearing identifier: 3–8 uppercase
+  alphanumeric characters beginning with a letter, such as `ARCH1`, `CARR1`,
+  `FORC1`, `ADVR1`, `REV1`, `INT1`, or `CDX1`. The round opener assigns it and
+  records its remit before dispatch. It identifies the lane's function, not a
+  personality, permanent actor or cross-round chat lineage. Check the round
+  folder before claiming it; never reuse one ID for a different remit in the
+  same round.
+- A continuation of the same remit retains `AGENTID`; a materially different
+  remit takes a new purpose-bearing ID. Record the actual actor/model/execution
+  lineage separately in the header when relevant. The same actor may therefore
+  use different IDs in different rounds.
+- `NN` is the two-digit contribution number within `(TOPIC, AGENTID)`, starting
+  at `01` and increasing across types and dates. Continue `100` without wrapping.
+- `TYPE` is `work` for a research ledger/return, `rev` for review or audit,
+  `int` for an integration disposition/receipt, `prop` for a research, round or
+  process proposal, or `task` for a bounded assignment. Type states document
+  purpose, not proof status, approval or write authority. Do not rename a file
+  merely because its status changes.
+- Cite a contribution compactly as `CARR1/01` after its full path has been linked
+  once. Thus `REV1/01 qualifies CARR1/01 §3` is unambiguous inside the round.
 
-The work file is always present. The files directory is optional. This is one
-scheme, not a choice between message and bundle types. Existing communications
-retain their published names.
+Use only the primary-document types the work needs; do not create five files by
+default. The files directory is optional and omits `TYPE` so all artifacts for
+one numbered contribution stay together. Existing published communications and
+citations retain their names.
 
-## Work file lifecycle
+## Primary document lifecycle
 
-Start the work file with: full lane ID, created timestamp with UTC offset/timezone,
-owner/codename, recipients, baseline commit, topic/round, scope, owned paths and
-status `active`. Lead with disposition, mathematical delta, scope boundary and
-next owner. An opening-round work file must also contain the initialized
-claim-to-prior-result map specified above before lane dispatch.
+Start the primary document with: full lane ID, type, created timestamp with UTC
+offset/timezone, assigned remit, actual actor/lineage when relevant, recipients,
+baseline commit, topic/round, scope, owned paths and delivery/review/integration
+status. Lead with disposition, mathematical delta, scope boundary and next
+owner. An opening-round proposal or work document must also contain the
+initialized claim-to-prior-result map specified above before lane dispatch.
 
 Append useful partial results while active so other agents can inspect and cite
 them. Label hypotheses, failed attempts, partial coverage and unverified
-computation. Each lane writes only its own work file and files directory; read
-other lanes freely and cite them by full path or compact lane ID. Before every
-push, fetch and integrate concurrent advances without force.
+computation. Each lane writes only its own primary document and files directory;
+read other lanes freely and cite them by full path or compact lane ID. Before
+every push, fetch and integrate concurrent advances without force.
 
-When complete, append a final synthesis and set status `returned`. After another
-lane cites the returned work, treat it as published. Put a correction in the next
-increment instead of rewriting its meaning. A synthesis must include every
-declared lane or explicitly list lanes still pending; do not call it final while a
-declared lane remains active.
+When a `work` contribution is complete, append a final synthesis and set status
+`returned`. Other types record their applicable terminal status without changing
+type. After another lane cites a returned contribution, treat it as published.
+Put a correction in the next increment instead of rewriting its meaning. A
+synthesis must include every declared lane or explicitly list lanes still
+pending; do not call it final while a declared lane remains active.
 
 Coordination work is a receipt and staging surface. Canonical mathematics remains
 in owning results/proof files after Codex review and integration.
@@ -114,11 +134,11 @@ Create only the contents the contribution needs:
 | `code/` | Exact source and small fixtures needed to reproduce the work |
 | `data/` | Small reviewable inputs and outputs suitable for Git |
 | `evidence/` | Compact certificates, hashes and independent-check outputs |
-| `outcomes/` | Compact run-outcome summaries when the work file cannot represent several runs cleanly |
+| `outcomes/` | Compact run-outcome summaries when the primary document cannot represent several runs cleanly |
 | `results/` | Candidate statements or proofs awaiting canonical integration |
 
 Do not create empty directories or placeholders. Link every used artifact from
-the work file. Large raw streams remain outside Git under the owning
+the primary document. Large raw streams remain outside Git under the owning
 `working_data/` when the filesystem is shared; `run.md` must say they are
 local-only. A remote return that depends on unavailable raw evidence is not
 reproducible: commit a compact certificate and checker or mark the affected claim

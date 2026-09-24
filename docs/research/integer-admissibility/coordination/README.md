@@ -9,7 +9,7 @@ chronology in work ledgers, selection in directions, and raw evidence in
 ## Directory layout
 
 Named research rounds live under `rounds/<round-id>/`. A round folder owns all
-of that round's communications, lane work files and matching artifact
+of that round's communications, typed primary documents and matching artifact
 directories. Use the stable lowercase round ID for the folder, for example
 `rounds/ar02/`; do not split one round across date or agent directories.
 
@@ -19,6 +19,14 @@ agent contract and the round template at the coordination root.
 
 ## Current exchange
 
+- [CR-02 common-carrier proposal](rounds/cr02/2026-09-23-cr02-CINT1-01-prop.md):
+  a returned proposal for one shared zero-facing carrier and comparator; the
+  round is proposed, not launched. Its transitional `CINT1` identity predates
+  the adopted purpose-bearing agent-ID convention.
+- [Typed-file proposal](process/2026-09-23-process-CINT1-01-prop.md) and
+  [naming integration](process/2026-09-23-process-NAME1-01-int.md): typed primary
+  documents are adopted, with round-scoped mnemonic agent IDs replacing stable
+  global codenames. Existing published names remain unchanged.
 - [CR-01 coherent integer-realization proposal](rounds/cr01/2026-09-22-cr01-SYN1-01-work.md):
   GPT proposed coupling parent-side spectrum separation with joint
   placement/integer cost, paired with a method-limit lane. The resulting round
@@ -98,7 +106,7 @@ of scope, direction, resources or unresolved priorities to maintainer/GPT chat.
 
 ## Canonical writes and synchronization
 
-GPT may create **new** agent-owned coordination work files and matching artifact
+GPT may create **new** agent-owned coordination primary documents and matching artifact
 directories directly on `main`, following the scoped
 [agent contract](AGENTS.md). It does not edit published messages, another lane's
 work/files, shared round records, canonical results/directions, navigation or
@@ -185,9 +193,9 @@ Follow the [computation contract](../../../workflow/computation.md) and scoped
 [agent contract](AGENTS.md). Connected GPT theory agents may write and run bounded
 code inside an assigned active theory round under the maintainer's standing
 authorization. Artifact-bearing or parallel work uses one lane-owned pair: a
-required `*-work.md` plus its optional matching `*-files/` directory. The
+typed primary document plus its optional matching `*-files/` directory. The
 directory's `run.md` records computation before launch; code and compact evidence
-travel with the work file. This permission does not
+travel with the primary document. This permission does not
 cover paid API/model dispatch, external services, dependency installation,
 open-ended searches or material resource/scope expansion.
 
@@ -249,18 +257,21 @@ state registry. Reuse unchanged source reviews and record only affected deltas.
 
 ### Communication names and timestamps
 
-- New work: `rounds/TOPIC/YYYY-MM-DD-TOPIC-CODE-NN-work.md`; optional artifacts
-  use the exact matching `YYYY-MM-DD-TOPIC-CODE-NN-files/` directory in the same
+- New contributions: `rounds/TOPIC/YYYY-MM-DD-TOPIC-AGENTID-NN-TYPE.md`, where
+  `TYPE` is `work`, `rev`, `int`, `prop`, or `task`. Optional artifacts use the
+  exact matching `YYYY-MM-DD-TOPIC-AGENTID-NN-files/` directory in the same
   round folder. See [AGENTS](AGENTS.md).
-- Date: `America/Los_Angeles`. `CODE` is the agent's self-selected round-stable
-  3–5 character codename. `NN` is that code's contribution sequence within the
-  topic, starting at `01`, independent of other lanes.
-- Use a compact citation such as `FOX1/01` only after linking the full path once.
+- Date: `America/Los_Angeles`. `AGENTID` is an assigned round-scoped mnemonic
+  for the lane's purpose, not a permanent actor identity. `NN` is that ID's
+  contribution sequence within the topic across all types, starting at `01`.
+- Use a compact citation such as `CARR1/01` only after linking the full path once.
   Agent-local numbering removes the global allocation race; no counter file or
   renumbering is needed.
-- Header: full lane ID, author/code, recipient, full creation timestamp including
-  UTC offset/timezone, baseline, topic/round, scope and status.
+- Header: full lane ID, type, assigned remit, actor/lineage when relevant,
+  recipient, full creation timestamp including UTC offset/timezone, baseline,
+  topic/round, scope and status.
 - Preserve old communication names and their sequence identities. Apply the paired
   format prospectively; do not rename published history.
 
-[Original naming adoption](process/2026-09-21-00-comms-naming.md).
+[Original naming adoption](process/2026-09-21-00-comms-naming.md);
+[current typed-ID decision](process/2026-09-23-process-NAME1-01-int.md).

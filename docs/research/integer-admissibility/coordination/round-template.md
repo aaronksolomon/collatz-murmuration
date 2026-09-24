@@ -1,9 +1,11 @@
 # Round <stable ID> — <target>
 
-Lane ID: TOPIC/CODE/NN
-Path: rounds/TOPIC/YYYY-MM-DD-TOPIC-CODE-NN-work.md
+Lane ID: TOPIC/AGENTID/NN
+Type: work | rev | int | prop | task
+Path: rounds/TOPIC/YYYY-MM-DD-TOPIC-AGENTID-NN-TYPE.md
 Created: YYYY-MM-DD HH:MM:SS ±HH:MM (America/Los_Angeles)
-From: <author / role; round-stable codename>
+Assigned remit: <purpose represented by AGENTID>
+Actor / lineage: <author, model, chat or execution lineage when relevant>
 To: <recipient(s)>
 In reply to: <message link, if applicable>
 Baseline: <commit; named local delta/unavailable evidence, if material>
@@ -38,8 +40,8 @@ artifacts in the exact same-stem `*-files/` directory.
 The round-opening owner initializes this table before lane dispatch. Use the
 theory result index for discovery and confirm each comparison in the linked
 authoritative source. Add rows as the round develops; lane owners carry their
-relevant rows in their own work files, and the final reviewer consolidates the
-dispositions.
+relevant rows in their own primary documents, and the final reviewer consolidates
+the dispositions.
 
 | Proposed claim or target | Strongest repository prior | Relationship | Genuine delta required | Disposition / owner |
 |---|---|---|---|---|
