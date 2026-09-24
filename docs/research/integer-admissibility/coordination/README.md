@@ -19,6 +19,12 @@ agent contract and the round template at the coordination root.
 
 ## Current exchange
 
+- [REX1 coordination clarification](process/2026-09-23-process-REX1-01-int.md)
+  makes agent identity explicitly lineage-based: a new chat/execution does not
+  inherit the author ID of work it continues. The paired
+  [CR-02 R0 clarification](rounds/cr02/2026-09-23-cr02-REX1-01-prop.md)
+  defines the exact `CR02-R0` shared-carrier freeze/claim-scoping gate without
+  changing CINT1/01's mathematics or CINT1/02's prior-result map.
 - [CR-02 common-carrier proposal](rounds/cr02/2026-09-23-cr02-CINT1-01-prop.md)
   and its [current prior-result map and source update](rounds/cr02/2026-09-23-cr02-CINT1-02-prop.md):
   a returned proposal for one shared zero-facing carrier and comparator; the
@@ -109,10 +115,14 @@ agent contract and the round template at the coordination root.
 
 `AGENTID` identifies one persistent agent instance, not one of the roles above.
 Retain it across rounds, remits and document types; give independent chats, forks
-and parallel executions different IDs. Record the role and first-contribution
-or lineage reference in the header. The round opener confirms the participating
-instance's ID rather than allocating a new role code for an existing instance.
-Known correction: `SYN2` was a mistaken alias of the same `CINT1` chat, whose
+and parallel executions different IDs. **Project, prompt and remit continuity do
+not establish actor continuity.** A new instance must not copy the author ID from
+the document it is reading or extending; it retains an ID only when that exact
+chat/execution lineage is known to own it, otherwise it receives an unused ID.
+Record the role and first-contribution or lineage reference in the header. The
+round opener confirms the participating instance's ID rather than allocating a
+new role code for an existing instance. Known correction: `SYN2` was a mistaken
+alias of the same `CINT1` chat, whose
 [first contribution](rounds/cr01/2026-09-23-cr01-CINT1-01-work.md) fixes its identity.
 Do not infer mappings for other historical IDs without evidence.
 
