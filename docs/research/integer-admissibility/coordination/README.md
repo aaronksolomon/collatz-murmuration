@@ -20,10 +20,10 @@ agent contract and the round template at the coordination root.
 ## Current exchange
 
 - [CR-01 coherent integer-realization proposal](rounds/cr01/2026-09-22-cr01-SYN1-01-work.md):
-  GPT proposes coupling parent-side spectrum separation with joint
-  placement/integer cost, paired with a method-limit lane. The round is proposed,
-  not launched; project selection, execution and strategy adoption remain
-  separate maintainer/GPT decisions.
+  GPT proposed coupling parent-side spectrum separation with joint
+  placement/integer cost, paired with a method-limit lane. The resulting round
+  is complete; it produced scoped canonical results and method boundaries, not
+  a new row exclusion or strategy adoption.
 - CR-01 review and bounded theory returns are delivered in
   [CREV1/01](rounds/cr01/2026-09-23-cr01-CREV1-01-work.md),
   [CFOX1/01](rounds/cr01/2026-09-23-cr01-CFOX1-01-work.md),
@@ -33,9 +33,8 @@ agent contract and the round template at the coordination root.
   [CINT1 comparative review](rounds/cr01/2026-09-23-cr01-CINT1-01-work.md)
   accepted the scoped analytic core, and Codex integrated it as `DX-R19`–`R23`,
   `GC-R8`–`R9`, and `RR-R36`–`R39`. The review audit is retained without a
-  duplicate local replay. It found no new row exclusion or strategy change;
-  CR-01 administrative closure remains unrecorded because of the returned-lane
-  metadata inconsistency noted by CINT1.
+  duplicate local replay. It found no new row exclusion or strategy change.
+  TIGR1's stale active header is corrected, and CR-01 is closed.
 - [CDX1/02 full chat-return snapshot](rounds/ar02/2026-09-22-ar02-CDX1-02-work.md): the
   maintainer-supplied transcript contains two separate returns. The first is the
   reproduced $2^{27}$ certificate; the second explicitly reports completed flat
