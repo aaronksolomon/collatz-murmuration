@@ -19,14 +19,21 @@ agent contract and the round template at the coordination root.
 
 ## Current exchange
 
-- [CR-02 common-carrier proposal](rounds/cr02/2026-09-23-cr02-CINT1-01-prop.md):
+- [CR-02 common-carrier proposal](rounds/cr02/2026-09-23-cr02-CINT1-01-prop.md)
+  and its [current prior-result map and source update](rounds/cr02/2026-09-23-cr02-CINT1-02-prop.md):
   a returned proposal for one shared zero-facing carrier and comparator; the
-  round is proposed, not launched. Its transitional `CINT1` identity predates
-  the adopted purpose-bearing agent-ID convention.
-- [Typed-file proposal](process/2026-09-23-process-CINT1-01-prop.md) and
-  [naming integration](process/2026-09-23-process-NAME1-01-int.md): typed primary
-  documents are adopted, with round-scoped mnemonic agent IDs replacing stable
-  global codenames. Existing published names remain unchanged.
+  round is proposed, not launched. Read the addendum with the preserved opening
+  proposal. `CINT1` is the same agent instance that reviewed CR-01.
+- [Persistent-ID decision](process/2026-09-23-process-CINT1-02-int.md): one ID
+  per agent instance across rounds and remits; typed primary documents and
+  topic-local contribution sequences remain adopted. This supersedes the
+  round-scoped role-ID portion of the earlier
+  [naming integration](process/2026-09-23-process-NAME1-01-int.md), which remains
+  historical. The [original proposal](process/2026-09-23-process-CINT1-01-prop.md)
+  is preserved; existing published names are not bulk-migrated.
+- [AR-02 parent-separator source links](rounds/ar02/2026-09-23-ar02-CINT1-01-rev.md):
+  working RR/TFT/TRA links for the moved, hash-protected PS return. The original
+  bytes and the layout registry's historical-origin mapping remain unchanged.
 - [CR-01 coherent integer-realization proposal](rounds/cr01/2026-09-22-cr01-SYN1-01-work.md):
   GPT proposed coupling parent-side spectrum separation with joint
   placement/integer cost, paired with a method-limit lane. The resulting round
@@ -42,7 +49,9 @@ agent contract and the round template at the coordination root.
   accepted the scoped analytic core, and Codex integrated it as `DX-R19`–`R23`,
   `GC-R8`–`R9`, and `RR-R36`–`R39`. The review audit is retained without a
   duplicate local replay. It found no new row exclusion or strategy change.
-  TIGR1's stale active header is corrected, and CR-01 is closed.
+  TIGR1's stale active header is corrected, and CR-01 is closed. The
+  [current handoff correction](rounds/cr01/2026-09-23-cr01-CINT1-02-int.md)
+  supersedes the preserved review's obsolete request for acceptance/integration.
 - [CDX1/02 full chat-return snapshot](rounds/ar02/2026-09-22-ar02-CDX1-02-work.md): the
   maintainer-supplied transcript contains two separate returns. The first is the
   reproduced $2^{27}$ certificate; the second explicitly reports completed flat
@@ -97,6 +106,15 @@ agent contract and the round template at the coordination root.
 | Connected GPT | Joint theory leadership: technical mathematics, exact hypotheses, proof architecture, adversarial assessment and synthesis within agreed scope. May run bounded supporting code in its owned work/file pair. Critically tests intuitive proposals. |
 | Codex agents | Source/scope verification, repository integrity, implementation, focused tests, authorized execution, provenance and canonical integration. |
 | API theory/audit agents | Assigned bounded lemma, alternative attack or independent review; no independent program, repository-write or execution authority. |
+
+`AGENTID` identifies one persistent agent instance, not one of the roles above.
+Retain it across rounds, remits and document types; give independent chats, forks
+and parallel executions different IDs. Record the role and first-contribution
+or lineage reference in the header. The round opener confirms the participating
+instance's ID rather than allocating a new role code for an existing instance.
+Known correction: `SYN2` was a mistaken alias of the same `CINT1` chat, whose
+[first contribution](rounds/cr01/2026-09-23-cr01-CINT1-01-work.md) fixes its identity.
+Do not infer mappings for other historical IDs without evidence.
 
 Neither agreement nor role authority makes an unsupported claim proved. Codex
 may block affected promotion for a concrete evidence/hypothesis conflict, not
@@ -261,17 +279,17 @@ state registry. Reuse unchanged source reviews and record only affected deltas.
   `TYPE` is `work`, `rev`, `int`, `prop`, or `task`. Optional artifacts use the
   exact matching `YYYY-MM-DD-TOPIC-AGENTID-NN-files/` directory in the same
   round folder. See [AGENTS](AGENTS.md).
-- Date: `America/Los_Angeles`. `AGENTID` is an assigned round-scoped mnemonic
-  for the lane's purpose, not a permanent actor identity. `NN` is that ID's
-  contribution sequence within the topic across all types, starting at `01`.
-- Use a compact citation such as `CARR1/01` only after linking the full path once.
-  Agent-local numbering removes the global allocation race; no counter file or
-  renumbering is needed.
-- Header: full lane ID, type, assigned remit, actor/lineage when relevant,
-  recipient, full creation timestamp including UTC offset/timezone, baseline,
-  topic/round, scope and status.
+- Date: `America/Los_Angeles`. `AGENTID` persists across rounds for one agent
+  instance; role and remit belong in the header. `NN` is that ID's contribution
+  sequence within the topic across all types and dates, starting at `01`.
+- Use a compact citation such as `CINT1/01` only after linking the full path once;
+  include the topic when context is ambiguous. Agent-local numbering removes
+  the global allocation race; no counter file or renumbering is needed.
+- Header: full lane ID, type, persistent agent ID, assigned remit, actor/lineage
+  and first-contribution reference, recipient, full creation timestamp including
+  UTC offset/timezone, baseline, topic/round, scope and status.
 - Preserve old communication names and their sequence identities. Apply the paired
   format prospectively; do not rename published history.
 
 [Original naming adoption](process/2026-09-21-00-comms-naming.md);
-[current typed-ID decision](process/2026-09-23-process-NAME1-01-int.md).
+[current persistent-ID decision](process/2026-09-23-process-CINT1-02-int.md).

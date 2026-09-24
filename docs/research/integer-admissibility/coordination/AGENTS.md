@@ -66,47 +66,58 @@ rounds/TOPIC/YYYY-MM-DD-TOPIC-AGENTID-NN-files/
 Example:
 
 ```text
-rounds/ar03/2026-09-22-ar03-CARR1-01-work.md
-rounds/ar03/2026-09-22-ar03-CARR1-01-files/
+rounds/ar03/2026-09-23-ar03-CINT1-01-work.md
+rounds/ar03/2026-09-23-ar03-CINT1-01-files/
 ```
 
 - `TOPIC` is the round's stable compact slug, preferably one established ID such
   as `ar03` or `ce02`; it must match the containing round folder and must not be
   renamed between agents.
-- `AGENTID` is a round-scoped, purpose-bearing identifier: 3–8 uppercase
-  alphanumeric characters beginning with a letter, such as `ARCH1`, `CARR1`,
-  `FORC1`, `ADVR1`, `REV1`, `INT1`, or `CDX1`. The round opener assigns it and
-  records its remit before dispatch. It identifies the lane's function, not a
-  personality, permanent actor or cross-round chat lineage. Check the round
-  folder before claiming it; never reuse one ID for a different remit in the
-  same round.
-- A continuation of the same remit retains `AGENTID`; a materially different
-  remit takes a new purpose-bearing ID. Record the actual actor/model/execution
-  lineage separately in the header when relevant. The same actor may therefore
-  use different IDs in different rounds.
+- `AGENTID` is a persistent cross-round identifier for ONE agent instance:
+  3–8 uppercase alphanumeric characters beginning with a letter. One continuing
+  chat sequence or agent execution lineage keeps one ID across topics, rounds,
+  dates, document types and changes of remit. It identifies the author, not a
+  role, personality, model family or assignee. `CINT1` is this continuing
+  review/proposal agent; a new role does not require a new ID.
+- Allocate an unused ID once when a new independent agent instance starts.
+  Independent chats, forks and parallel workers need distinct IDs; a resumed
+  instance retains its existing ID. Check existing coordination identities
+  before allocation, and record a link to the instance's first contribution
+  or another unambiguous lineage reference. The round opener confirms each
+  participating instance's existing ID and records its remit separately.
+  Never recycle a retired ID or let two independent instances share one.
+- A changed remit or model within the same continuing instance does not change
+  `AGENTID`; record those changes in the header. A new execution instance does
+  not inherit its predecessor's ID merely because it receives the same task or
+  context. Historical aliases are documented, not reassigned to new instances.
 - `NN` is the two-digit contribution number within `(TOPIC, AGENTID)`, starting
   at `01` and increasing across types and dates. Continue `100` without wrapping.
+  The sequence is topic-local; the agent identity is not.
 - `TYPE` is `work` for a research ledger/return, `rev` for review or audit,
   `int` for an integration disposition/receipt, `prop` for a research, round or
   process proposal, or `task` for a bounded assignment. Type states document
   purpose, not proof status, approval or write authority. Do not rename a file
-  merely because its status changes.
-- Cite a contribution compactly as `CARR1/01` after its full path has been linked
-  once. Thus `REV1/01 qualifies CARR1/01 §3` is unambiguous inside the round.
+  merely because its status changes. A `task` filename uses its author's ID;
+  name the assigned agent separately in the header.
+- Cite a contribution compactly as `CINT1/01` after its full path has been linked
+  once, with the round named when needed. `TOPIC/AGENTID/NN` is unambiguous.
 
 Use only the primary-document types the work needs; do not create five files by
 default. The files directory is optional and omits `TYPE` so all artifacts for
 one numbered contribution stay together. Existing published communications and
-citations retain their names.
+citations retain their names; document legacy identity mappings without guessing
+that two historical role IDs belong to the same instance. The superseding
+[persistent-ID decision](process/2026-09-23-process-CINT1-02-int.md) governs new work.
 
 ## Primary document lifecycle
 
 Start the primary document with: full lane ID, type, created timestamp with UTC
-offset/timezone, assigned remit, actual actor/lineage when relevant, recipients,
-baseline commit, topic/round, scope, owned paths and delivery/review/integration
-status. Lead with disposition, mathematical delta, scope boundary and next
-owner. An opening-round proposal or work document must also contain the
-initialized claim-to-prior-result map specified above before lane dispatch.
+offset/timezone, persistent agent ID, assigned remit, actual actor/lineage and
+first-contribution reference, recipients, baseline commit, topic/round, scope,
+owned paths and delivery/review/integration status. Lead with disposition,
+mathematical delta, scope boundary and next owner. An opening-round proposal or
+work document must also contain the initialized claim-to-prior-result map
+specified above before lane dispatch.
 
 Append useful partial results while active so other agents can inspect and cite
 them. Label hypotheses, failed attempts, partial coverage and unverified

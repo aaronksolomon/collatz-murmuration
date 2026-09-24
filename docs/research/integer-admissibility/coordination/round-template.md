@@ -4,9 +4,10 @@ Lane ID: TOPIC/AGENTID/NN
 Type: work | rev | int | prop | task
 Path: rounds/TOPIC/YYYY-MM-DD-TOPIC-AGENTID-NN-TYPE.md
 Created: YYYY-MM-DD HH:MM:SS ±HH:MM (America/Los_Angeles)
-Assigned remit: <purpose represented by AGENTID>
-Actor / lineage: <author, model, chat or execution lineage when relevant>
-To: <recipient(s)>
+Persistent agent ID: <one ID per agent instance, unchanged across rounds/remits>
+Assigned remit: <current task or role; independent of AGENTID>
+Actor / lineage: <continuing chat or execution instance; link first contribution>
+To: <recipient(s); assigned agent ID separately for a task>
 In reply to: <message link, if applicable>
 Baseline: <commit; named local delta/unavailable evidence, if material>
 Round ID: <stable ID; independent of daily message number>
@@ -21,7 +22,9 @@ Disposition: continue | revise | park | audit | reconcile (authority reference)
 Use only applicable fields. Append partial updates while active and finish with one
 compact synthesis. Start updates with disposition, delta and next owner; use
 established IDs/symbols and source links, defining new shorthand once. Put any
-artifacts in the exact same-stem `*-files/` directory.
+artifacts in the exact same-stem `*-files/` directory. `AGENTID` identifies the
+authoring instance, not its remit; retain it across rounds. `NN` advances within
+`(TOPIC, AGENTID)` across all types and dates.
 
 ## Contract
 
