@@ -1,0 +1,108 @@
+{
+  "counts": {
+    "all_rise_groups": 4024,
+    "boundary_patterns": 5396,
+    "coordinate_ranges": 1375,
+    "core_rows": 12,
+    "interval_systems": 147732,
+    "legal_profiles": 4085,
+    "mechanical_profiles": 12,
+    "narrow_groups": 2623,
+    "narrow_predecessor_sets": 2394,
+    "predecessor_heights": 16758,
+    "table_checks": 4073
+  },
+  "discrepancies": 0,
+  "elapsed_seconds": 0.668679,
+  "pattern_cap_reached": false,
+  "python": "3.13.5",
+  "rows": [
+    {
+      "all_rise_groups": 1,
+      "boundary_patterns": 1,
+      "n": 5,
+      "positive_rise_profiles": 1,
+      "u": 3
+    },
+    {
+      "all_rise_groups": 4,
+      "boundary_patterns": 4,
+      "n": 7,
+      "positive_rise_profiles": 4,
+      "u": 4
+    },
+    {
+      "all_rise_groups": 6,
+      "boundary_patterns": 10,
+      "n": 8,
+      "positive_rise_profiles": 6,
+      "u": 5
+    },
+    {
+      "all_rise_groups": 13,
+      "boundary_patterns": 17,
+      "n": 9,
+      "positive_rise_profiles": 13,
+      "u": 5
+    },
+    {
+      "all_rise_groups": 41,
+      "boundary_patterns": 56,
+      "n": 11,
+      "positive_rise_profiles": 41,
+      "u": 6
+    },
+    {
+      "all_rise_groups": 65,
+      "boundary_patterns": 65,
+      "n": 12,
+      "positive_rise_profiles": 65,
+      "u": 7
+    },
+    {
+      "all_rise_groups": 131,
+      "boundary_patterns": 175,
+      "n": 13,
+      "positive_rise_profiles": 131,
+      "u": 7
+    },
+    {
+      "all_rise_groups": 97,
+      "boundary_patterns": 169,
+      "n": 13,
+      "positive_rise_profiles": 98,
+      "u": 8
+    },
+    {
+      "all_rise_groups": 427,
+      "boundary_patterns": 548,
+      "n": 15,
+      "positive_rise_profiles": 428,
+      "u": 8
+    },
+    {
+      "all_rise_groups": 708,
+      "boundary_patterns": 961,
+      "n": 16,
+      "positive_rise_profiles": 714,
+      "u": 9
+    },
+    {
+      "all_rise_groups": 1419,
+      "boundary_patterns": 1711,
+      "n": 17,
+      "positive_rise_profiles": 1429,
+      "u": 9
+    },
+    {
+      "all_rise_groups": 1112,
+      "boundary_patterns": 1642,
+      "n": 17,
+      "positive_rise_profiles": 1143,
+      "u": 10
+    }
+  ],
+  "scope": "finite geometry/local arithmetic; no seed or cycle search",
+  "source_sha256": "b2d4b0252f4d53fb7f2eb16070deb2c934995c983c1740cdf139b52c844b34bb",
+  "status": "complete"
+}
