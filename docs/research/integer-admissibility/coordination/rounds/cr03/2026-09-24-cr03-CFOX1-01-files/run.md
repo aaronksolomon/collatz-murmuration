@@ -1,6 +1,6 @@
 # CFOX1 CR-03 — bounded same-rise exchange replay
 
-Status: preregistered; no research execution yet. Owner: cr03/CFOX1/01.  
+Status: completed; exact self-check evidence delivered, independent replay pending. Owner: cr03/CFOX1/01.  
 [Primary](../2026-09-24-cr03-CFOX1-01-work.md), Entry 2, theory commit `52afec06e24f31bf15cc4f0b6962fa014cfb7d1b`.  
 Shared object: CR03-R0, RABT1/01 receipt blob `c2def7037eb14af137ecbab37418a8b5ce92b75e`.  
 Authority: assigned CR-03 theory plus standing bounded supporting-code permission.
@@ -28,3 +28,50 @@ Planned exact source: code/same_rise_check.py. Command from this directory: `pyt
 Planned committed evidence: data/receipt.json and small checkpoints. Root/record/generator parameters are exact; very large rational numerators may be represented by bit lengths and hashes because the full deterministic generator is delivered. Timing/resource fields are operational only. Local stdout will be retained with the conversation bundle. The terminal entry will state actual counters, interpreter, hashes and paths; no uncreated artifact is claimed delivered.
 
 Pre-write main `f4be7bc75ca252d1efeefeb1178f9fe364f6e9dd` adds RABT1's owned corridor proof, preserved. Other lanes and shared records are not edited.
+
+## Terminal execution receipt
+
+Preregistration commit `5d470a9e032d9d62c47b9a8971e978732836e858` preceded execution. Environment: connected Linux container, Python3.13.5, standard library. An interactive-session request failed before research execution because streaming sessions were unavailable. The actual bounded process was launched with nohup, stdout/stderr captured, periodic progress flushed and JSONL checkpoints preserved:
+
+```bash
+nohup bash -c 'python code/same_rise_check.py --out data > stdout.log 2>&1; echo $? > exit_code' </dev/null >/dev/null 2>&1 &
+```
+
+The process completed with exit code0. No work remains running. All four rows completed: 206485 Horner iterations plus190537 common Green edges, total397022. CPU56.783591805 seconds; peak RSS96164 KiB, below all declared resource limits. Zero arithmetic discrepancies or unhandled cases.
+
+| Row (n,u) | Template | One prescribed CRT root in interval? | Full CR03-R0 witness |
+|---|---|---|---|
+| (65,41) | Passed | No | Not claimed |
+| (485,306) | Passed | No | Not claimed |
+| (24727,15601) | Passed | No | Not claimed |
+| (301994,190537) | Passed | Yes | All exact clauses passed |
+
+All four rows fail the conservative SUFFICIENT determinant-ratio gate. This does not invalidate the last finite witness: its actual interval membership, threshold and every clause were checked directly, as preregistered. It does not certify the general theorem by numerical extrapolation. The successful row has
+
+```text
+root x = 355125545839
+anchors (0,1,2,8,9,190536) =
+(355125545839,532688318759,799032478139,568842457583,853263686375,473500727785)
+observed T^2 endpoints = (1198548717209,1279895529563)
+(g,H,R,c0,c1) = (1,1,2,8,190529)
+new successor heights = {3:1,10:1}
+```
+
+The one-extra-backward-step support is {1}; the common terminal-height/histogram constraints leave only completion d=5, whose root differs. Thus that proposed refinement empties the complete selected record/root fiber. Separately, the old DX-R1 test has d*=42 and rejects the record globally because n>5d*-1. Neither extra test is silently included in CR03-R0.
+
+The later padded/growing-local-band proof in [same-rise-boundary.md](results/same-rise-boundary.md), Section4, is ANALYTIC ONLY. No additional rows, propagation scan or expanded numerical panel was run for it.
+
+## Delivered artifacts and source identity
+
+| Artifact | Role and availability |
+|---|---|
+| [code/same_rise_check.py](code/same_rise_check.py) | Exact executed source, committed at `c5fc67a2ecd4b232e05184ed96ad6759103752bb` |
+| [data/receipt.json](data/receipt.json) | Compact selection of the saved original receipt, with exact row/root/generator parameters and all dispositions; committed at `2f12e190e071a9284596039a1daba06482824ea4` |
+| [results/same-rise-boundary.md](results/same-rise-boundary.md) | Full analytic construction, matched failure and later propagation/rate proofs; committed at `1046352bd4c78d1d14f27b3a5c4d67bfd755bfb3` |
+| Original full `data/receipt.json`, `data/checkpoints.jsonl`, `stdout.log`, `exit_code` | Preserved in the conversation replay bundle; original full receipt contains additional large-value identifiers. Not represented as tracked repo files. The committed source regenerates them. |
+
+GitHub's fetched source blob and the Git hash of local executed bytes agree: `8dd93fbb8ae76d28f53512acb0e38759cad49b5c` (14008 bytes). Source SHA-256: `545641022fee8d267212c8c7aaa55ba88c01e2acf2cd149096fe0c932f0c2ba7`. Original full receipt SHA-256: `016e0c9c23bf04ff5109db8a7e94adb3a069d630cc2db29e5c1c8f29bbfe3df9`. The committed compact receipt is a labeled selection, not claimed byte-identical to the original or to a rerun's operational fields. Proof blob and local proof bytes also agree: `35d1974ac7d2ea4fff2bf462f275823376121704`.
+
+The source and compact certificate suffice for an independent replay without ignored repository data. Time/RSS may change by platform; Linux `ru_maxrss` is in KiB. No proof depends on timing or hashes alone. REX1 independently confirmed the Entry2 analytic construction/failure in its review03; that is not a numerical replay or review of the later growing-depth theorem.
+
+Pre-terminal-write main `72cf1ad86ef1852ccfb93c0cdca0a8e62e84cdd2` adds only TIGR1's owned preregistration beyond the proof publication; preserved. Only CFOX1's owned paths were written.
