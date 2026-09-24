@@ -126,11 +126,11 @@ $\mathscr P_\theta$.
 For one candidate $x\in J_\theta$, use one common vector:
 
 ```math
-v=\operatorname{Green}(y),qquad
-y\in\mathscr P_\theta,qquad
-v_0=x,qquad
-x_t=2^{h_t}v_t\in\mathbb Z_{>0}
+\begin{aligned}
+v&=\operatorname{Green}(y), & y&\in\mathscr P_\theta,\\
+v_0&=x, & x_t&=2^{h_t}v_t\in\mathbb Z_{>0}
 \quad(t\in A).
+\end{aligned}
 \tag{CR02-C4}
 ```
 
