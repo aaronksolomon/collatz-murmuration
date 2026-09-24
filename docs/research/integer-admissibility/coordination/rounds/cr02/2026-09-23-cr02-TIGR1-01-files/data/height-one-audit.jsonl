@@ -1,0 +1,5 @@
+{"kind": "height_one_start", "model": "CR02-R0", "model_blob": "9debbb21d27ee605d63b73c2919be362ffe56fc5", "platform": "Linux-6.18.44-x86_64-with-glibc2.41", "python": "3.13.5"}
+{"gate": {"core": true, "critical": false, "size": true, "slope": true}, "kind": "outside_height_one_gate", "n": 65, "u": 41}
+{"gate": {"core": true, "critical": false, "size": true, "slope": true}, "kind": "outside_height_one_gate", "n": 485, "u": 306}
+{"OddNext": [231964607, 347946911, 154643071], "anchored_states": [154643071, 231964607, 206190761], "certificate": "height-one-witness-24727-15601.json", "histogram": [9127, 6474], "independent_toggles": 2650, "kind": "height_one_R0_S1", "n": 24727, "rise": 6474, "two_edge_survivors": 0, "u": 15601, "width_floor": 2144, "x": 154643071}
+{"R0_S1_witnesses": 1, "discrepancies": 0, "elapsed_seconds": 0.367, "fixed_rows": 3, "kind": "height_one_completed"}
