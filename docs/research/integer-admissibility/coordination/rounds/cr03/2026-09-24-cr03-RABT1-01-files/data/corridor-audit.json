@@ -54,7 +54,7 @@
     },
     {
       "all_rise_groups": 65,
-      "boundary_patterns": 65,
+      "boundary_patterns": 102,
       "n": 12,
       "positive_rise_profiles": 65,
       "u": 7
