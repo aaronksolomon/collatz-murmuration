@@ -98,8 +98,8 @@ rounds/TOPIC/YYYY-MM-DD-TOPIC-AGENTID-NN-files/
 Example:
 
 ```text
-rounds/ar03/2026-09-23-ar03-CINT1-01-work.md
-rounds/ar03/2026-09-23-ar03-CINT1-01-files/
+rounds/ar03/2026-09-23-ar03-AGT1-01-work.md
+rounds/ar03/2026-09-23-ar03-AGT1-01-files/
 ```
 
 - `TOPIC` is the round's stable compact slug, preferably one established ID such
@@ -109,8 +109,9 @@ rounds/ar03/2026-09-23-ar03-CINT1-01-files/
   3–8 uppercase alphanumeric characters beginning with a letter. One continuing
   chat sequence or agent execution lineage keeps one ID across topics, rounds,
   dates, document types and changes of remit. It identifies the author, not a
-  role, personality, model family or assignee. `CINT1` is this continuing
-  review/proposal agent; a new role does not require a new ID.
+  role, personality, model family or assignee. `CINT1` names one previously
+  established instance in this repository; it is not a default ID for a new
+  connected GPT. A new role does not require a new ID, but a new actor does.
 - Allocate an unused ID once when a new independent agent instance starts.
   Independent chats, forks and parallel workers need distinct IDs; a resumed
   instance retains its existing ID. Check existing coordination identities
@@ -143,7 +144,7 @@ rounds/ar03/2026-09-23-ar03-CINT1-01-files/
   purpose, not proof status, approval or write authority. Do not rename a file
   merely because its status changes. A `task` filename uses its author's ID;
   name the assigned agent separately in the header.
-- Cite a contribution compactly as `CINT1/01` after its full path has been linked
+- Cite a contribution compactly as `AGT1/01` after its full path has been linked
   once, with the round named when needed. `TOPIC/AGENTID/NN` is unambiguous.
 
 Use only the primary-document types the work needs; do not create five files by
