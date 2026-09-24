@@ -2,7 +2,7 @@
 
 Date: 2026-09-24. Status: candidate analytic statements with complete derivations; independent mathematical and broader novelty review pending. No canonical result IDs are allocated. Owned by [cr03/EXPR1/01](../../2026-09-24-cr03-EXPR1-01-work.md).
 
-This candidate follows the [results-file standard](../../../../../../../results-file-standard.md) for explicit domain, imports, derivations and scope. Lettered sections below are local reference anchors, not promoted theorem codes. The principal contribution proposed for review is a new certified control family, not a new expression of the exact neutral-child predicate.
+This candidate follows the [results-file standard](../../../../../../results-file-standard.md) for explicit domain, imports, derivations and scope. Lettered sections below are local reference anchors, not promoted theorem codes. The principal contribution proposed for review is a new certified control family, not a new expression of the exact neutral-child predicate.
 
 ## Common context and imported foundations
 
@@ -50,7 +50,7 @@ No new external logarithmic-form estimate is asserted. [RR-R14][RR] owns the ind
 
 ## A. Small-terminal-alphabet injectivity criterion
 
-**Candidate lemma; analytic proof below, not yet independently reviewed. Bound Result.** Let $\mathscr C\subseteq\mathcal L_{u,z}$ be a family. Suppose integers $1\le\ell\le u$ and $1\le b\le n$, a real constant $c$, and integers $r(L)$ give
+**Candidate lemma; analytic proof below, not yet independently reviewed.** **Bound Result.** Let $\mathscr C\subseteq\mathcal L_{u,z}$ be a family. Suppose integers $1\le\ell\le u$ and $1\le b\le n$, a real constant $c$, and integers $r(L)$ give
 
 ```math
 S_+(I(L))=c+3^\ell A(L)+2^{n-b}r(L),\qquad A(L)\in\mathbb Z\quad(L\in\mathscr C).
@@ -178,7 +178,7 @@ L_t=\begin{cases}
 
 with $k_t=0$ outside $\mathscr A$. Call this family $\mathscr F$.
 
-**Candidate proposition; analytic proof below, not yet independently reviewed. Bound Result.** Every member is legal, has nonzero phase, and is fully phase-minimal. Moreover
+**Candidate proposition; analytic proof below, not yet independently reviewed.** **Bound Result.** Every member is legal, has nonzero phase, and is fully phase-minimal. Moreover
 
 ```math
 |\mathscr F|=2^{U_q-1},\qquad
