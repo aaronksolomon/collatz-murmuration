@@ -16,6 +16,37 @@ this folder. Do not create per-agent or per-date subfolders, and do not split a
 round across multiple folders. Non-round workflow and shared-baseline records
 belong in `process/`.
 
+## Opening a round
+
+The agent that creates a named round owns its opening specification. Before
+dispatching parallel lanes, create the round folder and the opening work file,
+identify the governing direction/result sources, and initialize a compact
+claim-to-prior-result map for every declared target or expected contribution.
+Use the theory result index for discovery, then confirm the comparison against
+the authoritative result statements; an index synopsis alone is not a semantic
+overlap check. External-literature novelty remains a separate review.
+
+Use this minimum schema:
+
+| Proposed claim or target | Strongest repository prior | Relationship | Genuine delta required | Disposition / owner |
+|---|---|---|---|---|
+
+- Link exact prior result IDs and source paths. Use `none located` only after a
+  stated search; use `unresolved` when comparison still needs review.
+- Classify the relationship as `duplicate`, `equivalent`, `corollary`,
+  `specialization`, `strengthening`, `orthogonal`, `conflict`, or `unresolved`,
+  adding a short qualifier when hypotheses or domains differ.
+- State the new information needed beyond the prior result. A new proof,
+  notation, operation count, or presentation is not automatically a new claim.
+- Give the action and owner: reuse/absorb, retain as an explanatory note, audit,
+  or pursue as a candidate result. Do not assign a new theorem ID before this
+  comparison is resolved.
+
+The opening map is a pre-work control, not a new global registry or proof of
+novelty. Each lane repeats or extends the relevant rows for claims it develops;
+the round reviewer consolidates final relationships and dispositions in its own
+return without rewriting another lane's published file.
+
 ## One lane, two parallel paths
 
 Every new coordination contribution uses a work file inside its round folder:
@@ -55,7 +86,8 @@ retain their published names.
 Start the work file with: full lane ID, created timestamp with UTC offset/timezone,
 owner/codename, recipients, baseline commit, topic/round, scope, owned paths and
 status `active`. Lead with disposition, mathematical delta, scope boundary and
-next owner.
+next owner. An opening-round work file must also contain the initialized
+claim-to-prior-result map specified above before lane dispatch.
 
 Append useful partial results while active so other agents can inspect and cite
 them. Label hypotheses, failed attempts, partial coverage and unverified
@@ -121,6 +153,8 @@ for that review; do not require Codex to reconstruct code from prose.
 
 - Use source IDs and paths instead of copying background. Keep the returned work
   dependency-closed enough to review without reading every earlier lane entry.
+- Before presenting a claim as new, update its lane-local claim-to-prior-result
+  row and resolve any `duplicate`, `equivalent`, or `corollary` disposition.
 - Keep local/global, necessary/sufficient, hull/occupancy and analytic/compute
   claims explicit. Agreement among agents is review evidence, not proof status.
 - Write files with a literal-safe method. Before commit, check for control

@@ -33,6 +33,23 @@ artifacts in the exact same-stem `*-files/` directory.
   conclusion. Cover expected adverse/null/identity-only outcomes, not just success.
 - **Escalation:** precise scope/resource/scientific-choice boundary.
 
+## Claim-to-prior-result map
+
+The round-opening owner initializes this table before lane dispatch. Use the
+theory result index for discovery and confirm each comparison in the linked
+authoritative source. Add rows as the round develops; lane owners carry their
+relevant rows in their own work files, and the final reviewer consolidates the
+dispositions.
+
+| Proposed claim or target | Strongest repository prior | Relationship | Genuine delta required | Disposition / owner |
+|---|---|---|---|---|
+| `<claim or target>` | `<result ID and source link, none located, or unresolved>` | `<duplicate / equivalent / corollary / specialization / strengthening / orthogonal / conflict / unresolved>` | `<information not already supplied by the prior result>` | `<reuse / note / audit / candidate result; owner>` |
+
+Do not assign a new theorem ID while the relationship is unresolved. A new
+proof, notation, operation count, or presentation is not by itself a new claim.
+This is a repository-prior comparison, not an external-literature novelty
+certificate or a second global theorem registry.
+
 ## Return and disposition
 
 - **Established / refuted / conditional:** exact claims and authoritative sources.
