@@ -1,6 +1,6 @@
 # TIGR1 CR-03 bounded support-compatibility audit
 
-Owner: `cr03/TIGR1/01`; [work](../2026-09-24-cr03-TIGR1-01-work.md). Status: preregistered before research execution. Shared comparator: `CR03-R0`, RABT1 Entry2 blob `c2def7037eb14af137ecbab37418a8b5ce92b75e`. Source baseline before this record: `1046352bd4c78d1d14f27b3a5c4d67bfd755bfb3`. This checks an explicit analytic construction, not a root census or generic hull search.
+Owner: `cr03/TIGR1/01`; [work](../2026-09-24-cr03-TIGR1-01-work.md). Status: completed; preregistration retained below. Shared comparator: `CR03-R0`, RABT1 Entry2 blob `c2def7037eb14af137ecbab37418a8b5ce92b75e`. Source baseline before this record: `1046352bd4c78d1d14f27b3a5c4d67bfd755bfb3`. This checks an explicit analytic construction, not a root census or generic hull search.
 
 ## Exact scope
 
@@ -19,4 +19,18 @@ Ceilings: three fixed rows, seven profiles per row, at most 1000 local finite pa
 - No tested row meets the sufficient gate or direct CRT fit: state that explicitly; retain the parameterized analytic existence construction and the exact failed finite-fitting bounds. Do not invent a concrete integer-row witness.
 - A direct fit succeeds: retain exact root, rational source formula, all clauses and the strict support-deficit certificate. The full PS J and fixed common model remain unchanged.
 
-Intended command: `python3 code/support_audit.py --output data/audit.jsonl` from this directory. Code and compact JSONL evidence will be committed before return. Outputs may encode huge integers by exact formulas plus hashes; no unavailable raw stream will be a premise. At publication, record Python/platform identity, source hash, actual counters and terminal status. No research code has run at this preregistration.
+Intended command: `python3 code/support_audit.py --output data/audit.jsonl` from this directory. Code and compact JSONL evidence will be committed before return. Outputs may encode huge integers by exact formulas plus hashes; no unavailable raw stream will be a premise. At publication, record Python/platform identity, source hash, actual counters and terminal status. No research code had run at this preregistration.
+
+## Completed outcome and artifact map
+
+Preregistration commit `72cf1ad86ef1852ccfb93c0cdca0a8e62e84cdd2` preceded execution. Environment: Python3.13.5, Linux x86_64, standard library. Both bounded executions completed without mathematical discrepancies. After the first complete execution, only row-checkpoint emission was moved inside the row loop; the identical mathematical domain/predicates were replayed. The first code/log remain in local `/mnt/data/CR03-TIGR1-local-history/` as operational history, not a premise needed by any reviewer. The delivered code and output below are the complete final replay, not an independent second audit.
+
+[Exact executed source](code/support_audit.py), Git blob `110f3b95aee465bb4c1fba77ff730f411e07bb5b`, SHA-256 `ab0c3e77276e64d499d00f89fa854621597c6d504117ce48d8ef863fbf805679`; [complete compact checkpoints/outcome](data/audit.jsonl), Git blob `12ded807556790574bc5b3eb83efc4fa17683504`. Fetched GitHub blob hashes match the local executed source/output hashes exactly. Source commit `10de3e4`; evidence commit `1f02931`.
+
+Final replay counters: 1000 actual 23-step VP paths in the one fixed CRT class; 3 prescribed rows; 7 profiles each, 21 profiles total; 7 prescribed mixtures per row, 21 mixture cases; 20 replications of the separate four-site projection example. Zero discrepancies. The fixed path constants are ent(P)=216863, rho(P)=3325043, CRT residue3100447, Q=21233664 and X_safe=20.
+
+**Finite scope boundary:** all three row geometries and exact cancellation/deficit identities passed, but NONE of the three fixed rows meets the sufficient analytic gate or direct CRT fitting condition. The integer roots tested locally are actual finite head/suffix paths, not full-row seed witnesses. The rational tau cases are source-identity controls, not claimed integer roots. No replacement-row search or larger domain followed. The parameterized full-seed existence theorem is established by the analytic interval/CRT proof, not by these three no-fit calibrations.
+
+The unit-drop absorption argument, general finite dual, upper-quadratic equivalent and exact three-height two-sided criterion have direct proofs in [support-moments.md](results/support-moments.md), [collective-support.md](results/collective-support.md) and [three-height.md](results/three-height.md). The final checker does not claim an exhaustive unit-drop or arbitrary-moment audit; its finite checks are exactly those counted above. No additional execution was run for the later analytic three-height simplification.
+
+These are same-author supporting checks, not independent review or promotion. No raw numerical dependency is omitted from the delivered final replay. Mathematical results remain candidate statements for REX1 / Codex review and integration.
