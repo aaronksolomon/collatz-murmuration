@@ -190,7 +190,7 @@ This is the exact required strict root-loss gate; u>=24 is more than sufficient 
 
 ### Proof 5 — all-source rejection by a single shared height budget
 
-For ANY seed witness y' at this theta,x, its initial anchored sources at phases0 through4 are fixed. Its phase4 state is consequently the same affine function of x as above. The already imposed successor rule predicts height1 at5 for every such y', not merely for the constructed segment. Hence $F_5=\{1\}$ and $y'_5=1/2$.
+For ANY seed witness y' at this theta,x, its initial anchored sources at phases0 through4 are fixed. Its phase4 state is consequently the same affine function $x_4=(81x+65)/16$. The CRT implies x=31 mod128, so x4=1 mod8 and $\nu_2(3x_4+1)=2$. The already imposed successor rule therefore predicts height1 at5 for every such y', not merely for the constructed segment. Hence $F_5=\{1\}$ and $y'_5=1/2$.
 
 The four anchored height-one positions and phase5 exhaust c1=5. But the exact geometric support at phase u-4 is $\{0,1\}$: the second corridor can contain at most u-16 height-two entries, so its last possible height-two position is u-5. Only the first triple000 leaves a height-one entry at u-4. By CS1, compatibility with the SAME supported histogram therefore requires
 
@@ -220,9 +220,9 @@ More generally every y' at this root has w000>0 and the same indicator-cost expr
 
 **Discussion.** Ordinary discrete neighbor-height allocation is FEASIBLE: L1 satisfies all original predecessor supports and predicted successor heights of the exhibited anchored tuple, with the exact rise/histogram. Its Green root, however, is r1 rather than x. Conversely the exhibited y has the right root and passes the existing mixed source equalities. CS1 prevents these two separate feasible witnesses from being substituted for ONE mean/support allocation. This is the genuinely joint incompatibility; no new local modular table is involved. Conditioning the entire legal-source hull on L5=1 also proves rejection, but CS1 supplies the much smaller scalar common-column certificate.
 
-## CS3 — why convex source moments alone still miss this family
+## CS3 — the lower-convex-moment boundary and its upper-moment repair
 
-**Bound Result. Status: proved for the displayed full-seed witness; candidate pending review.** Let f be ANY real convex function on [1/4,1], and in M1 use height costs $\alpha_h=f(2^{-h})$. At the constructed y, adding all the original state-dependent supports changes NONE of the lower-envelope minima at filtered positions. Consequently the corresponding moment inequality remains satisfied:
+**Bound Result. Status: proved for the displayed full-seed witness; candidate pending review.** Let f be ANY real convex function on [1/4,1], and in M1 use height costs $\alpha_h=f(2^{-h})$. At the constructed y, adding all the original state-dependent supports changes NONE of the lower-envelope minima at filtered positions. Consequently the corresponding LOWER-moment inequality remains satisfied:
 
 ```math
 \sum_t G_{t,\alpha}^{F}(y_t)
@@ -233,13 +233,29 @@ More generally every y' at this root has w000>0 and the same indicator-cost expr
 
 **Proof.** At every filtered coordinate the constructed mean is a geometrically allowed dyadic value which also belongs to the retained support. This includes the interior mean1/2 at5. Jensen gives a row minimum at least f(y_t); the singleton distribution at that allowed value attains it both before and after filtering. Unfiltered row minima are unchanged. A legal-source decomposition of y gives the original global moment inequality using its exact common histogram. This proves (CS3.1).
 
-In particular the quadratic certificate M2 and all convex power-moment variants have zero extra filtering demand on this witness. The successful height-one indicator has values (0,1,0) at heights(0,1,2); it is NOT convex as a function of the dyadic source. Thus failure of a convex moment budget is not needed for failure of the FULL supported-histogram lift. The correct separating cost detects a specific exhausted level, not generic dispersion.
+In particular the LOWER quadratic certificate M2 and convex power-cost variants have zero extra filtering demand on this witness. The successful height-one indicator has values (0,1,0) at heights(0,1,2); it is NOT convex as a function of the dyadic source. This does NOT rule out upper-moment certificates, two-sided moments or arbitrary height costs.
 
-**Discussion.** This is a scoped method boundary, not a claim that every moment or analytic certificate fails. M1 permits arbitrary height costs and DOES reject. RABT1's parallel narrow-corridor absorption theorem and M3 concern an even stronger absorption on adjacent-level corridors; our family has a two-level drop and lies outside that domain. The two independent narrow-domain deductions should be integrated once, with attribution, not counted as separate discoveries.
+**Exact upper-quadratic equivalent.** On the three dyadic values d=1,1/2,1/4,
+
+```math
+\mathbf1_{h=1}=-8d^2+10d-2.
+\tag{CS3.2}
+```
+
+Let $U_t(y_t)$ be the MAXIMUM expected squared source over supported probability rows with mean y_t. The indicator lower envelope is therefore $G_{t,\mathbf1_{h=1}}(y_t)=-8U_t(y_t)+10y_t-2$. Exact original-histogram hull membership fixes $\sum_t y_t=\sum_hc_h2^{-h}$. Consequently the same successful count cut is equivalent to
+
+```math
+\sum_t U_t(y_t)\ge\sum_hc_h4^{-h}.
+\tag{CS3.3}
+```
+
+For the constructed witness, the only nonzero height-one lower costs are the four anchored entries, phase5 and the forced probability tau/3 at u-4. Thus its left side in (CS3.3) is BELOW the right side by exactly tau/24. A fully supported histogram needs the fixed second moment, but forcing the interior source at5 leaves insufficient MAXIMUM second moment elsewhere. The lower quadratic test misses this; the upper quadratic test detects it. Equation (CS3.2) is a change of certificate coordinates, not a second independent obstruction or a new result count.
+
+**Discussion.** This is a scoped boundary of the one-sided convex-cost formulation, not a claim that every moment or analytic certificate fails. M1 permits arbitrary height costs and DOES reject. RABT1's parallel narrow-corridor absorption theorem and M3 concern an even stronger absorption on adjacent-level corridors; our family has a two-level drop and lies outside that domain. The two independent narrow-domain deductions should be integrated once, with attribution, not counted as separate discoveries.
 
 ## Coverage, information, and inherited global exclusion
 
-The construction fixes g=1,H=2,R=4, |A|=10, |O|=4, neighbor depth one and a seven-completion legal carrier. Its two hidden lengths are3 and u-13. The current model's observation policy is unchanged; the prepared finite head/suffix are used to CERTIFY the witness, not inserted as extra record observations. Four source coordinates can vary among the support vertices; the mixed source interval itself differs from z1 at exactly two late positions. A complete supporting count table still determines a complete bridge.
+The construction fixes g=1,H=2,R=4, |A|=10, |O|=4, neighbor depth one and a seven-completion legal carrier. Its two hidden lengths are3 and u-13. The current model's observation policy is unchanged; the prepared finite head/suffix are used to CERTIFY the witness, not inserted as extra record observations. Three source coordinates vary among the three selected support vertices; the mixed source interval itself differs from z1 at exactly two late positions. A complete supporting count table still determines a complete bridge.
 
 This proves nonredundancy against the literal frozen comparator. It does NOT give a survivor of every repository theorem or a new asymptotic exclusion of low-rise cycles. Indeed, for H=2,R=4, the inherited DX-R1.2 with $2^b\ge12m_{\mathrm{mech}}+1/2$ already forces $n\le9b-3$ on a zero. DX-R18.7 gives b=O(log n), so sufficiently large rows in this low-complexity family were already excluded by that OMITTED whole-word test. Credit that old rejection explicitly. The current result identifies a new common-model incompatibility, not additional excluded cycle lengths.
 
@@ -247,6 +263,6 @@ Neither every zero's root/gap/height nor a growing-rise record is forced into th
 
 ## Evidence and source map
 
-The analytic proof uses finite explicitly given words and symbolic source/weight identities, not numerical extrapolation. The preregistered checker evaluates the finite constants, all seven source identities and local integer clauses. None of its three fixed calibration rows meets the sufficient gate or direct CRT fitting condition; no numerical full-row seed witness is therefore claimed from that audit. The general existence theorem follows from CS2.4–.10 and its full proof, not an invented finite example. Exact code and outcomes are recorded in the [run record](../run.md).
+The analytic proof uses finite explicitly given words and symbolic source/weight identities, not numerical extrapolation. The preregistered checker evaluates the finite constants, all seven source identities and local integer clauses. None of its three fixed calibration rows meets the sufficient gate or direct CRT fitting condition; no numerical full-row seed witness is therefore claimed from that audit. The general existence theorem follows from CS2.4–.10 and its full proof, not an invented finite example. Exact code and outcomes are recorded in the [run record](../run.md). The upper-quadratic equivalent is proved algebraically above; it was not added as an unregistered computational expansion.
 
 Sources: exact shared R0 and canonical links in the common context; [TIGR1 M1–M3](support-moments.md); [RABT1 corridor geometry](../../2026-09-24-cr03-RABT1-01-work.md), Entry3; [CFOX1 same-rise exchange](../../2026-09-24-cr03-CFOX1-01-work.md), Entry2; [REX1 mixed-source caution/receipt audit](../../2026-09-24-cr03-REX1-02-rev.md). These links identify attribution and comparison, not a claim that other agents have independently reviewed this proof. Historical novelty outside this repository comparison is not certified.
