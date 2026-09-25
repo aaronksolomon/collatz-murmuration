@@ -1,0 +1,140 @@
+{
+  "failures": 0,
+  "finished_utc": "2026-09-25T14:39:42.645965+00:00",
+  "limits": {
+    "block_length": 6,
+    "mechanical_n": 80,
+    "repetition": 6,
+    "word_length": 14
+  },
+  "owner": "cr04/ORCA2/01",
+  "phases": {
+    "mechanical_control": {
+      "counts": {
+        "mechanical_rows": 1241
+      }
+    },
+    "one_defect": {
+      "counts": {
+        "determinant_one_instances": 1924,
+        "exact_cofactor_instances": 61905,
+        "instances": 95256,
+        "integer_instances": 126,
+        "positive_block_weight_gcd_checks": 63937,
+        "positive_denominator_instances": 71990
+      },
+      "examples": [
+        {
+          "A": "00111",
+          "B": "011",
+          "C": 126,
+          "D": 84997,
+          "core6_C": 7,
+          "gcd_D_rho": 1,
+          "k": 3,
+          "n": 18,
+          "rho": 2117708,
+          "u": 11
+        },
+        {
+          "A": "00111",
+          "B": "101",
+          "C": 111,
+          "D": 84997,
+          "core6_C": 37,
+          "gcd_D_rho": 1,
+          "k": 3,
+          "n": 18,
+          "rho": 2019404,
+          "u": 11
+        },
+        {
+          "A": "00111",
+          "B": "110",
+          "C": 101,
+          "D": 84997,
+          "core6_C": 101,
+          "gcd_D_rho": 1,
+          "k": 3,
+          "n": 18,
+          "rho": 1953868,
+          "u": 11
+        },
+        {
+          "A": "01011",
+          "B": "011",
+          "C": 108,
+          "D": 84997,
+          "core6_C": 1,
+          "gcd_D_rho": 1,
+          "k": 3,
+          "n": 18,
+          "rho": 1693754,
+          "u": 11
+        },
+        {
+          "A": "01011",
+          "B": "101",
+          "C": 93,
+          "D": 84997,
+          "core6_C": 31,
+          "gcd_D_rho": 1,
+          "k": 3,
+          "n": 18,
+          "rho": 1595450,
+          "u": 11
+        },
+        {
+          "A": "01011",
+          "B": "110",
+          "C": 83,
+          "D": 84997,
+          "core6_C": 83,
+          "gcd_D_rho": 1,
+          "k": 3,
+          "n": 18,
+          "rho": 1529914,
+          "u": 11
+        },
+        {
+          "A": "01101",
+          "B": "011",
+          "C": 96,
+          "D": 84997,
+          "core6_C": 1,
+          "gcd_D_rho": 1,
+          "k": 3,
+          "n": 18,
+          "rho": 1411118,
+          "u": 11
+        },
+        {
+          "A": "01101",
+          "B": "101",
+          "C": 81,
+          "D": 84997,
+          "core6_C": 1,
+          "gcd_D_rho": 1,
+          "k": 3,
+          "n": 18,
+          "rho": 1312814,
+          "u": 11
+        }
+      ]
+    },
+    "rotation_defect": {
+      "counts": {
+        "coprime_words": 17518,
+        "identity_rotations": 324,
+        "integer_rotation_checks": 56,
+        "nonidentity_rotations": 392714,
+        "words": 32738
+      }
+    }
+  },
+  "platform": "Linux-6.18.44-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "source_sha256": "28f0096390277bbcf543d2b6ca48c3c5b21390e3e7a593d0c9a9bd3a936edef8",
+  "started_utc": "2026-09-25T14:39:39.937860+00:00",
+  "status": "passed"
+}
