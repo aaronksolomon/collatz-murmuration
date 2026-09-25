@@ -1,6 +1,6 @@
 # LYNX2/01 bounded research run
 
-Status: preregistered before execution. Date: 2026-09-25 (America/Los_Angeles).  
+Status: both preregistered phases completed; exact executed artifacts published and blob-verified. Date: 2026-09-25 (America/Los_Angeles).  
 Owner: [LYNX2/01](../2026-09-25-cr04-LYNX2-01-work.md).  
 Purpose: distinguish exact asymmetric resource admission from independently witnessed orientation/activation cardinality-code projections. This is bounded supporting exploration, not a root census, an R1-survivor assertion or canonical promotion.
 
@@ -41,3 +41,35 @@ For each accepted target, construct L2's two-layer split using one bounded two-c
 For each rejected target, derive the violated fixed cardinality forbidden-set inequality (or the terminal layer cap) and verify its validity on every exact legal vertex using integer arithmetic, and its strict violation at the rational target. LP disagreement, nonexact reconstruction or an absent certificate is an explicit failure, not an accepted result.
 
 Command: `python code/adjacent_layer_audit.py --output data/adjacent-layer-audit.json`. Use the same preinstalled environment; no installation. Stop a block at 40 seconds and save completed cases. Planned artifacts: exact executed checker/constructor, case counters and representative positive/negative certificates with enough data for independent replay. This is an author mechanical audit of the published theorem, not independent mathematical review or a root census.
+
+### Phase 2 completed — exact certificates
+
+Preregistration commit `9ec9e67bda22f0a11901a06dc88b4f96a3088a63`, published before execution. The command above completed all cases in 3.314315112 seconds in the same environment.
+
+| $(m,r,s)$ | Targets | Exact common distributions | Exact separators | LP/criterion disagreements | Certificate failures | Largest distribution support |
+|---|---:|---:|---:|---:|---:|---:|
+| $(6,2,1)$ | 101 | 82 | 19 | 0 | 0 | 12 |
+| $(7,2,1)$ | 100 | 94 | 6 | 0 | 0 | 14 |
+| $(8,2,1)$ | 100 | 95 | 5 | 0 | 0 | 16 |
+| $(9,2,1)$ | 100 | 99 | 1 | 0 | 0 | 18 |
+| $(10,3,2)$ | 100 | 76 | 24 | 0 | 0 | 20 |
+| **Total** | **501** | **446** | **55** | **0** | **0** | **20** |
+
+Every positive certificate was checked with exact Fraction arithmetic for nonnegative probability, total mass one, the same input marginals, profilewise disjoint orientation/count balance and support on the two adjacent layers. Every negative certificate was checked exactly against the rational target and all enumerated legal vertices. The direct vertex-membership LP comparison is numerical, but neither a positive nor a negative disposition depends only on that floating-point comparison. The output retains representative positive and negative certificates per case; the fixed seed and delivered source reconstruct all 501 targets and certificates. It does not contain 501 separately serialized certificates.
+
+No discrepancy, failed invocation, interrupted case, additional domain or dependency installation occurred. These are same-author bounded mechanical checks. They do not certify all parameters, actual R1 roots or independent mathematical review. The universal claim is supported by the separate analytic proof and its separately recorded review.
+
+## Delivered artifacts and byte verification
+
+All four artifacts below were fetched through the authenticated GitHub directory interface after publication. Each returned Git blob SHA equals the SHA computed from the exact executed local bytes. Local `__pycache__` is incidental and was not delivered.
+
+| Artifact | Git blob | SHA-256 |
+|---|---|---|
+| [Phase 1 source](code/asymmetric_code_audit.py) | `e7266c5f5f89815ca66246671e7954aed3dba32a` | `c11a11779ac01e45ef9bc990130b70452743f5ab6c650450d0148a01fd74ccb7` |
+| [Phase 1 output](data/asymmetric-code-audit.json) | `1bec3dc110a40f049ca129a4e5125b146973dad8` | `2b1e07c7e10ccc16210ee9608a528cc2e121153521fe713b83bfae33de206d78` |
+| [Phase 2 source / constructor](code/adjacent_layer_audit.py) | `6c67bc7d6e8f85b45f74d7228dd2206d0ea2c62c` | `1bed6c939dc7be2509092f0f729c9c3541ef2e2f249b2cd481ae6963b35b747e` |
+| [Phase 2 output / sample certificates](data/adjacent-layer-audit.json) | `0cc3f697c0a902ae7f56ed9895069813eba23d4a` | `471fd2ee2e75795dd936d6fcc1929ee08a07ec0b02e9c2fec84eed684171534f` |
+
+Publication commits respectively: `ea5a48bfc87f4f33dfc7fe216120045139ecd3f6`, `8783af04840d6fedb666d3281eac433c27409575`, `373e5c3d17eaebcb4007516927adc3a8cdd4581c`, `dd282ce01e776c611ba9c98399c9d4786bf65a13`.
+
+The [L1–L4 analytic proof](results/asymmetric-admission.md) is the principal theorem source. The [OTTR2 review and L5 sharper cuts](results/mechanical-cut-review.md) are analytic only; neither computation above is represented as an audit of those later cut constants or their actual SG3 embedding. No canonical promotion is performed by this record.
