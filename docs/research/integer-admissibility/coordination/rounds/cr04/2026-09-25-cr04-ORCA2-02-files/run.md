@@ -32,3 +32,29 @@ The growing construction uses height H=ceil(log2 n), with independent local choi
 ## Outcome
 
 Not yet executed at registration. Exact source/output links and terminal counters will be appended after completion. Independent semantic review remains separate.
+
+## Completed execution and delivery — 2026-09-25
+
+The preceding paragraph records the pre-execution state. One research invocation ran AFTER preregistration commit `584677d557f641b60b23ecb0e4a276982e7ce018`, from 08:12:37.846977 to 08:12:40.747031 -07:00. It completed with zero failures, no enlarged domain, no dependency installation and no TP4/root replay. Normal Python assertions were enabled.
+
+| Check | Completed scope | Discrepancies |
+|---|---|---:|
+| Exact constant and phase-cell bounds | Both power comparisons; 46 rational floor comparisons; minimum upper margin 53/14700 | 0 |
+| Mechanical phase coverage | Four rows, 1,161,188 cyclic phases inspected; 11,614 eligible starts and 534,244 coefficient comparisons | 0 |
+| Legal source construction and same-record controls | 16 profiles, 4,644,752 temporal vertices, eight pairs of equal-record/different-source hashes | 0 |
+| Positive mechanical Green ceiling | Five positive-D auxiliary rows, 136 coordinates | 0 |
+| Root-to-phase algebra | Six auxiliary rows, 148 coordinates | 0 |
+
+The registered auxiliary (19,12) has negative D. It was retained as an algebra control but, consistently with the stated positive-D theorem, the ceiling was not applied there. This sign distinction is explicit in the executed code and output; it is not an undisclosed failed assertion or a post-failure change to a theorem.
+
+The first three constructed rows are finite calibrations below the conservative analytic onset u>=2^20. The fourth is `(n,u)=(1662264,1048747)`, with H=21, actual maximum height 23, p=200 and M=5241. At each tested base the same-record family has at least `2**5228` legal profiles. Base 1 has R=602976 and chi=1032898; base 14 has the same R and chi=1032907. All named G1/G17/G18/G25 screen implications pass. This does not assert nonempty original candidate-root windows, tuple-conditioned supports or full R1 admission.
+
+### Delivered artifacts and byte verification
+
+- [Executed source](code/guarded_phase_audit.py), commit `9d1c389e839ef3b4df605bce5982b7c27832eae8`; SHA-256 `35498652ccf8f9b7a06f95a42878b60c4d00b2ef418966cdaaba9ae939fe0b65`; Git blob `eb3a1ed52f73e6989208970a10188d84e5074b3e`.
+- [Complete JSON output](data/guarded-phase-audit.json), commit `833c6a884e0cbd00a37d579f49c76d6e1edaa904`; delivered SHA-256 `3420fc1d987731db83a9bdddcd91a3030f374a5032109938925d51985da675f4`; Git blob `2ab032335b3c5338fbf94b425fa610f7924c6d45`.
+- [Analytic OR7–OR10 proof](results/guarded-phase-coverage.md), commit `f477b2ff03ba5f28f1db31f3739869361a6c86b9`; SHA-256 `8d97a5d0e0721432118ee04879cb43392f12fae0e4dd52fcb3d6d479f857c27c`; Git blob `2d5eb9349ee099a17e77ca6ce05af2bf7933a398`.
+
+The executed output was losslessly compacted for publication; parsed JSON equality was checked before writing. The original pretty-printed execution output SHA-256 is `34e7a12f30fe4374d1e1c1c2436596359fb6a8e992515c6f49ffe63ff67af869`. All mathematical fields, timestamps and profile hashes are retained, including the executed source SHA-256. Rerunning the checker writes pretty JSON and fresh timestamps; compare mathematical fields rather than requiring identical run timestamps or formatting. The raw pretty output remains in the local artifact bundle as `data/guarded-phase-audit.execution.json`, not a promotion-critical absent repository artifact.
+
+GitHub blob hashes for all three published artifacts were reread and matched against `git hash-object` of their intended local bytes. Those are reproducibility checks, not independent mathematical review. TP4's independent acceptance is imported from RAVN2/04; the new OR7–OR10 proof obligations remain separately reviewable.
