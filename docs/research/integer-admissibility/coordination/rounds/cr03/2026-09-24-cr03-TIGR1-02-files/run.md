@@ -1,0 +1,22 @@
+# TIGR1/02 bounded corridor-arithmetic checks
+
+Owner: `cr03/TIGR1/02`. Shared comparator: CR03-R1, RABT1/03 frozen at `fa776ccc58a6f3573c13864e751eac0240106458`. This is a preregistration before research execution, for the analytic exchange-lattice, port-rigidity and growing-rise geometry claims. No full R1 integer witness, root census or new row search is sought.
+
+## Domain and predicates
+
+Use Python standard library, exact integers and fractions; no installation, external service/model, full test suite or scope expansion.
+
+1. Enumerate all prefix-box systems with 1..4 corridors, each length 1..4, total length <=10 and every total high count. Check the analytic exchange-edge formula against actual adjacent count transfers, component conservation, and rational rank of the vertex-difference matrix. At most 5000 systems and 500000 vertex visits. On systems with a unit pivot in every exchange component, construct unbounded integer-source lifts for two deterministic integer port assignments and two mechanical-coefficient patterns; verify every component total and edge equation. These are affine-lattice checks, NOT bounded/legal/zero lifts.
+2. Check all four coefficients in {2,4} and entrance/exit ports in {0,...,5} for the two-corridor/two-free-position system: 20736 exact systems. Verify the determinant, denominator/congruence criterion, and discreteness of every hull-feasible unimodular solution. Preserve any nonunimodular fractional example as a local algebra control, not a full R1 witness.
+3. Inspect exactly rows (65,41), (485,306), (2024,1277), (24727,15601), with u<=16000. Record eligibility for u>=512, log_2(3)<n/u<8/5 and 1/(2u)<D/3^u<12/u. Construct the deterministic growing-rise record, an interior count allocation and at most five representative legal profiles per explicitly stated policy. Verify rise set, histogram, fixed neighbor faces, the all-support sufficient proofs of R1 G1/G17/G18 and root-loss, and local two-direction determinants/width bounds at every paired corridor. G25 is licensed only at root class91 modulo108. No other anchored integer tuple is presumed or searched for. The construction's source dimension and response ranks follow analytically, not from numerical matrix conditioning.
+4. On those same deterministic representative profiles, validate the F1 gap-word code and its explicitly stated F1B grid-rise counterpart (the same rows and at most five deterministic profiles per policy) for temporal lengths q=1..24 and at most 128 evenly spaced starts plus every start within 30 positions of the exceptional closing interval. Reconstruct the gap word from the mechanical factor, previous-rise counter and at most floor(q/8)+2 fall offsets. Check the exceptional-window count and the stated code bound; at most 200000 window checks. Compute the exact q_* and bound F(q_*) on each fixed row, reporting whether the all-root rejection inequality fires. A non-firing finite bound does not negate its asymptotic analytic consequence. No other rise patterns, rows or root candidates are searched.
+
+Each invocation has a 45-second limit. Emit and flush JSONL checkpoints after every 50 small systems and each fixed row; halt and preserve the first discrepancy. Counts and partial outputs survive interruption. The fourth, newly derived fixed recipe (2024,1277) is (1054+2*485,665+2*306) from G1.2; it was included before any execution, not selected after a failed search. A failed row gate is outside-domain, not a failed R1 witness. Do not replace a row or enlarge the domain after a pass/null.
+
+## Command and outcomes
+
+Intended command: `python3 code/corridor_arithmetic_audit.py --phase PHASE --output data/audit.jsonl` from this directory, with PHASE successively `exchange`, `ports`, and `rows`. Each phase is invoked once; exact code-only repairs or failed-phase retries are disclosed in this record. The same append-only evidence file records all phases. Deliver exact executed code, compact outcomes and source hashes before return.
+
+Counterexample -> preserve full system and repair only the affected claim. Pass -> same-author finite evidence; analytic proofs still need independent review. Geometry/global gates pass without a common integer anchored tuple -> report exactly that boundary. A rank or unbounded integer-affine lift is never reported as a supported bounded lift.
+
+No research computation has run at this preregistration. Environment, final counters and exact artifact map will be appended after execution.
