@@ -23,3 +23,23 @@ Save actual selected window indices, all compressed affine transitions, exact ro
 ## Outcomes
 
 Not yet executed at preregistration.
+
+### Phase 1 completed and published
+
+Preregistration commit `e2ca8b4477841c32504bfc75e7796e631a3c0cfd` preceded execution. One registered exact run completed in 0.659 seconds on Python 3.13.5, with no failure or domain expansion. Counts: 122880 local combinations; 720 positive odd port pairs, 480 with unit right port; 24 old d=-10 controls, all nonunit; 2187 seven-component assignments / 211 legal profiles; 211 full-row subface extensions; 402 compressed transfer equations and 243 original neighbor tests over three members of one open integer-entrance progression. Every tested prefix has 135 distinct positive odd-unit outside states and 41 original prefix anchors. The common-source cut has exact gap 1/2.
+
+[Executed code](code/port_visible_audit.py), commit `916e5aa74640fab6864c8c6809e242d57d4e92d5`, Git blob `c78e3b00dfb949d515e056ce4efa624aa254cf98`, SHA-256 `73ec6479c0e90e16a24b113181f5d2ed1c64254c7d8a60eb063602d186ad195d`; published blob verified against local executed bytes. [Compact mathematical certificate](data/port-visible-summary.json), commit `fbec922fb3c921548ee96a3f328ad008f856bbf0`. [N1–N4 proof](results/port-visible-separation.md), commit `78d6bb60109666c0ebb3ea9662f4bdbe6a33bfae`.
+
+The 36981-byte full output `data/port-visible-audit.json` is LOCAL-ONLY, SHA-256 `0585ea24fc2175f162e748651a0d2375e27f726b570bfa5584a6d4f0f1c1b369`; it is reconstructed by the delivered command. The repository certificate deliberately omits its redundant transition/port tables. No absent full-output file is claimed published. Negative control: the displayed open entrance is outside the mechanical root window and does not close the full weak source; it is NOT a cyclic R1 witness.
+
+## Phase 2 — preregistered two-buffer cyclic-closure discriminator
+
+Created 2026-09-25 08:26 -07:00; **not yet executed** at this entry. The question is whether a full cyclic positive weak mean source can have an integer root in an actual legal root image while preserving the same separated prefix demands. Original anchors outside the tested prefix remain unclaimed; this would still NOT be a full R1 survivor.
+
+Same fixed row `(24727,15601)` and same first128 active-corridor scan. Select the next two guarded1101 windows after the seven already used, requiring both to lie after phase155. These new buffers allow high-prefix lengths0 or2, rather than0/1/3. All other active corridors stay central. Enumerate at most `3^7*2^2=8748` assignments and retain total variable high count nine. Verify the resulting relation `P=2(Q+Z-1)`, evenness of P and the proposed response cut `F(d)-10(Z-1)<=1` on every exact legal assignment. Check the weak demand's gap1/2 at buffer means `(zeta,1-zeta)` for zeta0,1/2,1.
+
+Compute the exact root weights `kappa_j=2^(m_v-1)/3^(v+3)` for the nine triple starts. Over the original211 legal seven-component profiles, test whether the scalar root weight of the separated vector lies strictly between legal extrema. Supply exact extremizing profiles and rational convex weights, or report failure. Do not infer the full demanded innovation vector belongs to that scalar root fiber.
+
+Verify agreement of the finite mechanical prefix through the last buffer with the irrational limiting mechanical word using exact inequalities `2^m_t < 3^t < 2^(m_t+1)` for t>0, at most1024 positions. Check the positive exact buffer root-width coefficient `21*abs(kappa_9-kappa_8)`. Produce a symbolic sufficient u threshold for interval width exceeding the fixed entrance modulus under delta<1/u; no large-row/root search or assertion that a displayed huge row has been computed. An infinite-row conclusion, if obtained, must have an analytic continued-fraction proof.
+
+At most three complete row numerator evaluations may verify the affine cyclic-root formula at zeta0,1/2,1. This fixed row remains a negative control for full R1 admission. Standard-library Python/Fraction only, a 40-second block with stage checkpoints and no installation. Command: `python code/cyclic_buffer_audit.py --output data/cyclic-buffer-audit.json`. Deliver executed code, compact exact certificates, outcome counts and the full source/revision boundary. Any failed predicate is retained, not removed by silently changing the target.
