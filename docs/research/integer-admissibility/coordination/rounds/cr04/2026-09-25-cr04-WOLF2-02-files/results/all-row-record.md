@@ -11,8 +11,8 @@ Use the unchanged CR03-R1 core domain, original all-rise record, root window, tu
 
 - [HAWK2-H1/H2](../../2026-09-25-cr04-HAWK2-01-work.md), blob `3b0011b5eaf5d6ea4710983b8c1c859657528c41`: local arithmetic followed by exact histogram/forest determinization; one arbitrary residual corridor is permitted.
 - [HAWK2-H4/H5](../../2026-09-25-cr04-HAWK2-02-work.md), blob above: the greedy four-or-five rise schedule and the determinization-then-W2 rejection mechanism.
-- [FOX2 independent H1--H3 review](../../2026-09-25-cr04-FOX2-02-work.md#entry-1--hawk2-h1h3-independently-accepted), blob `5c95a842862047605fd497b49e06d479e11990d1`.
-- [WOLF2-W2](../../2026-09-25-cr04-WOLF2-01-files/results/corridor-root-cost.md#3-w2-every-descending-corridor-has-bounded-length), proof blob `81d09901d717d1dac4376cecb3f411e0e48607c0`; independently accepted by HAWK2/02 and RAVN2/03 at their exact cited versions.
+- [FOX2 independent H1--H3 review](../../2026-09-25-cr04-FOX2-02-work.md), blob `5c95a842862047605fd497b49e06d479e11990d1`.
+- [WOLF2-W2](../../2026-09-25-cr04-WOLF2-01-files/results/corridor-root-cost.md), proof blob `81d09901d717d1dac4376cecb3f411e0e48607c0`; independently accepted by HAWK2/02 and RAVN2/03 at their exact cited versions.
 - [CC-R11](../../../../../../cycle-bounds/cycle-bounds-results.md#cc-r11--explicit-two-log-denominator-lower-bound), blob `eb79bac106bfe8941d964d0c83a40de95b1a5655`: the imported explicit bound $D>2^n/(1000n^{13.3})$.
 - [RABT1-SG3](../../../cr03/2026-09-24-cr03-RABT1-03-files/results/screened-response.md), blob `edea58e6a5119b0b3f2d6c52f88e14bf637c9155`: upper-convergent row supply and the exact sufficient global-screen estimates.
 - [Original root window RR-CAR.7](../../../../../descent-completion/relative-response/results/RR-common-carrier-model.md#exact-outer-candidate-set), and [R1 receipt](../../../cr03/2026-09-24-cr03-RABT1-03-work.md#entry-1--exact-shared-revision-cr03-r1), retained at the frozen CR04 baseline.
