@@ -31,3 +31,24 @@ Checkpoints: one completed JSON record per row; terminal summary records tested 
 Planned owned artifacts: `code/check_family.py` and `outcomes/exact-check.json`. Neither is asserted delivered by this preregistration alone. The checker will include exact numerator computation and sufficient screen certificates; output will contain compact numeric summaries and source-profile hashes, not giant raw source enumerations.
 
 State at registration: not executed. Outcomes and terminal counters will be appended after execution. Analytic proofs remain primary; code and output are candidate evidence pending review.
+
+## Completed outcome — 2026-09-25 07:51 -07:00
+
+Exactly one invocation completed successfully under the registered 30-second limit; output file completion time was 2026-09-25 07:43:40 -07:00. No assertion failed, no rerun or domain expansion occurred, and no dependency was installed. The local command used the same checker bytes at `/mnt/data/HAWK2/2026-09-25-cr04-HAWK2-02-files/code/check_family.py`, redirecting to the matching local outcomes path. The repository-root command above replays those delivered bytes.
+
+Delivered artifacts:
+
+- [Executed checker](code/check_family.py), commit `07616bac7ce8cea14bbbf12d5e86775d910d1cfc`; 8610 bytes; Git blob `da7d1fa6cbc5ee071eb5ce821f3ea893d194b822`; SHA-256 `23b2b71d7d6a5909a3efc1ab381248c56dc69c8bafc6e08d750ce00380ecba42`.
+- [Complete original output](outcomes/exact-check.json), commit `6ff73fb69466b1436d7dd50a4509d6cca62b7898`; 6472 bytes; Git blob `62b26cc2289d5e41158f0661d155b51d6ff07be9`; SHA-256 `6c073ef92985473df9d924c5fcfb7f8776065aa005c064e79d6dde178cb7ca59`.
+
+The returned GitHub blob SHAs were compared with hashes of the actual local bytes. UTF-8/control-character and JSON parsing checks passed. The output retains its original classifications and unsuccessful control predicates; it has not been rewritten to make every row a theorem instance.
+
+Terminal counters: **3 rows completed, 9 sample profiles checked, 1 H5 instance passed, 0 source enumerations, 0 roots enumerated**. The explicitly constructed subfamily sizes were computed by the binomial formula, not by enumerating their members. Per-row minimal WOLF horizon was additionally determined by an exact scan over the fixed finite range `1<=q<u`; it changed neither the three-row domain nor the sampled profile count. The decimal delta fields are diagnostic only and are not used by any assertion.
+
+| `(n,u)` | `R,M,c1` | Terminal gap `d` | Registered `q` | Exact WOLF threshold at q | Interpretation |
+|---|---|---|---|---|---|
+| `(65,41)` | `7,5,14` | 9 | 2 | fails | Useful nonrejecting control: least passing q is 8, and 9 does not exceed 3*8. No H4/H5 exclusion is inferred. |
+| `(485,306)` | `48,38,105` | 77 | 24 | passes | Below H5's u>=1024 range, but the exact general H4 hypotheses pass; subfamily size 35,345,263,800. |
+| `(24727,15601)` | `2428,1987,5408` | 3903 | 1299 | passes | Full stated H5 instance; subfamily size binomial(1987,993), a 1982-bit integer. |
+
+Every listed row passed the sufficient per-record G1/G17/G18, root-loss-data and selected-prefix controls, with G25 at the declared root class. That does not assert a tuple-conditioned R1 witness. The 306-row's stronger H4 interpretation is a later analytic consequence of already produced data, not a retroactive change of H5 or a second search. Independent semantic review of HAWK2-H1/H4/H5 and their source composition remains required; a successful same-author run is not that review.
