@@ -43,3 +43,22 @@ Registered 2026-09-25 07:42 -07:00, still before mathematical execution. [RABT2/
 ```
 
 Pair these finite single-core candidates; solve the displayed C3 matrix exactly and test the three-pattern hull by the two monotone source pairs and their complementary identities. Every admitted pair must have all four normalized source means in $\{1,2\}$ and all four internal normalized state values integral. This tests C3 on a bounded local outside-state panel, not root selection or global R1 admission. Preserve the number of candidate and hull-feasible pairs and any counterexample. No larger root/row range, service, dependency or run-time budget is added. Checkpoint this as a separate fourth phase.
+
+## Completed execution and artifact receipt
+
+Completed 2026-09-25, after the pre-execution addendum was published at `9a17fd9ed8027423b538940d9abb0358fa5504aa`. Exactly one mathematical execution; all four phases passed. Python 3.13.5, standard library, Linux 6.18.44 x86_64/glibc 2.41. Measured wall time 0.407838464 seconds, hard tool timeout 45 seconds. No discrepancy or failed research run, no expanded row/root search, and no dependency/service invocation.
+
+| Phase | Terminal counters / outcome |
+|---|---|
+| C1 | 26,668 left-state/coefficient systems; 3,751 feasible unit-right cases, all source extremes (1,876 at 1; 1,875 at 2). The nonunit control has 625 fractional cases; first is $(X,Y,c,d)=(31,9,4,4)$ with normalized source $3/2$. |
+| C3 | 5,796 paired candidates, 2,224 with a half-integral entrance; 468 hull-feasible pairs, all deterministic, in the three pattern counts 162/144/162. No feasible fractional pair. |
+| C4 | Four exact common-source local certificates passed; all deterministic pairs of the same local histogram were rejected at their supplied outside endpoints. They are explicitly NOT cyclic R1 witnesses. |
+| Mechanical | 1,204 core rows, 78,454 cyclic positions. Required words `10`, `101`, `010` occur 16,270 / 16,270 / 1,884 times. Only these needed length-two/three factors were inspected; no assertion of a whole original-anchor embedding or globally compatible row. |
+
+Delivered [exact checker](code/local_cell_audit.py) and [complete JSON receipt](data/local_cell_audit.json). The receipt is losslessly whitespace-compacted after execution; its mathematical data and counters are unchanged. Optional parameter-family checks were not needed or executed.
+
+Executed checker SHA-256: `a43a8d5dedbf644a2afe5d485ce4a7cd8865094db302a5c769236c205c01e39a`; Git blob: `89b872372e55a8890f6a43a5540f80c458ea6274` (10,487 bytes). Published corrected checker commit: `924788e00ab4756837991ecc837955effd8cda24`. The first connector transcription accidentally omitted the second span-two support tuple; this publication-only copy error was repaired to exactly the originally executed bytes before delivery. There was no change to the mathematical example or executed run.
+
+Compacted JSON SHA-256: `58224cb3d0d34b237b5c0e1d7812f486ac101caa1aa0c1350e8f570a78b20845`; Git blob: `19ccb2585dd21d347023e161b2af665e1368c859`; publication commit `70906ca0e612227841d20c2edd9c3af6fbcf4500`.
+
+These are author checks of the specified finite domains, not independent review, canonical promotion, a search over full R1 tuples or a cycle exclusion. The analytic C1–C3 proofs retain their separate review dispositions.
