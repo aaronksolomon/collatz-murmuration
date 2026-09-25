@@ -3,7 +3,7 @@
 Created: 2026-09-25 07:42:03 -07:00 (America/Los_Angeles).  
 Owner: `cr04/COBR2/01`; active authorized CR-04 invocation.  
 Environment: local container, Python 3.13.5, standard library only. No dependencies, paid services, external jobs or model calls.  
-Status: Runs 1–2 completed; Run 3 registered below before execution. Results remain candidate evidence; full R1 admission must be audited clause by clause.
+Status: all three runs completed and evidence published. No process remains running. Independent review is separate. Verified registration timestamps and publication hashes are recorded at the end.
 
 ## Run 1 — two half-mixture defects with one cyclic integer system
 
@@ -31,7 +31,7 @@ The exact domain is the registered panel, not all roots or all R1 records. The r
 
 ## Run 2 — complete recurrence structure of the bounded defect graph
 
-Registered: 2026-09-25 07:58:00 -07:00 (America/Los_Angeles), before execution.
+Registered: 2026-09-25 07:58:00 -07:00 (America/Los_Angeles), before execution. **Timestamp correction:** this originally entered clock label was estimated; the verified registration commit time is 07:54:54 -07:00, as recorded below.
 
 **Discriminator.** Replace the simple-two-defect question by the exact strongly connected components of the SAME finite entrance panel. This tests whether Run 1 missed repeated-state or longer hybrid closures, and isolates a compact recurrence certificate instead of enlarging the numerical range. Also build the analogous graph allowing both constants 13 and 17 to test whether the second arithmetically permitted defect changes the obstruction.
 
@@ -60,7 +60,7 @@ All unmarked arrows are ordinary accelerated odd steps. The expanded row is `(n,
 
 ## Run 3 — finite recurrence certificate and canonical one-loop audit
 
-Registered: 2026-09-25 08:08 -07:00 (America/Los_Angeles), before execution.
+Registered: 2026-09-25 08:08 -07:00 (America/Los_Angeles), before execution. **Timestamp correction:** this originally entered clock label was estimated; the verified registration commit time is 08:00:53 -07:00, as recorded below.
 
 **Discriminator.** Independently check Run 2's recurrence structure by deleting the sole claimed self-edge and verifying acyclicity with a topological elimination, rather than the SCC algorithm. Then test the sole primitive trace against the canonical all-rise/mean-source interfaces. This addresses the difference between cyclic integer arithmetic and common legal admission, rather than adding more numerical cases.
 
@@ -70,4 +70,33 @@ Registered: 2026-09-25 08:08 -07:00 (America/Los_Angeles), before execution.
 
 **Evidence.** Exact integer/Fraction arithmetic; preserve cleared recurrence/root identities, both formal height/rise arrays, actual mean anchor tuple, the first failed predicate or the precisely unverified residual gate, topological elimination counters, and rank certificate. A different algorithm is an author's cross-check, not independent mathematical review. Code and outcomes will be appended to this record and linked from the primary.
 
-**Run 3 outcome.** Pending execution.
+## Run 3 outcome — completed
+
+The sole self-edge was deleted, and topological elimination removed ALL 3125 vertices. Every one of the remaining 9417 edges strictly increases the published rank. The separately regenerated ordinary walks exactly reproduce 107179 iterations and maximum state 9038141. This is an exact author cross-check by a second graph algorithm, not independent peer review.
+
+At the source level, the two formal words have different canonical score maxima: index 2 with score 31 for the `(2,3)` expansion, and index 1 with score 41 for `(4,1)`. Testing all 17 rotations found zero common legal roots. Therefore no mean anchor tuple was constructed and no legal-bridge enumeration or later global screen was needed. This early stop is a definitive failed predicate for the proposed common-source loop, not a claim that unexecuted filters passed.
+
+Run 3 was executed twice within the same registered limits: first the canonical-root test, then a rerun that added the exact score arrays and assertions `(root_a,root_b)=(2,1)` to make the analytic certificate explicit. The second executed version is the published [checker](code/sole_loop_audit.py). Its [JSON result](data/sole-loop-audit.json) externalizes the unchanged rank string into [sole-loop-ranks.b64](data/sole-loop-ranks.b64); all other result values are unchanged. The decoded certificate has 6250 bytes, encoding 3125 little-endian unsigned 16-bit ranks. Its SHA-256 is `882089bd635a7fc6e0c6a3e1a308a2b6e1b21de789369f3b88928a7956a9d823`.
+
+The analytic all-length class consequence and its exact port/root hypotheses are in [C7–C8](results/finite-port-reconstruction.md). Finite numerical evidence is not promoted into an unrestricted theorem: larger exceptional entrances, other local height-span geometries and unproved integer ports remain outside the result.
+
+## Verified registration and publication receipt
+
+The earlier Run 2/Run 3 clock labels were estimates, not instrument readings. Their correction does not alter execution order or scope: each registration commit was returned before its code was executed. Commit metadata was fetched directly to establish these actual registration times on 2026-09-25:
+
+| Run | Registration commit | Verified local commit time |
+|---|---|---|
+| 1 | `fc21719229ce1d7caed2e026c29af871ee9c5f0e` | 07:42:37 -07:00 |
+| 2 | `74fb14dc72437d879fe3622b05daf7054043cd42` | 07:54:54 -07:00 |
+| 3 | `e22761fa88b1364abf4886f807b366fec2993083` | 08:00:53 -07:00 |
+
+The following repository blob hashes were fetched and matched against the local bytes actually executed or generated:
+
+| Artifact | Git blob | SHA-256 of local bytes |
+|---|---|---|
+| `code/two_defect_probe.py` | `c26d250345d9c832dc6083e1db159a908e413c38` | `459b61ecdb6651c49c7cd5dc0ffbf7a9ba47d3304446e42cb272d1548238a89c` |
+| `code/defect_graph_audit.py` | `305936b9a79601220341676d7f193ac488d7bb57` | `ff4f29de28c7b65734e2ecb34e50e66da98a7885d173260748336fcd14789354` |
+| `code/sole_loop_audit.py` | `9a577af5c3e944e00170945bd067f9d08e23125a` | `4cbd96df2da3e1fa1e854dc98f235037ad06d4742a3ec81cf2ae5c2a4cf15e41` |
+| `data/sole-loop-ranks.b64` | `51337a450b2797105006f9db75d7959042306b29` | `31a98c4717f48ecf604d2858e94431bc48f6654e887adf8a1cbdd4a622085645` |
+
+No process, polling task or external compute job remains active. Further substantive research needs another authorized invocation; the retained artifacts suffice to reproduce the completed bounded work now.
