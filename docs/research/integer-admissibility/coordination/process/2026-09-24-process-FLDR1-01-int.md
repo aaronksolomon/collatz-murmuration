@@ -20,7 +20,7 @@ direction and board files listed below. No canonical mathematics or execution ch
 
 Implement optional fluid-team mode, not a conversion of existing fixed-lane rounds.
 Preserve [TED1 process proposal](2026-09-24-process-TED1-01-prop.md) and
-[TED1 CR-04 proposal](../rounds/cr04/2026-09-24-cr04-TED1-01-prop.md) unchanged.
+[TED1 CR-04 proposal](https://github.com/aaronksolomon/Collatz_Project/blob/5ad19827261a4c3af4381b5a38bdeba7501eaaa5/docs/research/integer-admissibility/coordination/rounds/cr04/2026-09-24-cr04-TED1-01-prop.md) unchanged.
 The [CR-04 direct](../rounds/cr04/cr04-direct.md) is the consolidated preparation
 candidate; independent review and explicit launch still precede freezing/worker work.
 

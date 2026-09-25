@@ -5,7 +5,8 @@ Created: 2026-09-24 22:08:03 -07:00 (America/Los_Angeles).
 Status: maintainer-approved drafting scope; independent review pending; **not launched or frozen**.  
 Workers: unassigned; execution: inactive. Planned team: twelve independently invoked instances.  
 Source baseline: `5ad19827261a4c3af4381b5a38bdeba7501eaaa5`.  
-Authority/provenance: [preparation receipt][receipt]; [TED1 research proposal][proposal]; [TED1 process proposal][process].  
+Authority/provenance: [preparation receipt][receipt]; [TED1 research proposal (Git history)][proposal]; [TED1 process proposal][process].
+
 Preparation editors: maintainer, Codex, TED1 and FLDR1; additional editors require explicit authorization.  
 Program: [IA17 stable direction][direction]; no program-strategy change or canonical promotion.
 
@@ -214,7 +215,7 @@ calls, dependencies, external services, open-ended search or resource expansion 
 authorized. No canonical source, theorem numbering, IA17 strategy or old round changes.
 
 [receipt]: ../../process/2026-09-24-process-FLDR1-01-int.md
-[proposal]: 2026-09-24-cr04-TED1-01-prop.md
+[proposal]: https://github.com/aaronksolomon/Collatz_Project/blob/5ad19827261a4c3af4381b5a38bdeba7501eaaa5/docs/research/integer-admissibility/coordination/rounds/cr04/2026-09-24-cr04-TED1-01-prop.md
 [process]: ../../process/2026-09-24-process-TED1-01-prop.md
 [direction]: ../../../directions/integer-admissibility-directions.md
 [r1]: ../cr03/2026-09-24-cr03-RABT1-03-work.md#entry-1--exact-shared-revision-cr03-r1
