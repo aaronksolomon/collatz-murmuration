@@ -27,3 +27,13 @@ Checkpoints after each period/corridor go to a sibling JSONL. The code and JSON/
 ## Outcome
 
 Pending at preregistration. Append exact execution times, counters, failures, outputs, and code hashes after the run. No absence or exclusion conclusion is asserted in advance.
+
+## Consequential pre-execution revision — TC/TP4 and translated windows
+
+2026-09-25 approximately 08:02 -07:00. No mathematical code has executed. TIGR2 has now published the stronger whole-record TC/TP4/TP5 result. Its complete proof was read, as were the authoritative R0-PRE/SUC statements (RABT1/01 blob `03dd50d8db9afc9de75cb7251f178c12f5cc5f9d`). The initial SG4/triple runs above are deliberately deferred: their sample-row admission conclusion is subsumed by this stronger work. Do not count an unexecuted planned phase as evidence.
+
+Instead execute one independently written TC/TP4 audit with these fixed limits. Generate the five coefficient arrays directly from the mechanical prefix; for each proposed next state intersect the first-height and last-height restrictions on the SAME plateau length before computing its allowed convex interval. Retain every root `0<x<=2^30` in classes 7,23 modulo24, every legal local plateau, and all original-neighbor conditions from TC. Reconstruct the first period `3*2^20` and affine response shift directly. At most 1,500,000 main transition checks, 200,000 stored survivors, 262,144 first-period inputs, and five corridors. Compare a separate Fraction/local-profile implementation on at most 2,000 deterministic sampled tests; test exact period equivariance on the same sample. The expected published stage counts are comparators, not substituted for execution. Any discrepancy stops and is preserved.
+
+New theory discriminator: transport this finite certificate to translated higher-base windows WITHOUT new observations/propagation. Independently check the mechanical signature's phase/slope feasibility by at most 44^2 exact rational pair comparisons. At the one stated row compute the matching phase interval and the exact maximum all-one Green bound over that interval, using at most three O(u) big-integer numerator evaluations. Check at most 50 small core rows with u<=14 and every cyclic phase for the local Green formula and positive-kernel bound. No new root ceiling, additional row census, hidden-integer condition, or generic survivor search is authorized by this revision.
+
+Use the same command and output convention; checkpoints distinguish the independent imported TP4 audit from the new author's translation/phase checks. Source and complete mathematical outputs will be published. The execution limit remains 45 seconds; standard library only.
