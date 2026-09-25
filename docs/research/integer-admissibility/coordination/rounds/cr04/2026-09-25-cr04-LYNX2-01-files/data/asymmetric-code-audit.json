@@ -1,0 +1,90 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "seed": 20260925,
+  "cases": [
+    {
+      "m": 6,
+      "r": 2,
+      "s": 1,
+      "legal_vertices": 76,
+      "code_vertices": {
+        "p": 32,
+        "z": 22
+      },
+      "lp_variables": 66,
+      "probes": 218,
+      "solver_failures": 0,
+      "certification_failures": 0,
+      "status": "no_gap_in_bounded_objectives"
+    },
+    {
+      "m": 7,
+      "r": 2,
+      "s": 1,
+      "legal_vertices": 211,
+      "code_vertices": {
+        "p": 64,
+        "z": 43
+      },
+      "lp_variables": 121,
+      "probes": 221,
+      "solver_failures": 0,
+      "certification_failures": 0,
+      "status": "no_gap_in_bounded_objectives"
+    },
+    {
+      "m": 8,
+      "r": 2,
+      "s": 1,
+      "legal_vertices": 589,
+      "code_vertices": {
+        "p": 128,
+        "z": 85
+      },
+      "lp_variables": 229,
+      "probes": 224,
+      "solver_failures": 0,
+      "certification_failures": 0,
+      "status": "no_gap_in_bounded_objectives"
+    },
+    {
+      "m": 9,
+      "r": 2,
+      "s": 1,
+      "legal_vertices": 1597,
+      "code_vertices": {
+        "p": 256,
+        "z": 170
+      },
+      "lp_variables": 444,
+      "probes": 227,
+      "solver_failures": 0,
+      "certification_failures": 0,
+      "status": "no_gap_in_bounded_objectives"
+    },
+    {
+      "m": 10,
+      "r": 3,
+      "s": 2,
+      "legal_vertices": 2731,
+      "code_vertices": {
+        "p": 341,
+        "q": 512,
+        "z": 254
+      },
+      "lp_variables": 1127,
+      "probes": 230,
+      "solver_failures": 0,
+      "certification_failures": 0,
+      "status": "no_gap_in_bounded_objectives"
+    }
+  ],
+  "scope": "independent p/q/z cardinality projections versus exact common resource fiber",
+  "elapsed_seconds": 2.884040712000001,
+  "completed": true,
+  "terminal_probes": 1120
+}
