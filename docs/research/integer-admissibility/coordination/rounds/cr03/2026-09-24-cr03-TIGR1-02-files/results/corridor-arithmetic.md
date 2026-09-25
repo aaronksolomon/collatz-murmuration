@@ -304,15 +304,50 @@ RABT1 SG3 uses marks r_j=min{t in {8j+1,8j+2}:a_t=1}, 0<=j<R, with R=floor((u-9)
 
 ```math
 p_g(q)\le F_{\mathrm{grid}}(q)
-:=8(q+6)8^{\lfloor q/8\rfloor+3}+q+40,
-\qquad 1\le q<u-40.                       \tag{F1B.1}
+:=8(q+13)8^{\lfloor q/8\rfloor+3}+q+50,
+\qquad 1\le q<u-50.                       \tag{F1B.1}
 ```
 
-**Proof.** Include the mechanical block from t-2 through t+q+2, of length q+5 and at most q+6 types, and the start's residue modulo8. These determine the rise choices at every regular grid cell relevant to the window. There are at most floor(q/8)+3 intersected corridors, each with at most eight possible fall offsets. The actual gap word is determined. At most q+40 starts have this padded window touching the exceptional closing interval; count them individually. The same physical-cylinder argument as F1.2--.3 gives the necessary zero condition u<=F_grid(q_*) whenever q_*<u-40.
+**Proof.** Retain nine previous mechanical entries so that the preceding grid cell's choice of rise is decoded too. Include the mechanical block from t-9 through t+q+2, of length q+12 and at most q+13 types, and the start's residue modulo8. These determine the rise choices at every regular grid cell relevant to the window. There are at most floor(q/8)+3 intersected corridors, each with at most eight possible fall offsets. The actual gap word is determined. At most q+50 starts have this padded window touching the exceptional closing interval; count them individually. The same physical-cylinder argument as F1.2--.3 gives the necessary zero condition u<=F_grid(q_*) whenever q_*<u-50.
 
 In particular, on ANY such rows with n/u>19/12 and m_mech<=u^4, F_grid(q_*)=O((log u)u^(18/19))=o(u). Thus for sufficiently large rows in this explicitly qualified sector, no zero can have RABT1's SG3 rise pattern. SG3 itself assumes only delta<=1/u, which supplies a LOWER root-width estimate, not the extra upper bound m_mech<=u^4. Do NOT drop that additional hypothesis or claim F1B covers every upper convergent. The exact finite inequality u>F_grid(q_*) can be used instead of the asymptotic root bound on any supplied row.
 
+**Author precision correction before the bounded audit:** the first published version used padding t-2 and the smaller q+6/q+40 constants. That short history did not explicitly decode the preceding rise when the window starts late in a grid cell. The present t-9 padding and q+13/q+50 constants repair that proof gap without changing the entropy exponent or any claimed asymptotic consequence. No failed research execution prompted this correction.
+
 This is a zero-facing restriction on a teammate's genuinely growing-rise screened carrier. It neither invalidates its geometric/source-width theorems nor proves the R1 relaxation empty. The remaining means can still be fractional at the unobserved odd phases whose necessary integer separation is used here.
+
+### F2 — required diversity of the rise-location transcript
+
+**Bound Result. Status: proved candidate after the finite audit; no new computation.** The factor argument is not confined to the deterministic example. Let a height-one all-rise record have every ordinary inter-rise gap in {8,9}, with one designated exceptional closing interval of length at most28. It need not use the greedy rule. At each start whose q-edge window avoids that exceptional interval, retain the following context: the distance to the preceding rise, the length-(q+1) mechanical factor, and the positions of all rises inside the q-edge window. Let C_up(q) be the number of distinct such contexts; this is a statistic of the SAME complete rise record, independent of where its falls are allocated.
+
+For every legal completion,
+
+```math
+p_g(q)\le C_{\mathrm{up}}(q)\,8^{\lfloor q/8\rfloor+2}+q+30.
+\tag{F2.1}
+```
+
+Consequently an actual zero with q_* from F1.2 and q_*<u-30 necessarily has
+
+```math
+C_{\mathrm{up}}(q_*)\ge
+\frac{u-q_*-30}{8^{\lfloor q_*/8\rfloor+2}}.
+\tag{F2.2}
+```
+
+**Proof.** A context determines every rise intersecting a regular window and its initial previous rise. Only the one fall in each intersected corridor remains. Each has at most eight offsets, and at most floor(q/8)+2 corridors are touched. Apply the same deterministic gap decoder and count exceptional starts separately. Integer odd-state separation gives p_g(q_*)=u on a zero, proving F2.2. Each start is counted once; no independence or distributional hypothesis is used.
+
+If n/u>19/12 and m_mech<=C u^2 for a fixed C, the uniform bound on q_* yields
+
+```math
+C_{\mathrm{up}}(q_*)=\Omega_C(u^{10/19})
+\qquad\text{on any zero in this spacing class, for large }u.
+\tag{F2.3}
+```
+
+More generally m_mech<=C u^4 gives C_up(q_*)=Omega_C(u^(1/19)). The greedy policy has C_up(q)<=10(q+2), so it violates these necessary diversity bounds eventually. This is the coverage-relevant restriction: sufficiently large zeros in the stated spacing/root regime require growing complexity of the RISE LOCATIONS, not only many rises or an exponential number of possible fall allocations. It is not a claim that every zero has spacing8/9 or belongs to a deterministic rise language.
+
+The quadratic row availability was also independently established by CFOX1/03 W4, read at `3e28ca7a`, proof blob `ceb99c17b775f7f6f44b68d175040f517a5bc973`. Its two-case convergent adjustment and G1.2 are different elementary constructions serving the SAME availability premise. Credit this overlap; neither is a new Diophantine lower bound for every core row. CFOX1 W3 rules out an almost-complete independent rounding cell on this regime, not the correlated integer points whose necessary diversity F2 addresses.
 
 ## Disposition and exact remaining lemma
 

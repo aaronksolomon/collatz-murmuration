@@ -1,0 +1,57 @@
+{"kind": "phase_start", "phase": "exchange", "platform": "Linux-6.18.44-x86_64-with-glibc2.41", "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]", "source_sha256": "d5991f5bc2e469b0761b2298e407acd06c36525055e13ab36354913b1dfbed97"}
+{"kind": "exchange_progress", "systems": 50, "unbounded_lifts": 0, "vertices": 75}
+{"kind": "exchange_progress", "systems": 100, "unbounded_lifts": 0, "vertices": 184}
+{"kind": "exchange_progress", "systems": 150, "unbounded_lifts": 20, "vertices": 320}
+{"kind": "exchange_progress", "systems": 200, "unbounded_lifts": 36, "vertices": 503}
+{"kind": "exchange_progress", "systems": 250, "unbounded_lifts": 64, "vertices": 690}
+{"kind": "exchange_progress", "systems": 300, "unbounded_lifts": 120, "vertices": 916}
+{"kind": "exchange_progress", "systems": 350, "unbounded_lifts": 152, "vertices": 1190}
+{"kind": "exchange_progress", "systems": 400, "unbounded_lifts": 188, "vertices": 1391}
+{"kind": "exchange_progress", "systems": 450, "unbounded_lifts": 248, "vertices": 1690}
+{"kind": "exchange_progress", "systems": 500, "unbounded_lifts": 272, "vertices": 1933}
+{"kind": "exchange_progress", "systems": 550, "unbounded_lifts": 308, "vertices": 2205}
+{"kind": "exchange_progress", "systems": 600, "unbounded_lifts": 348, "vertices": 2498}
+{"kind": "exchange_progress", "systems": 650, "unbounded_lifts": 392, "vertices": 2744}
+{"kind": "exchange_progress", "systems": 700, "unbounded_lifts": 428, "vertices": 3061}
+{"kind": "exchange_progress", "systems": 750, "unbounded_lifts": 476, "vertices": 3397}
+{"kind": "exchange_progress", "systems": 800, "unbounded_lifts": 532, "vertices": 3746}
+{"kind": "exchange_progress", "systems": 850, "unbounded_lifts": 592, "vertices": 4191}
+{"kind": "exchange_progress", "systems": 900, "unbounded_lifts": 636, "vertices": 4564}
+{"kind": "exchange_progress", "systems": 950, "unbounded_lifts": 700, "vertices": 4992}
+{"kind": "exchange_progress", "systems": 1000, "unbounded_lifts": 752, "vertices": 5451}
+{"kind": "exchange_progress", "systems": 1050, "unbounded_lifts": 792, "vertices": 5866}
+{"kind": "exchange_progress", "systems": 1100, "unbounded_lifts": 852, "vertices": 6296}
+{"kind": "exchange_progress", "systems": 1150, "unbounded_lifts": 912, "vertices": 6652}
+{"kind": "exchange_progress", "systems": 1200, "unbounded_lifts": 964, "vertices": 7054}
+{"kind": "exchange_progress", "systems": 1250, "unbounded_lifts": 1032, "vertices": 7487}
+{"kind": "exchange_progress", "systems": 1300, "unbounded_lifts": 1108, "vertices": 7964}
+{"kind": "exchange_progress", "systems": 1350, "unbounded_lifts": 1172, "vertices": 8489}
+{"kind": "exchange_progress", "systems": 1400, "unbounded_lifts": 1240, "vertices": 8958}
+{"kind": "exchange_progress", "systems": 1450, "unbounded_lifts": 1312, "vertices": 9517}
+{"kind": "exchange_progress", "systems": 1500, "unbounded_lifts": 1360, "vertices": 10028}
+{"kind": "exchange_progress", "systems": 1550, "unbounded_lifts": 1404, "vertices": 10363}
+{"kind": "exchange_progress", "systems": 1600, "unbounded_lifts": 1476, "vertices": 10827}
+{"kind": "exchange_progress", "systems": 1650, "unbounded_lifts": 1540, "vertices": 11293}
+{"kind": "exchange_progress", "systems": 1700, "unbounded_lifts": 1612, "vertices": 11814}
+{"kind": "exchange_progress", "systems": 1750, "unbounded_lifts": 1684, "vertices": 12319}
+{"kind": "exchange_progress", "systems": 1800, "unbounded_lifts": 1768, "vertices": 12881}
+{"kind": "exchange_progress", "systems": 1850, "unbounded_lifts": 1804, "vertices": 13302}
+{"kind": "exchange_progress", "systems": 1900, "unbounded_lifts": 1848, "vertices": 13751}
+{"kind": "exchange_progress", "systems": 1950, "unbounded_lifts": 1896, "vertices": 14236}
+{"kind": "exchange_progress", "systems": 2000, "unbounded_lifts": 1944, "vertices": 14737}
+{"discrepancies": 0, "kind": "exchange_complete", "systems": 2027, "unbounded_lifts": 1972, "vertices": 15006}
+{"kind": "phase_finished", "phase": "exchange", "seconds": 0.5501421070000561}
+{"kind": "phase_start", "phase": "ports", "platform": "Linux-6.18.44-x86_64-with-glibc2.41", "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]", "source_sha256": "d5991f5bc2e469b0761b2298e407acd06c36525055e13ab36354913b1dfbed97"}
+{"discrepancies": 0, "fractional_local_example": {"coefficients": [2, 2, 2, 2], "occupancies": ["2/5", "2/5", "3/5", "3/5"], "ports": [0, 2, 1, 4], "scope": "local algebra, not an R1 witness", "states": ["4/5", "11/5"]}, "hull_feasible": 26, "kind": "ports_complete", "systems": 20736, "unimodular_hull_feasible": 4}
+{"kind": "phase_finished", "phase": "ports", "seconds": 0.38756291700019574}
+{"kind": "phase_start", "phase": "rows", "platform": "Linux-6.18.44-x86_64-with-glibc2.41", "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]", "source_sha256": "d5991f5bc2e469b0761b2298e407acd06c36525055e13ab36354913b1dfbed97"}
+{"G1_row_gate": false, "G25_root_class": "91 mod 108 only", "N_free": 23, "R": 4, "T_high": 11, "delta_times_u_approx": 0.47268292415294866, "factor_rejection_fires": false, "factor_upper_bound": 56359, "full_R1_integer_witness": false, "generic_source_fiber_dimension": 18, "histogram": {"0": 22, "1": 19}, "kind": "row_policy_complete", "mechanical_root_floor": 867, "minimum_local_determinant": "9/2048", "n": 65, "policy": "greedy", "proof_source_recipe": "G1 or cited RABT1 SG3, no row search", "q_star": 9, "representative_profiles": 5, "response_rank": 4, "root_box_halfwidth_approx": 0.005513779837457261, "screen_certificate_all_legal_support": true, "source_dimension": 22, "transverse_halfwidth_approx": 3.142152126342209e-05, "u": 41}
+{"G1_row_gate": false, "G25_root_class": "91 mod 108 only", "N_free": 6, "R": 4, "T_high": 3, "delta_times_u_approx": 0.47268292415294866, "factor_rejection_fires": false, "factor_upper_bound": 720955, "full_R1_integer_witness": false, "histogram": {"0": 31, "1": 10}, "kind": "row_policy_complete", "mechanical_root_floor": 867, "n": 65, "policy": "grid", "proof_source_recipe": "G1 or cited RABT1 SG3, no row search", "q_star": 9, "representative_profiles": 5, "screen_certificate_all_legal_support": true, "u": 41}
+{"G1_row_gate": false, "G25_root_class": "91 mod 108 only", "N_free": 168, "R": 34, "T_high": 84, "delta_times_u_approx": 0.31296510970200075, "factor_rejection_fires": false, "factor_upper_bound": 76843, "full_R1_integer_witness": false, "generic_source_fiber_dimension": 133, "histogram": {"0": 154, "1": 152}, "kind": "row_policy_complete", "mechanical_root_floor": 72058, "minimum_local_determinant": "31381059609/8796093022208", "n": 485, "policy": "greedy", "proof_source_recipe": "G1 or cited RABT1 SG3, no row search", "q_star": 13, "representative_profiles": 5, "response_rank": 34, "root_box_halfwidth_approx": 0.06280515652401569, "screen_certificate_all_legal_support": true, "source_dimension": 167, "transverse_halfwidth_approx": 3.2084542510876784e-05, "u": 306}
+{"G1_row_gate": false, "G25_root_class": "91 mod 108 only", "N_free": 72, "R": 37, "T_high": 36, "delta_times_u_approx": 0.31296510970200075, "factor_rejection_fires": false, "factor_upper_bound": 852031, "full_R1_integer_witness": false, "histogram": {"0": 197, "1": 109}, "kind": "row_policy_complete", "mechanical_root_floor": 72058, "n": 485, "policy": "grid", "proof_source_recipe": "G1 or cited RABT1 SG3, no row search", "q_star": 13, "representative_profiles": 5, "screen_certificate_all_legal_support": true, "u": 306}
+{"G1_row_gate": true, "G25_root_class": "91 mod 108 only", "N_free": 683, "R": 148, "T_high": 341, "delta_times_u_approx": 2.5576102546216934, "factor_rejection_fires": false, "factor_upper_bound": 81964, "full_R1_integer_witness": false, "generic_source_fiber_dimension": 534, "histogram": {"0": 640, "1": 637}, "kind": "row_policy_complete", "mechanical_root_floor": 153504, "minimum_local_determinant": "2187/524288", "n": 2024, "policy": "greedy", "proof_source_recipe": "G1 or cited RABT1 SG3, no row search", "q_star": 14, "representative_profiles": 5, "response_rank": 148, "root_box_halfwidth_approx": 0.03204065149949734, "screen_certificate_all_legal_support": true, "source_dimension": 682, "transverse_halfwidth_approx": 3.2021809015526646e-05, "u": 1277}
+{"G1_row_gate": true, "G25_root_class": "91 mod 108 only", "N_free": 312, "R": 158, "T_high": 156, "delta_times_u_approx": 2.5576102546216934, "factor_rejection_fires": false, "factor_upper_bound": 884800, "full_R1_integer_witness": false, "histogram": {"0": 807, "1": 470}, "kind": "row_policy_complete", "mechanical_root_floor": 153504, "n": 2024, "policy": "grid", "proof_source_recipe": "G1 or cited RABT1 SG3, no row search", "q_star": 14, "representative_profiles": 5, "screen_certificate_all_legal_support": true, "u": 1277}
+{"G1_row_gate": false, "G25_root_class": "91 mod 108 only", "N_free": 8303, "R": 1824, "T_high": 4151, "delta_times_u_approx": 0.28385635548515376, "factor_rejection_fires": false, "factor_upper_bound": 901170, "full_R1_integer_witness": false, "generic_source_fiber_dimension": 6478, "histogram": {"0": 7802, "1": 7799}, "kind": "row_policy_complete", "mechanical_root_floor": 206178386, "minimum_local_determinant": "129140163/34359738368", "n": 24727, "policy": "greedy", "proof_source_recipe": "G1 or cited RABT1 SG3, no row search", "q_star": 20, "representative_profiles": 5, "response_rank": 1824, "root_box_halfwidth_approx": 3.533944014400234, "screen_certificate_all_legal_support": true, "source_dimension": 8302, "transverse_halfwidth_approx": 3.214903586308311e-05, "u": 15601}
+{"G1_row_gate": false, "G25_root_class": "91 mod 108 only", "N_free": 3894, "R": 1949, "T_high": 1947, "delta_times_u_approx": 0.28385635548515376, "factor_rejection_fires": false, "factor_upper_bound": 8650822, "full_R1_integer_witness": false, "histogram": {"0": 9758, "1": 5843}, "kind": "row_policy_complete", "mechanical_root_floor": 206178386, "n": 24727, "policy": "grid", "proof_source_recipe": "G1 or cited RABT1 SG3, no row search", "q_star": 20, "representative_profiles": 5, "screen_certificate_all_legal_support": true, "u": 15601}
+{"decoded_regular_windows": 112455, "discrepancies": 0, "full_R1_integer_witnesses": 0, "kind": "rows_complete", "paired_determinants": 1005, "profiles": 40, "rows": 4}
+{"kind": "phase_finished", "phase": "rows", "seconds": 6.642667382000127}
