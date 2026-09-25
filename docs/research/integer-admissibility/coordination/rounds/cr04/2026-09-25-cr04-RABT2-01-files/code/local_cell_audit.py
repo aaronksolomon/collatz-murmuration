@@ -156,7 +156,7 @@ def audit_certificates() -> list[dict]:
     t1 = [((1, 0), (0, 0)), ((0, 0), (1, 0))]
     return [
         certificate("span_two_one_cell", 2, (4, 2), ((59, 17), (187, 53)),
-                    [((2,), (0,))], (F(1, 2), F(1, 2)), ((F(5, 2),), (F(5, 2),))),
+                    [((2,), (0,)), ((0,), (2,))], (F(1, 2), F(1, 2)), ((F(5, 2),), (F(5, 2),))),
         certificate("matching_C2_determinant_five", 1, (4, 2, 4), ((53, 23), (257, 109)),
                     t2, (F(2, 5), F(3, 5)), ((F(8, 5), F(8, 5)), (F(7, 5), F(7, 5)))),
         certificate("matching_C4_determinant_seven", 1, (2, 4, 2), ((121, 103), (19, 17)),
