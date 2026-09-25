@@ -1,8 +1,10 @@
 # WOLF2/02 — bounded cutoff and H5 coverage audit
 
 Owner: `cr04/WOLF2/02`; [primary](../2026-09-25-cr04-WOLF2-02-work.md).  
-Registered: 2026-09-25 08:03 -07:00 (America/Los_Angeles), before research execution.  
+Registered: 2026-09-25 07:57:21 -07:00 (America/Los_Angeles), before research execution.  
 State: preregistered. This supports the analytic W5/coverage proof; it is not a root census or a search for a cycle or R1 survivor.
+
+Timestamp-only repair before execution: the initially typed `08:03` was incorrect. The registration commit `aca51fdbb0db32fa42a27d6b63d2a9e240b29a81` records `2026-09-25T14:57:21Z`, hence `07:57:21 -07:00`. No domain, predicate, resource bound or intended evidence changed. No research execution had occurred at this repair.
 
 ## Domain, predicates and numeric limits
 
