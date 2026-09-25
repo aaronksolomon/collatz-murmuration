@@ -4,7 +4,9 @@ This template is for an agent-owned contribution. Once a round is adopted,
 Codex may consolidate its live proposal set into the special shared
 `rounds/TOPIC/TOPIC-launch.md` contract described in [AGENTS](AGENTS.md). A
 launch file has no date, `AGENTID` or contribution number and is not an agent
-lane return.
+lane return. An adopted fluid-team round instead uses `TOPIC-direct.md` and
+`TOPIC-role-status.md` under the scoped fluid-team rules; never use both `direct`
+and `launch` as live contracts. Drafting a contract does not activate a round.
 
 Lane ID: TOPIC/AGENTID/NN
 Type: work | rev | int | prop | task
@@ -32,6 +34,24 @@ established IDs/symbols and source links, defining new shorthand once. Put any
 artifacts in the exact same-stem `*-files/` directory. `AGENTID` identifies the
 authoring instance, not its remit; retain it across rounds. `NN` advances within
 `(TOPIC, AGENTID)` across all types and dates.
+
+## Fluid-team startup and checkpoints
+
+Minimal invocation after explicit launch:
+
+> You are `AGENTID`. Work in `rounds/TOPIC/`. Read the frozen `TOPIC-direct.md`,
+> the applicable agent rules and current `TOPIC-role-status.md`; verify invocation
+> authority, inspect relevant new work, choose a role/target and next discriminator,
+> publish owned work, update your row, and begin.
+
+The actual prompt supplies the repository and full round path. Retain a continuing
+instance's verified identity; assign a new instance an unused ID. During preparation,
+use a review/planning remit instead: the startup text is not launch authorization.
+Keep role tags, target/discriminator and last relevant read checkpoint in the owned
+header or latest entry. Follow [the operating loop](AGENTS.md#fluid-team-operating-loop)
+at consequential checkpoints, not on a polling schedule. Answer handoffs explicitly;
+mark candidate-dependent conclusions conditional. When ending unfinished work,
+record `awaiting-resume` and the next action instead of implying background work.
 
 ## Contract
 

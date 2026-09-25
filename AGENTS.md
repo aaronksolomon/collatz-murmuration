@@ -24,8 +24,10 @@ and existing task authorization take precedence. Paths are repository-relative.
 - GPT may create new coordination work files and matching artifact directories
   directly on `main`, following the scoped
   [coordination instructions](docs/research/integer-admissibility/coordination/AGENTS.md).
-  Codex integrates all other canonical surfaces. Published messages and shared
-  round records are not a second concurrent editing channel.
+  Codex integrates all other canonical surfaces unless explicitly authorized
+  otherwise. Published messages and shared round records are not a second
+  concurrent editing channel; the scoped fluid-team rules permit only
+  authorized prelaunch `direct` edits and each agent's own `role-status` row.
 - Use the [coordination protocol](docs/research/integer-admissibility/coordination/README.md)
   for cross-agent work. Record consequential decisions and exact source baselines;
   do not copy every conversational turn. Fetch/inspect before integration and push;

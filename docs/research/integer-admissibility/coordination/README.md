@@ -19,6 +19,12 @@ agent contract and the round template at the coordination root.
 
 ## Current exchange
 
+- [Fluid-team adoption and review handoff](process/2026-09-24-process-FLDR1-01-int.md):
+  optional fluid roles, discriminator-based checkpoints, explicit handoffs and
+  conditional dependency reuse are adopted prospectively. The
+  [CR-04 direction](rounds/cr04/cr04-direct.md) is a review draft; workers are
+  unassigned and execution is inactive. TED1's proposals remain preserved.
+
 - [CR-02 launch contract](rounds/cr02/cr02-launch.md): the sole live round
   specification, consolidating the common-carrier proposal, current five-column
   prior-result map and exact `CR02-R0` freeze gate. The contract is launched;
@@ -135,8 +141,9 @@ of scope, direction, resources or unresolved priorities to maintainer/GPT chat.
 GPT may create **new** agent-owned coordination primary documents and matching artifact
 directories directly on `main`, following the scoped
 [agent contract](AGENTS.md). It does not edit published messages, another lane's
-work/files, shared round records, canonical results/directions, navigation or
-shared code. Supply other proposed changes in an owned work/file pair or
+work/files, shared round records outside the narrow
+[fluid-team exceptions](AGENTS.md#fluid-team-direction-and-status-optional),
+canonical results/directions, navigation or shared code. Supply other proposed changes in an owned work/file pair or
 an isolated branch with baseline, owned paths and scope. Codex integrates those
 changes; one Codex integrator performs Git mutations on canonical surfaces in a
 shared checkout. No PR ceremony is required.
@@ -148,6 +155,19 @@ diff; mathematical conflicts return to GPT. Do not select “ours/theirs” blin
 Fetch before pushing; normal non-force pushes detect concurrent advances. Inspect
 and integrate an advance rather than overwrite it. Report delivered commit and
 relevant artifact paths. Coordination is not a distributed lock.
+
+## Fluid-team rounds
+
+A maintainer-adopted fluid round uses one `TOPIC-direct.md` instead of `launch`:
+authorized planning edits precede launch, then explicit launch freezes the file.
+`TOPIC-role-status.md` is the non-authoritative, own-row-only board. Roles are
+self-selected behaviors, not assigned mathematical lanes or extra authority.
+The [scoped rules](AGENTS.md#fluid-team-operating-loop) own the operating loop,
+request dispositions, dependency/correction discipline and subgroup revision pins.
+The [template](round-template.md#fluid-team-startup-and-checkpoints) gives startup.
+A board update or proposal never invokes an inactive agent. Drafting, review,
+launch, worker assignment and execution remain distinct. Existing rounds and
+protected historical records are not converted.
 
 ## Repository-connected and disconnected theory modes
 
@@ -287,6 +307,10 @@ state registry. Reuse unchanged source reviews and record only affected deltas.
   file has no date, `AGENTID` or contribution number and may supersede live
   proposal files after maintainer authorization. It does not itself dispatch
   work or authorize execution. See [AGENTS](AGENTS.md).
+- Optional fluid-team contract: `rounds/TOPIC/TOPIC-direct.md`; live operational
+  board: `rounds/TOPIC/TOPIC-role-status.md`. These special shared files have no
+  agent/date/sequence prefix. `direct` and `launch` must not compete as live
+  contracts; only the board stays mutable after launch. See [AGENTS](AGENTS.md).
 - New contributions: `rounds/TOPIC/YYYY-MM-DD-TOPIC-AGENTID-NN-TYPE.md`, where
   `TYPE` is `work`, `rev`, `int`, `prop`, or `task`. Optional artifacts use the
   exact matching `YYYY-MM-DD-TOPIC-AGENTID-NN-files/` directory in the same

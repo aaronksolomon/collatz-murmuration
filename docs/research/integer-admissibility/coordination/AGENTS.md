@@ -73,6 +73,108 @@ file, but do not rewrite protected historical records. Agents do not edit the
 shared launch file concurrently. They publish proposed changes or results in
 their own typed documents, and Codex integrates accepted launch revisions.
 
+### Fluid-team direction and status (optional)
+
+The maintainer may adopt fluid-team mode for a round without changing existing
+fixed-lane rounds. [Adoption receipt](process/2026-09-24-process-FLDR1-01-int.md).
+Its sole round contract is `rounds/TOPIC/TOPIC-direct.md`, replacing `launch`
+for that round only. Never keep both as live contracts. Preserve source proposals
+unless their removal is separately authorized; a draft direction is not a launch.
+
+`direct` is a shared special file: no date, agent ID or contribution number.
+During preparation only the maintainer, Codex and explicitly authorized planning
+agents may edit it. Before explicit launch, record the accepted scope, exact source
+baseline, review disposition and invocation authority. The launch freezes its
+bytes; record that commit/blob and the launch decision in an owned receipt.
+After launch nobody edits `direct`. Tactical proposals use owned `prop` files;
+a material mission change requires maintainer reconciliation, normally a new round.
+Keep adoption, independent review, worker assignment and execution state separate.
+
+The only live shared board is `rounds/TOPIC/TOPIC-role-status.md`:
+
+| Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
+|---|---|---|---|---|---|---|
+
+States: `scouting`, `working`, `reviewing`, `synthesizing`, `awaiting-resume`,
+`returned`, `parked`. These are last-reported states, not evidence of a running
+process. Each agent creates/edits only its own row at startup, material pivot,
+actionable partial/correction, suspension or return. Include a timestamp and
+section link in Latest update. Initialization may leave the roster empty; do not
+invent or reserve worker identities from previous rounds.
+
+Fetch the shared file immediately before a semantic row edit. Follow the low-level
+write path below; if `main` advances, refetch/reapply against its latest file and
+base tree, then fast-forward with `force=false`. Never restore other rows from a
+stale copy. The board is best effort and non-authoritative: publish owned work
+first if a board conflict occurs. Owned contributions supply the source of truth.
+If contention persists, first derive status from those existing headers; do not
+create another status-file family or distributed lock by default.
+
+A new inactive agent is started, or a stopped one resumed, only by the maintainer
+or an explicitly authorized execution mechanism. File publication is not dispatch,
+a scheduler, or background monitoring. Before ending an unfinished invocation,
+record `awaiting-resume` with a dependency-closed next action; use `parked` for a
+scientific stop and `returned` for a completed contribution. No agent waits in a
+polling loop for a colleague or implies that another invocation is running.
+
+### Fluid-team operating loop
+
+- **Start / resume:** check launch and invocation authority; read `direct`, this
+  contract, the board and relevant new owned entries. Reuse unchanged source
+  reviews. Record the latest relevant read checkpoint in the owned header/entry,
+  not a per-file receipt. Choose role tags, one concrete target and its next
+  discriminator; publish an owned contribution and update only your board row.
+- **Work substantively:** at startup/resume, after a consequential discriminator,
+  before an expensive commitment and before return, inspect relevant changes
+  since that checkpoint. Respond to actionable requests, reconsider the target,
+  and publish consequences usable by another agent. Do not poll continuously or
+  reread the round wholesale. A discriminator is a lemma, counterexample,
+  decisive test, strict reduction or blocking dependency, not elapsed time.
+- **Adapt without thrashing:** pursue a meaningful work block; pivot at a
+  discriminator, consequential external update or documented stall. Before joining
+  a populated route, name the distinct contribution. Prefer an uncovered debt,
+  independent falsification or different representation over accidental duplication.
+  Deliberate independent attacks and orthogonal high-payoff work remain welcome.
+- **Direct without extra authority:** role tags describe behavior, not identity or
+  ownership: `coordinate/direct`, `synthesize/map`, `review/audit`,
+  `adversary/falsify`, `hard-case`, `generalize/elegance`, `blue-sky/wildcard`,
+  `construct`, `formalize/represent`, `coverage/globalize`, `probe/compute`,
+  `prior/novelty`. Agents may overlap/change tags within the frozen scope without
+  permission. No tag authorizes canonical edits, resource expansion or dispatch.
+  A central conjecture should attract both an independent check and an adversarial
+  attack; these are soft balancing priorities, not quotas or permanent assignments.
+- **Hand off explicitly:** identify recipient, claim/object revision and requested
+  discriminator in an owned section, optionally linked from Needs / offers. At the
+  recipient's next checkpoint respond `accepted`, `declined` or `deferred`, with a
+  useful reason/condition. Task acceptance is not theorem acceptance. Owned `prop`
+  files may propose mid-round reroutes/subgroups; adoption is voluntary unless
+  assigned by the maintainer. `task` records an accepted/authorized bounded
+  assignment; neither type activates an inactive agent.
+- **Publish usable partials:** lead with delta, exact claim/status, object revision
+  and essential dependencies, consequence, then request/next action. Put proof
+  below. Link the exact section/revision used; do not let a growing file's unchanged
+  URL hide an actionable update. No new message schema, queue or registry is needed.
+- **Reuse candidates conditionally:** cite the candidate claim and revision and
+  label dependent conclusions conditional until the dependency is reviewed. A
+  consequential correction names known dependent claims/contributions; recipients
+  record its impact at their next checkpoint. Pause only affected claims and
+  dependent computation. Preserve published meanings and append corrections under
+  the existing lifecycle; uptake or consensus never promotes mathematics.
+- **Review independently:** a material coauthor cannot be the sole independent
+  reviewer. For central claims, prefer attempting the vulnerable step from its
+  hypotheses before reading the full derivation. Keep source fidelity, same-witness
+  tests, coverage quantifiers and prior overlap explicit. Codex retains canonical
+  integration and focused reproducibility; unrelated accepted work need not wait.
+
+Temporary subgroups use the shared-object gate below; no round-global R0 is
+required unless claims need one common object. Cite owner/contribution, object
+label and revision so different subgroup R0s cannot be confused. Crossing between
+objects requires an explicit proved inclusion/equivalence, not a shared nickname.
+Synthesis is event-driven: a changed bottleneck, a central defect, converging routes
+or repeated equivalent failures warrants an owned synthesis/prop, not a clock tick.
+Evaluate the pilot by usable cross-agent uptake, sharper proof debts and review
+burden, not message or theorem-ID counts.
+
 ### Shared-object freeze gate
 
 When parallel lanes are intended to prove claims about the SAME carrier,
@@ -168,8 +270,8 @@ rounds/ar03/2026-09-23-ar03-AGT1-01-files/
   process proposal, or `task` for a bounded assignment. Type states document
   purpose, not proof status, approval or write authority. Do not rename a file
   merely because its status changes. A `task` filename uses its author's ID;
-  name the assigned agent separately in the header. The round-level `launch`
-  file described above is the sole exception to this agent-owned naming pattern.
+  name the assigned agent separately in the header. Round-level `launch`, or
+  fluid-team `direct` and `role-status`, are the only shared naming exceptions.
 - Cite a contribution compactly as `AGT1/01` after its full path has been linked
   once, with the round named when needed. `TOPIC/AGENTID/NN` is unambiguous.
 
@@ -192,8 +294,8 @@ specified above before lane dispatch.
 
 Append useful partial results while active so other agents can inspect and cite
 them. Label hypotheses, failed attempts, partial coverage and unverified
-computation. Each lane writes only its own primary document and files directory;
-read other lanes freely and cite them by full path or compact lane ID. Before
+computation. Each lane writes only its own primary document and files directory,
+except the narrowly authorized fluid-team shared-file edits above; read other lanes freely and cite them by full path or compact lane ID. Before
 every push, fetch and integrate concurrent advances without force.
 Before reporting publication blocked, check the available authorized GitHub write actions or authenticated Git route; a read-only checkout alone does not establish that your owned coordination files cannot be published.
 Use the authenticated GitHub low-level write path: create blobs for owned or explicitly authorized files and verify their SHAs against the intended bytes; create one tree using the current `main` commit's tree as `base_tree` and one commit with that head as parent; re-check `main`, rebuild against any advance, and fast-forward its ref with `force=false`.
