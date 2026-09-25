@@ -60,6 +60,8 @@ Every y_t is in [1/2,1]. The first two positions p_i,p_i+1 have fixed source val
 
 ## W2 — exact width cost of independent response coordinates
 
+In the nontrivial box statements assume R>=2, so consecutive rise coordinates are distinct. For R=1, H=1 and the complete rise record plus histogram fix the sole occupied interval and hence the entire source; all response widths are zero. The side-addition proof below is not applied to a self-loop.
+
 **Bound statement; candidate proved.** If the FULL R-coordinate response image contains an axis-parallel box with side lengths w_i>=0, then
 
 ```math
@@ -157,8 +159,7 @@ Indeed ell<=kappa log_2 n+O_C(1), so the right side in W3-ENT is O_C(log n)*n^(k
 
 ```math
 0<c\le u\delta\le C_0<\infty,
-\qquad m_{\mathrm{mech}}=\Theta(u^2),
-\qquad b=2\log_2u+O(1).
+\qquad m_{\mathrm{mech}}=\Theta(u^2),\qquad b=2\log_2u+O(1).
 \tag{W4.1}
 ```
 
@@ -167,8 +168,7 @@ This does not claim that EVERY upper convergent has that lower gap. It supplies 
 **Proof.** Take successive simple continued-fraction convergents p/q>lambda>r/s, with q>=s, ps-rq=1. Write epsilon=p-lambda q>0 and eta=lambda s-r>0. Standard recurrence/determinant/error identities give
 
 ```math
-s\epsilon+q\eta=1,\qquad q\epsilon<1,
-\qquad \epsilon\longrightarrow0.
+s\epsilon+q\eta=1,\qquad q\epsilon<1,\qquad \epsilon\longrightarrow0.
 ```
 
 If s epsilon>=1/2, use (n,u)=(p,q), for which1/2<=u(n-lambda u)<1. Otherwise choose k=ceil(eta/epsilon)+1 and set (n,u)=(kp+r,kq+s). Its gcd is one by the determinant identity. Its excess epsilon'=k epsilon-eta lies in [epsilon,2epsilon), and
@@ -231,8 +231,7 @@ The asymptotic scales are R=(2-lambda)u+O(1), |A|=2R+2, B=(2lambda-3)u+O(1), roo
 The exact transfer operator on rise-start errors is the CYCLIC sparse map
 
 ```math
-(\mathcal D e)_i=e_{i+1}-A_i e_i,
-\qquad |\det\mathcal D|=1-\Lambda^{-1}>0.
+(\mathcal D e)_i=e_{i+1}-A_i e_i,\qquad |\det\mathcal D|=1-\Lambda^{-1}>0.
 \tag{W6.1}
 ```
 
@@ -245,7 +244,7 @@ For a central common source y^0, with responses X^0 and transfers B^0, a chosen 
 
 The converse follows from invertibility of the cyclic recurrence, not separate local witnesses. If a common supported source family has an attainable transfer box B^0+product[-h_i,h_i], then the sufficient SPECIFIC-target condition is |e_(i+1)-A_i e_i|<=h_i for each i, together with the separately retained root/neighbor/unit/distinctness clauses. Universal independent rounding instead pays (Q_(i+1)+A_i Q_i)/2 on every edge, which is exactly the waste W3 detects.
 
-W6.2 keeps only ONE singular near-critical root mode. Its inverse is obtained by iterating the recurrence, dividing once by1-Lambda^(-1); the remaining prefix errors depend on the same chosen e, not independent congruence moduli. This is a useful reuse of the Green identity, not a new theorem label or proof that a transfer box exists.
+The cyclic inverse is obtained by iterating the recurrence and dividing once by the scalar closing denominator1-Lambda^(-1); the remaining prefix errors depend on the same chosen e, not independent congruence moduli. This is an ALGEBRAIC denominator statement, not a claim that only one singular value can become small as R grows: additional poorly conditioned directions are not excluded. The earlier wording about one singular mode is superseded by this precision clarification. This is a useful reuse of the Green identity, not a new theorem label or proof that a transfer box exists.
 
 **Concrete handoff:** find a globally screened supported legal family with long residual corridors, and one admissible integer tuple whose correlated error vector lies in its ACTUAL transfer image. Small values of D e may occur even when the independent-error rectangle cannot fit. Conversely a new obstruction must reject these correlated choices, not merely quote W3 or a failed inverse matrix bound. TIGR1's currently published coupled5/7/unimodular port equations are relevant candidate restrictions, but their additional port integrality is not silently supplied by R1.
 
