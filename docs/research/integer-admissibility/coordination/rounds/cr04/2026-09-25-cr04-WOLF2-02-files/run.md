@@ -2,7 +2,7 @@
 
 Owner: `cr04/WOLF2/02`; [primary](../2026-09-25-cr04-WOLF2-02-work.md).  
 Registered: 2026-09-25 07:57:21 -07:00 (America/Los_Angeles), before research execution.  
-State: phase 1 complete; phase 2 preregistered below. This supports the analytic W5/coverage proof; it is not a root census or a search for a cycle or R1 survivor.
+State: both preregistered phases complete; no additional execution planned in this contribution. This supports the analytic W5/coverage proof; it is not a root census or a search for a cycle or R1 survivor.
 
 Timestamp-only repair before execution: the initially typed `08:03` was incorrect. The registration commit `aca51fdbb0db32fa42a27d6b63d2a9e240b29a81` records `2026-09-25T14:57:21Z`, hence `07:57:21 -07:00`. No domain, predicate, resource bound or intended evidence changed. No research execution had occurred at this repair.
 
@@ -43,3 +43,13 @@ Domain: ONLY the three fixed core rows `(n,u)=(3585,2048),(4095,2048),(24727,156
 Predicates: build W7-SCHED and the NEW histogram `c1=R+floor((R-1)/2)`. Construct first, last and alternating coordinate selections in its `R-1`-cell hypersimplex. Check exact legality, complete rise set, original anchors, terminal gap, common histogram, all interior original-corridor lengths three/four, and the one long terminal corridor. Check the exact mechanical numerator, `4*m_mech<2^e`, `d>3*r`, source count/dimension, and literal W8 sufficient screen/window tests. Require all W8 tests only on rows satisfying `u*D<=3^u`; keep any false preliminary tests on the other rows as negative controls, not failures of W7.
 
 Command: `python code/all_core_record_audit.py --output data/all-core-record-audit.json`. Standard library only; it may import the already published phase 1 integer horizon helper without re-running phase 1. Code is published before execution. One invocation, at most 45 seconds, at most 15,601 odd phases in any row, no root or LP search, no installs/external jobs. Checkpoint each completed row and preserve any failed assertion with exact partial output. Expected artifacts: `code/all_core_record_audit.py`, `data/all-core-record-audit.json`; append terminal receipt after execution. This does not upgrade author checks into independent review of W7/W8.
+
+## Phase 2 completion
+
+The preregistration was published at `6d67f0fe29ce9598e3c399da344f48f2caf370a9`; code was published at `ec726782b152becfd69abde87d2f29e55d4719de` and checked byte-for-byte against the local executable before execution. Exactly one Python 3.13.5 invocation ran from `2026-09-25T08:08:02.743779-07:00` to `2026-09-25T08:08:03.284389-07:00`, elapsed 0.54034 seconds. All three original fixed rows and nine explicit profiles completed with zero assertion failures. No failed execution, retry, enlarged domain or replacement example.
+
+[Executed phase 2 code](code/all_core_record_audit.py): SHA-256 `b2f3f7b99ac8222a37216a7024330cd675f78110fbd3f7fdf354e443522e2d12`, Git blob `e6f3618ec6f541e621f34174996dd29e4fb96f52`. The imported helper retains phase 1's code hash above; phase 1 was not executed again. [Complete phase 2 output](data/all-core-record-audit.json): SHA-256 `6eb084d96ec3c04bb29c91fa919027b9aed3c4e1ddd6b050aad7dd098a156f64`, Git blob `a8a502e19a32b479f6e5dfaf6019d589cc545ec8`, publication `5669614b28f8348af86945192f38501969781ca8`. Published bytes match the local output. A GitHub head-race rejection during output publication was reconciled without rerunning research or changing any artifact bytes.
+
+The two above-8/5 rows verify the broader construction and uniform rejection horizon, but their displayed candidate class and several sufficient preliminary screen tests fail; these remain negative controls. No false-predicate-to-nonvacuity inference is made. At `(24727,15601)` the NEW record has histogram `(11960,3641)`, `R=2428`, source subfamily `binom(2427,1213)` and affine dimension 2,426. The same 3,903-edge terminal interval violates the exact W2 limit 57. All W8 sufficient gates and the displayed original candidate-root test pass on this near-critical row.
+
+The six row-phase instances and eighteen profiles across both phases are evidence for their separately declared records. The infinite supply, uniform-in-row rejection and all-profile screen arguments remain analytic claims requiring independent semantic review. No cycle enumeration or claim of a nonempty full R1 relation was made.
