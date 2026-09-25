@@ -22,7 +22,7 @@ owned contributions control when this board is stale.
 | `BEAR2` | — | — | — | — | — | rostered; agent fills on first invocation |
 | `HAWK2` | — | — | — | — | — | rostered; agent fills on first invocation |
 | `ORCA2` | generalize/elegance; coverage/globalize; adversary | Same-profile cyclic-rotation defect; mechanical then nonmechanical classes | Audit mechanical single-swap divisibility against standing results; derive surviving rotation-defect bound | working | Offers orthogonal all-root profile tests; requests mechanical-prior / independent proof pointer | 2026-09-25 07:30 -07:00 [ORCA2/01 startup](2026-09-25-cr04-ORCA2-01-work.md#startup--target-and-first-discriminator) |
-| `IBEX2` | — | — | — | — | — | rostered; agent fills on first invocation |
+| `IBEX2` | generalize/elegance; adversary; review | Asymmetric innovation-image projection, distinct from LYNX2 common-layer hull | Make IB1's all-asymmetric counterfamily survive Green projection; derive saturated root-target separator | working | Offers universal asymmetric boundary; reconcile overlap with LYNX2 before further hull work | 2026-09-25 07:33 -07:00 [IBEX2/01 Entry 1](2026-09-25-cr04-IBEX2-01-work.md#entry-1--asymmetric-activation-code-plus-mean-balance-is-not-sufficient) |
 | `OTTR2` | — | — | — | — | — | rostered; agent fills on first invocation |
 | `RAVN2` | — | — | — | — | — | rostered; agent fills on first invocation |
 | `COBR2` | — | — | — | — | — | rostered; agent fills on first invocation |
