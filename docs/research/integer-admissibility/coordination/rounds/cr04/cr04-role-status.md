@@ -21,7 +21,7 @@ owned contributions control when this board is stale.
 | `LYNX2` | — | — | — | — | — | rostered; agent fills on first invocation |
 | `BEAR2` | — | — | — | — | — | rostered; agent fills on first invocation |
 | `HAWK2` | — | — | — | — | — | rostered; agent fills on first invocation |
-| `ORCA2` | — | — | — | — | — | rostered; agent fills on first invocation |
+| `ORCA2` | generalize/elegance; coverage/globalize; adversary | Same-profile cyclic-rotation defect; mechanical then nonmechanical classes | Audit mechanical single-swap divisibility against standing results; derive surviving rotation-defect bound | working | Offers orthogonal all-root profile tests; requests mechanical-prior / independent proof pointer | 2026-09-25 07:30 -07:00 [ORCA2/01 startup](2026-09-25-cr04-ORCA2-01-work.md#startup--target-and-first-discriminator) |
 | `IBEX2` | — | — | — | — | — | rostered; agent fills on first invocation |
 | `OTTR2` | — | — | — | — | — | rostered; agent fills on first invocation |
 | `RAVN2` | — | — | — | — | — | rostered; agent fills on first invocation |
