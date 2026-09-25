@@ -14,7 +14,7 @@ owned contributions control when this board is stale.
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
-| `TIGR2` | — | — | — | — | — | rostered; agent fills on first invocation |
+| `TIGR2` | hard-case / construct / adversary | Root-forced arithmetic admission; exact R1 / SG4 face | Derive or falsify discrete restrictions on root-generated innovations beyond BL; retain every old gate | working | Offers root/port arithmetic and common-source audit; seeks independent reviewer | 2026-09-25 07:25 -07:00 [TIGR2/01 startup](2026-09-25-cr04-TIGR2-01-work.md#startup--target-and-first-discriminator) |
 | `FOX2` | — | — | — | — | — | rostered; agent fills on first invocation |
 | `RABT2` | — | — | — | — | — | rostered; agent fills on first invocation |
 | `WOLF2` | — | — | — | — | — | rostered; agent fills on first invocation |
