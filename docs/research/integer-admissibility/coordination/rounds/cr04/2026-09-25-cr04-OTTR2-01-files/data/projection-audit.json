@@ -1,0 +1,729 @@
+{
+  "object": "OTTR2/01 OAF6-R0",
+  "phase1_ratios": {
+    "cases": 4,
+    "failures": 0,
+    "table": [
+      {
+        "V_over_U": "10/9",
+        "pattern": [
+          2,
+          2
+        ],
+        "theta": "10/19"
+      },
+      {
+        "V_over_U": "14/9",
+        "pattern": [
+          2,
+          4
+        ],
+        "theta": "14/23"
+      },
+      {
+        "V_over_U": "20/9",
+        "pattern": [
+          4,
+          2
+        ],
+        "theta": "20/29"
+      },
+      {
+        "V_over_U": "28/9",
+        "pattern": [
+          4,
+          4
+        ],
+        "theta": "28/37"
+      }
+    ]
+  },
+  "phase2_projection_defect": {
+    "all_cases": [
+      {
+        "abs_T_minus_one": "4/19",
+        "pattern_indices": [
+          0,
+          0,
+          0
+        ],
+        "theta_sum": "30/19"
+      },
+      {
+        "abs_T_minus_one": "74/437",
+        "pattern_indices": [
+          0,
+          0,
+          1
+        ],
+        "theta_sum": "726/437"
+      },
+      {
+        "abs_T_minus_one": "71/551",
+        "pattern_indices": [
+          0,
+          0,
+          2
+        ],
+        "theta_sum": "960/551"
+      },
+      {
+        "abs_T_minus_one": "67/703",
+        "pattern_indices": [
+          0,
+          0,
+          3
+        ],
+        "theta_sum": "1272/703"
+      },
+      {
+        "abs_T_minus_one": "74/437",
+        "pattern_indices": [
+          0,
+          1,
+          0
+        ],
+        "theta_sum": "726/437"
+      },
+      {
+        "abs_T_minus_one": "56/437",
+        "pattern_indices": [
+          0,
+          1,
+          1
+        ],
+        "theta_sum": "762/437"
+      },
+      {
+        "abs_T_minus_one": "1111/12673",
+        "pattern_indices": [
+          0,
+          1,
+          2
+        ],
+        "theta_sum": "23124/12673"
+      },
+      {
+        "abs_T_minus_one": "875/16169",
+        "pattern_indices": [
+          0,
+          1,
+          3
+        ],
+        "theta_sum": "30588/16169"
+      },
+      {
+        "abs_T_minus_one": "71/551",
+        "pattern_indices": [
+          0,
+          2,
+          0
+        ],
+        "theta_sum": "960/551"
+      },
+      {
+        "abs_T_minus_one": "1111/12673",
+        "pattern_indices": [
+          0,
+          2,
+          1
+        ],
+        "theta_sum": "23124/12673"
+      },
+      {
+        "abs_T_minus_one": "26/551",
+        "pattern_indices": [
+          0,
+          2,
+          2
+        ],
+        "theta_sum": "1050/551"
+      },
+      {
+        "abs_T_minus_one": "278/20387",
+        "pattern_indices": [
+          0,
+          2,
+          3
+        ],
+        "theta_sum": "40218/20387"
+      },
+      {
+        "abs_T_minus_one": "67/703",
+        "pattern_indices": [
+          0,
+          3,
+          0
+        ],
+        "theta_sum": "1272/703"
+      },
+      {
+        "abs_T_minus_one": "875/16169",
+        "pattern_indices": [
+          0,
+          3,
+          1
+        ],
+        "theta_sum": "30588/16169"
+      },
+      {
+        "abs_T_minus_one": "278/20387",
+        "pattern_indices": [
+          0,
+          3,
+          2
+        ],
+        "theta_sum": "40218/20387"
+      },
+      {
+        "abs_T_minus_one": "14/703",
+        "pattern_indices": [
+          0,
+          3,
+          3
+        ],
+        "theta_sum": "1434/703"
+      },
+      {
+        "abs_T_minus_one": "74/437",
+        "pattern_indices": [
+          1,
+          0,
+          0
+        ],
+        "theta_sum": "726/437"
+      },
+      {
+        "abs_T_minus_one": "56/437",
+        "pattern_indices": [
+          1,
+          0,
+          1
+        ],
+        "theta_sum": "762/437"
+      },
+      {
+        "abs_T_minus_one": "1111/12673",
+        "pattern_indices": [
+          1,
+          0,
+          2
+        ],
+        "theta_sum": "23124/12673"
+      },
+      {
+        "abs_T_minus_one": "875/16169",
+        "pattern_indices": [
+          1,
+          0,
+          3
+        ],
+        "theta_sum": "30588/16169"
+      },
+      {
+        "abs_T_minus_one": "56/437",
+        "pattern_indices": [
+          1,
+          1,
+          0
+        ],
+        "theta_sum": "762/437"
+      },
+      {
+        "abs_T_minus_one": "2/23",
+        "pattern_indices": [
+          1,
+          1,
+          1
+        ],
+        "theta_sum": "42/23"
+      },
+      {
+        "abs_T_minus_one": "31/667",
+        "pattern_indices": [
+          1,
+          1,
+          2
+        ],
+        "theta_sum": "1272/667"
+      },
+      {
+        "abs_T_minus_one": "11/851",
+        "pattern_indices": [
+          1,
+          1,
+          3
+        ],
+        "theta_sum": "1680/851"
+      },
+      {
+        "abs_T_minus_one": "1111/12673",
+        "pattern_indices": [
+          1,
+          2,
+          0
+        ],
+        "theta_sum": "23124/12673"
+      },
+      {
+        "abs_T_minus_one": "31/667",
+        "pattern_indices": [
+          1,
+          2,
+          1
+        ],
+        "theta_sum": "1272/667"
+      },
+      {
+        "abs_T_minus_one": "4/667",
+        "pattern_indices": [
+          1,
+          2,
+          2
+        ],
+        "theta_sum": "1326/667"
+      },
+      {
+        "abs_T_minus_one": "680/24679",
+        "pattern_indices": [
+          1,
+          2,
+          3
+        ],
+        "theta_sum": "50718/24679"
+      },
+      {
+        "abs_T_minus_one": "875/16169",
+        "pattern_indices": [
+          1,
+          3,
+          0
+        ],
+        "theta_sum": "30588/16169"
+      },
+      {
+        "abs_T_minus_one": "11/851",
+        "pattern_indices": [
+          1,
+          3,
+          1
+        ],
+        "theta_sum": "1680/851"
+      },
+      {
+        "abs_T_minus_one": "680/24679",
+        "pattern_indices": [
+          1,
+          3,
+          2
+        ],
+        "theta_sum": "50718/24679"
+      },
+      {
+        "abs_T_minus_one": "52/851",
+        "pattern_indices": [
+          1,
+          3,
+          3
+        ],
+        "theta_sum": "1806/851"
+      },
+      {
+        "abs_T_minus_one": "71/551",
+        "pattern_indices": [
+          2,
+          0,
+          0
+        ],
+        "theta_sum": "960/551"
+      },
+      {
+        "abs_T_minus_one": "1111/12673",
+        "pattern_indices": [
+          2,
+          0,
+          1
+        ],
+        "theta_sum": "23124/12673"
+      },
+      {
+        "abs_T_minus_one": "26/551",
+        "pattern_indices": [
+          2,
+          0,
+          2
+        ],
+        "theta_sum": "1050/551"
+      },
+      {
+        "abs_T_minus_one": "278/20387",
+        "pattern_indices": [
+          2,
+          0,
+          3
+        ],
+        "theta_sum": "40218/20387"
+      },
+      {
+        "abs_T_minus_one": "1111/12673",
+        "pattern_indices": [
+          2,
+          1,
+          0
+        ],
+        "theta_sum": "23124/12673"
+      },
+      {
+        "abs_T_minus_one": "31/667",
+        "pattern_indices": [
+          2,
+          1,
+          1
+        ],
+        "theta_sum": "1272/667"
+      },
+      {
+        "abs_T_minus_one": "4/667",
+        "pattern_indices": [
+          2,
+          1,
+          2
+        ],
+        "theta_sum": "1326/667"
+      },
+      {
+        "abs_T_minus_one": "680/24679",
+        "pattern_indices": [
+          2,
+          1,
+          3
+        ],
+        "theta_sum": "50718/24679"
+      },
+      {
+        "abs_T_minus_one": "26/551",
+        "pattern_indices": [
+          2,
+          2,
+          0
+        ],
+        "theta_sum": "1050/551"
+      },
+      {
+        "abs_T_minus_one": "4/667",
+        "pattern_indices": [
+          2,
+          2,
+          1
+        ],
+        "theta_sum": "1326/667"
+      },
+      {
+        "abs_T_minus_one": "1/29",
+        "pattern_indices": [
+          2,
+          2,
+          2
+        ],
+        "theta_sum": "60/29"
+      },
+      {
+        "abs_T_minus_one": "73/1073",
+        "pattern_indices": [
+          2,
+          2,
+          3
+        ],
+        "theta_sum": "2292/1073"
+      },
+      {
+        "abs_T_minus_one": "278/20387",
+        "pattern_indices": [
+          2,
+          3,
+          0
+        ],
+        "theta_sum": "40218/20387"
+      },
+      {
+        "abs_T_minus_one": "680/24679",
+        "pattern_indices": [
+          2,
+          3,
+          1
+        ],
+        "theta_sum": "50718/24679"
+      },
+      {
+        "abs_T_minus_one": "73/1073",
+        "pattern_indices": [
+          2,
+          3,
+          2
+        ],
+        "theta_sum": "2292/1073"
+      },
+      {
+        "abs_T_minus_one": "109/1073",
+        "pattern_indices": [
+          2,
+          3,
+          3
+        ],
+        "theta_sum": "2364/1073"
+      },
+      {
+        "abs_T_minus_one": "67/703",
+        "pattern_indices": [
+          3,
+          0,
+          0
+        ],
+        "theta_sum": "1272/703"
+      },
+      {
+        "abs_T_minus_one": "875/16169",
+        "pattern_indices": [
+          3,
+          0,
+          1
+        ],
+        "theta_sum": "30588/16169"
+      },
+      {
+        "abs_T_minus_one": "278/20387",
+        "pattern_indices": [
+          3,
+          0,
+          2
+        ],
+        "theta_sum": "40218/20387"
+      },
+      {
+        "abs_T_minus_one": "14/703",
+        "pattern_indices": [
+          3,
+          0,
+          3
+        ],
+        "theta_sum": "1434/703"
+      },
+      {
+        "abs_T_minus_one": "875/16169",
+        "pattern_indices": [
+          3,
+          1,
+          0
+        ],
+        "theta_sum": "30588/16169"
+      },
+      {
+        "abs_T_minus_one": "11/851",
+        "pattern_indices": [
+          3,
+          1,
+          1
+        ],
+        "theta_sum": "1680/851"
+      },
+      {
+        "abs_T_minus_one": "680/24679",
+        "pattern_indices": [
+          3,
+          1,
+          2
+        ],
+        "theta_sum": "50718/24679"
+      },
+      {
+        "abs_T_minus_one": "52/851",
+        "pattern_indices": [
+          3,
+          1,
+          3
+        ],
+        "theta_sum": "1806/851"
+      },
+      {
+        "abs_T_minus_one": "278/20387",
+        "pattern_indices": [
+          3,
+          2,
+          0
+        ],
+        "theta_sum": "40218/20387"
+      },
+      {
+        "abs_T_minus_one": "680/24679",
+        "pattern_indices": [
+          3,
+          2,
+          1
+        ],
+        "theta_sum": "50718/24679"
+      },
+      {
+        "abs_T_minus_one": "73/1073",
+        "pattern_indices": [
+          3,
+          2,
+          2
+        ],
+        "theta_sum": "2292/1073"
+      },
+      {
+        "abs_T_minus_one": "109/1073",
+        "pattern_indices": [
+          3,
+          2,
+          3
+        ],
+        "theta_sum": "2364/1073"
+      },
+      {
+        "abs_T_minus_one": "14/703",
+        "pattern_indices": [
+          3,
+          3,
+          0
+        ],
+        "theta_sum": "1434/703"
+      },
+      {
+        "abs_T_minus_one": "52/851",
+        "pattern_indices": [
+          3,
+          3,
+          1
+        ],
+        "theta_sum": "1806/851"
+      },
+      {
+        "abs_T_minus_one": "109/1073",
+        "pattern_indices": [
+          3,
+          3,
+          2
+        ],
+        "theta_sum": "2364/1073"
+      },
+      {
+        "abs_T_minus_one": "5/37",
+        "pattern_indices": [
+          3,
+          3,
+          3
+        ],
+        "theta_sum": "84/37"
+      }
+    ],
+    "cases": 64,
+    "failures": 0,
+    "minimizers": [
+      {
+        "pattern_indices": [
+          1,
+          2,
+          2
+        ],
+        "theta_sum": "1326/667"
+      },
+      {
+        "pattern_indices": [
+          2,
+          1,
+          2
+        ],
+        "theta_sum": "1326/667"
+      },
+      {
+        "pattern_indices": [
+          2,
+          2,
+          1
+        ],
+        "theta_sum": "1326/667"
+      }
+    ],
+    "minimum_abs_T_minus_one": "4/667"
+  },
+  "phase3_profile_cuts": {
+    "exact_domain_assignment_pattern_pairs": 311296,
+    "failures": 0,
+    "legal_assignments": 76,
+    "mechanical_patterns_per_assignment": 4096,
+    "method": "Exact separable minima of both inequality slacks, not pointwise enumeration.",
+    "minimum_lower_slack": "0",
+    "minimum_upper_slack": "0",
+    "rational_slack_evaluations": 152,
+    "saturated_assignments": 3,
+    "ternary_assignments": 729
+  },
+  "phase4_independent_integer_ports": {
+    "boundary": "Independent local endpoint pairs; no shared root, cyclic closure, global screens, or R1 witness.",
+    "certificates": 512,
+    "coefficient_words": 256,
+    "construction": "one direct CRT choice; no root or residue search",
+    "endpoint_moduli": "entry x=2 (mod 9), exit y=3 (mod 4)",
+    "failures": 0,
+    "max_entry_high": 2941841,
+    "max_exit_low": 234463,
+    "samples": [
+      {
+        "B": 25357,
+        "C": 8192,
+        "c": [
+          2,
+          4,
+          2,
+          4,
+          4,
+          2,
+          4,
+          4
+        ],
+        "entry_high": 570899,
+        "exit_low": 228619,
+        "infinite_extension_x_step": 589824,
+        "infinite_extension_y_step": 236196,
+        "left_rise_low": 380599,
+        "predecessor_low": 304825,
+        "right_rise_high": 342929,
+        "root_residue_shift_k": 17,
+        "successor_high": 856349,
+        "variant": "negative"
+      },
+      {
+        "B": 21901,
+        "C": 8192,
+        "c": [
+          2,
+          4,
+          2,
+          4,
+          4,
+          2,
+          4,
+          4
+        ],
+        "entry_high": 316307,
+        "exit_low": 126667,
+        "infinite_extension_x_step": 589824,
+        "infinite_extension_y_step": 236196,
+        "left_rise_low": 210871,
+        "predecessor_low": 168889,
+        "right_rise_high": 190001,
+        "root_residue_shift_k": 9,
+        "successor_high": 474461,
+        "variant": "midpoint"
+      }
+    ],
+    "variants_per_word": 2
+  },
+  "platform": "Linux-6.18.44-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "scope": "Exact projection/cut audit and independent local ports; not a cyclic R1 witness.",
+  "source_sha256": "676d1613af217773ef3ef30eca11a19f84ce6e084be8af40de7c3c5bfdcfd221",
+  "status": "completed",
+  "total_failures": 0
+}
