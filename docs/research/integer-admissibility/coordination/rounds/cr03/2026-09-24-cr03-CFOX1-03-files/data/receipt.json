@@ -1,0 +1,151 @@
+{
+  "counters": {
+    "candidates": 1096,
+    "dense_phase_visits": 47844,
+    "groups": 293,
+    "legal_profiles": 366,
+    "scalar_checks": 3,
+    "transfer_checks": 894
+  },
+  "cpu_seconds": 0.21878525800000004,
+  "full_integer_R1_witness": false,
+  "peak_rss_kib": 106792,
+  "python": "3.13.5",
+  "rows": [
+    {
+      "groups": 5,
+      "kind": "small_complete",
+      "legal_nonzero_profiles": 5,
+      "n": 8,
+      "transfer_checks": 6,
+      "u": 5
+    },
+    {
+      "groups": 34,
+      "kind": "small_complete",
+      "legal_nonzero_profiles": 35,
+      "n": 13,
+      "transfer_checks": 60,
+      "u": 8
+    },
+    {
+      "groups": 254,
+      "kind": "small_complete",
+      "legal_nonzero_profiles": 323,
+      "n": 19,
+      "transfer_checks": 828,
+      "u": 12
+    },
+    {
+      "H": 1,
+      "PS_window_and_pins": true,
+      "R": 16,
+      "RR_root_loss": false,
+      "all_metadata_at_selected_root": false,
+      "anchors": 34,
+      "b": 12,
+      "completion_count": 35,
+      "dimension_at_any_R1_integer_tuple": 0,
+      "ell": 13,
+      "ellH": 13,
+      "exact_root_fit": false,
+      "finite_W3_threshold": false,
+      "free_positions": 7,
+      "full_integer_R1_witness": false,
+      "g": 1,
+      "histogram": [
+        22,
+        19
+      ],
+      "kind": "dense_geometric_control",
+      "missing_clause": "all anchored integers; if they exist, successor alignment forces an actual legal dyadic profile",
+      "n": 65,
+      "observations": 16,
+      "root": 739,
+      "root_interval_floor": [
+        640,
+        642
+      ],
+      "source_dimension_before_conditioning": 6,
+      "terminal_G25_zero_floor": true,
+      "u": 41,
+      "uniform_all_profile_global_gates": true,
+      "width_approx": 1.6234770112295784
+    },
+    {
+      "H": 1,
+      "PS_window_and_pins": true,
+      "R": 126,
+      "RR_root_loss": true,
+      "all_metadata_at_selected_root": true,
+      "anchors": 254,
+      "b": 18,
+      "completion_count": 495918532948104,
+      "dimension_at_any_R1_integer_tuple": 0,
+      "ell": 19,
+      "ellH": 19,
+      "exact_root_fit": true,
+      "finite_W3_threshold": false,
+      "free_positions": 52,
+      "full_integer_R1_witness": false,
+      "g": 1,
+      "histogram": [
+        154,
+        152
+      ],
+      "kind": "dense_geometric_control",
+      "missing_clause": "all anchored integers; if they exist, successor alignment forces an actual legal dyadic profile",
+      "n": 485,
+      "observations": 126,
+      "root": 51931,
+      "root_interval_floor": [
+        51888,
+        52021
+      ],
+      "source_dimension_before_conditioning": 51,
+      "terminal_G25_zero_floor": true,
+      "u": 306,
+      "uniform_all_profile_global_gates": true,
+      "width_approx": 132.5849691614649
+    },
+    {
+      "H": 1,
+      "PS_window_and_pins": true,
+      "R": 6474,
+      "RR_root_loss": true,
+      "all_metadata_at_selected_root": true,
+      "anchors": 12950,
+      "b": 30,
+      "completion_count": 16619994148920105260643617050358702686739871798775422567110116119064583046801483131935138692407004218806247469614316210439312537699772610846641442673717005109153696721570602987492802119682708238026138138434672653836842831636541758516172399436248558831575587859527570834368457556052235542526530091538435952505344161551625388180927478197721585469325175465006788117622141214009850194651299800550316372360564145615739322115817977927001981384528658068326848839439185323817571759181907756243312238642408649163370998316148689529129251385842370938124052305436155070658667486324549685359352791370636004221966878631305188903276473773409240177222995648822981831945267924061004873391765884915055891852732470799383937237176232868237262384138481943558709195073952158601623623412161079056278300069590750092271520,
+      "dimension_at_any_R1_integer_tuple": 0,
+      "ell": 31,
+      "ellH": 31,
+      "exact_root_fit": true,
+      "finite_W3_threshold": false,
+      "free_positions": 2651,
+      "full_integer_R1_witness": false,
+      "g": 1,
+      "histogram": [
+        7802,
+        7799
+      ],
+      "kind": "dense_geometric_control",
+      "missing_clause": "all anchored integers; if they exist, successor alignment forces an actual legal dyadic profile",
+      "n": 24727,
+      "observations": 6474,
+      "root": 148012687,
+      "root_interval_floor": [
+        148012638,
+        148391970
+      ],
+      "source_dimension_before_conditioning": 2650,
+      "terminal_G25_zero_floor": true,
+      "u": 15601,
+      "uniform_all_profile_global_gates": true,
+      "width_approx": 379332.2637923883
+    }
+  ],
+  "shared_model": "CR03-R1",
+  "source_sha256": "04f324949f5b5b7f989017b58f7b2ba611fbc84a6b23862a248f2c3869383d64",
+  "status": "complete"
+}
