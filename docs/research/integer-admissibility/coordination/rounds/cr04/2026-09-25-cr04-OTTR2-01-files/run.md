@@ -2,7 +2,7 @@
 
 Created: 2026-09-25 07:37 -07:00 (America/Los_Angeles).  
 Parent: [OTTR2/01](../2026-09-25-cr04-OTTR2-01-work.md), OAF6-R0, O2–O3.  
-State: original phases completed; growing-count extension preregistered below and not yet executed at this update. No resource expansion authorized or requested.
+State: both preregistered audit blocks completed; exact outcomes below. No resource expansion authorized or requested. Final mathematical disposition and correction: [OTTR2/02](../2026-09-25-cr04-OTTR2-02-work.md).
 
 ## Domain and predicates
 
@@ -50,4 +50,14 @@ Domain/predicates:
 
 Command: `python3 code/growing_audit.py --output data/growing-audit.json`. Existing Python standard library and Fraction only; one worker. Hard bounds `2<=K<=12` for enumerations and one fixed 240-component cancellation example. No row enumeration, larger K, optimization service, dependencies or external compute. Write checkpoint JSON after each phase; on assertion failure preserve counters and stop. Intended evidence: per-K count-class/inventory counters and minima, checksum and reconstruction certificate. Analytic unbounded claims still require independent semantic review.
 
-Extension outcomes: pending execution.
+The extension preregistration ended with `Extension outcomes: pending execution`; the completion below supersedes that historical state.
+
+### Growing-count extension completed
+
+Execution followed preregistration commit `6148b3a1078f75c2b1c29f3a9a9c97666d297dee` in this invocation. Environment remained the existing Python 3.13.5 standard library. Terminal counters: 2,416 complete six-count classes and 33,649 complete four-ratio inventories across `K=2..12`; zero discrepancies. Minimum normalized selected-target violation is exactly `1/29` at every tested K. Both minimum whole-source cut slacks are zero on the count-class audit.
+
+The fixed `K=80,N=81` cancellation certificate has 81 atoms. For B indices 0..22 each atom has weight `7/621`; for indices 23..80 each has weight `10/783`. In each atom all 159 A components are negative, the indexed B component is negative and every other B component is positive. All atoms therefore have negative/positive counts 160/80. The weights sum to one and all 81 demanded B innovations reconstruct exactly. This compact indexed formula is the complete certificate; no separate full assignment table is needed or claimed.
+
+Delivered [growing checker](code/growing_audit.py) and [complete growing output](data/growing-audit.json). Source SHA-256 `8819e8662939d6ebaae9abf55b32c48c57c6b1b02b6ed6f70e55dd9f75159f38`, Git blob `fffbc5fcb10cbae202de2e6fcbe86d7999208b8a`; output SHA-256 `877dc92449860c467cd6d0967ef8a4a69d16320bd2c6277068f4a6cfd89fcd23`, Git blob `d016d70482d93095cf709f292fc6a755f0bb0ecd`. Both remote blobs were checked against executed local bytes. Code/output commits `413e152a45fd4e72efcd0d4d60448fff25d782b2` / `30d3ea10b4f108b987901004cb071439f64758fb`.
+
+No failed execution, hidden domain enlargement or original-root search occurred. O4's proof-only modulo-nine factor correction is recorded in [OTTR2/02 Entry 3](../2026-09-25-cr04-OTTR2-02-work.md#entry-3--o4-local-port-result-and-proof-precision-correction); the executed code and evidence are unchanged. O5/O6 do not depend on that local-port proof step. Independent review remains claim-specific, as recorded in the final contribution.
