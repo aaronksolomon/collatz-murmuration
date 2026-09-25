@@ -2,7 +2,7 @@
 
 Owner: BEAR2; [primary](../2026-09-25-cr04-BEAR2-02-work.md).  
 Created: 2026-09-25 08:05 -07:00 (America/Los_Angeles).  
-State: preregistered before research execution in this resumed block.  
+State: completed; original preregistration and its scope retained below.  
 Authority: active CR04 re-entry and standing bounded-code permission. No dependency installation, external jobs, paid calls, parallel agents or expanded census.
 
 ## Exact domain and intended evidence
@@ -28,3 +28,28 @@ Checkpoints: completed row/phase, exact bounds, counters, code SHA-256, elapsed 
 ## Outcome
 
 Pending. No research execution preceded this registration.
+
+### Completed original-bound invocation
+
+The preceding pending statement records the initial publication. Preregistration was committed at `d393a2d758d7ce1cb493d01be21780008ea43f9a` before the sole research invocation. That invocation completed all four phases in CPython 3.13.5 with terminal status `complete`, 0.528667 seconds reported elapsed time, no discrepancies, no stops and no expanded domain or retry.
+
+| Check | Terminal count |
+|---|---:|
+| Mechanical rows | 19 |
+| Expanded local words / physical-length checks | 27,644 |
+| Greedy context decoder checks | 1,481 |
+| Same-context union checks | 714 |
+| Full factor-bound checks | 208 |
+| Two-ended candidate paths | 23,232 |
+| Positive odd-integer terminal cases | 209 |
+| Whole-profile controls | 6 |
+| Dyadic cutoff checks | 61 |
+
+The two exact whole-record controls both pass the stated sufficient G1/G17/G18 screens and quadratic mechanical-root ceiling. The finite factor-rejection tests are **false**: at (2024,1277), N=62 versus F=2052; at (24727,15601), N=804 versus F=14400. These controls establish neither finite-row rejection nor a full R1 survivor. PI5's eventual rejection is separately proved analytically. The two-ended checks do not assert distinctness of unobserved states.
+
+Delivered [executed source](code/integer_island_audit.py), committed at `3bef6b8fa729b5d921ecf9dce3d9728c65e45754`, and [complete JSON output](data/integer-island-audit.json), committed at `a29eeff6bb9e20b590b21ddae36c34226c1ac769`:
+
+- Source SHA-256 `b831b883601674a8159662e8bffb9bbf9e2de8a75512dd8d95ef10ef3022eaa1`; Git blob `769a48823882c1272485ee719034544ab73c5b0e`.
+- Output SHA-256 `54d95a5858419103ed9bae2d53a452fc08b3164daa455880d97e95c7b8f09807`; Git blob `b71695423b49c13897ee0f8047bbaf274c2426d5`.
+
+Fetched GitHub blob SHAs agree with the actual executed local bytes. The script is self-contained, records its own hash, and exports deterministic data apart from elapsed time. No numerical result substitutes for independent semantic review or a covering theorem.
