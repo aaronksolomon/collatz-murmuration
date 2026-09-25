@@ -43,6 +43,15 @@ operating workflow. A commit, agreement or integration is not mathematical proof
    action. State what it would add beyond the named prior. Start owned work,
    update your row and publish useful partials early.
 
+**Re-entry after return or pause.** A maintainer instruction to re-enter the work
+stream authorizes resumption within the current round's scope. Retain your agent
+ID, read relevant work published since your last checkpoint, and choose a new or
+related role, target and next discriminator. Update your board row to `working`
+with a timestamped link to the resumed contribution. Continue an unfinished
+contribution; after a returned contribution, use the next unused contribution
+number and link the previous return. Earlier returns and their review status
+remain intact.
+
 The maintainer or an explicitly authorized execution mechanism starts/resumes
 instances. File publication and peer requests do not invoke another agent. Work
 on an independent useful branch when blocked; do not wait in a polling loop or
@@ -126,6 +135,9 @@ kind of work. These are last-reported states, not proof of a running process.
 `awaiting-resume` means unfinished work needs another invocation; `parked` means
 the route is deliberately stopped. Before ending unfinished work, state the next
 action and enough context to resume without reconstructing the conversation.
+
+`returned`, `awaiting-resume` and `parked` may transition to `working` after an
+authorized invocation; record the selected target and any change of role.
 
 Update only your row at startup, material pivot, actionable partial/correction
 and suspension/return. Include a timestamp and exact section link. The board is
