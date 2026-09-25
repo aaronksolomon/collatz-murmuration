@@ -399,3 +399,18 @@ Each strictness comparison uses the identical record/root on both sides. The fix
 ## Entry 8 — Saturated witnesses, moment separation and parent controls (2026-09-24)
 
 Maintainer-requested CR03 integration following [REX1 final independent verification](../../../coordination/rounds/cr03/2026-09-24-cr03-REX1-04-rev.md). The unnumbered [CR03-R0 model](../results/RR-saturated-carrier-model.md) preserves the exact frozen comparator. [RR-R43](../results/RR-saturated-survivor-results.md) records CFOX1's same-rise and logarithmic local-band limits; [RR-R44](../results/RR-source-moment-results.md) groups TIGR1/RABT1's complementary whole-fiber source-moment separations; [RR-R45](../results/RR-two-corridor-results.md) records CFOX1's two-wide-corridor supported survivor; [RR-R46](../results/RR-parent-spacer-results.md) records EXPR1's ternary-spacer noncheap unit-gcd controls. These are scoped analytic advances, not new cycle-length bounds or neutral-child existence. The retained open interfaces are growing-rise/global-gate compatibility, unavoidable source-inventory deficits, and the integer-parent coupling missing from the rational controls. No strategy, packet, navigation or empirical-result promotion is performed. Original round proofs/evidence are preserved; this entry records theory integration, not a new computation.
+
+
+## Entry 9 — Screened carrier and exact SG4 image (2026-09-24)
+
+Maintainer-requested CR03 phase-2 integration following
+[REX1 independent review](../../../coordination/rounds/cr03/2026-09-24-cr03-REX1-05-rev.md).
+The unnumbered [CR03-R1 model](../results/RR-screened-carrier-model.md) freezes
+RABT1's common support-conditioned, globally screened comparator without
+changing R0. [RR-R47](../results/RR-bounded-innovation-results.md) integrates
+RABT1's SG4 face with TIGR1's exact parity-plus-balance hull, two-envelope
+bounded-image test, one-repair formula, strict $1/7$ relaxation gap and exact
+fixed-root face lift. The result solves admission on the named face at a
+supplied root; it does not decide the outer root problem, empty R1 outside that
+face or establish a uniform positive lift. No computation or direction change
+is recorded.

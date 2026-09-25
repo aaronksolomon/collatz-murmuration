@@ -11141,3 +11141,25 @@ All entries retain their exact domains and proof boundaries. [CR03-R0](integer-a
 - **RR-R44 — Proved.** Complementary fixed-R height-two and height-three families are old-model feasible at selected identical record/root pairs and rejected for ALL sources by a shared supported-mean/histogram law. The first uses an upper moment; the second has a singleton fractional fiber and positive lower-moment excess. No new whole-row exclusion. [Source](integer-admissibility/descent-completion/relative-response/results/RR-source-moment-results.md).
 - **RR-R45 — Proved.** A four-source two-wide-corridor rectangle admits common integer root and interior state and survives the entire original-generation supported marginal lift. The corridors are macroscopic and the full geometric carrier is quadratic; H=3,R=5 remain fixed and old omitted factor tests exclude zero occupancy eventually. [Source](integer-admissibility/descent-completion/relative-response/results/RR-two-corridor-results.md).
 - **RR-R46 — Proved.** A ternary spacer and complete small terminal alphabet certify phase-injective principal downsets with scalable noncheap, early-shift, unit-gcd exposed controls. Rational nonzero-phase premise-package limit, not a zero-parent or MCC counterexample; older finite factor-injectivity properties are not asserted. [Source](integer-admissibility/descent-completion/relative-response/results/RR-parent-spacer-results.md).
+
+
+## Screened legal admission and bounded innovation
+
+The unnumbered [CR03-R1 model](integer-admissibility/descent-completion/relative-response/results/RR-screened-carrier-model.md)
+strengthens CR03-R0 by requiring one common distribution on same-record legal
+profiles that simultaneously obeys the state-conditioned height supports and
+the imported global screens. It remains a sound partial comparator, not an
+exclusion theorem.
+
+- **GC-R14 — Proved.** At a supplied R1 tuple, a resource-augmented finite DAG
+  gives the exact legal-source hull, linear common-response admission and exact
+  support-function separation. Its size is $u^{O(H)}$ for fixed height, and
+  finite-group projections yield necessary legality codes including modular
+  activation laws; generic codes need not be sufficient.
+  [Source](integer-admissibility/direct-exclusion/geometric-complexity/results/GC-legal-admission-results.md).
+- **RR-R47 — Proved.** On SG4, the common legal pair-source hull is exactly
+  even parity plus orientation balance. Eliminating the pair variables gives
+  two exact scalar envelopes with at most one parity repair, a strict $1/7$
+  gap from the expected-resource relaxation, and an exact fixed-root R1 face
+  test. No uniform root outcome or whole-R1 exclusion follows.
+  [Source](integer-admissibility/descent-completion/relative-response/results/RR-bounded-innovation-results.md).

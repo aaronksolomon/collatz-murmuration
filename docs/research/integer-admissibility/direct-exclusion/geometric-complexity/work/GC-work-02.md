@@ -37,3 +37,18 @@ Maintainer-authorized integration after [REX1 independent review](../../../coord
 ## Entry 3 — Saturated support, exchange geometry and moments (2026-09-24)
 
 Maintainer-requested CR03 integration following [REX1 final independent verification](../../../coordination/rounds/cr03/2026-09-24-cr03-REX1-04-rev.md). [GC-R12](../results/GC-corridor-results.md) consolidates RABT1 support concentration/factorization and TIGR1's implied narrow absorption. [GC-R13](../results/GC-supported-moment-results.md) records the common supported-mean dual and exact three-level two-sided moment criterion. Ordinary allocation, marginal lift, legal-source support and integer realization remain distinct. The open theory interface is compulsory supported-inventory incompatibility on harder covered classes, not additional narrow Hall consequences. No strategy, packet, navigation or empirical-result promotion is performed. Original round proofs/evidence are preserved; this entry records theory integration, not a new computation.
+
+
+## Entry 4 — Exact legal-flow admission and legality codes (2026-09-24)
+
+Maintainer-requested CR03 phase-2 integration following
+[REX1 independent review](../../../coordination/rounds/cr03/2026-09-24-cr03-REX1-05-rev.md).
+[GC-R14](../results/GC-legal-admission-results.md) records TED1's exact
+resource-augmented legal-flow formulation at a supplied CR03-R1 tuple, its
+linear response and support-function interfaces, the fixed-height
+$u^{O(H)}$ size bound, and finite-group/modular legality projections. The
+Bellman state retains current legality unless whole fixed-endpoint corridors
+internalize boundary compatibility. The generic code projections are necessary
+and do not replace RR-R47's exact SG4 parity-plus-balance characterization. No
+integer-root search, numerical run, strategy change or cycle exclusion is
+claimed.
