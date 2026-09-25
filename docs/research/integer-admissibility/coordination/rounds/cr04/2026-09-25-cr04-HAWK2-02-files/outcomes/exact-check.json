@@ -1,0 +1,226 @@
+{"run":"cr04/HAWK2/02", "python":"3.13.5", "rows":[
+{
+  "D_bits": 59,
+  "D_sha256": "6271694a82dab7ca9d5c3a1df0a14158d55aec368f9ecb96b5ed35312d65f73a",
+  "M": 5,
+  "R": 7,
+  "T": 30,
+  "b": 12,
+  "c0": 27,
+  "c1": 14,
+  "candidate_root_window": {
+    "count_91_mod_108": 7,
+    "first_91_mod_108": 199,
+    "hi": 867,
+    "lo": 109
+  },
+  "cardinality_bits": 4,
+  "classification": "small control only",
+  "d_minus_3q": 3,
+  "delta_decimal_diagnostic_only": 0.011528851808608504,
+  "ell": 3,
+  "ell_0": 11,
+  "ell_H": 13,
+  "global_screen_sufficient_tests": {
+    "G17_all_h_sufficient": true,
+    "G18_entropy_lower_certificate": true,
+    "G1_sufficient": true,
+    "G25_at_root_class_91": true,
+    "R_at_least_(u-17)/8": true,
+    "R_over_n_at_least_1/16": true,
+    "c1_at_least_4R/3": true,
+    "metadata_R_bound": true,
+    "old_zero_height_lower_certificate": true,
+    "selected_prefix_all_11": true
+  },
+  "last_rise": 30,
+  "legal_subfamily_cardinality": 10,
+  "n": 65,
+  "nonrigid_corridors": [
+    [
+      31,
+      40,
+      1,
+      0
+    ]
+  ],
+  "original_anchor_count": 16,
+  "profile_sha256": [
+    "0dccc0effe5ec550d4aaa2409c9c238ed82524e035ebe3dcd3ed4fc17f6e6a9f",
+    "b0461b8ba92b1198ada8eaa229f5378375a40420320aa953ef93a3a3657fbdd8",
+    "056e74499cf728c2186a363b2f3b0ce745748d8f8e2553f5e4a0c212682e3e63"
+  ],
+  "q": 2,
+  "rho_mech_bits": 69,
+  "rho_mech_sha256": "de914a1b88a761670a80d15e4f27357610bed73ee7c6b1bc5be4cee95132e85c",
+  "sample_N0": [
+    42,
+    42,
+    42
+  ],
+  "sample_profiles": 3,
+  "smallest_WOLF_q_by_exact_scan": 8,
+  "terminal_corridor_edges": 9,
+  "theorem_checks": {
+    "H5_GAP_exact": false,
+    "WOLF_threshold_exact": false,
+    "at_most_one_nonrigid_corridor": true,
+    "candidate_class_91_nonempty": true,
+    "strict_terminal_violation": true,
+    "u_at_least_1024": false,
+    "uniform_global_screen_certificates": true
+  },
+  "u": 41,
+  "z": 24
+}
+,
+{
+  "D_bits": 476,
+  "D_sha256": "beadb9fab85c474d6bed9abb5c595477ddc87ca4aec378d00f684fe1a53be3a7",
+  "M": 38,
+  "R": 48,
+  "T": 229,
+  "b": 18,
+  "c0": 201,
+  "c1": 105,
+  "candidate_root_window": {
+    "count_91_mod_108": 656,
+    "first_91_mod_108": 1279,
+    "hi": 72058,
+    "lo": 1223
+  },
+  "cardinality_bits": 36,
+  "classification": "small control only",
+  "d_minus_3q": 5,
+  "delta_decimal_diagnostic_only": 0.0010227617964117671,
+  "ell": 38,
+  "ell_0": 18,
+  "ell_H": 19,
+  "global_screen_sufficient_tests": {
+    "G17_all_h_sufficient": true,
+    "G18_entropy_lower_certificate": true,
+    "G1_sufficient": true,
+    "G25_at_root_class_91": true,
+    "R_at_least_(u-17)/8": true,
+    "R_over_n_at_least_1/16": true,
+    "c1_at_least_4R/3": true,
+    "metadata_R_bound": true,
+    "old_zero_height_lower_certificate": true,
+    "selected_prefix_all_11": true
+  },
+  "last_rise": 227,
+  "legal_subfamily_cardinality": 35345263800,
+  "n": 485,
+  "nonrigid_corridors": [
+    [
+      228,
+      305,
+      1,
+      0
+    ]
+  ],
+  "original_anchor_count": 98,
+  "profile_sha256": [
+    "2971431d0a549ac2eca2559d888e2636d09f42c3c39f532cfef64137a233ca4d",
+    "a825eecc5527482ca4bd375968381eb206a455625f91213db0476513d441c939",
+    "4f1465e016361959cd0fe9cda85a9999cb0d67aa028cebb92c5b3b420051fc99"
+  ],
+  "q": 24,
+  "rho_mech_bits": 492,
+  "rho_mech_sha256": "3f7b0c6c1ddd36458ef42b85f2c0c32c7990083781fd9c6c423c6b79b76a3e6d",
+  "sample_N0": [
+    313,
+    313,
+    313
+  ],
+  "sample_profiles": 3,
+  "smallest_WOLF_q_by_exact_scan": 12,
+  "terminal_corridor_edges": 77,
+  "theorem_checks": {
+    "H5_GAP_exact": true,
+    "WOLF_threshold_exact": true,
+    "at_most_one_nonrigid_corridor": true,
+    "candidate_class_91_nonempty": true,
+    "strict_terminal_violation": true,
+    "u_at_least_1024": false,
+    "uniform_global_screen_certificates": true
+  },
+  "u": 306,
+  "z": 179
+}
+,
+{
+  "D_bits": 24712,
+  "D_sha256": "761b1ce62beece33389c26dfc948d96e1f330aae6399e40eeed13451fec1d2c4",
+  "M": 1987,
+  "R": 2428,
+  "T": 11700,
+  "b": 30,
+  "c0": 10193,
+  "c1": 5408,
+  "candidate_root_window": {
+    "count_91_mod_108": 1908423,
+    "first_91_mod_108": 68779,
+    "hi": 206178386,
+    "lo": 68702
+  },
+  "cardinality_bits": 1982,
+  "classification": "theorem instance",
+  "d_minus_3q": 6,
+  "delta_decimal_diagnostic_only": 1.8194753893029532e-05,
+  "ell": 2058,
+  "ell_0": 29,
+  "ell_H": 31,
+  "global_screen_sufficient_tests": {
+    "G17_all_h_sufficient": true,
+    "G18_entropy_lower_certificate": true,
+    "G1_sufficient": true,
+    "G25_at_root_class_91": true,
+    "R_at_least_(u-17)/8": true,
+    "R_over_n_at_least_1/16": true,
+    "c1_at_least_4R/3": true,
+    "metadata_R_bound": true,
+    "old_zero_height_lower_certificate": true,
+    "selected_prefix_all_11": true
+  },
+  "last_rise": 11696,
+  "legal_subfamily_cardinality": 250771767682498745557399134118478807939047167027880559563429978272825851444758851482506764367653972848742333848204465826558081748395368691143172764469368391759189981007966598989009475527433033308472920169436296327913700853983889111674997445724344919675751680204063336923208845873322543266812335297091180656823939614517819747407877344958696662592258912448358417658890685217657663563080292793999705775201391386657677953824239948305563444929558020634592173902265741576703541929700495377415381655194983718478576110932328385896997812319857633291169259915908095453709022604302492263919296039782008260000,
+  "n": 24727,
+  "nonrigid_corridors": [
+    [
+      11697,
+      15600,
+      1,
+      0
+    ]
+  ],
+  "original_anchor_count": 4858,
+  "profile_sha256": [
+    "a91c855ae45194a432006fa079585d1fe100fd131bc881211239f7d80f4fad8c",
+    "a0838ede5cce96e7644733843b8c22d1bdd27783c4854fe8ffd830179a5562fb",
+    "db5e34ed5eead9d7ffba9834b0fcaf0958df8370d4200545092bb836d6243ffe"
+  ],
+  "q": 1299,
+  "rho_mech_bits": 24739,
+  "rho_mech_sha256": "7ccffb5b1fc51782cf6c6d4f79b4aa4fb49193043142acacad62aeebf7f3cb62",
+  "sample_N0": [
+    15898,
+    15898,
+    15898
+  ],
+  "sample_profiles": 3,
+  "smallest_WOLF_q_by_exact_scan": 19,
+  "terminal_corridor_edges": 3903,
+  "theorem_checks": {
+    "H5_GAP_exact": true,
+    "WOLF_threshold_exact": true,
+    "at_most_one_nonrigid_corridor": true,
+    "candidate_class_91_nonempty": true,
+    "strict_terminal_violation": true,
+    "u_at_least_1024": true,
+    "uniform_global_screen_certificates": true
+  },
+  "u": 15601,
+  "z": 9126
+}
+], "terminal":{"roots_enumerated": 0, "rows_completed": 3, "sample_profiles_checked": 9, "source_enumerations": 0, "theorem_instances_passed": 1}}
