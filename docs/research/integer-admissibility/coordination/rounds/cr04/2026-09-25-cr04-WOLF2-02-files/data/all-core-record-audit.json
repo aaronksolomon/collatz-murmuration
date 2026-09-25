@@ -1,0 +1,138 @@
+{
+  "started": "2026-09-25T08:08:02.743779-07:00",
+  "python": "3.13.5",
+  "source_sha256": "b2f3f7b99ac8222a37216a7024330cd675f78110fbd3f7fdf354e443522e2d12",
+  "helper_sha256": "0dc9a65720b7fe0f58629a2cb6f372e0f1ccfeb2be41668a878f185e7b16b035",
+  "status": "complete",
+  "rows": [
+    {
+      "n": 3585,
+      "u": 2048,
+      "R": 383,
+      "c0": 1474,
+      "c1": 574,
+      "source_slot_count": 382,
+      "source_high_choices": 191,
+      "source_count": "401867143463078155738667221939238249661182995111856758854862953938271510281240536259929508509286003566011105187200",
+      "source_dimension": 381,
+      "original_anchor_count": 768,
+      "terminal_corridor": [
+        1534,
+        2047
+      ],
+      "terminal_length": 513,
+      "r": 169,
+      "e": 295,
+      "q1": 2,
+      "W2_limit": 6,
+      "uniform_horizon_verified": true,
+      "near_critical": false,
+      "slope_above_old_8_over_5": true,
+      "mechanical_root_floor": 1,
+      "candidate_91": 91,
+      "candidate_is_not_an_R1_witness": true,
+      "screens": {
+        "G1_sufficient": false,
+        "G17_sufficient": false,
+        "G18_integer_lower_bound": false,
+        "zero_height_integer_lower_bound": false,
+        "root_loss_sufficient": true,
+        "original_window_has_candidate_91": false,
+        "G25_at_candidate_class_where_applicable": true,
+        "selected_prefix_gate_all_11": true
+      },
+      "profile_sha256": [
+        "7f9b0e6b3525a6179f69a5a9615ecb34d3f3676e34d6f1f5e5659dea4058cf40",
+        "f00c4f6409c4b8192f4460192584fc19d28ea92de6ec1206efb5f5b84152a461",
+        "bbde2d2e10193a6a4e4edb3a7219c42361c8cab3d020f84a45da353220628adc"
+      ]
+    },
+    {
+      "n": 4095,
+      "u": 2048,
+      "R": 308,
+      "c0": 1587,
+      "c1": 461,
+      "source_slot_count": 307,
+      "source_high_choices": 153,
+      "source_count": "11844612601528681346040468840542167812431481470019777354043231831910093291001500635725057240",
+      "source_dimension": 306,
+      "original_anchor_count": 618,
+      "terminal_corridor": [
+        1537,
+        2047
+      ],
+      "terminal_length": 510,
+      "r": 169,
+      "e": 337,
+      "q1": 2,
+      "W2_limit": 6,
+      "uniform_horizon_verified": true,
+      "near_critical": false,
+      "slope_above_old_8_over_5": true,
+      "mechanical_root_floor": 1,
+      "candidate_91": 91,
+      "candidate_is_not_an_R1_witness": true,
+      "screens": {
+        "G1_sufficient": false,
+        "G17_sufficient": false,
+        "G18_integer_lower_bound": false,
+        "zero_height_integer_lower_bound": false,
+        "root_loss_sufficient": true,
+        "original_window_has_candidate_91": false,
+        "G25_at_candidate_class_where_applicable": true,
+        "selected_prefix_gate_all_11": true
+      },
+      "profile_sha256": [
+        "87299ede830335f358b969d67b4a97c9582d644c537dc97b0459064477dc58d2",
+        "ca4bfebd09b013e01b28359c1277f5dc2c07918db27fb0ed3a15c5dfb8ffa199",
+        "7241509d4ad08c089da226a091c180a091a2c3eb5e9692771d40f63867bcb1e0"
+      ]
+    },
+    {
+      "n": 24727,
+      "u": 15601,
+      "R": 2428,
+      "c0": 11960,
+      "c1": 3641,
+      "source_slot_count": 2427,
+      "source_high_choices": 1213,
+      "source_count": "644273812978254648408908103421025738379791928674027778762020474215725845853740792725000395330421996394612677914794092625258048030898908629919469655131246429025533435573782773756746642406229900825094458111914881613129926479731539169501236692458761533690953040121701324676563095325613427074080709300087714377232048892664461517361175912937716562736524474849730610454117910950596941864791506695570840472865026252006288261385745515635995001662658431032996335421175659920892696693538097286616677999427298292383006317780746551466644398638877881303276121369009039984794348526161062988242647968530222958953576776877966889595262661564916752268366990578277544049727077608580444766297677965284887003390975312558365383297370987248528282360000",
+      "source_dimension": 2426,
+      "original_anchor_count": 4858,
+      "terminal_corridor": [
+        11697,
+        15600
+      ],
+      "terminal_length": 3903,
+      "r": 1299,
+      "e": 2058,
+      "q1": 19,
+      "W2_limit": 57,
+      "uniform_horizon_verified": true,
+      "near_critical": true,
+      "slope_above_old_8_over_5": false,
+      "mechanical_root_floor": 206178386,
+      "candidate_91": 68779,
+      "candidate_is_not_an_R1_witness": true,
+      "screens": {
+        "G1_sufficient": true,
+        "G17_sufficient": true,
+        "G18_integer_lower_bound": true,
+        "zero_height_integer_lower_bound": true,
+        "root_loss_sufficient": true,
+        "original_window_has_candidate_91": true,
+        "G25_at_candidate_class_where_applicable": true,
+        "selected_prefix_gate_all_11": true
+      },
+      "profile_sha256": [
+        "101efa2e1381ef33bb5de472fba7c70d3476b04a09b7dfee73ed04152ed0673a",
+        "dec702fcfd938c278a26e822ac9b2bd0a9d7c0a049fe2aa2e8191954cbce0025",
+        "51da8c166a5f8a31c651e0337829a221a8282b984b55fa9d73e5e1d6803ccfef"
+      ]
+    }
+  ],
+  "failures": 0,
+  "finished": "2026-09-25T08:08:03.284389-07:00",
+  "elapsed_seconds": 0.5403407339999831
+}
