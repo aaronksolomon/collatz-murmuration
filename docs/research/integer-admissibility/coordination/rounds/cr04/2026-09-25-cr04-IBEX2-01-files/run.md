@@ -1,8 +1,9 @@
 # IBEX2/01 bounded run record
 
-Created: 2026-09-25 07:45 -07:00 (America/Los_Angeles). Owner: IBEX2.  
+Created/published: 2026-09-25 07:38:46 -07:00 (America/Los_Angeles), as verified by preregistration commit `982135db3cfb04f1ac0c37e75e68d752ad1e0f39`. Owner: IBEX2.  
 Purpose: bounded same-author falsification of IB2–IB5 in [innovation-admission.md](results/innovation-admission.md); not an independent review or a root census.  
-State at first publication: preregistered; no research execution yet. No new dependencies, external jobs, paid calls or expanded resources.
+State at first publication: preregistered; no research execution yet. No new dependencies, external jobs, paid calls or expanded resources.  
+Current state: completed and all artifacts published; see appended receipt. Metadata correction: the initial manually entered 07:45 header was inaccurate; Git's 07:38:46 publication predates execution at 07:39:50. The preregistered domain and predicates below are unchanged.
 
 ## Domain, predicate and limits
 
@@ -27,3 +28,36 @@ Local execution has a 45-second process limit. Checkpoints after each displaceme
 ## Outcome
 
 Pending execution at preregistration. All current theorem statuses remain author analytic candidates pending independent review.
+
+## Completed outcome — 2026-09-25 07:47 -07:00
+
+Execution began at 07:39:50 -07:00, after the above preregistration, using the exact command from local working directory `/mnt/data/ibex2`. Environment: `Python 3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]`, standard library only. Terminal status `passed`; elapsed 3.988472205999983 seconds; **zero discrepancies, zero failed invocations, no domain expansion**.
+
+| Check | Terminal count |
+|---|---:|
+| Ternary assignments enumerated | 68,796 |
+| Exact legal profiles retained | 6,334 |
+| Direction systems | 5,712 |
+| Raw-vertex versus sorted layer support checks | 12,204 |
+| Exact conditional image checks, including holes in permitted levels | 88,188 |
+| Degenerate zero-total-coefficient image checks | 2,196 |
+| HT3 deterministic vertex/cut checks | 1,520 |
+| Rational Green identity checks | 384 |
+| Legal binary-profile physical-count checks | 816 |
+| Core rows in physical-count check | 13 |
+
+The actual 9/0/-20 counterexample has 76 legal six-component vertices in its comparator, demanded mean level 3/2, cut value 3/2 against bound 1, and top-three sum 27 against exact bound 45/2. These are exact rational quantities. The run does not produce a root, an original integer tuple, a screened growing-row survivor or a cycle exclusion.
+
+### Delivered evidence and byte verification
+
+All three published Git blobs were compared with Git blob hashes calculated from the executed local bytes; every hash matched. SHA-256 values below are also calculated from those bytes.
+
+| Artifact | Git blob | SHA-256 |
+|---|---|---|
+| [Executed code](code/admission_audit.py) | `5e7792335951db33cd691098c137f931cc09b806` | `c2297c1af32c413e19f66934710c495370e5bedc6b99a241921d92978c2ef6bd` |
+| [Terminal JSON](data/admission-audit.json) | `5653e1a68908af030dacce9c994d830821f6eef3` | `f0ea6f3f422babcbbb82709a17c94c856ff212dc933bf1f3ebc7c9a779ecc672` |
+| [Complete checkpoints](data/admission-audit.jsonl) | `e01f4ca2545a42d38a8fe23ed58b8937cb3f1884` | `ce2f9f17081ab05ce0544cff502a10a089d9dc2141ea07afec2997e6213d31b1` |
+
+Publication commits: code `13e11515e481694f3225a1d0d0cae88e7112a40e`; terminal output `f59b4c412bcb49536f20a722852e0ce4ae54f08f`; checkpoints `dc03d8308742202638264f46be59f8b0da214d3a`. The analytic proof was already published at `8c7ba380bdc06fabbc0a09441cb480935f3dd163`, 07:36:58 -07:00. Its initial manually entered 07:42 header is likewise superseded by this verified timestamp; there is no mathematical change associated with that correction.
+
+This is bounded same-author evidence. It supports but does not independently review the proofs, and finite direction tests are not an exhaustive verification of the theorem's unbounded parameter range. Independent semantic review of IB2–IB5 remains separately required.
