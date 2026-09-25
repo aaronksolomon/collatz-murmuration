@@ -1,0 +1,34 @@
+{
+  "publication_layout": "The executed JSON's ranks_base64 value is externalized without byte changes to sole-loop-ranks.b64; all other data below are unchanged.",
+  "topological_certificate": {
+    "vertices": 3125,
+    "remaining_edges": 9417,
+    "removed_edge": [[251,13],[251,13]],
+    "removed_edge_count": 1,
+    "eliminated_vertices": 3125,
+    "all_remaining_edges_increase_rank": true,
+    "ordinary_iterations": 107179,
+    "max_ordinary_state": 9038141,
+    "certificate_order": "x increasing odd units <=100000; b=13 then17; retain v2(9x+b) in {5,6}",
+    "rank_encoding": "base64 of little-endian unsigned 16-bit integers",
+    "rank_sha256": "882089bd635a7fc6e0c6a3e1a308a2b6e1b21de789369f3b88928a7956a9d823",
+    "rank_file": "sole-loop-ranks.b64"
+  },
+  "sole_loop_source_audit": {
+    "n": 27,
+    "u": 17,
+    "D": 5077565,
+    "trace": [251,71,107,161,121,91,137,103,155,233,175,263,395,593,445,167],
+    "expansion_a": [2,3,1,1,2,2,1,2,1,1,2,1,1,1,2,3,1],
+    "expansion_b": [4,1,1,1,2,2,1,2,1,1,2,1,1,1,2,3,1],
+    "score_a": [0,7,31,21,11,18,25,15,22,12,2,9,-1,-11,-21,-14,10],
+    "score_b": [0,41,31,21,11,18,25,15,22,12,2,9,-1,-11,-21,-14,10],
+    "canonical_root_a": 2,
+    "canonical_root_b": 1,
+    "roots_tested": 17,
+    "common_legal_roots": 0,
+    "root_audits": [],
+    "legal_bridge_enumeration_performed": false,
+    "boundary": "formal two-profile candidate only; no full R1 witness asserted"
+  }
+}
