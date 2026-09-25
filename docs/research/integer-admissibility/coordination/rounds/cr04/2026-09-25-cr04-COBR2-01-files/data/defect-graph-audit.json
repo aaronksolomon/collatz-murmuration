@@ -1,0 +1,79 @@
+{
+  "limits": {
+    "max_entrance": 100000,
+    "max_steps": 2000,
+    "state_cap": 1000000000
+  },
+  "graphs": [
+    {
+      "constants": [13],
+      "coverage": "complete",
+      "vertices": 1562,
+      "edges": 2134,
+      "ordinary_iterations": 53444,
+      "stops": {"one": 1562},
+      "largest_ordinary_state": 2717873,
+      "longest_path": 95,
+      "scc_count": 1562,
+      "recurrent_scc_count": 1,
+      "recurrent_sccs": [[[251, 13, 5]]],
+      "samples": [
+        {
+          "defect_choices": [[251, 13, 5]],
+          "trace": [251, 71, 107, 161, 121, 91, 137, 103, 155, 233, 175, 263, 395, 593, 445, 167],
+          "simple_on_integer_states": true,
+          "n": 27,
+          "u": 17,
+          "gcd": 1,
+          "D": 5077565,
+          "blocks": [
+            {
+              "entrance": 251,
+              "constant": 13,
+              "K": 5,
+              "after_defect": 71,
+              "ordinary_segment": [71, 107, 161, 121, 91, 137, 103, 155, 233, 175, 263, 395, 593, 445, 167, 251],
+              "ordinary_exponents": [1, 1, 2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 2, 3, 1]
+            }
+          ]
+        }
+      ],
+      "scope": "tagged defect entrances bounded; ordinary continuations complete only when coverage=complete; not R1 admission"
+    },
+    {
+      "constants": [13, 17],
+      "coverage": "complete",
+      "vertices": 3125,
+      "edges": 9418,
+      "ordinary_iterations": 107179,
+      "stops": {"one": 3125},
+      "largest_ordinary_state": 9038141,
+      "longest_path": 103,
+      "scc_count": 3125,
+      "recurrent_scc_count": 1,
+      "recurrent_sccs": [[[251, 13, 5]]],
+      "samples": [
+        {
+          "defect_choices": [[251, 13, 5]],
+          "trace": [251, 71, 107, 161, 121, 91, 137, 103, 155, 233, 175, 263, 395, 593, 445, 167],
+          "simple_on_integer_states": true,
+          "n": 27,
+          "u": 17,
+          "gcd": 1,
+          "D": 5077565,
+          "blocks": [
+            {
+              "entrance": 251,
+              "constant": 13,
+              "K": 5,
+              "after_defect": 71,
+              "ordinary_segment": [71, 107, 161, 121, 91, 137, 103, 155, 233, 175, 263, 395, 593, 445, 167, 251],
+              "ordinary_exponents": [1, 1, 2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 2, 3, 1]
+            }
+          ]
+        }
+      ],
+      "scope": "tagged defect entrances bounded; ordinary continuations complete only when coverage=complete; not R1 admission"
+    }
+  ]
+}
