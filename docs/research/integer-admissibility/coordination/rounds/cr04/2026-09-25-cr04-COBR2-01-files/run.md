@@ -3,7 +3,7 @@
 Created: 2026-09-25 07:42:03 -07:00 (America/Los_Angeles).  
 Owner: `cr04/COBR2/01`; active authorized CR-04 invocation.  
 Environment: local container, Python 3.13.5, standard library only. No dependencies, paid services, external jobs or model calls.  
-Status: Run 1 completed; Run 2 registered before execution below. Results remain candidate evidence; full R1 admission must be audited clause by clause.
+Status: Runs 1–2 completed; Run 3 registered below before execution. Results remain candidate evidence; full R1 admission must be audited clause by clause.
 
 ## Run 1 — two half-mixture defects with one cyclic integer system
 
@@ -43,4 +43,31 @@ Registered: 2026-09-25 07:58:00 -07:00 (America/Los_Angeles), before execution.
 
 **Evidence/checkpoints.** Save per-graph vertex/edge/stop counts, all recurrent SCC vertex sets (compact if possible), exact sample state traces and their expanded `(n,u,gcd,D)` data, plus the exact code. Record the maximum observed state and path length. This is finite, exact standard-library computation, not an expanded external run. Mathematical consequences require the C6 transfer and an explicit coverage statement.
 
-**Run 2 outcome.** Pending execution.
+## Run 2 outcome — completed
+
+The [exact executed code](code/defect_graph_audit.py) and [complete result data](data/defect-graph-audit.json) are published. The JSON's repository formatting is compacted; its data are unchanged.
+
+The constant-13 graph has 1,562 vertices, 2,134 edges, 53,444 iterations, and all 1,562 paths reach one. Its longest path has 95 states and its largest encountered state is 2,717,873. The mixed-constant graph has 3,125 vertices, 9,418 edges, 107,179 iterations, and all 3,125 paths reach one. Its longest path has 103 states and its largest encountered state is 9,038,141. Neither run reached a numerical cap. Both graphs have exactly one recurrent component, the singleton tagged defect `(251,13,5)` with a self-loop. All other strongly connected components are nonrecurrent singletons.
+
+The sole primitive hybrid trace is
+
+```text
+251 -(9X+13)/32-> 71 -> 107 -> 161 -> 121 -> 91 -> 137 -> 103
+ -> 155 -> 233 -> 175 -> 263 -> 395 -> 593 -> 445 -> 167 -> 251.
+```
+
+All unmarked arrows are ordinary accelerated odd steps. The expanded row is `(n,u)=(27,17)`, `D=5077565`. The graph result concerns all closed defect-choice walks in the bounded entrance panel, not merely simple two-defect loops. It does not, by itself, furnish a legal R1 source or exclude pure-power genuine-zero sources.
+
+## Run 3 — finite recurrence certificate and canonical one-loop audit
+
+Registered: 2026-09-25 08:08 -07:00 (America/Los_Angeles), before execution.
+
+**Discriminator.** Independently check Run 2's recurrence structure by deleting the sole claimed self-edge and verifying acyclicity with a topological elimination, rather than the SCC algorithm. Then test the sole primitive trace against the canonical all-rise/mean-source interfaces. This addresses the difference between cyclic integer arithmetic and common legal admission, rather than adding more numerical cases.
+
+**Domain/caps.** Exactly the mixed graph of Run 2, with the same entrance, step and state caps. Record a topological rank certificate and verify every remaining edge increases rank. For the canonical audit, use ONLY the delivered `(27,17)` one-defect loop. Test its two exact formal expansions `(2,3)` and `(4,1)` at the defect, and at most 17 common cyclic root locations. Enumerate at most 400000 legal bridges of that one row ONLY if the canonical source and original all-rise/neighbor tests leave a viable same-record source question. Stop that branch at its first definitive failure. No other row or defect entrance is authorized by this entry.
+
+**Command.** `python code/sole_loop_audit.py --output data/sole-loop-audit.json` from this artifact directory.
+
+**Evidence.** Exact integer/Fraction arithmetic; preserve cleared recurrence/root identities, both formal height/rise arrays, actual mean anchor tuple, the first failed predicate or the precisely unverified residual gate, topological elimination counters, and rank certificate. A different algorithm is an author's cross-check, not independent mathematical review. Code and outcomes will be appended to this record and linked from the primary.
+
+**Run 3 outcome.** Pending execution.
