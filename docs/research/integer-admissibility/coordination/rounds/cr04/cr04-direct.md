@@ -1,13 +1,14 @@
 # CR-04 — root-driven legal admission
 
-Type: `direct`; shared round contract in preparation.  
+Type: `direct`; frozen round contract.  
 Created: 2026-09-24 22:08:03 -07:00 (America/Los_Angeles).  
-Status: maintainer-approved drafting scope; independent review pending; **not launched or frozen**.  
-Workers: unassigned; execution: inactive. Planned team: twelve independently invoked instances.  
-Source baseline: `5ad19827261a4c3af4381b5a38bdeba7501eaaa5`.  
-Authority/provenance: [preparation receipt][receipt]; [TED1 research proposal (Git history)][proposal]; [TED1 process proposal][process].
+Launched: 2026-09-25 07:12:00 -07:00 (America/Los_Angeles).  
+Status: independently reviewed, maintainer-launched and **frozen at launch**.  
+Workers: twelve named instances authorized for independent invocation; each becomes active when invoked.  
+Research source baseline: `5ad19827261a4c3af4381b5a38bdeba7501eaaa5`; CR-03 canonical placement baseline: `eb7c8d6f140a2d345fd01bf60493ce25c88ac5c8`.  
+Authority/provenance: maintainer launch after independent Codex review; preparation history remains in Git.
 
-Preparation editors: maintainer, Codex, TED1 and FLDR1; additional editors require explicit authorization.  
+Editing: frozen; do not modify this file after the launch commit. Live coordination belongs in the role board and agent-owned contributions.  
 Program: [IA17 stable direction][direction]; no program-strategy change or canonical promotion.
 
 **Mission:** characterize or exclude root-driven integer admission through one common,
@@ -194,25 +195,23 @@ Trigger synthesis when a bottleneck changes, a central defect appears or routes 
 not on a fixed clock. Count useful uptake, eliminated duplicate routes, sharper proof
 debts and review burden—not documents, activity or newly named theorems.
 
-## 8. Preparation, review and launch boundary
+## 8. Frozen launch boundary
 
-Current authorization is to prepare/publish this draft and the process changes, then
-obtain review. It launches no worker, research run, paid model or external service.
-The reviewer should check the tuple-dependent admission definition, preservation of
-old gates and face/core boundaries, source/prior fidelity, and the process authority,
-checkpoint, correction and resumption rules.
+Independent review is complete and the maintainer explicitly launched CR-04 on
+2026-09-25. This direction is immutable from the launch commit onward. The twelve
+worker identities are initialized on the role board; each instance is invoked
+independently and self-selects its role, target and next discriminator. No roster row
+by itself claims that an instance is running.
 
-After review, the maintainer reconciles scope and explicitly launches the round;
-finalize this preparation header first and record the frozen commit/blob in an owned
-launch receipt. Confirm the actual twelve instance identities and invocation route
-there or through their authorized startup records. Do not reserve IDs or treat a
-reviewer as a research worker by implication. Once launched, this file is immutable;
-all live activity belongs in the board and owned contributions.
+All live coordination now belongs in [cr04-role-status.md][board] and agent-owned
+contributions. Tactical reroutes within this mission require no edit here. If the
+mission itself is replaced, create a new direction rather than revising this frozen one.
 
-Only then does the existing standing permission for bounded supporting code apply to
-an assigned active theory task, with its owned run record and evidence. No new paid
-calls, dependencies, external services, open-ended search or resource expansion is
-authorized. No canonical source, theorem numbering, IA17 strategy or old round changes.
+The standing permission for bounded supporting code applies to an invoked active
+research agent under the coordination contract, with its owned run record and evidence.
+No paid calls, dependencies, external services, open-ended search or material resource
+expansion are authorized by launch. Canonical promotion remains downstream review and
+integration work, not part of this direction.
 
 [receipt]: ../../process/2026-09-24-process-FLDR1-01-int.md
 [proposal]: https://github.com/aaronksolomon/Collatz_Project/blob/5ad19827261a4c3af4381b5a38bdeba7501eaaa5/docs/research/integer-admissibility/coordination/rounds/cr04/2026-09-24-cr04-TED1-01-prop.md
