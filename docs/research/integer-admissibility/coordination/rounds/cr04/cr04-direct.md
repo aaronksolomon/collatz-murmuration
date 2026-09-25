@@ -16,10 +16,12 @@ positive integer cycles. No agent is assigned a mathematical lane in advance.
 
 ## 1. Read only the needed source interface
 
-All imports below mean their state at the source baseline, not an assumed later
-canonical placement. The reviewed CR-03 package remains an admissible staging source;
-its pending integration is not permission to strengthen its scope. Read the first
-three interfaces to establish the common question, then expand by the chosen target.
+All imports below retain their state at the source baseline. CR-03 canonical
+integration is complete and published at `eb7c8d6f140a2d345fd01bf60493ce25c88ac5c8`:
+[CR03-R1][canonical-r1], [GC-R14][canonical-lf] and [RR-R47][canonical-bl].
+The linked reviewed round sources remain valid at their cited revisions; placement
+does not strengthen their scope. Read the first three interfaces to establish the
+common question, then expand by the chosen target.
 
 | Interface | Exact source / status | Use and boundary |
 |---|---|---|
@@ -226,3 +228,6 @@ authorized. No canonical source, theorem numbering, IA17 strategy or old round c
 [fluid]: ../../AGENTS.md#fluid-team-operating-loop
 [gate]: ../../AGENTS.md#shared-object-freeze-gate
 [board]: cr04-role-status.md
+[canonical-r1]: ../../../descent-completion/relative-response/results/RR-screened-carrier-model.md
+[canonical-lf]: ../../../direct-exclusion/geometric-complexity/results/GC-legal-admission-results.md
+[canonical-bl]: ../../../descent-completion/relative-response/results/RR-bounded-innovation-results.md
