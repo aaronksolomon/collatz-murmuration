@@ -2,7 +2,7 @@
 
 Created: 2026-09-25 07:37 -07:00 (America/Los_Angeles).  
 Parent: [OTTR2/01](../2026-09-25-cr04-OTTR2-01-work.md), OAF6-R0, O2–O3.  
-State: preregistered; not yet executed. No resource expansion authorized or requested.
+State: original phases completed; growing-count extension preregistered below and not yet executed at this update. No resource expansion authorized or requested.
 
 ## Domain and predicates
 
@@ -25,4 +25,29 @@ The O2–O3 proofs are analytic. This is same-author bounded verification, not i
 
 ## Outcomes
 
-Pending execution.
+The historical preregistration ended here with `Pending execution`. The append below records its completion without changing its domain.
+
+### Original phases completed
+
+First execution: 2026-09-25 07:39 -07:00; published preregistration commit `fd73fcefeb6f3f26ac2d299686c1e36741d764ea` preceded it. A bounded replay at 07:47 produced byte-identical JSON. Environment: Python 3.13.5, Linux 6.18.44, standard library only. No failed invocation or domain expansion.
+
+- Four exact Green ratios verified.
+- All 64 ordered triples have nonzero defect; minimum `4/667`, attained by permutations of ratios `14/23,20/29,20/29`.
+- 729 ternary assignments, 76 exact legal configurations and three A-saturated configurations. Exact separable extrema use 152 rational slack evaluations to cover all `76*4096=311296` legal-profile/mechanical-pattern pairs. This is NOT a claim to have individually enumerated all those pairs. Both minimum cut slacks are zero; no violation.
+- 256 eight-edge coefficient words, two variants each: 512 odd/unit local endpoint certificates. All endpoint, immediate-neighbor and adjoining rise-state checks pass. A single direct CRT choice selects the residue; no root search or iterative residue scan occurred. Local port pairs remain independent, not globally glued.
+
+Delivered [code](code/projection_audit.py), [complete exact output](data/projection-audit.json). Source SHA-256 `676d1613af217773ef3ef30eca11a19f84ce6e084be8af40de7c3c5bfdcfd221`, Git blob `c52087c327cee5d296276240c4080c6ea37837db`; output SHA-256 `6414cf1f3eb27fe453129c7b52bb8d820ceb6cd82980e2d4e25f835de79f0740`, Git blob `80e977b50b62fd26d3d342eb4a9c115feb30cd8d`. Both remote blobs were checked against executed local bytes. Code commit `c38476dabac0586e6019e5c58f9832a0eae22ade`; output commit `e8b8ab768dc704db88241a671cd64f273262dac8`.
+
+### Growing-count extension — preregistered 2026-09-25 07:54 -07:00
+
+Object: [OAF3K-R0, O5–O6](results/growing-response-cuts.md). This is a new bounded audit of the already published analytic generalization, not a retroactive expansion of the original run.
+
+Domain/predicates:
+
+1. For `K=2,...,12`, enumerate all nonnegative six-count classes `(A_negative,A_central,A_positive;B_negative,B_central,B_positive)` with `|A|=2K-1`, `|B|=K+1`, and total negative count twice the total positive count. Verify O5-CUT using exact minima/maxima over the four allowed coefficient ratios. Count-class reduction is exact because the response-cut extrema depend only on these counts; report classes rather than invented per-profile counts.
+2. For `K=2,...,12`, enumerate every four-ratio inventory of size `3K`. Choose B of size `K+1` entirely from one side of `2/3` by the stated deterministic sign rule; verify availability, weak expected/resource-code construction identities and normalized violation at least `1/29`.
+3. Check O6's `N=81` projection-cancellation example exactly, including an explicit 81-atom common distribution with one negative B component per atom, and exact reconstruction of every innovation. This is a finite coefficient-inventory example, not a verified SG3 row or original-root tuple.
+
+Command: `python3 code/growing_audit.py --output data/growing-audit.json`. Existing Python standard library and Fraction only; one worker. Hard bounds `2<=K<=12` for enumerations and one fixed 240-component cancellation example. No row enumeration, larger K, optimization service, dependencies or external compute. Write checkpoint JSON after each phase; on assertion failure preserve counters and stop. Intended evidence: per-K count-class/inventory counters and minima, checksum and reconstruction certificate. Analytic unbounded claims still require independent semantic review.
+
+Extension outcomes: pending execution.
