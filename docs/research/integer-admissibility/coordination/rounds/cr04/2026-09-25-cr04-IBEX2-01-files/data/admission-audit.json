@@ -1,0 +1,93 @@
+{
+  "code_sha256": "c2297c1af32c413e19f66934710c495370e5bedc6b99a241921d92978c2ef6bd",
+  "counters": {
+    "assignments_enumerated": 68796,
+    "conditional_image_checks": 88188,
+    "degenerate_image_checks": 2196,
+    "direction_systems": 5712,
+    "green_identity_checks": 384,
+    "ht3_vertex_cut_checks": 1520,
+    "layer_support_checks": 12204,
+    "legal_profiles": 6334,
+    "physical_profile_checks": 816,
+    "physical_rows": 13
+  },
+  "discrepancies": 0,
+  "elapsed_seconds": 3.988472205999983,
+  "ht3": {
+    "cut_lhs": "3/2",
+    "cut_rhs": "1",
+    "exact_top_three_bound": "45/2",
+    "legal_vertices": 76,
+    "normalized_gap": "1/2",
+    "target": [
+      9,
+      9,
+      9,
+      -10,
+      -10,
+      -10
+    ],
+    "target_top_three": 27,
+    "tau": "3/2",
+    "top_three_gap": "9/2"
+  },
+  "limits": {
+    "labels": [
+      [
+        9,
+        20
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "m": [
+      3,
+      8
+    ],
+    "max_assignments_per_system": 6561,
+    "pairs": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        2
+      ]
+    ]
+  },
+  "method": "integer/Fraction; enumerated legal layer supports; no root search",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "status": "passed"
+}
