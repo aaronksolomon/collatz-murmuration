@@ -28,3 +28,18 @@ Deliver the exact checker `code/local_cell_audit.py` and complete compact receip
 ## Outcomes
 
 Pending. No research execution has occurred at this registration.
+
+## Pre-execution addendum — C3 and precise source terminology
+
+Registered 2026-09-25 07:42 -07:00, still before mathematical execution. [RABT2/02](../2026-09-25-cr04-RABT2-02-work.md), published at `419bd4a46f0b048c512d3666679c2a1d824dfd62`, supplies the exact certificates and a new half-grid claim to check in the same bounded run.
+
+**Terminology clarification:** the earlier phrase "strict non-dyadic source means" means source means not equal to ANY permitted pure profile value $2^{-h}$. A value such as $5/8$ is a dyadic rational, but not a pure profile value. The checker will test the latter correct predicate. The distinction is explicit in RABT2/02 C4.
+
+**Added finite C3 phase:** take all positive odd-unit left outside states $X_A,X_B\le257$, each outer coefficient $c_{0,K},E_K\in\{2,4\}$, and ordered mixed first-core coefficients $(C_A,C_B)=(2,4)$ or $(4,2)$. For each single core derive its finite possible positive odd-unit right states from the exact innovation interval
+
+```math
+3+C_K\le 2C_KE_KY_K-9P_K\le6+2C_K,
+\qquad P_K=(3X_K+1)/c_{0,K}.
+```
+
+Pair these finite single-core candidates; solve the displayed C3 matrix exactly and test the three-pattern hull by the two monotone source pairs and their complementary identities. Every admitted pair must have all four normalized source means in $\{1,2\}$ and all four internal normalized state values integral. This tests C3 on a bounded local outside-state panel, not root selection or global R1 admission. Preserve the number of candidate and hull-feasible pairs and any counterexample. No larger root/row range, service, dependency or run-time budget is added. Checkpoint this as a separate fourth phase.
