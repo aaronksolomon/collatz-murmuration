@@ -1,0 +1,221 @@
+{
+  "checkpoints": [
+    {
+      "n": 27,
+      "phase": "A",
+      "u": 17,
+      "words": 217
+    },
+    {
+      "n": 35,
+      "phase": "A",
+      "u": 22,
+      "words": 489
+    },
+    {
+      "n": 43,
+      "phase": "A",
+      "u": 27,
+      "words": 713
+    },
+    {
+      "n": 46,
+      "phase": "A",
+      "u": 29,
+      "words": 753
+    },
+    {
+      "n": 51,
+      "phase": "A",
+      "u": 32,
+      "words": 937
+    },
+    {
+      "n": 59,
+      "phase": "A",
+      "u": 37,
+      "words": 1161
+    },
+    {
+      "n": 62,
+      "phase": "A",
+      "u": 39,
+      "words": 1201
+    },
+    {
+      "n": 65,
+      "phase": "A",
+      "u": 41,
+      "words": 1278
+    },
+    {
+      "n": 67,
+      "phase": "A",
+      "u": 42,
+      "words": 1385
+    },
+    {
+      "n": 73,
+      "phase": "A",
+      "u": 46,
+      "words": 1502
+    },
+    {
+      "n": 75,
+      "phase": "A",
+      "u": 47,
+      "words": 1609
+    },
+    {
+      "n": 78,
+      "phase": "A",
+      "u": 49,
+      "words": 1649
+    },
+    {
+      "n": 83,
+      "phase": "A",
+      "u": 52,
+      "words": 1833
+    },
+    {
+      "n": 89,
+      "phase": "A",
+      "u": 56,
+      "words": 1998
+    },
+    {
+      "n": 91,
+      "phase": "A",
+      "u": 57,
+      "words": 2057
+    },
+    {
+      "n": 94,
+      "phase": "A",
+      "u": 59,
+      "words": 2097
+    },
+    {
+      "n": 97,
+      "phase": "A",
+      "u": 61,
+      "words": 2222
+    },
+    {
+      "n": 99,
+      "phase": "A",
+      "u": 62,
+      "words": 2281
+    },
+    {
+      "n": 100,
+      "phase": "A",
+      "u": 63,
+      "words": 2262
+    },
+    {
+      "accepted": 209,
+      "phase": "B"
+    },
+    {
+      "finite_rejection_test": false,
+      "n": 2024,
+      "phase": "C",
+      "screen_tests_pass": true,
+      "u": 1277
+    },
+    {
+      "finite_rejection_test": false,
+      "n": 24727,
+      "phase": "C",
+      "screen_tests_pass": true,
+      "u": 15601
+    },
+    {
+      "first_k": 40,
+      "last_k": 100,
+      "phase": "D"
+    }
+  ],
+  "code_sha256": "b831b883601674a8159662e8bffb9bbf9e2de8a75512dd8d95ef10ef3022eaa1",
+  "counters": {
+    "context_union_checks": 714,
+    "decoder_checks": 1481,
+    "dyadic_cutoff_checks": 61,
+    "expanded_local_words": 27644,
+    "factor_bound_checks": 208,
+    "mechanical_rows": 19,
+    "physical_length_checks": 27644,
+    "two_ended_accepted": 209,
+    "two_ended_candidates": 23232,
+    "whole_profiles": 6
+  },
+  "elapsed_seconds": 0.528667,
+  "limits": {
+    "max_words": 2000000,
+    "seconds": 40.0
+  },
+  "python": "3.13.5",
+  "status": "complete",
+  "whole_record_controls": [
+    {
+      "G18_sufficient_test": true,
+      "G1_G17_sufficient_test": true,
+      "base_b": 19,
+      "eligible_valley_starts": 62,
+      "factor_upper_bound": 2052,
+      "finite_rejection_test": false,
+      "fixed_high_variables": 36,
+      "height": 38,
+      "integer_factor_horizon_q": 13,
+      "mechanical_root_upper_integer": 153505,
+      "mountain_rises": 38,
+      "n": 2024,
+      "profile_sha256": [
+        "8c52b4ac1f86c7fadccc384e8427c1a6f73e62e5de91783dc96580745970074a",
+        "e262b49ebd5797a333e62c16f971489420d2d2bf89a4fe3e3a543f6915792ea8",
+        "13085029b412e437eef647b5acdab14758f8dd1e498938bb6b564f4cb090ec83"
+      ],
+      "quadratic_ceiling_4u2_over_3": true,
+      "residual_corridors": 75,
+      "residual_cycle_rank": 74,
+      "rises": 176,
+      "short_rises": 65,
+      "short_span": 308,
+      "source_face_dimension": 71,
+      "u": 1277,
+      "variable_cells": 72,
+      "zero_height_count": 714
+    },
+    {
+      "G18_sufficient_test": true,
+      "G1_G17_sufficient_test": true,
+      "base_b": 30,
+      "eligible_valley_starts": 804,
+      "factor_upper_bound": 14400,
+      "finite_rejection_test": false,
+      "fixed_high_variables": 455,
+      "height": 457,
+      "integer_factor_horizon_q": 19,
+      "mechanical_root_upper_integer": 206178387,
+      "mountain_rises": 457,
+      "n": 24727,
+      "profile_sha256": [
+        "7d1c30770419ffbadbe64191c086c8000adb0e402cb5107ca5de2c0577bdcca6",
+        "37551c163f33dda30395ac935e19cfd21d3c6a9912fc312a14c8f751e6a0efbc",
+        "4b9cb36d25c625bc63ac93698b62c1966bcd7b7cd75cfaf02508400121403221"
+      ],
+      "quadratic_ceiling_4u2_over_3": true,
+      "residual_corridors": 913,
+      "residual_cycle_rank": 912,
+      "rises": 2176,
+      "short_rises": 808,
+      "short_span": 3889,
+      "source_face_dimension": 909,
+      "u": 15601,
+      "variable_cells": 910,
+      "zero_height_count": 8618
+    }
+  ]
+}
