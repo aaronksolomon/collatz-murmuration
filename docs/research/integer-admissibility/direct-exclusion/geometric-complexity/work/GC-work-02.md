@@ -32,3 +32,8 @@ The derivations are available for independent review. No directions changed.
 ## Entry 2 — Common-carrier rise geometry integration (2026-09-24)
 
 Maintainer-authorized integration after [REX1 independent review](../../../coordination/rounds/cr02/2026-09-24-cr02-REX1-02-rev.md). [GC-R10–GC-R11](../results/GC-rise-results.md) retain RABT1's exact least-rise/one-point envelope and all-rise observation cover with monotone hidden corridors. Exactness is before histogram restrictions; the selecting cover is not universally rejected. The R=0 mechanical branch is separate. No new numerical study, direction change or whole-row exclusion is claimed. The [integration receipt](../../../coordination/rounds/cr02/2026-09-24-cr02-REX1-03-int.md) separates source acceptance from post-integration verification.
+
+
+## Entry 3 — Saturated support, exchange geometry and moments (2026-09-24)
+
+Maintainer-requested CR03 integration following [REX1 final independent verification](../../../coordination/rounds/cr03/2026-09-24-cr03-REX1-04-rev.md). [GC-R12](../results/GC-corridor-results.md) consolidates RABT1 support concentration/factorization and TIGR1's implied narrow absorption. [GC-R13](../results/GC-supported-moment-results.md) records the common supported-mean dual and exact three-level two-sided moment criterion. Ordinary allocation, marginal lift, legal-source support and integer realization remain distinct. The open theory interface is compulsory supported-inventory incompatibility on harder covered classes, not additional narrow Hall consequences. No strategy, packet, navigation or empirical-result promotion is performed. Original round proofs/evidence are preserved; this entry records theory integration, not a new computation.

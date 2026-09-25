@@ -175,7 +175,7 @@ Q_m=\operatorname{conv}\{(b_{j1},b_{j2})_j:
 \tag{SG4.1}
 ```
 
-This is the convex hull of the actual discrete prefix pairs, not the generally larger sliced order polytope. Its number of vertices is the central coefficient [z^m](1+z+z^2)^m, at least 7^B, and
+This is the convex hull of the actual discrete prefix pairs, not the generally larger sliced order polytope. Its number of vertices is the central coefficient $\lbrack z^m\rbrack(1+z+z^2)^m$, at least $7^B$, and
 
 ```math
 \dim Q_m=2m-1.

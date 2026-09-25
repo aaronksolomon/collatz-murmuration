@@ -963,3 +963,8 @@ uniform zero coverage is inferred.
 ## Entry 21 — Phase-aligned integer-height integration (2026-09-24)
 
 Maintainer-authorized integration after [REX1 review](../../../coordination/rounds/cr02/2026-09-24-cr02-REX1-02-rev.md). [DX-R24–DX-R25](../results/DX-phase-height-results.md) consolidate TIGR1's predecessor-height cut, RABT1's phase-aware successor/rise/histogram screen, and their joint terminal table/last-peak localization. Elementary inverse arithmetic is imported, not rediscovered. The full common-model strictness constructions are kept together as [RR-R41](../../../descent-completion/relative-response/results/RR-common-carrier-results.md), rather than duplicated in DX. No root-class coverage, all-g terminal table or whole-row exclusion is asserted. No directions or original evidence were changed; [receipt](../../../coordination/rounds/cr02/2026-09-24-cr02-REX1-03-int.md) records the remaining verification boundary.
+
+
+## Entry 22 — Arithmetic-conditioned corridor allocation (2026-09-24)
+
+Maintainer-requested CR03 integration following [REX1 final independent verification](../../../coordination/rounds/cr03/2026-09-24-cr03-REX1-04-rev.md). [DX-R26](../results/DX-corridor-allocation-results.md) preserves RABT1's discrete first/last boundary selection, exact interval allocation and residual capacity/parity screens. They use shared supplies and count singleton corridors once. Their conclusion is conditioned geometric feasibility/rejection; same-source moment restrictions and matched full-root separations have their single GC/RR homes. No strategy, packet, navigation or empirical-result promotion is performed. Original round proofs/evidence are preserved; this entry records theory integration, not a new computation.
