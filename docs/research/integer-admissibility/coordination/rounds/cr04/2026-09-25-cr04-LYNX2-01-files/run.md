@@ -25,3 +25,19 @@ Save each completed case, probe count, largest exact-certified gap, exact carrie
 ## Execution outcomes
 
 Not executed at preregistration. Append outcomes after the bounded run.
+
+### Phase 1 completed
+
+Preregistration commit `7ca60b8605cb96b8de7a006e7919310bb7eb4b5f`. Executed all five cases in 2.884 seconds on Python 3.13.5 / NumPy 2.3.5 / SciPy 1.17.0. Probe counts 218,221,224,227,230 (total 1,120); exact legal-vertex counts 76,211,589,1597,2731. No numerical support-function gap, no solver failure, no certification failure. No discrepant witness was found, so rational witness certification was not exercised. This is bounded numerical consistency evidence, not an exact universal equality proof. L1–L4 now supply an analytic proof and a declared actual Green-face application.
+
+Executed artifacts: `code/asymmetric_code_audit.py` and `data/asymmetric-code-audit.json`, currently local in the owned matching directory; publication follows. No case or resource expansion occurred.
+
+## Phase 2 — preregistered exact common-distribution and separator audit
+
+**Not executed at this entry.** Same five $(m,r,s)$ cases, no larger parameters. Fixed seed 7432026. Per case generate 40 rational convex mixtures of legal configurations and 60 rational local-simplex points scaled downward in one orientation to satisfy exact mean balance; include the published six-component counterexample once. Total at most 501 targets. Compare L3's exact Fraction-based clipped-capacity decision to a direct legal-vertex membership LP (at most 501 LP calls).
+
+For each accepted target, construct L2's two-layer split using one bounded two-color LP where needed (at most 501 additional calls), round the proposed split onto the common exact input-denominator grid, and verify every equation/inequality with Fraction arithmetic. Decompose each normalized three-row transportation table into integral assignments with a finite augmenting-path matching procedure; verify the combined distribution's nonnegative weights, total mass one, exact count balance profile-by-profile, same input marginals, and support only at floor/ceiling of tau. At most 6m positive-entry elimination steps per target are needed across the two tables; stop and flag any failure rather than silently relaxing a constraint.
+
+For each rejected target, derive the violated fixed cardinality forbidden-set inequality (or the terminal layer cap) and verify its validity on every exact legal vertex using integer arithmetic, and its strict violation at the rational target. LP disagreement, nonexact reconstruction or an absent certificate is an explicit failure, not an accepted result.
+
+Command: `python code/adjacent_layer_audit.py --output data/adjacent-layer-audit.json`. Use the same preinstalled environment; no installation. Stop a block at 40 seconds and save completed cases. Planned artifacts: exact executed checker/constructor, case counters and representative positive/negative certificates with enough data for independent replay. This is an author mechanical audit of the published theorem, not independent mathematical review or a root census.
