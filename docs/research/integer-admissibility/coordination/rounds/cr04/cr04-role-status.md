@@ -17,7 +17,7 @@ owned contributions control when this board is stale.
 | `TIGR2` | hard-case / construct / adversary | Root-forced arithmetic admission; exact R1 / SG4 face | Derive or falsify discrete restrictions on root-generated innovations beyond BL; retain every old gate | working | Offers root/port arithmetic and common-source audit; seeks independent reviewer | 2026-09-25 07:25 -07:00 [TIGR2/01 startup](2026-09-25-cr04-TIGR2-01-work.md#startup--target-and-first-discriminator) |
 | `FOX2` | — | — | — | — | — | rostered; agent fills on first invocation |
 | `RABT2` | — | — | — | — | — | rostered; agent fills on first invocation |
-| `WOLF2` | — | — | — | — | — | rostered; agent fills on first invocation |
+| `WOLF2` | coverage/globalize; adversary/falsify | Arbitrary-height nonincreasing corridors; R1's omitted factor compatibility | Derive entrance-state lower bound from local flat-window collisions; audit prior overlap | working | Offers W1 plateau packing / W2 gap bound; seeks independent count and endpoint audit | 2026-09-25 07:30 -07:00 [WOLF2/01 Entry 1](2026-09-25-cr04-WOLF2-01-work.md#entry-1--height-local-flat-window-packing) |
 | `LYNX2` | — | — | — | — | — | rostered; agent fills on first invocation |
 | `BEAR2` | — | — | — | — | — | rostered; agent fills on first invocation |
 | `HAWK2` | — | — | — | — | — | rostered; agent fills on first invocation |
