@@ -1,0 +1,34 @@
+{"kind": "bounded_image_start", "platform": "Linux-6.18.44-x86_64-with-glibc2.41", "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]", "source_sha256": "4bf9831ca7bfaebf35578de6a3b1a13981c1261254ce1e422d524fab3bb8574e"}
+{"kind": "matching_complete", "m": 1, "matchings": 1, "unique_legal_vertices": 1}
+{"kind": "matching_complete", "m": 2, "matchings": 3, "unique_legal_vertices": 3}
+{"kind": "matching_complete", "m": 3, "matchings": 7, "unique_legal_vertices": 7}
+{"kind": "matching_complete", "m": 4, "matchings": 25, "unique_legal_vertices": 19}
+{"kind": "matching_complete", "m": 5, "matchings": 81, "unique_legal_vertices": 51}
+{"kind": "matching_complete", "m": 6, "matchings": 331, "unique_legal_vertices": 141}
+{"kind": "matching_complete", "m": 7, "matchings": 1303, "unique_legal_vertices": 393}
+{"kind": "matching_complete", "m": 8, "matchings": 5937, "unique_legal_vertices": 1107}
+{"accepted": 20, "elapsed": 0.02764140799990855, "exact_facets": 7, "facet_candidates": 35, "kind": "coefficient_pattern_complete", "legal_vertices": 7, "m": 3, "ratios": [2, 2, 2], "repaired_extrema": 130, "targets": 126}
+{"accepted": 20, "elapsed": 0.04962537999972483, "exact_facets": 8, "facet_candidates": 35, "kind": "coefficient_pattern_complete", "legal_vertices": 7, "m": 3, "ratios": [2, 2, 4], "repaired_extrema": 122, "targets": 126}
+{"accepted": 20, "elapsed": 0.06913657999984935, "exact_facets": 8, "facet_candidates": 35, "kind": "coefficient_pattern_complete", "legal_vertices": 7, "m": 3, "ratios": [2, 4, 2], "repaired_extrema": 122, "targets": 126}
+{"accepted": 20, "elapsed": 0.08835004200000185, "exact_facets": 5, "facet_candidates": 35, "kind": "coefficient_pattern_complete", "legal_vertices": 7, "m": 3, "ratios": [2, 4, 4], "repaired_extrema": 124, "targets": 127}
+{"accepted": 20, "elapsed": 0.11667064199991728, "exact_facets": 8, "facet_candidates": 35, "kind": "coefficient_pattern_complete", "legal_vertices": 7, "m": 3, "ratios": [4, 2, 2], "repaired_extrema": 122, "targets": 126}
+{"accepted": 20, "elapsed": 0.13818700399997397, "exact_facets": 5, "facet_candidates": 35, "kind": "coefficient_pattern_complete", "legal_vertices": 7, "m": 3, "ratios": [4, 2, 4], "repaired_extrema": 124, "targets": 127}
+{"accepted": 20, "elapsed": 0.15679196700011744, "exact_facets": 5, "facet_candidates": 35, "kind": "coefficient_pattern_complete", "legal_vertices": 7, "m": 3, "ratios": [4, 4, 2], "repaired_extrema": 124, "targets": 127}
+{"accepted": 20, "elapsed": 0.17587594699989495, "exact_facets": 7, "facet_candidates": 35, "kind": "coefficient_pattern_complete", "legal_vertices": 7, "m": 3, "ratios": [4, 4, 4], "repaired_extrema": 130, "targets": 126}
+{"accepted": 114, "elapsed": 0.393295364000096, "exact_facets": 23, "facet_candidates": 3876, "kind": "coefficient_pattern_complete", "legal_vertices": 19, "m": 4, "ratios": [2, 2, 2, 2], "repaired_extrema": 256, "targets": 626}
+{"accepted": 90, "elapsed": 0.6317101730001013, "exact_facets": 35, "facet_candidates": 3876, "kind": "coefficient_pattern_complete", "legal_vertices": 19, "m": 4, "ratios": [2, 2, 2, 4], "repaired_extrema": 714, "targets": 627}
+{"accepted": 90, "elapsed": 0.8743355739998151, "exact_facets": 35, "facet_candidates": 3876, "kind": "coefficient_pattern_complete", "legal_vertices": 19, "m": 4, "ratios": [2, 2, 4, 2], "repaired_extrema": 714, "targets": 627}
+{"accepted": 86, "elapsed": 1.0720449460000054, "exact_facets": 20, "facet_candidates": 3876, "kind": "coefficient_pattern_complete", "legal_vertices": 19, "m": 4, "ratios": [2, 2, 4, 4], "repaired_extrema": 800, "targets": 626}
+{"accepted": 90, "elapsed": 1.3369239929998002, "exact_facets": 35, "facet_candidates": 3876, "kind": "coefficient_pattern_complete", "legal_vertices": 19, "m": 4, "ratios": [2, 4, 2, 2], "repaired_extrema": 714, "targets": 627}
+{"accepted": 86, "elapsed": 1.5425412539998433, "exact_facets": 20, "facet_candidates": 3876, "kind": "coefficient_pattern_complete", "legal_vertices": 19, "m": 4, "ratios": [2, 4, 2, 4], "repaired_extrema": 800, "targets": 626}
+{"accepted": 86, "elapsed": 1.744761484999799, "exact_facets": 20, "facet_candidates": 3876, "kind": "coefficient_pattern_complete", "legal_vertices": 19, "m": 4, "ratios": [2, 4, 4, 2], "repaired_extrema": 800, "targets": 626}
+{"accepted": 86, "elapsed": 1.9600038909998148, "exact_facets": 23, "facet_candidates": 3876, "kind": "coefficient_pattern_complete", "legal_vertices": 19, "m": 4, "ratios": [2, 4, 4, 4], "repaired_extrema": 714, "targets": 627}
+{"accepted": 90, "elapsed": 2.2149917920000917, "exact_facets": 35, "facet_candidates": 3876, "kind": "coefficient_pattern_complete", "legal_vertices": 19, "m": 4, "ratios": [4, 2, 2, 2], "repaired_extrema": 714, "targets": 627}
+{"accepted": 86, "elapsed": 2.4303378009999506, "exact_facets": 20, "facet_candidates": 3876, "kind": "coefficient_pattern_complete", "legal_vertices": 19, "m": 4, "ratios": [4, 2, 2, 4], "repaired_extrema": 800, "targets": 626}
+{"accepted": 86, "elapsed": 2.633696893999968, "exact_facets": 20, "facet_candidates": 3876, "kind": "coefficient_pattern_complete", "legal_vertices": 19, "m": 4, "ratios": [4, 2, 4, 2], "repaired_extrema": 800, "targets": 626}
+{"accepted": 86, "elapsed": 2.8367617189996963, "exact_facets": 23, "facet_candidates": 3876, "kind": "coefficient_pattern_complete", "legal_vertices": 19, "m": 4, "ratios": [4, 2, 4, 4], "repaired_extrema": 714, "targets": 627}
+{"accepted": 86, "elapsed": 3.034845525000037, "exact_facets": 20, "facet_candidates": 3876, "kind": "coefficient_pattern_complete", "legal_vertices": 19, "m": 4, "ratios": [4, 4, 2, 2], "repaired_extrema": 800, "targets": 626}
+{"accepted": 86, "elapsed": 3.2441976999998587, "exact_facets": 23, "facet_candidates": 3876, "kind": "coefficient_pattern_complete", "legal_vertices": 19, "m": 4, "ratios": [4, 4, 2, 4], "repaired_extrema": 714, "targets": 627}
+{"accepted": 86, "elapsed": 3.4625510060000124, "exact_facets": 23, "facet_candidates": 3876, "kind": "coefficient_pattern_complete", "legal_vertices": 19, "m": 4, "ratios": [4, 4, 4, 2], "repaired_extrema": 714, "targets": 627}
+{"accepted": 90, "elapsed": 3.6664134180000474, "exact_facets": 23, "facet_candidates": 3876, "kind": "coefficient_pattern_complete", "legal_vertices": 19, "m": 4, "ratios": [4, 4, 4, 4], "repaired_extrema": 256, "targets": 626}
+{"accepted": 1584, "discrepancies": 0, "elapsed": 3.666504944999815, "facet_candidates": 62296, "full_R1_integer_root_witnesses": 0, "kind": "bounded_image_complete", "matching_visits": 7688, "odd_exchange_gaps": 11, "patterns": 24, "reasons": {"correlated parity envelope": 9195, "empty parity box": 256, "exact legal-face image": 1584}, "repaired_extrema": 12022, "target_facet_dot_checks": 91035, "targets": 11035, "vertex_facet_dot_checks": 1153816}
