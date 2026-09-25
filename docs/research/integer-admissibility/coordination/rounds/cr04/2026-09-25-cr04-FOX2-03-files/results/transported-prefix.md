@@ -274,7 +274,7 @@ Executed code SHA-256: `fe0125cedd651549c6e5e1127f3775852dd59f3e17266c2512f0c9e5
 
 No round-wide synthesis, model revision, global dispatch or background work is asserted. The next closure-facing obligation is a covering family of motifs or a structural mechanism forcing a low-state occurrence, not another fixed-tuple hull solver.
 
-[tp]: ../../../2026-09-25-cr04-TIGR2-01-files/results/whole-record-prefix.md
+[tp]: ../../2026-09-25-cr04-TIGR2-01-files/results/whole-record-prefix.md
 [code]: ../code/transported_prefix_audit.py
 [data]: ../data/transported-prefix-audit.json
 [run]: ../run.md
