@@ -1,0 +1,37 @@
+{
+  "completed_at_utc": "2026-09-26T05:24:57.224017+00:00",
+  "odd_endpoint_cylinders": {
+    "distinct_words_by_q": {"1": 13, "2": 82, "3": 331, "4": 897, "5": 1853, "6": 3048},
+    "max_odd_steps": 6,
+    "max_start": 16383,
+    "prefix_checks": 32766,
+    "unit_starts": 5461
+  },
+  "original_anchor_erosion": {
+    "anchor_systems": 2035,
+    "max_u": 11,
+    "nonanchor_control": {"anchors": [0, 7], "arbitrary_temporal_loss": 7, "original_loss": 1, "q": 1, "u": 8},
+    "window_corridor_checks": 628678
+  },
+  "python": "3.13.5",
+  "same_state_tail_transport": {
+    "initial_floor": 1073741827,
+    "motif_length": 42,
+    "physical_exponent": 63,
+    "rise_displacement": 40,
+    "strict_lower_bound_denominator": 9223372036854775808,
+    "strict_lower_bound_numerator": 13054193922062580427794659427,
+    "tail_floor": 1415338543,
+    "tail_floor_mod_12": 7
+  },
+  "scope": "bounded local arithmetic and original-anchor erosion only",
+  "script_sha256": "fb58a1cb5d770670eb5277ec966c5edfc6698073996cc7d1bcffd53a0b513986",
+  "started_at_utc": "2026-09-26T05:24:56.657315+00:00",
+  "status": "passed",
+  "unit_cylinder_packing": {
+    "attained_minimum_span_cases": 224,
+    "half_integer_interval_cases": 520192,
+    "inverse_span_cases": 672,
+    "largest_Q": 128
+  }
+}
