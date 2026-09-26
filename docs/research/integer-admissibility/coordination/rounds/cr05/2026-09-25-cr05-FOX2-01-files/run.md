@@ -2,7 +2,7 @@
 
 Owner: FOX2; parent [FOX2/01](../2026-09-25-cr05-FOX2-01-work.md).  
 Preregistered after analytic partial `307f39a3f4be1e6a210bcb489a8438bdf0e4b0f0`, before research execution.  
-Status: preregistered; execution outcomes pending.  
+Status: completed; original registration retained below and outcomes appended.  
 Authority: explicit CR-05 invocation and coordination AGENTS' bounded-code permission.
 
 ## Domain and predicates
@@ -27,4 +27,22 @@ The infinite-parameter theorem is analytic. This bounded audit checks combinator
 
 ## Outcomes
 
-Pending. No research execution at this publication.
+The initial publication said: Pending. No research execution at this publication.
+
+### Completed single execution
+
+Registration commit: `44dff3560f586bcd3b9eb1d4c9602626df4b828e`. Executed with Python 3.13.5, assertions enabled, in the local mirror `/mnt/data/fox2_cr05/`. Elapsed wall time reported by the checker: 1.533312049 seconds. No failed invocation, domain enlargement, replacement control or repeated run.
+
+* Binary-word audit: 131070 words; all 16 complete polynomials in the short-pair count agree with the independent renewal convolution.
+* Exact constants: F=2952/3125, G=1196095/2768<512. All tested coefficient bounds hold.
+* Cyclic binary audit: 8188 words, 81924 word/horizon pairs, 917496 overlapping windows; exact incidence equality throughout.
+* Mixed-height audit: 3267 candidates, 1353 upward-step-legal cyclic words, 48198 windows, 29151 eligible unit-slab windows; the subset incidence inequality holds throughout.
+* Three fixed geometric controls are legal and have S=0 and no five-gap motif. Their rise counts are 4, 35 and 1824. No global-screen or integer-admission test was performed, and all are explicitly marked `full_R1_survivor=false`.
+
+Zero discrepancies. The implementation also used the Python standard-library `collections.Counter` for integer histograms and `sys` for two stderr checkpoints; these were omitted from the registration's module list. No dependency, mathematical domain or resource expansion resulted. Executed bytes are retained unchanged rather than silently editing that discrepancy away.
+
+[Exact executed code](code/weighted_gap_audit.py), published at `e51fba2d04486092c2fadcbc47ef2c08b9711672`: SHA-256 `532dfcabb4123c3fa8e99bb37f22197b7da822e4d8104d1cdf81ef84bfe1374e`, Git blob `3fbdb86629032764c2bc08efa73a5a675cc6e4c0`.
+
+[Complete output](data/weighted-gap-audit.json), published at `c33c273293dd1e6a5ff4fc90ff19c43bf0b527e1`: Git blob `5f0ac6970e0ee9583a879cdb29719c25b16ca667`. Both GitHub blob SHAs were fetched after publication and match the SHA-1 Git blob hashes of the actual local executed code and output bytes.
+
+The proof's unbounded parameter claims remain analytic. RABT3's separate semantic review of W1–W3 is recorded in its own contribution; the numerical audit does not self-certify that review or any later mixed-height extension.
