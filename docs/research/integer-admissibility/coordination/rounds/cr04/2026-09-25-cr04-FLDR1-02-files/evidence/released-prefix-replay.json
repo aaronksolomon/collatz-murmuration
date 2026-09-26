@@ -1,0 +1,155 @@
+{
+  "status": "completed",
+  "source": "FLDR1 independent list-of-K implementation",
+  "started": "2026-09-25T17:21:04.455290-07:00",
+  "completed": "2026-09-25T17:21:08.194922-07:00",
+  "python": "3.13.5",
+  "elapsed_seconds": 3.74,
+  "code_sha256": "4e9a60d63798a5045299a1e575f2db9a9b531dc07984e5f2fb15acabf01f4544",
+  "motif_word": "101011010110101011010110101011010110101011",
+  "relative_rises": [
+    0,
+    9,
+    16,
+    24,
+    33,
+    40
+  ],
+  "period": 1572864,
+  "endpoint_increment": 1889568,
+  "ceiling": 1073741824,
+  "first_period_inputs": 262144,
+  "first_period_accepted": 2952,
+  "period_pairs_sha256": "d9200e60beaeaca2ee182f1cf35aa2279f37128f4bb2e84dd820b8560954d6ac",
+  "stage_counts": [
+    2015234,
+    21638,
+    418,
+    8,
+    0
+  ],
+  "penultimate": [
+    {
+      "first_rise_state": 415328039,
+      "state_at_rise34": 512664083
+    },
+    {
+      "first_rise_state": 733064327,
+      "state_at_rise34": 904864859
+    },
+    {
+      "first_rise_state": 679682423,
+      "state_at_rise34": 838972403
+    },
+    {
+      "first_rise_state": 767890223,
+      "state_at_rise34": 947852531
+    },
+    {
+      "first_rise_state": 941174599,
+      "state_at_rise34": 1161747731
+    },
+    {
+      "first_rise_state": 19490239,
+      "state_at_rise34": 24057971
+    },
+    {
+      "first_rise_state": 1029382399,
+      "state_at_rise34": 1270627859
+    },
+    {
+      "first_rise_state": 238912439,
+      "state_at_rise34": 294903827
+    }
+  ],
+  "survivors": [],
+  "templates": [
+    {
+      "P": 39366,
+      "Q": 32768,
+      "C": {
+        "1": 120382,
+        "2": 114550,
+        "3": 106774,
+        "4": 101590,
+        "5": 94678,
+        "6": 85462,
+        "7": 79318,
+        "8": 71126
+      },
+      "d": 9,
+      "a_first": 0,
+      "a_last": 0,
+      "a_next": 1
+    },
+    {
+      "P": 4374,
+      "Q": 4096,
+      "C": {
+        "1": 12638,
+        "2": 11342,
+        "3": 10478,
+        "4": 9326,
+        "5": 8558,
+        "6": 7534
+      },
+      "d": 7,
+      "a_first": 1,
+      "a_last": 0,
+      "a_next": 1
+    },
+    {
+      "P": 13122,
+      "Q": 16384,
+      "C": {
+        "1": 46106,
+        "2": 42218,
+        "3": 39626,
+        "4": 36170,
+        "5": 33866,
+        "6": 30794,
+        "7": 26698
+      },
+      "d": 8,
+      "a_first": 1,
+      "a_last": 0,
+      "a_next": 0
+    },
+    {
+      "P": 39366,
+      "Q": 32768,
+      "C": {
+        "1": 120382,
+        "2": 114550,
+        "3": 106774,
+        "4": 101590,
+        "5": 94678,
+        "6": 85462,
+        "7": 79318,
+        "8": 71126
+      },
+      "d": 9,
+      "a_first": 0,
+      "a_last": 0,
+      "a_next": 1
+    },
+    {
+      "P": 4374,
+      "Q": 4096,
+      "C": {
+        "1": 12638,
+        "2": 11342,
+        "3": 10478,
+        "4": 9326,
+        "5": 8558,
+        "6": 7534
+      },
+      "d": 7,
+      "a_first": 1,
+      "a_last": 0,
+      "a_next": 1
+    }
+  ],
+  "no_universal_occurrence_claim": true,
+  "matches_published_claim": true
+}

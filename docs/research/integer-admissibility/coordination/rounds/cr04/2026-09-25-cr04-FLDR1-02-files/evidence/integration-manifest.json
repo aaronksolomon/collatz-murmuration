@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "cutoff": "80af0183e1b98b7a34823ff3cc6d5a71084d4449",
+  "created": "2026-09-25T17:35:56-07:00",
+  "delivery": "archive; not pushed",
+  "proposed_ids": [
+    "RR-R48",
+    "RR-R49",
+    "RR-R50"
+  ],
+  "result_directory": "docs/research/integer-admissibility/descent-completion/relative-response/results",
+  "index_path": "docs/research/theory-result-index.md",
+  "targets": [
+    {
+      "path": "docs/research/integer-admissibility/descent-completion/relative-response/results/RR-rigidity-results.md",
+      "payload": "results/RR-rigidity-results.md",
+      "mode": "create"
+    },
+    {
+      "path": "docs/research/integer-admissibility/descent-completion/relative-response/results/RR-integer-island-results.md",
+      "payload": "results/RR-integer-island-results.md",
+      "mode": "create"
+    },
+    {
+      "path": "docs/research/integer-admissibility/descent-completion/relative-response/results/RR-root-prefix-results.md",
+      "payload": "results/RR-root-prefix-results.md",
+      "mode": "create"
+    },
+    {
+      "path": "docs/research/theory-result-index.md",
+      "payload": "results/theory-index-additions.md",
+      "mode": "append",
+      "before_blob": "91a9d9a32f643633f26f84e17137331c84e55c02"
+    },
+    {
+      "path": "docs/research/integer-admissibility/descent-completion/relative-response/work/relative-response-work.md",
+      "payload": "results/work-addition.md",
+      "mode": "append",
+      "before_blob": "8c218d46ac01649a303c3e3f027db297e72bedbb"
+    }
+  ],
+  "source_blobs": {
+    "docs/research/integer-admissibility/descent-completion/relative-response/results/RR-common-carrier-model.md": "f5fd0afedf3c5a84837bf476d1ce819dbb8cb85a",
+    "docs/research/integer-admissibility/descent-completion/relative-response/results/RR-saturated-carrier-model.md": "4a16c90effedc29441865cf41fdb0c8afed9b9c3",
+    "docs/research/integer-admissibility/descent-completion/relative-response/results/RR-screened-carrier-model.md": "383f78b7adadf4c5651b78cee42c37104fd649df",
+    "docs/research/integer-admissibility/coordination/rounds/cr04/2026-09-25-cr04-RABT2-02-work.md": "6f6cf6cc712d4e83d221929d38274d3b1395bf47",
+    "docs/research/integer-admissibility/coordination/rounds/cr04/2026-09-25-cr04-HAWK2-01-work.md": "3b0011b5eaf5d6ea4710983b8c1c859657528c41",
+    "docs/research/integer-admissibility/coordination/rounds/cr04/2026-09-25-cr04-HAWK2-05-work.md": "4b6de73b786f2ec0774df630453fc57969d1f145",
+    "docs/research/integer-admissibility/coordination/rounds/cr04/2026-09-25-cr04-HAWK2-06-work.md": "5b3e79e49e58ea9c0412a82e4ba930df4095dcad",
+    "docs/research/integer-admissibility/coordination/rounds/cr04/2026-09-25-cr04-BEAR2-02-work.md": "c71f74465cc22a78fab7743d19fe69fb88b3a2b8",
+    "docs/research/integer-admissibility/coordination/rounds/cr04/2026-09-25-cr04-BEAR2-02-files/results/partial-island-rejection.md": "24f49e4b64d01fce5b4c28f1c9f050057966a2dc",
+    "docs/research/integer-admissibility/coordination/rounds/cr04/2026-09-25-cr04-TIGR2-01-files/results/whole-record-prefix.md": "0b478abca512351f10db8f6154b505e32acb0c5a",
+    "docs/research/integer-admissibility/coordination/rounds/cr04/2026-09-25-cr04-FOX2-03-files/results/transported-prefix.md": "bb802c4f37227cc30bb1a371d368d9a6cab60e23",
+    "docs/research/integer-admissibility/coordination/rounds/cr04/2026-09-25-cr04-RAVN2-04-files/code/independent_prefix_audit.py": "39c2dc014390ffb1661872f2d865ea1617824e96",
+    "docs/research/integer-admissibility/coordination/rounds/cr04/2026-09-25-cr04-OTTR2-03-rev.md": "816757c4519b6cb0bbc449ce15ee695ec00644dc"
+  },
+  "assets_sha256": {
+    "README.md": "27338770dbc2daf6e0bc9f0914f13ca4e5e8ecaa820e43dae3e2f0c5e2f74fcd",
+    "code/apply_integration.py": "5183e64fab9eb799fcb88335da15dfc70b271661e040d433d42e689a4a6ef0f1",
+    "code/fixed_checks.py": "b665bcf6d331f09bc0e6d5cc312dd52b38b5ed9cd6864ce7feb931c98a1e0a08",
+    "code/independent_prefix_audit.py": "bdb06a8415b55d8617eca4ec156175ba3597ab9b3814ff7c3b7716931703d234",
+    "code/released_prefix_audit.py": "4e9a60d63798a5045299a1e575f2db9a9b531dc07984e5f2fb15acabf01f4544",
+    "code/test_installer.py": "a932135305c961054de9f1b349286ef42f6c69d2da30cfa1e0b9b7199f1bd977",
+    "evidence/fixed-checks.json": "f3bbef53dbd5c25f7a1b1f8f67638630152a12dfebfcaad5c78b6cf7daedfb86",
+    "evidence/installer-tests.log": "5cc8315a3726e5f421d945b192e9a58fe40f27ba3ccbde5a008dd0b1fe18696f",
+    "evidence/prefix-replay.json": "745c5611f3971918960fb34dfd3941ec979d9456d6f5d9d65d16eed88134c07d",
+    "evidence/prefix-replay.log": "be9bda1de891a4b22b84ea1b6de2405405f5f3887dd277fb1c1794730d9b2713",
+    "evidence/released-prefix-replay.json": "c401d9e13a24ba4278d6f1c2d85af8e7c20367675ee42e5a21fb4ac31909ae91",
+    "evidence/released-prefix-replay.log": "908131544e7d17efc6cede5dd608efca105e958eb9e5d4183740309fb6ac2fdc",
+    "evidence/validation.json": "9b8b32e81902905dad0e45254fe4c59c09c29d01923b63fddb20fa0b9d390445",
+    "results/RR-integer-island-results.md": "cc47a10ad8201e108b38f12f87556820099cc56e4c714d5f34a052777ea8512c",
+    "results/RR-rigidity-results.md": "81eef8521c9039b3b8769271555b9b2defb40c2dc5653a0797bbc148f2dce5a2",
+    "results/RR-root-prefix-results.md": "be670eab38c9074b16a2632a6b4b253ae30adaf6edfe97e968150942c4912468",
+    "results/theory-index-additions.md": "273d7b57a2c2cc39f1de87787241ebc9856d0ee4be45044a9289403e435b965a",
+    "results/work-addition.md": "aff4ef25d49371147964dcea3dc55ace056316ef6d43a1d8183b7ef39f6dcfe5",
+    "run.md": "1fcad78e9a524bd3c79c2d775d8ccb219d6b1a5f16455a8fa2a5424153bb9179"
+  },
+  "review_path": "docs/research/integer-admissibility/coordination/rounds/cr04/2026-09-25-cr04-FLDR1-02-rev.md",
+  "review_sha256": "79c82dd955e720f1f0e51244f1ef9fdbdf626c489a64504c03e08f9ea8cd3101"
+}

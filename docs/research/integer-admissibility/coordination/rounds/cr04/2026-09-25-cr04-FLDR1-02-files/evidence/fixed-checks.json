@@ -1,0 +1,13 @@
+{
+  "inequalities": {
+    "2^19 < 3^12": true,
+    "100*2^65 > 101*3^41": true,
+    "3^5 < 2^8": true
+  },
+  "interval_lists": 3616,
+  "max_height": 4,
+  "max_corridors": 3,
+  "discrepancies": 0,
+  "analytic_proof_still_required": true,
+  "source_sha256": "b665bcf6d331f09bc0e6d5cc312dd52b38b5ed9cd6864ce7feb931c98a1e0a08"
+}

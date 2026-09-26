@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "markdown_references_checked": 44,
+  "utf8_control_and_fence_checks": "passed",
+  "canonical_links": "validated at proposed final locations against retrieved source inventory and packaged paths",
+  "python_compile": "all five code files passed",
+  "installer_tests": "nine synthetic-checkout tests passed",
+  "real_checkout_apply": "not performed; installer preflights source and preimage hashes in Codex checkout",
+  "remote_publication": "not performed; write actions unavailable in current connection",
+  "selected_source_mathematics": "accepted in review scope; peripheral unreviewed claims not implied accepted",
+  "final_new_canonical_assembly": "Codex focused final restatement check pending"
+}
