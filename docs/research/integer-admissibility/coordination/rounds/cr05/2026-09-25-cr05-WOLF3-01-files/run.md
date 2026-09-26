@@ -2,7 +2,7 @@
 
 Created: 2026-09-25 22:24 -07:00 (America/Los_Angeles).  
 Owner: WOLF3; parent: [WOLF3/01](../2026-09-25-cr05-WOLF3-01-work.md).  
-Status: preregistered; no mathematical execution yet. This is a finite audit, not a new carrier or a survivor search.
+Status: attempt 1 timed out without a completed checkpoint; attempt 2 preregistered below. This is a finite audit, not a new carrier or a survivor search.
 
 ## Question and source pins
 
@@ -33,3 +33,20 @@ Stop on the first assertion failure, or after all four declared finite domains f
 - `outcomes/capacity-audit.json`: counts and terminal result; append hashes and execution details here after the run.
 
 Passing is finite supporting evidence for interfaces only. The unbounded claims still require their written proofs and an independent review. This run does not estimate how often a useful histogram/root-scale regime occurs.
+
+## Attempt 1 — terminal outcome, 2026-09-25 22:26 -07:00
+
+Preregistration commit `deb4e9ac08f7a1499d202f0deb99959b02a04501`; code was published before execution at commit `0792505146efe5e91b46831d44f39c0c3b99640c`. Intended script bytes have SHA-256 `dd3ed0a5aeb3e6ceef5eaaffd66e5bec19f124005d2c1ecc59adf1e4b62e0135` and Git blob SHA `10c77ee48361489fc1c9d25069ada754618663e0`.
+
+Executed under `ulimit -v 262144; timeout 30s python ...`. Terminal exit code: **124 (timeout)**. Standard output and checkpoint output were both zero bytes. No completed section or mathematical test count is claimed; this outcome supplies no passing evidence and does not falsify a mathematical claim. The cause is not established.
+
+## Attempt 2 — preregistration, 2026-09-25 22:26 -07:00
+
+Retry exactly the unchanged script and the four unchanged domains, once, using isolated standard-library startup (`-S`, which skips site initialization). No packages, larger domain, longer deadline or increased memory limit. This separates an optional environment-initialization dependency from the same bounded test; it is not a continued survivor search.
+
+```text
+ulimit -v 262144
+timeout 30s python -S code/check_capacity_interfaces.py > outcomes/capacity-audit.json 2> outcomes/checkpoints.jsonl
+```
+
+The same first-failure/all-domains stop rules apply. Preserve attempt 1's terminal outcome above. After this attempt, stop execution and append its actual outcome, even if startup or a section fails again.
