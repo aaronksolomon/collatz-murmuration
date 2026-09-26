@@ -39,3 +39,13 @@ Row remains (65,41). Use H=1, g=1, exactly three rises at 1,p,q. Let p range ove
 Use at most 10000 source-subfamily/histogram groups, 200000 profile instances, 100000 root/record checks and 20000 full-tuple checks, wall-clock 40 seconds. Stop at the first all-gate candidate for independent-implementation verification. Command: `python code/fixed_island_rank_one.py --output data/fixed-island-rank-one.json`. Same standard-library environment, exact arithmetic, no new dependencies or external jobs. The fixed head source determines all initial original states from the ONE cyclic root; only the last rise-state coordinate remains free before periodic hull membership. Retain the complete R1 support/tuple ledger. If a candidate is reached, independently enumerate the entire three-rise deterministic carrier at its histogram for the separate realization check, rather than only the fixed-island subfamily.
 
 A failed attempt will be exported with the precise first existing gate and any verified analytic implication. No result from this phase has been used at preregistration.
+
+### Phase 2 completed
+
+All four fixed K0 cases completed: 27380 profile instances, 4640 source-subfamily/histogram groups and 1819 root/record checks. None reached a complete tuple: every root was rejected by G25 or an initial original-anchor integer/unit requirement. This fixed-prefix choice is not a forced row structure and supplies no whole-row exclusion.
+
+## Phase 3 — registered whole-H1 root-forced return graph
+
+The full [phase-three domain, limits, proof obligation and evidence plan](results/phase3-preregistration.md) was published at `5edf853b45b65bd207b9388c95c9a100a3f37703` and is incorporated here BEFORE execution. It retains the single row (65,41), now tests both H=1 terminal strata and all rise placements through an increasing-time graph, and initially forgets global coupling only as a stated outer relaxation. The first rise is root-forced by its fixed initial corridor; this removes the unforced initial-island choice that blocked phase 2.
+
+Command: `python code/height_one_return.py --output data/height-one-return.json`. Limits: 200 root/terminal pairs; 200000 graph states; 2000000 local transitions; 10000 retained closed traces; 200000 whole-profile combinations; 2000 LP discovery calls; 40 seconds per block with completed-root checkpoints. No dependency installation, external jobs or root/row expansion. Positive local returns remain partial until one periodic common source passes ALL frozen gates; exact certificates rather than floating-point LP success control admission. A negative conclusion requires complete outer-graph coverage. Not executed at this entry.
