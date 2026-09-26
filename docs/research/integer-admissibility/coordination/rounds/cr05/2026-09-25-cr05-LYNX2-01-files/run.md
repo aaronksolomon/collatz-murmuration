@@ -23,3 +23,19 @@ The original R1 entropy predicates use real expressions; here rational R/N and i
 ## Outcomes
 
 Not executed at preregistration. Append checkpoints, exact code/output hashes, outcomes and any first-failure theorem after execution. All outputs remain candidate evidence until reviewed.
+
+### Phase 1 completed; domain error disclosed
+
+Initial invocation stopped at its first assertion: the listed row (19,12) has negative D. No search ran before that failure. Preserve the initial source and failure receipt. Revised code records listed non-core rows as inapplicable and does not replace them or expand the domain. The rows (19,12), (84,53), (103,65) were inapplicable. At (27,17) and (46,29), 6670 profile instances, 1901 nonempty screened record groups and 231 root/record checks produced no second-rise tuple. At (65,41), the inherited G1 and full-height G17 screens already reject EVERY H=1, R=2 record: b=12, ell_H=13, chi=4 give 65<=64. This is an imported gate, not a new exclusion mechanism. HAWK2's earlier rank-one search need not have had only two TOTAL rises; do not equate the two hypotheses.
+
+The completed revised run took approximately 0.022 seconds. Exact outputs and executed code are local pending publication. Code SHA256: `32dc4d2bada725a57533021da9b2c53f5dc6055614c5ed5f05b1540fbcd79a2c`.
+
+## Phase 2 — fixed-island rank-one construction (preregistered, not yet executed)
+
+The first failure changes the scientific choice: maintain two VARYING corridors, but include a fixed initial short island to pass the total-rise screen. This is a new declared bounded discriminator, not an automatic extension of the preceding census.
+
+Row remains (65,41). Use H=1, g=1, exactly three rises at 1,p,q. Let p range over mechanically permitted indices 3 through 6, let q range over mechanically permitted p+2 through u-3, and let the first high island have fixed length K0 in [1,p-2]. The two remaining plateau lengths K1,K2 range over all legal values, grouped by the SAME total high-count histogram K0+K1+K2. All outside heights are zero. Original anchors are {0,1,2,p,p+1,q,q+1,u-1}. This searches declared source subfamilies of complete three-rise records; a negative result is NOT whole-record rejection unless separately proved. Every positive atom is a genuine full legal profile in that record.
+
+Use at most 10000 source-subfamily/histogram groups, 200000 profile instances, 100000 root/record checks and 20000 full-tuple checks, wall-clock 40 seconds. Stop at the first all-gate candidate for independent-implementation verification. Command: `python code/fixed_island_rank_one.py --output data/fixed-island-rank-one.json`. Same standard-library environment, exact arithmetic, no new dependencies or external jobs. The fixed head source determines all initial original states from the ONE cyclic root; only the last rise-state coordinate remains free before periodic hull membership. Retain the complete R1 support/tuple ledger. If a candidate is reached, independently enumerate the entire three-rise deterministic carrier at its histogram for the separate realization check, rather than only the fixed-island subfamily.
+
+A failed attempt will be exported with the precise first existing gate and any verified analytic implication. No result from this phase has been used at preregistration.
