@@ -19,3 +19,20 @@ Intended evidence: exact code, terminal counts, rational comparisons, SHA-256 of
 ## Outcome
 
 Pending execution at this preregistration.
+
+### Appended 2026-09-25T22:28:10-07:00 — PASS
+
+Executed the declared command once, within the 45-second bound, with no limit changes or new dependencies. Every assertion passed.
+
+- 262142 binary words, through q=16, agreed with both rational generating-function coefficient lists.
+- 4094 binary cycle profiles, 36868 cyclic horizons and 376824 cyclic windows agreed with both exact directed-pair incidence formulas.
+- 26 core rows and 26598 candidate binary bridges gave 17184 legal bridges (17158 positive-rise); all auxiliary-anchor/rank inequalities held. The largest observed auxiliary split loss was one, but the analytic claim retains the safe bound three.
+- All rational convergence/constants passed. The exceptional-language values are F=20129676523/20284203008 and G=23992128848533/9889695040.
+
+Artifacts: [exact checker](code/check_renewal.py), [terminal JSON](outcomes/verification.json).
+
+Source SHA-256: `e4894e43f701c57b0963bd53d0ec4c128fbbda0ffba77669b9a9da9fe6f223be`; Git blob `078c2b5d8aed0b82f1dbf466516a53a07bbad4c1`, matched against the published GitHub file.
+Output SHA-256: `c2dd103149091c21d160c5357b58d8cf584fa852b945e16c939b4f2e0460ab91`.
+Enumeration-summary SHA-256: `aa9e9d96eaf5baae594ec784a262fb434504db0e19841b3d6da8608649fc621a`.
+
+The finite checks do not certify full R1 admission, absence of genuine cycles, arbitrary-row coverage, or independent acceptance of RABT3's own FC1–FC3 proofs.
