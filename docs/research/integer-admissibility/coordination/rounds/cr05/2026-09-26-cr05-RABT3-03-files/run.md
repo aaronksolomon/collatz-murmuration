@@ -22,3 +22,31 @@ Checkpoints: final counters and digest; this is a compact finite run, not a back
 ## Outcome
 
 Pending at preregistration.
+
+### Completed execution — 2026-09-26, America/Los_Angeles
+
+One execution completed on the preregistered domain. No assertion failure, rerun or expansion occurred. Elapsed Python time was 1.768654 seconds; exit status zero.
+
+| Counter | Result |
+|---|---:|
+| Rows | 4 |
+| Mechanical phase/distance contexts | 3123 |
+| Small-entrance/context pairs | 530910 |
+| Nonempty small transitions | 32496 |
+| Nonempty low-predecessor transitions | 28445 |
+| Strictly mixed low transitions (no individual plateau attains the endpoint) | 26632 |
+| Fixed-high nonempty exact fixtures | 2976 |
+| Literal Fraction/base-normalization comparisons | 11610 |
+| Strict width checks | 2856 |
+
+Every tested pair had at most one endpoint. High fixtures attained 46-bit states, and all passed the stronger high-branch residue table. These are finite tests, not the proof of the root-uniform statement. The theorem rests on the width/separation argument in QB1.
+
+Artifacts: [executed checker](code/check_endpoint_rigidity.py), [terminal JSON](outcomes/endpoint-rigidity.json). The JSON has only presentation reformatting on publication; its fields, counters, examples and digest are unchanged.
+
+Executed checker SHA-256: `15b539966796acbb236ca1ec48a6c7d0da153116326066a64577a7c6726282f2`.  
+Executed AND published checker Git blob: `af86dbfe324004f90aaf252c9324f059caf7e968`; repository fetch verified this against the local bytes.  
+Transition digest: `dd4a9b7f814fd3b5bd1c4af184a92a2650901c6ecf1e33d03f4a1d3cbb2808fa`.
+
+The examples include a genuinely fractional LOCAL interval at `(65,41), p=1, d=7, r=31, s=35`, with permitted plateau lengths 2,3,4,5 and no deterministic plateau attaining 35. Thus endpoint uniqueness does not silently imply source rigidity. This is not a periodic root in that row's height-one window, a shared-histogram global source, or an R1 escape.
+
+No further execution is running. The analytic claims still need independent semantic review.
