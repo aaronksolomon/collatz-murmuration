@@ -1,0 +1,37 @@
+{
+  "elapsed_seconds": 0.639158,
+  "python": "3.13.5",
+  "results": {
+    "composition_cylinder": {
+      "exact_valuation_steps": 20232,
+      "representatives": 4755,
+      "words": 1585,
+      "words_by_length": {
+        "1": 12,
+        "2": 66,
+        "3": 220,
+        "4": 495,
+        "5": 792
+      }
+    },
+    "exceptional_link_shields": {
+      "first_exception_charges": 448405,
+      "instances": 10956,
+      "scale_cutoff_tests": 146557,
+      "selected_windows": 609741
+    },
+    "histogram_translation": {
+      "profiles": 360,
+      "tests": 319140
+    },
+    "mechanical_unequal_height": {
+      "equal_total_pairs": 71736,
+      "increments": 5760,
+      "rows": 39,
+      "seam_crossings": 2880
+    }
+  },
+  "scope": "interface checks only; no R1 admission or independent semantic review",
+  "script_sha256": "dd3ed0a5aeb3e6ceef5eaaffd66e5bec19f124005d2c1ecc59adf1e4b62e0135",
+  "status": "passed_all_preregistered_finite_domains"
+}
