@@ -1,0 +1,47 @@
+{
+  "checker_sha256": "15b539966796acbb236ca1ec48a6c7d0da153116326066a64577a7c6726282f2",
+  "counters": {
+    "literal_fraction_base_comparisons": 11610,
+    "mechanical_contexts": 3123,
+    "nonempty_high_fixtures": 2976,
+    "nonempty_low_transitions": 28445,
+    "nonempty_small_transitions": 32496,
+    "residue_separation_checks": 3,
+    "rows": 4,
+    "small_entrance_context_pairs": 530910,
+    "strict_width_checks": 2856,
+    "strictly_mixed_low_transitions": 26632
+  },
+  "elapsed_seconds": 1.768654,
+  "examples": {
+    "high": [
+      [7, 4, 2, 3, 107, 91, 19],
+      [7, 4, 3, 3, 55, 47, 11],
+      [65, 41, 1, 4, 71, 91, 19],
+      [65, 41, 3, 27, 58530151483463, 50741547960143, 11],
+      [65, 41, 5, 27, 25347742129147, 21974719701367, 19],
+      [65, 41, 8, 27, 17034923894855, 14768087659103, 11]
+    ],
+    "low": [
+      [7, 4, 2, 3, 83, 71, [1]],
+      [7, 4, 2, 3, 211, 179, [1]],
+      [7, 4, 2, 3, 467, 395, [1]]
+    ],
+    "mixed_low": [
+      [65, 41, 1, 7, 31, 35, [2, 3, 4, 5]],
+      [65, 41, 1, 7, 143, 155, [2, 3, 4, 5]],
+      [65, 41, 1, 7, 503, 539, [2, 3, 4, 5]]
+    ]
+  },
+  "limits": {
+    "max_distance": 27,
+    "max_small_entrance": 1023,
+    "rows": [[5, 3], [7, 4], [65, 41], [485, 306]]
+  },
+  "maximum_fixture_state_bit_length": 46,
+  "maximum_width_exact": "757766745101/137438953472",
+  "python": "3.13.5",
+  "scope": "Finite exact local tests of QB1; not independent review, periodic admission, or row exclusion.",
+  "status": "PASS",
+  "transition_digest_sha256": "dd4a9b7f814fd3b5bd1c4af184a92a2650901c6ecf1e33d03f4a1d3cbb2808fa"
+}
