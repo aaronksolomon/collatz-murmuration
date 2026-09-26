@@ -14,3 +14,11 @@ Owner: [OTTR3/04](../2026-09-26-cr05-OTTR3-04-work.md). Recorded before executio
 One bounded local standard-library CPython run, wall limit 45 seconds, command from this artifact directory: `python3 code/collar_audit.py --output results/audit.json`. No dependency installation, external job, network or paid call. Checkpoints after each of the four blocks; exact counters and small controls in JSON. On failure or timeout retain completed checkpoints and report the failed predicate before any revision; no silent resource expansion.
 
 Planned deliverables: [checker](code/collar_audit.py), [JSON](results/audit.json), [terminal](evidence/terminal.txt). Append actual environment, outcome and hashes after execution. Author-run evidence is not independent review. The mathematical claims use the same original ports and mean source, not separate atom roots.
+
+## First execution outcome
+
+Completed under CPython 3.13.5 on Linux, exit 0, 1.086075 seconds, all assertions passed. Counters: 248 rows, 16,554 phases, 148,900 width tests (28,072 across the seam); 32,766 burst tests and 3,114 valuation identities; 179,366 local prospective-collar cases; 22 exact short-reset table rows. Of 9,705 nonempty local cases before the prospective collar, 8,869 became empty and 836 retained one endpoint. The old local endpoint count was already at most one throughout. No multi-endpoint example was found; the empty examples list is preserved rather than relabeled as such a discovery.
+
+## Supplement registered before execution
+
+Run one fixed, bounded check (no search or row expansion), `python3 code/reset_control.py --audit results/audit.json --output results/reset-control.json`, wall limit 10 seconds, standard-library CPython only. Verify the displayed binary valuations and bounds of ALL 22 already enumerated table rows. Verify by exact odd recurrence the SINGLE analytic control r=75643 with exponents (1,2,1,2,2), its states (75643,113465,85099,127649,95737,71803), its original-rise valuations (7,1),(4,3),(7,1), and its non-return. This is an open local control, not an R1 witness or a state admissible in the root-bounded (65,41) graph. Preserve terminal output in evidence/reset-control.txt. This extra fixed predicate tests whether the valuation ledger alone rejects the rapid/short-reset arrangement; it does not enlarge any enumeration domain.
