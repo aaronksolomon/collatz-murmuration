@@ -1,0 +1,64 @@
+{
+  "binary_cycle_profiles": 4094,
+  "binary_words": 262142,
+  "core_rows": 26,
+  "cyclic_horizons": 36868,
+  "cyclic_windows": 376824,
+  "density_constants_decimal_only": {
+    "FOX_short_density": 0.018505218731457326,
+    "RABT_exception_density": 0.0005693365077556878
+  },
+  "enumeration_summary_sha256": "aa9e9d96eaf5baae594ec784a262fb434504db0e19841b3d6da8608649fc621a",
+  "geometric_candidate_bridges": 26598,
+  "legal_bridges": 17184,
+  "limits": {
+    "cycle_u_max": 11,
+    "q_max": 16,
+    "row_u_max": 14
+  },
+  "maximum_auxiliary_link_split_loss_observed": 1,
+  "positive_rise_legal_bridges": 17158,
+  "python": "3.13.5",
+  "rank_examples": [
+    {
+      "L": "001000001000",
+      "long_links": 2,
+      "n": 23,
+      "rank": 0,
+      "residual": 1,
+      "u": 12
+    },
+    {
+      "L": "001100001000",
+      "long_links": 2,
+      "n": 23,
+      "rank": 0,
+      "residual": 1,
+      "u": 12
+    },
+    {
+      "L": "001110001000",
+      "long_links": 2,
+      "n": 23,
+      "rank": 0,
+      "residual": 1,
+      "u": 12
+    },
+    {
+      "L": "001111001000",
+      "long_links": 2,
+      "n": 23,
+      "rank": 0,
+      "residual": 1,
+      "u": 12
+    }
+  ],
+  "rational_constants": {
+    "FC_F": "20129676523/20284203008",
+    "FC_G": "23992128848533/9889695040",
+    "FOX_F": "2952/3125",
+    "FOX_G": "1196095/2768"
+  },
+  "scope": "Exact finite language/incidence/geometry checks, not R1 admission or cycle exclusion.",
+  "status": "PASS"
+}
