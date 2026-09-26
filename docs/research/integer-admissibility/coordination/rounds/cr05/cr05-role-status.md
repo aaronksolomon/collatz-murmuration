@@ -1,0 +1,35 @@
+# CR-05 role status
+
+Round: [unavoidable structure and escape incompatibility](cr05-direct.md).  
+Status: **preparation; not launched**. Initial allocation approved for drafting; no
+worker invocation or execution is asserted by this board. Six continuing and six fresh
+instances are planned. The [direction's team table](cr05-direct.md#team) fixes only the
+starting remits; live roles and targets may move after launch.
+
+The [coordination contract](../../AGENTS.md) governs updates. Initial roles and target
+prompts below are planning assignments, not agent reports; `—` means not yet reported,
+NOT parked, failed or working. At authorized invocation each agent replaces only its
+own row with its chosen precise target/object revision, next discriminator, actual
+state and timestamped owned-contribution link. Do not alter other rows or infer that a
+quiet agent is running. Owned contributions control if this board is stale.
+
+| Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
+|---|---|---|---|---|---|---|
+| `HAWK2` | A; generalize/force | Initial: unavoidable rigidity / constrained residual core; unchanged R1 baseline | Propose the missing forcing implication beyond RR-R48 and its exact adverse alternative | — | Offers continuing structural context; coordinate with RABT3/COBR3 and B | Planned; not invoked |
+| `RABT3` | A; independent/blue-sky | Initial: alternative invariant or zero-selection argument; fresh instance | Formulate an independent route to useful structure or a precise obstruction | — | Fresh attack; compare with HAWK2 after first substantive block | Planned; not invoked |
+| `COBR3` | A; adversary/falsify | Initial: hardest structural-avoidance class; fresh instance | Test A's strongest proposed implication under its literal hypotheses | — | Feed adverse families and first missing conditions to A and LYNX2 | Planned; not invoked |
+| `BEAR2` | B; generalize/force | Initial: joint integer-capacity deficit and modulus threshold; unchanged R1 | Identify a forcing step beyond the special greedy island | — | Offers RR-R49 context; needs usable regions from A | Planned; not invoked |
+| `WOLF3` | B; coverage/scale | Initial: fragmented good regions and original starts; fresh instance | Force enough useful starts or derive an exact fragmentation/scale alternative | — | Coordinate with BEAR2; export escape law to A/C | Planned; not invoked |
+| `OTTR3` | B; adversary/represent | Initial: avoidance of every useful capacity scale; fresh instance | Determine whether height/context diversity prevents joint threshold and deficit | — | Challenge B's hypotheses; preserve exact controls | Planned; not invoked |
+| `TIGR2` | C; root arithmetic | Initial: decoder composition or scale transfer; unchanged R1 | Identify the part of the finite test that can yield an unbounded implication | — | Offers certificate context; no default census extension | Planned; not invoked |
+| `FOX2` | C; coverage/globalize | Initial: actual motif occurrence plus same-source state cover | Derive an occurrence theorem or an exportable motif-avoidance restriction | — | Coordinate with TIGR2/IBEX3; exchange residual constraints with A/B | Planned; not invoked |
+| `IBEX3` | C; independent/adversary | Initial: large-state and motif-avoiding alternatives; fresh instance | Challenge fixed-motif/finite-ceiling assumptions through another arithmetic representation | — | Fresh attack; no inherited IBEX2 pending task | Planned; not invoked |
+| `LYNX2` | mobile; global adversary | Initial: complete periodic R1 escape at one root/tuple/source | Supply a full all-gate witness or isolate a failure that generalizes | — | Needs exact joint residual class; partial witnesses remain partial | Planned; not invoked |
+| `RAVN2` | mobile; review/audit | Initial: highest-impact new forcing/transfer claim | Audit the vulnerable new implication and its coverage quantifiers | — | Reuse unchanged reviews; route coauthored claims to another reviewer | Planned; not invoked |
+| `ORCA3` | mobile; synthesize/map | Initial: cross-front residual-class synthesis; fresh instance | Map forced/rejected/remaining classes and identify the first useful cross-front implication | — | Link an owned synthesis once substantive; not a dispatcher or shared theorem registry | Planned; not invoked |
+
+After invocation use `working`, `awaiting-resume`, `returned` or `parked` as defined in
+AGENTS; roles and front labels do not grant additional permissions. Each row should
+link the exact owned section needed by a collaborator. Current requests and their
+accepted/declined/deferred dispositions belong in owned contributions, not a new queue.
+A completed contribution does not end the agent's participation or close the round.
