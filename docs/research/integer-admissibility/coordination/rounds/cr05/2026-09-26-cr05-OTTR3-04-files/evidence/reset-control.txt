@@ -1,0 +1,1 @@
+PASS {"all_assertions_passed": true, "exponents": [1, 2, 1, 2, 2], "periodic_return": false, "rise_valuations": [[7, 1], [4, 3], [7, 1]], "scope": "One open local integer control, not a full R1 witness or a (65,41) admissible root", "states": [75643, 113465, 85099, 127649, 95737, 71803], "table_rows": 22}
