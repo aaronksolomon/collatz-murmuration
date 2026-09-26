@@ -1,6 +1,6 @@
 # LYNX2/01 bounded research run
 
-Owner: [LYNX2/01](../2026-09-25-cr05-LYNX2-01-work.md). Status: preregistered before research execution. Date: 2026-09-25 (America/Los_Angeles).
+Owner: [LYNX2/01](../2026-09-25-cr05-LYNX2-01-work.md). Status: completed; original preregistrations and historical entries below preserved. Date: 2026-09-25 (America/Los_Angeles).
 
 ## Domain / discriminator
 
@@ -49,3 +49,13 @@ All four fixed K0 cases completed: 27380 profile instances, 4640 source-subfamil
 The full [phase-three domain, limits, proof obligation and evidence plan](results/phase3-preregistration.md) was published at `5edf853b45b65bd207b9388c95c9a100a3f37703` and is incorporated here BEFORE execution. It retains the single row (65,41), now tests both H=1 terminal strata and all rise placements through an increasing-time graph, and initially forgets global coupling only as a stated outer relaxation. The first rise is root-forced by its fixed initial corridor; this removes the unforced initial-island choice that blocked phase 2.
 
 Command: `python code/height_one_return.py --output data/height-one-return.json`. Limits: 200 root/terminal pairs; 200000 graph states; 2000000 local transitions; 10000 retained closed traces; 200000 whole-profile combinations; 2000 LP discovery calls; 40 seconds per block with completed-root checkpoints. No dependency installation, external jobs or root/row expansion. Positive local returns remain partial until one periodic common source passes ALL frozen gates; exact certificates rather than floating-point LP success control admission. A negative conclusion requires complete outer-graph coverage. Not executed at this entry.
+
+### Phase 3 and verification completed
+
+The [complete execution/publication receipt](results/completed-run-receipt.md), commit `d66cd8a6e5b09067ef8f17ed1256f75b4a48b894`, is incorporated here. It contains the exact code/output links, Git/SHA-256 verification, replay commands, historical error disposition, and the distinction between public and local preregistrations.
+
+All 72 root/terminal pairs on the fixed height-one row were exhausted. Twenty pairs entered the graph; 73 states and 286 first-filtered transition candidates produced ZERO terminal returns. A standalone sequential-Fraction implementation with explicit first-rise enumeration obtained identical rootwise state/edge counts and zero returns, considering 569 broader raw endpoint candidates. The g=2 reverse-collar audit checked all 36 root pairs, 24 with unit terminals, against independently enumerated constant-high tails. No LP or full positive-witness branch was reached.
+
+Before verification the LOCAL matching run appendix registered the correction from `p>=U-g-1` to `p>=U-3+g` and the second program's exact methods and original resource limits. It separately registered the reverse-collar check before execution. Those local preregistrations were not public at execution and are not claimed to have been. The correct maxima are p<=u-3 for g=1 and p<=u-2 for g=2. Original and corrected fixed-domain root reports/counts agree exactly; initial rises were only one and three. Preserve that no-effect evidence without accepting the wrong general boundary.
+
+The retired phase-one/two codes/outputs and initial graph versions remain in the maintainer's downloadable archive, explicitly local-only historical artifacts. They are not premises of LA1–LA4. Every promotion-critical current checker and complete output is published as a plain repository file and linked in the receipt. The JSON publication is losslessly compacted; code blobs match executed bytes. Nothing in this run constitutes external independent mathematical review, full R1 nonemptiness, arbitrary-height row exclusion or automatic canonical promotion.
