@@ -34,3 +34,17 @@ Deliver the literal executed source, compact rootwise reachable-node/return cert
 ## Outcomes
 
 Not executed at this publication.
+
+### Completed outcome — 2026-09-26
+
+The [completed run/publication receipt](results/completed-run-receipt.md), committed at `6fd2ac425986346286ae19241dce60991757f842`, supplies the literal chronology, exact counters, commands, source/output hashes, archive-only boundaries and publication correction. It is part of this append-only run record.
+
+On the unchanged (65,41), H<=2 domain: 162 root/terminal pairs, 54 first-rise entries, 281 reached states, 1437 candidate transitions, 330 edges and eight local returns. Complete-profile lifting examined1068 profile combinations from those eight paths and found two candidate paths. Detailed standalone verification was performed on the principal rises{1,3,11}, root383, histogram(2,25,14) witness. Its three-atom certificate passes118 checks; the five-atom interior source-family member passes156. Neither count is an independent semantic review.
+
+The eight-path discovery loop completed before the first candidate's detailed verification, rather than stopping the discovery loop at its first provisional candidate. This changed no fixed numerical domain or limit. No new row, H bound, external job, dependency or LP call was used. Negative-graph completeness/local-panel verification was not executed because the positive theorem has a direct standalone certificate and does not require trusting search completeness.
+
+Executed commands, from the matching files directory, were the registered multilevel command, then `python code/common_source_lift.py --input data/multilevel-return.json --output data/common-source-lift.json`, then `python code/verify_periodic_witness.py --candidate data/candidate.json --output data/witness-verification.json`, and the same verifier with `data/interior-candidate.json`. Both exact inputs were losslessly compacted and replayed before publishing final digests. The receipt preserves original and replay timestamps.
+
+**Delivered principal evidence:** [CW1–CW3 proof](results/periodic-r1-witness.md), [primary input](data/candidate.json), [standalone checker](code/verify_periodic_witness.py), [complete primary output](data/witness-verification.json), [fiber identities](data/fiber-certificate.json), and [corrected interior input](data/interior-candidate.json). The discovery code/outputs and full interior output remain explicitly in the downloadable local research archive. No absent repository artifact is a theorem premise.
+
+One separately published interior JSON initially mistranscribed two profiles; its rejected blob and exact-byte replacement are identified in the receipt. Actual executed inputs, the primary three-atom certificate and mathematical claims were unchanged. Concurrency-rejected commits/row writes were not force-published. The new mathematical payload remains author-proved pending independent semantic audit.
