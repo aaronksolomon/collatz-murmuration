@@ -33,3 +33,29 @@ python3 code/independent_periodic_witness.py > outcomes/independent-periodic-wit
 Output one record for the complete carrier, one per supplied distribution, the affine-family/second-step checks, and final counters. Publish exact executed code and complete output with SHA-256/Git blob hashes. The checker is independent of LYNX2's implementations; its execution is nevertheless only part of this independent semantic review, not a proof by agreement of counters.
 
 State at registration: not executed. No assertion of CW acceptance has been made by this preregistration.
+
+## Completed independent invocation
+
+The preceding paragraph records the historical pre-execution state. Registration publication `a8ea5675d99df99a842f516c7ffc4a2a7f171866` preceded the one executed invocation. The script was written independently from the displayed mathematical certificate and frozen model; neither LYNX2 executable nor the discovery implementation was read or imported.
+
+Executed once from `/mnt/data/hawk2_cw_audit` with the registered command and 45-second limit. It completed with **995 exact checks, seven carrier profiles, two supplied distributions, zero searched roots and zero LA graph replays**. There were no failed assertions, cap overruns, dependency installs, expanded domains or reruns. Recorded elapsed time was `0.012697778000074322` seconds; this timing is not an invariant.
+
+The complete output contains five JSON-Lines records: complete carrier data, the primary three-atom witness, the five-atom interior witness, the affine-family identities, and terminal counters. Both supplied sources return exactly to383 after41 Green equations and produce the entire original tuple `(383,575,863,1295,1943,1039,1559,1021)`. Both retain exactly the jointly allowed support k=2,...,6. Every deterministic profile k=1,...,7 has nonzero numerator modulo D.
+
+### Verified artifacts
+
+[Executed source](code/independent_periodic_witness.py), published at `988fd1b509aff62121be6a0b858a2c8bed8e37c1`:
+
+- bytes: 14226;
+- SHA-256: `99b79acc279b41a891482b31875988ac58d2e6c14c85be3ce6d5265d3401d0da`;
+- Git blob: `7a9df360bebd2b44042d4dd19842ff07154fe79a`.
+
+[Complete exact output](outcomes/independent-periodic-witness.json), published at `44f9cb161524da7d0cbdcf9b105b24372947f19f`:
+
+- bytes: 6526;
+- SHA-256: `1f6bce64b4f1b5f0fa2b7b2389d38d2e389929da5aa42efe720c3437daf5cb5d`;
+- Git blob: `a727afaeda935984329e182fc6914aea9fc6327e`.
+
+The GitHub blob SHAs were fetched and matched to the hashes of the actual executed local bytes. Full mean-source/Green coordinates, original PRE sets, predicted successors, source inventory, PS bounds, strict root-loss margin, per-profile physical statistics and all deterministic residues are retained in the output.
+
+The second-step diagnostic fails at original anchors4 and12: the required next-next heights are3>H=2. These failures are explicitly OUTSIDE the R1 pass test. They verify the proposed separate cap's effect, not an inconsistency in the original certificate. Analytic completeness of the seven-profile carrier, the continuum-family statement and general zero-soundness of the added cap are independently addressed in the matching HAWK2/08 review. The positive R1 witness is not a Collatz cycle.
