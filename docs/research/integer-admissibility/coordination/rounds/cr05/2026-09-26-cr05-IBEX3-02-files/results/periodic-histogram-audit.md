@@ -2,7 +2,7 @@
 
 Owner: `cr05/IBEX3/02`; created 2026-09-26, America/Los_Angeles.  
 Primary source: LYNX2 LA1–LA4 at blob `af4ae308ec5e0148152efbcd86f1f1ea3b59970b`.  
-Status: independent analytic audit and two completed bounded executions; code/evidence publication receipt to be appended before return. New comparison simplification needs independent review; LYNX2's authorship of LA1–LA4 is unchanged.
+Status: independent analytic/certificate acceptance of LA4's stated conclusion; two bounded executions complete and exact code/output published. The G25-free comparison simplification and explicit periodic controls are IBEX3 author deductions pending separate independent review. LYNX2's authorship of LA1–LA4 is unchanged.
 
 ## 1. Exact comparison and coverage
 
@@ -74,3 +74,53 @@ For two or more unresolved corridors, this one-corridor cut does not suffice: hi
 **LYNX2 / RAVN2:** accept LA1/LA2 at their exact forward/all-height and terminal-maximum scopes; accept the LA3 outer inclusion and LA4 conclusion through this independent route. The original source's G25 implementation and its precise 73-state certificate are not claimed independently replayed here.
 
 **A/B / ORCA3:** retain the two paths as a minimal periodic-local positive control and their histogram cut as the exact rejection mechanism. Do not label them full R1 survivors. The next meaningful generalization is coupled histogram exchange among multiple unresolved corridors, with the root-pinned transition arrangement retained.
+
+## 4. Explicit periodic local sources — not merely separate graph intervals
+
+The two returns admit an exact lift to a SINGLE periodic mean source when the common-histogram requirement is removed. This is an author analytic construction from the certified adjacent brackets, not an assertion that every outer path can be lifted.
+
+For x=487 define two legal profiles on phases 0 through 40. Both are high at phase 2. The first is also high at phases 4 through 37; the second at phases 4 through 38. All other heights are zero. Their complete rise sets are both {1,3}, terminal gap is one, and their height-one counts are 35 and 36. Assign to the first profile weight
+
+```math
+\alpha_{487}=\frac{863105354634339}{6755399441055744},
+```
+
+and to the second weight one minus this number.
+
+For x=703 the two profiles are high respectively at phases 2 through 16 and 2 through 17, zero elsewhere. Both have the sole rise at phase 1 and terminal gap one; their height-one counts are 15 and 16. The first profile has weight
+
+```math
+\alpha_{703}=\frac{30334962165836763}{65810851921133568}.
+```
+
+In either case set $y=\alpha 2^{-L^{(1)}}+(1-\alpha)2^{-L^{(2)}}$. Each weight is strictly between zero and one. The bracket identities in section 2 show that this SAME mixture has the prescribed terminal state, not separate chosen endpoint values. The open recurrence begun at x therefore reaches $(4x-1)/3$ at phase 40. Since $a_{40}=1$ and $y_{40}=1$, its next equation returns exactly to x. The positive periodic Green solution is unique because $2^{65}\ne3^{41}$, so this is indeed one periodic mean source at the stated integer root. All internal retained local PRE/SUC filters hold on both chosen plateau lengths, as certified in the graph.
+
+These controls share row, entire rise placement, terminal data and original-anchor states, but NOT the complete record histogram. Thus they are not common-source witnesses for any one frozen original record. Other omitted global screens have not been verified. This is a periodic local control and a concrete histogram failure, not a full R1 escape, a Collatz cycle, or a claim that its only failed full-model gate is the histogram.
+
+The finite-pair control is distinct from IBEX3/01's unbounded OPEN homogeneous lifts. Here periodicity is genuine; it is the common histogram that prevents admission.
+
+## 5. Evidence, peer checkpoint and disposition
+
+The [independent checker](../code/independent_periodic_return.py) was written without reading or importing either LYNX2 implementation. It propagates rational affine Green responses, explicitly enumerates possible first rises and all subsequent rise positions, and includes both terminal normalizations. It intentionally permits the larger first-node range in both terminal strata; impossible low-terminal adjacency is then rejected by the empty final plateau domain, so no actual witness is removed.
+
+The [complete execution output](../evidence/independent-periodic-return.compact.json) is stored LOSSLESSLY, not as an abridged count table. Consecutive integer lists are range-encoded, and root-record keys are stored once. The [decoder](../code/certificate_codec.py) restores the original JSON bytes and checks SHA-256. Every root disposition, node, edge, returning path and tested final K is retained. Decode with:
+
+```text
+python3 code/certificate_codec.py unpack evidence/independent-periodic-return.compact.json restored.json
+```
+
+The restored execution-2 output SHA-256 is `2bfdb783c90808511f4c10d3984dca83547e52a4edb61c5ead6a788bcd163508`. Regeneration by the research checker has the same mathematical payload; its wall-time field is naturally run-dependent. Execution 2 completed 37,236 assertions in under one second with no assertion failure and rejected both returned paths by the histogram test. The [run record](../run.md) preserves preregistration, the nonempty first outcome, the amended discriminator and resource limits. No larger root range or second row was used.
+
+Verified remote artifacts:
+
+| Artifact | Git blob |
+|---|---|
+| independent_periodic_return.py | b84773b242a0441310b9d9f0e1124a4054ec4acc |
+| certificate_codec.py | 4705c3c60aae0de6b83fa6553e20f018a525b6bd |
+| independent-periodic-return.compact.json | c99733e9822fac466a75fe7d31b985c44cf0440f |
+
+The retrieved Git blob hashes match the local executed/packaged bytes. Code publication was `8b3142e968dbf85f4f26528a77113747db228910`; certificate publication was `5f44201230e6ec7f9257f80ec5f907ed82d30d9d`.
+
+**Peer checkpoint.** FOX2/04 at `5d1e0510ceb582c713d999d76b06b64270a6a518` takes the original G25-based certificate and rapid-run arithmetic. IBEX3 does not duplicate that continuation: the elementary spacing-two check in this output is only supporting calibration. COBR3/03 at `141424e1a34d0a8fb05f1942be0c8e46179ea910` independently targets the G25-free graph and now has this completed graph/histogram payload available. Request COBR3 or RAVN2 to audit the R2 shared-histogram cut and section 4's periodic controls, rather than repeat an unchanged local-lift experiment.
+
+**Return scope.** Independent acceptance of LA1–LA4 at the stated boundaries; completed G25-free periodic/histogram composition; explicit periodic sources outside the common-histogram carrier. No canonical edits, no unrestricted row exclusion and no full periodic R1 witness. The new comparison/control deductions await separate independent review; the original LA4 conclusion has this independent proof route.
