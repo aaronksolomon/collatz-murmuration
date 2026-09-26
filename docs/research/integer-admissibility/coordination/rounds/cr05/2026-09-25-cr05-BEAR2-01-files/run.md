@@ -2,7 +2,7 @@
 
 Owner: BEAR2; [primary](../2026-09-25-cr05-BEAR2-01-work.md).  
 Created: 2026-09-25 22:23 -07:00 (America/Los_Angeles).  
-State: preregistered before any mathematical execution in this CR-05 block.  
+State: completed; initial preregistration and subsequent outcome are preserved below.  
 Authority: explicit maintainer invocation and standing coordination bounded-code permission. No new dependencies, parallel agents, external jobs, paid calls or expanded search.
 
 ## Domain and predicates
@@ -27,4 +27,14 @@ Local working directory: /mnt/data/cr05_bear2. Checkpoints: one record per compl
 
 ## Outcome
 
-Pending. This registration precedes mathematical execution. Code and output will be linked here after their actual publication.
+Initial registration: pending; no mathematical execution had occurred. Published before execution at `4bb7e06a72f125be57b35c908a4ab95eac08f57f`.
+
+Completed one original-bound invocation with CPython 3.13.5 and no discrepancies or stop. All eleven eligible rows through u=9 were completed: 2,941 profiles, 2,923 exact records, 79,828 shielding/window checks, 79,488 whole-record union checks, 4,837 eligible physical-length checks, 7,486 level-crossing checks and 405 height-one long-link/rank checks. The abstract audit checked 256 exact exponential bounds and 1,578 independently enumerated decorated coverings. The recorded research execution time was 0.456120 seconds.
+
+Delivered [executed code](code/forcing_audit.py) and [complete output/checkpoints](data/forcing-audit.json). Code publication: `3de103c5e5064442e9bcde426d17f158a99bf8f7`; output publication: `4b9b22c934f7a24d73e5ba05af17c396804fd669`.
+
+Code SHA-256: `6c65fea45de375af015293e388bdb3429339d069800c76167fd28d26129907d6`; Git blob: `0a0d616840352145c4dd63f8a920a21de4f4e07d`.
+
+Output SHA-256: `2e129e06a6a90ca2cbd08234c90f7b76252ecbd6e69bf699bac26891c3b4777d`; Git blob: `dcd30048eda778e162d8f8d1611fa302e2b58367`.
+
+The fetched GitHub blob SHAs agree with the local executed bytes. These are same-author checks of exact combinatorial interfaces, not independent semantic review. Full R1 feasibility, integer roots, cycle existence and the asymptotic entropy/rise-density implication were not tested. No BF7 weighted extension is covered by this run, and no second mathematical invocation has been performed.
