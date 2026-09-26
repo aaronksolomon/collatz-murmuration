@@ -1,0 +1,4 @@
+{"counts": {"center_pairs": 23208, "central_splits": 7736, "entrance_representatives": 4092, "exponent_words": 1364, "valuation_steps": 19116}, "predicates": 150180, "section": "arithmetic"}
+{"counts": {"arrangement_scale_cutoffs": 240162, "boundary_controls": 20, "rapid_cover_incidences": 261750, "selected_windows": 681775, "spacing_base_objects": 10956, "spectrum_identities": 205940}, "predicates": 7011150, "section": "arrangement"}
+{"counts": {"core_rows": 74, "legal_slab_splits": 257374, "mechanical_context_tests": 288, "mechanical_seam_windows": 835, "mechanical_windows": 5379}, "predicates": 7274191, "section": "mechanical_scale"}
+{"counts": {"decorated_leaves": 12684, "enumerated_mass_targets": 12, "mass_recurrence_targets": 44, "normalized_code_targets": 40}, "predicates": 7286972, "section": "code_mass"}
