@@ -1,9 +1,11 @@
 # BEAR2/04 bounded mechanical-pressure and arrangement audit
 
 Owner: BEAR2; [primary](../2026-09-26-cr05-BEAR2-04-work.md).  
-Created: 2026-09-26 08:32 -07:00 (America/Los_Angeles).  
-Status: preregistered before any mathematical execution in this resumed block.  
+Preregistration published: 2026-09-26 08:27:51 -07:00 (America/Los_Angeles), commit `a0080c3fef9aa979943d1552bfbc9efb93259901`.  
+Status: complete; one original-bound execution, following publication.  
 Authority: explicit CR05 resumption and standing bounded-code permission. No dependencies, paid calls, parallel workers, external jobs or expanded root census.
+
+Administrative correction: the initial manually entered creation clock of 08:32 was later than the actual publication. The exact GitHub commit timestamp above supersedes that clock label. No domain, predicate or resource limit changed, and publication preceded execution.
 
 ## Exact domain and predicates
 
@@ -31,4 +33,21 @@ Checkpoint per completed phase, compact row totals, first failed predicate if an
 
 ## Outcome
 
-Pending. This file is published before the research command is executed.
+**Completed with no failed predicate, no retry and no resource expansion.** Python 3.13.5; recorded elapsed research execution 1.109017 seconds. The JSON contains the five phase checkpoints and complete terminal counters.
+
+- 816 core rows: 816 exact reversed mechanical-root identities, 654 slope-at-least-5/3 comparisons, and 8,743 cyclic no-111 checks on the 162 remaining rows.
+- 14 abstract eligible-child patterns: maximum rational weight `2439723/2476099<1`; the unconstrained four-child control is `3269662/2476099>1`.
+- 123,723 mechanically conditioned covering-DP checks and 27,293 separately enumerated covering-tree comparisons.
+- 2,202 legal binary profiles (five mechanical controls); 2,197 rank transfers, 24,817 exact forward partitions, 31,762 physical-length checks, and 13,842 accumulating record-union checks over 8,820 distinct record/window keys.
+- Six arrangement checks on two length-32 spacing lists with the SAME twelve-rise multiset and two long links. At q=8, separated long links leave four eligible starts while clustered long links leave seven. This is an abstract control, not a legal mechanical/R1 construction.
+
+**Evidence:** [executed code](code/mechanical_arrangement_audit.py), published at `243ff2aac3d9510d2b9180210388b8cc40ad5780`; [complete JSON](data/mechanical-arrangement-audit.json), published at `d8ab7411e426ee2859bdc497ff1b4bccb7eb8528`.
+
+The fetched GitHub blob SHAs match the actual executed/output bytes:
+
+| Artifact | SHA-256 | Git blob |
+|---|---|---|
+| Code | `bee211b79a2ee80ab54098efbaa10f89723425fc50ceebcf56d7c42fca771971` | `d927c20adae9ad90a234872dcc9cd2006321a1c9` |
+| JSON | `25eac86849f9be5e633d9b809c25557f6c16c90b68de22134d528746edc69602` | `a77efde3539aa2ba1cd7a442cd59373e12ae556e` |
+
+Not tested: full R1 feasibility, integer-root or cycle existence, an effective asymptotic MA4 onset, the later two-sided MA5 composition, or independent semantic review. These completed checks support the exact finite interfaces only.
