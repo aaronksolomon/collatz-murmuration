@@ -62,3 +62,35 @@ Kevin Knight, “Collatz high cycles do not exist,” *Discrete Mathematics*
   project terms. The residue permutation, Bézout unit, Laurent character,
   boundary, and repayment constructions are not statements from Knight's
   paper.
+
+## Eliahou Formal-Verification Companion
+
+The repository continues to import Eliahou's published 1993 theorem, not the
+formalization below. The following Lean development is an independent
+verification companion:
+
+- tangentproofs, `eliahou-collatz-bounds`, inspected at commit
+  [`24c01e975c34cc371a4930034535f8b45ad14305`](https://github.com/tangentproofs/eliahou-collatz-bounds/commit/24c01e975c34cc371a4930034535f8b45ad14305),
+  2026-09-25.
+- Central locators: [`Results.lean`](https://github.com/tangentproofs/eliahou-collatz-bounds/blob/24c01e975c34cc371a4930034535f8b45ad14305/Results.lean)
+  and [`Collatz/LinearForm.lean`](https://github.com/tangentproofs/eliahou-collatz-bounds/blob/24c01e975c34cc371a4930034535f8b45ad14305/Collatz/LinearForm.lean),
+  especially `results_eliahou_bound_card`, `results_eliahou_theorem_1_1`,
+  `eliahou_bound_card`, and `rational_linear_form`.
+- Verified scope: for an injectively indexed compressed Collatz cycle whose
+  minimum exceeds $2^{40}$, the orbit cardinality has Eliahou's full linear
+  form and is at least $17{,}087{,}915$. The development proves positivity of
+  the odd-step count and the indexed-length/cardinality bridge.
+- Trust-boundary repair: commit
+  [`db804ce6`](https://github.com/tangentproofs/eliahou-collatz-bounds/commit/db804ce6)
+  replaced the reported `native_decide` uses with proof-producing tactics and
+  added the full linear form. The upstream
+  [audit issue](https://github.com/tangentproofs/eliahou-collatz-bounds/issues/1)
+  remains open, so this is not recorded as a completed independent audit.
+- Boundary: the Lean theorem retains the hypothesis that the cycle minimum is
+  greater than $2^{40}$; it does not formalize the external verified-basin
+  computation needed to remove that hypothesis. No manuscript theorem or
+  local result is changed by this companion record.
+- Local verification: source inspection found no `sorry`, `admit`, explicit
+  `axiom`, or `native_decide` in the Lean files at the inspected commit. A
+  local rebuild was not performed because the Lean `lake` executable was not
+  installed in the verification environment.

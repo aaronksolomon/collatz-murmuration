@@ -65,6 +65,43 @@ not the full paper, on 2026-09-10. These ambient combinatorial antecedents
 must be included in a future novelty review. No priority claim for the
 whole lattice/semimodule framework follows from a limited Collatz search.
 
+## Admissible first-passage words and exceptional rows
+
+Mike Winkler, “Admissible $qx+1$ Sequences, Semiconvergents, and Rational
+Catalan Numbers,” arXiv:2609.22303v1 [math.GM], 14 September 2026,
+[DOI 10.48550/arXiv.2609.22303](https://doi.org/10.48550/arXiv.2609.22303),
+[versioned record and full text](https://arxiv.org/abs/2609.22303v1).
+The v1 TeX source was inspected on 2026-09-25. Comparison and independent
+verification only; no TRA theorem logically imports this paper.
+
+- Lemma 2 gives the exact Beatty first-passage representation for words with
+  $r$ factors $q/2$: their length is
+  $\lfloor r\log_2 q\rfloor+1$, and their proper block-prefix sums lie below
+  the irrational Beatty boundary.
+- Theorem 6 and Remark 5 prove the sharp cyclic counting bounds and identify
+  equality with exact agreement between the irrational mechanical prefix and
+  the corresponding coprime rational boundary. This directly explains why
+  strict one-sided record rows are exceptional coefficient-population scales.
+- Theorem 7 identifies the equality orders with denominators of convergents
+  and semiconvergents. Its passage from one-sided best approximations to the
+  continued-fraction parametrization invokes Hančl--Turek, Theorem 4.5; that
+  part is not self-contained in Winkler's paper.
+- Theorem 8 gives the explicit rational-Dyck bijection and rational Catalan
+  count at equality orders. This is compatible with the existing SDP
+  rational-Dyck framework, but it counts multiplicative first-passage words,
+  not integral cycle words or zero fibers.
+- Local translation for the displayed TRA strict-record row is
+  $(r,m_r+1)=(u,n)=(137528045312,217976794617)$. Exact rational
+  continued-fraction bounds already implemented in `collatz.cycle_bounds`
+  verify that $n/u$ is an upper principal convergent to $\log_2 3$; hence
+  Winkler's upper equality/Dyck case applies to the coefficient
+  first-passage population at that row.
+- Scope boundary: the source imposes no condition
+  $2^n-3^u\mid\rho(w)$. It therefore supplies neither a zero-fiber
+  obstruction nor evidence that the extremal population is populated by
+  integer cycles. Its durable value here is the arithmetic classification of
+  exceptional boundary scales and a comparison model for legal path families.
+
 ## TRA-PM Logarithmic-Form Import
 
 Added and verified 2026-09-11. **Logical import for TRA-S100**, unlike the

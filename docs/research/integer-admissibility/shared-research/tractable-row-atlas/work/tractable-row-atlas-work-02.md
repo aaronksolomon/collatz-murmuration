@@ -2034,3 +2034,58 @@ entries remain authoritative at their present paths. New packet selections
 import statements rather than transferring ownership or duplicating proofs.
 No existing local direction is retired, and no probe or external theory
 round was launched by this handoff.
+
+## Entry 34 — September literature intake
+
+Date: 2026-09-25. Status: source and overlap audit complete; one comparison
+source and one repository-level verification companion recorded. No theorem,
+strategy epoch, manuscript claim or compute direction changed.
+
+The user supplied the September 18 and September 25 literature digests for
+local verification and possible intake. Source inspection used Winkler's
+arXiv v1 TeX source and the three cited Lean repositories at commits
+`24c01e975c34cc371a4930034535f8b45ad14305`,
+`6f6cd4f35808386fe48e46344e946e5eb81fdfce`, and
+`ec8174b567d5cab4960024782210b5f5db02bd3a`. The geometry artifact's 409
+geometry and 121 semantic fingerprints matched its manifest. The local Lean
+toolchain was unavailable, so no fresh Lean build is claimed. The existing
+focused continued-fraction tests passed, and exact rational bounds identify
+the S102/S106 row $(n,u)=(217976794617,137528045312)$ as an upper principal
+convergent to $\log_2 3$.
+
+**Adopted comparison.** Winkler's Lemma 2 and Theorems 6--8 give a clean
+external account of coefficient first passage, strict-record equality orders,
+semiconvergent denominators and rational-Dyck populations. The exact source
+map and the Hančl--Turek dependency boundary were added to the
+[TRA source register](../references/sources.md#admissible-first-passage-words-and-exceptional-rows).
+This validates the exceptional-scale interpretation of the displayed
+strict-record row, but does not touch the determinant fiber
+$D\mid\rho(w)$ and therefore promotes no new TRA result.
+
+**Recorded verification companion.** The repaired Eliahou formalization now
+contains the full linear form, odd-step positivity and the indexed-period to
+orbit-cardinality bridge without `native_decide`. Because the local manuscript
+already imports the published 1993 bound, this adds redundancy rather than a
+new dependency. The repository-level [external-reference record](../../../../references/README.md#eliahou-formal-verification-companion)
+states the remaining $\min\Omega>2^{40}$ hypothesis and open final-audit
+boundary.
+
+**Not adopted.** Dunn's cross-arm theorem is the elementary implication
+“dyadic and triadic congruence plus a strict product-modulus radius bound gives
+endpoint equality,” connected to source-faithful certificate transport. Its
+own manuscript explicitly leaves universal guard acquisition unsupplied. It
+does not strengthen TRA's zero-fiber, absolute-phase or legal-source
+interfaces. Sharpe's current `RationalMechanical.lean` classifies globally
+mechanical positive Terras seeds as $1$ or $2$ with slope $1/2$ and proves
+that an actually mechanical tail reaches one; the supplied digest's “11 or
+22” statement is not the theorem in the inspected source. Exact infinite
+mechanicality remains too strong for general admissible words, and the
+conditional $T\le183$ cycle result is weaker than the imported Eliahou bound.
+Neither source enters the result or reference stack. Santana's unsupported
+global claims remain screened out and were not used.
+
+The durable disposition is therefore: use Winkler to classify and compare
+hard boundary scales; use the Eliahou Lean project only as a verification
+companion; do not redirect research toward modular-phase receivers or exact
+mechanical-tail classifications without a new acquisition theorem connecting
+them to legal zero fibers.
