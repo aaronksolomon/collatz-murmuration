@@ -23,3 +23,23 @@ Flush a checkpoint after each small row and large control. On assertion failure 
 ## Intended evidence and state
 
 Artifacts intended: code/structure_audit.py and outcomes/structure-audit.json, linked from the matching HAWK2/02 contribution. Supporting exact evidence is not independent semantic review. State: registered, not executed. Outcomes, terminal counters and any failures will be appended after execution.
+
+## Completed execution and exact evidence
+
+The statements of nonexecution above describe the registration state. One registered invocation subsequently completed, with no failed assertions, timeout, cap expansion or rerun. The runtime-reported duration was 1.808029949 seconds; timing is not a mathematical predicate. Output is JSON Lines (one complete JSON object per checkpoint) despite the retained .json suffix.
+
+Terminal counters: 13 small core rows; 8,947 legal profiles; 8,816 distinct positive-rise records; 290,685 q/height tests; three fixed larger controls and nine sample profiles. The mechanical R=0 profiles were counted in the profile total but not in the positive-rise-record theorem tests. There were zero enumerated candidate roots and zero full R1 witnesses tested.
+
+The bounded checks found no discrepancy in AF1's graph/rise identities or AF2's direct-edge versus backward-footprint identity and low-height bound. On all three six/seven controls the residual graph has rank R-1 and the longest certificate-good run is three; no retained rise-gap motif occurs. The (65,41) row fails the theorem's R>=u/8 sufficient datum; that false flag is retained. Only (24727,15601) meets the full u>=2048 row domain. Its values are R=2345, histogram (12084,3517), residual rank 2344 and binom(2345,1172) demonstrated profiles (2340-bit cardinality). Every registered large control has a nonempty class-91 original candidate window. Each of the nine explicit point masses has noninteger periodic root; this does not reject a common mixture.
+
+[Executed code](code/structure_audit.py):
+- SHA-256: `52d28626960455de70b302c45432c09cb0b8d6cbc875e232db42bbab6b334d08`.
+- Git blob SHA: `51745654b3404d3aa4ff8c97fc3a9b4cc338e6bb`.
+- Publication commit: `6a62fd55dcbd59a8ff90964bf41b137d957d08d7`.
+
+[Complete output](outcomes/structure-audit.json):
+- SHA-256: `cae67d16d8f39d82d2712ba073da2005fad9d4750c7e2810fb4171818b4f368b`.
+- Git blob SHA: `788646594d8dedad2a37659536ea494dc00fae8c`.
+- Publication commit: `acdaddcca269086cec9ff68e9995660c6b6c1c33`.
+
+Both published blob SHAs were fetched and matched against hashes of the actual executed local bytes. Preregistration was published in `69d89b7f33ed97248ed418928c32a554c72e8d67`. No computation is a premise of the unbounded AF4 proof, and this is same-author supporting evidence, not independent mathematical review. The weighted FOX2 theorem was reviewed analytically; it was not added to this run's domain.
