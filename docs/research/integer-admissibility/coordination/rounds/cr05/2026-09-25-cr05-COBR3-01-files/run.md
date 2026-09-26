@@ -23,3 +23,13 @@ Checkpoint: stdout plus the output JSON contain terminal row count, total enumer
 ## Outcomes
 
 Pending execution. Code and result will be linked after the bounded run; no completed run is asserted here.
+
+### Completion appended after execution
+
+The registered command completed with all assertions passing: 816 retained rows; 18 independently brute-enumerated rows; 8,140 binary strings examined, of which 3,240 were legal; no failed invariant and no resource expansion. These are terminal counters, not an estimate. The first-failure field is null.
+
+Delivered repository artifacts: [exact checker](code/height_one_language.py), [bounded summary and provenance](outcomes/height-one-language-summary.json), and [analytic result and review receipt](../2026-09-25-cr05-COBR3-02-work.md). The code was published at `25a78294303219ec3e0f90ecbc66314082440f34` and the summary at `89271111c08f5bcc10982f3f6685e6b8bec2ca73`.
+
+The full raw JSON is local-only at `/mnt/data/2026-09-25-cr05-COBR3-01-files/outcomes/height-one-language.json`, with 11,395 bytes and SHA-256 `43e99d77ac22af68a60dcdb7419f5fe9f31b3b35de797c6f9f4f8b84608d3cf3`. Every row is preserved there as `[u,z,v2(count),v3(count)]`, with the residual cofactor checked as one, so the exact DP count is recoverable without a floating-point conversion. The registered command reproduces the full raw JSON. This summary does not claim that the full raw output is stored in the repository. No compressed output is asserted as delivered.
+
+Checker SHA-256: `d11feba83d3abda2becd0a12d70f349ac41dbad5c5a6ae29ac4de19ac1e4655e`. The later HL2 window formula was not part of this bounded run; its evidence is the separate analytic proof and it requires independent semantic review.
