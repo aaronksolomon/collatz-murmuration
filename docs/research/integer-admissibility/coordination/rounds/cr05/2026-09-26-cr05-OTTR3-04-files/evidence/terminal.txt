@@ -1,0 +1,5 @@
+GEOMETRY {"maximum_burst": 3, "phases": 16554, "rows": 248, "seam_width_tests": 28072, "width_tests": 148900}
+COLLARS {"inputs": 10922, "legal_bursts": 1557, "tested_bursts": 32766, "valuation_identities": 3114}
+LOCAL_INTERFACE {"baseline_endpoints": 6368, "collar_tests": 179366, "emptied_by_collar": 8869, "input_cases": 110484, "local_only": true, "maximum_after": 1, "maximum_baseline_count": 1, "nonempty_before": 9705, "position_pairs": 162, "row": [65, 41], "singleton_after": 836}
+SHORT_RESET {"cases": 22, "maximum_finite_v3": 3, "nonzero": true, "outer_alpha_interval": ["4/7", "2/3"]}
+PASS 1.086075
