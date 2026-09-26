@@ -1,0 +1,101 @@
+{
+  "arithmetic": [
+    {
+      "k": 1,
+      "minimum_states": [
+        59,
+        67
+      ],
+      "minimum_unit_entrance": 59,
+      "modulus": 32,
+      "start_residue": 27,
+      "valid_roots_through_65536": 1365
+    },
+    {
+      "k": 2,
+      "minimum_states": [
+        251,
+        283,
+        319
+      ],
+      "minimum_unit_entrance": 251,
+      "modulus": 256,
+      "start_residue": 251,
+      "valid_roots_through_65536": 171
+    },
+    {
+      "k": 3,
+      "minimum_states": [
+        4091,
+        4603,
+        5179,
+        5827
+      ],
+      "minimum_unit_entrance": 4091,
+      "modulus": 2048,
+      "start_residue": 2043,
+      "valid_roots_through_65536": 21
+    }
+  ],
+  "code_sha256": "f4b13a183121de4e27d4917c846673a65d3566cfd6a146dcddd1675cbd89ca1b",
+  "cyclic_starts": 35156,
+  "finished": "2026-09-26T08:28:10.582485-07:00",
+  "local_root_k_pairs": 196608,
+  "mechanical_examples": {
+    "0": {
+      "factor": [
+        1,
+        1,
+        0
+      ],
+      "n": 8,
+      "p": 3,
+      "u": 5
+    },
+    "1": {
+      "factor": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "n": 8,
+      "p": 1,
+      "u": 5
+    },
+    "2": {
+      "factor": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "n": 8,
+      "p": 4,
+      "u": 5
+    },
+    "3": {
+      "factor": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "n": 27,
+      "p": 16,
+      "u": 17
+    }
+  },
+  "rows": 410,
+  "scope": "Finite checks of analytic candidate laws, not R1 admission or all-row enumeration.",
+  "started": "2026-09-26T08:28:10.478142-07:00"
+}
