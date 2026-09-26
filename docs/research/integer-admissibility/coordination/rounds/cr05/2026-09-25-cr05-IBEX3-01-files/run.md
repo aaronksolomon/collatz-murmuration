@@ -2,7 +2,7 @@
 
 Registered: 2026-09-25T22:21:00-07:00 (America/Los_Angeles), before research execution.  
 Owner: [IBEX3/01](../2026-09-25-cr05-IBEX3-01-work.md).  
-Status: planned; outcomes will be appended.  
+Status: completed; exact outcomes appended below.  
 Environment: local container, CPython 3, standard library only; no network, installations, external jobs or paid services.
 
 ## Domain, predicates and limits
@@ -27,3 +27,18 @@ Checkpoint: deterministic terminal JSON, including complete fixed examples, prof
 ## Intended evidence and scope
 
 Deliver exact [code](code/finite_pattern_lift.py) and [output](evidence/finite-pattern-lift.json). The intended result is an adverse all-scale LOCAL family and a full-chain residue translation law. Periodic root compatibility, candidate roots, complete histograms and all-gate R1 admission are NOT tested or asserted.
+
+## Completed outcome — 2026-09-25 22:28 -07:00
+
+One registered invocation completed in 0.021161 seconds on CPython 3.13.5, with 49,751 assertions and no failures. The exhaustive small test used 120 exponent words and 41,370 odd roots, finding exactly one parity class for each word. Both complete fixed examples passed all trajectory, joint PRE/SUC and five-stage decoder checks at all eight registered lift parameters. The exact pair-crossing check found no nonnegative rational crossing for either example, certifying displayed-state distinctness for every nonnegative lift parameter.
+
+The released root is `10624980849223765687`, with total physical exponent 66 and lift period `3*2^68`. The canonical root is `203848590685717727695`, with total physical exponent 67 and lift period `3*2^69`. These are examples, NOT claimed smallest accepted decoder roots. Infinite lifting is justified by the companion analytic proof; the eight parameter checks alone are not its proof.
+
+Delivered bytes were independently compared with the GitHub content SHAs after publication:
+
+| Artifact | Git blob SHA | SHA-256 |
+|---|---|---|
+| `code/finite_pattern_lift.py` | `d726aa6f1e36e8b746a1f2ed81a1b6678b88c0c5` | `08426997228d5fc4c42e28c1c68345922dc52917e99f4fc83f15a112e09385c3` |
+| `evidence/finite-pattern-lift.json` | `68000ddcc63a86417becfbcecba2a404ee8a43c4` | `41eba56a04e6c00a804ea38bf41b09fafc1afd919b471e29be4805027cf5201f` |
+
+Code publication commit: `2814a134ecd411e2f54a01e3ca73ff98ced71cbe`. Output publication commit: `eea7eedc5c013eadeeb6096abea238968bf8203c`. Author proof and the explicit scope boundary were published in `356c3c31ab2c86884750e76262d7c547414a5b4b`. No dependency installation, resource expansion, large-root enumeration or full R1 search occurred.
