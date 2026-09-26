@@ -31,3 +31,23 @@ Each completed mask writes a checkpoint; final output includes exact mechanical 
 ## Outcome
 
 Pending execution. No completed certificate is asserted at registration.
+
+## Entry 2 — completed first run, 2026-09-26 08:36 -07:00
+
+All four masks completed. With both filters: 98 nodes, 92 edges, 27 entering pairs and exactly two returning pairs, (487,1) and (703,1). SUC only: 213 nodes / 316 edges / 9 returning pairs / 20 return nodes. PRE only: 144 / 195 / 5 / 9. Neither: 351 / 894 / 16 / 65. See [the consequential partial](outcomes/ablation-partial.md).
+
+Terminal counters: 806 nodes, 6,860 corridor expansions, 3,953 raw endpoint candidates, 721 exact diameter checks, 1,702 short-port checks and 565 PRE-low port checks. All limits respected. Strict diameter assertions correctly exclude singleton families, whose diameter is zero; no strict 0<0 statement is asserted. The initial attempt to request a streaming container session failed before file creation or execution; the ordinary bounded execution then completed. No result from the failed launch is claimed.
+
+## Entry 3 — preregistered two-candidate compatibility check
+
+Recorded BEFORE extension execution, 2026-09-26 08:38 -07:00. Keep the SAME row and already completed baseline graph; do not enumerate new rows or roots. Check backwards reachability of each of the two terminal returns to establish every chronological rise chain leading to it, not merely the stored first parent. Assert the indicated paths are unique or preserve all alternatives if not.
+
+For the two candidate final plateau ranges, at most 80 total K values, independently propagate the fixed legal source by Fraction recurrence to the pinned terminal. Test exact deterministic attainment and save the two consecutive K values bracketing each target, if present. A fixed complete histogram with only this one unfixed corridor requires a single integer K, not merely its expected value. Also compute ell_H directly from 2^ell_H >= 6*m_mech+1/2 and evaluate the imported full-height inequality on each path's actual R. These are two separate retained-R1 failures, not added gates.
+
+Hard limits for this extension: two roots, one stored graph, at most 80 plateau values, 1,000 backwards graph steps, 10 seconds program elapsed; standard library only. Preserve exact output and stop on failed structural assertions. Command:
+
+```text
+python code/check_histogram_collapse.py --input outcomes/return-gate-ablation.json --output outcomes/histogram-collapse.json
+```
+
+Outcome pending. This extension does not turn an outer returned path into a full source witness.
