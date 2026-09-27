@@ -18,13 +18,13 @@ the source.
 
 The central discriminator is:
 
-> Does cyclic/full-(D) integer genealogy force a zero-compatible non-atomic
+> Does cyclic/full-D integer genealogy force a zero-compatible non-atomic
 > common source to collapse or contradict itself substantially before complete
 > phase reconstruction? If not, construct an unbounded adversarial family that
 > survives a precisely declared class of compressed/local constraints.
 
 A successful round may prove a compressed obstruction, reduce the problem to a
-smaller exact object, expose a direct deterministic full-(D) route outside the
+smaller exact object, expose a direct deterministic full-D route outside the
 source model, or prove a scoped method limit. No favorable exclusion outcome is
 presumed.
 
@@ -55,7 +55,7 @@ Read only what the selected discriminator needs:
 | Exact propagation/resource normal form | [RR-R53](../../../descent-completion/relative-response/results/RR-propagation-cycle-core-results.md) | Exact representation is not itself exclusion; avoid merely renaming the code/polytope. |
 | Rank/depth structure | [RR-R54](../../../descent-completion/relative-response/results/RR-propagation-rank-results.md) | Bounded gaps/rank help, but hypothetical zeros are not known to satisfy them. |
 | Program portfolio | [IA17](../../../directions/ia-directions-17.md) | Structural reach and method limits outrank larger finite exclusions. |
-| Failure heuristics | [IA structural heuristics](../../../reference/ia-structural-heuristics.md) | Preserve full-(D), distinguished target, cyclic legality and correlated integer genealogy; avoid target-blind summaries and reconstruction disguised as compression. |
+| Failure heuristics | [IA structural heuristics](../../../reference/ia-structural-heuristics.md) | Preserve full-D, distinguished target, cyclic legality and correlated integer genealogy; avoid target-blind summaries and reconstruction disguised as compression. |
 
 RR-R52 is the common **sanity benchmark**, not a mandatory representation.
 A proposed obstruction should explain why that complete false admission fails,
@@ -66,7 +66,7 @@ Keep separate throughout:
 1. legal deterministic zero versus a convex common-source admission;
 2. original integer ports versus propagated/certified integer genealogy;
 3. local necessary conditions versus one common cyclic support distribution;
-4. full-(D) distinguished-target information versus target-blind aggregates;
+4. full-D distinguished-target information versus target-blind aggregates;
 5. genuine compression versus eventual reconstruction.
 
 ## 3. Three initial investments
@@ -81,18 +81,14 @@ extreme feasible common source. Differences of support profiles already live in
 the residual circulation structure. Seek a small **primitive affine circuit**
 among complete legal profiles rather than reasoning about the whole carrier.
 
-Candidate object:
-[
-sum_i c_i,Phi(L_i)=0,
-]
-where (Phi) retains the exact response/resource/integer information needed by
-the chosen theorem and (c_i) is primitive integral data after clearing
-denominators.
+Candidate object: `Σ_i c_i Φ(L_i) = 0`, where Φ retains the exact
+response/resource/integer information needed by the chosen theorem and the
+coefficients are primitive integral data after clearing denominators.
 
 Primary questions:
 
 - Does every non-atomic admission contain a useful primitive circuit normal form?
-- Can full-(D) zero targeting or cyclic integer genealogy forbid every positive
+- Can full-D zero targeting or cyclic integer genealogy forbid every positive
   circuit of the required type?
 - Do corridor response functions have strict convexity, Monge/total-positivity,
   variation-diminishing or discrete-convex structure that yields a nonnegative
@@ -116,12 +112,8 @@ Primary questions:
 - Can the forward powers-of-two and backward powers-of-three constraints produce
   a substantially smaller endpoint spectrum than the profile count suggests?
 - Generalizing RR-R52.3, what residue/valuation language is imposed by several
-  successive
-  [
-  X'=(3X+1)/2^{
-u_2(3X+1)}
-  ]
-  steps while the induced heights remain in ([0,H])?
+  successive states `X' = (3X+1)/2^ν₂(3X+1)` while the induced heights remain
+  in `[0,H]`?
 - Can many locally admissible long blocks be globally incompatible around the
   cyclic seam, or can one prove a quantitative global cost for sustaining them?
 
@@ -129,21 +121,21 @@ The preferred theorem is not necessarily uniqueness. A subexponential spectrum,
 forced defect, impossible cyclic balance or other compressed global obstruction
 would be consequential if it applies on an unbounded zero-necessary class.
 
-### C. Adversary, direct full-(D) arithmetic, and method limits
+### C. Adversary, direct full-D arithmetic, and method limits
 
 Protect an orthogonal route outside PCF and actively attack the two routes above.
 
 Two principal falsifiers:
 
-1. For each fixed propagation/local-consistency depth (k), construct an
-   unbounded family with growing anchor gaps carrying a non-atomic (k)-depth
+1. For each fixed propagation/local-consistency depth k, construct an
+   unbounded family with growing anchor gaps carrying a non-atomic k-depth
    common source but no deterministic zero; or identify the first theorem that
    prevents such a family.
 2. Ignore the relaxation and attack deterministic
    [
    ho(L)=Dx
    ]
-   directly using full-(D), cyclic legality, phase/coarea, semigroup/Fourier,
+   directly using full-D, cyclic legality, phase/coarea, semigroup/Fourier,
    repayment, integer-trace or other zero-specific arithmetic.
 
 A reconstruction-limit result must specify the observation/inference class and
@@ -157,9 +149,9 @@ not establish a method limit.
 | Compressed invariant rejects or forces atomicity | Exact hypotheses, zero-soundness, equality cases, removed information | Attack its hardest unbounded survivor and prove zero coverage. |
 | Minimal circuit survives | Symbolic circuit/counterfamily and first missing condition | Strengthen only that condition or record a scoped limit. |
 | Long-gap genealogy yields a global incompatibility | Exact transfer language and cyclic connector | Generalize/cover the zero-necessary domain. |
-| Every fixed local depth survives | Unbounded family and declared method class | Stop depth escalation; move to global full-(D) structure. |
+| Every fixed local depth survives | Unbounded family and declared method class | Stop depth escalation; move to global full-D structure. |
 | Stronger observations merely reconstruct | Explicit decoder and earliest reconstruction point | Seek a global theorem on the reconstructed data or prove a scoped information limit. |
-| Direct full-(D) route fires | Deterministic theorem and terminal/coverage debt | Prioritize over relaxation refinement. |
+| Direct full-D route fires | Deterministic theorem and terminal/coverage debt | Prioritize over relaxation refinement. |
 | Finite computation is proposed | Exact alternatives, smallest decisive domain, adverse payload and stop bound | Review proposal before any execution. |
 
 Do not enlarge finite ranges merely because a finite control succeeds. Do not
@@ -178,13 +170,13 @@ board row.
 | **HAWK4** | circuit / reduction | Prove or refute a minimal-support/extreme-source reduction to a primitive legal affine circuit carrying the required common innovations. |
 | **LYNX4** | convexity / elegance | Test strict convexity, Monge/total-positivity or discrete-convex defects for corridor response versus occupancy; seek equality-only-at-atomicity. |
 | **FOX4** | adversary | Build the strongest symbolic non-atomic circuit family surviving proposed compressed conditions; isolate the first condition it cannot satisfy. |
-| **BEAR4** | dual / zero-target | Seek a full-(D), distinguished-target separating inequality or exposed-face argument on the minimal circuit/common-source object. |
+| **BEAR4** | dual / zero-target | Seek a full-D, distinguished-target separating inequality or exposed-face argument on the minimal circuit/common-source object. |
 | **TIGR4** | long-gap transfer | Contract rigid regions and derive the smallest exact two-ended integer transfer object for one long ambiguous block. |
 | **RAVN4** | valuation genealogy | Develop multi-step odd-state residue/valuation languages and height-cap consequences beyond the RR-R52.3 two-step obstruction. |
 | **IBEX4** | global composition | Combine local long-gap obligations through cyclic conservation/resource balance; seek a summed defect or impossible seam condition. |
 | **RABT4** | depth adversary | Attempt an unbounded growing-gap family surviving every declared fixed depth/radius; make the method-class quantifiers explicit. |
-| **COBR4** | direct arithmetic | Bypass PCF and seek deterministic zero-specific full-(D) arithmetic/semigroup/Fourier/repayment exclusion. |
-| **OTTR4** | phase / coarea | Test whether phase-minimal/coarea structure gains a genuinely new zero-specific consequence when intersected with full-(D) integer genealogy; avoid generic minimality already refuted. |
+| **COBR4** | direct arithmetic | Bypass PCF and seek deterministic zero-specific full-D arithmetic/semigroup/Fourier/repayment exclusion. |
+| **OTTR4** | phase / coarea | Test whether phase-minimal/coarea structure gains a genuinely new zero-specific consequence when intersected with full-D integer genealogy; avoid generic minimality already refuted. |
 | **WOLF4** | compression limit | Formalize one observation/inference class and distinguish real compression from reconstruction; prove a useful compression theorem or scoped lower bound. |
 | **ORCA4** | synthesis / closure | Maintain the strongest common survivor across A–C, audit nonredundancy against RR-R51–R54/IA17, and pursue any cross-lane lemma that converts local strictness plus global conservation into rejection. |
 
