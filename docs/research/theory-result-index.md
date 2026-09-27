@@ -11203,3 +11203,38 @@ exclusion theorem.
   R1 for all candidate roots and sources; this does not exclude every record
   of that row. The two certificates bound different state variables.
   [Statements, proofs and exact checkers](integer-admissibility/descent-completion/relative-response/results/RR-root-prefix-results.md).
+
+- **Mechanical arrangement and common-histogram coupling (RR-R51).** —
+  *Proved.* Mechanical eligibility bounds short-link capacity; exact forward
+  charging forces long links and conservative rank $\Omega(u/\log u)$ in the
+  height-one, fixed-quadratic-mechanical-root sector. Two-sided capacity,
+  same-root short-gap tuple determinacy and necessary occupancy coupling are
+  retained. Conservative rank is not actual mixing; occupancy is not sufficient.
+  [Statements and proofs](integer-admissibility/descent-completion/relative-response/results/RR-mechanical-arrangement-results.md).
+
+- **Periodic R1 false admission and missing second-step compatibility (RR-R52).** —
+  *Computer-assisted proved.* A complete seven-profile record at $(65,41)$
+  admits a common periodic R1 source at root 383 although no deterministic
+  profile is a zero. A two-dimensional same-tuple source family survives;
+  a zero-sound second-step height cap rejects that record/root.
+  This is relaxation nonexactness, not a positive cycle or whole-row exclusion.
+  [Construction and certificate](integer-admissibility/descent-completion/relative-response/results/RR-periodic-model-gap-results.md).
+
+- **Propagation-closed cycle-core admission and resource codes (RR-R53).** —
+  *Proved.* The separately defined
+  [PCF-R0 comparator](integer-admissibility/descent-completion/relative-response/results/RR-propagation-closed-model.md)
+  preserves R1 at depth one and every genuine zero at every depth. Primitive
+  blocks, exact total-resource codes and common innovation marginals give an
+  exact supplied-root/tuple admission representation; code-priced inequalities
+  give necessary cuts. Bridge peeling is sound, while pure interval splitting
+  alone preserves conservative rank. No root-coverage or generic efficiency claim.
+  [Statements and proofs](integer-admissibility/descent-completion/relative-response/results/RR-propagation-cycle-core-results.md).
+
+- **Exchange-rank structure and propagation contraction (RR-R54).** —
+  *Proved.* A full-interval rank-one core uses one synchronized exchange
+  parameter. General rank $r$ bounds carrier cardinality by $(u+1)^r$;
+  bounded cyclic anchor gaps bound the depth to rejection or determinization.
+  Carrier cardinality is not source affine dimension, and neither small rank
+  nor bounded anchor gaps is forced universally. The finite depth-two audit
+  remains supporting calibration, not an additional promoted bound.
+  [Statements and proofs](integer-admissibility/descent-completion/relative-response/results/RR-propagation-rank-results.md).

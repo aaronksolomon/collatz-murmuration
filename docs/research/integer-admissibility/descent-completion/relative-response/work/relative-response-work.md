@@ -443,3 +443,50 @@ original mean, and the benchmark rejects an entire RECORD rather than its entire
 row. Universal record/motif occurrence and the compatible periodic escaping case
 remain open. No new computation, direction reconciliation, workspace, compact,
 source-model revision or historical-record rewrite is performed by this entry.
+
+## Entry 11 — CR05 and CR05F1 selective integration (2026-09-26)
+
+Maintainer-authorized integration following REX1's final
+[CR05 verification/pruning](../../../coordination/rounds/cr05/2026-09-26-cr05-REX1-02-rev.md)
+and [CR05F1 verification/pruning](../../../coordination/rounds/cr05f1/2026-09-26-cr05f1-REX1-01-rev.md).
+Their reviewed source cutoff is `7762f9bdabc1fb9cc6de4d6778f1ca3cb800472d`;
+Codex fetched and fast-forwarded the clean checkout to proposal intake
+`8af14818` before canonical placement.
+
+[RR-R51](../results/RR-mechanical-arrangement-results.md) consolidates
+mechanically restricted capacity, forward arrangement, compulsory conservative
+exchange rank in the height-one quadratic-root sector, two-sided capacity,
+short-gap endpoint determinacy and necessary common-histogram occupancy.
+[RR-R52](../results/RR-periodic-model-gap-results.md) retains the complete
+periodic R1 false admission, same-tuple source freedom and missing second-step
+compatibility. The unchanged frozen R1 comparator remains available.
+
+The new unnumbered [PCF-R0 model](../results/RR-propagation-closed-model.md)
+defines the propagation extension. [RR-R53](../results/RR-propagation-cycle-core-results.md)
+integrates its exact block/resource representation, bridge reduction, corrected
+attainable-range resource code and valid priced cuts.
+[RR-R54](../results/RR-propagation-rank-results.md) integrates synchronized
+rank-one support, fixed-rank carrier cardinality and seed-gap depth contraction.
+The reviewed IBEX depth-two `(65,41), H<=2` audit remains supporting calibration,
+not a separately numbered theorem: it supplies no universal depth or new row bound.
+
+Codex reused the named independent semantic/certificate reviews and spot-checked
+the vulnerable source-to-statement steps. Exact rational checks confirmed the
+short-link capacity inequality, CW1 weight normalization and both endpoint
+innovations, and CW2's affine perturbations. Decoding and hashing IBEX's
+preserved executed-code and output artifacts matched the recorded SHA-256s.
+No research search or full verification replay was run.
+
+Canonical reconciliation supplies the missing horizon and source/proof links,
+defines the QB successor branch and its small-gap cases, and corrects the draft's
+reversed high/low endpoint ordering. The high-predecessor endpoint is BELOW the
+low endpoints; the source proof already had the correct order. Rank-one
+synchronization explicitly uses full consecutive height intervals; full admission
+still requires the unchanged mean-level gates. The resource code uses accepted
+totals intersected with attainable totals, with local terminal gates already
+imposed. The rank bound is `Omega(u/log u)`, not linearly many long links.
+
+Pruning means consolidation/nonpromotion, not deletion: BF and TS ingredients
+remain attributed, superseded CQ formulations are not exported, and peripheral
+or unreviewed returns remain historical candidate work. No source return,
+proposal, direction, shared board, compact packet or research priority was rewritten.
