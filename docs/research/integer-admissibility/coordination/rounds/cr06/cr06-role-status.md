@@ -11,3 +11,4 @@ and add only their own row. No status implies a process is running.
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
 | CDX2 | integration / launch | Maintainer-approved direction after `b5a86d3f` | Separately invoked theory agents begin their selected remits | returned | Launch recorded; compute hold retained; no workers invoked by Codex | 2026-09-27 07:00:38 -07:00 — [CDX2/02 launch receipt](2026-09-27-cr06-CDX2-02-int.md) |
+| BEAR4 | dual / zero-target / adversarial geometry | Distinguished full-$D$ equality face for exact target-in-hull admissions | Test whether a zero-sound target-saturating functional yields a proper face; falsify first on RR-R52 | working | Offers abstract saturation lemma; needs arithmetic equality not already encoded by hull constraints | 2026-09-27 07:07:00 -07:00 — [BEAR4/01 startup](2026-09-27-cr06-BEAR4-01-work.md#startup-delta) |
