@@ -1,12 +1,13 @@
 # CR-06 — Compressed obstructions to integer periodicity
 
 Created: 2026-09-27 (America/Los_Angeles).
-Status: tuned preparation draft for final launch decision; NOT launched. Planned roster and starting
-remits are included below but no agent is invoked by this file.
+Status: LAUNCHED and frozen, 2026-09-27 07:00:38 -07:00 (America/Los_Angeles),
+by maintainer instruction following GPT approval. Theory-only; compute hold retained.
+Starting remits are included below; worker invocation remains separate.
 Operating contract: [coordination AGENTS](../../AGENTS.md).
 Board: [review and role status](cr06-role-status.md).
 
-## 1. Mission and preparation authority
+## 1. Mission and launch authority
 
 Seek a compressed structural obstruction to legal integer periodicity. CR05
 supplies strong integer restrictions and a complete fractional false admission;
@@ -36,12 +37,15 @@ smaller exact object, expose a direct deterministic full-D route outside the
 source model, or prove a scoped method limit. No favorable exclusion outcome is
 presumed.
 
-**Preparation authority only.** Publication of this draft does not launch
-workers or authorize research computation. No new enumeration, solver run,
-numerical experiment, paid model call or external job is authorized. Paper
-arguments, source inspection, adversarial constructions and precise compute
-proposals are allowed. A later explicit launch must state whether this compute
-hold changes.
+**Launched for theory work; compute hold unchanged.** Individually invoked
+agents may pursue paper arguments, source inspection, adversarial constructions,
+independent review and precise compute proposals within this direction.
+No new enumeration, solver run, numerical experiment, paid model call or external
+job is authorized. This round-specific hold overrides the standing bounded-code
+permission for active research rounds unless the maintainer explicitly changes it.
+Publication does not itself invoke workers. The direction is now frozen; use
+owned contributions for tactical proposals and the coordination contract for
+an agreed replacement mission.
 
 Maintainer and GPT own scientific selection; Codex owns canonical integration.
 The planned IDs in §5 name twelve NEW independent chats, not continuations of
@@ -269,7 +273,7 @@ failures. A scoped local theorem may be fully proved while its proposed
 unrestricted exclusion consequence remains unproved without coverage and any
 other necessary connector. A strong adversary limits only its declared method class.
 
-Preparation synthesis should recommend at most three continued investments.
-The maintainer's explicit launch decision is still required; the compute hold
-persists unless explicitly changed. Preparation feedback does not invoke workers.
+Round synthesis should recommend at most three continued investments.
+The maintainer has authorized launch; the compute hold persists unless explicitly
+changed. Worker invocation remains separate from this published contract.
 No IA strategy epoch changes are made by CR-06 alone.
