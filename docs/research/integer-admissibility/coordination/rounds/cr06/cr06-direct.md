@@ -131,11 +131,8 @@ Two principal falsifiers:
    unbounded family with growing anchor gaps carrying a non-atomic k-depth
    common source but no deterministic zero; or identify the first theorem that
    prevents such a family.
-2. Ignore the relaxation and attack deterministic
-   [
-   ho(L)=Dx
-   ]
-   directly using full-D, cyclic legality, phase/coarea, semigroup/Fourier,
+2. Ignore the relaxation and attack deterministic `ρ(L) = D x` directly
+   using full-D, cyclic legality, phase/coarea, semigroup/Fourier,
    repayment, integer-trace or other zero-specific arithmetic.
 
 A reconstruction-limit result must specify the observation/inference class and
