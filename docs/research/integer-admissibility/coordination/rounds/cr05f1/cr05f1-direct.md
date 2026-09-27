@@ -1,12 +1,13 @@
 # CR-05F1 — propagation-closed periodic corridor fiber
 
-Type: `direct`; preparation draft, **not launched or frozen**.  
+Type: `direct`; **launched and frozen** after explicit maintainer invocation.
 Created: 2026-09-26 19:21 -07:00 (America/Los_Angeles).  
 Relation to CR-05: focused offshoot of CR-05, not a replacement direction.  
 Prepared by: FLDR1 on maintainer instruction.  
 Source baseline: `ee2f2bcc013aa9a571ac5eea1bd0c06397a60568`.  
 Team: three continuing CR-05 lineages: `ORCA3`, `RABT3`, `IBEX3`.  
-Review: pending; preparation/publication does not invoke workers.
+Launch status: the three named continuing instances were explicitly invoked on
+2026-09-26. This status correction changes no scientific scope or source baseline.
 
 **Mission:** determine whether the recent periodic, histogram, endpoint-rigidity and
 false-admission results can be collapsed into one propagation-closed periodic-fiber

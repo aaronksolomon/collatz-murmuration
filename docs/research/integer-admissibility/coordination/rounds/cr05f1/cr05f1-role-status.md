@@ -2,8 +2,9 @@
 
 Round: [propagation-closed periodic corridor fiber](cr05f1-direct.md).  
 Parent: focused offshoot of CR-05.  
-Status: **preparation; not launched**.  Three continuing CR-05 instances are planned.
-Roster presence is not evidence that an instance is running.
+Status: **active; launched by explicit maintainer invocation**.  The three continuing
+CR-05 instances have entered the offshoot; row states remain last-reported states,
+not evidence that an instance is currently running.
 
 At authorized invocation, each agent updates only its own row with its precise target,
 next discriminator, state and owned contribution link.  Roles may change after a
