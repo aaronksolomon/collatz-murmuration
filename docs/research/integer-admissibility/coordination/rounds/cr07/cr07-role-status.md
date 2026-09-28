@@ -1,0 +1,104 @@
+# CR-07 — Roster and live status
+
+Created: 2026-09-28 14:30 -07:00 (America/Los_Angeles).
+Status: PREPARATION. Sixteen fresh level-5 instance slots reserved by maintainer
+request; no slot is an invoked or working agent yet.
+Direction: [cr07-direct](cr07-direct.md).
+Contract: [coordination AGENTS](../../AGENTS.md).
+ID availability checked against the repository path inventory at
+c86fde7e25c2dc37555a94670137c566a27f8b0c.
+
+## Use
+
+This is the sole live board and roster. Initial roles/targets are seeds only.
+On actual invocation, bind the assigned unused ID to that one new lineage,
+create its first contribution and replace only its own row. Never reuse an ID
+already bound to a different instance. Roles and targets may change repeatedly.
+
+Each row describes the latest reported work, not a running-process guarantee.
+Use a claim/object revision and exact contribution-section link; put proofs,
+reasoning, assessment history and peer requests in owned contributions.
+On a pivot name what closed, the next live target and the reason in the linked
+entry. On completion continue to useful active work while the invocation allows.
+
+The initial "reserved" state is preparation-only. Once invoked, use the contract's
+working / awaiting-resume / returned / parked states. A returned contribution
+does not close participation; a later invocation retains the ID and uses the
+next contribution number. No board action invokes another agent.
+
+## Ratings: evidence-backed opportunity, not agent performance
+
+Report four independent dimensions, each 0–4 or "?" (unassessed).
+They attach to the cited result/target revision. For an idea, write "potential"
+explicitly; never present an anticipated theorem as established exclusion.
+A compact cell such as "1; potential 3" separates current evidence from upside.
+Use "—" only when not applicable. Add one sentence in the linked work explaining
+the score and naming the most important remaining condition.
+
+| Dimension | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| N: novelty relative to named strongest prior | Duplicate/equivalent | Corollary, clarification or proof simplification | Strict scoped strengthening or new useful interface | New mechanism/reduction with demonstrated gain | Independently supported change of proof architecture removing a central barrier |
+| E: exclusion power on explicit domain | No demonstrated survivor reduction | Conditional diagnostic or narrow/finite reduction | Proper necessary restriction or meaningful unbounded class excluded | Broad hard-regime exclusion or exhaustive alternative substantially closed | Entire stated round domain excluded; exact coverage and independent review required |
+| A: adversarial strength | No adversarial test | Concrete local flaw or small counterexample | Symbolic family/rigorous obstruction to a stated route under explicit gates | Survives the principal proposed joint restrictions on a meaningful range, or defeats their central inference | Robust method-limit theorem for an explicit method class, identifying the missing arithmetic information |
+| B: breakthrough importance | No strategic change | Local improvement | Opens a useful next discriminator or removes a bottleneck | Resolves a central open interface or redirects the leading investment | Audited major exclusion or decisive structural advance changing the program's options |
+
+N concerns repository comparison; external novelty needs separate support.
+E=4 refers only to the stated round domain, not automatically all Collatz cycles.
+A measures a mathematical adversary's force, not the author's confidence; it
+never requires an actual integer cycle. B may be high for a decisive negative
+result even when E=0. No summed score, automatic rank ordering, or theorem count.
+
+Proof/review is a separate column: idea, conditional, candidate-proof,
+independently-reviewed (exact scope/reviewer link), disputed, refuted,
+or finite-evidence. Canonical promotion is separately recorded when it occurs.
+A high score cannot upgrade proof status. For unaudited claims, assessed impact
+is provisional and explicitly marked as such.
+
+## Live rows
+
+Update only your row; reread the current file immediately before writing and
+preserve all other rows. Prefer publication of the owned result over fighting a
+board conflict, then repair your row against the fresh file. No global lock.
+
+| Agent | Role tags | Target / object revision | Next discriminator | State | N | E | A | B | Proof / review | Needs / offers | Latest update / source |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| ORCA5 | synthesize / coverage (initial) | J/S/M/O portfolio; no object frozen | Identify the strongest live coupling and uncovered branch; do substantive theory while inputs arrive. | reserved | ? | ? | ? | ? | No claim | Fresh instance; may adapt immediately | 2026-09-28 14:30 -07:00; [direction](cr07-direct.md) |
+| RAVN5 | construct / genealogy (initial) | J; no object frozen | Which endpoint-history restriction is lost by separate R20/R25 bounds? | reserved | ? | ? | ? | ? | No claim | Fresh instance; may adapt immediately | 2026-09-28 14:30 -07:00; [direction](cr07-direct.md) |
+| COBR5 | construct / arithmetic (initial) | J; no object frozen | Can repair tails be jointly attained by the same ordered distinct states? | reserved | ? | ? | ? | ? | No claim | Fresh instance; may adapt immediately | 2026-09-28 14:30 -07:00; [direction](cr07-direct.md) |
+| OTTR5 | hard-case / height (initial) | J/M; no object frozen | Find a useful joint restriction retaining arbitrary height; expose height escape. | reserved | ? | ? | ? | ? | No claim | Fresh instance; may adapt immediately | 2026-09-28 14:30 -07:00; [direction](cr07-direct.md) |
+| TIGR5 | construct / multiscale (initial) | S; no object frozen | Define a two-scale cancellation configuration and its exact endpoint interface. | reserved | ? | ? | ? | ? | No claim | Fresh instance; may adapt immediately | 2026-09-28 14:30 -07:00; [direction](cr07-direct.md) |
+| WOLF5 | formalize / repayment (initial) | S/M; no object frozen | Find or refute a transfer from cancellation to repayment with controlled state reuse. | reserved | ? | ? | ? | ? | No claim | Fresh instance; may adapt immediately | 2026-09-28 14:30 -07:00; [direction](cr07-direct.md) |
+| RABT5 | construct / mismatch (initial) | M; no object frozen | Quantify the mismatch/support/height strength actually needed to empty a licensed root region. | reserved | ? | ? | ? | ? | No claim | Fresh instance; may adapt immediately | 2026-09-28 14:30 -07:00; [direction](cr07-direct.md) |
+| HAWK5 | generalize / elegance (initial) | M/O; no object frozen | Seek a simpler invariant or useful-shift alternative with a uniform candidate quantifier. | reserved | ? | ? | ? | ? | No claim | Fresh instance; may adapt immediately | 2026-09-28 14:30 -07:00; [direction](cr07-direct.md) |
+| LYNX5 | adversary / resistant case (initial) | J/S; no object frozen | Construct the strongest declared relaxation surviving the proposed coupling. | reserved | ? | ? | ? | ? | No claim | Fresh instance; may adapt immediately | 2026-09-28 14:30 -07:00; [direction](cr07-direct.md) |
+| FOX5 | adversary / overlap (initial) | S/J; no object frozen | Attack nested windows, wrap, repeated states in charges and hidden independence. | reserved | ? | ? | ? | ? | No claim | Fresh instance; may adapt immediately | 2026-09-28 14:30 -07:00; [direction](cr07-direct.md) |
+| BEAR5 | audit / quantitative power (initial) | M/J; no object frozen | Check whether the first proposed gain reaches the needed scale beyond canonical bounds. | reserved | ? | ? | ? | ? | No claim | Fresh instance; may adapt immediately | 2026-09-28 14:30 -07:00; [direction](cr07-direct.md) |
+| IBEX5 | independent review / interfaces (initial) | J/S/M; no object frozen | Independently derive a vulnerable transfer; audit order maps and quantifiers. | reserved | ? | ? | ? | ? | No claim | Fresh instance; may adapt immediately | 2026-09-28 14:30 -07:00; [direction](cr07-direct.md) |
+| MANT5 | blue-sky / representation (initial) | O; no object frozen | Find an alternative representation retaining integer restrictions lost by scalar projections. | reserved | ? | ? | ? | ? | No claim | Fresh instance; may adapt immediately | 2026-09-28 14:30 -07:00; [direction](cr07-direct.md) |
+| PUMA5 | hard-case / coverage (initial) | O/J; no object frozen | Attack dense irregular, tall or nonconvergent escape through a distinct route. | reserved | ? | ? | ? | ? | No claim | Fresh instance; may adapt immediately | 2026-09-28 14:30 -07:00; [direction](cr07-direct.md) |
+| KITE5 | independent review / novelty (initial) | J/S/M/O; no object frozen | Check the first consequential claim against its strongest prior; test the key step independently. | reserved | ? | ? | ? | ? | No claim | Fresh instance; may adapt immediately | 2026-09-28 14:30 -07:00; [direction](cr07-direct.md) |
+| ELK5 | synthesize / adversary / uptake (initial) | J/S/M/O; no object frozen | Map dependencies and neglected targets; challenge the leading explanation with a precise alternative. | reserved | ? | ? | ? | ? | No claim | Fresh instance; may adapt immediately | 2026-09-28 14:30 -07:00; [direction](cr07-direct.md) |
+
+## Selecting the next live target
+
+Read relevant latest entries, not just scores. Prefer an exclusion-critical
+unresolved lemma, a falsifiable high-upside opening, an independent check of a
+central claim, or a neglected hard case. Before joining a populated target,
+state a distinct contribution. A low-rated negative result can be the most
+valuable next input when it prevents a dead-end investment.
+
+When a breakthrough is proposed, link the minimal claim and request independent
+derivation plus an adversary. Allow temporary regrouping; protect orthogonal
+work and keep claims conditional until audited. Any agent may identify a new
+target in owned work and expose it through its own row. The direction's J/S/M/O
+labels are entry points, not an exhaustive menu.
+
+The latest scoped synthesis, initially offered by ORCA5/ELK5, is linked from
+its author's row and should identify at most three leading investments plus
+uncovered alternatives. Other agents can disagree in their own work and rows.
+There is no mutable shared ranking table or separate task queue.
+
+At suspension/return preserve the exact next discriminator, dependencies,
+relevant source checkpoint and useful partials. Stop only for an explicit stop,
+practical invocation/resource limits, or a documented absence of useful in-scope
+work after checking alternatives. Do not poll or imply background continuation.
