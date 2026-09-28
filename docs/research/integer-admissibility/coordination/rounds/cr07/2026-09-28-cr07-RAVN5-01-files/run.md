@@ -25,3 +25,7 @@ This tests whether R20's discarded *ordered* prefix legality, rather than a seco
 Second run completed: 128121 words, 26121396 prefix comparisons, all 60 records. At k=7 and 10, no legal history in either row with endpoint heights <=2 has residue -1; raw E-windows retain that residue. No asymptotic claim.
 
 Third bounded run preregistered: verify the unresolved-history counts through deterministic negative Collatz paths ending at -1, using the analytically derived bound N < 2^(h+1) Lambda (1+k/3) for the starting magnitude. Same 60 row/k/h combinations; exact rational ceiling; abort if ceiling exceeds 500; <=300000 negative steps. For each odd N in the bound, iterate x -> (3x+1)/2^v2(3x+1) for k steps, retain endpoint -1 and the same exact legal-prefix criterion. Compare distinct word counts with the second implementation's unresolved_words. Command: python3 code/shadow_check.py > outcomes/shadow-stdout.txt. Output results/shadow-check.json. This is a structurally different finite code cross-check, not independent mathematical peer review.
+
+## Terminal outcome
+
+All three jobs completed. Negative-shadow check: all 60 unresolved-history counts match; 6132 negative steps; maximum strict starting-magnitude ceiling 132. No limit was expanded. Code, exact JSON records and terminal text are linked in the owning contribution's Finite calibration and reproducibility section. The completed jobs are not running in the background.
