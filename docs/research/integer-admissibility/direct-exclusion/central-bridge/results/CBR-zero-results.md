@@ -536,6 +536,7 @@ of closed intervals. Closing strict endpoints weakens a rejection test safely.
 | CBR-R22 | Minimize root/height ceilings. |
 | CBR-R23 | Use the corrected deficit cutoff only. |
 | Other proved demands $\mathcal C>D_i$ | Take $\max_iD_i$, not a sum without disjoint charging. |
+| CBR-R28 actual-root floor | Retain its candidate/branch quantifier and the same witness. |
 | A separately proved floor $F$ | Retain its exact domain; no numerical basin is assumed here. |
 | CBR-R25 | Evaluate capacity in a window for the same root and height. |
 
@@ -610,6 +611,195 @@ physical-gap histogram.
 **Provenance.** LYNX4/04 L4-T2/T4, independently checked at integration.
 FOX-F40 is related intrinsic-support evidence, not a duplicate promotion.
 
+## CBR-R28 — Source-shift mismatch and actual-root connector
+
+**Status: Proved.** Retain the common least-period deterministic-zero context
+and fix $1\le p<u$. In repayment order put
+$q_t=[X^{[tz]_u}]R_p$, $\beta_t=[X^{[tz]_u}]B_{R_p}$.
+CBR-R21 gives $\beta_t\ne0$ at every phase.
+List the nonzero source positions as cyclically lifted
+$\sigma_1,\ldots,\sigma_{s_p}$, and define
+```math
+\ell_j=\sigma_j-\sigma_{j-1}-1,\quad
+r_j=v_3(\beta_{\sigma_j}),\quad
+d_j=r_{j-1}-\ell_j=v_3(\beta_{\sigma_j-1}),\quad
+m_j=v_3(q_{\sigma_j}).
+\tag{CBR-R28.1}
+```
+Valuations of signed nonzero integers mean valuations of their absolute values.
+At a nonzero source site the recurrence
+$3\beta_{\sigma_j}=2^{1+a_{\sigma_j-1}}\beta_{\sigma_j-1}-q_{\sigma_j}$
+defines the nonnegative cancellation depth
+$\kappa_j=r_j+1-\min(d_j,m_j)$.
+Put
+```math
+E_p=\sum_j(d_j-m_j)_+,\qquad
+K_p=\left\lceil\frac{u+E_p}{s_p}\right\rceil.
+\tag{CBR-R28.2}
+```
+Then the exact mismatch balance and its concentration consequence are
+```math
+\sum_j\kappa_j=u+E_p,\qquad
+\max_jv_3(\beta_{\sigma_j})\ge K_p-1.
+\tag{CBR-R28.3}
+```
+
+**Bound Result.** Define
+$M_\theta(x)=\min\{m_{\mathrm{mech}},\Lambda x\}$.
+For $U_p=2s_pH_p/(3\delta)$ and $T_p=\lceil\log_3U_p\rceil$ as in
+CBR-R21, one has simultaneously
+```math
+K_p\le T_p,\qquad u+E_p\le s_pT_p,\qquad
+M_\theta(x)>\frac{3^{K_p-2}}{2^{M+1}},\qquad
+x>\frac{3^{K_p-2}}{\Lambda2^{M+1}}.
+\tag{CBR-R28.4}
+```
+Also, for $x_*=\min_tx_t$,
+```math
+x_*>\frac{x}{\Lambda}>
+\frac{3^{K_p-2}}{\Lambda^22^{M+1}}.
+\tag{CBR-R28.5}
+```
+
+**Proof.** Across the preceding zero-source run, the recurrence decreases
+ternary valuation by exactly one per step; hence $d_j=r_{j-1}-\ell_j$
+and $d_j\ge0$. The valuation-of-a-difference inequality gives
+$\kappa_j\ge0$ and
+$\kappa_j=r_j-r_{j-1}+\ell_j+1+(d_j-m_j)_+$.
+Summing uses $\sum_j(\ell_j+1)=u$, proving the balance.
+Some $\kappa_j\ge K_p$, so $r_j+1\ge K_p$.
+Thus $3^{K_p-1}\le|\beta_{\sigma_j}|<U_p$ by (CBR-Z.5);
+integrality of $K_p$ gives $K_p\le\lceil\log_3U_p\rceil$.
+
+For completeness, the same-source mechanical envelope
+$v_t=2^{-L_t}x_t<2M_\theta(x)$ follows as in
+[RR-R49.1](../../../descent-completion/relative-response/results/RR-integer-island-results.md#rr-r491--two-ended-integrality-and-the-same-source-state-bound).
+Its root part was proved in (CBR-Z.7). For the other part, the positive cyclic
+Green inverse sends $2^{-L_t}\le1$ to at most the mechanical response.
+The mechanical exponents in the cycle rerooted at $t$ are
+$m_{t+j}-m_t\in\{m_j,m_j+1\}$; the $j=0$ exponent is zero.
+Termwise comparison of the positive numerator with twice the root
+mechanical numerator therefore gives a strict bound $2m_{\mathrm{mech}}$.
+
+Each coefficient $b_j$ of $B_{\mathcal V_L}$ equals $2^Mv_t$, so
+$0<b_j<2^{M+1}M_\theta(x)$.
+Every transformed repayment coefficient is $b_a-b_b$ or $2b_a-b_b$,
+giving the conservative bound
+$0<|\beta_t|<3\cdot2^{M+1}M_\theta(x)$.
+Combine with $3^{K_p-1}\le|\beta_{\sigma_j}|$ to prove (CBR-R28.4).
+The factor three is sufficient, not optimal.
+
+Finally the positive prefix expansion in the proof of (CBR-Z.7) yields
+$v_t\ge(3^t/2^{m_t})x>x/\Lambda$ for $0\le t<u$;
+at $t=0$ the second inequality follows from $\Lambda>1$.
+Since $x_t\ge v_t$, (CBR-R28.5) follows.
+
+### Row-arithmetic corollaries and their dominance boundary
+
+**Status: Proved.** **Bound Result.** Set
+```math
+\mathfrak a_{n,u}=
+\begin{cases}
+2,&n/u\text{ is not a convergent of }\lambda_3,\\
+a_++2,&n/u\text{ is a convergent, with next digit }a_+,
+\end{cases}
+\quad
+\mathcal A_{n,u}(M)=
+2+\log_3\!\left(
+\frac{\Lambda^22^{M+1}\mathfrak a_{n,u}u^2}{3\log2}
+\right).
+\tag{CBR-R28.6}
+```
+Then
+```math
+x_*<\frac{\mathfrak a_{n,u}u^2}{3\log2},\quad
+x<X_{\mathrm{row}}:=\frac{\Lambda\mathfrak a_{n,u}u^2}{3\log2},\quad
+K_p<\mathcal A_{n,u}(M),\quad
+s_p>\frac{u+E_p}{\mathcal A_{n,u}(M)}.
+\tag{CBR-R28.7}
+```
+On a convergent row this includes
+```math
+a_++2>
+\frac{3\log2}{u^2}\frac{3^{K_p-2}}{\Lambda^22^{M+1}}.
+\tag{CBR-R28.8}
+```
+
+**Proof.** The cycle product gives
+$0<n/u-\lambda_3
+=\sum_t\log(1+1/(3x_t))/(u\log2)<1/(3x_*\log2)$.
+Use the classical continued-fraction facts imported with TIGR-C1/C2:
+a reduced nonconvergent has error at least $1/(2u^2)$
+(Legendre's criterion), while a convergent with next digit $a_+$
+has error greater than $1/((a_++2)u^2)$.
+The latter also follows from the exact convergent-tail formula
+$|\lambda_3-p_k/q_k|
+=1/(q_k(\alpha_{k+1}q_k+q_{k-1}))$,
+where $a_+<\alpha_{k+1}<a_++1$.
+This proves the state ceiling directly on both branches, without a
+large-minimum assumption. Combine with (CBR-R28.5); the strict bound on
+$K_p$ yields the support and next-digit corollaries.
+TIGR-C1/C2 and RAVN-C20 were independently accepted in ORCA4/07.
+
+**Discussion.** The row-arithmetic support bound is a subordinate
+corollary, not a stronger replacement for the Green bound when both retain
+the same $E_p$. More precisely, put $G_p=1+\log_3U_p$. Then
+```math
+K_p\le T_p<G_p<\mathcal A_{n,u}(M).
+\tag{CBR-R28.9}
+```
+Indeed the above error lower bounds give
+$\log\Lambda\ge\log2/(\mathfrak a_{n,u}u)$.
+For $\Lambda>1$,
+$\Lambda^2\delta=\Lambda(\Lambda-1)>\log\Lambda$.
+Using $H_p<2^{M+1}$ and $s_p\le u$,
+```math
+3^{\mathcal A_{n,u}(M)-G_p}
+=\frac{3\Lambda^22^M\mathfrak a_{n,u}u^2\delta}
+{s_pH_p\log2}
+>\frac{3u}{2s_p}\ge\frac32.
+\tag{CBR-R28.10}
+```
+This establishes strict dominance at the common mismatch-aware scope.
+It does not compare a bound retaining $E_p$ with one that has discarded it.
+
+### Actual-root use and quantifiers
+
+For one candidate zero, define
+$X_{\mathrm{src}}(p)=3^{K_p-2}/(\Lambda2^{M+1})$.
+Its root must lie in $(X_{\mathrm{src}}(p),X_{\mathrm{row}})$ and in
+every licensed CBR-R20/CBR-R26 root region.
+If one forbidden band $[v,\ell]$ has
+$X_{\mathrm{src}}(p)\ge v$ and $\ell\ge X_{\mathrm{row}}$,
+that candidate cannot be a zero.
+
+A whole branch is rejected only when these conditions are established
+uniformly for every possible zero in it. For example, branch bounds
+$M\le\overline M$, $s_p\le\overline s$, $E_p\ge\underline E$
+license the root floor
+$3^{\lceil(u+\underline E)/\overline s\rceil-2}/
+(\Lambda2^{\overline M+1})$.
+The shift may depend on the candidate if its existence and bounds are
+proved with that quantifier. Merely evaluating a candidate-dependent floor
+does not exclude its entire row.
+
+**Scope and prior relationship.** The exact $E_p$ identity refines the
+COBR-C15/WOLF-T34 demand. The Green consequence refines CBR-R21 using that
+same identity. The actual-root transfer is a useful common-root interface;
+its scissors are an application of CBR-R26, not a separate mechanism.
+If $E_p$ is discarded, the floor with $K_p=\lceil u/s_p\rceil$ already
+follows by combining the existing longest-zero-run argument with the same
+actual-state envelope. Positive mismatch strengthens the exponent only
+when it raises the ceiling in $K_p$.
+Neither a useful shift nor uniform exclusion is proved.
+
+**Provenance.** RABT4/05 R8.1–R8.5; exact balance and root constants
+independently checked in
+[VINT6/02](../../../coordination/rounds/cr06/2026-09-28-cr06-VINT6-02-rev.md).
+COBR4/03 C15 supplies the recurrence; CBR-R21 supplies nonvanishing.
+The mismatch-aware Green formulation and the explicit dominance comparison
+record the integration review's consolidation.
+
 ## Open boundary
 
 These packages impose simultaneous necessary conditions and retain a
@@ -620,7 +810,8 @@ charge, or uniformly exclude the middle/dense-support range.
 ## Source map
 
 Exact source blobs and correction dependencies are recorded in
-[VINT6/01](../../../coordination/rounds/cr06/2026-09-28-cr06-VINT6-01-int.md).
+[VINT6/01](../../../coordination/rounds/cr06/2026-09-28-cr06-VINT6-01-int.md)
+and the [RABT connector review](../../../coordination/rounds/cr06/2026-09-28-cr06-VINT6-02-rev.md).
 
 | Package | Principal source claims |
 |---|---|
@@ -632,3 +823,4 @@ Exact source blobs and correction dependencies are recorded in
 | CBR-R25 | COBR4/04 C36/C40; COBR-C29; WOLF4/04 T41; ORCA-O46 |
 | CBR-R26 | OTTR-Q7; RAVN-C30/C31; ORCA first O41 |
 | CBR-R27 | LYNX4/04 L4-T2/T4 |
+| CBR-R28 | RABT4/05 R8.1–R8.5; COBR-C15; TIGR-C1/C2; RAVN-C20 |

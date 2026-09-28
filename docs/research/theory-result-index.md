@@ -9973,6 +9973,8 @@ Canonical source:
 
 - **[Legal all-shift resistance at fixed height histogram (CBR-R27)](integer-admissibility/direct-exclusion/central-bridge/results/CBR-zero-results.md#cbr-r27--legal-all-shift-resistance-at-fixed-height-histogram).** — *Proved for legal bridges.* For every sufficiently large coprime positive row, fixed-height-histogram bridges can have linear support and logarithmically bounded zero runs for every source shift. This is a geometry-only method limit, not an integer survivor.
 
+- **[Source-shift mismatch and actual-root connector (CBR-R28)](integer-admissibility/direct-exclusion/central-bridge/results/CBR-zero-results.md#cbr-r28--source-shift-mismatch-and-actual-root-connector).** — *Proved.* Exact cancellation demand $u+E_p$ strengthens the all-shift Green condition and forces an actual-root floor. Candidate/branch quantifiers remain explicit. Continued-fraction support formulas are valid subordinate corollaries, strictly weaker than the Green condition at equal mismatch information; no useful-shift existence is proved.
+
 - **Exact counterexamples to the universal span–pin target (CBR-C2).** —
   *Computer-assisted proved on the 5,874-record CBR-E2 sampled domain.*
   Exact CRT minima and certified algebraic-root sign evaluation give 5,844

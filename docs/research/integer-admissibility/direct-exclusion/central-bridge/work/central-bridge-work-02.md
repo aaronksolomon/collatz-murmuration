@@ -220,3 +220,34 @@ activate a new round, computation or strategy replacement.
 
 No frozen directions, historical source proofs, previous ledger entries or
 existing compact exports were rewritten. No research computation was run.
+
+## Entry 3: RABT Source-Shift Connector Reviewed And Retained
+
+Date: 2026-09-28. Maintainer requested the detailed review left open in
+Entry 2. [VINT6/02](../../../coordination/rounds/cr06/2026-09-28-cr06-VINT6-02-rev.md)
+pins the source versions and records the independent analytic audit.
+
+**Promoted:** [CBR-R28](../results/CBR-zero-results.md#cbr-r28--source-shift-mismatch-and-actual-root-connector).
+RABT-R8's exact cancellation demand $\sum\kappa_j=u+E_p$ and its
+actual-root/minimum-state lower bounds are accepted. The same identity
+strengthens CBR-R21 to $u+E_p\le s_pT_p$.
+The root connector can be intersected with CBR-R20/CBR-R26.
+
+**Pruning/novelty:** without $E_p$, the root floor is already obtained from
+the old longest-zero-run argument plus the actual-state envelope.
+The continued-fraction support/next-digit formulas are valid corollaries,
+but the mismatch-aware Green bound uniformly dominates their support
+condition. Keep them as interpretation, not another independent resource.
+The R8.5 scissors are an application of CBR-R26.
+
+**Scope:** the floor depends on the same candidate's $M,s_p,E_p$.
+Whole-branch exclusion needs uniform bounds or a proved useful-shift
+existence statement for every hypothetical zero in that branch.
+Neither is supplied by the connector. Positive mismatch increases the
+required cancellation and does not provide extra escape capacity.
+Its promising retained role is the actual-root interface; it has not
+closed the common-witness compatibility question.
+
+This resolves the RABT source-level hold in Entry 2. No frozen source,
+earlier ledger entry, existing CBR-R20–R27 statement, direction or compute
+authorization is altered.
