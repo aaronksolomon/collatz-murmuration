@@ -38,12 +38,18 @@ the score and naming the most important remaining condition.
 | Dimension | 0 | 1 | 2 | 3 | 4 |
 |---|---|---|---|---|---|
 | N: novelty relative to named strongest prior | Duplicate/equivalent | Corollary, clarification or proof simplification | Strict scoped strengthening or new useful interface | New mechanism/reduction with demonstrated gain | Independently supported change of proof architecture removing a central barrier |
-| E: exclusion power on explicit domain | No demonstrated survivor reduction | Conditional diagnostic or narrow/finite reduction | Proper necessary restriction or meaningful unbounded class excluded | Broad hard-regime exclusion or exhaustive alternative substantially closed | Entire stated round domain excluded; exact coverage and independent review required |
+| E: exclusion power on explicit domain | No demonstrated survivor restriction | Conditional diagnostic or limited restriction | Strong new necessary condition, substantive structural restriction or class exclusion | New whole-row exclusion mechanism, broad hard-regime exclusion or exhaustive alternative substantially closed | Entire stated round domain excluded; exact coverage and independent review required |
 | A: adversarial strength | No adversarial test | Concrete local flaw or small counterexample | Symbolic family/rigorous obstruction to a stated route under explicit gates | Survives the principal proposed joint restrictions on a meaningful range, or defeats their central inference | Robust method-limit theorem for an explicit method class, identifying the missing arithmetic information |
 | B: breakthrough importance | No strategic change | Local improvement | Opens a useful next discriminator or removes a bottleneck | Resolves a central open interface or redirects the leading investment | Audited major exclusion or decisive structural advance changing the program's options |
 
 N concerns repository comparison; external novelty needs separate support.
 E=4 refers only to the stated round domain, not automatically all Collatz cycles.
+Apply the [success hierarchy](cr07-direct.md#success-hierarchy-and-sustained-research):
+whole-row exclusion is the leading objective, but universal necessary conditions,
+structural reductions and severe method limits can outrank narrow exclusions in
+strategic importance. State row versus bridge-class coverage and the remaining
+complement. Infinitude alone earns no rating; finite whole-row exclusion is not
+automatically low-value. Enabling interfaces may have high N/B and low E.
 A measures a mathematical adversary's force, not the author's confidence; it
 never requires an actual integer cycle. B may be high for a decisive negative
 result even when E=0. No summed score, automatic rank ordering, or theorem count.
