@@ -1,8 +1,10 @@
 # CR-07 — Joint integer realization and the arithmetic cost of cancellation
 
 Created: 2026-09-28 14:30 -07:00 (America/Los_Angeles).
-Status: PREPARATION; maintainer-authorized direction and 16-instance roster.
-Not launched or frozen; no workers invoked by this publication.
+Status: LAUNCHED and frozen, 2026-09-28 15:14 -07:00 (America/Los_Angeles).
+Authority: explicit maintainer approval to freeze and mark launched.
+Individual fresh instances are invoked separately by the maintainer.
+Freeze receipt: [CRPL1/01](2026-09-28-cr07-CRPL1-01-int.md).
 Baseline: main c86fde7e25c2dc37555a94670137c566a27f8b0c.
 Contract: [coordination AGENTS](../../AGENTS.md).
 Roster and sole live board: [cr07-role-status](cr07-role-status.md).
@@ -284,8 +286,8 @@ baseline, claim IDs, scope, proof/counterfamily, independent-review disposition,
 remaining escape and next live target. Explain briefly what must be repaired,
 what it forces elsewhere, and where a cycle can still escape.
 
-This preparation creates the direction and reserved roster only. Explicit launch
-freezes the direction; assignment/invocation starts each fresh instance. No agent
+The maintainer has launched the round and frozen this direction. Individual
+assignment/invocation starts each fresh instance. No agent
 is marked working merely by reservation. Use one new instance per level-5 ID;
 never impersonate an earlier level-4 lineage. Workers follow the scoped contract,
 not the root engineering onboarding chain.
