@@ -19,3 +19,9 @@ First run completed: Python 3 standard library, 128121 word evaluations, all k=1
 Second run preregistered before execution: same two rows, k<=10, h<=2, same E<=19 and word limit 500000. Add the exact legal-prefix criterion for each distinct mechanical k-window and initial height 0..h, requiring terminal height 0..h. Check existence by max prefix deficit and endpoint-height interval; do not enumerate integer orbits. At most 50 million prefix comparisons; stop if exceeded. Record raw and legal word/residue counts, unresolved residue -1 counts and one witness word/phase/initial height if it survives. Command: python3 code/legal_audit.py > outcomes/legal-stdout.txt. Checkpoint after each k in results/legal-audit.json.
 
 This tests whether R20's discarded *ordered* prefix legality, rather than a second congruence factor, removes the deepest repair-compatible ancestry. Finite counts alone cannot give uniform exclusion.
+
+## Legal-prefix outcome and negative-shadow cross-check plan
+
+Second run completed: 128121 words, 26121396 prefix comparisons, all 60 records. At k=7 and 10, no legal history in either row with endpoint heights <=2 has residue -1; raw E-windows retain that residue. No asymptotic claim.
+
+Third bounded run preregistered: verify the unresolved-history counts through deterministic negative Collatz paths ending at -1, using the analytically derived bound N < 2^(h+1) Lambda (1+k/3) for the starting magnitude. Same 60 row/k/h combinations; exact rational ceiling; abort if ceiling exceeds 500; <=300000 negative steps. For each odd N in the bound, iterate x -> (3x+1)/2^v2(3x+1) for k steps, retain endpoint -1 and the same exact legal-prefix criterion. Compare distinct word counts with the second implementation's unresolved_words. Command: python3 code/shadow_check.py > outcomes/shadow-stdout.txt. Output results/shadow-check.json. This is a structurally different finite code cross-check, not independent mathematical peer review.
