@@ -40,3 +40,20 @@ Checkpoint every completed `z`; terminal counters include rows, histograms and c
 - A witness proves C4.2 is not a formal consequence of merely passing the canonical R25.3 total-depth capacity plus histogram sum/weight constraints. It remains only a relaxation witness until additional gates are imposed.
 - No witness proves nothing globally; it triggers either a larger authorized bounded search or an analytic dominance attempt.
 - If a witness appears, the next mathematical task is to identify the omitted gate that might kill it before claiming exclusion power.
+
+## Outcome
+
+First naive exhaustive implementation exceeded the local 60-second execution window; no terminal result from that attempt is used.
+
+An equivalent monotonicity reduction then completed the declared domain. For each histogram, `U1(B)` and the canonical total capacity are nondecreasing in `B`. The checker finds the largest `B <= B_MAX` with `U1(B) < R_hist`; if the old total capacity still cannot reach any eligible row there, no smaller `B` can be a separation witness.
+
+Terminal result:
+- all `z <= 40` completed;
+- 215,306 positive-gap histograms checked;
+- all coprime positive-`D` rows with `u <= 80` for those histograms covered;
+- all integer ceilings `3 <= B <= 20,000` covered by monotonicity;
+- **no tuple passed CBR-R25 total-depth capacity while failing CORB5/C4.2**.
+
+Disposition: finite evidence only. This materially lowers the priority of C4 as a new exclusion inequality and motivates an analytic dominance attempt or a pivot. It does not prove C4.2 follows from R25 globally.
+
+Reproducible checker: `code/c4_dominance_search.py`.
