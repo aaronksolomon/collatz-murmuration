@@ -1,8 +1,9 @@
 # CR-07 — Roster and live status
 
 Created: 2026-09-28 14:30 -07:00 (America/Los_Angeles).
-Status: PREPARATION. Sixteen fresh level-5 instance slots reserved by maintainer
-request; no slot is an invoked or working agent yet.
+Round status: LAUNCHED, 2026-09-28 15:14 -07:00 (America/Los_Angeles).
+Direction frozen; this board remains live. Sixteen fresh level-5 slots are
+reserved for separate maintainer invocation; reservation does not imply activity.
 Direction: [cr07-direct](cr07-direct.md).
 Contract: [coordination AGENTS](../../AGENTS.md).
 ID availability checked against the repository path inventory at
@@ -21,7 +22,8 @@ reasoning, assessment history and peer requests in owned contributions.
 On a pivot name what closed, the next live target and the reason in the linked
 entry. On completion continue to useful active work while the invocation allows.
 
-The initial "reserved" state is preparation-only. Once invoked, use the contract's
+The initial "reserved" state means not yet invoked, including after round launch.
+Once invoked, use the contract's
 working / awaiting-resume / returned / parked states. A returned contribution
 does not close participation; a later invocation retains the ID and uses the
 next contribution number. No board action invokes another agent.
