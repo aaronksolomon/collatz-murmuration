@@ -10,16 +10,21 @@ New independent level-5 instances; no CR06 actor continuity is implied.
 
 ## Mission and freedom
 
-> Determine whether the cancellations needed to evade bridge obstructions can
-> be jointly realized by one least-period positive integer orbit. Establish a
-> nonredundant arithmetic cost of that joint realization, or exhibit the precise
-> surviving freedom that shows what additional information is needed.
+> Advance whole-row exclusion of positive integer cycles by deriving strong
+> zero-necessary arithmetic and structural restrictions, excluding substantial
+> classes, or proving consequential limits of proposed methods. The leading
+> question is whether the cancellations needed to evade bridge obstructions can
+> be jointly realized by one least-period integer orbit; any stronger route to
+> the shared exclusion objective is in scope.
 
 CR06 is integrated. CR07 starts from its retained results, not its obsolete
 candidate claims. The first investment is coupling cancellation to genealogy,
 state capacity and repayment on the same witness. Two adjacent discrepancy
 scales are a useful first experiment, not a prescribed proof architecture.
 A stronger new direction serving the mission outranks these starting routes.
+Joint realization and cancellation cost are leading hypotheses, not compulsory
+forms of a successful result. Structural, arithmetic, geometric or other exact
+approaches may replace them when the new route has a sharper consequence.
 
 The maintainer explicitly requests adaptive roles/targets and sustained work.
 Agents select, change and combine roles; initial roster entries are launch seeds,
@@ -99,7 +104,7 @@ An opening does not need permission merely because it was absent from this list.
 
 | Outcome at a discriminator | Preserve | Next action |
 |---|---|---|
-| Nonredundant joint restriction | Exact theorem, source revision, common-witness transfer, strict improvement | Independent audit; attempt exclusion on a meaningful unbounded stratum; globalize only with coverage. |
+| Nonredundant joint restriction | Exact theorem, source revision, common-witness transfer, strict improvement | Independent audit; seek whole-row coverage, a stronger zero-necessary condition, or a substantial class exclusion; choose the highest-leverage consequence. |
 | Promising but unreviewed breakthrough | Minimal central lemma, vulnerable step, dependencies, intended consequence | Recruit an independent derivation and adversarial attack; other development stays conditional; protect an orthogonal route. |
 | Coupling is redundant or reconstructive | Equivalence/redundancy proof or explicit reconstruction cost | Stop that derivation; identify a specific omitted ordering/history datum in J or move to O. |
 | Bound is valid but too weak/non-firing | Quantitative gap to the required scale | M determines required strength; pursue a mechanism capable of supplying it or retire the bound as supporting. |
@@ -108,10 +113,47 @@ An opening does not need permission merely because it was absent from this list.
 | Result is restricted to an easy branch | Proven scope and uncovered complement | Transfer effort to tall, irregular, dense or nonconvergent cases; keep a substantive hard-case route active. |
 | Unforeseen outcome | Exact witness/debt and affected conclusions | Reframe collaboratively within scope; pause only dependent computation pending its revised bounded plan. |
 
-Success: an exclusion on an explicit unbounded class; a demonstrably stronger
-necessary restriction or structural reduction; or a precise method limit that
-changes the next investment. Finite cases may falsify/calibrate/discharge a named
-proof obligation. More rows, constants or theorem labels alone are not the goal.
+## Success hierarchy and sustained research
+
+**The leading objective is whole-row exclusion:** prove that a specified row,
+or a characterized family of rows, admits no deterministic zero. This quantifies
+over every eligible bridge in each row, not only a selected height, support,
+root window or other stratum. Uniform exclusion across the round domain is the
+strongest outcome; a new mechanism closing even one previously unresolved row
+can be significant. An infinite family of special bridges is not whole-row
+exclusion merely because its parameters are unbounded.
+
+Below that objective, the following are substantial, complementary successes.
+They are not a rigid total ranking: a universal necessary condition or decisive
+method barrier can matter more than a narrow exclusion theorem.
+
+| Outcome | What makes it substantive | Required scope / next leverage |
+|---|---|---|
+| Strong necessary condition on a zero | A new unavoidable relation, alternative, quantitative bound, rigidity or compatibility condition beyond the strongest applicable prior; it need not immediately exclude a row. | State whether it holds for all zeros or a branch, what freedom it removes, and which remaining condition could turn it into exclusion. Distinguish a new coupling from separate old inequalities. |
+| Infinite or otherwise substantial class exclusion | A nonvacuous, previously unresolved family is excluded by a structural mechanism; examples include row families or candidate classes within rows. | Distinguish row coverage from bridge-class coverage; state parameter range, boundary exceptions and complement. Infinitude alone does not establish importance. |
+| Other structural restrictions or reductions | Constrain possible roots, histories, ordering, discrepancy, height/support, valuations or joint realization; force an exhaustive alternative, finite exceptional set, rigidity, or a genuinely simpler sufficient exclusion task. | Show the proved implication from zeros, gain over prior knowledge, information retained/lost, and a usable next theorem. A relabeling or complete reconstruction of the original problem is not a reduction. |
+| Severe method limitation | A robust counterfamily, indistinguishability result, unavoidable loss, or impossibility theorem shows that a specified method/observation class cannot deliver the needed exclusion under its declared premises. | Name the method and gates tested, quantify the surviving freedom or shortfall, and identify necessary additional information or a justified route to retire. An isolated flawed lemma or failed attempt is not by itself a severe limitation. |
+| Enabling interface or proof simplification | Resolve a central dependency, establish a missing transfer, or substantially simplify a proof so that previously inaccessible coverage or composition becomes tractable. | Name the exact downstream obligation unlocked and verify the transfer; explain strategic importance separately from direct exclusion power. |
+
+Judge impact by breadth, strength, novelty relative to the applicable prior,
+and consequences for the remaining obstruction. Do not demand an actual integer
+survivor to demonstrate strict improvement: separation on an explicitly stated
+prior relaxation, a proved implication comparison, or a resolved prior proof
+debt can establish the gain. Do not mistake a relaxed survivor for an integer one.
+
+A finite exact result can be important when it establishes new whole-row
+exclusion, resolves a critical exceptional case, falsifies a central inference,
+or reveals a general mechanism. Routine census extension is supporting work.
+An asymptotic bound must expose a meaningful restriction or required scale;
+being unbounded, sharper by a constant, or newly named is insufficient alone.
+
+These outcomes are milestones, not automatic stopping conditions. After each,
+ask whether to strengthen it, extend coverage, combine it on the same witness,
+resolve its hardest escape, or pursue a newly opened direction. A severe method
+limit should redirect effort to the missing information or another live route.
+The round can sustain successive discoveries without requiring every agent or
+phase to end in an infinite-class exclusion. Round closure remains an explicit
+scoped disposition under the coordination contract.
 
 ## Adaptive work and breakthrough response
 
