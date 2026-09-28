@@ -1,0 +1,24 @@
+completed_k=10; evaluations=128121; prefix_comparisons=26121396
+u z k h words residues unresolved_words
+41 24 4 0 16 13 0
+41 24 4 1 52 31 1
+witness {'word': (3, 1, 1, 1), 'phase': 1, 'initial_height': 1}
+41 24 4 2 103 43 2
+witness {'word': (1, 1, 1, 1), 'phase': 0, 'initial_height': 0}
+101 61 4 0 16 13 0
+101 61 4 1 52 31 1
+witness {'word': (3, 1, 1, 1), 'phase': 4, 'initial_height': 1}
+101 61 4 2 103 43 2
+witness {'word': (1, 1, 1, 1), 'phase': 0, 'initial_height': 0}
+41 24 7 0 226 196 0
+41 24 7 1 859 529 0
+41 24 7 2 2086 916 0
+101 61 7 0 235 198 0
+101 61 7 1 945 573 0
+101 61 7 2 2283 947 0
+41 24 10 0 2491 2108 0
+41 24 10 1 11216 7269 0
+41 24 10 2 30915 14719 0
+101 61 10 0 4093 3557 0
+101 61 10 1 17293 10734 0
+101 61 10 2 46795 20115 0
