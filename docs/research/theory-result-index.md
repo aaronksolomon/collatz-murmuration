@@ -9957,6 +9957,22 @@ Canonical source:
   bound gives $m_{\max}=O(\log u)$ and $K=\Omega(u/\log u)$ throughout the
   closest-row low-height domain.
 
+- **[Bounded genealogy and root-feedback bands (CBR-R20)](integer-admissibility/direct-exclusion/central-bridge/results/CBR-zero-results.md#cbr-r20--bounded-genealogy-and-root-feedback-bands).** — *Proved.* Short past-valuation words bound low-height endpoint multiplicity and force forbidden bands for one actual root. Includes the dense-support binary-word refinement; demands are alternatives, not additive.
+
+- **[All-source-shift repayment nonvanishing (CBR-R21)](integer-admissibility/direct-exclusion/central-bridge/results/CBR-zero-results.md#cbr-r21--all-source-shift-repayment-nonvanishing).** — *Proved.* On least-period integer-admissible bridges, every nonzero deterministic source shift has full-support repayment. Gives unit-free support and temporal chord-run bounds; excludes supercritical shields only in this source family.
+
+- **[Physical rise mass cancels repayment amplitude (CBR-R22)](integer-admissibility/direct-exclusion/central-bridge/results/CBR-zero-results.md#cbr-r22--physical-rise-mass-cancels-repayment-amplitude).** — *Proved.* Exact physical source/repayment identities cancel the height amplitude and yield root and height ceilings from rise-edge inverse-height mass.
+
+- **[Corrected universal deficit threshold (CBR-R23)](integer-admissibility/direct-exclusion/central-bridge/results/CBR-zero-results.md#cbr-r23--corrected-universal-deficit-threshold).** — *Proved with correction.* Uses the canonical linear plateau count, with the missing seam term restored. Replaces the unsupported finite BEAR-B45 cutoff; preserves the asymptotic normalized-deficit constant $\sqrt{\log_2 3}/12$.
+
+- **[Continued-fraction discrepancy interface (CBR-R24)](integer-admissibility/direct-exclusion/central-bridge/results/CBR-zero-results.md#cbr-r24--continued-fraction-discrepancy-interface).** — *Proved on the convergent-row branch.* Source-shift support equals gap-window discrepancy support, with exact signed determinant, cancellation-mass lower bound and Euclidean recurrence. Initial ladder distance uses the circular minimum; no packet obstruction is claimed.
+
+- **[Physical-gap identities and CRT repair capacity (CBR-R25)](integer-admissibility/direct-exclusion/central-bridge/results/CBR-zero-results.md#cbr-r25--physical-gap-identities-and-crt-repair-capacity).** — *Proved.* One same-witness repair balance and exact-gap CRT tail capacity, with support-height and quiet-run deficit bounds. Capacity is necessary, not sufficient; the mechanical-histogram example is calibration only.
+
+- **[Same-root intersection and feedback (CBR-R26)](integer-admissibility/direct-exclusion/central-bridge/results/CBR-zero-results.md#cbr-r26--same-root-intersection-and-feedback).** — *Proved conditional.* Licensed floors, ceilings and forbidden bands must share one root. Includes genealogy-truncated maximization of physical-run feedback; no uniform coverage assertion.
+
+- **[Legal all-shift resistance at fixed height histogram (CBR-R27)](integer-admissibility/direct-exclusion/central-bridge/results/CBR-zero-results.md#cbr-r27--legal-all-shift-resistance-at-fixed-height-histogram).** — *Proved for legal bridges.* For every sufficiently large coprime positive row, fixed-height-histogram bridges can have linear support and logarithmically bounded zero runs for every source shift. This is a geometry-only method limit, not an integer survivor.
+
 - **Exact counterexamples to the universal span–pin target (CBR-C2).** —
   *Computer-assisted proved on the 5,874-record CBR-E2 sampled domain.*
   Exact CRT minima and certified algebraic-root sign evaluation give 5,844

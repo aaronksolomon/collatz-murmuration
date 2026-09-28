@@ -171,3 +171,52 @@ Complete artifacts and reproduction data are in
 with bridge classifications, exact defect/block records, survivor records,
 metadata, and the detached log beside it.  This completed round is the
 compute input to the pending strategy-reconciliation packet.
+
+## Entry 2: CR06 Retention, Verification And Pruning
+
+Date: 2026-09-28. Maintainer requested verification/promotion of genealogy,
+all-source-shift repayment, amplitude cancellation, the universal deficit
+bound and the continued-fraction interface, with supporting consolidation
+and pruning. Exact baseline, source blobs and review dispositions:
+[VINT6/01](../../../coordination/rounds/cr06/2026-09-28-cr06-VINT6-01-int.md).
+
+**Integrated:** [CBR-R20–R27](../results/CBR-zero-results.md) and their
+theory-index entries. The packages retain genealogy/root feedback;
+unit-free nonvanishing and temporal chord bounds for all source shifts;
+rise-mass amplitude cancellation; a corrected finite deficit threshold;
+convergent-window discrepancies; physical-gap CRT capacity; conditional
+same-root intersections; and legal all-shift resistance at fixed height
+histogram. Existing source reviews were reused only at their exact scopes;
+the integrator checked the new interfaces and dependencies.
+
+**Corrections:** BEAR-B40 counts cyclic plateaux while canonical CBR-R2/R8
+use linear plateaux. A legal one-positive-cell profile has three linear
+plateaux. The valid bound is $K\le2N_++1<24\mathcal C+1$.
+The original B41/B45 finite threshold is not accepted; CBR-R23 supplies
+a monotone corrected threshold (zero on small rows when appropriate),
+preserving the asymptotic constant $\sqrt{\log_2 3}/12$.
+Any prior scissors instantiation using B45 needs this replacement.
+TIGR-C8's initial circular distance must be the minimum of a denominator
+and its complement; its congruence and later discrepancy interface survive.
+
+**Pruning adopted:** retire native and deterministic-source-shift
+supercritical-shield lanes on the least-period zero carrier; exclude
+withdrawn/invalid telescoping from retained dependencies; consolidate
+duplicate repayment identities, CRT formulas and scissors. Subordinate
+O50/O52 to exact CRT capacity and retain O53/O54 as source-only coarse
+certificates. The mechanical-histogram example is calibration and receives
+no new result slot. Preserve all frozen source records. The detailed
+claim-by-claim disposition is in VINT6/01, not a new global queue.
+
+**Retained boundary and proposed work:** no common integer survivor or
+uniform middle/dense-support exclusion has been established. The substantive
+open issue is whether the same genealogy signatures, gap order and forced
+cancelling discrepancy windows can jointly realize the allowed root/state
+capacity. RABT-R8's mismatch/root-floor connector remains a source-level
+candidate, unpromoted pending its own detailed review; no theorem currently
+forces a shift that makes it decisive. Cheap transform selection alone
+does not resolve this, as CBR-R27 shows. These retained questions do not
+activate a new round, computation or strategy replacement.
+
+No frozen directions, historical source proofs, previous ledger entries or
+existing compact exports were rewritten. No research computation was run.
