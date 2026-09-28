@@ -41,3 +41,34 @@ print(P2*Q - P*Q2)
 ```
 
 Outcome and terminal values will be appended below before the result is used.
+
+## Outcome — 2026-09-28 16:15 -07:00
+
+Terminal output:
+
+```text
+True
+True
+1
+```
+
+Therefore the exact integer comparisons certify
+
+$$
+\frac{16785921}{10590737}
+<
+\log_2 3
+<
+\frac{17087915}{10781274},
+$$
+
+and the cross determinant is $1$. Hence
+
+$$
+0<
+10590737\log_2 3-16785921
+<
+\frac{1}{10781274}.
+$$
+
+Run complete. No other computation was performed under this plan.
