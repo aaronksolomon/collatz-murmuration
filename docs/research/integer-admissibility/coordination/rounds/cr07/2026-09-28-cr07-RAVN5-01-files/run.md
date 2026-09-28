@@ -11,3 +11,11 @@ Limits: k<=10, E<=19, at most 500,000 word evaluations; no dependencies installe
 
 Environment: available Python 3 standard library in workspace. Command: python3 code/audit.py, from the artifact directory.
 Intended evidence: reproducible code, exact aggregated counts, terminal counters; compare with hockey-stick composition counts and one direct affine numerator for every evaluated word. No stochastic inference or asymptotic extrapolation. Append outcomes after completion.
+
+## First outcome and second bounded discriminator
+
+First run completed: Python 3 standard library, 128121 word evaluations, all k=1..10, 60 records, no failures. Distinct-residue compression is substantial, but residue -1 survives every tested raw E-window. Code/data will accompany the contribution.
+
+Second run preregistered before execution: same two rows, k<=10, h<=2, same E<=19 and word limit 500000. Add the exact legal-prefix criterion for each distinct mechanical k-window and initial height 0..h, requiring terminal height 0..h. Check existence by max prefix deficit and endpoint-height interval; do not enumerate integer orbits. At most 50 million prefix comparisons; stop if exceeded. Record raw and legal word/residue counts, unresolved residue -1 counts and one witness word/phase/initial height if it survives. Command: python3 code/legal_audit.py > outcomes/legal-stdout.txt. Checkpoint after each k in results/legal-audit.json.
+
+This tests whether R20's discarded *ordered* prefix legality, rather than a second congruence factor, removes the deepest repair-compatible ancestry. Finite counts alone cannot give uniform exclusion.
