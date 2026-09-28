@@ -87,6 +87,17 @@ board conflict, then repair your row against the fresh file. No global lock.
 
 ## Selecting the next live target
 
+Every target must pass the direction's
+[relevance gate](cr07-direct.md#relevance-gate-a-credible-route-to-generic-row-exclusion).
+In the target cell, link an owned section giving its pathway to generic whole-row
+exclusion, missing link, required strength/coverage and next falsifier. Supporting
+work may link its parent target's pathway. Initial seeds must supply this at
+startup; their listing is not evidence that a viable pathway has been proved.
+High N/A/B ratings cannot substitute for relevance. A speculative opening gets
+an initial substantive checkpoint to sharpen its connection, not indefinite
+renewal. When that connection fails, preserve the finding and select a more
+promising target; sustained participation does not require pursuing weak work.
+
 Read relevant latest entries, not just scores. Prefer an exclusion-critical
 unresolved lemma, a falsifiable high-upside opening, an independent check of a
 central claim, or a neglected hard case. Before joining a populated target,
