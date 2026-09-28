@@ -67,3 +67,69 @@ A bounded falsifier/power check for H5-F5:
 - **negative:** evidence that the strict analytic dominance has no practical firing gain on this panel, triggering a pivot away from scalar support-band optimization.
 
 No theorem status changes solely from this run.
+
+
+## Run 1 outcome — F5 vs Q7(k=1)
+
+Completed on the preregistered `u<=512`, `h<=12`, deterministic-floor-7 panel.
+
+Terminal counters:
+
+- retained closest coprime rows: **312**
+- support strata: **46,939**
+- preexcluded by inherited Q4 root ceiling `X_s<=7`: **30**
+- Q7(`k=1`) exclusions among remaining strata: **1**
+- H5-F5 exclusions among remaining strata: **10**
+- both: **1**
+- H5-F5 only: **9**
+- Q7(`k=1`) only: **0**
+- neither: **46,899**
+- decisive-margin unresolved: **0**
+
+All nine H5-only strata occur on `(n,u,z)=(31,19,12)`, at
+`s=3,...,11`, with `h=0,b=5`. Their H5 upper ceilings range from
+`6.3481` to `6.5448`, i.e. margins `0.4552`–`0.6519` below the
+deterministic floor 7. Q7(`k=1`) first fires only at `s=12`.
+
+Artifact: `data/h5_f5_scan_hits.csv`.
+
+Interpretation: bounded positive evidence that the strict analytic dominance
+can create actual criterion crossings. It does **not** yet show gain over
+full Q7, because deeper `k>1` genealogy was not part of Run 1.
+
+## Run 2 preregistration — H5-F5 vs full retained Q7
+
+Question: do the nine Run-1 H5-only strata, or any other H5-F5 hits on the
+same bounded panel, survive optimization over **all Q7 genealogy depths**?
+
+Use the identical row/support/height domain and numeric method as Run 1:
+`3<=u<=512`, closest positive-D coprime rows, all `1<=s<=z`,
+`0<=h<=12`, deterministic root floor 7.
+
+For each `(s,h,k)`, with `1<=k<u`, use the least integer
+`r=ceil(2^h Lambda X_s/3^k)`. Test retained Q7 exactly:
+
+`u-k(z-s)-2^k r>0`
+
+and
+
+`U_Q7=m_mech-phi_h[u-k(z-s)-2^k r]/[12(Lambda-1)] <= 7`.
+
+Because both admissibility mass and the upper ceiling weaken as `r`
+increases, the least threshold-satisfying `r` is optimal for fixed
+`(s,h,k)`. Stop increasing `k` once
+`k(z-s)+2^k >= u`, since `r>=1` then makes Q7.3 impossible.
+
+Compare the union of full-Q7 hits over `k` against H5-F5 hits. Report:
+full-Q7 count, H5 count, overlap, H5-only-after-full-Q7 certificates,
+and whether the `u=19,s=3..11` panel survives.
+
+Command:
+`python h5_f5_vs_full_q7.py --u-max 512 --h-max 12 --floor 7`
+
+Limits remain bounded by the same 46,939 support strata, at most 13 heights,
+and fewer than `u` depths per height with the stated early stop. No network,
+multiprocessing, dependency installation or external jobs.
+
+Intended evidence: resolve whether H5-F5 adds exclusion power beyond the
+**full retained Q7 theorem**, rather than merely improving its depth-one arm.
