@@ -221,3 +221,50 @@ Intended evidence:
 - if none survives, record H5-F5 as a strict Q7 strengthening whose observed
   finite crossings are prior-dominated, lower its exclusion-power assessment,
   and pivot away from scalar band optimization.
+
+
+## Run 3 outcome — AOP prior disposition
+
+Completed on exactly the eight preregistered Run-2 certificates.
+
+For `(n,u,z)=(31,19,12)`,
+[
+arepsilon=n-ulog_2 3
+=0.8857124862980328.
+]
+
+AOP-R2 with only `x_min>=7` requires
+[
+2^{6arepsilon}<1+u/3.
+]
+Numerically,
+[
+39.7883706943937 < 7.333333333333333
+]
+is false; logarithmic violation margin
+[
+log(39.7883706943937/7.333333333333333)
+=1.6911445112951178.
+]
+
+AOP-R8 requires
+[
+2^{9arepsilon}<1+2u/3.
+]
+Numerically,
+[
+250.9771788239218 < 13.666666666666666
+]
+is false; logarithmic violation margin
+[
+2.9104022359417874.
+]
+
+Therefore **all eight** H5-F5-only-after-full-Q7 support certificates are
+already excluded whole-row by AOP-R2, and independently by the stronger
+AOP-R8. No certificate survives the strongest-prior disposition.
+
+Interpretation: H5-F5 is an exact strict strengthening of the retained Q7
+`k=1` arm and has bounded crossings beyond full Q7, but **Run 1–3 find no
+net canonical coverage gain**. Do not use the `(31,19)` hits as evidence
+for a new excluded row or family.
