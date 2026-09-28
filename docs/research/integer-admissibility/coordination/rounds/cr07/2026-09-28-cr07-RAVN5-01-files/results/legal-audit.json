@@ -1,0 +1,1281 @@
+{
+  "python": "3.12.14",
+  "completed_k": 10,
+  "evaluations": 128121,
+  "prefix_comparisons": 26121396,
+  "records": [
+    {
+      "u": 41,
+      "z": 24,
+      "k": 1,
+      "h": 0,
+      "words": 2,
+      "unresolved_words": 1,
+      "witness": {
+        "word": [
+          1
+        ],
+        "phase": 0,
+        "initial_height": 0
+      },
+      "residues": 2,
+      "layers": [
+        1,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 1,
+      "h": 1,
+      "words": 3,
+      "unresolved_words": 2,
+      "witness": {
+        "word": [
+          1
+        ],
+        "phase": 0,
+        "initial_height": 0
+      },
+      "residues": 2,
+      "layers": [
+        1,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 1,
+      "h": 2,
+      "words": 4,
+      "unresolved_words": 2,
+      "witness": {
+        "word": [
+          1
+        ],
+        "phase": 0,
+        "initial_height": 0
+      },
+      "residues": 2,
+      "layers": [
+        1,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 1,
+      "h": 0,
+      "words": 2,
+      "unresolved_words": 1,
+      "witness": {
+        "word": [
+          1
+        ],
+        "phase": 0,
+        "initial_height": 0
+      },
+      "residues": 2,
+      "layers": [
+        1,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 1,
+      "h": 1,
+      "words": 3,
+      "unresolved_words": 2,
+      "witness": {
+        "word": [
+          1
+        ],
+        "phase": 0,
+        "initial_height": 0
+      },
+      "residues": 2,
+      "layers": [
+        1,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 1,
+      "h": 2,
+      "words": 4,
+      "unresolved_words": 2,
+      "witness": {
+        "word": [
+          1
+        ],
+        "phase": 0,
+        "initial_height": 0
+      },
+      "residues": 2,
+      "layers": [
+        1,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 2,
+      "h": 0,
+      "words": 4,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 3,
+      "layers": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 2,
+      "h": 1,
+      "words": 9,
+      "unresolved_words": 2,
+      "witness": {
+        "word": [
+          1,
+          1
+        ],
+        "phase": 0,
+        "initial_height": 0
+      },
+      "residues": 5,
+      "layers": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 2,
+      "h": 2,
+      "words": 14,
+      "unresolved_words": 2,
+      "witness": {
+        "word": [
+          1,
+          1
+        ],
+        "phase": 0,
+        "initial_height": 0
+      },
+      "residues": 6,
+      "layers": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 2,
+      "h": 0,
+      "words": 4,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 3,
+      "layers": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 2,
+      "h": 1,
+      "words": 9,
+      "unresolved_words": 2,
+      "witness": {
+        "word": [
+          1,
+          1
+        ],
+        "phase": 0,
+        "initial_height": 0
+      },
+      "residues": 5,
+      "layers": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 2,
+      "h": 2,
+      "words": 14,
+      "unresolved_words": 2,
+      "witness": {
+        "word": [
+          1,
+          1
+        ],
+        "phase": 0,
+        "initial_height": 0
+      },
+      "residues": 6,
+      "layers": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 3,
+      "h": 0,
+      "words": 7,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 6,
+      "layers": [
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 3,
+      "h": 1,
+      "words": 19,
+      "unresolved_words": 2,
+      "witness": {
+        "word": [
+          1,
+          1,
+          1
+        ],
+        "phase": 0,
+        "initial_height": 0
+      },
+      "residues": 11,
+      "layers": [
+        4,
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 3,
+      "h": 2,
+      "words": 34,
+      "unresolved_words": 2,
+      "witness": {
+        "word": [
+          1,
+          1,
+          1
+        ],
+        "phase": 0,
+        "initial_height": 0
+      },
+      "residues": 15,
+      "layers": [
+        7,
+        5,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 3,
+      "h": 0,
+      "words": 7,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 6,
+      "layers": [
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 3,
+      "h": 1,
+      "words": 19,
+      "unresolved_words": 2,
+      "witness": {
+        "word": [
+          1,
+          1,
+          1
+        ],
+        "phase": 0,
+        "initial_height": 0
+      },
+      "residues": 11,
+      "layers": [
+        4,
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 3,
+      "h": 2,
+      "words": 34,
+      "unresolved_words": 2,
+      "witness": {
+        "word": [
+          1,
+          1,
+          1
+        ],
+        "phase": 0,
+        "initial_height": 0
+      },
+      "residues": 15,
+      "layers": [
+        7,
+        5,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 4,
+      "h": 0,
+      "words": 16,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 13,
+      "layers": [
+        6,
+        6,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 4,
+      "h": 1,
+      "words": 52,
+      "unresolved_words": 1,
+      "witness": {
+        "word": [
+          3,
+          1,
+          1,
+          1
+        ],
+        "phase": 1,
+        "initial_height": 1
+      },
+      "residues": 31,
+      "layers": [
+        14,
+        10,
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 4,
+      "h": 2,
+      "words": 103,
+      "unresolved_words": 2,
+      "witness": {
+        "word": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "phase": 0,
+        "initial_height": 0
+      },
+      "residues": 43,
+      "layers": [
+        20,
+        15,
+        5,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 4,
+      "h": 0,
+      "words": 16,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 13,
+      "layers": [
+        6,
+        6,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 4,
+      "h": 1,
+      "words": 52,
+      "unresolved_words": 1,
+      "witness": {
+        "word": [
+          3,
+          1,
+          1,
+          1
+        ],
+        "phase": 4,
+        "initial_height": 1
+      },
+      "residues": 31,
+      "layers": [
+        14,
+        10,
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 4,
+      "h": 2,
+      "words": 103,
+      "unresolved_words": 2,
+      "witness": {
+        "word": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "phase": 0,
+        "initial_height": 0
+      },
+      "residues": 43,
+      "layers": [
+        20,
+        15,
+        5,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 5,
+      "h": 0,
+      "words": 30,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 25,
+      "layers": [
+        10,
+        11,
+        4,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 5,
+      "h": 1,
+      "words": 105,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 64,
+      "layers": [
+        25,
+        23,
+        10,
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 5,
+      "h": 2,
+      "words": 228,
+      "unresolved_words": 2,
+      "witness": {
+        "word": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "phase": 0,
+        "initial_height": 0
+      },
+      "residues": 103,
+      "layers": [
+        43,
+        36,
+        16,
+        5,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 5,
+      "h": 0,
+      "words": 46,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 39,
+      "layers": [
+        20,
+        16,
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 5,
+      "h": 1,
+      "words": 154,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 89,
+      "layers": [
+        40,
+        32,
+        11,
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 5,
+      "h": 2,
+      "words": 330,
+      "unresolved_words": 1,
+      "witness": {
+        "word": [
+          3,
+          1,
+          1,
+          1,
+          1
+        ],
+        "phase": 1,
+        "initial_height": 1
+      },
+      "residues": 130,
+      "layers": [
+        60,
+        46,
+        16,
+        5,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 6,
+      "h": 0,
+      "words": 73,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 61,
+      "layers": [
+        34,
+        23,
+        4,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 6,
+      "h": 1,
+      "words": 286,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 175,
+      "layers": [
+        79,
+        59,
+        24,
+        10,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 6,
+      "h": 2,
+      "words": 664,
+      "unresolved_words": 1,
+      "witness": {
+        "word": [
+          3,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "phase": 11,
+        "initial_height": 1
+      },
+      "residues": 302,
+      "layers": [
+        136,
+        103,
+        39,
+        16,
+        5,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 6,
+      "h": 0,
+      "words": 89,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 75,
+      "layers": [
+        33,
+        32,
+        10,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 6,
+      "h": 1,
+      "words": 331,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 198,
+      "layers": [
+        78,
+        73,
+        33,
+        11,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 6,
+      "h": 2,
+      "words": 764,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 319,
+      "layers": [
+        136,
+        112,
+        48,
+        16,
+        5,
+        2,
+        0
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 7,
+      "h": 0,
+      "words": 226,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 196,
+      "layers": [
+        95,
+        85,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 7,
+      "h": 1,
+      "words": 859,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 529,
+      "layers": [
+        234,
+        199,
+        65,
+        24,
+        7,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 7,
+      "h": 2,
+      "words": 2086,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 916,
+      "layers": [
+        412,
+        326,
+        115,
+        40,
+        16,
+        5,
+        2,
+        0
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 7,
+      "h": 0,
+      "words": 235,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 198,
+      "layers": [
+        105,
+        79,
+        14,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 7,
+      "h": 1,
+      "words": 945,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 573,
+      "layers": [
+        255,
+        199,
+        78,
+        33,
+        8,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 7,
+      "h": 2,
+      "words": 2283,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 947,
+      "layers": [
+        430,
+        326,
+        123,
+        48,
+        16,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 8,
+      "h": 0,
+      "words": 444,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 378,
+      "layers": [
+        161,
+        161,
+        55,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 8,
+      "h": 1,
+      "words": 1848,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 1173,
+      "layers": [
+        456,
+        437,
+        205,
+        64,
+        11,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 8,
+      "h": 2,
+      "words": 4749,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 2172,
+      "layers": [
+        882,
+        775,
+        340,
+        115,
+        40,
+        16,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 8,
+      "h": 0,
+      "words": 476,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 400,
+      "layers": [
+        173,
+        173,
+        53,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 8,
+      "h": 1,
+      "words": 1979,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 1224,
+      "layers": [
+        474,
+        451,
+        201,
+        73,
+        24,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 8,
+      "h": 2,
+      "words": 5042,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 2210,
+      "layers": [
+        900,
+        783,
+        340,
+        123,
+        48,
+        15,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 9,
+      "h": 0,
+      "words": 1223,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 1050,
+      "layers": [
+        562,
+        411,
+        76,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 9,
+      "h": 1,
+      "words": 5342,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 3414,
+      "layers": [
+        1532,
+        1184,
+        460,
+        195,
+        42,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 9,
+      "h": 2,
+      "words": 14094,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 6463,
+      "layers": [
+        2884,
+        2218,
+        848,
+        343,
+        115,
+        40,
+        14,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 9,
+      "h": 0,
+      "words": 1243,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 1049,
+      "layers": [
+        573,
+        406,
+        69,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 9,
+      "h": 1,
+      "words": 5568,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 3480,
+      "layers": [
+        1578,
+        1207,
+        469,
+        183,
+        42,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 9,
+      "h": 2,
+      "words": 14762,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 6507,
+      "layers": [
+        2916,
+        2224,
+        856,
+        343,
+        123,
+        41,
+        4,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 10,
+      "h": 0,
+      "words": 2491,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 2108,
+      "layers": [
+        921,
+        905,
+        274,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 10,
+      "h": 1,
+      "words": 11216,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 7269,
+      "layers": [
+        2807,
+        2698,
+        1194,
+        432,
+        132,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 10,
+      "h": 2,
+      "words": 30915,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 14719,
+      "layers": [
+        5811,
+        5263,
+        2316,
+        849,
+        341,
+        110,
+        28,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 10,
+      "h": 0,
+      "words": 4093,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 3557,
+      "layers": [
+        1754,
+        1504,
+        290,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 10,
+      "h": 1,
+      "words": 17293,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 10734,
+      "layers": [
+        4796,
+        4094,
+        1289,
+        417,
+        132,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 10,
+      "h": 2,
+      "words": 46795,
+      "unresolved_words": 0,
+      "witness": null,
+      "residues": 20115,
+      "layers": [
+        9000,
+        7292,
+        2506,
+        877,
+        343,
+        91,
+        6,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}
