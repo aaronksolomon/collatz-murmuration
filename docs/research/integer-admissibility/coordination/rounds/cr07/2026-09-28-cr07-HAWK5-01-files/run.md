@@ -133,3 +133,91 @@ multiprocessing, dependency installation or external jobs.
 
 Intended evidence: resolve whether H5-F5 adds exclusion power beyond the
 **full retained Q7 theorem**, rather than merely improving its depth-one arm.
+
+
+## Run 2 outcome — H5-F5 vs full retained Q7
+
+Completed on the preregistered `u<=512`, `h<=12`, deterministic-floor-7 panel.
+
+Terminal counters:
+
+- retained closest coprime rows: **312**
+- support strata: **46,939**
+- preexcluded by inherited Q4 root ceiling `X_s<=7`: **30**
+- full-Q7 exclusions among remaining strata: **2**
+- H5-F5 exclusions among remaining strata: **10**
+- both: **2**
+- H5-F5 only after optimizing all Q7 depths: **8**
+- full-Q7 only: **0**
+- neither: **46,899**
+
+The eight H5-only-after-full-Q7 strata are exactly
+`(n,u,z)=(31,19,12)`, `s=3,...,10`, all with `h=0,b=5`.
+The H5 ceilings are:
+
+- `s=3`: `U_H5=6.348106527506204`, margin `0.6518934724937964`;
+- `s=4`: `U_H5=6.446414426087712`, margin `0.5535855739122884`;
+- `s=5,...,10`: `U_H5=6.54472232466922`, margin `0.45527767533078034`.
+
+Full Q7 recovers `s=11` at `h=0,k=2,r=2` with
+`U_Q7=6.9871078683...` and `s=12` at `h=0,k=1,r=5`.
+No full-Q7-only stratum occurred.
+
+Artifact: `data/h5_f5_vs_full_q7_hits.csv`.
+
+Interpretation: bounded evidence that H5-F5 is not merely a depth-one rewrite:
+it can cross the deterministic floor where the full retained Q7 criterion does
+not. This still does **not** establish net canonical coverage, because stronger
+whole-row priors such as AOP-R2/R8 may already exclude the row.
+
+## Run 3 preregistration — strongest-prior disposition of F5-only hits
+
+Question: do any Run-2 H5-F5-only support strata survive the canonical
+whole-row actual-orbit-packing restrictions AOP-R2 and AOP-R8?
+
+Domain: exactly the **eight** Run-2 H5-only-after-full-Q7 certificates.
+No enlargement of rows, support strata, height, or root floor.
+
+Use deterministic-zero floor `x_min>=7` only; do not import the verified
+`2^71` basin.
+
+For each certificate row put
+`epsilon=n-u log_2 3`.
+
+AOP-R2.4 with `x_min>=7` requires
+[
+2^{6epsilon}
+<
+1+rac{2u}{6}
+=
+1+rac u3.
+]
+A row violating this inequality is already excluded by AOP-R2.
+
+AOP-R8.2 with `x_min>=7` requires
+[
+2^{9epsilon}
+<
+1+rac{3u}{7-5/2}
+=
+1+rac{2u}{3}.
+]
+A row violating this inequality is already excluded by the stronger
+three-free packing theorem AOP-R8.
+
+Numeric method: CPython 3 standard-library double evaluation of the two
+displayed inequalities. Because this is a finite prior-disposition check,
+also report each side and the absolute/logarithmic margin; no classification
+within `1e-10` of equality is accepted.
+
+Command:
+`python h5_f5_prior_disposition.py`
+
+Limits: 8 certificates, one row, no search, no network, no multiprocessing.
+
+Intended evidence:
+- if any certificate survives both priors, it is a bounded instance of net
+  canonical support-stratum gain;
+- if none survives, record H5-F5 as a strict Q7 strengthening whose observed
+  finite crossings are prior-dominated, lower its exclusion-power assessment,
+  and pivot away from scalar band optimization.
