@@ -67,6 +67,61 @@ when imposed on one ordered orbit with overlapping histories and distinct
 integer states. This is a hypothesis to test. Sampled return misses, rarity,
 random residues and independent-event heuristics supply no uniform obstruction.
 
+## Relevance gate: a credible route to generic row exclusion
+
+Every result target, including necessary conditions, class exclusions, method
+limits and blue-sky work, must serve a plausible route to **full generic
+whole-row exclusion throughout the stated round domain**. Here generic means
+arbitrary admissible rows and every eligible zero within them, not typical,
+random, density-one or numerically sampled cases. A restricted theorem is an
+intermediate step whose coverage debt remains explicit.
+
+Before substantial investment, give a short exclusion-path argument in owned
+work (a few sentences; no separate form or registry):
+
+1. **Destination and mechanism:** how could this result contribute to a
+   contradiction for an arbitrary hypothetical zero? Name the proposed chain
+   of implications, uniform alternative, reduction or incompatible bounds.
+2. **Missing link:** identify the actual unproved transfer or structural
+   principle between this target and exclusion. Explain why it is plausible
+   from known structure; "combine with future constraints" is insufficient.
+3. **Strength and coverage:** what quantitative scale or qualitative rigidity
+   is needed, and how could it cover the resistant cases? For a restricted
+   branch, identify how its complement enters an exhaustive strategy or why
+   this branch is a necessary prototype for a general mechanism.
+4. **Next discriminator:** what exact lemma, counterfamily or test would
+   strengthen or defeat this pathway? State the evidence that would make
+   continued investment unjustified.
+5. **Marginal value:** what central obstruction does this remove beyond the
+   strongest prior, and why is it a better investment than available live
+   alternatives? Novelty, ease, infinitude and theorem count alone do not qualify.
+
+This is a research plausibility requirement, not a demand for a completed proof
+plan. Mark established arrows and conjectural arrows separately. A speculative
+opening may receive an initial substantive block to test its proposed connection;
+at that checkpoint it must sharpen the pathway or yield to a better target.
+Do not repeatedly renew an unpromising exploration by renaming its conjecture.
+A supporting lemma or review may inherit the explicit pathway of a named parent
+target; it need not independently promise a complete proof.
+
+For example, a new lower bound on mismatch is strategically useful only with a
+credible route to enough mismatch relative to support and height to contradict
+a licensed root region, or to a different specified obstruction. A bound known
+to be too weak even at its attainable scale is not a leading target. Likewise,
+excluding another simple bridge family needs a generalization mechanism or a
+necessary place in an exhaustive alternative; availability alone is no reason.
+
+A method-limit target must test a credible generic-exclusion route or a central
+premise used by live work, and materially constrain the replacement strategy.
+Do not manufacture weak methods merely to disprove them. Preserve incidental
+facts compactly, but do not develop them into new investments without this gate.
+
+Apply the gate at selection, consequential pivots and synthesis. Continue while
+the pathway remains credible and the next discriminator has value; strengthen,
+redirect or park it when evidence undermines that connection. All success classes
+below are subject to this gate. Sustained work means sustained pursuit of the
+exclusion objective, not unlimited production of available conditions.
+
 ## First discriminators and adaptive successors
 
 Choose one exact lemma, reduction or falsifier, stating domain, quantifiers,
@@ -120,7 +175,8 @@ or a characterized family of rows, admits no deterministic zero. This quantifies
 over every eligible bridge in each row, not only a selected height, support,
 root window or other stratum. Uniform exclusion across the round domain is the
 strongest outcome; a new mechanism closing even one previously unresolved row
-can be significant. An infinite family of special bridges is not whole-row
+can be significant when it tests a credible general mechanism or discharges a
+necessary exceptional case in a broader exclusion route. An infinite family of special bridges is not whole-row
 exclusion merely because its parameters are unbounded.
 
 Below that objective, the following are substantial, complementary successes.
@@ -162,7 +218,8 @@ partial or correction, a material pivot, and before ending an invocation:
 
 1. Read the board and the relevant linked changes; answer actionable requests.
 2. Publish the exact delta, proof/status, dependencies and what it enables.
-3. Reassess role and target using evidence, remaining reach and marginal value.
+3. Reassess role and target using the relevance gate, evidence, remaining reach
+   and marginal value.
 4. Update only your own board row, including ratings and a next discriminator.
 5. Continue on the most useful available target; do not wait for an inactive peer.
 
@@ -194,6 +251,8 @@ pins and recipient request; the recipient acknowledges in its own work.
 If either is unavailable, any active agent can publish a scoped synthesis.
 A synthesis recommends at most three current investments, names new openings,
 corrected dependencies and uncovered strata, and supplies the next discriminator.
+For each recommended investment it states the current pathway to generic row
+exclusion, the weakest unproved link and the evidence for retaining that route.
 It does not close the round or turn recommendations into proven claims.
 
 ## Board, evidence and review
