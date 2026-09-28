@@ -1,8 +1,14 @@
 # CR-06 — Role status
 
-Status: LAUNCHED for theory work, 2026-09-27; compute remains on hold.
-The [frozen direction](cr06-direct.md) owns the mission and resource limits;
-[coordination AGENTS](../../AGENTS.md) owns the operating rules.
+Status: continuation LAUNCHED and frozen, 2026-09-27 20:57 -07:00
+(America/Los_Angeles), by explicit maintainer adoption; compute remains on hold.
+The [frozen continuation direction](cr06-continuation-direct.md) now owns the
+active mission, re-entry remits and resource limits; the
+[first-push direction](cr06-direct.md) remains frozen historical context.
+[Coordination AGENTS](../../AGENTS.md) owns the operating rules.
+Individual re-entry is separately invoked; existing rows retain their last
+reported states until their owners resume. Re-entry prompts should point to
+the continuation direction and this board.
 
 This board assigns no reviewers or workers. Individually invoked
 participants use their verified agent identity, create an owned contribution,
