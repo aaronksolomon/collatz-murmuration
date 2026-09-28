@@ -1,0 +1,2 @@
+All 60 legal unresolved-history counts match negative-shadow enumeration.
+negative_steps=6132; max_N_ceiling=132
