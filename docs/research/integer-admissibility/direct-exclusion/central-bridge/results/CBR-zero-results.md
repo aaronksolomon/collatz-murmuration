@@ -943,6 +943,300 @@ realizations and its local-method-limit role are not invalidated.
 O18 replacing O9. Independent proof and source audit:
 [CINT7/01](../../../coordination/rounds/cr07/2026-09-29-cr07-CINT7-01-int.md).
 
+## CBR-R31 — Fixed-chord capacity and row-excess localization
+
+**Bound Result. Status: Proved.** Retain the common deterministic-zero
+context. For an integer $1\le q<u$, define the following local quantities:
+```math
+r=\lfloor qz/u\rfloor,\quad p=qz-ru\in\{1,\ldots,u-1\},\quad
+K_{q,r}=\binom{q+r}{q-1}-\binom{q+r-2}{q-1},\quad
+\Gamma_{q,r}=\frac{3\cdot2^{q+r}}{4K_{q,r}}.
+\tag{CBR-R31.1}
+```
+A binomial coefficient is zero if its upper argument is negative or its
+lower argument is outside the usual range. Then $K_{q,r}>0$ and
+```math
+p-24\mathcal C
+<\frac{4K_{q,r}}{3\cdot2^{q+r}}\Lambda x+4K_{q,r}.
+\tag{CBR-R31.2}
+```
+With $\varepsilon=\varepsilon_{n,u}=n-u\lambda_3>0$, this implies
+```math
+\Gamma_{q,r}\left(\frac pu-24\frac{\mathcal C}{u}
+-\frac{4K_{q,r}}u\right)
+<\frac52\frac{2^{2\varepsilon}}u
++\frac{3\,2^{2\varepsilon}}{2^{9\varepsilon}-1}.
+\tag{CBR-R31.3}
+```
+For any sequence of such zeros with $u\to\infty$,
+```math
+\left(\exists E>0:\ \varepsilon_{n,u}\ge E\ \text{eventually}\right)
+\Longrightarrow\liminf\frac{\mathcal C}{u}\ge\frac1{24},
+\tag{CBR-R31.4}
+```
+```math
+\limsup\frac{\mathcal C}{u}<\frac1{24}
+\Longrightarrow\varepsilon_{n,u}\to0.
+\tag{CBR-R31.5}
+```
+In (CBR-R31.5), eventually $n=\lceil u\lambda_3\rceil$.
+In particular, (CBR-R31.4) applies to any sequence of nonclosest positive
+rows $n>\lceil u\lambda_3\rceil$. No numerical cutoff is asserted.
+
+**Proof of the finite count.** Put $N_+=\#\{t:L_t>0\}$.
+The imported mechanical coprimality in
+[RR's foundations](../../../descent-completion/relative-response/results/relative-response-results.md#imported-foundations)
+excludes $L=0$. Each positive-height phase contributes strictly more than $1/12$ to
+$\mathcal C$ by (CBR-Z.3/Z.7), so $N_+<12\mathcal C$.
+The mechanical $q$-window sums take values $r,r+1$, with exactly $p$
+occurrences of $r+1$. Discard starts with $L_t>0$ or $L_{t+q}>0$.
+The retained population has size greater than $p-24\mathcal C$.
+
+At a retained start, the first $q$ physical gaps sum to $r+1$ and
+$g_t=a_t-L_{t+1}\le1$. Stars and bars gives exactly $K_{q,r}$
+nonnegative $q$-tuples of that mass with first entry at most one.
+Also $g_{t+q}\in\{0,1\}$; hence at most $2K_{q,r}$ exact
+$(q+1)$-gap patterns occur. The count is positive, including
+$q=1,r=0$, where it equals one before the last-gap extension.
+
+Fix one pattern and put $y=x_{t+1}$ and
+$E_t=q+\sum_{i=1}^q g_{t+i}$.
+Iteration gives $2^{E_t}x_{t+q+1}=3^qy+A_t$, with $A_t$ fixed
+by the future $q$ exponents. Oddness of the terminal state fixes one
+residue class of $y$ modulo $2^{E_t+1}$.
+Every cycle state is a unit modulo three: its incoming odd-state equation
+has right side $3x+1$. Thus $y$ lies in at most two CRT classes modulo
+$Q=3\cdot2^{E_t+1}$. No matched-payer shell is needed.
+
+For this fixed pattern, $E_t=q+r+1-g_t+g_{t+q}$ is fixed, and
+(CBR-Z.7) gives the single uniform interval
+```math
+0<y<2^{2-g_t}\Lambda x,\qquad
+\frac{2^{2-g_t}\Lambda x}{Q}
+=\frac{\Lambda x}{3\cdot2^{q+r+g_{t+q}}}
+\le\frac{\Lambda x}{3\cdot2^{q+r}}.
+\tag{CBR-R31.6}
+```
+Here $L_{t+1}=a_t-g_t\le1-g_t$. Distinct phases give distinct states,
+so a pattern occurs at most
+$2\lceil\Lambda x/(3\cdot2^{q+r})\rceil$ times.
+Summing the $2K_{q,r}$ bounds and using $\lceil v\rceil<v+1$
+proves (CBR-R31.2).
+
+**Proof of the row comparison and limits.** Let $x_* =\min_t x_t$.
+This common domain excludes the trivial cycle, so $x_*\ge5$:
+$1$ lies on the trivial cycle, and $3$ is forbidden by the three-free
+property. CBR-R28.5 and the imported proved
+[AOP-R8.2](../../actual-orbit-packing/results/actual-orbit-packing-results.md#aop-r8-three-free-odd-state-packing-and-even-run-parity)
+give
+```math
+x<\Lambda x_*,\qquad
+x_*<\frac52+\frac{3u}{2^{9\varepsilon}-1},\qquad
+2^{9\varepsilon}<1+\frac65u.
+\tag{CBR-R31.7}
+```
+Multiplying the root comparison by $\Lambda/u$ proves (CBR-R31.3).
+It also gives $\varepsilon=O(\log u)$ and $2^{2\varepsilon}/u=o(1)$.
+
+Set $\alpha_0=\lambda_3-1$. For each fixed positive integer $q$,
+eventually $r=r_q=\lfloor q\alpha_0\rfloor$ and
+$p/u\to\theta_q=\{q\alpha_0\}\in(0,1)$, since $\alpha_0$ is irrational.
+Write $K_q=K_{q,r_q}$ and $\Gamma_q=\Gamma_{q,r_q}$.
+For $N_q=q+r_q$,
+```math
+K_q\le\binom{N_q}{r_q+1},\qquad
+\frac{r_q+1}{N_q}\to1-\frac1{\lambda_3}<\frac12.
+\tag{CBR-R31.8}
+```
+The elementary estimate $\binom Nk\le2^{N H_2(k/N)}$ follows by
+retaining one term in $(a+(1-a))^N$ with $a=k/N$;
+$H_2(a)=-a\log_2a-(1-a)\log_2(1-a)<1$ for $a\ne1/2$.
+Consequently $K_q/2^{N_q}$ decays exponentially and $\Gamma_q\to\infty$.
+
+The function $F(v)=3\,2^{2v}/(2^{9v}-1)$ is strictly decreasing on
+$v>0$: its logarithmic derivative is
+$\log2\,[2-9\,2^{9v}/(2^{9v}-1)]<0$.
+If $\varepsilon\ge E>0$ eventually, first taking the large-row limit
+in (CBR-R31.3) for each fixed $q$ yields
+```math
+\liminf\frac{\mathcal C}{u}
+\ge\frac1{24}\left(\theta_q-\frac{F(E)}{\Gamma_q}\right).
+\tag{CBR-R31.9}
+```
+Irrational rotation gives arbitrarily large $q$ with $\theta_q\to1$.
+Optimizing the already obtained fixed-$q$ bounds proves (CBR-R31.4).
+If (CBR-R31.5) failed, an infinite subsequence would have
+$\varepsilon\ge E>0$, contradicting (CBR-R31.4) on that subsequence.
+
+**Scope and prior relationship.** RR-R29.9 supplies a positive universal
+linear floor, including rows with excess tending to zero. This result adds
+the stronger $1/24$ floor on excess-separated families and the precise
+fixed-margin localization consequence. It proves neither a universal
+$1/24$ floor nor a literal whole-sequence disjunction between that floor
+and excess tending to zero. The latter can fail as an inference for
+oscillating sequences. No growing-$q$ estimate is used or asserted.
+
+**Provenance.** RABT6 M6/M7; independent source and proof audit, including
+the CP1 wording correction, in
+[CINT7/03](../../../coordination/rounds/cr07/2026-09-29-cr07-CINT7-03-int.md).
+
+## CBR-R32 — Ordered repair tails and surcharge feasibility
+
+**Status: Proved.** Retain CBR-R25's $\nu_t=v_3(x_t+1)$,
+$m(g)=v_3(2^g-1)$ and nonnegative repair depths. List the $s>0$
+positive-gap phases in cyclic order as $t_i$, with $t_s=t_0+u$.
+Define the **positive lifted** distances and local quantities
+```math
+d_i=t_{i+1}-t_i\in\{1,\ldots,u\},\quad \sum_i d_i=u,\quad
+g_i=g_{t_i},\quad m_i=m(g_i),\quad
+\kappa_i=\kappa_{t_i}^{\mathrm{rep}},\quad
+h_i=(\nu_{t_i+1}-m_i)_+,\quad H=\sum_i h_i.
+\tag{CBR-R32.1}
+```
+The $\kappa_i$ here abbreviate repair depths, not physical carries.
+If $\kappa_{i+1}>0$, then
+```math
+\kappa_{i+1}
+=d_i+\min\{\nu_{t_i+1},m_i\}+h_i-m_{i+1}
+\le d_i+m_i-m_{i+1}+h_i.
+\tag{CBR-R32.2}
+```
+If also $\kappa_i>0$, equality sharpens to
+$\kappa_{i+1}=d_i+m_i-m_{i+1}$ and $h_i=0$.
+Thus consecutive positive-repair blocks obey
+```math
+\sum_{i=a+1}^{b}\kappa_i
+=\sum_{i=a}^{b-1}d_i+m_a-m_b.
+\tag{CBR-R32.3}
+```
+If all positive-gap sites repair, $H=0$. If all positive gaps are odd,
+every such site repairs and $\kappa_{i+1}=d_i$.
+
+**Bound Result.** Put
+```math
+R_k=\#\{i:\kappa_i\ge k\},\quad
+E_{\mathrm{even}}=\sum_{2\mid g}n_g,\quad
+M_3=\sum_g n_gm(g),\quad n_g=\#\{i:g_i=g\}.
+\tag{CBR-R32.4}
+```
+Here $R_k$ is a local tail count, unrelated to the source-shift polynomial
+$R_p$ in the common context. For every integer $k\ge1$,
+```math
+R_k\le E_{\mathrm{even}}+\left\lfloor\frac{u+M_3}{k}\right\rfloor,
+\qquad
+R_k\le\left\lfloor\frac{u+M_3+H}{k}\right\rfloor,
+\qquad
+\sum_{k\ge1}R_k=u+H.
+\tag{CBR-R32.5}
+```
+
+Fix the same common strict state ceiling $x_t<B$ as in CBR-R25 and
+retain $K_g$ and $A=(B+1)/2$ from that result. Define finite tail caps
+```math
+q_{g,k}=\begin{cases}
+n_g,&k=1,\ m(g)=0,\ K_g\ge1,\\
+\min\{n_g,\lceil A/(2^{g+1}3^{m(g)+k-1})\rceil\},
+ &1\le k\le K_g,\ m(g)+k-1\ge1,\\
+0,&\text{otherwise},
+\end{cases}
+\qquad Q_k=\sum_g q_{g,k}.
+\tag{CBR-R32.6}
+```
+For $J_g=\max\{0,\lceil\log_3(B+1)\rceil-m(g)-1\}$, put
+```math
+p_{g,k}=\begin{cases}
+\min\{n_g,\lceil B/(2^{g+2}3^{m(g)+k-1})\rceil\},
+ &2\mid g,\ 1\le k\le J_g,\\
+0,&\text{otherwise},
+\end{cases}
+\quad P_k=\sum_g p_{g,k},\quad
+W_k=\sum_g\min\{n_g,q_{g,k}+p_{g,k}\}.
+\tag{CBR-R32.7}
+```
+All sums over $g$ mean positive gaps with $n_g>0$. Define
+```math
+C_{\mathrm{CRT}}=\sum_{k\ge1}Q_k,\quad
+C_{\mathrm{sur}}=\sum_{k\ge1}P_k,\quad
+C_{\mathrm{dual}}=\sum_{k\ge1}W_k,\quad
+H_{\max}=\min\left\{C_{\mathrm{CRT}}-u,C_{\mathrm{sur}},
+\left\lfloor\frac{C_{\mathrm{dual}}-u}{2}\right\rfloor\right\}.
+\tag{CBR-R32.8}
+```
+The actual surcharge satisfies $0\le H\le H_{\max}$. If $H_{\max}<0$,
+the supplied histogram/state ceiling is impossible. Otherwise a necessary
+condition is
+```math
+\max_{h\in\{0,\ldots,H_{\max}\}}
+\left[
+\sum_{k\ge1}\min\left\{
+Q_k,E_{\mathrm{even}}+\left\lfloor\frac{u+M_3}{k}\right\rfloor,
+\left\lfloor\frac{u+M_3+h}{k}\right\rfloor
+\right\}-h\right]\ge u.
+\tag{CBR-R32.9}
+```
+The bound $B$, histogram and row must describe the same hypothetical zero.
+
+**Proof of order and repair tails.** Between consecutive positive gaps,
+$\nu_{t_{i+1}}=\nu_{t_i+1}+d_i-1$. At a repairing site $i+1$,
+CBR-R25.2 makes this $m_{i+1}+\kappa_{i+1}-1$.
+Using $\nu_{t_i+1}=\min\{\nu_{t_i+1},m_i\}+h_i$ proves
+(CBR-R32.2); if $i$ repairs, CBR-R25.2 makes
+$\nu_{t_i+1}=m_i$ and $h_i=0$. Telescoping gives (CBR-R32.3).
+If $\kappa_i=0$, its definition implies
+$m_i\ge1+\nu_{t_i}\ge1$, so $g_i$ is even. For odd $g_i$, $m_i=0$
+and $\kappa_i=1+\nu_{t_i}>0$, proving the specializations.
+
+Let $V_m^+=\sum_i(m_i-m_{i+1})_+\le M_3$.
+Among the $R_k$ deep repairs, at most $E_{\mathrm{even}}$ have a
+nonrepairing predecessor. Sum the exact transport law on the remaining
+predecessor edges, using each $d_i$ and positive variation at most once.
+This gives $k(R_k-E_{\mathrm{even}})_+\le u+M_3$.
+Alternatively sum (CBR-R32.2) over all predecessors of deep repairs;
+the selected surcharges sum to at most $H$, giving
+$kR_k\le u+M_3+H$. CBR-R25.1 and layer cake give the last equality
+in (CBR-R32.5). CBR-R25.3–R25.5 give $R_k\le Q_k$.
+
+**Proof of the surcharge inventory.** CBR-R25.2 implies
+$h_i>0\Rightarrow\kappa_i=0$. In that case
+$\nu_{t_i}=m_i-1$ and $\nu_{t_i+1}=m_i+h_i$, so $m_i\ge1$
+and $g_i$ is even. If $g_i=g$ and $h_i\ge k$, write
+$x_{t_i+1}+1=2\cdot3^{m(g)+k}c_i$ with $c_i$ a positive integer.
+The odd-step relation gives
+```math
+x_{t_i}=2^{g+2}3^{m(g)+k-1}c_i-\frac{2^{g+1}+1}{3}.
+\tag{CBR-R32.10}
+```
+The last fraction is integral because $g$ is even. Distinct predecessor
+states lie in one progression of spacing $2^{g+2}3^{m(g)+k-1}$ in
+$(0,B)$, so their count is at most $p_{g,k}$ before the cutoff.
+The cutoff is valid because $3^{m(g)+k}<B+1$ is necessary.
+
+For each $(g,k)$ the repair and surcharge tail sets are disjoint, and
+their individual caps are $q_{g,k}$ and $p_{g,k}$.
+Their combined size is at most $\min\{n_g,q_{g,k}+p_{g,k}\}$.
+Summing over $g,k$ gives
+```math
+u+H\le C_{\mathrm{CRT}},\qquad
+H\le C_{\mathrm{sur}},\qquad
+u+2H\le C_{\mathrm{dual}}.
+\tag{CBR-R32.11}
+```
+These imply (CBR-R32.8). Intersect the three bounds on each *same*
+tail count $R_k$, sum, and use $\sum R_k=u+H$ to prove
+(CBR-R32.9). No resource demands from separate witnesses are added.
+
+**Scope and prior relationship.** This retains the marginal CBR-R25
+capacity and adds necessary ordered-tail and disjoint-surcharge constraints.
+Failure of (CBR-R32.9) excludes the supplied histogram/state window;
+passing it does not construct an orbit. No actual firing histogram or
+uniform class/row exclusion is asserted here. Positive surcharge increases
+both permitted local depth and the exact demand; it is not a free budget.
+For $s=1$, the lifted distance is $u$, not the least residue zero.
+
+**Provenance.** COBR5 C2–C8, independently derived from CBR-R25 with the
+positive-distance correction in
+[CINT7/03](../../../coordination/rounds/cr07/2026-09-29-cr07-CINT7-03-int.md).
+
 ## Open boundary
 
 These packages impose simultaneous necessary conditions and retain a
@@ -969,3 +1263,5 @@ and the [RABT connector review](../../../coordination/rounds/cr06/2026-09-28-cr0
 | CBR-R28 | RABT4/05 R8.1–R8.5; COBR-C15; TIGR-C1/C2; RAVN-C20 |
 | CBR-R29 | MANT5 O18.1–O18.6; CINT7/01 independent review |
 | CBR-R30 | LYNX5 P15; MANT5 O17/O19; CINT7/01 independent review |
+| CBR-R31 | RABT6 M6/M7; CINT7/03 independent derivation and quantifier audit |
+| CBR-R32 | COBR5 C2–C8; CINT7/03 independent order/surcharge audit |

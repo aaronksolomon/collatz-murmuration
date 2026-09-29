@@ -1,13 +1,14 @@
 # Relative-Response Results
 
-Date: 2026-09-19
+Date: 2026-09-29
 
 Status: proved response identities, conditional pair classifications,
 dyadic information bounds, finite response-box criteria, erosion checksums,
 conditional finite-response closing, legal completion intervals, exact dyadic
 survivor spectra, logarithmic terminal-agreement closing, descendant-prefix
 occupancy and observation costs, conditional joint-cylinder inventory and
-multiplied-row cycles, and a signed calibration; no universal
+multiplied-row cycles, typed terminal mismatch, opposite-sign filters,
+and a signed calibration; no universal
 zero-existence, zero-exclusion, or descent-completion theorem.
 
 This file follows the [Research Results File Standard](../../../../results-file-standard.md),
@@ -4088,6 +4089,182 @@ $m\le m_{\max}(L)$.
 not establish an attained descendant mass, later persistence, periodic closing,
 a neutral child, MCC, or full-row exclusion.
 
+## RR-R55. Typed Terminal-Mismatch Capacity And Prefix Failure
+
+**Bound Result. Status: Proved conditional on the stated parent and range.**
+Retain RR-R26's exposed parent and cylinder notation, with $L$ containment
+minimal among zeros, $2\le b<n$, and $P\in\operatorname{DescPref}_L(b)$.
+Put $E_L=E(I(L))$, $S_L=S_+(I(L))$, $\Delta=2^{b-2}$,
+$W=m_{\mathrm{mech}}-x_0$, and require
+```math
+E_L<2\operatorname{MassStep}_b,\qquad m_{\max}(L)<2^{n-2}.
+\tag{RR-R55.1}
+```
+Use RR-R30's first-period failure set $\mathscr F_P$ and define
+```math
+\mathscr G_P=\mathscr A_{P,n-1},\quad
+\mathscr S_P=\mathscr A_P\cap\operatorname{Surv}_b(L),\quad
+\mathscr Q_P=\mathscr G_P\setminus\mathscr S_P,\qquad
+\mathscr A_P=\mathscr F_P\sqcup\mathscr Q_P\sqcup\mathscr S_P.
+\tag{RR-R55.2}
+```
+For $1\le k<u$, define the local suffix bound
+```math
+A_k=\sum_{i=u-k}^{u-1}a_i,\qquad
+T_k=\sum_{h=0}^{L_{u-k}}\binom{k+A_k+h-1}{k-1},\qquad
+\mu_b=1+\left\lfloor\frac{E_L}{3^u\Delta}\right\rfloor.
+\tag{RR-R55.3}
+```
+For $m\in\mathscr Q_P$, let $K_m$ be its complete legal child,
+$M_m=\operatorname{RemMass}_L(K_m)$, and
+```math
+r(m)=v_2(M_m-mD)-(n-2)\in\{0,\ldots,b-1\},\quad
+\mathscr Q_{P,r}=\{m\in\mathscr Q_P:r(m)=r\}.
+\tag{RR-R55.4}
+```
+There are $\epsilon_r\in\{0,1\}$ with $\sum_r\epsilon_r\le1$ such that
+```math
+|\mathscr Q_{P,r}|\le
+\mu_b T_k\left\lceil\frac{W}{2^{r+1}3^k}\right\rceil+\epsilon_r.
+\tag{RR-R55.5}
+```
+If also $W<2^b3^k$, then
+```math
+|\mathscr Q_P|<\mu_b T_k(2^b+b)+1,\qquad
+|\mathscr S_P|\le2T_k+1,
+\tag{RR-R55.6}
+```
+```math
+F_P\ge\left\lfloor\frac{m_{\max}(L)}\Delta\right\rfloor
+-T_k\bigl[2+\mu_b(2^b+b)\bigr]-2.
+\tag{RR-R55.7}
+```
+At $b=\operatorname{CloseBits}(u)-1\ge2$, RR-R31.7 supplies the mass
+condition. The multiplier-range and suffix-width conditions remain explicit.
+
+**Proof.** RR-R18/R30 identify complete legal children and give
+```math
+y_m^+:=T^n(x_0+4m)
+=x_0+\frac{4(3^um+M_m)}{2^n},\qquad
+M_m-mD=2^{n-2}(y_m^+-(x_0+4m)).
+\tag{RR-R55.8}
+```
+Since $mD\le E_L<S_L$, $0\le M_m\le S_L$, and
+$m_{\mathrm{mech}}=x_0+4S_L/D$, one has $x_0<y_m^+<m_{\mathrm{mech}}$.
+The range hypothesis makes each complete length-$n$ parity word occur for
+at most one bounded multiplier: its multiplier class has spacing $2^{n-2}$.
+Thus at most one candidate has $K_m=0$, while none has $K_m=L$ (whose
+class is zero and has no positive representative in the range).
+For other candidates $0<K_m<L$ and $M_m\le E_L$.
+Minimality excludes $M_m=mD$; for the empty child it is excluded by
+$M_m=S_L>E_L$. Terminal mismatch therefore gives exactly (RR-R55.4).
+
+All starts in $\mathscr A_P$ agree modulo $2^b$. Exact displacement
+valuation $r<b$ places their endpoints in the one sibling residue class
+modulo $2^{r+1}$. A complete child has final $k$ exponents of total
+$k+A_k+(K_m)_{u-k}$, with $0\le(K_m)_{u-k}\le L_{u-k}$.
+Positive-composition counting gives at most $T_k$ suffix words.
+For each such word the iterated odd-step identity fixes the final endpoint
+modulo $3^k$. This identity is valid even when the final endpoint is even;
+no odd-endpoint spacing is assumed for the shell $r=0$.
+CRT and the open interval of width $W$ bound the number of distinct endpoints
+by $T_k\lceil W/(2^{r+1}3^k)\rceil$.
+
+Equal endpoints of two sources imply
+$M_m-M_{m'}=-3^u(m-m')$ by (RR-R55.8).
+Sources in this cylinder differ by multiples of $\Delta$.
+The nonempty-child masses lie in $[0,E_L]$, so each endpoint has at most
+$\mu_b$ such sources. Adding the sole possible empty-child candidate
+proves (RR-R55.5). Summing the ceiling bounds uses
+```math
+\sum_{r=0}^{b-1}\left\lceil\frac W{2^{r+1}3^k}\right\rceil
+<2^b+b\quad\text{when }W<2^b3^k.
+\tag{RR-R55.9}
+```
+For nonempty survivors, RR-R31 bounds endpoint fibers by two.
+They return to the source cylinder, so their distinct endpoints number at
+most $T_k\lceil W/(2^b3^k)\rceil=T_k$. The possible empty child adds
+at most one. This proves (RR-R55.6). Finally RR-R23.5 gives
+$|\mathscr A_P|\ge\lfloor m_{\max}(L)/\Delta\rfloor$; subtract the
+two typed populations in (RR-R55.2) to obtain (RR-R55.7).
+
+**Scope.** The right side can be nonpositive. No useful prefix-failure
+population is asserted unless it is positive, and no exposed-parent or
+suffix-width premise is supplied by minimality. The range bound protects
+the empty-child count for all complete candidates, not merely survivors.
+
+**Provenance.** RAVN5 J12's suffix inventory and KITE5 C5/C6, accepted with
+explicit cylinder restriction and multiplier range in
+[CINT7/03](../../../coordination/rounds/cr07/2026-09-29-cr07-CINT7-03-int.md).
+
+## RR-R56. Opposite-Sign Filters And A Typed Transition Alternative
+
+**Status: Proved conditional on the stated minimal parent and mass regime.**
+Let $L$ be a containment-minimal zero, $2\le b<n$,
+$Q=\operatorname{MassStep}_b$, and $G=\operatorname{Gap}_b=2^{b-2}$.
+Suppose $E_L<2Q$. For every nonempty-child survivor $m$, RR-R31 gives
+```math
+\operatorname{NextMult}_L(m)=m+\epsilon_mG,\qquad
+M_m=Dm+\epsilon_mQ,\qquad \epsilon_m\in\{-1,+1\}.
+\tag{RR-R56.1}
+```
+Its removed upper filter is $F_m=I(L)\setminus I(K_m)$. Then
+```math
+\epsilon_{m_+}=1,\quad\epsilon_{m_-}=-1
+\Longrightarrow F_{m_+}\cap F_{m_-}\ne\varnothing.
+\tag{RR-R56.2}
+```
+
+**Bound Result.** If additionally $Q\le E_L$, put
+```math
+m_*=\lfloor E_L/D\rfloor,\quad q_* =\lfloor Q/D\rfloor,\quad
+R=m_*-q_*,\quad h_* =\lceil q_*/2\rceil.
+\tag{RR-R56.3}
+```
+Let $U,V$ count all bounded nonempty-child survivors of the two signs,
+$M=U+V$, and $F=m_*-M$ count their complement among all bounded
+multipliers. Then
+```math
+U\le R,\quad V\le R,\qquad
+M\le R\Longrightarrow F\ge q_*,\qquad
+M>R\Longrightarrow U,V\ge M-R,
+\tag{RR-R56.4}
+```
+```math
+F\ge h_*\quad\text{or}\quad U,V\ge h_*,\qquad
+h_*\ge\left\lfloor\frac{m_*}{4}\right\rfloor.
+\tag{RR-R56.5}
+```
+
+**Proof.** Apply RR-R31 to each singleton source in its own prefix cylinder
+to obtain (RR-R56.1). If two opposite-sign filters were disjoint, their
+union would be an upper filter of mass $D(m_++m_-)>0$. It cannot be all
+of $I(L)$: that would imply $D\mid S_L$ and then
+$D\mid\rho(w(0))=\rho(w(L))+4S_L$, contrary to the imported mechanical
+coprimality. A nonempty proper upper filter of mass divisible by $D$
+leaves a proper nonempty legal zero child by RR-R2/R3. This contradicts
+minimality and proves (RR-R56.2).
+
+The RR-R31 source ranges give upward sources at most
+$\lfloor(E_L-Q)/D\rfloor\le R$ and downward sources between
+$\lceil Q/D\rceil$ and $m_*$. Since odd $D>1$ cannot divide the
+power of two $Q$, the latter interval has exactly $R$ integer points.
+This proves the first two sign caps and (RR-R56.4).
+If $M>R$, the identity $F+(M-R)=q_*$ proves (RR-R56.5)'s alternative;
+if $M\le R$, use $F\ge q_*$. Finally $E_L<2Q$ gives
+$q_*\ge\lfloor m_*/2\rfloor$, hence the quarter-inventory bound.
+
+**Scope.** $F$ is a non-survivor complement, not RR-R30's prefix-failure
+count. It includes terminal mismatch and possible empty-child survivors,
+as well as failures of initial or later prefix legality. RR-R55 provides
+a separately conditioned way to bound first-period failure in one cylinder.
+No exposure, survivor existence, hot-phase capacity contradiction or neutral
+child existence follows from this alternative alone.
+
+**Provenance.** RAVN5 J20/J23 and WOLF6 P7a's elementary population balance;
+independent review and typing correction in
+[CINT7/03](../../../coordination/rounds/cr07/2026-09-29-cr07-CINT7-03-int.md).
+
 ## Open Boundary
 
 The displayed intersection characterizes a proposed proper zero descendant;
@@ -4138,3 +4315,5 @@ No unrestricted reconstruction or nonreconstruction guarantee follows.
 | `RR-R33` | `TRA-S124.1` with $k=48$ and `TRA-S125.1`–`.2` give the finite support, root-loss and exposure gate; the gate itself implies TRA-HC, so `TRA-S127.6` excludes the complete cheap-prefix class throughout the gated population; a finite rational logarithmic certificate verifies the displayed frontier row. This is an explicit finite corollary of existing packing and mass bounds, not a new packing theorem |
 | `RR-R34` | `RR-R18.1`, the parent odd-state equation, first-support geometry and the TRA-S113 head floors give the exact odd-multiplier residue gate and the stated fixed-$q$ early failure; no later persistence or neutral child is inferred |
 | `RR-R35` | `RR-C.6`, `RR-R14`, `RR-R33`–`RR-R34`, `TRA-S113`, `TRA-S127` and `TRA-S128` give the exact first-edit hull, its calibrated endpoints, the fixed-trial split and nonempty bounded early-admission family; no hull occupancy or later response persistence is inferred |
+| `RR-R55` | RAVN5 J12; KITE5 C5/C6; RR-R18/R23/R30/R31; CINT7/03 cylinder and multiplier-range corrections |
+| `RR-R56` | RAVN5 J20/J23; WOLF6 P7a; RR-R2/R3/R31; CINT7/03 typed complement review |

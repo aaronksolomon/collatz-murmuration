@@ -490,3 +490,27 @@ Pruning means consolidation/nonpromotion, not deletion: BF and TS ingredients
 remain attributed, superseded CQ formulations are not exported, and peripheral
 or unreviewed returns remain historical candidate work. No source return,
 proposal, direction, shared board, compact packet or research priority was rewritten.
+
+
+## Entry 12 — CR07 typed mismatch and opposite-sign filters (2026-09-29)
+
+Maintainer-authorized selective integration; source baseline and independent
+proof review are in [CINT7/03](../../../coordination/rounds/cr07/2026-09-29-cr07-CINT7-03-int.md).
+
+**Promoted:** RR-R55 combines RAVN J12's suffix inventory with KITE C5/C6's
+terminal-mismatch shells and exact collision cost. The statement restricts
+survivors to the selected cylinder and explicitly assumes
+$m_{\max}(L)<2^{n-2}$ to bound all complete empty-child candidates.
+RR-R31.8 alone only bounds terminal-matching empty-child survivors.
+The mass regime and suffix-width/firing conditions remain explicit.
+
+RR-R56 retains RAVN J20/J23 and WOLF P7a at their dependency-closed scope:
+opposite-sign filters cross-intersect, and the first-transition window forces
+a large non-survivor complement or two sizeable sign populations.
+The complement is not RR-R30's first-period failure set. No hot-phase
+capacity contradiction, edge-localization theorem or useful population is
+inferred. RAVN J15/J21, IBEX N8/N9, WOLF P6/P7b–e and the logarithmic-slot
+instantiation remain candidate work outside this review.
+
+The canonical proofs carry the mathematics; original source entries and
+frozen directions are preserved. No research computation or round closure.

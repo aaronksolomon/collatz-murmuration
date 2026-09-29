@@ -274,3 +274,29 @@ generic sublinear deficit headlines; retained structural claims are separate.
 RABT6/COBR5 and the quantitative neutral/failure chain remain unpromoted.
 In particular J23's non-survivor count is not an early-prefix-failure bound
 without its missing population partition. No research computation was run.
+
+
+## Entry 5: CR07 Row-Excess Localization And Ordered Surcharge Capacity
+
+Date: 2026-09-29. The maintainer authorized the next RABT, neutral/failure
+and COBR review sequence. [CINT7/03](../../../coordination/rounds/cr07/2026-09-29-cr07-CINT7-03-int.md)
+records the baseline, independent analytic audit and disposition table.
+
+**Promoted:** CBR-R31 retains RABT M6's fixed-chord count and M7's precise
+row-excess-separated $1/24$ floor and fixed-margin localization consequence.
+The proof uses ordinary three-free cycle states instead of importing an
+unreviewed matched-payer shell. Fixed $q$ precedes the large-row limit;
+optimization over $q$ follows it. The literal CP1 whole-sequence disjunction
+is not accepted: oscillating subsequences need not obey that inference.
+
+CBR-R32 retains COBR C2–C8's ordered repair and surcharge feasibility test,
+with positive cyclic gap distances (distance $u$ when there is one gap).
+Its CRT, ordered-tail and disjoint-surcharge counts constrain one witness.
+The finite threshold is necessary; no firing histogram or whole-row exclusion
+was established. The repaired source copies remain historical candidates
+outside the formulas independently derived for these accepted statements.
+
+**Boundary:** row-excess-to-zero families, nonfiring capacity windows and
+unreviewed edge/hot-phase transfers remain open. The companion RR-R55/R56
+integration supplies typed conditional interfaces, not population existence.
+No research computation, new direction or round closure occurred.

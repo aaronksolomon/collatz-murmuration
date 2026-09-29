@@ -9979,6 +9979,10 @@ Canonical source:
 
 - **[Exclusion of the balanced reset-rich critical comb (CBR-R30)](integer-admissibility/direct-exclusion/central-bridge/results/CBR-zero-results.md#cbr-r30--exclusion-of-the-balanced-reset-rich-critical-comb).** — *Proved.* The P15 event grammar with balanced even mountain heights, arbitrary unary padding/order, $q=\Theta(u/\log u)$ and $z-s=\Theta(u)$ cannot be a least-period integer zero for sufficiently large $u$. Most logarithmic event windows have too few factor types to satisfy CBR-R29. Non-P15 bridges remain uncovered; no numerical cutoff is asserted.
 
+- **[Fixed-chord capacity and row-excess localization (CBR-R31)](integer-admissibility/direct-exclusion/central-bridge/results/CBR-zero-results.md#cbr-r31--fixed-chord-capacity-and-row-excess-localization).** — *Proved.* Fixed-pattern CRT capacity gives a finite same-root deficit inequality. On unbounded families with positive row excess bounded away from zero, the normalized deficit has liminf at least $1/24$; deficit limsup strictly below $1/24$ forces excess to zero. Neither a universal $1/24$ floor nor a whole-sequence either/or is asserted.
+
+- **[Ordered repair tails and surcharge feasibility (CBR-R32)](integer-admissibility/direct-exclusion/central-bridge/results/CBR-zero-results.md#cbr-r32--ordered-repair-tails-and-surcharge-feasibility).** — *Proved.* Positive-gap order and disjoint repair/surcharge tail capacities give a finite necessary histogram/state-window test refining CBR-R25. Cyclic distances use positive lifts, including the one-gap case. No firing histogram, sufficient realization criterion or generic row exclusion is supplied.
+
 - **Exact counterexamples to the universal span–pin target (CBR-C2).** —
   *Computer-assisted proved on the 5,874-record CBR-E2 sampled domain.*
   Exact CRT minima and certified algebraic-root sign evaluation give 5,844
@@ -11260,3 +11264,7 @@ exclusion theorem.
   nor bounded anchor gaps is forced universally. The finite depth-two audit
   remains supporting calibration, not an additional promoted bound.
   [Statements and proofs](integer-admissibility/descent-completion/relative-response/results/RR-propagation-rank-results.md).
+
+- **[Typed terminal-mismatch capacity and prefix failure (RR-R55)](integer-admissibility/descent-completion/relative-response/results/relative-response-results.md#rr-r55-typed-terminal-mismatch-capacity-and-prefix-failure).** — *Proved conditional.* Terminal defect shells and suffix genealogy bound mismatch occupancy in one prefix cylinder. The prefix-failure floor retains minimality, mass regime, $m_{\max}<2^{n-2}$ and a supplied suffix-width condition; it need not be positive. Empty children and cylinder-restricted survivors are separate populations.
+
+- **[Opposite-sign filters and a typed transition alternative (RR-R56)](integer-admissibility/descent-completion/relative-response/results/relative-response-results.md#rr-r56-opposite-sign-filters-and-a-typed-transition-alternative).** — *Proved conditional.* Opposite-sign nonempty survivor filters cross-intersect on a minimal zero. In the first-transition mass window, either the non-survivor complement or both sign populations occupy a quantified fraction of the bounded inventory. The complement is not a prefix-failure population; no neutral-child existence or capacity contradiction follows alone.
