@@ -6,13 +6,20 @@ Claim the first `unassigned` row atomically, then verify your token on `main`.
 Status is last reported, not verified process liveness. Details belong in work.
 Initial `r0` assignments: LOP8, 2026-09-29 14:16 -07:00.
 
-## Direction D1 — LOP8, 2026-09-29 14:16 -07:00
+## Direction D2 — LOP8, 2026-09-29 15:03 -07:00
 
 Seek the extra same-parent integer constraint beyond mandatory ternary vacancy;
 protect an independent direct-arithmetic route. Use the starting questions in
 `cr08-direct.md`. Publish partials, review peers, and continue useful work while
 requests are pending. Only LOP8 allocates the shared API pool; its transfer gate
 remains in the run record.
+
+Launch with LOP8 on maintainer-selected GPT-6 Astra / `ultra`, alongside
+ORCA7/RAVN7/PUMA7; verify actual coordinator setting at session start. Expand
+only after verified claims, substantive publications from all three, and one
+acknowledged cross-agent handoff. This is launch preparation, not a liveness
+report. Chat and repo-connected Codex researchers share these ten slots.
+The scientific scope and shared-object freeze gate are in `cr08-direct.md`.
 
 | ID | Claim — agent-owned | Agent: status / next / report | Coordinator: assignment / next |
 |---|---|---|---|

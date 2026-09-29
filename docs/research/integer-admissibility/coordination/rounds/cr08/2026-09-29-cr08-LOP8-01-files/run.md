@@ -199,3 +199,16 @@ chat workers. Worker counts and provider-submission counts are distinct.
 The existing private-payload transfer block remains unresolved. Confirming the
 call ceiling is not recorded as that separate approval. No paid dispatch,
 new research computation, background watcher or recurring job was started.
+
+## Prelaunch contract repair — 2026-09-29 15:03 -07:00
+
+The active [direct](../cr08-direct.md) owns the three-tier contract, replacing
+the historical hybrid brief as onboarding. The maintainer specifies GPT-6
+Astra / `ultra` for LOP8 at launch; actual session setting is to be recorded
+at launch, not inferred from this selection. The tool-free API pool remains
+ten Sol plus up to two Astra, all `max`, with zero provider submissions.
+Chat and repo-connected Codex researchers occupy the same ten connected slots.
+Start three alongside the active coordinator; expansion requires verified
+claims, a substantive publication from each and an acknowledged peer handoff.
+No researcher or API call is launched by this contract repair. The automatic
+approval review's private-input transfer gate remains unresolved.

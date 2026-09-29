@@ -17,8 +17,49 @@ structure coupled to arithmetic or a cleaner alternative. Read relevant
 and [CBR results](../../../direct-exclusion/central-bridge/results/CBR-zero-results.md).
 First note the accepted [ternary-vacancy pruning](2026-09-29-cr08-ARV8-02-rev.md),
 [independently reviewed](2026-09-29-cr08-INR8-01-rev.md): RR-R59's
-low-complement trigger is unavailable for multiplier inventory at least 16;
+low-complement trigger is unavailable under its stated mass window for
+multiplier inventory at least 16;
 the forced complement is not automatically a first-period failure population.
+
+The domain is integral $0<z<u$, $\gcd(u,z)=1$, $n=u+z$,
+$D=2^n-3^u>1$, legal bridges rooted at the canonical maximum walk, and
+positive odd integer states of least period $u$. The universal target is
+$\mathcal Z_{u,z}=\varnothing$ for **every** eligible row, with legal bridges
+and zero fibers as defined in the linked canonical sources. Canonical roots
+are not generally minimum orbit states. Containment-minimal zeros may be
+assumed only conditionally on an occupied fiber.
+
+Mathematical baseline: CR07 integration at
+`8b04fecf2bed281b9e354959fa9eb52bbe4325f3`; CR08 pruning and its independent
+review at `1c3a0232a68699fd841d7e021fc55e373bee016c`.
+Compare against the strongest prior: RR-R29.9/R57 already give asymptotic
+linear deficit and polynomial exposure, not occupancy; RR-R20/R30/R55/R58
+separate failure/landing types; RR-R56/R59/R60 retain conditional edge and
+return tools after low-complement pruning; CBR-R25/R28–R33 supply necessary
+same-orbit arithmetic restrictions, not universal firing.
+Every intermediate must state its new consequence, strongest-prior delta,
+explicit exclusion pathway (capacity contradiction, legal proper neutral
+child, or independent arithmetic route), missing step and next discriminator.
+Label relaxed carriers and omitted integer gates. Account for excess tending
+to zero, tall/irregular bridges, nonfiring ordered-tail/landing windows, and
+finite no-exposure or depth-specific gaps; an eventual parent-dependent mass
+window supplies neither a finite cutoff nor all-depth coverage.
+
+## Team and pilot
+
+| Tier | Contract |
+|---|---|
+| LOP8 coordinator | Assign priorities, broker analysis and reviews, integrate accepted work. Maintainer-selected launch setting: GPT-6 Astra / `ultra`; record the actual setting at launch. |
+| Ten connected researchers | Chat or separate repo-connected Codex sessions occupy the same ten animal slots; read/write the repo and research independently. |
+| Shared analysis pool | LOP8 dispatches tool-free one-off `tnh-gen` calls: up to ten Sol and two Astra, all `max`; no extra connected slots. |
+
+Start/resume LOP8 alongside the first three researchers, who claim ORCA7,
+RAVN7 and PUMA7 by the normal first-free protocol. Before expanding, LOP8
+records verified claims, a substantive publication from each, and one
+cross-agent handoff acknowledged by its recipient in linked work/board cells.
+Record coordinator session start/model/effort and the pilot receipt in owned
+work; preparation is not evidence of active launch or continuing availability.
+Researchers continue useful work while dependencies are pending.
 
 ## Claim the first free identity
 
@@ -96,6 +137,17 @@ chats. At an actual limit or explicit stop, leave a usable return and honest sta
 Keep hypotheses, same-witness requirements, coverage and strongest priors explicit.
 New claims remain candidates until independently reviewed; central claims need
 independent derivation and adversarial checks. Model agreement is not proof.
+
+Before returning cross-agent comparisons or claims that combine constraints,
+freeze the shared object in owned work: label/revision and source baseline; domain/strata; observation
+and selection policy with information/reconstruction budget; candidate window
+and boundary pins; common witness and soundness inclusion from genuine targets;
+inherited restrictions (imposed, implied, inapplicable or omitted); objectives,
+budgets and charging without double counting; relaxations, nonvacuity controls
+and coverage. Mathematical changes require a new revision; different objects
+require a proved transfer in the needed direction. Shared notation is not a
+shared witness.
+
 Bounded local code requires command/domain/limits and outcomes in matching
 `files/run.md`; no unapproved long or paid searches.
 
