@@ -72,8 +72,54 @@ On a race, reread and merge only your cells; if that ID was taken, choose the
 next free row and redo the unpublished claim under that ID. Reread remote
 `main` and verify your token before substantive work. A published claim is
 permanent; never clear or transfer its token. Never reuse a claimed,
-returned or stale identity. If none is free or publication is unavailable,
+returned or stale identity except through the maintainer-authorized follow-on
+protocol below. If none is free or publication is unavailable,
 report the block; do not invent a claim or impersonate another worker.
+
+## Follow-on session recovery
+
+Maintainer authorization, 2026-09-29: inaccessible returned chats may be
+continued by new follow-on sessions. This resumes an existing researcher
+identity; it adds no slot and does not transfer or replace its permanent
+Claim token. An instruction to use this protocol authorizes that recovery.
+Use the named researcher, or the first eligible researcher in board order
+when the prompt says "first awaiting". Only an `awaiting-resume` Agent row is
+eligible; never take a `working` row or implicitly replace coordinator LOP8.
+A named but ineligible identity requires stopping that takeover; first-awaiting
+mode may select another eligible row. If none qualifies, report that fact.
+
+The Agent cell owns an **execution token and generation**, distinct from the
+permanent Claim. A legacy row without these fields has generation `0` and
+execution token equal to its Claim token. A successor generates a fresh unique
+execution token and increments the observed generation. It preserves the
+identity, Claim cell, earlier contributions, attribution and coordinator
+assignment. Read the latest checkpoint, Direction, Coordinator cell and linked
+reviews; create the next unused numbered work file under that identity rather
+than restarting at `01`. Record predecessor token/generation, the source head,
+the takeover authority, inherited checkpoint and exact next action.
+
+Acquire by one conditional update/non-force fast-forward commit based on
+current `main`: require the exact observed Agent row still to be
+`awaiting-resume` under the observed execution owner, then publish the new
+continuation file and Agent cell `working`, new execution token/generation,
+last-seen revisions and checkpoint link. Keep competing acquisition drafts
+in separate scratch/worktrees until publication so they cannot overwrite each
+other locally. Reread remote `main` and verify the new token/generation before
+substantive work. On a race, reread; never reapply a stale takeover over a
+winner. First-awaiting mode may try another eligible row with its same fresh
+session token; no unpublished candidate identity becomes owned by assumption.
+
+**Fence every publication by execution ownership.** Each publication must be
+conditional on a base head whose Agent row still contains that session's
+token/generation (or its initial legacy ownership). After any push/update race,
+reread and stop if ownership differs; never copy a successor's token to keep
+working. This applies to work-only commits, returns, conflict retries and the
+"publish owned work first" fallback below. The original owner's ordinary
+resume also atomically changes `awaiting-resume` to `working` under this fence,
+so it competes safely with replacement. A superseded session must publish
+nothing further for that identity. Keep the old chat retired after replacement;
+if reopened, its ownership check must stop it. Successors use `awaiting-resume`
+on every return and preserve their new execution token/generation.
 
 ## Initial roles
 
@@ -147,6 +193,8 @@ session. No background availability is implied.
 
 Own flat files here: `YYYY-MM-DD-cr08-ID-NN-work.md` (or `rev`, `prop`),
 with optional matching `YYYY-MM-DD-cr08-ID-NN-files/`; begin at `01`.
+Follow-on sessions continue the existing identity's next unused number and
+obey the execution-ownership fence above.
 Record source commit/sections, exact claims/status, proof/evidence, dependencies
 and next discriminator. Publish useful partials and corrections promptly;
 preserve earlier entries and peers' files. Canonical integration belongs to

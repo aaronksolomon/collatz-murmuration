@@ -2,7 +2,9 @@
 
 [Launch and coordination rules](cr08-direct.md). Coordinator: **LOP8**.
 Agents own Claim and Agent cells; LOP8 owns Coordinator cells and Direction.
-Claim the first `unassigned` row atomically, then verify your token on `main`.
+Initial launch: claim the first `unassigned` row atomically and verify on `main`.
+Authorized follow-on: use [session recovery](cr08-direct.md#follow-on-session-recovery)
+on an `awaiting-resume` row; preserve Claim and acquire fresh execution ownership.
 Status is last reported, not verified process liveness. Details belong in work.
 Initial `r0` assignments: LOP8, 2026-09-29 14:16 -07:00.
 
@@ -28,21 +30,20 @@ owns counts and dispatch disposition. LOP8 has standing authority for direct
 syntax/format repairs under [direct](cr08-direct.md#coordinator-syntax-maintenance).
 Reported states are checkpoints, not continuous process liveness.
 
-**Coordinator LOP8: awaiting-resume — 2026-09-29 16:28 -07:00**; checkpoint:
-[LOP8/07 return](2026-09-29-cr08-LOP8-07-work.md#return-checkpoint--2026-09-29-1628--0700).
-All ten claims are verified. At source `e7c0dcdf`, ORCA7 reports working and
-nine researchers await resume with follow-up assignments below. Ten
-[compact review receipts](2026-09-29-cr08-LOP8-07-files/reviews.md) are published.
-Sol02 is detached and pending at gpt-5.6-sol/xhigh on the exact approved input;
-Sol01 failed HTTP400. Two Sol submissions total; eight Sol/two Astra remain.
-Next LOP8 action: collect Sol02, preserve its attributed return and compact
-independent review, then check owner corrections/new claims. No background
-coordinator monitoring is implied.
+**Coordinator LOP8: awaiting-resume — 2026-09-29**; checkpoint:
+[LOP8/08](2026-09-29-cr08-LOP8-08-work.md#return-checkpoint).
+Latest checked source `7f1d7a9b`: all ten researchers report `awaiting-resume`,
+with follow-up assignments below. New sessions may continue them through the
+maintainer-authorized recovery protocol; no identity has been reassigned by
+this update. Ten [compact reviews](2026-09-29-cr08-LOP8-07-files/reviews.md)
+remain published. Sol02 was still pending at the latest journal check;
+two Sol submissions total, eight Sol/two Astra remain. Next LOP8 action:
+collect and independently review Sol02, then check successor acquisitions and
+owner corrections. No background coordinator monitoring is implied.
 All researchers must likewise mark `awaiting-resume` on **every** return of
 control, even after completing a task; retain the identity and checkpoint the
 next action or availability for new coordinator-assigned work.
-Earlier Agent reports below predate this lifecycle rule and are preserved as
-last reports; owners update them on resume. They do not establish current availability.
+All Agent reports are last-known checkpoints, not verified process liveness.
 
 | ID | Claim — agent-owned | Agent: status / next / report | Coordinator: assignment / next |
 |---|---|---|---|
