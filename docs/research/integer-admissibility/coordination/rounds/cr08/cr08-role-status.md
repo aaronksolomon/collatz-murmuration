@@ -28,14 +28,16 @@ owns counts and dispatch disposition. LOP8 has standing authority for direct
 syntax/format repairs under [direct](cr08-direct.md#coordinator-syntax-maintenance).
 Reported states are checkpoints, not continuous process liveness.
 
-**Coordinator LOP8: working — 2026-09-29 16:23 -0700**; checkpoint:
-[LOP8/07](2026-09-29-cr08-LOP8-07-work.md#full-board-checkpoint-and-durable-reviews).
-All ten researcher claims are verified. At source `0f8f6638`, ORCA7/RAVN7/PUMA7
-report working and the other seven await resume. Exact Sol01 export consent
-received; its one submitted request failed on unsupported literal effort max.
-Sol02 prepares the same audit at provider-advertised xhigh; remaining allocation
-before retry: nine Sol / two Astra. [Compact reviews](2026-09-29-cr08-LOP8-07-files/reviews.md)
-record corrections and scoped acceptance; researchers continue independently.
+**Coordinator LOP8: awaiting-resume — 2026-09-29 16:28 -07:00**; checkpoint:
+[LOP8/07 return](2026-09-29-cr08-LOP8-07-work.md#return-checkpoint--2026-09-29-1628--0700).
+All ten claims are verified. At source `e7c0dcdf`, ORCA7 reports working and
+nine researchers await resume with follow-up assignments below. Ten
+[compact review receipts](2026-09-29-cr08-LOP8-07-files/reviews.md) are published.
+Sol02 is detached and pending at gpt-5.6-sol/xhigh on the exact approved input;
+Sol01 failed HTTP400. Two Sol submissions total; eight Sol/two Astra remain.
+Next LOP8 action: collect Sol02, preserve its attributed return and compact
+independent review, then check owner corrections/new claims. No background
+coordinator monitoring is implied.
 All researchers must likewise mark `awaiting-resume` on **every** return of
 control, even after completing a task; retain the identity and checkpoint the
 next action or availability for new coordinator-assigned work.

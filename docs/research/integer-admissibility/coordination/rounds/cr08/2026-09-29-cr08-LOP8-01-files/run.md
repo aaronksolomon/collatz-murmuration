@@ -3,8 +3,8 @@
 Owner: LOP8; [contribution](../2026-09-29-cr08-LOP8-01-work.md).
 Created: 2026-09-29 08:33 -07:00. Status: shared analysis pool;
 local CLI launch maintainer-verified; latest dispatch disposition below;
-one CR08 Sol request submitted; provider rejected its effort value;
-latest selected retry and accounting below.
+two CR08 Sol requests submitted: Sol01 rejected its effort value,
+Sol02 running at the latest recorded checkpoint below.
 This is the single preregistration/manifest for the CR08 external-call series.
 
 ## Domain, evidence and routing
@@ -389,3 +389,27 @@ validation and journal attribution. Endpoint/model guards, no-retry policy,
 fresh exclusive artifacts, fsynced request accounting, timeouts, heartbeat,
 credential handling and model-max bounds are unchanged. The reviewer performed
 no launch; LOP8 owns the independently rerun three-test result and dispatch.
+
+## Sol02 running checkpoint — 2026-09-29 16:28 -07:00
+
+Readiness was published on `main` in `bfbecb07`; the normal detached command
+then launched with the existing exact-input consent. Invocation began at
+`2026-09-29T23:27:16.028529+00:00`; its one request was reserved/sent at
+`23:27:16.939375+00:00`. Requested model `gpt-5.6-sol`, effort `xhigh`,
+maximum completion allowance 128,000. Request-body SHA256:
+`6f3d11d9d6cf6f8b77729dd45bd7e61f8119637ef6bf48210b84d865374ff844`.
+The input and runner hashes match readiness. Latest inspected event was a
+heartbeat at `23:28:16.131839+00:00`; no terminal response or review exists yet.
+
+Conservative count: **two Sol requests submitted, zero Astra;
+eight Sol and two Astra remain.** Sol01 remains an operational failure;
+Sol02 is pending. Do not infer mathematical success or billing from heartbeat.
+Raw artifacts: `working_data/cr08/calls/sol02/`; detached session `cr08_sol02`.
+There are no automatic retries or further selected calls.
+
+Resume action: inspect this journal and status first. If terminal with a
+nonempty answer, preserve exact answer bytes in the owned LOP8/07 artifacts,
+record raw/output hashes and provider usage/identity, and create an attributed
+compact receipt with independent review and scoped relay to ORCA/KITE.
+If failed/empty, preserve the failure without mathematical conclusions;
+allocate any next call explicitly. A response alone does not promote a claim.
