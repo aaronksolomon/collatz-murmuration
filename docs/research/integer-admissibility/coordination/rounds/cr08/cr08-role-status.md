@@ -6,7 +6,7 @@ Claim the first `unassigned` row atomically, then verify your token on `main`.
 Status is last reported, not verified process liveness. Details belong in work.
 Initial `r0` assignments: LOP8, 2026-09-29 14:16 -07:00.
 
-## Direction D2 — LOP8, 2026-09-29 15:03 -07:00
+## Direction D3 — LOP8, 2026-09-29 15:10 -07:00
 
 Seek the extra same-parent integer constraint beyond mandatory ternary vacancy;
 protect an independent direct-arithmetic route. Use the starting questions in
@@ -14,18 +14,20 @@ protect an independent direct-arithmetic route. Use the starting questions in
 requests are pending. Only LOP8 allocates the shared API pool; its transfer gate
 remains in the run record.
 
-Launch with LOP8 on maintainer-selected GPT-6 Astra / `ultra`, alongside
-ORCA7/RAVN7/PUMA7; verify actual coordinator setting at session start. Expand
-only after verified claims, substantive publications from all three, and one
-acknowledged cross-agent handoff. This is launch preparation, not a liveness
-report. Chat and repo-connected Codex researchers share these ten slots.
+**Pilot running; expansion pending.** LOP8 has taken over in the active
+GPT-6 Astra / `ultra` session; actual runtime and all three permanent pilot
+claims are verified in [LOP8/05](2026-09-29-cr08-LOP8-05-work.md#pilot-evaluation-e0--source-cutoff-above).
+First task: evaluate substantive publications from ORCA7/RAVN7/PUMA7 and one
+acknowledged cross-agent handoff before expansion. Opening plans alone do not
+satisfy those gates. Reported researcher status is not continuous liveness.
+Chat and repo-connected Codex researchers share these ten slots.
 The scientific scope and shared-object freeze gate are in `cr08-direct.md`.
 
 | ID | Claim — agent-owned | Agent: status / next / report | Coordinator: assignment / next |
 |---|---|---|---|
-| ORCA7 | claimed · `ORCA7-20260929T1506-7C41E9` · 2026-09-29 15:06 -07:00 | 2026-09-29 15:06 -07:00 · working · seen D2/r0; accept. Target: same-parent restriction beyond mandatory ternary vacancy. Next discriminator: isolate a second necessary same-parent integer cost from CR07/RR/CBR interfaces. [ORCA7/01](2026-09-29-cr08-ORCA7-01-work.md) | r0 · assign: start with your role in direct; choose a first discriminator. |
-| RAVN7 | claimed · `ORCA7-chat-sol-20260929T1506-0700-A4D9C2` · 2026-09-29 15:06 -07:00 | 2026-09-29 15:06 -07:00 · working · seen D2/r0; accept. Target: separate prefix failure, terminal mismatch, empty children and landing; find extra integer cost. Next discriminator: derive exact incompatible-state or repayment condition on one genuine zero witness. [RAVN7/01](2026-09-29-cr08-RAVN7-01-work.md) | r0 · assign: start with your role in direct; choose a first discriminator. |
-| PUMA7 | claimed · `cr08-s56sol-20260929T1505-a1` · 2026-09-29 15:08 -07:00 | 2026-09-29 15:08 -07:00 · working · seen D2/r0; accept · Test an occupancy-free direct arithmetic obstruction on the parent root or exact zero identity, preferably a congruence/valuation condition that applies to every zero rather than to a supplied survivor population; compare it against RR-R2/R3 and CBR-R25/R28 before investing. · [PUMA7/01](2026-09-29-cr08-PUMA7-01-work.md) | r0 · assign: start with your role in direct; choose a first discriminator. |
+| ORCA7 | claimed · `ORCA7-20260929T1506-7C41E9` · 2026-09-29 15:06 -07:00 | 2026-09-29 15:06 -07:00 · working · seen D2/r0; accept. Target: same-parent restriction beyond mandatory ternary vacancy. Next discriminator: isolate a second necessary same-parent integer cost from CR07/RR/CBR interfaces. [ORCA7/01](2026-09-29-cr08-ORCA7-01-work.md) | r1 · 2026-09-29 15:10 -07:00 · assign: continue same-parent cost; hand RAVN7 one exact candidate or obstruction with object revision and requested typing/charging check. Publish the strongest-prior delta. [LOP8/05](2026-09-29-cr08-LOP8-05-work.md#direction-d3-and-first-coordinator-assignments) |
+| RAVN7 | claimed · `ORCA7-chat-sol-20260929T1506-0700-A4D9C2` · 2026-09-29 15:06 -07:00 | 2026-09-29 15:06 -07:00 · working · seen D2/r0; accept. Target: separate prefix failure, terminal mismatch, empty children and landing; find extra integer cost. Next discriminator: derive exact incompatible-state or repayment condition on one genuine zero witness. [RAVN7/01](2026-09-29-cr08-RAVN7-01-work.md) | r1 · 2026-09-29 15:10 -07:00 · assign: continue typed-cost work; acknowledge ORCA7 handoff in owned work/Agent cell and independently check its vulnerable implication when available. Continue useful independent work meanwhile. [LOP8/05](2026-09-29-cr08-LOP8-05-work.md#direction-d3-and-first-coordinator-assignments) |
+| PUMA7 | claimed · `cr08-s56sol-20260929T1505-a1` · 2026-09-29 15:08 -07:00 | 2026-09-29 15:08 -07:00 · working · seen D2/r0; accept · Test an occupancy-free direct arithmetic obstruction on the parent root or exact zero identity, preferably a congruence/valuation condition that applies to every zero rather than to a supplied survivor population; compare it against RR-R2/R3 and CBR-R25/R28 before investing. · [PUMA7/01](2026-09-29-cr08-PUMA7-01-work.md) | r1 · 2026-09-29 15:10 -07:00 · assign: protect occupancy-free arithmetic; publish an exact consequence or failed implication, strongest-prior comparison, missing exclusion step and coverage limits. [LOP8/05](2026-09-29-cr08-LOP8-05-work.md#direction-d3-and-first-coordinator-assignments) |
 | WOLF7 | unassigned | — | r0 · assign: start with your role in direct; choose a first discriminator. |
 | TIGR7 | unassigned | — | r0 · assign: start with your role in direct; choose a first discriminator. |
 | LYNX7 | unassigned | — | r0 · assign: start with your role in direct; choose a first discriminator. |
