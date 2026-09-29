@@ -9975,6 +9975,10 @@ Canonical source:
 
 - **[Source-shift mismatch and actual-root connector (CBR-R28)](integer-admissibility/direct-exclusion/central-bridge/results/CBR-zero-results.md#cbr-r28--source-shift-mismatch-and-actual-root-connector).** — *Proved.* Exact cancellation demand $u+E_p$ strengthens the all-shift Green condition and forces an actual-root floor. Candidate/branch quantifiers remain explicit. Continued-fraction support formulas are valid subordinate corollaries, strictly weaker than the Green condition at equal mismatch information; no useful-shift existence is proved.
 
+- **[One-sided factor uniqueness at the common state scale (CBR-R29)](integer-admissibility/direct-exclusion/central-bridge/results/CBR-zero-results.md#cbr-r29--one-sided-factor-uniqueness-at-the-common-state-scale).** — *Proved.* Equal incoming gap words and the common state envelope force all cyclic factors to be distinct when $3^k\ge2^M m_{\mathrm{mech}}$, $1\le k<u$. The explicit row-only radius is eventually logarithmic for $M=O(\log u)$; this is a composition of existing genealogy and state bounds.
+
+- **[Exclusion of the balanced reset-rich critical comb (CBR-R30)](integer-admissibility/direct-exclusion/central-bridge/results/CBR-zero-results.md#cbr-r30--exclusion-of-the-balanced-reset-rich-critical-comb).** — *Proved.* The P15 event grammar with balanced even mountain heights, arbitrary unary padding/order, $q=\Theta(u/\log u)$ and $z-s=\Theta(u)$ cannot be a least-period integer zero for sufficiently large $u$. Most logarithmic event windows have too few factor types to satisfy CBR-R29. Non-P15 bridges remain uncovered; no numerical cutoff is asserted.
+
 - **Exact counterexamples to the universal span–pin target (CBR-C2).** —
   *Computer-assisted proved on the 5,874-record CBR-E2 sampled domain.*
   Exact CRT minima and certified algebraic-root sign evaluation give 5,844

@@ -251,3 +251,26 @@ closed the common-witness compatibility question.
 This resolves the RABT source-level hold in Entry 2. No frozen source,
 earlier ledger entry, existing CBR-R20–R27 statement, direction or compute
 authorization is altered.
+
+## Entry 4: CR07 Factor Uniqueness And P15 Class Exclusion
+
+Date: 2026-09-29. Maintainer authorized the next pruned integration after
+review of CPLAN1/02–03. [CINT7/01](../../../coordination/rounds/cr07/2026-09-29-cr07-CINT7-01-int.md)
+records the source baseline, independent proof audit, disposition table and
+additive corrections to the verification boundary.
+
+**Promoted:** [CBR-R29](../results/CBR-zero-results.md#cbr-r29--one-sided-factor-uniqueness-at-the-common-state-scale)
+composes CBR-R20/R28 into factor uniqueness and verifies MANT5 O18's
+row-only logarithmic radius. [CBR-R30](../results/CBR-zero-results.md#cbr-r30--exclusion-of-the-balanced-reset-rich-critical-comb)
+accepts MANT5 O17/O19 on the explicit LYNX5 P15 event grammar: uniformly
+critical mountain count, linear total height mass, balanced even heights,
+arbitrary mountain order and unary padding. Its proof counts good windows
+after discarding the negligible neighborhoods of short cores.
+
+**Boundary:** this excludes an asymptotic class, not all logarithmic-height
+or integer-zero bridges. P15's rational/local-method-limit role survives.
+No numerical cutoff is supplied. RR-R29.9 remains the stronger prior for
+generic sublinear deficit headlines; retained structural claims are separate.
+RABT6/COBR5 and the quantitative neutral/failure chain remain unpromoted.
+In particular J23's non-survivor count is not an early-prefix-failure bound
+without its missing population partition. No research computation was run.

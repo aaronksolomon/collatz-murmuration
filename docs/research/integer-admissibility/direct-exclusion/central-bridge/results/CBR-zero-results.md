@@ -1,6 +1,6 @@
 # Deterministic-zero restrictions and source-shift limits
 
-Date: 2026-09-28. Status: canonical theoretical results; CR06 integration.
+Date: 2026-09-29. Status: canonical theoretical results; CR06 and scoped CR07 integration.
 This file follows the [results standard](../../../../results-file-standard.md).
 It retains checked CR06 packages with explicit scope corrections and full
 derivations, rather than a compact export. The
@@ -800,6 +800,149 @@ COBR4/03 C15 supplies the recurrence; CBR-R21 supplies nonvanishing.
 The mismatch-aware Green formulation and the explicit dominance comparison
 record the integration review's consolidation.
 
+## CBR-R29 — One-sided factor uniqueness at the common state scale
+
+**Status: Proved.** Retain the common least-period deterministic-zero context.
+Write $\mathbf g=(g_t)_t$ and let $p_{\mathbf g}(k)$ count its distinct
+cyclic length-$k$ factors (incoming or forward). For each integer $1\le k<u$,
+```math
+3^k\ge2^M m_{\mathrm{mech}}
+\quad\Longrightarrow\quad p_{\mathbf g}(k)=u.
+\tag{CBR-R29.1}
+```
+
+**Bound Result.** With $G(u)$ as in (CBR-Z.6), define
+```math
+k_*(u,M)=\left\lceil
+\frac{G(u)+(M+1)\log2+\log(u/3)}{\log3}
+\right\rceil.
+\tag{CBR-R29.2}
+```
+Then $k_*\ge1$, and
+```math
+k_*<u\Longrightarrow p_{\mathbf g}(k_*)=u.
+\tag{CBR-R29.3}
+```
+For any family with $u\to\infty$ and $M=O(\log u)$, one has
+$k_*=O(\log u)<u$ eventually. No numerical cutoff is asserted.
+
+**Proof.** Equal incoming gap words give equal exponent words $g_t+1$.
+By (CBR-R20.5), their endpoint states agree modulo $3^k$. Distinct phases
+have distinct odd states, so their difference has absolute value at least
+$2\cdot3^k$. CBR-R28's same-source envelope gives
+$0<x_t<2^{M+1}m_{\mathrm{mech}}$ at every phase. Thus the difference is
+strictly smaller than $2^{M+1}m_{\mathrm{mech}}$, contradicting the threshold
+in (CBR-R29.1). Cyclic reindexing identifies incoming and forward factors.
+
+For $0\le t<u$, $2^{m_t}\le2^{nt/u}$ and
+$\omega_t\le3^{u-1}\Lambda^{t/u}<3^{u-1}\Lambda$.
+Consequently, using the imported bound after (CBR-Z.6),
+```math
+m_{\mathrm{mech}}<\frac{u}{3\delta}
+\le\frac{2u}{3}e^{G(u)},\qquad
+3^{k_*}\ge\frac{2^{M+1}u}{3}e^{G(u)}
+>2^M m_{\mathrm{mech}}.
+\tag{CBR-R29.4}
+```
+Here $u\ge2$, $M\ge0$ and the explicit positive $G$ make $k_*\ge1$.
+Equation (CBR-R29.1) proves (CBR-R29.3).
+The constants in (CBR-Z.6) are fixed, hence $G(u)=O(\log u)$;
+the asserted eventual radius follows.
+
+**Scope and prior relationship.** This is a corollary of CBR-R20, CBR-R28
+and the imported row-separation bound, not a new residue theorem or row
+exclusion. It does not require the mixed-prime O9 argument.
+
+**Provenance.** MANT5 O18.1–O18.6, independently checked in
+[CINT7/01](../../../coordination/rounds/cr07/2026-09-29-cr07-CINT7-01-int.md).
+
+## CBR-R30 — Exclusion of the balanced reset-rich critical comb
+
+**Status: Proved.** Fix positive constants $c_q,C_q,c_d,C_d$.
+Consider legal bridges on common rows whose cyclic event word on the
+mechanical-one phases is a concatenation of $q$ blocks
+```math
+(0,1)^{H_i}(H_i+1)1^{U_i}\quad(1\le i\le q),\qquad
+U_i\in\mathbb Z_{\ge0},\quad H_i\in2\mathbb Z_{\ge1},
+\tag{CBR-R30.1}
+```
+with $g_t=0$ on mechanical-zero phases. Put
+$s=\#\{t:g_t>0\}$ as in (CBR-Z.2), and require
+```math
+\sum_iH_i=z-s,\qquad
+\overline H:=\frac{z-s}{q},\qquad
+2\le H_i\le\overline H+2,\qquad
+\sum_i U_i=z-2(z-s)-q\ge0,
+\tag{CBR-R30.2}
+```
+```math
+c_q\frac{u}{\log u}\le q\le C_q\frac{u}{\log u},\qquad
+c_du\le z-s\le C_du.
+\tag{CBR-R30.3}
+```
+There exists $u_0=u_0(c_q,C_q,c_d,C_d)$ such that no such bridge with
+$u\ge u_0$ is a least-period deterministic integer zero. Mountain order
+and padding lengths are arbitrary. No numerical value of $u_0$ is asserted.
+
+**Proof.** The event construction raises the height by one on each $0$,
+keeps it fixed on the following $1$, and drops by $H_i$ on $H_i+1$.
+Padding and mechanical-zero phases keep it fixed. Since a legal bridge has
+minimum height zero, $M=\max_iH_i\le\overline H+2=O(\log u)$.
+If it were an integer zero, CBR-R29 would supply an integer
+$k=k_*(u,M)=O(\log u)<u$ with $p_{\mathbf g}(k)=u$.
+
+**Short-core count.** Call a core $(0,1)^{H_i}(H_i+1)$ short if
+$H_i<\overline H/2$. The balance of deviations from the mean gives
+```math
+\sum_i(\overline H-H_i)_+
+=\sum_i(H_i-\overline H)_+\le2q,
+\qquad
+\#\{i:H_i<\overline H/2\}\le\frac{4q}{\overline H}
+=O\!\left(\frac{u}{(\log u)^2}\right).
+\tag{CBR-R30.4}
+```
+Every core has length at most $2\overline H+5=O(\log u)$.
+Call an event start bad if its next $k$ event symbols meet a short core.
+A core of length $b$ affects at most $k+b-1$ cyclic starts, so there are
+$O(u/\log u)=o(u)$ bad starts. There are exactly $z$ event starts, and
+$D>0$ implies $z>(\log_2 3-1)u$; hence $\Theta(u)$ starts are good.
+
+**Good-factor count.** At a good start, each core met by a length-$k$
+event factor has length at least $\overline H+1$.
+All but the first and last cores met are wholly contained in the factor.
+Thus it meets at most $2+k/(\overline H+1)=O(1)$ cores, uniformly under
+(CBR-R30.3). Their heights each have $O(\log u)$ possible values.
+Padding lengths matter only after truncation at $k$, also $O(\log u)$
+choices. A start inside a core has $O(\log u)$ possible offsets; a start
+inside padding is specified by its distance to the next core, truncated
+at $k$. This encodes all such factors with a bounded number of
+$O(\log u)$-valued entries. Allowing any prefix length at most $k$ costs
+at most a further factor $k+1$. The number of good event factors of all
+these lengths is therefore $(\log u)^{O(1)}$.
+
+**Temporal lift.** Associate every good event start with its mechanical-one
+temporal phase. Its length-$k$ temporal factor uses at most $k$ consecutive
+event symbols, so the preceding count applies. The mechanical word has
+at most $k+1$ length-$k$ factors: writing $\alpha=z/u$ and
+$\theta=\{t\alpha\}$, its first $j$ cumulative increments are
+$\lfloor j\alpha+\theta\rfloor$, for $1\le j\le k$.
+The $k$ thresholds partition $[0,1)$ into at most $k+1$ half-open intervals
+of constant word. The mechanical factor and the event labels determine
+the physical gap factor by inserting zeros at mechanical-zero positions.
+Hence the $\Theta(u)$ good temporal starts realize only
+$(\log u)^{O(1)}=o(u)$ different length-$k$ gap words.
+Two distinct starts repeat a word, contradicting CBR-R29.3.
+
+**Scope.** This excludes precisely the event grammar and uniform critical
+scaling above (the P15 family). It does not exclude all logarithmic-height
+zeros or prove that arbitrary zeros have this grammar. Non-P15 and
+larger-deficit/irregular bridges remain uncovered. The family's rational
+realizations and its local-method-limit role are not invalidated.
+
+**Provenance.** LYNX5 P15 construction; MANT5 O17a–O17c and O19, with
+O18 replacing O9. Independent proof and source audit:
+[CINT7/01](../../../coordination/rounds/cr07/2026-09-29-cr07-CINT7-01-int.md).
+
 ## Open boundary
 
 These packages impose simultaneous necessary conditions and retain a
@@ -824,3 +967,5 @@ and the [RABT connector review](../../../coordination/rounds/cr06/2026-09-28-cr0
 | CBR-R26 | OTTR-Q7; RAVN-C30/C31; ORCA first O41 |
 | CBR-R27 | LYNX4/04 L4-T2/T4 |
 | CBR-R28 | RABT4/05 R8.1–R8.5; COBR-C15; TIGR-C1/C2; RAVN-C20 |
+| CBR-R29 | MANT5 O18.1–O18.6; CINT7/01 independent review |
+| CBR-R30 | LYNX5 P15; MANT5 O17/O19; CINT7/01 independent review |
