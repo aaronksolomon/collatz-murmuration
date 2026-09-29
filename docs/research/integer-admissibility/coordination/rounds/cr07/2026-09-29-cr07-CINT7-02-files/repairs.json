@@ -1,0 +1,47 @@
+[
+  {
+    "source": "2026-09-28-cr07-RABT6-01-work.md",
+    "source_sha256": "be97397ceed27ba5eedbf35772aaef555a428dea97e6b6f6768f8ecad30e68de",
+    "output": "RABT6-repaired.md",
+    "output_sha256": "941ad3ec9d44aba73844b167cd7d328a7579d322727adc9e4e7fece6c361aa1c",
+    "source_control_bytes": {
+      "0x8": 41,
+      "0x9": 92,
+      "0xb": 41,
+      "0xc": 72,
+      "0xd": 38
+    },
+    "math_blocks": 124,
+    "hold": "Independent equation-by-equation semantic review; punctuation and lost set delimiters"
+  },
+  {
+    "source": "2026-09-28-cr07-COBR5-01-work.md",
+    "source_sha256": "bf59b95a9bbcb828648e78c126b903006e048be71285860116afb37431d2788f",
+    "output": "COBR5-repaired.md",
+    "output_sha256": "cb700f27aec64ccec144d7c921d6c68a8c97b3e99b72d1b56d902bea9182d8b7",
+    "source_control_bytes": {
+      "0x8": 23,
+      "0x9": 63,
+      "0xb": 3,
+      "0xc": 16,
+      "0xd": 64
+    },
+    "math_blocks": 86,
+    "hold": "Independent equation-by-equation semantic review; punctuation and lost set delimiters"
+  },
+  {
+    "source": "2026-09-28-cr07-FALC6-01-work.md",
+    "source_sha256": "285b320a6e30de3a35c84409abac3178e6a04f13c095efef1d7577893a303327",
+    "output": "FALC6-repaired.md",
+    "output_sha256": "7cec09f3133107bd671184d943274008342f8aa7bc8caf4fc10d3a997add13b0",
+    "source_control_bytes": {
+      "0x8": 23,
+      "0x9": 59,
+      "0xb": 6,
+      "0xc": 36,
+      "0xd": 53
+    },
+    "math_blocks": 75,
+    "hold": "Independent equation-by-equation semantic review; punctuation and lost set delimiters"
+  }
+]
