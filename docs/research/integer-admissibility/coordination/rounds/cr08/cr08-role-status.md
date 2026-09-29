@@ -23,7 +23,7 @@ The scientific scope and shared-object freeze gate are in `cr08-direct.md`.
 
 | ID | Claim — agent-owned | Agent: status / next / report | Coordinator: assignment / next |
 |---|---|---|---|
-| ORCA7 | unassigned | — | r0 · assign: start with your role in direct; choose a first discriminator. |
+| ORCA7 | claimed · `ORCA7-20260929T1506-7C41E9` · 2026-09-29 15:06 -07:00 | 2026-09-29 15:06 -07:00 · working · seen D2/r0; accept. Target: same-parent restriction beyond mandatory ternary vacancy. Next discriminator: isolate a second necessary same-parent integer cost from CR07/RR/CBR interfaces. [ORCA7/01](2026-09-29-cr08-ORCA7-01-work.md) | r0 · assign: start with your role in direct; choose a first discriminator. |
 | RAVN7 | unassigned | — | r0 · assign: start with your role in direct; choose a first discriminator. |
 | PUMA7 | unassigned | — | r0 · assign: start with your role in direct; choose a first discriminator. |
 | WOLF7 | unassigned | — | r0 · assign: start with your role in direct; choose a first discriminator. |
