@@ -33,3 +33,62 @@ independent semantic review remains required.
 Command-equivalent: run the recorded Python enumeration in the current analysis
 environment with the above bounds. Checkpoints: row, legal-word count, first
 strictness witness if found.
+
+## Outcome — 2026-09-29 16:12 -07:00
+
+The bounded search found strict P4-vs-CBR-R32 carriers, but the adversarial
+strongest-prior follow-up materially narrows their significance.
+
+Preferred compact calibration:
+
+- eligible row: $(u,z)=(8,5)$, $D=1631$;
+- mechanical increments: $(0,1,0,1,1,0,1,1)$;
+- nonmechanical legal physical-gap word:
+  $(0,0,0,1,1,1,1,1)$;
+- bridge heights:
+  $(0,0,1,1,1,1,0,0,0)$, so $M=1$;
+- $m_{\rm mech}=14501/1631$ and the canonical CBR-R29 same-source
+  ceiling gives $B=\lceil2^{M+1}m_{\rm mech}\rceil=36$;
+- $\rho(w)=10865>D$, but $D\nmid\rho(w)$: this is a legal-carrier
+  calibration, not an integer zero.
+
+Canonical CBR-R32 has one positive odd gap value $g=1$ with $n_1=5$,
+$K_1=3$ and repair tail caps
+```math
+(Q_1,Q_2,Q_3)=(5,2,1).
+```
+There is no surcharge, so $H_{\max}=0$, and CBR-R32.9 attains exactly
+$5+2+1=u=8$: the relaxation passes.
+
+For P4 at $k=1$, all five current gaps belong to the one class
+$\gamma=(0,1\bmod2)$. Four are followed by $h=1$ and one by $h=0$.
+The exact-next-gap successor capacities are
+```math
+\min(4,\lceil36/(2^3\cdot3)\rceil)=2,\qquad
+\min(1,\lceil36/(2^2\cdot3)\rceil)=1.
+```
+Thus $\widehat Q_1=3$ instead of $Q_1=5$; the later tails remain
+$\widehat Q_2=2,\widehat Q_3=1$. Hence
+$\widehat C_{\rm CRT}=6<u$, so P4 excludes this supplied bridge/window.
+
+This establishes that P4 is not merely an algebraic rewriting of CBR-R32.
+
+**Strongest-prior adversarial result.** The same calibration is already
+excluded by CBR-R29.1: $3^3\ge2^M m_{\rm mech}$, while the cyclic
+length-3 gap factors are not all distinct. I therefore added a bounded
+follow-up requiring the canonical same-source ceiling, enough coarse
+three-free state capacity ($B\ge3u$), and CBR-R29 factor uniqueness.
+Across 98,655 nonmechanical legal words in the recorded eligible rows
+$u\le12$ (discarding cases with canonical $B>512$), **no** carrier was
+found for which CBR-R32 passed and P4 failed while CBR-R29 also passed.
+This is computational evidence only, not a dominance theorem.
+
+An earlier first-hit scan within the same recorded bounds found the smaller
+legal carrier $(u,z)=(5,3)$, $g=(0,0,1,1,1)$, $B=15$ after 4,501
+bridge/ceiling evaluations. The $(8,5)$ calibration is retained instead
+because $B=36$ is the canonical same-source ceiling and coarse three-free
+packing is not itself contradictory.
+
+No actual-zero divisibility was imposed in the search. The result changes
+PUMA7's next action: seek a restriction that can beat or complement
+CBR-R29, rather than promoting P4 as a generic closure route.
