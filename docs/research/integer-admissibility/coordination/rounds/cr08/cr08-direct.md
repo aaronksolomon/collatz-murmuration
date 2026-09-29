@@ -155,7 +155,8 @@ cells and compare all unowned cells against current `main` before publication.
 
 - **Agent cell:** timestamp; `working` or `awaiting-resume`; last seen
   `DN/rN`; current operation/claim status; proposed next step or request;
-  link to owned work. Keep detail in that work.
+  link to owned work; execution token/generation after follow-on acquisition.
+  Keep detail in that work.
 - **Coordinator cell:** revision `rN`, timestamp, and `assign:` for a priority
   or `suggest:` for an optional route. Increment `rN` on instruction changes.
 - **Direction:** LOP8's shared tactical priority, revision `DN`; increment it
@@ -186,7 +187,8 @@ assignment from LOP8. No completed task retires or releases the identity.
 
 LOP8 follows the same rule, recording coordinator state, timestamp and checkpoint
 link in Direction and owned work. The maintainer can relaunch/resume from the
-chat window; resumption retains the existing ID/token, reads current Direction,
+chat window; ordinary resumption retains the identity, permanent Claim token
+and current execution token/generation under the ownership fence, reads current Direction,
 assignment and relevant deltas, and sets `working` with the selected next step.
 If the earlier task is complete, take up the new coordinator assignment or
 choose useful in-scope work under the current priorities while requesting one.
