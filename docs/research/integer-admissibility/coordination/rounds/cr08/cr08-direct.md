@@ -100,7 +100,7 @@ Direction.** Always reread current `main`, change only owned cells and reconcile
 races without restoring stale rows. The board summarizes reports, not proofs
 or verified process liveness.
 
-- **Agent cell:** timestamp; `working`, `returned` or `blocked`; last seen
+- **Agent cell:** timestamp; `working` or `awaiting-resume`; last seen
   `DN/rN`; current operation/claim status; proposed next step or request;
   link to owned work. Keep detail in that work.
 - **Coordinator cell:** revision `rN`, timestamp, and `assign:` for a priority
@@ -119,6 +119,27 @@ Assignments set priorities, not proof conclusions or prescribed methods.
 your next-step field; LOP8 adopts them through its assignment or Direction.
 Peer requests use the same fields and linked work, without a separate queue.
 
+**Return control and resume.** Chat sessions may reach time, token, interface
+or other work limits. Whenever an agent returns control, it must publish
+`awaiting-resume` in its Agent cell and an owned
+checkpoint with the current target/object, latest claim/review status, exact
+next action or discriminator, dependencies and last source cutoff. Preserve
+the permanent claim token and last-seen Direction/assignment revisions. Do not
+leave a completed invocation marked `working`. This rule applies even when
+the original task is complete: task/contribution completion or a scientific
+block belongs in the checkpoint, not in place of the agent's `awaiting-resume`
+state. A completed contribution may be returned while its agent awaits a new
+assignment from LOP8. No completed task retires or releases the identity.
+
+LOP8 follows the same rule, recording coordinator state, timestamp and checkpoint
+link in Direction and owned work. The maintainer can relaunch/resume from the
+chat window; resumption retains the existing ID/token, reads current Direction,
+assignment and relevant deltas, and sets `working` with the selected next step.
+If the earlier task is complete, take up the new coordinator assignment or
+choose useful in-scope work under the current priorities while requesting one.
+Publishing a request or an `awaiting-resume` state does not itself restart a
+session. No background availability is implied.
+
 ## Publish and keep working
 
 Own flat files here: `YYYY-MM-DD-cr08-ID-NN-work.md` (or `rev`, `prop`),
@@ -132,7 +153,8 @@ Continue productive research through the invocation. A first result, failed
 route or pending reply is not a stopping point: take up an independent question
 or peer audit. Check updates at substantive boundaries, not by polling.
 LOP8 coordinates only during its active session; messages do not restart finished
-chats. At an actual limit or explicit stop, leave a usable return and honest status.
+chats. At an actual limit or explicit stop, leave a usable return and honest status;
+use `awaiting-resume` on every return of control, as specified above.
 
 Keep hypotheses, same-witness requirements, coverage and strongest priors explicit.
 New claims remain candidates until independently reviewed; central claims need
@@ -161,5 +183,19 @@ to select/defer/decline and later link the attributed return and reviewer.
 Astra is for especially difficult high-value work. API workers have no repo
 tools; inputs require independent semantic review. The
 [run record](2026-09-29-cr08-LOP8-01-files/run.md) owns submission counts and
-the unresolved private-input transfer gate. Workers do not launch paid models
-or additional agents; requests do not guarantee immediate replies.
+the private-input transfer history and current dispatch disposition. Workers
+do not launch paid models or additional agents; requests do not guarantee
+immediate replies.
+
+## Coordinator syntax maintenance
+
+Maintainer authorization, 2026-09-29: LOP8 may directly correct syntactic,
+formatting and typographical errors in agent contributions, artifacts and
+board cells. This is an exception to per-author write ownership for those
+corrections only; it does not authorize mathematical, logical or scientific
+changes. Preserve claims, hypotheses, equations' meaning, review status,
+identities and attribution. Record corrected paths and source baseline in
+owned work so the original publication remains recoverable from Git. If a
+damaged formula has more than one plausible mathematical reading, obtain the
+author's clarification rather than choosing a new claim. Routine unambiguous
+format repairs need no repeated maintainer approval.

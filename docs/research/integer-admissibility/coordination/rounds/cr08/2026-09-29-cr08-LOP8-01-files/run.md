@@ -1,7 +1,9 @@
 # CR08 execution record
 
 Owner: LOP8; [contribution](../2026-09-29-cr08-LOP8-01-work.md).
-Created: 2026-09-29 08:33 -07:00. Status: preregistered; external transfer approval pending; zero calls dispatched.
+Created: 2026-09-29 08:33 -07:00. Status: shared analysis pool;
+local CLI launch maintainer-verified; latest dispatch disposition below;
+zero CR08 provider submissions recorded.
 This is the single preregistration/manifest for the CR08 external-call series.
 
 ## Domain, evidence and routing
@@ -212,3 +214,26 @@ Start three alongside the active coordinator; expansion requires verified
 claims, a substantive publication from each and an acknowledged peer handoff.
 No researcher or API call is launched by this contract repair. The automatic
 approval review's private-input transfer gate remains unresolved.
+
+## Full-team launch option — 2026-09-29 15:50 -07:00
+
+The maintainer explicitly asks to include `tnh-gen` and confirms that local
+CLI launches have already been verified. LOP8 accepts this report; no repeat
+launch check or paid smoke is needed. The [full-team receipt](../2026-09-29-cr08-LOP8-06-int.md)
+includes this shared option within the same ten `gpt-5.6-sol` / two
+`gpt-6-astra` ceiling, all at `max`, with `--no-max-tokens-limit`.
+This is not an added allocation or an automatic selection of old pilot inputs.
+
+Local executable availability and a particular outbound research payload's
+authorization are distinct. The earlier automatic-review rejections concerned
+the private packet transfer, not inability to start a CLI. Preserve that
+history; the maintainer's local-launch confirmation is not a new provider
+response or a verification that every future request avoids review. A selected
+call must identify its exact reviewed input and destination, use the normal
+execution path, and record any actual block. Do not route a denied transfer
+through a different interface to bypass the denial.
+
+No call is selected or submitted in this evaluation; the recorded CR08 count
+remains zero and the full ten-Sol/two-Astra allocation remains available.
+LOP8 will select high-value requests arising from the expanded team and reuse
+unchanged input reviews only where the exact question and source selection fit.
