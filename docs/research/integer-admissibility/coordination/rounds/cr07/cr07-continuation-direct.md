@@ -1,21 +1,22 @@
 # CR-07 continuation — Neutral descent and integer-state capacity
 
 Created: 2026-09-28 21:12 -07:00 (America/Los_Angeles).
-Status: DRAFT for maintainer and existing-agent review; not launched or frozen.
-Authority: maintainer requested this continuation draft and proposed starting
-assignments for the existing iteration-5 agents. Publication alone invokes no
-agent and changes no live status.
+Status: LAUNCHED and frozen, 2026-09-28 21:31 -07:00 (America/Los_Angeles).
+Authority: explicit maintainer approval to mark this continuation launched and
+publish it. Individual existing-agent re-entry remains separately invoked;
+publication alone starts no worker or changes an agent's live status.
+Freeze receipt: [CPLAN1/01](2026-09-28-cr07-CPLAN1-01-int.md).
 Source cutoff: local main `6fd7ed83b1c23b1da8d51127e04b25ff31fd45bf`.
 Contract: [coordination AGENTS](../../AGENTS.md).
 Sole live board: [cr07-role-status](cr07-role-status.md).
 Predecessor: [frozen CR07 direction](cr07-direct.md), preserved unchanged.
 
-On adoption, this file replaces the predecessor's tactical mission and starting
+This file now replaces the predecessor's tactical mission and starting
 remits for a continuation within CR07. The shared whole-row objective,
 coordination contract, adaptive operating loop, own-row permissions, N/E/A/B
 ratings, independent review, source discipline and resource rules remain the
 same. There is no new round, board, agent-identity series or coordination queue.
-Re-entry instructions should identify this continuation when it is adopted.
+Re-entry instructions must identify this continuation and the existing board.
 
 ## 1. Shared target and freedom
 
@@ -91,7 +92,7 @@ This is a connected-agent direction, not a replacement theorem export. Retrieve
 the named authoritative sections and their dependencies for the selected task.
 The source cutoff includes late work beyond several board summaries. On re-entry
 inspect relevant newer contributions, retain corrected claims and pin the exact
-revision used. This draft promotes no CR07 claim or extends a peer review.
+revision used. This direction promotes no CR07 claim or extends a peer review.
 
 | Input / exact selection | Established interface or candidate status | New obligation for this continuation |
 |---|---|---|
@@ -240,7 +241,7 @@ a named transfer; avoid assembling separate incompatible witnesses.
 
 COBR5 and FOX5 are reserved without contributed work at this cutoff. They are
 not silently treated as existing active lineages or replacements for CORB5.
-The maintainer may clarify participation later; this draft assigns the seventeen
+The maintainer may clarify participation later; this continuation assigns the seventeen
 contributing iteration-5 identities above. It changes none of their board rows.
 
 ## 7. Reassessment, review and delivery
@@ -259,15 +260,15 @@ new work has supplied a missing arrow, only sharpened a known necessary bound,
 or demonstrated a scoped barrier. State the resistant complement and the
 next falsifier; do not require another scalar optimization to fill a slot.
 
-This file is a draft direction for connected agents. It neither launches
-workers nor authorizes research execution during preparation. On adoption and
-individual re-entry, the existing coordination contract's bounded supporting
+This continuation is launched and frozen for connected theory work. Individual
+agent re-entry remains separately invoked by the maintainer. On authorized
+re-entry, the existing coordination contract's bounded supporting
 code permission and preregistration requirements apply unchanged. No new paid
 API dispatch, dormant `tnh-gen` activation, long/open-ended search, installation
 or resource expansion is authorized. DC-02 is a mathematical prior, not a
 transfer of that campaign's historical execution permissions.
 
 Accepted claims and reproducible evidence go to Codex for canonical integration
-under the existing contract. No canonical strategy reconciliation, promotion,
-round closure or launch/freeze is implied by this draft or by a successful
-subgroup checkpoint.
+under the existing contract. This launch does not imply canonical strategy
+reconciliation, mathematical promotion or round closure. A successful subgroup
+checkpoint does not change those distinctions.

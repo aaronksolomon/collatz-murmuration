@@ -4,7 +4,9 @@ Created: 2026-09-28 14:30 -07:00 (America/Los_Angeles).
 Round status: LAUNCHED, 2026-09-28 15:14 -07:00 (America/Los_Angeles).
 Direction frozen; this board remains live. Sixteen fresh level-5 slots are
 reserved for separate maintainer invocation; reservation does not imply activity.
-Direction: [cr07-direct](cr07-direct.md).
+Current direction: [cr07-continuation-direct](cr07-continuation-direct.md),
+launched and frozen 2026-09-28 21:31 -07:00; existing lineages retain their IDs.
+Original launch direction: [cr07-direct](cr07-direct.md).
 Contract: [coordination AGENTS](../../AGENTS.md).
 ID availability checked against the repository path inventory at
 c86fde7e25c2dc37555a94670137c566a27f8b0c.
