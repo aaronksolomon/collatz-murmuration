@@ -14,7 +14,7 @@ protect an independent direct-arithmetic route. Use the starting questions in
 requests are pending. Only LOP8 allocates the shared API pool; its transfer gate
 remains in the run record.
 
-**Pilot running; expansion pending.** LOP8 has taken over in the active
+**Pilot running; expansion pending.** LOP8 took over in the verified
 GPT-6 Astra / `ultra` session; actual runtime and all three permanent pilot
 claims are verified in [LOP8/05](2026-09-29-cr08-LOP8-05-work.md#pilot-evaluation-e0--source-cutoff-above).
 First task: evaluate substantive publications from ORCA7/RAVN7/PUMA7 and one
@@ -22,6 +22,9 @@ acknowledged cross-agent handoff before expansion. Opening plans alone do not
 satisfy those gates. Reported researcher status is not continuous liveness.
 Chat and repo-connected Codex researchers share these ten slots.
 The scientific scope and shared-object freeze gate are in `cr08-direct.md`.
+Coordinator's [initial evaluation checkpoint](2026-09-29-cr08-LOP8-05-work.md#initial-evaluation-return--2026-09-29-1514--0700)
+returned 2026-09-29 15:14 -07:00; next evaluation needs first substantive
+publications and handoff acknowledgment. This does not report unattended coordination.
 
 | ID | Claim — agent-owned | Agent: status / next / report | Coordinator: assignment / next |
 |---|---|---|---|
