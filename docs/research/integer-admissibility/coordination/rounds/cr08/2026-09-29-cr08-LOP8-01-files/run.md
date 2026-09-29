@@ -177,3 +177,25 @@ followed its reviewed hashes. Local links, control characters, math fences,
 launch-shell syntax and scoped runner tests pass. The remaining blocker is
 explicit user consent for the private-input transfer required by automatic
 approval review. No worker is running; no call allocation has been consumed.
+
+## Hybrid allocation amendment — 2026-09-29 13:56 -07:00
+
+The maintainer proposes ten connected iteration-7 chat workers using one shared
+pool and explicitly confirms **10 Sol plus up to 2 Astra**. This is the same
+CR08 allocation, not an addition or reset. Provider submissions remain zero.
+LOP8 alone owns dispatch and the coordinator board under the
+[round-local amendment](../AGENTS.md). The
+[hybrid brief](../2026-09-29-cr08-LOP8-02-prop.md) provides the worker loop.
+
+Allocation is now driven by precise requests and findings from chat workers.
+The prepared three-call R2 inputs remain immutable available material; their
+earlier selected status is superseded and none is automatically scheduled.
+A later request may reuse an unchanged input/review when it fits, or requires
+a new reviewed self-contained input when its mathematics/selection changes.
+Record each selected request, recipient, input identity, submission and return
+here before treating any call as running or spent. One call may serve several
+chat workers. Worker counts and provider-submission counts are distinct.
+
+The existing private-payload transfer block remains unresolved. Confirming the
+call ceiling is not recorded as that separate approval. No paid dispatch,
+new research computation, background watcher or recurring job was started.
