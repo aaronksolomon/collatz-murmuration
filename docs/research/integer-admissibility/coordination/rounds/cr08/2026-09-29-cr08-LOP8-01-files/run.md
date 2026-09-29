@@ -3,7 +3,8 @@
 Owner: LOP8; [contribution](../2026-09-29-cr08-LOP8-01-work.md).
 Created: 2026-09-29 08:33 -07:00. Status: shared analysis pool;
 local CLI launch maintainer-verified; latest dispatch disposition below;
-zero CR08 provider submissions recorded.
+one CR08 Sol request submitted; provider rejected its effort value;
+latest selected retry and accounting below.
 This is the single preregistration/manifest for the CR08 external-call series.
 
 ## Domain, evidence and routing
@@ -311,3 +312,72 @@ LOP8 asked the maintainer to approve this exact 124,344-byte Sol01 input and
 the OpenAI completion endpoint, or keep this review local. Approval remains
 pending. No provider request was reserved; counts remain zero Sol / zero Astra.
 Local independent reviews and connected researchers continue unaffected.
+
+## Exact transfer approval and Sol01 result — 2026-09-29 16:18 -07:00
+
+The maintainer answered **"Approve this Sol01 input and destination"** to the
+question naming the exact 124,344-byte input/hash, OpenAI completion endpoint,
+model/effort and $4 ceiling. This resolves the preceding transfer-consent
+block for that unchanged research packet. The same normal detached command
+then launched successfully; no alternate route was used.
+
+Durable local journal: `working_data/cr08/calls/sol01/requests.jsonl`.
+Invocation started at `2026-09-29T23:18:47.544940+00:00`; one request was
+reserved/sent at `23:18:49.512474+00:00`. Request body SHA256:
+`4ae7e77508d77234f7d2afc3d6e00c52e6aa4ccec8fd3b7c9d7d7d79a1dc0641`.
+Provider request ID: `req_b188b385e9d24c548cfb6ec6db67a9fa`.
+The provider returned HTTP 400 at `23:18:50.977068+00:00`:
+`reasoning_effort=max` is unsupported on this endpoint/model response;
+advertised values were `none`, `low`, `medium`, `high`, `xhigh`.
+The wrapper exited 3; no answer, response model identity or usage was returned.
+This is an operational failure and supplies no mathematical evidence.
+No charge is asserted either way from the absent usage field.
+
+Conservative allocation accounting: **one Sol submitted, zero Astra;
+nine Sol and two Astra remain.** Preserve the failed invocation and frozen
+runner. There was no automatic retry.
+
+## Selected compatibility retry — Sol02
+
+LOP8 selects one corrective retry of the same approved audit/input/destination
+using explicit `xhigh`, the highest effort advertised by the observed provider
+error. This is a documented per-call interface compatibility exception to
+the earlier literal `max` rule, not a change of model or research assignment.
+The [official reasoning guide](https://developers.openai.com/api/docs/guides/reasoning)
+describes model-dependent effort support; general documentation listing `max`
+does not override the actual rejection seen on this request. No provider-wide
+support conclusion or new model choice is inferred from that mismatch.
+
+Use a new run-local runner/launcher and fresh `sol02` output directory.
+Keep model-max 128,000 output, the $4 ceiling, one-request guard, no automatic
+retry, existing Sol config/catalog and exact A1-reviewed input hash unchanged.
+The current audit's destination/payload consent and CR08 allocation remain
+in force; a second request will consume a second Sol slot. Final runner hash,
+focused offline checks and command are recorded before dispatch below.
+
+## Sol02 readiness — 2026-09-29
+
+New [runner](../2026-09-29-cr08-LOP8-07-files/code/run_call.py) SHA256:
+`3ea80eaa5d0de5d497dc9ee42406abdbfbe433b080e62b38c5fac5980a82cdab`.
+[Launcher](../2026-09-29-cr08-LOP8-07-files/code/launch_sol02.zsh) SHA256:
+`e5639739321f3e839f39b32f21cc19b446342474e2665d2dbab4dee88594761e`.
+Input stays A1's exact approved `fab5aeb2...` hash, $4 Sol config and catalog
+stay unchanged. The new runner binds explicit effort to CLI, request guard
+and journal; all other reviewed controls are preserved.
+
+The [offline tests](../2026-09-29-cr08-LOP8-07-files/code/test_run_call.py),
+SHA256 `6027036da65ab185d2a8f054d85768fcac469db310c3b01d6249e8601ecef28e`,
+pass three methods: both efforts across success/429/connection/empty/budget
+outcomes, mismatched effort/model/endpoint/tools/token limit rejected before
+transport, and duplicate submission blocked. Socket connections are forbidden
+in these tests. LOP8 independently reran this focused test file successfully;
+scoped Ruff and launcher syntax also pass. No paid smoke or full suite ran.
+
+```bash
+screen -dmS cr08_sol02 /bin/zsh docs/research/integer-admissibility/coordination/rounds/cr08/2026-09-29-cr08-LOP8-07-files/code/launch_sol02.zsh
+```
+
+The CLI passes `--model gpt-5.6-sol --reasoning xhigh --no-max-tokens-limit`.
+Raw outputs belong in fresh `working_data/cr08/calls/sol02/`; no output from
+Sol01 is overwritten. Inspect the structured journal for actual submission
+and disposition; preserve and compactly relay any returned analysis.

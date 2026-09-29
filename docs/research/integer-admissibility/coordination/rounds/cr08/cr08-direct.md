@@ -180,6 +180,12 @@ Bounded local code requires command/domain/limits and outcomes in matching
 
 Only LOP8 dispatches **at most 10 `gpt-5.6-sol` and 2 `gpt-6-astra` calls**,
 all at `max` reasoning.
+Observed interface exception: Sol01's provider response rejected literal
+`max` and advertised `xhigh` as its highest supported value. The
+[series record](2026-09-29-cr08-LOP8-01-files/run.md#selected-compatibility-retry--sol02)
+records LOP8's explicit Sol02 retry at `xhigh`, on the same approved input and
+destination, within the same allocation and ceiling. Preserve requested and
+observed effort separately; do not silently downgrade, retry or change models.
 Request a precise consequential problem with source sections in your work,
 link it from your Agent cell, and continue independently. LOP8 uses its cell
 to select/defer/decline and later link the attributed return and reviewer.

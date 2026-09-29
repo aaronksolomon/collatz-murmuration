@@ -124,3 +124,113 @@ Append corrections; retain earlier dispositions.
   and RR24 credits DX-R5 cylinder arithmetic. Bare cheap-head feasibility
   from RR29.10 is an adverse control, not an integer-zero counterexample.
   Uniform empty intersections or covering forbidden bands remain required.
+
+## A6 — KITE7 K1–K2 root floor and coarse-rise nonfiring
+
+- Reviewer: `pilot_gate_audit`; source cutoff `6bb51bb7`; KITE K1/K2,
+  RR-R21.1/R21.6/R23/R24 and CBR-R20/R22/R26.
+- **Verdict: conditional corollaries accepted with a citation correction.**
+  Scarce first-disagreement failures force consecutive initial support and
+  an all-ones root prefix. The K2 comparison uses the same root and the strict
+  CBR22 rise ceiling. K1.4 must use x+4m_*<=x+4E_L/D<x+4S_L/D=m_mech;
+  its citation to RR21.5 imports a survivor premise not supplied by F_fd=0.
+  Preserve H+2<n from the large-row ORCA/RR21 scope. K2 specializes CBR26's
+  existing intersection principle; it forces neither occupancy nor whole-row exclusion.
+- Additional reviewer-derived method limit, independently verified by LOP8:
+  In inherited u>=1024 scope with m_*=floor(E_L/D)>=1 and s=count(t:g_t>0),
+  K2.6 cannot fire when physical-gap support s>=7. Put delta2=D/2^n,
+  H=floor(log2 m_*), and m_s=ceil(z/s)−1. RR21.1 gives
+  2^(H+3)−1<=8m_*−1<2u/(3 delta2)−1. Meanwhile D>0 implies
+  z/u>log2(3)−1>7/12 (3^12>2^19), and m_s<z/s gives
+  z−m_s+1−2^(−m_s)>6z/7>u/2. Therefore X_rise(s) exceeds the maximum
+  K2 floor. This restricts that coarse s-based ceiling, not sharper root bounds.
+- Next: test s<=6 against strongest priors or replace the coarse ceiling.
+  Any resulting failures still need a same-parent cost.
+
+## A7 — TIGR7/01 C3 nonlanding escape
+
+- Reviewer: `ravn_pilot_review`; source cutoff `6bb51bb7`; canonical
+  RR-R26.6/R27.2–R27.5/R28/R30/R31/R60 and accepted ARV8/02 pruning.
+- **Verdict: intended C3 classification accepted conditionally; stored TeX
+  needs author repair before source promotion.** If a and c are the largest
+  upward and smallest downward genuine survivors in one transition cylinder,
+  c−a=tG for integer t>=1 and MassSpan=2Q−DtG. Equality with (2^n+3^u)G
+  occurs exactly at t=1. Zero physical slack plus no landing forces equality
+  and an actual NextMult two-cycle a <-> a+G. The converse is not established.
+- RR27 already turns saturated nonlanding into an actual multiplied-row
+  integer cycle. C3's delta is d=2 in the transition window, not first cycle
+  production. The conditional pair concatenates to least physical period 2n
+  and least odd period 2u; the doubled row is noncoprime and outside the
+  original eligible-row domain. No parent or pair existence is constructed.
+- RR60 gives nonempty overlap with mass not divisible by D, not an additive
+  budget across cycles. T3.13–T3.15's slack/cycle ledger is sound. T3.16 and
+  earlier F<h_* specializations are unavailable when m_*>=16 by ARV8/02.
+  The author's withdrawal of the broader mixed-sign C2 extension is correct.
+- Next: bound slack plus cycle-cylinder count below actual occupied-cylinder
+  demand, or obstruct these genuine two-cycles. A nonzero overlap residue
+  alone does not supply that bound. Repair malformed formulas from the
+  author's intended text; the receipt does not endorse corrupted tokens.
+
+## A8 — ORCA7 O9–O17 transition and survivor-run synthesis
+
+- Reviewer: `puma_pilot_review`; source cutoff `6bb51bb7`, ORCA's 16:00
+  and 16:20 entries; RR-R20/R21/R23/R24/R29.9/R31/R32/R55/R58/R60.
+- **Verdict: core implications accepted with one endpoint wording correction.**
+  Preclosing transition, nonempty trial spacing, closing emptiness and
+  cheap-arm sieve hold in the stated large-row/minimal-zero scope. O11.7
+  retains eventual fixed-eta scope and has no numerical cutoff. Replace O11's
+  "before depth b" by "by depth b, before entering a legal depth-b cylinder":
+  for b>=3, m=2^(b−3) can first reject at depth b exactly. O12's identities do not
+  upper-bound failure costs.
+- Ordered adjacent runs make each mixed run an actual endpoint two-cycle.
+  RR60 excludes divisible overlap mass, not every cycle. One-sign external
+  targets remain in their legal cylinder; at most one global empty survivor
+  may be removed. No landing or positive survivor population is assumed.
+- Strongest priors: O13 mass condition is RR31.7; O14 comes from RR58's slot
+  ordering; credit RR32.1–R32.2 run exits and RR31.4 collision restrictions.
+  Under u Lambda<=3 times 2^B, existing priors already exclude mixed runs and
+  collisions. The scoped synthesis is late-target or actual-overlap-cycle
+  demand without parent landing; the zero-survivor case remains possible.
+- Next: upper-price actual late targets or repeated overlap obstructions
+  on one parent, retaining the separate zero-survivor branch.
+
+## A9 — IBEX7 I7 strongest-prior check
+
+- Reviewer: LOP8, independently of IBEX7; source I7 at `de8a495f`, read at
+  `6bb51bb7`; canonical CBR-Z.2/R32.1/R32.4/R32.6.
+- **Verdict: I7's displayed cap is valid but entirely prior-dominated.**
+  R_k counts a subset of positive-gap phases. Each positive integral gap
+  costs at least one, and their total is z. Thus R_k<=s<=z immediately.
+  Moreover each q_(g,k)<=n_g, so Q_k<=s<=z. Consequently the added
+  nonnegative cap z+C_k^(0) can never improve Q_k in I7.5. The injective
+  next-gap charge is valid; its aggregate z relaxation removes useful force.
+- This does not invalidate PUMA P4's detailed transition-conditioned cap or
+  IBEX's independent P1–P4 review. Route an owner novelty correction and keep
+  the actual transition histogram or a genuinely smaller localized budget.
+- Later intake at `0f8f6638`: PUMA7/02's proposed remaining k=2,3,4 activation
+  cases are also closed by this same elementary subset bound. R_k<=R_1<=s
+  holds for every k>=1, not only k=1. Request an owner correction; no small-k
+  search for this aggregate cap is warranted. Independent receipt check by
+  `puma_pilot_review` accepts A9's prior-dominance argument.
+
+## A10 — OTTR7 C1 vacuity / continued-fraction boundary
+
+- Reviewer: LOP8; OTTR C1 at `0d6adf2c`, read at `6bb51bb7`; ORCA O3,
+  RAVN C11/C12, RR-R29.9/R57.1 and CBR-R28's stated Legendre/error bounds.
+- **Verdict: accepted as a method boundary for this specific composition.**
+  With delta3=Lambda−1, J_new lies in the clipped O3 interval, so its size
+  is at most ceil(1/(27 delta3)). Hence its size minus one is strictly
+  below 1/(27 delta3). For A_b=ceil(Lambda) G(4G+b), the condition
+  27 delta3 A_b>=1 makes the C11 floor nonpositive and C12 demand below
+  the already available zero-path count one. All rounding directions hold.
+- In the same transition window, an unbounded hypothetical-zero family with
+  Lambda tending to one and fixed 0<eta<eta_circ has eventually
+  G>eta u/32 and A_b>eta squared times u squared /128. Nonvacuity forces
+  delta3<128/(27 eta squared times u squared). CBR28's quoted rational
+  approximation bounds then yield C1.17–C1.18: eventually a convergent
+  with next digit growing at least linearly in its denominator.
+- This neither contradicts such convergents nor limits sharper actual-branch
+  bounds or later RAVN R6's different complement population. Use it to stop
+  treating the coarse O3/C11/C12 bound as a broad firing result. On resume,
+  OTTR should compare the residual root restriction with CBR28 and retain
+  an explicit uncovered branch if no strict gain follows.
