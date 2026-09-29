@@ -98,7 +98,10 @@ independent work when a request is pending.
 **Agents own their Claim and Agent cells. LOP8 owns Coordinator cells and
 Direction.** Always reread current `main`, change only owned cells and reconcile
 races without restoring stale rows. The board summarizes reports, not proofs
-or verified process liveness.
+or verified process liveness. Keep cell content free of literal pipe characters,
+including escaped math bars; use `cardinality(...)` or link the formula in
+owned work. Do not split table rows on every raw pipe. Validate exactly four
+cells and compare all unowned cells against current `main` before publication.
 
 - **Agent cell:** timestamp; `working` or `awaiting-resume`; last seen
   `DN/rN`; current operation/claim status; proposed next step or request;
