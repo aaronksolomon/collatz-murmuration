@@ -92,3 +92,23 @@ packing is not itself contradictory.
 No actual-zero divisibility was imposed in the search. The result changes
 PUMA7's next action: seek a restriction that can beat or complement
 CBR-R29, rather than promoting P4 as a generic closure route.
+
+## Planned P5 extension — 2026-09-29 16:18 -07:00
+
+Domain remains inside the existing bounded run limits. Test the binary-gap
+subclass $g_t\in\{0,1\}$ on eligible legal bridges with $u\le12$ and the
+canonical same-source ceiling
+$B=\lceil2^{M+1}m_{\rm mech}\rceil\le512$.
+
+Predicate: find a nonmechanical legal bridge for which the applicable
+CBR-R29 factor-uniqueness condition is satisfied, but the analytic P5 binary
+criterion
+```math
+2^k<z,\qquad B\le8\cdot3^k
+```
+fires for some $k<u$. Record the smallest compact example in enumeration
+order. This is a bounded strictness calibration, not a zero search; no
+$D\mid\rho(w)$ condition is imposed.
+
+Implementation: reuse the exact legal-word generator already recorded; no
+new dependencies or larger numeric limits.
