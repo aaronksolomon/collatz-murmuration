@@ -237,3 +237,65 @@ No call is selected or submitted in this evaluation; the recorded CR08 count
 remains zero and the full ten-Sol/two-Astra allocation remains available.
 LOP8 will select high-value requests arising from the expanded team and reuse
 unchanged input reviews only where the exact question and source selection fit.
+
+## Sol01 audit preregistration — 2026-09-29 16:10 -07:00
+
+The maintainer now explicitly authorizes LOP8 to execute `tnh-gen` runs as
+warranted during active full-team coordination. Select one substantive call:
+`sol01`, `gpt-5.6-sol`, reasoning `max`, `--no-max-tokens-limit`, registry
+output maximum 128,000, run-local preflight ceiling $4. This consumes the
+existing shared allocation only upon request reservation; no smoke or old
+pilot input is scheduled. Historical transfer-review rejections remain
+preserved above. Use the normal authorized path and record any actual denial.
+
+Payload: [reviewed Sol01 audit input](../2026-09-29-cr08-LOP8-07-files/sol01-input.md),
+SHA256 `fab5aeb2ada2ad14ee56f09f4efb96f52c35e0c454ee217531d2ad36585016ea`,
+124,344 bytes / 124,210 characters, source cutoff
+`abfec3573b581c87bd5d1bcce23d108e92baa48a`. The independent
+[A1 assembly receipt](../2026-09-29-cr08-LOP8-07-files/reviews.md#a1--sol01-disconnected-assembly)
+accepts these exact bytes. Destination:
+`https://api.openai.com/v1/chat/completions`; no external tools or numerical
+work are authorized. Retain the existing reviewed system catalog and runner.
+
+Question/domain: adversarial audit of ORCA-SP0/R0 O4–O8 on the supplied
+positive coprime large-row, conditional containment-minimal parent and
+first-period transition-window hypotheses. Reconstruct support adjacency,
+zero-gap forcing and first-disagreement typing; decide what survives zero
+survivors/nonfiring and which exact premise is missing for exclusion. Scope
+is analytic, not a numerical enumeration, so seeds/cases are inapplicable.
+Later ORCA extensions are outside this frozen input.
+
+Outcome tree: a sound useful restriction receives a candidate receipt and
+independent proof check before reuse; a defect is relayed with its exact
+premise/counterexample to ORCA/KITE; a correct but nonfiring result retains
+that limitation and an exact next discriminator; null/empty/failed output
+supplies no mathematical evidence. All outcomes are preserved, and none
+triggers an automatic next call or retry.
+
+Local token utility could not load its public tokenizer data in the restricted
+environment and used its conservative character fallback: estimated 126,065
+assembled input tokens, giving $3.190325 model-max preflight at the local
+registry's configured rates. This is not a tokenizer measurement or current
+billing claim. The existing registry is 99 days old; actual dispatch preflight
+and returned usage govern the recorded outcome. The $4 ceiling remains fixed.
+
+Detached command:
+
+```bash
+screen -dmS cr08_sol01 /bin/zsh docs/research/integer-admissibility/coordination/rounds/cr08/2026-09-29-cr08-LOP8-07-files/code/launch_sol01.zsh
+```
+
+The new launcher selects only the new input and reuses the existing guarded
+runner (SHA256 `1216622a7c1e03a7dc06dc39564b80e606169818cd828280c5abfec55f87c4c8`),
+Sol config (`26e24be4dd500f428d39880c52f0ac038b78d24a6c7e4f086f25d5cb08917750`)
+and catalog (`e79d7f2c782f09faa3f6eb489610118c813c9d2b617cdfa1482ee326492cf338`).
+Fresh output directory: `working_data/cr08/calls/sol01/`.
+Preserve partials; inspect structured `requests.jsonl` and `status.jsonl` for
+request count and completion. A launched process is not yet a submission.
+No automatic retries; the existing one-request guard and timeouts apply.
+
+Publish a durable compact attributed review receipt in coordination space and
+preserve the full returned text as an owned artifact, linked to input and raw
+hash. Keep private operational logs local. API agreement alone is not proof.
+Pre-dispatch accounting: zero Sol / zero Astra submitted; ten Sol / two Astra
+available. Exact launch disposition follows in an appended entry.
