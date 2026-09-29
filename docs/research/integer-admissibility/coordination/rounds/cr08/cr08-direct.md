@@ -106,7 +106,11 @@ last-seen revisions and checkpoint link. Keep competing acquisition drafts
 in separate scratch/worktrees until publication so they cannot overwrite each
 other locally. Reread remote `main` and verify the new token/generation before
 substantive work. On a race, reread; never reapply a stale takeover over a
-winner. First-awaiting mode may try another eligible row with its same fresh
+winner. Before any retry or reselection, first search current `main` for your
+fresh execution token: if it is already present, retain and verify that
+identity/generation instead of acquiring another row. This covers a successful
+acquisition whose response was lost or ambiguous. If it is absent,
+first-awaiting mode may try another eligible row with its same fresh
 session token; no unpublished candidate identity becomes owned by assumption.
 
 **Fence every publication by execution ownership.** Each publication must be
