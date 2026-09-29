@@ -1,0 +1,6 @@
+{
+  "default_model": "gpt-6-astra",
+  "default_reasoning_effort": "max",
+  "max_dollars": 10.0,
+  "max_input_chars": 250000
+}

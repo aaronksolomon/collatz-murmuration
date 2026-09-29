@@ -1,0 +1,120 @@
+# CR08 execution record
+
+Owner: LOP8; [contribution](../2026-09-29-cr08-LOP8-01-work.md).
+Created: 2026-09-29 08:33 -07:00. Status: preregistered, not dispatched.
+This is the single preregistration/manifest for the CR08 external-call series.
+
+## Domain, evidence and routing
+
+Analytic research on the common positive coprime legal-bridge domain in
+[CR08 direct](../cr08-direct.md), starting from baseline
+`8b04fecf2bed281b9e354959fa9eb52bbe4325f3`. No API worker has numerical
+execution or GitHub tools. There are no seeds or numerical enumeration phases.
+Requested evidence is complete symbolic derivations, exact counterfamilies,
+typed obstruction statements and exclusion coverage. All output is candidate
+until independently reviewed. Favored/adverse/null and operational-failure
+routing is specified in the direction's outcome tree.
+
+## Resource limits
+
+- Authorized maximum: 10 Sol calls and 2 Astra calls; literal max reasoning.
+- Opening allocation: three Sol research calls. No automatic follow-up calls.
+- Every paid submission, including a retry or smoke, counts toward its model
+  ceiling. A pre-request failure is recorded separately and consumes no call.
+- Explicit CLI option: `--no-max-tokens-limit`; registry maximum 128,000.
+- Run-local conservative preflight ceilings: $4 per Sol, $10 per Astra;
+  planned pilot at most $12, full authorized allocation at most $60 under
+  these local ceilings. These are preflight upper bounds, not spending targets.
+- The inspected registry gives, for 10,000 estimated input tokens, Sol $2.61
+  and Astra $6.525 model-max preflight cost. Recompute for exact final inputs.
+- Native retry behavior and provider timeouts must be checked before dispatch.
+  Never silently resend a request with unknown completion/billing status.
+
+## Interface preflight
+
+Executable: `../tnh-scholar/.venv/bin/tnh-gen`.
+Inspected tnh-scholar revision: `baaa218bd9ff94cae75030eb1ccfe50a0b342384`.
+Exact requested IDs resolve to `gpt-5.6-sol` and `gpt-6-astra`.
+Offline shaping passes `reasoning_effort=max`, `max_completion_tokens=128000`,
+and omits unsupported temperature. No paid smoke has been submitted.
+The CLI is a text-completion runner; its streaming flag is not implemented.
+Use its JSONL status file plus an external heartbeat and detached `screen`
+launcher. Record partial/failure honestly; reasoning text may be unavailable
+until a provider response finishes.
+
+## Inputs and review
+
+Preparation in progress. The mathematical [context](context.md) is assembled
+from canonical sections; role-specific final inputs and independent review
+must be pinned before sending. Exact file hashes, character/word estimates,
+selected source IDs and review disposition will be appended here.
+
+## Runtime and outcomes
+
+Not launched. Durable raw logs and responses will be local-only under
+`working_data/cr08/`; reviewed relay copies and reproducible inputs belong in
+the owned coordination artifacts. No raw output is implied to be available
+through Git until explicitly published.
+
+## Final preparation — 2026-09-29 08:42 -07:00
+
+The run-local catalog now passes validation (`role: researcher` was required).
+Credential presence was checked without printing values; the wrapper reads
+only `OPENAI_API_KEY` from the current environment or sibling `.env`, disables
+ambient dotenv loading, and uses the normal OpenAI endpoint. No key is saved
+in tracked artifacts. No paid request has been sent at this checkpoint.
+
+Native nested retries are disabled by a process-local shim, with an independent
+transport guard allowing one completion POST per invocation. No sibling code
+or shared configuration was edited. A connection failure is conservatively
+charged once the transport journal reserves the request; receipt and
+billing can remain unknown. Maximum read timeout is 3600 seconds, connect 10,
+write 60, pool 10. This is not a wall-clock guarantee.
+
+Runner: [code/run_call.py](code/run_call.py), SHA256
+`1216622a7c1e03a7dc06dc39564b80e606169818cd828280c5abfec55f87c4c8`.
+The [offline test](code/test_run_call.py) passed under the sibling interpreter:
+success, 429, connection failure, empty content, preflight budget failure and
+duplicate transport attempt. The first four submitted exactly one mocked
+request, the budget failure zero; max effort/model maximum and credential
+non-disclosure were checked. LOP8 independently reran the same two focused
+tests successfully. No whole repository suite or numerical research ran.
+
+| Input / worker | SHA256 | Size estimate |
+|---|---|---|
+| [sol01-input.md](sol01-input.md), CNS8 | `58ba36429529399ac800c89d0c1c7e4f5c6f4472d1f7b391924a0ccb7a63d531` | 74,326 characters; 7,914 whitespace words |
+| [sol02-input.md](sol02-input.md), ADV8 | `4846556887cc96b115bcb25099d093d26773ea338a1533662b363de5ee8c2efa` | 74,431 characters; 7,918 whitespace words |
+| [sol03-input.md](sol03-input.md), ARI8 | `2a75e35c850e1ad31e34f6a58e21bc4d0a85db6e1da33370afa12e13c7f32b52` | 74,256 characters; 7,881 whitespace words |
+
+The shared context hash is
+`d825f8c02cf2397d45c31071436b5383562c052e5a7feb977b514d42c65bb1e7`.
+Its source-selection paragraph records exact IDs and inclusion scope. The
+final assembled review belongs to [ARV8/01](../2026-09-29-cr08-ARV8-01-rev.md).
+These are character/word counts, not tokenizer counts. The pricing registry
+reports itself 99 days old; its preflight values are estimates, not verified
+current billing. Actual returned usage and provider identities will be retained.
+
+Detached command form (one call at a time allocated by the coordinator):
+
+```bash
+screen -dmS cr08_sol01 /bin/zsh docs/research/integer-admissibility/coordination/rounds/cr08/2026-09-29-cr08-LOP8-01-files/code/launch_call.zsh sol01 sol01-input.md gpt-5.6-sol
+```
+
+Use the corresponding `sol02`/`sol03` names for the other pilot invocations.
+The wrapper runs the exact explicit-model/max/model-max CLI recorded above.
+Startup logging: `working_data/cr08/launcher.log`. Each call owns a fresh
+`working_data/cr08/calls/solNN/` directory with `stdout.log`, `stderr.log`,
+`status.jsonl`, `requests.jsonl`, `output.md` and provider provenance when
+produced. Both TNH and the wrapper emit four-second status heartbeats.
+Inspect with `screen -ls` and the tail of each JSONL; terminal status, one
+actual response and nonempty output establish workflow completion. A heartbeat
+alone does not establish a successful call. Preserve all partials and failures.
+
+## Launch decision — 2026-09-29 08:44 -07:00
+
+ARV8 independently accepts all three final assembled inputs at the exact
+link-repaired hashes above; its [final receipt](../2026-09-29-cr08-ARV8-01-rev.md#final-inputs)
+governs readiness despite the preserved input's preparation-stage draft label.
+LOP8 freezes the direction under the maintainer's explicit execution authority.
+The first substantive Sol call doubles as the live interface test; the other
+two are allocated only after early status inspection. No extra paid smoke.
