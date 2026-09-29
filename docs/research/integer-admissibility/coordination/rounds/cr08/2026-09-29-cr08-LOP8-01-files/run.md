@@ -299,3 +299,15 @@ preserve the full returned text as an owned artifact, linked to input and raw
 hash. Keep private operational logs local. API agreement alone is not proof.
 Pre-dispatch accounting: zero Sol / zero Astra submitted; ten Sol / two Astra
 available. Exact launch disposition follows in an appended entry.
+
+## Sol01 automatic-review rejection — 2026-09-29 16:17 -07:00
+
+The exact detached command above was submitted to the normal execution tool
+with the input hash, destination, model, effort and ceiling in its justification.
+Automatic approval review rejected it before process creation: the non-public
+research input requires specific input/destination consent, despite general
+authorization for `tnh-gen` runs. No alternate execution path was attempted.
+LOP8 asked the maintainer to approve this exact 124,344-byte Sol01 input and
+the OpenAI completion endpoint, or keep this review local. Approval remains
+pending. No provider request was reserved; counts remain zero Sol / zero Astra.
+Local independent reviews and connected researchers continue unaffected.
