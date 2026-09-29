@@ -1,7 +1,7 @@
 # CR08 execution record
 
 Owner: LOP8; [contribution](../2026-09-29-cr08-LOP8-01-work.md).
-Created: 2026-09-29 08:33 -07:00. Status: preregistered, not dispatched.
+Created: 2026-09-29 08:33 -07:00. Status: preregistered; external transfer approval pending; zero calls dispatched.
 This is the single preregistration/manifest for the CR08 external-call series.
 
 ## Domain, evidence and routing
@@ -118,3 +118,62 @@ governs readiness despite the preserved input's preparation-stage draft label.
 LOP8 freezes the direction under the maintainer's explicit execution authority.
 The first substantive Sol call doubles as the live interface test; the other
 two are allocated only after early status inspection. No extra paid smoke.
+
+## Approval-review block — 2026-09-29 08:47 -07:00
+
+Preparation was published as commit
+`1b4e0a7c719e08f02166dc071fbed9de7d071f54` on `origin/main`.
+The automatic approval reviewer rejected the detached `sol01` launch before
+process creation. Its stated reason was export of a private-repository research
+packet to OpenAI without sufficiently specific payload/destination consent.
+LOP8 checked that GitHub main contained the exact reviewed packet, confirmed
+the repository is private, and retried the identical command with the user's
+explicit named-model authorization and exact destination/payload description.
+The reviewer again required explicit consent for that transfer. No alternate
+execution path was attempted. The user was asked to approve CR08 research-input
+transfer to `api.openai.com` within the previously authorized call ceiling.
+
+No live worker started, no provider request was sent, no API usage or charge
+was incurred, and no response artifact exists. Remaining allocation is still
+10 Sol / 2 Astra. Offline mocked tests do not consume that allocation.
+Do not dispatch dependent calls until the required transfer approval arrives.
+
+## Tactical refinement R2 — 2026-09-29 08:50 -07:00
+
+While transfer approval was pending, independent local source checks identified
+a decisive pruning of the proposed heavy-family trigger. See
+[ARV8/02](../2026-09-29-cr08-ARV8-02-rev.md) and the self-contained
+[R2 addendum](pilot-r2-addendum.md): global mod-3 vacancy in the ordered sign
+intervals already forces $F\ge h_*$ for $m_*\ge16$. This is a corollary
+of existing machinery, not a new row exclusion. Heavy opposite-sign families
+at lower density remain possible. The sharper opening attacks what typed
+failure costs beyond this automatic baseline, with direct arithmetic protected.
+
+Preserve all earlier frozen inputs. Only the following R2 inputs are selected
+for actual dispatch, after their affected independent assembly review:
+
+| Call | Selected revised input | SHA256 |
+|---|---|---|
+| sol01 / CNS8 | [sol01-input-r2.md](sol01-input-r2.md) | `893d4771c213086c2d294532dad89945537e33f595f2cc9c2b5e1a066758c64e` |
+| sol02 / ADV8 | [sol02-input-r2.md](sol02-input-r2.md) | `6c61a8f279f53778d6b1fb3a8abf12bb67aa17ec41608d8a527dcd647f51e447` |
+| sol03 / ARI8 | [sol03-input-r2.md](sol03-input-r2.md) | `6a02d3713c53d982c8ebc9509c37e5005e981dc9b89850a642bea1bf234d8ad6` |
+
+These are respectively 78,533, 78,638 and 78,463 characters. They prepend
+the R2 addendum to the unchanged reviewed base inputs. Updated launch form:
+
+```bash
+screen -dmS cr08_sol01 /bin/zsh docs/research/integer-admissibility/coordination/rounds/cr08/2026-09-29-cr08-LOP8-01-files/code/launch_call.zsh sol01 sol01-input-r2.md gpt-5.6-sol
+```
+
+As before, allocate the other two calls separately after the first live
+interface check. Direction mission and resource ceilings are unchanged.
+
+## Final readiness — 2026-09-29 08:53 -07:00
+
+[INR8/01](../2026-09-29-cr08-INR8-01-rev.md) independently accepts the R2
+corollary and all three exact revised assemblies, reusing ARV8/01 for the
+unchanged base. INR8 did not coauthor this mathematics. No input changes
+followed its reviewed hashes. Local links, control characters, math fences,
+launch-shell syntax and scoped runner tests pass. The remaining blocker is
+explicit user consent for the private-input transfer required by automatic
+approval review. No worker is running; no call allocation has been consumed.
