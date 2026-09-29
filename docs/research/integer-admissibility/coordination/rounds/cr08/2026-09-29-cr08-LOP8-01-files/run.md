@@ -381,3 +381,11 @@ The CLI passes `--model gpt-5.6-sol --reasoning xhigh --no-max-tokens-limit`.
 Raw outputs belong in fresh `working_data/cr08/calls/sol02/`; no output from
 Sol01 is overwritten. Inspect the structured journal for actual submission
 and disposition; preserve and compactly relay any returned analysis.
+
+Independent implementation review: `pilot_gate_audit` accepts the exact Sol02
+runner/launcher hashes above, separately from author `ravn_pilot_review`.
+The diff is confined to explicit selected effort, forwarding, transport equality
+validation and journal attribution. Endpoint/model guards, no-retry policy,
+fresh exclusive artifacts, fsynced request accounting, timeouts, heartbeat,
+credential handling and model-max bounds are unchanged. The reviewer performed
+no launch; LOP8 owns the independently rerun three-test result and dispatch.
