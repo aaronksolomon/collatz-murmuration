@@ -300,3 +300,30 @@ outside the formulas independently derived for these accepted statements.
 unreviewed edge/hot-phase transfers remain open. The companion RR-R55/R56
 integration supplies typed conditional interfaces, not population existence.
 No research computation, new direction or round closure occurred.
+
+
+## Entry 6: CR07 Clean-Window Consolidation And Portfolio Disposition
+
+Date: 2026-09-29. Maintainer authorized a remaining-source inventory followed
+by pruning, consolidation and integration. [CINT7/04](../../../coordination/rounds/cr07/2026-09-29-cr07-CINT7-04-int.md)
+records the exact cutoff, independent source review and every lineage's disposition.
+
+**Promoted:** CBR-R33 retains PUMA C12's clean mechanical windows, using
+CBR-R28's existing same-source envelope. It gives a finite root/support
+constraint and $N_+=\Omega(u/\log u)$ without a maximum-height bound.
+It dominates ORCA6 T5 on T5's own parameter domain, so that component-capacity
+statement is consolidated rather than separately promoted. LYNX P25's
+finite successor-state packing is recorded as an elementary canonical
+corollary in the receipt; it supplies no RR-to-landing incidence map.
+
+The generic sublinear weighted-deficit headlines remain pruned by RR-R29.9.
+Finite shape information is preserved in the sources; no blanket dominance
+or proof acceptance of every finite refinement is asserted. FALC/OTTR's
+complementary-depth/plateau applications are explicitly parked pending a
+same-witness firing target. CBR-R32 still has no verified strict firing
+example, and CBR-R31's excess-to-zero complement remains open.
+
+The companion RR-R57 now rules out asymptotic no-exposure, correcting that
+part of Entry 5's broad residual boundary. No numerical cutoff, research
+computation, strategy change or whole-row closure is supplied. All original
+sources, repair artifacts and prior ledger entries are preserved.

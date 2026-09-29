@@ -514,3 +514,38 @@ instantiation remain candidate work outside this review.
 
 The canonical proofs carry the mathematics; original source entries and
 frozen directions are preserved. No research computation or round closure.
+
+
+## Entry 13 — CR07 Remaining-Portfolio Consolidation (2026-09-29)
+
+The maintainer authorized pruning, consolidation and integration of the
+remaining CR07 source material. Baseline and independent analytic reviews:
+[CINT7/04](../../../coordination/rounds/cr07/2026-09-29-cr07-CINT7-04-int.md).
+
+**Promoted:** RR-R57 combines WOLF6's $m_{\max}=\Omega(u^{8/9})$ exposure
+floor and polynomial upper bound with KITE's logarithmic terminal-width
+choice. No-exposure is now only a finite-row possibility; no cutoff or
+nonempty survivor population follows. The suffix choice supplies RR-R55's
+width premise, not positivity of its failure floor.
+
+RR-R58 consolidates ELK's ordered one-third vacancy, RAVN's stronger
+collision-free rounding and IBEX's correctly transported odd-marker parent
+capacity. The older one-fifth bound is pointwise weaker. ELK A6's positive
+failure certificate is dominated by RR-R55 on shared hypotheses; its
+branchwise A7 question remains separately conditional. Vacancies retain
+the terminal-mismatch/empty-child distinction.
+
+RR-R59 retains WOLF's exact first/last-edit source/return valuations,
+fixed-signature CRT cap and heavy two-sign families, together with RAVN's
+column-incidence corollary. The complement remains non-survival, not
+first-period failure; shared-cell reuse is not an independent charge.
+RR-R60 consolidates CORB's endpoint-cycle overlap residue with TIGR's
+affordable phase-neutral translations and ternary chain constraint.
+Neither input object is guaranteed to exist.
+
+Every source lineage at the cutoff has an explicit disposition in CINT7/04.
+BEAR's finite firing box, ELK's branchwise applications and the plateau/
+complementary-depth route are parked research rather than automatically
+pending canonical promotion. The results and index carry the accepted
+interfaces; original source and repair bytes are unchanged. No research
+run, external model, compact export or whole-row proof was produced.

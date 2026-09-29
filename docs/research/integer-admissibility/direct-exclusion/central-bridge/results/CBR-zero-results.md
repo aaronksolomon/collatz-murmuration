@@ -1237,6 +1237,67 @@ For $s=1$, the lifted distance is $u$, not the least residue zero.
 positive-distance correction in
 [CINT7/03](../../../coordination/rounds/cr07/2026-09-29-cr07-CINT7-03-int.md).
 
+## CBR-R33 — Clean-window support capacity
+
+**Status: Proved.** **Bound Result.** Retain the common deterministic-zero
+context and CBR-R28's same-source envelope. Set
+```math
+N_+=\#\{t:L_t>0\},\qquad Y=\min\{m_{\mathrm{mech}},\Lambda x\},\qquad
+\mathcal Z_k=\{t:L_{t-j}=0\ (0\le j\le k)\}\quad(1\le k<u).
+\tag{CBR-R33.1}
+```
+Then
+```math
+\bigl(u-(k+1)N_+\bigr)_+
+\le |\mathcal Z_k|
+\le(k+1)\left\lceil\frac{Y}{3^k}\right\rceil,
+\qquad
+Y\ge3^k\left(\frac{u}{k+1}-N_+-1\right).
+\tag{CBR-R33.2}
+```
+In particular, for $k_Y=\max\{1,\lceil\log_3Y\rceil\}$,
+```math
+k_Y<u\Longrightarrow u\le(k_Y+1)(N_++1).
+\tag{CBR-R33.3}
+```
+A row-only choice is $k_0=k_*(u,0)$ from CBR-R29.2:
+```math
+k_0<u\Longrightarrow N_+\ge\frac{u}{k_0+1}-1,
+\qquad u\to\infty\Longrightarrow N_+=\Omega(u/\log u).
+\tag{CBR-R33.4}
+```
+No height bound or numerical asymptotic cutoff is imposed.
+
+**Proof.** A positive-height phase contaminates at most $k+1$ of the
+cyclic windows, proving the lower bound. In a clean window all $k$
+incoming gaps equal their mechanical increments $a_t$. The cyclic mechanical
+word has at most $k+1$ length-$k$ factors: as its starting intercept varies,
+the prefix counts change only at the $k$ thresholds $[-jz]_u$, $1\le j\le k$.
+For a fixed incoming factor, CBR-R20.5 fixes one residue class for the
+endpoint modulo $3^k$. All endpoints are distinct odd integers and, since
+their heights are zero, lie in $(0,2Y)$ by CBR-R28's envelope. Their spacing
+is at least $2\cdot3^k$, so each factor contributes at most
+$\lceil Y/3^k\rceil$ endpoints. This proves the first inequality in
+(CBR-R33.2). The second follows from $\lceil v\rceil\le v+1$, including
+when its right side is nonpositive. At $k_Y$, the ceiling is one; if the
+positive part vanishes the asserted conclusion is already weaker than
+$u\le(k_Y+1)N_+$. Finally CBR-R29.4 gives $3^{k_0}>m_{\mathrm{mech}}\ge Y$
+and $k_0=O(\log u)$, proving (CBR-R33.4).
+
+**Scope and prior relationship.** This retains a finite support/root
+constraint. Its positive-height count is distinct from RR-R29.9's stronger
+generic *weighted-deficit* floor. It does not force a linear support count
+or exclude all integer zeros. It subsumes the ORCA6 T5 component-capacity
+inequality: with that source's $k=\max\{1,\lceil\log_3(2Y)\rceil\}$ and
+$\ell=2\lceil\log_6(2^M Y)\rceil$, one has $k_Y\le k$ and $k_Y\le\ell$.
+Indeed $3^\ell\ge6^{\ell/2}\ge2^M Y\ge Y$; in this zero context $Y>1$.
+Thus T5's premise $\ell<u$ permits (CBR-R33.3), which is stronger than
+$u\le(k+1)N_++(k+2)\ell+1$ on the same witness.
+
+**Provenance.** PUMA5/02 C12 and its support consequence; ORCA6 T5 supplies
+the comparator. Independent proof and consolidation review:
+[CINT7/04](../../../coordination/rounds/cr07/2026-09-29-cr07-CINT7-04-int.md).
+
 ## Open boundary
 
 These packages impose simultaneous necessary conditions and retain a
@@ -1265,3 +1326,4 @@ and the [RABT connector review](../../../coordination/rounds/cr06/2026-09-28-cr0
 | CBR-R30 | LYNX5 P15; MANT5 O17/O19; CINT7/01 independent review |
 | CBR-R31 | RABT6 M6/M7; CINT7/03 independent derivation and quantifier audit |
 | CBR-R32 | COBR5 C2–C8; CINT7/03 independent order/surcharge audit |
+| CBR-R33 | PUMA5/02 C12; canonical one-sided genealogy and same-source envelope; CINT7/04 consolidation of ORCA6 T5 |

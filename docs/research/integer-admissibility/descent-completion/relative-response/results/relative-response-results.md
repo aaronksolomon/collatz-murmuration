@@ -8,7 +8,8 @@ conditional finite-response closing, legal completion intervals, exact dyadic
 survivor spectra, logarithmic terminal-agreement closing, descendant-prefix
 occupancy and observation costs, conditional joint-cylinder inventory and
 multiplied-row cycles, typed terminal mismatch, opposite-sign filters,
-and a signed calibration; no universal
+polynomial exposure, ordered vacancies, survivor edge signatures,
+neutral-deletion algebra, and a signed calibration; no universal
 zero-existence, zero-exclusion, or descent-completion theorem.
 
 This file follows the [Research Results File Standard](../../../../results-file-standard.md),
@@ -4265,6 +4266,373 @@ child existence follows from this alternative alone.
 independent review and typing correction in
 [CINT7/03](../../../coordination/rounds/cr07/2026-09-29-cr07-CINT7-03-int.md).
 
+## RR-R57. Polynomial Exposure And Logarithmic Terminal Width
+
+**Status: Proved.** **Bound Result.** For a common zero $L$, use
+$x_0=X_0^{\mathrm{odd}}(L)$, $\Lambda=2^n/3^u$, $S_L=S_+(I(L))$,
+$E_L=E(I(L))$, $m_*=\lfloor E_L/D\rfloor$, and
+$\mathcal C=4S_L/3^u=(\Lambda-1)(m_{\mathrm{mech}}-x_0)$.
+Let $\eta_\circ$ be RR-R29.8's positive entropy threshold. Then
+```math
+E_L>3^u\left(\frac{\mathcal C}{4}-\frac{\Lambda}{24}\right),
+\qquad m_*<\frac{250}{3}u n^{13.3}=O(u^{14.3}).
+\tag{RR-R57.1}
+```
+For every fixed $0<\eta<\eta_\circ$, all sufficiently large common zero
+rows obey, with $A_u=(1+6u/5)^{1/9}$,
+```math
+m_*\ge\left\lfloor\frac{\eta u}{4A_u}-\frac1{24}\right\rfloor,
+\qquad m_*=\Omega_\eta(u^{8/9}),\qquad E_L\ge D.
+\tag{RR-R57.2}
+```
+Along any unbounded family of such zeros,
+```math
+\liminf\frac{m_*}{u^{8/9}}
+\ge\frac{\eta_\circ}{4(6/5)^{1/9}}.
+\tag{RR-R57.3}
+```
+For the finite terminal-width interface, put $B=\operatorname{CloseBits}(u)$,
+$b=B-1$ and $k_{\mathrm{slot}}=\lceil\log_3(2000n^{13.3})\rceil$. Then
+```math
+B\ge3,\quad k_{\mathrm{slot}}<u
+\Longrightarrow
+1\le k_{\mathrm{slot}}=O(\log u),\qquad
+m_{\mathrm{mech}}-x_0<2^b3^{k_{\mathrm{slot}}}.
+\tag{RR-R57.4}
+```
+Thus this supplies RR-R55's suffix-width condition. For $u\ge1024$,
+RR-R21.6 also supplies its multiplier-range condition; minimality and all
+other population hypotheses remain required. RR-R31.7 supplies its mass
+condition at this $b$.
+
+**Proof.** Every minimal ideal cell has height one and weight $\omega_t/8$.
+By RR-R21.1 it is less than $2^n/24$. Subtract the lightest such cell from
+$S_L=3^u\mathcal C/4$ to obtain the exposure bound. The imported CC-R11
+bound $D>2^n/(1000n^{13.3})$ and RR-R21.1 give
+$E_L/D<S_L/D<(250/3)un^{13.3}$.
+
+Every odd state of a nontrivial positive cycle is prime to three, and its
+minimum is at least five. The proved
+[AOP-R8.2](../../../direct-exclusion/actual-orbit-packing/results/actual-orbit-packing-results.md#aop-r8-three-free-odd-state-packing-and-even-run-parity)
+gives $\Lambda^9<1+6u/5$, hence $\Lambda<A_u$.
+RR-R29.9 gives $\mathcal C>\eta u$ eventually. Once
+$\eta u/4-A_u/24>0$, division of the exposure bound by
+$D=(\Lambda-1)3^u$ and $\Lambda-1<A_u$ gives
+$E_L/D>\eta u/(4A_u)-1/24$. Take floors to prove (RR-R57.2).
+Apply this for each fixed $\eta<\eta_\circ$, then take the supremum over
+$\eta$ to prove (RR-R57.3); no moving-$\eta$ cutoff is used.
+
+Finally $m_{\mathrm{mech}}-x_0=4S_L/D<(1000/3)un^{13.3}$.
+At the stated depth $2^b\ge u/6$, so the width divided by $2^b$ is
+strictly below $2000n^{13.3}\le3^{k_{\mathrm{slot}}}$. This proves
+(RR-R57.4); $u<n<2u$ gives the logarithmic order and eventual $k<u$.
+
+**Scope.** This removes no-exposure as an unbounded-family alternative,
+without a numerical finite-row cutoff. A large bounded trial inventory is
+not a large survivor population, and logarithmic suffix depth does not make
+RR-R55's failure bound positive.
+
+**Provenance.** WOLF6 P5/P6c, superseding WOLF5 P27's weaker exponent;
+KITE5's continuation J1 (the section titled “universal logarithmic terminal
+depth,” not the earlier payer-shell J1). Independently reviewed in
+[CINT7/04](../../../coordination/rounds/cr07/2026-09-29-cr07-CINT7-04-int.md).
+
+## RR-R58. Ordered Vacancies And Internal-Marker Landing Capacity
+
+**Status: Proved conditional on the specified populations.**
+Use the local context (RR-LC.1)–(RR-LC.3), and impose RR-R31.1 on a
+nonempty supplied population $\mathscr M$. Put $A=A_P$, $J=A-|\mathscr M|$.
+
+**Bound Result.**
+```math
+J\ge J_{\mathrm{ord}}(A):=\max\left\{0,\left\lfloor\frac{A-2}{3}\right\rfloor\right\}.
+\tag{RR-R58.1}
+```
+Under the additional span hypothesis,
+```math
+\operatorname{MassSpan}_L(\mathscr M)<2\cdot3^u\operatorname{Gap}_b
+\Longrightarrow J\ge\left\lceil\frac A3\right\rceil.
+\tag{RR-R58.2}
+```
+For the parent-overlap inventory $\mathscr H_P$ of RR-LC.2, let
+$H=|\mathscr H_P|$, choose $0\le d<b$ with $P_d=1$, and put
+$r_d=|P[0:d]|_1$, $Q_{P,d}=3^{r_d}2^{b-d}$.
+Write $Y=\min\{m_{\mathrm{mech}},\Lambda x_0\}$ and
+$\phi_h=1-2^{-(h+1)}$ for an integer $h\ge0$. Then
+```math
+H< C_{P,d,h}+\frac{6\mathcal C}{\phi_h},\qquad
+C_{P,d,h}:=\left\lceil\frac{2^{h+1}Y}{Q_{P,d}}\right\rceil.
+\tag{RR-R58.3}
+```
+Every legal prefix starts $11$, so $d=1$, $r_d=1$ is always available.
+For $J_0=J_{\mathrm{ord}}(A)$, or $J_0=\lceil A/3\rceil$ under (RR-R58.2),
+```math
+V:=A-|\mathscr M|-H\ge0,\qquad
+V>J_0-C_{P,d,h}-\frac{6\mathcal C}{\phi_h}.
+\tag{RR-R58.4}
+```
+Here $V$ counts omitted candidate slots outside the parent-overlap set.
+It is not generally a first-period-failure count.
+
+**Proof.** Enumerate the candidate progression by $m_i=m_0+i\operatorname{Gap}_b$,
+$0\le i<A$. Its states are $y_i=x_0+4m_i=y_0+i2^b$.
+Every survivor return is an accelerated odd successor and is prime to three.
+Let $c\pmod3$ be the slot class with $3\mid y_i$.
+A source in slot $c+1$ must return upward; one in slot $c-1$ must return
+downward. RR-R31 puts every upward source before every downward source.
+In each ordered pair of slots of types $(c-1,c+1)$, at least one is missing.
+Such pairs can be chosen disjointly at positions $(2+3j,4+3j)$ when the
+first slot has type $c$; the other two starting types give pairs
+$(1+3j,3+3j)$ or $(3j,2+3j)$. In every case at least
+$\max\{0,\lfloor(A-2)/3\rfloor\}$ pairs fit. This proves (RR-R58.1).
+
+For (RR-R58.2), the span bound implies RR-R32.1's strict reversal bound,
+so every consecutive source run has one return direction. Three consecutive
+sources would give three consecutive endpoints, one divisible by three;
+thus every run has length at most two. RR-R32.6 bounds the number of runs
+by $J$, giving $|\mathscr M|\le2J$ and $A\le3J$.
+This uses the mass-span ordering argument, not injectivity alone.
+
+For (RR-R58.3), use actual parent starts $y_m=x_0+4m$ for
+$m\in\mathscr H_P$, not the multipliers themselves. Their shared prefix
+implies
+$T^d(y_m)-T^d(y_{m'})=3^{r_d}(y_m-y_{m'})/2^d$.
+These images are distinct actual odd parent states in one progression of
+spacing $Q_{P,d}$. If the image height is at most $h$,
+[CBR-R28](../../../direct-exclusion/central-bridge/results/CBR-zero-results.md#cbr-r28--source-shift-mismatch-and-actual-root-connector)'s
+same-source envelope puts it in $(0,2^{h+1}Y)$; at most $C_{P,d,h}$ such
+images fit. Every remaining image is a distinct phase of height at least
+$h+1$. The weight floor $\omega_t>3^{u-1}/2$ in CBR-Z.7 gives
+$\mathcal C>\phi_h H_{>h}/6$ (also true when $H_{>h}=0$ since
+$L\ne0$). This proves (RR-R58.3).
+RR-R30.2 gives nonnegativity of $V$; subtraction proves (RR-R58.4).
+
+**Scope and consolidation.** The older four-source-run consequence
+$J\ge\max\{0,\lceil(A-4)/5\rceil\}$ is always no stronger than
+(RR-R58.1). For $A=3q+r\ge3$, $r\in\{0,1,2\}$, direct substitution
+gives $A-4\le5J_{\mathrm{ord}}(A)$; $A=0,1,2$ is immediate.
+The run structure remains useful, but needs no separate numerical export.
+For the full nonempty-child population, the complement still includes
+terminal mismatches and the possible empty child. RR-R55, not an
+unqualified “early-failure” reading of (RR-R58.4), supplies the typed split.
+No saturation, positive firing bound or parent landing is asserted.
+
+**Provenance.** ELK6/02 C1; RAVN5 J15; corrected IBEX5 N8/N9.
+The transport-damaged ELK formula is independently reconstructed from the
+slot-pair proof; source bytes are unchanged. Review:
+[CINT7/04](../../../coordination/rounds/cr07/2026-09-29-cr07-CINT7-04-int.md).
+
+## RR-R59. Survivor Edge Signatures And Heavy Opposite-Sign Families
+
+**Status: Proved conditional on the stated minimal parent and mass regime.**
+Let $L$ be a containment-minimal common zero, $u\ge1024$, $2\le b<n$,
+$G=2^{b-2}$, $Q=2^nG$, and $E_L<2Q$. Put $m_*=\lfloor E_L/D\rfloor$.
+For a bounded nonempty-child survivor $m$, let $K_m$ be its child,
+$r_m$ and $\ell_m$ its first and last edited temporal columns,
+$M_m=\operatorname{RemMass}_L(K_m)$, and $m'=\operatorname{NextMult}_L(m)$.
+Then
+```math
+\begin{gathered}
+1\le m,m'\le m_*,\qquad m'=m+\epsilon_mG,\quad\epsilon_m\in\{-1,1\},\\
+M_m=2^nm'-3^um,\qquad
+\nu_2(m)=j_{r_m}(L)-2,\qquad 3^{u-1-\ell_m}\mid m',\\
+L_{\ell_m}-K_{m,\ell_m}\text{ odd}
+\Longrightarrow \nu_3(m')=u-1-\ell_m.
+\end{gathered}
+\tag{RR-R59.1}
+```
+**Bound Result.** Every such source has
+```math
+j_{r_m}(L)\le2+\lfloor\log_2m_*\rfloor,\qquad
+u-1-\ell_m\le\lfloor\log_3m_*\rfloor.
+\tag{RR-R59.2}
+```
+For fixed sign $\epsilon$ and edge pair $(r,\ell)$, its sources lie in
+one CRT class and have cardinality $N_{\epsilon;r,\ell}$ bounded by
+```math
+\begin{gathered}
+m\equiv2^{j_r(L)-2}\pmod{2^{j_r(L)-1}},\qquad
+m\equiv-\epsilon G\pmod{3^{u-1-\ell}},\\
+\mathfrak G_{r,\ell}=2^{j_r(L)-1}3^{u-1-\ell},\qquad
+N_{\epsilon;r,\ell}\le1+\left\lfloor\frac{m_*-1}{\mathfrak G_{r,\ell}}\right\rfloor.
+\end{gathered}
+\tag{RR-R59.3}
+```
+Along unbounded common zero families, RR-R57 gives
+$m_*=O(u^{14.3})$, so every survivor has
+$r_m=O(\log u)$ and $u-1-\ell_m=O(\log u)$.
+These bounds concern extremal edited columns, not connected edit support.
+
+For the stronger population consequence assume additionally $Q\le E_L$,
+and use $h_*=\lceil\lfloor Q/D\rfloor/2\rceil$ and the complement count
+$F$ of RR-R56. Define
+```math
+K_*=(1+\lfloor\log_2m_*\rfloor)(1+\lfloor\log_3m_*\rfloor).
+\tag{RR-R59.4}
+```
+If $F<h_*$, each sign has a fixed edge pair $(r_\epsilon,\ell_\epsilon)$
+with at least $h_*/K_*$ distinct sources. If also $h_*>K_*$, then
+```math
+N_{\epsilon;r_\epsilon,\ell_\epsilon}\ge\frac{h_*}{K_*},\qquad
+\mathfrak G_{r_\epsilon,\ell_\epsilon}
+\le\frac{K_*(m_*-1)}{h_*-K_*}\quad(\epsilon=\pm1).
+\tag{RR-R59.5}
+```
+Along every unbounded family in this mass window, eventually either
+$F\ge h_*=\Omega(u^{8/9})$, or both signs have such families with
+```math
+N_{\epsilon;r_\epsilon,\ell_\epsilon}
+=\Omega\left(\frac{u^{8/9}}{(\log u)^2}\right),\qquad
+\mathfrak G_{r_\epsilon,\ell_\epsilon}=O((\log u)^2),\qquad
+j_{r_\epsilon}(L),\ u-1-\ell_\epsilon=O(\log\log u).
+\tag{RR-R59.6}
+```
+Every filter in the plus family intersects every filter in the minus family.
+More generally, for any two opposite-sign subfamilies of cardinalities $U,V$,
+let $A_t,B_t$ count their respective filters editing column $t$. Then
+```math
+UV\le\sum_{t=0}^{u-1}A_tB_t,\qquad
+\max_t A_tB_t\ge UV/u.
+\tag{RR-R59.7}
+```
+
+**Proof.** RR-R31 bounds the return in $[1,m_*]$ and gives its sign;
+RR-R26 gives the mass identity. RR-R14.1 gives
+$\nu_2(M_m)=j_{r_m}(L)-2$ and $3^{u-1-\ell_m}\mid M_m$, with exact
+ternary valuation when the terminal decrement is odd. RR-R21.6 gives
+$m\le m_*<2^{n-2}/3$, so $\nu_2(m)<n$. Reduction of the mass identity
+therefore preserves this binary valuation. Since $u-1-\ell_m<u$ and
+$2^n$ is a ternary unit, reduction at the last-edit ternary power gives
+all remaining assertions of (RR-R59.1). Boundedness gives (RR-R59.2),
+and CRT gives (RR-R59.3). The strictly increasing $j_r(L)$ identifies
+at most $1+\lfloor\log_2m_*\rfloor$ first columns; the tail bound gives
+at most $1+\lfloor\log_3m_*\rfloor$ last columns.
+
+RR-R56 supplies at least $h_*$ survivors of each sign when $F<h_*$.
+Partition each sign by at most $K_*$ signatures and apply the pigeonhole
+principle. Combining its largest part with (RR-R59.3) gives
+$h_*/K_*\le1+(m_*-1)/\mathfrak G$, which rearranges to (RR-R59.5).
+RR-R56 gives $h_*\ge\lfloor m_*/4\rfloor$; RR-R57 gives both polynomial
+bounds on $m_*$. Consequently $h_*>K_*$ eventually,
+$K_*=O((\log u)^2)$, and (RR-R59.5) implies (RR-R59.6).
+The two factors of $\mathfrak G$ separately give the double-logarithmic
+edge bounds. Distinct sources have distinct children by RR-R20.3 and
+RR-R21.6, so the counted sources also give distinct filters.
+
+Cross-intersection is RR-R56.2. In each column a removed filter consists
+of the upper cells $K_{m,t}<h\le L_t$. Thus filter intersection is equivalent
+to editing at least one common column. Every cross-sign pair is counted
+at least once in $\sum_t A_tB_t$, proving (RR-R59.7).
+
+**Scope.** $F$ remains the nonempty-survivor complement, not a first-period
+failure count. The two heavy signatures need not coincide. A single reused
+cell can witness many cross intersections; neither (RR-R59.7) nor the edge
+capacity supplies an independent deficit charge or a contradiction.
+
+**Provenance.** WOLF6 P6/P7b–e and RAVN5 J21, composed with canonical
+RR-R56 and the reviewed exposure estimate. The source's strict
+$m<m_{\max}$ is corrected to $m\le m_{\max}$, and its “first-transition
+failures” headline is not adopted. Independent review:
+[CINT7/04](../../../coordination/rounds/cr07/2026-09-29-cr07-CINT7-04-int.md).
+
+## RR-R60. Neutral-Deletion Algebra For Survivor Families
+
+**Status: Proved conditional on the supplied survivors or endpoint cycle.**
+Retain a common zero parent $L$, its bounded multiplier interval, and the
+survivor/return definitions of RR-R20/R26.
+
+### Endpoint-cycle overlap obstruction
+
+Suppose a finite directed cycle of positive bounded survivor sources satisfies
+$\operatorname{NextMult}_L(m_s)=m_{s+1}$, with indices modulo $d$.
+Let $K_s$ be the attained children, $F_s=I(L)\setminus I(K_s)$,
+$\mathcal U=\bigcup_sF_s$, and define the overlap mass
+```math
+\Omega=\sum_sS_+(F_s)-S_+(\mathcal U)
+=\sum_{c\in\mathcal U}(\operatorname{mult}(c)-1)\operatorname{wt}(c)\ge0.
+\tag{RR-R60.1}
+```
+Then
+```math
+S_+(\mathcal U)=D\sum_sm_s-\Omega,\qquad
+D\mid\Omega\Longrightarrow
+J:=\min_sK_s\in\mathcal Z_{u,z},\quad0<J<L.
+\tag{RR-R60.2}
+```
+Hence a containment-minimal zero permits no such cycle with
+$D\mid\Omega$. In particular its cycle filters cannot be pairwise disjoint.
+For $d=2$, their intersection is nonempty and its mass is not divisible by
+$D$. If every cell of $\mathcal U$ occurs in exactly $q$ filters and
+$\gcd(q,D)=1$, the cycle likewise forces a proper neutral child.
+
+**Proof.** Sum $S_+(F_s)=2^nm_{s+1}-3^um_s$ around the cycle to get
+$\sum_sS_+(F_s)=D\sum_sm_s>0$. The union is an upper filter, so its
+complement is the legal ideal of $J=\min_sK_s$. If $D\mid\Omega$, its
+positive mass is divisible by $D$. The union cannot equal $I(L)$, since
+$D\mid S_+(I(L))$ would contradict
+$\gcd(D,\rho(w(0)))=1$ and $\rho(w(0))=\rho(w(L))+4S_+(I(L))$.
+Thus $0<J<L$, and RR-R2/R3 gives its zero property. For two filters the
+overlap mass is their intersection mass. A regular $q$-fold cover gives
+$qS_+(\mathcal U)=D\sum_sm_s$; invert $q$ modulo $D$ and use the same
+proper-child argument. No small-exposure hypothesis was used.
+
+### Affordable phase-neutral translations
+
+Let $b\ge2$, $m\in\operatorname{Surv}_b(L)$ have attained child $K$,
+and let $J<K$ be legal with
+$S_+(I(K)\setminus I(J))=qD$ for an integer $q>0$.
+If $m+q\le m_{\max}(L)$, then
+```math
+m+q\in\operatorname{Surv}_b(L),\qquad K_{m+q}=J,\qquad
+\operatorname{NextMult}_L(m+q)=\operatorname{NextMult}_L(m)+q.
+\tag{RR-R60.3}
+```
+If $t$ is the first column changed between $K$ and $J$, put $s=j_t(K)$.
+Then
+```math
+\nu_2(q)=s-2,\qquad
+m+q\equiv m\pmod{2^{b-2}}\iff s\ge b.
+\tag{RR-R60.4}
+```
+For a strict same-phase chain $K_0>K_1>\cdots>K_r$, let its successive
+removed masses be $q_iD>0$, $Q_j=\sum_{i=1}^jq_i$, $Q_0=0$.
+If $m+Q_r\le m_{\max}(L)$ and $K_0=K_m$, then, with
+$r_0=\operatorname{NextMult}_L(m)$,
+```math
+Q_j\not\equiv-x_0-r_0\pmod3\quad(0\le j\le r),\qquad
+3\nmid q_i\ (1\le i\le r)
+\Longrightarrow q_{i+1}\equiv-q_i\pmod3\quad(1\le i<r).
+\tag{RR-R60.5}
+```
+
+**Proof.** Removed mass from the original parent increases by $qD$,
+so $\operatorname{RemMass}_L(J)-(m+q)D=
+\operatorname{RemMass}_L(K)-mD$. The exact RR-R20 lift congruence is
+unchanged; its disjoint spectrum supplies the attained child. In the
+RR-R26 return formula the numerator increases by
+$3^uq+qD=2^nq$, proving (RR-R60.3). For (RR-R60.4), the mass identity is
+$4qD=\sum_{t:K_t>J_t}2^{j_t(K)}3^{u-1-t}(2^{K_t-J_t}-1)$.
+This identity remains valid for $J=0$, unlike RR-R14's stated nonempty-child
+scope. The strictly increasing $j_t(K)$ give a unique term of smallest
+binary valuation $s$; its remaining factor is odd. Since $D$ is odd,
+$\nu_2(q)=s-2$, proving (RR-R60.4).
+Iterate (RR-R60.3) along the chain. Every resulting actual return is an
+accelerated odd successor and so is prime to three. Its value is
+$x_0+4(r_0+Q_j)$, proving the omitted residue in (RR-R60.5).
+If every step is a ternary unit, the partial sums alternate between the
+other two residues, hence consecutive step residues are opposite.
+
+**Scope.** These are exact same-parent implications. They neither supply
+an endpoint cycle nor guarantee an affordable neutral deletion of an attained
+child. A minimal zero forces a nonzero overlap residue when a cycle exists;
+it does not forbid all overlapping cycles. Translations retain the
+original parent and rooting. They do not recanonicalize children.
+
+**Provenance.** CORB5 C15 and TIGR6 C7/C8, independently checked against
+RR-R2/R3/R14/R20/R26. Transport-damaged TIGR notation is reconstructed
+from these identities without changing the source. Review:
+[CINT7/04](../../../coordination/rounds/cr07/2026-09-29-cr07-CINT7-04-int.md).
+
 ## Open Boundary
 
 The displayed intersection characterizes a proposed proper zero descendant;
@@ -4272,8 +4640,10 @@ it does not force one. No exposure-to-intersection implication, response-atom
 classification, or second-zero-to-comparable-pair theorem is established.
 The response-box criteria supply finite interval decisions only when their
 stated tests fire. Logarithmic terminal parity agreement forces a bounded
-survivor to close, but no initial occupancy or lift-persistence theorem is
-established. The joint inventory requires a supplied survivor population;
+survivor to close, but no initial survivor occupancy or unrestricted
+lift-persistence theorem is established. RR-R57 forces exposure only
+asymptotically; it supplies no numerical cutoff or survivor existence.
+The joint inventory requires a supplied survivor population;
 saturation and absence of parent landings remain additional hypotheses.
 The sharp observation costs apply only to the stated next-bit models.
 No unrestricted reconstruction or nonreconstruction guarantee follows.
@@ -4317,3 +4687,7 @@ No unrestricted reconstruction or nonreconstruction guarantee follows.
 | `RR-R35` | `RR-C.6`, `RR-R14`, `RR-R33`–`RR-R34`, `TRA-S113`, `TRA-S127` and `TRA-S128` give the exact first-edit hull, its calibrated endpoints, the fixed-trial split and nonempty bounded early-admission family; no hull occupancy or later response persistence is inferred |
 | `RR-R55` | RAVN5 J12; KITE5 C5/C6; RR-R18/R23/R30/R31; CINT7/03 cylinder and multiplier-range corrections |
 | `RR-R56` | RAVN5 J20/J23; WOLF6 P7a; RR-R2/R3/R31; CINT7/03 typed complement review |
+| `RR-R57` | WOLF6 P5/P6c; KITE5 continuation J1; RR-R21/R29 and AOP-R8; CINT7/04 independent review |
+| `RR-R58` | ELK6/02 C1; RAVN5 J15; corrected IBEX5 N8/N9; CINT7/04 ordered-pair and population-typing review |
+| `RR-R59` | WOLF6 P6/P7b–e; RAVN5 J21; RR-R56/R57; CINT7/04 edge-divisor and CRT review |
+| `RR-R60` | CORB5 C15; TIGR6 C7/C8; RR-R2/R3/R14/R20/R26; CINT7/04 exact filter-algebra review |
