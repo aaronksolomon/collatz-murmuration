@@ -792,3 +792,42 @@ but deleted by the corrected count; no such witness is supplied.
   obstruction, unbounded-memory finding, stronger-than-full-context claim,
   neutral-child forcing or canonical promotion follows. New-round/team
   discussion is deferred to the maintainer after this completed experiment.
+
+
+## A29 — D7 staffing, forcing assignments and E3 design gate
+
+- Authority: maintainer selects seven fresh iteration-8 researchers and three
+  continuing researchers within CR08. Source cutoff `ee934d93`. Independent
+  scientific/transition reviewer: `/root/neutral_status`; assignment-design
+  contributor and additional scope reviewer: `/root/trace_experiment_design`.
+  Neither acquires an animal identity or launches an external chat.
+- **Verdict: accepted for publication as assignments and conditional experiment
+  design, not new mathematics or an executed E3 test.** Independently reviewed
+  [LOP8/21](../2026-09-30-cr08-LOP8-21-work.md) draft blob
+  `b13132112fc53d1003acf078ca441dddc49c66d0` and board draft blob
+  `285796ea261156cc2bbb55af824736a771c89e7b`. Final lifecycle/review-provenance
+  updates give work blob `a50ad65481fa3644731d1c00becd463e8e7496fa` and board
+  blob `0e64e0088ebd9bcf7be765a72d2392426ff75274`; no scientific changes follow
+  the reviewed drafts. Frozen direct blob remains
+  `b825982de1b9ff35b30131c5e5f93aaa3913d876`.
+- Retained KITE7/RAVN7/TIGR7 preserve review, original-orbit transfer and neutral
+  continuity. Seven unused8 identities are unassigned; ORCA8/WOLF8 retain broad
+  exploration. All 17 rows are unique with four cells, exactly ten active and
+  seven prior-wave; all original ID/Claim/Agent cells are byte-preserved.
+  Active-only claiming/recovery and membership checks supplement the unchanged
+  execution fence. RAVN7's last-reported working generation-1 owner is not
+  replaced. Prior-wave owners may only checkpoint/correct under parked tasks.
+- The E3 interface separates the forcing implication, LYNX8's sound carrier,
+  IBEX8's exact experiment/certificates and KITE7's independent review. It retains
+  alternative unions, common witnesses, licensed bounds, nonempty complete-prior
+  baselines, the CFOX floor-repayment caveat and explicit coverage limits.
+- Both reviewers required separating word-forced labels from prior redundancy.
+  Applied and independently rechecked: rational sharing/word forcing alone does
+  not establish redundancy on a partial carrier; such labels may contribute
+  with a justified global integer bound or forcing/capacity theorem. A relaxed
+  countermodel refutes only the implication on that relaxation, unless it also
+  meets actual-zero/minimality premises.
+- Generic first-free fresh and current-owner resume prompts are safe. Seven
+  prepared slots plus three retained identities do not certify ten running
+  processes. No new paid allocation, experiment execution, canonical promotion
+  or strategy-file rewrite is authorized or claimed by this review.
