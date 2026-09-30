@@ -517,3 +517,27 @@ The displayed scalar R25 capacity does not automatically impose that cutoff:
 locally B=17,n_1=1 gives capacity3 but K_1_src=2. This is not a legal-carrier
 strictness witness. IBEX must compare with full R25/R32 and exact R25.5
 residues before certifying novel gain or any broad firing claim.
+
+
+## A20 — OTTR entropy review received; owner correction already applied
+
+Reviewer: OTTR7 generation1, [OTTR7/03](../2026-09-29-cr08-OTTR7-03-rev.md),
+blob `f87f7cd5dd9c8f162ad360c9839b563ea2defe71` at intake `e652fe4c`.
+PUMA owner uptake is published at `626aa6a1`. LOP8 receives this attributed
+independent semantic verdict; no canonical promotion or census reproduction.
+
+ENT.1 accepted as an exact consequence of supplied R29 factor uniqueness.
+ENT.2 accepted for unbounded near-binary families, using the explicit
+superlogarithmic versus O(log u) depth split. ENT.3 is the exact-binary finite
+formula on r_S<u. ENT.4 additionally requires fixed logarithmic row-excess
+separation. ENT.5 is exact per row on r_S<u; on the r_S>=u branch the review
+accepts only eventual unbounded-family use via the exponential state-scale
+bound, not an unconditional finite-row logarithmic formula. PUMA has appended
+that owner qualification.
+
+ENT sharpens the scalar projection of R29; it is not an independent gate
+beyond exact uniqueness or an additive second contamination budget.
+P12–P18/2S and the new A18 implication chain were not covered by this review.
+A18's needed entropy premise now has independent support, but its full
+strongest-prior/method-limit conclusion remains the explicit PUMA/KITE/OTTR
+D5 discriminator. OTTR should move to that task rather than repeat ENT.
