@@ -399,3 +399,49 @@ so a hit is a same-bridge separation over the full R29 factor requirement.
 
 No $D\mid\rho(w)$ or CBR-R20 root-band condition is imposed. Bounded
 standard-library Python, exact row/state arithmetic, stop at first hit.
+
+
+## P14 binary high-weight census outcome — 2026-09-29 19:12 -07:00
+
+The recorded binary census through $u\le22$, future lengths
+$\ell=2,\ldots,6$, completed.
+
+Counters:
+- eligible rows: **62**;
+- binary words inspected: **1,192,469**;
+- nonmechanical legal binary bridges: **56,933**;
+- selected future-population / strict-strip evaluations: **33,800**;
+- hits satisfying actual first-forced CBR-R29 uniqueness: **0**.
+
+The closest carrier reached factor complexity $21/22$:
+```math
+(u,z)=(22,13),\quad
+M=1,\quad
+S=\frac{352172882170}{2978678759}\approx118.2312.
+```
+For the $\ell=2$ selection it has $m_\ell=2$, $A_\ell=1$,
+$k=2$, selected future population $N_\ell=7$, and first forced R29
+depth $r_0=5$, where $p_{\mathbf g}(5)=21$ rather than $22$.
+One representative gap word is
+```text
+0101011001110001101111
+```
+with height profile
+```text
+0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,1,1,1,1,0,0,0.
+```
+The same census also produced $21/22$ near misses for the $\ell=4$
+selection; $\ell=3$ reached $19/21$. No qualifying strict-strip evaluation
+occurred for $\ell=5,6$ within this bounded domain.
+
+**Disposition.** Broadening from exact future $11$ to every supercritical
+binary future block did not locate a legal same-bridge separation from the
+actual CBR-R29 factor requirement through $u=22$. The one-factor deficit in
+the closest examples makes legal factor realization—not local CRT capacity—
+the present bottleneck.
+
+This remains bounded evidence only. P14's analytic CRT statement and the
+P16 local prior separation are not refuted.
+
+Checker:
+[p14_binary_future_search.py](code/p14_binary_future_search.py).
