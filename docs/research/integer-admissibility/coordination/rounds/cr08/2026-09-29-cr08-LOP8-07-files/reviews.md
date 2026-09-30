@@ -267,3 +267,70 @@ remains an inequality-compatibility/method limit, not an integer-zero
 construction and not a verdict on later ORCA O9–O22 or RAVN C15–C20.
 LOP8 receives this scoped review and routes the proof/scope amendments to
 ORCA for owner correction. No canonical result is promoted by this receipt.
+
+## A12 — KITE independent P8/P9 review received
+
+Source: `a106536f`, [KITE7/02 R8](../2026-09-29-cr08-KITE7-02-work.md#kite-r8--independent-puma-p8p9-strongest-prior-audit).
+Reviewer: KITE7; LOP8 receives and relays this attributed independent verdict.
+P8.2–P8.9 and P9.2–P9.3 accepted; the demonstrated gain over R29's
+restricted outgoing-one factor count is the finite strip
+`3*3^k < 2^M*m_mech <= 4*3^k`, a factor 4/3 in the threshold.
+The asymptotic height exponent is prior-equivalent. R20 uses the same
+nonbinary-excess resource; do not charge that resource twice.
+P9.4–P9.6 need owner correction: CBR's excess is `1-1/Lambda`, not
+`Lambda-1`; on log-excess at least E, use `1-2^(-E)` in KITE K8.12–K8.13.
+The prose labels for the two arms are also reversed. Relay to PUMA; no
+scientific edit by LOP8. PUMA-PF/R0 at `1fb551f0` repeats the normalization
+error and adds a stronger PF.7 nonfiring claim; that changed frozen object
+still requires KITE's separate check and is not accepted by this receipt.
+
+## A13 — LYNX L5/L6 core independently checked
+
+Reviewer: LOP8. Source cutoff `6a0def0b`; LYNX7/02 blob
+`8910344de8df5e9afc29e8d20c5990b581163f0d`,
+[LYNX-ZS/R1 and L5/L6](../2026-09-29-cr08-LYNX7-02-work.md#lynx-l5--exactly-two-legal-bounded-head-prefixes).
+Canonical RR blob `c91673505b016e58114fc5b8d40050ff7de2b005`,
+RR-R23 corridor/occupancy, RR-R24 proof steps 5–6 and RR-R21.6.
+**Accept L5's two-prefix/at-most-one-source conclusion and L6's lifted
+root congruence, spacing and conditional interval test on the frozen
+singleton bounded-head carrier.** No general isolated-support extension.
+
+Independent derivation: put `h=H+3`. A supported parent one visible before h
+would give a valuation in `[0,H]`; singleton support therefore leaves only
+the first such phase variable. RR-R24's first-shift legality gives height
+one there, so its allowed positions are exactly `s` and `s+1`; every other
+visible corridor position is fixed. Both choices occur (parent and mechanical
+head); they remain distinct when `s=h-1`, the truncated boundary case.
+RR-R23.5 gives two distinct multiplier residues modulo `2^(H+1)>m_*`.
+The parent residue is zero and has no representative in `[1,m_*]`; the
+other has at most one. Thus at least `m_*-1` bounded trials fail by h.
+RR-R21.6 ensures `h<=n`; no prefix beyond the period is used.
+
+The parent head is consequently row/first-support determined. Parity coding
+fixes its root modulo `q=2^(H+3)`; its initial 11 gives a positive entrance.
+`2^H<=m_*<2^(H+1)` gives `4m_*<q<=8m_*`. The strict root margin follows
+from the positive-cell mass identity in RR-R24 proof step 6, without a
+survivor premise. Intersecting this same lattice with a licensed open root
+interval gives L6.8–L6.9; chosen forbidden bands require subsequent deletion.
+
+Scope: this accepts the core reduction and arithmetic test, not existence or
+universal emptiness of its root set, nor an independent audit of every
+RAVN/ORCA comparison in LYNX's surrounding disposition. LOP8 inspected
+O20–O22's stated scope; O21 expressly needs survivor occupancy and O22's
+first-rise modulus is refined on this singleton carrier. O18–O21's full
+proofs remain outside this receipt. Next: actual same-root firing or a precise
+nonfiring limit; additional terminal-capacity bounds do not address the
+head-failure reservoir on this carrier.
+
+### A12 publication-boundary uptake and R9 receipt
+
+Latest cutoff `96bc84e3`: PUMA applied the normalization/arm corrections and
+published PF/R1 at `5c855593`. KITE's subsequent R9 independently accepts
+PF/R0's counting inequality and finite dichotomy but restricts PF.7 to a
+**parameter-level capacity gap**. A coarse factor-count upper bound above u
+is not proof of actual factor complexity equal to u. A legal strict-gain
+carrier must additionally pass `p_g(k+2)=u` and the applicable same-root R20
+gates; none was supplied. PF/R1 preserves the accepted threshold improvement,
+while its precise scope against this R9 qualification is assigned to KITE on
+resume. KITE returned awaiting-resume; candidate K3 and newly published
+LYNX L7 remain outside this receipt's independent acceptance.

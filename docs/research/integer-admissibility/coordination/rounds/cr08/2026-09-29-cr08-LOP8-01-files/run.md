@@ -437,3 +437,13 @@ KITE7 receives that review assignment. Later ORCA claims were outside the input.
 No API process from this call remains pending. Accounting is unchanged:
 two Sol submissions (one rejected, one successful), zero Astra; **eight Sol
 and two Astra remain**. No additional call or automatic retry is selected.
+
+## Paid-call hold — 2026-09-29 17:32 -0700
+
+Maintainer agrees to no further paid calls for the current work and offers
+chat review capacity as needed. No new input selected or request dispatched.
+Sol02's central audit corrections have now been independently checked by
+KITE (A11 closure in the compact review record). Accounting unchanged:
+two Sol submissions, zero Astra; eight Sol/two Astra remain, none pending.
+Hold dispatch pending a new maintainer decision; the original allocation is
+preserved, not consumed or enlarged by this hold.
