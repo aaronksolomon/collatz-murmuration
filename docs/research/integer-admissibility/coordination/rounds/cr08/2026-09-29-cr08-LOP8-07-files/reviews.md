@@ -717,3 +717,39 @@ implies the same T2/R14 firing premise and inherits its finite/nonrealization
 restriction. The high-offset strip does not reopen an asymptotic route.
 Next: one legal parent/root candidate passing the complete existing gates
 but deleted by the corrected count; no such witness is supplied.
+
+
+## A27 — Neutral-filter status, reference choice and proposed trace experiments
+
+- Reviewers: read-only helpers `/root/neutral_status` and
+  `/root/trace_experiment_design`, with independent cross-review of the compact
+  science and design they did not author. Source cutoff `71040db4`; final
+  [LOP8/19](../2026-09-30-cr08-LOP8-19-work.md) blob
+  `d0009a501b9f4d4517139b10d630cb95dddc958d`. Final narrow verification used
+  scientific draft `7c31f0192808ecff42ef39bde98f8572f0713abe`; subsequent changes
+  only add lifecycle/return provenance. LOP8/19 pins the canonical source blobs.
+- **Verdict: accepted as source-faithful synthesis and proposed bounded
+  discriminators, not a new theorem or completed experiment.** CRF-R6/R6a
+  covers all eligible coprime gap necklaces; RR-R8 blocks the claim that
+  rerooting an arbitrary pair automatically supplies canonical containment.
+  Arbitrary removable filters, exact neutrality, RR-R60's supplied-cycle
+  overlap criterion, ARV8 pruning and OAC-R11/R20/R21 scope are preserved.
+- OAC-R11 requires a supplied comparable positive integer-admissible pair;
+  growing generator rank along families of such pairs does not produce one.
+  RR-R59's low-complement trigger fails at inventory at least 16 in its stated
+  window, not the neutral-filter machinery as a whole. Wider non-contained
+  replacements need legal zero preservation and well-founded strict descent.
+- E1/E2/E3 retain rational controls, finite-panel limitations, same-root
+  requirements and open boundaries. Bounds checked: at most 1,024 E1 integer
+  paths of length at most 23; at most 130,560 unordered E2 pair comparisons;
+  E3 at most 32 partial-parent families only after an analytic forcing map.
+  Final controls freeze phase/lift/comparison selection, distinguish entrance
+  bit bins from maximum-state scale, and require a cap for extra rerooting.
+- Required corrections applied and independently rechecked: CFOX1 floor
+  absorption concerns integer assignments bounded coordinatewise by the exact
+  rational-profile floors; the rational profile itself satisfies repayment.
+  Its 23 survivors are word/depth instances, not necessarily distinct words.
+  No generic Hall/transport rerun is supported by its earlier null result.
+- Consequence: D6 tactical assignments and concrete experiment proposals may
+  be published. No numerical run, paid call, new exclusion, or canonical IA
+  strategy adoption is certified by this receipt.
