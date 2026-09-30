@@ -178,3 +178,49 @@ finite formulas.
 
 Checker:
 [entropy_carrier_search.py](code/entropy_carrier_search.py).
+
+
+## Planned P15 same-bridge R29 realization search — 2026-09-29 18:29 -07:00
+
+Purpose: test whether the two-step future congruence P15 has a **legal
+same-bridge strictness witness** beyond the full CBR-R29 factor-uniqueness
+condition, not merely a scalar parameter gap.
+
+Domain:
+- eligible coprime rows with $D=2^{u+z}-3^u>1$;
+- $2\le u\le22$;
+- exact binary physical-gap words $g_t\in\{0,1\}$ with exactly $z$ ones;
+- canonical legality $L_{t+1}=L_t+a_t-g_t\ge0$, $L_0=L_u=0$;
+- nonmechanical words only.
+
+For each bridge compute exact
+```math
+S=2^M m_{\rm mech}.
+```
+Seek an integer $1\le k<u-3$ such that:
+
+1. P15 is in its strict two-step transition strip:
+   ```math
+   9\cdot3^k<S\le16\cdot3^k;
+   ```
+2. the binary P15 firing population contradicts the bridge:
+   ```math
+   2z-u>2^k;
+   ```
+3. actual CBR-R29 passes at its first forced factor depth. In this strip
+   $\lceil\log_3S\rceil=k+3$, so require
+   ```math
+   p_{\mathbf g}(k+3)=u.
+   ```
+   Distinct cyclic factors at this depth imply distinctness at every larger
+   depth, hence the actual R29 factor condition is satisfied.
+
+This search deliberately does **not** impose $D\mid\rho(w)$ or CBR-R20
+root-band passage. A hit certifies legal same-bridge strictness over the
+full CBR-R29 factor requirement only; integer-zero existence and applicable
+R20/root gates remain separate debts.
+
+Limits: exhaustive binary legal words through $u=22$ or stop on first compact
+hit. Python standard library and exact rational arithmetic only. Record row,
+gap word, height profile, $S$, $k$, exact factor count and numerator
+divisibility status for calibration.
