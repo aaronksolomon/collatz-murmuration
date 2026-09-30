@@ -1,7 +1,7 @@
 # LOP8/20 E1 — Preregistration and single run record
 
 Owner: LOP8, CR08. Created 2026-09-30 07:26 -0700.
-Status: preregistered; no execution yet. Explicit maintainer authority: run
+Status: completed; independent full and standalone replay passed. Explicit maintainer authority: run
 Experiment 1 before deciding a new round/team. Source baseline `d5f5fec6`.
 Environment: repository `.venv/bin/python`, Python 3.12, standard library only.
 No paid calls, dependency installation, E2 or E3 execution.
@@ -189,3 +189,66 @@ untouched. Generator SHA256 for retry:
 `b1fc758d664f224c191263c8148d0e1c4fffb4b27b922aee32baa85a494f9fab`.
 Checker is unchanged. Scoped checks pass. No experiment expansion or new
 permission is required for this operational repair of the authorized run.
+
+## Completed E1/R0 outcome
+
+Research code commit `feae32cc`; started 2026-09-30T14:35:57.671237+00:00,
+completed 2026-09-30T14:36:00.202124+00:00, elapsed 2.531209 seconds.
+Only the retry entered research execution. No data were generated during the
+first startup attempt. The completed run retained its OS-limit warning and
+observed-RSS guard; all fixed resource counters remained within preregistration.
+
+Terminal counts: 64 groups, 5,813 Euler attempts, 463 experimental words,
+399 alternative comparisons, 688 integer paths / 12,728 integer transitions,
+and 463 rational profiles / 8,813 rational transitions. There are 243 words
+with an entrance-bin match and 220 without; one group found no alternatives.
+Length-two quotas were unfilled in two groups; length-three quotas in nineteen.
+These are finite sampling outcomes, not nonexistence proofs.
+
+Matched pairs: 204, with 182 histogram and two H differences. The stricter
+max-state-bit/boundary/longest-run controls retain 22 pairs (six histogram
+differences, one H difference); additionally matching the full zero-run
+multiset retains 21 (five histogram differences, one H difference).
+The strongest H case is the first predeclared certificate, source1055/alt1;
+it also preserves the entire p(k) spectrum and height. Its rational control
+has the same separation. Interpretation and exact prefix explanation belong
+to [LOP8/20](../2026-09-30-cr08-LOP8-20-work.md), not this operational record.
+
+Raw completed data remain local-only in `working_data/cr08-lop8/order20-r1/`:
+`groups.jsonl`, `selected.json`, `status.json`, `summary.json`,
+`certificates.json`, `stdout.log`, `stderr.log`. Group stream SHA256:
+`bd09def4f25f37772f068a3423c0b1193d1cf6da85fd845cc30dc6164069dcaf`.
+The preserved failed-start logs remain in `working_data/cr08-lop8/order20/`.
+
+Tracked evidence:
+
+- [Summary](results/summary.json): exact counters and operational provenance.
+- [Selected input descriptors](results/selected.json): 64 selected groups.
+- [Three predeclared certificates](results/certificates.json): complete words,
+  exact integer/rational paths and comparison predicates.
+- [Full independent replay](results/validation.json): passed all source-selection,
+  word/path/profile, pair, aggregate and certificate-rank checks.
+- [Standalone certificate replay](results/certificate-validation.json): passed
+  all three certificates, 12 integer paths and six rational profiles without
+  ignored research inputs.
+
+The independent checker imports no generator. It also enforces the analytic
+odd-positive-gap/full-zero-run grammar null control. No additional roots or
+Euler tours were sampled during validation. Exact reproduction of the full
+panel requires the prior local input or its reproduction by the unchanged
+LOP8/17 pilot; standalone certificate checking needs only tracked artifacts.
+
+Full saved-data validation command:
+
+```bash
+.venv/bin/python docs/research/integer-admissibility/coordination/rounds/cr08/2026-09-30-cr08-LOP8-20-files/code/check_order_trace.py --data-dir working_data/cr08-lop8/order20-r1 --input-file working_data/cr08-lop8/trajectory17/word-groups.jsonl --receipt NEW_RECEIPT_PATH
+```
+
+Clean-checkout certificate command:
+
+```bash
+.venv/bin/python docs/research/integer-admissibility/coordination/rounds/cr08/2026-09-30-cr08-LOP8-20-files/code/check_order_trace.py --certificates docs/research/integer-admissibility/coordination/rounds/cr08/2026-09-30-cr08-LOP8-20-files/results/certificates.json --receipt NEW_RECEIPT_PATH
+```
+
+No paid call, E2/E3 execution, dependency installation or expanded census.
+The research session has finished; LOP8's return does not imply background work.

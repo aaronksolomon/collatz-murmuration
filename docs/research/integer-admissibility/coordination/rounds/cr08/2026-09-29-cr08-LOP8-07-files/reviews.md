@@ -753,3 +753,42 @@ but deleted by the corrected count; no such witness is supplied.
 - Consequence: D6 tactical assignments and concrete experiment proposals may
   be published. No numerical run, paid call, new exclusion, or canonical IA
   strategy adoption is certified by this receipt.
+
+
+## A28 — E1 matched-order experiment, independent replay and interpretation
+
+- Generator author: temporary helper `/root/trace_experiment_design` under
+  LOP8 ownership. Independent protocol/code/outcome reviewer and checker author:
+  `/root/neutral_status`. LOP8 separately read the generator and ran the
+  independent saved-data and standalone checks. Neither helper claims an
+  animal identity. The source-pinned [single run record](../2026-09-30-cr08-LOP8-20-files/run.md)
+  owns commands, limits, code/input hashes and the preserved pre-data failure.
+- **Verdict: accepted within the diagnostic scope.** Final compact
+  [LOP8/20](../2026-09-30-cr08-LOP8-20-work.md) blob
+  `8b4f45b7457a2cb01fe04d6318e34d811b082598` and run-record blob
+  `0000cbf942ec2544cde1b5e07525d434c4b52843` independently reviewed.
+  The macOS resource-limit failure preceded data collection; its reviewed
+  operational retry kept sampling, time, measured-RSS and path limits fixed.
+- E1 completed with 64 groups, 463 words, 399 alternative pairs, 688 integer
+  paths and 463 rational profiles. Independent Fraction/odd-iteration replay
+  verifies 12,728 integer and 8,813 rational transitions, original-input
+  selection, exact factors/phase/lift choices, all metrics, counters and the
+  prescribed certificate ranking. Standalone validation verifies the three
+  tracked certificates without ignored research data. Both receipts are in
+  [results/](../2026-09-30-cr08-LOP8-20-files/results/).
+- The full zero-run/boundary/scale-controlled subset has 21 pairs, five
+  histogram differences and one H difference. These are selected dependent
+  comparisons, not effect estimates; dropping other pairs does not prove their
+  differences were caused by scale/boundary. Odd-positive-gap grammar checks pass.
+- Strongest certificate source1055/alt1 has words 0^6,1,1,3,4,1 and
+  0^6,1,3,4,1,1: identical bigram multiplicities, full scalar diversity spectrum,
+  zero-run multiset and height5, but H=2 versus3. Exact prefix constants
+  601641=3^3*22283 and154467=3^4*1907 force the differing target valuations
+  for every compatible positive integer entrance. The common-block derivation
+  was independently checked; shorter literal contexts already explain it.
+- Rational controls share the distinction, and the matched examples add no
+  effective root-sensitive tail precision. Accepted consequence: the stated
+  coarse descriptors do not determine arithmetic surcharge. No new integer
+  obstruction, unbounded-memory finding, stronger-than-full-context claim,
+  neutral-child forcing or canonical promotion follows. New-round/team
+  discussion is deferred to the maintainer after this completed experiment.
