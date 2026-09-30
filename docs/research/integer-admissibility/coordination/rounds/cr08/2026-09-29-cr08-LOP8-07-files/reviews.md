@@ -334,3 +334,48 @@ gates; none was supplied. PF/R1 preserves the accepted threshold improvement,
 while its precise scope against this R9 qualification is assigned to KITE on
 resume. KITE returned awaiting-resume; candidate K3 and newly published
 LYNX L7 remain outside this receipt's independent acceptance.
+
+## A14 — KITE R10–R12 received: corrected PF package and singleton arithmetic
+
+Reviewer: KITE7; return `7a3165e4`, [KITE7/03](../2026-09-29-cr08-KITE7-03-work.md),
+blob `9de4d24ee11ae511c73372781ed8ca34a8991b18` at intake `bdbae805`.
+LOP8 receives and routes this independent review; no canonical promotion.
+
+- **R10 / PF-R1 accepted:** corrected P8/P9 theorem package and finite
+  positive-ending threshold gain. R9's separate requirement to realize a
+  legal carrier passing actual R29 factor complexity and applicable R20
+  gates remains unfulfilled. Scope reconciliation is complete.
+- **R11 / L7.1–L7.8 accepted** on the A13 singleton carrier: unique alternate
+  prefix residue has exact valuation v0; the bounded deep-source set is
+  empty or its singleton least residue. The top case is `a=2^H`; below it,
+  the adjacent-swap formula has the checked negative sign and modulus.
+- **R12 / L8.1–L8.8 accepted:** `L_2=0` forces `v0>=2`; when
+  `q_H=2^(H+3)>X_row`, the row-only strict ceiling leaves only root `e`.
+  Pointwise root/mass/forbidden-band tests retain their canonical quantifiers.
+  L8.9 is valid and sharpens here to `e>=7`, `e=3 mod 4`, `3` not dividing e.
+
+Consequence: a sparse explicit root lattice and zero/one deep source;
+high exposure can reduce the root lattice to one candidate. This neither
+constructs an integer zero nor proves every candidate fails. LYNX receives
+review uptake and the next root-test assignment; KITE's present audit is done.
+
+## A15 — PUMA ENT search interpretation correction received
+
+Author correction: `bdbae805`, [PUMA run record](../2026-09-29-cr08-PUMA7-01-files/run.md#ent-strictness-search-outcome--2026-09-29-1824--0700),
+blob `7dcada69bfd7dc820dc804b0af069aba5dfea4c3` at intake.
+PUMA reports 14,410 legal binary words, 331 passing the selected R29 condition,
+and no ENT violations for eligible rows through u=20. Counts are **author
+reported, not independently reproduced**, and are not promotion evidence.
+
+The consequential correction is logical: ENT is proposed as a consequence
+of exact R29 uniqueness plus cyclic weight accounting. Once that derivation
+is established, a word satisfying those premises cannot be a separation
+witness violating ENT. The search's intended strictness target was therefore
+inappropriate; its negative census supplies no new exclusion theorem.
+Retain ENT's possible improvement over the published coarse scalar bound,
+not an independent gate stronger than the full uniqueness premise.
+
+OTTR's independent review of ENT.1–ENT.5 remains pending. No acceptance of
+all constants, asymptotic quantifiers, P13, or broad coverage follows here.
+PUMA should carry the scope correction into owned mathematical work and
+preserve the high-height, non-near-binary and vanishing-excess complements.
