@@ -530,7 +530,7 @@ def compare_variants(baseline: Json, alternative: Json) -> Json:
 
 
 class Recorder:
-    def __init__(self, output_dir: Path, seconds: int, input_file: Path) -> None:
+    def __init__(self, output_dir: Path, seconds: int, input_file: Path, memory_guard: Json) -> None:
         output_dir.mkdir(parents=True, exist_ok=True)
         for name in (
             "groups.jsonl",
@@ -560,7 +560,7 @@ class Recorder:
             "started_utc": utc_now(),
             "python": sys.version,
             "memory_bytes": MEMORY_BYTES,
-            "memory_guard": "RLIMIT_DATA plus observed RSS checks",
+            "memory_guard": memory_guard,
         }
         self.checkpoint("running")
 
@@ -676,11 +676,17 @@ def main() -> int:
     args = parser.parse_args()
     if not 1 <= args.seconds <= MAX_SECONDS:
         parser.error("--seconds must be between 1 and 120")
-    soft, hard = resource.getrlimit(resource.RLIMIT_DATA)
-    resource.setrlimit(
-        resource.RLIMIT_DATA, (min(MEMORY_BYTES, hard) if hard != resource.RLIM_INFINITY else MEMORY_BYTES, hard)
-    )
-    recorder = Recorder(args.output_dir, args.seconds, args.input_file)
+    memory_guard: Json = {"observed_rss_ceiling": MEMORY_BYTES, "rlimit_data_applied": False}
+    _, hard = resource.getrlimit(resource.RLIMIT_DATA)
+    try:
+        resource.setrlimit(
+            resource.RLIMIT_DATA, (min(MEMORY_BYTES, hard) if hard != resource.RLIM_INFINITY else MEMORY_BYTES, hard)
+        )
+        memory_guard["rlimit_data_applied"] = True
+    except (ValueError, OSError) as error:
+        memory_guard["os_limit_warning"] = f"{type(error).__name__}: {error}"
+        print(f"OS data limit unavailable; retaining observed RSS guard: {error}", file=sys.stderr, flush=True)
+    recorder = Recorder(args.output_dir, args.seconds, args.input_file, memory_guard)
     try:
         selected = select_sources(args.input_file, recorder)
         atomic_json(

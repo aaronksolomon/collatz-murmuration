@@ -165,3 +165,27 @@ Memory is enforced with a 512-MiB RLIMIT_DATA soft limit and observed-RSS
 checks; the deadline/heartbeat check runs during Euler enumeration. The
 launcher creates only the output directory/logs; the generator refuses prior
 generated output files. Standalone checker mode requires no ignored input.
+
+### Preserved startup failure and operational retry
+
+The launch from code commit `f6886b85` stopped at resource.setrlimit before
+Recorder construction, source selection or any mathematical computation.
+`working_data/cr08-lop8/order20/stderr.log` retains the traceback:
+`ValueError: current limit exceeds maximum limit`. No status, data or summary
+was produced. Isolated OS checks also rejected setting both data-limit bounds
+or both RSS-limit bounds to 512 MiB. No numerical result was inspected.
+
+The reviewed operational patch catches only ValueError/OSError from the
+optional OS data-limit setter, records the unsupported-limit warning, and
+retains the unchanged 512-MiB observed-RSS abort guard and all fixed work/time
+caps. Hard OS memory-limit enforcement is unavailable on this environment;
+RSS is checked at the bounded-work checkpoints. Scientific code, selection,
+roots and measurements are unchanged. Independent reviewer
+`/root/neutral_status` accepts this startup-only retry.
+
+Retry output directory: `working_data/cr08-lop8/order20-r1/`; same screen name
+and launcher, now pointing to that fresh directory. The old logs remain
+untouched. Generator SHA256 for retry:
+`b1fc758d664f224c191263c8148d0e1c4fffb4b27b922aee32baa85a494f9fab`.
+Checker is unchanged. Scoped checks pass. No experiment expansion or new
+permission is required for this operational repair of the authorized run.

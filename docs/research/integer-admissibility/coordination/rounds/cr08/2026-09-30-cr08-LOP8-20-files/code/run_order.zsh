@@ -1,7 +1,7 @@
 #!/bin/zsh
 set -euo pipefail
 cd "${0:A:h}/../../../../../../../.."
-run_dir="working_data/cr08-lop8/order20"
+run_dir="working_data/cr08-lop8/order20-r1"
 if [[ -e "$run_dir" ]]; then
   print -u2 -- "Refusing to overwrite existing output directory: $run_dir"
   exit 1
