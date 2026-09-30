@@ -311,3 +311,42 @@ remain deliberately untested.
 Enumeration is bounded to $u\le18$ and prunes partial paths whose accumulated
 nonbinary excess already exceeds the row's maximum P15-compatible value.
 Standard-library Python, exact rational arithmetic, stop at first compact hit.
+
+
+## P15 low-nonbinary realization outcome — 2026-09-29 18:49 -07:00
+
+The recorded extension through $u\le18$ completed.
+
+Counters:
+- eligible rows with a potentially firing P15 depth: **40**;
+- low-excess legal profiles generated after exact partial-path pruning:
+  **328,118**;
+- profile/$k$ evaluations satisfying both the P15 contradiction and scalar
+  strict strip $9\cdot3^k<S\le16\cdot3^k$: **32,171**;
+- hits also satisfying actual first-forced CBR-R29 factor uniqueness
+  $p_{\mathbf g}(k+3)=u$: **0**.
+
+The closest factor-complexity ratio was $14/16$ on row $(u,z)=(16,13)$,
+at the newly included $k=0$ boundary, with $e=2$, $M=3$ and
+```math
+S=\frac{5683121320}{493824191}\approx11.5084
+```
+inside $9<S\le16$. A representative legal gap word is
+```text
+0111101000121112
+```
+with height profile
+```text
+0,0,0,0,0,0,0,0,1,2,3,2,1,1,1,1,0.
+```
+
+**Disposition.** No bounded same-bridge P15-vs-full-R29 realization was found
+even after adding $k=0$ and low nonbinary excess. This is not a proof of
+domination. It motivates an analytic strongest-prior comparison: under
+$p_{\mathbf g}(k+3)=u$, repeated clean $(\alpha,11)$ factors can survive only
+by taking distinct next-gap symbols, which themselves consume the same
+nonbinary excess $e$. Quantifying that extension cost is the next
+discriminator.
+
+Checker:
+[p15_low_excess_search.py](code/p15_low_excess_search.py).
