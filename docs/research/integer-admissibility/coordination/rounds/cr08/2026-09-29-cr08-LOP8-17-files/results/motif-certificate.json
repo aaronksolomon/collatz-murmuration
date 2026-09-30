@@ -1,0 +1,1140 @@
+[
+  {
+    "group_index": 0,
+    "kind": "adversarial_crt",
+    "pairs": {
+      "depth_0_to_1": {
+        "changed_after_prior_odd_positive_gap_indices": [
+          2
+        ],
+        "changed_repair_indices": [
+          0,
+          2
+        ],
+        "left_start": 504773,
+        "right_minus_left_endpoint": -2,
+        "right_minus_left_kappa": [
+          -2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "right_minus_left_repair_sum": -1,
+        "right_minus_left_surcharge_H": 1,
+        "right_start": 2601925
+      },
+      "depth_1_to_2": {
+        "changed_after_prior_odd_positive_gap_indices": [
+          2
+        ],
+        "changed_repair_indices": [
+          2
+        ],
+        "left_start": 2601925,
+        "right_minus_left_endpoint": 0,
+        "right_minus_left_kappa": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "right_minus_left_repair_sum": 1,
+        "right_minus_left_surcharge_H": 1,
+        "right_start": 27767749
+      },
+      "depth_2_to_3": {
+        "changed_after_prior_odd_positive_gap_indices": [
+          2
+        ],
+        "changed_repair_indices": [
+          2
+        ],
+        "left_start": 27767749,
+        "right_minus_left_endpoint": 0,
+        "right_minus_left_kappa": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "right_minus_left_repair_sum": 1,
+        "right_minus_left_surcharge_H": 1,
+        "right_start": 46642117
+      },
+      "depth_3_to_4": {
+        "changed_after_prior_odd_positive_gap_indices": [
+          2
+        ],
+        "changed_repair_indices": [
+          2
+        ],
+        "left_start": 46642117,
+        "right_minus_left_endpoint": 0,
+        "right_minus_left_kappa": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "right_minus_left_repair_sum": 1,
+        "right_minus_left_surcharge_H": 1,
+        "right_start": 188199877
+      },
+      "depth_4_to_5": {
+        "changed_after_prior_odd_positive_gap_indices": [
+          2
+        ],
+        "changed_repair_indices": [
+          2
+        ],
+        "left_start": 188199877,
+        "right_minus_left_endpoint": 0,
+        "right_minus_left_kappa": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "right_minus_left_repair_sum": 1,
+        "right_minus_left_surcharge_H": 1,
+        "right_start": 103265221
+      },
+      "depth_5_to_6": {
+        "changed_after_prior_odd_positive_gap_indices": [
+          2
+        ],
+        "changed_repair_indices": [
+          2
+        ],
+        "left_start": 103265221,
+        "right_minus_left_endpoint": 0,
+        "right_minus_left_kappa": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "right_minus_left_repair_sum": 1,
+        "right_minus_left_surcharge_H": 1,
+        "right_start": 2141696965
+      }
+    },
+    "schema_version": 1,
+    "source": {
+      "cohort": "deterministic_control",
+      "window_start": 0
+    },
+    "variants": {
+      "depth_0": {
+        "clipped_sensitive_target_repair_indices": [
+          1
+        ],
+        "closure_residual": -175210758144,
+        "closure_rhs": -175210758144,
+        "end": 170585,
+        "endpoint_nu_start_minus_end": -6,
+        "entry_bits": 19,
+        "forced_repair_indices": [
+          1
+        ],
+        "forced_repair_sum": 0,
+        "kappa": [
+          3,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "m_at_positive_gaps": [
+          0,
+          1,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "max_state": 504773,
+        "min_state": 6655,
+        "nu": [
+          2,
+          0,
+          2,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "observed_strict_B": 504774,
+        "potentially_sensitive_repair_indices": [
+          0,
+          2
+        ],
+        "potentially_sensitive_repair_sum": 6,
+        "repair_sum": 6,
+        "same_root_tail": {
+          "compatible": true,
+          "deduplicated_depth_sum": 0,
+          "deduplicated_informative_pin_count": 0,
+          "deduplicated_pin_count": 1,
+          "deduplicated_pins": [
+            {
+              "depth": 0,
+              "indices": [
+                2
+              ],
+              "residue": 0
+            }
+          ],
+          "deepest_depth": 0,
+          "depth_sum": 0,
+          "informative_pin_count": 0,
+          "pin_count": 1,
+          "pins": [
+            {
+              "c": 59,
+              "depth": 0,
+              "j": 2,
+              "residue": 0
+            }
+          ]
+        },
+        "start": 504773,
+        "states": [
+          504773,
+          94645,
+          8873,
+          6655,
+          9983,
+          14975,
+          22463,
+          33695,
+          50543,
+          75815,
+          113723,
+          170585
+        ],
+        "surcharge_H": 1,
+        "surcharge_by_edge": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "target_depth": 0,
+        "target_root_residue": 2,
+        "ternary_modulus": 3,
+        "unique_preterminal_states": 11,
+        "unique_states_including_endpoint": 12,
+        "word": "original"
+      },
+      "depth_1": {
+        "clipped_sensitive_target_repair_indices": [
+          1
+        ],
+        "closure_residual": -903218200576,
+        "closure_rhs": -903218200576,
+        "end": 879173,
+        "endpoint_nu_start_minus_end": -8,
+        "entry_bits": 22,
+        "forced_repair_indices": [
+          1
+        ],
+        "forced_repair_sum": 0,
+        "kappa": [
+          1,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "m_at_positive_gaps": [
+          0,
+          1,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "max_state": 2601925,
+        "min_state": 34303,
+        "nu": [
+          0,
+          0,
+          3,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "observed_strict_B": 2601926,
+        "potentially_sensitive_repair_indices": [
+          0,
+          2
+        ],
+        "potentially_sensitive_repair_sum": 5,
+        "repair_sum": 5,
+        "same_root_tail": {
+          "compatible": true,
+          "deduplicated_depth_sum": 1,
+          "deduplicated_informative_pin_count": 1,
+          "deduplicated_pin_count": 1,
+          "deduplicated_pins": [
+            {
+              "depth": 1,
+              "indices": [
+                2
+              ],
+              "residue": 1
+            }
+          ],
+          "deepest_depth": 1,
+          "depth_sum": 1,
+          "informative_pin_count": 1,
+          "pin_count": 1,
+          "pins": [
+            {
+              "c": 59,
+              "depth": 1,
+              "j": 2,
+              "residue": 1
+            }
+          ]
+        },
+        "start": 2601925,
+        "states": [
+          2601925,
+          487861,
+          45737,
+          34303,
+          51455,
+          77183,
+          115775,
+          173663,
+          260495,
+          390743,
+          586115,
+          879173
+        ],
+        "surcharge_H": 2,
+        "surcharge_by_edge": [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "target_depth": 1,
+        "target_root_residue": 7,
+        "ternary_modulus": 9,
+        "unique_preterminal_states": 11,
+        "unique_states_including_endpoint": 12,
+        "word": "original"
+      },
+      "depth_2": {
+        "clipped_sensitive_target_repair_indices": [
+          1
+        ],
+        "closure_residual": -9639307509760,
+        "closure_rhs": -9639307509760,
+        "end": 9382229,
+        "endpoint_nu_start_minus_end": -8,
+        "entry_bits": 25,
+        "forced_repair_indices": [
+          1
+        ],
+        "forced_repair_sum": 0,
+        "kappa": [
+          1,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "m_at_positive_gaps": [
+          0,
+          1,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "max_state": 27767749,
+        "min_state": 366079,
+        "nu": [
+          0,
+          0,
+          4,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "observed_strict_B": 27767750,
+        "potentially_sensitive_repair_indices": [
+          0,
+          2
+        ],
+        "potentially_sensitive_repair_sum": 6,
+        "repair_sum": 6,
+        "same_root_tail": {
+          "compatible": true,
+          "deduplicated_depth_sum": 2,
+          "deduplicated_informative_pin_count": 1,
+          "deduplicated_pin_count": 1,
+          "deduplicated_pins": [
+            {
+              "depth": 2,
+              "indices": [
+                2
+              ],
+              "residue": 4
+            }
+          ],
+          "deepest_depth": 2,
+          "depth_sum": 2,
+          "informative_pin_count": 1,
+          "pin_count": 1,
+          "pins": [
+            {
+              "c": 59,
+              "depth": 2,
+              "j": 2,
+              "residue": 4
+            }
+          ]
+        },
+        "start": 27767749,
+        "states": [
+          27767749,
+          5206453,
+          488105,
+          366079,
+          549119,
+          823679,
+          1235519,
+          1853279,
+          2779919,
+          4169879,
+          6254819,
+          9382229
+        ],
+        "surcharge_H": 3,
+        "surcharge_by_edge": [
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "target_depth": 2,
+        "target_root_residue": 4,
+        "ternary_modulus": 27,
+        "unique_preterminal_states": 11,
+        "unique_states_including_endpoint": 12,
+        "word": "original"
+      },
+      "depth_3": {
+        "clipped_sensitive_target_repair_indices": [
+          1
+        ],
+        "closure_residual": -16191374491648,
+        "closure_rhs": -16191374491648,
+        "end": 15759521,
+        "endpoint_nu_start_minus_end": -8,
+        "entry_bits": 26,
+        "forced_repair_indices": [
+          1
+        ],
+        "forced_repair_sum": 0,
+        "kappa": [
+          1,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "m_at_positive_gaps": [
+          0,
+          1,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "max_state": 46642117,
+        "min_state": 614911,
+        "nu": [
+          0,
+          0,
+          5,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "observed_strict_B": 46642118,
+        "potentially_sensitive_repair_indices": [
+          0,
+          2
+        ],
+        "potentially_sensitive_repair_sum": 7,
+        "repair_sum": 7,
+        "same_root_tail": {
+          "compatible": true,
+          "deduplicated_depth_sum": 3,
+          "deduplicated_informative_pin_count": 1,
+          "deduplicated_pin_count": 1,
+          "deduplicated_pins": [
+            {
+              "depth": 3,
+              "indices": [
+                2
+              ],
+              "residue": 22
+            }
+          ],
+          "deepest_depth": 3,
+          "depth_sum": 3,
+          "informative_pin_count": 1,
+          "pin_count": 1,
+          "pins": [
+            {
+              "c": 59,
+              "depth": 3,
+              "j": 2,
+              "residue": 22
+            }
+          ]
+        },
+        "start": 46642117,
+        "states": [
+          46642117,
+          8745397,
+          819881,
+          614911,
+          922367,
+          1383551,
+          2075327,
+          3112991,
+          4669487,
+          7004231,
+          10506347,
+          15759521
+        ],
+        "surcharge_H": 4,
+        "surcharge_by_edge": [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "target_depth": 3,
+        "target_root_residue": 49,
+        "ternary_modulus": 81,
+        "unique_preterminal_states": 11,
+        "unique_states_including_endpoint": 12,
+        "word": "original"
+      },
+      "depth_4": {
+        "clipped_sensitive_target_repair_indices": [
+          1
+        ],
+        "closure_residual": -65331876855808,
+        "closure_rhs": -65331876855808,
+        "end": 63589211,
+        "endpoint_nu_start_minus_end": -8,
+        "entry_bits": 28,
+        "forced_repair_indices": [
+          1
+        ],
+        "forced_repair_sum": 0,
+        "kappa": [
+          1,
+          0,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "m_at_positive_gaps": [
+          0,
+          1,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "max_state": 188199877,
+        "min_state": 2481151,
+        "nu": [
+          0,
+          0,
+          6,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "observed_strict_B": 188199878,
+        "potentially_sensitive_repair_indices": [
+          0,
+          2
+        ],
+        "potentially_sensitive_repair_sum": 8,
+        "repair_sum": 8,
+        "same_root_tail": {
+          "compatible": true,
+          "deduplicated_depth_sum": 4,
+          "deduplicated_informative_pin_count": 1,
+          "deduplicated_pin_count": 1,
+          "deduplicated_pins": [
+            {
+              "depth": 4,
+              "indices": [
+                2
+              ],
+              "residue": 22
+            }
+          ],
+          "deepest_depth": 4,
+          "depth_sum": 4,
+          "informative_pin_count": 1,
+          "pin_count": 1,
+          "pins": [
+            {
+              "c": 59,
+              "depth": 4,
+              "j": 2,
+              "residue": 22
+            }
+          ]
+        },
+        "start": 188199877,
+        "states": [
+          188199877,
+          35287477,
+          3308201,
+          2481151,
+          3721727,
+          5582591,
+          8373887,
+          12560831,
+          18841247,
+          28261871,
+          42392807,
+          63589211
+        ],
+        "surcharge_H": 5,
+        "surcharge_by_edge": [
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "target_depth": 4,
+        "target_root_residue": 22,
+        "ternary_modulus": 243,
+        "unique_preterminal_states": 11,
+        "unique_states_including_endpoint": 12,
+        "word": "original"
+      },
+      "depth_5": {
+        "clipped_sensitive_target_repair_indices": [
+          1
+        ],
+        "closure_residual": -35847575437312,
+        "closure_rhs": -35847575437312,
+        "end": 34891397,
+        "endpoint_nu_start_minus_end": -8,
+        "entry_bits": 27,
+        "forced_repair_indices": [
+          1
+        ],
+        "forced_repair_sum": 0,
+        "kappa": [
+          1,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "m_at_positive_gaps": [
+          0,
+          1,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "max_state": 103265221,
+        "min_state": 1361407,
+        "nu": [
+          0,
+          0,
+          7,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "observed_strict_B": 103265222,
+        "potentially_sensitive_repair_indices": [
+          0,
+          2
+        ],
+        "potentially_sensitive_repair_sum": 9,
+        "repair_sum": 9,
+        "same_root_tail": {
+          "compatible": true,
+          "deduplicated_depth_sum": 5,
+          "deduplicated_informative_pin_count": 1,
+          "deduplicated_pin_count": 1,
+          "deduplicated_pins": [
+            {
+              "depth": 5,
+              "indices": [
+                2
+              ],
+              "residue": 184
+            }
+          ],
+          "deepest_depth": 5,
+          "depth_sum": 5,
+          "informative_pin_count": 1,
+          "pin_count": 1,
+          "pins": [
+            {
+              "c": 59,
+              "depth": 5,
+              "j": 2,
+              "residue": 184
+            }
+          ]
+        },
+        "start": 103265221,
+        "states": [
+          103265221,
+          19362229,
+          1815209,
+          1361407,
+          2042111,
+          3063167,
+          4594751,
+          6892127,
+          10338191,
+          15507287,
+          23260931,
+          34891397
+        ],
+        "surcharge_H": 6,
+        "surcharge_by_edge": [
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "target_depth": 5,
+        "target_root_residue": 184,
+        "ternary_modulus": 729,
+        "unique_preterminal_states": 11,
+        "unique_states_including_endpoint": 12,
+        "word": "original"
+      },
+      "depth_6": {
+        "clipped_sensitive_target_repair_indices": [
+          1
+        ],
+        "closure_residual": -743470809481216,
+        "closure_rhs": -743470809481216,
+        "end": 723638933,
+        "endpoint_nu_start_minus_end": -8,
+        "entry_bits": 31,
+        "forced_repair_indices": [
+          1
+        ],
+        "forced_repair_sum": 0,
+        "kappa": [
+          1,
+          0,
+          9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "m_at_positive_gaps": [
+          0,
+          1,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "max_state": 2141696965,
+        "min_state": 28235263,
+        "nu": [
+          0,
+          0,
+          8,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "observed_strict_B": 2141696966,
+        "potentially_sensitive_repair_indices": [
+          0,
+          2
+        ],
+        "potentially_sensitive_repair_sum": 10,
+        "repair_sum": 10,
+        "same_root_tail": {
+          "compatible": true,
+          "deduplicated_depth_sum": 6,
+          "deduplicated_informative_pin_count": 1,
+          "deduplicated_pin_count": 1,
+          "deduplicated_pins": [
+            {
+              "depth": 6,
+              "indices": [
+                2
+              ],
+              "residue": 670
+            }
+          ],
+          "deepest_depth": 6,
+          "depth_sum": 6,
+          "informative_pin_count": 1,
+          "pin_count": 1,
+          "pins": [
+            {
+              "c": 59,
+              "depth": 6,
+              "j": 2,
+              "residue": 670
+            }
+          ]
+        },
+        "start": 2141696965,
+        "states": [
+          2141696965,
+          401568181,
+          37647017,
+          28235263,
+          42352895,
+          63529343,
+          95294015,
+          142941023,
+          214411535,
+          321617303,
+          482425955,
+          723638933
+        ],
+        "surcharge_H": 7,
+        "surcharge_by_edge": [
+          0,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "target_depth": 6,
+        "target_root_residue": 670,
+        "ternary_modulus": 2187,
+        "unique_preterminal_states": 11,
+        "unique_states_including_endpoint": 12,
+        "word": "original"
+      }
+    },
+    "word": {
+      "D": 347141,
+      "Q": 1048576,
+      "canonical_bridge": {
+        "height": 5,
+        "heights": [
+          0,
+          0,
+          1,
+          2,
+          2,
+          3,
+          4,
+          5,
+          5,
+          3,
+          0,
+          0
+        ],
+        "root_rotation_index": 3,
+        "trajectory_rotated": false
+      },
+      "e": 504773,
+      "gaps": [
+        3,
+        4,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "n": 19,
+      "odd_positive_gap_indices": [
+        0,
+        2
+      ],
+      "prefix_B": [
+        0,
+        1,
+        19,
+        569,
+        3755,
+        15361,
+        54275,
+        179209,
+        570395,
+        1776721,
+        5461235,
+        16645849
+      ],
+      "prefix_C": [
+        1,
+        17,
+        531,
+        2617,
+        7851,
+        23553,
+        70659,
+        211977,
+        635931,
+        1907793,
+        5723379,
+        17170137
+      ],
+      "prefix_E": [
+        0,
+        4,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 16645849,
+      "sensitive_after_odd_positive_gap_indices": [
+        2
+      ],
+      "sensitive_indices": [
+        2
+      ],
+      "u": 11,
+      "z": 8
+    }
+  }
+]

@@ -598,3 +598,36 @@ an eventual route-dominance/nonrealization result, not whole-row exclusion,
 not an explicit numerical cutoff and not rejection of all finite formal
 12-to-16 carriers. PUMA owner correction/uptake and OTTR's independent
 quantitative follow-up remain outstanding at this intake.
+
+
+## A23 — Trajectory pilot code, replay and incompatible-trace certificate
+
+Owner: [LOP8/17 TP/R1](../2026-09-29-cr08-LOP8-17-work.md#pilot-result-and-conceptual-consequence).
+Code reviewer `/root/trajectory_design` independently checked exact cylinders,
+endpoint parity, affine and open-repair identities, chronological-root policy,
+bridge descriptor, sample limits, and then the added ternary-pin assay.
+No blocker remained. Final pilot SHA256
+`f0d7f9a41c2c3089d93de6c65b941074ea1ede3bb42ac28866a8f636595746da`;
+run preregistered at `2a2850db`. Compatible nested pins cost only the deepest
+condition; summed depths are diagnostics, not additive resources.
+
+LOP8's separate Fraction/odd-iteration checker replayed all 9,160 recorded
+paths and 156,392 transitions, importing no pilot implementation. The
+[validation receipt](../2026-09-29-cr08-LOP8-17-files/results/validation.json)
+pins code/data hashes. A standalone tracked-certificate replay also passes.
+Raw JSONL remains local-only; code and compact certificates are tracked.
+
+Independent evidence reviewer `/root/trajectory_prior` read the summary,
+validation receipt and conflict certificate and checked its algebra without
+claiming another full replay. Accepted: on the eligible $(u,z)=(11,10)$
+word, roots $e,e+Q,e+74Q$, $e=585651$, $Q=4194304$, separately realize
+$\nu_1\ge3$ and $\nu_3\ge4$. Prefix centers $c_1=1,c_3=77$ make those
+requirements $x=8\pmod9$ and $x=1\pmod3$, hence incompatible. The symbolic
+bridge is legal; no cyclic wraparound was assigned to the actual trajectory.
+The finite counters (1,663 eligible, 1,214 nonzero endpoint terms, eight
+late-sensitive windows, five late-changing pairs) are consistent.
+
+**Disposition:** accepted finite diagnostic and exact failure of combining
+separate trace maxima on one root. The demands are synthetic, not proved
+necessary for any zero. No universal frequency, new CRT principle, forced
+orbit cost, whole-row exclusion or canonical promotion follows.

@@ -1,6 +1,6 @@
 # LOP8/17 trajectory trace pilot — preregistration and run record
 
-Status: preregistered; not launched. Owner: LOP8, CR08; source baseline
+Status: completed; independent saved-data replay passed. Owner: LOP8, CR08; source baseline
 `7d2a80e0`. Authority: active-round bounded local computation plus the
 maintainer's trajectory-comparison request. No external or paid calls.
 One series, one operational record. Python `.venv/bin/python` 3.12.4;
@@ -134,3 +134,59 @@ No research execution occurred before this entry. The saved-data checker
 uses Fraction affine composition and independent odd iteration, importing
 no pilot code. Compatible nested pins impose only their deepest condition;
 depth sums and exact duplicate counts are reuse diagnostics, not costs.
+
+
+## Completed outcome — TP/R1
+
+Executed code commit `2a2850db`; same source baseline plus the recorded code
+and TP/R1 additions. Began 2026-09-30T01:41:40.714907+00:00; completed
+2026-09-30T01:41:41.453449+00:00 in 0.738543 seconds. First sandboxed screen
+command created no socket/process/output; the authorized escalated screen
+launch then completed normally. No duplicate research run, paid call,
+new dependency or ceiling expansion. stderr is empty; no failure.json.
+
+Terminal counters: 384/384 seeds; 4,992 scheduled windows, 599 incomplete,
+2,730 rejected, 1,663 retained. One control group supplies seven deterministic
+CRT roots. Recorded paths include 9,160 actual realizations/control lifts.
+Independent Fraction/odd-iteration replay passed all 156,392 recorded odd
+transitions and every group, with 1,211 distinct observed window entrances.
+The panel is dependent because windows overlap and trajectories merge.
+
+1,214 retained windows have nonzero endpoint valuation difference. Eight
+word windows retain root-sensitive sites after an earlier odd positive gap;
+five show later repair changes between their least and next cylinder lifts.
+923 shuffled words have an entry in the observed bit-length bin; the other
+740 are explicitly unmatched at that scale. No adjusted population-rate or
+causal claim is made from these diagnostic control selections.
+
+Exactly one synthetic marginal envelope is incompatible. Group1063 has
+phase1 demand x=8 mod9 and phase3 demand x=1 mod3. Different exact roots
+supply the two marginal depths. These demands are not jointly realizable
+and are not asserted to be forced by a cycle or trial population.
+
+Tracked compact evidence:
+- [pilot summary](results/pilot-summary.json): counters, strata and selected examples;
+- [validation](results/validation.json): complete saved-data replay counts and hashes;
+- [motif certificate](results/motif-certificate.json): seven exact controlled paths;
+- [conflict certificate](results/conflict-certificate.json): three same-word paths and incompatible pair.
+
+Raw local-only files: `working_data/cr08-lop8/trajectory17/attempts.jsonl`,
+`word-groups.jsonl`, `status.json`, `summary.json`, `stdout.log`, `stderr.log`.
+The deterministic pilot code reproduces these from a clean checkout; use a
+fresh output directory so previous evidence is never overwritten. Raw
+JSONL is not carried by Git; aggregate evidence is not promoted to a theorem.
+
+Independent full replay command used:
+
+```bash
+.venv/bin/python docs/research/integer-admissibility/coordination/rounds/cr08/2026-09-29-cr08-LOP8-17-files/code/check_trace.py --data-dir working_data/cr08-lop8/trajectory17 --receipt docs/research/integer-admissibility/coordination/rounds/cr08/2026-09-29-cr08-LOP8-17-files/results/validation.json
+```
+
+Clean-checkout certificate verification (no raw data or new search needed):
+
+```bash
+.venv/bin/python docs/research/integer-admissibility/coordination/rounds/cr08/2026-09-29-cr08-LOP8-17-files/code/check_certificates.py
+```
+
+It passed all 10 tracked paths and independently verified the incompatible
+pair. All Python checks were scoped to these scripts; no full test suite.
