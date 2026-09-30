@@ -4,7 +4,8 @@ Owner: LOP8; [contribution](../2026-09-29-cr08-LOP8-01-work.md).
 Created: 2026-09-29 08:33 -07:00. Status: shared analysis pool;
 local CLI launch maintainer-verified; latest dispatch disposition below;
 two CR08 Sol requests submitted: Sol01 rejected its effort value,
-Sol02 running at the latest recorded checkpoint below.
+Sol02 completed successfully; delivered audit awaits independent mathematical
+verification as recorded below.
 This is the single preregistration/manifest for the CR08 external-call series.
 
 ## Domain, evidence and routing
@@ -413,3 +414,26 @@ record raw/output hashes and provider usage/identity, and create an attributed
 compact receipt with independent review and scoped relay to ORCA/KITE.
 If failed/empty, preserve the failure without mathematical conclusions;
 allocate any next call explicitly. A response alone does not promote a claim.
+
+## Sol02 completed and preserved — intake 2026-09-29 17:01 -07:00
+
+The journal records HTTP 200 at `2026-09-29T23:32:29.859889+00:00`, followed
+by exit code 0 at `23:32:29.883314+00:00`; elapsed 313.857 seconds.
+Resolved model: `gpt-5.6-sol`; requested effort `xhigh`; finish reason `stop`.
+Provider request ID `req_3325eaa7516b4636b88a3a9deb4178e1`;
+response ID `chatcmpl-ETbWAuzvvru58UeIe6t8t7jxHjEpT`.
+Reported usage: 42,002 prompt tokens, 22,484 completion tokens (17,407
+reasoning), 64,486 total; zero cached-input tokens and 41,999 cache-write
+tokens reported. These are provider usage, not an independently verified bill.
+
+The nonempty output is preserved byte-for-byte as
+[sol02-return.md](../2026-09-29-cr08-LOP8-07-files/sol02-return.md),
+15,698 bytes, SHA256
+`cca237b7fa2ede30e9d12946fefdc7ca3db970a6486f8c9c658496749d471b0b`.
+The [compact A11 intake](../2026-09-29-cr08-LOP8-07-files/reviews.md#a11--sol02-audit-return-intake-independent-check-pending)
+attributes its findings and keeps independent mathematical verification pending.
+KITE7 receives that review assignment. Later ORCA claims were outside the input.
+
+No API process from this call remains pending. Accounting is unchanged:
+two Sol submissions (one rejected, one successful), zero Astra; **eight Sol
+and two Astra remain**. No additional call or automatic retry is selected.

@@ -234,3 +234,25 @@ Append corrections; retain earlier dispositions.
   treating the coarse O3/C11/C12 bound as a broad firing result. On resume,
   OTTR should compare the residual root restriction with CBR28 and retain
   an explicit uncovered branch if no strict gain follows.
+
+## A11 — Sol02 audit return: intake, independent check pending
+
+- Author: tool-free `gpt-5.6-sol`, effort `xhigh`; received
+  `2026-09-29T23:32:29Z`. [Exact returned artifact](sol02-return.md),
+  15,698 bytes, SHA256
+  `cca237b7fa2ede30e9d12946fefdc7ca3db970a6486f8c9c658496749d471b0b`.
+  Input and scope are A1's frozen O4–O8 audit; later ORCA claims were not sent.
+- **Delivery: successful; mathematical disposition: candidate review.**
+  LOP8 has read and preserved the return, not independently accepted every
+  derivation. The model supports O4/O6/O7/O8 within the bounded carrier,
+  flags O5's terminal first-edit proof citation and supplies a proposed direct
+  repair, and requests explicit bounded-multiplier scope for first-period
+  failure typing. KITE7 is assigned independent verification of these findings.
+- Reported limit: the supplied inequalities do not force positive nonempty
+  survivor occupancy or an upper failure budget. Its zero-survivor example
+  is a compatibility argument for these inequalities, not construction of an
+  integer zero. No whole-row exclusion or later-claim rejection follows.
+- Next: check the proposed endpoint repair and boundedness qualifications;
+  compare with existing KITE/A1–A10 reviews; relay exact owner corrections if
+  upheld. Additional support-capacity optimization needs a firing mechanism.
+  Accounting and provider usage remain in the single series manifest.
