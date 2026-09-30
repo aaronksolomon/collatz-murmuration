@@ -86,3 +86,70 @@ source obstruction is separately proved.
 Standard-library exact integers only. One row, one depth, at most 90,654
 edge-admitted profiles. Hard stop at 30 seconds in the mathematical loop.
 No widening or second row is authorized by this record.
+
+
+## Pre-execution prior correction to control 1
+
+Before using the registered (17,10), b=6 profile enumeration as evidence, apply
+canonical RR-R21.1:
+[
+E_L<S_+(I(L))<rac u3,2^{n-2}.
+]
+Hence
+[
+m_*=lfloor E_L/Dfloor
+<
+rac{17,2^{25}}{3cdot5{,}077{,}565}
+<38.
+]
+But the selected transition depth has (q=lfloor Q/Dfloor=422), so
+(Qle E_L) is impossible on every parent. Therefore control 1 is retired as
+**OLD_PRIOR_MASS_CEILING** without using its profile enumeration to support any
+claim. No generated-lattice conclusion is drawn from that row.
+
+## Follow-up preregistration — (56,33) exact tail completion
+
+Use only
+[
+(u,z,n,b)=(56,33,89,2),quad G=1,quad q=6,
+]
+the reviewed RR62/C24 signature (P_2), even (b), (x_0equiv1pmod3),
+and the (R=2) forced sources
+[
+P={2},qquad N={7,8}.
+]
+
+Start from the saved D7 parent in
+`LYNX8/02`, but apply the reviewed RR62 (P_2) projection first:
+set the exact forced low-boundary prefix
+[
+L_2=L_3=1,quad L_4=2,quad L_5=U_5=2.
+]
+Keep coordinates (0,ldots,47) fixed after that correction. Re-enumerate only
+the tail (L_{48},ldots,L_{55}), with
+[
+0le L_tle3,
+]
+subject to bridge legality and (L_{56}=0). This is at most (4^8=65{,}536)
+raw assignments and substantially fewer legal completions.
+
+For each tail completion require, on the same full parent:
+
+1. reviewed RR61 scalar branch (m_*=8, A=2);
+2. reviewed RR62 parent projection (P_2), checked by normalized parent mass
+   modulo32;
+3. exact decoding of all three unique filter masses
+   (2D+Q, 7D-Q, 8D-Q).
+
+The exact decoder uses RR-R14's column expansion with backward ternary pruning
+and child legality. If all three masses decode, close their full union/
+intersection lattice and test every generated nonempty proper filter modulo D,
+including the two C7 cross-sign pair conditions and OAC-R13 incomparability of
+the two minus filters.
+
+Stop at the first **SURVIVING_GENERATED_LATTICE** or **GENERATED_NEUTRAL**
+certificate; otherwise report exhaustive **TAIL_FAMILY_INDIVIDUAL_REJECTION**.
+
+Limits: one fixed prefix, eight tail coordinates, height cap three, standard
+library exact integers, 20-second loop cap. No widening, second prefix, R=4
+search or other RR62 signature is authorized by this record.
