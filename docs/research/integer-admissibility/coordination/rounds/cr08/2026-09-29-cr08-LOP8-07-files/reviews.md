@@ -1012,3 +1012,30 @@ but deleted by the corrected count; no such witness is supplied.
   `40899dd59ff861431acb0e7d6b65823c77d527f0`, and L23-C7 compact at
   `54806d04b90b0eae91b6c2a9996fa30317759312`. Reviewer
   `/root/ravn_outlook` had no derivation role in this result.
+
+
+## A34 — Ternary residual cases and LYNX certificate replay
+
+- `/root/trace_experiment_design` accepts TIGR C24/C25 at blob
+  `ea10020733d458cefb2f6115be269c3c113f8b5b`, with RR source
+  `e2bf13deaa2dd8d2abeec85ceda982d0925b8e1b` and unchanged OAC source.
+  The plus/minus return inventories independently force R=2,4. All five
+  mod24 cases check, including exclusion when the only omitted return
+  residue would be zero. The common root is a ternary unit, so its forbidden
+  return class is nonzero. C25's six cross pairs and three balanced 2x2
+  tests, and its required incomparabilities, are correct.
+- The return-unit fact is explicit in RR-R58/R60 proofs; the cited RR-R59
+  proof is not its source. Owner citation repair requested. Ternary return
+  conditions apply to actual returns with one root residue; literal mass
+  filters alone do not realize them. Seam-permitted comparability does not
+  establish a realizing pair. These claims are reviewed but not separately
+  promoted by this receipt.
+- LOP8 independently replayed LYNX checker blob
+  `17f74013d16d1af69eb9494f4d49cf4fac4ae654` and checked all23 mapped
+  numeric/certificate fields against saved blob
+  `a43c0a970e50ba711a0c9a93e4cdfbeb80e7e6fa`. The JSON schema and big-integer
+  presentation differ, but the mathematics agrees. The (56,33) parent passes
+  its recorded scalar/R29 context and fails all three forced literal masses
+  by canonical last-edit ternary arithmetic. **OLD_PRIOR_SOURCE_REJECTION**
+  is reproduced; C7 was never reached. No new search, general Arm-B exclusion
+  or independently certified full-prior nonvacuity follows from this replay.
