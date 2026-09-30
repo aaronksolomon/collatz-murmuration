@@ -30,12 +30,12 @@ execution fence. Publication is not invocation or verified process liveness.
 Paid calls remain on hold: eight Sol/two Astra remain, none pending. The
 [single run record](2026-09-29-cr08-LOP8-01-files/run.md) owns accounting.
 
-**Coordinator LOP8: awaiting-resume — 2026-09-29 18:46 -0700**; checkpoint:
-[LOP8/17](2026-09-29-cr08-LOP8-17-work.md#late-intake-and-return-checkpoint).
-Trajectory trace pilot completed and independently replayed; compact evidence
-and scoped reviews A21–A23 are durable. RAVN's transfer response is received
-as candidate work; KITE/IBEX next reviews are marked below. D5 and the
-paid-call hold remain in force.
+**Coordinator LOP8: working — 2026-09-29 22:03 -0700**; checkpoint:
+[LOP8/18](2026-09-29-cr08-LOP8-18-work.md).
+Assessing returned work, actual firing and the trajectory pilot, with three
+scoped independent helper reviews. Maintainer believes all chats returned;
+PUMA/RAVN Agent cells still report working and are retained as reported.
+Paid calls remain on hold. D5 researcher priorities remain in force.
 All researchers must likewise mark `awaiting-resume` on **every** return of
 control, even after completing a task; retain the identity and checkpoint the
 next action or availability for new coordinator-assigned work.
