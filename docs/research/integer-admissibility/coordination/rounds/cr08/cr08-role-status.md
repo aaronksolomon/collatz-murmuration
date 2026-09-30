@@ -30,14 +30,12 @@ execution fence. Publication is not invocation or verified process liveness.
 Paid calls remain on hold: eight Sol/two Astra remain, none pending. The
 [single run record](2026-09-29-cr08-LOP8-01-files/run.md) owns accounting.
 
-**Coordinator LOP8: awaiting-resume — 2026-09-29 22:09 -0700**; checkpoint:
-[LOP8/18](2026-09-29-cr08-LOP8-18-work.md#return-checkpoint).
-Return synthesis and independent A24–A26 reviews completed. No verified
-near-breakthrough or new whole-row exclusion; endpoint correction and
-strongest-prior downgrades are routed to owners. Focus further work on
-forced joint constraints or demonstrated finite strictness; ORCA/WOLF
-remain broad explorers. PUMA/RAVN Agent states remain as reported.
-Paid calls remain on hold; no new computation ran in this block.
+**Coordinator LOP8: working — 2026-09-30 07:05 -0700**; checkpoint:
+[LOP8/19](2026-09-30-cr08-LOP8-19-work.md).
+Assessing the maintainer's pattern-diversity/arithmetic-trace priority,
+neutral-filter status and bounded experiment designs. Two read-only helpers
+are active; no animal chat is invoked by this update. No research run or paid
+call launched; paid calls remain on hold.
 All researchers must likewise mark `awaiting-resume` on **every** return of
 control, even after completing a task; retain the identity and checkpoint the
 next action or availability for new coordinator-assigned work.
