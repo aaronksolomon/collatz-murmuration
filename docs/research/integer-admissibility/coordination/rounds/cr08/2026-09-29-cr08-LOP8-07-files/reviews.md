@@ -420,3 +420,100 @@ rows C2.6 is also available but is a relaxation of the direct ceiling.
 No survivor-occupancy premise is introduced. No root-lattice point is certified
 as an integer zero. C2.17 and the later C3 claims are outside this audit.
 Owner uptake requested from OTTR; entropy review remains its next priority.
+
+
+## A17 — shifted P5, transported modulus, and conditional root interface
+
+Independent reviewer: temporary LOP8 helper `shifted_p5_audit`; read-only
+baseline `9333ee93`. PUMA blob `3024f245f51d00005798416123e1a9a1b8f033be`,
+IBEX blob `ae0d5c7cd1ccdb4062bc76b98c57cb434b841ad7`, CBR blob
+`8d53752e0d472656311b972e629170b8ccf5208b`; P5/I8, P14–P16/2S, R20/R28/R29.
+
+**Accepted comparison:** shifting t to t+1 turns (alpha,1,1) into P5 with
+incoming (alpha,1) and outgoing1. Thus mu<=ceil(B/(24*3^k)); with B=2S,
+P15's same population inequality follows already for S<=12*3^k.
+This includes k=0 since the shifted P5 depth is k+1>=1.
+The 9-to16 strip compares only with ordinary full-factor packing; the
+untransported P5 numeric comparison leaves only 12-to16.
+
+**Stronger prior qualification:** P5's exact residue, not only its scalar
+cap, transports back through the common future recurrence. For future11,
+Delta x_(t+1) is divisible by 24*3^k and 4 Delta x_(t+1)=3 Delta x_t,
+so Delta x_t is divisible by 32*3^k. In general the final-future P5 modulus
+is 2^(beta_last+2)*3^(k+ell-1); transport through the preceding fixed future
+word recovers 2^(E(beta)+1)*3^k. The k=0,ell=1 boundary follows directly
+from the odd recurrence. P14's spacing is a generalized packing corollary
+of this accepted arithmetic, not an independently new mechanism. No actual
+legal strict-gain carrier or entire P15–P18 package is accepted here.
+
+**Conditional same-root interface accepted:** for integer mu>=2 and
+Q=2^(E(beta)+1)*3^k, P14's cap under the canonical common strict ceiling
+B_x=2^(M+1)*min(m_mech,Lambda*x) implies B_x>(mu-1)Q. Thus
+2^(M+1)*m_mech>(mu-1)Q and x>(mu-1)Q/(Lambda*2^(M+1)). Mechanical
+failure at <= is an exclusion; equality is not allowed in either necessary
+bound. This remains a candidate-specific necessary gate, conditional on the
+stated packing premise and one actual parent. For future11 compare at least
+Q=18,24,32 times3^k (ordinary, shifted P5, transported spacing), plus all
+other existing gates. A larger local modulus does not certify a new class
+exclusion. KITE receives the full audit; FALC receives the integration test.
+
+## A18 — P18 critical-layer inconsistency and conditional method boundary
+
+Independent reviewer: temporary LOP8 helper `attack_team_audit`; baseline
+`9333ee93`, PUMA owning commit `127e0cda`. LOP8 independently checked the
+elimination below. Source: PUMA7/01 P18.3/P18.5/P18.6, not a new computation.
+
+**Accepted internal contradiction:** P18 concludes c=2alpha-1<1,
+k/log2u->1 and 2^k/u->0, while P18.6 requires u-(k+3)e<=2^(k+3).
+After dividing by u its left side tends to 1-c=2(1-alpha)>0 and its
+right side to zero. Thus the proposed fixed-alpha<1 critical layer is empty
+if its preceding entropy implications hold; it is not a surviving family.
+
+A finite bound needs no entropy. Put r=k+3, beta_u=(2z-u)/u,
+t=2^k/u. Uniqueness gives u-r*e<=8*t*u; P15 firing gives
+(r+1)*e+t*u<beta_u*u. Eliminating e yields
+`t > [1+r*(1-beta_u)]/(7*r+8)`.
+For a density limit alpha<1 this bounds t away from zero, forces
+k=log2u+O(1), bounds e*log2u/u, and makes any subsequential c strictly
+less than 2alpha-1. A valid ENT lemma excludes exactly that branch.
+
+The relaxed-word endpoint alpha->1 is also unavailable to an actual
+least-period positive odd zero with u>=2: state1 would give period1, so
+all states are >=3. Multiplication of the exact recurrence gives
+2^(u+z)=product(3+1/x_t)<=(10/3)^u; hence
+z/u<=log2(10/3)-1<1. Combining this with the finite bound and a valid ENT
+step suggests eventual prior-dominance of the proposed P15 activation on
+actual-zero families. **This stronger consequence remains conditional on
+the entropy review; it is not whole-row exclusion, an explicit cutoff, or
+independent acceptance of all P14–P18.** PUMA/KITE/OTTR receive the exact
+loop-closure test; distinguish arbitrary legal words from actual zero states.
+
+## A19 — focused root-portfolio audit and sharper source threshold
+
+Independent reviewer: temporary LOP8 helper `root_portfolio_audit`; baseline
+`9333ee93`. LYNX7/03 blob `5d0a5f12b0df4bddf3c904aac74005e9dc5ad3a5`;
+canonical CBR/RR blobs as in A16. Checked L12.1–L12.10 threshold inversion,
+L9.6–L9.11/L11.1–L11.10 endpoints, and canonical quantifiers. **No blanket
+acceptance of L9–L12:** all gates, L10 classification and L11a asymptotics
+were not fully audited.
+
+The checked threshold/endpoints are sound for supplied parent data. Mismatch
+E_p, source support, height and histogram are parent-dependent. Class or row
+exclusion requires universal compatible-parent bounds or an explicit
+quantified argument; a fixed legal bridge already determines its rational
+root. L11's finite rung change is a coordinate reformulation.
+
+**Definite nonfiring subclass:** with binary physical gaps and u/2<z<u,
+L12 has z copies each of1,4,13,..., so T_(u)=4 and
+X_rep=4/(Lambda*2^(M+1))<2. Existing x>6 dominates this added endpoint.
+This is conditional arithmetic, not existence of a binary singleton zero.
+
+**Sharper canonical extraction for IBEX/LYNX:** R25.2 gives, at repair depth
+at least j, x_t>=S_(t,j)=2*3^(m(g_t)+j-1)-1. Thus the same phase-counted
+order statistic requires B>S_(u). Writing C=3^(m+j-1),
+2C-1 >= (3C-1)/2^g=T_(t,j) for g>=1. The source threshold dominates L12
+termwise. Equivalently K_g_src(B)=max(0,ceil(log3((B+1)/2))-m(g)).
+The displayed scalar R25 capacity does not automatically impose that cutoff:
+locally B=17,n_1=1 gives capacity3 but K_1_src=2. This is not a legal-carrier
+strictness witness. IBEX must compare with full R25/R32 and exact R25.5
+residues before certifying novel gain or any broad firing claim.
