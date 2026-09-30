@@ -831,3 +831,46 @@ but deleted by the corrected count; no such witness is supplied.
   prepared slots plus three retained identities do not certify ten running
   processes. No new paid allocation, experiment execution, canonical promotion
   or strategy-file rewrite is authorized or claimed by this review.
+
+
+## A30 — LOP8 additions, neutral-move review and D7 continuation tasks
+
+- [LOP8/22](../2026-09-30-cr08-LOP8-22-work.md) records scoped intake from
+  `45ee7200` through `98c798b7`, with later publication reconciliation through
+  `6723cac8`. It pins the exact RR/OAC/SDP and peer source blobs. Review helper
+  `/root/trace_experiment_design` independently checked LOP8's mathematical
+  additions; it acquires no animal identity. No research computation occurred.
+- **L22-C1 accepted:** draft `a5c9443125343be69f28c7477364a5b5416c9004`.
+  Every missing multiplier between the last plus and first minus survivor is
+  in the same cylinder's global complement; those slots are disjoint across
+  cylinders. The exact scalar cycle interval/count and necessary mass strip
+  follow from RR-R31.2. They are existing arithmetic consequences, not a newly
+  firing class. TIGR-C6.5 independently records the same source interval.
+- **L22-C2 accepted:** same draft. Equal-height prefixes and integral canonical
+  root difference make the phase difference dyadic-rational and simultaneously
+  odd-denominator rational, hence integral. Common-block length needs no
+  log-denominator allowance. Individual-profile zero-gap runs retain that
+  allowance; no sharper rank recurrence is yet claimed.
+- **L22-C3 accepted:** draft `82a66bb914e863500096dc8df2a1633006d515bb`.
+  Forward distance to a maximum of the mean-centered cyclic gap walk bounds
+  the critical first-passage time. PUMA's late set lies in at most k+1 phases;
+  at least u-k-1 phases meet the combined-length condition. This supplies a
+  global population bound, not per-factor occupancy, trie capacity or exclusion.
+- **TIGR-C1/C3:** LOP8 directly checked the canonical proofs and accepts the
+  stated conditional counting and rational-denominator carry-rank extensions.
+  C1 agrees with KITE7/06 G; R=0 requires separate nonfiring handling. C3
+  retains comparability, nonzero exact carry and its h/denominator hypotheses.
+  Later C4–C8 remain candidates outside this acceptance.
+- **FALC F1/F2 accepted with explanatory corrections:** independent helper
+  reviewed blob `c24e69443e980eddb37ef53bb505470eadf76b91` against GES blob
+  `eef48d6d5f3ccf8a2d609fd66b417a17da36a375`, on the eligible coprime domain.
+  The equal-root landing contradiction and reverse-lobe inequality are sound.
+  Exclusion requires eliminating both the one-signed and nonneutral-crossing
+  alternatives. A kD upper bound must be strict to conclude overshoot at most
+  k-1. FALC owns corrections; no LOP8 scientific edit to its work is made.
+- The continuation tasks preserve both broad explorers and give returned agents
+  complementary first-passage/capacity, neutral-reuse, and carrier-applicability
+  targets. KITE-H's baseline-data versus replay-evidence distinction remains
+  mandatory. LYNX's earlier repayment carrier was empty on its hand-check
+  family, not proved empty for every parent. No E3 experiment is launched by
+  publication; no canonical claim promotion or external model call occurs.
