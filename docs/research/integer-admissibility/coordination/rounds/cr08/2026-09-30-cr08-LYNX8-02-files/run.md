@@ -71,3 +71,26 @@ Use backward dynamic search in the legal height variables with exact ternary suf
 Stop at the first surviving triple. If no triple exists, call joint incompatibility only when every individual choice was exhaustively enumerated below the cap; otherwise INDETERMINATE.
 
 **Limits:** standard-library exact integers only; no external services, random sampling, paid calls, or rows beyond u=64. This is a one-branch carrier feasibility assay, not E3.
+
+
+## r3 outcome — smallest reviewed RR-R61 branch
+
+Reviewed L23-C5/RR-R61 confirms the saturated source pattern. The r3 preregistration restricted execution to b=2, q_*=6, u<=64, R=2.
+
+Exactly one row in that range has q_*=6: (u,z)=(56,33). The deterministic beam found a scalar-compatible parent with seam h=3, m_*=8, R=2, A=2, and passing CBR-R29.
+
+The three forced individual source tests terminate with zero literal filters:
+```
+plus source 2:  0
+minus source 7: 0
+minus source 8: 0
+```
+The checker proves this directly from RR-R14 terminal ternary arithmetic, so no conclusion depends on DFS exhaustion. Because an individual forced source already fails, the protocol stops before joint C7 enumeration.
+
+Outcome: OLD_PRIOR_SOURCE_REJECTION for this one frozen family.
+
+Artifacts:
+- [rr61-r2-old-prior-rejection.json](rr61-r2-old-prior-rejection.json)
+- [code/check_rr61_r2_rejection.py](code/check_rr61_r2_rejection.py)
+
+No broader R=2 search, R=4 search, E3 census, paid call, or external worker was run after this result.
