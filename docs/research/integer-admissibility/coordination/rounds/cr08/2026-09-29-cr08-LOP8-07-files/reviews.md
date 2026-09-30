@@ -631,3 +631,89 @@ late-sensitive windows, five late-changing pairs) are consistent.
 separate trace maxima on one root. The demands are synthetic, not proved
 necessary for any zero. No universal frequency, new CRT principle, forced
 orbit cost, whole-row exclusion or canonical promotion follows.
+
+
+## A24 — RAVN first-gap transfer tree: correct classification, prior-dominated gates
+
+Independent read-only reviewer `/root/ravn_outlook`; source RAVN7/06 blob
+`4db130b4a900dfa2015fb9b6e27b6ccb95d7d6e8`, LYNX7/02 blob
+`2d67d465ef110a24a5e74deef38cf7931700112c`, canonical CBR-Z.7.
+LOP8 checked the state-envelope and DS1 source formulas directly. No new run.
+
+DS16b and DS19.2–8 accepted conditionally on the inherited top-singleton
+head: gap2 forces parent extension001 and the mod8 root-index class; the
+first-gap trial classification is correct. DS18 rejects a specified arm,
+not every outcome. DS19.10 is a conditional sieve with no supplied firing
+legal row/head or named-family coverage. Cap failure is allowed by the
+zero-survivor carrier; only an impossible state/root condition deletes it.
+
+Each parity row of DS19 permits all g=0,1,2; their disjoint cylinders have
+densities 1/2,1/4,1/8. Their union is precisely the already legal g<=2
+condition at height1. The adverse leaf's mod8 refinement cannot be retained
+when the other outcomes are restored. At a fixed root, DS1's cap residue
+r_cap<=x_t implies X_cap<=x_t/(2^(L_t+1) Lambda): any cap-floor rejection is
+already detected by the exact-state CBR-Z.7 check. No new invariant follows.
+
+DS11's open integer pulse 19+32r ->29+48r ->11+18r (gaps0,2) is correct;
+its repair depth 1+v3(5+8r) is unbounded locally. This is a concrete reason
+that global continuation, closure or scale is still required. Next: supply
+an actual prior-passing class that is eliminated, or a forced joint condition
+beyond the parent's own parity transcript and state envelope. Merely
+extending the case tree does not answer that discriminator.
+
+## A25 — LYNX sparse-gap bounds: sound, asymptotic gain already in R29
+
+Independent read-only reviewer `/root/lynx_outlook`; LYNX7/04 blob
+`d77a71c0bdee365938245cfa6ced6987bec7d654`, CBR blob
+`8d53752e0d472656311b972e629170b8ccf5208b`, cycle-bounds blob
+`eb79bac106bfe8941d964d0c83a40de95b1a5655`. LOP8 checked R22/R29 directly.
+No numerical run. L14 and L16–L18 accepted as corollaries, including the
+phase-height threshold, mechanical ceiling, CC-R11 constants and strict
+endpoints. Their claimed asymptotic novelty needs correction.
+
+Put r=#positive gaps, J=ceil(u/r). The number N_k of all-zero length-k
+cyclic factors is sum_i(max(ell_i-k+1,0))>=u-rk. For J>=3, k=J-2 repeats
+at least twice, so R29 requires 3^(J-2)<2^M m_mech. With the same CC-R11
+bound this already excludes the entire L17 asymptotic class
+M<=alpha log2u, J>=c log3u, c>alpha+14.3. R22's z<=r(M+1) also already
+supplies the headline order-scale support bound, and is stronger for
+M=o(log u).
+
+If N_(J-1)>=2 (automatically u-r(J-1)>=2), R29's strict
+3^(J-1)<2^M m_mech is stronger than L16's
+3^(J-1)-1/2<2^M m_mech. Possible finite gain remains on the exactly-one
+occurrence boundary. For J>=3 the weaker repeated J-2 comparison leaves
+only a factor-three state-scale edge; do not extend that comparison to k=0
+when J=2. No supplied full-prior-passing parent is newly excluded here.
+Keep L14's phase-dependent statistic as a finite discriminator; require
+actual same-parent strictness before optimizing its presentation.
+
+## A26 — Exact offset review: endpoint correction and finite scope
+
+Independent read-only reviewer `/root/offset_outlook`; FALC7/02 blob
+`f58b0055395dc8530aad868df1fb9297686427a5`, OTTR7/04 blob
+`8e84ea5f51ea0c964ba0709b9538d5f820158556`, KITE7/04 blob
+`ad39d74bd94b18bf01f011ac611221f6f0944f98`. No new computation.
+
+F4's exact offset threshold B_x>c+(mu-1)Q is accepted; scalar A17 remains
+transported P5. F5 incoming binary-residue injectivity, modulus, clean-demand
+count and direct high-offset strip argument are accepted. **F5.3 requires a
+mathematical correction for real strict B:** the exact count is
+max(0,ceil((B-c)/Q)), not max(0,1+floor((B-1-c)/Q)). For k=1, incoming0,
+c=65,Q=96,B=161.5, both65 and161 qualify but the displayed formula counts1.
+Its current floor form is restricted to integral B. F5.5 and F5.13–14
+survive the direct strict-slot proof; general F5.4/F5.7/F5.8 use the corrected
+count. Owner correction is required; LOP8 does not edit scientific claims.
+
+OTTR T2's constants are independently checked conditional on reviewed ENT.1,
+actual-state floor x_t>=5, depth k+3 uniqueness and its firing inequality:
+k<=596,u<2^600 and at most two candidate depths per row. This bounds a
+method-separation regime, not possible cycle lengths. T3's removal of the
+all-one class's forbidden state1 under B<=Q is accepted as a one-slot gain.
+
+The corrected F5 capacity is >=2^k throughout 16*3^k<S<27*3^k, while R29
+still supplies depth k+3 uniqueness. Any aggregate F5 firing therefore
+implies the same T2/R14 firing premise and inherits its finite/nonrealization
+restriction. The high-offset strip does not reopen an asymptotic route.
+Next: one legal parent/root candidate passing the complete existing gates
+but deleted by the corrected count; no such witness is supplied.
