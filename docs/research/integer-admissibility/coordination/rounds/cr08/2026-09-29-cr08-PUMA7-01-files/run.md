@@ -350,3 +350,52 @@ discriminator.
 
 Checker:
 [p15_low_excess_search.py](code/p15_low_excess_search.py).
+
+
+## Planned P14 binary high-weight future-block census — 2026-09-29 19:05 -07:00
+
+Purpose: test broader P14 future-block selections for a legal same-bridge
+strictness witness after the $\ell=2$, $\beta=11$ searches failed.
+
+Domain:
+- eligible coprime rows, binary physical-gap bridges, nonmechanical;
+- $u\le22$;
+- future lengths $\ell=2,\ldots,6$;
+- for each $\ell$, select future binary blocks of Hamming weight
+  ```math
+  w\ge m_\ell
+  :=
+  \left\lfloor\ell\log_2(3/2)\right\rfloor+1.
+  ```
+  Let
+  ```math
+  A_\ell=\sum_{j=m_\ell}^{\ell}\binom{\ell}{j}
+  ```
+  be their number of possible future types.
+
+For a past length $k\ge0$, P14 makes every selected $(\alpha,\beta)$ class
+multiplicity one under the common threshold
+```math
+S=2^Mm_{\rm mech}
+\le2^{\ell+m_\ell}3^k.
+```
+Thus the actual selected future-block population $N_{\ell}$ must satisfy
+```math
+N_\ell\le A_\ell2^k.
+```
+Seek legal bridges violating this population bound in the strict arithmetic
+strip
+```math
+3^\ell3^k<S\le2^{\ell+m_\ell}3^k.
+```
+
+Because $2^{\ell+m_\ell}<3^{\ell+1}$ for these $\ell$, the first CBR-R29
+forced uniqueness depth in the strip is $r=k+\ell+1$. Require the **actual**
+condition
+```math
+p_{\mathbf g}(r)=u
+```
+so a hit is a same-bridge separation over the full R29 factor requirement.
+
+No $D\mid\rho(w)$ or CBR-R20 root-band condition is imposed. Bounded
+standard-library Python, exact row/state arithmetic, stop at first hit.
