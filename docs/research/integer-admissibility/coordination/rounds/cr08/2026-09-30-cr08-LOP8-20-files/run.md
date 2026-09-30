@@ -146,3 +146,22 @@ Review fixes may rerun only saved-data checks, not silently rerun research.
 
 Pending final code, independent protocol/code review, scoped lint/syntax checks
 and publication of the preregistration. No E1 results yet.
+
+### Ready-to-launch receipt — 2026-09-30 07:33 -0700
+
+Preregistration published at `72c5c633`. Independent helper
+`/root/neutral_status` accepts E1/R0 and has reviewed the full generator:
+selection, phase, Euler reconstruction, exact roots, rational/integer traces,
+controls and certificate priority. LOP8 separately read the implementation.
+The generator author is `/root/trace_experiment_design`; it has not run the
+experiment. Generator SHA256:
+`98d051b1e7c3de9ad4096f151a9ee6e2034827127af149ab76f23a6a2f1e1f00`.
+Independent checker SHA256:
+`bb39433356a2ff55c7db26b56318a79a273cd2c5419e70d18aa30a7fae10c5bd`.
+Scoped explicit-file Ruff checks, formatting and syntax checks pass; launcher
+zsh syntax passes. No numerical research has occurred before this receipt.
+
+Memory is enforced with a 512-MiB RLIMIT_DATA soft limit and observed-RSS
+checks; the deadline/heartbeat check runs during Euler enumeration. The
+launcher creates only the output directory/logs; the generator refuses prior
+generated output files. Standalone checker mode requires no ignored input.
