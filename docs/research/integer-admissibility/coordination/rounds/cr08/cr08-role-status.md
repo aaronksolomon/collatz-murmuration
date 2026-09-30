@@ -25,19 +25,19 @@ another generic packing census. D5 owner corrections remain due; new priorities
 do not upgrade superseded or unreviewed claims. The [D5 record](2026-09-29-cr08-LOP8-18-work.md)
 preserves the previous assessment and A24–A26 dispositions.
 
-E1 (matched ordering/trace pilot) is the first proposed experiment; E2 tests
-broader neutral moves; E3 waits for a licensed forcing map. These are designs,
-not running jobs. Each execution requires its owned run record and stated
-bounded limits. No animal chat is launched by assignment publication.
+E1 (matched ordering/trace pilot) is authorized for LOP8 execution in
+[LOP8/20](2026-09-30-cr08-LOP8-20-work.md). E2 remains a broader-neutral-move
+proposal; E3 waits for a licensed forcing map. Execution follows the owned
+run record and limits. No animal chat is launched by assignment publication.
 Paid calls remain on hold: eight Sol/two Astra remain, none pending. The
 [single paid-call record](2026-09-29-cr08-LOP8-01-files/run.md) owns accounting.
 
-**Coordinator LOP8: awaiting-resume — 2026-09-30 07:12 -0700**; checkpoint:
-[LOP8/19](2026-09-30-cr08-LOP8-19-work.md#return-checkpoint).
-D6 assessment and independently reviewed experiment designs complete. Neutral
-filter algebra is retained; its missing forcing and wider-move boundary are
-explicit. Next: E1 protocol/owner uptake and theory of forced joint traces or
-useful broader neutral replacements. No research run or paid call launched.
+**Coordinator LOP8: working — 2026-09-30 07:26 -0700**; checkpoint:
+[LOP8/20](2026-09-30-cr08-LOP8-20-work.md).
+Maintainer authorizes E1 execution before deciding the next round and team.
+Protocol E1/R0 is preregistered; bounded generator and independent checker
+are being prepared. Baselines count inside the 1,024-path cap. No paid calls;
+new-round launch and fresh-versus-continuing staffing remain deferred.
 All researchers must likewise mark `awaiting-resume` on **every** return of
 control, even after completing a task; retain the identity and checkpoint the
 next action or availability for new coordinator-assigned work.
