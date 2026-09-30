@@ -89,3 +89,30 @@ For each candidate evaluate on the same fixed (L): CBR-R20 original and dense-su
 Stop at the first surviving (x) and print gate margins sufficient to hand-check it. Raw repayment integrality and the exact closing identity remain omitted outward relaxations; no RR survivor/incidence theorem or new forcing demand is added.
 
 **Limits:** one row, one bridge, 12 entrances, (k,p<u=5), (0le Hle M=1), exact Fraction/integer arithmetic. One local Python process; no installation, network, paid call, or external worker. Outcome is only R0 baseline nonvacuity or exact prior failure; E3 remains unlaunched.
+
+
+## Outcome 2 — R0 outer baseline is nonempty
+
+Executed the follow-up exactly within the preregistered domain. Checker SHA-256:
+`f9e10ef83e0a7c0404b65424f627d2571fe0a498a14ab3852873d671d3944e34`.
+Compact certificate: [r0-certificate.json](2026-09-30-cr08-LYNX8-01-files/r0-certificate.json).
+
+Ascending odd entrances: (x=1) fails R20/O1, R25, R32 and P5; (x=3) fails R25 and R32; (x=5) is the first survivor and passes every retained R0 gate.
+
+At (x=5),
+[
+Y=1280/243,qquad B=5120/243.
+]
+R25 capacity is (6ge5). R28's four source summaries are
+((s_p,H_p,E_p,K_p,T_p)=(4,3,0,2,5),(4,2,0,2,5),(2,3,0,3,4),(4,3,0,2,5));
+the largest root floor is (729/1024<5). R29 fires only at (k=4), where
+(p_g(4)=5=u). R32 has (Q=(2,2,2)), (P=(1,0,0)), (W=(2,2,2)),
+(H_{\max}=0) and score (6ge5). R33 has (N_+=3,k_Y=2).
+The tight P5 repetition has multiplicity/cap (2/2).
+R20/O1's nontrivial deficit margin is (254/13>81/104).
+CBR-R26 also passes because (K_s=2) gives left side (8), while its right
+side is (>4\Lambda x=5120/243>8).
+
+This is prior-feasibility of an **outer relaxation**, not orbit realization.
+Raw repayment integrality and exact closure remain explicit outward omissions;
+RR survivor/cycle populations are not supplied. E3 remains unlaunched.
