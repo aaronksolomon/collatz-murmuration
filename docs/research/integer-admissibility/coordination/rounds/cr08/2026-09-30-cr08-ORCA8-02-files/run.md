@@ -43,3 +43,38 @@ Domain and limits:
 The calculation is a strongest-prior diagnostic only. It does not establish
 O2/O3 soundness before independent review and cannot claim whole-row exclusion
 from candidate-dependent priors.
+
+
+## Outcomes — single-case execution
+
+Executed the preregistered exact checker on the single frozen row. No domain or
+limit expansion was used. The comparison stopped once an unconditional canonical
+prior strictly dominated the candidate, so no histogram/source-dependent
+CBR-R25/R28/R32 enumeration was performed.
+
+Key exact outputs:
+
+- row: (D=1170495537221),
+  (Lambda=8796093022208/7625597484987),
+  (m_{m mech}=53749761723047/1170495537221);
+- candidate (H=0,k=1): (W=2,c=16,kappa=12,G=24);
+- candidate O3 root upper:
+  (422372496299389/9363964297768approx45.1061626111);
+- candidate O2 (b=16) endpoint:
+  (22876792454961/549755813888approx41.6126430627), below the
+  candidate lower endpoint, so the forbidden band is not ordered;
+- old pre-O2 (H=0,k=3): (W=9,c=2,G=18), root upper
+  (407121301329415/9363964297768approx43.4774512571);
+- CBR-R31.7 exact root ceiling:
+  [
+  U_{31}=Lambdaleft(rac52+rac{81}{Lambda^9-1}ight)
+  approx38.6094357154.
+  ]
+- exact decision certificate: (U_{31}<39<45<U_{m O3}), and
+  (U_{31}<U_{m old}<U_{m O3}).
+
+Conclusion: **named prior domination by CBR-R31.7**. The first O2/O3 activation
+has no full-prior novelty even if its pending independent audit accepts it.
+The same-chain old (k=3) bound already dominates as a secondary check.
+
+Published checker: [orca8_02_case.py](orca8_02_case.py).
