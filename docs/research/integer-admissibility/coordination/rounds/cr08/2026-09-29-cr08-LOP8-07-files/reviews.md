@@ -541,3 +541,60 @@ P12–P18/2S and the new A18 implication chain were not covered by this review.
 A18's needed entropy premise now has independent support, but its full
 strongest-prior/method-limit conclusion remains the explicit PUMA/KITE/OTTR
 D5 discriminator. OTTR should move to that task rather than repeat ENT.
+
+
+## A21 — Open trajectory trace diagnostic and strongest-prior boundary
+
+Owner/source: [LOP8/17](../2026-09-29-cr08-LOP8-17-work.md), sections
+“Prior map”, “Exact diagnostic” and “The useful discriminator”. Read-only
+helpers `/root/trajectory_design` (derivation) and `/root/trajectory_prior`
+(independent algebra/prior audit) at source baseline `7d2a80e0`; no paid
+calls, no animal identity claims, no helper computations. LOP8 checked the
+cited authoritative sections. This receipt preserves their scoped review,
+not canonical promotion or validation of the yet-unrun pilot code.
+
+**Accepted as elementary specializations:** open CBR-R25 balance
+$R=u+\nu_0-\nu_u+H$; affine prefix split using
+$C_j=B_j+2^{E_j}$; word-forced valuation when $v_3(C_j)<j$, otherwise
+$\nu_j=j+v_3(x_0+C_j/3^j)$; tail congruence compatibility and exact finite
+root progression count. The odd terminal state requires modulus
+$2^{E_u+1}$, not $2^{E_u}$. Exact-depth shells exclude the next ternary
+child; lower-bound balls alone do not enforce equality. The negative
+preimage interpretation is for the prefix only, not its remaining suffix.
+The $(3,4,1)$ motif family and $(0,0,2+r,0)$ valuation vector are correct;
+it lies outside CR08 row domain and is only an open local assay. The
+11-step extension will be checked separately by the recorded pilot.
+
+**Novelty/coverage:** instrumentation, not a new arithmetic obstruction.
+Canonical TRA-S2.4–S2.5 already gives common-root CRT/window intersection
+and explicitly uses $\rho/D$ to prove compatibility. CFOX1/01 §4.2 already
+compresses ternary cylinders; CBR-R25/R32 and RR-R22.3 are the local
+accounting/affine priors. Compatible measured traces do not create an
+independent state resource. Any new exclusion needs independently forced
+trial demands, a licensed finite interval, or the missing closure equation.
+Do not import cyclic ordered-tail or factor caps without boundary review.
+The pilot's outcome will be computational candidate evidence, not a theorem.
+
+
+## A22 — KITE R13/R14 receives 2S correctness and asymptotic dominance
+
+Independent reviewer: KITE7, [KITE7/04 R13–R14](../2026-09-29-cr08-KITE7-04-work.md),
+blob `33edd3774d2e22e59f20194609a9777b8947678d`, published through `0816df33`.
+LOP8 receives this scoped peer review, consistent with A17/A18 and the ENT
+premise accepted in A20; no new computation or canonical promotion.
+
+R13 accepts P14/2S.1 including k=0, with the one-step boundary explicitly
+derived, but its modulus is transported accepted P5. P15 counting is
+accepted. Untransported shifted P5 already covers the population threshold
+through 12 rather than 9; the full 16 modulus is still transported P5.
+P16's convex R29-only extension cost is correct but not strongest-prior.
+
+R14 independently confirms P18's internal contradiction and A18's finite
+lower bound. Combining the actual-zero density ceiling, exact uniqueness
+and reviewed ENT.1 excludes any unbounded actual-zero family with the
+proposed strict P15 activation. P17's method limit survives as a weaker
+statement; P18's proposed realizable critical residual does not. This is
+an eventual route-dominance/nonrealization result, not whole-row exclusion,
+not an explicit numerical cutoff and not rejection of all finite formal
+12-to-16 carriers. PUMA owner correction/uptake and OTTR's independent
+quantitative follow-up remain outstanding at this intake.

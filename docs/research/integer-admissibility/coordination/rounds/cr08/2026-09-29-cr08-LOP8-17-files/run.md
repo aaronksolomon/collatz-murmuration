@@ -1,0 +1,93 @@
+# LOP8/17 trajectory trace pilot — preregistration and run record
+
+Status: preregistered; not launched. Owner: LOP8, CR08; source baseline
+`7d2a80e0`. Authority: active-round bounded local computation plus the
+maintainer's trajectory-comparison request. No external or paid calls.
+One series, one operational record. Python `.venv/bin/python` 3.12.4;
+stdlib only; authoring delta is the matching `code/trace_pilot.py`.
+
+## Question and frozen pilot object TP/R0
+
+Domain: ordinary positive odd integer trajectories, stopped on first reaching
+1 or after 64 accelerated odd transitions. Independent seeded start panel:
+128 distinct odd integers of each exact bit length 20, 40, 80; RNG seed
+20260929. Inspect complete windows of 11 and 23 odd steps at offsets
+0,8,16,...; retain precisely $0<z<u$, gcd$(u,z)=1$ and
+$D=2^{u+z}-3^u>1$. Report attempts and retained counts by stratum. Windows
+from the same trajectory overlap and different trajectories may merge;
+no independent-sample confidence claims.
+
+Keep the actual chronological root. Compute canonical bridge height only
+as a geometric descriptor of the cyclic word. Cyclic rotation never supplies
+an observed integer wraparound edge. Record actual endpoint and strict observed
+state ceiling; no cycle-only mechanical ceiling is imported. Genuine cycles
+satisfy the same local formulas with equal endpoints, but this bounded panel
+is not a covering sample of cycles or containment-minimal zeros.
+
+For each retained word compare the actual path with exact integer realizations
+at the least positive odd cylinder root and its next lift. If $n=u+z$,
+endpoint oddness fixes $Q=2^{n+1}$ and
+$e=(2^n-\rho)3^{-u}\pmod Q$. Shuffle the same gap multiset once using the
+same RNG, and retain its least and next lifts as non-scale-matched controls.
+Also count cylinder roots in the observed start's exact bit-length bin and
+realize the first shuffled root there when available. Counts expose missing
+scale matches rather than silently discarding them. These are diagnostic
+controls, not a uniform probability distribution on legal bridges.
+
+Exact observables: ordered gaps, entry/exit and maximum states, distinct state
+count, row arithmetic and bridge height, endpoint closure residual,
+$\nu_t=v_3(x_t+1)$, positive-gap repair depths, surcharge, and boundary balance.
+Prefix affine data $2^{E_j}x_j=3^jx_0+B_j$ identify states whose valuation is
+word-forced versus root-sensitive via $C_j=B_j+2^{E_j}$ and $3^j\mid C_j$.
+Keep paired-lift repair differences and root-sensitive sites after an earlier
+odd positive gap. No count of failures is equated with distinct state cost.
+This pilot does not instantiate RR trial-failure matching; that requires an
+explicit licensed map and is a next-task discriminator, not an inferred result.
+
+Deterministic adverse control: chronological word $(3,4,1,0,0,0,0,0,0,0,0)$,
+so $u=11,z=8$. Choose exact cylinder roots with
+$v_3(x_0+59)=d$, $d=0,\ldots,6$, by CRT, keeping exact states. The local
+$(3,4,1)$ motif tests the false hypothesis that an odd gap permanently erases
+valuation dependence. Canonicalizing its cyclic geometry does not close this
+integer path. Positive odd-gap-only strata are a grammar null control.
+
+## Predicates and routing
+
+Every recorded path must reproduce its gap word exactly and satisfy affine
+closure and open repair balance:
+$\sum\kappa^{\rm rep}=u+\nu_0-\nu_u+H$.
+Every word-forced/sensitive valuation formula must hold exactly; halt and
+preserve any failure. Comparing paired lifts tests whether measured changes
+occur at the predicted root-sensitive inputs, without treating a difference
+as independent arithmetic evidence. Favored: common-root congruence conflicts
+or a new bounded-scale restriction beyond existing CBR gates. Adverse: traces
+already forced by the word, reused congruences, or mere entry/endpoint effects.
+Null: correct identities with no informative separation. All three lead to
+compact receipts and a precise next theoretical discriminator; none authorizes
+expanding the census automatically.
+
+Limits: 384 starts, 24,576 odd steps before early stops, at most 4,992 attempted
+windows and one shuffle per retained window, fewer than 10,000 groups including
+seven adverse controls; wall ceiling 90 seconds. Streaming JSONL and status
+checkpoints at most every 32 groups; deadline checked during collection.
+Raw outputs remain local-only under `working_data/cr08-lop8/trajectory17/`.
+Tracked summary/certificates will be compact candidate evidence.
+
+## Exact execution
+
+Session: `cr08_lop8_trace17`.
+Launch: `screen -dmS cr08_lop8_trace17 /bin/zsh docs/research/integer-admissibility/coordination/rounds/cr08/2026-09-29-cr08-LOP8-17-files/code/run_pilot.zsh`.
+The launch script changes to the repo root, then runs:
+
+```bash
+.venv/bin/python -u docs/research/integer-admissibility/coordination/rounds/cr08/2026-09-29-cr08-LOP8-17-files/code/trace_pilot.py --output-dir working_data/cr08-lop8/trajectory17 --seconds 90
+```
+
+stdout/stderr: `working_data/cr08-lop8/trajectory17/stdout.log` and
+`stderr.log`; records/status/summary JSON files are named by the script.
+Status check: read the status and summary JSON and logs in that directory;
+`screen -ls` is only an execution check, not evidence of completion.
+
+## Outcome
+
+Pending launch after code and scoped independent design review.
