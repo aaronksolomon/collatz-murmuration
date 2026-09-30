@@ -18,9 +18,7 @@ cells=[]
 for t in range(1,u):
     for h in range(1,L[t]+1):
         label=r[t]+u*(h-1)
-        weight=2**(j[t]-2)*3**(u-1-t)
-        # height-h cell has the extra geometric factor 2^{-(h-1)}
-        weight//=2**(h-1)
+        weight=2**(t+U[t]-h-2)*3**(u-1-t)
         cells.append((label,t,h,weight))
 labels={c[0] for c in cells}
 mins=[c for c in cells if c[0]-u not in labels and c[0]-z not in labels]
