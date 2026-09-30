@@ -224,3 +224,52 @@ Limits: exhaustive binary legal words through $u=22$ or stop on first compact
 hit. Python standard library and exact rational arithmetic only. Record row,
 gap word, height profile, $S$, $k$, exact factor count and numerator
 divisibility status for calibration.
+
+
+## P15 same-bridge R29 search outcome — 2026-09-29 18:36 -07:00
+
+The recorded exhaustive binary search through $u\le22$ completed.
+
+Counters:
+- eligible rows reached by the search: **62**;
+- binary words inspected after row-level P15 firing preselection:
+  **1,192,396**;
+- nonmechanical legal binary bridges: **56,926**;
+- bridge/$k$ evaluations in the strict scalar strip
+  $9\cdot3^k<S\le16\cdot3^k$: **9,936**;
+- hits also satisfying the actual first-forced CBR-R29 condition
+  $p_{\mathbf g}(k+3)=u$: **0**.
+
+The closest factor-complexity ratio was $19/21$ on row $(u,z)=(21,13)$,
+at $k=2$, $M=3$, with
+```math
+S=
+\frac{547990534136}{6719515981}
+\approx81.5521,
+```
+inside the strip $81<S\le144$. One representative legal gap word is
+```text
+001101000011111110111
+```
+with height profile
+```text
+0,0,1,0,0,1,0,1,1,2,3,2,2,2,1,1,0,0,1,0,0,0.
+```
+Its candidate numerator is not divisible by $D$; as throughout this run,
+integer-zero membership was not imposed.
+
+**Disposition.** The search supplies no same-bridge strictness witness for
+P15 over the full CBR-R29 factor condition in the binary subclass through
+$u=22$. It does not prove domination: length-$(k+3)$ uniqueness only implies
+multiplicity at most two for a length-$(k+2)$ binary factor, whereas P15's
+future-CRT condition can force multiplicity one. But legality plus the
+state-scale strip strongly suppress the required factor complexity in this
+bounded census.
+
+This is a method warning. P14/P15 remain candidate arithmetic lemmas, but a
+generic headline requires either a proof that a nonbinary carrier activates
+them or a theorem separating their future-parity constraint from the R29
+factor-complexity consequences.
+
+Checker:
+[p15_binary_r29_search.py](code/p15_binary_r29_search.py).
