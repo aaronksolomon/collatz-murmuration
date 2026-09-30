@@ -153,3 +153,39 @@ certificate; otherwise report exhaustive **TAIL_FAMILY_INDIVIDUAL_REJECTION**.
 Limits: one fixed prefix, eight tail coordinates, height cap three, standard
 library exact integers, 20-second loop cap. No widening, second prefix, R=4
 search or other RR62 signature is authorized by this record.
+
+
+## Execution outcome
+
+### Control 1
+
+Canonical RR-R21.1 was applied before interpreting the registered profile
+enumeration. It gives (m_*<38) while the selected depth has (q=422).
+Outcome: **OLD_PRIOR_MASS_CEILING**. No profile-search output is used as
+scientific evidence.
+
+### Control 2
+
+Executed the registered fixed-prefix ((56,33),b=2) tail family with exact
+integer arithmetic.
+
+```
+legal tail completions:          1324
+scalar + P2 compatible parents:   470
+parents decoding plus source 2:     0
+```
+
+The loop completed far below the 20-second cap. Since source 2 never decodes,
+the prescribed protocol stops before testing sources 7 and 8 and before any
+generated-lattice closure.
+
+Outcome: **INDIVIDUAL_SOURCE_REJECTION** for this finite carrier.
+
+Tracked exact checker:
+[code/d8_tail_family.py](code/d8_tail_family.py)
+
+Tracked compact certificate:
+[d8-tail-certificate.json](d8-tail-certificate.json)
+
+No second prefix, R=4 family, broader row search, E3 census, paid call or
+external worker was used.
