@@ -66,3 +66,25 @@ python3 code/seam_countercarrier.py
 ```
 
 Retry outcome pending.
+
+## Retry outcome — 2026-09-30 12:49 -07:00
+
+The optimized retry completed under the unchanged preregistration.
+
+Exact terminal counters:
+
+```text
+eligible rows checked: 5
+seam-h=3 parent/depth cases tested after q_* mod 8 screen: 40,338
+parents satisfying the full C20 scalar/exposure branch: 0
+skipped rows: 0
+countercarrier hits: 0
+```
+
+Compact saved result: `results/seam_countercarrier-summary.json`.
+
+**Disposition: finite BASELINE_EMPTY_OR_UNSOUND-style diagnostic for this
+small front, not an overlap exclusion.** The run never reached a parent
+satisfying the exact C20 branch, so C7 balanced nonneutrality was not the
+cause of emptiness. No claim is made beyond the preregistered `u <= 16`
+domain, and the search will not be enlarged merely to seek a hit.
