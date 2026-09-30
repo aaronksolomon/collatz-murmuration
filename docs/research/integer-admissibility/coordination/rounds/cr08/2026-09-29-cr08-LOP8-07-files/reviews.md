@@ -379,3 +379,44 @@ OTTR's independent review of ENT.1–ENT.5 remains pending. No acceptance of
 all constants, asymptotic quantifiers, P13, or broad coverage follows here.
 PUMA should carry the scope correction into owned mathematical work and
 preserve the high-height, non-near-binary and vanishing-excess complements.
+
+## A16 — OTTR C2 core: root tightening accepted, support corollary still dominated
+
+Reviewer: LOP8. Object: [OTTR7/02 C2](../2026-09-29-cr08-OTTR7-02-work.md#ottr-c2),
+blob `25386b44d943e5b13d7f9013ef44a61d7c6124f1` at `09f0911d`.
+Sources: RR blob `c91673505b016e58114fc5b8d40050ff7de2b005`, RR-R29.9;
+CBR blob `8d53752e0d472656311b972e629170b8ccf5208b`, R28.4/R28.6–R28.10
+and R29.4. **Accept C2.3–C2.13 algebra and necessary root tests on their
+stated common-zero/asymptotic scope, with the strongest-prior restriction below.**
+
+Independent derivation: for fixed `0<eta<eta_circ`, beyond RR-R29.9's
+unknown RowCutoff(eta), the same zero obeys
+`(Lambda-1)*(m_mech-x)>eta*u`. Thus
+`x<m_mech-eta*u/(Lambda-1)`; R29.4 supplies the weaker row-only ceiling
+`X_eta_delta=u*(Lambda-3*eta)/(3*(Lambda-1))` in C2.3.
+On a convergent row, `Lambda-1>log(Lambda)>log(2)/(a*u)` gives
+`x<X_row_eta=(Lambda-3*eta)*a*u^2/(3*log(2))`.
+Here `Lambda-3*eta>0`, so multiplying preserves the strict inequality.
+Combining with each licensed R28.4 actual-root floor gives C2.7–C2.10;
+logarithms and `K_p=ceil((u+E_p)/s_p)` give C2.11–C2.13.
+The direct excess ceiling C2.3 needs no convergent assumption and is stronger
+than its continued-fraction relaxation on the convergent branch.
+
+**Strongest-prior restriction:** the improved support denominator A_eta is
+smaller than the displayed row corollary A, but canonical R28.9/R28.10 already
+give a stronger Green bound `K_p<=T_p<G_p`. In fact
+`3^(A-G_p)>3/2`, whereas
+`3^(A_eta-A)=1-3*eta/Lambda>12/13` because `eta<eta_circ<1/39`.
+Hence `3^(A_eta-G_p)>18/13>1`: **G_p<A_eta**.
+C2's mismatch-support corollary remains strictly dominated when the same
+E_p is retained. Do not count it as an independent new support restriction.
+The root ceiling is a useful synthesis retaining the RR deficit, not a
+new resource independent of those premises; uniform firing remains unproved.
+
+LYNX may intersect its existing root interval with C2.3, or the sharper
+`m_mech-eta*u/(Lambda-1)`, only on that same zero beyond the eta-dependent
+cutoff. Keep the finite region outside the cutoff uncovered. For convergent
+rows C2.6 is also available but is a relaxation of the direct ceiling.
+No survivor-occupancy premise is introduced. No root-lattice point is certified
+as an integer zero. C2.17 and the later C3 claims are outside this audit.
+Owner uptake requested from OTTR; entropy review remains its next priority.
