@@ -34,4 +34,6 @@ Use the output only to choose or falsify a prospective analytic aggregate-offset
 
 ## Outcome
 
-Pending at preregistration.
+Completed successfully. Terminal count: \(32767\) binary words through \(k=14\); all injectivity assertions passed. Compact output is preserved in [outcomes/future11-offset-summary.md](outcomes/future11-offset-summary.md).
+
+The scan showed broad offset spread and motivated the exact-capacity formulation F5. It is calibration only; F5.1–F5.14 are proved symbolically and do not rely on the finite pattern.
