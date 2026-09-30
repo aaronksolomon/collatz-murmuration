@@ -1,0 +1,59 @@
+{
+  "object": "LYNX-HT/R0",
+  "status": "analytic carrier specification; no computation launched",
+  "domain": "cycle-facing OAC-R13 strip; containment-minimal RR transition parent; Q<=E_L<2Q; R>0",
+  "literal_candidates": {
+    "plus": "proper nonempty upper filters F subset I(L) with S_+(F)=D*m+Q, m in I_plus",
+    "minus": "proper nonempty upper filters F subset I(L) with S_+(F)=D*m-Q, m in I_minus"
+  },
+  "source_envelopes": {
+    "I_plus": "[1,A], A=floor((E_L-Q)/D) in {R-1,R}",
+    "I_minus": "[q_*+1,q_*+R]"
+  },
+  "nested_seams": {
+    "S0": [
+      0
+    ],
+    "S1": [
+      0,
+      5
+    ],
+    "S2": [
+      0,
+      3,
+      6
+    ],
+    "S3": [
+      0,
+      2,
+      4,
+      7
+    ],
+    "rule": "every literal candidate filter must leave a contained legal child with seam <= parent seam"
+  },
+  "target_inclusion": "actual Arm B supplies at least R+1 distinct-source literal filters and C7 nonneutrality for every nonempty balanced subselection",
+  "analytic_reduction": {
+    "necessary": "h=3, A=R, q_* mod 8=6, R mod 8 in {2,4}",
+    "counts": "U=R/2, V=R/2+1, F=q_*-1; every nested-seam source position is saturated"
+  },
+  "smallest_surviving_case": {
+    "R": 2,
+    "q_*": "6 mod 8",
+    "parent_seam": 3,
+    "plus_sources": [
+      "2 mod 8"
+    ],
+    "minus_sources": [
+      "q_*+1 = 7 mod 8",
+      "q_*+2 = 0 mod 8"
+    ],
+    "child_seams": {
+      "0": 3,
+      "2": 1,
+      "7": 0
+    },
+    "same_sign_prior": "the two minus filters differ by exact carry D and must be incomparable by OAC-R13",
+    "C7_demands": "two cross-sign pair overlap excesses are nonzero modulo D"
+  },
+  "disposition": "not analytically empty and not reduced to H1 by the reviewed seam/order priors; literal-filter existence remains the next discriminator"
+}

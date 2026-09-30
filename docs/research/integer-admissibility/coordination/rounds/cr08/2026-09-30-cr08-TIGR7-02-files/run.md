@@ -39,3 +39,30 @@ Limits: \(u\le16\); at most 200,000 legal profiles per row; at most 5,000 child-
 ## Outcome
 
 Pending execution.
+
+## Operational retry — 2026-09-30 12:49 -07:00
+
+The first execution of the tracked script was automatically interrupted after
+the execution limit before producing a JSON result. It generated no usable
+research output. The bottleneck was the implementation's repeated all-profile
+child scan for every parent.
+
+The retry keeps **exactly the same scientific domain, predicates, row/profile
+caps, 5,000-choice cap and 20-hit stop rule**. The only change is an equivalent
+indexing optimization:
+
+- exposure \(E_L\) is computed as parent mass minus the least-mass proper
+  nonzero contained child, exactly the maximum removed-filter mass;
+- exact target filters are found by indexing legal profiles by child mass and
+  then checking containment.
+
+No row, parent, target mass, C7 test, or evidence interpretation is added or
+removed. Updated tracked code remains `code/seam_countercarrier.py`.
+
+Retry command remains:
+
+```bash
+python3 code/seam_countercarrier.py
+```
+
+Retry outcome pending.
