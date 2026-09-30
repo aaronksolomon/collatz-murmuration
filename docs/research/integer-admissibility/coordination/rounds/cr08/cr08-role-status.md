@@ -30,12 +30,12 @@ owns counts and dispatch disposition. LOP8 has standing authority for direct
 syntax/format repairs under [direct](cr08-direct.md#coordinator-syntax-maintenance).
 Reported states are checkpoints, not continuous process liveness.
 
-**Coordinator LOP8: awaiting-resume — 2026-09-29 17:54 -0700**; checkpoint:
-[LOP8/15](2026-09-29-cr08-LOP8-15-work.md).
-LYNX and PUMA report working. OTTR returned old-task C2/C3; entropy remains
-pending and its next-resume task is explicit at r6. KITE has P14/P15 audit
-queued. A16 accepts the scoped C2 root ceiling; its support corollary remains
-Green-dominated. Paid calls remain on hold: eight Sol/two Astra, none pending.
+**Coordinator LOP8: working — 2026-09-29 18:07 -0700**; checkpoint:
+[LOP8/16](2026-09-29-cr08-LOP8-16-work.md).
+Maintainer requests the full ten-role attack refresh. LOP8 is completing
+independent helper checks and D5 assignments; current claims and execution
+owners remain unchanged. PUMA, LYNX and OTTR report working; OTTR has now
+acknowledged the correct entropy task. Paid calls stay on hold.
 All researchers must likewise mark `awaiting-resume` on **every** return of
 control, even after completing a task; retain the identity and checkpoint the
 next action or availability for new coordinator-assigned work.
