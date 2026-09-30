@@ -91,3 +91,46 @@ Status check: read the status and summary JSON and logs in that directory;
 ## Outcome
 
 Pending launch after code and scoped independent design review.
+
+
+## Pre-execution diagnostic refinement — TP/R1
+
+No run has occurred. Keep TP/R0 sampling, roots, windows, budgets and
+boundary policy unchanged. Add the independently suggested same-root
+compatibility assay and explicit observed strict ceiling
+$B_{\rm obs}=1+\max_jx_j$.
+For each realized path, record all sensitive-site ternary tail pins and
+verify compatibility (required to pass). For each original word take the
+sitewise largest depth seen among its observed, least and next cylinder
+lifts. Test this **synthetic marginal envelope** for a common root and save
+an incompatible pair when present. This envelope is not a demand forced
+by any hypothetical cycle. A conflict demonstrates that separately possible
+trace requirements cannot simply be combined; absence of conflict provides
+no new gate. Count identical pins/reused centers explicitly. Scope remains
+instrumentation and bounded adversarial calibration, not novel CRT theory.
+
+The first code revision was independently read by `/root/trajectory_design`,
+SHA256 `fb2721883374819e370fb4fa332f8a5b9b720db2da46db40f19306bb83b3cb75`.
+It passed the exact arithmetic/domain review with the two reporting additions
+above. The added logic and final code bytes receive another scoped review
+before launch. Full-prefix formula/motif review is durable in A21.
+
+Post-run validation is a saved-data replay only: independently reconstruct
+all recorded variant trajectories through scalar odd iteration and verify
+rows, endpoints, repair balance and synthetic compatibility; no new seeds,
+windows or control roots may be generated. Preserve a compact validation
+receipt with hashes and adverse-control witnesses. Source/data validation
+may use the existing tool execution process; the research pilot itself uses
+the detached screen session specified above.
+
+
+### Launch gate
+
+Final pilot SHA256: `f0d7f9a41c2c3089d93de6c65b941074ea1ede3bb42ac28866a8f636595746da`. TP/R1 code independently reviewed by
+`/root/trajectory_design` (semantic revision `de6d45a5ceae1171fcbc1e30fcebbe5b94ed25b9a742a7668bfb9ecdb627c32b`; subsequent formatting only).
+LOP8 read the implementation and separate checker. Scoped Ruff checks and
+Python syntax parsing pass on both files; zsh syntax passes on the launcher.
+No research execution occurred before this entry. The saved-data checker
+uses Fraction affine composition and independent odd iteration, importing
+no pilot code. Compatible nested pins impose only their deepest condition;
+depth sums and exact duplicate counts are reuse diagnostics, not costs.
