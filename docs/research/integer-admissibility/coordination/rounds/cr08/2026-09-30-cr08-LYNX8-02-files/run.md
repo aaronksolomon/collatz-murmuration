@@ -37,3 +37,37 @@ Artifacts:
 - [code/check_stopped_c1.py](code/check_stopped_c1.py): deterministic checker for the stopped candidate.
 
 No E3 census, paid call, external worker, or post-r2 filter enumeration was launched.
+
+
+## r3 preregistration — smallest RR-R61 saturated carrier
+
+Preregistered after reading coordinator r3 / reviewed L23-C5. Test only the smallest saturated branch R=2, not a general E3 census.
+
+**Row/depth domain:** 13 <= u <= 64, coprime 0<z<u, D>1, depth b=2 only, and row arithmetic q_*=floor(2^n/D)=6. Rows outside that exact q_* class are skipped.
+
+**Parent search:** deterministic legal-profile beam, height <=8 and at most 256 partial profiles per phase. Ranking uses only distance of current exact ideal mass to the R=2 target strip, smaller height, and recent physical-gap factor diversity; no randomness. A completed parent must satisfy the reviewed RR-R61/L23-C5 scalar branch exactly:
+
+```
+parent seam h=3
+R=2
+A=floor((E_L-Q)/D)=2
+m_*=q_*+R=8
+CBR-R29 factor uniqueness whenever its threshold fires.
+```
+
+Stop at the first such parent.
+
+**Individual literal-filter test:** for the forced sources m=2 (plus), m=q_*+1=7 (minus), and m=q_*+2=8 (minus), solve exactly for legal children K<=L with removed-filter masses
+
+```
+2D+Q, 7D-Q, 8D-Q.
+```
+
+Use backward dynamic search in the legal height variables with exact ternary suffix congruence pruning from the canonical cell-mass formula. No response/root condition is imposed. Record all solutions only up to 5000 per source; reaching that cap gives INDETERMINATE, never emptiness.
+
+**Joint R=2 test:** only if all three individual candidate sets are nonempty. Search choices P2,N7,N8 for:
+(1) N7 and N8 incomparable, as required by OAC-R13 unit-carry obstruction; and
+(2) both cross intersections have mass nonzero modulo D, the two C7 conditions.
+Stop at the first surviving triple. If no triple exists, call joint incompatibility only when every individual choice was exhaustively enumerated below the cap; otherwise INDETERMINATE.
+
+**Limits:** standard-library exact integers only; no external services, random sampling, paid calls, or rows beyond u=64. This is a one-branch carrier feasibility assay, not E3.
