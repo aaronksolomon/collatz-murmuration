@@ -917,3 +917,55 @@ but deleted by the corrected count; no such witness is supplied.
   prior. No new firing/full-prior strictness case is supplied. Next useful
   discriminator is a bounded merged codebook or exact union capacity below
   the reviewed handled-phase demand on one otherwise prior-feasible family.
+
+
+## A32 — Exact seam saturation, typed failures and canonical RR-R61
+
+- Independent reviewer `/root/trace_experiment_design` accepts L23-C5 at
+  work23 blob `6bbf5e72631bce2986cab0d681deda6c801c07d1`. Source cutoff
+  `6acebd6d`, TIGR7/02 blob `91a962eb328f930a3cc847fbe2784598f7355f02`;
+  canonical RR/OAC source blobs are unchanged from A31 before integration.
+  Exact Arm B requires seam3, R modulo8 equal to2 or4, q modulo8 equal
+  to6, and A=R. All allowed sources are occupied: U=R/2, V=R/2+1.
+  Hence growing balanced depth is forced conditionally; TIGR C17/C18's
+  one-pair interpretation is defective despite the valid surplus-one bound.
+- **TIGR C16 accepted with proof repair:** invoke direct admitted-prefix
+  congruence at depth n-1, not RR-R55 outside its additional hypotheses.
+  The row strip implies n>=8; removed mass minus Dm is divisible by
+  2^(n-3), so the nested seam restriction already forces FirstBad<n.
+  L23-C6 types at least ceil(m*/2) bounded sources as prefix failures.
+  It does not attach an independent cost to the original orbit.
+- **Canonical RR-R61 accepted** at results draft blob
+  `555e2975e1a2e9e1c3a5e467858895da31707bdd`, subject only to changing
+  the FirstBad definition citation from RR-R23 to RR-R28.2. That reference
+  correction is applied. The standalone proof includes the row domain,
+  unrestricted positive-source prefix implication, nested residue tables,
+  small-inventory cases, C_mix<=F and exact survivor-rich saturation.
+  Index compact accepted at blob `04451b273c7a8199fbc989eef67cf4c8db81b3e7`;
+  L23-C6 compact accepted at work23 blob
+  `856de8b68a4905619f37cfca4db77b3b79f7facd`. Original claims and frozen
+  exports are preserved; new index/work entry records the integration.
+- **RAVN later review:** `/root/ravn_outlook` checked RAVN7/08 blob
+  `dd34b6318fc75a1db9462723bdb6eccd239bfd4c`, OTTR8/02 blob
+  `3ed73124dae338e3ee06f98d21ea2c22460fa3ed`, DX-factor source
+  `0b6655c828c743d249e37d68ea21bd07f81dd68f`, and CRF source
+  `a8370aa361380557c3aa66ec1e34658171b4946f`. HT7/HT8, HT9.3–4,
+  HT10 and HT11's physical-factor injection are accepted conditionally.
+  HT9.2 needs <= when the mechanical ceiling is active; the later bounds
+  survive that endpoint correction. For zero code count, bypass the DX
+  logarithmic inequality and use the trivial bound.
+- The direct prefix repair also received an independent promotion check by
+  `/root/ravn_outlook`, who did not contribute that derivation, at corrected
+  RR blob `47bd38180766b862a7b1f0d4a4cf3b53dce99d71`. RR-R61.2/R61.5,
+  both seam parities, positive-m scope and the typed count were accepted.
+- **HT11.4/HT12.2 are universally nonfiring as written:** N=1 satisfies
+  the defining DX bound, so every per-length count upper bound is at least
+  one; every positive-ceiling capacity is also at least one. Summing over
+  R possible lengths already gives at least R slots. The strict test cannot
+  fire. RAVN owns the interpretation correction. A revised test must retain
+  absent lengths, a joint codebook budget or exact zero-capacity offsets.
+- OTTR C4–C6 are accepted as legal/rational/open controls, not actual-zero
+  or full-prior certificates. The density control remains compatible with
+  the constructed family's growing formal CBR envelope. No paid call,
+  numerical research computation, new cycle exclusion or strategy rewrite
+  accompanies these reviews or the selective canonical integration.

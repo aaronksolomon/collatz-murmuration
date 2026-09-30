@@ -1,6 +1,6 @@
 # Relative-Response Results
 
-Date: 2026-09-29
+Date: 2026-09-30
 
 Status: proved response identities, conditional pair classifications,
 dyadic information bounds, finite response-box criteria, erosion checksums,
@@ -9,7 +9,7 @@ survivor spectra, logarithmic terminal-agreement closing, descendant-prefix
 occupancy and observation costs, conditional joint-cylinder inventory and
 multiplied-row cycles, typed terminal mismatch, opposite-sign filters,
 polynomial exposure, ordered vacancies, survivor edge signatures,
-neutral-deletion algebra, and a signed calibration; no universal
+neutral-deletion algebra, nested binary-seam population bounds, and a signed calibration; no universal
 zero-existence, zero-exclusion, or descent-completion theorem.
 
 This file follows the [Research Results File Standard](../../../../results-file-standard.md),
@@ -4633,6 +4633,151 @@ RR-R2/R3/R14/R20/R26. Transport-damaged TIGR notation is reconstructed
 from these identities without changing the source. Review:
 [CINT7/04](../../../coordination/rounds/cr07/2026-09-29-cr07-CINT7-04-int.md).
 
+## RR-R61. Nested Binary-Seam Admission And Transition Saturation
+
+**Status: Proved conditional on the stated zero parent and, for the
+transition conclusions, the RR-R56 mass regime.**
+
+Let $L\in\mathcal Z_{u,z}$ be a cycle-facing nontrivial positive parent.
+Import the strip $1/2<z/u<2/3$ and the three ordered binary-seam cells
+$c_0\prec c_1\prec c_2$ from
+[OAC-R13/R14](../../order-apery-carry/results/order-apery-carry-results.md#oac-r14-four-state-seam-and-binary-descent-compression).
+Put $h=h_2(I(L))$, $m_*=\lfloor E(I(L))/D\rfloor$, and let
+$\operatorname{FirstBad}_L(m)$ be RR-R28.2's first descendant-prefix
+rejection depth for the trial $X_0^{\mathrm{odd}}(L)+4m$.
+Define the allowed source residue sets
+
+```math
+\mathcal A_0=\{0\},\quad
+\mathcal A_1=\{0,5\},\quad
+\mathcal A_2=\{0,3,6\},\quad
+\mathcal A_3=\{0,2,4,7\}\quad\pmod8.
+\tag{RR-R61.1}
+```
+
+**Bound Result.** For every positive integer $m$,
+
+```math
+m\bmod8\notin\mathcal A_h
+\Longrightarrow\operatorname{FirstBad}_L(m)<n,
+\qquad
+\#\{1\le m\le m_*:\operatorname{FirstBad}_L(m)<n\}
+\ge\lceil m_*/2\rceil.
+\tag{RR-R61.2}
+```
+
+Now assume $L$ is containment-minimal and $2\le b<n$, with
+$G=2^{b-2}$, $Q=2^nG$ and $E_L<2Q$. Let $U,V$ count its bounded
+nonempty-child survivors of the two RR-R31 signs, $M=U+V$,
+$F=m_*-M$, and let $C_{\pm}(b)$ count depth-$b$ cylinders containing
+both signs. Then
+
+```math
+M\le\lfloor m_*/2\rfloor,\qquad
+F\ge\lceil m_*/2\rceil,\qquad
+C_{\pm}(b)\le\min(U,V)\le\lfloor m_*/4\rfloor\le F.
+\tag{RR-R61.3}
+```
+
+If additionally $Q\le E_L$, put
+$q=\lfloor Q/D\rfloor$, $R=m_*-q$, and
+$A=\lfloor(E_L-Q)/D\rfloor$. The survivor-rich branch has the necessary
+classification
+
+```math
+\begin{aligned}
+M>R\ \Longrightarrow\quad &
+h=3,\quad R\equiv2\ \text{or}\ 4\pmod8,\quad q\equiv6\pmod8,
+\quad A=R,\quad q\ge R+2,\\
+&U=R/2,\quad V=R/2+1,\quad M=R+1,\quad F=q-1.
+\end{aligned}
+\tag{RR-R61.4}
+```
+
+On this branch every source in
+$[1,R]\cap\mathcal A_3$ is a plus survivor and every source in
+$[q+1,q+R]\cap\mathcal A_3$ is a minus survivor; intersections here
+mean membership by residue modulo $8$. No such branch is asserted to exist.
+
+**Proof.** The strip implies $u\ge5$ and $n\ge8$. An admitted prefix
+of length $n-1$ extends, by the RR-R23 descendant-prefix definition, to
+a legal $K\le L$. Write $x_0=X_0^{\mathrm{odd}}(L)$ and
+$W=S_+(I(L)\setminus I(K))$. Parity coding, the parent fixed-point
+identity and the mass dictionary give
+
+```math
+\begin{gathered}
+3^u(x_0+4m)+\rho(w(K))\equiv0\pmod{2^{n-1}},\\
+3^u x_0+\rho(w(L))=2^n x_0,\qquad
+\rho(w(K))-\rho(w(L))=4W,\\
+W-Dm\equiv0\pmod{2^{n-3}},\qquad W\equiv Dm\pmod8.
+\tag{RR-R61.5}
+\end{gathered}
+```
+
+For even $u$, the OAC-R14 seam residues for states $0,1,2,3$ are
+$(0,3,5,1)$ and $D\equiv7\pmod8$; for odd $u$ they are $(0,1,7,3)$
+and $D\equiv5\pmod8$. Containment gives $h_2(I(K))\le h$.
+Subtracting only these contained seam residues in
+$S_+(I(K))\equiv S_+(I(L))-Dm\pmod8$ gives (RR-R61.1) in either
+parity. Therefore a forbidden source cannot have an admitted $(n-1)$-prefix,
+proving the strict-depth part of (RR-R61.2).
+
+For a prefix $[1,8a+r]$, $0\le r<8$, the allowed counts are
+$a\#\mathcal A_h+p_h(r)$, where the four prefix rows are
+
+| $h\backslash r$ | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 1 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 1 |
+| 2 | 0 | 0 | 0 | 1 | 1 | 1 | 2 | 2 |
+| 3 | 0 | 0 | 1 | 1 | 2 | 2 | 2 | 3 |
+
+Each set has at most four residues and $p_h(r)\le\lfloor r/2\rfloor$.
+Thus at most $\lfloor m_*/2\rfloor$ bounded sources can pass the first
+period. This proves the count in (RR-R61.2), the bound on $M$, and the
+bound on $F$. Distinct mixed cylinders contain distinct sources of each
+sign, so $C_{\pm}(b)\le\min(U,V)\le\lfloor M/2\rfloor$. This
+proves (RR-R61.3), including $m_*=0,1$.
+
+For (RR-R61.4), RR-R31 places plus sources in $[1,A]$ and minus sources
+in $[q+1,q+R]$. Odd $D>1$ does not divide the power of two $Q$.
+Writing $E_L/D=m_*+\eta$ and $Q/D=q+\phi$, with
+$0\le\eta<1$ and $0<\phi<1$, gives $A\in\{R-1,R\}$.
+For $R=0$ no survivor exists. For $R=8t+r\ge1$, let $w_h(r)$ be
+the maximum allowed count in a cyclic interval of $r$ residues. Its rows are
+
+| $h\backslash r$ | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| 1 | 0 | 1 | 1 | 1 | 2 | 2 | 2 | 2 |
+| 2 | 0 | 1 | 1 | 2 | 2 | 2 | 3 | 3 |
+| 3 | 0 | 1 | 2 | 2 | 3 | 3 | 4 | 4 |
+
+The total source capacity is at most
+$2t\#\mathcal A_h+p_h(r)+w_h(r)$. For $h\le2$ this is at most $R$.
+For $h=3$ it exceeds $R$ only at $r=2,4$, and then by exactly one.
+In either case the maximizing minus window uniquely starts at residue $7$,
+so $q\equiv6\pmod8$. The endpoint $R$ is allowed; $A=R-1$ would
+remove the sole surplus. At $A=R$ the respective capacities are $R/2$
+and $R/2+1$. Hence $M>R$ saturates both inventories and gives all the
+equalities in (RR-R61.4). Finally
+$R+1=M\le\lfloor(q+R)/2\rfloor$ implies $q\ge R+2$. $\square$
+
+**Scope.** The first-period bound does not require minimality, terminal
+matching or the transition mass window. It counts genuine descendant-prefix
+failures, but supplies no nonreusable original-orbit cost. The transition
+bound rules out the population premise $C_{\pm}(b)>F$; it does not rule
+out adjacent return cycles themselves. The survivor-rich classification is
+necessary, not sufficient. The same nested residues constrain mass-compatible
+proper filters on a fixed parent in the row strip, without proving response
+attainment or integer closure.
+
+**Provenance.** TIGR7/02 C15–C17 seam transport and first-period typing;
+LOP8/23 C3/C5 nested-source refinement and exact saturation; independent
+review and direct prefix-proof clarification in
+[LOP8/23](../../../coordination/rounds/cr08/2026-09-30-cr08-LOP8-23-work.md).
+
 ## Open Boundary
 
 The displayed intersection characterizes a proposed proper zero descendant;
@@ -4691,3 +4836,4 @@ No unrestricted reconstruction or nonreconstruction guarantee follows.
 | `RR-R58` | ELK6/02 C1; RAVN5 J15; corrected IBEX5 N8/N9; CINT7/04 ordered-pair and population-typing review |
 | `RR-R59` | WOLF6 P6/P7b–e; RAVN5 J21; RR-R56/R57; CINT7/04 edge-divisor and CRT review |
 | `RR-R60` | CORB5 C15; TIGR6 C7/C8; RR-R2/R3/R14/R20/R26; CINT7/04 exact filter-algebra review |
+| `RR-R61` | OAC-R13/R14 nested seam residues, RR-R23 prefix extension and RR-R31/R56 sign envelopes; TIGR7 C15–C17 and LOP8/23 source-prefix and exact saturation refinement |

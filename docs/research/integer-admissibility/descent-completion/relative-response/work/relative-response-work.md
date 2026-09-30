@@ -549,3 +549,34 @@ complementary-depth route are parked research rather than automatically
 pending canonical promotion. The results and index carry the accepted
 interfaces; original source and repair bytes are unchanged. No research
 run, external model, compact export or whole-row proof was produced.
+
+
+## Entry 14 — Nested seam admission and exact transition saturation (2026-09-30)
+
+Maintainer-authorized ongoing integration; source cutoffs, independent review
+and research routing are preserved in
+[LOP8/23](../../../coordination/rounds/cr08/2026-09-30-cr08-LOP8-23-work.md).
+
+**Promoted: RR-R61.** TIGR7 C15–C17 transported OAC's legal-ideal seam
+residues into RR sources. LOP8 adds child containment, one shared bounded
+source prefix, and exact sign-envelope saturation. At most half the bounded
+sources can survive; a direct parity-prefix proof types at least half as
+first-period failures without RR-R55's additional range/window assumptions.
+
+The mixed-cylinder count never exceeds the global nonempty-survivor
+complement on the transition domain. Thus the recently proposed sufficient
+cycle-firing premise is nonfiring; the conditional implication itself remains
+valid. This closes that experimental branch, not actual cycle existence.
+
+The alternative survivor-rich population remains conditional. It has surplus
+one but exact sign counts $R/2$ and $R/2+1$, with every allowed source
+occupied. A small surplus is therefore not a bound on the size of balanced
+subfamilies. The independent original-orbit capacity route remains separate.
+
+The retained research question is whether the forced full source inventory
+admits a joint system of mass-compatible legal filters, and then whether
+balanced nonneutrality rules out that system beyond existing priors. A
+surviving outer certificate would need its omitted response/closure premises
+stated. The typed failure floor still lacks a nonreusable original-orbit
+cost. No new numerical research run, paid call, whole-row exclusion or
+direction-stack reconciliation accompanies this integration.
