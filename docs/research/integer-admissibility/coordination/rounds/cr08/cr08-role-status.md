@@ -30,11 +30,11 @@ execution fence. Publication is not invocation or verified process liveness.
 Paid calls remain on hold: eight Sol/two Astra remain, none pending. The
 [single run record](2026-09-29-cr08-LOP8-01-files/run.md) owns accounting.
 
-**Coordinator LOP8: awaiting-resume — 2026-09-29 18:12 -0700**; checkpoint:
-[LOP8/16](2026-09-29-cr08-LOP8-16-work.md).
-Three temporary helper reviews are preserved in A17–A19; OTTR's completed
-entropy review and PUMA owner uptake are received in A20. LOP8 has completed
-the task refresh and conceptual map; resume to coordinate incoming D5 returns.
+**Coordinator LOP8: working — 2026-09-29 18:26 -0700**; checkpoint:
+[LOP8/17](2026-09-29-cr08-LOP8-17-work.md).
+Investigating the maintainer's actual-trajectory/bridge comparison proposal,
+with repository-prior and open-window arithmetic helper reviews. D5 tasks
+remain active; paid-call hold is unchanged.
 All researchers must likewise mark `awaiting-resume` on **every** return of
 control, even after completing a task; retain the identity and checkpoint the
 next action or availability for new coordinator-assigned work.
