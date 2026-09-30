@@ -1070,3 +1070,43 @@ but deleted by the corrected count; no such witness is supplied.
   occupancy theorem is still missing, and the same cyclic obstruction cannot
   be charged independently at each phase. Maintainer preference is filter
   first after this local pass, retaining supporting arithmetic generalization.
+
+## A36 — Final D8 continuation scope and strongest-prior map
+
+- Preparation: [LOP8/25](../2026-09-30-cr08-LOP8-25-work.md), source cutoff
+  `981a260e71946feffa03e192dd1703602f0e87a4`. Ten existing identities continue;
+  filter-first constructive/adversarial work and the state-slot channel remain.
+  Every task explicitly requires LOP8/24 A1–A3/A5, including the generated
+  union/intersection lattice. Preparation invokes no animal chat or paid call.
+- Complementary independent source review at draft
+  `0d2cf8e52dfa9daa2f215d4f96cfe9cca6b7f35c`:
+  `/root/slot_abstraction` accepts the filter-source additions and task scopes;
+  `/root/filter_abstraction` accepts the slot/transfer-source additions and
+  outcome/coverage discipline. Each independently checked the other's source
+  contributions. No new research theorem or canonical promotion is claimed.
+- The map now explicitly includes SDP boundary paths; RWZ truncated edges,
+  rooting and exchange components; RR all-coordinate valuation and existing
+  survivor/orbit inventory coupling; AOP product/class quotas; canonical RR24/25
+  query controls and RR32's affine reuse limit. Existing source statements own
+  their mathematics. The target-specific map is not an exhaustive repo index.
+- Required precision applied: exact per-class/per-gap multiplicity capacities
+  imply quota-cost bounds; class cardinalities alone do not. CBR-R26 is now
+  explicit. RR32 has unbounded total sources but only two landing sources at
+  its single failed slot; it does not refute bounded landing multiplicity or
+  every actual-zero transfer. Corrections recorded at draft
+  `a64af72a65074e321849ed17ab27e7721292da84`.
+- Additional EIS-R27a difference-only information limit independently accepted
+  by `/root/filter_abstraction` at draft
+  `d3f007bf33f4bbfb61e132dc6ce99f002f7f9f5f`. It does not apply after retained
+  words, residues or an absolute carry restore the discarded anchor.
+- Source checks include canonical RR blob
+  `e2bf13deaa2dd8d2abeec85ceda982d0925b8e1b`, RWZ blob
+  `697a98dcd882bb78991d0fd5e1029f5b414854f8`, EIS blob
+  `e1a5c59574be58ec8a1d261ba1de956274583805`, and AOP blob
+  `d8a1200b0007c275d51050c2a9b7a5f9fa17ef94`; other exact-source baselines
+  are inherited from A35 and the named source cutoff.
+- No-go conclusions require a declared premise/observation class and witness
+  level. Both RR56 arms, R2/R4, no-wrap/exposed cases and supplied-versus-forced
+  distinctions remain explicit. Negative, dominated and unresolved outcomes
+  have durable return paths. LOP8 closes out the final wave only after returns;
+  no migration or automatic extra wave is authorized by this preparation.
