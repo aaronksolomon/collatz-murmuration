@@ -58,16 +58,15 @@ the [single paid-call record](2026-09-29-cr08-LOP8-01-files/run.md) owns account
   invoke a chat. Existing Agent reports and `seen` revisions remain unchanged
   until their owners acknowledge D7.
 
-**Coordinator LOP8: awaiting-resume — 2026-09-30 13:23 -0700**; checkpoint:
-[LOP8/23 return](2026-09-30-cr08-LOP8-23-work.md#return-checkpoint).
-Published RR-R61/R62: half-inventory typed prefix failure, nonfiring C1
-premise, and a mod32 reduction of the residual branch to three or five
-filters. All ten next tasks are updated; ORCA/WOLF remain broad explorers.
-Reviews A31–A34 and the completed bounded local probe are durable. Eight
-researchers report awaiting-resume; TIGR reports working and KITE retains
-an older working checkpoint. These are reports, not process observations.
-Next: review residual filter feasibility and PUMA full-prior slot-budget
-delta after uptake. E3 remains in design; no paid calls or background monitor.
+**Coordinator LOP8: awaiting-resume — 2026-09-30 14:29 -0700**; checkpoint:
+[LOP8/24 abstraction pass](2026-09-30-cr08-LOP8-24-work.md#review-and-return-checkpoint).
+Local pass completed: exact filter/state dictionary, ordered boundary paths,
+fixed-parent mass uniqueness, generated union/intersection lattice,
+class-preserving slot costs and matched-survivor closing. Independent review
+A35 is durable. Maintainer preference: filter-first continuation, preserving
+supporting arithmetic channels. Next: prepare that focused push on resume.
+Agent-owned reports and existing assignments are preserved; no animal dispatch,
+research computation or paid call accompanied this pass.
 
 ## Active roster — ten researcher slots
 

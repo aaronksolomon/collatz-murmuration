@@ -1039,3 +1039,34 @@ but deleted by the corrected count; no such witness is supplied.
   by canonical last-edit ternary arithmetic. **OLD_PRIOR_SOURCE_REJECTION**
   is reproduced; C7 was never reached. No new search, general Arm-B exclusion
   or independently certified full-prior nonvacuity follows from this replay.
+
+## A35 — Local abstraction pass: filters, slots and return defect
+
+- Source cutoff `57334c49`; owned synthesis
+  [LOP8/24](../2026-09-30-cr08-LOP8-24-work.md). RR, OAC, SDP, GES,
+  PUMA and trajectory-survey source blobs are pinned in that contribution.
+  No paid call, research computation, canonical promotion or animal dispatch.
+- Independent complementary review: `/root/slot_abstraction` accepts A1–A3
+  (filter/state identities, boundary path, exact-mass uniqueness, isotone
+  family atoms and generated legal lattice); `/root/filter_abstraction`
+  accepts A4 (per-residue slot quotas, sorted-cost minimum, threshold dual
+  and exact coefficient-support specification). Each reviewed the other's
+  contribution, not its own. Both checked A6 from the authoritative sources.
+- Reviewed draft `965344175b2a876b5d1fcf2cbda46136aa36d3d3` accepted with
+  explicit A3 total-family/RR62-branch and A6 full-itinerary-realization
+  qualifications. Both applied at substantive draft
+  `0b0f5d00975d282da34111236653b4f86c5f1e88`; remaining edits are links and
+  review/status metadata. OAC-R5's integer threshold k>=D+1 is retained.
+- These are exact reformulations, elementary optimization consequences and
+  source synthesis, not new exclusion or demonstrated full-prior strictness.
+  The generated filter lattice may expose additional jointly required legal
+  combinations, but forcing neutrality remains open. Exact masses are unique
+  per fixed parent; partial parent realizations still have unresolved freedom.
+- Matched return bits impose a spacing on actual drift; bounded fully realized
+  survival plus RR-R21's logarithmic matching threshold gives exact closure.
+  Prefix survival alone does not. GES-R6's subunit formal drift can instead
+  force itinerary departure. No probability of future cycling is inferred.
+- A5 is accepted as scoped synthesis: a filter-response-to-original-orbit
+  occupancy theorem is still missing, and the same cyclic obstruction cannot
+  be charged independently at each phase. Maintainer preference is filter
+  first after this local pass, retaining supporting arithmetic generalization.
