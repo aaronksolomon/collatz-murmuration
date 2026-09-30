@@ -874,3 +874,46 @@ but deleted by the corrected count; no such witness is supplied.
   mandatory. LYNX's earlier repayment carrier was empty on its hand-check
   family, not proved empty for every parent. No E3 experiment is launched by
   publication; no canonical claim promotion or external model call occurs.
+
+
+## A31 — Balanced-overlap carriers and the nonfiring cycle branch
+
+- Source intake: `9694ffcc` through `b6a96933`. Independent reviewer
+  `/root/trace_experiment_design`; no animal identity, paid call or computation.
+  TIGR7/02 C7/C11/C13 reviewed at blob
+  `776a807d2dc7b9eaed4b972e1458187ac36836f8`; later C12/C13/C15 at
+  `697ba236a832c1d0d07e3d0b6880778eabaef00d`. RR source
+  `c91673505b016e58114fc5b8d40050ff7de2b005`; OAC source
+  `e902eafcbb01d6e4861a2cf8c59838f7302c3947`.
+- **TIGR C7/C11 accepted** on the inherited coprime minimal-zero domain:
+  every balanced actual filter selection has nonneutral overlap; the two
+  RR-R56 population arms remain alternatives. **C13 accepted conditionally**
+  as chain reuse, not an actual legal countercarrier or exclusion.
+- **C15 equations accepted; interpretation restricted.** The four legal-
+  ideal residue sets, interval counts and surplus cap check. Surplus at most
+  two does not bound balanced depth: actual smaller-sign population is at
+  least R+s-C_8(R). TIGR owns the prose correction; no peer science edited.
+- **[LOP8/23 L23-C1–C4](../2026-09-30-cr08-LOP8-23-work.md) accepted** at
+  written draft blob `5390cb4eadff108d7187f2e9048c05a04d9dac44` after
+  independent derivation and semantic delta review. The unrestricted C12
+  union reduces to one pair; retaining R+1 distinct-source filters restores
+  the necessary total Arm-B count. Strict improvement needs a witness.
+- **L23-C3 closes the present C1/A3 firing premise:** actual child containment
+  narrows the seam residues to {0}, {0,5}, {0,3,6}, {0,2,4,7}. Counting one
+  shared source prefix yields M<=floor(m*/2), F>=ceil(m*/2), and C_mix<=F,
+  including small cases. Scope: OAC-R13 cycle-facing nontrivial row strip
+  plus RR transition hypotheses. It is a canonical-prior composition; it
+  does not rule out actual cycles, type the global complement, or close
+  all balanced-overlap research. Stop extending the current firing-branch
+  nonvacuity search, preserve artifacts, and reassess the total-count carrier.
+- RAVN7/08 independent reviewer `/root/ravn_outlook` accepts HT1–HT6 formulas
+  at blob `a3e1f6e12acf10d1909dd6983cb7406af9065c83`, conditional on one
+  licensed strict state bound, merged incoming classes, disjoint first-passage
+  cylinders and distinct least-period phase states. CBR source
+  `8d53752e0d472656311b972e629170b8ccf5208b`; reviewed KITE-R13 source
+  `ad39d74bd94b18bf01f011ac611221f6f0944f98`. HT3 injectivity is cellwise
+  unless every cell satisfies its threshold; long-code capacity bottoms out
+  at one per realized cell. The transported modulus is already P14/KITE-R13
+  prior. No new firing/full-prior strictness case is supplied. Next useful
+  discriminator is a bounded merged codebook or exact union capacity below
+  the reviewed handled-phase demand on one otherwise prior-feasible family.
