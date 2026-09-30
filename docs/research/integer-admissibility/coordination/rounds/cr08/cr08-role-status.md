@@ -45,15 +45,15 @@ prior comparison and remaining debt. No automatic extra wave. After all returns,
 LOP8 prepares the CR08 closeout and handoff for a later workspace transition;
 no files are moved by this preparation. Frozen cr08-direct remains unchanged.
 
-**Coordinator LOP8: working — 2026-09-30 15:27 -0700**; checkpoint:
-[LOP8/27 concurrent return uptake](2026-09-30-cr08-LOP8-27-work.md#concurrent-return-uptake--cutoff-7947d6ef).
-Latest cutoff7947d6ef: nine report awaiting-resume; KITE reports working.
-KITE accepts TIGR C1/C2/C4 in conditional R4 scope: minus-only neutrality is
-closed, leaving genuinely mixed-sign work. WOLF already corrected its fixed-
-parent premise and reviewed FALC; LYNX already retired its first row and
-returned a bounded individual-source rejection. Resume OTTR and PUMA for
-specific cross-reviews if desired; no automatic extra wave or census.
-LOP8/26 integer construction remains briefly paused before execution.
+**Coordinator LOP8: awaiting-resume — 2026-09-30 15:46 -0700**; checkpoints:
+[LOP8/26 verified integer constructions](2026-09-30-cr08-LOP8-26-work.md#review-and-return-checkpoint),
+[LOP8/27 final coordination uptake](2026-09-30-cr08-LOP8-27-work.md#final-coordination-uptake--cutoff-7770d42c).
+All ten researchers report awaiting-resume at source cutoff7770d42c. OTTR and
+PUMA have concrete cross-review tasks below; no automatic extra wave/census.
+LOP8 completed nine actual integer trace constructions and an independent
+replay: all pass the declared finite arithmetic bundle, all fail genuine
+cycle-state ceilings and exact closing. A37/A38 preserve reviews and scope.
+Next: receive targeted review returns and prepare CR08 closeout/handoff.
 
 ## Active roster — ten researcher slots
 

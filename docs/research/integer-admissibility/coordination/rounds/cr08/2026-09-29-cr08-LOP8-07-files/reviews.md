@@ -1110,3 +1110,68 @@ but deleted by the corrected count; no such witness is supplied.
   distinctions remain explicit. Negative, dominated and unresolved outcomes
   have durable return paths. LOP8 closes out the final wave only after returns;
   no migration or automatic extra wave is authorized by this preparation.
+
+## A37 — Actual finite integer constructions and their cycle boundary
+
+- Owned [LOP8/26](../2026-09-30-cr08-LOP8-26-work.md), source cutoff
+  `78044110`; construction launched after coordination at main `cd2b0799`.
+  No canonical promotion or paid call. Exact bounded panel/run record and
+  executable certificates are in the matching L26 files directory.
+- Complementary semantic review: `/root/slot_abstraction` independently
+  accepts C1's CRT/terminal-bit/ternary-shadow construction and C4's actual
+  parent/child relative defect identity. `/root/filter_abstraction`, a
+  contributor to C1/C4, independently accepts C2's open repair/product
+  boundary and C3's two-copy state-ceiling obstruction at work blob
+  `f07f12e10bf95ccbec691bf4f1599830a66d6c6b`. Contributor checks are not
+  counted as sole independent review of their own claims.
+- Scope is exact finite realization. Matching endpoint valuations gives the
+  cycle-shaped repair sum; matching endpoint states is needed for the exact
+  cycle product. Two nonclosing copies of one legal word exceed that word's
+  genuine-cycle common state ceiling. This does not exclude repeated short
+  blocks inside a longer proposed cycle.
+- Saved-output/prose review by `/root/filter_abstraction` accepts work blob
+  `a669c9e398572e2acfc0fd0059cbbb50c157610b` against raw-summary blob
+  `7444e0afe1c082a24b400bbc0568fdc449e759d9` and certificate blob
+  `cbe4447abef9f9ddf38b401b9c89dd9078c5b308`. The optional clarification
+  that the target trace belongs to the word's rational periodic realization
+  is applied. Table return gaps are first-block gaps, not whole-window gaps.
+- Constructor static review by `/root/slot_abstraction` accepted the math;
+  terminal distinctness, explicit product factor, loop progress and final
+  deadline checks were added before execution. Constructor blob
+  `2e79ec5f512c17952f13104d9ccd1284d6ed2e97` completed all nine trace cases
+  and fixed controls in 9.344s. Every trace case passes its finite local bundle
+  and fails the genuine cycle ceilings/product; none is a complete-prior zero.
+- Independent verifier authored by `/root/slot_abstraction`, statically
+  reviewed by `/root/filter_abstraction`, uses the defining weighted sum and
+  observed outgoing valuations rather than importing constructor functions.
+  Execution receipt is recorded in L26 run.md and the compact verification
+  artifact; raw logs are local-only. Source theory remains owned by the
+  canonical CBR/RR/AOP statements.
+
+## A38 — D8 peer-review uptake and coordination cutoff
+
+- [LOP8/27](../2026-09-30-cr08-LOP8-27-work.md) records the maintainer's
+  requested interruption and task routing. Final intake cutoff `7770d42c`:
+  all ten researchers report awaiting-resume; these are publication states.
+  OTTR/PUMA have targeted follow-up reviews, not an automatic new wave.
+- KITE7/07 blob `61a87d5434ae2e3c72ced02d403be4c992a914b4` independently
+  accepts TIGR7/03 C1/C2/C4 at blob
+  `38b4662d6c053a52d5925816db833b46847a2f58`, with the supplied RR62 R4
+  family scope: the minus-generated neutral candidate would be 2D, while
+  RR20.3 and the supplied plus child forbid any such legal filter. Minus-only
+  forcing is closed; genuine mixed-sign/Collatz information remains needed.
+  KITE also verifies the low-cell floor's R2 extension, without excluding R2.
+- KITE accepts TIGR C3 and its own corrected D8-A only at their abstract
+  relaxation scopes. The (17,10) atom model fails the actual low-cell floor.
+  These are not exact common-parent or integer-cycle counterexamples.
+- WOLF8/03 blob `540e2c27b0a62a79b82050074f1e3494e5723aae` corrects its
+  initial fixed-parent ambiguity target and independently accepts FALC F5/F6;
+  KITE supplies a separate acceptance of FALC8/03 blob
+  `73d4f2721767f0a3e5685af7da8ca8af11631c4c`. F5 is an actual positive
+  legal neutral-free full filter lattice omitting the full-zero premise;
+  F6 is residual shifted-target covariance, not forced attainment.
+- LYNX's later finite individual-source rejection is owner-reported and not
+  independently replayed in this coordination check. PUMA/ORCA/RAVN/OTTR
+  claims retain their own review status; the routing receipt is not blanket
+  acceptance. Full prior comparison, R2/other RR56 arm and whole-row scope
+  remain explicit closeout obligations.
