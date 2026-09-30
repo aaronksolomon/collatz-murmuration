@@ -273,3 +273,41 @@ factor-complexity consequences.
 
 Checker:
 [p15_binary_r29_search.py](code/p15_binary_r29_search.py).
+
+
+## Planned P15 low-nonbinary realization extension — 2026-09-29 18:43 -07:00
+
+Extend the preceding same-bridge test in two directions:
+
+1. include the valid P14 boundary $k=0$, where the incoming word is empty,
+   future $11$ fixes the center state modulo $32$, and the strict ordinary
+   factor-packing strip is $9<S\le16$;
+2. enumerate general legal bridges with small nonbinary excess
+   $e=z-s$, not only binary gap words.
+
+Domain:
+- eligible coprime rows, $3\le u\le18$;
+- legal bridges generated exactly by
+  $0\le L_{t+1}\le L_t+a_t$, $L_0=L_u=0$;
+- retain only profiles with $e$ small enough that P15.7 can actually
+  contradict:
+  ```math
+  2z-u-(k+4)e>2^k
+  ```
+  for at least one $0\le k<u-3$.
+
+For every retained bridge and such $k$, require:
+```math
+9\cdot3^k<S=2^Mm_{\rm mech}\le16\cdot3^k,
+```
+and test the actual first-forced CBR-R29 condition
+```math
+p_{\mathbf g}(k+3)=u.
+```
+A hit is a legal same-bridge separation between P15 and the full R29
+factor requirement. Divisibility $D\mid\rho(w)$ and CBR-R20/root passage
+remain deliberately untested.
+
+Enumeration is bounded to $u\le18$ and prunes partial paths whose accumulated
+nonbinary excess already exceeds the row's maximum P15-compatible value.
+Standard-library Python, exact rational arithmetic, stop at first compact hit.
