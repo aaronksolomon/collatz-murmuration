@@ -112,3 +112,36 @@ $D\mid\rho(w)$ condition is imposed.
 
 Implementation: reuse the exact legal-word generator already recorded; no
 new dependencies or larger numeric limits.
+
+
+## Planned ENT strictness carrier search — 2026-09-29 18:18 -07:00
+
+Purpose: find a compact **legal binary-gap bridge** certifying that
+PUMA-ENT adds a restriction after actual CBR-R29 factor uniqueness is imposed.
+
+Domain:
+- eligible coprime rows with $2^{u+z}-3^u>1$;
+- $2\le u\le20$;
+- physical gap words $g_t\in\{0,1\}$ with exactly $z$ ones;
+- exact legality from $L_{t+1}=L_t+a_t-g_t$, $L_0=L_u=0$.
+
+For each legal bridge:
+1. compute $M$, exact $m_{\rm mech}$ and $S=2^Mm_{\rm mech}$;
+2. set $r_S=\lceil\log_3S\rceil$ exactly by integer/rational comparisons;
+3. require $r_S<u$ and actual cyclic factor complexity
+   $p_{\mathbf g}(r_S)=u$, so the bridge **passes the CBR-R29 factor
+   requirement** at its first forced depth;
+4. test the exact binary ENT necessity
+   ```math
+   u\le2^{H_2(z/u)r_S}.
+   ```
+Seek the first carrier violating step 4.
+
+This is a legal-carrier calibration only. It does **not** impose
+$D\mid\rho(w)$ or assert an integer cycle. The intended evidence is strict
+method separation: CBR-R29 factor uniqueness actually holds on the carrier,
+while the entropy refinement would reject an integer-zero realization.
+
+Limits: enumerate at most all binary words for eligible rows $u\le20$ and
+stop at the first compact witness. Python standard library only; exact
+Fractions for row/state-scale arithmetic. No external services or paid calls.
