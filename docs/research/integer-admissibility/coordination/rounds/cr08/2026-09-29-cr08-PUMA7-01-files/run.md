@@ -145,3 +145,36 @@ while the entropy refinement would reject an integer-zero realization.
 Limits: enumerate at most all binary words for eligible rows $u\le20$ and
 stop at the first compact witness. Python standard library only; exact
 Fractions for row/state-scale arithmetic. No external services or paid calls.
+
+
+## ENT strictness search outcome — 2026-09-29 18:24 -07:00
+
+The planned search completed over all eligible rows with $u\le20$.
+
+Counters:
+- legal binary-gap words examined: **14,410**;
+- words with $r_S<u$ and actual CBR-R29 factor uniqueness
+  $p_{\mathbf g}(r_S)=u$: **331**;
+- ENT violations among those: **0**.
+
+The closest value of
+```math
+\log_2u-H_2(z/u)r_S
+```
+was about $-0.251629$, at $(u,z)=(3,2)$ with
+$\mathbf g=(0,1,1)$, $M=0$, $m_{\rm mech}=23/5$, $r_S=2$.
+
+More importantly, the intended search target is now recognized as
+**logically impossible**, not merely absent in this bounded census:
+ENT.1 is proved directly from the exact condition
+$p_{\mathbf g}(r)=u$. Therefore an actual gap word that passes CBR-R29
+uniqueness necessarily satisfies the entropy cardinality inequality.
+
+**Correct interpretation:** ENT is a nontrivial scalar/structural corollary
+of CBR-R29 uniqueness, improving the published coarse $2^r$ projection,
+but it is not an independent same-bridge arithmetic gate beyond the full
+CBR-R29 theorem. The computation is retained only as a sanity check of the
+finite formulas.
+
+Checker:
+[entropy_carrier_search.py](code/entropy_carrier_search.py).
