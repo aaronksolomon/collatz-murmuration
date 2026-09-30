@@ -1,0 +1,170 @@
+{
+  "cases": [
+    {
+      "D_mod": 15,
+      "K": 4,
+      "full_lift_count": 1,
+      "full_lift_masks": [
+        31
+      ],
+      "ideal_count": 8,
+      "max_allowed_count": 8,
+      "parent_count": 2,
+      "required_full_lift_count": 8,
+      "some_pass_count": 2,
+      "u": 8,
+      "z": 5
+    },
+    {
+      "D_mod": 31,
+      "K": 5,
+      "full_lift_count": 0,
+      "full_lift_masks": [],
+      "ideal_count": 13,
+      "max_allowed_count": 13,
+      "parent_count": 4,
+      "required_full_lift_count": 16,
+      "some_pass_count": 2,
+      "u": 8,
+      "z": 5
+    },
+    {
+      "D_mod": 31,
+      "K": 6,
+      "full_lift_count": 0,
+      "full_lift_masks": [],
+      "ideal_count": 26,
+      "max_allowed_count": 26,
+      "parent_count": 8,
+      "required_full_lift_count": 32,
+      "some_pass_count": 4,
+      "u": 8,
+      "z": 5
+    },
+    {
+      "D_mod": 5,
+      "K": 4,
+      "full_lift_count": 1,
+      "full_lift_masks": [
+        31
+      ],
+      "ideal_count": 8,
+      "max_allowed_count": 8,
+      "parent_count": 2,
+      "required_full_lift_count": 8,
+      "some_pass_count": 2,
+      "u": 11,
+      "z": 7
+    },
+    {
+      "D_mod": 5,
+      "K": 5,
+      "full_lift_count": 0,
+      "full_lift_masks": [],
+      "ideal_count": 13,
+      "max_allowed_count": 13,
+      "parent_count": 4,
+      "required_full_lift_count": 16,
+      "some_pass_count": 2,
+      "u": 11,
+      "z": 7
+    },
+    {
+      "D_mod": 5,
+      "K": 6,
+      "full_lift_count": 0,
+      "full_lift_masks": [],
+      "ideal_count": 26,
+      "max_allowed_count": 26,
+      "parent_count": 8,
+      "required_full_lift_count": 32,
+      "some_pass_count": 4,
+      "u": 11,
+      "z": 7
+    },
+    {
+      "D_mod": 13,
+      "K": 4,
+      "full_lift_count": 1,
+      "full_lift_masks": [
+        31
+      ],
+      "ideal_count": 8,
+      "max_allowed_count": 8,
+      "parent_count": 2,
+      "required_full_lift_count": 8,
+      "some_pass_count": 2,
+      "u": 13,
+      "z": 8
+    },
+    {
+      "D_mod": 13,
+      "K": 5,
+      "full_lift_count": 0,
+      "full_lift_masks": [],
+      "ideal_count": 13,
+      "max_allowed_count": 13,
+      "parent_count": 4,
+      "required_full_lift_count": 16,
+      "some_pass_count": 2,
+      "u": 13,
+      "z": 8
+    },
+    {
+      "D_mod": 45,
+      "K": 6,
+      "full_lift_count": 0,
+      "full_lift_masks": [],
+      "ideal_count": 26,
+      "max_allowed_count": 26,
+      "parent_count": 8,
+      "required_full_lift_count": 32,
+      "some_pass_count": 4,
+      "u": 13,
+      "z": 8
+    },
+    {
+      "D_mod": 13,
+      "K": 4,
+      "full_lift_count": 1,
+      "full_lift_masks": [
+        31
+      ],
+      "ideal_count": 8,
+      "max_allowed_count": 8,
+      "parent_count": 2,
+      "required_full_lift_count": 8,
+      "some_pass_count": 2,
+      "u": 17,
+      "z": 10
+    },
+    {
+      "D_mod": 29,
+      "K": 5,
+      "full_lift_count": 0,
+      "full_lift_masks": [],
+      "ideal_count": 13,
+      "max_allowed_count": 13,
+      "parent_count": 4,
+      "required_full_lift_count": 16,
+      "some_pass_count": 2,
+      "u": 17,
+      "z": 10
+    },
+    {
+      "D_mod": 61,
+      "K": 6,
+      "full_lift_count": 0,
+      "full_lift_masks": [],
+      "ideal_count": 19,
+      "max_allowed_count": 19,
+      "parent_count": 7,
+      "required_full_lift_count": 32,
+      "some_pass_count": 1,
+      "u": 17,
+      "z": 10
+    }
+  ],
+  "elapsed_seconds": 0.013718292000703514,
+  "status": "completed"
+}

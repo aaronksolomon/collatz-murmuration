@@ -969,3 +969,46 @@ but deleted by the corrected count; no such witness is supplied.
   the constructed family's growing formal CBR envelope. No paid call,
   numerical research computation, new cycle exclusion or strategy rewrite
   accompanies these reviews or the selective canonical integration.
+
+
+## A33 — Joint slot budget and the modulus-32 survivor restriction
+
+- `/root/ravn_outlook` independently accepts PUMA8/02 D5–D6 at blob
+  `c995134c66a375c58c49a9a622d38797c38ca0c5` (`aeed7b96`). Merged
+  incoming classes have disjoint state slots, actual least-period phases
+  choose u distinct slots, and the u smallest outgoing-gap labels give
+  the exact minimum total gap/excess budgets. Compare ORCA8/01 blob
+  `d1aacb087a2e2fe5a92213b560e26ae7cbe6c669`, P5 and CBR-R20/R28.
+  This is joint optimization of existing arithmetic capacities, not a new
+  congruence or demonstrated full-prior strictness.
+- D6's limiting argument is valid by finite-layer truncation followed by
+  monotone increase. Include alpha=theta explicitly for the critical limit.
+  Independently derived finite check: N+J>=8(3u-z)/17, hence the limiting
+  near-critical ratio is at least8(3-theta)/17, approximately1.1365 when
+  J=o(u). First reject N<u by ordinary packing. Singleton classes can
+  still have exact outgoing-gap incompatibility even without multiplicity
+  pressure. PUMA's subsequent D7/D8 text is outside this exact source review.
+- LOP8's registered low-binary probe completed all12 cases: four specified
+  rows, K=4,5,6. Code blob `cfa741d32b816d10f9fc66db3b105ecf5b558fbd`;
+  [manifest and evidence](../2026-09-30-cr08-LOP8-23-files/run.md). Mod16
+  permits a full lift; mod32/64 do not on these rows. Only R=2,4 survive
+  the registered mod32 checks. These are finite outward-residue observations;
+  raw JSONL is local, while code, complete summary and one exact projection
+  example are tracked. No full-mass or integer-cycle conclusion comes from
+  the sample.
+- `/root/trace_experiment_design` supplied the analytic low-cell projection
+  lemma and seven-cell mod32 derivation; LOP8 independently checked the
+  poset, normalized weights, images and small-row cases. Separate reviewer
+  `/root/ravn_outlook` independently derived and accepted the whole argument
+  from OAC blob `e902eafcbb01d6e4861a2cf8c59838f7302c3947` and RR61
+  blob `47bd38180766b862a7b1f0d4a4cf3b53dce99d71`, without using the probe.
+  **RR62 restricts the conditional rich arm to R=2,4** with parent P1/q=14
+  modulo16 or P2/q=6 modulo16. The full-row positive-strip small cases are
+  covered. Proper/nonempty mass filters remain unproved; this is neither
+  existence nor whole-row exclusion. A small inventory is justified by this
+  new obstruction, not by the previously invalid surplus-one inference.
+- Final source-to-result check accepted RR62 blob
+  `e2bf13deaa2dd8d2abeec85ceda982d0925b8e1b`, index blob
+  `40899dd59ff861431acb0e7d6b65823c77d527f0`, and L23-C7 compact at
+  `54806d04b90b0eae91b6c2a9996fa30317759312`. Reviewer
+  `/root/ravn_outlook` had no derivation role in this result.

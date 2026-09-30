@@ -580,3 +580,27 @@ surviving outer certificate would need its omitted response/closure premises
 stated. The typed failure floor still lacks a nonreusable original-orbit
 cost. No new numerical research run, paid call, whole-row exclusion or
 direction-stack reconciliation accompanies this integration.
+
+
+## Entry 15 — Five binary layers bound the exceptional inventory (2026-09-30)
+
+**Promoted: RR-R62**, following independent analytic derivation and review
+recorded in [LOP8/23](../../../coordination/rounds/cr08/2026-09-30-cr08-LOP8-23-work.md).
+The exact seven-cell low-binary order modulo32 restricts RR-R61's saturated
+survivor-rich branch to three or five filters: R=2 or4, with sign counts
+(1,2) or (2,3). Two parent projections and explicit q residues survive.
+The statement handles small-row truncations analytically. It does not assert
+that the remaining full masses or actual response filters exist.
+
+A separately registered 12-case residue projection check confirmed the
+mod16 countercontrol and mod32 restriction on four explicit rows; exact
+code, summary and a representative projection are preserved with its
+[single run record](../../../coordination/rounds/cr08/2026-09-30-cr08-LOP8-23-files/run.md).
+That computation is supporting calibration, not the uniform proof.
+
+The next local discriminator is exact simultaneous filter-mass feasibility
+and balanced nonneutrality for the two residual signatures, with every
+allowed filter choice retained. The earlier large-family question is reduced
+by a new modulus32 obstruction; surplus one alone never supplied that
+reduction. Failure or success on this small branch still leaves the
+complement-heavy alternative and its original-orbit transfer question.
