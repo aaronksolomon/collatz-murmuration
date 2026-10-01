@@ -164,3 +164,167 @@ common-parent projection control only.
 
 Code path:
 `2026-10-01-cr09-VLT9A-04-files/code/classify_d5_b11_shapes.py`.
+
+
+## Second completed run — 2026-10-01 07:57 -0700
+
+Execution stayed inside the second preregistration: K11 only, d=5, r0=2,
+all four exact B11 staircase shapes, and all q mod2048 with q=30 mod32.
+
+Write a shape as (m4,m3), where
+[
+m_4=min(ell_1,2),qquad m_3=min(ell_2,3).
+]
+The complete result is:
+
+| B11 shape | exact-core parents | q residues mod2048 admitting both source filters |
+|---|---:|---|
+| (1,1) | 2 | 30, 222, 286, 478, 606, 1342, 1598, 1726, 1790 |
+| (2,1) | 2 | none |
+| (2,2) | 2 | none |
+| (2,3) | 2 | none |
+
+Each listed q residue already satisfies q=30 mod32. A nonempty entry is only
+an outward common-parent projection control; no full mass or parent-zero claim
+is made.
+
+Because ell1>=ell2>=1, shape (1,1) means literally
+[
+(ell_1,ell_2)=(1,1).
+]
+Its exact staircase mass is
+[
+rac{S_+(H)}{3^u}
+=
+rac{1024}{6561}
+left[rac12left(1-rac23ight)
++rac14left(1-rac23ight)ight]
+=
+rac{256}{6561}
+<
+rac{513}{6561}
+=
+rac{19}{243}
+<
+rac D{3^u}.
+]
+Thus the only K11-realizable r0=2 shape is mass-infeasible as a first
+crossing. The other three shapes are common-parent impossible for every q30
+binary class.
+
+Run disposition: completed; no widening beyond the preregistered r0=2 map.
+
+
+## Third preregistration — d5 r0=3 B11 staircase-shape realization map
+
+Status before execution: **preregistered, unrun**.
+
+Purpose: audit the only d=5 starting height left after F4-C23, at the same
+K11 common-parent gate.
+
+Frozen domain:
+
+- Same universal K11 geometry, q30 R2 B6 parent and source-filter pins.
+- a=4, d=5, r0=3.
+- Staircase lengths (ell_1geell_2geell_3ge1).
+- B11 shape is determined by
+  (m_4=min(ell_1,2)),
+  (m_3=min(ell_2,3)),
+  (m_2=min(ell_3,4)).
+- Enumerate all distinct clipped triples allowed by monotonicity:
+  (1,1,1),(2,1,1),(2,2,1),(2,3,1),
+  (2,2,2),(2,3,2),(2,3,3),(2,3,4).
+- For each exact principal cone, enumerate every B11 parent down-set,
+  every legal F2+/N2 source-filter complement containing the core, and
+  all q mod2048 with q=30 mod32.
+- No exact staircase mass/row search, no beta/root filtering, no A>=11,
+  no parent-zero/returns, no K12.
+
+Limits: same finite threshold enumeration as prior audits; 8 shapes, 64 q
+classes, <200 parent candidates each; standard library only; no network,
+dependencies, paid service, E1/E2 or widening.
+
+Intended evidence: zero q-set is a uniform common-parent rejection for that
+B11 shape. Nonzero q-set is only an outward projection control.
+
+Code path:
+`2026-10-01-cr09-VLT9A-04-files/code/classify_d5_r03_b11_shapes.py`.
+
+
+## Third completed run — 2026-10-01 08:00 -0700
+
+Execution stayed inside the third preregistration: K11 only, d=5, r0=3,
+the eight possible clipped staircase shapes, and all q mod2048 with
+q=30 mod32.
+
+The complete common-parent result is:
+
+| B11 shape (m4,m3,m2) | exact-core parents | q residues mod2048 admitting both source filters |
+|---|---:|---|
+| (1,1,1) | 1 | none |
+| (2,1,1) | 1 | 94, 222, 958, 1214, 1342, 1406, 1694, 1886, 1950 |
+| (2,2,1) | 1 | none |
+| (2,3,1) | 1 | none |
+| (2,2,2) | 1 | none |
+| (2,3,2) | 1 | none |
+| (2,3,3) | 1 | none |
+| (2,3,4) | 1 | none |
+
+Thus a d5/r0=3 common-parent projection requires
+[
+(m_4,m_3,m_2)=(2,1,1).
+]
+Because (ell_1geell_2geell_3ge1), this means
+[
+ell_2=ell_3=1,qquad ell_1ge2.
+]
+
+The exact d5/r0=3 staircase mass on this shape is
+[
+rac{S_+(H)}{3^u}
+=
+rac{1024}{6561}
+left[
+rac12left(1-(2/3)^{ell_1}ight)
++rac1{12}+rac1{24}
+ight]
+=
+rac{1024}{6561}
+left[
+rac58-rac12(2/3)^{ell_1}
+ight].
+]
+Using (D/3^u>19/243=513/6561), first crossing requires
+[
+1024left[rac58-rac12(2/3)^{ell_1}ight]>513,
+]
+which fails for (ell_1le3) and holds against this floor first at
+(ell_1=4). Therefore any surviving d5/r0=3 staircase must have
+[
+ell_1ge4,qquadell_2=ell_3=1
+]
+and q mod2048 in the nine listed classes.
+
+Run disposition: completed; no widening.
+
+
+## Fourth preregistration — d6 r0=3 B11 staircase-shape realization map
+
+Status before execution: **preregistered, unrun**.
+
+Purpose: audit the only d=6 starting height left by K9-F3.23.
+
+Frozen domain:
+
+- Same K11 geometry and q30 R2 B6 parent/source pins.
+- a=4,d=6,r0=3, generator (4,6,10).
+- Lengths ell1>=ell2>=ell3>=1.
+- B11 sees one a=4 cell, up to two a=3 cells, and up to three a=2 cells:
+  shapes (1,1,1),(1,2,1),(1,2,2),(1,2,3).
+- Enumerate exact principal-cone parents, source filters, and all q mod2048
+  with q=30 mod32.
+- No row/mass search, no A>=11, no parent-zero/returns, no K12.
+
+Limits/evidence conventions identical to the prior VLT9A/04 K11 audits.
+Code:
+`2026-10-01-cr09-VLT9A-04-files/code/classify_d6_r03_b11_shapes.py`.
