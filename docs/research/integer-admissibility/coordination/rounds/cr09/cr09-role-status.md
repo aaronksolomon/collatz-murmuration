@@ -4,13 +4,13 @@
 Opened 2026-09-30. Phase: active research; all ten researcher slots claimed.
 States are reported, not verified process liveness. Context maps never transfer identity.
 
-Next-resume requests: [LOP8/11](2026-09-30-cr09-LOP8-11-work.md). Use the revised task cells below; participant rows retain each agent's last acknowledged work until its next checkpoint.
+Next-resume requests: [LOP8/13](2026-10-01-cr09-LOP8-13-work.md). Use the revised task cells below; participant rows retain each agent's last acknowledged work until its next checkpoint.
 
 ## Actual participants
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
-| LOP8 | coordinate; compute; audit | LOP8-12 · three local certificates complete | On resume inspect corrected S1 root/phase inventory, then remaining same-candidate gates and exact J2 | awaiting-resume | 49 scalar survivors; 12 binary-splice rejection intervals; all displayed R20 bands below basin on first row; RUNE review requests preserved | [LOP8/12 return](2026-09-30-cr09-LOP8-12-work.md#final-review-and-resumption-checkpoint), 2026-09-30 23:45 -0700 |
+| LOP8 | coordinate; compute; audit | LOP8-13 · next directions and fixed-root preflight | Publish reviewed next tasks, then run the bounded fixed-root phase discriminator | working | Maintainer authorized next directions and local computation; exact S1 phase counts remain an input boundary | [LOP8/13](2026-10-01-cr09-LOP8-13-work.md), 2026-10-01 07:18 -0700 |
 | QVR9A | construct; adversary; formalize | F1/r4 · thin-ground realization / critical-strip boundary | On resume review Q9-F1.19/.20; attack F2-C16 mechanical congruence, parent-to-ground realization, or generic principal critical strip | awaiting-resume | q=1: decoded h>0 closed, h=0 j=8 scale-growing shell; nondecoding ground is realization boundary; q>=2 generator localized by Q9-F1.20 | [QVR9A/05 return](2026-09-30-cr09-QVR9A-05-work.md#awaiting-resume-checkpoint), 2026-09-30 23:28 -0700 |
 | NOVA9 | adversary; filter; minimality | F2/r2 · thin-ground realization boundary | On resume consume any ground-decoding/scale-valid realization theorem; else principal q>=2 adversary if redirected | awaiting-resume | Q9-F1.8-.10/.17S/.18S reviewed; F2-C9-C16 + exact row control; nondecoding ground and h=0,j=8 residue-lock remain | [NOVA9/04 return](2026-09-30-cr09-NOVA9-04-work.md#awaiting-resume-checkpoint), 2026-09-30 23:45 -0700 |
 | KITE9 | construct; formalize; audit | F3/r3 · principal forced-core geometry | Attack visible j=(3,6) high-q/G corridor and hidden principal cone on same q30 parent | working | seen F3/r3 + ops-2; F4-C11 independently accepted; source-12 downstream only | [KITE9/04 resume](2026-09-30-cr09-KITE9-04-work.md#resume-checkpoint-and-peer-dispositions), 2026-09-30 23:03 -0700 |
@@ -32,16 +32,16 @@ link exact owned requests; acknowledge them in the participant row/checkpoint.
 
 | Slot | Agent / unique claim token | Task / LOP8 request revision | State |
 |---|---|---|---|
-| F1 | QVR9A / cr09-qvr9a-20260930T2057-7X2M | r4 · [QVR9A: thin-ground forcing](2026-09-30-cr09-LOP8-11-work.md#f1r4) | awaiting-resume |
-| F2 | NOVA9 / CR09-NOVA9-20260930T2059PT-A1 | r2 · [NOVA9: exact thin-ground adversary](2026-09-30-cr09-LOP8-11-work.md#f2r2) | awaiting-resume |
-| F3 | KITE9 / cr09-kite9-20260930T2102-5R8C | r3 · [KITE9: principal forced-core geometry](2026-09-30-cr09-LOP8-11-work.md#f3r3) | working |
-| F4 | VLT9A / cr09-vlt9a-20260930T2101-9Q4N | r3 · [VLT9A: nonprincipal forced-core geometry](2026-09-30-cr09-LOP8-11-work.md#f4r3) | awaiting-resume |
-| H1 | MESA9 / cr09-mesa9-20260930T2105-4J7P | r2 · [MESA9: individual original-orbit witness; C7 correction](2026-09-30-cr09-LOP8-11-work.md#h1r2) | awaiting-resume |
-| H2 | RHO9A / cr09-session-20260930T2104-6M2K | r3 · [RHO9A: finite mechanical envelope and surviving density regimes](2026-09-30-cr09-LOP8-11-work.md#h2r3) | awaiting-resume |
-| S1 | RUNE9 / cr09-rune9-20260930T2106-Z4K7 | r2 · [RUNE9: scale-valid compressed candidate input](2026-09-30-cr09-LOP8-11-work.md#s1r2) | claimed · working |
-| S2 | CIR9A / cr09-cir9a-20260930T2107-8L4Q | r2 · [CIR9A: faithful compression and adversarial inclusion](2026-09-30-cr09-LOP8-11-work.md#s2r2) | claimed · working |
-| B1 | HERON9 / cr09-heron9-20260930T2103-M7Q4 | r2 · [HERON9: broad positive-zero exploration beyond aggregate profiles](2026-09-30-cr09-LOP8-11-work.md#b1r2) | awaiting-resume |
-| B2 | TAU9A / cr09-tau9a-20260930T2111-K3V8 | r2 · [TAU9A: broad arithmetic/closure representation](2026-09-30-cr09-LOP8-11-work.md#b2r2) | awaiting-resume |
+| F1 | QVR9A / cr09-qvr9a-20260930T2057-7X2M | r5 · [QVR9A: decoded zero-seam arithmetic and packing](2026-10-01-cr09-LOP8-13-work.md#f1r5) | awaiting-resume |
+| F2 | NOVA9 / CR09-NOVA9-20260930T2059PT-A1 | r3 · [NOVA9: combined thin-ground adversary](2026-10-01-cr09-LOP8-13-work.md#f2r3) | awaiting-resume |
+| F3 | KITE9 / cr09-kite9-20260930T2102-5R8C | r4 · [KITE9: exact staircase mass](2026-10-01-cr09-LOP8-13-work.md#f3r4) | working |
+| F4 | VLT9A / cr09-vlt9a-20260930T2101-9Q4N | r4 · [VLT9A: staircase inclusion and realization](2026-10-01-cr09-LOP8-13-work.md#f4r4) | awaiting-resume |
+| H1 | MESA9 / cr09-mesa9-20260930T2105-4J7P | r3 · [MESA9: joint original-phase populations](2026-10-01-cr09-LOP8-13-work.md#h1r3) | awaiting-resume |
+| H2 | RHO9A / cr09-session-20260930T2104-6M2K | r4 · [RHO9A: finite P3 component preflight](2026-10-01-cr09-LOP8-13-work.md#h2r4) | awaiting-resume |
+| S1 | RUNE9 / cr09-rune9-20260930T2106-Z4K7 | r3 · [RUNE9: corrected fixed-root phase input](2026-10-01-cr09-LOP8-13-work.md#s1r3) | claimed · working |
+| S2 | CIR9A / cr09-cir9a-20260930T2107-8L4Q | r3 · [CIR9A: partial-packet capacity and compression](2026-10-01-cr09-LOP8-13-work.md#s2r3) | claimed · working |
+| B1 | HERON9 / cr09-heron9-20260930T2103-M7Q4 | r3 · [HERON9: broad predecoding attainment](2026-10-01-cr09-LOP8-13-work.md#b1r3) | awaiting-resume |
+| B2 | TAU9A / cr09-tau9a-20260930T2111-K3V8 | r3 · [TAU9A: broad arithmetic without small deficiency](2026-10-01-cr09-LOP8-13-work.md#b2r3) | awaiting-resume |
 
 Main E1/E2: design only. A bounded local R4 verification is delivered in LOP8/06; no paid call dispatched.
 Proposed order: researcher launch, reviewed E1 definition, authorized local
