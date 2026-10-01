@@ -232,3 +232,38 @@ else raise precision before interpretation.
 Hard limits: no \(\ell_k>24\), no \(\beta>20\), no more than 250,000 row
 offsets per distinct interval, no dependency install/network/paid service,
 no E1/E2, no K12 and no automatic widening.
+
+
+### F3/r4 scale-gate correction before survivor interpretation
+
+The first row found inside the preregistered algebraic domain was
+\[
+(u,z,n)=(137500000473,80432344126,217932344599),
+\]
+for \(d=5\), \(r_0=2\), \((\ell_1,\ell_2)=(9,7)\),
+\(\beta=6\), \(G=16\), \(q=158\). It satisfies the exact staircase,
+q/floor and plateau predicates but **fails an earlier applicable cycle prior**:
+AOP-R2.4 with the adopted \(x_{\min}-1\ge2^{71}\) bound requires
+\[
+u>2^{70}\bigl((1+\delta)^6-1\bigr).
+\]
+Therefore this row is retained only as a relaxed algebra control and is not
+reported as an actual-cycle survivor.
+
+Before the scale-valid rerun, add the following required predicate to the
+same frozen tuple search:
+\[
+u>2^{70}\bigl((1+\delta)^6-1\bigr).
+\]
+For the current candidate interval
+\[
+3907/34749<\delta<8/71,
+\]
+it is sufficient to begin at
+\[
+u_0=1{,}060{,}000{,}000{,}000{,}000{,}000{,}000,
+\]
+which exceeds the AOP-R2 lower bound even at the interval's upper endpoint.
+Retain the same 250,000-row offset cap, Decimal precision and all other
+limits. No widening in staircase length, \(\beta\), K-depth or model scope
+is authorized.
