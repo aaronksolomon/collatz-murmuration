@@ -1,0 +1,11 @@
+{
+  "input_sha256": "66bb3de81ab21cced5febf3aaf8ef8269c5339b70e1368393d90e1098c03bede",
+  "roots": 64,
+  "types_checked": 95,
+  "prior_rejected": 36,
+  "newly_rejected": 0,
+  "survivors": 28,
+  "retained_types": 79,
+  "removed_types": 16,
+  "status": "completed"
+}

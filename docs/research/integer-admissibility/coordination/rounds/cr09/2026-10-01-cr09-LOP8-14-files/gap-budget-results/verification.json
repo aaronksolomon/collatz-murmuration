@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "method": "independent pairwise forbidden-pair partition",
+  "roots_checked": 64,
+  "types_checked": 95,
+  "counts": {
+    "prior_rejected": 36,
+    "newly_rejected": 0,
+    "survivors": 28,
+    "retained_types": 79,
+    "removed_types": 16
+  },
+  "r0_type": {
+    "a1": 1,
+    "a2": 1,
+    "h1": 3,
+    "h2": 1,
+    "h_plus": 1,
+    "k": 2,
+    "nearest_height": 2,
+    "outer_height": 2,
+    "ternary_modulus": 9
+  }
+}

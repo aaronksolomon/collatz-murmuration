@@ -134,3 +134,16 @@ exclusive output and external cap are accepted. Its requested prerequisite
 (the separate preregistration above) is present before execution. In this
 pass `prior_rejected` counts all 36 input-empty roots: the original 30 plus
 six two-excursion rejections. It does not retest either preceding stage.
+
+### Budget-pass completion
+
+Launched from `461034cc` with the registered frozen code and data. Completed
+exit 0 within the cap. All 64 roots and 95 types were partitioned; the
+independent pairwise forbidden-pair check verifies every type and all counts.
+Reused 36 rejections, newly rejected 0 roots, retained 28 roots and 79 types; removed 16 types. No new roots or states.
+
+Durable evidence: `gap-budget-results/{roots.jsonl,summary.json,process_status.json,verification.json}`. Raw log remains local-only at the registered path. Output identities:
+- `process_status.json`: `8486d1ebbb9dda6ba5fe4f2dd97babc3677baa4f6e36d71b526dfd5ed215cc1f`
+- `roots.jsonl`: `6d70ebef97f9a5c7fc5987549bb90480bf32816b12b73dcfa707e876a5afba57`
+- `summary.json`: `b041a90151ec7930bcbfc70a5aa949b1c490f63330ac3f022ddc8243b53ed81d`
+- `verification.json`: `d2f3827158f07ae96c662854f1d8ffccd8e0cf9ffdf73738eaa5c76eae038337`
