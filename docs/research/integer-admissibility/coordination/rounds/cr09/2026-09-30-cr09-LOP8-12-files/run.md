@@ -157,3 +157,34 @@ the registered c>0 condition exactly. No materialized huge power occurs:
 only 2^b is formed, with b the bit length of the small rational envelope.
 Explicit-file Ruff passes. Independent code review is in progress; OTTR's
 mathematical transfer review is complete.
+
+### Branch B completion and review
+
+Launched from committed source 7162852e with the registered hashes. Completed
+exit 0 within the ten-second ceiling. All 12 block-count families have a
+nonempty certified rejecting interval of repetition counts; b=76. Zero target
+words or states were enumerated. The independent verifier accepts all 12
+certificates and 13 coprime small binary-word fixtures, and passes on the
+copied evidence. No research rerun occurred.
+
+IBEX independently reviewed both branch source files and accepted interval
+endpoints, complete binary-order coverage, monotonicity across every repetition
+count between endpoints, provenance and verifier checks. Its optional Mmax
+wording clarification is already explicit in the exact-launch entry above.
+OTTR's mathematical review is recorded in the owned work. These are separate
+code and mathematical reviews, not an author reread.
+
+Durable evidence: [certificates](splice-results/rows.jsonl),
+[summary](splice-results/summary.json), [status](splice-results/process_status.json)
+and [verification](splice-results/verification.json). Raw log is local only
+at the registered ignored path. Check from repository root:
+
+```bash
+.venv/bin/python docs/research/integer-admissibility/coordination/rounds/cr09/2026-09-30-cr09-LOP8-12-files/code/verify_splice.py docs/research/integer-admissibility/coordination/rounds/cr09/2026-09-30-cr09-LOP8-12-files/splice-results
+```
+
+Output SHA256 identities:
+- `process_status.json`: `2d1c78c98732ae1f83a5dda37c86203cd3cd7c05b7816ed2405af3e8e904dea7`
+- `rows.jsonl`: `12cf3ac49d01dd08fe9a22f75678f21ef61b4084fefc1714caa816903d2d8571`
+- `summary.json`: `4b03c8d0176332adc336cbee965014c9edc8daba4eaee569ad9ddb1a5bcb0971`
+- `verification.json`: `8a579bf3be2fb176e8a8eb0ea15a602af8f39b86118897ab642b9e042f68a15f`
