@@ -354,3 +354,30 @@ All shorter d6 staircase shapes are rejected uniformly for every q30 binary
 class at K11.
 
 Run disposition: completed; no widening.
+
+
+## Fifth preregistration — complete d4 B11 staircase-shape realization atlas
+
+Status before execution: **preregistered, unrun**.
+
+Purpose: complete the F4 K11 common-parent audit for the remaining a=4,d=4
+branch across r0=1,2,3.
+
+Frozen domain:
+
+- Same K11 geometry and q30 R2 B6 parent/source pins.
+- Generator (a,d)=(4,4), A=8.
+- For r0=1,2,3, enumerate every distinct clipped B11 staircase shape induced
+  by monotone lengths ell1>=ell2>=ell3>=1, with visible capacities:
+  a4 up to 3 cells, a3 up to 4 cells, a2 up to 5 cells.
+- Enumerate every exact principal-cone parent, legal F2+/N2 source filters
+  containing it, and all q mod2048 with q=30 mod32.
+- No staircase mass/row/plateau search, no beta/root filtering, no A>=11,
+  no parent-zero/returns, no K12.
+
+Limits: finite threshold enumeration only, generated clipped shapes only,
+64 q classes, <200 parent candidates per shape; standard library, no network,
+dependencies, paid service, E1/E2 or widening.
+
+Code:
+`2026-10-01-cr09-VLT9A-04-files/code/classify_d4_b11_shapes.py`.
