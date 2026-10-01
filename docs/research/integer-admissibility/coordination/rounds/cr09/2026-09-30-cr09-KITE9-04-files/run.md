@@ -267,3 +267,105 @@ which exceeds the AOP-R2 lower bound even at the interval's upper endpoint.
 Retain the same 250,000-row offset cap, Decimal precision and all other
 limits. No widening in staircase length, \(\beta\), K-depth or model scope
 is authorized.
+
+
+## F3/r4 completed scale-valid witness check
+
+Execution stayed inside the corrected preregistration. Standard-library Python
+only; no network/dependency/paid service/E1/E2/K12. Final verifier blob:
+\`5a8ab500f2c405e44289808a68ef2641a864178c\`.
+
+### Analytic max-mass pruning
+
+Using the infinite-staircase limit in K9-F3.20g and the accepted
+\(D/3^u>19/243\) floor:
+
+- \(d=5,r_0=1\) has
+  \[
+  h_{\max}=512/6561<513/6561=19/243,
+  \]
+  so it cannot cross \(D\).
+- \(d=6,r_0=1\) is still smaller, and \(d=6,r_0=2\) again has
+  \(h_{\max}=512/6561<19/243\).
+
+Therefore every mass-feasible \(d=5\) staircase has \(r_0\ge2\), and every
+mass-feasible \(d=6\) staircase has \(r_0=3\). No analogous starting-height
+exclusion fires for \(d=4\).
+
+### Scale-valid surviving packet
+
+The deterministic search found the following packet after adding the
+AOP-R2 scale gate:
+
+\[
+\begin{aligned}
+d&=5,\quad r_0=2,\quad(\ell_1,\ell_2)=(9,7),\\
+\beta&=6,\quad G=16,\quad q=158,\\
+u&=1060000000000000000593,\\
+z&=620060250764425552688,\\
+n&=1680060250764425553281.
+\end{aligned}
+\]
+
+Exact staircase data:
+\[
+h:=S_+(H)/3^u=\frac{14559488}{129140163},\qquad
+w:=s_+(c)/3^u=\frac{512}{19683}.
+\]
+The combined q/floor interval is
+\[
+\frac{3907}{34749}<\delta:=D/3^u<\frac8{71}.
+\]
+(The staircase first-crossing interval is wider on this packet.)
+High-precision verification gives
+\[
+\delta=
+0.1126165630629717099867393460458200687509512912605263484700514778\ldots
+\]
+and
+\[
+G(1+\delta)/\delta
+=
+158.07501600855367336639467663527\ldots,
+\]
+so \(q=158\). Also \(q\bmod32=30\), \(q\bmod96=62\), the allowed
+even-\(\beta\) RR-R63.1 root class.
+
+The row is coprime. Its AOP-R2 required period lower bound is
+\[
+1059020562668528922462.3966\ldots,
+\]
+while the chosen \(u\) exceeds this by
+\[
+9.794373314710781306\times10^{17}.
+\]
+
+The nearest interval-boundary margin is
+\(5.9493275056\times10^{-5}\), far above the \(10^{-40}\) interpretation
+threshold.
+
+OAC-R8 plateau checks:
+
+| level | plateau length | start phase | \(U_s\) | signed margin |
+|---:|---:|---:|---:|---:|
+| 2 | 7 | 8 | 4 | \(68.48776356\ldots\) |
+| 1 | 2 | 15 | 8 | \(76.48776356\ldots\) |
+
+Thus this exact staircase tuple is **mass/row/quotient/scale/plateau
+feasible** under the tested necessary conditions.
+
+### Remaining obligation
+
+This is not a legal full parent or actual-return witness. The packet has
+\(q=158\), matching a previously observed \(d=5\) K11 survivor residue
+class, but its exact staircase has B11 principal-core projection
+\[
+\{(3,5,8),(3,6,9),(3,7,10),(4,5,9),(4,6,10)\},
+\]
+which was not certified by the compact first stored K11 witness. Same-parent
+realization with both \(F_2^+\) and \(N_2\), the F4-C16 residual spectrum,
+and the absolute parent-zero condition remain open. Those are the assigned
+F4/r4 audit rather than grounds to widen this F3 search.
+
+Run disposition: **completed with a scale-valid mass-feasible tuple; no
+automatic widening.**
