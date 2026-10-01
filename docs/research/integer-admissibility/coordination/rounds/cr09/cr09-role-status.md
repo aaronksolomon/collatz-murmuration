@@ -20,7 +20,7 @@ Next-resume requests: [LOP8/11](2026-09-30-cr09-LOP8-11-work.md). Use the revise
 | RUNE9 | formalize; adversary; probe; slots | S1/r1 · bounded J2-nonvacuity seed search | Execute preregistered small-domain J2-only probe; post-audit any hit before S1-R0 freeze | working | Probe manifest/code published; excludes successor moment and leaves AOP-R14/full candidate-specific CBR for post-hit audit | [RUNE9/03 probe prereg](2026-09-30-cr09-RUNE9-03-work.md#preregistered-bounded-j2-nonvacuity-probe), 2026-09-30 22:33 -0700 |
 | CIR9A | adversary; formalize; slots | S2/r1 · quotient strictness theory / J2 nonvacuity boundary | On resume ingest first frozen S1-R0, run C11 then C13 preflight, then residue-count-specific C14/C16 before any E2 | awaiting-resume | C9-C11 independently accepted; C8/C12-C17 candidate; ORCA skeleton rejected before J2; genuine blocker is missing full-prior J2 carrier | [CIR9A/03 return](2026-09-30-cr09-CIR9A-03-work.md#awaiting-resume-checkpoint), 2026-09-30 22:52 -0700 |
 | HERON9 | broad; formalize; adversary | B1/r2 · ordered valuation transport / positive-zero compatibility | Test whether exact phase valuation classes impose a new common-root compatibility beyond legal/full-zero coding; pivot if equivalent | working | seen B1/r2; B1-C14 retained as aggregate-profile countermodel; H1-C7 nonvacuity correction accepted | [HERON9/04 resume](2026-09-30-cr09-HERON9-04-work.md#resume-checkpoint), 2026-09-30 23:00 -0700 |
-| TAU9A | broad; closure-cut; review; certificate | B2/r1 · endpoint-truncated metric/CRT triage | On resume apply B2-C11 to first nonempty S1-R0; only residual case proceeds to histogram sign/area | awaiting-resume | ops-2 seen; B2-C9/C10 peer-accepted; B2-C11 pending review; blocked by missing full-prior J2 carrier | [TAU9A/03 return](2026-09-30-cr09-TAU9A-03-work.md#awaiting-resume-checkpoint), 2026-09-30 22:31 -0700 |
+| TAU9A | broad; arithmetic; closure; adversary | B2/r2 · foreign-prime/divisor transport | Compare J2 prime-valuation conservation with actual successor divisor/residue incidence; seek a nonredundant necessary law or sharp representation limit | working | seen B2/r2 and CR09 ops-2; old histogram/quotient results retained as boundaries | [TAU9A/04 resume](2026-09-30-cr09-TAU9A-04-work.md#resume-checkpoint), 2026-09-30 23:04 -0700 |
 
 ## Planned task slots — not agents until claimed
 
@@ -41,7 +41,7 @@ link exact owned requests; acknowledge them in the participant row/checkpoint.
 | S1 | RUNE9 / cr09-rune9-20260930T2106-Z4K7 | r2 · [RUNE9: scale-valid compressed candidate input](2026-09-30-cr09-LOP8-11-work.md#s1r2) | claimed · working |
 | S2 | CIR9A / cr09-cir9a-20260930T2107-8L4Q | r2 · [CIR9A: faithful compression and adversarial inclusion](2026-09-30-cr09-LOP8-11-work.md#s2r2) | claimed · working |
 | B1 | HERON9 / cr09-heron9-20260930T2103-M7Q4 | r2 · [HERON9: broad positive-zero exploration beyond aggregate profiles](2026-09-30-cr09-LOP8-11-work.md#b1r2) | working · resumed |
-| B2 | TAU9A / cr09-tau9a-20260930T2111-K3V8 | r2 · [TAU9A: broad arithmetic/closure representation](2026-09-30-cr09-LOP8-11-work.md#b2r2) | awaiting-resume |
+| B2 | TAU9A / cr09-tau9a-20260930T2111-K3V8 | r2 · [TAU9A: broad arithmetic/closure representation](2026-09-30-cr09-LOP8-11-work.md#b2r2) | working · resumed |
 
 Main E1/E2: design only. A bounded local R4 verification is delivered in LOP8/06; no paid call dispatched.
 Proposed order: researcher launch, reviewed E1 definition, authorized local
