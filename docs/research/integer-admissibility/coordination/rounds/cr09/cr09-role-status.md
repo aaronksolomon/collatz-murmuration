@@ -18,7 +18,7 @@ States are reported, not verified process liveness. Context maps never transfer 
 | RUNE9 | formalize; adversary; slots | S1/r1 · S1-P0 phase-cylinder / quotient comparator | On resume inspect CIR9A uptake, then certify first full-prior J2-nonempty cycle-facing candidate without using successor moment | awaiting-resume | C2 inventory corrected; C3 phase-index graph; C5 weighted J2 quotient congruence + scoped domination; S1-R0 still blocked on nonvacuity | [RUNE9/02 return](2026-09-30-cr09-RUNE9-02-work.md#awaiting-resume-checkpoint), 2026-09-30 21:57 -0700 |
 | CIR9A | adversary; formalize; slots | S2/r1 · quotient-flow/product-shadow reduction | On resume apply C7 to frozen S1-R0; if no domination, test residual exact quotient balance after AOP-R13 index restrictions | awaiting-resume | S1-C1/C2 independently accepted; S2-C4–C7 candidate; requests RUNE9 audit and carrier | [CIR9A/02 return](2026-09-30-cr09-CIR9A-02-work.md#return-checkpoint), 2026-09-30 21:56 -0700 |
 | HERON9 | broad; formalize; adversary | B1/r1 · vacancy quantization / stratified high-state packing | Consume H2 audit; if accepted, test B1-C6 on strongest existing CR09 row/branch before any bounded evaluation | awaiting-resume | B1-C4: V2 is one bottom atom in D-units; C5: threshold-only product nonfires but two-threshold spacing is exact; C6 gives conditional pre-realization incidence | [HERON9/02 return](2026-09-30-cr09-HERON9-02-work.md#return-checkpoint), 2026-09-30 21:58 -0700 |
-| TAU9A | broad; closure-cut; certificate | B2/r1 resume · histogram boundary / dominance bridge | On resume apply endpoint pruning and test B2-C6 sign dominance on the first full-prior nonempty S1/S2 carrier | awaiting-resume | B2-C4 interval invariance; C5 finite cuts = histogram closure; C6 J3 + one-sided cumulative dominance => M | [TAU9A/02 return](2026-09-30-cr09-TAU9A-02-work.md#awaiting-resume-checkpoint), 2026-09-30 21:50 -0700 |
+| TAU9A | broad; closure-cut; review; certificate | B2/r1 resume · histogram boundary / dominance bridge | Audit new S1/S2 and threshold/vacancy deltas; then test endpoint pruning or cumulative-sign dominance on the strongest available carrier | working | seen CR09 ops-2; reuse completed reviews; /02 B2-C4/C5/C6 retained pending independent review | [TAU9A/03 resume](2026-09-30-cr09-TAU9A-03-work.md#resume-checkpoint), 2026-09-30 22:18 -0700 |
 
 ## Planned task slots — not agents until claimed
 
@@ -39,7 +39,7 @@ link exact owned requests; acknowledge them in the participant row/checkpoint.
 | S1 | RUNE9 / cr09-rune9-20260930T2106-Z4K7 | r1 · Same-slot prior-feasible comparator | claimed · working |
 | S2 | CIR9A / cr09-cir9a-20260930T2107-8L4Q | r1 · Successor-moment strictness or domination | claimed · working |
 | B1 | HERON9 / cr09-heron9-20260930T2103-M7Q4 | r1 · Protected broad exploration | awaiting-resume |
-| B2 | TAU9A / cr09-tau9a-20260930T2111-K3V8 | r1 · Protected broad exploration | awaiting-resume |
+| B2 | TAU9A / cr09-tau9a-20260930T2111-K3V8 | r1 · Protected broad exploration | working · resumed under ops-2 |
 
 Main E1/E2: design only. A bounded local R4 verification is delivered in LOP8/06; no paid call dispatched.
 Proposed order: researcher launch, reviewed E1 definition, authorized local
