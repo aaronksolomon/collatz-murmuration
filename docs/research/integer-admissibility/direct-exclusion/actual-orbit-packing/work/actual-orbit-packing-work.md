@@ -937,3 +937,16 @@ corollaries and the older-prior-rejected separation remain in CR08. No
 full-prior strictness or redundancy is inferred.
 
 [CR08 pruning, review reuse and retained boundaries](../../../coordination/rounds/cr08/2026-09-30-cr08-LOP8-31-int.md).
+
+## Entry 28 — CR09 same-root packets and closure criteria (2026-10-01)
+
+**Status: selectively integrated.** AOP-R45 consolidates reviewed root-conditioned
+packet Hall/product bounds on one physical inventory, with the root removed and
+the complete-packet equality case explicit. AOP-R46 promotes the selected earlier
+RUNE/CIR/TAU product-absorption and histogram-closure criteria. Later TAU decoder
+claims retain their separate candidate status. These are conditional/static
+interfaces; no full-prior exact-J2 survivor or independent second product cost is
+asserted. The repaired P4 depth-22 nonfiring construction and remaining ancestry,
+R28 and exact-product limits stay in the retained method-boundary records.
+
+[CR09 pruning, reused reviews, corrections and supporting algebra](../../../coordination/rounds/cr09/2026-10-01-cr09-LOP8-17-int.md#pruning-disposition).

@@ -1,6 +1,6 @@
 # Relative-Response Results
 
-Date: 2026-09-30
+Date: 2026-10-01
 
 Status: proved response identities, conditional pair classifications,
 dyadic information bounds, finite response-box criteria, erosion checksums,
@@ -5024,6 +5024,485 @@ Reviews and retained auxiliary claims:
 [CR08 closeout](../../../coordination/rounds/cr08/2026-09-30-cr08-LOP8-31-int.md).
 
 
+## RR-R64. Shared Residual Targets And A Forced-Mass Exclusion
+
+**Status: Proved conditional.** The first identity applies to any supplied
+legal common parent and contained upper core. The later exclusion assumes
+the explicit d4 geometry and pins below; it does not assert these for every
+RR-R63 parent or promote the entire finite projection atlas to a theorem.
+
+Use a row in the common domain. Write the return depth as $\beta\ge2$,
+$Q=2^{n+\beta-2}=qD+s$, $0<s<D$. Suppose upper filters $F,C$ on one legal
+parent $I$ contain the same upper filter $H$, with
+
+```math
+S_+(F)=2D+Q,\qquad S_+(C)=2D-s,\qquad
+S_+(H)=D+e,\quad0<e<D.
+\tag{RR-R64.1}
+```
+
+For $M=I\setminus H$, OAC-R24 gives the exact simultaneous realization
+condition, with all supplied membership pins retained:
+
+```math
+\begin{aligned}
+A_F,A_C&\in\mathcal U(M),\\
+S_+(A_F)&=2D+Q-S_+(H),\\
+S_+(A_C)&=2D-S_+(H)-s<S_+(H),\\
+F&=H\cup A_F,\qquad C=H\cup A_C.
+\end{aligned}
+\tag{RR-R64.2}
+```
+
+The two targets refer to the same $M$. Full parent-zero and actual-return
+conditions are additional requirements, unused in the obstruction below.
+
+### Specified d4 carrier
+
+Assume $u\ge14$, $n>17$, $z/n<3/8$. For a Frobenius cell $(a,b)$ use
+$(a,A)$ coordinates with $A=u+a-b-3$. Then
+
+```math
+s_+(a,A)=2^A3^{u+a-A-4},\qquad
+(a,A)\preceq(a',A')\iff a\ge a'\ \text{and}\ a-A\ge a'-A',
+\qquad an\le(A+3)z.
+\tag{RR-R64.3}
+```
+
+Let $H=U_I(c_H)$ for $c_H=(4,8)$ in these coordinates, with
+$S_+(H)=704\,3^{u-8}$. Put $\mathcal B_{11}=\{x:A(x)<11\}$.
+Assume the exact residual low component and plus pin are
+
+```math
+\begin{gathered}
+M\cap\mathcal B_{11}=M_{\rm lo}
+=\{c_0,c_1,c_2,e_0,g_0,i_0,j_0\},\\
+(c_0,c_1,c_2,e_0,g_0,i_0,j_0)
+=((1,0),(1,1),(1,2),(2,3),(2,4),(2,5),(3,6)),\\
+A_F\cap\mathcal B_{11}=\{c_1,c_2,g_0,i_0\},\qquad
+S_+(A_F\cap\mathcal B_{11})=510\,3^{u-8}.
+\end{gathered}
+\tag{RR-R64.4}
+```
+
+For $r=q\bmod2048$, assume one of the three low minus pins:
+
+```math
+\begin{array}{c|c|c}
+r&A_C\cap\mathcal B_{11}&\ell_r\text{ where its mass is }\ell_r3^{u-8}\\ \hline
+30&\{i_0,j_0\}&288\\
+222&\{i_0\}&96\\
+1342&\varnothing&0.
+\end{array}
+\tag{RR-R64.5}
+```
+
+These are the explicitly retained hypotheses from the reviewed d4 carrier;
+the theorem is usable directly for any legal completion with these data.
+
+**Bound Result.** Every such simultaneous realization satisfies
+
+```math
+x_{11}=(5,11)\in A_F\subseteq M,\quad x_{12}=(5,12)\notin M,
+\qquad
+M=M_{\rm lo}\sqcup\{x_{11}\}\sqcup M_{\ge14},
+\tag{RR-R64.6}
+```
+
+where every cell in $M_{\ge14}$ has $a\ge6$, $A\ge14$ and the three
+displayed components are pairwise incomparable. Define the integer
+
+```math
+b_{\rm tail}=\frac{6561(q+2)+704+\ell_r}{2048}.
+\qquad b_{\rm tail}\equiv0\text{ or }7\pmod8.
+\tag{RR-R64.7}
+```
+
+The final congruence is necessary. More sharply,
+
+```math
+q\equiv16414\pmod{32768}
+\quad\Longrightarrow\quad
+\text{no simultaneous realization satisfying (RR-R64.1)--(RR-R64.5)}.
+\tag{RR-R64.8}
+```
+
+**Proof of the component restriction.** If a residual cell with $a\le4$
+has $A-a\ge4$, it lies above $c_H$ and therefore in $H$, a contradiction.
+If $A-a<4$, it is already in $\mathcal B_{11}$. Thus every residual cell
+outside $M_{\rm lo}$ has $a\ge5$. The triangle inequality and $z/n<3/8$
+give $8a<3(A+3)$. The first possible cells at layers 11 and 12 are uniquely
+$x_{11}$ and $x_{12}$; every cell with $a\ge6$ has $A\ge14$.
+
+After removing the plus low pin, its tail target obeys
+
+```math
+T_F\equiv-14336\,3^{u-8}\pmod{2^n},\qquad \nu_2(T_F)=11,
+\qquad
+T_F-s_+(x_{11})\equiv-2^{17}3^{u-10}\pmod{2^n}.
+\tag{RR-R64.9}
+```
+
+Here $Q\equiv0\pmod{2^n}$, $D\equiv-3^u\pmod{2^n}$, and
+$s_+(x_{11})=2^{11}3^{u-10}$. The unique layer-11 cell is forced.
+If $x_{12}\in M$, upper closure forces it into $A_F$; all other remaining
+weights are divisible by $2^{13}$, so the remaining mass would have
+valuation 12, contradicting (RR-R64.9). Since $M$ is an ideal, its $a=5$
+column stops at $x_{11}$. In coordinates $(a,A-a)$, low cells have
+$a\le3,A-a\le3$, $x_{11}$ has $(5,6)$, and high cells have
+$a\ge6,A-a\ge8$. The order in (RR-R64.3) proves incomparability.
+
+**Proof of the quotient restrictions.** Subtract the minus low pin. Its
+remaining target is
+
+```math
+T_C\equiv-[6561(q+2)+704+\ell_r]3^{u-8}
+=-2^{11}b_{\rm tail}3^{u-8}\pmod{2^n}.
+\tag{RR-R64.10}
+```
+
+The three specified classes make $b_{\rm tail}$ integral. Put
+$\varepsilon=\mathbf1_{\{x_{11}\in A_C\}}$. The high-component mass is
+divisible by $2^{14}$, so $9b_{\rm tail}+\varepsilon\equiv0\pmod8$.
+This gives (RR-R64.7), with $\varepsilon=0$ in class 0 and 1 in class 7.
+If actual RR-R63 return labels are also imposed, each binary class must
+be combined with its compatible depth/root case; a binary residue alone
+does not choose a modulo-96 label.
+
+For (RR-R64.8), write $q=30+2048k$. Then $\ell_r=288$ and
+$b_{\rm tail}=103+6561k\equiv15\pmod{16}$ precisely when
+$k\equiv8\pmod{16}$. Thus the successive tail valuations, before and
+after subtracting $x_{11}$, are 11 and 14. At layer 14 the triangle bound
+gives $a<51/8$; outside the stopped $a=5$ column the unique possible cell
+is $y_{14}=(6,14)$, which is forced. The four distinct compulsory cells give
+
+```math
+\begin{aligned}
+S_+(A_C)&\ge S_+(\{i_0,j_0,x_{11},y_{14}\})\\
+&=(288\cdot81+2048\cdot9+16384)3^{u-12}\\
+&=58144\,3^{u-12}>57024\,3^{u-12}=S_+(H).
+\end{aligned}
+\tag{RR-R64.11}
+```
+
+This contradicts (RR-R64.2). If a proposed completion lacks either forced
+cell, its valuation condition already fails. No deeper reconstruction or
+parent-zero equation is used. $\square$
+
+**Scope and provenance.** VLT9A C16/C29 and LOP8/16 G2, with independent
+NOVA/IBEX/OTTR reviews recorded in the
+[CR09 integration receipt](../../../coordination/rounds/cr09/2026-10-01-cr09-LOP8-17-int.md).
+The low pins are supplied hypotheses here. The reviewed finite K11 atlas,
+d5/d6 frontiers, complete C36 CRT bookkeeping and individual packet controls
+remain supporting records there. Neither scalar compatibility nor nonrejection
+by these necessary tests establishes a legal full residual witness, parent-zero,
+an actual return, or whole-row exclusion.
+
+## RR-R65. Dyadic Landing Transport And Two Saturation Interfaces
+
+**Status: Proved conditional on the stated supplied population; saturation
+and child-minimality are imposed only where displayed.** Reuse the cylinder,
+bounded-source and parent-incidence definitions (RR-LC.1)–(RR-LC.3). In
+particular, $L\in\mathcal Z_{u,z}$ is canonically maximum-rooted,
+$E_L\ge D$, $2\le b<n$ and $P\in\operatorname{DescPref}_L(b)$. Assume
+
+```math
+\begin{gathered}
+\varnothing\ne\mathscr M\subseteq\mathscr A_P\cap\operatorname{Surv}_b(L),
+\qquad K_m\ne0\quad(m\in\mathscr M),\\
+g:=b-2,\qquad \gamma:=\operatorname{Gap}_b=2^g,\qquad
+v:=\nu_2(S_L),\qquad E_L<2\operatorname{MassStep}_b=2^{n+1}\gamma,\\
+M_m:=\operatorname{RemMass}_L(K_m),\qquad
+\mu(m):=\operatorname{NextMult}_L(m),\qquad
+\operatorname{MassSpan}_L(\mathscr M):=
+\max_{m\in\mathscr M}M_m-\min_{m\in\mathscr M}M_m.
+\end{gathered}
+\tag{RR-R65.1}
+```
+
+Here $g,\gamma,v,\mu$ are local abbreviations. The maximum-root convention
+does not assert that $x_0$ is the least orbit state.
+
+**Source floor, three-step law and neutral anti-transfer.** Without
+child-minimality,
+
+```math
+\begin{gathered}
+\operatorname{FirstShift}(L)=v+2,\qquad
+\nu_2(m)\ge v,\quad M_m>0\quad(m\in\mathscr M),\\
+\mu(m)=\frac{3^um+M_m}{2^n}\in\mathscr A_P,\qquad
+\mu(m)\in\{m-\gamma,m,m+\gamma\},\\
+\mu(m)=m
+\iff M_m=Dm
+\iff K_m\in\mathcal Z_{u,z},\ K_m<L.
+\end{gathered}
+\tag{RR-R65.2}
+```
+
+Write $\mathcal O_{\mathrm{odd}}(J)$ for the set of odd states of a
+full-zero profile $J$ on the common row. Then
+
+```math
+J,K\in\mathcal Z_{u,z},\quad J\ne K
+\Longrightarrow
+\mathcal O_{\mathrm{odd}}(J)\cap\mathcal O_{\mathrm{odd}}(K)=\varnothing.
+\tag{RR-R65.3}
+```
+
+In particular, a neutral source in (RR-R65.2) is the root of a proper
+full-zero child and is not an original-parent phase.
+
+**Exact transport and canonical landing quotas.** For a nonneutral source,
+write $\mu(m)=m+\sigma_m\gamma$, $\sigma_m\in\{-1,1\}$, and
+$a=\nu_2(m)$. Then
+
+```math
+\nu_2(\mu(m))=
+\begin{cases}
+a,&a<g,\\
+g,&a>g,\\
+g+\nu_2(m/2^g+\sigma_m)>g,&a=g.
+\end{cases}
+\tag{RR-R65.4}
+```
+
+Use the actual landing source and target sets
+
+```math
+\begin{gathered}
+\mathscr M_{\mathrm{hit}}
+:=\{m\in\mathscr M:T^n(x_0+4m)\in\mathscr O_P\},\qquad
+\mathscr T_{\mathrm{hit}}:=\mu(\mathscr M_{\mathrm{hit}})
+\subseteq\mathscr H_P,\\
+q_c:=\#\{r\in\mathscr H_P:\nu_2(r)=c\}\quad(c\ge0),\qquad
+Q_{>v}:=\sum_{c>v}q_c.
+\end{gathered}
+\tag{RR-R65.5}
+```
+
+The $q_c$ count distinct bounded parent-phase multipliers in this same
+cylinder. They may be replaced in upper bounds below by independently
+licensed upper capacities; no phase-capacity theorem is assumed here.
+
+On the **child-minimal** branch
+
+```math
+\{J\in\mathcal Z_{u,z}:J\le L\}=\{L\},
+\tag{RR-R65.6}
+```
+
+RR-R31 gives one global alias allowance:
+
+```math
+\begin{gathered}
+|\mathscr T_{\mathrm{hit}}|
+=|\mathscr M_{\mathrm{hit}}|-\epsilon_{\mathrm{hit}},\qquad
+\epsilon_{\mathrm{hit}}\in\{0,1\},\\
+\operatorname{MassSpan}_L(\mathscr M)<2\cdot3^u\gamma
+\Longrightarrow\epsilon_{\mathrm{hit}}=0,\\
+g<v\Longrightarrow
+\left\{\begin{aligned}
+\nu_2(\mu(m))&=g&& (m\in\mathscr M),\\
+|\mathscr M_{\mathrm{hit}}|&\le q_g+\epsilon_{\mathrm{hit}}.
+\end{aligned}\right.
+\end{gathered}
+\tag{RR-R65.7}
+```
+
+At the first-shift boundary $g=v$, define the landed-source mass buckets
+
+```math
+\ell_=:=\#\{m\in\mathscr M_{\mathrm{hit}}:\nu_2(M_m)=v\},\qquad
+\ell_>:=\#\{m\in\mathscr M_{\mathrm{hit}}:\nu_2(M_m)>v\}.
+\tag{RR-R65.8}
+```
+
+For every nonneutral source at $g=v$, its mass and source parity agree,
+and its endpoint lies in the opposite bucket:
+
+```math
+\begin{gathered}
+M_m/2^v=D(m/2^v)+\sigma_m2^n
+\equiv m/2^v\pmod2,\\
+\nu_2(M_m)=v\iff\nu_2(m)=v\iff\nu_2(\mu(m))>v,\\
+\nu_2(M_m)>v\iff\nu_2(m)>v\iff\nu_2(\mu(m))=v,\\
+\boxed{(\ell_>-q_v)_++(\ell_=-Q_{>v})_+
+\le\epsilon_{\mathrm{hit}}.}
+\end{gathered}
+\tag{RR-R65.9}
+```
+
+Here $(x)_+=\max\{x,0\}$; the last line assumes (RR-R65.6). The allowance
+is shared across both target buckets, not supplied separately to each.
+The mass parity and source parity are the same datum.
+
+**Bound Result. Child-minimal pre-first-shift saturation.** Add (RR-R65.6),
+$g<v$ and the saturation hypothesis
+
+```math
+N_P+|\mathscr M|=C_P.
+\tag{RR-R65.10}
+```
+
+Then
+
+```math
+\begin{gathered}
+\mathscr A_P\setminus\mathscr M=\mathscr H_P=\mathscr F_P,
+\qquad \mathscr M_{\mathrm{hit}}=\mathscr M,\\
+\boxed{|\mathscr M|\le q_g+\epsilon_{\mathrm{hit}},\qquad
+H_P\ge A_P-q_g-\epsilon_{\mathrm{hit}}.}
+\end{gathered}
+\tag{RR-R65.11}
+```
+
+No source-span or maximal-run hypothesis is needed for the all-landing
+conclusion. A strict collision-exclusion span only improves its alias
+allowance to zero.
+
+**Bound Result. Nonminimal saturation with neutral source sinks.** Drop
+(RR-R65.6), retain (RR-R65.1) and saturation (RR-R65.10), and assume the
+strict strong span
+
+```math
+\operatorname{MassSpan}_L(\mathscr M)<2\cdot3^u\gamma.
+\tag{RR-R65.12}
+```
+
+Define
+
+```math
+\begin{gathered}
+\mathscr N:=\{m\in\mathscr M:K_m\in\mathcal Z_{u,z}\},\qquad
+\mathscr U:=\mathscr M\setminus\mathscr N,\qquad
+N_{\mathrm{src}}:=|\mathscr N|,\\
+R_{\mathscr U}:=\operatorname{RunCnt}_{\gamma}(\mathscr U),
+\end{gathered}
+\tag{RR-R65.13}
+```
+
+where $\operatorname{RunCnt}_{\gamma}$ counts maximal runs of consecutive
+points with spacing $\gamma$, and is zero on the empty set. Then
+
+```math
+\begin{gathered}
+\boxed{|\mathscr T_{\mathrm{hit}}|
+=|\mathscr M_{\mathrm{hit}}|
+\ge(R_{\mathscr U}-N_{\mathrm{src}})_+,}\\
+g<v\Longrightarrow(R_{\mathscr U}-N_{\mathrm{src}})_+\le q_g,\\
+g=v\Longrightarrow(R_{\mathscr U}-N_{\mathrm{src}})_+
+\le q_v+Q_{>v}.
+\end{gathered}
+\tag{RR-R65.14}
+```
+
+At $g=v$ the two-bucket inequality (RR-R65.9) also holds with right-hand
+side zero for this nonminimal branch. $N_{\mathrm{src}}$ counts neutral
+source multipliers in the supplied population, not all proper full-zero
+children of $L$.
+
+**Proof.**
+
+1. The column mass identity from (RR-C.6) gives
+   ```math
+   S_L=\sum_{t:L_t>0}
+   2^{j_t(L)-2}(2^{L_t}-1)3^{u-1-t}.
+   ```
+   Since $j_t(L)$ is strictly increasing and the other factors in each
+   summand are odd, the first supported column is the unique term of least
+   dyadic valuation. Thus $\nu_2(S_L)=\operatorname{FirstShift}(L)-2$.
+   Every child $K\le L$ agrees with the parent's parity word before this
+   first shift. RR-R20 gives such a complete legal first word for each
+   supplied survivor. Parity coding puts the first disagreement between
+   $x_0$ and $x_0+4m$ at physical position $2+\nu_2(m)$; this cannot
+   precede the first shift. This proves the source floor.
+
+2. Terminal matching and RR-R26 give
+   $\mu(m)=(3^um+M_m)/2^n$ and $\mu(m)\equiv m\pmod\gamma$.
+   Nonempty children give $0\le M_m\le E_L$, while $Dm\le E_L$.
+   Consequently $0<\mu(m)\le E_L/D$, so the integer endpoint is bounded
+   and in the same cylinder $\mathscr A_P$. The defect
+   $M_m-Dm=2^n(\mu(m)-m)$ is a multiple of $2^n\gamma$ with absolute
+   value below $2^{n+1}\gamma$, proving the three-step law. A zero defect
+   gives $\rho(w(K_m))=D(x_0+4m)$, hence a proper full-zero child.
+   Conversely, a full-zero child has $D\mid M_m$; either nonzero defect
+   would imply $D\mid2^n\gamma$, impossible for odd $D>1$. This proves
+   the equivalence in (RR-R65.2). If $M_m=0$, positivity of $m$ forces
+   the defect to be $-2^n\gamma$, again implying $D\mid2^n\gamma$.
+   Thus all displayed mass valuations are of positive integers.
+
+3. If two full-zero profiles share an odd state, deterministic odd-state
+   dynamics give the same cyclic orbit and parity word. Coprimality of
+   $u$ and $n$ makes that word primitive, and the unique coprime
+   maximum-walk rooting makes its legal profile unique. This proves
+   (RR-R65.3). RR-R26 also makes every survivor start disjoint from the
+   parent orbit. Thus actual landing targets are external to $\mathscr M$,
+   and neutral fixed-point sources do not land on the parent.
+
+4. Factoring the smaller power of two in $m+\sigma_m2^g$ proves
+   (RR-R65.4). On the child-minimal branch RR-R31 excludes zero steps and
+   gives the unique external double fiber and its exact span
+   $2\cdot3^u\gamma$. This proves the first two lines of (RR-R65.7).
+   The source floor yields its last line. At $g=v$, division of
+   $M_m=Dm+\sigma_m2^n\gamma$ by $2^v$ gives (RR-R65.9)'s parity
+   equivalences. The two target buckets are disjoint. Each bucket's
+   positive overflow above its actual parent count is at most its alias
+   count, and the two alias counts sum to $\epsilon_{\mathrm{hit}}$.
+   This proves the quota without double-counting the allowance.
+
+5. Under (RR-R65.10), RR-R30.2 identifies
+   $\mathscr A_P\setminus\mathscr M=\mathscr H_P=\mathscr F_P$.
+   In the child-minimal pre-first-shift case every source has valuation
+   at least $v$, whereas every endpoint has valuation $g<v$. Thus every
+   endpoint lies outside $\mathscr M$ and hence in $\mathscr H_P$.
+   All sources land; (RR-R65.7) and
+   $H_P=A_P-|\mathscr M|$ prove (RR-R65.11).
+
+6. On the nonminimal branch only sources in $\mathscr U$ move. The
+   nonzero-step mass inequalities are
+   ```math
+   \mu(m)=m+\gamma\Longrightarrow Dm\le E_L-2^n\gamma,
+   \qquad
+   \mu(m)=m-\gamma\Longrightarrow Dm\ge2^n\gamma.
+   ```
+   Since $E_L<2^{n+1}\gamma$, every upward source precedes every downward
+   source. A mixed adjacent up/down pair has removed-mass difference
+   $(2^n+3^u)\gamma>2\cdot3^u\gamma$, contrary to (RR-R65.12).
+   Each maximal run of $\mathscr U$ is therefore one-directional and has
+   exactly one exit outside $\mathscr U$. Its target is either a neutral
+   source in $\mathscr N$, or a candidate outside $\mathscr M$, which
+   saturation identifies as a parent phase.
+
+7. Two nonneutral sources reaching the same multiplier $r$ must be
+   $r-\gamma$ and $r+\gamma$. Their removed masses are respectively
+   $Dr+3^u\gamma$ and $Dr-3^u\gamma$, with difference
+   $2\cdot3^u\gamma$. The strict span excludes this pair. Thus each
+   neutral source absorbs at most one run exit, and the remaining exits
+   reach distinct parent phases. It also excludes all double landing
+   fibers, proving the first line of (RR-R65.14). Transport (RR-R65.4)
+   gives its shell bounds and the zero-alias first-shift quota.
+
+**Scope.** These statements supply neither a nonempty survivor population
+nor saturation, a strong span, or a landing-parity balance. Without
+saturation, outer vacancies can receive exits. Neutral source sinks can
+make the nonminimal lower bound zero. The span in (RR-R65.12) is strict:
+equality permits both a double parent target and two exits into one neutral
+sink. Empty-child sources are excluded and remain subject to RR-R31.8;
+they cannot be removed while silently retaining saturation. The two
+saturation interfaces do not exclude the whole RR-R56 complementary
+branch. Source/filter masses alone do not create original-parent incidence.
+
+**Provenance.** MESA9/06 H1-K1/K2/K6/K8, independently accepted in
+[RHO9A/06](../../../coordination/rounds/cr09/2026-10-01-cr09-RHO9A-06-work.md#mesa-k1-disposition)
+and its
+[final dispositions](../../../coordination/rounds/cr09/2026-10-01-cr09-RHO9A-06-work.md#mesa-final-dispositions);
+RHO9A/06 H2-T1, accepted in
+[MESA9/06](../../../coordination/rounds/cr09/2026-10-01-cr09-MESA9-06-work.md#peer-rho-disposition);
+RHO9A/06 H2-T9/T12/T13, independently accepted in
+[MESA9/07](../../../coordination/rounds/cr09/2026-10-01-cr09-MESA9-07-rev.md).
+The source-floor proof includes the first-support mass decoder used by
+H1-K1. No unreviewed H1-J capacity statement is imported.
+
 ## Open Boundary
 
 The displayed intersection characterizes a proposed proper zero descendant;
@@ -5085,3 +5564,5 @@ No unrestricted reconstruction or nonreconstruction guarantee follows.
 | `RR-R61` | OAC-R13/R14 nested seam residues, RR-R23 prefix extension and RR-R31/R56 sign envelopes; TIGR7 C15–C17 and LOP8/23 source-prefix and exact saturation refinement |
 | `RR-R62` | RR-R61 saturated source inventory, OAC low-cell order and exact modulus-32 residue table; LOP8/23 independently reviewed analytic seven-cell classification |
 | `RR-R63` | RR-R20/R31/R58/R60–R62, OAC-R14/R19; TIGR C24 and D8 C1/C2/C4, accepted in LOP8/A34 and KITE7/07; common-root return and exact shared-filter restrictions |
+| `RR-R64` | OAC-R24/R26, exact low pins and positive weights; VLT C16/C29, corrected tail congruence and LOP8/16 G2; reviewed conditional d4 obstruction |
+| `RR-R65` | RR-R20/R26/R30–R31, first-support mass identity; MESA K1/K2/K6/K8 and RHO T1/T9/T12/T13, reviewed in RHO/06 and MESA/06–07; separate child-minimal and nonminimal saturation interfaces |

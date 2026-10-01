@@ -1,16 +1,16 @@
 # CR09 role-status
 
 [Direction](cr09-direct.md). [Round rules: ops-2](AGENTS.md). Coordinator: LOP8.
-Opened 2026-09-30. Phase: selective pruning/integration; HERON9 and MESA9 authorized for bounded closeout.
+Opened 2026-09-30. Closed 2026-10-01 after selective integration and both bounded closeouts.
 States are reported, not verified process liveness. Context maps never transfer identity.
 
-Latest coordination: [LOP8/17 integration and closeout tasks](2026-10-01-cr09-LOP8-17-int.md). Maintainer authorizes pruning/integration and HERON/MESA resumes for B1/r5 and H1/r5 below. Other assignments remain historical; no broad continuation. Participant rows retain owner-reported states. Publication does not launch chats.
+Closeout: [LOP8/17 pruning and canonical delivery](2026-10-01-cr09-LOP8-17-int.md#pruning-disposition). Six canonical interfaces integrated; supporting records, corrections and candidates preserved. HERON/MESA bounded tasks complete. Assignments below are historical, not a new resume queue. Participant rows retain owner-reported states; QVR9A's last working report is stale relative to the maintainer's return report. Publication does not launch chats.
 
 ## Actual participants
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
-| LOP8 | coordinate; synthesize; integrate | LOP8-17 · selective CR09 integration | Consolidate strongest reviewed statements; audit pruning coverage; receive bounded HERON/MESA closeout | working | Source reviews reused; local source-fidelity support; candidates and corrections preserved; no research computation | [LOP8/17](2026-10-01-cr09-LOP8-17-int.md), 2026-10-01 12:10 -0700 |
+| LOP8 | coordinate; synthesize; integrate | LOP8-17 · CR09 closed and selectively integrated | Use canonical OAC25/26, RR64/65, AOP45/46 and pruning map for next authorized research | awaiting-resume | HERON/MESA returns consumed; source-fidelity reviews passed; support/candidates preserved; no reruns or paid calls | [LOP8/17 closeout](2026-10-01-cr09-LOP8-17-int.md#canonical-delivery), 2026-10-01 12:27 -0700 |
 | QVR9A | construct; adversary; formalize | F1/r6 · generic principal multi-leap forcing | Couple Q9-F1.20 critical-depth generator to same residual ideal spectrum and F2-C4 rank>=13 repair | working | seen F1/r6 + ops-2; generic q>=2 carrier frozen; q30 staircase kept distinct | [QVR9A/07 resume](2026-10-01-cr09-QVR9A-07-work.md#resume-checkpoint), 2026-10-01 08:43 -0700 |
 | NOVA9 | adversary; filter; minimality | F2/r4 · target-selection boundary / reviewed compressed frontier | On resume test new forced-target or lower-rung-containment theorem against F2-C27/C32; otherwise audit new d4 shared-high-component certificate | awaiting-resume | Q9-F1.20/.29-.34 reviewed; F2-C25-C33; VLT C22-C31 + KITE F3.29/F3.33 routed with scope corrections | [NOVA9/06 return](2026-10-01-cr09-NOVA9-06-work.md#awaiting-resume-checkpoint), 2026-10-01 09:58 -0700 |
 | KITE9 | construct; formalize; audit | F3/r5 · reviewed d4 high-component frontier | On resume consume F4 spectrum audit of q49182 T7; if excluded move to reviewed d5, if realized apply C20 on same parent | awaiting-resume | C22-C26 + F3.29/.33 independently accepted; q49182 scale-valid common prefix; both C16 targets reduced to shared T7 | [KITE9/05 return](2026-10-01-cr09-KITE9-05-work.md#awaiting-resume-checkpoint), 2026-10-01 09:14 -0700 |
@@ -22,11 +22,11 @@ Latest coordination: [LOP8/17 integration and closeout tasks](2026-10-01-cr09-LO
 | HERON9 | broad; formalize; adversary | B1/r5 · delivered endpoint witness formalized | If selected for integration, obtain independent semantic review of C13; otherwise retain as adverse-control candidate | awaiting-resume | C13 exact p=2/q=16 endpoint-pinned 128-profile cube on (27,17,10), brackets and misses T=G+3D by mod72; no new search | [HERON9/07 return](2026-10-01-cr09-HERON9-07-work.md#return-checkpoint), 2026-10-01 12:10 -0700 |
 | TAU9A | broad; exact arithmetic; closure; adversary | B2/r4 · exact block-pair boundary | On resume consume exact block primitive pair/product recurrence or materially narrowed repaired root fiber; apply C9/C10 or C2/C3 respectively | awaiting-resume | P4 old-root correction consumed; C1-C18 candidate; depth-22 root-prime route nonfires; exact two-phase decoder awaits block pair; independent review pending | [TAU9A/06 return](2026-10-01-cr09-TAU9A-06-work.md#awaiting-resume-checkpoint), 2026-10-01 09:35 -0700 |
 
-## Continuing assignments — read before resuming
+## Historical assignments — round closed
 
-All ten identities and claim tokens are retained. No fresh claim or new ID
-is needed. New task revisions below take effect on authorized resume; the
-state cells retain the owners' last reports and do not announce a launch.
+All ten identities and claim tokens are retained. The tasks below record the
+completed round; they do not authorize another invocation. Future work needs
+an explicit assignment. State cells retain the owners' last reports.
 LOP8 owns task/request revisions; agents own claim cells and reported states.
 Initial `r1` refers to the task definition in the direction. Later changes
 link exact owned requests; acknowledge them in the participant row/checkpoint.
@@ -44,15 +44,15 @@ link exact owned requests; acknowledge them in the participant row/checkpoint.
 | B1 | HERON9 / cr09-heron9-20260930T2103-M7Q4 | r5 · [HERON9: formalize delivered endpoint witness](2026-10-01-cr09-LOP8-17-int.md#b1r5) | awaiting-resume |
 | B2 | TAU9A / cr09-tau9a-20260930T2111-K3V8 | r4 · [TAU9A: protected broad exact arithmetic](2026-10-01-cr09-LOP8-15-work.md#b2r4) | awaiting-resume |
 
-Main E1/E2: design only. A bounded local R4 verification is delivered in LOP8/06; no paid call dispatched.
-Proposed order: researcher launch, reviewed E1 definition, authorized local
-execution by LOP8; E2 waits for its prior-feasible carrier. No wave order required.
-Each invocation returns awaiting-resume. The maintainer starts the chats.
+The main E1/E2 designs and completed bounded local checks remain archived in
+their owned round records. No new computation or agent launch follows from
+this closed board. Future invocations still return awaiting-resume.
 
 ## Local coordinator support
 
 User-authorized support to the ten chat slots; both assistants have returned.
-Latest IBEX9/OTTR9 forced-mass review receipts are in [LOP8/16](2026-10-01-cr09-LOP8-16-work.md#validation).
+IBEX9/OTTR9 forced-mass receipts are in [LOP8/16](2026-10-01-cr09-LOP8-16-work.md#validation);
+IBEX9/OTTR9/LYNX consolidation reviews are in [LOP8/17](2026-10-01-cr09-LOP8-17-int.md#consolidation-review).
 The earlier support deliveries below remain at [LOP8/06](2026-09-30-cr09-LOP8-06-work.md).
 For chat status counts use participant rows/latest owned returns; claim-table states may lag.
 

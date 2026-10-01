@@ -4528,6 +4528,200 @@ supply the same-selection product, moment, hierarchy and support
 certificate with the stated strongest-prior restrictions. The relaxed
 separating example remains supporting coordination material.
 
+## AOP-R45. Same-Root Mandatory Packets And Product Cost
+
+**Status: Proved.** This is a necessary-condition interface for finite
+static assignments; the common context's cycle hypothesis is not assumed.
+Its application to a cycle requires an inclusion of
+the cycle's distinct odd states in the stated assignment model.
+
+Fix integers $0<u<n$, $\Lambda=2^n/3^u>1$, and one marked positive odd
+root value $r$. Every represented completion has $u$ distinct positive odd
+states, includes $r$ once, and uses the forced labels $g,f,\phi$ of
+AOP-R44.1 with $\sum_t g(x_t)=n-u$. An exact-product completion additionally
+satisfies $\prod_t f(x_t)=\prod_t x_t$, equivalently
+$\sum_t\phi(x_t)=\log\Lambda$ by AOP-R44.4. All inventories and other
+root-dependent restrictions below are evaluated at this same $r$.
+
+Let $T_i$ be disjoint classes of nonroot phases. For each $i$, suppose
+every represented completion has a height statistic $L_t$ satisfying
+
+```math
+h_{i,1}<\cdots<h_{i,m_i},\qquad
+\#\{t\in T_i:L_t\le h_{i,j}\}\ge\ell_{i,j},
+\qquad
+0=\ell_{i,0}\le\ell_{i,1}\le\cdots\le\ell_{i,m_i},
+\tag{AOP-R45.1}
+```
+
+where the $\ell_{i,j}$ are integers. Let $Y_{i,j}(r)$ be finite sets of
+positive odd physical states such that every phase counted at threshold
+$h_{i,j}$ has its state in $Y_{i,j}(r)$. Remove $r$ from every $Y_{i,j}(r)$.
+The sets may overlap; a physical state can be assigned only once.
+Put $d_{i,j}=\ell_{i,j}-\ell_{i,j-1}$ and
+$p=\sum_{i,j}d_{i,j}\le u-1$.
+
+**Bound Result.** Every completion contains a disjoint mandatory packet
+with $d_{i,j}$ phase copies eligible for $Y_{i,j}(r)$. Consequently
+
+```math
+\sum_{(i,j)\in J}d_{i,j}
+\le\left|\bigcup_{(i,j)\in J}Y_{i,j}(r)\right|
+\qquad\text{for every set of packet labels }J.
+\tag{AOP-R45.2}
+```
+
+Let $F_r$ be the minimum of $\sum_{a=1}^{p}\phi(x_a)$ over injective
+assignments of these packet copies to their eligible sets, or $+\infty$
+when no assignment exists. Write $E=\log\Lambda$. Every represented
+exact-product completion satisfies
+
+```math
+E\ge\phi(r)+F_r,\qquad
+p<u-1\ \Longrightarrow\ E>\phi(r)+F_r.
+\tag{AOP-R45.3}
+```
+
+Thus failed Hall inequalities or $\phi(r)+F_r>E$ reject the fiber;
+$\phi(r)+F_r\ge E$ suffices when $p<u-1$. When $p=u-1$, equality
+does not by itself reject. If additionally $B_{i,j}>0$ and every
+$x\in Y_{i,j}(r)$ satisfies a licensed strict ceiling $x<B_{i,j}$, then
+
+```math
+F_r\ge\sum_{i,j}d_{i,j}\phi(B_{i,j}),
+\qquad\text{strictly if }p>0\text{ and }F_r<+\infty.
+\tag{AOP-R45.4}
+```
+
+**Proof.** Within each type, choose $\ell_{i,1}$ phases below the first
+threshold. At threshold $j$, at least
+$\ell_{i,j}-\ell_{i,j-1}$ additional phases remain available. Different
+types are disjoint, so this constructs the packet. Distinct physical
+states give (AOP-R45.2); conversely these are Hall's inequalities for
+copies with identical neighborhoods within each packet label. The
+completion's packet assignment costs at least $F_r$. Its full exact
+product gives $\sum_t\phi(x_t)=E$ by AOP-R44.4. The marked root and
+every omitted phase contribute strictly positive costs, proving
+(AOP-R45.3). Finally $\phi$ is strictly decreasing on $(0,\infty)$,
+which proves (AOP-R45.4). $\square$
+
+**Scope.** The ceiling $B_{i,j}=2^{h_{i,j}+1}\Lambda r$ is available when
+the same-root CBR-Z.7 hypotheses have been supplied; it is not assumed for
+an arbitrary static assignment. Exact type labels sharing a physical
+progression do not create separate inventories. Root fibers cannot be
+pooled: exclusion over a range of roots requires exclusion in every
+allowed fiber. The packet cost is a lower bound on the same product
+resource, not a second cost to add to AOP-R44. Nonrejection by this test proves
+neither exact-product attainment nor recurrence or closure.
+
+**Provenance and reused review.** CIR9A/04 S2R2-C19--C22, reviewed by
+[TAU9A/04](../../../coordination/rounds/cr09/2026-09-30-cr09-TAU9A-04-work.md#root-fiber-peer-disposition),
+supplies root conditioning and shared inventory. CIR9A/06 S2R4-C1--C3,
+reviewed by
+[RUNE9/05](../../../coordination/rounds/cr09/2026-10-01-cr09-RUNE9-05-work.md#cir9a06-disposition),
+supplies the mandatory-packet formulation. The strictness condition in
+(AOP-R45.3) makes the complete-packet equality case explicit.
+
+## AOP-R46. Product Absorption And Successor Histogram Closure
+
+**Status: Proved.** These are consequences of exact product equality on
+one finite static assignment, not independent arithmetic resources or
+existence statements for that assignment. The common context's cycle
+hypothesis is not assumed.
+
+Fix $1\le k<u$ and $m=2\cdot3^k$. Let $x_t$ be positive odd states with
+forced successors $y_t=f(x_t)$ as in AOP-R44.1, indexed by a cyclic factor
+system. Assume
+its incoming representatives $c_t\in\{1,3,\ldots,m-1\}$ are units
+modulo $m$, and retain the exact source and shifted-successor residues:
+
+```math
+x_t=c_t+m q_t,\qquad
+y_t=c_{t+1}+m q'_t,\qquad c_u=c_0,\qquad
+q_t,q'_t\in\mathbb Z.
+\tag{AOP-R46.1}
+```
+
+Exact CBR-R20.5 factor incidence provides this hypothesis in the
+AOP-R44 carrier; it does not require $y_t=x_{t+1}$. Put
+$Q=\sum_t(q'_t-q_t)$ and $\Delta=\sum_t(y_t-x_t)$. Then
+
+```math
+\Delta=mQ.
+\tag{AOP-R46.2}
+```
+
+Suppose additionally $\prod_t y_t=\prod_t x_t$. Define
+$d_*=\gcd(m,\{c_t-c_s:0\le s,t<u\})$, with $d_*=m$ if all
+representatives coincide. Then
+
+```math
+\sum_t q'_t c_{t+1}^{-1}
+\equiv\sum_t q_t c_t^{-1}\pmod m,\qquad
+Q\equiv0\pmod{d_*}.
+\tag{AOP-R46.3}
+```
+
+**Bound Result.** If $0<x_t<B$ for every $t$ and $B>1$, then
+
+```math
+|\Delta|<uB,\qquad
+uB\le m d_*\ \Longrightarrow\ \Delta=0.
+\tag{AOP-R46.4}
+```
+
+Thus in this sufficient range the successor first moment is already
+implied by the exact product and factor incidence.
+
+**Proof.** Summing (AOP-R46.1) cancels the cyclic representatives and
+proves (AOP-R46.2). Expanding both products modulo $m^2$ gives the common
+unit factor $\prod_t c_t$ multiplied by
+$1+m\sum_t q_t c_t^{-1}$ for the sources and
+$1+m\sum_t q'_t c_{t+1}^{-1}$ for the successors.
+Cancellation and division by $m$ prove the first congruence
+in (AOP-R46.3). All representatives, hence their inverses, agree modulo
+$d_*$; canceling that unit gives the second. For $g(x)=0$,
+$f(x)-x=(x+1)/2<B$ because $x\ge1$; for $g(x)\ge1$,
+$0\le x-f(x)<x<B$. Hence $|\Delta|<uB$. Since $\Delta$ is a multiple
+of $md_*$, the displayed threshold forces zero. $\square$
+
+The following closure criterion needs no factor data. For two equal-size
+multisets $S,Y$ of positive integers with equal products, define
+
+```math
+H(T)=\#\{x\in S:x\le T\}
+-\#\{y\in Y:y\le T\},\qquad T\in\mathbb Z,
+\tag{AOP-R46.5}
+```
+
+counting multiplicities. Then
+
+```math
+\bigl[H(T)\ge0\ \forall T\bigr]
+\ \text{or}\ \bigl[H(T)\le0\ \forall T\bigr]
+\quad\Longrightarrow\quad S=Y\text{ as multisets}.
+\tag{AOP-R46.6}
+```
+
+**Proof.** Sort both multisets increasingly. One-sided cumulative
+dominance orders every pair of corresponding entries in the same
+direction. Positivity and equality of products force equality at every
+entry. $\square$
+
+**Scope.** Taking $Y=f(S)$, every nonclosed exact-product selection must
+have both signs of $H$. Neither product equality alone nor zero first
+moment supplies the one-sided dominance hypothesis. Even multiset
+closure need not give the prescribed primitive phase order, as in
+AOP-R44.6. No static full-prior survivor or strict separation between
+$\mathsf J_2$ and $\mathsf J_3$ is asserted.
+
+**Provenance and reused review.** RUNE9/01 S1-C1 and CIR9A/02 S2-C4/C7
+supply (AOP-R46.2)--(AOP-R46.4); their independent dispositions are in
+[TAU9A/03](../../../coordination/rounds/cr09/2026-09-30-cr09-TAU9A-03-work.md#peer-review-dispositions-at-first-material-boundary).
+TAU9A/03 B2-C9R/C10R supplies the histogram criterion, independently
+accepted by RUNE9 and CIR9A as recorded in the same contribution's
+[final dispositions](../../../coordination/rounds/cr09/2026-09-30-cr09-TAU9A-03-work.md#final-peer-dispositions-before-return).
+
 ## Open Boundary
 
 No result here proves that the optimized run-tail envelope excludes every
@@ -4542,6 +4736,12 @@ phases,
 that signed excursion
 rows force a proper cycle-like subchain, that the trace has a vanishing target
 coefficient, or that no nontrivial positive cycle exists.
+
+The same-root packet and quotient criteria do not establish full-prior
+$\mathsf J_2$ nonvacuity or uniform exclusion. The reviewed P4 finite-ancestry
+Hall/product nonfiring boundary is retained as a scoped method control in
+the [CR09 integration receipt](../../../coordination/rounds/cr09/2026-10-01-cr09-LOP8-17-int.md),
+not as an exact-J2 survivor or a closure theorem.
 
 ## Source Map
 
@@ -4591,3 +4791,5 @@ coefficient, or that no nontrivial positive cycle exists.
 | `AOP-R42` | `AOP-R21`; `AOP-R41`; row-content completion; mechanical backlog alignment |
 | `AOP-R43` | `AOP-R41`; geometric cylinder measure; strong law; entropy and drift bounds |
 | `AOP-R44` | `CBR-R20.5`, `AOP-R2.1`; exact outgoing valuation and strict-interval CRT counts; PUMA7 P5/IBEX7 I8, PUMA8 D5, LOP8 A4/A33/A35, ORCA8 O5–O7 and PUMA8/04 same-selection review |
+| `AOP-R45` | `AOP-R44.4`; Hall's theorem, positive packet cost; CIR9A/04 C19--C22 and CIR9A/06 C1--C3 with TAU9A/04 and RUNE9/05 reviews; `CBR-Z.7` only when its ceiling is imported |
+| `AOP-R46` | `CBR-R20.5`, `AOP-R44.4`; cyclic residue cancellation and product expansion; RUNE9/01 C1, CIR9A/02 C4/C7, TAU9A/03 C9R/C10R with recorded independent reviews |

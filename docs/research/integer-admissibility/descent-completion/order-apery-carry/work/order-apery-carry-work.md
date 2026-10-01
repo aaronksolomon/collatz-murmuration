@@ -692,3 +692,15 @@ The positive full-zero existence premise remains absent from the control;
 target translation does not prove target attainment. No computation repeated.
 
 [CR08 pruning, review reuse and retained boundaries](../../../coordination/rounds/cr08/2026-09-30-cr08-LOP8-31-int.md).
+
+## Entry 23 — CR09 principal shapes and residual certificates (2026-10-01)
+
+**Status: selectively integrated.** OAC-R25 promotes QVR's reviewed principal
+multi-leap shape classification. OAC-R26 consolidates exact clipped-path
+identities and the reviewed forced-upper-closure mass bound. Source-to-result
+review preserves witness-versus-existence scope, empty cases and the generic
+core quotient's distinction from the RR return quotient. Stronger HERON global
+maximality/proper-local-compression wording is explicitly withheld; the safe
+identities do not depend on it. No accepted census was rerun.
+
+[CR09 pruning, reviews, supporting controls and reopening conditions](../../../coordination/rounds/cr09/2026-10-01-cr09-LOP8-17-int.md#pruning-disposition).

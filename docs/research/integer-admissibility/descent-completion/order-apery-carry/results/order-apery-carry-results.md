@@ -1,6 +1,6 @@
 # Order-Apéry Carry Results
 
-Date: 2026-08-04; maintained through 2026-09-05
+Date: 2026-08-04; maintained through 2026-10-01
 
 Status: active standalone results layer; no complete positive-cycle
 exclusion claimed
@@ -2252,6 +2252,155 @@ D8-C and WOLF8/03 C4. Existing reviews and pruning disposition are linked
 in the [CR08 closeout](../../../coordination/rounds/cr08/2026-09-30-cr08-LOP8-31-int.md).
 
 
+## OAC-R25. Principal Multi-Leap First-Crossing Shapes
+
+**Status: Proved.** Work on a coprime row in the common positive domain.
+Let $I$ be a legal ideal and let $F=U_I(c)\subsetneq I$ be a principal upper
+filter inclusion-minimal among upper filters of mass at least $D$. Assume
+
+```math
+S_+(F)=qD+e,\qquad q\in\mathbb Z_{\ge2},\qquad 0<e<D,
+\qquad c=(a,b),\quad w=s_+(c)=2^\alpha3^\beta,
+\quad \alpha=u+a-b-3,\quad\beta=b-1.
+\tag{OAC-R25.1}
+```
+
+The complete list of possible shapes and necessary arithmetic is
+
+```math
+\begin{array}{c|c|c}
+\text{shape}&\text{mass}&\text{additional condition}\\ \hline
+\{c\}&qD+e=2^\alpha3^\beta&q\ge2\\
+\{(a,b),(a,b-1)\}&2D+e=5\cdot2^\alpha3^{\beta-1}
+&\beta\ge1,\quad 2e<D\\
+\{(a-j,b):0\le j<R\}&2D+e=(2^R-1)2^{\alpha-R+1}3^\beta
+&2\le R\le a,\quad\alpha\ge R-1,\quad(2^{R-1}-1)e<D.
+\end{array}
+\tag{OAC-R25.2}
+```
+
+In particular $q\ge3$ forces $F=\{c\}$. The second shape is the two-phase
+ribbon; the third is a single temporal-column stack, whose length has no
+uniform bound here.
+
+**Proof.** OAC-R5's deletion argument gives
+
+```math
+S_+(F\setminus\{c\})<D,\qquad w>(q-1)D+e.
+\tag{OAC-R25.3}
+```
+
+In reverse product order the immediate possible upper neighbors of $c$ are
+$(a-1,b)$ of weight $w/2$ and $(a,b-1)$ of weight $2w/3$. Every more distant
+point of $U_I(c)$ forces the intermediate points into $I$, because $I$ is an
+ideal. For $q\ge3$ either neighbor alone exceeds the tail budget $D$.
+Thus $F$ is a singleton.
+
+For $q=2$, both neighbors together have mass $7w/6>D$, so at most one axis
+can continue. Continuation in the $b$ direction for two steps contributes
+$(2/3+4/9)w>D$; hence that direction gives at most the two-cell ribbon.
+Its mass is $5w/3=2D+e$, and its tail $2w/3<D$ is equivalent to $2e<D$.
+Continuation only in the $a$ direction is a stack with weights
+$w,w/2,\ldots,w/2^{R-1}$. Summing them gives the third mass formula.
+Its tail is $(2^{R-1}-1)(2D+e)/(2^R-1)$; comparison with $D$ gives
+$(2^{R-1}-1)e<D$. Integrality of the top cell gives $\alpha\ge R-1$.
+No off-axis cell can occur without both immediate neighbors. $\square$
+
+**Scope.** These are necessary shape/arithmetic conditions on a supplied
+principal first crossing, not assertions that every listed parameter choice
+is legal or realized. The quotient $q$ here describes the core mass and is
+not the return quotient in RR-R63/R64. No residual target attainment follows:
+an exact neutral extension still requires
+$(m-q)D-e\in S_+(\mathcal U(I\setminus F))$ by OAC-R24.
+
+**Provenance.** QVR9A/07 F1.34, independently accepted by NOVA9/06;
+[CR09 integration and retained boundaries](../../../coordination/rounds/cr09/2026-10-01-cr09-LOP8-17-int.md).
+
+## OAC-R26. Clipped Residual Paths And Forced-Mass Certificates
+
+**Status: Proved.** Let $P=\mathcal T_{u,z}^{\mathrm{cl}}$ on a coprime
+row, let $M\subseteq P$ be a supplied legal ideal, and put $K=P\setminus M$.
+For $c\in P$ define $U_M(c)=\{y\in M:c\preceq y\}$ and
+$\kappa_M(c)=S_+(U_M(c))$. If $c\notin M$ these are empty and zero.
+Then
+
+```math
+\kappa_M(c)=\kappa_P(c)-S_+(K\cap U_P(c)).
+\tag{OAC-R26.1}
+```
+
+For a nonempty upper filter $A\subseteq M$ with minimal generators
+$c_i=(a_i,b_i)$ ordered by $a_1<\cdots<a_k$, $b_1>\cdots>b_k$,
+the join is $c_i\vee c_j=(\min(a_i,a_j),\min(b_i,b_j))$, and
+
+```math
+S_+(A)=\sum_{i=1}^k\kappa_M(c_i)
+-\sum_{i=1}^{k-1}\kappa_M(c_i\vee c_{i+1}).
+\tag{OAC-R26.2}
+```
+
+The empty filter has mass zero and uses no terms. For a supplied nonempty
+generator antichain, (OAC-R26.2) verifies its mass with at most $2k-1$
+clipped-cone values. The same identity in $P$ gives
+
+```math
+S_+(A)=\operatorname{Path}_P(K\cup A)-\operatorname{Path}_P(K),
+\qquad \operatorname{Path}_P(\varnothing)=0,
+\tag{OAC-R26.3}
+```
+
+where $\operatorname{Path}_P$ is the right side of (OAC-R26.2) using ambient
+cones. If $M=I\setminus H$ for an upper filter $H$ in a legal parent $I$,
+OAC-R24 identifies this with the residual target problem on that same parent.
+Two residual targets must use the same $M$ and its boundary.
+
+**Proof.** The disjoint split of $U_P(c)$ between $M$ and $K$ proves
+(OAC-R26.1). For any fixed cell, the set of indices $i$ with $c_i\preceq x$
+is an interval. If that interval has $h>0$ members, the first sum in
+(OAC-R26.2) counts its weight $h$ times, and consecutive intersections count
+it $h-1$ times. If the interval is empty both counts vanish. This proves
+the path identity after summing weights. Since $K$ and $K\cup A$ are upper
+in $P$, their mass difference proves (OAC-R26.3). $\square$
+
+**Bound Result.** More generally let $M$ be any finite positively weighted
+poset, $A$ an upper filter with prescribed mass $T$, and let $M_0\subseteq M$
+have inherited order and weights. If $\mathcal C_{\rm req}\subseteq M_0$
+is required to lie in $A$, define
+$U_{M_0}(\mathcal C_{\rm req})=\{y\in M_0:\exists c\in\mathcal C_{\rm req},\ c\preceq y\}$.
+Then
+
+```math
+U_{M_0}(\mathcal C_{\rm req})\subseteq A,\qquad
+S_+\bigl(U_{M_0}(\mathcal C_{\rm req})\bigr)\le T.
+\tag{OAC-R26.4}
+```
+
+Thus a forced mass $>T$ rejects the target. If $T<B$ is the available cap,
+forced mass $\ge B$ suffices. Equality with the exact target requires $A$
+to equal the charged set. The bound is uniform over unspecified completions
+only when $M_0$, its inherited weights/order and the required membership hold
+in every completion under consideration.
+
+**Proof.** Upper closure gives the inclusion; positivity gives the mass bound.
+No antichain or minimality assumption is needed. Count each cell in the union
+once. Apply the bound separately to alternative branches; their mutually
+exclusive forced memberships cannot be pooled. $\square$
+
+**Scope.** Clipped-cone values themselves can depend on the whole residual
+boundary. These formulas verify supplied witnesses and give sufficient
+rejection certificates; they do not bound the effort to find a witness,
+guarantee proper local boundary compression, or imply target attainment.
+For the full ambient triangle every nonempty upper cone contains $(1,1)$,
+so ambient intersection alone does not identify a smaller complement boundary.
+Nor is maximal mass below a target equivalent to one-cell cover inequalities.
+No such equivalence or compression assertion is imported here.
+
+**Provenance.** SDP-R18e's path identity specialized in HERON9/06 C1/C2 and
+VLT9A/05 C27; LOP8/16 G1 independently accepted by OTTR9. The
+[CR09 integration receipt](../../../coordination/rounds/cr09/2026-10-01-cr09-LOP8-17-int.md)
+records the restricted uptake of HERON's stronger wording and preserves
+the earlier source reviews.
+
 ## 3. Consequences And Exact Remaining Boundary
 
 The proved common spine is
@@ -2300,8 +2449,8 @@ The following statements are not proved here:
 3. exclusion of isolated or seam-inverted adjacent low-rung decoders;
 4. higher-skip promotion or direct decoder exclusion from a positive first
    defect;
-5. classification of principal multi-level leaps and return or contradiction
-   for nonprincipal defect transitions;
+5. residual attainment or contradiction for the principal shapes classified
+   in OAC-R25, and return or contradiction for nonprincipal defect transitions;
 6. a bounded-corner resultant theorem beyond current scoped families;
 7. a large-corner stability or exchange theorem; or
 8. the noncoprime longitudinal/transverse compatibility theorem for a defect
@@ -2355,6 +2504,8 @@ The repository-result dependency map is:
 | OAC-R22 | CCA-R11.1, OAC-R19.9/OAC-R19.12--OAC-R19.14, and directed MPFR arithmetic |
 | OAC-R23 | TB-R8.2--TB-R8.3, direct monotonic threshold algebra, and directed MPFR arithmetic |
 | OAC-R24 | OAC-R21 explicit ideal, legal upper-filter interval isomorphism; FALC F5/F6 independently accepted by KITE7/07 and WOLF8/03 |
+| OAC-R25 | OAC-R5 deletion inequality and exact neighboring weights; QVR9A/07 F1.34, accepted by NOVA9/06 |
+| OAC-R26 | SDP-R18e ordered path identity, OAC-R24 residual translation, HERON/VLT clipped cones; LOP8/16 G1 forced upper-closure mass bound |
 
 The cycle-facing coprime clause of OAC-R4 transitively uses Brox's descent
 bound, the Rhin/Simons--de Weger determinant estimate, Hercher's odd-member

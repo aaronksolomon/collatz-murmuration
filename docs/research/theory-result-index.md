@@ -11293,3 +11293,19 @@ exclusion theorem.
 [CR08 closeout and pruning disposition](integer-admissibility/coordination/rounds/cr08/2026-09-30-cr08-LOP8-31-int.md#pruning-disposition)
 records review reuse, dominated routes, finite controls and preserved unpromoted
 claims; it is the round's anti-rediscovery map, not another theorem authority.
+
+- **[Principal multi-leap first-crossing shapes (OAC-R25)](integer-admissibility/descent-completion/order-apery-carry/results/order-apery-carry-results.md#oac-r25-principal-multi-leap-first-crossing-shapes).** — *Proved.* A supplied principal inclusion-minimal first crossing of mass $qD+e$, $q\ge2$, is a singleton when $q\ge3$; for $q=2$ it is a singleton, two-phase ribbon or one-column stack with exact mass/defect conditions. No uniform stack-height bound or residual attainment follows.
+
+- **[Clipped residual paths and forced-mass certificates (OAC-R26)](integer-admissibility/descent-completion/order-apery-carry/results/order-apery-carry-results.md#oac-r26-clipped-residual-paths-and-forced-mass-certificates).** — *Proved.* Exact consecutive-join path identities evaluate a supplied residual filter with clipped cones. A universally forced upper-closure union exceeding its target rejects every compatible completion. Witness verification is not existence, and ambient cone intersection alone does not give proper local compression.
+
+- **[Shared residual targets and a forced-mass exclusion (RR-R64)](integer-admissibility/descent-completion/relative-response/results/relative-response-results.md#rr-r64-shared-residual-targets-and-a-forced-mass-exclusion).** — *Proved conditional.* On an explicitly specified d4 common-parent carrier, the plus target stops one residual column; the minus target obeys a quotient sieve and is impossible for $q\equiv16414\pmod{32768}$ by forced positive mass. Low pins are hypotheses. No full-zero or actual-return realization is asserted.
+
+- **[Dyadic landing transport and two saturation interfaces (RR-R65)](integer-admissibility/descent-completion/relative-response/results/relative-response-results.md#rr-r65-dyadic-landing-transport-and-two-saturation-interfaces).** — *Proved conditional.* Source valuation fixes landing shells with one global alias allowance. Child-minimal pre-first-shift saturation forces every supplied source to land. A separately scoped nonminimal, strictly span-bounded saturated population permits at most one run-exit absorption per neutral source. Neither population nor saturation is forced.
+
+- **[Same-root mandatory packets and product cost (AOP-R45)](integer-admissibility/direct-exclusion/actual-orbit-packing/results/actual-orbit-packing-results.md#aop-r45-same-root-mandatory-packets-and-product-cost).** — *Proved.* Cumulative type/height bounds force disjoint packets using one physical state inventory, with the marked root removed. Shared Hall and minimum-product-cost bounds reject specified root fibers; equality rejection requires a compulsory omitted phase. Nonrejection does not establish exact-product feasibility.
+
+- **[Product absorption and successor histogram closure (AOP-R46)](integer-admissibility/direct-exclusion/actual-orbit-packing/results/actual-orbit-packing-results.md#aop-r46-product-absorption-and-successor-histogram-closure).** — *Proved.* Cyclic residue incidence and exact product equality give a quantified sufficient condition for zero successor first moment. Equal products plus one-sided cumulative histogram dominance force multiset closure. Neither criterion supplies a static survivor or prescribed primitive phase order.
+
+[CR09 pruning and integration disposition](integer-admissibility/coordination/rounds/cr09/2026-10-01-cr09-LOP8-17-int.md#pruning-disposition)
+preserves reviewed projection frontiers, P4 nonfiring controls, endpoint controls,
+corrections and unselected candidates, with precise reopening conditions.

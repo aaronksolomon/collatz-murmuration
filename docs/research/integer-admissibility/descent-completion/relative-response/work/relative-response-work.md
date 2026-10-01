@@ -619,3 +619,20 @@ interfaces are preserved in the compact disposition, rather than multiplied
 into new result packages. No new whole-row exclusion is claimed.
 
 [CR08 pruning, review reuse and retained boundaries](../../../coordination/rounds/cr08/2026-09-30-cr08-LOP8-31-int.md).
+
+## Entry 17 — CR09 residual obstruction and landing transport (2026-10-01)
+
+**Status: selectively integrated.** RR-R64 gives the exact common-residual
+interface and analytic column/quotient/mass restrictions on the specified d4
+carrier. The $q\equiv16414\pmod{32768}$ exclusion charges the whole forced
+low pin and precedes full parent-zero. Finite K11 frontiers and corrected CRT
+tables remain reviewed supporting records rather than separate theorem IDs.
+
+RR-R65 consolidates reviewed source-shell transport and the two saturation
+interfaces, including MESA/07's acceptance of RHO T9/T13 and its T12 prerequisite.
+Child-minimal and nonminimal premises stay separate; the latter needs strict
+span and counts only neutral sources in the supplied population. Neither
+population nor saturation is forced. Old edge, CRT and affine-control scope
+corrections remain discoverable. No numerical research or paid call was used.
+
+[CR09 pruning, source reviews and retained boundaries](../../../coordination/rounds/cr09/2026-10-01-cr09-LOP8-17-int.md#pruning-disposition).
