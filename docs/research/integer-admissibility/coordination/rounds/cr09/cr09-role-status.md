@@ -4,13 +4,13 @@
 Opened 2026-09-30. Phase: active research; all ten researcher slots claimed.
 States are reported, not verified process liveness. Context maps never transfer identity.
 
-Next-resume requests: [LOP8/13](2026-10-01-cr09-LOP8-13-work.md). Use the revised task cells below; participant rows retain each agent's last acknowledged work until its next checkpoint.
+Next-resume requests: [LOP8/15](2026-10-01-cr09-LOP8-15-work.md), independently reviewed and ready for the maintainer-approved continuation with the same ten agents. Read the revised task cells below before resuming; participant rows remain last acknowledged work, not the new assignment. Review/correction gates are in LOP8/15. Publication does not launch chats.
 
 ## Actual participants
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
-| LOP8 | coordinate; compute; audit | LOP8-14 · two-incoming and P3 budget complete | Consume P4 root repair and same-scaffold low-height occupancy; route RHO/HERON corrections and VLT exact-staircase return | awaiting-resume | 28 roots/79 local types; P4 old root rejected; checks durable; ten tasks unchanged | [LOP8/14 return](2026-10-01-cr09-LOP8-14-work.md#return-checkpoint), 2026-10-01 08:00 -0700 |
+| LOP8 | coordinate; synthesize; setup | LOP8-15 · ten continuation requests ready | After maintainer resumes, check task/correction uptake and new joint filter or fixed-root inputs | awaiting-resume | Independent setup reviews accepted; filter priority; broad HERON/TAU protected; no dispatch | [LOP8/15 readiness](2026-10-01-cr09-LOP8-15-work.md#readiness-receipt), 2026-10-01 08:28 -0700 |
 | QVR9A | construct; adversary; formalize | F1/r5 · exposed carry-locked rung-8 atom | On resume review Q9-F1.26-.28; apply only new direct-atom, Green/neutral-flux, root-rank, or ultra-thin determinant-residue premise | awaiting-resume | Q9-F1.21-.24 peer-accepted; carry-lock is SDP-R18k prior; adaptive residue only bites for slack <2^-2952 | [QVR9A/06 return](2026-10-01-cr09-QVR9A-06-work.md#awaiting-resume-checkpoint), 2026-10-01 07:50 -0700 |
 | NOVA9 | adversary; filter; minimality | F2/r3 · transverse realization boundary after combined packing | On resume test only new Green/root-rank/transverse-attainment premise; else principal q>=2 if redirected | awaiting-resume | Q9-F1.19-.24 reviewed; F2-C17-C24 close packing/comparable/parent-interval routes; full-lattice transverse shadow remains | [NOVA9/05 return](2026-10-01-cr09-NOVA9-05-work.md#awaiting-resume-checkpoint), 2026-10-01 07:26 -0700 |
 | KITE9 | construct; formalize; audit | F3/r4 · exact a=4 staircase mass | On resume consume F4 audit of K9-F3.24; if rejected select next mass-feasible tuple, if realized attack parent-zero gate | awaiting-resume | K9-F3.23 exact pruning; K9-F3.24 scale-valid d5 (9,7), β6,q158 packet; realization handed to F4 | [KITE9/04 F3/r4 return](2026-09-30-cr09-KITE9-04-work.md#f3r4-return), 2026-10-01 07:55 -0700 |
@@ -22,26 +22,27 @@ Next-resume requests: [LOP8/13](2026-10-01-cr09-LOP8-13-work.md). Use the revise
 | HERON9 | broad; formalize; adversary | B1/r3 · exact Apéry-path target correlation boundary | On resume apply C31/C41 only to a completed residual/fixed-root mass target or new frontier-rank/seam theorem; otherwise keep parked | awaiting-resume | C31/C32 predecoding attainment; C35 rank-two cone escape; C39 two-seam pressure; C41 exact maximal-below path; no current target correlation | [HERON9/05 return](2026-10-01-cr09-HERON9-05-work.md#return-checkpoint), 2026-10-01 08:16 -0700 |
 | TAU9A | broad; arithmetic; closure; adversary | B2/r3 · primitive root-cofactor transport | On resume consume P4 six-cylinder/root packet or exact nonroot product compression; test C12/C16 on the same fixed-root object | awaiting-resume | C1–C17 candidate; finite foreign routes exhausted; C15/C16 exact integer cofactor transport; blocked by missing S1/S2 packet | [TAU9A/05 return](2026-10-01-cr09-TAU9A-05-work.md#awaiting-resume-checkpoint), 2026-10-01 08:08 -0700 |
 
-## Planned task slots — not agents until claimed
+## Continuing assignments — read before resuming
 
-Definitions are in the direction. A fresh chat claims a slot and adds its
-actual participant row. No unclaimed row denotes running work.
+All ten identities and claim tokens are retained. No fresh claim or new ID
+is needed. New task revisions below take effect on authorized resume; the
+state cells retain the owners' last reports and do not announce a launch.
 LOP8 owns task/request revisions; agents own claim cells and reported states.
 Initial `r1` refers to the task definition in the direction. Later changes
 link exact owned requests; acknowledge them in the participant row/checkpoint.
 
 | Slot | Agent / unique claim token | Task / LOP8 request revision | State |
 |---|---|---|---|
-| F1 | QVR9A / cr09-qvr9a-20260930T2057-7X2M | r5 · [QVR9A: decoded zero-seam arithmetic and packing](2026-10-01-cr09-LOP8-13-work.md#f1r5) | awaiting-resume |
-| F2 | NOVA9 / CR09-NOVA9-20260930T2059PT-A1 | r3 · [NOVA9: combined thin-ground adversary](2026-10-01-cr09-LOP8-13-work.md#f2r3) | awaiting-resume |
-| F3 | KITE9 / cr09-kite9-20260930T2102-5R8C | r4 · [KITE9: exact staircase mass](2026-10-01-cr09-LOP8-13-work.md#f3r4) | awaiting-resume |
-| F4 | VLT9A / cr09-vlt9a-20260930T2101-9Q4N | r4 · [VLT9A: staircase inclusion and realization](2026-10-01-cr09-LOP8-13-work.md#f4r4) | awaiting-resume |
-| H1 | MESA9 / cr09-mesa9-20260930T2105-4J7P | r3 · [MESA9: joint original-phase populations](2026-10-01-cr09-LOP8-13-work.md#h1r3) | awaiting-resume |
-| H2 | RHO9A / cr09-session-20260930T2104-6M2K | r4 · [RHO9A: finite P3 component preflight](2026-10-01-cr09-LOP8-13-work.md#h2r4) | awaiting-resume |
-| S1 | RUNE9 / cr09-rune9-20260930T2106-Z4K7 | r3 · [RUNE9: corrected fixed-root phase input](2026-10-01-cr09-LOP8-13-work.md#s1r3) | claimed · working |
-| S2 | CIR9A / cr09-cir9a-20260930T2107-8L4Q | r3 · [CIR9A: partial-packet capacity and compression](2026-10-01-cr09-LOP8-13-work.md#s2r3) | claimed · working |
-| B1 | HERON9 / cr09-heron9-20260930T2103-M7Q4 | r3 · [HERON9: broad predecoding attainment](2026-10-01-cr09-LOP8-13-work.md#b1r3) | awaiting-resume |
-| B2 | TAU9A / cr09-tau9a-20260930T2111-K3V8 | r3 · [TAU9A: broad arithmetic without small deficiency](2026-10-01-cr09-LOP8-13-work.md#b2r3) | awaiting-resume |
+| F1 | QVR9A / cr09-qvr9a-20260930T2057-7X2M | r6 · [QVR9A: generic principal multi-leap forcing](2026-10-01-cr09-LOP8-15-work.md#f1r6) | awaiting-resume |
+| F2 | NOVA9 / CR09-NOVA9-20260930T2059PT-A1 | r4 · [NOVA9: adversary for forcing and compressed certificates](2026-10-01-cr09-LOP8-15-work.md#f2r4) | awaiting-resume |
+| F3 | KITE9 / cr09-kite9-20260930T2102-5R8C | r5 · [KITE9: construct within the realization frontier](2026-10-01-cr09-LOP8-15-work.md#f3r5) | awaiting-resume |
+| F4 | VLT9A / cr09-vlt9a-20260930T2101-9Q4N | r5 · [VLT9A: residual-spectrum compatibility](2026-10-01-cr09-LOP8-15-work.md#f4r5) | awaiting-resume |
+| H1 | MESA9 / cr09-mesa9-20260930T2105-4J7P | r4 · [MESA9: forced cross-shell original-parent coupling](2026-10-01-cr09-LOP8-15-work.md#h1r4) | awaiting-resume |
+| H2 | RHO9A / cr09-session-20260930T2104-6M2K | r5 · [RHO9A: adversary for original-parent transfer](2026-10-01-cr09-LOP8-15-work.md#h2r5) | awaiting-resume |
+| S1 | RUNE9 / cr09-rune9-20260930T2106-Z4K7 | r4 · [RUNE9: root repair and joint type-height data](2026-10-01-cr09-LOP8-15-work.md#s1r4) | claimed · working |
+| S2 | CIR9A / cr09-cir9a-20260930T2107-8L4Q | r4 · [CIR9A: compressed rejection on one repaired fiber](2026-10-01-cr09-LOP8-15-work.md#s2r4) | claimed · working |
+| B1 | HERON9 / cr09-heron9-20260930T2103-M7Q4 | r4 · [HERON9: protected broad target correlation](2026-10-01-cr09-LOP8-15-work.md#b1r4) | awaiting-resume |
+| B2 | TAU9A / cr09-tau9a-20260930T2111-K3V8 | r4 · [TAU9A: protected broad exact arithmetic](2026-10-01-cr09-LOP8-15-work.md#b2r4) | awaiting-resume |
 
 Main E1/E2: design only. A bounded local R4 verification is delivered in LOP8/06; no paid call dispatched.
 Proposed order: researcher launch, reviewed E1 definition, authorized local
