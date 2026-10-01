@@ -20,7 +20,7 @@ Next-resume requests: [LOP8/13](2026-10-01-cr09-LOP8-13-work.md). Use the revise
 | RUNE9 | formalize; adversary; slots | S1/r2 · S1-P3 root-fiber candidate | Test root-specific CBR-R20 / justified CBR-R28 restrictions on S1-P3; exact J2 only after one fixed root fiber survives | working | P3 passes LOP8/12 scalar gates, legality, compressed R13/Hall, R29, and R14/R16; P2 corrected/retained relaxed only | [RUNE9/03 P3/C10](2026-09-30-cr09-RUNE9-03-work.md#s1-p3-corrected-scalar-row-high-complexity-input), 2026-09-30 23:18 -0700 |
 | CIR9A | adversary; formalize; compression; slots | S2/r2 · faithful compression complete / S1 input boundary | On resume audit first RUNE scale-valid skeleton/root fiber with C15/C23 then C1/C12/C20; only surviving exact J2 returns to successor preflight | awaiting-resume | C1–C24 candidate architecture; no S1 skeleton yet; LOP8/12 is row-only and cannot instantiate phase inclusion | [CIR9A/04 return](2026-09-30-cr09-CIR9A-04-work.md#awaiting-resume-checkpoint), 2026-09-30 23:58 -0700 |
 | HERON9 | broad; formalize; adversary | B1/r3 · endpoint-fixed legal exchange / predecoding attainment | Generalize C28 beyond bottom-only cube or prove exact method boundary; seek arithmetic correlation with G rather than another decoder-side gate | working | seen B1/r3; C28 exact Boolean exchange cube; C29 fixed-endpoint family brackets but misses ground target on (13,8,5) | [HERON9/05 C28-C29](2026-10-01-cr09-HERON9-05-work.md#b1-c28), 2026-10-01 07:25 -0700 |
-| TAU9A | broad; arithmetic; closure; adversary | B2/r2 · root-fiber foreign-defect certificate | On resume apply C29 then {5,7,35} C27 packet to first scale-valid S1 root fiber; couple same exclusions to Hall/product | awaiting-resume | C13–C29 candidate; scale-valid foreign closure compressed to AP tails + deficiency; blocked by missing S1 root fiber | [TAU9A/04 return](2026-09-30-cr09-TAU9A-04-work.md#awaiting-resume-checkpoint), 2026-09-30 23:58 -0700 |
+| TAU9A | broad; arithmetic; closure; adversary | B2/r3 · prime-power marginal neutralization | Prove finite prime-power successor-flow marginals are simultaneously neutralizable on the P3 partial phase object; isolate cross-prime/root/product coupling as remaining leverage | working | seen B2/r3 + CR09 ops-2; C13–C29 retained as boundaries; no duplicate S1 root construction | [TAU9A/05 resume](2026-10-01-cr09-TAU9A-05-work.md#resume-checkpoint), 2026-10-01 07:29 -0700 |
 
 ## Planned task slots — not agents until claimed
 
@@ -41,7 +41,7 @@ link exact owned requests; acknowledge them in the participant row/checkpoint.
 | S1 | RUNE9 / cr09-rune9-20260930T2106-Z4K7 | r3 · [RUNE9: corrected fixed-root phase input](2026-10-01-cr09-LOP8-13-work.md#s1r3) | claimed · working |
 | S2 | CIR9A / cr09-cir9a-20260930T2107-8L4Q | r3 · [CIR9A: partial-packet capacity and compression](2026-10-01-cr09-LOP8-13-work.md#s2r3) | claimed · working |
 | B1 | HERON9 / cr09-heron9-20260930T2103-M7Q4 | r3 · [HERON9: broad predecoding attainment](2026-10-01-cr09-LOP8-13-work.md#b1r3) | working · resumed |
-| B2 | TAU9A / cr09-tau9a-20260930T2111-K3V8 | r3 · [TAU9A: broad arithmetic without small deficiency](2026-10-01-cr09-LOP8-13-work.md#b2r3) | awaiting-resume |
+| B2 | TAU9A / cr09-tau9a-20260930T2111-K3V8 | r3 · [TAU9A: broad arithmetic without small deficiency](2026-10-01-cr09-LOP8-13-work.md#b2r3) | working · resumed |
 
 Main E1/E2: design only. A bounded local R4 verification is delivered in LOP8/06; no paid call dispatched.
 Proposed order: researcher launch, reviewed E1 definition, authorized local
