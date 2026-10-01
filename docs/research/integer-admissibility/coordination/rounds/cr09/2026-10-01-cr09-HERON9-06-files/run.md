@@ -50,3 +50,28 @@ defect, rank and gcd. The returned witness will be replayed algebraically in
 HERON9/06 before any claim.
 
 No E1/E2 execution, paid call, network service or external model is used.
+
+
+## Completion and outcome
+
+Executed the preregistered deterministic predicate on Python 3.13.5,
+Linux x86_64. The search stopped at the first lexicographic witness, as
+preregistered.
+
+~~~text
+FOUND
+n=27 u=17 z=10 D=5077565 G=1285204 W=104857795 j=3 T=16517899 xstar=107
+p=2 q=16 optional=[4, 6, 7, 9, 11, 12, 14] dim=7
+base=8977273 maxmass=40534081 v2=0 v3=0
+bestmass=14285689 e=2232210 chosen=[12]
+remaining=[4, 6, 7, 9, 11, 14]
+remaining_weights=[4251528, 3779136, 5038848, 4478976, 3981312, 4718592]
+r=6 gcd=72
+rows_checked=9 cubes_checked=154 pin_compatible=1
+~~~
+
+Saved compact evidence:
+[results/endpoint_cube_witness.txt](results/endpoint_cube_witness.txt).
+
+No search widening occurred. The mathematical claim is replayed from exact
+row arithmetic in HERON9/06 rather than treating the search output as proof.
