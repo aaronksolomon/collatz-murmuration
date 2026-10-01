@@ -60,3 +60,115 @@ not use K9-F3.20 as an oracle beyond the definition H=U_I(c).
   limit is exceeded.
 
 Execution result and script hash are appended only after the run.
+
+
+## Completed run — 2026-09-30 23:32 -0700
+
+Environment: Python 3.13.5. Exact checker blob:
+\`4bb9df11b41eaad449ad782dd293e97c7f4ba0b6\`. Frozen domain and limits were unchanged. No dependency,
+network, paid service, external model, E1/E2 execution, K12 expansion or
+automatic retry was used.
+
+Terminal counters:
+
+\[
+|\mathcal B_{11}|=27,\qquad
+\text{eligible parent projections}=26.
+\]
+
+| hidden generator \(d_0\) | parents containing generator | child-pair checks | survivor controls stored |
+|---:|---:|---:|---:|
+| 4 | 25 | 96 | 3 |
+| 5 | 22 | 674 | 20 (storage cap reached) |
+| 6 | 16 | 683 | 20 (storage cap reached) |
+
+The storage cap limits printed witnesses only; the check stopped storing after
+20 rather than claiming an exhaustive survivor count. Since each branch had
+a survivor before that cap, the intended discriminator is resolved: none of
+the three a=4 hidden-generator positions is rejected by the frozen K11
+projection.
+
+Compact first controls:
+
+### \(d_0=4\)
+
+\[
+q\equiv30\pmod{2048}.
+\]
+
+Parent:
+\[
+\begin{aligned}
+\{&(1,-1,0),(1,0,1),(1,1,2),\\
+ &(2,1,3),(2,2,4),(2,3,5),(2,4,6),\\
+ &(3,3,6),(3,4,7),(3,5,8),\\
+ &(4,4,8),(4,5,9)\}.
+\end{aligned}
+\]
+
+Principal core:
+\[
+\{(2,4,6),(3,4,7),(3,5,8),(4,4,8),(4,5,9)\}.
+\]
+
+One compatible plus filter:
+\[
+\{c_1,c_2,g,i,(2,4,6),(3,4,7),(3,5,8),(4,4,8),(4,5,9)\}.
+\]
+
+One compatible \(N_2\) filter:
+\[
+\{i,(2,4,6),(3,3,6),(3,4,7),(3,5,8),(4,4,8),(4,5,9)\}.
+\]
+
+### \(d_0=5\)
+
+First stored control:
+\[
+q\equiv158\pmod{2048}.
+\]
+Parent:
+\[
+\{c_0,c_1,c_2,e,g,i,(3,3,6),(4,4,8),(4,5,9),(4,6,10)\}.
+\]
+Principal core:
+\[
+\{(4,5,9),(4,6,10)\}.
+\]
+Compatible plus filter:
+\[
+\{c_1,c_2,g,i,(3,3,6),(4,5,9),(4,6,10)\}.
+\]
+Compatible \(N_2\):
+\[
+\{i,(4,4,8),(4,5,9),(4,6,10)\}.
+\]
+
+### \(d_0=6\)
+
+First stored control:
+\[
+q\equiv158\pmod{2048}.
+\]
+Same displayed parent as the \(d_0=5\) control. Principal core:
+\[
+\{(4,6,10)\}.
+\]
+The same displayed plus and \(N_2\) filters contain it and satisfy the direct
+mod-2048 targets.
+
+## Interpretation
+
+These are **outward low-projection controls**, not legal full-mass parents,
+integer cycles or actual-return witnesses. They deliberately omit the exact
+full principal-core mass condition \(D<S_+(H)<2D\), the exact quotient
+floor, high cells \(A\ge11\), full parent-zero arithmetic and actual return
+attainment. Their value is adversarial: the simultaneous common-parent
+order plus exact binary source residues through K11 do not exclude the
+remaining a=4 principal positions.
+
+The earliest missing premise is therefore not another shallow binary bit.
+It is a full-mass/row or parent-truncation condition tying the exact staircase
+mass to \(D\), or a genuinely new same-parent source/response condition.
+
+Run disposition: **completed; no widening authorized or requested.**
