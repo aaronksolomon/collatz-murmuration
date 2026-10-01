@@ -1,15 +1,14 @@
 # Round <stable ID> — <target>
 
-This template is for an agent-owned contribution. Once a round is adopted,
-Codex may consolidate its live proposal set into the special shared
-`rounds/TOPIC/TOPIC-launch.md` contract described in [AGENTS](AGENTS.md). A
-launch file has no date, `AGENTID` or contribution number and is not an agent
-lane return. An adopted fluid-team round instead uses `TOPIC-direct.md` and
-`TOPIC-role-status.md` under the scoped fluid-team rules; never use both `direct`
-and `launch` as live contracts. Drafting a contract does not activate a round.
+This template is for an agent-owned contribution under [AGENTS](AGENTS.md).
+A round uses `rounds/TOPIC/AGENTS.md`, `TOPIC-direct.md` and
+`TOPIC-role-status.md`; there is no separate launch contract. The local
+`AGENTS.md` links the shared operating rules, direction and board. Before launch,
+complete the [setup checks](AGENTS.md#before-launch-or-a-new-resume-wave)
+in the existing preparation contribution. Drafting does not activate a round.
 
 Lane ID: TOPIC/AGENTID/NN
-Type: work | rev | int | prop | task
+Type: work | rev | int | prop
 Path: rounds/TOPIC/YYYY-MM-DD-TOPIC-AGENTID-NN-TYPE.md
 Created: YYYY-MM-DD HH:MM:SS ±HH:MM (America/Los_Angeles)
 Persistent agent ID: <one ID per agent instance, unchanged across rounds/remits>
@@ -39,19 +38,23 @@ authoring instance, not its remit; retain it across rounds. `NN` advances within
 
 Minimal invocation after explicit launch:
 
-> You are `AGENTID`. Work in `rounds/TOPIC/`. Read the frozen `TOPIC-direct.md`,
-> the applicable agent rules and current `TOPIC-role-status.md`; verify invocation
-> authority, inspect relevant new work, choose a role/target and next discriminator,
-> publish owned work, update your row, and begin.
+> You are `AGENTID`. Work in `rounds/TOPIC/`: read its local `AGENTS.md`, the
+> frozen direction and live board, retain or safely claim your reserved identity,
+> follow the current assignment, publish partials and continue useful authorized
+> research through the invocation, then leave a reasoned `awaiting-resume`
+> checkpoint at a genuine stopping boundary.
 
 The actual prompt supplies the repository and full round path. Retain a continuing
-instance's verified identity; assign a new instance an unused ID. During preparation,
+instance's verified identity; a fresh instance claims a pre-named unused ID under
+the round's race protocol. During preparation,
 use a review/planning remit instead: the startup text is not launch authorization.
 Keep role tags, target/discriminator and last relevant read checkpoint in the owned
 header or latest entry. Follow [the operating loop](AGENTS.md#fluid-team-operating-loop)
 at consequential checkpoints, not on a polling schedule. Answer handoffs explicitly;
-mark candidate-dependent conclusions conditional. When ending unfinished work,
-record `awaiting-resume` and the next action instead of implying background work.
+mark candidate-dependent conclusions conditional. A first result, failed route,
+completed initial task or pending reply does not end the invocation. On every
+return of control record `awaiting-resume`, a concrete stopping reason and enough
+repository context to resume without the previous chat, including after task completion.
 
 ## Contract
 
@@ -109,6 +112,9 @@ the mathematical revision.
 
 ## Return and disposition
 
+- **Stop / resume:** actual reason for returning, authorized alternatives considered,
+  last source/request cutoff and agent state `awaiting-resume`; publication alone
+  does not restart a session.
 - **Established / refuted / conditional:** exact claims and authoritative sources.
 - **Changed picture / debt:** only the new information and narrowest remaining gap.
 - **Evidence:** source receipt (baseline, direction/round, used IDs/paths, named

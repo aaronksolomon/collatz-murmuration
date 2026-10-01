@@ -1,8 +1,10 @@
 # Coordination agents
 
-This is the complete operating contract for research assignments in
-`docs/research/integer-admissibility/coordination/`. Read this file and the
-round's `TOPIC-direct.md`; load mathematical sources as needed. The root
+This is the shared operating contract for research assignments in
+`docs/research/integer-admissibility/coordination/`. Read this file, the
+round-local `AGENTS.md` and the round's `TOPIC-direct.md`; load mathematical
+sources as needed. The local file identifies any maintainer-authorized
+operational amendments and their precedence. The root
 `AGENTS.md` governs Codex repository engineering and integration, not this
 research workflow. Do not onboard through that file or its linked procedures
 for a coordination assignment. README, templates and historical process records
@@ -99,6 +101,24 @@ the header or latest entry; do not duplicate a per-file read manifest.
 
 ## Fluid-team operating loop
 
+- **Sustain the invocation.** Publish useful partials and keep working. A first
+  result, failed route, completed initial task, pending peer reply or successful
+  publication is not by itself a reason to return control. Continue with the
+  next useful discriminator under the current assignment; when that branch
+  depends on a reply, take up an independent in-scope question or relevant peer
+  audit. A finished contribution may be followed by the next owned contribution
+  during the same invocation. Preserve explicit maintainer priorities and task
+  assignments; this rule does not permit a direction or resource expansion.
+  Check relevant updates at substantive boundaries rather than ending the
+  invocation merely to request another resume.
+- **End for a real reason.** Return at an explicit stop, an actual execution
+  limit, or a demonstrated lack of useful authorized work after considering
+  independent alternatives. Record the concrete stopping reason and alternatives
+  considered in the owned checkpoint; do not invent a time/token limit or call
+  one pending dependency a global block. If context is tight, leave a compact
+  durable checkpoint and continue when the interface permits. Do not fill time
+  with polling, artificial delays, duplicate checks or cosmetic work. There is
+  no minimum elapsed-time or result-count quota.
 - **Work in substantive blocks.** At start/resume, after a consequential
   discriminator, before a major commitment and before return, inspect relevant
   changes. Respond to requests, reconsider the target and publish usable deltas.
@@ -138,6 +158,14 @@ action and enough context to resume without reconstructing the conversation.
 
 `returned`, `awaiting-resume` and `parked` may transition to `working` after an
 authorized invocation; record the selected target and any change of role.
+
+When returning control, use `awaiting-resume` for the agent even if its current
+task is complete; record completion or a parked route in the owned checkpoint.
+Give the stopping reason, exact next action, dependencies and last source/request
+revision there, with enough context to resume from the repository without access
+to the previous chat. These rules govern return state, not a reason to return
+early. A board-write failure does not prevent publishing the owned checkpoint;
+record the stale board state there and reconcile only owned cells when possible.
 
 Update only your row at startup, material pivot, actionable partial/correction
 and suspension/return. Include a timestamp and exact section link. The board is
@@ -274,8 +302,12 @@ IDs for fresh chats. Workers claim those reserved names rather than inventing
 codes. Unclaimed reservations are not active participants. Preserve existing
 claimed identities; this rule does not rename the current CR09 team.
 
-The sole round contract is `rounds/TOPIC/TOPIC-direct.md`; the separate `launch`
-contract and fixed-lane workflow are superseded. Planners and the maintainer set the
+The scientific round contract is `rounds/TOPIC/TOPIC-direct.md`; the separate
+`launch` contract and fixed-lane workflow are superseded. Each new round also
+has a short local `AGENTS.md` pointing to this operating contract, its direction
+and board, and any explicitly authorized operational amendments. Keep amendments
+out of frozen direction bytes; identify what they supersede without changing
+the scientific mission or task assignments implicitly. Planners and the maintainer set the
 shared mission together. The direction contains the scientific target, exact source
 baseline, prior-result map, scope/resources, meaningful outcomes and any round-specific
 requirements. Do not duplicate this operating contract or make proposals/receipts
@@ -288,6 +320,29 @@ identities. Drafting, launch, worker invocation and resource authorization are d
 this contract itself starts no workers. Tactical proposals remain in owned files;
 record an agreed replacement mission in a new direction rather than silently
 editing the frozen one.
+
+### Before launch or a new resume wave
+
+The coordinator carries forward useful controls from the preceding round and
+records a compact pass/fail check in the existing preparation contribution.
+Before a new-round launch, an independent operations reviewer checks the actual
+files and invocation prompt, not just the proposed plan. Reuse that review for
+unchanged items at later resumes; review changed operational rules. Do not make
+the maintainer discover missing setup by launching workers.
+
+| Required check | Passing evidence |
+|---|---|
+| Entry point and authority | Local `AGENTS.md` exists, links resolve, and the launch/resume prompt directs workers to it; direction freeze and amendment precedence are explicit. |
+| Identity and races | Pre-named mnemonic roster is ready for maintainer tracking; unused-ID/claim-token checks and conditional non-force publication cover collision and lost-response retries. Existing identities remain stable. |
+| Work through the invocation | First success, failure, pending reply and completed initial task all lead to useful authorized continuation; return requires a concrete reason and usable repository checkpoint. |
+| Ownership and status | One board, clear owned cells, relevant source/request revisions, partial publication and `awaiting-resume` on every return; a stale board cannot override a newer owned return. |
+| Scientific continuity | Exact priors, pruning guardrails, relevant heuristics/abstractions and reviewed compact maps are reachable through scoped intake; completed reviews are reused. |
+| Resources and access | Compute authority and limits are explicit; invocation is separate from publication; local helpers are bounded and justified given current access/concurrency constraints. |
+
+Use short scenario checks for first-result continuation, a pending reviewer,
+completion of the initial task, identity collision, board-write failure and
+resumption without chat history. Record actual gaps and repairs; a template or
+an earlier round's successful launch is not evidence that the new setup passes.
 
 Close the round when its required obligations are returned or explicitly disposed of.
 Name unresolved work and its continuation/parking decision; optional exploration does
