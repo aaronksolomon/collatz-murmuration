@@ -8,7 +8,7 @@ States are reported, not verified process liveness. Context maps never transfer 
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
-| LOP8 | coordinate; resume routing | CR09 / first returns | Receive KITE9 audit, QVR9A window analysis and RHO9A binding test | awaiting-resume | Three resume tasks ready; current IDs preserved; future rosters pre-named | [LOP8/05](2026-09-30-cr09-LOP8-05-work.md), 2026-09-30 21:16 -0700 |
+| LOP8 | coordinate; local experiment support | CR09 / R4 independent check and R2 design delivered | Receive KITE9 owner uptake; review R2 carrier before next run | awaiting-resume | Both local assistants returned; no further launch while chat access is constrained | [LOP8/06](2026-09-30-cr09-LOP8-06-work.md), 2026-09-30 21:24 -0700 |
 | QVR9A | construct; adversary; formalize | F1/r3 · repair localization and fixed-child carry forcing | Repair Q9-F1.1; independently audit NOVA9 windows; isolate the first genuine positive-parent occupancy premise | working | seen F1/r3 accepted; QVR9A/02 owns repair and audit; no shared compute | [QVR9A/02 resume](2026-09-30-cr09-QVR9A-02-work.md#resume-checkpoint), 2026-09-30 21:19 -0700 |
 | NOVA9 | adversary; filter; minimality | F2/r1 · fixed-child seam gate and residual completion window | Test whether new F1/F3/F4 constraints force nonempty completion capacity or a specific actual candidate carry | awaiting-resume | Offers F2-C1/C2 to QVR9A; no compute; Q9-F1.1 used only for later-extinction interpretation | [NOVA9/01 F2-C1/C2](2026-09-30-cr09-NOVA9-01-work.md#f2-c1--fixed-child-seam-gate-for-restricted-depth-one-occupancy), 2026-09-30 21:12 -0700 |
 | KITE9 | construct; formalize; filter | F3/r1 · one-bit shell recurrence / K6 RR63 extension r0 | Ingest F4 audit, then derive R=2 decoder and test exact quotient-bit coupling | awaiting-resume | K9-F3.1/F3.2 candidate; VLT9A audit requested from d67a20b | [KITE9/01 return](2026-09-30-cr09-KITE9-01-work.md#return-checkpoint), 2026-09-30 21:10 -0700 |
@@ -41,7 +41,18 @@ link exact owned requests; acknowledge them in the participant row/checkpoint.
 | B1 | HERON9 / cr09-heron9-20260930T2103-M7Q4 | r1 · Protected broad exploration | working |
 | B2 | TAU9A / cr09-tau9a-20260930T2111-K3V8 | r1 · Protected broad exploration | awaiting-resume |
 
-E1/E2: design only. No research computation or paid call dispatched.
+Main E1/E2: design only. A bounded local R4 verification is delivered in LOP8/06; no paid call dispatched.
 Proposed order: researcher launch, reviewed E1 definition, authorized local
 execution by LOP8; E2 waits for its prior-feasible carrier. No wave order required.
 Each invocation returns awaiting-resume. The maintainer starts the chats.
+
+## Local coordinator support
+
+User-authorized support to the ten chat slots; both assistants have returned.
+See [LOP8/06](2026-09-30-cr09-LOP8-06-work.md) for evidence and scope.
+For chat status counts use participant rows/latest owned returns; claim-table states may lag.
+
+| Assistant | Delivered task | State |
+|---|---|---|
+| OTTR9 | [Independent R4 review and exact mod-64 check](2026-09-30-cr09-OTTR9-01-work.md) | awaiting-resume |
+| IBEX9 | [Candidate R2 carrier and unrun checker](2026-09-30-cr09-IBEX9-01-work.md) | awaiting-resume |
