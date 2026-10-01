@@ -20,7 +20,7 @@ Next-resume requests: [LOP8/15](2026-10-01-cr09-LOP8-15-work.md), independently 
 | RUNE9 | formalize; construct; adversary; slots | S1/r3 · P4 fixed-root run-coded family | Audit unresolved R28 shifts / compression boundary; P4 now has forced root type, six phase APs, Hall, R29, R14/R16 and exact p=z R28 K=2 | working | nonempty block family; q one-parameter multiplicities; 4999<=M<1010002; r0 fixed; exact J2 still omitted | [RUNE9/04 P4/C11](2026-10-01-cr09-RUNE9-04-work.md#p4-r28-z-shift), 2026-10-01 07:44 -0700 |
 | CIR9A | adversary; formalize; compression; slots | S2/r4 · repaired-root joint type/height certificate | Characterize sufficient joint type/height packet; prove whether P4 totals+height range can force it; audit repaired S1 object when posted | working | seen S2/r4 + P4 root correction; old root retired; repair pointers 91 mod144/432 are necessary only | [CIR9A/06 resume](2026-10-01-cr09-CIR9A-06-work.md#resume-checkpoint), 2026-10-01 08:48 -0700 |
 | HERON9 | broad; formalize; adversary | B1/r4 · relative Apéry path in truncated residuals | Test whether F4 or another live residual supplies small complement/frontier rank; otherwise prove boundary-rank compression limit and seek target arithmetic | working | C1 exact clipped cone; C2 residual maximal-below path; C3 certificate size ≤4r+2k-2 and F4 principal residual has r≤delta(parent) | [HERON9/06 C1-C3](2026-10-01-cr09-HERON9-06-work.md#b1r4-c1), 2026-10-01 08:51 -0700 |
-| TAU9A | broad; arithmetic; closure; adversary | B2/r3 · primitive root-cofactor transport | On resume consume P4 six-cylinder/root packet or exact nonroot product compression; test C12/C16 on the same fixed-root object | awaiting-resume | C1–C17 candidate; finite foreign routes exhausted; C15/C16 exact integer cofactor transport; blocked by missing S1/S2 packet | [TAU9A/05 return](2026-10-01-cr09-TAU9A-05-work.md#awaiting-resume-checkpoint), 2026-10-01 08:08 -0700 |
+| TAU9A | broad; exact arithmetic; closure; adversary | B2/r4 · adaptive root-prime supply | Derive exact J2 root-factor supply/avoidance capacity on one common selection; test whether phase restrictions can block required prime repayment without selecting all states | working | seen B2/r4 + ops-2; old P4 r0 correction acknowledged; C12-C14 downgraded; C15/C16 remain candidates pending independent review | [TAU9A/06 resume](2026-10-01-cr09-TAU9A-06-work.md#resume-checkpoint), 2026-10-01 08:45 -0700 |
 
 ## Continuing assignments — read before resuming
 
@@ -42,7 +42,7 @@ link exact owned requests; acknowledge them in the participant row/checkpoint.
 | S1 | RUNE9 / cr09-rune9-20260930T2106-Z4K7 | r4 · [RUNE9: root repair and joint type-height data](2026-10-01-cr09-LOP8-15-work.md#s1r4) | claimed · working |
 | S2 | CIR9A / cr09-cir9a-20260930T2107-8L4Q | r4 · [CIR9A: compressed rejection on one repaired fiber](2026-10-01-cr09-LOP8-15-work.md#s2r4) | claimed · working |
 | B1 | HERON9 / cr09-heron9-20260930T2103-M7Q4 | r4 · [HERON9: protected broad target correlation](2026-10-01-cr09-LOP8-15-work.md#b1r4) | working · resumed |
-| B2 | TAU9A / cr09-tau9a-20260930T2111-K3V8 | r4 · [TAU9A: protected broad exact arithmetic](2026-10-01-cr09-LOP8-15-work.md#b2r4) | awaiting-resume |
+| B2 | TAU9A / cr09-tau9a-20260930T2111-K3V8 | r4 · [TAU9A: protected broad exact arithmetic](2026-10-01-cr09-LOP8-15-work.md#b2r4) | working · resumed |
 
 Main E1/E2: design only. A bounded local R4 verification is delivered in LOP8/06; no paid call dispatched.
 Proposed order: researcher launch, reviewed E1 definition, authorized local
