@@ -130,3 +130,68 @@ frontier and is not common-parent/full-zero evidence.
 
 No alternate q/beta, no K12, no staircase search, no network/dependency,
 paid service, E1/E2 or external-model call.
+
+
+## Second completed run — d4 q222 row packet
+
+Execution stayed inside the second preregistration. Environment: Python
+3.13.5. Exact checker blob:
+\`a2f90d08e0d84c9e582d3749dc867454792e92df\`.
+No alternate q/beta, K12, E1/E2, dependency, network, paid service or
+external model was used.
+
+First hit at offset 1,755,786:
+
+\[
+\begin{aligned}
+u&=791000000000001755786,\\
+z&=462705338070435566599,\\
+n&=1253705338070437322385.
+\end{aligned}
+\]
+
+The row is coprime. High-precision values:
+
+\[
+\delta=
+0.0891511193176184472439194669642069215145678070506217422004694\ldots
+\]
+
+\[
+G(1+\delta)/\delta
+=
+12510.1149006082360043463470250332193578598926819957\ldots,
+\]
+so the exact quotient is \(q=12510\).
+
+The interval margin is
+\[
+6.2531650699\times10^{-8}.
+\]
+
+AOP-R2.4/Bařina lower period bound:
+\[
+790144829680765651794.8625\ldots,
+\]
+with positive margin
+\[
+855170319236103991.1374\ldots.
+\]
+
+OAC-R8:
+\[
+\Gamma_{\rm zg}=72.38692080835646557\ldots.
+\]
+Nonempty staircase plateaus:
+
+| level | length | start phase | \(U_s\) | signed margin |
+|---:|---:|---:|---:|---:|
+| 3 | 1 | 7 | 4 | \(75.3869208\ldots\) |
+| 2 | 1 | 8 | 4 | \(74.3869208\ldots\) |
+
+(The level-1 plateau has zero incremental length because
+\((\ell_1,\ell_2,\ell_3)=(2,2,1)\).)
+
+Disposition: **row/mass/quotient/scale/plateau feasible conditional on
+candidate F4-C26**. No common-parent residual spectrum, parent zero or
+actual return is inferred.
