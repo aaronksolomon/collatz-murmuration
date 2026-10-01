@@ -27,5 +27,10 @@
     },
     "first": null
   },
-  "provenance_note": "Only the rerun after exact Git-blob verification is evidentiary. An earlier semantically intended local copy had different bytes and was discarded."
+  "provenance_note": "Only the rerun after exact Git-blob verification is evidentiary. An earlier semantically intended local copy had different bytes and was discarded.",
+  "scope_correction": {
+    "disposition": "relaxed_structural_control_only",
+    "reason": "AOP-R1.2 already requires r_def>=92, while every registered row has u<=9 and z<=8 so r_def<=z<=8. Independently, LOP8/10 notes the registered root-free ceilings are below the adopted 2^71 basin floor.",
+    "consequence": "The 2934-skeleton census is not a search for a full-prior S1-R0 and cannot yield a cycle-facing carrier. Its first encoded rejection counts remain reproducible controls only."
+  }
 }
