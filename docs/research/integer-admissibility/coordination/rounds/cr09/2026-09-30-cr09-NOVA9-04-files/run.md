@@ -70,3 +70,68 @@ CPython, standard library only.
 The result is a relaxed row-arithmetic control. It deliberately omits a
 decoded ground ideal, the decoded positive parent, common-parent incidence,
 and every cycle-scale support/basin premise not encoded by the row itself.
+
+
+## Outcome
+
+Execution completed on the preregistered domain with no widening.
+
+- Retained closest coprime positive rows: **1210**.
+- Hits satisfying (8mid G), a thin threshold
+  (933G<mu D) for some (muin{3,5,7,8}), and the arithmetic
+  SDP-R18j phase-pin equation: **2**.
+- Both hits have (
+u_2(G)=3) and (p=4).
+- No hit with (
+u_2(G)ge6) occurred in this bounded domain. This is
+  calibration only and is not extrapolated.
+
+Exact hits:
+
+1. ((u,z,n)=(567,332,899)),
+   (mu_{min}=5), (
+u_2(G)=3), (p=4), (X_star=603),
+   [
+   D=
+   855413116789305995900926704056126568927201261044511484221508088281601608575836811122477810014973971681863633651119696975104636090973595806637116304512871002726467917805081017275060829454877636821389209090164391011309432976472499485002263269171512385225007897463221506101,
+   ]
+   [
+   G=
+   4446124304779349089894812151123149914839733438564001301457620000726864917299534605645377729966174897166765553088986670070395697035862789640519193133895697693868742652796679389779761389558494399156026974462597591352045798038392985480215127735707058534036549333549491080.
+   ]
+   Exact predicate: (933G<5D).
+
+2. ((u,z,n)=(775,454,1229)),
+   (mu_{min}=8), (
+u_2(G)=3), (p=4), (X_star=411),
+   [
+   D=
+   3369580484574143603991480653464660640884308825839673177055255615689060813485476239331966842316164497788322637920680299920040360385181770373960609579931714552607562212477188823437612388003826532665790953004803743010436047985504988503858094291021147642144017383222701768049587148024297508561072738232381673509433218325337598728183688279248232191075812832286844096877855605,
+   ]
+   [
+   G=
+   27085908358564775034612039503606643981795514778092586850931714074685505193325357503294682707982332070520380271982283577241570011231497310923401506105334844018611965681269125363662679370068644595283147190408514068347847401183561097721370821368532982593082717176113938236377230830952620536618407960755239195897458493838496673582538839127861657684283238932738126221646712.
+   ]
+   Exact predicate: (933G<8D).
+
+Both controls satisfy the same (
+u_2(G)=3, p=4) phase class that F2-C9
+permits in the decoded-disjoint (mu=5) and (mu=8) branches,
+respectively.
+
+They are **not** cycle-facing controls: (X_star=603) and (411), far below
+the adopted verified-basin threshold (2^{71}). No ground decoder, higher-rung
+positive parent, common-parent incidence, or cycle is asserted.
+
+### Evidentiary consequence
+
+The exact mechanical-ground identity, the stronger seam-zero arithmetic
+condition (8mid G), the thin-ground inequality, and the bare Beatty
+phase-pin equation are jointly consistent on exact Collatz rows. Therefore
+none of those row-only conditions can by itself be the missing F1 forcing
+premise. The first unresolved transfer is to **legal/full-zero realization at
+cycle scale**: either ground decoding/common-parent incidence or a
+cycle-scale theorem that excludes these arithmetic configurations before
+decoding.
+
+Checker source blob: `831162ff4b0c04aebc6df61f5e517d2ce84fa4c7`.
