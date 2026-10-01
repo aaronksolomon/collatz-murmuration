@@ -243,3 +243,43 @@ reviewed K11 frontier; residual-spectrum and parent-zero remain separate.
 
 No alternate q/beta, no new staircase shape, no K12 census, E1/E2, network,
 dependency install, paid service or external model call.
+
+## Third completed run — reviewed d4 q49182 row packet
+
+Execution stayed inside the third preregistration. Environment: Python 3.13.5.
+Exact checker: `2026-10-01-cr09-KITE9-05-files/code/find_d4_q49182_row.py`.
+No alternate q/beta, staircase shape, K12, E1/E2, dependency, network, paid service or external model was used.
+
+First hit at offset 2,331,385:
+
+```math
+u=809000000000002331385,
+\qquad z=473234663083416714569,
+\qquad n=1282234663083419045954.
+```
+
+The row is coprime. High-precision values:
+
+```math
+\delta=
+0.0908483513024143936705363890988063499895007168514415619231941\ldots
+```
+
+```math
+G(1+\delta)/\delta=
+49182.1236475861543613532475068516232285272083681269\ldots,
+```
+so the exact quotient is `q=49182`.
+
+The interval margin is `3.1624892901e-8`.
+
+AOP-R2.4/Bařina lower period bound:
+`808642839016557872130.9313...`, with positive margin
+`357160983444459254.0686...`.
+
+OAC-R8 gives `Gamma_zg=72.39331473130016270...`.
+The nonempty plateau margins are `75.3933...` and `74.3933...` for the
+level-3 and level-2 one-step plateaus.
+
+Disposition: **row/mass/quotient/scale/plateau feasible on the independently
+reviewed C26 d4 K11 frontier**. Residual-spectrum and parent-zero remain separate.
