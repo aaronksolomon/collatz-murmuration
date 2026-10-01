@@ -1,0 +1,23 @@
+{
+  "basin_floor": 2361183241434822606848,
+  "first_gates": {
+    "none": 34,
+    "outgoing_canonical_height": 20,
+    "outgoing_gap": 10
+  },
+  "full_fibers_tested": 0,
+  "incoming_pairs_checked": 8670,
+  "neighbor_states_assigned": 0,
+  "roots_checked": 64,
+  "row": {
+    "n": 217976794617,
+    "u": 137528045312,
+    "z": 80448749305
+  },
+  "status": "complete",
+  "statuses": {
+    "local_survivor": 34,
+    "rejected": 30
+  },
+  "surviving_types": 65
+}

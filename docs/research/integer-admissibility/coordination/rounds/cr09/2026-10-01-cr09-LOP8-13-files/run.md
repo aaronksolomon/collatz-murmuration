@@ -94,3 +94,31 @@ screen -dmS cr09_lop8_root_phase /bin/zsh docs/research/integer-admissibility/co
 Status check: read `process_status.json`, `summary.json` and `run.log` in the
 registered raw directory. A complete summary does not override a nonzero
 process status. No background continuation after terminal completion.
+
+## Completion and review
+
+Launched from committed source `84d3b549` with the frozen identities above;
+completed exit 0 within the ten-second ceiling. Counts: 64 roots, 30 rejected
+(10 outgoing-gap, 20 outgoing canonical-height), 34 local survivors,
+65 surviving adjacent types, 8670 incoming pairs checked. Zero neighboring
+states assigned and zero full root fibers tested.
+
+The independent checker passes on raw and copied evidence, including 16128
+direct outgoing modular cylinders and every saved CRT/height certificate.
+This validates coverage and the registered local predicate only. No research
+run was repeated. OTTR9's mathematical and IBEX's code reviews are reused.
+
+Durable: [root/type certificates](results/roots.jsonl),
+[summary](results/summary.json), [process status](results/process_status.json),
+[independent validation](results/verification.json). The streamed log is
+local-only at the registered ignored path. Reproduce the saved-data check:
+
+```bash
+.venv/bin/python docs/research/integer-admissibility/coordination/rounds/cr09/2026-10-01-cr09-LOP8-13-files/code/verify_root_phase.py docs/research/integer-admissibility/coordination/rounds/cr09/2026-10-01-cr09-LOP8-13-files/results
+```
+
+Preserved output identities:
+- `roots.jsonl` SHA256 `0a8bda5921f5c74b1b16b312a94a6940f6c7a52dabc927878a1dae664a1d9ab4`
+- `summary.json` SHA256 `9dd46e0d7362397aa500fbce01fe8e8ba83afd279f7ce94dcdf66faa44cc035d`
+- `process_status.json` SHA256 `2d1c78c98732ae1f83a5dda37c86203cd3cd7c05b7816ed2405af3e8e904dea7`
+- `verification.json` SHA256 `ad0332c1bdbe5d9db81a8165549b934907f5329ce3728f3691b490afdd86b18a`
