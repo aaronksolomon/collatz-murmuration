@@ -306,3 +306,25 @@ ell_1ge4,qquadell_2=ell_3=1
 and q mod2048 in the nine listed classes.
 
 Run disposition: completed; no widening.
+
+
+## Fourth preregistration — d6 r0=3 B11 staircase-shape realization map
+
+Status before execution: **preregistered, unrun**.
+
+Purpose: audit the only d=6 starting height left by K9-F3.23.
+
+Frozen domain:
+
+- Same K11 geometry and q30 R2 B6 parent/source pins.
+- a=4,d=6,r0=3, generator (4,6,10).
+- Lengths ell1>=ell2>=ell3>=1.
+- B11 sees one a=4 cell, up to two a=3 cells, and up to three a=2 cells:
+  shapes (1,1,1),(1,2,1),(1,2,2),(1,2,3).
+- Enumerate exact principal-cone parents, source filters, and all q mod2048
+  with q=30 mod32.
+- No row/mass search, no A>=11, no parent-zero/returns, no K12.
+
+Limits/evidence conventions identical to the prior VLT9A/04 K11 audits.
+Code:
+`2026-10-01-cr09-VLT9A-04-files/code/classify_d6_r03_b11_shapes.py`.
