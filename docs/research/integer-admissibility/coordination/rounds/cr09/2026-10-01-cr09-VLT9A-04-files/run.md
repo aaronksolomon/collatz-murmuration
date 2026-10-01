@@ -249,3 +249,60 @@ B11 shape. Nonzero q-set is only an outward projection control.
 
 Code path:
 `2026-10-01-cr09-VLT9A-04-files/code/classify_d5_r03_b11_shapes.py`.
+
+
+## Third completed run — 2026-10-01 08:00 -0700
+
+Execution stayed inside the third preregistration: K11 only, d=5, r0=3,
+the eight possible clipped staircase shapes, and all q mod2048 with
+q=30 mod32.
+
+The complete common-parent result is:
+
+| B11 shape (m4,m3,m2) | exact-core parents | q residues mod2048 admitting both source filters |
+|---|---:|---|
+| (1,1,1) | 1 | none |
+| (2,1,1) | 1 | 94, 222, 958, 1214, 1342, 1406, 1694, 1886, 1950 |
+| (2,2,1) | 1 | none |
+| (2,3,1) | 1 | none |
+| (2,2,2) | 1 | none |
+| (2,3,2) | 1 | none |
+| (2,3,3) | 1 | none |
+| (2,3,4) | 1 | none |
+
+Thus a d5/r0=3 common-parent projection requires
+[
+(m_4,m_3,m_2)=(2,1,1).
+]
+Because (ell_1geell_2geell_3ge1), this means
+[
+ell_2=ell_3=1,qquad ell_1ge2.
+]
+
+The exact d5/r0=3 staircase mass on this shape is
+[
+rac{S_+(H)}{3^u}
+=
+rac{1024}{6561}
+left[
+rac12left(1-(2/3)^{ell_1}ight)
++rac1{12}+rac1{24}
+ight]
+=
+rac{1024}{6561}
+left[
+rac58-rac12(2/3)^{ell_1}
+ight].
+]
+Using (D/3^u>19/243=513/6561), first crossing requires
+[
+1024left[rac58-rac12(2/3)^{ell_1}ight]>513,
+]
+which fails for (ell_1le3) and holds against this floor first at
+(ell_1=4). Therefore any surviving d5/r0=3 staircase must have
+[
+ell_1ge4,qquadell_2=ell_3=1
+]
+and q mod2048 in the nine listed classes.
+
+Run disposition: completed; no widening.
