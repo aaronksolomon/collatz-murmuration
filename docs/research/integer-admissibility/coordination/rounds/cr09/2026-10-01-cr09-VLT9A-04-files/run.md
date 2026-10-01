@@ -124,3 +124,43 @@ principal cones at the same generator position and therefore did not test the
 F3.24 staircase.
 
 Run disposition: completed; no widening.
+
+
+## Second preregistration — d5 r0=2 B11 staircase-shape realization map
+
+Status before execution: **preregistered, unrun**.
+
+Purpose: generalize F4-C22 at the same K11 depth so F3 can select a
+nonduplicative next mass-feasible tuple without testing staircase shapes that
+are already common-parent impossible.
+
+Frozen domain:
+
+- Same universal K11 geometry and q30 R2 B6 parent/source pins as the first
+  VLT9A/04 run.
+- Principal generator fixed at (a,d)=(4,5); r0=2 only.
+- Exact d5 B11 staircase core is determined by
+  (m_4=min(ell_1,2)) cells on the a=4 chain and
+  (m_3=min(ell_2,3)) cells on the a=3 chain, with
+  (ell_1geell_2ge1).
+- Enumerate the four distinct B11 staircase shapes:
+  (m4,m3)=(1,1),(2,1),(2,2),(2,3).
+- For each shape enumerate every B11 parent down-set whose principal cone is
+  exactly that shape, every legal source-filter complement containing the
+  core with the accepted B6 pins, and every q mod2048 with q=30 mod32.
+- Report q residues for which both F2+ (target 2 mod2048) and N2
+  (target q+2 mod2048) coexist on one parent.
+- No staircase mass/row search, no beta/root filtering, no full masses,
+  no cells A>=11, no parent-zero, no actual returns, no K12.
+
+Limits: the same finite threshold-parent/child enumeration as the completed
+first audit; at most 64 q residues, four shapes, <200 parent candidates per
+shape, and no more than 20 stored witness parents per shape/q. Standard
+library only; no network/dependencies/E1/E2/paid service/automatic widening.
+
+Intended evidence: a zero q-set excludes that exact B11 staircase shape for
+all full extensions at that q class. A nonzero q-set is an outward
+common-parent projection control only.
+
+Code path:
+`2026-10-01-cr09-VLT9A-04-files/code/classify_d5_b11_shapes.py`.
