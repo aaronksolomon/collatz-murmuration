@@ -1,0 +1,36 @@
+{
+  "status": "complete",
+  "code_git_blob_sha": "980b123954740063f5c881b305f1a289a4a75dda",
+  "code_sha256": "52c2fef6ffe9891e705c8465be6e255dca21b482a143ead3eeba00a7241bc0b0",
+  "registered_domain": {
+    "u_min": 5,
+    "u_max": 9,
+    "base_k": 1,
+    "max_skeletons": 20000,
+    "max_assignment_nodes": 500000,
+    "wall_seconds": 20
+  },
+  "exact_rerun": {
+    "return_code": 0,
+    "elapsed_seconds": 0.1053986189999705,
+    "counts": {
+      "rows": 9,
+      "skeletons": 2934,
+      "r29": 2592,
+      "c11_empty": 0,
+      "empty_phase": 342,
+      "product_no": 0,
+      "product_cap": 0,
+      "product_witness": 0,
+      "r16_reject": 0,
+      "seeds": 0
+    },
+    "first": null
+  },
+  "provenance_note": "Only the rerun after exact Git-blob verification is evidentiary. An earlier semantically intended local copy had different bytes and was discarded.",
+  "scope_correction": {
+    "disposition": "relaxed_structural_control_only",
+    "reason": "AOP-R1.2 already requires r_def>=92, while every registered row has u<=9 and z<=8 so r_def<=z<=8. Independently, LOP8/10 notes the registered root-free ceilings are below the adopted 2^71 basin floor.",
+    "consequence": "The 2934-skeleton census is not a search for a full-prior S1-R0 and cannot yield a cycle-facing carrier. Its first encoded rejection counts remain reproducible controls only."
+  }
+}
