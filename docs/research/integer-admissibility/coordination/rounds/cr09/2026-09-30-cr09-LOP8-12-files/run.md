@@ -105,3 +105,55 @@ Output SHA256 identities:
 - `shortlist.csv`: `eb5322ee074f7041fc1eed8f6ef680d416f825827caa1edb0ad1c351deaa77db`
 - `summary.json`: `aa6462d3492e98447440cd5f700b3acead6fc2174659aa8786ca801d01254b38`
 - `verification.json`: `323153f1a83158b3cb148b2466ac6392aa7268208f642cdb67d3fe03a6c41156`
+
+## Branch B preregistration — binary repeated-block/defect exclusion
+
+Status: preregistered, not executed. Same user-authorized local target;
+this branch uses the completed scalar panel rather than resampling it.
+
+- Domain: first scalar-nonrejected row (217976794617,137528045312,
+  80448749305); all 12 catalog convergent block-count pairs (ell,s) with
+  ell<=10^6 and 0<s<ell. The frozen splice-inputs.json records exact inputs.
+- Family per pair: every binary block B of length ell with s ones, repeated
+  M times, followed by every binary defect C with c=u-M ell>0 and t=z-M s
+  ones. No block order is sampled. Require M>=2 and 0<=t<=c.
+- Predicate: a uniform height upper bound and factor-count upper bound
+  contradict CBR-R29 throughout a certified integer interval of M. Preserve
+  that entire interval, its endpoint certificates, and any untested interval.
+- Arithmetic: exact integers/Fractions, reuse positive E lower endpoint from
+  the independently validated scalar row. Compute R=(u/3)(1+1/E_low), smallest
+  b with 2^b>=R, H=2(c+ell), K=H+b. Reject if ell+c+K-1<u (which also gives
+  K<u). Equivalent strict inequality: 3M ell>2u+3ell+b-1.
+- Coverage: Mmax=min(floor(u/ell),floor(z/s),floor((u-z)/(ell-s))) with c>0;
+  Mmin=max(2,floor((2u+3ell+b-1)/(3ell))+1). If Mmin<=Mmax, preserve the
+  exact excluded interval; no claim for M<Mmin or nonbinary defects.
+- Limits: 12 certificate rows, external 10-second timeout, one worker plus
+  supervisor. No word/state enumeration, huge exponentiation, J2 solving or
+  paid calls. Detached screen cr09_lop8_splice, raw path
+  working_data/LOP8/cr09-splice-preflight-20260930/; stream flushed per pair.
+- Review/control: OTTR independently accepted the uniform height, canonical
+  rotation, factor-count and R29 transfer. Independent saved-certificate
+  checker plus fixed small binary-word fixtures validate endpoint arithmetic.
+- Routing: rejection is an application of existing R29 to this represented
+  subclass on a scalar-admitted row; not a global exclusion, not arbitrary
+  static J2 emptiness, and not a claim that compression generally is impossible.
+
+### Branch B exact launch registration
+
+Interpreter: `.venv/bin/python`, Python3.12.4; standard library only.
+- `code/splice_preflight.py` SHA256 `76c0763cee8b771cf9a9c2a857a182a9d1f4e176cef9c546f8ec076509b3f7c3`
+- `code/splice_guard.py` SHA256 `df3435e0147438c3b7739fb97a58b16abbdd684d4819c9fb4e484aea335e0c76`
+- `code/verify_splice.py` SHA256 `0e1c77c3a164623945d6d45da0a0687a4997b292f00bad34cce79b180be8db1e`
+- `code/launch_splice.sh` SHA256 `b5478ef27ad34750aa9a4eed2f8c72406f6af7afebe82d65e04084d735e78c3a`
+- `splice-inputs.json` SHA256 `95af47bcc12514b70f9061db7f9f9b81f67cafb62d91e8e031bd193bafab55bf`
+
+```bash
+screen -dmS cr09_lop8_splice /bin/zsh docs/research/integer-admissibility/coordination/rounds/cr09/2026-09-30-cr09-LOP8-12-files/code/launch_splice.sh
+```
+
+Status/log: `working_data/LOP8/cr09-splice-preflight-20260930/` contains
+process_status.json, rows.jsonl and run.log. Mmax uses (u-1)//ell to enforce
+the registered c>0 condition exactly. No materialized huge power occurs:
+only 2^b is formed, with b the bit length of the small rational envelope.
+Explicit-file Ruff passes. Independent code review is in progress; OTTR's
+mathematical transfer review is complete.
