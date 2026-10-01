@@ -55,3 +55,21 @@ progress: same directory `rows.jsonl` and `run.log`. The worker creates its
 row file exclusively; a repeated launch cannot silently overwrite it.
 Explicit-file Ruff passes on all three Python sources. OTTR independently
 accepted the mathematics; bounded code audit continues in parallel.
+
+## Prelaunch code review amendments
+
+OTTR independently accepted the arithmetic/coverage implementation. Before
+execution, the supervisor was corrected to distinguish nonzero worker exit
+as failed, and both classifiers were aligned to the same saved outward
+intervals after the checker's independent enclosure validation. Shortlist
+z/scope checks were added. These were code-quality corrections, not a domain
+change. No research run has occurred yet.
+
+Wording correction to the preregistration: only certified outward intervals
+drive classification; rounding may conservatively leave an unresolved result.
+Final code hashes superseding the initial preregistered bytes are:
+- `row_admission.py` SHA256 `d637834dbe6a8a8232779d30de0992c741b3f93a90ee174804795f0e3cc1d546`
+- `run_guard.py` SHA256 `867ed6a4198ad58bce7707afc67cb50da16021eeef3c14fdedb52a5bf92dc549`
+- `verify_admission.py` SHA256 `8c02070593a342f940bf741db57573230019556582fc7fb0485569c27891e78f`
+
+Explicit-file Ruff passes after these changes.

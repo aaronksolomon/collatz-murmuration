@@ -24,7 +24,7 @@ if __name__ == "__main__":
             timeout=60,
             check=False,
         )
-        state = {"status": "finished", "exit_code": result.returncode}
+        state = {"status": "finished" if result.returncode == 0 else "failed", "exit_code": result.returncode}
     except subprocess.TimeoutExpired:
         state = {"status": "capped", "exit_code": 124}
     (output / "process_status.json").write_text(json.dumps(state, indent=2) + "\n")

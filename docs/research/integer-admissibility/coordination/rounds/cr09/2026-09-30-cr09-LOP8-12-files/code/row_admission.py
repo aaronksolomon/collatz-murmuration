@@ -61,7 +61,7 @@ def estimate(bounds: list[int]) -> str:
         return f"{Decimal(bounds[0] + bounds[1]) / Decimal(2 * SCALE):.12E}"
 
 
-def earliest_rejection(n: int, u: int, demand: list[int], epsilon: tuple, comparisons: dict) -> str | None:
+def earliest_rejection(n: int, u: int, demand: list[int], epsilon: list[int], comparisons: dict) -> str | None:
     if demand[1] <= 0:
         first_rejection = "nonpositive_D"
     elif demand[0] <= 0:
@@ -70,9 +70,9 @@ def earliest_rejection(n: int, u: int, demand: list[int], epsilon: tuple, compar
         first_rejection = "CB_R11_odd_period"
     elif n <= 217_900_000_000:
         first_rejection = "CB_R11_total_period"
-    elif epsilon[0] >= 1:
+    elif epsilon[0] >= SCALE:
         first_rejection = "AOP_R4_closest_row"
-    elif epsilon[1] >= 1:
+    elif epsilon[1] >= SCALE:
         first_rejection = "unresolved_closest_row"
     else:
         first_rejection = next(
@@ -104,7 +104,7 @@ def row_certificate(row: dict, ln2: tuple, ln3: tuple) -> dict:
         "three_free_J2": compare(demand, three_free),
         "AOP_R15_cycle": compare(demand, r15),
     }
-    epsilon = (Fraction(n) - u * ln3[1] / ln2[0], Fraction(n) - u * ln3[0] / ln2[1])
+    epsilon = encode((Fraction(n) - u * ln3[1] / ln2[0], Fraction(n) - u * ln3[0] / ln2[1]))
     first_rejection = earliest_rejection(n, u, demand, epsilon, comparisons)
     if first_rejection is None:
         disposition = (
@@ -120,7 +120,7 @@ def row_certificate(row: dict, ln2: tuple, ln3: tuple) -> dict:
         "odd_floor": FLOOR,
         "dyadic_bits": BITS,
         "log_demand": demand,
-        "epsilon": encode(epsilon),
+        "epsilon": epsilon,
         "log_caps": {"distinct_odd_J2": odd, "three_free_J2": three_free, "AOP_R15_cycle": r15},
         "comparisons": comparisons,
         "first_rejection": first_rejection,

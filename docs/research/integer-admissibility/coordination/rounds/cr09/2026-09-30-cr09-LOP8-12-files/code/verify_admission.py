@@ -122,18 +122,18 @@ def main() -> None:
         require(set(row["comparisons"]) == set(row["log_caps"]), "comparison keys")
         for name, cap in row["log_caps"].items():
             require(row["comparisons"][name] == classify(row["log_demand"], cap), "wrong cap decision")
-        if demand[1] < 0:
+        if row["log_demand"][1] <= 0:
             first = "nonpositive_D"
-        elif demand[0] <= 0:
-            raise ValueError("indeterminate demand sign")
+        elif row["log_demand"][0] <= 0:
+            first = "unresolved_demand_sign"
         elif u <= 137_500_000_000:
             first = "CB_R11_odd_period"
         elif n <= 217_900_000_000:
             first = "CB_R11_total_period"
-        elif epsilon[0] >= 1:
+        elif row["epsilon"][0] >= SCALE:
             first = "AOP_R4_closest_row"
-        elif epsilon[1] >= 1:
-            raise ValueError("indeterminate closest row")
+        elif row["epsilon"][1] >= SCALE:
+            first = "unresolved_closest_row"
         else:
             first = next(
                 (
@@ -145,7 +145,7 @@ def main() -> None:
             )
         require(row["first_rejection"] == first, "first rejection mismatch")
         disposition = (
-            "rejected"
+            ("unresolved_interval" if first.startswith("unresolved") else "rejected")
             if first
             else (
                 "unresolved_interval"
@@ -166,6 +166,8 @@ def main() -> None:
     require(summary["successor_moment_used"] is False, "moment selection")
     shortlist = list(csv.DictReader((args.results_dir / "shortlist.csv").open()))
     require([(int(r["n"]), int(r["u"])) for r in shortlist] == [(r["n"], r["u"]) for r in accepted], "shortlist")
+    require([int(r["z"]) for r in shortlist] == [r["z"] for r in accepted], "shortlist z")
+    require(all(r["scope"] == "named_scalar_gates_only" for r in shortlist), "shortlist scope")
     status = json.loads((args.results_dir / "process_status.json").read_text())
     require(status == {"status": "finished", "exit_code": 0}, "process did not complete")
     print(
