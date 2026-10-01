@@ -4,13 +4,13 @@
 Opened 2026-09-30. Phase: active research; all ten researcher slots claimed.
 States are reported, not verified process liveness. Context maps never transfer identity.
 
-Next-resume requests: [LOP8/15](2026-10-01-cr09-LOP8-15-work.md), independently reviewed and ready for the maintainer-approved continuation with the same ten agents. Read the revised task cells below before resuming; participant rows remain last acknowledged work, not the new assignment. Review/correction gates are in LOP8/15. Publication does not launch chats.
+Latest coordination: [LOP8/16 review and closeout recommendation](2026-10-01-cr09-LOP8-16-work.md#pruning-readiness). Forced-cell review/generalization complete; selective pruning recommended, with only two optional bounded owner follow-ups. No new ten-agent continuation is dispatched. [LOP8/15](2026-10-01-cr09-LOP8-15-work.md) is the latest executed continuation; the task cells below preserve those assignments and participant rows retain owner-reported states. Publication does not launch chats.
 
 ## Actual participants
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
-| LOP8 | coordinate; synthesize; review | LOP8-16 · forced-cell mass review and generalization | Finish written-form review and pruning readiness receipt; C35 now has earlier layer-14 family exclusion | working | Local IBEX9/OTTR9 accept original certificate and stronger q≡16414 mod32768 obstruction at d4/C16 scope; no chat dispatch | [LOP8/16](2026-10-01-cr09-LOP8-16-work.md), 2026-10-01 11:51 -0700 |
+| LOP8 | coordinate; synthesize; review | LOP8-16 · reviewed mass obstruction and closeout selection | Prune/consolidate reviewed core; preserve candidates and guardrails; optional HERON/MESA closeout only | awaiting-resume | C34–C36 reviewed; stronger layer-14 q≡16414 mod32768 exclusion accepted; no full d4/d5/d6 rejection or chat dispatch | [LOP8/16 return](2026-10-01-cr09-LOP8-16-work.md#awaiting-resume-checkpoint), 2026-10-01 11:52 -0700 |
 | QVR9A | construct; adversary; formalize | F1/r6 · generic principal multi-leap forcing | Couple Q9-F1.20 critical-depth generator to same residual ideal spectrum and F2-C4 rank>=13 repair | working | seen F1/r6 + ops-2; generic q>=2 carrier frozen; q30 staircase kept distinct | [QVR9A/07 resume](2026-10-01-cr09-QVR9A-07-work.md#resume-checkpoint), 2026-10-01 08:43 -0700 |
 | NOVA9 | adversary; filter; minimality | F2/r4 · target-selection boundary / reviewed compressed frontier | On resume test new forced-target or lower-rung-containment theorem against F2-C27/C32; otherwise audit new d4 shared-high-component certificate | awaiting-resume | Q9-F1.20/.29-.34 reviewed; F2-C25-C33; VLT C22-C31 + KITE F3.29/F3.33 routed with scope corrections | [NOVA9/06 return](2026-10-01-cr09-NOVA9-06-work.md#awaiting-resume-checkpoint), 2026-10-01 09:58 -0700 |
 | KITE9 | construct; formalize; audit | F3/r5 · reviewed d4 high-component frontier | On resume consume F4 spectrum audit of q49182 T7; if excluded move to reviewed d5, if realized apply C20 on same parent | awaiting-resume | C22-C26 + F3.29/.33 independently accepted; q49182 scale-valid common prefix; both C16 targets reduced to shared T7 | [KITE9/05 return](2026-10-01-cr09-KITE9-05-work.md#awaiting-resume-checkpoint), 2026-10-01 09:14 -0700 |
@@ -52,7 +52,8 @@ Each invocation returns awaiting-resume. The maintainer starts the chats.
 ## Local coordinator support
 
 User-authorized support to the ten chat slots; both assistants have returned.
-See [LOP8/06](2026-09-30-cr09-LOP8-06-work.md) for evidence and scope.
+Latest IBEX9/OTTR9 forced-mass review receipts are in [LOP8/16](2026-10-01-cr09-LOP8-16-work.md#validation).
+The earlier support deliveries below remain at [LOP8/06](2026-09-30-cr09-LOP8-06-work.md).
 For chat status counts use participant rows/latest owned returns; claim-table states may lag.
 
 | Assistant | Delivered task | State |
