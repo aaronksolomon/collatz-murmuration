@@ -1,0 +1,17 @@
+{
+  "assignment_nodes": 0,
+  "domain_rows": 9,
+  "elapsed_seconds": 0.0009534579876344651,
+  "eligible_rows": 0,
+  "first_rank_rejections": 9,
+  "independent_basin_ceiling_rejections": 9,
+  "independent_basin_product_rejections": 9,
+  "inspected_pairs": 30,
+  "max_B_upper": [
+    63749632,
+    111389
+  ],
+  "scope": "full-prior eligibility of RUNE9's registered small-row domain only",
+  "status": "complete",
+  "successor_moment_used": false
+}
