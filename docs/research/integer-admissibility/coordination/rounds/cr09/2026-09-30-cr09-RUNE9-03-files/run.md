@@ -36,7 +36,7 @@ Therefore the completed 2,934-skeleton result is retained only as a **relaxed st
 
 ## Run 2 preregistration — scale-admissible candidate preflight
 
-Status: preregistered; not yet executed at publication.
+Status: completed with an early static-prior rejection.
 
 - Purpose: construct one succinct preclosure S1-P1 candidate on row `(n,u,z)=(485,306,179)` and test only early scale/static analytic gates. This is **not** a J2 assignment search and does not evaluate the successor moment on assignments.
 - Construction: mechanical increments `a_t`; height target `H=55`; let `T` be the first mechanical cumulative height 55, follow the mechanical height to `T`, hold height 55 through phase `u-1`, then close to height 0. Define `g_t=L_t+a_t-L_{t+1}` exactly.
@@ -47,3 +47,14 @@ Status: preregistered; not yet executed at publication.
 - Command: `python3 code/scale_candidate_485_306.py > results/scale_candidate_485_306.json`.
 - Limits: one fixed row and one explicit legal bridge; 306 phases; depths `1..305` only for deterministic R29 activation; no state enumeration and no automatic parameter expansion.
 - Intended outcomes: early scale rejection, empty phase/static-prior rejection, C11/B2-C11 classification, or a surviving structural seed for a later separately authorized J2-nonvacuity test.
+
+### Run 2 result
+
+- Executed published code blob: `7fb2a2e3ca1a18bb7e322694e08938db0466132d`; SHA-256 `6f5f7659e9ab85fc263514f5e1379da65d25a5ce45e75e89b7c133f57370cafd`.
+- The constructed row/bridge passes the mandatory scale entry: `(n,u,z)=(485,306,179)`, `r_def=124`, `M=55`, and `B_mech>2^71`.
+- CBR-R29 first activates at depth `k=45`, but the gap word has only 135 distinct cyclic length-45 factors instead of 306. This rejects the bridge before J2.
+- Independently, 98 phases have empty AOP-R13 + successor-stable endpoint windows; the first is phase 0.
+- Base-depth C11 is zero-compatible (case 3) with `m=6`, `d_*=2`, `G=1`, `q0=0 mod 2`, but B2-C11 is not reached because phase windows are empty.
+- No state enumeration, exact J2 product search, AOP-R14/R16 search, or E2/J3 evaluation was performed.
+- Evidence: [results/scale_candidate_485_306.json](results/scale_candidate_485_306.json).
+- Consequence: a viable next bridge on this row must combine basin-reaching height with substantially higher cyclic factor complexity and nonempty phase-cylinder endpoint windows; a long height-building plateau is structurally poor.
