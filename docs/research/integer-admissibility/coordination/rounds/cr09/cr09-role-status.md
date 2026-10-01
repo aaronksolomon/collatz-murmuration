@@ -10,7 +10,7 @@ not verified process liveness. Context maps never transfer identity.
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
-| LOP8 | coordinate; setup review | CR09 preparation / coordination audit complete | Receive first researcher discriminators; prepare reviewed E1 run proposal | awaiting-resume | No prelaunch computation needed; no researchers dispatched | [LOP8/02 return](2026-09-30-cr09-LOP8-02-work.md#delivery-and-return), 2026-09-30 20:46 -0700 |
+| LOP8 | coordinate; claim review | CR09 preparation / ID and slot race review complete | Receive first researcher discriminators; prepare reviewed E1 run proposal | awaiting-resume | ID and slot checked together; no researchers dispatched | [LOP8/03](2026-09-30-cr09-LOP8-03-work.md), 2026-09-30 20:55 -0700 |
 
 ## Planned task slots — not agents until claimed
 

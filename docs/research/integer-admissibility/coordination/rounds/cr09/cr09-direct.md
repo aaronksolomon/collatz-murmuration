@@ -160,14 +160,30 @@ requires author clarification, not a guessed scientific correction.
 
 ## Claims and return
 
-The maintainer invokes researchers. A fresh chat chooses an unused 3–8
-character agent ID (iteration 9 suggested), inspects current main, and claims
-one task slot with a unique session token and first owned contribution.
-If no slot is specified, take the first unclaimed slot. Add the actual
-participant row and publish by non-force update; recheck ownership after
-any race. Before retrying, check whether your token already owns a slot and
-retain it; verify the published claim before substantive work. If all slots
+The maintainer invokes researchers. A fresh chat generates one unique session
+token and chooses an unused 3–8 character uppercase alphanumeric agent ID,
+beginning with a letter (iteration 9 suggested). Check the ID against current
+coordination identities and contribution paths across rounds, including retired
+identities. If no slot is specified, take the first unclaimed slot.
+
+Publish the ID, participant row, slot/token claim and first contribution
+**together in one conditional-head/non-force update**, based on a current main
+where both the ID is unused and the slot is unclaimed. Until publication,
+keep candidate files in a session-specific scratch area or isolated worktree;
+never write an unclaimed ID's paths into a shared checkout.
+
+After a race or uncertain publication response, refetch and first search for
+your token: if already published, retain that ID/slot rather than claiming
+again. Otherwise revalidate **both ID and slot** against the new head. If
+another token took the ID, choose a fresh ID and rebuild only your unpublished
+draft paths; if the slot was taken, select another free slot. Preserve the
+winner's rows/files. A clean textual merge is not proof that the ID is free.
+Rebuild on the current head and retry without force; verify the remote
+ID/slot/token and owned contribution before substantive work. If all slots
 are claimed, report that fact rather than adding another researcher.
+
+The first contribution records the maintainer invocation and the source
+direction commit/blob; invocation freezes the direction, not the live board.
 A task slot does not transfer a CR08 identity. At most ten
 researchers plus LOP8.
 
