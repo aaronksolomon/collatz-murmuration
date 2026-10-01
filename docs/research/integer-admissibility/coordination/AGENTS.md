@@ -119,6 +119,22 @@ the header or latest entry; do not duplicate a per-file read manifest.
   durable checkpoint and continue when the interface permits. Do not fill time
   with polling, artificial delays, duplicate checks or cosmetic work. There is
   no minimum elapsed-time or result-count quota.
+- **Fast communication inside sustained work.** Use material research milestones,
+  not elapsed time: a lemma or useful partial, failed approach, resolved subcase,
+  correction, review, changed dependency or new instruction triggers a brief
+  publish/check/adapt cycle. Check also before committing to a substantial new
+  proof route or computation. Do not defer all intake/publication until a final
+  return or wait for a complete theorem. If a tool or proof step cannot be
+  interrupted safely, use its next natural boundary. Fetch current publications
+  when connected, read changed board rows and relevant owned deltas, and publish a compact
+  checkpoint of useful progress even when the proof is unfinished. A changed
+  premise, failed attempt or sharper unresolved case is useful progress; no
+  empty status updates or repeated onboarding are needed.
+  Acknowledge new requests/reviews in owned work and adapt the method or next
+  discriminator promptly under the existing assignment. Pause only conclusions
+  invalidated by a correction; continue independent authorized work. Keep the
+  agent `working` across these communication checkpoints. The short communication
+  loop must not become a short invocation loop.
 - **Work in substantive blocks.** At start/resume, after a consequential
   discriminator, before a major commitment and before return, inspect relevant
   changes. Respond to requests, reconsider the target and publish usable deltas.
@@ -335,6 +351,7 @@ the maintainer discover missing setup by launching workers.
 | Entry point and authority | Local `AGENTS.md` exists, links resolve, and the launch/resume prompt directs workers to it; direction freeze and amendment precedence are explicit. |
 | Identity and races | Pre-named mnemonic roster is ready for maintainer tracking; unused-ID/claim-token checks and conditional non-force publication cover collision and lost-response retries. Existing identities remain stable. |
 | Work through the invocation | First success, failure, pending reply and completed initial task all lead to useful authorized continuation; return requires a concrete reason and usable repository checkpoint. |
+| Communication during work | Material milestones trigger brief board/peer checks, prompt partial publication and acknowledgment/adaptation to relevant new information; checkpoints retain `working`, with no clock requirement. |
 | Ownership and status | One board, clear owned cells, relevant source/request revisions, partial publication and `awaiting-resume` on every return; a stale board cannot override a newer owned return. |
 | Scientific continuity | Exact priors, pruning guardrails, relevant heuristics/abstractions and reviewed compact maps are reachable through scoped intake; completed reviews are reused. |
 | Resources and access | Compute authority and limits are explicit; invocation is separate from publication; local helpers are bounded and justified given current access/concurrency constraints. |

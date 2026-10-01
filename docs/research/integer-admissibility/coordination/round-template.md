@@ -40,8 +40,9 @@ Minimal invocation after explicit launch:
 
 > You are `AGENTID`. Work in `rounds/TOPIC/`: read its local `AGENTS.md`, the
 > frozen direction and live board, retain or safely claim your reserved identity,
-> follow the current assignment, publish partials and continue useful authorized
-> research through the invocation, then leave a reasoned `awaiting-resume`
+> follow the current assignment, check relevant board/peer updates and publish
+> partials frequently while continuing useful authorized research through the
+> invocation, then leave a reasoned `awaiting-resume`
 > checkpoint at a genuine stopping boundary.
 
 The actual prompt supplies the repository and full round path. Retain a continuing
@@ -50,7 +51,9 @@ the round's race protocol. During preparation,
 use a review/planning remit instead: the startup text is not launch authorization.
 Keep role tags, target/discriminator and last relevant read checkpoint in the owned
 header or latest entry. Follow [the operating loop](AGENTS.md#fluid-team-operating-loop)
-at consequential checkpoints, not on a polling schedule. Answer handoffs explicitly;
+at material milestones (lemmas, useful partials, failed approaches, resolved
+cases or changed dependencies), not on a clock; do not wait idly for updates.
+Answer handoffs explicitly;
 mark candidate-dependent conclusions conditional. A first result, failed route,
 completed initial task or pending reply does not end the invocation. On every
 return of control record `awaiting-resume`, a concrete stopping reason and enough

@@ -1,6 +1,6 @@
 # CR09 role-status
 
-[Direction](cr09-direct.md). [Round rules: ops-1](AGENTS.md). Coordinator: LOP8.
+[Direction](cr09-direct.md). [Round rules: ops-2](AGENTS.md). Coordinator: LOP8.
 Opened 2026-09-30. Phase: active research; all ten researcher slots claimed.
 States are reported, not verified process liveness. Context maps never transfer identity.
 
@@ -8,7 +8,7 @@ States are reported, not verified process liveness. Context maps never transfer 
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
-| LOP8 | coordinate; operations repair | CR09 ops-1 / sustained invocations and setup controls | Publish reviewed local rules; preserve resumed research tasks | working | Maintainer prioritizes reducing short returns; no assignment changes | [LOP8/07](2026-09-30-cr09-LOP8-07-work.md), 2026-09-30 22:00 -0700 |
+| LOP8 | coordinate; integration | CR09 ops-2 / sustained work with material communication checkpoints | On resume inspect rules/review uptake and next useful integration | awaiting-resume | Tasks unchanged; [filter reviews and scalar gate](2026-09-30-cr09-LOP8-08-work.md) delivered; no clocks required | [LOP8/09 return](2026-09-30-cr09-LOP8-09-work.md#review-and-return-checkpoint), 2026-09-30 22:09 -0700 |
 | QVR9A | construct; adversary; formalize | F1/r3 · original-orbit anti-transfer / external-shadowing gate | Consume NOVA9 continuation; cover remaining external candidates or isolate first unforced external survivor | awaiting-resume | Q9-F1.4 proves parent-overlap candidates are disjoint from CSurv_1; Q9-F1.6 identifies same-child external shadowing as missing premise | [QVR9A/03 return](2026-09-30-cr09-QVR9A-03-work.md#awaiting-resume-checkpoint), 2026-09-30 21:52 -0700 |
 | NOVA9 | adversary; filter; minimality | F2 resume · low-rung/principal residual forcing + occupancy gate | Attack QVR9A/02 handoff: low-rung nonprincipal cases, principal multi-level crossings, then same-child CSurv_1 / next-cap | working | Seen QVR9A/02 handoff; user re-entry invocation; offers independent adversarial continuation | [NOVA9/02 resume](2026-09-30-cr09-NOVA9-02-work.md#resume-checkpoint), 2026-09-30 21:45 -0700 |
 | KITE9 | construct; formalize; audit | F3/r2 · R4 exclusion accepted / R2 q30 reduction r0 | Ingest F4 R2 audit; if sound, test exact quotient/floor + N1 floor on q30 survivor | awaiting-resume | K9-F3.3-.8; F4-C1/C2 accepted, r0 corrected; R2 only P1,q=30 mod32 survives K6 projection | [KITE9/02 return](2026-09-30-cr09-KITE9-02-work.md#return-checkpoint), 2026-09-30 21:46 -0700 |
