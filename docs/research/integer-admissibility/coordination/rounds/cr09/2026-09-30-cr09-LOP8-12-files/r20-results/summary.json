@@ -1,0 +1,19 @@
+{
+  "cutoff_k": 32,
+  "cutoff_term": 11554258485616,
+  "cutoff_top": 49,
+  "dense_k_max": 37,
+  "dense_nonfiring": true,
+  "dense_upper_denominator": 137438953472,
+  "dense_upper_numerator": 61926665412641429071536512256,
+  "floor": 2361183241434822606848,
+  "general_maximum_k": 22,
+  "general_maximum_upper": 3357773378163,
+  "general_nonfiring": true,
+  "n": 217976794617,
+  "rows": 31,
+  "status": "complete",
+  "target_states_enumerated": 0,
+  "u": 137528045312,
+  "z": 80448749305
+}

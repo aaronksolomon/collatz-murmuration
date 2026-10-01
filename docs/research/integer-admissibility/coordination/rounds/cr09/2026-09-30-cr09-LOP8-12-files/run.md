@@ -253,3 +253,33 @@ IBEX independently accepted code coverage and checker arithmetic. Its two
 prelaunch corrections are applied: explicit `u<2^38` premise checks and an
 exclusive run-directory creation before any log/status redirection. A verifier
 pass certifies consistency; the two saved nonfiring flags govern the conclusion.
+
+### Branch C completion and review
+
+Launched from committed source `3c3be118` with the registered hashes;
+completed exit 0 within the ten-second ceiling. Preserved 31 certificate
+rows. Both `general_nonfiring` and `dense_nonfiring` are true. The exact
+general maximum is 3357773378163 at k=22; T(32)=11554258485616>u.
+The dense rational upper endpoint is below 2^63 and hence below 2^71.
+No target states were enumerated. Independent factorial-based saved-data
+validation passes on the raw output and the durable copy; no run repeated.
+
+OTTR9's mathematical review and IBEX's code review are recorded above.
+The accepted prelaunch fixes are in the frozen launch source. The result
+covers all displayed R20 general/dense bands, not the exact R20.5 incoming
+cylinders or other CBR gates; no candidate feasibility or J2 claim follows.
+
+Durable evidence: [certificates](r20-results/rows.jsonl),
+[summary](r20-results/summary.json), [status](r20-results/process_status.json),
+[validation](r20-results/verification.json). The raw log remains local-only
+at the registered ignored path. Reproduce the saved-data check:
+
+```bash
+.venv/bin/python docs/research/integer-admissibility/coordination/rounds/cr09/2026-09-30-cr09-LOP8-12-files/code/verify_r20.py docs/research/integer-admissibility/coordination/rounds/cr09/2026-09-30-cr09-LOP8-12-files/r20-results
+```
+
+Output SHA256 identities:
+- `rows.jsonl`: `059b489de5cd4674be75dbabaad9c7fcdd0eb2b1b65f745e26edc691cd54f897`
+- `summary.json`: `9454dbb5b1b5e042f1e09eb74007f3085c0cf3b5f2e0f12a510dfb3e008178fc`
+- `process_status.json`: `2d1c78c98732ae1f83a5dda37c86203cd3cd7c05b7816ed2405af3e8e904dea7`
+- `verification.json`: `d0c4ada3c067bc6b0fca58d4e644f4a4d999fa041301c97d555f5ed139a3c0bb`
