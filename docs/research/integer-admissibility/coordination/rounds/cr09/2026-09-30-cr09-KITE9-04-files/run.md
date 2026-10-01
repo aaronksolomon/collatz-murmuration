@@ -172,3 +172,63 @@ It is a full-mass/row or parent-truncation condition tying the exact staircase
 mass to \(D\), or a genuinely new same-parent source/response condition.
 
 Run disposition: **completed; no widening authorized or requested.**
+
+
+## F3/r4 preregistration — exact staircase feasibility
+
+Status before execution: **preregistered, unrun**.
+
+Purpose: test whether the hidden \(a=4\), \(d=4,5,6\) principal staircase
+can satisfy its exact mass/first-crossing window together with the actual
+q30 quotient/root labels and licensed actual-parent plateau bounds. This is
+a bounded F3 support check, not E1/E2 and not K12 extension.
+
+### Frozen search domain
+
+- \(a=4\), \(d\in\{4,5,6\}\), \(p=d+3\).
+- Starting staircase height \(r_0\in\{1,2,3\}\), with
+  \(\ell_1\ge\cdots\ge\ell_{r_0}\ge1\).
+- First pass: \(1\le\ell_k\le24\). A hit establishes nonemptiness; no
+  branch-exhaustion claim follows from this cap.
+- Return depths \(4\le\beta\le20\), \(G=2^{\beta-2}\).
+- q30 binary restriction \(q\equiv30\pmod{32}\), plus RR-R63.1:
+  even \(\beta\): \(q\bmod96\in\{30,62\}\);
+  odd \(\beta\): \(q\bmod96=94\).
+- Exact staircase normalized mass \(h=S_+(H)/3^u\) and generator weight
+  \(w=s_+(c)/3^u\) from K9-F3.20. Require
+  \[
+  h-w<\delta<h,\qquad
+  \frac{G+19/243}{q+1-G}\le\delta<\frac{G}{q-G}.
+  \]
+- Actual-row screen: \(u\ge137500000000\),
+  \(n=\lceil u\log_2 3\rceil\), \(z=n-u\), \(\gcd(u,z)=1\),
+  \(\delta=2^n/3^u-1\), and the row must lie in the combined interval.
+  Search at most 250,000 consecutive \(u\)'s from the floor for each
+  distinct feasible interval; stop at the first row witness.
+- Plateau check: reconstruct constant-\(R\) plateaus from \(\ell_k\). For
+  every nonempty plateau starting at phase \(s\) with value \(r\), impose
+  OAC-R8:
+  \[
+  \text{length}-1\le U_s-a+r+\Gamma_{\rm zg}(n,u).
+  \]
+- K11 controls remain adversarial context only. A surviving mass tuple is not
+  called parent-realized until checked against a compatible K11 common-parent
+  control; F4 owns the independent realization audit.
+
+### Evidence and stop rules
+
+Report:
+- analytic whole-branch exclusions independent of caps;
+- otherwise the first tuple
+  \((d,r_0,\ell_1,\ell_2,\ell_3,\beta,q,u,z,n)\)
+  satisfying the frozen conditions, with interval and plateau margins;
+- or a bounded no-hit result, explicitly nonexhaustive.
+
+Use Python standard library only, exact rational arithmetic for staircase and
+q/floor intervals, and Decimal precision >=70 for the row screen. A row
+candidate must have margin >=1e-40 from every floating comparison boundary,
+else raise precision before interpretation.
+
+Hard limits: no \(\ell_k>24\), no \(\beta>20\), no more than 250,000 row
+offsets per distinct interval, no dependency install/network/paid service,
+no E1/E2, no K12 and no automatic widening.
