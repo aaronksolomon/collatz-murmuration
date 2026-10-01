@@ -188,3 +188,68 @@ Output SHA256 identities:
 - `rows.jsonl`: `12cf3ac49d01dd08fe9a22f75678f21ef61b4084fefc1714caa816903d2d8571`
 - `summary.json`: `4b03c8d0176332adc336cbee965014c9edc8daba4eaee569ad9ddb1a5bcb0971`
 - `verification.json`: `8a579bf3be2fb176e8a8eb0ea15a602af8f39b86118897ab642b9e042f68a15f`
+
+### Branch C preregistration — R20 reach above the basin floor
+
+Authority: continuing the maintainer-authorized local computation in CR09.
+Source cutoff `aa086585`; CBR-R20.1–6 and RUNE9/03 S1-P3.8/.12.
+This is a new bounded exact certificate calculation, not a rerun of A/B.
+
+- Fixed input: `(n,u,z)=(217976794617,137528045312,80448749305)`,
+  `A=2^71`, `Lambda>1` reused from the accepted scalar panel. No floats,
+  state enumeration, random seeds or word construction.
+- General gate: for `k=1..31`, calculate `W(k,0)` exactly, and
+  `bmax=floor((u-1)/W)`. For every admissible `h>=0,b>=1`, the right
+  endpoint of an R20 forbidden interval is at most `bmax*3^k`.
+  `W(k,h)>=W(k,0)` and `2^h Lambda>1` justify this bound.
+- Infinite-depth reduction: verify
+  `T(32)=binom(floor(32n/u)-1,31)>=u`. The single summand
+  `T(k)=binom(floor(kn/u)-1,k-1)` is nondecreasing in `k`, since
+  `n/u>1`, and `W(k,h)>=T(k)`. Therefore no `Wb<u` is possible
+  for any `k>=32`. If this cutoff certificate fails, record failure
+  and stop; do not expand the range silently.
+- Dense-support gate (strengthened in prelaunch OTTR9 review): universally
+  `d=z-s>=0`, so `kd+2^k b<u` requires `2^k<u<2^38`, hence
+  `k<=37`. Every right endpoint is strictly less than `u(3/2)^37`.
+  Verify this rational upper bound is below `A`. This conclusion is
+  row-wide; no probabilistic-scaffold rank premise is needed.
+- Predicate/outcome: if all general upper endpoints and the dense bound
+  are below `A`, the respective R20 forbidden bands cannot intersect any
+  basin-allowed root. This also makes the corresponding R20 population
+  bound automatic and its strict deficit condition inactive there.
+  A failed comparison is only inconclusive; preserve it, with no rejection
+  or feasibility claim. R20.5 exact incoming cylinders remain active.
+- Limits: 31 streamed rows, one cutoff comparison, one dense comparison;
+  one worker, external 10-second cap. Independent saved-data checker uses
+  factorial binomials, not probe imports; mathematical and code reviews
+  precede launch. Historical checks are reused.
+- Raw output: `working_data/LOP8/cr09-r20-reach-20260930/`, `rows.jsonl`,
+  `summary.json`, `process_status.json`, `run.log`. Detached screen
+  `cr09_lop8_r20_reach`; exact command/hashes follow before execution.
+  Compact certificates and checker output will be copied to `r20-results/`.
+
+OTTR9 independently accepted the all-depth monotonic reduction, h/b coverage,
+strict endpoint logic and population-bound consequence before execution. Its
+row-wide dense-support simplification supersedes the narrower P3-specific
+`k<=28` proposal before launch; the frozen worker uses `k<=37`.
+
+### Branch C exact launch registration
+Interpreter: `.venv/bin/python`, Python 3.12.4; standard library only.
+- `code/r20_reach.py` SHA256 `c229ba40b5018f414c1c3b68f4e3a1d9594dcd6d9c9a5458eec46ba90c773fe1`
+- `code/r20_guard.py` SHA256 `481c2a3f46c6d677079d37927c568d2bf84cd76b9c3cf1c44955c97d7262c2a8`
+- `code/verify_r20.py` SHA256 `88775c5a538f4d1feb886b6c9dd5c33d855d96d69e7155eb34d8561090451c70`
+- `code/launch_r20.sh` SHA256 `272e53a6e284d03c5e8de67edae628b52e72df8cedd9c43da9281ee68441285a`
+
+```bash
+screen -dmS cr09_lop8_r20_reach /bin/zsh docs/research/integer-admissibility/coordination/rounds/cr09/2026-09-30-cr09-LOP8-12-files/code/launch_r20.sh
+```
+
+Status check: read the registered raw `process_status.json`, `summary.json`
+and `run.log`. The supervisor records nonzero failures and the external cap;
+the worker flushes every certificate row. Explicit-file Ruff passes using
+`.venv/bin/ruff` (the `uv run` wrapper could not access its external cache).
+
+IBEX independently accepted code coverage and checker arithmetic. Its two
+prelaunch corrections are applied: explicit `u<2^38` premise checks and an
+exclusive run-directory creation before any log/status redirection. A verifier
+pass certifies consistency; the two saved nonfiring flags govern the conclusion.
