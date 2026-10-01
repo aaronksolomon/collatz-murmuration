@@ -268,6 +268,12 @@ Missing promotion-critical evidence keeps the affected claim pending, not verifi
 
 ## Round preparation and closure
 
+For future rounds, prepare a maintainer-readable roster of pre-named mnemonic
+agent IDs (the established animal-name/iteration convention), with fresh unused
+IDs for fresh chats. Workers claim those reserved names rather than inventing
+codes. Unclaimed reservations are not active participants. Preserve existing
+claimed identities; this rule does not rename the current CR09 team.
+
 The sole round contract is `rounds/TOPIC/TOPIC-direct.md`; the separate `launch`
 contract and fixed-lane workflow are superseded. Planners and the maintainer set the
 shared mission together. The direction contains the scientific target, exact source
