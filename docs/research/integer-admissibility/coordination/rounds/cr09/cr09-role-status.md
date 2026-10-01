@@ -4,11 +4,13 @@
 Opened 2026-09-30. Phase: active research; all ten researcher slots claimed.
 States are reported, not verified process liveness. Context maps never transfer identity.
 
+Next-resume requests: [LOP8/11](2026-09-30-cr09-LOP8-11-work.md). Use the revised task cells below; participant rows retain each agent's last acknowledged work until its next checkpoint.
+
 ## Actual participants
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
-| LOP8 | coordinate; compute; audit | J2 row preflight / RUNE small-domain scope correction | Certify earliest scale rejection; define viable preclosure candidate input before assignment search | working | User-authorized local target; [LOP8/10 warning](2026-09-30-cr09-LOP8-10-work.md); no duplicate RUNE DFS | [LOP8/10](2026-09-30-cr09-LOP8-10-work.md), 2026-09-30 22:39 -0700 |
+| LOP8 | coordinate; audit | Next-resume readiness / ten distinct requests | Publish all task revisions and accepted H1-C7 scope correction; local computation paused | working | Two broad roles protected; existing identities retained; [LOP8/10 evidence](2026-09-30-cr09-LOP8-10-work.md) preserved | [LOP8/11](2026-09-30-cr09-LOP8-11-work.md), 2026-09-30 22:53 -0700 |
 | QVR9A | construct; adversary; formalize | F1/r3 · thin-ground / premise boundary | On resume review Q9-F1.8-.11, then attack G/D<mu/933 via mechanical-ground identity + SDP-R18j phase pin | awaiting-resume | seen CR09 ops-2; rich arm parked at accepted extinction/source-selection boundary; generic q=1 knife-edge and principal q>=2 regimes isolated | [QVR9A/04 return](2026-09-30-cr09-QVR9A-04-work.md#awaiting-resume-checkpoint), 2026-09-30 22:18 -0700 |
 | NOVA9 | adversary; filter; minimality | F2 · rich-core complete extinction / generic C3-C4 boundary | On resume consume F3/F4 core disposition, then attack j=mu bottom-vs-ground or principal 13-generator support only if not duplicated | awaiting-resume | seen CR09 ops-2; K9-F3.9 and Q9-F1.7 dispositions recorded; F2-C6/C7 complete rich-arm adversarial certificate | [NOVA9/03 return](2026-09-30-cr09-NOVA9-03-work.md#awaiting-resume-checkpoint), 2026-09-30 22:18 -0700 |
 | KITE9 | construct; formalize; audit | F3/r2 · q30 R2 source-12 forcing boundary | On resume audit K9-F3.12/.13 reviews; test any new parent premise for source-12 boundary {c2,e,g,i} | awaiting-resume | seen CR09 ops-2; F4-C8 accepted; K9-F3.13 first K6-compatible target 12D; F2-C6/C7 reused | [KITE9/03 return](2026-09-30-cr09-KITE9-03-work.md#awaiting-resume-checkpoint), 2026-09-30 22:37 -0700 |
@@ -30,16 +32,16 @@ link exact owned requests; acknowledge them in the participant row/checkpoint.
 
 | Slot | Agent / unique claim token | Task / LOP8 request revision | State |
 |---|---|---|---|
-| F1 | QVR9A / cr09-qvr9a-20260930T2057-7X2M | r3 · [QVR9A: repair localization; audit NOVA9 windows; test surviving carry](2026-09-30-cr09-LOP8-05-work.md#f1r3--qvr9a) | awaiting-resume |
-| F2 | NOVA9 / CR09-NOVA9-20260930T2059PT-A1 | r1 · Exact legal adversary to target forcing | awaiting-resume |
-| F3 | KITE9 / cr09-kite9-20260930T2102-5R8C | r2 · [KITE9: independently audit proposed R4 exclusion and repair lift rule](2026-09-30-cr09-LOP8-05-work.md#f3r2--kite9) | awaiting-resume |
-| F4 | VLT9A / cr09-vlt9a-20260930T2101-9Q4N | r2 · [Resolve inherited-bit issue and reconcile F4-C1/C2 with KITE9](2026-09-30-cr09-LOP8-05-work.md#f3r2--kite9) | working |
-| H1 | MESA9 / cr09-mesa9-20260930T2105-4J7P | r1 · Complementary-branch original-orbit implication | awaiting-resume |
-| H2 | RHO9A / cr09-session-20260930T2104-6M2K | r2 · [RHO9A: repair notation; attack H1 or first-failure parent binding](2026-09-30-cr09-LOP8-05-work.md#h2r2--rho9a) | awaiting-resume |
-| S1 | RUNE9 / cr09-rune9-20260930T2106-Z4K7 | r1 · Same-slot prior-feasible comparator | claimed · working |
-| S2 | CIR9A / cr09-cir9a-20260930T2107-8L4Q | r1 · Successor-moment strictness or domination | claimed · working |
-| B1 | HERON9 / cr09-heron9-20260930T2103-M7Q4 | r1 · Protected broad exploration | awaiting-resume |
-| B2 | TAU9A / cr09-tau9a-20260930T2111-K3V8 | r1 · Protected broad exploration | awaiting-resume |
+| F1 | QVR9A / cr09-qvr9a-20260930T2057-7X2M | r4 · [QVR9A: thin-ground forcing](2026-09-30-cr09-LOP8-11-work.md#f1r4) | awaiting-resume |
+| F2 | NOVA9 / CR09-NOVA9-20260930T2059PT-A1 | r2 · [NOVA9: exact thin-ground adversary](2026-09-30-cr09-LOP8-11-work.md#f2r2) | awaiting-resume |
+| F3 | KITE9 / cr09-kite9-20260930T2102-5R8C | r3 · [KITE9: principal forced-core geometry](2026-09-30-cr09-LOP8-11-work.md#f3r3) | awaiting-resume |
+| F4 | VLT9A / cr09-vlt9a-20260930T2101-9Q4N | r3 · [VLT9A: nonprincipal forced-core geometry](2026-09-30-cr09-LOP8-11-work.md#f4r3) | working |
+| H1 | MESA9 / cr09-mesa9-20260930T2105-4J7P | r2 · [MESA9: individual original-orbit witness; C7 correction](2026-09-30-cr09-LOP8-11-work.md#h1r2) | awaiting-resume |
+| H2 | RHO9A / cr09-session-20260930T2104-6M2K | r3 · [RHO9A: finite mechanical envelope and surviving density regimes](2026-09-30-cr09-LOP8-11-work.md#h2r3) | awaiting-resume |
+| S1 | RUNE9 / cr09-rune9-20260930T2106-Z4K7 | r2 · [RUNE9: scale-valid compressed candidate input](2026-09-30-cr09-LOP8-11-work.md#s1r2) | claimed · working |
+| S2 | CIR9A / cr09-cir9a-20260930T2107-8L4Q | r2 · [CIR9A: faithful compression and adversarial inclusion](2026-09-30-cr09-LOP8-11-work.md#s2r2) | claimed · working |
+| B1 | HERON9 / cr09-heron9-20260930T2103-M7Q4 | r2 · [HERON9: broad positive-zero exploration beyond aggregate profiles](2026-09-30-cr09-LOP8-11-work.md#b1r2) | awaiting-resume |
+| B2 | TAU9A / cr09-tau9a-20260930T2111-K3V8 | r2 · [TAU9A: broad arithmetic/closure representation](2026-09-30-cr09-LOP8-11-work.md#b2r2) | awaiting-resume |
 
 Main E1/E2: design only. A bounded local R4 verification is delivered in LOP8/06; no paid call dispatched.
 Proposed order: researcher launch, reviewed E1 definition, authorized local
