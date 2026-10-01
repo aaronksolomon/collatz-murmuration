@@ -1,0 +1,126 @@
+# VLT9A/04 bounded audit — K9-F3.24 B11 common-parent projection
+
+Status before execution: **preregistered, unrun**.
+
+Purpose: independently test the earliest F4/r4 inclusion gate for the exact
+K9-F3.24 scale-valid staircase packet, without widening K-depth or claiming
+full-mass realization.
+
+## Frozen domain
+
+- K=11 universal low geometry used in KITE9/04.
+- Exact q30 R2 B6 parent projection P1+i.
+- K9-F3.24 only: a=4, d=5, r0=2, (ell1,ell2)=(9,7), q=158.
+- Exact B11 principal-core projection:
+  {(3,5,8),(3,6,9),(3,7,10),(4,5,9),(4,6,10)}.
+- Require one B11 parent down-set whose principal cone at (4,5,9) equals
+  exactly that staircase projection.
+- Require on that same parent one plus filter with B6 projection
+  {c1,c2,g,i} and normalized mass 2 mod 2048.
+- Require one N2 filter with B6 projection {i} (because q=158=30 mod64)
+  and normalized mass q+2=160 mod 2048.
+- Direct D2.1 normalized weights and down-set/upper-filter complements only.
+- This deliberately omits full masses, cells A>=11, F4-C16 residual-spectrum
+  equality over the full ideal, F4-C20 parent zero, and actual returns.
+
+## Intended evidence
+
+A survivor is an outward common-parent projection control only. Zero survivors
+would reject K9-F3.24 before full realization. A survivor means F4 must proceed
+to the full residual-spectrum/parent-zero gates; it is not a cycle witness.
+
+## Limits / environment / command
+
+- Python standard library only.
+- At most the finite threshold-parent enumeration already used by KITE
+  (well below 200 parents), all finite child ideals of those parents, and at
+  most 20 stored survivor pairs.
+- No K12, no network/dependencies/paid service/E1/E2, no automatic widening.
+- Environment: local Python tool supplied by this ChatGPT session.
+- Command-equivalent evidence source:
+  `python check_f324_b11_realization.py`.
+- Code path: `2026-10-01-cr09-VLT9A-04-files/code/check_f324_b11_realization.py`.
+
+Outcome will be appended after execution.
+
+
+## Completed run — 2026-10-01 07:53 -0700
+
+Execution stayed inside the preregistered domain. The published checker was run
+without network, dependency installation, K12 expansion, E1/E2, paid service,
+or model dispatch.
+
+Terminal result:
+
+[
+q=158,qquad q+2equiv160pmod{2048},
+]
+[
+oxed{	ext{parents whose principal cone equals the exact F3.24 B11 core}=2,}
+]
+[
+oxed{	ext{common-parent }(F_2^+,N_2)	ext{ survivor pairs}=0.}
+]
+
+The two exact-core parents diagnose the failure as follows.
+
+### Parent 1
+
+Cells:
+[
+{(1,-1,0),(1,0,1),(1,1,2),
+(2,1,3),(2,2,4),(2,3,5),
+(3,3,6),(3,4,7),(3,5,8),(3,6,9),(3,7,10),
+(4,4,8),(4,5,9),(4,6,10)}.
+]
+
+Among upper filters containing the exact staircase core and having the required
+plus B6 pin, the possible normalized residues mod 2048 are
+[
+{1410,1602,1666,1858,1986},
+]
+so the required plus residue (2) is absent.
+
+For the N2 B6 pin, the possible residues are
+[
+{32,160,1632,1824,1888};
+]
+the required residue (160=q+2) is attained once, by
+[
+{(2,3,5),(3,5,8),(3,6,9),(3,7,10),(4,5,9),(4,6,10)}.
+]
+
+Thus Parent 1 fails solely on the exact plus source at K11.
+
+### Parent 2
+
+Parent 1 plus the cell ((2,4,6)).
+
+The plus-pin residues are
+[
+{1346,1538,1602,1794,1922},
+]
+again omitting (2).
+
+The N2-pin residues are
+[
+{96,1568,1760,1824,2016},
+]
+also omitting (160).
+
+Thus Parent 2 fails on both source filters.
+
+### Interpretation
+
+Every cell with binary layer (Age11) has normalized mass divisible by
+(2^{11}=2048). Therefore no higher parent truncation or full extension can
+change these residues. The exact K9-F3.24 staircase packet is not merely
+unverified at common-parent level: it is **excluded** by same-parent K11
+source-filter realization.
+
+This is an independent audit of the exact staircase projection, not a replay
+of KITE's generator-only K11 check. The latter deliberately allowed shorter
+principal cones at the same generator position and therefore did not test the
+F3.24 staircase.
+
+Run disposition: completed; no widening.
