@@ -17,6 +17,8 @@ not verified process liveness. Context maps never transfer identity.
 | VLT9A | adversary; audit; filter | F4/r1 · extension soundness and prior adversary | Audit the first F3-compatible extension for target inclusion, omitted premises, and the gap between persistent projections and full realization | working | Partner F3/KITE9; offers soundness boundary, counterexample, or exact prior gate | [VLT9A/01 startup](2026-09-30-cr09-VLT9A-01-work.md#startup-publication), 2026-09-30 21:03 -0700 |
 | MESA9 | construct; original-orbit; hard-case | H1/r1 · complementary-branch original-orbit implication | Derive an actual-return/original-orbit necessity on the RR-R56 complementary branch that still covers near-neutral and nonfiring cases | working | Partner H2; offers exact-premise implication or scoped method limit | [MESA9/01 startup](2026-09-30-cr09-MESA9-01-work.md#startup-publication), 2026-09-30 21:05 -0700 |
 
+| RHO9A | adversary; hard-case; coverage | H2/r1 · hard-branch countermodels and coverage | Attack the hardest admitted original-orbit implication while preserving near-neutral, tall/irregular and nonfiring alternatives | working | Partner H1/MESA9; offers exact countermodel, exception boundary, or coverage certificate | [RHO9A/01 startup](2026-09-30-cr09-RHO9A-01-work.md#startup-checkpoint), 2026-09-30 21:06 -0700 |
+
 ## Planned task slots — not agents until claimed
 
 Definitions are in the direction. A fresh chat claims a slot and adds its
@@ -32,7 +34,7 @@ link exact owned requests; acknowledge them in the participant row/checkpoint.
 | F3 | KITE9 / cr09-kite9-20260930T2102-5R8C | r1 · Compatible filter-signature extension design | claimed · working |
 | F4 | VLT9A / cr09-vlt9a-20260930T2101-9Q4N | r1 · Extension soundness and prior adversary | working |
 | H1 | MESA9 / cr09-mesa9-20260930T2105-4J7P | r1 · Complementary-branch original-orbit implication | claimed · working |
-| H2 | unclaimed | r1 · Hard-branch countermodels and coverage | not invoked |
+| H2 | RHO9A / cr09-session-20260930T2104-6M2K | r1 · Hard-branch countermodels and coverage | working |
 | S1 | unclaimed | r1 · Same-slot prior-feasible comparator | not invoked |
 | S2 | unclaimed | r1 · Successor-moment strictness or domination | not invoked |
 | B1 | unclaimed | r1 · Protected broad exploration | not invoked |
