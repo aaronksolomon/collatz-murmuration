@@ -1,0 +1,22 @@
+{
+  "status": "complete",
+  "catalog_rows": 74,
+  "dyadic_bits": 192,
+  "dispositions": {
+    "rejected": 25,
+    "not_rejected_by_named_scalar_gates": 49
+  },
+  "first_rejections": {
+    "nonpositive_D": 24,
+    "CB_R11_odd_period": 1,
+    "none": 49
+  },
+  "first_not_rejected": {
+    "n": 217976794617,
+    "u": 137528045312,
+    "z": 80448749305
+  },
+  "scope": "fixed catalog subset; named scalar gates only; no J2 witness or skeleton",
+  "states_enumerated": 0,
+  "successor_moment_used": false
+}

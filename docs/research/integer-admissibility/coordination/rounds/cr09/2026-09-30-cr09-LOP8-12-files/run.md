@@ -73,3 +73,35 @@ Final code hashes superseding the initial preregistered bytes are:
 - `verify_admission.py` SHA256 `8c02070593a342f940bf741db57573230019556582fc7fb0485569c27891e78f`
 
 Explicit-file Ruff passes after these changes.
+
+## Completed scalar panel
+
+Launched at main aa68156d with the final code hashes above. Worker completed
+exit0 within its60-second ceiling. All74 registered rows were processed:
+24 reject for negative demand, one positive row rejects at CB-R11's odd-period
+floor, and49 are not rejected by the named scalar gates. No ambiguous interval,
+state enumeration or successor-moment selection occurred. Among rows passing
+CB-R11, none was additionally removed by the three product/envelope checks.
+
+The independent MPFR512 checker passes all74 certificates, metadata/duplicate
+coverage, summaries, shortlist and four finite-product fixtures. It passes on
+the copied evidence as well. No research rerun was performed. The readable
+shortlist columns are estimates only; dyadic interval endpoints in rows.jsonl
+are the certificates.
+
+Durable output: [rows](results/rows.jsonl), [summary](results/summary.json),
+[shortlist](results/shortlist.csv), [status](results/process_status.json), and
+[validation](results/verification.json). Raw stream/log remains local at the
+registered ignored path. All scientific evidence needed to check the panel is
+preserved here, along with inputs and code. Saved-data check from repo root:
+
+```bash
+.venv/bin/python docs/research/integer-admissibility/coordination/rounds/cr09/2026-09-30-cr09-LOP8-12-files/code/verify_admission.py docs/research/integer-admissibility/coordination/rounds/cr09/2026-09-30-cr09-LOP8-12-files/results
+```
+
+Output SHA256 identities:
+- `process_status.json`: `2d1c78c98732ae1f83a5dda37c86203cd3cd7c05b7816ed2405af3e8e904dea7`
+- `rows.jsonl`: `ff672aa9ff51b53cfde33e0f73743ad193bb20597d23b2290a0f8726d4299175`
+- `shortlist.csv`: `eb5322ee074f7041fc1eed8f6ef680d416f825827caa1edb0ad1c351deaa77db`
+- `summary.json`: `aa6462d3492e98447440cd5f700b3acead6fc2174659aa8786ca801d01254b38`
+- `verification.json`: `323153f1a83158b3cb148b2466ac6392aa7268208f642cdb67d3fe03a6c41156`
