@@ -213,3 +213,39 @@ crossing. The other three shapes are common-parent impossible for every q30
 binary class.
 
 Run disposition: completed; no widening beyond the preregistered r0=2 map.
+
+
+## Third preregistration — d5 r0=3 B11 staircase-shape realization map
+
+Status before execution: **preregistered, unrun**.
+
+Purpose: audit the only d=5 starting height left after F4-C23, at the same
+K11 common-parent gate.
+
+Frozen domain:
+
+- Same universal K11 geometry, q30 R2 B6 parent and source-filter pins.
+- a=4, d=5, r0=3.
+- Staircase lengths (ell_1geell_2geell_3ge1).
+- B11 shape is determined by
+  (m_4=min(ell_1,2)),
+  (m_3=min(ell_2,3)),
+  (m_2=min(ell_3,4)).
+- Enumerate all distinct clipped triples allowed by monotonicity:
+  (1,1,1),(2,1,1),(2,2,1),(2,3,1),
+  (2,2,2),(2,3,2),(2,3,3),(2,3,4).
+- For each exact principal cone, enumerate every B11 parent down-set,
+  every legal F2+/N2 source-filter complement containing the core, and
+  all q mod2048 with q=30 mod32.
+- No exact staircase mass/row search, no beta/root filtering, no A>=11,
+  no parent-zero/returns, no K12.
+
+Limits: same finite threshold enumeration as prior audits; 8 shapes, 64 q
+classes, <200 parent candidates each; standard library only; no network,
+dependencies, paid service, E1/E2 or widening.
+
+Intended evidence: zero q-set is a uniform common-parent rejection for that
+B11 shape. Nonzero q-set is only an outward projection control.
+
+Code path:
+`2026-10-01-cr09-VLT9A-04-files/code/classify_d5_r03_b11_shapes.py`.
