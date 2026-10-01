@@ -381,3 +381,84 @@ dependencies, paid service, E1/E2 or widening.
 
 Code:
 `2026-10-01-cr09-VLT9A-04-files/code/classify_d4_b11_shapes.py`.
+
+
+## Fifth completed run — 2026-10-01 08:06 -0700
+
+Execution stayed inside the complete d4 K11 atlas preregistration.
+
+Twenty-five distinct clipped staircase shapes occur across r0=1,2,3.
+Exactly one admits a common-parent realization with both source filters:
+
+[
+oxed{(r_0,m_4,m_3,m_2)=(3,2,2,1).}
+]
+
+Its compatible q classes modulo 2048 are exactly
+[
+oxed{qequiv30, 222, 1342pmod{2048}.}
+]
+
+Every other d4 clipped staircase shape has zero q30 common-parent realization
+at K11.
+
+Because
+[
+m_4=min(ell_1,3)=2,quad
+m_3=min(ell_2,4)=2,quad
+m_2=min(ell_3,5)=1
+]
+and (ell_1geell_2geell_3ge1), the unique shape means literally
+[
+oxed{(ell_1,ell_2,ell_3)=(2,2,1).}
+]
+
+Its exact staircase mass is
+[
+rac{S_+(H)}{3^u}
+=
+rac{512}{2187}
+left[
+rac12left(1-(2/3)^2ight)
++rac14left(1-(2/3)^2ight)
++rac18left(1-rac23ight)
+ight]
+=
+rac{704}{6561}.
+]
+The generator weight is (256/6561), so the first-crossing window is
+[
+rac{448}{6561}<delta<rac{704}{6561}.
+]
+
+Unique B11 parent:
+[
+{(1,-1,0),(1,0,1),(1,1,2),
+(2,1,3),(2,2,4),(2,3,5),(2,4,6),
+(3,3,6),(3,4,7),(3,5,8),
+(4,4,8),(4,5,9)}.
+]
+
+Exact principal core:
+[
+{(2,4,6),(3,4,7),(3,5,8),(4,4,8),(4,5,9)}.
+]
+
+The plus filter is unique at K11:
+[
+{c_1,c_2,g,i,(2,4,6),(3,4,7),(3,5,8),(4,4,8),(4,5,9)}.
+]
+
+For q=30,222,1342 the compatible N2 filters are respectively:
+[
+egin{aligned}
+q=30:&quad
+{i,(2,4,6),(3,3,6),(3,4,7),(3,5,8),(4,4,8),(4,5,9)},\
+q=222:&quad
+{i,(2,4,6),(3,4,7),(3,5,8),(4,4,8),(4,5,9)},\
+q=1342:&quad
+{(2,4,6),(3,4,7),(3,5,8),(4,4,8),(4,5,9)}.
+end{aligned}
+]
+
+Run disposition: completed; no widening.
