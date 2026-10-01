@@ -135,3 +135,56 @@ cycle-scale theorem that excludes these arithmetic configurations before
 decoding.
 
 Checker source blob: `831162ff4b0c04aebc6df61f5e517d2ce84fa4c7`.
+
+
+## Post-hoc branch audit on the fixed hit set
+
+This uses only the two already-produced hit rows; the preregistered domain is
+not widened. It checks newly relevant peer/low-projection conditions and is
+therefore explicitly post-hoc.
+
+### Row \((u,z,n)=(567,332,899)\)
+
+For \(\mu=5\), put \(S_5=G+5D\).
+
+- \(\nu_2(G)=3\), and the ground Beatty pin is \(p_0=4\).
+- \(\nu_2(S_5)=0\), and the every-rung first-support pin is \(p=2\).
+- Modulo \(64\),
+  \[
+  D^{-1}G\equiv40,\qquad D^{-1}S_5\equiv45.
+  \]
+  These are exactly the F2-C9 decoded-disjoint B6 projections
+  \[
+  I_0\cap\mathcal B_6=\{e\},\qquad
+  I_5\cap\mathcal B_6=\{c_0\}.
+  \]
+Thus this row is an exact **B6 projection control** for the \((h,\mu)=(1,5)\)
+thin-ground escape: mechanical identity, \(8\mid G\), thin ratio, both endpoint
+pins, legal low-cell order, exact low weights/residues and disjoint B6
+projections are mutually compatible.
+
+For \(\mu=7\), the same row passes the bare parent endpoint pin, as QVR9A
+F1.15 reports, but it is **not** a decoded-disjoint \((3,7)\) control:
+\(D^{-1}G\equiv40\pmod{64}\), while F2-C9 forces an empty ground
+\(\mathcal B_6\) projection (residue \(0\)). Thus the QVR9A \(\mu=7\)
+control is valid only at its declared row/pin relaxation and does not survive
+the common-parent low-order test.
+
+### Row \((u,z,n)=(775,454,1229)\)
+
+The ground satisfies \(\nu_2(G)=3,\ p_0=4\) and the \(\mu=8\) thin
+threshold. But
+\[
+\nu_2(G+8D)=5,
+\]
+and the every-rung Beatty first-support equation has no phase solution.
+Equivalently, it cannot realize F2-C9's decoded-disjoint \((0,8)\) parent,
+whose B6 projection is empty and whose first binary layer is at least \(6\).
+
+### Interpretation
+
+Within the bounded domain, \(\mu=5\) has a branch-faithful exact B6
+projection control. The \(\mu=7\) and \(\mu=8\) row-only controls fail at
+the next common-parent realization gate. No \(\nu_2(G)\ge6\) hit, hence no
+B6-compatible \(\mu=3\) or seam-zero \(\mu=7\) ground control, appears in
+this domain. The absences are calibration only.
