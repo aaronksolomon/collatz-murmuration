@@ -195,3 +195,51 @@ Nonempty staircase plateaus:
 Disposition: **row/mass/quotient/scale/plateau feasible conditional on
 candidate F4-C26**. No common-parent residual spectrum, parent zero or
 actual return is inferred.
+
+
+## Third preregistration — reviewed d4 q30 lift q49182
+
+Status before execution: **preregistered, unrun**.
+
+Use the independently reviewed C26 d4 frontier and the K9-F3.31 surviving
+q30 lift. Fix only
+\[
+d=4,\quad(\ell_1,\ell_2,\ell_3)=(2,2,1),
+\]
+\[
+\beta=14,\quad G=4096,\quad q=49182.
+\]
+Then
+\[
+q\bmod49152=30,\quad q\bmod2048=30,\quad q\bmod96=30,
+\]
+so this lift passes K9-F3.31 and the even-\(\beta\) RR-R63.1 class.
+
+Require the same row/mass gates:
+\[
+448/6561<\delta<704/6561,
+\]
+reviewed N1 floor plus exact quotient, coprime actual row, AOP-R2.4/Bařina
+scale gate, and OAC-R8 plateau bounds.
+
+The exact combined interval is
+\[
+\boxed{
+995347/10956141<\delta<2048/22543.
+}
+\]
+
+Search
+\[
+u_0=809000000000000000000
+\]
+through at most 5,000,000 consecutive \(u\)'s. Standard-library Python only,
+Decimal precision 100, rotation prefilter plus direct high-precision
+verification for any hit.
+
+Report row, quotient, gcd, interval margin, AOP scale margin and plateau
+margins. A hit remains only row/mass/quotient/plateau feasibility on the
+reviewed K11 frontier; residual-spectrum and parent-zero remain separate.
+
+No alternate q/beta, no new staircase shape, no K12 census, E1/E2, network,
+dependency install, paid service or external model call.
