@@ -40,7 +40,7 @@ Follow relevant source rows only; reuse completed reviews. Do not onboard
 through the whole CR08 history or theory index.
 
 Read [structural heuristics](../../../reference/ia-structural-heuristics.md)
-sections 2, 3.1, 6 and 9; add 3.3 for filter/minimality work and 4 for
+sections 2, 3.1, 6, 8 and 9; add 3.3 for filter/minimality work and 4 for
 representations. At the first checkpoint name one applicable principle,
 its hardest admissible exception and an outcome that would overturn it.
 Hard-case testing still permits simpler discovery examples and broad exploration.
@@ -53,6 +53,14 @@ continuity maps replace inherited conversational history:
 These are source maps, not replacement theorem statements or identity transfers.
 Read exact source sections with their common hypotheses before use.
 [LOP8/01](2026-09-30-cr09-LOP8-01-work.md) records the initial design deductions.
+
+The reviewed [CR08 abstraction pass](../cr08/2026-09-30-cr08-LOP8-24-work.md)
+is required scoped intake: read A1–A3 and A5, including ordered boundaries,
+fixed-parent mass uniqueness, shared membership types and generated
+union/intersection lattices. Slot researchers also read A4. Record the
+relevant implication in your first substantive checkpoint; a reading receipt
+alone is not a research result. Reuse A35's completed review via that source.
+F3/F4 additionally read LOP8/01 D1–D3 and E1; S1/S2 read its E2 design.
 
 ## Prior map
 
@@ -88,12 +96,32 @@ closest-prior comparison; no standing review queue.
 
 ## Theory design and possible computation
 
+**Proposed order:** finish setup review, invoke researchers, then run the
+first shared local experiment once its definition and limits are settled.
+No prelaunch research computation is needed. Researcher launch order is
+flexible; the mathematical dependencies below govern execution, not a wave schedule.
+
 First freeze the observed object, target-to-model inclusion, inherited priors,
 deliberate omissions and useful outcomes. Two candidate tests remain design only:
 - **E1:** compatible extension of surviving filter signatures. Reuse CR08's
   mod32/mod64 evidence; seek uniform structure or an extension mechanism.
 - **E2:** zero successor-sum feasibility over one prior-feasible slot carrier.
   A nonzero sum for one assignment is insufficient.
+
+**Division of work:** F3 develops E1's exact model and F4 independently
+attacks its inclusion, omissions and coverage. LOP8 owns the proposed main
+local implementation/execution and result synthesis, after the model review
+and concrete run authorization. These are successive obligations, not a
+requirement that every researcher write code. E2 waits for S1/S2's licensed,
+prior-feasible carrier. F1/F2, H1/H2 and the broad explorers pursue their
+theory questions independently while those definitions mature.
+
+An invoked agent may use optional bounded local checks under the coordination
+contract, with its owned `files/run.md`; it must distinguish those checks
+from E1/E2. If code execution is unavailable, send LOP8 the exact predicate,
+domain, proposed limits and required output in owned work and continue theory.
+LOP8 records accepted, deferred or declined before undertaking the request.
+Do not duplicate a shared run or widen a completed search by default.
 
 | Outcome | Preserved payload / next step |
 |---|---|
@@ -108,6 +136,28 @@ by setup. Ordinary bounded checks under an assigned active theory task follow
 the coordination contract and require an owned run record; they do not
 silently launch E1/E2. Concrete research runs need approved domains and limits.
 
+## Coordination checkpoints
+
+The board's task cell carries LOP8's current request and local revision
+`rN`; detailed changes live in an owned contribution with an exact section
+link. Researchers acknowledge the latest request in their own row/checkpoint
+with `seen SLOT/rN`, accepted/declined/deferred and a reason or next action.
+Reading is not mathematical acceptance. Review relevant peer changes at
+substantive boundaries, especially a new prior that could invalidate a run.
+Publish useful partials and continue independent in-scope work while waiting.
+
+Handoffs name the recipient, claim/object revision, source commit and precise
+requested check. Pairings suggest routing; a coauthor cannot be the sole
+independent reviewer. Each consequential review leaves a compact durable
+receipt in owned work: source/claim, disposition and restrictions, consequence,
+and owner uptake or remaining action. Link prior reviews instead of repeating
+them; do not create a second review queue or route everything through one agent.
+
+Standing maintainer permission lets LOP8 repair unambiguous syntax, formatting
+and typographical errors in agent files. Record paths and source baseline;
+preserve mathematics, attribution and review status. An ambiguous formula
+requires author clarification, not a guessed scientific correction.
+
 ## Claims and return
 
 The maintainer invokes researchers. A fresh chat chooses an unused 3–8
@@ -115,7 +165,10 @@ character agent ID (iteration 9 suggested), inspects current main, and claims
 one task slot with a unique session token and first owned contribution.
 If no slot is specified, take the first unclaimed slot. Add the actual
 participant row and publish by non-force update; recheck ownership after
-any race. A task slot does not transfer a CR08 identity. At most ten
+any race. Before retrying, check whether your token already owns a slot and
+retain it; verify the published claim before substantive work. If all slots
+are claimed, report that fact rather than adding another researcher.
+A task slot does not transfer a CR08 identity. At most ten
 researchers plus LOP8.
 
 Agents own their participant row, claim cell and contributions; LOP8 owns
@@ -125,5 +178,6 @@ Publish useful partials at substantive boundaries.
 
 Every invocation returns **awaiting-resume**, even when its task is complete,
 with exact claims/status, strongest-prior comparison and a concrete next action
-or scoped terminal disposition. Completed agents may take new work on later
+or scoped terminal disposition, dependencies and the last source/request
+revision read. Completed agents may take new work on later
 resume. Do not imply background execution after returning control.
