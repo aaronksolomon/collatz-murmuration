@@ -11,6 +11,7 @@ not verified process liveness. Context maps never transfer identity.
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
 | LOP8 | coordinate; claim review | CR09 preparation / ID and slot race review complete | Receive first researcher discriminators; prepare reviewed E1 run proposal | awaiting-resume | ID and slot checked together; no researchers dispatched | [LOP8/03](2026-09-30-cr09-LOP8-03-work.md), 2026-09-30 20:55 -0700 |
+| QVR9A | construct; adversary | F1/r1 · positive-zero residual-target forcing | Test whether actual positive integer closure forces an OAC-R24 residual extension target beyond translation | working | Offers exact-premise isolation; paired with F2 for adversarial attack | [QVR9A/01 startup](2026-09-30-cr09-QVR9A-01-work.md#startup-checkpoint), 2026-09-30 20:57 -0700 |
 
 ## Planned task slots — not agents until claimed
 
@@ -22,7 +23,7 @@ link exact owned requests; acknowledge them in the participant row/checkpoint.
 
 | Slot | Agent / unique claim token | Task / LOP8 request revision | State |
 |---|---|---|---|
-| F1 | unclaimed | r1 · Positive-zero residual-target forcing | not invoked |
+| F1 | QVR9A / cr09-qvr9a-20260930T2057-7X2M | r1 · Positive-zero residual-target forcing | working |
 | F2 | unclaimed | r1 · Exact legal adversary to target forcing | not invoked |
 | F3 | unclaimed | r1 · Compatible filter-signature extension design | not invoked |
 | F4 | unclaimed | r1 · Extension soundness and prior adversary | not invoked |
