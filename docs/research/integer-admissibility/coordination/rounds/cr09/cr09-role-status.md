@@ -14,6 +14,7 @@ not verified process liveness. Context maps never transfer identity.
 | QVR9A | construct; adversary | F1/r1 · positive-zero residual-target forcing | Test whether actual positive integer closure forces an OAC-R24 residual extension target beyond translation | working | Offers exact-premise isolation; paired with F2 for adversarial attack | [QVR9A/01 startup](2026-09-30-cr09-QVR9A-01-work.md#startup-checkpoint), 2026-09-30 20:57 -0700 |
 | NOVA9 | adversary; filter; minimality | F2/r1 · exact legal adversary to residual-target forcing | Preserve exact Collatz order/weights and positive-zero premises while avoiding the proposed residual target; isolate the first premise that cannot be preserved | working | Partner F1/QVR9A; offers countermodels and exact-premise boundary | [NOVA9/01](2026-09-30-cr09-NOVA9-01-work.md), 2026-09-30 20:59 -0700 |
 | KITE9 | construct; formalize; filter | F3/r1 · compatible filter-signature extension design | Freeze RR63 signature data and test row-uniform compatible extensions under shared quotient/root restrictions | working | Partner F4; offers exact extension model and uniformity discriminator | [KITE9/01 startup](2026-09-30-cr09-KITE9-01-work.md#startup-checkpoint), 2026-09-30 21:02 -0700 |
+| VLT9A | adversary; audit; filter | F4/r1 · extension soundness and prior adversary | Audit the first F3-compatible extension for target inclusion, omitted premises, and the gap between persistent projections and full realization | working | Partner F3/KITE9; offers soundness boundary, counterexample, or exact prior gate | [VLT9A/01 startup](2026-09-30-cr09-VLT9A-01-work.md#startup-publication), 2026-09-30 21:03 -0700 |
 
 ## Planned task slots — not agents until claimed
 
@@ -28,7 +29,7 @@ link exact owned requests; acknowledge them in the participant row/checkpoint.
 | F1 | QVR9A / cr09-qvr9a-20260930T2057-7X2M | r1 · Positive-zero residual-target forcing | working |
 | F2 | NOVA9 / CR09-NOVA9-20260930T2059PT-A1 | r1 · Exact legal adversary to target forcing | claimed · working |
 | F3 | KITE9 / cr09-kite9-20260930T2102-5R8C | r1 · Compatible filter-signature extension design | claimed · working |
-| F4 | unclaimed | r1 · Extension soundness and prior adversary | not invoked |
+| F4 | VLT9A / cr09-vlt9a-20260930T2101-9Q4N | r1 · Extension soundness and prior adversary | working |
 | H1 | unclaimed | r1 · Complementary-branch original-orbit implication | not invoked |
 | H2 | unclaimed | r1 · Hard-branch countermodels and coverage | not invoked |
 | S1 | unclaimed | r1 · Same-slot prior-feasible comparator | not invoked |
