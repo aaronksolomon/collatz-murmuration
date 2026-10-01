@@ -164,3 +164,52 @@ common-parent projection control only.
 
 Code path:
 `2026-10-01-cr09-VLT9A-04-files/code/classify_d5_b11_shapes.py`.
+
+
+## Second completed run — 2026-10-01 07:57 -0700
+
+Execution stayed inside the second preregistration: K11 only, d=5, r0=2,
+all four exact B11 staircase shapes, and all q mod2048 with q=30 mod32.
+
+Write a shape as (m4,m3), where
+[
+m_4=min(ell_1,2),qquad m_3=min(ell_2,3).
+]
+The complete result is:
+
+| B11 shape | exact-core parents | q residues mod2048 admitting both source filters |
+|---|---:|---|
+| (1,1) | 2 | 30, 222, 286, 478, 606, 1342, 1598, 1726, 1790 |
+| (2,1) | 2 | none |
+| (2,2) | 2 | none |
+| (2,3) | 2 | none |
+
+Each listed q residue already satisfies q=30 mod32. A nonempty entry is only
+an outward common-parent projection control; no full mass or parent-zero claim
+is made.
+
+Because ell1>=ell2>=1, shape (1,1) means literally
+[
+(ell_1,ell_2)=(1,1).
+]
+Its exact staircase mass is
+[
+rac{S_+(H)}{3^u}
+=
+rac{1024}{6561}
+left[rac12left(1-rac23ight)
++rac14left(1-rac23ight)ight]
+=
+rac{256}{6561}
+<
+rac{513}{6561}
+=
+rac{19}{243}
+<
+rac D{3^u}.
+]
+Thus the only K11-realizable r0=2 shape is mass-infeasible as a first
+crossing. The other three shapes are common-parent impossible for every q30
+binary class.
+
+Run disposition: completed; no widening beyond the preregistered r0=2 map.
