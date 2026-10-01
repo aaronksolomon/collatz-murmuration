@@ -604,3 +604,18 @@ allowed filter choice retained. The earlier large-family question is reduced
 by a new modulus32 obstruction; surplus one alone never supplied that
 reduction. Failure or success on this small branch still leaves the
 complement-heavy alternative and its original-orbit transfer question.
+
+
+## Entry 16 — CR08 closure and shared-filter restrictions (2026-09-30)
+
+**Status: selectively integrated; CR08 closed.**
+
+RR-R61/R62 remain the already-reviewed seam and finite-inventory core.
+RR-R63 consolidates TIGR's reviewed common-root mod-24 cases, exact low-filter
+decoder, branch floors and conditional minus-lattice obstruction. Existing
+A34 and KITE7/07 reviews are reused; only consolidation fidelity is checked.
+The RR-R59 trigger, nonfiring codebook test and reviewed auxiliary escape
+interfaces are preserved in the compact disposition, rather than multiplied
+into new result packages. No new whole-row exclusion is claimed.
+
+[CR08 pruning, review reuse and retained boundaries](../../../coordination/rounds/cr08/2026-09-30-cr08-LOP8-31-int.md).

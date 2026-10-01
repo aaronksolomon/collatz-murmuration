@@ -4331,6 +4331,203 @@ finite subclass exclusions. Without a separate theorem forcing actual cycle
 prefixes into those subclasses, they cannot represent the pressure-dominant
 maximal-run language.
 
+## AOP-R44. Common-State Slot Costs And Successor Compatibility
+
+**Status: Proved.** The finite selection identities below also apply to
+static candidate sets, without assuming they are cycles. Their application
+to a hypothetical cycle retains the least-period hypothesis and one common
+strict bound $0<x_t<B$. No uniform availability of a useful ceiling or
+strict improvement over all prior constraints is asserted.
+
+Fix $1\le k<u$. An exact incoming length-$k$ gap word fixes its endpoint
+residue modulo $3^k$ by
+[CBR-R20.5](../../central-bridge/results/CBR-zero-results.md#cbr-r20--bounded-genealogy-and-root-feedback-bands).
+Merge equal residues into a set $\mathcal R$; let $n_r$ be their actual
+occurrence counts, so $\sum_r n_r=u$. All notation in this result is local.
+For each $r\in\mathcal R$, let $c_r$ be the least positive odd representative
+of $r$ modulo $3^k$, and define
+
+```math
+\begin{aligned}
+X_r(B)&=\{c_r+2\cdot3^kq:0\le q<C_r(B),\ q\in\mathbb Z\},\\
+C_r(B)&=\max\!\left\{0,
+ \left\lceil\frac{B-c_r}{2\cdot3^k}\right\rceil\right\},\\
+g(x)&=v_2(3x+1)-1,\qquad
+f(x)=\frac{3x+1}{2^{g(x)+1}},\\
+\phi(x)&=\log\!\left(1+\frac1{3x}\right),\qquad d(x)=f(x)-x.
+\end{aligned}
+\tag{AOP-R44.1}
+```
+
+The classes $X_r(B)$ are disjoint. Actual states give one selection
+$S\subseteq\bigsqcup_rX_r(B)$ with $|S\cap X_r(B)|=n_r$; least period
+is what permits selection without replacement. The outgoing gap is the
+forced value $g(x)$, not an independently assignable label.
+
+### Exact outgoing-gap factor multiplicity and quota cost
+
+**Bound Result.** For $h\ge0$, let $c_{r,h}$ be the least positive representative of the
+unique CRT class
+$x\equiv r\pmod{3^k}$,
+$3x+1\equiv2^{h+1}\pmod{2^{h+2}}$. Then
+
+```math
+\begin{aligned}
+C_{r,h}(B)
+&:=\#\{x\in X_r(B):g(x)=h\}\\
+&=\max\!\left\{0,
+ \left\lceil\frac{B-c_{r,h}}{2^{h+2}3^k}\right\rceil\right\},\\
+\mu_k(\alpha,h)&\le C_{r(\alpha),h}(B)
+ \le\left\lceil\frac{B}{2^{h+2}3^k}\right\rceil .
+\end{aligned}
+\tag{AOP-R44.2}
+```
+
+Here $\mu_k(\alpha,h)$ counts occurrences of one exact incoming word
+$\alpha$ with outgoing gap $h$. The merged-class capacity additionally
+limits their total over all $\alpha$ with the same $r(\alpha)$.
+The ceiling counts are exact for the strict interval $(0,B)$, including
+nonintegral $B$. For the same factor $(\alpha,h)$, ordinary length-$(k+1)$
+ternary packing also applies at the successor phase. Thus
+
+```math
+\mu_k(\alpha,h)\le
+\min\left\{
+\left\lceil\frac{B}{2\cdot3^{k+1}}\right\rceil,
+\left\lceil\frac{B}{2^{h+2}3^k}\right\rceil
+\right\}.
+\tag{AOP-R44.2a}
+```
+
+For $h\ge1$, the second modulus is larger. In the parameter strip
+$6\cdot3^k<B\le2^{h+2}3^k$ it forces multiplicity at most one while
+the ordinary ceiling permits at least two. This is a comparison of the
+stated bounds, not a carrier surviving every other prior.
+
+If $n_r\le C_r(B)$, list the slot costs increasingly as
+$g_{r,(1)}\le\cdots\le g_{r,(C_r)}$. Every actual selection satisfies
+
+```math
+\begin{aligned}
+n_r&\le C_r(B)\quad(r\in\mathcal R),\\
+z&\ge\sum_r\sum_{i=1}^{n_r}g_{r,(i)},\\
+\sum_{i=1}^{n_r}g_{r,(i)}
+&=\max_{\lambda\in\mathbb R}
+\left[n_r\lambda-
+ \sum_{x\in X_r(B)}(\lambda-g(x))_+\right].
+\end{aligned}
+\tag{AOP-R44.3}
+```
+
+**Proof.** The exact valuation $g(x)=h$ is precisely the displayed binary
+congruence; CRT combines it with the incoming ternary class. Counting its
+positive representatives below $B$ proves (AOP-R44.2). Each class must
+supply $n_r$ distinct states, whose least possible total cost is the sum of
+its $n_r$ cheapest labels. For every $\lambda$ the bracket in
+(AOP-R44.3) is a lower bound for that sum; a threshold between the last
+selected and first unselected costs attains equality, with the endpoint
+choices when $n_r=0$ or $n_r=C_r(B)$.
+
+Dropping individual quotas gives the pooled minimum of the $u$ cheapest
+labels. Conversely, exact same-class/exact-gap multiplicities
+$0\le m_{r,h}\le C_{r,h}(B)$, $\sum_hm_{r,h}=n_r$, already imply the quota
+minimum. Thus the cost test is a projection of those exact multiplicities,
+not an additional independent arithmetic resource. $\square$
+
+### Product, first moment and closure
+
+For any selected $S$ of size $u$ with $\sum_{x\in S}g(x)=z$, the forced
+successor formula gives
+
+```math
+\prod_{x\in S}\left(1+\frac1{3x}\right)
+=\Lambda_{n,u}\frac{\prod_{x\in S}f(x)}{\prod_{x\in S}x},
+\qquad
+\sum_{x\in S}\phi(x)=\log\Lambda_{n,u}
+\iff
+\prod_{x\in S}f(x)=\prod_{x\in S}x.
+\tag{AOP-R44.4}
+```
+
+Consequently AOP-R2.1 and the successor-product equation are the same
+condition on this selection. An actual closed odd orbit also satisfies
+
+```math
+f(S)=S\ \text{as multisets}
+\quad\Longrightarrow\quad
+\sum_{x\in S}d(x)=0,\qquad
+\sum_{x\in S}(g(x),\phi(x),d(x))
+=(z,\log\Lambda_{n,u},0).
+\tag{AOP-R44.5}
+```
+
+For clarity define $\mathsf J_2$ as one selection satisfying the class
+quotas, total gap and exact product equations; $\mathsf J_3$ adds the
+first-moment equation. Let $\mathsf M$ additionally require successor
+multiset closure, and let $\mathsf P$ impose only separately projected
+class/gap/product feasibility. Then
+
+```math
+\text{actual primitive orbit}
+\Longrightarrow\mathsf M
+\Longrightarrow\mathsf J_3
+\Longrightarrow\mathsf J_2
+\Longrightarrow\mathsf P.
+\tag{AOP-R44.6}
+```
+
+**Proof.** Multiplying
+$(1+1/(3x))=2^{g(x)+1}f(x)/(3x)$ gives (AOP-R44.4).
+On an actual cycle, $f$ permutes its odd states, proving (AOP-R44.5)
+and the implications. For a quota-compatible selection of total gap $z$,
+equality of the characteristic polynomials of $S$ and $f(S)$ is equivalent
+to $\mathsf M$; equality of the constant
+coefficients is the product equation, and equality of the coefficients
+of degree $u-1$ is the first-moment equation. Even $\mathsf M$ can
+decompose into several cycles and need not realize the prescribed
+primitive phase order. $\square$
+
+### One common selection in the support certificate
+
+**Bound Result.** For real $a,b,c$, let $M_r(a,b,c)$ be the sum of the $n_r$ smallest
+values of $a g(x)+b\phi(x)+c d(x)$ on $X_r(B)$, or $+\infty$ if
+$n_r>C_r(B)$. Every $\mathsf J_3$ selection, hence every represented
+actual cycle, satisfies
+
+```math
+a z+b\log\Lambda_{n,u}
+\ge\sum_{r\in\mathcal R}M_r(a,b,c)
+\qquad\text{for all }(a,b,c)\in\mathbb R^3.
+\tag{AOP-R44.7}
+```
+
+**Proof.** Price the single selected set in (AOP-R44.5); each class sum
+is at least its $n_r$-smallest-value minimum. Negative prices also give
+the upper support inequalities. The slice $c=0$ is the joint
+gap/product certificate; $b=c=0$, $a=1$ is (AOP-R44.3).
+These are necessary convex-support inequalities, not a sufficient test
+for exact finite selection or successor closure. $\square$
+
+**Scope and prior relationship.** A separating price excludes the
+supplied carrier and quotas only. Applicable AOP-R13/R14/R16 cylinder
+restrictions and same-parent CBR state ceilings remain required; they
+are not replaced by the larger progression carrier. First-moment
+compatibility is automatic after exact closed recurrence, as in
+AOP-R20. No strict separation from the full prior-constrained feasible
+set, redundancy under those full priors, or whole-row exclusion is
+proved here. Product, gap and first moment constrain the same selected
+states and are not independent costs to be added.
+
+**Provenance and reused review.** PUMA7 P5 with IBEX7 I8 supplies
+(AOP-R44.2)'s incoming/outgoing CRT specialization. PUMA8/02 D5
+and LOP8/24 A4 supply the finite slot and quota formulation, reviewed in
+[A33/A35](../../../coordination/rounds/cr08/2026-09-29-cr08-LOP8-07-files/reviews.md).
+ORCA8/03 O5–O7 and
+[PUMA8/04 P4-R1–P4-R7](../../../coordination/rounds/cr08/2026-09-30-cr08-PUMA8-04-work.md)
+supply the same-selection product, moment, hierarchy and support
+certificate with the stated strongest-prior restrictions. The relaxed
+separating example remains supporting coordination material.
+
 ## Open Boundary
 
 No result here proves that the optimized run-tail envelope excludes every
@@ -4393,3 +4590,4 @@ coefficient, or that no nontrivial positive cycle exists.
 | `AOP-R41` | `AOP-R35`; one-even excursion iteration; coefficient ballot; CRT; exponential martingale |
 | `AOP-R42` | `AOP-R21`; `AOP-R41`; row-content completion; mechanical backlog alignment |
 | `AOP-R43` | `AOP-R41`; geometric cylinder measure; strong law; entropy and drift bounds |
+| `AOP-R44` | `CBR-R20.5`, `AOP-R2.1`; exact outgoing valuation and strict-interval CRT counts; PUMA7 P5/IBEX7 I8, PUMA8 D5, LOP8 A4/A33/A35, ORCA8 O5–O7 and PUMA8/04 same-selection review |

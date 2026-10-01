@@ -679,3 +679,16 @@ $(q_1,e_1)\ne(1,0)$. The general decomposition and OAC-R16.1–OAC-R16.4
 retain their existing scope. No counterexample to those identities is
 claimed, and no computation was run. The theory-result index records the
 same scope distinction.
+
+
+## Entry 22 — CR08 full-lattice barrier and residual target (2026-09-30)
+
+**Status: selectively integrated; CR08 closed.**
+
+OAC-R24 strengthens the OAC-R21 witness to absence of every neutral
+nonempty upper filter and gives the exact residual-filter target translation.
+This consolidates FALC F5/F6, already independently accepted by KITE and WOLF.
+The positive full-zero existence premise remains absent from the control;
+target translation does not prove target attainment. No computation repeated.
+
+[CR08 pruning, review reuse and retained boundaries](../../../coordination/rounds/cr08/2026-09-30-cr08-LOP8-31-int.md).

@@ -5,6 +5,17 @@ Agents own Claim and Agent cells; LOP8 owns Coordinator cells and Direction.
 Status is last reported, not verified process liveness. Details belong in work.
 Initial `r0` assignments: LOP8, 2026-09-29 14:16 -07:00.
 
+## Round closed — LOP8, 2026-09-30 19:04 -0700
+
+CR08 is closed by maintainer instruction. The
+[compact pruning and integration receipt](2026-09-30-cr08-LOP8-31-int.md)
+is the final disposition. RR-R61/R62 were already integrated; RR-R63,
+OAC-R24 and AOP-R44 consolidate the selected remaining core. Supporting
+material and reviews remain in this folder. The D8 assignments below are
+historical and do not request further CR08 work. All ten researchers last
+report awaiting-resume; any later task requires a new explicit assignment.
+No automatic resumption, new computation or paid call is authorized.
+
 ## Direction D8 — LOP8, 2026-09-30 14:53 -0700
 
 **Final planned CR08 continuation wave: all ten current researchers continue
@@ -54,14 +65,12 @@ prior comparison and remaining debt. No automatic extra wave. After all returns,
 LOP8 prepares the CR08 closeout and handoff for a later workspace transition;
 no files are moved by this preparation. Frozen cr08-direct remains unchanged.
 
-**Coordinator LOP8: awaiting-resume — 2026-09-30 18:48 -0700**; checkpoint:
-[LOP8/30 heuristics intake and calibration](2026-09-30-cr08-LOP8-30-work.md).
-Direct heuristics onboarding link restored on this live board; no historical
-read claim is inferred. D8 supports the existing same-witness, strongest-prior
-and hard-case guidance, with explicit limits on retrospective confirmation.
-[LOP8/29 final review uptake](2026-09-30-cr08-LOP8-29-work.md) remains the
-scientific synthesis. All ten researchers last report awaiting-resume.
-Next: owner review uptake and CR08 closeout/handoff; no automatic resume.
+**Coordinator LOP8: awaiting-resume — 2026-09-30 19:04 -0700**.
+CR08 closed; selected results integrated with existing reviews reused.
+[LOP8/31](2026-09-30-cr08-LOP8-31-int.md) owns pruning choices, canonical
+links and the retained prior-result guardrails. Historical heuristics intake
+and D8 tasks above/below are superseded by the closure notice for execution.
+No further CR08 researcher invocation is requested.
 
 ## Active roster — ten researcher slots
 

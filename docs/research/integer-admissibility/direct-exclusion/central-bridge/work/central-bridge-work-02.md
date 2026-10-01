@@ -327,3 +327,18 @@ The companion RR-R57 now rules out asymptotic no-exposure, correcting that
 part of Entry 5's broad residual boundary. No numerical cutoff, research
 computation, strategy change or whole-row closure is supplied. All original
 sources, repair artifacts and prior ledger entries are preserved.
+
+
+## Entry 7 — CR08 pruning and state-slot consolidation (2026-09-30)
+
+**Status: selectively integrated; CR08 closed.**
+
+Exact outgoing-gap factor multiplicity is retained in AOP-R44, together
+with the common-state slot interface; no duplicate CBR theorem is created.
+The compact disposition preserves the reviewed entropy/two-sided-factor
+asymptotic dominance, finite threshold qualifications, strict-ceiling offset
+correction, prior-dominated support bounds and universally nonfiring per-length
+capacity test. Singleton root-lattice and first-passage lemmas remain reviewed
+supporting material. No canonical direction is revised and no probe repeated.
+
+[CR08 pruning, review reuse and retained boundaries](../../../coordination/rounds/cr08/2026-09-30-cr08-LOP8-31-int.md).

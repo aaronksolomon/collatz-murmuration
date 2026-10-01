@@ -2186,6 +2186,72 @@ and the exact run scope is
 minimal-layer ideals, not proved zeros. It is a sharp method-capacity
 boundary for `TB-R8`, not evidence that such zero ideals exist.
 
+## OAC-R24. Full-Lattice Neutrality Barrier And Residual Target
+
+**Status: Proved.** The counterexample below is on an ambient positive coprime
+legal ideal, not a full-zero parent. The extension identity applies to every
+legal ideal in the common positive-$D$ domain.
+
+For the ideal $I$ in OAC-R21, the entire nonempty upper-filter lattice is
+nonneutral:
+```math
+F\subseteq I,\quad F\ne\varnothing,\quad F\text{ upper in }I
+\quad\Longrightarrow\quad D\nmid S_+(F).
+\tag{OAC-R24.1}
+```
+
+**Proof.** OAC-R21 gives $D=1631$, $S_+(I)=1897<2D$, minimum-element
+masses $288,243,256,216$, and every cell mass at least $64$.
+A neutral nonempty filter would have mass $D$, so its complementary
+down-set $J$ would have mass $266$. A nonempty $J$ contains a minimum.
+A minimum of mass $288$ is too large. Each other minimum alone has mass
+different from $266$, while adding any second cell gives at least
+$216+64=280$. Thus no such $J$ exists. Every upper filter is a union
+of its principal upper cones, so closing all principal cones under union
+and intersection still produces no nonempty neutral filter. $\square$
+
+For an arbitrary legal ideal $I$, let $F\subsetneq I$ be upper, write
+$S_+(F)=qD+e$ with $q\ge0$ and $0\le e<D$, and put $M=I\setminus F$.
+Let $\mathcal U(M)$ denote its upper-filter lattice, including the empty
+filter. Then
+```math
+\Psi_F:\mathcal U(M)\longrightarrow
+\{H\in\mathcal U(I):F\subseteq H\},\qquad
+A\longmapsto F\cup A
+\tag{OAC-R24.2}
+```
+is a lattice isomorphism, and
+```math
+\begin{aligned}
+S_+(\Psi_F(A))&=qD+e+S_+(A),\\
+D\mid S_+(\Psi_F(A))
+&\iff S_+(A)\equiv-e\pmod D,\\
+S_+(\Psi_F(A))=mD
+&\iff S_+(A)=(m-q)D-e.
+\end{aligned}
+\tag{OAC-R24.3}
+```
+
+**Proof.** If a point lies above a point of $A$, it either belongs to $F$
+or remains in $M$ and hence in $A$. Thus $F\cup A$ is upper in $I$.
+Conversely, removing $F$ from an upper $H\supseteq F$ leaves an upper filter
+in $M$. These operations are inverse and preserve union and intersection.
+Disjointness of $F$ and $A$ gives the mass identity and both equivalences.
+$\square$
+
+**Scope.** OAC-R24.1 retains exact Collatz weights, legal order and exposure
+$E(I)>D$, but omits full-zero arithmetic. It does not refute positive
+integer-parent descent. OAC-R24.3 translates an extension target; it supplies
+no filter attaining it. In particular OAC-R16 decomposes a supplied exact
+higher carry and is not an existence theorem for that carry. The same
+translation applies to the upper interval of any supplied generated
+union/intersection sublattice.
+
+**Provenance.** CR08 FALC8/03 F5/F6, independently accepted by KITE7/07
+D8-C and WOLF8/03 C4. Existing reviews and pruning disposition are linked
+in the [CR08 closeout](../../../coordination/rounds/cr08/2026-09-30-cr08-LOP8-31-int.md).
+
+
 ## 3. Consequences And Exact Remaining Boundary
 
 The proved common spine is
@@ -2288,6 +2354,7 @@ The repository-result dependency map is:
 | OAC-R21 | Exact legal bridge/ideal/mass construction and exhaustive bottom-subset certificate |
 | OAC-R22 | CCA-R11.1, OAC-R19.9/OAC-R19.12--OAC-R19.14, and directed MPFR arithmetic |
 | OAC-R23 | TB-R8.2--TB-R8.3, direct monotonic threshold algebra, and directed MPFR arithmetic |
+| OAC-R24 | OAC-R21 explicit ideal, legal upper-filter interval isomorphism; FALC F5/F6 independently accepted by KITE7/07 and WOLF8/03 |
 
 The cycle-facing coprime clause of OAC-R4 transitively uses Brox's descent
 bound, the Rhin/Simons--de Weger determinant estimate, Hercher's odd-member

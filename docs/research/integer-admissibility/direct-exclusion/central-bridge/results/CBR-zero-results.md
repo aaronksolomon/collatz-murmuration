@@ -1305,6 +1305,14 @@ legal method-limit family. They do not construct a common integer
 survivor, prove its nonexistence, establish a packet-to-state capacity
 charge, or uniformly exclude the middle/dense-support range.
 
+
+Exact outgoing-gap factor multiplicity and merged-residue state selection
+are consolidated in [AOP-R44](../../actual-orbit-packing/results/actual-orbit-packing-results.md#aop-r44-common-state-slot-costs-and-successor-compatibility).
+The [CR08 pruning disposition](../../../coordination/rounds/cr08/2026-09-30-cr08-LOP8-31-int.md#pruning-disposition)
+preserves the reviewed entropy/two-sided-factor dominance boundary,
+strict-ceiling offset correction and universally nonfiring per-length
+capacity test. None is a proof that every finite refinement is redundant.
+
 ## Source map
 
 Exact source blobs and correction dependencies are recorded in

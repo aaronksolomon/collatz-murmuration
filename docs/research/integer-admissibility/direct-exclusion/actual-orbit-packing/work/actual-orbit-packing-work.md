@@ -922,3 +922,18 @@ materially different level. This disposition is formalized in Direction 05.
 No IA direction, state packet, IA priority, root TODO, or manuscript file is
 changed. IA Direction 10 Route C and debt `IA-10/D3` remain logically open
 because they are broader than this local mechanism.
+
+
+## Entry 27 — CR08 common-slot arithmetic consolidation (2026-09-30)
+
+**Status: selectively integrated; CR08 closed.**
+
+AOP-R44 consolidates reviewed incoming/outgoing CRT capacities, merged
+residue quotas, joint gap cost, the equivalent product shadow, first successor
+moment and three-price support inequality on one selected set. PUMA7 P5,
+PUMA8 D5, LOP8 A4 and ORCA/PUMA D8 share this canonical interface. Existing
+IBEX P5, A33/A35 and PUMA8/04 reviews are reused. Numerical slot-margin
+corollaries and the older-prior-rejected separation remain in CR08. No
+full-prior strictness or redundancy is inferred.
+
+[CR08 pruning, review reuse and retained boundaries](../../../coordination/rounds/cr08/2026-09-30-cr08-LOP8-31-int.md).
