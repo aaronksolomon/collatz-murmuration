@@ -328,3 +328,29 @@ Frozen domain:
 Limits/evidence conventions identical to the prior VLT9A/04 K11 audits.
 Code:
 `2026-10-01-cr09-VLT9A-04-files/code/classify_d6_r03_b11_shapes.py`.
+
+
+## Fourth completed run — 2026-10-01 08:03 -0700
+
+Execution stayed inside the d6/r0=3 K11 preregistration.
+
+| B11 shape (m4,m3,m2) | exact-core parents | q residues mod2048 admitting both source filters |
+|---|---:|---|
+| (1,1,1) | 1 | none |
+| (1,2,1) | 1 | none |
+| (1,2,2) | 1 | none |
+| (1,2,3) | 1 | 222, 446, 574, 638, 702, 766, 958, 1086, 1150, 1182, 1342, 1374, 1406, 1438, 1502, 1630, 1694, 1886, 2014 |
+
+Since for d=6 the clipped counts are
+[
+m_4=1,qquad m_3=min(ell_2,2),qquad m_2=min(ell_3,3),
+]
+the only common-parent-realizable shape requires
+[
+ell_3ge3,qquad ell_2geell_3ge3,qquad
+ell_1geell_2.
+]
+All shorter d6 staircase shapes are rejected uniformly for every q30 binary
+class at K11.
+
+Run disposition: completed; no widening.
