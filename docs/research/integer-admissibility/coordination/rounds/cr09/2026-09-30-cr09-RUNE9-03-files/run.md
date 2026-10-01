@@ -21,9 +21,15 @@ Status: completed; exact preregistered code rerun verified.
 - Code SHA-256: `52c2fef6ffe9891e705c8465be6e255dca21b482a143ead3eeba00a7241bc0b0`.
 - Exact rerun status: `complete`; return code 0; elapsed 0.1054 s.
 - Registered rows: 9; legal skeletons: 2,934.
-- First rejecting gate: CBR-R29 factor uniqueness on 2,592 skeletons; empty AOP-R13 + successor-stable interval phase on the remaining 342.
+- First encoded rejecting gate: CBR-R29 factor uniqueness on 2,592 skeletons; empty AOP-R13 + successor-stable interval phase on the remaining 342.
 - CIR9A C11 case-1 rejections: 0.
 - Exact J2 product stage reached: 0 skeletons; product witnesses: 0; S1-R0 seeds: 0.
 - Limits were not hit. This closes only the registered `5 <= u <= 9`, `k=1` domain under the encoded gates; no extrapolation is licensed.
 - Evidence file: [results/j2_nonvacuity_result.json](results/j2_nonvacuity_result.json).
 - Provenance: an earlier local draft with non-identical bytes was treated as non-evidence and discarded; only the exact blob-verified rerun above is used.
+
+## Full-prior scope correction
+
+LOP8/10 identified and source-checked an earlier scale gate that was not encoded in this relaxed probe. AOP-R1.2 requires the number of positive gaps/local minima (r_{def}) to be at least 92. In the registered domain (u<=9), (z<=8), and (r_{def}<=z<=8), so every registered skeleton is already impossible for a nontrivial positive integer cycle. Independently, LOP8/10 shows the registered root-free common ceilings lie below the adopted (2^{71}) basin floor.
+
+Therefore the completed 2,934-skeleton result is retained only as a **relaxed structural control** validating the encoded R29/R13/interval pipeline. The recorded 2,592 R29 and 342 empty-phase counts are the first rejecting gates **inside this probe**, not the first full-prior cycle gates. No hit could have become a full-prior S1-R0, and no expansion of this small-row DFS is justified as a route to the cycle-facing comparator.
