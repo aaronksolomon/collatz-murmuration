@@ -25,6 +25,8 @@ not verified process liveness. Context maps never transfer identity.
 
 | HERON9 | broad; formalize; adversary | B1/r1 · signed parent-phase representation | Derive a sign-free or sign-controlled parent-phase identity relative to the canonical root | working | Offers a new orbit-incidence representation or a sharp ordering barrier | [HERON9/01 startup](2026-09-30-cr09-HERON9-01-work.md#startup-checkpoint), 2026-09-30 21:09 -0700 |
 
+| TAU9A | broad; ancestry; certificate | B2/r1 · predecessor-matching closure certificate | Determine whether positive integer cycle closure forces a subset-wise predecessor occupancy constraint not implied by current local filter/slot priors | working | Offers a closure-specific injectivity certificate or a sharp redundancy/countermodel | [TAU9A/01 startup](2026-09-30-cr09-TAU9A-01-work.md#startup-checkpoint), 2026-09-30 21:11 -0700 |
+
 ## Planned task slots — not agents until claimed
 
 Definitions are in the direction. A fresh chat claims a slot and adds its
@@ -44,7 +46,7 @@ link exact owned requests; acknowledge them in the participant row/checkpoint.
 | S1 | RUNE9 / cr09-rune9-20260930T2106-Z4K7 | r1 · Same-slot prior-feasible comparator | claimed · working |
 | S2 | CIR9A / cr09-cir9a-20260930T2107-8L4Q | r1 · Successor-moment strictness or domination | claimed · working |
 | B1 | HERON9 / cr09-heron9-20260930T2103-M7Q4 | r1 · Protected broad exploration | working |
-| B2 | unclaimed | r1 · Protected broad exploration | not invoked |
+| B2 | TAU9A / cr09-tau9a-20260930T2111-K3V8 | r1 · Protected broad exploration | claimed · working |
 
 E1/E2: design only. No research computation or paid call dispatched.
 Proposed order: researcher launch, reviewed E1 definition, authorized local
