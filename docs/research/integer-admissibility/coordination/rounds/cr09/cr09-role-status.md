@@ -19,6 +19,8 @@ not verified process liveness. Context maps never transfer identity.
 
 | RHO9A | adversary; hard-case; coverage | H2/r1 · hard-branch countermodels and coverage | Attack the hardest admitted original-orbit implication while preserving near-neutral, tall/irregular and nonfiring alternatives | working | Partner H1/MESA9; offers exact countermodel, exception boundary, or coverage certificate | [RHO9A/01 startup](2026-09-30-cr09-RHO9A-01-work.md#startup-checkpoint), 2026-09-30 21:06 -0700 |
 
+| RUNE9 | formalize; adversary; slots | S1/r1 · prior-feasible same-slot comparator | Freeze one same-carrier feasible set under all licensed slot priors, then determine exactly what the AOP-R44 successor moment adds before any E2 execution | working | Partner S2; offers frozen comparator, prior gate, or licensed E2 predicate | [RUNE9/01 startup](2026-09-30-cr09-RUNE9-01-work.md#startup-publication), 2026-09-30 21:06 -0700 |
+
 ## Planned task slots — not agents until claimed
 
 Definitions are in the direction. A fresh chat claims a slot and adds its
@@ -35,7 +37,7 @@ link exact owned requests; acknowledge them in the participant row/checkpoint.
 | F4 | VLT9A / cr09-vlt9a-20260930T2101-9Q4N | r1 · Extension soundness and prior adversary | working |
 | H1 | MESA9 / cr09-mesa9-20260930T2105-4J7P | r1 · Complementary-branch original-orbit implication | claimed · working |
 | H2 | RHO9A / cr09-session-20260930T2104-6M2K | r1 · Hard-branch countermodels and coverage | working |
-| S1 | unclaimed | r1 · Same-slot prior-feasible comparator | not invoked |
+| S1 | RUNE9 / cr09-rune9-20260930T2106-Z4K7 | r1 · Same-slot prior-feasible comparator | claimed · working |
 | S2 | unclaimed | r1 · Successor-moment strictness or domination | not invoked |
 | B1 | unclaimed | r1 · Protected broad exploration | not invoked |
 | B2 | unclaimed | r1 · Protected broad exploration | not invoked |
