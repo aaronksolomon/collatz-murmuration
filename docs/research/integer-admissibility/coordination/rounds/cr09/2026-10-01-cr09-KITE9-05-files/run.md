@@ -78,3 +78,55 @@ parent-zero condition or actual returns.
 No automatic widening, beta/q substitution, K12, E1/E2, dependency install,
 network, paid service or external model call. If no hit occurs, return a
 bounded no-hit control rather than expanding.
+
+
+## Second preregistration — conditional d4 q222 row packet
+
+Status before execution: **preregistered, unrun**.
+
+K9-F3.27 conditionally excludes the C26 q1342 class by exact same-parent
+dyadic geometry. Continue without changing staircase shape or K-depth.
+
+Frozen object:
+\[
+d=4,\quad r_0=3,\quad(\ell_1,\ell_2,\ell_3)=(2,2,1),
+\]
+\[
+h=704/6561,\qquad w=256/6561.
+\]
+
+Test only
+\[
+\beta=12,\quad G=1024,\quad q=12510,
+\]
+which satisfies
+\[
+q\bmod2048=222,\qquad q\bmod96=30
+\]
+and therefore the even-\(\beta\) RR-R63.1 class.
+
+Require the same six gates as the first preregistration:
+principal first-crossing window, exact quotient, RR-R63.4 N1 floor,
+coprime actual row, AOP-R2.4/Bařina scale prior, and OAC-R8 plateau bounds.
+
+The exact combined interval is
+\[
+\boxed{
+\frac{248851}{2791341}<\delta<\frac{512}{5743}.
+}
+\]
+
+Search
+\[
+u_0=791000000000000000000
+\]
+through at most 2,000,000 consecutive \(u\)'s. Use Python standard library
+only, Decimal precision 100, and a fractional-rotation prefilter; every
+candidate is recomputed directly at full precision.
+
+Report the first hit with row, quotient, gcd, interval margin, AOP scale
+margin and plateau margins. A hit remains conditional on the candidate C26
+frontier and is not common-parent/full-zero evidence.
+
+No alternate q/beta, no K12, no staircase search, no network/dependency,
+paid service, E1/E2 or external-model call.
