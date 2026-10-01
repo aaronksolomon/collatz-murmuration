@@ -143,3 +143,108 @@ else:
 ```
 
 No E1/E2 execution, paid call or external service was used.
+
+
+## Post-hoc knife-edge branch audit on the same computed data
+
+After HERON9 B1-C16 supplied the necessary first-support pin for every
+decoded rung, the already-computed rows were checked against the exact
+knife-edge seam residue and parent-rung pin. No new row domain was added.
+
+### Decoded-ground-type arithmetic control for mu=5 and mu=7
+
+The row
+
+[
+(u,z,n)=(567,332,899)
+]
+
+has
+
+[
+D=
+855413116789305995900926704056126568927201261044511484221508088281601608575836811122477810014973971681863633651119696975104636090973595806637116304512871002726467917805081017275060829454877636821389209090164391011309432976472499485002263269171512385225007897463221506101,
+]
+
+[
+X_star=603,
+]
+
+[
+G=
+4446124304779349089894812151123149914839733438564001301457620000726864917299534605645377729966174897166765553088986670070395697035862789640519193133895697693868742652796679389779761389558494399156026974462597591352045798038392985480215127735707058534036549333549491080.
+]
+
+It satisfies (8mid G), (
+u_2(G)=3), and the ground-pin candidate
+(p_0=4) has (a_3=1). Also
+
+[
+rac GDapprox0.005197634005739076.
+]
+
+For the (j=5, h=1) knife edge:
+
+- (933G<5D);
+- (G+5D) has the exact OAC-R14 seam residue for (h=1);
+- (
+u_2(G+5D)=0);
+- the B1-C16 parent first-support pin is (p=2).
+
+For the (j=7, h=3) knife edge:
+
+- (933G<7D);
+- (G+7D) has the exact OAC-R14 seam residue for (h=3);
+- (
+u_2(G+7D)=0);
+- the B1-C16 parent first-support pin is again (p=2).
+
+Thus the mechanical identity, ground phase pin, knife-edge seam arithmetic,
+and decoded-parent first-support pin are mutually compatible with the thin
+remainder at (mu=5,7).
+
+This remains a relaxed control: (X_star=603), so any corresponding
+positive cycle would violate the adopted verified-basin/state-scale premise.
+
+### Nondecoding-ground arithmetic control for mu=8
+
+The row
+
+[
+(u,z,n)=(524,307,831)
+]
+
+has
+
+[
+D=
+4050231601016027269651776231138611069697259220273091736682103989113976172494632680846108384407396961588260011446855718101260144348215208913836566290726262883118515830371383142606344412056993025379134578752782280023747007775892675162788814605217201167,
+]
+
+[
+X_star=379,
+]
+
+[
+G=
+32341398264255098305426789785898788712491090531095669970003712491016931179813700418904503310341299651217431261854920203620637470959773445062549527872576784877139173645423126437201131578848556223950190611123832035397234505629056309531809732609659744.
+]
+
+Here (8mid G) and
+
+[
+933G<8D.
+]
+
+At (j=8, h=0), the parent seam residue is correct and B1-C16 has the
+legal first-support candidate (p=4). But the ground SDP-R18j pin fails:
+(
+u_2(G)=5) gives target (lfloor p_0n/ufloor=8), and the candidate
+phase does not have the required mechanical rise.
+
+This is an exact arithmetic model of the **nondecoding-ground alternative**
+retained in F1/r4, again far below actual-cycle state scale.
+
+These post-hoc controls are not evidence of cycle existence or legal ground
+decoding. They isolate the positive-cycle scale / full legal realization as
+the first missing information after the row and endpoint pins.
