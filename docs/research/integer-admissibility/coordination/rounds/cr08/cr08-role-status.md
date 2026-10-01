@@ -45,15 +45,16 @@ prior comparison and remaining debt. No automatic extra wave. After all returns,
 LOP8 prepares the CR08 closeout and handoff for a later workspace transition;
 no files are moved by this preparation. Frozen cr08-direct remains unchanged.
 
-**Coordinator LOP8: awaiting-resume — 2026-09-30 15:46 -0700**; checkpoints:
-[LOP8/26 verified integer constructions](2026-09-30-cr08-LOP8-26-work.md#review-and-return-checkpoint),
-[LOP8/27 final coordination uptake](2026-09-30-cr08-LOP8-27-work.md#final-coordination-uptake--cutoff-7770d42c).
-All ten researchers report awaiting-resume at source cutoff7770d42c. OTTR and
-PUMA have concrete cross-review tasks below; no automatic extra wave/census.
-LOP8 completed nine actual integer trace constructions and an independent
-replay: all pass the declared finite arithmetic bundle, all fail genuine
-cycle-state ceilings and exact closing. A37/A38 preserve reviews and scope.
-Next: receive targeted review returns and prepare CR08 closeout/handoff.
+**Coordinator LOP8: awaiting-resume — 2026-09-30 18:08 -0700**; checkpoint:
+[LOP8/28 scaling finding](2026-09-30-cr08-LOP8-28-work.md).
+Recorded the required known-exclusion intake for cycle-facing experiments,
+the existing logarithmic row-precision ceiling, and a scoped canonical-root
+extension pending independent review. L26 remains a verified open-trajectory
+control on an already-excluded row. No new experiment or agent invocation.
+D8 peer tasks and the L27 closeout handoff remain unchanged. At integration
+cutoff `39a81918`, PUMA8/04 reports working on its assigned cross-review; the
+other nine last report awaiting-resume. Next: targeted review uptake and
+CR08 closeout.
 
 ## Active roster — ten researcher slots
 
