@@ -147,3 +147,14 @@ Durable evidence: `gap-budget-results/{roots.jsonl,summary.json,process_status.j
 - `roots.jsonl`: `6d70ebef97f9a5c7fc5987549bb90480bf32816b12b73dcfa707e876a5afba57`
 - `summary.json`: `b041a90151ec7930bcbfc70a5aa949b1c490f63330ac3f022ddc8243b53ed81d`
 - `verification.json`: `d2f3827158f07ae96c662854f1d8ffccd8e0cf9ffdf73738eaa5c76eae038337`
+
+IBEX9 delivered a standalone independent verifier and ran it successfully
+against the durable output (exit 0); explicit-file Ruff passed. It checks
+root coverage, full payload partition, source hash, source status, every
+counter, distinct-gap bound and the distinguished root. LOP8 inspected the
+checker. Reuse this saved-data verification; no research rerun is needed.
+
+```bash
+.venv/bin/python docs/research/integer-admissibility/coordination/rounds/cr09/2026-10-01-cr09-LOP8-14-files/code/verify_gap_budget.py docs/research/integer-admissibility/coordination/rounds/cr09/2026-10-01-cr09-LOP8-14-files/results/roots.jsonl docs/research/integer-admissibility/coordination/rounds/cr09/2026-10-01-cr09-LOP8-14-files/gap-budget-results
+```
+Checker SHA256: `f0ca83f21c08a510c69512acda5c357af7e221dc6ded31e859aa595d7629661c`.
