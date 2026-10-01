@@ -33,3 +33,17 @@ Status: completed; exact preregistered code rerun verified.
 LOP8/10 identified and source-checked an earlier scale gate that was not encoded in this relaxed probe. AOP-R1.2 requires the number of positive gaps/local minima (r_{def}) to be at least 92. In the registered domain (u<=9), (z<=8), and (r_{def}<=z<=8), so every registered skeleton is already impossible for a nontrivial positive integer cycle. Independently, LOP8/10 shows the registered root-free common ceilings lie below the adopted (2^{71}) basin floor.
 
 Therefore the completed 2,934-skeleton result is retained only as a **relaxed structural control** validating the encoded R29/R13/interval pipeline. The recorded 2,592 R29 and 342 empty-phase counts are the first rejecting gates **inside this probe**, not the first full-prior cycle gates. No hit could have become a full-prior S1-R0, and no expansion of this small-row DFS is justified as a route to the cycle-facing comparator.
+
+## Run 2 preregistration — scale-admissible candidate preflight
+
+Status: preregistered; not yet executed at publication.
+
+- Purpose: construct one succinct preclosure S1-P1 candidate on row `(n,u,z)=(485,306,179)` and test only early scale/static analytic gates. This is **not** a J2 assignment search and does not evaluate the successor moment on assignments.
+- Construction: mechanical increments `a_t`; height target `H=55`; let `T` be the first mechanical cumulative height 55, follow the mechanical height to `T`, hold height 55 through phase `u-1`, then close to height 0. Define `g_t=L_t+a_t-L_{t+1}` exactly.
+- Required checks: `D>1`, `gcd(u,z)=1`, legality, `sum g=z`, `r_def>=92`, and the adopted basin floor against the root-free CBR-R28 ceiling `B_mech=2^(M+1)m_mech`.
+- Static preflight: CBR-R29 activated factor-uniqueness tests; all AOP-R13.3/.7/.8 phase cylinders translated with S1-C3; exact successor-stable endpoint windows inside `[2^71,B_mech)`; CIR9A C11 `(R,G,d_*)`; and independently reviewed TAU9A B2-C11 four-way quotient triage at base depth `k=1`.
+- Deliberate omissions: exact J2 product search, AOP-R14/R16 assignment search, candidate-root CBR bands requiring a concrete root, and full recurrence/fixed-point integrality. A surviving result is a **structural S1-P1 seed**, not S1-R0.
+- Environment: Python 3 standard library only; exact integer/Fraction arithmetic; no floating comparison.
+- Command: `python3 code/scale_candidate_485_306.py > results/scale_candidate_485_306.json`.
+- Limits: one fixed row and one explicit legal bridge; 306 phases; depths `1..305` only for deterministic R29 activation; no state enumeration and no automatic parameter expansion.
+- Intended outcomes: early scale rejection, empty phase/static-prior rejection, C11/B2-C11 classification, or a surviving structural seed for a later separately authorized J2-nonvacuity test.
