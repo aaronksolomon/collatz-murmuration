@@ -188,3 +188,36 @@ projection control. The \(\mu=7\) and \(\mu=8\) row-only controls fail at
 the next common-parent realization gate. No \(\nu_2(G)\ge6\) hit, hence no
 B6-compatible \(\mu=3\) or seam-zero \(\mu=7\) ground control, appears in
 this domain. The absences are calibration only.
+
+
+## Post-hoc rear-end audit on the fixed hits
+
+This again uses only the existing two hit rows.
+
+For \((567,332,899)\):
+
+- \(\nu_3(G)=0\).
+- \(\nu_3(G+5D)=1\).
+- \(\nu_3(G+7D)=0\).
+
+Therefore a hypothetical decoded-disjoint \(\mu=5\) pair would have, by the
+single-rung rear pin plus disjointness,
+\[
+q_0=u-1,\qquad q_5=u-2.
+\]
+This is compatible with the exact mixed-radix difference
+\(\nu_3(5)=0\): the pair still differs at phase \(u-1\), occupied only by
+the ground.
+
+For the relaxed \(\mu=7\) use of the same row, both target masses are ternary
+units. Each decoded profile would therefore have to occupy phase \(u-1\),
+contradicting ground-parent disjointness. This independently confirms that
+the row is not a branch-faithful \((3,7)\) decoded-ground control.
+
+For \((775,454,1229)\):
+
+- \(\nu_3(G)=0\).
+- \(\nu_3(G+8D)=2\).
+
+The rear endpoints are not contradictory to disjointness, but the parent
+first-support pin already fails as recorded above.
