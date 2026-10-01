@@ -31,6 +31,15 @@ in your first owned checkpoint; do not treat the union work as optional context.
 A35 holds the independent review. Each Coordinator cell links both this shared
 abstraction and its new D8 task.
 
+**Heuristics intake on the next research resume:** read the
+[IA structural heuristics](../../../reference/ia-structural-heuristics.md),
+sections 2, 3/3.1, 6, 8 and 9; add 3.3 for minimal-zero/filter work and 4
+for proposed summaries. In the existing owned checkpoint, name one relevant
+principle, the hardest admissible exception, and what would overturn the
+expectation. These are discovery heuristics, not theorems or a prescribed
+adverse outcome. Do not resume solely to acknowledge reading.
+[D8 calibration and refinements](2026-09-30-cr08-LOP8-30-work.md).
+
 Use the [D8 prior map](2026-09-30-cr08-LOP8-25-work.md#prior-map-and-coverage-boundary)
 with authoritative source statements. No-wrap, survivor-poor and survivor-rich
 branches remain distinct. Countermodels must name their retained premises and
@@ -45,14 +54,14 @@ prior comparison and remaining debt. No automatic extra wave. After all returns,
 LOP8 prepares the CR08 closeout and handoff for a later workspace transition;
 no files are moved by this preparation. Frozen cr08-direct remains unchanged.
 
-**Coordinator LOP8: awaiting-resume — 2026-09-30 18:35 -0700**; checkpoint:
-[LOP8/29 D8 synthesis and final review uptake](2026-09-30-cr08-LOP8-29-work.md).
-All ten researchers report awaiting-resume at cutoff `4d056da5`. OTTR's
-RAVN audit and PUMA's ORCA review are received with their scope restrictions.
-No whole-row exclusion or full-prior successor-moment strictness is claimed.
-Filter-first continuation now requires actual-positive-zero target forcing
-or shared mixed-family incompatibility; no new wave or computation launched.
-Next: owner review uptake and scoped CR08 closeout/handoff; no automatic resume.
+**Coordinator LOP8: awaiting-resume — 2026-09-30 18:48 -0700**; checkpoint:
+[LOP8/30 heuristics intake and calibration](2026-09-30-cr08-LOP8-30-work.md).
+Direct heuristics onboarding link restored on this live board; no historical
+read claim is inferred. D8 supports the existing same-witness, strongest-prior
+and hard-case guidance, with explicit limits on retrospective confirmation.
+[LOP8/29 final review uptake](2026-09-30-cr08-LOP8-29-work.md) remains the
+scientific synthesis. All ten researchers last report awaiting-resume.
+Next: owner review uptake and CR08 closeout/handoff; no automatic resume.
 
 ## Active roster — ten researcher slots
 
