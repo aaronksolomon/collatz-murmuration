@@ -21,7 +21,7 @@ not verified process liveness. Context maps never transfer identity.
 
 | RUNE9 | formalize; adversary; slots | S1/r1 · prior-feasible same-slot comparator | Freeze one same-carrier feasible set under all licensed slot priors, then determine exactly what the AOP-R44 successor moment adds before any E2 execution | working | Partner S2; offers frozen comparator, prior gate, or licensed E2 predicate | [RUNE9/01 startup](2026-09-30-cr09-RUNE9-01-work.md#startup-publication), 2026-09-30 21:06 -0700 |
 
-| CIR9A | adversary; formalize; slots | S2/r1 · successor-moment strictness or domination | On the S1 carrier, prove domination by existing priors or produce a rigorous separating support certificate for the entire prior-feasible set | working | Partner S1/RUNE9; offers independent strictness audit, support certificate, or redundancy proof | [CIR9A/01 startup](2026-09-30-cr09-CIR9A-01-work.md#startup-checkpoint), 2026-09-30 21:08 -0700 |
+| CIR9A | adversary; formalize; slots | S2/r1 · phase-specific matching-support lift | Apply S2-C1/C2 to S1-R0: separate by one exact price/dual witness, prove domination, or certify class-symmetric no-gain | awaiting-resume | S2-C1/C2 candidate; asks RUNE9 for frozen phase-slot eligibility graph and prior classification | [CIR9A/01 S2-C1/C2](2026-09-30-cr09-CIR9A-01-work.md#s2-c1-matching-support-lift), 2026-09-30 21:15 -0700 |
 
 | HERON9 | broad; formalize; adversary | B1/r1 · signed parent-phase representation | Derive a sign-free or sign-controlled parent-phase identity relative to the canonical root | working | Offers a new orbit-incidence representation or a sharp ordering barrier | [HERON9/01 startup](2026-09-30-cr09-HERON9-01-work.md#startup-checkpoint), 2026-09-30 21:09 -0700 |
 
