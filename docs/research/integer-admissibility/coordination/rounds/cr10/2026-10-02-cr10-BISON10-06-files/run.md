@@ -56,3 +56,20 @@ Checkpoint after every 2048 phase records and before residual DFS. The output re
 - Factorization/certificate check fails: mark R3 invalid/incomplete and repair before using any outcome.
 
 No scientific claim from R3 is independently reviewed by execution itself.
+
+## R3 execution receipt
+
+Executed once after the preregistration and after verifying the local checker's Git blob matched published blob `74ecef09495e99d106712ca759e2b9fa27dcb96d`. (An apparent syntax typo during local base64 transfer was not present in the published GitHub code; the local copy was corrected to the published bytes before execution.)
+
+Terminal status: complete. Wall time 2.288186 seconds; 62,402 distinct factor inputs; 6,801,322 counted factor/rho steps; zero DFS nodes. Fully factored equations covered 44,223 primes. The p=3,846,629 equation locates phase 93 and uniquely requires its plus anchor:
+`226949455 -> 340424183` (minus) versus `226951111 -> 340426667` (plus).
+
+Sparse interval propagation fixed 70 binary variables and then found p=14,029 with exact remaining range [-5,-1], so exact product is impossible throughout this fixed R1 binary cube. This is a cube rejection only; it is not a row, TF/R0, connected-block or cycle exclusion.
+
+Published compact certificate: [r3-certificate.json](results/r3-certificate.json). The complete local output remains at
+`/mnt/data/bison10-session/files/results/r3.json`, SHA-256
+`3847d332a97fb761691e05a157413f5568013d58e72d6c41d80417da5af8088d`.
+Executed checker SHA-256:
+`2552b10750a70bcae0b3cb21177787ea90df0101c072e432473f0b748939b0fb`.
+
+A post-outcome inspection shows the obstruction has a much smaller candidate certificate involving only primes 10427 and 14029 and their opposite requirements on phase 4728. Because that compactness statement is itself mathematical evidence, it will receive a separate preregistered verifier rather than being promoted from an unregistered inspection.
