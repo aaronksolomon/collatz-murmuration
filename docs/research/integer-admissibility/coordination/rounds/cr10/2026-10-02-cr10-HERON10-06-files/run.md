@@ -1,9 +1,9 @@
 # HERON10/06 — independent replay of the delivered E1 evidence
 
-Preregistered 2026-10-02 13:39 -0700 (America/Los_Angeles), before mathematical execution.
+Preregistered 2026-10-02 13:34:43 -0700 (America/Los_Angeles), before mathematical execution, at commit `fb3ce3dab02b83afc2a317ca9e6ebaa9fc2cf5d8`.
 Owner: [HERON10/06](../2026-10-02-cr10-HERON10-06-rev.md#resume).
 Authority: explicit maintainer resume under the CR10 r2 connected-agent portable tier.
-Status: not run. This is fixed-evidence verification, not a search or central run.
+Status: completed once; see outcome receipt. This is fixed-evidence verification, not a search or central run.
 
 ## Exact domain and discriminator
 
@@ -15,7 +15,7 @@ Check the single C13 selected-cube arithmetic record, the three supplied-carrier
 
 ## Code, command and ceilings
 
-Code: `code/replay_e1.py`; output: `evidence/replay-e1.json`. From this files directory, in a repository checkout:
+Code: [code/replay_e1.py](code/replay_e1.py); output: [evidence/replay-e1.json](evidence/replay-e1.json). From this files directory, in a repository checkout:
 
 ```text
 python3 code/replay_e1.py --input ../2026-10-02-cr10-OTTR10-01-files/evidence/e1-r0-validation.json --output evidence/replay-e1.json
@@ -29,6 +29,19 @@ Write an atomic progress output after every four records and at completion. On a
 
 Success supports independent acceptance of the delivered fixed evidence only, not a full G2/G3 solver or actual A witness. A mismatch identifies the exact disputed record/claim; retain the input and diagnostic. A cap gives unknown, never absence. New R1 semantics are reviewed analytically in 06, not certified by this R0 replay.
 
-## Outcome receipt
+## Outcome receipt — 2026-10-02 13:38 -0700
 
-Pending.
+Completed one mathematical verification execution: **26 records accepted, 3,868 metered loop visits, 362 independent dyadic parity steps, zero search nodes and no mismatches**. These steps comprise 335 transitions in the fifteen retained traces and 27 in the known-target wrong-child control. The four invalid controls were checked against their supplied predicates/certificate distinctions; this is not a re-execution of the primary exception handler. The primary 2,363-step total remains its author's metering report, not the independent checker count.
+
+Environment: Python 3.13.5, Linux 6.18.44 x86_64, standard library. Atomic partial outputs were written after four-record groups and replaced by the final receipt. No cap or exception occurred. Syntax compilation before execution was routine code inspection, not a mathematical replay. No repeated run was performed.
+
+| Artifact | Bytes | Git blob | SHA-256 |
+|---|---:|---|---|
+| `code/replay_e1.py` | 11849 | `0cfdaba03580de26741a0baa517bb7753199c199` | `f246c38bd961aca781d108a57d97e2d515d21b684969d6acc509f4af584a6e2e` |
+| `evidence/replay-e1.json` | 1496 | `721e842fe9dcbdb4b6bfd19c40faa84faf9c9fef` | `54b4e51173b713c451aceae082a1a31b1c80fd8ca1611c9a610399ade2f1dfef` |
+
+The input was read completely through the authorized GitHub connector. Direct container download was unavailable; a local transcription was accepted only after both its complete-file SHA-256 and Git blob matched the pinned source exactly. No network request formed part of mathematical execution. The input remains the original peer artifact, not a new selected dataset.
+
+Timestamp correction: the initial preregistration's typed `13:39` label ran ahead of the host clock. The Git commit author/committer timestamp is `2026-10-02T20:34:43Z` (13:34:43 -0700), now used in the header. This metadata correction changes no domain, predicate, limit or evidence; publication preceded the execution. Historical commit bytes remain available.
+
+Interpretation: the fixed evidence is independently consistent with D1 and its labels. This does not supply the shared core, a G3 realization, an actual survivor population, or a new exclusion theorem. The cube, H1 and R64 arithmetic retain their narrower inherited-control scopes.
