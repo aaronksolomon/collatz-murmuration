@@ -54,3 +54,42 @@ is claimed by these controls.
 
 No research execution has occurred at registration. This document authorizes
 only SC-1 as specified, not a follow-on scan or rerun of an accepted result.
+
+## Completed execution receipt
+
+Executed once after registration commit `604fd4706aef40eecdbbebb79f9013f7c41f611e`
+and code publication commit `0db45c8ec800b3f226893490f465a3c5013746eb`.
+The synchronous run completed without exceptions or resource-limit termination.
+Recorded elapsed time: 0.005630 seconds. No process remains running.
+
+- 5504 integer starts across the fixed phase/row inputs: no bounded open-flat
+  violation. The longest retained nontrivial prefix was six odd transitions.
+- 1022 candidate factor pairs, including 79 equal-factor pairs: all 79 passed
+  the new cyclic-balance implication. Total counted candidate visits: 6528.
+- The unbounded integer control followed all 11 prescribed odd steps from
+  403323 to 545105, with every state greater than 256. This falsifies the
+  conclusion with the bounded-state premise removed, not with it retained.
+- The positive rational control on (27,17) completed 34 prescribed steps and
+  closed after each 17-step lap. At phases 1 and 6, its equal length-six gap
+  factors have physical length ten, but the distinct states differ by
+  `2^10*(-32768/5077565)`. This is a localized dyadic multiple, not an ordinary
+  integer multiple. Ordinary integrality is a genuinely necessary premise.
+
+The fixed inputs and scientific predicates were unchanged. No run was repeated.
+The negative controls are not complete GL witnesses, positive-zero examples,
+independent proof reviews, or a finite census of possible integer cycles.
+
+Reproduction: `python check.py evidence.json` (Linux/Python standard library).
+Exact source and result:
+
+- [check.py](check.py), 7402 bytes, Git blob
+  `5b0fa6d53d7cb07aaa4861bc51fb4ce36800b3d0`, SHA-256
+  `b0ae2ad9264c578a29fa733638c93a161cffda606321accfe7fa2372ffdc5b32`.
+- [evidence.json](evidence.json), 3061 bytes, Git blob
+  `2eeb37a3d70ed1f6b4ea457085774cfcc9a20e5d`, SHA-256
+  `df5adbaefa38f5c678b10f7e916d601ab8d2fcf43df162629e9a11cdcf4e6d93`.
+
+The local runtime bytes and remote Git blobs were compared after publication
+and match exactly, including JSON whitespace; no reserialization exception is
+needed. Local runtime files are under `/mnt/data/cr10-LYNX10-f7c1992adc/sc1/`.
+The elapsed-time field will naturally vary on an independent replay.
