@@ -63,3 +63,39 @@ first low-endpoint/high-interior witness, source SHA-256, Python version,
 wall time and failures. Publish source and output bytes with hashes and append
 a receipt here after execution. Source publication precedes execution. Any
 formatting/hash/readback commands are not additional mathematical runs.
+
+## Completed execution receipt — 2026-10-02
+
+Preregistration commit: `12a008c20695b504ff881b5ee4d73d5575328cfb`.
+Source published before execution at commit
+`4e8d53263711fa0f9aa1dcbe102e7fe24e11d080`, blob
+`315ab096add541ea2355cb9e71288945ca4745e5`.
+The local source Git-blob hash was checked against that remote blob **before**
+executing it. One run completed in 0.129990 seconds on Python 3.13.5 with
+**61,549 counted visits and no failed assertion**. No rerun or enlarged domain.
+
+The complete declared domain contained 7 rows and 268 legal profiles. The run
+checked 8,814 (h,k) observations, 42,231 selected original starts, 5,739 collision
+pairs, and 4,490 Boolean vertices. It found 8,326 selected windows with low
+endpoints and high interior, including (n,u)=(5,3), L=(0,0,1,0), h=0, k=2,
+start=1 and gaps (0,2). There were 1,101 separated-horizon observations.
+These additional two counters are classifications, not extra counted visits.
+There were **zero actual full-D zeros** in this small domain; the nonvacuous
+checks use each rational profile's actual denominator-cleared integer states.
+They do not turn rational controls into integer cycles or certify EP2 by sampling.
+
+[Exact JSON evidence](evidence/check-ep.json) was published at commit
+`7413c77d8d861db8864c6214d5a15623eaf2bf62`.
+Local evidence Git blob: `6b92661d2ed6bb941033778b7016a4b1b835be07`.
+
+```text
+source SHA-256:
+74caffae6e2b43b73cb051b62cbe6f05d99dcd721b09e41a54e4ad9e468d6618
+output SHA-256:
+f4bcd77eb26ffde55c33106b31f43efbb36af2ea2f2d72cad819edd0bb5f5053
+```
+
+Source and evidence hashes were rechecked at 2026-10-02 13:50:43 -0700.
+That was file verification, not another mathematical run. Source/claim and
+asymptotic independent reviews remain pending. No central or external job,
+paid call, dependency installation or background process was used.
