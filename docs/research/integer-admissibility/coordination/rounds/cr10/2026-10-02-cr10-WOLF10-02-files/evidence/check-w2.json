@@ -1,0 +1,200 @@
+{
+  "alias_examples": [
+    {
+      "a": 3,
+      "sources": [
+        0,
+        2
+      ],
+      "split": 1,
+      "targets": [
+        1
+      ]
+    },
+    {
+      "a": 4,
+      "sources": [
+        0,
+        2
+      ],
+      "split": 1,
+      "targets": [
+        1
+      ]
+    },
+    {
+      "a": 4,
+      "sources": [
+        1,
+        3
+      ],
+      "split": 1,
+      "targets": [
+        2
+      ]
+    }
+  ],
+  "code_sha256": "f143eaeb735bb81290e40b399ac2078990d81e7f21827f762cfd178bdfcda919",
+  "completed": true,
+  "counters": {
+    "graph_acyclic_admitted": 5110,
+    "graph_orientation": 11251,
+    "graph_parent_label": 20440,
+    "graph_with_two_cycle": 4097,
+    "mechanical_sheet": 20,
+    "near_critical_row_control": 4,
+    "negative_graph_control": 1,
+    "rational_orbit_step": 10,
+    "rational_sheet_control": 1,
+    "row_comparison": 1632,
+    "specified_row_control": 1,
+    "word_rotation": 18563
+  },
+  "mechanical_sheet_checks": [
+    {
+      "n": 5,
+      "root": "23/5",
+      "sheets_checked": 4,
+      "u": 3
+    },
+    {
+      "n": 8,
+      "root": "319/13",
+      "sheets_checked": 4,
+      "u": 5
+    },
+    {
+      "n": 13,
+      "root": "14501/1631",
+      "sheets_checked": 4,
+      "u": 8
+    },
+    {
+      "n": 27,
+      "root": "548440271/5077565",
+      "sheets_checked": 4,
+      "u": 17
+    },
+    {
+      "n": 65,
+      "root": "364625035073295549935/420491770248316829",
+      "sheets_checked": 4,
+      "u": 41
+    }
+  ],
+  "near_critical_controls": [
+    {
+      "B5_tests_K123": [
+        true,
+        true,
+        true
+      ],
+      "D_positive": true,
+      "n": 8,
+      "u": 5
+    },
+    {
+      "B5_tests_K123": [
+        true,
+        true,
+        true
+      ],
+      "D_positive": true,
+      "n": 27,
+      "u": 17
+    },
+    {
+      "B5_tests_K123": [
+        true,
+        true,
+        true
+      ],
+      "D_positive": true,
+      "n": 65,
+      "u": 41
+    },
+    {
+      "B5_tests_K123": [
+        true,
+        true,
+        true
+      ],
+      "D_positive": true,
+      "n": 485,
+      "u": 306
+    }
+  ],
+  "negative_graph_control": {
+    "exits": 0,
+    "omitted_hypothesis": "acyclicity / W2.5 actual-cycle exclusion",
+    "returns": {
+      "1": 2,
+      "2": 1
+    },
+    "runs": 1,
+    "sources": [
+      1,
+      2
+    ]
+  },
+  "parameters": {
+    "max_a": 10,
+    "max_nodes": 100000,
+    "max_u": 80,
+    "max_word_n": 12,
+    "output": "evidence/check-w2.json"
+  },
+  "rational_sheet_control": {
+    "actual_integer_zero": false,
+    "primitive": true,
+    "root0": "1229/295",
+    "root5": "1249/295",
+    "scope": "Positive rational two-sheet control; canonical roots need not be unique.",
+    "word": "1101011100"
+  },
+  "row_panel": {
+    "2361183241434822606848": {
+      "double_pass": 0,
+      "joint_pass": 0,
+      "rows": 816,
+      "separate_pass_joint_fail": 0,
+      "single_pass": 0
+    },
+    "5": {
+      "double_pass": 18,
+      "joint_pass": 14,
+      "rows": 816,
+      "separate_pass_joint_fail": 4,
+      "single_pass": 29
+    }
+  },
+  "row_panel_scope": "Arithmetic comparisons only. The B=2^71 panel reuses the pinned AOP floor, not a new or refreshed basin claim. No row is asserted to realize an actual positive cycle.",
+  "scope": "Exact sublemma checks; no actual nontrivial integer cycle is supplied.",
+  "strictness_rows": [
+    {
+      "floor": "5",
+      "n": 51,
+      "u": 32,
+      "z": 19
+    },
+    {
+      "floor": "5",
+      "n": 59,
+      "u": 37,
+      "z": 22
+    },
+    {
+      "floor": "5",
+      "n": 78,
+      "u": 49,
+      "z": 29
+    },
+    {
+      "floor": "5",
+      "n": 97,
+      "u": 61,
+      "z": 36
+    }
+  ],
+  "visited_nodes": 51923
+}
