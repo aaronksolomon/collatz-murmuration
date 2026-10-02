@@ -1,0 +1,95 @@
+{
+  "all_depth_q16414_certificate": {
+    "G_ge_2048_lower_Q_over_D": "232480/11",
+    "G_le_1024_upper_Q_over_D": "268288/19"
+  },
+  "claims": {
+    "H1_arithmetic": "passed; semantic geometry review still required",
+    "H2_fixed_inequalities": "passed",
+    "H4_q16414": "prior-incompatible at every return depth",
+    "H4_q49182": "nonempty continuous interval only; not an actual row"
+  },
+  "code_sha256": "28221683fa5c514e1a99bec35fe60309f50e32cfb083d1f7fd161909ee61a01f",
+  "decoder_sha256": "cf9c12373f6e6a3812ab0d52a5ad31f9817e58f7cd1470202d1cbc33e5ab9047",
+  "depth_case_count": 38,
+  "elapsed_seconds": 0.002913,
+  "memory_limit_bytes": "268435456",
+  "pins": {
+    "0": [],
+    "288": [
+      "i0",
+      "j0"
+    ],
+    "510": [
+      "c1",
+      "c2",
+      "g0",
+      "i0"
+    ],
+    "96": [
+      "i0"
+    ]
+  },
+  "quotients": {
+    "16414": {
+      "feasible_continuous_intervals": [],
+      "rejected_beta_values": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "49182": {
+      "feasible_continuous_intervals": [
+        {
+          "G": 4096,
+          "beta": 14,
+          "lower": "995347/10956141",
+          "lower_closed": true,
+          "upper": "2048/22543",
+          "upper_closed": false
+        }
+      ],
+      "rejected_beta_values": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    }
+  },
+  "scope": "fixed arithmetic only; no row, parent or positive-zero witness",
+  "status": "complete",
+  "subset_count": 128,
+  "visited": 166
+}
