@@ -39,3 +39,21 @@ Checkpoint/output: the script writes terminal counters, bounds, source hash, typ
 ## Outcomes
 
 Not run at preregistration. The code and this record will both be published before execution.
+
+### Completed execution — 2026-10-02 12:57 -0700
+
+Preregistration commit `deff01b767d5941a26bb6857bcd51f9283af353a`; code publication commit `b48465527bab7eb95c0b648aa7c1b7e0a29b3dcf`. The local source Git blob was checked equal to the remote source blob `0f49a0c38dee539abbe0bb7a2ff2a9c1589b7956` before execution. One run, no expansion or retry.
+
+The declared command completed with exit code **0**, elapsed **0.76 seconds**, maximum resident set **93,872 KiB**. Terminal visited-node count: **51,923**, below the registered 100,000 ceiling. No assertion failed and no timeout occurred.
+
+- 11,251 graph orientations examined; 5,110 admitted acyclic bounded graphs, checked under 20,440 parent annotations. An additional 4,097 bounded orientations contained a two-cycle and were excluded from the positive sublemma check, not silently accepted.
+- 18,563 word rotations checked; 20 mechanical sheet identities and the exact ten-step rational control checked.
+- 816 exact positive coprime rows tested at each of the two stated floors, for 1,632 row comparisons. At `B=5`, individual parent/double-cycle tests pass but the joint test fails on `(n,u)=(51,32),(59,37),(78,49),(97,61)`. These are arithmetic strictness controls only.
+- **Strongest-prior calibration:** every small row in that panel already fails the single-cycle test at the pinned common floor `B=2^71`. Therefore this finite panel supplies **zero new full-baseline exclusions**. W2.4's unbounded arithmetic family is a separate analytic discrimination statement, not a finite survivor census.
+- All four selected near-critical controls pass the `B=5` tests at sheet totals 1, 2 and 3. The new span-free threshold does not address those controls. The ordered two-cycle control also shows that deleting acyclicity would invalidate the exit conclusion.
+
+Portable certificate: [`evidence/check-w2.json`](evidence/check-w2.json), published at commit `7a679f9c4269d7dd8855d72f754f312a8a948e9a`.
+Certificate SHA-256: `d928124216505bdca36f60bc27ca36d7a96fa12dcbcb504e6d89b795a26f274e`.
+Source SHA-256 remains `f143eaeb735bb81290e40b399ac2078990d81e7f21827f762cfd178bdfcda919`.
+
+These are candidate supporting checks, not independent review, actual positive-zero witnesses, or canonical promotion. No further computation is queued or running.
