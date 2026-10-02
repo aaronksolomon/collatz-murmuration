@@ -1,7 +1,8 @@
 # CR10 — Scalable arithmetic constraints on legal parents
 
-Opened 2026-10-02. Preparation r1; launch readiness is recorded in
-[LOP8/01](2026-10-02-cr10-LOP8-01-work.md#preflight).
+Opened 2026-10-02. Preparation r2; r1 launch readiness is recorded in
+[LOP8/01](2026-10-02-cr10-LOP8-01-work.md#preflight). Preparation r2 adds
+maintainer-authorized launch clarifications before any researcher invocation.
 Baseline: e685236317639218fa362145c052c9d659060f67, CR09 closed and integrated.
 Ten fresh pre-named researcher reservations; LOP8 coordinates separately.
 This source-pointer direction freezes at the first maintainer-authorized
@@ -21,10 +22,19 @@ evidence supporting its missing step. Keep original-orbit transfer, state slots
 and two protected broad explorations active. This local selection remains within
 the IA17 portfolio; no program-level direction is rewritten.
 
+Primary cycle-facing spine: positive integer zero/closure -> forced same-parent
+target, cell, boundary or state structure -> nonreusable compulsory cost or
+incompatible requirements -> a scale-uniform restriction or exclusion. Geometry-
+only or projection-only results remain supporting unless they remove a premise on
+this spine or establish a precise method boundary.
+
 A useful result either applies uniformly across sizes, makes an unavoidable cost
 outgrow capacity, or identifies how an admissible family evades such growth.
-A finite row census, larger absolute discrepancy, restated coordinate identity or
-renamed prior is not by itself the round objective.
+For every promoted result that is not explicitly a method-boundary result, state
+a plausible route by which it could contribute to generic row exclusion. If no
+such route is visible, label it exploratory/supporting rather than enlarging the
+main mechanism around it. A finite row census, larger absolute discrepancy,
+restated coordinate identity or renamed prior is not by itself the round objective.
 
 ## Domain and strongest starting points
 
@@ -74,7 +84,7 @@ or repeated use of one cell as independent resources.
 
 Questions are starting points, not prescribed proof methods or permanent lanes.
 Read each task with its source-map rows. Publish useful deltas and pursue the next
-discriminator in the same invocation; task revision r1 means this source section.
+discriminator in the same invocation; task revision r2 means this source section.
 
 <a id="kite10"></a>
 **KITE10 — positive-zero forcing.** What new necessary property of a legal
@@ -119,7 +129,11 @@ which RR-R64 ingredients are essential by varying one geometric/arithmetic
 condition at a time with the resulting model explicitly typed. Identify the
 hardest surviving cases and audit E1's omissions and vacuous branches. Seek an
 analytic generalization or a reusable escape mechanism, not deeper enumeration
-as an end. Coordinate common-object revisions with OTTR10.
+as an end. After identifying a minimal pin set, one meaningful generalization,
+or a decisive escape, do not keep enlarging E1-G merely because it is tractable:
+further geometric generalization requires a positive-zero connector, a reusable
+impossibility theorem, or a scalable escape family. Coordinate common-object
+revisions with OTTR10.
 
 <a id="wolf10"></a>
 **WOLF10 — original-orbit transfer and the complementary branch.** Keep RR-R56's
@@ -170,7 +184,7 @@ is assumed. Sound relaxation rejection and exact realization have different stat
 | N0 soundness | Does the observation model contain every genuine target in its claimed branch? | Prove inclusion and freeze R0 -> N1. If invalid, preserve the omitted premise/witness, repair or restrict the model before dependent computation. |
 | N1 necessity | Does positive-zero data force a nonredundant local condition? | Exact implication -> N2. If absorbed by a prior, preserve equivalence and target the first condition it does not imply. If counterexample exists, preserve the scoped escape -> N3. |
 | N2 scale | Does compulsory cost/coverage persist or strengthen with size? | Uniform proof or normalized growth with complete scope -> independent review. If only finite/homogeneous, export the generalization barrier -> N3. |
-| N3 strongest escape | Can an adversary realize the remaining requirements in one parent across scales? | Genuine scoped family -> method boundary and missing-premise interface back to N1. Partial/projection-only survivor -> OTTR/HERON specify the next omitted condition, not a cycle claim. |
+| N3 strongest escape | Can an adversary realize the remaining requirements across a scale family, with all simultaneous requirements realized on one common parent at each scale? | Genuine scoped family -> method boundary and missing-premise interface back to N1. Partial/projection-only survivor -> OTTR/HERON specify the next omitted condition, not a cycle claim. |
 | N4 compute outcome | Does a frozen bounded test reject, survive, empty out under priors, or exhaust its cap? | E1 design's corresponding certificate, escape, prior-dominance or unresolved frontier; feed N1/N2/N3 as specified there. Never infer impossibility from timeout. |
 
 Two broad roles remain protected from automatic absorption into the main local

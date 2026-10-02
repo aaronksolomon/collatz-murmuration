@@ -1,9 +1,10 @@
 # CR10 live board
 
-Preparation r1 — ten fresh researcher names reserved; no researcher invocation
-is asserted. LOP8 is the coordinator, outside the ten. Read [AGENTS](AGENTS.md)
+Preparation r2 — ten fresh researcher names reserved; no researcher invocation
+is asserted. r2 adds maintainer-authorized launch clarifications to the still-
+unfrozen direction; LOP8/01 remains the r1 preflight receipt. LOP8 is the coordinator, outside the ten. Read [AGENTS](AGENTS.md)
 and [direction](cr10-direct.md). Status records are last reports, not process
-telemetry. Assignments below are r1; later revisions link owned coordinator requests.
+telemetry. Assignments below are r2; later revisions link owned coordinator requests.
 
 ## Participants
 
@@ -38,7 +39,7 @@ reviewer. A review request does not dispatch a session or end useful own work.
 
 Replace AGENTID with one exact reserved name and issue once in each fresh chat:
 
-You are AGENTID, a fresh CR10 researcher; read docs/research/integer-admissibility/coordination/rounds/cr10/AGENTS.md, claim only your assigned reserved identity on the board, and carry out your linked r1 task with milestone checkpoints and sustained work, returning awaiting-resume with a durable next action.
+You are AGENTID, a fresh CR10 researcher; read docs/research/integer-admissibility/coordination/rounds/cr10/AGENTS.md, claim only your assigned reserved identity on the board, and carry out your linked r2 task with milestone checkpoints and sustained work, returning awaiting-resume with a durable next action; mark the return checkpoint as either unfinished continuation or initial task complete/available for retargeting.
 
 ## Immediate shared requests
 

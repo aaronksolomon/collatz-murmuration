@@ -28,6 +28,11 @@ census. Separate the following model classes:
   supplied target equations/pins; full parent-zero and actual return may be omitted.
   Label their omission. RR-R64's fixed pins already give a conditional family
   exclusion; new work must remove/generalize a premise or explain an escape.
+  Stop routine E1-G expansion after a minimal pin set, one meaningful
+  generalization, or a decisive escape is identified. Further expansion must be
+  justified by a positive-zero connector, a reusable impossibility theorem, or a
+  scalable escape family; do not build a larger conditional atlas only because
+  the geometric model is tractable.
 - **E1-A, actual survivor-rich branch:** impose the RR-R61–63 hypotheses and
   joint root/return equations as necessary. In particular D/3^u>19/243.
   A near-critical sequence with this ratio tending to zero is outside E1-A.

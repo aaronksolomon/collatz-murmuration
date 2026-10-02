@@ -47,9 +47,11 @@ Do not redo unchanged reviews, read whole histories, poll idly or publish empty
 checkpoints.
 
 Every actual return uses awaiting-resume, even if the initial task is complete.
-Record the concrete stopping reason, claims/status, source/request cutoff,
-dependencies, next discriminator and enough context to resume without chat history.
-A newer owned checkpoint prevails over a stale board row.
+The checkpoint must distinguish `unfinished continuation` from `initial task
+complete / available for retargeting`; in either case record the concrete stopping
+reason, claims/status, source/request cutoff, dependencies, exact next discriminator
+and enough context to resume without chat history. A newer owned checkpoint
+prevails over a stale board row.
 
 ## Ownership, review and scope
 
