@@ -1,0 +1,8 @@
+{"event": "start", "source_sha256": "53f9b654ef733fa70d9cd13cd6e97824aecc0b8711f1e8ec6906c2ae2b7b71f9", "python": "3.12.4 (main, Jul 25 2024, 22:11:22) [Clang 18.1.8 ]"}
+{"event": "gate_complete", "cases": 48, "decoder_cases": 689, "neutral_vertices": 24, "two_vertex_fixture": null, "count": 4145}
+{"event": "prefix", "n": 13, "u": 8, "t0": 4, "j0": 5, "M_num": 14501, "M_den": 1631, "residue": 27, "integer_candidate": null, "count": 4146, "status": "empty_integer_window"}
+{"event": "prefix", "n": 27, "u": 17, "t0": 6, "j0": 8, "M_num": 548440271, "M_den": 5077565, "residue": 251, "integer_candidate": null, "count": 4147, "status": "empty_integer_window"}
+{"event": "prefix", "n": 46, "u": 29, "t0": 7, "j0": 10, "M_num": 490121922519007, "M_den": 1738366812781, "residue": 1019, "integer_candidate": null, "count": 4148, "status": "empty_integer_window"}
+{"event": "prefix", "n": 214, "u": 135, "t0": 9, "j0": 13, "M_num": 847863986770591223623715839335888632449242345035707088279766658231, "M_den": 542939245625015278363357973008429757885525097830013307982690677, "residue": 7163, "integer_candidate": null, "count": 4149, "status": "empty_integer_window"}
+{"event": "prefix", "n": 382, "u": 241, "t0": 9, "j0": 13, "M_num": 566874958363466603850968944373822918793417005860395480902253000067061965543904373005001311752356872620956775109167951, "M_den": 162763495102957780524085515495817707162815661535056101928715635729100765793920436911838796295486341669317528058301, "residue": 7163, "integer_candidate": null, "count": 4150, "status": "empty_integer_window"}
+{"event": "complete", "count": 4150, "status": "passed", "scope": "Fixed algebra and prefix controls; no asymptotic FP realization."}
