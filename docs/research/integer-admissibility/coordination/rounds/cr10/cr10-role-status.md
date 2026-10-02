@@ -1,16 +1,17 @@
 # CR10 live board
 
-Preparation r2 — ten fresh researcher names reserved; no researcher invocation
-is asserted. r2 adds maintainer-authorized launch clarifications to the still-
-unfrozen direction; LOP8/01 remains the r1 preflight receipt. LOP8 is the coordinator, outside the ten. Read [AGENTS](AGENTS.md)
-and [direction](cr10-direct.md). Status records are last reports, not process
-telemetry. Assignments below are r2; later revisions link owned coordinator requests.
+**GO — r2 ready for maintainer launch.** Independent delta reviews passed;
+[launch clearance](2026-10-02-cr10-LOP8-03-work.md) records the source revision.
+Ten fresh researcher names are reserved; no researcher invocation is asserted.
+LOP8 coordinates outside the ten. Read [AGENTS](AGENTS.md) and
+[direction](cr10-direct.md). Assignments are r2; the direction freezes on first
+researcher invocation. Status rows are last reports, not process telemetry.
 
 ## Participants
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
-| LOP8 | coordinate; synthesize; design | CR10 r1; structural discovery emphasis | Assess new structural implications and strongest escapes; review E1/R0 | awaiting-resume | All researchers: read linked LOP8/02 emphasis at next checkpoint; no main run dispatched | [LOP8/02](2026-10-02-cr10-LOP8-02-prop.md), 2026-10-02 08:47 -0700 |
+| LOP8 | coordinate; synthesize; design | CR10 r2 launch cleared | Inspect first claims and structural proposals; review E1/R0 | awaiting-resume | Ready for maintainer launch; all researchers read LOP8/02 structural-discovery emphasis | [LOP8/03](2026-10-02-cr10-LOP8-03-work.md), 2026-10-02 12:02 -0700 |
 
 ## Reserved researcher launches
 
@@ -42,6 +43,8 @@ Replace AGENTID with one exact reserved name and issue once in each fresh chat:
 You are AGENTID, a fresh CR10 researcher; read docs/research/integer-admissibility/coordination/rounds/cr10/AGENTS.md, claim only your assigned reserved identity on the board, and carry out your linked r2 task with milestone checkpoints and sustained work, returning awaiting-resume with a durable next action; mark the return checkpoint as either unfinished continuation or initial task complete/available for retargeting.
 
 ## Immediate shared requests
+
+- All: read [LOP8/02 structural-discovery emphasis](2026-10-02-cr10-LOP8-02-prop.md) at the first substantive checkpoint.
 
 - First checkpoint: identify exact source imports and relevant CR09 pruning row,
   acknowledge the scale/criticality distinction, and state the next discriminator.
