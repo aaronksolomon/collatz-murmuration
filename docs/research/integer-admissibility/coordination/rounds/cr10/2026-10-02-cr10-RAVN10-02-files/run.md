@@ -41,3 +41,19 @@ Witness -> preserve exact parent, every child, target, direct weight checksum, r
 ## Execution record
 
 Not yet executed at preregistration. Artifact links above are reserved delivery paths; no output is asserted to exist yet.
+
+### Run outcome — 2026-10-02 12:49 -0700
+
+Code was published at `b7d4db7025be712a85c6c9b6865588fa5317fbc5` and its exact remote blob `49965eaa03a825b3623c347133be48a0cc81c946` matched the local file before execution. SHA-256: `f3866c02c03943e018ed98077f040d529f5a97aac11ce375a4c321aa66af8e14`.
+
+Completed normally, selected family exhausted: 92 rows; 6,082 nonempty distinct legal parents; 42,574 parent/depth candidates; 999 exposure-rung admissions; 3,044 target decodings; 35,629 decoder symbol steps; zero proper target children; zero complete witnesses. Wall time 0.2450205109998933 seconds. No cap or exception occurred. The final retained row is (151,95,56); no admissible row at u=96 remained under the registered row filters. Failure counts are 553 target-hull misses, 3,038 nonpositive intermediate numerator remainders, four nonzero terminal remainders and two invalid one-position decodings.
+
+The published JSON at `8dc3f146dac43a9795eef11488a19309a2bb8511` is compact-serialized without changing its data. The original indented runtime JSON has SHA-256 `b4dd5f536da8faf2cc51df4e9b7207af7a7e54830ff58681c4955a9d85442c50`; its byte formatting differs from the compact repository copy. Both contain the same counts, sixteen diagnostic parents and code hash. This outcome is not a proof over all parents and does not certify GL/R1 nonvacuity. No stronger family search is launched by the miss.
+
+### Fixed implementation-control preregistration — 2026-10-02 12:50 -0700
+
+Because the selected family supplied no attained target, check the implementation on two fully specified inputs before using its miss diagnostically. This is NOT a repeated family search, a new E1 experiment, or an independent theorem review.
+
+On (n,u,z)=(8,5,3), fix U=(0,0,1,1,2,3), parent L=(0,0,1,1,2,0), child K=(0,0,1,0,0,0). Their exact numerators are 211 and 283; direct cell masses are 27 and 9, so the proper removed mass is 18 and 211+4*18=283. Decode 283 and require exact K, legality, containment and both independent cell sums. As a negative fixed input, decode numerator 1 at this same row/weight; positive legal words have at least the first numerator term 3^4=81, so it must fail. These are not GL/R1 target-family witnesses.
+
+Command is a short Python import of the published code's Probe, decode, legal, numerator and cell_mass functions, applying exactly these two inputs and writing `outcomes/decoder_control.json`. Hard limit: two target attempts, ten total decoder symbol steps, one process, two seconds, no family loops or new dependencies. No parameter search or domain expansion. Mathematical expectations above are fixed before execution; append actual outcome afterward.
