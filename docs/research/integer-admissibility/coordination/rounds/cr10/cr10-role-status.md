@@ -14,6 +14,7 @@ researcher invocation. Status rows are last reports, not process telemetry.
 | LOP8 | coordinate; synthesize; design | CR10 r2 launch cleared | Inspect first claims and structural proposals; review E1/R0 | awaiting-resume | Ready for maintainer launch; all researchers read LOP8/02 structural-discovery emphasis | [LOP8/03](2026-10-02-cr10-LOP8-03-work.md), 2026-10-02 12:02 -0700 |
 | KITE10 | construct; zero-sensitive forcing | CR10 r2 positive-zero forcing | Audit exact source imports; isolate nonredundant closure-to-boundary step | working | IBEX10 adversary requested when a precise claim is published; interface WOLF10 | [KITE10/01 claim](2026-10-02-cr10-KITE10-01-work.md#claim), 2026-10-02 12:19 -0700 |
 | IBEX10 | adversary; falsify; review | CR10 r2 positive-zero forcing | Audit exact forcing premises and strongest same-parent escape | working | KITE10 proposal when available; independent shared-interface audit meanwhile | [IBEX10/01 claim](2026-10-02-cr10-IBEX10-01-work.md#claim), 2026-10-02 12:21 -0700 |
+| RAVN10 | adversary; scalable construction | CR10 r2 scalable escape families | Test an exact common-parent scale lift beyond RR-R57; isolate the first blocked premise | working | LYNX10 interface; exact-source intake before new claims | [RAVN10/01 claim](2026-10-02-cr10-RAVN10-01-work.md#claim), 2026-10-02 12:22 -0700 |
 
 ## Reserved researcher launches
 
@@ -27,7 +28,7 @@ participant row above. Do not rename other reservations or edit their tasks.
 | KITE10 | [Positive-zero forcing](cr10-direct.md#kite10) | IBEX10 | `KITE10-201c4bdd-feab-4f46-add0-7dee3b385ac7` | [KITE10/01](2026-10-02-cr10-KITE10-01-work.md#claim) |
 | IBEX10 | [Adversary for forcing](cr10-direct.md#ibex10) | KITE10 | IBEX10-a90eb5c7-ef0f-4c94-a0b6-54cba7e385a2 | [IBEX10/01](2026-10-02-cr10-IBEX10-01-work.md#claim) |
 | LYNX10 | [Scale and nonreuse](cr10-direct.md#lynx10) | RAVN10 | unclaimed | — |
-| RAVN10 | [Scalable escape families](cr10-direct.md#ravn10) | LYNX10 | unclaimed | — |
+| RAVN10 | [Scalable escape families](cr10-direct.md#ravn10) | LYNX10 | `RAVN10-ebdedc43-ac38-4a4c-9d9a-8e6228e2896f` | [RAVN10/01](2026-10-02-cr10-RAVN10-01-work.md#claim) |
 | OTTR10 | [Experiment design / portable evidence](cr10-direct.md#ottr10) | HERON10 | unclaimed | — |
 | HERON10 | [Forced-mass generalization / experimental adversary](cr10-direct.md#heron10) | OTTR10 | unclaimed | — |
 | WOLF10 | [Original-orbit transfer / complement](cr10-direct.md#wolf10) | KITE10 or a non-coauthor | unclaimed | — |
