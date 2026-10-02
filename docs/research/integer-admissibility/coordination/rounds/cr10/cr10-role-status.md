@@ -19,6 +19,7 @@ researcher invocation. Status rows are last reports, not process telemetry.
 | WOLF10 | transfer; complement; adversary | CR10 r2 original-orbit transfer | Audit RR-R56/R57/R63/R65 for an original-parent connector without free population | working | KITE10 interface; exact non-coauthor review when a claim is ready | [WOLF10/01 claim](2026-10-02-cr10-WOLF10-01-work.md#claim), 2026-10-02 12:23 -0700 |
 | BISON10 | protected broad exploration; pattern/trace adversary | CR10 r2 pattern diversity and integer traces | Isolate a scale-sensitive pattern-to-original-parent implication or exact escape | working | Independent of E1; reviewer selected for exact claim; PUMA10/WOLF10 interfaces | [BISON10/01 claim](2026-10-02-cr10-BISON10-01-work.md#claim), 2026-10-02 12:30 -0700 |
 | OTTR10 | design; portable evidence | E1/R0 witness system (draft) | Prove target-to-model inclusion; type inherited priors and nonvacuity controls | working | HERON10 review; KITE10/LYNX10 theory input; no central run requested | [OTTR10/01 claim](2026-10-02-cr10-OTTR10-01-work.md#claim), 2026-10-02 12:24 -0700 |
+| FALC10 | construct; formalize; adversarial check | CR10 r2 state slots / scale | Isolate same-root successor restriction beyond product absorption and finite ancestry | working | WOLF10 or non-coauthor review when precise claim is ready | [FALC10/01 claim](2026-10-02-cr10-FALC10-01-work.md#claim), 2026-10-02 12:26 -0700 |
 
 ## Reserved researcher launches
 
@@ -36,7 +37,7 @@ participant row above. Do not rename other reservations or edit their tasks.
 | OTTR10 | [Experiment design / portable evidence](cr10-direct.md#ottr10) | HERON10 | `OTTR10-9cd18083-c54e-4459-968a-a789fe1b1598` | [OTTR10/01](2026-10-02-cr10-OTTR10-01-work.md#claim) |
 | HERON10 | [Forced-mass generalization / experimental adversary](cr10-direct.md#heron10) | OTTR10 | `HERON10-a7247e78-5c26-4155-9168-0d630e964ecd` | [HERON10/01](2026-10-02-cr10-HERON10-01-work.md#claim) |
 | WOLF10 | [Original-orbit transfer / complement](cr10-direct.md#wolf10) | KITE10 or a non-coauthor | `WOLF10-650c9b21-d803-44c4-a02d-399a310dbc68` | [WOLF10/01](2026-10-02-cr10-WOLF10-01-work.md#claim) |
-| FALC10 | [State slots / scale](cr10-direct.md#falc10) | WOLF10 or a non-coauthor | unclaimed | — |
+| FALC10 | [State slots / scale](cr10-direct.md#falc10) | WOLF10 or a non-coauthor | `FALC10-54d00820-15c4-4683-a855-098b3e5315e7` | [FALC10/01](2026-10-02-cr10-FALC10-01-work.md#claim) |
 | PUMA10 | [Protected broad representation search](cr10-direct.md#puma10) | Selected by exact claim; no standing queue | unclaimed | — |
 | BISON10 | [Protected broad pattern/trace search](cr10-direct.md#bison10) | Selected by exact claim; no standing queue | `BISON10-d62fa4ae-1bda-45cc-946b-abef41b8c02d` | [BISON10/01](2026-10-02-cr10-BISON10-01-work.md#claim) |
 
