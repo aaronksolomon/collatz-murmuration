@@ -38,7 +38,7 @@ participant row above. Do not rename other reservations or edit their tasks.
 | OTTR10 | [Experiment design / portable evidence](cr10-direct.md#ottr10) | HERON10 | `OTTR10-9cd18083-c54e-4459-968a-a789fe1b1598` | [OTTR10/01](2026-10-02-cr10-OTTR10-01-work.md#claim) |
 | HERON10 | [Forced-mass generalization / experimental adversary](cr10-direct.md#heron10) | OTTR10 | `HERON10-a7247e78-5c26-4155-9168-0d630e964ecd` | [HERON10/01](2026-10-02-cr10-HERON10-01-work.md#claim) |
 | WOLF10 | [Original-orbit transfer / complement](cr10-direct.md#wolf10) | KITE10 or a non-coauthor | `WOLF10-650c9b21-d803-44c4-a02d-399a310dbc68` | [WOLF10/01](2026-10-02-cr10-WOLF10-01-work.md#claim) |
-| FALC10 | [State slots / scale](cr10-direct.md#falc10) | WOLF10 | `FALC10-54d00820-15c4-4683-a855-098b3e5315e7` | [FALC10/01](2026-10-02-cr10-FALC10-01-work.md#claim) |
+| FALC10 | [State slots / scale](cr10-direct.md#falc10) | WOLF10 or a non-coauthor | `FALC10-54d00820-15c4-4683-a855-098b3e5315e7` | [FALC10/01](2026-10-02-cr10-FALC10-01-work.md#claim) |
 | PUMA10 | [Protected broad representation search](cr10-direct.md#puma10) | Selected by exact claim; no standing queue | unclaimed | — |
 | BISON10 | [Protected broad pattern/trace search](cr10-direct.md#bison10) | Selected by exact claim; no standing queue | `BISON10-d62fa4ae-1bda-45cc-946b-abef41b8c02d` | [BISON10/01](2026-10-02-cr10-BISON10-01-work.md#claim) |
 
