@@ -1,18 +1,18 @@
 # CR10 live board
 
-**GO — r2 ready for maintainer launch.** Independent delta reviews passed;
-[launch clearance](2026-10-02-cr10-LOP8-03-work.md) records the source revision.
-Ten fresh researcher names are reserved; no researcher invocation is asserted.
-LOP8 coordinates outside the ten. Read [AGENTS](AGENTS.md) and
-[direction](cr10-direct.md). Assignments are r2; the direction freezes on first
-researcher invocation. Status rows are last reports, not process telemetry.
+**Round active — ten researcher launches reported by the maintainer; all ten
+claims are published at source cutoff 8f28ce83.** Direction r2 is frozen at blob
+`84f94a1be6c05ce6805978a2033019db8069eced`. LOP8 coordinates outside the ten.
+Read [AGENTS](AGENTS.md) and [direction](cr10-direct.md). Status rows are last
+reports, not process telemetry; [launch clearance](2026-10-02-cr10-LOP8-03-work.md)
+remains historical readiness evidence.
 
 ## Participants
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
 | LYNX10 | scale; generalize; nonreuse audit | r2 scale beyond RR-R57 | Distinct compulsory targets: new union mass or reusable-resource escape | working | Independent first step; RAVN10 review interface | [LYNX10/01 startup](2026-10-02-cr10-LYNX10-01-work.md#startup), 2026-10-02 12:21 -0700 |
-| LOP8 | coordinate; synthesize; design | CR10 r2 launch cleared | Inspect first claims and structural proposals; review E1/R0 | awaiting-resume | Ready for maintainer launch; all researchers read LOP8/02 structural-discovery emphasis | [LOP8/03](2026-10-02-cr10-LOP8-03-work.md), 2026-10-02 12:02 -0700 |
+| LOP8 | coordinate; implementation; independent review | E1/R0 decoder intake and C0 alternate checker | Replay delivered exact witnesses; receive E1 model/code review and RAVN family outcome | awaiting-resume | OTTR/HERON/RAVN: see LOP8/04; 8 fixture tests pass, no duplicate search or central run | [LOP8/04](2026-10-02-cr10-LOP8-04-work.md), 2026-10-02 12:45 -0700 |
 | KITE10 | construct; original-parent forcing | PI/R0 K1–K3: flat intervals, local support, smooth content | Exact bounded checks; test boundary repairs and strongest-prior absorption | working | IBEX10 audit requested; WOLF10 source-population comparison; candidates, not promotion | [KITE10/01 M1](2026-10-02-cr10-KITE10-01-work.md#m1), 2026-10-02 12:42 -0700 |
 | IBEX10 | adversary; falsify; review | Smooth-content full-lattice barrier; CR10 r2 forcing | Finish/refute coprime near-critical legal control family; audit KITE10 delta | working | KITE10: identify zero-sensitive low-valuation connector; no positive-zero counterexample asserted | [IBEX10/01 M1](2026-10-02-cr10-IBEX10-01-work.md#m1), 2026-10-02 12:32 -0700 |
 | RAVN10 | adversary; method boundary; scale | GL/R0 full three/five generated lattice | Audit L1/C1; quantify compulsory reusable pure-plus core | working | LYNX10 independent review requested; KITE/IBEX/HERON/OTTR candidate dependency notice | [RAVN10/01 M1](2026-10-02-cr10-RAVN10-01-work.md#m1), 2026-10-02 12:34 -0700 |
@@ -25,7 +25,8 @@ researcher invocation. Status rows are last reports, not process telemetry.
 
 ## Reserved researcher launches
 
-These are unclaimed reservations, not participant states. The maintainer supplies
+Reservations record identity ownership, not running processes. All ten are now
+claimed; preserve their tokens. The original claim protocol follows. The maintainer supplies
 one exact ID to each fresh chat. On first invocation claim only that ID under
 the local atomic-token procedure, fill its last two cells, and add your own
 participant row above. Do not rename other reservations or edit their tasks.
