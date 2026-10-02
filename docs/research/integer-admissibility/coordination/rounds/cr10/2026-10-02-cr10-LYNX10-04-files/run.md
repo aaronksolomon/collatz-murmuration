@@ -1,7 +1,8 @@
-# LYNX10 FE-1 preregistration
+# LYNX10 FE-1 preregistration and completed receipt
 
 Owner: LYNX10. Active assignment: CR10 r2 scale/nonreuse.
 Targets: [FE/R1 and DC/R0](../2026-10-02-cr10-LYNX10-05-prop.md).
+Current status: **completed once**; see the appended receipt. The original preregistration follows unchanged.
 Status at registration: planned; no mathematical execution yet.
 This is one bounded connected-agent local run, not a central experiment or external job.
 
@@ -35,3 +36,32 @@ Publish exact source, final JSON and compact witness summaries. Final JSON inclu
 - Resource limit: unresolved bounded frontier, not rejection.
 
 Do not repeat LYNX10 SC-1 or RAVN's completed family grid. This discriminator tests the new finite-entry and all-sign transition scope, including full sheets.
+
+<a id="completed"></a>
+## Completed execution receipt — 2026-10-02 13:48 -0700
+
+The preregistration was published at commit `9d889a466e24bfbee699664f6789f7666141aa00`; the exact [source](code/finite_entry_check.py) was published at `3b1b0d8f305d271a3da99cc5dfe35c6e7c7e3ec4` before execution. Its remote Git blob was checked against the intended local bytes. One synchronous standard-library run started at `2026-10-02T20:48:14.082169+00:00` and completed with **no failed assertion, exception or cap termination**. There was no parameter revision, silent restart or expanded second run.
+
+Environment: Python 3.13.5, Linux x86_64. Recorded runtime: 0.06804508000004716 seconds, below the 35-second internal and 45-second host caps. Terminal visits: **23,792**, comprising 20,480 actual physical steps and 3,312 abstract ordered-pair checks, below 40,000. Of 1,226 legal positive-row prefixes, 1,223 exceeded the mechanical entrance ceiling. The remaining **three** satisfied FE's hypotheses: one coprime and two noncoprime-sheet downward blocks. They passed 216 exact prefix-envelope assertions, the support/mass gate, and the absolute forward-core inequality.
+
+The 96 abstract parameter sets included 28 with integral B and 16 with an empty core. Their 1,900 admitted affine edges passed the directed-core, strict-descent and rounded-cap checks. These are arithmetic controls only, not actual Collatz parent graphs or proof of a trajectory's existence.
+
+### Exact witness and omission boundaries
+
+- The coprime actual block is `27 -> 23` with `(n,u)=(59,37)`, `h=7`, `k=5`, `b=3` and 33 occupied columns. It is an actual finite integer itinerary, not a supplied positive-zero parent.
+- The first full-sheet actual block is `47 -> 46` with `(n,u)=(54,34)` and gcd 2. Its even endpoint is valid for FE, but does **not** supply a DC graph edge or a following legal block beginning `11`. Two full-sheet FE cases were counted; the JSON retains the first witness of that class.
+- Dropping the entrance ceiling admits `7 -> 5` at `(n,u)=(7,4)` with mechanical root `101/47`, which violates the proposed height-zero envelope.
+- Dropping that ceiling also admits `107 -> 5` at `(n,u)=(60,35)`, with mechanical root `5095/1909`. Its zero run has five transitions while `2k=4`, so the open-flat conclusion without the entrance hypothesis fails. This is a scoped omission control, not a counterexample to FE or SC.
+
+**Coverage gaps:** the registered panel found no qualifying upward block, no actual high-band descent case, and no terminal-at-most-two omission witness with the licensed entrance ceiling. All three qualifying actual blocks were downward and started within the absolute core. The run therefore does not empirically certify those missing strata or the necessity of the terminal hypothesis; their stated theorem scopes rely on the proofs. No grid enlargement was used to conceal these gaps. No common positive-zero parent, recurrent component, or long contained-block chain was realized.
+
+### Evidence and byte verification
+
+Final [evidence JSON](evidence/finite-entry.json) published at commit `b55223e288dd397a044ac202ec6251874154655d`.
+
+- Source Git blob: `d8e94cfca466728f61a74f35c6f6fd30c1fce9ed`.
+- Source SHA-256: `15741d28dbe4e167efffdf8cde5d6f42586b0bc07afa19143247c7e66cc1325a`.
+- Evidence Git blob: `e62ba5824fb3df5d77cae566a6e2f856e4f4793c`.
+- Evidence SHA-256: `51525e74f83696e8c6dee264617ec47e2bc087a239ae7a344038efe316d26bef`.
+
+Source and final evidence bytes match their remote Git blobs exactly. Local files remain under `/mnt/data/lynx10_fe1`; the intermediate checkpoint is local-only and is superseded by the final `completed` JSON. No computation or background process remains running. The evidence supports implementation, not independent theorem acceptance; FE/R1 and DC/R0 require their own semantic review.
