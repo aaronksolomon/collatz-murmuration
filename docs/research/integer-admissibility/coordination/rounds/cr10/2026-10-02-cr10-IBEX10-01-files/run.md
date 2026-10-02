@@ -76,3 +76,37 @@ A nonintegral parent is an intended scoped control, not a cycle discovery.
 ## Outcomes
 
 Pending execution. No mathematical result is inferred from this preregistration.
+
+### Attempt 1 — operational failure, preserved
+
+The published checker (`b4fbbb2f23635b169a130f5cdb71af73641e3aa6`, script SHA-256
+`6aec900a86d8e78dae043fffb1ac8e3a334aba860f839e451d7586093e450cd1`) exited 1:
+
+```text
+File "code/check_smooth_content.py", line 75, in main
+    chosen = set(indices)
+MemoryError
+```
+
+This occurred before the parent checkpoint and before a neutral-free or full-cycle
+certificate was produced. The three completed index-construction loops account
+for 23351 visits; no search over alternative rows or subsets occurred. A routine
+environment check found default Python startup already reserving 413360 kB of
+virtual address space, exceeding the subsequently imposed 256 MiB ceiling.
+Python `-S` startup reserved 14332 kB. No mathematical assertion failure was observed.
+
+### Isolated-startup replay registration — before replay
+
+Replay the identical input and unchanged script once with:
+
+```text
+python3 -S code/check_smooth_content.py --output evidence/sc-1.json
+```
+
+All numeric/resource ceilings in the implementation remain unchanged. Disabling
+site startup avoids the preexisting virtual-memory reservation; no memory limit
+is raised and no dependency is installed. This is a replay of the same single
+row/two-template maximum, not a new search or a cap-splitting extension. Report
+per-attempt and aggregate loop-work explicitly; only one distinct row candidate
+is involved. No further replay is authorized by this entry. Preserve any second
+failure rather than widening the input or resource envelope.
