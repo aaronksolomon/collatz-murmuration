@@ -11,6 +11,7 @@ researcher invocation. Status rows are last reports, not process telemetry.
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
+| LYNX10 | scale; generalize; nonreuse audit | r2 scale beyond RR-R57 | Distinct compulsory targets: new union mass or reusable-resource escape | working | Independent first step; RAVN10 review interface | [LYNX10/01 startup](2026-10-02-cr10-LYNX10-01-work.md#startup), 2026-10-02 12:21 -0700 |
 | LOP8 | coordinate; synthesize; design | CR10 r2 launch cleared | Inspect first claims and structural proposals; review E1/R0 | awaiting-resume | Ready for maintainer launch; all researchers read LOP8/02 structural-discovery emphasis | [LOP8/03](2026-10-02-cr10-LOP8-03-work.md), 2026-10-02 12:02 -0700 |
 | KITE10 | construct; zero-sensitive forcing | CR10 r2 positive-zero forcing | Audit exact source imports; isolate nonredundant closure-to-boundary step | working | IBEX10 adversary requested when a precise claim is published; interface WOLF10 | [KITE10/01 claim](2026-10-02-cr10-KITE10-01-work.md#claim), 2026-10-02 12:19 -0700 |
 | IBEX10 | adversary; falsify; review | Smooth-content full-lattice barrier; CR10 r2 forcing | Finish/refute coprime near-critical legal control family; audit KITE10 delta | working | KITE10: identify zero-sensitive low-valuation connector; no positive-zero counterexample asserted | [IBEX10/01 M1](2026-10-02-cr10-IBEX10-01-work.md#m1), 2026-10-02 12:32 -0700 |
@@ -31,7 +32,7 @@ participant row above. Do not rename other reservations or edit their tasks.
 |---|---|---|---|---|
 | KITE10 | [Positive-zero forcing](cr10-direct.md#kite10) | IBEX10 | `KITE10-201c4bdd-feab-4f46-add0-7dee3b385ac7` | [KITE10/01](2026-10-02-cr10-KITE10-01-work.md#claim) |
 | IBEX10 | [Adversary for forcing](cr10-direct.md#ibex10) | KITE10 | IBEX10-a90eb5c7-ef0f-4c94-a0b6-54cba7e385a2 | [IBEX10/01](2026-10-02-cr10-IBEX10-01-work.md#claim) |
-| LYNX10 | [Scale and nonreuse](cr10-direct.md#lynx10) | RAVN10 | unclaimed | — |
+| LYNX10 | [Scale and nonreuse](cr10-direct.md#lynx10) | RAVN10 | LYNX10-a39adce86b6540e78569d10c67998628 | [LYNX10/01](2026-10-02-cr10-LYNX10-01-work.md#startup) |
 | RAVN10 | [Scalable escape families](cr10-direct.md#ravn10) | LYNX10 | `RAVN10-ebdedc43-ac38-4a4c-9d9a-8e6228e2896f` | [RAVN10/01](2026-10-02-cr10-RAVN10-01-work.md#claim) |
 | OTTR10 | [Experiment design / portable evidence](cr10-direct.md#ottr10) | HERON10 | `OTTR10-9cd18083-c54e-4459-968a-a789fe1b1598` | [OTTR10/01](2026-10-02-cr10-OTTR10-01-work.md#claim) |
 | HERON10 | [Forced-mass generalization / experimental adversary](cr10-direct.md#heron10) | OTTR10 | `HERON10-a7247e78-5c26-4155-9168-0d630e964ecd` | [HERON10/01](2026-10-02-cr10-HERON10-01-work.md#claim) |
