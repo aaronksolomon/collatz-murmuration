@@ -40,3 +40,12 @@ At most 62,404 anchor-prime phase records, zero search nodes, at most 5 seconds 
 No row/root/anchor enlargement. Failure of any registered equation marks the certificate invalid rather than changing the target.
 
 This verifier certifies only the two-prime fixed-cube contradiction. It does not upgrade the result to TF/R0 or a row theorem.
+
+## Execution receipt
+
+Executed once after preregistration with local Git blob verified equal to published checker blob `9b896f88bfc2d5e10e04f0e17ec2297f4d0ac340`.
+Terminal status: complete; 62,404 anchor-prime phase records; 0.024655 seconds; no search nodes.
+
+The registered equations reproduced exactly. Prime 10427 permits zero only when phase 4728 is minus; prime 14029 permits zero only when the same phase is plus. Therefore no binary selection in the fixed R1 cube can satisfy exact product.
+
+Published evidence: [r3v.json](results/r3v.json). This is an independent small replay of the larger R3 obstruction, not a new row search. The conclusion remains fixed-cube-only.
