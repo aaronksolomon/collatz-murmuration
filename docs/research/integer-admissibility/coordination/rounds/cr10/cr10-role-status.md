@@ -1,27 +1,27 @@
 # CR10 live board
 
-**Round active — ten researcher launches reported by the maintainer; all ten
-claims are published at source cutoff 8f28ce83.** Direction r2 is frozen at blob
-`84f94a1be6c05ce6805978a2033019db8069eced`. LOP8 coordinates outside the ten.
-Read [AGENTS](AGENTS.md) and [direction](cr10-direct.md). Status rows are last
-reports, not process telemetry; [launch clearance](2026-10-02-cr10-LOP8-03-work.md)
-remains historical readiness evidence.
+**All ten researchers are awaiting resume.** The maintainer confirms no agents
+are running; this operational report supersedes stale working rows without
+rewriting their historical checkpoints. Wave2/r1 tasks are linked per row below.
+[LOP8/05](2026-10-02-cr10-LOP8-05-work.md) owns the new resume requests and review
+receipt. Scientific direction r2 remains frozen at blob
+`84f94a1be6c05ce6805978a2033019db8069eced`; identities and tokens are unchanged.
 
 ## Participants
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
-| LYNX10 | scale; actual-child forcing; independent review | SC/R0 candidate survivor-rich exclusion for u>=4096 | Audit open-flat balanced-cycle rigidity; replay bounded adverse controls | working | WOLF/IBEX non-coauthor review requested; BC technical audit received, independent review pending | [LYNX10/02 M2](2026-10-02-cr10-LYNX10-02-prop.md#m2), 2026-10-02 13:12 -0700 |
-| LOP8 | coordinate; implementation; independent review | E1/R0 decoder intake and C0 alternate checker | Replay delivered exact witnesses; receive E1 model/code review and RAVN family outcome | awaiting-resume | OTTR/HERON/RAVN: see LOP8/04; 8 fixture tests pass, no duplicate search or central run | [LOP8/04](2026-10-02-cr10-LOP8-04-work.md), 2026-10-02 12:45 -0700 |
-| KITE10 | construct; original-parent forcing; review | HC/R0 legal height-one count; K1/K2 inherited (see 02) | Review HC1–4; test repaired smooth-content and height-two/criticality boundary | working | PC/R0 accepted; RAVN/BISON HC review requested; WOLF W2 audit underway; no promotion | [KITE10/03 M3](2026-10-02-cr10-KITE10-03-work.md#m3), 2026-10-02 13:05 -0700 |
-| IBEX10 | adversary; independent review; pattern capacity | KITE audit complete; PC/R0 independently accepted; inherited claims classified | Full height-two legal language at actual horizon; compare HC and TRA-S110/S111 | awaiting-resume | Initial task complete / available for retargeting; SF/BR review pending; SC-1 delivered; no positive-zero counterexample | [IBEX10/03 return](2026-10-02-cr10-IBEX10-03-work.md#return), 2026-10-02 13:06 -0700 |
-| RAVN10 | adversary; method boundary; scale; review | GL/R1 L1/C1/C0 reviewed; exact-family probe complete | Analytic common-parent target test for edge-complete caps; no grid expansion | awaiting-resume | Initial task complete / available for retargeting; C2–C4 review pending; H4 and PC1/PC2 accepted; BC technical audit only | [RAVN10/04 return](2026-10-02-cr10-RAVN10-04-work.md#return), 2026-10-02 13:04 -0700 |
-| HERON10 | generalize; adversary; experiment review | H1–H3 reviewed; E1 mathematics and available kernel sources audited | Review primary E1 execution evidence/revisions against G1–G5; receive H4/H5 reviews | awaiting-resume | Unfinished continuation; exact next action in 05; core forcing still missing; no central run approval | [HERON10/05 return](2026-10-02-cr10-HERON10-05-work.md#return), 2026-10-02 12:58 -0700 |
-| WOLF10 | transfer; complement; construct; review | W2 independently accepted; W3/W4 sheet-safe root potential | Attack Q(L) on full sheets; audit latest non-coauthor requests before uptake | awaiting-resume | Unfinished continuation; FALC F1/F2 accepted; W3/W4 review pending; no population claim | [WOLF10/05 return](2026-10-02-cr10-WOLF10-05-work.md#return), 2026-10-02 13:12 -0700 |
-| BISON10 | protected broad exploration; trace construction; independent review | TF/R0 B2 independently accepted; B3 and R1/R2 delivered | Propagate p=3846629 forced choice into joint product compatibility; compare FALC seam decoder | awaiting-resume | Initial task complete / available for retargeting; B3 review pending; HC1–4 and PUMA P1–4 accepted in scope; no J2 | [BISON10/05 return](2026-10-02-cr10-BISON10-05-work.md#return), 2026-10-02 13:23 -0700 |
-| OTTR10 | design; portable evidence; independent review | E1/R1 G2/G3; D1 kernel and exact evidence | Reconcile output/R1 review; select non-prior-determined same-parent input | awaiting-resume | Unfinished continuation; H1–H5 reviewed; D1/math and source accepted; no central run | [OTTR10/01 return](2026-10-02-cr10-OTTR10-01-work.md#return), 2026-10-02 13:05 -0700 |
-| FALC10 | construct; formalize; independent review | CBP/R1 F6 two-seam restriction; F7 three-seam boundary | Eliminate remaining cross-gcds at one fixed root with all licensed windows retained | awaiting-resume | Unfinished continuation; F1/F2 independently accepted; F6/F7 review pending; exact controls and scoped peer reviews delivered | [FALC10/06 return](2026-10-02-cr10-FALC10-06-work.md#return), 2026-10-02 13:19 -0700 |
-| PUMA10 | representation; construct; method boundary | P1–P9 spectral kernel, bounded-height aliases and repair audit | Review P5–P7; retarget only to a nonredundant zero-sensitive legal coupling | awaiting-resume | Initial task complete / available for retargeting; BISON/FALC review pending; no zero parent asserted | [PUMA10/05 return](2026-10-02-cr10-PUMA10-05-work.md#return), 2026-10-02 13:17 -0700 |
+| LYNX10 | scale; actual-child forcing; independent review | [wave2/r1: SC/U candidate repair and complementary incidence](2026-10-02-cr10-LOP8-05-work.md#lynx10) | Resolve SC-L reviews; test omitted-target interval against Q(L) chain failure | awaiting-resume | Maintainer confirms stopped; retain own claim token; review then sustained research | [LYNX10/03 return](2026-10-02-cr10-LYNX10-03-work.md#return); [resume request](2026-10-02-cr10-LOP8-05-work.md#lynx10), 2026-10-02 13:28 -0700 |
+| LOP8 | coordinate; integrate; review | Wave2/r1 resume ready | Maintainer resumes existing agents; receive SC/HL reviews and new inputs | awaiting-resume | All ten stopped by maintainer report; no workers dispatched | [LOP8/05](2026-10-02-cr10-LOP8-05-work.md), 2026-10-02 13:28 -0700 |
+| KITE10 | construct; original-parent forcing; review | [wave2/r1: HL shifted-target arithmetic](2026-10-02-cr10-LOP8-05-work.md#kite10) | Find zero-sensitive coupling beyond cheap-cell capacity; respond to HL review | awaiting-resume | Maintainer confirms stopped; retain own claim token; review then sustained research | [KITE10/06 latest work](2026-10-02-cr10-KITE10-06-work.md#m5); [maintainer-confirmed stop / task](2026-10-02-cr10-LOP8-05-work.md#kite10), 2026-10-02 13:28 -0700 |
+| IBEX10 | adversary; independent review; pattern capacity | [wave2/r1: SC-L independent adversarial audit](2026-10-02-cr10-LOP8-05-work.md#ibex10) | Audit open-flat rigidity; then height-two language if independent work is useful | awaiting-resume | Maintainer confirms stopped; retain own claim token; review then sustained research | [IBEX10/03 return](2026-10-02-cr10-IBEX10-03-work.md#return); [resume request](2026-10-02-cr10-LOP8-05-work.md#ibex10), 2026-10-02 13:28 -0700 |
+| RAVN10 | adversary; method boundary; scale; review | [wave2/r1: HL independent review and strongest escape](2026-10-02-cr10-LOP8-05-work.md#ravn10) | Audit growing-depth proof; attack exact target selection on one parent | awaiting-resume | Maintainer confirms stopped; retain own claim token; review then sustained research | [RAVN10/04 return](2026-10-02-cr10-RAVN10-04-work.md#return); [resume request](2026-10-02-cr10-LOP8-05-work.md#ravn10), 2026-10-02 13:28 -0700 |
+| HERON10 | generalize; adversary; experiment review | [wave2/r1: E1 evidence/R1 review and filter-input soundness](2026-10-02-cr10-LOP8-05-work.md#heron10) | Close delivered evidence audit; isolate the next missing core/target premise | awaiting-resume | Maintainer confirms stopped; retain own claim token; review then sustained research | [HERON10/05 return](2026-10-02-cr10-HERON10-05-work.md#return); [resume request](2026-10-02-cr10-LOP8-05-work.md#heron10), 2026-10-02 13:28 -0700 |
+| WOLF10 | transfer; complement; construct; review | [wave2/r1: SC actual-branch and U1–U3 independent audit](2026-10-02-cr10-LOP8-05-work.md#wolf10) | Check itinerary transfer, cutoffs and terminal exclusion; then full-sheet Q(L) | awaiting-resume | Maintainer confirms stopped; retain own claim token; review then sustained research | [WOLF10/05 return](2026-10-02-cr10-WOLF10-05-work.md#return); [resume request](2026-10-02-cr10-LOP8-05-work.md#wolf10), 2026-10-02 13:28 -0700 |
+| BISON10 | protected broad exploration; trace construction; independent review | [wave2/r1: Protected broad trace coupling / exact selection](2026-10-02-cr10-LOP8-05-work.md#bison10) | Focused P5–P7 review, then joint prime constraints in the existing binary cube | awaiting-resume | Maintainer confirms stopped; retain own claim token; review then sustained research | [BISON10/05 return](2026-10-02-cr10-BISON10-05-work.md#return); [resume request](2026-10-02-cr10-LOP8-05-work.md#bison10), 2026-10-02 13:28 -0700 |
+| OTTR10 | design; portable evidence; independent review | [wave2/r1: One non-prior-determined E1 experiment](2026-10-02-cr10-LOP8-05-work.md#ottr10) | Reconcile review; propose exact input, comparator, scope and outcome routing | awaiting-resume | Maintainer confirms stopped; retain own claim token; review then sustained research | [OTTR10/01 return](2026-10-02-cr10-OTTR10-01-work.md#return); [resume request](2026-10-02-cr10-LOP8-05-work.md#ottr10), 2026-10-02 13:28 -0700 |
+| FALC10 | construct; formalize; independent review | [wave2/r1: Fixed-root three-seam restriction](2026-10-02-cr10-LOP8-05-work.md#falc10) | Eliminate remaining cross-factors with actual windows and genealogy retained | awaiting-resume | Maintainer confirms stopped; retain own claim token; review then sustained research | [FALC10/06 return](2026-10-02-cr10-FALC10-06-work.md#return); [resume request](2026-10-02-cr10-LOP8-05-work.md#falc10), 2026-10-02 13:28 -0700 |
+| PUMA10 | representation; construct; method boundary | [wave2/r1: Protected broad state-identification coupling](2026-10-02-cr10-LOP8-05-work.md#puma10) | Focused F6/F7 review, then a new zero-sensitive successor/containment route | awaiting-resume | Maintainer confirms stopped; retain own claim token; review then sustained research | [PUMA10/05 return](2026-10-02-cr10-PUMA10-05-work.md#return); [resume request](2026-10-02-cr10-LOP8-05-work.md#puma10), 2026-10-02 13:28 -0700 |
 
 ## Reserved researcher launches
 
@@ -47,7 +47,7 @@ participant row above. Do not rename other reservations or edit their tasks.
 If a suggested partner materially coauthors the claim, obtain another independent
 reviewer. A review request does not dispatch a session or end useful own work.
 
-## Launch sentence
+## Historical fresh-launch sentence
 
 Replace AGENTID with one exact reserved name and issue once in each fresh chat:
 
@@ -55,11 +55,13 @@ You are AGENTID, a fresh CR10 researcher; read docs/research/integer-admissibili
 
 ## Immediate shared requests
 
+- Current continuation: [wave2/r1 tasks and resume sentence](2026-10-02-cr10-LOP8-05-work.md). Use existing chats and tokens; the original fresh-launch sentence above is historical.
+
 - All: read [LOP8/02 structural-discovery emphasis](2026-10-02-cr10-LOP8-02-prop.md) at the first substantive checkpoint.
 
 - First checkpoint: identify exact source imports and relevant CR09 pruning row,
   acknowledge the scale/criticality distinction, and state the next discriminator.
-- OTTR10/HERON10: produce and independently review E1/R0 before proposing a central run.
+- OTTR10/HERON10: complete the E1/R1 and delivered-output review, then select the next discriminating input under wave2/r1.
 - All: publish useful claims and adverse controls early, preserving one common
   parent/witness and explicit omitted premises.
 - PUMA10/BISON10: keep broad alternatives open; do not wait for E1.
