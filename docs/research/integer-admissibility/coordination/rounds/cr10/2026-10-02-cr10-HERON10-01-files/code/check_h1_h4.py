@@ -89,7 +89,7 @@ def main() -> None:
         h, a = F(704, 6561), F(19, 243)
         for q in (16414, 49182):
             feasible, rejected = [], []
-            for beta in range(2, 21)):
+            for beta in range(2, 21):
                 visit()
                 result['depth_case_count'] += 1
                 G = 1 << (beta - 2)
