@@ -4,7 +4,7 @@ Preregistered 2026-10-02 before execution; the creation commit timestamp is the 
 
 ## Exact question and mathematical interpretation
 
-Use only the two completed R1 anchor arrays from [BISON10 R1](../../2026-10-02-cr10-BISON10-01-files/run.md). At each nonroot phase choose either its minus or plus anchor, independently; the common root remains fixed. This defines one finite binary-choice cube inside the fixed legal scaffold, not a search over new rows, roots, windows or trajectory depths.
+Use only the two completed R1 anchor arrays from [BISON10 R1](../2026-10-02-cr10-BISON10-01-files/run.md). At each nonroot phase choose either its minus or plus anchor, independently; the common root remains fixed. This defines one finite binary-choice cube inside the fixed legal scaffold, not a search over new rows, roots, windows or trajectory depths.
 
 For each prime p dividing the common root or its forced successor, put
 
@@ -51,6 +51,21 @@ Outcome routing: an excluding prime supplies an exact finite cube obstruction an
 
 Latest relevant request cutoff: board blob `8afc392d04a0b8cc35f675d370fa25f329f136a7`; FALC10/01 read at `a98fcfb9e10209bdb051626893f8266ef11c00ed`. Its exact connected-block conditioning and open-seam boundary are compatible with this test; no extra prior is silently counted as passed.
 
-## Execution receipt
+## Execution receipt — completed one attempt
 
-Not executed at preregistration. Preserve this record and append outcome separately after the one bounded attempt.
+Preregistration commit `50a8d1136228ab97cda1660911f55f42d0a7e579`; code commit `e6d0a1a6557c44f6074064d630dab2740de87be2`. Remote code blob `2da482732d04d334f339e9bfb4e50886a927b1ad` matched the preregistered local bytes before execution. The exact input hash passed. Both arithmetic controls passed.
+
+One guarded isolated Python process completed with 62404 valuation scalar records, 31202 preliminary bound-check visits, 464681 instrumented divisibility operations and 0.137200472 seconds observed elapsed time. All 15601 phases were processed. No retry, enlargement, extra prime factorization or selection enumeration occurred.
+
+[Exact result](results/r2.json), commit `52099da38a8a6abfdbac51a920842a7afa2a539d`: all seven tested prime intervals contain zero. Therefore this test **does not rule out** exact product equality in the fixed binary-choice cube. It also does not establish any simultaneous exact-product selection. The two pure selections remain unequal-product witnesses from R1.
+
+The checked factorizations are
+
+```math
+171816095=5\cdot11\cdot23\cdot71\cdot1913,\qquad
+257724143=67\cdot3846629.
+```
+
+For the prime 3846629 the total interval is `[0,1]`, the all-minus total is 1, the all-plus total is 0, and exactly one phase has differing choice contributions. Consequently any exact-product mixture from this cube must take the plus option at that particular phase. This is an exact finite necessary choice, not a full-J2 or incidence theorem. The compact output does not identify that phase's index; it must be located explicitly in a newly scoped continuation rather than invented.
+
+The next useful discriminator is joint valuation compatibility after propagating this forced choice, while keeping cross-window collisions and all untested primes separate. A larger row or another uncoupled interval scan is not the prescribed continuation. Corrected the historical R1 navigation link in this receipt; no scientific preregistration parameter was changed.
