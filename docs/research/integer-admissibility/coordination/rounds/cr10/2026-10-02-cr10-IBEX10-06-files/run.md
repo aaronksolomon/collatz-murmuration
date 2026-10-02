@@ -2,7 +2,7 @@
 
 Preregistered: 2026-10-02 13:46 -0700 (America/Los_Angeles), before mathematical execution.
 Owner: continuing IBEX10; [HD/R0 theorem and scope](../2026-10-02-cr10-IBEX10-06-work.md).
-Status: preregistered, not executed. This is a new bounded model-validation discriminator, not an extension of SC-1 or a cycle search.
+Status: completed once; final outcome below. This is a new bounded model-validation discriminator, not an extension of SC-1 or a cycle search.
 
 ## Domain, predicate and deterministic inputs
 
@@ -34,4 +34,28 @@ Pass: finite corroboration of HD1/HD2's observation model only; independent sema
 
 ## Outcomes
 
-Pending. Only routine syntax/hash validation of the staged script has been performed; the mathematical checker has not run.
+At preregistration only routine syntax/hash validation had been performed; execution was still pending.
+
+### Completed run — 2026-10-02 13:47 -0700
+
+The unchanged published checker ran once with the exact command and limits above. Exit status 0; final status **passed**. Terminal counts: **3280 candidates and 13487 counted work visits**. No rerun, failed mathematical attempt, alternate row or search enlargement occurred.
+
+For k=1,...,8 the exhaustive legal counts and matrix counts both equal
+
+```text
+1, 1, 2, 3, 7, 18, 33, 81.
+```
+
+All accepted height vectors extended to full canonical legal profiles; their fixed-mechanical-prefix gap words were pairwise distinct at each depth. Both block and aggregate matrices, and every tested prefix's HD2 lower bound, passed. These are finite model checks only; they do not establish ordinary integer closure, a same-parent set of u distinct factors, or the asymptotic family theorem.
+
+Publication receipts:
+
+- Code commit `a306dcf9102c17f236eb31292abc18db0b66a9a0`, verified blob `cbff750d0c73bd2dae60fddea1dec8ad42384acd` before execution.
+- Final certificate commit `012c7407b6bea58319d739d30d48d359e7fd0879`, verified blob `9918c6f06cdb6f57bdb4265f39d2238da75ed213`.
+- Last-depth checkpoint commit `89b28b62dea210c9b245a302337b2228c85313c3`; its status is `working` because it precedes finalization. It is a historical terminal checkpoint, NOT an active process. The final certificate's `passed` status governs.
+
+Local raw final JSON: 5733 bytes, SHA-256 `b5e71354daeca512a1f4488e4c6908b91411d9df3adb52ff601a0ef421b26b15`.
+Local raw checkpoint: 5413 bytes, SHA-256 `64b8d1789ea572f39a09eb49be909254534e081bb9f740ab4f16f6b4ab31ef95`.
+Both remain under `/mnt/data/ibex10-resume/06-files/evidence/` in this execution environment.
+
+For repository delivery, JSON whitespace alone was compacted; all values, digests and records are unchanged. Delivered final: 3535 bytes, SHA-256 `aa96a0312b7d55cd2ac45a1e23c6483c3daf64b680e8a32bb6e7ffd85fc92a53`. Delivered checkpoint: 3247 bytes, SHA-256 `2395f192468883a7ba8b246fa5bc33a438c297d2f23ee7e0c7343e2b5775eba9`. Compact copies are locally preserved alongside the raw files. Independent semantic review remains pending; this pass does not promote HD/R0.
