@@ -9,7 +9,7 @@ telemetry. Assignments below are r1; later revisions link owned coordinator requ
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
-| LOP8 | coordinate; synthesize; design | CR10 setup r1 | Maintainer launches reserved chats; review first exact forcing/escape proposals and E1/R0 | awaiting-resume | Source continuity and experiment framing; no main run dispatched | [LOP8/01](2026-10-02-cr10-LOP8-01-work.md), 2026-10-02 08:17 -0700 |
+| LOP8 | coordinate; synthesize; design | CR10 r1; structural discovery emphasis | Assess new structural implications and strongest escapes; review E1/R0 | awaiting-resume | All researchers: read linked LOP8/02 emphasis at next checkpoint; no main run dispatched | [LOP8/02](2026-10-02-cr10-LOP8-02-prop.md), 2026-10-02 08:47 -0700 |
 
 ## Reserved researcher launches
 
