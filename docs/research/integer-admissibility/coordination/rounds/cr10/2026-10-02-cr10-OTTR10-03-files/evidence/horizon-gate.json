@@ -1,0 +1,20 @@
+{
+  "Vmax": "328093370627143159892",
+  "code_sha256": "1476003acc859259198c68951a4176e677bbc1e22392085ed79fd009c5f41adf",
+  "denominator": "1261475310744950487",
+  "entry_cap": 867,
+  "h0": 12,
+  "hcrit": 13,
+  "k0": 8,
+  "n": 65,
+  "old_max_num": "4993826251851225424376",
+  "orbit_steps": 0,
+  "row_checks": 1,
+  "schema": "OTTR10-DE-horizon-gate-v1",
+  "scope": "all legal children of supplied parent and declared bounded integer entrances; not absence of downward paths",
+  "source_sha256": "17eba5c70b79305e897e3c35cab36757cfdd3756612eb101e8a720d8499fba0f",
+  "strict_gap": "173176620960091770376",
+  "threshold_num": "5167002872811317194752",
+  "u": 41,
+  "verdict": "prior_dominated_horizon_comparison"
+}
