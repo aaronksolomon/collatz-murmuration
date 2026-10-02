@@ -68,3 +68,36 @@ preregistration.
 ## Outcomes
 
 Pending execution and append-only outcome receipt.
+
+### Completed arithmetic receipt — 2026-10-02 12:40 -0700
+
+Preregistration was published at `6066884b95a76ccbc72677930945d3bfeb4209c3`.
+A publication-only extra parenthesis in the initial code commit was repaired
+before any research execution. Executed code commit:
+`d600d8dae0fc083cb3ecfc5a3ebec82db2ff8a25`, blob
+`7df065de493674223cad95bc1077e097298f5b39`. The local Git blob hash matched
+this remote blob and syntax was checked before execution. No predicate or
+numeric limit changed in that transcription repair.
+
+One run completed successfully: 128 subsets, 38 depth cases, 166 visited;
+200-candidate cap not reached; 256 MiB address-space limit applied. Measured
+script elapsed time was 0.002913 seconds. All fixed arithmetic assertions passed.
+Output was published at `1d8b05c94eb84410815b867b0cfebfa75fabfd67` in
+[outcomes/check.json](outcomes/check.json). Code SHA-256:
+`28221683fa5c514e1a99bec35fe60309f50e32cfb083d1f7fd161909ee61a01f`.
+
+The normalized low-subset map has 128 distinct residues modulo 128 and recovers
+all four specified pins. The full-prior continuous interval is empty for q=16414
+at every tested beta, consistent with the separate all-depth dyadic proof.
+For q=49182, beta=14 is the only admitted depth in the finite beta panel and its
+interval is
+
+```math
+\frac{995347}{10956141}\le\delta<\frac{2048}{22543}.
+```
+
+This certifies only a nonempty continuous arithmetic interval. No integer row,
+common legal parent, actual survivor population, positive-zero witness, or
+independent semantic proof review was produced by the run. No next run is
+scheduled or implied. The next discriminator is the E1 object/omission audit,
+not enlargement of this finite panel.
