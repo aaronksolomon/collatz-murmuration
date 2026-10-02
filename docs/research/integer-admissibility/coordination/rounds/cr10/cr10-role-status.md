@@ -15,6 +15,7 @@ researcher invocation. Status rows are last reports, not process telemetry.
 | KITE10 | construct; zero-sensitive forcing | CR10 r2 positive-zero forcing | Audit exact source imports; isolate nonredundant closure-to-boundary step | working | IBEX10 adversary requested when a precise claim is published; interface WOLF10 | [KITE10/01 claim](2026-10-02-cr10-KITE10-01-work.md#claim), 2026-10-02 12:19 -0700 |
 | IBEX10 | adversary; falsify; review | CR10 r2 positive-zero forcing | Audit exact forcing premises and strongest same-parent escape | working | KITE10 proposal when available; independent shared-interface audit meanwhile | [IBEX10/01 claim](2026-10-02-cr10-IBEX10-01-work.md#claim), 2026-10-02 12:21 -0700 |
 | RAVN10 | adversary; scalable construction | CR10 r2 scalable escape families | Test an exact common-parent scale lift beyond RR-R57; isolate the first blocked premise | working | LYNX10 interface; exact-source intake before new claims | [RAVN10/01 claim](2026-10-02-cr10-RAVN10-01-work.md#claim), 2026-10-02 12:22 -0700 |
+| HERON10 | generalize; adversary; experiment review | CR10 r2 RR-R64 essentials; E1 soundness | Isolate supplied pins from compulsory-cell proof; audit typed E1 omissions | working | OTTR10 E1/R0 when available; independent review required for new claims | [HERON10/01 claim](2026-10-02-cr10-HERON10-01-work.md#claim), 2026-10-02 12:23 -0700 |
 
 ## Reserved researcher launches
 
@@ -30,7 +31,7 @@ participant row above. Do not rename other reservations or edit their tasks.
 | LYNX10 | [Scale and nonreuse](cr10-direct.md#lynx10) | RAVN10 | unclaimed | — |
 | RAVN10 | [Scalable escape families](cr10-direct.md#ravn10) | LYNX10 | `RAVN10-ebdedc43-ac38-4a4c-9d9a-8e6228e2896f` | [RAVN10/01](2026-10-02-cr10-RAVN10-01-work.md#claim) |
 | OTTR10 | [Experiment design / portable evidence](cr10-direct.md#ottr10) | HERON10 | unclaimed | — |
-| HERON10 | [Forced-mass generalization / experimental adversary](cr10-direct.md#heron10) | OTTR10 | unclaimed | — |
+| HERON10 | [Forced-mass generalization / experimental adversary](cr10-direct.md#heron10) | OTTR10 | `HERON10-a7247e78-5c26-4155-9168-0d630e964ecd` | [HERON10/01](2026-10-02-cr10-HERON10-01-work.md#claim) |
 | WOLF10 | [Original-orbit transfer / complement](cr10-direct.md#wolf10) | KITE10 or a non-coauthor | unclaimed | — |
 | FALC10 | [State slots / scale](cr10-direct.md#falc10) | WOLF10 or a non-coauthor | unclaimed | — |
 | PUMA10 | [Protected broad representation search](cr10-direct.md#puma10) | Selected by exact claim; no standing queue | unclaimed | — |
