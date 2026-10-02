@@ -2,7 +2,7 @@
 
 Preregistered 2026-10-02 13:46 -0700 (America/Los_Angeles; runtime clock checked).
 Owner: continuing PUMA10. Authority: maintainer's CR10 resume and the standing connected-agent portable tier. This is not a central experiment or external job.
-Status: **registered, not executed**. This record is published before execution.
+Status: **completed once; receipt below**. The original registration was published before execution.
 Theory objects: [P10–P12 / OD-R0](../2026-10-02-cr10-PUMA10-08-work.md), source commit `ed4f86fb184dfbc8be5ab01ae124118b6e4b83b8`; [P13](../2026-10-02-cr10-PUMA10-09-work.md), source commit `2a7b4d7ebd931e1d3b2886ab0c6f99af76ce2cb0`.
 
 ## Domain, predicates and deterministic inputs
@@ -42,3 +42,34 @@ The source will be published before executing its identical local copy. Record c
 ## Outcome routing
 
 Any discrepancy in the decoder, incoming equivalence, cancellation or threshold pauses the affected claim and publishes the smallest fixed witness. Exact replay success supports the algebra only; it does not establish external novelty, uniform full-prior rejection or a cycle. A residual-integrality false positive preserves the missing modulus and supports P12's boundary. After this run pursue an analytic residual question or relevant peer correction, not more roots or a larger census.
+
+<a id="completed"></a>
+## Completed receipt — 2026-10-02 13:54 -0700
+
+Publication/execution order: registration commit `26ac104a3eab2a8f3373b619dc7fc92e91c10288`; source commit `709b7bda04e66fdf14f8c211198934952c01de59`; one local execution began **13:49:25 -0700** and returned **13:49:26 -0700**; complete evidence published at `fd5a7dc40af309789ce7795920740808706a761f`. The executed local source was checked against Git blob `f53332556a7bbd9b56f6addb21d6652a2896ddbb` before execution. Remote output blob `87b8ccfbb656d3615196768ef5e4867fa970c32d` was read back and matches the published local compact bytes.
+
+**Outcome:** all registered fixed roots, both primary scaffolds, the one explicitly auxiliary closure calibration and the auxiliary complementary-divisor cases exhausted. No assertion failed, no N-cap case was skipped, no resource limit was reached and no panel was enlarged. Actual process CPU was 0.007378895 seconds. This was author execution, not independent mathematical review.
+
+| Counter | Actual total and scope |
+|---|---|
+| Aggregate visited records | 8288 of the 25000 registered ceiling |
+| Root cases | 27: 26 primary plus one out-of-strip repeated-trivial-cycle calibration |
+| Failed actual-first-block baselines | 6; recorded separately, not credited as new rejection |
+| Trial-divisor iterations | 6991 |
+| Decoded divisor candidates | 281 |
+| Integral endpoint pairs | 16: 15 primary and one auxiliary |
+| Incoming-label comparisons | 62 candidate/depth comparisons |
+| Incoming passes | 10 candidate/depth records, including 8 nonclosed records; not ten distinct witnesses |
+| First congruence alone false positives | 4; the P12 required-residual control is among them |
+| P13 antecedent met in primary domain | **0**; no claimed empirical primary-domain confirmation of the closing theorem |
+| P13 antecedent met in auxiliary calibration | 1; out of the coprime strip and noninjective, not a full-prior witness |
+| Complementary-factor comparisons | 927; 121 threshold firings and 126 nontrivial below-threshold aliases |
+
+The existing FALC root-11,d-65 control replays exactly, with endpoints (247,371,371,209), incoming depths one/two and failure at three/four, and first-moment defect -36. Its known CBR/stronger-prior failures remain. The P12 root-7,d-25 control decodes a genuine second block 139 -> 209 -> 157 but third-block endpoints 1727/5 and 973/5, so the missing integrality condition is essential. The small maximum-minus-one counterexample concerns only the complementary-factor lemma, not every OD/R0 hypothesis.
+
+Source SHA-256: `183d6550875cf38523d6d7459f9f28b78b4dbf912138e92aa4e1aa87eaa1a91f` (12155 bytes).
+Original generated, pretty-printed output SHA-256: `e12944a35796786c11125508c21750514587bdd2a5c215ee41e2e38741af7407` (21206 bytes).
+Published **losslessly whitespace-compacted** JSON SHA-256: `0849c0c4bcfae5b9c2316e21242d1275ed55903c962cd4220cc97e7d8ae34165` (12018 bytes).
+The two parsed output objects were checked equal locally; compaction changes no field or numeric value. Replay timing/environment fields are run-specific; compare mathematical records/counters rather than expecting new execution bytes to match an old CPU timestamp.
+
+The bounded question is complete. No more execution is running or authorized by this receipt. P10–P13 remain proof candidates pending a non-coauthor review; the exact replay neither supplies the missing connected carrier nor upgrades any control to a full-prior cycle witness.
