@@ -1,7 +1,7 @@
 # FALC10-FIXROOT-1 — bounded exact replay preregistration
 
 Owner: FALC10/07, continuing token `FALC10-54d00820-15c4-4683-a855-098b3e5315e7`.
-Date: 2026-10-02. Status: **preregistered; not executed**.
+Date: 2026-10-02. Current status: **completed once; all assertions passed**. The original preregistration and subsequent execution receipt are preserved below.
 Theory: [F8](results/fixed-root-elimination.md), first commit `fbb893a1d32a5c821520aa04022ff4aee384e6c5`; [F9](results/genealogy-isometry.md), first commit `2f8308be301c252d6ddbb533716cdcfde4fed77c`.
 
 ## Question, exact inputs and omitted premises
@@ -39,3 +39,28 @@ Publish the identical executed code and compact report `results/fixed_root_repor
 ## Outcome routing
 
 An equality/formula failure blocks only the affected F8/F9 claim and is exported with its exact tuple. Agreement validates this bounded implementation, not the general proof or independent review. Root-only versus all-phase separation confirms only the declared toy algebraic distinction. A rejected CBR/basin control is retained as a prior rejection, not credited as a new exclusion. If both complete decoders agree and the ordinary cylinder absorbs the proposed extra congruence, the next action is a precise method-boundary/prior comparison or a new zero-sensitive packet/window connector, not enlarging the finite panel.
+
+## Completed execution and publication receipt
+
+Execution occurred once at 2026-10-02 13:48:47 -0700, after preregistration commit `b3fb422d648b93000c5b54f60d4f17b34f929663` and code commit `3c6e301117f5ef62de1ab811a8f22c4445c88f84`. Python 3.13.5; one process; elapsed 0.0022621569999046187 seconds. No assertion failed, no retry changed inputs, and no limit was reached. Stop reason: **all preregistered finite fixtures exhausted**.
+
+| Counted object | Evaluated |
+|---|---:|
+| F8 factor allocations | 40 |
+| Independent rectangular divisors | 216 |
+| Exact assignment/depth genealogy checks | 44 |
+| Unit-residue map checks | 240 |
+| Modulo-27 unit-pair isometry checks | 459 |
+| Rejected root/branch fixture | 1 |
+| **Total** | **1,000** |
+
+The complete decoders agree on 8, 2 and 1 admitted actual-branch, three-free, source/image-injective exact-product tuples for fixtures A, B and C respectively. Applying the same genealogy/window predicates to these identical tuple sets also agrees. All three known controls are recovered. Fixture C retains the announced root-only/all-phase distinction at depth two. Each unit map has 2, 6, 18 and 54 distinct images at depths 1--4. The proposed root-3 K<=0 fixture fails its actual first-block gap word, and is recorded only as a branch rejection.
+
+Every admitted A/B tuple fails the specified canonical same-root CBR ceiling. C has a noncanonical marked entrance and no canonical-window claim. Every tuple fails the adopted 2^71 basin. Thus this run supplies **zero new full-prior exclusions or full-prior survivors**. It checks formulas and scoped distinctions; the analytic absorption result, not successful tiny controls, is the scientific consequence being pursued under wave2/r1.
+
+Delivered [executed code](code/fixed_root_check.py), Git blob `db66212a2bef6c40fe317b0260e46402bb06d3c9`, SHA-256 `abacf955e61c50748b65f41e8445ce3f5565b33ddf2b2a1a40aad1f46ec98416`.
+Delivered [complete compact output](results/fixed_root_report.json), commit `6bed261ba01bbb68572c820a27ba4716a5336b78`, Git blob `0690c84ea87e585a9be7259644a34f43bd96908b`, SHA-256 `0b3a7377940e51cf1026c70a11bd9b20fba77320046c313ce426dd1df4f4b394`.
+
+The executed raw pretty JSON is `/mnt/data/falc10-resume/fixed_root_report.json`, SHA-256 `34bd2ba051b8cf956e9dcd22b2357866225369956f967051848cc4ef1b195572`. Publication used whitespace-only compact JSON serialization; parsed equality with the raw output was verified. This formatting step was not a second research run. The local code and compact report Git blobs were matched to the remote metadata again at 13:56 -0700. The code was not altered after execution. Replay elapsed time will naturally vary; the exact mathematical fixtures and outcomes are deterministic.
+
+No process remains running or queued. A later experiment needs a new preregistration, not an enlarged continuation of this finished fixture set.
