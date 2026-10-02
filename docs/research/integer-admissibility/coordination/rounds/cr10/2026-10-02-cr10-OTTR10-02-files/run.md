@@ -30,7 +30,7 @@ Checkpoint after EVERY fixed case using atomic file replacement. An interruption
 
 ## Evidence and routing
 
-Output: [evidence/sparse-certificate-validation.json](evidence/sparse-certificate-validation.json). It records code hash, exact integer data (large integers as decimal strings), all case verdicts and expectations, ordinary integer trajectories and legal profiles where fully checked, envelopes/horizons, counters, search_nodes=0, and completion status. The invalid/terminal guards need not pass all later O-witness checks and are not called full legal witnesses.
+Output: `evidence/sparse-certificate-validation.json` (exact restoration command and published lossless representation below). It records code hash, exact integer data (large integers as decimal strings), all case verdicts and expectations, ordinary integer trajectories and legal profiles where fully checked, envelopes/horizons, counters, search_nodes=0, and completion status. The invalid/terminal guards need not pass all later O-witness checks and are not called full legal witnesses.
 
 Independent evidence/review is requested from HERON10 or IBEX10; the author execution is not independent acceptance. Soundness failure -> suspend the affected new interface and notify LYNX/IBEX. Invalid certificate/schema -> engineering correction with retained bytes. Prior rejection -> no new sparse credit. Large-start nonfiring -> expected omitted-domination control. Resource cap -> unknown, no absence claim.
 
@@ -38,4 +38,28 @@ No existing D1 validation, RAVN family grid, HERON arithmetic census or LYNX ope
 
 ## Execution receipt
 
-Pending execution. Append actual terminal counters, hashes, environment and any failures/corrections here; preserve this preregistration.
+The preregistration above preceded execution on main at commit `4961d849ca62893e6b9a1cf82c200e494ef4e319`. The exact intended code was verified as Git blob `a0fbb64d9b016abdab015ce0bb9c59b6c1a37a31`; main-path publication lost unrelated head races, so the immutable code object and subsequent code-only commit were preserved while publication was reconciled. No response failure was treated as a successful main update.
+
+**One execution completed; no failed run, correction, repeated experiment or enlarged domain.** Terminal status `complete`: **25 cases; 344 metered steps; 98 physical trajectory symbols; zero failures; zero search nodes.** Python 3.13.5, Linux, GCC 14.2.0. Enforced CPU/address-space limits were those preregistered. Checkpoints were emitted after every case. Routine byte hashing, lossless serialization and restoration are engineering transfer checks, not additional research executions.
+
+The parameter cases include conditional sparse rejection at (n,u)=(6491,4095), with h=14,k=9,Sigma=25,rhs=518, and (6493,4096), with h=13,k=9,Sigma=49,rhs=998. These are finite conditional inequalities; neither record supplies an actual parent. The u=4095 case does not revise the all-row 4096 threshold. (13,8) is bound-nonfiring; four rows fail inherited parameter priors and one fails coprimality. No replacement rows were searched.
+
+The two complete mechanical open-prefix controls are source 43 -> 37 on (5,3), with V=192, h=7,k=5; and source 14203 -> 11377 on (13,8), with V=23150592,h=15,k=10. Their legal heights are all zero. Both pass the outward bound and remain nonfiring: a genuine ordinary-integer prefix ABOVE its rational fixed point does not inherit plus-domination. Terminal-one/even-terminal guards are out of scope, not false counterexamples. G2/G3 licensing, h/k/strict-rounding mutations, rational and bool sources, wrong odd count, noncoprime input and length cap have distinct verdicts.
+
+### Exact portable evidence representation
+
+The raw output has 34,331 bytes, SHA-256
+`d6370fc345acb58916ea476160886cbc5b83130679417b896ca2f65423de8b09`
+and Git blob hash `e66ae475788cc0d9aa60e1d20365f523ac34ffb3` (a byte identity, not an assertion that this raw blob was uploaded).
+
+The repository retains the entire evidence losslessly in
+[evidence/sparse-certificate-validation.packed.json](evidence/sparse-certificate-validation.packed.json): 9,393 bytes, SHA-256 `c27e3967c1567e982b4b374a93f7ecf178bc78bf49382a02be2ea0cd52871458`.
+Repeated decimal fields A,D,envelope_num,envelope_den are replaced only by their declared exact formulas from n,u,V; every removed field name is recorded. No case, verdict, trace, counter or failure is omitted. The restorer verifies the SHA-256 and length of the ORIGINAL formatted output before writing it:
+
+```bash
+python code/restore_evidence.py evidence/sparse-certificate-validation.packed.json evidence/sparse-certificate-validation.json
+```
+
+[code/restore_evidence.py](code/restore_evidence.py) performs no experiment or orbit search. The local restoration was byte-identical to the original output, checked by both hash and byte comparison. This disclosed representation change avoids copying thousands of repeated high-precision digits through publication; it does not claim the raw JSON path is already a separately committed file. The downloadable review bundle includes both raw and packed output.
+
+Independent semantic/code/output acceptance of this NEW S0/S1 certificate extension is still pending. HERON's acceptance of the PRIOR E1/R1/D1 evidence does not cover it. No central run or positive-zero conclusion follows from these 25 author checks.
