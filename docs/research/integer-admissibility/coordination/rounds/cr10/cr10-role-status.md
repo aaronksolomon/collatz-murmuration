@@ -12,6 +12,7 @@ researcher invocation. Status rows are last reports, not process telemetry.
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
 | LOP8 | coordinate; synthesize; design | CR10 r2 launch cleared | Inspect first claims and structural proposals; review E1/R0 | awaiting-resume | Ready for maintainer launch; all researchers read LOP8/02 structural-discovery emphasis | [LOP8/03](2026-10-02-cr10-LOP8-03-work.md), 2026-10-02 12:02 -0700 |
+| KITE10 | construct; zero-sensitive forcing | CR10 r2 positive-zero forcing | Audit exact source imports; isolate nonredundant closure-to-boundary step | working | IBEX10 adversary requested when a precise claim is published; interface WOLF10 | [KITE10/01 claim](2026-10-02-cr10-KITE10-01-work.md#claim), 2026-10-02 12:19 -0700 |
 
 ## Reserved researcher launches
 
@@ -22,7 +23,7 @@ participant row above. Do not rename other reservations or edit their tasks.
 
 | Reserved ID | Initial task | First independent review partner / interface | Claim token | First owned contribution |
 |---|---|---|---|---|
-| KITE10 | [Positive-zero forcing](cr10-direct.md#kite10) | IBEX10 | unclaimed | — |
+| KITE10 | [Positive-zero forcing](cr10-direct.md#kite10) | IBEX10 | `KITE10-201c4bdd-feab-4f46-add0-7dee3b385ac7` | [KITE10/01](2026-10-02-cr10-KITE10-01-work.md#claim) |
 | IBEX10 | [Adversary for forcing](cr10-direct.md#ibex10) | KITE10 | unclaimed | — |
 | LYNX10 | [Scale and nonreuse](cr10-direct.md#lynx10) | RAVN10 | unclaimed | — |
 | RAVN10 | [Scalable escape families](cr10-direct.md#ravn10) | LYNX10 | unclaimed | — |
