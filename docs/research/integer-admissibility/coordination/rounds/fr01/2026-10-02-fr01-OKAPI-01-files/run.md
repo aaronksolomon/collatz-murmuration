@@ -116,3 +116,42 @@ No other denominator was evaluated in this run. The (d=32) predicate proves the 
   memory below 64 MiB; runtime ceiling 5 seconds.
 - **Evidence:** exact (Z_q^{(4)}), implied integer rise floor, Boolean
   predicate, operand bit lengths and signed gap bit length.
+
+## Run 3 outcome
+
+All three fixed preregistered cases completed within the declared DP and
+integer-arithmetic bounds.
+
+```text
+q=50
+Zq4=8200936615665533355232757383565994696541748178697036635638315381447044958396760650170505545055266038729221301177407620803849186150526420
+rise_floor_candidate=67416654
+predicate=True
+lhs_bits=23029
+rhs_bits=22942
+gap_sign=1
+gap_bits=23029
+
+q=46
+Zq4=10370655004826916440302514114340444512272456219032344059852718482224376604845239408469045753013307720064211137780982240977831304194900
+rise_floor_candidate=73278971
+predicate=True
+lhs_bits=20674
+rhs_bits=20664
+gap_sign=1
+gap_bits=20674
+
+q=45
+Zq4=1785888014132358450905953238538492086096251491535208797748857032568724378699301859915456457556085871431459647404432861230848980229545
+rise_floor_candidate=74907393
+predicate=False
+lhs_bits=20091
+rhs_bits=20100
+gap_sign=-1
+gap_bits=20100
+```
+
+Thus the fixed (q=46) case proves the review-pending rise floor
+(operatorname{rise}(L)ge73{,}278{,}971). The adjacent (q=45) failure
+is retained as the exact boundary of this preregistered panel; it is not
+evidence for a zero and no intermediate/adaptive denominator was searched.
