@@ -1,0 +1,17 @@
+{
+  "binary_exclusions": 665,
+  "code_sha256": "97963b4dc126765ef1697994b93997cae2637fbe4ed560eaaee077d73dbdee47",
+  "controls_passed": true,
+  "exhaustive": false,
+  "input_candidates": 666,
+  "nodes": 2377,
+  "operations": 10001531,
+  "prime_equations": 350,
+  "reason": "work cap",
+  "run": "NI-1",
+  "seconds": 1.3410582000000204,
+  "source_ceiling": 2000,
+  "stage": "exact-boolean-search",
+  "status": "capped",
+  "visits": 3043
+}
