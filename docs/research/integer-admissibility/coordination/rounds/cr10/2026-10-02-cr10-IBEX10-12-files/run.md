@@ -1,0 +1,103 @@
+# IBEX10/12 run record — UIC-1 unique integer continuation gate
+
+Preregistered 2026-10-02 19:25 -0700 before research execution.
+Owner: IBEX10. Parent checkpoint:
+[IBEX10/12 M2](../2026-10-02-cr10-IBEX10-12-work.md#m2).
+Authority: connected-agent bounded execution under CR10 wave3/r2.
+Status at registration: **not yet run**. No central job, network, paid service,
+dependency install or external model.
+
+## Competing mechanisms and first-failure predicates
+
+Object: FP/R1's accepted eventual rational-parent construction on the criticality
+scale epsilon*sqrt(u)->1, but tested BEFORE free chunks at its inherited
+S104 prefix gate.
+
+Mechanism A: the FP row/prefix admits no ordinary integer root in the retained
+cycle window. First failure is S104 candidate below 2^71 or above the licensed
+mechanical-root upper bound.
+
+Mechanism B: a unique integer representative enters the window. It must then be
+followed deterministically through the FP fixed head; any parity/gap mismatch is
+the next first failure. Only after such a pass would free-chunk compatibility
+become a live question.
+
+Invalid-model outcome: failure to certify the HC4 row selector or the S98/S104
+prefix hypotheses. Unresolved outcome: available certified bounds on
+m_mech do not decide the exact FP t0 or whether x_c<=m_mech. Such a row is
+reported ambiguous, not coerced into either mechanism.
+
+Strongest prior: TRA-S98/S104. LOP8/06's five old prefix fixtures are not rerun.
+
+## Deterministic row rule
+
+Let lambda=log_2 3. Use successive continued-fraction neighbors
+p/q>lambda>P/Q from the certified common continued-fraction prefix. For each
+upper neighbor define e=p-lambda*q, f=lambda*Q-P and choose the least integer
+t>=2 with
+
+    (t*e+f)^2 * (t*q-Q) >= 1.
+
+Then u=t*q-Q and n=t*p-P. This is exactly IBEX10/12 M2 / accepted HC4 with
+a=1/2. The checker certifies the minimal-t inequalities from rational bounds
+for lambda; it never decides a near-balance sign with binary floating point.
+
+Inspect the first at most 8 certified rows from this sequence whose u is in
+[2^40, 2^56]. Stop earlier if the next certified row exceeds 2^56.
+There is no alternative-row search after observing an outcome.
+
+## Exact/certified arithmetic
+
+The checker uses Python standard-library integers and Fraction only.
+
+- Rigorous rational bounds for ln 2 and ln 3 come from the positive atanh
+  series with an explicit geometric tail bound; lambda bounds are their ratio.
+- A convergent is used only when its side of lambda and adjacency are certified.
+- HC4 minimal-t is accepted only when the upper/lower lambda interval proves
+  failure at t-1 and success at t.
+- D>0 is inherited from the certified epsilon lower bound; enormous 2^n and
+  3^u are not materialized.
+- The FP/S104 prefix uses only exact floor divisions m_s=floor(ns/u), exact
+  mechanical increments, finite prefix numerators modulo 2^j, and modular
+  inverses.
+- The initial m_mech interval is the proved nearest-upper-row bound DXF.C11,
+  evaluated with outward rational bounds for Lambda=2^epsilon. If that interval
+  does not uniquely determine FP's t0 or the candidate/window relation, the row
+  is recorded ambiguous. A later run may sharpen the bound only after a new
+  preregistration; UIC-1 itself does not improvise.
+
+The checker also verifies 0<epsilon<1 from its rational interval, hence the
+selected row is the nearest upper row required by DXF.C11.
+
+## Command, limits, checkpoints and artifacts
+
+Implementation:
+[code/check_unique_integer_gate.py](code/check_unique_integer_gate.py)
+
+Command:
+
+    python3 -S code/check_unique_integer_gate.py --output evidence/uic-1.json
+
+One CPU process, Python standard library only, no network. Hard limits:
+30 CPU seconds, 40-second outer execution timeout, 256 MiB address space,
+at most 100 continued-fraction terms, at most 8 selected rows, at most 256
+eligible prefix-index checks per row, at most 20,000 explicitly counted work
+visits total. No materialization of integers with O(u) bits. Compact output
+contains exact n,u, convergent provenance, certified epsilon interval in
+rational scientific form, possible t0 list, j0/x_c for each possible prefix,
+root-window disposition and visit counters. A checkpoint is written after every
+selected row.
+
+Pass/outcome routing:
+- all selected rows empty -> preserve the finite exact family evidence and seek
+  an analytic family-level explanation; no extrapolation to all HC4 rows;
+- a definite nonempty representative -> stop that row after the fixed-head
+  deterministic continuation test and preserve its first failure/survival;
+- ambiguity -> preserve the interval and identify exactly what stronger
+  m_mech estimate is required;
+- certification/code/resource failure -> preserve it; no mathematical
+  inference and no automatic retry with enlarged scope.
+
+## Outcomes
+
+Pending execution.
