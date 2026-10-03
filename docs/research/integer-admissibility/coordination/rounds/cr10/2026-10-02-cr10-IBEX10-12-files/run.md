@@ -161,3 +161,64 @@ free chunk. Thus every possible t0 is rejected, without sharpening m_mech.
 No full-D zero, integer cycle, free-chunk witness or family-level eventual
 emptiness is inferred. The third-row conclusion is a finite exact first-failure
 classification for the specified FP prefix construction.
+
+
+## UIC-2 — fixed-shift safe-prefix test (preregistered before execution)
+
+Object revision: [IBEX10/12 M4](../2026-10-02-cr10-IBEX10-12-work.md#m4),
+FP/R2 candidate. This run does not expand UIC-1's row panel. It freezes the
+single first basin-scale UIC-1 row
+
+    (n,u)=(3550956192638534,2240403915564471)
+
+and tests only FP/R2's bounded first-support freedom.
+
+### Mechanisms and exact outcomes
+
+Using the same rigorous lambda and nearest-upper m_mech bounds as UIC-1, let
+t^up be the first eligible rise site a_(t-1)=1 with
+2^(floor(nt/u)-1)>M_hi. Test t^up and the next seven eligible rise sites.
+
+For each prefix, in this order:
+
+1. verify the certified safe support inequality 2^j>M_hi>M;
+2. compute the sole S104 candidate x_c;
+3. test retained basin/root bounds;
+4. compute Y_c=(3^t*x_c+rho(P))/2^j and require it odd (UIC-L1);
+5. only if a candidate is definitely in the coarse root window, prime to three
+   and has odd Y_c, follow that SAME integer through the complete fixed
+   height-four FP marker head and stop at its first gap mismatch.
+
+A prefix is **certified failed** if it is definitely outside the root window or
+fails UIC-L1/fixed-head continuation. A prefix is **live** only if it is
+definitely inside and passes the fixed head. A candidate whose membership in
+the root window is ambiguous but whose lift/head passes is **unresolved**.
+An ambiguous candidate whose compulsory lift already fails is still rejected:
+whether or not it lies in the window, it cannot realize that FP prefix.
+
+This distinguishes a rigid-prefix failure from a bounded-prefix-family failure.
+No free chunks, factor census, neutral-filter enumeration or alternative row
+is searched.
+
+### Implementation and limits
+
+Code:
+[code/check_shifted_prefixes.py](code/check_shifted_prefixes.py)
+
+Command:
+
+    python3 -S code/check_shifted_prefixes.py --output evidence/uic-2.json
+
+One CPU, standard library only, no network/dependencies. 20 CPU seconds,
+30-second alarm, 128 MiB address-space limit, exactly one row, at most eight
+prefixes, at most 5,000 counted visits. Exact integers/Fraction arithmetic;
+no O(u)-bit powers are materialized. Compact checkpoint after each prefix.
+
+Outcome routing:
+- all eight fail -> preserve an 8-prefix scoped obstruction and seek whether
+  lift parity has a structural explanation; do not enlarge K automatically;
+- one live -> follow only that same integer to the next fixed-head/closure gate;
+- unresolved -> identify the missing bound, not a wider prefix search;
+- operational failure -> preserve it, no mathematical inference.
+
+Status: **not yet run**.
