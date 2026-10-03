@@ -8,9 +8,17 @@ many-agent frontier-row workspace; they do not invoke researchers.
 ## Identity and ownership
 
 Fresh chats receive one maintainer-assigned reserved name from the board.
+Maintainer amendment, 2026-10-02: the ten unclaimed research names are unique
+five-letter animal names, without iteration suffixes or CR-series animal reuse.
+This overrides the default animal-name/iteration convention for these reservations.
+Historical names in r1 contributions are preserved; the current board governs
+new claims. No already-claimed identity is renamed.
 Existing continuing lineages retain their established IDs and receive explicit
 assignment rather than adopting a fresh reservation. The planner is FPLAN1;
 preparation helpers are not research participants or claimed reservations.
+FPLAN1 also owns lightweight post-launch synthesis outside the ten reservations,
+as specified in the direction; GECKO owns the mathematical shared object.
+Neither role assignment starts a running coordinator or researcher.
 
 At first invocation, generate and retain a unique claim token. Fetch current
 main, check the assigned reservation has no other token/first contribution and

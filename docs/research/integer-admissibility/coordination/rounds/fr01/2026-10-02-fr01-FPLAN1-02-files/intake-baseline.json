@@ -1,0 +1,103 @@
+{
+  "published_source_cutoff": "032598667997e907ee320140464ef46447c8714b",
+  "sources": [
+    {
+      "key": "FALC12",
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-FALC10-12-work.md",
+      "git_blob": "1a5a28b7feb6432579d63a85e2fb961e9e11fef9"
+    },
+    {
+      "key": "WOLF11",
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-WOLF10-11-work.md",
+      "git_blob": "1372e774075e67fd8e8adad3fc4aa5cad2e829b1"
+    },
+    {
+      "key": "RAVN06",
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-RAVN10-06-work.md",
+      "git_blob": "4aa193a50e600f13953e3390fb89059aa6ee63b3"
+    },
+    {
+      "key": "PNREV",
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-KITE10-12-rev.md",
+      "git_blob": "6ff3f4343db2fc3795358eaa0536bdef82f389c0"
+    },
+    {
+      "key": "PUMA15",
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-PUMA10-15-work.md",
+      "git_blob": "a87b6cb75cc96a36bee2d98a525fc75ea4bd2839"
+    },
+    {
+      "key": "BISON08",
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-BISON10-08-work.md",
+      "git_blob": "373f73bf6527fd898d4cd11a901cae916af19697"
+    },
+    {
+      "key": "BISON09",
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-BISON10-09-work.md",
+      "git_blob": "b381655f20b5482f3d956cc367f012c07bee7d41"
+    },
+    {
+      "key": "KITE11",
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-KITE10-11-work.md",
+      "git_blob": "75246891aeafdf323706fdf4f26c0ce3504ffe61"
+    },
+    {
+      "key": "FVAL",
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-FVAL1-01-rev.md",
+      "git_blob": "ac56193445173640f572fdd78e58e4f8169b4c81"
+    }
+  ],
+  "reviewed_revision_pins": [
+    {
+      "claims": "PN1\u2013PN3",
+      "source_blob": "44465b90b7c80d81b4bfc5db00a1a63b6afda471",
+      "review_path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-KITE10-12-rev.md"
+    },
+    {
+      "claims": "JB1\u2013JB6",
+      "source_blob": "75246891aeafdf323706fdf4f26c0ce3504ffe61",
+      "review_path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-RAVN10-06-work.md",
+      "review_section": "M10"
+    }
+  ],
+  "integration_delta": {
+    "published_commit": "ae75f91632c3c1abf33ed5d275e0ff8e41a89d03",
+    "sources": [
+      {
+        "key": "integration",
+        "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-LOP8-09-int.md",
+        "git_blob": "d6a7132e2bbd6da24c177a31ceacf1d90621e53f"
+      },
+      {
+        "key": "mart",
+        "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-MART10-01-rev.md",
+        "git_blob": "b8d11c14fd2e6e261c20145e58196cb17ff9238a"
+      },
+      {
+        "key": "pn1",
+        "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-PNRV1-01-rev.md",
+        "git_blob": "86387f0fa159bbee4cb0e874baf5032b1c1215e6"
+      },
+      {
+        "key": "pn2",
+        "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-PNRV1-02-rev.md",
+        "git_blob": "00d88b6484563c4ba3559535be9cebd60d58559c"
+      },
+      {
+        "key": "rr",
+        "path": "docs/research/integer-admissibility/descent-completion/relative-response/results/RR-sparse-child-results.md",
+        "git_blob": "cf4956b86393bce44dceb8d2d150c9a6971eb6a6"
+      },
+      {
+        "key": "tra",
+        "path": "docs/research/integer-admissibility/shared-research/tractable-row-atlas/results/TRA-joint-horizon-results.md",
+        "git_blob": "24a643908e3210c722bc7b9fd652a4e051c9794e"
+      },
+      {
+        "key": "rbn",
+        "path": "docs/research/integer-admissibility/direct-exclusion/reciprocal-band-norm/results/RBN-carrier-budget-results.md",
+        "git_blob": "07d4d8ef7d0a9fe0d03844c7051c4f010aa46d84"
+      }
+    ]
+  }
+}

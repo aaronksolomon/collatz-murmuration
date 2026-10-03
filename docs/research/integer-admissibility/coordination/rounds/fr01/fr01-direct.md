@@ -1,10 +1,14 @@
 # FR01 — Excluding the first surviving record row
 
-Opened 2026-10-02. Preparation r1, research inactive. Source baseline:
+Opened 2026-10-02. Preparation r2, research inactive. Source baseline:
 `de34cbccb5e9354ff6f92cc3dc424eccef6f719f`. Maintainer asks for a distinct many-agent workspace,
 state-system priority, a bounded MCC push and meaningful use of consolidated
 CR10. This is a local fixed-row investigation, not a replacement IA strategy or
-a CR10 continuation. [Board](fr01-role-status.md); [preparation record](2026-10-02-fr01-FPLAN1-01-work.md).
+a CR10 continuation. Preparation r2 incorporates the maintainer-authorized
+[FVAL review response and late intake](2026-10-02-fr01-FPLAN1-02-work.md)
+and replaces the unclaimed reservations with distinct five-letter animal names.
+The original source baseline remains intact; later sources have a separate
+status-aware intake cutoff. [Board](fr01-role-status.md); [preparation record](2026-10-02-fr01-FPLAN1-01-work.md).
 
 ## Target and scientific priority
 
@@ -49,14 +53,41 @@ results and CR10's reviewed coordination-local returns. In particular:
 - Preserve CR10's pruning of equivalent decoders, wide-inventory prime tests,
   rational-family inflation and already excluded survivor-rich searches.
 
+Before selecting a route, also read the relevant rows of the
+[late CR10 intake](2026-10-02-fr01-FPLAN1-02-files/cr10-intake.md).
+Its current-status section includes the published CR10 integration at ae75f916:
+RR-R66–R67, TRA-S130–S133 and RBN-R13 plus restricted coordination reviews.
+Read canonical source statements for promoted claims. Remaining candidate packages
+are research questions or controls, not accepted premises.
+The old prior map and FVAL review retain historical role names; the intake
+receipt maps those functions to the new reservations.
+
 All agents read structural heuristics sections 2, 3.1–3.2, 6, 8–9 through the
 prior map; add 3.3 for MCC and 4 for representations. They are method guidance,
 not mathematical premises. Keep a useful orthogonal route alive even when a
 popular representation dominates discussion.
 
+## Coordinator and synthesis ownership
+
+FPLAN1 remains the lightweight round coordinator/synthesizer after launch,
+outside the ten research reservations. Its remit is status-aware intake,
+strongest-prior comparison, common-witness and residual-coverage synthesis,
+review routing and scoped retargeting within the agreed mission. It records
+consequential decisions in owned receipts, preserves independent exploration
+and does not silently upgrade candidate claims or authorize resource expansion.
+Coordination occurs on actual authorized invocations; no background monitoring
+or automatic researcher dispatch is implied. A replacement chat needs a fresh
+identity and explicit assignment, not inheritance of FPLAN1's lineage.
+
+GECKO owns the mathematical FR-state/R0 object and coverage; this does not make
+GECKO the whole-round coordinator. FPLAN1 requests synthesis at the checkpoint
+below, consolidates the strongest surviving common model and records each
+remaining head/root/tail obligation. Peer ownership and board-row rules remain
+unchanged.
+
 ## Common-object and coverage discipline
 
-LYNXF1 initially coordinates an FR-state/R0 receipt in owned work. This is a
+GECKO initially coordinates an FR-state/R0 receipt in owned work. This is a
 proposed shared object, not an assumed nonempty carrier. Before comparing tests,
 freeze its revision with the shared contract's eight fields. Record:
 
@@ -91,89 +122,105 @@ the state system, including coverage, adversary and evidence functions; two take
 the bounded MCC question before returning to state work. No research agent has
 been invoked. Detailed role links are stable for onboarding.
 
-<a id="lynxf1"></a>
-**LYNXF1 — common state object and coverage.** Assemble the smallest faithful
+<a id="gecko"></a>
+**GECKO — common state object and coverage.** Assemble the smallest faithful
 row-specific state system from the source map. Which retained constraint first
 changes the feasible set beyond the inherited comparator? Establish target-to-model
 inclusion and keep a head/root/tail coverage accounting in owned work. Try one
 restriction or countermodel independently, rather than only coordinating others.
 
-<a id="falcf1"></a>
-**FALCF1 — compulsory same-root packets.** What original-parent structure forces
+<a id="koala"></a>
+**KOALA — compulsory same-root packets.** What original-parent structure forces
 narrow integer inventories or a Hall/product contradiction on this row? Start
 from CBR root feedback and AOP-R45. Give exact packet multiplicities, eligibility,
 root dependence and overlap. If the relaxation stays feasible, identify the
 missing narrowing condition and an explicit scoped witness or analytic margin.
-Do not assume a tight packet or a global low-state ceiling.
+Do not assume a tight packet or a global low-state ceiling. Include the
+named-endpoint question from late FALC work: what forces a known endpoint into
+this same source inventory? Literal incidence must be proved, not inferred from
+factor incidence, anonymous packet copies or Hall feasibility.
 
-<a id="ottrf1"></a>
-**OTTRF1 — successor identification.** Can shared state restrictions force an
+<a id="lemur"></a>
+**LEMUR — successor identification.** Can shared state restrictions force an
 actual prescribed successor equality, rather than matching residues or unlabelled
 multisets? Use AOP-R44/R46 and CR10's phase-aware seam boundary. Seek a new
 forcing implication or an integer assignment refuting it under precisely the
 retained hypotheses. Export what makes connected blocks unavoidable; do not
-assume nearly the whole orbit has already been connected.
+assume nearly the whole orbit has already been connected. The late FALC
+F14/F15 tools are now conditionally reviewed at their exact connected/primitive-order
+scope, with F16 restricted as recorded in the intake. Literal occupancy remains
+unsupplied; do not spend the first pass
+rebuilding their decoder without a new frontier consequence.
 
-<a id="kitef1"></a>
-**KITEF1 — early-head arithmetic and original continuation.** Use the sixteen
+<a id="moose"></a>
+**MOOSE — early-head arithmetic and original continuation.** Use the sixteen
 remaining first-support classes and actual canonical-root interval. What joint
 constraints on the original integer continuation follow from early departure
 and macroscopic support? Seek a covering family of restrictions, not a deeper
 mechanical-head census. Preserve long-tail freedom. Specify if a root-cylinder
-argument covers an entire class or only individual roots.
+argument covers an entire class or only individual roots. Examine the late
+RAVN interface between a forward dyadic/legal prefix and a terminal ternary
+condition on the SAME ordinary integer and parent. This is an additional
+starting question, not an assumed incompatibility or a PN-family coverage claim.
 
-<a id="heronf1"></a>
-**HERONF1 — state placement and pattern complexity.** Can endpoint coupling,
+<a id="okapi"></a>
+**OKAPI — state placement and pattern complexity.** Can endpoint coupling,
 lagged height sets or support placement force something stronger than aggregate
 counts at this row's criticality? Start with finite EP1, CBR-R20/R33 and DX
 packing. First assess which finite conditions could fire; if they cannot,
 identify the lost joint information and a precise stronger observable. Do not
 import EP2's asymptotic half-column conclusion or invent an effective cutoff.
+Read the canonical TRA-S130–S133 joint-horizon/placement statements and the
+late intake's JB scope map; verify their finite hypotheses on this exact row
+before using any consequence.
 
-<a id="pumaf1"></a>
-**PUMAF1 — protected alternative state representation.** Explore a different way
+<a id="panda"></a>
+**PANDA — protected alternative state representation.** Explore a different way
 to constrain the same original integer state system. Existing seam, spectral
 and graph representations are priors, not required methods. Show which specific
 information is newly retained or why a candidate mechanism is impossible in a
 specified model. Preserve phase eligibility and ordinary integrality. This role
 is not automatically absorbed into routine review or a popular proof route.
 
-<a id="bisonf1"></a>
-**BISONF1 — strongest common-witness adversary.** Independently seek the hardest
+<a id="quail"></a>
+**QUAIL — strongest common-witness adversary.** Independently seek the hardest
 integer relaxation meeting all explicitly retained FR-state restrictions at one
 root. Attack proposed packet/identification claims. Separate rational, static
 integer, finite-ancestry and actual cyclic witnesses. No claim of a genuine
 cycle is requested. If the model is empty only because an old gate rejects it,
 record that dominance and propose the first non-prior-decided relaxation.
 
-<a id="ravnf1"></a>
-**RAVNF1 — certificates, feasibility and independent coverage audit.** Design
+<a id="sloth"></a>
+**SLOTH — certificates, feasibility and independent coverage audit.** Design
 one compact checker interface for candidate exclusions and surviving assignments,
 including exact criticality arithmetic, root endpoints and class coverage.
 Audit whether proposed tests fit a justified bit-cost budget at this row.
 Independently seek a succinct exclusion or prove a representation/coverage
 barrier. Design before running; an unbounded tail cannot be certified by a
-finite sample. Review LYNX's inclusion and the first central claim independently.
+finite sample. Review GECKO's inclusion and the first central claim independently.
 
-<a id="wolff1"></a>
-**WOLFF1 — bounded MCC/first-failure connector.** Exposure is already proved.
+<a id="tapir"></a>
+**TAPIR — bounded MCC/first-failure connector.** Exposure is already proved.
 Can its remaining content force one legal exact neutral deletion, or can the
 failure of all trials force a useful original-parent state restriction? Focus
 on the live complementary branch, RR-R34/R35/R56/R65 and CR10 pruning. Name one
 positive-zero-sensitive step beyond capacity. No assumed survivor population,
-saturation, actual chain or transfer of child costs to the parent.
+saturation, actual chain or transfer of child costs to the parent. Late WOLF
+failure-density claims are prior comparisons with their own statuses: increasing
+the number or fraction of failed trials is not the objective. Seek joint
+first-failure structure sensitive to the original positive-zero parent.
 
-<a id="ibexf1"></a>
-**IBEXF1 — independent MCC adversary, then state transfer.** Try to refute WOLF's
+<a id="zebra"></a>
+**ZEBRA — independent MCC adversary, then state transfer.** Try to refute TAPIR's
 one proposed connector in the strongest tractable relaxation retaining its
 claimed premises. Existing signed and positive rational controls have different
 scopes and are not positive-cycle counterexamples. Independently locate the
 first missing premise if no connector is ready. Then carry that obstruction or
-new state restriction into FALC/OTTR/BISON's state work.
+new state restriction into KOALA/LEMUR/QUAIL's state work.
 
 ## Bounded MCC allocation
 
-At most the WOLF/IBEX pair works primarily on MCC in the first pass. The bound
+At most the TAPIR/ZEBRA pair works primarily on MCC in the first pass. The bound
 is scientific: one explicitly formulated connector, one independent adversarial
 assessment and, if a concrete defect suggests it, one materially revised
 connector. At that checkpoint the coordinator records one of:
