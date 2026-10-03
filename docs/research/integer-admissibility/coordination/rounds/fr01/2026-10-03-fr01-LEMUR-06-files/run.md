@@ -72,3 +72,66 @@ Ten smallest distinct cyclic distances:
 The checker and compact output are stored in the matching code/outcomes
 directories. This run calibrates L10 only; it does not assert existence of a
 K9 branch.
+
+
+## R2 — six-case same-root corridor intersection
+
+Status before execution: preregistered, not yet run.
+
+Purpose:
+test the six L15 phase/height configurations against the strict same-root
+corridors and the exact K9 spacing \(M=2\cdot3^{60}\). This is not a state
+enumeration and does not vary the six analytically derived cases.
+
+Fixed row:
+\[
+(n,u,z)=(217976794617,137528045312,80448749305).
+\]
+For a phase \(t\) with height \(L\), use
+\[
+\log_2 A_t
+=
+L+\frac{[tn]_u}{u}-\frac{t\varepsilon}{u},
+\qquad
+\varepsilon=n-u\log_2 3.
+\]
+A state in that phase satisfies
+\[
+A_tx<X_t<2^\varepsilon A_tx.
+\]
+
+For each L15 case, numerical order is
+\[
+X_c=R,\quad X_b=R+M,\quad X_a=R+2M.
+\]
+For each adjacent pair of numerical states, derive the open root interval
+necessary for two numbers separated by \(M\) to lie in their two strict
+corridors. Intersect the two pair intervals and the frozen root window
+\[
+2^{71}\le x<2^{75}.
+\]
+
+Implementation:
+Python standard library \`decimal\` only, at least 80 decimal digits.
+Compute \(\ln 2,\ln3\) with Decimal methods, then \(\varepsilon\),
+the six symbolic-log corridor scales, and outwardly report margins far from
+the interval endpoints. The calculation must also directly verify the six
+phase residues \([tn]_u\), heights and numerical ordering before using them.
+
+Domain/limits:
+- exactly 6 configurations;
+- 2 adjacent-pair inequalities per configuration;
+- no state/root enumeration;
+- no adaptive extension;
+- one CPU process, standard library only;
+- fewer than 100 scalar high-precision operations;
+- negligible memory and no external dependencies/network.
+
+Outcome classification for each case:
+- empty before root window;
+- empty after root-window intersection; or
+- surviving open interval, reported by \(\log_2 x\) endpoints and a
+  conservative positive width.
+
+This run is evidence only for the finite corridor-intersection test. It does
+not certify incoming-word equality, product, or existence of an R1/M witness.
