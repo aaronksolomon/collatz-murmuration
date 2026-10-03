@@ -29,3 +29,43 @@ network, central run, paid calls or adaptive extension.
 
 Evidence scope: reproduction of L11's finite offset calibration only. Acceptance
 of L9/L10 remains a semantic proof review, not a computational inference.
+
+## Outcome
+
+Executed exactly the preregistered 128 signed coefficients with an independent
+Python-standard-library implementation.
+
+- \(\gcd(z,u)=1\).
+- \(zu_-\equiv1\pmod u\).
+- Minimum cyclic separation:
+  \[
+  \boxed{397{,}573{,}379}
+  \]
+  attained exactly at \(j=\pm21\).
+- First three distinct positive separations:
+  \[
+  397{,}573{,}379,\quad
+  795{,}146{,}758,\quad
+  1{,}192{,}720{,}137,
+  \]
+  attained respectively at \(j=\pm21,\pm42,\pm63\).
+- The first ten distinct positive separations, with signed coefficient pairs,
+  are:
+  \[
+  \begin{array}{c|c}
+  397573379&\pm21\\
+  795146758&\pm42\\
+  1192720137&\pm63\\
+  5394098533&\pm61\\
+  5791671912&\pm40\\
+  6189245291&\pm19\\
+  6586818670&\pm2\\
+  6984392049&\pm23\\
+  7381965428&\pm44\\
+  11980917203&\pm59
+  \end{array}
+  \]
+
+All assertions were checked before comparison with LEMUR's reported values.
+No adaptive cases were added and no LEMUR code/output was imported.
+
