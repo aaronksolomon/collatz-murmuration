@@ -10,3 +10,12 @@
 - **Limits:** at most 256 CRT representatives total; at most 512 trajectory steps per root; hard stop before 100,000 total visited trajectory nodes; one CPU process; Python standard library only; no network/dependencies; abort above 4096-bit live integers.
 - **Evidence:** class/layer exclusion by T3 requires every root representative to fail a target-necessary tail-entry predicate. Roots rejected by both T3 and an observed S127 witness are prior-overlap, not strict new delta. Survival is preserved; no adaptive deeper-T search.
 - **Artifacts:** source `code/moose_t3_tail_entry.py`; exact JSON result will be written under `results/` after execution.
+
+## Outcome
+
+- Completed all 16 classes and 75 CRT roots; 2,479 comparator trajectory nodes; no cap reached.
+- New state-floor predicates: zero roots below `2^71`; zero roots violate `X_p>x/Lambda`; all 75 actually have `X_p>x`.
+- 23 roots have tail entry divisible by three; this is the existing one-extra-digit terminal sieve.
+- Prior comparator: all 75 roots fail S127.5 by `N<=89`.
+- **Disposition:** T3 state-floor coupling is nonfiring and fully prior-overlapped on this layer. Do not recursively deepen the head/root census.
+- Exact output: [results/moose-t3.json](results/moose-t3.json).
