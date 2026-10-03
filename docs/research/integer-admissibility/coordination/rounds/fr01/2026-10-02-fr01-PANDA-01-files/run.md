@@ -199,3 +199,18 @@ e Y). The forced-successor relation is not satisfied.
   for the named retained layers, not full CBR genealogy, same-root windows,
   primitive closure or frontier realization. A null result is finite
   nonobservation only.
+
+
+### Outcome P4
+
+- **Executed:** 2026-10-02 22:25 -0700.
+- **Environment:** CPython 3.13.5, Linux x86_64, standard library only.
+- **Terminal domain:** 400 prepared source positions through 1199; after
+  excluding the four in-domain NI.2 sources, 396 candidate sources remained.
+- **Terminal visits:** 78,210 unordered source-pair visits and 0 retrieved
+  complement-pair checks; total counted visits 78,610.
+- **Result:** no four-source packet in the declared domain simultaneously has
+  exact successor/source product ratio 1, moment defect +6948 and zero residue
+  imbalance modulo 18. No exact complementary pair key existed.
+- **Interpretation:** finite nonobservation only. The fixed NI.2 repair model
+  does not fire at this cutoff; no source-domain enlargement follows.
