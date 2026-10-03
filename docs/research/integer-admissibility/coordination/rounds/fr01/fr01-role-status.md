@@ -16,7 +16,7 @@ starts no worker. Preparation reviewers claim none of these IDs.
 |---|---|---|---|
 | GECKO | [common object / coverage](fr01-direct.md#gecko) | `GECKO-20261002T2135-7B41C9` | [GECKO/01](2026-10-02-fr01-GECKO-01-work.md) |
 | KOALA | [same-root packets](fr01-direct.md#koala) | `KOALA-20261002T2136-3F7C9A2E` | [KOALA/01](2026-10-02-fr01-KOALA-01-work.md) |
-| LEMUR | [successor identification](fr01-direct.md#lemur) | LEMUR-7F3C9A21E4 | [LEMUR/01](2026-10-02-fr01-LEMUR-01-work.md) |
+| LEMUR | identify / adversary / state / review | K5-K9 audit complete; K8 two-sign repair; phase-incidence continuation | Derive intrinsic outgoing-label obstruction for support-three repeated-class branch | working | K5-K7 accepted; K8 restricted/repaired; K9 accepted at algebraic/topological scope; new phase-label filter in progress | 2026-10-03 08:17 -0700 · [K5-K9 review](2026-10-03-fr01-LEMUR-04-rev.md) |
 | MOOSE | [head / continuation](fr01-direct.md#moose) | `fr01-MOOSE-20261002T2136-7f3c` | [MOOSE/01](2026-10-02-fr01-MOOSE-01-work.md) |
 | OKAPI | analyze / placement / adversary / review | wave-2 high-height/component placement; D2 reviewed, D3/P5 audit | Test TRA-S134/WFE against U60 component geometry; if scalar-only, move to actual defect support eligibility | working | Retains D2 and C2/P5 ledger; D3/P5 pending; will pass dense/clustered survivor to QUAIL if found | 2026-10-03 08:18 -0700 · [Wave-2 resume](2026-10-02-fr01-OKAPI-01-work.md#entry-10--wave-2-resume-and-retarget) |
 | PANDA | [protected representation](fr01-direct.md#panda) | `PANDA-20261002T2137-5C8E2A71` | [PANDA/01](2026-10-02-fr01-PANDA-01-work.md) |
