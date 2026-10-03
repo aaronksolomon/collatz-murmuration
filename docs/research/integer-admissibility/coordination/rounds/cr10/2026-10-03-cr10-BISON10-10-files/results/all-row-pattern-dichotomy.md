@@ -452,3 +452,182 @@ The remaining all-row escape therefore has substantial temporal complexity
 ((Omega(sqrt u))) but may still place most phases high. Turning those
 changes into a once-counted mass/filter/arc contradiction is a separate
 transfer problem.
+
+
+<a id="gpd5"></a>
+## GPD5 — explicit linear support density on noncoprime actual cycles
+
+GPD4's square-root support consequence is not the strongest conclusion
+available from the gcd-free state window. The selected-start entropy theorem
+DX-R18.2 itself is combinatorial and does not require the parent to be coprime.
+Its original uniform-support specialization DX-R18.8 was stated in the
+coprime zero context because that source used the coprime state-separation
+package. On an **actual least-period cycle**, GCG1 plus least-period
+distinctness replace that package.
+
+### Statement
+
+Let (L) be the maximum-walk legal profile of a hypothetical nontrivial
+least-period positive integer cycle in the CR10 strip
+[
+n=u+z,qquad0<z<u,qquad D=2^n-3^u>0,
+]
+with no assumption on (gcd(n,u)). Then
+[
+oxed{sigma(L)>rac{u}{2048}.}
+	ag{GPD.24}
+]
+
+The inherited nontrivial-cycle odd-period floor places every target far beyond
+the elementary size threshold used below.
+
+### Proof
+
+Put
+[
+sigma=#{t:L_t>0},
+qquad
+N_0=u-sigma,
+]
+and choose
+[
+ell_0:=
+min{ellinmathbb Z_{ge1}:2^ellge2m_{m mech}}.
+	ag{GPD.25}
+]
+
+At every zero-height odd phase, GCG1 gives
+[
+0<X_t<2m_{m mech}le2^{ell_0}.
+	ag{GPD.26}
+]
+Least period makes all actual odd states pairwise distinct.
+
+If two zero-height odd starts had the same physical parity factor of length
+(ell_0), subtracting their two affine factor identities would give
+[
+2^{ell_0}mid X_t-X_{t'}.
+]
+But their nonzero difference has absolute value strictly below
+(2m_{m mech}le2^{ell_0}), impossible. Thus the (N_0) zero-height
+starts carry (N_0) distinct length-(ell_0) factors.
+
+For the target-scale domain, (2ell_0<n). Apply the already proved
+selected-start coding lemma DX-R18.2:
+[
+log_2N_0
+le
+log_2(2ell_0+1)
++
+ell_0operatorname{EditEnt}
+!left(rac{operatorname{rise}(L)}{N_0}ight).
+	ag{GPD.27}
+]
+
+Assume for contradiction
+[
+sigmalerac{u}{2048}.
+	ag{GPD.28}
+]
+Every positive rise is a (+1) edge whose endpoint has positive height, so
+[
+operatorname{rise}(L)lesigma.
+]
+Hence
+[
+N_0gerac{2047}{2048}u,
+qquad
+rac{operatorname{rise}(L)}{N_0}
+lerac1{2047}<rac1{1024}.
+	ag{GPD.29}
+]
+
+The elementary entropy estimate already audited for OE gives, on this range,
+[
+operatorname{EditEnt}(p)lerac{23}{1024}.
+	ag{GPD.30}
+]
+
+GCG1 gives
+[
+2m_{m mech}<rac{2000}{3}n^{14.3}.
+	ag{GPD.31}
+]
+Write (L_n=log_2n). On the inherited cycle-scale domain (L_n>37),
+the same elementary estimate audited in PNRV1/02 gives
+[
+ell_0<15L_n,qquad
+2ell_0<n,qquad
+log_2(2ell_0+1)<rac12L_n.
+	ag{GPD.32}
+]
+Therefore GPD.27 yields
+[
+log_2N_0
+<
+left(
+rac12+rac{345}{1024}
+ight)L_n
+=
+rac{857}{1024}L_n.
+	ag{GPD.33}
+]
+
+But (n<2u) and (N_0>u/2) give
+[
+log_2N_0>L_n-2.
+	ag{GPD.34}
+]
+For (L_n>37),
+[
+L_n-2>rac{857}{1024}L_n,
+]
+a contradiction. This proves GPD.24. (square)
+
+### Prior and scope disposition
+
+This is an **extension of DX-R18.8**, not a new entropy mechanism.
+Full credit remains with DX-R18 for mechanical-edit coding and the original
+coprime uniform-support theorem. The BISON delta is:
+
+1. GCG1 supplies the zero-height state ceiling without coprimality;
+2. actual least-period dynamics supplies distinct states without the coprime
+   word-period argument; and
+3. the reviewed OE/PNRV constants give an explicit (1/2048) all-row floor.
+
+No noncoprime Ferrers-sheet mass dictionary is inferred. In particular,
+GPD.24 cannot simply be inserted into coprime cell-mass/headroom formulas on a
+noncoprime row.
+
+For coprime rows this statement is prior-subsumed by DX-R18.8's existence of
+a positive linear support constant; the explicit conservative constant is
+useful primarily for a single all-row statement.
+
+## Combined all-row necessary structure
+
+Every hypothetical nontrivial least-period positive cycle in the CR10 strip
+therefore satisfies simultaneously
+[
+oxed{
+sigma(L)>rac{u}{2048}
+}
+	ag{GPD.35}
+]
+and
+[
+oxed{
+operatorname{chg}(L)
+ge
+left(rac1{sqrt{log_3 2}}+o(1)ight)sqrt u.
+}
+	ag{GPD.36}
+]
+
+The first says positive-height support is linearly large even without
+coprimality; the second says that support cannot be arranged with only a
+bounded/logarithmic number of temporal transitions.
+
+The remaining generic escape is therefore **linear support with substantial
+but potentially sublinear transition complexity, placed high enough to avoid
+the low-height pattern pressure**. A next exclusion step needs a same-parent
+weighted-placement or arithmetic relation, not another support count.
