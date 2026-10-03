@@ -77,3 +77,25 @@ Execution budget: one CPython process, built-in arbitrary-precision integers,
 77 DP layers with at most 77 heights, one final integer comparison; no
 randomness, no search, no dependency installation, no network, no parameter
 changes, stop after output. A failure remains a failed review.
+
+
+### Run 2 result
+
+Executed once after publication of the Run 2 preregistration, using CPython
+3.13.5 built-in integers.
+
+\`\`\`text
+S 4297751416
+Nmin 133230293896
+Z31 77015768601461775487636127798525150226193329866381077618068675482200044164298307227175133737297408797914855559615
+Z_matches_published True
+left_bits 11853
+right_bits 11851
+left_gt_right True
+difference_bits 11853
+terminal_heights 77
+\`\`\`
+
+Disposition: PASS. The independently recomputed weighted Motzkin-prefix count
+matches OKAPI exactly, and the preregistered D2 inequality holds. No other
+denominator was evaluated.
