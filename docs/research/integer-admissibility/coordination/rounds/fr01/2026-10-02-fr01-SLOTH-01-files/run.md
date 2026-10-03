@@ -186,3 +186,22 @@ Expected source values are not used to choose parameters. Execution budget:
 one local Python process, built-in integers only, 496 cases, no randomness,
 no dependency installation, no network, no adaptive search. Stop after the
 displayed fields.
+
+
+### Run 4 result
+
+Executed once after publication of the Run 4 preregistration, using Python
+built-in exact integers.
+
+```text
+h 65470613321
+same_orientation 214
+opposite_orientation 282
+total_pairs 496
+first_same_pair 1 1
+first_same_offsets 65470613321 130941226642
+```
+
+Disposition: PASS. The independent replay matches QUAIL-Q5's reported inverse,
+496-case split and first same-orientation chord. No root/corridor cases or
+alternate chord bounds were tested.
