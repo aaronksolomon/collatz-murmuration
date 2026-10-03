@@ -44,3 +44,25 @@ Limits: 496 candidate pairs, integers below (u^2), one CPU process, Python
 standard library only, negligible memory, no network/dependencies/paid calls.
 Abort on any unexpected gcd failure. Intended evidence is only the finite
 orientation classification; it is not an R1 witness or row exclusion.
+
+## Outcome
+
+Executed exactly the preregistered 496 integer cases with Python standard
+library arithmetic. The row gcd assertion passed.
+
+- \(h=n^{-1}\bmod u=65{,}470{,}613{,}321\).
+- Same K9 cyclic orientation: 214 pairs.
+- Opposite orientation: 282 pairs.
+- Total: 496 pairs, exactly the preregistered domain.
+- The lexicographically first same-orientation pair is \((1,1)\), with
+  \(d_1=65{,}470{,}613{,}321\) and
+  \(d_2=130{,}941{,}226{,}642\).
+- The lexicographically first opposite-orientation pair is \((1,2)\), with
+  \(d_1=65{,}470{,}613{,}321\) and
+  \(d_2=58{,}883{,}794{,}651\).
+
+No case was adaptively added. The finite outcome therefore rejects a pure
+phase-order exclusion: both sign/orientation branches remain nonempty at this
+projection. The result supplies only the phase-chord classification used in
+QUAIL-Q5.
+
