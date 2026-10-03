@@ -101,3 +101,28 @@ Pass/outcome routing:
 ## Outcomes
 
 Pending execution.
+
+
+### Attempt 1 — publication mismatch, not mathematical evidence
+
+A local execution was started after the original code publication and completed
+the deterministic panel, but pre-result verification found that the local file's
+Git blob SHA was `2ebd2df753cb3af916c346f6a24cb00c4f8dcb7f` while the published
+blob was `956b9e0a38ce3f633acf7f81e186062adec8f0b6`. The difference was
+operational/publication fidelity, not a registered mathematical predicate.
+Therefore **none of Attempt 1's mathematical outputs are evidence** and they are
+not used below. Its process stayed within the registered resource/candidate
+limits and did not alter the deterministic row scope.
+
+The repository checker has now been aligned byte-for-byte with the local file:
+published blob `e4631b362bcab4e60569047dc7ea280ddb3cbe10`, commit
+`562e9d901271ff08f7c07bb564036b96daacd7c4`. Local Git-blob verification
+matches that SHA.
+
+### Exact-byte replay registration — before replay
+
+Replay the identical command, row rule, limits and predicates **once** using the
+verified `e4631b...` checker. This is an operational replay of the same
+deterministic panel, not a new search, cap increase or alternative-row attempt.
+Attempt 1 remains invalid evidence even if values agree. Preserve any replay
+failure rather than widening scope.
