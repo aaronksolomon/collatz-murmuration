@@ -205,3 +205,33 @@ first_same_offsets 65470613321 130941226642
 Disposition: PASS. The independent replay matches QUAIL-Q5's reported inverse,
 496-case split and first same-orientation chord. No root/corridor cases or
 alternate chord bounds were tested.
+
+
+## Run 5 preregistration — QUAIL-Q7 height filter
+
+Preregistered 2026-10-03 09:12 -0700 before execution.
+
+Purpose: independently replay only QUAIL-Q7's finite exact necessary-condition
+panel. No root enumeration, corridor search, or extrapolation outside the fixed
+panel is authorized.
+
+Fixed data:
+- u = 137528045312;
+- M = 2*3^60;
+- H = 61,...,70;
+- K = 1,...,32.
+
+Evaluate exactly
+
+```text
+2^(H+72) * (25*K - 9) < 75*M*u.
+```
+
+For each H report the surviving K values (or equivalently maximum K where the
+survivor set is an initial segment), and report the first H with no survivor.
+Also report M.
+
+Execution budget: one local Python process, standard exact integers, exactly
+320 inequalities, no randomness, no dependency installation, no network and
+no adaptive extension. Survival is only a necessary corridor-gap condition,
+not a witness.
