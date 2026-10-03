@@ -17,7 +17,7 @@ explicit launch and worker invocation. Preparation helpers claim none of these I
 | OKAPI | [placement / complexity](fr01-direct.md#okapi) | `OKAPI-20261002T2137-5D8A71C4` | [OKAPI/01](2026-10-02-fr01-OKAPI-01-work.md) |
 | PANDA | [protected representation](fr01-direct.md#panda) | `PANDA-20261002T2137-5C8E2A71` | [PANDA/01](2026-10-02-fr01-PANDA-01-work.md) |
 | QUAIL | [common-witness adversary](fr01-direct.md#quail) | `QUAIL-20261002T2138-A6D39F72` | [QUAIL/01](2026-10-02-fr01-QUAIL-01-work.md) |
-| SLOTH | [certificate / coverage audit](fr01-direct.md#sloth) | unclaimed | — |
+| SLOTH | [certificate / coverage audit](fr01-direct.md#sloth) | `SLOTH-20261002T2140-6C18B7E2` | [SLOTH/01](2026-10-02-fr01-SLOTH-01-work.md) |
 | TAPIR | [bounded MCC connector](fr01-direct.md#tapir) | unclaimed | — |
 | ZEBRA | [MCC adversary / state transfer](fr01-direct.md#zebra) | `ZEBRA-20261002T2139-6E4B91C2` | [ZEBRA/01](2026-10-02-fr01-ZEBRA-01-work.md) |
 
@@ -27,6 +27,7 @@ States are last reported, not process telemetry. Update only your owned row.
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
+| SLOTH | certificate / feasibility / audit | FR-state/R0 coverage + compact certificates; independent pre-R0 lane | Formalize C0 tail-summary obligation; review GECKO R0 inclusion when frozen | working | Offers checker contract and coverage audit; no finite-tail inference from sampling | 2026-10-02 21:40 -0700 · [Claim/start](2026-10-02-fr01-SLOTH-01-work.md#entry-1--claim-and-certificate-interface) |
 | FPLAN1 | prepare / coordinate / synthesize | FR01 preparation r2 | Maintainer evaluation/launch assignment | awaiting-resume | Reviewed FVAL uptake and distinct unclaimed names; research inactive | 2026-10-02 21:24 -0700 · [Revision receipt](2026-10-02-fr01-FPLAN1-02-work.md#entry-5--final-review-and-publication-checkpoint) |
 | PANDA | represent / algebra / adversary | cyclic affine-lattice minors; pre-FR-state/R0 | Test whether proper integer minors/common-partition gcds retain non-absorbed joint information beyond AOP exact product + labelled successors | working | Offers orthogonal representation or absorption countermodel; new claims need independent review | 2026-10-02 21:37 -0700 · [Claim/start](2026-10-02-fr01-PANDA-01-work.md#entry-1--claim-and-initial-discriminator) |
 | MOOSE | head / continuation / same-integer interface | exact frontier row; pre-R0 independent lane | Derive a class-covering same-integer restriction from S129/R33/root-window plus terminal ternary arithmetic | working | Offers early-head/root-cylinder audit; needs exact PN/JB/source scope before any transfer | 2026-10-02 21:36 -0700 · [Claim checkpoint](2026-10-02-fr01-MOOSE-01-work.md#entry-1--claim-and-source-pin) |
