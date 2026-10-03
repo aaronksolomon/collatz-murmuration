@@ -68,3 +68,15 @@ counterexamples and prior-result comparisons.
 No paid calls, tnh-gen, external job submission or unapproved resource expansion.
 Bounded connected-agent computation follows the direction's resource section and
 an owned files/run.md. Draft experiment designs do not authorize central runs.
+
+
+## Continuing-wave routing
+
+For a maintainer resume, use the live board's current coordinator assignment
+and updated prior map; older direction role descriptions remain initial context.
+Read your latest owned checkpoint, acknowledge the named wave revision, and
+reuse unchanged reviews. The frozen direction changes only through an explicitly
+authorized linked continuation, never by silently editing its bytes. Preparation
+or publication alone does not start a researcher. Generic-science guardrails
+belong to that current assignment; operational identity, milestone and sustained-
+work rules above continue to apply.
