@@ -21,3 +21,22 @@ no network; no parameter changes; stop after the displayed fields.
 
 A failed predicate remains a failed independent review. No neighboring
 denominator or modified inequality is authorized in this run.
+
+
+## Result
+
+Executed once after publication of this preregistration, using CPython 3.13.5
+built-in integers.
+
+\`\`\`text
+S 4044942509
+remainder 6
+Nmin 133483102803
+left_bits 12892
+right_bits 12891
+left_gt_right True
+difference_bits 12891
+\`\`\`
+
+Disposition: PASS. The preregistered exact predicate \(L>R\) holds. No
+additional denominator or inequality was tested.
