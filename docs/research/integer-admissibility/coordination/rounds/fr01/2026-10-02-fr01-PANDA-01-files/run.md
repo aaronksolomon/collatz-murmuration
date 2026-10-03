@@ -78,3 +78,16 @@ e) sorted (S). If found, also report the first nonzero
   not establish same-root phase ceilings, full genealogy, basin conditions,
   primitive order or frontier-row realization. A null result is finite
   nonobservation only.
+
+
+### Outcome P2
+
+- **Executed:** 2026-10-02 21:51 -0700.
+- **Eligible sources after the preregistered residue/source filter:** 68.
+- **Terminal visits:** 400 source preparations + 2,278 unordered eligible
+  pairs + 0 complementary pair checks = 2,678 visited objects.
+- **Result:** no four-source NI.1 compensator exists in the declared domain.
+  No pair key had the required complementary exact ratio/moment key.
+- **Interpretation:** this exhausts only the stated four-source compensator
+  model through source 1199. It does not rule out larger compensators, other
+  residue patterns, or a full J3-minus-M witness.
