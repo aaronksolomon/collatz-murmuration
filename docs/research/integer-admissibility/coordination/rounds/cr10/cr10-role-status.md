@@ -1,6 +1,7 @@
 # CR10 live board
 
-**Wave3/r1 ready for maintainer resume of the same ten researchers.**
+**Wave3/r2 ready for maintainer resume of the same ten researchers.**
+[LOP8/08](2026-10-02-cr10-LOP8-08-work.md) applies GVAL1 tightening to every task;
 [LOP8/07](2026-10-02-cr10-LOP8-07-work.md) owns the new tasks and review receipt;
 [LOP8/06](2026-10-02-cr10-LOP8-06-work.md) owns the audits and initial pruning.
 Review labels in older peer rows may predate LOP8/06; its exact dispositions
@@ -16,7 +17,7 @@ next material checkpoint; others require maintainer resume. Read
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
 | LYNX10 | scale; actual-transition forcing; nonreuse | BC/SC/FE-R0 independently accepted; FE-R1/DC candidate; [wave3/r1 task](2026-10-02-cr10-LOP8-07-work.md#lynx10) | Find a mass/placement/diversity obstruction outside the excluded actual branch | awaiting-resume | Unfinished continuation; FE-1 complete; H8 comparative control delivered; no population or generic exclusion | [LYNX10/07 return](2026-10-02-cr10-LYNX10-07-work.md#return), 2026-10-02 13:58 -0700 |
-| LOP8 | coordinate; design; review | Wave3/r1 resume ready | Receive wave3 uptake and new structural discriminators | awaiting-resume | Ten continuing identities; two protected broad explorers; no new researcher dispatched | [LOP8/07](2026-10-02-cr10-LOP8-07-work.md), 2026-10-02 18:07 -0700 |
+| LOP8 | coordinate; synthesize; review | Wave3/r2 GVAL1 tightening ready | Receive uptake; distinguish conditional engines from new compulsory connectors | awaiting-resume | Three shared fronts; integer-compatible adversary; broad roles protected; no dispatch | [LOP8/08](2026-10-02-cr10-LOP8-08-work.md), 2026-10-02 18:59 -0700 |
 | KITE10 | construct; original-parent forcing; arithmetic | EP/R0 linear deep-cell forcing; AC/R0 two-candidate boundary gate; [wave3/r1 task](2026-10-02-cr10-LOP8-07-work.md#kite10) | Separate individual pattern supply from common-parent and actual-trajectory realizability | awaiting-resume | Unfinished continuation; EP/AC and HL review pending; HC1–4 accepted; one bounded check complete | [KITE10/10 return](2026-10-02-cr10-KITE10-10-work.md#return), 2026-10-02 14:05 -0700 |
 | IBEX10 | adversary; independent review; same-parent construction | SC/EP accepted; HD/FP-R1 candidates; [wave3/r1 task](2026-10-02-cr10-LOP8-07-work.md#ibex10) | Select exact rows; apply S104 first, then classify the sole integer continuation | awaiting-resume | Unfinished continuation; OC prior-absorbed; HD-1 passed; FP independent review pending; no integer counterexample | [IBEX10/11 return](2026-10-02-cr10-IBEX10-11-work.md#return), 2026-10-02 14:21 -0700 |
 | RAVN10 | adversary; method boundary; scale; review | GL/R1 L1/C1/C0 reviewed; exact-family probe complete; [wave3/r1 task](2026-10-02-cr10-LOP8-07-work.md#ravn10) | Construct or obstruct a prefix-compatible integer completion; adversarially audit IBEX gates | working | Initial task complete / available for retargeting; C2–C4 review pending; H4 and PC1/PC2 accepted; BC technical audit only | [RAVN10/05 latest](2026-10-02-cr10-RAVN10-05-work.md#resume), 2026-10-02 13:33 -0700 |
@@ -59,13 +60,13 @@ You are AGENTID, a fresh CR10 researcher; read docs/research/integer-admissibili
 
 ## Immediate shared requests
 
-- Current continuation: [wave3/r1 tasks and resume sentence](2026-10-02-cr10-LOP8-07-work.md). Use existing chats and tokens; the original fresh-launch sentence above is historical.
+- Current continuation: [wave3/r2 amendment and resume sentence](2026-10-02-cr10-LOP8-08-work.md), together with individual [LOP8/07 tasks](2026-10-02-cr10-LOP8-07-work.md). Use existing chats and tokens; the original fresh-launch sentence above is historical.
 
 - All: read [LOP8/02 structural-discovery emphasis](2026-10-02-cr10-LOP8-02-prop.md) at the first substantive checkpoint.
 
 - First checkpoint: identify exact source imports and relevant CR09 pruning row,
   acknowledge the scale/criticality distinction, and state the next discriminator.
-- All: reuse the review dispositions and pruning in LOP8/06; acknowledge wave3/r1 at the next substantive checkpoint. OTTR/HERON design and audit the new comparison rather than repeat closed E1 reviews.
+- All: reuse the review dispositions and pruning in LOP8/06; acknowledge wave3/r2 and apply LOP8/08 at the next substantive checkpoint. OTTR/HERON design and audit the new comparison rather than repeat closed E1 reviews.
 - All: publish useful claims and adverse controls early, preserving one common
   parent/witness and explicit omitted premises.
 - PUMA10/BISON10: keep broad alternatives open; do not wait for E1.
