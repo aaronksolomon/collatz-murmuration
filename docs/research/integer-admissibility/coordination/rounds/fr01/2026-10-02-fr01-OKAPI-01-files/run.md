@@ -61,3 +61,31 @@ This run certifies only that integer comparison; the mathematical transfer is re
 - **Environment:** one CPU process, Python standard library only, deterministic exact integers.
 - **Limits:** 2 fixed cases; DP depth 76 and height at most 76, under 12,000 state transitions total; no bridge/root/tail enumeration; exponents at most 2280; expected operands <15,000 bits; memory <64 MiB; runtime ceiling 5 seconds.
 - **Evidence:** exact (S,N_{min},Z_q), Boolean comparison, bit lengths and integer gap sign. No adaptive denominator scan.
+
+## Run 2 outcome
+
+Both fixed preregistered cases completed within the declared DP and arithmetic bounds.
+
+```text
+d=33 q=32
+S=floor(u/d)=4167516524
+Nmin=133360528788
+Zq=872949044966291049786163226021121557917314910156452898488277025215363661771625834323346401307027281004421267278600
+predicate=True
+lhs_bits=12371
+rhs_bits=12345
+gap_sign=1
+gap_bits=12371
+
+d=32 q=31
+S=floor(u/d)=4297751416
+Nmin=133230293896
+Zq=77015768601461775487636127798525150226193329866381077618068675482200044164298307227175133737297408797914855559615
+predicate=True
+lhs_bits=11853
+rhs_bits=11851
+gap_sign=1
+gap_bits=11853
+```
+
+No other denominator was evaluated in this run. The (d=32) predicate proves the stronger review-pending support floor recorded as OKAPI-D2.
