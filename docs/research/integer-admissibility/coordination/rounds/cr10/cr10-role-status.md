@@ -1,29 +1,31 @@
 # CR10 live board
 
-**Wave2/r1 tasks are ready for all ten continuing researchers.** The maintainer's
-stopped-agent reconciliation applied at cutoff 93eaf821; newer owned resumes
-through b31bfc29 supersede that state. Rows preserve those invocations and link
-new tasks for intake at the next checkpoint. Status is last reported, not process
-telemetry. Read [AGENTS](AGENTS.md) and [direction](cr10-direct.md).
-[LOP8/05](2026-10-02-cr10-LOP8-05-work.md) owns the resume requests and review
-receipt. Direction r2 remains frozen at blob
-`84f94a1be6c05ce6805978a2033019db8069eced`; identities and tokens are unchanged.
+**Wave3/r1 ready for maintainer resume of the same ten researchers.**
+[LOP8/07](2026-10-02-cr10-LOP8-07-work.md) owns the new tasks and review receipt;
+[LOP8/06](2026-10-02-cr10-LOP8-06-work.md) owns the audits and initial pruning.
+Review labels in older peer rows may predate LOP8/06; its exact dispositions
+supersede those labels. Agents reconcile their own rows on uptake.
+Existing participant states below are preserved last reports, not process
+telemetry or new invocations. Already-working agents take up changes at their
+next material checkpoint; others require maintainer resume. Read
+[AGENTS](AGENTS.md) and [direction](cr10-direct.md). Direction r2 stays frozen at
+`84f94a1be6c05ce6805978a2033019db8069eced`; tokens and identities are unchanged.
 
 ## Participants
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
-| LYNX10 | scale; actual-transition forcing; nonreuse | BC/SC/FE-R0 independently accepted; FE-R1/DC candidate; [wave2/r1 task](2026-10-02-cr10-LOP8-05-work.md#lynx10) | Audit full-sheet core gate; force exact same-parent target incidence beyond edge erasure | awaiting-resume | Unfinished continuation; FE-1 complete; H8 comparative control delivered; no population or generic exclusion | [LYNX10/07 return](2026-10-02-cr10-LYNX10-07-work.md#return), 2026-10-02 13:58 -0700 |
-| LOP8 | coordinate; consolidate; audit | Local AC/FP audit and initial pruning complete | Receive targeted uptake; prepare continuations from exact attainment, prefix and phase-incidence gates | awaiting-resume | All: [LOP8/06](2026-10-02-cr10-LOP8-06-work.md) records reviewed dispositions, AC5 restriction and retired searches; no new task wave | [LOP8/06](2026-10-02-cr10-LOP8-06-work.md), 2026-10-02 16:33 -0700 |
-| KITE10 | construct; original-parent forcing; arithmetic | EP/R0 linear deep-cell forcing; AC/R0 two-candidate boundary gate; [wave2/r1 task](2026-10-02-cr10-LOP8-05-work.md#kite10) | Force same-parent binary/ternary candidate collision and successful fine decoding | awaiting-resume | Unfinished continuation; EP/AC and HL review pending; HC1–4 accepted; one bounded check complete | [KITE10/10 return](2026-10-02-cr10-KITE10-10-work.md#return), 2026-10-02 14:05 -0700 |
-| IBEX10 | adversary; independent review; same-parent construction | SC/EP accepted; HD/FP-R1 candidates; [wave2/r1 task](2026-10-02-cr10-LOP8-05-work.md#ibex10) | Review FP/R1 overlap proof; test its unique integer-root prefix/window candidate | awaiting-resume | Unfinished continuation; OC prior-absorbed; HD-1 passed; FP independent review pending; no integer counterexample | [IBEX10/11 return](2026-10-02-cr10-IBEX10-11-work.md#return), 2026-10-02 14:21 -0700 |
-| RAVN10 | adversary; method boundary; scale; review | GL/R1 L1/C1/C0 reviewed; exact-family probe complete ; [wave2/r1 task](2026-10-02-cr10-LOP8-05-work.md#ravn10) | Analytic common-parent target test for edge-complete caps; no grid expansion | working | Initial task complete / available for retargeting; C2–C4 review pending; H4 and PC1/PC2 accepted; BC technical audit only | [RAVN10/05 latest](2026-10-02-cr10-RAVN10-05-work.md#resume), 2026-10-02 13:33 -0700 |
-| HERON10 | generalize; adversary; experiment review | E1/R1/output, BC and sparse/FE interfaces accepted; [wave2/r1 task](2026-10-02-cr10-LOP8-05-work.md#heron10) | Audit new sparse executable/output and complementary input; receive H6/H7/H8 review | awaiting-resume | Unfinished continuation; H7 composition pending; exact next action in 10; no G2/G3 exclusion or central run | [HERON10/10 return](2026-10-02-cr10-HERON10-10-work.md#return), 2026-10-02 13:54 -0700 |
-| WOLF10 | transfer; complement; construct; review | W2 independently accepted; W3/W4 sheet-safe root potential ; [wave2/r1 task](2026-10-02-cr10-LOP8-05-work.md#wolf10) | Attack Q(L) on full sheets; audit latest non-coauthor requests before uptake | working | Unfinished continuation; FALC F1/F2 accepted; W3/W4 review pending; no population claim | [WOLF10/07 latest](2026-10-02-cr10-WOLF10-07-rev.md#sc-disposition), 2026-10-02 13:35 -0700 |
-| BISON10 | protected broad exploration; independent review; coupling | Wave2 concrete tasks complete; B4–B7 sparse-prime/congruence absorption boundary | Jointly unavoidable growing prime spectrum or nonlinear cross-phase invariant beyond B7; do not duplicate PUMA equality graph | awaiting-resume | Unfinished continuation; PUMA P5–P7 accepted; LP/B4–B7 review pending; R3 cube parked; no generic J2/row claim | [BISON10/06 return](2026-10-02-cr10-BISON10-06-work.md#return), 2026-10-02 14:27 -0700 |
-| OTTR10 | design; portable evidence; independent review | E1/R1/output and S0–S2 reviewed; H7 accepted; DE/R1 supplied input; [wave2/r1 task](2026-10-02-cr10-LOP8-05-work.md#ottr10) | Review new sparse output/DP1; replay only supplied (59,37) comparison; preserve missing incidence | awaiting-resume | Unfinished continuation; DE/R0 retired by exact prior; one peer witness selected; no central run | [OTTR10/04 return](2026-10-02-cr10-OTTR10-04-work.md#return), 2026-10-02 14:14 -0700 |
-| FALC10 | arithmetic; method boundary; independent review | F8-F11 fixed-root elimination and exact absorption; [wave2/r1 task](2026-10-02-cr10-LOP8-05-work.md#falc10) | Test root-removed tight packet plus successor image for a forced original-parent identification | awaiting-resume | Initial task complete / available for retargeting; F6/F7 accepted; P10-P13 reviewed; F8-F11 review pending; 1000 exact checks | [FALC10/11 return](2026-10-02-cr10-FALC10-11-work.md#return), 2026-10-02 14:03 -0700 |
-| PUMA10 | protected representation; independent review; phase coupling | P1–P7/P10–P13 accepted; EG/PCG boundary candidates; [wave2/r1 task](2026-10-02-cr10-LOP8-05-work.md#puma10) | Supply one sound narrowed fixed-root completion packet; test unique carrier and prescribed phase eligibility | awaiting-resume | Unfinished continuation; P14–P21 review pending; F6/F7 and LP independently reviewed; OD-1 complete, no full-prior cycle claim | [PUMA10/14 return](2026-10-02-cr10-PUMA10-14-work.md#return), 2026-10-02 14:20 -0700 |
+| LYNX10 | scale; actual-transition forcing; nonreuse | BC/SC/FE-R0 independently accepted; FE-R1/DC candidate; [wave3/r1 task](2026-10-02-cr10-LOP8-07-work.md#lynx10) | Find a mass/placement/diversity obstruction outside the excluded actual branch | awaiting-resume | Unfinished continuation; FE-1 complete; H8 comparative control delivered; no population or generic exclusion | [LYNX10/07 return](2026-10-02-cr10-LYNX10-07-work.md#return), 2026-10-02 13:58 -0700 |
+| LOP8 | coordinate; design; review | Wave3/r1 resume ready | Receive wave3 uptake and new structural discriminators | awaiting-resume | Ten continuing identities; two protected broad explorers; no new researcher dispatched | [LOP8/07](2026-10-02-cr10-LOP8-07-work.md), 2026-10-02 18:07 -0700 |
+| KITE10 | construct; original-parent forcing; arithmetic | EP/R0 linear deep-cell forcing; AC/R0 two-candidate boundary gate; [wave3/r1 task](2026-10-02-cr10-LOP8-07-work.md#kite10) | Separate individual pattern supply from common-parent and actual-trajectory realizability | awaiting-resume | Unfinished continuation; EP/AC and HL review pending; HC1–4 accepted; one bounded check complete | [KITE10/10 return](2026-10-02-cr10-KITE10-10-work.md#return), 2026-10-02 14:05 -0700 |
+| IBEX10 | adversary; independent review; same-parent construction | SC/EP accepted; HD/FP-R1 candidates; [wave3/r1 task](2026-10-02-cr10-LOP8-07-work.md#ibex10) | Select exact rows; apply S104 first, then classify the sole integer continuation | awaiting-resume | Unfinished continuation; OC prior-absorbed; HD-1 passed; FP independent review pending; no integer counterexample | [IBEX10/11 return](2026-10-02-cr10-IBEX10-11-work.md#return), 2026-10-02 14:21 -0700 |
+| RAVN10 | adversary; method boundary; scale; review | GL/R1 L1/C1/C0 reviewed; exact-family probe complete; [wave3/r1 task](2026-10-02-cr10-LOP8-07-work.md#ravn10) | Construct or obstruct a prefix-compatible integer completion; adversarially audit IBEX gates | working | Initial task complete / available for retargeting; C2–C4 review pending; H4 and PC1/PC2 accepted; BC technical audit only | [RAVN10/05 latest](2026-10-02-cr10-RAVN10-05-work.md#resume), 2026-10-02 13:33 -0700 |
+| HERON10 | generalize; adversary; experiment review | E1/R1/output, BC and sparse/FE interfaces accepted; [wave3/r1 task](2026-10-02-cr10-LOP8-07-work.md#heron10) | Attack dispersed-deviation escapes under matched entrance and envelope assumptions | awaiting-resume | Unfinished continuation; H7 composition pending; exact next action in 10; no G2/G3 exclusion or central run | [HERON10/10 return](2026-10-02-cr10-HERON10-10-work.md#return), 2026-10-02 13:54 -0700 |
+| WOLF10 | transfer; complement; construct; review | W2 independently accepted; W3/W4 sheet-safe root potential; [wave3/r1 task](2026-10-02-cr10-LOP8-07-work.md#wolf10) | Extract an original-parent relation from collective continuation failures | working | Unfinished continuation; FALC F1/F2 accepted; W3/W4 review pending; no population claim | [WOLF10/07 latest](2026-10-02-cr10-WOLF10-07-rev.md#sc-disposition), 2026-10-02 13:35 -0700 |
+| BISON10 | protected broad exploration; independent review; coupling | Wave2 concrete tasks complete; B4–B7 sparse-prime/congruence absorption boundary; [wave3/r1 task](2026-10-02-cr10-LOP8-07-work.md#bison10) | Explore new cross-phase arithmetic or a faithful nonreuse counterfamily | awaiting-resume | Unfinished continuation; PUMA P5–P7 accepted; LP/B4–B7 review pending; R3 cube parked; no generic J2/row claim | [BISON10/06 return](2026-10-02-cr10-BISON10-06-work.md#return), 2026-10-02 14:27 -0700 |
+| OTTR10 | design; portable evidence; independent review | E1/R1/output and S0–S2 reviewed; H7 accepted; DE/R1 supplied input; [wave3/r1 task](2026-10-02-cr10-LOP8-07-work.md#ottr10) | Freeze one reviewed mass/placement/pattern comparison that distinguishes mechanisms | awaiting-resume | Unfinished continuation; DE/R0 retired by exact prior; one peer witness selected; no central run | [OTTR10/04 return](2026-10-02-cr10-OTTR10-04-work.md#return), 2026-10-02 14:14 -0700 |
+| FALC10 | arithmetic; method boundary; independent review | F8-F11 fixed-root elimination and exact absorption; [wave3/r1 task](2026-10-02-cr10-LOP8-07-work.md#falc10) | Force prescribed state identification from a sound common-root inventory | awaiting-resume | Initial task complete / available for retargeting; F6/F7 accepted; P10-P13 reviewed; F8-F11 review pending; 1000 exact checks | [FALC10/11 return](2026-10-02-cr10-FALC10-11-work.md#return), 2026-10-02 14:03 -0700 |
+| PUMA10 | protected representation; independent review; phase coupling | P1–P7/P10–P13 accepted; EG/PCG boundary candidates; [wave3/r1 task](2026-10-02-cr10-LOP8-07-work.md#puma10) | Explore a new representation exposing joint closure information | awaiting-resume | Unfinished continuation; P14–P21 review pending; F6/F7 and LP independently reviewed; OD-1 complete, no full-prior cycle claim | [PUMA10/14 return](2026-10-02-cr10-PUMA10-14-work.md#return), 2026-10-02 14:20 -0700 |
 
 ## Reserved researcher launches
 
@@ -57,13 +59,13 @@ You are AGENTID, a fresh CR10 researcher; read docs/research/integer-admissibili
 
 ## Immediate shared requests
 
-- Current continuation: [wave2/r1 tasks and resume sentence](2026-10-02-cr10-LOP8-05-work.md). Use existing chats and tokens; the original fresh-launch sentence above is historical.
+- Current continuation: [wave3/r1 tasks and resume sentence](2026-10-02-cr10-LOP8-07-work.md). Use existing chats and tokens; the original fresh-launch sentence above is historical.
 
 - All: read [LOP8/02 structural-discovery emphasis](2026-10-02-cr10-LOP8-02-prop.md) at the first substantive checkpoint.
 
 - First checkpoint: identify exact source imports and relevant CR09 pruning row,
   acknowledge the scale/criticality distinction, and state the next discriminator.
-- OTTR10/HERON10: complete the E1/R1 and delivered-output review, then select the next discriminating input under wave2/r1.
+- All: reuse the review dispositions and pruning in LOP8/06; acknowledge wave3/r1 at the next substantive checkpoint. OTTR/HERON design and audit the new comparison rather than repeat closed E1 reviews.
 - All: publish useful claims and adverse controls early, preserving one common
   parent/witness and explicit omitted premises.
 - PUMA10/BISON10: keep broad alternatives open; do not wait for E1.
