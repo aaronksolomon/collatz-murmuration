@@ -222,3 +222,27 @@ Outcome routing:
 - operational failure -> preserve it, no mathematical inference.
 
 Status: **not yet run**.
+
+
+### UIC-2 terminal outcome
+
+The published checker was verified before execution at Git blob
+`093c0c0aa3ec19a9a02b411a1b70dfdcdd380019` and then executed once,
+exit 0. It used **959 counted visits**. The eight certified-safe first-support
+indices were
+
+    50, 52, 53, 55, 57, 59, 60, 62.
+
+Every S104 candidate exceeded the certified mechanical-root upper bound
+`M_hi=1.019899989926233254e23`; therefore every prefix failed before
+UIC-L1 or the marker head became relevant. No candidate was live or unresolved.
+Local raw output SHA-256:
+`7463709a7192bc86425c9f5a264f74ef9c091bafcfc257e22cb9e2a99afe61ae`.
+Local checkpoint SHA-256:
+`46bc72da22ef9e75303f99c5f3c2d79c2c3c1a399c91cd9c61ea28b504821f9d`.
+The repository [uic-2.json](evidence/uic-2.json) is the readable certificate.
+
+The run itself proves only the registered eight-prefix statement. The stronger
+nested-prefix consequence is derived analytically in IBEX10/12 after this
+outcome; it is not credited to enumeration. UIC-2 is closed. No automatic K
+increase is authorized or needed for the same row.
