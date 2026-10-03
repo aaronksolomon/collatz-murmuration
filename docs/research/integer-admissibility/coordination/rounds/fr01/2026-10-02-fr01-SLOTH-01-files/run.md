@@ -307,3 +307,27 @@ Execution budget: one local Python process, standard Fraction/Decimal exact
 arithmetic; 2 rational comparisons and <=24 intervals/<100 event segments;
 no randomness, network, dependencies or adaptive cases. A passing result is
 only arithmetic evidence for the stated P6 necessity, not a witness/exclusion.
+
+
+### Run 6 result
+
+Executed once after publication of the Run 6 preregistration using Python
+standard exact Fraction/Decimal arithmetic and an interval-event sweep.
+
+```text
+predicate_R_h7 True
+predicate_Z_h6 True
+xsharp_lt_mplus True
+BR_num_bits 170
+BR_den_bits 169
+BZ_num_bits 277
+BZ_den_bits 277
+h=7 W=11 A=19646863616 min_hits=0 max_hits=2 witness=87066549035
+h=7 W=12 A=19646863616 min_hits=1 max_hits=2 witness=6617799730
+h=6 W=11 A=22921340885 min_hits=0 max_hits=3 witness=90341026304
+h=6 W=12 A=22921340885 min_hits=1 max_hits=3 witness=9892276999
+```
+
+Disposition: PASS. Both fixed corridor predicates hold. Every 12-phase block
+meets F_7 and F_6, while an 11-phase avoiding block exists for each; the
+independent minima/maxima agree with OKAPI. No other h or W was evaluated.
