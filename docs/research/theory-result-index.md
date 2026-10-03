@@ -11322,3 +11322,12 @@ corrections and unselected candidates, with precise reopening conditions.
 
 [CR10 selective pruning and review receipt](integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-LOP8-09-int.md)
 retains PN horizon corrections, OE scope, finite NI controls and pending neighboring claims.
+
+
+## CR10 standalone generalization — 2026-10-03
+
+- **[Fractional arc demands and simultaneous cofactor reuse (RBN-R14)](integer-admissibility/direct-exclusion/reciprocal-band-norm/results/RBN-arc-demand-results.md).** — *Proved; Bound Result.* Fractional demands on actual arcs obey a common step-load constraint and share one closure budget. Partition demands bound the geometric mean of reduced endpoint cofactors. The inverse-polynomial carrier consequence improves separate spacing, but is dominated at the exponential orbit-ceiling scale by RBN-R13. No arc or carrier occurrence is forced.
+- **[Depth-density, parent-mass and root transfer (TRA-S134)](integer-admissibility/shared-research/tractable-row-atlas/results/TRA-depth-mass-results.md).** — *Proved uniform corollary; conditional asymptotic sharpening; Bound Result.* Bounded mechanical-weight contrast converts supplied depth density into total parent mass/root headroom, yielding $c/(c+2c_\theta)$ under TRA-S132. Exact sorted-weight localization remains stronger. No prescribed-filter attainment follows.
+
+[Standalone generalization disposition](integer-admissibility/coordination/rounds/cr10/2026-10-03-cr10-LOP8-10-work.md#final-review-and-selective-integration)
+preserves prior comparisons, dominated applications and the missing forcing transfer.

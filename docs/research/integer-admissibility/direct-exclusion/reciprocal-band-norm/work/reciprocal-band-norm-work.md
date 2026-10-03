@@ -1255,3 +1255,17 @@ The next local question is compulsory demand on an actual common partition,
 with an all-smooth/nonincident alternative retaining the same phase windows.
 
 [CR10 review, pruning and scope guardrails](../../../coordination/rounds/cr10/2026-10-02-cr10-LOP8-09-int.md).
+
+
+## Entry 11 — Simultaneous cofactor demand (2026-10-03)
+
+Promoted [RBN-R14](../results/RBN-arc-demand-results.md) after independent
+analytic and assembly review. A pointwise fractional load controls repeated
+arc charges; a partition bound retains all reduced cofactors through their
+geometric mean. This consolidates the RBN closure measure and FT4/FT5 spacing.
+The improved inverse-polynomial coefficient is dominated by RBN-R13 at the
+exponential orbit ceiling and is supporting there. The meaningful next input
+is compulsory actual arc/cofactor demand, possibly composite, on one witness.
+No search, paid call or external estimate was used.
+
+[Standalone review and pruning receipt](../../../coordination/rounds/cr10/2026-10-03-cr10-LOP8-10-work.md).

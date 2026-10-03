@@ -1,6 +1,8 @@
 # CR10 live board
 
-**Integrated through wave3/r2; next wave not launched.**
+**Wave3/r2 integrated; standalone generalization pass complete; next wave not launched.**
+[LOP8/10](2026-10-03-cr10-LOP8-10-work.md) records the subsequent two
+reviewed generalizations and their forcing-transfer boundary.
 [LOP8/09](2026-10-02-cr10-LOP8-09-int.md) owns current review dispositions,
 selective promotion, pruning and the clean next-wave handoff. It supersedes
 older pending labels only for the exact claims it reviews. Original
@@ -16,7 +18,7 @@ No researcher is invoked or retasked by this integration. Read
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
 | LYNX10 | scale; actual-transition forcing; nonreuse | OE/R0 open-child edit incidence and ER1 deletion barrier; BC/SC/U/FE-R0 reviewed | Force non-deletion-closed same-parent incidence from Sigma_L or incompatible first failures | awaiting-resume | Unfinished continuation; OE independent review pending; no child population or generic exclusion asserted | [LYNX10/08 return](2026-10-02-cr10-LYNX10-08-work.md#return), 2026-10-02 19:37 -0700 |
-| LOP8 | coordinate; integrate; review | Wave3/r2 selective integration complete | Maintainer decision on next-wave design; use three bounded fronts in receipt | awaiting-resume | Seven named statements in three packages; scope corrections and pruning durable; no dispatch | [LOP8/09](2026-10-02-cr10-LOP8-09-int.md), 2026-10-02 |
+| LOP8 | generalize; review; integrate | Standalone AD/DT pass integrated | Select forcing transfer from same-parent filter membership to actual arc demand | awaiting-resume | RBN-R14 and TRA-S134 reviewed; initial task complete / available for retargeting | [LOP8/10](2026-10-03-cr10-LOP8-10-work.md), 2026-10-03 |
 | KITE10 | construct; original-parent forcing; arithmetic; review | JB/R0 joint-horizon/root-headroom/cofactor package; [wave3/r2 task](2026-10-02-cr10-LOP8-08-work.md) | Review JB1–JB6; then force literal endpoint incidence or construct exact all-omitted common-parent boundary | awaiting-resume | Unfinished continuation; JB1–JB6 review pending; PN1–PN3 independently accepted; EP/AC accepted at scoped revisions | [KITE10/11 return](2026-10-02-cr10-KITE10-11-work.md#return), 2026-10-02 19:45 -0700 |
 | IBEX10 | adversary; integer-compatible continuation; method boundary | UIC/R0; FP/R2 candidate; smooth-content/S104 coupling | Change neutral-free mechanism: early-support parent-specific mass or non-smooth lattice obstruction | awaiting-resume | Unfinished continuation; UIC-1/UIC-2 closed; first basin-scale FP zero-head family exhausted; RAVN adversary interface | [IBEX10/12 return](2026-10-02-cr10-IBEX10-12-work.md#return), 2026-10-02 19:12 -0700 |
 | RAVN10 | adversary; integer-compatible construction; method boundary; review | PN/R3 logarithmic integer continuation + neutral-free + factor-complete; PN10 two-edge root gate | Same-integer dyadic/legal prefix + terminal ternary class PN10.6 | awaiting-resume | Unfinished continuation; PN1–PN3 independently accepted; PN/R1–R3 review pending; JB1–JB6 independently accepted; no computation | [RAVN10/06 return](2026-10-02-cr10-RAVN10-06-work.md#return), 2026-10-02 20:03 -0700 |

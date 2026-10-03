@@ -2102,3 +2102,17 @@ integer realization remains the successor question; larger rational assignment
 counts are parked. Original review and independent assembly review were reused.
 
 [CR10 review, pruning and scope guardrails](../../../coordination/rounds/cr10/2026-10-02-cr10-LOP8-09-int.md).
+
+
+## Entry 36 — Depth tails, total parent mass and root headroom (2026-10-03)
+
+Promoted [TRA-S134](../results/TRA-depth-mass-results.md) after independent
+analytic and assembly review. The contrast-controlled transfer sharpens
+TRA-S133's headroom constant and identifies the exact total-parent mass
+normalization. WFE-W8/W9's exact sorted-weight bounds remain stronger priors.
+No prescribed removable filter or target attainment is supplied; a positive
+fraction of deep columns need not force a child. The next input is a closure-
+forced membership/realization relation, not additional root headroom.
+No computation was needed.
+
+[Standalone review and pruning receipt](../../../coordination/rounds/cr10/2026-10-03-cr10-LOP8-10-work.md).
