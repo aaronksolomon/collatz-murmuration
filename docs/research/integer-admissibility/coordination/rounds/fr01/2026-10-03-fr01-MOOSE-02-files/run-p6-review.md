@@ -8,3 +8,12 @@
 - **Limits:** 4 coverage panels, at most 24 interval endpoints each; constant-size exact integers/Fractions; Python standard library only; no network/dependencies; no search outside the preregistered `{h,W}` panel.
 - **Evidence rule:** acceptance requires both arithmetic inequalities and exact 12-block coverage, with an 11-block gap as the sharp-panel control. Semantic transfer to defect coefficients is reviewed separately from these calculations.
 - **Artifacts:** source `code/review_okapi_p6.py`; result under `results/`.
+
+## Outcome
+
+- PASS: exact rational checks give `B_R^7>2` and `B_Z^6>2`.
+- PASS: every 12-phase block meets both `F_7` and `F_6`; minimum overlap is 1.
+- Sharp fixed-panel controls: an 11-phase avoiding block exists for each set.
+- Independent avoiding residues match the author evidence: `87066549035` for `F_7`, `90341026304` for `F_6`.
+- Exact panel output: [results/moose-p6-review.json](results/moose-p6-review.json).
+- Semantic disposition recorded in MOOSE/02: P6-R accepted at R1/R2 carrier scope; P6-Z accepted only at its genuine-target scope.
