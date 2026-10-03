@@ -235,3 +235,29 @@ Execution budget: one local Python process, standard exact integers, exactly
 320 inequalities, no randomness, no dependency installation, no network and
 no adaptive extension. Survival is only a necessary corridor-gap condition,
 not a witness.
+
+
+### Run 5 result
+
+Executed once after publication of the Run 5 preregistration using Python
+standard exact integers.
+
+```text
+M 84782316550432407028588866402
+H=61 survivors 1 2 3
+H=62 survivors 1
+H=63 survivors 1
+H=64 survivors none
+H=65 survivors none
+H=66 survivors none
+H=67 survivors none
+H=68 survivors none
+H=69 survivors none
+H=70 survivors none
+first_empty_height 64
+cases 320
+```
+
+Disposition: PASS. The independent exact panel matches QUAIL-Q7's reported
+necessary-condition filter. No root/corridor cases or heights outside 61--70
+were tested.
