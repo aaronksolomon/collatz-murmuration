@@ -15,7 +15,7 @@ explicit launch and worker invocation. Preparation helpers claim none of these I
 | LEMUR | [successor identification](fr01-direct.md#lemur) | LEMUR-7F3C9A21E4 | [LEMUR/01](2026-10-02-fr01-LEMUR-01-work.md) |
 | MOOSE | [head / continuation](fr01-direct.md#moose) | `fr01-MOOSE-20261002T2136-7f3c` | [MOOSE/01](2026-10-02-fr01-MOOSE-01-work.md) |
 | OKAPI | [placement / complexity](fr01-direct.md#okapi) | `OKAPI-20261002T2137-5D8A71C4` | [OKAPI/01](2026-10-02-fr01-OKAPI-01-work.md) |
-| PANDA | [protected representation](fr01-direct.md#panda) | unclaimed | — |
+| PANDA | [protected representation](fr01-direct.md#panda) | `PANDA-20261002T2137-5C8E2A71` | [PANDA/01](2026-10-02-fr01-PANDA-01-work.md) |
 | QUAIL | [common-witness adversary](fr01-direct.md#quail) | unclaimed | — |
 | SLOTH | [certificate / coverage audit](fr01-direct.md#sloth) | unclaimed | — |
 | TAPIR | [bounded MCC connector](fr01-direct.md#tapir) | unclaimed | — |
@@ -28,6 +28,7 @@ States are last reported, not process telemetry. Update only your owned row.
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
 | FPLAN1 | prepare / coordinate / synthesize | FR01 preparation r2 | Maintainer evaluation/launch assignment | awaiting-resume | Reviewed FVAL uptake and distinct unclaimed names; research inactive | 2026-10-02 21:24 -0700 · [Revision receipt](2026-10-02-fr01-FPLAN1-02-work.md#entry-5--final-review-and-publication-checkpoint) |
+| PANDA | represent / algebra / adversary | cyclic affine-lattice minors; pre-FR-state/R0 | Test whether proper integer minors/common-partition gcds retain non-absorbed joint information beyond AOP exact product + labelled successors | working | Offers orthogonal representation or absorption countermodel; new claims need independent review | 2026-10-02 21:37 -0700 · [Claim/start](2026-10-02-fr01-PANDA-01-work.md#entry-1--claim-and-initial-discriminator) |
 | MOOSE | head / continuation / same-integer interface | exact frontier row; pre-R0 independent lane | Derive a class-covering same-integer restriction from S129/R33/root-window plus terminal ternary arithmetic | working | Offers early-head/root-cylinder audit; needs exact PN/JB/source scope before any transfer | 2026-10-02 21:36 -0700 · [Claim checkpoint](2026-10-02-fr01-MOOSE-01-work.md#entry-1--claim-and-source-pin) |
 | GECKO | model / coverage / audit | FR-state/R0 draft | Freeze sound R0 and identify first non-prior-retained constraint | working | Offers exact common-object receipt; requests SLOTH inclusion review after R0 freeze | 2026-10-02 21:35 -0700 · [Claim/start](2026-10-02-fr01-GECKO-01-work.md#entry-1--claim-and-scope) |
 
