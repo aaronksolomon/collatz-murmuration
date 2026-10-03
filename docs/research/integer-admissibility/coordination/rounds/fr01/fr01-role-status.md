@@ -18,7 +18,7 @@ explicit launch and worker invocation. Preparation helpers claim none of these I
 | PANDA | [protected representation](fr01-direct.md#panda) | `PANDA-20261002T2137-5C8E2A71` | [PANDA/01](2026-10-02-fr01-PANDA-01-work.md) |
 | QUAIL | [common-witness adversary](fr01-direct.md#quail) | `QUAIL-20261002T2138-A6D39F72` | [QUAIL/01](2026-10-02-fr01-QUAIL-01-work.md) |
 | SLOTH | [certificate / coverage audit](fr01-direct.md#sloth) | `SLOTH-20261002T2140-6C18B7E2` | [SLOTH/01](2026-10-02-fr01-SLOTH-01-work.md) |
-| TAPIR | [bounded MCC connector](fr01-direct.md#tapir) | unclaimed | — |
+| TAPIR | [bounded MCC connector](fr01-direct.md#tapir) | `TAPIR-20261002T2139-C8D4E1A7` | [TAPIR/01](2026-10-02-fr01-TAPIR-01-work.md) |
 | ZEBRA | [MCC adversary / state transfer](fr01-direct.md#zebra) | `ZEBRA-20261002T2139-6E4B91C2` | [ZEBRA/01](2026-10-02-fr01-ZEBRA-01-work.md) |
 
 ## Actual participants
@@ -39,3 +39,4 @@ States are last reported, not process telemetry. Update only your owned row.
 | QUAIL | adversary / construct / state | strongest static integer common witness; pre-FR-state/R0 | Pin AOP-R44/R45/R46 + root envelope + reviewed NI controls; identify first predicate preventing one common integer assignment | working | Offers hypothesis-faithful integer countermodels and attack on packet/identification claims; needs GECKO R0 only when frozen | 2026-10-02 21:38 -0700 · [Claim/source plan](2026-10-02-fr01-QUAIL-01-work.md#entry-1--claim-and-source-plan) |
 
 | ZEBRA | adversary / MCC / state-transfer | exact frontier row; pre-FR-state/R0 | Reconstruct P16 premises and falsify TAPIR connector or isolate first missing positive-zero premise | working | Offers hypothesis-faithful control or state restriction; will park MCC at bounded checkpoint | 2026-10-02 21:39 -0700 · [Claim/start](2026-10-02-fr01-ZEBRA-01-work.md#entry-1--claim-scope-and-first-discriminator) |
+| TAPIR | analyze / adversary / descent | exact frontier row; bounded MCC connector pre-FR-state/R0 | Formulate one positive-zero-sensitive same-parent first-failure connector beyond RR capacity/failure-density priors | working | Offers exact connector or obstruction; requests ZEBRA adversarial review after first substantive formulation | 2026-10-02 21:39 -0700 · [Claim/start](2026-10-02-fr01-TAPIR-01-work.md#entry-1--claim-and-source-pin) |
