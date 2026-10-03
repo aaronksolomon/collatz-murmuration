@@ -1241,3 +1241,17 @@ The audit separates the claims as follows:
 The results file and theory result index now state this boundary explicitly.
 Earlier append-only entries that called the domain bound simply “Hercher's”
 are retained as provenance and are superseded by this audit entry.
+
+
+## Entry 10 — Common-partition arithmetic budget (2026-10-02)
+
+Promoted RBN-R13 in [the selected proof](../results/RBN-carrier-budget-results.md).
+FT7's prime-reuse inequality generalizes to the product of endpoint gcds over
+any one partition of an actual cycle, with a sharp positive-exponent block
+envelope. Prime and composite carriers share this one budget; different
+partitions cannot be charged independently. The generalization received an
+independent analytic review. No prime occurrence or roughness demand follows.
+The next local question is compulsory demand on an actual common partition,
+with an all-smooth/nonincident alternative retaining the same phase windows.
+
+[CR10 review, pruning and scope guardrails](../../../coordination/rounds/cr10/2026-10-02-cr10-LOP8-09-int.md).

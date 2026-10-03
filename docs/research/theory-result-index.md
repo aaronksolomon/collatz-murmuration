@@ -11309,3 +11309,16 @@ claims; it is the round's anti-rediscovery map, not another theorem authority.
 [CR09 pruning and integration disposition](integer-admissibility/coordination/rounds/cr09/2026-10-01-cr09-LOP8-17-int.md#pruning-disposition)
 preserves reviewed projection frontiers, P4 nonfiring controls, endpoint controls,
 corrections and unselected candidates, with precise reopening conditions.
+
+
+## CR10 selected integration — 2026-10-02
+
+- **[Sparse attained-child branch exclusion (RR-R66–R67)](integer-admissibility/descent-completion/relative-response/results/RR-sparse-child-results.md).** — *Proved conditional; Bound Result.* RR-R66 excludes the actual survivor-rich branch for $u\ge4096$; RR-R67 closes smaller sizes with the retained basin premise and gives $M\le R$, $F\ge q$. The complementary regime remains open.
+- **[Cyclic forbidden-band packing (TRA-S130)](integer-admissibility/shared-research/tractable-row-atlas/results/TRA-joint-horizon-results.md#tra-s130-cyclic-forbidden-band-packing).** — *Proved; Bound Result.* A common endpoint-difference band bounds cyclic set density and local placement.
+- **[Cofactor-sensitive endpoint bands (TRA-S131)](integer-admissibility/shared-research/tractable-row-atlas/results/TRA-joint-horizon-results.md#tra-s131-same-parent-endpoint-bands-with-full-cofactor-dependence).** — *Proved; Bound Result.* Same-parent separation at several horizons supplies one forbidden-band packing inequality.
+- **[Logarithmic-depth majority and placement (TRA-S132)](integer-admissibility/shared-research/tractable-row-atlas/results/TRA-joint-horizon-results.md#tra-s132-strict-logarithmic-depth-majority-and-local-placement).** — *Proved conditional; Bound Result.* Under the stated moderate-criticality, cofactor and entropy assumptions, a strict majority of columns have logarithmic depth; area, antichain and adjacent-column consequences retain that domain.
+- **[Canonical-root headroom and selected width (TRA-S133)](integer-admissibility/shared-research/tractable-row-atlas/results/TRA-joint-horizon-results.md#tra-s133-actual-canonical-root-headroom-and-the-selected-width-boundary).** — *Proved conditional; Bound Result.* Actual root has positive fractional headroom while the specified fine-family width occupies $o(J)$ possible increments. No actual child is forced.
+- **[Common-partition gcd budget and prime reuse (RBN-R13)](integer-admissibility/direct-exclusion/reciprocal-band-norm/results/RBN-carrier-budget-results.md).** — *Proved; Bound Result.* Products of endpoint gcds on one actual-cycle partition obey sharp positive-block envelopes and are below $2^z3^u$. Prime reuse is a corollary, with eventual bounds four or three at the licensed orbit-ceiling scale. No prime occurrence is forced.
+
+[CR10 selective pruning and review receipt](integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-LOP8-09-int.md)
+retains PN horizon corrections, OE scope, finite NI controls and pending neighboring claims.

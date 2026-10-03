@@ -636,3 +636,16 @@ population nor saturation is forced. Old edge, CRT and affine-control scope
 corrections remain discoverable. No numerical research or paid call was used.
 
 [CR09 pruning, source reviews and retained boundaries](../../../coordination/rounds/cr09/2026-10-01-cr09-LOP8-17-int.md#pruning-disposition).
+
+
+## Entry 18 — Sparse attained children close the survivor-rich branch (2026-10-02)
+
+Promoted RR-R66–R67 in [the selected proof](../results/RR-sparse-child-results.md).
+SC/R0 supplies an attained-child contradiction for $u\ge4096$; H7 supplies
+the small-size basin composition and H7b the exact complementary bound.
+Original reviews were reused; the new assembly received independent fidelity
+review. This is a branch exclusion, not a whole-row exclusion. The next local
+question is same-parent compulsory incidence or a relation among first exits;
+increasing rejection percentages is not itself a target.
+
+[CR10 review, pruning and scope guardrails](../../../coordination/rounds/cr10/2026-10-02-cr10-LOP8-09-int.md).

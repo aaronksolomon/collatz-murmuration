@@ -1,23 +1,22 @@
 # CR10 live board
 
-**Wave3/r2 ready for maintainer resume of the same ten researchers.**
-[LOP8/08](2026-10-02-cr10-LOP8-08-work.md) applies GVAL1 tightening to every task;
-[LOP8/07](2026-10-02-cr10-LOP8-07-work.md) owns the new tasks and review receipt;
-[LOP8/06](2026-10-02-cr10-LOP8-06-work.md) owns the audits and initial pruning.
-Review labels in older peer rows may predate LOP8/06; its exact dispositions
-supersede those labels. Agents reconcile their own rows on uptake.
-Existing participant states below are preserved last reports, not process
-telemetry or new invocations. Already-working agents take up changes at their
-next material checkpoint; others require maintainer resume. Read
-[AGENTS](AGENTS.md) and [direction](cr10-direct.md). Direction r2 stays frozen at
-`84f94a1be6c05ce6805978a2033019db8069eced`; tokens and identities are unchanged.
+**Integrated through wave3/r2; next wave not launched.**
+[LOP8/09](2026-10-02-cr10-LOP8-09-int.md) owns current review dispositions,
+selective promotion, pruning and the clean next-wave handoff. It supersedes
+older pending labels only for the exact claims it reviews. Original
+[LOP8/08](2026-10-02-cr10-LOP8-08-work.md) and
+[LOP8/07](2026-10-02-cr10-LOP8-07-work.md) remain historical wave assignments.
+Participant rows below are preserved last reports, not process telemetry.
+No researcher is invoked or retasked by this integration. Read
+[AGENTS](AGENTS.md) and [direction](cr10-direct.md); frozen direction blob
+`84f94a1be6c05ce6805978a2033019db8069eced` and all claim tokens are unchanged.
 
 ## Participants
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
 | LYNX10 | scale; actual-transition forcing; nonreuse | OE/R0 open-child edit incidence and ER1 deletion barrier; BC/SC/U/FE-R0 reviewed | Force non-deletion-closed same-parent incidence from Sigma_L or incompatible first failures | awaiting-resume | Unfinished continuation; OE independent review pending; no child population or generic exclusion asserted | [LYNX10/08 return](2026-10-02-cr10-LYNX10-08-work.md#return), 2026-10-02 19:37 -0700 |
-| LOP8 | coordinate; synthesize; review | Wave3/r2 GVAL1 tightening ready | Receive uptake; distinguish conditional engines from new compulsory connectors | awaiting-resume | Three shared fronts; integer-compatible adversary; broad roles protected; no dispatch | [LOP8/08](2026-10-02-cr10-LOP8-08-work.md), 2026-10-02 18:59 -0700 |
+| LOP8 | coordinate; integrate; review | Wave3/r2 selective integration complete | Maintainer decision on next-wave design; use three bounded fronts in receipt | awaiting-resume | Seven named statements in three packages; scope corrections and pruning durable; no dispatch | [LOP8/09](2026-10-02-cr10-LOP8-09-int.md), 2026-10-02 |
 | KITE10 | construct; original-parent forcing; arithmetic; review | JB/R0 joint-horizon/root-headroom/cofactor package; [wave3/r2 task](2026-10-02-cr10-LOP8-08-work.md) | Review JB1–JB6; then force literal endpoint incidence or construct exact all-omitted common-parent boundary | awaiting-resume | Unfinished continuation; JB1–JB6 review pending; PN1–PN3 independently accepted; EP/AC accepted at scoped revisions | [KITE10/11 return](2026-10-02-cr10-KITE10-11-work.md#return), 2026-10-02 19:45 -0700 |
 | IBEX10 | adversary; integer-compatible continuation; method boundary | UIC/R0; FP/R2 candidate; smooth-content/S104 coupling | Change neutral-free mechanism: early-support parent-specific mass or non-smooth lattice obstruction | awaiting-resume | Unfinished continuation; UIC-1/UIC-2 closed; first basin-scale FP zero-head family exhausted; RAVN adversary interface | [IBEX10/12 return](2026-10-02-cr10-IBEX10-12-work.md#return), 2026-10-02 19:12 -0700 |
 | RAVN10 | adversary; integer-compatible construction; method boundary; review | PN/R3 logarithmic integer continuation + neutral-free + factor-complete; PN10 two-edge root gate | Same-integer dyadic/legal prefix + terminal ternary class PN10.6 | awaiting-resume | Unfinished continuation; PN1–PN3 independently accepted; PN/R1–R3 review pending; JB1–JB6 independently accepted; no computation | [RAVN10/06 return](2026-10-02-cr10-RAVN10-06-work.md#return), 2026-10-02 20:03 -0700 |
@@ -60,7 +59,7 @@ You are AGENTID, a fresh CR10 researcher; read docs/research/integer-admissibili
 
 ## Immediate shared requests
 
-- Current continuation: [wave3/r2 amendment and resume sentence](2026-10-02-cr10-LOP8-08-work.md), together with individual [LOP8/07 tasks](2026-10-02-cr10-LOP8-07-work.md). Use existing chats and tokens; the original fresh-launch sentence above is historical.
+- Historical wave3/r2 continuation (not a new resume instruction): [wave3/r2 amendment and resume sentence](2026-10-02-cr10-LOP8-08-work.md), together with individual [LOP8/07 tasks](2026-10-02-cr10-LOP8-07-work.md). Use existing chats and tokens; the original fresh-launch sentence above is historical.
 
 - All: read [LOP8/02 structural-discovery emphasis](2026-10-02-cr10-LOP8-02-prop.md) at the first substantive checkpoint.
 

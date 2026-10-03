@@ -2089,3 +2089,16 @@ hard boundary scales; use the Eliahou Lean project only as a verification
 companion; do not redirect research toward modular-phase receivers or exact
 mechanical-tail classifications without a new acquisition theorem connecting
 them to legal zero fibers.
+
+
+## Entry 35 — Joint-horizon compatibility and root headroom (2026-10-02)
+
+Promoted TRA-S130–S133 in [the selected proof](../results/TRA-joint-horizon-results.md).
+One finite cyclic packing lemma consolidates JB1–JB6 into cofactor-dependent
+endpoint bands, strict logarithmic-depth majority/local placement, and root
+headroom. The entropy and moderate-criticality conditions remain explicit.
+Selected-width growth does not give neutral attainment. Exact same-parent
+integer realization remains the successor question; larger rational assignment
+counts are parked. Original review and independent assembly review were reused.
+
+[CR10 review, pruning and scope guardrails](../../../coordination/rounds/cr10/2026-10-02-cr10-LOP8-09-int.md).
