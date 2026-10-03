@@ -99,3 +99,41 @@ terminal_heights 77
 Disposition: PASS. The independently recomputed weighted Motzkin-prefix count
 matches OKAPI exactly, and the preregistered D2 inequality holds. No other
 denominator was evaluated.
+
+
+## Run 3 preregistration — OKAPI-D3
+
+Preregistered 2026-10-03 08:26 -0700 before execution.
+
+Purpose: independently replay the single OKAPI-D3 arithmetic certificate at
+q=46. This run does not scan neighboring q values and does not test a placement
+claim.
+
+Fixed data:
+- length = 80;
+- initial Motzkin height = 4;
+- q = 46;
+- up/down weight = 1;
+- level weight = q-2 = 44;
+- M = 3,370,832,656.
+
+Compute Z by exact weighted dynamic programming. Start with weight 1 at height
+4. For each of 80 symbols, add an up step of weight 1, a level step of weight
+44, and a down step of weight 1 only from positive height. Z is the sum of all
+terminal-height weights.
+
+Then compare exactly
+
+```text
+L = M^46 * 44^3520
+R = 161^46 * Z^46
+```
+
+The run passes exactly when L > R. Report Z, whether it equals OKAPI's
+published decimal Z_46^(4), left/right bit lengths, and the boolean comparison.
+
+Execution budget: one local Python process using built-in arbitrary-precision
+integers; 80 DP layers with at most 85 heights, one fixed comparison, no
+randomness, no dependency installation, no network, no adaptive parameters,
+well below 100,000 visited DP states. Stop after the displayed fields. A failed
+predicate remains a failed independent review.
