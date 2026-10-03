@@ -631,3 +631,126 @@ The remaining generic escape is therefore **linear support with substantial
 but potentially sublinear transition complexity, placed high enough to avoid
 the low-height pattern pressure**. A next exclusion step needs a same-parent
 weighted-placement or arithmetic relation, not another support count.
+
+
+<a id="gpd6"></a>
+## GPD6 — gcd-free numerator headroom forced by linear support
+
+GPD5 has a weighted consequence that does **not** require extending the
+coprime Ferrers-sheet/cell dictionary.
+
+For any legal profile,
+[
+ho(L)
+=
+sum_{t=0}^{u-1}
+2^{m_t-L_t}3^{u-1-t},
+qquad
+ho_{m mech}
+=
+sum_{t=0}^{u-1}
+2^{m_t}3^{u-1-t}.
+]
+Hence exactly
+[
+oxed{
+ho_{m mech}-ho(L)
+=
+sum_{t=0}^{u-1}
+2^{m_t}3^{u-1-t}(1-2^{-L_t}).
+}
+	ag{GPD.37}
+]
+
+For every (tge1),
+[
+m_t=leftlfloorrac{tn}{u}ightfloor
+>
+rac{tlog_2 3}{1}-1
+]
+because (D>0) gives (n/u>log_2 3). Therefore
+[
+2^{m_t}3^{u-1-t}>rac{3^{u-1}}2.
+	ag{GPD.38}
+]
+Also (L_0=0), so every positive-height phase has (tge1), and
+[
+L_t>0Longrightarrow1-2^{-L_t}gerac12.
+]
+Thus
+[
+ho_{m mech}-ho(L)
+>
+rac{sigma(L)3^{u-1}}4.
+	ag{GPD.39}
+]
+
+Apply GPD5:
+[
+oxed{
+ho_{m mech}-ho(L)
+>
+rac{u,3^u}{24576}.
+}
+	ag{GPD.40}
+]
+
+For a positive zero, write
+[
+x_L=rac{ho(L)}D,
+qquad
+m_{m mech}=rac{ho_{m mech}}D,
+qquad
+D=3^u(Lambda-1).
+]
+Then
+[
+oxed{
+m_{m mech}-x_L
+>
+rac{u}{24576(Lambda-1)}.
+}
+	ag{GPD.41}
+]
+
+The elementary gcd-free mechanical estimate
+[
+ho_{m mech}<rac u3,2^n
+]
+gives
+[
+m_{m mech}
+<
+rac{uLambda}{3(Lambda-1)}.
+	ag{GPD.42}
+]
+Combining GPD.41–GPD.42 yields the relative root-headroom bound
+[
+oxed{
+rac{x_L}{m_{m mech}}
+<
+1-rac1{8192Lambda}.
+}
+	ag{GPD.43}
+]
+
+### Prior relationship
+
+On coprime rows,
+[
+ho_{m mech}-ho(L)=4S_+(I(L))
+]
+is the existing mass dictionary, and OE's reviewed support floor gives the
+corresponding retained-mass estimate for its attained-child setting.
+TRA-S134 also identifies total ideal mass with root headroom.
+
+GPD6 does not claim a new coprime mass resource. Its delta is that the
+**numerator/headroom form** GPD.37–GPD.43 remains valid on noncoprime rows,
+where no Ferrers-sheet interpretation is imported here.
+
+This still does not exclude the parent: the mechanical root can be large
+enough to pay the forced headroom. The all-row escape has now been narrowed
+to profiles with linear positive support, square-root-many temporal changes,
+and at least the displayed mechanical-root headroom. A generic contradiction
+requires one additional nonredundant relation on the location/weights of
+those supported columns or on the exact numerator residue.
