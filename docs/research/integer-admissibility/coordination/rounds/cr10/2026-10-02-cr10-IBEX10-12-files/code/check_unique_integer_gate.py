@@ -186,10 +186,8 @@ def follow_head(x, expected):
 
 def row_gate(n, u, eps_lo, eps_hi):
     z = n - u
-    # nearest-upper certification
     if not (eps_lo > 0 and eps_hi < 1):
         return {"invalid": "epsilon interval does not certify 0<epsilon<1"}
-    # delta=2^epsilon-1 with x=ln2*epsilon and x <= delta <= x/(1-x)
     ln2_lo, ln2_hi = LN2
     xlo = ln2_lo * eps_lo
     xhi = ln2_hi * eps_hi
