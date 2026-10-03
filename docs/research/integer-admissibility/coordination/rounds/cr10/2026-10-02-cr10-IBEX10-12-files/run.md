@@ -126,3 +126,38 @@ verified `e4631b...` checker. This is an operational replay of the same
 deterministic panel, not a new search, cap increase or alternative-row attempt.
 Attempt 1 remains invalid evidence even if values agree. Preserve any replay
 failure rather than widening scope.
+
+
+### Exact-byte replay outcome — terminal
+
+The verified checker blob `e4631b362bcab4e60569047dc7ea280ddb3cbe10`
+ran once with exit 0. It selected **3** deterministic HC4 rows in the registered
+u-range and used **1,121 counted visits**, well below the 20,000 cap. No row,
+candidate or resource limit was enlarged.
+
+Local raw output SHA-256:
+`d170ba711c4550caceb874a830a1cb7114f1c1e89aeb8d81a386f342172fa884`.
+Local terminal-checkpoint SHA-256:
+`665aae83e696187c8e442ec782bd4b7974c58219af4bb108c0ed5c3d626d0b89`.
+The repository `evidence/uic-1.json` is a compact readable certificate
+transcribed from that deterministic output; the checker regenerates the raw
+fractions. The repository checkpoint is likewise compact and is not claimed
+byte-for-byte identical to the local raw checkpoint.
+
+Results:
+
+| row (n,u) | certified HC4 scale | possible FP t0 | disposition |
+|---|---|---|---|
+| (2992802122511,1888247905644) | epsilon^2 u = 1.000062... | 40 | unique S104 root is only 62 bits, below the retained 2^71 basin floor |
+| (93145066331799,58767993747119) | 1.000140... | 43 or 45 | both possible S104 roots are below 2^71 (67 and 70 bits) |
+| (3550956192638534,2240403915564471) | 1.000069... | 48 or 50 | t0=50 root is above the certified M upper bound; t0=48 root is definitely inside the coarse window but fails the first FP head extension at phase 47: expected gap 0, actual gap 3 |
+
+The checker's coarse summary labels the third row unresolved because it does not
+collapse the unknown exact t0. Interpreting the registered outcome branches
+resolves the **FP continuation question on that row**: if the true t0 is 50 the
+window is empty; if it is 48 the sole integer candidate fails before the first
+free chunk. Thus every possible t0 is rejected, without sharpening m_mech.
+
+No full-D zero, integer cycle, free-chunk witness or family-level eventual
+emptiness is inferred. The third-row conclusion is a finite exact first-failure
+classification for the specified FP prefix construction.
