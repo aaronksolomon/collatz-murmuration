@@ -105,3 +105,25 @@ process, no dependencies/network/paid calls, no adaptive extension. The output
 is only a necessary corridor-gap filter; survival does not construct an R1
 assignment.
 
+## Run 2 outcome
+
+Executed exactly the preregistered 320 integer inequalities.
+
+\[
+M=84{,}782{,}316{,}550{,}432{,}407{,}028{,}588{,}866{,}402.
+\]
+
+Maximum surviving lifted-rank increment \(K\):
+
+| Lower corridor height \(H\) | Surviving \(K\) |
+|---|---|
+| 61 | 1, 2, 3 |
+| 62 | 1 |
+| 63 | 1 |
+| 64--70 | none |
+
+Thus height 64 is the first height with no survivor under this necessary
+corridor-gap test. No adaptive cases were added. These are necessary-condition
+survivors only; the computation does not establish a compatible root, residue,
+bridge, or R1 assignment.
+
