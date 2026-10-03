@@ -155,3 +155,19 @@ Thus the fixed (q=46) case proves the review-pending rise floor
 (operatorname{rise}(L)ge73{,}278{,}971). The adjacent (q=45) failure
 is retained as the exact boundary of this preregistered panel; it is not
 evidence for a zero and no intermediate/adaptive denominator was searched.
+
+## Run 4 preregistration — depth-60 phase eligibility
+
+- **Status:** published before execution.
+- **Question:** two fixed exact corridor predicates P6.R/P6.Z and four fixed interval-cover cases ((h,W)in{6,7}	imes{11,12}).
+- **Row/depth:** (u=137528045312), (z=80448749305), fixed (k=60).
+- **Predicate R:** (B_R=(2cdot3^{60}-1/2)/(delta_+m_+2^{61})); test (B_R^7>2).
+- **Predicate Z:** (x_Z^+=(1+delta_+)(m_+-S_2/(12delta_+))), (B_Z=(2cdot3^{60}-1/2)/(delta_+x_Z^+2^{61})); test (B_Z^6>2).
+- **Coverage:** for (A_h=lfloor u/hfloor), compute exactly
+  [
+  min_r#{0le j<W:(r+jz)mod ule A_h}
+  ]
+  by sweeping the (W) translated inclusive cyclic intervals.
+- **Command:** `python3 code/check_phase_eligibility.py`.
+- **Environment/limits:** standard-library Python, one CPU; 2 predicates + 4 sweeps; <=24 intervals and <100 event segments; no root/state/bridge enumeration; operands <20,000 bits; <64 MiB; 5-second ceiling.
+- **Evidence typing:** R can transfer to R1/R2 through reviewed L5; Z is target-only because it uses D2+CCA-R11.4. A failed fixed case is retained; no unregistered scan follows.
