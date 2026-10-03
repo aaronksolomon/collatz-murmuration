@@ -318,3 +318,137 @@ A non-coauthor should check:
 - the claim-local novelty boundary against RWZ-R3.
 
 No computation is used.
+
+
+<a id="gpd4"></a>
+## GPD4 — square-root temporal-complexity floor on every row
+
+The high-placement escape in GPD3 cannot be combined with arbitrarily small
+temporal change. Apply GPD1–GPD2 at the profile's own maximum height
+[
+H:=max_tL_t.
+]
+Then
+[
+operatorname{low}_H(L)=u.
+	ag{GPD.16}
+]
+
+Let
+[
+C:=operatorname{chg}(L),
+qquad
+a:=log_3 2,
+qquad
+B_n:=log_3!left(rac{1000}{3}n^{14.3}ight).
+	ag{GPD.17}
+]
+
+Legality gives
+[
+Hleoperatorname{rise}(L)le C.
+	ag{GPD.18}
+]
+The first inequality holds because reaching height (H) from (L_0=0)
+requires at least (H) total positive increments. Every positive increment is
+exactly (+1), since (L_{t+1}-L_tle a_tle1), so
+(operatorname{rise}(L)) is the number of rising changed edges and is at
+most (C).
+
+Let (s_H) be GPD.9. For all sufficiently large rows (s_H<u); an explicit
+safe onset is (uge512). Indeed (Hle z-1), (n<2u), and GCG1 give
+[
+2^{H+1}m_{m mech}
+<
+2^{u-1}rac{1000}{3}(2u)^{15}.
+]
+At (u=512), multiplication by (3) reduces
+(3^{u-1}) dominating this bound to
+[
+3^{512}>1000cdot2^{661},
+]
+while (3^{504}>2^{798}) follows from (3^{12}>2^{19}).
+The ratio of the left/right exponential-polynomial terms increases thereafter.
+Thus (s_Hle u-1).
+
+From GPD.10 and GPD.18,
+[
+s_H
+le
+a(H+1)+B_n+1
+le
+a(C+1)+B_n+1.
+	ag{GPD.19}
+]
+Now GPD.5 with (operatorname{low}_H=u) gives
+[
+u-1le s_H(C+1).
+]
+Therefore
+[
+oxed{
+u-1
+le
+igl[a(C+1)+B_n+1igr](C+1).
+}
+	ag{GPD.20}
+]
+
+Equivalently,
+[
+oxed{
+C+1
+ge
+rac{
+sqrt{(B_n+1)^2+4a(u-1)}-(B_n+1)
+}{2a}.
+}
+	ag{GPD.21}
+]
+
+Since (n<2u), (B_n=O(log u)=o(sqrt u)), so
+[
+oxed{
+operatorname{chg}(L)
+ge
+left(rac1{sqrt{log_3 2}}+o(1)ight)sqrt u.
+}
+	ag{GPD.22}
+]
+
+Finally
+[
+operatorname{chg}(L)le2operatorname{rise}(L),
+qquad
+operatorname{chg}(L)le2sigma(L),
+]
+hence
+[
+oxed{
+operatorname{rise}(L),sigma(L)
+ge
+left(rac1{2sqrt{log_3 2}}+o(1)ight)sqrt u.
+}
+	ag{GPD.23}
+]
+
+### Interpretation
+
+GPD4 eliminates the simplest high-placement adversary: a legal profile cannot
+rise to a logarithmic or larger plateau using only (O(log n)) edits and
+remain a least-period positive integer cycle. Either the height maximum is
+large or not; in both cases backward ternary separation plus the legal
+rise budget forces at least square-root many height changes.
+
+On coprime zero rows, DX-R18.8 already gives the stronger
+(sigma(L)ge c u) support-density conclusion for sufficiently large rows.
+GPD4 does **not** compete with that support theorem. Its useful deltas are:
+
+- the all-row/noncoprime scope;
+- a direct lower bound on temporal **changes**, not just occupied columns;
+- no entropy/coprime factor-distinctness argument.
+
+The remaining all-row escape therefore has substantial temporal complexity
+((Omega(sqrt u))) but may still place most phases high. Turning those
+changes into a once-counted mass/filter/arc contradiction is a separate
+transfer problem.
