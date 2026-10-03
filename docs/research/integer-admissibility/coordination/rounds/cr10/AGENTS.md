@@ -80,3 +80,16 @@ authorized linked continuation, never by silently editing its bytes. Preparation
 or publication alone does not start a researcher. Generic-science guardrails
 belong to that current assignment; operational identity, milestone and sustained-
 work rules above continue to apply.
+
+
+## Maintainer-authorized wave5 closeout
+
+On wave5/r0 resume, [LOP8/12](2026-10-03-cr10-LOP8-12-work.md) replaces
+exploratory wave4 tasks with bounded review, refutation, consolidation and
+existing-proof generalization. No new search, experiment or research computation
+is authorized; prior bounded-compute permission is suspended for this closeout.
+Routine artifact/link/hash checks remain allowed. Protected broad-search roles
+become synthesis roles for this wave only. Sustain useful closeout work at
+material checkpoints; return awaiting-resume after explicit dispositions, with
+pending dependencies preserved. Final canonical promotion/pruning belongs to
+local Codex after these returns. Frozen direction unchanged.

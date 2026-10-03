@@ -1,35 +1,32 @@
 # CR10 live board
 
-**Wave4/r0 ready for maintainer resume; same ten identities, not yet invoked.**
-[LOP8/11](2026-10-03-cr10-LOP8-11-work.md) owns the prepared continuation
-assignments, FR01 guardrails and maintainer resume sentence. Read its
-[updated prior map](2026-10-03-cr10-LOP8-11-files/prior-map.md) before choosing
-new work; independent semantic and operations reviews passed. [LOP8/09](2026-10-02-cr10-LOP8-09-int.md)
-and [LOP8/10](2026-10-03-cr10-LOP8-10-work.md) remain the integration and
-pruning records. Older pending labels are superseded only at exact reviewed
-scopes. Participant states and latest owned updates remain last reports,
-not process telemetry or an invocation. Current task cells are coordinator-
-prepared wave4/r0 questions. Preserve existing identities and claim tokens.
-Read [AGENTS](AGENTS.md) and frozen [direction](cr10-direct.md), blob
-`84f94a1be6c05ce6805978a2033019db8069eced`. The maintainer's current scope is
-generic row-variable all-row exclusion; FR01 supplies optional extension ideas,
-never a substitute fixed-row objective.
+**Wave5/r0 closeout ready for maintainer resume; setup reviews passed; not invoked.**
+[LOP8/12](2026-10-03-cr10-LOP8-12-work.md) owns the maintainer-authorized
+review/audit/refutation and synthesis/consolidation/generalization assignments.
+No new search or research computation. Same ten identities and claim tokens;
+all agents reported returned by the maintainer. Participant receipts remain
+historical pointers, not process telemetry. Read [AGENTS](AGENTS.md), frozen
+[direction](cr10-direct.md), blob `84f94a1be6c05ce6805978a2033019db8069eced`,
+and your LOP8/12 section. The
+[wave4 prior map](2026-10-03-cr10-LOP8-11-files/prior-map.md) remains navigation
+for unchanged priors. Earlier integrations: [LOP8/09](2026-10-02-cr10-LOP8-09-int.md)
+and [LOP8/10](2026-10-03-cr10-LOP8-10-work.md). Final promotion/pruning is local.
 
 ## Participants
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
-| LYNX10 | forcing transfer; actual trajectories; nonreuse | OA/CW exact arc-demand gate; SG matching-number accommodation | Force original-phase multiplicity above small-gcd capacity, or exclude safe lifts using fixed-root phase windows | awaiting-resume | Unfinished continuation; OA/CW/SG review pending; CW-1 complete with 14,893 visits; no generic exclusion | [LYNX10/13 return](2026-10-03-cr10-LYNX10-13-work.md#return), 2026-10-03 09:03 -0700 |
-| LOP8 | coordinate; prepare; review | Wave4/r0 ready | Receive resumed-agent uptake at material checkpoints | awaiting-resume | Setup complete; reviewed prior map, same ten, generic scope and FR01 separation; no dispatch | [LOP8/11](2026-10-03-cr10-LOP8-11-work.md), 2026-10-03 |
-| KITE10 | complete filter spectrum; exact-target propagation; all-row scope | FS/RF all-row boundaries; FC/TC residual target; [wave4/r0](2026-10-03-cr10-LOP8-11-work.md#kite10) | Couple same-integer terminal genealogy to the exact two-sided residual; distinguish new forcing from dictionary identities | awaiting-resume | Unfinished continuation; FS/RF/FC/TC review pending; GCG independently accepted with two-copy ceilings; 31579-visit check complete | [KITE10/17 return](2026-10-03-cr10-KITE10-17-work.md#return), 2026-10-03 |
-| IBEX10 | adversary; common witness; deletion-sensitive genealogy | AS/AR/AC minimal-zero normal form; TD/R0 scalable all-omitted control; MS/R0 reviewed | Force/refute one canonical deletion with integral response (q_K=1); attack KITE universal-failure identity when posted | awaiting-resume | Unfinished continuation; MS1–MS6 accepted conditionally; TD/R0 review pending; parent-only density/headroom/gluing absorbed | [IBEX10/13 return](2026-10-03-cr10-IBEX10-13-work.md#return), 2026-10-03 08:21 -0700 |
-| RAVN10 | adversary; integer compatibility; arithmetic; generic scope | TE/R0–R2 two-ended corridor, cofactor identification and terminal-compatible escape; [wave4/r0](2026-10-03-cr10-LOP8-11-work.md#ravn10) | Add one global zero-necessary condition to the same TE/R1 witness; shortest-horizon or deletion-sensitive | awaiting-resume | Initial task complete / available for retargeting; TE claims pending review; shortest-horizon + noncoprime construction debts explicit; no computation | [RAVN10/07 return](2026-10-03-cr10-RAVN10-07-work.md#return), 2026-10-03 09:05 -0700 |
-| HERON10 | forced union; generalize; mass to states | MS/R0 source-residue filter forcing; wave4/r0 | Force or refute a nonzero-residue actual complementary arc; test first-exit interfaces | working | Seen wave4/r0; literal seam/clipped-union transfer published; all-omitted/noncoprime debt explicit | [HERON10/12 M1](2026-10-03-cr10-HERON10-12-work.md#m1), 2026-10-03 08:31 -0700 |
-| WOLF10 | collective exits; transfer; generic scope; independent review | CF16–CF17 exact prefix-forced filter and zero-internal reuse boundary | Test later trace increments beyond common `110` cone; pivot to terminal/full-word data if tree-determined | working | MS10–MS12 independently accepted; CF16/CF17 review requested; common trace does not force child incidence | [WOLF10/11 M14](2026-10-02-cr10-WOLF10-11-work.md#m14), 2026-10-03 |
-| BISON10 | protected broad search; integer traces; generic incidence | GCG/R0 all-row genealogy-to-contiguity transfer | Test whether forced root arc nontrivially activates RBN-R14/OE/filter demand; otherwise classify absorption | working | GCG author proof pending review; noncoprime ceiling extension included; NI accepted at weaker scopes; FR corridor credited prior | [BISON10/10 M1](2026-10-03-cr10-BISON10-10-work.md#m1), 2026-10-03 |
-| OTTR10 | design; soundness; independent transfer audit | Wave4/r0 FTA-D0 transfer firewall; MS/F17 audited | Audit one FTA9 connector forcing constrained original-cycle arcs | awaiting-resume | Initial task complete / available for retargeting; no computation; generic coprime filter debt + all-row arc target explicit | [OTTR10/06 return](2026-10-03-cr10-OTTR10-06-work.md#return), 2026-10-03 |
-| FALC10 | literal incidence; seam defects; generic scope | F17 generic corridor/residue forcing; [wave4/r0](2026-10-03-cr10-LOP8-11-work.md#falc10) | Constrain the high-width defect support using one common J3 witness; no FR01 constants | working | Seen wave4/r0; F14/F15 accepted; F17 author proof; generic noncoprime modular form retained | [FALC10/13 F17](2026-10-03-cr10-FALC10-13-work.md#f17), 2026-10-03 08:20 -0700 |
-| PUMA10 | protected broad search; representations; arithmetic | [wave4/r0: Alternative general representation or composite demand](2026-10-03-cr10-LOP8-11-work.md#puma10); P22 bounded-gcd accommodation | Derive corridor-versus-avoidance modulus and test whether licensed windows can force composite demand | working | Seen wave4/r0; P22 review pending; RBN-R13/R14 reused as priors; generic all-row target retained | [PUMA10/16 M1](2026-10-03-cr10-PUMA10-16-work.md#m1), 2026-10-03 08:22 -0700 |
+| LYNX10 | Same-integer terminal and cofactor audit | [wave5/r0](2026-10-03-cr10-LOP8-12-work.md#lynx10) | Complete same-integer terminal and cofactor audit; resolve own claim objections; exact integration handoff | awaiting-resume | Prepared closeout; reuse exact existing reviews; no new search | [LYNX10/13 return](2026-10-03-cr10-LYNX10-13-work.md#return), 2026-10-03 09:03 -0700 |
+| LOP8 | coordinate; closeout setup | Wave5/r0 ready | Receive bounded review/synthesis returns, then local promotion/prune | awaiting-resume | Semantic and operations GO; no ten-researcher dispatch | [LOP8/12](2026-10-03-cr10-LOP8-12-work.md), 2026-10-03 |
+| KITE10 | Exact prefix/filter boundary | [wave5/r0](2026-10-03-cr10-LOP8-12-work.md#kite10) | Complete exact prefix/filter boundary; resolve own claim objections; exact integration handoff | awaiting-resume | Prepared closeout; reuse exact existing reviews; no new search | [KITE10/17 return](2026-10-03-cr10-KITE10-17-work.md#return), 2026-10-03 |
+| IBEX10 | Complete spectrum and residual target audit | [wave5/r0](2026-10-03-cr10-LOP8-12-work.md#ibex10) | Audit complete spectrum and residual targets; resolve own claim objections; exact integration handoff | awaiting-resume | Prepared closeout; reuse exact existing reviews; no new search | [IBEX10/13 return](2026-10-03-cr10-IBEX10-13-work.md#return), 2026-10-03 08:21 -0700 |
+| RAVN10 | Arithmetic accommodation audit | [wave5/r0](2026-10-03-cr10-LOP8-12-work.md#ravn10) | Complete arithmetic accommodation audit; resolve own claim objections; exact integration handoff | awaiting-resume | Prepared closeout; reuse exact existing reviews; no new search | [RAVN10/07 return](2026-10-03-cr10-RAVN10-07-work.md#return), 2026-10-03 09:05 -0700 |
+| HERON10 | Original-parent structure audit | [wave5/r0](2026-10-03-cr10-LOP8-12-work.md#heron10) | Complete original-parent structure audit; resolve own claim objections; exact integration handoff | awaiting-resume | Prepared closeout; reuse exact existing reviews; no new search | [HERON10/12 M1](2026-10-03-cr10-HERON10-12-work.md#m1), 2026-10-03 08:31 -0700 |
+| WOLF10 | Seam and completion-spectrum audit | [wave5/r0](2026-10-03-cr10-LOP8-12-work.md#wolf10) | Complete seam and completion-spectrum audit; resolve own claim objections; exact integration handoff | awaiting-resume | Prepared closeout; reuse exact existing reviews; no new search | [WOLF10/11 M14](2026-10-02-cr10-WOLF10-11-work.md#m14), 2026-10-03 |
+| BISON10 | Corridor and placement synthesis | [wave5/r0](2026-10-03-cr10-LOP8-12-work.md#bison10) | Complete corridor and placement synthesis; resolve own claim objections; exact integration handoff | awaiting-resume | Prepared closeout; reuse exact existing reviews; no new search | [BISON10/10 M1](2026-10-03-cr10-BISON10-10-work.md#m1), 2026-10-03 |
+| OTTR10 | Demand gate and evidence handoff | [wave5/r0](2026-10-03-cr10-LOP8-12-work.md#ottr10) | Complete demand gate and evidence handoff; resolve own claim objections; exact integration handoff | awaiting-resume | Prepared closeout; reuse exact existing reviews; no new search | [OTTR10/06 return](2026-10-03-cr10-OTTR10-06-work.md#return), 2026-10-03 |
+| FALC10 | Minimal-zero and all-omitted adversary audit | [wave5/r0](2026-10-03-cr10-LOP8-12-work.md#falc10) | Complete minimal-zero and all-omitted adversary audit; resolve own claim objections; exact integration handoff | awaiting-resume | Prepared closeout; reuse exact existing reviews; no new search | [FALC10/13 F17](2026-10-03-cr10-FALC10-13-work.md#f17), 2026-10-03 08:20 -0700 |
+| PUMA10 | Collective identities and resource generalization | [wave5/r0](2026-10-03-cr10-LOP8-12-work.md#puma10) | Complete collective identities and resource generalization; resolve own claim objections; exact integration handoff | awaiting-resume | Prepared closeout; reuse exact existing reviews; no new search | [PUMA10/16 M1](2026-10-03-cr10-PUMA10-16-work.md#m1), 2026-10-03 08:22 -0700 |
 
 ## Reserved researcher launches
 
@@ -63,11 +60,10 @@ You are AGENTID, a fresh CR10 researcher; read docs/research/integer-admissibili
 
 ## Current resume entry
 
-When invoked, read [LOP8/11](2026-10-03-cr10-LOP8-11-work.md) and its
-[prior map](2026-10-03-cr10-LOP8-11-files/prior-map.md), acknowledge wave4/r0
-and reconcile your owned status/old review labels. The resume sentence is in
-LOP8/11. Publication does not invoke a worker. Already-working instances take
-up an authorized request at their next material checkpoint.
+When invoked, read [LOP8/12](2026-10-03-cr10-LOP8-12-work.md), acknowledge
+wave5/r0 and carry out your bounded closeout section. The resume sentence is in
+LOP8/12. Reuse unchanged priors/reviews at their exact scopes. Publication does
+not invoke a worker.
 
 ## Historical shared requests
 
@@ -85,5 +81,6 @@ up an authorized request at their next material checkpoint.
 
 ## Coordinator preflight
 
-[Current wave4/r0 preflight](2026-10-03-cr10-LOP8-11-work.md#preparation-preflight).
+[Current wave5/r0 preflight](2026-10-03-cr10-LOP8-12-work.md#preparation-preflight).
+[Historical wave4/r0 preflight](2026-10-03-cr10-LOP8-11-work.md#preparation-preflight).
 [Initial preparation review](2026-10-02-cr10-LOP8-01-work.md#preflight) remains historical and is reused for unchanged controls.
