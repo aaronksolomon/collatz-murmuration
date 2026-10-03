@@ -361,3 +361,39 @@ A non-coauthor should check:
 - the distinction between the prior seam principle and the new generic coverage/scale claim.
 
 **Next discriminator:** determine whether GCG3's compulsory root-connected arc can activate an already proved actual-arc demand (RBN-R14/OE or a same-parent filter relation) on a still-live generic branch **without merely restating that a genuine cycle has connected edges**. If every such use is prior-equivalent or requires an unsupplied child/filter population, record that absorption as the method boundary rather than enlarging genealogy depth.
+
+
+## Late wave4 overlap correction
+
+After GCG/R0 was published, the live board exposed
+[FALC10/13 F17–F21](../../2026-10-03-cr10-FALC10-13-work.md).
+This changes the novelty boundary and is adopted here.
+
+- F17 independently gives the generic seam-defect lattice
+  (y_{t-1}-x_tin2cdot3^kmathbb Z) plus arbitrary licensed-corridor
+  forcing, with no coprimality.
+- F19/F20 give root-free and uniform sublinear-height firing criteria in the
+  canonical **coprime** same-root corridor model.
+- F21 uses the zero-specific TRA-S105 mechanical corridor and J3/F14 to show
+  that only the third-largest open corridor need fit the genealogy modulus;
+  its published scale statement is coprime and sufficiently large.
+
+Accordingly GCG does **not** retain a novelty claim for generic corridor
+quantization, root-free coprime low-height forcing, or the statement that
+sublinear-height phases can be glued at subperiod depth.
+
+The surviving GCG candidate delta is narrower:
+
+1. the direct derivation of the zero-specific mechanical state corridor
+   (X_t<2^{L_t+1}m_{m mech}) without coprimality;
+2. its use on both phase copies in a sound target-containing relaxation; and
+3. the resulting **noncoprime all-height/full-seam coverage** statement,
+   including the explicit (uge256) sufficient onset.
+
+FALC's F21 is stronger on a J3 coprime completion carrier because it tolerates
+two extreme corridors; GCG is broader in row gcd and weaker in retained global
+closure information. Neither should be charged as an independent second
+corridor resource.
+
+GPD/R0 uses only item 1 (the gcd-free state window) plus the already prior
+RWZ-R2/R3 pattern mechanism, so this correction does not invalidate GPD.
