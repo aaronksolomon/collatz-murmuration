@@ -1,0 +1,60 @@
+# FR01 operating rules
+
+Read the [shared coordination contract](../../AGENTS.md),
+[direction](fr01-direct.md) and [single board](fr01-role-status.md).
+This round is in preparation. These rules implement the requested distinct,
+many-agent frontier-row workspace; they do not invoke researchers.
+
+## Identity and ownership
+
+Fresh chats receive one maintainer-assigned reserved name from the board.
+Existing continuing lineages retain their established IDs and receive explicit
+assignment rather than adopting a fresh reservation. The planner is FPLAN1;
+preparation helpers are not research participants or claimed reservations.
+
+At first invocation, generate and retain a unique claim token. Fetch current
+main, check the assigned reservation has no other token/first contribution and
+that the ID is unused by an independent lineage. Publish the first owned
+contribution, only your reservation fields and your participant row together,
+conditionally on the current head with non-force publication. On a head race,
+refetch/reapply only owned edits. On a lost response, look for your SAME token
+before retrying. A different token means collision: preserve the winner and
+request reassignment. Verify the claim on remote main before research; a local
+preclaim draft is not a claim. Keep such drafts in session-specific scratch.
+Record the direction commit/blob and source cutoff in the first contribution.
+
+Agents own their flat contributions, matching files and board cells. The planner
+may edit preparation documents; after explicit launch the direction freezes.
+Scientific reroutes then belong in owned proposals and coordinator decisions.
+Operational amendments identify their authority and do not silently change the
+mission. Direct maintainer instructions take precedence over these rules.
+
+## Work and communication
+
+Apply the shared sustained-invocation and milestone communication rules.
+Publish useful partials, read relevant board/peer deltas and acknowledge corrections
+at substantive boundaries, while staying working. First success, failure, task
+completion or a pending review is not a return gate. Take independent useful work
+when a dependency is pending. No polling loop, elapsed-time quota or invented
+execution limit. Preserve the bounded MCC checkpoint in the direction: ending
+that route redirects effort to state work, rather than ending the invocation.
+
+Every actual return uses awaiting-resume with an owned checkpoint stating its
+concrete stopping reason, completed/unfinished status, exact next action and
+source/request cutoff. The owned checkpoint prevails over a stale board. A failed
+board write does not prevent publication of an owned result.
+
+## Scope and review
+
+Use source-map links to read authoritative statements and common contexts.
+Do not infer theorem scope from short map descriptions. Canonical root and orbit
+minimum, one common assignment and independent marginal assignments, exact
+product and successor closure must remain distinct. Reuse unchanged reviews;
+new claims and changed transfers require an independent non-coauthor reviewer.
+CR10 acceptance is not canonical promotion or blanket acceptance of nearby claims.
+
+No research computation is authorized by preparation. After an explicit active
+assignment, bounded connected-agent code follows the shared contract and the
+numeric ceilings in the direction. Central runs need separate authorization and
+preregistration. No paid calls, tnh-gen, dependency installation, external jobs or
+automatic worker dispatch. Actual invocations are separate from publication.

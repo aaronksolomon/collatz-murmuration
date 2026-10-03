@@ -1,0 +1,136 @@
+{
+  "source_commit": "de34cbccb5e9354ff6f92cc3dc424eccef6f719f",
+  "scope": "FR01 connected-source selection; not a self-contained theorem export",
+  "sources": [
+    {
+      "key": "CCA",
+      "path": "docs/research/integer-admissibility/direct-exclusion/catalan-cofactor-avoidance/results/catalan-cofactor-avoidance-results.md",
+      "git_blob": "6c42c0376fef6c6dc64fcc8dc519c1cd023e3f8c"
+    },
+    {
+      "key": "OAC",
+      "path": "docs/research/integer-admissibility/descent-completion/order-apery-carry/results/order-apery-carry-results.md",
+      "git_blob": "2505a435d34b795ee9d2544b58984310c9e73e14"
+    },
+    {
+      "key": "HEAD",
+      "path": "docs/research/integer-admissibility/shared-research/tractable-row-atlas/results/tra-head-closure-results.md",
+      "git_blob": "918fb722c083ff3e4a97d4611a336587408fc020"
+    },
+    {
+      "key": "RR",
+      "path": "docs/research/integer-admissibility/descent-completion/relative-response/results/relative-response-results.md",
+      "git_blob": "d56e171dc1788e932a5736aa3511ebf79c2a56c6"
+    },
+    {
+      "key": "MCC",
+      "path": "docs/research/integer-admissibility/shared-research/tractable-row-atlas/results/tra-mcc-results.md",
+      "git_blob": "a90c7d25bc99b33a67fe30b6df1418db65cd21ef"
+    },
+    {
+      "key": "DX",
+      "path": "docs/research/integer-admissibility/direct-exclusion/preimage-cover/results/DX-factor-results.md",
+      "git_blob": "0b6655c828c743d249e37d68ea21bd07f81dd68f"
+    },
+    {
+      "key": "CBR",
+      "path": "docs/research/integer-admissibility/direct-exclusion/central-bridge/results/CBR-zero-results.md",
+      "git_blob": "c8b439268b28532b0843a965a56ac94837ab9100"
+    },
+    {
+      "key": "AOP",
+      "path": "docs/research/integer-admissibility/direct-exclusion/actual-orbit-packing/results/actual-orbit-packing-results.md",
+      "git_blob": "3376cf34eddca6cef70a22285b5576c2111df4b4"
+    },
+    {
+      "key": "PREFIX",
+      "path": "docs/research/integer-admissibility/shared-research/tractable-row-atlas/results/tra-phase-minimal-results.md",
+      "git_blob": "28b01419bc7cc46e97b1512fb215ecfedcfd47f0"
+    },
+    {
+      "key": "HEUR",
+      "path": "docs/research/integer-admissibility/reference/ia-structural-heuristics.md",
+      "git_blob": "b3bfab5a4477798c165ba1e5906608d981c3cd64"
+    },
+    {
+      "key": "SYN",
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-LOP8-06-work.md",
+      "git_blob": "051c1a8ca136cffe9ff7471039597ee5356223c5"
+    },
+    {
+      "key": "WAVE",
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-LOP8-07-work.md",
+      "git_blob": "63f69b8b5b17b7e225547d9bfab1bac973299888"
+    },
+    {
+      "key": "EP",
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-KITE10-08-work.md",
+      "git_blob": "943d81c71d1d8dca3be23155d70c79fc97b69da7"
+    },
+    {
+      "key": "EPREV",
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-IBEX10-10-rev.md",
+      "git_blob": "2876915754b1ce1b0b6e34845e420dff15ef544f"
+    },
+    {
+      "key": "AC",
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-KITE10-09-work.md",
+      "git_blob": "3cf47cc2991ebd871db8b914f3b5f8fccb1fc47f"
+    },
+    {
+      "key": "SC",
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-LYNX10-02-prop.md",
+      "git_blob": "0ec6bca1e4e74dacec6d77b273c3bfc49bed25d6"
+    },
+    {
+      "key": "SCREV",
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-OTTR10-04-work.md",
+      "git_blob": "412cb3b8ed5fa0e3c782a9abe2afebc0cb0a67d6"
+    },
+    {
+      "key": "FP",
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-IBEX10-09-work.md",
+      "git_blob": "9a7f904606c7a7fe52048eae0d20d890e8692860"
+    },
+    {
+      "key": "OD",
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-PUMA10-08-work.md",
+      "git_blob": "90e47f06d6d41bb9e0b669d7ac89fe9f1f933842"
+    },
+    {
+      "key": "P13",
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-PUMA10-09-work.md",
+      "git_blob": "2a73cde9cf064cceb7d6287d05cd55ade3d0268f"
+    },
+    {
+      "key": "ODREV",
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-FALC10-09-rev.md",
+      "git_blob": "82573d3f23f8974465a101f1a1b57a59e997353f"
+    },
+    {
+      "key": "PUMA",
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-PUMA10-14-work.md",
+      "git_blob": "5b3d708ae5cd5eb90d86a77980cbad193e853384"
+    },
+    {
+      "key": "FALC",
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-02-cr10-FALC10-11-work.md",
+      "git_blob": "95fdf6cf36bfde31341a02459e1286bf359fde82"
+    },
+    {
+      "key": "PRUNE",
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr09/2026-10-01-cr09-LOP8-17-int.md",
+      "git_blob": "1e7d65cb27cd89d718983d20e87963eeb1cdf4e7"
+    },
+    {
+      "key": "ABSTRACT",
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr08/2026-09-30-cr08-LOP8-24-work.md",
+      "git_blob": "0a21c6a923e59821fc79ab00d4be65ccfa694de3"
+    },
+    {
+      "key": "CONTROL",
+      "path": "docs/research/integer-admissibility/descent-completion/relative-response/archive/audits/RR-MCC-return-audit.md",
+      "git_blob": "46f05f8d262c79760ea05bb39dc585e9037e99d6"
+    }
+  ]
+}
