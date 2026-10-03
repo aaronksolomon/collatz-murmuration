@@ -39,3 +39,25 @@ No candidates or bridges were enumerated. The passed DX predicate is exactly
 N^{33}31^{2356}>153^{33}33^{2508}.
 ]
 This run certifies only that integer comparison; the mathematical transfer is recorded in OKAPI/01 Entry 3 and requires independent semantic review.
+
+## Run 2 preregistration — Motzkin placement correction
+
+- **Status at publication:** preregistered before execution.
+- **Question:** test exactly two fixed reciprocal support thresholds using the zero-height Motzkin-prefix grammar derived in OKAPI/01 Entry 4.
+- **Cases:** (d=33) and the adjacent stress test (d=32), only.
+- **For each case:** (q=d-1), (S=lfloor u/dfloor), (N_{min}=u-S). Compute by exact DP the integer
+  [
+  Z_q=sum_{substack{ein{mathtt d,mathtt i,mathtt k}^{76}\
+  #mathtt dge#mathtt i {m on every prefix}}}
+  (q-2)^{#mathtt k},
+  ]
+  equivalently the numerator of the nonnegative lazy-walk probability with edit weights 1 and neutral weight (q-2).
+- **Predicate:** verify or refute
+  [
+  N_{min}^q(q-2)^{76(q-2)}>153^q Z_q^q.
+  ]
+  True proves the corresponding support threshold by contradiction; False is retained as the adjacent method boundary, not as a zero witness.
+- **Command:** `python3 code/check_motzkin.py`
+- **Environment:** one CPU process, Python standard library only, deterministic exact integers.
+- **Limits:** 2 fixed cases; DP depth 76 and height at most 76, under 12,000 state transitions total; no bridge/root/tail enumeration; exponents at most 2280; expected operands <15,000 bits; memory <64 MiB; runtime ceiling 5 seconds.
+- **Evidence:** exact (S,N_{min},Z_q), Boolean comparison, bit lengths and integer gap sign. No adaptive denominator scan.
