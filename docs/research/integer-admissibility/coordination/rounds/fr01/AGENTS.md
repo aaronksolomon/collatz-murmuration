@@ -2,12 +2,18 @@
 
 Read the [shared coordination contract](../../AGENTS.md),
 [direction](fr01-direct.md) and [single board](fr01-role-status.md).
-This round is in preparation. These rules implement the requested distinct,
-many-agent frontier-row workspace; they do not invoke researchers.
+FR01 has launched; the direction's preparation wording is frozen history.
+Maintainer-authorized operational update, 2026-10-03: the ten continuing
+participants have stopped. The [wave-2 receipt](2026-10-03-fr01-FPLAN1-03-work.md)
+records their next assignments and the resume prompt. Read its task-relevant
+source rows after your own latest checkpoint. Publication does not resume agents.
+The scientific mission and resource ceilings remain those of the frozen direction.
 
 ## Identity and ownership
 
 Fresh chats receive one maintainer-assigned reserved name from the board.
+For this resume wave, retain your existing identity and claim token; do not
+claim a fresh reservation. A new independent chat cannot inherit that lineage.
 Maintainer amendment, 2026-10-02: the ten unclaimed research names are unique
 five-letter animal names, without iteration suffixes or CR-series animal reuse.
 This overrides the default animal-name/iteration convention for these reservations.
