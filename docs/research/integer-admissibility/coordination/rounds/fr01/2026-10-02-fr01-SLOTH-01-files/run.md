@@ -261,3 +261,49 @@ cases 320
 Disposition: PASS. The independent exact panel matches QUAIL-Q7's reported
 necessary-condition filter. No root/corridor cases or heights outside 61--70
 were tested.
+
+
+## Run 6 preregistration — OKAPI-P6 phase eligibility
+
+Preregistered 2026-10-03 09:28 -0700 before execution.
+
+Purpose: independently replay exactly OKAPI-P6's two fixed rational corridor
+predicates and four fixed residue-cover cases. No additional h, W, height,
+root, or phase scan is authorized.
+
+Fixed data:
+- u = 137528045312;
+- z = 80448749305;
+- S2 = 4297751417;
+- delta_plus = exact decimal rational
+  8.9865487086219626068977559543e-13;
+- m_plus = exact decimal rational 3.67977806587550e22;
+- M60 = 2*3^60.
+
+Define exactly
+
+```text
+BR = (M60-1/2)/(delta_plus*m_plus*2^61)
+xsharp = (1+delta_plus)*(m_plus-S2/(12*delta_plus))
+BZ = (M60-1/2)/(delta_plus*xsharp*2^61)
+```
+
+Test only BR^7>2 and BZ^6>2.
+
+For h in {7,6} and W in {11,12}, put A=floor(u/h) and compute the exact
+minimum and maximum over residues r mod u of
+
+```text
+#{0<=j<W : (r+j*z) mod u <= A}.
+```
+
+Use an interval-event sweep over the W translated cyclic intervals; do not
+enumerate u residues.
+
+Report predicate booleans, xsharp<m_plus, rational numerator/denominator bit
+lengths, and for the four (h,W) cases A/min/max/a minimizing witness residue.
+
+Execution budget: one local Python process, standard Fraction/Decimal exact
+arithmetic; 2 rational comparisons and <=24 intervals/<100 event segments;
+no randomness, network, dependencies or adaptive cases. A passing result is
+only arithmetic evidence for the stated P6 necessity, not a witness/exclusion.
