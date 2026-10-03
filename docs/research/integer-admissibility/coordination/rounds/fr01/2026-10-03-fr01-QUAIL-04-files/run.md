@@ -66,3 +66,42 @@ phase-order exclusion: both sign/orientation branches remain nonempty at this
 projection. The result supplies only the phase-chord classification used in
 QUAIL-Q5.
 
+## Run 2 preregistration — corridor-gap height/chord filter
+
+Question: sharpen QUAIL-Q5 without root enumeration. For two consecutive
+numerical AP states in the repeated K9 branch, let the lower corridor height be
+\(H\ge61\) and lifted-rank difference \(K\ge1\). Using only reviewed row
+bounds, test the exact necessary inequality from the analytic lower gap.
+
+Before execution, use:
+\[
+u\varepsilon<0.18=\frac9{50},\qquad \log 2>\frac23,
+\qquad x\ge2^{71}.
+\]
+For ordered distinct corridors,
+\[
+\Delta b-\varepsilon
+>\frac{K-2u\varepsilon}{u}
+>\frac{K-9/25}{u}.
+\]
+Hence the open interval gap is strictly greater than
+\[
+G_{H,K}:=
+2^{H+71}\frac{2}{3}\frac{K-9/25}{u}.
+\]
+A pair of K9 AP states differs by exactly \(M=2\cdot3^{60}\), so a necessary
+condition is \(G_{H,K}<M\), equivalently the exact integer inequality
+\[
+2^{H+72}(25K-9)<75Mu.
+\]
+
+Exact computation: evaluate this inequality for
+\(61\le H\le70\), \(1\le K\le32\), report the maximum surviving \(K\) at
+each height and the first height with no survivor. Also report exact \(M\).
+No floating point is needed.
+
+Limits: 320 integer cases, integers below 256 bits, one Python standard-library
+process, no dependencies/network/paid calls, no adaptive extension. The output
+is only a necessary corridor-gap filter; survival does not construct an R1
+assignment.
+
