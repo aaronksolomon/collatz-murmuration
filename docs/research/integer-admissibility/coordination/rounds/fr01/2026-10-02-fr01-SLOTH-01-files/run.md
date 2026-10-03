@@ -137,3 +137,23 @@ integers; 80 DP layers with at most 85 heights, one fixed comparison, no
 randomness, no dependency installation, no network, no adaptive parameters,
 well below 100,000 visited DP states. Stop after the displayed fields. A failed
 predicate remains a failed independent review.
+
+
+### Run 3 result
+
+Executed once after publication of the Run 3 preregistration using local Python
+built-in arbitrary-precision integers.
+
+```text
+Z46_start4 10370655004826916440302514114340444512272456219032344059852718482224376604845239408469045753013307720064211137780982240977831304194900
+Z_matches_OKAPI True
+left_bits 20674
+right_bits 20664
+left_gt_right True
+visited_DP_states 3550
+terminal_heights 85
+```
+
+Disposition: PASS. The independently recomputed weighted height-4
+Motzkin-prefix count matches OKAPI exactly and the preregistered D3 inequality
+holds. No neighboring q value was evaluated.
