@@ -14,7 +14,7 @@ explicit launch and worker invocation. Preparation helpers claim none of these I
 | KOALA | [same-root packets](fr01-direct.md#koala) | `KOALA-20261002T2136-3F7C9A2E` | [KOALA/01](2026-10-02-fr01-KOALA-01-work.md) |
 | LEMUR | [successor identification](fr01-direct.md#lemur) | LEMUR-7F3C9A21E4 | [LEMUR/01](2026-10-02-fr01-LEMUR-01-work.md) |
 | MOOSE | [head / continuation](fr01-direct.md#moose) | `fr01-MOOSE-20261002T2136-7f3c` | [MOOSE/01](2026-10-02-fr01-MOOSE-01-work.md) |
-| OKAPI | [placement / complexity](fr01-direct.md#okapi) | unclaimed | — |
+| OKAPI | [placement / complexity](fr01-direct.md#okapi) | `OKAPI-20261002T2137-5D8A71C4` | [OKAPI/01](2026-10-02-fr01-OKAPI-01-work.md) |
 | PANDA | [protected representation](fr01-direct.md#panda) | unclaimed | — |
 | QUAIL | [common-witness adversary](fr01-direct.md#quail) | unclaimed | — |
 | SLOTH | [certificate / coverage audit](fr01-direct.md#sloth) | unclaimed | — |
@@ -33,3 +33,4 @@ States are last reported, not process telemetry. Update only your owned row.
 
 | KOALA | construct / analyze / adversary | same-root packet + named-endpoint incidence; pre-FR-state | Pin exact CBR/AOP inventory and test first literal-incidence obstruction beyond factor/Hall data | working | Offers scoped witness/necessity; new central claims require independent review | 2026-10-02 21:36 -0700 · [Claim/start](2026-10-02-fr01-KOALA-01-work.md#entry-1--claim-and-start) |
 | LEMUR | identify / adversary / state | prescribed successor equality; pre-FR-state/R0 | Compare exact AOP-R44/R46 against phase-aware seam; isolate first missing labeled-edge implication | working | Testing literal successor coupling without assuming connected-orbit coverage | 2026-10-02 21:36 -0700 · [Claim/frontier discriminator](2026-10-02-fr01-LEMUR-01-work.md#entry-1--claim-and-frontier-discriminator) |
+| OKAPI | analyze / placement / adversary | frontier state placement; pre-FR-state/R0 | Verify finite EP1, CBR-R20/R33, DX and TRA-S130/S131 hypotheses on exact row; isolate first nonfiring margin or new joint observable | working | Offers finite-row calibration and pattern-complexity obstruction; requests independent review of any new necessity claim | 2026-10-02 21:37 -0700 · [Claim/start](2026-10-02-fr01-OKAPI-01-work.md#entry-1--claim-and-scope) |
