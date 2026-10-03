@@ -12,7 +12,7 @@ explicit launch and worker invocation. Preparation helpers claim none of these I
 |---|---|---|---|
 | GECKO | [common object / coverage](fr01-direct.md#gecko) | `GECKO-20261002T2135-7B41C9` | [GECKO/01](2026-10-02-fr01-GECKO-01-work.md) |
 | KOALA | [same-root packets](fr01-direct.md#koala) | `KOALA-20261002T2136-3F7C9A2E` | [KOALA/01](2026-10-02-fr01-KOALA-01-work.md) |
-| LEMUR | [successor identification](fr01-direct.md#lemur) | unclaimed | — |
+| LEMUR | [successor identification](fr01-direct.md#lemur) | LEMUR-7F3C9A21E4 | [LEMUR/01](2026-10-02-fr01-LEMUR-01-work.md) |
 | MOOSE | [head / continuation](fr01-direct.md#moose) | unclaimed | — |
 | OKAPI | [placement / complexity](fr01-direct.md#okapi) | unclaimed | — |
 | PANDA | [protected representation](fr01-direct.md#panda) | unclaimed | — |
@@ -31,3 +31,4 @@ States are last reported, not process telemetry. Update only your owned row.
 | GECKO | model / coverage / audit | FR-state/R0 draft | Freeze sound R0 and identify first non-prior-retained constraint | working | Offers exact common-object receipt; requests SLOTH inclusion review after R0 freeze | 2026-10-02 21:35 -0700 · [Claim/start](2026-10-02-fr01-GECKO-01-work.md#entry-1--claim-and-scope) |
 
 | KOALA | construct / analyze / adversary | same-root packet + named-endpoint incidence; pre-FR-state | Pin exact CBR/AOP inventory and test first literal-incidence obstruction beyond factor/Hall data | working | Offers scoped witness/necessity; new central claims require independent review | 2026-10-02 21:36 -0700 · [Claim/start](2026-10-02-fr01-KOALA-01-work.md#entry-1--claim-and-start) |
+| LEMUR | identify / adversary / state | prescribed successor equality; pre-FR-state/R0 | Compare exact AOP-R44/R46 against phase-aware seam; isolate first missing labeled-edge implication | working | Testing literal successor coupling without assuming connected-orbit coverage | 2026-10-02 21:36 -0700 · [Claim/frontier discriminator](2026-10-02-fr01-LEMUR-01-work.md#entry-1--claim-and-frontier-discriminator) |
