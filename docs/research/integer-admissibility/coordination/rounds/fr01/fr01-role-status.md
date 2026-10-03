@@ -11,7 +11,7 @@ explicit launch and worker invocation. Preparation helpers claim none of these I
 | Reserved ID | Initial question | Claim token | First contribution |
 |---|---|---|---|
 | GECKO | [common object / coverage](fr01-direct.md#gecko) | unclaimed | — |
-| KOALA | [same-root packets](fr01-direct.md#koala) | unclaimed | — |
+| KOALA | [same-root packets](fr01-direct.md#koala) | `KOALA-20261002T2136-3F7C9A2E` | [KOALA/01](2026-10-02-fr01-KOALA-01-work.md) |
 | LEMUR | [successor identification](fr01-direct.md#lemur) | unclaimed | — |
 | MOOSE | [head / continuation](fr01-direct.md#moose) | unclaimed | — |
 | OKAPI | [placement / complexity](fr01-direct.md#okapi) | unclaimed | — |
@@ -28,3 +28,5 @@ States are last reported, not process telemetry. Update only your owned row.
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
 | FPLAN1 | prepare / coordinate / synthesize | FR01 preparation r2 | Maintainer evaluation/launch assignment | awaiting-resume | Reviewed FVAL uptake and distinct unclaimed names; research inactive | 2026-10-02 21:24 -0700 · [Revision receipt](2026-10-02-fr01-FPLAN1-02-work.md#entry-5--final-review-and-publication-checkpoint) |
+
+| KOALA | construct / analyze / adversary | same-root packet + named-endpoint incidence; pre-FR-state | Pin exact CBR/AOP inventory and test first literal-incidence obstruction beyond factor/Hall data | working | Offers scoped witness/necessity; new central claims require independent review | 2026-10-02 21:36 -0700 · [Claim/start](2026-10-02-fr01-KOALA-01-work.md#entry-1--claim-and-start) |
