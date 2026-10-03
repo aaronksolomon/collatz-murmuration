@@ -159,3 +159,43 @@ e) sorted (S). If found, also report the first nonzero
 e Y). The forced-successor relation is not satisfied.
 - **Artifacts:** [exact checker](code/p3_exact_product_static_control.py) and
   [compact certificate](evidence/p3-witness.md).
+
+
+## Run P4 — forced-successor NI.2 compensator at depth two
+
+- **Preregistered:** 2026-10-02 22:23 -0700.
+- **Owner:** PANDA / claim token `PANDA-20261002T2137-5C8E2A71`.
+- **Fixed reviewed control:** NI.2 from BISON10/09 and MART10/01:
+  (S_0=(11,17,247,227,11501)),
+  (f(S_0)=(17,13,371,341,4313)), exact product, residue histogram
+  equality modulo 18, and first-moment defect (-6948).
+- **Candidate domain:** first 400 positive odd 3-free integers through 1199,
+  excluding the NI.2 source values (11,17,227,247) that lie in the domain.
+- **Candidate packet:** four distinct sources (T), all with their actual
+  accelerated successors (f(x)).
+- **Predicate:**
+  1. (prod_{xin T}f(x)=prod_{xin T}x);
+  2. (sum_{xin T}(f(x)-x)=6948);
+  3. source and successor residue-count vectors modulo 18 are identical;
+  4. the nine-source union with NI.2 has distinct sources.
+  If found, verify the union's exact product, zero first moment and residue
+  balance; compute the PANDA-C2 class-weighted defect. Also test whether the
+  directed residue multigraph admits one Euler circuit, which is necessary
+  for a single cyclic ordering of these depth-two residue edges.
+- **Algorithm:** one-pass meet-in-the-middle over unordered source pairs.
+  Each pair carries exact reduced successor/source ratio, moment defect and
+  six-component residue-imbalance vector over units
+  ((1,5,7,11,13,17)). Before storing the current pair, look up the exact
+  complementary key for total ratio 1, defect 6948 and zero imbalance.
+  Verify disjoint indices and the full predicate on each retrieved candidate.
+- **Visit ceiling:** at most 79,800 unordered pair visits + 400 source
+  preparations + at most 19,800 retrieved complement-pair checks = 100,000
+  visited objects. Stop with a capped unresolved outcome if complement checks
+  reach 19,800.
+- **Resources:** one CPython process, standard library only, exact
+  `fractions.Fraction`, one CPU, memory <=256 MiB, runtime <=60 s,
+  no external jobs/dependencies.
+- **Evidence status:** a witness is a finite static actual-successor control
+  for the named retained layers, not full CBR genealogy, same-root windows,
+  primitive closure or frontier realization. A null result is finite
+  nonobservation only.
