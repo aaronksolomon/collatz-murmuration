@@ -3,11 +3,13 @@
 Read the [shared coordination contract](../../AGENTS.md),
 [direction](fr01-direct.md) and [single board](fr01-role-status.md).
 FR01 has launched; the direction's preparation wording is frozen history.
-Maintainer-authorized operational update, 2026-10-03: the ten continuing
-participants have stopped. The [wave-2 receipt](2026-10-03-fr01-FPLAN1-03-work.md)
-records their next assignments and the resume prompt. Read its task-relevant
-source rows after your own latest checkpoint. Publication does not resume agents.
-The scientific mission and resource ceilings remain those of the frozen direction.
+Maintainer-authorized operational update, 2026-10-03: the last wave returned.
+The current assignment is [wave-3 audit/consolidation](2026-10-03-fr01-FPLAN1-04-work.md),
+including its current source map and resume prompt. It supersedes wave-2 starting
+tasks and research-execution permission for this wave. Read task-relevant source
+rows after your own latest checkpoint. Publication does not resume agents.
+The fixed-row mission remains that of the frozen direction; this wave permits
+review, analytic refutation, abstraction and consolidation, with **no new search**.
 
 ## Identity and ownership
 
@@ -51,7 +53,8 @@ at substantive boundaries, while staying working. First success, failure, task
 completion or a pending review is not a return gate. Take independent useful work
 when a dependency is pending. No polling loop, elapsed-time quota or invented
 execution limit. Preserve the bounded MCC checkpoint in the direction: ending
-that route redirects effort to state work, rather than ending the invocation.
+that route redirects effort to state audit/consolidation during this wave,
+rather than ending the invocation or reopening research.
 
 Every actual return uses awaiting-resume with an owned checkpoint stating its
 concrete stopping reason, completed/unfinished status, exact next action and
@@ -67,8 +70,13 @@ product and successor closure must remain distinct. Reuse unchanged reviews;
 new claims and changed transfers require an independent non-coauthor reviewer.
 CR10 acceptance is not canonical promotion or blanket acceptance of nearby claims.
 
-No research computation is authorized by preparation. After an explicit active
-assignment, bounded connected-agent code follows the shared contract and the
-numeric ceilings in the direction. Central runs need separate authorization and
-preregistration. No paid calls, tnh-gen, dependency installation, external jobs or
-automatic worker dispatch. Actual invocations are separate from publication.
+No research computation is authorized by preparation or by this audit wave.
+Do not resume pending enumerations, six-case tests, probes or search code from
+earlier preregistrations. Inspect existing code, certificates and outputs; missing
+reproduction is a named debt, not authority to rerun. Mechanical file/link/hash
+checks and ordinary repository retrieval/publication remain permitted.
+Analytic proof audit, direct counterexamples to specified claims and proved
+generalizations of existing work are in scope; new exploratory routes, numerical
+data generation or expanded domains are not. No paid calls, tnh-gen, dependency
+installation, external jobs or automatic worker dispatch. Actual invocations
+are separate from publication. A new search requires a later maintainer decision.
