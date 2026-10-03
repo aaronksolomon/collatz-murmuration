@@ -40,3 +40,40 @@ difference_bits 12891
 
 Disposition: PASS. The preregistered exact predicate \(L>R\) holds. No
 additional denominator or inequality was tested.
+
+
+## Run 2 preregistration — OKAPI-D2
+
+Preregistered 2026-10-02 22:29 -0700 before execution.
+
+Purpose: independent exact audit of the single OKAPI-D2 case \(d=32\),
+\(q=31\). No neighboring denominator is authorized.
+
+Fixed data:
+- length = 76;
+- q = 31;
+- level-step weight = q-2 = 29;
+- u = 137528045312;
+- S = floor(u/32);
+- Nmin = u-S.
+
+Compute \(Z_{31}\) by the exact weighted Motzkin-prefix DP:
+start with weight 1 at height 0; at each of 76 positions, add an up step of
+weight 1, a level step of weight 29, and a down step of weight 1 only from
+positive height. \(Z_{31}\) is the sum of all terminal-height weights.
+
+Then compare exactly
+
+\[
+L=N_{\min}^{31}29^{2204},\qquad
+R=153^{31}Z_{31}^{31}.
+\]
+
+The run passes exactly when \(L>R\). It will report \(S,N_{\min},Z_{31}\),
+whether \(Z_{31}\) equals OKAPI's published decimal integer, the left/right
+bit lengths, and the boolean comparison.
+
+Execution budget: one CPython process, built-in arbitrary-precision integers,
+77 DP layers with at most 77 heights, one final integer comparison; no
+randomness, no search, no dependency installation, no network, no parameter
+changes, stop after output. A failure remains a failed review.
