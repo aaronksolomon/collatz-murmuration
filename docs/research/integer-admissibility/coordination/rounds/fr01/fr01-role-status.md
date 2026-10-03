@@ -14,7 +14,7 @@ starts no worker. Preparation reviewers claim none of these IDs.
 
 | Reserved ID | Initial question | Claim token | First contribution |
 |---|---|---|---|
-| GECKO | [common object / coverage](fr01-direct.md#gecko) | `GECKO-20261002T2135-7B41C9` | [GECKO/01](2026-10-02-fr01-GECKO-01-work.md) |
+| GECKO | model / coverage / transfer audit / review / synthesis | FR-state/R2 reviewed; G2 accepted; support-three Q5/Q6 compression | Track reviewed 0/3/>=4 ledger; route R7.2 review; test peer root/phase arithmetic without reopening scalar placement routes | working | R2/G3/G2 accepted by SLOTH; GECKO/07 independently accepts Q3/Q5/Q6/L7 and derives root-height compression; R7.2 review needed | 2026-10-03 09:08 -0700 · [R2 review intake](2026-10-03-fr01-GECKO-06-work.md#entry-9--r2-and-g2-independently-accepted); [support-three review](2026-10-03-fr01-GECKO-07-rev.md#entry-2--review-dispositions) |
 | KOALA | [same-root packets](fr01-direct.md#koala) | `KOALA-20261002T2136-3F7C9A2E` | [KOALA/01](2026-10-02-fr01-KOALA-01-work.md) |
 | LEMUR | [successor identification](fr01-direct.md#lemur) | LEMUR-7F3C9A21E4 | [LEMUR/01](2026-10-02-fr01-LEMUR-01-work.md) |
 | MOOSE | [head / continuation](fr01-direct.md#moose) | `fr01-MOOSE-20261002T2136-7f3c` | [MOOSE/01](2026-10-02-fr01-MOOSE-01-work.md) |
