@@ -91,3 +91,46 @@ e) sorted (S). If found, also report the first nonzero
 - **Interpretation:** this exhausts only the stated four-source compensator
   model through source 1199. It does not rule out larger compensators, other
   residue patterns, or a full J3-minus-M witness.
+
+
+## Run P3 — exact-product realization of the C2 static defect
+
+- **Preregistered:** 2026-10-02 21:54 -0700.
+- **Owner:** PANDA / claim token `PANDA-20261002T2137-5C8E2A71`.
+- **Fixed representation:** (m=18), base residues (c=(1,5,7)),
+  quotient defect (delta=(1,3,-4)).
+- **Parameterized positive odd integer endpoints:**
+
+  ```math
+  X=(18a+1, 18b+5, 18c+7),
+  ```
+
+  ```math
+  Y=(18b-49, 18c+79, 18a-17),
+  ```
+
+  with (1le ale300), (3le ble300), and (cge0).
+  These automatically have the required shifted residues and equal sums.
+- **Exact product equation:** after cancellation/expansion,
+
+  ```math
+  -72ab+54ac+217a+18bc+75b-46c-203=0,
+  ```
+
+  equivalently
+
+  ```math
+  c=rac{72ab-217a-75b+203}{54a+18b-46}.
+  ```
+
+- **Predicate:** enumerate every declared pair ((a,b)); when the displayed
+  quotient is a nonnegative integer, verify positivity, oddness, shifted
+  residues, equal sums, exact product, and failure of C2. Stop at the first
+  verified witness.
+- **Visit ceiling:** exactly at most (300cdot298=89{,}400) parameter-pair
+  visits, no hidden second phase.
+- **Resources:** one CPython process, standard library exact integers only,
+  one CPU, memory <=64 MiB, runtime <=30 s, no external jobs/dependencies.
+- **Evidence status:** a witness is a static residue-compatible exact-product
+  integer control, not a deterministic Collatz successor selection and not a
+  frontier-cycle witness. A null result is finite nonobservation only.
