@@ -134,3 +134,28 @@ e) sorted (S). If found, also report the first nonzero
 - **Evidence status:** a witness is a static residue-compatible exact-product
   integer control, not a deterministic Collatz successor selection and not a
   frontier-cycle witness. A null result is finite nonobservation only.
+
+
+### Outcome P3
+
+- **Executed:** 2026-10-02 21:55 -0700.
+- **Environment:** CPython 3.13.5, Linux x86_64, standard library only.
+- **Terminal visits:** 678 parameter pairs; stopped at the first verified
+  witness, well below the 89,400-pair ceiling.
+- **Witness:** (a=3,b=84,c=7),
+
+  ```text
+  X=(55,1517,133)
+  Y=(1463,205,37)
+  ```
+
+  with common sum 1705 and common product 11096855.
+- **Residues:** (Xmod18=(1,5,7)),
+  (Ymod18=(5,7,1)).
+- **Defects:** inverse-weight R46.3 projection is 0 modulo 18; PANDA-C2
+  residue moment is 6 modulo 18.
+- **Scope:** static positive odd 3-free integer endpoints only;
+  (f(X)=(83,569,25)
+e Y). The forced-successor relation is not satisfied.
+- **Artifacts:** [exact checker](code/p3_exact_product_static_control.py) and
+  [compact certificate](evidence/p3-witness.md).
