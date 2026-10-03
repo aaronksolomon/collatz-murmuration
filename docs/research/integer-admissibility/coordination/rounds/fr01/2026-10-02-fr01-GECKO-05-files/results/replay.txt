@@ -1,0 +1,19 @@
+GECKO independent exact replay: PASS
+classes=16 t1_in_window=9 t1_steps=250 t2_allowed=32 t2_in_window=16 t2_steps=515
+all T0+r=48; max(T+r): T1=47, T2=46
+r= 2 s= 2 T0=46 T0+r=48 T1=x=22424980505875966878679 N=5 gap=-10; forbid=2; T2=j0/e1:absent; j1/e2:x=22424980505875966878679 N=5 gap=-10
+r= 4 s= 5 T0=44 T0+r=48 T1=x=26364064114610411810203 N=13 gap=-13; forbid=1; T2=j0/e1:absent; j2/e2:x=26364064114610411810203 N=13 gap=-13
+r= 6 s= 8 T0=42 T0+r=48 T1=x=36868287071235598294267 N=16 gap=-6; forbid=0; T2=j1/e2:absent; j2/e1:x=36868287071235598294267 N=16 gap=-6
+r= 7 s=10 T0=41 T0+r=48 T1=absent; forbid=0; T2=j1/e1:absent; j2/e2:absent
+r= 9 s=13 T0=39 T0+r=48 T1=x=33755924713717024521211 N=20 gap=-40; forbid=0; T2=j1/e2:x=33755924713717024521211 N=20 gap=-40; j2/e1:absent
+r=11 s=16 T0=37 T0+r=48 T1=absent; forbid=0; T2=j1/e1:x=12853145423715738934267 N=24 gap=-9; j2/e2:absent
+r=12 s=18 T0=36 T0+r=48 T1=absent; forbid=0; T2=j1/e1:absent; j2/e2:x=35805216800972052519931 N=21 gap=-16
+r=14 s=21 T0=34 T0+r=48 T1=absent; forbid=0; T2=j1/e2:absent; j2/e1:absent
+r=16 s=24 T0=32 T0+r=48 T1=x=12974584954812333186043 N=29 gap=-19; forbid=2; T2=j0/e1:x=33700264928631085489147 N=45 gap=-25; j1/e2:x=12974584954812333186043 N=29 gap=-19
+r=18 s=27 T0=30 T0+r=48 T1=x=30245984932994626771963 N=39 gap=-39; forbid=0; T2=j1/e1:x=30245984932994626771963 N=39 gap=-39; j2/e2:absent
+r=19 s=29 T0=29 T0+r=48 T1=absent; forbid=0; T2=j1/e2:absent; j2/e1:x=8752687182367772531707 N=48 gap=-18
+r=21 s=32 T0=27 T0+r=48 T1=absent; forbid=2; T2=j0/e1:x=10117341007804398197755 N=35 gap=-5; j1/e2:absent
+r=23 s=35 T0=25 T0+r=48 T1=x=13756417875635399973883 N=40 gap=-15; forbid=0; T2=j1/e2:x=13756417875635399973883 N=40 gap=-15; j2/e1:x=33164827837400742779899 N=42 gap=-32
+r=24 s=37 T0=24 T0+r=48 T1=x=23460622856518071376891 N=43 gap=-8; forbid=1; T2=j0/e1:x=23460622856518071376891 N=43 gap=-8; j2/e2:absent
+r=26 s=40 T0=22 T0+r=48 T1=x=36399562831028299914235 N=45 gap=-25; forbid=2; T2=j0/e1:absent; j1/e2:x=36399562831028299914235 N=45 gap=-25
+r=28 s=43 T0=20 T0+r=48 T1=absent; forbid=1; T2=j0/e1:x=7007402888930990644219 N=50 gap=-35; j2/e2:absent
