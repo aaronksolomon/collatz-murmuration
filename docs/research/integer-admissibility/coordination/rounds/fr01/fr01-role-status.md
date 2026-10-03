@@ -19,7 +19,7 @@ explicit launch and worker invocation. Preparation helpers claim none of these I
 | QUAIL | [common-witness adversary](fr01-direct.md#quail) | `QUAIL-20261002T2138-A6D39F72` | [QUAIL/01](2026-10-02-fr01-QUAIL-01-work.md) |
 | SLOTH | [certificate / coverage audit](fr01-direct.md#sloth) | unclaimed | — |
 | TAPIR | [bounded MCC connector](fr01-direct.md#tapir) | unclaimed | — |
-| ZEBRA | [MCC adversary / state transfer](fr01-direct.md#zebra) | unclaimed | — |
+| ZEBRA | [MCC adversary / state transfer](fr01-direct.md#zebra) | `ZEBRA-20261002T2139-6E4B91C2` | [ZEBRA/01](2026-10-02-fr01-ZEBRA-01-work.md) |
 
 ## Actual participants
 
@@ -36,3 +36,5 @@ States are last reported, not process telemetry. Update only your owned row.
 | LEMUR | identify / adversary / state | prescribed successor equality; pre-FR-state/R0 | Compare exact AOP-R44/R46 against phase-aware seam; isolate first missing labeled-edge implication | working | Testing literal successor coupling without assuming connected-orbit coverage | 2026-10-02 21:36 -0700 · [Claim/frontier discriminator](2026-10-02-fr01-LEMUR-01-work.md#entry-1--claim-and-frontier-discriminator) |
 | OKAPI | analyze / placement / adversary | frontier state placement; pre-FR-state/R0 | Verify finite EP1, CBR-R20/R33, DX and TRA-S130/S131 hypotheses on exact row; isolate first nonfiring margin or new joint observable | working | Offers finite-row calibration and pattern-complexity obstruction; requests independent review of any new necessity claim | 2026-10-02 21:37 -0700 · [Claim/start](2026-10-02-fr01-OKAPI-01-work.md#entry-1--claim-and-scope) |
 | QUAIL | adversary / construct / state | strongest static integer common witness; pre-FR-state/R0 | Pin AOP-R44/R45/R46 + root envelope + reviewed NI controls; identify first predicate preventing one common integer assignment | working | Offers hypothesis-faithful integer countermodels and attack on packet/identification claims; needs GECKO R0 only when frozen | 2026-10-02 21:38 -0700 · [Claim/source plan](2026-10-02-fr01-QUAIL-01-work.md#entry-1--claim-and-source-plan) |
+
+| ZEBRA | adversary / MCC / state-transfer | exact frontier row; pre-FR-state/R0 | Reconstruct P16 premises and falsify TAPIR connector or isolate first missing positive-zero premise | working | Offers hypothesis-faithful control or state restriction; will park MCC at bounded checkpoint | 2026-10-02 21:39 -0700 · [Claim/start](2026-10-02-fr01-ZEBRA-01-work.md#entry-1--claim-scope-and-first-discriminator) |
