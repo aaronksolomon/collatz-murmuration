@@ -9,3 +9,13 @@
 - **Limits:** 16 classes; 48 ternary lifts inspected; at most 32 lifted CRT classes; at most 4096 physical steps per in-window root; at most 131,072 trajectory nodes total; one CPU process; Python standard library only; no network or dependencies; abort above 4096-bit live integers.
 - **Evidence:** an absent root or a witnessed S127.5 violation excludes that lifted class. If both allowed lifts are excluded, the complete `T=T0-1` stratum is excluded. No conclusion is permitted for smaller T.
 - **Artifacts:** source `code/moose_tail_lift.py`; exact outcome will be written under `results/` and counters appended here.
+
+## Outcome
+
+- 48 ternary lifts inspected; 32 allowed by the tail-entry nondivisibility sieve.
+- 16 allowed lifted CRT classes contain a root in `[2^71,2^75)`; 16 do not.
+- All 16 in-window roots fail TRA-S127.5 by `N<=50`.
+- 515 physical trajectory nodes total; no step/bit cap approached.
+- Exact compact certificate: [results/moose-t2.json](results/moose-t2.json).
+- Therefore every class excludes `T=T0(r)-1`; together with T1, `T<=T0(r)-2`.
+- Status: candidate computer-assisted theorem pending independent semantic review/replay.
