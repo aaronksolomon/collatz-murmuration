@@ -157,3 +157,32 @@ terminal_heights 85
 Disposition: PASS. The independently recomputed weighted height-4
 Motzkin-prefix count matches OKAPI exactly and the preregistered D3 inequality
 holds. No neighboring q value was evaluated.
+
+
+## Run 4 preregistration — QUAIL-Q5 phase chords
+
+Preregistered 2026-10-03 09:07 -0700 before execution.
+
+Purpose: independent exact replay of QUAIL-Q5's finite phase-order count only.
+No root search, corridor enumeration or neighboring chord family is authorized.
+
+Fixed row:
+- n = 217976794617
+- u = 137528045312
+
+Compute h = n^(-1) mod u. Enumerate exactly the 496 ordered positive pairs
+(K1,K2) with K1+K2 <= 32. For each pair set
+
+```text
+d1 = (K1*h) mod u
+d2 = ((K1+K2)*h) mod u
+```
+
+and classify it as same positive cyclic orientation exactly when
+0 < d1 < d2 < u. Report h, same/opposite counts, their total, the
+lexicographically first same-orientation pair, and that pair's offsets.
+
+Expected source values are not used to choose parameters. Execution budget:
+one local Python process, built-in integers only, 496 cases, no randomness,
+no dependency installation, no network, no adaptive search. Stop after the
+displayed fields.
