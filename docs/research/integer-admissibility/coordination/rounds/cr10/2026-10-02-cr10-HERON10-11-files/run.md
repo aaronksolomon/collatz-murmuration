@@ -67,3 +67,31 @@ cap means unknown, not absence.
 ## Outcome receipt
 
 Pending execution.
+
+
+<a id="receipt"></a>
+## Execution receipt — 2026-10-02 19:27 -0700
+
+One execution of the exact preregistered two-profile domain completed successfully.
+**452 metered loop visits, zero search nodes, no assertion/cap failure.** No case,
+support set, row or scientific predicate changed after preregistration.
+
+Published code blob: `8fd824b4951020176853126261d77b9ba9ea3dbf`;
+local SHA-256 `47ed9cb5830850dc6b31fba269ff342fda612bbc004af45ce621213de5c0d993`.
+Published evidence blob: `7af11cdb2e9e245a782914f51ef0e0e6831c373a`;
+local SHA-256 `b8aceecfda0979026bf8017a24e01f2864dbc1bce1cc0b5ffd1325bd55223088`.
+
+The exact masses are
+
+```text
+dispersed: 49,361,160,207,086,217
+block:     42,619,464,343,592,343
+```
+
+Both children are legal, contained in the same complete parent and have
+sigma=3. The dispersed longest zero interval has 11 vertices / 10 transitions;
+the block has 33 vertices / 32 transitions. The evidence confirms the mass
+dictionary independently through exact numerators. Neither child is claimed to
+be an ordinary-integer itinerary, zero parent, RR survivor or original-parent
+chain. This is author execution evidence for the fixed rational pair, not
+independent semantic review of SP/R0.
