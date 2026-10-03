@@ -71,3 +71,42 @@ No full repository test suite is requested.
 The analytic FS2 asymptotic proof, the imported CC-R11 estimate and RF3's
 actual-cycle consequence are not established by this finite check. No run has
 occurred at publication of this registration.
+
+<a id="completed"></a>
+## Completed execution receipt — 2026-10-03
+
+Preregistration: `f94fd7db609354d0e5e50b98eb222c936e5bda00`.
+Source publication: `e992bfa3805a3be5916205b61bb2e86ffcd2e44b`.
+Before execution, its remote blob
+`7bfe4fe1f4ecf67cc0354c1909a0d42b653aff84` matched the local executed bytes.
+One run completed in 0.085274 seconds, with 31,579 counted visits and
+95,370 scalar checks. No assertion failed, no cap was reached, and there was
+no mathematical rerun or domain expansion.
+
+The complete domain comprised 14 rows and 2,663 legal profiles. The run checked
+23,025 odd-start rotations and independently scanned 1,691 binary words on the
+registered smaller cross-check range. It found 2,833 canonical-rotation records,
+including 152 records with a distinct canonical rotated profile. The n=10,u=6
+fixture has roots 1249/295 and 1229/295 at two incomparable canonical profiles.
+There were zero actual full-D zeros; RF3's integer-cycle conclusion is analytic,
+not a claim validated on a sampled nontrivial positive cycle.
+
+Published [complete compact evidence](evidence/fs-rf.json) at
+`6561b49e0a02334455de3decbe87948394f2c1b1`, read back with blob
+`c26576be7857e54cf5e513dce01c1895ae66c5de` matching the local compact file.
+Compaction changes only JSON whitespace; every field and value is preserved.
+The original pretty output remains at `/mnt/data/kite10-wave4/evidence/fs-rf.json`.
+The compact local copy is `/mnt/data/kite10-wave4/evidence/fs-rf-compact.json`.
+
+```text
+Source SHA-256:
+c6e9e6e8cb9eb1b813c4943ba130bf329f657a14904667376dfa0bf738c64a0c
+Raw output SHA-256:
+352b9f0ff5938b0d7b4364b424d21b5aa9f3bb0c9b2c04108277140f2a595a29
+Published compact output SHA-256:
+44e8f21569f0576a48d4e7d5c36867e10e232c3558fcfa41fb9762e2c4f1620b
+```
+
+This is author-generated finite evidence. No independent execution or semantic
+review is claimed by this receipt. All asymptotic and cycle-facing conclusions
+retain their separate proofs and review requirements.
