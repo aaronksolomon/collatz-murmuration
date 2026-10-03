@@ -754,3 +754,104 @@ to profiles with linear positive support, square-root-many temporal changes,
 and at least the displayed mechanical-root headroom. A generic contradiction
 requires one additional nonredundant relation on the location/weights of
 those supported columns or on the exact numerator residue.
+
+
+<a id="gpd7"></a>
+## GPD7 — local low-band placement: changes cannot be exported elsewhere
+
+The global GPD inequalities have a local form that addresses **placement**,
+not merely total counts.
+
+Fix (hge0) and let (s=s_h<u) be GPD.9. Let
+[
+I=(a,a+1,ldots,a+R-1)
+]
+be any consecutive cyclic phase interval of (Rge s+1) vertices such that
+[
+L_tle hqquad(tin I).
+	ag{GPD.44}
+]
+Let (C_I) be the number of changed bridge edges
+[
+t	o t+1,qquad L_t
+e L_{t+1},
+]
+whose two endpoints both lie in (I).
+
+Then
+[
+oxed{
+Rle2s+1+s,C_I.
+}
+	ag{GPD.45}
+]
+
+Equivalently,
+[
+oxed{
+C_Ige
+leftlceilrac{R-2s-1}{s}ightceil
+quad	ext{when }R>2s+1.
+}
+	ag{GPD.46}
+]
+
+### Proof
+
+There are exactly (R-s) phases (tin I) whose preceding (s) bridge
+edges remain entirely inside (I). All these endpoint phases have height at
+most (h), so GPD1 makes their past length-(s) gap blocks pairwise distinct.
+
+If a past window contains no changed edge, then on that window
+[
+g_j=a_j,
+]
+so it is one of the at most (s+1) mechanical length-(s) factors.
+Each changed edge internal to (I) belongs to at most (s) of the selected
+past windows. Therefore the selected windows realize at most
+[
+s+1+sC_I
+]
+distinct factors. Injectivity gives
+[
+R-sle s+1+sC_I,
+]
+which is GPD.45. (square)
+
+### Plateau corollary
+
+If (L) is constant at height (h) on a cyclic interval of (R) phases,
+then (C_I=0), so
+[
+oxed{Rle2s_h+1.}
+	ag{GPD.47}
+]
+
+Using GPD.10,
+[
+R
+le
+2(h+1)log_3 2
++
+2log_3!left(rac{1000}{3}n^{14.3}ight)
++3.
+	ag{GPD.48}
+]
+
+Thus every (h=O(log n)) constant-height plateau has length (O(log n))
+on every least-period positive row, including noncoprime rows.
+
+More generally, a low-height arc of macroscopic length cannot borrow its
+required complexity from changes elsewhere on the cycle: GPD.46 forces the
+changes **inside that same arc**. This is the placement refinement missing
+from the purely global GPD3/GPD4 counts.
+
+### Prior relationship
+
+RWZ-R3 supplies the global edit-factor union bound. GPD7 is its localized
+window version after the GCG all-row state-window extension. No new ternary
+separation resource is claimed.
+
+The theorem does not control high-height arcs. The faithful remaining escape
+is now spatially explicit: a long region with few internal changes must itself
+stay above the chosen height threshold.
