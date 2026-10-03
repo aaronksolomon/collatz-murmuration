@@ -89,3 +89,30 @@ gap_bits=11853
 ```
 
 No other denominator was evaluated in this run. The (d=32) predicate proves the stronger review-pending support floor recorded as OKAPI-D2.
+
+## Run 3 preregistration — low-4 floor language
+
+- **Status at publication:** preregistered before execution.
+- **Question:** test the exact weighted-language inequality (OKAPI-P4.4) for
+  the fixed frontier low-4 population (M=3{,}370{,}832{,}656).
+- **Fixed cases only:** (q=50,46,45). No adaptive denominator search.
+- **Language:** length 80 walks starting at height 4, never below zero;
+  up/down weight 1 and neutral-step weight (q-2). The exact DP output is
+  (Z_q^{(4)}).
+- **Predicate for each fixed q:**
+  [
+  M^q(q-2)^{80(q-2)}
+  >161^qigl(Z_q^{(4)}igr)^q.
+  ]
+  If true, (OKAPI-P4.5) gives
+  (operatorname{rise}(L)gelfloor M/qfloor+1).
+  False is retained as a method boundary and is not a zero witness.
+- **Command:** `python3 code/check_low4_meander.py`
+- **Environment:** one CPU process; Python standard library only; deterministic
+  exact integer arithmetic.
+- **Limits:** three fixed cases; DP depth 80, maximum height 84; fewer than
+  25,000 DP state transitions total; no root/bridge/tail enumeration;
+  exponents at most (80cdot48=3840); expected operands below 25,000 bits;
+  memory below 64 MiB; runtime ceiling 5 seconds.
+- **Evidence:** exact (Z_q^{(4)}), implied integer rise floor, Boolean
+  predicate, operand bit lengths and signed gap bit length.
