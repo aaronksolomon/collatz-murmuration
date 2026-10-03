@@ -35,3 +35,14 @@ e) sorted (S). If found, also report the first nonzero
 - **Artifacts after execution:** append command/environment, terminal counters,
   witness or null outcome here; if a witness is found, publish the exact
   checker/source under `code/` and compact certificate under `evidence/`.
+
+
+### Outcome P1
+
+- **Executed:** 2026-10-02 21:46 -0700.
+- **Environment:** CPython 3.13.5, Linux x86_64, standard library only.
+- **Terminal domain:** exactly 400 positive odd 3-free sources, maximum source 1199.
+- **Terminal visits:** 79,800 unordered source pairs, below the preregistered 80,200-object ceiling.
+- **Result:** no four-source witness was found.
+- **Interpretation:** finite nonobservation only. It does not prove J3 implies M, does not establish frontier feasibility, and does not justify a larger search by itself.
+- **Next action:** inspect exact-product NI controls and analyze whether the deterministic successor map supplies an analytic product/first-moment relation; only then formulate another bounded discriminator if warranted.
