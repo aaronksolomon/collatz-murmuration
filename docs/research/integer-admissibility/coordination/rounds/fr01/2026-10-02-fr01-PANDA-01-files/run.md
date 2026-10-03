@@ -46,3 +46,35 @@ e) sorted (S). If found, also report the first nonzero
 - **Result:** no four-source witness was found.
 - **Interpretation:** finite nonobservation only. It does not prove J3 implies M, does not establish frontier feasibility, and does not justify a larger search by itself.
 - **Next action:** inspect exact-product NI controls and analyze whether the deterministic successor map supplies an analytic product/first-moment relation; only then formulate another bounded discriminator if warranted.
+
+
+## Run P2 — NI.1 moment/residue compensation
+
+- **Preregistered:** 2026-10-02 21:49 -0700.
+- **Owner:** PANDA / claim token `PANDA-20261002T2137-5C8E2A71`.
+- **Fixed prior control:** reviewed NI.1 source set
+  (S_0=(7,121,247,1855,253)), successor set
+  (Y_0=(11,91,371,2783,95)), exact product and moment defect (+868).
+- **Candidate domain:** the same first 400 positive odd 3-free integers through
+  1199, excluding NI.1 source values occurring in that range.
+- **Additional eligibility:** candidate source (xequiv5pmod6) and its actual
+  accelerated successor (f(x)equiv1pmod6).
+- **Predicate:** find four distinct eligible sources (T) such that
+  product over (f(x)/x) for (xin T) is exactly 1 and
+  (sum_{xin T}(f(x)-x)=-868). Verify that the nine-source union
+  (S_0cup T) has distinct sources, exact product, zero first-moment defect,
+  balanced source/successor residue counts modulo 6, and is not successor
+  multiset closed.
+- **Algorithm:** exact meet-in-the-middle over unordered eligible pairs keyed
+  by pair moment defect and reduced rational successor/source ratio. Match
+  complement key ((-868-d,1/r)) with disjoint indices; keep at most four
+  pairs per key.
+- **Visit ceiling:** at most 400 source preparations + 79,800 unordered pair
+  visits + at most 19,800 complementary pair checks = 100,000 visited objects.
+  Stop on the first verified witness or on the check ceiling.
+- **Resources:** one CPython process, standard library only, one CPU, exact
+  integers/fractions, memory <=256 MiB, runtime <=60 s, no external jobs.
+- **Evidence status:** a witness would be a finite static control only; it would
+  not establish same-root phase ceilings, full genealogy, basin conditions,
+  primitive order or frontier-row realization. A null result is finite
+  nonobservation only.
