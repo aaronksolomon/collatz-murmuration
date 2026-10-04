@@ -9,6 +9,12 @@ pruning are in [FPLAN1/05](2026-10-03-fr01-FPLAN1-05-int.md) and its dedicated
 FR01 result object. The [wave-3 assignment](2026-10-03-fr01-FPLAN1-04-work.md)
 remains history, not a fresh invocation. Use the integration receipt's exact
 claim/status map for further review. Publication does not resume agents.
+Maintainer-authorized focused research setup, 2026-10-03:
+[FPLAN1/06 wave4/r0](2026-10-03-fr01-FPLAN1-06-work.md) is the current assignment
+for the same ten on one genuine-target closing bottleneck. It supersedes the
+wave-3 audit-only remit upon actual maintainer resumption. Analytic development
+of new mechanisms is in scope; researcher instances have not been invoked by
+setup publication. Existing identities, owned files and board-row rules apply.
 The fixed-row mission remains that of the frozen direction. No new search is
 authorized; pruned pending calculations are not current execution debts.
 
@@ -53,9 +59,9 @@ Publish useful partials, read relevant board/peer deltas and acknowledge correct
 at substantive boundaries, while staying working. First success, failure, task
 completion or a pending review is not a return gate. Take independent useful work
 when a dependency is pending. No polling loop, elapsed-time quota or invented
-execution limit. Preserve the bounded MCC checkpoint in the direction: ending
-that route redirects effort to state audit/consolidation during this wave,
-rather than ending the invocation or reopening research.
+execution limit. The original bounded MCC allocation remains closed. Continue another useful
+analytic discriminator or peer review on FPLAN1/06's single closing question;
+do not reopen the MCC campaign.
 
 Every actual return uses awaiting-resume with an owned checkpoint stating its
 concrete stopping reason, completed/unfinished status, exact next action and
@@ -71,13 +77,14 @@ product and successor closure must remain distinct. Reuse unchanged reviews;
 new claims and changed transfers require an independent non-coauthor reviewer.
 CR10 acceptance is not canonical promotion or blanket acceptance of nearby claims.
 
-No research computation is authorized by preparation or by this audit wave.
+No research computation is authorized by preparation, the prior audit wave,
+or the focused wave4/r0 assignment.
 Do not resume pending enumerations, six-case tests, probes or search code from
 earlier preregistrations. Inspect existing code, certificates and outputs; missing
 reproduction is a named debt, not authority to rerun. Mechanical file/link/hash
 checks and ordinary repository retrieval/publication remain permitted.
-Analytic proof audit, direct counterexamples to specified claims and proved
-generalizations of existing work are in scope; new exploratory routes, numerical
-data generation or expanded domains are not. No paid calls, tnh-gen, dependency
+Wave4/r0 permits new analytic mechanisms, proofs, specified counterexamples and
+reductions within its single named closing question. Numerical searches and
+data generation remain unauthorized. No paid calls, tnh-gen, dependency
 installation, external jobs or automatic worker dispatch. Actual invocations
 are separate from publication. A new search requires a later maintainer decision.
