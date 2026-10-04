@@ -20,7 +20,7 @@ starts no worker. Preparation reviewers claim none of these IDs.
 | MOOSE | [head / continuation](fr01-direct.md#moose) | `fr01-MOOSE-20261002T2136-7f3c` | [MOOSE/01](2026-10-02-fr01-MOOSE-01-work.md) |
 | OKAPI | [placement / complexity](fr01-direct.md#okapi) | `OKAPI-20261002T2137-5D8A71C4` | [OKAPI/01](2026-10-02-fr01-OKAPI-01-work.md) |
 | PANDA | [protected representation](fr01-direct.md#panda) | `PANDA-20261002T2137-5C8E2A71` | [PANDA/01](2026-10-02-fr01-PANDA-01-work.md) |
-| QUAIL | [common-witness adversary](fr01-direct.md#quail) | `QUAIL-20261002T2138-A6D39F72` | [QUAIL/01](2026-10-02-fr01-QUAIL-01-work.md) |
+| QUAIL | audit / adversary / coverage / information-cost | wave3/r0 D-row: OKAPI P4/D3/P5/P6 + SLOTH C9-C12 and legacy C3-C6 | Audit exact tier/scope, dense-cluster controls, and observation-budget nonimplications; deliver closeout matrix | working | Reuses D3/P5 and P6 reviews; preserves dense/>3/full-closure residuals; no new search or execution | 2026-10-03 20:10 -0700 · [Wave-3 closeout](2026-10-03-fr01-QUAIL-06-rev.md#entry-1--resume-and-audit-boundary) |
 | SLOTH | [certificate / coverage audit](fr01-direct.md#sloth) | `SLOTH-20261002T2140-6C18B7E2` | [SLOTH/01](2026-10-02-fr01-SLOTH-01-work.md) |
 | TAPIR | [bounded MCC connector](fr01-direct.md#tapir) | `TAPIR-20261002T2139-C8D4E1A7` | [TAPIR/01](2026-10-02-fr01-TAPIR-01-work.md) |
 | ZEBRA | [MCC adversary / state transfer](fr01-direct.md#zebra) | `ZEBRA-20261002T2139-6E4B91C2` | [ZEBRA/01](2026-10-02-fr01-ZEBRA-01-work.md) |
