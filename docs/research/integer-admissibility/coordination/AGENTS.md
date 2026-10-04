@@ -160,6 +160,76 @@ the header or latest entry; do not duplicate a per-file read manifest.
   useful failures, counterfamilies and surviving freedom. Synthesize when a
   bottleneck changes, routes converge or repeated attempts add no information.
 
+### Cooperative push on one common task
+
+When the maintainer assigns the whole team to one bottleneck, all agents start
+with an independent mathematical attempt on that same missing implication.
+They may use different representations or try to refute it. Initial angle/role
+lists are background expertise and possible exchanges, not separate first tasks.
+Publish the first useful derivation, countermodel, reduction or sharply stated
+missing lemma before specializing around the emerging needs. An agent joining
+later reads these partials and attacks the current common task rather than
+restarting an already resolved first pass. No synchronized phase or all-agent
+return is required before useful regrouping.
+
+The mathematical lead develops the mathematics and maintains a compact current
+candidate/premise/dependency map in owned work. At material uptake, identify the
+strongest candidate(s), the first vulnerable step, prior separation, coverage
+boundary and next decisive task. Select candidates by exact mathematical gain
+and faithful premises, not agreement, seniority or document count. Selection
+for team effort is not proof acceptance, canonical promotion or exclusion of
+competing approaches. Freeze comparison revisions, not the team's representation.
+When coordinators run only after wave completion, the lead and peers handle
+in-wave routing, candidate selection and review requests autonomously. Pin the
+current candidate/owner/revision in the lead's owned contribution and own board
+row; that live record need not await a coordinator-maintained header. The
+coordinator later handles intake, consolidation and consequential synthesis.
+Research does not depend on concurrent coordinator availability.
+
+Regroup around emerging work, rather than preserve an initial division of labor:
+
+- Put multiple agents on the same next lemma when useful. Give each an explicit
+  contribution: independent derivation, another representation, extremal control,
+  hypothesis weakening, coverage or a different vulnerable step.
+- A serious candidate needs construction, an independent non-coauthor audit,
+  a faithful adversary, and common-witness/coverage checks. These are functions
+  agents can switch between, not permanently assigned lanes or a voting panel.
+- Before choosing a new work target, ask: what would most help the group now—
+  new ideas, refinement, adversarial attack, synthesis/integration, generalization
+  or independent audit? Name the actual missing contribution, why it changes the
+  group's next decision, and its concrete discriminator. Synthesis/integration
+  here means composing owned research interfaces; canonical promotion remains
+  with the authorized integrator. Do not pick a function merely because it was
+  your starting role, or perform every function as a checklist. Adopt a promising
+  shared route when your contribution would improve it; record uptake and the
+  distinct discriminator.
+  Preserve a useful orthogonal route through the leading candidate's first
+  serious adversarial check, without a fixed staffing or output quota.
+- If a route fails, publish the smallest surviving freedom, false implication or
+  omitted predicate and use that consequence to refine the shared next task.
+  Repeated negative attempts that add no information are a reason to change route.
+
+A lead or peer request names candidate/revision, recipient(s), precise task and
+why their work would change the next decision. Recipients acknowledge accepted,
+declined or deferred with a reason at the next substantive checkpoint; on joining,
+record the role and latest object/request revision in owned work and their board
+row. Requests can target several agents and suggest roles, but do not edit their
+rows, invoke instances or grant resources. No lead approval is needed to begin
+useful in-scope work. An absent lead is not a reason to wait: publish an owned
+candidate/continuation with its own revision, invite peer uptake and explicitly
+record which prior object it uses or replaces. Peers can agree and record a new
+mathematical steward without a running coordinator; ownership of earlier files
+and execution identities never transfers. Conflicting candidates remain named
+separately until comparison resolves them, rather than being silently merged.
+
+Make partials easy to compose: lead with delta, exact claim/object revision,
+status, missing implication changed, consequence and named request; put the
+argument below. The lead links derivations instead of duplicating them. Keep
+all target hypotheses on one witness; a regrouping never supplies a missing
+inclusion or upgrades an unreviewed claim. Use the existing board and owned
+contributions, not a second queue. Material publish/check/adapt checkpoints
+remain inside sustained work, with awaiting-resume only on an actual return.
+
 The sole live shared board is `rounds/TOPIC/TOPIC-role-status.md`:
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |

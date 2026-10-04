@@ -5,15 +5,22 @@ invoked by this setup. Ten roster seats are five continuing lineages plus five
 unclaimed fresh reservations, not ten running processes. States are last reports.
 Source baseline: `f623334c41ff3128a7d52d8662da741553fc414c`.
 Authority: [local contract](AGENTS.md); science: [direction](cr11-direct.md).
-Coordinator routing: [LOP8/01](2026-10-03-cr11-LOP8-01-work.md).
+Coordinator routing: [LOP8/01](2026-10-03-cr11-LOP8-01-work.md);
+[current collaboration amendment](AGENTS.md#maintainer-amendment--common-start-and-emergent-roles-2026-10-04)
+and [LOP8/02](2026-10-04-cr11-LOP8-02-work.md) govern startup/role emergence.
 
 ## Current common object
 
 Not yet selected/frozen. Initial steward OTTR10 proposes in its own CR11/01;
-all peers may contribute immediately. LOP8 will pin owner/contribution/label/
-revision here once selected. No placeholder is a scientific object or certificate.
-Current shared next step: sharpen one conjecture and premise matrix, then apply
-the eight-item freeze gate before returned cross-agent comparisons.
+all peers may contribute immediately. OTTR10 pins owner/contribution/label/
+revision in its owned work and own board row; this coordinator header may lag
+until post-wave intake. No placeholder is a scientific object or certificate.
+Current shared first task for all ten: derive or challenge the missing genuine-
+target-to-joint-arithmetic-pressure implication on one fixed parent/root; publish
+useful independent attempts. OTTR10 develops and selects the strongest candidate(s),
+then requests the next shared lemma, audits/adversaries and distinct collaborative
+pushes. Initial row/roster angles are expertise hints, not separate first tasks.
+Apply the eight-item freeze gate before returned cross-agent comparisons.
 
 ## Participants
 

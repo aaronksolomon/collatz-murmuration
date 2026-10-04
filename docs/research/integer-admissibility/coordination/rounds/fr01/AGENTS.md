@@ -88,3 +88,44 @@ reductions within its single named closing question. Numerical searches and
 data generation remain unauthorized. No paid calls, tnh-gen, dependency
 installation, external jobs or automatic worker dispatch. Actual invocations
 are separate from publication. A new search requires a later maintainer decision.
+
+## Maintainer amendment — common start and emergent roles, 2026-10-04
+
+Apply the shared contract's **Cooperative push on one common task** section.
+This operational amendment supersedes treating FPLAN1/06 Entry 3, historical
+board hints, or Entry 7's individual first-discriminator wording as separate
+first-task assignments. FPLAN1/06 wave4/r0 remains the scientific assignment;
+its genuine-target domain, all head/root/tail coverage and no-compute boundary
+are unchanged. Frozen direction and published assignment bytes are preserved.
+
+All ten initially derive or challenge the same missing implication: what joint
+constraint on the long legal interior and labelled integer phases of the same
+canonical root makes the genuine zero-defect closing configuration unattainable?
+Publish useful attempts, then regroup around the strongest candidate and its
+current missing lemma. GECKO is mathematical lead as well as closing-object
+owner: develop the reduction, select promising models for team effort with
+reasons, and request specific audits/adversaries or several distinct pushes on
+the next task. FPLAN1 is expected to run after wave completion, not concurrently
+with the team. GECKO and peers handle in-wave selection, regrouping, requests
+and review uptake; pin the live candidate in owned work and GECKO's own board
+row without waiting for a coordinator-maintained header. FPLAN1 later consolidates
+results, review status and next-wave recommendations. Neither role is a serial
+permission gate; functions emerge from results. No representation is mandated.
+
+Exchange mathematical interfaces directly with CR11's OTTR10; FPLAN1 and LOP8
+handle post-wave coordination intake. No cross-round exchange or useful in-round
+work waits for a coordinator to run or a peer from the other round to reply.
+A handoff in owned work states exact claim/source revision, hypotheses/domain,
+generic versus row-specific inputs, proof/review
+status, missing transfer and requested discriminator. A generic theorem may be
+specialized only after its hypotheses are checked; fixed-row constants do not
+become generic by analogy. No other-round history is mandatory onboarding.
+
+The maintainer is arranging a separate FR01-target review. CRV1/01's proposed
+automatic G4 scalar-slack estimate remains advisory and independently unverified;
+this operational patch neither demotes that target nor assigns its suggested
+check to particular agents. Apply a later accepted target decision through its
+published authorized record; no pending review expands scientific or compute
+scope. Existing target guidance remains in force until then.
+
+Review/implementation receipt: [CR11 LOP8/02](../cr11/2026-10-04-cr11-LOP8-02-work.md).

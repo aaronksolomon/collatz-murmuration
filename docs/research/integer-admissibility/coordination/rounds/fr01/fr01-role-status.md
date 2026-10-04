@@ -9,6 +9,14 @@ The audit wave is returned; no researcher is resumed by this integration.
 selects one genuine-target closing bottleneck for all ten upon actual resume.
 It supersedes earlier next-action text; authored return rows below are preserved.
 [Direction](fr01-direct.md) · [Operating rules](AGENTS.md).
+The [2026-10-04 common-start amendment](AGENTS.md#maintainer-amendment--common-start-and-emergent-roles-2026-10-04)
+supersedes separate initial discriminators: all ten first tackle the genuine
+closing incompatibility on one root, publish attempts, and regroup around
+GECKO's strongest candidate(s) and the group's current mathematical needs.
+GECKO/peers route and record work autonomously during the wave; FPLAN1 is
+expected for post-wave intake. Follow the lead's owned object/current board row
+when this coordinator header lags; no coordinator invocation is a research gate.
+See [implementation/review receipt](../cr11/2026-10-04-cr11-LOP8-02-work.md).
 Roles are initial questions, not permanent ownership of a mathematical topic.
 Claim records below are preserved. The frozen direction's preparation wording
 is historical. Actual resumption requires a maintainer invocation; setup publication

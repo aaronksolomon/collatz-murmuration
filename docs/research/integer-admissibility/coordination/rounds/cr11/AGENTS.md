@@ -65,3 +65,37 @@ No central computation is started by setup. Long/open-ended or scope-expanding
 searches, installations, paid calls, tnh-gen and external jobs need explicit
 separate authority. Ordinary source retrieval/publication and scoped document
 checks remain allowed. No unowned canonical edits or notebook rewrites.
+
+## Maintainer amendment — common start and emergent roles, 2026-10-04
+
+Apply the shared contract's **Cooperative push on one common task** section.
+This operational amendment supersedes treating the direction's initial-angle
+or exchange table, the board's expertise hints, or an older invocation prompt
+as separate first-task assignments. The scientific direction, identities,
+source scopes and resource permissions are unchanged.
+
+All ten initially derive or challenge the same missing implication: what
+compulsory target-side demand, placement law or invariant cannot be jointly
+accommodated on one fixed integer parent/root? Publish useful attempts, then
+regroup around the strongest resulting candidate and current missing lemma.
+OTTR10 is mathematical lead as well as shared-object steward: develop the
+implication, select promising models for team effort with reasons, and request
+specific audits/adversaries or several distinct pushes on the next task.
+LOP8 is expected to run after wave completion, not concurrently with the team.
+OTTR10 and peers handle in-wave candidate selection, regrouping, requests and
+review uptake; pin the live candidate in owned work and OTTR10's own board row.
+This supersedes a requirement to wait for LOP8 to select or pin the object in
+the board header; its eight-field freeze and scientific inclusion checks remain.
+LOP8 later consolidates results, review status and next-wave recommendations.
+Neither role is a serial permission gate; initial functions emerge from results.
+
+Exchange mathematical interfaces directly with FR01's GECKO; LOP8 and FPLAN1
+handle post-wave coordination intake. No cross-round exchange or useful in-round
+work waits for a coordinator to run or a peer from the other round to reply.
+A handoff in owned work states exact claim/source revision, hypotheses/domain,
+generic versus row-specific inputs, proof/review
+status, missing transfer and requested discriminator. No fixed-row constants
+or independent witnesses transfer by analogy. Follow scoped intake; no need
+to read FR01 history before doing CR11's common task.
+
+Review/implementation receipt: [LOP8/02](2026-10-04-cr11-LOP8-02-work.md).
