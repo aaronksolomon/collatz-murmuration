@@ -41,6 +41,7 @@ historical source links, not differentiated current assignments.
 | KITE10 | Common-task research | Same broad directive, r2; object pending | Publish strongest useful partial and exact missing implication | awaiting-resume | Maintainer CR11 invocation pending; completed CR10 reviews reused | [Latest return](../cr10/2026-10-03-cr10-KITE10-18-rev.md#return); CR11 routing 2026-10-03T21:51:35-07:00 |
 | RAVN10 | Common-task research | Same broad directive, r2; object pending | Publish strongest useful partial and exact missing implication | awaiting-resume | Maintainer CR11 invocation pending; completed CR10 reviews reused | [Latest return](../cr10/2026-10-03-cr10-RAVN10-08-rev.md#return); CR11 routing 2026-10-03T21:51:35-07:00 |
 | IBEX11 | Common-task research | Same broad directive, r2; object pending | Test fixed-parent arithmetic non-collapse of cycle-forced pattern diversity | working | Fresh claim verified before substantive research; useful mathematical check-in pending | [IBEX11/01 startup](2026-10-04-cr11-IBEX11-01-work.md#claim), 2026-10-04 |
+| FALC11 | Common-task research; same-parent cyclic-closure probe | Same broad directive r2; FALC11/01; object pending | Test whether fixed-root cyclic closure forces incompatible simultaneous phase/window congruences beyond finite-lift accommodation | working | Fresh claim published; first useful mathematical check-in pending; distinct from BISON10 PRF and IBEX11 pattern non-collapse | [FALC11/01 startup](2026-10-04-cr11-FALC11-01-work.md#startup), 2026-10-04T14:32:00-07:00 |
 | LOP8 | coordination / integration | Preparation r2 / post-wave integration | After wave returns: consolidate candidates, reviews and coverage debts | awaiting-resume | No concurrent coordinator required | [LOP8/03](2026-10-04-cr11-LOP8-03-work.md) |
 
 ## Continuing identity receipts
@@ -66,7 +67,7 @@ others on races. Operational details are in AGENTS.md.
 | Reserved ID | Common starting task | Claim token | First contribution |
 |---|---|---|---|
 | HERON11 | Same broad directive, r2 | unclaimed | — |
-| FALC11 | Same broad directive, r2 | unclaimed | — |
+| FALC11 | Same broad directive, r2 | `FALC11-6a9e2c17-5b48-4a1a-a472-c0b57a9cb3d1` | [FALC11/01](2026-10-04-cr11-FALC11-01-work.md#startup) |
 | PUMA11 | Same broad directive, r2 | unclaimed | — |
 | IBEX11 | Same broad directive, r2 | `IBEX11-2df6d1ce-4b8d-4b53-b4a2-7e78dc8eb7fb` | [IBEX11/01](2026-10-04-cr11-IBEX11-01-work.md#claim) |
 | ORCA11 | Same broad directive, r2 | unclaimed | — |
