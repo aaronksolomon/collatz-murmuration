@@ -704,3 +704,17 @@ maximality/proper-local-compression wording is explicitly withheld; the safe
 identities do not depend on it. No accepted census was rerun.
 
 [CR09 pruning, reviews, supporting controls and reopening conditions](../../../coordination/rounds/cr09/2026-10-01-cr09-LOP8-17-int.md#pruning-disposition).
+
+
+## Entry 24 — Exact targets, forced prefixes and witness coherence (2026-10-03)
+
+Promoted [OAC-R27–R29](../results/OAC-exact-filter-results.md), consolidating
+reviewed KITE TC1, WOLF CF16/CF18 and HERON MS10/MS12. Two-sided propagation
+preserves exact targets but can stop before joint arithmetic is decided. Exact
+prefix-forced filters bound the completion spectrum without forcing attainment;
+a forbidden multiplier class can occupy each legal shallow node with different
+sources. Existing agent verifications were reused and canonical assembly checked.
+CF15/CF17 finer controls and MS13's conditional density composition remain support.
+No research computation was repeated.
+
+[CR10 pruning and retained rediscovery guardrails](../../../coordination/rounds/cr10/2026-10-03-cr10-LOP8-13-int.md).

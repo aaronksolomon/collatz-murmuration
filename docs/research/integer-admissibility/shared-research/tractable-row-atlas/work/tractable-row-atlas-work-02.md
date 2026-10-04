@@ -2116,3 +2116,16 @@ forced membership/realization relation, not additional root headroom.
 No computation was needed.
 
 [Standalone review and pruning receipt](../../../coordination/rounds/cr10/2026-10-03-cr10-LOP8-10-work.md).
+
+
+## Entry 37 — All-row structure and local placement (2026-10-03)
+
+Promoted [TRA-S135–S139](../results/TRA-all-row-structure-results.md), reusing
+KITE/HERON's GCG/GPD verification. The canonical proof explicitly repairs the
+noncoprime marker-code import and retains the stated size/least-period domains.
+Gcd-free ceilings yield a temporal-change floor, linear support, and mandatory
+changes inside long low-height intervals. Numerator headroom is supporting, not
+another independent resource. High placement and weighted arithmetic remain open;
+no exclusion or filter attainment follows. No numerical panel was rerun.
+
+[CR10 selection, review reuse and pruning](../../../coordination/rounds/cr10/2026-10-03-cr10-LOP8-13-int.md).

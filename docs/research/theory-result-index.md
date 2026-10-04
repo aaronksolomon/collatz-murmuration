@@ -11331,3 +11331,14 @@ retains PN horizon corrections, OE scope, finite NI controls and pending neighbo
 
 [Standalone generalization disposition](integer-admissibility/coordination/rounds/cr10/2026-10-03-cr10-LOP8-10-work.md#final-review-and-selective-integration)
 preserves prior comparisons, dominated applications and the missing forcing transfer.
+
+
+### CR10 closeout — all-row structure and exact filter completion
+
+- **[All-row state windows and factor injection (TRA-S135–S136)](integer-admissibility/shared-research/tractable-row-atlas/results/TRA-all-row-structure-results.md).** — *Proved; Bound Result.* Gcd-free mechanical ceiling; low-height factor injection for actual least-period cycles.
+- **[Temporal-change floor (TRA-S137)](integer-admissibility/shared-research/tractable-row-atlas/results/TRA-all-row-structure-results.md#tra-s137--temporal-change-floor).** — *Proved; Bound Result.* Explicit quadratic bound and square-root change floor for $u\ge512$.
+- **[All-row support and numerator headroom (TRA-S138)](integer-admissibility/shared-research/tractable-row-atlas/results/TRA-all-row-structure-results.md#tra-s138--all-row-linear-support-and-numerator-headroom).** — *Proved; Bound Result.* Actual least-period domain, $\log_2n>37$: support exceeds $u/2048$, with a supporting gcd-free numerator/headroom consequence.
+- **[Local low-band placement (TRA-S139)](integer-admissibility/shared-research/tractable-row-atlas/results/TRA-all-row-structure-results.md#tra-s139--local-low-band-placement).** — *Proved; Bound Result.* A low-height interval requires changes within that interval; high regions remain unrestricted by this local bound.
+- **[Two-sided exact filter propagation (OAC-R27)](integer-admissibility/descent-completion/order-apery-carry/results/OAC-exact-filter-results.md#oac-r27--two-sided-exact-mass-propagation).** — *Proved.* Exact residual lifting on a finite positive weighted poset; stability does not establish target attainment.
+- **[Exact prefix-forced filter and completion spectrum (OAC-R28)](integer-admissibility/descent-completion/order-apery-carry/results/OAC-exact-filter-results.md#oac-r28--exact-prefix-forced-filter-and-completion-spectrum).** — *Proved; Bound Result.* Coprime legal completion intersection; integer-zero specialization gives a once-counted mass progression envelope without full-word realization.
+- **[Node occupancy without a completing source (OAC-R29)](integer-admissibility/descent-completion/order-apery-carry/results/OAC-exact-filter-results.md#oac-r29--node-occupancy-without-a-completing-source).** — *Proved conditional; Bound Result.* A supplied forbidden multiplier class can represent every legal shallow descendant node using different sources while none completes the period.

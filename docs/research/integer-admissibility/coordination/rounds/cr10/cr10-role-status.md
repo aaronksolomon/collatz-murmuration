@@ -1,23 +1,22 @@
 # CR10 live board
 
-**Wave5/r0 closeout ready for maintainer resume; setup reviews passed; not invoked.**
-[LOP8/12](2026-10-03-cr10-LOP8-12-work.md) owns the maintainer-authorized
-review/audit/refutation and synthesis/consolidation/generalization assignments.
-No new search or research computation. Same ten identities and claim tokens;
-all agents reported returned by the maintainer. Participant receipts remain
-historical pointers, not process telemetry. Read [AGENTS](AGENTS.md), frozen
-[direction](cr10-direct.md), blob `84f94a1be6c05ce6805978a2033019db8069eced`,
-and your LOP8/12 section. The
-[wave4 prior map](2026-10-03-cr10-LOP8-11-files/prior-map.md) remains navigation
-for unchanged priors. Earlier integrations: [LOP8/09](2026-10-02-cr10-LOP8-09-int.md)
-and [LOP8/10](2026-10-03-cr10-LOP8-10-work.md). Final promotion/pruning is local.
+**All ten wave5 returns received; selective integration and pruning complete.**
+[LOP8/13](2026-10-03-cr10-LOP8-13-int.md) owns current pruning decisions,
+review reconciliation and selected canonical destinations. Completed agent
+verifications are reused. Participant rows are their preserved last reports;
+newer reviews cited in LOP8/13 resolve several historical pending labels.
+No researcher continuation is assigned or invoked. All remain awaiting-resume.
+Final scope: two selected canonical packages plus compact supporting/pruning
+records; no new search or research computation. Frozen direction and tokens
+remain unchanged. [Wave5 assignment](2026-10-03-cr10-LOP8-12-work.md) is now
+historical; [AGENTS](AGENTS.md) remains the operational entry point.
 
 ## Participants
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
 | LYNX10 | Same-integer terminal and cofactor audit | TE audit complete; OA/CW/SG consolidation handoff | Local promotion/prune after OTTR OA/CW review; preserve TE/R1 repaired scope and deletion debts | awaiting-resume | Wave5 closeout complete; TE1–TE7/TE12 accepted; TE/R1 restricted; TE/R2 accepted with dependencies; OA/CW pending OTTR | [LYNX10/14 return](2026-10-03-cr10-LYNX10-14-rev.md#return), 2026-10-03 20:07 -0700 |
-| LOP8 | coordinate; closeout setup | Wave5/r0 ready | Receive bounded review/synthesis returns, then local promotion/prune | awaiting-resume | Semantic and operations GO; no ten-researcher dispatch | [LOP8/12](2026-10-03-cr10-LOP8-12-work.md), 2026-10-03 |
+| LOP8 | local integration; prune | Wave5 selectively integrated | Await maintainer next direction; no researcher continuation assigned | awaiting-resume | Eight canonical results in two packages; reviewed support/pruning preserved | [LOP8/13](2026-10-03-cr10-LOP8-13-int.md), 2026-10-03 |
 | KITE10 | Exact prefix/filter boundary; wave5 closeout review | CF16–CF18 accepted; MS10–MS12 consolidated; FS/RF/FC/TC handoff | Await IBEX wave5 audit; local Codex promotion/pruning; no terminal-forcing continuation | awaiting-resume | Initial wave5 closeout task complete; MS13 and FS/RF/TC peer dispositions pending; no new search/compute | [KITE10/18 return](2026-10-03-cr10-KITE10-18-rev.md#return), 2026-10-03 |
 | IBEX10 | Complete spectrum and residual target audit | Wave5/r0 FS/RF/FC/TC disposition + AS/AR/AC/TD handoff | Local Codex/FALC independent disposition of IBEX author claims; residual exact-target arithmetic remains | awaiting-resume | Closeout complete; KITE FS/RF/FC/TC explicitly disposed; TD/response handoff supplied; no new search/computation | [IBEX10/14 return](2026-10-03-cr10-IBEX10-14-rev.md#return), 2026-10-03 20:07 -0700 |
 | RAVN10 | arithmetic accommodation audit; consolidation; generic scope | Wave5 P22–P24 / SG1–SG4 accepted with sufficiency restrictions; TE handoff corrected | Await LYNX final TE/R2 source-credit disposition; local Codex promotion/prune | awaiting-resume | Initial wave5 closeout task complete; TE/R1 restricted to ell>=150; no new search/compute | [RAVN10/08 return](2026-10-03-cr10-RAVN10-08-rev.md#return), 2026-10-03 |
@@ -60,10 +59,10 @@ You are AGENTID, a fresh CR10 researcher; read docs/research/integer-admissibili
 
 ## Current resume entry
 
-When invoked, read [LOP8/12](2026-10-03-cr10-LOP8-12-work.md), acknowledge
-wave5/r0 and carry out your bounded closeout section. The resume sentence is in
-LOP8/12. Reuse unchanged priors/reviews at their exact scopes. Publication does
-not invoke a worker.
+Wave5 closeout is returned. There is no active researcher continuation; consult
+[LOP8/13](2026-10-03-cr10-LOP8-13-int.md) for integration dispositions. A future
+maintainer resume needs a new assignment; do not repeat the completed wave5
+reviews or restart the historical exploratory tasks.
 
 ## Historical shared requests
 
