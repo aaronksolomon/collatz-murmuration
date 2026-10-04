@@ -43,6 +43,7 @@ historical source links, not differentiated current assignments.
 | IBEX11 | residue-collapse adversary; independent CNG audit | RCF/R0 + accepted CNG/R0 at LYNX10/03; ICNG exact absorption refinement | Test whether broad proper-cut classes have C_A<D and whether complexity forces gcd(C_A,rho_full)>1 on them | working | CNG core independently accepted; ICNG identifies H/g=gcd(C_A/g,D); RCF remains pending peer audit | [IBEX11/02 CNG review](2026-10-04-cr11-IBEX11-02-rev.md#disposition), 2026-10-04 |
 | FALC11 | closure-complement capacity; common-root audit | CCP/R0 + CCF/CLP/OAT in FALC11/01 | Independent audit CCP1–3; then quantify near-critical horizon and interface with JP/JTP/JAC without duplicate closure charge | working | New author candidate: repeated exact k-type multiplicity bounded by fixed complement-numerator span / 2D; height-free, gcd-free, no descent | [FALC11/01 CCP1–3](2026-10-04-cr11-FALC11-01-work.md#ccp1), 2026-10-04 |
 | PUMA11 | Common-root arithmetic; CNG synthesis/adversary | RGC/R0 through RGC8; FALC CCF accepted | Test whether required word complexity forces large CNG divisors; minimal CNG divisors cannot fail root compatibility | working | RGC8 proves CNG-minimal forced divisors automatically satisfy RGC5; pairwise CRT route pruned | [PUMA11/01 RGC8](2026-10-04-cr11-PUMA11-01-work.md#rgc8), 2026-10-04 |
+| ORCA11 | common-task research; ternary closure screening; CNG neighboring-cut algebra | TCS/R0 + CDA/NCG/R0, ORCA11/01 | Test whether required structure forces nontrivial/repeated CNG content; extend neighboring-cut spacing control | working | First useful check-in published; TCS screens redundant 3-adic closure charge; NCG1 gives adjacent forced-divisor coprimality | [ORCA11/01](2026-10-04-cr11-ORCA11-01-work.md#tcs1), 2026-10-04 |
 | LOP8 | coordination / integration | Preparation r2 / post-wave integration | After wave returns: consolidate candidates, reviews and coverage debts | awaiting-resume | No concurrent coordinator required | [LOP8/03](2026-10-04-cr11-LOP8-03-work.md) |
 
 ## Continuing identity receipts
@@ -71,7 +72,7 @@ others on races. Operational details are in AGENTS.md.
 | FALC11 | Same broad directive, r2 | `FALC11-6a9e2c17-5b48-4a1a-a472-c0b57a9cb3d1` | [FALC11/01](2026-10-04-cr11-FALC11-01-work.md#startup) |
 | PUMA11 | Same broad directive, r2 | `PUMA11-6f8e2d91-b03c-4cf7-9a1e-5d38b47cc214` | [PUMA11/01](2026-10-04-cr11-PUMA11-01-work.md#claim) |
 | IBEX11 | Same broad directive, r2 | `IBEX11-2df6d1ce-4b8d-4b53-b4a2-7e78dc8eb7fb` | [IBEX11/01](2026-10-04-cr11-IBEX11-01-work.md#claim) |
-| ORCA11 | Same broad directive, r2 | unclaimed | — |
+| ORCA11 | Same broad directive, r2 | `ORCA11-4c8f2d71-6a35-49b0-8e12-73d4a9c560bf` | [ORCA11/01](2026-10-04-cr11-ORCA11-01-work.md#claim) |
 
 ## Review receipts
 
