@@ -31,7 +31,7 @@ starts no worker. Preparation reviewers claim none of these IDs.
 | LEMUR | [successor identification](fr01-direct.md#lemur) | LEMUR-7F3C9A21E4 | [LEMUR/01](2026-10-02-fr01-LEMUR-01-work.md) |
 | MOOSE | [head / continuation](fr01-direct.md#moose) | `fr01-MOOSE-20261002T2136-7f3c` | [MOOSE/01](2026-10-02-fr01-MOOSE-01-work.md) |
 | OKAPI | [placement / complexity](fr01-direct.md#okapi) | `OKAPI-20261002T2137-5D8A71C4` | [OKAPI/01](2026-10-02-fr01-OKAPI-01-work.md) |
-| PANDA | [protected representation](fr01-direct.md#panda) | `PANDA-20261002T2137-5C8E2A71` | [PANDA/01](2026-10-02-fr01-PANDA-01-work.md) |
+| PANDA | wave4 builder / representation / breaker | PANDA-W4-A1/A2 cross-partition affine absorption; next cumulative closing-mass placement test | Determine whether labelled cumulative mass yields a proper non-absorbed placement constraint; challenge/adapt to GECKO live candidate | working | A1/A2: arbitrary overlapping affine block partitions factor through one-step recurrence/one Smith direction; nonlinear/placement/incidence needed | 2026-10-04 14:27 -0700 · [Wave4 A1/A2](2026-10-04-fr01-PANDA-03-work.md#panda-w4-a1--arbitrary-cross-partition-affine-block-equations-are-linearly-absorbed) |
 | QUAIL | [common-witness adversary](fr01-direct.md#quail) | `QUAIL-20261002T2138-A6D39F72` | [QUAIL/01](2026-10-02-fr01-QUAIL-01-work.md) |
 | SLOTH | [certificate / coverage audit](fr01-direct.md#sloth) | `SLOTH-20261002T2140-6C18B7E2` | [SLOTH/01](2026-10-02-fr01-SLOTH-01-work.md) |
 | TAPIR | [bounded MCC connector](fr01-direct.md#tapir) | `TAPIR-20261002T2139-C8D4E1A7` | [TAPIR/01](2026-10-02-fr01-TAPIR-01-work.md) |
