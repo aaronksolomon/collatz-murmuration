@@ -5,6 +5,8 @@ Status: active workspace-local source register
 Verification dates: 2026-08-11 through 2026-08-13; AOP-S5 checked against the
 current v5 preprint and journal record
 
+Comparison addition: AOP-S7 inspected 2026-10-02.
+
 ## AOP-S1 — Hercher's local-minimum floor
 
 Christian Hercher, “There Are No Collatz $m$-Cycles with $m\le91$,”
@@ -109,3 +111,32 @@ Determinants II,” *Acta Arithmetica* **133** (2008), no. 4, 325--348.
   [`manuscript/low-rank-extensions/source-verification.md`](../../../archive/manuscripts/manuscript/low-rank-extensions/source-verification.md),
   verified against the primary source on 2026-07-24 and reused without
   alteration here.
+
+## AOP-S7 — Modulo-six and Fibonacci comparison
+
+Manuel-Alejandro Reyes Jiménez, “A Fibonacci theorem for Collatz trajectories
+via modular graph structure,” arXiv:2606.02621v3 (2026), revised 2026-09-25.
+
+- DOI: [10.48550/arXiv.2606.02621](https://doi.org/10.48550/arXiv.2606.02621)
+- version record: [arXiv v3](https://arxiv.org/abs/2606.02621v3)
+- inspected full text: [arXiv HTML v3](https://arxiv.org/html/2606.02621v3),
+  2026-10-02. Inspection covers the cited comparisons, not a complete
+  independent proof audit.
+- comparison locators: Theorem 4.7 and Remark 4.9 (Fibonacci enumeration of
+  finite odd-start parity words avoiding consecutive even steps);
+  Proposition 4.19 (cycle residue-frequency identities); Corollary 4.20
+  (more than 18.45% of positive-cycle steps lie in residue class two modulo
+  six).
+- local translation: the paper uses the same shortcut map; its period $m$
+  and odd-step count $s$ are our $n$ and $u$, with $z=n-u$. Its residue-one
+  count $n_1$ is the even-run parity count
+  $a_{\text{even-odd}}$ in `AOP-R8.4`–`AOP-R8.5`. Its identity
+  $2n_2=m-s+n_1$ therefore reads
+  $2n_2=z+a_{\text{even-odd}}$. The frequency bound follows by discarding
+  the nonnegative parity count and using $2^n>3^u$.
+- role and attribution boundary: comparison only; no AOP result logically
+  imports this preprint. The independently established residue-class packing
+  in [AOP-R8.4–R8.7](../results/actual-orbit-packing-results.md) is not
+  attributed to this paper. Its finite-state counting provides context, but
+  scarcity of avoiding paths alone supplies no integer-cycle exclusion or
+  new full-$D$ divisibility obstruction.

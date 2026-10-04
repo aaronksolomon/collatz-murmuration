@@ -108,6 +108,21 @@ the Collatz map modulo $N$, classifying cycle structure by prime divisors of
 $N$ and the order of $2$ modulo $N$.  When $N$ is coprime to $6$, the graph is
 2-in/2-out and cycle structure follows $\mathrm{ord}_N(2)$.
 
+**Reyes Jiménez (2026), comparison only.** Manuel-Alejandro Reyes Jiménez,
+“A Fibonacci theorem for Collatz trajectories via modular graph structure,”
+[arXiv:2606.02621v3](https://arxiv.org/abs/2606.02621v3), revised
+2026-09-25; DOI: [10.48550/arXiv.2606.02621](https://doi.org/10.48550/arXiv.2606.02621).
+Theorem 4.7 and Remark 4.9 give an exact Fibonacci count for finite odd-start
+parity words avoiding consecutive even steps. Proposition 4.19 and Corollary
+4.20 give modulo-six cycle-frequency constraints. The
+[v3 full text](https://arxiv.org/html/2606.02621v3) was inspected on 2026-10-02
+for this comparison, not as a complete independent proof audit.
+The cycle-frequency parameter overlaps the even-run parity count already
+used in AOP-R8.4–R8.7; see the notation and attribution map in
+[AOP-S7](../integer-admissibility/direct-exclusion/actual-orbit-packing/references/sources.md#aop-s7--modulo-six-and-fibonacci-comparison).
+No theorem is imported. Finite-path scarcity does not itself exclude an
+integer cycle or establish the full determinant divisibility condition.
+
 **Cox (arXiv:2101.04067)**: studies $3x+c$ cycles and how $D=2^n-3^u$ factors,
 noting that primality or special factorizations of $D$ affect integer-solution
 existence.
@@ -138,6 +153,33 @@ sets; finite maps modulo $2^n$ already appear.
 dynamics on $\mathbb Z_p$, block structure, cycle trees, generalized
 Hensel-type perspectives.  This is the main reference for understanding how
 $p$-adic valuation interacts with the cycle condition.
+
+### Valuation and regular-sequence literature (2026-10-03)
+
+- **Carlo Sanna, “The $p$-adic valuation of Lucas sequences,” *The Fibonacci
+  Quarterly* 54(2) (2016), 118–124.**
+  [Publisher record](https://fq.math.ca/54-2.html);
+  [lawful journal full text](https://www.fq.math.ca/Papers1/54-2/Sanna02242016.pdf).
+  Lemma 1.2, p. 118, states odd-prime lifting the exponent; Theorem 1.5,
+  p. 119, generalizes valuation formulas to nondegenerate Lucas sequences.
+  Classical arithmetic background / logical import for the repeated-block
+  consequence in the CR10 note below, not a Collatz closure theorem.
+- **Nadir Murru and Carlo Sanna, “On the $k$-regularity of the $k$-adic
+  valuation of Lucas sequences,” *Journal de Théorie des Nombres de Bordeaux*
+  30(1) (2018), 227–237.**
+  [DOI / publisher full text](https://jtnb.centre-mersenne.org/item/10.5802/jtnb.1025.pdf).
+  Theorem 1.3, p. 229: for a nondegenerate sequence
+  $U_{n+2}=aU_{n+1}+bU_n$, $U_0=0$, $U_1=1$, and $k\ge2$ coprime to $b$,
+  $(\nu_k(U_{n+1}))_{n\ge0}$ is $k$-regular. Background explaining
+  self-similarity; no automatic transfer to arbitrary Collatz words.
+
+Published full-text versions inspected 2026-10-03. The `Collatz1` plot has
+$U_i=(9^i-1)/8$, $(a,b,k)=(10,-9,2)$ and $\nu_2(U_i)=\nu_2(i)$.
+The exact repeated-block application, scope and unresolved forcing step are in
+[CR10 CDXVAL/01](../integer-admissibility/coordination/rounds/cr10/2026-10-03-cr10-CDXVAL-01-rev.md).
+This application is a classical specialization, with independent semantic
+review pending; neither paper establishes CR10's required compulsory endpoint
+divisibility or generic exclusion.
 
 ---
 
