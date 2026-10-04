@@ -42,6 +42,7 @@ historical source links, not differentiated current assignments.
 | RAVN10 | Common-task research; joint pattern/placement | JP/R0 exact pattern multiplicity -> successor placement | Test pattern-diversity escape versus local placement/window capacity on one actual root | working | CR11 explicitly invoked; first useful check-in published; JP1/JP2 review requested; no computation | [RAVN10/01 JP](2026-10-04-cr11-RAVN10-01-work.md#ravn-jp1--exact-pattern-multiplicity--placement-capacity), 2026-10-04 |
 | IBEX11 | Common-task research | Same broad directive, r2; object pending | Test fixed-parent arithmetic non-collapse of cycle-forced pattern diversity | working | Fresh claim verified before substantive research; useful mathematical check-in pending | [IBEX11/01 startup](2026-10-04-cr11-IBEX11-01-work.md#claim), 2026-10-04 |
 | FALC11 | Common-task research; closure/incidence method boundary | CCF/R0 in FALC11/01; full-word closure-pinned lift | Test whether closure-pinned ternary boundary residues separate pattern refinements beyond rotated-numerator reconstruction | working | First useful check-in: closure collapses SG lift freedom to one candidate; need closure-to-bad-set/pattern incidence theorem | [FALC11/01 CCF1–2](2026-10-04-cr11-FALC11-01-work.md#ccf1), 2026-10-04 |
+| PUMA11 | Common-task research; common-root arithmetic | RGC/R0 root-gcd congruence, PUMA11/01 | Test whether compulsory nonabsorbed arcs force incompatible root congruence/divisor choices | working | First useful check-in: exact common-root pullback; compulsory arithmetic population still missing | [PUMA11/01 RGC](2026-10-04-cr11-PUMA11-01-work.md#rgc1), 2026-10-04 |
 | LOP8 | coordination / integration | Preparation r2 / post-wave integration | After wave returns: consolidate candidates, reviews and coverage debts | awaiting-resume | No concurrent coordinator required | [LOP8/03](2026-10-04-cr11-LOP8-03-work.md) |
 
 ## Continuing identity receipts
@@ -68,7 +69,7 @@ others on races. Operational details are in AGENTS.md.
 |---|---|---|---|
 | HERON11 | Same broad directive, r2 | unclaimed | — |
 | FALC11 | Same broad directive, r2 | `FALC11-6a9e2c17-5b48-4a1a-a472-c0b57a9cb3d1` | [FALC11/01](2026-10-04-cr11-FALC11-01-work.md#startup) |
-| PUMA11 | Same broad directive, r2 | unclaimed | — |
+| PUMA11 | Same broad directive, r2 | `PUMA11-6f8e2d91-b03c-4cf7-9a1e-5d38b47cc214` | [PUMA11/01](2026-10-04-cr11-PUMA11-01-work.md#claim) |
 | IBEX11 | Same broad directive, r2 | `IBEX11-2df6d1ce-4b8d-4b53-b4a2-7e78dc8eb7fb` | [IBEX11/01](2026-10-04-cr11-IBEX11-01-work.md#claim) |
 | ORCA11 | Same broad directive, r2 | unclaimed | — |
 
