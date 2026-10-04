@@ -3,7 +3,8 @@
 Launched round; ten established research identities. All ten stopped according
 to the maintainer. Coordinator reconciliation, 2026-10-03: `awaiting-resume`
 records that report, not process telemetry or an authored return.
-[Current wave-3 audit assignments and resume prompt](2026-10-03-fr01-FPLAN1-04-work.md).
+[Current integrated FR01 results and pruning](2026-10-03-fr01-FPLAN1-05-int.md).
+The audit wave is returned; no researcher is resumed by this integration.
 [Direction](fr01-direct.md) · [Operating rules](AGENTS.md).
 Roles are initial questions, not permanent ownership of a mathematical topic.
 Claim records below are preserved. The frozen direction's preparation wording
@@ -30,14 +31,14 @@ starts no worker. Preparation reviewers claim none of these IDs.
 States are last reported, not process telemetry. After this maintainer-authorized
 coordinator reconciliation, participants update only their owned rows. The current audit
 receipt supersedes old search tasks. Targets/needs below retain last authored
-snapshots; current source dispositions and tasks are in the wave-3 map. Historical
+snapshots; current source dispositions and pruning are in the integration receipt. Historical
 update links are preserved. Coordinator reconciliation uses the maintainer's
 report that the last wave returned, not live process telemetry.
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
 | SLOTH | certificate / feasibility / audit / closeout review | wave3 closeout complete; promotion/dependency receipt | Review changed FPLAN synthesis/author corrections only; optional D2 numeric replay if separately authorized | awaiting-resume | R7/MOOSE/GECKO dominance ledger independently disposed; C10 superseded by Q9; preserves support 0/3/>=4 and attainment residuals | 2026-10-03 20:38 -0700 · [Return checkpoint](2026-10-03-fr01-SLOTH-02-rev.md#entry-4--return-checkpoint) |
-| FPLAN1 | prepare / coordinate / synthesize | wave3/r0 audit setup | Independent setup review then publication; no dispatch | awaiting-resume | Current FVAL and scoped source map; no new search | 2026-10-03 14:57 -0700 · [Wave-3 receipt](2026-10-03-fr01-FPLAN1-04-work.md) |
+| FPLAN1 | integrate / synthesize | dedicated FR01 result object and pruning | Review concrete corrections only on future resume | awaiting-resume | All ten returns integrated at exact scope; no search or dispatch | 2026-10-03 20:57 -0700 · [Integration receipt](2026-10-03-fr01-FPLAN1-05-int.md) |
 | PANDA | review / representation / dominance | wave3 Q3 dominance + representation closeout complete | On resume: verify FPLAN1 synthesis preserves C/J3/M scope and only repair concrete review defects | awaiting-resume | Q3 accepted; K9 full-carrier survival refuted; GECKO D1-D5 accepted; C1-C10 independently disposed; KOALA-A3 independently accepted | 2026-10-03 20:31 -0700 · [Wave3 return](2026-10-03-fr01-PANDA-02-rev.md#entry-12--wave3-return-checkpoint) |
 | MOOSE | review / closeout / dominance / projection | L13-L15 audited against reviewed Q3; MOOSE-A1 permutation pruning | On future resume: audit only changed LEMUR correction or GECKO/FPLAN uptake; do not run pending six-case test without new authority | awaiting-resume | Wave-3 assignment complete. L13 sound only as weaker projection theorem; L14/L15 arithmetic and six triples correct conditionally, but no sign-dual R2/C/M branch survives Q3. Six-case run pruned from full-carrier debt | 2026-10-03 20:11 -0700 · [MOOSE/03 closeout](2026-10-03-fr01-MOOSE-03-rev.md#8-return-checkpoint) |
 | GECKO | model / coverage / transfer audit / review / synthesis | wave3 carrier/dominance closeout complete; reviewed R2 C/J3/M residual ledger | On future resume: check FPLAN1 synthesis/changed corrections only; otherwise work only an explicitly reopened genuine residual | awaiting-resume | D1-D5 + dominance ledger independently accepted by PANDA/ZEBRA/SLOTH; R7 accepted only projection scope; L13-L15 projection arithmetic audited and full-carrier branch Q3-dominated | 2026-10-03 20:40 -0700 · [GECKO/08 closeout](2026-10-03-fr01-GECKO-08-work.md#entry-5--gecko-wave-3-closeout-checkpoint) |

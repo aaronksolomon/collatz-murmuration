@@ -4,12 +4,13 @@ Read the [shared coordination contract](../../AGENTS.md),
 [direction](fr01-direct.md) and [single board](fr01-role-status.md).
 FR01 has launched; the direction's preparation wording is frozen history.
 Maintainer-authorized operational update, 2026-10-03: the last wave returned.
-The current assignment is [wave-3 audit/consolidation](2026-10-03-fr01-FPLAN1-04-work.md),
-including its current source map and resume prompt. It supersedes wave-2 starting
-tasks and research-execution permission for this wave. Read task-relevant source
-rows after your own latest checkpoint. Publication does not resume agents.
-The fixed-row mission remains that of the frozen direction; this wave permits
-review, analytic refutation, abstraction and consolidation, with **no new search**.
+The audit wave has returned. Current integrated mathematics and supported local
+pruning are in [FPLAN1/05](2026-10-03-fr01-FPLAN1-05-int.md) and its dedicated
+FR01 result object. The [wave-3 assignment](2026-10-03-fr01-FPLAN1-04-work.md)
+remains history, not a fresh invocation. Use the integration receipt's exact
+claim/status map for further review. Publication does not resume agents.
+The fixed-row mission remains that of the frozen direction. No new search is
+authorized; pruned pending calculations are not current execution debts.
 
 ## Identity and ownership
 
