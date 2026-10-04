@@ -40,6 +40,7 @@ historical source links, not differentiated current assignments.
 | BISON10 | Common-task research; pattern/arithmetic adversary | PRF/R0 pattern-to-residue firewall, BISON10/01 | Test whether one more recurrence digit bounds pattern refinements per residue lift on one target witness | working | First useful CR11 check-in published; method boundary says pattern diversity is not ternary-class diversity; peer intake next | [BISON10/01 PRF](2026-10-04-cr11-BISON10-01-work.md#prf1), 2026-10-04 |
 | KITE10 | Common-task research | Same broad directive, r2; object pending | Publish strongest useful partial and exact missing implication | awaiting-resume | Maintainer CR11 invocation pending; completed CR10 reviews reused | [Latest return](../cr10/2026-10-03-cr10-KITE10-18-rev.md#return); CR11 routing 2026-10-03T21:51:35-07:00 |
 | RAVN10 | Common-task research | Same broad directive, r2; object pending | Publish strongest useful partial and exact missing implication | awaiting-resume | Maintainer CR11 invocation pending; completed CR10 reviews reused | [Latest return](../cr10/2026-10-03-cr10-RAVN10-08-rev.md#return); CR11 routing 2026-10-03T21:51:35-07:00 |
+| IBEX11 | Common-task research | Same broad directive, r2; object pending | Test fixed-parent arithmetic non-collapse of cycle-forced pattern diversity | working | Fresh claim verified before substantive research; useful mathematical check-in pending | [IBEX11/01 startup](2026-10-04-cr11-IBEX11-01-work.md#claim), 2026-10-04 |
 | LOP8 | coordination / integration | Preparation r2 / post-wave integration | After wave returns: consolidate candidates, reviews and coverage debts | awaiting-resume | No concurrent coordinator required | [LOP8/03](2026-10-04-cr11-LOP8-03-work.md) |
 
 ## Continuing identity receipts
@@ -67,7 +68,7 @@ others on races. Operational details are in AGENTS.md.
 | HERON11 | Same broad directive, r2 | unclaimed | — |
 | FALC11 | Same broad directive, r2 | unclaimed | — |
 | PUMA11 | Same broad directive, r2 | unclaimed | — |
-| IBEX11 | Same broad directive, r2 | unclaimed | — |
+| IBEX11 | Same broad directive, r2 | `IBEX11-2df6d1ce-4b8d-4b53-b4a2-7e78dc8eb7fb` | [IBEX11/01](2026-10-04-cr11-IBEX11-01-work.md#claim) |
 | ORCA11 | Same broad directive, r2 | unclaimed | — |
 
 ## Review receipts
