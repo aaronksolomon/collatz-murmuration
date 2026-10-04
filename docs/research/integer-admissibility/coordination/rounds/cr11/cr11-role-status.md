@@ -6,7 +6,7 @@ unclaimed fresh reservations, not ten running processes. States are last reports
 Source baseline: `f623334c41ff3128a7d52d8662da741553fc414c`.
 Authority: [local contract](AGENTS.md); science: [direction](cr11-direct.md).
 Coordinator routing: [LOP8/01](2026-10-03-cr11-LOP8-01-work.md);
-[current collaboration amendment](AGENTS.md#maintainer-amendment--common-start-and-emergent-roles-2026-10-04)
+[current collaboration contract](AGENTS.md#collaboration)
 and [LOP8/03](2026-10-04-cr11-LOP8-03-work.md) govern startup/role emergence.
 All ten start with the same broad scientific directive in direction r2.
 
