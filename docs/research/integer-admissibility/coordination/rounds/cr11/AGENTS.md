@@ -99,3 +99,17 @@ or independent witnesses transfer by analogy. Follow scoped intake; no need
 to read FR01 history before doing CR11's common task.
 
 Review/implementation receipt: [LOP8/02](2026-10-04-cr11-LOP8-02-work.md).
+
+## Maintainer clarification — first check-in before roles, 2026-10-04
+
+[Direction r2](cr11-direct.md#same-starting-directive-for-all-ten) gives exactly
+the same broad starting task to all ten, including OTTR10. This supersedes any
+remaining initial-angle or immediate-steward interpretation in earlier guidance.
+Begin mathematical work immediately; publish a useful research partial before
+choosing differentiated group-needed roles. An administrative claim/startup
+receipt is not that first research check-in. Continue working through it.
+After its own first useful check-in OTTR10 adds group tracking and suggestions,
+using available peer work without waiting for all ten. This is not a synchronized
+phase, coordinator/lead approval gate or early-return instruction. Late arrivals
+use existing useful results in their first attempt rather than repeat resolved
+work. Identity, ownership, resources and scientific scope remain unchanged.

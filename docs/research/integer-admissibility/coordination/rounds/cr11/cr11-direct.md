@@ -1,6 +1,9 @@
 # CR11 — joint complexity and arithmetic capacity
 
-Preparation revision r1, 2026-10-03 (America/Los_Angeles).
+Preparation revision r2, 2026-10-04 (America/Los_Angeles).
+Maintainer explicitly requests the same broad directive for all ten, with role
+diversification and OTTR10 tracking only after the first useful research check-in.
+[Revision receipt](2026-10-04-cr11-LOP8-03-work.md) preserves exact earlier bytes.
 Maintainer-approved new round; prepared by continuing LOP8. Source baseline:
 `f623334c41ff3128a7d52d8662da741553fc414c`. Direction freezes at explicit
 maintainer launch; preparation, publication and worker invocation are distinct.
@@ -57,15 +60,34 @@ target information: no artificial requirement that valid proofs must be lossy.
 
 ## Shared object and collaboration
 
-OTTR10 is the initial interface steward. Its first owned CR11 contribution should
-propose one sharp conjecture/refutation target and a premise matrix, incorporating
-peer proposals by links. Others immediately contribute independent derivations,
-adversaries or useful representations; no waiting for a perfect central packet.
-If OTTR10 is unavailable, propose in owned work and LOP8 can select a replacement.
+Every agent, including OTTR10, starts directly on the common task below. There
+is no initial individual assignment, assigned method, review partner or lead
+packet to wait for. First publish a useful research check-in: a candidate lemma,
+partial derivation, faithful countermodel, failed implication or sharper missing
+step, with exact premises and strongest-prior comparison. A claim-token/startup
+receipt alone is not this mathematical check-in; a complete theorem is not needed.
+Publish and check relevant peers while remaining working.
 
-Explore alternatives briefly before selecting a comparison object. LOP8 records
-its owner, contribution, label and revision on the single board. Before returned
-cross-agent comparisons, the owner's object receipt pins all eight freeze items:
+Only after that first useful check-in does an agent diversify by asking what
+would most help the group: ideas, refinement, adversary, synthesis/integration,
+generalization or audit. This is each agent's own first check-in, not an all-ten
+barrier. A later arrival may use already published results in its first attempt.
+
+OTTR10 first makes the same mathematical attempt as everyone else. After its
+first useful check-in, it adds group tracking and suggestions: summarize the
+strongest available candidates and missing implications, propose the next shared
+task, request specific independent audits/adversaries or multiple distinct pushes,
+and link peer work. This does not require all ten to report, suspend OTTR10's own
+mathematics or make its selection a permission gate or proof acceptance.
+
+During the wave, OTTR10 and peers act autonomously. Pin a selected comparison
+object's owner/contribution/label/revision in owned work and the owner's own board
+row. LOP8 is expected after wave completion for consolidation, not concurrent
+routing. If OTTR10 is unavailable, peers publish owned candidates/continuations
+and can record a willing mathematical steward without taking its identity or
+historical files. Preserve useful competing representations and do not silently
+combine their witnesses. Before returned cross-agent comparisons, the owner's
+object receipt pins all eight freeze items:
 
 1. Domain/carrier, strata and parameter range.
 2. Observation/selection policy and information/reconstruction budget.
@@ -155,25 +177,27 @@ Neither candidate application is independently accepted or promoted by inclusion
 Use only on a concrete discriminator; their notebook/literature material is not
 mandatory onboarding, and no source notebook is edited or executed by this setup.
 
-## Initial contributions: one team, flexible functions
+## Same starting directive for all ten
 
-| Agent | Initial angle on the common question | First useful exchange |
-|---|---|---|
-| OTTR10 (continue) | Common object, compulsory demand and transfer audit | Integrate BISON/LYNX proposals; invite ORCA adversary |
-| LYNX10 (continue) | Joint word/window arithmetic capacity | Compare AOP/DX priors with FALC; ask BISON for exact demand |
-| BISON10 (continue) | Required diversity and high placement | Supply realizable population obligations to LYNX; test with IBEX |
-| KITE10 (continue) | Exact filter/common-parent interface and information equivalence | Compare PUMA representation; challenge missing attainment |
-| RAVN10 (continue) | Fixed-root/common-integer survivor adversary | Test HERON capacity proposal with all omitted predicates explicit |
-| HERON11 (fresh) | Fresh derivation of the demand/capacity seam | Independently reconstruct the vulnerable step, then exchange with RAVN |
-| FALC11 (fresh) | Prior separation and coupled accounting | Audit LYNX proposals against shared inventory, overlap and existing Hall |
-| PUMA11 (fresh) | Alternative arithmetic representation of the same target | Seek a new invariant; first compare equivalence with KITE |
-| IBEX11 (fresh) | Hard-corner adversary for diversity-to-arithmetic forcing | Test BISON's actual premises; preserve high placement and minimal zeros |
-| ORCA11 (fresh) | Common-witness soundness and global coverage | Audit OTTR's inclusion/quantifiers and share countermodels early |
+> Find a new target-sound obstruction, or a faithful refutation of a proposed
+> mechanism, connecting the required structure of a hypothetical integer cycle
+> to arithmetic incompatibility on one common parent/root. Use any promising
+> representation within the stated scope, preserve the hardest surviving cases,
+> compare with the strongest applicable priors, and publish your strongest useful
+> partial and the exact missing implication. Start immediately on this task;
+> after your first useful research check-in, choose the next contribution by what
+> would most help the group and regroup around emerging results.
 
-These are initial useful contributions, not ten isolated work packages or fixed
-review queues. Preserve orthogonal representations that address the same target.
-Any central proposal should attract both independent review and a faithful
-adversarial attack; peer requests do not invoke another instance.
+Continuing lineages: **OTTR10, LYNX10, BISON10, KITE10, RAVN10**.
+Fresh reservations: **HERON11, FALC11, PUMA11, IBEX11, ORCA11**.
+These ten names receive exactly the same scientific starting directive. Expertise
+and prior context may guide methods, but confer no separate initial task.
+
+Post-check-in roles are chosen from actual needs. Any serious candidate should
+attract independent review, a faithful adversarial test and coverage/transfer
+checks; several agents may attack the same next lemma with distinct contributions.
+Peer requests do not invoke another instance or expand resources. Orthogonal
+representations remain welcome when they attack the common missing implication.
 
 ## Resources and publication
 
