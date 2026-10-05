@@ -147,3 +147,41 @@ Evidence:
 any witness used in HERON11/02 must include its exact word, row, determinant
 factor, CIS residual, DCIL `Theta,S,T`, and a short independent-check recipe.
 This is calibration of algebraic layers, not evidence of a genuine cycle.
+
+
+## Preregistered extension 3 — primitive prime-D cross-horizon CIS survivor
+
+Purpose:
+calibrate HERON H-CIL on a genuinely noncomplementary, primitive prime-D CIS
+survivor rather than a complementary/half-period or repeated carrier.
+
+Domain:
+- `5 <= u <= 9`;
+- exponent alphabet `e_t in {1,2,3}`;
+- primitive cyclic words;
+- positive prime determinant D;
+- test every proper odd-step horizon `1 <= k < u`;
+- require all local/complement block products used by normalized CIL to be
+  D-units;
+- identify words having at least two CIS2-passing horizons `k,l` with
+  `l != k` and `l != u-k`.
+
+Predicate:
+- compute CIL `Theta,S,T,Y` on every shift orbit for each passing horizon;
+- test exact within- and cross-horizon common-root solvability, including the
+  all-zero-S guard;
+- report at most ten smallest witnesses, classified as:
+  1. CIS-pair / H-CIL rejection;
+  2. CIS-pair / H-CIL survivor;
+  3. each horizon individually reconstructive but incompatible roots.
+
+Limits:
+- exhaustive only in the stated domain, at most `3^9=19683` words at the
+  largest u;
+- exact integer arithmetic and existing small primality/factor routines only;
+- no randomization, external calls or dependency installation;
+- stop at u=9 regardless of outcome.
+
+Evidence:
+any reported witness must include word, D, passing horizons, orbit structure and
+exact `Theta,S,T` residues for independent reproduction.
