@@ -185,3 +185,46 @@ Limits:
 Evidence:
 any reported witness must include word, D, passing horizons, orbit structure and
 exact `Theta,S,T` residues for independent reproduction.
+
+
+## Outcome 3 — primitive composite-D binary k=1 DCIL calibration
+
+Completed Preregistered Extension 2 exactly.
+
+| u | raw | primitive | positive-D | composite-D | k=1 CIS | strict DCIL rejection |
+|---:|---:|---:|---:|---:|---:|---:|
+| 5 | 32 | 30 | 15 | 0 | 0 | 0 |
+| 6 | 64 | 54 | 18 | 12 | 0 | 0 |
+| 7 | 128 | 126 | 28 | 28 | 0 | 0 |
+| 8 | 256 | 240 | 88 | 88 | 0 | 0 |
+| 9 | 512 | 504 | 126 | 90 | 0 | 0 |
+| 10 | 1024 | 990 | 370 | 370 | 0 | 0 |
+| 11 | 2048 | 2046 | 561 | 396 | 0 | 0 |
+| 12 | 4096 | 4020 | 768 | 768 | 0 | 0 |
+| 13 | 8192 | 8190 | 2379 | 377 | 0 | 0 |
+
+No primitive binary composite-D word in this domain passed even the zeroth-order
+k=1 CIS predicate, so the requested primitive DCIL strictness witness did not
+exist in the conditioned sample.
+
+This does not imply k=1 CIS forbids primitive composite-D words in general.
+
+## Outcome 4 — primitive prime-D noncomplementary cross-horizon calibration
+
+Completed Preregistered Extension 3 exactly.
+
+| u | raw | primitive | positive prime-D | total CIS-passing horizons | words with a noncomplementary CIS pair |
+|---:|---:|---:|---:|---:|---:|
+| 5 | 243 | 240 | 125 | 10 | 0 |
+| 6 | 729 | 696 | 132 | 132 | 0 |
+| 7 | 2187 | 2184 | 399 | 0 | 0 |
+| 8 | 6561 | 6480 | 0 | 0 | 0 |
+| 9 | 19683 | 19656 | 4608 | 0 | 0 |
+
+At u=5 the CIS passes are confined to the complementary k=1/k=4 pair on the
+same rotational family; at u=6 the passes are the half-period degeneracy.
+No word in the registered domain supplied two genuinely noncomplementary CIS
+horizons, so cross-horizon H-CIL had no nonempty primitive calibration carrier.
+
+No further blind enumeration is planned. A future calibration should start from
+an analytically constructed CIS survivor, not enlarge these panels.
