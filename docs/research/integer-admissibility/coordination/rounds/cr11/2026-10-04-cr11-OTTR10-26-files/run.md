@@ -26,3 +26,21 @@ Command: `python /mnt/data/ottr10_26/code/check_fixed_fixture.py /mnt/data/ottr1
 Checkpoints: input reconstruction; REV1/REV8 identities; prime-local coefficient/window test; global CIS gate. On assertion or resource failure, stop and retain traceback/partial record; do not change the input domain to obtain a desired result.
 
 Evidence to publish: exact source code, deterministic JSON record, terminal counts and outcome in this run receipt. An author run is not independent proof review. No replay of ORCA's broad calibration is requested or performed.
+
+<a id="completed"></a>
+## Completed execution
+
+One execution, CPython 3.13.5. Terminal counters: 50 block-numerator constructions, 11 modular inversions, 121 assertions, zero failures and zero search nodes. No input-domain expansion or research replay occurred.
+
+Primary fixture: its 42 proper-block residues reproduce ORCA's table exactly. At p=23, the shortest first-visible equation has `(S,T,Theta)=(14,19,19)`, forcing the sole residue `x=0 mod23`. The independent complete-word envelope is `B_odd=43289/1909<23`, so there is no positive ordinary root in that interval. This is an additional Archimedean failure, not a refutation of ORCA's p-local consistency theorem.
+
+The global k=1 CIS residual is `1564 mod1909`, hence `0 mod23` and `70 mod83`. Therefore the two-moment extraction gate was not reached. The fixture is not a surviving GMC input.
+
+REV1 and REV8 passed the four fixed sanity checks. For `(1,1,2,3)`, the common rational state sum is `608/47`, but the forward and reversed second moments are `104788/2209` and `110260/2209`. The second moment is not reversal-invariant.
+
+Artifacts:
+- [Executed checker](code/check_fixed_fixture.py), 7,016 bytes; SHA-256 `7efa61d13d681c3229c7d4a22ab8b820262d7a12edb7e9993c1b6e50fef7c9a4`; Git blob `13c0d2bdbeae623f16013753488363a5148d5c13`.
+- [Published complete JSON](evidence/fixed-fixture.json), compact serialization, 2,245 bytes; SHA-256 `3e7ee3099891a80502a6a165170edf15a9a9e92f7cab4218dd7e8c42e591f935`; Git blob `89db706b94b3b0cff11c73f64ccb9760fab156e2`.
+- Original pretty JSON: 4,189 bytes; SHA-256 `30207cdfe174f249ed6bab34dea3ccc474b22630e9b41d0ea447a2647129cb34`. It is losslessly recoverable from the published JSON using `json.dumps(record, indent=2, sort_keys=True) + '\n'`; no research rerun is needed to reconstruct those bytes.
+
+Both published artifact Git blobs were fetched and compared with hashes computed from the intended local bytes. Evidence remains author-generated validation; analytic theorem acceptance is separate.
