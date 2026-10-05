@@ -58,3 +58,58 @@ The run is exploratory/countermodel evidence only. Any structural conclusion
 must be proved analytically afterward or clearly labeled computational.
 Exact checker code and compact witness data will be published under this
 matching files directory before the result is used.
+
+
+## Phase 1 checkpoint and authorized Phase 2 refinement
+
+The initial bounded enumeration produced an all-coprime phase-unique witness in
+the declared small range, so the generic exhaustive search is stopped as
+preregistered. The next question is whether that phenomenon survives a simple
+explicit structural family rather than relying on an arbitrary finite word.
+
+### Phase 2 domain
+
+Restrict to the single four-run cyclic binary gap family
+\[
+W_{A,k}=1^A0^k1^k0,
+\qquad 1\le A\le k-2,
+\]
+with
+\[
+u=A+2k+1,\quad z=A+k,\quad n=u+z.
+\]
+Take
+\[
+k=\left\lceil(1-\log_3 2)u\right\rceil,\qquad
+A=u-2k-1,
+\]
+whenever \(1\le A\le k-2\) and \(D=2^n-3^u>0\).
+
+A separate analytic argument in the parent contribution will prove that all
+cyclic length-\(k\) factors of this family are pairwise distinct; the Phase 2
+code is **not** evidence for that claim.
+
+### Phase 2 predicate and limits
+
+For each admissible integer \(20\le u\le1000\), compute all exact
+\(C_i^{(k)}\), complementary \(C_{i+k}^{(u-k)}\), and
+\(H_i=\gcd(C_i^{(k)},C_{i+k}^{(u-k)})\).
+
+Use the exact rolling identity
+\[
+2^{e_i}C_{i+1}^{(\ell)}
+=
+3C_i^{(\ell)}+2^{E_i^{(\ell)}}-3^\ell
+\]
+to evaluate one structured word per \(u\); there is no random sampling and no
+search over the \(2^u\) word space.
+
+Record:
+- every \((u,k,A)\) with \(H_i=1\) for all \(i\);
+- terminal count of admissible family members checked;
+- selected compact certificates, including the largest all-coprime witness in
+  the range;
+- exact checker source.
+
+Hard cap: \(u\le1000\), at most 981 structured words. No extension beyond this
+range without another preregistration update.
