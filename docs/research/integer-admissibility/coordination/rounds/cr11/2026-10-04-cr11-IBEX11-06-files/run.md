@@ -221,3 +221,30 @@ computational predicate.
 Record every Phase 2 word that remains all-coprime at the exact SCL horizon,
 plus the largest surviving certificate. Hard limit: the existing 82 words
 only. Publish exact code/outcome before use.
+
+
+## Phase 4 outcome
+
+Published:
+- [code/scl_horizon_check.py](code/scl_horizon_check.py), SHA-256
+  \`14b4fafa5eaba9d9a4a0b75356efc15a238075801b64cbe13f0ad92cf1f96d40\`;
+- [outcomes/scl-horizon-check.md](outcomes/scl-horizon-check.md).
+
+Of 82 Phase 2 all-coprime structured words, 67 have a proper exact SCL
+horizon \(K_0<u\), and exactly four remain all-coprime there:
+\[
+(183,68,46,142),\ (377,140,96,223),\
+(417,154,108,239),\ (890,329,231,422),
+\]
+listed as \((u,k_b,A,K_0)\).
+
+## Phase 5 preregistration — scalar integer gate for the strongest SCL survivor
+
+Object: only the largest exact-SCL survivor
+\[
+(u,k_b,A,K_0)=(890,329,231,422).
+\]
+Its gap word is \(1^{231}0^{329}1^{329}0\).
+
+Compute exactly its \(z,n,D,\rho_0,\gcd(D,\rho_0)\) and reduced rational-cycle
+denominator. No search and no second object. Publish the checker and result.
