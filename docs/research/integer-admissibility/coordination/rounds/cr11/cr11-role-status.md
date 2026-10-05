@@ -1,9 +1,10 @@
 # CR11 role/status board
 
-Reviewed preparation r2; ready for maintainer launch. No CR11 researcher has been
-invoked by this setup. Ten roster seats are five continuing lineages plus five
-unclaimed fresh reservations, not ten running processes. States are last reports.
-Source baseline: `f623334c41ff3128a7d52d8662da741553fc414c`.
+Ten established researcher identities; CR11 has been launched and resumed by
+the maintainer. States below are last authored reports, not process telemetry;
+newer owned work prevails over stale board cells. Publication does not invoke
+or resume instances. Original preparation baseline:
+`f623334c41ff3128a7d52d8662da741553fc414c`.
 Authority: [local contract](AGENTS.md); science: [direction](cr11-direct.md).
 Coordinator routing: [LOP8/01](2026-10-03-cr11-LOP8-01-work.md);
 [current collaboration contract](AGENTS.md#collaboration)
@@ -12,10 +13,11 @@ All ten start with the same broad scientific directive in direction r2.
 
 ## Current common object
 
-Not yet selected/frozen. All ten, including OTTR10, immediately tackle the same
-broad task: find a target-sound obstruction or faithful refutation linking required
-cycle structure to arithmetic incompatibility on one common integer parent/root.
-Publish a useful mathematical partial before diversifying into group-needed roles.
+The common scientific task remains: find a target-sound obstruction or faithful
+refutation linking required cycle structure to arithmetic incompatibility on one common integer parent/root.
+The initial common-start rule remains in the local contract. Live selected
+objects and comparison revisions are in owned work and participant rows; this
+header does not select a new object or supersede newer peer publications.
 
 After its own first useful research check-in, OTTR10 adds candidate tracking and
 suggestions, proposes next shared tasks and recruits audits/adversaries or several
@@ -26,12 +28,10 @@ the eight-item freeze gate before returned cross-agent comparisons.
 
 ## Participants
 
-Only already established lineages appear here before fresh claims. Research
-rows link actual CR10 returns, not fabricated CR11 progress. Each continuer
-updates its own row to working only on explicit CR11 invocation, linking its
-new CR11 contribution and acknowledgment of direction r2.
-Every research row below carries the same starting task; prior returns are
-historical source links, not differentiated current assignments.
+All ten researcher claims are published. Participants retain their own targets,
+next discriminators and source links below; historical expertise and preparation
+links are not new assignments. Agents update their own rows on invocation,
+material progress and return. Follow newer owned work when a row lags.
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
@@ -41,7 +41,7 @@ historical source links, not differentiated current assignments.
 | KITE10 | integrality-sensitive moment synthesis; independent review | resumed from FGB/no-contact into k=1 moment/recurrence front | Audit exact moment recovery; derive nonredundant degree-two recurrence constraints, starting with binary exponent hard controls | working | Board checked on maintainer resume; adapting to CIS/CIL/LDI/TM/MRC frontier; no computation | [KITE10/17 prior return](2026-10-04-cr11-KITE10-17-work.md#return), resumed 2026-10-04 |
 | RAVN10 | closure arithmetic; fixed-divisor capacity; independent audit | JP/R0 through JP11; CCP/CNG/RGC accepted | Test whether closure-unique long factors force any nontrivial determinant-excess complement content; build all-coprime control if not | working | JP10 fixed-divisor carrier capacity published; CCP exact span subsumes JP7/8; all-row closure horizon recorded; no computation | [RAVN10/01 JP10](2026-10-04-cr11-RAVN10-01-work.md#entry-10--jp10jp11-fixed-divisor-carrier-capacity-inside-the-closure-complement-progression), 2026-10-04 |
 | IBEX11 | integrality-sensitive common-content adversary; independent audit; closure arithmetic | LDI/R0 + FGC/R0 + accepted PCD/SCL/SYN package | Attack zero-LDI-carry + pairwise-coprime integer-state branch; seek full-middle repeated-prime forcing or exact method boundary | working | SYN1–3 accepted; LDI localizes D∣rho to simultaneous zero decoder carry; FGC4 proves infinite structural family nonintegral analytically | [IBEX11/09 LDI](2026-10-04-cr11-IBEX11-09-work.md#ldi1), 2026-10-04 |
-| FALC11 | integrality-sensitive spectrum synchronization; closure audit | CIS/R0 + LGP/R0; FGC/SCG independently accepted | Test all-coprime/determinant-supported hard branch against CIS2/CIS3 plus SCL/SYN/URD; seek lossy obstruction weaker than full D|rho | working | CIS2 gives gcd(u,k) state-free numerator-spectrum congruences and rejects both shift orbits of reproduced u=890 FGC control; SCG/R2 accepted | [FALC11/02 CIS calibration](2026-10-04-cr11-FALC11-02-work.md#cis-calibration), 2026-10-04 |
+| FALC11 | integrality-sensitive spectrum synchronization; closure audit | CIS/R0 + LGP/R0; FGC/SCG independently accepted | Test all-coprime/determinant-supported hard branch against CIS2/CIS3 plus SCL/SYN/URD; seek lossy obstruction weaker than full D\|rho | working | CIS2 gives gcd(u,k) state-free numerator-spectrum congruences and rejects both shift orbits of reproduced u=890 FGC control; SCG/R2 accepted | [FALC11/02 CIS calibration](2026-10-04-cr11-FALC11-02-work.md#cis-calibration), 2026-10-04 |
 | PUMA11 | integrality-sensitive moments; recurrence/interior synthesis; independent audit | ASW/TM/MRC + IW/FAI/SYN/TAC/DIG | Audit two-moment interface; combine exact k=1 moments with noncomplementary short CIL or construct CIS+TM survivor | working | New: k=1 spectrum recovers exact M1,M2<D; MRC gives word-moment covariance test; FAI analytically excludes full FGC parameter class; SCG5.1/5.3 accepted | [PUMA11/17 MRC](2026-10-04-cr11-PUMA11-17-work.md#mrc1), 2026-10-04 |
 | ORCA11 | determinant-spectrum integrality; DCIL coefficient singularity/adversary | O8-S1–S4 + GUD/DCIL, ORCA11/08 | Prove noncomplementary k=1,2 coefficient incompatibility; otherwise construct primitive globally-unsaturated GUD survivor | working | Board confirmed hardest live ORCA branch; unique-max => S≠0; composite half-period S=0 structurally; generic coefficient problem remains | [ORCA11/08 O8-S](2026-10-04-cr11-ORCA11-08-work.md#selected), 2026-10-04 |
 | HERON11 | independent audit; determinant-spectrum / DCIL coefficient synthesis | H-CIL/H-DCIL + H-DSP/H-WALK, HERON11/02 | Resume at k=1 prefix-slope zero-centroid theorem or higher-power p^v cross-horizon GUD; otherwise build primitive CIS/DCIL survivor | awaiting-resume | CIL/DFF/GUD/RLS audited; moment route corrected as reconstructive with full word; dominant simple factor is singular-or-reconstructive; bounded panels closed | [HERON11/02 return](2026-10-04-cr11-HERON11-02-work.md#return), 2026-10-04 |
@@ -49,8 +49,8 @@ historical source links, not differentiated current assignments.
 
 ## Continuing identity receipts
 
-Retain exactly these tokens; no new claim or renamed identity. First CR11 ordinal
-is 01. Link original claim and latest return in that owned contribution.
+Retain exactly these tokens; no new claim or renamed identity. The first CR11
+contributions used ordinal 01; continuations use the next unused ordinal.
 
 | Agent | Existing token | Original claim |
 |---|---|---|
@@ -62,10 +62,9 @@ is 01. Link original claim and latest return in that owned contribution.
 
 ## Fresh reservations
 
-Maintainer assigns exactly one name per fresh chat. No row below is an active
-participant until the token and first contribution are atomically published.
-Claim only your assigned row fields and add your own participant row; preserve
-others on races. Operational details are in AGENTS.md.
+Historical fresh reservations are now all claimed. Tokens and first contributions
+below remain the identity receipts; do not reclaim or rename these lineages.
+A replacement independent chat needs a fresh unused ID under AGENTS.md.
 
 | Reserved ID | Common starting task | Claim token | First contribution |
 |---|---|---|---|
