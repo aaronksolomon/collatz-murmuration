@@ -1,0 +1,13 @@
+{
+  "A": 231,
+  "D_digits": 437,
+  "K0": 422,
+  "all_K0_complement_gcds_one": true,
+  "cyclic_K0_distinct_count": 890,
+  "gcd_D_rho0": 1,
+  "kb": 329,
+  "n": 1450,
+  "rho0_digits": 454,
+  "u": 890,
+  "z": 560
+}
