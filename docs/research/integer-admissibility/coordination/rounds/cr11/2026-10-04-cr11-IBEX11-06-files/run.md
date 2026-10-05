@@ -190,3 +190,34 @@ Thus its reduced rational-cycle denominator is the full \(D\); the control
 fails integer admissibility at the scalar CC-R5 gate.
 
 The bounded computation program is now complete.
+
+
+## Phase 4 preregistration — move Phase 2 controls to the exact SCL horizon
+
+Input set: only the 82 Phase 2 all-coprime certificates already published.
+No new word search.
+
+For each certificate, keep its same cyclic word
+\(W_{A,k_b}=1^A0^{k_b}1^{k_b}0\), row \((u,z,n,D)\), and define the
+PUMA/IBEX accepted singleton threshold
+\[
+K_0=
+\left\lfloor
+c_*u+13.3\log_3 n+\log_3(1000/3)
+\right\rfloor+1,
+\qquad c_*=1-\log_3 2.
+\]
+When \(K_0<u\), compute all
+\[
+H_i^{(K_0)}
+=
+\gcd(C_i^{(K_0)},C_{i+K_0}^{(u-K_0)}).
+\]
+
+Because Phase 2 analytically supplies distinct factors already at
+\(k_b\le K_0\), factor uniqueness at \(K_0\) is inherited and is not a
+computational predicate.
+
+Record every Phase 2 word that remains all-coprime at the exact SCL horizon,
+plus the largest surviving certificate. Hard limit: the existing 82 words
+only. Publish exact code/outcome before use.
