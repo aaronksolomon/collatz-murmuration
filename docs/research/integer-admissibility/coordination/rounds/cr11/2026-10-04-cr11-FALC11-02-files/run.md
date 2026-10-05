@@ -396,4 +396,39 @@ installation, worker or central run.
 
 ### Outcomes
 
-Pending execution.
+The fixed FGC control **fails both** CIS2 orbit congruences.
+
+Here
+\[
+d=\gcd(890,422)=2,
+\qquad
+u/d=445,
+\qquad
+k/d=211.
+\]
+The two shift orbits are the even and odd phase classes.
+
+After exact sliding reconstruction of the length-422 and length-468 numerator
+spectra and modular product accumulation, the CIS2 residual
+\[
+3^{uk/d}P_{468,a}
+-
+(-1)^{u/d}3^{u(468)/d}P_{422,a}
+\pmod D
+\]
+is nonzero for both \(a=0,1\).
+
+As a compact exact diagnostic,
+\[
+\gcd(\text{residual}_0,D)
+=
+\gcd(\text{residual}_1,D)
+=
+1925,
+\]
+so neither residual vanishes modulo \(D\).
+
+Thus CIS2 already distinguishes the strongest reproduced FGC word control from
+an integer-admissible target, despite using only the two complete block-numerator
+spectra, their phase-orbit grouping and \(D\). It does not use the previously
+computed \(\rho_0\) in the predicate.
