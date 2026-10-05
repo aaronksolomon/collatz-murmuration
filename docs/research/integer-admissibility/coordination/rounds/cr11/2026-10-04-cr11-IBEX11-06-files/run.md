@@ -172,3 +172,21 @@ Predicate: test \(D\mid\rho_0\), equivalently \(\delta=1\), using CC-R5.
 No search and no additional word is permitted in Phase 3. Publish the exact
 checker and compact result. This check identifies whether the largest word-level
 control also satisfies the target's scalar integer-admissibility condition.
+
+
+## Phase 3 outcome
+
+Published:
+- [code/integrality_check.py](code/integrality_check.py);
+- [outcomes/integrality-check.md](outcomes/integrality-check.md).
+
+For the unique preregistered Phase 3 object
+\((u,k,A,z,n)=(998,369,259,628,1626)\),
+the exact check gives
+\[
+\gcd(D,\rho_0)=1,\qquad D\nmid\rho_0.
+\]
+Thus its reduced rational-cycle denominator is the full \(D\); the control
+fails integer admissibility at the scalar CC-R5 gate.
+
+The bounded computation program is now complete.
