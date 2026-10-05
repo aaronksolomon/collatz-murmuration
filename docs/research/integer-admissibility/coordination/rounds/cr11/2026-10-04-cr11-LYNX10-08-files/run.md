@@ -50,3 +50,41 @@ target domain.
    asymptotic or target theorem. Inspect H-patterns before any larger run.
 
 No second run or expanded panel is authorized by this registration.
+
+
+## Completed receipt
+
+Executed exactly once under the registered domain. No second run.
+
+- Candidate words visited: **136,658** (below 300,000 cap).
+- Primitive words: tested as registered.
+- Words with all cyclic length-`k` factors distinct: **59,843**.
+- Words also satisfying `H_t=1` at every cut: **25,476**.
+- Row choices `(u,z)` with at least one all-`H=1` witness: **22**.
+- Wall time: **6.12 s**; max RSS **93,220 KiB**.
+- Executed-source SHA-256:
+  `aa653a6ec4d8c05c47d95974c87842f9aef99c9ba2cf28138114486eaec0839b`.
+- Raw JSON SHA-256:
+  `62e55b2b7b2ed757a5f35e00f174613916f9a716fb3115d8121308b667efd536`.
+- Compact evidence summary:
+  [cng-word-panel-summary.json](evidence/cng-word-panel-summary.json).
+
+First example:
+[
+(u,z,k)=(10,6,4),qquad g=1111011000,
+]
+with all ten complementary numerator gcds equal to one.
+
+At the largest checked size, examples persist; e.g.
+[
+(u,z,k)=(18,11,7),qquad g=111111101111000000,
+]
+and the exact panel contains **8,586** all-`H=1` words among **18,234**
+phase-unique words for that row choice.
+
+**Interpretation:** closure-horizon factor uniqueness, primitivity, positive
+determinant sign and binary-gap density alone do not force nontrivial CNG
+content in this finite word-level relaxation. The first omitted target predicate
+is integer-root/cycle admissibility (and the full target legal/root structure).
+This is a method-boundary diagnostic, not an asymptotic theorem or cycle
+counterexample.
