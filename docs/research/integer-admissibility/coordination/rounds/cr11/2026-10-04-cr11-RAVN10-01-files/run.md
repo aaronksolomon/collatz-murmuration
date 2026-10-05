@@ -48,3 +48,26 @@ with cyclic exponent indexing.
 ## Outcome
 
 Append exact results and implementation SHA-256 after execution.
+
+## Executed outcome
+
+Independent checker:
+- `fgc_repro.py`
+- SHA-256: `49412ee4914cd17b7417fa6e1383a480a8b842d721f380a1b2cfc1f42f0a2222`
+
+Exact output:
+- `fgc_repro.json`
+- SHA-256: `9f752e7f566826cde6b27a1fc717a1125a9ea030f3676375eb66f11482410c2a`
+
+Results:
+- `u=890, k_b=329, A=231, K0=422`
+- `n=1450, z=560, D>0`
+- cyclic length-`K0` distinct factor count = `890`
+- all `890` exact `K0` complementary numerator gcds are `1`
+- `gcd(D,rho_0)=1`
+- `D` has 437 decimal digits; `rho_0` has 454 decimal digits
+
+All preregistered predicates passed. No additional row, parameter, word or search
+was executed. This independently reproduces the strongest IBEX11/08 FGC3 finite
+certificate and confirms that its exact omitted target predicate is integer
+admissibility `D | rho_0`.
