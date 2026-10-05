@@ -86,3 +86,91 @@ Registered command:
 
 The exact source bytes are the published checker above. Outcomes will be
 appended to this file before any mathematical use.
+
+
+## Outcome 1 — registered exhaustive scan completed
+
+Executed the published checker in the declared local Python environment with
+the exact registered domain. No extension of \(u\), alphabet or predicates was
+made.
+
+Aggregate output:
+
+| \(u\) | raw | primitive | strip | composite words | primary-factor tests | globally unsat | GUD12 | GUD-all |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 5 | 243 | 240 | 95 | 0 | 0 | 0 | 0 | 0 |
+| 6 | 729 | 696 | 282 | 84 | 168 | 84 | 0 | 0 |
+| 7 | 2187 | 2184 | 896 | 623 | 1246 | 602 | 7 | 7 |
+| 8 | 6561 | 6480 | 2696 | 2288 | 5344 | 2376 | 32 | 32 |
+
+Thus the registered domain contains **39 primitive globally-unsaturated
+primary-factor cases satisfying the complete all-proper-horizon GUD
+consistency system**. In this scan every GUD12 survivor also survived every
+proper horizon.
+
+First exact fixture emitted by the checker:
+\[
+u=7,\quad
+e=(1,1,1,3,2,1,3),\quad
+n=12,\quad z=5,
+\]
+\[
+D=1909,\qquad p=23,\quad v=1,
+\]
+\[
+\rho_0\bmod D=1702,\qquad
+X_0^{\rm GUD}\equiv3\pmod{23}.
+\]
+The checker reports one common root residue for all six proper horizons.
+
+A particularly simple emitted fixture for the analytic follow-up is
+\[
+\boxed{
+e=(3,1,1,1,3,2,1),
+\quad
+D=1909=23\cdot83,
+\quad
+\rho_0\bmod D=1357=23\cdot59,
+}
+\]
+with
+\[
+X_0^{\rm GUD}\equiv0\pmod{23}
+\]
+on **every** proper horizon.  It is primitive because \(u=7\) is prime and
+the word is nonconstant.  It is globally nonintegral because \(83\nmid1357\).
+
+These outputs are finite calibration only until the analytic explanation is
+proved and the global-unsaturation certificate is independently checked.
+
+## Preregistered extension 1 — same domain, p-local comparison only
+
+The first outcome suggests the exact hypothesis:
+
+> on a globally-unsaturated primary factor \(p^v\Vert D\), the entire GUD
+> system may be automatically satisfied whenever \(p^v\mid\rho_0\).
+
+Before any further numerical use, freeze the following **same-domain** extension.
+No new words are searched.
+
+For every globally-unsaturated primary-factor case already in the registered
+domain, count:
+
+1. \(p\)-local integrality:
+   \[
+   p^v\mid\rho_0;
+   \]
+2. GUD12 survival;
+3. GUD-all survival.
+
+Report the \(2\times\) comparison counts and whether any case satisfies:
+- GUD-all but not \(p^v\mid\rho_0\);
+- \(p^v\mid\rho_0\) but not GUD-all.
+
+Also record, among GUD-all survivors, the maximum primary fraction
+\[
+p^v/D
+\]
+and at most five maximizing examples.
+
+Domain, arithmetic implementation and environment remain unchanged.
