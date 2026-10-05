@@ -150,3 +150,40 @@ A useful structural feature visible in the certificate is that distinct
 length-five factors can share the same local numerator; e.g.
 \(01100\) and \(01101\) both have numerator 367. This prompted the analytic
 last-exponent-invisibility observation recorded in FALC11/02.
+
+
+## Preregistered extension — partial root-integrality adversary
+
+Prerecorded after the first outcome and before this extension is executed.
+
+### Purpose
+
+Among the same binary-gap word-level controls, test whether the all-coprime,
+maximally length-\(\lfloor u/3\rfloor\)-complex branch can also have
+nontrivial full-root denominator cancellation
+\[
+g_{\rm root}:=\gcd(D,\rho_0)>1.
+\]
+Record the reduced cofactor
+\[
+q_{\rm root}:=D/g_{\rm root}.
+\]
+This does not substitute \(q_{\rm root}<D\) for integer admissibility; it asks
+how much of the determinant congruence can be retained by the adversary.
+
+### Limits
+
+- Same \(15\le u\le30\), binary gaps, primitivity, \(D>0\), and exact numerator
+  definitions as above.
+- New deterministic seed: 11042027.
+- At most 5,000 sampled words per \(u\).
+- Retain only words with all cyclic length-\(k\) factors distinct and
+  \(H_t=1\) for every phase.
+- Among those, minimize \(q_{\rm root}=D/\gcd(D,\rho_0)\); record any case with
+  \(\gcd(D,\rho_0)>1\).
+- Standard-library exact integer arithmetic only; no external service,
+  installation, worker or central run.
+
+### Outcomes
+
+Pending execution.
