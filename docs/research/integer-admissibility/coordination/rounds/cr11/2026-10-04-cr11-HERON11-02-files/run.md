@@ -44,3 +44,47 @@ Environment / command:
 Evidence status:
 - calibration only; any useful example must be copied into HERON11/02 with enough
   exact arithmetic for independent hand verification before being used as a claim.
+
+
+## Outcome 1 — preregistered binary domain
+
+Completed exact enumeration in the stated domain.
+
+Aggregate counts:
+
+| u | total | primitive | positive prime-D | D-unit at k=1,2 | CIS2 at k=1 | CIS2 at k=2 | CIS2 both |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 5 | 32 | 30 | 15 | 5 | 0 | 0 | 0 |
+| 7 | 128 | 126 | 0 | 0 | 0 | 0 | 0 |
+| 9 | 512 | 504 | 36 | 36 | 0 | 0 | 0 |
+| 11 | 2048 | 2046 | 165 | 165 | 0 | 0 | 0 |
+
+No word in this calibration passed either individual CIS2 test, so the intended
+cross-horizon CIL comparison had no surviving input. No cross-horizon failure or
+survivor is inferred from the empty conditioned sample.
+
+This is finite calibration only; it does not imply that k=1 CIS2 or k=2 CIS2
+forces integrality in general.
+
+## Preregistered extension 1 — broader exponent alphabet
+
+Purpose: find a nonintegral positive-prime-D word that survives the two
+noncomplementary zeroth-order CIS2 tests, so HERON H-CIL can be calibrated on a
+nonempty survivor set.
+
+Expanded domain:
+- `u in {5,6,7,8}`;
+- exponent alphabet `e_t in {1,2,3}`;
+- primitive cyclic words;
+- positive prime `D`;
+- horizons k=1 and k=2;
+- same D-unit, CIS2 and exact CIL/H-CIL predicates as Outcome 1.
+
+Limits:
+- exhaustive, at most `3^8=6561` words at the largest length;
+- stop after this domain;
+- record aggregate counts, and at most ten exact words that pass both CIS2 tests,
+  distinguishing H-CIL survivor versus cross-horizon failure;
+- no randomization, external calls or new dependencies.
+
+Environment remains the same self-contained Python 3 exact-integer checker.
