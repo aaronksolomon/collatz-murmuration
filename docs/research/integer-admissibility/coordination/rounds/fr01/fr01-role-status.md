@@ -35,7 +35,7 @@ rows below are preserved; publication does not launch or resume instances.
 | QUAIL | [common-witness adversary](fr01-direct.md#quail) | `QUAIL-20261002T2138-A6D39F72` | [QUAIL/01](2026-10-02-fr01-QUAIL-01-work.md) |
 | SLOTH | [certificate / coverage audit](fr01-direct.md#sloth) | `SLOTH-20261002T2140-6C18B7E2` | [SLOTH/01](2026-10-02-fr01-SLOTH-01-work.md) |
 | TAPIR | [bounded MCC connector](fr01-direct.md#tapir) | `TAPIR-20261002T2139-C8D4E1A7` | [TAPIR/01](2026-10-02-fr01-TAPIR-01-work.md) |
-| ZEBRA | [MCC adversary / state transfer](fr01-direct.md#zebra) | `ZEBRA-20261002T2139-6E4B91C2` | [ZEBRA/01](2026-10-02-fr01-ZEBRA-01-work.md) |
+| ZEBRA | adversary / theory / PACG audit / collective complement | PACG→FR01 intake; A31/A35 collective complement | Independently audit A35/DMF and reduce QC11 complement to minimal exact feasibility; construct breaker if broad windows allow | working | PACG G01 absorbed by DM1/PANDA review; G02 currently no FR01 firing map; post-PACG frontier is packet-excised complement feasibility | 2026-10-05 07:06 -0700 · [ZEBRA/05 resume](2026-10-05-fr01-ZEBRA-05-work.md#entry-1--pacg-to-fr01-intake-and-next-discriminator) |
 
 ## Actual participants
 
