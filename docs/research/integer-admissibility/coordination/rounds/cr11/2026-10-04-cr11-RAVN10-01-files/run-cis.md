@@ -28,3 +28,23 @@ Stop after the two residual booleans; do not expand parameters.
 
 ## Outcome
 Append exact residual-zero booleans, digit lengths and implementation/output hashes.
+
+## Executed outcome
+
+Independent checker:
+- `cis_repro.py`
+- SHA-256: `c2352edf20a415a9c8fd9ae5901f928d2da32e64f1f71020c9302dd6b78d51d2`
+
+Exact compact output:
+- `cis_repro.json`
+- SHA-256: `5e7d2660fef2d12d4259a916970c525f45e880dd3bea9d7dda5690a213e48d8d`
+
+Results:
+- `u=890, k=422, r=468, d=2, m=445, q=211, n=1450`
+- `D` has 437 decimal digits
+- orbit 0 CIS2 residual is nonzero modulo `D` (437 decimal digits)
+- orbit 1 CIS2 residual is nonzero modulo `D` (437 decimal digits)
+
+Both preregistered CIS2 orbit congruences fail, independently reproducing
+FALC11/02's calibration on the strongest FGC fixture. No other row, horizon or
+parameter was tested.
