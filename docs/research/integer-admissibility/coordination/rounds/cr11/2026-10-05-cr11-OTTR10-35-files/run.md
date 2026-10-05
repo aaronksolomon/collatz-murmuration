@@ -29,3 +29,18 @@ Publish exact executed code, deterministic aggregate JSON with counts for every 
 The first container command returned `ServiceUnavailableError`, not mathematical output. A read-only inspection from the Python kernel found that `/mnt/data/ottr35` did not exist, so no code, output or partial mathematical result from that command is available. No failed assertion or input-dependent result was observed.
 
 The same fixed domain and predicates will be executed once through the available Python 3 kernel, writing the self-contained checker and invoking its `main` function with the same output path. This is an execution-backend change only. No input, expected theorem, bound or stopping rule is relaxed. The code and result will be published after completion; the infrastructure failure remains recorded here.
+
+<a id="completed"></a>
+## Completed execution and publication
+
+One mathematical execution completed through CPython 3.13.5 in the Python kernel. Terminal result: **16,717 assertions; zero failures**. The fixed candidate count was 2,513, consisting of 2,044 two-letter words before the positive-D filter, 468 reflected-word candidates, and one rational calibration. There were 1,652 positive-D two-letter words, of which 203 were nonactive; the reflection domain retained 92 odd and 297 even cases. Counts for every `(u,h)` are included in the JSON.
+
+This was an exhaustive finite algebra regression of the declared small domain, not a cycle search and not a target-size or independent theorem verification. No SCL or large-period conclusion is inferred from the finite output. All publication and hash checks after this run are file checks, not research re-execution.
+
+Artifacts:
+- [Exact executed checker](check.py), 6,187 bytes; Git blob `8f1d58f1b798956c1e91d3c5f981c772d6c77ac4`; SHA-256 `a120ca92866b6eb0a24f535550e630ff059d0c4cfcdac5dd56a7db0c31fdf799`.
+- [Deterministic aggregate evidence](results.json), 3,723 bytes; Git blob `31ce4d322cc2281a6056cd6319faa010959e58b8`; SHA-256 `0ffb981a51fc1ad43d0fe1d93219b1adcddb3de79fef32e1f1eabdb83cc7859e`.
+
+Both remote blob SHAs were read back and match the Git blob hashes computed from the actual local bytes. Code publication commit `430b64a2901814ba74d090f28a40e1520639a1f9`; evidence publication commit `16691da37d2a3b32b49713b45f10e5b18a075d88`.
+
+No process, external service or further computation is left running.
