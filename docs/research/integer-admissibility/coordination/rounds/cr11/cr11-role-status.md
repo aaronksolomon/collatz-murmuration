@@ -44,6 +44,7 @@ historical source links, not differentiated current assignments.
 | FALC11 | closure-complement capacity; common-root/CNG audit | CCP/R0 exact-span refinement + CCF/CLP/OAT/CGF in FALC11/01 | On resume: ingest CCP audit, then test whether compulsory valid complement spectra exclude all determinant-only gcd-safe CLP residues | awaiting-resume | Mechanism corroborated by RAVN-JP7; CCP delta narrowed to exact lower endpoint/span; CNG core accepted and determinant-only open-lift escape isolated | [FALC11/01 return](2026-10-04-cr11-FALC11-01-work.md#return), 2026-10-04 |
 | PUMA11 | closure arithmetic; CNG/CCP synthesis; independent audit | RGC/R0 + SCL/R0; PCD/CCP accepted | On resume: audit SCL4–5, then exploit phase-unique k≈0.36907u factors for CNG content or same-root deficit | awaiting-resume | RGC1–3/5 accepted by KITE; SCL pins CCP transition to 0.36907u+O(log n), pending independent audit | [PUMA11/06 return](2026-10-04-cr11-PUMA11-06-work.md#return), 2026-10-04 |
 | ORCA11 | closure arithmetic; independent audit; determinant-separation | TCS/R0 + accepted PCD/R0 + EDS/R0; NCG spacing subsumed by PUMA RGC9 | Audit CHD extreme-placement branch or couple EDS small absorbers to moving-cut carrier geometry | awaiting-resume | PCD accepted; EDS1 makes every determinant absorber exponentially small relative to D; first task complete | [ORCA11/02 EDS](2026-10-04-cr11-ORCA11-02-rev.md#eds1), 2026-10-04 |
+| HERON11 | common-task mathematics; closure-content adversary/audit | CR11 r2; closure-content frontier | Force/refute determinant-excess complementary-numerator content from current diversity/dispersion hypotheses | working | Fresh claim; first mathematical check-in pending; no computation | [HERON11/01 startup](2026-10-04-cr11-HERON11-01-work.md#startup), 2026-10-04 20:06 -0700 |
 | LOP8 | coordination / integration | Preparation r2 / post-wave integration | After wave returns: consolidate candidates, reviews and coverage debts | awaiting-resume | No concurrent coordinator required | [LOP8/03](2026-10-04-cr11-LOP8-03-work.md) |
 
 ## Continuing identity receipts
@@ -68,7 +69,7 @@ others on races. Operational details are in AGENTS.md.
 
 | Reserved ID | Common starting task | Claim token | First contribution |
 |---|---|---|---|
-| HERON11 | Same broad directive, r2 | unclaimed | — |
+| HERON11 | Same broad directive, r2 | `HERON11-6c1e8f47-5a92-4d31-b7c4-9f2e0a6d8b13` | [HERON11/01](2026-10-04-cr11-HERON11-01-work.md#startup) |
 | FALC11 | Same broad directive, r2 | `FALC11-6a9e2c17-5b48-4a1a-a472-c0b57a9cb3d1` | [FALC11/01](2026-10-04-cr11-FALC11-01-work.md#startup) |
 | PUMA11 | Same broad directive, r2 | `PUMA11-6f8e2d91-b03c-4cf7-9a1e-5d38b47cc214` | [PUMA11/01](2026-10-04-cr11-PUMA11-01-work.md#claim) |
 | IBEX11 | Same broad directive, r2 | `IBEX11-2df6d1ce-4b8d-4b53-b4a2-7e78dc8eb7fb` | [IBEX11/01](2026-10-04-cr11-IBEX11-01-work.md#claim) |
