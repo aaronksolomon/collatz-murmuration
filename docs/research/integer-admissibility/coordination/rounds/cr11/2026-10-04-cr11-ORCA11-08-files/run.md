@@ -174,3 +174,73 @@ p^v/D
 and at most five maximizing examples.
 
 Domain, arithmetic implementation and environment remain unchanged.
+
+
+## Outcome 2 — same-domain p-local comparison
+
+Executed Extension 1 exactly as preregistered; no domain expansion.
+
+Across the
+\[
+3062
+\]
+globally-unsaturated primary-factor cases in the frozen domain:
+
+\[
+\boxed{
+\#\{p^v\mid\rho_0\}
+=
+\#\{\mathrm{GUD12}\}
+=
+\#\{\mathrm{GUD\text{-}all}\}
+=
+39.
+}
+\]
+
+Moreover,
+\[
+\boxed{
+\#\{\mathrm{GUD\text{-}all}\land p^v\nmid\rho_0\}=0,
+}
+\]
+and
+\[
+\boxed{
+\#\{p^v\mid\rho_0\land \neg\mathrm{GUD\text{-}all}\}=0.
+}
+\]
+
+Per \(u\):
+
+| \(u\) | globally unsat | \(p^v\mid\rho_0\) | GUD12 | GUD-all |
+|---:|---:|---:|---:|---:|
+| 5 | 0 | 0 | 0 | 0 |
+| 6 | 84 | 0 | 0 | 0 |
+| 7 | 602 | 7 | 7 | 7 |
+| 8 | 2376 | 32 | 32 | 32 |
+
+This numerical coincidence is calibration only. The forward implication
+\(p^v\mid\rho_0\Rightarrow\) complete GUD consistency is proved analytically
+in ORCA11/08; the reverse implication is **not** inferred from the scan.
+
+Largest primary fraction among GUD-all survivors:
+\[
+\boxed{
+\frac{359}{26207}\approx0.0136986301.
+}
+\]
+Five maximizing rotations/words were emitted; one is
+\[
+e=(1,3,3,1,1,3,1,2),
+\quad
+u=8,\ n=15,\ z=7,
+\]
+\[
+D=26207=73\cdot359,
+\qquad
+p=359,\ v=1.
+\]
+The surviving primary factor \(359\) is the larger prime factor of \(D\).
+
+No further numerical search is authorized by this checkpoint.
