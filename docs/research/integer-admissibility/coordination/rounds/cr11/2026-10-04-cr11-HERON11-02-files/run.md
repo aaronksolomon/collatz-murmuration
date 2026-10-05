@@ -88,3 +88,24 @@ Limits:
 - no randomization, external calls or new dependencies.
 
 Environment remains the same self-contained Python 3 exact-integer checker.
+
+
+## Outcome 2 — preregistered alphabet-{1,2,3} extension
+
+Completed exact enumeration in Extension 1.
+
+| u | total | primitive | positive prime-D | D-unit at k=1,2 | CIS2 k=1 | CIS2 k=2 | CIS2 both |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 5 | 243 | 240 | 125 | 105 | 5 | 0 | 0 |
+| 6 | 729 | 696 | 132 | 132 | 0 | 0 | 0 |
+| 7 | 2187 | 2184 | 399 | 399 | 0 | 0 | 0 |
+| 8 | 6561 | 6480 | 0 | 0 | 0 | 0 | 0 |
+
+Again there is no word satisfying both noncomplementary CIS2 conditions in the
+registered domain, so H-CIL strictness cannot be calibrated there.
+
+No further enumeration is authorized or planned from this run. The useful
+conclusion is only methodological: small-alphabet prime-D controls are already
+heavily filtered at zeroth order; a first-lift comparison needs a deliberately
+constructed CIS survivor or an analytic common-root argument rather than a
+larger blind census.
