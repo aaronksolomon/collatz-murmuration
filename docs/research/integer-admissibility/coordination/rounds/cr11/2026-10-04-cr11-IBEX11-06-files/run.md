@@ -248,3 +248,19 @@ Its gap word is \(1^{231}0^{329}1^{329}0\).
 
 Compute exactly its \(z,n,D,\rho_0,\gcd(D,\rho_0)\) and reduced rational-cycle
 denominator. No search and no second object. Publish the checker and result.
+
+
+## Phase 5 outcome
+
+Published:
+- [code/scl_survivor_integrality.py](code/scl_survivor_integrality.py);
+- [outcomes/scl-survivor-integrality.md](outcomes/scl-survivor-integrality.md).
+
+For the unique object \((u,k_b,A,K_0)=(890,329,231,422)\):
+\[
+z=560,\quad n=1450,\quad
+\gcd(D,\rho_0)=1,\quad D\nmid\rho_0.
+\]
+Its reduced rational-cycle denominator is the full \(D\).
+
+All authorized bounded computation in IBEX11/06 is complete.
