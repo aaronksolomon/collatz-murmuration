@@ -218,4 +218,35 @@ force complementary content.
 
 ### Outcomes
 
-Pending execution.
+A prime-\(D\) control was found within the preregistered domain:
+
+\[
+u=25,\qquad k=8,\qquad z=17,
+\]
+\[
+\mathbf g=1110101011110110111001011,
+\]
+\[
+D=2^{42}-3^{25}=3{,}550{,}757{,}901{,}661,
+\]
+verified prime by the preregistered deterministic trial-division test.
+
+All 25 cyclic length-eight factors are pairwise distinct, and
+\[
+\gcd(C_t^{(8)},C_{t+8}^{(17)})=1
+\qquad(0\le t<25).
+\]
+
+The full rooted numerator is
+\[
+\rho_0=21{,}440{,}335{,}903{,}453,
+\qquad
+\rho_0\bmod D=135{,}788{,}493{,}487\ne0.
+\]
+So the fixture is **not** integer-admissible.
+
+This finite exact control preserves the hard prime-\(D\) condition, positive
+determinant, primitivity, maximal factor complexity at the tested horizon and
+trivial complementary content. It therefore rules out any word-only implication
+from those predicates to \(H_A>1\); full integer admissibility remains the
+missing target predicate.
