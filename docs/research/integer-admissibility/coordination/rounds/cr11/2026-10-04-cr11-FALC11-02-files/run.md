@@ -353,3 +353,47 @@ The direct full-word numerator has exponent sum 1450 and satisfies
 Thus the strongest IBEX FGC certificate is independently reproduced. No search,
 sampling, approximation-dependent predicate, or external code was used in this
 reproduction.
+
+
+## Preregistered calibration — CIS2 on reproduced FGC u=890 control
+
+Prerecorded before execution.
+
+### Purpose
+
+Evaluate the new FALC CIS2 orbit-product congruence on the already reproduced
+fixed IBEX FGC certificate
+\[
+u=890,\quad k=K_0=422,\quad r=468,
+\quad W=1^{231}0^{329}1^{329}0.
+\]
+
+The word is known to have all complementary gcds one and
+\(\gcd(D,\rho_0)=1\), so it is not integer-admissible. This calibration asks
+whether the **compressed** CIS2 necessary condition already detects that
+failure.
+
+### Exact predicate
+
+Let \(d=\gcd(u,k)=2\); there are two \(k\)-shift orbits, the even and odd
+phase classes. Recompute the exact block numerators via the already
+preregistered sliding recurrence and, for each orbit \(a\in\{0,1\}\), test
+
+\[
+3^{uk/d}P_{r,a}
+\equiv
+(-1)^{u/d}3^{ur/d}P_{k,a}
+\pmod D.
+\]
+
+Record both residual differences modulo \(D\).
+
+### Limits
+
+One fixed certificate, Python standard library exact integers, \(O(u)\) block
+updates and modular products only. No search, sampling, external service,
+installation, worker or central run.
+
+### Outcomes
+
+Pending execution.
