@@ -306,4 +306,50 @@ This is a fixed-certificate reproduction, not a search. Verify exactly:
 
 ### Outcomes
 
-Pending execution.
+Reproduced exactly.
+
+For
+\[
+(u,k_b,A)=(890,329,231),
+\qquad
+W=1^{231}0^{329}1^{329}0,
+\]
+one has
+\[
+z=560,\qquad n=1450,\qquad D=2^{1450}-3^{890}>0.
+\]
+
+The independently evaluated SCL expression is
+\[
+c_*u+13.3\log_3n+\log_3(1000/3)
+=
+421.88498572094005\ldots,
+\]
+so
+\[
+\boxed{K_0=422}.
+\]
+
+Exact tuple comparison gives
+\[
+\boxed{p_{\mathbf g}(422)=890}.
+\]
+
+Using one direct initial block numerator and the preregistered exact sliding
+identity for all 890 rotations, with every division checked exact and the final
+rotation checked to return to the initial numerator/exponent sum, one obtains
+\[
+\boxed{
+\gcd(C_t^{(422)},C_{t+422}^{(468)})=1
+\quad(0\le t<890).
+}
+\]
+
+The direct full-word numerator has exponent sum 1450 and satisfies
+\[
+\boxed{\gcd(D,\rho_0)=1}.
+\]
+
+Thus the strongest IBEX FGC certificate is independently reproduced. No search,
+sampling, approximation-dependent predicate, or external code was used in this
+reproduction.
