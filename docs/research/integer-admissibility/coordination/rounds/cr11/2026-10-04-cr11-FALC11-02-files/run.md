@@ -187,3 +187,35 @@ how much of the determinant congruence can be retained by the adversary.
 ### Outcomes
 
 Pending execution.
+
+
+## Preregistered extension — prime-D word-level control
+
+Prerecorded before execution.
+
+### Purpose
+
+Test the hard prime-\(D\) branch at the same finite word-relaxation level.
+Seek a primitive positive-\(D\) binary-gap word with
+
+1. prime \(D=2^{u+z}-3^u\);
+2. all cyclic length-\(k\), \(k=\lfloor u/3\rfloor\), factors distinct; and
+3. \(\gcd(C_t^{(k)},C_{t+k}^{(u-k)})=1\) for every phase.
+
+Such a fixture would not be an integer cycle unless \(D\mid\rho\); it would
+only show that prime determinant + maximal word complexity does not by itself
+force complementary content.
+
+### Limits / method
+
+- Same \(15\le u\le30\), binary gaps, primitivity and exact numerator formulas.
+- New deterministic seed: 11042028.
+- At most 5,000 sampled words per \(u\).
+- Deterministic trial-division primality test for these finite \(D\) values,
+  Python standard library only.
+- Stop at the first prime-\(D\) all-coprime/maximally-complex fixture.
+- No external service, installation, worker or central run.
+
+### Outcomes
+
+Pending execution.
