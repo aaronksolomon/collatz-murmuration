@@ -484,3 +484,77 @@ Compute exactly:
 Python standard library only, exact integer arithmetic, one fixed 5-term word,
 no sampling or search, no dependency installation, external service, worker or
 central run.
+
+
+### Outcomes — dihedral k=2 strictness fixture
+
+Executed exactly as preregistered on the single fixed word.
+
+For
+\[
+e=(2,3,5,5,3)
+\]
+one obtains
+\[
+u=5,\qquad n=18,\qquad
+D=2^{18}-3^5=261901=23\cdot11387,
+\]
+with
+\[
+23^2\nmid D.
+\]
+
+The word is primitive. Its reversal
+\[
+(3,5,5,3,2)
+\]
+is rotation by one position of the original word.
+
+The full rooted numerator is
+\[
+\rho=36317=23\cdot1579,
+\]
+so
+\[
+23\mid\rho,\qquad D\nmid\rho.
+\]
+Thus the complete simple primary \(23\) is locally integral while the word is
+globally nonintegral.
+
+At \(k=2\),
+\[
+C_t^{(2)}=3+2^{e_t}
+\]
+has residues
+\[
+(7,11,12,12,11)\pmod{23},
+\]
+all nonzero.
+
+The prefix slopes are
+\[
+(a_0,\ldots,a_4)
+=
+(1,18,1,8,18)\pmod{23},
+\]
+and the final step returns to \(a_5=1\), as required by \(23\mid D\).
+
+Since \(\gcd(5,2)=1\), the \(k=2\) shift has one orbit. The exact coefficient
+core is
+\[
+\sum_{t=0}^{4}
+a_t(C_t^{(2)})^{-1}
+\equiv2\pmod{23}.
+\]
+Therefore the actual DCIL coefficient satisfies
+\[
+\boxed{S_2^{(23)}\ne0.}
+\]
+
+So this one word has:
+- reflection symmetry;
+- full-primary \(23\)-local integrality;
+- structurally singular/consistent \(k=1\) data;
+- but a simple noncomplementary \(k=2\) coefficient.
+
+The fixture is globally nonintegral and is used only as a strictness control.
