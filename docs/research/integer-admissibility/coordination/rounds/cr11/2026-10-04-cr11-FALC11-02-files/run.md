@@ -77,4 +77,76 @@ Run in the chat Python environment, Python standard library only. Executed logic
 
 ## Outcomes
 
-Pending execution.
+Executed exactly within the preregistered bounds with Python standard-library
+integer arithmetic and seed 11042026.
+
+For **every** \(u=15,\ldots,30\), the search found a primitive positive-\(D\)
+gap word whose \(k=\lfloor u/3\rfloor\) cyclic factors are all pairwise distinct
+and for which
+\[
+\gcd(C_t^{(k)},C_{t+k}^{(u-k)})=1
+\qquad\text{for every phase }t.
+\]
+The first such fixture at each size appeared after at most 81 eligible
+primitive positive-\(D\) sampled words. This is finite adversarial evidence,
+not an asymptotic existence theorem and not an integer-cycle construction.
+
+### Smallest exact fixture
+
+\[
+u=15,\qquad k=5,\qquad z=9,\qquad
+D=2^{24}-3^{15}=2{,}428{,}309.
+\]
+
+Cyclic gap word:
+\[
+\mathbf g=110101100011011.
+\]
+
+Its 15 cyclic length-five factors are
+\[
+\begin{array}{lllll}
+11010,&10101,&01011,&10110,&01100,\\
+11000,&10001,&00011,&00110,&01101,\\
+11011,&10111,&01111,&11110,&11101,
+\end{array}
+\]
+all distinct.
+
+The local/complement numerator pairs
+\((C_t^{(5)},C_{t+5}^{(10)})\) are
+\[
+\begin{array}{r|r|r}
+t&C_t^{(5)}&C_{t+5}^{(10)}\\\hline
+0&557&191095\\
+1&421&144943\\
+2&319&110329\\
+3&485&168737\\
+4&367&256349\\
+5&493&420535\\
+6&341&333407\\
+7&227&268061\\
+8&283&438103\\
+9&367&346583\\
+10&557&261559\\
+11&485&189599\\
+12&431&135629\\
+13&781&190303\\
+14&653&136157
+\end{array}
+\]
+and the gcd of every displayed pair is exactly one.
+
+The full rooted numerator at phase zero is
+\[
+\rho_0=81{,}810{,}613,
+\qquad
+\rho_0\bmod D=1{,}676{,}416\ne0.
+\]
+Thus this fixture deliberately fails integer admissibility \(D\mid\rho_0\).
+It is a control for the **word-level** implication only.
+
+A useful structural feature visible in the certificate is that distinct
+length-five factors can share the same local numerator; e.g.
+\(01100\) and \(01101\) both have numerator 367. This prompted the analytic
+last-exponent-invisibility observation recorded in FALC11/02.
