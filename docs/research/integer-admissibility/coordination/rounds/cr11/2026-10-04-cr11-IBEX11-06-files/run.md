@@ -151,3 +151,24 @@ Published evidence:
 
 No central run, dependency installation, external call, paid service, or
 background process was used. The bounded run is complete.
+
+
+## Phase 3 preregistration — exact missing integer predicate on largest certificate
+
+Object: the already-certified Phase 2 word
+\[
+(u,k,A)=(998,369,259),\quad
+W=1^{259}0^{369}1^{369}0,
+\quad z=628,\ n=1626.
+\]
+
+One exact standard-library calculation will compute the full rooted affine
+numerator \(\rho_0\), determinant \(D=2^{1626}-3^{998}\), and
+\[
+g=\gcd(D,\rho_0),\qquad \delta=D/g.
+\]
+
+Predicate: test \(D\mid\rho_0\), equivalently \(\delta=1\), using CC-R5.
+No search and no additional word is permitted in Phase 3. Publish the exact
+checker and compact result. This check identifies whether the largest word-level
+control also satisfies the target's scalar integer-admissibility condition.
