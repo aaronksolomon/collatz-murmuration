@@ -113,3 +113,41 @@ Record:
 
 Hard cap: \(u\le1000\), at most 981 structured words. No extension beyond this
 range without another preregistration update.
+
+
+## Outcomes
+
+### Phase 1
+
+Stopped at the first preregistered exhaustive witness:
+
+- \(u=8,z=5,n=13,k=5\);
+- gap word \`10001111\`;
+- \(D=1631>0\);
+- all length-\(5\) cyclic factors distinct;
+- all eight complementary gcds \(H_i=1\).
+
+### Phase 2
+
+Structured words checked: **968** admissible positive-\(D\) members in the
+declared \(20\le u\le1000\) range.
+
+All-coprime members: **82**.
+
+Largest certificate:
+\[
+(u,k,A,z,n)=(998,369,259,628,1626),
+\]
+with \(H_i=1\) for all 998 cuts.
+
+Published evidence:
+
+- checker:
+  [code/control_search.py](code/control_search.py),
+  SHA-256
+  \`60d3776637e4bd5b9da48ec8ff6badd63560efc40086d1a7573a324c3663f50d\`;
+- compact terminal certificate:
+  [outcomes/control_search-summary.md](outcomes/control_search-summary.md).
+
+No central run, dependency installation, external call, paid service, or
+background process was used. The bounded run is complete.
