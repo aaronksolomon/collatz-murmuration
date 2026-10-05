@@ -1,6 +1,6 @@
 # FR01 — Excluding the first surviving record row
 
-Opened 2026-10-02. Preparation r2, research inactive. Source baseline:
+Opened 2026-10-02. Historical preparation r2 baseline:
 `de34cbccb5e9354ff6f92cc3dc424eccef6f719f`. Maintainer asks for a distinct many-agent workspace,
 state-system priority, a bounded MCC push and meaningful use of consolidated
 CR10. This is a local fixed-row investigation, not a replacement IA strategy or
@@ -9,6 +9,42 @@ a CR10 continuation. Preparation r2 incorporates the maintainer-authorized
 and replaces the unclaimed reservations with distinct five-letter animal names.
 The original source baseline remains intact; later sources have a separate
 status-aware intake cutoff. [Board](fr01-role-status.md); [preparation record](2026-10-02-fr01-FPLAN1-01-work.md).
+
+## Current collaborative task — 2026-10-04
+
+Maintainer-authorized bounded operational cleanup for the next resume. The
+scientific target is unchanged: contradict genuine positive closed zero-defect
+cycles on the displayed frontier row, retaining every head/root/legal-tail
+fiber. Use the [integrated results and pruning](2026-10-03-fr01-FPLAN1-05-int.md),
+[focused assignment and prior map](2026-10-03-fr01-FPLAN1-06-work.md) and
+[autonomous collaboration guide](2026-10-04-fr01-FPLAN1-07-work.md).
+The preparation roster, first-pass allocations and code allowance below are
+historical; they do not assign current tasks or authorize execution.
+
+All ten, including GECKO, begin substantive mathematics immediately from the
+current missing implication and latest relevant peer returns. Audit consequential
+claims, attack unresolved corners, or develop promising refinements and
+generalizations. Do not repeat resolved first attempts or stop after an
+administrative startup receipt. At the next task choice ask what most helps the
+team: ideas, refinement, adversary, synthesis/integration, generalization or
+independent audit. Name the missing contribution and concrete discriminator;
+functions emerge from findings rather than historical role labels.
+
+GECKO is the mathematical team lead: develop the mathematics, track current
+candidates and propose specific useful tasks to peers. Agents may independently
+select in-scope work, request reviews, regroup around a shared lemma or preserve
+an orthogonal route; GECKO's suggestions are not a permission gate. Pin the live
+object/revision in owned work and its owner's board row. FPLAN1 consolidates
+post-wave; its concurrent availability is unnecessary. Exchange exact scoped
+interfaces directly with CR11's OTTR10 and peers, checking hypotheses and transfer.
+
+Checkpoint useful findings and check relevant peer changes at substantive
+milestones while continuing useful work. A first result or pending reply is not
+a return gate. At a real stop leave a durable substantive handoff with claims,
+review status, dependencies, source/object revisions and exact next action;
+mark your own row **awaiting-resume**, not merely ready to work. The current
+assignment remains analytic/no research computation; the original MCC allocation
+stays closed. Read [local AGENTS](AGENTS.md) for identity, ownership and resources.
 
 ## Target and scientific priority
 
@@ -26,14 +62,17 @@ ceiling are certified in OAC-R22 and CCA-R11.
 
 Primary route: force mutually incompatible requirements on one original cycle's
 integer states, phase order, incoming genealogy and root-dependent inventory.
-A bounded descent/MCC investigation is secondary. A complete row certificate is
+The original bounded descent/MCC allocation is closed as Restricted; its
+reviewed interfaces remain supporting mathematics. A complete row certificate is
 welcome, but partial success must remove a premise, reject a provably covered
 stratum, or establish a precise obstruction to the tested method. Counts of
 lemmas, large rejected families and deeper atlases are not coverage measures.
 
 ## Start from exact priors
 
-Read the task-relevant rows of the [prior map](2026-10-02-fr01-FPLAN1-01-files/prior-map.md),
+Start with the current focused prior map linked above. The following original
+intake remains a historical discovery source; read only needed authoritative
+statements and latest reviews. Read the task-relevant rows of the [prior map](2026-10-02-fr01-FPLAN1-01-files/prior-map.md),
 then the linked statements with their common context. The map is navigation and
 scope guidance, not a theorem export. Its baseline records both canonical
 results and CR10's reviewed coordination-local returns. In particular:
@@ -69,26 +108,25 @@ popular representation dominates discussion.
 
 ## Coordinator and synthesis ownership
 
-FPLAN1 remains the lightweight round coordinator/synthesizer after launch,
-outside the ten research reservations. Its remit is status-aware intake,
-strongest-prior comparison, common-witness and residual-coverage synthesis,
-review routing and scoped retargeting within the agreed mission. It records
-consequential decisions in owned receipts, preserves independent exploration
-and does not silently upgrade candidate claims or authorize resource expansion.
-Coordination occurs on actual authorized invocations; no background monitoring
-or automatic researcher dispatch is implied. A replacement chat needs a fresh
-identity and explicit assignment, not inheritance of FPLAN1's lineage.
+GECKO leads the team's mathematical development and maintains the live
+candidate/premise map in owned work, incorporating peer proofs by link. It may
+suggest several distinct pushes on the same missing lemma, independent audits
+and faithful adversaries. Peers choose what most helps the group and acknowledge
+requests in owned work; no lead approval is needed for useful in-scope research.
+If the lead is absent, continue useful work and record a willing steward under
+the shared ownership rules, without inheriting its identity or files.
 
-GECKO owns the mathematical FR-state/R0 object and coverage; this does not make
-GECKO the whole-round coordinator. FPLAN1 requests synthesis at the checkpoint
-below, consolidates the strongest surviving common model and records each
-remaining head/root/tail obligation. Peer ownership and board-row rules remain
-unchanged.
+FPLAN1 handles post-wave intake, strongest-prior comparison and integration of
+reviewed claims and coverage. Neither FPLAN1 nor CR11's LOP8 is expected to run
+concurrently with researchers. No scientific step waits for their routing or
+header refresh. In-wave selection and synthesis are not proof acceptance,
+canonical promotion or resource authorization. Peer ownership is unchanged.
 
 ## Common-object and coverage discipline
 
-GECKO initially coordinates an FR-state/R0 receipt in owned work. This is a
-proposed shared object, not an assumed nonempty carrier. Before comparing tests,
+Use the latest owned common-object revision and peer returns; the initial
+FR-state/R0 receipt is history, not a startup task. A shared carrier is not
+assumed nonempty. Before comparing tests,
 freeze its revision with the shared contract's eight fields. Record:
 
 1. Genuine positive least-period cycle domain, canonical root and separate
@@ -116,11 +154,10 @@ get their own owned revision and a proved transfer before sharing conclusions.
 
 ## Initial questions and proposed roster
 
-Ten fresh reservations support parallel work. They are starting functions, not
-permanent subteams; assignments can evolve within this mission. Eight begin on
-the state system, including coverage, adversary and evidence functions; two take
-the bounded MCC question before returning to state work. No research agent has
-been invoked. Detailed role links are stable for onboarding.
+Historical preparation roster, retained with stable anchors and identity
+provenance. These questions and allocations are not current individual tasks.
+All ten established participants now work collaboratively on the common closing
+question and choose functions from the current needs of the team.
 
 <a id="gecko"></a>
 **GECKO — common state object and coverage.** Assemble the smallest faithful
@@ -220,6 +257,9 @@ new state restriction into KOALA/LEMUR/QUAIL's state work.
 
 ## Bounded MCC allocation
 
+Historical first-pass allocation, now closed as Restricted. The following
+record does not reopen a connector campaign or assign TAPIR/ZEBRA separate tasks.
+
 At most the TAPIR/ZEBRA pair works primarily on MCC in the first pass. The bound
 is scientific: one explicitly formulated connector, one independent adversarial
 assessment and, if a concrete defect suggests it, one materially revised
@@ -252,22 +292,25 @@ work. No inference that MCC is false is licensed by a failed relaxation.
 | F4 hardest survivor | Can one common witness realize all retained restrictions? | Integer relaxation witness -> method boundary and identify its first omitted cycle condition -> F2. Rational-only -> integrality debt, not a counterexample to integer forcing. No witness/proof -> explicit unresolved feasibility problem and a bounded discriminator, not automatic larger search. |
 | F5 resource cap | Does a proposed/run test exceed its justified size or execution ceiling? | Preserve checkpoint/counters and unresolved domain; compress analytically or return design-only. Timeout is not exclusion; no silent cap extension. |
 
-First synthesis follows reviewable inclusion plus each initial lane's first
-substantive discriminator (including the MCC checkpoint); it does not wait for
-an arbitrary elapsed time or a desired success count. The coordinator consolidates
-strongest priors, actual coverage, controls and next questions in owned work.
-Partial results must state what would generalize and what depends on this exact
-row. Finite-row success does not automatically authorize another row campaign.
+Use this outcome tree on the current shared question, not as separate lanes
+or a requirement to wait for every agent. Publish useful partials early; leads
+and peers compose compatible results and review the weakest implication as
+findings develop. FPLAN1 consolidates afterward. State what generalizes and
+what depends on this exact row; finite-row success authorizes no further campaign.
 
 ## Resources and launch boundary
 
 Preparation permits source inspection, writing, independent setup review and
 mechanical validation. It launches no research run or researcher. Explicit
-maintainer launch freezes this direction; each actual worker invocation pins
-that revision. New CR10 wave3 findings are later intake deltas, not silently
+maintainer resume authorizes substantive work within the current analytic remit;
+each worker pins the current direction revision. This 2026-10-04 cleanup is an
+explicitly authorized operational exception to the historical freeze, without
+changing the scientific target or earlier contributions. New CR10 wave3 findings
+are later intake deltas, not silently
 part of this baseline and not assignments to CR10 identities.
 
-After active assignment, connected-agent bounded code may use one CPU process,
+**Historical allowance, inactive for the current assignment:** connected-agent
+bounded code previously could use one CPU process,
 existing dependencies only, at most 100,000 visited candidates/nodes per
 preregistered question, and explicit depth, integer-bit-size, memory and runtime
 ceilings justified in owned files/run.md. Count all phases/cases and do not split
@@ -285,10 +328,24 @@ one. Preparation reviewers do not occupy the ten research reservations.
 
 ## Invocation text for an assigned researcher
 
+Historical fresh-reservation prompt; the ten current participants retain their
+existing identities and use the common resume text below. It grants no current
+code authority beyond local AGENTS.
+
 Use only after explicit launch and assignment of an unused reservation:
 
 > You are assigned [RESERVED ID] in FR01. Read docs/research/integer-admissibility/coordination/rounds/fr01/AGENTS.md, the direction, your board reservation and task-relevant prior-map rows. Claim only your assigned identity using the token/publication procedure. Pursue your initial question and useful in-scope continuations, publish/check/adapt at substantive milestones, preserve exact source and object revisions, and independently review new claims. Follow the bounded MCC checkpoint if assigned there. Return awaiting-resume only for a concrete stopping reason, with a durable next action. This invocation authorizes active connected theory work within the direction's resource limits; it does not authorize central runs, paid calls or additional worker dispatch.
 
 ## Resume text for a claimed participant
 
-> Resume your existing FR01 identity and retain its claim token. Read the local AGENTS.md, your latest owned checkpoint, the current board and relevant source/request changes since that checkpoint. Do not claim a fresh reservation or repeat unchanged onboarding/reviews. Acknowledge corrections, select the next useful in-scope discriminator and continue the milestone publication loop. Respect any parked MCC allocation. Return awaiting-resume with an exact next action only for a concrete stopping reason.
+> Resume your assigned identity in CR11 or FR01, read the local AGENTS.md,
+> current directive, board and latest relevant peer returns, then begin
+> substantive work immediately: audit consequential claims, attack the hardest
+> unresolved corners, and pursue promising refinements or generalizations
+> collaboratively; checkpoint findings and check peers frequently, continue
+> while useful work remains, and return with a durable substantive handoff
+> marked **awaiting-resume**, not merely “ready to work.”
+
+For FR01 retain your existing claim token, update only owned work/board cells,
+and follow the analytic/no-research-computation boundary. This resume supplies
+active work authority within that remit; setup publication itself starts no worker.

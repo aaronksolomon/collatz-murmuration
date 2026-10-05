@@ -2,21 +2,15 @@
 
 Read the [shared coordination contract](../../AGENTS.md),
 [direction](fr01-direct.md) and [single board](fr01-role-status.md).
-FR01 has launched; the direction's preparation wording is frozen history.
-Maintainer-authorized operational update, 2026-10-03: the last wave returned.
-The audit wave has returned. Current integrated mathematics and supported local
-pruning are in [FPLAN1/05](2026-10-03-fr01-FPLAN1-05-int.md) and its dedicated
-FR01 result object. The [wave-3 assignment](2026-10-03-fr01-FPLAN1-04-work.md)
-remains history, not a fresh invocation. Use the integration receipt's exact
-claim/status map for further review. Publication does not resume agents.
-Maintainer-authorized focused research setup, 2026-10-03:
-[FPLAN1/06 wave4/r0](2026-10-03-fr01-FPLAN1-06-work.md) is the current assignment
-for the same ten on one genuine-target closing bottleneck. It supersedes the
-wave-3 audit-only remit upon actual maintainer resumption. Analytic development
-of new mechanisms is in scope; researcher instances have not been invoked by
-setup publication. Existing identities, owned files and board-row rules apply.
-The fixed-row mission remains that of the frozen direction. No new search is
-authorized; pruned pending calculations are not current execution debts.
+The [current directive](fr01-direct.md#current-collaborative-task--2026-10-04)
+selects the genuine-target closing question for all ten established participants.
+[Integrated results/pruning](2026-10-03-fr01-FPLAN1-05-int.md),
+[focused assignment/prior map](2026-10-03-fr01-FPLAN1-06-work.md) and
+[autonomous collaboration guide](2026-10-04-fr01-FPLAN1-07-work.md) retain the
+scientific baseline. The maintainer authorized this bounded 2026-10-04 cleanup
+of local guidance and the previously frozen direction's operational wording.
+Scientific target, identity provenance and resource limits are unchanged.
+Publication starts no worker; an explicit resume begins substantive analytic work.
 
 ## Identity and ownership
 
@@ -56,16 +50,20 @@ mission. Direct maintainer instructions take precedence over these rules.
 
 Apply the shared sustained-invocation and milestone communication rules.
 Publish useful partials, read relevant board/peer deltas and acknowledge corrections
-at substantive boundaries, while staying working. First success, failure, task
-completion or a pending review is not a return gate. Take independent useful work
+at substantive boundaries, while staying working. An administrative startup
+receipt is not substantive progress. First success, failure, task completion or
+a pending review is not a return gate. Take independent useful work
 when a dependency is pending. No polling loop, elapsed-time quota or invented
-execution limit. The original bounded MCC allocation remains closed. Continue another useful
+execution limit. The original bounded MCC allocation remains closed. Continue
+another useful
 analytic discriminator or peer review on FPLAN1/06's single closing question;
 do not reopen the MCC campaign.
 
 Every actual return uses awaiting-resume with an owned checkpoint stating its
 concrete stopping reason, completed/unfinished status, exact next action and
-source/request cutoff. The owned checkpoint prevails over a stale board. A failed
+source/request cutoff, substantive claims/review status and dependencies.
+Return awaiting-resume with this handoff, not merely ready to work. The owned
+checkpoint prevails over a stale board. A failed
 board write does not prevent publication of an owned result.
 
 ## Scope and review
@@ -96,21 +94,29 @@ This operational amendment supersedes treating FPLAN1/06 Entry 3, historical
 board hints, or Entry 7's individual first-discriminator wording as separate
 first-task assignments. FPLAN1/06 wave4/r0 remains the scientific assignment;
 its genuine-target domain, all head/root/tail coverage and no-compute boundary
-are unchanged. Frozen direction and published assignment bytes are preserved.
+are unchanged. Historical direction versions and published assignment bytes
+are preserved; the current operational cleanup is explicitly maintainer-authorized.
 
-All ten initially derive or challenge the same missing implication: what joint
+All ten, including GECKO, immediately derive or challenge the current missing
+implication using latest relevant peer returns: what joint
 constraint on the long legal interior and labelled integer phases of the same
 canonical root makes the genuine zero-defect closing configuration unattainable?
-Publish useful attempts, then regroup around the strongest candidate and its
-current missing lemma. GECKO is mathematical lead as well as closing-object
-owner: develop the reduction, select promising models for team effort with
+Publish useful mathematical attempts, then ask what most helps the team now:
+ideas, refinement, adversary, synthesis/integration, generalization or independent
+audit. Name the missing contribution and concrete discriminator; late arrivals
+use current work instead of repeating resolved attempts. GECKO is mathematical
+team lead as well as closing-object owner: develop the reduction, select
+promising models for team effort with
 reasons, and request specific audits/adversaries or several distinct pushes on
 the next task. FPLAN1 is expected to run after wave completion, not concurrently
 with the team. GECKO and peers handle in-wave selection, regrouping, requests
 and review uptake; pin the live candidate in owned work and GECKO's own board
 row without waiting for a coordinator-maintained header. FPLAN1 later consolidates
-results, review status and next-wave recommendations. Neither role is a serial
-permission gate; functions emerge from results. No representation is mandated.
+results, review status and next-wave recommendations. Agents also select useful
+in-scope work, propose tasks, regroup and request
+reviews autonomously; lead suggestions are not a permission gate. Functions
+emerge from results. No representation is mandated, and no all-ten check-in
+barrier is required. Continue useful work if a lead or counterpart is absent.
 
 Exchange mathematical interfaces directly with CR11's OTTR10; FPLAN1 and LOP8
 handle post-wave coordination intake. No cross-round exchange or useful in-round

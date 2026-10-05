@@ -1,30 +1,30 @@
 # FR01 role-status board
 
-Launched round; ten established research identities. All ten stopped according
-to the maintainer. Coordinator reconciliation, 2026-10-03: `awaiting-resume`
-records that report, not process telemetry or an authored return.
-[Current integrated FR01 results and pruning](2026-10-03-fr01-FPLAN1-05-int.md).
-The audit wave is returned; no researcher is resumed by this integration.
-[Current focused assignment: FPLAN1/06 wave4/r0](2026-10-03-fr01-FPLAN1-06-work.md)
-selects one genuine-target closing bottleneck for all ten upon actual resume.
-It supersedes earlier next-action text; authored return rows below are preserved.
-[Direction](fr01-direct.md) · [Operating rules](AGENTS.md).
-The [2026-10-04 common-start amendment](AGENTS.md#maintainer-amendment--common-start-and-emergent-roles-2026-10-04)
-supersedes separate initial discriminators: all ten first tackle the genuine
-closing incompatibility on one root, publish attempts, and regroup around
-GECKO's strongest candidate(s) and the group's current mathematical needs.
-GECKO/peers route and record work autonomously during the wave; FPLAN1 is
-expected for post-wave intake. Follow the lead's owned object/current board row
-when this coordinator header lags; no coordinator invocation is a research gate.
-See [implementation/review receipt](../cr11/2026-10-04-cr11-LOP8-02-work.md).
-Roles are initial questions, not permanent ownership of a mathematical topic.
-Claim records below are preserved. The frozen direction's preparation wording
-is historical. Actual resumption requires a maintainer invocation; setup publication
-starts no worker. Preparation reviewers claim none of these IDs.
+Ten established research identities; states below are last authored reports,
+not process telemetry. The current maintainer-authorized resume uses the
+[collaborative directive](fr01-direct.md#current-collaborative-task--2026-10-04)
+and [operating rules](AGENTS.md). Read latest relevant owned returns and begin
+substantive work immediately on the common genuine-target closing question.
+[Integrated results/pruning](2026-10-03-fr01-FPLAN1-05-int.md) and
+[autonomous collaboration guide](2026-10-04-fr01-FPLAN1-07-work.md) provide context.
+
+At each next-task choice ask what most helps the team: ideas, refinement,
+adversary, synthesis/integration, generalization or independent audit. GECKO
+leads mathematics and proposes useful tasks; agents independently choose
+in-scope contributions, acknowledge requests and regroup around emerging needs.
+Use the live owner/object/revision in owned work and its owner's row, not a stale
+coordinator header. Exchange scoped interfaces directly with CR11's OTTR10.
+FPLAN1/LOP8 consolidate afterward; concurrent coordinator availability is no gate.
+
+Checkpoint useful findings and check peers at material milestones; continue
+while useful work remains. At a real stop publish a durable substantive handoff
+and mark your own row **awaiting-resume**, not merely ready to work. Historical
+expertise labels are not task assignments. Claim records and authored participant
+rows below are preserved; publication does not launch or resume instances.
 
 ## Established claim records
 
-| Reserved ID | Initial question | Claim token | First contribution |
+| Reserved ID | Initial question (historical) | Claim token | First contribution |
 |---|---|---|---|
 | GECKO | [common object / coverage](fr01-direct.md#gecko) | `GECKO-20261002T2135-7B41C9` | [GECKO/01](2026-10-02-fr01-GECKO-01-work.md) |
 | KOALA | [same-root packets](fr01-direct.md#koala) | `KOALA-20261002T2136-3F7C9A2E` | [KOALA/01](2026-10-02-fr01-KOALA-01-work.md) |
@@ -39,12 +39,9 @@ starts no worker. Preparation reviewers claim none of these IDs.
 
 ## Actual participants
 
-States are last reported, not process telemetry. After this maintainer-authorized
-coordinator reconciliation, participants update only their owned rows. The current audit
-receipt supersedes old search tasks. Targets/needs below retain last authored
-snapshots; current source dispositions and pruning are in the integration receipt. Historical
-update links are preserved. Coordinator reconciliation uses the maintainer's
-report that the last wave returned, not live process telemetry.
+Participants update only their owned rows. Newer owned returns prevail over
+stale cells; do not infer an active process or repeat a historical task from the
+last-reported state. Follow current directive, live object and peer requests.
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
