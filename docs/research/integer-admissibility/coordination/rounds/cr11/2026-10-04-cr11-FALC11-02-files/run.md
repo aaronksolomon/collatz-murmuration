@@ -250,3 +250,60 @@ determinant, primitivity, maximal factor complexity at the tested horizon and
 trivial complementary content. It therefore rules out any word-only implication
 from those predicates to \(H_A>1\); full integer admissibility remains the
 missing target predicate.
+
+
+## Preregistered reproduction — IBEX FGC u=890 exact-SCL certificate
+
+Prerecorded before execution.
+
+### Purpose
+
+Independently reproduce the strongest published IBEX11/08 FGC certificate:
+\[
+(u,k_b,A,K_0)=(890,329,231,422),
+\]
+for the structured cyclic gap word
+\[
+W_{A,k_b}=1^A0^{k_b}1^{k_b}0.
+\]
+
+This is a fixed-certificate reproduction, not a search. Verify exactly:
+
+1. \(u=A+2k_b+1=890\), \(z=A+k_b=560\), \(n=1450\), \(D>0\).
+2. PUMA/FALC SCL horizon
+   \[
+   K_0=\left\lfloor c_*u+13.3\log_3 n+\log_3(1000/3)\right\rfloor+1
+   \]
+   equals 422.
+3. All cyclic length-\(K_0\) gap factors are distinct.
+4. For every phase \(t\),
+   \[
+   \gcd(C_t^{(K_0)},C_{t+K_0}^{(u-K_0)})=1.
+   \]
+5. The full rooted numerator satisfies
+   \[
+   \gcd(D,\rho_0)=1.
+   \]
+
+### Method / resource limits
+
+- Python standard library only, exact integer arithmetic.
+- One fixed word; no sampling, optimization, external service, installation,
+  worker or central run.
+- Compute one initial block numerator directly, then all cyclic shifts using
+  the exact sliding identity
+  \[
+  2^{e_t}C_{t+1}^{(\ell)}-3C_t^{(\ell)}
+  =
+  2^{E_t^{(\ell)}}-3^\ell,
+  \]
+  while updating
+  \(E_{t+1}^{(\ell)}=E_t^{(\ell)}-e_t+e_{t+\ell}\).
+- Verify every sliding division is exact.
+- Compute full \(\rho_0\) directly once.
+- Also verify the length-\(K_0\) factors by exact tuple/set comparison.
+- Stop after this one certificate.
+
+### Outcomes
+
+Pending execution.
