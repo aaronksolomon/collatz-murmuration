@@ -432,3 +432,55 @@ Thus CIS2 already distinguishes the strongest reproduced FGC word control from
 an integer-admissible target, despite using only the two complete block-numerator
 spectra, their phase-orbit grouping and \(D\). It does not use the previously
 computed \(\rho_0\) in the predicate.
+
+
+## Preregistered verification — dihedral k=1 singular / k=2 simple fixture
+
+Prerecorded before execution.
+
+### Purpose
+
+Verify one fixed primitive positive-D exponent word showing that reflection
+symmetry can make the k=1 determinant-primary coefficient singular/consistent
+while a genuinely noncomplementary k=2 coefficient at the same primary factor
+is nonzero.
+
+This is a fixed-fixture strictness check, not a search.
+
+### Fixed input
+
+\[
+e=(2,3,5,5,3),\qquad u=5.
+\]
+
+Compute exactly:
+
+1. \(n=\sum e_t\), \(D=2^n-3^u\), and factor \(D\).
+2. \(\rho(e)\), primitivity, and whether \(e^{\rm rev}\) is a cyclic rotation.
+3. Verify a simple determinant primary \(p=23\) satisfies \(p\mid D\),
+   \(p^2\nmid D\), and \(p\mid\rho(e)\), while \(D\nmid\rho(e)\).
+4. For k=2 compute every block numerator
+   \[
+   C_t^{(2)}=3+2^{e_t}
+   \]
+   modulo \(p\), and verify none is zero.
+5. Compute prefix slopes
+   \[
+   a_0=1,\qquad a_{t+1}=3\,2^{-e_t}a_t\pmod p.
+   \]
+   Since \(\gcd(u,2)=1\), the k=2 shift has one orbit. Evaluate the
+   coefficient core
+   \[
+   S^{\rm core}_2
+   :=
+   \sum_{t=0}^{u-1}
+   a_t\,(C_t^{(2)})^{-1}\pmod p.
+   \]
+   The DCIL coefficient differs from this only by a nonzero p-unit, so
+   \(S^{\rm core}_2\ne0\) certifies \(S_2^{(p)}\ne0\).
+
+### Resource limits / environment
+
+Python standard library only, exact integer arithmetic, one fixed 5-term word,
+no sampling or search, no dependency installation, external service, worker or
+central run.
