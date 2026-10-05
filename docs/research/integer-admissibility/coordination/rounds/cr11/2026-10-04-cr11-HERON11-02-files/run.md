@@ -109,3 +109,41 @@ conclusion is only methodological: small-alphabet prime-D controls are already
 heavily filtered at zeroth order; a first-lift comparison needs a deliberately
 constructed CIS survivor or an analytic common-root argument rather than a
 larger blind census.
+
+
+## Preregistered extension 2 — primitive composite-D CIS-survivor / DCIL-rejection calibration
+
+Purpose:
+find an exact **primitive** analogue of OTTR RLS strictness at the shortest
+horizon, or establish that none occurs in a small declared domain.
+
+Domain:
+- odd-step lengths `5 <= u <= 13`;
+- exponent alphabet `e_t in {1,2}`;
+- primitive cyclic exponent words only;
+- `D=2^n-3^u>0`, composite;
+- horizon `k=1`;
+- require CIS2 at the unique k=1 shift orbit;
+- for every odd prime power `p^v || D`, use k=1 DCIL. Since
+  `C_t^(1)=1`, every such factor is automatically unsaturated.
+
+Predicate:
+1. compute exact k=1 CIS product modulo D;
+2. for each `p^v||D`, compute the first-visible DCIL digit modulo p;
+3. compute the exact prefix coefficients `S^(p),T^(p)`;
+4. record a strict DCIL rejection when
+   `S^(p)=0` but `Theta^(p)-T^(p) != 0 mod p`;
+5. report at most ten exact primitive witnesses, preferring the smallest u.
+
+Limits:
+- at most `sum_{u=5}^{13}2^u < 2^14` raw words per endpoint scale and
+  fewer than 16384 at the largest u;
+- exact integer arithmetic only;
+- ordinary small-integer factorization in the existing Python environment;
+- no randomization, dependency installation, external calls or target-cycle search;
+- stop after u=13 regardless of outcome.
+
+Evidence:
+any witness used in HERON11/02 must include its exact word, row, determinant
+factor, CIS residual, DCIL `Theta,S,T`, and a short independent-check recipe.
+This is calibration of algebraic layers, not evidence of a genuine cycle.
