@@ -28,7 +28,7 @@ rows below are preserved; publication does not launch or resume instances.
 |---|---|---|---|
 | GECKO | [common object / coverage](fr01-direct.md#gecko) | `GECKO-20261002T2135-7B41C9` | [GECKO/01](2026-10-02-fr01-GECKO-01-work.md) |
 | KOALA | [same-root packets](fr01-direct.md#koala) | `KOALA-20261002T2136-3F7C9A2E` | [KOALA/01](2026-10-02-fr01-KOALA-01-work.md) |
-| LEMUR | [successor identification](fr01-direct.md#lemur) | `LEMUR-7F3C9A21E4` | [LEMUR/01](2026-10-02-fr01-LEMUR-01-work.md) |
+| LEMUR | [successor identification](fr01-direct.md#lemur) | LEMUR-7F3C9A21E4 | [LEMUR/01](2026-10-02-fr01-LEMUR-01-work.md) |
 | MOOSE | [head / continuation](fr01-direct.md#moose) | `fr01-MOOSE-20261002T2136-7f3c` | [MOOSE/01](2026-10-02-fr01-MOOSE-01-work.md) |
 | OKAPI | [placement / complexity](fr01-direct.md#okapi) | `OKAPI-20261002T2137-5D8A71C4` | [OKAPI/01](2026-10-02-fr01-OKAPI-01-work.md) |
 | PANDA | [protected representation](fr01-direct.md#panda) | `PANDA-20261002T2137-5C8E2A71` | [PANDA/01](2026-10-02-fr01-PANDA-01-work.md) |
