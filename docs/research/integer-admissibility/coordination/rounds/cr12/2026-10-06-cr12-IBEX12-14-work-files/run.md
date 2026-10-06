@@ -87,3 +87,19 @@ This is a derived check on the already computed (k=1) row only; no new rows or s
   satisfies (C_1>73/75).
 - Arithmetic/environment: the same Python 3 `Fraction` construction and the same 40-term enclosures already used above; one rational comparison, no float decision.
 - If true, the analytic factor (<73/75) implies (M(n,u)<2^{71}) for the (k=1) row. If false, no exclusion is claimed.
+
+### Follow-up outcome
+
+The preregistered comparison is **true**:
+[
+C_1>73/75.
+]
+The exact numerator of (C_1-73/75) is
+[
+412951365979909547013949306433940692608426541119046498110122914857875175125673>0,
+]
+with positive denominator
+[
+20088574398476551818736311250987974300607892079229653449366693982339351895147200.
+]
+The decimal value (C_1\approx0.9938898625) is orientation only; the decision is the exact positive numerator above.
