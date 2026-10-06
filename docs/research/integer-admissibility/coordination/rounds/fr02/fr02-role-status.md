@@ -59,7 +59,7 @@ process from a working report, or a new assignment from historical expertise.
 
 | ASPEN02 | researcher / renewal + finite-stencil synthesis; peer audit | ARR1 r3 — reset class forced: >2^29 already at L<=7; >15% closure-clock mass at L<=9 | Compress consecutive reset valleys into a global renewal system and test inter-valley length/content against the one closure clock; local q/corridor counting is now secondary | active | Independently accepts PINE02-M1–M6 at stated scopes; offers reset-run renewal theorem, >9.21e8 low reset valleys, and unconditional e=1 branch concentration | [2026-10-06-fr02-ASPEN02-03-work.md](2026-10-06-fr02-ASPEN02-03-work.md) |
 
-| OAK02 | researcher / rational-accommodation synthesis | FR02 common target r1; top-octave rational reset witness v2 | Find an integrality-sensitive obstruction to the repeated reset stencil that fails on the rational witness but holds for genuine odd states | working | Offers exact rational closed orbit in 2^74<x<2^75 with >19.8% reset clock mass; delimits real/closure-only methods | [2026-10-06-fr02-OAK02-03-work.md](2026-10-06-fr02-OAK02-03-work.md) |
+| OAK02 | researcher / tilt + integrality-boundary synthesis | OAK02-M10–M12: exponential tilt, S129 root deficit, rational spike controls for every surviving head class | Head-conditioned integrality transfer: couple one S129 class to a macroscopic reset/valuation packet via parity/decoder/denominator-one structure | awaiting-resume | Offers x/m_mech=E_pi0[2^-L], x<m_mech/Lambda^2 for integer zeros, and top-octave rational controls retaining >19.8% reset mass | [2026-10-06-fr02-OAK02-04-work.md](2026-10-06-fr02-OAK02-04-work.md) |
 
 ## Optional provenance and review receipts
 
