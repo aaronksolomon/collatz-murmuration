@@ -1,0 +1,182 @@
+{
+  "actual_zero_or_GL_witness_supplied": false,
+  "bound_violations": [],
+  "candidate_visits": 6528,
+  "code_sha256": "b0ae2ad9264c578a29fa733638c93a161cffda606321accfe7fa2372ffdc5b32",
+  "elapsed_seconds": 0.00563,
+  "equal_factor_pairs": 79,
+  "inputs": {
+    "H": 256,
+    "rows": [
+      [
+        5,
+        3
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        17,
+        10
+      ]
+    ]
+  },
+  "integer_cases": 5504,
+  "pair_cases": 1022,
+  "rational_control": {
+    "D": 5077565,
+    "H_rat": 208,
+    "collision": {
+      "difference_over_2d": [
+        -32768,
+        5077565
+      ],
+      "i": 1,
+      "j": 6,
+      "physical_length": 10,
+      "states": [
+        [
+          825199189,
+          5077565
+        ],
+        [
+          791644757,
+          5077565
+        ]
+      ]
+    },
+    "k_rat": 6,
+    "localized_parity_matches": true,
+    "ordinary_integer": false,
+    "positive_bounded": true,
+    "rational_closure": true,
+    "rho": 548440271,
+    "root": [
+      548440271,
+      5077565
+    ],
+    "steps": 34,
+    "u": 17,
+    "z": 10
+  },
+  "rows": [
+    {
+      "best_nontrivial": {
+        "phase": 2,
+        "states": [
+          107,
+          161,
+          121,
+          91,
+          137,
+          103,
+          155
+        ],
+        "steps": 6,
+        "stop": "gap_mismatch"
+      },
+      "equal_factor_pairs": 10,
+      "k": 5,
+      "tested_steps": 11,
+      "u": 5,
+      "z": 3
+    },
+    {
+      "best_nontrivial": {
+        "phase": 5,
+        "states": [
+          107,
+          161,
+          121,
+          91,
+          137,
+          103,
+          155
+        ],
+        "steps": 6,
+        "stop": "gap_mismatch"
+      },
+      "equal_factor_pairs": 12,
+      "k": 5,
+      "tested_steps": 11,
+      "u": 8,
+      "z": 5
+    },
+    {
+      "best_nontrivial": {
+        "phase": 2,
+        "states": [
+          107,
+          161,
+          121,
+          91,
+          137,
+          103,
+          155
+        ],
+        "steps": 6,
+        "stop": "gap_mismatch"
+      },
+      "equal_factor_pairs": 22,
+      "k": 5,
+      "tested_steps": 11,
+      "u": 13,
+      "z": 8
+    },
+    {
+      "best_nontrivial": {
+        "phase": 4,
+        "states": [
+          107,
+          161,
+          121,
+          91,
+          137,
+          103,
+          155
+        ],
+        "steps": 6,
+        "stop": "gap_mismatch"
+      },
+      "equal_factor_pairs": 35,
+      "k": 6,
+      "tested_steps": 13,
+      "u": 17,
+      "z": 10
+    }
+  ],
+  "status": "passed",
+  "unbounded_integer_control": {
+    "N": 17,
+    "bounded_by_256": false,
+    "entrance_residue": 141179,
+    "k": 5,
+    "modulus": 262144,
+    "ordinary_integer": true,
+    "phase": 0,
+    "prescribed_gaps": true,
+    "states": [
+      403323,
+      604985,
+      453739,
+      680609,
+      510457,
+      382843,
+      574265,
+      430699,
+      646049,
+      484537,
+      363403,
+      545105
+    ],
+    "steps": 11,
+    "terminal_above_2": true,
+    "u": 5,
+    "z": 3
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "status": "complete",
+  "python": "3.13.5",
+  "source_sha256": "1267849a95fbf9c7580db6cac4a300cd415d9bb83cc5a1e115f0841d9b0b87ec",
+  "shared_revision": "CR02-R0",
+  "counts": {
+    "rows": 8,
+    "profiles": 367,
+    "anchored_profiles": 4152,
+    "one_height_minima": 11731,
+    "envelope_containment": 11582,
+    "saturated_arcs": 8760,
+    "all_rise_records": 367,
+    "nonreconstructed_records": 1,
+    "successor_cases": 7168,
+    "interval_equivalences": 200704
+  },
+  "rows": [
+    {
+      "n": 5,
+      "u": 3,
+      "profiles": 2
+    },
+    {
+      "n": 7,
+      "u": 4,
+      "profiles": 5
+    },
+    {
+      "n": 8,
+      "u": 5,
+      "profiles": 7
+    },
+    {
+      "n": 9,
+      "u": 5,
+      "profiles": 14
+    },
+    {
+      "n": 11,
+      "u": 6,
+      "profiles": 42
+    },
+    {
+      "n": 12,
+      "u": 7,
+      "profiles": 66
+    },
+    {
+      "n": 13,
+      "u": 7,
+      "profiles": 132
+    },
+    {
+      "n": 13,
+      "u": 8,
+      "profiles": 99
+    }
+  ],
+  "elapsed_seconds": 0.089068,
+  "fixtures": {
+    "n": 21,
+    "u": 13,
+    "profiles": [
+      [
+        0,
+        0,
+        1,
+        1,
+        2,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        2,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "rises": [
+      3,
+      3,
+      4
+    ],
+    "histogram": [
+      7,
+      5,
+      1
+    ],
+    "anchors": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      8,
+      9,
+      12
+    ],
+    "full_R0_integer_witness": false
+  },
+  "discrepancies": 0,
+  "scope": "Analytic lemma self-checks; no zero search or full-R0 strictness certificate."
+}

@@ -1,0 +1,15 @@
+{
+  "extended_types": 95,
+  "extension_checks": 1698,
+  "full_fibers_tested": 0,
+  "input_roots": 64,
+  "input_sha256": "0a8bda5921f5c74b1b16b312a94a6940f6c7a52dabc927878a1dae664a1d9ab4",
+  "max_total_run_length": 10,
+  "neighbor_states_assigned": 0,
+  "status": "complete",
+  "statuses": {
+    "local_survivor": 28,
+    "newly_rejected": 6,
+    "prior_rejected": 30
+  }
+}

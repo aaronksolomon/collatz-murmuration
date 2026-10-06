@@ -1,0 +1,255 @@
+{
+  "schema": "CR08-LYNX8-R0-certificate-v1",
+  "source_prereg_commit": "bbc1f0e868af394a8eaf49cd494f4ce15145625a",
+  "checker_sha256": "f9e10ef83e0a7c0404b65424f627d2571fe0a498a14ab3852873d671d3944e34",
+  "row": {
+    "u": 5,
+    "z": 3,
+    "n": 8,
+    "D": 13,
+    "L": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "g": [
+      0,
+      0,
+      0,
+      1,
+      2
+    ],
+    "M": 1,
+    "m_mech": "319/13",
+    "Lambda": "256/243"
+  },
+  "omitted_outward": [
+    "exact closing identity / D-divisibility",
+    "raw B_V or B_R1 repayment integrality"
+  ],
+  "entrance_domain": "odd integers 1 <= x < 319/13",
+  "candidates": [
+    {
+      "x": 1,
+      "pass": false,
+      "fail": [
+        "R20/O1 low-low",
+        "R25 total 3<5",
+        "R32 Hmax=-2",
+        "P5"
+      ]
+    },
+    {
+      "x": 3,
+      "pass": false,
+      "fail": [
+        "R25 total 4<5",
+        "R32 Hmax=-1"
+      ]
+    },
+    {
+      "x": 5,
+      "pass": true
+    }
+  ],
+  "witness": {
+    "x": 5,
+    "Y": "1280/243",
+    "B": "5120/243",
+    "R20_O1": [
+      [
+        0,
+        1,
+        0,
+        2,
+        2,
+        5,
+        2,
+        2,
+        4
+      ],
+      [
+        0,
+        2,
+        0,
+        5,
+        1,
+        6,
+        2,
+        1,
+        5
+      ],
+      [
+        0,
+        3,
+        0,
+        9,
+        1,
+        11,
+        2,
+        1,
+        9
+      ],
+      [
+        0,
+        4,
+        0,
+        30,
+        1,
+        20,
+        2,
+        1,
+        20
+      ],
+      [
+        1,
+        1,
+        5,
+        3,
+        4,
+        9,
+        4,
+        4,
+        9
+      ],
+      [
+        1,
+        2,
+        5,
+        10,
+        2,
+        10,
+        3,
+        2,
+        10
+      ],
+      [
+        1,
+        3,
+        5,
+        20,
+        1,
+        11,
+        3,
+        1,
+        11
+      ],
+      [
+        1,
+        4,
+        5,
+        69,
+        1,
+        20,
+        3,
+        1,
+        20
+      ]
+    ],
+    "R20_nontrivial_deficit": {
+      "lhs": "254/13",
+      "rhs": "81/104"
+    },
+    "R25": {
+      "total": 6,
+      "required": 5,
+      "g1": [
+        1,
+        0,
+        3,
+        3
+      ],
+      "g2": [
+        1,
+        1,
+        3,
+        3
+      ]
+    },
+    "R28": {
+      "p1": [
+        4,
+        3,
+        0,
+        2,
+        5,
+        "243/1024"
+      ],
+      "p2": [
+        4,
+        2,
+        0,
+        2,
+        5,
+        "243/1024"
+      ],
+      "p3": [
+        2,
+        3,
+        0,
+        3,
+        4,
+        "729/1024"
+      ],
+      "p4": [
+        4,
+        3,
+        0,
+        2,
+        5,
+        "243/1024"
+      ]
+    },
+    "R29": {
+      "factor_counts": [
+        3,
+        4,
+        5,
+        5
+      ],
+      "fires_at_k": 4
+    },
+    "R32": {
+      "Q": [
+        2,
+        2,
+        2
+      ],
+      "P": [
+        1,
+        0,
+        0
+      ],
+      "W": [
+        2,
+        2,
+        2
+      ],
+      "Ccrt": 6,
+      "Csur": 1,
+      "Cdual": 6,
+      "Hmax": 0,
+      "best": 6,
+      "required": 5
+    },
+    "R33": {
+      "Nplus": 3,
+      "Y": "1280/243",
+      "kY": 2,
+      "rhs": 12,
+      "u": 5
+    },
+    "P5": {
+      "tight": "k=1, incoming=(0), outgoing=0, multiplicity=2, cap=2"
+    },
+    "R26": {
+      "Ks": 2,
+      "lhs": 8,
+      "lower_rhs": "4*Lambda*x=5120/243 > 8"
+    }
+  },
+  "verdict": "nonempty same-full-extension outer baseline; no forcing demand; E3 unlaunched"
+}

@@ -1,0 +1,1586 @@
+[
+  {
+    "input_id": "SP15-CC-02-29",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "XRS-R44b. Adaptive Homomorphic Phase At Prime Determinant",
+    "original": "**Discussion.** The result closes only static quotient congruences and\nadaptive homomorphic phase queries. Nonlinear, legality-dependent,\ntarget-specialized observations remain outside its method class.\n",
+    "replacement": "**Scope.** The model permits static quotient congruences and adaptive homomorphic queries only.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-CC-02-28",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "Proof",
+    "original": "**Discussion.** The theorem is full-$D$ and distinguished-target specific;\nit uses neither a proper determinant factor nor an average over target\ntranslates. It excludes sparse ordinary boundaries only inside the ambient\nminimal layer and does not transport an arbitrary zero ideal into that\nlayer.\n\n",
+    "replacement": "**Scope.** The exclusion requires an ideal in the ambient minimal layer; no reduction of arbitrary zeros to that layer is asserted.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-CC-02-27",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "Ramified Witness",
+    "original": "**Discussion.** The witnesses do not disprove\n$D\\nmid G_{\\cap}^{\\mathrm{Ap}}(L)$ globally: each fills only one prime\ncomponent of its row modulus. They do prove that no prime-by-prime legal\nnoncontamination theorem can establish that global target.\n",
+    "replacement": "**Scope.** Each witness fills one row-prime component; full-$D$ divisibility is not asserted.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-CC-02-26",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "Rootwise Form",
+    "original": "**Discussion.** Exact root-label recovery gives\n$\\mathbb Z[Y]/(F_2,F_3,A)$ and hence only the original endpoint factor\n$H_{\\mathrm{diag}}^{\\mathrm{Ap}}$. Any additional power of the scalar\ntwo-resultant method lies entirely in $H_{\\mathrm{off}}^{\\mathrm{Ap}}$.\n",
+    "replacement": "**Scope.** Exact root-label recovery gives $\\mathbb Z[Y]/(F_2,F_3,A)$ and only $H_{\\mathrm{diag}}^{\\mathrm{Ap}}$; the scalar excess lies in $H_{\\mathrm{off}}^{\\mathrm{Ap}}$.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-CC-02-25",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "TB-R5. Full-Ap\u00e9ry Complementary-Resultant Gate",
+    "original": "**Discussion.** This is a full-Ap\u00e9ry extension of the existing complementary\ntwo-Knight resultant program in RBN/CRF/PLC. It does not prove\n$D\\nmid G_{\\cap}^{\\mathrm{Ap}}(L)$ for nonadmissible legal $L$. A prime can\ndivide the two resultants through different algebraic roots, so the gcd does\nnot isolate the distinguished common modular root. The strict inequality\n$G_{\\cap}^{\\mathrm{Ap}}(L)<D$ is sufficient but stronger than the required\nnondivisibility. `TB-R6` gives the exact diagonal/off-diagonal decomposition,\nand `TB-R7` proves that its local off-diagonal part can fill an entire\nrow-prime component on legal profiles.\n",
+    "replacement": "**Scope.** $G_{\\cap}^{\\mathrm{Ap}}<D$ is sufficient for $D\\nmid G_{\\cap}^{\\mathrm{Ap}}$; primes may enter the two resultants through different roots.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-CC-02-24",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "Proof",
+    "original": "**Discussion.** Coefficient alphabet, endpoint normalization, and ordinary\none-interval flat-core syntax do not exclude the arithmetic kernel. The\nresult supplies no legal kernel; it isolates semimodule predecessor closure\nas an essential condition.\n",
+    "replacement": "**Scope.** The arithmetic kernel witness is not a legal semimodule kernel.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-CC-02-23",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "Proof",
+    "original": "**Discussion.** This disproves the all-legal strict bound only for the\ndeclared canonical determinant/resultant norm. A separately proved reduction\nto a smaller cycle-facing subclass could still admit a restricted norm bound.\n",
+    "replacement": "**Scope.** The counterexample concerns the declared canonical determinant/resultant norm, not every restricted cycle-facing subclass.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-CC-02-22",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "TB-R2. Connected-Poset Irreducibility",
+    "original": "**Discussion.** The theorem forbids a whole-language product factorization\ncoming from independent legal poset components before arithmetic\nspecialization. It does not forbid factorization, cancellation, a determinant,\nor a representation decomposition after the row-specific substitution in\n`TB-R1`.\n",
+    "replacement": "**Scope.** Irreducibility is before arithmetic specialization; no post-specialization factorization prohibition is asserted.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-CC-02-21",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "TB-R1. Exact Order-Ideal Specialization Of The Legal Flat-Core Language",
+    "original": "**Discussion.** $\\mathcal E^{\\mathrm{flat}}_{u,z}$ is theorem-local. The\ncanonical $\\mathcal P_{u,z}$ uses the mask-obstruction coordinate; their\nidentity coefficients agree by the established zero-fiber equivalence, but\nno termwise equality of the two group-algebra elements is asserted.\n",
+    "replacement": "**Scope.** $[\\mathbf Z^0]\\mathcal E^{\\mathrm{flat}}=[\\mathbf Z^0]\\mathcal P$; termwise equality is not asserted.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-CC-02-20",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "TFT-R22. Cycle-Facing Subcritical-Width Separation",
+    "original": "**Discussion.** This is a paradigm boundary, not a cycle exclusion. Small\n$W<D$ rows remain exact discovery and calibration domains, but direct\ncycle-facing transport must retain all lifts $t+D\\mathbb Z$ and the actual\ncycle restrictions. Increasing the binary-game depth cannot cross this\nwidth transition.\n",
+    "replacement": "**Scope.** The cycle-facing conclusion retains all lifts $t+D\\mathbb Z$; increasing binary-game depth does not change the width hypothesis.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-CC-02-19",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "TFT-R21. Wrapped Cut-Index Game And Two-Sided Certificates",
+    "original": "**Discussion.** When $W_{u,z}<D$ and $0\\le t\\le W_{u,z}$, the gap index has\nonly the two values $-1,0$. One term in (TFT-R21.6) vanishes on each side of\nthe cut, recovering `TFT-R15`--`TFT-R16`. For $W_{u,z}>D$, the exact game is\ninstead a multi-cut problem. For a missing target, the two-sided bound\ncontrols every fixed pivot; it does not build a compatible global tree or\nprevent moving-pivot survival.\n",
+    "replacement": "**Scope.** $W_{u,z}<D$ and $0\\le t\\le W_{u,z}$ reduce the gap index to $\\{-1,0\\}$. For $W_{u,z}>D$, retain all target lifts.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-CC-02-18",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "TFT-R20. Low-Star Competing-Pivot Theorem",
+    "original": "**Discussion.** `TFT-R19` has $k=8$, low atoms\n$\\{1,2,5,6,7\\}$, and private counts one at $1,2$ and zero at $5,6,7$.\nHence `TFT-R20` recovers $d_t=9$ and shows that every complete rejecting\ntree on its target gap has at least four distinct reconstructive low leaves.\nThe extra adaptive level is caused by competing maximal-low pivots, not by a\nlarge state graph.\n",
+    "replacement": "**Scope.** For TFT-R19, $k=8$, the low atoms are $\\{1,2,5,6,7\\}$, and their private counts are $(1,1,0,0,0)$. Thus $d_t=9$ and every complete rejecting tree has at least four distinct reconstructive low leaves.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-CC-02-17",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "TFT-R19. Bottom-Singleton Spectrum And Exact Gap Closure",
+    "original": "**Discussion.** This is an exact zero-fiber and $4{,}991$-target phase-family\nexclusion on one algebraic calibration row. On that gap it also sharply\nseparates local certificates, disjoint proper mass-miss interval partitions,\nand proper mass-interval cell-query trees. It does not constrain other\nobservations or cycle-conditioned policies. The row is independently outside\nthe surviving cycle domain by `AOP-R1`, and the proof cannot by itself reach\nzero phases lying above $5m_{\\min}/3$.\n",
+    "replacement": "**Scope.** The row-specific closure is at $(n,u)=(22,13)$, outside the retained cycle domain. Other observation models and phases above $5m_{\\min}/3$ are not covered.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-CC-02-16",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "TFT-R18. Frobenius-Staircase Reconstruction Bound",
+    "original": "**Discussion.** The exponential memoized state count of an exact game\nsolver is not a query-depth lower bound. The depth is at most linear in the\nrow length, although a proper $q\\ge2$ tree may not exist at any depth.\n",
+    "replacement": "**Scope.** An exponential number of memoized states is not a query-depth lower bound.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-CC-02-15",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "TFT-R17. Relevant Boolean-Face Evasiveness",
+    "original": "**Discussion.** A relevant Boolean face is a state-DAG-free adaptive lower\nbound. It proves $q=1$ query depth, not retained population $q\\ge2$ in the\nambient lattice. The example proves that local certificates and even a\nproper exact partition do not settle laminarizability.\n",
+    "replacement": "**Scope.** The Boolean-face bound is for $q=1$ query depth, not ambient retained population $q\\ge2$.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-CC-02-14",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "TFT-R16. Local-Cover, Partition, And Laminar-Tree Hierarchy",
+    "original": "**Discussion.** Full incident-edge coverage settles only\n$\\mathfrak C_{t,2}<\\infty$. It does not construct a disjoint interval\npartition, and a partition need not be compatible with a hierarchical query\ntree. These are two independent global obstructions, not implementation\ndetails of the recurrence.\n",
+    "replacement": "**Scope.** Local cover, disjoint interval partition and laminar query tree are distinct requirements.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-CC-02-13",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "TFT-R15. Threshold-Decision Normal Form And Phase-Gap Quotient",
+    "original": "**Discussion.** The mass-interval game with adaptive cell-membership queries\nsees the Dedekind cut of the target in the attained mass spectrum. It cannot\ndistinguish zero from any other root-allowed missing phase in the same mass\ngap, even with unbounded depth or reconstruction. It may still exclude that\nentire gap.\n",
+    "replacement": "**Scope.** Equal target-gap games may reject the entire common gap.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-CC-02-12",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "TFT-R14. Root-Zero Flag As Ambient Quotient Nonexistence",
+    "original": "**Discussion.** The root-zero flag is exactly an Archimedean rounding test\nfor existence of an ambient quotient rung. It does not test whether the\ncandidate is an actual cycle state or whether its complementary mass is\nattained by a legal upper filter.\n",
+    "replacement": "**Scope.** Ambient quotient existence does not assert attainment by a legal upper filter.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-CC-02-11",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "TFT-R13. Fixed-Pivot Boundary Criterion",
+    "original": "**Discussion.** The criterion tests the strongest one-object compression of\nan adversary DAG: a single legal ideal supplies every response. Failure does\nnot refute `TFT-R12` survival; it proves that any surviving strategy at that\ndepth must change its effective pivot with the query history.\n",
+    "replacement": "**Scope.** Failure of a fixed pivot does not exclude a surviving adversary whose pivot depends on query history.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-CC-02-10",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "TFT-R12. Two-Slack Separator And Exact Adversary Recurrence",
+    "original": "**Discussion.** Equation (TFT-R12.4) is the statewise form of the one-cell\ngap mechanism; at the root it recovers `TFT-R7`. Equation (TFT-R12.5)\nseparates a genuine target-specific depth lower bound from failure caused by\nenumerating all target families. It remains an exact finite-state recurrence,\nnot an asymptotic depth bound.\n",
+    "replacement": "",
+    "disposition": "omit narrative or repetition"
+  },
+  {
+    "input_id": "SP15-CC-02-9",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "TFT-R11. Complemented Deficit-Game Conjugacy",
+    "original": "**Discussion.** This result validates terminal-deficit reach as an exact\nbounded-depth complexity statistic. It does not supply a growth law for that\nreach; proving such a law requires controlling how adaptive queries split\nthe weighted upper-filter lattice.\n",
+    "replacement": "",
+    "disposition": "omit narrative or repetition"
+  },
+  {
+    "input_id": "SP15-CC-02-8",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "TFT-R10. Root Hole--Upper-Filter Duality",
+    "original": "**Discussion.** The duality turns residual endpoint exclusion into an exact\nupper-filter subset-sum avoidance problem. It does not make that problem\neasier: zero is distinguished only through the prescribed absolute value\n$r_D(0)$, and the theorem supplies neither a bounded-depth certificate nor a\nreason that this value should differ structurally from another missing mass.\n",
+    "replacement": "",
+    "disposition": "omit narrative or repetition"
+  },
+  {
+    "input_id": "SP15-CC-02-7",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "TFT-R9. Bounded-Depth Family Recurrence",
+    "original": "**Discussion.** This is the family-valued dual of the exact maximin game.\nIt measures how complete target families become decidable as query depth\nincreases while the retained-fiber floor $q$ prevents reconstruction. A\nlarge residual hole set together with a small $\\mathcal C_q^{(h)}$ is an\nexact bounded-depth method limitation, not a proof-runtime lower bound.\n",
+    "replacement": "**Scope.** The recurrence bounds query depth within the declared model, not proof runtime.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-CC-02-6",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "TFT-R7. Single-Cell Incomparability Gap",
+    "original": "**Discussion.** This is an absolute-phase legal separator strictly between\nthe root hull and full endpoint reconstruction. Its success is controlled by\none cell's mass dominance over every incomparable cell. Its failure preserves\nan exact adversarial overlap inequality for every cell rather than merely a\nnegative search outcome.\n",
+    "replacement": "",
+    "disposition": "omit narrative or repetition"
+  },
+  {
+    "input_id": "SP15-CC-02-5",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "TFT-R6. Root-Excluded Target Family",
+    "original": "**Discussion.** The family is an explicit modular arithmetic progression in\nendpoint coordinates and an ordinary terminal interval in absolute-mass\nphase. It is generally a proper subset of the missing endpoint targets:\nphases inside $[0,W_{u,z}]$ may still fail to be legal ideal masses. If zero\nbelongs to the family, the row has a depth-zero analytic zero exclusion, but\nthe family cardinality and its nonzero members prevent that fact alone from\nestablishing zero-specificity.\n",
+    "replacement": "**Scope.** The root-excluded targets may be a proper subset of all missing endpoint targets.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-CC-02-4",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "TFT-R5. Incident-Edge Properness Criterion",
+    "original": "**Discussion.** Full rejecting-edge coverage is necessary for a proper\ndecision-tree partition but is not sufficient: the selected edge\nneighborhoods may overlap incompatibly. Failure is therefore a conclusive\nreconstruction boundary for this certificate class, while success routes to\nthe maximin recurrence rather than proving a proper tree exists.\n",
+    "replacement": "**Scope.** Incident-edge coverage is necessary, not sufficient, for a proper query tree.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-CC-02-3",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "TFT-R4. Exact Decision--Reconstruction Game",
+    "original": "**Discussion.** This recurrence is exact but does not assert that the state\nspace is small. A lower bound is certified by an explicit controller policy;\nan upper bound requires an adversarial reply for every available query at\nevery surviving state. Thus state-space explosion is itself a predeclared\noutcome rather than evidence for either target exclusion or reconstruction.\n",
+    "replacement": "",
+    "disposition": "omit narrative or repetition"
+  },
+  {
+    "input_id": "SP15-CC-02-2",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "TFT-R3. Reconstruction Completion Boundary",
+    "original": "**Discussion.** Equation (TFT-R3.1) is an exact warning: success obtained\nonly after singleton leaves is exhaustive occupancy in decision-tree form.\nThe open problem for this certificate class is the existence and complexity\nof a complete cover by intervals satisfying (TFT-R3.2), together with the\nfull distribution of $|\\mathcal B_\\tau|$ and\n$|E_D(\\mathcal B_\\tau)|$ at its leaves.\n",
+    "replacement": "",
+    "disposition": "omit narrative or repetition"
+  },
+  {
+    "input_id": "SP15-CC-02-1",
+    "source": "certificate-closure/state-packets/drafts/SP15-CC-02.md",
+    "source_sha256": "0cccde9c09127fdb4188902e37bc7b1947a3f36c428e9d74c7e32ab46ade847f",
+    "heading": "TFT-R2. Absolute-Phase Mass-Interval Certificate",
+    "original": "**Discussion.** The certificate uses the absolute empty-ideal anchor through\nthe term $a-1$ and is not translation-blind. It consults neither endpoint\noccupancy nor an exact endpoint image. At any fixed transcript it treats zero\nas one target phase among $D$ affine phases; possible zero selectivity can\ntherefore arise only from target-dependent legal refinement, an additional\ncycle restriction, or a new certificate, not from the one-state capacity in\n(TFT-R2.4).\n",
+    "replacement": "**Scope.** The certificate uses the absolute anchor $a-1$; (TFT-R2.4) alone is target-covariant.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-DC-02-3",
+    "source": "descent-completion/state-packets/drafts/SP15-DC-02.md",
+    "source_sha256": "6fb899f73527a26b57ad91bf1939bcac0f82b1d4637c1faffaa02a961292e57e",
+    "heading": "GES-R6a. Carry-Overshoot Residue Permutation",
+    "original": "**Discussion.** A small Archimedean defect $e$ alone gives no upper bound on\nthe least residue in (GES-R6a.1), because the conversion is a unit\npermutation. This does not assert that legally arising defects realize every\nresidue; any concentration theorem must use additional structure of that\nlegal subset.\n",
+    "replacement": "**Scope.** The unit permutation acts on all residues; surjectivity of the legally attained defect subset is not asserted.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-DC-02-2",
+    "source": "descent-completion/state-packets/drafts/SP15-DC-02.md",
+    "source_sha256": "6fb899f73527a26b57ad91bf1939bcac0f82b1d4637c1faffaa02a961292e57e",
+    "heading": "OAC-R23. Exact Two-Run Resultant Frontier",
+    "original": "**Discussion.** The non-firing side of the frontier consists of ambient\nminimal-layer ideals, not proved zeros. It is a sharp method-capacity\nboundary for `TB-R8`, not evidence that such zero ideals exist.\n",
+    "replacement": "**Scope.** The non-firing ideals are ambient legal ideals; membership in $\\mathcal Z_{u,z}$ is not asserted.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-DC-02-1",
+    "source": "descent-completion/state-packets/drafts/SP15-DC-02.md",
+    "source_sha256": "6fb899f73527a26b57ad91bf1939bcac0f82b1d4637c1faffaa02a961292e57e",
+    "heading": "OAC-R19. Coprime Quotient--Filter Spectrum And Bottom-Mass Exclusion",
+    "original": "**Discussion.** The complement identity is target-covariant. Its\nzero-specific content enters only through the actual-state restrictions and\nthe cycle-facing bottom-count floor. The theorem does not prove `MCC` or\nexclude rows outside its displayed inequalities.\n",
+    "replacement": "**Scope.** Cycle-specific conclusions require the stated actual-state and bottom-count hypotheses.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-DX-02-25",
+    "source": "direct-exclusion/state-packets/drafts/SP15-DX-02.md",
+    "source_sha256": "aaab62f5f706767edb7072ba66c989bcfd128be7c89c85c0b1a12b3d8292c954",
+    "heading": "GC-R6 \u2014 Singleton occupancy and fractional pair mixing",
+    "original": "**Discussion.** The valid discrete cut $b_{t+1}=0$ at a non-head is specific\nto total occupancy one. It is false for general multi-site support.\nThis is a limit of this histogram/adjacency convex relaxation, not of\nall linear methods or all zero-exclusion routes. The singleton family may\nalready be excluded by other zero-necessary conditions; this is not evidence\nof a zero or of the same gap on high-complexity survivors.\n",
+    "replacement": "**Scope.** The non-head cut $b_{t+1}=0$ requires $\\sum_t b_t=1$; it is false for general multi-site support. No high-complexity or zero-fiber gap is asserted.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-DX-02-24",
+    "source": "direct-exclusion/state-packets/drafts/SP15-DX-02.md",
+    "source_sha256": "aaab62f5f706767edb7072ba66c989bcfd128be7c89c85c0b1a12b3d8292c954",
+    "heading": "GC-R5 \u2014 Legal anchor envelopes and exact nested assignment",
+    "original": "**Discussion.** Caps retain anchor-to-position upper consequences, not\nall pairwise legal inequalities. Lower consequences of future anchors and\nzero-bit restrictions in an observed cylinder may strengthen this relaxation.\nThe maximizing assignment need not be legal. GC-R4's dimension/vertex\nformula describes the uncapped relaxation, not this restricted set.\n",
+    "replacement": "**Scope.** Anchor caps are not all pairwise legality conditions. GC-R4\u2019s dimension/vertex formula applies to the uncapped relaxation.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-DX-02-23",
+    "source": "direct-exclusion/state-packets/drafts/SP15-DX-02.md",
+    "source_sha256": "aaab62f5f706767edb7072ba66c989bcfd128be7c89c85c0b1a12b3d8292c954",
+    "heading": "GC-R4 \u2014 Exact boundary of the linear histogram relaxation",
+    "original": "**Discussion.** This characterizes all linear inequalities valid for the\nanchored permutation relaxation, not for the smaller legal class.\nFull normalized states recover $y_t=2^{-L_t}$ through (GC-R4.1), hence $L$.\nNeither convex-hull membership nor a large relaxed vertex count proves an\ninteger zero, a legal completion count, or computational intractability.\n",
+    "replacement": "**Scope.** The inequalities characterize the anchored permutation hull, not the legal hull. Full normalized states recover $y_t=2^{-L_t}$ and hence $L$.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-DX-02-22",
+    "source": "direct-exclusion/state-packets/drafts/SP15-DX-02.md",
+    "source_sha256": "aaab62f5f706767edb7072ba66c989bcfd128be7c89c85c0b1a12b3d8292c954",
+    "heading": "GC-R3 \u2014 Conditioned joint response and integer packing",
+    "original": "**Discussion.** This is one common-placement relaxation, not a legal-placement\nsolver. Anchor data and cylinder observations may together reconstruct $L$.\nThe sum test and the marginal Hall test are separate necessary conditions;\nneither is asserted to dominate the other.\n",
+    "replacement": "**Scope.** The common-placement relaxation need not be legal; the sum and marginal Hall conditions are separate necessary conditions.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-DX-02-21",
+    "source": "direct-exclusion/state-packets/drafts/SP15-DX-02.md",
+    "source_sha256": "aaab62f5f706767edb7072ba66c989bcfd128be7c89c85c0b1a12b3d8292c954",
+    "heading": "GC-R2 \u2014 Kernel dispersion and dyadic occupancy",
+    "original": "**Discussion.** On nearest-upper rows $n=\\lceil u\\log_2 3\\rceil$, the\nunrounded ceiling is within a factor $<4$ of the rational state; as\n$\\Lambda_{n,u}\\to1$, the factor bound tends to $2$. This is neither an\ninteger-realization theorem nor a row-exclusion or complexity lower bound.\n",
+    "replacement": "**Scope.** $n=\\lceil u\\log_2 3\\rceil\\Longrightarrow2\\Lambda_{n,u}<4$; as $\\Lambda_{n,u}\\to1$, the factor bound tends to $2$.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-DX-02-20",
+    "source": "direct-exclusion/state-packets/drafts/SP15-DX-02.md",
+    "source_sha256": "aaab62f5f706767edb7072ba66c989bcfd128be7c89c85c0b1a12b3d8292c954",
+    "heading": "GC-R1 \u2014 Rearrangement ceiling from the height histogram",
+    "original": "**Discussion.** The maximizing permutations may be nonlegal and differ\nbetween phases. The ceiling is a relaxation. Applying it at all phases of\na fully specified bridge makes no claim of transcript nonreconstruction.\n",
+    "replacement": "**Scope.** The maximizing permutations need not be legal or coincide across phases.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-DX-02-19",
+    "source": "direct-exclusion/state-packets/drafts/SP15-DX-02.md",
+    "source_sha256": "aaab62f5f706767edb7072ba66c989bcfd128be7c89c85c0b1a12b3d8292c954",
+    "heading": "DX-R16 \u2014 Dense coverage and no primitive congruence cylinder",
+    "original": "**Discussion.** No nonempty fixed ternary unit cylinder, nor a compatible\nfixed binary/ternary cylinder with a legal binary prefix, consists entirely\nof universal-ancestry-primitive positive integers without an upper window.\nThe witnesses may lie outside a pinned finite window. Empty interior does\nnot imply zero Haar measure: it is compatible with DX-R13's positive-measure\nresidual when its upper bound is below $2/3$. No integer-density, zero-fiber,\nor unrestricted analytic-description impossibility follows.\n",
+    "replacement": "**Scope.** $\\operatorname{int}(\\mathscr R_\\infty)=\\varnothing$ does not assert zero Haar measure. The cylinder witnesses need not lie in a prescribed finite window.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-DX-02-18",
+    "source": "direct-exclusion/state-packets/drafts/SP15-DX-02.md",
+    "source_sha256": "aaab62f5f706767edb7072ba66c989bcfd128be7c89c85c0b1a12b3d8292c954",
+    "heading": "DX-R15 \u2014 Finite source exhaustion and the integer residual",
+    "original": "**Discussion.** This is a finite integer certificate connector, not a\nuniform stopping-time bound or an efficient source-bank construction.\nThe return-to-window indicator is essential to the middle bound. Neither\nan uncontrolled stopping-time tail nor a Haar bound alone supplies a uniform\ninteger-trace estimate. A source without a certified cutoff prevents absence\nclaims for potentially reachable larger targets.\n",
+    "replacement": "**Scope.** The finite-stopping hypothesis and return-to-window indicator are required; no uniform integer-trace bound is asserted.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-DX-02-17",
+    "source": "direct-exclusion/state-packets/drafts/SP15-DX-02.md",
+    "source_sha256": "aaab62f5f706767edb7072ba66c989bcfd128be7c89c85c0b1a12b3d8292c954",
+    "heading": "DX-R14 \u2014 Exponentially many backward-primitive barrier survivors",
+    "original": "**Discussion.** This prohibits subexponential representative compression of\nthe **whole** dyadic lower-barrier survivor population by smaller-ancestor\ntransfer alone. The displayed primitive roots are themselves noncyclic\nbecause they are divisible by three. The statement therefore does not give\nthe same lower bound for a zero-target-only cover; controlling which primitive\nancestors are needed by those targets is a separate question.\n",
+    "replacement": "**Scope.** The lower bound concerns the whole dyadic survivor population. The displayed primitive witnesses satisfy $3\\mid x$ and are noncyclic.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-DX-02-16",
+    "source": "direct-exclusion/state-packets/drafts/SP15-DX-02.md",
+    "source_sha256": "aaab62f5f706767edb7072ba66c989bcfd128be7c89c85c0b1a12b3d8292c954",
+    "heading": "DX-R13 \u2014 All-depth ternary measure bound",
+    "original": "**Discussion.** This is Haar measure of an all-depth ancestry language.\nIt does not alone give natural density for its positive-integer trace or\ndensity conditional on forward lower-barrier survival. No row-zero exclusion\nor unrestricted analytic-method limit follows from that measure bound.\n",
+    "replacement": "**Scope.** The measure is Haar measure on the ancestry language; no natural-density conclusion is asserted for its integer trace.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-DX-02-15",
+    "source": "direct-exclusion/state-packets/drafts/SP15-DX-02.md",
+    "source_sha256": "aaab62f5f706767edb7072ba66c989bcfd128be7c89c85c0b1a12b3d8292c954",
+    "heading": "DX-R12 \u2014 Ancestral primitive core and certificate transfer",
+    "original": "**Discussion.** Removing nested target cylinders preserves their union and\nthe whole-population core, but does not by itself preserve every ancestry\npath or target-only optimum. A one-map-per-class forest and the full word\nlibrary therefore have distinct target-cover obligations.\n",
+    "replacement": "**Scope.** Cylinder-union equality preserves the whole-population core, not every ancestry path or target-only optimum.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-DX-02-14",
+    "source": "direct-exclusion/state-packets/drafts/SP15-DX-02.md",
+    "source_sha256": "aaab62f5f706767edb7072ba66c989bcfd128be7c89c85c0b1a12b3d8292c954",
+    "heading": "DX-R12 \u2014 Ancestral primitive core and certificate transfer",
+    "original": "**Discussion.** This does not minimize certificates for only the subset\n$3\\nmid x$, nor for another map library. Ancestral representatives may be\ndivisible by three. Fewer representatives can have longer failure trajectories;\nnonperiodicity alone is not the failure certificate used here.\n",
+    "replacement": "**Scope.** The optimum concerns the whole declared population and map library; restricting targets to $3\\nmid x$ changes the optimization problem.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-DX-02-13",
+    "source": "direct-exclusion/state-packets/drafts/SP15-DX-02.md",
+    "source_sha256": "aaab62f5f706767edb7072ba66c989bcfd128be7c89c85c0b1a12b3d8292c954",
+    "heading": "DX-R11 \u2014 Universal ancestry cylinders",
+    "original": "**Discussion.** Generic canonical roots are not asserted orbit minima.\nThe record hypothesis supplies this extra conclusion. In this domain,\nobserving $T^j(x)<x$ at $j<n$ already entails a lower-barrier failure by $j$;\nnumeric descent is not stronger than that prefix test.\n",
+    "replacement": "**Scope.** The orbit-minimum conclusion requires the record-row hypothesis.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-DX-02-12",
+    "source": "direct-exclusion/state-packets/drafts/SP15-DX-02.md",
+    "source_sha256": "aaab62f5f706767edb7072ba66c989bcfd128be7c89c85c0b1a12b3d8292c954",
+    "heading": "DX-R11 \u2014 Universal ancestry cylinders",
+    "original": "**Discussion.** A particular row may admit additional lower-barrier ancestry\nwords. The universal intersection does not exhaust those row-specific routes.\n",
+    "replacement": "**Scope.** Row-specific ancestry may strictly contain this universal ancestry language.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-DX-02-11",
+    "source": "direct-exclusion/state-packets/drafts/SP15-DX-02.md",
+    "source_sha256": "aaab62f5f706767edb7072ba66c989bcfd128be7c89c85c0b1a12b3d8292c954",
+    "heading": "DX-R10 \u2014 Variable-time shared-tail rejection",
+    "original": "**Discussion.** The condition $3\\nmid r$ here concerns the *parameter*, not\nthe integer $x_r$. An ancestral representative need not be cyclic and may\nbe divisible by three. Its actual lower-barrier failure must be established;\nmere exclusion of that representative as a cycle does not transfer.\n\nSources: RWZ,\nTRA-S105\u2013S106,\nTRA-S126.\n",
+    "replacement": "**Scope.** $3\\nmid r$ constrains the parameter; $3\\mid x_r$ is permitted. Transfer requires actual lower-barrier failure, not merely nonperiodicity.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-DX-02-10",
+    "source": "direct-exclusion/state-packets/drafts/SP15-DX-02.md",
+    "source_sha256": "aaab62f5f706767edb7072ba66c989bcfd128be7c89c85c0b1a12b3d8292c954",
+    "heading": "DX-R10 \u2014 Variable-time shared-tail rejection",
+    "original": "**Discussion.** An arbitrary representative's failure transfers only after\nchecking the displayed allowance and horizon for every other arrival. The\nconnector does not prove that a large family reaches one endpoint cheaply;\nit does not discard the work needed to construct or pin those arrivals.\n",
+    "replacement": "**Scope.** The allowance and horizon must hold for every transferred arrival.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-DX-02-9",
+    "source": "direct-exclusion/state-packets/drafts/SP15-DX-02.md",
+    "source_sha256": "aaab62f5f706767edb7072ba66c989bcfd128be7c89c85c0b1a12b3d8292c954",
+    "heading": "DX-R9 \u2014 Canonical endpoint-fiber width",
+    "original": "**Discussion.** This is a limitation of merging equal-depth, equal-weight,\nequal-endpoint canonical prefixes. It is not a lower bound for variable-time\ncoalescence, dominance certificates, symbolic family rejection or all methods.\nIt concerns the dyadic-prefix population, not the actual narrower root interval.\n",
+    "replacement": "**Scope.** The bound is for equal-depth, equal-weight, equal-endpoint merging on the dyadic-prefix population.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-DX-02-8",
+    "source": "direct-exclusion/state-packets/drafts/SP15-DX-02.md",
+    "source_sha256": "aaab62f5f706767edb7072ba66c989bcfd128be7c89c85c0b1a12b3d8292c954",
+    "heading": "DX-R8 \u2014 Shared-endpoint future connector",
+    "original": "**Discussion.** This transfers future deadline failure, not final periodic\nreturn: distinct roots have different targets in $T^n(x)=x$. Non-dyadic\nroot intervals may give different allowed quotient sets, which must be\nretained when using this connector.\n",
+    "replacement": "**Scope.** Transfer concerns the future deadline, not $T^n(x)=x$; retain each root interval\u2019s allowed quotient set.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-DX-02-7",
+    "source": "direct-exclusion/state-packets/drafts/SP15-DX-02.md",
+    "source_sha256": "aaab62f5f706767edb7072ba66c989bcfd128be7c89c85c0b1a12b3d8292c954",
+    "heading": "DX-R7 \u2014 Mechanical-phase ceiling",
+    "original": "**Discussion.** This is an existing positive-kernel bound retained at full\nodd-phase resolution, not a new obstruction independent of that kernel.\nIt remains independent of the other bridge heights and does not supply\ntransition compatibility between the bounded cylinder domains.\n",
+    "replacement": "",
+    "disposition": "omit narrative or repetition"
+  },
+  {
+    "input_id": "SP15-DX-02-6",
+    "source": "direct-exclusion/state-packets/drafts/SP15-DX-02.md",
+    "source_sha256": "aaab62f5f706767edb7072ba66c989bcfd128be7c89c85c0b1a12b3d8292c954",
+    "heading": "DX-R6 \u2014 Canonical-prefix root-cover bound",
+    "original": "**Discussion.** Unresolved pins are candidates, not excluded roots. The bound\nsupplies neither their nonreturn nor a logarithmic certificate cover. A\ndyadic envelope may strictly exceed the actual root interval. Sublinear\ngrowth in its cardinality can still be prohibitive when that cardinality is\nexponential in the row parameters. DX-R6.7 is a survivor-count boundary for\nthe dyadic-envelope prefix relaxation, not a proof-complexity lower bound\nor a lower bound for the actual row's narrower root interval.\n",
+    "replacement": "**Scope.** DX-R6.7 concerns the dyadic-envelope population, not the narrower actual root interval or proof complexity. Unresolved pins are not rejected roots.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-DX-02-5",
+    "source": "direct-exclusion/state-packets/drafts/SP15-DX-02.md",
+    "source_sha256": "aaab62f5f706767edb7072ba66c989bcfd128be7c89c85c0b1a12b3d8292c954",
+    "heading": "DX-R5 \u2014 Interval-only prefix pruning requires root pinning",
+    "original": "**Discussion.** The restriction concerns this exact interval/cylinder test,\nnot extra arithmetic constraints, disconnected root sets, capacity tests,\nmulti-site observations or all analytic methods. Initial empty root intervals\nare outside the nonempty-parent conclusion. A multi-bit query may skip over\nthe intermediate singleton in its unreported binary refinement; this is not\nan exception to the stated one-bit theorem.\nCanonical legality can eliminate candidate roots before pinning by forbidding\ntheir next bit; that discards no legal completion family. The theorem concerns\nrejection of legal word families, not the count of surviving integers.\n",
+    "replacement": "**Scope.** The conclusion requires a nonempty parent interval and one-bit refinement; it concerns the stated interval/cylinder test only.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-DX-02-4",
+    "source": "direct-exclusion/state-packets/drafts/SP15-DX-02.md",
+    "source_sha256": "aaab62f5f706767edb7072ba66c989bcfd128be7c89c85c0b1a12b3d8292c954",
+    "heading": "DX-R4 \u2014 Absolute-cylinder distinct-state capacity",
+    "original": "**Discussion.** This certifies only the relaxed assignment within a factor\ngroup. Passing every group does not supply the transition equations between\ngroups. The cylinder calculation is existing parity theory; the refinement\nretains its absolute residue and heterogeneous state ceilings.\n",
+    "replacement": "**Scope.** Groupwise assignment feasibility does not impose intergroup transition equations.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-DX-02-3",
+    "source": "direct-exclusion/state-packets/drafts/SP15-DX-02.md",
+    "source_sha256": "aaab62f5f706767edb7072ba66c989bcfd128be7c89c85c0b1a12b3d8292c954",
+    "heading": "DX-R3 \u2014 Localized odd-height factor rejection",
+    "original": "**Discussion.** This uses the existing pointwise S105 bound instead of one\nglobal maximum height. Absence of such a collision does not imply integrality.\n",
+    "replacement": "**Scope.** Absence of the stated collision is only a necessary condition for integrality.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-DX-02-2",
+    "source": "direct-exclusion/state-packets/drafts/SP15-DX-02.md",
+    "source_sha256": "aaab62f5f706767edb7072ba66c989bcfd128be7c89c85c0b1a12b3d8292c954",
+    "heading": "DX-R2 \u2014 Reversed isolated-swap family",
+    "original": "**Discussion.** This excludes $2^{80448749304}$ bridges, not the whole row.\nThe family does not generally contain all height-at-most-one bridges; at\n$z=u-1$ it does. It differs from TRA-S106's height-two swap cube.\n",
+    "replacement": "**Scope.** The rejected family need not contain every height-$\\le1$ bridge; it does when $z=u-1$.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-DX-02-1",
+    "source": "direct-exclusion/state-packets/drafts/SP15-DX-02.md",
+    "source_sha256": "aaab62f5f706767edb7072ba66c989bcfd128be7c89c85c0b1a12b3d8292c954",
+    "heading": "DX-R1 \u2014 General-height physical-factor bound",
+    "original": "**Discussion.** At height one this recovers TRA-S126.1. It generalizes that\nphysical edit count, not an obstruction independent of full phase.\n",
+    "replacement": "",
+    "disposition": "omit narrative or repetition"
+  },
+  {
+    "input_id": "GC-R6a",
+    "source": "direct-exclusion/state-packets/drafts/SP15-DX-02.md",
+    "source_sha256": "aaab62f5f706767edb7072ba66c989bcfd128be7c89c85c0b1a12b3d8292c954",
+    "heading": "GC-R6a",
+    "original": "### GC-R6a \u2014 A hand-checkable strict gap\n\n**Bound Result.** **Status: proved.** On $(n,u)=(13,8)$, $D=1631$ and\n$F=\\{0,1\\}$ (prefix $11$),\n```math\na=(0,1,0,1,1,0,1,1),\\quad\n\\omega=(2187,1458,1944,1296,1728,2304,1536,2048),\n```\n```math\n\\mathcal T_F=\\{2,4,5,7\\},\\quad \\mathcal P_F=\\{2,5\\},\\quad\n\\mu_{\\mathrm{disc}}=1728,\\quad\\mu_{\\mathrm{frac}}=1620,\n```\nand\n```math\n\\max_{\\mathrm{legal}}X_0^{\\mathrm{odd}}=\\frac{13637}{1631}\n<\n\\max_{\\mathrm{relaxed}}\\operatorname{Green}(y)_0\n=\\frac{13691}{1631}.\n\\tag{GC-R6a.1}\n```\n\n\n",
+    "replacement": "",
+    "disposition": "User-directed packet exclusion: finite n=13 singleton illustration; general GC-R6 retained"
+  },
+  {
+    "input_id": "SP15-SR-02-118",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S104 \u2014 Remaining Zero Compatibility",
+    "original": "**Discussion.** Membership is an exact numerator-decoding boundary, not an\nexclusion theorem. Full minimality permits nearly maximal geometry and the\nspecified near-critical controls; it supplies neither zero coverage by a\nselected terminal class nor rejection of that class.\n\n",
+    "replacement": "**Scope.** The membership criterion requires exact legal numerator realization; it is not an exclusion.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-117",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S102 \u2014 Height-Two Cube And Rational-State Window",
+    "original": "**Discussion.** These are rational states along the prescribed binary word;\nno integral parity genealogy is established. At most one cube member has\nzero phase, leaving at least $2^{z-c-2}-1$ nonzero-phase controls. Large\nexposure is proved for the tall cap, not asserted here for every cube member.\n",
+    "replacement": "**Scope.** The states are rational; integral parity genealogy is not established. There are at least $2^{z-c-2}-1$ nonzero-phase controls. Exposure is proved for the tall cap, not every cube member.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-116",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S101 \u2014 Near-Critical Unbounded Exposure",
+    "original": "**Discussion.** This refutes the unrestricted implication from full\nphase-minimality to $E(I)<D$. It does not refute a zero-restricted exposure\nor neutral-removal hypothesis. No determinant factorization is used.\n",
+    "replacement": "**Scope.** The counterfamily concerns occupied phases; zero-restricted exposure and neutral-removal statements are not refuted.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-115",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S100 \u2014 Uniform Logarithmic Trimming",
+    "original": "**Discussion.** The constants are effective existence constants; this\nstatement supplies no practical uniform cutoff. Support, height, bottom\ncount and area approach their legal maxima in relative terms, since\n$z>u/2$ and $|P_{u,z}|=(u-1)(z-1)/2$. The plateau lower bound is linear;\nno near-maximal plateau ratio is asserted. Population size alone implies\nno computational hardness.\n",
+    "replacement": "**Scope.** The constants are effective existence constants, not a practical uniform cutoff. The plateau lower bound is linear, not asymptotically maximal.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-114",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S98 \u2014 Phase-Injective Principal Downset And Geometry",
+    "original": "**Discussion.** A sharper sufficient certificate is\n$\\rho(w(0))-\\rho(w(L^{\\mathrm{cap},c}))<2^{b_c}D$; the proof uses that\nexact span unchanged. Neither certificate is claimed necessary. The meet\nretraction does not preserve phase. Injectivity is confined to the downset;\nother incomparable minima may exist in the same phase outside it.\n",
+    "replacement": "**Scope.** A sharper sufficient certificate is $\\rho(w(0))-\\rho(w(L^{\\mathrm{cap},c}))<2^{b_c}D$. Neither certificate is necessary; the meet retraction need not preserve phase, and injectivity is only on the downset.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-113",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S126 \u2014 Height-one component rejection",
+    "original": "**Discussion.** No exposure or phase-minimality hypothesis is needed.\nThe result does not place all exposed minimal zeros in this rejected class.\nFor the conditional ceiling $m_{\\mathrm{mech}}\\le2^{20}$, $\\ell=23$\nsuffices and the factor ceiling is $24+45c$: it rejects $c=1$ at $n=100$\nand $c\\le21$ at $n=1000$. These are parameter thresholds, not a census.\n",
+    "replacement": "**Scope.** No exposure or minimality hypothesis is needed. Under $m_{\\mathrm{mech}}\\le2^{20}$, $\\ell=23$ gives the factor ceiling $24+45c$: $n=100$ excludes $c=1$, and $n=1000$ excludes $c\\le21$.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-112",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S123 \u2014 Fixed-boundary carry admission",
+    "original": "**Discussion.** An admitted carry still requires a legal contained word\nwith numerator $(x_L+4m)D$. The congruence does not produce that word.\n\nThe S98 cap supplies a separate all-phase\nboundary obstruction. Retain its $\\tau_c,b_c$, $v=u-\\tau_c$ and\n$L^{\\mathrm{cap},c}_t=(U_t-c)_+$ for $t<u$, with terminal height zero.\nWhen $2^{b_c}>m_{\\mathrm{mech}}$, all descendants share the $b_c$-bit head\nand lie in a phase-injective downset. For $b_c\\ge2$, any crossing mass\n$D+e$ there satisfies\n\n```math\n2^{b_c-2}\\mid D+e,\\qquad\nS_+(F')=mD,\\ m\\ge1\\Longrightarrow2^{b_c-2}\\mid m\n\\Longrightarrow4m\\ge2^{b_c}>m_{\\mathrm{mech}}.\n\\tag{TRA-S123.2}\n```\n\nThe last inequality is impossible for a proper descendant's root increase.\nThis follows directly from prefix divisibility of numerator differences;\nit applies to nonzero parent phases as well. S107\nindependently rejects the cap at zero when $2^v\\ge4m_{\\mathrm{mech}}+1$.\n",
+    "replacement": "**Retained statement.** An admitted carry still requires a legal contained word with numerator $(x_L+4m)D$.\n\nThe S98 cap supplies a separate all-phase\nboundary obstruction. Retain its $\\tau_c,b_c$, $v=u-\\tau_c$ and\n$L^{\\mathrm{cap},c}_t=(U_t-c)_+$ for $t<u$, with terminal height zero.\nWhen $2^{b_c}>m_{\\mathrm{mech}}$, all descendants share the $b_c$-bit head\nand lie in a phase-injective downset. For $b_c\\ge2$, any crossing mass\n$D+e$ there satisfies\n\n```math\n2^{b_c-2}\\mid D+e,\\qquad\nS_+(F')=mD,\\ m\\ge1\\Longrightarrow2^{b_c-2}\\mid m\n\\Longrightarrow4m\\ge2^{b_c}>m_{\\mathrm{mech}}.\n\\tag{TRA-S123.2}\n```\n\nThe last inequality is impossible for a proper descendant's root increase.\nThis follows directly from prefix divisibility of numerator differences;\nit applies to nonzero parent phases as well. S107\nindependently rejects the cap at zero when $2^v\\ge4m_{\\mathrm{mech}}+1$.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-111",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S122 \u2014 Early parity disagreement despite small real error",
+    "original": "**Discussion.** Real error tending to zero does not supply five-bit\nagreement with this integer. This rejects that rounding premise, not the\nzero parent or all possible higher-carry corrections.\n",
+    "replacement": "**Scope.** The disagreement refutes the five-bit rounding premise, not the zero parent or every higher-carry correction.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-110",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S121 \u2014 First-crossing cofactor separation",
+    "original": "**Discussion.** These children are nonzero. If $D$ is prime, all their\ncofactors equal $D$. No unbounded supply of crossing ranks is claimed.\nThe mass budget is imported; the zero-parent denominator conclusions are\nits additional consequences.\n",
+    "replacement": "**Scope.** $D$ prime $\\Longrightarrow$ every displayed child cofactor equals $D$; unbounded crossing rank is not asserted.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-109",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S119 \u2014 Conditional Full Minimality And Forced Neutral Endpoints",
+    "original": "**Discussion.** Every legal neutral removal is covered. Occupancy of either\nroot fiber, and existence of a removal from the smaller-root fiber, remain\nunproved. An occupied larger-root fiber would already be fully minimal and\nwould lie outside $\\operatorname{PrefDown}_{27}$; its admission still requires\n$x^{(12)}\\le\\lfloor m_{\\mathrm{mech}}\\rfloor$ and realization of its numerator\nby a legal bridge with the stated boundary values.\n",
+    "replacement": "**Scope.** Neither root fiber is asserted occupied. The larger-root candidate still requires its ceiling and a legal bridge attaining the numerator.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-108",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S118 \u2014 Two-Terminal-Position Necessary Conditions",
+    "original": "**Discussion.** The tail height remains a free legal parameter subject to\nthese necessary congruences. Neither candidate is asserted realized.\n",
+    "replacement": "**Scope.** Tail height remains a free legal parameter; candidate realization is not asserted.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-107",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S117 \u2014 Three-Terminal-Position Rejection",
+    "original": "**Discussion.** This is the absent zero ternary-lift digit of the existing\nsuffix-child arithmetic, proved directly here. It rejects all allowed middle\ngeometries and heights, without the lower state window or minimality.\n",
+    "replacement": "",
+    "disposition": "omit narrative or repetition"
+  },
+  {
+    "input_id": "SP15-SR-02-106",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S116 \u2014 Root Progression In The Adjacent Layer",
+    "original": "**Discussion.** These are root candidates, not closed orbits. Each has\nfirst mismatch at the permitted mechanical zero 70, so the first-mismatch\norientation alone supplies no rejection of this adjacent layer. The actual\nceiling $x^{(i)}\\le\\lfloor m_{\\mathrm{mech}}\\rfloor$ remains required.\n",
+    "replacement": "**Scope.** The progression consists of candidates, each still requiring $x^{(i)}\\le\\lfloor m_{\\mathrm{mech}}\\rfloor$ and legal realization.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-105",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S115 \u2014 Twenty-Six First-Departure Classes",
+    "original": "**Discussion.** No class is asserted occupied. Coverage by these 26 classes\nis proved; coverage by the rejected head downset remains equivalent to\nfull-row exclusion in the present domain, not an available normalization.\n",
+    "replacement": "**Scope.** The 26 classes cover the necessary population; none is asserted occupied.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-104",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S114 \u2014 Rejection Of The Enlarged Head Downset",
+    "original": "**Discussion.** This rejects every legal tail in the stated row domain,\nwithout height, support, plateau, full-minimality or move-class restrictions.\nThe proof does not use the retained lower state window. The representative\n272449 is a parity certificate, not an asserted ancestor of the candidate.\n",
+    "replacement": "**Scope.** The representative $272449$ is a parity certificate, not an asserted ancestor.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-103",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S113 \u2014 Reference Head And First Legal Departure",
+    "original": "**Discussion.** The negative rational reference is used only for parity\narithmetic. No negative-integer realization, signed-cycle transfer, or\narbitrary-rotation version of canonical legality is used. The underlying\nparity congruence is elementary; the reference choice and rejection\ncertificates below are the present application.\n",
+    "replacement": "**Scope.** The reference is negative rational and used for parity arithmetic; no negative-integer realization is assumed.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-102",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S112 \u2014 Temporal Localization Of Neutral Zero Removals",
+    "original": "**Discussion.** The span is measured in the fixed canonical temporal cut.\nThe bound rules out removals confined to a short ordinary head, tail or\ninterval in that cut. It does not rule out a short cyclic interval crossing\nthe cut, or separated small pieces. It bounds neither removed cardinality\nnor component count and proves no neutral-removal existence.\n",
+    "replacement": "**Scope.** The span is an ordinary interval in the fixed canonical cut, not a short cyclic interval across that cut; it bounds neither cardinality nor component count.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-101",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S111 \u2014 Persistent Extra Height Outside The Cube",
+    "original": "**Discussion.** Minimality, exact support and height at most two do not\nforce isolated swaps. S106's factor estimate has not been proved for this\nlarger class; this example alone is not a numerical violation of that estimate.\n",
+    "replacement": "**Scope.** Minimality, exact support and height $\\le2$ do not force isolated swaps; violation of S106\u2019s factor estimate is not asserted.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-100",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S110 \u2014 Tail-Anchored Minima Outside The Head Downset",
+    "original": "**Discussion.** This refutes generic head coverage even after adding\nheight at most two and the displayed 97-site necessary zero-run bound.\nIt does not construct a zero outside the head downset. No assertion is\nmade that these controls satisfy every other zero-necessary condition.\n",
+    "replacement": "**Scope.** The controls refute generic head coverage but are not asserted zeros or survivors of every zero-necessary restriction.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-99",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S109 \u2014 Zero-Complete Distributed-Support Domain",
+    "original": "**Discussion.** These conditions cover every hypothetical zero, not merely\nminimal zeros. They do not place those zeros in a mechanical-prefix downset\nor the isolated-swap cube. The all-phase geometric counterfamilies remain\nconsistent with these zero-specific statements.\n",
+    "replacement": "**Scope.** The conditions cover all zeros without placing them in a mechanical-prefix downset or swap cube.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-98",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S107 \u2014 Odd-Run Cofactor Bound",
+    "original": "**Discussion.** The odd-run identity is the cofactor-scaled version of the\nstandard identity in AOP-R13; the height-sensitive denominator consequence\nand its cap specialization are the present conclusions.\n",
+    "replacement": "",
+    "disposition": "omit narrative or repetition"
+  },
+  {
+    "input_id": "SP15-SR-02-97",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S106 \u2014 Uniform Cube Rejection",
+    "original": "**Discussion.** The row-family exponent hypothesis is not supplied by the\nunspecified effective exponent in S100. The factor bound applies to the\nisolated-swap cube, not to every height-two legal bridge. The rejection\nitself does not require the S98 minimality certificate.\n",
+    "replacement": "**Scope.** The row-family exponent in S106 is an additional hypothesis, not supplied by S100\u2019s effective exponent. The factor estimate concerns the isolated-swap cube.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-96",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S105 \u2014 Cofactor\u2013Factor Multiplicity",
+    "original": "**Discussion.** This is a quantitative consequence of the existing full\ncofactor. It is neither a second additive obstruction nor a restriction to\nprime determinants. Backward-block separation already appears in RWZ-R2;\nhere the separation is forward dyadic and uses a rational height envelope.\n",
+    "replacement": "",
+    "disposition": "omit narrative or repetition"
+  },
+  {
+    "input_id": "SP15-SR-02-95",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S97 \u2014 Fixed-Channel Composition And Reconstruction Boundary",
+    "original": "**Discussion.** This is fixed-channel numerator nonresolution, not a\nzero/nonzero collision theorem: both example words have nonzero residue.\nA composition score may still reject an entire channel using an additional\nnecessary condition. Indexed adjacent lengths retain the full legal word;\nno impossibility theorem for all segment-based methods follows. Blocks\nhere run from one odd-phase cut to another; arbitrary physical cuts require\ntheir separate endpoint data.\n",
+    "replacement": "**Scope.** The fixed-channel witness has two nonzero residues. Full indexed adjacent lengths reconstruct the word; arbitrary physical cuts need their own endpoint data.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-94",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S96. Balanced Positive Rows Bound Every Segment Allowance",
+    "original": "**Discussion.** These words exist on every positive-$D$ row, including\nthe coprime rows when that hypothesis is imposed. Thus canonical legality\nalone cannot force an arbitrarily large allowance in this composition\ngate; growing segment weight instead incurs polynomial loss even as the\ndensity gap vanishes. No membership in a surviving observation class or\nin the zero fiber is asserted. This is not a bound on actual terminal\nmagnitudes or a limitation of all state-sensitive recurrence tests.\n",
+    "replacement": "**Scope.** The controls are legal words, not asserted zero-fiber members or actual negative realizations.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-93",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S95. Distinct Odd Departures Give A Cutoff-Free Bound",
+    "original": "**Discussion.** This is a sufficient recurrence bound, not the exact\nminimum over dynamically realizable distinct paths. It does not construct\na negative representation or bound its terminal. Retaining a larger\ncertified $y_0$ can strengthen the resulting terminal test.\n",
+    "replacement": "**Scope.** The bound is sufficient; it does not attain the minimum over dynamically realizable distinct paths.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-92",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S94. Corrected Drift Criterion And Positive-Row Boundary",
+    "original": "**Discussion.** Uncorrected drift tending to infinity does not, from these\nestimates alone, supply the recurrence gate: terminal growth and the loss\nterm must be controlled relative to it. A subexponential terminal bound\nsuffices for fixed supercritical density by `TRA-S90`, but need not be small\nrelative to a vanishing-density-gap drift. No necessity of a suitable\nsubsegment in a positive zero witness, or preservation of its full target\nunder a stabilized repair, is proved here.\n",
+    "replacement": "**Scope.** The recurrence gate requires control of terminal growth and the loss term relative to drift.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-91",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S92. Finite Renewal Containment And Exact Grading",
+    "original": "**Discussion.** Incoming-order, canonical-budget, surplus or other retained\nfilters need their own preservation or eventual-periodicity theorem before\nreplacing containment by exact classification. In the present head class,\n`TRA-S85`/`S76` supply deletion/extension preservation, and `TRA-S88`\nalready gives the stronger effective rank-one bijection. Its actual prefix\nhas rates $(3,2)$, eventually ends at magnitude five, and uses the matched\ncycle of period three and weight two. That specialization does not classify\nother terminal cycles from finite orbit observations, or establish the\nunexecuted 21-seed inventory.\n",
+    "replacement": "**Scope.** Exact grading requires preservation of any retained filter. For the matched $(3,2)$ head family, TRA-S88 supplies the effective rank-one bijection; no finite seed count is asserted.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-90",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S90. Supercritical Capture With Controlled Terminals",
+    "original": "**Discussion.** Subexponential terminal size forces capture, but by itself\nprovides neither finitely many periodic terminal types nor a bound on\ntransient length.\n",
+    "replacement": "**Scope.** Subexponential terminal size alone does not bound transient length or the number of periodic terminal types.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-89",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S88. Full Head-Class Stabilization And Finite Seed Reduction",
+    "original": "**Discussion.** The complete fixed-carry\ncost minima now satisfy TRA-S78's eventual rational-slope periodicity\nwhenever the declared surplus/arity class is nonempty. Other carries,\nroom changes, physical admission and zero-witness coverage remain outside\nthis stabilization theorem.\n",
+    "replacement": "**Scope.** For a nonempty fixed surplus/arity class, cost minima inherit TRA-S78\u2019s eventual rational-slope periodicity. Other carries and room changes are outside the theorem.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-88",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S87. Avoiding Heads Have Bounded Rank And Magnitude",
+    "original": "**Discussion.** The positive rate\n$(26/9)^2/8>1$ and the fixed terminal catalogue force this finite bound.\nFor another length/weight ratio, (TRA-S87.1) need not grow; a varying\nterminal interface can also change the bound. No general Collatz or\nunrestricted repair-class conclusion follows.\n",
+    "replacement": "**Scope.** The fixed length/weight ratio and terminal catalogue are required; other interfaces may not have the positive growth rate.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-87",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S86. Captured Heads Have Absolute Start And Entry Bounds",
+    "original": "**Discussion.** No affordability, slope or positive-history hypothesis is\nused. The fixed density defect and terminal cycle phase are essential;\nthis is not a capture-time theorem for arbitrary negative starts.\n",
+    "replacement": "**Scope.** The capture-time bound requires the fixed density defect and terminal cycle phase.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-86",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S85. Captured-Head Deletion Has One Terminal Budget Gate",
+    "original": "**Discussion.** Capture early enough for a full loop is still a hypothesis.\nAn independently smaller predecessor budget must also test the retained\nprefix. No capture-time bound, seed exhaustion, physical admission or\nzero-preserving descent follows.\n",
+    "replacement": "**Scope.** Early capture is a hypothesis; a smaller predecessor budget also requires the retained-prefix test.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-85",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S84. Near-Critical Negative Starting-Magnitude Bound",
+    "original": "**Discussion.** This is `TRA-S77`'s budget estimate expressed in the\nnegative-prehistory coordinate, not an independent exclusion. It bounds\nstarting magnitude, not capture time. Fixed slopes strictly above\n$\\lambda_3$ do not satisfy the shrinking regime for all ranks; bounded\nhead budget must also be imposed explicitly.\n",
+    "replacement": "**Scope.** The estimate bounds starting magnitude, not capture time; retain the bounded-budget and shrinking-slope hypotheses.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-84",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S82. Constant-Gap Insertions Are Negative Cycles",
+    "original": "**Discussion.** `TRA-S76` inserts the $-7$ phase. Capture alone does not\nassert that a full circuit occurs before the mismatch, that deleting it\npreserves incoming bounds or the declared predecessor budget, or that the\npredecessor belongs to a particular finite seed repertoire. Extension\nclosure is not extension completeness.\n",
+    "replacement": "**Scope.** Capture alone does not ensure a complete deletable circuit before mismatch or preservation of the predecessor budget.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-83",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S81. Positive\u2013Negative Prefix Coupling",
+    "original": "**Discussion.** The valuation equality is already forced by the baseline\nlift relation. It supplies no independent integrality obstruction, positive\nsurvivor, or zero-target completion.\n",
+    "replacement": "",
+    "disposition": "omit narrative or repetition"
+  },
+  {
+    "input_id": "SP15-SR-02-82",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S80. Seventeen-Block Negative-Prehistory Normal Form",
+    "original": "**Discussion.** The table classifies terminal interfaces, not their global\nrealizability at every rank. The prefix weight, endpoint and full incoming\nbounds in (TRA-S80.2) remain necessary. No positive-window or closing\ncondition follows from this negative normal form.\n",
+    "replacement": "**Scope.** The table classifies terminal interfaces, not realization at every rank.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-81",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S78. Eventual Periodicity Of Fixed-Template Slack Costs",
+    "original": "**Discussion.** For $x=65/41$ and $485/306$ the stated periods are 41\nand 153. These are periods for the declared repertoire after its explicit\nthreshold, not monotonicity or completeness claims for all affordable heads.\nA late head outside the repertoire can change the optimum of the full class.\n",
+    "replacement": "**Scope.** The periods are $41$ at $x=65/41$ and $153$ at $x=485/306$, for the declared repertoire after its threshold.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-80",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S77. Canonical Affordability Bounds The Numerator Search",
+    "original": "**Discussion.** This is an exact algorithmic upper bound for a declared\naffordability budget; it does not bound the whole head class. A budget\ngrowing with rank need not retain the linear bound. No physical prefix,\nzero exclusion or general complexity lower bound follows.\n",
+    "replacement": "**Scope.** The bound assumes the declared affordability budget; a growing budget need not retain linear growth.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-79",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S76. Fixed-Connector Rank Extension And Demand Plateau",
+    "original": "**Discussion.** This stabilizes each specified template's demand, not the\ncomplete head class or its optimum. Heads with a different connector may\nappear at other ranks. Actual row length/composition and integer/prior\nadmission change with rank and are not supplied by this word extension.\n",
+    "replacement": "**Scope.** The stabilization is for each fixed template, not the complete head class.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-78",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S75. Exact Head\u2013Tail Canonical Cost Separation",
+    "original": "**Discussion.** The tail floor is independent of $k$ and head redesign.\nReaching the combined floor proves neither actual-prefix realization nor an affordable\nslack at the unique odd integer cut of `TRA-S66`/`S70`.\n",
+    "replacement": "**Scope.** Attaining the head\u2013tail cost floor does not establish physical-prefix realization or affordable slack.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-77",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S74. Complete Fixed-Carry Head Reduction",
+    "original": "**Discussion.** Completeness concerns every head at this fixed room and\nfixed suffix, not the whole incoming cone or all carries. The candidate\nbound is an enumeration upper bound, not an intractability lower bound.\nActual integer windows inherit by `TRA-S12`/`S15` when applicable; canonical\nand original-prior admission, and closure, are still separate.\n",
+    "replacement": "**Scope.** Completeness is at fixed room and suffix, not over all carries or the incoming cone.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-76",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S73. Four-Position Repair At Surplus Two",
+    "original": "**Discussion.** This does not contradict the two-position rigidity of\n`TRA-S69a`. Canonicality still requires the full envelope to fit\n$\\operatorname{Headroom}(Q)$; original-prior membership remains separate.\nNo optimum over larger head domains, physical baseline realization, closure,\nor repair of the forbidden carry-55 tails is claimed.\n",
+    "replacement": "**Scope.** Canonicality requires the whole envelope and original prior; two-position rigidity does not extend to this four-position move.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-75",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S72. Conditional Canonical Escape And Proper Ambiguity",
+    "original": "**Discussion.** Neither a baseline satisfying these hypotheses nor a zero\ncompletion is established. The increment changes the closing equation\n(TRA-SC.23). These corrections retain carry 55 and cannot repair its\nall-slack failure lengths from `TRA-S59`, including $m=197$.\n",
+    "replacement": "**Scope.** The escape changes the closing equation and cannot repair the carry-55 failure progression.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-74",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S71. Headroom And Precision Budget For A Translated Splice",
+    "original": "**Discussion.** A one-bit odd extension gains $\\operatorname{RowRatio}-1$\nheadroom and spends one precision unit; a zero extension loses one headroom\nunit. The exclusion covers translation of the same splice through arbitrary\ncommon contexts, not head redesign, compensated exchanges or rerooting.\nIn particular $(8/9)441=392$, whereas the redesigned surplus-one head has\n$392+7=399$; the translation obstruction cannot exclude that redesign.\n",
+    "replacement": "**Scope.** The obstruction fixes the splice under context translation; it does not exclude head redesign.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-73",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S70. Integral Padding Rotation And Full-Determinant Transport",
+    "original": "**Discussion.** This does not preserve first-critical observation type or a\nfixed physical prior across paddings. The exact-padding arithmetic conditions\nare already (TRA-S66.3), with $b=\\operatorname{TailLift}$:\n$b\\equiv(1+2^\\ell)3^{-(m+1)}\\pmod{2^{\\ell+1}}$ and\n$b\\equiv-2^{-(m+5)}\\pmod{3^{2k+2}}$. Increasing canonical padding changes\nthe required lift class; it is not a change to the same integer history.\n",
+    "replacement": "**Scope.** Padding changes the required lift class and need not preserve critical type or the physical prior.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-72",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S69. Exact Removal Of The Initial Canonical Facet",
+    "original": "**Discussion.** No realization of (TRA-S69.3)'s headroom interval is claimed.\nLater head and tail facets remain. At minimum padding, the replacement ends\nin one, so its final one contributes $N-1-x(U-1)=\\operatorname{Headroom}(Q)+x-1$;\nfor $U>2$ this is retained in $\\operatorname{Need}_{\\ge2}$ and rejects it.\nThis does not contradict `TRA-S67`, which concerns the specified old head.\n",
+    "replacement": "**Scope.** Later head/tail facets remain. At minimum padding and $U>2$, the terminal one contributes $\\operatorname{Headroom}(Q)+x-1$ to $\\operatorname{Need}_{\\ge2}$ and rejects the replacement.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-71",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S68. Canonically Cheaper Heads In The Carry-55 Fiber",
+    "original": "**Discussion.** An inherited upper state window needs no further estimate.\nCanonical admission and every other predicate in the retained physical prior\nmust still hold. The entrance decrement does not preserve (TRA-SC.23)'s zero.\n",
+    "replacement": "**Scope.** Canonical and physical-prior admission remain required; the entrance decrement need not preserve the zero target.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-70",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S67. Uniform Canonical Penalty Of The Specified Carry-55 Head",
+    "original": "**Discussion.** The threshold is relative to the untruncated geometric\nbaseline threshold. If one additionally restricts baseline slack to be\nat least the chosen tail's minimum, the difference between those clipped\nthresholds can be less than five. This does not contradict the earlier\nfinite transfer counts. The statement neither produces such a physical\nbaseline nor excludes it, another head at carry 55, another carry, or\nthe rest of its incoming cone.\n",
+    "replacement": "**Scope.** The five-unit penalty compares untruncated thresholds; clipping both thresholds by tail-length requirements can reduce their difference.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-69",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S66. Canonical Rooting Fixes Slack By Exact Valuation",
+    "original": "**Discussion.** The progression and geometric threshold do not establish\ncanonical legality of $Q$, its required weight/critical type, component\nwindows, transcript properness or closure. The linear valuation is a\nnecessary arithmetic restriction, not a bound on its first positive CRT\nrepresentative or a claim of sparse density. Enumerating $b$ instead of\nslack may cost more; no uniform speedup is asserted.\n",
+    "replacement": "**Scope.** The necessary lift progression does not establish canonical legality, component windows, properness or closure.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-68",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S64. A Late Carry-55 Tail And Uniform One-Excursion Bypass",
+    "original": "**Discussion.** This explicit algebraic witness rules out absence of all\ncarry-55 successes beyond $m=128$. It proves neither infinitely many\nsuccessful suffix lengths nor failure of eventual absence after some\nlarger threshold. It is compatible with the all-slack failure progression\n$m=5+192j$, $j\\ge1$, in `TRA-S59` and the finite-repertoire limit\n`TRA-S62`. No canonical admission, critical-window survivor, closing\nentrance match or whole-row exclusion is asserted.\n",
+    "replacement": "**Scope.** The witness refutes absence of every success beyond $m=128$, not eventual absence or finiteness of all successes.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-67",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S63. Exact Valuation Ladder And Minimal Defect Slack",
+    "original": "**Discussion.** This is an explicit valuation form of the existing exact\nnumerator decoder (`TRA-S38`), consistent with all-length uniqueness in\n`TRA-S57`. It removes any length search for a fixed magnitude and weight.\nIt does not bound the growing-weight arithmetic, decide ordered-head\nadmission or discharge canonical, integer, critical-window or closing\nconditions. Slack must still meet the exact minimum even before those\nphysical conditions are imposed.\n",
+    "replacement": "**Scope.** The decoder fixes magnitude and weight; physical admission remains separate, and slack must meet the minimum length.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-66",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S62. Complete-Cone Limit For A Fixed Periodic Carry Repertoire",
+    "original": "**Discussion.** Intersecting with any prior cannot create a missing\nescape, but it can remove the baseline or its displayed partner. No\ncanonical admission, positive-integer critical-window realization, target\nclosure or exclusion of carries outside the repertoire follows. The\nstatement is a limit on a specified escape method, not a row-exclusion\ntheorem or a runtime lower bound.\n",
+    "replacement": "**Scope.** Prior intersection cannot create an escape but may delete the baseline or partner; physical realization is not supplied.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-65",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S61a. Finite-State Authorization With Periodic Inputs",
+    "original": "**Discussion.** The model includes scanning the certified periodic shadows\nand their even counts modulo fixed integers. Bounded inputs alone need\nnot be eventually periodic. An arbitrary external input stream, unbounded\narithmetic registers or a defect-tail oracle is not covered.\n",
+    "replacement": "**Scope.** The input stream must be eventually periodic; bounded inputs alone do not suffice.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-64",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S61. Finite Periodic Carry Sets Fail Simultaneously",
+    "original": "**Discussion.** This is suffix admission, not admission of a head or\nphysical carrier. The periodicity hypothesis concerns only the supplied\nfinite carry set, not all negative integer orbits. Arbitrary adaptive\nselection from that set cannot authorize a suffix on the failure\nsubprogression; introducing new carries is outside this conclusion.\n",
+    "replacement": "**Scope.** Periodicity is assumed only for the supplied finite carry set; the conclusion concerns suffix admission. New carries are outside its scope.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-63",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S60. Every Defect-Weight Progression Has A Failure Subprogression",
+    "original": "**Discussion.** The existence argument assumes no procedure for deciding\nwhether the original progression contains a success. It gives no density\nestimate or search-time bound.\n",
+    "replacement": "**Scope.** No decision procedure for success existence, density estimate or runtime bound is asserted.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-62",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S59. Carry-55 Has An All-Slack Failure Progression",
+    "original": "**Discussion.** This is an analytic consequence of the displayed word\nidentity, not extrapolation from a finite search. It excludes only carry\n55; it asserts neither eventual absence of all successes nor critical-row\nrealization of any member of this progression.\n",
+    "replacement": "**Scope.** The failure progression excludes carry $55$ only; eventual absence of all successes is not asserted.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-61",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S56. Carry-55 Head Lift And A One-Excursion Bypass",
+    "original": "**Discussion.** Signed periodicity alone proves no defect-tail existence\nfor other lengths, no canonical admission and no critical-window survivor.\nThe explicit bypass is not target-preserving. These arithmetic constructions\nuse no determinant factorization and apply conditionally to prime or composite\npositive-$D$ carriers; they do not establish generic row exclusion.\n",
+    "replacement": "**Scope.** The bypass is not target-preserving and does not supply canonical or critical-window admission.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-60",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S55a. Small Escape Requires Signed Noncapture",
+    "original": "**Discussion.** Noncapture is necessary, not sufficient, for a small\nescape. This is a constraint on positive-carrier escape candidates when\nits physical hypotheses hold, not a negative-$D$ theorem or a row exclusion.\n",
+    "replacement": "**Scope.** Signed noncapture is necessary, not sufficient, for the stated positive-carrier escape.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-59",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S55. Slack-Uniform Fixed-Point Capture Barrier",
+    "original": "**Discussion.** This barrier is independent of trailing slack and needs\nno assertion that every negative trajectory reaches $-1$. It strengthens\nfixed-slack stabilization only for carries whose capture is established.\n",
+    "replacement": "**Scope.** Capture is required only for the specified carries; capture of every negative orbit is not assumed.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-58",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S54. Formal Room And The Physical Positive Lift",
+    "original": "**Discussion.** When $\\operatorname{Room}\\ge m$, the entire signed\nprefix in `TRA-S53` lies inside formal padding. No corresponding physical\nsigned prefix of the positive history is implied. Even for smaller room,\nthe positive and negative states are different; only their parity prefixes\nand the displayed dyadic lift are related.\n",
+    "replacement": "**Scope.** $\\operatorname{Room}\\ge m$ places the signed prefix in formal padding; it does not create a physical signed prefix of the positive history.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-57",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S53. Signed-Shadow And Exact Defect-Tail Correspondence",
+    "original": "**Discussion.** Admission here is suffix admission only. The head residue,\nretained physical prior and positive terminal/window hypotheses remain\nseparate. Even-step count in the signed prefix equals odd-symbol count in\nthe defect tail, but that count alone does not ensure the exact numerator.\n",
+    "replacement": "**Scope.** Admission is suffix admission only; head residue, physical prior and positive windows remain separate.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-56",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S52a. Effective Finiteness At Fixed Trailing Slack",
+    "original": "**Discussion.** Finiteness is not emptiness. No certificate for this\nodd-suffix family is supplied by the earlier zero-padding certificate\n`TRA-S46`. No bound uniform over growing $\\ell$ is proved.\n",
+    "replacement": "**Scope.** Effective finiteness is not emptiness; the bound is not uniform in growing $\\ell$.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-55",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S52. Two Growing Shadows Require Slack Or Deficit",
+    "original": "**Discussion.** The rate gap handles simultaneous growth of the repeated\ncore and odd suffix; it is not the bounded-other-odd-mass hypothesis of\n`TRA-S45`. No numerical cutoff or finite-domain exclusion is claimed here.\n",
+    "replacement": "",
+    "disposition": "omit narrative or repetition"
+  },
+  {
+    "input_id": "SP15-SR-02-54",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S50. Odd Suffixes Preserve The Complete Dense Upward Cone",
+    "original": "**Discussion.** Any retained prior admitting both endpoints inherits the\ncomplete obstruction. If the lower word is a genuine window-surviving\nhistory, `TRA-S28` makes its upward partner survive too. Neither prior\nadmission nor integer-window realization is supplied by this theorem.\nNew suffix-created words outside the inherited cone must use exceptional\ntransient carry paths; the only nontrivial recurrent interface is excluded.\n",
+    "replacement": "**Scope.** Prior and integer-window admission of the baseline are hypotheses, not conclusions.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-53",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S48. Two Recurrent Modes And Fixed-Slack Stabilization",
+    "original": "**Discussion.** The graph and exceptional language vary with $\\ell$.\nNo uniform finite state bound, efficient search or fixed stabilization\nlength for unbounded slack is established.\n",
+    "replacement": "**Scope.** The graph and stabilization threshold depend on $\\ell$; no uniform bound for unbounded slack is asserted.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-52",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S47. Exact Odd-Suffix Carry Interface",
+    "original": "**Discussion.** A fixed-size interface does not decide the head congruence,\nphysical-prior membership or exact target equality. The decomposition is\nwhole-cone and requires no splice-closure hypothesis.\n",
+    "replacement": "**Scope.** The interface does not decide head congruence, physical-prior membership or exact target equality.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-51",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S46. Dense Lower Histories Do Not Survive The Critical Window",
+    "original": "**Discussion.** This discharges a named finite obligation in a uniform\nfamily-exclusion argument, rather than inferring exclusion from sampled\nabsence. It does not bound escape arity for other hidden histories,\nsurplus at least two, or other negative-period constructions.\n",
+    "replacement": "**Scope.** The finite certificate closes the named family obligation only; surplus $\\ge2$ and other hidden-history families are outside its scope.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-50",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S45. Negative-Shadow Mass Requires Additional Odd Mass",
+    "original": "**Discussion.** This excludes a fixed negative-period construction with\nbounded additional odd mass and bounded surplus from unbounded-row\nwindow survival. It does not exclude distributed or nonperiodic sources\nof large escape arity, growing additional odd mass, or growing surplus;\nit is not a general computational lower bound or a zero-fiber theorem.\n",
+    "replacement": "**Scope.** The exclusion requires bounded additional odd mass and bounded surplus in the fixed negative-period construction.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-49",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S44. Finite Critical-Window Domain For The Dense Lower Family",
+    "original": "**Discussion.** This is a finite search reduction for one explicit family\nand surpluses zero or one, not a general bound on window-conditioned\nescape arity. No factorization or prime-distribution assumption is used.\n",
+    "replacement": "**Scope.** The finite reduction is for the explicit family and surplus $0$ or $1$.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-48",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S42. Six-Zero Padding Restores A One-Excursion Escape",
+    "original": "**Discussion.** Six common trailing zeros suffice to collapse the\nunbounded unpadded minimum escape to one, independently of $k$, and to\nrestore a nontrivial surplus-two fiber. Six is not asserted to be minimal.\nAt $k=5$ the particular canonical specialization fails: its height after\n$Q0^6$ is $-22$; this does not exclude a different canonical bypass.\n",
+    "replacement": "**Scope.** Six trailing zeros suffice; minimality of six is not asserted. At $k=5$, the stated canonical specialization has height $-22$ after $Q0^6$.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-47",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S41. Exact Dense Fibers And Unbounded Minimum Upward Escape",
+    "original": "**Discussion.** The unbounded escape obstruction concerns complete\narithmetic fibers, not an isolated interpolation interval. It does not\napply automatically after padding, changing the prior, imposing the\nuniversal state window, or demanding a surviving canonical critical\ncomponent state. Unbounded move arity is not description or computational\ncomplexity: the fibers here have a fixed number of explicit word templates.\nThe theorem excludes uniformly bounded-excursion escape, not analytic\nclassification or efficient computation generally.\n",
+    "replacement": "**Scope.** The arity obstruction is for the specified complete arithmetic fibers; padding, prior and window changes alter its domain.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-46",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S40. Five-Bit Defect Reduction Of The Dense Fibers",
+    "original": "**Discussion.** This replaces a length-growing word-fiber question by\nactual negative integer prehistories of a fixed finite tail set, with an\nexact length, odd-count and entrance congruence. This reduction alone does\nnot prove that\nonly the displayed negative-cycle phases reach that set under these\nconstraints, or that the two or three displayed words exhaust the fiber.\n",
+    "replacement": "**Scope.** The reduction to a finite tail set does not assert exhaustion by the displayed negative-cycle phases.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-45",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S39. Canonical Critical Covers With Empty Component States",
+    "original": "**Discussion.** These are proper canonical critical observation carriers,\nbut none has a surviving necessary integer component state. Their covers\ndo not establish a large minimum escape outside the endpoint interval,\nnor do they realize the pinned-terminal hard-carrier regime of `TRA-S12`.\n",
+    "replacement": "**Scope.** These proper carriers have no surviving necessary integer component state.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-44",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S38. Exact Numerator-Progression Fiber Sieve",
+    "original": "**Discussion.** The exact numerator check is essential: the dyadic code\nalone fixes only a residue. Decoder state zero is not a positive cycle\ncandidate. This counts tested numerators, not the cost of an arbitrary\nprior test, and is not a generic polynomial-time or zero-exclusion theorem.\n",
+    "replacement": "**Scope.** The exact numerator test is required; the dyadic code fixes only a residue. Decoder state zero is not a positive-cycle candidate.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-43",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S37a. Matched Translation Under Block Iteration",
+    "original": "**Discussion.** The affine identities do not assert actual parity for\narbitrary inputs. Negative determinant at the repeating block scale is\ncompatible with a positive determinant after other blocks or padding.\n",
+    "replacement": "**Scope.** The affine identities do not assert actual parity for arbitrary inputs.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-42",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S37. Dense Thin Covers With One Exceptional Upper Gap",
+    "original": "**Discussion.** Exactly one upper gap of three permits unbounded\nprescribed-endpoint interpolation arity, despite all other gaps being at\nmost two. This does not refute a small upward escape outside that interval.\nPadding changes the complete upper cone and compatible terminal states;\nits necessary density condition is not a critical-window realization theorem.\n",
+    "replacement": "**Scope.** The obstruction concerns prescribed-endpoint interpolation; padding changes the complete upper cone.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-41",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S36a. Marginal Absorption Of One-Bit Shared-State Transport",
+    "original": "**Discussion.** No shared-transport rejection beyond these two marginal\ngates is possible in this model. Either marginal can be empty; the theorem\ndoes not assert an implication between their separate emptiness events.\n",
+    "replacement": "**Scope.** The two marginal emptiness events need not imply one another.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-40",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S36. One-Bit Root Query And Exact Endpoint Disclosure",
+    "original": "**Discussion.** The only information beyond same-root $(2,5)$ refinement\nis the physically disclosed boundary word and at most two new window\nstates. This is not an independent two-root arithmetic obstruction.\nCandidate pinning is distinct from physical properness; every attained\nchild, including a rejected one, still needs its accumulated carrier\naudited. These coarse carriers need not satisfy the decoded-component\nhypotheses of `TRA-S12`.\n",
+    "replacement": "**Scope.** Integer candidate pinning is separate from physical properness. These coarse carriers need not satisfy TRA-S12\u2019s decoded-component hypotheses.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-39",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S35. Coarse-Precision Singleton Gate And Properness Frontier",
+    "original": "**Discussion.** The gate concerns first queries on the complete rooted\nprior. A canonical-only or adaptively restricted prior may omit $w_*$.\nThe staircase concerns physical properness, not integer-state feasibility,\nrejection strength, or properness after additional adaptive queries.\n",
+    "replacement": "**Scope.** The singleton gate uses the complete rooted prior; restricted priors may omit its witness.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-38",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S34. Critical-Length Obstructions To Unchanged Sparse Families",
+    "original": "**Discussion.** No realization of the remaining small parameters is\nasserted. These obstructions precede canonical and hidden-window tests\nand are independent of determinant factorization. They exclude the two\nunchanged constructions, not denser charts, additional hidden odd padding,\ngeneral thin covers, or arbitrary large circuits.\n",
+    "replacement": "**Scope.** Only the two unchanged sparse constructions are excluded; realization of the remaining small parameters is not asserted.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-37",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S33. Physical Zero Budget For Exchange Arity",
+    "original": "**Discussion.** At physical scale $N$, an arity proportional to $N$\nrequires denominator depth proportional to $N$. Deep contexts can make\nthe bound non-improving. This bounds disjoint exchange arity, not general\nalgorithmic complexity or the number of carrier words.\n",
+    "replacement": "**Scope.** The bound concerns disjoint exchange arity, not carrier cardinality or algorithmic complexity.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-36",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S32. Thin Collisions Under A Two-Spaced Upper Word",
+    "original": "**Discussion.** In particular, when the upper word is exactly the\nmechanical suffix ceiling of (TRA-S31.3), no positive-surplus thin\ncollision exists, and at zero surplus every such pair has one excursion.\nThe hypothesis is spacing of the actual upper word, not merely existence\nof a two-spaced ceiling above it. This does not classify general multi-step\nposition changes or prove a small escape from every nonmaximal history.\nCanonical maximum-walk and minimum-state roots are not identified.\n",
+    "replacement": "**Scope.** The actual upper word must be two-spaced; a two-spaced ceiling is insufficient. For the mechanical ceiling in (TRA-S31.3), positive-surplus thin collisions do not exist; at surplus zero each pair has one excursion.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-35",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S31. A One-Excursion Escape From The Constructed Covers",
+    "original": "**Discussion.** The construction proves a small escape for every lower\nendpoint in this family, including each admitted ordinary canonical-cut\nembedding. It asserts no such embedding exists under all hard-carrier\nhypotheses. A separately retained nonlocal restriction may remove the\nescape. The small witness of `TRA-S30` escapes to positions $(2,6,11)$,\nchanging its numerator by $27$ and its entrance by minus one.\n",
+    "replacement": "**Scope.** The family\u2019s escape is conditional on its admitted embedding; an extra retained restriction may remove the escape.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-34",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S30. Unbounded Excursion Arity In Complete-Fiber Covers",
+    "original": "**Discussion.** This removes the chart restriction for prescribed-endpoint\nmonotone interpolation, strengthening the scope of the obstruction in\n`TRA-S26` by a different construction. It does not supply a proper carrier\nunder the joint row, critical-prefix, canonical and cycle-window hypotheses,\nand does not refute a small-upward-escape principle.\n",
+    "replacement": "**Scope.** Complete-fiber interpolation arity does not imply a lower bound for upward escape outside the endpoint interval.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-33",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S29. Thin Same-Residue Pairs Are Complete-Fiber Covers",
+    "original": "**Discussion.** This is resistance to monotone interpolation between the\nspecified endpoints. It neither blocks upward escapes outside their interval\nnor excludes nonmonotone paths. No splice-closure hypothesis is needed.\n",
+    "replacement": "**Scope.** The obstruction concerns monotone interpolation between the specified endpoints, not escapes outside their interval.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-32",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S28a. Upper-Window Invariance Of Monotone Reachability",
+    "original": "**Discussion.** The cone identity, maximality and minimum excursion arity\nare already `TRA-S28`; only this explicit path consequence is added here.\nExtra lower bounds above one or nonmonotone tests are outside the claim.\n",
+    "replacement": "**Scope.** Extra lower bounds above one and nonmonotone tests are outside the claim.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-31",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S28. Upper-Window Invariance Of Incoming Upper Cones",
+    "original": "**Discussion.** Upper windows can delete a failing starting word, but\ncannot add a monotone bypass above one that survives. A nontrivial lower\nwindow need not preserve this property. No frontier-size or search-cost\nbound is implied.\n",
+    "replacement": "**Scope.** The invariance is for upper windows; additional lower-window constraints need not preserve it.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-30",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S27. Exact Forward Entrance Sieve And Extension Budget",
+    "original": "**Discussion.** No hidden-state window is imposed in the physical sieve.\nWindow filtering follows exact membership and cannot replace physical\nproperness. The extension identity scales an unrounded enumeration budget,\nnot actual family sizes, rerooted budgets, or computation time; no generic\npolynomial bound or target exclusion follows.\n",
+    "replacement": "**Scope.** The physical sieve has no hidden-state window. Its budget counts tested candidates, not runtime.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-29",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S26. Sharp Fixed-Surplus Chart Counterfamily",
+    "original": "**Discussion.** No arity bound depending only on surplus holds inside\nthese charts. This does not exclude connecting paths through words outside\nthe chart. Nor does it construct a family satisfying the actual coprime\nrow, critical-prefix, canonical-prior and cycle-window conditions jointly.\nNo general computational hardness or target-exclusion conclusion follows.\n",
+    "replacement": "**Scope.** The arity obstruction is within the chart; paths outside it and joint physical realization are not excluded.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-28",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S25. Denominator Depth And Circuit Arity",
+    "original": "**Discussion.** This is an exact finite-group arity theorem. It supplies no\nnumerical row exclusion and does not remove the context-depth dependence.\n",
+    "replacement": "",
+    "disposition": "omit narrative or repetition"
+  },
+  {
+    "input_id": "SP15-SR-02-27",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S24. An Inseparable Two-Excursion Arithmetic Trade",
+    "original": "**Discussion.** This exact symbolic example disproves independent blockwise\nresidue admissibility. No proper hard carrier, critical window survival or\nbypass resistance outside the chart is asserted.\n",
+    "replacement": "**Scope.** The witness refutes independent blockwise admissibility, without asserting a surviving hard carrier.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-26",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S23. Excursion Circuits And Monotone Factorization",
+    "original": "**Discussion.** These circuits preserve the hidden carrier, not full-$D$\nclosure. A circuit may change the entrance. Factorization alone gives no\nbound on frontier size, no efficient search, and no exclusion of $y_*$.\n",
+    "replacement": "**Scope.** The circuits preserve the carrier, not full-$D$ closure; the entrance may change.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-25",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S22. Valuation Disclosure And Necessary Compensation",
+    "original": "**Discussion.** Compensation at the lowest depth is necessary, not\nsufficient for the full residue condition. The cardinalities concern one\ndeclared chart, not an arbitrary carrier or incoming frontier.\n",
+    "replacement": "**Scope.** Lowest-depth compensation is necessary, not sufficient, for the full residue condition; the counts concern the declared chart.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-24",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S21. Context Cost And Compensated Splicing",
+    "original": "**Discussion.** A unit local gap is an isolated permitted splice only if\n$\\operatorname{Ones}_i=\\operatorname{Surp}=0$. The leading switch of\n`TRA-S19` cannot be transported past an arbitrary fixed odd past. Modular\nadmissibility still does not imply the exact closing equality.\n",
+    "replacement": "**Scope.** An isolated unit-gap splice requires $\\operatorname{Ones}_i=\\operatorname{Surp}=0$.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-23",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S20. Synchronized Delayed-One Switches At Surplus Precision",
+    "original": "**Discussion.** This is an exact synchronized mode when its block and prior\nhypotheses hold. Failure of this particular switch neither proves rigidity\nnor excludes other same-clock mergers. No universal ancestral obstruction\nor incoming-state separation is established.\n",
+    "replacement": "",
+    "disposition": "omit narrative or repetition"
+  },
+  {
+    "input_id": "SP15-SR-02-22",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S19. Classification Of Ordered Unit-Entrance Switches",
+    "original": "**Discussion.** A permitted switch preserves upper-window survival; lower\nwindows need not be preserved. The conditional construction does not\nby itself exhibit an actual window-surviving proper carrier, nor show that\nevery hypothetical zero admits this block or the retained-prior test.\n",
+    "replacement": "**Scope.** Upper-window preservation does not imply lower-window preservation or physical realization.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-21",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S18. Unequal-Clock Returns And The Nonperiodic Boundary",
+    "original": "**Discussion.** Different aliases can be combined here because they are\nproved actual integer paths to one absolute terminal, not hypothetical\nstates selected from incompatible zero words. A policy using only these\nwrong-clock equalities is non-firing when $x_*$ is nonperiodic, regardless\nof its choice of incoming histories. This is not a way to certify\nnonperiodicity or a limitation on other analytic tests.\n",
+    "replacement": "**Scope.** The aliases must be actual integer paths to one terminal; the wrong-clock policy is non-firing for nonperiodic $x_*$.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-20",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S17. Ancestral Certificates Reject The Whole Carrier",
+    "original": "**Discussion.** The witnessing alias need not be the closing word. This\nchanges the rejection quantifier from all possible closing histories to\none certified ancestor of their shared absolute state. A cycle-minimum\nlower bound alone does not certify the transient basin premise (TRA-S17.1).\nNo numerical basin threshold is imported or enlarged here.\n",
+    "replacement": "**Scope.** The transient-basin premise (TRA-S17.1) is stronger than a cycle-minimum lower bound.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-19",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S16. Maximal Incoming Frontier And State-Window Convexity",
+    "original": "**Discussion.** Maxima are taken inside the residue-compatible retained\nprior, not the unrestricted binary language. No cardinality or efficient\nconstruction of this frontier is established. The equality\n$\\operatorname{PreIn}_H(x_*)=y_*$ is not downward closed, so testing it\nonly on maximal words is not justified.\n",
+    "replacement": "**Scope.** Maxima are within the residue-compatible prior. The predicate $\\operatorname{PreIn}_H(x_*)=y_*$ is not downward closed.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-18",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S15. Common-Terminal Pointwise Order And Exact Merger",
+    "original": "**Discussion.** No dyadic rescaling is needed with a fixed terminal.\nThis differs from `RR-R6`, which compares cyclic profiles with different\nterminal states. Integer determinism is used only for the strict-merger\nclaim, not for the nonintegral intermediate swap words.\n",
+    "replacement": "**Scope.** Integer determinism is needed for strict merger, not for the intermediate swap words.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-17",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S14. Forward-Conditioned Hidden Numerator Envelope",
+    "original": "**Discussion.** At $r=0$ this is the formula-only hidden envelope; at full\ndepth it is exact closure. Intermediate tests use forward hypothetical-state\nevolution, not new physical observations or a proper carrier refinement.\nNo uniform early rejection horizon or policy lower bound is asserted.\n",
+    "replacement": "**Scope.** Intermediate tests evolve hypothetical states and do not refine the physical carrier.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-16",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S13. Exact Backward Generation And Hidden-Window Filtering",
+    "original": "**Discussion.** The unfiltered recursion generates the physical carrier;\nthe window-filtered recursion generates only a necessary zero-state family.\nIts size must not replace physical necklace/phase counts in a properness\ntest. This is an exact enumerator, not a polynomial-size compression or a\nseparation theorem. An arbitrary prior must be checked on the generated\nword or retained in a proved equivalent state. Additional distinctness\nconstraints require their own path information; merging only by length,\nweight and integer state does not automatically preserve them.\n",
+    "replacement": "**Scope.** Window filtering gives a necessary zero-state family, not the physical carrier used to measure properness; the retained prior and path constraints must still be checked.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-15",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S12. Positive Integer Prehistories Of A Pinned Component",
+    "original": "**Discussion.** Hidden prehistories need not obey the window $[1,V]$\naway from the observed component, nor have distinct states. No separation\nof $y_*$ from their entrances is proved. The congruence and genuine positive\nprehistories do not themselves establish a cycle. The target numerator in\n(TRA-S12.4) is not the numerator of an asserted word $H_*$.\n",
+    "replacement": "**Scope.** Hidden prehistories need not remain in $[1,V]$ or have distinct states. The target numerator need not be attained by a word.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-14",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S11. Observed-Component State System And Certificate Compression",
+    "original": "**Discussion.** This subsystem does not impose hidden connecting edges,\nglobal closure, or primitive-state distinctness. Distinctness and overlap\ntests, when licensed, are retained as tests on the same assignments. Two\ncomponents remain subject to one shared physical carrier and are not\nindependent hidden-word choices. Compression of certificate data does not\nassert a successful adaptive policy or a bounded derivation cost.\n",
+    "replacement": "**Scope.** The subsystem omits hidden edges, global closure and primitive-state distinctness. Its components share one physical carrier.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-13",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S10. Four-Observation Basis For A Proper Carrier",
+    "original": "**Discussion.** The conclusion is an existential representation of a\ncompatible transcript, not a four-query adaptive policy, a runtime bound,\na bound on independent side information, or a zero-exclusion theorem.\nOther answers to the selected queries may have nonproper carriers.\n",
+    "replacement": "**Scope.** The four-observation basis is an existential representation, not a four-query adaptive policy.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-12",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S9. Critical-Root Component And Interior Absorption",
+    "original": "**Discussion.** A nonconstant atomic query must add an observed bit on\neach realized answer. The converse fails in general because the prior may\nalready determine additional bits. This is data absorption, not a prohibition\nof further deductions from the data already observed.\n",
+    "replacement": "**Scope.** A nonconstant query adds an observed bit; the converse may fail when the prior already determines that bit.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-11",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "B. First-query obstruction on the full rooted language",
+    "original": "**Discussion.** Part A concerns a restricted certificate/query model, not\nan integer-cycle survivor. Part B is an information-overdisclosure boundary\nalready witnessed by an elementary extreme word; it is not intrinsic\nintractability of the hard cycle regime. It need not survive restriction to\na prior excluding that word, and it does not apply to coarser queries or\nindependent analytic rejections before the first query. Neither part rules\nout an existential cover by proper certificates selected at different roots.\n",
+    "replacement": "**Scope.** The first-query witness belongs to the full rooted prior; a restricted prior may omit it.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-10",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S7. Pinned-Prefix Joins And Proper Policy Recursion",
+    "original": "**Discussion.** Failure of (TRA-S7.2) is an exact limitation of these atomic\nroot queries and pinned-prefix rejection rules, conditional on the initial\ntranscript. It does not preclude another root chosen before that transcript,\ncoarser queries, full state evolution, or other analytic certificates.\n",
+    "replacement": "**Scope.** The limitation concerns the stated atomic queries and pinned-prefix rule after the fixed initial transcript.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-9",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S6. Single-Root Projection And Window Certificates",
+    "original": "**Discussion.** Neither a common triple nor an observable choice of a good\nroot is required for this conditional family certificate. Existential root\ncoverage and a transcript-measurable policy remain different claims.\nNonempty $\\widehat T_{\\mathrm{root}}$ does not impose the hidden suffix\nequation and does not establish a zero word.\n",
+    "replacement": "**Scope.** Existential root coverage is not a transcript-measurable selection policy.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-8",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S5. Decoded-Prefix Window Strengthening",
+    "original": "**Discussion.** This strengthening evaluates only the decoded prefix\n$Q$, including its exit state; it uses neither the hidden word $H$ nor the\nomitted closing equation. All quantities and the rejection outcome are\nfunctions of the original observation. Its compatible physical carrier\n$\\mathcal C$, and therefore properness in (TRA-SC.6), remain unchanged.\nThis carrier statement is separate from uniqueness of an integer state\ncandidate under the zero hypothesis. No reconstruction lower bound for\narbitrary subsequent algorithms is asserted.\n",
+    "replacement": "**Scope.** The decoded-prefix test leaves the physical carrier $\\mathcal C$ unchanged; state-candidate uniqueness is separate from properness.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-7",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S4. A Proper Long-Arc Carrier Family",
+    "original": "**Discussion.** This family proves that the exact observation model is not\nuniversally reconstructive, even on rows satisfying the forced-triple\ngate. For $a\\ge4$ these are already root-excluded rows. With the root-mass\nnotation of TFT-R6 and TFT-R14,\nput $W=S_+(P_{u,z})$ and $t_0=[4^{-1}\\rho_{\\mathrm{mech}}]_D$; then\n\n```math\na\\ge4\\Longrightarrow\n0<\\frac{\\rho_{\\mathrm{mech}}}{D}<3,\\qquad\nW=\\frac{\\rho_{\\mathrm{mech}}-(3^u-2^u)}4\n<t_0=\\frac{\\rho_{\\mathrm{mech}}+D}4<D.\n\\tag{TRA-S4.6}\n```\n\nIndeed $n/u\\ge25/14>7/4$ and $2^{7/4}>10/3$, so `TRA-S3` gives\nthe ratio bound. The mechanical numerator is $3^u\\pmod4$, whereas\n$D\\equiv-3^u\\pmod4$, proving the displayed integral representative.\nThus this is an observation-capacity control, not a residual-zero closure\nfamily. It proves neither survival of the corresponding integer state\nprogression nor applicability of a stronger actual-cycle window, and makes\nno claim that $D$ is prime.\n",
+    "replacement": "**Retained statement.** For $a\\ge4$, put $W=S_+(P_{u,z})$ and $t_0=[4^{-1}\\rho_{\\mathrm{mech}}]_D$. Then\n\n```math\na\\ge4\\Longrightarrow\n0<\\frac{\\rho_{\\mathrm{mech}}}{D}<3,\\qquad\nW=\\frac{\\rho_{\\mathrm{mech}}-(3^u-2^u)}4\n<t_0=\\frac{\\rho_{\\mathrm{mech}}+D}4<D.\n\\tag{TRA-S4.6}\n```\n\nThe carrier family is already root-excluded; no integer-state progression survival is asserted.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-6",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S2. Exact Two-Edge State Progression",
+    "original": "**Discussion.** For any actual zero word in the carrier whose three states\nlie in the declared windows, its state triple belongs to $\\mathcal S$.\nAn empty $\\mathcal S$ is therefore a sound exclusion for that carrier and\nwindow. A nonempty $\\mathcal S$ need not extend through the omitted arc.\nAdding its exact equation for a specified carrier word composes to\n$Dx_0=\\rho(w)$. No actual-cycle lower window is imported here, and\nproperness of $\\mathcal C$ does not assert nonemptiness of $\\mathcal S$.\n",
+    "replacement": "**Scope.** $\\mathcal S=\\varnothing$ excludes the declared carrier/window. $\\mathcal S\\ne\\varnothing$ need not satisfy the omitted arc equation.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-5",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-S1. One Hidden Interval And The Reconstruction Gate",
+    "original": "**Discussion.** The decoder uses the exact observations (TRA-SC.5) and\nthe two exact arc numerators. It is not a bound for coarser residue or\ninterval observations. Rooted-phase injectivity in (TRA-S1.6) alone does\nnot assert canonical-phase injectivity.\n",
+    "replacement": "**Scope.** The decoder uses exact arc numerators and (TRA-SC.5); rooted-phase injectivity alone does not assert canonical-phase injectivity.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-4",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-R5. Fractional Partitions And Signed Adversary Certificates",
+    "original": "**Discussion.** A fractional partition need not be an integral partition,\nand an integral partition need not be realizable by a query tree. The\ncertificate must test every allowed nonsingleton rejecting interval;\nrestricting to previously visited decision states can give a false\nobstruction. Only the odd monochromatic terminal predicate matters, so the\nstatements are invariant under `TRA-R2` and independent of query costs.\nThey imply no target absence. If even cut labels occur, no complete\nrejecting partition exists, and a signed certificate can merely reflect\nthat attained-target obstruction. No complexity bound follows from the\nexistence of a dense certificate.\n",
+    "replacement": "**Scope.** The dual certificate tests every permitted nonsingleton rejecting interval. Fractional partitions, integral partitions and query trees are distinct.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-3",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-R4. Extremal Hall Deficits And A Root Adversary",
+    "original": "**Discussion.** The extrema and neighborhoods must be computed in the\ndeclared initial interval; a witness valid only on an embedded interval is\nnot automatically a root witness. The bounds concern singleton leaves and\nexistence of proper interval-rejection policies, independently of query\ncosts. They use exact equality of odd cut labels, impose no $W<D$\nhypothesis, and transfer under `TRA-R2`. They neither establish missingness\nof the target nor constrain observations with different terminal rules.\n",
+    "replacement": "**Scope.** Compute extrema and neighborhoods in the declared initial interval; the bound does not establish target absence.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-2",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-R3. Five-Ideal Fork Partition Obstruction",
+    "original": "**Discussion.** The obstruction is already failure of a disjoint interval\npartition, preceding the partition-to-tree question. An embedded interval\nwith this obstruction does not alone force the same retained-population\nvalue on a larger initial interval: a larger leaf may include ideals outside\nthe embedded interval. The enclosing game's value needs its own certificate.\n",
+    "replacement": "**Scope.** An obstruction on an embedded interval need not persist on a larger initial interval.\n\n",
+    "disposition": "scope/statement compression"
+  },
+  {
+    "input_id": "SP15-SR-02-1",
+    "source": "specialized-research/state-packets/drafts/SP15-SR-02.md",
+    "source_sha256": "34c14f1c99e4b052c97755086d53d469c9a19f7d55bab6449bea76108e8b2f3b",
+    "heading": "TRA-R2. Transfer Of Every Interval-Rejection Game",
+    "original": "**Discussion.** This is an equivalence of games, not an inability to reject\neither target. A certificate for one transfers to its entire cut class and\nmay reject zero together with nonzero holes. Equality of target cut classes\ndoes not determine whether the certificate reconstructs its hidden ideal.\nNo conclusion is asserted for extra target-dependent tests, costs, metric\nneighborhoods, or synchronized-state constraints outside (TRA-R2.1).\n",
+    "replacement": "**Scope.** The equivalence uses the same target-independent tests and costs. It permits rejection of the whole cut class.\n\n",
+    "disposition": "scope/statement compression"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "families": 12,
+  "b": 76,
+  "certified_intervals": 12,
+  "scope": "all binary orders within each named count family and excluded repetition interval",
+  "words_enumerated": 0,
+  "states_enumerated": 0
+}

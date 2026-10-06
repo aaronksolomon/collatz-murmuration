@@ -1,0 +1,371 @@
+{
+  "row": [
+    217976794617,
+    137528045312,
+    80448749305
+  ],
+  "source_blob": "4d260f12f2c339dcd361385c9bde2809f81dd6dc",
+  "classes": 16,
+  "ternary_lifts_inspected": 48,
+  "allowed_lift_classes": 32,
+  "in_window_candidates": 16,
+  "absent_allowed_classes": 16,
+  "trajectory_nodes_visited": 515,
+  "max_failure_N": 50,
+  "survivors": 0,
+  "note": "x=null means the allowed lifted CRT class has no integer in [2^71,2^75). Every non-null x has the exact S129 first-mismatch valuation and fails TRA-S127.5 at N with displayed gap.",
+  "rows": [
+    {
+      "r": 2,
+      "s": 2,
+      "T0": 46,
+      "T": 45,
+      "d": 72,
+      "forbidden_lift": 2,
+      "allowed": [
+        {
+          "lift": 0,
+          "entry_mod3": 1,
+          "x": null
+        },
+        {
+          "lift": 1,
+          "entry_mod3": 2,
+          "x": 2.2424980505875966e+22,
+          "N": 5,
+          "gap": -10
+        }
+      ]
+    },
+    {
+      "r": 4,
+      "s": 5,
+      "T0": 44,
+      "T": 43,
+      "d": 69,
+      "forbidden_lift": 1,
+      "allowed": [
+        {
+          "lift": 0,
+          "entry_mod3": 1,
+          "x": null
+        },
+        {
+          "lift": 2,
+          "entry_mod3": 2,
+          "x": 2.6364064114610413e+22,
+          "N": 13,
+          "gap": -13
+        }
+      ]
+    },
+    {
+      "r": 6,
+      "s": 8,
+      "T0": 42,
+      "T": 41,
+      "d": 65,
+      "forbidden_lift": 0,
+      "allowed": [
+        {
+          "lift": 1,
+          "entry_mod3": 2,
+          "x": null
+        },
+        {
+          "lift": 2,
+          "entry_mod3": 1,
+          "x": 3.68682870712356e+22,
+          "N": 16,
+          "gap": -6
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "s": 10,
+      "T0": 41,
+      "T": 40,
+      "d": 64,
+      "forbidden_lift": 0,
+      "allowed": [
+        {
+          "lift": 1,
+          "entry_mod3": 1,
+          "x": null
+        },
+        {
+          "lift": 2,
+          "entry_mod3": 2,
+          "x": null
+        }
+      ]
+    },
+    {
+      "r": 9,
+      "s": 13,
+      "T0": 39,
+      "T": 38,
+      "d": 61,
+      "forbidden_lift": 0,
+      "allowed": [
+        {
+          "lift": 1,
+          "entry_mod3": 2,
+          "x": 3.3755924713717025e+22,
+          "N": 20,
+          "gap": -40
+        },
+        {
+          "lift": 2,
+          "entry_mod3": 1,
+          "x": null
+        }
+      ]
+    },
+    {
+      "r": 11,
+      "s": 16,
+      "T0": 37,
+      "T": 36,
+      "d": 58,
+      "forbidden_lift": 0,
+      "allowed": [
+        {
+          "lift": 1,
+          "entry_mod3": 1,
+          "x": 1.285314542371574e+22,
+          "N": 24,
+          "gap": -9
+        },
+        {
+          "lift": 2,
+          "entry_mod3": 2,
+          "x": null
+        }
+      ]
+    },
+    {
+      "r": 12,
+      "s": 18,
+      "T0": 36,
+      "T": 35,
+      "d": 56,
+      "forbidden_lift": 0,
+      "allowed": [
+        {
+          "lift": 1,
+          "entry_mod3": 1,
+          "x": null
+        },
+        {
+          "lift": 2,
+          "entry_mod3": 2,
+          "x": 3.5805216800972053e+22,
+          "N": 21,
+          "gap": -16
+        }
+      ]
+    },
+    {
+      "r": 14,
+      "s": 21,
+      "T0": 34,
+      "T": 33,
+      "d": 53,
+      "forbidden_lift": 0,
+      "allowed": [
+        {
+          "lift": 1,
+          "entry_mod3": 2,
+          "x": null
+        },
+        {
+          "lift": 2,
+          "entry_mod3": 1,
+          "x": null
+        }
+      ]
+    },
+    {
+      "r": 16,
+      "s": 24,
+      "T0": 32,
+      "T": 31,
+      "d": 50,
+      "forbidden_lift": 2,
+      "allowed": [
+        {
+          "lift": 0,
+          "entry_mod3": 1,
+          "x": 3.3700264928631086e+22,
+          "N": 45,
+          "gap": -25
+        },
+        {
+          "lift": 1,
+          "entry_mod3": 2,
+          "x": 1.2974584954812333e+22,
+          "N": 29,
+          "gap": -19
+        }
+      ]
+    },
+    {
+      "r": 18,
+      "s": 27,
+      "T0": 30,
+      "T": 29,
+      "d": 46,
+      "forbidden_lift": 0,
+      "allowed": [
+        {
+          "lift": 1,
+          "entry_mod3": 1,
+          "x": 3.0245984932994627e+22,
+          "N": 39,
+          "gap": -39
+        },
+        {
+          "lift": 2,
+          "entry_mod3": 2,
+          "x": null
+        }
+      ]
+    },
+    {
+      "r": 19,
+      "s": 29,
+      "T0": 29,
+      "T": 28,
+      "d": 45,
+      "forbidden_lift": 0,
+      "allowed": [
+        {
+          "lift": 1,
+          "entry_mod3": 2,
+          "x": null
+        },
+        {
+          "lift": 2,
+          "entry_mod3": 1,
+          "x": 8.752687182367773e+21,
+          "N": 48,
+          "gap": -18
+        }
+      ]
+    },
+    {
+      "r": 21,
+      "s": 32,
+      "T0": 27,
+      "T": 26,
+      "d": 42,
+      "forbidden_lift": 2,
+      "allowed": [
+        {
+          "lift": 0,
+          "entry_mod3": 1,
+          "x": 1.0117341007804398e+22,
+          "N": 35,
+          "gap": -5
+        },
+        {
+          "lift": 1,
+          "entry_mod3": 2,
+          "x": null
+        }
+      ]
+    },
+    {
+      "r": 23,
+      "s": 35,
+      "T0": 25,
+      "T": 24,
+      "d": 39,
+      "forbidden_lift": 0,
+      "allowed": [
+        {
+          "lift": 1,
+          "entry_mod3": 2,
+          "x": 1.37564178756354e+22,
+          "N": 40,
+          "gap": -15
+        },
+        {
+          "lift": 2,
+          "entry_mod3": 1,
+          "x": 3.3164827837400743e+22,
+          "N": 42,
+          "gap": -32
+        }
+      ]
+    },
+    {
+      "r": 24,
+      "s": 37,
+      "T0": 24,
+      "T": 23,
+      "d": 37,
+      "forbidden_lift": 1,
+      "allowed": [
+        {
+          "lift": 0,
+          "entry_mod3": 1,
+          "x": 2.346062285651807e+22,
+          "N": 43,
+          "gap": -8
+        },
+        {
+          "lift": 2,
+          "entry_mod3": 2,
+          "x": null
+        }
+      ]
+    },
+    {
+      "r": 26,
+      "s": 40,
+      "T0": 22,
+      "T": 21,
+      "d": 34,
+      "forbidden_lift": 2,
+      "allowed": [
+        {
+          "lift": 0,
+          "entry_mod3": 1,
+          "x": null
+        },
+        {
+          "lift": 1,
+          "entry_mod3": 2,
+          "x": 3.63995628310283e+22,
+          "N": 45,
+          "gap": -25
+        }
+      ]
+    },
+    {
+      "r": 28,
+      "s": 43,
+      "T0": 20,
+      "T": 19,
+      "d": 31,
+      "forbidden_lift": 1,
+      "allowed": [
+        {
+          "lift": 0,
+          "entry_mod3": 1,
+          "x": 7.007402888930991e+21,
+          "N": 50,
+          "gap": -35
+        },
+        {
+          "lift": 2,
+          "entry_mod3": 2,
+          "x": null
+        }
+      ]
+    }
+  ]
+}

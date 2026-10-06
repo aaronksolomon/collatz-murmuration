@@ -1,0 +1,524 @@
+# Critical-root absorption and a bounded basis for proper carriers
+
+**Proved advance:** in the atomic critical-root observation model, a query whose critical prefix lies entirely inside an already observed prefix component supplies **no additional observation information**. Its ternary residue is transported from the earliest root in that component.
+
+This has a stronger transcript-level consequence:
+
+$$
+\boxed{
+\text{Every proper accumulated critical-root carrier is determined by
+at most four of its observations.}
+}
+$$
+
+The statement holds for arbitrary critical types, on every positive coprime row. It concerns equality of the **physical carriers**, not merely equality of their necessary candidate-state sets. It does not give a four-query adaptive policy.
+
+The supplied `TRA-S1`–`S6` results treat a single critical observation and common-type triples with observed connecting arcs. The result below applies to arbitrary compatible collections of the atomic observations, using overlaps between their decoded prefixes. 
+
+## 1. Observation model and statement
+
+Fix
+
+$$
+n=u+z,\qquad 0<z<u,\qquad \gcd(u,z)=1,\qquad D=2^n-3^u>1.
+$$
+
+Keep a fixed prior \(\Omega\) of physically indexed length-\(n\), weight-\(u\) words. This may be the canonical legal prior or an already restricted prior. The theorem does not change that prior or discard its legality constraints.
+
+At root \(r\), write
+
+$$
+w^{(r)}=p_rs_r,
+$$
+
+where \(p_r\) is the first prefix satisfying
+
+$$
+|p_r|+|p_r|_1\ge \mathcal H,
+\qquad
+\mathcal H:=n+u-\log_2D.
+$$
+
+Put
+
+$$
+k_r:=|p_r|,\qquad A_r:=|p_r|_1,\qquad U_r:=u-A_r.
+$$
+
+The atomic observation is
+
+$$
+\mathcal O_r(w)
+=
+\left(
+k_r,A_r,
+[-3^{-A_r}\rho(p_r)]_{2^{k_r}},
+[2^{-(n-k_r)}\rho(s_r)]_{3^{U_r}}
+\right).
+\tag{1}
+$$
+
+As in `TRA-S1`, this decodes \(p_r\) exactly. Denote its observed physical interval by
+
+$$
+I_r=[r,r+k_r)
+$$
+
+on the cyclic physical index set.
+
+For a compatible transcript \(\tau\), let
+
+$$
+C_\tau
+=
+\{w\in\Omega:\text{all observations in }\tau\text{ have their specified values}\},
+$$
+
+and let
+
+$$
+\mathcal O(\tau):=\bigcup_{r\in\tau} I_r
+\tag{2}
+$$
+
+be the union of its decoded prefix intervals.
+
+“Proper” retains the update’s meaning: at least two necklaces and at least two canonical endpoint phases. In particular, a proper carrier cannot have every physical bit specified by its decoded prefixes. 
+
+### Theorem — Critical-root absorption and four-observation basis
+
+**Status: proved.**
+
+Assume \(C_\tau\) is proper.
+
+**Component absorption.** Cut the circle at an unobserved bit. In each resulting connected component of \(\mathcal O(\tau)\), let \(a\) be its earliest observed root. The decoded word on that component, together with the ternary residue at \(a\), determines every atomic observation in that component.
+
+More explicitly, for a later observed root \(r\) in the same component, let
+
+$$
+\ell=r-a,\qquad
+Q_{a,r}=w[a:r),\qquad B=|Q_{a,r}|_1,
+$$
+
+and write \(c_a,c_r\) for the observed ternary residues. Then
+
+$$
+\boxed{
+U_r\le U_a+B,
+\qquad
+c_r
+=
+\left[
+2^{-\ell}\bigl(3^Bc_a+\rho(Q_{a,r})\bigr)
+\right]_{3^{U_r}}.
+}
+\tag{3}
+$$
+
+**Interior-query absorption.** Any further critical-root query whose decoded critical prefix is contained in \(\mathcal O(\tau)\) has a constant answer on \(C_\tau\).
+
+**Bounded basis.** There is a subset \(\tau_0\subseteq\tau\) containing at most four observations such that
+
+$$
+\boxed{
+C_{\tau_0}=C_\tau,
+\qquad
+\mathcal O(\tau_0)=\mathcal O(\tau).
+}
+\tag{4}
+$$
+
+Furthermore, \(\mathcal O(\tau)\) has at most two connected components.
+
+The root indices in an adaptive transcript are fixed once a compatible branch is specified. Thus the theorem applies branchwise to adaptive transcripts as well as to static collections.
+
+---
+
+## 2. Proof: why the ternary observations are absorbed
+
+The important point is to prove absorption on **all physical words in the carrier**, without assuming that any is zero.
+
+### 2.1 A rational identity valid before integrality
+
+For an arbitrary physical word \(w\), define
+
+$$
+\xi_r(w):=\frac{\rho(w^{(r)})}{D}\in\mathbb Q.
+$$
+
+Its denominator is coprime to \(6\), so its residues modulo powers of \(2\) and \(3\) are defined.
+
+Concatenation gives
+
+$$
+\rho(w^{(r)})
+=
+3^{U_r}\rho(p_r)+2^{k_r}\rho(s_r).
+$$
+
+Since \(D\equiv2^n\pmod{3^{U_r}}\),
+
+$$
+\boxed{
+[\xi_r(w)]_{3^{U_r}}
+=
+[2^{-(n-k_r)}\rho(s_r)]_{3^{U_r}}
+=
+c_r.
+}
+\tag{5}
+$$
+
+For an observed arc \(Q_{a,r}\) of length \(\ell\) and weight \(B\), the full-determinant rotation identity gives
+
+$$
+\boxed{
+2^\ell\xi_r(w)=3^B\xi_a(w)+\rho(Q_{a,r}).
+}
+\tag{6}
+$$
+
+This is the packet’s two-root determinant identity divided by \(D\); it holds for nonzero endpoint phases as well as for zero. 
+
+Consequently, knowing \(\xi_a\bmod 3^{U_a}\) determines
+
+$$
+\xi_r\bmod 3^{U_a+B}.
+\tag{7}
+$$
+
+The remaining issue is whether this precision reaches the ternary precision demanded at \(r\).
+
+### 2.2 Critical-prefix endpoints are monotone
+
+Unwrap the circle at an unobserved bit. Give physical position \(j\) the positive charge
+
+$$
+\omega_j:=1+w_j\in\{1,2\}.
+$$
+
+A critical prefix is the first interval starting at its root whose charge reaches \(\mathcal H\).
+
+Let \(E(r)=r+k_r\) be its endpoint. Positive charges imply
+
+$$
+a<r\quad\Longrightarrow\quad E(a)\le E(r).
+\tag{8}
+$$
+
+Indeed, moving the starting point right strictly increases the cumulative-charge level that must be reached. The first location reaching that level cannot move left.
+
+Within an observed component, the entire arc from \(a\) to \(r\), and both critical prefixes, are known. Hence
+
+$$
+B+A_r
+=
+|w[a:E(r))|_1
+\ge
+|w[a:E(a))|_1
+=
+A_a.
+$$
+
+Rearranging,
+
+$$
+U_r=u-A_r\le u-A_a+B=U_a+B.
+\tag{9}
+$$
+
+Equations (5)–(9) prove (3). The formula is independent of the representative chosen for \(c_a\), because multiplication by \(3^B\) raises its available precision from \(3^{U_a}\) to \(3^{U_a+B}\).
+
+The other parts of the observation—\(k_r,A_r\), its prefix, and its binary residue—are already determined by the decoded component word. This proves component absorption.
+
+### 2.3 Interior queries
+
+Suppose a further root \(r\) has its critical prefix wholly inside an observed component.
+
+Its first critical stopping point and its prefix word are then determined by already known bits. Equation (8) again places its endpoint at or after the earliest critical endpoint in that component. The same precision comparison proves that its ternary residue is determined by the earliest root’s residue.
+
+Thus the **entire atomic answer**, not merely its prefix, is constant on \(C_\tau\).
+
+In particular,
+
+$$
+\boxed{
+\text{A nonconstant critical-root query must extend the union of
+decoded physical prefixes.}
+}
+\tag{10}
+$$
+
+The converse is not asserted: a boundary-crossing query may still be constant because of other constraints in the prior.
+
+---
+
+## 3. Proof: why four observations suffice
+
+This uses the critical stopping rule, not a count or estimate from a finite row.
+
+Because \(D<2^n\),
+
+$$
+\mathcal H=n+u-\log_2D>u.
+\tag{11}
+$$
+
+Every observed critical prefix therefore has charge greater than \(u\). The charge of the entire physical circle is
+
+$$
+\sum_{j=0}^{n-1}\omega_j=n+u=2u+z<3u.
+\tag{12}
+$$
+
+It follows immediately that **three pairwise disjoint critical prefixes cannot occur**. In particular, the observed union has at most two connected components.
+
+Now choose an inclusion-minimal subcollection of the observed prefix intervals covering exactly \(\mathcal O(\tau)\). After cutting at an unobserved bit, order these intervals by their left endpoints:
+
+$$
+J_1,\ldots,J_m.
+$$
+
+Minimality has two consequences.
+
+First, no selected interval is contained in another, so their right endpoints are strictly increasing.
+
+Second, \(J_i\) and \(J_{i+2}\) are disjoint. Otherwise their union covers \(J_{i+1}\), making the middle interval redundant.
+
+If \(m\ge5\), the three intervals
+
+$$
+J_1,\ J_3,\ J_5
+$$
+
+are pairwise disjoint. Each has charge greater than \(u\), contradicting (12). Therefore
+
+$$
+m\le4.
+\tag{13}
+$$
+
+The chosen subcollection necessarily contains the earliest root in every observed component: no later interval can cover that component’s leftmost position.
+
+Let \(\tau_0\) consist of these at most four observations. It has the same decoded prefix union as \(\tau\), and it retains the earliest ternary residue in each component. Component absorption reconstructs every omitted observation.
+
+Therefore every word in \(C_{\tau_0}\) satisfies every observation in \(\tau\), proving
+
+$$
+C_{\tau_0}=C_\tau.
+$$
+
+This completes the proof.
+
+---
+
+## 4. What this forces at the absolute-state level
+
+The absorption is not limited to physical word constraints. It also preserves the supplied observed-prefix state constraints.
+
+Consider one observed component, beginning at its earliest root \(a\), and let \(Q\) be its complete decoded word. Put
+
+$$
+q:=|Q|,\qquad B_Q:=|Q|_1.
+$$
+
+Let the earliest observation have ternary precision \(3^{U_a}\) and residue \(c_a\). Define
+
+$$
+R_2(Q):=[-3^{-B_Q}\rho(Q)]_{2^q},
+$$
+
+and, for \(0\le j\le q\),
+
+$$
+Y_j(x)
+:=
+\frac{3^{|Q[0:j)|_1}x+\rho(Q[0:j))}{2^j}.
+$$
+
+Using the update’s already licensed uniform state bound \(V\), the complete observed-arc subsystem on this component is
+
+$$
+\boxed{
+\begin{aligned}
+\widehat T_Q
+:={}&
+\{x\in\mathbb Z:
+x\equiv R_2(Q)\pmod{2^q},\
+x\equiv c_a\pmod{3^{U_a}}\}\\
+&\cap
+\bigcap_{j=0}^{q}\{x:1\le Y_j(x)\le V\}.
+\end{aligned}}
+\tag{14}
+$$
+
+**Status: proved equivalence for the observed-arc subsystem.**
+
+The binary congruence makes the whole decoded component \(Q\) the actual parity prefix of \(x\). Equation (3) supplies every later observed ternary congruence. The component’s constituent prefixes collectively cover every position and exit in (14), so their pulled-back state windows are exactly the displayed intersection.
+
+Thus an interior query cannot add another independent congruence or another observed-prefix window. In the singleton regime, it also cannot introduce a previously unrepresented pinned state: all states in its prefix are already among the \(Y_j(x_*)\).
+
+For two observed components, there are at most two such anchored subsystems. **They are not asserted to be independent physical choices.** The same carrier \(C_\tau\), including its hidden connecting words, must still support both.
+
+### Certificate consequence
+
+Any proper rejection certificate based on the accumulated critical observations, their decoded prefixes, and the supplied observed-arc arithmetic can be represented using at most four original observations:
+
+$$
+\boxed{
+\text{arbitrary finite proper critical-root certificate}
+\Longrightarrow
+\text{same-carrier certificate with a four-observation basis}.
+}
+\tag{15}
+$$
+
+This does **not** imply a proper four-query policy. The basis is extracted from a compatible transcript; a selected query may have other answers producing nonproper carriers. Nor does the theorem bound computation on the retained data or the amount of hypothetical itinerary that a different primitive might generate.
+
+That distinction is material here: the update separates existential certificate coverage from a transcript-measurable selector, and records surviving carriers without proper policies under the declared rules.  
+
+The theorem also does not say that existing data admit no further analytic deductions. It says that **re-querying critical roots inside the observed region cannot supply additional data**.
+
+---
+
+## 5. The surviving ambiguity is an integer-prehistory problem
+
+The one-component case already retains the difficult branch. Its remaining freedom can be displayed without treating a pinned hypothetical state as a decoded physical word.
+
+Suppose
+
+$$
+\widehat T_Q=\{x_*\},
+\qquad
+y_*:=Y_q(x_*),
+$$
+
+while the physical carrier remains proper.
+
+Let the earliest critical prefix have weight \(A\), and set
+
+$$
+U_0:=u-A,\qquad
+N:=n-q,\qquad
+U:=u-B_Q.
+$$
+
+After rotating the indexing to the component’s start, write the physical words as \(QH\). Their hidden words form exactly
+
+$$
+\boxed{
+\begin{aligned}
+\mathscr H
+=\bigl\{H:\;&|H|=N,\quad |H|_1=U,\quad QH\text{ belongs to the retained prior},\\
+&\rho(H)\equiv
+2^{-q}\bigl(Dc_a-3^U\rho(Q)\bigr)
+\pmod{3^{U_0}}
+\bigr\}.
+\end{aligned}}
+\tag{16}
+$$
+
+No canonical restriction has been dropped: it remains in the retained prior.
+
+For each \(H\in\mathscr H\), put
+
+$$
+\eta_H:=\frac{2^Nx_*-\rho(H)}{3^U}.
+\tag{17}
+$$
+
+Then the component data force
+
+$$
+\boxed{
+\eta_H\in\mathbb Z_{>0},
+\qquad
+T_H(\eta_H)=x_*,
+\qquad
+\eta_H\equiv y_*\pmod{3^{B_Q-A}}.
+}
+\tag{18}
+$$
+
+These are genuine positive integer prehistories of the pinned terminal state, not merely rational endpoint candidates.
+
+For integrality, reduce (16) modulo \(3^U\), using \(U_0\ge U\), \(D\equiv2^n\pmod{3^U}\), and \(x_*\equiv c_a\pmod{3^{U_0}}\). This gives
+
+$$
+3^U\mid2^Nx_*-\rho(H).
+$$
+
+Backward traversal then proves positivity and correct parity at every step: an inverse \(0\)-step is \(v\mapsto2v\), and an admissible inverse \(1\)-step is \(v\mapsto(2v-1)/3\), a positive odd integer. The full \(3^U\)-divisibility supplies the successive odd-step divisibilities.
+
+Finally,
+
+$$
+\rho(H_*)
+:=2^Nx_*-3^Uy_*
+=
+2^{-q}\bigl(Dx_*-3^U\rho(Q)\bigr)
+$$
+
+has the same residue as \(\rho(H)\) modulo \(3^{U_0}\), proving the last congruence in (18).
+
+The full closure equation is
+
+$$
+\boxed{
+\rho(QH)-Dx_*
+=
+2^q3^U(y_*-\eta_H).
+}
+\tag{19}
+$$
+
+Because every zero word in the carrier must use its unique necessary state \(x_*\),
+
+$$
+\boxed{
+C_\tau\text{ contains a zero}
+\iff
+y_*\in\{\eta_H:H\in\mathscr H\}.
+}
+\tag{20}
+$$
+
+Equations (16)–(20) describe the remaining branch; they are **not** an exclusion theorem. Hidden prehistories may fail further licensed state constraints, but absorption alone does not establish such failure.
+
+What remains physically ambiguous is therefore quite specific:
+
+$$
+\boxed{
+\text{several legal hidden integer prehistories ending at }x_*,
+\quad
+\text{with entrances in one prescribed arithmetic progression}.
+}
+$$
+
+The distinguished entrance is the forward exit \(y_*\) of the observed component.
+
+---
+
+## 6. Scope and next obligation
+
+The proved gain is uniform on the requested domain:
+
+* It uses the full-\(D\) rational rotation identity and does not require a proper divisor of \(D\); prime \(D\) causes no degeneration.
+* It preserves the complete physical carrier, hence its necklace and endpoint-phase ambiguity.
+* It uses physical cyclic indexing, not minimum-state locking.
+* It applies after any fixed prior restrictions. It does not compress independently supplied information or stronger primitives such as free hypothetical evolution.
+
+The **remaining obligation** is an incoming-state separation theorem for the proper hard carrier:
+
+$$
+\boxed{
+y_*\notin\{\eta_H:H\in\mathscr H\},
+}
+\tag{21}
+$$
+
+derived from additional structural coupling of the legal common-terminal prehistories and the observed forward segment—not by regenerating every \(H\), and not by taking more critical observations wholly inside \(Q\).
+
+No such separation follows from the present argument. A generic claim would still have to cover the actual-cycle window and the prime-\(D\) regime.
+
+**Net advance:** arbitrary accumulation of critical-root observations cannot create arbitrarily many independent anchors while retaining physical ambiguity. Overlapping observations absorb one another exactly, every proper transcript has a four-observation basis, and every informative query must cross the boundary of the observed physical region. The unresolved information is in the legal hidden connections, not in further interior rerooting.

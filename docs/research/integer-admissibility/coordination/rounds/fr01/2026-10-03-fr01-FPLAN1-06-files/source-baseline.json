@@ -1,0 +1,129 @@
+{
+  "purpose": "Connected focused assignment source pointers; not a theorem export",
+  "source_cutoff": "4c655fd387df1f2ed6c6408d71096ee8dba5a228",
+  "research_execution": "none authorized",
+  "cr11": "not present on fetched main at cutoff; prospective exchange only",
+  "frozen_direction_sha256": "058328ab499e94eed9937b671447fd9f994e277f70cd10e63ac78961e12e8eb7",
+  "sources": [
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-FPLAN1-01-files/prior-map.md",
+      "commit": "4c655fd387df1f2ed6c6408d71096ee8dba5a228",
+      "git_blob": "640082575240166c10943faa0c63a11ec10cbb89",
+      "sha256": "b99cfd5093f3f83a5a320061bce4dbb6aef0defe247c35a9936505779fbcfa36"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-FPLAN1-01-work.md",
+      "commit": "4c655fd387df1f2ed6c6408d71096ee8dba5a228",
+      "git_blob": "441550243d57de6ac21073d28ffc334a9821384c",
+      "sha256": "c33ad699511e4f1eda11f8bc5ab5ca5649cb88014d81933f233b5550d8c82c5a"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-SLOTH-01-work.md",
+      "commit": "4c655fd387df1f2ed6c6408d71096ee8dba5a228",
+      "git_blob": "6fc0c53df0eaaa59b3acd1b99ed8eb900654c3fd",
+      "sha256": "d7215c1693276ec91666a4c9b5eb9f1ae99a402b90d5ae2f7f6226d72992a263"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-FPLAN1-05-files/claim-register.md",
+      "commit": "4c655fd387df1f2ed6c6408d71096ee8dba5a228",
+      "git_blob": "aba4ce18f88a8d2ae26391276f32a9afb3729494",
+      "sha256": "7ecc187b861421ecb890669813c66aedc9b23db5addf7321447c6a6d093ae473"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-FPLAN1-05-files/results/FR01-results.md",
+      "commit": "4c655fd387df1f2ed6c6408d71096ee8dba5a228",
+      "git_blob": "f7a0df62e07ee485372d11c9f079eedfffe982a4",
+      "sha256": "b76156ce9cac2f20f66d7ff6f8e5100caaaa3a5af434fda9d10e60a40c78b2d7"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-FPLAN1-05-int.md",
+      "commit": "4c655fd387df1f2ed6c6408d71096ee8dba5a228",
+      "git_blob": "142d9d152caf0b8385bdcc36c535f7fed54c2ff1",
+      "sha256": "998b8406cbae590c9b7f36c7e59fd2f0da2b63b8040d901abb70488fdae1b72c"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-GECKO-06-work.md",
+      "commit": "4c655fd387df1f2ed6c6408d71096ee8dba5a228",
+      "git_blob": "628ea988897c3e8b0f2239f043f8841904686ce2",
+      "sha256": "74bb953e879e33e226aab76a856ddd6c0c2fb75f76140298a5b162f7781b84e7"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-GECKO-08-work.md",
+      "commit": "4c655fd387df1f2ed6c6408d71096ee8dba5a228",
+      "git_blob": "01834ed0a3afd596e3b7f0a690c26e43d7cb9740",
+      "sha256": "c182cc356cea3bd4125f2fc2bfadb9e497f6b8f7d0b8468784134aa0c26d3a5f"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-KOALA-06-work.md",
+      "commit": "4c655fd387df1f2ed6c6408d71096ee8dba5a228",
+      "git_blob": "bff6bcfc9f587ad56582bc38bb01ec8a47447164",
+      "sha256": "36188d9a6a62dff8cf9f205883ed8b87c8d3f572fbd531ff1d52cdc2cda4756f"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-MOOSE-02-work.md",
+      "commit": "4c655fd387df1f2ed6c6408d71096ee8dba5a228",
+      "git_blob": "15a545cec0a899cd9a51fbd3efac7ca72ba2e981",
+      "sha256": "4323948b97bab0f38d3e2e275a1fb366f3aa89fd6893c11f452be3e546ab558b"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-OKAPI-02-rev.md",
+      "commit": "4c655fd387df1f2ed6c6408d71096ee8dba5a228",
+      "git_blob": "b5a3fc031e7ab50e6034594a6a66ac054065dab6",
+      "sha256": "f902bd40fc86308801a1a1e2cbac7f3cc6cf9ece41992e5503ebe6af0120f228"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-PANDA-02-rev.md",
+      "commit": "4c655fd387df1f2ed6c6408d71096ee8dba5a228",
+      "git_blob": "fe0e06978ae0b2a1b4d1baeab61f44f90503cfc1",
+      "sha256": "c090f2cb4a11d7d54e992a00ca44ca29a8c0b24fc4fecb95867183714c6d997c"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-QUAIL-06-rev.md",
+      "commit": "4c655fd387df1f2ed6c6408d71096ee8dba5a228",
+      "git_blob": "d1761acbffc605083b4b4c558ee75db4e8548cfc",
+      "sha256": "1d3b9da61d792b57bf8e085b5c39ebcaf2644bb47c86d251332edc8b89fb814a"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-SLOTH-02-rev.md",
+      "commit": "4c655fd387df1f2ed6c6408d71096ee8dba5a228",
+      "git_blob": "a806a10b4fd9f5934a9144589f937fde114c88e8",
+      "sha256": "ed8a6cf87f29d73bb11a8a68d7ad39d010d528b236d9adcfd1c1e02daa2f3066"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-TAPIR-03-rev.md",
+      "commit": "4c655fd387df1f2ed6c6408d71096ee8dba5a228",
+      "git_blob": "571a6bff41794beb0a74f27851f3eb127e6709eb",
+      "sha256": "01b201cf9142c22770e42b7cbaccbbe62bda55c8084d9b24ca5d400d6251c107"
+    },
+    {
+      "path": "docs/research/integer-admissibility/descent-completion/order-apery-carry/results/OAC-exact-filter-results.md",
+      "commit": "4c655fd387df1f2ed6c6408d71096ee8dba5a228",
+      "git_blob": "64cdd41d72995abc4212960ea70ca84589954ad0",
+      "sha256": "e84e21dd70e1ba260b5f0fc28a42fd3771f7619199a7abe84354551a04716e3c"
+    },
+    {
+      "path": "docs/research/integer-admissibility/direct-exclusion/reciprocal-band-norm/results/RBN-arc-demand-results.md",
+      "commit": "4c655fd387df1f2ed6c6408d71096ee8dba5a228",
+      "git_blob": "405a12cfa7ac2e9843481213ae104fc08a48604a",
+      "sha256": "c6228c64f0f647967d35837bdf6140af72bd3638e8258b48dde13cbd7bbf7347"
+    },
+    {
+      "path": "docs/research/integer-admissibility/direct-exclusion/word-floor-exclusion/results/word-floor-exclusion-results.md",
+      "commit": "4c655fd387df1f2ed6c6408d71096ee8dba5a228",
+      "git_blob": "de2e2c350ad8316c960e2835272e83fd1f466bac",
+      "sha256": "5547128267ee31bbad5425d812d17751bf7f208177f03f37c6ed86877e94fad6"
+    },
+    {
+      "path": "docs/research/integer-admissibility/shared-research/tractable-row-atlas/results/TRA-all-row-structure-results.md",
+      "commit": "4c655fd387df1f2ed6c6408d71096ee8dba5a228",
+      "git_blob": "d08d6c0501acbdd5aec8fb136771edced1faca82",
+      "sha256": "c48276ccad869e614ef798393ebf566f51d981088d9c63bb8ccc08c4b767384f"
+    },
+    {
+      "path": "docs/research/integer-admissibility/shared-research/tractable-row-atlas/results/TRA-depth-mass-results.md",
+      "commit": "4c655fd387df1f2ed6c6408d71096ee8dba5a228",
+      "git_blob": "621977e6f102e782c103f143d1560db09fdbd1f8",
+      "sha256": "f19264edf0b1f2f4fb761650a0aec4c5110b88e2c61a3bd20b7dfa8ef76ee5b7"
+    }
+  ]
+}

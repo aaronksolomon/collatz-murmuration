@@ -1,0 +1,920 @@
+# AOP viability verdict
+
+I would now **close the current optimizer-bootstrap form of AOP as a general cycle-exclusion pathway**:
+
+[
+\boxed{
+\text{raw profile optimization}
++\text{independent matching}
++\text{fixed/sublinear-depth windows}
++\text{scalar delay metrics}
+}
+]
+
+cannot plausibly supply general closure.
+
+The optimizer exclusions at radii (34)–(38) remain exact and structurally useful, but they concern an exponentially thin part of the full-return language. AOP continues only after a substantial reorganization into one of two harder problems:
+
+[
+\boxed{
+\begin{array}{l}
+\text{profile-independent ballot-cylinder residue/gap theory},\
+\text{or}\
+\text{proper-first-hit modular anti-concentration over the full delay language}.
+\end{array}}
+]
+
+The packet already separates raw-envelope optimization from actual completion and warns that a feasible independent matching need not represent an orbit.  The new compute makes that separation decisive.
+
+---
+
+## 1. Immediate interpretation of the compute
+
+Three issues are now settled.
+
+### The radius audit is clean
+
+There is no convention error. The unrestricted minimum-modulus prefix fails coefficient ballot, while the balanced root-valid word gives only a deterministic persistence floor. The extra (9)–(10) radii are genuine arithmetic avoidance.
+
+### Root-minimum replay added no pruning for a reason
+
+On the one-even face, coefficient ballot already implies root-minimum. This is an exact theorem, proved below. Thus the reported zero root-minimum prunes are expected rather than accidental.
+
+### Scalar delay-to-lift monotonicity is dead
+
+At (K=3), (N=5), (D_K=5),
+
+[
+(0,1,3)\longmapsto
+(\max d,#{d_j>0},\Delta,L)
+=(0,0,0,4),
+]
+
+whereas delaying the final bit gives
+
+[
+(0,1,2)\longmapsto
+(1,1,4/27,2).
+]
+
+Indeed,
+
+[
+\rho_{\mathrm{mech}}=23,\qquad
+\rho_{\mathrm{delay}}=19,
+]
+
+and multiplication by (3^{-3}\pmod5) gives lifts (4) and (2).
+
+The exact positive-root lattice also moves in the adverse direction:
+
+[
+X_{\max}^{\mathrm{mech}}
+=\frac{23-32\cdot4}{5}=-21,
+]
+
+[
+X_{\max}^{\mathrm{delay}}
+=\frac{19-32\cdot2}{5}=-9.
+]
+
+Thus added delay can simultaneously:
+
+* increase every proposed complexity metric;
+* reduce the least lift;
+* move the exact starting-state lattice closer to positivity.
+
+This refutes any universal coordinatewise-monotone route based on
+
+[
+\max d,\qquad #{d_j>0},\qquad \Delta_K.
+]
+
+A subtler modular statistic remains possible, but the Occam version of the proper-first-hit route is closed.
+
+---
+
+# 2. Exact extension of the root-window theorem beyond (B^\star)
+
+Restrict first to the maximal-run face (b_1=z), so every even run has length one. Let (k\ge1) be an odd-run length. Its local-minimum map is
+
+[
+\boxed{
+F_k(x)
+======
+
+# \frac{3^k(x+1)-2^k}{2^{k+1}}
+
+\frac{3^k}{2^{k+1}}x
++
+\frac{3^k-2^k}{2^{k+1}}.
+}
+\tag{2.1}
+]
+
+The affine term is strictly positive.
+
+For a prefix
+
+[
+\mathbf k=(k_1,\ldots,k_R)
+]
+
+with preceding odd-run length (h), the same parity-prefix/CRT argument as AOP-R35 gives
+
+[
+\boxed{
+M_{h,\mathbf k}
+===============
+
+3^h2^{,1+\sum_{i=1}^R(k_i+1)}.
+}
+\tag{2.2}
+]
+
+The restriction (k_i\in{1,2}) is unnecessary for the modulus formula. A prescribed sequence of (R) one-even excursions, followed by an odd endpoint, fixes (1+\sum(k_i+1)) binary parity bits; the predecessor fixes the independent (3^h)-class.
+
+Define the excursion coefficient increment
+
+[
+e(k)
+====
+
+# k+1-k\lambda_3
+
+1-\beta_3k
+]
+
+and cumulative coefficient debt
+
+[
+s_j
+===
+
+\sum_{i=1}^j e(k_i).
+]
+
+Coefficient ballot is
+
+[
+s_j<0
+\qquad(1\le j\le R).
+\tag{2.3}
+]
+
+Equality cannot occur because (\beta_3) is irrational.
+
+The homogeneous multiplier through the first (j) excursions is
+
+[
+\prod_{i=1}^j\frac{3^{k_i}}{2^{k_i+1}}
+======================================
+
+2^{-s_j}>1.
+]
+
+Because every affine contribution in (2.1) is positive,
+
+[
+\boxed{
+s_j<0
+\Longrightarrow
+x_j>x_0.
+}
+\tag{2.4}
+]
+
+Therefore:
+
+[
+\boxed{
+\text{On the one-even face, coefficient ballot automatically implies
+the exact root-minimum condition.}
+}
+\tag{2.5}
+]
+
+This explains why the exact replay pruned zero ballot-valid optimizer cylinders.
+
+---
+
+# 3. Full-face ballot-cylinder pressure
+
+Let (\mathcal C_R) be the set of all sequences (k_i\ge1) satisfying (2.3), and define the total natural cylinder density
+
+[
+Z_R(h)
+:=
+\sum_{\mathbf k\in\mathcal C_R}
+\frac1{M_{h,\mathbf k}}.
+]
+
+Introduce independent geometric variables
+
+[
+\Pr(K=k)=2^{-k},
+\qquad k\ge1.
+]
+
+Then
+
+[
+\frac1{M_{h,\mathbf k}}
+=======================
+
+\frac1{3^h2^{R+1}}
+\prod_{i=1}^R2^{-k_i},
+]
+
+so exactly
+
+[
+\boxed{
+Z_R(h)
+======
+
+\frac{p_R}{3^h2^{R+1}},
+}
+\tag{3.1}
+]
+
+where
+
+[
+p_R
+===
+
+\Pr\left(
+\sum_{i=1}^j(1-\beta_3K_i)<0
+\text{ for every }1\le j\le R
+\right).
+]
+
+Now
+
+[
+\mathbb E[1-\beta_3K]
+=====================
+
+# 1-2\beta_3
+
+3-2\lambda_3
+<0.
+]
+
+Thus this weighted random walk has negative drift, and
+
+[
+p_R\downarrow p_\infty>0.
+]
+
+There is an explicit lower bound. Since
+
+[
+\mathbb E!\left[2^{1-\beta_3K}\right]
+=====================================
+
+2\sum_{k\ge1}\left(\frac13\right)^k
+=1,
+]
+
+the process (2^{s_j}) is a martingale. Condition on (K_1=3). The initial debt is
+
+[
+s_1=1-3\beta_3<0,
+]
+
+and the probability of ever returning to nonnegative debt is at most
+
+[
+2^{1-3\beta_3}
+==============
+
+\frac{16}{27}.
+]
+
+Hence
+
+[
+\boxed{
+p_\infty
+\ge
+\frac18\left(1-\frac{16}{27}\right)
+===================================
+
+\frac{11}{216}.
+}
+\tag{3.2}
+]
+
+Consequently,
+
+[
+\boxed{
+\frac{11}
+{216\cdot3^h2^{R+1}}
+\le
+Z_R(h)
+\le
+\frac1{3^h2^{R+1}}.
+}
+\tag{3.3}
+]
+
+This is the central new structural fact:
+
+[
+\boxed{
+\lim_{R\to\infty} Z_R(h)^{1/R}
+==============================
+
+\frac12.
+}
+\tag{3.4}
+]
+
+The unrestricted maximal-run ballot language has cylinder-pressure base (1/2).
+
+This is an exact density statement for the disjoint root-cylinder language. It does **not** prove that the particular interval
+
+[
+[2^{71},U_{n,u}^{\mathrm{ret}}]
+]
+
+contains a survivor; that requires control of the actual residue phases. It does show the size of the arithmetic hole that an all-miss theorem must create.
+
+---
+
+# 4. These prefixes genuinely extend to full coefficient-first-return words
+
+The pressure language is not an artifact of prefixes that cannot meet the row totals.
+
+Put
+
+[
+a=2z-u,\qquad b=u-z.
+]
+
+Suppose a ballot prefix has (R) runs and
+
+[
+K=\sum_{i=1}^Rk_i
+]
+
+odd steps. Define
+
+[
+q_2=b+R-K,
+\qquad
+q_1=a+K-2R.
+\tag{4.1}
+]
+
+When (q_1,q_2\ge0), appending
+
+[
+\underbrace{2,\ldots,2}*{q_2}
+\quad
+\underbrace{1,\ldots,1}*{q_1}
+]
+
+gives exactly
+
+[
+R+q_1+q_2=z
+]
+
+runs and
+
+[
+K+2q_2+q_1=u
+]
+
+odd steps.
+
+The (2)-runs have negative coefficient increment
+
+[
+e(2)=3-2\lambda_3<0,
+]
+
+so they first deepen the debt. The final (1)-runs have positive increment
+
+[
+e(1)=2-\lambda_3.
+]
+
+On every strict upper-record row,
+
+[
+\varepsilon<2-\lambda_3.
+]
+
+Since the completed word has total coefficient sum (\varepsilon), its penultimate excursion endpoint has sum
+
+[
+\varepsilon-(2-\lambda_3)<0.
+]
+
+Thus no proper prefix crosses zero.
+
+Therefore:
+
+[
+\boxed{
+q_1,q_2\ge0
+\Longrightarrow
+\text{the prefix extends to a full coefficient-first-return word.}
+}
+\tag{4.2}
+]
+
+For (R=o(u)) and (K=O(R)), these inequalities hold automatically because (a,b=\Theta(u)).
+
+---
+
+## A small-defect completion is also available
+
+The preceding extension is coefficient-valid but not defect-efficient. A sharper construction shows that any short ballot prefix can be rejoined to the mechanical word with only (O(R)) additional defect.
+
+After (K) odd steps and (R) completed one-even excursions, define the mechanical backlog
+
+[
+D
+=
+
+\lfloor\beta_3K\rfloor-R
+\ge0.
+\tag{4.3}
+]
+
+Append (k=1) excursions until (D=0). Under one such excursion,
+
+[
+D\longmapsto
+D+
+\bigl(\lfloor\beta_3(K+1)\rfloor-\lfloor\beta_3K\rfloor\bigr)-1.
+]
+
+Because
+
+[
+\frac12<\beta_3<\frac23,
+]
+
+the mechanical increment sequence cannot contain three consecutive ones. Thus (D) decreases at least once every three appended (1)-runs, and alignment occurs after at most
+
+[
+3D
+]
+
+additional runs. Once (D=0), follow the mechanical word to the terminal coefficient crossing.
+
+The prefix contributes at most (K/3) to mechanical defect, and the catch-up contributes at most (D). Hence the completed word can be chosen with
+
+[
+\boxed{
+\Delta_{\mathrm{full}}
+\le
+\frac K3+D
+\le
+\left(\frac13+\beta_3\right)K.
+}
+\tag{4.4}
+]
+
+For the pressure-dominant prefixes (K\sim2R),
+
+[
+\Delta_{\mathrm{full}}=O(R).
+]
+
+At the relevant growing-window scale
+
+[
+R=O!\left(\log\frac{u}{\varepsilon}\right)=o(u),
+]
+
+this changes the return ceiling only by a relative (o(1)):
+
+[
+\frac{
+U^{\mathrm{ret}}-U^{\mathrm{ret}}_{\Delta}
+}{
+U^{\mathrm{ret}}
+}
+=
+
+O!\left(\frac Ru\right).
+\tag{4.5}
+]
+
+Thus exact defect completion does not collapse the pressure language merely by shrinking the interval.
+
+---
+
+# 5. The relevant profile depth grows linearly with window radius
+
+Under the geometric cylinder measure,
+
+[
+\mathbb E[(K-2)_+]
+==================
+
+# \sum_{k\ge3}(k-2)2^{-k}
+
+\frac12.
+]
+
+Let
+
+[
+S_R
+===
+
+\sum_{i=1}^R(k_i-2)_+
+]
+
+be the prefix deep-tail mass. By the strong law,
+
+[
+\frac{S_R}{R}\longrightarrow\frac12
+]
+
+almost surely. Since the infinite ballot event has positive probability, the same concentration holds within the surviving ballot-cylinder mass:
+
+[
+\boxed{
+\frac{
+\displaystyle
+\sum_{\substack{\mathbf k\in\mathcal C_R\
+|S_R/R-1/2|<\eta}}
+M_{h,\mathbf k}^{-1}
+}{
+Z_R(h)
+}
+\longrightarrow1
+\qquad(\eta>0).
+}
+\tag{5.1}
+]
+
+Therefore the pressure-dominant prefixes have
+
+[
+\boxed{S_R\sim R/2.}
+\tag{5.2}
+]
+
+This gives a rigorous interpretation of the (B^{(1)},B^{(2)},B^{(3)}) caps:
+
+> Fixed-depth searches are not approaching the dominant survivor language. At the radius where a profile-independent window could become decisive, the relevant depth is itself growing proportionally to the radius.
+
+The depth-adjusted ceiling penalty is only (O(R)), while its numerator is (\Theta(u)), so it does not offset this entropy.
+
+---
+
+# 6. Optimizer and shallow-profile windows are exponentially negligible
+
+For the optimizer alphabet (k\in{1,2}), let (q_j) count (2)-runs among the first (j) symbols. Coefficient ballot is
+
+[
+q_j\ge\lceil\rho j\rceil,
+\qquad
+\rho
+====
+
+# \frac{2-\lambda_3}{\lambda_3-1}
+
+0.709511291351455\ldots .
+]
+
+The optimizer cylinder partition has exponential rate
+
+[
+\boxed{
+q_\star
+=======
+
+\frac{\exp(H(\rho))}
+{4,2^\rho}
+==========
+
+0.279290888954511\ldots ,
+}
+\tag{6.1}
+]
+
+where (H) is binary entropy in natural logarithms.
+
+The same exponential upper rate applies whenever
+
+[
+S_R=o(R),
+]
+
+because only (o(R)) symbols can lie beyond (2), and they change the ballot debt and combinatorics only subexponentially.
+
+By comparison, the unrestricted maximal-run face has rate (1/2). Hence
+
+[
+\boxed{
+\frac{\text{shallow-profile cylinder mass}}
+{\text{full-face cylinder mass}}
+\le
+\left(2q_\star+o(1)\right)^R,
+}
+]
+
+with
+
+[
+2q_\star
+========
+
+0.558581777909023\ldots .
+\tag{6.2}
+]
+
+At (R=38),
+
+[
+(2q_\star)^{38}
+===============
+
+2.45\times10^{-10}.
+]
+
+Up to polynomial factors, the optimizer and every fixed-depth extension account for only about one part in four billion of the full maximal-run ballot-cylinder mass at that radius.
+
+This is the decisive no-go for sequentially continuing
+
+[
+B^\star,\ B^{(1)},\ B^{(2)},\ B^{(3)},\ldots .
+]
+
+---
+
+# 7. Run length four is the minimal finite-language phase transition
+
+There is a particularly useful finite fail-first sublanguage.
+
+Restrict to
+
+[
+k\in{1,2,3,4}.
+]
+
+Its per-symbol cylinder weights sum to
+
+[
+\frac14+\frac18+\frac1{16}+\frac1{32}
+=====================================
+
+\frac{15}{32}.
+]
+
+After normalization, the symbol probabilities are
+
+[
+\left(\frac8{15},\frac4{15},\frac2{15},\frac1{15}\right),
+]
+
+with mean odd-run length
+
+[
+\mathbb E K
+===========
+
+\frac{26}{15}.
+]
+
+Since
+
+[
+\frac{26}{15}
+
+>
+
+# \frac1{\beta_3}
+
+1.709511291351455\ldots ,
+]
+
+the coefficient walk already has negative mean. Therefore its ballot-survival probability tends to a positive constant, and
+
+[
+\boxed{
+Z_R^{(\le4)}
+============
+
+\Theta!\left(\left(\frac{15}{32}\right)^R\right).
+}
+\tag{7.1}
+]
+
+By contrast, for (k\le3),
+
+[
+\mathbb E K=\frac{11}{7}<\frac1{\beta_3},
+]
+
+so ballot survival still requires a large deviation.
+
+Thus:
+
+[
+\boxed{
+k=4
+\text{ is the smallest bounded alphabet at which the window language
+enters the full negative-drift regime.}
+}
+\tag{7.2}
+]
+
+This is the correct finite PoC language. It already has linear expected depth,
+
+[
+\mathbb E[(K-2)_+]=\frac4{15}
+]
+
+per symbol, while avoiding unbounded run lengths.
+
+---
+
+# 8. Consequences for the six computed rows
+
+Let
+
+[
+W_{n,u}
+=======
+
+U_{n,u}^{\mathrm{ret}}-2^{71}
+]
+
+be the return-interval width.
+
+Ignoring only constant and polynomial factors, the natural cylinder-pressure radii for the six rows are approximately:
+
+| Language                 | Pressure base | Radius range |
+| ------------------------ | ------------: | -----------: |
+| Optimizer / (S_R=o(R))   |   (0.2792909) |    (38)–(44) |
+| Bounded alphabet (k\le4) |       (15/32) |    (64)–(74) |
+| All one-even runs        |         (1/2) |    (70)–(81) |
+
+The optimizer exclusions at (34)–(38) are compatible with the first scale after accounting for ballot polynomial factors and favorable residue phases.
+
+They say almost nothing about the second and third scales.
+
+At (R=38), even the crude full-face lower pressure corresponds, under translation averaging, to roughly (3.3\times10^7) candidate roots for the smallest interval and (6.0\times10^{10}) for the largest. This is **not** a pointwise survivor theorem for the actual intervals, but it quantifies the discrepancy burden:
+
+[
+\boxed{
+\text{full-face exclusion near }R=38
+\text{ would require an enormous arithmetic hole,
+not merely profile or budget pruning.}
+}
+]
+
+The state-cap behavior for (B^{(1)},B^{(2)},B^{(3)}) is therefore not just an implementation issue. It is an early manifestation of the exponential pressure change.
+
+---
+
+# 9. What is now rigorously closed
+
+## 9.1 The R34 optimizer bootstrap
+
+Even where R34 restores the independent-matching maximizer to (B^\star), it does not transfer an actual suboptimal-profile orbit to an actual optimizer orbit. The matching relaxation is deliberately counterfactual. Moreover, restoration becomes incompatible with the window scale once the cylinder modulus grows to first order. The packet’s matching-loss theorem is explicitly limited to the independent relaxation. 
+
+Thus R34 cannot bootstrap the optimizer window exclusions to general cycles.
+
+## 9.2 Fixed or sublinear profile-depth enumeration
+
+The pressure theorem proves that every (S_R=o(R)) hierarchy is exponentially negligible. Continuing (S=4,5,\ldots) sequentially is not a route toward the dominant language.
+
+## 9.3 Scalar delay-complexity lower bounds for the first-hit lift
+
+The (K=3) reversal refutes monotonicity in each tested scalar separately and jointly. The proper-first-hit interface remains exact, but any continuation must use the modular arrangement of delayed terms, not their amount alone. The established lift/budget theorem itself makes no monotonicity claim. 
+
+## 9.4 Further constant improvement in independent matching
+
+The issue is no longer the constant (144), (320), or (1944). Independent matching is too relaxed to condition the actual profile, while full recurrence collapses back to closure. 
+
+---
+
+# 10. The only serious AOP continuation
+
+The full-return route now requires a theorem about the actual residue set
+
+[
+\mathscr U_R
+============
+
+\bigcup_{\mathbf k\in\mathcal C_R}
+\left(
+r_{\mathbf k}
++
+M_{h,\mathbf k}\mathbb Z
+\right),
+]
+
+not merely its density.
+
+The shortest fail-first target is the finite alphabet (k\le4). Define
+
+[
+\mathscr U_R^{(4)}
+]
+
+using all coefficient-ballot prefixes with (k_i\in{1,2,3,4}), with no fixed profile depth.
+
+The relevant object is its maximum Archimedean gap
+
+[
+G_R^{(4)}
+=========
+
+\sup{
+b-a:
+(a,b)\cap\mathscr U_R^{(4)}=\varnothing
+}.
+]
+
+A theorem of the form
+
+[
+\boxed{
+G_R^{(4)}
+\le
+C R^A\left(\frac{32}{15}\right)^R
+}
+\tag{10.1}
+]
+
+would prove deterministic prefix persistence until approximately the (64)–(74) radius range on the six rows. It would kill any substantially earlier row-uniform window exclusion.
+
+Conversely, if the actual return intervals repeatedly become holes far before that pressure scale, the next theorem would have to explain a highly nonrandom alignment between:
+
+* the lower endpoint (2^{71});
+* the return ceiling;
+* the (2)-adic parity-prefix residue;
+* the predecessor (3^h)-class;
+* and coefficient-ballot order.
+
+That would be a genuine AOP residue-gap theorem.
+
+The appropriate Codex PoC is therefore:
+
+1. Build the exact (k\le4) ballot-cylinder trie without fixing (S).
+2. Represent unions symbolically rather than enumerating source states.
+3. Track exact interval intersections, least roots, maximum gaps, and residue counts.
+4. Test the smallest row first through a staged radius well beyond (38).
+5. Stop if symbolic state growth remains essentially exponential and no gap recurrence or automaton compression appears.
+
+This is the minimal finite language that exhibits the real asymptotic difficulty. A failure to control it is strong grounds to close the full-return AOP route.
+
+---
+
+# 11. Proper first hit
+
+The proper-first-hit branch remains mathematically separate. Its exact target is still
+
+[
+\operatorname{Lift}*K(w)
+\ge
+\mathcal B*{K;n,u}
+]
+
+for (K<u), or an equivalent endpoint-cylinder lower bound. 
+
+The new reversal says that this cannot be obtained from a monotone function of delay magnitude, support, or mechanical defect. The remaining object is a modular subset-sum:
+
+[
+3^{-K}\rho(w)
+\pmod{D_K}
+]
+
+over a huge coefficient-ballot delay cone. A viable theorem would need genuine modular anti-concentration, inverse-additive structure, or a character estimate tied to the budget. That is a high-difficulty global arithmetic problem, not a continuation of the small-shell monotonicity heuristic.
+
+The terminal-even branch still has no short contradiction beyond the previously derived extreme scale floor, so it remains correctly deprioritized.
+
+---
+
+# Final assessment
+
+The strongest defensible statement is:
+
+[
+\boxed{
+\begin{gathered}
+\text{AOP as an optimizer/matching/window bootstrap is nonviable for general closure.}\
+\text{The exact optimizer exclusions remain valid finite subclass theorems.}\
+\text{AOP can continue only as a profile-independent residue-gap or}\
+\text{proper-first-hit modular anti-concentration program.}
+\end{gathered}}
+]
+
+The profile-independent full-return version is no longer a packing simplification in the original sense. Its unrestricted cylinder tree is essentially a compressed coefficient-stopping computation over an enormous interval. The packet already notes that coefficient-stopping comparisons do not themselves provide AOP closure. 
+
+The most rational final AOP test is therefore the unrestricted (k\le4) symbolic cylinder problem. No further (B^{(S)}) sequence, broad transition census, or matching-constant optimization is indicated. If the (k\le4) language does not reveal a theorem-level residue-gap structure, AOP should be retained as a substantial structural layer but closed as the primary cycle-exclusion program.

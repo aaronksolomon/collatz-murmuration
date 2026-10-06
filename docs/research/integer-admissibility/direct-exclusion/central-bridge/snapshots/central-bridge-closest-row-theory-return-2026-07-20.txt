@@ -1,0 +1,1401 @@
+# Main finding
+
+The large-(n) search produces one exact simplification stronger than an asymptotic estimate:
+
+[
+\boxed{
+M\le 2
+\quad\Longrightarrow\quad
+0<\varepsilon=n-u\log_2 3<1.
+}
+]
+
+Consequently, every coprime low-height cycle candidate lies on the single closest positive-(D) row
+
+[
+\boxed{
+n=\left\lceil u\log_2 3\right\rceil.
+}
+\tag{1}
+]
+
+In particular, the possible (M=2) “next row”
+
+[
+n=\left\lceil u\log_2 3\right\rceil+1
+]
+
+can be excluded algebraically. This removes an entire row family and makes the mechanical word asymptotically row-independent.
+
+The 22 remaining negative actual-orientation records at (n=46,65) therefore should not influence the architecture of the proof. They are already far below the exact finite front
+
+[
+n\le114{,}208{,}327{,}603
+\Longrightarrow
+\text{no nontrivial positive cycle}.
+]
+
+The live cycle domain in fact has (u>1.375\times10^{11}) and (n>2.179\times10^{11}).  
+
+Everything below concerns the coprime branch where the boundary polynomial and integral repayment quotient have been established.
+
+---
+
+# 1. Exact closest-row theorem
+
+Put
+
+[
+\lambda=\log_2 3,\qquad
+\varepsilon=n-u\lambda,
+]
+
+and retain the notation
+
+[
+\alpha=2^{1/u},
+\qquad
+\rho=2^{\varepsilon/u}=\alpha^\varepsilon.
+]
+
+For (M\le2), admissibility forces the repayment polynomial (B) to be coefficientwise positive. Write
+
+[
+B=\partial_u U,
+]
+
+so that
+
+[
+U_0<U_1<\cdots<U_{u-1}<2U_0.
+]
+
+Its positive coefficients are
+
+[
+2U_0-U_{u-1},
+\quad
+U_1-U_0,\ldots,U_{u-1}-U_{u-2}.
+]
+
+They sum to
+
+[
+B(1)=U_0.
+]
+
+Since there are (u) positive integral coefficients,
+
+[
+\boxed{U_0\ge u.}
+\tag{2}
+]
+
+The odd coordinates are
+
+[
+x_{\tau(r)}
+===========
+
+2^{H_r-M}U_r.
+]
+
+Because the height bands differ by factors of two and the (U_r)'s lie in one octave, the smallest odd coordinate is
+
+[
+x_{\min}=\frac{U_0}{2^M}.
+]
+
+Thus
+
+[
+\boxed{x_{\min}\ge \frac{u}{2^M}.}
+\tag{3}
+]
+
+This already proves the result for (M=1).
+
+## Height one
+
+The torus closure identity gives
+
+[
+\varepsilon
+===========
+
+\sum_{t=0}^{u-1}
+\log_2\left(1+\frac1{3x_t}\right).
+]
+
+Using (x_t\ge u/2),
+
+[
+\varepsilon
+\le
+u\log_2\left(1+\frac{2}{3u}\right)
+<
+\frac{2}{3\log 2}
+=================
+
+0.961796\ldots<1.
+]
+
+Hence (M=1) implies (1).
+
+The packet’s exact torus closure is recorded at .
+
+---
+
+# 2. Height two: exclusion of the next row
+
+The (M=2) case admits a stronger argument using spans, coefficient divisibility, and bridge area simultaneously.
+
+Put
+
+[
+a=\alpha-1,
+\qquad
+r=\rho-1.
+]
+
+Suppose, toward contradiction, that
+
+[
+\varepsilon>1.
+]
+
+Then
+
+[
+\rho=\alpha^\varepsilon>\alpha,
+\qquad
+r>a.
+\tag{4}
+]
+
+Let the (K) boundary sources divide the repayment coefficient cycle into spans of lengths
+
+[
+m_1,\ldots,m_K,
+\qquad
+\sum_i m_i=u.
+]
+
+Let (y_i\in\mathbb Z_{>0}) be the contracted amplitudes and (\sigma_i) their oriented exponent starts. Define
+
+[
+S_m(\rho)=1+\rho+\cdots+\rho^{m-1}.
+]
+
+The exact positive repayment identity can be written
+
+[
+\boxed{
+Q(\alpha)
+=========
+
+3r
+\sum_{i=1}^K
+\alpha^{\sigma_i}y_i
+3^{m_i-1}S_{m_i}(\rho).
+}
+\tag{5}
+]
+
+For (M=2), the boundary-area identity is
+
+[
+\boxed{
+Q(\alpha)
+=========
+
+4\left[1-a\mathcal A_\alpha(L)\right],
+}
+\tag{6}
+]
+
+where
+
+[
+\mathcal A_\alpha(L)
+====================
+
+\sum_{s=0}^{u-1}
+(1-2^{-H_s})\alpha^{u-1-s}.
+]
+
+Let
+
+[
+A(L)=\sum_s(1-2^{-H_s}).
+]
+
+Since every weight in (\mathcal A_\alpha) is at least one,
+
+[
+\mathcal A_\alpha(L)\ge A(L).
+\tag{7}
+]
+
+## 2.1 Baseline span cost
+
+Each span covers (m_i) exponent residues. When (m_i=1),
+
+[
+\alpha^{\sigma_i}3^{m_i-1}S_{m_i}
+=================================
+
+\alpha^{\sigma_i},
+]
+
+which exactly pays for its one exponent.
+
+For (m_i\ge2),
+
+[
+\alpha^{\sigma_i}3^{m_i-1}S_{m_i}
+\ge
+m_i3^{m_i-1}.
+]
+
+The sum of the (\alpha)-weights of the (m_i) exponent residues in that span is less than (2m_i). Therefore
+
+[
+\alpha^{\sigma_i}3^{m_i-1}S_{m_i}
+\ge
+\sum_{s\text{ in span }i}\alpha^s
++
+2(m_i-1).
+]
+
+Summing over all spans and using
+
+[
+\sum_{s=0}^{u-1}\alpha^s
+========================
+
+# \frac{\alpha^u-1}{\alpha-1}
+
+\frac1a
+]
+
+gives
+
+[
+\boxed{
+\sum_i
+\alpha^{\sigma_i}3^{m_i-1}S_{m_i}
+\ge
+\frac1a+2(u-K).
+}
+\tag{8}
+]
+
+The term (2(u-K)) is the exact coarse penalty for merging unit spans into longer spans.
+
+---
+
+## 2.2 Divisibility forces amplitude cost
+
+The contracted equations are
+
+[
+2^{A_i}y_i-3^{m_i}y_{i+1}=q_i.
+\tag{9}
+]
+
+Let
+
+[
+E_2=#{i:2\mid q_i},
+\qquad
+E_3=#{i:3\mid q_i}.
+]
+
+If (2\mid q_i), equation (9) forces
+
+[
+2\mid y_{i+1}.
+]
+
+If (3\mid q_i), it forces
+
+[
+3\mid y_i.
+]
+
+If both conditions hit the same amplitude, that amplitude is divisible by (6), and
+
+[
+y_i-1\ge5\ge1+2.
+]
+
+Consequently,
+
+[
+\boxed{
+\sum_i(y_i-1)\ge E_2+2E_3.
+}
+\tag{10}
+]
+
+Since every normalized span coefficient in (5) is at least one, (8) and (10) imply
+
+[
+\boxed{
+Q(\alpha)
+\ge
+3r
+\left[
+\frac1a+2(u-K)+E_2+2E_3
+\right].
+}
+\tag{11}
+]
+
+---
+
+## 2.3 A coefficient–area incidence inequality
+
+For internal ordinary-(r) height transitions, let
+
+[
+N_{01},\quad N_{02},\quad N_{12}
+]
+
+count transitions between the indicated height levels.
+
+For (M=2), the dyadic source values are:
+
+[
+0\leftrightarrow1
+\quad\Longrightarrow\quad
+q=\pm2,
+]
+
+[
+1\leftrightarrow2
+\quad\Longrightarrow\quad
+q=\pm1,
+]
+
+[
+0\leftrightarrow2
+\quad\Longrightarrow\quad
+q=\pm3.
+]
+
+Therefore
+
+[
+E_2\ge N_{01},
+\qquad
+E_3\ge N_{02}.
+\tag{12}
+]
+
+There are (K-1) internal height transitions:
+
+[
+N_{01}+N_{02}+N_{12}=K-1.
+\tag{13}
+]
+
+If (N_h) is the number of residues at height (h), then
+
+[
+4A(L)=2N_1+3N_2.
+]
+
+Each vertex in the linear height path is incident to at most two transition edges. Charging half its area weight to each incident transition gives
+
+[
+4A(L)
+\ge
+N_{01}
++\frac32N_{02}
++\frac52N_{12}.
+\tag{14}
+]
+
+Combining (12) and (14),
+
+[
+\begin{aligned}
+3(E_2+2E_3)+4A(L)
+&\ge
+3N_{01}+6N_{02}
++N_{01}+\frac32N_{02}+\frac52N_{12}\
+&\ge
+\frac52(N_{01}+N_{02}+N_{12}).
+\end{aligned}
+]
+
+Hence
+
+[
+\boxed{
+3(E_2+2E_3)+4A(L)
+\ge
+\frac52(K-1).
+}
+\tag{15}
+]
+
+This is the important area–pin tradeoff:
+
+* using levels (0) and (1) cheaply in area produces even sources and hence even amplitudes;
+* avoiding those sources by using levels (1) and (2) increases bridge area;
+* direct (0\leftrightarrow2) transitions are even more expensive through divisibility by (3).
+
+There is no low-area, low-pin-cost escape.
+
+---
+
+## 2.4 Contradiction
+
+From (6)–(7),
+
+[
+4\ge Q(\alpha)+4aA(L).
+]
+
+Using (11), (r>a), and (15),
+
+[
+\begin{aligned}
+4
+&\ge
+\frac{3r}{a}
++
+6r(u-K)
++
+3r(E_2+2E_3)
++
+4aA(L)\
+&>
+3+
+6r(u-K)
++
+\frac52a(K-1).
+\end{aligned}
+\tag{16}
+]
+
+Since
+
+[
+6r>\frac52a,
+]
+
+the expression
+
+[
+6r(u-K)+\frac52a(K-1)
+]
+
+is minimized at (K=u). Therefore
+
+[
+4
+
+>
+
+3+\frac52a(u-1).
+\tag{17}
+]
+
+But for (u\ge3),
+
+[
+a=2^{1/u}-1>\frac{\log2}{u},
+]
+
+so
+
+[
+\frac52a(u-1)
+
+>
+
+\frac52\left(1-\frac1u\right)\log2
+
+>
+
+1.
+
+]
+
+The case (u=2) follows directly from
+
+[
+\frac52(\sqrt2-1)>1.
+]
+
+Thus (17) is impossible.
+
+We have proved:
+
+## Theorem A — low-height closest-row theorem
+
+For every coprime, least-period, integer-admissible nonzero legal bridge with (M\le2),
+
+[
+\boxed{
+0<\varepsilon<1,
+\qquad
+n=\left\lceil u\log_2 3\right\rceil.
+}
+\tag{18}
+]
+
+This theorem removes the entire (M=2) second-row channel. It also shows that the small negative span–pin records should not be repaired through increasingly elaborate special-case pinning.
+
+---
+
+# 3. Immediate large-row consequences
+
+From now on,
+
+[
+n=\lceil u\lambda\rceil,
+\qquad
+0<\varepsilon<1.
+]
+
+Therefore
+
+[
+\boxed{1<\rho<\alpha,}
+\tag{19}
+]
+
+and
+
+[
+\frac zu
+========
+
+\lambda-1+\frac{\varepsilon}{u}.
+\tag{20}
+]
+
+Put
+
+[
+\theta=\lambda-1=\log_2(3/2).
+]
+
+Thus the mechanical slope is
+
+[
+\boxed{
+\frac zu=\theta+O(1/u),
+}
+\tag{21}
+]
+
+with a one-sided error strictly between (0) and (1/u).
+
+This is a major simplification: all live low-height rows approach one fixed irrational mechanical system.
+
+---
+
+# 4. The mechanical word has a fixed short grammar
+
+One has the exact inequalities
+
+[
+\frac12<\theta<\frac35.
+]
+
+Indeed,
+
+[
+\frac32>\sqrt2
+]
+
+and
+
+[
+\left(\frac32\right)^5=\frac{243}{32}<8=2^3.
+]
+
+Since the row correction is (<1/u), throughout the imported cycle domain,
+
+[
+\boxed{
+\frac12<\frac zu<\frac35.
+}
+\tag{22}
+]
+
+For the lower-mechanical increments
+
+[
+a_t
+===
+
+## \left\lfloor\frac{(t+1)z}{u}\right\rfloor
+
+\left\lfloor\frac{tz}{u}\right\rfloor,
+]
+
+this implies:
+
+[
+\boxed{\text{(00) cannot occur in }a,}
+\tag{23}
+]
+
+because every two consecutive increments contain at least one (1), and
+
+[
+\boxed{\text{(111) cannot occur in }a,}
+\tag{24}
+]
+
+because every three consecutive increments contain at most two (1)'s.
+
+Thus the row-dependent mechanical side of the contracted system already collapses to a binary grammar with:
+
+* isolated zeroes;
+* runs of ones of length at most two.
+
+For short spans,
+
+[
+\begin{array}{c|c}
+m& A=m+#{a=1}\ \hline
+1&1\text{ or }2\
+2&3\text{ or }4\
+3&4\text{ or }5.
+\end{array}
+\tag{25}
+]
+
+The reported (88.47%) of spans with (m\le3) therefore live on only six ((m,A)) skeletons. The (1{,}353) observed transition types largely reflect source and adjacent-pin decoration, not fundamentally different mechanical behavior.
+
+---
+
+# 5. Large rows force short spans and dense boundary rank
+
+The exact span identity gives, for every span,
+
+[
+3^{m_i}\bigl(\rho^{m_i}-1\bigr)\le Q(\alpha)\le4.
+]
+
+Since
+
+[
+\rho^{m}-1\ge m(\rho-1),
+]
+
+we have
+
+[
+\boxed{
+m_i3^{m_i}(\rho-1)\le4.
+}
+\tag{26}
+]
+
+The only difficulty is how small (\rho-1) can be. This naturally splits the closest rows into generic and exceptional Diophantine classes.
+
+---
+
+## 5.1 Generic closest rows
+
+Suppose
+
+[
+\frac nu
+]
+
+is not a continued-fraction convergent of (\lambda=\log_2 3). Since (\gcd(n,u)=1), Legendre’s theorem gives
+
+[
+\left|\frac nu-\lambda\right|
+=============================
+
+\frac{\varepsilon}{u}
+\ge
+\frac1{2u^2}.
+]
+
+Therefore
+
+[
+\varepsilon\ge\frac1{2u}.
+]
+
+Since
+
+[
+\rho-1
+======
+
+e^{\varepsilon\log2/u}-1
+\ge
+\frac{\varepsilon\log2}{u},
+]
+
+we obtain
+
+[
+\boxed{
+\rho-1
+\ge
+\frac{\log2}{2u^2}.
+}
+\tag{27}
+]
+
+Substitution into (26) gives
+
+[
+m_i3^{m_i}
+\le
+\frac{8u^2}{\log2}.
+]
+
+In particular,
+
+[
+\boxed{
+m_{\max}
+\le
+2\log_3u+O(1).
+}
+\tag{28}
+]
+
+Consequently,
+
+[
+\boxed{
+K\ge
+\frac{u}{2\log_3u+O(1)}.
+}
+\tag{29}
+]
+
+Thus on every nonconvergent closest row:
+
+[
+\boxed{
+m_{\max}=O(\log u),
+\qquad
+K=\Omega(u/\log u).
+}
+]
+
+This is elementary apart from the standard continued-fraction theorem.
+
+---
+
+## 5.2 Upper-convergent rows
+
+If
+
+[
+\varepsilon<\frac1{2u},
+]
+
+then (n/u) must be an upper continued-fraction convergent of (\lambda). These are the genuine Diophantine-exceptional rows.
+
+Let an explicit two-logarithm estimate be written
+
+[
+\Lambda
+=======
+
+# n\log2-u\log3
+
+\varepsilon\log2
+\ge
+e^{-\mathcal L(u)}.
+\tag{30}
+]
+
+Then
+
+[
+\rho-1
+======
+
+e^{\Lambda/u}-1
+\ge
+\frac{e^{-\mathcal L(u)}}u.
+]
+
+Equation (26) yields
+
+[
+\boxed{
+m_{\max}
+\le
+\frac{\mathcal L(u)+\log(4u)}{\log3}.
+}
+\tag{31}
+]
+
+The explicit two-logarithm estimates of Laurent and Gouillon supply suitable concrete choices of (\mathcal L); the latter was developed specifically to improve explicit constants for forms in two logarithms. ([Journals de Théorie des Nombres][1])
+
+Using the uniform Laurent-style specialization already introduced in the previous work gives
+
+[
+m_{\max}=O((\log u)^2).
+]
+
+The sharper asymptotic Gouillon specialization gives the expected
+
+[
+m_{\max}=O(\log u)
+]
+
+once its asymptotic parameter regime is entered.
+
+Thus even the exceptional upper-convergent branch has only polylogarithmic repayment spans.
+
+---
+
+# 6. Pinning also becomes local
+
+From one term of the positive span identity,
+
+[
+\alpha^{\sigma_i}
+y_i3^{m_i}
+(\rho^{m_i}-1)
+\le4.
+]
+
+Therefore
+
+[
+\boxed{
+y_i\le\frac{4}{3(\rho-1)}.
+}
+\tag{32}
+]
+
+A two-sided pin window of radius (R) determines (y_i) modulo at least
+
+[
+2^R3^R=6^R.
+]
+
+Hence (y_i) is uniquely determined once
+
+[
+6^R>\frac4{3(\rho-1)}.
+\tag{33}
+]
+
+For generic nonconvergent rows, (27) gives
+
+[
+\boxed{
+R_{\rm pin}
+\le
+2\log_6u+O(1).
+}
+\tag{34}
+]
+
+For an upper-convergent row,
+
+[
+\boxed{
+R_{\rm pin}
+\le
+\frac{\mathcal L(u)+\log(4u/3)}{\log6}+1.
+}
+\tag{35}
+]
+
+Thus:
+
+[
+\boxed{
+\begin{array}{ll}
+\text{generic closest row:}
+&
+R_{\rm pin}=O(\log u),[1mm]
+\text{upper convergent:}
+&
+R_{\rm pin}=O((\log u)^2)
+\text{ under the uniform two-log bound.}
+\end{array}}
+\tag{36}
+]
+
+There is no need for an unbounded hierarchy of ad hoc one-step pin corrections. At a polylogarithmic radius, the exact amplitude is already determined.
+
+---
+
+# 7. The determining window is physically microscopic
+
+For (M\le2),
+
+[
+\gamma_t=a_t+L_t-L_{t+1}\le3.
+]
+
+Thus one odd-to-odd step occupies at most four physical phases.
+
+A two-sided pin window of radius (R_{\rm pin}) crosses at most
+
+[
+2R_{\rm pin}m_{\max}
+]
+
+odd steps, hence at most
+
+[
+\boxed{
+8R_{\rm pin}m_{\max}
+}
+\tag{37}
+]
+
+physical phases.
+
+Therefore:
+
+[
+\boxed{
+\begin{array}{ll}
+\text{generic rows:}
+&
+\text{physical determining length }O((\log u)^2),[1mm]
+\text{upper convergent rows:}
+&
+O((\log u)^4)
+\text{ under the uniform Laurent bound.}
+\end{array}}
+\tag{38}
+]
+
+Both are (o(n)).
+
+This matters because the packet gives phasewise lift-zero throughout the final cycle domain:
+
+[
+X_j=R_j<2^n,\qquad
+\upsilon_j=\kappa_j=0
+]
+
+for every phase once (n\ge505). 
+
+It also gives a macroscopic all-root reciprocal-cut band for sufficiently large rows. 
+
+Hence every exact local determining window can be placed deep inside a reciprocal cut, with a margin of order (n), rather than treated as a standalone cyclic pin system.
+
+---
+
+# 8. The mechanical grammar becomes row-independent
+
+For a span of (m) odd steps, let (\nu) be the number of mechanical (a=1) increments in that span. Then
+
+[
+\nu\in
+\left{
+\left\lfloor m\frac zu\right\rfloor,
+\left\lceil m\frac zu\right\rceil
+\right},
+]
+
+and
+
+[
+A=m+\nu.
+]
+
+Because
+
+[
+\frac zu
+========
+
+\theta+\frac{\varepsilon}{u},
+\qquad
+0<\frac{\varepsilon}{u}<\frac1u,
+]
+
+one obtains, away from a rational boundary,
+
+[
+\boxed{
+A
+\in
+\left{
+\lfloor m\log_2 3\rfloor,
+\lceil m\log_2 3\rceil
+\right}.
+}
+\tag{39}
+]
+
+More globally, let
+
+[
+\Delta_R(\theta)
+================
+
+\min_{\substack{1\le q\le R\p\in\mathbb Z}}
+\left|\theta-\frac pq\right|.
+]
+
+If
+
+[
+\frac1u<\Delta_R(\theta),
+\tag{40}
+]
+
+then the mechanical words of slope (z/u) and of fixed slope
+
+[
+\theta=\log_2(3/2)
+]
+
+have the same factor language through length (R). This is the standard Farey-cell stability of finite Sturmian languages.
+
+Since the required radius (R) is only polylogarithmic in (u), explicit lower bounds for the corresponding two-logarithm form imply (40) for all sufficiently large (u).
+
+Thus the live low-height problem reduces to:
+
+[
+\boxed{
+\text{one fixed Sturmian local language of slope }
+\log_2(3/2),
+}
+\tag{41}
+]
+
+not a separate transition grammar for each row.
+
+This is probably the most important simplification after the closest-row theorem.
+
+---
+
+# 9. Normalize the pin-lift budget
+
+The earlier absolute pin-lift quantum was
+
+[
+18(\rho-1).
+]
+
+After (18),
+
+[
+0<\rho-1<\alpha-1\sim\frac{\log2}{u}.
+]
+
+Therefore the unnormalized quantum tends to zero. Large (n) does **not** make a fixed-depth absolute-gap theorem easier. It makes such a theorem progressively weaker.
+
+The correct normalization is division by (\rho-1).
+
+For a lift correction (t_i), the normalized cost is
+
+[
+\widehat W_i
+============
+
+# \frac{W_i}{\rho-1}
+
+N_i\alpha^{\sigma_i}
+3^{m_i}
+S_{m_i}(\rho),
+\tag{42}
+]
+
+where
+
+[
+N_i=2^{A_{i-1}}3^{m_i}\ge6.
+]
+
+Hence, exactly,
+
+[
+\boxed{\widehat W_i\ge18.}
+\tag{43}
+]
+
+Moreover, because (m_{\max}=o(u)) and (\rho<\alpha),
+
+[
+m
+\le
+S_m(\rho)
+\le
+m\rho^{m-1}
+===========
+
+m\left(1+O(m/u)\right).
+]
+
+Uniformly over all live spans,
+
+[
+\boxed{
+\widehat W_i
+============
+
+2^{\sigma_i/u}
+N_i,m_i3^{m_i}
+\left(1+o(1)\right).
+}
+\tag{44}
+]
+
+Thus, after normalization, the local lift costs have a row-independent large-(n) form. The dependence on the very small row gap (\varepsilon) disappears to first order.
+
+This is a cleaner object than a deeper sequence of raw pin-lift inequalities.
+
+---
+
+# 10. Generic versus exceptional obstruction channels
+
+The large-row theory now has a natural two-branch decomposition.
+
+## Generic closest rows
+
+If (n/u) is not an upper continued-fraction convergent of (\log_2 3), then:
+
+[
+m_{\max}=O(\log u),
+]
+
+[
+R_{\rm pin}=O(\log u),
+]
+
+[
+\text{physical determining window}=O((\log u)^2),
+]
+
+and the window belongs to the fixed Sturmian language of slope (\log_2(3/2)).
+
+This is the appropriate branch for a local-to-reciprocal-cut theorem.
+
+## Exceptional upper-convergent rows
+
+If the approximation is better than (1/(2u^2)), the row is an upper convergent. These form a sparse one-dimensional Diophantine family.
+
+They still have polylogarithmic windows by explicit two-logarithm estimates, but they are the natural place to use:
+
+* chord determinants;
+* prime-local additive circuits;
+* Hensel-depth mismatch;
+* convergent-specific arithmetic.
+
+This matches the original architecture:
+
+[
+\boxed{
+\begin{array}{ll}
+\text{generic row}
+&
+\longrightarrow
+\text{Archimedean/reciprocal localization},[1mm]
+\text{upper-convergent row}
+&
+\longrightarrow
+\text{prime-local arithmetic}.
+\end{array}}
+\tag{45}
+]
+
+---
+
+# 11. Reciprocal-band threshold requires only one check
+
+The packet states the all-root reciprocal band for all sufficiently large rows but does not record an explicit numerical threshold in the state packet. That threshold can be inserted without a row census.
+
+Indeed,
+
+[
+M_{n,u}^{\rm orb}
+=================
+
+\left(\frac32\right)^u(m_A+1)-1.
+]
+
+Using the mechanical weight bound and
+
+[
+m_A=\frac{M_{u,z}}D,
+]
+
+one obtains
+
+[
+\log_2(m_A+1)
+=============
+
+O\bigl(\mathcal L(u)+\log u\bigr).
+]
+
+Also,
+
+[
+u\log_2(3/2)
+============
+
+\beta_{\rm rec}n+O(1).
+]
+
+Therefore
+
+[
+\boxed{
+\log_2M_{n,u}^{\rm orb}
+\le
+\beta_{\rm rec}n
++
+O\bigl(\mathcal L(u)+\log u\bigr).
+}
+\tag{46}
+]
+
+For any fixed admissible (\eta>0),
+
+[
+\mathcal L(u)+\log u=o(n),
+]
+
+so
+
+[
+M_{n,u}^{\rm orb}
+<
+2^{(\beta_{\rm rec}+\eta)n}
+]
+
+beyond one explicit monotone threshold.
+
+Thus the documentation task is only to verify once that this threshold lies below the imported live-cycle front. It is not necessary to prove separate reciprocal-cut facts for individual rows.
+
+---
+
+# 12. Revised primary theorem target
+
+The previous target
+
+[
+\text{adjacent pin gap}>0
+]
+
+should be retired as the primary theorem. It is too sensitive to small-row and unnormalized effects.
+
+The cleaner large-row target is:
+
+> **Fixed-Sturmian local-to-cut theorem.**
+> Let (L) be a coprime legal bridge with (M\le2) on the closest row
+> [
+> n=\lceil u\log_2 3\rceil.
+> ]
+> Every repayment amplitude is uniquely determined by a two-sided polylogarithmic factor of the fixed Sturmian language of slope
+> [
+> \log_2(3/2).
+> ]
+> Prove that the resulting local integral cylinder cannot be embedded, with zero lift, inside both members of an enclosing reciprocal cut.
+
+The theorem can be split:
+
+[
+\boxed{
+\begin{aligned}
+\text{local window pin-perfect}
+&\Longrightarrow
+\text{nonzero mixed-radix lift at an enclosing cut},\
+\text{or}\qquad
+&\Longrightarrow
+\text{a bounded chord circuit at an upper-convergent row}.
+\end{aligned}}
+\tag{47}
+]
+
+This has several advantages:
+
+* only the closest row exists;
+* the local mechanical grammar is fixed;
+* determining windows are (o(n));
+* all positive-lift branches have already been removed;
+* reciprocal cuts have macroscopic buffers;
+* exceptional arithmetic rows are precisely the upper convergents.
+
+---
+
+# 13. Recommended next algebraic work
+
+The next priority should be:
+
+### First: enter Theorem A into the ledger
+
+[
+\boxed{
+M\le2
+\Longrightarrow
+n=\lceil u\log_2 3\rceil.
+}
+]
+
+This eliminates the entire second-row channel and explains why small-row pin-gap exceptions should not drive the proof.
+
+### Second: prove fixed-language stabilization explicitly
+
+Choose the required radius (R(u)) from (34) or (35), and prove that every length-(R(u)) factor is a factor of the fixed Sturmian system of slope
+
+[
+\log_2(3/2).
+]
+
+### Third: formulate the local cylinder produced by a saturated pin window
+
+The window should output:
+
+[
+(\text{entrance residue},\text{endpoint residue},
+\text{translation},\text{amplitude}).
+]
+
+The object should be compared directly with the enclosing reciprocal-cut pair.
+
+### Fourth: reserve the chord/Hensel machinery for upper convergents
+
+There is no reason to run it on generic rows after the continued-fraction split.
+
+---
+
+# Final narrowing
+
+For the coprime low-height branch, the live obstruction is now:
+
+[
+\boxed{
+\begin{aligned}
+\text{hypothetical cycle}
+&\Longrightarrow
+n=\lceil u\log_2 3\rceil,\
+&\Longrightarrow
+\text{fixed Sturmian mechanical grammar},\
+&\Longrightarrow
+\text{polylogarithmic exact pin window},\
+&\Longrightarrow
+\begin{cases}
+\text{generic local window inside a macroscopic reciprocal cut},\
+\text{upper-convergent prime-local circuit}.
+\end{cases}
+\end{aligned}}
+]
+
+The key conclusion for proof design is that no collection of small-(n) pin exceptions needs to be closed individually. The exact finite front removes them, while Theorem A and the closest-row/Sturmian reduction give a substantially simpler large-row problem.
+
+[1]: https://jtnb.centre-mersenne.org/articles/10.5802/jtnb.537/ "https://jtnb.centre-mersenne.org/articles/10.5802/jtnb.537/"

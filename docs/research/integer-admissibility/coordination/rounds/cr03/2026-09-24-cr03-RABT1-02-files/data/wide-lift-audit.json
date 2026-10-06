@@ -1,0 +1,110 @@
+{
+  "checks": 223,
+  "discrepancies": 0,
+  "elapsed_seconds": 0.02066,
+  "prepared_arc": {
+    "CRT_modulus": 347892350976,
+    "CRT_representative": 35134371967,
+    "P": "11111110100101101111100101011111",
+    "P_entrance": 774633599,
+    "P_rho": 196700871371,
+    "V": "110010",
+    "root": 35134371967,
+    "states": [
+      83281474291,
+      124922211437,
+      187383317156,
+      93691658578,
+      46845829289,
+      70268743934,
+      35134371967,
+      52701557951,
+      79052336927,
+      118578505391,
+      177867758087,
+      266801637131,
+      400202455697,
+      600303683546,
+      300151841773,
+      450227762660,
+      225113881330,
+      112556940665,
+      168835410998,
+      84417705499,
+      126626558249,
+      189939837374,
+      94969918687,
+      142454878031,
+      213682317047,
+      320523475571,
+      480785213357,
+      721177820036,
+      360588910018,
+      180294455009,
+      270441682514,
+      135220841257,
+      202831261886,
+      101415630943,
+      152123446415,
+      228185169623,
+      342277754435,
+      513416631653,
+      770124947480
+    ],
+    "threshold": "837474/7153"
+  },
+  "python": "3.13.5",
+  "rows": [
+    {
+      "fixture_is_full_integer_seed": false,
+      "mixtures": [
+        {
+          "gap": "3/800",
+          "root_is_integer": false,
+          "tau": "1/5"
+        },
+        {
+          "gap": "3/320",
+          "root_is_integer": false,
+          "tau": "1/2"
+        },
+        {
+          "gap": "3/200",
+          "root_is_integer": false,
+          "tau": "4/5"
+        }
+      ],
+      "n": 65,
+      "root_threshold_gate": true,
+      "u": 41,
+      "width_gate": false
+    },
+    {
+      "fixture_is_full_integer_seed": false,
+      "mixtures": [
+        {
+          "gap": "3/800",
+          "root_is_integer": false,
+          "tau": "1/5"
+        },
+        {
+          "gap": "3/320",
+          "root_is_integer": false,
+          "tau": "1/2"
+        },
+        {
+          "gap": "3/200",
+          "root_is_integer": false,
+          "tau": "4/5"
+        }
+      ],
+      "n": 485,
+      "root_threshold_gate": true,
+      "u": 306,
+      "width_gate": false
+    }
+  ],
+  "scope": "fixed rational row fixtures and one integer finite arc; no finite full-seed witness",
+  "source_sha256": "d0a37ffa032e94e3263bbbd96fa94dfc50b0c2d7e63a08e376db38237bb0540f",
+  "status": "complete"
+}

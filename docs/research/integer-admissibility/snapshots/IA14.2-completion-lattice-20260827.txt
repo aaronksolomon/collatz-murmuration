@@ -1,0 +1,1137 @@
+# IA 14.2 General-Exclusion Paired Theory Return
+
+## 1. Verdict
+
+The strongest general advance is an exact **boundary-completion lattice theorem** and its resulting **exclusion–nonfactorization–reconstruction trichotomy**.
+
+For the declared carrier
+
+$$
+Q_{b,c}(L):=\operatorname{BoundaryJet}_{\ell_0;b,c}(L),
+$$
+
+each observation fiber is a connected legal completion lattice. Its edges are single-cell legal moves, and every edge changes \(\operatorname{EndRes}_D\) by a unit. Consequently:
+
+$$
+\boxed{
+\operatorname{Zero}_D\text{ factors through }Q_{b,c}
+\iff
+\text{every zero lies in a singleton }Q_{b,c}\text{-fiber}.
+}
+$$
+
+A singleton fiber means that the support and boundary blocks reconstruct the whole legal word. Thus a boundary-jet factorization cannot be both genuinely lossy and zero-complete.
+
+When
+
+$$
+2^b3^c>X_{\mathrm{mech}},
+$$
+
+the state residue \(\operatorname{JetState}_{b,c}\) determines the only possible quotient \(x=\rho(w)/D\). There is then an exhaustive trichotomy:
+
+$$
+\boxed{
+\begin{array}{ll}
+\textbf{I.} &\text{No carrier value decodes to a legal word: full-row exclusion};\\
+\textbf{II.}&\text{A zero occurs in a non-singleton carrier fiber:
+                  }\operatorname{Zero}_D\text{ does not factor through }Q_{b,c};\\
+\textbf{III.}&\text{All zero-containing fibers are singleton:
+                   factorization holds but is reconstructive.}
+\end{array}}
+$$
+
+This is composition-stable for arbitrary adaptive or nonlinear operations on \(Q_{b,c}\).
+
+There is also a scope improvement. Exact quotient pinning reconstructs an aligned word **without requiring decoded Collatz genealogy**: under \(D\mid\rho(W)\), the integer \(x\) determines \(\rho(W)=xD\), and the endpoint numerator uniquely determines the fixed-length, fixed-weight binary word. It remains target-conditioned reconstruction, not reconstruction of arbitrary nonzero legal inputs.
+
+No full-row exclusion or proper positive descent is proved here. The substantive conclusion is narrower but general: the boundary-jet mechanism has now been completely classified as a method class. Its only non-reconstructive closure output is exclusion by an independently proved incompatibility such as overflow or a legal-completion envelope mismatch. Otherwise, further progress must use a carrier-changing global theorem, not more boundary arithmetic.
+
+This is the paired use required by Direction 14.2: the closure front is tested on a precise carrier, and the same carrier is tested for exact target factorization under arbitrary permitted composition.  Direction 14.2 retains full determinant, distinguished phase, cyclic legality, and integral genealogy, while rejecting bounds that are not part of a closure squeeze or mechanism theorem. 
+
+---
+
+# 2. Domain, carrier, and method class
+
+Assume
+
+$$
+n=u+z,\qquad
+0<z<u,\qquad
+\gcd(u,z)=1,\qquad
+D:=2^n-3^u>1.
+$$
+
+On the displayed row, let \(\Omega_{\mathrm{hard}}\) denote the legal bridges satisfying the established rooted phase-cover condition
+
+$$
+|\mathcal C\setminus
+\mathcal A_{\ell_0}^{\mathrm{tr}}(L)|
+\le1
+\qquad
+\left(
+\mathcal C\in
+\pi_0(\mathcal G_{\ell_0}^{\mathrm{mech}})
+\right).
+\tag{2.1}
+$$
+
+Every aligned legal word on that row lies in \(\Omega_{\mathrm{hard}}\); the condition is necessary, not sufficient. 
+
+Write the local-word part of the integrated boundary carrier as
+
+$$
+P_b(L):=w(L)[0:b]
+$$
+
+and
+
+$$
+V_c(L):=\text{the terminal block containing exactly the final \(c\) one-bits}.
+$$
+
+Thus
+
+$$
+Q_{b,c}(L)
+:=
+\operatorname{BoundaryJet}_{\ell_0;b,c}(L)
+=
+\left(
+\operatorname{SuppPhaseCov}_{\ell_0}(L),
+P_b(L),
+V_c(L)
+\right).
+\tag{2.2}
+$$
+
+The associated observation algebra is
+
+$$
+\mathfrak A_{b,c}
+:=
+\{F\circ Q_{b,c}:F\text{ an arbitrary set map}\}.
+\tag{2.3}
+$$
+
+This includes arbitrary adaptive rounds and arbitrary nonlinear postprocessing: every resulting transcript is still a function of \(Q_{b,c}\). It excludes direct access to
+
+$$
+\operatorname{EndRes}_D,\quad
+\operatorname{Cof}_D,\quad
+\text{the complete displacement field},\quad
+\text{or a complete carry-rank vector}.
+$$
+
+The target predicate is
+
+$$
+\operatorname{Zero}_D(L)
+:=
+\mathbf1_{\{\operatorname{EndRes}_D(L)=0\}}.
+\tag{2.4}
+$$
+
+The same definitions and proofs apply on the full legal language. Restriction to \(\Omega_{\mathrm{hard}}\) causes no problem because membership in \(\Omega_{\mathrm{hard}}\) is already determined by the phase/support component of \(Q_{b,c}\).
+
+---
+
+# 3. Legal completion coordinates
+
+Let
+
+$$
+0=p_0<p_1<\cdots<p_{u-1}<n
+$$
+
+be the one-positions of \(w(L)\), and retain
+
+$$
+m_t=\left\lfloor\frac{tn}{u}\right\rfloor.
+$$
+
+Canonical legality is equivalent to
+
+$$
+p_t\le m_t
+\qquad(0\le t<u).
+\tag{3.1}
+$$
+
+The bridge is recovered by
+
+$$
+L_t=m_t-p_t.
+\tag{3.2}
+$$
+
+Hence, for the temporal support
+
+$$
+S:=\operatorname{supp}(L),
+$$
+
+one has
+
+$$
+p_t=
+\begin{cases}
+m_t,&t\notin S,\\
+\le m_t-1,&t\in S.
+\end{cases}
+\tag{3.3}
+$$
+
+Conversely, any strictly increasing sequence satisfying (3.1) gives a canonical legal word and bridge. These are the canonical physical-cut coordinates of `XRS-R22`. 
+
+For a carrier value \(q\), define its legal completion fiber
+
+$$
+\mathfrak F(q)
+:=
+\{L\in\Omega_{\mathrm{hard}}:Q_{b,c}(L)=q\}.
+\tag{3.4}
+$$
+
+The support \(S\), the prefix one-positions, and the final \(c\) one-positions are fixed throughout \(\mathfrak F(q)\). Only the middle one-positions may vary.
+
+---
+
+# 4. Boundary-completion lattice theorem
+
+## Theorem 4.1 — Connected boundary-completion fibers
+
+**Status: \([\mathrm P]\).**
+
+Every nonempty \(\mathfrak F(q)\) is connected by legal moves that change one bridge coordinate by \(1\), preserve \(Q_{b,c}\), and preserve the support.
+
+More explicitly, if the prefix has \(r\) one-bits and the final \(c\)-one suffix begins at physical position \(j\), the only potentially variable one-positions are
+
+$$
+p_r,\ldots,p_{u-c-1}
+$$
+
+inside the unobserved interval
+
+$$
+[b,j).
+$$
+
+If \(b\ge j\), the prefix and suffix cover the whole word and the fiber is already a singleton.
+
+### Proof
+
+Assume \(b<j\). Within the fiber:
+
+* \(p_t\) is fixed for \(t<r\);
+* \(p_t\) is fixed for \(t\ge u-c\);
+* \(p_t=m_t\) is fixed whenever \(t\notin S\);
+* the remaining coordinates satisfy
+
+  $$
+  b\le p_t<j,\qquad
+  p_t\le m_t-1,
+  \qquad
+  p_{t-1}<p_t<p_{t+1}.
+  \tag{4.1}
+  $$
+
+The coordinatewise minimum of two such position vectors is again strictly increasing, because
+
+$$
+\min(p_{t+1},p'_{t+1})
+\ge
+\min(p_t+1,p'_t+1)
+=
+\min(p_t,p'_t)+1.
+$$
+
+It satisfies all the same fixed-coordinate and upper-bound conditions. Hence the fiber has a coordinatewise minimum \(\underline p\).
+
+Take \(p\ne\underline p\), and let \(t\) be the least variable index for which
+
+$$
+p_t>\underline p_t.
+$$
+
+All earlier coordinates agree with \(\underline p\). If lowering \(p_t\) by one violated strict increase on the left, then
+
+$$
+p_t=p_{t-1}+1
+=\underline p_{t-1}+1
+\le\underline p_t,
+$$
+
+contrary to \(p_t>\underline p_t\). Lowering \(p_t\) only increases its separation from \(p_{t+1}\), preserves \(p_t\le m_t-1\), and remains in \([b,j)\). Thus
+
+$$
+p_t\longmapsto p_t-1
+\tag{4.2}
+$$
+
+stays in the same carrier fiber.
+
+In bridge coordinates this is the single-cell move
+
+$$
+L_t\longmapsto L_t+1.
+$$
+
+Iteration reaches \(\underline p\), proving connectivity. ∎
+
+---
+
+## Theorem 4.2 — Every completion edge has unit endpoint increment
+
+**Status: \([\mathrm P]\).**
+
+For the move (4.2),
+
+$$
+\boxed{
+\rho(w(L'))-\rho(w(L))
+=
+-2^{p_t-1}3^{u-1-t}.
+}
+\tag{4.3}
+$$
+
+Therefore
+
+$$
+\boxed{
+\operatorname{EndRes}_D(L')-
+\operatorname{EndRes}_D(L)
+\in(\mathbb Z/D\mathbb Z)^\times.
+}
+\tag{4.4}
+$$
+
+### Proof
+
+For one-positions \(p_t\),
+
+$$
+\rho(w(L))
+=
+\sum_{t=0}^{u-1}
+2^{p_t}3^{u-1-t}.
+$$
+
+Only the \(t\)-th term changes under \(p_t\mapsto p_t-1\), giving (4.3). Since \(D\) is coprime to \(6\), the displayed difference is a unit modulo \(D\). ∎
+
+This is the same unit-edge mechanism underlying the integrated fixed-support theorem, but now the raw boundary blocks are retained.
+
+---
+
+# 5. Composition-stable factorization firewall
+
+## Theorem 5.1 — Connected-unit-fiber criterion
+
+**Status: \([\mathrm P]\).**
+
+Let \(Q\) be any observation on a legal domain such that every \(Q\)-fiber is connected by single-cell legal moves. Then
+
+$$
+\boxed{
+\operatorname{Zero}_D
+\text{ factors through }Q
+\iff
+\text{every zero lies in a singleton }Q\text{-fiber}.
+}
+\tag{5.1}
+$$
+
+This remains true under every adaptive or nonlinear composition of observations that ultimately factors through \(Q\).
+
+### Proof
+
+Suppose
+
+$$
+\operatorname{Zero}_D=F\circ Q.
+$$
+
+If a non-singleton \(Q\)-fiber contains a zero, then every member of that fiber has the same \(Q\)-value and must also be labeled zero. Connectivity supplies an edge in that fiber. But the endpoint residues at the ends of an edge differ by a unit, so both cannot be zero. Contradiction.
+
+Conversely, suppose every zero lies in a singleton \(Q\)-fiber. Define \(F(q)=1\) exactly when the fiber \(Q^{-1}(q)\) is a singleton whose member is a zero. Then
+
+$$
+\operatorname{Zero}_D=F\circ Q.
+$$
+
+Arbitrary adaptive composition does not change the conclusion because identical \(Q\)-values produce identical complete transcripts. ∎
+
+## Corollary 5.2 — Boundary-jet factorization criterion
+
+**Status: \([\mathrm P]\).**
+
+For every \(b,c\),
+
+$$
+\boxed{
+\operatorname{Zero}_D
+\text{ factors through }
+\operatorname{BoundaryJet}_{\ell_0;b,c}
+\iff
+\text{every zero has a unique legal completion from its}\\
+\text{support, prefix \(P_b\), and suffix \(V_c\)}.
+}
+\tag{5.2}
+$$
+
+A singleton completion fiber reconstructs the entire bridge and word on the full legal language. Therefore any factorization through the boundary jet is reconstructive at every zero value.
+
+For \(b=c=0\), this reduces to the integrated `XRS-R29` criterion: the singleton fibers are precisely the rigid height-one monomer–dimer support fibers.
+
+For \(b,c>0\), a deformable support may become singleton because the observed boundary blocks force all of its interior one-positions. That is reconstruction, not a new lossy zero coordinate.
+
+---
+
+## Corollary 5.3 — Partial-height enrichments
+
+**Status: \([\mathrm P]\).**
+
+Fix any set of temporal coordinates \(J\), and define
+
+$$
+Q_J(L)
+:=
+\left(
+\operatorname{SuppPhaseCov}_{\ell_0}(L),
+(L_t)_{t\in J}
+\right).
+\tag{5.3}
+$$
+
+Every \(Q_J\)-fiber is connected by single-cell moves preserving the observed coordinates. Hence
+
+$$
+\boxed{
+\operatorname{Zero}_D
+\text{ factors through }Q_J
+\iff
+\text{every zero is uniquely reconstructed by }
+\operatorname{supp}(L)\text{ and }(L_t)_{t\in J}.
+}
+\tag{5.4}
+$$
+
+Thus adding any declared subset of exact bridge heights has the same exact disposition:
+
+$$
+\boxed{
+\text{remaining deformation}
+\Longrightarrow
+\text{target aliasing at a hypothetical zero};
+\qquad
+\text{no remaining deformation}
+\Longrightarrow
+\text{reconstruction}.
+}
+\tag{5.5}
+$$
+
+This is a delimited method-class theorem, not a claim about every possible nonlinear or genealogical enrichment.
+
+---
+
+# 6. Endpoint numerator injectivity and scope repair
+
+## Lemma 6.1 — Fixed-composition endpoint injectivity
+
+**Status: \([\mathrm P]\).**
+
+For fixed length \(n\) and weight \(u\), the map
+
+$$
+W\longmapsto\rho(W)
+$$
+
+is injective.
+
+### Proof
+
+Write \(W=bV\), \(b\in\{0,1\}\). If \(W\) has weight \(u\), then
+
+$$
+\rho(0V)=2\rho(V),
+\tag{6.1}
+$$
+
+while
+
+$$
+\rho(1V)=3^{u-1}+2\rho(V).
+\tag{6.2}
+$$
+
+Therefore the parity of \(\rho(W)\) determines \(b\). After subtracting the first term when \(b=1\) and dividing by \(2\), the same argument applies recursively to \(V\). ∎
+
+This is also a direct consequence of `XRS-R23`: fixed length, weight, and endpoint states determine at most one block. 
+
+## Scope consequence
+
+Suppose
+
+$$
+D\mid\rho(W),
+\qquad
+x:=\frac{\rho(W)}D.
+$$
+
+Then \(x\), together with \(n,u,D\), determines
+
+$$
+\rho(W)=xD
+$$
+
+and hence determines \(W\) by Lemma 6.1.
+
+This does **not** reconstruct an arbitrary nonzero legal input from a boundary jet. It says:
+
+$$
+\boxed{
+\text{exact quotient pinning is reconstructive on the aligned zero fiber,}
+}
+\tag{6.3}
+$$
+
+without needing the stronger decoded parity-orbit hypothesis.
+
+Thus the previous decoded-only formulation can be sharpened: decoded genealogy is needed to interpret the reconstructed word as an actual Collatz orbit, but not to reconstruct the aligned binary word from \(xD\).
+
+---
+
+# 7. State saturation and the boundary decoder
+
+Retain
+
+$$
+X_{\mathrm{mech}}
+:=
+\frac{\rho_{\mathrm{mech}}}{D}.
+$$
+
+For every positive aligned legal bridge,
+
+$$
+1\le x=\frac{\rho(w(L))}{D}\le X_{\mathrm{mech}},
+\tag{7.1}
+$$
+
+because
+
+$$
+\rho_{\mathrm{mech}}-\rho(w(L))
+=
+4S_+(I(L))\ge0.
+$$
+
+The positive-mass identity is part of the established legal endpoint dictionary. 
+
+Put
+
+$$
+M_{b,c}:=2^b3^c.
+$$
+
+Assume
+
+$$
+M_{b,c}>X_{\mathrm{mech}}.
+\tag{7.2}
+$$
+
+For a carrier value \(q\), let
+
+$$
+x(q):=\operatorname{JetState}_{b,c}(q)
+\in[0,M_{b,c}).
+\tag{7.3}
+$$
+
+By `XRS-R30`, any zero in \(\mathfrak F(q)\) must have quotient \(x(q)\).
+
+Define a partial algebraic decoder \(\operatorname{Dec}_{n,u,D}\) as follows. Given an integer \(x\), put
+
+$$
+N_0:=xD,\qquad k_0:=u.
+$$
+
+At stage \(i\):
+
+$$
+w_i:=[N_i]_2,
+$$
+
+and set
+
+$$
+(N_{i+1},k_{i+1})
+=
+\begin{cases}
+(N_i/2,k_i),&w_i=0,\\[1mm]
+((N_i-3^{k_i-1})/2,k_i-1),&w_i=1.
+\end{cases}
+\tag{7.4}
+$$
+
+Reject if a displayed quantity is negative or nonintegral, if \(k_i=0\) when \(w_i=1\), or if after \(n\) steps
+
+$$
+(N_n,k_n)\ne(0,0).
+$$
+
+Otherwise the resulting word is the unique length-\(n\), weight-\(u\) word \(W_x\) with
+
+$$
+\rho(W_x)=xD.
+\tag{7.5}
+$$
+
+## Theorem 7.1 — Exact zero content of a boundary-jet fiber
+
+**Status: \([\mathrm P]\).**
+
+For every carrier value \(q\),
+
+$$
+\boxed{
+\mathfrak F(q)\cap\mathcal Z_D
+=
+\begin{cases}
+\{L_x\},
+&
+\begin{array}{l}
+1\le x(q)\le X_{\mathrm{mech}},\\
+W_{x(q)}\text{ exists, is canonical legal,}\\
+Q_{b,c}(L_x)=q,
+\end{array}
+\\[5mm]
+\varnothing,&\text{otherwise}.
+\end{cases}}
+\tag{7.6}
+$$
+
+In particular,
+
+$$
+\boxed{
+|\mathfrak F(q)\cap\mathcal Z_D|\le1.
+}
+\tag{7.7}
+$$
+
+### Proof
+
+If \(L\in\mathfrak F(q)\) is zero, state saturation gives
+
+$$
+x_L=x(q).
+$$
+
+Hence
+
+$$
+\rho(w(L))=x(q)D.
+$$
+
+Lemma 6.1 gives \(w(L)=W_{x(q)}\), proving uniqueness and the necessary carrier match.
+
+Conversely, if \(W_{x(q)}\) exists, is canonical legal, and has carrier value \(q\), then its endpoint is \(x(q)D\), so its bridge belongs to the zero fiber. ∎
+
+---
+
+# 8. Decoder retraction and exact row target
+
+Let
+
+$$
+\mathcal Q_{b,c}:=Q_{b,c}(\Omega_{\mathrm{hard}}).
+$$
+
+Whenever \(x(q)\) is in range and \(W_{x(q)}\) is canonical legal, define
+
+$$
+\Phi_{b,c}(q)
+:=
+Q_{b,c}(L_{x(q)}).
+\tag{8.1}
+$$
+
+Notice that \(\Phi_{b,c}(q)\) need not initially equal \(q\).
+
+## Theorem 8.1 — Boundary decoder is a partial retraction onto zero carrier values
+
+**Status: \([\mathrm P]\).**
+
+Whenever \(\Phi_{b,c}(q)\) is defined,
+
+$$
+\boxed{
+\Phi_{b,c}^2(q)=\Phi_{b,c}(q).
+}
+\tag{8.2}
+$$
+
+Moreover,
+
+$$
+\boxed{
+\operatorname{im}\Phi_{b,c}
+=
+\operatorname{Fix}\Phi_{b,c}
+=
+Q_{b,c}(\mathcal Z_D).
+}
+\tag{8.3}
+$$
+
+Consequently,
+
+$$
+\boxed{
+\operatorname{Hit}_{u,z}(D)=0
+\iff
+\operatorname{dom}\Phi_{b,c}=\varnothing.
+}
+\tag{8.4}
+$$
+
+### Proof
+
+If \(\Phi_{b,c}(q)\) is defined, then \(W_{x(q)}\) is canonical legal and
+
+$$
+\rho(W_{x(q)})=x(q)D.
+$$
+
+It is therefore a zero word. At its own carrier value \(q'=\Phi_{b,c}(q)\), state saturation again yields
+
+$$
+x(q')=x(q).
+$$
+
+The decoder therefore returns the same word, so \(\Phi_{b,c}(q')=q'\). This proves idempotence and shows that the image consists of fixed points arising from zeros.
+
+Conversely, the carrier value of every zero is fixed by the same argument.
+
+Finally, a nonempty decoder domain constructs a legal zero; and any legal zero supplies a carrier value in the domain. ∎
+
+## Interpretation
+
+This is an exact endpoint-tautology theorem for the boundary-state architecture:
+
+$$
+\boxed{
+\text{a legal decoder output is already a zero, and the decoder reaches a
+zero carrier value in one step.}
+}
+\tag{8.5}
+$$
+
+It does not generate an iterative simplification, contraction, or descent. It is a partial retraction onto the original zero fiber.
+
+Thus a general boundary-jet proof must establish independently that the decoder is nowhere legally defined. Merely reconstructing and rechecking the decoder output is the endpoint problem in a new coordinate system. This is precisely the kind of distinction enforced by the existing reconstruction and recutting firewalls. `XRS-R23` shows that exact endpoint state is information-complete, while `XRS-R24` shows that scalar recutting and separate phase-blind summaries do not add an independent obstruction.  
+
+---
+
+# 9. Exhaustive boundary-jet trichotomy
+
+Define a carrier value \(q\) to be **accepted** when it is a fixed point of \(\Phi_{b,c}\), equivalently when its fiber contains a zero.
+
+## Theorem 9.1 — Exclusion, nonfactorization, or reconstruction
+
+**Status: \([\mathrm P]\).**
+
+Assume \(2^b3^c>X_{\mathrm{mech}}\). Exactly one of the following occurs.
+
+### Case I — Full-row exclusion
+
+$$
+\operatorname{Fix}\Phi_{b,c}=\varnothing.
+$$
+
+Then
+
+$$
+\operatorname{Hit}_{u,z}(D)=0.
+$$
+
+### Case II — Distinguished-target nonfactorization
+
+There exists an accepted \(q\) with
+
+$$
+|\mathfrak F(q)|>1.
+$$
+
+Then the unique zero \(L_q\in\mathfrak F(q)\) has a nonzero legal alias with exactly the same boundary carrier. Consequently,
+
+$$
+\boxed{
+\operatorname{Zero}_D
+\text{ does not factor through }Q_{b,c}
+}
+\tag{9.1}
+$$
+
+under any allowed adaptive or nonlinear composition.
+
+### Case III — Reconstructive factorization
+
+Every accepted \(q\) satisfies
+
+$$
+|\mathfrak F(q)|=1.
+$$
+
+Then
+
+$$
+\boxed{
+\operatorname{Zero}_D
+\text{ factors through }Q_{b,c},
+}
+\tag{9.2}
+$$
+
+but every zero value of the carrier reconstructs its unique legal word.
+
+### Proof
+
+Case I is Theorem 8.1.
+
+In Case II, Theorem 7.1 gives exactly one zero in \(\mathfrak F(q)\); every other completion is nonzero. All members have identical \(Q_{b,c}\), proving composition-stable nonfactorization.
+
+In Case III, define \(F(q)=1\) on accepted values and \(0\) otherwise. Since every accepted fiber is a singleton, this equals the individual zero predicate. Reconstruction follows from the singleton-fiber property. ∎
+
+This is a genuine stop theorem for the declared boundary-jet observation algebra. It is **not** a claim that every future phase, integral-genealogy, or carrier-changing architecture must have the same trichotomy.
+
+---
+
+# 10. General legal-completion exclusion gate
+
+The previous overflow theorem tests only whether \(x(q)\) lies in the global state interval. The legal completion lattice gives a stronger non-reconstructive gate.
+
+For each nonempty \(\mathfrak F(q)\), let
+
+$$
+p^-(q)
+\quad\text{and}\quad
+p^+(q)
+$$
+
+be its coordinatewise minimal and maximal one-position vectors. Define
+
+$$
+\rho^-(q)
+:=
+\sum_{t=0}^{u-1}
+2^{p_t^-(q)}3^{u-1-t},
+$$
+
+$$
+\rho^+(q)
+:=
+\sum_{t=0}^{u-1}
+2^{p_t^+(q)}3^{u-1-t}.
+\tag{10.1}
+$$
+
+The two extremal completions are obtained by greedy left and right sweeps through the unobserved middle.
+
+## Theorem 10.1 — Completion-envelope exclusion
+
+**Status: \([\mathrm P]\).**
+
+For every \(L\in\mathfrak F(q)\),
+
+$$
+\boxed{
+\rho^-(q)\le\rho(w(L))\le\rho^+(q).
+}
+\tag{10.2}
+$$
+
+Therefore, when \(2^b3^c>X_{\mathrm{mech}}\),
+
+$$
+\boxed{
+x(q)D\notin[\rho^-(q),\rho^+(q)]
+\Longrightarrow
+\mathfrak F(q)\cap\mathcal Z_D=\varnothing.
+}
+\tag{10.3}
+$$
+
+### Proof
+
+The endpoint numerator
+
+$$
+\rho(p)=\sum_t2^{p_t}3^{u-1-t}
+$$
+
+is strictly increasing in every one-position coordinate. The coordinatewise minimum and maximum of the completion lattice therefore minimize and maximize \(\rho\). A zero in the fiber would have numerator \(x(q)D\). ∎
+
+This is a general closure mechanism rather than a numerical objective. The original state-overflow test is the coarser condition that \(x(q)\) lies outside \([1,X_{\mathrm{mech}}]\).
+
+No current theorem proves that all hard-survivor carrier values fail (10.3). If the target lies inside the interval, exact determination requires the decoder or another independent structural theorem.
+
+---
+
+# 11. Descent boundary
+
+## Theorem 11.1 — No same-carrier neutral descent
+
+**Status: \([\mathrm P]\).**
+
+Assume \(2^b3^c>X_{\mathrm{mech}}\). There are no distinct
+
+$$
+L',L\in\mathfrak F(q)
+$$
+
+with
+
+$$
+L'\subsetneq L,
+\qquad
+\operatorname{EndRes}_D(L')
+=
+\operatorname{EndRes}_D(L)
+=
+0.
+\tag{11.1}
+$$
+
+### Proof
+
+Theorem 7.1 gives at most one zero in each boundary-jet fiber. ∎
+
+Hence any proper positive legal descent must be **carrier-changing**:
+
+$$
+Q_{b,c}(L')\ne Q_{b,c}(L).
+\tag{11.2}
+$$
+
+It must independently prove:
+
+$$
+L'\subsetneq L,\qquad
+D\mid\rho(w(L')),\qquad
+\text{positivity, legality, and decoding of }L'.
+$$
+
+Boundary-state pinning alone cannot supply such a descent.
+
+---
+
+# 12. Consequences for the two structural branches
+
+## 12.1 Deformable-support branch
+
+A hard zero may lie in a support fiber with legal height deformations.
+
+For a weak carrier such as \(\operatorname{SuppPhaseCov}_{\ell_0}\), the whole support fiber is one connected unit-edge fiber. Zero factorization is therefore impossible unless no zero lies in that support.
+
+Adding boundary blocks partitions the support fiber into smaller connected completion lattices.
+
+For any zero:
+
+* if its completion lattice remains non-singleton, the boundary carrier has a same-value nonzero alias and cannot factor \(\operatorname{Zero}_D\);
+* if its completion lattice becomes singleton, the carrier reconstructs that bridge.
+
+Thus the deformable branch is not removed. Its exact unresolved premise is now:
+
+$$
+\boxed{
+\text{Can a full-\(D\) aligned target occur as the unique target vertex
+inside a nontrivial connected completion lattice?}
+}
+\tag{12.1}
+$$
+
+The unit-edge structure alone permits such isolation. A new theorem must use cyclic integral genealogy, a second target relation, or a carrier-changing containment mechanism.
+
+## 12.2 Rigid monomer–dimer branch
+
+For a singleton monomer–dimer support fiber, the bridge is already reconstructed by its support. Boundary jets do not create further loss.
+
+The target remains the anchored congruence
+
+$$
+\sum_{t\in S}
+2^{m_t-1}3^{u-t-1}
+\equiv
+\rho_{\mathrm{mech}}
+\pmod D,
+\tag{12.2}
+$$
+
+together with the monomer–dimer grammar and rooted phase cover.
+
+In this branch:
+
+* the completion envelope collapses to one value;
+* the decoder returns the same unique word when alignment holds;
+* further boundary-state refinement is endpoint reconstruction, not a new obstruction.
+
+Thus both branches remain:
+
+$$
+\boxed{
+\begin{array}{ll}
+\text{deformable branch:}&
+\text{target isolation in a connected unit-edge completion lattice};\\
+\text{rigid branch:}&
+\text{anchored monomer--dimer endpoint exclusion}.
+\end{array}}
+\tag{12.3}
+$$
+
+---
+
+# 13. Newly isolated general direction
+
+The boundary-jet carrier should not be enlarged by more terminal assignments or sharper state bounds. The exact successor problem is a **targeted completion-lattice no-realization theorem**.
+
+For each hard carrier value \(q\), the row supplies:
+
+1. a connected distributive lattice \(\mathfrak F(q)\) of legal completions;
+2. a target state \(x(q)\);
+3. a target numerator \(x(q)D\);
+4. a partial decoder \(W_{x(q)}\);
+5. a phase-cover constraint shared by the fiber.
+
+Full-row exclusion is equivalent to
+
+$$
+\boxed{
+W_{x(q)}
+\notin
+\{w(L):L\in\mathfrak F(q)\}
+\qquad
+\text{for every hard }q.
+}
+\tag{13.1}
+$$
+
+This equality is itself exact endpoint membership and therefore not yet a new theorem. A viable next advance must derive (13.1) from an independent property, such as:
+
+* an incompatibility between the decoder’s middle one-positions and the extremal legal completion envelopes;
+* a cyclic integral-genealogy law forbidding an isolated target vertex in a deformable completion lattice;
+* a theorem that any accepted deformable value forces a second, carrier-changing comparable zero and hence a neutral descent;
+* or a direct anchored inverse theorem for the singleton monomer–dimer lattice.
+
+The most specific descent premise is:
+
+$$
+\boxed{
+\begin{aligned}
+&L\in\mathcal Z_D,\quad
+|\mathfrak F(Q_{b,c}(L))|>1\\
+&\qquad\Longrightarrow
+\exists L'\subsetneq L:
+\quad
+L'\in\mathcal Z_D
+\text{ and }L'\text{ is decoded positive}.
+\end{aligned}}
+\tag{13.2}
+$$
+
+If proved, a minimal decoded zero could not lie in the deformable branch. The remaining branch would be the rigid monomer–dimer target. No argument presently proves (13.2).
+
+---
+
+# 14. Paired-front disposition
+
+## Closure front
+
+**Proved**
+
+* Every boundary carrier has a connected legal completion lattice.
+* A target state outside the legal completion envelope excludes the entire carrier fiber.
+* State overflow is a special case.
+* The decoder gives an exact candidate and a complete per-fiber zero classification.
+* No same-carrier neutral descent is possible once the target state is pinned.
+
+**Not proved**
+
+* that every hard carrier value fails the completion-envelope or decoder test;
+* that an isolated target in a deformable completion lattice is impossible;
+* that a carrier-changing second zero or decoded child exists;
+* or that the rigid monomer–dimer target is empty.
+
+## Intractability front
+
+**Proved**
+
+For the exact observation algebra \(\mathfrak A_{b,c}\):
+
+* non-singleton zero-containing fibers give composition-stable distinguished-target nonfactorization;
+* singleton zero-containing fibers reconstruct the legal word;
+* the endpoint decoder is an idempotent retraction onto zero carrier values;
+* therefore boundary-state completion is either excluding, nonfactorizing, or reconstructive.
+
+This is a theorem about the declared boundary-jet and connected-unit-fiber method classes. It is not absolute intractability or generic proof hardness.
+
+## Interaction
+
+The closure mechanism can continue only if an independent theorem excludes every decoder candidate or changes carrier while preserving a genuine neutral positive descent. Otherwise the intractability theorem invokes the Direction 14.2 stop rule: the method either aliases the target, reconstructs it, or reexpresses the endpoint condition. 
+
+---
+
+# 15. Status summary
+
+### Proved
+
+$$
+\begin{aligned}
+&\text{Boundary-jet fibers are connected legal completion lattices};\\
+&\text{every completion edge changes }\operatorname{EndRes}_D
+\text{ by a unit};\\
+&\operatorname{Zero}_D\text{ factors through the carrier}\\
+&\qquad\iff
+\text{all zero-containing completion fibers are singleton};\\
+&2^b3^c>X_{\mathrm{mech}}
+\Longrightarrow
+\text{at most one zero per carrier fiber};\\
+&\text{exact quotient pinning reconstructs the aligned word}\\
+&\qquad\text{without requiring decoded parity genealogy};\\
+&\text{the boundary decoder is an idempotent retraction onto zero values};\\
+&\text{same-carrier positive neutral descent is impossible}.
+\end{aligned}
+$$
+
+### Conditional
+
+A uniform proof of
+
+$$
+x(q)D\notin[\rho^-(q),\rho^+(q)]
+$$
+
+for every hard \(q\) would give full-row exclusion.
+
+A theorem forcing a carrier-changing comparable zero from every accepted deformable \(q\) would give proper descent and reduce the remaining target to the rigid monomer–dimer branch.
+
+### Open
+
+* exclusion of every decoder candidate;
+* impossibility of isolated zero targets in deformable completion lattices;
+* the anchored monomer–dimer congruence;
+* carrier-changing positive legal descent;
+* the total target-phase Fourier cancellation.
+
+### Heuristic only
+
+The completion-lattice formulation appears to be the correct successor to further phase or boundary arithmetic because it places the exact target inside the actual legal degrees of freedom. That judgment is strategic, not a theorem about all future methods.
+
+---
+
+No computation is proposed. Direction 14.2 has no active compute companion and permits a future computation only after an explicit closure or general-mechanism target, exact witnesses, and a structural stop rule are defined.  
+

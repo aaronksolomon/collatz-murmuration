@@ -1,0 +1,1227 @@
+# Main conclusion
+
+The new results move the program past the need for another formal connector. RT-R7 supplies an exact integral descent; RT-R8 identifies the sheet boundary with the CRF defect derivative; and RT-C9/RT-C10 show that the empirical failure point is now entirely inside the **legal source language**.
+
+The most economical target is therefore:
+
+> **Legal intercept rigidity:** a compatible tuple of legal reduced-row blocks cannot satisfy the decoded sheet-transfer equations unless all blocks are identical.
+
+Proving this would close the entire noncoprime branch by primitivity. A parallel **window-descent rigidity** theorem would close the coprime (M\le2) branch. The only major remaining channel would then be coprime (M\ge3).
+
+This is substantially narrower than the earlier state, where RE-R6 identified only the common obstruction class without transferring locality, positivity, or representative complexity.  The packet’s two explicit open branches were low-height pin closure and the noncoprime cyclotomic cofactor. 
+
+---
+
+# 1. Exact sheet-carry normal form
+
+Write
+
+[
+\mathsf U=2^{n_0},\qquad
+\mathsf V=3^{u_0},\qquad
+D_0=\mathsf U-\mathsf V>0,
+]
+
+and
+
+[
+S_d=\frac{\mathsf U^d-\mathsf V^d}{\mathsf U-\mathsf V}
+=\sum_{j=0}^{d-1}\mathsf U^j\mathsf V^{d-1-j}.
+]
+
+For a block-defect vector
+
+[
+\delta=(\delta_0,\ldots,\delta_{d-1})\in\mathbb Z^d,
+]
+
+put
+
+[
+\Theta(\delta)
+==============
+
+\sum_{j=0}^{d-1}
+\mathsf U^j\mathsf V^{d-1-j}\delta_j.
+]
+
+Let (S) denote cyclic sheet shift,
+
+[
+(Sr)*j=r*{j+1},
+]
+
+and define the outer transfer operator
+
+[
+\mathcal T_d=\mathsf U S-\mathsf V I,
+\qquad
+(\mathcal T_dr)_j
+=================
+
+\mathsf U r_{j+1}-\mathsf V r_j.
+]
+
+RT-C10 gives
+
+[
+S_d\mid\Theta(\delta)
+\iff
+\exists m\in\mathbb Z^d:
+\quad
+\mathsf U m_{j+1}-\mathsf V m_j=D_0\delta_j.
+\tag{1}
+]
+
+That equivalence has a stronger and more revealing normal form.
+
+## Sheet-carry normal form
+
+[
+\boxed{
+S_d\mid\Theta(\delta)
+\iff
+\delta=q\mathbf1+\mathcal T_dr
+\quad
+\text{for some }q\in\mathbb Z,\ r\in\mathbb Z^d.
+}
+\tag{2}
+]
+
+The pair ((q,r)) has the gauge freedom
+
+[
+r\longmapsto r+k\mathbf1,
+\qquad
+q\longmapsto q-D_0k.
+]
+
+It becomes unique after imposing, for example, (r_0=0) or (\min r=0).
+
+### Derivation
+
+From (1),
+
+[
+\mathsf U(m_{j+1}-m_j)
+======================
+
+D_0(\delta_j-m_j).
+]
+
+Since
+
+[
+\gcd(\mathsf U,D_0)=1,
+]
+
+there is a unique integer (c_j) such that
+
+[
+\delta_j-m_j=\mathsf Uc_j,
+\qquad
+m_{j+1}-m_j=D_0c_j.
+\tag{3}
+]
+
+Periodicity gives
+
+[
+\sum_jc_j=0.
+]
+
+Choose (r_0=0) and define
+
+[
+r_{j+1}-r_j=c_j.
+]
+
+Then (r_d=r_0), and for (q=m_0),
+
+[
+m_j=q+D_0r_j.
+]
+
+Substituting into (3),
+
+[
+\delta_j
+========
+
+# q+D_0r_j+\mathsf U(r_{j+1}-r_j)
+
+q+\mathsf U r_{j+1}-\mathsf V r_j.
+]
+
+This proves (2).
+
+Thus heterogeneous cyclotomic cancellation is not an opaque scalar congruence. It is exactly the assertion that the legal defect vector is an affine outer transfer:
+
+[
+\boxed{
+\delta\in
+\mathbb Z\mathbf1+\operatorname{Im}_{\mathbb Z}\mathcal T_d.
+}
+\tag{4}
+]
+
+The integer vector (r) is the canonical **sheet potential**, and
+
+[
+c=\nabla r,\qquad
+c_j=r_{j+1}-r_j,
+]
+
+is the canonical **sheet carry**.
+
+---
+
+# 2. A quantized sheet-work identity
+
+The normal form has a positive-definite conservation law. Pair (2) with the sheet carry (c=\nabla r). Since (\sum c_j=0), the constant (q) disappears:
+
+[
+\begin{aligned}
+\langle\delta,\nabla r\rangle
+&=
+\sum_j
+(\mathsf U r_{j+1}-\mathsf V r_j)
+(r_{j+1}-r_j)\
+&=
+\boxed{
+\frac{\mathsf U+\mathsf V}{2}
+|\nabla r|_2^2.
+}
+\end{aligned}
+\tag{5}
+]
+
+This is the sheet analogue of the CBR-R6 Green-energy identity. In Fourier coordinates its multiplier is
+
+[
+\frac{\mathsf U\zeta-\mathsf V}{\zeta-1},
+\qquad
+\zeta^d=1,\quad\zeta\ne1,
+]
+
+whose real part is identically
+
+[
+\operatorname{Re}
+\frac{\mathsf U\zeta-\mathsf V}{\zeta-1}
+========================================
+
+\frac{\mathsf U+\mathsf V}{2}.
+]
+
+So the cofactor lattice is the image of a strongly accretive operator: a scalar expansion by ((\mathsf U+\mathsf V)/2), together with a skew cyclotomic rotation.
+
+Because (r) is integral, a nonconstant (r) satisfies
+
+[
+|\nabla r|_2^2\ge2.
+]
+
+Therefore every heterogeneous cofactor hit must supply at least one full sheet-work quantum:
+
+[
+\boxed{
+\langle\delta,\nabla r\rangle
+\ge
+\mathsf U+\mathsf V.
+}
+\tag{6}
+]
+
+This already yields a useful exact alternative.
+
+## Oscillation gap
+
+Let
+
+[
+\operatorname{osc}(\delta)
+==========================
+
+\max_j\delta_j-\min_j\delta_j.
+]
+
+Since (\sum_jc_j=0),
+
+[
+\langle\delta,c\rangle
+\le
+\frac{\operatorname{osc}(\delta)}2
+|c|_1.
+]
+
+For an integral vector,
+
+[
+|c|_1\le|c|_2^2.
+]
+
+Combining this with (5) gives
+
+[
+\boxed{
+r\text{ nonconstant}
+\Longrightarrow
+\operatorname{osc}(\delta)\ge\mathsf U+\mathsf V.
+}
+\tag{7}
+]
+
+Thus:
+
+[
+\boxed{
+\operatorname{osc}(\delta)<\mathsf U+\mathsf V
+\Longrightarrow
+\delta\text{ is constant whenever }S_d\mid\Theta(\delta).
+}
+\tag{8}
+]
+
+This is an immediate exact cofactor-rigidity criterion.
+
+### Equality classification
+
+Equality in (7) is also rigid. It forces
+
+[
+\nabla r_j\in{-1,0,1},
+]
+
+and all upward sheet steps must begin at the same potential level, while all downward steps begin one level higher. Consequently, after a gauge shift,
+
+[
+r=\mathbf1_A
+]
+
+for some nonempty proper sheet subset (A). Hence the extremal defect is
+
+[
+\boxed{
+\delta=q\mathbf1+\mathcal T_d\mathbf1_A.
+}
+\tag{9}
+]
+
+The values of the nonconstant part are
+
+[
+\begin{cases}
+\mathsf U,&\text{at an entrance into }A,\
+D_0,&\text{inside }A,\
+-\mathsf V,&\text{at an exit from }A,\
+0,&\text{outside }A.
+\end{cases}
+]
+
+So the first possible heterogeneous cancellation is not arbitrary: it is a binary sheet-transfer atom. Any more complicated cancellation has strictly larger oscillation and strictly larger sheet energy.
+
+This gives a natural exhaustive hierarchy:
+
+1. constant sheet potential;
+2. binary sheet atom;
+3. genuinely multilevel sheet potential.
+
+The RT-C10 observations “adjacent carry (0)” and “longer superposition (0)” can be recast against this exact hierarchy.
+
+---
+
+# 3. RT-R8 turns the work identity into a legal boundary law
+
+Let
+
+[
+\delta_j=\Delta_0(K^{(j)})
+]
+
+be the reduced-row block losses, and let
+
+[
+B_j
+===
+
+\operatorname{Tr}_{\mathrm{mech}}
+(\partial_d\mathcal V)_j.
+]
+
+RT-R8 states
+
+[
+B_j=-2^M(\delta_{j+1}-\delta_j).
+\tag{10}
+]
+
+Since (\delta=q\mathbf1+\mathcal T_dr) and (\mathcal T_d) commutes with cyclic difference,
+
+[
+\boxed{
+B=-2^M\mathcal T_d\nabla r.
+}
+\tag{11}
+]
+
+Moreover, with the fixed cyclic reindexing dictated by (10),
+
+[
+\begin{aligned}
+\langle Sr,B\rangle
+&=
+-2^M\sum_jr_{j+1}(\delta_{j+1}-\delta_j)\
+&=
+2^M\sum_j\delta_j(r_{j+1}-r_j).
+\end{aligned}
+]
+
+Using (5),
+
+[
+\boxed{
+\langle Sr,B\rangle
+===================
+
+2^{M-1}(\mathsf U+\mathsf V)
+|\nabla r|_2^2.
+}
+\tag{12}
+]
+
+Therefore every heterogeneous cofactor hit forces
+
+[
+\boxed{
+\langle Sr,B\rangle
+\ge
+2^M(\mathsf U+\mathsf V).
+}
+\tag{13}
+]
+
+This is an exact representative-level conservation law connecting:
+
+* the cyclotomic cofactor;
+* the integral sheet potential;
+* the CRF defect vector;
+* the signed sheet boundary;
+* positive quadratic work.
+
+It avoids immediate projection to a scalar residue.
+
+---
+
+# 4. Arbitrary heterogeneous cancellation reduces to one binary sheet cut
+
+Shift (r) so that (\min r=0), and let
+
+[
+A_h={j:r_j\ge h}.
+]
+
+Then
+
+[
+r=\sum_{h\ge1}\mathbf1_{A_h},
+\qquad
+\nabla r
+========
+
+\sum_{h\ge1}\nabla\mathbf1_{A_h}.
+]
+
+Consequently,
+
+[
+\langle\delta,\nabla r\rangle
+=============================
+
+\sum_{h\ge1}
+\langle\delta,\nabla\mathbf1_{A_h}\rangle.
+\tag{14}
+]
+
+The discrete coarea identity gives
+
+[
+\sum_h|\partial A_h|
+====================
+
+|\nabla r|_1
+\le
+|\nabla r|_2^2.
+]
+
+Combining this with (5), at least one nonempty proper superlevel (A=A_h) must satisfy
+
+[
+\boxed{
+\langle\delta,\nabla\mathbf1_A\rangle
+\ge
+\frac{\mathsf U+\mathsf V}{2}
+|\partial A|.
+}
+\tag{15}
+]
+
+If (A) has (k) cyclic components, then (|\partial A|=2k), and the left side is a sum of (k) oriented entry-to-exit defect differences. Hence at least one component supplies a chord
+
+[
+[a,b)
+]
+
+such that
+
+[
+\boxed{
+\delta_{\mathrm{entry}}-\delta_{\mathrm{exit}}
+\ge
+\mathsf U+\mathsf V.
+}
+\tag{16}
+]
+
+This is a useful exhaustive alternative:
+
+> Every heterogeneous cofactor cancellation produces a single binary sheet cut with a loss chord of size at least (\mathsf U+\mathsf V).
+
+The full heterogeneous superposition problem therefore does not have to be attacked directly. It can be reduced to a legal sheet-chord theorem.
+
+A strong sufficient closure theorem would be
+
+[
+\boxed{
+\big|
+\Delta_0(K^{(a)})-\Delta_0(K^{(b)})
+\big|
+<
+\mathsf U+\mathsf V
+}
+\tag{17}
+]
+
+for every pair of block states that can occur as the two boundaries of a compatible legal sheet interval.
+
+A universal inequality over all unrelated reduced legal blocks may be false or unnecessarily strong. The important restriction is **compatibility inside one global legal bridge tuple**. This is where the RT-C9 decorations and distinct-suffix state should enter.
+
+---
+
+# 5. The carry alphabet is intrinsically short
+
+Let
+
+[
+\mathcal M_0=M_{u_0,z_0}
+]
+
+be the reduced-row mechanical numerator, and suppose the reduced blocks have height at most (H). Their losses satisfy
+
+[
+0\le\delta_j
+\le
+B_H,
+\qquad
+B_H=(1-2^{-H})\mathcal M_0.
+\tag{18}
+]
+
+The periodic recurrence in RT-C10 can be written
+
+[
+m_{j+1}
+=======
+
+\frac{\mathsf V}{\mathsf U}m_j
++
+\frac{D_0}{\mathsf U}\delta_j.
+\tag{19}
+]
+
+Thus every (m_j) lies in the convex hull of the (\delta_j). From
+
+[
+\delta_j-m_j=\mathsf Uc_j
+]
+
+we obtain
+
+[
+\boxed{
+|c_j|
+\le
+C_H
+:=
+\left\lfloor
+\frac{B_H}{\mathsf U}
+\right\rfloor.
+}
+\tag{20}
+]
+
+There is also a simple row-uniform bound. Each reduced mechanical weight obeys
+
+[
+\frac{\omega_t^{(0)}}{\mathsf U}
+<
+\frac13,
+]
+
+because, with (\Lambda_0=\mathsf U/\mathsf V>1),
+
+[
+\frac{\omega_t^{(0)}}{\mathsf U}
+\le
+\frac13\Lambda_0^{t/u_0-1}
+<
+\frac13.
+]
+
+Therefore
+
+[
+\boxed{
+C_H
+<
+\frac{1-2^{-H}}3u_0
+<
+\frac{u_0}{3}.
+}
+\tag{21}
+]
+
+Even without a height bound, every possible sheet carry has amplitude less than (u_0/3).
+
+This is a major compression. The cofactor is exponentially large, but its legal carry alphabet is only linearly large in the reduced odd count.
+
+For sufficiently large reduced rows,
+
+[
+D_0\gg u_0,
+]
+
+so there is no modular wrap in this short carry interval. The coefficient-free lower bound already present in the packet makes this asymptotic separation available; it prevents the reduced logarithmic gap from being exponentially small enough to keep (D_0) comparable to (u_0).  Small reduced rows remain a finite exact family even when the repetition count (d) is unbounded.
+
+---
+
+# 6. A deterministic short-carry decoder
+
+Define the normalized reduced obstruction code
+
+[
+\chi(K)
+=======
+
+\left[
+\mathsf U^{-1}\Delta_0(K)
+\right]_{D_0}.
+\tag{22}
+]
+
+From
+
+[
+\delta_j=q+D_0r_j+\mathsf Uc_j
+]
+
+we get
+
+[
+\boxed{
+\chi(K^{(j)})
+=============
+
+a+c_j
+\pmod{D_0},
+\qquad
+a=[\mathsf U^{-1}q]_{D_0}.
+}
+\tag{23}
+]
+
+Thus a cofactor hit forces all reduced block classes to lie in one short affine arc
+
+[
+a+[-C_H,C_H]\subset\mathbb Z/D_0\mathbb Z,
+\tag{24}
+]
+
+and the centered labels satisfy
+
+[
+\sum_jc_j=0.
+\tag{25}
+]
+
+Suppose
+
+[
+4C_H<D_0.
+\tag{26}
+]
+
+This is asymptotically automatic. Define
+
+[
+h_j
+===
+
+\operatorname{cent}_{D_0}
+\big(
+\chi(K^{(j)})-\chi(K^{(0)})
+\big),
+\tag{27}
+]
+
+where (\operatorname{cent}_{D_0}) takes the centered integer representative.
+
+Under cofactor closure,
+
+[
+h_j=c_j-c_0.
+]
+
+Hence the carry is decoded uniquely:
+
+[
+\boxed{
+c_0=-\frac1d\sum_{j=0}^{d-1}h_j,
+\qquad
+c_j=c_0+h_j.
+}
+\tag{28}
+]
+
+This gives immediate necessary conditions:
+
+[
+d\mid\sum_jh_j,
+\qquad
+|c_j|\le C_H,
+\qquad
+\sum_jc_j=0.
+\tag{29}
+]
+
+Integrate
+
+[
+r_0=0,
+\qquad
+r_{j+1}=r_j+c_j.
+\tag{30}
+]
+
+Finally define the decoded intercepts
+
+[
+\boxed{
+q_j
+===
+
+\delta_j-
+\big(
+\mathsf U r_{j+1}-\mathsf V r_j
+\big).
+}
+\tag{31}
+]
+
+Then, under (26),
+
+[
+\boxed{
+S_d\mid\Theta(\delta)
+\iff
+\begin{cases}
+\text{the short carry decoder ((27))--((30)) succeeds},\
+q_0=q_1=\cdots=q_{d-1}.
+\end{cases}
+}
+\tag{32}
+]
+
+This replaces the full noncoprime cyclotomic divisibility problem by:
+
+1. a bounded residue decoding;
+2. a zero-sum check;
+3. a constant-intercept check.
+
+No factorization of (S_d), tame-prime assumption, Fourier splitting, or numerical search is needed.
+
+The wild ((104,65)=13(8,5)) result, including (13\mid D_0), is important evidence that this integral decoder is the correct level: it remains meaningful when character-by-character semisimplicity is least convenient.
+
+---
+
+# 7. The reduced class is a cylinder-displacement code
+
+For a reduced block (K), let
+
+[
+(R(K),H(K))
+]
+
+be its binary/ternary cylinder pair. Its translation numerator satisfies
+
+[
+\rho(K)=\mathsf U H(K)-\mathsf V R(K),
+]
+
+and
+
+[
+\Delta_0(K)=\mathcal M_0-\rho(K).
+]
+
+Modulo (D_0), (\mathsf U\equiv\mathsf V), so for two reduced blocks,
+
+[
+\boxed{
+\chi(K)-\chi(K')
+\equiv
+\big(H(K')-R(K')\big)
+---------------------
+
+\big(H(K)-R(K)\big)
+\pmod{D_0}.
+}
+\tag{33}
+]
+
+Thus the reduced obstruction class is, up to a fixed translation and sign, the cylinder displacement
+
+[
+\tau(K)=H(K)-R(K).
+]
+
+The noncoprime obstruction therefore has an especially concrete form:
+
+> A heterogeneous cofactor hit requires the cylinder displacements of all compatible blocks to lie in one affine interval of width less than (2u_0/3) modulo (D_0), with their centered labels forming a zero-sum sheet carry and satisfying the constant-intercept equations.
+
+This explains why the RT-C9 inventory of
+
+[
+(\rho,R,H,\Delta,[\Delta]_{D_0},\partial_d\mathcal V)
+]
+
+is the correct decorated state. The relevant strengthening of the collision tests is no longer merely
+
+[
+\chi(K)=\chi(K'),
+]
+
+but
+
+[
+\boxed{
+\chi(K)-\chi(K')=h
+\pmod{D_0},
+\qquad
+|h|\le2C_H.
+}
+\tag{34}
+]
+
+The shared-zero-suffix tests establish the (h=0) slice on the two exact languages tested. The algebra says that only the bounded set of translates in (34) matters.
+
+---
+
+# 8. The precise noncoprime theorem to prove
+
+Let (\mathscr L_{n_0,u_0}^{(d)}) be the language of compatible legal reduced-block tuples. The clean target is
+
+## Legal intercept rigidity
+
+[
+\boxed{
+\begin{aligned}
+&K^\bullet=(K^{(0)},\ldots,K^{(d-1)})
+\in\mathscr L_{n_0,u_0}^{(d)},\
+&\Delta_0(K^{(j)})
+==================
+
+q+\mathsf U r_{j+1}-\mathsf V r_j
+\quad(j\bmod d)
+\
+&\hspace{15mm}\Longrightarrow
+\quad
+r\text{ is constant and }
+K^{(0)}=\cdots=K^{(d-1)}.
+\end{aligned}
+}
+\tag{35}
+]
+
+Equivalently,
+
+[
+\boxed{
+\Delta_0(\mathscr L_{n_0,u_0}^{(d)})
+\cap
+\big(
+\mathbb Z\mathbf1+
+\operatorname{Im}_{\mathbb Z}\mathcal T_d
+\big)
+=====
+
+{\text{constant block tuples}}.
+}
+\tag{36}
+]
+
+A constant block tuple is a proper power, so it cannot represent a least-period nontrivial cycle. Thus (35) would close the full noncoprime branch.
+
+The earlier RBN decomposition found (d) reduced (D_0)-blocks but left the cyclotomic cofactor outside them.  Equation (35) is the legal-cone theorem that now replaces that missing formal cofactor connector.
+
+## Two plausible proof forms
+
+### Short-affine-code form
+
+Prove that, for compatible legal block states, the translated collision equation
+
+[
+\chi(K)-\chi(K')\equiv h\pmod{D_0},
+\qquad
+|h|\le2C_H,
+\tag{37}
+]
+
+has a unique legal continuation once the boundary height and suffix state are fixed. Then the decoder determines every carry (c_j). Show that the resulting intercepts (q_j) cannot be constant around a primitive cycle unless (c=0).
+
+This is the closest extension of the successful shared-suffix calculations.
+
+### Sheet-cut form
+
+Prove that no compatible primitive legal tuple contains a sheet interval whose two boundary blocks satisfy the oriented loss discrepancy forced by (16):
+
+[
+\Delta_{\mathrm{entry}}-\Delta_{\mathrm{exit}}
+\ge
+\mathsf U+\mathsf V.
+\tag{38}
+]
+
+This would exclude every nonconstant sheet potential in one step. If the strict bound fails, classify equality first; equality is only the binary transfer atom (9), not an arbitrary heterogeneous configuration.
+
+The code form is more arithmetic. The cut form is more geometric. They are consequences of the same normal form and can be developed in parallel.
+
+---
+
+# 9. The coprime pin channel has the same structure
+
+When (d=1), the sheet direction disappears: (S_1=1), and every scalar defect trivially has the form (q+\mathcal T_1r). The remaining integrality problem is the inner contracted circuit.
+
+The packet already gives
+
+[
+\det\mathcal C_{\mathrm{span}}=D,
+\qquad
+\operatorname{SNF}\mathcal C_{\mathrm{span}}
+============================================
+
+\operatorname{diag}(1,\ldots,1,D),
+]
+
+for the low-height contraction.  Its least CRT section and correction circuit are
+
+[
+y_i=\mu_i+\mathcal N_i^{\mathrm{pin}}t_i,
+]
+
+[
+a_{i-1}t_i-b_{i+1}t_{i+1}=d_i^{\mathrm{pin}},
+]
+
+with exact positive budget
+
+[
+\mathfrak G_0+\sum_iW_i^{\mathrm{lift}}t_i=0.
+]
+
+
+
+RT-R7 now says that iterating this section terminates and is equivalent to integral acceptance. Thus the formal coprime problem is also complete. Its missing result is legal rigidity of the finite CRT digit tower.
+
+## Replace motif matching by the interval-transfer hull
+
+For a generic correction circuit
+
+[
+A_it_i-B_it_{i+1}=d_i,
+]
+
+every directed interval (I=[r,s)) gives an exact contraction
+
+[
+A_I t_r-B_I t_s=\Theta_I(d).
+\tag{39}
+]
+
+Since (t\ge0),
+
+[
+\Theta_I(d)>0
+\Longrightarrow
+t_r\ge
+\left\lceil
+\frac{\Theta_I(d)}{A_I}
+\right\rceil,
+\tag{40}
+]
+
+and
+
+[
+\Theta_I(d)<0
+\Longrightarrow
+t_s\ge
+\left\lceil
+\frac{-\Theta_I(d)}{B_I}
+\right\rceil.
+\tag{41}
+]
+
+Define (\ell_i^{(R)}) to be the maximum of all such forced bounds from intervals of length at most (R) having (i) as the forced endpoint, and set
+
+[
+\mathfrak L_R^{\mathrm{int}}
+============================
+
+\sum_iW_i^{\mathrm{lift}}\ell_i^{(R)}.
+\tag{42}
+]
+
+Then
+
+[
+\boxed{
+\mathfrak G_0+\mathfrak L_R^{\mathrm{int}}>0
+\Longrightarrow
+\text{exclusion}.
+}
+\tag{43}
+]
+
+Here:
+
+* (R=1) recovers the CBR-R17 signed bounds;
+* (R=2) contains the RT-C1 radius-two Schur numerator
+  [
+  A_{i+1}d_i+B_id_{i+1};
+  ]
+* larger (R) gives a canonical hierarchy, rather than a motif catalogue.
+
+The closest-row grammar and determining-window theorem imply that an exact window radius is only polylogarithmic in (u).  
+
+The clean coprime target is therefore:
+
+## Window-descent rigidity
+
+For every closest-row legal (M\le2) source, one of the following holds:
+
+[
+\boxed{
+\begin{array}{ll}
+\text{(a)}&
+\mathfrak G_0+\mathfrak L_{r(u)}^{\mathrm{int}}>0
+\quad\text{for a polylogarithmic }r(u);[1mm]
+\text{(b)}&
+\text{the exact radius-}r(u)\text{ decoder is pin-perfect,}\
+&
+\text{and its cyclic local language is a neutral proper-power tiling.}
+\end{array}
+}
+\tag{44}
+]
+
+The unique neutral height-two motif from CBR-R14 should enter only in branch (b), rather than being used as a universal motif quotient.
+
+This formulation accommodates the compute results:
+
+* first-level forcing eliminates most negative-gap cases;
+* radius two eliminates the two difficult ((65,41)) cases;
+* transported coarse signatures are widespread but not discriminating;
+* no sampled pin-perfect source exists.
+
+The right state is therefore the exact interval-transfer state, not the coarse (\sigma_i) or (\kappa_i) signature alone.
+
+---
+
+# 10. A common abstraction: section, carry, intercept
+
+The coprime and noncoprime systems can now be organized by the same three operations.
+
+## 1. Canonical section
+
+Choose the simplest integral representative in each local quotient:
+
+* least CRT representatives (\mu_i) in the pin circuit;
+* a gauge-normalized sheet potential (r), or equivalently the short affine residue center (a), in the sheet circuit.
+
+## 2. Integral carry
+
+Record the failure of the section to solve the equations:
+
+* pin lifts (t_i) and pin defects (d_i^{\mathrm{pin}});
+* sheet carries
+  [
+  c_j=r_{j+1}-r_j.
+  ]
+
+Both carries are quantized and bounded by positive response information.
+
+## 3. Intercept cocycle
+
+Acceptance requires the residual intercept to close:
+
+* the next pin circuit must accept under finite RT-R7 descent;
+* the sheet intercepts
+  [
+  q_j=\delta_j-(\mathsf U r_{j+1}-\mathsf V r_j)
+  ]
+  must be constant.
+
+This suggests the following master formulation.
+
+## Primitive legal-image principle
+
+> A primitive legal positive source cannot lie in the integral image of its determinant-(D) transfer operator after canonical section and bounded carry decoding.
+
+For (d>1), the first nonzero digit is the sheet carry.
+For (d=1), the first nonzero digit is the pin lift.
+The integer exclusion problem is to show that the legal source language contains no closed finite carry chain except repeated or neutral sources.
+
+This is more precise than asking representative systems to be globally isomorphic. It identifies exactly which representative information must be retained: the bounded carry labels and the intercept cocycle.
+
+---
+
+# 11. Highest-value exact probes
+
+The next computations can be narrow and entirely integral.
+
+## A. Bounded translated-collision census
+
+For every compatible pair of reduced legal block states, compute
+
+[
+h(K,K')
+=======
+
+\operatorname{cent}_{D_0}
+\big(
+\chi(K)-\chi(K')
+\big),
+]
+
+but retain only
+
+[
+|h(K,K')|\le2C_H.
+]
+
+The existing shared-suffix test examines (h=0). The theory says the full relevant range is only
+
+[
+-2C_H,\ldots,2C_H,
+\qquad
+C_H<u_0/3.
+]
+
+Record endpoint height, prefix/suffix state, and cylinder displacement. The useful output is a small translated-collision grammar, not a count of all legal pairs.
+
+## B. Exact short-carry decoder
+
+For each RT-C9 tuple:
+
+1. calculate (h_j) by (27);
+2. apply the divisibility and range checks in (29);
+3. reconstruct (c) and (r);
+4. compute the intercept variation
+   [
+   q_{j+1}-q_j.
+   ]
+
+The decisive statistic is the first local state forcing (q_{j+1}\ne q_j). This should reveal a candidate decreasing rank or forbidden transition for Legal Intercept Rigidity.
+
+## C. Sheet-work and equality atoms
+
+For every compatible tuple, record
+
+[
+\max_{a,b}
+\frac{
+\Delta_0(K^{(a)})-\Delta_0(K^{(b)})
+}{
+\mathsf U+\mathsf V
+}
+]
+
+with the corresponding sheet chord state.
+
+Separately enumerate exact binary-atom equations
+
+[
+\delta=q\mathbf1+\mathcal T_d\mathbf1_A.
+]
+
+If no compatible legal binary atom exists, the equality case of the oscillation theorem is closed, and every hypothetical hit must have strictly more than one work quantum.
+
+## D. Full interval hull on the pin population
+
+Replace radius-two motif matching by the exact quantities
+
+[
+\Theta_I(d)
+]
+
+for all intervals (I), increasing radius until exclusion. Record:
+
+* the minimum witness radius;
+* the forcing interval;
+* the exact endpoint lower bound;
+* the surviving zero-slack window state.
+
+This directly tests (44). It also distinguishes a genuine bounded-radius theorem from the current universality of the coarse signature quotient.
+
+---
+
+# 12. Resulting closure scope
+
+The most efficient theorem package is now:
+
+### Theorem A — Legal intercept rigidity
+
+[
+S_d\mid\Theta(\Delta)
+\Longrightarrow
+K^{(0)}=\cdots=K^{(d-1)}.
+]
+
+This closes every noncoprime least-period candidate by proper-power exclusion.
+
+### Theorem B — Window-descent rigidity
+
+Every closest-row coprime (M\le2) legal source is excluded by a polylogarithmic interval-transfer certificate or is a neutral proper-power tiling.
+
+This closes the low-height coprime branch.
+
+After A and B, the remaining substantive branch is:
+
+[
+\boxed{
+\gcd(n,u)=1,\qquad M(L)\ge3,
+}
+]
+
+where the appropriate tools are the positive dense repayment, the inner Green energy, canonical coarea, and high-rank boundary complexity—not further sheet or low-height motif analysis.
+
+The precise missing connector has therefore narrowed to:
+
+[
+\boxed{
+\textbf{legal rigidity of the decoded intercept cocycle.}
+}
+]
+
+For noncoprime rows it is the constant-intercept condition (31). For coprime low-height rows it is the terminal pin-defect condition under RT-R7 descent. The determinant-(D) algebra, the sheet module, the cofactor factorization, and the finite descent are already sufficient; what remains is to prove that the legal source language cannot support their nontrivial integral carries.

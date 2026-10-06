@@ -1,0 +1,1375 @@
+# Conclusion from the new packet
+
+The low-height span–pin direction survives, but the final theorem should no longer use independently minimized amplitudes as its endpoint. The data identifies the exact missing information:
+
+[
+\boxed{\text{the adjacent CRT minima }\mu_i
+\text{ are generally not simultaneously realizable.}}
+]
+
+The correct next object is the **first pin lift**: write every actual amplitude as its adjacent CRT minimum plus a nonnegative mixed-radix correction. This produces another cyclic system with the same determinant (D), and the corrections have an exact positive cost in the span identity.
+
+That gives a sharper obstruction:
+
+[
+\boxed{
+\text{base span--pin gap}
++
+\text{mandatory pin-lift cost}
+
+> 0.
+> }
+> ]
+
+The rearranged inequality alone is not universal: it failed on 30 records. Actual orientation corrected 8, leaving 22. Those 22 are all (M=2), all on rows (n=46) or (n=65), and hence are already outside the live cycle domain: the packet’s exact finite front excludes every nontrivial cycle with
+
+[
+n\le114{,}208{,}327{,}603.
+]
+
+
+
+This does not prove the large-row theorem, because the census is empirical only. It does show that the remaining algebraic slack is highly localized. The packet’s evidence discipline remains important here. 
+
+---
+
+# 1. Exact setup
+
+Work with a positive/octave-ordered (M\le2) bridge. Let the (K) nonzero boundary impulses divide the Knight cycle into spans of lengths
+
+[
+m_0,\ldots,m_{K-1},
+\qquad
+m_i\ge1,
+\qquad
+\sum_i m_i=u.
+]
+
+Let
+
+[
+A_i\ge1,\qquad \sum_iA_i=n,
+]
+
+be the corresponding dyadic exponents in the contracted recurrence. Put
+
+[
+a_i=2^{A_i},
+\qquad
+b_i=3^{m_i}.
+]
+
+The contracted repayment amplitudes satisfy
+
+[
+\boxed{
+a_i y_i-b_i y_{i+1}=q_i,
+\qquad i\pmod K.
+}
+\tag{1.1}
+]
+
+For (M=1), the nonanchor (q_i)'s are (\pm1); for (M=2), they belong to
+
+[
+{\pm1,\pm2,\pm3},
+]
+
+with one positive anchor in ({4,6,7}).
+
+The determinant is
+
+[
+\prod_i a_i-\prod_i b_i
+=======================
+
+# 2^n-3^u
+
+D.
+]
+
+This contracted system is an exact realization of the same boundary obstruction supplied by R50. 
+
+Put
+
+[
+\alpha=2^{1/u},
+\qquad
+\rho=\frac{2^{n/u}}3=2^{\varepsilon/u}>1,
+\qquad
+\varepsilon=n-u\log_2 3.
+]
+
+For the actual oriented span starts (\sigma_i), define
+
+[
+\Phi_i
+======
+
+\alpha^{\sigma_i}
+3^{m_i}\bigl(\rho^{m_i}-1\bigr)>0.
+\tag{1.2}
+]
+
+The exact positive span identity is
+
+[
+\boxed{
+\sum_{i=0}^{K-1}\Phi_i y_i
+==========================
+
+R_L,
+}
+\tag{1.3}
+]
+
+where
+
+[
+\boxed{
+R_L
+===
+
+2^M\left[
+1-(\alpha-1)\mathcal A_\alpha(L)
+\right]
+=======
+
+Q_L^\partial(\alpha).
+}
+\tag{1.4}
+]
+
+This equality retains:
+
+* actual span orientation;
+* actual amplitudes;
+* exact bridge area;
+* no Archimedean cancellation.
+
+The data says that replacing (y_i) by separate local minima nearly closes the problem, but not quite.
+
+---
+
+# 2. Adjacent CRT pins
+
+Equation (1.1) gives two independent pins on (y_i):
+
+[
+y_i
+\equiv
+a_i^{-1}q_i
+\pmod{b_i},
+\tag{2.1}
+]
+
+and, from the preceding edge,
+
+[
+y_i
+\equiv
+-b_{i-1}^{-1}q_{i-1}
+\pmod{a_{i-1}}.
+\tag{2.2}
+]
+
+Since (a_{i-1}) and (b_i) are coprime, these determine one class modulo
+
+[
+\boxed{
+N_i=a_{i-1}b_i.
+}
+\tag{2.3}
+]
+
+Let
+
+[
+\mu_i\in{1,\ldots,N_i}
+]
+
+be the least positive representative. Every positive integral solution has a unique expression
+
+[
+\boxed{
+y_i=\mu_i+N_i t_i,
+\qquad
+t_i\in\mathbb Z_{\ge0}.
+}
+\tag{2.4}
+]
+
+The original Section 17 inequality used only
+
+[
+y_i\ge\mu_i.
+]
+
+The new packet shows why that bound is almost always strong:
+
+[
+92.72%\text{ of the }\mu_i\text{ are at least }2,
+\qquad
+84.75%\text{ are at least }3.
+]
+
+Only (7.28%) equal (1). The residual slack is therefore not caused mainly by long runs of unit amplitudes. It comes from treating the (\mu_i)'s as independently attainable.
+
+---
+
+# 3. First pin-lift theorem
+
+Substitute (2.4) into (1.1):
+
+[
+a_i(\mu_i+a_{i-1}b_it_i)
+------------------------
+
+# b_i(\mu_{i+1}+a_ib_{i+1}t_{i+1})
+
+q_i.
+]
+
+After division by (a_ib_i), define
+
+[
+\boxed{
+d_i
+===
+
+\frac{
+q_i-a_i\mu_i+b_i\mu_{i+1}
+}{
+a_ib_i
+}.
+}
+\tag{3.1}
+]
+
+This is an integer. Indeed:
+
+* (q_i-a_i\mu_i) is divisible by (b_i), by (2.1);
+* (q_i+b_i\mu_{i+1}) is divisible by (a_i), by the preceding pin for (\mu_{i+1}).
+
+We obtain:
+
+## Theorem 1 — exact pin-lift system
+
+[
+\boxed{
+a_{i-1}t_i-b_{i+1}t_{i+1}=d_i,
+\qquad i\pmod K.
+}
+\tag{3.2}
+]
+
+This is another cyclic mixed-radix system. Its coefficient products are again
+
+[
+\prod_i a_{i-1}=2^n,
+\qquad
+\prod_i b_{i+1}=3^u,
+]
+
+so its determinant is again
+
+[
+\boxed{D=2^n-3^u.}
+\tag{3.3}
+]
+
+Thus the pin lift is self-similar: after removing the least adjacent CRT digits, the residual corrections satisfy another (D)-obstruction system.
+
+The (d_i)'s are the exact local incompatibility digits of the separate minima.
+
+---
+
+# 4. Exact gap decomposition
+
+Define the actual-orientation base gap
+
+[
+\boxed{
+\mathfrak G_0(L)
+================
+
+\sum_i\Phi_i\mu_i-R_L.
+}
+\tag{4.1}
+]
+
+Using
+
+[
+y_i=\mu_i+N_it_i,
+]
+
+the exact span identity becomes:
+
+## Theorem 2 — exact pin-lift budget
+
+[
+\boxed{
+\mathfrak G_0(L)
++
+\sum_iW_it_i
+============
+
+0,
+}
+\tag{4.2}
+]
+
+where
+
+[
+\boxed{
+W_i
+===
+
+# N_i\Phi_i
+
+a_{i-1}b_i,
+\alpha^{\sigma_i}
+3^{m_i}\bigl(\rho^{m_i}-1\bigr)
+
+> 0.
+> }
+> \tag{4.3}
+> ]
+
+This gives a complete interpretation of the sign of the Section 17 gap.
+
+### If (\mathfrak G_0>0)
+
+No positive integral solution exists.
+
+### If (\mathfrak G_0=0)
+
+Any positive integral solution must have
+
+[
+t_i=0
+\quad\text{for every }i,
+]
+
+and therefore
+
+[
+y_i=\mu_i.
+]
+
+This is the **pin-perfect branch**.
+
+### If (\mathfrak G_0<0)
+
+A positive integral solution requires nonzero corrections satisfying
+
+[
+\boxed{
+-\mathfrak G_0
+==============
+
+\sum_iW_it_i.
+}
+\tag{4.4}
+]
+
+Thus the negative gap is not merely required to be “large enough.” It must belong to the positive mixed-radix correction semigroup determined by the lift system (3.2).
+
+This is the natural replacement for the failed pure rearrangement theorem.
+
+---
+
+# 5. A universal forbidden gap interval
+
+Every span has
+
+[
+a_{i-1}\ge2,
+\qquad
+b_i\ge3,
+]
+
+so
+
+[
+N_i=a_{i-1}b_i\ge6.
+]
+
+Also
+
+[
+\alpha^{\sigma_i}\ge1,
+\qquad
+3^{m_i}\ge3,
+\qquad
+\rho^{m_i}-1\ge\rho-1.
+]
+
+Therefore
+
+[
+\boxed{
+W_i\ge18(\rho-1).
+}
+\tag{5.1}
+]
+
+If at least one (t_i) is positive, then
+
+[
+\sum_iW_it_i\ge18(\rho-1).
+]
+
+We obtain:
+
+## Theorem 3 — first-lift gap quantization
+
+For an admissible positive (M\le2) bridge,
+
+[
+\boxed{
+\mathfrak G_0=0
+\quad\text{or}\quad
+\mathfrak G_0\le-18(\rho-1).
+}
+\tag{5.2}
+]
+
+In particular,
+
+[
+\boxed{
+-18(\rho-1)<\mathfrak G_0<0
+\Longrightarrow
+\text{exclusion}.
+}
+\tag{5.3}
+]
+
+This is a strict algebraic strengthening of the actual-orientation span–pin criterion.
+
+For the closest reported case
+
+[
+(n,u)=(46,29),
+]
+
+one has approximately
+
+[
+18(\rho-1)\approx0.0155.
+]
+
+The displayed deficit has magnitude approximately
+
+[
+0.013439.
+]
+
+Thus, provided the reported (\mathfrak G_{\rm actual}) uses the same unnormalized convention as (4.1), the universal one-digit lift already excludes that closest remaining record. If the reported gap was divided by (R_L), (2^M), or another scale, the correction must first be normalized accordingly.
+
+For
+
+[
+(n,u)=(65,41),
+]
+
+the corresponding universal quantum is approximately
+
+[
+18(\rho-1)\approx0.00503.
+]
+
+The signed block refinement below is substantially stronger than this single-quantum bound.
+
+---
+
+# 6. The signs of the defect digits force corrections
+
+The pin-lift equation is
+
+[
+a_{i-1}t_i-b_{i+1}t_{i+1}=d_i.
+]
+
+It has immediate one-sided consequences.
+
+If
+
+[
+d_i>0,
+]
+
+then
+
+[
+a_{i-1}t_i
+==========
+
+d_i+b_{i+1}t_{i+1}
+\ge d_i,
+]
+
+so
+
+[
+\boxed{
+t_i
+\ge
+\left\lceil
+\frac{d_i}{a_{i-1}}
+\right\rceil.
+}
+\tag{6.1}
+]
+
+If
+
+[
+d_i<0,
+]
+
+then
+
+[
+b_{i+1}t_{i+1}
+==============
+
+-d_i+a_{i-1}t_i
+\ge-d_i,
+]
+
+so
+
+[
+\boxed{
+t_{i+1}
+\ge
+\left\lceil
+\frac{-d_i}{b_{i+1}}
+\right\rceil.
+}
+\tag{6.2}
+]
+
+Thus every nonzero defect forces a correction on a **specified side**:
+
+[
+\boxed{
+d_i>0\Rightarrow\text{left amplitude lifts},
+\qquad
+d_i<0\Rightarrow\text{right amplitude lifts}.
+}
+\tag{6.3}
+]
+
+This is stronger than saying that the correction support forms a vertex cover.
+
+---
+
+# 7. Zero-defect blocks amplify the lift
+
+Suppose
+
+[
+d_i=0.
+]
+
+Then
+
+[
+a_{i-1}t_i=b_{i+1}t_{i+1}.
+\tag{7.1}
+]
+
+Because the first coefficient is a power of (2) and the second a power of (3),
+
+[
+t_i=0
+\iff
+t_{i+1}=0.
+]
+
+Thus correction support cannot stop inside a zero-defect run.
+
+Consider a maximal block of vertices
+
+[
+B=(v_0,v_1,\ldots,v_\ell)
+]
+
+such that
+
+[
+d_{v_j}=0
+\qquad(0\le j<\ell).
+]
+
+Define
+
+[
+\boxed{
+\tau_{v_j}
+==========
+
+2^{
+\sum_{h=0}^{j-1}A_{v_h-1}
+}
+3^{
+\sum_{h=j}^{\ell-1}m_{v_h+1}
+}.
+}
+\tag{7.2}
+]
+
+Empty sums are zero. These numbers satisfy
+
+[
+a_{v_j-1}\tau_{v_j}
+===================
+
+b_{v_j+1}\tau_{v_{j+1}}.
+]
+
+## Theorem 4 — primitive block lift
+
+On a zero-defect block, either
+
+[
+t_v=0
+\qquad(v\in B),
+]
+
+or there is an integer (s_B\ge1) such that
+
+[
+\boxed{
+t_v=s_B\tau_v
+\qquad(v\in B).
+}
+\tag{7.3}
+]
+
+Therefore activating one correction inside a zero-defect block activates the entire block with an explicitly prescribed mixed-radix profile.
+
+Define its primitive cost
+
+[
+\boxed{
+\mathcal W_B
+============
+
+\sum_{v\in B}W_v\tau_v.
+}
+\tag{7.4}
+]
+
+An active block costs at least (\mathcal W_B), not merely the smallest individual (W_v).
+
+---
+
+# 8. A fully explicit signed defect lower bound
+
+A defect adjacent to a block may force not just activation, but a minimum block multiplier.
+
+For every zero-defect block (B), define
+
+[
+\lambda_B
+=========
+
+\max\left{
+\begin{array}{l}
+\displaystyle
+\left\lceil
+\frac{d_i}
+{a_{i-1}\tau_i}
+\right\rceil
+:
+d_i>0,\ i\in B,
+[4mm]
+\displaystyle
+\left\lceil
+\frac{-d_i}
+{b_{i+1}\tau_{i+1}}
+\right\rceil
+:
+d_i<0,\ i+1\in B,
+[2mm]
+0
+\end{array}
+\right}.
+\tag{8.1}
+]
+
+Then every nonnegative integral solution of the defect system satisfies
+
+[
+s_B\ge\lambda_B.
+]
+
+Hence:
+
+## Theorem 5 — signed one-lift bound
+
+[
+\boxed{
+\sum_iW_it_i
+\ge
+\Lambda_1(L),
+}
+\tag{8.2}
+]
+
+where
+
+[
+\boxed{
+\Lambda_1(L)
+============
+
+\sum_B\lambda_B\mathcal W_B.
+}
+\tag{8.3}
+]
+
+Consequently:
+
+[
+\boxed{
+\mathfrak G_0(L)+\Lambda_1(L)>0
+\Longrightarrow
+\text{no positive integral repayment}.
+}
+\tag{8.4}
+]
+
+This is the strongest immediate algebraic refinement of Section 17.
+
+It uses only:
+
+* the actual-oriented span data;
+* adjacent CRT minima;
+* the signs and magnitudes of their incompatibility digits;
+* exact propagation across zero-defect blocks.
+
+It requires no resultant and no prime factorization.
+
+---
+
+# 9. The pin-perfect branch is now sharply isolated
+
+If every defect vanishes,
+
+[
+d_i=0\quad\text{for all }i,
+]
+
+then by definition
+
+[
+a_i\mu_i-b_i\mu_{i+1}=q_i
+]
+
+for every (i). Thus the adjacent minima themselves form an exact integral contracted solution.
+
+Conversely, if an admissible solution has (t_i=0) for every (i), then all defects vanish.
+
+Therefore:
+
+## Theorem 6 — exact pin-perfect equivalence
+
+[
+\boxed{
+d_i=0\ \forall i
+\iff
+(\mu_i)_i
+\text{ is an exact positive integral repayment solution}.
+}
+\tag{9.1}
+]
+
+In that case,
+
+[
+\mathfrak G_0=0.
+]
+
+The homogeneous defect system itself has no nonzero cyclic solution, because multiplying around it would give
+
+[
+2^nt_0=3^ut_0,
+]
+
+and (D\ne0). Hence if all (d_i=0), then the only possible correction is
+
+[
+t=0.
+]
+
+The low-height obstruction has therefore split cleanly into two cases:
+
+[
+\boxed{
+\begin{array}{ll}
+\textbf{defective pin system:}
+&
+d\ne0,\quad
+\text{exclude by the positive lift cost};
+[2mm]
+\textbf{pin-perfect system:}
+&
+d=0,\quad
+\mu\text{ itself is an exact integral hit}.
+\end{array}
+}
+\tag{9.2}
+]
+
+There is no diffuse intermediate case.
+
+The pin-perfect branch is now the only place where a prime-local or chord argument is intrinsically needed.
+
+---
+
+# 10. Multi-window pins
+
+The first lift is equivalent to extending the CRT window by one edge. This can be generalized.
+
+For (r\ge1), put
+
+[
+A_i^{(r)}
+=========
+
+\sum_{j=0}^{r-1}A_{i+j},
+\qquad
+M_i^{(r)}
+=========
+
+\sum_{j=0}^{r-1}m_{i+j}.
+]
+
+Repeated elimination in (1.1) gives:
+
+## Theorem 7 — segment composition
+
+[
+\boxed{
+2^{A_i^{(r)}}y_i
+----------------
+
+# 3^{M_i^{(r)}}y_{i+r}
+
+R_i^{(r)},
+}
+\tag{10.1}
+]
+
+where
+
+[
+\boxed{
+R_i^{(r)}
+=========
+
+\sum_{j=0}^{r-1}
+q_{i+j}
+3^{\sum_{\ell=0}^{j-1}m_{i+\ell}}
+2^{\sum_{\ell=j+1}^{r-1}A_{i+\ell}}.
+}
+\tag{10.2}
+]
+
+Thus the forward (r)-edge window pins
+
+[
+\boxed{
+y_i
+\equiv
+2^{-A_i^{(r)}}R_i^{(r)}
+\pmod{3^{M_i^{(r)}}}.
+}
+\tag{10.3}
+]
+
+A backward (s)-edge window gives
+
+[
+\boxed{
+y_i
+\equiv
+-3^{-M_{i-s}^{(s)}}R_{i-s}^{(s)}
+\pmod{2^{A_{i-s}^{(s)}}}.
+}
+\tag{10.4}
+]
+
+Combining them gives one class modulo
+
+[
+\boxed{
+\mathcal N_i^{(s,r)}
+====================
+
+2^{A_{i-s}^{(s)}}
+3^{M_i^{(r)}}.
+}
+\tag{10.5}
+]
+
+Let
+
+[
+\mu_i^{(s,r)}
+]
+
+be its least positive representative.
+
+Because larger windows refine smaller residue classes,
+
+[
+\boxed{
+\mu_i^{(1,1)}
+\le
+\mu_i^{(s,r)}
+}
+\tag{10.6}
+]
+
+whenever the latter is defined consistently.
+
+This gives a monotone hierarchy:
+
+[
+\text{adjacent pin}
+;\longrightarrow;
+\text{two-edge pin}
+;\longrightarrow;
+\text{three-edge pin}
+;\longrightarrow;\cdots
+]
+
+Each level strengthens the span inequality:
+
+[
+\boxed{
+\sum_i\Phi_i\mu_i^{(s,r)}
+\le R_L
+}
+\tag{10.7}
+]
+
+is necessary for an admissible bridge.
+
+The first pin-lift system is precisely the first correction layer of this hierarchy.
+
+---
+
+# 11. Window saturation theorem
+
+Because every term in the exact span identity is positive,
+
+[
+\Phi_i y_i\le R_L.
+]
+
+Hence
+
+[
+y_i\le\frac{R_L}{\Phi_i}.
+]
+
+Since
+
+[
+R_L\le2^M
+]
+
+and
+
+[
+\Phi_i
+\ge3(\rho-1),
+]
+
+we have
+
+[
+\boxed{
+y_i
+\le
+\frac{2^M}{3(\rho-1)}.
+}
+\tag{11.1}
+]
+
+Meanwhile an (r)-edge window on each side has modulus at least
+
+[
+2^r3^r=6^r.
+]
+
+Therefore:
+
+## Theorem 8 — bounded-window determination
+
+If
+
+[
+\boxed{
+6^r>
+\frac{2^M}{3(\rho-1)},
+}
+\tag{11.2}
+]
+
+then an admissible amplitude (y_i) is uniquely determined by its radius-(r) two-sided window.
+
+Indeed, its congruence modulus exceeds the universal upper bound on (y_i), so there is at most one positive representative in the allowable range.
+
+Thus the required radius is at most
+
+[
+\boxed{
+r_*(M,\rho)
+===========
+
+1+
+\left\lfloor
+\log_6
+\frac{2^M}{3(\rho-1)}
+\right\rfloor.
+}
+\tag{11.3}
+]
+
+For the two rows supporting all 22 remaining empirical failures, this radius is only about five edges.
+
+This is an important structural narrowing:
+
+[
+\boxed{
+\text{low-height admissibility is locally determined
+at logarithmic window radius.}
+}
+]
+
+It is not a genuinely global (K)-amplitude problem.
+
+For the actual hypothetical-cycle domain, (r_*) grows only logarithmically with (1/(\rho-1)). With an explicit lower bound for the row linear form, it becomes a polylogarithmic function of (u).
+
+---
+
+# 12. Interpretation of the unit and neutral data
+
+The enrichment data now has a precise role.
+
+## Unit amplitudes are not the main obstruction
+
+Only
+
+[
+7.28%
+]
+
+of adjacent minima equal (1), and only
+
+[
+6.99%
+]
+
+of edges are one of the three unit motifs
+
+[
+(2,1,+1),
+\qquad
+(1,1,-1),
+\qquad
+(3,2,-1).
+]
+
+The maximum cyclic unit run is three. Thus a radius-five window in the observed hard rows always encounters nonunit structure.
+
+The next theorem should not attempt merely to prove “many (\mu_i\ge2).” That is already overwhelmingly true. It should prove that the local minima cannot be simultaneously extended through the defect system without paying the lift cost.
+
+## Neutral segments would help, not hurt
+
+A neutral segment has
+
+[
+R_i^{(r)}=0.
+]
+
+Then (10.3) forces
+
+[
+3^{M_i^{(r)}}\mid y_i,
+]
+
+which is a particularly strong pin.
+
+The census found no proper neutral segments, so the surviving population is the genuinely difficult nonneutral class. The theory should therefore be built for nonzero segment translations rather than rely on neutral cancellation.
+
+---
+
+# 13. The revised low-height closure theorem
+
+The original Section 17 target should be replaced by the following.
+
+> **Low-height pin-lift closure theorem.**
+> Let (L) be a nonzero legal coprime-row bridge with (M\le2). Construct:
+> [
+> \mathfrak G_0(L)
+> ================
+>
+> \sum_i\Phi_i\mu_i-R_L,
+> ]
+> the defect digits (d_i), and the signed block-lift lower bound
+> [
+> \Lambda_1(L).
+> ]
+> Then one of the following holds:
+>
+> [
+> \mathfrak G_0(L)>0;
+> ]
+>
+> [
+> d\ne0
+> \quad\text{and}\quad
+> \mathfrak G_0(L)+\Lambda_1(L)>0;
+> ]
+>
+> or
+> [
+> d=0.
+> ]
+>
+> The first two alternatives exclude admissibility. The last is the pin-perfect circuit branch.
+
+Equivalently, the remaining exact target is
+
+[
+\boxed{
+d\ne0
+\Longrightarrow
+\Lambda_1(L)>-\mathfrak G_0(L).
+}
+\tag{13.1}
+]
+
+That is now the most promising primary theorem.
+
+It is stronger and cleaner than the previous rearranged inequality because it:
+
+* uses actual orientation;
+* uses simultaneous pin compatibility;
+* uses signs of local failures;
+* propagates corrections through zero-defect blocks;
+* produces an explicit positive correction budget.
+
+---
+
+# 14. The pin-perfect residual target
+
+If
+
+[
+d=0,
+]
+
+then the bridge has an exact integral repayment with every amplitude equal to its least adjacent CRT representative.
+
+This is an extremely rigid subclass. It satisfies simultaneously:
+
+[
+1\le y_i\le a_{i-1}b_i,
+\tag{14.1}
+]
+
+[
+a_i y_i-b_i y_{i+1}=q_i,
+\tag{14.2}
+]
+
+and all multi-window pins.
+
+At radius (r_*), every amplitude is determined by a bounded local word. Thus the remaining pin-perfect theorem can be stated as:
+
+> **Pin-perfect forbidden-window theorem.**
+> No cyclic legal (M\le2) boundary grammar admits radius-(r_*) window values that agree on overlaps and satisfy every contracted equation.
+
+This is the correct place to use:
+
+* the short-span grammar;
+* the maximum unit-run phenomenon;
+* the absence of neutral segments;
+* the small multi-chord prime-local circuits.
+
+A pin-perfect bridge is already an exact arithmetic hit, so the chord channel should be reserved for this branch rather than applied to all positive residuals.
+
+The exact cycle criterion confirms that an integral solution is the actual obstruction, not merely an auxiliary filter. 
+
+---
+
+# 15. Relation to the multi-chord results
+
+The multi-chord results remain useful, but they are now secondary.
+
+The empirical minimal subset sizes
+
+[
+1,2,3,4
+]
+
+suggest that a pin-perfect boundary hit may localize prime-by-prime to a very small additive chord circuit. However:
+
+* individual chord resonance explains only part of the shared-prime population;
+* nonresonant additive cancellation is common;
+* higher-depth lifting is usually the bottleneck when (v_p(D)>1).
+
+The clean division of labor is now:
+
+[
+\boxed{
+\begin{array}{ll}
+d\ne0:
+&
+\text{Archimedean pin-lift cost};
+[1mm]
+d=0:
+&
+\text{prime-local bounded chord circuit}.
+\end{array}
+}
+\tag{15.1}
+]
+
+This avoids using prime-local machinery on the overwhelming majority of bridges that already fail before exact integrality.
+
+---
+
+# 16. Strongest current theoretical conclusions
+
+The new algebraic conclusions are:
+
+### 1. The Section 17 mechanism is essentially correct
+
+The 22 exceptions do not indicate failure of repayment-span positivity. They identify the loss from independent CRT minimization.
+
+### 2. Negative gaps are quantized
+
+A true hit cannot have an arbitrarily shallow negative base gap:
+
+[
+\boxed{
+\mathfrak G_0=0
+\quad\text{or}\quad
+\mathfrak G_0\le-18(\rho-1).
+}
+]
+
+### 3. Defect signs force a specified lift
+
+Every nonzero (d_i) forces a correction on one declared side, with an explicit minimum magnitude.
+
+### 4. Zero-defect runs amplify rather than absorb corrections
+
+A correction propagates across the entire run with a prescribed power-of-(2)/power-of-(3) profile.
+
+### 5. The exact first-lift exclusion is explicit
+
+[
+\boxed{
+\mathfrak G_0+\Lambda_1>0
+}
+]
+
+is a rigorous exclusion criterion.
+
+### 6. Low-height amplitudes are locally determined
+
+A radius
+
+[
+O!\left(\log\frac1{\rho-1}\right)
+]
+
+suffices to determine every actual amplitude.
+
+### 7. Only a pin-perfect circuit remains outside the lift argument
+
+[
+d=0
+]
+
+is equivalent to the least adjacent CRT representatives already forming an exact repayment solution.
+
+---
+
+# 17. Most targeted next Codex packet
+
+The next data request should not enlarge the bridge census. It should evaluate the new theorem on the existing residuals.
+
+For each of the 5,874 positive residuals—and especially the 22 remaining cases—request:
+
+1. The exact unnormalized
+   [
+   \mathfrak G_0.
+   ]
+
+2. The defect sequence
+   [
+   d_i
+   ===
+
+   \frac{q_i-a_i\mu_i+b_i\mu_{i+1}}{a_ib_i}.
+   ]
+
+3. The maximal zero-defect blocks.
+
+4. Their primitive profiles (\tau_v).
+
+5. The signed block demands (\lambda_B).
+
+6. The exact first-lift lower bound
+   [
+   \Lambda_1=\sum_B\lambda_B\mathcal W_B.
+   ]
+
+7. The sign of
+   [
+   \mathfrak G_0+\Lambda_1.
+   ]
+
+8. Counts of pin-perfect records
+   [
+   d_i=0\quad\forall i.
+   ]
+
+9. If anything survives, radius-(2,3,4,5) window minima
+   [
+   \mu_i^{(r,r)}
+   ]
+   and the corresponding actual-orientation gaps.
+
+The decisive questions are now:
+
+[
+\boxed{
+\text{Does the first pin lift rescue all 22?}
+}
+]
+
+and, if not,
+
+[
+\boxed{
+\text{Are the survivors pin-perfect, or do they require only a bounded larger window?}
+}
+]
+
+That packet would distinguish the two remaining theorem branches without any further broad computation.

@@ -1,0 +1,922 @@
+# IA Direction 10 — Resultant Clarification
+
+## Main conclusion
+
+There is a canonical prime-power decomposition, including primes (p\mid uz). It separates:
+
+1. the **true distinguished common-root contribution**, which is exactly the original endpoint (A_L(\alpha)\bmod D); and
+2. an **off-diagonal contribution**, created when the two scalar resultants acquire the same prime power from different roots.
+
+The second part is not controlled away by legal Apéry structure. There are exact nonzero primitive legal profiles for which an entire prime factor (p\mid D) is supplied off-diagonally, both when the two binomials are separable modulo (p) and when one is ramified.
+
+Thus the local implication
+
+[
+p^e\mid \gcd(R_2,R_3)
+\Longrightarrow
+A_L(\alpha)\equiv0\pmod {p^e}
+]
+
+is false even on the legal primitive domain. The global sufficient target
+
+[
+D\nmid G_\cap
+]
+
+is not disproved, but it survives only as a genuinely global **no-complete-split-cover theorem**: split contributions may fill individual missing prime-power components completely, but would have to be shown incapable of filling all of them simultaneously.
+
+The packet identifies (C_L(\gamma^{-1})=0) as the exact positive endpoint and legal bridges with normalized semimodules.   The witnesses below are legal profiles, not unrestricted polynomial-kernel elements of the kind excluded from consideration by the packet’s legality warning. 
+
+---
+
+## 1. The canonical common-root quotient
+
+Put
+
+[
+F_2(Y):=2Y^u-1,
+\qquad
+F_3(Y):=3Y^z-2.
+]
+
+Since (D) is odd and (3\nmid D), every prime divisor of (D) is at least (5).
+
+Choose (r,s\in\mathbb Z) with
+
+[
+ru+sz=1.
+]
+
+For any modulus (m) coprime to (6), define
+
+[
+\alpha_m
+:=
+(2^{-1})^r(2\cdot3^{-1})^s
+\pmod m.
+]
+
+### Proposition 1. Unique simultaneous root
+
+For every (m) coprime to (6),
+
+[
+F_2(x)\equiv F_3(x)\equiv0\pmod m
+]
+
+has a solution if and only if (m\mid D), and in that case its unique solution is (x=\alpha_m).
+
+Indeed, write
+
+[
+a:=2^{-1},\qquad b:=2\cdot3^{-1}.
+]
+
+Compatibility of (x^u=a) and (x^z=b) is
+
+[
+a^z=b^u,
+]
+
+which is equivalent to
+
+[
+3^u\equiv2^{u+z}\pmod m.
+]
+
+When this holds,
+
+[
+\alpha_m^u
+=a^{ru}b^{su}
+=a^{1-sz}b^{su}
+=a\left(\frac{b^u}{a^z}\right)^s
+=a,
+]
+
+and similarly (\alpha_m^z=b). Uniqueness follows from
+
+[
+x=x^{ru+sz}=a^rb^s.
+]
+
+This argument does not use (p\nmid uz). It therefore remains valid at ramified primes.
+
+### Proposition 2. The diagonal quotient
+
+There is a canonical isomorphism
+
+[
+\boxed{
+\mathscr C_{u,z}
+:=
+\mathbb Z[Y]/(F_2,F_3)
+\cong
+\mathbb Z/D\mathbb Z,
+}
+\tag{RC1}
+]
+
+sending (Y) to (\alpha_D).
+
+One way to see this is that the two relations imply
+
+[
+Y^u=\frac12,
+\qquad
+Y^z=\frac23,
+]
+
+and hence
+
+[
+Y^{uz}=2^{-z}=2^u3^{-u},
+]
+
+so (D=2^{u+z}-3^u) vanishes in the quotient. Once reduced modulo (D), the units (2^{-1},3^{-1}) are integer constants and the Bézout formula above expresses (Y) as the constant (\alpha_D).
+
+Equivalently,
+
+[
+\left|\operatorname{Res}(F_2,F_3)\right|=D.
+]
+
+At a prime power (p^e\parallel D),
+
+[
+\mathscr C_{u,z}\otimes\mathbb Z_p
+\cong
+\mathbb Z_p/p^e\mathbb Z_p.
+\tag{RC2}
+]
+
+---
+
+## 2. Exact diagonal–off-diagonal factorization
+
+Let (A=A_L), and let (\widehat A\in\mathbb Z) be any integer representative of
+
+[
+A(\alpha_D)\in\mathbb Z/D\mathbb Z.
+]
+
+Define the **diagonal factor**
+
+[
+H_{\mathrm{diag}}(A)
+:=
+\left|
+\mathscr C_{u,z}/A\mathscr C_{u,z}
+\right|
+=======
+
+\gcd(D,\widehat A).
+\tag{RC3}
+]
+
+Thus
+
+[
+\boxed{
+A(\alpha_D)\equiv0\pmod D
+\iff
+H_{\mathrm{diag}}(A)=D.
+}
+\tag{RC4}
+]
+
+Now cap the pairwise resultant gcd at the row modulus:
+
+[
+H_{\mathrm{pair}}(A)
+:=
+\gcd(D,R_2,R_3)
+===============
+
+\gcd(D,G_\cap).
+\tag{RC5}
+]
+
+The resultant Bézout identities have the form
+
+[
+R_i=U_i(Y)F_i(Y)+V_i(Y)A(Y),
+\qquad i=2,3.
+]
+
+In the common quotient (\mathscr C_{u,z}), this becomes
+
+[
+R_i=V_i(\alpha_D)A(\alpha_D).
+]
+
+Consequently,
+
+[
+H_{\mathrm{diag}}(A)\mid H_{\mathrm{pair}}(A).
+]
+
+This gives a canonical integer
+
+[
+\boxed{
+H_{\mathrm{off}}(A)
+:=
+\frac{H_{\mathrm{pair}}(A)}
+{H_{\mathrm{diag}}(A)}.
+}
+\tag{RC6}
+]
+
+Moreover,
+
+[
+H_{\mathrm{off}}(A)
+\mid
+\frac{D}{H_{\mathrm{diag}}(A)}.
+]
+
+Hence
+
+[
+\boxed{
+\gcd(D,G_\cap)
+==============
+
+H_{\mathrm{diag}}(A),H_{\mathrm{off}}(A).
+}
+\tag{RC7}
+]
+
+The interpretations are exact:
+
+[
+\begin{aligned}
+H_{\mathrm{diag}}(A)
+&=\text{true common-coordinate contribution},\
+H_{\mathrm{off}}(A)
+&=\text{pairwise resultant contribution not accounted for by that endpoint}.
+\end{aligned}
+]
+
+Therefore
+
+[
+\boxed{
+D\mid G_\cap
+\iff
+H_{\mathrm{off}}(A)
+===================
+
+\frac{D}{H_{\mathrm{diag}}(A)}.
+}
+\tag{RC8}
+]
+
+For a nonadmissible (A), the proposed sufficient target is exactly
+
+[
+\boxed{
+H_{\mathrm{off}}(A)
+<
+\frac{D}{H_{\mathrm{diag}}(A)}.
+}
+\tag{RC9}
+]
+
+This is the sharp global formulation.
+
+A canonical operation that removes all off-diagonal roots and keeps only the same-coordinate intersection necessarily produces
+
+[
+\mathbb Z[Y]/(F_2,F_3,A),
+]
+
+which is precisely the diagonal quotient above. Thus exact root-label recovery returns the original endpoint; all possible additional power of the two-resultant method lies in controlling (H_{\mathrm{off}}).
+
+---
+
+## 3. Prime-power form
+
+Fix (p^e\parallel D). Let (\alpha_{p^e}) be the unique common solution modulo (p^e), and define
+
+[
+\kappa_p(A)
+:=
+\min\left{
+e,,
+v_p\bigl(A(\widetilde\alpha)\bigr)
+\right},
+\tag{RC10}
+]
+
+where (\widetilde\alpha) is any integer lift of (\alpha_{p^e}). The capped valuation is independent of the lift.
+
+Put
+
+[
+\lambda_{2,p}:=v_p(R_2),
+\qquad
+\lambda_{3,p}:=v_p(R_3),
+]
+
+and
+
+[
+h_p
+:=
+\min{e,\lambda_{2,p},\lambda_{3,p}}.
+\tag{RC11}
+]
+
+Resultant Bézout gives
+
+[
+\kappa_p\le h_p.
+]
+
+Define the local off-diagonal surplus
+
+[
+\sigma_p:=h_p-\kappa_p.
+\tag{RC12}
+]
+
+Then
+
+[
+H_{\mathrm{diag}}(A)
+====================
+
+\prod_{p^e\parallel D}p^{\kappa_p},
+\qquad
+H_{\mathrm{off}}(A)
+===================
+
+\prod_{p^e\parallel D}p^{\sigma_p}.
+\tag{RC13}
+]
+
+Admissibility is
+
+[
+\kappa_p=e
+\quad
+\text{for every }p^e\parallel D.
+]
+
+The resultant target is
+
+[
+\exists p^e\parallel D
+\quad
+\kappa_p+\sigma_p<e.
+\tag{RC14}
+]
+
+Thus a false positive at (p^e) means that the off-diagonal term fills the entire missing distinguished depth:
+
+[
+\sigma_p=e-\kappa_p.
+]
+
+---
+
+## 4. Rootwise refinement, including (p\mid uz)
+
+Normalize the binomials over (\mathbb Z_p) to
+
+[
+f_2(Y)=Y^u-\frac12,
+\qquad
+f_3(Y)=Y^z-\frac23.
+]
+
+Their resultants with (A) have the same (p)-adic valuations as (R_2,R_3).
+
+Modulo (p), let
+
+[
+\ell_p(Y):=Y-\bar\alpha_p
+]
+
+be their unique common irreducible factor. Write
+
+[
+\bar f_i
+========
+
+\ell_p^{m_i}\bar f_i^{\mathrm{off}},
+\qquad
+\bar f_i^{\mathrm{off}}(\bar\alpha_p)\ne0.
+]
+
+The multiplicities are
+
+[
+m_2=p^{v_p(u)},
+\qquad
+m_3=p^{v_p(z)}.
+\tag{RC15}
+]
+
+Indeed, if (u=p^a u_0), then over (\mathbb F_p),
+
+[
+Y^u-\frac12
+===========
+
+\left(Y^{u_0}-\frac12\right)^{p^a}.
+]
+
+Because ((u,z)=1), at most one of (m_2,m_3) exceeds (1).
+
+Hensel factorization separates the (\ell_p)-primary factor from the factors away from (\bar\alpha_p). Accordingly write
+
+[
+\lambda_{i,p}
+=============
+
+d_{i,p}+t_{i,p},
+\tag{RC16}
+]
+
+where
+
+* (d_{i,p}) is the local resultant length in the distinguished (\bar\alpha_p)-primary factor;
+* (t_{i,p}) is the sum of all lengths at factors away from (\bar\alpha_p).
+
+### Unramified case: (p\nmid uz)
+
+Both distinguished factors are simple. If (\kappa_p<e), the two Hensel roots reduce to (\alpha_{p^e}), so
+
+[
+d_{2,p}=d_{3,p}=\kappa_p.
+]
+
+Therefore
+
+[
+\boxed{
+\sigma_p
+========
+
+\min{
+e-\kappa_p,,
+t_{2,p},,
+t_{3,p}
+}.
+}
+\tag{RC17}
+]
+
+Thus every off-diagonal surplus requires genuine roots away from the distinguished root on **both** sides.
+
+### Ramified case: (p\mid u)
+
+The ternary-degree binomial (f_3) is still unramified because (p\nmid z). Hence
+
+[
+d_{3,p}=\kappa_p
+\qquad(\kappa_p<e).
+]
+
+Write
+
+[
+d_{2,p}=\kappa_p+\rho_{2,p},
+\qquad
+\rho_{2,p}\ge0.
+]
+
+Then
+
+[
+\boxed{
+\sigma_p
+========
+
+\min{
+e-\kappa_p,,
+\rho_{2,p}+t_{2,p},,
+t_{3,p}
+}.
+}
+\tag{RC18}
+]
+
+The term (\rho_{2,p}) is possible ramified thickness in the distinguished binary branch. But it cannot by itself contaminate the gcd: positive surplus still requires
+
+[
+t_{3,p}>0
+]
+
+on the unramified side.
+
+### Ramified case: (p\mid z)
+
+Symmetrically,
+
+[
+\boxed{
+\sigma_p
+========
+
+\min{
+e-\kappa_p,,
+t_{2,p},,
+\rho_{3,p}+t_{3,p}
+}.
+}
+\tag{RC19}
+]
+
+Thus ramification does not create an independent same-root ambiguity in (G_\cap). Coprimality guarantees that the other binomial has a simple distinguished branch and forces any surplus to involve at least one genuine split root.
+
+---
+
+## 5. Weakest exact failure mechanism
+
+For (p\parallel D), suppose
+
+[
+A(\bar\alpha_p)\ne0.
+]
+
+Then the distinguished depth is (\kappa_p=0). Nevertheless (p\mid G_\cap) whenever
+
+[
+\gcd!\left(
+\bar A,,
+\frac{\bar F_2}{\ell_p^{m_2}}
+\right)\ne1
+]
+
+and
+
+[
+\gcd!\left(
+\bar A,,
+\frac{\bar F_3}{\ell_p^{m_3}}
+\right)\ne1.
+\tag{RC20}
+]
+
+The two gcd factors need not be the same, need not have the same degree, and may lie in different finite extensions of (\mathbb F_p). The scalar gcd of resultants remembers only the total (p)-adic lengths, not the root labels.
+
+This mechanism already occurs inside the primitive legal language.
+
+Because
+
+[
+\gcd(n,u)=\gcd(u+z,u)=\gcd(z,u)=1,
+]
+
+every word on these rows is automatically primitive: a proper repetition would require its repetition number to divide both (n) and (u).
+
+---
+
+## 6. Exact unramified legal witness
+
+Take
+
+[
+(u,z)=(10,9),
+\qquad
+D=2^{19}-3^{10}
+=465239
+=17\cdot27367.
+]
+
+In temporal bridge order, let
+
+[
+L=(0,0,0,1,2,3,4,5,3,1).
+]
+
+Since (z=u-1), the mechanical increment word is
+
+[
+(0,1,1,\ldots,1),
+]
+
+and the displayed profile directly satisfies
+
+[
+L_0=0,\qquad L_{t+1}\le L_t+a_t.
+]
+
+Thus it is a nonzero legal profile under the packet’s bridge conditions. 
+
+Its (u)-Apéry polynomial is
+
+[
+A(Y)
+====
+
+1+Y^8+Y^9+Y^{11}+Y^{17}
++Y^{26}+Y^{32}+Y^{35}+Y^{44}+Y^{53}.
+]
+
+At (p=17), the distinguished common root is
+
+[
+\bar\alpha=5.
+]
+
+An exact calculation over (\mathbb F_{17}) gives
+
+[
+\gcd(A,2Y^{10}-1)=Y+5,
+]
+
+whereas
+
+[
+\gcd(A,3Y^9-2)=Y^2-Y+8.
+]
+
+But
+
+[
+A(5)=11\ne0\pmod{17}.
+]
+
+The unique common factor of the two binomials is (Y-5), so neither displayed factor is distinguished. Exact integer resultants give
+
+[
+\gcd(R_2,R_3)=17.
+]
+
+Consequently
+
+[
+e_{17}=1,\qquad
+\kappa_{17}=0,\qquad
+\sigma_{17}=1.
+]
+
+The entire (17)-component is a pure split-root false positive. Here
+
+[
+17\nmid uz,
+]
+
+so both binomials are separable. The failure is therefore not a ramification artifact.
+
+---
+
+## 7. Exact ramified legal witness
+
+Take
+
+[
+(u,z)=(11,10),
+\qquad
+D=2^{21}-3^{11}
+=1920005
+=5\cdot384001.
+]
+
+Let
+
+[
+L=(0,0,0,0,0,1,0,1,1,2,1).
+]
+
+Again (z=u-1), and this profile directly satisfies the legal bridge inequalities.
+
+Its Apéry polynomial is
+
+[
+\begin{aligned}
+A(Y)={}&
+1+Y^5+Y^7+Y^8+Y^9+Y^{10}\
+&+Y^{12}+Y^{14}+Y^{15}+Y^{17}+Y^{24}.
+\end{aligned}
+]
+
+At (p=5), the distinguished root is
+
+[
+\bar\alpha=2,
+\qquad
+A(2)=4\ne0\pmod5.
+]
+
+The ternary-degree binomial is ramified because (5\mid z):
+
+[
+3Y^{10}-2
+=========
+
+-2(Y-2)^5(Y+2)^5
+\quad\text{in }\mathbb F_5[Y].
+]
+
+Exact polynomial gcds are
+
+[
+\gcd(A,3Y^{10}-2)=Y+2,
+]
+
+and
+
+[
+\gcd(A,2Y^{11}-1)
+=================
+
+Y^5-2Y^4+Y^3-2Y^2-2Y-2.
+]
+
+Both are away from the distinguished factor (Y-2).
+
+The exact resultants are
+
+[
+R_2=5^5\cdot853,
+]
+
+[
+R_3
+===
+
+5\cdot17^2\cdot23^2\cdot331\cdot243917,
+]
+
+so
+
+[
+G_\cap=5.
+]
+
+Hence
+
+[
+e_5=1,\qquad
+\kappa_5=0,\qquad
+\sigma_5=1.
+]
+
+Again the complete local (p)-part is supplied off-diagonally. This time the failure persists at a ramified row prime.
+
+---
+
+## 8. What is proved, false, and still open
+
+### Proved
+
+There is an exact canonical factorization
+
+[
+\boxed{
+\gcd(D,G_\cap)
+==============
+
+\underbrace{\gcd(D,A_L(\alpha_D))}*{\text{distinguished diagonal}}
+\cdot
+\underbrace{H*{\mathrm{off}}(L)}_{\text{off-diagonal}}.
+}
+\tag{RC21}
+]
+
+Its prime-power refinement is given by ((\kappa_p,\sigma_p)), and formulas (RC17)–(RC19) remain valid at ramified primes.
+
+The true diagonal factor is the order of the triple-intersection quotient
+
+[
+\mathbb Z[Y]/(F_2,F_3,A_L),
+]
+
+and therefore contains exactly the original endpoint information.
+
+### False
+
+All of the following are false on the nonzero primitive legal domain:
+
+[
+p\mid R_2,\quad p\mid R_3
+\Longrightarrow
+A_L(\alpha_p)=0;
+]
+
+[
+H_{\mathrm{off}}(L)=1;
+]
+
+[
+\text{every (D)-supported resultant prime comes from the distinguished root};
+]
+
+[
+\text{ramification is the only source of split contamination}.
+]
+
+The unramified witness is the weakest failure: two distinct separable split factors already suffice.
+
+### Still open
+
+The full target
+
+[
+D\nmid G_\cap
+]
+
+for every nonadmissible legal (L) is not falsified by these witnesses. Its exact remaining content is:
+
+[
+\boxed{
+A_L(\alpha_D)\not\equiv0\pmod D
+\Longrightarrow
+H_{\mathrm{off}}(L)
+<
+\frac{D}{\gcd(D,A_L(\alpha_D))}.
+}
+\tag{RC22}
+]
+
+Equivalently, at least one defective prime power (p^e\parallel D) must satisfy
+
+[
+\sigma_p<e-\kappa_p.
+\tag{RC23}
+]
+
+In rootwise terms, the proof debt is:
+
+[
+\exists p^e\parallel D
+]
+
+such that, when (p\nmid uz),
+
+[
+\min(t_{2,p},t_{3,p})<e-\kappa_p;
+]
+
+when (p\mid u),
+
+[
+\min(\rho_{2,p}+t_{2,p},t_{3,p})<e-\kappa_p;
+]
+
+and when (p\mid z),
+
+[
+\min(t_{2,p},\rho_{3,p}+t_{3,p})<e-\kappa_p.
+\tag{RC24}
+]
+
+No local legality theorem of this form can hold separately at every prime, because the witnesses have equality at their displayed primes. A successful theorem must instead show that **complete split filling cannot occur at all prime powers of (D) simultaneously**.
+
+---
+
+## 9. Assessment of the route
+
+The two-resultant gcd no longer looks like an independent local separator.
+
+There is a sharp dichotomy:
+
+[
+\begin{array}{ccl}
+\text{retain scalar resultants}
+&\Longrightarrow&
+\text{unavoidable off-diagonal contamination},[1mm]
+\text{retain root labels exactly}
+&\Longrightarrow&
+\mathbb Z[Y]/(F_2,F_3,A_L),
+\text{ i.e. the original endpoint}.
+\end{array}
+]
+
+Legal semimodule structure is strong enough to make (A_L) highly special, but not strong enough to prevent it from sharing unrelated factors with both binomials modulo a row prime. The exact witnesses show this at the weakest mod-(p) level and inside the primitive legal language.
+
+The remaining global assertion (RC22) would require a new cross-prime or global factor-allocation theorem. It cannot be obtained by merely refining Hensel lifting, treating ramification more carefully, or replacing the full Apéry polynomial by an equivalent Knight presentation. The successful singleton use of complementary resultants is therefore profile-specific rather than evidence for a general diagonal principle; the packet records that singleton exclusion as a special complete result. 
+
+The most reasonable disposition is:
+
+[
+\boxed{
+\begin{gathered}
+\text{close “pairwise resultant gcd as a local legality separator”; retain}\
+\text{only the global no-complete-split-cover statement (RC22),}\
+\text{with exact legal split witnesses recorded as the central obstruction.}
+\end{gathered}}
+]
+
+A decisive falsification probe, without a broad census, is to seek a single legal profile satisfying
+
+[
+\kappa_p+\sigma_p=e_p
+\quad\text{for every }p^{e_p}\parallel D,
+]
+
+while (\kappa_p<e_p) for at least one prime. Such a profile would give
+
+[
+D\mid G_\cap
+\quad\text{but}\quad
+A_L(\alpha_D)\ne0,
+]
+
+and would close the global resultant target exactly. The rows (z=u-1) are an adversarial symbolic family because both exact split witnesses already occur there.

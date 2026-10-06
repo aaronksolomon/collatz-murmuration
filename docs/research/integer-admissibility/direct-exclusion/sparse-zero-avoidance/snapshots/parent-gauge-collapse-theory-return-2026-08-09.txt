@@ -1,0 +1,830 @@
+## Main conclusion
+
+The adversarial audit is more decisive at this stage:
+
+[
+\boxed{\text{The parent equation is not a new obstruction.}}
+]
+
+It is an exact affine gauge of the original integral-repayment equation. Its positivity and dyadic valuation conditions are automatic once the single global integrality condition holds. More strongly, every legal depth path satisfies the entire parent system over (\mathbb Z_2) and (\mathbb Z_3), to arbitrary depth, whether or not it is terminal.
+
+The intended “valuation-reset obstruction” therefore cannot work as a one-level argument. The remaining obstruction is an odd (D)-torsion phase, invisible to all binary and ternary digit conditions and transported homogeneously around the cycle.
+
+The following deductions appear exact from the packet identities; they should receive an independent algebra audit before promotion.
+
+---
+
+# 1. Exact collapse of the parent system
+
+Fix a nonzero legal parent-depth path
+
+[
+r_t:=H-L_t,
+\qquad
+e_t:=\mathbf1_{{r_t=0}},
+\qquad
+d_t:=(r_t-1)_+.
+]
+
+Then
+
+[
+2^{r_t}=2^{d_t+1}-e_t.
+\tag{1}
+]
+
+These are precisely the forced parent-depth, top-mask, and clipped-source coordinates of APS-R23. 
+
+Let
+
+[
+\alpha:=\mathsf A^{-1}e,
+\qquad
+s:=\Pi_e(\alpha),
+\qquad
+q:=q^{\rm par}(e)=\frac{\mathsf A s-e}{2}.
+\tag{2}
+]
+
+The parity quantizer gives
+
+[
+s\in e+2\mathbb Z^u,
+\qquad
+\mathsf A^{-1}q=\frac{s-\alpha}{2}
+\in\left(-\frac12,\frac12\right)^u.
+\tag{3}
+]
+
+
+
+Define the parent source
+
+[
+b:=2^d+q.
+\tag{4}
+]
+
+Using (1) and (2),
+
+[
+\begin{aligned}
+2b
+&=2^{d+1}+2q\
+&=2^{d+1}+\mathsf A s-e\
+&=2^r+\mathsf A s.
+\end{aligned}
+]
+
+Hence
+
+[
+\boxed{2b=2^r+\mathsf A s.}
+\tag{5}
+]
+
+Let
+
+[
+y:=\mathsf A^{-1}2^r,
+\qquad
+\widetilde m:=\mathsf A^{-1}b.
+]
+
+Then (5) gives
+
+[
+\boxed{
+\widetilde m=\frac{y+s}{2},
+\qquad
+y=2\widetilde m-s.
+}
+\tag{6}
+]
+
+This is the complete content of the parent equation.
+
+---
+
+## 1.1 Positivity is automatic
+
+Because (D>0) and (2^r>0), the positive Green-cone property gives
+
+[
+y=\mathsf A^{-1}2^r>0.
+]
+
+Also (\alpha=\mathsf A^{-1}e>0). The nearest point to a positive real number in the parity class (0+2\mathbb Z) is nonnegative, and the nearest point in (1+2\mathbb Z) is positive. Therefore
+
+[
+\boxed{s\ge0.}
+\tag{7}
+]
+
+It follows from (6) that
+
+[
+\boxed{\widetilde m>0}
+\tag{8}
+]
+
+for every legal depth path, terminal or not.
+
+Thus the parent system does not produce a new positive-cone gate. Every legal path already has a positive rational parent solution.
+
+---
+
+## 1.2 The valuation condition is redundant
+
+Suppose first that (\widetilde m\in\mathbb Z^u). Then
+
+[
+y=2\widetilde m-s\in\mathbb Z^u.
+]
+
+Conversely, suppose (y\in\mathbb Z^u). APS-R2 gives the exact dyadic valuation
+
+[
+\nu_2(y_t)=r_t.
+\tag{9}
+]
+
+Indeed, APS-R2 proves that the Green numerator has valuation (r_t), and (D) is odd. 
+
+Consequently,
+
+[
+y_t\equiv
+\begin{cases}
+1\pmod2,&r_t=0,\
+0\pmod2,&r_t>0,
+\end{cases}
+]
+
+so
+
+[
+y\equiv e\equiv s\pmod2.
+]
+
+Therefore ((y+s)/2) is integral. We have proved
+
+[
+\boxed{
+\widetilde m\in\mathbb Z^u
+\iff
+y=\mathsf A^{-1}2^r\in\mathbb Z^u.
+}
+\tag{10}
+]
+
+When these equivalent conditions hold, positivity and the exact valuations
+
+[
+y_t\in2^{r_t}(2\mathbb Z+1)_{>0}
+]
+
+follow automatically.
+
+Therefore the former parent system
+
+[
+\mathsf A m=2^d+q^{\rm par}(e),
+]
+
+[
+2m-s(e)\in2^r(2\mathbb Z+1)^u_{>0}
+]
+
+reduces simply to
+
+[
+\boxed{
+\mathsf A^{-1}\bigl(2^d+q^{\rm par}(e)\bigr)
+\in\mathbb Z^u.
+}
+\tag{11}
+]
+
+The second line is not an additional obstruction.
+
+---
+
+# 2. The parent source has exactly the original cokernel class
+
+Equation (5) gives in (\operatorname{coker}\mathsf A)
+
+[
+2[b]=[2^r].
+]
+
+Since
+
+[
+|\operatorname{coker}\mathsf A|=D
+]
+
+and (D) is odd, multiplication by (2) is an automorphism. Hence
+
+[
+\boxed{
+[b]=2^{-1}[2^r],
+}
+\tag{12}
+]
+
+and in particular
+
+[
+\boxed{
+\operatorname{ord}[b]
+=====================
+
+\operatorname{ord}[2^r].
+}
+\tag{13}
+]
+
+The transfer operator has cyclic Smith quotient of order (D), and one rooted character detects its sole obstruction coordinate. 
+
+More explicitly, applying the rooted character to (5) gives, at every root (t),
+
+[
+\boxed{
+2\operatorname{Char}_{a,t}(b)
+=============================
+
+\operatorname{Char}_{a,t}(2^r)+Ds_t.
+}
+\tag{14}
+]
+
+Therefore
+
+[
+D\mid\operatorname{Char}*{a,t}(b)
+\iff
+D\mid\operatorname{Char}*{a,t}(2^r).
+\tag{15}
+]
+
+The parent correction (q^{\rm par}(e)) does not lower the obstruction order, move it into a proper factor, or create an independent congruence. It changes only the integral gauge in which the same class is represented.
+
+This is the strongest reason to demote the parent equation from a prospective obstruction theorem to a normal-form identity.
+
+---
+
+# 3. The bounded residual is a complete cokernel coordinate, not a small exceptional object
+
+There is a more general structural reason that the bounded vector (q) cannot itself supply exclusion.
+
+For an arbitrary integer source (v), let
+
+[
+\eta=\mathsf A^{-1}v,
+\qquad
+m=\operatorname{nint}(\eta),
+\qquad
+q^{\rm snap}=\mathsf A m-v.
+]
+
+Then
+
+[
+\mathsf A^{-1}q^{\rm snap}=m-\eta
+\in\left(-\frac12,\frac12\right)^u.
+]
+
+APS-R1 proves this canonical nearest residual and its bounded coordinate alphabet. 
+
+Now replace (v) by (v+\mathsf A z). Then
+
+[
+\eta\mapsto\eta+z,
+\qquad
+m\mapsto m+z,
+\qquad
+q^{\rm snap}\mapsto q^{\rm snap}.
+]
+
+Thus (q^{\rm snap}) depends only on the cokernel class of (v). Conversely, equal residuals imply equal source classes. Hence
+
+[
+\boxed{
+[v]\longmapsto q^{\rm snap}(v)
+}
+]
+
+is a bijection between the (D) elements of (\operatorname{coker}\mathsf A) and the integer residuals in
+
+[
+\mathsf A\left(-\frac12,\frac12\right)^u.
+\tag{16}
+]
+
+So there are exactly (D) canonical bounded residual vectors. Boundedness is not a rare event—it is a full coordinate system for the entire obstruction group.
+
+The parity residual is another canonical section. From
+
+[
+\mathsf A s-e=2q^{\rm par}(e)
+]
+
+we obtain
+
+[
+\boxed{
+2[q^{\rm par}(e)]=-[e].
+}
+\tag{17}
+]
+
+Meanwhile,
+
+[
+[q^{\rm snap}(2^d)]=-[2^d].
+]
+
+Therefore the collision
+
+[
+q^{\rm snap}(2^d)=q^{\rm par}(e)
+]
+
+is equivalent, first at the level of classes and then by uniqueness of canonical residual representatives, to
+
+[
+2[2^d]=[e],
+]
+
+or
+
+[
+\boxed{
+[2^{d+1}-e]=[2^r]=0.
+}
+\tag{18}
+]
+
+This recovers the original terminal condition without any remaining parent-specific content.
+
+---
+
+# 4. Strong no-go theorem for valuation-reset arguments
+
+The determinant is
+
+[
+\det\mathsf A=\pm D,
+\qquad
+\gcd(D,6)=1.
+]
+
+Therefore, for every prime (p\nmid D),
+
+[
+\mathsf A\in GL_u(\mathbb Z_p).
+]
+
+In particular,
+
+[
+\boxed{
+\widetilde m=\mathsf A^{-1}b\in\mathbb Z_2^u
+\cap\mathbb Z_3^u
+}
+\tag{19}
+]
+
+for every legal depth path, regardless of terminal closure.
+
+At the binary prime,
+
+[
+y=2\widetilde m-s=\mathsf A^{-1}2^r\in\mathbb Z_2^u
+]
+
+and APS-R2 gives
+
+[
+\boxed{
+\nu_2(y_t)=r_t
+}
+\tag{20}
+]
+
+even when (y\notin\mathbb Z^u) globally.
+
+Thus the congruences
+
+[
+\widetilde m_t
+\equiv
+\frac{s_t}{2}+2^{r_t-1}
+\pmod{2^{r_t}}
+]
+
+are not difficult compatibility conditions. They are automatically satisfied by the unique (2)-adic solution.
+
+More generally, for every (B,C\ge1), there is a unique compatible solution
+
+[
+\boxed{
+m_{B,C}\in
+\left(\mathbb Z/2^B3^C\mathbb Z\right)^u
+}
+]
+
+of
+
+[
+\mathsf A m_{B,C}\equiv b
+\pmod{2^B3^C}.
+\tag{21}
+]
+
+These solutions are compatible under reduction as (B,C) grow.
+
+Therefore:
+
+[
+\boxed{
+\begin{gathered}
+\text{Every legal parent system is simultaneously compatible}\
+\text{with arbitrarily many binary and ternary digits.}
+\end{gathered}}
+\tag{22}
+]
+
+This falsifies the hoped-for one-level mechanism in its strongest form:
+
+> A bounded residual wall cannot be shown to “fail to reset” the dyadic valuation classes, because the complete infinite dyadic valuation pattern already exists for every legal path.
+
+The global obstruction is supported only at primes dividing (D). Since the Smith form has only one nontrivial invariant, at each (p^a\parallel D) the entire condition is one scalar character congruence:
+
+[
+\operatorname{Char}_{a,0}(b)\equiv0\pmod{p^a}.
+\tag{23}
+]
+
+There is no higher-dimensional (p)-adic system left to exploit.
+
+---
+
+# 5. Synchronized denominator theorem
+
+The nonterminal rational solution has an especially rigid adversarial form.
+
+Let
+
+[
+\Lambda:=\operatorname{Char}_{a,0}(b),
+]
+
+and put
+
+[
+\boxed{
+M
+:=
+\operatorname{ord}[b]
+=====================
+
+# \frac{D}{\gcd(D,\Lambda)}
+
+\frac{D}{
+\gcd!\left(D,\operatorname{Char}_{a,0}(2^r)\right)
+}.
+}
+\tag{24}
+]
+
+Then (M) is the least positive integer such that
+
+[
+M\widetilde m\in\mathbb Z^u.
+]
+
+The stronger fact is:
+
+[
+\boxed{
+\text{every coordinate }\widetilde m_t
+\text{ has exact reduced denominator }M.
+}
+\tag{25}
+]
+
+### Proof
+
+Fix (p\mid D). The parent recurrence is
+
+[
+2^{a_t+1}\widetilde m_{t+1}
+===========================
+
+3\widetilde m_t+b_t.
+\tag{26}
+]
+
+Because (p\nmid6), if (v_p(\widetilde m_t)<0), then
+
+[
+v_p(3\widetilde m_t+b_t)
+========================
+
+v_p(\widetilde m_t),
+]
+
+since (b_t) is (p)-integral. Hence
+
+[
+v_p(\widetilde m_{t+1})
+=======================
+
+v_p(\widetilde m_t).
+]
+
+If one coordinate is (p)-integral, the recurrence makes every subsequent coordinate (p)-integral. Cyclically, the negative denominator exponent is therefore identical at every phase. Combining all (p\mid D) proves (25).
+
+Because
+
+[
+y=2\widetilde m-s
+]
+
+and (M) is odd, every (y_t) also has exact denominator (M).
+
+Consequently:
+
+[
+\boxed{
+\widetilde m_t\in\mathbb Z
+\text{ at one phase}
+\iff
+\widetilde m\in\mathbb Z^u.
+}
+\tag{27}
+]
+
+There is no local first integral hit and no coordinatewise descent toward integrality.
+
+---
+
+# 6. The fractional obstruction is source-free and one-dimensional
+
+Let
+
+[
+\theta_t:=\widetilde m_t\pmod{\mathbb Z}
+\in\frac1M\mathbb Z/\mathbb Z.
+]
+
+Reducing (26) modulo (\mathbb Z) eliminates the source (b_t):
+
+[
+\boxed{
+2^{a_t+1}\theta_{t+1}
+=====================
+
+3\theta_t
+\pmod1.
+}
+\tag{28}
+]
+
+Equivalently,
+
+[
+\boxed{
+\theta_{t+1}
+============
+
+3,2^{-(a_t+1)}\theta_t
+\pmod1.
+}
+\tag{29}
+]
+
+The entire fractional vector is therefore determined by one initial phase (\theta_0). The depth path, top mask, powers (2^{d_t}), and bounded residual affect only which initial phase is selected; once selected, its propagation is homogeneous and source-free.
+
+After one circuit, the multiplier is
+
+[
+3^u2^{-n}.
+]
+
+Because (M\mid D=2^n-3^u),
+
+[
+3^u2^{-n}\equiv1\pmod M,
+]
+
+so the phase closes automatically.
+
+Thus the exact obstruction decomposes as
+
+[
+\boxed{
+\begin{array}{c}
+\text{automatic legal (2)-adic valuation skeleton}\
++;\text{one odd (D)-torsion phase}.
+\end{array}}
+\tag{30}
+]
+
+The binary skeleton and the global integrality obstruction are arithmetically orthogonal:
+
+* (r_t) determines exact powers of (2);
+* the nonzero denominator (M\mid D) is odd;
+* all binary and ternary local data can be correct while the (D)-torsion phase remains primitive.
+
+This is the actual adversarial band.
+
+---
+
+# 7. Arbitrarily deep false terminals exist formally on every nonterminal legal path
+
+Take any legal path for which the original bridge is not integer-admissible. Then
+
+[
+M>1,
+]
+
+but the exact rational vectors (\widetilde m) and (y) satisfy:
+
+[
+\widetilde m>0,
+]
+
+[
+\widetilde m\in\mathbb Z_2^u\cap\mathbb Z_3^u,
+]
+
+[
+\nu_2(y_t)=r_t,
+]
+
+[
+\mathsf A\widetilde m=b,
+]
+
+and every truncation modulo (2^B3^C) is compatible.
+
+Hence every nonterminal legal bridge is an arbitrarily deep binary–ternary pseudoterminal. No computation needs to find special examples; this follows uniformly from (\gcd(D,6)=1).
+
+The proved singleton exclusion supplies concrete legal objects that fail global closure despite satisfying all such local-adic compatibility automatically. 
+
+A cycle-facing theorem could still use the large-rank and legal-nesting hypotheses. But it cannot use those hypotheses merely to create a contradiction among finitely or infinitely many (2)-adic valuation resets: those resets are already perfectly compatible for every legal path.
+
+---
+
+# 8. The hardest surviving band
+
+The maximally adversarial case is
+
+[
+\boxed{M=D.}
+\tag{31}
+]
+
+Equivalently,
+
+[
+\gcd!\left(
+D,\operatorname{Char}_{a,0}(2^r)
+\right)=1.
+]
+
+Then:
+
+[
+\widetilde m_t,\ y_t
+\quad\text{have exact denominator }D
+\quad\text{at every phase};
+]
+
+[
+\theta_t
+\quad\text{is a primitive (D)-torsion orbit};
+]
+
+[
+\text{no proper divisor of (D) sees closure};
+]
+
+[
+\text{all (2)-adic and (3)-adic conditions hold to every scale}.
+]
+
+Full-order obstruction is not an artificial edge case. APS-R22 already gives a legal coupled mismatch with maximal cokernel order and a positive local seam repair. 
+
+Spike I also found that ordinal (19{,}468) has mutually consistent proper-window amplitudes and a single primitive global holonomy, while (68{,}953) stored rank-three candidates had holonomy coprime to (D). These are finite nonterminal analogues, not parent-system counterexamples, but they show that primitive global obstruction persists naturally after extensive local reconstruction.  
+
+So the worst case to assume is:
+
+[
+\boxed{
+\begin{gathered}
+\text{perfect legal depth geometry},\
+\text{perfect binary and ternary compatibility at every scale},\
+\text{positive rational states},\
+\text{one primitive nonzero (D)-torsion phase}.
+\end{gathered}}
+\tag{32}
+]
+
+No local valuation method distinguishes this from a terminal hit.
+
+---
+
+# 9. What remains of the parent viewpoint
+
+The parent coordinate system still gives a useful conceptual normal form:
+
+[
+\Theta_{\rm par}(r)
+:=
+\left[
+\operatorname{Char}_{a,0}
+\left(2^d+q^{\rm par}(e)\right)
+\right]_D.
+\tag{33}
+]
+
+Terminal closure is
+
+[
+\Theta_{\rm par}(r)=0.
+]
+
+But by (14),
+
+[
+\boxed{
+2\Theta_{\rm par}(r)
+====================
+
+\left[\operatorname{Char}_{a,0}(2^r)\right]_D.
+}
+\tag{34}
+]
+
+Thus this is exactly the original obstruction map multiplied by a unit. It is not a stronger condition.
+
+One can organize the legal language by fixed top mask (e):
+
+[
+\operatorname{Char}*{a,0}(2^d)
+\equiv
+-\operatorname{Char}*{a,0}(q^{\rm par}(e))
+\pmod D.
+\tag{35}
+]
+
+That may be a useful **mask-fiber sparse-zero-avoidance coordinate**, because the right side is fixed within each mask fiber. But proving that (35) has no legal solution is precisely another presentation of global target avoidance. It does not arise from valuation resets or local parent dynamics.
+
+---
+
+# 10. Viability verdict
+
+The one-level parent-equation avenue is not viable as an independent closure mechanism.
+
+It fails for three exact reasons:
+
+[
+\boxed{
+\begin{aligned}
+&\textbf{1.}\quad
+\text{It is affinely equivalent to the original repayment equation.}[1mm]
+&\textbf{2.}\quad
+\text{Its positivity and exact (2)-adic valuations are automatic.}[1mm]
+&\textbf{3.}\quad
+\text{Its only nontrivial datum is one global (D)-torsion phase.}
+\end{aligned}}
+]
+
+The proposed “bounded residual walls cannot continually reset the valuations” theorem is therefore false as a proof strategy: the valuations require no difficult resets, and the odd denominator obstruction never interacts with them locally.
+
+The first place where genuinely additional structure can re-enter is not one parent level but the **full nested nearest-rounding tower**:
+
+[
+q^{[h]}
+=======
+
+e^{[h]}+2q^{[h-1]}-\mathsf A s^{[h]},
+]
+
+with simultaneously nested masks, canonical rounding choices, and one common legal depth path. APS-R17 and SZA-R4–SZA-R5 supply these exact multiscale relations, while simultaneous tower compatibility remains open.  
+
+The Occam boundary is therefore:
+
+[
+\boxed{
+\text{one level is pure gauge;}
+\qquad
+\text{only cross-level canonical-rounding transversality can add information.}
+}
+]
+
+That returns the work to the difficult global band already identified in Packet 11: exact nonintersection of the nested tower, or target-specific cancellation/anti-concentration for the legal phase-selection map. 

@@ -1,0 +1,8 @@
+{
+  "status":"checkpoint",
+  "rows":"same three deterministic rows as uic-1.json",
+  "visits":1091,
+  "cf_common_terms":100,
+  "pairs_seen":12,
+  "note":"Compact terminal checkpoint; full exact row payload is in uic-1.json."
+}

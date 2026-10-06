@@ -1,0 +1,204 @@
+{
+  "coefficient_inventory_targets": {
+    "K_max": 12,
+    "K_min": 2,
+    "failures": 0,
+    "rows": [
+      {
+        "K": 2,
+        "components": 6,
+        "inventories": 84,
+        "minimum_normalized_violation": "1/29"
+      },
+      {
+        "K": 3,
+        "components": 9,
+        "inventories": 220,
+        "minimum_normalized_violation": "1/29"
+      },
+      {
+        "K": 4,
+        "components": 12,
+        "inventories": 455,
+        "minimum_normalized_violation": "1/29"
+      },
+      {
+        "K": 5,
+        "components": 15,
+        "inventories": 816,
+        "minimum_normalized_violation": "1/29"
+      },
+      {
+        "K": 6,
+        "components": 18,
+        "inventories": 1330,
+        "minimum_normalized_violation": "1/29"
+      },
+      {
+        "K": 7,
+        "components": 21,
+        "inventories": 2024,
+        "minimum_normalized_violation": "1/29"
+      },
+      {
+        "K": 8,
+        "components": 24,
+        "inventories": 2925,
+        "minimum_normalized_violation": "1/29"
+      },
+      {
+        "K": 9,
+        "components": 27,
+        "inventories": 4060,
+        "minimum_normalized_violation": "1/29"
+      },
+      {
+        "K": 10,
+        "components": 30,
+        "inventories": 5456,
+        "minimum_normalized_violation": "1/29"
+      },
+      {
+        "K": 11,
+        "components": 33,
+        "inventories": 7140,
+        "minimum_normalized_violation": "1/29"
+      },
+      {
+        "K": 12,
+        "components": 36,
+        "inventories": 9139,
+        "minimum_normalized_violation": "1/29"
+      }
+    ],
+    "total_inventories": 33649
+  },
+  "count_class_cuts": {
+    "K_max": 12,
+    "K_min": 2,
+    "failures": 0,
+    "method": "Exact separable coefficient extrema for each six-count class.",
+    "rows": [
+      {
+        "K": 2,
+        "components": 6,
+        "count_classes": 10,
+        "minimum_lower_slack": "0",
+        "minimum_upper_slack": "0"
+      },
+      {
+        "K": 3,
+        "components": 9,
+        "count_classes": 22,
+        "minimum_lower_slack": "0",
+        "minimum_upper_slack": "0"
+      },
+      {
+        "K": 4,
+        "components": 12,
+        "count_classes": 41,
+        "minimum_lower_slack": "0",
+        "minimum_upper_slack": "0"
+      },
+      {
+        "K": 5,
+        "components": 15,
+        "count_classes": 69,
+        "minimum_lower_slack": "0",
+        "minimum_upper_slack": "0"
+      },
+      {
+        "K": 6,
+        "components": 18,
+        "count_classes": 106,
+        "minimum_lower_slack": "0",
+        "minimum_upper_slack": "0"
+      },
+      {
+        "K": 7,
+        "components": 21,
+        "count_classes": 155,
+        "minimum_lower_slack": "0",
+        "minimum_upper_slack": "0"
+      },
+      {
+        "K": 8,
+        "components": 24,
+        "count_classes": 217,
+        "minimum_lower_slack": "0",
+        "minimum_upper_slack": "0"
+      },
+      {
+        "K": 9,
+        "components": 27,
+        "count_classes": 293,
+        "minimum_lower_slack": "0",
+        "minimum_upper_slack": "0"
+      },
+      {
+        "K": 10,
+        "components": 30,
+        "count_classes": 385,
+        "minimum_lower_slack": "0",
+        "minimum_upper_slack": "0"
+      },
+      {
+        "K": 11,
+        "components": 33,
+        "count_classes": 495,
+        "minimum_lower_slack": "0",
+        "minimum_upper_slack": "0"
+      },
+      {
+        "K": 12,
+        "components": 36,
+        "count_classes": 623,
+        "minimum_lower_slack": "0",
+        "minimum_upper_slack": "0"
+      }
+    ],
+    "total_classes": 2416
+  },
+  "object": "OTTR2/01 OAF3K-R0; O5/O6",
+  "platform": "Linux-6.18.44-x86_64-with-glibc2.41",
+  "projection_cancellation_certificate": {
+    "A_size": 159,
+    "B_size": 81,
+    "K": 80,
+    "atom_definition": "All A negative; exactly indexed B component negative, all other B positive.",
+    "atoms": 81,
+    "boundary": "Permitted local coefficient inventory; no globally selected record or root is asserted.",
+    "components": 240,
+    "failures": 0,
+    "gamma": "53/54",
+    "groups": [
+      {
+        "B_indices_inclusive": [
+          0,
+          22
+        ],
+        "U": 9,
+        "V": 14,
+        "atom_weight": "7/621"
+      },
+      {
+        "B_indices_inclusive": [
+          23,
+          80
+        ],
+        "U": 9,
+        "V": 20,
+        "atom_weight": "10/783"
+      }
+    ],
+    "per_atom_negative_count": 160,
+    "per_atom_positive_count": 80,
+    "reconstructed_B_coordinates": 81,
+    "theta_sum": "54"
+  },
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "scope": "Count classes and coefficient inventories; not selected SG3 rows or integer root tuples.",
+  "source_sha256": "8819e8662939d6ebaae9abf55b32c48c57c6b1b02b6ed6f70e55dd9f75159f38",
+  "status": "completed",
+  "total_failures": 0
+}

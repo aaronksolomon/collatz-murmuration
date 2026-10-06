@@ -1,0 +1,21 @@
+{
+  "status": "bounded_complete",
+  "limits": {
+    "max_entrance": 100000,
+    "max_steps": 2000,
+    "state_cap": 1000000000,
+    "max_cycles": 10000,
+    "output": "data/two-defect-probe.json"
+  },
+  "special_entrances": 1562,
+  "ordinary_steps": 53422,
+  "walk_stops": {
+    "one": 1561,
+    "repeat": 1
+  },
+  "simple_cycles_checked": 0,
+  "stage_counts": {},
+  "samples": {},
+  "seconds": 0.05044270899998082,
+  "claim_boundary": "auxiliary defect search; no full R1 admission certified"
+}

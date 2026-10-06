@@ -1,0 +1,74 @@
+[
+  {
+    "alias": "BASE14",
+    "path": "state-packets/current/ia-state-packet-14.md",
+    "sha256": "5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5",
+    "intake": "2026-09-15 working-tree source snapshot; selected SH scope only"
+  },
+  {
+    "alias": "D02",
+    "path": "state-packets/current/ia-state-delta-14-02.md",
+    "sha256": "20946799ce85076ea143f47b74a66788acd9fb023a8a807c0530f49f7b8565bc",
+    "intake": "2026-09-15 working-tree source snapshot; selected SH scope only"
+  },
+  {
+    "alias": "D03",
+    "path": "state-packets/current/ia-state-delta-14-03.md",
+    "sha256": "266df9ee18d74a15a9416d246dd7de0fbb6d4b6ac2458454f506d3426a8f345f",
+    "intake": "2026-09-15 working-tree source snapshot; selected SH scope only"
+  },
+  {
+    "alias": "GLOSS",
+    "path": "reference/ia-canonical-symbol-glossary.md",
+    "sha256": "f6931f27d9d11ddea5cfbd6156790f57523c63d5feb0e79ef141d51b629f2965",
+    "intake": "2026-09-15 working-tree source snapshot; selected SH scope only"
+  },
+  {
+    "alias": "IA",
+    "path": "results/ia-canonical-results.md",
+    "sha256": "813347b2fdd5b05742fba71988799505d536a22c843440dd2b399341290df07b",
+    "intake": "2026-09-15 working-tree source snapshot; selected SH scope only"
+  },
+  {
+    "alias": "EIS",
+    "path": "certificate-closure/endpoint-image-tractability/results/endpoint-image-results.md",
+    "sha256": "8be3c9a29c6928ce337fb031d88ea7bdf46c11a421c92fd0cb99a1d245bba021",
+    "intake": "2026-09-15 working-tree source snapshot; selected SH scope only"
+  },
+  {
+    "alias": "OAC",
+    "path": "descent-completion/order-apery-carry/results/order-apery-carry-results.md",
+    "sha256": "1ed74db18b1a36fbd3d4d600e3f5feb469481d8eb59333ef8feaa8c4d13b810f",
+    "intake": "2026-09-15 working-tree source snapshot; selected SH scope only"
+  },
+  {
+    "alias": "RR",
+    "path": "descent-completion/relative-response/results/relative-response-results.md",
+    "sha256": "782aa2b67bd294aed1abd3f32ec4c97f78d5b73b62f260ae9e7305159c743b52",
+    "intake": "2026-09-15 working-tree source snapshot; selected SH scope only"
+  },
+  {
+    "alias": "SDP",
+    "path": "descent-completion/signed-descent-polygon/results/signed-descent-polygon-results.md",
+    "sha256": "f3d07239b9529fbd0fb9293565d2276e4e35ad7559dd532188016371060febcb",
+    "intake": "2026-09-15 working-tree source snapshot; selected SH scope only"
+  },
+  {
+    "alias": "TRA",
+    "path": "shared-research/tractable-row-atlas/results/tra-phase-rejection-results.md",
+    "sha256": "e77dbc41e3e3a57463e566bb7a199c57d27f28e75dc8f4fac4d9e41dd1516ea4",
+    "intake": "2026-09-15 working-tree source snapshot; selected SH scope only"
+  },
+  {
+    "alias": "CBR",
+    "path": "direct-exclusion/central-bridge/results/central-bridge-results.md",
+    "sha256": "8a23d6b5167418ddab453f7b658eceb6e400ce9e23c6be6abc60ffa681af250d",
+    "intake": "2026-09-15 working-tree source snapshot; selected SH scope only"
+  },
+  {
+    "alias": "GC",
+    "path": "direct-exclusion/geometric-complexity/results/GC-response-results.md",
+    "sha256": "ba1a82187b8afa1eede86fdd4566394b4f9111fa73dfd22e9d39bfac115ca614",
+    "intake": "2026-09-15 working-tree source snapshot; selected SH scope only"
+  }
+]

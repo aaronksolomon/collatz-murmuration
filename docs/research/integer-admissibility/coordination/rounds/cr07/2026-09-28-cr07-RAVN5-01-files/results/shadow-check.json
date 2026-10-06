@@ -1,0 +1,734 @@
+{
+  "steps": 6132,
+  "all_counts_match": true,
+  "checks": [
+    {
+      "u": 41,
+      "z": 24,
+      "k": 1,
+      "h": 0,
+      "N_strict_ceiling": 3,
+      "unresolved_words": 1,
+      "words": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 1,
+      "h": 1,
+      "N_strict_ceiling": 6,
+      "unresolved_words": 2,
+      "words": [
+        [
+          1
+        ],
+        [
+          3
+        ]
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 1,
+      "h": 2,
+      "N_strict_ceiling": 11,
+      "unresolved_words": 2,
+      "words": [
+        [
+          1
+        ],
+        [
+          3
+        ]
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 1,
+      "h": 0,
+      "N_strict_ceiling": 11,
+      "unresolved_words": 1,
+      "words": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 1,
+      "h": 1,
+      "N_strict_ceiling": 21,
+      "unresolved_words": 2,
+      "words": [
+        [
+          1
+        ],
+        [
+          3
+        ]
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 1,
+      "h": 2,
+      "N_strict_ceiling": 41,
+      "unresolved_words": 2,
+      "words": [
+        [
+          1
+        ],
+        [
+          3
+        ]
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 2,
+      "h": 0,
+      "N_strict_ceiling": 4,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 2,
+      "h": 1,
+      "N_strict_ceiling": 7,
+      "unresolved_words": 2,
+      "words": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 2,
+      "h": 2,
+      "N_strict_ceiling": 14,
+      "unresolved_words": 2,
+      "words": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 2,
+      "h": 0,
+      "N_strict_ceiling": 13,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 2,
+      "h": 1,
+      "N_strict_ceiling": 26,
+      "unresolved_words": 2,
+      "words": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 2,
+      "h": 2,
+      "N_strict_ceiling": 51,
+      "unresolved_words": 2,
+      "words": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 3,
+      "h": 0,
+      "N_strict_ceiling": 5,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 3,
+      "h": 1,
+      "N_strict_ceiling": 9,
+      "unresolved_words": 2,
+      "words": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 3,
+      "h": 2,
+      "N_strict_ceiling": 17,
+      "unresolved_words": 2,
+      "words": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 3,
+      "h": 0,
+      "N_strict_ceiling": 16,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 3,
+      "h": 1,
+      "N_strict_ceiling": 31,
+      "unresolved_words": 2,
+      "words": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 3,
+      "h": 2,
+      "N_strict_ceiling": 61,
+      "unresolved_words": 2,
+      "words": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 4,
+      "h": 0,
+      "N_strict_ceiling": 5,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 4,
+      "h": 1,
+      "N_strict_ceiling": 10,
+      "unresolved_words": 1,
+      "words": [
+        [
+          3,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 4,
+      "h": 2,
+      "N_strict_ceiling": 19,
+      "unresolved_words": 2,
+      "words": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 4,
+      "h": 0,
+      "N_strict_ceiling": 18,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 4,
+      "h": 1,
+      "N_strict_ceiling": 36,
+      "unresolved_words": 1,
+      "words": [
+        [
+          3,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 4,
+      "h": 2,
+      "N_strict_ceiling": 71,
+      "unresolved_words": 2,
+      "words": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 5,
+      "h": 0,
+      "N_strict_ceiling": 6,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 5,
+      "h": 1,
+      "N_strict_ceiling": 11,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 5,
+      "h": 2,
+      "N_strict_ceiling": 22,
+      "unresolved_words": 2,
+      "words": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 5,
+      "h": 0,
+      "N_strict_ceiling": 21,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 5,
+      "h": 1,
+      "N_strict_ceiling": 41,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 5,
+      "h": 2,
+      "N_strict_ceiling": 81,
+      "unresolved_words": 1,
+      "words": [
+        [
+          3,
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 6,
+      "h": 0,
+      "N_strict_ceiling": 7,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 6,
+      "h": 1,
+      "N_strict_ceiling": 13,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 6,
+      "h": 2,
+      "N_strict_ceiling": 25,
+      "unresolved_words": 1,
+      "words": [
+        [
+          3,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 6,
+      "h": 0,
+      "N_strict_ceiling": 23,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 6,
+      "h": 1,
+      "N_strict_ceiling": 46,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 6,
+      "h": 2,
+      "N_strict_ceiling": 91,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 7,
+      "h": 0,
+      "N_strict_ceiling": 7,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 7,
+      "h": 1,
+      "N_strict_ceiling": 14,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 7,
+      "h": 2,
+      "N_strict_ceiling": 27,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 7,
+      "h": 0,
+      "N_strict_ceiling": 26,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 7,
+      "h": 1,
+      "N_strict_ceiling": 51,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 7,
+      "h": 2,
+      "N_strict_ceiling": 101,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 8,
+      "h": 0,
+      "N_strict_ceiling": 8,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 8,
+      "h": 1,
+      "N_strict_ceiling": 15,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 8,
+      "h": 2,
+      "N_strict_ceiling": 30,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 8,
+      "h": 0,
+      "N_strict_ceiling": 28,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 8,
+      "h": 1,
+      "N_strict_ceiling": 56,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 8,
+      "h": 2,
+      "N_strict_ceiling": 111,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 9,
+      "h": 0,
+      "N_strict_ceiling": 9,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 9,
+      "h": 1,
+      "N_strict_ceiling": 17,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 9,
+      "h": 2,
+      "N_strict_ceiling": 33,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 9,
+      "h": 0,
+      "N_strict_ceiling": 31,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 9,
+      "h": 1,
+      "N_strict_ceiling": 61,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 9,
+      "h": 2,
+      "N_strict_ceiling": 121,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 10,
+      "h": 0,
+      "N_strict_ceiling": 9,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 10,
+      "h": 1,
+      "N_strict_ceiling": 18,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 10,
+      "h": 2,
+      "N_strict_ceiling": 36,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 10,
+      "h": 0,
+      "N_strict_ceiling": 33,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 10,
+      "h": 1,
+      "N_strict_ceiling": 66,
+      "unresolved_words": 0,
+      "words": []
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 10,
+      "h": 2,
+      "N_strict_ceiling": 132,
+      "unresolved_words": 0,
+      "words": []
+    }
+  ]
+}

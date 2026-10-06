@@ -1,0 +1,643 @@
+## Assessment
+
+The penultimate all-window connector is more limited than it first appeared. Under its natural interpretation—the canonical top-return circuit of the clipped parent (K)—the positive branch is not merely unproved; it is incompatible with the exact parity structure. The zero branch also does not locally produce a closed correction.
+
+A weaker interpretation using only the **old top roots of (L)** survives these objections, but then it is a new coarse-circuit hypothesis, not a consequence of the APS collision. The previous rank-(\le 6) deduction should therefore remain a conditional lemma attached to that coarse hypothesis, not be treated as the likely terminal connector.
+
+---
+
+# 1. The collision state is a carry, not a parent state
+
+Let (L) be a hypothetical height-minimal terminal bridge of height (H), let
+
+[
+K_t=\min{L_t,H-1},
+\qquad
+e_t=\mathbf1_{{L_t=H}},
+]
+
+and put
+
+[
+v=v(K),\qquad
+q=q^{\rm snap}(K)=q^{\rm par}(e),
+\qquad
+c=e+2q.
+]
+
+The exact collision theorem gives
+
+[
+s:=s^{\rm col}=A^{-1}c\in\mathbb Z_{\ge0}^u,
+\qquad
+s_t\equiv e_t\pmod2,
+]
+
+with a polynomial row bound on (s).  The parity quantizer also shows that (s) depends only on the row and the top mask (e), not on the deeper part of the parent profile (K). 
+
+There is a stronger exact identity. With
+
+[
+b_t=e_t-2^{a_t}e_{t+1},
+\qquad
+k=\operatorname{nint}(A^{-1}b),
+]
+
+we have
+
+[
+q=b-Ak.
+]
+
+Since
+
+[
+e+2b=-Ae,
+]
+
+it follows that
+
+[
+c=e+2q=-A(e+2k).
+]
+
+Therefore
+
+[
+\boxed{s=-e-2k.}
+\tag{1}
+]
+
+Now let (m=m^{\rm snap}(K)), let (y) be the terminal repayment of (L), and let
+
+[
+y'=\frac{y-e}{2}
+]
+
+be the top-peeled state. The top-peel identities give (m=y'-k).  Combining this with (1),
+
+[
+\boxed{
+y=2m-s,
+\qquad
+y'=m+k.
+}
+\tag{2}
+]
+
+These equations clarify the roles:
+
+[
+\begin{array}{c|c}
+\text{object}&\text{role}\ \hline
+y&\text{terminal state}\
+y'&\text{peeled terminal state}\
+m&\text{nearest integral parent shadow}\
+s&\text{bounded parity-quantizer carry}.
+\end{array}
+]
+
+The small object (s) is not naturally the parent state. The actual positive parent-side objects are (m) and (y'), both of which retain the scale of the unknown terminal state.
+
+That is the first structural problem with the proposed connector: it transfers the smallness of a **carry** to an **amplitude** without an exact state identification.
+
+---
+
+# 2. The canonical-parent interpretation is ruled out by parity
+
+The top set of the clipped parent is
+
+[
+T^-:={t:K_t=H-1}
+={t:L_t\in{H-1,H}}.
+]
+
+Every component entrance of (T^-) is a newly exposed (H-1) phase, not an old (H) phase. Indeed, if (K_t=H-1), (K_{t-1}<H-1), and (L_t=H), then legality would require a jump from at most (H-2) to (H), impossible because (a_{t-1}\le1). Hence at every canonical parent top entrance,
+
+[
+L_t=H-1,
+\qquad
+e_t=0.
+]
+
+But collision parity gives
+
+[
+s_t\equiv e_t\equiv0\pmod2.
+]
+
+A top-return amplitude in the odd-state circuit must be odd; the SZA-R6 first-return connector explicitly has positive odd amplitudes.  Therefore:
+
+[
+\boxed{
+s^{\rm col}\text{ cannot be a parent top-return amplitude
+at a canonical top entrance of }K.
+}
+\tag{3}
+]
+
+This already falsifies the direct reading of:
+
+> “The positive collision state supplies an amplitude at every top root of the nonintegral parent circuit.”
+
+The only possible escape is to use a transformed component such as (s_t/2) at newly exposed roots. But there is no uniform transformation: at old top phases (e_t=1), (s_t) is odd. Such a change would also invalidate the state cap and window-modulus argument that produced the rank-(\le6) estimate.
+
+---
+
+# 3. Even as an unrestricted integer value, (s) cannot satisfy all parent windows
+
+There is a stronger algebraic obstruction that does not rely on requiring odd amplitudes.
+
+Consider the canonical top-return circuit of (K),
+
+[
+A_i x_{i+1}-B_i x_i=c_i^-,
+\qquad
+A_i=2^{p_i},
+\quad
+B_i=3^{d_i},
+]
+
+and let (Q_i/D) be its rational closed amplitude at root (i). Suppose an integral value (z_i) satisfies every proper two-sided window congruence at every root.
+
+With the standard cyclic indexing, the least common multiple of all proper-window moduli at root (i) is
+
+[
+M_i
+===
+
+2^{,n-p_{i-2}-p_{i-1}}
+3^{,u-d_i-d_{i+1}}.
+\tag{4}
+]
+
+Thus the rooted holonomy
+
+[
+H_i:=Dz_i-Q_i
+]
+
+has the form
+
+[
+H_i=M_i h_i.
+\tag{5}
+]
+
+Define the actual arc defect of the proposed values (z_i) by
+
+[
+\Delta_i
+:=
+A_i z_{i+1}-B_i z_i-c_i^-.
+]
+
+Since
+
+[
+A_iQ_{i+1}-B_iQ_i=Dc_i^-,
+]
+
+we obtain
+
+[
+A_iH_{i+1}-B_iH_i=D\Delta_i.
+]
+
+Substituting (5), the left side is divisible by
+
+[
+\begin{aligned}
+G_i
+&:=
+\gcd(A_iM_{i+1},B_iM_i)\
+&=
+2^{,n-p_{i-2}-p_{i-1}}
+3^{,u-d_{i+1}-d_{i+2}}.
+\end{aligned}
+\tag{6}
+]
+
+Because (\gcd(D,6)=1),
+
+[
+\boxed{G_i\mid\Delta_i.}
+\tag{7}
+]
+
+Now set (z_i=s_{t_i}), where (t_i) is a canonical parent top entrance. On its temporal arc,
+
+[
+\Delta_i
+========
+
+\Theta_{I_i}(c-v).
+\tag{8}
+]
+
+At the first phase (t_i),
+
+[
+e_{t_i}=0,
+\qquad
+v_{t_i}=1,
+\qquad
+c_{t_i}=2q_{t_i}\ \text{is even}.
+]
+
+Hence
+
+[
+(c-v)*{t_i}=2q*{t_i}-1
+]
+
+is odd. In the block character (\Theta_{I_i}), this first term has an odd coefficient; every later term contains at least one factor (2). Therefore
+
+[
+\boxed{\Delta_i\equiv1\pmod2.}
+\tag{9}
+]
+
+For top rank at least three, (G_i) in (6) is even. Equations (7) and (9) contradict each other.
+
+Thus:
+
+[
+\boxed{
+\begin{gathered}
+\text{For the canonical parent top-return circuit of }K,\
+\text{no collision-state vector can satisfy all proper-window}\
+\text{congruences at every top root when the top rank is }\ge3.
+\end{gathered}}
+\tag{10}
+]
+
+For ranks one and two there is no genuinely proper two-sided window carrying the earlier argument. Thus the canonical-parent interpretation is either impossible or window-vacuous.
+
+The exact index labels in (4)–(6) should be checked independently, but the parity conclusion is index-invariant: adjacent maximal proper-window conditions share a positive dyadic divisor, while the newly exposed parent-root defect is odd.
+
+---
+
+# 4. A zero component does not locally yield a closed correction
+
+The other branch of the proposed connector was:
+
+[
+s\text{ has a zero component}
+\Longrightarrow
+\text{proper closed correction or lower-height component}.
+]
+
+APS-R13 classifies the boundaries of every zero component. A positive-to-zero boundary has preceding positive state (1) or (2), and a zero-to-positive boundary has succeeding positive state (1) or (2). 
+
+Let a maximal zero run lie between positive states (s_p) and (s_q). If the source carried by that component were neutral, block contraction would give
+
+[
+2^{N_I}s_q=3^{|I|}s_p.
+\tag{11}
+]
+
+But
+
+[
+s_p,s_q\in{1,2},
+\qquad
+|I|\ge1.
+]
+
+Equation (11) would force (3\mid s_q), impossible. Therefore
+
+[
+\boxed{
+\text{every collision-state zero component carries a nonzero boundary seam.}
+}
+\tag{12}
+]
+
+So a zero component is not itself a proper closed correction. A successful extraction theorem would have to combine:
+
+* at least two zero components;
+* or a zero component with part of the positive core;
+* and then prove cancellation of their nonzero seam classes.
+
+That is a global subset-sum or holonomy problem. APS-R13’s zero classification does not provide the required cancellation.
+
+This is consistent with the existing finite picture: locally coherent charts and components can retain a primitive nonzero global holonomy, as ordinal (19{,}468) does after all proper-window amplitudes agree. 
+
+---
+
+# 5. A transfer-only counterfamily rules out any formal proof of the connector
+
+The connector also cannot follow from the collision algebra, positivity, and nearest-lattice structure alone.
+
+Fix (A), a binary mask (e), and its parity residual and collision state
+
+[
+q=q^{\rm par}(e),
+\qquad
+s=\Pi_e(A^{-1}e),
+]
+
+with (s\ge0). We have
+
+[
+A^{-1}q\in\left(-\frac12,\frac12\right)^u.
+]
+
+Let
+
+[
+g:=D A^{-1}\mathbf1\in\mathbb Z_{>0}^u.
+]
+
+Choose a root (p), and for large (N) and arbitrary integer (r), put
+
+[
+m_{N,r}:=Ng+r\mathbf e_p,
+]
+
+[
+v_{N,r}:=A m_{N,r}-q.
+]
+
+For sufficiently large (N), both (v_{N,r}) and
+
+[
+y_{N,r}:=2m_{N,r}-s
+]
+
+are coordinatewise positive. Moreover,
+
+[
+A^{-1}v_{N,r}=m_{N,r}-A^{-1}q,
+]
+
+so (m_{N,r}) is exactly the nearest-integer shadow and its residual is (q). Also,
+
+[
+\begin{aligned}
+Ay_{N,r}
+&=2A m_{N,r}-As\
+&=2(v_{N,r}+q)-(e+2q)\
+&=2v_{N,r}-e.
+\end{aligned}
+\tag{13}
+]
+
+Thus this is an infinite family satisfying:
+
+* exact snap/parity collision;
+* an integral positive child;
+* a nonnegative collision state;
+* the exact inverse-top source relation.
+
+It fails only the special bridge-source condition that the coordinates of (v) must be the prescribed powers (2^{d_t}).
+
+At root (p), for any fixed proper-window modulus (M),
+
+[
+Ds_p-Q_p(v_{N,r})
+=================
+
+Ds_p-Dm_{N,r,p}+\operatorname{Char}_{a,p}(q).
+\tag{14}
+]
+
+Increasing (r) by one changes (14) by (-D). Since (\gcd(D,M)=1), the expression runs through every residue modulo (M). Exactly one residue class of (r) can satisfy the window congruence; all the others fail.
+
+Therefore:
+
+[
+\boxed{
+\begin{gathered}
+\text{collision positivity and exact terminal collision do not imply}\
+\text{any specified parent-window congruence.}
+\end{gathered}}
+\tag{15}
+]
+
+Any surviving proof must use the full special structure
+
+[
+v_t=2^{d_t},
+\qquad
+d_t=(r_t^{\rm dep}-1)_+,
+]
+
+together with legal nesting. No argument based only on (A), (e), (q), (s), positivity, or the cokernel class can establish the connector.
+
+---
+
+# 6. The only possible salvage: old-top coarse roots
+
+The parity obstruction disappears if the parent is contracted only between the **old top components**
+
+[
+J={L=H},
+]
+
+rather than between all top components of (K). At those roots,
+
+[
+e_t=1,
+\qquad
+s_t\text{ is odd}.
+]
+
+This produces a valid coarse positive affine circuit by contracting across the newly exposed parent top phases. But it is not the canonical parent first-return circuit.
+
+Under this interpretation, the exact all-window hypothesis becomes
+
+[
+\boxed{
+G_i\mid
+\Theta_{I_i}!\left(c-v(K)\right)
+\qquad\text{at every old-top root }i,
+}
+\tag{16}
+]
+
+with (G_i) the global divisor in (6).
+
+This is an extremely strong two-sided valuation condition on a local source difference. It is not supplied by collision positivity.
+
+There is already a simple necessary boundary pin. Let (t=q-1) be the final temporal phase before the next old top. Legality forces
+
+[
+L_t=H-1,
+\qquad
+a_t=1,
+\qquad
+e_t=0,
+\qquad
+v_t(K)=1.
+]
+
+Consequently,
+
+[
+(c-v)_t=2q_t-1.
+]
+
+All earlier terms in the block character have a factor (3), whereas this last term has a coefficient prime to (3). Hence
+
+[
+\Theta_{I_i}(c-v)
+\equiv
+2^{P_i}(2q_t-1)
+\pmod3.
+]
+
+If the divisor (G_i) contains a factor (3), then
+
+[
+q_t\equiv2\pmod3.
+]
+
+Since (a_t=1) and the residual alphabet is ({-3,-2,-1,0,1,2,3}),
+
+[
+\boxed{
+q_t\in{-1,2}
+}
+\tag{17}
+]
+
+at every old-top entry boundary.
+
+Higher powers of (3) produce a deterministic backward carry recurrence. Similarly, the dyadic part of (16) produces a forward binary carry recurrence. This gives a much more precise adversarial target than the original connector:
+
+[
+\text{Can every old-top arc simultaneously sustain the enormous
+binary and ternary valuations required by }G_i?
+]
+
+If (s_i) is additionally meant to satisfy the CTF-R2 first-repayment pin, even the first binary digit is extra structure. CTF-R2 gives (s_i\equiv3\pmod4) at an internal entrance.  Since (s_i=-1-2k_i) on (J), this requires
+
+[
+k_i\equiv0\pmod2.
+\tag{18}
+]
+
+For first positive peeled-source distance (\ell), the stronger necessary conditions are
+
+[
+2+3k_i\equiv0\pmod{2^{2\ell-1}}
+]
+
+for an internal entrance, and
+
+[
+2+3k_i\equiv0\pmod{2^{2\ell}}
+]
+
+for an exit. Nothing in APS-R11 or collision positivity supplies these congruences.
+
+Thus the coarse-root version has not been disproved, but it has become a specialized mask–depth resonance theorem rather than a natural terminal connector.
+
+---
+
+# 7. A corrected exact terminal normal form
+
+The clean replacement is to retain the actual parent shadow (m), rather than promote (s) to an amplitude.
+
+Let
+
+[
+r_t:=H-L_t,
+\qquad
+e_t=\mathbf1_{{r_t=0}},
+\qquad
+d_t:=(r_t-1)_+,
+]
+
+and define the mask-only objects
+
+[
+q^{\rm par}(e),
+\qquad
+s(e)=\Pi_e(A^{-1}e).
+]
+
+Then positive terminal closure is equivalent to the existence of an integer vector (m) satisfying
+
+[
+\boxed{
+A m=2^{d}+q^{\rm par}(e),
+}
+\tag{19}
+]
+
+and
+
+[
+\boxed{
+2m-s(e)
+\in
+2^{r}\bigl(2\mathbb Z+1\bigr)^u_{>0}.
+}
+\tag{20}
+]
+
+Indeed, if (19)–(20) hold and (y=2m-s), then
+
+[
+Ay
+==
+
+# 2(2^d+q^{\rm par})-(e+2q^{\rm par})
+
+2^r.
+]
+
+Conversely, a terminal collision gives exactly (19)–(20).
+
+Coordinatewise, for (r_t\ge1), condition (20) is
+
+[
+\boxed{
+m_t
+\equiv
+\frac{s_t}{2}+2^{r_t-1}
+\pmod{2^{r_t}}.
+}
+\tag{21}
+]
+
+This is the genuine multiscale constraint coupling:
+
+* the legal depth path (r);
+* the mask-only parity carry (s(e));
+* the bounded residual (q^{\rm par}(e));
+* and the positive nearest parent shadow (m).
+
+Unlike the all-window connector, every hypothetical terminal hit must satisfy this system. It can therefore be studied adversarially without genuine terminal examples.
+
+---
+
+## Consequence for strategy
+
+The strongest current conclusion is:
+
+[
+\boxed{
+\text{The collision state cannot directly serve as the canonical parent amplitude.}
+}
+]
+
+The prior penultimate connector should be split as follows:
+
+1. **Canonical parent roots:** ruled out by parity; algebraic all-window compatibility is also impossible for rank at least three.
+2. **Collision-state zeros:** individually nonneutral; no automatic lower component follows.
+3. **Old-top coarse roots:** still logically possible, but requires the new global valuation hypothesis (16), with immediate boundary pins such as (17).
+4. **Exact necessary route:** the coupled carry–valuation system (19)–(21).
+
+The most economical theoretical target is now a **legality-preserving valuation-reset obstruction**:
+
+> Along the parent equation
+> [
+> A m=2^{(r-1)_+}+q^{\rm par}(e),
+> ]
+> prove that the bounded residual walls cannot repeatedly reset the dyadic classes (21) around a nontrivial legal cycle.
+
+That uses the actual parent shadow, retains all terminal information, and avoids the unsupported step of converting a bounded collision carry into a parent amplitude.

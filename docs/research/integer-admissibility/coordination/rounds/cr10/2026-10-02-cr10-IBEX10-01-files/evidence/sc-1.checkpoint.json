@@ -1,0 +1,12 @@
+{
+  "cells": 1952,
+  "gamma_exponents": [5284, 3335],
+  "loop_visits": 71187,
+  "n": 15861,
+  "neutral_free_certificate": true,
+  "parent_zero": false,
+  "stage": "parent_constructed",
+  "templates_checked": 1,
+  "u": 10007,
+  "z": 5854
+}

@@ -1,0 +1,201 @@
+# Internal OTTER12 theory helper — shifted-state lattice rigidity
+
+Status: derived analytic candidate for root review; no repository identity claimed,
+no remote publication, no numerical execution. This helper is a coauthor aid,
+not independent acceptance. Source comparison is limited to the current CR12
+prior map and the sources named below; global novelty is not claimed.
+
+## Target and definitions
+
+Let one actual nontrivial least-period positive integer odd-state cycle satisfy
+
+\[
+2^{e_i}X_{i+1}=3X_i+1,\qquad e_i\ge1,\quad X_u=X_0,
+\quad n=\sum_i e_i,\quad z=n-u,\quad D=2^n-3^u>0.
+\]
+
+Here nontrivial means \(u>1\). No state is one, and some exponent is one:
+if every exponent were at least two then each state greater than one would
+strictly decrease. Some exponent is greater than one, since all exponents one
+would contradict \(D>0\). Hence the following gcd is positive:
+
+\[
+d=\gcd_i(e_i-1),\qquad Q=2^d-1,\qquad
+Y_i=(X_i+1)/2,\qquad g=\gcd_iY_i.
+\]
+
+The period can be even or odd; “odd-state cycle” does not require odd \(u\).
+No prime-determinant, reversed-integrality or pairwise-state-coprimality
+premise is imposed in the first result.
+
+## SL1 — Exact shifted gcd and lattice span
+
+For every phase \(t\),
+
+\[
+\boxed{
+g\mid Q,\qquad g=\gcd(Y_t,Q),\qquad Q/g\mid D.
+}
+\tag{SL1}
+\]
+
+Furthermore, the exact lattice span of the state set is
+
+\[
+\boxed{
+B:=\gcd_{i,j}|X_i-X_j|=\gcd_i(X_i+1)=2g.
+}
+\tag{SL2}
+\]
+
+Consequently, with
+
+\[
+R=\frac{Q}{\gcd(Q,D)},
+\]
+
+every state satisfies
+
+\[
+R\mid Y_i,\qquad X_i\equiv-1\pmod{2R}.
+\tag{SL3}
+\]
+
+### Proof
+
+The shifted recurrence is
+
+\[
+2^{e_i}Y_{i+1}=3Y_i+2^{e_i-1}-1.
+\tag{SL4}
+\]
+
+Thus \(g\) divides every \(2^{e_i-1}-1\); the usual gcd-of-powers identity
+gives \(g\mid Q\), including the zero offset when \(e_i=1\).
+
+For fixed \(t\), let \(h=\gcd(Y_t,Q)\). Since \(Q\) is odd and each offset
+in SL4 is divisible by \(Q\), forward propagation gives \(h\mid Y_i\) for
+all phases. Therefore \(h\mid g\); the converse follows from \(g\mid Q,Y_t\),
+so \(h=g\).
+
+Iterating SL4 modulo \(Q\) gives \(Q\mid D Y_t\). Since this holds at
+every phase, Bezout applied to the collection \(Y_i\) gives \(Q\mid Dg\).
+As \(g\mid Q\), this is \(Q/g\mid D\). Equivalently prime by prime,
+\(v_p(g)\ge(v_p(Q)-v_p(D))_+\), proving SL3.
+
+For SL2, the states are all congruent to a residue \(x\) modulo \(B\).
+Use a step with exponent one in the original recurrence: \(2x=3x+1\pmod B\),
+so \(x=-1\pmod B\). Hence \(B\mid\gcd_i(X_i+1)=2g\). Conversely \(2g\)
+divides every state difference, yielding equality. Distinctness ensures
+\(B>0\). This proves the result.
+
+## SL2 — Prime-determinant rigidity and canonical-window consequence
+
+If \(D\) is prime and \(Q<D\), SL1 implies \(Q/g=1\), hence
+
+\[
+\boxed{g=Q,\qquad B=2(2^d-1).}
+\tag{SL5}
+\]
+
+Since \(d\mid z\), one has \(Q<2^z\). The imported CC-R11 bound
+\(D>2^n/(1000n^{13.3})\) therefore makes \(Q<D\) whenever
+
+\[
+2^u>1000n^{13.3}.
+\tag{SL6}
+\]
+
+For example, this holds uniformly for \(u\ge1024\), \(n<2u\): at
+\(u=1024\), \(1000(2u)^{13.3}<2^{156.3}<2^{1024}\), and
+\(u\log2-\log1000-13.3\log(2u)\) increases thereafter.
+
+At the canonical maximum-walk root, \(X_0\le M=\rho(0)/D\), by positivity
+of the mechanical numerator comparison in TRA-AS.2. Every positive state
+in the lattice \(-1+2Q\mathbb Z\) is at least \(2Q-1\). Hence
+
+\[
+2^{d+1}-3\le X_0\le M,
+\qquad
+\boxed{d\le\log_2(M+3)-1.}
+\tag{SL7}
+\]
+
+Using TRA-S135, this becomes
+
+\[
+d<\log_2\left((1000/3)u n^{13.3}+3\right)-1.
+\tag{SL8}
+\]
+
+The canonical root is not assumed to be the numerical minimum; the lattice
+lower bound holds at every phase. The composite version retains
+\(2R-1\le X_0\le M\), and does not bound \(d\) without nonabsorption.
+
+## Licensed use in existing spacing and moment bounds
+
+The whole state set has exact spacing modulus \(2g\). AOP-R47 therefore
+applies with \(h=2g\), \(c=-1\). In particular its unrounded variance
+corollary is
+
+\[
+\sum_i(X_i-\bar X)^2\ge\frac{g^2u(u^2-1)}3.
+\tag{SL9}
+\]
+
+Within an incoming exponent class \(j\), intersect the new common residue
+with the old \(c_j\bmod6\) residue from AOP-R48. The spacing is
+\(\operatorname{lcm}(2g,6)\). The exact DMF formula can be reused with that
+spacing and its CRT residue. At prime \(D\) in SL5, substitute \(g=Q\).
+This replaces the licensed spacing in one existing budget; it is not an
+additional independently additive moment budget. When only \(R\) is known,
+the weaker substitution \(2R\) is sound.
+
+## Exact information boundary for composite absorption
+
+SL3 is the sharp universal divisibility conclusion of the following declared
+relaxation: keep the exponent alphabet, all shifted recurrences modulo \(Q\),
+and cyclic closure modulo \(Q\); drop exact ordinary recurrence and positive
+integer-cycle realization.
+
+Put \(q=\gcd(D,Q)\), \(R=Q/q\), and define residue classes
+
+\[
+Y_t\equiv(3\cdot2^{-1})^tR\pmod Q.
+\tag{SL10}
+\]
+
+Because every \(e_i=1\pmod d\), all shifted recurrences reduce to
+\(2Y_{i+1}=3Y_i\pmod Q\). Also \(n=u\pmod d\), so
+\(D=2^u-3^u\pmod Q\). Since \(q\mid D\), the classes in SL10 close
+after \(u\) steps. Finally \(q\) is coprime to six because \(D\) is;
+the factor \(R\) already contains the full 3-primary part of \(Q\), and
+\(\gcd(Y_t,Q)=R\) at every phase. Thus the relaxation attains full
+determinant absorption \(g=R\).
+
+This residue orbit is not asserted to be a rational or integer Collatz cycle.
+It proves only that the congruence/closure observation algebra cannot improve
+SL3 without another exact target condition.
+
+## Strongest-prior comparison and remaining hard case
+
+- AOP-R50.5 restricts the gcd of a different carrier \(b_i\) for a chiral,
+  fully integral reversed pair, with an odd-period premise. SL1–SL2 concern
+  the actual single-cycle state lattice and need none of those hypotheses.
+- RBN-R15 transfers complementary numerator content to ordinary endpoint gcd
+  times a determinant divisor. SL1 has the analogous absorption architecture
+  for global shifted-state content forced by the exponent alphabet. It is not
+  an extra ordinary endpoint-gcd claim.
+- AOP-R47–R48 are the strongest licensed fixed-sum moment comparator. The
+  proposed gain is a proved common spacing modulus supplied to those formulas,
+  not another moment projection.
+- TRA-S135 supplies the canonical window for SL7; no minimum-root or nonactive
+  branch premise is used.
+
+The generic \(d=1\) case has \(Q=R=g=1\), \(B=2\), so the result is exactly
+non-firing there. Composite absorption remains allowed; SL10 characterizes its
+sharp modular freedom. No cycle exclusion, no compulsory large \(d\), and no
+independence from the complete exact recurrence are claimed. A useful next
+discriminator would need to force a nontrivial exponent congruence or couple
+the new common spacing to a simultaneously forced state population/window.
+

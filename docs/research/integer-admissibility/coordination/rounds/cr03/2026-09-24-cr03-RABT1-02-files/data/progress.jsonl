@@ -1,0 +1,4 @@
+{"checks": 47, "phase": "prepared_arc"}
+{"checks": 135, "n": 65, "phase": "row", "u": 41}
+{"checks": 223, "n": 485, "phase": "row", "u": 306}
+{"checks": 223, "phase": "complete"}

@@ -1,0 +1,1026 @@
+The coordinate correction is fatal to the old `RWZ-R29e`; substituting the corrected reflected weight does not preserve the argument that produced determinant-thin or all-rank exclusion. The current dictionary must keep separate
+
+[
+\Phi(a,b)=uz-au-bz,\qquad
+\operatorname{wt}_+(\Phi(a,b))=2^{u+a-b}3^b,
+]
+
+the temporal crosswalk
+
+[
+a=U_t-h+1,\qquad b=u-t,
+]
+
+and the reflected coordinate
+
+[
+\widehat a=z-a,\qquad
+\Phi=\widehat a u-bz,\qquad
+\operatorname{wt}_+=2^{n-\widehat a-b}3^b.
+]
+
+The current source correctly retains only `RWZ-R29a`–`RWZ-R29d` after that separation. 
+
+There is nevertheless a substantial coordinate-correct repair. It does not restore all-rank exclusion, but it appears to raise the displayed-row generator floor from
+
+[
+k\ge4
+]
+
+to
+
+[
+\boxed{k\ge23.}
+]
+
+The only dependency requiring an explicit integration audit is that the proved scaled-state window `RWZ-R3.3` applies to the decoded full-zero child as well as the parent. Under its stated `XRS-R12`/`CCA-R9` hypotheses, this appears row-local and therefore available for any primitive positive full-(D) child on the displayed row. I state that hypothesis explicitly below.
+
+---
+
+# 1. Mechanical cap-run amplification
+
+Let
+
+[
+I_V=I_W\setminus F
+]
+
+be distinct decoded positive full-(D) zero ideals on the displayed row, with (F) a nonempty proper upper filter having (k) irredundant canonical generators. Retain the corrected quantities
+
+[
+(t_i,a_i,q_i,\operatorname{len}*i,\operatorname{sep}*{i,i+1},
+\ell,r,\mu)
+]
+
+from `RWZ-R23`, and let (x_t) and (y_t) be the parent and child odd-state cycles respectively.
+
+Assume the scaled-state window
+
+[
+2^{L'*t}y*{\min}\le y_t<2^{L'*t+1}y*{\min}
+\tag{1}
+]
+
+for the child. The current stack proves this window in the strict-record cycle context. 
+
+## Lemma 1 — Every occupied cap-run is locally short
+
+For every cap interval,
+
+[
+\boxed{
+\operatorname{len}*i
+\le U*{t_i}-a_i+76
+\le U_{t_i}+75
+<\frac35t_i+75.}
+\tag{2}
+]
+
+### Proof
+
+Throughout
+
+[
+t_i\le t\le q_i,
+]
+
+the actual child prefix satisfies
+
+[
+\mathfrak p_t(L')=a_i,\qquad
+j_t(L')=t+a_i.
+]
+
+Thus the child has (\operatorname{len}_i) consecutive physical one-bits, or
+
+[
+R_i:=\operatorname{len}_i-1
+]
+
+consecutive odd transitions
+
+[
+y\longmapsto\frac{3y+1}{2}.
+]
+
+Iteration gives
+
+[
+2^{R_i}\bigl(y_{t_i+R_i}+1\bigr)
+================================
+
+3^{R_i}(y_{t_i}+1),
+]
+
+so
+
+[
+y_{t_i}\equiv-1\pmod{2^{R_i}},
+\qquad
+y_{t_i}\ge2^{R_i}-1.
+\tag{3}
+]
+
+The child height at the first cap contact is
+
+[
+L'*{t_i}=U*{t_i}-a_i.
+]
+
+By (1) and the mechanical envelope,
+
+[
+y_{t_i}
+<
+2^{U_{t_i}-a_i+1}y_{\min}
+\le
+2^{U_{t_i}-a_i+1}X_{\mathrm{mech}}.
+]
+
+The verified displayed-row bound is
+
+[
+\log_2X_{\mathrm{mech}}<74.963.
+]
+
+If
+
+[
+R_i\ge U_{t_i}-a_i+76,
+]
+
+then
+
+[
+y_{t_i}
+\ge
+2^{U_{t_i}-a_i+76}-1
+
+>
+
+2^{U_{t_i}-a_i+75.963},
+]
+
+contradicting the upper bound. Hence
+
+[
+R_i\le U_{t_i}-a_i+75,
+]
+
+which gives the first inequality in (2). Since (a_i\ge1),
+
+[
+\operatorname{len}*i\le U*{t_i}+75.
+]
+
+Finally,
+
+[
+U_{t_i}
+=======
+
+\left\lfloor\frac{t_i z}{u}\right\rfloor
+<
+\frac{t_i z}{u}
+<
+\frac35t_i.
+]
+
+The child-cap formula and the consecutive-position statement are part of the corrected actual-cap theory.  The mechanical state and entrance bounds are `RWZ-R29a`–`RWZ-R29d`. 
+
+---
+
+## Lemma 2 — Rank-independent contact propagation
+
+For every internal contact (1\le i<k),
+
+[
+\boxed{
+t_{i+1}
+<
+\lambda_3\bigl(t_i+\operatorname{len}*i\bigr)
++\log_2X*{\mathrm{mech}}
++\varepsilon_{n,u}.}
+\tag{4}
+]
+
+Consequently, on the displayed row,
+
+[
+\boxed{
+t_{i+1}<\frac{64}{25}t_i+196.}
+\tag{5}
+]
+
+### Proof
+
+At the internal cut (i+1), the positive suffix identity `RWZ-R25.18` gives
+
+[
+\mu2^{n-\operatorname{disp}_{i+1}}
+
+>
+
+3^{\operatorname{tail}_i}.
+\tag{6}
+]
+
+Put
+
+[
+A_i:=t_i+\operatorname{len}_i=q_i+1.
+]
+
+The corrected block geometry gives
+
+[
+\operatorname{tail}_i=u-r-A_i
+]
+
+and
+
+[
+\operatorname{disp}_{i+1}
+=========================
+
+t_{i+1}+\mathfrak p_{t_{i+1}}(L)-\ell.
+]
+
+Taking logarithms in (6), using
+
+[
+n=\lambda_3u+\varepsilon_{n,u},
+]
+
+and rearranging yields
+
+[
+t_{i+1}
++
+\mathfrak p_{t_{i+1}}(L)
+<
+\lambda_3A_i
++
+\ell+\lambda_3r+\log_2\mu
++
+\varepsilon_{n,u}.
+\tag{7}
+]
+
+But `RWZ-R29b` gives
+
+[
+\ell+\lambda_3r+\log_2\mu
+=========================
+
+\log_2\bigl(\mu2^\ell3^r\bigr)
+<
+\log_2X_{\mathrm{mech}}.
+\tag{8}
+]
+
+Dropping the nonnegative prefix term proves (4).
+
+For the displayed row,
+
+[
+\lambda_3<\frac85,\qquad
+\varepsilon_{n,u}<1,\qquad
+\log_2X_{\mathrm{mech}}<74.963,
+]
+
+while Lemma 1 gives
+
+[
+t_i+\operatorname{len}_i<\frac85t_i+75.
+]
+
+Therefore
+
+[
+\begin{aligned}
+t_{i+1}
+&<
+\frac85\left(\frac85t_i+75\right)+74.963+1\
+&<
+\frac{64}{25}t_i+196.
+\end{aligned}
+]
+
+The positivity at every internal cut is proved independently of the number of later blocks. 
+
+---
+
+# 2. Displayed-row rank floor
+
+## Theorem — Supplied decoded containment has at least (23) generators
+
+Under the hypotheses above,
+
+[
+\boxed{k\ge23.}
+\tag{9}
+]
+
+### Proof
+
+The verified entrance certificate gives
+
+[
+t_1\le74,\qquad r\le46.
+\tag{10}
+]
+
+Define the exact integer majorant
+
+[
+T_1:=74,
+\qquad
+T_{i+1}
+:=
+\left\lceil
+\frac{64}{25}T_i+196
+\right\rceil-1.
+\tag{11}
+]
+
+Lemma 2 implies inductively
+
+[
+t_i\le T_i.
+]
+
+Exact rational iteration gives
+
+[
+\begin{array}{c|r}
+i&T_i\ \hline
+1&74\
+5&8{,}436\
+10&941{,}216\
+15&103{,}501{,}426\
+20&11{,}380{,}115{,}782\
+21&29{,}133{,}096{,}597\
+22&74{,}580{,}727{,}484.
+\end{array}
+\tag{12}
+]
+
+At the final cap,
+
+[
+q_k=t_k+\operatorname{len}_k-1
+]
+
+and
+
+[
+r=u-1-q_k,
+]
+
+so exactly
+
+[
+u=t_k+\operatorname{len}_k+r.
+\tag{13}
+]
+
+Lemma 1 therefore implies
+
+[
+u
+<
+\frac85t_k+r+75
+\le
+\frac85t_k+121.
+]
+
+Hence
+
+[
+t_k
+
+>
+
+# \frac58(u-121)
+
+85{,}955{,}028{,}244.375,
+]
+
+and integrality gives
+
+[
+t_k\ge85{,}955{,}028{,}245.
+\tag{14}
+]
+
+If (k\le22), equations (11)–(12) instead give
+
+[
+t_k
+\le T_{22}
+==========
+
+74{,}580{,}727{,}484,
+]
+
+a contradiction, with margin
+
+[
+11{,}374{,}300{,}761.
+]
+
+Therefore (k\ge23). ∎
+
+This argument:
+
+* uses only canonical and temporal coordinates;
+* never uses (\widehat a) or its reflected weight;
+* uses no verified lower basin;
+* does use the independently proved mechanical root-state envelope and the scaled-state window;
+* does not use the first-block jump contraction or any absolute wrap-quotient bound.
+
+Thus it is **basin-free but not state-free**. The state estimate is the universal mechanical bound for every decoded zero ideal, not the earlier (2^{71})-basin-derived estimate.
+
+The current source states only the verified (k\ge4) boundary and leaves (k\ge4) open.  If the child-window dependency is confirmed, the displayed decoded-containment boundary should instead become
+
+[
+\boxed{k\ge23.}
+]
+
+---
+
+# 3. General scale-growth theorem
+
+The preceding argument is not merely a displayed-row numerical accident.
+
+Let
+
+[
+X:=X_{\mathrm{mech}},
+\qquad
+\alpha:=\frac zu,
+\qquad
+C_X:=\left\lceil\log_2(2X+1)\right\rceil.
+]
+
+The same odd-run argument gives
+
+[
+\operatorname{len}*i
+\le U*{t_i}-a_i+C_X
+\le\alpha t_i+C_X.
+\tag{15}
+]
+
+The mechanical edge bound and internal-cut positivity give
+
+[
+t_{i+1}
+<
+\lambda_3(1+\alpha)t_i
++
+\lambda_3C_X+\log_2X+\varepsilon_{n,u}.
+\tag{16}
+]
+
+Also,
+
+[
+t_1<\log_2X,
+\qquad
+r<\frac{\log_2X}{\lambda_3},
+\tag{17}
+]
+
+and the final block satisfies
+
+[
+u
+\le
+(1+\alpha)t_k+C_X+\frac{\log_2X}{\lambda_3}.
+\tag{18}
+]
+
+Put
+
+[
+A:=\lambda_3(1+\alpha)>1,
+\qquad
+B:=\lambda_3C_X+\log_2X+\varepsilon_{n,u}.
+]
+
+Iteration of (16) gives
+
+[
+t_k
+<
+A^{k-1}
+\left(
+\log_2X+\frac{B}{A-1}
+\right).
+\tag{19}
+]
+
+Combining (18)–(19) produces an explicit rank lower bound. In particular:
+
+> **If (\log X_{\mathrm{mech}}=o(u)), no fixed generator rank can survive along the row family.**
+
+More quantitatively, when
+
+[
+\log X_{\mathrm{mech}}=O(\log u),
+]
+
+one obtains
+
+[
+\boxed{
+k
+\ge
+\frac{\log(u/\log u)-O(1)}
+{\log!\bigl(\lambda_3(1+z/u)\bigr)}.}
+\tag{20}
+]
+
+Along near-critical rows (1+z/u\to\lambda_3), this becomes
+
+[
+k
+\ge
+\frac{\log(u/\log u)-O(1)}
+{\log(\lambda_3^2)}.
+\tag{21}
+]
+
+This is a genuine scale-transition statement:
+
+[
+\boxed{
+\text{bounded-rank neutral containment disappears with scale;}
+\quad
+\text{any survivor must grow in structural rank.}}
+]
+
+It does not exclude high-rank containment, but it is precisely the type of “closure only at scale” phenomenon suggested by the inverse Occam orientation.
+
+---
+
+# 4. New exact interpretation of the wrap quotients
+
+The current stack correctly says that the internal odd wrap quotients have no known absolute bounds.  They are nevertheless not free arithmetic variables. They have an exact realization as differences between the two actual state cycles.
+
+Let
+
+[
+Q_i:=\operatorname{quo}^{\mathrm{wrap}}_i,
+]
+
+and define
+
+[
+s_i:=
+\begin{cases}
+r+t_1,&i=1,\
+\operatorname{sep}_{i-1,i},&2\le i\le k.
+\end{cases}
+\tag{22}
+]
+
+Recall (Q_1=\mu).
+
+## Proposition — Contact-state realization
+
+At every cap contact,
+
+[
+\boxed{
+2^{\delta_i}y_{t_i}-x_{t_i}
+===========================
+
+3^{s_i}Q_i.}
+\tag{23}
+]
+
+### Derivation
+
+For a word with one positions (j_t), its phase state satisfies
+
+[
+2^{j_t}x_t
+==========
+
+3^tx_0+
+\sum_{v=0}^{t-1}2^{j_v}3^{t-1-v}.
+\tag{24}
+]
+
+For parent and child one positions (j_t,j'_t), put
+
+[
+\kappa_t:=\frac{2^{j'_t}-2^{j_t}}4.
+]
+
+The exact collision is
+
+[
+mD=\sum_{t=0}^{u-1}\kappa_t3^{u-1-t}.
+\tag{25}
+]
+
+Subtracting the parent and child versions of (24), using
+
+[
+y_0-x_0=4m,
+]
+
+and replacing the prefix mass by the global mass minus the suffix mass gives, at (t=t_i),
+
+[
+2^{j'*{t_i}}y*{t_i}-2^{j_{t_i}}x_{t_i}
+======================================
+
+2^{j_{t_i}}3^{s_i}Q_i.
+]
+
+Since
+
+[
+j'*{t_i}=j*{t_i}+\delta_i,
+]
+
+equation (23) follows.
+
+Thus every internal quotient is an **actual dynamical carry**:
+
+[
+\boxed{
+Q_i
+===
+
+\frac{2^{\delta_i}y_{t_i}-x_{t_i}}{3^{s_i}}.}
+\tag{26}
+]
+
+Immediate consequences include
+
+[
+x_{t_i}
+\equiv
+2^{\delta_i}y_{t_i}
+\pmod{3^{s_i}},
+\tag{27}
+]
+
+and
+
+[
+3^{s_i}Q_i
+<
+2^{L_{t_i}+1}X_{\mathrm{mech}}.
+\tag{28}
+]
+
+The quotient-order theorem now says that these actual state carries are pairwise distinct positive odd integers whose relative order is fixed by the cumulative dyadic–ternary slopes.  This is substantially stronger structure than “uncontrolled odd scalars,” even though it does not yet produce the required absolute contradiction.
+
+---
+
+# 5. Exact affine-growth-with-slack normal form
+
+The cap-run bound and `RWZ-R25.17` combine into a particularly useful high-rank normal form.
+
+Define the nonnegative integer run slack
+
+[
+R_i^{\mathrm{run}}
+:=
+U_{t_i}-a_i+76-\operatorname{len}_i,
+\tag{29}
+]
+
+and put
+
+[
+E:=\ell+\lambda_3r+\log_2\mu
+<
+\log_2X_{\mathrm{mech}}.
+\tag{30}
+]
+
+For (1\le i<k), define
+
+[
+\Theta_{i+1}
+:=
+\frac{
+\operatorname{mass}^{\mathrm{suf}}_{i+1}
+}{
+3^{\operatorname{tail}*i}Q*{i+1}
+}>0.
+\tag{31}
+]
+
+Rearranging the exact suffix-balance identity gives
+
+[
+\boxed{
+\begin{aligned}
+t_{i+1}
+={}&
+\lambda_3\bigl(t_i+\operatorname{len}*i\bigr)
++E+\varepsilon*{n,u}\
+&-
+\mathfrak p_{t_{i+1}}(L)
+-\log_2Q_{i+1}
+-\log_2(1+\Theta_{i+1}).
+\end{aligned}}
+\tag{32}
+]
+
+Since
+
+[
+U_{t_i}
+=======
+
+## \frac{z}{u}t_i
+
+\left{\frac{z}{u}t_i\right},
+]
+
+equation (32) becomes
+
+[
+\boxed{
+t_{i+1}
+=======
+
+A,t_i+C-\mathcal S_i,}
+\tag{33}
+]
+
+where
+
+[
+A:=\lambda_3\left(1+\frac zu\right),
+\qquad
+C:=76\lambda_3+E+\varepsilon_{n,u},
+\tag{34}
+]
+
+and the exact nonnegative structural slack is
+
+[
+\boxed{
+\begin{aligned}
+\mathcal S_i
+:={}&
+\lambda_3\left(
+a_i+
+\left{\frac{t_i z}{u}\right}
++
+R_i^{\mathrm{run}}
+\right)
++\mathfrak p_{t_{i+1}}(L)\
+&+\log_2Q_{i+1}
++\log_2(1+\Theta_{i+1}).
+\end{aligned}}
+\tag{35}
+]
+
+The terminal equation is similarly
+
+[
+\boxed{
+u
+=
+
+## \left(1+\frac zu\right)t_k+76+r
+
+\left(
+a_k+
+\left{\frac{t_kz}{u}\right}
++
+R_k^{\mathrm{run}}
+\right).}
+\tag{36}
+]
+
+This is, in my assessment, the correct hardest-edge object.
+
+It says that a surviving high-rank containment must behave like an affine expanding system with growth factor
+
+[
+A\approx\lambda_3^2,
+]
+
+while simultaneously paying, at every scale:
+
+* canonical cap cost (a_i);
+* a nonzero Beatty-phase cost;
+* unused child-run capacity;
+* parent-prefix cost;
+* the logarithm of an actual odd state carry;
+* and a positive suffix-mass phase.
+
+Iteration gives
+
+[
+t_k
+===
+
+A^{k-1}t_1
++
+C\frac{A^{k-1}-1}{A-1}
+----------------------
+
+\sum_{i=1}^{k-1}
+A^{k-1-i}\mathcal S_i.
+\tag{37}
+]
+
+The next proof debt is therefore no longer vaguely “bound the wrap quotients.” It is:
+
+[
+\boxed{
+\text{prove that the weighted structural slack in (37) is incompatible
+with the terminal equation (36).}}
+\tag{38}
+]
+
+The independent scalar minima are unlikely to suffice. The necessary theorem must use correlations among:
+
+[
+a_i,\quad
+\mathfrak p_{t_i},\quad
+Q_i,\quad
+\Theta_i,\quad
+R_i^{\mathrm{run}},
+]
+
+and the two actual state cycles through (23).
+
+That is exactly the kind of subtle, scale-dependent dynamical structure anticipated by the preferred orientation.
+
+---
+
+# 6. Revised program
+
+## Phase A — Promote the repaired rank theorem
+
+The first task is a short formal audit:
+
+1. Confirm `RWZ-R3.3` applies uniformly to the decoded child.
+2. Check the (76) off-by-one separation in Lemma 1.
+3. Replay the rational recurrence (11).
+4. Promote the result as a new theorem, rather than altering `RWZ-R29d`.
+
+A suitable result decomposition would be:
+
+[
+\begin{aligned}
+\text{R30a:}&\quad\text{mechanical cap-run bound},\
+\text{R30b:}&\quad\text{rank-free contact recurrence},\
+\text{R30c:}&\quad\text{displayed-row rank floor }k\ge23,\
+\text{R30d:}&\quad\text{asymptotic fixed-rank exclusion}.
+\end{aligned}
+]
+
+The existing (k\le3) proof remains valuable because it is state-free and applies through a different mechanism. The new theorem is stronger in the displayed decoded-full-zero domain but has the explicit scaled-state dependency.
+
+## Phase B — Attack the (k=23) contact skeleton adversarially
+
+The first surviving rank should be treated as a fixed finite inverse problem. Define a contact skeleton
+
+[
+\mathscr C_{23}
+===============
+
+\left(
+t_i,a_i,\operatorname{len}*i,\delta_i,
+\operatorname{disp}*i,\operatorname{tail}*i,
+\mathcal P_i,Q_i,
+x*{t_i},y*{t_i}
+\right)*{i=1}^{23}.
+]
+
+Add constraints in this order:
+
+1. exact timeline and cap monotonicity;
+2. equations (23), (32), and (36);
+3. positive odd (Q_i), endpoint equality (Q_{24}=Q_1), and strict-record order;
+4. exact primitive-block formula for each (\mathcal P_i);
+5. realization by one global nondecreasing parent prefix (\mathfrak p_t(L));
+6. full parent and child cyclic closure.
+
+The falsification rule at each layer is explicit:
+
+* A feasible skeleton shows that the preceding structure is insufficient.
+* Failure only after primitive-block realization identifies the primitive polynomials as the essential coupling.
+* Failure only after the global-prefix layer identifies cross-block profile compatibility as the essential coupling.
+* A fully realized skeleton would be an exact high-rank neutral containment and would refute the proposed exclusion route.
+
+No (u)-phase enumeration is required initially. Primitive blocks should be represented by their monotone jump locations and levels, as in the existing jump-contraction theory.
+
+## Phase C — Prove a carry-order or weighted-slack theorem
+
+The strongest theoretical targets are now:
+
+[
+\boxed{
+\begin{aligned}
+&\textbf{Carry-order rigidity:}\
+&\quad
+\text{the state carries in (23) cannot realize the strict-record cyclic order;}[1mm]
+&\textbf{Multiscale slack:}\
+&\quad
+\sum_iA^{k-1-i}\mathcal S_i
+\text{ exceeds the terminal budget;}[1mm]
+&\textbf{Primitive-block/state incompatibility:}\
+&\quad
+\mathcal P_i\text{ cannot simultaneously realize (23), (32), and the gain product.}
+\end{aligned}}
+]
+
+These are genuinely arrangement-sensitive and dynamical. They are not scalar corridor inequalities already contained in `RWZ-R25`.
+
+## Phase D — Retain the full-(D) endpoint inverse program as the outer architecture
+
+The coordinate error does not affect the rooted numerator code
+
+[
+w\longmapsto\rho(w)\pmod D,
+]
+
+the cylinder-local decoding statements, or target-specific maximum-multiplicity questions. The active Direction-12 architecture—full-(D) maximum multiplicity, macroscopic neutrality, and anchored compression—therefore remains appropriate. 
+
+What changes is the containment discharge:
+
+[
+\text{second canonical zero}
+\longrightarrow
+\text{ballot containment}
+\longrightarrow
+\text{neutral filter}
+]
+
+no longer ends in immediate contradiction. It now ends in a highly constrained, rank-(\ge23) contact system.
+
+The outer proof architecture should consequently be
+
+[
+\boxed{
+\begin{aligned}
+\text{full-}D\text{ target inverse theory}
+&\Longrightarrow
+\begin{cases}
+\text{direct zero-fiber exclusion},\
+\text{or a second canonical zero};
+\end{cases}\
+\text{arrangement/ballot theorem}
+&\Longrightarrow
+\text{one-sided neutral containment};\
+\text{contact-state inverse theory}
+&\Longrightarrow
+\text{high-rank contradiction}.
+\end{aligned}}
+\tag{39}
+]
+
+The State Packet’s open interfaces remain correctly identified—endpoint control, rank-four realization, second zero, containment, and exchange-lobe mass—but “rank-four realization” should become “high-rank contact-state realization” if the proposed repair is promoted. 
+
+---
+
+# 7. Disposition of the recent result stack
+
+| Result family                                                                 | Disposition after the coordinate correction                                                                                                                      |
+| ----------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `RWZ-R1`–`RWZ-R28`                                                            | Retained at their stated scopes, as the current audit says.                                                                                                      |
+| `RWZ-R29a`–`RWZ-R29d`                                                         | Retained; they are essential to the new cap-run argument.                                                                                                        |
+| Former `RWZ-R29e`                                                             | Withdrawn without repair.                                                                                                                                        |
+| Determinant-thin/all-rank containment exclusion                               | Withdrawn.                                                                                                                                                       |
+| “Canonical zero ideals are automatically an antichain”                        | Withdrawn. Rank-(\ge23) containment remains possible.                                                                                                            |
+| “MCC collapses to direct exclusion”                                           | Withdrawn. High-rank neutral descent remains a live possibility.                                                                                                 |
+| Rooted endpoint/list-decoding and cylinder-local results                      | Coordinate-independent and still viable.                                                                                                                         |
+| Earlier Pascal-corridor/Frobenius rectification and total (\Xi) constructions | Must be quarantined. Any part using (\Phi=au-bz) together with the canonical weight is affected by the same typing error.                                        |
+| Ambient polynomial identities independent of legal-cell typing                | May survive formally, but no legal-support or mass-preservation conclusion should be retained without rederivation.                                              |
+| Relaxed scalar rank-four countermodels                                        | Still informative: they show the scalar wrap-chain system alone is noncoercive. The new theorem excludes low rank only after adding actual child-state dynamics. |
+
+The current RWZ source’s final diagnosis remains otherwise accurate: the endpoint fiber, existence of a second zero, canonical containment, and high-rank realization are open; absolute scalar quotient control alone has not closed them. 
+
+# Strongest revised endpoint
+
+Subject to the child-window dependency audit, the corrected theorem boundary is
+
+[
+\boxed{
+\begin{gathered}
+\text{proper decoded full-}D\text{ neutral containment on the displayed row}\
+\Longrightarrow
+k\ge23,
+\
+\text{and along suitable growing row families, }k\to\infty.
+\end{gathered}}
+]
+
+The next hard edge is not another coordinate transformation. It is the exact compatibility of a long sequence of actual state carries, primitive blocks, cap-run congruences, and strict-record quotient order. That is a sufficiently complex, scale-growing structure to fit the emerging state-transition picture without relying on the invalid reflected-coordinate shortcut.

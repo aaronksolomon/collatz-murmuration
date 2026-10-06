@@ -1,0 +1,1034 @@
+## The new picture: one-dimensional arithmetic, high-dimensional quantizer turbulence
+
+The return is unfavorable to most of the current proof mechanisms, but it is not directionless. It exposes a precise dual obstruction:
+
+[
+\boxed{
+\begin{array}{c}
+\text{the global arithmetic obstruction is only one cyclic coordinate,}\
+\text{but its canonical legal representative varies by global carry avalanches.}
+\end{array}
+}
+]
+
+The cokernel remains
+
+[
+\operatorname{coker}\mathsf A\cong\mathbb Z/D\mathbb Z,
+]
+
+so all additive closure information ultimately lives in one scalar class.  Yet the mismatch representative
+
+[
+\Delta\mathbf q
+===============
+
+## \mathbf q^{\mathrm{snap}}(K)
+
+\mathbf q^{\mathrm{par}}(\mathbf e)
+]
+
+is a high-dimensional bounded word, and a one-cell legal move can change almost every coordinate of that word.
+
+This is not merely “Collatz is complicated.” It identifies a coordinate tradeoff:
+
+[
+\boxed{
+\begin{aligned}
+&\textbf{Ideal/character coordinates:}
+&&\text{local and additive, but modular and noncoercive};\
+&\textbf{quantizer coordinates:}
+&&\text{closure is literal zero, but the map is globally discontinuous}.
+\end{aligned}
+}
+]
+
+No coordinate currently combines local variation with a strict zero-separating order.
+
+The corrected formulation also requires that (K) and (\mathbf e) arise from one clipped parent, not from independently chosen legal objects. 
+
+---
+
+# 1. Maximal cokernel order is not the narrow exceptional band
+
+Across the supplied seven rows,
+
+[
+1{,}059{,}248
+]
+
+of
+
+[
+1{,}126{,}477
+]
+
+mismatches have full order, approximately
+
+[
+94.03%.
+]
+
+By contrast, only (42) have unit charge:
+
+[
+\frac{42}{1{,}126{,}477}
+\approx3.73\times10^{-5}.
+]
+
+Thus:
+
+* **unit charge is rare;**
+* **maximal order is ordinary.**
+
+Factoring the displayed (D)'s gives an even sharper adversarial interpretation. If a nonzero seam charge (h) were distributed approximately uniformly modulo (D), the probability of full order would be
+
+[
+\frac{\varphi(D)}{D-1}.
+]
+
+The observed fractions are remarkably close:
+
+| Row ((u,z)) | Observed full-order fraction | Uniform nonzero-residue baseline |
+| ----------- | ---------------------------: | -------------------------------: |
+| ((8,5))     |                    (0.84694) |                        (0.85399) |
+| ((11,7))    |                    (0.90832) |                        (0.90898) |
+| ((14,9))    |                    (0.98719) |                        (0.98732) |
+| ((17,10))   |                    (0.79267) |                        (0.78868) |
+| ((17,11))   |                   (0.997631) |                       (0.997610) |
+
+The prime-(D) rows ((5,3)) and ((13,8)) automatically give full order for every nonzero class.
+
+This is a finite heuristic, not an equidistribution theorem—the samples are correlated—but it is striking. Seam-charge divisibility appears close to generic coprimality rather than reflecting a strong hidden factor structure.
+
+That makes the following approaches less promising as primary generic mechanisms:
+
+* organizing the hard survivors by proper divisors of (D);
+* expecting low-order cokernel classes;
+* using projected-zero profiles as a universal precursor to full closure;
+* treating full order as a special signature of only a few adversarial configurations.
+
+The packet already records that the principal congruence presentations are equivalent rather than independent.  
+
+The narrow band must therefore be defined by **spatial and decoder geometry**, not merely by maximal order.
+
+---
+
+# 2. Unit seams are rare but already form a language
+
+The (42) unit-charge lifts have (42) distinct canonical active seam words.
+
+That rules out the most optimistic primitive-seam hypothesis:
+
+> There is one exceptional five-phase word, or a tiny fixed list, whose legal realizability can simply be excluded.
+
+The known
+
+[
+(1,-2,1,0,1)
+]
+
+word remains important because it gives the strongest currently understood finite saturation example, but it is only one member of a nontrivial seam language.
+
+At the same time, (42) words are far too few to infer that the language has high entropy. They could still arise from:
+
+* a small substitution grammar;
+* bounded (S)-unit cancellation trees;
+* finitely many endpoint wall types;
+* a continued-fraction recursion.
+
+The next seam classification should therefore be grammar-oriented rather than template-oriented.
+
+The charge equation for an active seam (S=[p,p+r)) is
+
+[
+h_S
+===
+
+\sum_{j=0}^{r-1}
+\left(
+\prod_{i=0}^{j-1}2^{a_{p+i}+1}
+\right)
+3^{r-1-j}\Delta q_{p+j}.
+\tag{1}
+]
+
+A primitive seam has
+
+[
+\gcd(h_S,D)=1;
+]
+
+a unit seam has the stronger equation
+
+[
+h_S=\pm1.
+]
+
+This is a bounded-coefficient ordered (S)-unit equation. The natural analytic task is to classify irreducible solutions of (1) by:
+
+[
+(\text{support},\text{active span},a\text{-factor},h_S),
+]
+
+after removing proper zero subsums.
+
+---
+
+# 3. A new exact seam–resonance uncertainty law
+
+There is an exact restriction that materially narrows the asymptotic hard band.
+
+Let (I=[p,q)) be a zero-mismatch corridor:
+
+[
+\Delta q_t=0
+\qquad(t\in I).
+]
+
+Write
+
+[
+\ell_I:=|I|,
+\qquad
+N_I:=\sum_{t\in I}(a_t+1),
+]
+
+and let (S=I^c) be its active seam, with
+
+[
+r_S:=u-\ell_I,
+\qquad
+M_S:=n-N_I.
+]
+
+Put
+
+[
+\varepsilon:=n-u\log_2 3>0.
+]
+
+Let
+
+[
+\mathbf d:=\mathsf A^{-1}\Delta\mathbf q.
+]
+
+Both decoder Green errors lie coordinatewise in ((-1/2,1/2)), so
+
+[
+|\mathbf d|_\infty<1.
+]
+
+Consequently, with
+
+[
+C_t:=D d_t=\operatorname{Char}_{a,t}(\Delta\mathbf q),
+]
+
+we have
+
+[
+|C_t|<D.
+\tag{2}
+]
+
+On the zero corridor, exact homogeneous transport gives
+
+[
+C_p=2^{N_I}h_I,
+\qquad
+C_q=3^{\ell_I}h_I.
+\tag{3}
+]
+
+Combining (2) and (3),
+
+[
+2^{N_I}|h_I|<D,
+\qquad
+3^{\ell_I}|h_I|<D.
+\tag{4}
+]
+
+Now use
+
+[
+D
+=
+
+# 2^n(1-2^{-\varepsilon})
+
+3^u(2^\varepsilon-1).
+]
+
+Dividing (4) by the corridor powers gives:
+
+[
+\boxed{
+|h_I|
+<
+2^{M_S}(1-2^{-\varepsilon}),
+}
+\tag{5}
+]
+
+[
+\boxed{
+|h_I|
+<
+3^{r_S}(2^\varepsilon-1).
+}
+\tag{6}
+]
+
+Equivalently,
+
+[
+\boxed{
+M_S>
+\log_2|h_I|
+-----------
+
+\log_2(1-2^{-\varepsilon}),
+}
+\tag{7}
+]
+
+[
+\boxed{
+r_S>
+\log_3|h_I|
+-----------
+
+\log_3(2^\varepsilon-1).
+}
+\tag{8}
+]
+
+For every primitive nonzero seam, (|h_I|\ge1). As (\varepsilon\to0^+),
+
+[
+M_S
+\ge
+\log_2\frac1{\varepsilon}
++O(1),
+]
+
+[
+r_S
+\ge
+\log_3\frac1{\varepsilon}
++O(1).
+\tag{9}
+]
+
+## Consequence
+
+A fixed bounded seam cannot persist along rows with
+
+[
+\varepsilon\to0.
+]
+
+The closer the row is to exact binary–ternary resonance, the larger the active seam must become.
+
+This divides the adversarial domain into two regimes.
+
+### Fixed-seam regime
+
+Here (\varepsilon) stays bounded below by a positive constant. A bounded primitive seam may occur on arbitrarily large rows, but the row is not becoming arbitrarily close in total determinant error.
+
+### Critical logarithmic-seam regime
+
+Here (\varepsilon) decreases. The smallest possible primitive seam has scale
+
+[
+r_S,M_S
+\asymp
+\log\frac1\varepsilon.
+]
+
+Under the current Diophantine control, this is at most logarithmic in (n), matching the scale of the state-corridor and proper-window reconstruction radius. The packet’s zero-gap parameter is already (O(\log n)). 
+
+This is likely the true narrow band:
+
+[
+\boxed{
+\text{primitive seam of critical }O(\log n)\text{ span}.
+}
+]
+
+It is too large for a fixed-local-pattern proof and too small for density or extensive-energy arguments.
+
+---
+
+# 4. The obvious seam inflation actually avalanches
+
+I carried out one small exact algebraic check using the corrected child normalization. It should be independently added to the repository tests before promotion, but it is informative.
+
+Rotate the known ((u,z)=(17,10)) witness so that its mechanical word decomposes as
+
+[
+a=RT,
+]
+
+where
+
+[
+R=(1,0,1,0,1,0,1,1,0,1,0,1)
+]
+
+has length (12), and
+
+[
+T=(1,0,1,0,1)
+]
+
+is the five-phase seam factor.
+
+The corresponding parent-depth blocks are
+
+[
+r_R=(1,2,2,1,2,2,2,2,1,1,1,1),
+]
+
+[
+r_T=(0,0,1,1,2).
+]
+
+The known witness is
+
+[
+(a,r)=(RT,r_Rr_T).
+]
+
+The most obvious legal inflation is
+
+[
+a^{(k)}=R^kT,
+\qquad
+r^{(k)}=r_R^kr_T.
+]
+
+These are legal cyclic parent-depth paths on
+
+[
+(u_k,z_k,n_k)
+=============
+
+(12k+5,,7k+3,,19k+8).
+]
+
+They are coprime because
+
+[
+7u_k-12z_k=-1.
+]
+
+For the three positive-(D) rungs:
+
+[
+k=1:\quad(u,z)=(17,10),
+]
+
+[
+k=2:\quad(u,z)=(29,17),
+]
+
+[
+k=3:\quad(u,z)=(41,24),
+]
+
+the exact coupled quantizers give:
+
+| (k) | Row | (|\operatorname{supp}\Delta\mathbf q|) | longest zero run | (|\Delta\mathbf q|_\infty) |
+|---:|---|---:|---:|---:|
+| 1 | ((17,10)) | 4 | 12 | 2 |
+| 2 | ((29,17)) | 22 | 2 | 5 |
+| 3 | ((41,24)) | 32 | 2 | 3 |
+
+Thus the literal repetition of the twelve-phase agreement corridor does **not** preserve the seam. One added block triggers a near-global quantizer avalanche.
+
+Moreover,
+
+[
+\frac{19k+8}{12k+5}
+]
+
+decreases through (\log_2 3); at (k=4), (D<0). This particular semiconvergent ladder has only three positive-(D) rungs. It cannot yield an unbounded positive family by fixed-block repetition.
+
+This narrows any possible asymptotic seam family substantially:
+
+[
+\boxed{
+\text{it must reorganize its decoder carries and padding blocks at successive continued-fraction scales.}
+}
+]
+
+A simple monoid pumping theorem is not available.
+
+---
+
+# 5. The adjacency data reveals a plateau–avalanche landscape
+
+For a source quantizer
+
+[
+Q(v)
+:=
+\mathsf A\operatorname{nint}(\mathsf A^{-1}v)-v,
+]
+
+a source move (v\mapsto v+b) gives the exact jump
+
+[
+\boxed{
+Q(v+b)-Q(v)=\mathsf A k-b,
+}
+\tag{10}
+]
+
+where
+
+[
+k
+=
+
+\operatorname{nint}!\left(
+\mathsf A^{-1}v+\mathsf A^{-1}b
+\right)
+-------
+
+\operatorname{nint}(\mathsf A^{-1}v).
+\tag{11}
+]
+
+Although (b) may be supported at one cell, the Green shift
+
+[
+\mathsf A^{-1}b
+]
+
+is global. The integer rounding-carry vector (k) can consequently change at most or all phases.
+
+The coupled mismatch jump is the difference of two such quantizer avalanches.
+
+The supplied graph data exhibits all three extreme behaviors:
+
+[
+\boxed{
+\begin{array}{ll}
+\textbf{Plateau:}&\Delta\mathbf q(L')=\Delta\mathbf q(L);\
+\textbf{localized step:}&
+\Delta\mathbf q(L')-\Delta\mathbf q(L)=\mathbf e_t;\
+\textbf{avalanche:}&
+\operatorname{supp}(\Delta\mathbf q(L')-\Delta\mathbf q(L))
+\text{ is almost the full row}.
+\end{array}
+}
+]
+
+At ((14,9)), the median jump changes (12) of (14) phases, and about (25.3%) of edges have full support. At ((13,8)), only (4) of (40{,}691) edges have jump support at most (4).
+
+Yet exact plateau and unit-vector edges also occur.
+
+## What this rules against
+
+It makes the following simple descent principles implausible:
+
+* mismatch support strictly decreases under an appropriate cell deletion;
+* one-cell source changes have bounded local influence;
+* every nontrivial move makes definite progress;
+* a sparse mismatch is approached through sparse neighboring mismatches;
+* a discrete intermediate-value argument can navigate to zero.
+
+It does not prove that no more subtle discrete potential exists. But any such potential must survive both:
+
+* long flat directions;
+* global carry avalanches.
+
+---
+
+# 6. A better interpretation: smooth-modular versus exact-rugged coordinates
+
+The avalanche phenomenon should not be mistaken for inherent randomness of the underlying obstruction.
+
+In the positive ideal/weight coordinates, adding a legal cell changes the obstruction by one explicit positive (2)-(3) weight. That representation is local and additive. But exact multiples of (D) can be skipped; first-crossing brackets do not give decoding.
+
+In the canonical mismatch coordinate, closure is simply
+
+[
+\Delta\mathbf q=0.
+]
+
+But cover moves are globally discontinuous because nearest rounding crosses many walls.
+
+Thus the framework currently offers two incompatible advantages:
+
+[
+\boxed{
+\begin{array}{c|c|c}
+\text{coordinate}&\text{advantage}&\text{failure}\
+\hline
+\text{weight/character}&
+\text{local additive evolution}&
+\text{no coercive route to }0\bmod D\
+\text{quantizer mismatch}&
+\text{exact closure is literal zero}&
+\text{no local or monotone evolution}
+\end{array}
+}
+]
+
+This tradeoff is probably the central reason that increasingly precise bounds do not converge naturally to full closure.
+
+The proper-window machinery exhibits the same issue: a sufficiently large window fixes a candidate state, but fixation does not imply incompatibility.  The open path itself has no torsion; the (D)-obstruction appears only when the cyclic seam is restored. 
+
+---
+
+# 7. The hardest narrow band
+
+The unit-charge condition is now too narrow, while full order is too broad. The correct candidate is a **critical primitive avalanche band**.
+
+A coupled legal lift belongs to this band when it has the following properties.
+
+[
+\boxed{
+\gcd(h_I,D)=1.
+}
+\tag{12}
+]
+
+Thus its global class is primitive.
+
+Its active seam has critical scale:
+
+[
+\boxed{
+r_S,M_S
+=======
+
+O(\log n),
+}
+\tag{13}
+]
+
+but lies near the lower bounds (7)–(8), so it cannot be reduced to a fixed local witness.
+
+The parity state is connected and the top mask is atomic:
+
+[
+\boxed{
+\mathbf s^{\mathrm{par}}>0
+\quad\text{and no proper neutral top union exists}.
+}
+\tag{14}
+]
+
+The pseudo-parent and every fixed-size seam repair are positive and integral on their open intervals.
+
+Finally, the lift is **avalanche-isolated** in the legal bridge graph:
+
+[
+\boxed{
+\text{every path toward a lower mismatch must cross a dense-mismatch region}.
+}
+\tag{15}
+]
+
+The current data proves separate ingredients of this band:
+
+* primitive order is widespread;
+* unit and low-span seams exist;
+* connected parity states and top atomicity are overwhelmingly common in the finite atlas. 
+* one-cell avalanches are common.
+
+It does not yet prove that all properties coexist on an unbounded sequence.
+
+---
+
+# 8. The strongest defensible analytic no-go statement
+
+Suppose there exists an unbounded sequence in the critical primitive avalanche band with
+
+[
+u_k\to\infty,
+\qquad
+|\operatorname{supp}\Delta_k|=o(u_k),
+]
+
+and positive exact repairs on every fixed-radius window.
+
+Then no proof relying only on the following ingredients can generically exclude that sequence:
+
+1. finitely many additive characters or proper-divisor projections;
+2. normalized sums of bounded-radius local observables;
+3. positive mismatch density;
+4. fixed-radius forbidden configurations;
+5. proper top-component extraction;
+6. a one-cell descent requiring uniformly local or uniformly progressive mismatch changes.
+
+The reasons are exact:
+
+* the primitive charge contains the complete linear cokernel information;
+* the seam contributes (o(u)) to every normalized local energy;
+* every fixed window is eventually contained in an exact corridor or a locally repairable seam;
+* atomicity removes component descent;
+* avalanche isolation removes continuous deformation to zero.
+
+This would establish a genuine saturation theorem for the **local-linear-coercive proof class**.
+
+It would still not prove that the Collatz problem is analytically insoluble. It would leave open:
+
+* a nonlinear zero-error decoder theorem;
+* a global monodromy invariant;
+* a residual-tower first-hit theorem;
+* a global exponential-sum nonvanishing theorem.
+
+At present, the unbounded band is not proved. The ((29,17)) disposition remains incomplete; no `UNKNOWN` has mathematical force. The authoritative corrected return explicitly keeps legal realizability at ((29,17)) open. 
+
+---
+
+# 9. The most promising nonlinear direction: quantizer wall-crossing braid
+
+The adjacency avalanches can be resolved more finely.
+
+Interpolate a source move continuously:
+
+[
+v(\tau)=v+\tau b,
+\qquad
+0\le\tau\le1.
+]
+
+Then
+
+[
+\eta(\tau)
+==========
+
+\mathsf A^{-1}v
++
+\tau\mathsf A^{-1}b.
+]
+
+Nearest rounding changes only when a coordinate crosses a half-integer wall:
+
+[
+\eta_t(\tau)\in\mathbb Z+\frac12.
+]
+
+The exact crossing times are
+
+[
+\boxed{
+\tau_{t,k}
+==========
+
+\frac{k+\frac12-\eta_t(0)}
+{(\mathsf A^{-1}b)_t}.
+}
+\tag{16}
+]
+
+Each individual crossing changes the residual by a single column
+
+[
+\pm\mathsf A\mathbf e_t,
+]
+
+which is locally supported. The observed global avalanche is therefore a long ordered sequence—or **braid**—of local wall crossings.
+
+For the coupled mismatch there are two braids:
+
+* the dyadic snap braid;
+* the binary-parity braid.
+
+Their endpoint difference is the observed adjacency jump.
+
+This suggests a new theorem interface:
+
+> **Wall-crossing interlacing theorem.**
+> Legal inverse-top coupling prevents the dyadic and parity crossing braids from cancelling exactly around a complete height lift.
+
+A useful invariant might be:
+
+* signed crossing number;
+* order inversions between the two braids;
+* winding in Knight order;
+* crossing parity at top entrances;
+* a Maslov-type index for the two nearest-lattice paths.
+
+This is more promising than analyzing jump support alone. Full-support jumps might still arise from a highly ordered low-complexity braid.
+
+The immediate computation should therefore recover the exact crossing sequences rather than merely their endpoint jump words.
+
+---
+
+# 10. Continued-fraction renormalization, not fixed pumping
+
+The direct (R^kT) calculation shows that the known seam is not preserved by naive repetition. An unbounded family, if it exists, must move through successive continued-fraction or semiconvergent blocks and repeatedly reorganize its rounding carries.
+
+That suggests a renormalization problem.
+
+For every standard Christoffel block (B), define a boundary transformation carrying:
+
+[
+\bigl(
+m_{\mathrm{in}},s_{\mathrm{in}},
+r_{\mathrm{in}},
+\text{fractional Green cells}
+\bigr)
+]
+
+to the corresponding output data.
+
+The target is a dichotomy:
+
+[
+\boxed{
+\begin{aligned}
+&\text{a recurrent renormalization orbit exists}\
+&\qquad\Longrightarrow
+\text{an unbounded primitive-seam family};\
+&\text{no recurrent orbit exists}\
+&\qquad\Longrightarrow
+\text{a well-founded monodromy invariant}.
+\end{aligned}
+}
+\tag{17}
+]
+
+The second outcome would be a genuinely new analytic exclusion mechanism. The first would establish the framework barrier.
+
+This is a cleaner formulation than trying to inflate one seam word unchanged.
+
+---
+
+# 11. Global alternative: Fourier anti-concentration
+
+If the local/descent framework is saturated, the most powerful genuinely different direction is global residue anti-concentration.
+
+Let
+
+[
+\chi(L)\in\mathbb Z/D\mathbb Z
+]
+
+be the parent obstruction class, and define the legal-residue transform
+
+[
+Z_{u,z}(k)
+:=
+\sum_{L\in\operatorname{Legal}(a)}
+\exp\left(
+\frac{2\pi i k\chi(L)}D
+\right).
+\tag{18}
+]
+
+The number of exact-zero bridges is
+
+[
+\boxed{
+N_0
+===
+
+\frac1D
+\sum_{k=0}^{D-1}Z_{u,z}(k).
+}
+\tag{19}
+]
+
+Legal bridges can be generated by a height-path transfer operator, so (Z_{u,z}(k)) has an exact dynamic-programming representation.
+
+The adversarial seam data suggests a circle-method decomposition:
+
+* **minor arcs:** diffuse avalanche behavior may yield spectral cancellation;
+* **major arcs:** near-resonant low-span primitive seams create the exceptional contributions.
+
+A successful proof would show that the total in (19), after removing the trivial bridge, has absolute value below (1); integrality would then force zero admissible bridges.
+
+This would be a genuinely global proof rather than another local bound. It is technically difficult—absolute error below one is a very strong target—but it matches the observed pseudorandom divisibility behavior better than cap descent does.
+
+---
+
+# 12. Residual-tower first-hit remains the strongest structural fallback
+
+For a bridge of height (H), retain every clipped level and canonical residual:
+
+[
+\mathbf q^{[0]},
+\mathbf q^{[1]},
+\ldots,
+\mathbf q^{[H]}.
+]
+
+A height-minimal exact cycle would satisfy
+
+[
+\mathbf q^{[h]}\ne0
+\quad(h<H),
+\qquad
+\mathbf q^{[H]}=0.
+]
+
+One-level seam analysis may be defeated by primitive avalanches. The nested tower still contains:
+
+* the order in which rounding walls are crossed;
+* nested top masks;
+* changes in seam charge;
+* possible winding or parity indices.
+
+The strongest structural theorem remains:
+
+[
+\boxed{
+\text{a nested legal canonical residual tower cannot first hit zero}.
+}
+\tag{20}
+]
+
+This is not another numerical restriction. It would be a well-founded dynamical theorem on the quantizer system.
+
+---
+
+# 13. Decisive next computations
+
+The most informative longer runs are no longer broad seam counts.
+
+## A. Mountain-pass geometry around primitive seams
+
+On the complete (u=17) bridge graphs, assign each vertex costs such as
+
+[
+c_1(L)=|\operatorname{supp}\Delta(L)|,
+]
+
+[
+c_2(L)=\text{active seam span},
+]
+
+[
+c_3(L)=|h_I|.
+]
+
+For each of the (42) unit-charge vertices and the lowest-span primitive vertices, compute the minimum bottleneck cost along every path to:
+
+* the trivial bridge;
+* another sparse seam;
+* a lower-support mismatch;
+* a plateau component.
+
+This can be done by sublevel-set union–find rather than enumerating paths.
+
+If a sparse seam sits in a component that merges with the rest only when support becomes (\Theta(u)), that is a finite **avalanche barrier certificate**.
+
+## B. Wall-crossing braid census
+
+For every one-cell edge, compute the exact rational crossing times (16) for both quantizers. Record:
+
+* crossing count;
+* temporal and Knight-order permutations;
+* inversion number;
+* run complexity;
+* interlacing between dyadic and parity crossings.
+
+The key question is whether full-support endpoint jumps come from:
+
+[
+\text{low-complexity carry waves}
+]
+
+or from
+
+[
+\text{high-complexity crossing permutations}.
+]
+
+The first outcome offers a theorem. The second strengthens the intractability case.
+
+## C. Prime-power charge statistics
+
+For every (p^e\parallel D), compute the distribution of
+
+[
+h_I\bmod p^e
+]
+
+conditioned on:
+
+* seam span;
+* mismatch support;
+* top-mask shape;
+* row;
+* unit/full-order status.
+
+The observed full-order frequencies already resemble the uniform coprimality baseline. Exact residue histograms would determine whether any factor bias remains to exploit.
+
+## D. Complete direct ((29,17)) coupled evaluation
+
+The solver should enumerate coupled parent-depth paths directly:
+
+[
+e_t=\mathbf1_{{r_t=0}},
+\qquad
+d_t=(r_t-1)_+,
+]
+
+then compute both canonical residuals. This avoids the three-gate SMT pathology and enforces coupling by construction.
+
+## E. Verify the explicit padding avalanche
+
+The (R^kT) calculation above should be independently reproduced in the repository and retained as a regression result. It directly falsifies the simplest seam-pumping mechanism.
+
+---
+
+## Final assessment
+
+The latest data does not establish broad analytic intractability. It does establish a much sharper reason why the current framework can continue producing structure without closing the problem:
+
+[
+\boxed{
+\text{the obstruction group is simple, but the legal embedding into it is quantized, global, and rugged.}
+}
+]
+
+The strongest narrow band is no longer “unit seam.” It is:
+
+[
+\boxed{
+\begin{gathered}
+\text{top-atomic, parity-connected,}\
+\text{primitive charge,}\
+\text{critical }O(\log n)\text{ active seam,}\
+\text{locally repairable,}\
+\text{avalanche-isolated}.
+\end{gathered}
+}
+]
+
+An unbounded family in this band would saturate the present local-linear-carry framework.
+
+The most powerful next theoretical directions are correspondingly nonlinear and global:
+
+[
+\boxed{
+\text{quantizer wall-crossing index}
+\quad\text{or}\quad
+\text{continued-fraction monodromy}
+}
+]
+
+on the structural side, and
+
+[
+\boxed{
+\text{Fourier anti-concentration of the legal residue language}
+}
+]
+
+on the global analytic side.
+
+The residual-tower first-hit theorem remains the natural bridge between them.

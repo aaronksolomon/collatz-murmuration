@@ -1,0 +1,19 @@
+{
+  "checks": {
+    "conditional_interval_hall": 3878,
+    "corridor_height_range": 1310,
+    "corridor_reconstruction": 1501,
+    "legal_count": 10,
+    "narrow_count_projection": 474
+  },
+  "result": {
+    "endpoint_assignments": 3878,
+    "narrow_records": 1065,
+    "positive_rise_records": 1493,
+    "profiles": 1511
+  },
+  "seconds": 0.04404084600002989,
+  "source_sha256": "d6bdd4de59bb698a7eeab2efce247f19c0b954ce1798aa03892660f901695208",
+  "stage": "small",
+  "status": "passed"
+}

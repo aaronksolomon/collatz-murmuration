@@ -1,0 +1,1348 @@
+# Assessment
+
+The new handoff sharpens the program in two directions at once:
+
+1. several apparent geometric phenomena are now seen to be **forced consequences of a modular valuation**, so further sampling of them has little value;
+2. there is a new proof-ready route showing that every **fixed** prime-power target becomes asymptotically generic—roughly (1/Q) of legal profiles—while the full modulus remains exponentially beyond that regime.
+
+The packet still reduces positive coprime admissibility to one unresolved cyclic zero fiber.  The recent delta supplies the flat ideal enumerator and its distinguished zero coefficient.  Direction 11 intentionally placed endpoint-image characterization before returning to zero.  The new compute now permits a more decisive reset:
+
+[
+\boxed{
+\text{fixed-modulus endpoint geometry is highly tractable and highly nonexclusive;}
+}
+]
+
+[
+\boxed{
+\text{the genuine obstruction begins only when the modulus grows with the row.}
+}
+]
+
+The strongest deductions follow.
+
+---
+
+# I. Exact deductions ready for promotion
+
+## 1. The meet/join outcome is a theorem, not an empirical pattern
+
+For (Q\mid D), put
+
+[
+v_Q(I):=S_+(I)\pmod Q,
+\qquad
+t_Q:=\operatorname{Tgt}*{S*+}(Q).
+]
+
+Because (S_+) is an ordinary weighted set valuation,
+
+[
+\boxed{
+S_+(I)+S_+(J)
+=============
+
+S_+(I\cap J)+S_+(I\cup J)
+}
+\tag{1}
+]
+
+over the integers.
+
+Hence, if (I,J\in Z_Q), so that (v_Q(I)=v_Q(J)=t_Q), then
+
+[
+\boxed{
+v_Q(I\cap J)-t_Q
+================
+
+-\bigl(v_Q(I\cup J)-t_Q\bigr).
+}
+\tag{2}
+]
+
+Consequently,
+
+[
+\boxed{
+I\cap J\in Z_Q
+\iff
+I\cup J\in Z_Q.
+}
+\tag{3}
+]
+
+Thus the complete absence of one-sided outcomes among all (284{,}852) target-pair trials was logically forced. It is not new evidence of a hidden lattice law.
+
+There is a still more informative form. Let
+
+[
+K:=I\cap J,
+\qquad
+A:=I\setminus J,
+\qquad
+B:=J\setminus I.
+]
+
+Since (I) and (J) have the same target residue,
+
+[
+\boxed{
+S_+(A)\equiv S_+(B)\pmod Q,
+}
+\tag{4}
+]
+
+and
+
+[
+\boxed{
+I\cap J,\ I\cup J\in Z_Q
+\iff
+S_+(A)\equiv S_+(B)\equiv0\pmod Q.
+}
+\tag{5}
+]
+
+The meet/join experiment is therefore measuring one scalar:
+
+[
+\operatorname{LobeDef}*Q(I,J)
+:=
+S*+(I\setminus J)
+=================
+
+S_+(J\setminus I)
+\pmod Q.
+]
+
+The exhausted-pool rates
+
+[
+\frac4{666}\quad(Q=125),
+\qquad
+\frac{81}{4186}\quad(Q=49)
+]
+
+are close to (1/Q). This suggests that the lobe defect, conditional on two target endpoints, behaves approximately uniformly. That is an empirical inference, but the simultaneous-pass/simultaneous-fail law is exact.
+
+### Disposition
+
+Further meet/join sampling should stop unless it targets the distribution of (\operatorname{LobeDef}_Q). Separate meet and join statistics are redundant.
+
+---
+
+## 2. Normalized residue signatures are determined entirely by translated shape
+
+For a cell (c=(p,q)),
+
+[
+s_+(p,q)
+========
+
+2^{u+p-q-3}3^{q-1}.
+]
+
+For two cells (c_i=(p_i,q_i)) and (c_1=(p_1,q_1)),
+
+[
+\frac{s_+(c_i)}{s_+(c_1)}
+=========================
+
+2^{(p_i-p_1)-(q_i-q_1)}
+3^{q_i-q_1}.
+]
+
+Since (\delta_i) differs from (s_+(c_i)) by one rowwise unit modulo (Q),
+
+[
+\boxed{
+\delta_i\delta_1^{-1}
+=====================
+
+2^{p_i-p_1}
+\left(\frac32\right)^{q_i-q_1}
+\pmod Q.
+}
+\tag{6}
+]
+
+Therefore
+
+[
+\boxed{
+(Q,\widehat c(B))
+\Longrightarrow
+\widehat\delta(B)
+\text{ uniquely}.
+}
+\tag{7}
+]
+
+The equality between the number of translated shapes and the number of combined ((Q,\widehat c,\widehat\delta)) signatures was consequently forced. The combined signature contains no information beyond (Q) and the ordered translated shape.
+
+The cross-scale example
+
+[
+(Q,\widehat c)
+==============
+
+\left(
+7,\ ((0,9),(6,0))
+\right)
+]
+
+satisfies
+
+[
+2^6\left(\frac32\right)^{-9}
+\equiv -1\pmod7,
+]
+
+so its normalized residue pair is necessarily ((1,6)) on every row where that translated two-cell shape fits and (7\mid D). It is a universal shape relation, not a cross-row transfer phenomenon.
+
+### Disposition
+
+Combined shape/residue signature searches should stop. The correct object is the translated shape alone.
+
+---
+
+## 3. Every translated block has a canonical integer shape mass
+
+For any nonempty finite cell set (B), define
+
+[
+\mu(B):=\min_{(p,q)\in B}(p-q),
+\qquad
+q_0(B):=\min_{(p,q)\in B}q,
+]
+
+and
+
+[
+\boxed{
+\Theta(B)
+:=
+\sum_{(p,q)\in B}
+2^{,p-q-\mu(B)}
+3^{,q-q_0(B)}
+\in\mathbb Z_{>0}.
+}
+\tag{8}
+]
+
+Then
+
+[
+\boxed{
+S_+(B)
+======
+
+2^{u-3+\mu(B)}
+3^{q_0(B)-1}
+\Theta(B).
+}
+\tag{9}
+]
+
+Because (Q\mid D) is coprime to (6), the prefactor is a unit modulo (Q). Hence
+
+[
+\boxed{
+Q\mid S_+(B)
+\iff
+Q\mid\Theta(B).
+}
+\tag{10}
+]
+
+The integer (\Theta(B)) is invariant under translation of the whole shape in ((p,q))-space.
+
+This gives a universal transport theorem:
+
+> If a translated block shape (B) is (Q)-neutral on one row, then every translate of the same shape fitting any other row with (Q\mid D) is also (Q)-neutral.
+
+Thus the repeated (Q=7), size-two signature is not merely residue-stable. It is generated by one fixed integer (\Theta(B)) divisible by (7).
+
+For its translated coordinates ((0,9)) and ((6,0)),
+
+[
+\Theta(B)=3^9+2^{15}=19683+32768=52451=7\cdot7493.
+]
+
+---
+
+## 4. Signed shape-capacity theorem
+
+The preceding construction extends to signed configurations.
+
+Let
+
+[
+\xi=\sum_{(p,q)}\xi_{p,q}[p,q],
+\qquad
+\xi_{p,q}\in\mathbb Z,
+]
+
+have finite nonempty support. Define
+
+[
+\mu(\xi):=\min_{\xi_{p,q}\ne0}(p-q),
+\qquad
+q_0(\xi):=\min_{\xi_{p,q}\ne0}q,
+]
+
+and
+
+[
+R(\xi)
+:=
+\sum_{p,q}
+\xi_{p,q}
+2^{p-q-\mu(\xi)}
+3^{q-q_0(\xi)}
+\in\mathbb Z.
+]
+
+Then
+
+[
+\sum_{p,q}\xi_{p,q}s_+(p,q)
+===========================
+
+2^{u-3+\mu(\xi)}
+3^{q_0(\xi)-1}R(\xi).
+]
+
+Thus
+
+[
+\boxed{
+Q\mid\sum\xi_{p,q}s_+(p,q)
+\Longrightarrow
+Q\mid R(\xi).
+}
+\tag{11}
+]
+
+Put
+
+[
+A(\xi):=
+\max_{\operatorname{supp}\xi}(p-q)
+----------------------------------
+
+\min_{\operatorname{supp}\xi}(p-q),
+]
+
+[
+B(\xi):=
+\max_{\operatorname{supp}\xi}q
+------------------------------
+
+\min_{\operatorname{supp}\xi}q.
+]
+
+If (R(\xi)\ne0), then
+
+[
+Q
+\le |R(\xi)|
+\le
+|\xi|_1,2^{A(\xi)}3^{B(\xi)}.
+]
+
+Therefore
+
+[
+\boxed{
+\log_2Q
+\le
+\log_2|\xi|_1
++
+A(\xi)
++
+(\log_2 3)B(\xi).
+}
+\tag{12}
+]
+
+This cleanly separates the two types of circuits:
+
+* (R(\xi)=0): an exact integer-mass alias;
+* (R(\xi)\ne0): a genuine modular wrap, which requires enough weighted shape capacity to reach (Q).
+
+The enormous component alias census belongs overwhelmingly to the first category. Exact refinements may occur at small scale. A non-alias full-(D) circuit cannot.
+
+### Consequence for bounded normal forms
+
+If a family of signed configurations satisfies
+
+[
+\log|\xi_j|_1
++
+A(\xi_j)
++
+(\log_2 3)B(\xi_j)
+==================
+
+o(\log D_j),
+]
+
+then it cannot produce a nonzero full-(D_j) circuit for sufficiently large (j).
+
+Thus:
+
+[
+\boxed{
+\text{bounded or sublogarithmic refinement-normal-form circuits are excluded.}
+}
+]
+
+This is stronger and more general than the fixed-ray bounded-core result: no fixed translated motif, or sub-(\log D) family of motifs, can create a genuine full-(D) wrap on arbitrarily large rows.
+
+---
+
+## 5. Connected neutral components must be macroscopic
+
+Suppose (B) is connected in the cell adjacency graph and has (s=|B|) cells. If
+
+[
+\Delta p:=p_{\max}-p_{\min},
+\qquad
+\Delta q:=q_{\max}-q_{\min},
+]
+
+then connectedness gives
+
+[
+\Delta p+\Delta q\le s-1.
+]
+
+Moreover,
+
+[
+A(B)\le\Delta p+\Delta q,
+\qquad
+B(B)=\Delta q.
+]
+
+Therefore
+
+[
+A(B)+(\log_2 3)B(B)
+\le
+(1+\log_2 3)(s-1).
+]
+
+If (Q\mid S_+(B)), equations (10)–(12) imply
+
+[
+\boxed{
+\log_2Q
+\le
+\log_2s
++
+(1+\log_2 3)(s-1).
+}
+\tag{13}
+]
+
+Equivalently,
+
+[
+\boxed{
+s
+\ge
+\frac{\log_2Q}{1+\log_2 3}
+--------------------------
+
+O(\log\log Q).
+}
+\tag{14}
+]
+
+Since
+
+[
+\frac1{1+\log_2 3}
+==================
+
+0.38685\ldots,
+]
+
+a connected full-(D) neutral component must contain approximately (0.387\log_2D) cells, up to lower-order terms.
+
+This does not prove that all neutral blocks are disconnected. It proves something more relevant:
+
+[
+\boxed{
+\text{a connected full-modulus neutral object cannot have bounded support.}
+}
+]
+
+The support-(2,3,4) checks are therefore intrinsically low-modulus or exact-alias probes. They cannot approach the full-(D) hard edge unless individual components already have row-scale spans.
+
+---
+
+# II. Canonical cubes force the observed local-target pathology
+
+The legal language is a finite distributive lattice with exact rank counts.  Every profile has a canonical Boolean cube of dimension (\delta-1), and profiles of maximum rank (\delta=z) exist, giving a legal cube of dimension
+
+[
+m=z-1.
+]
+
+
+
+Every endpoint direction in such a cube is a unit modulo every (Q\mid D).
+
+## 6. Unit subset-sum lemma
+
+For unit directions (a_1,\ldots,a_m\in\mathbb Z/Q\mathbb Z), let
+
+[
+\Sigma_m
+========
+
+\left{
+\sum_{j=1}^m\epsilon_ja_j:
+\epsilon_j\in{0,1}
+\right}.
+]
+
+Then
+
+[
+\boxed{
+|\Sigma_m|\ge\min(Q,m+1).
+}
+\tag{15}
+]
+
+Indeed, adding one unit direction strictly enlarges every proper subset-sum image; invariance under translation by a unit would imply that the image was already the full cyclic group.
+
+Thus (Q-1) directions are enough to hit every residue.
+
+---
+
+## 7. Fixed-modulus target shattering theorem
+
+Apply the lemma to a rank-(z) canonical cube.
+
+### Surjectivity and multiplicity
+
+If
+
+[
+Q\mid D,
+\qquad
+Q\le z,
+]
+
+then
+
+[
+\boxed{
+E_Q(\mathcal J_{u,z})
+=====================
+
+\mathbb Z/Q\mathbb Z.
+}
+\tag{16}
+]
+
+In particular (Z_Q\ne\varnothing).
+
+Partitioning the (z-1) directions into blocks of (Q-1) directions gives
+
+[
+\boxed{
+|Z_Q|
+\ge
+Q^{
+\left\lfloor\frac{z-1}{Q-1}\right\rfloor-1
+}.
+}
+\tag{17}
+]
+
+This already makes every fixed small divisor highly nonselective.
+
+### Target Boolean sublattices
+
+Reserve (Q-1) directions to reach the target. Every subsequent block of (Q) unit directions contains a nonempty zero-sum subset, by the Davenport constant of the cyclic group.
+
+Therefore (Z_Q) contains a Boolean sublattice of dimension at least
+
+[
+\boxed{
+r_Q
+===
+
+\left\lfloor
+\frac{z-Q}{Q}
+\right\rfloor.
+}
+\tag{18}
+]
+
+This has several consequences.
+
+If (z\ge2Q), then (Z_Q) contains two comparable target ideals. Since a single-cell move is a unit and cannot remain in (Z_Q), every saturated chain between them supplies an order/chain-convexity violation.
+
+Hence
+
+[
+\boxed{
+z\ge2Q
+\Longrightarrow
+Z_Q\text{ is not order-convex or chain-convex.}
+}
+\tag{19}
+]
+
+It also supplies a target-return block with:
+
+[
+2\le |B|\le Q,
+]
+
+no earlier target prefix, and disconnected induced support, because the Boolean directions are pairwise incomparable.
+
+Thus disconnected first-return blocks are not anomalous. They are forced to exist in the small-modulus regime.
+
+If (z\ge3Q), then (Z_Q) contains a Boolean square all four of whose vertices are target ideals. Hence meet/join-pass pairs are forced.
+
+Conversely, partition (3(Q-1)) directions into blocks (A,B,C). Choose subsets of (A) and (B) with the same nonzero residue (r), and a subset of (C) correcting the base to the target. The two resulting target ideals have meet residue (t_Q-r) and join residue (t_Q+r).
+
+Therefore
+
+[
+\boxed{
+z\ge3Q-2
+\Longrightarrow
+Z_Q\text{ is neither meet-closed nor join-closed.}
+}
+\tag{20}
+]
+
+The target fiber consequently contains both:
+
+* large meet/join-closed Boolean sublattices;
+* explicit pairs whose meet and join both miss.
+
+This explains the apparently contradictory local observations. There is no simple lattice characterization waiting to be discovered.
+
+### Strategic conclusion
+
+The meet/join, order-convexity, chain-convexity, and disconnected-return experiments have now reached a theorem-level stopping point for (Q\ll z). Their qualitative behavior is forced by generic unit-cube structure, without using any Collatz-specific endpoint arithmetic beyond unit directions.
+
+---
+
+# III. A fixed-(Q) equidistribution theorem is within reach
+
+This is the strongest new theoretical path opened by the handoff.
+
+## 8. Replace legal roots by all rooted words for the zero target
+
+For coprime (n,u), every weight-(u) word is primitive: a repetition count would divide both (n) and (u).
+
+The cycle-lemma construction underlying the legal count
+
+[
+|\mathcal L_{u,z}|=\frac1n\binom nu
+]
+
+identifies the legal roots with one canonical root from each weight-(u) necklace. This rooting identification should be audited explicitly against the current maximum-root convention, but it is the natural source of the count. 
+
+Endpoint vanishing modulo (Q\mid D) is rotation-invariant, because rotation multiplies the numerator by a unit. Thus, after that one-line convention audit,
+
+[
+\boxed{
+\operatorname{Hit}_{u,z}(Q)
+===========================
+
+\frac1n
+#\left{
+w\in{0,1}^n:
+|w|_1=u,\quad Q\mid\rho(w)
+\right}.
+}
+\tag{21}
+]
+
+This removes the rational-Catalan legal geometry completely from the marginal target count.
+
+---
+
+## 9. Exact finite-state affine return formula
+
+On (\mathbb Z/Q\mathbb Z), define the two permutations
+
+[
+F_0(x)=\frac x2,
+\qquad
+F_1(x)=\frac{3x+1}{2}.
+]
+
+Let (P_0,P_1) be their permutation matrices.
+
+Starting at (0), following a word (w) gives
+
+[
+F_w(0)=2^{-n}\rho(w)\pmod Q.
+]
+
+Therefore
+
+[
+\boxed{
+A_Q(n,u)
+:=
+#\left{
+w:|w|=n,\ |w|_1=u,\ Q\mid\rho(w)
+\right}
+=======
+
+[y^u](P_0+yP_1)^n_{0,0}.
+}
+\tag{22}
+]
+
+This is an exact (Q)-state transfer formula.
+
+The generated directed graph is strongly connected. Indeed, in the affine group,
+
+[
+\boxed{
+F_0F_1F_0^{-1}F_1^{-1}(x)
+=========================
+
+x-\frac14,
+}
+\tag{23}
+]
+
+and translation by the unit (-1/4) generates the entire additive group.
+
+The labeled graph is also strongly aperiodic:
+
+[
+F_0(0)=0
+]
+
+is a zero-labeled loop, while
+
+[
+F_1(-1)=-1
+]
+
+is a one-labeled loop.
+
+---
+
+## 10. Fixed-modulus mixing theorem — proof-ready candidate
+
+Let (Q>1) be fixed and coprime to (6). Let (u/n) remain in a compact subinterval of ((0,1)). Then there should be a constant
+
+[
+c_{Q,\eta}>0
+]
+
+such that
+
+[
+\boxed{
+A_Q(n,u)
+========
+
+\frac1Q\binom nu
++
+O_{Q,\eta}!\left(
+\binom nu,e^{-c_{Q,\eta}n}
+\right).
+}
+\tag{24}
+]
+
+Consequently, when (Q\mid D) and the canonical necklace-section lemma is applied,
+
+[
+\boxed{
+\operatorname{Hit}_{u,z}(Q)
+===========================
+
+\frac{N_{u,z}}Q
++
+O_{Q,\eta}!\left(
+N_{u,z}e^{-c_{Q,\eta}n}
+\right).
+}
+\tag{25}
+]
+
+### Proof architecture
+
+Write
+
+[
+M(y):=P_0+yP_1.
+]
+
+The constant-vector subspace contributes exactly
+
+[
+\frac1Q(1+y)^n,
+]
+
+whose (y^u)-coefficient is (\binom nu/Q).
+
+On the zero-sum subspace, fix the saddle radius
+
+[
+r=\frac{u}{n-u}.
+]
+
+For
+
+[
+M(re^{it})=P_0+re^{it}P_1,
+]
+
+complex Perron–Frobenius theory gives
+
+[
+\rho!\left(
+M(re^{it})\big|_{\mathbf1^\perp}
+\right)
+<1+r
+]
+
+uniformly in (t). Equality would force the edge phases to be a diagonal coboundary. The zero-labeled loop at (0) and one-labeled loop at (-1) then force (e^{it}=1), after which primitivity forces the Perron vector to be constant, contradicting restriction to (\mathbf1^\perp).
+
+Compactness in (t) supplies a uniform gap. Cauchy coefficient extraction then gives (24), with the usual saddle factor absorbed into the exponential error.
+
+I see no conceptual gap in this argument. A formal proof audit should concentrate on:
+
+1. the complex Perron–Frobenius equality case;
+2. uniformity of the coefficient estimate for (u/n) in a compact interval;
+3. exact agreement of the canonical legal root with the cycle-lemma necklace section.
+
+### Consequences
+
+This would prove:
+
+[
+\boxed{
+\text{every fixed modulus }Q\mid D
+\text{ is eventually hit with asymptotic density }1/Q.
+}
+]
+
+It also applies to every fixed product of prime powers. Thus no bounded CRT collection can supply an eventual deficit.
+
+The high-row (1/Q) calibration is precisely what this theorem predicts. The three (95%)-interval exceptions are then ordinary finite-sample deviations, not structural anomalies.
+
+---
+
+# IV. CRT Helly theory should be demoted
+
+For pairwise coprime divisors (M_1,M_2\mid D), the target residues are CRT-compatible, so
+
+[
+\boxed{
+Z_{M_1M_2}
+==========
+
+Z_{M_1}\cap Z_{M_2}.
+}
+\tag{26}
+]
+
+More generally,
+
+[
+Z_{\prod_{i\in S}Q_i}
+=====================
+
+\bigcap_{i\in S}Z_{Q_i}.
+]
+
+Therefore (\operatorname{CovCx}_{u,z}) is not an additional incidence object beyond the divisor-hit function
+
+[
+M\longmapsto\operatorname{Hit}_{u,z}(M).
+]
+
+Its minimal nonfaces are simply divisibility-minimal moduli (M\mid D) for which
+
+[
+\operatorname{Hit}_{u,z}(M)=0.
+]
+
+The two pair nonfaces are the full determinants
+
+[
+73\cdot359
+\quad\text{and}\quad
+29\cdot167.
+]
+
+Their empty intersections had high independent-subset probabilities. They demonstrate logical correlation failure, but not arithmetic anticorrelation.
+
+More importantly, if (D) is prime, the full problem has only a singleton nonface. There is no CRT synchronization problem at all.
+
+Thus:
+
+[
+\boxed{
+\text{a universal coprime proof must handle one large prime or prime power.}
+}
+]
+
+CRT cardinality cannot be the main complexity parameter.
+
+The appropriate replacement is the **modulus occupancy profile**
+
+[
+\operatorname{Occ}*{u,z}(M)
+:=
+\frac{N*{u,z}}M,
+\qquad
+M\mid D,
+]
+
+together with
+
+[
+\operatorname{Hit}_{u,z}(M).
+]
+
+For a generic sparse code:
+
+* (\operatorname{Occ}(M)\gg1): many target hits are expected;
+* (\operatorname{Occ}(M)\asymp1): transition regime;
+* (\operatorname{Occ}(M)\ll1): target miss is generic.
+
+The exact pair nonfaces lie naturally in this occupancy transition, not in a special Helly regime.
+
+---
+
+# V. The true modulus-scale hard edge
+
+Near the critical slope, the packet gives
+
+[
+\frac{N_{u,z}}D
+===============
+
+2^{-c_*n+o(n)},
+\qquad
+c_*=0.0500444728\ldots.
+]
+
+
+
+Thus the full modulus is only about (0.05004n) bits beyond the legal-language entropy:
+
+[
+\log_2D-\log_2N
+===============
+
+c_*n+o(n).
+]
+
+This produces three sharply separated regimes.
+
+## Local regime
+
+[
+Q=O(1)
+\quad\text{or more generally}\quad
+Q\ll z.
+]
+
+Here target hits are:
+
+* guaranteed by canonical cubes;
+* exponentially numerous within one cube;
+* contained in high-dimensional Boolean sublattices;
+* nonconvex and non-lattice-closed;
+* asymptotically (1/Q)-dense for fixed (Q).
+
+This regime has no exclusion power.
+
+## Mesoscopic regime
+
+[
+z\ll Q\ll D.
+]
+
+Almost nothing rigorous is known here. This is where the target fiber should pass from dense and internally mobile to sparse and isolated.
+
+## Full endpoint regime
+
+[
+Q=D.
+]
+
+Here
+
+[
+N/D=2^{-c_*n+o(n)},
+]
+
+so a random-injective model predicts no hit. But zero is distinguished, and no current theorem supplies the required anchored anti-concentration.
+
+This is now the correct hard edge:
+
+[
+\boxed{
+\text{control the target fiber as the modulus grows from polynomial scale
+to the entropy scale and then to }D.
+}
+]
+
+---
+
+# VI. A new exact organizing object: the neutral-move graph
+
+For (Q\mid D), define a directed graph (\mathscr N_Q):
+
+* vertices: (Z_Q);
+* edge (I\to J) when
+  [
+  J\subsetneq I,
+  \qquad
+  Q\mid S_+(I\setminus J).
+  ]
+
+At (Q=D), an inclusion-minimal target ideal is exactly an order-Apéry atom. The weighted-ideal theory proves that a contained (D)-neutral upper filter gives exact rung descent, but does not prove that such a filter exists.  
+
+The cube theorem above implies:
+
+[
+\boxed{
+Q\le z/2
+\Longrightarrow
+\mathscr N_Q
+\text{ contains nontrivial Boolean subgraphs.}
+}
+]
+
+Indeed, for fixed (Q),
+
+[
+\dim_{\mathrm{Bool}}\mathscr N_Q
+\ge
+\left\lfloor\frac{z-Q}{Q}\right\rfloor.
+]
+
+Thus small-modulus target ideals possess many legal neutral deletions. The arithmetic-to-containment problem is not difficult locally.
+
+At full modulus, every neutral move must satisfy the shape-capacity bound (12), and a connected move must satisfy (13). Such moves are necessarily macroscopic.
+
+This gives a useful conceptual phase transition:
+
+[
+\boxed{
+\begin{array}{c}
+\text{small }Q:
+\text{ target fibers percolate through neutral moves},[1mm]
+\text{full }D:
+\text{a survivor may be an isolated order-Apéry atom}.
+\end{array}}
+]
+
+The unresolved problem is not generic containment. It is disappearance or forced non-isolation at the full modulus.
+
+---
+
+# VII. Principal neutral filters admit an exact factorization
+
+This is a focused new OAC restriction.
+
+In the reverse-product Frobenius poset, the principal upper filter generated by ((p,q)) is the rectangle
+
+[
+F_{p,q}
+=======
+
+{(i,j):1\le i\le p,\ 1\le j\le q}.
+]
+
+Its mass is
+
+[
+\begin{aligned}
+S_+(F_{p,q})
+&=
+\sum_{i=1}^p\sum_{j=1}^q
+2^{u+i-j-3}3^{j-1}\
+&=
+\boxed{
+2^{u-q-2}
+(2^p-1)
+(3^q-2^q).
+}
+\end{aligned}
+\tag{27}
+]
+
+Therefore a principal full-(D) neutral filter satisfies
+
+[
+\boxed{
+D\mid
+(2^p-1)(3^q-2^q).
+}
+\tag{28}
+]
+
+If
+
+[
+S_+(F_{p,q})=mD,
+]
+
+then both parenthesized factors and (D) are odd, so
+
+[
+\boxed{
+\nu_2(m)=u-q-2.
+}
+\tag{29}
+]
+
+If this filter realizes an exact decoded rung descent, OAC-R18 gives
+
+[
+\operatorname{lcp}(w_j,w_{j-m})
+===============================
+
+2+\nu_2(m),
+]
+
+hence
+
+[
+\boxed{
+\operatorname{lcp}(w_j,w_{j-m})
+===============================
+
+u-q.
+}
+\tag{30}
+]
+
+The existing OAC theory proves that a cycle-facing exact descent must use a higher skip (m\ge2), (m\not\equiv1\pmod8).  Equations (27)–(30) provide a concrete arithmetic classification target for the still-open principal branch.
+
+This is materially narrower than arbitrary filter completion:
+
+> classify solutions of
+> [
+> 2^{u-q-2}(2^p-1)(3^q-2^q)=mD
+> ]
+> compatible with the legal location of ((p,q)), the higher-skip restriction, and the decoded-prefix identity.
+
+A complete exclusion of these solutions would remove every principal MCC descent candidate and leave only multi-generator filters.
+
+---
+
+# VIII. The component-refinement program has one decisive remaining test
+
+The alias census shows that exact mass equality is overwhelmingly nonunique:
+
+* (1{,}286{,}978) connected components lie in repeated mass classes;
+* class sizes reach (44);
+* only a small fraction of equal-mass pairs are connected by one direct R7.1 move.
+
+This does not yet show that R7.1 fails to generate all aliases. Direct adjacency is the wrong statistic.
+
+Orient R7.1 from its larger staircase side toward the single-cell side. This strictly reduces cell count, so termination is automatic.
+
+The decisive audit is:
+
+[
+\boxed{
+\text{Does every exact mass class have one unique terminal sink?}
+}
+]
+
+Equivalently:
+
+1. build the directed R7.1 rewrite graph within each mass class;
+2. compute its weakly connected components;
+3. compute its sinks;
+4. determine whether every class is connected and has exactly one sink.
+
+There are three qualitatively different outcomes.
+
+### Unique sink in every mass class
+
+R7.1 is confluent on the tested connected-component domain. Exact aliases admit a canonical normal form, and modular circuit analysis should be performed only after reduction.
+
+### Connected classes with multiple sinks
+
+R7.1 generates the equivalence but is nonconfluent. A completion procedure or additional critical-pair rules are required.
+
+### Multiple rewrite components inside one mass class
+
+R7.1 does not generate all aliases. The local-refinement quotient is incomplete and should be demoted.
+
+This uses the existing (1.33)-million-component ledger; it requires no new interval enumeration.
+
+At the unrestricted Laurent-polynomial level, aliases are not mysterious: evaluation at
+
+[
+(X,Y)=\left(2,\frac32\right)
+]
+
+has kernel generated by the elementary relations (X-2) and (2Y-3). The difficulty is preserving:
+
+* (0/1) coefficients;
+* connected support;
+* legal skew geometry;
+* and orientation by a terminating positive rewrite.
+
+That constrained confluence problem is the only worthwhile continuation of the alias program.
+
+---
+
+# IX. Rooted-word collision theory has a new zero-specific lever
+
+Legal-root collision moments are target-blind. Direction 11 correctly required an additional zero-specific input before using them. 
+
+The rooted-word population supplies such an input.
+
+Let
+
+[
+R_D(r)
+:=
+#\left{
+w\in{0,1}^n:
+|w|_1=u,\quad
+\rho(w)\equiv r\pmod D
+\right}.
+]
+
+A zero necklace contributes all (n) of its rotations to residue zero. Hence
+
+[
+\boxed{
+R_D(0)
+======
+
+n,\operatorname{Hit}_{u,z}(D).
+}
+\tag{31}
+]
+
+Therefore
+
+[
+\boxed{
+R_D(0)\in n\mathbb Z_{\ge0}.
+}
+\tag{32}
+]
+
+This creates two possible exclusion criteria:
+
+[
+\boxed{
+R_D(0)<n
+\Longrightarrow
+R_D(0)=0,
+}
+\tag{33}
+]
+
+and the stronger target-blind criterion
+
+[
+\boxed{
+\max_{r\bmod D}R_D(r)<n
+\Longrightarrow
+\operatorname{Hit}_{u,z}(D)=0.
+}
+\tag{34}
+]
+
+The exact affine transfer formula gives
+
+[
+R_D(r)
+======
+
+[y^u](P_0+yP_1)^n_{0,r}.
+]
+
+Thus a row-uniform maximum-entry theorem for this coefficient matrix would prove exclusion without identifying zero analytically.
+
+A global second moment is likely too crude: many isolated collision pairs can coexist while every fiber remains much smaller than (n). The relevant object is maximum multiplicity or a high-moment/inverse theorem on the rooted affine walk.
+
+This is the one collision route that should remain active.
+
+---
+
+# X. Revised hard-edge statement
+
+The new results support the following mechanism-specific theorem program.
+
+> **Fixed-modulus nontraction principle.**
+> Any approach based only on a bounded modulus (Q), bounded collections of prime powers, lattice convexity, meet/join closure, translated local block signatures, or bounded refinement-normal-form circuits cannot exclude large coprime rows.
+>
+> For fixed (Q):
+>
+> * the target is eventually hit with density (1/Q);
+> * canonical cubes force large target sublattices;
+> * order and chain convexity fail;
+> * meet/join closure and meet/join failure both occur;
+> * disconnected neutral upper filters occur;
+> * translated neutral motifs transport universally across rows.
+
+The surviving full-modulus problem is:
+
+[
+\boxed{
+\begin{gathered}
+Q\text{ grows to }D,\
+N_{u,z}/D=2^{-c_*n+o(n)},\
+\text{generic cube mobility disappears},\
+\text{every neutral move has row-scale shape capacity},\
+\text{and a hypothetical hit may be an isolated order-Apéry atom}.
+\end{gathered}}
+]
+
+That is a substantially stronger and more exact notion of row-based intractability than “the endpoint looks random.”
+
+---
+
+# XI. Recommended Direction-12 program
+
+| Priority | Object                                 | Exact goal                                                                                                                                           |
+| -------- | -------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **P0**   | Fixed-(Q) affine return theorem        | Formalize (21)–(25), including the necklace-root audit and complex Perron–Frobenius coefficient estimate.                                            |
+| **P0**   | Growing-modulus transfer gap           | Quantify the dependence of the affine transfer estimate on (Q); determine the largest (Q=Q(n)) for which (1/Q) target density remains provable.      |
+| **P0**   | Shape-capacity theorem                 | Promote (8)–(14); use it to close every bounded/sublogarithmic non-alias circuit and quantify the minimum size of connected full-(D) neutral blocks. |
+| **P0**   | Rooted maximum multiplicity            | Seek (\max_rR_D(r)<n), or a pointwise coefficient bound strong enough to imply it.                                                                   |
+| **P1**   | Principal MCC branch                   | Analyze the exact factorization (27) and valuation/prefix constraints (29)–(30).                                                                     |
+| **P1**   | Refinement confluence                  | Run the existing-data rewrite-graph sink audit; retain the normal-form program only if R7.1 generates and canonically reduces the mass classes.      |
+| **P1**   | Modulus occupancy profile              | Replace CRT Helly cardinality by (\operatorname{Hit}(M)) versus (N/M) across divisors (M\mid D).                                                     |
+| **Stop** | Meet/join sampling                     | Equation (3) settles the one-sided question; cube shattering settles global closure failure at small (Q).                                            |
+| **Stop** | Combined shape/residue signatures      | Equation (6) makes the residue signature a deterministic function of translated shape.                                                               |
+| **Stop** | Broad bounded-support circuit searches | Equation (12) shows that non-alias full-(D) circuits require row-scale capacity.                                                                     |
+| **Stop** | CRT-Helly cardinality as primary       | It cannot address prime-(D) rows and is equivalent to the divisor-hit profile.                                                                       |
+
+The active Direction-11 debts were framed as collision formalism, stratified laws, noncompression, modular near-kernels, fresh cofactors, and eventual target re-entry.  The new results resolve or demote most of the local versions. The successor epoch should be organized around:
+
+[
+\boxed{
+\text{Modulus-Scale Target Fibers, Affine Return, and Macroscopic Neutrality}.
+}
+]
+
+The most important immediate theory result is the fixed-(Q) affine equidistribution theorem. The most important hard open path is its failure of uniformity as (Q) grows toward (D). The most important geometric restriction is that every non-alias full-(D) neutral circuit or filter must have row-scale shape capacity.

@@ -1,0 +1,674 @@
+# Coprime row exclusion: present position
+
+The general positive coprime problem remains unresolved at one sharply identified point:
+
+[
+\operatorname{Obs}^{-1}_{\mathrm{mask}}(0)
+\cap
+{\text{nonzero primitive legal profiles}}
+=\varnothing.
+]
+
+The bridge, semimodule, flat-core, mask-chain, residual-tower, and actual-word formulations now describe the same zero fiber exactly; none supplies an additional independent obstruction.  The packet is therefore substantially beyond a collection of unrelated necessary conditions, but it has not yet produced the coercive theorem that would exclude the zero fiber. 
+
+The (z=u-1) result is a genuine infinite-family row exclusion, and the near-critical lift gives strong control of the next record row. Neither currently extends to arbitrary coprime rows. Their larger contribution is diagnostic:
+
+* (z=u-1) shows that a bounded integral lift can work when legality produces a rigid one-dimensional/tree structure.
+* Near-critical rows show why that lift mechanism fails in the cycle-facing regime: replacing (2^n) by (3^u) is almost Archimedean-neutral, so natural positive lifts retain a full cycle state as quotient.
+* The general problem is therefore not missing another representation. It is missing a theorem coupling Catalan legality to one distinguished arithmetic residue.
+
+## Is the Catalan interface the best open interface?
+
+**Yes as the carrier of legality; no as a global averaging or enumeration program.**
+
+The rational-Catalan model gives the complete finite legal language as a distributive lattice of order ideals, equivalently normalized (\langle u,z\rangle)-semimodules, with exact size
+
+[
+|\operatorname{Legal}(u,z)|
+=\frac1{u+z}\binom{u+z}{u}.
+]
+
+This is the strongest exact description of what distinguishes genuine Collatz profiles from unrestricted polynomial or modular kernel elements.  Any fixed-row proof must use this geometry, or information equivalent to it, at the point where legality matters.
+
+But the broad Catalan-language strategies have reached clear barriers:
+
+* the language occupies an exponentially tiny fraction of (\mathbb Z/D\mathbb Z), so uniform mixing is false rather than merely unproved;
+* aggregate Fourier energy is necessarily large;
+* canonical Boolean cubes have exponential overlap;
+* bounded-seam inverse classifications and one-event-per-level charging are insufficient;
+* all reconstructed local towers, windows, and parent systems return to the same cyclic obstruction.  
+
+Accordingly, the best Catalan interface is not
+
+[
+\text{“understand the average legal profile.”}
+]
+
+It is
+
+[
+\boxed{
+\text{exclude the worst inclusion-minimal legal zero,}
+}
+]
+
+that is, exclude a primitive **order-Apéry atom**: a full-zero ideal containing no proper neutral upper filter. The weighted-ideal theory already proves that exact neutral containment gives genuine rung descent, but exposure gives only a first crossing of mass (D+e), not the required divisibility (e=0).  
+
+That atom is the correct adversarial survivor.
+
+---
+
+# 1. A row-general rung floor
+
+There is a useful strengthening of the ground-rung estimate that applies to **every decoded full-zero rung**.
+
+Write
+
+[
+\Lambda:=\frac{2^n}{3^u}=2^{\varepsilon},
+\qquad
+\Delta:=\Lambda-1=\frac D{3^u}.
+]
+
+For a legal profile (L), the weighted ideal mass satisfies the cellwise identity
+
+[
+4S_+(I(L))
+==========
+
+# \rho_{\mathrm{mech}}-\rho(w(L))
+
+\sum_{t=0}^{u-1}
+2^{t+U_t}3^{u-1-t}
+\bigl(1-2^{-L_t}\bigr).
+\tag{1}
+]
+
+If (L_t>0), then
+
+[
+1-2^{-L_t}\ge\frac12.
+]
+
+Also
+
+[
+t+U_t
+=====
+
+\left\lfloor\frac{tn}{u}\right\rfloor
+
+>
+
+t\log_2 3-1,
+]
+
+and hence
+
+[
+2^{t+U_t}>\frac{3^t}{2}.
+]
+
+Therefore every occupied phase contributes strictly more than
+
+[
+\frac14\cdot\frac{3^t}{2}
+\cdot3^{u-1-t}\cdot\frac12
+==========================
+
+\frac{3^u}{48}
+]
+
+to (S_+(I(L))). Thus
+
+[
+\boxed{
+S_+(I(L))
+
+>
+
+\frac{\sigma(L)}{48},3^u,
+}
+\tag{2}
+]
+
+where
+
+[
+\sigma(L)=|{t:L_t>0}|.
+]
+
+Now suppose (L) lies on decoded rung (j). Then
+
+[
+S_+(I(L))=G_0+jD<(j+1)D
+=(j+1)3^u\Delta.
+]
+
+Combining this with (2) gives
+
+[
+\boxed{
+(j+1)\Delta>\frac{\sigma(L)}{48}.
+}
+\tag{3}
+]
+
+Hence every hypothetical coprime positive cycle satisfies
+
+[
+\boxed{
+j\ge
+\left\lfloor
+\frac{1867}{48(2^\varepsilon-1)}
+\right\rfloor,
+}
+\tag{4}
+]
+
+using the proved support floor (\sigma(L)\ge1867). 
+
+## Consequences
+
+First, on every closest positive row,
+
+[
+n=\lceil u\log_2 3\rceil,
+\qquad
+0<\varepsilon<1,
+]
+
+so (2^\varepsilon-1<1), and therefore
+
+[
+j\ge38.
+]
+
+But the only no-wrap cycle-facing atoms permitted by the established OAC reduction lie on rungs (0) or (1). Consequently:
+
+[
+\boxed{
+\text{Every hypothetical cycle on a closest positive row is exposed.}
+}
+\tag{5}
+]
+
+The no-wrap/ER branch disappears completely on this entire row family. Only the exposed/MCC branch survives.
+
+More generally, rungs (0) and (1) are impossible whenever
+
+[
+2^\varepsilon-1\le\frac{1867}{96},
+]
+
+or equivalently
+
+[
+\varepsilon\le4.3538819567\ldots.
+]
+
+For the displayed record row,
+
+[
+2^\varepsilon-1
+===============
+
+8.9865487086\times10^{-13},
+]
+
+so (4) gives
+
+[
+\boxed{
+j\ge43{,}282{,}281{,}768{,}545.
+}
+\tag{6}
+]
+
+This is not merely another least-state bound. It identifies the general Catalan survivor on a closest row:
+
+[
+\boxed{
+\text{an exposed, astronomically high-rung order-Apéry atom.}
+}
+]
+
+---
+
+# 2. MCC has an exact ballot-pair formulation
+
+The neutral-filter problem can be recast without weighted Ferrers terminology.
+
+Let (I_j) be a decoded full-zero ideal on rung (j), with corresponding bridge (L_j) and canonical root
+
+[
+x_j=X_\star-4j.
+]
+
+Suppose a proper neutral upper filter of mass (mD), (1\le m\le j), can be deleted. The child lies on rung (j-m), and its root is
+
+[
+x_{j-m}=x_j+4m.
+\tag{7}
+]
+
+Since
+
+[
+I(L)={(t,h):1\le h\le L_t},
+]
+
+legal containment is simply
+
+[
+I_{j-m}\subsetneq I_j
+\iff
+L_{j-m}\le L_j
+\quad\text{coordinatewise}.
+\tag{8}
+]
+
+If (p_t(L)) is the physical position of the (t)-th one-bit, then
+
+[
+p_t(L)=t+U_t-L_t.
+]
+
+Therefore
+
+[
+L_{j-m}\le L_j
+\iff
+p_t(L_{j-m})\ge p_t(L_j)
+\quad(0\le t<u).
+\tag{9}
+]
+
+For two binary words with the same number of ones, this is equivalent to prefix-ballot dominance:
+
+[
+\boxed{
+K_{w_{j-m}}(N)\le K_{w_j}(N)
+\quad\text{for every physical prefix }N,
+}
+\tag{10}
+]
+
+where (K_w(N)) counts the one-bits before (N).
+
+Thus MCC is exactly the following assertion:
+
+[
+\boxed{
+\begin{gathered}
+\text{Every decoded cycle root }x_j
+\text{ has a larger same-row cycle root}\
+x_j+4m
+\text{ whose parity word is everywhere delayed, in ballot order.}
+\end{gathered}}
+\tag{11}
+]
+
+This is the family-forcing theorem one would ideally want. It says that one cycle cannot occur in isolation: it must force a comparable cycle on a lower rung, and iteration terminates.
+
+## Exact first-divergence signature
+
+The parity itinerary of an integer through (B) steps is determined by its residue modulo (2^B). Hence two roots differing by (4m) have a common parity prefix of exact length
+
+[
+\boxed{
+2+v_2(m),
+}
+\tag{12}
+]
+
+provided their length-(n) words are distinct.
+
+At the first differing bit, ballot dominance requires
+
+[
+w_j=1,
+\qquad
+w_{j-m}=0.
+\tag{13}
+]
+
+So a neutral descent pair has a rigid local signature:
+
+[
+\boxed{
+\begin{aligned}
+x_{j-m}-x_j&=4m,\
+\operatorname{lcp}(w_j,w_{j-m})
+&=2+v_2(m),\
+w_{j-m}&\preceq_{\mathrm{ballot}}w_j.
+\end{aligned}}
+\tag{14}
+]
+
+This is a useful synthesis of the Catalan/OAC and coefficient-ballot/AOP languages.
+
+It also reveals the difficulty. The map
+
+[
+x\longmapsto \text{length-}n\text{ parity word of }x
+]
+
+is continuous (2)-adically but violently discontinuous in ordinary order. Increasing the root by (4m) fixes only the first (2+v_2(m)) parity bits; after that, the two profiles can separate essentially without monotone control. The desired containment is therefore not an ordinary monotonicity property of Collatz trajectories.
+
+---
+
+# 3. The first-crossing defect is modularly scrambled
+
+Suppose an exposed cycle ideal has an inclusion-minimal first-crossing filter of normalized mass
+
+[
+mD+e,
+\qquad
+0<e<D.
+]
+
+The exact carry-overshoot identity gives the formal child word (M) and shifted root (x^\dagger=x+4m) with
+
+[
+\rho(w(M))=Dx^\dagger+4e.
+\tag{15}
+]
+
+The full-return least displacement residue of (w(M)) is
+
+[
+\operatorname{Lift}_u(w(M))
+===========================
+
+\left[3^{-u}\rho(w(M))\right]_D.
+]
+
+Because (3^u\equiv2^n\pmod D), equation (15) gives
+
+[
+\boxed{
+\operatorname{Lift}_u(w(M))
+===========================
+
+# \left[4e,3^{-u}\right]_D
+
+\left[4e,2^{-n}\right]_D.
+}
+\tag{16}
+]
+
+Multiplication by (4\cdot2^{-n}) is a unit permutation of
+(\mathbb Z/D\mathbb Z). Therefore:
+
+[
+\boxed{
+e\text{ small in }[0,D)
+\quad\not\Longrightarrow\quad
+\operatorname{Lift}_u(w(M))\text{ small}.
+}
+\tag{17}
+]
+
+This is the precise obstruction to converting the OAC first-crossing estimate into actual-orbit coercivity.
+
+For a nonprincipal crossing with (b\ge2) bottom generators, the established estimate
+
+[
+0<e<\frac{D}{b-1},
+\qquad
+8\nmid e
+]
+
+is a strong Archimedean statement.  But modulo (D), its image under (16) can lie anywhere. A worst-case survivor selects a legal first-crossing defect whose unit image lands in whatever displacement region remains compatible with the formal child.
+
+This explains why three attractive statements do not currently compose:
+
+[
+\begin{aligned}
+&\text{exposure produces a near-neutral filter},\
+&\text{near-neutrality produces a small positive drift},\
+&\text{actual-orbit packing excludes many displacements}.
+\end{aligned}
+]
+
+The middle conversion is not size-preserving. It is a modular permutation.
+
+---
+
+# 4. The exact adversarial survivor
+
+On a closest positive row, any hypothetical cycle can be chosen inclusion-minimal in rung and least period. The resulting profile must satisfy all of the following.
+
+### Geometric structure
+
+It is an exposed high-rung order-Apéry atom:
+
+[
+j\ge
+\left\lfloor
+\frac{1867}{48(2^\varepsilon-1)}
+\right\rfloor,
+]
+
+and contains no proper upper filter of mass (mD), (1\le m\le j).
+
+### Complexity
+
+It must simultaneously obey
+
+[
+\delta(L)\ge41,
+\qquad
+\sigma(L)\ge1867,
+\qquad
+b_{\min}(I(L))\ge934,
+]
+
+and the row-uniform plateau and sparse–dense repayment lower bounds. These establish substantial structural complexity, but at cycle scale they leave an enormous legal class. 
+
+### First-crossing behavior
+
+Every inclusion-minimal crossing has positive defect. If it has many bottom generators, the defect is a small fraction of (D); if it is principal or low-corner, it avoids that strong fractional estimate.
+
+### Rung isolation
+
+There is no (m\le j) such that the root (x+4m) decodes to another full-zero bridge lying coordinatewise below (L). Equivalently, the cycle is minimal in the ballot partial order.
+
+### Arithmetic adversariality
+
+Every small first-crossing defect is sent by
+
+[
+e\longmapsto[4e2^{-n}]_D
+]
+
+to a noncoercive displacement residue.
+
+This is a considerably sharper survivor class than “an arbitrary Catalan profile.” It is also a plausible survivor: none of the established mechanisms forces such an atom to generate another zero.
+
+---
+
+# 5. The actual intractability edge
+
+The current boundary has four layers.
+
+## 5.1 Representation is saturated
+
+The mask chain already determines every canonical residual, carry, parent, suffix, and local-adic solution. Every transfer-invariant additive observable factors through the same cyclic class. More coordinates do not create more obstruction. 
+
+## 5.2 Counting is in the wrong regime
+
+Along critical rows,
+
+[
+\frac{|\operatorname{Legal}(u,z)|}{D}
+=====================================
+
+2^{-0.050044\ldots,n+o(n)}.
+]
+
+The legal language is exponentially sparser than the residue group. This makes zero avoidance plausible, but it prevents ordinary equidistribution from proving it. The problem is closer to proving injectivity or distinguished-target avoidance for a thin deterministic code than to showing random mixing.
+
+## 5.3 Descent requires another exact zero
+
+A neutral-filter proof does not merely simplify one cycle. It forces a second cycle on the same row, ballot-comparable to the first. There is currently no structural reason that one isolated zero must generate another. A unique hypothetical cycle would automatically be an atom.
+
+This is the main vulnerability of the MCC route.
+
+## 5.4 Compression transfers complexity into a (2)-adic decoder
+
+The Catalan language has exponential cardinality, but decoded rungs parameterize candidate cycles by an integer root (x). Each candidate numerator (Dx) determines at most one rooted word through successive (2)-adic valuation decoding. Thus the combinatorial language can be compressed dramatically.
+
+But the resulting decoder is essentially the Collatz parity map itself. Small changes in (x) preserve only a short binary prefix and can change the remaining (10^{11})-scale itinerary arbitrarily. The difficulty has not disappeared; it has moved from Catalan enumeration into (2)-adic discontinuity.
+
+That is the present analytic intractability edge.
+
+---
+
+# 6. Which interface now looks strongest?
+
+## Primary: high-rung atom exclusion
+
+For closest rows, the cleanest Catalan theorem target is now:
+
+[
+\boxed{
+\begin{gathered}
+\text{No primitive decoded full-zero bridge on rung}\
+j\ge
+\left\lfloor
+\frac{1867}{48(2^\varepsilon-1)}
+\right\rfloor
+\text{ is minimal in the ballot/ideal order.}
+\end{gathered}}
+\tag{18}
+]
+
+Equivalently, prove that every such root (x) has some (m\ge1) for which
+
+[
+x+4m
+]
+
+is another same-row cycle and its word is coefficient-ballot delayed.
+
+This is the strongest family-forcing formulation now visible. It removes the no-wrap branch and identifies exactly what MCC must prove.
+
+Its weakness is also clear: it asks one zero to force another. Adversarially, an isolated atom is entirely compatible with everything currently known.
+
+## Parallel: direct legal-kernel avoidance
+
+The flat-core statement
+
+[
+C_L(\gamma^{-1})\ne0
+]
+
+for every primitive legal (L) remains the most direct interface. It does not require another zero. But the resultant work shows that forgetting root labels introduces split-root contamination, while retaining the distinguished root exactly collapses back to the original endpoint. The natural norm also grows too quickly on large legal ideals.
+
+This route needs a genuinely new legal-semimodule inequality, not another resultant variant.
+
+## Parallel: target-specific actual-orbit anti-concentration
+
+The reduced AOP program leaves only profile-independent residue-gap or full-delay-cone anti-concentration as meaningful re-entry points. Natural density, optimizer profiles, scalar delay, and sublinear windows do not control the maximum gap of the actual residue union. 
+
+This route uses genuinely non-Catalan information—ordered positive states—and remains important. But its surviving theorem is of comparable strength to direct zero avoidance.
+
+## Highest-upside alternative: cross-row forcing
+
+A theorem that a zero on one closest row forces a related zero, near-zero, or forbidden object on a smaller row would bypass the fixed-row atom. No current modulus nesting, semimodule projection, or continued-fraction relation provides this. It remains the most attractive conceptual escape from the fixed-row intractability edge, but presently the least developed.
+
+---
+
+# 7. Most informative adversarial probes
+
+The next computations should test mechanisms rather than extend undirected profile censuses.
+
+### 1. Ballot-pair falsification
+
+On manageable exact or synthetic domains, search directly for pairs
+
+[
+x,\quad x+4m
+]
+
+whose decoded words have the same row data and satisfy ballot dominance. Record whether full-zero or modular-pseudozero profiles tend to be atoms.
+
+The purpose is to test the core MCC premise:
+
+[
+\text{Does arithmetic zero create comparability, or are zeros generically isolated?}
+]
+
+A supply of exposed modular atoms would strongly argue that Catalan geometry alone cannot prove MCC.
+
+### 2. First-crossing defect versus lift
+
+For exact first-crossing cores, compute jointly
+
+[
+e,
+\qquad
+b,
+\qquad
+\ell(e):=[4e2^{-n}]_D.
+]
+
+Optimize adversarially for
+
+[
+e/D\ \text{small},
+\qquad
+\ell(e)/D\ \text{small}.
+]
+
+Finding structured families with both small would close the proposed “small crossing plus actual-orbit budget” route. A deterministic lower bound on (\ell(e)) over legal first crossings would be genuinely new.
+
+### 3. Rung-decoder rather than profile search
+
+For cycle-facing closest rows, parameterize by candidate roots or rungs and decode the word from (Dx), imposing legality, rank, support, and low-height constraints incrementally. The recent 76-bit decoder is an instance of this philosophy.
+
+The goal should be a prefix impossibility theorem or a compact automaton certificate, not sampling millions of Catalan profiles.
+
+### 4. Whole-language work only with a new signed mechanism
+
+A determinant, resolution, or representation remains worth pursuing only if it introduces signed cancellation tied to the identity coefficient. Another unsigned order-ideal factorization, aggregate Fourier estimate, or pairwise resultant will reproduce already identified barriers.
+
+---
+
+# Overall assessment
+
+We now understand the fixed-row problem much more sharply than “there are many difficult constraints.”
+
+The canonical picture is:
+
+[
+\boxed{
+\begin{gathered}
+\text{one thin rational-Catalan legal language}\
+\downarrow\
+\text{one cyclic arithmetic endpoint}\
+\downarrow\
+\text{possible exposed high-rung minimal zero atom}.
+\end{gathered}}
+]
+
+On closest rows, the no-wrap branch can be removed entirely by the new all-rung support estimate. The surviving object is an exposed atom at a very high rung. Neutral-filter descent is exactly a theorem forcing a second, larger-root, ballot-delayed cycle on the same row. First-crossing proximity to (D) does not itself help because its defect is scrambled by a unit when translated into actual-orbit displacement.
+
+So the Catalan interface remains the best **fixed-row legality interface**, but the most promising formulation is now narrower:
+
+[
+\boxed{
+\text{high-rung Catalan atom exclusion under the (2)-adic rung decoder}.
+}
+]
+
+That is also the intractability edge. A proof must obtain either:
+
+1. a previously unseen monotonicity or comparability theorem for decoded rungs;
+2. a direct semimodule inequality excluding minimal kernel atoms;
+3. target-specific modular anti-concentration for the ordered orbit language; or
+4. a cross-row invariant that avoids the atom altogether.
+
+The first is the most concrete next theory target; the fourth would be the most transformative.

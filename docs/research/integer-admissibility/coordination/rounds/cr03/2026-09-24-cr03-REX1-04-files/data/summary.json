@@ -1,0 +1,314 @@
+{
+  "initial_resource_limits": [
+    "wide",
+    "narrow"
+  ],
+  "mathematical_discrepancies": 0,
+  "scope": "Independent selected verification, not replay of author programs or formal verification.",
+  "source_sha256": "d6bdd4de59bb698a7eeab2efce247f19c0b954ce1798aa03892660f901695208",
+  "stages": {
+    "identities": {
+      "checks": 165,
+      "result": {
+        "WF_widths": [
+          "255/256",
+          "87/128"
+        ],
+        "finite_paths": [
+          {
+            "CRT": 478063,
+            "Q": 884736,
+            "entrance": 19311,
+            "name": "CFOX1",
+            "rhoP": 355627,
+            "rhoV": 7,
+            "states": 20,
+            "threshold": "272/13"
+          },
+          {
+            "CRT": 3100447,
+            "Q": 21233664,
+            "entrance": 216863,
+            "name": "TIGR1",
+            "rhoP": 3325043,
+            "rhoV": 23,
+            "states": 24,
+            "threshold": "2742/139"
+          },
+          {
+            "CRT": 35134371967,
+            "Q": 347892350976,
+            "entrance": 774633599,
+            "name": "RABT1",
+            "rhoP": 196700871371,
+            "rhoV": 31,
+            "states": 39,
+            "threshold": "837474/7153"
+          }
+        ],
+        "integer_row_witnesses": 0,
+        "rational_mixtures": 18,
+        "rows": 3
+      },
+      "seconds": 1.1933376540000609,
+      "status": "passed"
+    },
+    "moments": {
+      "checks": 540,
+      "result": {
+        "feasible_cases_constructed": 180,
+        "first_moment_matched_cases": 304,
+        "row_configurations": 25
+      },
+      "seconds": 0.03470523900000444,
+      "status": "passed"
+    },
+    "narrow": {
+      "checks": 104,
+      "result": {
+        "anchors": [
+          [
+            0,
+            355125545839
+          ],
+          [
+            1,
+            532688318759
+          ],
+          [
+            2,
+            799032478139
+          ],
+          [
+            8,
+            568842457583
+          ],
+          [
+            9,
+            853263686375
+          ],
+          [
+            190536,
+            473500727785
+          ]
+        ],
+        "direct_fit": true,
+        "ell0": 41,
+        "endpoints": [
+          1198548717209,
+          1279895529563
+        ],
+        "histogram": [
+          [
+            0,
+            8
+          ],
+          [
+            1,
+            190529
+          ]
+        ],
+        "n": 301994,
+        "original_rises": [
+          1,
+          8
+        ],
+        "sufficient_gate": false,
+        "tau": {
+          "denominator_bits": 301972,
+          "numerator_bits": 301970,
+          "sha256": "e23919f676d5290511207d72cf3ebc4b5c105270a055e1435306559543a4a3cf"
+        },
+        "u": 190537
+      },
+      "seconds": 21.074720624999998,
+      "status": "passed"
+    },
+    "small": {
+      "checks": 7173,
+      "result": {
+        "endpoint_assignments": 3878,
+        "narrow_records": 1065,
+        "positive_rise_records": 1493,
+        "profiles": 1511
+      },
+      "seconds": 0.04404084600002989,
+      "status": "passed"
+    },
+    "spacer": {
+      "checks": 76,
+      "result": {
+        "full_downset_enumeration": false,
+        "profile_controls": 9,
+        "rows": [
+          {
+            "cube_exponent": 16,
+            "ell": 10,
+            "n": 65,
+            "q": 30,
+            "tail_index": 0,
+            "u": 41,
+            "windows": [
+              false,
+              false
+            ]
+          },
+          {
+            "cube_exponent": 169,
+            "ell": 14,
+            "n": 485,
+            "q": 291,
+            "tail_index": 0,
+            "u": 306,
+            "windows": [
+              false,
+              false
+            ]
+          },
+          {
+            "cube_exponent": 9111,
+            "ell": 22,
+            "n": 24727,
+            "q": 15578,
+            "tail_index": 0,
+            "u": 15601,
+            "windows": [
+              false,
+              false
+            ]
+          }
+        ]
+      },
+      "seconds": 0.08402835399999731,
+      "status": "passed"
+    },
+    "wide": {
+      "checks": 62517,
+      "result": {
+        "anchors": [
+          [
+            0,
+            57888895
+          ],
+          [
+            1,
+            86833343
+          ],
+          [
+            2,
+            130250015
+          ],
+          [
+            3,
+            195375023
+          ],
+          [
+            4,
+            293062535
+          ],
+          [
+            5,
+            439593803
+          ],
+          [
+            6,
+            659390705
+          ],
+          [
+            7802,
+            212697263
+          ],
+          [
+            7803,
+            319045895
+          ],
+          [
+            7804,
+            478568843
+          ],
+          [
+            15600,
+            77185193
+          ]
+        ],
+        "ell0": 29,
+        "endpoints": [
+          195375023,
+          439593803,
+          989086058,
+          478568843,
+          717853265
+        ],
+        "first_failure": {
+          "height8": -1,
+          "valuation": 5,
+          "x7": 494543029
+        },
+        "global_ell": 33,
+        "histogram": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3813
+          ],
+          [
+            2,
+            7983
+          ],
+          [
+            3,
+            3802
+          ]
+        ],
+        "n": 24727,
+        "original_rises": [
+          1,
+          3,
+          5,
+          7802,
+          7803
+        ],
+        "parameters": [
+          {
+            "denominator_bits": 16706,
+            "numerator_bits": 16706,
+            "sha256": "a72feb0c5b173f555c198df35f47a146be76fc73f27dca0f39545eee8f7834a9"
+          },
+          {
+            "denominator_bits": 17281,
+            "numerator_bits": 17280,
+            "sha256": "b9c7f202dd3f89ddc6fe169df33190305aa1b395f6103432458de3046b8bb6c7"
+          }
+        ],
+        "tau": [
+          {
+            "denominator_bits": 33986,
+            "numerator_bits": 33983,
+            "sha256": "02ee0e97d4ad29abb6d9ba708d9844389ef9d3bf0a784d4479d402092441f854"
+          },
+          {
+            "denominator_bits": 33986,
+            "numerator_bits": 33985,
+            "sha256": "4cf55b057e6e87d68d0749aa9dc5f4e51e1dfae35f89775a243ee53e814a3a55"
+          },
+          {
+            "denominator_bits": 33986,
+            "numerator_bits": 33982,
+            "sha256": "93e46d136ee6d8d81e644de5cd9fcad2ec26ac43320f7e24e98b0ab3c69dbff6"
+          },
+          {
+            "denominator_bits": 33986,
+            "numerator_bits": 33985,
+            "sha256": "e0a7bb921349b29e35ed50727b244ac45bef79706063faf492e146a1283a9255"
+          }
+        ],
+        "u": 15601
+      },
+      "seconds": 1.1237753689999863,
+      "status": "passed"
+    }
+  }
+}

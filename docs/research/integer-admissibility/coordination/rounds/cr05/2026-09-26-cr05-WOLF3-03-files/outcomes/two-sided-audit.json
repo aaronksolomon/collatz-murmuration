@@ -1,0 +1,203 @@
+{
+  "boundary_controls": [
+    {
+      "forward_only": 1,
+      "k": 1,
+      "q": 4,
+      "two_sided": 2,
+      "u": 16
+    },
+    {
+      "forward_only": 1,
+      "k": 2,
+      "q": 8,
+      "two_sided": 3,
+      "u": 20
+    },
+    {
+      "forward_only": 1,
+      "k": 3,
+      "q": 12,
+      "two_sided": 4,
+      "u": 24
+    },
+    {
+      "forward_only": 1,
+      "k": 4,
+      "q": 16,
+      "two_sided": 5,
+      "u": 28
+    },
+    {
+      "forward_only": 1,
+      "k": 5,
+      "q": 20,
+      "two_sided": 6,
+      "u": 32
+    },
+    {
+      "forward_only": 1,
+      "k": 6,
+      "q": 24,
+      "two_sided": 7,
+      "u": 36
+    },
+    {
+      "forward_only": 1,
+      "k": 7,
+      "q": 28,
+      "two_sided": 8,
+      "u": 40
+    },
+    {
+      "forward_only": 1,
+      "k": 8,
+      "q": 32,
+      "two_sided": 9,
+      "u": 44
+    },
+    {
+      "forward_only": 1,
+      "k": 9,
+      "q": 36,
+      "two_sided": 10,
+      "u": 48
+    },
+    {
+      "forward_only": 1,
+      "k": 10,
+      "q": 40,
+      "two_sided": 11,
+      "u": 52
+    },
+    {
+      "forward_only": 1,
+      "k": 11,
+      "q": 44,
+      "two_sided": 12,
+      "u": 56
+    },
+    {
+      "forward_only": 1,
+      "k": 12,
+      "q": 48,
+      "two_sided": 13,
+      "u": 60
+    },
+    {
+      "forward_only": 1,
+      "k": 13,
+      "q": 52,
+      "two_sided": 14,
+      "u": 64
+    },
+    {
+      "forward_only": 1,
+      "k": 14,
+      "q": 56,
+      "two_sided": 15,
+      "u": 68
+    },
+    {
+      "forward_only": 1,
+      "k": 15,
+      "q": 60,
+      "two_sided": 16,
+      "u": 72
+    },
+    {
+      "forward_only": 1,
+      "k": 16,
+      "q": 64,
+      "two_sided": 17,
+      "u": 76
+    },
+    {
+      "forward_only": 1,
+      "k": 17,
+      "q": 68,
+      "two_sided": 18,
+      "u": 80
+    },
+    {
+      "forward_only": 1,
+      "k": 18,
+      "q": 72,
+      "two_sided": 19,
+      "u": 84
+    },
+    {
+      "forward_only": 1,
+      "k": 19,
+      "q": 76,
+      "two_sided": 20,
+      "u": 88
+    },
+    {
+      "forward_only": 1,
+      "k": 20,
+      "q": 80,
+      "two_sided": 21,
+      "u": 92
+    }
+  ],
+  "code_sha256": "ac40b9f4aaab1f5fa2c2a569a5751ea8a3c426cdfdd985859b0a63a45a86ef4a",
+  "counts": {
+    "arrangement_scale_cutoffs": 240162,
+    "boundary_controls": 20,
+    "center_pairs": 23208,
+    "central_splits": 7736,
+    "core_rows": 74,
+    "decorated_leaves": 12684,
+    "entrance_representatives": 4092,
+    "enumerated_mass_targets": 12,
+    "exponent_words": 1364,
+    "legal_slab_splits": 257374,
+    "mass_recurrence_targets": 44,
+    "mechanical_context_tests": 288,
+    "mechanical_seam_windows": 835,
+    "mechanical_windows": 5379,
+    "normalized_code_targets": 40,
+    "rapid_cover_incidences": 261750,
+    "selected_windows": 681775,
+    "spacing_base_objects": 10956,
+    "spectrum_identities": 205940,
+    "valuation_steps": 19116
+  },
+  "elapsed_seconds": 2.674524,
+  "error": null,
+  "predicates": 7286972,
+  "python": "3.13.5",
+  "scope": "bounded TS1--TS4 interfaces, not R1 admission or independent semantic review",
+  "sections": {
+    "arithmetic": {
+      "center_pairs": 23208,
+      "central_splits": 7736,
+      "entrance_representatives": 4092,
+      "exponent_words": 1364,
+      "valuation_steps": 19116
+    },
+    "arrangement": {
+      "arrangement_scale_cutoffs": 240162,
+      "boundary_controls": 20,
+      "rapid_cover_incidences": 261750,
+      "selected_windows": 681775,
+      "spacing_base_objects": 10956,
+      "spectrum_identities": 205940
+    },
+    "code_mass": {
+      "decorated_leaves": 12684,
+      "enumerated_mass_targets": 12,
+      "mass_recurrence_targets": 44,
+      "normalized_code_targets": 40
+    },
+    "mechanical_scale": {
+      "core_rows": 74,
+      "legal_slab_splits": 257374,
+      "mechanical_context_tests": 288,
+      "mechanical_seam_windows": 835,
+      "mechanical_windows": 5379
+    }
+  },
+  "status": "PASS"
+}

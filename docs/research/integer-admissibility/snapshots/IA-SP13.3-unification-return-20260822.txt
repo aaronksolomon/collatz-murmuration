@@ -1,0 +1,602 @@
+The packet supports a sharper unification than “many severe constraints.” The central object is a **near-resonant affine cocycle whose total monodromy must admit a positive integral splitting compatible with every cyclic cut**. The bridge, ideal, semimodule, flat-core, mass, residual, carry, and prefix–suffix constructions are different coordinate systems on parts of that single problem.
+
+I am treating the packet’s ([\mathrm P]/[\mathrm N]/[\mathrm O]) labels as its current internal theorem boundary; the document itself remains a comparative WIP rather than a release-audited statement. 
+
+## 1. The master object: integral splitting of affine monodromy
+
+For the two accelerated branches, introduce the homogeneous matrices
+
+[
+B_0=
+\begin{pmatrix}
+1&0\
+0&2
+\end{pmatrix},
+\qquad
+B_1=
+\begin{pmatrix}
+3&1\
+0&2
+\end{pmatrix}.
+]
+
+Multiplying them in the order corresponding to the itinerary (w) gives
+
+[
+M_w=
+\begin{pmatrix}
+3^u&\rho(w)\
+0&2^n
+\end{pmatrix},
+]
+
+which is just the matrix form of
+
+[
+T_w(x)=\frac{3^ux+\rho(w)}{2^n}.
+]
+
+The packet’s endpoint condition (D\mid \rho(w)), with (D=2^n-3^u), is therefore an **integral conjugacy or splitting condition**. If
+
+[
+U_x=
+\begin{pmatrix}
+1&x\
+0&1
+\end{pmatrix},
+]
+
+then
+
+[
+U_x^{-1}M_wU_x
+==============
+
+\begin{pmatrix}
+3^u&\rho(w)-xD\
+0&2^n
+\end{pmatrix}.
+]
+
+Consequently,
+
+[
+D\mid\rho(w)
+\quad\Longleftrightarrow\quad
+M_w
+\text{ is conjugate over integral translations to }
+\operatorname{diag}(3^u,2^n),
+]
+
+and the conjugating translation is exactly (x=\rho(w)/D). This reproduces, in elementary matrix language, the cyclic obstruction group (\mathbb Z/D\mathbb Z): for fixed diagonal entries, integral unipotent conjugation changes (\rho) by a multiple of (D). The endpoint formula and the packet’s common-zero-fiber theorem are therefore two forms of the same splitting class.  
+
+At the full orbit level, the stronger local identity is
+
+[
+U_{x_{t+1}}^{-1}B_{w_t}U_{x_t}
+==============================
+
+\begin{pmatrix}
+3^{w_t}&0\
+0&2
+\end{pmatrix}.
+]
+
+This holds precisely when (x_{t+1}=T_{w_t}(x_t)). Thus an actual integer cycle is not merely a split total monodromy. It is a **positive integral periodic gauge** (x_t) that diagonalizes the cocycle one branch at a time.
+
+This gives the most compressed expression of the problem:
+
+[
+\boxed{
+\text{positive cycle}
+=====================
+
+\text{legal factorization}
++
+\text{split affine extension class}
++
+\text{positive integral cyclic gauge}.
+}
+]
+
+The three terms are genuinely different:
+
+1. **Legal factorization:** the word lies in the rational-Catalan chamber represented by a legal bridge, ideal, or semimodule.
+2. **Arithmetic splitting:** the total extension class vanishes in (\mathbb Z/D\mathbb Z).
+3. **Positive cyclic realization:** the splitting translation propagates through all prefixes as positive integers with the prescribed parity.
+
+The packet has very strong control over the first two separately and substantial control over pairwise interactions involving the third. The unresolved problem is their simultaneous compatibility.
+
+## 2. The static version: a positive valuation on a Catalan lattice
+
+The legal domain is the finite distributive lattice
+
+[
+\mathcal L_{u,z}:=J(P_{u,z}),
+\qquad
+|\mathcal L_{u,z}|=\frac1n\binom nu.
+]
+
+The bridge, ideal, and normalized semimodule descriptions are bijective. 
+
+The positive mass (S_+) is an injective integer-valued valuation on this lattice, and
+
+[
+\rho_{\mathrm{mech}}-\rho(w(I))=4S_+(I).
+]
+
+Reduction modulo (D) folds this injectively embedded lattice onto the cyclic obstruction group.   
+
+The endpoint problem can therefore be pictured as follows:
+
+[
+J(P_{u,z})
+\xrightarrow[\text{injective}]{,S_+,}
+\mathbb Z_{>0}
+\longrightarrow
+\mathbb Z/D\mathbb Z.
+]
+
+The zero fiber consists of those lattice vertices whose positive height lands on one arithmetic comb,
+
+[
+S_+(I)=G_0+jD.
+]
+
+A comparison between two zero ideals is a lattice displacement whose mass is an exact multiple of (D). A neutral upper filter is a positive downward displacement of this kind. Exchange-component zero sums are the corresponding decomposition of a difference into connected lattice pieces. The rung formulation in the packet makes this arithmetic-comb geometry explicit. 
+
+This is a particularly clean unification:
+
+> **The static obstruction is the intersection of a monotone Catalan lattice valuation with a sparse arithmetic progression.**
+
+The flat-core, mask, residual, positive-mass, and endpoint forms are charts on that intersection problem. Their apparent multiplicity should not be counted as independent codimension.
+
+## 3. Why the wall becomes more severe and simultaneously harder
+
+There are two coupled large-row transitions, together with a third complexity escape.
+
+### 3.1 The entropy–capacity transition
+
+Define the capacity deficit
+
+[
+\Delta_{\mathrm{cap}}(u,z;M)
+:=
+\log_2 M-\log_2|\mathcal L_{u,z}|.
+]
+
+For fixed (M), this tends strongly negative: there are exponentially many legal objects per residue. This is the regime in which fixed-modulus saturation and equidistribution naturally occur.
+
+At the full determinant scale on near-critical rows,
+
+[
+D=2^{n-o(n)},
+\qquad
+|\mathcal L_{u,z}|
+==================
+
+2^{H_2(1/\lambda_3)n+o(n)},
+]
+
+and therefore
+
+[
+\Delta_{\mathrm{cap}}(u,z;D)
+============================
+
+\bigl(1-H_2(1/\lambda_3)\bigr)n+o(n)>0.
+]
+
+The average full-(D) fiber size is exponentially below one. The problem has crossed from a **dense-fiber mixing problem** to a **deterministic hole problem for a sparse code**. The packet’s entropy threshold states exactly how much pointwise saving would force zero avoidance. 
+
+This explains why fixed-modulus results are simultaneously strong and insufficient. Fixed (M) sees local fullness; (M=D) sees global sparsity. The constants in the fixed-(M) mixing theorem are not uniform as (M) grows, and ordinary one-step spectral contraction is absent even before fixed-weight and legal-language restrictions are imposed. 
+
+A single exceptional cycle would change essentially no aggregate statistic. Its presence is exponentially negligible among all legal objects. Therefore averages, entropy, support size, collision moments, or aggregate Fourier energy may look perfectly random-like whether that one exceptional object is present or absent.
+
+### 3.2 The near-parabolic transition
+
+On a cycle-facing row,
+
+[
+T_w(x)=2^{-\varepsilon_{n,u}}x+\frac{\rho(w)}{2^n},
+]
+
+and (2^{-\varepsilon_{n,u}}) is very close to (1). The monodromy is near parabolic: its two diagonal eigenvalues are close in relative scale.
+
+Moreover,
+
+[
+T_w(x)-x=\frac{\rho(w)-Dx}{2^n}.
+]
+
+A nonzero integral defect of size (1) produces an Archimedean drift of size (2^{-n}). At large (n), a false cycle can therefore be exponentially close to periodic in real dynamics while remaining arithmetically nonperiodic. The packet’s pseudo-orbit calculation records exactly this phenomenon for a deleted mass (mD+e): (e>0) yields a tiny drift but no descent or iteration theorem. 
+
+Thus continuous inequalities become less able to distinguish exact closure precisely where the orbit appears most constrained. The missing information is discrete, not Archimedean.
+
+### 3.3 Complexity escape
+
+The stack has progressively eliminated bounded complexity:
+
+* fixed-span and (o(u))-degree moving cores fail along fixed rays;
+* low generator rank is excluded in the decoded containment setting;
+* along strict-record families, any surviving containment rank must tend to infinity;
+* neutral support must be macroscopic at the full modulus.
+
+  
+
+This gives a precise replacement for the informal “inverse Occam” principle:
+
+> It is not that a conceptually simple closing theorem is impossible. It is that every simplification which keeps only bounded rank, bounded span, fixed modulus, bounded depth, or target-blind statistics is now known to discard essential information.
+
+A survivor must escape simultaneously to the hard corner
+
+[
+\boxed{
+\text{full determinant}
+\times
+\text{macroscopic support}
+\times
+\text{target anchoring}
+\times
+\text{cyclic legality}
+\times
+\text{correlated state genealogy}.
+}
+]
+
+The correct response is not to accumulate more coordinates. It is to find a global compression theorem that controls this entire high-complexity corner without projecting away one of those five features.
+
+## 4. A unified atlas of analytic tractability barriers
+
+The closed and insufficient routes can be organized by the information they discard.
+
+### Additive collapse
+
+Every fixed-row additive invariant vanishing on the transfer image factors through the one cyclic cokernel. There is no second independent linear fixed-row obstruction. 
+
+**Consequence:** a new fixed-row additive statistic can provide a useful coordinate or inequality, but not an independent obstruction class.
+
+### Reconstructive completeness without selectivity
+
+Canonical residuals represent every cokernel class; local dyadic–ternary lifts are uniquely solvable; proper windows reduce to the same scalar holonomy. Exact reconstruction therefore demonstrates completeness of the representation, not exceptional behavior of the zero class. 
+
+**Consequence:** “rigid” or “uniquely reconstructible” does not mean “cycle-excluding” unless the rigidity fails specifically at zero.
+
+### Fixed-scale loss
+
+Fixed small moduli saturate, fixed-(M) endpoints equidistribute, and projected zero fibers contain large Boolean structure. None of this extends uniformly to (D). 
+
+**Consequence:** any modular argument must be genuinely growing-modulus and must preserve the full target, not merely assemble many small-prime conditions.
+
+### Target-label loss
+
+Translation preserves fiber-size multisets, all collision moments, entropy, support size, and Fourier magnitudes. Such data cannot identify which fiber is called zero. Sparse-support Fourier lower bounds show why ordinary uniform mixing is unavailable, but do not locate the forced Fourier energy at a target-controlling character.  
+
+**Consequence:** the correct harmonic object must be anchored to the exact zero target or to its critical prefix–suffix representation.
+
+### Legal-support loss
+
+Ambient Pascal circuits, rectangle identities, and positive-mass refinements produce exact algebraic relations, but their support can leave the canonical legal Frobenius region. No legal descent follows without a support-preserving rectification theorem. 
+
+**Consequence:** legality is not a cosmetic restriction. It is the principal nonlinear boundary condition.
+
+### Local-to-global loss
+
+Coarea, prefix depth, suffix capacity, run barriers, and local state equations are exact local screens. None produces target-specific critical matching, full-(D) exclusion, or a neutral filter. 
+
+**Consequence:** a bounded-window proof cannot close unless it comes with a theorem converting local compatibility into global monodromy information.
+
+### Cyclic multiplicity loss
+
+One zero necklace gives (n) rooted zeros but only one canonical legal ideal. Canonicalizing too early destroys the only multiplicity automatically supplied by a hypothetical cycle. 
+
+**Consequence:** descent through two canonical zeros is not generated by rotation. The cyclic orbit must either be exploited before canonicalization or supplemented by a separate second-zero theorem.
+
+### Correlation loss
+
+The high-rank wrap-chain equations control quotient order, positive gains, and contact states, but relative order alone does not bound absolute quotient sizes. Once primitive block polynomials and common state genealogy are freed, the scalar system is noncoercive.  
+
+**Consequence:** further scalar envelope sharpening is unlikely to close the problem. The missing object is the common legal parent and its correlated integral state sequence.
+
+### A useful formal intractability program
+
+The strongest meaningful “intractability” result would not claim that analytic proof is impossible. It would prove incompleteness of a defined method class.
+
+A natural target is:
+
+> Any argument assembled from finitely many fixed-row additive valuations, fixed or subexponential moduli, bounded-depth windows, translation-blind endpoint statistics, bounded-rank relations, and ambient support moves either factors through the existing splitting class or admits adversarial objects with identical displayed data and different full-(D) closure behavior.
+
+The packet proves most ingredients separately. What is missing is a closure theorem showing that combinations of these lossy operations remain lossy.
+
+Two additional formalizations would be valuable:
+
+* A **local indistinguishability theorem**: every (o(n))-depth or fixed-modulus summary is shared by many legal words with different full-(D) endpoint classes.
+* A **trellis or communication-complexity lower bound** for critical matching: deciding whether an injective prefix code meets an injective suffix code at the distinguished residue requires linearly growing state information.
+
+These would not prove Collatz hard in an absolute sense. They would precisely identify why low-dimensional analytic summaries cannot decide the endpoint.
+
+## 5. The three possible closing architectures
+
+The current work divides naturally into three logically distinct architectures.
+
+| Architecture                       | What one hypothetical cycle supplies        | Current strongest interface                                                            | Missing theorem                                                         |
+| ---------------------------------- | ------------------------------------------- | -------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| **Pointwise endpoint exclusion**   | One legal target point                      | Full-(D), target-anchored endpoint control                                             | Prove the arithmetic comb misses every nonmechanical legal ideal        |
+| **Equivariant self-amplification** | (n) rooted copies of the same zero necklace | Forced same-critical-type triple, injective prefix/suffix codes, bi-adic state pinning | Classify the triple or convert it into a forbidden smaller/legal object |
+| **Comparison and descent**         | Nothing beyond one canonical zero           | High-rank wrap chain, contact states, exchange-component zero sums                     | Produce a second canonical zero and ballot containment                  |
+
+The exact open interfaces are already separated this way in the packet. 
+
+This distinction has a strong strategic consequence:
+
+> The cyclic-replica route should presently receive priority over canonical containment, because it is generated automatically by one hypothetical cycle.
+
+The containment theory is advanced but terminal. It says that, **if** a second canonical zero and proper containment exist, the difference must have large rank, a positive wrap chain, actual state carries, and a one-sided exchange zero sum. It does not produce the second zero or containment.  
+
+## 6. Most promising unifying theoretical directions
+
+### 6.1 Bi-adic geometry of the forced cyclic triple
+
+A hypothetical zero necklace supplies three distinct rotations of one critical type. Each critical type is an exact intersection of injective prefix and suffix residue codes. The prefix and suffix congruences pin the positive state once their combined modulus exceeds the Archimedean state ceiling. Pairwise state differences already satisfy the exact law
+
+[
+\nu_2(x_i-x_j)=\operatorname{lcp}(p_i,p_j).
+]
+
+ 
+
+The next structural object should be the **bi-adic valuation triangle** of three same-type states.
+
+For (x_1,x_2,x_3), examine the three labels
+
+[
+\left(
+\nu_2(x_i-x_j),
+\nu_3(x_i-x_j),
+\text{intrinsic cyclic arc from }i\text{ to }j
+\right).
+]
+
+Three tasks appear especially promising:
+
+1. Derive the sharpest possible ternary analogue of the exact prefix-LCP formula from the suffix recursion.
+2. Use the ultrametric constraints on three integers at both (p=2) and (p=3).
+3. Combine them with the elementary product bound
+   [
+   2^{\nu_2(\Delta)}3^{\nu_3(\Delta)}\le |\Delta|
+   ]
+   and the real state ceiling.
+
+A contradiction would follow if cyclic geometry forces one pair to be simultaneously too close in both the (2)-adic and (3)-adic metrics. Even without immediate contradiction, the possible joint tree topologies may be finite and classifiable.
+
+This route is stronger than a target-blind list-size estimate because it uses:
+
+* the exact zero target;
+* three roots from one orbit;
+* the cyclic partition into intrinsic arcs;
+* the actual pinned integer states.
+
+A suitable endpoint would be one of:
+
+[
+\text{same-type triple}
+\Longrightarrow
+\begin{cases}
+\text{proper affine-identity factor},\
+\text{smaller cyclic zero object},\
+\text{legal neutral relation},\
+\text{or impossible bi-adic tree geometry}.
+\end{cases}
+]
+
+### 6.2 An equivariant or cylindric rational-Catalan model
+
+The principal geometric mismatch is that cyclic data live before canonical rooting, while legal ideals live after choosing one canonical root. Ambient triple syzygies therefore lose legal support when pushed into the single canonical Frobenius triangle.
+
+A more natural object would be a **cyclic or cylindric legal atlas**:
+
+* all rooted rotations are retained as legitimate charts;
+* the canonical ideal is a fundamental chamber rather than the whole space;
+* rerooting maps are explicit transition maps;
+* positive mass changes by controlled boundary terms;
+* critical triples become intrinsic cycles in the atlas.
+
+This could unify three currently separate interfaces:
+
+1. cyclic replica classification;
+2. legal rectification of ambient Pascal circuits;
+3. canonical containment and exchange components.
+
+The correct algebraic companion would be a **relative Pascal module** measuring the obstruction to moving an ambient evaluation identity into legal support. Instead of repeatedly attempting ad hoc rectifications, define the quotient or relative homology class that records boundary leakage. Then either:
+
+* the class is always nonzero for a hypothetical triple, producing a contradiction; or
+* its vanishing gives a canonical legal relation.
+
+The packet already supplies the exact ambient kernel and precisely identifies support preservation as the missing theorem.  
+
+### 6.3 Farey and continued-fraction renormalization of the defect cocycle
+
+For concatenated words (UV),
+
+[
+\rho(UV)
+========
+
+3^{u_V}\rho(U)+2^{n_U}\rho(V),
+]
+
+and the determinant obeys the identical recursion
+
+[
+D(UV)
+=====
+
+3^{u_V}D(U)+2^{n_U}D(V).
+]
+
+Therefore, for a proposed state (x), the splitting defect
+
+[
+\operatorname{Def}_x(W):=\rho(W)-xD(W)
+]
+
+satisfies
+
+[
+\boxed{
+\operatorname{Def}_x(UV)
+========================
+
+3^{u_V}\operatorname{Def}_x(U)
++
+2^{n_U}\operatorname{Def}_x(V).
+}
+]
+
+This follows directly from the endpoint composition law and is, in my view, one of the most promising cross-row organizing principles.
+
+The base mechanical word is a Christoffel/Sturmian object controlled by the continued fraction of (z/u), while the strict upper-record rows arise at continued-fraction scales. At a determinant-one Farey child, the two parent determinant contributions have opposite signs and almost cancel. The numerator must reproduce the same cancellation with enough precision that their ratio is a positive integer state.
+
+This suggests a genuine renormalization program:
+
+1. Decompose a large near-critical row into its standard Farey or continued-fraction blocks.
+2. Associate to each block the cone or interval of attainable normalized defects under legal local perturbations.
+3. Propagate these cones through the positive recursion above.
+4. Determine whether zero can remain attainable at every scale without a child block becoming exactly split or violating legality.
+
+Two outcomes would both be valuable:
+
+* **Rigidity:** zero eventually leaves the attainable cone, or forces a smaller zero block.
+* **Intractability:** zero remains robustly inside the relaxed cone, proving that any scale-by-scale argument must use a finer correlation than block defects.
+
+This also gives a plausible explanation of the observed large-row transition. It is a singular projective renormalization: the denominator (D) results from near-cancellation of parent-scale terms, so (x=\rho/D) is extraordinarily sensitive to whether numerator cancellation follows the same hierarchy.
+
+The existing determinant-one rank amplification makes this continuation natural, but it presently uses the Farey structure only for state windows and contact growth, not as a full endpoint renormalization. 
+
+### 6.4 A target-anchored inverse theorem for the sparse legal code
+
+The legal endpoint map can be viewed as a poset-constrained arithmetic code:
+
+* codewords are ideals (I\in J(P_{u,z}));
+* the syndrome is (E_D(I)\in\mathbb Z/D\mathbb Z);
+* critical prefix and suffix sets are two injective trellis codebooks;
+* a neutral filter is a zero-syndrome difference between comparable codewords;
+* exchange components are the connected support decomposition of a codeword difference.
+
+The correct analytic goal is probably not uniform mixing. It is an **inverse theorem** of the form
+
+[
+E_D(I)=0
+\Longrightarrow
+I\text{ possesses a specific macroscopic structural certificate}.
+]
+
+The certificate might be:
+
+* a forced same-type cyclic triple with a restricted valuation tree;
+* a low-dimensional Farey defect pattern;
+* a legally rectifiable Pascal circuit;
+* a proper affine-identity factor;
+* or a neutral comparison object.
+
+Low-complexity certificates have already largely been excluded. The remaining task is to prove that every zero hit must nevertheless have one of a small number of high-level structures.
+
+This is a better use of the random-like evidence than attempting to prove global pseudorandomness. A generic point in a sparse code should miss zero, but a deterministic proof should classify what an exceptional hit would have to look like.
+
+### 6.5 High-rank contact states: secondary until there is a producer
+
+The wrap quotient and contact-state equations are not exhausted, but their next productive question is not another scalar bound. It is:
+
+> Can the full system of primitive block polynomials, contact states, and one common legal parent actually be realized at unbounded rank?
+
+A realization theorem would show that the present scalar machinery is intrinsically noncoercive. An exclusion theorem would need a global invariant of the common parent profile—perhaps total positivity, a winding index, a variation-diminishing law, or an exact conservation law across the entire contact sequence.
+
+Until a theorem produces a second canonical zero or a neutral containment, this remains a conditional terminal interface rather than the primary route to a contradiction.
+
+## 7. Targeted computations with the highest conceptual value
+
+### 7.1 Critical-triple atlas
+
+On fully enumerable rows, retain all rooted rotations and classify every triple lying in one critical type. Record:
+
+* prefix LCP tree;
+* the sharp suffix/ternary valuation data;
+* pairwise state differences when decoded;
+* cyclic arc lengths and multipliers;
+* proper affine-identity factors;
+* ambient Pascal syzygies;
+* whether any legal or cylindric rectification exists.
+
+The desired output is not a large census. It is a finite taxonomy of triple types and candidate invariants. A single adversarial triple breaking a proposed rule is as valuable as a positive pattern.
+
+### 7.2 Farey defect-cone propagation
+
+For modest continued-fraction rows, use dynamic programming rather than exhaustive large-row enumeration:
+
+* decompose the standard word into Farey-parent blocks;
+* enumerate attainable (\operatorname{Def}_x) intervals or projective ratios for each block under legal perturbations;
+* propagate them by the exact positive recursion;
+* test whether root zero requires opposite-sign children, exact child zero, or a narrow interface pattern.
+
+The key output is the geometry of the attainable cones and whether it stabilizes under continued-fraction substitution.
+
+### 7.3 Multiscale endpoint and information spectrum
+
+For manageable rows, vary the modulus from fixed scale through exponential scale and record:
+
+[
+|\operatorname{im}E_M|,
+\qquad
+\max_r|E_M^{-1}(r)|,
+\qquad
+\text{critical-type list sizes},
+]
+
+together with the conditional endpoint entropy after fixing rank, coarea, plateau data, critical type, or initial continued-fraction block defects.
+
+This would identify:
+
+* where the dense-to-sparse transition occurs;
+* which existing statistics carry genuinely new endpoint information;
+* whether zero is atypical before the capacity threshold;
+* and which apparent constraints are merely alternate coordinates.
+
+The useful output is a phase diagram and dependency structure, not another collection of isolated counts.
+
+### 7.4 Relative rectification and realizability solver
+
+Use exact integer linear algebra or a small SMT formulation for two related tasks:
+
+1. Given an ambient Pascal circuit from a target triple, compute the minimum boundary obstruction to legal support.
+2. Given a relaxed high-rank contact chain, add constraints in layers—primitive block realizability, local parent compatibility, global parent profile, decoded states—and extract the first unsatisfiable layer or a concrete adversarial realization.
+
+This directly measures which coupling is missing. Small examples should be sufficient because the goal is to discover a structural obstruction basis or a reusable countermodel.
+
+## 8. Overall research direction
+
+The broadest unification is:
+
+[
+\boxed{
+\text{Collatz cycle exclusion is an integral-gauge problem for a near-parabolic affine cocycle,}
+}
+]
+
+restricted to a rational-Catalan factorization language and required to glue coherently across every cyclic root.
+
+The apparent walls divide into three pairwise geometries:
+
+* **arithmetic holonomy + Catalan legality:** flat cores, masks, positive mass, full-(D) sparsity;
+* **arithmetic holonomy + integral state:** carries, first hits, prefix/suffix CRT pinning;
+* **Catalan legality + integral state:** neutral filters, run barriers, contact states.
+
+The closing theorem must control the **triple intersection**, not merely sharpen one pairwise projection.
+
+The most justified order of effort is therefore:
+
+1. **Cyclic self-amplification:** same-type triples, bi-adic valuation geometry, and an equivariant legal model.
+2. **Farey renormalization:** scale-by-scale defect cancellation along the continued-fraction hierarchy.
+3. **Direct full-(D) inverse theory:** target-anchored sparse-code structure rather than ordinary mixing.
+4. **Canonical containment:** continue only through a genuine producer theorem or a global realizability invariant.
+
+The algebraic monodromy picture applies across signs and noncoprime rows, but the positive valuation, neutral-filter, and decoded-containment theories do not cross those firewalls automatically. Signed all-rank closure and noncoprime full-sheet splitting should therefore remain separate branches of the program.  

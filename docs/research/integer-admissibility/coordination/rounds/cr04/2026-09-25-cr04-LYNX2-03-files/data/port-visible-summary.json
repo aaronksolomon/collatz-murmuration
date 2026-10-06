@@ -1,0 +1,77 @@
+{
+  "python": "3.13.5",
+  "status": "completed",
+  "scope": "one-root OPEN prefix; NOT cyclic R1 admission",
+  "local": {
+    "combinations": 122880,
+    "odd_positive_port_pairs": 720,
+    "unit_right_port_pairs": 480,
+    "old_half_target_nonunit_pairs": 24,
+    "unit_examples": {
+      "2,-9": [133, 85],
+      "2,-6": [95, 61],
+      "2,9": [161, 103],
+      "4,-9": [437, 139],
+      "4,-6": [361, 115],
+      "4,9": [493, 157]
+    }
+  },
+  "seven_component": {
+    "assignments": 2187,
+    "legal_profiles": 211,
+    "demands": [9, 9, 9, -9, -9, -6, -6],
+    "negative_marginals": ["1", "1", "1", "0", "0", "0", "0"],
+    "positive_marginals": ["0", "0", "0", "9/20", "9/20", "3/10", "3/10"],
+    "activation_code_mixture": [
+      {"weight": "1/2", "word": [1, 1, 1, 0, 0, 0, 0]},
+      {"weight": "1/20", "word": [1, 1, 1, 0, 1, 1, 1]},
+      {"weight": "1/20", "word": [1, 1, 1, 1, 0, 1, 1]},
+      {"weight": "1/5", "word": [1, 1, 1, 1, 1, 0, 1]},
+      {"weight": "1/5", "word": [1, 1, 1, 1, 1, 1, 0]}
+    ],
+    "cut_maximum_on_legal_profiles": "1",
+    "weak_cut_value": "3/2",
+    "exact_gap": "1/2"
+  },
+  "embedding_and_negative_control": {
+    "full_legal_profiles_checked": 211,
+    "row_rise_count": 1949,
+    "row_active_count": 1947,
+    "common_height_one_count": 5843,
+    "physical_low_count_min": 14988,
+    "physical_low_count_max": 14990,
+    "global_screens": "inherited analytic SG3 theorem; not independently reimplemented",
+    "mechanical_root_floor": 206178386,
+    "weak_cyclic_root_floor": 166768093,
+    "open_root_exceeds_mechanical_window": true,
+    "open_root_fails_cyclic_weak_source_closure": true,
+    "ottr_O8_integer_inequality": true,
+    "conclusion": "Exact common-source separator survives one open integer-root port chain. This is NOT a cyclic R1 survivor or whole-record exclusion."
+  },
+  "elapsed_seconds": 0.6586228560000222,
+  "source_sha256": "73ec6479c0e90e16a24b113181f5d2ed1c64254c7d8a60eb063602d186ad195d",
+  "open_root": {
+    "row": [24727, 15601],
+    "inspected_active_corridors": 128,
+    "selected_corridor_indices": [6, 9, 12, 14, 15, 17, 18],
+    "selected_rise_starts": [49, 73, 97, 114, 121, 138, 145],
+    "prefix_end": 155,
+    "total_odd_steps": 155,
+    "total_physical_exponent": 244,
+    "composite_A": "89907201863535854420702290135762284537312963394702682637089810488324824507",
+    "composite_B": "2722116024506379036271046519188164922506079560704063276948078170105430777771",
+    "root_residue_before_injection_tail": "1282996016097401572006046373422286606873520762668343144857464695305818607919",
+    "root_modulus": "1526555863968524060759969040641881597674946086900534779817067757916823486464",
+    "injection_crossing_upper_bound": "95787994552179524437287246455808463242627290144955767732198865493800482737/24352359224071244370984307001364572212981056967301101472327125050723615",
+    "tail_start_index": 0,
+    "checked_transition_equations": 402,
+    "checked_original_neighbor_tests": 243,
+    "all_original_prefix_ports_fixed_across_support": true,
+    "first_root": "1282996016097401572006046373422286606873520762668343144857464695305818607919",
+    "unit_port_count": 135,
+    "original_anchor_count": 41
+  },
+  "full_output_sha256": "0585ea24fc2175f162e748651a0d2375e27f726b570bfa5584a6d4f0f1c1b369",
+  "full_output_bytes": 36981,
+  "storage_note": "This published certificate omits the redundant full transition and port tables. The delivered exact checker reconstructs them in data/port-visible-audit.json. The original complete run output is retained locally, not claimed published in this repository."
+}

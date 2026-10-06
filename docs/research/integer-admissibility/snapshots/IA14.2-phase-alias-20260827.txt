@@ -1,0 +1,1158 @@
+# IA 14.2 Post-Integration Paired Theory Return
+
+## Verdict
+
+The strongest advance is on **`IA-14.2/D1I`**, with a precise route consequence for `D1E`.
+
+For the declared rooted phase carrier, there is an exact **alias-or-reconstruction theorem**:
+
+$$
+\boxed{
+\text{within a fixed temporal support, either the phase carrier admits
+unit endpoint aliases, or the legal bridge is reconstructed by that support.}
+}
+$$
+
+More sharply:
+
+1. The rooted componentwise phase incidence is constant on every fixed-support family of legal bridges.
+2. Every nontrivial fixed-support family is connected by single-cell legal moves, and every such move changes \([\rho(w(L))]_D\) by a unit.
+3. Therefore the full endpoint residue does not factor through the phase carrier—even after the exact temporal support is added.
+4. If the distinguished zero predicate nevertheless factors through this enriched carrier, then every zero must lie in a singleton fixed-support family. On a positive row, those are exactly height-one bridges whose support components are temporal monomers or dimers.
+5. On that remaining branch, the ordered transport bands recover the support and therefore reconstruct the bridge.
+6. Complete rooted phase cover is itself broadly legally realizable. On the displayed row there is a legal cube of dimension \(z-2\) on which the phase carrier is identically the complete cover while the endpoint residue varies by unit increments.
+
+Thus the phase carrier does not support a standalone closure theorem. Its natural enrichment is either still endpoint-aliased or becomes reconstructive. The exact missing premise is distinguished alignment inside a constrained support-fiber language, not further phase-graph arithmetic.
+
+This follows the paired Direction 14.2 policy: the closure and intractability sides are to be tested on one carrier, and legal realizability or exact non-factorization is a valid reason to route the survivor to the alignment front.   The present hard survivor is only the necessary componentwise cover, not an alignment or exclusion theorem. 
+
+The result also sharpens the previously identified localized/global boundary: the earlier return excluded physically localized repairs but did not control globally dispersed edits, total Fourier cancellation, or descent. 
+
+---
+
+## 1. Declared carrier, domain, and observation algebra
+
+Work on the displayed row with
+
+$$
+\ell_0:=z+24.
+$$
+
+Let
+
+$$
+\mathscr H_{\ell_0}
+:=
+\left\{
+L\in\mathcal L_{u,z}:
+|\mathcal C\setminus\mathcal A_{\ell_0}^{\mathrm{tr}}(L)|
+\le1
+\quad
+\forall\mathcal C\in
+\pi_0(\mathcal G_{\ell_0}^{\mathrm{mech}})
+\right\}.
+$$
+
+This is the phase-cover survivor class; no endpoint divisibility is built into its definition.
+
+Define the exact rooted phase observation
+
+$$
+\boxed{
+Q_{\mathrm{ph}}(L)
+:=
+\left(
+\mathcal A_{\ell_0}^{\mathrm{tr}}(L)\cap\mathcal C
+\right)_{
+\mathcal C\in\pi_0(\mathcal G_{\ell_0}^{\mathrm{mech}})
+}.
+}
+\tag{1.1}
+$$
+
+Because the rooted components partition \(\mathbb Z/n\mathbb Z\), this records the exact labeled subset
+\(\mathcal A_{\ell_0}^{\mathrm{tr}}(L)\), decomposed by mechanical factor fiber.
+
+The first natural legal enrichment is
+
+$$
+\boxed{
+Q_{\mathrm{supp}}(L)
+:=
+\bigl(
+Q_{\mathrm{ph}}(L),
+\operatorname{supp}(L)
+\bigr),
+\qquad
+\operatorname{supp}(L):=\{t:L_t>0\}.
+}
+\tag{1.2}
+$$
+
+The allowed observation algebra is
+
+$$
+\mathfrak A(Q)
+:=
+\{F\circ Q:F\text{ an arbitrary set map}\}.
+\tag{1.3}
+$$
+
+This permits arbitrary nonlinear and adaptive compositions, provided every observation ultimately factors through the declared \(Q\). It permits the fixed row, canonical root, and distinguished label \(0\), but no endpoint, cofactor, displacement, orbit-state, carry-rank, or interior-height oracle.
+
+The target maps are
+
+$$
+\chi_D(L):=[\rho(w(L))]_D,
+\qquad
+Z_0(L):=\mathbf1_{\{\chi_D(L)=0\}}.
+\tag{1.4}
+$$
+
+This is a compositionally closed, precisely delimited method class as required by Direction 14.2.
+
+The retained architecture—full determinant, distinguished target, cyclic legality, large support, and correlated genealogy—originated before the decimal reset and remains governing; bounded or translation-reduced descriptions were never entitled to replace it.  Direction 14.1 then closed exact seam state as reconstructive and scalar recutting as tautological, leaving absolute phase or proper loss as the live interface. 
+
+---
+
+# 2. Fixed-support fiber theorem
+
+Retain the established coordinates
+
+$$
+U_t:=\left\lfloor\frac{tz}{u}\right\rfloor,
+\qquad
+a_t:=U_{t+1}-U_t\in\{0,1\},
+$$
+
+and
+
+$$
+g_t(L):=a_t+L_t-L_{t+1}\ge0.
+$$
+
+The bridge and word relation is
+
+$$
+p_t=m_t-L_t,
+\qquad
+m_t=t+U_t.
+$$
+
+These are the established legal bridge coordinates. 
+
+For a support set \(S\subseteq\{1,\ldots,u-1\}\), define
+
+$$
+\mathscr F(S)
+:=
+\{L\in\mathcal L_{u,z}:\operatorname{supp}(L)=S\}.
+\tag{2.1}
+$$
+
+Write its ordinary temporal components as
+
+$$
+S=[a_1,b_1]\sqcup\cdots\sqcup[a_c,b_c].
+\tag{2.2}
+$$
+
+## Theorem 2.1 — Fixed-support lattice, unit edges, and rigidity
+
+**Status: proved.**
+
+Assume \(\mathscr F(S)\ne\varnothing\). Then:
+
+### (a) Exact minimum and maximum
+
+The coordinatewise minimum is
+
+$$
+\boxed{
+L_S^{\min}=\mathbf1_S.
+}
+\tag{2.3}
+$$
+
+The coordinatewise maximum is
+
+$$
+\boxed{
+L_{S,t}^{\max}
+=
+\begin{cases}
+1+U_t-U_{a_i},&a_i\le t\le b_i,\\
+0,&t\notin S.
+\end{cases}}
+\tag{2.4}
+$$
+
+In particular, \(\mathscr F(S)\) is a singleton exactly when
+
+$$
+U_t=U_{a_i}
+\qquad
+(a_i\le t\le b_i)
+\tag{2.5}
+$$
+
+for every component.
+
+### (b) Unit-move connectivity
+
+Every \(L\in\mathscr F(S)\) can be reduced to \(L_S^{\min}\) through legal moves
+
+$$
+L\longmapsto L-e_t
+\tag{2.6}
+$$
+
+that preserve \(S\). Consequently the graph on \(\mathscr F(S)\) generated by legal single-cell moves is connected.
+
+### (c) Phase-carrier constancy
+
+Both
+
+$$
+Q_{\mathrm{ph}}
+\quad\text{and}\quad
+Q_{\mathrm{supp}}
+$$
+
+are constant on \(\mathscr F(S)\).
+
+### (d) Every fiber edge changes the endpoint by a unit
+
+If \(L,K\in\mathscr F(S)\) differ by one legal cell, then
+
+$$
+\boxed{
+\chi_D(L)-\chi_D(K)\in
+(\mathbb Z/D\mathbb Z)^\times.
+}
+\tag{2.7}
+$$
+
+Hence \(\chi_D\) is nonconstant on every fixed-support fiber having more than one element.
+
+### Proof
+
+At the entrance \(a_i\) of a support component,
+
+$$
+0<L_{a_i}\le L_{a_i-1}+a_{a_i-1}=a_{a_i-1}\le1.
+$$
+
+Thus
+
+$$
+L_{a_i}=1,
+\qquad
+a_{a_i-1}=1.
+\tag{2.8}
+$$
+
+The all-one profile on each component is therefore legal, proving (2.3).
+
+From
+
+$$
+L_{t+1}\le L_t+a_t
+$$
+
+and \(L_{a_i}=1\), induction gives
+
+$$
+L_t\le1+\sum_{q=a_i}^{t-1}a_q
+=1+U_t-U_{a_i}.
+$$
+
+Equality at every internal step defines a legal profile and proves (2.4).
+
+Now suppose \(L\ne L_S^{\min}\). Choose the last \(t\) in a support component with \(L_t>1\). Lowering \(L_t\) makes the incoming inequality easier. If \(t<b_i\), then all later coordinates in that component are \(1\), so
+
+$$
+L_{t+1}=1\le L_t-1+a_t.
+$$
+
+If \(t=b_i\), the next coordinate is \(0\). Thus \(L-e_t\) remains legal and has the same support. Iteration proves connectivity.
+
+Transport bands
+
+$$
+\mathcal J_i^{\mathrm{tr}}(L)
+=
+[m_{a_i}-1,m_{b_i}]
+$$
+
+depend only on the support endpoints. Therefore their start shadow and every rooted component incidence in \(Q_{\mathrm{ph}}\) are constant on \(\mathscr F(S)\).
+
+Finally, a single legal cell move adds or removes one canonical Frobenius cell \(c\). The established positive-mass identity is
+
+$$
+\rho_{\mathrm{mech}}-\rho(w(L))
+=
+4S_+(I(L)).
+$$
+
+Thus the endpoint change is
+
+$$
+\pm4s_+(c).
+$$
+
+Every cell weight is a product of powers of \(2\) and \(3\), while
+
+$$
+\gcd(D,6)=1.
+$$
+
+Hence the difference is a unit modulo \(D\). The required cell weights and endpoint relation are established in the Packet 13.4 coordinates.  ∎
+
+---
+
+## Corollary 2.2 — Exact singleton classification on positive rows
+
+**Status: proved.**
+
+A fixed-support fiber is a singleton exactly when every component satisfies
+
+$$
+a_t=0
+\qquad
+(a_i\le t<b_i).
+\tag{2.9}
+$$
+
+Because \(D>0\),
+
+$$
+\frac zu>\log_2 3-1>\frac12.
+$$
+
+Therefore
+
+$$
+a_t+a_{t+1}
+=
+U_{t+2}-U_t
+\ge1,
+\tag{2.10}
+$$
+
+so the mechanical increment word has no consecutive zeros.
+
+It follows that every singleton fixed-support component has temporal length at most two:
+
+$$
+\boxed{
+b_i-a_i+1\in\{1,2\}.
+}
+\tag{2.11}
+$$
+
+The unique bridge in the fiber is height one:
+
+$$
+\boxed{
+L=\mathbf1_S.
+}
+\tag{2.12}
+$$
+
+A two-cell component \([a,a+1]\) is permitted exactly when
+
+$$
+a_{a-1}=1,
+\qquad
+a_a=0.
+\tag{2.13}
+$$
+
+Thus the singleton fibers form a locally constrained **monomer–dimer support language**.
+
+---
+
+# 3. Exact alias-or-reconstruction theorem
+
+## Theorem 3.1 — Support-enriched phase trilemma
+
+**Status: proved.**
+
+On the phase-cover survivor domain \(\mathscr H_{\ell_0}\):
+
+### Non-singleton support fibers: aliasing
+
+If
+
+$$
+|\mathscr F(S)|>1,
+$$
+
+then there exist \(L\ne K\) in the same survivor fiber with
+
+$$
+\boxed{
+Q_{\mathrm{supp}}(L)=Q_{\mathrm{supp}}(K),
+\qquad
+\chi_D(L)\ne\chi_D(K).
+}
+\tag{3.1}
+$$
+
+Thus the endpoint residue does not factor through \(Q_{\mathrm{supp}}\).
+
+### Singleton support fibers: reconstruction
+
+If
+
+$$
+|\mathscr F(S)|=1,
+$$
+
+then \(Q_{\mathrm{supp}}\) determines \(L\) exactly, since
+
+$$
+L=\mathbf1_S.
+\tag{3.2}
+$$
+
+Consequently, for this natural support enrichment,
+
+$$
+\boxed{
+\text{every fiber is either endpoint-aliased or reconstructive.}
+}
+\tag{3.3}
+$$
+
+### Proof
+
+The phase-cover condition is itself a function of \(Q_{\mathrm{ph}}\). Hence if one bridge in \(\mathscr F(S)\) lies in \(\mathscr H_{\ell_0}\), every bridge in that fixed-support fiber does.
+
+If the fiber is non-singleton, Theorem 2.1 supplies a legal unit edge on which \(Q_{\mathrm{supp}}\) is constant and \(\chi_D\) changes.
+
+If the fiber is singleton, Corollary 2.2 gives \(L=\mathbf1_S\), so the support reconstructs \(L\). ∎
+
+This turns the heuristic empty-or-reconstructive warning into an exact theorem for the declared natural phase enrichment. The maintained heuristic register explicitly cautions that discarding target information destroys identifiability while restoring complete target information often reconstructs the state or word; that register does not assert the dichotomy universally.  Here the dichotomy is proved only for \(Q_{\mathrm{supp}}\).
+
+---
+
+## Corollary 3.2 — Distinguished-zero factorization consequence
+
+**Status: conditional theorem with exact premise.**
+
+Assume that on \(\mathscr H_{\ell_0}\) the distinguished predicate factors through the support-enriched phase carrier:
+
+$$
+Z_0=F\circ Q_{\mathrm{supp}}
+\tag{3.4}
+$$
+
+for some set map \(F\).
+
+Then every zero bridge belongs to a singleton fixed-support fiber. Hence every zero bridge must be a height-one monomer–dimer bridge:
+
+$$
+\boxed{
+D\mid\rho(w(L))
+\Longrightarrow
+L=\mathbf1_S,
+\quad
+\text{each component of }S\text{ has length }1\text{ or }2.
+}
+\tag{3.5}
+$$
+
+### Proof
+
+On a non-singleton support fiber, \(Q_{\mathrm{supp}}\) is constant. Therefore \(Z_0\) would be constant there.
+
+If that constant were \(1\), two adjacent vertices of the support fiber would both be zeros. But their endpoint residues differ by a unit, which is impossible. Therefore the constant is \(0\).
+
+Thus every zero lies in a singleton support fiber, and Corollary 2.2 applies. ∎
+
+Equivalently:
+
+$$
+\boxed{
+\begin{aligned}
+&\text{if a hypothetical zero has a nontrivial fixed-support deformation,}\\
+&\text{then it possesses a same-carrier legal nonzero alias,}\\
+&\text{so }Z_0\text{ does not factor through the carrier.}
+\end{aligned}}
+\tag{3.6}
+$$
+
+This is an exact distinguished-target statement, although it does not decide whether actual zeros exist.
+
+---
+
+# 4. Complete rooted cover is broadly legally realizable
+
+The closure side now meets a direct legal-realizability obstruction.
+
+## Theorem 4.1 — Complete-cover legal cube
+
+**Status: proved on the displayed row.**
+
+Let
+
+$$
+S_\star:=[2,u-1]
+\tag{4.1}
+$$
+
+and put
+
+$$
+L^{(0)}:=\mathbf1_{S_\star}.
+$$
+
+Since \(D>0\) gives \(z/u>1/2\),
+
+$$
+U_1=0,
+\qquad
+U_2=1,
+\qquad
+a_1=1,
+$$
+
+so \(L^{(0)}\) is legal.
+
+Its single transport band is
+
+$$
+\mathcal J_\star^{\mathrm{tr}}
+=
+[m_2-1,m_{u-1}]
+=
+[2,n-2].
+\tag{4.2}
+$$
+
+The complement of this band has only three physical positions. Since \(\ell_0>3\),
+
+$$
+\boxed{
+\mathcal A_{\ell_0}^{\mathrm{tr}}(L^{(0)})
+=
+\mathbb Z/n\mathbb Z.
+}
+\tag{4.3}
+$$
+
+Therefore \(Q_{\mathrm{ph}}(L^{(0)})\) is the complete rooted phase cover.
+
+Define
+
+$$
+R_\star
+:=
+\{t\in\{3,\ldots,u-1\}:a_{t-1}=1\}.
+\tag{4.4}
+$$
+
+Then
+
+$$
+|R_\star|=z-2.
+\tag{4.5}
+$$
+
+For \(\sigma\in\{0,1\}^{R_\star}\), put
+
+$$
+L^\sigma
+=
+L^{(0)}+\sum_{t\in R_\star}\sigma_t e_t.
+\tag{4.6}
+$$
+
+Every \(L^\sigma\) is legal, has the same support \(S_\star\), and therefore has the same complete phase carrier.
+
+Moreover,
+
+$$
+\boxed{
+\rho(w(L^\sigma))
+=
+\rho(w(L^{(0)}))
+-
+\sum_{t\in R_\star}
+\sigma_t
+2^{m_t-2}3^{u-t-1}.
+}
+\tag{4.7}
+$$
+
+Each displayed coefficient is a unit modulo \(D\).
+
+### Proof of legality
+
+If \(\sigma_t=1\), then \(a_{t-1}=1\), so
+
+$$
+L_t^\sigma=2
+\le
+L_{t-1}^\sigma+a_{t-1}.
+$$
+
+All other incoming inequalities are immediate, and raising \(L_t\) only loosens its outgoing inequality. Thus all subsets are legal.
+
+The added cell at temporal coordinate \(t\) has height \(2\). Its canonical coordinates are
+
+$$
+a=U_t-1,
+\qquad
+b=u-t.
+$$
+
+The established weight formula gives
+
+$$
+4s_+(c_t)
+=
+2^{m_t-2}3^{u-t-1},
+$$
+
+which proves (4.7). ∎
+
+### Consequences
+
+The complete phase-cover state contains a legal cube of dimension
+
+$$
+z-2=80{,}448{,}749{,}303.
+$$
+
+Across this cube,
+
+$$
+Q_{\mathrm{ph}}
+\quad\text{and}\quad
+Q_{\mathrm{supp}}
+$$
+
+are constant, while \(\chi_D\) is nonconstant on every cube edge.
+
+Hence
+
+$$
+\boxed{
+\chi_D
+\text{ does not factor through }
+Q_{\mathrm{ph}}
+\text{ or }Q_{\mathrm{supp}}.
+}
+\tag{4.8}
+$$
+
+Likewise, the complete target-parametric predicate family
+
+$$
+\bigl(
+\mathbf1_{\{\chi_D=\zeta\}}
+\bigr)_{\zeta\bmod D}
+$$
+
+does not factor through either carrier.
+
+This is an exact composition-stable non-factorization theorem: arbitrary nonlinear postprocessing of a constant observation remains constant.
+
+It does **not** prove that any vertex of this cube is aligned at target \(0\). Its role is narrower but decisive:
+
+$$
+\boxed{
+\text{complete rooted cover}
++
+\text{canonical legality}
+\not\Longrightarrow
+\text{contradiction}.
+}
+\tag{4.9}
+$$
+
+An exact theorem using distinguished alignment or integral genealogy is still possible; a legality-only phase-cover contradiction is not.
+
+---
+
+# 5. Complete-cover aliases persist in the rigid height-one branch
+
+The preceding cube lies in a non-singleton support fiber. The following strengthening shows that the bare phase carrier remains nonreconstructive even after restricting to singleton fixed-support bridges.
+
+## Theorem 5.1 — Monomer complete-cover aliases
+
+**Status: proved on the displayed row; the proof gives a row-family criterion.**
+
+Let
+
+$$
+\mathcal E
+:=
+\{t\in\{1,\ldots,u-1\}:a_{t-1}=1\}
+\tag{5.1}
+$$
+
+be the legal monomer entrance positions.
+
+There exist pairwise nonadjacent
+
+$$
+t_1,t_2,t_3,p\in\mathcal E
+$$
+
+such that, for
+
+$$
+S:=\{t_1,t_2,t_3\},
+\qquad
+S':=S\cup\{p\},
+\tag{5.2}
+$$
+
+the two bridges
+
+$$
+L:=\mathbf1_S,
+\qquad
+L':=\mathbf1_{S'}
+\tag{5.3}
+$$
+
+satisfy:
+
+$$
+\boxed{
+\begin{aligned}
+&\mathscr F(S)=\{L\},
+\qquad
+\mathscr F(S')=\{L'\},\\
+&Q_{\mathrm{ph}}(L)
+=
+Q_{\mathrm{ph}}(L')
+=
+Q_{\mathrm{full}},\\
+&\chi_D(L')-\chi_D(L)
+=
+-2^{m_p-1}3^{u-p-1}
+\in(\mathbb Z/D\mathbb Z)^\times.
+\end{aligned}}
+\tag{5.4}
+$$
+
+### Proof
+
+Since \(z/u>1/2\), the increment word \(a_t\) has no consecutive zeros. Consequently successive legal entrance positions differ temporally by at most two. Their physical centers \(m_t\) therefore differ by at most four, except across the rooted boundary, where the gap is at most seven.
+
+Thus the set
+
+$$
+\{m_t:t\in\mathcal E\}
+$$
+
+is cyclically \(7\)-dense.
+
+Choose legal centers within seven positions of
+
+$$
+0,\qquad \frac n3,\qquad \frac{2n}{3}.
+$$
+
+On the displayed row,
+
+$$
+\frac n3+7
+=
+72{,}658{,}931{,}546
+<
+80{,}448{,}749{,}330
+=
+\ell_0+1.
+\tag{5.5}
+$$
+
+The monomer at \(t\) has transport band
+
+$$
+[m_t-1,m_t]
+$$
+
+and start shadow
+
+$$
+[m_t-\ell_0,m_t],
+$$
+
+of cardinality \(\ell_0+1\). Since the three cyclic gaps between the chosen right endpoints are at most \(\ell_0+1\), these three shadows cover the entire physical circle.
+
+The selected temporal positions are far apart and hence form three monomer components. Because \(|\mathcal E|=z-1\) is enormous, a fourth entrance \(p\) can be chosen nonadjacent to all three. Adding it leaves the already complete shadow unchanged.
+
+Both support fibers are singleton monomer fibers by Corollary 2.2. The additional height-one cell has weight
+
+$$
+4s_+(c_p)=2^{m_p-1}3^{u-p-1},
+$$
+
+a unit modulo \(D\). ∎
+
+### General mechanism
+
+The argument needs only
+
+$$
+\frac zu>\frac12,
+\qquad
+z\ge11,
+\qquad
+\ell+1>\left\lceil\frac n3\right\rceil+7.
+\tag{5.6}
+$$
+
+Under these hypotheses, three legal monomer shadows can realize the complete cover, and a fourth isolated monomer gives a same-carrier unit endpoint alias.
+
+This is not merely a displayed numerical curiosity: it identifies a general **dense legal entrance versus long phase-shadow** mechanism.
+
+---
+
+# 6. Exact factorization conclusions
+
+The two predicates behave differently.
+
+## 6.1 Full endpoint residue
+
+**Proved non-factorization**
+
+$$
+\boxed{
+\chi_D
+\ne F\circ Q_{\mathrm{ph}}
+\quad\text{and}\quad
+\chi_D
+\ne F\circ Q_{\mathrm{supp}}
+}
+\tag{6.1}
+$$
+
+for every set map \(F\).
+
+Theorems 4.1 and 5.1 supply explicit witnesses inside the complete phase-cover state.
+
+Thus neither carrier can determine:
+
+* the endpoint residue;
+* the labeled alignment relation for every supplied target \(\zeta\);
+* the exact phase-sensitive Fourier cancellation;
+* the rational carry denominator.
+
+## 6.2 Distinguished zero predicate
+
+For the single fixed predicate \(Z_0\), unconditional non-factorization would require a legal same-carrier pair with exactly one actual zero. No such zero is known, so that stronger statement is not proved.
+
+The exact theorem is the dichotomy:
+
+$$
+\boxed{
+\begin{aligned}
+&\text{either }Z_0\text{ does not factor through }Q_{\mathrm{supp}},\\
+&\text{or every zero lies in the height-one monomer–dimer language.}
+\end{aligned}}
+\tag{6.2}
+$$
+
+Furthermore, on that monomer–dimer branch the support reconstructs the bridge.
+
+Thus a successful factorization theorem would not create a genuinely lossy zero coordinate. It would force the target problem into a reconstructive legal language.
+
+This is an exact `D1I` boundary, not a claim of generic computational hardness or undecidability.
+
+---
+
+# 7. Enrichment firewall
+
+The natural enrichments of the phase carrier now have exact dispositions.
+
+## 7.1 Ordered transport bands
+
+Let
+
+$$
+\operatorname{BandDec}(L)
+:=
+\bigl(
+\mathcal J_1^{\mathrm{tr}}(L),\ldots,
+\mathcal J_c^{\mathrm{tr}}(L)
+\bigr).
+\tag{7.1}
+$$
+
+Since \(m_t\) is strictly increasing, each band
+
+$$
+[m_{a_i}-1,m_{b_i}]
+$$
+
+recovers \(a_i,b_i\). Hence \(\operatorname{BandDec}(L)\) recovers the full support.
+
+* On non-singleton support fibers, it still aliases the endpoint.
+* On singleton support fibers, it reconstructs \(L=\mathbf1_S\).
+
+Thus
+
+$$
+\boxed{
+(Q_{\mathrm{ph}},\operatorname{BandDec})
+\text{ is again aliasing or reconstructive.}
+}
+\tag{7.2}
+$$
+
+## 7.2 Cofactor or carry denominator
+
+Adding
+
+$$
+\operatorname{Cof}_D(w)
+=
+\frac{D}{\gcd(D,\rho(w))}
+$$
+
+makes the target predicate immediate:
+
+$$
+D\mid\rho(w)
+\iff
+\operatorname{Cof}_D(w)=1.
+\tag{7.3}
+$$
+
+That enrichment is exact but tautological as a zero-exclusion mechanism. The cofactor and rational carry denominator are established endpoint presentations. 
+
+## 7.3 Exact displacement or endpoint states
+
+Adding sufficient exact endpoint/displacement states reconstructs each intervening block and therefore the word. 
+
+## 7.4 Complete cyclic carry-rank data
+
+Adding the full cyclic rank vector reconstructs the word, cofactor, orbit, and rooted displacement field. 
+
+Therefore the tested enrichment ladder is
+
+$$
+\boxed{
+\begin{array}{c}
+\text{rooted phase incidence}\\
+\downarrow\\
+\text{support or band decomposition}\\
+\downarrow\\
+\text{exact height/state/carry data}
+\end{array}
+\quad
+=
+\quad
+\begin{array}{c}
+\text{endpoint aliases}\\
+\text{aliasing or reconstruction}\\
+\text{reconstruction or endpoint tautology}.
+\end{array}}
+\tag{7.4}
+$$
+
+No theorem here claims that every conceivable intermediate enrichment falls into this trichotomy. It applies to the declared phase carrier and the natural legal/integral enrichments tested above.
+
+---
+
+# 8. Closure-front consequence
+
+## What is now ruled out
+
+A contradiction cannot follow from
+
+$$
+\text{complete rooted phase cover}
++
+\text{canonical legality}
+\tag{8.1}
+$$
+
+alone. Theorems 4.1 and 5.1 give exact legal realizations, including large cubes and rigid height-one realizations.
+
+A complete target decider cannot be obtained from
+
+$$
+Q_{\mathrm{ph}}
+\quad\text{or}\quad
+Q_{\mathrm{supp}}
+\tag{8.2}
+$$
+
+because the endpoint residue does not factor through either.
+
+No proper positive legal descent follows from the carrier: the same carrier state is shared by distinct ideals and distinct endpoint residues, and no carrier-defined deletion has been shown to preserve neutrality, containment, positivity, and decoding.
+
+## What remains possible
+
+An independently derived theorem may still prove that **aligned** members of these legal phase fibers do not exist. The legal aliases constructed above need not satisfy
+
+$$
+D\mid\rho(w(L)).
+$$
+
+Therefore they refute legality-only phase closure, not target-aligned closure.
+
+The exact missing input is now:
+
+$$
+\boxed{
+\text{an independently target-sensitive theorem inside a fixed phase/support fiber.}
+}
+\tag{8.3}
+$$
+
+That input must distinguish the full-\(D\) anchor among legal interior-height aliases without importing the endpoint residue itself.
+
+---
+
+# 9. Newly isolated target-alignment language
+
+Under the factorization premise of Corollary 3.2, every zero has
+
+$$
+L=\mathbf1_S
+$$
+
+for a monomer–dimer support \(S\). Its endpoint is exactly
+
+$$
+\boxed{
+\rho(w(\mathbf1_S))
+=
+\rho_{\mathrm{mech}}
+-
+\sum_{t\in S}
+2^{m_t-1}3^{u-t-1}.
+}
+\tag{9.1}
+$$
+
+Therefore the factorization-compatible target becomes
+
+$$
+\boxed{
+\sum_{t\in S}
+2^{m_t-1}3^{u-t-1}
+\equiv
+\rho_{\mathrm{mech}}
+\pmod D,
+}
+\tag{9.2}
+$$
+
+subject simultaneously to:
+
+1. the monomer–dimer legal grammar;
+2. the canonical root;
+3. the complete rooted phase-cover condition;
+4. the distinguished label \(0\);
+5. any independently imported positive integral genealogy.
+
+The weights satisfy the deterministic absolute-phase relation
+
+$$
+\frac{
+2^{m_{t+1}-1}3^{u-t-2}
+}{
+2^{m_t-1}3^{u-t-1}
+}
+=
+\frac{2^{1+a_t}}3
+\in
+\left\{\frac23,\frac43\right\}.
+\tag{9.3}
+$$
+
+Thus the newly motivated Front B object is an **anchored \(2/3\)–\(4/3\) monomer–dimer endpoint problem**, not another phase-cover count.
+
+Equation (9.2) is only the exact reduced endpoint identity; it is not itself an exclusion theorem. The next substantive theorem would need an independent inverse principle, such as:
+
+$$
+\begin{aligned}
+&\text{monomer–dimer legality}
++\text{ rooted phase cover}\\
+&\qquad\Longrightarrow
+\text{the anchored weighted sum cannot equal }
+\rho_{\mathrm{mech}}\pmod D,
+\end{aligned}
+\tag{9.4}
+$$
+
+or a theorem that an aligned solution forces a proper positive legal deletion.
+
+This is the minimal surviving premise exposed by the paired round.
+
+---
+
+# 10. Paired-track disposition
+
+## `IA-14.2/D1E` — Phase-survivor closure
+
+**Not discharged.**
+
+Complete rooted phase cover is legally realizable, even by:
+
+* a \(z-2\)-dimensional fixed-support legal cube;
+* height-one singleton support fibers;
+* distinct same-carrier words with unit-separated endpoint residues.
+
+Therefore no contradiction follows from the carrier and canonical legality alone.
+
+Distinguished alignment or integral genealogy remains necessary.
+
+## `IA-14.2/D1I` — Phase-carrier unavailability
+
+**Substantively advanced.**
+
+Proved:
+
+$$
+\chi_D\text{ does not factor through }Q_{\mathrm{ph}}
+\text{ or }Q_{\mathrm{supp}}.
+$$
+
+For \(Z_0\), proved the exact alternative:
+
+$$
+Z_0\text{ factors}
+\Longrightarrow
+\text{all zeros are reconstructive monomer–dimer bridges}.
+$$
+
+Thus the carrier is unavailable as a genuinely lossy complete zero decider unless a new theorem first collapses the zero population to the reconstructive branch.
+
+## `IA-14.2/D4` — Tandem consideration
+
+**Satisfied.**
+
+The closure side attempted a legality/cover contradiction and met exact legal realizations. The intractability side then proved endpoint aliasing and identified precisely what a hypothetical zero-factorization theorem would have to force. The resulting route is into distinguished target alignment, not further component arithmetic.
+
+## `IA-14.2/D5` — Exact method-class boundary
+
+For the declared observation algebra \(\mathfrak A(Q_{\mathrm{ph}})\) and its support enrichment:
+
+* arbitrary permitted composition remains constant on each observation fiber;
+* explicit same-fiber legal inputs have different endpoint residues;
+* the natural enrichment is aliasing or reconstructive.
+
+This is composition-stable endpoint nonidentifiability, not a numerical resource lower bound.
+
+---
+
+## 11. Computation disposition
+
+No computation is proposed.
+
+The governing Direction 14.2 has no active compute companion and authorizes future computation only after an exact carrier, closure or general-mechanism target, witness rules, and structural stop condition are stated. 
+
+The present round already proves the carrier-level realization and aliasing mechanisms analytically. A finite census of additional cover patterns would not change their logical status. The next admissible work is theoretical: an independent full-\(D\) inverse theorem for the anchored monomer–dimer language, or a target-sensitive theorem on interior-height aliases that avoids both endpoint tautology and exact-state reconstruction.
+

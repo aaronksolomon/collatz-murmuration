@@ -1,0 +1,1329 @@
+# Where the new push lands
+
+The variational probe reveals something stronger than a finite pattern: the entire fixed-bottom-count variational problem has an exact all-row solution. It is not the remaining hard part of extremal rigidity.
+
+Two further reductions emerge:
+
+1. The legal-cell weights form an exact **critical-slope energy spectrum** on the Frobenius triangle. The observed minimizing bridges are simply the lowest vertices of a multiplicative Christoffel walk.
+2. Every exact carry can be reduced arithmetically to a primitive ({2,3})-unit support touching both valuation seams. On the cycle-facing domain, a primitive exact carry cannot be principal; it must be genuinely multi-corner.
+
+Thus the remaining obstruction is no longer “find the minimizing legal shape” or “force some large filter.” It is:
+
+[
+\boxed{
+\text{residue-compatible nested decoration}
+\quad+\quad
+\text{legality-preserving primitive carry completion}.
+}
+]
+
+The current OAC file correctly remains an active results layer rather than a completed exclusion. 
+
+---
+
+# I. Exact solution of the variational problem
+
+The OAC normalization is
+
+[
+\operatorname{wt}*{+}(a,b)=2^{u+a-b}3^b,
+\qquad
+\kappa(a,b)=\frac{\operatorname{wt}*{+}(a,b)}{24},
+\qquad
+S_{+}(I)=\sum_{x\in I}\kappa(x).
+]
+
+Thus (S_{+}=W_{+}/24). 
+
+For a temporal bottom-layer cell ((t,1)), put
+
+[
+\widehat q_t
+:=
+\kappa(t,1)
+===========
+
+2^{t+U_t-3}3^{u-t-1},
+\qquad
+U_t=\left\lfloor\frac{tz}{u}\right\rfloor.
+\tag{1}
+]
+
+This follows directly from the exact temporal/Frobenius cell weight. 
+
+## 1. Ambient bottom spectrum
+
+Since
+
+[
+\frac zu>\log_2 3-1>\frac12,
+]
+
+the mechanical increment word has no consecutive zeros. Its rises before the terminal endpoint occur at
+
+[
+\tau_k:=\left\lceil\frac{ku}{z}\right\rceil,
+\qquad
+1\le k\le z-1.
+\tag{2}
+]
+
+Equivalently,
+
+[
+U_{\tau_k}-U_{\tau_k-1}=1.
+]
+
+The ambient minimal cells of the closed Frobenius triangle are exactly
+
+[
+\beta_k
+=======
+
+\bigl(k,u-\tau_k\bigr),
+\qquad
+1\le k\le z-1,
+\tag{3}
+]
+
+and their normalized weights are
+
+[
+q_k
+:=
+\kappa(\beta_k)
+===============
+
+2^{\tau_k+k-3}3^{u-\tau_k-1}.
+\tag{4}
+]
+
+These (q_k) are pairwise distinct because their (3)-adic orders (u-\tau_k-1) are distinct.
+
+The OAC bottom formula is precisely the temporal realization of these ambient minima. 
+
+## 2. Exact variational theorem
+
+Let
+
+[
+q_{[1]}<q_{[2]}<\cdots<q_{[z-1]}
+]
+
+be the increasing rearrangement of the weights in (4).
+
+Then, on **every positive row**, coprime or noncoprime,
+
+[
+\boxed{
+\mathcal E_b^{S}(n,u)
+:=
+\min_{\substack{I\text{ legal}\b_{\min}(I)=b}}
+S_{+}(I)
+========
+
+\sum_{i=1}^{b}q_{[i]},
+\qquad
+1\le b\le z-1.
+}
+\tag{5}
+]
+
+Moreover, the minimizer is unique. It is the height-one profile supported on the phases corresponding to the (b) smallest (q_k).
+
+### Proof
+
+This is fundamentally a finite-poset fact.
+
+If (I) is an order ideal in any finite poset, then every minimal element of (I) is an ambient minimal element: if (y<x) existed in the ambient poset, downward closure would put (y) in (I), contradicting minimality of (x).
+
+Thus an ideal with (b) bottom cells contains (b) ambient minimal cells. Since all cell weights are positive,
+
+[
+S_{+}(I)
+\ge
+\sum_{x\in\operatorname{Min}(I)}\kappa(x)
+\ge
+\sum_{i=1}^{b}q_{[i]}.
+]
+
+Conversely, any subset of ambient minimal cells is itself an order ideal. Choosing the (b) lightest gives equality. Distinctness of the (q_k) makes the minimizer unique. (\square)
+
+This theorem uses only the common weighted-Ferrers model, so sheet labels remain present on noncoprime rows even though the scalar variational value is common. 
+
+## 3. It exactly explains the probe
+
+For ((u,z)=(7,5)),
+
+[
+(\tau_k)=(2,3,5,6),
+\qquad
+(q_k)=(81,108,96,128).
+]
+
+Hence
+
+[
+\mathcal E_2^{S}=81+96=177,
+\qquad
+24\mathcal E_2^{S}=4248,
+]
+
+with support ({2,5}), exactly the reported bridge
+
+[
+[0,0,1,0,0,1,0,0].
+]
+
+Likewise,
+
+[
+\mathcal E_4^{S}=81+96+108+128=413,
+\qquad
+24\mathcal E_4^{S}=9912.
+]
+
+For ((u,z)=(9,7)),
+
+[
+(q_k)=(729,972,1296,1152,1536,2048),
+]
+
+so
+
+[
+\mathcal E_3^{S}=729+972+1152=2853,
+\qquad
+24\mathcal E_3^{S}=68472,
+]
+
+and
+
+[
+\mathcal E_6^{S}=7733,
+\qquad
+24\mathcal E_6^{S}=185592.
+]
+
+### Normalization audit
+
+The probe’s displayed numbers are therefore (W_{+})-values, not (S_{+})-values:
+
+[
+W_{+}=24S_{+}.
+]
+
+The CSV/JSONL fields should either be renamed to (W_{+}), or divided by (24) if they are intended to represent the stated (\mathcal E_b).
+
+I independently replayed exactly the stated domain:
+
+[
+18\text{ rows},\qquad
+98{,}655\text{ nonzero profiles},\qquad
+98\text{ bottom strata}.
+]
+
+Formula (5) and uniqueness matched all (98) strata. No larger search was run.
+
+---
+
+# II. The second-minimum phenomenon is exact as well
+
+Let (B_b) be the minimizing set of bottom phases from (5). The next distinct variational value is obtained by the cheapest of only three elementary moves.
+
+Write (q_{[b]}) for the largest selected bottom weight and (q_{[b+1]}) for the smallest unselected one. Then
+
+[
+\boxed{
+\mathcal E_b^{S,(2)}-\mathcal E_b^{S}
+=====================================
+
+\min
+\left{
+\begin{array}{l}
+q_{[b+1]}-q_{[b]},[2mm]
+\widehat q_{t+1}
+\quad(t\in B_b,\ a_t=0),[2mm]
+q_t/2
+\quad(t-1,t\in B_b)
+\end{array}
+\right},
+}
+\tag{6}
+]
+
+with nonexistent alternatives omitted.
+
+The three terms have transparent meanings:
+
+* **bottom swap:** replace the heaviest selected ambient minimum by the lightest unselected one;
+* **horizontal excitation:** add the height-one follower after a selected phase across a zero mechanical increment;
+* **vertical excitation:** add the height-two cell above (t), which is legal exactly when the predecessor (t-1) is already selected.
+
+Any other legal ideal either has a different bottom set or contains one of these first cover moves, so it costs at least the corresponding amount.
+
+The small replay matched (6) in every stratum. Its smallest normalized excitation is
+
+[
+1,
+]
+
+which appears in the raw data as
+
+[
+24.
+]
+
+Thus the probe’s sharpest second-minimum gap is not an unexplained numerical regularity; it is the normalization quantum of the first legal excitation.
+
+This is useful as a stability theorem, but it also shows the limit of the variational direction: the unconstrained minimizers and their first excitations are now completely understood.
+
+---
+
+# III. The critical-slope energy identity
+
+There is a broader geometric identity behind the spectrum.
+
+For a cell (x=(a,b)), define its Frobenius depth
+
+[
+g(x):=uz-au-bz\ge0
+\tag{7}
+]
+
+and its tilted depth
+
+[
+\Phi_\varepsilon(x)
+:=
+g(x)+\varepsilon_{n,u}b,
+\qquad
+\varepsilon_{n,u}=n-u\log_2 3.
+\tag{8}
+]
+
+Then the normalized positive weight has the exact form
+
+[
+\boxed{
+\kappa(a,b)
+===========
+
+\frac{2^n}{24},
+2^{-\Phi_\varepsilon(a,b)/u}.
+}
+\tag{9}
+]
+
+### Derivation
+
+Since
+
+[
+\log_2\kappa
+============
+
+u+a-b-3+(b-1)\log_2 3
+]
+
+and
+
+[
+\log_2 3-1
+==========
+
+\frac{z-\varepsilon_{n,u}}u,
+]
+
+one obtains
+
+[
+\log_2\kappa
+============
+
+n-3-\log_2 3
+-\frac{g+\varepsilon_{n,u}b}{u}.
+]
+
+Exponentiating gives (9).
+
+## Interpretation
+
+At the unrealizable exact critical slope
+
+[
+\frac zu=\log_2 3-1,
+\qquad
+\varepsilon_{n,u}=0,
+]
+
+the Frobenius hypotenuse (g=0) is an exact isoweight line.
+
+On a positive row, (\varepsilon_{n,u}>0) introduces a small tilt along the (b)-direction. Thus the arithmetic determinant gap and the geometry of the Frobenius triangle are not two separate effects:
+
+[
+\boxed{
+\varepsilon_{n,u}
+\text{ is exactly the tilt between the legal boundary and the weight levels.}
+}
+]
+
+This explains why purely Archimedean optimization is delicate. The cell geometry is almost aligned with the exponential weight geometry precisely because the Collatz row is close to
+
+[
+2^n=3^u.
+]
+
+---
+
+# IV. The bottom spectrum is a multiplicative Christoffel walk
+
+For the ambient bottom cell (\beta_k), put
+
+[
+r_k:=z\tau_k-ku,
+\qquad
+0\le r_k<z.
+\tag{10}
+]
+
+Then
+
+[
+g(\beta_k)=r_k
+]
+
+and
+
+[
+\boxed{
+q_k
+===
+
+\frac{3^{u-1}}8,
+2^{(\varepsilon_{n,u}\tau_k-r_k)/u}
+===================================
+
+\frac{2^n}{24},
+2^{-[r_k+\varepsilon_{n,u}(u-\tau_k)]/u}.
+}
+\tag{11}
+]
+
+On a coprime row, the (r_k) permute
+
+[
+1,2,\ldots,z-1.
+]
+
+On a noncoprime row,
+
+[
+r_k=0
+\iff
+k=\ell z_0
+\iff
+\tau_k=\ell u_0,
+\qquad
+1\le\ell<d.
+\tag{12}
+]
+
+So the distinguished sheet-seam cells are exactly the zero-depth members of the same bottom spectrum. They are not a second kind of object.
+
+Because (1<u/z<2),
+
+[
+\tau_{k+1}-\tau_k\in{1,2},
+]
+
+and therefore
+
+[
+\boxed{
+\frac{q_{k+1}}{q_k}
+===================
+
+\begin{cases}
+4/3,&\tau_{k+1}-\tau_k=1,[1mm]
+8/9,&\tau_{k+1}-\tau_k=2.
+\end{cases}
+}
+\tag{13}
+]
+
+The endpoints are
+
+[
+q_1=3^{u-3},
+\qquad
+q_{z-1}=2^{n-5},
+\qquad
+\frac{q_{z-1}}{q_1}
+===================
+
+\frac{27}{32}\Lambda_{n,u}.
+\tag{14}
+]
+
+Thus the exact variational minimizer is obtained by selecting the (b) lowest vertices of a balanced multiplicative walk with steps (4/3) and (8/9).
+
+This is the proper broad frame for the data:
+
+[
+\boxed{
+\text{bottom variational geometry}
+==================================
+
+\text{order statistics of a Sturmian multiplicative cocycle}.
+}
+]
+
+---
+
+# V. What extremal rigidity becomes
+
+The preceding theorem solves only the undecorated bottom problem. A full legal ideal has a canonical bottom-core plus decoration.
+
+Let
+
+[
+B(I):=\operatorname{Min}(I)
+]
+
+and let (K_{B(I)}) be the height-one legal ideal consisting only of those bottom cells. Then
+
+[
+I
+=
+
+K_{B(I)}
+\sqcup
+F^\uparrow(I),
+\qquad
+F^\uparrow(I):=I\setminus B(I),
+\tag{15}
+]
+
+where (F^\uparrow(I)) is a removable upper filter. Therefore
+
+[
+\boxed{
+S_{+}(I)
+========
+
+Q(B(I))+T(I),
+}
+\tag{16}
+]
+
+with
+
+[
+Q(B):=\sum_{\beta_k\in B}q_k,
+\qquad
+T(I):=S_{+}\bigl(F^\uparrow(I)\bigr).
+\tag{17}
+]
+
+There is also an exact nested-layer expansion. If
+
+[
+J_h:={t:L_t\ge h},
+]
+
+then every (J_h) is a legal binary profile and
+
+[
+\boxed{
+S_{+}(I(L))
+===========
+
+\sum_{h=1}^{H}
+2^{1-h}
+\sum_{t\in J_h}\widehat q_t.
+}
+\tag{18}
+]
+
+Hence every legal profile is a nested dyadic decoration of its height-one support.
+
+## 1. Exact ground/rung-one spectral split
+
+A full-zero rung satisfies
+
+[
+S_{+}(I_j)=G+jD,
+\qquad
+0<G<D.
+]
+
+The ladder and the order-Apéry formulation are proved uniformly in OAC. 
+
+For a cycle-facing ground ideal,
+
+[
+S_{+}(I_0)=G.
+]
+
+Every bottom cell therefore satisfies
+
+[
+q_k<G.
+\tag{19}
+]
+
+The inequality is strict on the cycle-facing domain: the coprime branch has many bottoms, and a noncoprime full-zero ideal cannot have only one bottom. 
+
+For a no-wrap rung-one ideal,
+
+[
+S_{+}(I_1)=G+D
+]
+
+and
+
+[
+S_{+}(I_1)-\kappa_{\min}^{\mathrm{bot}}(I_1)<D.
+]
+
+Consequently,
+
+[
+\kappa_{\min}^{\mathrm{bot}}(I_1)>G,
+]
+
+so every bottom satisfies
+
+[
+q_k>G.
+\tag{20}
+]
+
+Thus (G) is an exact spectral separator:
+
+[
+\boxed{
+\begin{array}{c|c}
+\text{ground atom}&B(I)\subset{q_k<G}[1mm]
+\text{no-wrap rung-one atom}&B(I)\subset{q_k>G}.
+\end{array}
+}
+\tag{21}
+]
+
+## 2. The correct coprime ER target
+
+The remaining coprime ER theorem can now be weakened and sharpened to a bottom-spectrum crossing statement.
+
+Let (L_0) and (L_1) denote the unique possible decoded profiles on rungs zero and one.
+
+It suffices to prove:
+
+[
+\boxed{
+L_0\text{ legal and cycle-facing}
+\Longrightarrow
+\exists,t\in B(L_0):\widehat q_t\ge G,
+}
+\tag{CER-0}
+]
+
+and
+
+[
+\boxed{
+L_1\text{ legal, no-wrap, and cycle-facing}
+\Longrightarrow
+\exists,t\in B(L_1):\widehat q_t\le G.
+}
+\tag{CER-1}
+]
+
+These contradict (19) and (20), respectively.
+
+This is a considerably cleaner target than proving another lower bound for (\mathcal E_b). The exact numerator decoder determines (L_j) uniquely; the question is whether its bottom set can remain entirely on one side of the Christoffel energy threshold (G).
+
+So the coprime no-wrap problem is now:
+
+[
+\boxed{
+\text{a deterministic decoder cannot produce a one-sided bottom spectrum.}
+}
+]
+
+The natural tools are the first and last mixed-radix contacts, not further unconstrained variational estimates.
+
+---
+
+# VI. Exact carries: primitive normalization
+
+The exposed branch should be treated simultaneously at every possible skip, not only at (D).
+
+Let (m\ge1) be a prospective rung skip. Choose an inclusion-minimal upper filter satisfying
+
+[
+S_{+}(F)\ge mD,
+]
+
+and write
+
+[
+e_m(F):=S_{+}(F)-mD\ge0.
+\tag{22}
+]
+
+If (r=\operatorname{corn}(F)\ge2), the OAC first-crossing proof applies verbatim with (D) replaced by (mD):
+
+[
+\boxed{
+mD
+\le
+S_{+}(F)
+<
+\frac{r}{r-1}mD,
+}
+\tag{23}
+]
+
+and therefore
+
+[
+\boxed{
+0\le e_m(F)<\frac{mD}{r-1}.
+}
+\tag{24}
+]
+
+For (m=1), this specializes to OAC-R5. 
+
+An order-Apéry atom has
+
+[
+e_m(F)>0
+]
+
+for every attainable threshold (mD), (1\le m\le j). Thus the exposed problem is a simultaneous positive-overshoot problem over the determinant lattice
+
+[
+D,2D,\ldots,jD.
+]
+
+## 1. Primitive exponent support
+
+For a cell (x=(a,b)), define its monomial exponents
+
+[
+A(x):=u+a-b-3,
+\qquad
+B(x):=b-1.
+\tag{25}
+]
+
+Then
+
+[
+\kappa(x)=2^{A(x)}3^{B(x)}.
+]
+
+For a filter (F), put
+
+[
+A_0:=\min_{x\in F}A(x),
+\qquad
+B_0:=\min_{x\in F}B(x).
+\tag{26}
+]
+
+If (F) is an exact (mD)-carry,
+
+[
+S_{+}(F)=mD,
+]
+
+then its endpoint root jump is (4m). The exact positive-filter divisibility gives
+
+[
+2^{A_0}3^{B_0}\mid m.
+\tag{27}
+]
+
+Indeed, SDP-R18f gives
+
+[
+2^{P_F-1}3^{Q_F-1}\mid\Delta_F^x,
+]
+
+with (P_F=A_0+3), (Q_F=B_0+1), and here (\Delta_F^x=4m). 
+
+Consequently the normalized monomial support
+
+[
+\left{
+\bigl(A(x)-A_0,\ B(x)-B_0\bigr):
+x\in F
+\right}
+\tag{28}
+]
+
+has total weight
+
+[
+\frac{m}{2^{A_0}3^{B_0}}D
+\tag{29}
+]
+
+and touches both coordinate axes.
+
+This is an exact arithmetic primitive core.
+
+The remaining difficulty is not divisibility. It is whether the shifted exponent support still corresponds to a legal removable filter in the Frobenius triangle. That is precisely the carry-open/carry-locked fracture:
+
+[
+\boxed{
+\begin{array}{c}
+\text{arithmetic primitive normalization}\
+\Downarrow\
+\text{does it remain legal and order-realizable?}
+\end{array}
+}
+]
+
+This is the most natural modern formulation of the legality-preserving carry problem.
+
+---
+
+# VII. Primitive seam-to-seam carries cannot be principal
+
+A particularly clean new result occurs when
+
+[
+\gcd(m,6)=1.
+]
+
+Then (27) forces
+
+[
+A_0=B_0=0.
+\tag{30}
+]
+
+Equivalently, the exact carry touches both valuation seams.
+
+## 1. Its front cell is unique
+
+The equation (A(x)=0) is
+
+[
+u+a-b-3=0.
+]
+
+Within the positive Frobenius triangle, its unique solution is
+
+[
+f=(1,u-2).
+\tag{31}
+]
+
+In temporal coordinates this is exactly
+
+[
+(t,h)=(2,1).
+]
+
+The condition (B_0=0) says that the filter also reaches some cell with
+
+[
+b=1,
+]
+
+hence temporal phase (u-1).
+
+Therefore every exact skip with (\gcd(m,6)=1) spans the complete binary–ternary corridor:
+
+[
+\boxed{
+p=2,\qquad q=u-1.
+}
+\tag{32}
+]
+
+This is the conceptual reason the neutral-skip replay found that every skip prime to (6) joined both seams.
+
+## 2. Principal primitive carry equation
+
+Suppose such a filter were principal.
+
+Since (f=(1,u-2)) is an ambient minimal cell, a principal upper filter containing (f) must be generated by (f). Because it also reaches (b=1), it is exactly the vertical chain
+
+[
+F_{\mathrm{vert}}
+=================
+
+{(1,b):1\le b\le u-2}.
+]
+
+Its normalized mass is
+
+[
+\begin{aligned}
+S_{+}(F_{\mathrm{vert}})
+&=
+\sum_{b=1}^{u-2}
+2^{u-b-2}3^{b-1}\
+&=
+3^{u-2}-2^{u-2}.
+\end{aligned}
+\tag{33}
+]
+
+Thus a principal primitive skip (m) must satisfy
+
+[
+\boxed{
+3^{u-2}-2^{u-2}=m(2^{u+z}-3^u).
+}
+\tag{34}
+]
+
+Equivalently,
+
+[
+\boxed{
+2^{u-2}\bigl(m2^{z+2}+1\bigr)
+=============================
+
+3^{u-2}(9m+1).
+}
+\tag{35}
+]
+
+Taking valuations gives the simultaneous pins
+
+[
+\boxed{
+\nu_2(9m+1)=u-2,
+\qquad
+\nu_3(m2^{z+2}+1)=u-2.
+}
+\tag{36}
+]
+
+In particular,
+
+[
+\boxed{
+m\ge\frac{2^{u-2}-1}{9}.
+}
+\tag{37}
+]
+
+### Unit carry
+
+For (m=1), (36) forces (u=3). Positivity then forces (z=2), but
+
+[
+S_{+}(F_{\mathrm{vert}})=1,
+\qquad
+D=5.
+]
+
+Hence:
+
+[
+\boxed{
+\text{No positive row admits a principal exact unit carry.}
+}
+\tag{38}
+]
+
+This is unconditional.
+
+## 3. Cycle-facing consequence for every primitive skip
+
+The existing mechanical-floor and determinant estimates give a polynomial rung window. Explicitly,
+
+[
+j
+<
+\frac{250}{3}n^{14.3}.
+\tag{39}
+]
+
+This follows from the IA mechanical-floor estimate and the positive determinant lower bound.  
+
+Any skip satisfies (m\le j). But (37) is exponential in (u), while (39) is polynomial in (n<2u). On the cycle-facing domain,
+
+[
+u>1.375\times10^{11},
+]
+
+so the two bounds are overwhelmingly incompatible. 
+
+Therefore:
+
+[
+\boxed{
+\begin{gathered}
+\text{No cycle-facing positive row, coprime or noncoprime,}\
+\text{admits a principal exact carry whose skip }m
+\text{ is coprime to }6.
+\end{gathered}
+}
+\tag{40}
+]
+
+Every primitive seam-to-seam carry must have at least two filter corners.
+
+This promotes the replay’s absence of principal intervals from calibration to theorem on the principal primitive branch.
+
+---
+
+# VIII. The exposed branch now has a cleaner arithmetic fracture
+
+The appropriate classification is by the (2)- and (3)-adic content of the skip (m), not by coprimality of the row.
+
+## 1. Primitive skips
+
+[
+\gcd(m,6)=1.
+]
+
+These touch both seams:
+
+[
+p=2,\qquad q=u-1.
+]
+
+They are nonprincipal on the cycle-facing domain. The first unresolved case is therefore **two-corner primitive carry**.
+
+If the ordered generators are
+
+[
+c_1=f=(1,u-2),
+\qquad
+c_2=(a,b),
+]
+
+the exact path has only three principal tokens:
+
+[
+P_{I,f}
++
+P_{I,c_2}
+---------
+
+P_{I,f\vee c_2}.
+\tag{41}
+]
+
+This is the cleanest bounded-corner MCC target now available.
+
+## 2. Imprimitive skips
+
+Write
+
+[
+m=2^\alpha3^\beta m_{\mathrm{prim}},
+\qquad
+\gcd(m_{\mathrm{prim}},6)=1.
+]
+
+The exact carry begins inside an (O(\alpha)) binary front window and ends inside an (O(\beta)) ternary terminal window. The common monomial factor can be stripped arithmetically, producing the primitive exponent support (28).
+
+The missing theorem is:
+
+> **Legality-preserving primitive carry normalization.**
+> After removing the common (2^\alpha3^\beta) factor from an exact neutral filter, either the shifted exponent support is realized by a legal primitive carry, or the failure of legal realization gives a direct carry-lock contradiction for the full-zero parent.
+
+This statement would collapse all imprimitive skips to the primitive seam-to-seam branch. It is a more precise target than a general carry-completion theorem because it says exactly what must survive normalization and exactly what constitutes the obstruction.
+
+## 3. Large-corner versus bounded-corner remains the secondary split
+
+For an (r)-corner first crossing at threshold (mD),
+
+[
+0<e_m(F)<\frac{mD}{r-1}
+]
+
+whenever the hit is not exact.
+
+Thus:
+
+* bounded (r): a sparse (2r-1)-token arithmetic equation;
+* large (r): an extremely small positive overshoot above (mD).
+
+But the main invariant should be the **carry-defect profile**
+
+[
+\mathbf e(I)
+============
+
+\bigl(e_1(I),e_2(I),\ldots,e_j(I)\bigr),
+\tag{42}
+]
+
+not a single first crossing at (D). An exposed order-Apéry atom is exactly a parent for which every attainable component is strictly positive.
+
+---
+
+# IX. A unified order-spectrum formulation
+
+For a legal ideal (I), define its upper-filter mass spectrum
+
+[
+\mathscr U(I)
+:=
+\left{
+S_{+}(F):
+F\subsetneq I\text{ an upper filter}
+\right}.
+\tag{43}
+]
+
+Then
+
+[
+I_j\text{ has a lower full-zero child}
+\iff
+\mathscr U(I_j)
+\cap
+D{1,\ldots,j}
+\ne\varnothing.
+\tag{44}
+]
+
+An order-Apéry atom is therefore a legal ideal whose upper-filter spectrum misses every relevant determinant multiple.
+
+This unifies the two sides of OAC:
+
+* (\mathcal E_b) is the lower envelope of the ideal spectrum at fixed bottom number;
+* OAC-R5 controls the first overshoot of the upper-filter spectrum past determinant multiples;
+* mixed-radix contact controls the valuation seams of an exact spectral hit.
+
+There is also a canonical energy filtration. Since
+
+[
+\kappa(a,b)
+===========
+
+\text{const}\cdot2^a(3/2)^b
+]
+
+is strictly increasing in both (a) and (b), it is strictly order-reversing under the reverse product order. Hence
+
+[
+F_\theta
+:=
+{x\in I:\kappa(x)\le\theta}
+\tag{45}
+]
+
+is always an upper filter.
+
+As (\theta) increases, these filters form a canonical legal chain, adding cells from lightest to heaviest. More generally, every upper filter is a prefix of some reverse linear extension of the cell poset.
+
+Thus MCC can be reformulated as:
+
+[
+\boxed{
+\text{some poset-compatible prefix sum must hit }mD.
+}
+\tag{46}
+]
+
+Different linear extensions differ by adjacent swaps of incomparable cells. Consequently, carry completion is naturally a **braid/exchange problem on linear extensions**, with the mixed-radix front/rear corridor constraining which exchanges can lead to exact residue zero.
+
+This is likely a more durable global frame than treating principal cones, cap paths, and arbitrary filters as separate mechanisms.
+
+---
+
+# X. The remaining coprime/noncoprime fracture
+
+Most of the obstruction is now common. The genuine gcd split is narrower.
+
+## Common longitudinal problem
+
+On every positive row:
+
+* the same weighted triangle applies;
+* the same bottom spectrum (q_k) applies;
+* the same rung ladder (G+jD) applies;
+* no-wrap atoms lie only on rungs zero or one;
+* exact carries admit the same primitive exponent normalization;
+* primitive carries are seam-to-seam and nonprincipal on the cycle-facing domain.
+
+OAC already proves the all-row common model, no-wrap reduction, and conditional ER/MCC closure spine.  
+
+## Coprime-specific edge
+
+There is no transverse sheet degree of freedom. The remaining no-wrap problem is purely:
+
+[
+\boxed{
+\text{Can the unique rung-zero or rung-one decoder remain entirely on one side of }G?
+}
+]
+
+The remaining exposed problem is:
+
+[
+\boxed{
+\text{Can every poset-compatible determinant crossing have positive carry defect?}
+}
+]
+
+## Noncoprime-specific edge
+
+The seam cells are exactly the bottom-spectrum points with (r_k=0). A nonempty pure-seam subset cannot be full-(D) neutral. 
+
+A sheet-periodic profile reduces to a shorter proper-power word. A nonperiodic cofactor-admissible profile pays the exact transverse oscillation gap and the resulting macroscopic loss floor. 
+
+Therefore the genuinely new noncoprime phenomenon is only:
+
+[
+\boxed{
+\text{a scalar longitudinal carry whose primitive normalization also breaks sheet symmetry.}
+}
+]
+
+The sharp no-wrap theorem needed there is correspondingly narrow:
+
+> **Two-rung sheet rigidity.**
+> If a least-period noncoprime full-zero ideal lies on rung (0) or on a no-wrap rung (1), and its bottom spectrum is one-sided as in (21), then its sheet slices are constant.
+
+That would reduce it to a proper power and hence to the shorter row. It is weaker and more targeted than asserting that every noncoprime profile of mass below (2D) is sheet-periodic.
+
+For the exposed branch, the needed theorem is a sheet-compatible version of primitive carry normalization. If scalar normalization fails to preserve sheet labels, the transverse oscillation identity should supply the obstruction.
+
+---
+
+# XI. The cleanest next closure sequence
+
+## 1. Promote the exact variational layer
+
+The following are ready for proof audit and promotion:
+
+1. exact all-row formula (5);
+2. unique minimizing bottom profile;
+3. critical-slope energy identity (9);
+4. multiplicative Christoffel walk (13);
+5. exact second-excitation formula (6);
+6. normalization correction (W_{+}=24S_{+}).
+
+This closes the unconstrained variational program completely.
+
+## 2. Promote primitive principal-carry exclusion
+
+The unconditional unit statement (38) and the cycle-facing primitive statement (40) are direct consequences of existing OAC/SDP results plus the polynomial rung window.
+
+This removes principal primitive carries from MCC.
+
+## 3. Attack the two-corner primitive carry
+
+This is now the first nontrivial exposed case:
+
+[
+\gcd(m,6)=1,
+\qquad
+\operatorname{corn}(F)=2,
+\qquad
+c_1=(1,u-2).
+]
+
+It has a three-token path and exact front-to-terminal contact. One should derive its complete parent-truncated normal form and then apply:
+
+* complementary sparse resultants;
+* exact (2)-/(3)-adic contact;
+* the polynomial bound on (m);
+* order constraints on the second corner and the join.
+
+This is much narrower than general bounded-corner MCC.
+
+## 4. Attack coprime ER through spectral crossing
+
+Do not continue primarily by strengthening (\mathcal E_b). The correct target is CER-0/CER-1: prove that the unique decoded bottom set crosses the threshold (G).
+
+The exact Christoffel score
+
+[
+\varepsilon_{n,u}\tau_k-r_k
+]
+
+gives the one-dimensional coordinate in which to state this. The mixed-radix decoder gives the arithmetic order in which bottom phases are forced. The theorem should couple those two orders.
+
+## 5. Build the normalization induction for imprimitive carries
+
+For (m=2^\alpha3^\beta m_{\mathrm{prim}}), strip the common exponent factor. Then prove:
+
+* legal normalization to a primitive carry; or
+* a boundary-lock contradiction.
+
+This is the clearest point at which the CTF digit/debt recursion, OAC mixed-radix contact, and semimodule order should meet.
+
+## 6. Add the noncoprime sheet-rigidity clause
+
+Once the longitudinal primitive carry theorem is established, the sheet branch should require only:
+
+* proper-period reduction;
+* transverse oscillation for a nonconstant sheet vector;
+* pure-seam exclusion;
+* incompatibility of transverse energy with a two-rung or normalized primitive carry.
+
+---
+
+# Final orientation
+
+The variational probe does not open another large empirical program. It closes one theoretical subproblem.
+
+The common positive obstruction is now best viewed as a weighted distributive-lattice spectrum:
+
+[
+\boxed{
+\text{legal ideal}
+\longmapsto
+\text{bottom Christoffel spectrum}
++
+\text{nested dyadic decoration}
++
+\text{upper-filter carry spectrum}.
+}
+]
+
+The three remaining mechanisms are:
+
+[
+\boxed{
+\begin{aligned}
+&\textbf{ER:}&&
+\text{the unique low-rung decoder cannot remain in one spectral tail};\
+&\textbf{MCC:}&&
+\text{the determinant-multiple crossing defects cannot all stay positive};\
+&\textbf{SDN:}&&
+\text{primitive carry normalization cannot coexist with sheet symmetry breaking}.
+\end{aligned}
+}
+]
+
+The strongest simplifications obtained here are:
+
+[
+\boxed{
+\mathcal E_b
+\text{ is solved exactly};
+}
+]
+
+[
+\boxed{
+\text{the Frobenius triangle and positive weights are aligned by one exact critical-slope energy};
+}
+]
+
+[
+\boxed{
+\text{every primitive exact carry is seam-to-seam and nonprincipal on the cycle-facing domain}.
+}
+]
+
+That leaves a much sharper closure edge: **multi-corner primitive carry completion and one-sided decoder exclusion**, with noncoprimality entering only through the legality of the sheet lift.

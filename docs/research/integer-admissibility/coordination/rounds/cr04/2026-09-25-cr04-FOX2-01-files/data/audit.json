@@ -1,0 +1,214 @@
+{
+  "c1": {
+    "discrepancies": 0,
+    "feasible": 68,
+    "omitted_unit_control": {
+      "X": 47,
+      "Y": 27,
+      "c": 4,
+      "d": 2,
+      "sigma": "3/2"
+    },
+    "tested": 43520
+  },
+  "environment": "3.13.5",
+  "profiles": {
+    "actual_periodic_root": "324118247780201730287/420491770248316829",
+    "actual_periodic_root_is_integer": false,
+    "full_R1_survivor": false,
+    "mechanical_occurrences": [
+      5,
+      17,
+      29,
+      34
+    ],
+    "omitted": "No cyclic gluing or remaining full R1 root/tuple gates claimed.",
+    "prescribed_open_port_differences": {
+      "17": "-1389574738500044222464/420491770248316829",
+      "5": "-74501798164092100608/420491770248316829"
+    },
+    "profile_statistics": [
+      {
+        "histogram": [
+          33,
+          8
+        ],
+        "rises": [
+          5,
+          11,
+          17,
+          23
+        ],
+        "terminal_gap": 1
+      },
+      {
+        "histogram": [
+          33,
+          8
+        ],
+        "rises": [
+          5,
+          11,
+          17,
+          23
+        ],
+        "terminal_gap": 1
+      }
+    ],
+    "profiles": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "row": [
+      65,
+      41
+    ],
+    "same_periodic_green_ports": false
+  },
+  "source_sha256": "2fd27750543b87558ca30ac3dda7190b03fa0478d09360cbc8be11da4e54a0c8",
+  "windows": {
+    "base_windows": [
+      {
+        "actual_fixed_states": {
+          "0": "1643",
+          "1": "2465",
+          "2": "1849",
+          "5": "1561",
+          "6": "1171",
+          "7": "1757"
+        },
+        "hidden_state_fraction": "6/7",
+        "normalized_states": [
+          "3286",
+          "2465",
+          "1849",
+          "2774",
+          "14566/7",
+          "3122",
+          "2342",
+          "1757"
+        ],
+        "root": 1643,
+        "sigma": "10/7",
+        "transfer_constant": 1357
+      },
+      {
+        "actual_fixed_states": {
+          "0": "4795",
+          "1": "7193",
+          "2": "5395",
+          "5": "4553",
+          "6": "3415",
+          "7": "5123"
+        },
+        "hidden_state_fraction": "1/7",
+        "normalized_states": [
+          "9590",
+          "7193",
+          "5395",
+          "8093",
+          "42491/7",
+          "9106",
+          "6830",
+          "5123"
+        ],
+        "root": 4795,
+        "sigma": "11/7",
+        "transfer_constant": 1405
+      }
+    ],
+    "determinant": 7,
+    "discrepancies": 0,
+    "exact_high_count_per_profile": 2,
+    "hidden_integer_gate_residue": "1",
+    "translated_windows": 64,
+    "weights": [
+      "3/7",
+      "4/7"
+    ]
+  }
+}

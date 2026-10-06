@@ -1,0 +1,29 @@
+{
+  "controls": {"product_permutation_passed": true,"unavoidable_prime_rejected": true},
+  "cube_product_equality_ruled_out": false,
+  "divisibility_operations": 464681,
+  "elapsed_seconds": 0.1372004720001314,
+  "input_sha256": "7ef43976fef4f9418defa3b395e38a8b7d7cb1fc54f167af3f571c2f15d5c960",
+  "object": "TF/R0 fixed R1 binary-choice cube",
+  "obstruction_primes": [],
+  "omitted": ["cross-window collision constraints in mixed selections","all primes not dividing the common root or its successor","all other anchors outside this fixed binary-choice cube"],
+  "prime_intervals": {
+    "5": {"all_minus_sum": -46,"all_plus_sum": -27,"maximum_sum": 6079,"minimum_sum": -6152,"phases_where_choices_differ": 9688},
+    "11": {"all_minus_sum": -89,"all_plus_sum": 50,"maximum_sum": 2565,"minimum_sum": -2604,"phases_where_choices_differ": 4728},
+    "23": {"all_minus_sum": 29,"all_plus_sum": -30,"maximum_sum": 713,"minimum_sum": -714,"phases_where_choices_differ": 1370},
+    "67": {"all_minus_sum": 10,"all_plus_sum": -6,"maximum_sum": 470,"minimum_sum": -466,"phases_where_choices_differ": 926},
+    "71": {"all_minus_sum": 35,"all_plus_sum": 12,"maximum_sum": 472,"minimum_sum": -425,"phases_where_choices_differ": 880},
+    "1913": {"all_minus_sum": -4,"all_plus_sum": -2,"maximum_sum": 15,"minimum_sum": -21,"phases_where_choices_differ": 36},
+    "3846629": {"all_minus_sum": 1,"all_plus_sum": 0,"maximum_sum": 1,"minimum_sum": 0,"phases_where_choices_differ": 1}
+  },
+  "processed_phases": 15601,
+  "root": 171816095,
+  "root_factors": {"5": 1,"11": 1,"23": 1,"71": 1,"1913": 1},
+  "root_successor": 257724143,
+  "root_successor_factors": {"67": 1,"3846629": 1},
+  "run": "R2",
+  "scalar_records": 62404,
+  "status": "complete",
+  "surviving_box_is_not_attainment": true,
+  "tested_primes": [5,11,23,67,71,1913,3846629]
+}

@@ -1,0 +1,28 @@
+# FR01 wave4/r0 — focused closing-obstruction prior map
+
+Cutoff: `4c655fd387df1f2ed6c6408d71096ee8dba5a228`.
+Navigation for [FPLAN1/06](../2026-10-03-fr01-FPLAN1-06-work.md), not a theorem
+export. Read authoritative statements and common contexts at the pinned versions
+in [source-baseline.json](source-baseline.json). The reviewed
+[FR01 object](../2026-10-03-fr01-FPLAN1-05-files/results/FR01-results.md) and
+[claim register](../2026-10-03-fr01-FPLAN1-05-files/claim-register.md) supersede
+older pending labels; the old prior maps remain historical discovery sources.
+
+| Target / strongest source | What is available and its boundary | Genuine delta required |
+|---|---|---|
+| Genuine target and R2: FR01 Common Context; [GECKO/06](../2026-10-03-fr01-GECKO-06-work.md) object and G3; [SLOTH/01 Entry 13](../2026-10-02-fr01-SLOTH-01-work.md#entry-13--r2g2-transfer-review-and-current-defect-ledger) | Sound genuine-target inclusion, canonical root/minimum distinction, C/J3/M hierarchy. The full numerator is target-only, omitted from bare R2. | A sound common target or strengthened observation object; no relaxation can be silently upgraded. |
+| Exact closing/height mass: [SLOTH/01 C7](../2026-10-02-fr01-SLOTH-01-work.md#sloth-c7--height-mass-lower-bound-for-pointwise-seam-coverage), reviewed in Entry 13 | The height-mass equation is equivalent to the root numerator equation. Its scalar projections give billions of low-height phases; those projections do not fix placement. | A new compatibility or placement consequence of this one resource, rather than a second charge or another scalar count. |
+| Local phase rigidity: FR01-R1–R4; [GECKO/08 closeout](../2026-10-03-fr01-GECKO-08-work.md#final-reviewed-carrier--coverage-picture) | Low-height seams exact; wrong selected-state landing impossible; full M reconstructs a genuine target. Zero support remains uncontradicted. | Contradict the genuine closed target, or a proved compressed necessary consequence; reconstructing it is insufficient. |
+| Exterior boundary: [MOOSE/02 Entry 3 G3/G4](../2026-10-03-fr01-MOOSE-02-work.md#entry-3--t3-is-absorbed-g2-leaves-one-last-support-parameter); [SLOTH/02](../2026-10-03-fr01-SLOTH-02-rev.md) | Exterior-arc composition absorbed; last-support height couples to long-prefix slack. Analytic statements reviewed. D2's unreplayed exact table is supporting only. | New joint information about prefix/slack/placement; no deeper CRT layer or independent charge for the same arc. |
+| Coverage/root/criticality: [initial map P1–P3](../2026-10-02-fr01-FPLAN1-01-files/prior-map.md), its exact canonical sources OAC-R22, TRA-S113/S127–S129, RR-R33 | Sixteen head classes; certified criticality/root restrictions and extensive departure. Original map is navigation, not current status authority. | A proved family restriction covering every declared root and tail; generic claims state firing conditions. |
+| Grammar/overlap and scalar controls: [QUAIL/06](../2026-10-03-fr01-QUAIL-06-rev.md); [SLOTH/01 Entries 12–15](../2026-10-02-fr01-SLOTH-01-work.md) | Reviewed controls separate counts/diversity from same-word overlap and phase consistency; projected P13 thresholds require a supplied connected carrier. | Retain missing cursor/overlap information on one genuine word and establish its necessary consequence. |
+| Observation loss: FR01-R5; [KOALA/06](../2026-10-03-fr01-KOALA-06-work.md); [PANDA/02](../2026-10-03-fr01-PANDA-02-rev.md) | Symmetric observations and fixed-partition state-free linear combinations have scoped kernels. Permuted data need not be feasible states. | Labelled/nonlinear/cross-partition data with a proved target map and new closing constraint; no blanket no-go. |
+| Generic actual-cycle placement: [TRA-S135–S139](../../../../shared-research/tractable-row-atlas/results/TRA-all-row-structure-results.md); [OKAPI/02](../2026-10-03-fr01-OKAPI-02-rev.md) | All-row state/support/temporal/local-placement results under exact hypotheses; S139 retains cut/simple-interval scope. Scalar headroom is not another mass resource. | Couple placement to the same closing boundary; quantify row scope and prior overlap. |
+| Weighted same-parent pressure: [TRA-S134](../../../../shared-research/tractable-row-atlas/results/TRA-depth-mass-results.md); [WFE-W8/W9](../../../../direct-exclusion/word-floor-exclusion/results/word-floor-exclusion-results.md); [RBN-R14](../../../../direct-exclusion/reciprocal-band-norm/results/RBN-arc-demand-results.md) | Weighted root/headroom and actual-arc restrictions remain valid, with source-dependent firing hypotheses. WFE-W9 retains canonical weights; an arc budget does not create compulsory demand. Equivalent budgets are not additive. | Proved joint phase eligibility or compulsory load with exact overlap accounting and strongest weighted comparator. |
+| Complete spectrum and completion: FR01-R6/R7; [TAPIR/03](../2026-10-03-fr01-TAPIR-03-rev.md); [OAC-R27–R29](../../../../descent-completion/order-apery-carry/results/OAC-exact-filter-results.md) | Exact mass propagation/completion, carry algebra, and fixed-source persistence. Ambient/depth-dependent membership does not force useful attained parent incidence; empty-filter exceptions retained. | A new necessary constraint on this parent's closing boundary, with any attainment/transport implication proved. |
+
+Do not onboard through every linked historical file. All agents read the target,
+FR01 Common Context/R4/open boundary and their relevant rows; add source sections
+only when needed. At a new claim, append the strongest-prior comparison in the
+owner's work and send the exact delta to the common-object owner. This map does
+not allocate canonical theorem IDs or declare a new global IA direction.

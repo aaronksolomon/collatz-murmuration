@@ -1,0 +1,1061 @@
+## Assessment
+
+The new computation substantially narrows the theory.
+
+Three increasingly sophisticated simplifications have now been tested:
+
+1. **Height-stratified dual compression:** large contributions do exhibit short dual residual support and long zero corridors, but not a unique or tiny dual language. The selected rows still produce (142)–(236) distinct dual words and supports as large as (10). The robust compression is the corridor seam, not the whole dual word. 
+2. **Canonical-cube cancellation:** the cubes overlap heavily and increasingly coherently. Neither inverse-multiplicity weighting nor deterministic ownership gives an absolute-value budget below the direct sum; the observed ratios are generally (1.1)–(2.6), rather than (<1). 
+3. **Proper-window incompatibility:** even every proper window may be individually nonempty and have a common unique amplitude. Ordinal (19{,}468) gives exactly this adversarial case: all three window sets intersect in ({251}), three arcs reconstruct exactly, and one scalar holonomy remains nonzero. 
+
+The simplest surviving picture is therefore:
+
+[
+\boxed{
+\text{local legal data are mutually compatible;}
+\quad
+\text{the only unresolved obstruction is one global scalar holonomy.}
+}
+]
+
+That scalar has a dual counterpart: the small seam integer labeling the major Fourier frequency. The problem is becoming a **primal–dual rank-one holonomy problem**, rather than a high-dimensional mixing problem.
+
+Several short exact deductions follow.
+
+---
+
+# 1. Exact canonical-cube multiplicity
+
+The canonical SZA cube at (L) is indexed by
+
+[
+\mathcal A(L)
+=============
+
+{t\in{1,\ldots,u-1}:g_{t-1}(L)>0}.
+]
+
+Since exactly one positive gap points into the fixed root, its dimension is
+
+[
+|\mathcal A(L)|=\delta(L)-1.
+]
+
+For a legal vertex (V), define its removable-corner set
+
+[
+\mathcal R(V)
+:=
+{t\in{1,\ldots,u-1}:V_t>0,\ g_t(V)>0}.
+]
+
+## Proposition 1 — exact incidence multiplicity
+
+The canonical cubes containing (V) are precisely
+
+[
+C!\left(V-\mathbf1_S\right),
+\qquad
+S\subseteq\mathcal R(V).
+]
+
+Consequently,
+
+[
+\boxed{
+m(V):=#{L:V\in C(L)}
+====================
+
+2^{|\mathcal R(V)|}.
+}
+\tag{C1}
+]
+
+### Proof
+
+Suppose (V=L+\mathbf1_S\in C(L)). For (t\in S), certainly (V_t>0). Also
+
+[
+g_t(V)=g_t(L)+\mathbf1_S(t)-\mathbf1_S(t+1).
+]
+
+If (t+1\notin S), then (g_t(V)\ge1). If (t+1\in S), the legality of that toggle requires (g_t(L)>0), again giving (g_t(V)>0). Hence (S\subseteq\mathcal R(V)).
+
+Conversely, take (S\subseteq\mathcal R(V)) and put (L=V-\mathbf1_S). Then
+
+[
+g_t(L)=g_t(V)-\mathbf1_S(t)+\mathbf1_S(t+1)\ge0,
+]
+
+because (t\in S) implies (g_t(V)>0). Moreover, when (t+1\in S),
+
+[
+g_t(L)>0,
+]
+
+so (t+1\in\mathcal A(L)). Hence (V\in C(L)).
+
+This explains why all maximum multiplicities in Spike H are powers of two: (8,16,64,128). 
+
+It also gives the exact partition identity, for every function (F) on the legal language,
+
+[
+\boxed{
+\sum_L\sum_{V\in C(L)}
+\frac{F(V)}{2^{|\mathcal R(V)|}}
+================================
+
+\sum_VF(V).
+}
+\tag{C2}
+]
+
+Thus the numerically checked inverse-multiplicity identity in Spike H has a direct combinatorial proof; it is not merely a numerical observation. 
+
+---
+
+## 1.1 The overlap is exponentially large
+
+Packet 11 gives the exact rank distribution
+
+[
+N_\delta(u,z)
+=============
+
+\frac1\delta
+\binom{u-1}{\delta-1}
+\binom{z-1}{\delta-1}.
+]
+
+
+
+Therefore the total number of canonical-cube incidences is
+
+[
+\boxed{
+\sum_L|C(L)|
+============
+
+\sum_{\delta}
+N_\delta(u,z),2^{\delta-1}.
+}
+\tag{C3}
+]
+
+On the Collatz density
+
+[
+\theta_*=\frac{u}{n}=\frac1{\log_2 3},
+]
+
+a saddle-point calculation gives
+
+[
+\frac1n\log_2
+\left(
+\frac{\sum_L|C(L)|}{|\mathcal L_{u,z}|}
+\right)
+\longrightarrow
+\kappa_{\rm cube},
+]
+
+where
+
+[
+\kappa_{\rm cube}
+=================
+
+0.2512270195\ldots.
+]
+
+More explicitly, the weighted saddle occurs at
+
+[
+\rho_*
+======
+
+# 1-\sqrt{1-2\theta_*(1-\theta_*)}
+
+0.2690518481\ldots,
+]
+
+and
+
+[
+\kappa_{\rm cube}
+=================
+
+\theta_*H_2!\left(\frac{\rho_*}{\theta_*}\right)
++
+(1-\theta_*)H_2!\left(\frac{\rho_*}{1-\theta_*}\right)
++
+\rho_*
+------
+
+H_2(\theta_*).
+]
+
+Hence the **mean multiplicity of the full canonical-cube cover is**
+
+[
+\boxed{
+2^{0.251227,n+o(n)}.
+}
+\tag{C4}
+]
+
+This closes one proposed route rather decisively:
+
+> A bounded-overlap or mildly overlapping square-function theorem for the full family of canonical cubes is impossible.
+
+A sparse selected cubical matching, signed cubical resolution, or genuinely nonabsolute argument remains possible. But the complete canonical family is exponentially redundant. Spike H is already showing the beginning of that effect.
+
+---
+
+# 2. Exact dual-seam parameterization of frequencies
+
+Let (I=[p,q)) be a dual-zero corridor of temporal length (\ell), with seam
+
+[
+R_p^{(k_H)}=3^\ell h_I^\vee,
+\qquad
+R_q^{(k_H)}=2^{N_I}h_I^\vee.
+]
+
+Since
+
+[
+R_p^{(k_H)}
+\equiv k_H\omega_p\pmod D
+]
+
+and (\omega_p) is a unit modulo (D),
+
+[
+k_H
+\equiv
+3^\ell h_I^\vee\omega_p^{-1}
+\pmod D.
+]
+
+Recalling (k_H=k2^{-H}\pmod D),
+
+[
+\boxed{
+k
+\equiv
+2^H3^\ell h_I^\vee\omega_p^{-1}
+\pmod D.
+}
+\tag{D1}
+]
+
+Thus the certificate
+
+[
+(H,p,\ell,h_I^\vee)
+]
+
+determines the Fourier frequency exactly.
+
+This is a much cleaner compression than recording the complete dual word.
+
+If the corridor has complement length (s=u-\ell), centering gives
+
+[
+|h_I^\vee|
+<
+\frac{D}{2,3^{u-s}}
+===================
+
+\frac{3^s}{2}(2^\varepsilon-1).
+]
+
+Therefore
+
+[
+\boxed{
+|h_I^\vee|
+<
+\frac12(2^\varepsilon-1)3^s.
+}
+\tag{D2}
+]
+
+At the critical complement scale
+
+[
+s\approx\log_3\frac1{2^\varepsilon-1},
+]
+
+the possible seam alphabet is automatically bounded.
+
+This explains the observed dominant seam alphabets. Because (k\mapsto D-k) changes (h^\vee\mapsto-h^\vee), the reported six values are really three absolute seam sizes. Each row contains the primitive sizes (1) and (2), plus one row-dependent third size. 
+
+For fixed (H), if a major-arc theorem eventually proves
+
+[
+s\le S,
+\qquad
+|h^\vee|\le K,
+]
+
+then the number of possible major frequencies is at most
+
+[
+\boxed{
+2K,u(S+1).
+}
+\tag{D3}
+]
+
+So the viable Fourier target is now precise:
+
+[
+\text{large height-stratified contribution}
+\Longrightarrow
+\text{long dual-zero corridor with bounded seam}.
+]
+
+That would reduce the major frequencies to a polynomially sized, explicitly parameterized set. Spike G supports this coordinate choice, although it does not prove the inverse implication. Its (457{,}782) exact primal–dual pairing checks all succeeded. 
+
+---
+
+# 3. All proper-window congruences are one global congruence
+
+This is the strongest Occam simplification coming from Spike I.
+
+Consider a cyclic first-return circuit
+
+[
+A_jx_{j+1}-B_jx_j=c_j,
+\qquad
+\prod_jA_j=2^n,
+\qquad
+\prod_jB_j=3^u,
+]
+
+and let
+
+[
+x_i^{\mathbb Q}=\frac{Q_i}{D}
+]
+
+be the unique rational closed amplitude at root (i). Define
+
+[
+\mathcal H_i(x):=Dx-Q_i.
+]
+
+For a proper two-sided window (W=(a,b)), let
+
+[
+P_i^+(b):=\sum_{j=0}^{b-1}p_{i+j},
+\qquad
+D_i^-(a):=\sum_{j=1}^{a}d_{i-j},
+]
+
+where (A_j=2^{p_j}), (B_j=3^{d_j}). Its CRT modulus is
+
+[
+M_i(a,b)
+========
+
+2^{P_i^+(b)}3^{D_i^-(a)}.
+]
+
+## Proposition 2 — window-residue collapse
+
+The congruence component of the window condition is exactly
+
+[
+\boxed{
+\mathcal H_i(x)\equiv0\pmod{M_i(a,b)}.
+}
+\tag{W1}
+]
+
+Equivalently,
+
+[
+\boxed{
+x
+\equiv
+D^{-1}Q_i
+\pmod{M_i(a,b)}.
+}
+\tag{W2}
+]
+
+### Consequence
+
+Different proper windows can never produce arithmetically incompatible amplitude classes. They are all reductions of the same global (2)-(3)-adic class.
+
+What can differ between windows is:
+
+* their positivity or minimum-state interval;
+* whether a representative lies below the cap;
+* the reconstructed neighboring states;
+* the final complementary defect.
+
+Thus the proposed “incompatible amplitude classes” mechanism should be retired. Incompatible **reconstructed charts** may remain possible, but not incompatible root congruences.
+
+Ordinal (19{,}468) is not exceptional in this respect. It is the generic adversarial form: all local root congruences agree, while one scalar global holonomy remains.
+
+---
+
+# 4. Exact maximal proper-window modulus
+
+Assume the top-return rank is (r\ge3). Let the proper two-sided windows satisfy
+
+[
+a,b\ge1,
+\qquad
+a+b\le r-1.
+]
+
+Because the dyadic and ternary block sums are monotone with the radii, their least common multiple is
+
+[
+\mathcal M_i
+:=
+\operatorname{lcm}_{W}M_i(W).
+]
+
+The largest forward radius is (r-2), and the largest backward radius is (r-2). Therefore
+
+[
+\boxed{
+\mathcal M_i
+============
+
+2^{,n-p_{i-2}-p_{i-1}}
+3^{,u-d_i-d_{i+1}}.
+}
+\tag{W3}
+]
+
+Every amplitude admitted by every proper two-sided window at root (i) satisfies
+
+[
+\boxed{
+\mathcal M_i\mid\mathcal H_i(x).
+}
+\tag{W4}
+]
+
+Define the normalized window holonomy
+
+[
+\boxed{
+h_i^{\rm win}
+:=
+\frac{\mathcal H_i(x)}{\mathcal M_i}
+\in\mathbb Z.
+}
+\tag{W5}
+]
+
+Because (\gcd(D,\mathcal M_i)=1),
+
+[
+\boxed{
+\gcd(D,\mathcal H_i)
+====================
+
+\gcd(D,h_i^{\rm win}),
+\qquad
+\operatorname{ord}[\mathcal H_i]
+================================
+
+\frac{D}{\gcd(D,h_i^{\rm win})}.
+}
+\tag{W6}
+]
+
+This is the proper-window version of the APS seam-order law. The normalized omitted-edge defect, the APS seam charge, and the window holonomy are different local presentations of the same final cyclic Smith coordinate.
+
+---
+
+## 4.1 Ordinal (19{,}468) in this normalization
+
+The three exact moduli are
+
+[
+1944=2^3 3^5,
+]
+
+[
+15552=2^6 3^5,
+]
+
+[
+12{,}754{,}584=2^3 3^{13}.
+]
+
+Their least common multiple is
+
+[
+\mathcal M
+==========
+
+# 2^6 3^{13}
+
+102{,}036{,}672.
+]
+
+The full holonomy is
+
+[
+\mathcal H=408{,}146{,}688,
+]
+
+so
+
+[
+\boxed{
+h^{\rm win}
+===========
+
+# \frac{\mathcal H}{\mathcal M}
+
+4.
+
+}
+\tag{W7}
+]
+
+Thus the complete gluing failure of ordinal (19{,}468) is not three independent failures. It is the single scalar
+
+[
+h^{\rm win}=4.
+]
+
+Its (6)-free primitive core is (1), explaining the full cokernel order. The exact input moduli, singleton intersection, defect, and holonomy are given in Spike I. 
+
+The rank-three gcd histogram should likewise be interpreted as a histogram of the normalized scalar (h^{\rm win}), because the window modulus is always a (2)-(3) unit modulo (D). The panel rules out both universal sign and universal unit order: all (86{,}864) holonomies are nonzero, but some have nontrivial gcd (5,11,71,79,355,) or (14{,}303) with (D). 
+
+Therefore the correct target is exactly
+
+[
+\boxed{h^{\rm win}\ne0,}
+]
+
+not
+
+[
+h^{\rm win}>0,
+\qquad
+|h^{\rm win}|=1,
+\qquad
+\gcd(h^{\rm win},D)=1.
+]
+
+---
+
+# 5. One-dimensional lift normal form
+
+Let
+
+[
+r_i
+:=
+[D^{-1}Q_i]_{\mathcal M_i}
+\in{0,\ldots,\mathcal M_i-1}
+]
+
+and define the least-representative holonomy
+
+[
+h_i^{(0)}
+:=
+\frac{Dr_i-Q_i}{\mathcal M_i}
+\in\mathbb Z.
+]
+
+Every common proper-window amplitude has the form
+
+[
+x_i=r_i+k\mathcal M_i,
+\qquad
+k\in\mathbb Z.
+]
+
+Then
+
+[
+\boxed{
+\mathcal H_i(x_i)
+=================
+
+\mathcal M_i
+\left(h_i^{(0)}+Dk\right).
+}
+\tag{W8}
+]
+
+Consequently,
+
+[
+\boxed{
+\text{full closure}
+\iff
+h_i^{(0)}+Dk=0.
+}
+\tag{W9}
+]
+
+This is the complete global lift equation after every proper-window condition has been imposed.
+
+For ordinal (19{,}468),
+
+[
+r_i=251,
+\qquad
+\mathcal M_i>Y,
+\qquad
+k=0,
+\qquad
+h_i^{(0)}=4.
+]
+
+Thus its entire obstruction is the four-unit miss in (W9).
+
+This is directly analogous to the rank-three maximal-CRT lift equation already developed in SDP-R17, but it applies to arbitrary top rank once all proper windows are combined.
+
+---
+
+# 6. Crossed two-arc concentration
+
+The maximal window modulus has an especially simple logarithmic form. Put
+
+[
+\lambda:=\log_2 3,
+\qquad
+S:=2n-\varepsilon=n+\lambda u,
+]
+
+and define the crossed arc weights
+
+[
+\boxed{
+w_j^\times
+:=
+p_j+\lambda d_{j+2}.
+}
+\tag{X1}
+]
+
+Then
+
+[
+\sum_{j=0}^{r-1}w_j^\times
+==========================
+
+2n-\varepsilon=S,
+]
+
+and (W3) becomes
+
+[
+\boxed{
+\log_2\mathcal M_i
+==================
+
+S-\left(w_{i-2}^\times+w_{i-1}^\times\right).
+}
+\tag{X2}
+]
+
+This yields two useful alternatives.
+
+---
+
+## 6.1 Failure of unique localization
+
+Suppose all proper-window congruences have a common amplitude under a cap (Y). If
+
+[
+\mathcal M_i>Y,
+]
+
+there is at most one such amplitude.
+
+If instead (\mathcal M_i\le Y), then
+
+[
+w_{i-2}^\times+w_{i-1}^\times
+\ge
+S-\log_2Y.
+]
+
+Equivalently,
+
+[
+\boxed{
+\sum_{j\notin{i-2,i-1}}
+w_j^\times
+\le
+\log_2Y.
+}
+\tag{X3}
+]
+
+So failure of unique localization is not a diffuse phenomenon. It forces **two adjacent crossed arcs to carry all but (\log_2Y) of the total weighted exponent**.
+
+This is stronger and cleaner than the earlier single giant-arc formulation.
+
+If two distinct roots fail localization and (\log_2Y<S/2), their dominant adjacent pairs must overlap. Hence:
+
+* there can be at most two adjacent exceptional roots;
+* if there are two, one crossed arc alone carries at least
+
+  [
+  S-2\log_2Y.
+  ]
+
+Thus the adversarial exception is either:
+
+[
+\boxed{\text{one dominant crossed pair}}
+]
+
+or
+
+[
+\boxed{\text{one overwhelmingly dominant crossed arc}.}
+]
+
+This is an exact Occam normal form.
+
+---
+
+## 6.2 Nonzero all-window holonomy
+
+Assume both the integral candidate (x_i) and the rational closed amplitude (Q_i/D) lie in ((0,Y]). Then
+
+[
+|\mathcal H_i(x_i)|<DY.
+]
+
+If the common proper-window holonomy is nonzero, (W4) gives
+
+[
+\mathcal M_i<DY.
+]
+
+Define
+
+[
+B_{n,u,H}^{\rm hol}
+:=
+\log_2\bigl((2^\varepsilon-1)Y\bigr).
+]
+
+Because
+
+[
+D=2^n(1-2^{-\varepsilon}),
+]
+
+the inequality (\mathcal M_i<DY) becomes
+
+[
+\boxed{
+w_{i-2}^\times+w_{i-1}^\times
+
+>
+
+n-B_{n,u,H}^{\rm hol}.
+}
+\tag{X4}
+]
+
+If such a nonzero all-window candidate exists at every root, summing (X4) gives
+
+[
+\boxed{
+r\left(n-B_{n,u,H}^{\rm hol}\right)
+<
+4n-2\varepsilon.
+}
+\tag{X5}
+]
+
+Hence
+
+[
+\boxed{
+r
+<
+\frac{4n-2\varepsilon}
+{n-B_{n,u,H}^{\rm hol}}.
+}
+\tag{X6}
+]
+
+This is a global top-rank bound for nonzero all-window pseudocycles.
+
+---
+
+# 7. The cap simplifies after multiplication by (D)
+
+Using the certified CTF cap
+
+[
+Y_{n,u,H}
+=========
+
+\frac{2^{H-1}}
+{3(2^{1/u}-1)(2^{\varepsilon/u}-1)},
+]
+
+ one obtains
+
+[
+\boxed{
+B_{n,u,H}^{\rm hol}
+===================
+
+H-1+
+\log_2
+\frac{2^\varepsilon-1}
+{3(2^{1/u}-1)(2^{\varepsilon/u}-1)}.
+}
+\tag{X7}
+]
+
+But
+
+[
+\frac{2^\varepsilon-1}
+{2^{\varepsilon/u}-1}
+=====================
+
+\sum_{j=0}^{u-1}2^{j\varepsilon/u},
+]
+
+so
+
+[
+\boxed{
+B_{n,u,H}^{\rm hol}
+===================
+
+H-1+
+\log_2
+\frac{
+\sum_{j=0}^{u-1}2^{j\varepsilon/u}
+}{
+3(2^{1/u}-1)
+}.
+}
+\tag{X8}
+]
+
+The dangerous near-resonant denominator has cancelled. For small (\varepsilon/u),
+
+[
+B_{n,u,H}^{\rm hol}
+===================
+
+H+2\log_2u+O(1),
+]
+
+rather than (H+\log(1/\varepsilon)).
+
+Uniformly,
+
+[
+\boxed{
+B_{n,u,H}^{\rm hol}
+\le
+H-1+2\log_2u+\varepsilon-\log_2(3\log 2).
+}
+\tag{X9}
+]
+
+This cancellation is important. The scalar holonomy is easier to bound than the state amplitude itself.
+
+---
+
+# 8. Conditional top-rank collapse to at most six
+
+For a hypothetical nontrivial positive cycle, the verified (2^{71}) basin and the minimum-state inequality imply that (n/u) is extraordinarily close to (\log_2 3). Packet 11 records both the cycle-size floor and
+
+[
+m<\frac1{2^{n/u}-3}.
+]
+
+ 
+
+The top circuit also satisfies
+
+[
+H+r\le z+1.
+]
+
+
+
+Combining these with (X9),
+
+[
+B_{n,u,H}^{\rm hol}
+\le
+z-r+2\log_2u+\varepsilon+O(1).
+]
+
+On the actual cycle scale,
+
+[
+\frac zn
+========
+
+# \frac{\log_2 3-1}{\log_2 3}+o(1)
+
+0.369070\ldots+o(1),
+]
+
+so
+
+[
+\frac{4n-2\varepsilon}
+{n-B_{n,u,H}^{\rm hol}}
+<
+6.34
+]
+
+with an enormous margin over the logarithmic error terms. Therefore:
+
+> **Conditional rank theorem.**
+> If the nonintegral penultimate parent of a height-minimal terminal tower supplies a positive all-window amplitude at every top root, with nonzero rooted holonomy and the CTF cap, then
+> [
+> \boxed{m_{\rm top}\le6.}
+> ]
+
+For the two largest remaining ranks one also obtains height floors:
+
+[
+r=6
+\Longrightarrow
+B_{n,u,H}^{\rm hol}>
+\frac{n+\varepsilon}{3},
+]
+
+and hence
+
+[
+\boxed{
+H>
+\frac n3-\frac23\varepsilon-2\log_2u-O(1).
+}
+\tag{X10}
+]
+
+Similarly,
+
+[
+r=5
+\Longrightarrow
+\boxed{
+H>
+\frac n5-\frac35\varepsilon-2\log_2u-O(1).
+}
+\tag{X11}
+]
+
+So rank six is forced into a near-maximal-height branch.
+
+There is also an internal alternating structure. With
+
+[
+e_i
+:=
+w_i^\times+w_{i+1}^\times
+-------------------------
+
+\left(n-B^{\rm hol}\right)>0,
+]
+
+rank six satisfies
+
+[
+\sum_i e_i
+==========
+
+6B^{\rm hol}-2n-2\varepsilon,
+]
+
+and
+
+[
+w_{i+2}^\times-w_i^\times=e_{i+1}-e_i.
+]
+
+Thus near the rank-six threshold the crossed weights must alternate between two nearly constant parity classes.
+
+---
+
+# 9. What is still missing
+
+The rank-six conclusion does **not** yet apply directly to the terminal exact circuit, whose holonomy is zero. It applies to the nonzero penultimate parent obstruction only after one connector is proved.
+
+The next P0 theorem should be stated narrowly:
+
+> **Penultimate all-window connector.**
+> Let (L) be a height-minimal terminal tower and (K) its canonical top-clipped parent. Show that one of the following holds:
+>
+> 1. the canonical parent collision state has a zero component that yields a proper closed correction or lower-height legal component; or
+> 2. the collision state is positive and, at every top root, supplies an amplitude satisfying every proper-window congruence of the nonintegral parent circuit, with nonzero normalized holonomy (h_i^{\rm win}).
+
+The second branch would immediately imply
+
+[
+m_{\rm top}\le6.
+]
+
+This is much narrower than general tower nonintersection. It asks only whether the canonical collision state realizes the already-existing global (2)-(3)-adic window class.
+
+The first branch is naturally paired with APS-R13’s exact zero-entry and zero-exit classification.
+
+---
+
+# 10. Resulting adversarial normal form
+
+After the present round, the hardest plausible survivor has the following form:
+
+[
+\boxed{
+\begin{gathered}
+\text{all local window congruences agree automatically};\
+\text{the complete obstruction is one integer }h^{\rm win};\
+h^{\rm win}\ne0\text{ may be primitive and full order};\
+\text{if localization is nonunique, one crossed pair dominates};\
+\text{if nonzero gluing persists at every root, top rank }\le6;\
+\text{rank six is high-height and nearly alternating}.
+\end{gathered}}
+]
+
+This is a real reduction in complexity. It is no longer necessary to contemplate arbitrary high-rank, diffusely incompatible window systems.
+
+The remaining direct analytic problem becomes:
+
+[
+\boxed{
+\text{Can a legal rank }r\le6
+\text{ penultimate parent satisfy }
+h_i^{(0)}+Dk_i=0
+\text{ at every root?}
+}
+]
+
+That is a bounded-rank exponential Diophantine problem with:
+
+* one scalar lift per root;
+* exact positive first-return sources;
+* crossed-pair concentration;
+* nested legal top masks;
+* the tower suffix class;
+* and a nonzero parent mismatch forced by height minimality.
+
+This is the most economical current route. The Fourier theory remains useful as a secondary dual description: bounded dual seams parameterize the only plausible major frequencies. The full canonical-cube family, however, should no longer be treated as a prospective bounded-overlap cancellation decomposition.

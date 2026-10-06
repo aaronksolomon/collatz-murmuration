@@ -1,0 +1,111 @@
+{
+  "status": "OLD_PRIOR_SOURCE_REJECTION",
+  "scope": "single preregistered smallest RR-R61 Arm-B family; not universal Arm-B exclusion",
+  "row": {
+    "u": 56,
+    "z": 33,
+    "n": 89,
+    "D": "95622386615329600236050591",
+    "Q": "618970019642690137449562112"
+  },
+  "L": [
+    0,
+    0,
+    1,
+    1,
+    2,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    0,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    0,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    2,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    0,
+    1,
+    0
+  ],
+  "ideal": {
+    "S": "828425214205969888097739865",
+    "E": "813110057135210366203974553",
+    "min_cell_weight": "15315157070759521893765312",
+    "parent_seam_h2": 3
+  },
+  "reviewed_saturated_branch": {
+    "qstar": 6,
+    "R": 2,
+    "A": 2,
+    "mstar": 8,
+    "forced_plus_sources": [
+      2
+    ],
+    "forced_minus_sources": [
+      7,
+      8
+    ]
+  },
+  "CBR_R29": {
+    "first_firing_k": 6,
+    "cyclic_factor_count": 56,
+    "required": 56
+  },
+  "forced_filter_masses": {
+    "P2": "810214792873349337921663294",
+    "N7": "50386686664617064202792025",
+    "N8": "146009073279946664438842616"
+  },
+  "ternary_replay": {
+    "L55": 1,
+    "L54": 0,
+    "j55": 86,
+    "v3_P2": 1,
+    "v3_N7": 1,
+    "v3_N8": 0,
+    "terminal_nonzero_filter_mass_residue_mod3": 1,
+    "N8_target_residue_mod3": 2
+  },
+  "result": "all three individual RR-R61-forced source candidate sets are empty by canonical RR-R14 filter-mass arithmetic; joint C7 choice test is not reached",
+  "omissions": "no integer root closure, response attainment, or E3 census used"
+}

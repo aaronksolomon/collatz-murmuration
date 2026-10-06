@@ -1,0 +1,31 @@
+{
+  "repository": "aaronksolomon/Collatz_Project",
+  "research_date": "2026-09-22",
+  "scope": "Read-only review; no repository changes or canonical promotions.",
+  "sources": [
+    {
+      "path": "docs/research/integer-admissibility/coordination/2026-09-22-04-ar02-boundary-separator.md",
+      "blob_sha": "226afb565b9ca7e5300f3481407c6f5ffa8053dd"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/2026-09-22-03-ar01-review.md",
+      "blob_sha": "f5a964326e5ea3c45de5b6fea6e752499fdefc66"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/2026-09-22-02-realization-abstraction.md",
+      "blob_sha": "dc39afd450b39bb74e0d2c47415ca57dcc2facdb"
+    },
+    {
+      "path": "docs/research/integer-admissibility/descent-completion/relative-response/results/relative-response-results.md",
+      "blob_sha": "88814b06fcd99454f7c043b0935653238832888c"
+    },
+    {
+      "path": "docs/research/integer-admissibility/shared-research/tractable-row-atlas/results/tra-head-closure-results.md",
+      "blob_sha": "dc7189f5f43bc4fdd88d764fd922195ed0d40a22"
+    },
+    {
+      "path": "docs/research/integer-admissibility/shared-research/tractable-row-atlas/results/tra-mcc-results.md",
+      "blob_sha": "a90c7d25bc99b33a67fe30b6df1418db65cd21ef"
+    }
+  ]
+}

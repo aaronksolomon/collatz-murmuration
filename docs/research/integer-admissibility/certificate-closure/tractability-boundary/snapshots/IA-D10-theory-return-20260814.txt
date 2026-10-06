@@ -1,0 +1,902 @@
+# IA Direction 10 — Theory Push
+
+The strongest outcome is a sharper reduction rather than cycle exclusion:
+
+1. The complete legal language has an exact multivariate order-ideal enumerator, but that enumerator is **irreducible before arithmetic specialization**. Thus a whole-language product factorization cannot come from decomposing legality into independent pieces.
+2. Legal kernel avoidance is exactly an intersection problem between a dyadic rational-Catalan set and a single index-(D) binomial lattice.
+3. The most natural determinant/resultant norm on that lattice cannot be the desired Archimedean separator: the maximal legal ideal gives an explicit counterfamily with norm (>D).
+4. Coefficient restrictions and even the ordinary flat-core interval structure are also insufficient: there are infinitely many exact nonlegal interval cores in the evaluation kernel.
+5. A new, narrower separator survives: the **gcd of the binary and ternary Apéry resultants**. Closure forces (D) to divide this gcd; the exact unresolved issue is contamination by roots that are different in the two resultants.
+
+The packet identifies all bridge, mask, residual, flat-core, and tower presentations with one zero fiber, and explicitly leaves whole-language identities, norm separators, and legal kernel avoidance open.  The reductions below use the order-ideal/semimodule correspondence and the exact rational-Catalan count. 
+
+---
+
+## 1. Exact whole-language reduction
+
+### D10-R1. Primitivity is automatic on a coprime row
+
+Because
+
+[
+\gcd(n,u)=\gcd(u+z,u)=\gcd(z,u)=1,
+]
+
+a binary word of length (n) with (u) one-bits cannot be a proper (d)-fold repetition: such a repetition would require (d\mid n) and (d\mid u).
+
+Thus, on the present positive coprime domain, the word “primitive” can be removed from the endpoint statement. The only harmless extra profile is (L=0), whose flat core is (1), so it does not meet the zero fiber.
+
+This simplifies the target to all nonempty rational-Catalan ideals.
+
+---
+
+### D10-R2. Exact Hibi specialization
+
+Let (P_{u,z}) be the rational-Catalan gap poset and let
+
+[
+\mathscr H_{u,z}(\mathbf T)
+:=
+\sum_{I\in J(P_{u,z})}
+\prod_{g\in I}T_g
+]
+
+be its multivariate order-ideal polynomial.
+
+Put
+
+[
+\alpha:=\gamma^{-1}\in(\mathbb Z/D\mathbb Z)^\times.
+]
+
+In the flat-core coordinate,
+
+[
+C_I(\alpha)
+===========
+
+1+(\alpha-1)\sum_{g\in I}\alpha^g.
+]
+
+Consequently the complete legal-language enumerator has the exact specialization
+
+[
+\boxed{
+\mathcal E_{u,z}(\mathsf Z)
+===========================
+
+\mathsf Z^{,1}
+,
+\mathscr H_{u,z}
+\left(
+T_g=\mathsf Z^{,(\alpha-1)\alpha^g}
+\right)
+}
+\tag{D10.1}
+]
+
+in (\mathbb Z[\mathbb Z/D\mathbb Z]).
+
+The identity coefficient of (\mathcal E_{u,z}) is exactly the desired zero-fiber count. This separates the problem cleanly:
+
+[
+\text{legality}
+===============
+
+\mathscr H_{u,z},
+\qquad
+\text{row arithmetic}
+=====================
+
+g\longmapsto(\alpha-1)\alpha^g.
+]
+
+The packet’s flat-core formula and evaluation condition supply precisely this specialization. 
+
+---
+
+### D10-R3. The multivariate legal-language polynomial is irreducible
+
+[
+\boxed{
+\mathscr H_{u,z}(\mathbf T)
+\text{ is irreducible over }
+\mathbb Z[\mathbf T].
+}
+\tag{D10.2}
+]
+
+#### Proof
+
+For any finite poset (P), its order-ideal polynomial
+
+[
+\mathscr H_P=\sum_{I\in J(P)}\mathbf T^I
+]
+
+is multiaffine. Suppose
+
+[
+\mathscr H_P=A B
+]
+
+nontrivially. Since the degree in each variable is one, each variable must occur in exactly one of (A) and (B); otherwise the product would contain a square of that variable. Hence the variables partition as
+
+[
+P=S\sqcup T,
+\qquad
+A=A(\mathbf T_S),
+\qquad
+B=B(\mathbf T_T).
+]
+
+Because the constant term and every nonzero coefficient of (\mathscr H_P) equal (1), the support of (J(P)) would then be a Cartesian product of a family on (S) and a family on (T).
+
+If (s\in S) and (t\in T) were comparable, say (s<t), the restriction of the principal ideal (\downarrow t) to (T), combined with the empty ideal on (S), would produce a purported ideal containing (t) but not (s). Therefore there can be no comparability across (S,T).
+
+Thus factorization is possible only when (P) is a disjoint union of posets.
+
+For the rational-Catalan Ferrers poset, every cell is grid-connected to ((1,1)): decreasing either positive coordinate preserves the strict inequality defining the diagram. Hence its Hasse graph is connected, proving irreducibility.
+
+#### Consequence
+
+A whole-language product factorization cannot arise from independent legal blocks, semimodule components, or disconnected Catalan sectors. Any factorization that appears after (D10.1) must be caused by the **row-specific arithmetic specialization in (\mathbb Z/D\mathbb Z)**.
+
+This does not rule out a determinant, signed resolution, representation decomposition, or arithmetic reciprocity. It does rule out the most Occam-like factorization mechanism.
+
+---
+
+### D10-R4. Necklace-transfer identity
+
+Let (\mathcal W_{n,u}) be all binary words of length (n) with (u) one-bits. Every cyclic orbit has size (n), and the maximum-root construction chooses exactly one legal representative from each orbit. Divisibility of (\rho) is invariant under rotation. The packet states that integrality for one rotation is equivalent to integrality for every rotation. 
+
+Therefore
+
+[
+\boxed{
+[X^0]\mathcal P_{u,z}
+=====================
+
+\frac1n
+#{w\in\mathcal W_{n,u}:D\mid\rho(w)}.
+}
+\tag{D10.3}
+]
+
+There is also an exact full-word transfer expression. With states (0,\ldots,u), define
+
+[
+M_j
+===
+
+I+
+\sum_{r=0}^{u-1}
+E_{r,r+1}
+,
+\mathsf Z^{,2^j3^{u-1-r}},
+\qquad
+0\le j<n.
+]
+
+The usual numerator formula
+
+[
+\rho(w)
+=======
+
+\sum_{r=0}^{u-1}2^{j_r}3^{u-1-r}
+]
+
+for one-bit positions (j_0<\cdots<j_{u-1}) gives
+
+[
+\boxed{
+\sum_{w\in\mathcal W_{n,u}}\mathsf Z^{\rho(w)}
+==============================================
+
+\left(M_0M_1\cdots M_{n-1}\right)_{0,u}.
+}
+\tag{D10.4}
+]
+
+Hence the legal zero count is (1/n) times the identity coefficient of this matrix entry.
+
+This is an exact whole-language identity, but it is maximally neutral:
+
+* every coefficient is nonnegative;
+* cyclic rooting merely divides the zero count by (n);
+* rotation preserves, rather than displaces, the zero class.
+
+Thus the canonical cyclic action cannot supply the desired involutive cancellation.
+
+---
+
+## 2. Exact legal-kernel geometry
+
+### D10-R5. The binomial quotient is exactly (\mathbb Z/D\mathbb Z)
+
+Set
+
+[
+f(Y):=2Y^u-1,
+\qquad
+g(Y):=3Y^z-2.
+]
+
+Then
+
+[
+\boxed{
+\mathscr R_{u,z}
+:=
+\mathbb Z[Y]/(f,g)
+\cong
+\mathbb Z/D\mathbb Z,
+}
+\tag{D10.5}
+]
+
+with (Y\mapsto\alpha=\gamma^{-1}).
+
+An explicit integer relation is
+
+[
+\begin{aligned}
+D={}&
+3^u(2Y^u-1)
+\sum_{i=0}^{z-1}(2Y^u)^i\
+&-
+2^z(3Y^z-2)
+\sum_{i=0}^{u-1}(3Y^z)^{u-1-i}2^i .
+\end{aligned}
+\tag{D10.6}
+]
+
+Indeed, the right side is
+
+[
+3^u\bigl((2Y^u)^z-1\bigr)
+-------------------------
+
+# 2^z\bigl((3Y^z)^u-2^u\bigr)
+
+2^{u+z}-3^u.
+]
+
+Also,
+
+[
+\left|\operatorname{Res}(2Y^u-1,3Y^z-2)\right|=D.
+]
+
+Because (\gcd(u,z)=1), (Y) itself is a constant unit in the quotient once the relations are imposed, so the quotient is cyclic and the evaluation map onto (\mathbb Z/D\mathbb Z) is an isomorphism.
+
+This gives a lower-degree and more symmetric presentation than using (2Y^u-1), (3Y^n-1), and (D).
+
+---
+
+### D10-R6. Apéry reduction to a full-support dyadic polynomial
+
+Let
+
+[
+a_r=\min\bigl(\Delta_L\cap(r+u\mathbb Z)\bigr),
+\qquad
+0\le r<u,
+]
+
+and define the (u)-Apéry polynomial
+
+[
+A_L(Y):=\sum_{r=0}^{u-1}Y^{a_r}.
+]
+
+Since
+
+[
+\Delta_L
+========
+
+\bigsqcup_{r=0}^{u-1}
+(a_r+u\mathbb Z_{\ge0}),
+]
+
+one has
+
+[
+\sum_{m\in\Delta_L}Y^m
+======================
+
+\frac{A_L(Y)}{1-Y^u},
+]
+
+and therefore
+
+[
+C_L(Y)
+======
+
+\frac{(1-Y)A_L(Y)}{1-Y^u}.
+\tag{D10.7}
+]
+
+In (\mathscr R_{u,z}),
+
+[
+1-Y^u=\frac12,
+]
+
+while (1-Y) is a unit because
+
+[
+2(1-Y)(1+Y+\cdots+Y^{u-1})=1.
+]
+
+Thus
+
+[
+\boxed{
+C_L(\alpha)=0
+\iff
+A_L(\alpha)=0.
+}
+\tag{D10.8}
+]
+
+In Knight order,
+
+[
+a_r=r+uL_r^{\mathrm K}.
+]
+
+Putting (H=\max L) and
+
+[
+v_r:=2^{H-L_r^{\mathrm K}},
+]
+
+we obtain
+
+[
+\boxed{
+A_L(\alpha)=0
+\iff
+V_L(\alpha)=0,
+\qquad
+V_L(Y):=\sum_{r=0}^{u-1}v_rY^r.
+}
+\tag{D10.9}
+]
+
+So the legal kernel problem is already reducible to a degree-((u-1)), full-support polynomial whose coefficients are powers of two.
+
+---
+
+### D10-R7. Exact index-(D) lattice formulation
+
+Switch to (X=Y^{-1}) and put
+
+[
+B_u:=\mathbb Z[X]/(X^u-2),
+\qquad
+h(X):=2X^z-3.
+]
+
+Define
+
+[
+W_L(X)
+:=
+X^{u-1}V_L(X^{-1})
+==================
+
+\sum_{r=0}^{u-1}v_rX^{u-1-r}.
+]
+
+Then
+
+[
+B_u/(h)\cong\mathbb Z/D\mathbb Z
+]
+
+and
+
+[
+\boxed{
+L\text{ is admissible}
+\iff
+W_L\in hB_u.
+}
+\tag{D10.10}
+]
+
+Moreover, the packet’s sparse boundary polynomial is exactly
+
+[
+\boxed{
+Q_L^{\mathrm K}=(X-1)W_L
+\quad\text{in }B_u.
+}
+\tag{D10.11}
+]
+
+This follows by direct telescoping. The constant term is
+(2v_0-v_{u-1}), and the remaining coefficients are
+(v_r-v_{r-1}).
+
+The factor (X-1) is a unit in (B_u), since
+
+[
+(X-1)(1+X+\cdots+X^{u-1})=X^u-1=1.
+]
+
+Thus the dense Apéry polynomial and the sparse plateau-boundary polynomial are exactly unit-equivalent. The packet’s sparse–dense repayment factorization is therefore the lattice membership statement
+
+[
+Q_L^{\mathrm K}
+===============
+
+(2X^z-3)\boldsymbol\beta^{(2)}
+]
+
+in this quotient. 
+
+The complete positive coprime endpoint can consequently be written as
+
+[
+\boxed{
+\mathcal W^{\mathrm{legal}}_{u,z}
+\cap
+(2X^z-3)B_u
+===========
+
+\varnothing,
+}
+\tag{D10.12}
+]
+
+where (\mathcal W^{\mathrm{legal}}_{u,z}) is the rational-Catalan family of full-support dyadic coefficient vectors.
+
+This appears to be the cleanest current legal-kernel formulation.
+
+---
+
+## 3. Adversarial failure of the canonical norm separator
+
+Define the algebraic norm
+
+[
+\mathfrak N_u(F)
+:=
+\left|
+\operatorname{Res}(X^u-2,F(X))
+\right|
+=======
+
+\left|\det(m_F:B_u\to B_u)\right|.
+]
+
+Because (X^u-2) is Eisenstein at (2), it is irreducible. Hence every nonzero degree-(<u) polynomial has nonzero norm.
+
+If (L) is admissible, then
+
+[
+W_L=(2X^z-3)\beta_L
+\quad\text{in }B_u,
+]
+
+so multiplicativity gives
+
+[
+\boxed{
+\mathfrak N_u(W_L)
+==================
+
+D,\mathfrak N_u(\beta_L)
+\ge D.
+}
+\tag{D10.13}
+]
+
+This is an exact divisibility separator. A direct proof of exclusion would follow from
+
+[
+0<\mathfrak N_u(W_L)<D
+]
+
+for every nonzero legal (L).
+
+That bound is false.
+
+---
+
+### D10-N1. Exact maximal-ideal counterexample
+
+Take the maximal legal gap ideal
+
+[
+I=\mathbb Z_{\ge0}\setminus\Gamma_{u,z},
+\qquad
+\Delta=\Gamma_{u,z}.
+]
+
+Its (u)-Apéry set is
+
+[
+{0,z,2z,\ldots,(u-1)z},
+]
+
+and its height is (H=z-1). For every conjugate (\theta) with (\theta^u=2),
+
+[
+W_\Gamma(\theta)
+================
+
+2^{z-1}\theta^{u-1}
+\sum_{q=0}^{u-1}\theta^{-qz}.
+]
+
+Taking the product over all (u) conjugates gives
+
+[
+\boxed{
+\mathfrak N_u(W_\Gamma)
+=======================
+
+2^{z-1}(2^z-1)^{u-1}.
+}
+\tag{D10.14}
+]
+
+This exceeds (D) on every positive row:
+
+* if (z=2), positivity forces ((u,z)=(3,2)), and
+  [
+  \mathfrak N=18>D=5;
+  ]
+* if (z\ge3), then (u\ge4) and
+  [
+  \frac{\mathfrak N}{2^{u+z}}
+  ===========================
+
+  \frac{(2^z-1)^{u-1}}{2^{u+1}}
+  \ge
+  \frac{7^{u-1}}{2^{u+1}}
+
+  > 1.
+  > ]
+
+Therefore
+
+[
+\boxed{
+\text{the canonical determinant/resultant norm cannot satisfy the
+all-legal bound required by O4b.}
+}
+\tag{D10.15}
+]
+
+This closes the most natural single-norm implementation of the Archimedean–arithmetic separator. It could only re-enter after a separate theorem reduces the cycle-facing domain to a much narrower subclass, such as no-wrap atoms. The current OAC geometry does not provide that unconditional reduction; it supplies exact descent only once a neutral upper filter already exists. 
+
+---
+
+## 4. Exact unrestricted flat-core kernels
+
+The coefficient alphabet and ordinary flat-core shape are also insufficient.
+
+Let
+
+[
+r:=\operatorname{ord}_{(\mathbb Z/D\mathbb Z)^\times}(\alpha).
+]
+
+Choose any (k) such that
+
+[
+a:=kr-n>0.
+]
+
+In (\mathscr R_{u,z}),
+
+[
+1-\alpha^z
+==========
+
+# \frac13
+
+\alpha^n.
+]
+
+Therefore
+
+[
+\begin{aligned}
+1-\alpha^a+\alpha^{a+z}
+&=
+1-\alpha^a(1-\alpha^z)\
+&=
+1-\alpha^{a+n}\
+&=
+1-\alpha^{kr}\
+&=0.
+\end{aligned}
+]
+
+Hence
+
+[
+\boxed{
+C_a(Y):=1-Y^a+Y^{a+z}
+}
+\tag{D10.16}
+]
+
+is an exact kernel polynomial. Moreover,
+
+[
+C_a(Y)
+======
+
+1+(Y-1)\sum_{j=a}^{a+z-1}Y^j.
+]
+
+Thus (C_a) has all of the following properties:
+
+[
+[Y^j]C_a\in{-1,0,1},
+\qquad
+C_a(0)=1,
+\qquad
+C_a(1)=1,
+]
+
+and it is the flat core of a **single ordinary interval**.
+
+There are infinitely many such kernels.
+
+They are not legal. The first legality axiom already blocks them: if the gap complement (I) comes from a (\Gamma_{u,z})-semimodule, then
+
+[
+g\in I,\quad g-z\ge0
+\Longrightarrow
+g-z\in I.
+]
+
+For
+
+[
+I=[a,a+z-1],
+]
+
+the top element (a+z-1) would require the predecessor (a-1), which is outside (I).
+
+Therefore:
+
+[
+\boxed{
+\begin{gathered}
+\text{coefficient alphabet}
++\ C(0)=C(1)=1\
++\ \text{ordinary interval flat-core structure}
+\end{gathered}
+\quad
+\text{do not exclude the kernel.}
+}
+\tag{D10.17}
+]
+
+The semimodule predecessor closure is not a cosmetic addition; it is the first invariant preventing an abundant exact kernel family. This sharply supports the packet’s insistence that unrestricted polynomial syzygies are not legal cores. 
+
+---
+
+## 5. A surviving two-resultant separator
+
+The failure of the full algebraic norm suggests removing conjugate growth that is unrelated to the common modular root.
+
+For the Apéry polynomial (A_L(Y)), define
+
+[
+R_2(L)
+:=
+\left|
+\operatorname{Res}(2Y^u-1,A_L(Y))
+\right|,
+]
+
+[
+R_3(L)
+:=
+\left|
+\operatorname{Res}(3Y^z-2,A_L(Y))
+\right|,
+]
+
+and
+
+[
+\boxed{
+G_{\cap}(L):=\gcd(R_2(L),R_3(L)).
+}
+\tag{D10.18}
+]
+
+Both resultants are nonzero: each defining binomial has a positive real root, and (A_L) has positive coefficients.
+
+If (L) is admissible, then (A_L(\alpha)=0), while
+
+[
+2\alpha^u-1=0,
+\qquad
+3\alpha^z-2=0
+\pmod D.
+]
+
+The Bézout identity for each resultant therefore gives
+
+[
+\boxed{
+L\text{ admissible}
+\Longrightarrow
+D\mid R_2(L),
+\quad
+D\mid R_3(L),
+\quad
+D\mid G_{\cap}(L).
+}
+\tag{D10.19}
+]
+
+Thus (G_{\cap}) is an explicit, nonzero integer satisfying the desired divisibility half of the norm-separator interface.
+
+For the maximal legal ideal,
+
+[
+A_\Gamma(Y)=1+Y^z+\cdots+Y^{(u-1)z},
+]
+
+and the two resultants simplify separately to
+
+[
+R_2(\Gamma)=(2^z-1)^{u-1},
+\qquad
+R_3(\Gamma)=(3^u-2^u)^z.
+\tag{D10.20}
+]
+
+The enormous unrelated conjugate factors in the two norms are therefore substantially different; their gcd is a more credible object than either norm separately.
+
+### Exact proof debt
+
+A prime (p\mid G_{\cap}(L)) need not come from the canonical common root. It may arise because
+
+[
+A_L(\xi)=0,
+\qquad
+2\xi^u=1
+]
+
+for one root (\xi), while independently
+
+[
+A_L(\eta)=0,
+\qquad
+3\eta^z=2
+]
+
+for a different root (\eta).
+
+Call these **split-root primes**.
+
+Closure requires (A_L) to vanish at the unique common root of the two binomials modulo every prime power dividing (D). Pairwise resultant divisibility does not distinguish this from separate binary and ternary roots.
+
+The surviving theorem target is therefore
+
+[
+\boxed{
+0<G_{\cap}(L)<D
+\quad
+\text{for every nonzero legal }L,
+}
+\tag{D10.21}
+]
+
+or, more realistically, a decomposition
+
+[
+G_{\cap}(L)
+===========
+
+G_{\mathrm{same}}(L),
+G_{\mathrm{split}}(L)
+]
+
+with a proof that legality forces
+
+[
+G_{\mathrm{same}}(L)<D
+]
+
+and sufficiently strong control of (G_{\mathrm{split}}).
+
+This is not another additive invariant. It is a simultaneous algebraic-conjugate condition and therefore lies outside the fixed-row additive-factorization firewall recorded in the packet. 
+
+---
+
+## 6. Precise adversarial probe
+
+The most useful next falsification probe is now narrow.
+
+For exact legal profiles on a modest declared domain, compute
+
+[
+\bigl(
+C_L(\alpha),
+R_2(L),
+R_3(L),
+G_{\cap}(L)
+\bigr).
+]
+
+The primary kill condition is
+
+[
+C_L(\alpha)\ne0
+\quad\text{but}\quad
+G_{\cap}(L)\ge D.
+]
+
+One such profile disproves (D10.21).
+
+For every prime (p\mid G_{\cap}(L)), classify it by polynomial gcds over
+(\overline{\mathbb F}_p):
+
+[
+\gcd(A_L,2Y^u-1),
+\qquad
+\gcd(A_L,3Y^z-2),
+]
+
+and determine whether the two factors contain the same common root or only split roots. The useful output is not merely the size of (G_{\cap}), but the mechanism producing it.
+
+Before a broad census, the symbolic families should be:
+
+1. the maximal ideal (\Delta=\Gamma);
+2. principal and two-corner gap ideals;
+3. no-wrap order-Apéry atoms on rungs (0) and (1);
+4. inclusion-minimal first-crossing cores.
+
+If the separator survives those families and the exact falsification panel, the analytic target becomes a finite-field root-allocation theorem for legal Apéry polynomials. If it fails, the resultant route can be closed cleanly without another long sequence of norm variants.
+
+---
+
+## Net assessment
+
+The exact whole-language route has advanced, but mostly by removing overly simple possibilities:
+
+[
+\boxed{
+\begin{aligned}
+&\text{legal combinatorial factorization}
+&&\text{is blocked by irreducibility};\
+&\text{cyclic involution/rooting}
+&&\text{preserves the zero fiber};\
+&\text{canonical determinant norm}
+&&\text{fails on the maximal legal ideal};\
+&\text{coefficient and flat-core shape alone}
+&&\text{admit infinite exact kernels}.
+\end{aligned}}
+]
+
+The remaining hard edge is unusually crisp:
+
+[
+\boxed{
+\text{a connected rational-Catalan dyadic family}
+\quad\cap\quad
+\text{one index-}D\text{ binomial lattice}.
+}
+]
+
+This supports the present tractability picture. The developed structures are not failing because the endpoint has been represented inadequately; they fail because legality is a thin, connected, highly constrained family inside a large arithmetic quotient, while the ordinary coercive tools either preserve the same endpoint or accumulate irrelevant conjugate growth.
+
+The two-resultant gcd is the most natural new direction from this push because it is exact, genuinely different from another congruence, and has a single adversarially testable failure mode: split-root contamination.

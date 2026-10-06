@@ -1,0 +1,381 @@
+Yes. Codex’s correction is correct **for the peeled CTF entrance amplitude**, but it does **not** destroy the stronger localization conclusion. There is an exact cancellation: the peel loses one binary digit, while it also halves the relevant state bound.
+
+### 1. Where the lost bit occurs
+
+Let the terminal tower hit be
+
+[
+\mathbf y=\mathbf m^{[H]}
+=\mathsf A^{-1}\mathbf v(L)\in\mathbb Z_{>0}^u.
+]
+
+From APS-R17,
+
+[
+\mathbf s^{[h]}=2\mathbf m^{[h-1]}-\mathbf m^{[h]},
+]
+
+so SZA-R5's suffix sum telescopes:
+
+[
+\mathbf S_H^{\rm tow}
+=====================
+
+# \sum_{j=0}^{H-1}2^j\mathbf s^{[H-j]}
+
+2^H\mathbf m^{[0]}-\mathbf m^{[H]}.
+]
+
+Hence
+
+[
+\boxed{\mathbf y\equiv-\mathbf S_H^{\rm tow}\pmod{2^H}.}
+\tag{1}
+]
+
+This part of my previous argument was correct. The tower really does determine the terminal repayment coordinate modulo (2^H).  
+
+But the CTF first-return circuit is built after the top peel. IA-R3.42/APS-R7 gives
+
+[
+\mathbf y'=\frac{\mathbf y-\mathbf e^J}{2}.
+]
+
+At a top phase (t\in J),
+
+[
+y'_t=\frac{y_t-1}{2}.
+]
+
+ The CTF layer explicitly describes its first-return construction in terms of the **peeled source**. 
+
+Thus, if (x_i) is the CTF entrance corresponding to top phase (t_i),
+
+[
+2x_i+1=y_{t_i}.
+]
+
+Substituting (1),
+
+[
+2x_i+1
+\equiv
+-S^{\rm tow}_{H,t_i}
+\pmod{2^H},
+]
+
+and therefore
+
+[
+\boxed{
+x_i
+\equiv
+\frac{-S^{\rm tow}_{H,t_i}-1}{2}
+\pmod{2^{H-1}}.
+}
+\tag{2}
+]
+
+So **Codex is exactly right**: my previous (2^H) modulus on (x_i) was one bit too strong.
+
+The (2^H) statement is still valid for the **unpeeled** state (2x_i+1), but there is no general way simply to transfer that extra bit to (x_i).
+
+---
+
+## 2. However, TW1's localization strength survives unchanged
+
+This is the more interesting point.
+
+My earlier argument also used too large a bound for the peeled (x_i). Correcting that at the same time restores the lost factor (2).
+
+OAC-R8 gives, for the original temporal state at a top phase (L_t=H),
+
+[
+y_t
+\le
+\frac{2^{H+1}}
+{3(2^{\varepsilon_{n,u}/u}-1)}.
+]
+
+
+
+Since (x_i=(y_t-1)/2),
+
+[
+x_i
+<
+\frac{2^H}
+{3(2^{\varepsilon_{n,u}/u}-1)}.
+]
+
+Define exactly as before
+
+[
+C_{n,u}
+:=
+\frac{2}
+{3(2^{\varepsilon_{n,u}/u}-1)}.
+]
+
+Then
+
+[
+\boxed{
+x_i<2^{H-1}C_{n,u}.
+}
+\tag{3}
+]
+
+So:
+
+* tower modulus on (x_i): (2^{H-1});
+* state range for (x_i): (<2^{H-1}C_{n,u}).
+
+The lost factor (2) cancels **exactly**.
+
+Now let the maximal proper backward block ending at the minimum omit a contracted arc carrying (d_i^{\rm omit}) ternary steps. CTF-R3a determines (x_i) modulo
+
+[
+B_{I^-}=3^{u-d_i^{\rm omit}}.
+]
+
+
+
+Combining this with (2), coprimality gives one CRT class modulo
+
+[
+\boxed{
+M_i
+===
+
+2^{H-1}3^{u-d_i^{\rm omit}}.
+}
+\tag{4}
+]
+
+Comparing (3) and (4),
+
+[
+3^{u-d_i^{\rm omit}}>C_{n,u}
+]
+
+implies that the entire allowed amplitude interval contains **at most one** candidate.
+
+So the corrected version of TW1 is
+
+[
+\boxed{
+3^{u-d_i^{\rm omit}}
+
+>
+
+\frac{2}{3(2^{\varepsilon_{n,u}/u}-1)}
+\quad\Longrightarrow\quad
+\text{at most one CTF entrance amplitude}.
+}
+\tag{TW1$^\sharp$}
+]
+
+This has **exactly the same height-independent threshold** as the version I intended previously.
+
+---
+
+## 3. TW2–TW4 therefore survive essentially unchanged
+
+Define
+
+[
+T_3(n,u)
+:=
+1+
+\left\lfloor
+\log_3
+\frac{2}
+{3(2^{\varepsilon_{n,u}/u}-1)}
+\right\rfloor.
+]
+
+Then failure of the uniqueness criterion requires
+
+[
+\boxed{
+d_i^{\rm omit}>u-T_3(n,u).
+}
+\tag{TW2$^\sharp$}
+]
+
+Thus almost the entire temporal mass must lie in the single omitted arc.
+
+Since every other contracted arc has positive temporal length, an exceptional configuration has
+
+[
+m_{\rm top}-1
+\le
+u-d_i^{\rm omit}
+<T_3,
+]
+
+so
+
+[
+\boxed{m_{\rm top}\le T_3.}
+\tag{TW3$^\sharp$}
+]
+
+And if (u>2T_3), there cannot be two arcs each larger than (u-T_3). Hence:
+
+[
+\boxed{\text{at most one possible minimum can be exceptional}.}
+\tag{TW3b$^\sharp$}
+]
+
+OAC-R8.3 gives
+
+[
+C_{n,u}
+<
+\frac{2000}{3}n^{14.3},
+]
+
+so
+
+[
+\boxed{
+T_3
+\le
+1+
+\left\lfloor
+14.3\log_3 n+
+\log_3\frac{2000}{3}
+\right\rfloor
+=============
+
+O(\log n).
+}
+\tag{TW4$^\sharp$}
+]
+
+
+
+So the strong conclusion remains:
+
+[
+\boxed{
+\begin{array}{c}
+\text{every top minimum is localized to at most one amplitude,}[2mm]
+\text{except possibly one minimum belonging to an arc containing}\
+u-O(\log n)\text{ of the odd steps.}
+\end{array}}
+]
+
+That is the substantive TW1–TW4 result I was aiming at.
+
+---
+
+## 4. TW5 actually improves by one bit
+
+For the exceptional arc,
+
+[
+2^{p_i}x_{i+1}-3^{d_i}x_i=q_i^{\rm FR}>0,
+]
+
+so
+
+[
+2^{p_i}x_{i+1}>3^{d_i}x_i.
+]
+
+SZA-R6 supplies the positive odd first-return circuit. 
+
+Using (x_i\ge1) and the corrected bound
+
+[
+x_{i+1}<2^{H-1}C_{n,u},
+]
+
+gives
+
+[
+p_i+H-1+\log_2C_{n,u}
+
+>
+
+d_i\log_2 3.
+]
+
+Since (n=u\log_2 3+\varepsilon_{n,u}),
+
+[
+\boxed{
+n-p_i
+<
+H-1+\log_2C_{n,u}
++\varepsilon_{n,u}
++\log_2(3)(u-d_i).
+}
+\tag{TW5$^\sharp$}
+]
+
+My previous formula had (H) rather than (H-1). So once the variables are consistently peeled, TW5 becomes marginally stronger.
+
+---
+
+## 5. Is the actual (2^H) modulus on (x_i) recoverable?
+
+Not uniformly from SZA-R5 alone.
+
+Equation (2) is sharp at the purely tower level:
+
+[
+x_i\bmod 2^{H-1}.
+]
+
+Knowing that (x_i) is odd does not recover the next bit for (H\ge2), since adding (2^{H-1}) preserves parity.
+
+There are additional CTF dyadic pins—for example the local first-return equations themselves determine entrance states modulo powers of (2)—so in particular configurations one can get (2^H) or substantially more. CTF-R3a's forward block gives a modulus (A_{I^+}), itself a power of (2).  But I do not see a proved uniform reason that this forward modulus must always contain the missing (H)-th bit. So I would **not** reinstate the statement
+
+[
+x_i\pmod{2^H}
+]
+
+as a general theorem.
+
+---
+
+## Status of Codex's “P0 debt”
+
+I would distinguish two things.
+
+The statement
+
+[
+\boxed{x_i\bmod2^H}
+]
+
+is genuinely false as the direct tower consequence and should be abandoned.
+
+But the **localization theorem itself appears derivable from already proved ingredients**, provided the SZA-R6 connector explicitly preserves the entrance identification
+
+[
+\boxed{y_{t_i}=2x_i+1.}
+\tag{5}
+]
+
+The compute return states the proved SZA-R6 passage from a terminal tower hit to the positive first-return circuit, but its compact statement does not spell out this coordinate correspondence.  The top-peel theorem supplies exactly the relation required. 
+
+So I would send Codex the following precise target for verification/promotion:
+
+[
+\boxed{
+\begin{gathered}
+q^{[H]}=0,\quad t_i\in J,\quad
+y_{t_i}=2x_i+1,\
+2x_i+1\equiv-S^{\rm tow}*{H,t_i}\pmod{2^H},\
+x_i<2^{H-1}C*{n,u}.
+\end{gathered}}
+]
+
+Together with CTF-R3a, these imply TW1(^\sharp)–TW5(^\sharp) above.
+
+So my answer is: **the one-bit correction is valid, but the main stronger result survives.** The factor lost in the tower modulus is exactly recovered by correctly peeling the OAC state bound. The remaining P0 debt looks like a short connector/proof-audit debt, rather than a new mathematical obstruction.

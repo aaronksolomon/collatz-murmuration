@@ -1,0 +1,440 @@
+The present theory does **not** suggest that a nontrivial positive cycle should exist. It suggests something subtler:
+
+[
+\boxed{
+\text{locally and (2)-/(3)-adically convincing pseudocycles are abundant,}
+\quad
+\text{while exact integer closure remains one isolated global coincidence.}
+}
+]
+
+Those two facts are compatible with there being no positive cycle at all. In fact, the simplest quantitative heuristic points strongly toward nonexistence.
+
+## 1. What “genuinely independent” now has to mean
+
+On a fixed coprime row, the transfer cokernel is cyclic:
+
+[
+\operatorname{coker}\mathsf A\cong \mathbb Z/D\mathbb Z.
+]
+
+Brox sources, the Knight boundary, the bridge character, the flat core, the APS residual, seam charge, and proper-window holonomy are different presentations of this one obstruction coordinate. 
+
+Therefore there cannot be a second genuinely independent **additive modular invariant** built from the same source and transfer operator. Another character, residue, local CRT condition, or finite-depth tower code will necessarily be a function or canonical lift of the same class.
+
+A new invariant would have to escape at least one of these restrictions:
+
+[
+\boxed{
+\text{linear},\qquad
+\text{additive},\qquad
+\text{fixed-row},\qquad
+\text{local in the bridge}.
+}
+]
+
+That leaves three credible forms.
+
+### A. A global exact identity for the whole legal language
+
+Let
+
+[
+\mathcal F_{u,z}(T)
+:=
+\sum_{L\in\mathcal L_{u,z}}T^{\Phi_{n,u}(L)}
+\quad\text{in}\quad
+\mathbb Z[T]/(T^D-1),
+]
+
+where (\Phi_{n,u}(L)) is the endpoint obstruction class. The number of cycle-producing bridges is the coefficient of the target monomial.
+
+A genuinely new result could be an exact:
+
+* determinant formula;
+* sign- or root-of-unity-reversing involution;
+* rational-Catalan reciprocity;
+* nonintersecting-path identity;
+* representation-theoretic decomposition;
+* or factorization of (\mathcal F_{u,z})
+
+that makes the target coefficient vanish.
+
+This would differ fundamentally from the Fourier work already attempted. It would not estimate most coefficients or classify major arcs; it would give **exact global cancellation**.
+
+The current Fourier return makes ordinary analytic compression look implausible: bounded seam families do not contain the spectral maxima and capture a vanishingly small share of the (L^1) mass on the larger rows. But that does not rule out an unforeseen exact combinatorial identity.
+
+### B. An Archimedean–arithmetic product-formula obstruction
+
+A second possibility is to construct a nonzero integer or algebraic norm (N(L)) such that terminal closure forces
+
+[
+D\mid N(L),
+]
+
+while legality and positivity force
+
+[
+0<|N(L)|<D.
+]
+
+That would close the row immediately.
+
+The existing resultant and norm methods are primitive versions of this idea. They have generally failed because the other conjugates or determinant factors are too large. A successful version would need to exploit the special semimodule support of the legal flat core, rather than use only term count or degree.
+
+This might arise through:
+
+* a sharply controlled algebraic norm of the flat-core polynomial;
+* a Mahler-measure inequality special to rational-Catalan semimodules;
+* a Newton-polygon or tropical separation theorem;
+* or an adelic height identity coupling the real place to primes dividing (D).
+
+This is probably the most plausible source of a genuinely new arithmetic obstruction, although no concrete theorem is currently visible.
+
+### C. An invariant of the actual positive orbit, not its parity word
+
+The bridge knows the parity itinerary and the exact affine obstruction. A new invariant could instead depend on the ordered positive states themselves:
+
+[
+x_0,x_1,\ldots,x_{u-1}.
+]
+
+Examples of the general type would be a nonlinear order statistic, a global convex functional, a local-height sum, or an exact inequality involving several rotations simultaneously.
+
+It would have to use positivity in a way not already captured by the Green cone and the product identity. No such functional is presently known. This route amounts to moving outside intrinsic bridge geometry.
+
+So there is a notion of how an independent invariant could arise, but it would have to be **global and nonlinear**, not another refinement of the transfer class.
+
+---
+
+# 2. The cleanest formulation of both proof and counterexample
+
+The flat-core representation gives a useful way to state the remaining problem without all the intermediate machinery.
+
+For every legal bridge there is a Laurent polynomial
+
+[
+C_L(Y)
+]
+
+with
+
+[
+C_L(1)=1,
+\qquad
+\operatorname{coeff}(C_L)\subseteq{-1,0,1},
+]
+
+whose support is constrained by the legal numerical-semigroup ideal. Closure is exactly
+
+[
+C_L(\gamma^{-1})\equiv0\pmod D,
+]
+
+where
+
+[
+\gamma^u=2,
+\qquad
+\gamma^n=3
+\pmod D.
+]
+
+ 
+
+Define
+
+[
+\mathscr C_{u,z}
+:=
+{C_L:L\in\mathcal L_{u,z}}
+]
+
+and the evaluation homomorphism
+
+[
+\operatorname{ev}_\gamma:
+\mathbb Z[Y,Y^{-1}]
+\longrightarrow
+\mathbb Z/D\mathbb Z,
+\qquad
+P\longmapsto P(\gamma^{-1}).
+]
+
+Then the entire positive row problem is
+
+[
+\boxed{
+\mathscr C_{u,z}^{\mathrm{nontriv}}
+\cap
+\ker(\operatorname{ev}_\gamma)
+\stackrel{?}{=}
+\varnothing.
+}
+\tag{1}
+]
+
+This is now the Occam formulation.
+
+A new invariant would be a **separator** proving that the two sets in (1) cannot intersect.
+
+A literal counterexample would be a point in that intersection.
+
+Everything else—caps, towers, parents, seams, windows, Fourier coefficients—is a method for studying the same intersection.
+
+---
+
+# 3. Is there a route to constructing a literal positive cycle?
+
+There is one precise construction program, but no positive evidence that it succeeds.
+
+After a harmless monomial shift, the evaluation kernel contains the relations
+
+[
+D,\qquad
+Y^u-2,\qquad
+Y^n-3.
+]
+
+A parametric counterexample construction would seek legal cores satisfying an identity schematically of the form
+
+[
+\boxed{
+C_{L_m}(Y)
+==========
+
+A_m(Y)(Y^{u_m}-2)
++
+B_m(Y)(Y^{n_m}-3)
++
+D_mR_m(Y),
+}
+\tag{2}
+]
+
+while simultaneously preserving:
+
+[
+\operatorname{coeff}(C_{L_m})\subseteq{-1,0,1},
+\qquad
+C_{L_m}(1)=1,
+]
+
+and the complete semimodule/bridge legality conditions.
+
+Such an identity would produce an actual zero obstruction. Since (D>0) and the source vector is positive, integral repayment would then be positive; the valuation theorem supplies the required odd-state structure. One would have a literal positive cycle, not merely a pseudocycle.
+
+There are two equivalent ways this might appear:
+
+1. **A legal polynomial syzygy** such as (2).
+2. **A heterogeneous block-gluing identity** in which several charged affine segments have global holonomy exactly zero.
+
+The second is essentially the circuit version of the first.
+
+What has been ruled out is the simple construction landscape:
+
+* low descent rank;
+* repeated or proper-power words;
+* elementary cap insertion;
+* bounded seams;
+* independent local cancellation;
+* one parent correction;
+* and small proper-window circuits.
+
+A proper repeated word does not manufacture a new cycle: admissibility reduces to the shorter base word.  Any constructive family would therefore have to be genuinely aperiodic and heterogeneous.
+
+Moreover, every hypothetical positive cycle must have
+
+[
+\delta\ge41,
+]
+
+and the imported computational lower bound gives
+
+[
+u>1.375\times10^{11},
+\qquad
+n>2.179\times10^{11}.
+]
+
+ 
+
+So an actual construction is overwhelmingly likely to require a **symbolic parametric identity**. Direct enumeration cannot bridge that scale.
+
+---
+
+# 4. Why the current theory does not favor existence
+
+The legal-language entropy is smaller than the obstruction modulus by a linear number of bits.
+
+On cycle-density rows,
+
+[
+\frac{|\mathcal L_{u,z}|}{D}
+============================
+
+2^{-c_*n+o(n)},
+\qquad
+c_*=0.0500444728\ldots.
+]
+
+
+
+Under the simplest hash-like model, the expected number of bridges hitting one prescribed residue is therefore
+
+[
+\mathbb E,N_\chi(r_*)
+\approx
+2^{-0.050044,n}.
+]
+
+At the current lower bound
+
+[
+n>2.179\times10^{11},
+]
+
+the exponent is roughly
+
+[
+0.050044,n>1.09\times10^{10}.
+]
+
+Thus the heuristic expected target count is on the order of
+
+[
+\boxed{
+2^{-10.9\text{ billion}}
+}
+]
+
+up to polynomial factors.
+
+This is not a proof—the target may have exceptional arithmetic bias—but it gives the correct interpretation of the computational behavior.
+
+The system resembles a sparse random constraint problem **below the first-moment satisfiability threshold**:
+
+* every legal bridge satisfies a large collection of local syntactic conditions;
+* every bridge has compatible (2)-adic and (3)-adic lifts;
+* most intermediate classes can have full order;
+* proper windows can reconstruct almost the whole circuit;
+* but the final (n)-bit target constraint has no preimage.
+
+The QF return’s near-injectivity is consistent with exactly this model: (5{,}840) positive bridges occupied (5{,}789) endpoint classes, with no same-height endpoint collision and no terminal hit. It looks like a sparse hash, not like a map whose image is being attracted toward zero.
+
+The primitive holonomies and locally repaired pseudocycles reinforce the same conclusion. Ordinal (19{,}468), for example, has a unique common proper-window amplitude that closes three arcs exactly and misses on one primitive full-order holonomy.  That demonstrates how locally invisible the global obstruction can be; it does not make global zero more likely.
+
+The correct inference is therefore:
+
+[
+\boxed{
+\text{the theory suggests that a cycle could hide without any local warning,}
+}
+]
+
+not
+
+[
+\boxed{
+\text{the theory suggests that such a cycle should exist.}
+}
+]
+
+---
+
+# 5. Why pseudocycles are weak evidence for cycles
+
+For every periodic parity word, the corresponding affine equations have a rational periodic point. Over (\mathbb Z_2) and (\mathbb Z_3), the transfer matrix is invertible because (D) is coprime to (6). Hence binary and ternary compatibility can persist to arbitrary depth even when the rational state has a nontrivial odd denominator dividing (D).
+
+This is a local–global failure:
+
+[
+\boxed{
+\text{solvable at the (2)- and (3)-adic places}
+;\nRightarrow;
+\text{integral over }\mathbb Z.
+}
+]
+
+The residual towers and parent equations made this failure explicit. They show why increasingly realistic pseudocycles are unavoidable even in a world with no positive integer cycles.
+
+A useful analogy is an unsatisfiable random SAT instance in which every bounded collection of clauses is satisfiable. Local extension succeeds indefinitely; only the global instance fails. Local consistency is then evidence of high girth or pseudorandomness, not evidence of global satisfiability.
+
+---
+
+# 6. What evidence would genuinely favor a positive cycle?
+
+The following would change the balance:
+
+* a parametric legal syzygy of the form (2);
+* a target-specific symmetry forcing (\Phi_{n,u}(L)=0) for some legal (L);
+* a coherent lifting of zero through many independent prime-power factors of (D), not merely through (2) and (3);
+* endpoint fibers showing systematic concentration at or near the closure target;
+* an aperiodic block substitution preserving exact zero holonomy;
+* or a family whose target count grows substantially faster than the entropy estimate predicts.
+
+None of these has appeared.
+
+What has appeared is almost the opposite:
+
+* endpoint classes are nearly injective;
+* full-order obstructions dominate;
+* bounded spectral resonance does not control the important coefficients;
+* local windows can be perfectly coherent while the global holonomy is primitive;
+* and no terminal hit occurs in the completed finite panels.
+
+These finite results cannot prove nonexistence, but they do not supply a constructive signal.
+
+---
+
+# 7. The remaining fork
+
+The entire issue can now be stated cleanly.
+
+### Nonexistence side
+
+Find a global nonlinear separator showing
+
+[
+\mathscr C_{u,z}^{\mathrm{nontriv}}
+\cap\ker(\operatorname{ev}_\gamma)
+==================================
+
+\varnothing.
+]
+
+The most plausible forms are:
+
+[
+\boxed{
+\text{exact legal-language identity}
+}
+]
+
+or
+
+[
+\boxed{
+\text{norm/product-formula inequality}.
+}
+]
+
+### Counterexample side
+
+Construct a legal aperiodic core in the kernel:
+
+[
+\boxed{
+C_L(\gamma^{-1})=0\pmod D.
+}
+]
+
+That would be an actual positive cycle immediately.
+
+There is no longer much value in constructing stronger pseudocycles. They are known to satisfy essentially every local condition without approaching the required global intersection.
+
+## Bottom line
+
+A genuinely independent invariant could still arise, but only as a global nonlinear identity, an Archimedean–arithmetic norm obstruction, or an invariant of the actual state orbit outside fixed-row bridge geometry.
+
+The current theory does **not** point toward the existence of a positive nontrivial cycle. It points toward an obstruction map that behaves like an exponentially sparse, nearly injective hash: locally featureless, analytically difficult, and overwhelmingly likely to miss any prescribed target. A counterexample would require an exact hidden algebraic construction supplying approximately (0.050044,n) bits of target bias. No trace of such a construction has yet appeared.

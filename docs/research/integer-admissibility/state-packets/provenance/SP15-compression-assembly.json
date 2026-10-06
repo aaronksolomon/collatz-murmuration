@@ -1,0 +1,47 @@
+{
+  "date": "2026-09-18",
+  "status": "Compression review drafts; not adopted or sent",
+  "assembly": [
+    "SP15-DC-04",
+    "SP15-SH-02"
+  ],
+  "inputs": {
+    "DC": {
+      "path": "descent-completion/state-packets/drafts/SP15-DC-03.md",
+      "sha256": "6f01648aa968604cc5bf0a6c177cdf80f3c5e39fc3f8580efe89bd3501fb9fc2"
+    },
+    "SH": {
+      "path": "shared-research/state-packets/drafts/SP15-SH-01.md",
+      "sha256": "508b74b77dfeec5610f6f4c02fbbd095bfaae24cd0ee9c77568476387728e22d"
+    }
+  },
+  "outputs": {
+    "DC": {
+      "path": "descent-completion/state-packets/drafts/SP15-DC-04.md",
+      "sha256": "33edca3bc6a426b8dc66bc502c54f7feb0640d90b3a005e4eb74fd0c2dbbb694",
+      "words_before": 7814,
+      "words_after": 6502
+    },
+    "SH": {
+      "path": "shared-research/state-packets/drafts/SP15-SH-02.md",
+      "sha256": "a531a5c607ecbe16acd9531af13744b07d52aaf3f6ce41d6b51f6eae27e20fb4",
+      "words_before": 1399,
+      "words_after": 1215
+    }
+  },
+  "excluded_tags": [
+    "OAC-R17.5",
+    "OAC-R21.1",
+    "OAC-R21.2",
+    "OAC-R22.1",
+    "OAC-R22.2",
+    "OAC-R22.3",
+    "OAC-R23.2",
+    "SP14D3.18",
+    "SP14D3.7n"
+  ],
+  "audit": "state-packets/provenance/SP15-compression-audit.json",
+  "module_dispositions": {
+    "DC-LIMIT": "Omitted in DC-04: all member statements excluded under the user small-row selection rule; no mathematical subsumption claimed."
+  }
+}

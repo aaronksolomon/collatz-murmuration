@@ -1,0 +1,48 @@
+{
+  "schema": "CR08-LYNX8-D8-tail-v1",
+  "scope": "one preregistered fixed-prefix P2 R=2 carrier on (56,33), b=2",
+  "row": {
+    "u": 56,
+    "z": 33,
+    "n": 89,
+    "b": 2,
+    "D": "95622386615329600236050591",
+    "Q": "618970019642690137449562112",
+    "q": 6
+  },
+  "signature": {
+    "RR62_parent": "P2",
+    "C24_b_parity": "even",
+    "C24_q_mod24": 6,
+    "root_mod3": 1,
+    "R": 2
+  },
+  "fixed_boundary": {
+    "L2": 1,
+    "L3": 1,
+    "L4": 2,
+    "L5": 2,
+    "prefix_frozen_through": 47
+  },
+  "tail_search": {
+    "coordinates": "48..55",
+    "height_cap": 3,
+    "legal_completions": 1324
+  },
+  "scalar_parent_gate": {
+    "mstar": 8,
+    "A": 2,
+    "normalized_parent_mod32": 15,
+    "passing": 470
+  },
+  "individual_source_gate": {
+    "first_tested": "plus source m=2, mass=2D+Q",
+    "decoding_parents": 0
+  },
+  "outcome": "INDIVIDUAL_SOURCE_REJECTION",
+  "generated_lattice": {
+    "instantiated": false,
+    "reason": "no parent decodes all required individual masses; in fact none decodes source 2"
+  },
+  "claim_boundary": "finite fixed-prefix/tail family only; not universal RR62 branch exclusion"
+}

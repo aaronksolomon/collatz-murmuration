@@ -1,0 +1,17 @@
+{"row": [13, 8], "status": "cutoff_inadmissible", "ell": 6, "q": 1, "enumerated": 0}
+{"row": [18, 11], "status": "checked", "ell": 6, "q": 4, "enumerated": 42}
+{"row": [21, 13], "status": "checked", "ell": 7, "q": 5, "enumerated": 114}
+{"row": [23, 14], "status": "checked", "ell": 6, "q": 7, "enumerated": 594}
+{"row": [27, 17], "status": "checked", "ell": 9, "q": 7, "enumerated": 510}
+{"row": [28, 17], "status": "checked", "ell": 6, "q": 10, "enumerated": 10608}
+{"row": [29, 18], "status": "checked", "ell": 7, "q": 10, "enumerated": 9420}
+{"row": [31, 19], "status": "checked", "ell": 6, "q": 12, "enumerated": 62298}
+{"row": [33, 20], "status": "checked", "ell": 6, "q": 13, "enumerated": 0}
+{"row": [34, 21], "status": "checked", "ell": 6, "q": 14, "enumerated": 0}
+{"row": [35, 22], "status": "checked", "ell": 8, "q": 13, "enumerated": 0}
+{"row": [37, 23], "status": "checked", "ell": 7, "q": 15, "enumerated": 0}
+{"row": [38, 23], "status": "checked", "ell": 6, "q": 16, "enumerated": 0}
+{"row": [46, 29], "status": "checked", "ell": 9, "q": 19, "enumerated": 0}
+{"row": [65, 41], "status": "checked", "ell": 10, "q": 30, "enumerated": 0}
+{"row": [485, 306], "status": "checked", "ell": 14, "q": 291, "enumerated": 0}
+{"admissible_rows": 15, "elapsed_seconds": 0.443623, "enumerated_profiles": 83586, "fixture_profiles": 58, "phase_collisions": 0, "python": "3.13.5", "rows": 16, "status": "completed"}

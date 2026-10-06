@@ -1,0 +1,145 @@
+{
+  "python": "3.13.5",
+  "status": "completed",
+  "scope": "cyclic positive weak source plus specified prefix ports, NOT full R1",
+  "finite_prefix_and_buffer_width": {
+    "row": [
+      24727,
+      15601
+    ],
+    "selected_corridor_indices": [
+      6,
+      9,
+      12,
+      14,
+      15,
+      17,
+      18,
+      20,
+      23
+    ],
+    "rise_starts": [
+      49,
+      73,
+      97,
+      114,
+      121,
+      138,
+      145,
+      162,
+      186
+    ],
+    "last_buffer_right_port": 192,
+    "exact_irrational_prefix_checks": 192,
+    "root_weights_kappa": [
+      "2417851639229258349412352/174449211009120179071170507",
+      "664613997892457936451903530140172288/49269609804781974438694403402127765867",
+      "182687704666362864775460604089535377456991567872/13915193059764305937984450503671774362956903094027",
+      "24519928653854221733733552434404946937899825954937634816/1797010299914431210413179829509605039731475627537851106401",
+      "50216813883093446110686315385661331328818843555712276103168/3930061525912861057173624287137506221892737197425280369698987",
+      "6739986666787659948666753771754907668409286105635143120275902562304/507528786056415600719754159741696356908742250191663887263627442114881",
+      "13803492693581127574869511724554050904902217944340773110325048447598592/1109965455105380918774102347355089932559419301169168921445553215905244747",
+      "1852673427797059126777135760139006525652319754650249024631321344126610074238976/143341119796678074027577337316118932770382415738332565090012937927177499182473761",
+      "509258994083621521567111422102344540262867098416484062659035112338595324940834176545849344/40483766022843281411184472189571654752207506882090305742200116101065766026718820758174775041"
+    ],
+    "root_width_coefficient": "97934923658371159804539522157672682334662642362497895471679287583515350730133697707638784/13494588674281093803728157396523884917402502294030101914066705367021922008906273586058258347",
+    "prefix_entrance_modulus": "1526555863968524060759969040641881597674946086900534779817067757916823486464",
+    "sufficient_u_for_width_gt_modulus_given_delta_lt_1_over_u": "210346245272293045217227481418364594031711038811610802806152262439170403507995",
+    "warning": "This huge threshold is symbolic, not a computed row or root."
+  },
+  "elapsed_seconds": 0.19672039300007782,
+  "scalar_root_fiber": {
+    "legal_profiles": 211,
+    "strict_scalar_root_inclusion": true,
+    "scalar_target": "-10284541778518501328238370027586794008516100786997306963355984549904384/369988485035126972924700782451696644186473100389722973815184405301748249",
+    "minimum": "-10544067784745337725084351497020261811498361950685108287234611903201280/123329495011708990974900260817232214728824366796574324605061468433916083",
+    "maximum": "0",
+    "min_prefix_lengths": [
+      3,
+      1,
+      0,
+      3,
+      0,
+      0,
+      0
+    ],
+    "max_prefix_lengths": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "high_extreme_mixture_weight": "8829185889388371716945812688876740973699508703/13082772673479441021399301117167228111535683420"
+  },
+  "nine_component_resource_cut": {
+    "assignments": 8748,
+    "legal_profiles": 800,
+    "even_negative_counts": [
+      0,
+      2,
+      4
+    ],
+    "cut_minimum": "-26/3",
+    "cut_maximum": "1",
+    "weak_values": [
+      {
+        "zeta": "0",
+        "buffer_demands": [
+          "9",
+          "-12"
+        ],
+        "total_buffer_activation": "1",
+        "cut": "3/2"
+      },
+      {
+        "zeta": "1/2",
+        "buffer_demands": [
+          "-3/2",
+          "-3/2"
+        ],
+        "total_buffer_activation": "1",
+        "cut": "3/2"
+      },
+      {
+        "zeta": "1",
+        "buffer_demands": [
+          "-12",
+          "9"
+        ],
+        "total_buffer_activation": "1",
+        "cut": "3/2"
+      }
+    ],
+    "strict_gap": "1/2"
+  },
+  "fixed_row_affine_root_control": {
+    "central_root_floor": 166769621,
+    "controls": [
+      {
+        "zeta": "0",
+        "cyclic_root_floor": 166766190,
+        "cyclic_root_is_integer": false,
+        "exact_affine_root_identity": true
+      },
+      {
+        "zeta": "1/2",
+        "cyclic_root_floor": 166765991,
+        "cyclic_root_is_integer": false,
+        "exact_affine_root_identity": true
+      },
+      {
+        "zeta": "1",
+        "cyclic_root_floor": 166765791,
+        "cyclic_root_is_integer": false,
+        "exact_affine_root_identity": true
+      }
+    ],
+    "width_floor": 398,
+    "purpose": "formula verification only; no claimed integer cyclic hit at this fixed row",
+    "conclusion": "Positive buffer width and strict exact-legal scalar root overlap certified. Infinite large-row integer-root conclusion requires the analytic proof."
+  },
+  "source_sha256": "15c1a817066114ae5160dff77ef8dd5d72b69d8d53c62a27c8cd5c4dc9ccf057"
+}

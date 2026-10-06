@@ -1,0 +1,481 @@
+## Diagnosis: the missing ingredient is coercivity, not another representation
+
+The research has largely succeeded in finding the correct exact objects. On coprime rows, the Brox source, quotient circuit, bridge character, Knight evaluation, descent boundary, and flat core are equivalent presentations of the same closure class. On noncoprime rows, the corresponding faithful object is the full torsion-sheet class, not its reduced scalar shadow. The packet therefore locates the remaining problem correctly: **existence or rigidity of a legal exact carry, rather than another modular formulation**. 
+
+What is missing is an invariant with a strict sign or a nonzero integral gap. The present theory gives:
+
+* exact divisibility conditions;
+* increasingly strong state, support, rank, coarea, seam, and carry bounds;
+* local CRT determination;
+* legal real envelopes and pseudo-orbit departures.
+
+But none of these turns approximate incompatibility into a contradiction. The open interfaces all have this form: exposure does not force an exact multiple of (D); local state localization does not exclude the localized state; envelope flux does not force containment; reduced sheet zero does not force full-sheet zero. 
+
+The closed routes explain why merely strengthening existing estimates is unlikely to change this. Arithmetic cancellation need not be a legal upper filter; high rank and positive area do not force neutrality; cap descent increases rather than decreases semimodule rank; first-crossing bracketing does not imply divisibility; and pseudo-orbit departure does not imply permanent separation. 
+
+There is also a fundamental scale issue. On close rows, (2^n/3^u) is near (1), so the transfer operator is nearly singular. Its real positive solution becomes very large, while the additive Collatz sources become relatively negligible. Consequently, nonintegral legal configurations can imitate a cycle to arbitrarily high relative precision. All coarse real inequalities remain compatible with this limiting rational shadow. The actual obstruction is a lattice-scale effect: a quantity of order one inside a state whose size can be enormous.
+
+That is why the program can continue producing true restrictions without naturally converging to zero survivors.
+
+---
+
+## What “full zero is not state-feasible” can mean
+
+For an endpoint-zero profile, the packet gives
+
+[
+\rho(L)=Dx,
+\qquad
+S_+(I(L))=\frac{M_{u,z}-\rho(L)}4.
+]
+
+Therefore
+
+[
+\boxed{
+x(L)=\frac{M_{u,z}-4S_+(I(L))}{D}
+=================================
+
+m_{\mathrm{mech}}(n,u)-\frac{4S_+(I(L))}{D}.
+}
+]
+
+On the full-zero ladder,
+
+[
+S_+(I_j)=G_0+jD,
+]
+
+so the corresponding state is an arithmetic progression
+
+[
+\boxed{x_j=X_{!*}-4j.}
+]
+
+Neutral deletion by a filter of normalized mass (rD) moves to a state larger by (4r). The charged fibers have exactly the same form,
+
+[
+S_c(I_j)=G_e+jD,
+\qquad
+x_j=X_{!*,e}-4j.
+]
+
+These identities follow directly from the endpoint/loss and ladder formulas.   
+
+Thus the proposed direction is mathematically natural:
+
+> **A full-zero legal profile may exist algebraically, but its unique decoded Green state should lie outside the allowable integer state corridor.**
+
+There is an important qualification. If “state corridor” means only (x>0), then proving this is simply cycle exclusion rewritten in loss coordinates. The proposal becomes a genuine reduction only when the state is constrained **independently and locally**—for example by proper-window CRT reconstruction, a Green envelope, a first-crossing endpoint condition, or a transverse spectral estimate.
+
+The useful theorem is therefore not merely
+
+[
+\text{full zero}\Longrightarrow x\le0.
+]
+
+It is a rigidity dichotomy of the following form.
+
+---
+
+## The central theorem I would now target
+
+### Atomic state–reduction dichotomy, coprime form
+
+For every nonzero primitive cycle-facing legal profile (L) on a positive coprime row,
+
+[
+\boxed{
+\operatorname{FullZero}_D(L)
+\Longrightarrow
+\left[
+\begin{array}{c}
+\text{(L) has a proper neutral upper filter}[2mm]
+\text{or}[2mm]
+\text{its unique Green state fails an independently}\
+\text{derived local or global state constraint.}
+\end{array}
+\right]
+}
+\tag{ASR}
+]
+
+This is materially better than demanding exact-carry existence from exposure alone. It permits an exposed profile to have no exact carry, provided that such an indecomposable profile cannot realize an integer state.
+
+Why this suffices is exact. Repeatedly delete proper neutral filters. Every deletion preserves the full obstruction and raises the phase-zero state by a positive integer amount. Since the ideal is finite, the process terminates at an order-Apéry atom—a full-zero ideal with no proper neutral upper filter.  
+
+On a coprime row, the parity word cannot become a proper cyclic power because a proper power would force a common divisor of (n) and (u). Consequently:
+
+[
+\boxed{
+\text{positive coprime closure}
+\quad\Longleftrightarrow\quad
+\text{existence of a cycle-facing full-zero atom with a feasible state}.
+}
+]
+
+This is, in my view, the sharpest strategic simplification now available. Rather than proving MCC or CTF-CF41 for every exposed ideal, one can attack **terminal atoms only**.
+
+### Noncoprime form
+
+For (d>1), the corresponding target should be
+
+[
+\operatorname{FullSheetZero}(L)
+\Longrightarrow
+\left[
+\begin{array}{c}
+\text{proper sheet-neutral filter}\
+\text{or proper sheet period}\
+\text{or state infeasibility}.
+\end{array}
+\right]
+\tag{ASR(_d)}
+]
+
+A proper sheet period reduces admissibility to the shorter base word, so a least-period counterexample cannot use that escape. 
+
+This formulation identifies the real object to exclude:
+
+> **a primitive, neutral-filter-minimal, state-feasible full-zero atom—or, on sheets, an aperiodic full-sheet atom.**
+
+---
+
+## A useful new analytic normal form
+
+The common-clock equation appears to contain the right analytic structure. The packet gives
+
+[
+2X_{t+1}^{\mathrm{clk}}-3X_t^{\mathrm{clk}}
+===========================================
+
+2^{\mathfrak p_t},
+\qquad
+\mathfrak p_t
+=============
+
+\left\lfloor\frac{tz}{u}\right\rfloor-L_t.
+]
+
+ 
+
+Put
+
+[
+c:=2^{z/u},
+\qquad
+r:=\frac{3}{2c}=2^{-\varepsilon_{n,u}/u},
+\qquad
+Y_t:=c^{-t}X_t^{\mathrm{clk}}.
+]
+
+Because (X_u^{\mathrm{clk}}=2^zX_0^{\mathrm{clk}}), the sequence (Y_t) is (u)-periodic. A direct substitution gives the exact equation
+
+[
+\boxed{
+Y_{t+1}-rY_t=b_t,
+}
+\tag{1}
+]
+
+where
+
+[
+\boxed{
+b_t
+===
+
+2^{-1-z/u-L_t-{tz/u}}.
+}
+\tag{2}
+]
+
+This is a periodic, near-resonant, forced contraction. Summing (1) over one period gives
+
+[
+\boxed{
+\overline Y=\frac{\overline b}{1-r}.
+}
+\tag{3}
+]
+
+For nonzero Fourier modes,
+
+[
+\boxed{
+\widehat Y(k)
+=============
+
+\frac{\widehat b(k)}
+{e^{2\pi ik/u}-r},
+\qquad k\ne0.
+}
+\tag{4}
+]
+
+This decomposition reveals something that is mostly obscured in the scalar cap and mass formulations:
+
+* The large state scale resides in the almost-singular constant mode (1/(1-r)).
+* The bridge geometry, including the flat defects invisible to cap boundaries, resides in the transverse forcing (b_t-\overline b).
+* Full integral closure requires the simultaneous quantization conditions
+
+[
+\boxed{
+X_t^{\mathrm{clk}}=c^tY_t\in\mathbb Z
+\quad\text{for every }t.
+}
+\tag{5}
+]
+
+Thus the general positive-cycle problem can be reframed as an **integer-shadowing problem for a near-resonant periodic Green equation**.
+
+This suggests the genuinely new theorem:
+
+### Integer-shadow rigidity
+
+> A primitive legal dyadic forcing (b_t) cannot admit a periodic solution of (1) satisfying all the lattice conditions (5), unless the forcing is reducible by a neutral filter, is a proper period, or belongs to an elementary cycle.
+
+This would be a state-based closure theorem rather than another loss or rank bound.
+
+It also explains why current bounds stall. They mostly control the large constant mode. The missing contradiction lives in the transverse modes: one must show that the bounded correction cannot simultaneously place all (c^tY_t) on the integer lattice.
+
+---
+
+## A plausible proof engine: local state holonomy
+
+CTF-R3a–R3b already shows that sufficiently large proper two-sided windows can determine a state uniquely inside the global state envelope. What is missing is not local uniqueness but global compatibility. 
+
+The following construction could supply a coercive invariant.
+
+1. Around selected descent or top-return sites, reconstruct the unique local integer candidate from a proper left/right CRT window and the state interval.
+
+2. On overlaps, compare the independently reconstructed candidates. Their difference is an integral **overlap defect** or holonomy.
+
+3. The binary and ternary pins should force that defect to be divisible by a large number of the form
+
+[
+2^A3^B.
+]
+
+4. The state envelope and the normalized Green equation should give an archimedean estimate
+
+[
+|\operatorname{Hol}|
+<
+2^A3^B.
+]
+
+5. Therefore the defect must vanish.
+
+6. The decisive structural theorem would then say that vanishing of all such transverse overlap defects forces either:
+
+   * a proper neutral upper filter;
+   * a proper cyclic period;
+   * or one of finitely many elementary local circuits.
+
+The desired contradiction would have the standard exact form
+
+[
+0<|\operatorname{Hol}|<2^A3^B,
+\qquad
+2^A3^B\mid\operatorname{Hol}.
+]
+
+This is different from continuing to sharpen state bounds. It seeks a **canonically nonzero integer** whose divisibility grows faster than its possible magnitude.
+
+GES-R6 is already close to one half of this mechanism: it transports a nonzero carry defect exactly and proves departure from the nominal parity itinerary. Its present limitation is that departure does not imply nonrejoining.  The holonomy construction would record the accumulated failure to reglue, rather than merely the first departure.
+
+---
+
+## Coprime front I: close the no-wrap atoms directly
+
+The no-wrap branch is much more rigid than the general exposed branch and should probably be closed first.
+
+For a no-wrap full-zero ideal, SDP-R18f.21 gives, for every minimal gap (m),
+
+[
+W_+(I)-\operatorname{wt}_+(m)
+=============================
+
+\left[
+R_{u,z}^{+}-\operatorname{wt}_+(m)
+\right]_D.
+]
+
+Because the left side is (<D), this immediately yields the following derived dichotomy:
+
+[
+\boxed{
+\begin{aligned}
+&W_+(I)=R_{u,z}^{+}
+&&\text{and every minimal weight is }\le R_{u,z}^{+},\
+&\hspace{20mm}\text{or}\
+&W_+(I)=R_{u,z}^{+}+D
+&&\text{and every minimal weight is }>R_{u,z}^{+}.
+\end{aligned}
+}
+\tag{6}
+]
+
+Indeed, a minimum on the first side gives (W_+(I)=R_{u,z}^{+}), while a minimum on the second side gives (W_+(I)=R_{u,z}^{+}+D); the two kinds therefore cannot coexist.
+
+This observation is important conceptually: the many minimum pins are **not independent congruences**. They collapse to one of two exact, one-sided mass equations. That helps explain why accumulating more minimum-level inequalities has not closed the branch.
+
+Nevertheless, the surviving configurations are already extremely narrow. A cycle-facing coprime no-wrap profile lies on rung (0) or (1); on rung (1), it has at least (934) bottom generators, satisfies (G_0/D<1/933), and every bottom weight lies strictly between (G_0) and (D).  The full no-wrap pin is stated at .
+
+The appropriate next theorem is therefore not another bottom-count estimate. It is a structured (2)-(3) antichain theorem:
+
+> **No-wrap atomic state theorem.**
+> No legal antichain of cycle-facing size can satisfy either exact mass equation in (6), together with the first/last (2)- and (3)-adic pins and the state budget.
+
+This is a relatively bounded analytical target. It concerns a one-dimensional ordered sequence of (2^a3^b) weights, not arbitrary legal profiles.
+
+---
+
+## Coprime front II: use the charged closest-row cut as a finite alphabet
+
+Every least-period positive cycle has a first positive-determinant cut satisfying
+
+[
+t=\left\lceil u_t\log_2 3\right\rceil,
+\qquad
+0<t-u_t\log_2 3<1.
+]
+
+Thus every hypothetical cycle contains a charged segment on a closest row. 
+
+On the endpoint-zero closest-row domain, the contracted first-return blocks belong to only five types,
+
+[
+(8,9,1),\ (32,27,7),\ (8,9,5),\ (16,9,5),\ (32,27,23).
+]
+
+
+
+A major tractability step would be to prove the corresponding **charged open-segment version** of this five-type theorem, with explicit endpoint modifications. If that extension holds, the first-crossing problem becomes a finite affine transfer-semigroup problem rather than an arbitrary high-rank ideal problem.
+
+The standard block already illustrates the strength of a state-aware analysis. For
+
+[
+(A,B,q)=(8,9,5),
+]
+
+the state recurrence is
+
+[
+8x_{i+1}-9x_i=5,
+]
+
+or equivalently
+
+[
+8(x_{i+1}+5)=9(x_i+5).
+]
+
+A run of (r) such blocks therefore gives
+
+[
+x_{i+r}+5
+=========
+
+\left(\frac98\right)^r(x_i+5),
+\qquad
+8^r\mid x_i+5.
+]
+
+Consequently, any independent upper state bound (x_i\le Y) gives the exact run-length restriction
+
+[
+r\le\left\lfloor\log_8(Y+5)\right\rfloor.
+]
+
+This is not a soft estimate: it is an exponential divisibility obstruction derived from state feasibility. Analogous centering works for each affine block at its rational fixed point (q/(A-B)).
+
+The concrete program would be:
+
+1. establish the charged five-type contraction;
+2. represent each block by its integral affine transfer matrix;
+3. classify products whose denominators can remain compatible with the state bound;
+4. prove that every sufficiently long admissible product either has a shorter period, produces a neutral subcircuit, or forces excessive divisibility of a bounded state.
+
+This is probably the cleanest proof-of-concept for “full zero is not state-feasible.” It uses the first-crossing reduction to obtain a finite alphabet before attempting the all-rank theorem.
+
+---
+
+## Noncoprime rows need a ramified transverse theory
+
+On (d>1), reduced-core vanishing is only the constant sheet mode. It does not imply the full-(D) obstruction, and the nontrivial cyclotomic factors are not independent integral CRT components because
+
+[
+\gcd(D_{\mathrm{red}},D_{\mathrm{cof}})
+=======================================
+
+\gcd(D_{\mathrm{red}},d)
+]
+
+may be nontrivial.  
+
+The right next coordinate is therefore not another scalar reduction. It is an **augmentation or sheet-moment filtration** in the group-ring variable (S).
+
+For a sheet-valued quantity
+
+[
+A(S)=\sum_{s=0}^{d-1}a_sS^s,
+]
+
+define its Hasse sheet moments at (S=1),
+
+[
+\mu_r(A)
+:=
+\sum_{s=0}^{d-1}\binom{s}{r}a_s.
+]
+
+The zeroth moment is the reduced scalar shadow. The higher moments record transverse sheet displacement.
+
+The arithmetic naturally separates into two regimes:
+
+* For primes (p\nmid d), the sheet algebra is semisimple and ordinary cyclotomic characters can be separated.
+* For primes (p\mid d), the root (S=1) is ramified modulo (p); the nonsplit extension is encoded by higher Hasse moments rather than independent Fourier characters.
+
+The desired noncoprime rigidity theorem would be:
+
+> For an aperiodic least-period full-sheet atom, let (r) be its first nonzero transverse sheet moment. Full-(D) closure forces (\mu_r) to have a large (p)-adic divisibility at every ramified prime, while seam, positivity, and state bounds force its archimedean magnitude below that divisor. Hence no such first nonzero moment exists. Vanishing of all transverse moments forces sheet periodicity and therefore proper-power reduction.
+
+This would turn the current nonsplit cyclotomic difficulty into a controlled filtration. It is also the natural sheet analogue of the coprime overlap-holonomy theorem.
+
+The finite evidence—many reduced zeros but no full-sheet zeros on the promoted panel—is consistent with the full sheet extension being highly restrictive, although it is not itself a theorem. 
+
+---
+
+## Overall assessment
+
+A full-zero/state-separation route is viable, but it must be formulated at the level of **primitive atoms and transverse integer shadowing**, not merely total loss or a scalar state upper bound.
+
+The most promising order of attack is:
+
+1. **Promote the atom reduction explicitly.** Replace “force a carry in every exposed ideal” with “exclude state-feasible full-zero atoms.”
+
+2. **Develop the normalized Green equation and a transverse holonomy.** This is the likely source of a coercive integer invariant.
+
+3. **Close the no-wrap atom branch.** It is already reduced to low rungs, a one-sided exact mass equation, a large bottom antichain, and strong valuation pins.
+
+4. **Build the charged closest-row finite transfer theory.** The five affine block types give a bounded symbolic system in which state bounds produce exponential divisibility constraints.
+
+5. **Only then lift the mechanism to noncoprime rows through sheet moments and ramification.**
+
+I would place lower priority on further rank-only cap statements, generic first-crossing bounds, or independent resultant conditions. CTF-CF41 may still be true, but its scalar cap-response formulation discards precisely the flat/transverse information likely needed to prove it. It is more plausible that CTF-CF41 will emerge as a corollary of a state-shadow or holonomy theorem than that the scalar cap walk itself will supply full closure.
+
+The strongest unifying target is therefore:
+
+[
+\boxed{
+\begin{aligned}
+&\text{primitive cycle-facing full zero}\
+&\qquad\Longrightarrow
+\text{neutral reduction, proper period, or failure of integer state shadowing}.
+\end{aligned}
+}
+]
+
+That would be a genuine change in tractability: the problem would no longer be to accumulate enough restrictions to make cycles implausible, but to prove that the sole surviving near-resonant real solution cannot intersect the required integral state lattice.

@@ -1,0 +1,61 @@
+{"event": "start", "python": "3.13.5", "stage": "small"}
+{"event": "small_row", "groups": 2, "n": 5, "profiles": 2, "u": 3}
+{"event": "small_row", "groups": 5, "n": 7, "profiles": 5, "u": 4}
+{"event": "small_row", "groups": 7, "n": 8, "profiles": 7, "u": 5}
+{"event": "small_row", "groups": 14, "n": 9, "profiles": 14, "u": 5}
+{"event": "small_row", "groups": 42, "n": 11, "profiles": 42, "u": 6}
+{"event": "small_row", "groups": 66, "n": 12, "profiles": 66, "u": 7}
+{"event": "small_row", "groups": 132, "n": 13, "profiles": 132, "u": 7}
+{"event": "small_row", "groups": 98, "n": 13, "profiles": 99, "u": 8}
+{"event": "small_row", "groups": 428, "n": 15, "profiles": 429, "u": 8}
+{"event": "small_row", "groups": 709, "n": 16, "profiles": 715, "u": 9}
+{"checks": 7173, "event": "finished", "seconds": 0.06034394699997847, "stage": "small", "status": "passed"}
+{"event": "start", "python": "3.13.5", "stage": "identities"}
+{"event": "identity_row", "full_integer_seed": false, "mixtures": 6, "n": 65, "u": 41}
+{"event": "identity_row", "full_integer_seed": false, "mixtures": 6, "n": 485, "u": 306}
+{"event": "identity_row", "full_integer_seed": false, "mixtures": 6, "n": 24727, "u": 15601}
+{"checks": 165, "event": "finished", "seconds": 1.4280712990000097, "stage": "identities", "status": "passed"}
+{"event": "start", "python": "3.13.5", "stage": "wide"}
+{"event": "resource_limit", "stage": "wide", "status": "stopped", "ceiling_seconds": 40, "outer_timeout_seconds": 45, "reason": "Repeated large-rational coordinate operations; reviewer checker now memoizes finite source-level patterns. No mathematical domain or predicate change."}
+{"event": "start", "python": "3.13.5", "stage": "wide"}
+{"checks": 62517, "event": "finished", "seconds": 1.2967215890000148, "stage": "wide", "status": "passed"}
+{"event": "start", "python": "3.13.5", "stage": "spacer"}
+{"cube_exponent": 16, "ell": 10, "event": "spacer_row", "n": 65, "q": 30, "tail_index": 0, "u": 41, "windows": [false, false]}
+{"cube_exponent": 169, "ell": 14, "event": "spacer_row", "n": 485, "q": 291, "tail_index": 0, "u": 306, "windows": [false, false]}
+{"cube_exponent": 9111, "ell": 22, "event": "spacer_row", "n": 24727, "q": 15578, "tail_index": 0, "u": 15601, "windows": [false, false]}
+{"checks": 76, "event": "finished", "seconds": 0.07770502999994733, "stage": "spacer", "status": "passed"}
+{"event": "start", "python": "3.13.5", "stage": "moments"}
+{"checks": 540, "event": "finished", "seconds": 0.041038846999981615, "stage": "moments", "status": "passed"}
+{"event": "start", "python": "3.13.5", "stage": "narrow"}
+{"event": "resource_limit", "stage": "narrow", "status": "stopped", "ceiling_seconds": 40, "reason": "Full cyclic numerator walk exceeded the optional stage ceiling. Revised independent route evaluates only the fixed required head/tail coordinates from exact whole-word numerators; no all-edge replay claim."}
+{"event": "start", "python": "3.13.5", "stage": "narrow"}
+{"checked_positions": 13, "event": "sparse_numerators", "n": 301994, "u": 190537}
+{"checked_positions": 13, "event": "sparse_numerators", "n": 301994, "u": 190537}
+{"checked_positions": 13, "event": "sparse_numerators", "n": 301994, "u": 190537}
+{"checks": 104, "event": "finished", "seconds": 21.074720624999998, "stage": "narrow", "status": "passed"}
+{"event": "start", "python": "3.13.5", "stage": "small"}
+{"event": "small_row", "groups": 2, "n": 5, "profiles": 2, "u": 3}
+{"event": "small_row", "groups": 5, "n": 7, "profiles": 5, "u": 4}
+{"event": "small_row", "groups": 7, "n": 8, "profiles": 7, "u": 5}
+{"event": "small_row", "groups": 14, "n": 9, "profiles": 14, "u": 5}
+{"event": "small_row", "groups": 42, "n": 11, "profiles": 42, "u": 6}
+{"event": "small_row", "groups": 66, "n": 12, "profiles": 66, "u": 7}
+{"event": "small_row", "groups": 132, "n": 13, "profiles": 132, "u": 7}
+{"event": "small_row", "groups": 98, "n": 13, "profiles": 99, "u": 8}
+{"event": "small_row", "groups": 428, "n": 15, "profiles": 429, "u": 8}
+{"event": "small_row", "groups": 709, "n": 16, "profiles": 715, "u": 9}
+{"checks": 7173, "event": "finished", "seconds": 0.04404084600002989, "stage": "small", "status": "passed"}
+{"event": "start", "python": "3.13.5", "stage": "identities"}
+{"event": "identity_row", "full_integer_seed": false, "mixtures": 6, "n": 65, "u": 41}
+{"event": "identity_row", "full_integer_seed": false, "mixtures": 6, "n": 485, "u": 306}
+{"event": "identity_row", "full_integer_seed": false, "mixtures": 6, "n": 24727, "u": 15601}
+{"checks": 165, "event": "finished", "seconds": 1.1933376540000609, "stage": "identities", "status": "passed"}
+{"event": "start", "python": "3.13.5", "stage": "wide"}
+{"checks": 62517, "event": "finished", "seconds": 1.1237753689999863, "stage": "wide", "status": "passed"}
+{"event": "start", "python": "3.13.5", "stage": "spacer"}
+{"cube_exponent": 16, "ell": 10, "event": "spacer_row", "n": 65, "q": 30, "tail_index": 0, "u": 41, "windows": [false, false]}
+{"cube_exponent": 169, "ell": 14, "event": "spacer_row", "n": 485, "q": 291, "tail_index": 0, "u": 306, "windows": [false, false]}
+{"cube_exponent": 9111, "ell": 22, "event": "spacer_row", "n": 24727, "q": 15578, "tail_index": 0, "u": 15601, "windows": [false, false]}
+{"checks": 76, "event": "finished", "seconds": 0.08402835399999731, "stage": "spacer", "status": "passed"}
+{"event": "start", "python": "3.13.5", "stage": "moments"}
+{"checks": 540, "event": "finished", "seconds": 0.03470523900000444, "stage": "moments", "status": "passed"}
