@@ -1,0 +1,970 @@
+# IA 14.2 Phase-Carrier Follow-Up — Paired Theory Return
+
+## 1. Verdict
+
+The strongest advance is a **boundary-jet closure theorem** coupled to an exact factorization boundary.
+
+On the intractability side:
+
+$$
+\boxed{
+\operatorname{Zero}_D
+\text{ factors through }
+\operatorname{SuppPhaseCov}_\ell
+\iff
+\text{every zero lies in a singleton fixed-support fiber}.
+}
+$$
+
+By `XRS-R27`–`XRS-R28`, this is equivalent to saying that every zero is a height-one monomer–dimer bridge. Thus zero-predicate factorization is neither proved nor independently simpler than the target problem: it is **exactly equivalent to excluding all interior-height zeros**. If it holds, the remaining target is precisely the anchored monomer–dimer congruence specified in the request.
+
+On the closure side, a new intermediate carrier using only a bounded terminal word jet gives an exact obstruction. On the displayed row, fixing the final \(48\) one-bits of the established complete-cover cube at their height-one positions leaves a legal complete-cover subcube of dimension
+
+$$
+z-30=80{,}448{,}749{,}275,
+$$
+
+yet the terminal congruence forces the putative quotient \(\rho(w)/D\) into a residue strictly above the row’s \(2^{75}\) mechanical state ceiling. Hence this entire subcube is zero-free.
+
+This is not a numerical refinement: it exhibits a general **boundary-state overflow mechanism**. For any prefix–suffix boundary jet whose dyadic–ternary modulus exceeds the independent state ceiling, the local data either:
+
+1. give an exact contradiction because the unique candidate state lies outside the allowed positive interval; or
+2. pin the state uniquely, after which the enrichment becomes reconstructive on the decoded zero domain.
+
+The second alternative supplies the paired intractability firewall. The carrier remains highly noninjective on the legal language and admits unit endpoint aliases, but once enriched enough to control the distinguished zero through integral genealogy, it reconstructs the candidate state and then the word.
+
+No theorem below excludes every complete-cover survivor, proves factorization of \(\operatorname{Zero}_D\), rules out the total Fourier cancellation, or produces a proper positive legal descent. Direction 14.2 expressly requires both fronts to be tested on one carrier and accepts unequal progress when an exact insufficiency theorem redirects the closure route. 
+
+---
+
+# 2. Exact zero-factorization equivalence
+
+Introduce only the theorem-local notation
+
+$$
+\mathcal Z_D
+:=
+\{L\in\mathcal L_{u,z}:
+\operatorname{EndRes}_D(L)=0\},
+$$
+
+and, for a legal temporal support \(S\),
+
+$$
+\operatorname{Fib}(S)
+:=
+\{L\in\mathcal L_{u,z}:\operatorname{supp}(L)=S\}.
+$$
+
+Let
+
+$$
+\mathcal M_{u,z}
+:=
+\{L\in\mathcal L_{u,z}:
+|\operatorname{Fib}(\operatorname{supp}(L))|=1\}.
+$$
+
+By the integrated fixed-support theorem, \(\mathcal M_{u,z}\) is exactly the family of height-one bridges whose support components are legal temporal monomers or dimers.
+
+## Theorem 2.1 — Distinguished-zero factorization criterion
+
+**Status: proved.**
+
+For every \(1\le \ell<n\),
+
+$$
+\boxed{
+\exists F\quad
+\operatorname{Zero}_D
+=
+F\circ\operatorname{SuppPhaseCov}_\ell
+\iff
+\mathcal Z_D\subseteq\mathcal M_{u,z}.
+}
+\tag{2.1}
+$$
+
+Equivalently,
+
+$$
+\boxed{
+\operatorname{Zero}_D
+\text{ factors through }
+\operatorname{SuppPhaseCov}_\ell
+\iff
+\text{no non-singleton fixed-support legal fiber contains a zero}.
+}
+\tag{2.2}
+$$
+
+### Proof
+
+Because \(\operatorname{PhaseCov}_\ell\) is constant on a fixed-support fiber and the support itself is included,
+
+$$
+\operatorname{SuppPhaseCov}_\ell^{-1}
+\bigl(\operatorname{SuppPhaseCov}_\ell(L)\bigr)
+=
+\operatorname{Fib}(\operatorname{supp}(L)).
+\tag{2.3}
+$$
+
+Suppose first that
+
+$$
+\operatorname{Zero}_D=F\circ\operatorname{SuppPhaseCov}_\ell.
+$$
+
+If a non-singleton fiber contained a zero, factorization would make every member of that fiber a zero. The fiber is connected by single-cell legal moves. Along every edge the endpoint residues differ by a unit modulo \(D\), so adjacent vertices cannot both have endpoint residue zero. Contradiction. Therefore every zero lies in a singleton fiber.
+
+Conversely, suppose every zero lies in a singleton fixed-support fiber. On every non-singleton carrier fiber define \(F=0\). On a singleton fiber, define \(F\) to be the zero status of its unique legal bridge. Since distinct supports remain distinct in \(\operatorname{SuppPhaseCov}_\ell\), this defines \(F\) consistently and proves factorization. ∎
+
+## Consequence
+
+This completely identifies what a factorization proof would have to establish:
+
+$$
+\boxed{
+\operatorname{Zero}_D
+\text{ factors through }
+\operatorname{SuppPhaseCov}_{\ell_0}
+\iff
+\text{every interior-height legal bridge is nonzero modulo }D.
+}
+\tag{2.4}
+$$
+
+Hence factorization is not an independent phase-carrier theorem waiting to be extracted from `XRS-R27`–`XRS-R28`. It is one side of the following exact fork:
+
+$$
+\boxed{
+\begin{array}{ll}
+\textbf{factorization branch:}
+&
+\text{all zeros are height-one monomer--dimer bridges};\\[1mm]
+\textbf{nonfactorization branch:}
+&
+\text{some aligned zero lies in a non-singleton fixed-support}\\
+&
+\text{unit-edge fiber and has a same-carrier nonzero alias}.
+\end{array}}
+\tag{2.5}
+$$
+
+This is stronger than the previously integrated one-way implication.
+
+---
+
+# 3. A boundary-jet carrier
+
+The current phase survivor is only a necessary rooted path-cover condition, not an endpoint or alignment condition.  We now enrich it by strictly local word data without including the endpoint residue, cofactor, carry denominator, or an orbit state.
+
+For a length-\(n\), weight-\(u\) canonical word \(W\), define:
+
+$$
+P_b(W):=W[0:b],
+\qquad
+r_b(W):=|P_b(W)|_1.
+\tag{3.1}
+$$
+
+For \(1\le c\le u\), let \(j_c(W)\) be the unique position at which the suffix containing exactly the final \(c\) one-bits begins:
+
+$$
+|W[j_c(W):n]|_1=c,
+\qquad
+W_{j_c(W)}=1,
+$$
+
+and put
+
+$$
+V_c(W):=W[j_c(W):n],
+\qquad
+N_c(W):=|V_c(W)|=n-j_c(W).
+\tag{3.2}
+$$
+
+Define the boundary-jet carrier
+
+$$
+\boxed{
+\operatorname{BdPhase}_{b,c}(L)
+:=
+\left(
+\operatorname{SuppPhaseCov}_{\ell_0}(L),
+P_b(w(L)),
+V_c(w(L))
+\right).
+}
+\tag{3.3}
+$$
+
+The lengths and weights of the two blocks are part of their data. Arbitrary nonlinear or adaptive composition of the displayed carrier is permitted. No endpoint, cofactor, rational carry, quotient state, or hidden exact-state oracle is permitted.
+
+The target remains
+
+$$
+\operatorname{Zero}_D(L)
+=
+\mathbf1_{\{\operatorname{EndRes}_D(L)=0\}}.
+$$
+
+---
+
+# 4. Boundary-jet state gate
+
+For a finite prefix \(P\) of length \(b\) and weight \(r\), define
+
+$$
+\operatorname{DyState}_b(P)
+:=
+\left[-3^{-r}\rho(P)\right]_{2^b}.
+\tag{4.1}
+$$
+
+For a terminal suffix \(V\) of length \(N\) and weight \(c\), define
+
+$$
+\operatorname{TerState}_c(V)
+:=
+\left[2^{-N}\rho(V)\right]_{3^c}.
+\tag{4.2}
+$$
+
+The inverses exist because \(2\) and \(3\) are coprime to the opposite moduli.
+
+Let
+
+$$
+\operatorname{CRTState}_{b,c}(P,V)
+\in[0,2^b3^c)
+\tag{4.3}
+$$
+
+be the unique simultaneous residue satisfying
+
+$$
+x\equiv\operatorname{DyState}_b(P)\pmod{2^b},
+\qquad
+x\equiv\operatorname{TerState}_c(V)\pmod{3^c}.
+\tag{4.4}
+$$
+
+## Theorem 4.1 — Boundary-jet exclusion or state pinning
+
+**Status: proved.**
+
+Let \(L\in\mathcal L_{u,z}\) satisfy
+
+$$
+D\mid\rho(w(L)),
+\qquad
+x_L:=\frac{\rho(w(L))}{D}\in\mathbb Z_{>0}.
+$$
+
+Then
+
+$$
+\boxed{
+x_L
+\equiv
+\operatorname{DyState}_b(P_b(w(L)))
+\pmod{2^b},
+}
+\tag{4.5}
+$$
+
+and
+
+$$
+\boxed{
+x_L
+\equiv
+\operatorname{TerState}_c(V_c(w(L)))
+\pmod{3^c}.
+}
+\tag{4.6}
+$$
+
+Moreover,
+
+$$
+\boxed{
+1\le x_L\le X_{\mathrm{mech}}
+:=\frac{\rho_{\mathrm{mech}}}{D}.
+}
+\tag{4.7}
+$$
+
+Consequently, if
+
+$$
+2^b3^c>X_{\mathrm{mech}},
+\tag{4.8}
+$$
+
+exactly one of the following occurs.
+
+### Overflow
+
+If
+
+$$
+\operatorname{CRTState}_{b,c}(P_b,V_c)=0
+$$
+
+or
+
+$$
+\operatorname{CRTState}_{b,c}(P_b,V_c)>X_{\mathrm{mech}},
+$$
+
+then no legal zero can have those boundary jets.
+
+### Unique quotient
+
+If
+
+$$
+1\le
+\operatorname{CRTState}_{b,c}(P_b,V_c)
+\le X_{\mathrm{mech}},
+$$
+
+then every legal zero having those jets has the same quotient
+
+$$
+\boxed{
+x_L=
+\operatorname{CRTState}_{b,c}(P_b,V_c).
+}
+\tag{4.9}
+$$
+
+If the word is additionally a decoded positive integral cycle, this quotient determines the entire parity word by the branch recursion. Thus the carrier is reconstructive on that target-conditioned domain.
+
+### Proof
+
+Write \(W=P_bR\), with \(|P_b|_1=r\). Affine concatenation gives
+
+$$
+\rho(W)
+=
+3^{u-r}\rho(P_b)+2^b\rho(R).
+$$
+
+Reducing \(\rho(W)=x_LD\) modulo \(2^b\) gives
+
+$$
+-x_L3^u
+\equiv
+3^{u-r}\rho(P_b)
+\pmod{2^b},
+$$
+
+which is (4.5).
+
+Write \(W=UV_c\), where \(V_c\) begins at \(j=n-N\). Then
+
+$$
+\rho(W)=3^c\rho(U)+2^j\rho(V_c).
+$$
+
+Reduction modulo \(3^c\) gives
+
+$$
+x_L2^n\equiv2^j\rho(V_c)\pmod{3^c},
+$$
+
+which is (4.6).
+
+The established positive-mass identity is
+
+$$
+\rho_{\mathrm{mech}}-\rho(w(L))=4S_+(I(L)),
+$$
+
+so \(\rho(w(L))\le\rho_{\mathrm{mech}}\), proving (4.7) without requiring decoded genealogy. 
+
+If the CRT modulus exceeds \(X_{\mathrm{mech}}\), its least residue is the only possible representative in the allowed interval. Finally, on the decoded positive domain, an integral state and the parity recursion reconstruct the word; this is the established exact-state firewall.  ∎
+
+## Interpretation
+
+The theorem gives a precise intermediate-enrichment dichotomy:
+
+$$
+\boxed{
+\text{boundary jets}
+\Longrightarrow
+\begin{cases}
+\text{independent state-range contradiction},\\
+\text{or a uniquely pinned quotient state}.
+\end{cases}}
+\tag{4.10}
+$$
+
+The second branch is not a genuinely lossy zero coordinate once decoded genealogy is imposed: it crosses into target-conditioned reconstruction. This realizes, in an exact declared carrier, the heuristic warning that restoring enough target information can turn a lossy summary into a reconstruction system. 
+
+---
+
+# 5. Displayed-row complete-cover exclusion
+
+On the displayed row,
+
+$$
+(n,u,z)
+=
+(217{,}976{,}794{,}617,\,
+137{,}528{,}045{,}312,\,
+80{,}448{,}749{,}305),
+$$
+
+the established mechanical estimate gives
+
+$$
+\log_2X_{\mathrm{mech}}<74.963,
+\qquad
+X_{\mathrm{mech}}<2^{75}.
+\tag{5.1}
+$$
+
+The mechanical-envelope estimate and its certified numerical value are established independently of the boundary-jet argument.  
+
+## 5.1 The complete-cover cube
+
+Use the integrated complete-cover cube with fixed support
+
+$$
+S_\star=[2,u-1].
+$$
+
+Its minimum bridge is
+
+$$
+L^{(0)}_t
+=
+\begin{cases}
+0,&t=0,1,\\
+1,&2\le t<u.
+\end{cases}
+\tag{5.2}
+$$
+
+Let
+
+$$
+\mathcal R_\star
+:=
+\{t\in\{3,\ldots,u-1\}:a_{t-1}=1\}.
+\tag{5.3}
+$$
+
+For \(\sigma\in\{0,1\}^{\mathcal R_\star}\),
+
+$$
+L^\sigma
+:=
+L^{(0)}
++
+\sum_{t\in\mathcal R_\star}\sigma_te_t
+\tag{5.4}
+$$
+
+is legal. The cube has dimension
+
+$$
+|\mathcal R_\star|=z-2,
+$$
+
+all its members have the same support, and their transport shadow is the complete rooted cover.
+
+Now fix
+
+$$
+\sigma_t=0
+\qquad
+(u-48\le t<u).
+\tag{5.5}
+$$
+
+Only toggle-eligible coordinates matter. Their number is
+
+$$
+\begin{aligned}
+|\mathcal R_\star\cap[u-48,u-1]|
+&=
+\sum_{t=u-48}^{u-1}a_{t-1}\\
+&=
+U_{u-1}-U_{u-49}\\
+&=28.
+\end{aligned}
+\tag{5.6}
+$$
+
+The remaining family is therefore a legal complete-cover cube of dimension
+
+$$
+\boxed{
+(z-2)-28=z-30
+=80{,}448{,}749{,}275.
+}
+\tag{5.7}
+$$
+
+The dimension records the scope of the exact exclusion below; it is not being offered as an independent complexity bound.
+
+## 5.2 Its common terminal word
+
+Every member of this subcube has the same suffix \(V_\star\) containing the final \(48\) one-bits.
+
+Its starting position is
+
+$$
+j_\star=m_{u-48}-1=n-78,
+$$
+
+so
+
+$$
+|V_\star|=78,
+\qquad
+|V_\star|_1=48.
+$$
+
+Its relative one-positions are
+
+$$
+m_{u-48+h}-m_{u-48},
+\qquad
+0\le h<48.
+\tag{5.8}
+$$
+
+Thus
+
+$$
+\rho(V_\star)
+=
+\sum_{h=0}^{47}
+2^{m_{u-48+h}-m_{u-48}}3^{47-h}
+$$
+
+and direct exact evaluation gives
+
+$$
+\boxed{
+\rho(V_\star)
+=
+1{,}741{,}702{,}884{,}006{,}865{,}774{,}006{,}175.
+}
+\tag{5.9}
+$$
+
+The least residue forced for a zero quotient is
+
+$$
+\begin{aligned}
+x_\star
+&:=
+\left[2^{-78}\rho(V_\star)\right]_{3^{48}}\\
+&=
+59{,}958{,}649{,}911{,}026{,}739{,}466{,}949.
+\end{aligned}
+\tag{5.10}
+$$
+
+An exact integer certificate for the modular evaluation is
+
+$$
+\boxed{
+2^{78}x_\star-\rho(V_\star)
+=
+227{,}180{,}620{,}040{,}995{,}296{,}207{,}521
+\cdot3^{48}.
+}
+\tag{5.11}
+$$
+
+But
+
+$$
+2^{75}
+=
+37{,}778{,}931{,}862{,}957{,}161{,}709{,}568
+<x_\star
+<3^{48},
+\tag{5.12}
+$$
+
+where
+
+$$
+3^{48}
+=
+79{,}766{,}443{,}076{,}872{,}509{,}863{,}361.
+$$
+
+## Theorem 5.1 — Terminal-overflow exclusion
+
+**Status: proved on the displayed row.**
+
+Every bridge in the subcube (5.4)–(5.5) is nonzero:
+
+$$
+\boxed{
+\operatorname{EndRes}_D(L^\sigma)\ne0.
+}
+\tag{5.13}
+$$
+
+### Proof
+
+If \(D\mid\rho(w(L^\sigma))\), then
+
+$$
+1\le x_{L^\sigma}<2^{75}.
+$$
+
+The common final-\(48\)-one suffix forces
+
+$$
+x_{L^\sigma}\equiv x_\star\pmod{3^{48}}.
+$$
+
+Since \(3^{48}>2^{75}\), the only nonnegative representative below
+\(3^{48}\) is \(x_\star\), but \(x_\star>2^{75}\). No allowed positive quotient exists. ∎
+
+### Scope
+
+This is an exact target-sensitive exclusion of a broad legal family satisfying the strongest possible phase-cover state. It uses:
+
+* the distinguished target;
+* canonical legality;
+* the complete rooted phase cover;
+* an exact terminal integral congruence;
+* an independent Archimedean state ceiling.
+
+It does not use a phase-blind summary, scalar recutting, endpoint residue as an observation, or exact orbit-state input.
+
+---
+
+# 6. Paired intractability statement for the same carrier
+
+On the tail-fixed subcube, define
+
+$$
+\operatorname{TailPhase}_{48}(L)
+:=
+\left(
+\operatorname{SuppPhaseCov}_{\ell_0}(L),
+V_{48}(w(L))
+\right).
+\tag{6.1}
+$$
+
+This observation is constant throughout the \((z-30)\)-dimensional subcube.
+
+If a free coordinate \(t\) is toggled, the endpoint changes by
+
+$$
+\boxed{
+\operatorname{EndRes}_D(L^{\sigma\oplus e_t})
+-
+\operatorname{EndRes}_D(L^\sigma)
+=
+\pm
+2^{m_t-2}3^{u-t-1}
+\pmod D.
+}
+\tag{6.2}
+$$
+
+The right side is a unit modulo \(D\). Therefore
+
+$$
+\boxed{
+\operatorname{EndRes}_D
+\text{ does not factor through }
+\operatorname{TailPhase}_{48}.
+}
+\tag{6.3}
+$$
+
+This statement is about the full endpoint residue. It does **not** imply that the cofactors or carry denominators differ.
+
+Nor does it establish nonfactorization of \(\operatorname{Zero}_D\) on this subcube. Theorem 5.1 proves that the zero predicate is identically zero there, so it factors trivially on this particular fiber. This distinction is essential:
+
+$$
+\boxed{
+\begin{aligned}
+&\text{the carrier admits unit-separated endpoint aliases,}\\
+&\text{while an independent tail-state overflow excludes zero on that fiber.}
+\end{aligned}}
+\tag{6.4}
+$$
+
+Thus the closure advance and the intractability theorem constrain different aspects of the same observation exactly, without conflating endpoint-residue nonfactorization with distinguished-zero nonfactorization.
+
+---
+
+# 7. Consequence for the factorization branch
+
+Assume conditionally that
+
+$$
+\operatorname{Zero}_D
+=
+F\circ\operatorname{SuppPhaseCov}_{\ell_0}.
+\tag{7.1}
+$$
+
+Theorem 2.1 then forces every zero to be a height-one monomer–dimer bridge
+
+$$
+L=\mathbf1_S.
+$$
+
+Its endpoint condition is the requested anchored congruence
+
+$$
+\boxed{
+\sum_{t\in S}
+2^{m_t-1}3^{u-t-1}
+\equiv
+\rho_{\mathrm{mech}}
+\pmod D.
+}
+\tag{7.2}
+$$
+
+For such a bridge,
+
+$$
+g_t=a_t+L_t-L_{t+1}\in\{0,1,2\}.
+\tag{7.3}
+$$
+
+Hence the terminal word containing the final \(48\) one-bits has length at most
+
+$$
+48(1+2)=144.
+\tag{7.4}
+$$
+
+Define the finite terminal grammar
+
+$$
+\mathcal V_{48}^{\mathrm{MD}}
+:=
+\left\{
+V:
+|V|_1=48,\ |V|\le144,\ 
+V\text{ is realizable as the final block of a legal}\\
+\text{height-one monomer--dimer bridge}
+\right\}.
+\tag{7.5}
+$$
+
+For \(V\in\mathcal V_{48}^{\mathrm{MD}}\), put
+
+$$
+x(V):=
+\left[2^{-|V|}\rho(V)\right]_{3^{48}}.
+\tag{7.6}
+$$
+
+## Conditional Theorem 7.1 — Bounded-tail reduction
+
+**Status: conditional on zero-predicate factorization.**
+
+Every zero in the factorization branch must satisfy
+
+$$
+\boxed{
+V_{48}(w(L))\in\mathcal V_{48}^{\mathrm{MD}},
+\qquad
+1\le x(V_{48}(w(L)))\le X_{\mathrm{mech}},
+}
+\tag{7.7}
+$$
+
+and
+
+$$
+\boxed{
+\frac{\rho(w(L))}{D}
+=
+x(V_{48}(w(L))).
+}
+\tag{7.8}
+$$
+
+If \(L\) is a decoded positive cycle, the terminal word \(V_{48}\) therefore determines the root state and hence reconstructs the whole parity word.
+
+### Meaning
+
+The factorization branch no longer leads to further phase-cover arithmetic. It leads to a fixed finite boundary-language problem:
+
+$$
+\boxed{
+\text{monomer--dimer grammar}
++
+\text{rooted phase cover}
++
+\text{terminal state }x(V)
+\Longrightarrow
+\text{global cycle compatibility?}
+}
+\tag{7.9}
+$$
+
+There are now two possible closing mechanisms:
+
+1. prove that every admissible terminal word has
+   \(x(V)\notin[1,X_{\mathrm{mech}}]\);
+2. when \(x(V)\) lies in range, prove that its reconstructed genealogy violates the monomer–dimer grammar, canonical root, full return, or positivity.
+
+Theorem 5.1 proves the first alternative for one natural terminal word and thereby excludes an entire high-dimensional complete-cover family.
+
+---
+
+# 8. What the two fronts now establish
+
+## Closure front
+
+**Proved:**
+
+* A proper local boundary enrichment can exclude a complete-cover family without using the endpoint residue as an observation.
+* The final-\(48\)-one suffix gives a general exact overflow gate.
+* One natural \((z-30)\)-dimensional complete-cover subcube fails that gate.
+
+**Not proved:**
+
+* exclusion of all \(2^{28}\) terminal assignments in the established complete-cover cube;
+* exclusion of every complete-cover support fiber;
+* exclusion of all monomer–dimer terminal words;
+* a neutral deletion or decoded positive child.
+
+## Intractability front
+
+**Proved:**
+
+$$
+\operatorname{Zero}_D
+\text{ factors through }
+\operatorname{SuppPhaseCov}_\ell
+\iff
+\text{all zeros are singleton monomer--dimer bridges}.
+$$
+
+Thus proving factorization is equivalent to excluding the interior-height branch; it is not a consequence of phase-carrier aliasing alone.
+
+For the boundary-jet carrier:
+
+* the legal domain still contains large unit-separated endpoint alias fibers;
+* once the boundary modulus exceeds the state ceiling, a zero is either excluded by overflow or has a uniquely pinned quotient;
+* in the decoded domain, the latter case is reconstructive.
+
+This is a precise intermediate-enrichment firewall rather than a general claim of hardness.
+
+---
+
+# 9. Minimal surviving premises
+
+The paired round leaves two sharply separated target-sensitive debts.
+
+## Interior-height branch
+
+To prove zero-predicate factorization, one must establish
+
+$$
+\boxed{
+L\in\mathcal Z_D
+\Longrightarrow
+|\operatorname{Fib}(\operatorname{supp}(L))|=1.
+}
+\tag{9.1}
+$$
+
+Equivalently, one needs an independent theorem that an endpoint zero cannot occur as an isolated distinguished residue inside a connected unit-edge fixed-support lattice.
+
+A stronger closing alternative would be:
+
+$$
+\boxed{
+\text{an interior-height zero}
+\Longrightarrow
+\text{a comparable second zero}
+\Longrightarrow
+\text{a proper neutral legal deletion}.
+}
+\tag{9.2}
+$$
+
+No such second-zero or neutrality theorem is presently proved.
+
+## Monomer–dimer branch
+
+Conditional on factorization, the exact remaining premise is:
+
+$$
+\boxed{
+V\in\mathcal V_{48}^{\mathrm{MD}},
+\quad
+1\le x(V)\le X_{\mathrm{mech}}
+\Longrightarrow
+\text{the reconstructed/global word is not an aligned legal cycle}.
+}
+\tag{9.3}
+$$
+
+This is now the most concrete target-alignment front. It retains the distinguished phase, full determinant, canonical grammar, and integral genealogy. It is not another phase-support count.
+
+---
+
+# 10. Route consequence
+
+The phase carrier itself has reached its natural stop point:
+
+$$
+\boxed{
+\begin{array}{c}
+\operatorname{SuppPhaseCov}_{\ell_0}\\
+\downarrow\\
+\text{factorization}
+\end{array}
+\quad
+\Longleftrightarrow
+\quad
+\begin{array}{c}
+\text{interior-height zeros absent}\\
+\downarrow\\
+\text{monomer--dimer target problem}.
+\end{array}}
+\tag{10.1}
+$$
+
+The newly useful carrier is not additional phase incidence, but a **bounded absolute boundary jet**. Its exact behavior is:
+
+$$
+\boxed{
+\text{boundary jet}
+\Longrightarrow
+\begin{cases}
+\text{state overflow and family exclusion},\\
+\text{or state pinning and target-conditioned reconstruction}.
+\end{cases}}
+\tag{10.2}
+$$
+
+Further progress should therefore attack either:
+
+* target avoidance or neutral descent inside the unit-edge fixed-support lattice; or
+* the bounded terminal monomer–dimer state language.
+
+Further refinement of the rooted phase graph without one of those connectors would not address the surviving premise.
+
+No computation is proposed. Direction 14.2 has no active compute companion and authorizes none absent a separately specified closure or general-mechanism task.  The exact boundary-jet predicate above would support such a task later, but the present return remains analytic apart from the displayed \(78\)-symbol exact certificate.
+

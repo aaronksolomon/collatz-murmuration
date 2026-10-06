@@ -1,0 +1,132 @@
+{
+  "T_q_first_20": [
+    9,
+    9,
+    9,
+    25,
+    49,
+    81,
+    113,
+    209,
+    409,
+    665,
+    1081,
+    1897,
+    3393,
+    5793,
+    9697,
+    16801,
+    29353,
+    50345,
+    85865,
+    147897
+  ],
+  "checkpoints": [
+    {
+      "cumulative_profiles": 2,
+      "n": 5,
+      "profiles": 2,
+      "u": 3
+    },
+    {
+      "cumulative_profiles": 7,
+      "n": 7,
+      "profiles": 5,
+      "u": 4
+    },
+    {
+      "cumulative_profiles": 14,
+      "n": 8,
+      "profiles": 7,
+      "u": 5
+    },
+    {
+      "cumulative_profiles": 28,
+      "n": 9,
+      "profiles": 14,
+      "u": 5
+    },
+    {
+      "cumulative_profiles": 70,
+      "n": 11,
+      "profiles": 42,
+      "u": 6
+    },
+    {
+      "cumulative_profiles": 136,
+      "n": 12,
+      "profiles": 66,
+      "u": 7
+    },
+    {
+      "cumulative_profiles": 268,
+      "n": 13,
+      "profiles": 132,
+      "u": 7
+    },
+    {
+      "cumulative_profiles": 367,
+      "n": 13,
+      "profiles": 99,
+      "u": 8
+    },
+    {
+      "cumulative_profiles": 796,
+      "n": 15,
+      "profiles": 429,
+      "u": 8
+    },
+    {
+      "cumulative_profiles": 1511,
+      "n": 16,
+      "profiles": 715,
+      "u": 9
+    },
+    {
+      "cumulative_profiles": 2941,
+      "n": 17,
+      "profiles": 1430,
+      "u": 9
+    }
+  ],
+  "code_sha256": "6c65fea45de375af015293e388bdb3429339d069800c76167fd28d26129907d6",
+  "counters": {
+    "decorated_coverings": 1578,
+    "full_rank_checks": 2941,
+    "height_one_rank_transfers": 405,
+    "independent_recurrence_checks": 10,
+    "level_crossing_checks": 7486,
+    "physical_length_checks": 4837,
+    "pressure_bound_checks": 256,
+    "profiles": 2941,
+    "records": 2923,
+    "rows": 11,
+    "shielding_checks": 79828,
+    "whole_record_union_checks": 79488,
+    "window_conditions": 79828
+  },
+  "detail": null,
+  "elapsed_seconds": 0.45612,
+  "limits": {
+    "max_checks": 5000000,
+    "max_profiles": 25000,
+    "max_u": 9,
+    "seconds": 40.0
+  },
+  "not_tested": [
+    "full R1 feasibility",
+    "integer roots",
+    "cycle existence",
+    "asymptotic screen-density implication"
+  ],
+  "pressure": {
+    "adding_spacing2_above_one": "100>27",
+    "adding_spacing6_above_one": "900>507",
+    "base_at_sqrt3_below_one": "100<108",
+    "r": "19/11",
+    "r_squared": "361/121",
+    "sum": "2439723/2476099"
+  },
+  "python": "3.13.5",
+  "status": "complete"
+}

@@ -1,0 +1,24 @@
+{
+  "controls_checked": 3,
+  "counts": {
+    "anchor_groups": 6458,
+    "cover_records": 367,
+    "envelope_checks": 47287,
+    "pre_checks": 3996,
+    "profiles": 367,
+    "rows": 8,
+    "two_edge_checks": 1334
+  },
+  "phase": "small",
+  "python": "3.13.5",
+  "status": "passed",
+  "terminal_floors": {
+    "1": 1,
+    "2": 1,
+    "4": 0,
+    "5": 2,
+    "7": 3,
+    "8": 4
+  },
+  "wall_seconds": 0.2420844950000003
+}

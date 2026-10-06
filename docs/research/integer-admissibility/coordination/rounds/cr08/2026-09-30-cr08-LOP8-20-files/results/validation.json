@@ -1,0 +1,67 @@
+{
+  "certificate_ranks": [
+    [
+      0,
+      1055,
+      1
+    ],
+    [
+      0,
+      1144,
+      6
+    ],
+    [
+      0,
+      1176,
+      5
+    ]
+  ],
+  "checker_sha256": "bb39433356a2ff55c7db26b56318a79a273cd2c5419e70d18aa30a7fae10c5bd",
+  "counts": {
+    "both_all_positive_gaps_odd_pairs": 44,
+    "euler_attempts": 5813,
+    "experimental_words": 463,
+    "groups": 64,
+    "groups_without_alternatives": 1,
+    "integer_paths": 688,
+    "integer_transitions": 12728,
+    "k2_quota_unfilled_groups": 2,
+    "k3_quota_unfilled_groups": 19,
+    "longer_diversity_changed_pairs": 320,
+    "matched_available_H_changes": 2,
+    "matched_available_histogram_changes": 182,
+    "matched_available_pairs": 204,
+    "matched_words": 243,
+    "pairs": 399,
+    "rational_H_changed_pairs": 9,
+    "rational_histogram_changed_pairs": 301,
+    "rational_profiles": 463,
+    "rational_transitions": 8813,
+    "same_full_zero_runs_rational_histogram_changes": 75,
+    "selected_groups": 64,
+    "strict_matched_controls_H_changes": 1,
+    "strict_matched_controls_histogram_changes": 6,
+    "strict_matched_controls_pairs": 22,
+    "strict_plus_full_zero_runs_H_changes": 1,
+    "strict_plus_full_zero_runs_histogram_changes": 5,
+    "strict_plus_full_zero_runs_pairs": 21,
+    "strict_plus_height_H_changes": 1,
+    "strict_plus_height_and_ratio_H_changes": 1,
+    "strict_plus_height_and_ratio_histogram_changes": 3,
+    "strict_plus_height_and_ratio_pairs": 11,
+    "strict_plus_height_histogram_changes": 5,
+    "strict_plus_height_pairs": 16,
+    "strict_plus_ratio_H_changes": 1,
+    "strict_plus_ratio_histogram_changes": 4,
+    "strict_plus_ratio_pairs": 14,
+    "unmatched_words": 220,
+    "within_word_distinct_pairs": 225,
+    "within_word_histogram_changes": 121
+  },
+  "generator_sha256": "b1fc758d664f224c191263c8148d0e1c4fffb4b27b922aee32baa85a494f9fab",
+  "input_sha256": "febeabae5951dfe282349c14ec0cbc34d6270231cc2d56cac85cc6617b35d3d3",
+  "mode": "full_saved_data",
+  "records_sha256": "bd09def4f25f37772f068a3423c0b1193d1cf6da85fd845cc30dc6164069dcaf",
+  "scope": "Independent saved-data exact replay and selection/metric/certificate verification; no new sampling or cycle-exclusion claim.",
+  "status": "passed"
+}

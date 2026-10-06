@@ -1,0 +1,386 @@
+## Confirmation
+
+The second-minimum formula is correct as an exact theorem once the excitation sets, endpoint convention, and singleton-stratum case are stated explicitly.
+
+Codex was right not to promote the schematic version: the derivation was valid, but the statement omitted enough definitions that it was not yet audit-complete.
+
+The proof is principally order-theoretic. OAC supplies the common positively weighted ideal model, with normalized cell weight (\kappa), total mass (S_+), and legal profiles represented by order ideals.  The exact criterion for a bottom cell to be globally minimal is already recorded in OAC-R4.2. 
+
+# Exact statement
+
+Put
+
+[
+U_t:=\left\lfloor\frac{tz}{u}\right\rfloor,
+\qquad
+a_t:=U_{t+1}-U_t,
+]
+
+and define the ambient bottom phases and cells by
+
+[
+\tau_k:=\left\lceil\frac{ku}{z}\right\rceil,
+\qquad
+\beta_k:=(k,u-\tau_k),
+\qquad
+1\le k\le z-1.
+]
+
+Their normalized weights are
+
+[
+\vartheta_k
+:=
+\kappa(\beta_k)
+===============
+
+2^{k+\tau_k-3}3^{u-\tau_k-1}.
+\tag{1}
+]
+
+These weights are pairwise distinct because the phases (\tau_k) are strictly increasing, so their (3)-adic exponents (u-\tau_k-1) are distinct.
+
+Let
+
+[
+\vartheta_{[1]}<\vartheta_{[2]}<\cdots<\vartheta_{[z-1]}
+]
+
+be the increasing rearrangement. For (1\le m\le z-1), let (K_m) be the indices of the (m) smallest weights and put
+
+[
+T_m:={\tau_k:k\in K_m}.
+]
+
+The unique minimizing profile in the bottom-count-(m) stratum is
+
+[
+L_t^{(m)}
+=========
+
+\mathbf 1_{{t\in T_m}},
+]
+
+with
+
+[
+\boxed{
+\widetilde{\mathcal E}^{\mathrm S}_m(n,u)
+=========================================
+
+\sum_{i=1}^{m}\vartheta_{[i]}.
+}
+\tag{2}
+]
+
+Define the second value, when it exists, by
+
+[
+\widetilde{\mathcal E}^{\mathrm S,(2)}*m
+:=
+\min
+\left{
+S*+(I):
+b_{\min}(I)=m,\ I\ne I(L^{(m)})
+\right}.
+]
+
+Use (+\infty) for an unavailable move.
+
+## 1. Bottom-swap cost
+
+[
+\delta_m^{\mathrm{swap}}
+:=
+\begin{cases}
+\vartheta_{[m+1]}-\vartheta_{[m]},
+& m<z-1,[1mm]
++\infty,
+& m=z-1.
+\end{cases}
+\tag{3}
+]
+
+This replaces the heaviest selected ambient bottom by the lightest unselected one.
+
+## 2. Horizontal one-cell excitation
+
+For a selected phase (t=\tau_k\in T_m), a horizontal excitation is legal exactly when
+
+[
+a_t=0.
+]
+
+It adds the height-one cell at phase (t+1). Its cost is
+
+[
+\begin{aligned}
+\delta^{\rightarrow}(k)
+&:=
+\kappa(t+1,1)\
+&=
+2^{t+U_t-2}3^{u-t-2}\
+&=
+\frac23\vartheta_k.
+\end{aligned}
+\tag{4}
+]
+
+Thus
+
+[
+\delta_m^{\rightarrow}
+:=
+\min
+\left{
+\frac23\vartheta_k:
+k\in K_m,\ a_{\tau_k}=0
+\right}.
+\tag{5}
+]
+
+## 3. Vertical one-cell excitation
+
+For a selected phase (t=\tau_k\in T_m), a vertical excitation is legal exactly when the immediately preceding temporal phase is also selected:
+
+[
+t-1\in T_m.
+]
+
+It adds the height-two cell above (t), with cost
+
+[
+\begin{aligned}
+\delta^{\uparrow}(k)
+&:=
+\kappa(t,2)\
+&=
+2^{t+U_t-4}3^{u-t-1}\
+&=
+\frac12\vartheta_k.
+\end{aligned}
+\tag{6}
+]
+
+Thus
+
+[
+\delta_m^{\uparrow}
+:=
+\min
+\left{
+\frac12\vartheta_k:
+k\in K_m,\ \tau_k-1\in T_m
+\right}.
+\tag{7}
+]
+
+The temporal cell-weight formulas follow directly by dividing the established raw weight
+
+[
+\operatorname{wt}_+(t,h)
+========================
+
+2^{t+U_t-h+1}3^{u-t}
+]
+
+by (24). 
+
+## Second-minimum theorem
+
+If at least one of the three candidates is finite, then
+
+[
+\boxed{
+\widetilde{\mathcal E}^{\mathrm S,(2)}_m
+----------------------------------------
+
+# \widetilde{\mathcal E}^{\mathrm S}_m
+
+\min
+\left{
+\delta_m^{\mathrm{swap}},
+\delta_m^{\rightarrow},
+\delta_m^{\uparrow}
+\right}.
+}
+\tag{8}
+]
+
+If all three are (+\infty), the bottom-count-(m) stratum contains only its minimizing ideal, so a second minimum does not exist.
+
+# Proof
+
+## Step 1: ambient minima
+
+In any finite poset, every minimal element of an order ideal is an ambient minimal element. Indeed, if (x) were minimal in an ideal (I) but some ambient element (y<x) existed, downward closure would force (y\in I), contradicting minimality of (x).
+
+Conversely, every subset of ambient minimal elements is itself an order ideal.
+
+In the OAC triangle, the ambient minimal elements are precisely the cells (\beta_k). In temporal coordinates these occur at the mechanical rises
+
+[
+a_{\tau_k-1}=1,
+\qquad
+\tau_k=\left\lceil\frac{ku}{z}\right\rceil.
+]
+
+Therefore every ideal with (m) bottom cells contains exactly (m) cells chosen from
+
+[
+{\beta_1,\ldots,\beta_{z-1}}.
+]
+
+Positivity of all weights gives
+
+[
+S_+(I)
+\ge
+\sum_{x\in\operatorname{Min}(I)}\kappa(x)
+\ge
+\sum_{i=1}^m\vartheta_{[i]}.
+]
+
+Selecting the (m) lightest ambient minima realizes equality. Distinctness of their weights proves uniqueness.
+
+## Step 2: ideals with a different bottom set
+
+Among all (m)-element subsets of distinct weights, the second-smallest sum is obtained by replacing the largest selected weight with the smallest unselected weight. Hence every ideal whose bottom set differs from (K_m) has mass at least
+
+[
+\widetilde{\mathcal E}^{\mathrm S}*m
++
+\vartheta*{[m+1]}-\vartheta_{[m]}.
+]
+
+The corresponding bottom-only ideal realizes this value. This proves the swap contribution.
+
+## Step 3: ideals with the same bottom set
+
+Let (I\supsetneq I(L^{(m)})) have the same bottom set. Choose an element
+
+[
+x\in I\setminus I(L^{(m)})
+]
+
+minimal in the difference. Every strict predecessor of (x) lies in the bottom-only ideal, so
+
+[
+I(L^{(m)})\cup{x}
+]
+
+is itself an order ideal. Therefore any nonminimal ideal with the same bottom set costs at least the cheapest legal one-cell extension of the minimizing ideal.
+
+It remains only to classify those one-cell extensions.
+
+The minimizing profile has heights only (0) and (1). Adding one cell therefore has exactly two possible forms.
+
+### New height-one phase
+
+Suppose an empty phase (s) is changed from (0) to (1). Legality requires
+
+[
+1\le L^{(m)}*{s-1}+a*{s-1}.
+]
+
+If (a_{s-1}=1), then (s) is itself an ambient bottom phase, so adding it increases the bottom count to (m+1). To remain in the same stratum one must instead have
+
+[
+L^{(m)}*{s-1}=1,
+\qquad
+a*{s-1}=0.
+]
+
+Writing (t=s-1), this is precisely the horizontal excitation in (4)–(5).
+
+### Raise a selected phase to height two
+
+Suppose a selected phase (t) is raised from (1) to (2). Legality requires
+
+[
+2\le L^{(m)}*{t-1}+a*{t-1}.
+]
+
+Because (t) is an ambient bottom phase,
+
+[
+a_{t-1}=1.
+]
+
+Thus the condition is exactly
+
+[
+L^{(m)}_{t-1}=1,
+]
+
+or (t-1\in T_m). This is the vertical excitation in (6)–(7).
+
+There is no third type of one-cell extension. Hence every same-bottom nonminimum ideal costs at least
+
+[
+\min{\delta_m^{\rightarrow},\delta_m^{\uparrow}},
+]
+
+and each available candidate is realized by a legal ideal with exactly (m) bottoms. Combining this with the bottom-swap case proves (8).
+
+# Endpoint and normalization checks
+
+For (m=z-1), the swap candidate is absent. The second minimum is then determined entirely by horizontal or vertical excitation. It is possible for both to be absent: for example, on ((u,z)=(3,2)), the sole bottom-count-one ideal has no larger ideal in the same stratum.
+
+The formula is for normalized mass (S_+). In raw (W_+)-units, every displayed gap is multiplied by (24).
+
+It reproduces the reported cases:
+
+[
+(u,z,m)=(7,5,2):
+\qquad
+\delta^{\mathrm{swap}}=108-96=12,
+]
+
+so the raw second gap is
+
+[
+24\cdot12=288,
+]
+
+matching
+
+[
+4536-4248=288.
+]
+
+For (m=4), the cheapest move is vertical above phase (3):
+
+[
+\delta^\uparrow=\frac{108}{2}=54,
+]
+
+so
+
+[
+24\cdot54=1296,
+]
+
+matching
+
+[
+11208-9912=1296.
+]
+
+I also ran a bounded audit over every positive row with
+
+[
+3\le u\le13,
+]
+
+including coprime and noncoprime rows:
+
+[
+31\text{ rows},\qquad
+548{,}977\text{ nonzero legal profiles},\qquad
+192\text{ bottom-count strata}.
+]
+
+The formula matched every stratum exactly; one stratum had no second ideal. This is supporting verification, not part of the proof.
+
+**Conclusion:** the theorem can be promoted after inserting definitions (3)–(7), the (m=z-1) convention, and the two-case proof above.

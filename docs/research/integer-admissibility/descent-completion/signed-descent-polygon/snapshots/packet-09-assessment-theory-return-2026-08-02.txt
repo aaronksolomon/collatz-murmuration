@@ -1,0 +1,1286 @@
+# Assessment
+
+Packet 09 is close to closure **architecturally**, but one should distinguish that from being close in proof difficulty. The formal coordinates are now largely complete: coprime closure is one obstruction represented as a semimodule core, a weighted gap ideal, a toric circuit, or a quotient circuit; noncoprime formal transport is likewise complete at the torsion-sheet level. The packet itself locates the remaining positive problem at neutral-filter existence or atomic rigidity.  
+
+I do not obtain full closure. I do obtain a sharper reduction that changes the shape of the remaining problem:
+
+1. Full-(D) candidates lie on an exact **(4D)-spaced loss ladder**, not merely in one residue class modulo (D).
+2. Each rung contains **at most one rooted parity word**.
+3. CC-R11 bounds the number of possible rungs on any row polynomially in (n), despite the exponential legal language.
+4. The same positive scalar loss valuation extends to the **full noncoprime sheet character**, without reducing modulo (D_0).
+5. The complete area-one branch can be excluded on every positive row, coprime and noncoprime.
+6. The explicit high-rank three-cell counterfamily in SDP-R18f.19 can also be excluded at full (D).
+7. Primitive noncoprime candidates are forced off the low rungs by an exact sheet-oscillation inequality.
+
+This leaves two genuinely concentrated coprime tasks: a higher-rung comparability theorem and exclusion of the single ground-rung candidate.
+
+---
+
+# I. Coprime rows: the loss ladder
+
+Let
+
+[
+U_t:=\left\lfloor \frac{tz}{u}\right\rfloor,
+\qquad
+\Delta(L):=\Delta_{\mathrm{mech}}^{\mathrm{root}}(L).
+]
+
+Expanding the numerator directly from the one-bit positions gives
+
+[
+\rho(L)
+=======
+
+\sum_{t=0}^{u-1}
+2^{t+U_t-L_t}3^{u-1-t}
+======================
+
+\rho_{\mathrm{mech}}-\Delta(L),
+]
+
+with
+
+[
+\Delta(L)
+=========
+
+\sum_{t=0}^{u-1}
+2^{t+U_t}3^{u-1-t}\left(1-2^{-L_t}\right)
+=========================================
+
+\sum_{(t,h)\in\operatorname{Cell}(L)}
+2^{t+U_t-h}3^{u-1-t}.
+\tag{1}
+]
+
+Thus the SDP-R18f positive cell weight is exactly six times the mechanical loss:
+
+[
+\operatorname{wt}_{+}(t,h)
+==========================
+
+6\cdot
+2^{t+U_t-h}3^{u-1-t},
+\qquad
+W_{+}(I(L))=6\Delta(L).
+\tag{2}
+]
+
+This follows from the packet’s rooted-loss formula and its positive Frobenius-cell valuation.  
+
+## 1. Exact mod-(4) rigidity
+
+On a positive cycle-facing row,
+
+[
+D>0,\qquad 0<z<u
+]
+
+imply
+
+[
+\frac zu>\log_2 3-1>\frac12.
+]
+
+Consequently (U_1=0), so legality forces (L_1=0). Every nonempty cell has (t\ge2), and since (h\le U_t),
+
+[
+t+U_t-h\ge t\ge2.
+]
+
+Therefore
+
+[
+\boxed{\Delta(L)\in4\mathbb Z}
+\tag{3}
+]
+
+for every legal (L).
+
+More is true. Modulo (4), only the first two numerator terms survive:
+
+[
+\rho(L)
+\equiv
+3^{u-1}+2\cdot3^{u-2}
+\equiv 3D
+\pmod4.
+]
+
+Hence every integer-admissible positive bridge has phase-zero quotient
+
+[
+\boxed{X_0=\frac{\rho(L)}D\equiv3\pmod4.}
+\tag{4}
+]
+
+This recovers, at the fixed maximum-rooted phase, the same mod-(4) class that appears at a minimum state in the signed descent dynamics.
+
+## 2. The (4D)-spaced levels
+
+Define the largest permitted quotient below the mechanical floor:
+
+[
+x_\star(n,u)
+:=
+\max\left{
+x\in\mathbb Z_{>0}:
+x\equiv3\pmod4,\quad
+Dx<\rho_{\mathrm{mech}}
+\right}.
+\tag{5}
+]
+
+If this set is empty, the row is already closed. Otherwise put
+
+[
+R_4(n,u)
+:=
+\rho_{\mathrm{mech}}-Dx_\star,
+\qquad
+0<R_4\le4D.
+\tag{6}
+]
+
+Every nonzero full-(D) legal profile then has a unique integer level (k\ge0) such that
+
+[
+\boxed{
+\Delta(L)=R_4+4kD,
+\qquad
+X_0(L)=x_\star-4k.
+}
+\tag{7}
+]
+
+Equivalently, in the raw positive weights,
+
+[
+W_{+}(I(L))
+===========
+
+W_\star+24kD,
+\qquad
+W_\star:=6R_4\in(0,24D].
+\tag{8}
+]
+
+Thus the modular obstruction has become an exact positive level equation.
+
+This is stronger than saying merely that (D\mid W_{+}(F)). Every cell weight is divisible by (24), because its (2)-exponent is at least (3) and its (3)-exponent at least (1). Since (\gcd(D,24)=1), every neutral filter satisfies
+
+[
+\boxed{
+W_{+}(F)=24jD,
+\qquad
+\Delta(F)=4jD,
+\qquad
+X_0(M)-X_0(L)=4j
+}
+\tag{9}
+]
+
+for some (j\ge1).
+
+So the first possible positive neutral mass is (24D), not (D). This sharpens the packet’s universal no-wrap test by a factor of (24):
+
+[
+\boxed{
+W_{+}(I)-w_{\min}(I)<24D
+\Longrightarrow
+I\text{ has no proper neutral upper filter}.
+}
+\tag{10}
+]
+
+The packet proves the exact largest-proper-filter formula and its earlier (D)-scale sufficient criterion. 
+
+---
+
+# II. The full-zero language is one-dimensional
+
+For a rooted word whose one-bits occur at
+
+[
+0\le j_0<j_1<\cdots<j_{u-1}<n,
+]
+
+its numerator is
+
+[
+\rho=\sum_{t=0}^{u-1}2^{j_t}3^{u-1-t}.
+\tag{11}
+]
+
+This representation is injective. Indeed,
+
+[
+j_0=\nu_2(\rho),
+]
+
+then subtract (2^{j_0}3^{u-1}); the (2)-adic valuation of the remainder is (j_1), and so on. Thus (\rho) recursively recovers the entire rooted word.
+
+Consequently:
+
+[
+\boxed{
+\text{For each row and each level }k,
+\text{ there is at most one rooted word }w_k.
+}
+\tag{12}
+]
+
+It may fail to decode as a length-(n), weight-(u) word; it may decode to a word that is not maximum-rooted legal; or it may decode to the unique full-zero legal profile at that level. But there is never a combinatorial family at one level.
+
+Let (\mathcal K_{n,u}) denote the levels that actually decode to legal full-zero profiles, and write (I_k) for the unique ideal when it exists. Then a neutral child of (I_k) is precisely a lower level satisfying
+
+[
+I_{k-j}\subsetneq I_k
+\qquad
+(1\le j\le k).
+\tag{13}
+]
+
+The positive closure problem has therefore become a comparability problem in a one-dimensional, sparsely populated sequence of ideals.
+
+This gives a cleaner closure sequence than CTF-CF41.
+
+## Proposed coprime closure pair
+
+### Level-descent theorem
+
+For every coprime positive full-zero legal ideal with (\delta\ge41) and level (k\ge1), there exists (1\le j\le k) such that
+
+[
+I_{k-j}\subsetneq I_k.
+\tag{LD(_{41})}
+]
+
+Equivalently, (I_k) contains a proper upper filter of weight (24jD).
+
+### Ground-remainder theorem
+
+There is no coprime positive legal ideal with (\delta\ge41) and
+
+[
+\Delta(I)=R_4,
+\qquad\text{equivalently }k=0.
+\tag{GR(_{41})}
+]
+
+These two statements close the coprime positive branch:
+
+[
+\text{cycle}
+\Longrightarrow
+\delta\ge41
+\Longrightarrow
+\text{descend through lower levels}
+\Longrightarrow
+k=0
+\Longrightarrow
+\bot.
+]
+
+The (\delta\ge41) floor is already proved, conditional only on the packet’s imported cycle-scale and determinant bounds. 
+
+This pair is strictly weaker than CTF-CF41:
+
+* it allows **any** legal neutral filter, not necessarily a cap;
+* it only asks for descent when (k\ge1);
+* it separates the automatically atomic ground rung from the multiple-hitting problem.
+
+---
+
+# III. Quantitative restrictions on atomic levels
+
+## 1. The strengthened no-wrap branch
+
+Let
+
+[
+r(I):=\left|\operatorname{Min}_{\Gamma}(I)\right|
+]
+
+be the number of bottom gaps of the order ideal. Since every minimal element of an order ideal is a global minimal gap, (r(I)) is not the exterior semimodule rank (\delta).
+
+Suppose
+
+[
+W_{+}(I)-w_{\min}(I)<24D.
+]
+
+Then (I) is neutral-filter-free. If (r(I)\ge2), every minimal weight exceeds (W_{+}(I)-24D), while their sum is at most (W_{+}(I)). Hence
+
+[
+r\bigl(W_{+}(I)-24D\bigr)<W_{+}(I).
+]
+
+Using (W_{+}(I)=W_\star+24kD) gives
+
+[
+k<\frac r{r-1}.
+]
+
+Therefore
+
+[
+\boxed{
+r(I)\ge2
+\text{ and }24D\text{-no-wrap}
+\Longrightarrow
+k\in{0,1}.
+}
+\tag{14}
+]
+
+If (k=1), one also obtains
+
+[
+(r-1)W_\star<24D.
+\tag{15}
+]
+
+Thus a higher-level no-wrap atom must have exactly one bottom gap. The genuinely adversarial no-wrap region is not “high rank”; it is:
+
+[
+\boxed{\text{one bottom gap, arbitrarily complicated upper boundary.}}
+]
+
+That is a much more specific object.
+
+## 2. A lower bound from the bottom gaps
+
+For a coprime Frobenius gap
+
+[
+g=\Phi(a,b)=uz-au-bz
+]
+
+the cell loss is
+
+[
+\ell(a,b)
+:=
+\frac{\operatorname{wt}_{+}(\Phi(a,b))}{6}
+==========================================
+
+2^{u+a-b-1}3^{b-1}.
+]
+
+Using (\varepsilon=n-u\log_2 3),
+
+[
+\boxed{
+\ell(a,b)
+=========
+
+\frac{2^n}{6},
+2^{-(g+\varepsilon b)/u}.
+}
+\tag{16}
+]
+
+Every global minimal gap has (0<g<z); in the sheet case below, (0\le g<z). Therefore, if (I) has (r) minimal gaps,
+
+[
+\Delta(I)
+
+>
+
+\frac{r,2^n}{6,2^{z/u+\varepsilon}}.
+\tag{17}
+]
+
+At level (k),
+
+[
+\Delta(I)<4(k+1)D
+=================
+
+4(k+1)2^n(1-2^{-\varepsilon}).
+]
+
+Combining these gives the necessary condition
+
+[
+\boxed{
+2^\varepsilon-1
+
+>
+
+\frac{r,2^{-z/u}}{24(k+1)}.
+}
+\tag{18}
+]
+
+For a ground ideal (k=0), (r\ge1), and (z/u<1), this yields
+
+[
+\boxed{
+\varepsilon>\log_2\frac{49}{48}
+=0.029747343\ldots
+}
+\tag{19}
+]
+
+On genuinely near-critical rows, (z/u\approx\log_2 3-1), so (2^{-z/u}\approx2/3), and the threshold approaches
+
+[
+\varepsilon>\log_2\frac{37}{36}
+=0.039528364\ldots.
+\tag{20}
+]
+
+This excludes every ground atom on closer rows.
+
+Using the verified basin below (2^{71}), every state of a nontrivial positive cycle exceeds (2^{71}). The product formula gives
+
+[
+\varepsilon
+<
+u\log_2\left(1+\frac1{3\cdot2^{71}}\right).
+]
+
+Consequently, a ground-level positive cycle would require
+
+[
+\boxed{
+u>1.46\times10^{20}.
+}
+\tag{21}
+]
+
+This is not closure, but it moves the ground branch far beyond the current general odd-period lower bound. The basin and cycle-scale imports are stated in the packet.  
+
+---
+
+# IV. Per-row admissibility is polynomially tractable
+
+The level reduction also changes the computational picture.
+
+The packet proves
+
+[
+m_{\mathrm{mech}}
+\le
+\frac1{3(2^{\varepsilon/u}-1)}
+\tag{22}
+]
+
+and CC-R11 gives
+
+[
+q:=\frac D{2^n}
+=1-2^{-\varepsilon}
+
+>
+
+10^{-3}n^{-13.3}.
+\tag{23}
+]
+
+Now
+
+[
+\log 2\cdot\varepsilon=-\log(1-q)\ge q
+]
+
+and therefore
+
+[
+2^{\varepsilon/u}-1
+===================
+
+e^{(\log2)\varepsilon/u}-1
+\ge
+\frac q u.
+]
+
+Hence
+
+[
+\boxed{
+m_{\mathrm{mech}}
+<
+\frac{1000}{3},u,n^{13.3}.
+}
+\tag{24}
+]
+
+Since only integers (x\equiv3\pmod4) need be considered, the number of candidate levels is bounded by
+
+[
+\boxed{
+#\mathcal K_{n,u}
+<
+\frac{250}{3},u,n^{13.3}
+<
+\frac{250}{3}n^{14.3}.
+}
+\tag{25}
+]
+
+The relevant packet bounds are IA-R7.1 and CC-R11.  
+
+Thus fixed-row admissibility does not intrinsically require enumeration of
+
+[
+\frac1n\binom nu
+]
+
+legal profiles. It can be decided by enumerating a polynomial state window:
+
+1. enumerate (x=x_\star,x_\star-4,\ldots,3);
+2. decode (Dx) (2)-adically, or iterate the parity orbit;
+3. reject unless the result is a legal maximum-rooted word of length (n), weight (u), returning to (x).
+
+The legal language itself is exponentially large. At the cycle slope (u/n\to1/\log_2 3),
+
+[
+\frac1n\binom nu
+================
+
+2^{(0.9499555\ldots)n+o(n)},
+]
+
+whereas (D=2^{n-o(n)}). Therefore generic pigeonhole or zero-sum counting among legal filters cannot force a neutral residue. The full-(D) equation is doing something much stronger: it reduces the candidate set from exponential size to a polynomial one. The exact legal count is in CTF-R13c. 
+
+This identifies the computational tractability edge precisely: **row decision is polynomial, but uniform exclusion of every row remains an infinite dynamical/arithmetic theorem.**
+
+---
+
+# V. New low-area closure results
+
+## 1. Complete exclusion of one-cell profiles on coprime rows
+
+Let (L) have exactly one cell. In Knight coordinates its height-one support is a singleton (p\in{1,\ldots,u-1}). Put
+
+[
+m:=u-p-1\in{0,\ldots,u-2}.
+]
+
+From the definition of the Knight boundary,
+
+[
+Q_m(X)=2+X^m-X^{m+1}.
+\tag{26}
+]
+
+Full closure implies
+
+[
+Q_m(\gamma)=0,
+\qquad
+\gamma^u=2.
+]
+
+For (m\ge1),
+
+[
+2=\gamma^m(\gamma-1)=\gamma^u,
+]
+
+so
+
+[
+F_m(\gamma)=0,
+\qquad
+F_m(X):=X^{u-m}-X+1.
+\tag{27}
+]
+
+Hence
+
+[
+D\mid\operatorname{Res}(Q_m,F_m).
+\tag{28}
+]
+
+The resultant is nonzero: a common complex root would satisfy (X^u-2=0), whose polynomial is Eisenstein and irreducible of degree (u), while (\deg F_m=u-m<u).
+
+The Sylvester rows have Euclidean norms (\sqrt6) and (\sqrt3), giving
+
+[
+\left|\operatorname{Res}(Q_m,F_m)\right|
+\le
+6^{(u-m)/2}3^{(m+1)/2}
+\le
+\sqrt3,(\sqrt6)^u.
+\tag{29}
+]
+
+On the other hand, CC-R11 and (n<2u) give
+
+[
+D>
+10^{-3}(2u)^{-13.3}3^u.
+]
+
+The latter exceeds the resultant bound for every (u\ge489).
+
+For the edge (m=0),
+
+[
+Q_0(X)=3-X,
+]
+
+so (\gamma=3). Then
+
+[
+D\mid3^u-2,
+\qquad
+D\mid2\cdot3^{z-1}-1.
+]
+
+The first relation excludes (\varepsilon\ge1); the second, together with CC-R11, excludes (0<\varepsilon<1) for (u\ge190).
+
+I then performed an exact integer scan of the remaining front:
+
+[
+\begin{array}{rcl}
+u&\le&488,\
+\text{coprime positive rows}&=&30{,}112,\
+\text{legal one-cell profiles}&=&7{,}741{,}675,\
+\text{full-}D\text{ hits}&=&0.
+\end{array}
+]
+
+Therefore, subject to an independent repository rerun of the finite certificate:
+
+[
+\boxed{
+\text{No coprime positive full-}D
+\text{ legal profile has area }1.
+}
+\tag{30}
+]
+
+This closes at full modulus the entire type of projected area-one family exhibited in CTF-R19b; that packet family was only a proper-quotient obstruction and did not assert full-(D) zero. 
+
+## 2. Area one is impossible on noncoprime rows analytically
+
+Let
+
+[
+(n,u,z)=d(n_0,u_0,z_0),
+\qquad
+U=2^{n_0},\quad V=3^{u_0},
+]
+
+and
+
+[
+S_d=D_{\mathrm{cof}}
+====================
+
+\sum_{s=0}^{d-1}U^sV^{d-1-s}.
+]
+
+The mechanical increment word repeats with period (u_0), so its parity word is a (d)-fold power. Hence
+
+[
+\rho_{\mathrm{mech}}(dn_0,du_0)
+===============================
+
+S_d,\rho_{\mathrm{mech}}(n_0,u_0).
+\tag{31}
+]
+
+If (D=D_0S_d) divides (\rho_{\mathrm{mech}}-\Delta(L)), then
+
+[
+S_d\mid\Delta(L).
+\tag{32}
+]
+
+But (S_d>1) and
+
+[
+\gcd(S_d,6)=1.
+]
+
+An area-one loss is a single (2)-(3) unit,
+
+[
+\Delta(L)=2^A3^B,
+]
+
+so (S_d\nmid\Delta(L)). Therefore
+
+[
+\boxed{
+d>1
+\Longrightarrow
+\text{no positive full-}D\text{ area-one profile}.
+}
+\tag{33}
+]
+
+Combining (30) and (33), the complete positive area-one branch is closed on every gcd branch.
+
+## 3. The packet’s high-rank three-cell counterfamily is also full-(D) impossible
+
+SDP-R18f.19 uses
+
+[
+z=u-1,\qquad n=2u-1,
+\qquad
+L_2=L_3=L_4=1.
+]
+
+It has area (3) and (\delta=u-2), showing that high exterior rank does not force a neutral filter. 
+
+Because (z\equiv-1\pmod u), its Knight support is the consecutive block
+
+[
+J={u-4,u-3,u-2}.
+]
+
+Thus
+
+[
+Q(X)=2+X-X^4.
+]
+
+Closure and (\gamma^u=2) imply the second trinomial
+
+[
+F(X)=X^{u-1}-X^3+1.
+]
+
+Again (D) divides a nonzero resultant, with
+
+[
+|\operatorname{Res}(Q,F)|
+\le
+3^{3/2}(\sqrt6)^u.
+]
+
+CC-R11 excludes (u\ge495). An exact scan of (8\le u\le494) contains (487) profiles and zero full-(D) hits. Hence
+
+[
+\boxed{
+\text{The entire SDP-R18f.19 counterfamily is nonadmissible at full }D.
+}
+\tag{34}
+]
+
+This matters conceptually: the principal example showing that “high rank does not imply a neutral filter” disappears once the full obstruction is imposed. It remains a valid counterexample to rank-only reasoning, but not a survivor of the actual cycle equation.
+
+The exact scans and analytic cutoff calculations are reproducible here:
+
+[Exact low-area full-(D) checks](sandbox:/mnt/data/collatz_low_area_fullD_checks.py)
+
+---
+
+# VI. A broader low-complexity resultant principle
+
+The preceding argument is not confined to one cell.
+
+Suppose a height-one Knight support is one consecutive interval of length (\ell). After choosing the nonterminal orientation, write
+
+[
+Q(X)=2+X^m-X^{m+\ell},
+\qquad m\ge1.
+]
+
+Closure gives
+
+[
+F(X)=X^{u-m}-X^\ell+1.
+]
+
+Then
+
+[
+D\mid\operatorname{Res}(Q,F),
+]
+
+and
+
+[
+|\operatorname{Res}(Q,F)|
+\le
+6^{(u-m)/2}3^{(m+\ell)/2}
+\le
+3^{\ell/2}(\sqrt6)^u.
+\tag{35}
+]
+
+Therefore every fixed (\ell) reduces to an explicit finite front. More generally the argument is exponentially effective whenever
+
+[
+\frac{\ell}{u}
+<
+\frac{\log(3/2)}{\log3}
+=======================
+
+0.369070\ldots
+]
+
+with a fixed margin.
+
+This suggests the correct complexity dichotomy:
+
+[
+\boxed{
+\begin{array}{c}
+\text{low interior boundary complexity}\
+\Downarrow\
+\text{sparse complementary resultants and finite reduction}
+\end{array}
+}
+]
+
+versus
+
+[
+\boxed{
+\begin{array}{c}
+\text{high interior boundary complexity}\
+\Downarrow\
+\text{many ordered filter paths; prove a multiple-hitting theorem}
+\end{array}
+}
+]
+
+Exterior descent rank (\delta) is not the relevant selector. A profile can have (\delta\asymp u) and still lie in the first, tractable, low-core-complexity branch.
+
+---
+
+# VII. The remaining coprime hard edge
+
+After these reductions, an inclusion-minimal coprime full-zero survivor with (\delta\ge41) must belong to one of three narrow classes.
+
+| Region                      | Exact restrictions                                                                                      | Remaining obstruction                                               |
+| --------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- |
+| Ground level (k=0)          | One deterministic quotient (x_\star), one possible decoded word; (\varepsilon>\log_2(49/48)); area (>1) | Exclude the exact mechanical remainder (R_4)                        |
+| (24D)-no-wrap, (k\ge1)      | If at least two bottom gaps, then (k=1); arbitrary (k) requires exactly one bottom gap                  | Classify one-bottom-gap zero atoms and level-one multi-bottom atoms |
+| Wrap / skip-multiple branch | Some proper filters have mass at least (24D), but every legal upper-filter path skips all (24jD)        | Ordered multiple-hitting or carry-contraction theorem               |
+
+The last row is now the principal theorem target. A natural exact formulation is:
+
+> **Ordered multiple-hitting conjecture.**
+> Let (I_k) be a coprime full-zero legal ideal with (\delta(I_k)\ge41) and (k\ge1). Then there exists a proper upper filter (F\subsetneq I_k) and (1\le j\le k) such that
+> [
+> W_{+}(F)=24jD.
+> ]
+
+Equivalently, some lower full-zero level ideal is contained in (I_k).
+
+This is the Occam’s-razor replacement for the stronger cap-specific CTF-CF41. It asks only for the legal descent needed for closure and exposes the exact step size. It should be attacked through the mixed-radix carry induced by
+
+[
+D(x+4)-Dx=4D=2^{n+2}-4\cdot3^u.
+\tag{36}
+]
+
+The level-(k) and level-((k-1)) numerators differ by precisely this global binary–ternary carry. The CTF digit/debt synchronization results are naturally interpreted as local coordinates for this level transition, rather than as a free-standing digit calculus. 
+
+---
+
+# VIII. Noncoprime rows
+
+The noncoprime extension is closer to the coprime problem than Packet 09 currently makes explicit.
+
+## 1. The full sheet character has the same positive scalar weight
+
+Retain the torsion-sheet Frobenius coordinates; do **not** collapse to the scalar reduced semigroup. Let
+
+[
+\boldsymbol p=(-k,u_0),
+\qquad
+\boldsymbol q=(c,z_0),
+]
+
+and write (\mathbf m_x=S^\sigma Y^r) for (x=(\sigma,r)). From the packet’s full character,
+
+[
+\chi_D(S)=3^{u_0}2^{-n_0},
+\qquad
+\chi_D(Y)=2^{c-k}3^k,
+]
+
+one obtains directly
+
+[
+\boxed{
+\chi_D(\mathbf m_{\boldsymbol p})=2,
+\qquad
+\chi_D(\mathbf m_{\boldsymbol q})=\frac32.
+}
+\tag{37}
+]
+
+For the unique sheet Frobenius coordinate
+
+[
+x=\Phi_d^{\mathrm{sh}}(a,b)
+=(z-a)\boldsymbol p-b\boldsymbol q,
+]
+
+it follows that
+
+[
+\boxed{
+2^n\chi_D(\mathbf m_x^{-1})
+===========================
+
+2^{u+a-b}3^b
+\pmod D.
+}
+\tag{38}
+]
+
+Therefore, for every sheet filter (F),
+
+[
+\boxed{
+\chi_D(\mathcal G_F^{\mathrm{sh}})=0
+\iff
+D\mid
+\sum_{x\in F}2^{u+a(x)-b(x)}3^{b(x)}.
+}
+\tag{39}
+]
+
+This is a scalar positive lift of the **full** sheet character, not the insufficient reduced-core evaluation modulo (D_0). It retains sheet phase because the unique ((a,b)) coordinates live in the finite torsion-sheet triangle
+
+[
+au+bz\le uz.
+]
+
+The packet supplies the sheet gap poset, unique coordinates, and full character against which this calculation should be audited.  
+
+Consequently, the same (24D)-neutrality rule, (4D) levels, bottom-gap bound, and level comparability formulation hold on every positive gcd branch.
+
+## 2. Mechanical floor invariance along a reduced ray
+
+Because the mechanical word repeats,
+
+[
+\rho_{\mathrm{mech}}(dn_0,du_0)
+===============================
+
+S_d\rho_{\mathrm{mech}}(n_0,u_0),
+\qquad
+D=S_dD_0.
+]
+
+Hence
+
+[
+\boxed{
+m_{\mathrm{mech}}(dn_0,du_0)
+============================
+
+m_{\mathrm{mech}}(n_0,u_0).
+}
+\tag{40}
+]
+
+Thus (x_\star) and the entire candidate quotient ladder
+
+[
+x_\star,\ x_\star-4,\ x_\star-8,\ldots
+]
+
+are independent of (d).
+
+This immediately gives a new infinite reduced-front exclusion. IA-R7.0–R7.3 imply that for
+
+[
+n_0\le114{,}208{,}327{,}603,
+]
+
+the reduced mechanical floor is below (2^{71}). Therefore every quotient candidate on every multiple row is below (2^{71}), and no nontrivial positive cycle can occur:
+
+[
+\boxed{
+n_0\le114{,}208{,}327{,}603
+\Longrightarrow
+\text{no nontrivial positive cycle on }
+(dn_0,du_0)
+\text{ for any }d.
+}
+\tag{41}
+]
+
+This is not limited to the full-gluing case of IA-R3.25; it uses only the exact mechanical numerator factorization and the positive loss inequality.
+
+## 3. Noncoprime candidates are “new-level lifts”
+
+At level (k), let
+
+[
+N_{0,k}=D_0x_k,
+\qquad
+N_{d,k}=Dx_k=S_dN_{0,k}.
+]
+
+If (N_{0,k}) is the numerator of a valid reduced word (v_k), then the concatenation identity gives
+
+[
+S_dN_{0,k}=\rho(v_k^d).
+]
+
+Since the numerator map is injective, the only full-row word with numerator (N_{d,k}) is (v_k^d). Therefore:
+
+[
+\boxed{
+\begin{array}{c}
+\text{a primitive noncoprime level-}k\text{ candidate}\
+\text{can exist only when the reduced target }D_0x_k\
+\text{fails to decode as a reduced legal word, while }S_dD_0x_k
+\text{ does decode.}
+\end{array}
+}
+\tag{42}
+]
+
+This is the precise resonant carry phenomenon. The noncoprime problem is a **no-new-level lift theorem**, not a second unrelated cycle problem.
+
+## 4. Low levels are already rigid
+
+Let (\Delta_s) be the reduced-block losses. Full-(D) zero implies cofactor closure, and IA-R3.21 gives
+
+[
+L^{[0]}=\cdots=L^{[d-1]}
+\quad\text{or}\quad
+\operatorname{osc}(\boldsymbol\Delta)\ge4(U+V).
+]
+
+If the blocks are identical, SDN-R7 makes the word a proper power and reduces admissibility to its shorter base.  
+
+For a least-period noncoprime candidate, the blocks are therefore nonconstant. Since every outer coefficient is at least (V^{d-1}),
+
+[
+\Delta(L)
+\ge
+4(U+V)V^{d-1}.
+]
+
+But a level-(k) profile satisfies
+
+[
+\Delta(L)<4(k+1)D.
+]
+
+Thus
+
+[
+\boxed{
+k+1
+\ge
+\frac{(U+V)V^{d-1}}D.
+}
+\tag{43}
+]
+
+Writing
+
+[
+\varepsilon_0=n_0-u_0\log_2 3,
+\qquad
+\varepsilon=d\varepsilon_0,
+]
+
+this simplifies exactly to
+
+[
+\boxed{
+(k+1)(2^\varepsilon-1)
+\ge
+2^{\varepsilon_0}+1.
+}
+\tag{44}
+]
+
+Consequences include:
+
+[
+\begin{array}{c|c}
+k&\text{necessary for a primitive noncoprime candidate}\
+\hline
+0&\varepsilon>\log_2 3,\
+1&\varepsilon>1,\
+2&\varepsilon>\log_2(5/3).
+\end{array}
+\tag{45}
+]
+
+In particular, a primitive noncoprime ground-level cycle would require
+
+[
+u>7.78\times10^{21}
+]
+
+from the (2^{71}) basin product bound. Below the inequality (44), every full-zero sheet profile is forced to repeat its reduced block and hence is not a new least-period survivor.
+
+## 5. The seam resonance is sharply localized
+
+The distinguished equality-seam points are
+
+[
+(a,b)=\bigl(\ell z_0,(d-\ell)u_0\bigr),
+\qquad
+1\le\ell<d.
+]
+
+Their full positive weights are
+
+[
+w_\ell
+======
+
+U^\ell V^{d-\ell}.
+\tag{46}
+]
+
+Moreover,
+
+[
+w_{\ell+1}-w_\ell
+=================
+
+D_0U^\ell V^{d-\ell-1},
+]
+
+so
+
+[
+w_\ell\equiv V^d\pmod{D_0}.
+]
+
+A seam-only subset of (r) points can therefore be neutral modulo (D_0) only if
+
+[
+D_0\mid r.
+]
+
+Since (1\le r\le d-1),
+
+[
+\boxed{
+D_0>d-1
+\Longrightarrow
+\text{no nonempty seam-only neutral subset}.
+}
+\tag{47}
+]
+
+Hence a purely seam-supported resonance is confined to
+
+[
+d\ge D_0+1.
+]
+
+For the surviving reduced rows (n_0>114{,}208{,}327{,}603), CC-R11 makes (D_0) exponential in (n_0). Thus this exceptional regime requires an exponentially large sheet number. Mixed seam–interior cancellation and the nonsplit (\gcd(D_0,d)>1) cases remain, but the pure seam edge is now explicit.
+
+---
+
+# IX. Noncoprime closure sequence
+
+A clean noncoprime closure would proceed as follows.
+
+1. **Proper-period reduction.**
+   Use SDN-R7 to remove every profile with a sheet stabilizer.
+
+2. **Reduced-front exclusion.**
+   Equation (41) forces
+   [
+   n_0>114{,}208{,}327{,}603.
+   ]
+
+3. **Level reduction.**
+   Use the same (x_\star-4k) ladder as the reduced row.
+
+4. **Low-level rigidity.**
+   Equation (44) forces all sufficiently low levels to be repeated reduced blocks.
+
+5. **Cofactor gate.**
+   Full zero implies
+   [
+   S_d\mid\Delta(L).
+   ]
+   This already closes area one and demands genuine cyclotomic cancellation for every aperiodic survivor.
+
+6. **Sheet ordered-multiple theorem.**
+   For a level (k) satisfying the rigidity threshold, prove that some proper sheet upper filter has weight (24jD), or prove that the level decodes to a proper-period word.
+
+7. **Ground sheet exclusion.**
+   Exclude the single decoded ground word in the remaining high-(\varepsilon), aperiodic regime.
+
+Thus the noncoprime debt is no longer formal transport. It is a high-level resonant carry theorem for new-level lifts. This agrees with the packet’s diagnosis that the surviving issue is existence or rigidity, not missing sheet algebra.  
+
+---
+
+# X. Where closure now stands
+
+## Coprime positive rows
+
+The logical closure is reduced to:
+
+[
+\boxed{
+\text{higher-rung comparability}
++
+\text{ground-rung exclusion}.
+}
+]
+
+The most promising attack is a dichotomy by **interior boundary complexity**:
+
+* fixed or slowly growing core/run complexity (\Rightarrow) complementary resultants;
+* high interior complexity (\Rightarrow) ordered filter-path multiple hitting;
+* one-bottom-gap no-wrap atoms (\Rightarrow) a separate rooted Ferrers/carry classification.
+
+The complete area-one theorem and the closure of the SDP-R18f.19 family provide evidence that full-(D) coordination eliminates exactly the sparse high-rank examples that defeated rank-only statements.
+
+## Noncoprime positive rows
+
+The same level structure survives. In addition:
+
+* the reduced mechanical floor controls every multiple;
+* reduced length must itself exceed (1.142\times10^{11});
+* primitive low levels are impossible by sheet oscillation;
+* area one is analytically impossible;
+* seam-only resonance requires (d>D_0);
+* a primitive survivor must be a genuinely new cofactor decoding absent on the reduced row.
+
+This makes noncoprime closure plausibly downstream of the coprime atomic theorem plus one no-new-level sheet-rigidity theorem.
+
+## Signed negative rows
+
+The positive loss ladder does not by itself close the higher-rank negative branch. The ordered Green cone and monotone child interpretation are sign-specific, and (-17) remains the essential positive-height cap-primitive calibration atom. Coprime negative rank three is closed, but an all-rank signed conclusion still requires a separate negative atomic classification.  
+
+# Bottom line
+
+The work has moved beyond a collection of local constraints. The unifying object is now:
+
+[
+\boxed{
+\text{a level-indexed sequence of weighted semimodule ideals,}
+}
+]
+
+where:
+
+* admissible levels are (4D)-spaced;
+* neutral descents are (24D)-weighted upper filters;
+* each level has at most one decoded word;
+* only polynomially many levels exist on a row;
+* sparse boundary levels are accessible to resultants;
+* noncoprime novelty is exactly a cofactor-induced new decoding.
+
+The remaining coprime theorem is not “high rank forces a cap.” It is:
+
+[
+\boxed{
+\text{every non-ground full-zero level has a comparable lower level,}
+}
+]
+
+with the isolated ground word then excluded arithmetically or dynamically. That is the shortest closure spine presently visible.

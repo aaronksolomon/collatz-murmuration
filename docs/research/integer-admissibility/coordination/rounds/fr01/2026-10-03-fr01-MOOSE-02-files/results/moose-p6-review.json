@@ -1,0 +1,52 @@
+{
+  "review_target": "OKAPI-P6 Entry 12",
+  "exact": {
+    "BR7_gt_2": true,
+    "BR7_num_bits": 1184,
+    "BR7_den_bits": 1183,
+    "BR7_margin_num_bits": 1180,
+    "BZ6_gt_2": true,
+    "BZ6_num_bits": 1662,
+    "BZ6_den_bits": 1661,
+    "BZ6_margin_num_bits": 1655
+  },
+  "panels": [
+    {
+      "h": 7,
+      "W": 11,
+      "Q": 19646863616,
+      "min": 0,
+      "max": 2,
+      "min_witness_q0": 87066549035,
+      "max_witness_q0": 0
+    },
+    {
+      "h": 7,
+      "W": 12,
+      "Q": 19646863616,
+      "min": 1,
+      "max": 2,
+      "min_witness_q0": 6617799730,
+      "max_witness_q0": 0
+    },
+    {
+      "h": 6,
+      "W": 11,
+      "Q": 22921340885,
+      "min": 0,
+      "max": 3,
+      "min_witness_q0": 90341026304,
+      "max_witness_q0": 20680778822
+    },
+    {
+      "h": 6,
+      "W": 12,
+      "Q": 22921340885,
+      "min": 1,
+      "max": 3,
+      "min_witness_q0": 9892276999,
+      "max_witness_q0": 20680778822
+    }
+  ],
+  "status": "PASS"
+}

@@ -1,0 +1,398 @@
+{
+  "source_baseline": "99ece6eb561bcbf39b9e5a1e0c7807e5d522a290",
+  "review_path": "docs/research/integer-admissibility/coordination/rounds/cr03/2026-09-24-cr03-REX1-04-rev.md",
+  "status": "Proposed integration after REX1 verification; no canonical placement by this package publication.",
+  "sources": {
+    "R1": {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr03/2026-09-24-cr03-RABT1-01-work.md",
+      "blob": "03dd50d8db9afc9de75cb7251f178c12f5cc5f9d"
+    },
+    "CA": {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr03/2026-09-24-cr03-RABT1-01-files/results/corridor-allocation.md",
+      "blob": "4ed041f694725015ef915ebaf055e968e965341b"
+    },
+    "M": {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr03/2026-09-24-cr03-TIGR1-01-files/results/support-moments.md",
+      "blob": "d76861e647bcc90d34a8dbef496362b8eb3160a6"
+    },
+    "CS": {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr03/2026-09-24-cr03-TIGR1-01-files/results/collective-support.md",
+      "blob": "136255d95f93329e0f0d6f0f71082b4dbf3c38f7"
+    },
+    "T3": {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr03/2026-09-24-cr03-TIGR1-01-files/results/three-height.md",
+      "blob": "f93fe8687b1a10182d9cf226fc314330abaa81a9"
+    },
+    "WM": {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr03/2026-09-24-cr03-RABT1-02-work.md",
+      "blob": "ca070f4ed767424a7279c49f03e31b0c56260983"
+    },
+    "WF": {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr03/2026-09-24-cr03-RABT1-02-files/results/fiber-rigidity.md",
+      "blob": "a1add13c34641da49ae1e1f6dbad84d586342aae"
+    },
+    "CF1": {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr03/2026-09-24-cr03-CFOX1-01-files/results/same-rise-boundary.md",
+      "blob": "35d1974ac7d2ea4fff2bf462f275823376121704"
+    },
+    "CF2": {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr03/2026-09-24-cr03-CFOX1-02-files/results/two-corridor-boundary.md",
+      "blob": "6819fc8d8e9e8add23aabb7119d22729d85343ee"
+    },
+    "E": {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr03/2026-09-24-cr03-EXPR1-01-files/results/spacer-proof.md",
+      "blob": "6afb0e508212ea42c20c733fb9a26ce3ec8a8a66"
+    }
+  },
+  "required_result_blobs": {
+    "docs/research/integer-admissibility/descent-completion/relative-response/results/RR-common-carrier-model.md": "f5fd0afedf3c5a84837bf476d1ce819dbb8cb85a",
+    "docs/research/integer-admissibility/descent-completion/relative-response/results/RR-common-carrier-results.md": "4fec7e13201b255180ae2ffd1cef9ebc647c8bc4",
+    "docs/research/integer-admissibility/descent-completion/relative-response/results/relative-response-results.md": "88814b06fcd99454f7c043b0935653238832888c",
+    "docs/research/integer-admissibility/direct-exclusion/geometric-complexity/results/GC-rise-results.md": "e74259edb62f470f30573e620824953972d97948",
+    "docs/research/integer-admissibility/direct-exclusion/geometric-complexity/results/GC-response-results.md": "7dc2fb9ec6a04d2965302141b44cfa956211f0d8",
+    "docs/research/integer-admissibility/direct-exclusion/preimage-cover/results/DX-phase-height-results.md": "48371aea33ba22f89147480f05f9caed468f08ea",
+    "docs/research/integer-admissibility/direct-exclusion/preimage-cover/results/DX-factor-results.md": "0b6655c828c743d249e37d68ea21bd07f81dd68f"
+  },
+  "aliases": {
+    "TIGR-M1": "GC-R13.M1",
+    "TIGR-M2": "GC-R13.M2",
+    "TIGR-M3": "GC-R12.A",
+    "CA-A.": "GC-R12.A.",
+    "CA-B.": "GC-R12.B.",
+    "CA-C.": "DX-R26.C.",
+    "CA-D.": "DX-R26.D.",
+    "T3.": "GC-R13.T3.",
+    "CS1.": "RR-R44.L.",
+    "CS2.": "RR-R44.A.",
+    "CS3.": "RR-R44.C.",
+    "WM-": "RR-R44B-",
+    "WF.": "RR-R44D.",
+    "CF03-": "RR-R43-",
+    "CF02-": "RR-R45-"
+  },
+  "redirects": {
+    "docs/research/integer-admissibility/coordination/rounds/cr03/2026-09-24-cr03-TIGR1-01-files/results/support-moments.md": "docs/research/integer-admissibility/direct-exclusion/geometric-complexity/results/GC-supported-moment-results.md",
+    "docs/research/integer-admissibility/coordination/rounds/cr03/2026-09-24-cr03-TIGR1-01-files/results/three-height.md": "docs/research/integer-admissibility/direct-exclusion/geometric-complexity/results/GC-supported-moment-results.md",
+    "docs/research/integer-admissibility/coordination/rounds/cr03/2026-09-24-cr03-TIGR1-01-files/results/collective-support.md": "docs/research/integer-admissibility/descent-completion/relative-response/results/RR-source-moment-results.md",
+    "docs/research/integer-admissibility/coordination/rounds/cr03/2026-09-24-cr03-RABT1-02-files/results/fiber-rigidity.md": "docs/research/integer-admissibility/descent-completion/relative-response/results/RR-source-moment-results.md",
+    "docs/research/integer-admissibility/coordination/rounds/cr03/2026-09-24-cr03-CFOX1-01-files/results/same-rise-boundary.md": "docs/research/integer-admissibility/descent-completion/relative-response/results/RR-saturated-survivor-results.md",
+    "docs/research/integer-admissibility/coordination/rounds/cr03/2026-09-24-cr03-CFOX1-02-files/results/two-corridor-boundary.md": "docs/research/integer-admissibility/descent-completion/relative-response/results/RR-two-corridor-results.md",
+    "docs/research/integer-admissibility/coordination/rounds/cr03/2026-09-24-cr03-EXPR1-01-files/results/spacer-proof.md": "docs/research/integer-admissibility/descent-completion/relative-response/results/RR-parent-spacer-results.md"
+  },
+  "files": [
+    {
+      "path": "docs/research/integer-admissibility/descent-completion/relative-response/results/RR-saturated-carrier-model.md",
+      "title": "Saturated all-rise carrier: frozen CR03-R0",
+      "status": "Canonical definition and imported-proved soundness composition; unchanged CR03-R0.",
+      "preamble": "Source: RABT1/01 Entry 2, frozen at `32d5e452228f845071ddcc066934bcf8dd2f1ed1`, original blob `c2def7037eb14af137ecbab37418a8b5ce92b75e`; reviewed in REX1/02. The restatement below preserves that exact mathematical object. It receives no new theorem number.",
+      "parts": [
+        {
+          "text": "## Common Result Context\n\nImport the complete [canonical CR02-R0 definition](RR-common-carrier-model.md), including RR-CAR.1–.16 and its C6 inclusion. In particular\n\n```math\nn=u+z,\\quad0<z<u,\\quad\\gcd(n,u)=1,\\quad D=2^n-3^u>1,\n\\quad m_t=\\lfloor tn/u\\rfloor,\\quad a_t=m_{t+1}-m_t-1,\n\\quad\\omega_t=2^{m_t}3^{u-1-t}.\n\\tag{RR-SAT.1}\n```\n\nThe legal bridges satisfy $L_0=L_u=0$, $L_t\\ge0$, $L_{t+1}\\le L_t+a_t$; their gaps are $g_t=a_t+L_t-L_{t+1}$ and physical odd positions $j_t=m_t-L_t$. Put $\\mathbf y(L)=(2^{-L_t})_t$, $\\rho(L)=\\sum_t\\omega_t2^{-L_t}$, and $\\mathcal Z_{u,z}=\\{L:D\\mid\\rho(L)\\}$. Rooting is maximum-walk, not orbit-minimum. Write $v=\\operatorname{Green}(y)$ for RR-CAR.3's positive linear response, with $2^{1+a_t}v_{t+1}-3v_t=y_t$.\n\n## Exact all-rise records and geometric carrier\n\nFor a bridge of positive rise $R$, use exactly the GC-R11 policy\n\n```math\nO=\\{t:L_{t+1}=L_t+1\\},\\quad \\ell=2,\\quad W_t=11\\ (t\\in O),\n\\quad A=\\{0,1,u-1\\}\\cup O\\cup(O+1),\n\\quad |O|=R,\\quad K=\\min(u,2R+3),\\quad M=R.\n\\tag{RR-SAT.2}\n```\n\nThe record $\\theta$ contains row, terminal gap $1\\le g\\le z$, complete height histogram $c$, exact rise $R$, original anchor locations/heights $h=L|_A$, and those factors. All consistency, physical overlap, induced-anchor and next-odd conditions of RR-CAR.5–.6 remain imposed. In particular $h_0=h_1=0$, $h_{u-1}=g-1$, recorded rising endpoints differ by one at an $a_t=1$ edge, and all other consecutive anchor intervals are nonincreasing. $\\mathscr C_\\theta$ is the set of all legal bridges with these data, NOT a zero set. Empty or inconsistent carriers reject.\n\nFor $R=0$, use separately $L=0$, $g=1$, $c_0=u$, $A=\\{0,1,u-1\\}$, $O=\\{0\\}$, $W_0=11$, and $(\\ell,K,M)=(2,3,1)$. This auxiliary $O$ is NOT a rise set; no rising-source equality is imposed on it. Its geometric source hull is $\\{\\mathbf1\\}$.\n\nSet\n\n```math\n\\mathscr P^{\\rm sat}_\\theta=\\operatorname{conv}\\{\\mathbf y(L):L\\in\\mathscr C_\\theta\\}.\n\\tag{RR-SAT.3}\n```\n\nThe hull is taken AFTER mapping actual integer legal bridges. It is not the image of a fractional transportation polytope. A decomposition uses one common distribution on profiles sharing the entire record. Neither its size nor this definition asserts a fast optimizer.\n\n## Unchanged root set and inherited relation\n\nThe candidate set is EXACTLY RR-CAR.7. With $b=n-g-3$, $v_*=u-3$ and $c_g=5\\cdot3^{u-2}+2^{n-g-1}$,\n\n```math\n\\begin{gathered}\np_i^+=\\min\\{m_{i+2}-2,b-v_*+i\\},\\quad\n\\rho_g^-=c_g+12(3^{v_*}-2^{v_*}),\\quad\n\\rho_g^+=c_g+12\\sum_{i=0}^{v_*-1}2^{p_i^+}3^{v_*-1-i},\\\\\nJ_\\theta=\\{x\\in\\mathbb Z_{>0}:\\rho_g^-\\le Dx\\le\\rho_g^+,\\quad\nx\\equiv3\\pmod4,\\quad2^{g+1}x\\equiv1\\pmod3\\}.\n\\tag{RR-SAT.4}\n\\end{gathered}\n```\n\nEmpty sums are zero. Record-specific restrictions enter the relation, not an unannounced replacement of this set. Import the COMPLETE relation $\\mathscr R_{\\rm base}^{\\rm CR02-R0}(\\theta,x)$: the RR-CAR.10–.12 root-loss and incidence gates; $v_0=x$; positive odd unit, distinct original-anchor states $x_t=2^{h_t}v_t$; actual observed two-step cylinders and injective endpoints; and OddNext injection on all original anchors. All common-grid, stationary-inventory and no-double-charge hypotheses on its inherited consequences remain required.\n\n## Additional clauses defining CR03-R0\n\nFor each original anchor $s$, put $t=s-1$ and use the UNCONDITIONED exact geometric projection\n\n```math\n\\mathcal H_t=\\{L_t:L\\in\\mathscr C_\\theta\\},\\qquad\n\\mathcal H_t(x_s)=\\{h\\in\\mathcal H_t:k=1+a_t+h-h_s\\ge1,\n\\quad[2^kx_s]_9\\in\\{4,7\\}\\}.\n\\tag{RR-SAT.5}\n```\n\nRequire $y_t\\in\\operatorname{conv}\\{2^{-h}:h\\in\\mathcal H_t(x_s)\\}$. An empty set rejects. For each original anchor $t$, require\n\n```math\ne_t=\\nu_2(3x_t+1),\\quad\n\\widehat h_{t+1}=h_t+1+a_t-e_t,\\quad\n\\widehat x_{t+1}=\\operatorname{OddNext}(x_t),\\quad\n y_{t+1}=2^{-\\widehat h_{t+1}}.\n\\tag{RR-SAT.6}\n```\n\nImpose ALL DX-R24.3–.5 screens: nonnegative predicted heights; height/state agreement at already anchored successors; GC-R10 one-point envelopes; consecutive mechanical-cap conditions and $V_{A\\cup(A+1)}\\le R$; and the residual count bound for each height at distinct new positions. The same Green recurrence gives the predicted successor state. New positions do NOT become bases for another generation. Conditions coinciding at one position must hold simultaneously.\n\n$\\mathscr R^{\\rm CR03-R0}(\\theta,x)$ is exactly the inherited relation intersected with (RR-SAT.3) and these clauses. A dyadic equality on the MIXED coordinate does not condition every supporting legal profile at that height. Predecessor scalar convex-support intervals do not demand one jointly filtered support distribution. Such conditioning, common supported marginals and further generations are separate sound refinements when explicitly proved; they are not silently included here.\n\n## Zero-soundness and coverage boundary\n\n**Status: Imported proved / composition.** For the displayed policy record $\\theta(L)$,\n\n```math\nL\\in\\mathcal Z_{u,z}\\quad\\Longrightarrow\\quad\nL\\in\\mathscr C_{\\theta(L)},\\quad x_L=\\rho(L)/D\\in J_{\\theta(L)},\\quad\n\\mathbf y(L)\\in\\mathscr R^{\\rm CR03-R0}(\\theta(L),x_L).\n\\tag{RR-SAT.C6}\n```\n\n**Proof.** GC-R11 gives the selecting record, treating the mechanical case separately. RR-CAR-C6 supplies the entire old common witness. The actual dyadic source is a generator of the exact hull. Its true predecessor heights belong to the geometric projections and satisfy the inverse odd-unit arithmetic. Its actual successor valuations give the true heights and source equalities; the same bridge supplies every joint geometry/count screen. No independent endpoint or source is substituted. This proves soundness in all terminal strata, not the converse or universal rejection.\n\n## Comparator and objective boundary\n\nThe complete original omission ledger is retained. Exact middle attainment; basin floors; full physical-factor/low-height tests not explicitly in RR-CAR.10–.12; additional TRA/head/exposure/first-shift gates; prime restrictions; and noncoprime/signed transfers remain omitted. DX-R25's entire two-edge/last-peak test is NOT added as an independent gate, although any already implied one-edge consequence holds. Reusing an omitted old theorem is not new research. An R0 survivor can fail such a theorem.\n\nGC-R3–R7 geometry is strengthened to the exact same-record hull at every height. GC-R8 product saturation remains implied; proper subproducts are not full-cycle products. Applicable transport/repair consequences follow from the same actual anchored tuple with their original hypotheses. RR stationary-cycle bounds are not applied to a nonstationary proper inventory. RR-R40–R42 supply narrower-model controls, not nonemptiness of this model.\n\nThe auxiliary observed objective remains $\\operatorname{Rep}_O=\\sum_{t\\in O}\\log(1+1/(3x_t))$. Its Budget uses the gated saturated CONTINUOUS hull at root $x$ before integer/neighbor tests. Demand and ceilings use the original RR-CAR.14–.15 integer outer projection with this continuous hull substituted. That projection does not claim a common lift or the new neighbor predicates. Every actual R0 witness nevertheless satisfies Demand $\\le\\operatorname{Rep}_O\\le$ Budget. $O$ is always proper, even if $A$ is full. A new source-moment objective is separately defined and must not be added as a duplicate charge.\n\nThis is a frozen comparison definition, not a new exclusion theorem, adopted R1, global strategy, computation instruction or universal method limit.\n"
+        }
+      ],
+      "tag_prefix": "RR-SAT"
+    },
+    {
+      "path": "docs/research/integer-admissibility/direct-exclusion/geometric-complexity/results/GC-corridor-results.md",
+      "title": "GC-R12 — saturated corridor support and exchange geometry",
+      "status": "Proved analytic results after independent REX1 mathematical review; placement under the maintainer-authorized CR03 integration. No worldwide novelty certification.",
+      "preamble": "## Common Result Context\n\nUse [the frozen CR03-R0 model](../../../descent-completion/relative-response/results/RR-saturated-carrier-model.md) and the canonical GC-R10–R11 bridge dictionary. The following geometric statements have no cycle-existence premise; their source-conditioning applications use the stated common integer tuple.\n",
+      "parts": [
+        {
+          "source": "CA",
+          "start": "## Common context",
+          "stop": "## A. Narrow-corridor absorption of support conditioning",
+          "replace": [
+            [
+              "## Common context",
+              "### Corridor notation"
+            ]
+          ],
+          "aliases": {
+            "CA.": "GC-R12.Ctx."
+          }
+        },
+        {
+          "text": "## GC-R12 — narrow support absorption, factorization and rigidity\n\n**Bound Result. Status: Proved.** RABT1 A/B supplies the support-level theorem and exact geometry. TIGR1 M3 follows from the same common supporting distribution and is consolidated here, not counted again."
+        },
+        {
+          "source": "CA",
+          "start": "## A. Narrow-corridor absorption of support conditioning",
+          "stop": "## C. Exact simultaneous boundary-allocation criterion at arbitrary height span",
+          "shift": 1
+        },
+        {
+          "source": "R1",
+          "start": "### 3.3 Interior pins propagate through the shared inventory",
+          "stop": "### 3.4 Wide corridors: an exact zero-necessary allocation obligation",
+          "replace": [
+            [
+              "### 3.3 Interior pins propagate through the shared inventory",
+              "### Interior pins and common-inventory propagation"
+            ],
+            [
+              "3.1–3.2",
+              "the support and group-factorization assertions above"
+            ],
+            [
+              "3.1",
+              "the support-concentration assertion above"
+            ],
+            [
+              "3.2",
+              "the group-factorization assertion above"
+            ]
+          ]
+        },
+        {
+          "text": "\n## Scope\n\nThe support-concentration theorem implies every supported marginal-moment inequality on its narrow domain. It does not assert nonemptiness of the integer relation, arbitrary wide-corridor absorption, or exclusion of a rigid true-zero fiber. No bound on global height or corridor length is imposed by the local span gate.\n\n## Evidence and status boundary\n\n**Compute Support.** The proofs are analytic. Independent bounded checks and their exact limitations are recorded in the [REX1 audit](../../../coordination/rounds/cr03/2026-09-24-cr03-REX1-04-rev.md) and its [run record](../../../coordination/rounds/cr03/2026-09-24-cr03-REX1-04-files/run.md). These checks are supporting evidence, not a separately promoted empirical result, formal verification, or a substitute for the proofs.\n"
+        }
+      ],
+      "tag_prefix": "GC-R12"
+    },
+    {
+      "path": "docs/research/integer-admissibility/direct-exclusion/geometric-complexity/results/GC-supported-moment-results.md",
+      "title": "GC-R13 — common supported means and exact three-height moments",
+      "status": "Proved analytic results after independent REX1 mathematical review; placement under the maintainer-authorized CR03 integration. No worldwide novelty certification.",
+      "preamble": "## Common Result Context\n\nUse [the unchanged CR03-R0 model](../../../descent-completion/relative-response/results/RR-saturated-carrier-model.md). The allowed sets below are derived from ONE source and its anchored integer tuple. This result concerns a fractional marginal lift, not full legal-profile realization. Standard finite convex separation and moment linear algebra are credited; the verified delta is their common source/histogram application.",
+      "parts": [
+        {
+          "source": "M",
+          "start": "## Common context and prior comparison",
+          "stop": "## M1 — common source/histogram support lift and its exact dual",
+          "replace": [
+            [
+              "## Common context and prior comparison",
+              "### Definitions and imports"
+            ],
+            [
+              "Strictness relative to the full CR-03 integer seed remains a separate question.",
+              "Full-model strictness is established separately in RR-R44; the illustration below is not its witness."
+            ]
+          ]
+        },
+        {
+          "text": "## GC-R13 — supported-mean dual and two-sided moment criterion\n\n**Bound Result. Status: Proved.**"
+        },
+        {
+          "source": "M",
+          "start": "## M1 — common source/histogram support lift and its exact dual",
+          "stop": "## M3 — absorption on unit-drop saturated corridors",
+          "shift": 1
+        },
+        {
+          "source": "T3",
+          "start": "## T3 — exact feasibility of the three-level mean/count lift",
+          "stop": "## Matched full-seed strictness and the correct side of the bound",
+          "shift": 1
+        },
+        {
+          "text": "\n## Scope and matched comparisons\n\n[GC-R12](GC-corridor-results.md) implies the entire marginal lift on narrow corridors; that is the single consolidated support-absorption theorem. [RR-R44](../../../descent-completion/relative-response/results/RR-source-moment-results.md) supplies complementary lower- and upper-moment all-source separations on different wide carriers. [RR-R45](../../../descent-completion/relative-response/results/RR-two-corridor-results.md) supplies a different wide-carrier survivor of the full lift. None gives growing-rise zero coverage.\n\n## Evidence and status boundary\n\n**Compute Support.** The proofs are analytic. Independent bounded checks and their exact limitations are recorded in the [REX1 audit](../../../coordination/rounds/cr03/2026-09-24-cr03-REX1-04-rev.md) and its [run record](../../../coordination/rounds/cr03/2026-09-24-cr03-REX1-04-files/run.md). These checks are supporting evidence, not a separately promoted empirical result, formal verification, or a substitute for the proofs.\n"
+        }
+      ],
+      "tag_prefix": "GC-R13"
+    },
+    {
+      "path": "docs/research/integer-admissibility/direct-exclusion/preimage-cover/results/DX-corridor-allocation-results.md",
+      "title": "DX-R26 — common arithmetic boundary allocation",
+      "status": "Proved analytic results after independent REX1 mathematical review; placement under the maintainer-authorized CR03 integration. No worldwide novelty certification.",
+      "preamble": "## Common Result Context\n\nUse [CR03-R0](../../../descent-completion/relative-response/results/RR-saturated-carrier-model.md) and [GC-R12](../../geometric-complexity/results/GC-corridor-results.md). The statements below are exact conditional GEOMETRIC projections or necessary capacity screens, not a converse for the given Green source or an integer itinerary.",
+      "parts": [
+        {
+          "source": "CA",
+          "start": "## Common context",
+          "stop": "## A. Narrow-corridor absorption of support conditioning",
+          "replace": [
+            [
+              "## Common context",
+              "### Corridor notation"
+            ]
+          ],
+          "aliases": {
+            "CA.": "DX-R26.Ctx."
+          }
+        },
+        {
+          "text": "## DX-R26 — simultaneous boundary allocation and residual capacity\n\n**Bound Result. Status: Proved.** Ordinary interval Hall is an imported combinatorial primitive; the application retains the same state-dependent boundary choices and shared supplies."
+        },
+        {
+          "source": "CA",
+          "start": "## C. Exact simultaneous boundary-allocation criterion at arbitrary height span",
+          "stop": "## Scope and next mathematical discriminator",
+          "shift": 1,
+          "replace": [
+            [
+              "On narrow corridors A proves",
+              "On narrow corridors GC-R12 proves"
+            ]
+          ]
+        },
+        {
+          "text": "\n## Scope\n\nA conditioned legal profile may exist at the wrong root and with the wrong source means. Excluding every discrete boundary choice at one tuple excludes that tuple; root rejection needs all common tuples, and covered-class rejection needs every relevant root. These quantifiers are not supplied by interval allocation alone.\n\n## Evidence and status boundary\n\n**Compute Support.** The proofs are analytic. Independent bounded checks and their exact limitations are recorded in the [REX1 audit](../../../coordination/rounds/cr03/2026-09-24-cr03-REX1-04-rev.md) and its [run record](../../../coordination/rounds/cr03/2026-09-24-cr03-REX1-04-files/run.md). These checks are supporting evidence, not a separately promoted empirical result, formal verification, or a substitute for the proofs.\n"
+        }
+      ],
+      "tag_prefix": "DX-R26"
+    },
+    {
+      "path": "docs/research/integer-admissibility/descent-completion/relative-response/results/RR-saturated-survivor-results.md",
+      "title": "RR-R43 — same-rise survivors and logarithmic local-band limits",
+      "status": "Proved analytic results after independent REX1 mathematical review; placement under the maintainer-authorized CR03 integration. No worldwide novelty certification.",
+      "preamble": "## Comparison and status\n\nThe comparator is [the unchanged CR03-R0](RR-saturated-carrier-model.md). **Bound Result. Status: Proved.** CFOX1 supplies the same-rise construction, its matched additional-backward-step rejection and the explicitly uniform logarithmic local-band extension. All constructed families have fixed H=1,R=2,g=1; old omitted global factor tests exclude their zero occupancy eventually. This is not a growing-rise or unrestricted adaptive-method lower bound.",
+      "parts": [
+        {
+          "text": "## RR-R43 — same-rise survivors and logarithmic local-band limits\n\n**Status: Proved.** The domains and comparison restrictions below are part of the conclusion."
+        },
+        {
+          "source": "CF1",
+          "start": "## Common context",
+          "stop": "## 2. Exact finite replay and scope"
+        },
+        {
+          "source": "CF1",
+          "start": "## 3. One extra backward step rejects the WHOLE record/root fiber",
+          "stop": "**Exact remaining debt:**"
+        },
+        {
+          "text": "\n## Evidence and open boundary\n\n**Compute Support.** The delivered full integer-seed fixture at (n,u)=(301994,190537), x=355125545839, was independently reconstructed in the [REX1 audit](../../../coordination/rounds/cr03/2026-09-24-cr03-REX1-04-rev.md). Its sufficient asymptotic gate fails, while the prescribed exact progression point fits directly; these are different claims. The logarithmic-band theorem is proved analytically, not extrapolated from this fixture. No empirical theorem is promoted.\n\nThe original rise count stays two. Neither arbitrary interior policies nor growing-rise carriers passing the omitted factor gates are covered. The CRT-only precision ceiling limits a particular sufficient fitting argument, not the existence of progression points in shorter intervals.\n"
+        }
+      ],
+      "tag_prefix": "RR-R43"
+    },
+    {
+      "path": "docs/research/integer-admissibility/descent-completion/relative-response/results/RR-source-moment-results.md",
+      "title": "RR-R44 — complementary whole-fiber source-moment separation",
+      "status": "Proved analytic results after independent REX1 mathematical review; placement under the maintainer-authorized CR03 integration. No worldwide novelty certification.",
+      "preamble": "## Result and attribution\n\n**Bound Result. Status: Proved.** Against [the same frozen CR03-R0](RR-saturated-carrier-model.md), the common supported-mean/histogram law of [GC-R13](../../../direct-exclusion/geometric-complexity/results/GC-supported-moment-results.md) rejects every source at selected old-feasible record/root pairs. Two independently developed constructions are retained as ONE collective mechanism: TIGR1's height-two upper-moment/exhausted-level family and RABT1's height-three lower-moment singleton-fiber family. CFOX1's earlier three-source cancellation is credited as the constructive precedent. No second arithmetic generation is required by either separator.",
+      "parts": [
+        {
+          "text": "## RR-R44 — complementary whole-fiber source-moment separation\n\n**Status: Proved.** The domains and comparison restrictions below are part of the conclusion."
+        },
+        {
+          "source": "CS",
+          "start": "## Common context and exact comparison",
+          "stop": "## Evidence and source map",
+          "replace": [
+            [
+              "No new canonical theorem number is assigned here. Labels CS1–CS3 are lane-local candidate identifiers.",
+              "The CS tags below are exported into the RR-R44 namespace. The two certificate coordinates are not independent obstruction counts."
+            ]
+          ]
+        },
+        {
+          "text": "\n## Complementary height-three lower-moment construction\n\nThe local parameters, record, root class and mixture parameter are RESET for this second construction. None is transferred from the height-two family. The following WM construction is RABT1's complete source/tuple feasibility proof; the subsequent WF proof upgrades it to an entire singleton fractional fiber."
+        },
+        {
+          "source": "WM",
+          "start": "### 2.1 Row, record and three genuine legal profiles",
+          "stop": "### 2.6 Exact strength and inherited rejection boundaries"
+        },
+        {
+          "source": "WF",
+          "start": "## Common context",
+          "stop": "## Coverage and review boundary",
+          "replace": [
+            [
+              "## Common context",
+              "### Whole-fiber strengthening: retained context"
+            ],
+            [
+              "from the owning primary",
+              "from the preceding construction"
+            ]
+          ],
+          "shift": 1
+        },
+        {
+          "text": "\n## Consolidated scope\n\nThe first family has H=2,R=4 and a seven-profile carrier; the second has H=3,R=7 and an entire seed fiber consisting of one fractional source. Both are all-SOURCE rejections at selected theta,x, not all-root or all-record coverage. Both pass the applicable DX-R25 terminal class requirement; neither is that old table renamed. Fixed H/R families are nevertheless eventually zero-free by older omitted DX-R1/DX-R18.7 whole-word factor bounds. Complementary lower/upper moment successes therefore establish nonredundancy of the common lift, not a new global cycle-length bound.\n\n## Evidence and status boundary\n\n**Compute Support.** The proofs are analytic. Independent bounded checks and their exact limitations are recorded in the [REX1 audit](../../../coordination/rounds/cr03/2026-09-24-cr03-REX1-04-rev.md) and its [run record](../../../coordination/rounds/cr03/2026-09-24-cr03-REX1-04-files/run.md). These checks are supporting evidence, not a separately promoted empirical result, formal verification, or a substitute for the proofs.\n"
+        }
+      ],
+      "tag_prefix": "RR-R44"
+    },
+    {
+      "path": "docs/research/integer-admissibility/descent-completion/relative-response/results/RR-two-corridor-results.md",
+      "title": "RR-R45 — two wide corridors with a common supported survivor",
+      "status": "Proved analytic results after independent REX1 mathematical review; placement under the maintainer-authorized CR03 integration. No worldwide novelty certification.",
+      "preamble": "## Result and comparison\n\n**Bound Result. Status: Proved.** Against [CR03-R0](RR-saturated-carrier-model.md) and the supported marginal law [GC-R13](../../../direct-exclusion/geometric-complexity/results/GC-supported-moment-results.md), CFOX1's four-source rectangle supplies two simultaneous integer coordinates and a single jointly allowed legal support distribution. Both principal corridors have macroscopic length and the full carrier has quadratic geometric size. H=3,R=5 remain fixed, so omitted old global factor gates still exclude these families as zeros eventually. The small finite fixture is evidence for this analytic theorem, not a separately promoted computational exclusion.",
+      "parts": [
+        {
+          "text": "## RR-R45 — two wide corridors with a common supported survivor\n\n**Status: Proved.** The domains and comparison restrictions below are part of the conclusion."
+        },
+        {
+          "source": "CF2",
+          "start": "## Common context",
+          "stop": "## 5. Fully reproducible finite witness and its first failure",
+          "replace": [
+            [
+              "The intervals depend on FIXED d.",
+              "Choose these intervals with compact closures disjoint from all discontinuities, including zero, while retaining the displayed strict difference margins. The intervals depend on FIXED d."
+            ],
+            [
+              "Choose s in [u/2,9u/16] with pattern0110.",
+              "Choose s in [u/2,9u/16] with pattern0110, using a smaller open rotation-phase interval whose closure is inside that pattern interval."
+            ]
+          ]
+        },
+        {
+          "text": "\n## Finite comparison and further boundary\n\n**Compute Support.** The fixed fixture (n,u)=(24727,15601), s=7802, d=487, blocks (354,6781,10771,12324), x=57888895 and interior state Y=212697263 was independently verified in the [REX1 audit](../../../coordination/rounds/cr03/2026-09-24-cr03-REX1-04-rev.md). This includes a common supported legal distribution, the moment budget, all original anchor/neighbor clauses and the delivered next-step defect. Every seed source at this fixed root has h7=3, x7=494543029; one extra forward valuation gives h8=-1. That fixed-fiber rejection is not a universal defect of the asymptotic family, whose finite arcs can be prepared differently.\n\nThe asymptotic proof chooses fixed block width and fixed local arithmetic first, then a sufficiently far upper approximant. The optional fixed-extra-generation extension retains that order. No logarithmic rate from RR-R43 or growing-R construction is transferred here. The general weighted inverse-matrix fitting criterion from the source return remains an elementary construction interface, not an additional result label.\n"
+        }
+      ],
+      "tag_prefix": "RR-R45"
+    },
+    {
+      "path": "docs/research/integer-admissibility/descent-completion/relative-response/results/RR-parent-spacer-results.md",
+      "title": "RR-R46 — ternary-spacer noncheap phase-minimal controls",
+      "status": "Proved analytic results after independent REX1 mathematical review; placement under the maintainer-authorized CR03 integration. No worldwide novelty certification.",
+      "preamble": "## Result and attribution\n\n**Bound Result. Status: Proved.** EXPR1's ternary-spacer principal downset has an all-descendants phase-injectivity certificate and scalable early-shift, unit-cell-gcd, exposed rational controls. This is a precisely stated premise-package limit. Existing RR-R23–R25 and TRA-S98–S104 remain the owners of general prefix, gauge and old minimum-family facts. The finite DC Entry 9 controls additionally pass their registered factor-injectivity screens; that property is NOT transferred to this family.",
+      "parts": [
+        {
+          "text": "## RR-R46 — ternary-spacer noncheap phase-minimal controls\n\n**Status: Proved.** The domains and comparison restrictions below are part of the conclusion."
+        },
+        {
+          "source": "E",
+          "start": "## Common context and imported foundations",
+          "stop": null
+        },
+        {
+          "text": "\n## Evidence and status boundary\n\n**Compute Support.** The proofs are analytic. Independent bounded checks and their exact limitations are recorded in the [REX1 audit](../../../coordination/rounds/cr03/2026-09-24-cr03-REX1-04-rev.md) and its [run record](../../../coordination/rounds/cr03/2026-09-24-cr03-REX1-04-files/run.md). These checks are supporting evidence, not a separately promoted empirical result, formal verification, or a substitute for the proofs.\n"
+        }
+      ],
+      "tag_prefix": "RR-R46"
+    }
+  ],
+  "proposed_codes": [
+    "GC-R12",
+    "GC-R13",
+    "DX-R26",
+    "RR-R43",
+    "RR-R44",
+    "RR-R45",
+    "RR-R46"
+  ],
+  "namespace_dirs": [
+    "docs/research/integer-admissibility/direct-exclusion/geometric-complexity/results",
+    "docs/research/integer-admissibility/direct-exclusion/preimage-cover/results",
+    "docs/research/integer-admissibility/descent-completion/relative-response/results"
+  ],
+  "prerequisite_plan": {
+    "path": "docs/research/integer-admissibility/coordination/rounds/cr02/2026-09-24-cr02-REX1-03-files/metadata-plan.json",
+    "blob": "734892fd53d4066d08e2aef752f3bb117cbc653e"
+  },
+  "appends": [
+    {
+      "path": "docs/research/theory-result-index.md",
+      "text": "\n\n## Saturated common-source geometry, moments and controls\n\nAll entries retain their exact domains and proof boundaries. [CR03-R0](integer-admissibility/descent-completion/relative-response/results/RR-saturated-carrier-model.md) defines the unchanged partial comparator; its omitted global tests are material. The [REX1 final verification](integer-admissibility/coordination/rounds/cr03/2026-09-24-cr03-REX1-04-rev.md) records independent proof review and bounded evidence.\n\n- **GC-R12 — Proved.** Narrow hidden corridors force one jointly conditioned legal support; adjacent-level groups have exact bounded-sum factorization and projections. Rigidity is witness-dependent and gives realization, not exclusion. [Source](integer-admissibility/direct-exclusion/geometric-complexity/results/GC-corridor-results.md).\n- **GC-R13 — Proved.** One supported allocation retains every source mean and the exact histogram. Its height-cost dual is exact for the marginal lift; on three distinct levels, fixed first moment plus the two-sided second-moment interval is necessary and sufficient for that fractional lift, not a legal orbit. [Source](integer-admissibility/direct-exclusion/geometric-complexity/results/GC-supported-moment-results.md).\n- **DX-R26 — Proved.** Discrete arithmetic boundary choices followed by interval-capacity inequalities exactly characterize conditioned geometric nonemptiness; residual parity/subset screens count each position once. Source-mean membership and full-root coverage remain separate. [Source](integer-admissibility/direct-exclusion/preimage-cover/results/DX-corridor-allocation-results.md).\n- **RR-R43 — Proved.** Same-rise height-one R=2 full common witnesses, a matched next-backward-step empty fiber, and survival of a specified local-band augmentation uniformly for radius at most floor(log2(u)/100) on sufficiently far upper approximants. Not growing-rise or arbitrary-policy survival. [Source](integer-admissibility/descent-completion/relative-response/results/RR-saturated-survivor-results.md).\n- **RR-R44 — Proved.** Complementary fixed-R height-two and height-three families are old-model feasible at selected identical record/root pairs and rejected for ALL sources by a shared supported-mean/histogram law. The first uses an upper moment; the second has a singleton fractional fiber and positive lower-moment excess. No new whole-row exclusion. [Source](integer-admissibility/descent-completion/relative-response/results/RR-source-moment-results.md).\n- **RR-R45 — Proved.** A four-source two-wide-corridor rectangle admits common integer root and interior state and survives the entire original-generation supported marginal lift. The corridors are macroscopic and the full geometric carrier is quadratic; H=3,R=5 remain fixed and old omitted factor tests exclude zero occupancy eventually. [Source](integer-admissibility/descent-completion/relative-response/results/RR-two-corridor-results.md).\n- **RR-R46 — Proved.** A ternary spacer and complete small terminal alphabet certify phase-injective principal downsets with scalable noncheap, early-shift, unit-gcd exposed controls. Rational nonzero-phase premise-package limit, not a zero-parent or MCC counterexample; older finite factor-injectivity properties are not asserted. [Source](integer-admissibility/descent-completion/relative-response/results/RR-parent-spacer-results.md).\n"
+    },
+    {
+      "path": "docs/research/integer-admissibility/direct-exclusion/geometric-complexity/work/GC-work-02.md",
+      "text": "\n\n## Entry 3 — Saturated support, exchange geometry and moments (2026-09-24)\n\nMaintainer-requested CR03 integration following [REX1 final independent verification](../../../coordination/rounds/cr03/2026-09-24-cr03-REX1-04-rev.md). [GC-R12](../results/GC-corridor-results.md) consolidates RABT1 support concentration/factorization and TIGR1's implied narrow absorption. [GC-R13](../results/GC-supported-moment-results.md) records the common supported-mean dual and exact three-level two-sided moment criterion. Ordinary allocation, marginal lift, legal-source support and integer realization remain distinct. The open theory interface is compulsory supported-inventory incompatibility on harder covered classes, not additional narrow Hall consequences. No strategy, packet, navigation or empirical-result promotion is performed. Original round proofs/evidence are preserved; this entry records theory integration, not a new computation.\n"
+    },
+    {
+      "path": "docs/research/integer-admissibility/direct-exclusion/preimage-cover/work/DX-work-01.md",
+      "text": "\n\n## Entry 22 — Arithmetic-conditioned corridor allocation (2026-09-24)\n\nMaintainer-requested CR03 integration following [REX1 final independent verification](../../../coordination/rounds/cr03/2026-09-24-cr03-REX1-04-rev.md). [DX-R26](../results/DX-corridor-allocation-results.md) preserves RABT1's discrete first/last boundary selection, exact interval allocation and residual capacity/parity screens. They use shared supplies and count singleton corridors once. Their conclusion is conditioned geometric feasibility/rejection; same-source moment restrictions and matched full-root separations have their single GC/RR homes. No strategy, packet, navigation or empirical-result promotion is performed. Original round proofs/evidence are preserved; this entry records theory integration, not a new computation.\n"
+    },
+    {
+      "path": "docs/research/integer-admissibility/descent-completion/relative-response/work/relative-response-work.md",
+      "text": "\n\n## Entry 8 — Saturated witnesses, moment separation and parent controls (2026-09-24)\n\nMaintainer-requested CR03 integration following [REX1 final independent verification](../../../coordination/rounds/cr03/2026-09-24-cr03-REX1-04-rev.md). The unnumbered [CR03-R0 model](../results/RR-saturated-carrier-model.md) preserves the exact frozen comparator. [RR-R43](../results/RR-saturated-survivor-results.md) records CFOX1's same-rise and logarithmic local-band limits; [RR-R44](../results/RR-source-moment-results.md) groups TIGR1/RABT1's complementary whole-fiber source-moment separations; [RR-R45](../results/RR-two-corridor-results.md) records CFOX1's two-wide-corridor supported survivor; [RR-R46](../results/RR-parent-spacer-results.md) records EXPR1's ternary-spacer noncheap unit-gcd controls. These are scoped analytic advances, not new cycle-length bounds or neutral-child existence. The retained open interfaces are growing-rise/global-gate compatibility, unavoidable source-inventory deficits, and the integer-parent coupling missing from the rational controls. No strategy, packet, navigation or empirical-result promotion is performed. Original round proofs/evidence are preserved; this entry records theory integration, not a new computation.\n"
+    }
+  ]
+}

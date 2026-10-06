@@ -1,0 +1,596 @@
+{
+  "fr01_cutoff": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+  "global_intake": "753ee60d2a98a8cae6068dccf70be17ae085d81a",
+  "purpose": "Dedicated FR01 integration provenance. Source identity is not proof acceptance. Historical operating/board snapshots are not current instructions.",
+  "frozen_direction_sha256": "058328ab499e94eed9937b671447fd9f994e277f70cd10e63ac78961e12e8eb7",
+  "sources": [
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-FPLAN1-01-files/prior-map.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "640082575240166c10943faa0c63a11ec10cbb89",
+      "sha256": "b99cfd5093f3f83a5a320061bce4dbb6aef0defe247c35a9936505779fbcfa36"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-FPLAN1-01-files/source-baseline.json",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "8fe537d3c9fe60ad1159a3da6c2fd2b97b34e474",
+      "sha256": "5306e62f94aa8178507eff89091752832aa1e317f06b605eba54e2b3279268db"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-FPLAN1-01-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "441550243d57de6ac21073d28ffc334a9821384c",
+      "sha256": "c33ad699511e4f1eda11f8bc5ab5ca5649cb88014d81933f233b5550d8c82c5a"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-FPLAN1-02-files/cr10-intake.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "17ab0119e2844a30a097a9da0e379d3cb66b4a03",
+      "sha256": "ae096374328b15451b2f5848089d0cbf1559ef1b06eca2df44fd459b29c90244"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-FPLAN1-02-files/intake-baseline.json",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "c9512601be4d770338a817bbfd499615175d4345",
+      "sha256": "f98991df6cb16d5ec29ccdaeeda00ff6fb2b1da1eba6a98297afa6c8823666e6"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-FPLAN1-02-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "a0ce2c576c0054b83ef618b9edd6666c89257013",
+      "sha256": "a8c7d8df0ff4c8c13359e9140a8264aeb83029b5913788ec921898a7d2397263"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-FVAL1-01-rev.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "ac56193445173640f572fdd78e58e4f8169b4c81",
+      "sha256": "f7e169571cf12aaf5c0bbea4cdab982cc45ab0661a6052d728af3cbf2cbf2c00"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-GECKO-01-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "990245e0713a8573c1abe324e3131833a7d6b20f",
+      "sha256": "496ad2799d9d29e18a6199b2460c4447e3fed154e2978661852ce166e33b7098"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-GECKO-02-rev.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "faffc6b814cbb7bef508e2163c95d9355a10bde4",
+      "sha256": "1888facdd8a53f95bbd199e234865eb9100f3cb53737fea49e465aa5a87d682c"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-GECKO-03-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "68831812a249db7599c259f1759aec08462c0d87",
+      "sha256": "9a18330eb63b4e3cbea5b11f36eaff13c78ecde0e18f3c2643869883f2c0d2c0"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-GECKO-04-rev.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "0a53b79f20b069bcf87a1c01473a26942da35951",
+      "sha256": "2efae825e94e44be1447f4bb9213d92b40ae4fee54460e5a4e7ab4e6b333f414"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-GECKO-05-files/code/replay_moose_t1_t2.py",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "af9ae68fb762635bad255a5fc55fb73a14b6d8e1",
+      "sha256": "006fa75d2ca2f9f73f2fbfb341084659a9fd1367f22d2d7018f15dcf23378955"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-GECKO-05-files/results/replay.txt",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "7bcd475bbba26002dbb64d2700d1411f6f72a91b",
+      "sha256": "a3adcc14fa6deb3c9a28e84c190915746ac8ec5f2e5ca90915fe5137a5779b02"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-GECKO-05-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "3ab42a5f9452270fd8fd44d95980077acebbedcc",
+      "sha256": "ab1497dc146c801d22c2f5071304ad7afb2ec4c67d375d89de848e0465e21fc8"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-KOALA-01-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "b190d6f1f194d49bf6aa29ccc8775fc5beb111ca",
+      "sha256": "0b20697c58e5e18252342fddee9c710caf678c9289e260ed90999033b3e0c327"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-KOALA-02-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "fa2d34d7bf52cb747999cf3b4589815fcdb430a9",
+      "sha256": "b662b58ca7d11cd3be065f9f7e904aef93ea751dba63ab4555e189f18f8daa51"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-KOALA-03-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "67b3c51ec4771f8d1f63d16b5b6007b5cb3014c2",
+      "sha256": "23f8a36e4892efe8941348f72bbf8254f3796aa56126fce10fa9030d5bf6dcb0"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-KOALA-04-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "09d04a887df0b015042695490f8588d2470193e9",
+      "sha256": "40b7378de0d640c6af14e3e4329f9505c74918593b5c09b58ae86b1dbcdf429f"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-KOALA-05-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "68018af4636326286ed0bcb1d98650467b944375",
+      "sha256": "c23907e19147bb0e35d9beeee2e9e0acbbc08bedcd878906a0e9d6086d34d786"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-LEMUR-01-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "ca1c5e2d83888c890d8bb113e3faadff353edd1e",
+      "sha256": "ce0f9de1d5575ad3f8ae6d0bb2e7dc84dcd71f4801e4e508febe313ca83989fe"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-LEMUR-02-rev.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "368b6bb09bf34900048dfc3ab6d653cfbaa251d4",
+      "sha256": "66558dbc1406af2a8d1204d306105b80d60c2790ee90165a0a0f4015cd77f9fc"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-LEMUR-03-rev.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "bd830a9603b93d6812030c25e48f55c87a8fef84",
+      "sha256": "ede2b13640c8609c79dfc3498065395b0cfdf403e8b33afeda3c8e8607201ad7"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-MOOSE-01-files/code/moose_tail_lift.py",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "093ec71b96038a3c2a3a116de8e0a35dad50f960",
+      "sha256": "d84826690aea4ac0922a517c9f64d44b3189a1d57a512e0c3d6154f5ac878dfb"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-MOOSE-01-files/code/moose_two_edge.py",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "5a302196eaa1751bba3ac8dfbe6dd164a2512761",
+      "sha256": "ed3fa821b0be2fbbf3991d8903b86e45415ab4c5c8a26d22c46c1e3042f37b8a"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-MOOSE-01-files/results/moose-t1.json",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "ce2deddea424bb957786da56d7c06a47050c377c",
+      "sha256": "ada8eb44843ef5d05199177fea558e92b5b3dd339b25217c7d8135d671ea853d"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-MOOSE-01-files/results/moose-t2.json",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "f35d7b6f0e8628b5f8851636c7d13995f8c6a3c4",
+      "sha256": "638094fff0ca521ff84a93b319b45f1167c5faee1b396ca4b09fd3e0e470f3ea"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-MOOSE-01-files/run-t2.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "26177c856b8ea35005fefb1d504a2d06a5c46903",
+      "sha256": "515caec5f5f440ccb457bb6d75e32e8957db094bb227665c9af6d3beb2dff18d"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-MOOSE-01-files/run.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "c318f879b983c2c98af4a0ff78f8327aecc65c97",
+      "sha256": "fb1c3c88eaf7e0ea229fb409aa4ca9af2443eb275bfb882e21014d73ac0a76cb"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-MOOSE-01-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "1179ee9e9e395b9f764db84846ac7be27d07a8c2",
+      "sha256": "7d42023b681456edb0dc3eec036aae441fa28db82ee06faf9ac11075b6f9c3e6"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-OKAPI-01-files/code/check_frontier.py",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "b59cb52936c707386cca375c3f18f3f858a1723c",
+      "sha256": "66ef76261986d6abb70276c4e43508b0463e031bb638002c62c0e0385fae3b60"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-OKAPI-01-files/code/check_low4_meander.py",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "4b1607f901df03ef822ce3b3ef6b5dd288fb9d15",
+      "sha256": "5ddd7226d8b17c312afe8b06e970b1491d63c763949c91c52593202332f0a0a3"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-OKAPI-01-files/code/check_motzkin.py",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "bd62bafb3fe3412207f427e79c3a2f55f5f75ac4",
+      "sha256": "d584ee15a268f093efb49ccac920f824dd7bdcf3e0b6a42109e98d1a21c885e5"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-OKAPI-01-files/code/check_phase_eligibility.py",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "9e775ebdacd2c23d97b6f03330a8754289ca2c4b",
+      "sha256": "93142719417ba6312bc4c49c8e3ec972ab876efec4050a5a19d790450ae1d17c"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-OKAPI-01-files/run.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "09f242f9905bf403fb2dc5c2042e5c1d65844cd8",
+      "sha256": "4d9f4b2df8a7bbc00d1cfe233acea8fee8c1186346403996a35645fe87cf78fa"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-OKAPI-01-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "be2db46aecb26ce109c5059da34f05d0d40ced50",
+      "sha256": "b0d5adec55ece83daff21ad68453b6098533c4168b31318c8ecb474839cc6c33"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-PANDA-01-files/code/p3_exact_product_static_control.py",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "5bcd21eb521f19a1fe0aede45148d244baf512d3",
+      "sha256": "6b49ef01456f071dd388a36ac13bdd3991e7bb4dbd291f9899dcc117d5c00808"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-PANDA-01-files/evidence/p3-witness.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "de6b2d2659cc2f50afeaacdf999ea1c874b7508a",
+      "sha256": "1a54727ef9ddada09827c0661cab5ea1936b69adfcd7cecdc2c853d17322509c"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-PANDA-01-files/run.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "bca8f63a829fa0ebb6fea522d4c17ed4239816d2",
+      "sha256": "b2d4b0f3ee39a4f0ec43d5eb5b7d1e78e5963a2a4398f386660eea651c3f1040"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-PANDA-01-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "805c0a29ee2dedc0c50707e030f7f39cadd965f6",
+      "sha256": "cdced777e8be71cb4cc5ce96ff4b339e9b024d83f27728daef580aa1819ab56a"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-QUAIL-01-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "0be3eb8e31e0d683cf4151f29aee0059879e5fbe",
+      "sha256": "7517df5498453b1d4ff3ab5df46ddbbd31bc07b188a36b952d01ebcc1ca4b66d"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-QUAIL-02-rev.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "f6a6080c725928f20240be549dad276f2166ebe9",
+      "sha256": "8da029b95ed7a1c34d0dcb66c4dda50b40da057a5c9a6b37e7e71cc8fd7f3892"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-QUAIL-03-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "1cbb24824f58fcae86ef1abf8c2351bdb55662ad",
+      "sha256": "f6984154ecfcaf3c1ebd8dfbdcb84b770af3d1dbf517e845202b7a0b9e51a13e"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-SLOTH-01-files/run.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "4d9b012c7dd1aa480b8625f2be9bc616561c15b2",
+      "sha256": "251f11db398ceed0b4f5e6f5a25e23ade21c81072c207550d4b31f0248e6a8ac"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-SLOTH-01-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "6fc0c53df0eaaa59b3acd1b99ed8eb900654c3fd",
+      "sha256": "d7215c1693276ec91666a4c9b5eb9f1ae99a402b90d5ae2f7f6226d72992a263"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-TAPIR-01-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "5d75663cc09b02bae27d5d2d43cf080774ae9683",
+      "sha256": "95b0e49e10e40ea58d71fb3546590c73479c5dbebd1ef06ebc3b827797140cda"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-02-fr01-ZEBRA-01-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "982bb8335c830f337404c77931eedb1754f6b19a",
+      "sha256": "1eaaaf6d705cd08f00fd929514dfe3933378a7ac4a92233d7e1a475f5840f6ea"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-FPLAN1-03-files/source-baseline.json",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "e92fe445dec5d5731a074e240b42a57987e3e459",
+      "sha256": "52228009df905bbb74fc049f5fd0fb855725943933ad237e89c342f0cd9f9432"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-FPLAN1-03-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "bbe69ed0f0f21abf69bc53b56e26d3d5479aaed8",
+      "sha256": "0dc83399a65252127f7da0619806691f777f1e11c1d3e4f4472f3f020b99a109"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-FPLAN1-04-files/prior-map.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "f6bb6c61e2362850206e115857c1077475bc7076",
+      "sha256": "1cb2c1cdebb9eea1d35da8e0f7d58a739e4ca85a638741e40c26d88ebdbf5704"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-FPLAN1-04-files/source-baseline.json",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "ab75291055cdfd9f6cfa0dc68ac5c6a3fad91499",
+      "sha256": "2ffcccf8240609f18d0302bad1007aafddf682154408545a3e6e8787b7284d81"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-FPLAN1-04-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "4372947624b0dbb735d1e8cd520d0d356ed36cf5",
+      "sha256": "5bc9934f101f919ab34a271b93d978c74c1506db737e3a9d11d0e8496f1dc317"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-FVAL1-02-rev.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "9fa3022b7b254ae5fcb8bf8698e7d30a61be41fa",
+      "sha256": "4784080728f293f930bd79ffc804a0de0e190bb239274935cbe522e566f1c315"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-FVAL1-03-rev.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "092d8b4d5ac933d015491848637e9b2b0902b090",
+      "sha256": "2ba434c45b9291ae1b7c91c7617b24cb0f199e9560d407f402132844bb7a6794"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-GECKO-06-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "628ea988897c3e8b0f2239f043f8841904686ce2",
+      "sha256": "74bb953e879e33e226aab76a856ddd6c0c2fb75f76140298a5b162f7781b84e7"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-GECKO-07-files/run.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "914cc8cddd07605cd807c0a9ff05653e63507e6f",
+      "sha256": "83058317fbe062d7090cc547ffc0e9e52ab7b49a8fe1497ed95c868ae90e4c77"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-GECKO-07-rev.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "5368525a6ac5f27f9c465f7434c89eab3b38c68d",
+      "sha256": "1eaef2bc930dfc34429d275c055b412282b3735d679571d811087dc3500ae978"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-GECKO-08-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "01834ed0a3afd596e3b7f0a690c26e43d7cb9740",
+      "sha256": "c182cc356cea3bd4125f2fc2bfadb9e497f6b8f7d0b8468784134aa0c26d3a5f"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-KOALA-06-files/run.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "af8a79a5cc7490c31dad1d7e81e455df1fdf23fb",
+      "sha256": "195d9765bb6df5d5b53552833db8171f5b3bacf0f6c0d753b25606c43b9edcbe"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-KOALA-06-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "bff6bcfc9f587ad56582bc38bb01ec8a47447164",
+      "sha256": "36188d9a6a62dff8cf9f205883ed8b87c8d3f572fbd531ff1d52cdc2cda4756f"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-LEMUR-04-rev.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "593541fe8639408cd3bf0510bc7a6463a7727fd0",
+      "sha256": "11a00efa4ef1527d8cf34c32445cdc5b1662e0742d9b6f1bc23f2c17698f9bfd"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-LEMUR-05-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "c44ebe26bcf9570300bdb67ec17c2f57fc18a328",
+      "sha256": "407be3498e20c200ade052b90e84ff7020a4ac53ee5691a242b14b045626f319"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-LEMUR-06-files/code/check_offsets.py",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "4be86c179b792765978d154ea96df359c15ac686",
+      "sha256": "f8d209554a99cc00484f4b03c5362e6a83e8aaa98de9e60d7d4173e853698c62"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-LEMUR-06-files/outcomes/offsets.txt",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "b6c2d9cb65e3924cc88e3a9dce20901323b3bfbc",
+      "sha256": "0a4eaafe7034188eeef96b19afbda2a43d43a840cc1662bbf9b9a2696e00b46c"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-LEMUR-06-files/run.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "c6690c0aec40eded56c234bd24bf5d2116e004a8",
+      "sha256": "a26fa625de0c66d8258e7cee62b0b12e2ba4dc73a21a53ba3261f695e0de0256"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-LEMUR-06-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "0b63557ac5ffdd0314970752aa1f6d47918cb089",
+      "sha256": "6d0b40c3a077e6053bd4742389187dc5e56fea4056a2007060f85254a1ff40c3"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-LEMUR-07-rev.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "dd9b349f37026e0d495d87faf13a4c5a40112c81",
+      "sha256": "fffcdbf08c66feb398146f790cfc1ca3bb8663925b75df54fe7b8d865b7c8eb3"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-LEMUR-08-int.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "b83fdc9b46ebe353342109912bf3fd44da228486",
+      "sha256": "d6f6d28bfab9e33253675384d7095454a958d96852011a669fce682c7505e98c"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-MOOSE-02-files/code/check_d2_reach.py",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "e09cc5ecd9e80410b7b8f62dab52e996bf81ef83",
+      "sha256": "9019df8980a79706b7fd5ff3750797c9a172d7d7e9da25fb4626f40973856bb2"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-MOOSE-02-files/code/moose_t3_tail_entry.py",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "ef0cff21737a4bea78518ba3b979fe21d16e31dd",
+      "sha256": "71dad2d04411a332d7706fca5d3b38b626a9363472fa50d3231b54f1a06650f1"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-MOOSE-02-files/code/review_okapi_p6.py",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "b4fa09e2d14267e69a8e93e9f1af6875b65e5f94",
+      "sha256": "a5386703c13d5f9da948c98d7dae276becca5ea563ecad387ba4f62db2473b94"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-MOOSE-02-files/results/moose-d2.json",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "62d241376979a649f534ab1d7a1a16f1b25e3adf",
+      "sha256": "4ab00fc020e9ff97dcfd4a37f853296d82d2002de896b43db62148a2474cd537"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-MOOSE-02-files/results/moose-p6-review.json",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "c09dddcefa4dc4d1964ccb4257569064b7bcc7cd",
+      "sha256": "ee34a5c151d32f3c6e24613f5bbdb8c8d7ef0d617be56134c72914cfdaccf768"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-MOOSE-02-files/results/moose-t3.json",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "529b2efbc4de218655c72bb46197dafdfb45d1d1",
+      "sha256": "eaa2ea4eba70e4801ca244116edeb605adb4d7d06184e5915f8b4d295c5b289d"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-MOOSE-02-files/run-d2.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "7f9f62fd1db83b8a11e914385f91a125a4685510",
+      "sha256": "221639faacdfe751aea0a376d77efde57c1b7e501b2b08b794922a3354d2ab35"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-MOOSE-02-files/run-p6-review.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "c68323dcaba6790bbeaf87375e163f84a89f56e9",
+      "sha256": "33492e3da60cbe4126c493c149c8bea17d5edb873e518b61d1c3048cc7ba3dc7"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-MOOSE-02-files/run-t3.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "a462e9b6df3cace3c17395906030954dc055a7d6",
+      "sha256": "b1e1784b736c06637ee88e299d0c2771d4735a2c99b888a2dd67df5d6ff1f54b"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-MOOSE-02-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "15a545cec0a899cd9a51fbd3efac7ca72ba2e981",
+      "sha256": "4323948b97bab0f38d3e2e275a1fb366f3aa89fd6893c11f452be3e546ab558b"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-MOOSE-03-rev.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "709cef3aa0effabbab3e5e11f29a1df19eb8b109",
+      "sha256": "ad6a7d7ef0cb296920de5a0ab607bd2d35c15f1b3c132a18cc88507a94fe4577"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-OKAPI-02-rev.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "b5a3fc031e7ab50e6034594a6a66ac054065dab6",
+      "sha256": "f902bd40fc86308801a1a1e2cbac7f3cc6cf9ece41992e5503ebe6af0120f228"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-PANDA-02-rev.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "fe0e06978ae0b2a1b4d1baeab61f44f90503cfc1",
+      "sha256": "c090f2cb4a11d7d54e992a00ca44ca29a8c0b24fc4fecb95867183714c6d997c"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-QUAIL-04-files/run.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "33f331ba6f2f2f11ac9f07cc2c12d84663d6157b",
+      "sha256": "10526bb2bd89b1c0015aa43c0bc461f21f9a7b3ae1f43749421524c072fa1b61"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-QUAIL-04-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "31add57b0557b8f3b665eada898af263f450d04f",
+      "sha256": "228254aa74b49592387df31f3038e8ca4ec9fbf8b097f5023b432044c72e3fae"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-QUAIL-05-files/run.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "8fe94377e7404673b7ecfb9fc32874e0a7e467b4",
+      "sha256": "87120414888fdce1b4d3a30997d42c77fed09a7e8f464bae63d87c8cf4ecb9d7"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-QUAIL-05-rev.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "2b3a4c51b05986d8150cf49e5129a52e476f3365",
+      "sha256": "b7d95c2696200a9856e069060db65518945f6f5ac665ec5dcb32e3b8eb643194"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-QUAIL-06-rev.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "d1761acbffc605083b4b4c558ee75db4e8548cfc",
+      "sha256": "1d3b9da61d792b57bf8e085b5c39ebcaf2644bb47c86d251332edc8b89fb814a"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-SLOTH-02-rev.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "a806a10b4fd9f5934a9144589f937fde114c88e8",
+      "sha256": "ed8a6cf87f29d73bb11a8a68d7ad39d010d528b236d9adcfd1c1e02daa2f3066"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-TAPIR-02-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "a3f8d6f07753538c8b80f35dc2f53fd227452003",
+      "sha256": "136958c88c36ba585dbe4a4eed5f7cb488ef57d5a4d4b26f4e4c954894b19443"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-TAPIR-03-rev.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "571a6bff41794beb0a74f27851f3eb127e6709eb",
+      "sha256": "01b201cf9142c22770e42b7cbaccbbe62bda55c8084d9b24ca5d400d6251c107"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-ZEBRA-02-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "85e880132fd8fa52bfaec3ec166bbda3113c0e82",
+      "sha256": "e3f01235e8617f01d4cb47d9055ba625676f0325e88669b5f86d0557996a5c4a"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/2026-10-03-fr01-ZEBRA-03-work.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "af6a73d915cabb7e73241846c2c9abef0901440d",
+      "sha256": "f53ec74e8274b3c29cbd2880172bb5a92238da85d830ef563903bbd2c5e1fd57"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/AGENTS.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "2158434626f9498cb3a5f2260dfb75954db41aee",
+      "sha256": "ba354359c4a207b3630a60ba18af32d6ed78e89f0e8860bc1f6aaf11e8fac46f"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/fr01-direct.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "74c14dab442005ff48febd5a1239368cdf96ec31",
+      "sha256": "058328ab499e94eed9937b671447fd9f994e277f70cd10e63ac78961e12e8eb7"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr01/fr01-role-status.md",
+      "commit": "98eba4ba8ebbd3df108e5257356684ff0cdfdb84",
+      "git_blob": "04ce8960149b0389f9247c135b253be79a89ffb4",
+      "sha256": "b6b7734b8233528fb0c2c1d895a3b2efe9b104fc00c85bf4d19477a282dec6c8"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-03-cr10-LOP8-13-int.md",
+      "commit": "753ee60d2a98a8cae6068dccf70be17ae085d81a",
+      "git_blob": "999ad0dec959689a20d36ebf92cd982cdb322224",
+      "sha256": "59e13b2ccd776d899e5f153197bbce4f535ee798a8c93fa79f37e25e360c8a88"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-03-cr10-JBR1-05-rev.md",
+      "commit": "753ee60d2a98a8cae6068dccf70be17ae085d81a",
+      "git_blob": "8c7140bedfe153ea8f2b164d2400a55843d62a8e",
+      "sha256": "af14b067e01dfd678b349c17770e505aa5859d57973bd2dc8a84564f331159da"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr10/2026-10-03-cr10-PNRV1-06-rev.md",
+      "commit": "753ee60d2a98a8cae6068dccf70be17ae085d81a",
+      "git_blob": "1f07ff32d319ef549e262916bcb5e7c4bff83d28",
+      "sha256": "e74323315bc5eb266e0c29707f0cd56b5dc9d412ce4bee5ae5797da8600becd4"
+    },
+    {
+      "path": "docs/research/integer-admissibility/shared-research/tractable-row-atlas/results/TRA-all-row-structure-results.md",
+      "commit": "753ee60d2a98a8cae6068dccf70be17ae085d81a",
+      "git_blob": "d08d6c0501acbdd5aec8fb136771edced1faca82",
+      "sha256": "c48276ccad869e614ef798393ebf566f51d981088d9c63bb8ccc08c4b767384f"
+    },
+    {
+      "path": "docs/research/integer-admissibility/descent-completion/order-apery-carry/results/OAC-exact-filter-results.md",
+      "commit": "753ee60d2a98a8cae6068dccf70be17ae085d81a",
+      "git_blob": "64cdd41d72995abc4212960ea70ca84589954ad0",
+      "sha256": "e84e21dd70e1ba260b5f0fc28a42fd3771f7619199a7abe84354551a04716e3c"
+    }
+  ]
+}

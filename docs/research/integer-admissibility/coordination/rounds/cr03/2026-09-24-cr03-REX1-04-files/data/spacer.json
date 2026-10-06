@@ -1,0 +1,62 @@
+{
+  "checks": {
+    "spacer_ceiling": 3,
+    "spacer_count_height": 9,
+    "spacer_cube_exponent": 3,
+    "spacer_cutoff": 3,
+    "spacer_exposure_bound": 9,
+    "spacer_gap_bound": 9,
+    "spacer_legal_contained": 9,
+    "spacer_nonzero_phase": 9,
+    "spacer_terminal_alphabet": 1,
+    "spacer_three_parent_bits": 9,
+    "spacer_two_windows_not_both": 3,
+    "spacer_unit_cell_gcd": 9
+  },
+  "result": {
+    "full_downset_enumeration": false,
+    "profile_controls": 9,
+    "rows": [
+      {
+        "cube_exponent": 16,
+        "ell": 10,
+        "n": 65,
+        "q": 30,
+        "tail_index": 0,
+        "u": 41,
+        "windows": [
+          false,
+          false
+        ]
+      },
+      {
+        "cube_exponent": 169,
+        "ell": 14,
+        "n": 485,
+        "q": 291,
+        "tail_index": 0,
+        "u": 306,
+        "windows": [
+          false,
+          false
+        ]
+      },
+      {
+        "cube_exponent": 9111,
+        "ell": 22,
+        "n": 24727,
+        "q": 15578,
+        "tail_index": 0,
+        "u": 15601,
+        "windows": [
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  "seconds": 0.08402835399999731,
+  "source_sha256": "d6bdd4de59bb698a7eeab2efce247f19c0b954ce1798aa03892660f901695208",
+  "stage": "spacer",
+  "status": "passed"
+}

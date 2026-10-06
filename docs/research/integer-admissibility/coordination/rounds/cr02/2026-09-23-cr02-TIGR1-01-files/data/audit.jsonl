@@ -1,0 +1,7 @@
+{"kind": "start", "model": "CR02-R0", "model_blob": "9debbb21d27ee605d63b73c2919be362ffe56fc5", "platform": "Linux-6.18.44-x86_64-with-glibc2.41", "python": "3.13.5"}
+{"kind": "local_completed", "residue_tests": 6012, "tests": 69472}
+{"kind": "terminal_completed", "one_edge_tests": 3000, "two_edge_tests": 17014}
+{"gate": {"core": true, "near_critical": false, "slope": true, "u_at_least_192": false}, "kind": "outside_parameter_gate", "n": 65, "u": 41}
+{"gate": {"core": true, "near_critical": false, "slope": true, "u_at_least_192": true}, "kind": "outside_parameter_gate", "n": 485, "u": 306}
+{"A_over_D_floor": 54960, "anchored_states": [94519615, 141779423, 126026153], "carrier_count_bits": 4556, "certificate": "witness-24727-15601.json", "eligible": 4560, "histogram": [3, 13317, 2281], "kind": "R0_witness_completed", "n": 24727, "odd_next": [141779423, 212669135, 94519615], "rise": 2282, "u": 15601, "width_floor": 402, "x": 94519615}
+{"R0_witnesses": 1, "discrepancies": 0, "elapsed_seconds": 0.437, "fixed_rows": 3, "kind": "completed", "local_tests": 69472, "one_edge_tests": 3000, "residue_tests": 6012, "two_edge_tests": 17014}

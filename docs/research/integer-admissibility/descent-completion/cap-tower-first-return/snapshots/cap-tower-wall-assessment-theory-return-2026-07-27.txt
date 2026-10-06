@@ -1,0 +1,952 @@
+# Assessment of the new evidence
+
+The census changes the best proof strategy in a fairly decisive way.
+
+The cap-deletion theorem remains exact and useful structurally, but **cap primitivity is not functioning as an exclusion invariant**. All (1{,}552{,}622) tested legal towers were cap-primitive, including every tower whose full source was already nonzero. Thus a theorem of the form
+
+[
+\text{full source zero}\Longrightarrow\text{proper cap zero}
+]
+
+would still be powerful, but the computation gives it no positive evidence: its antecedent was never populated. Likewise, proving increasingly sophisticated consequences of a proper cap zero is unlikely to attack the towers that actually occur.
+
+The more informative observations are:
+
+1. every tested tower already fails at the **full upstream obstruction**;
+2. freely mixing more than a million bounded first-return edges still produces no directed cycle;
+3. rank-one and rank-two circuits remain absent even after removing the state bound;
+4. only the passage from local/rank-two rigidity to arbitrary rank lacks a theorem.
+
+This points to a two-level program:
+
+[
+\boxed{\text{first control the canonical cylinder wall globally,}}
+]
+
+then
+
+[
+\boxed{\text{use an extremal-node argument to reduce a zero-wall
+arbitrary-rank circuit to one adjacent edge pair.}}
+]
+
+This is more direct than cap absorption and preserves the distinguished representative information that the abstract cyclic obstruction alone loses. The packet explicitly warns that quotient equivalence does not preserve legality, positivity, locality, or the canonical representative. 
+
+---
+
+# 1. The canonical wall budget
+
+Let
+
+[
+m_t:=t+\left\lfloor\frac{tz}{u}\right\rfloor
+=\left\lfloor\frac{tn}{u}\right\rfloor,
+\qquad
+\omega_t:=2^{m_t}3^{u-1-t}.
+]
+
+Define the mechanical numerator
+
+[
+\rho_\star:=\sum_{t=0}^{u-1}\omega_t.
+]
+
+For a legal bridge (L), its translation numerator is
+
+[
+\rho(L)
+=======
+
+# \sum_{t=0}^{u-1}\omega_t2^{-L_t}
+
+\rho_\star-\Delta(L),
+]
+
+where
+
+[
+\Delta(L)
+=========
+
+\sum_{t=0}^{u-1}
+\omega_t\left(1-2^{-L_t}\right)
+===============================
+
+\sum_{h=1}^{M}2^{-h}\operatorname{wt}_{\omega}(J_h).
+]
+
+The last equality is the proved layer-loss ledger. 
+
+Let (R(L)) be the least binary-cylinder entrance of (w(L)), and let (H(L)) be its endpoint after one traversal. Then
+
+[
+2^nH(L)=3^uR(L)+\rho(L).
+]
+
+Consequently,
+
+[
+\boxed{
+2^n\bigl(R(L)-H(L)\bigr)
+========================
+
+D,R(L)+\Delta(L)-\rho_\star.
+}
+\tag{W1}
+]
+
+Define the **wall displacement**
+
+[
+W(L):=R(L)-H(L)
+]
+
+and the **wall cost**
+
+[
+\mathcal C(L):=D,R(L)+\Delta(L).
+]
+
+Then
+
+[
+\boxed{
+\mathcal C(L)=\rho_\star+2^nW(L).
+}
+\tag{W2}
+]
+
+This gives an exact trichotomy:
+
+[
+\begin{array}{c|c|c}
+W(L)>0&\mathcal C(L)>\rho_\star&H(L)<R(L),\
+W(L)=0&\mathcal C(L)=\rho_\star&H(L)=R(L),\
+W(L)<0&\mathcal C(L)<\rho_\star&H(L)>R(L).
+\end{array}
+]
+
+Thus full cycle closure is not merely a congruence. It is **exact saturation of a positive Archimedean budget**:
+
+[
+\boxed{
+D,R(L)
++
+\sum_{h=1}^{M}2^{-h}\operatorname{wt}_{\omega}(J_h)
+===================================================
+
+\rho_\star.
+}
+\tag{W3}
+]
+
+This is the natural replacement for proper-cap vanishing. It couples all cap layers to the distinguished cylinder representative in one equation and is independent of height and first-return rank.
+
+There is also a clean obstruction-group interpretation:
+
+[
+2^nW(L)\equiv-\rho(L)\pmod D.
+\tag{W4}
+]
+
+Hence (W(L)\bmod D) is, up to the fixed unit (-2^{-n}), the exact cyclic obstruction class. If one proves merely
+
+[
+W(L)\ge0,
+]
+
+then positivity of (\rho(L)) and (R(L)<2^n) automatically gives
+
+[
+0\le W(L)<D.
+]
+
+The wall displacement would then be the **canonical least nonnegative representative of the obstruction class**, and source vanishing would be equivalent to (W(L)=0), without any hidden multiple of (D).
+
+That is precisely the missing bridge from quotient-level obstruction to canonical representative exclusion.
+
+---
+
+# 2. A monotone prefix wall theorem
+
+The wall identity has a useful bounded-window refinement.
+
+Let (P) be an ordinary parity prefix of length (b). Let
+
+[
+R_P\in[0,2^b)
+]
+
+be its least binary-cylinder entrance. Every completion satisfies
+
+[
+R(L)=R_P+2^bk_P,
+\qquad
+k_P\in\mathbb Z_{\ge0}.
+\tag{2.1}
+]
+
+Let (\Delta_P) be the sum of the mechanical-loss contributions already forced by the odd phases resolved in (P). Since every unresolved contribution is nonnegative,
+
+[
+\Delta_P\le\Delta(L).
+]
+
+Define the prefix wall cost
+
+[
+\boxed{
+\mathcal C_P:=D R_P+\Delta_P.
+}
+\tag{2.2}
+]
+
+## Prefix monotonicity
+
+If (P') extends (P), then
+
+[
+R_{P'}\ge R_P,
+\qquad
+\Delta_{P'}\ge\Delta_P,
+]
+
+and therefore
+
+[
+\boxed{
+\mathcal C_{P'}\ge\mathcal C_P.
+}
+\tag{2.3}
+]
+
+For every completion with (W(L)\le0), in particular for every cycle candidate,
+
+[
+\boxed{
+\mathcal C_P\le\rho_\star
+\quad\text{for every prefix }P.
+}
+\tag{2.4}
+]
+
+Thus
+
+[
+\boxed{
+\mathcal C_P>\rho_\star
+}
+\tag{2.5}
+]
+
+is an exact certificate excluding **all completions of (P)**, at every height and rank.
+
+This gives a rigorous branch-and-bound principle that targets only potentially wall-nonpositive towers. It should scale much better than enumerating all legal towers.
+
+## Adaptive wall locking
+
+Put
+
+[
+S_P:=\rho_\star-\mathcal C_P.
+]
+
+For a cycle candidate, (S_P\ge0). If
+
+[
+D2^b>S_P,
+\tag{2.6}
+]
+
+then (k_P=0). Indeed, a positive lift would cost at least (D2^b), more than the entire remaining wall budget.
+
+Once this happens, every subsequent binary-cylinder lift must also vanish, because the remaining budget can only decrease. Therefore:
+
+[
+\boxed{
+D2^b>\rho_\star-D R_P-\Delta_P
+\Longrightarrow
+R(L)=R_P
+\text{ for every cycle completion.}
+}
+\tag{2.7}
+]
+
+After lock, the remaining parity sequence is no longer freely selectable: it is the actual parity continuation of the fixed integer (R_P).
+
+A global, prefix-independent locking depth is
+
+[
+\boxed{
+B_{\mathrm{wall}}
+:=
+\left\lceil
+\log_2\left(1+\frac{\rho_\star}{D}\right)
+\right\rceil.
+}
+\tag{2.8}
+]
+
+For every cycle candidate, the first (B_{\mathrm{wall}}) parity bits determine the full least-cylinder entrance.
+
+---
+
+# 3. The wall window is logarithmic in the row parameters
+
+There is a simple mechanical estimate:
+
+[
+\begin{aligned}
+\rho_\star
+&=
+\sum_{t=0}^{u-1}
+2^{\lfloor tn/u\rfloor}3^{u-1-t}\
+&\le
+3^{u-1}
+\sum_{t=0}^{u-1}
+\left(\frac{2^{n/u}}3\right)^t\
+&=
+\frac{D}{2^{n/u}-3}.
+\end{aligned}
+\tag{3.1}
+]
+
+Hence
+
+[
+\boxed{
+\frac{\rho_\star}{D}
+\le
+\frac1{2^{n/u}-3}.
+}
+\tag{3.2}
+]
+
+Writing
+
+[
+\varepsilon=n-u\log_2 3>0,
+]
+
+we have
+
+[
+2^{n/u}-3
+=========
+
+3\left(2^{\varepsilon/u}-1\right)
+\ge
+3(\log 2)\frac{\varepsilon}{u},
+]
+
+so
+
+[
+\boxed{
+\frac{\rho_\star}{D}
+\le
+\frac{u}{3(\log2)\varepsilon}.
+}
+\tag{3.3}
+]
+
+Therefore
+
+[
+\boxed{
+B_{\mathrm{wall}}
+=================
+
+O!\left(
+\log u+\log\frac1\varepsilon
+\right).
+}
+\tag{3.4}
+]
+
+Inserting the existing continued-fraction or linear-form lower bound for (\varepsilon) should make this (O(\log u)) on the closest-row regime.
+
+This is a genuine all-height determining window. It does not yet determine every layer, but it determines the distinguished integer (R) and the exact scalar loss that the entire cap tower must realize.
+
+---
+
+# 4. Bounded-window cap-loss nonattainment
+
+Once a prefix (P) is locked, a cycle must satisfy
+
+[
+\boxed{
+\Delta(L)=\rho_\star-D R_P.
+}
+\tag{4.1}
+]
+
+Conversely, if a legal completion satisfies (4.1), then
+
+[
+\rho(L)=D R_P.
+]
+
+The full least-cylinder entrance (R(L)) satisfies
+
+[
+D R(L)\equiv\rho(L)\equiv D R_P\pmod{2^n}.
+]
+
+Since (D) is odd and both entrances lie in ([0,2^n)),
+
+[
+R(L)=R_P,
+]
+
+and therefore (H(L)=R(L)). Thus after locking, (4.1) is not merely necessary; it is equivalent to full cycle closure.
+
+This suggests the clean universal target:
+
+> **Bounded-window cap-loss nonattainment.**
+> For every nontrivial legal bridge and every wall-locked prefix (P),
+> [
+> \sum_{h=1}^{M}
+> 2^{-h}\operatorname{wt}*{\omega}(J_h)
+> \ne
+> \rho*\star-D R_P.
+> ]
+
+This is stronger and more relevant than proving that an individual cap source is nonzero. The computation says individual cap resonances never occur, but closure only requires the **total nested loss** to attain one cylinder-pinned target.
+
+## Ferrers-cell form
+
+The loss has the integral expansion
+
+[
+\begin{aligned}
+\Delta(L)
+&=
+\sum_t
+2^{m_t}3^{u-1-t}
+\left(1-2^{-L_t}\right)\
+&=
+\sum_t\sum_{h=1}^{L_t}
+2^{m_t-h}3^{u-1-t}.
+\end{aligned}
+\tag{4.2}
+]
+
+Thus (L) defines a constrained Ferrers-type cell set
+
+[
+\Lambda(L):={(t,h):1\le h\le L_t},
+]
+
+with cell weights
+
+[
+\lambda_{t,h}:=2^{m_t-h}3^{u-1-t},
+]
+
+and closure becomes
+
+[
+\boxed{
+\sum_{(t,h)\in\Lambda(L)}
+\lambda_{t,h}
+=============
+
+\rho_\star-D R_P.
+}
+\tag{4.3}
+]
+
+The valuations are completely separated:
+
+[
+v_2(\lambda_{t,h})=m_t-h,
+\qquad
+v_3(\lambda_{t,h})=u-1-t.
+\tag{4.4}
+]
+
+This suggests a two-front proof:
+
+* binary digits force the upper-left/low-(v_2) cells;
+* ternary digits force the terminal/low-(v_3) cells;
+* legality constrains how the two forced boundaries can meet.
+
+CTF-R3 gives the first local binary–ternary pin manifestation of this. The natural universal theorem is that these two forced fronts must either collide incompatibly or create one of the already excluded bounded cap configurations.
+
+---
+
+# 5. An immediate all-height row–height gate
+
+The strict nesting
+
+[
+J_1\supsetneq J_2\supsetneq\cdots\supsetneq J_M\ne\varnothing
+]
+
+already gives a rank-free lower bound for the total loss.
+
+Order the mechanical weights as
+
+[
+\omega_{(1)}\le\omega_{(2)}\le\cdots\le\omega_{(u)}
+]
+
+and put
+
+[
+S_k:=\sum_{j=1}^{k}\omega_{(j)}.
+]
+
+Because (|J_h|\ge M-h+1),
+
+[
+\operatorname{wt}*{\omega}(J_h)\ge S*{M-h+1}.
+]
+
+Hence
+
+[
+\boxed{
+\Delta(L)\ge
+\Lambda_M
+:=
+\sum_{h=1}^{M}
+2^{-h}S_{M-h+1}.
+}
+\tag{5.1}
+]
+
+If a common cylinder prefix forces (R\ge r_0), then every cycle of height (M) must satisfy
+
+[
+\boxed{
+\Lambda_M+D r_0\le\rho_\star.
+}
+\tag{5.2}
+]
+
+In the dense reduced-block regime, the forced initial bits `11` give (r_0=3). The initial-cylinder residue underlying this fact is already used in the noncoprime theory. 
+
+Thus
+
+[
+\boxed{
+\Lambda_M+3D>\rho_\star
+\Longrightarrow
+\text{no legal cycle bridge of height }M.
+}
+\tag{5.3}
+]
+
+This is not expected to close all heights by itself, but it is a cheap exact upstream gate. A dynamic-programming version that minimizes (\Delta) over genuinely legal nested layers, rather than arbitrary subsets of the required sizes, should be much stronger.
+
+---
+
+# 6. The missing all-rank reduction is an adjacent-minimum test
+
+The first-return results now provide positive edges and exact adjacent pins. Suppose the contracted circuit is written
+
+[
+A_i x_{i+1}-B_i x_i=Q_i,
+\qquad
+Q_i>0.
+\tag{6.1}
+]
+
+Choose a node (x_i) that is globally minimal in the circuit. Let (e^-) be the incoming edge and (e^+) the outgoing edge:
+
+[
+A_-x_i-B_-x_{i-1}=Q_-,
+\tag{6.2}
+]
+
+[
+A_+x_{i+1}-B_+x_i=Q_+.
+\tag{6.3}
+]
+
+Since
+
+[
+x_{i-1}\ge x_i,
+]
+
+we have
+
+[
+Q_-
+\le
+(A_--B_-)x_i.
+]
+
+Therefore a global minimum can only be entered through a positive-determinant edge:
+
+[
+\boxed{
+A_->B_-,
+\qquad
+x_i\ge
+\left\lceil
+\frac{Q_-}{A_--B_-}
+\right\rceil.
+}
+\tag{6.4}
+]
+
+If the outgoing edge also has (A_+>B_+), then (x_{i+1}\ge x_i) gives
+
+[
+Q_+
+\ge
+(A_+-B_+)x_i,
+]
+
+hence
+
+[
+\boxed{
+x_i\le
+\left\lfloor
+\frac{Q_+}{A_+-B_+}
+\right\rfloor.
+}
+\tag{6.5}
+]
+
+The adjacent pins give
+
+[
+A_-x_i\equiv Q_-\pmod{B_-},
+\tag{6.6}
+]
+
+[
+B_+x_i\equiv -Q_+\pmod{A_+}.
+\tag{6.7}
+]
+
+Because (B_-) is ternary and (A_+) dyadic, these determine one CRT class
+
+[
+\boxed{
+x_i\equiv r(e^-,e^+)
+\pmod{B_-A_+}.
+}
+\tag{6.8}
+]
+
+Finally, every physical phase of a hypothetical cycle lies on the least-cylinder branch and is below (2^n). 
+
+Thus every arbitrary-rank circuit must contain an ordered adjacent pair satisfying
+
+[
+\boxed{
+\begin{aligned}
+& A_->B_-,\
+& L_{-}:=
+\left\lceil\frac{Q_-}{A_--B_-}\right\rceil
+\le x_i,\
+& x_i\le
+U_+:=
+\begin{cases}
+\left\lfloor\dfrac{Q_+}{A_+-B_+}\right\rfloor,
+&A_+>B_+,[2mm]
+2^n-1,
+&A_+\le B_+,
+\end{cases}\
+&x_i\equiv r(e^-,e^+)\pmod{B_-A_+}.
+\end{aligned}
+}
+\tag{6.9}
+]
+
+This is an **all-rank theorem**: it uses only the existence of a global minimum, not a contraction to a rank-two closed circuit.
+
+It is importantly different from the current rank-two probe. The rank-two test asks whether two edges close by themselves. The minimum-pair test asks whether two incident edges can occur at the minimum of a circuit of any rank.
+
+The current numbers are already organized for this:
+
+* (24) multiplier groups;
+* (576) ordered group pairs;
+* (475) positive-determinant pairs.
+
+The next computation should test (6.9), not another closed rank-two equation.
+
+There is also an automatic finite source-state bound:
+
+[
+\boxed{
+Q_-\le(A_--B_-)(2^n-1).
+}
+\tag{6.10}
+]
+
+Thus the reported absence of a general low-rank state bound is not fatal. Extremality plus the proved phasewise cylinder bound supplies exactly the state bound needed for an arbitrary-rank exclusion.
+
+If no freely mixed ordered pair satisfies (6.9), arbitrary rank is closed immediately on every tested row. If a small survivor set remains, the next refinement should use one more incident edge or the sharper wall budget
+
+[
+x_i\le\frac{\rho_\star-\Delta_{\mathrm{forced}}}{D}
+]
+
+where the CTF node normalization permits it.
+
+---
+
+# 7. Why a local wall theorem would also close the noncoprime problem
+
+For a reduced legal block (s), define its local cylinder wall
+
+[
+W_s:=\operatorname{ent}_s-\operatorname{end}_s.
+]
+
+In the zero-seam gauge, full positive gluing is
+
+[
+\operatorname{end}_s+\mathsf V k_s
+==================================
+
+\operatorname{ent}*{s+1}+\mathsf U k*{s+1},
+\qquad
+k_s\ge0.
+\tag{7.1}
+]
+
+Summing gives
+
+[
+\boxed{
+\sum_s W_s
+==========
+
+# -(\mathsf U-\mathsf V)\sum_s k_s
+
+-D_{\mathrm{red}}\sum_s k_s.
+}
+\tag{7.2}
+]
+
+The exact lifted-cylinder seam and zero-seam normalization are already proved. 
+
+Therefore the following single local theorem would close both coprime and noncoprime ranks:
+
+> **Reduced-block wall theorem.**
+> [
+> W_s\ge0
+> ]
+> for every maximum-rooted legal reduced block, with equality only for the trivial reduced block.
+
+Indeed, the left side of (7.2) would be nonnegative and the right side nonpositive. Hence
+
+[
+W_s=0
+\quad\text{and}\quad
+k_s=0
+]
+
+for every sheet. The seams then force all least entrances to agree; cylinder uniqueness gives identical reduced blocks and hence a proper power.
+
+Thus the currently open primitive-cycle problem for the deterministic lifted-cylinder map would collapse to a local reduced-block wall statement. The packet presently leaves nonconstant directed cycles of that map open. 
+
+This is the strongest conceptual reason to investigate the wall sign before developing more elaborate cap-absorption theory.
+
+---
+
+# 8. Recommended next computations
+
+## A. Wall audit of the existing CTF census
+
+For every one of the (1{,}552{,}622) towers, record
+
+[
+R,\quad H,\quad W=R-H,
+]
+
+together with
+
+[
+\overline W
+:=
+\left[-2^{-n}\rho(L)\right]_D
+\in[0,D)
+]
+
+and the wall-lift index
+
+[
+\kappa_{\mathrm{wall}}
+:=
+\frac{\overline W-W}{D}.
+]
+
+The key questions are:
+
+[
+\min W\ ?,
+\qquad
+W<0\text{ ever?},
+\qquad
+\kappa_{\mathrm{wall}}\ne0\text{ ever?}
+]
+
+The existing “full cap zero” field does not answer these.
+
+Also record the first prefix (P) for which
+
+[
+D R_P+\Delta_P>\rho_\star,
+]
+
+and the first prefix satisfying the adaptive lock condition
+
+[
+D2^b>\rho_\star-D R_P-\Delta_P.
+]
+
+If all towers cross the wall after (O(\log u)) bits, that gives a sharply bounded theorem target.
+
+## B. All-rank local-minimum pair probe
+
+For each allowed ordered pair ((e^-,e^+)):
+
+1. require (A_->B_-);
+2. form the interval in (6.9);
+3. compute the least CRT-pinned integer in that interval;
+4. impose the source bound (6.10);
+5. initially permit free mixing, making a zero result stronger.
+
+The output should distinguish:
+
+* no local-minimum realization;
+* realization below (2^n);
+* realization only after one binary or ternary lift;
+* realization killed by one neighboring edge.
+
+This is likely the highest-leverage immediate probe because a zero result is already an arbitrary-rank empirical closure, not merely another low-rank census.
+
+## C. Wall-pruned prefix search
+
+Instead of enumerating all towers, branch over legal prefixes and prune as soon as
+
+[
+D R_P+\Delta_P>\rho_\star.
+]
+
+Once the adaptive lock condition holds, follow the deterministic parity continuation of (R_P) rather than branching.
+
+This search is:
+
+* counterexample-first;
+* exact;
+* height-independent;
+* naturally certificate-producing;
+* aligned with the actual full obstruction.
+
+It should reach substantially larger closest rows than full tower enumeration.
+
+## D. Exact legal height-loss envelope
+
+Compute
+
+[
+\Delta_{\min}(M;n,u)
+:=
+\min_{\substack{L\text{ legal}\\operatorname{ht}(L)=M}}
+\Delta(L)
+]
+
+by dynamic programming on the legal height path, rather than enumerating towers. Then
+
+[
+\Delta_{\min}(M;n,u)+3D>\rho_\star
+]
+
+excludes height (M) outright in the `11` regime.
+
+The order-statistic bound (\Lambda_M) in (5.1) is a cheap first baseline; the legal dynamic envelope should be considerably stronger.
+
+## E. Symbolic potential extraction only after the pair probe
+
+If local-minimum pair survivors remain, use the existing acyclic bounded graph to search for an exact rational piecewise-affine ranking function on the (24) multiplier groups. Useful candidate coordinates are
+
+[
+D R_P+\Delta_P,
+\qquad
+\rho_\star-D R_P-\Delta_P,
+\qquad
+\frac{Q}{A-B},
+]
+
+and the binary/ternary lift indices.
+
+The goal should be a checkable inequality certificate for every parameterized edge family, not a fitted numerical classifier.
+
+---
+
+# 9. Recommended theorem sequence
+
+The cleanest repository progression would be:
+
+### CTF-W1 — Canonical wall budget
+
+[
+D R+\Delta-\rho_\star=2^n(R-H).
+]
+
+### CTF-W2 — Monotone prefix wall and adaptive lock
+
+[
+\mathcal C_P=D R_P+\Delta_P
+]
+
+is nondecreasing, and (D2^b>\rho_\star-\mathcal C_P) forces all remaining cylinder lifts to vanish.
+
+### CTF-W3 — Bounded-window loss determination
+
+After lock, cycle closure is equivalent to
+
+[
+\Delta=\rho_\star-D R_P.
+]
+
+### CTF-W4 — Global-minimum adjacent-pair reduction
+
+Every arbitrary-rank positive first-return circuit has an incident ordered pair satisfying the determinant, interval, and CRT conditions (6.9).
+
+### Main target
+
+Either prove the stronger representative theorem
+
+[
+R(L)\ge H(L),
+]
+
+with equality only for the trivial reduced block, or prove directly that the bounded-window cap-loss target is never attained.
+
+The first would simultaneously close coprime and noncoprime ranks through the sheet identity (7.2). The second is narrower and may be easier; it still gives full coprime row exclusion and supplies a much sharper input to the noncoprime map.
+
+The empirical results now support this reorganization:
+
+[
+\boxed{
+\text{cap layers should be treated as positive loss budget,
+not as prospective independently vanishing sources;}
+}
+]
+
+[
+\boxed{
+\text{first-return arcs should be tested at a global minimum,
+not contracted only into low-rank closed circuits;}
+}
+]
+
+[
+\boxed{
+\text{the universal closure object is the cylinder wall }
+D R+\Delta-\rho_\star,
+\text{ not cap absorption.}
+}
+]

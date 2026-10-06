@@ -1,0 +1,32 @@
+{
+  "certificate_count": 3,
+  "certificate_ranks": [
+    [
+      0,
+      1055,
+      1
+    ],
+    [
+      0,
+      1144,
+      6
+    ],
+    [
+      0,
+      1176,
+      5
+    ]
+  ],
+  "certificates_sha256": "c31dd5b93917f12f47eb6ab4ed75d14615b13dda84e126d0f6866e8d3e12139a",
+  "checker_sha256": "bb39433356a2ff55c7db26b56318a79a273cd2c5419e70d18aa30a7fae10c5bd",
+  "counts": {
+    "experimental_words": 6,
+    "integer_paths": 12,
+    "integer_transitions": 228,
+    "rational_profiles": 6,
+    "rational_transitions": 114
+  },
+  "mode": "standalone_certificates",
+  "scope": "Exact certificate replay without local research data; does not independently establish full-panel selection or global rank optimality.",
+  "status": "passed"
+}

@@ -1,0 +1,18 @@
+{
+  "all_zero": false,
+  "code_sha256": "b4c97797bfac195e4cd4204022837f7f8800249bb282be66a6051fa6474de0a2",
+  "deduction_count": 353,
+  "exclusion_count": 299,
+  "full_output_location": "local/conversation artifact ni-core.json; not asserted uploaded to GitHub",
+  "full_output_sha256": "c6712c31c147bbe605416e2173ea51968fab866dffd895e312875d385359b0a6",
+  "input_candidates": 666,
+  "operations": 23887,
+  "passes": 4,
+  "remaining_group_count": 309,
+  "remaining_sources": 315,
+  "residual_equation_count": 68,
+  "run": "NI-core",
+  "search_nodes": 0,
+  "seconds": 0.010452444000065952,
+  "status": "complete"
+}

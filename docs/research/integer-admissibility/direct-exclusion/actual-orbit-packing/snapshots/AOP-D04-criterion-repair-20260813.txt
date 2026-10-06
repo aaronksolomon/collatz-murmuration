@@ -1,0 +1,38 @@
+Correction: **do not promote the criterion over the full admissible profile domain.** The presently justified scope is the maximal-run face
+
+[
+\boxed{b_1=z}
+]
+
+with (b=u-z\ge2). On this face profiles are partitions of (u) into exactly (z) positive run lengths. Since
+
+[
+f_X(k)=\log!\left(1+\frac{1-(2/3)^k}{X}\right)
+]
+
+is strictly discretely concave in (k), the balanced partition (B^\star=(z,u-z,0,\ldots)), i.e. run lengths only (1,2), is maximal; every nonoptimizer is improved by balancing two lengths differing by at least (2). The unique smallest elementary departure from (B^\star) is therefore
+
+[
+(2,2)\mapsto(1,3),
+]
+
+giving
+
+[
+\boxed{\delta_X=2f_X(2)-f_X(1)-f_X(3)}
+]
+
+as the minimum raw-envelope gap **among profiles with (b\_1=z)**.
+
+Thus the safe statement is
+
+[
+\boxed{
+\delta_{x_\star}>\frac{144z^2}{x_\star^2}
+\Longrightarrow
+\text{matching cannot move the maximizer outside }B^\star
+\text{ within the face }b_1=z.
+}
+]
+
+I have **not proved** that (\delta_X) is the minimum gap over profiles with (b_1<z); the earlier global formulation should be withdrawn pending that comparison. This respects the packet’s distinction between the solved raw profile optimizer and matching refinements.

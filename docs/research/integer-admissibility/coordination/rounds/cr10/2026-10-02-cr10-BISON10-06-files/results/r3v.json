@@ -1,0 +1,45 @@
+{
+  "contradiction": {
+    "10427": "minus",
+    "14029": "plus",
+    "phase": 4728
+  },
+  "elapsed_seconds": 0.02465492500050459,
+  "fixed_cube_exact_product_ruled_out": true,
+  "input_sha256": "7ef43976fef4f9418defa3b395e38a8b7d7cb1fc54f167af3f571c2f15d5c960",
+  "prime_equations": {
+    "10427": {
+      "baseline": -2,
+      "forced_choice": "minus",
+      "phase_4728_intervals": {
+        "0": [-4, 0],
+        "1": [-5, -1]
+      },
+      "terms": {
+        "12990": 1,
+        "4728": -1,
+        "7582": -1,
+        "7733": -1,
+        "7820": 1
+      }
+    },
+    "14029": {
+      "baseline": -3,
+      "forced_choice": "plus",
+      "phase_4728_intervals": {
+        "0": [-5, -1],
+        "1": [-4, 0]
+      },
+      "terms": {
+        "10408": 1,
+        "12037": -1,
+        "12902": -1,
+        "4728": 1,
+        "4983": 1
+      }
+    }
+  },
+  "records": 62404,
+  "run": "R3V",
+  "status": "complete"
+}

@@ -1,0 +1,1032 @@
+## The computations now isolate a genuine barrier—but not to all analytic proof
+
+The strongest adversarial reading is now fairly clear.
+
+The ORE/top-component route does not look like a generic descent mechanism:
+
+* every one of the (97{,}448) legal top masks was top-atomic;
+* no full or proper neutral binary mask occurred;
+* (96{,}637/97{,}448\approx99.17%) had (\mathbf s^{\mathrm{par}}>0) everywhere, so there was not even a positive-component decomposition to exploit.
+
+At the same time, the two quantizer images can approach one another extremely closely in **Hamming geometry**:
+
+[
+|\operatorname{supp}\Delta\mathbf q|=3
+\quad\text{at }u=14,
+\qquad
+|\operatorname{supp}\Delta\mathbf q|=4
+\quad\text{at }u=17,
+]
+
+and the (u=17) example agrees on a cyclic interval of length (12).
+
+So the likely hard band is not “highly diffuse cancellation.” It is:
+
+[
+\boxed{
+\text{top-atomic, parity-connected, seam-localized near-collision}.
+}
+]
+
+Almost the entire cycle can satisfy both quantizer descriptions exactly, with the failure compressed into a short seam.
+
+That does not prove that no analytic exclusion is possible. It does show that the existing **linear, local, density, component-extraction, and stability-based** mechanisms are approaching a real structural limit. The packet already establishes that the cyclic transfer has only one torsion obstruction and that its standard character presentations are equivalent.   Proper open paths have no torsion at all; the (D)-obstruction appears only when the closing seam is restored. 
+
+The new computations fit that picture almost exactly.
+
+---
+
+# 1. The quantizer mismatch is the canonical form of the original obstruction
+
+Let
+
+[
+\mathbf m
+=========
+
+\mathbf m^{\mathrm{snap}}(K),
+\qquad
+\mathbf s
+=========
+
+\mathbf s^{\mathrm{par}}(\mathbf e),
+\qquad
+\mathbf v=\mathbf v(K),
+]
+
+and let the candidate parent source be
+
+[
+\mathbf v^+
+===========
+
+2\mathbf v-\mathbf e.
+]
+
+Define the integer pseudo-parent state
+
+[
+\boxed{
+\mathbf U^\sharp:=2\mathbf m-\mathbf s.
+}
+\tag{1}
+]
+
+Using
+
+[
+\mathsf A\mathbf m
+==================
+
+\mathbf v+\mathbf q^{\mathrm{snap}},
+]
+
+and
+
+[
+\mathsf A\mathbf s
+==================
+
+\mathbf e+2\mathbf q^{\mathrm{par}},
+]
+
+we get the exact identity
+
+[
+\boxed{
+\mathsf A\mathbf U^\sharp
+=========================
+
+\mathbf v^+
++
+2\Delta\mathbf q.
+}
+\tag{2}
+]
+
+Thus (\mathbf U^\sharp) is an integer parent orbit with a bounded source error supported precisely on
+
+[
+\operatorname{supp}\Delta\mathbf q.
+]
+
+In the cokernel,
+
+[
+\boxed{
+2[\Delta\mathbf q]=-[\mathbf v^+].
+}
+\tag{3}
+]
+
+Since (D) is odd, multiplication by (2) is invertible in
+
+[
+\operatorname{coker}\mathsf A\cong\mathbb Z/D\mathbb Z.
+]
+
+Consequently,
+
+[
+[\Delta\mathbf q]=0
+\iff
+[\mathbf v^+]=0.
+\tag{4}
+]
+
+Moreover, both quantizers choose centered Green representatives. Hence
+
+[
+\mathsf A^{-1}\Delta\mathbf q
+=============================
+
+## \mathsf A^{-1}\mathbf q^{\mathrm{snap}}
+
+\mathsf A^{-1}\mathbf q^{\mathrm{par}}
+\in(-1,1)^u.
+]
+
+If (\Delta\mathbf q\in\mathsf A\mathbb Z^u), then this vector is integral and lies in ((-1,1)^u), so it must vanish. Therefore
+
+[
+\boxed{
+\Delta\mathbf q=0
+\iff
+[\Delta\mathbf q]=0
+\iff
+\mathbf v^+\in\mathsf A\mathbb Z^u.
+}
+\tag{5}
+]
+
+This sharpens the earlier conclusion:
+
+> The mismatch is not a second obstruction. It is a canonical small representative of the sole parent obstruction class.
+
+That explains both facts seen computationally:
+
+* exact equality is absent;
+* nevertheless, the canonical representative can have extremely small support.
+
+It also limits what can be gained by continuing to derive additive congruences from (\Delta\mathbf q). Every such invariant ultimately factors through the same cyclic class. The packet already records independent congruence stacking as an insufficient route. 
+
+---
+
+# 2. Exact seam factorization of a sparse mismatch
+
+Let
+
+[
+\mathbf d:=\mathsf A^{-1}\Delta\mathbf q,
+\qquad
+C_t:=D,d_t
+==========
+
+\operatorname{Char}_{a,t}(\Delta\mathbf q).
+]
+
+Then
+
+[
+2^{a_t+1}C_{t+1}-3C_t
+=====================
+
+D,\Delta q_t.
+\tag{6}
+]
+
+Suppose (I=[p,q)) is a cyclic interval on which
+
+[
+\Delta q_t=0.
+]
+
+Write
+
+[
+\ell:=|I|,
+\qquad
+N_I:=\sum_{t\in I}(a_t+1).
+]
+
+Iterating (6) across (I) gives
+
+[
+\boxed{
+2^{N_I}C_q=3^\ell C_p.
+}
+\tag{7}
+]
+
+Since (2^{N_I}) and (3^\ell) are coprime, there is a unique integer (h_I) such that
+
+[
+\boxed{
+C_p=2^{N_I}h_I,
+\qquad
+C_q=3^\ell h_I.
+}
+\tag{8}
+]
+
+Now contract the complementary active seam (S=I^c). The open-block identity gives
+
+[
+2^{n-N_I}C_p
+------------
+
+# 3^{u-\ell}C_q
+
+D,\Theta_S(\Delta\mathbf q).
+]
+
+Substituting (8),
+
+[
+\begin{aligned}
+D,\Theta_S(\Delta\mathbf q)
+&=
+2^{n-N_I}2^{N_I}h_I
+-------------------
+
+3^{u-\ell}3^\ell h_I\
+&=
+(2^n-3^u)h_I.
+\end{aligned}
+]
+
+Therefore
+
+[
+\boxed{
+\Theta_S(\Delta\mathbf q)=h_I.
+}
+\tag{9}
+]
+
+This produces an exact trichotomy.
+
+* (h_I=0): the discrepancy is identically zero throughout the long corridor, and the seam has zero affine holonomy.
+* (|h_I|>1): the seam carries a nonprimitive integer charge.
+* (|h_I|=1): the seam is a **primitive unit-charge circuit**.
+
+The last case is the most adversarial possible. The long corridor transports the smallest nonzero binary and ternary endpoint numerators,
+
+[
+2^{N_I}
+\quad\longleftrightarrow\quad
+3^\ell,
+]
+
+while all nonclosure is compressed into a seam of unit source.
+
+---
+
+# 3. The (u=17) extremizer is exactly a unit-charge seam
+
+For the returned case
+
+[
+(u,z)=(17,10),
+]
+
+the mechanical word is
+
+[
+a=01010110101101011.
+]
+
+The mismatch is supported at phases (11,12,13,15):
+
+[
+\Delta\mathbf q
+===============
+
+(0,\ldots,0,1,-2,1,0,1,0).
+]
+
+The active five-phase seam (S=[11,16)) has
+
+[
+a_S=(1,0,1,0,1),
+\qquad
+\Delta q_S=(1,-2,1,0,1).
+]
+
+Its contracted source is
+
+[
+\begin{aligned}
+\Theta_S
+&=
+3^4
++
+4\cdot3^3(-2)
++
+(4\cdot2)3^2
++
+(4\cdot2\cdot4\cdot2)\
+&=
+81-216+72+64\
+&=1.
+\end{aligned}
+\tag{10}
+]
+
+The complementary zero-mismatch corridor has
+
+[
+(\ell,N_I)=(12,19).
+]
+
+Hence its endpoint character numerators are exactly
+
+[
+\boxed{
+C_{\mathrm{in}}=2^{19},
+\qquad
+C_{\mathrm{out}}=3^{12},
+}
+\tag{11}
+]
+
+up to the chosen orientation.
+
+This is not merely a small-support accident. It is a Farey/continued-fraction configuration:
+
+[
+\frac{19}{12}<\log_2 3<\frac85,
+\qquad
+19\cdot5-8\cdot12=-1,
+]
+
+and the full row is their mediant,
+
+[
+\frac{27}{17}
+=============
+
+\frac{19+8}{12+5}.
+]
+
+The long corridor uses the lower approximant (19/12); the five-phase seam uses the upper approximant (8/5); the signed seam word supplies exactly the Bézout charge (1).
+
+This is a much sharper description of the adversary:
+
+[
+\boxed{
+\text{near collision}
+=====================
+
+\text{long near-resonant homogeneous corridor}
++
+\text{primitive unit-charge seam}.
+}
+]
+
+---
+
+# 4. An infinite transfer-level unit-seam counterfamily
+
+The (u=17) pattern is not isolated at the transfer level.
+
+Let
+
+[
+\lambda:=\log_2 3,
+\qquad
+\varepsilon_{n,u}:=n-u\lambda.
+]
+
+Assume
+
+[
+n=\lceil u\lambda\rceil,
+\qquad
+\frac12<\frac zu<\frac35,
+]
+
+and
+
+[
+\boxed{
+\log_2\frac{64}{63}
+<
+\varepsilon_{n,u}
+<
+\log_2\frac{28}{27}.
+}
+\tag{12}
+]
+
+Because (1/2<z/u<3/5), the characteristic mechanical word has
+
+[
+(a_1,a_2,a_3,a_4,a_5)=(1,0,1,0,1).
+]
+
+Define the fixed residual word
+
+[
+\boxed{
+(\Delta q_1,\ldots,\Delta q_5)
+==============================
+
+(1,-2,1,0,1),
+\qquad
+\Delta q_t=0\text{ otherwise}.
+}
+\tag{13}
+]
+
+It has support (4), and the five-phase source calculation above gives
+
+[
+\Theta_{[1,6)}(\Delta\mathbf q)=1.
+\tag{14}
+]
+
+Let
+
+[
+X:=2^{n-8},
+\qquad
+Y:=3^{u-5},
+\qquad
+R:=\frac YX.
+]
+
+Then
+
+[
+D=256X-243Y,
+]
+
+and
+
+[
+R
+=
+
+\frac{256}{243},2^{-\varepsilon_{n,u}}.
+]
+
+Condition (12) is equivalent to
+
+[
+\boxed{
+\frac{64}{63}<R<\frac{28}{27}.
+}
+\tag{15}
+]
+
+The exact character numerators along the active seam are
+
+[
+\begin{aligned}
+C_1&=Y,\
+C_2&=64X-60Y,\
+C_3&=-160X+153Y,\
+C_4&=-56X+54Y,\
+C_5&=-84X+81Y,\
+C_6&=X.
+\end{aligned}
+\tag{16}
+]
+
+An elementary check using (15) gives
+
+[
+|C_j|<\frac D2
+\qquad(1\le j\le6).
+\tag{17}
+]
+
+On the complementary mechanical factor, every prefix has binary-count discrepancy less than (1); hence its homogeneous multiplier is less than (2). Condition (R<28/27) gives
+
+[
+D>4X,
+]
+
+so the complementary character numerators also remain in ((-D/2,D/2)).
+
+Therefore
+
+[
+\boxed{
+\left|
+\mathsf A^{-1}\Delta\mathbf q
+\right|_\infty
+<
+\frac12.
+}
+\tag{18}
+]
+
+So (\Delta\mathbf q) is itself a canonical centered transfer residual with:
+
+[
+\boxed{
+|\operatorname{supp}\Delta\mathbf q|=4,
+\qquad
+\text{zero run}=u-5,
+\qquad
+\text{seam charge}=1.
+}
+\tag{19}
+]
+
+Because the fractional parts of (u\log_2 3) are dense, rows satisfying (12) occur arbitrarily far out. The construction is not merely noncoprime: a first coprime instance is
+
+[
+(u,z,n)=(29,17,46),
+]
+
+where
+
+[
+\varepsilon_{46,29}\approx0.0360875
+]
+
+and
+
+[
+\left|\mathsf A^{-1}\Delta\mathbf q\right|_\infty
+\approx0.44222.
+]
+
+### Scope of this result
+
+This is an **abstract transfer-residual counterfamily**. It does not yet produce legal bridges (K) and masks (\mathbf e) satisfying
+
+[
+\Delta\mathbf q
+===============
+
+## \mathbf q^{\mathrm{snap}}(K)
+
+\mathbf q^{\mathrm{par}}(\mathbf e).
+]
+
+That distinction is crucial.
+
+But it proves something substantial:
+
+> No theorem using only the mechanical transfer, centered nearest-lattice geometry, bounded residual coefficients, phasewise minimax, residual support density, or zero-run length can give generic exclusion.
+
+The transfer system itself admits canonical residuals of fixed support (4) whose agreement corridor has length (u-5), on arbitrarily large rows.
+
+Joint **legal realizability** is therefore not a technical detail. It is the only remaining place where a generic theorem can live.
+
+The displayed counterfamily should be algebra-checked in the repository before promotion, but its derivation is exact and short.
+
+---
+
+# 5. The analytically opaque band
+
+The computations and the unit-seam construction suggest defining the hard band by four properties.
+
+## Atomic unit-seam band
+
+A legal inverse-top lift ((K,\mathbf e)) belongs to the band when:
+
+[
+\mathbf s^{\mathrm{par}}(\mathbf e)>0
+\quad\text{coordinatewise},
+\tag{20}
+]
+
+[
+\mathbf e
+\text{ has no nonempty proper neutral top union},
+\tag{21}
+]
+
+[
+\operatorname{supp}\Delta\mathbf q
+\subseteq S,
+\qquad
+|S|=o(u)
+\quad\text{or }O(\log u),
+\tag{22}
+]
+
+and the complementary live corridor has
+
+[
+|h_I|=1.
+\tag{23}
+]
+
+Inside this band:
+
+* ORE has no component to extract, or every possible component union is nonneutral;
+* the integer pseudo-parent (\mathbf U^\sharp) satisfies the exact parent equation at all but (o(u)) phases;
+* every window wholly inside the long corridor sees exact agreement of the two quantizers;
+* the entire nonclosure is one primitive endpoint charge;
+* every additive global invariant is a presentation of the same class in (\mathbb Z/D\mathbb Z);
+* every proper open interval has no independent torsion obstruction.
+
+This is the strongest defensible version of “analytically intractable” at present:
+
+[
+\boxed{
+\text{the current linear-local framework is saturated on this band.}
+}
+]
+
+It does **not** mean no analytic proof can reach it. A nonlinear global theorem could. But that theorem cannot be another:
+
+* support or rank lower bound;
+* component-neutrality theorem;
+* positive-density mismatch theorem;
+* independent resultant or congruence;
+* bounded-radius CRT localization theorem;
+* Archimedean continuity or stability argument.
+
+The packet’s current unresolved interfaces already distinguish localization and pseudo-orbit departure from actual closure.  The seam band gives a concrete reason for that separation.
+
+---
+
+# 6. What the top-mask atlas says about ORE
+
+The absence of all neutral binary masks and component unions through (u=20) is not surprising from an entropy perspective.
+
+Even before legality,
+
+[
+#{\text{binary masks}}\le2^u,
+]
+
+whereas on hard rows
+
+[
+D
+\asymp
+\frac{2^n}{\operatorname{poly}(n)}
+\approx
+\frac{2^{1.585u}}{\operatorname{poly}(u)}.
+]
+
+A random map from binary masks into (\mathbb Z/D\mathbb Z) would be overwhelmingly zero-free. Legality only decreases the mask count.
+
+This is heuristic, not a theorem, but it changes the prior expectation:
+
+> Neutral binary top masks should be regarded as exceptional objects requiring proof of existence, not as generic consequences of many components.
+
+The exact legal bridge count is exponentially larger but still sparse relative to many ambient word spaces; the packet gives its rank distribution and total combinatorial scale. 
+
+I would now demote ORE from “likely closure theorem” to one of two possibilities:
+
+1. a rare exceptional reduction available only for specially forced exact collisions; or
+2. an empty mechanism, if one can prove the binary top-mask nonvanishing theorem
+   [
+   \mathbf e\ne0,\ \mathbf e\text{ legal}
+   \Longrightarrow
+   D\nmid\operatorname{Char}_a(\mathbf e).
+   ]
+
+Proving the latter would not close cycles. It would establish that top-component descent is fundamentally unavailable and force the theory toward direct image separation.
+
+---
+
+# 7. The strongest remaining analytic direction: bi-decoder exclusion
+
+Define the two residual codebooks
+
+[
+\mathcal Q_{\mathrm{snap}}
+:=
+\left{
+\mathbf q^{\mathrm{snap}}(K):
+K\text{ legal child}
+\right},
+]
+
+[
+\mathcal Q_{\mathrm{par}}
+:=
+\left{
+\mathbf q^{\mathrm{par}}(\mathbf e):
+\mathbf e\text{ legal top mask}
+\right}.
+]
+
+Positive closure is equivalent to a coupled intersection
+
+[
+\mathcal Q_{\mathrm{snap}}
+\cap
+\mathcal Q_{\mathrm{par}}
+\ne\varnothing.
+]
+
+The computations show that these two codebooks may have cross-Hamming distance (3) or (4). The abstract unit-seam family shows that the ambient transfer languages have asymptotic relative distance zero.
+
+Therefore a proof cannot rely on metric separation. It must prove **zero-error disjointness**.
+
+For a common residual (\mathbf q), there must simultaneously exist integer states (\mathbf m,\mathbf s) satisfying
+
+[
+\boxed{
+\mathsf A\mathbf m-\mathbf q
+============================
+
+\mathbf v(K)
+\in{1,2,4,\ldots}^u,
+}
+\tag{24}
+]
+
+[
+\boxed{
+\mathsf A\mathbf s-2\mathbf q
+=============================
+
+\mathbf e
+\in{0,1}^u,
+}
+\tag{25}
+]
+
+with:
+
+* the powers of (2) arising from a legal bridge profile;
+* (\mathbf e) a legal inverse-top mask;
+* both Green errors centered;
+* the bridge and mask coupled by the inverse-top geometry.
+
+This is the irreducible nonlinear core:
+
+[
+\boxed{
+\text{one bounded residual word cannot admit both a legal dyadic decoder and a legal binary-parity decoder.}
+}
+\tag{BDE}
+]
+
+A proof of BDE would be a genuine new principle. It would use information not contained in the cyclic character alone:
+
+* exact (2)-adic valuations of the dyadic source;
+* parity rounding of the binary source;
+* legality and nesting;
+* positivity;
+* perhaps (3)-adic endpoint reconstruction;
+* the incompatibility of the two decoder state languages.
+
+This is now the strongest single-step theorem I would pursue.
+
+---
+
+# 8. The other strong direction: full residual-tower first-hit exclusion
+
+A one-level quantizer collision is still closure-equivalent. The full height tower supplies additional correlated structure.
+
+For
+
+[
+L^{[h]}*t:=\min{L_t,h},
+\qquad
+\mathbf e^{[h]}:=\mathbf1*{{L\ge h}},
+]
+
+let
+
+[
+\mathbf q^{[h]}
+]
+
+be the canonical residual of the height-(h) truncation. Then
+
+[
+\boxed{
+\mathbf q^{[h]}
+===============
+
+\mathbf e^{[h]}
++
+2\mathbf q^{[h-1]}
+------------------
+
+\mathsf A\mathbf s^{[h]}
+}
+\tag{26}
+]
+
+for an integer rounding state (\mathbf s^{[h]}), or at the Green-error level,
+
+[
+\boxed{
+\boldsymbol\xi^{[h]}
+====================
+
+\operatorname{cent}
+\left(
+2\boldsymbol\xi^{[h-1]}
++
+\mathsf A^{-1}\mathbf e^{[h]}
+\right).
+}
+\tag{27}
+]
+
+The masks are nested:
+
+[
+\mathbf e^{[H]}
+\le
+\mathbf e^{[H-1]}
+\le\cdots\le
+\mathbf e^{[1]}.
+]
+
+A height-minimal cycle would produce
+
+[
+\mathbf q^{[h]}\ne0
+\quad(h<H),
+\qquad
+\mathbf q^{[H]}=0.
+\tag{28}
+]
+
+The cycle-facing lattice gap from the previous push gives a fixed separation from zero at every earlier level, followed by an exact final landing.
+
+This is a switched, nested, high-dimensional doubling system. It may support a nonlinear winding or first-hit invariant even though the final one-step condition does not.
+
+The residual tower is therefore the best alternative to BDE:
+
+[
+\boxed{
+\text{nested legal canonical residuals cannot first hit zero.}
+}
+\tag{RTH}
+]
+
+Unlike another cap-response bound, RTH retains all flat and transverse residual information.
+
+---
+
+# 9. Longer computations that would now be decisive
+
+Broad enumeration is no longer the best use of compute. Three targeted computations can determine whether the unit-seam band is a real legal obstruction or only an abstract transfer artifact.
+
+## A. Prescribed unit-seam legal-realizability solver
+
+Use the fixed template
+
+[
+\Delta^\star=(1,-2,1,0,1)
+]
+
+on a mechanical (10101) block, with all cyclic rotations and sign reversal.
+
+Start with coprime rows in the interval (12), including
+
+[
+(u,z)=(29,17),
+]
+
+then larger examples such as
+
+[
+(135,79),\quad
+(176,103),\quad
+(229,134),\quad
+(241,141).
+]
+
+Search exactly for legal (K,\mathbf e) satisfying
+
+[
+\boxed{
+\mathbf q^{\mathrm{snap}}(K)
+----------------------------
+
+# \mathbf q^{\mathrm{par}}(\mathbf e)
+
+\pm R^j\Delta^\star.
+}
+\tag{29}
+]
+
+A useful exact formulation introduces integer (\mathbf m,\mathbf s) and imposes
+
+[
+\mathsf A\mathbf m-\mathbf v(K)
+===============================
+
+\mathbf q,
+]
+
+[
+\mathsf A\mathbf s-\mathbf e
+============================
+
+2(\mathbf q-\Delta^\star),
+]
+
+together with the two centered Green-cell conditions and inverse-top legality.
+
+This should use CP-SAT, SMT, or branch-and-bound rather than uniform sampling.
+
+The outcomes are highly diagnostic:
+
+* **Repeated legal realizations:** establishes an actual asymptotic cross-distance-(4) band and largely rules out local/stability closure.
+* **Uniform failure:** identify the first failed constraint. That failure is likely the missing nonlinear decoder lemma.
+* **Only noncoprime realizations:** points to a sheet-sensitive separator.
+* **Only finite small-row realizations:** suggests a scale-dependent legal gap.
+
+## B. Primitive-seam hierarchy search
+
+For mechanical factors of increasing length, solve
+
+[
+\Theta_I(\boldsymbol\delta)=\pm1,
+\qquad
+\delta_t\in[-6,6]\cap\mathbb Z,
+]
+
+while minimizing:
+
+[
+|\operatorname{supp}\boldsymbol\delta|,
+\quad
+|\boldsymbol\delta|_\infty,
+\quad
+|I|.
+]
+
+Then test centeredness of the induced cyclic residual when the factor is embedded in close rows.
+
+This will determine whether the five-phase word is isolated or the first member of an infinite continued-fraction hierarchy of primitive seams.
+
+The important output is not a census. It is a finite grammar or recursion for all low-support unit seams.
+
+## C. Bi-decoder and residual-tower probe
+
+For the most adversarial legal near-matches, record:
+
+[
+\mathbf q^{[0]},\ldots,\mathbf q^{[H]},
+]
+
+all transition masks, and the two decoder states at each height.
+
+Test candidate invariants:
+
+* support and sign-change count;
+* seam charge (h);
+* winding of the centered Green orbit;
+* number of rounding-wall crossings;
+* (2)-adic valuation alignment;
+* monotonicity under nested masks;
+* whether zero has any legal predecessor in the finite transition graph.
+
+A useful relaxation ladder would be:
+
+1. free bounded residuals;
+2. centered transfer residuals;
+3. binary-parity realizable residuals;
+4. dyadic-bridge realizable residuals;
+5. jointly realizable nested towers.
+
+The layer at which zero predecessors disappear identifies the exact structure needed in the proof.
+
+---
+
+# 10. Strategic assessment
+
+The computations do narrow the theoretical situation significantly.
+
+### What now looks unlikely
+
+* ORE as a generic component-extraction theorem;
+* a positive lower bound on mismatch density;
+* a growing minimum Hamming distance between the two quantizer images;
+* a bounded zero-run theorem for canonical transfer residuals;
+* another independent linear congruence;
+* generic closure by proper-window CRT alone.
+
+### What remains plausible
+
+* a nonlinear **bi-decoder exclusion theorem**;
+* a **nested residual-tower first-hit theorem**;
+* a continued-fraction classification of all primitive seam circuits followed by legal-realizability exclusion;
+* direct global nonvanishing for the exceptional seam language.
+
+### The sharp tractability boundary
+
+If the prescribed unit-seam template is legally realizable on unbounded coprime rows and its proper windows remain fully compatible, then the current framework has reached a genuine boundary:
+
+[
+\boxed{
+\text{all local and linear data can be satisfied while only one global seam syndrome remains.}
+}
+]
+
+At that point, further bounds will not be the answer. Full closure would require a direct nonlinear theorem about the intersection of the legal dyadic and binary-parity decoder languages, or an equivalent global exponential-Diophantine nonvanishing theorem.
+
+If the unit seam fails legal realization uniformly, the failure should be far more valuable than another exclusion count: it would identify the first truly new invariant beyond the common (D)-character.
+
+The prescribed unit-seam solver is therefore the strongest next adversarial compute. It directly tests whether the analytically opaque band exists inside the **legal** search space rather than merely in the ambient transfer lattice.

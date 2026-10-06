@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "python": "3.13.5",
+  "domain": {
+    "max_u": 80,
+    "brute_max_u": 12,
+    "conditions": "u/2 < z < u; gcd(u,z)=1; 2**(u+z)-3**u>1"
+  },
+  "scope": "Height <= 1 geometric legal bridges across records; not an R1 witness or cycle search",
+  "row_count": 816,
+  "brute_rows": 18,
+  "enumerated_strings": 8140,
+  "legal_brute_strings": 3240,
+  "first_failure": null,
+  "code_sha256": "d11feba83d3abda2becd0a12d70f349ac41dbad5c5a6ae29ac4de19ac1e4655e",
+  "full_output_sha256": "43e99d77ac22af68a60dcdb7419f5fe9f31b3b35de797c6f9f4f8b84608d3cf3",
+  "full_output_bytes": 11395,
+  "full_output_status": "Local-only raw output; the registered command reproduces every row and its exact DP count. This repository summary is not the full output.",
+  "full_output_local_path": "/mnt/data/2026-09-25-cr05-COBR3-01-files/outcomes/height-one-language.json",
+  "row_schema": ["u", "z", "v2_of_exact_DP_count", "v3_of_exact_DP_count"],
+  "count_encoding": "Each raw-output count is 2**row[2] * 3**row[3], with cofactor independently checked as 1",
+  "verified": [
+    "Exact two-state dynamic count equals 2**(2*z-u)*3**(u-z-1)",
+    "Mechanical increments have a_0=0, a_1=a_(u-1)=1, and no cyclic 00",
+    "9*C*C*8**(u-z) == 2**(u+z)*9**(u-z)",
+    "Direct binary enumeration and gap-word injectivity on retained u<=12 rows"
+  ]
+}

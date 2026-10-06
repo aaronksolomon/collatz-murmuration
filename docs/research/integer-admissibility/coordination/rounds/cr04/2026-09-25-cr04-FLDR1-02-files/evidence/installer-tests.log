@@ -1,0 +1,14 @@
+test_divergent_target (__main__.InstallerTests.test_divergent_target) ... ok
+test_dry_run_and_idempotency (__main__.InstallerTests.test_dry_run_and_idempotency) ... ok
+test_id_collision (__main__.InstallerTests.test_id_collision) ... ok
+test_path_escape_and_symlink (__main__.InstallerTests.test_path_escape_and_symlink) ... ok
+test_preflight_race (__main__.InstallerTests.test_preflight_race) ... ok
+test_rollback_on_write_failure (__main__.InstallerTests.test_rollback_on_write_failure) ... ok
+test_source_drift (__main__.InstallerTests.test_source_drift) ... ok
+test_staged_conflict (__main__.InstallerTests.test_staged_conflict) ... ok
+test_tampered_payload (__main__.InstallerTests.test_tampered_payload) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.102s
+
+OK

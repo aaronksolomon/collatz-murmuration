@@ -1,0 +1,282 @@
+{
+  "started": "2026-09-25T08:01:51.324529-07:00",
+  "python": "3.13.5",
+  "source_sha256": "0dc9a65720b7fe0f58629a2cb6f372e0f1ccfeb2be41668a878f185e7b16b035",
+  "status": "complete",
+  "cutoff_checks": 63489,
+  "rows": [
+    {
+      "n": 65,
+      "u": 41,
+      "in_full_theorem_domain": false,
+      "R": 7,
+      "M": 5,
+      "c0": 27,
+      "c1": 14,
+      "anchor_count": 16,
+      "last_rise": 30,
+      "terminal_corridor": [
+        31,
+        40
+      ],
+      "terminal_length": 9,
+      "r": 2,
+      "e": 3,
+      "q1": 8,
+      "W2_limit": 24,
+      "mechanical_root_floor": 867,
+      "b": 12,
+      "ell_H": 13,
+      "ell_0": 11,
+      "source_subfamily_count": "10",
+      "source_subfamily_affine_dimension": 4,
+      "candidate_root_91": 199,
+      "candidate_is_not_an_R1_witness": true,
+      "D_bits": 59,
+      "D_sha256": "6271694a82dab7ca9d5c3a1df0a14158d55aec368f9ecb96b5ed35312d65f73a",
+      "rho_mechanical_sha256": "de914a1b88a761670a80d15e4f27357610bed73ee7c6b1bc5be4cee95132e85c",
+      "screens": {
+        "delta_le_one_over_u": true,
+        "H5_GAP": false,
+        "R_ge_coarse": true,
+        "R_over_n_ge_1_16": true,
+        "high_count_root_loss": true,
+        "metadata": true,
+        "G17_all_support": true,
+        "G1_all_support": true,
+        "G18_all_support_integer_lower_bound": true,
+        "zero_height_integer_lower_bound": true,
+        "entropy_primitive": true,
+        "observed_prefix_gate": true,
+        "candidate_91_in_original_window": true,
+        "candidate_original_pins": true,
+        "G25_at_91": true,
+        "W2_rejects_terminal": false
+      },
+      "profiles": [
+        {
+          "sha256_height_bytes": "0dccc0effe5ec550d4aaa2409c9c238ed82524e035ebe3dcd3ed4fc17f6e6a9f",
+          "physical_counts": [
+            42,
+            65
+          ],
+          "G17": [
+            true,
+            true
+          ],
+          "root_loss_gt_high_count": true,
+          "root_loss_gt_rise": true
+        },
+        {
+          "sha256_height_bytes": "b0461b8ba92b1198ada8eaa229f5378375a40420320aa953ef93a3a3657fbdd8",
+          "physical_counts": [
+            42,
+            65
+          ],
+          "G17": [
+            true,
+            true
+          ],
+          "root_loss_gt_high_count": true,
+          "root_loss_gt_rise": true
+        },
+        {
+          "sha256_height_bytes": "70f81b3f49fa019a427580fc878858a1ad24a6d48aa1818a69a58c92a582650c",
+          "physical_counts": [
+            42,
+            65
+          ],
+          "G17": [
+            true,
+            true
+          ],
+          "root_loss_gt_high_count": true,
+          "root_loss_gt_rise": true
+        }
+      ]
+    },
+    {
+      "n": 485,
+      "u": 306,
+      "in_full_theorem_domain": false,
+      "R": 48,
+      "M": 38,
+      "c0": 201,
+      "c1": 105,
+      "anchor_count": 98,
+      "last_rise": 227,
+      "terminal_corridor": [
+        228,
+        305
+      ],
+      "terminal_length": 77,
+      "r": 24,
+      "e": 38,
+      "q1": 12,
+      "W2_limit": 36,
+      "mechanical_root_floor": 72058,
+      "b": 18,
+      "ell_H": 19,
+      "ell_0": 18,
+      "source_subfamily_count": "35345263800",
+      "source_subfamily_affine_dimension": 37,
+      "candidate_root_91": 1279,
+      "candidate_is_not_an_R1_witness": true,
+      "D_bits": 476,
+      "D_sha256": "beadb9fab85c474d6bed9abb5c595477ddc87ca4aec378d00f684fe1a53be3a7",
+      "rho_mechanical_sha256": "3f7b0c6c1ddd36458ef42b85f2c0c32c7990083781fd9c6c423c6b79b76a3e6d",
+      "screens": {
+        "delta_le_one_over_u": true,
+        "H5_GAP": true,
+        "R_ge_coarse": true,
+        "R_over_n_ge_1_16": true,
+        "high_count_root_loss": true,
+        "metadata": true,
+        "G17_all_support": true,
+        "G1_all_support": true,
+        "G18_all_support_integer_lower_bound": true,
+        "zero_height_integer_lower_bound": true,
+        "entropy_primitive": true,
+        "observed_prefix_gate": true,
+        "candidate_91_in_original_window": true,
+        "candidate_original_pins": true,
+        "G25_at_91": true,
+        "W2_rejects_terminal": true
+      },
+      "profiles": [
+        {
+          "sha256_height_bytes": "2971431d0a549ac2eca2559d888e2636d09f42c3c39f532cfef64137a233ca4d",
+          "physical_counts": [
+            313,
+            485
+          ],
+          "G17": [
+            true,
+            true
+          ],
+          "root_loss_gt_high_count": true,
+          "root_loss_gt_rise": true
+        },
+        {
+          "sha256_height_bytes": "a825eecc5527482ca4bd375968381eb206a455625f91213db0476513d441c939",
+          "physical_counts": [
+            313,
+            485
+          ],
+          "G17": [
+            true,
+            true
+          ],
+          "root_loss_gt_high_count": true,
+          "root_loss_gt_rise": true
+        },
+        {
+          "sha256_height_bytes": "efb99d94e2eb301f95b0e0e94d0650622ac9e4ff2ae84348b1f54c256398dd2f",
+          "physical_counts": [
+            313,
+            485
+          ],
+          "G17": [
+            true,
+            true
+          ],
+          "root_loss_gt_high_count": true,
+          "root_loss_gt_rise": true
+        }
+      ]
+    },
+    {
+      "n": 24727,
+      "u": 15601,
+      "in_full_theorem_domain": true,
+      "R": 2428,
+      "M": 1987,
+      "c0": 10193,
+      "c1": 5408,
+      "anchor_count": 4858,
+      "last_rise": 11696,
+      "terminal_corridor": [
+        11697,
+        15600
+      ],
+      "terminal_length": 3903,
+      "r": 1299,
+      "e": 2058,
+      "q1": 19,
+      "W2_limit": 57,
+      "mechanical_root_floor": 206178386,
+      "b": 30,
+      "ell_H": 31,
+      "ell_0": 29,
+      "source_subfamily_count": "250771767682498745557399134118478807939047167027880559563429978272825851444758851482506764367653972848742333848204465826558081748395368691143172764469368391759189981007966598989009475527433033308472920169436296327913700853983889111674997445724344919675751680204063336923208845873322543266812335297091180656823939614517819747407877344958696662592258912448358417658890685217657663563080292793999705775201391386657677953824239948305563444929558020634592173902265741576703541929700495377415381655194983718478576110932328385896997812319857633291169259915908095453709022604302492263919296039782008260000",
+      "source_subfamily_affine_dimension": 1986,
+      "candidate_root_91": 68779,
+      "candidate_is_not_an_R1_witness": true,
+      "D_bits": 24712,
+      "D_sha256": "761b1ce62beece33389c26dfc948d96e1f330aae6399e40eeed13451fec1d2c4",
+      "rho_mechanical_sha256": "7ccffb5b1fc51782cf6c6d4f79b4aa4fb49193043142acacad62aeebf7f3cb62",
+      "screens": {
+        "delta_le_one_over_u": true,
+        "H5_GAP": true,
+        "R_ge_coarse": true,
+        "R_over_n_ge_1_16": true,
+        "high_count_root_loss": true,
+        "metadata": true,
+        "G17_all_support": true,
+        "G1_all_support": true,
+        "G18_all_support_integer_lower_bound": true,
+        "zero_height_integer_lower_bound": true,
+        "entropy_primitive": true,
+        "observed_prefix_gate": true,
+        "candidate_91_in_original_window": true,
+        "candidate_original_pins": true,
+        "G25_at_91": true,
+        "W2_rejects_terminal": true
+      },
+      "profiles": [
+        {
+          "sha256_height_bytes": "a91c855ae45194a432006fa079585d1fe100fd131bc881211239f7d80f4fad8c",
+          "physical_counts": [
+            15898,
+            24727
+          ],
+          "G17": [
+            true,
+            true
+          ],
+          "root_loss_gt_high_count": true,
+          "root_loss_gt_rise": true
+        },
+        {
+          "sha256_height_bytes": "a0838ede5cce96e7644733843b8c22d1bdd27783c4854fe8ffd830179a5562fb",
+          "physical_counts": [
+            15898,
+            24727
+          ],
+          "G17": [
+            true,
+            true
+          ],
+          "root_loss_gt_high_count": true,
+          "root_loss_gt_rise": true
+        },
+        {
+          "sha256_height_bytes": "d14fc6ffd8c28ee68de5318234903afb0ad0bba655b9a957b57ce2db48b4d51c",
+          "physical_counts": [
+            15898,
+            24727
+          ],
+          "G17": [
+            true,
+            true
+          ],
+          "root_loss_gt_high_count": true,
+          "root_loss_gt_rise": true
+        }
+      ]
+    }
+  ],
+  "failures": 0,
+  "finished": "2026-09-25T08:01:51.992798-07:00",
+  "elapsed_seconds": 0.6681296959999372
+}

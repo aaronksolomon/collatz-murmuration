@@ -1,0 +1,1254 @@
+## Main conclusion
+
+Pushing the most adversarial case first changes the proposed route in an important way.
+
+The dense-collision minimax construction is **not an independent obstruction**: it is exactly the ordinary nearest-lattice error of the original parent bridge. Thus the collision census was still useful—it measured a strong phasewise separation phenomenon—but the exact-zero test itself is algebraically identical to integer admissibility.
+
+The genuinely new formulation is instead an **all-height residual tower**. A hypothetical height-minimal cycle would give a sequence of canonical bounded residuals that stays a fixed distance from zero at every lower truncation and then hits zero exactly at the final top lift. That first-hit event is where the hardest analytic theorem should now be aimed.
+
+This is consistent with the packet’s overall diagnosis: the representations of closure are already largely reconciled, while exact-carry and integer-envelope rigidity remain open.  
+
+---
+
+# 1. Exact collapse of the dense-collision minimax
+
+Let (L) be a nonzero legal parent of height (H). Write
+
+[
+K_t=\min{L_t,H-1},
+\qquad
+J={t:L_t=H},
+\qquad
+e=\mathbf1_J.
+]
+
+Let
+
+[
+A:=\mathsf A_a^{\mathrm{br}}.
+]
+
+Use the child and parent source vectors
+
+[
+v^-:=\mathbf v(K),
+\qquad
+v^+:=\mathbf v(L).
+]
+
+They satisfy the exact top-clipping relation
+
+[
+\boxed{v^+=2v^--e.}
+\tag{1}
+]
+
+This is the source form underlying the packet’s positive top peel. 
+
+Define
+
+[
+\eta^\pm:=A^{-1}v^\pm,
+\qquad
+m^\pm:=\operatorname{nint}(\eta^\pm),
+\qquad
+q^\pm:=Am^\pm-v^\pm.
+]
+
+The compute’s collision source was
+
+[
+c^{\mathrm{col}}:=e+2q^-.
+]
+
+Using (q^-=Am^--v^-) and (1),
+
+[
+\begin{aligned}
+c^{\mathrm{col}}
+&=e+2Am^--2v^-\
+&=2Am^--v^+\
+&=A(2m^--\eta^+).
+\end{aligned}
+]
+
+Therefore
+
+[
+\boxed{
+A^{-1}c^{\mathrm{col}}=2m^--\eta^+.
+}
+\tag{2}
+]
+
+Because every coordinate of (\eta^+) has odd denominator dividing (D), no coordinate can be a half-integer. Hence nearest rounding commutes with subtraction from the integer vector (2m^-):
+
+[
+\widehat s
+:=
+\operatorname{nint}(A^{-1}c^{\mathrm{col}})
+===========================================
+
+2m^--m^+.
+\tag{3}
+]
+
+The compute’s secondary residual is consequently
+
+[
+\begin{aligned}
+\widehat q
+&:=A\widehat s-c^{\mathrm{col}}\
+&=A(2m^--m^+)-A(2m^--\eta^+)\
+&=A(\eta^+-m^+)\
+&=-q^+.
+\end{aligned}
+]
+
+Thus:
+
+[
+\boxed{
+\widehat q=-q^{\mathrm{snap}}(L).
+}
+\tag{4}
+]
+
+For the phase characters,
+
+[
+\operatorname{Char}_{a,t}(c^{\mathrm{col}})
+===========================================
+
+D(2m_t^--\eta_t^+).
+]
+
+Modulo (D), this is just the negative parent numerator. Therefore
+
+[
+\boxed{
+r_t^{\mathrm{near}}
+===================
+
+-\operatorname{cent}*D
+\operatorname{Char}*{a,t}(v^+).
+}
+\tag{5}
+]
+
+In particular,
+
+[
+\boxed{
+\mu(K,J)
+========
+
+# |m^+-\eta^+|_\infty
+
+\operatorname{dist}_\infty
+\left(A^{-1}v(L),\mathbb Z^u\right).
+}
+\tag{6}
+]
+
+Finally,
+
+[
+\boxed{
+c^{\mathrm{col}}\in A\mathbb Z^u
+\iff
+\eta^+\in\mathbb Z^u
+\iff
+L\text{ is integer-admissible}.
+}
+\tag{7}
+]
+
+## Interpretation
+
+The compute’s objects have the following exact meaning:
+
+* the zero collision test is the parent’s ordinary admissibility test;
+* (\mu) is the parent’s phasewise nearest-lattice distance;
+* (\widehat q) is the negative parent snap residual;
+* the universal bound (|\widehat q|_\infty\le3) is the ordinary bounded canonical residual theorem;
+* the (d_0=1) cases are parent sources whose rooted character misses (D\mathbb Z) by one, while other rotations amplify that miss toward (D/2).
+
+This is another manifestation of the packet’s warning that many exact closure presentations are unit-equivalent rather than independent obstructions. 
+
+The collapse does not make the compute uninformative. It says the compute measured a potentially important **legal-source lattice gap**, but not a new top-lift realizability gate.
+
+---
+
+# 2. The (1/6) tube: exact normal form, but not a universal theorem
+
+Let (v\in\mathbb Z^u) be any integer source and put
+
+[
+\eta=A^{-1}v,
+\qquad
+m=\operatorname{nint}(\eta),
+\qquad
+\xi=m-\eta,
+\qquad
+q=Am-v=A\xi.
+]
+
+Suppose
+
+[
+|\xi|_\infty<\frac16.
+]
+
+Then
+
+[
+q_t=2^{a_t+1}\xi_{t+1}-3\xi_t.
+]
+
+If (a_t=0),
+
+[
+|q_t|<\frac56,
+]
+
+so
+
+[
+q_t=0.
+]
+
+If (a_t=1),
+
+[
+|q_t|<\frac76,
+]
+
+so
+
+[
+q_t\in{-1,0,1}.
+]
+
+Hence
+
+[
+\boxed{
+\operatorname{supp}q\subseteq{t:a_t=1},
+\qquad
+q_t\in{-1,1}\text{ on its support}.
+}
+\tag{8}
+]
+
+At (q_t=1),
+
+[
+-\frac16<\xi_t<-\frac19,
+\qquad
+\frac18<\xi_{t+1}<\frac16.
+]
+
+At (q_t=-1),
+
+[
+\frac19<\xi_t<\frac16,
+\qquad
+-\frac16<\xi_{t+1}<-\frac18.
+]
+
+Therefore nonzero residual signs alternate cyclically.
+
+Let (p_i,p_{i+1}) be consecutive residual phases, and define
+
+[
+\ell_i=p_{i+1}-p_i,
+\qquad
+N_i=\sum_{t=p_i}^{p_{i+1}-1}(a_t+1).
+]
+
+Writing (q_{p_i}=\sigma_i) and
+
+[
+\xi_{p_i}=-\sigma_i y_i,
+\qquad
+\frac19<y_i<\frac16,
+]
+
+iteration gives
+
+[
+\boxed{
+3^{\ell_i}y_i+2^{N_i}y_{i+1}=3^{\ell_i-1}.
+}
+\tag{9}
+]
+
+Equivalently,
+
+[
+\boxed{
+y_i+\lambda_i y_{i+1}=\frac13,
+\qquad
+\lambda_i=\frac{2^{N_i}}{3^{\ell_i}}.
+}
+\tag{10}
+]
+
+The interval bounds force
+
+[
+\boxed{
+1<\lambda_i<2.
+}
+\tag{11}
+]
+
+Consequently,
+
+[
+\boxed{
+0<N_i-\ell_i\log_2 3<1,
+\qquad
+N_i=\left\lceil\ell_i\log_2 3\right\rceil.
+}
+\tag{12}
+]
+
+Thus every thin-tube nonzero torsion point decomposes the row into proper positive closest-row blocks.
+
+This part of the earlier proposal is correct.
+
+---
+
+## But the transfer-only (1/6) theorem is false
+
+There are strict cycle-facing rows supporting nonzero torsion points with norm below (1/6).
+
+Take
+
+[
+(u,z,n)=(17,11,28),
+\qquad
+D=2^{28}-3^{17}=139295293,
+]
+
+with mechanical word
+
+[
+a=(0,1,0,1,1,0,1,1,0,1,1,0,1,1,0,1,1).
+]
+
+Let
+
+[
+q_3=1,\qquad q_6=-1,\qquad q_9=1,\qquad q_{12}=-1,
+]
+
+and all other (q_t=0). Define (x=r/D), where
+
+```text
+r = (
+ -11359440, -17039160, -12779370, -19169055,
+  20447032,  15335274,  23002911, -17571640,
+ -13178730, -19768095,  19997752,  14998314,
+  22497471, -17950720, -13463040, -20194560,
+ -15145920
+).
+```
+
+Direct substitution gives
+
+[
+2^{a_t+1}r_{t+1}-3r_t=Dq_t
+]
+
+cyclically. Hence
+
+[
+Ax=q,
+]
+
+while
+
+[
+|x|_\infty
+==========
+
+\frac{23002911}{139295293}
+\approx0.165137748
+<
+\frac16.
+]
+
+This is not asserted to arise from a legal dyadic bridge source. It proves:
+
+[
+\boxed{
+\text{mechanical transfer dynamics alone cannot prove }\mu\ge\frac16.
+}
+\tag{13}
+]
+
+A (1/6) theorem, if true on legal bridges, must use the special source condition
+
+[
+v_t=2^{H-L_t}
+]
+
+and bridge legality. It cannot come only from the centered torus recurrence.
+
+---
+
+# 3. A genuine cycle-facing gap: (9/59)
+
+Although (1/6) is false in the unrestricted transfer lattice, the cycle-facing slope gives a stronger universal gap than (1/7).
+
+Every cycle-facing row satisfies
+
+[
+\frac12<\frac zu<\frac23.
+]
+
+
+
+For its lower-mechanical word:
+
+* there is no factor (00), because (2z/u>1);
+* there is no factor (111), because (3z/u<2).
+
+Suppose again that a nonzero centered torsion point satisfies
+
+[
+|\xi|_\infty<\frac16.
+]
+
+Choose (t) with (q_t=\sigma\in{-1,1}). From the thin-tube analysis, after the impulse the magnitude is
+
+[
+z_t:=|\xi_{t+1}|
+================
+
+\frac{1-3|\xi_t|}{4}
+\in\left(\frac18,\frac16\right).
+]
+
+If (a_{t+1}=0), the next homogeneous step multiplies by (3/2), giving magnitude (>3/16), impossible. Hence
+
+[
+a_ta_{t+1}=11.
+]
+
+Since (111) is forbidden,
+
+[
+a_{t+2}=0.
+]
+
+An opposite impulse at (t+1) is also impossible, because its post-impulse magnitude remains (>1/8), and the following (a_{t+2}=0) step again exits the (1/6) tube. Therefore
+
+[
+q_{t+1}=q_{t+2}=0.
+]
+
+The mandatory local pattern is thus
+
+[
+\boxed{
+(a_t,a_{t+1},a_{t+2})=(1,1,0),
+\qquad
+(q_t,q_{t+1},q_{t+2})=(\sigma,0,0).
+}
+\tag{14}
+]
+
+Put
+
+[
+y:=|\xi_t|\in\left(\frac19,\frac16\right).
+]
+
+After the impulse and the mandatory residual-free (10) tail, the magnitude is
+
+[
+\frac98\frac{1-3y}{4}
+=====================
+
+\frac{9(1-3y)}{32}.
+]
+
+Hence the local orbit contains magnitudes at least
+
+[
+\max\left{
+y,\frac{9(1-3y)}{32}
+\right}.
+]
+
+The minimum occurs when the two quantities are equal:
+
+[
+y=\frac{9(1-3y)}{32},
+]
+
+so
+
+[
+59y=9.
+]
+
+Therefore
+
+[
+\boxed{
+q\ne0
+\Longrightarrow
+\operatorname{dist}_\infty(A^{-1}q,\mathbb Z^u)
+\ge\frac9{59}.
+}
+\tag{15}
+]
+
+This holds for every integer source class on every cycle-facing mechanical row.
+
+Numerically,
+
+[
+\frac9{59}\approx0.15254237,
+]
+
+which improves the unconditional (1/7) gap.
+
+This is a clean promotion candidate.
+
+---
+
+## Upper-best rows give the stronger (1/6) gap
+
+Let
+
+[
+\alpha=\log_2 3,
+\qquad
+\varepsilon=n-u\alpha.
+]
+
+If a nonzero point lies in the (1/6) tube, equations (10)–(12) give a decomposition
+
+[
+(n,u)=\sum_i(N_i,\ell_i)
+]
+
+with
+
+[
+N_i=\lceil\alpha\ell_i\rceil,
+\qquad
+0<N_i-\alpha\ell_i<\varepsilon.
+]
+
+Therefore, if the row satisfies the strict upper-best condition
+
+[
+\boxed{
+\varepsilon
+<
+\lceil\alpha\ell\rceil-\alpha\ell
+\quad
+\text{for every }1\le\ell<u,
+}
+\tag{16}
+]
+
+then no nonzero (1/6)-tube point exists.
+
+Thus on such rows,
+
+[
+\boxed{
+q=0
+\quad\text{or}\quad
+\operatorname{dist}_\infty(A^{-1}q,\mathbb Z^u)\ge\frac16.
+}
+\tag{17}
+]
+
+This closes the thin transfer branch on upper best approximants, but it still does not exclude the zero class.
+
+---
+
+# 4. Why the puncture route is not yet viable
+
+The original proposed pair was:
+
+1. prove a nonzero minimax gap;
+2. show an exact zero has a nearby legal nonzero perturbation inside the forbidden tube.
+
+The collapse theorem shows that the second step is much stronger than it first appeared.
+
+A legal perturbation of an exact collision is simply a neighboring legal bridge whose ordinary Green repayment is unusually close to (\mathbb Z^u). There is no automatic continuity: legal cell moves can make an order-one jump in the quotient torus.
+
+Moreover:
+
+* the unrestricted (1/6) theorem is false;
+* on upper-best rows, the transfer lattice itself has no nonzero point in the (1/6) tube;
+* therefore a universal puncture into that tube cannot follow from transfer geometry alone.
+
+A puncture theorem might still be true for a specially balanced legal pair of moves, but it would need a precise theorem using the legal cell poset or top-component structure. Without that, “an exact zero has a nearby forbidden nonzero class” is effectively another closure-equivalent assertion.
+
+I would therefore not use puncturability as the primary next target.
+
+---
+
+# 5. The genuinely new object: the residual tower
+
+For a fixed legal bridge (L) of height (H), define every truncation
+
+[
+L^{[h]}_t:=\min{L_t,h},
+\qquad
+0\le h\le H.
+]
+
+Let
+
+[
+e^{[h]}:=\mathbf1_{{L\ge h}},
+]
+
+and homogenize each truncated source at its own height:
+
+[
+v^{[h]}_t
+=========
+
+# 2^{h-L^{[h]}_t}
+
+2^{(h-L_t)_+}.
+]
+
+Then
+
+[
+\boxed{
+v^{[h]}=2v^{[h-1]}-e^{[h]}.
+}
+\tag{18}
+]
+
+Define
+
+[
+\eta^{[h]}:=A^{-1}v^{[h]},
+\qquad
+m^{[h]}:=\operatorname{nint}(\eta^{[h]}),
+]
+
+[
+q^{[h]}:=Am^{[h]}-v^{[h]},
+\qquad
+\xi^{[h]}:=m^{[h]}-\eta^{[h]}=A^{-1}q^{[h]}.
+]
+
+Put
+
+[
+c^{[h]}:=e^{[h]}+2q^{[h-1]}.
+]
+
+The same collapse calculation now gives
+
+[
+A^{-1}c^{[h]}
+=============
+
+2m^{[h-1]}-\eta^{[h]}.
+]
+
+Let
+
+[
+s^{[h]}
+:=
+\operatorname{nint}(A^{-1}c^{[h]})
+==================================
+
+2m^{[h-1]}-m^{[h]}.
+]
+
+Then
+
+[
+\boxed{
+q^{[h]}
+=======
+
+e^{[h]}+2q^{[h-1]}-As^{[h]}.
+}
+\tag{19}
+]
+
+At the error level, with
+
+[
+\alpha^{[h]}:=A^{-1}e^{[h]},
+]
+
+one obtains the coordinatewise toral recursion
+
+[
+\boxed{
+\xi^{[h]}
+=========
+
+\operatorname{cent}
+\left(
+2\xi^{[h-1]}+\alpha^{[h]}
+\right).
+}
+\tag{20}
+]
+
+The forcing masks are nested:
+
+[
+e^{[H]}\subseteq e^{[H-1]}\subseteq\cdots\subseteq e^{[1]}.
+]
+
+## Minimal-cycle consequence
+
+Choose a hypothetical positive integral bridge lexicographically minimal by:
+
+1. height (H);
+2. number of top cells.
+
+Then
+
+[
+q^{[H]}=0,
+]
+
+while
+
+[
+q^{[h]}\ne0
+\qquad
+(1\le h<H).
+]
+
+On a cycle-facing row, (15) gives
+
+[
+\boxed{
+|\xi^{[h]}|_\infty\ge\frac9{59}
+\qquad
+(1\le h<H).
+}
+\tag{21}
+]
+
+Thus a minimal cycle would produce a first-hitting residual orbit
+
+[
+\boxed{
+\text{outside the fixed }9/59\text{ ball at every lower level}
+\quad\longrightarrow\quad
+0\text{ exactly at level }H.
+}
+\tag{22}
+]
+
+This is stronger and more faithful than a single top-peel pseudocycle. It records every scale of the bridge.
+
+It also shows why perturbative reasoning is unlikely to suffice: the final closure is a discontinuous exact landing, not a limit of residuals tending to zero.
+
+---
+
+# 6. Exact structure of the final hit
+
+At (h=H), write
+
+[
+e:=e^{[H]},
+\qquad
+q:=q^{[H-1]},
+\qquad
+s:=s^{[H]}.
+]
+
+Since (q^{[H]}=0), equation (19) becomes
+
+[
+\boxed{
+e+2q=As.
+}
+\tag{23}
+]
+
+Also,
+
+[
+s=\alpha+2\xi,
+\qquad
+\alpha=A^{-1}e>0,
+\qquad
+-\frac12<\xi_t<\frac12.
+]
+
+Therefore
+
+[
+s_t>-1.
+]
+
+Since (s) is integral,
+
+[
+\boxed{s\in\mathbb Z_{\ge0}^u.}
+\tag{24}
+]
+
+Because (A\equiv I\pmod2),
+
+[
+\boxed{s_t\equiv e_t\pmod2.}
+\tag{25}
+]
+
+In particular,
+
+[
+t\in J\Longrightarrow s_t\ge1\text{ and odd}.
+]
+
+Moreover,
+
+[
+s_t<1+|(A^{-1}\mathbf1)_t|,
+]
+
+so the packet’s zero-gap estimate makes the state range polynomial in (n), and its logarithm (O(\log n)). 
+
+---
+
+# 7. Dense-or-component dichotomy
+
+Let
+
+[
+c:=e+2q=As.
+]
+
+## Zero-free state
+
+Suppose
+
+[
+s_t>0
+\quad\text{for every }t.
+]
+
+If (c_t=0) on a cyclic interval (I=[p,p+\ell)), then
+
+[
+2^{N_I}s_{p+\ell}=3^\ell s_p.
+]
+
+Therefore
+
+[
+2^{N_I}\mid s_p.
+]
+
+Since (N_I\ge\ell) and (s_p<Y_{\mathrm{hit}}),
+
+[
+\boxed{
+\ell<\log_2Y_{\mathrm{hit}}=O(\log n).
+}
+\tag{26}
+]
+
+Thus
+
+[
+\boxed{
+s>0
+\Longrightarrow
+\operatorname{supp}(e+2q)
+\text{ is }O(\log n)\text{-syndetic}.
+}
+\tag{27}
+]
+
+This is the truly dense exact branch.
+
+## State with zero plateaus
+
+Suppose instead that (s) has positive components
+
+[
+I_1,\ldots,I_r.
+]
+
+For each component, let
+
+[
+s^{(j)}:=s\mathbf1_{I_j},
+\qquad
+e^{(j)}:=e\mathbf1_{I_j},
+]
+
+and define
+
+[
+\boxed{
+q^{(j)}
+:=
+\frac{As^{(j)}-e^{(j)}}2.
+}
+\tag{28}
+]
+
+Because (A\equiv I\pmod2) and (s^{(j)}\equiv e^{(j)}\pmod2), each (q^{(j)}) is integral. The source supports are disjoint and
+
+[
+\boxed{
+q=\sum_jq^{(j)},
+\qquad
+e^{(j)}+2q^{(j)}=As^{(j)}.
+}
+\tag{29}
+]
+
+Each (e^{(j)}) is a union of complete temporal components of the parent top set (J), hence represents a legal partial top lowering.
+
+The component walls are finite.
+
+At an entry (p-1\to p),
+
+[
+s_{p-1}=0,\qquad s_p>0,
+]
+
+one has
+
+[
+q_{p-1}=2^{a_{p-1}}s_p.
+]
+
+Thus the only possibilities are
+
+[
+\begin{array}{c|c|c}
+a_{p-1}&s_p&q_{p-1}\
+\hline
+0&1&1\
+0&2&2\
+1&1&2.
+\end{array}
+\tag{30}
+]
+
+At an exit (r\to r+1),
+
+[
+s_r>0,\qquad s_{r+1}=0,
+]
+
+and
+
+[
+-3s_r=e_r+2q_r.
+]
+
+Hence
+
+[
+\begin{array}{c|c|c}
+s_r&e_r&q_r\
+\hline
+1&1&-2\
+2&0&-3,
+\end{array}
+\tag{31}
+]
+
+with the second case possible only when (a_r=1).
+
+So every zero plateau is bracketed by one of a finite number of exact entry and exit walls.
+
+---
+
+# 8. A new quantitative atomicity condition
+
+Take a nonempty union (F) of positive components of (s), and put
+
+[
+s_F:=\sum_{j\in F}s^{(j)},
+\qquad
+e_F:=\sum_{j\in F}e^{(j)},
+\qquad
+q_F:=\sum_{j\in F}q^{(j)}.
+]
+
+Then
+
+[
+\boxed{
+e_F+2q_F=As_F.
+}
+\tag{32}
+]
+
+Assume (e_F\ne0). Since (e_F) is a union of complete parent-top components, lowering those components is legal.
+
+If
+
+[
+q_F\in A\mathbb Z^u,
+]
+
+then (32) implies
+
+[
+e_F\in A\mathbb Z^u.
+]
+
+Starting from the exact parent, lowering those top components would then produce:
+
+* a same-height exact bridge with fewer top cells, if (e_F\ne e);
+* a lower-height exact bridge, if (e_F=e).
+
+Both contradict the lexicographic minimality of the parent.
+
+Therefore
+
+[
+q_F\notin A\mathbb Z^u.
+]
+
+Applying the cycle-facing lattice gap (15),
+
+[
+\boxed{
+\operatorname{dist}_\infty
+\left(
+A^{-1}q_F,\mathbb Z^u
+\right)
+\ge\frac9{59}
+}
+\tag{33}
+]
+
+for every nonempty top-containing component union (F).
+
+Since
+
+[
+A^{-1}q_F
+=========
+
+\frac{s_F-A^{-1}e_F}{2},
+]
+
+this is equivalently
+
+[
+\boxed{
+\operatorname{dist}_\infty
+\left(
+A^{-1}e_F,,
+s_F+2\mathbb Z^u
+\right)
+\ge\frac{18}{59}.
+}
+\tag{34}
+]
+
+This is a genuine new restriction on an adversarial exact collision:
+
+> Every proper top-containing component sum must remain uniformly far from its required parity lattice, even though the complete collection lands exactly in the parent closure relation.
+
+That is an ordered, vector-valued atomic cancellation condition.
+
+---
+
+# 9. The strongest remaining theorem
+
+The most direct proof target is now:
+
+## Ordered residual extraction theorem
+
+For every cycle-facing first-hit residual configuration
+
+[
+q^{[H]}=0,
+\qquad
+q^{[H-1]}\ne0,
+]
+
+with final state decomposition (28), prove that some nonempty top-containing proper component union (F) satisfies
+
+[
+\boxed{
+\operatorname{dist}_\infty
+\left(
+A^{-1}q_F,\mathbb Z^u
+\right)
+<
+\frac9{59}.
+}
+\tag{ORE}
+]
+
+By (33), this would force
+
+[
+q_F\in A\mathbb Z^u,
+]
+
+hence
+
+[
+e_F\in A\mathbb Z^u,
+]
+
+and therefore a smaller exact bridge.
+
+This is a sharper target than:
+
+* repeated local windows;
+* ordinary zero-source holonomy;
+* abstract APS circuit integrality;
+* nonzero phase minimax bounds.
+
+It asks for a proper ordered partial cancellation in the **Green metric** induced by (A^{-1}).
+
+---
+
+## Why this theorem is difficult
+
+The full error is centered:
+
+[
+A^{-1}q
+=======
+
+\sum_jA^{-1}q^{(j)}
+\in
+\left(-\frac12,\frac12\right)^u.
+]
+
+But an individual or partial sum may lie far outside that cube. The components can cancel through the global near-singular Green kernel.
+
+Thus one cannot infer
+
+[
+\left|
+\sum_jA^{-1}q^{(j)}
+\right|_\infty<\frac12
+]
+
+implies a proper partial sum is small. This is a high-dimensional ordered discrepancy problem.
+
+And even an arithmetic proper zero is not automatically a legal deletion—the packet explicitly records that obstruction. 
+
+The special features that ORE must use are:
+
+* temporal ordering of the components;
+* entry and exit wall list (30)–(31);
+* positivity of each state component (s^{(j)});
+* nested legal superlevel sets from the residual tower;
+* the mechanical (110/10) run structure;
+* top-component legality;
+* first-hit minimality.
+
+A generic Steinitz or zero-sum theorem will not suffice.
+
+---
+
+# 10. The hardest surviving counterconfiguration
+
+The exact adversarial object is now considerably sharper.
+
+A counterexample to the proposed tractability route would have:
+
+[
+q^{[H]}=0,
+\qquad
+|A^{-1}q^{[h]}|_\infty\ge\frac9{59}
+\quad(h<H),
+]
+
+and at the last step
+
+[
+e+2q^{[H-1]}=As,
+\qquad
+s\ge0,
+\qquad
+s\equiv e\pmod2.
+]
+
+It would additionally satisfy one of two regimes.
+
+### Multi-component atomic regime
+
+The state (s) has several positive components, but every nonempty top-containing proper component union obeys
+
+[
+\operatorname{dist}_\infty
+\left(
+A^{-1}q_F,\mathbb Z^u
+\right)
+\ge\frac9{59}.
+]
+
+Thus all proper ordered cancellations remain noncanonical, and exact cancellation appears only globally.
+
+### Single-component dense regime
+
+The state is positive on one cyclic component—possibly everywhere—and
+
+[
+\operatorname{supp}(e+2q)
+]
+
+has no gap longer than (O(\log n)). There is no component cut to exploit, all short windows may be phase-distinguishing, and every proper affine return fails at the rational-state level.
+
+The compute’s findings about unique short windows, ubiquitous nearest-state returns, and absent rational-state returns are consistent with the second regime. They suggest that repeated nearest states are too coarse; any cut theorem must retain the fractional Green state.
+
+The packet’s existing CRT windows likewise localize an integer candidate without excluding it. 
+
+---
+
+# 11. Present theoretical judgment
+
+The strongest push yields four conclusions.
+
+First, the snap–lift minimax source is an exact conjugate of the parent’s ordinary snap residual. It should be retained as a useful diagnostic, but not treated as a new independent closure gate.
+
+Second, phasewise separation can be improved analytically on the cycle-facing corridor:
+
+[
+\boxed{
+q\notin A\mathbb Z^u
+\Longrightarrow
+\operatorname{dist}_\infty(A^{-1}q,\mathbb Z^u)\ge\frac9{59}.
+}
+]
+
+Third, the proposed universal (1/6) transfer theorem is false. A legal-source (1/6) theorem remains possible, but it would have to use the dyadic bridge source essentially.
+
+Fourth, the most faithful new closure target is no longer puncturability. It is:
+
+[
+\boxed{
+\text{a nested canonical residual tower cannot first hit zero.}
+}
+]
+
+The hardest concrete subtheorem is ordered residual extraction, ORE. It asks dense global cancellation to emit a proper Green-small, legally aligned component. If ORE fails, the failure should produce the exact counterconfiguration showing why the current framework stalls: a globally atomic bounded residual circuit in which every proper ordered piece remains at least (9/59) from the transfer lattice.
+
+That is now the clearest analytic boundary between a tractable descent theorem and genuinely irreducible global coordination.

@@ -1,0 +1,207 @@
+{
+  "checkpoints": [
+    {
+      "counters": {
+        "child_patterns": 14
+      },
+      "phase": "A: rational pressure and root-three control"
+    },
+    {
+      "counters": {
+        "child_patterns": 14,
+        "core_rows": 816,
+        "cyclic_no111_checks": 8743,
+        "excluded_slope_rows": 654,
+        "mechanical_root_identities": 816
+      },
+      "phase": "B: reversed mechanical series and slope words"
+    },
+    {
+      "counters": {
+        "child_patterns": 14,
+        "core_rows": 816,
+        "covering_dp_checks": 123723,
+        "cyclic_no111_checks": 8743,
+        "excluded_slope_rows": 654,
+        "independent_covering_tree_checks": 27293,
+        "mechanical_root_identities": 816
+      },
+      "phase": "C: mechanically conditioned coverings"
+    },
+    {
+      "counters": {
+        "binary_profiles": 2202,
+        "child_patterns": 14,
+        "core_rows": 816,
+        "covering_dp_checks": 123723,
+        "cyclic_no111_checks": 8743,
+        "excluded_slope_rows": 654,
+        "forward_partition_checks": 24817,
+        "independent_covering_tree_checks": 27293,
+        "mechanical_profiles": 5,
+        "mechanical_root_identities": 816,
+        "physical_length_checks": 31762,
+        "rank_transfers": 2197,
+        "record_union_checks": 13842,
+        "window_checks": 71370
+      },
+      "phase": "D: exact binary records and cyclic forward arrangement"
+    },
+    {
+      "counters": {
+        "arrangement_checks": 6,
+        "binary_profiles": 2202,
+        "child_patterns": 14,
+        "core_rows": 816,
+        "covering_dp_checks": 123723,
+        "cyclic_no111_checks": 8743,
+        "excluded_slope_rows": 654,
+        "forward_partition_checks": 24817,
+        "independent_covering_tree_checks": 27293,
+        "mechanical_profiles": 5,
+        "mechanical_root_identities": 816,
+        "physical_length_checks": 31762,
+        "rank_transfers": 2197,
+        "record_union_checks": 13842,
+        "window_checks": 71370
+      },
+      "phase": "E: forward arrangement cannot be replaced by counts"
+    }
+  ],
+  "counters": {
+    "arrangement_checks": 6,
+    "binary_profiles": 2202,
+    "child_patterns": 14,
+    "core_rows": 816,
+    "covering_dp_checks": 123723,
+    "cyclic_no111_checks": 8743,
+    "excluded_slope_rows": 654,
+    "forward_partition_checks": 24817,
+    "independent_covering_tree_checks": 27293,
+    "mechanical_profiles": 5,
+    "mechanical_root_identities": 816,
+    "physical_length_checks": 31762,
+    "rank_transfers": 2197,
+    "record_union_checks": 13842,
+    "window_checks": 71370
+  },
+  "details": {
+    "abstract_arrangement_control": {
+      "long_link_count": 2,
+      "rise_count": 12,
+      "scope": "abstract same-multiset control, not a mechanically legal or R1 witness",
+      "spacings": [
+        [
+          6,
+          2,
+          2,
+          2,
+          2,
+          2,
+          6,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          6,
+          6,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      ],
+      "tests": [
+        {
+          "clustered": {
+            "eligible": 9,
+            "sigmas": [
+              2,
+              1
+            ]
+          },
+          "q": 4,
+          "separated": {
+            "eligible": 8,
+            "sigmas": [
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "clustered": {
+            "eligible": 7,
+            "sigmas": [
+              4,
+              1
+            ]
+          },
+          "q": 8,
+          "separated": {
+            "eligible": 4,
+            "sigmas": [
+              4,
+              4
+            ]
+          }
+        },
+        {
+          "clustered": {
+            "eligible": 5,
+            "sigmas": [
+              6,
+              1
+            ]
+          },
+          "q": 12,
+          "separated": {
+            "eligible": 0,
+            "sigmas": [
+              6,
+              6
+            ]
+          }
+        }
+      ],
+      "total_length": 32
+    },
+    "admissible_slope_row_count": 162,
+    "distinct_record_window_unions": 8820,
+    "pressure": {
+      "maximum_child_weight": "2439723/2476099",
+      "r": "19/11",
+      "slope_5_over_3_root": "23/5",
+      "unrestricted_child_weight": "3269662/2476099"
+    }
+  },
+  "elapsed_seconds": 1.109017,
+  "failure": null,
+  "limits": {
+    "dp_checks": 2000000,
+    "max_q": 24,
+    "max_u": 80,
+    "profile_max_u": 14,
+    "profiles": 25000,
+    "seconds": 40.0,
+    "window_checks": 5000000
+  },
+  "not_tested": [
+    "full R1 feasibility",
+    "integer roots or cycle existence",
+    "asymptotic MA4 onset",
+    "independent semantic review"
+  ],
+  "python": "3.13.5",
+  "source_sha256": "bee211b79a2ee80ab54098efbaa10f89723425fc50ceebcf56d7c42fca771971",
+  "status": "complete"
+}

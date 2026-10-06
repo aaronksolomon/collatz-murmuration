@@ -1,0 +1,4 @@
+#!/bin/zsh
+set -euo pipefail
+cd USER_HOME/Desktop/Projects/collatz
+exec .venv/bin/python -m tools.probe_dx_envelope --output working_data/direct_exclusion/DX-R0T-01 >> working_data/direct_exclusion/DX-R0T-01.log 2>&1

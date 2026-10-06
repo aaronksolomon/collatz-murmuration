@@ -1,0 +1,7 @@
+{
+  "event": "resource_limit",
+  "stage": "narrow",
+  "status": "stopped",
+  "ceiling_seconds": 40,
+  "reason": "Full cyclic numerator walk exceeded the optional stage ceiling. Revised independent route evaluates only the fixed required head/tail coordinates from exact whole-word numerators; no all-edge replay claim."
+}

@@ -1,0 +1,727 @@
+Yes. The proof target is now specific enough that computation can test its vulnerable joints rather than merely search for exact zeros.
+
+The useful probes should ask:
+
+[
+\text{Can a dense bounded-source collision avoid recurrence, reduction, and local inconsistency?}
+]
+
+The packet already isolates integer-envelope closure and permanent nonrejoining as unresolved, while proper-window CRT currently gives localization without exclusion.  
+
+I would run the following probes in roughly this order.
+
+---
+
+## 1. Exact snap–lift collision census
+
+This is the indispensable baseline.
+
+For every legal bridge (K) in a manageable domain:
+
+1. compute
+   [
+   \eta=A^{-1}v(K),\qquad
+   m=\operatorname{nint}(\eta),\qquad
+   q=Am-v;
+   ]
+2. enumerate every nonempty legal inverse-top set (J);
+3. test
+   [
+   e^J+2q\in A\mathbb Z^u;
+   ]
+4. when it holds, recover
+   [
+   s=A^{-1}(e^J+2q).
+   ]
+
+Record separately:
+
+[
+r_q:=|\operatorname{supp}q|,
+\qquad
+r_c:=|\operatorname{supp}(e^J+2q)|,
+\qquad
+|J|,
+\qquad
+\min s,\max s,
+]
+
+together with primitivity, height, descent rank, top-component count, and cycle-facing status.
+
+### Why this comes first
+
+The earlier probes separately tested:
+
+* abstract APS circuit realizability;
+* legal nearest-shadow valuation geometry.
+
+They did not test the exact collision condition required by an inverse top peel.
+
+Possible outcomes:
+
+* **No collisions at all:** residual-collision exclusion becomes the primary theorem, with strong finite support.
+* **Only sparse collisions:** attack them through fixed-rank classification.
+* **Dense collisions occur:** they provide the exact adversarial objects needed for the next probes.
+* **Collisions occur only outside the cycle-facing corridor:** isolate which row or top-geometry condition prevents them.
+
+This should be exhaustive over all legal bridges on the existing (u\le12) panel and preferably extended farther using branch-and-bound rather than full bridge enumeration.
+
+---
+
+## 2. Optimize for the most adversarial dense collision
+
+A null census may simply be too small. The next computation should search directly for the object most likely to defeat the theorem.
+
+Use SAT, CP-SAT, MILP with modular auxiliaries, or custom branch-and-bound to seek:
+
+[
+As=e+2q,
+]
+
+subject to:
+
+[
+q_t\in[-3,3]\cap\mathbb Z,
+\qquad
+0\le s_t\le Y,
+\qquad
+s_t\equiv e_t\pmod2,
+]
+
+plus:
+
+* legal mechanical bridge constraints;
+* (q) must be the actual nearest-shadow residual, not a free word;
+* (J) must be a legal inverse top lift;
+* primitive bridge;
+* no proper period;
+* no obvious proper residual subcircuit.
+
+Use a lexicographic adversarial objective:
+
+[
+\begin{aligned}
+\text{maximize}\quad&
+\min{\text{cyclic source-gap complexity}},\
+\text{then minimize}\quad&
+\text{number of repeated augmented windows},\
+\text{then minimize}\quad&
+\text{strongly contracting proper blocks},\
+\text{then maximize}\quad&
+r_q+|J|.
+\end{aligned}
+]
+
+A simpler numerical objective is:
+
+[
+\max
+\left[
+\operatorname{minGapDistinctness}
++
+\lambda_1 p_{\mathrm{aug}}(r)
+-----------------------------
+
+\lambda_2 N_{\mathrm{reducible}}
+\right].
+]
+
+The computation should not merely find a collision. It should try to find one with:
+
+* dense support;
+* high local factor complexity;
+* no repeated useful windows;
+* no zero plateaus;
+* no obvious neutral subset;
+* no short affine return.
+
+That would be the real falsification attempt.
+
+---
+
+## 3. Augmented-window recurrence probe
+
+For every collision candidate, define several increasingly rich window signatures.
+
+Start with
+
+[
+\mathcal Z_t^{(r)}
+==================
+
+\left(
+s_t,,
+a_{[t-r,t+r]},,
+q_{[t-r,t+r]},,
+e_{[t-r,t+r]},,
+K_{[t-r,t+r]}-K_t
+\right).
+]
+
+Then test reduced signatures omitting one component at a time.
+
+For radii
+
+[
+1\le r\le C\log n,
+]
+
+measure:
+
+[
+p_{\mathrm{aug}}(r)
+:=
+#{\mathcal Z_t^{(r)}:0\le t<u}.
+]
+
+More importantly, for every repeated signature at (i<j), test whether ([i,j)) yields:
+
+* a proper period;
+* identical affine transfer;
+* zero source holonomy;
+* a proper residual subcircuit;
+* a legal neutral top subset;
+* identical entrance and exit bridge context.
+
+### Desired output
+
+Not merely “windows repeat,” but a table:
+
+[
+\begin{array}{c|c|c|c}
+r&
+#\text{repetitions}&
+#\text{reducible repetitions}&
+#\text{false repetitions}
+\end{array}
+]
+
+The crucial question is:
+
+> What is the smallest window signature for which every repetition is reducible?
+
+That signature is likely the correct analytic state variable.
+
+If no finite-radius signature has this property, inspect the counterpairs to identify the missing global datum.
+
+---
+
+## 4. Minimal sufficient-state ablation
+
+The augmented signature above is intentionally redundant. Run an ablation study to discover which coordinates are actually required.
+
+Candidate components:
+
+[
+s_t,\quad
+K_t,\quad
+H-K_t,\quad
+\delta_t,\quad
+q_t,\quad
+e_t,\quad
+a_t,\quad
+g_t,
+]
+
+and cumulative local quantities such as
+
+[
+N_{[i,t)},
+\qquad
+|[i,t)|,
+\qquad
+\Theta_{[i,t)}.
+]
+
+For each proposed state descriptor (\Sigma_t), ask:
+
+[
+\Sigma_i=\Sigma_j
+\quad\Longrightarrow\quad
+\text{what exact structure follows?}
+]
+
+The ideal outcome is a small descriptor with:
+
+1. only (O(n^\alpha)) possible values for (\alpha<1), or much smaller empirical growth;
+2. repetition always implying proper reduction.
+
+This probe could save considerable theory effort. It may show that retaining the whole (O(\log n)) bridge window is unnecessary.
+
+---
+
+## 5. Affine holonomy spectrum
+
+For each cyclic interval (I=[i,j)), compute its affine transfer:
+
+[
+2^{N_I}s_j-3^{|I|}s_i=\Theta_I(c).
+]
+
+Define several holonomies:
+
+[
+\mathcal H_I^{(0)}
+:=
+2^{N_I}s_j-3^{|I|}s_i,
+]
+
+[
+\mathcal H_I^{(\mathrm{ret})}
+:=
+(2^{N_I}-3^{|I|})s_i-\Theta_I(c)
+\quad\text{when }s_i=s_j,
+]
+
+and a normalized version
+
+[
+\widetilde{\mathcal H}_I
+:=
+\frac{\Theta_I(c)}
+{\gcd(2^{N_I},3^{|I|})}
+=======================
+
+\Theta_I(c).
+]
+
+Search all proper intervals for:
+
+* exact state returns (s_i=s_j);
+* exact affine identity on more than one state;
+* exceptionally small nonzero holonomy;
+* divisibility much larger than magnitude;
+* repeated transfer triples
+  [
+  (N_I,|I|,\Theta_I(c)).
+  ]
+
+The most useful empirical theorem would be:
+
+[
+\boxed{
+\text{every dense collision has a proper interval with }
+0<|\mathcal H_I|<M_I,\quad M_I\mid\mathcal H_I.
+}
+]
+
+Even if that exact form fails, the smallest-holonomy intervals may reveal the correct sign or normalization.
+
+---
+
+## 6. Contracting-block synchronization probe
+
+For every proper interval define its logarithmic determinant excess
+
+[
+\varepsilon_I
+=============
+
+N_I-|I|\log_2 3.
+]
+
+The block is contracting when (\varepsilon_I>0).
+
+Record:
+
+[
+\lambda_I
+=========
+
+# \frac{3^{|I|}}{2^{N_I}}
+
+2^{-\varepsilon_I}.
+]
+
+Then search for intervals satisfying simultaneously:
+
+[
+\varepsilon_I\ge\varepsilon_0>0,
+]
+
+[
+2^{N_I}>2Y,
+\qquad
+3^{|I|}>2Y,
+]
+
+and a sufficiently small source corridor that the block admits at most one integer entrance or exit state.
+
+Questions to measure:
+
+1. Does every dense collision contain a strongly contracting proper block?
+2. How long is the shortest such block?
+3. Do overlapping strongly contracting blocks determine inconsistent states?
+4. Does every maximal family of synchronized blocks contain a closed proper loop?
+
+This directly tests whether contraction can replace combinatorial recurrence.
+
+---
+
+## 7. Residual-gap and syndeticity extremizer
+
+The dense-or-zero argument gives a lower bound on source density, but the adversary will try to place sources almost exactly at the maximum permitted gap.
+
+Optimize:
+
+[
+G_{\max}
+:=
+\max{
+\text{cyclic gap in }J\cup\operatorname{supp}q
+}.
+]
+
+Among collisions with maximal (G_{\max}), measure:
+
+* whether the long gaps end in top phases or residual phases;
+* whether they contain valuation failure;
+* whether endpoint states are zero;
+* their determinant excess;
+* their local mechanical factor.
+
+This can reveal a strengthened theorem such as
+
+[
+G_{\max}
+\le
+c_0\log n-c_1\log\log n,
+]
+
+or perhaps a more useful asymmetric statement:
+
+[
+\text{every long source-free interval must terminate in a specific wall symbol}.
+]
+
+The extremizers are likely to expose the correct local boundary lemma.
+
+---
+
+## 8. Symbolic-complexity probe
+
+For each collision or near-collision, compute factor complexity for the words
+
+[
+a,\quad
+q,\quad
+e,\quad
+(q,e),\quad
+(a,q,e),\quad
+(\operatorname{sgn}\delta,q,e),
+]
+
+and the state-augmented word
+
+[
+(a_t,q_t,e_t,s_t\bmod m)
+]
+
+for small moduli (m).
+
+Measure
+
+[
+p_w(r)
+======
+
+#{\text{length-}r\text{ cyclic factors of }w}.
+]
+
+The theoretical hope is a mismatch:
+
+[
+\text{primitive irreducible collision}
+\Longrightarrow
+p_{\mathrm{aug}}(r)\text{ grows superlinearly},
+]
+
+while bridge legality and mechanical forcing imply
+
+[
+p_{\mathrm{aug}}(r)=O(r)
+]
+
+or (O(r\log r)).
+
+The probe should search specifically for:
+
+* eventual linear complexity;
+* right-special and left-special factors;
+* bispecial factors;
+* recurrence function;
+* return-word counts;
+* whether residual placement is a finite-state transducer of the mechanical word.
+
+If (q) appears to be determined by a bounded-radius rule from (a), (K), and (s), then low-complexity symbolic methods become credible. If factor complexity is effectively exponential in (r), the entropy route is probably false.
+
+---
+
+## 9. Local-rule determinism probe
+
+Try to predict (q_t) from bounded local data.
+
+For increasing radius (r), group phases by
+
+[
+\left(
+a_{[t-r,t+r]},
+K_{[t-r,t+r]}-K_t,
+s_t,
+\delta_t
+\right)
+]
+
+and ask whether (q_t) is uniquely determined.
+
+Similarly test whether the next augmented state is deterministic from the current one:
+
+[
+\Sigma_t\mapsto\Sigma_{t+1}.
+]
+
+Record ambiguity counts.
+
+A particularly valuable outcome would be:
+
+[
+r\le r_0
+\Longrightarrow
+q_t
+===
+
+F!\left(
+s_t,\delta_t,
+a_{[t-r_0,t+r_0]},
+K_{[t-r_0,t+r_0]}-K_t
+\right).
+]
+
+Then the dense regime becomes a finite-state dynamical system driven by a Sturmian word, a much more tractable object.
+
+If ambiguity persists at all tested radii, inspect whether it is controlled by one cumulative quantity, such as a character residue or a state lift.
+
+---
+
+## 10. Proper-subcircuit extraction probe
+
+Given a collision, search every proper consecutive collection of residual blocks for closure under several increasingly weak notions.
+
+For (I=[p_i,p_j)), test:
+
+1. **exact residual closure**
+   [
+   \Theta_I(q)=0;
+   ]
+
+2. **state return**
+   [
+   s_{p_i}=s_{p_j};
+   ]
+
+3. **same normalized defect state**;
+
+4. **same bridge height and local top context**;
+
+5. **full transfer-lattice closure**
+   [
+   \Theta_I(e+2q)
+   \equiv0
+   \pmod{2^{N_I}-3^{|I|}};
+   ]
+
+6. **legal inverse-peel closure** on that interval.
+
+Measure the smallest proper witness size as a function of (u), (r_q), and (|J|).
+
+Possible scaling regimes:
+
+[
+O(1),\quad
+O(\log n),\quad
+O(\sqrt n),\quad
+\Theta(n).
+]
+
+This is one of the clearest tractability diagnostics. If the smallest witness is consistently (O(\log n)), a bounded-witness theorem is plausible. If it grows linearly, the problem is genuinely global.
+
+---
+
+## 11. Near-collision optimization when exact collisions are absent
+
+Exact snap–lift collisions may not appear in accessible ranges. Then optimize the centered lattice defect
+
+[
+\mathfrak d(K,J)
+:=
+\min_{x\in\mathbb Z^u}
+|e^J+2q-Ax|_\infty,
+]
+
+or more naturally the cyclic character defect
+
+[
+d_D(K,J)
+:=
+\left|
+\operatorname{cent}_D
+\operatorname{Char}_a(e^J+2q)
+\right|.
+]
+
+Search for the minimum normalized and absolute defects:
+
+[
+\frac{d_D}{D},
+\qquad
+d_D.
+]
+
+Track whether the minimizing profiles are:
+
+* sparse or dense;
+* top-liftable;
+* cycle-facing;
+* locally recurrent;
+* valuation-localized;
+* increasingly close to exact collision.
+
+The most informative possibilities are:
+
+### Absolute defect stays bounded
+
+For example,
+
+[
+d_D=1,2,4
+]
+
+along growing rows. Then there is a genuine near-resonant adversarial family, and any proof must exploit exact integrality rather than normalized separation.
+
+### Absolute defect grows exponentially
+
+Then a global character-gap theorem may be feasible.
+
+### Defect grows polynomially
+
+Then compare it with the best proper-window or holonomy divisibility scale.
+
+---
+
+## 12. Dense free-source relaxation
+
+To distinguish which constraints do the real work, solve several relaxed models.
+
+### Model A: free (q)
+
+Allow any
+
+[
+q_t\in[-3,3].
+]
+
+### Model B: valuation-compatible (q)
+
+Impose the exact defect-transport rules but not nearest rounding.
+
+### Model C: legal bridge plus free residual
+
+Impose bridge legality and inverse-top legality but not
+
+[
+q=Am^{\mathrm{snap}}-v.
+]
+
+### Model D: full snap residual
+
+Impose everything.
+
+Compare collision abundance and structure across A–D.
+
+This can identify the decisive layer:
+
+* bounded alphabet alone;
+* valuation transport;
+* bridge legality;
+* nearest-rounding geometry;
+* top-debt matching.
+
+The earlier APS probe already showed that the abstract circuit layer is permissive. This relaxation ladder would locate the next point where abundance collapses.
+
+---
+
+# A compact recommended compute package
+
+I would ask the repository agent for three linked outputs.
+
+## Compute A — exact collision panel
+
+Exhaust accessible legal bridges and all legal inverse-top sets. Return every solution of
+
+[
+e^J+2q^{\mathrm{snap}}\in A\mathbb Z^u
+]
+
+and every minimum-defect near-solution.
+
+## Compute B — adversarial dense optimizer
+
+Search beyond exhaustive range for collision or near-collision candidates maximizing:
+
+[
+r_q+|J|,
+]
+
+augmented-window complexity, minimal proper-witness size, and absence of strong contraction.
+
+## Compute C — witness diagnostics
+
+For each exact or near candidate, calculate:
+
+[
+p_{\mathrm{aug}}(r),
+\quad
+\text{repeated-window reductions},
+\quad
+\text{minimal holonomy},
+\quad
+\text{shortest proper subcircuit},
+\quad
+\text{strongest contracting block}.
+]
+
+The result should not be one large table. It should report extremizers and failure examples for each proposed theorem.
+
+---
+
+# Most valuable falsification outcomes
+
+The probes should be explicitly designed to find any of the following:
+
+[
+\boxed{
+\begin{aligned}
+&\text{a dense exact snap–lift collision;}\
+&\text{a repeated augmented window with no reduction;}\
+&\text{an irreducible collision with no strong proper contraction;}\
+&\text{minimal witness length growing linearly in }u;\
+&\text{augmented factor complexity too large for a Sturmian argument;}\
+&\text{bounded absolute near-collision defect on growing rows.}
+\end{aligned}
+}
+]
+
+Any one of these would sharply redirect the theory.
+
+Conversely, the most promising positive pattern would be:
+
+[
+\boxed{
+\text{every adversarial optimizer contains the same }
+O(\log n)\text{-scale overlap or holonomy failure}.
+}
+]
+
+That recurring failure would likely be the missing lemma.
+
+The first compute should be the exact snap–lift collision census, because until that is run we do not know whether the dense regime is populated at all—even at non-cycle-facing scales. The second should deliberately search for dense near-collisions rather than waiting for them to arise in ordinary enumeration.

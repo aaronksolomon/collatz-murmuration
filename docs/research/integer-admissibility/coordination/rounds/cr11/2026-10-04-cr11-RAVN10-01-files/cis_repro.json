@@ -1,0 +1,22 @@
+{
+  "D_digits": 437,
+  "d": 2,
+  "k": 422,
+  "m": 445,
+  "n": 1450,
+  "orbits": [
+    {
+      "orbit": 0,
+      "residual_digits": 437,
+      "residual_zero": false
+    },
+    {
+      "orbit": 1,
+      "residual_digits": 437,
+      "residual_zero": false
+    }
+  ],
+  "q": 211,
+  "r": 468,
+  "u": 890
+}

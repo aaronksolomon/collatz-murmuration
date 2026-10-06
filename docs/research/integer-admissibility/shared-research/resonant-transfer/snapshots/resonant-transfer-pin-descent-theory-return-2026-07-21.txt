@@ -1,0 +1,546 @@
+## Main conclusion
+
+The most fruitful next theory is **not a repaired independent span–pin inequality**. It is a **finite, scale-adaptive pin–lift descent**, interpreted equivalently as a bounded-window mixed-radix constraint system, followed by a **local no-acceptance or no-neutral-cycle theorem** for canonical low-height closest-row boundaries.
+
+The packet already places the problem at this transition point: the universal span–pin mechanism has failed, while CBR-R16–CBR-R19 provide an exact correction circuit, signed defect propagation, closest-row localization, and bounded determining windows.  The accepted result state is current through July 20, 2026. 
+
+The new panel is best read as a filtration of increasingly exact integer information:
+
+| Necessary condition           | Newly excluded | Remaining |
+| ----------------------------- | -------------: | --------: |
+| Actual-orientation base gap   |          5,852 |        22 |
+| Signed first-lift/block bound |             20 |         2 |
+| Radius-two refinement         |              2 |         0 |
+| Pin-perfect records           |              — |         0 |
+
+This is finite structural evidence only. Its main implication is qualitative: **cyclic order and neighboring mixed-radix compatibility, rather than an independently summed cost, carry the missing obstruction**.
+
+The two final first-lift survivors reinforce this. With (K=37) and (K=35) on (u=41), the average contracted span is barely above one. Their defect vectors are also predominantly nonzero. Thus their survival is not naturally explained by a long, nearly neutral zero-defect region. It is an interaction among neighboring nonzero defects whose separate first-order demands can be shared, but whose exact two-edge congruences cannot.
+
+---
+
+## 1. What the exact pin–lift system changes
+
+CBR-R16 writes each putative positive integral amplitude as
+
+[
+y_i=\mu_i+\mathcal N_i^{\rm pin}t_i,
+\qquad
+\mathcal N_i^{\rm pin}=a_{i-1}b_i,
+\qquad t_i\in\mathbb Z_{\ge0},
+]
+
+and the corrections satisfy another determinant-(D) cyclic circuit,
+
+[
+a_{i-1}t_i-b_{i+1}t_{i+1}=d_i^{\rm pin}.
+]
+
+At the same time,
+
+[
+\mathfrak G_0+\sum_i W_i^{\rm lift}t_i=0.
+]
+
+Thus the negative base gap is not merely required to be “large enough.” It must be repaid by a very particular nonnegative integer vector satisfying a second mixed-radix circuit. 
+
+Relabel the correction equation as
+
+[
+A_i t_i-B_i t_{i+1}=d_i,
+]
+
+where every (A_i) is a positive power of (2) and every (B_i) a positive power of (3).
+
+The signed first-lift estimate uses consequences such as
+
+[
+d_i>0\Longrightarrow
+t_i\ge \left\lceil\frac{d_i}{A_i}\right\rceil,
+\qquad
+d_i<0\Longrightarrow
+t_{i+1}\ge \left\lceil\frac{-d_i}{B_i}\right\rceil.
+]
+
+But two consecutive equations give the stronger exact elimination
+
+[
+A_iA_{i+1}t_i-B_iB_{i+1}t_{i+2}
+===============================
+
+A_{i+1}d_i+B_i d_{i+1}.
+\tag{1}
+]
+
+The right side of (1) is the first genuinely coupled defect. Even when the separate sign bounds for (d_i) and (d_{i+1}) can be met cheaply by the same intermediate correction, (1) pins the endpoint correction to a residue class modulo (B_iB_{i+1}). Backward elimination supplies the complementary dyadic residue. Their CRT combination has modulus at least (6^2), and usually much larger.
+
+More generally, an (r)-edge forward elimination has the form
+
+[
+\left(\prod_{h=0}^{r-1}A_{i+h}\right)t_i
+----------------------------------------
+
+# \left(\prod_{h=0}^{r-1}B_{i+h}\right)t_{i+r}
+
+\Delta_{i,r}(d),
+]
+
+where (\Delta_{i,r}(d)) is an exact signed mixed-radix sum of the defects in that window. It pins (t_i) modulo the ternary product. The backward window pins it modulo a coprime dyadic product. Combining the two gives a residue class modulo at least (6^r).
+
+This is the structural reason that bounded determining windows are stronger than the failed inequality. They do not merely raise a lower bound; they progressively reveal the exact mixed-radix digits of the only possible integer correction.
+
+CBR-R17 already proves the corresponding uniqueness principle: zero-defect blocks have a unique primitive profile up to a positive integer multiple, and two-sided radius-(r) elimination determines an amplitude once the accumulated modulus exceeds its permitted range. 
+
+---
+
+## 2. A direct derived theorem: finite pin–lift descent
+
+The packet’s results can be packaged into a useful exact theorem that appears more fundamental than any particular gap estimate.
+
+### Finite pin–lift descent proposition
+
+Consider any cyclic circuit
+
+[
+A_i v_i-B_i v_{i+1}=q_i,
+]
+
+with (A_i) powers of (2), (B_i) powers of (3), and (v_i\in\mathbb Z_{\ge0}). The two equations meeting (v_i) imply
+
+[
+v_i\equiv A_i^{-1}q_i\pmod{B_i},
+\qquad
+v_i\equiv-B_{i-1}^{-1}q_{i-1}\pmod{A_{i-1}}.
+]
+
+Let (\mu_i) be the least nonnegative CRT representative and put
+
+[
+N_i=A_{i-1}B_i.
+]
+
+Then every nonnegative integral solution has a unique representation
+
+[
+v_i=\mu_i+N_i v_i',
+\qquad v_i'\in\mathbb Z_{\ge0}.
+\tag{2}
+]
+
+Substituting (2) into the circuit gives
+
+[
+A_{i-1}v_i'-B_{i+1}v_{i+1}'
+===========================
+
+\frac{q_i-A_i\mu_i+B_i\mu_{i+1}}{A_iB_i}.
+\tag{3}
+]
+
+The right side is integral by construction. Equation (3) is another cyclic (2)-(3) circuit, with the same products (2^n) and (3^u), hence the same determinant (D). Conversely, every nonnegative integral solution of (3) reconstructs a solution of the original circuit.
+
+If (v_i\le Y_i), the new variables satisfy
+
+[
+0\le v_i'
+\le
+\left\lfloor
+\frac{Y_i-\mu_i}{N_i}
+\right\rfloor.
+\tag{4}
+]
+
+Since (N_i\ge6), the coordinate bounds shrink by at least a factor of six at every descent level.
+
+This gives a deterministic iteration
+
+[
+v^{(h)}
+=======
+
+\mu^{(h)}
++
+N^{(h)}v^{(h+1)}.
+\tag{5}
+]
+
+After at most
+
+[
+R\le
+\left\lceil
+\log_6!\bigl(1+\max_iY_i\bigr)
+\right\rceil
+]
+
+levels, every remaining coordinate bound is zero. At that point an integral solution exists precisely when the residual source is zero and all earlier digit bounds were respected.
+
+The proof is only CRT, substitution, and induction. It is essentially latent in CBR-R16 and CBR-R17, but packaging it as a theorem would materially clarify the program.
+
+### The exact budget becomes a constrained digit expansion
+
+Start with the first correction vector (t^{(0)}=t), weights (W^{(0)}=W^{\rm lift}), and gap (G^{(0)}=\mathfrak G_0). At each descent level write
+
+[
+t^{(h)}
+=======
+
+\mu^{(h)}
++
+N^{(h)}t^{(h+1)}
+]
+
+and define
+
+[
+G^{(h+1)}
+=========
+
+G^{(h)}
++
+\sum_iW_i^{(h)}\mu_i^{(h)},
+\qquad
+W_i^{(h+1)}
+===========
+
+W_i^{(h)}N_i^{(h)}.
+\tag{6}
+]
+
+Then an integral repayment would require
+
+[
+G^{(h)}+\sum_iW_i^{(h)}t_i^{(h)}=0
+]
+
+at every level. Consequently,
+
+[
+G^{(0)}\le G^{(1)}\le\cdots\le G^{(R)}=0.
+\tag{7}
+]
+
+Equivalently, the negative base slack must have the exact finite representation
+
+[
+-\mathfrak G_0
+==============
+
+\sum_{h=0}^{R-1}
+\sum_iW_i^{(h)}\mu_i^{(h)}.
+\tag{8}
+]
+
+The digits in (8) are not freely chosen. Each is forced by a bounded window of the previous source circuit.
+
+This gives a precise interpretation of the new panel:
+
+* The actual-orientation base test asks whether the zeroth CRT digits already overspend the available area.
+* The signed first-lift bound extracts part of the first correction digit.
+* Radius two extracts additional digits forced by neighboring defect compatibility.
+* A pin-perfect record is immediate termination with no positive correction digit.
+
+Thus the panel is evidence for rapid termination of this descent, not evidence for a new independent inequality.
+
+---
+
+## 3. The most natural exclusion theorem
+
+The main target should be stated as a no-acceptance theorem for this descent.
+
+### Closest-row pin–lift no-acceptance theorem — proposed
+
+Let ((n,u)) be coprime, let
+
+[
+n=\lceil u\log_2 3\rceil,
+]
+
+and let (L\ne0) be a legal bridge with (M(L)\le2) and coefficientwise positive rational repayment. Run the bounded pin–lift descent using the exact actual-orientation weights and the amplitude bounds supplied by CBR-R19.
+
+Then, for all sufficiently large (u), the descent cannot reach a zero residual source while respecting all nonnegative digit bounds and the exact budget.
+
+Equivalently, before the determining radius is reached, at least one of the following occurs:
+
+1. a local CRT digit exceeds its remaining amplitude cap;
+2. the cumulative oriented gap (G^{(h)}) becomes positive;
+3. singleton candidates from overlapping determining windows disagree;
+4. the descent reaches a purported terminal level with nonzero residual source.
+
+This is an exact obstruction. It preserves cyclic order, signs, integrality, and the coupling between spans.
+
+CBR-R18 already restricts any admissible low-height bridge to the closest row. CBR-R19 then supplies the short mechanical grammar, logarithmic span bound, high source rank, and polylogarithmic determining radius. 
+
+For the amplitude cap
+
+[
+Y_M=\frac{2^M}{3(\eta-1)},
+\qquad
+\eta=2^{\varepsilon/u},
+]
+
+the crude determining depth is approximately
+
+[
+r_{\rm det}
+\sim
+\log_6!\left(\frac{u}{\varepsilon}\right),
+]
+
+because
+
+[
+\eta-1\sim(\ln2)\frac{\varepsilon}{u}.
+]
+
+That scale dependence matters.
+
+### A sharper, panel-inspired sub-conjecture
+
+A tempting strengthening is:
+
+> After maximal zero-defect blocks have been collapsed to their exact primitive profiles, every non-pin-perfect closest-row (M\le2) circuit is excluded by a radius-two correction certificate.
+
+The new panel is exactly consistent with this statement. I would treat it as a high-value falsifiable conjecture, not yet as the primary theorem.
+
+There is a concrete reason for caution. The row (65/41) is an upper continued-fraction convergent of (\log_2 3). It is the last such upper convergent inside the packet’s (n\le300) panel; the next is
+
+[
+\frac{485}{306},
+]
+
+which lies just outside that range. The underlying CBR-E2 panel covers closest rows only through (n=300).  Upper convergents have unusually small (\varepsilon), enlarge the permitted amplitude range, and therefore make deeper pin lifts more plausible. The two ((65,41)) survivors may be the first appearance of a depth hierarchy rather than the last exceptional radius-two motifs.
+
+Moreover, no fixed radius follows from the self-similar circuit algebra alone. For any prescribed depth (r), one can choose a nonzero terminal integer vector, reconstruct through (r) zero lower digits, and define the initial source by applying the circuit. This creates an abstract circuit of lift depth (r). Such sources will generally not be canonical low-height boundaries, which shows exactly where a proof must use legality and the canonical source alphabet.
+
+---
+
+## 4. A likely proof architecture
+
+### 4.1 Compress zero-defect blocks before making estimates
+
+CBR-R17 already gives the right exact operation: on a maximal zero-defect block, the corrections either all vanish or form a positive integer multiple of a primitive mixed-radix profile. This block should be collapsed into a single transfer edge with:
+
+* an exact entrance-to-exit multiplier;
+* an exact minimum integer scale;
+* an exact contribution to the oriented lift budget.
+
+This handles sparse-defect configurations. A long zero block produces rapidly growing primitive coordinates and should conflict with the CBR-R19 amplitude cap or the global budget.
+
+The present first-lift functional is already a version of this, but the theoretical object should be the **block-compressed correction circuit**, not merely the summed block cost.
+
+### 4.2 Treat dense defects through second and higher window defects
+
+After zero-block compression, a dense circuit is governed by quantities such as
+
+[
+\delta_i^{(2)}
+==============
+
+A_{i+1}d_i+B_i d_{i+1},
+]
+
+arising from (1). If (\delta_i^{(2)}\ne0), it imposes an exact larger-modulus pin. If it vanishes, the pair is a second-order neutral motif and should itself be compressed.
+
+This suggests a multiscale rule:
+
+* nonzero window defect (\Rightarrow) new forced mixed-radix digit;
+* zero window defect (\Rightarrow) exact homogeneous compression;
+* repeat until a positive gap, an empty bounded selector, or a neutral terminal component occurs.
+
+The two final ((65,41)) records indicate that the dense regime must be included explicitly. Their high (K) and predominantly nonzero defects rule out a theory based only on long neutral blocks.
+
+### 4.3 Seek a local potential rather than a pointwise inequality
+
+A useful way to turn local window estimates into a global proof is to construct a finite-state potential (V). Let (e_i) denote a compressed local transition and let (c(e_i)) be its exact oriented base-plus-lift charge. Seek
+
+[
+c(e_i)+V(\operatorname{head}e_i)-V(\operatorname{tail}e_i)\ge0
+\tag{9}
+]
+
+for every allowed transition.
+
+Summing (9) around a cycle cancels the potential terms. If at least one adjusted charge is strict, the global pin–lift gap is positive. Cycles consisting entirely of equality transitions are then precisely the residual neutral configurations that must be classified.
+
+This is the ordered replacement for rearrangement:
+
+* an independent span–pin inequality uses no memory and effectively takes (V=0);
+* actual orientation enlarges the state by recording the Knight phase;
+* first-lift uses one-edge defect information;
+* radius two uses two-edge state;
+* a finite-memory potential can redistribute surplus between neighboring windows without losing the exact cyclic total.
+
+For a fixed row this becomes a finite directed-graph or finite linear-inequality problem. A rational potential would be a short, human-checkable certificate, rather than a numerical observation.
+
+### 4.4 Use the closest-row grammar only after the exact compression
+
+On the hypothetical admissible branch, the lower-mechanical increment word eventually has neither `00` nor `111`, each span is (O(\log u)), and there are (\Omega(u/\log u)) sources. 
+
+Those facts should be used to classify the compressed transitions:
+
+* a span of length (m) has only the mechanically allowed values of its zero count (\nu);
+* the dyadic exponent (\alpha=m+\nu) is tightly coupled to (m);
+* height two gives a finite boundary-source alphabet;
+* nestedness of the two height layers restricts allowable source adjacencies.
+
+The proof should preserve the actual (\alpha^{\sigma_i}) orientation throughout. Any reduction to independent multisets of spans and pins risks recreating the disproved mechanism.
+
+---
+
+## 5. The pin-perfect residual
+
+Pin-perfect remains genuinely distinct for any proof based on positive lift cost.
+
+The packet proves
+
+[
+d_i^{\rm pin}=0\quad\text{for all }i
+]
+
+exactly when the adjacent CRT minima (\mu_i) already form the exact positive integral repayment.  In that case
+
+[
+t_i=0,\qquad \mathfrak G_0=0.
+]
+
+There is no forced correction to price, so no strict positive-lift argument can touch it.
+
+Conceptually, however, pin-perfect need not be a separate theory. In the descent formulation it is simply **zero-depth acceptance**. The unified theorem is “no accepted descent path”; its proof naturally branches between:
+
+* positive-depth paths, excluded by lift digits or window incompatibility;
+* zero-depth paths, excluded by pin-perfect rigidity.
+
+### Proposed pin-perfect rigidity theorem
+
+A useful exact target is:
+
+> No nonzero legal canonical boundary of height at most two on a sufficiently large coprime closest row has all pin defects zero.
+
+The local equations would then be
+
+[
+2^{\alpha_i}\mu_i-3^{m_{i+1}}\mu_{i+1}=q_i,
+\tag{10}
+]
+
+with every (\mu_i) the least positive solution of its two adjacent mixed-radix pins. This is a cyclic system of **minimal Bézout transitions**, substantially more rigid than an arbitrary positive repayment.
+
+Two approaches appear natural.
+
+#### Minimal-solution Lyapunov function
+
+Seek a normalized quantity (V_i), possibly involving
+
+[
+\log \mu_i,\qquad
+\frac{\mu_i}{2^{\alpha_{i-1}}3^{m_{i+1}}},
+\qquad\text{or}\qquad
+\log U_i-\frac{\sigma_i}{u},
+]
+
+that is nonincreasing under every minimal transition (10), and strictly decreasing except on explicitly neutral motifs. Cyclicity forces every transition to be neutral.
+
+#### Neutral-motif classification
+
+CBR-R14 already proves that no nonempty proper height-one segment is neutral, while in height two the only neutral two-internal-source motif is
+
+[
+(A,m,q_1,q_2)=(1,1,3,-2)
+]
+
+or its simultaneous sign reverse. 
+
+The next exact question is whether a globally pin-perfect circuit must be tiled by these motifs. If so, one could try to prove that every such cyclic tiling:
+
+* is a proper power;
+* violates the closest-row mechanical grammar;
+* violates the canonical boundary total;
+* or conflicts with least-period/full-support repayment.
+
+If the implication to motif tiling is false, the counterexample would be equally useful: it would exhibit a new, longer neutral component that the current two-source classification does not see.
+
+The absence of pin-perfect records in the new panel is consistent with rigidity, but it supplies no asymptotic evidence by itself. The packet correctly leaves this branch open. 
+
+---
+
+## 6. Precise, small computational explorations
+
+These would test mathematical alternatives rather than perform broad searches.
+
+### 1. Extract the exact second-level motif of the two survivors
+
+For each of the two ((65,41)) records, record only:
+
+[
+(A_i,B_i,d_i,d_{i+1},
+A_{i+1}d_i+B_id_{i+1}),
+]
+
+at the centers where radius two first increases the forced correction. Also record the surrounding height transitions and mechanical factor.
+
+**Question tested:** Are both records killed by one symbolic signed motif, or by genuinely different mechanisms?
+
+A single motif would make a short exact lemma plausible. Different motifs would favor a finite-state potential rather than a one-pattern inequality.
+
+### 2. Test the next upper convergent, not another broad panel
+
+Use the row
+
+[
+(n,u)=(485,306).
+]
+
+Attempt only to realize analogues of the two compressed ((65,41)) survivor motifs in its mechanical word, with exact height-two legality. Compute their descent through radii two, three, and four.
+
+**Question tested:** Is radius two a canonical-boundary phenomenon, or does the required depth grow along upper convergents?
+
+This is the sharpest small falsification test of an absolute radius-two theorem.
+
+### 3. Build the pin-perfect transition graph
+
+Construct states from:
+
+* adjacent height values in ({0,1,2});
+* the boundary source (q_i);
+* the mechanically permitted span pair ((m_i,\nu_i));
+* the least CRT amplitude class.
+
+Retain only transitions satisfying (d_i=0). Search for directed cycles symbolically or with exact integers.
+
+**Question tested:** Are all pin-perfect cycles generated by the known ((1,1,3,-2)) neutral motif, or is there another neutral component?
+
+The output should be a finite cycle classification, not a frequency count.
+
+### 4. Search for a local potential certificate
+
+On the block-compressed radius-two state graph, assign each edge its exact algebraic oriented charge. Solve for a rational potential (V) satisfying (9).
+
+**Question tested:** Can the entire non-pin-perfect problem be reduced to nonnegative local charges, with equality cycles exactly the pin-perfect or neutral residual?
+
+A feasible rational potential can then be converted into an exact symbolic proof. An infeasible system returns a negative cycle, which is an explicit structural counterexample to the proposed radius-two local theorem.
+
+---
+
+## Assessment
+
+The strongest reading of the new evidence is not
+
+[
+\mathfrak G_0+\mathfrak L_1^{\rm pin}>0
+]
+
+with a slightly improved constant. The two first-lift survivors are exact counterexamples to completeness of that level on the positive rational class.
+
+The more natural formulation is:
+
+[
+\boxed{
+\text{admissibility}
+====================
+
+\text{acceptance by a finite, bounded-depth, ordered mixed-radix descent}.
+}
+]
+
+The research problem then becomes a no-acceptance theorem for the canonical closest-row source language. The likely proof combines exact zero-block compression, higher window defects, and a telescoping local potential. Radius two is a plausible sharp sub-conjecture after block compression, but the upper-convergent location of the last two survivors makes a scale-adaptive theorem safer. Pin-perfect is the zero-depth neutral component: unified in the descent formulation, but requiring a separate rigidity or neutral-cycle classification in the proof.

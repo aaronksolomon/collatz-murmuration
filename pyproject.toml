@@ -1,0 +1,118 @@
+[project]
+name = "collatz"
+version = "0.1.0"
+description = "Computational experiments and reusable tools for Collatz and generalized Collatz dynamics."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = { file = "LICENSE.txt" }
+authors = [
+    { name = "Aaron Solomon" },
+]
+dependencies = [
+    "anytree>=2.9",
+    "gmpy2>=2.3.0",
+    "numpy>=1.26",
+    "pandas>=2.0",
+    "selenium>=4.45.0",
+    "sympy>=1.12",
+    "webdriver-manager>=4.1.2",
+]
+
+[project.optional-dependencies]
+display = [
+    "ipython>=8.0",
+    "rich>=13.6",
+]
+math = [
+    "gmpy2>=2.1",
+    "scipy>=1.11",
+    "sortedcontainers>=2.4",
+    "z3-solver>=4.12",
+]
+notebooks = [
+    "ipykernel>=6.29",
+    "jupyter>=1.0",
+    "nbclient>=0.10",
+    "nbformat>=5.10",
+]
+viz = [
+    "bokeh>=3.0",
+    "flask>=3.0",
+    "ipywidgets>=8.0",
+    "matplotlib>=3.8",
+    "networkx>=3.1",
+    "pillow>=10.0",
+    "plotly>=5.17",
+]
+explainers = [
+    "bokeh>=3.0",
+    "ipywidgets>=8.0",
+    "ipykernel>=6.29",
+    "jupyter>=1.0",
+    "pandas>=2.0",
+    "selenium>=4.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.29",
+    "mypy>=1.14",
+    "nbclient>=0.10",
+    "nbformat>=5.10",
+    "pytest>=9.0",
+    "pytest-cov>=6.0",
+    "ruff>=0.9",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["collatz*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-ra -q"
+pythonpath = ["."]
+markers = [
+    "optional: tests that require optional dependencies or heavyweight local setup",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+exclude = [
+    ".git",
+    ".venv",
+    "__pycache__",
+    "*.ipynb",
+    "notebooks/**",
+    "docs/**",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "C90"]
+mccabe.max-complexity = 10
+
+[tool.mypy]
+python_version = "3.12"
+mypy_path = "."
+ignore_missing_imports = true
+warn_unused_configs = true
+warn_return_any = true
+check_untyped_defs = false
+disallow_untyped_defs = false
+
+[tool.coverage.run]
+source = ["collatz"]
+omit = ["tests/*", "**/__init__.py"]
+
+[tool.coverage.report]
+exclude_lines = [
+    "pragma: no cover",
+    "if __name__ == .__main__.:",
+    "raise NotImplementedError",
+]

@@ -1,0 +1,911 @@
+# Conclusion
+
+**CTF-R5 cannot be upgraded to the proposed descent theorem in the literal, low-digit-preserving sense.** There is an exact rigidity obstruction:
+
+> Once the digit depth (B) exceeds the bridge height, the full low-digit response is already a complete code for the canonically rooted bridge. Preserving that code forces the bridge, source, positive solution, carries, and excursions all to remain unchanged.
+
+Moreover, a primitive bounded-carry excursion cannot be decreased coordinatewise while retaining its low digits: every such decrease creates a negative source at the first entrance into the removed carry region.
+
+There is also an exact, scale-persistent, non-elementary primitive excursion
+
+[
+(a_I,q_I)=(011;,2,1,-3)
+]
+
+whose legal cap source is uniquely
+
+[
+v_I=(1,1,1).
+]
+
+It is locally realizable inside a single canonical, primitive, cap-primitive closest-row bridge at the actual CTF-R5 digit depth and within the CTF-R3b entrance-amplitude bound. It has no legal fixed-endpoint contraction.
+
+This does **not** give a counterexample tower: its full cap character is nonzero. Thus it does not falsify a theorem whose proof genuinely uses global admissibility. It does show that CTF-R5 alone cannot yield a local single-excursion descent. The full-lap complement and its CRT pin must participate.
+
+The correct prospective theorem is therefore a **global exchange-or-rigidity theorem**, not a local contraction theorem.
+
+---
+
+## 1. CTF-R5c — Full low-digit cap-code rigidity
+
+Write
+
+[
+\mathcal A:=\mathsf A_a^{\mathrm{br}},
+\qquad
+v(L)_t:=2^{H-L_t},
+\qquad
+S:=2^B,
+\qquad
+B>H.
+]
+
+Because
+
+[
+\det\mathcal A=\pm(2^n-3^u)=\pm D
+]
+
+and (D) is odd, (\mathcal A) is invertible modulo (S). Define the canonical low-digit cap code
+
+[
+P_B(L)
+:=
+\left[\mathcal A^{-1}v(L)\right]_{S}
+\in{0,\ldots,S-1}^u.
+]
+
+For an actual tower,
+
+[
+\mathcal A\eta=v(L),
+]
+
+CTF-R1b says precisely that
+
+[
+P_B(L)\equiv\eta\pmod S
+]
+
+when (B-1\ge H). The packet supplies the bridge operator, the positive tower equation, and this cap-digit congruence.  
+
+### Theorem
+
+Let (L,\widetilde L) be canonically rooted bridge profiles on the same row, with heights (H,\widetilde H<B). Then
+
+[
+P_B(L)=P_B(\widetilde L)
+\quad\Longrightarrow\quad
+L=\widetilde L.
+]
+
+If both profiles support positive integral towers, then also
+
+[
+\eta=\widetilde\eta,
+\qquad
+Z^{(B)}=\widetilde Z^{(B)},
+\qquad
+q^{(B)}=\widetilde q^{(B)}.
+]
+
+### Proof
+
+Equality of the low-digit codes gives
+
+[
+v(L)
+\equiv
+\mathcal A P_B(L)
+=================
+
+\mathcal A P_B(\widetilde L)
+\equiv
+v(\widetilde L)
+\pmod S.
+]
+
+But every source coordinate lies in the same fundamental residue box:
+
+[
+1\le v(L)_t\le2^H<S,
+\qquad
+1\le v(\widetilde L)_t\le2^{\widetilde H}<S.
+]
+
+Hence coordinatewise congruence modulo (S) is equality:
+
+[
+v(L)=v(\widetilde L).
+]
+
+Canonical normalization gives (\min L=\min\widetilde L=0), so
+
+[
+2^H=\max_t v(L)_t=\max_t v(\widetilde L)_t=2^{\widetilde H}.
+]
+
+Thus (H=\widetilde H), and then
+
+[
+L_t
+===
+
+# H-\nu_2(v_t)
+
+\widetilde L_t.
+]
+
+Finally, (\mathcal A) is nonsingular over (\mathbb Q), so the equation
+(\mathcal A\eta=v) has a unique solution. ∎
+
+### Scale-uniform form
+
+The compatible codes
+
+[
+\bigl(P_B(L)\bigr)_{B\ge1}
+]
+
+form an inverse-limit element
+
+[
+P_\infty(L)\in\mathbb Z_2^u.
+]
+
+For an integral tower, (P_\infty(L)) is simply (\eta) regarded (2)-adically. It is a complete invariant of the canonical tower.
+
+Therefore:
+
+[
+\boxed{
+\text{Any nonidentity descent must change the low-digit code.}
+}
+]
+
+If “preserve the low-digit cap equation” means preserve the actual compatible code (P_B), then no contraction and no strict object-level ranking decrease are possible: the proposed successor is the original tower.
+
+Changing only the digit depth (B) does not evade this. Raising (B) eventually makes (Z^{(B)}=0), but this merely redescribes the same ((L,\eta)). The resulting zero-carry representation is not an excluded elementary tower.
+
+---
+
+## 2. CTF-N2 — The entrance-wall obstruction
+
+Let
+
+[
+\eta=P+SZ,
+\qquad
+v=\mathcal AP+S\mathcal AZ,
+\qquad
+q=\mathcal AZ.
+]
+
+Suppose a proposed carry contraction leaves (P) fixed and replaces (Z) by
+
+[
+0\le\widetilde Z\le Z,
+\qquad
+\widetilde Z\ne Z.
+]
+
+Put
+
+[
+R:=Z-\widetilde Z\ge0.
+]
+
+Because the CTF-R5 construction has (Z=0) at every top entrance, (R) has a cyclic boundary at which
+
+[
+R_r=0,
+\qquad
+R_{r+1}>0.
+]
+
+The resulting source is
+
+[
+\widetilde v
+============
+
+# \mathcal A(P+S\widetilde Z)
+
+v-S\mathcal AR.
+]
+
+At the first entrance into the removed region,
+
+[
+(\mathcal AR)_r
+===============
+
+2^{a_r+1}R_{r+1}>0.
+]
+
+Consequently,
+
+[
+\widetilde v_r
+==============
+
+v_r-S2^{a_r+1}R_{r+1}
+\le
+2^H-2S
+<0.
+]
+
+Thus:
+
+[
+\boxed{
+0\le\widetilde Z<Z
+\text{ somewhere}
+\quad\Longrightarrow\quad
+\widetilde v
+\text{ is not positive.}
+}
+]
+
+This rules out every coordinatewise carry descent with fixed low digits, not merely the simplest peel.
+
+### Primitive-excursion peel
+
+For a primitive excursion (E=[r,s]), let (e_E) be (1) on its internal states and (0) elsewhere. Removing one high digit gives
+
+[
+Z^-=Z-e_E,
+\qquad
+q^-=q-\mathcal Ae_E.
+]
+
+At the excursion entrance, boundedness of (q) forces (a_r=0), and
+
+[
+(\mathcal Ae_E)_r=2.
+]
+
+At the exit,
+
+[
+(\mathcal Ae_E)_{s-1}=-3.
+]
+
+Internally,
+
+[
+(\mathcal Ae_E)_t
+=================
+
+# 2^{a_t+1}-3
+
+\begin{cases}
+-1,&a_t=0,\
+1,&a_t=1.
+\end{cases}
+]
+
+The new source begins with
+
+[
+v^-_r=v_r-2^{B+1}<0.
+]
+
+This is the high-scale analogue of the CTF-R1d coupled-debt phenomenon: the excursion can be removed algebraically only by creating a signed boundary debt. Positivity prevents treating that debt as a new cap source.
+
+---
+
+## 3. CTF-R5d — Every interval has a homogeneous lift ray
+
+The obstruction is not an accidental feature of one carry pattern. Fix an interval
+
+[
+I=[r,s)
+]
+
+and a source word (v_I). Suppose (\eta^0) is one integral solution of
+
+[
+2^{a_t+1}\eta_{t+1}-3\eta_t=v_t,
+\qquad
+r\le t<s.
+]
+
+Any two solutions differ by a solution of
+
+[
+2^{a_t+1}d_{t+1}-3d_t=0.
+]
+
+Let
+
+[
+A_I:=\prod_{t=r}^{s-1}2^{a_t+1},
+\qquad
+B_I:=3^{s-r}.
+]
+
+Because every (2^{a_t+1}) is coprime to (3), all integral homogeneous solutions are
+
+[
+d_{r+j}
+=======
+
+3^j A_{[r+j,s)},k,
+\qquad
+k\in\mathbb Z.
+]
+
+Hence the full interval solution set is the integral affine ray
+
+[
+\boxed{
+\eta_{r+j}^{(k)}
+================
+
+\eta_{r+j}^{(0)}
++
+3^jA_{[r+j,s)}k.
+}
+\tag{3.1}
+]
+
+In particular,
+
+[
+\eta_r^{(k)}=\eta_r^{(0)}+A_Ik,
+\qquad
+\eta_s^{(k)}=\eta_s^{(0)}+B_Ik.
+]
+
+A bounded-carry excursion is often just the threshold pattern obtained when this homogeneous ray crosses the digit wall (S=2^B). It need not indicate any simplification of the cap source.
+
+### Complementary pin
+
+Let (J=[s,r+u)) be the complementary interval, with source numerator (N_J), and put
+
+[
+N_I:=\Theta_I(v).
+]
+
+The two interval equations are
+
+[
+A_I\eta_s-B_I\eta_r=N_I,
+]
+
+[
+A_J\eta_r-B_J\eta_s=N_J.
+]
+
+Eliminating (\eta_s) gives
+
+[
+\boxed{
+D\eta_r=A_IN_J+B_JN_I.
+}
+\tag{3.2}
+]
+
+Thus the local lift parameter (k) in (3.1) is fixed by the complementary bridge. A local reduction (k\mapsto k-1) may preserve the source and the interval equations, but it cannot preserve the same full bridge unless the complement changes simultaneously.
+
+This is the exact connection with the CTF-R3a CRT hierarchy: the excursion has a local homogeneous degree of freedom, while the opposite proper window pins that freedom.
+
+---
+
+## 4. An exact non-elementary decorated carry atom
+
+Consider an interval with
+
+[
+a_I=(0,1,1),
+\qquad
+v_I=(1,1,1).
+]
+
+The equations are
+
+[
+2\eta_1-3\eta_0=1,
+]
+
+[
+4\eta_2-3\eta_1=1,
+]
+
+[
+4\eta_3-3\eta_2=1.
+]
+
+Every integral solution is
+
+[
+\boxed{
+(\eta_0,\eta_1,\eta_2,\eta_3)
+=============================
+
+(11,17,13,10)
++
+k(32,48,36,27).
+}
+\tag{4.1}
+]
+
+The homogeneous vector is exactly the lift ray from Section 3.
+
+Take (S=2^B), and choose an odd (k) satisfying
+
+[
+\left\lceil\frac{S-13}{36}\right\rceil
+\le k
+\le
+\left\lfloor\frac{S-12}{32}\right\rfloor.
+\tag{4.2}
+]
+
+For all sufficiently large (B), this interval contains odd integers because its asymptotic width is
+
+[
+\left(\frac1{32}-\frac1{36}\right)S
+===================================
+
+\frac S{288}.
+]
+
+Then
+
+[
+\eta_0,\eta_3<S,
+\qquad
+S\le\eta_1,\eta_2<2S,
+]
+
+so
+
+[
+Z=(0,1,1,0).
+]
+
+Since (k) is odd, all four (\eta_j) are odd, exactly as required on a top plateau (L=H). The carry source is
+
+[
+q
+=
+
+# \mathcal A_{011}Z
+
+(2,1,-3).
+]
+
+It is neutral:
+
+[
+9(2)+6(1)+8(-3)=0.
+]
+
+The cap source has interval numerator
+
+[
+N_I
+===
+
+# 9(1)+6(1)+8(1)
+
+23,
+]
+
+and indeed
+
+[
+32\eta_3-27\eta_0=23.
+]
+
+### Source uniqueness
+
+Suppose (x,y,z) are positive powers of (2) and
+
+[
+9x+6y+8z=23.
+]
+
+Modulo (2), (x) must be odd, so (x=1). Then
+
+[
+3y+4z=7.
+]
+
+Positivity immediately gives
+
+[
+y=z=1.
+]
+
+Therefore
+
+[
+\boxed{
+(1,1,1)
+\text{ is the unique legal cap source with this holonomy.}
+}
+]
+
+The excursion is consequently rigid in both available local directions:
+
+1. It has no internal (Z=0), so it cannot be split into smaller neutral excursions.
+2. Its fixed-endpoint source word cannot be changed to another power-of-two cap source.
+3. Deleting the carry layer gives
+
+   [
+   v-Sq
+   ====
+
+   (1-2S,\ 1-S,\ 1+3S),
+   ]
+
+   which is negative in the first two coordinates.
+4. Deleting the middle temporal step would change
+
+   [
+   (A_I,B_I)=(32,27)
+   ]
+
+   and therefore changes the row transfer data.
+
+Thus ((011;2,1,-3)) is a genuine non-elementary decorated atom at arbitrarily large digit scales.
+
+---
+
+## 5. Exact occurrence at the actual CTF-R5 scale
+
+The atom is not merely an abstract interval solution.
+
+Take the closest coprime row
+
+[
+(n,u,z)=(46,29,17),
+\qquad
+D=2^{46}-3^{29}
+===============
+
+1{,}738{,}366{,}812{,}781,
+]
+
+whose mechanical increment word is
+
+[
+a=01010110101101010110101101011.
+]
+
+Consider the endpoint-displayed bridge
+
+[
+L=
+\left(
+0,0,1,1,
+\underbrace{2,\ldots,2}*{8},
+\underbrace{3,\ldots,3}*{8},
+\underbrace{0,\ldots,0}_{10}
+\right).
+]
+
+It is canonical and legal, with height (H=3). Its reconstructed word has least period (46).
+
+For this row and height,
+
+[
+Y_{46,29,3}
+===========
+
+63876.2543171357\ldots,
+]
+
+so
+
+[
+B_Y=17,
+\qquad
+S=2^{17}=131072.
+]
+
+At the top entrance (t=11), take
+
+[
+x=62119<Y_{46,29,3},
+\qquad
+\eta_{11}=2x=124238.
+]
+
+The following exact positive segment lies on the single top component:
+
+[
+\begin{aligned}
+4(93179)-3(124238)&=2,\
+2(139769)-3(93179)&=1,\
+4(104827)-3(139769)&=1,\
+2(157241)-3(104827)&=1,\
+4(117931)-3(157241)&=1,\
+2(176897)-3(117931)&=1,\
+4(132673)-3(176897)&=1,\
+4(99505)-3(132673)&=1.
+\end{aligned}
+]
+
+The corresponding scale-(S) quotients are
+
+[
+(0,0,1,0,1,0,1,1,0).
+]
+
+The last primitive excursion is
+
+[
+(117931,176897,132673,99505),
+]
+
+with
+
+[
+a_I=(0,1,1),
+\qquad
+Z_I=(0,1,1,0),
+\qquad
+q_I=(2,1,-3).
+]
+
+It is the atom (4.1) with
+
+[
+k=3685:
+]
+
+[
+(117931,176897,132673,99505)
+============================
+
+(11,17,13,10)
++
+3685(32,48,36,27).
+]
+
+Its low digits are
+
+[
+P_I=(117931,45825,1601,99505),
+]
+
+and
+
+[
+\mathcal A_{011}P_I
+===================
+
+(-262143,-131071,393217).
+]
+
+Thus
+
+[
+(1,1,1)
+=======
+
+\mathcal A_{011}P_I
++
+131072(2,1,-3).
+]
+
+Removing the excursion gives precisely the signed, non-cap source on the right.
+
+### Cap-primitivity check
+
+For this bridge, the proper cap-character residues modulo (D) are
+
+[
+\begin{aligned}
+\operatorname{Char}_a(\operatorname{Cap}_0(L))
+&\equiv424{,}837{,}627{,}997,\
+\operatorname{Char}_a(\operatorname{Cap}_1(L))
+&\equiv793{,}291{,}539{,}455,\
+\operatorname{Char}_a(\operatorname{Cap}_2(L))
+&\equiv766{,}857{,}653{,}417.
+\end{aligned}
+]
+
+All are nonzero. Thus the bridge is cap-primitive in the no-proper-cap-zero sense.
+
+The full source residue is
+
+[
+\operatorname{Char}_a(v(L))
+\equiv382{,}159{,}712{,}148
+\pmod D,
+]
+
+so the bridge is **not** integer-admissible.
+
+This is therefore not a counterexample to CTF-C2. It is an exact counterconfiguration to any proposed lemma that tries to obtain the descent using only:
+
+[
+\text{legality}
++
+\text{canonical rooting}
++
+\text{primitivity}
++
+\text{proper-cap nonvanishing}
++
+\text{the CTF-R3b amplitude scale}
++
+\text{local bounded-carry structure}.
+]
+
+The missing hypothesis is exactly the global full-zero condition and the complementary full-lap pin. CTF-C1 and CTF-C2 remain the packet’s open vertical and first-return interfaces. 
+
+---
+
+## 6. The minimal invariant blocking descent
+
+There are two equivalent levels.
+
+### Global invariant
+
+The natural complete invariant is
+
+[
+\boxed{
+P_\infty(L)
+===========
+
+\bigl(\mathcal A^{-1}v(L)\bmod2^B\bigr)_{B\ge1}.
+}
+]
+
+At any fixed (B>H), (P_B(L)) already determines (L). A scale-uniform descent preserving this invariant is necessarily the identity.
+
+### Local invariant
+
+For an interval (I), the relevant decorated holonomy is
+
+[
+\boxed{
+\mathfrak H(I)
+==============
+
+(A_I,B_I,N_I,k_I),
+}
+]
+
+where
+
+[
+N_I=\Theta_I(v)
+]
+
+and (k_I) is the homogeneous lift parameter in (3.1), pinned by the complementary interval through (3.2).
+
+For the exact atom,
+
+[
+(A_I,B_I,N_I)=(32,27,23).
+]
+
+In an actual full tower, if (J) is the complement, then
+
+[
+D(11+32k_I)=32N_J+23B_J,
+]
+
+so
+
+[
+\boxed{
+k_I
+===
+
+\frac{32N_J+23B_J-11D}{32D}.
+}
+\tag{6.1}
+]
+
+The excursion exists at scale (S) only if this complementary value is odd and lies in
+
+[
+\left[
+\left\lceil\frac{S-13}{36}\right\rceil,
+\left\lfloor\frac{S-12}{32}\right\rfloor
+\right].
+\tag{6.2}
+]
+
+Equation (6.1) plus the narrow carry window (6.2) is the exact global obstruction problem hidden by the local excursion description.
+
+---
+
+## 7. What a viable descent theorem must change
+
+A genuine successor tower on the same row must have
+
+[
+\widetilde\eta=\eta+h>0,
+]
+
+[
+\widetilde v
+============
+
+# v+\mathcal Ah
+
+2^{\widetilde H-\widetilde L},
+]
+
+with (\widetilde L) legal after canonical rerooting.
+
+At digit depth (B),
+
+[
+\widetilde P_B-P_B
+\equiv h\pmod{2^B}.
+]
+
+Thus every genuine move must change the low-digit code. A single-excursion peel corresponds to
+
+[
+h=-2^B e_E,
+]
+
+and fails positivity. Any successful (h) must therefore include a compensating correction whose support reaches outside the excursion. In particular, it must be a **global source exchange**, usually coupling at least two excursions or an excursion with a cap component.
+
+This lands directly in the packet’s open legal inverse problem: ordinary relation-lattice decompositions do not preserve interval legality, endpoint order, cap normalization, or bridge realizability. 
+
+Cap-primitivity should also not be demanded as an invariant of every move. If a legal move creates a proper cap zero, CTF-R1 immediately gives the desired height descent. The packet’s minimal-height theorem uses proper-cap nonvanishing as the condition defining the hard branch, not as something that must survive a successful reduction. 
+
+The more natural rank is therefore something such as
+
+[
+\mathcal R(T)
+=============
+
+\left(
+H,,
+|\eta|_1,,
+\eta_0,,
+\operatorname{cyc\mbox{-}lex}(L,\eta)
+\right),
+]
+
+with the following terminal alternatives allowed:
+
+[
+\begin{array}{ll}
+\text{proper cap becomes zero}
+&\Longrightarrow \text{CTF-R1 height descent},[1mm]
+\text{word becomes a proper power}
+&\Longrightarrow \text{primitive branch excluded},[1mm]
+\text{neither occurs}
+&\Longrightarrow \mathcal R\text{ must strictly decrease}.
+\end{array}
+]
+
+---
+
+# Best next theorem target
+
+The strongest realistic replacement for the proposed descent is:
+
+> **Decorated exchange-or-rigidity theorem.**
+> For a rank-minimal cap-primitive tower, every primitive CTF-R5 excursion is either involved in a nonlocal legal source exchange lowering the normalized rank, or is rigid under its complete interval holonomy and complementary CRT pin. A tower all of whose excursions are rigid must either be a proper power or violate a proper-window interval/CRT condition.
+
+The first concrete case should be the all-top (011) atom:
+
+[
+(A_I,B_I,N_I)=(32,27,23).
+]
+
+The exact target is to prove that no legal cap-primitive complement can make the value in (6.1) lie in the odd carry window (6.2), except in a previously excluded elementary configuration.
+
+A tractable computation should therefore enumerate **decorated interval atoms**, not amplitudes:
+
+[
+(a_I,\ v_I,\ A_I,\ B_I,\ N_I,\ h_I,\text{valuation class}),
+]
+
+derive their exact carry windows, and then test complementary legal CRT pins. This preserves the information discarded by free arc mixing and attacks precisely the invariant that blocks local descent.

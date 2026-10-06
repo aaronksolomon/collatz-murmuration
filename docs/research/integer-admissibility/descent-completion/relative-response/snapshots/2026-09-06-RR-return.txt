@@ -1,0 +1,1466 @@
+# IA 16 — Relative-Response Theory at the Neutral-Descent Corner
+
+## 1. Disposition
+
+`OAC-R21` closes the bottom-layer version of neutral descent. I would not replace it with larger subsets of minimal generators, higher run counts, or further Archimedean comparisons. Those enlarge the same insufficient object.
+
+The sharper object is the **relative transfer response between two comparable bridges**. It retains simultaneously:
+
+$$
+\text{full }D,\quad
+\text{canonical containment},\quad
+\text{positive integral genealogy},\quad
+\text{cyclic closure},\quad
+\text{the exact rung drop}.
+$$
+
+The packet already identifies one cyclic obstruction group, rather than several independent additive obstructions, and the current direction asks for a typed recurrence whose equality actually entails containment, positivity, integrality, and descent.   The construction below supplies such a recurrence **for a proposed descendant** and gives it a positive composition law. It does not yet force the descendant to exist.
+
+I use the packet’s positive coprime domain, legal bridge/ideal correspondence, positions \(p_t=m_t-L_t\), and endpoint-mass identity.    The finite outcomes are used only to identify the failed interface; their stated scope itself supplies no generic conclusion. 
+
+---
+
+# 2. The relative transfer complex
+
+Fix a legal bridge \(L\). Put
+
+$$
+e_t(L):=1+g_t(L),
+\qquad
+p_0(L):=0,
+\qquad
+p_{t+1}(L)=p_t(L)+e_t(L),
+$$
+
+so that
+
+$$
+p_t(L)=m_t-L_t,
+\qquad
+p_u(L)=n.
+$$
+
+Define the cyclic odd-step transfer operator
+
+$$
+\boxed{
+(\mathsf B_L s)_t
+:=
+2^{e_t(L)}s_{t+1}-3s_t,
+\qquad t\in\mathbb Z/u\mathbb Z.
+}
+\tag{2.1}
+$$
+
+Also define
+
+$$
+c_t(L):=2^{p_t(L)}3^{u-1-t}
+$$
+
+and the integer functional
+
+$$
+\ell_L(f)
+:=
+\sum_{t=0}^{u-1}c_t(L)f_t.
+\tag{2.2}
+$$
+
+## Theorem 2.1 — Relative transfer exact sequence
+
+**Status: proved.**
+
+For every positive coprime row and every legal \(L\),
+
+$$
+\det \mathsf B_L=(-1)^{u-1}D,
+\qquad
+\operatorname{SNF}(\mathsf B_L)
+=
+\operatorname{diag}(1,\ldots,1,D).
+\tag{2.3}
+$$
+
+Moreover, for every cyclic \(s\in\mathbb Z^u\),
+
+$$
+\boxed{
+\ell_L(\mathsf B_Ls)=Ds_0.
+}
+\tag{2.4}
+$$
+
+Consequently, reduction of \(\ell_L\) modulo \(D\) gives the exact sequence
+
+$$
+\boxed{
+0\longrightarrow
+\mathbb Z^u
+\xrightarrow{\ \mathsf B_L\ }
+\mathbb Z^u
+\xrightarrow{\ \overline{\ell}_L\ }
+\mathbb Z/D\mathbb Z
+\longrightarrow0.
+}
+\tag{2.5}
+$$
+
+### Proof
+
+Equation (2.3) is the packet’s cyclic Smith-normal-form theorem applied with
+
+$$
+A_t=2^{e_t(L)},\qquad B_t=3,
+\qquad
+\prod_tA_t=2^n,\qquad \prod_tB_t=3^u.
+$$
+
+For (2.4),
+
+$$
+\begin{aligned}
+\ell_L(\mathsf B_Ls)
+&=
+\sum_{t=0}^{u-1}
+2^{p_t}3^{u-1-t}
+\bigl(2^{e_t}s_{t+1}-3s_t\bigr)\\
+&=
+\sum_{t=0}^{u-1}
+2^{p_{t+1}}3^{u-1-t}s_{t+1}
+-
+\sum_{t=0}^{u-1}
+2^{p_t}3^{u-t}s_t.
+\end{aligned}
+$$
+
+The internal terms telescope, leaving
+
+$$
+2^ns_u-3^us_0=Ds_0.
+$$
+
+Thus \(\operatorname{im}\mathsf B_L\subseteq\ker\overline{\ell}_L\). The functional is surjective modulo \(D\), because its \(t=0\) coefficient is \(3^{u-1}\), a unit modulo \(D\). Both \(\operatorname{im}\mathsf B_L\) and \(\ker\overline{\ell}_L\) have index \(D\), proving equality.
+
+This is still the one determinant obstruction, not a second invariant. Its gain is that it presents the obstruction as the integrality of a cyclic response to a specially constrained source.
+
+---
+
+# 3. Legal descendants as dyadic source terms
+
+Suppose \(K\) is coordinatewise below \(L\), corresponding under the bridge–ideal lattice order to
+
+$$
+I(K)\subseteq I(L).
+$$
+
+Write
+
+$$
+d_t:=L_t-K_t.
+\tag{3.1}
+$$
+
+The profiles \(K=L-d\) that remain legal are exactly those satisfying
+
+$$
+\boxed{
+\begin{aligned}
+&d_0=0,\qquad 0\le d_t\le L_t,\\
+&d_{t+1}-d_t\ge-g_t(L)
+\qquad(t\in\mathbb Z/u\mathbb Z).
+\end{aligned}}
+\tag{3.2}
+$$
+
+Denote this finite difference-constraint lattice by \(\mathcal D(L)\). It is an alcoved, distributive descendant cone.
+
+The one-positions and odd-step exponents transform by
+
+$$
+\boxed{
+p_t(K)=p_t(L)+d_t,
+\qquad
+e_t(K)=e_t(L)+d_{t+1}-d_t.
+}
+\tag{3.3}
+$$
+
+Define the dyadic source cocycle
+
+$$
+\Psi(d):=2^d-\mathbf1
+=
+\bigl(2^{d_t}-1\bigr)_{t\bmod u}.
+\tag{3.4}
+$$
+
+## Theorem 3.1 — Relative-response normal form
+
+**Status: proved.**
+
+Let \(K=L-d\) with \(d\in\mathcal D(L)\). Then
+
+$$
+\boxed{
+\rho(w(K))-\rho(w(L))
+=
+\ell_L\bigl(\Psi(d)\bigr).
+}
+\tag{3.5}
+$$
+
+The following are equivalent:
+
+$$
+\boxed{
+\begin{aligned}
+[\rho(w(K))]_D&=[\rho(w(L))]_D,\\
+\Psi(d)&\in\mathsf B_L(\mathbb Z^u),\\
+s^{L,K}
+:=
+\mathsf B_L^{-1}\Psi(d)&\in\mathbb Z^u.
+\end{aligned}}
+\tag{3.6}
+$$
+
+When \(d\ne0\), the rational response always satisfies
+
+$$
+\boxed{s^{L,K}\in\mathbb Q_{>0}^u.}
+\tag{3.7}
+$$
+
+Thus the only distinction between a general legal descendant and a same-fiber descendant is the **integrality** of a response which is already strictly positive over \(\mathbb Q\).
+
+### Proof
+
+Using \(p_t(K)=p_t(L)+d_t\),
+
+$$
+\begin{aligned}
+\rho(w(K))-\rho(w(L))
+&=
+\sum_{t=0}^{u-1}
+2^{p_t(L)}3^{u-1-t}
+\left(2^{d_t}-1\right)\\
+&=\ell_L\bigl(\Psi(d)\bigr),
+\end{aligned}
+$$
+
+which proves (3.5). Equivalence (3.6) follows immediately from the exact sequence (2.5).
+
+For positivity, if \(f\in\mathbb R_{\ge0}^u\), iteration of
+
+$$
+2^{e_t}s_{t+1}=3s_t+f_t
+$$
+
+around one circuit gives
+
+$$
+\boxed{
+Ds_t
+=
+\sum_{j=0}^{u-1}
+2^{q_{t,j}(L)}3^{u-1-j}f_{t+j},
+}
+\tag{3.8}
+$$
+
+where
+
+$$
+q_{t,0}=0,\qquad
+q_{t,j}=\sum_{i=0}^{j-1}e_{t+i}(L).
+$$
+
+Since \(D>0\), every entry of \(\mathsf B_L^{-1}\) is strictly positive. Taking \(f=\Psi(d)\ge0\), nonzero, proves (3.7).
+
+The endpoint-fiber equivalence here is the operator form of the established fact that a contained pair lies in one endpoint fiber precisely when the intervening positive mass is a multiple of \(D\). 
+
+---
+
+## Theorem 3.2 — Exact relative denominator
+
+**Status: proved.**
+
+For every \(d\in\mathcal D(L)\), let
+
+$$
+s(d):=\mathsf B_L^{-1}\Psi(d)\in\mathbb Q^u.
+$$
+
+Then
+
+$$
+\boxed{
+\operatorname{den}s(d)
+=
+\frac{D}{
+\gcd\!\left(
+D,\rho(w(K))-\rho(w(L))
+\right)}.
+}
+\tag{3.9}
+$$
+
+Here \(\operatorname{den}s\) is the least positive \(c\) for which \(cs\in\mathbb Z^u\).
+
+If \(L\) is a zero and \(K=L-d\), then
+
+$$
+\boxed{
+\operatorname{den}s(d)
+=
+\frac D{\gcd(D,\rho(w(K)))}
+=
+\operatorname{Cof}_D(w(K)).
+}
+\tag{3.10}
+$$
+
+In particular, when \(D\) is prime,
+
+$$
+\boxed{
+\operatorname{den}s(d)\in\{1,D\}.
+}
+\tag{3.11}
+$$
+
+### Proof
+
+The denominator of \(\mathsf B_L^{-1}f\) is the least \(c>0\) such that
+
+$$
+cf\in\mathsf B_L\mathbb Z^u,
+$$
+
+which is exactly the order of \([f]\) in the cyclic cokernel. Under (2.5), that order is
+
+$$
+D/\gcd(D,\ell_L(f)).
+$$
+
+Use \(f=\Psi(d)\) and (3.5).
+
+This produces an exact hard-corner dichotomy on prime \(D\): every legal descendant already has a positive rational response, but it is either completely integral or retains the entire determinant in its denominator. There is no proper-denominator intermediate layer.
+
+---
+
+# 4. Zero-specific integral genealogy
+
+Now assume \(L\in\mathcal Z_{u,z}\), and let
+
+$$
+(x_t)_{t\bmod u}
+$$
+
+be its positive odd-state cycle, indexed so that
+
+$$
+2^{e_t(L)}x_{t+1}=3x_t+1.
+\tag{4.1}
+$$
+
+For an actual cycle the canonical root is the minimum state, and the packet retains the exact product and integrality conditions for these states. 
+
+## Theorem 4.1 — Integral positive response is exactly neutral descent
+
+**Status: proved.**
+
+Let \(d\in\mathcal D(L)\) and \(K=L-d\). Then
+
+$$
+\boxed{
+K\in\mathcal Z_{u,z}
+\iff
+s(d):=\mathsf B_L^{-1}(2^d-\mathbf1)\in\mathbb Z^u.
+}
+\tag{4.2}
+$$
+
+When these conditions hold, let \(y_t\) be the odd-state cycle of \(K\). Then
+
+$$
+\boxed{
+s_t=2^{d_t}y_t-x_t>0,
+\qquad
+y_t=\frac{x_t+s_t}{2^{d_t}},
+\qquad
+d_t=\nu_2(x_t+s_t).
+}
+\tag{4.3}
+$$
+
+Consequently,
+
+$$
+\boxed{
+s_t\equiv
+\mathbf1_{\{d_t>0\}}
+\pmod2.
+}
+\tag{4.4}
+$$
+
+At the canonical root,
+
+$$
+\boxed{
+s_0=y_0-x_0
+=
+4\bigl(j(I(L))-j(I(K))\bigr).
+}
+\tag{4.5}
+$$
+
+Thus the first response coordinate is precisely four times the OAC rung drop.
+
+### Proof
+
+Introduce
+
+$$
+T_d:=\operatorname{diag}(2^{d_t}).
+$$
+
+Equation (3.3) gives the diagonal gauge conjugacy
+
+$$
+\boxed{
+\mathsf B_LT_d=T_d\mathsf B_K.
+}
+\tag{4.6}
+$$
+
+Since
+
+$$
+\mathsf B_Lx=\mathbf1,
+\qquad
+\mathsf B_Ky=\mathbf1,
+$$
+
+we obtain
+
+$$
+\mathsf B_L(T_dy-x)=T_d\mathbf1-\mathbf1=2^d-\mathbf1.
+$$
+
+Uniqueness of the rational response gives
+
+$$
+s=T_dy-x.
+$$
+
+Conversely, if \(s\) is integral, then by (2.4) and (3.5),
+
+$$
+\rho(w(K))-\rho(w(L))=Ds_0.
+$$
+
+Since \(D\mid\rho(w(L))\), it follows that \(D\mid\rho(w(K))\), so \(K\) is a zero. Formula (4.3) follows from the gauge identity, and \(y_t\) is odd. Formula (4.5) follows from
+
+$$
+\rho(w(K))-\rho(w(L))
+=
+4\bigl(S_+(I(L))-S_+(I(K))\bigr)
+$$
+
+and the OAC rung definition. The rung and exact neutral-descent laws are those already retained in the packet. 
+
+---
+
+## Equivalent response-only parametrization
+
+A contained zero descendant can now be described without first naming \(K\).
+
+Define \(\mathscr R(L)\) to be the positive cyclic integer vectors \(s\) such that
+
+$$
+\boxed{
+1+2^{e_t(L)}s_{t+1}-3s_t
+\in2^{\mathbb Z_{\ge0}}
+\qquad(t\bmod u).
+}
+\tag{4.7}
+$$
+
+Set
+
+$$
+d_t(s)
+:=
+\log_2\!\left(
+1+2^{e_t(L)}s_{t+1}-3s_t
+\right).
+\tag{4.8}
+$$
+
+Then
+
+$$
+\boxed{
+\left\{
+K\in\mathcal Z_{u,z}:I(K)\subsetneq I(L)
+\right\}
+\longleftrightarrow
+\left\{
+s\in\mathscr R(L):
+d(s)\in\mathcal D(L)\setminus\{0\}
+\right\},
+}
+\tag{4.9}
+$$
+
+via
+
+$$
+K=L-d(s).
+$$
+
+This is a local cyclic \(S\)-unit recurrence:
+
+$$
+\boxed{
+2^{e_t(L)}s_{t+1}-3s_t=2^{d_t}-1.
+}
+\tag{4.10}
+$$
+
+It is substantially more structured than a bottom-layer subset sum. The right-hand side is constrained to the dyadic sequence
+
+$$
+0,1,3,7,\ldots,
+$$
+
+its exponent profile belongs to the legal descendant cone, and cyclic closure occurs through the full determinant.
+
+---
+
+# 5. Semidirect composition and the response category
+
+The relative responses have an exact composition law.
+
+## Theorem 5.1 — Gauge-cocycle composition
+
+**Status: proved.**
+
+Let
+
+$$
+J\le K\le L
+$$
+
+be comparable zero bridges, and put
+
+$$
+d:=L-K,\qquad
+e:=K-J.
+$$
+
+Then
+
+$$
+L-J=d+e
+\tag{5.1}
+$$
+
+and
+
+$$
+\boxed{
+s^{L,J}
+=
+s^{L,K}
++
+T_d\,s^{K,J}.
+}
+\tag{5.2}
+$$
+
+Equivalently, the source terms satisfy
+
+$$
+\boxed{
+\Psi(d+e)
+=
+\Psi(d)+T_d\Psi(e).
+}
+\tag{5.3}
+$$
+
+At the canonical root,
+
+$$
+\boxed{
+s^{L,J}_0=s^{L,K}_0+s^{K,J}_0,
+}
+\tag{5.4}
+$$
+
+because \(d_0=0\). Hence the grading
+
+$$
+\boxed{
+\deg(L\to K):=\frac{s^{L,K}_0}{4}
+=
+j(I(L))-j(I(K))
+}
+\tag{5.5}
+$$
+
+is additive under composition.
+
+### Proof
+
+Using the state representation,
+
+$$
+\begin{aligned}
+s^{L,J}
+&=T_{d+e}x^J-x^L\\
+&=T_d(T_ex^J-x^K)+(T_dx^K-x^L)\\
+&=T_ds^{K,J}+s^{L,K}.
+\end{aligned}
+$$
+
+Equation (5.3) is the coordinatewise identity
+
+$$
+2^{d+e}-1
+=
+(2^d-1)+2^d(2^e-1).
+$$
+
+This gives the comparable-zero pairs a positive semidirect composition structure. An **atomic response** is a nontrivial morphism \(L\to K\) with no intermediate zero bridge. Equivalently, its legal dyadic source cannot be decomposed through a smaller integral response.
+
+This is the natural replacement for the failed bottom-subset object. The hard atoms are not subsets of \(\operatorname{Min}(I)\); they are indecomposable integral points of a dyadic source surface inside a determinant lattice.
+
+---
+
+## Theorem 5.2 — Constant responses are precisely gauge
+
+**Status: proved.**
+
+If the canonical condition \(d_0=0\) is temporarily removed, every constant profile
+
+$$
+d_t\equiv c
+$$
+
+has the response
+
+$$
+\boxed{
+s_t=(2^c-1)x_t.
+}
+\tag{5.6}
+$$
+
+It leaves the underlying state cycle unchanged:
+
+$$
+y_t=x_t.
+$$
+
+Conversely, if a response leaves the raw state cycle unchanged, then \(d\) is constant.
+
+Therefore canonical gauge fixing \(d_0=0\) removes every constant response except
+
+$$
+d=0,\qquad s=0.
+\tag{5.7}
+$$
+
+### Proof
+
+Since \(\mathsf B_Lx=\mathbf1\),
+
+$$
+\mathsf B_L\bigl((2^c-1)x\bigr)
+=
+(2^c-1)\mathbf1
+=
+2^d-\mathbf1.
+$$
+
+Conversely, equality \(y_t=x_t\) for all \(t\) forces equality of their deterministic odd-step valuations,
+
+$$
+e_t(K)=e_t(L),
+$$
+
+and hence \(d_{t+1}-d_t=0\) for every \(t\).
+
+Thus a nonzero canonical integral response is not a disguised rerooting or vertical translation. It is genuinely another cycle.
+
+---
+
+# 6. Positive Green kernel and state-order reversal
+
+The response equation has a strict stochastic form.
+
+Define
+
+$$
+h_t:=1+\frac{s_t}{x_t}.
+\tag{6.1}
+$$
+
+For a neutral descendant,
+
+$$
+h_t
+=
+2^{d_t}\frac{y_t}{x_t}.
+\tag{6.2}
+$$
+
+Let
+
+$$
+a_t:=\frac{3x_t}{3x_t+1}\in(0,1).
+\tag{6.3}
+$$
+
+## Theorem 6.1 — Cyclic stochastic response
+
+**Status: proved.**
+
+For every real legal descendant profile \(d\), whether or not its response is integral,
+
+$$
+\boxed{
+h_{t+1}
+=
+a_th_t+(1-a_t)2^{d_t}.
+}
+\tag{6.4}
+$$
+
+Moreover,
+
+$$
+\boxed{
+\prod_{t=0}^{u-1}a_t
+=
+\frac{3^u}{2^n}
+<1.
+}
+\tag{6.5}
+$$
+
+Consequently, (6.4) has a unique cyclic solution. Explicitly,
+
+$$
+\boxed{
+h_t
+=
+\sum_{j=0}^{u-1}
+\omega_{t,j}\,2^{d_{t+j}},
+}
+\tag{6.6}
+$$
+
+where
+
+$$
+\omega_{t,j}
+:=
+\frac{
+2^{q_{t,j}(L)}3^{u-1-j}
+}{
+Dx_t
+},
+\qquad
+\omega_{t,j}>0,
+\qquad
+\sum_j\omega_{t,j}=1.
+\tag{6.7}
+$$
+
+Thus \(h_t\) is a strict full-support average of all cyclic values of \(2^d\).
+
+### Proof
+
+The equations
+
+$$
+\mathsf B_Lx=\mathbf1,
+\qquad
+\mathsf B_L(x+s)=2^d
+$$
+
+give
+
+$$
+2^{e_t}(x_{t+1}+s_{t+1})
+=
+3(x_t+s_t)+2^{d_t}.
+$$
+
+Divide by
+
+$$
+2^{e_t}x_{t+1}=3x_t+1
+$$
+
+to obtain (6.4). Equation (6.5) follows from
+
+$$
+\prod_t(3x_t+1)
+=
+\prod_t2^{e_t}x_{t+1}
+=
+2^n\prod_tx_t.
+$$
+
+Formula (6.6) is the normalized Green formula (3.8), using
+
+$$
+Dx_t
+=
+\sum_j2^{q_{t,j}}3^{u-1-j}.
+$$
+
+---
+
+## Corollary 6.2 — Strict scaled order, unavoidable raw-state reversal
+
+**Status: proved.**
+
+Suppose \(d\in\mathcal D(L)\setminus\{0\}\), and put
+
+$$
+H:=\max_td_t.
+$$
+
+Then, for every \(t\),
+
+$$
+\boxed{
+1<h_t<2^H.
+}
+\tag{6.8}
+$$
+
+For an integral response pair,
+
+$$
+\boxed{
+2^{d_t}y_t>x_t
+\qquad\text{for every }t.
+}
+\tag{6.9}
+$$
+
+However, at every minimum of \(d\),
+
+$$
+y_t>x_t,
+\tag{6.10}
+$$
+
+while at every maximum of \(d\),
+
+$$
+y_t<x_t.
+\tag{6.11}
+$$
+
+In particular, every nontrivial contained zero pair has raw state differences of both signs.
+
+At the canonical phase \(d_0=0\),
+
+$$
+y_0>x_0,
+$$
+
+but somewhere around the cycle the inequality reverses.
+
+### Significance
+
+The correct monotone object is
+
+$$
+2^{d_t}y_t-x_t=s_t>0,
+$$
+
+not
+
+$$
+y_t-x_t.
+$$
+
+Therefore no descent argument based on pointwise ordering of the two actual state cycles can succeed. Canonical ideal order becomes state order only after the exact dyadic gauge correction.
+
+---
+
+## Theorem 6.3 — Hysteresis and variation diminution
+
+**Status: proved.**
+
+Put
+
+$$
+f_t:=2^{d_t},
+\qquad
+q_t:=h_t-f_t.
+\tag{6.12}
+$$
+
+For an integral response,
+
+$$
+\operatorname{sgn}q_t
+=
+\operatorname{sgn}(y_t-x_t).
+$$
+
+The exact recurrence is
+
+$$
+\boxed{
+q_{t+1}
+=
+a_tq_t+f_t-f_{t+1}.
+}
+\tag{6.13}
+$$
+
+Consequently:
+
+1. if \(d_{t+1}=d_t\), state order cannot change across \(t\to t+1\);
+
+2. a transition \(y_t>x_t\) to \(y_{t+1}<x_{t+1}\) can occur only where \(d\) rises;
+
+3. a transition \(y_t<x_t\) to \(y_{t+1}>x_{t+1}\) can occur only where \(d\) falls;
+
+4. on every weakly increasing arc of \(d\), there is at most one \(+\to-\) state-order transition;
+
+5. on every weakly decreasing arc, there is at most one \(-\to+\) transition;
+
+6. every nonconstant canonical response has at least one transition of each orientation.
+
+This is a genuine variation-diminishing theorem. The state-order pattern is subordinated to the turning structure of the relative-height cocycle.
+
+### Exact method boundary
+
+The positivity, averaging, maximum principle, and hysteresis statements hold for **every** nonzero legal \(d\), even when
+
+$$
+s(d)\notin\mathbb Z^u.
+$$
+
+They therefore do not distinguish neutral from nonneutral descendants. They isolate the arithmetic obstacle:
+
+$$
+\boxed{
+\text{real positive response is automatic;}
+\qquad
+\text{integral positive response is the entire full-}D\text{ problem.}
+}
+\tag{6.14}
+$$
+
+This is the sharpest intractability conclusion of the construction. Pure Archimedean comparison, state-order crossing, convex averaging, or sign variation cannot close MCC; a successful theorem must enter the determinant lattice.
+
+---
+
+# 7. Laminar proper-block factorization
+
+The dyadic forcing has an exact multiscale boundary expansion.
+
+For
+
+$$
+J_h(d):=\{t:d_t\ge h\},
+\qquad 1\le h\le H,
+\tag{7.1}
+$$
+
+write each \(J_h(d)\), which avoids \(t=0\), as a disjoint union of ordinary intervals
+
+$$
+J_h(d)=\bigsqcup_{[a,b]\in\mathscr C_h(d)}[a,b].
+$$
+
+The families \(\mathscr C_h(d)\) are laminar across \(h\).
+
+For \([a,b]\subseteq\{1,\ldots,u-1\}\), define the proper binary block numerator
+
+$$
+\operatorname{BlkNum}_{L;a,b}(X)
+:=
+\sum_{t=a}^{b}
+X^{p_t(L)-p_a(L)}(X+1)^{b-t}.
+\tag{7.2}
+$$
+
+This is the numerator polynomial of the block beginning at the \(a\)-th one and ending immediately before the \((b+1)\)-st one.
+
+## Theorem 7.1 — Positive laminar polynomial factorization
+
+**Status: proved.**
+
+For every legal descendant \(K=L-d\),
+
+$$
+\boxed{
+\begin{aligned}
+&\operatorname{Num}_{w(K)}(X)
+-
+\operatorname{Num}_{w(L)}(X)\\
+&\quad=
+(X-1)
+\sum_{h=1}^{H}X^{h-1}
+\sum_{[a,b]\in\mathscr C_h(d)}
+X^{p_a(L)}
+(X+1)^{u-1-b}
+\operatorname{BlkNum}_{L;a,b}(X).
+\end{aligned}}
+\tag{7.3}
+$$
+
+In particular,
+
+$$
+\boxed{
+\frac{
+\operatorname{Num}_{w(K)}(X)
+-
+\operatorname{Num}_{w(L)}(X)
+}{X-1}
+\in\mathbb Z_{\ge0}[X].
+}
+\tag{7.4}
+$$
+
+Every term on the right of (7.3) comes from a **proper contiguous orbit block**, and the block family is nested rather than arbitrary.
+
+### Proof
+
+Directly,
+
+$$
+\operatorname{Num}_{w(K)}(X)
+-
+\operatorname{Num}_{w(L)}(X)
+=
+\sum_t
+X^{p_t(L)}
+\bigl(X^{d_t}-1\bigr)
+(X+1)^{u-1-t}.
+$$
+
+Use
+
+$$
+X^{d_t}-1
+=
+(X-1)\sum_{h=1}^{d_t}X^{h-1},
+$$
+
+interchange the \(t\)- and \(h\)-sums, and group consecutive \(t\)'s inside each component of \(J_h(d)\).
+
+---
+
+## Corollary 7.2 — Laminar determinant identity
+
+**Status: proved.**
+
+At \(X=2\),
+
+$$
+\boxed{
+\begin{aligned}
+\rho(w(K))-\rho(w(L))
+=
+\sum_{h=1}^{H}2^{h-1}
+\sum_{[a,b]\in\mathscr C_h(d)}
+2^{p_a(L)}3^{u-1-b}
+\rho\!\left(B_{L;a,b}\right).
+\end{aligned}}
+\tag{7.5}
+$$
+
+If \(L\) and \(K\) are zeros and
+
+$$
+r=j(I(L))-j(I(K)),
+$$
+
+then
+
+$$
+\boxed{
+4rD
+=
+\sum_{h=1}^{H}2^{h-1}
+\sum_{[a,b]\in\mathscr C_h(d)}
+2^{p_a(L)}3^{u-1-b}
+\rho\!\left(B_{L;a,b}\right).
+}
+\tag{7.6}
+$$
+
+Equivalently, define
+
+$$
+A_t(L):=
+2^{p_t(L)}3^{u-t}x_t.
+\tag{7.7}
+$$
+
+The orbit recurrence gives
+
+$$
+A_{t+1}-A_t
+=
+2^{p_t(L)}3^{u-1-t},
+$$
+
+so each block term is the actual-genealogy chord
+
+$$
+2^{p_a}3^{u-1-b}\rho(B_{L;a,b})
+=
+A_{b+1}-A_a.
+\tag{7.8}
+$$
+
+Hence
+
+$$
+\boxed{
+4rD
+=
+\sum_{h=1}^{H}2^{h-1}
+\sum_{[a,b]\in\mathscr C_h(d)}
+\bigl(A_{b+1}-A_a\bigr).
+}
+\tag{7.9}
+$$
+
+### Interpretation
+
+The general neutral-descendant equation is not a higher-cardinality bottom subset sum. It is a full-\(D\) cancellation law for a **dyadically weighted lamination of proper orbit blocks**.
+
+This identifies the appropriate extension of `TB-R8`. The hard general successor is not a Parseval estimate with more runs. It is an arithmetic theorem about the determinant residue of this nested block system.
+
+No individual block is required to vanish modulo \(D\). Different levels and components may cooperate through the single global relation. Therefore an attempted componentwise resultant proof would need an additional theorem forcing localization of the determinant cancellation; positivity alone does not provide that localization.
+
+---
+
+# 8. Canonical synchronization of the valuation cocycle
+
+The relative-height profile has an exact dynamical meaning.
+
+For two actual zero cycles \(L\) and \(K\), define
+
+$$
+\delta_t
+:=
+e_t(K)-e_t(L)
+=
+\nu_2(3y_t+1)-\nu_2(3x_t+1).
+\tag{8.1}
+$$
+
+Since both words have total length \(n\),
+
+$$
+\sum_{t=0}^{u-1}\delta_t=0.
+$$
+
+Define its cumulative walk
+
+$$
+D_{K\mid L}(0):=0,
+\qquad
+D_{K\mid L}(t)
+:=
+\sum_{i=0}^{t-1}\delta_i.
+\tag{8.2}
+$$
+
+By (3.3),
+
+$$
+\boxed{
+D_{K\mid L}(t)
+=
+p_t(K)-p_t(L)
+=
+L_t-K_t.
+}
+\tag{8.3}
+$$
+
+## Theorem 8.1 — Containment is canonical valuation synchronization
+
+**Status: proved equivalence.**
+
+For distinct canonical zero bridges \(L,K\),
+
+$$
+\boxed{
+I(K)\subsetneq I(L)
+\iff
+D_{K\mid L}(t)\ge0
+\quad\text{for every }t.
+}
+\tag{8.4}
+$$
+
+Equivalently,
+
+$$
+\boxed{
+I(K)\subsetneq I(L)
+\iff
+0\in\operatorname*{arg\,min}_{0\le t\le u}
+D_{K\mid L}(t),
+}
+\tag{8.5}
+$$
+
+with \(D_{K\mid L}\) nonconstant.
+
+Reverse containment corresponds to phase \(0\) being a global maximum.
+
+### Consequence: the exact `SZ \(\to\) BC` debt
+
+For any two cyclic exponent sequences having the same total \(n\), a common rotation at a minimum of their cumulative difference makes that difference nonnegative. Thus any two zero cycles can be jointly rerooted so that their raw exponent paths are ordered.
+
+But such a joint rerooting generally leaves the canonical legal section. Rotation preserves zero, while canonicalization identifies all roots of one primitive necklace with its single legal ideal. 
+
+Therefore the difficult implication
+
+$$
+|\mathcal Z_{u,z}|\ge2
+\Longrightarrow
+\text{a comparable zero pair exists}
+$$
+
+is exactly a **root-synchronization theorem**:
+
+$$
+\boxed{
+\text{Do two zero cycles exist whose minimum-state roots also place}
+\atop
+\text{the relative valuation walk at a global extremum?}
+}
+\tag{8.6}
+$$
+
+Positivity, full-\(D\) integrality, and cyclic genealogy do not answer this: after arbitrary joint rerooting those properties are already compatible with a nonnegative relative response. The missing information is the correlation between
+
+$$
+\text{canonical minimum-state phase}
+\quad\text{and}\quad
+\text{relative valuation extremum}.
+$$
+
+This is the precise canonical-legality connector absent from rotation multiplicity.
+
+---
+
+# 9. The resulting hard object
+
+For a zero bridge \(L\), define
+
+$$
+\boxed{
+\mathfrak R(L)
+:=
+\left\{
+d\in\mathcal D(L):
+2^d-\mathbf1\in\mathsf B_L\mathbb Z^u
+\right\}.
+}
+\tag{9.1}
+$$
+
+Then there is an exact order-preserving bijection
+
+$$
+\boxed{
+\mathfrak R(L)
+\longleftrightarrow
+\left\{
+K\in\mathcal Z_{u,z}:I(K)\subseteq I(L)
+\right\},
+\qquad
+d\longmapsto L-d.
+}
+\tag{9.2}
+$$
+
+The zero profile corresponds to \(K=L\). Nonzero elements correspond precisely to proper neutral descendants.
+
+Thus MCC becomes the following lattice-intersection statement:
+
+$$
+\boxed{
+\begin{aligned}
+L\in\mathcal Z_{u,z},\quad E(I(L))\ge D
+\quad\Longrightarrow\quad
+&\Psi\bigl(\mathcal D(L)\setminus\{0\}\bigr)\\
+&\cap\mathsf B_L\mathbb Z^u
+\ne\varnothing.
+\end{aligned}}
+\tag{9.3}
+$$
+
+This is equivalent to MCC, but it reveals its actual mathematical type:
+
+$$
+\boxed{
+\text{dyadic }S\text{-unit surface}
+\ \cap\
+\text{index-}D\text{ transfer lattice}
+\ \cap\
+\text{canonical alcoved cone}.
+}
+\tag{9.4}
+$$
+
+The three factors are all essential:
+
+* deleting the transfer lattice leaves a positive rational response for every \(d\);
+* deleting the dyadic source condition gives an ordinary lattice image problem;
+* deleting the canonical cone makes nonnegative rerooted responses essentially automatic.
+
+The current hard theorem should therefore be sought as either:
+
+### Integral-response closure
+
+**Status: open.**
+
+Prove that exposure of a cycle-facing zero forces a nonzero intersection in (9.3).
+
+This would establish MCC in a form that automatically carries legality, full-\(D\) neutrality, positivity, integrality, and actual genealogy.
+
+### Response-atom classification
+
+**Status: open.**
+
+Classify the semidirectly indecomposable elements of \(\mathfrak R(L)\), using the laminar block factorization (7.3). A sufficiently strong classification could show either:
+
+$$
+\text{every exposed zero has an atom},
+$$
+
+which advances descent, or
+
+$$
+\text{every possible atom violates canonical minimum-state synchronization},
+$$
+
+which advances comparable-zero exclusion.
+
+This is the narrowest theoretical frontier I see with genuine leverage. Further minimal-layer subsets, run-count bounds, or target-game depths do not enter the lattice intersection (9.4).
+
+---
+
+# 10. Decision/reconstruction audit
+
+The relative response has a clear position between the existing failure poles.
+
+The full response is reconstructive:
+
+$$
+d_t=\nu_2(x_t+s_t),
+\qquad
+K=L-d.
+\tag{10.1}
+$$
+
+Its first bit retains only relative support:
+
+$$
+s_t\bmod2=\mathbf1_{\{d_t>0\}}.
+\tag{10.2}
+$$
+
+Successive \(2\)-adic precision of \(x_t+s_t\) reveals successive relative-height levels. Thus a policy that acquires the complete response eventually reconstructs the descendant, while support alone falls back into the already delimited support-fiber problem.
+
+The genuinely lossy middle would have to decide whether
+
+$$
+s(d)\in\mathbb Z^u
+$$
+
+without recovering \(d\) or \(s\) completely. On prime \(D\), Theorem 3.2 shows why this is especially rigid:
+
+$$
+s(d)\text{ is integral}
+\quad\text{or}\quad
+\operatorname{den}s(d)=D.
+$$
+
+There is no proper denominator or homomorphic phase quotient through which to interpolate. This is consistent with the existing prime homomorphic firewall, but now attached directly to the legal neutral-descent response rather than to a generic endpoint query. The project’s retained heuristic already identifies precisely this full-determinant, canonical, target-anchored, genealogy-coupled intersection as the unavoidable hard corner. 
+
+---
+
+# 11. Revised route map
+
+| Route                                       | Disposition after this analysis                                                                              |
+| ------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| Bottom subsets of \(\operatorname{Min}(I)\) | Closed by `OAC-R21`; they do not represent the full dyadic response cone.                                    |
+| Larger sparse-run/resultant comparisons     | Not the hard successor. General descent produces a laminar multilevel block system, not one sparse boundary. |
+| Raw orbit-state monotonicity                | Closed: every contained zero pair has unavoidable state-order reversal.                                      |
+| Dyadically scaled state order               | Proved: \(2^{d_t}y_t-x_t>0\) globally.                                                                       |
+| Real positivity, convexity, or hysteresis   | Exactly non-closing: all hold for every legal descendant, neutral or not.                                    |
+| Carry/cofactor denominator                  | Recovered exactly as the denominator of the relative response; not an independent obstruction.               |
+| Proper-factor descent on prime \(D\)        | Closed: the relative response denominator is \(1\) or \(D\).                                                 |
+| Carrier-changing neutral descent            | Reduced to the integral \(S\)-unit response intersection (9.3).                                              |
+| Second zero \(\Rightarrow\) comparable pair | Reduced to canonical synchronization of the relative valuation extremum.                                     |
+| Full response as decision state             | Reconstructive through \(d_t=\nu_2(x_t+s_t)\).                                                               |
+| Most promising hard theoretical object      | Semidirect response atoms and their laminar proper-block factorization.                                      |
+
+## Net advance
+
+The main new object is not another invariant of a single bridge. It is the exact relative equation
+
+$$
+\boxed{
+2^{e_t(L)}s_{t+1}-3s_t=2^{d_t}-1,
+}
+$$
+
+together with
+
+$$
+d\in\mathcal D(L),\qquad
+s\in\mathbb Z_{>0}^u,\qquad
+s_0/4=\text{rung drop}.
+$$
+
+It has four useful properties simultaneously:
+
+$$
+\boxed{
+\begin{array}{c}
+\text{one full-}D\text{ lattice obstruction},\\
+\text{automatic strict positivity over }\mathbb Q,\\
+\text{semidirect composition of actual descents},\\
+\text{canonical gauge fixing and valuation synchronization}.
+\end{array}}
+$$
+
+The hard general problem has therefore narrowed from “find a neutral upper filter” to:
+
+$$
+\boxed{
+\text{classify nonconstant canonical integral responses to a dyadic source}
+\atop
+\text{inside a cyclic transfer lattice of determinant }D.
+}
+$$
+
+That is the corner with genuine tractability or intractability power.

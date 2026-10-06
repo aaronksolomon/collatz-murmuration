@@ -1,0 +1,23 @@
+{"D": 420491770248316829, "b": 12, "ell_0": 11, "ell_H": 13, "mechanical_root": "364625035073295549935/420491770248316829", "preregistered_records": 21, "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]", "row": [65, 41], "type": "start"}
+{"c1": 20, "counters": {"geometry_ops": 9, "profiles": 56, "roots": 1, "tuples": 1}, "failures": {"second_unit": 1}, "global_survivors": 56, "profiles": 56, "schedule": [1, 20, 25], "type": "record"}
+{"c1": 18, "counters": {"geometry_ops": 17, "profiles": 111, "roots": 2, "tuples": 1}, "failures": {}, "global_survivors": 55, "profiles": 55, "schedule": [1, 20, 25], "type": "record"}
+{"c1": 24, "counters": {"geometry_ops": 17, "profiles": 157, "roots": 2, "tuples": 1}, "failures": {}, "global_survivors": 46, "profiles": 46, "schedule": [1, 20, 25], "type": "record"}
+{"c1": 14, "counters": {"geometry_ops": 17, "profiles": 199, "roots": 2, "tuples": 1}, "failures": {}, "global_survivors": 42, "profiles": 42, "schedule": [1, 20, 25], "type": "record"}
+{"c1": 28, "counters": {"geometry_ops": 17, "profiles": 229, "roots": 2, "tuples": 1}, "failures": {}, "global_survivors": 30, "profiles": 30, "schedule": [1, 20, 25], "type": "record"}
+{"c1": 10, "counters": {"geometry_ops": 17, "profiles": 255, "roots": 2, "tuples": 1}, "failures": {}, "global_survivors": 26, "profiles": 26, "schedule": [1, 20, 25], "type": "record"}
+{"c1": 32, "counters": {"geometry_ops": 17, "profiles": 269, "roots": 2, "tuples": 1}, "failures": {}, "global_survivors": 14, "profiles": 14, "schedule": [1, 20, 25], "type": "record"}
+{"c1": 20, "counters": {"geometry_ops": 27, "profiles": 285, "roots": 3, "tuples": 1}, "failures": {}, "global_survivors": 16, "profiles": 16, "schedule": [1, 10, 13], "type": "record"}
+{"c1": 18, "counters": {"geometry_ops": 34, "profiles": 301, "roots": 4, "tuples": 2}, "failures": {"second_unit": 1}, "global_survivors": 16, "profiles": 16, "schedule": [1, 10, 13], "type": "record"}
+{"c1": 24, "counters": {"geometry_ops": 34, "profiles": 317, "roots": 4, "tuples": 2}, "failures": {}, "global_survivors": 16, "profiles": 16, "schedule": [1, 10, 13], "type": "record"}
+{"c1": 14, "counters": {"geometry_ops": 34, "profiles": 333, "roots": 4, "tuples": 2}, "failures": {}, "global_survivors": 16, "profiles": 16, "schedule": [1, 10, 13], "type": "record"}
+{"c1": 28, "counters": {"geometry_ops": 34, "profiles": 349, "roots": 4, "tuples": 2}, "failures": {}, "global_survivors": 16, "profiles": 16, "schedule": [1, 10, 13], "type": "record"}
+{"c1": 10, "counters": {"geometry_ops": 34, "profiles": 364, "roots": 4, "tuples": 2}, "failures": {}, "global_survivors": 15, "profiles": 15, "schedule": [1, 10, 13], "type": "record"}
+{"c1": 32, "counters": {"geometry_ops": 42, "profiles": 373, "roots": 5, "tuples": 2}, "failures": {}, "global_survivors": 9, "profiles": 9, "schedule": [1, 10, 13], "type": "record"}
+{"c1": 20, "counters": {"geometry_ops": 54, "profiles": 403, "roots": 6, "tuples": 3}, "failures": {"anchor_or_middle": 1}, "global_survivors": 30, "profiles": 30, "schedule": [1, 17, 20], "type": "record"}
+{"c1": 18, "counters": {"geometry_ops": 65, "profiles": 433, "roots": 7, "tuples": 3}, "failures": {}, "global_survivors": 30, "profiles": 30, "schedule": [1, 17, 20], "type": "record"}
+{"c1": 24, "counters": {"geometry_ops": 65, "profiles": 458, "roots": 7, "tuples": 3}, "failures": {}, "global_survivors": 25, "profiles": 25, "schedule": [1, 17, 20], "type": "record"}
+{"c1": 14, "counters": {"geometry_ops": 65, "profiles": 481, "roots": 7, "tuples": 3}, "failures": {}, "global_survivors": 23, "profiles": 23, "schedule": [1, 17, 20], "type": "record"}
+{"c1": 28, "counters": {"geometry_ops": 65, "profiles": 498, "roots": 7, "tuples": 3}, "failures": {}, "global_survivors": 17, "profiles": 17, "schedule": [1, 17, 20], "type": "record"}
+{"c1": 10, "counters": {"geometry_ops": 65, "profiles": 513, "roots": 7, "tuples": 3}, "failures": {}, "global_survivors": 15, "profiles": 15, "schedule": [1, 17, 20], "type": "record"}
+{"c1": 32, "counters": {"geometry_ops": 65, "profiles": 522, "roots": 7, "tuples": 3}, "failures": {}, "global_survivors": 9, "profiles": 9, "schedule": [1, 17, 20], "type": "record"}
+{"counters": {"geometry_ops": 65, "profiles": 522, "roots": 7, "tuples": 3}, "elapsed": 0.024878059000002395, "type": "terminal_no_candidate"}

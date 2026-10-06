@@ -1,0 +1,34 @@
+{
+  "status": "independently_verified_empty_prefix",
+  "elapsed_seconds": 0.988,
+  "first_period_inputs": 262144,
+  "first_period_accepted": 2952,
+  "stage_survivor_counts": [
+    1007616,
+    10848,
+    214,
+    5,
+    0
+  ],
+  "first_period_residues_sha256": "9705bddc934b40ef1cad1798a4c5f2519152c340fa7b3177a64626fd7193ed86",
+  "row_calibration": {
+    "n": 24727,
+    "u": 15601,
+    "core_verified": true,
+    "sg3_hypotheses_verified": true,
+    "prefix_cell_verified": true,
+    "first_sg3_rises": [
+      1,
+      10,
+      17,
+      25,
+      34,
+      41
+    ],
+    "floor_mechanical_root": 206178386,
+    "rise_count": 1949,
+    "active_corridor_count": 1947,
+    "all_sg3_record_roots_below_certified_ceiling": true
+  },
+  "failed_assertions": 0
+}

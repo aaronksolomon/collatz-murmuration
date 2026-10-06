@@ -1,0 +1,68 @@
+{
+  "cpu_seconds": 0.259360601,
+  "failures": [],
+  "groups": {
+    "affine": {
+      "cycles": 18095,
+      "motif_gate_cycles": 275,
+      "sharp_variance_cases": 374
+    },
+    "atom_flow": {
+      "instances": 162
+    },
+    "families": {
+      "RABT_h_values": 3,
+      "diamond_parameters": 21,
+      "hull_edge_checks": 1009,
+      "hull_witnesses": [
+        {
+          "actual_endpoint": 1,
+          "actual_odd_count": 249,
+          "block_attained": false,
+          "first_prescribed_endpoint": 24703,
+          "first_state": 24679,
+          "maximum_state": 24715,
+          "period": 4,
+          "root_integer_cap": 72058
+        },
+        {
+          "actual_endpoint": 1,
+          "actual_odd_count": 238,
+          "block_attained": false,
+          "first_prescribed_endpoint": 24703,
+          "first_state": 24691,
+          "maximum_state": 24739,
+          "period": 5,
+          "root_integer_cap": 72058
+        },
+        {
+          "actual_endpoint": 1,
+          "actual_odd_count": 249,
+          "block_attained": false,
+          "first_prescribed_endpoint": 24703,
+          "first_state": 24679,
+          "maximum_state": 36667,
+          "period": 1000,
+          "root_integer_cap": 72058
+        }
+      ]
+    },
+    "optimizers": {
+      "common_cap_gaps": 279,
+      "feasible": 4149,
+      "models": 5652,
+      "one_grid_models": 239
+    },
+    "repair": {
+      "F_injective": 284,
+      "both_injective": 284,
+      "feasible_inventory_visits": 434,
+      "forced_reject_models": 3,
+      "models": 28
+    }
+  },
+  "source_git_blob": "cfb3b888333d8bef56963709af7f69d0527c0e5e",
+  "source_sha256": "97a055d74c9c378b942f3d34c79c22ca8c9bc3edbe515dab27a5668a22a306be",
+  "status": "completed",
+  "visits": 49296
+}

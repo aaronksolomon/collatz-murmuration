@@ -1,0 +1,18 @@
+first period: 262144 tested, 2952 accepted
+period pairs processed 800/2952; counts [546400, 5860, 118, 4, 0]
+period pairs processed 1600/2952; counts [1092800, 11728, 233, 7, 0]
+period pairs processed 2400/2952; counts [1638770, 17576, 344, 7, 0]
+{
+  "first_period_inputs": 262144,
+  "first_period_accepted": 2952,
+  "stage_counts": [
+    2015234,
+    21638,
+    418,
+    8,
+    0
+  ],
+  "period_pairs_sha256": "d9200e60beaeaca2ee182f1cf35aa2279f37128f4bb2e84dd820b8560954d6ac",
+  "matches_published_claim": true,
+  "elapsed_seconds": 3.74
+}

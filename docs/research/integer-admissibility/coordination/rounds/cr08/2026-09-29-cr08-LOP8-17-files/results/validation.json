@@ -1,0 +1,48 @@
+{
+  "checker_sha256": "5104658005eb2312c8abb80326087ef7170a835d67ede06887a95a397040af1c",
+  "counts": {
+    "groups": 1664,
+    "observed_all_positive_gaps_odd": 112,
+    "observed_late_sensitive": 8,
+    "observed_nonzero_boundary": 1214,
+    "odd_transitions_replayed": 156392,
+    "paths": 9160,
+    "synthetic_envelope_conflicts": 1,
+    "trajectory_groups": 1663,
+    "unique_observed_window_starts": 1211
+  },
+  "pilot_sha256": "f0d7f9a41c2c3089d93de6c65b941074ea1ede3bb42ac28866a8f636595746da",
+  "records_sha256": "febeabae5951dfe282349c14ec0cbc34d6270231cc2d56cac85cc6617b35d3d3",
+  "scope": "Independent exact replay of saved records; no new samples or cycle-exclusion claim.",
+  "status": "passed",
+  "synthetic_conflict_examples": [
+    {
+      "gaps": [
+        0,
+        2,
+        6,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "group_index": 1063,
+      "pins": [
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          3,
+          77,
+          1
+        ]
+      ]
+    }
+  ]
+}

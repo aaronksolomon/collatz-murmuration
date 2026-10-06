@@ -1,0 +1,323 @@
+{
+  "status": "completed",
+  "rows": [
+    {
+      "n": 65,
+      "u": 41,
+      "recipes": [
+        {
+          "divisor": 32,
+          "status": "geometry-ineligible",
+          "first_clause": "insufficient corridor space"
+        },
+        {
+          "divisor": 24,
+          "status": "geometry-ineligible",
+          "first_clause": "insufficient corridor space"
+        },
+        {
+          "divisor": 20,
+          "status": "geometry-ineligible",
+          "first_clause": "insufficient corridor space"
+        },
+        {
+          "divisor": 16,
+          "status": "geometry-ineligible",
+          "first_clause": "insufficient corridor space"
+        }
+      ],
+      "status": "no-witness-in-registered-recipes"
+    },
+    {
+      "n": 485,
+      "u": 306,
+      "recipes": [
+        {
+          "n": 485,
+          "u": 306,
+          "s": 157,
+          "d": 9,
+          "divisor": 32,
+          "block_starts": [
+            47,
+            92,
+            198,
+            259
+          ],
+          "histogram": {
+            "0": 3,
+            "1": 105,
+            "2": 109,
+            "3": 89
+          },
+          "R": 5,
+          "H": 3,
+          "g": 1,
+          "ell": 2,
+          "K": 13,
+          "M": 5,
+          "root_span_approx": 113.00037129303684,
+          "root_changes_approx": [
+            -39.92936224317164,
+            73.0710090498652
+          ],
+          "moment_determinant_nonzero": true,
+          "status": "no-selected-lattice-witness",
+          "failures": [],
+          "selected_max_vertical_width_approx": 0.0
+        },
+        {
+          "n": 485,
+          "u": 306,
+          "s": 157,
+          "d": 12,
+          "divisor": 24,
+          "block_starts": [
+            42,
+            94,
+            200,
+            254
+          ],
+          "histogram": {
+            "0": 3,
+            "1": 105,
+            "2": 109,
+            "3": 89
+          },
+          "R": 5,
+          "H": 3,
+          "g": 1,
+          "ell": 2,
+          "K": 13,
+          "M": 5,
+          "root_span_approx": 57.67483898836174,
+          "root_changes_approx": [
+            -22.20004521192209,
+            35.47479377643965
+          ],
+          "moment_determinant_nonzero": true,
+          "status": "no-selected-lattice-witness",
+          "failures": [],
+          "selected_max_vertical_width_approx": 0.0
+        },
+        {
+          "n": 485,
+          "u": 306,
+          "s": 157,
+          "d": 15,
+          "divisor": 20,
+          "block_starts": [
+            48,
+            90,
+            186,
+            265
+          ],
+          "histogram": {
+            "0": 3,
+            "1": 95,
+            "2": 124,
+            "3": 84
+          },
+          "R": 5,
+          "H": 3,
+          "g": 1,
+          "ell": 2,
+          "K": 13,
+          "M": 5,
+          "root_span_approx": 99.13850142170503,
+          "root_changes_approx": [
+            -37.55335060477288,
+            61.585150816932156
+          ],
+          "moment_determinant_nonzero": true,
+          "status": "no-selected-lattice-witness",
+          "failures": [],
+          "selected_max_vertical_width_approx": 0.0
+        },
+        {
+          "n": 485,
+          "u": 306,
+          "s": 157,
+          "d": 19,
+          "divisor": 16,
+          "block_starts": [
+            47,
+            123,
+            188,
+            259
+          ],
+          "histogram": {
+            "0": 3,
+            "1": 64,
+            "2": 150,
+            "3": 89
+          },
+          "R": 5,
+          "H": 3,
+          "g": 1,
+          "ell": 2,
+          "K": 13,
+          "M": 5,
+          "root_span_approx": 102.5728952840386,
+          "root_changes_approx": [
+            -43.06590728280074,
+            59.506988001237865
+          ],
+          "moment_determinant_nonzero": true,
+          "status": "no-selected-lattice-witness",
+          "failures": [],
+          "selected_max_vertical_width_approx": 0.0
+        }
+      ],
+      "status": "no-witness-in-registered-recipes"
+    },
+    {
+      "n": 24727,
+      "u": 15601,
+      "recipes": [
+        {
+          "n": 24727,
+          "u": 15601,
+          "s": 7802,
+          "d": 487,
+          "divisor": 32,
+          "block_starts": [
+            354,
+            6781,
+            10771,
+            12324
+          ],
+          "histogram": {
+            "0": 3,
+            "1": 3813,
+            "2": 7983,
+            "3": 3802
+          },
+          "R": 5,
+          "H": 3,
+          "g": 1,
+          "ell": 2,
+          "K": 13,
+          "M": 5,
+          "root_span_approx": 11965.468451161092,
+          "root_changes_approx": [
+            -4551.115509964308,
+            7414.352941196785
+          ],
+          "moment_determinant_nonzero": true,
+          "status": "exact-CR03-R0-witness",
+          "failures": [],
+          "certificate": {
+            "root": 57888895,
+            "interior_state": 212697263,
+            "tau_approx": [
+              0.862063643222392,
+              0.46754761211996404
+            ],
+            "tau_recipe": "solve the two integer moment equations; see code and proof",
+            "tau_denominator_bits": [
+              16706,
+              17281
+            ],
+            "anchor_states": {
+              "0": 57888895,
+              "1": 86833343,
+              "2": 130250015,
+              "3": 195375023,
+              "4": 293062535,
+              "5": 439593803,
+              "6": 659390705,
+              "7802": 212697263,
+              "7803": 319045895,
+              "7804": 478568843,
+              "15600": 77185193
+            },
+            "original_anchors": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7802,
+              7803,
+              7804,
+              15600
+            ],
+            "rise_set": [
+              1,
+              3,
+              5,
+              7802,
+              7803
+            ],
+            "local_states": {
+              "0": 57888895,
+              "1": 86833343,
+              "2": 130250015,
+              "3": 195375023,
+              "4": 293062535,
+              "5": 439593803,
+              "6": 659390705,
+              "7": 494543029,
+              "7801": 141798175,
+              "7802": 212697263,
+              "7803": 319045895,
+              "7804": 478568843,
+              "7805": 717853265,
+              "15599": 205827181,
+              "15600": 77185193
+            },
+            "observed_endpoints": [
+              195375023,
+              439593803,
+              989086058,
+              478568843,
+              717853265
+            ],
+            "checks": "same-record corners; PS; metadata; all original anchors and actual segments; PRE support; SUC source and shared inventories; both injections"
+          },
+          "source_numerator_bits": [
+            24738,
+            24738,
+            24738,
+            24738
+          ],
+          "source_numerator_sha256": [
+            "d05bb5b685a038660844b1c3c486e58ab6d92a02e53ac1afe0d9ae107e830e48",
+            "a63e0c14df60faffead6f01f791cae48578e36c3db9d2846f12d7a3bfc65a0b1",
+            "8a16483c72deebf6b384b61ee0d88a12d42d85283d1f7ea11eb0f9f4ae652eb3",
+            "687f2a170a2785a3ef27b517b76cb47fb54084c3c161dba7df51ef894feed0f3"
+          ],
+          "selected_max_vertical_width_approx": 107.7786512019975
+        }
+      ],
+      "status": "witness"
+    }
+  ],
+  "counters": {
+    "recipes": 9,
+    "candidate_pairs": 1,
+    "corner_edges": 67300,
+    "common_edges": 15601,
+    "survivors": 1
+  },
+  "cpu_seconds": 14.916831968999999,
+  "peak_rss_kib": 96428,
+  "python": "3.13.5",
+  "root_crt": {
+    "modulus": 13824,
+    "residues": [
+      7807,
+      12415
+    ]
+  },
+  "interior_crt": {
+    "modulus": 144,
+    "residues": [
+      47,
+      143
+    ]
+  }
+}

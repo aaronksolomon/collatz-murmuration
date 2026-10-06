@@ -1,0 +1,66 @@
+{
+  "counted_visits": 61549,
+  "counts": {
+    "actual_zeros": 0,
+    "boolean_vertices": 4490,
+    "collision_pairs": 5739,
+    "low_endpoints_high_interior": 8326,
+    "observations": 8814,
+    "profiles": 268,
+    "rows": 7,
+    "selected_starts": 42231,
+    "separated_observations": 1101
+  },
+  "domain": {
+    "D_min": 2,
+    "coprime": true,
+    "u_max": 7,
+    "u_min": 2
+  },
+  "elapsed_seconds": 0.12999,
+  "failure": null,
+  "last_case": {
+    "L": [
+      0,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      0
+    ],
+    "h": 6,
+    "k": 11,
+    "layer": 5,
+    "mask": 1,
+    "n": 13,
+    "q": 6005,
+    "u": 7
+  },
+  "limits": {
+    "counted_visits": 95000,
+    "wall_seconds": 40
+  },
+  "low_endpoints_high_interior_witness": {
+    "L": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "gaps": [
+      0,
+      2
+    ],
+    "h": 0,
+    "k": 2,
+    "n": 5,
+    "start": 1,
+    "u": 3
+  },
+  "python": "3.13.5",
+  "scope": "Exact denominator-cleared controls; not asymptotic or independent review.",
+  "source_sha256": "74caffae6e2b43b73cb051b62cbe6f05d99dcd721b09e41a54e4ad9e468d6618",
+  "status": "complete"
+}

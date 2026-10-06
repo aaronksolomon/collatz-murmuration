@@ -1,0 +1,1177 @@
+{
+  "python": "3.12.14",
+  "completed_k": 10,
+  "evaluations": 128121,
+  "records": [
+    {
+      "u": 41,
+      "z": 24,
+      "k": 1,
+      "h": 0,
+      "E_min": 1,
+      "E_max": 2,
+      "words": 2,
+      "residues": 2,
+      "unresolved_words": 1,
+      "residue_valuation_layers": [
+        1,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 1,
+      "h": 1,
+      "E_min": 1,
+      "E_max": 3,
+      "words": 3,
+      "residues": 2,
+      "unresolved_words": 2,
+      "residue_valuation_layers": [
+        1,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 1,
+      "h": 2,
+      "E_min": 1,
+      "E_max": 4,
+      "words": 4,
+      "residues": 2,
+      "unresolved_words": 2,
+      "residue_valuation_layers": [
+        1,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 1,
+      "h": 0,
+      "E_min": 1,
+      "E_max": 2,
+      "words": 2,
+      "residues": 2,
+      "unresolved_words": 1,
+      "residue_valuation_layers": [
+        1,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 1,
+      "h": 1,
+      "E_min": 1,
+      "E_max": 3,
+      "words": 3,
+      "residues": 2,
+      "unresolved_words": 2,
+      "residue_valuation_layers": [
+        1,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 1,
+      "h": 2,
+      "E_min": 1,
+      "E_max": 4,
+      "words": 4,
+      "residues": 2,
+      "unresolved_words": 2,
+      "residue_valuation_layers": [
+        1,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 2,
+      "h": 0,
+      "E_min": 3,
+      "E_max": 4,
+      "words": 5,
+      "residues": 4,
+      "unresolved_words": 1,
+      "residue_valuation_layers": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 2,
+      "h": 1,
+      "E_min": 2,
+      "E_max": 5,
+      "words": 10,
+      "residues": 5,
+      "unresolved_words": 2,
+      "residue_valuation_layers": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 2,
+      "h": 2,
+      "E_min": 2,
+      "E_max": 6,
+      "words": 15,
+      "residues": 6,
+      "unresolved_words": 3,
+      "residue_valuation_layers": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 2,
+      "h": 0,
+      "E_min": 3,
+      "E_max": 4,
+      "words": 5,
+      "residues": 4,
+      "unresolved_words": 1,
+      "residue_valuation_layers": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 2,
+      "h": 1,
+      "E_min": 2,
+      "E_max": 5,
+      "words": 10,
+      "residues": 5,
+      "unresolved_words": 2,
+      "residue_valuation_layers": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 2,
+      "h": 2,
+      "E_min": 2,
+      "E_max": 6,
+      "words": 15,
+      "residues": 6,
+      "unresolved_words": 3,
+      "residue_valuation_layers": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 3,
+      "h": 0,
+      "E_min": 4,
+      "E_max": 5,
+      "words": 9,
+      "residues": 7,
+      "unresolved_words": 1,
+      "residue_valuation_layers": [
+        3,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 3,
+      "h": 1,
+      "E_min": 3,
+      "E_max": 6,
+      "words": 20,
+      "residues": 11,
+      "unresolved_words": 2,
+      "residue_valuation_layers": [
+        4,
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 3,
+      "h": 2,
+      "E_min": 3,
+      "E_max": 7,
+      "words": 35,
+      "residues": 15,
+      "unresolved_words": 3,
+      "residue_valuation_layers": [
+        7,
+        5,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 3,
+      "h": 0,
+      "E_min": 4,
+      "E_max": 5,
+      "words": 9,
+      "residues": 7,
+      "unresolved_words": 1,
+      "residue_valuation_layers": [
+        3,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 3,
+      "h": 1,
+      "E_min": 3,
+      "E_max": 6,
+      "words": 20,
+      "residues": 11,
+      "unresolved_words": 2,
+      "residue_valuation_layers": [
+        4,
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 3,
+      "h": 2,
+      "E_min": 3,
+      "E_max": 7,
+      "words": 35,
+      "residues": 15,
+      "unresolved_words": 3,
+      "residue_valuation_layers": [
+        7,
+        5,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 4,
+      "h": 0,
+      "E_min": 6,
+      "E_max": 7,
+      "words": 30,
+      "residues": 21,
+      "unresolved_words": 1,
+      "residue_valuation_layers": [
+        7,
+        7,
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 4,
+      "h": 1,
+      "E_min": 5,
+      "E_max": 8,
+      "words": 69,
+      "residues": 34,
+      "unresolved_words": 2,
+      "residue_valuation_layers": [
+        14,
+        12,
+        5,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 4,
+      "h": 2,
+      "E_min": 4,
+      "E_max": 9,
+      "words": 126,
+      "residues": 44,
+      "unresolved_words": 4,
+      "residue_valuation_layers": [
+        20,
+        15,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 4,
+      "h": 0,
+      "E_min": 6,
+      "E_max": 7,
+      "words": 30,
+      "residues": 21,
+      "unresolved_words": 1,
+      "residue_valuation_layers": [
+        7,
+        7,
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 4,
+      "h": 1,
+      "E_min": 5,
+      "E_max": 8,
+      "words": 69,
+      "residues": 34,
+      "unresolved_words": 2,
+      "residue_valuation_layers": [
+        14,
+        12,
+        5,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 4,
+      "h": 2,
+      "E_min": 4,
+      "E_max": 9,
+      "words": 126,
+      "residues": 44,
+      "unresolved_words": 4,
+      "residue_valuation_layers": [
+        20,
+        15,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 5,
+      "h": 0,
+      "E_min": 7,
+      "E_max": 8,
+      "words": 50,
+      "residues": 36,
+      "unresolved_words": 1,
+      "residue_valuation_layers": [
+        11,
+        11,
+        7,
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 5,
+      "h": 1,
+      "E_min": 6,
+      "E_max": 9,
+      "words": 125,
+      "residues": 68,
+      "unresolved_words": 2,
+      "residue_valuation_layers": [
+        25,
+        23,
+        12,
+        5,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 5,
+      "h": 2,
+      "E_min": 5,
+      "E_max": 10,
+      "words": 252,
+      "residues": 104,
+      "unresolved_words": 4,
+      "residue_valuation_layers": [
+        43,
+        36,
+        16,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 5,
+      "h": 0,
+      "E_min": 8,
+      "E_max": 9,
+      "words": 105,
+      "residues": 68,
+      "unresolved_words": 1,
+      "residue_valuation_layers": [
+        25,
+        23,
+        12,
+        5,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 5,
+      "h": 1,
+      "E_min": 7,
+      "E_max": 10,
+      "words": 246,
+      "residues": 104,
+      "unresolved_words": 3,
+      "residue_valuation_layers": [
+        43,
+        36,
+        16,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 5,
+      "h": 2,
+      "E_min": 6,
+      "E_max": 11,
+      "words": 461,
+      "residues": 134,
+      "unresolved_words": 5,
+      "residue_valuation_layers": [
+        61,
+        46,
+        18,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 6,
+      "h": 0,
+      "E_min": 9,
+      "E_max": 10,
+      "words": 182,
+      "residues": 123,
+      "unresolved_words": 1,
+      "residue_valuation_layers": [
+        41,
+        39,
+        23,
+        12,
+        5,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 6,
+      "h": 1,
+      "E_min": 8,
+      "E_max": 11,
+      "words": 455,
+      "residues": 219,
+      "unresolved_words": 3,
+      "residue_valuation_layers": [
+        82,
+        75,
+        37,
+        16,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 6,
+      "h": 2,
+      "E_min": 7,
+      "E_max": 12,
+      "words": 923,
+      "residues": 324,
+      "unresolved_words": 5,
+      "residue_valuation_layers": [
+        137,
+        112,
+        48,
+        18,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 6,
+      "h": 0,
+      "E_min": 9,
+      "E_max": 10,
+      "words": 182,
+      "residues": 123,
+      "unresolved_words": 1,
+      "residue_valuation_layers": [
+        41,
+        39,
+        23,
+        12,
+        5,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 6,
+      "h": 1,
+      "E_min": 8,
+      "E_max": 11,
+      "words": 455,
+      "residues": 219,
+      "unresolved_words": 3,
+      "residue_valuation_layers": [
+        82,
+        75,
+        37,
+        16,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 6,
+      "h": 2,
+      "E_min": 7,
+      "E_max": 12,
+      "words": 923,
+      "residues": 324,
+      "unresolved_words": 5,
+      "residue_valuation_layers": [
+        137,
+        112,
+        48,
+        18,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 7,
+      "h": 0,
+      "E_min": 11,
+      "E_max": 12,
+      "words": 672,
+      "residues": 417,
+      "unresolved_words": 2,
+      "residue_valuation_layers": [
+        143,
+        136,
+        76,
+        37,
+        16,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 7,
+      "h": 1,
+      "E_min": 10,
+      "E_max": 13,
+      "words": 1680,
+      "residues": 707,
+      "unresolved_words": 4,
+      "residue_valuation_layers": [
+        274,
+        242,
+        116,
+        48,
+        18,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 7,
+      "h": 2,
+      "E_min": 9,
+      "E_max": 14,
+      "words": 3424,
+      "residues": 1011,
+      "unresolved_words": 7,
+      "residue_valuation_layers": [
+        433,
+        349,
+        148,
+        54,
+        18,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 7,
+      "h": 0,
+      "E_min": 11,
+      "E_max": 12,
+      "words": 672,
+      "residues": 417,
+      "unresolved_words": 2,
+      "residue_valuation_layers": [
+        143,
+        136,
+        76,
+        37,
+        16,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 7,
+      "h": 1,
+      "E_min": 10,
+      "E_max": 13,
+      "words": 1680,
+      "residues": 707,
+      "unresolved_words": 4,
+      "residue_valuation_layers": [
+        274,
+        242,
+        116,
+        48,
+        18,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 7,
+      "h": 2,
+      "E_min": 9,
+      "E_max": 14,
+      "words": 3424,
+      "residues": 1011,
+      "unresolved_words": 7,
+      "residue_valuation_layers": [
+        433,
+        349,
+        148,
+        54,
+        18,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 8,
+      "h": 0,
+      "E_min": 12,
+      "E_max": 13,
+      "words": 1122,
+      "residues": 734,
+      "unresolved_words": 2,
+      "residue_valuation_layers": [
+        233,
+        226,
+        137,
+        76,
+        37,
+        16,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 8,
+      "h": 1,
+      "E_min": 11,
+      "E_max": 14,
+      "words": 2958,
+      "residues": 1405,
+      "unresolved_words": 4,
+      "residue_valuation_layers": [
+        501,
+        465,
+        248,
+        116,
+        48,
+        18,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 8,
+      "h": 2,
+      "E_min": 10,
+      "E_max": 15,
+      "words": 6426,
+      "residues": 2279,
+      "unresolved_words": 7,
+      "residue_valuation_layers": [
+        904,
+        783,
+        363,
+        148,
+        54,
+        18,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 8,
+      "h": 0,
+      "E_min": 12,
+      "E_max": 13,
+      "words": 1122,
+      "residues": 734,
+      "unresolved_words": 2,
+      "residue_valuation_layers": [
+        233,
+        226,
+        137,
+        76,
+        37,
+        16,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 8,
+      "h": 1,
+      "E_min": 11,
+      "E_max": 14,
+      "words": 2958,
+      "residues": 1405,
+      "unresolved_words": 4,
+      "residue_valuation_layers": [
+        501,
+        465,
+        248,
+        116,
+        48,
+        18,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 8,
+      "h": 2,
+      "E_min": 10,
+      "E_max": 15,
+      "words": 6426,
+      "residues": 2279,
+      "unresolved_words": 7,
+      "residue_valuation_layers": [
+        904,
+        783,
+        363,
+        148,
+        54,
+        18,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 9,
+      "h": 0,
+      "E_min": 14,
+      "E_max": 15,
+      "words": 4290,
+      "residues": 2582,
+      "unresolved_words": 3,
+      "residue_valuation_layers": [
+        855,
+        816,
+        472,
+        248,
+        116,
+        48,
+        18,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 9,
+      "h": 1,
+      "E_min": 13,
+      "E_max": 16,
+      "words": 11220,
+      "residues": 4704,
+      "unresolved_words": 6,
+      "residue_valuation_layers": [
+        1727,
+        1577,
+        808,
+        363,
+        148,
+        54,
+        18,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 9,
+      "h": 2,
+      "E_min": 12,
+      "E_max": 17,
+      "words": 24255,
+      "residues": 7335,
+      "unresolved_words": 11,
+      "residue_valuation_layers": [
+        2977,
+        2525,
+        1140,
+        451,
+        161,
+        54,
+        18,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 9,
+      "h": 0,
+      "E_min": 14,
+      "E_max": 15,
+      "words": 4290,
+      "residues": 2582,
+      "unresolved_words": 3,
+      "residue_valuation_layers": [
+        855,
+        816,
+        472,
+        248,
+        116,
+        48,
+        18,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 9,
+      "h": 1,
+      "E_min": 13,
+      "E_max": 16,
+      "words": 11220,
+      "residues": 4704,
+      "unresolved_words": 6,
+      "residue_valuation_layers": [
+        1727,
+        1577,
+        808,
+        363,
+        148,
+        54,
+        18,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 9,
+      "h": 2,
+      "E_min": 12,
+      "E_max": 17,
+      "words": 24255,
+      "residues": 7335,
+      "unresolved_words": 11,
+      "residue_valuation_layers": [
+        2977,
+        2525,
+        1140,
+        451,
+        161,
+        54,
+        18,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 10,
+      "h": 0,
+      "E_min": 15,
+      "E_max": 16,
+      "words": 7007,
+      "residues": 4458,
+      "unresolved_words": 3,
+      "residue_valuation_layers": [
+        1382,
+        1340,
+        825,
+        472,
+        248,
+        116,
+        48,
+        18,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 10,
+      "h": 1,
+      "E_min": 14,
+      "E_max": 17,
+      "words": 19162,
+      "residues": 8993,
+      "unresolved_words": 6,
+      "residue_valuation_layers": [
+        3076,
+        2901,
+        1616,
+        808,
+        363,
+        148,
+        54,
+        18,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 41,
+      "z": 24,
+      "k": 10,
+      "h": 2,
+      "E_min": 13,
+      "E_max": 18,
+      "words": 43692,
+      "residues": 15677,
+      "unresolved_words": 11,
+      "residue_valuation_layers": [
+        5917,
+        5302,
+        2622,
+        1143,
+        451,
+        161,
+        54,
+        18,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 10,
+      "h": 0,
+      "E_min": 16,
+      "E_max": 17,
+      "words": 16445,
+      "residues": 8993,
+      "unresolved_words": 4,
+      "residue_valuation_layers": [
+        3076,
+        2901,
+        1616,
+        808,
+        363,
+        148,
+        54,
+        18,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 10,
+      "h": 1,
+      "E_min": 15,
+      "E_max": 18,
+      "words": 42757,
+      "residues": 15677,
+      "unresolved_words": 10,
+      "residue_valuation_layers": [
+        5917,
+        5302,
+        2622,
+        1143,
+        451,
+        161,
+        54,
+        18,
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "u": 101,
+      "z": 61,
+      "k": 10,
+      "h": 2,
+      "E_min": 14,
+      "E_max": 19,
+      "words": 92092,
+      "residues": 23557,
+      "unresolved_words": 18,
+      "residue_valuation_layers": [
+        9760,
+        8117,
+        3578,
+        1376,
+        483,
+        162,
+        54,
+        18,
+        6,
+        2,
+        1
+      ]
+    }
+  ]
+}

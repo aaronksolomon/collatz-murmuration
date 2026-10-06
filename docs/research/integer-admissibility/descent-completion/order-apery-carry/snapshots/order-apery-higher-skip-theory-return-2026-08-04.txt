@@ -1,0 +1,1151 @@
+# Main result of this round
+
+The probe points to a change in strategy.
+
+The first-crossing cores should **not** be viewed as near misses that ought to be adjusted downward from (D+e) to (D). On every nontrivial positive-cycle row, an exact unit carry
+
+[
+S_+(F)=D
+]
+
+is structurally impossible.
+
+Thus the observed absence of exact hits is not merely finite evidence. The first crossing above (D) is necessarily a strict overshoot, and any actual neutral descent must be promoted to a **higher determinant multiple**
+
+[
+S_+(F)=mD,\qquad m\ge2.
+]
+
+This gives a different closure frame:
+
+[
+\boxed{
+\text{first positive defect}
+\longrightarrow
+\text{higher-skip defect walk}
+\longrightarrow
+\text{return to residue }0.
+}
+]
+
+The common weighted triangle and normalized mass (S_+) used below are the exact OAC model on both gcd branches.  Removable filters are precisely differences of nested legal ideals. 
+
+---
+
+# I. The cycle-facing row lies in a strict binary-seam strip
+
+Let (x_t) be the odd states of a hypothetical nontrivial positive cycle and let
+
+[
+m:=\min_t x_t.
+]
+
+The positive-cycle product identity is
+
+[
+\frac{2^n}{3^u}
+===============
+
+\prod_{t=0}^{u-1}
+\left(1+\frac1{3x_t}\right).
+]
+
+At a minimum, (m\equiv3\pmod4). The values (1,3,5) belong to the trivial basin, so a nontrivial positive cycle has (m\ge7). These properties are part of the signed minimum-state framework.  Consequently,
+
+[
+\frac{2^{n/u}}3
+\le
+1+\frac1{21}
+============
+
+\frac{22}{21},
+]
+
+and therefore
+
+[
+2^{n/u}\le\frac{22}{7}<2^{5/3}.
+]
+
+Hence
+
+[
+\boxed{
+\frac12<\frac zu<\frac23.
+}
+\tag{1}
+]
+
+The lower inequality follows already from (D>0):
+
+[
+\frac zu>\log_2 3-1>\frac12.
+]
+
+This modest-looking strip determines the first three binary weight layers exactly.
+
+---
+
+# II. A three-cell binary seam
+
+For a Frobenius cell (x=(a,b)), write its normalized weight as
+
+[
+\kappa(x)=2^{A(x)}3^{B(x)},
+]
+
+where
+
+[
+A(x):=u+a-b-3,
+\qquad
+B(x):=b-1.
+\tag{2}
+]
+
+The OAC weight is exactly of this form.  Solving for (b),
+
+[
+b=u+a-A-3.
+]
+
+The triangle inequality (au+bz\le uz) becomes
+
+[
+\boxed{
+an\le(A+3)z.
+}
+\tag{3}
+]
+
+Thus, at fixed binary exponent (A), the possible cells are indexed by
+
+[
+1\le a\le
+\left\lfloor\frac{(A+3)z}{n}\right\rfloor.
+\tag{4}
+]
+
+Because
+
+[
+\frac13<\frac zn<\frac25
+]
+
+follows from (1), the layers (A=0,1,2) each contain exactly one cell:
+
+[
+\begin{aligned}
+c_0&=(1,u-2),
+&
+\kappa(c_0)&=3^{u-3},
+\
+c_1&=(1,u-3),
+&
+\kappa(c_1)&=2\cdot3^{u-4},
+\
+c_2&=(1,u-4),
+&
+\kappa(c_2)&=4\cdot3^{u-5}.
+\end{aligned}
+\tag{5}
+]
+
+They form a three-element chain
+
+[
+c_0\prec c_1\prec c_2
+\tag{6}
+]
+
+in the reverse-product Frobenius order.
+
+Every other cell weight is divisible by (8).
+
+---
+
+# III. Exact mod-(8) convexity obstruction
+
+A removable filter
+
+[
+F=I(L)\setminus I(M)
+]
+
+is order-convex. Indeed, if (x,z\in F) and
+
+[
+x\preceq y\preceq z,
+]
+
+then (y\in I(L)); if (y\in I(M)), downward closure of (I(M)) would force (x\in I(M)), a contradiction.
+
+Therefore
+
+[
+F\cap{c_0,c_1,c_2}
+]
+
+must be an interval in the three-cell chain. Its possible incidence words, in the order (c_0,c_1,c_2), are
+
+[
+000,\ 001,\ 010,\ 011,\ 100,\ 110,\ 111.
+]
+
+The sole impossible word is
+
+[
+101.
+\tag{7}
+]
+
+Now put
+
+[
+e(F):=S_+(F)-D.
+]
+
+Since (2^n\equiv0\pmod8),
+
+[
+e(F)
+\equiv
+S_+(F)+3^u
+\pmod8.
+]
+
+Define the scaled residue
+
+[
+\overline e
+:=
+3^{5-u}e(F)\pmod8.
+\tag{8}
+]
+
+Using (5),
+
+[
+\overline e
+\equiv
+3+\epsilon_0+6\epsilon_1+4\epsilon_2
+\pmod8,
+\tag{9}
+]
+
+where (\epsilon_i=\mathbf1_{{c_i\in F}}).
+
+The complete table is
+
+| (F\cap{c_0,c_1,c_2}) | (\overline e\pmod8) |
+| -------------------: | ------------------: |
+|                (000) |                 (3) |
+|                (001) |                 (7) |
+|                (010) |                 (1) |
+|                (011) |                 (5) |
+|                (100) |                 (4) |
+|                (110) |                 (2) |
+|                (111) |                 (6) |
+|                (101) |                 (0) |
+
+The only footprint producing zero is the nonconvex word (101). Therefore:
+
+[
+\boxed{
+8\nmid\bigl(S_+(F)-D\bigr)
+}
+\tag{10}
+]
+
+for every removable filter on a row satisfying (1).
+
+This theorem is purely geometric and arithmetic. It does not require either endpoint of (F) to be full zero.
+
+## Exact-carry consequence
+
+If
+
+[
+S_+(F)=mD,
+]
+
+then
+
+[
+S_+(F)-D=(m-1)D.
+]
+
+Because (D) is odd, (10) gives
+
+[
+\boxed{
+m\not\equiv1\pmod8.
+}
+\tag{11}
+]
+
+In particular:
+
+[
+\boxed{
+S_+(F)\ne D.
+}
+\tag{12}
+]
+
+So there is no exact unit carry on any nontrivial positive-cycle row, coprime or noncoprime.
+
+This explains the absence of exact hits in the reported first-crossing probe on the two rows where cores occurred. In particular, the unique (e=1) core has low-seam footprint (010): it contains (c_1) but not (c_0,c_2), exactly as (9) predicts.
+
+---
+
+# IV. The first-crossing equality branch is closed
+
+OAC-R5 currently allows
+
+[
+D\le S_+(F)<\frac r{r-1}D
+]
+
+for a nonprincipal inclusion-minimal first-crossing filter, with either an exact hit or a strict overshoot.  On the cycle-facing domain, the exact alternative is now impossible.
+
+Thus every first-crossing core satisfies
+
+[
+\boxed{
+S_+(F)=D+e,
+\qquad
+e\in\mathbb Z_{>0},
+\qquad
+8\nmid e.
+}
+\tag{13}
+]
+
+For (r\ge2),
+
+[
+\boxed{
+0<e<\frac{D}{r-1}.
+}
+\tag{14}
+]
+
+This is a real strategic change. A defect-decreasing exchange
+
+[
+D+e\rightsquigarrow D
+]
+
+cannot succeed, because its intended endpoint does not exist in the legal filter geometry.
+
+The correct exposed-branch objective is instead
+
+[
+\boxed{
+D+e
+\rightsquigarrow
+mD
+\quad\text{for some }m\ge2,\quad m\not\equiv1\pmod8.
+}
+\tag{15}
+]
+
+---
+
+# V. Four-state binary seam for legal ideals
+
+For a legal ideal (I), its intersection with the chain (c_0\prec c_1\prec c_2) is an initial segment. Define
+
+[
+h_2(I):=
+\left|I\cap{c_0,c_1,c_2}\right|
+\in{0,1,2,3}.
+\tag{16}
+]
+
+Because all remaining cell weights are divisible by (8), (S_+(I)\pmod8) determines (h_2(I)) uniquely.
+
+If (u) is even,
+
+[
+\begin{array}{c|cccc}
+h_2(I)&0&1&2&3\
+\hline
+S_+(I)\pmod8&0&3&5&1
+\end{array}
+\tag{17}
+]
+
+and if (u) is odd,
+
+[
+\begin{array}{c|cccc}
+h_2(I)&0&1&2&3\
+\hline
+S_+(I)\pmod8&0&1&7&3.
+\end{array}
+\tag{18}
+]
+
+Now suppose (M<L) are decoded rungs whose masses differ by
+
+[
+S_+(I(L))-S_+(I(M))=mD.
+]
+
+Since (h_2(L)\ge h_2(M)), the allowable seam transitions are:
+
+| (m\bmod8) | (h_2(M)\longrightarrow h_2(L)) |
+| --------: | -----------------------------: |
+|       (0) |                       (h\to h) |
+|       (1) |                     impossible |
+|       (2) |                        (1\to3) |
+|       (3) |                        (0\to2) |
+|       (4) |                        (2\to3) |
+|       (5) |                        (0\to1) |
+|       (6) |                        (1\to2) |
+|       (7) |                        (0\to3) |
+
+This table is independent of the parity of (u), after the seam state is encoded by (h_2).
+
+It refines (11): not only is (m\equiv1\pmod8) impossible, but every remaining residue has one forced low-binary transition.
+
+## Adjacent decoded rungs are seam-inverted
+
+Suppose two adjacent arithmetic rungs (j-1,j) both decode, without assuming comparability. Their masses differ by (D). The residue tables force
+
+[
+\boxed{
+h_2(I_{j-1})=3,
+\qquad
+h_2(I_j)=0.
+}
+\tag{19}
+]
+
+Thus adjacent decoded profiles, if both exist, are necessarily incomparable:
+
+[
+I_{j-1}\nsubseteq I_j,
+\qquad
+I_j\nsubseteq I_{j-1}.
+]
+
+The lower rung contains all three binary-seam cells; the higher rung contains none.
+
+Consequently:
+
+[
+\boxed{
+\text{no three consecutive arithmetic rungs can all decode.}
+}
+\tag{20}
+]
+
+For the ground/rung-one pair, this replaces the earlier conditional separation by an unconditional seam inversion: if both decode, the ground profile has seam state (3), while the rung-one profile has seam state (0).
+
+---
+
+# VI. A binary filtration of every possible descent chain
+
+The three-cell theorem is the first level of a general filtration.
+
+For (K\le u-3), define the low-binary region
+
+[
+\mathcal B_K
+:=
+{x:A(x)<K}.
+\tag{21}
+]
+
+Using (4),
+
+[
+\boxed{
+|\mathcal B_K|
+==============
+
+\sum_{A=0}^{K-1}
+\left\lfloor\frac{(A+3)z}{n}\right\rfloor.
+}
+\tag{22}
+]
+
+In particular,
+
+[
+|\mathcal B_K|
+==============
+
+\frac{z}{2n}K^2+O(K).
+\tag{23}
+]
+
+If (M<L) is an exact carry of skip (m) and
+
+[
+I(M)\cap\mathcal B_K
+====================
+
+I(L)\cap\mathcal B_K,
+]
+
+then every removed cell weight is divisible by (2^K). Hence
+
+[
+2^K\mid S_+(I(L)\setminus I(M))=mD.
+]
+
+Since (D) is odd,
+
+[
+\boxed{
+I(M)\cap\mathcal B_K
+====================
+
+I(L)\cap\mathcal B_K
+\Longrightarrow
+2^K\mid m.
+}
+\tag{24}
+]
+
+Equivalently, every carry with (2^K\nmid m) must remove at least one new cell of (\mathcal B_K).
+
+## Descent-chain compression
+
+Consider any nested chain of decoded full-zero ideals
+
+[
+I^{(0)}>I^{(1)}>\cdots>I^{(s)}
+]
+
+with skips (m_1,\ldots,m_s). Along the chain, each cell of (\mathcal B_K) can disappear at most once. Therefore:
+
+[
+\boxed{
+#{i:2^K\nmid m_i}\le|\mathcal B_K|.
+}
+\tag{25}
+]
+
+If the initial rung is (j) and (2^K>j), then no nonzero skip (m_i\le j) is divisible by (2^K). Hence
+
+[
+\boxed{
+s\le|\mathcal B_K|=O(K^2).
+}
+\tag{26}
+]
+
+The existing polynomial rung window allows
+
+[
+K=\left\lceil\log_2(j+1)\right\rceil=O(\log n).
+]
+
+Thus any complete carry descent, if it exists, has only
+
+[
+\boxed{
+O((\log n)^2)
+}
+\tag{27}
+]
+
+steps.
+
+It follows that at least one step has size
+
+[
+\boxed{
+m_i
+\ge
+\frac{j}{O((\log n)^2)}.
+}
+\tag{28}
+]
+
+This does not prove descent existence, but it collapses the shape of a possible descent: it cannot consist of a long succession of local unit or bounded skips. It must contain a genuinely macroscopic skip.
+
+---
+
+# VII. Exact cover-star trap around the first crossing
+
+Let (I_j) be a decoded full-zero parent:
+
+[
+S_+(I_j)=G+jD.
+]
+
+The rung ladder and uniqueness of each rooted candidate are already proved in OAC.  Let (F\subsetneq I_j) be an inclusion-minimal first-crossing filter and write
+
+[
+S_+(F)=D+e,
+\qquad e>0.
+]
+
+Set
+
+[
+M:=I_j\setminus F.
+]
+
+Then
+
+[
+S_+(M)
+======
+
+G+(j-1)D-e.
+\tag{29}
+]
+
+Let the filter corners be
+
+[
+c_1,\ldots,c_r,
+\qquad
+w_i:=\kappa(c_i).
+]
+
+Minimality gives
+
+[
+S_+(F)-w_i<D,
+]
+
+so
+
+[
+w_i>e.
+]
+
+Define the positive corner deficits
+
+[
+d_i:=w_i-e>0.
+\tag{30}
+]
+
+Since (c_i) is minimal in (F),
+
+[
+M_i:=M\cup{c_i}
+]
+
+is again a legal ideal, and
+
+[
+S_+(M_i)
+========
+
+G+(j-1)D+d_i.
+\tag{31}
+]
+
+Thus the exact lower-rung target
+
+[
+T_{j-1}:=G+(j-1)D
+]
+
+is bracketed by legal ideals:
+
+[
+\boxed{
+S_+(M)=T_{j-1}-e,
+\qquad
+S_+(M_i)=T_{j-1}+d_i.
+}
+\tag{32}
+]
+
+Using
+
+[
+\rho(P)=\rho_{\mathrm{mech}}-4S_+(I(P)),
+]
+
+put
+
+[
+N_{j-1}
+:=
+\rho_{\mathrm{mech}}-4T_{j-1}.
+]
+
+Then
+
+[
+\boxed{
+\rho(M)=N_{j-1}+4e,
+\qquad
+\rho(M_i)=N_{j-1}-4d_i.
+}
+\tag{33}
+]
+
+This is the exact **cover-star trap**:
+
+> The missing lower-rung numerator is bracketed on both sides by legal numerator codes, with one common upper code (M) and one legal cover for every first-crossing corner.
+
+## Discrete corner budget
+
+The corner weights are distinct (2,3)-units, hence the (d_i) are distinct positive integers. Also,
+
+[
+\sum_iw_i\le S_+(F)=D+e.
+]
+
+Therefore
+
+[
+\sum_i d_i
+==========
+
+\sum_iw_i-re
+\le
+D-(r-1)e.
+\tag{34}
+]
+
+Since (d_1,\ldots,d_r) are distinct positive integers,
+
+[
+\sum_i d_i\ge\frac{r(r+1)}2.
+]
+
+Consequently,
+
+[
+\boxed{
+(r-1)e+\frac{r(r+1)}2\le D.
+}
+\tag{35}
+]
+
+This sharpens the continuous OAC bound by retaining integrality and distinctness.
+
+Moreover, for some corner (i),
+
+[
+\boxed{
+\min{e,d_i}
+\le
+\frac{D}{2r-1}.
+}
+\tag{36}
+]
+
+Indeed, either (e\le D/(2r-1)), or averaging (34) gives some
+
+[
+d_i<
+\frac{D}{2r-1}.
+]
+
+Thus a high-corner first crossing places a legal numerator within
+
+[
+\boxed{
+\frac{4D}{2r-1}
+}
+\tag{37}
+]
+
+of the exact lower-rung target, on at least one side.
+
+The finite (e=1) example shows that such a two-sided bracket does not, by itself, force the target to decode. The missing theorem must use the integer-admissible parent, not only the weighted poset.
+
+---
+
+# VIII. Exact carries as an Apéry defect walk
+
+The correct replacement for “reduce (e) to zero at (D)” is a nested higher-skip process.
+
+Suppose an upper filter (\widehat F) has exact mass
+
+[
+S_+(\widehat F)=mD.
+]
+
+Build a cumulative upper filter (P\subseteq\widehat F). Write
+
+[
+S_+(P)=qD+e,
+\qquad
+0\le e<D.
+\tag{38}
+]
+
+The remaining part
+
+[
+R:=\widehat F\setminus P
+]
+
+has mass
+
+[
+(m-q)D-e.
+]
+
+If (q<m), this is at least
+
+[
+D-e.
+]
+
+Choose an inclusion-minimal upper filter (C) in the remaining induced poset satisfying
+
+[
+S_+(C)\ge D-e.
+]
+
+Define
+
+[
+q'
+:=
+q+
+\left\lfloor
+\frac{e+S_+(C)}D
+\right\rfloor,
+]
+
+[
+e'
+:=
+[e+S_+(C)]_D.
+\tag{39}
+]
+
+Then (P\cup C) is again an upper filter, with state ((q',e')). Repeating terminates at
+
+[
+(q,e)=(m,0).
+]
+
+This gives a finite defect walk
+
+[
+\boxed{
+(0,0)
+\longrightarrow
+(q_1,e_1)
+\longrightarrow\cdots\longrightarrow
+(m,0).
+}
+\tag{40}
+]
+
+## Nonprincipal transition
+
+Let
+
+[
+r:=|\operatorname{Min}(C)|.
+]
+
+If (r\ge2), the OAC first-crossing argument applies at the shifted threshold (D-e):
+
+[
+D-e
+\le
+S_+(C)
+<
+\frac r{r-1}(D-e).
+]
+
+Therefore the determinant level advances by exactly one:
+
+[
+q'=q+1,
+]
+
+and
+
+[
+\boxed{
+0\le e'
+<
+\frac{D-e}{r-1}.
+}
+\tag{41}
+]
+
+The discrete corner sharpening becomes
+
+[
+\boxed{
+e+(r-1)e'
++\frac{r(r+1)}2
+\le D.
+}
+\tag{42}
+]
+
+## Principal transition
+
+If (r=1), the layer may cross more than one determinant level:
+
+[
+q'-q\ge1.
+]
+
+This is a **principal leap**, rather than a one-level contraction.
+
+Hence every exact higher carry decomposes into two types of moves:
+
+[
+\boxed{
+\begin{array}{ll}
+r=1:
+&
+\text{sparse principal leap, possibly crossing several levels};
+[1mm]
+r\ge2:
+&
+\text{one-level defect transition satisfying (41)--(42).}
+\end{array}
+}
+\tag{43}
+]
+
+The first transition from ((0,0)) can never return immediately to (e'=0), by the no-unit theorem. Therefore every exact carry has either:
+
+* a nonzero intermediate defect;
+* or a principal leap directly to some level (m\ge2).
+
+This defect-walk formulation is the cleanest current version of carry completion.
+
+---
+
+# IX. Interpretation of the probe
+
+The reported census now has a precise role.
+
+It does **not** suggest that exact (D)-hits are merely rare. On the two rows carrying first-crossing cores,
+
+[
+\frac zu=\frac35,\quad\frac58,
+]
+
+so the three-cell seam theorem applies and exact (D)-hits are impossible.
+
+The (37) cores are samples of the first nonzero state
+
+[
+e_1>0
+]
+
+in an Apéry defect walk. The unique (e=1) object demonstrates that:
+
+[
+\boxed{
+\text{positive order geometry alone can approach the forbidden unit level
+to within one mass unit.}
+}
+]
+
+Therefore no universal Archimedean lower bound
+
+[
+e\ge cD
+]
+
+can organize closure.
+
+What matters is whether that nonzero defect can:
+
+1. be promoted to a later allowed multiple (mD);
+2. remain locked forever, in which case decoded-parent arithmetic must exclude it.
+
+---
+
+# X. Revised fracture lines
+
+## Coprime branch
+
+The remaining debts are now:
+
+### 1. Isolated low-rung decoder rigidity
+
+Ground and rung-one candidates remain direct atoms. If adjacent rungs both decode, they are forced into the seam-inverted configuration
+
+[
+h_2(I_{j-1})=3,
+\qquad
+h_2(I_j)=0.
+]
+
+They cannot participate in a unit descent.
+
+The sharp target is now a decoder theorem excluding either:
+
+* an isolated ground/rung-one profile;
+* or the seam-inverted adjacent pair.
+
+### 2. Higher-skip promotion
+
+An exposed parent produces a strict first defect (e_1>0). One must prove either:
+
+[
+\text{the defect walk returns to }0
+\text{ at an allowed }m\ge2,
+]
+
+or the parent decoder is inconsistent.
+
+This replaces the earlier proposed “corner exchange to (D).”
+
+### 3. Principal leap versus collective transition
+
+The genuine exposed split is now:
+
+[
+\boxed{
+\text{principal multi-level leap}
+\quad\text{versus}\quad
+\text{nonprincipal one-level defect walk}.
+}
+]
+
+This is cleaner than “bounded corners versus large corners,” although corner rank still controls the nonprincipal defect through (41)–(42).
+
+## Noncoprime branch
+
+Everything above is gcd-independent at the longitudinal level:
+
+* unit carries are impossible;
+* exact skips obey (m\not\equiv1\pmod8);
+* the four-state seam transition law is unchanged;
+* the binary filtration and defect walk are unchanged.
+
+The only additional debt is transverse:
+
+> Can a sheet-broken profile carry the longitudinal defect walk without either becoming sheet-periodic or paying the existing transverse oscillation contradiction?
+
+The previously promoted repeated-core defect (\Xi) is now best attached to each defect-walk state. A return (e=0) must be compatible simultaneously with:
+
+[
+\text{longitudinal full-}D\text{ return}
+]
+
+and
+
+[
+\text{transverse cofactor/sheet return}.
+]
+
+Pure seam cancellation is already excluded, so any noncoprime return must use coupled interior sheet orbits.
+
+---
+
+# XI. Clean next theorem
+
+The next closure target can now be stated without reference to unit carries.
+
+> **Higher-Skip Promotion or Exclusion.**
+> Let (I_j) be a cycle-facing exposed full-zero legal ideal. Let
+> (F_1) be an inclusion-minimal first-crossing filter, with
+> [
+> S_+(F_1)=D+e_1,\qquad e_1>0.
+> ]
+> Then either:
+>
+> 1. (I_j) is directly incompatible with its exact integer decoder; or
+> 2. (F_1) extends through an Apéry defect walk to an exact removable filter
+>    [
+>    \widehat F\supseteq F_1,
+>    \qquad
+>    S_+(\widehat F)=mD,
+>    ]
+>    where
+>    [
+>    2\le m\le j,
+>    \qquad
+>    m\not\equiv1\pmod8.
+>    ]
+
+This is strictly weaker and more natural than demanding an exact first crossing. It also identifies the two proof subcases:
+
+* classify principal leaps;
+* prove return or contradiction for nonprincipal defect transitions.
+
+---
+
+# XII. Theory-facing compute request
+
+The next bounded repo probe should build **defect-transition graphs**, not enlarge the first-crossing census.
+
+For each existing first-crossing core (F_1\subset I), record states
+
+[
+(q,e,P),
+\qquad
+S_+(P)=qD+e,\quad0\le e<D,
+]
+
+where (P) ranges over nested upper filters extending (F_1). Add an edge when an inclusion-minimal upper layer in the remaining poset crosses the current threshold (D-e).
+
+For each edge record:
+
+[
+q'-q,\quad e',\quad r,\quad
+h_2(P),\quad h_2(P'),
+]
+
+and whether it is:
+
+[
+r=1\text{ principal leap}
+\quad\text{or}\quad
+r\ge2\text{ one-level transition}.
+]
+
+The probe should answer:
+
+* Which first defects extend to any exact (mD)?
+* What is the least returning (m)?
+* Are locked defects confined to principal leaps or small active rank?
+* Do all exact returns obey the seam-transition table?
+* On noncoprime rows, does every returning path become sheet-periodic, or where does its transverse defect (\Xi) persist?
+
+A second very small symbolic computation can construct the low-binary convex carry automaton on
+
+[
+\mathcal B_K,\qquad K=6,8,
+]
+
+using only the (O(K^2)) seam poset—not the full legal-profile language. Its purpose is to identify stable forbidden skip classes and candidate induction states, not to establish another finite row bound.
+
+# Bottom line
+
+The main exposed-branch picture is now:
+
+[
+\boxed{
+\begin{aligned}
+&\text{first crossing is always }D+e,\ e>0;\
+&\text{an exact unit carry }D\text{ is impossible};\
+&\text{all exact carries satisfy }m\not\equiv1\pmod8;\
+&\text{carry completion is a higher-level defect return};\
+&\text{nested descent has only }O((\log n)^2)\text{ steps};\
+&\text{a high-corner first crossing gives a two-sided close decoder bracket}.
+\end{aligned}
+}
+]
+
+So the open problem has moved from local neutralization to:
+
+[
+\boxed{
+\text{higher-skip return versus decoder-locked positive defect}.
+}
+]
+
+That is a more rigid and substantially smaller target than the earlier unrestricted MCC formulation.

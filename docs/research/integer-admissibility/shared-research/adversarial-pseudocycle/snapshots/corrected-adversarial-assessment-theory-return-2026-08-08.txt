@@ -1,0 +1,830 @@
+## Corrected adversarial assessment
+
+The corrected return changes the strategic conclusion in a precise way.
+
+It **strengthens the finite obstruction prototype**: the ((u,z)=(17,10)) lift is a validated coupled legal unit seam of full cokernel order, and it is the unique signed rotation of the specific template (\delta^\star) among all (1{,}126{,}477) completed lifts through (u=17).  
+
+But it **withdraws the claimed asymptotic evidence**: no template has been completed at ((u,z)=(29,17)), and the parity candidate has not passed dyadic realization, shared-residual matching, or inverse-top coupling. The earlier runtime and dyadic-only conclusions are invalid.   
+
+Therefore we do **not** yet have an unbounded legally realized opaque band. What we do have is:
+
+[
+\boxed{
+\text{one exact legal saturation prototype}
++
+\text{an unbounded abstract transfer family}
++
+\text{one sharply defined unresolved legal-padding problem}.
+}
+]
+
+That is enough to identify the strongest adversarial target and to say exactly what would constitute a framework barrier.
+
+---
+
+# 1. Build inverse-top coupling in from the beginning
+
+The corrected coupling condition is essential: (K) and (e) cannot be independently chosen. The child source also uses the corrected exponent
+
+[
+v(K)_t=2^{(H-1)-K_t},
+]
+
+not (2^{H-K_t}).  A valid pair must arise by clipping one parent:
+
+[
+L=K+e,
+\qquad
+e_t=1\iff L_t=\max_sL_s.
+\tag{1}
+]
+
+
+
+There is a cleaner way to enforce this automatically.
+
+For a parent bridge (L) of height (H), define its **depth path**
+
+[
+r_t:=H-L_t.
+]
+
+Then
+
+[
+r_0=H=\max_t r_t,
+\qquad
+\min_t r_t=0,
+]
+
+and bridge legality is exactly
+
+[
+\boxed{
+a_t+r_{t+1}-r_t\ge0.
+}
+\tag{2}
+]
+
+Conversely, every nonnegative cyclic path satisfying these conditions determines one legal maximum-rooted parent by
+
+[
+L_t=H-r_t.
+]
+
+The coupled top mask and clipped-child depth are then forced:
+
+[
+\boxed{
+e_t=\mathbf1_{{r_t=0}},
+\qquad
+d_t:=(H-1)-K_t=(r_t-1)_+.
+}
+\tag{3}
+]
+
+Thus inverse-top coupling can be eliminated as a separate variable. The search domain is the single legal path (r).
+
+Define
+
+[
+q^{\mathrm D}(r)
+:=
+q^{\mathrm{snap}}!\left((r-1)_+\right),
+]
+
+[
+q^{\mathrm P}(r)
+:=
+q^{\mathrm{par}}!\left(\mathbf1_{{r=0}}\right),
+]
+
+and the coupled mismatch map
+
+[
+\boxed{
+\Delta_a(r):=q^{\mathrm D}(r)-q^{\mathrm P}(r).
+}
+\tag{4}
+]
+
+Then:
+
+[
+\boxed{
+\begin{aligned}
+\Delta_a(r)=0
+&\iff \text{the parent is integer-admissible},\
+\Delta_a(r)=\pm\operatorname{Rot}^j\delta^\star
+&\iff \text{the parent depth path realizes that coupled unit seam}.
+\end{aligned}
+}
+\tag{5}
+]
+
+This is the correct Occam normal form. The three-gate stack remains useful diagnostically, but the mathematical object is one map
+
+[
+\Delta_a:
+{\text{legal parent depth paths}}
+\longrightarrow
+\mathbb Z^u.
+]
+
+Exact positive-cycle exclusion is the zero-error assertion
+
+[
+\boxed{
+0\notin\operatorname{im}\Delta_a
+}
+\tag{6}
+]
+
+on the nontrivial cycle-facing domain.
+
+---
+
+# 2. The pseudo-parent equation
+
+Let
+
+[
+m=m^{\mathrm{snap}}(K),
+\qquad
+s=s^{\mathrm{par}}(e),
+]
+
+and put
+
+[
+U^\sharp:=2m-s.
+]
+
+The two decoder equations are
+
+[
+\mathsf A m
+===========
+
+2^{(r-1)_+}+q^{\mathrm D}(r),
+]
+
+[
+\mathsf A s
+===========
+
+e+2q^{\mathrm P}(r).
+]
+
+Subtracting gives
+
+[
+\boxed{
+\mathsf A U^\sharp
+==================
+
+2^r+2\Delta_a(r).
+}
+\tag{7}
+]
+
+Here (2^r=(2^{r_t})_t) is exactly the parent source.
+
+Thus:
+
+* an exact cycle satisfies
+  [
+  \mathsf A U=2^r;
+  ]
+* a unit-seam pseudocycle satisfies
+  [
+  \mathsf A U^\sharp
+  ==================
+
+  2^r+2\operatorname{Rot}^j\delta^\star.
+  ]
+
+The legal (u=17) witness therefore differs from a positive integral parent circuit at only four source coordinates. The local legality, top clipping, canonical dyadic decoder, and canonical parity decoder are all already realized; only the exact equality (\Delta=0) fails.
+
+This is the finite saturation result that survives all corrections.
+
+---
+
+# 3. Seam contraction is the complete linear arithmetic
+
+Suppose (\Delta=\Delta_a(r)) vanishes on a nonempty cyclic corridor (I), and let (S=I^c) be the active seam. Contract the seam source by the open transfer formula and write
+
+[
+h_S:=\Theta_S(\Delta)\in\mathbb Z.
+\tag{8}
+]
+
+Because the complementary corridor has zero source, the full cyclic character of (\Delta) is, up to multiplication by a power of (2) or (3),
+
+[
+\operatorname{Char}*{a,p}(\Delta)
+\equiv
+u*{I,S}h_S
+\pmod D,
+\qquad
+\gcd(u_{I,S},D)=1.
+]
+
+Consequently,
+
+[
+\boxed{
+\operatorname{ord}[\Delta]
+==========================
+
+\frac{D}{\gcd(D,h_S)}.
+}
+\tag{9}
+]
+
+This is the general version of the maximal-order calculation in APS-R22.
+
+It has several consequences.
+
+### Unit charge is maximally adversarial
+
+If
+
+[
+h_S=\pm1,
+]
+
+then
+
+[
+\operatorname{ord}[\Delta]=D.
+]
+
+The mismatch remains nonzero modulo every nontrivial divisor of (D). No proper-modulus projection, factor extraction, or independent congruence can simplify it.
+
+### Zero charge is exact closure
+
+Both decoder residuals are centered Green representatives. Hence
+
+[
+\mathsf A^{-1}\Delta
+\in(-1,1)^u.
+]
+
+If (h_S=0), then ([\Delta]=0), so (\mathsf A^{-1}\Delta) is integral. The only integral vector in ((-1,1)^u) is zero, giving
+
+[
+\boxed{
+h_S=0\iff\Delta=0.
+}
+\tag{10}
+]
+
+Therefore the scalar arithmetic gap
+
+[
+|\Theta_S(\Delta)|\ge1
+]
+
+is sharp, and APS-R22 realizes equality. There is no stronger seam-charge magnitude estimate to obtain.
+
+This is consistent with the packet’s broader algebraic picture: the cyclic transfer has a single (D)-torsion coordinate, while its standard characters are equivalent descriptions of that one obstruction.  
+
+---
+
+# 4. What the (u=17) witness actually rules out
+
+APS-R22 remains proved after the corrections: its seam charge, full cokernel order, open correction equation, corrected states, and positivity were revalidated. 
+
+It therefore demonstrates that all of the following can coexist:
+
+[
+\begin{gathered}
+\text{one coupled legal parent depth path},\
+\text{canonical dyadic decoding},\
+\text{canonical parity decoding},\
+\text{four-coordinate mismatch},\
+\text{a corridor of length }u-5,\
+|\Theta_S(\Delta)|=1,\
+\operatorname{ord}[\Delta]=D,\
+\text{positive exact local trajectories on both sides of the seam}.
+\end{gathered}
+\tag{11}
+]
+
+This invalidates any universal principle of the forms
+
+[
+\text{legal coupling}\Longrightarrow
+\text{diffuse mismatch},
+]
+
+[
+\text{long agreement corridor}\Longrightarrow
+\text{small cokernel order},
+]
+
+[
+\text{full cokernel order}\Longrightarrow
+\text{local infeasibility},
+]
+
+or
+
+[
+\text{canonical bi-decoding}\Longrightarrow
+\text{no primitive seam}.
+]
+
+It also shows that top-component extraction cannot follow from top-mask geometry alone. Every legal mask through (u=20) was top-atomic in the finite atlas, with no full or proper neutral component union.  An ORE-type theorem could still be true **under the exact-collision hypothesis**, but exact closure would have to force an exceptional mask property not visible in generic legal top masks.
+
+What the witness does **not** establish is an asymptotic barrier. A single finite seam cannot rule out a theorem whose force only appears on very large rows.
+
+---
+
+# 5. The precise analytically opaque band
+
+The candidate band should now be defined without singling out (\delta^\star).
+
+A coupled depth path (r) belongs to the **charge-primitive seam band** when:
+
+[
+\operatorname{supp}\Delta_a(r)
+\subseteq S,
+\qquad
+|S|=O(1)\ \text{or }O(\log u),
+\tag{12}
+]
+
+[
+|\Theta_S(\Delta_a(r))|=1,
+\tag{13}
+]
+
+the top mask
+
+[
+e=\mathbf1_{{r=0}}
+]
+
+has no proper neutral top union, and the open correction problems on every fixed-size window admit positive integer realizations.
+
+The specific (\delta^\star) witness is one member of this band.
+
+The strongest possible adversarial hypothesis is:
+
+[
+\boxed{
+\begin{aligned}
+&\exists,r_k\text{ on coprime cycle-facing rows},\
+&u_k\to\infty,\qquad
+|\operatorname{supp}\Delta_a(r_k)|\le C,\
+&|\Theta(\Delta_a(r_k))|=1,
+\end{aligned}
+}
+\tag{14}
+]
+
+with top atomicity and a uniform local positivity margin.
+
+If such a sequence exists, then several classes of analytic argument are genuinely noncoercive on it.
+
+### Density and extensive-energy methods
+
+For every bounded-radius local functional (\phi),
+
+[
+\frac1{u_k}
+\sum_t
+\phi!\left(
+\Delta_{[t-r,t+r]}
+\right)
+]
+
+differs from its zero-mismatch value by (O(1/u_k)). No uniform positive normalized gap can separate the band from closure.
+
+### Support, rank, and coarea estimates
+
+The mismatch rank remains bounded while (u\to\infty). Any theorem requiring mismatch density or growing correction rank fails on the band.
+
+### Proper-divisor arithmetic
+
+Unit charge gives full order (D), so the obstruction remains nonzero in every nontrivial quotient.
+
+### Fixed-window feasibility
+
+The proper open path has no torsion—the (D)-factor appears only after cyclic gluing.  For a fixed window, the correction equation has an integral open solution with a bound depending only on the window and seam alphabet. If the pseudo-parent state has enough margin, every fixed-radius window is positively realizable.
+
+### Component-carry descent
+
+Top atomicity leaves no proper top-component carry to extract.
+
+This would establish a real no-go result for the **current linear-local-coercive framework**.
+
+It would not establish that no analytic proof is possible. A zero-error global theorem about the two decoder languages, a nonlinear monodromy invariant, or a residual-tower first-hit theorem could still exclude exact closure.
+
+---
+
+# 6. The present data does not yet establish that band
+
+The current facts stop one step before the asymptotic barrier:
+
+* APS-R21 gives arbitrarily large **abstract transfer-level** copies of (\delta^\star), but explicitly does not give a legal bridge, decoder, or coupled inverse-top realization. 
+* APS-R22 gives one fully legal finite realization at ((17,10)). 
+* The complete through-(u=17) census shows that this is the only (\delta^\star) hit in that finite domain. 
+* No coupled outcome is known at ((29,17)). 
+
+Thus the maximally adversarial question is no longer:
+
+> Can abstract unit seams exist?
+
+They can.
+
+Nor is it:
+
+> Can a legal coupled unit seam exist?
+
+One does.
+
+It is:
+
+[
+\boxed{
+\text{Can one fixed charge-primitive seam be padded by arbitrarily long legal coupled corridors?}
+}
+\tag{15}
+]
+
+That is the exact framework-barrier question.
+
+---
+
+# 7. Do not overfocus on (\delta^\star)
+
+The completed classification proves uniqueness only for signed rotations of the particular word
+
+[
+\delta^\star=(0,1,-2,1,0,1,0,\ldots,0).
+]
+
+It does **not** classify every seam with
+
+[
+|\Theta_S(\Delta)|=1.
+]
+
+This distinction matters because the exhaustive mismatch data already contains support-(3) configurations, whereas (\delta^\star) has support (4). 
+
+The true worst case might therefore be:
+
+* a different support-(3) unit-charge seam;
+* a support-(4) seam with a shorter active span;
+* a seam of charge (h\neq\pm1) but (\gcd(h,D)=1);
+* or a family whose seam template varies along continued-fraction rows.
+
+The next exact classification should assign to every completed mismatch:
+
+[
+\boxed{
+\begin{aligned}
+&\text{maximum zero corridor }I,\
+&\text{minimal active seam }S,\
+&h_S=\Theta_S(\Delta),\
+&\operatorname{ord}[\Delta]
+=\frac D{\gcd(D,h_S)},\
+&\text{minimum open correction norm},\
+&\text{top atomicity and state connectivity}.
+\end{aligned}
+}
+\tag{16}
+]
+
+The resulting Pareto frontier—not the (\delta^\star) count alone—defines the true adversarial seam language.
+
+---
+
+# 8. Primitive seam grammar is a bounded (S)-unit problem
+
+For a seam (S=[p,p+r)),
+
+[
+h_S
+===
+
+\sum_{j=0}^{r-1}
+\left(
+\prod_{i=0}^{j-1}2^{a_{p+i}+1}
+\right)
+3^{r-1-j}\Delta_{p+j}.
+\tag{17}
+]
+
+Thus a unit-charge seam satisfies
+
+[
+\boxed{
+\sum_{j\in T}
+c_j2^{A_j}3^{B_j}
+=================
+
+\pm1,
+}
+\tag{18}
+]
+
+where the coefficients (c_j) belong to the fixed bounded mismatch alphabet.
+
+This separates the problem into two layers.
+
+### Seam grammar
+
+Classify all charge-primitive solutions of (18) with small support—first support (1,2,3,4), then bounded active span. This is a bounded-coefficient (S)-unit problem with strong ordering constraints on the exponents.
+
+Degenerate zero subsums should be removed; they correspond to composite seams rather than primitive global gluing defects.
+
+### Legal padding
+
+For each surviving seam template, determine whether it admits coupled legal realization with arbitrarily long zero-mismatch corridors.
+
+This is a cleaner decomposition than treating all bridges at once:
+
+[
+\boxed{
+\text{finite primitive seam grammar}
++
+\text{global legal-padding problem}.
+}
+\tag{19}
+]
+
+The first part is likely tractable analytically and computationally. The second is the actual hard barrier.
+
+---
+
+# 9. The corrected three-gate boundary
+
+At ((29,17)), the exact unresolved stack is
+
+[
+\boxed{
+\text{dyadic realization}
+\longrightarrow
+\text{shared residual}
+\longrightarrow
+\text{inverse-top coupling}.
+}
+\tag{20}
+]
+
+The parity candidate does not settle any later gate. The corrected ((9,7)) regression explicitly demonstrates that independently legal decoder data can fail inverse-top coupling.  The current disposition therefore withdraws the prior statement that only dyadic decoding remained. 
+
+Operationally, each gate can be the separator:
+
+### Dyadic-purity gate
+
+Given the parity residual (p=q^{\mathrm{par}}(e)) and seam (\delta), find (m_t) and a legal depth path (d_t) satisfying
+
+[
+2^{a_t+1}m_{t+1}
+----------------
+
+## 3m_t
+
+# p_t-\delta_t
+
+2^{d_t}.
+\tag{21}
+]
+
+The right side must have odd part exactly (1), not merely the correct valuation.
+
+### Shared-residual gate
+
+The dyadic residual must equal
+
+[
+p+\delta
+]
+
+coordinatewise in its canonical centered cell.
+
+### Coupling gate
+
+The dyadic depth and parity mask must arise from one parent depth path:
+
+[
+e_t=\mathbf1_{{r_t=0}},
+\qquad
+d_t=(r_t-1)_+.
+\tag{22}
+]
+
+The theoretical proof should not guess in advance which gate is decisive. The first strict-band row should be used to identify it.
+
+---
+
+# 10. Strongest new theory directions
+
+## A. Legal-padding monodromy
+
+For a fixed charge-primitive seam (\tau), contract each zero-mismatch corridor into a boundary transfer. Retain a boundary signature containing:
+
+[
+r_{\mathrm{in}},r_{\mathrm{out}},
+\quad
+m_{\mathrm{in}},m_{\mathrm{out}},
+\quad
+s_{\mathrm{in}},s_{\mathrm{out}},
+]
+
+together with the canonical-cell and top-mask boundary data.
+
+Insertion of another Christoffel or closest-row block induces a map
+
+[
+\mathcal M_B:\Sigma\mapsto\Sigma'.
+]
+
+The target dichotomy is:
+
+[
+\boxed{
+\begin{aligned}
+&\mathcal M_B\text{ has a recurrent legal coupled orbit}\
+&\qquad\Longrightarrow
+\text{an unbounded primitive-seam band};[1mm]
+&\mathcal M_B\text{ has no recurrent legal orbit}\
+&\qquad\Longrightarrow
+\text{a well-founded boundary invariant}.
+\end{aligned}
+}
+\tag{23}
+]
+
+The first outcome establishes the framework barrier. The second supplies a genuinely new analytic exclusion principle.
+
+## B. Dyadic-purity monodromy
+
+If ((29,17)) fails at the dyadic gate, contract the long corridor in (21). The result is a boundary equation whose source is a lacunary sum of powers of (2).
+
+The desired theorem is:
+
+> Repeating the near-resonant corridor forces some recovered source to acquire odd part greater than (1), unless the depth path is a proper period or belongs to a finite exceptional family.
+
+This would be a nonlinear theorem; it is not another residue bound.
+
+## C. Coupling obstruction
+
+If dyadic and shared-residual gates pass but coupling fails, seek a theorem of the form:
+
+[
+q^{\mathrm D}-q^{\mathrm P}=\tau
+\Longrightarrow
+\left[
+\begin{array}{c}
+\text{some selected top phase has positive parent depth},\
+\text{or some inverse-top entrance violates legality}.
+\end{array}
+\right]
+\tag{24}
+]
+
+The corrected ((9,7)) failure shows that this type of obstruction is genuinely independent.
+
+## D. Discrete degree of the coupled mismatch map
+
+The legal parent-depth paths form a finite ordered graph under one-cell bridge moves. Study
+
+[
+r\longmapsto\Delta_a(r)
+]
+
+on this graph.
+
+A local cover changes the dyadic source and possibly the zero set (e=\mathbf1_{{r=0}}), causing controlled jumps in both quantizers. The high-power target is a discrete index or winding number satisfying
+
+[
+\mathfrak I(r)\ne0
+\quad\text{for every nontrivial legal }r,
+]
+
+while
+
+[
+\Delta_a(r)=0
+\Longrightarrow
+\mathfrak I(r)=0.
+]
+
+This would be a true zero-error separator, not a quantitative lower bound.
+
+## E. Residual-tower first-hit
+
+If primitive seams are pumpable, the remaining information is the nested height tower. A minimal exact cycle would have nonzero canonical residuals at every lower truncation and then land exactly at zero at the final top lift.
+
+The eventual theorem would be:
+
+[
+\boxed{
+\text{a nested legal canonical residual tower cannot first hit zero}.
+}
+\tag{25}
+]
+
+This retains information discarded by a one-level seam analysis and is the strongest global fallback if the opaque band is real.
+
+---
+
+# 11. Decisive computations
+
+The most useful next computations are now sharply ordered.
+
+### First: complete ((29,17)) as a direct coupled census
+
+Enumerate parent depth paths (r), derive
+
+[
+e=\mathbf1_{{r=0}},
+\qquad
+d=(r-1)_+,
+]
+
+and evaluate (\Delta_a(r)) directly against all signed rotations. This automatically enforces the corrected child normalization and inverse-top coupling. Independent parity and dyadic joins should be used only for diagnostic decomposition, not for declaring a hit.
+
+A completed ((29,17)) result is now essential.
+
+### Second: compute the full seam spectrum of existing data
+
+Reprocess all (1{,}126{,}477) completed lifts using (16). This determines whether (\delta^\star) is truly extremal or merely the first named template.
+
+### Third: retain gate-specific negative certificates
+
+For every failed ((29,17)) template, report the first exact failure:
+
+[
+\text{dyadic purity},
+\quad
+\text{canonical shared residual},
+\quad
+\text{or coupling}.
+]
+
+A blanket UNSAT result is less useful than the common minimal failure pattern.
+
+### Fourth: build the adjacency graph of (\Delta_a(r))
+
+For the completed small rows, record how (\Delta_a) changes under every legal one-cell move. Search for:
+
+* conserved parity classes;
+* oriented seam-charge changes;
+* forbidden zero transitions;
+* a discrete winding or degree.
+
+This directly probes the zero-error theorem rather than another mismatch bound.
+
+---
+
+## Final adversarial disposition
+
+The corrected evidence supports the following, and no more:
+
+[
+\boxed{
+\begin{aligned}
+&\text{A legally coupled, top-atomic, charge-one,}\
+&\text{full-order primitive seam exists finitely.}
+\end{aligned}
+}
+]
+
+It does **not** yet support:
+
+[
+\boxed{
+\text{an unbounded legally coupled primitive-seam family}.
+}
+]
+
+The exact narrow band whose existence would saturate the present framework is:
+
+[
+\boxed{
+\text{fixed charge-primitive seam}
++
+\text{arbitrarily long legal coupled padding}.
+}
+]
+
+If that band exists, support, rank, density, local positivity, proper-window integrality, component extraction, and proper-divisor arithmetic cannot generically close the problem. Only a nonlinear zero-error bi-decoder theorem or residual-tower first-hit theorem remains.
+
+If it does not exist, the gate or boundary invariant preventing legal padding is likely the strongest new analytic principle currently available.
+
+The immediate Occam/adversarial program is therefore:
+
+[
+\boxed{
+\text{classify primitive seam grammar}
+\quad+\quad
+\text{decide legal padding at }(29,17).
+}
+]

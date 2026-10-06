@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "direct_sum_terms": 140409,
+  "root": 57888895,
+  "interior_state": 212697263,
+  "tau_approx": [
+    0.862063643222392,
+    0.46754761211996404
+  ],
+  "positive_four_source_weights": true,
+  "root_and_middle_exact": true,
+  "root_hashes_match": true,
+  "second_generation": {
+    "phase": 7,
+    "height": 3,
+    "state": 494543029,
+    "three_x_plus_one": 1483629088,
+    "valuation": 5,
+    "a": 0,
+    "predicted_height": -1
+  },
+  "omitted_DX_R1": {
+    "ell": 33,
+    "n": 24727,
+    "necessary_upper": 359,
+    "violated": true
+  },
+  "cpu_seconds": 5.177159060000001,
+  "peak_rss_kib": 93980
+}

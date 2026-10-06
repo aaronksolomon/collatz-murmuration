@@ -1,0 +1,10 @@
+{
+  "max_u": 16,
+  "profile_cap": 200000,
+  "rows_checked": 5,
+  "parents_tested": 40338,
+  "branch_parents": 0,
+  "skipped": [],
+  "hit_count": 0,
+  "hits": []
+}

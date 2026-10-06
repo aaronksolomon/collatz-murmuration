@@ -1,0 +1,109 @@
+{
+  "shared_model": "CR02-R0",
+  "shared_commit": "76a9d49d71cefe1cbd4a37b30a2c19ca5bd34c2a",
+  "python": "3.13.5",
+  "rows": [
+    {
+      "n": 8,
+      "u": 5,
+      "z": 3,
+      "D_bits": 4,
+      "source_defined": false,
+      "theorem_domain": false,
+      "status": "outside_domain_control",
+      "failed_gates": [
+        "u>=9",
+        "n/u<8/5"
+      ]
+    },
+    {
+      "n": 65,
+      "u": 41,
+      "z": 24,
+      "D_bits": 59,
+      "source_defined": true,
+      "theorem_domain": false,
+      "k": 16,
+      "c0": 25,
+      "rise": 16,
+      "width_floor": 3,
+      "sources_legal": true,
+      "exact_common_record": true,
+      "status": "outside_domain_control",
+      "failed_gates": [
+        "D/3^u<=1/4096"
+      ]
+    },
+    {
+      "n": 485,
+      "u": 306,
+      "z": 179,
+      "D_bits": 476,
+      "source_defined": true,
+      "theorem_domain": false,
+      "k": 126,
+      "c0": 180,
+      "rise": 126,
+      "width_floor": 38,
+      "sources_legal": true,
+      "exact_common_record": true,
+      "status": "outside_domain_control",
+      "failed_gates": [
+        "D/3^u<=1/4096"
+      ]
+    },
+    {
+      "n": 24727,
+      "u": 15601,
+      "z": 9126,
+      "D_bits": 24712,
+      "source_defined": true,
+      "theorem_domain": true,
+      "k": 6474,
+      "c0": 9127,
+      "rise": 6474,
+      "width_floor": 2144,
+      "sources_legal": true,
+      "exact_common_record": true,
+      "status": "verified_CR02_R0_common_witness",
+      "x": 154642999,
+      "anchors": {
+        "0": 154642999,
+        "1": 231964499,
+        "15600": 206190665
+      },
+      "oddnext": {
+        "0": 231964499,
+        "1": 347946749,
+        "15600": 154642999
+      },
+      "endpoints": {
+        "0": 347946749,
+        "last": 154642999
+      },
+      "ell0": 29,
+      "tau_numerator_bits": 24712,
+      "tau_denominator_bits": 24717,
+      "tau_numerator_sha256": "55e62df83885df75c3da3343a84c7aea457ffe4a3141662805871fb161bc7002",
+      "tau_denominator_sha256": "fd9a575a11ecd4b01c0da3ee253400637a82e1cb660e644d86a49f0a9495775f",
+      "root_loss_margin_positive": true,
+      "all_green_equations": true,
+      "exact_demand_budget_equality_by_fixed_anchor_proof": true,
+      "repayment_product": [
+        "1855715992",
+        "1855715985"
+      ],
+      "first_extra_observation_removes_displayed_source": true
+    }
+  ],
+  "status": "completed",
+  "counters": {
+    "rows_completed": 4,
+    "eligible_witnesses": 1,
+    "green_edges": 15601,
+    "rotated_odd_edges": 31202,
+    "actual_shortcut_steps": 4
+  },
+  "cpu_seconds": 13.444948,
+  "peak_rss_kib": 97708
+}

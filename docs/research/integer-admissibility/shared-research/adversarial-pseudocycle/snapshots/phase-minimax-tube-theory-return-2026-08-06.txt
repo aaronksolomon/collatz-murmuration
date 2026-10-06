@@ -1,0 +1,1067 @@
+The compute return eliminates several optimistic versions of the dense-regime strategy and leaves one more precise adversarial target.
+
+The main empirical fact is not merely “no collisions through (u=14).” It is the separation between:
+
+[
+d_0(K,J)=\left|\operatorname{cent}*D\operatorname{Char}*{a,0}
+(\mathbf c^{\mathrm{col}})\right|
+]
+
+and
+
+[
+\mu(K,J)
+========
+
+\max_t
+\frac{\left|\operatorname{cent}*D
+\operatorname{Char}*{a,t}(\mathbf c^{\mathrm{col}})\right|}{D}.
+]
+
+A rooted character can miss zero by only (1), while cyclic transport drives some phase almost to the boundary (\pm D/2). The difficult object is therefore not a small global residue. It is a small residue that survives **all phase transports simultaneously**.
+
+That suggests replacing residual-collision exclusion by a stronger, more geometric theorem:
+
+[
+\boxed{
+\mathbf c^{\mathrm{col}}\ne0
+\quad\Longrightarrow\quad
+\max_t
+\left|
+\operatorname{cent}*D
+\operatorname{Char}*{a,t}(\mathbf c^{\mathrm{col}})
+\right|
+\ge cD
+}
+\tag{1}
+]
+
+for some absolute (c>0), unless (\mathbf c^{\mathrm{col}}\in A\mathbb Z^u). But this alone does **not** exclude exact collisions; exact collisions have (\mu=0). The real target must be a dichotomy in which the zero branch is structurally impossible for a nonintegral child.
+
+The packet identifies precisely this unresolved interface: local state determination and pseudo-orbit departure are known, but permanent separation from the required integer itinerary is not. 
+
+## 1. What the computations falsify
+
+Several previously plausible dense arguments should now be downgraded.
+
+### Repeated-window extraction is not automatically available
+
+A window of width at most six separated every phase in almost every tested base and state-augmented word. On these finite rows, local context is usually a phase identifier rather than a recurrent state.
+
+This does not disprove recurrence at cycle scale, but it invalidates the naive expectation
+
+[
+\text{dense support}
+\Longrightarrow
+\text{many repeated short windows}.
+]
+
+A dense adversary may remain locally aperiodic.
+
+### Nearest-state returns are too weak
+
+Every candidate had a proper nearest-state return, while none had a proper rational-state return. Thus
+
+[
+\widehat s_i=\widehat s_j
+]
+
+is essentially ubiquitous and carries little exact information. The useful object must retain the fractional residue
+
+[
+x_t
+:=
+\frac{r_t^{\mathrm{near}}}{D}
+\in\left[-\frac12,\frac12\right],
+]
+
+not only its nearest integer state.
+
+### Zero-source holonomy is too weak
+
+Over (29{,}000) candidates had a proper nonzero zero-source-holonomy interval, usually of length two. Since these do not produce exact rational-state returns or legal reductions, local homogeneous intervals alone are not the missing witness.
+
+### One-step contraction is vacuous
+
+Every source had a contracting one-phase interval because (a_t=1) gives multiplier (3/4). What matters is not existence of a contracting block but whether contraction plus the integral branch choices forces incompatible global gluing.
+
+### A rooted defect gap cannot work
+
+The (d_0=1) examples show that no useful absolute lower bound of the form
+
+[
+d_0\ge f(n)\to\infty
+]
+
+is possible without choosing the root adaptively. Global phase minimax is the correct invariant.
+
+---
+
+# 2. The exact torus dynamics
+
+Let
+
+[
+C_t:=\operatorname{Char}_{a,t}(\mathbf c^{\mathrm{col}}),
+\qquad
+x_t:=\frac{\operatorname{cent}_D(C_t)}D.
+]
+
+Then
+
+[
+-\frac12<x_t<\frac12
+]
+
+unless (C_t\equiv D/2), impossible because (D) is odd.
+
+Write
+
+[
+C_t=D(k_t+x_t)
+]
+
+with (k_t\in\mathbb Z). The character transport
+
+[
+2^{a_t+1}C_{t+1}=3C_t+D c_t^{\mathrm{col}}
+]
+
+becomes
+
+[
+\boxed{
+2^{a_t+1}x_{t+1}-3x_t
+=====================
+
+b_t,
+}
+\tag{2}
+]
+
+where
+
+[
+b_t
+:=
+c_t^{\mathrm{col}}
++3k_t-2^{a_t+1}k_{t+1}
+\in\mathbb Z.
+]
+
+With
+
+[
+\widehat s_t=k_t
+================
+
+\operatorname{nint}(C_t/D),
+]
+
+the computed residual satisfies, up to the chosen sign convention,
+
+[
+\widehat q_t
+============
+
+2^{a_t+1}\widehat s_{t+1}
+-3\widehat s_t
+-c_t^{\mathrm{col}}
+===================
+
+-b_t.
+]
+
+Thus the computation’s universal bound
+
+[
+|\widehat{\mathbf q}|_\infty\le3
+]
+
+means that every near-collision produces a cyclic orbit of
+
+[
+\boxed{
+2^{a_t+1}x_{t+1}-3x_t=-\widehat q_t,
+\qquad
+\widehat q_t\in{-3,-2,-1,0,1,2,3}.
+}
+\tag{3}
+]
+
+Exact collision is exactly
+
+[
+x_t=0\quad\forall t,
+\qquad
+\widehat q_t=0\quad\forall t.
+]
+
+The dense problem has therefore become a controlled orbit problem on the centered circle.
+
+---
+
+# 3. The universal (1/7) tube and how to improve it
+
+Equation (3) immediately gives the previous snapping result. If
+
+[
+|x|_\infty<\frac17,
+]
+
+then
+
+[
+|\widehat q_t|
+\le
+\left(2^{a_t+1}+3\right)|x|_\infty
+<1,
+]
+
+so every (\widehat q_t=0). Hence (x=0).
+
+Therefore every nonexact collision candidate satisfies
+
+[
+\mu\ge\frac17.
+\tag{4}
+]
+
+The exhaustive minimum
+
+[
+\mu_{\min}
+==========
+
+\frac{150688}{871429}
+\approx0.172918
+]
+
+lies significantly above
+
+[
+\frac17\approx0.142857.
+]
+
+The larger-row sampled minima are higher still. This strongly suggests that the (1/7) estimate is not sharp once one imposes the complete snap–lift origin of the source.
+
+A natural next target is the cleaner threshold
+
+[
+\boxed{\mu\ge\frac16}
+\tag{5}
+]
+
+for every nonexact legal snap–lift source. The observed exhaustive minimum exceeds (1/6).
+
+Why (1/6) is structurally natural is visible directly from (3).
+
+If
+
+[
+\mu<\frac16,
+]
+
+then at an (a_t=0) phase,
+
+[
+|\widehat q_t|
+<
+(2+3)\frac16
+============
+
+\frac56,
+]
+
+so
+
+[
+\boxed{a_t=0\Longrightarrow\widehat q_t=0.}
+\tag{6}
+]
+
+At an (a_t=1) phase,
+
+[
+|\widehat q_t|
+<
+(4+3)\frac16
+============
+
+\frac76,
+]
+
+so
+
+[
+\boxed{
+a_t=1
+\Longrightarrow
+\widehat q_t\in{-1,0,1}.
+}
+\tag{7}
+]
+
+Thus a counterexample to the (1/6)-gap theorem would have to satisfy:
+
+[
+\operatorname{supp}\widehat q
+\subseteq{t:a_t=1},
+\qquad
+\widehat q_t\in{-1,1}
+\text{ on its support}.
+\tag{8}
+]
+
+This is already a severe symbolic compression. The unrestricted seven-symbol forcing collapses to a signed unit forcing supported only on the contracting mechanical phases.
+
+The next theoretical question is therefore very concrete:
+
+> Can a nonzero cyclic orbit of (3), with (|x_t|<1/6), be generated by a signed ({-1,0,1}) word supported only where (a_t=1), while simultaneously arising from a canonical legal snap–lift source?
+
+If not, the universal lower bound improves from (1/7) to (1/6).
+
+---
+
+# 4. The forbidden-tube automaton
+
+The most adversarial way forward is to assume
+
+[
+\mu<\alpha
+]
+
+and derive the complete finite transition system permitted inside the tube
+
+[
+(-\alpha,\alpha).
+]
+
+For each (a\in{0,1}) and (b\in{-3,\ldots,3}), define
+
+[
+T_{a,b}(x)
+==========
+
+\frac{3x+b}{2^{a+1}}.
+]
+
+A transition is tube-admissible when
+
+[
+x\in(-\alpha,\alpha),
+\qquad
+T_{a,b}(x)\in(-\alpha,\alpha).
+]
+
+The admissible entrance interval is
+
+[
+I_{a,b}(\alpha)
+===============
+
+(-\alpha,\alpha)
+\cap
+\left(
+\frac{-2^{a+1}\alpha-b}{3},
+\frac{2^{a+1}\alpha-b}{3}
+\right).
+\tag{9}
+]
+
+At (\alpha=1/6):
+
+* for (a=0), only (b=0) survives;
+* for (a=1), only (b\in{-1,0,1}) survive.
+
+The nonzero branches have exact domains.
+
+For (a=1,b=1),
+
+[
+x_{t+1}=\frac{3x_t+1}{4}.
+]
+
+Requiring both states in ((-1/6,1/6)) gives
+
+[
+-\frac16<x_t<-\frac19.
+\tag{10}
+]
+
+Thus a (+1) impulse can occur only while (x_t) lies in a narrow negative interval, and it sends the state into a narrow positive interval.
+
+Similarly,
+
+[
+b=-1
+\Longrightarrow
+\frac19<x_t<\frac16.
+\tag{11}
+]
+
+So nonzero impulses must alternate in sign after intervening homogeneous transport, just as in the valuation-coherent APS branch, but now without assuming valuation coherence.
+
+Between impulses, (b=0), so
+
+[
+x_{t+1}
+=======
+
+\begin{cases}
+\frac32x_t,&a_t=0,[1mm]
+\frac34x_t,&a_t=1.
+\end{cases}
+\tag{12}
+]
+
+The mechanical word therefore transports the magnitude by products of (3/2) and (3/4).
+
+This creates a finite symbolic control problem:
+
+[
+\boxed{
+\text{negative threshold band}
+\xrightarrow{+1}
+\text{positive band}
+\xrightarrow{\text{homogeneous mechanical transport}}
+\text{positive threshold band}
+\xrightarrow{-1}
+\text{negative band}.
+}
+]
+
+A (\mu<1/6) orbit must alternate these threshold crossings indefinitely.
+
+---
+
+# 5. Exact excursion equations inside the (1/6) tube
+
+Let (p_i) be consecutive phases where (\widehat q_{p_i}\ne0), and let
+
+[
+\ell_i:=p_{i+1}-p_i,
+\qquad
+N_i:=\sum_{t=p_i}^{p_{i+1}-1}(a_t+1).
+]
+
+Between impulses the forcing is zero. Iterating (3) gives
+
+[
+2^{N_i}x_{p_{i+1}}
+==================
+
+## 3^{\ell_i}x_{p_i}
+
+\widehat q_{p_i}3^{\ell_i-1}.
+\tag{13}
+]
+
+Because the impulse signs alternate, write
+
+[
+x_{p_i}=-\widehat q_{p_i}y_i,
+\qquad
+\frac19<y_i<\frac16.
+]
+
+Then
+
+[
+\boxed{
+2^{N_i}y_{i+1}
++
+3^{\ell_i}y_i
+=============
+
+3^{\ell_i-1}.
+}
+\tag{14}
+]
+
+Equivalently,
+
+[
+\boxed{
+y_i+
+\lambda_i y_{i+1}
+=================
+
+\frac13,
+\qquad
+\lambda_i:=\frac{2^{N_i}}{3^{\ell_i}}.
+}
+\tag{15}
+]
+
+Compare this with the valuation-coherent APS circuit
+
+[
+x_i+\lambda_i x_{i+1}=\frac23.
+]
+
+The unrestricted dense near-collision has produced a **half-scale APS circuit**.
+
+The tube bounds impose
+
+[
+\frac19<y_i<\frac16.
+]
+
+From (15),
+
+[
+\frac13-\frac{\lambda_i}{6}
+<
+y_i
+<
+\frac13-\frac{\lambda_i}{9}.
+]
+
+For this interval to intersect ((1/9,1/6)), one needs
+
+[
+1<\lambda_i<2.
+\tag{16}
+]
+
+Therefore every impulse-to-impulse block in a hypothetical (\mu<1/6) orbit must satisfy
+
+[
+\boxed{
+1<
+\frac{2^{N_i}}{3^{\ell_i}}
+<
+2.
+}
+\tag{17}
+]
+
+Equivalently,
+
+[
+\boxed{
+0<
+N_i-\ell_i\log_2 3
+<
+1.
+}
+\tag{18}
+]
+
+This is a major reduction:
+
+> Every block between consecutive nonzero centered residuals must itself be a positive closest-row block.
+
+The global cycle is therefore partitioned into proper first-crossing pieces, each satisfying
+
+[
+N_i=\left\lceil\ell_i\log_2 3\right\rceil.
+\tag{19}
+]
+
+This is exactly the kind of local arithmetic rigidity needed to spike the dense adversary.
+
+---
+
+# 6. A stronger conservation obstruction
+
+Summing the block logarithmic errors gives
+
+[
+\sum_i
+\left(
+N_i-\ell_i\log_2 3
+\right)
+=======
+
+# n-u\log_2 3
+
+\varepsilon_{n,u}.
+\tag{20}
+]
+
+Every term is strictly positive by (18). Therefore, if there are (r) impulses,
+
+[
+r\cdot
+\min_i\varepsilon_i
+\le
+\varepsilon_{n,u},
+\qquad
+\varepsilon_i:=N_i-\ell_i\log_2 3.
+\tag{21}
+]
+
+On the hard rows, the total (\varepsilon_{n,u}) is small. A dense impulse pattern would require many positive rational approximations whose individual errors sum to one very small global error.
+
+This is possible only if each block is itself an exceptionally close convergent or semiconvergent approximation to (\log_2 3).
+
+The denominator lengths satisfy
+
+[
+\sum_i\ell_i=u.
+]
+
+Thus the dense adversary would require a decomposition of the closest global approximation into many smaller positive closest approximations:
+
+[
+(n,u)
+=====
+
+\sum_i(N_i,\ell_i),
+\qquad
+0<N_i-\ell_i\log_2 3<1.
+\tag{22}
+]
+
+But the errors add exactly.
+
+This leads to the most promising direct theorem.
+
+## Indecomposability of the closest-row error
+
+For the relevant cycle-facing positive rows, prove that any decomposition
+
+[
+(n,u)=\sum_{i=1}^r(N_i,\ell_i),
+\qquad
+r\ge2,
+]
+
+with every block satisfying
+
+[
+N_i=\lceil\ell_i\log_2 3\rceil
+]
+
+is incompatible with either:
+
+* the mechanical placement of the blocks;
+* the snap–lift source signs;
+* the top-clipping geometry;
+* or the tube equations (15).
+
+A purely numerical decomposition is certainly possible in many cases, so the theorem needs the exact block positions and mechanical increments. But the global error budget is now a sharp resource.
+
+---
+
+# 7. Mechanical additivity produces a carry bit
+
+For a block of temporal length (\ell), the mechanical binary exponent depends on its starting phase (p):
+
+[
+N(p,\ell)
+=========
+
+\ell+
+\left\lfloor\frac{(p+\ell)z}{u}\right\rfloor
+--------------------------------------------
+
+\left\lfloor\frac{pz}{u}\right\rfloor.
+\tag{23}
+]
+
+Write
+
+[
+\theta_p:=\left{\frac{pz}{u}\right}.
+]
+
+Then
+
+[
+N(p,\ell)
+=========
+
+\ell+
+\left\lfloor
+\frac{\ell z}{u}+\theta_p
+\right\rfloor.
+\tag{24}
+]
+
+For (N(p,\ell)) to equal
+
+[
+\lceil\ell\log_2 3\rceil,
+]
+
+the starting phase must lie in an explicit fractional interval determined by
+
+[
+\ell\log_2 3-\ell\left(1+\frac zu\right).
+]
+
+Since
+
+[
+1+\frac zu=\frac nu
+]
+
+and the row is close to (\log_2 3), this interval is narrow.
+
+Thus every residual impulse phase must belong to a length-dependent rotation interval on the circle (\mathbb Z/u\mathbb Z).
+
+A dense impulse set must therefore solve a constrained rotation coding problem:
+
+[
+p_{i+1}=p_i+\ell_i,
+]
+
+where each (p_i) lies in the admissibility interval for (\ell_i).
+
+This is more restrictive than abstract APS composition data. It reincorporates the exact mechanical phase information that APS-R9 discarded.
+
+---
+
+# 8. Why the observed minimum may exceed (1/6)
+
+The (1/6) tube analysis permits only unit impulses at (a_t=1) and forces every excursion block to be closest-row positive. To realize the boundary value (1/6), one would need limiting equalities such as
+
+[
+x_t\to-\frac16,
+\qquad
+x_{t+1}\to\frac18
+]
+
+or corresponding endpoint configurations, together with block ratios approaching the permitted endpoints (1) or (2).
+
+But:
+
+* (\lambda_i=1) would mean
+  [
+  2^{N_i}=3^{\ell_i},
+  ]
+  impossible;
+* (\lambda_i=2) would mean
+  [
+  2^{N_i-1}=3^{\ell_i},
+  ]
+  also impossible.
+
+So every finite block has a strict margin away from the tube boundary. A uniform Diophantine lower bound on the distance of
+
+[
+\frac{2^{N_i}}{3^{\ell_i}}
+]
+
+from (1) and (2), combined with the global error budget, might improve (1/6) to a slightly larger explicit constant.
+
+The exhaustive minimum
+
+[
+0.172918\ldots
+]
+
+may reflect the smallest feasible finite excursion circuit rather than an arbitrary numerical accident. It would be premature to conjecture that exact rational as a universal constant, but its extremizer should be decomposed into:
+
+[
+(a_t,\widehat q_t,x_t)
+]
+
+to identify the shortest limiting excursion word.
+
+---
+
+# 9. The exact zero branch
+
+The minimax gap analysis still does not, by itself, exclude
+
+[
+\mu=0.
+]
+
+At exact collision,
+
+[
+x_t=0,\qquad\widehat q_t=0.
+]
+
+The way the tube theorem could reach the zero branch is through a **puncturing argument**.
+
+Suppose an exact collision exists:
+
+[
+\mathbf c^{\mathrm{col}}=As.
+]
+
+Modify one top phase or one bridge cell by the smallest legal move, producing a neighboring legal lift
+
+[
+(K',J')
+]
+
+with collision source
+
+[
+\mathbf c'=\mathbf c+\Delta\mathbf c.
+]
+
+Since the original class is zero,
+
+[
+[\mathbf c']=[\Delta\mathbf c]
+\in\mathbb Z^u/A\mathbb Z^u.
+]
+
+If the legal neighborhood can be chosen so that:
+
+1. (\Delta\mathbf c\ne0);
+2. its global centered orbit satisfies
+   [
+   \mu(\mathbf c')<\frac16;
+   ]
+3. it remains a canonical snap–lift source;
+
+then the (1/6)-tube theorem would contradict existence of the exact collision.
+
+This is the missing bridge from “nonzero classes have a gap” to “zero class is impossible.”
+
+The needed theorem is:
+
+## Legal puncture theorem
+
+Every nontrivial exact snap–lift collision has a legal one-cell or one-top-component perturbation whose new collision source is nonzero but remains inside the forbidden minimax tube.
+
+The compute searched all unseen legal one-cell neighbors during optimization, but not specifically neighbors of an exact collision because none existed. Theoretical feasibility must be analyzed from the exact parent geometry.
+
+This is analogous to proving that a hypothetical zero cannot be an isolated legal point because the legal lattice has an adjacent direction with sufficiently small character response.
+
+The packet’s legal cover formula and cap calculus provide exact source changes under cell moves, but previous work warns that arithmetic cancellation need not correspond to a legal deletion.   The puncture must therefore be built from the top-clipping bijection itself.
+
+---
+
+# 10. An alternative direct attack on the zero branch
+
+There may be a cleaner route that avoids puncturing.
+
+Exact collision gives
+
+[
+As=e^J+2q^{\mathrm{snap}}(K).
+\tag{25}
+]
+
+Since
+
+[
+q^{\mathrm{snap}}=Am-v(K),
+]
+
+this becomes
+
+[
+A(s-2m)=e^J-2v(K).
+\tag{26}
+]
+
+The right side has coordinates
+
+[
+e_t^J-2^{H-K_t+1}.
+]
+
+Because (J) consists exactly of the top phases of the parent and therefore selected maximum phases of (K), these coefficients lie in a highly restricted negative dyadic alphabet.
+
+Define
+
+[
+w:=2m-s.
+]
+
+Then
+
+[
+\boxed{
+Aw=2v(K)-e^J,
+}
+\tag{27}
+]
+
+which is exactly the parent source.
+
+Thus exact collision reconstructs the integral parent, as expected. But it also provides two nearby integer states:
+
+[
+m=\operatorname{nint}(A^{-1}v(K)),
+\qquad
+w=2m-s.
+]
+
+The child rational state and parent integer state satisfy
+
+[
+A^{-1}v(K)=m-\xi,
+\qquad
+s=A^{-1}e^J+2\xi.
+]
+
+If (s) is integral, then
+
+[
+2\xi
+\equiv
+-A^{-1}e^J
+\pmod{\mathbb Z^u}.
+\tag{28}
+]
+
+Because every coordinate of (2\xi) lies in ((-1,1)), exact collision says that the top-set Green response lands in a very specific centered fundamental box.
+
+Therefore one may attack exact zero through the **top-response torus orbit**
+
+[
+\alpha^J:=A^{-1}e^J\pmod{\mathbb Z^u}.
+]
+
+Exact collision requires
+
+[
+\boxed{
+\operatorname{cent}(\alpha_t^J)
+===============================
+
+-2\xi_t
+}
+\tag{29}
+]
+
+at every phase, where (\xi) is itself the nearest-rounding error of the legal child source.
+
+This is a collision of two torus orbits:
+
+[
+\text{top-set Green orbit}
+==========================
+
+-2\times
+\text{child nearest-error orbit}.
+]
+
+The minimax computations examined their sum via (\mathbf c^{\mathrm{col}}). A direct theorem could show that their sign changes or valuation walls cannot coincide exactly.
+
+---
+
+# 11. The strongest adversarial target now
+
+The worst remaining configuration is not merely “dense residual.”
+
+It is an exact zero for which every nearby nonzero legal perturbation immediately leaves the (1/6) tube, while the zero itself satisfies a perfect cancellation between:
+
+* the top-set Green response;
+* twice the child’s nearest-lattice error.
+
+Formally, the adversary is:
+
+[
+\boxed{
+\begin{gathered}
+q^{\mathrm{snap}}(K)\ne0,\
+e^J+2q^{\mathrm{snap}}(K)=As,\
+s\in\mathbb Z_{>0}^u,\
+J\text{ is the actual legal inverse-top set},\
+\text{all legal punctures have }\mu\ge\frac16.
+\end{gathered}
+}
+\tag{30}
+]
+
+This is much sharper than an abstract APS circuit or a dense bounded-source circuit.
+
+---
+
+# 12. Theoretical program suggested by the compute
+
+## Step A: prove the (1/6)-tube theorem
+
+Show:
+
+[
+\boxed{
+0<\mu(K,J)<\frac16
+\quad\text{is impossible}.
+}
+\tag{31}
+]
+
+The derivation above reduces this to signed unit impulses at (a=1), alternating through blocks satisfying
+
+[
+0<N_i-\ell_i\log_2 3<1.
+]
+
+The remaining work is to combine:
+
+* exact mechanical block placement;
+* global error additivity;
+* top-clipping legality;
+* canonical snap residual origin.
+
+This is now a bounded symbolic/Diophantine theorem.
+
+## Step B: classify the tube extremizers
+
+Determine all formal cyclic orbits with
+
+[
+\mu\le\alpha
+]
+
+for (\alpha) just above (1/6), initially ignoring legal source origin. Then add constraints in layers:
+
+1. mechanical (a);
+2. actual canonical (q^{\mathrm{snap}});
+3. legal (K);
+4. actual inverse-top (J).
+
+This should explain the observed constant (150688/871429), or show that it is only a finite-domain extremum.
+
+## Step C: prove legal puncturability of an exact collision
+
+Show that every exact collision has a legal neighboring snap–lift source in the forbidden tube. If the natural one-cell perturbation is too large globally, use a balanced pair of cell moves whose character responses cancel at first order.
+
+## Step D: failing puncturability, attack the exact torus identity directly
+
+Use
+
+[
+\operatorname{cent}(A^{-1}e^J)
+==============================
+
+-2\bigl(m^{\mathrm{snap}}-A^{-1}v(K)\bigr)
+]
+
+to derive incompatible sign, parity, or valuation transitions.
+
+---
+
+## Present assessment
+
+The compute has not merely provided more negative evidence. It has identified a promising coercive scale.
+
+The strongest immediate theorem is no longer a recurrence theorem for dense sources. It is:
+
+[
+\boxed{
+\text{nonzero legal snap--lift class}
+\Longrightarrow
+\mu\ge\frac16.
+}
+]
+
+Inside the forbidden tube, the adversary collapses to alternating unit corrections on (a=1) phases, separated by proper closest-row blocks. That is a substantial theoretical compression.
+
+But the closure-critical theorem remains one level beyond it:
+
+[
+\boxed{
+\text{exact legal snap--lift zero}
+\Longrightarrow
+\text{a nonzero legal puncture with }\mu<\frac16.
+}
+]
+
+Together these would exclude exact collisions.
+
+The most adversarial push should therefore pursue both statements simultaneously. The first tests whether phasewise amplification has a universal analytic gap. The second tests whether a hypothetical zero can hide as an isolated legal lattice point.

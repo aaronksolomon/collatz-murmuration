@@ -1,0 +1,1194 @@
+## Main conclusion
+
+The matching return does more than weaken Direction-02. It identifies a fairly sharp **AOP noncompression boundary**:
+
+[
+\boxed{
+\begin{array}{c}
+\text{bounded-radius independent cylinder matching is asymptotically too loose},[1mm]
+\text{while exact recurrence coupling telescopes back to the original closure equation.}
+\end{array}}
+]
+
+The viable region lies strictly between those extremes. It must use a **growing-scale, order-sensitive feature**, and the most economical candidate is the canonical coefficient-first-hit segment together with its very small positive endpoint lift.
+
+This fits the packet’s accepted role as the current research baseline and its explicit open interface for actual-orbit or cross-row information.   It also lies outside the corrected transfer-compatible additive firewall: first-hit order, least positive representatives, and actual endpoint completion are not additive observables invariant under (\mathsf A\mathbb Z^u). 
+
+There are three concrete theoretical advances available from the return:
+
+1. a rigorous adversarial theorem showing why fixed-radius matching must eventually survive;
+2. a sharper first-hit mechanical-numerator and completion theorem;
+3. an exact two-symbol adversarial model in which bounded block concentration can already be excluded arithmetically.
+
+---
+
+# 1. A bookkeeping point in the return
+
+The reported maximum-margin survivor has odd-run lengths
+
+[
+(1,1,1,2,1,1,3,1,3,4,2,1,1,2,1,2,2).
+]
+
+Its run-tail profile is
+
+[
+(b_1,b_2,b_3,b_4)=(17,8,3,1),
+]
+
+because there are (17) runs, (8) of length at least (2), (3) of length at least (3), and (1) of length at least (4).
+
+Thus it is not literally the two-row profile
+
+[
+B^\star=(17,12)
+]
+
+if (B^\star) denotes the actual run-tail profile. Either:
+
+* (B^\star) is only the row-level D1 envelope label and was not imposed on the sampled skeletons; or
+* the “optimizer panel” contains profiles outside its named optimizer class.
+
+This distinction does not affect the main negative conclusion below, but it matters before interpreting the (1{,}650) survivors as evidence specifically about the D1 optimizer.
+
+---
+
+# 2. Fixed-radius independent cylinder matching cannot be a uniform separator
+
+Put
+
+[
+\alpha:=\log_2 3,
+\qquad
+\beta:=\alpha-1.
+]
+
+Consider closest positive rows along upper rational approximations
+
+[
+\frac{n_j}{u_j}>\alpha,
+\qquad
+\varepsilon_j:=n_j-\alpha u_j\longrightarrow0,
+]
+
+and put
+
+[
+z_j=n_j-u_j.
+]
+
+Choose only the two excursion types
+
+[
+A=(k,\ell)=(1,1),
+\qquad
+B=(k,\ell)=(2,1).
+]
+
+If their multiplicities are
+
+[
+a=2z-u,
+\qquad
+b=u-z,
+]
+
+then
+
+[
+a+2b=u,
+\qquad
+a+b=z.
+]
+
+Because (1/2<\beta<1), both multiplicities are positive on sufficiently large positive rows. Their run-tail profile is exactly
+
+[
+\boxed{
+(b_1,b_2,b_3,\ldots)=(z,u-z,0,\ldots),
+}
+\tag{2.1}
+]
+
+the front-loaded D1 profile.
+
+Choose any primitive cyclic ordering of these (A)- and (B)-excursions.
+
+## Bounded adjacent cylinders
+
+The adjacent-cylinder modulus at local minimum (m_i) is
+
+[
+M_i
+===
+
+2^{k_i+\ell_i+1}3^{k_{i-1}}.
+]
+
+For the (A/B) alphabet,
+
+[
+\boxed{M_i\le 2^4 3^2=144.}
+\tag{2.2}
+]
+
+There are
+
+[
+\delta=z
+]
+
+local minima. Given the first (\delta) members of each cylinder, greedy distinct assignment always succeeds: when assigning the (i)-th state, at most (\delta-1) candidate integers have already been used. At the preregistered scale
+
+[
+X=cu,
+\qquad c=6,
+]
+
+every assigned state can therefore be chosen below
+
+[
+m_i\le cu+144z+144.
+\tag{2.3}
+]
+
+Each excursion-product factor satisfies
+
+[
+1+\frac{1-(2/3)^{k_i}}{m_i}
+\ge
+1+\frac1{3(cu+144z+144)}.
+]
+
+Hence an explicit injective matching has
+
+[
+\log G
+\ge
+z\log\left(
+1+\frac1{3(cu+144z+144)}
+\right).
+]
+
+Since (z/u\to\beta),
+
+[
+\boxed{
+\liminf_{j\to\infty}\log G
+\ge
+\frac{\beta}{3(c+144\beta)}
+
+> 0.
+> }
+> \tag{2.4}
+> ]
+
+At (c=6), the right side is approximately
+
+[
+0.002160895.
+]
+
+But the cycle demand obeys
+
+[
+\log\Lambda_{n_j,u_j}
+=====================
+
+\varepsilon_j\log2
+\longrightarrow0.
+]
+
+Therefore:
+
+[
+\boxed{
+G\ge\Lambda_{n_j,u_j}
+\quad\text{for every sufficiently large row in this family.}
+}
+\tag{2.5}
+]
+
+## Consequence
+
+This is not a probability heuristic or an extrapolation from the (u=29) sample.
+
+> **Any whole-cycle adjacent-cylinder test that relaxes the actual orbit to an independent injective assignment must have infinitely many closest-row survivors, even inside the front-loaded D1 optimizer class.**
+
+The observed change from complete exclusion at (u=17) to abundant explicit survivors at (u=29) is therefore consistent with a genuine asymptotic failure mode.
+
+## Fixed-radius extension barrier
+
+Suppose a radius-(R) local-cylinder refinement still reduces every state to an independent progression whose modulus is at most (M_R) on this (A/B) family. The same argument gives
+
+[
+\liminf\log G_R
+\ge
+\frac{\beta}{3(c+M_R\beta)}.
+\tag{2.6}
+]
+
+For such a relaxation even to have the right asymptotic scale on a row of separation (\varepsilon), it is necessary that
+
+[
+M_R
+\gtrsim
+\frac1{3\varepsilon\log2}.
+\tag{2.7}
+]
+
+If (M_R\le C^R), this requires
+
+[
+\boxed{
+R=\Omega!\left(\log\frac1\varepsilon\right).
+}
+\tag{2.8}
+]
+
+Along convergent rows, where (\varepsilon=O(1/u)), one needs at least
+
+[
+\boxed{R=\Omega(\log u).}
+\tag{2.9}
+]
+
+Thus **fixed-radius is provably the wrong scale** for independent cylinder matching. A growing logarithmic window is the minimum plausible scale.
+
+This does not rule out every bounded-radius relational theorem. It rules out the present architecture in which local cylinders are constructed and then occupied independently.
+
+---
+
+# 3. Exact recurrence coupling collapses the product test back to closure
+
+Let
+
+[
+p_i=k_i+\ell_i,
+\qquad
+e_i=p_i-k_i\alpha,
+\qquad
+c_i=1-\left(\frac23\right)^{k_i}.
+]
+
+The exact excursion recurrence is
+
+[
+\boxed{
+m_{i+1}=2^{-e_i}(m_i+c_i).
+}
+\tag{3.1}
+]
+
+Therefore
+
+[
+\boxed{
+1+\frac{c_i}{m_i}
+=================
+
+2^{e_i}\frac{m_{i+1}}{m_i}.
+}
+\tag{3.2}
+]
+
+For any contiguous excursion segment ([a,b)),
+
+[
+\boxed{
+\prod_{i=a}^{b-1}
+\left(1+\frac{c_i}{m_i}\right)
+==============================
+
+2^{\sum_{i=a}^{b-1}e_i}
+\frac{m_b}{m_a}.
+}
+\tag{3.3}
+]
+
+Around the full skeleton,
+
+[
+\prod_i
+\left(1+\frac{c_i}{m_i}\right)
+==============================
+
+2^\varepsilon\frac{m_\delta}{m_0}.
+]
+
+Consequently,
+
+[
+\boxed{
+\prod_i
+\left(1+\frac{c_i}{m_i}\right)=\Lambda
+\iff
+m_\delta=m_0.
+}
+\tag{3.4}
+]
+
+This gives the other half of the boundary:
+
+* independent cylinder occupation is too weak;
+* exact recurrence occupation makes the product criterion precisely equivalent to closure.
+
+Merely “making the matching more exact” therefore has no natural terminal point. At full exactness it becomes another representation of the original zero fiber, just as the packet warns for reconstructed fixed-row layers. 
+
+The missing theorem must exploit something at an intermediate scale:
+
+[
+\boxed{
+\text{long enough to be coercive, but short enough not to be tautological.}
+}
+]
+
+The canonical first coefficient crossing has exactly that property.
+
+---
+
+# 4. The Occam reduction: a minimum-root coefficient-stopping segment
+
+Root a hypothetical cycle at its least state (X). For a prefix of (t) shortcut steps, let (K(t)) be the number of odd steps and define
+
+[
+\sigma(t):=t-\alpha K(t).
+]
+
+Let (N) be the first time with
+
+[
+\sigma(N)>0,
+]
+
+and put
+
+[
+K:=K(N),
+\qquad
+\sigma:=N-\alpha K.
+]
+
+Then
+
+[
+N=\lceil\alpha K\rceil,
+\qquad
+0<\sigma<1,
+]
+
+and every proper prefix satisfies
+
+[
+\sigma(t)\le0.
+\tag{4.1}
+]
+
+If this first hit is proper, write
+
+[
+Y=x_N=X+\Delta,
+\qquad
+\Delta>0.
+]
+
+In standard terminology, (N) is the coefficient stopping time: the multiplicative coefficient has fallen below (1), while the actual trajectory has not fallen below its starting minimum. Such segments are called paradoxical in recent work. The conjecture that coefficient stopping time always coincides with actual stopping time would itself exclude nontrivial cycles, but that general statement remains open. ([arXiv][1])
+
+The cycle problem supplies more structure than the general coefficient-stopping problem: the prefix begins at a global minimum and must admit an exact complementary return segment. That completion structure is the useful extra input.
+
+---
+
+# 5. Exact first-hit mechanical-numerator envelope
+
+Let the one-bit positions in the first-hit prefix be
+
+[
+0=i_1<i_2<\cdots<i_K<N.
+]
+
+Immediately before the (j)-th odd step, the prefix has length (i_j) and contains (j-1) odd steps. From the first-hit condition,
+
+[
+i_j-(j-1)\alpha\le0,
+]
+
+so
+
+[
+\boxed{
+i_j\le\lfloor(j-1)\alpha\rfloor.
+}
+\tag{5.1}
+]
+
+The affine numerator is
+
+[
+\rho(w)
+=======
+
+\sum_{j=1}^{K}3^{K-j}2^{i_j}.
+]
+
+Define
+
+[
+\boxed{
+A_K
+:=
+\frac13
+\sum_{r=0}^{K-1}
+2^{-{r\alpha}}.
+}
+\tag{5.2}
+]
+
+Then
+
+[
+\boxed{
+\frac{\rho(w)}{3^K}\le A_K.
+}
+\tag{5.3}
+]
+
+Equality occurs exactly for the latest-possible, mechanical first-hit word
+
+[
+i_j=\lfloor(j-1)\alpha\rfloor.
+]
+
+This is the same mechanical/Christoffel extremality already present elsewhere in the program, but here it is applied to a canonical actual prefix rather than to an arbitrary fixed-row bridge.
+
+The endpoint equation
+
+[
+2^N(X+\Delta)=3^KX+\rho(w)
+]
+
+therefore gives
+
+[
+\boxed{
+(2^\sigma-1)X+2^\sigma\Delta
+\le A_K.
+}
+\tag{5.4}
+]
+
+This is sharper than the earlier generic estimate (\Delta<K/3+o(K)).
+
+## Uniform explicit estimate
+
+Because ({r\alpha}={r(\alpha-1)}), a direct five-phase calculation gives
+
+[
+\max_x
+\sum_{r=0}^{4}
+2^{-{x+r(\alpha-1)}}
+====================
+
+\frac{319}{81}.
+\tag{5.5}
+]
+
+Indeed, between the five rotation breakpoints the sum is decreasing; evaluation at those breakpoints gives the stated maximum.
+
+Writing (K=5m+r), (0\le r<5), gives
+
+[
+A_K
+\le
+\frac{319}{243}m+\frac r3
+\le
+\boxed{
+\frac{319K+344}{1215}.
+}
+\tag{5.6}
+]
+
+Numerically,
+
+[
+A_K<0.262552K+0.284.
+]
+
+Equidistribution gives the sharper asymptotic
+
+[
+\boxed{
+A_K
+===
+
+# \frac{K}{6\log2}+o(K)
+
+0.240449\ldots,K+o(K).
+}
+\tag{5.7}
+]
+
+I have not established whether this exact (A_K) formulation already occurs in the coefficient-stopping literature. It is new relative to SP12 and the current AOP notes.
+
+---
+
+# 6. Stability: every surviving prefix is quantitatively near mechanical
+
+Put
+
+[
+d_j
+:=
+\lfloor(j-1)\alpha\rfloor-i_j
+\ge0
+]
+
+and
+
+[
+a_j
+:=
+\frac13,2^{-{(j-1)\alpha}}.
+]
+
+Then there is an exact defect identity
+
+[
+\boxed{
+A_K-\frac{\rho(w)}{3^K}
+=======================
+
+\sum_{j=1}^{K}
+a_j\left(1-2^{-d_j}\right).
+}
+\tag{6.1}
+]
+
+Since
+
+[
+\frac16<a_j\le\frac13,
+]
+
+every delayed odd step, (d_j\ge1), contributes more than (1/12). Therefore
+
+[
+\boxed{
+#{j:d_j>0}
+<
+12\left(
+A_K-\frac{\rho(w)}{3^K}
+\right).
+}
+\tag{6.2}
+]
+
+Using the endpoint equation,
+
+[
+\boxed{
+#{j:d_j>0}
+<
+12\left[
+A_K-(2^\sigma-1)X-2^\sigma\Delta
+\right].
+}
+\tag{6.3}
+]
+
+In particular:
+
+[
+\boxed{
+A_K-(2^\sigma-1)X-2^\sigma\Delta<\frac1{12}
+\Longrightarrow
+w=w_K^{\mathrm{mech}}.
+}
+\tag{6.4}
+]
+
+This creates a useful adversarial dichotomy:
+
+* either the mechanical envelope already excludes the first hit;
+* or every near-saturating survivor lies in a quantitatively thin neighborhood of the mechanical word.
+
+This is much more structured than sampling arbitrary cyclic skeletons.
+
+---
+
+# 7. Cycle completion gives a second, independent Archimedean bound
+
+Let the full cycle have separation
+
+[
+\varepsilon=n-\alpha u.
+]
+
+The complementary segment maps
+
+[
+Y=X+\Delta
+]
+
+back to (X). Its separation is
+
+[
+\varepsilon-\sigma.
+]
+
+Because its affine remainder is positive,
+
+[
+X>2^{-(\varepsilon-\sigma)}Y.
+]
+
+Hence
+
+[
+\boxed{
+0<\sigma<\varepsilon,
+}
+\tag{7.1}
+]
+
+and
+
+[
+\boxed{
+\Delta<X\left(2^{\varepsilon-\sigma}-1\right).
+}
+\tag{7.2}
+]
+
+Combining (5.4) and (7.2), one bound decreases with (X) and the other increases with (X). Their intersection occurs at
+
+[
+X=\frac{A_K}{2^\varepsilon-1}.
+]
+
+Therefore every proper cycle-completable first hit satisfies the (X)-free bound
+
+[
+\boxed{
+0<\Delta
+<
+B(K;\varepsilon,\sigma)
+:=
+A_K
+\frac{2^{\varepsilon-\sigma}-1}
+{2^\varepsilon-1}.
+}
+\tag{7.3}
+]
+
+For small errors,
+
+[
+B(K;\varepsilon,\sigma)
+\sim
+A_K\left(1-\frac{\sigma}{\varepsilon}\right).
+\tag{7.4}
+]
+
+Thus the displacement becomes especially small when the prefix consumes most of the full row separation.
+
+---
+
+# 8. The arithmetic target is now a tiny first-hit lift, not a gcd
+
+Put
+
+[
+D_K:=2^N-3^K.
+]
+
+From
+
+[
+3^KX+\rho(w)=2^N(X+\Delta)
+]
+
+we get
+
+[
+\rho(w)=D_KX+2^N\Delta.
+]
+
+Since (2^N\equiv3^K\pmod{D_K}),
+
+[
+\boxed{
+\Delta
+\equiv
+3^{-K}\rho(w)
+\pmod{D_K}.
+}
+\tag{8.1}
+]
+
+Define the least positive representative
+
+[
+\lambda_K(w)
+:=
+\min\left{
+d>0:
+d\equiv3^{-K}\rho(w)\pmod{D_K}
+\right}.
+]
+
+Every proper cycle-completable first-hit word must satisfy
+
+[
+\boxed{
+\lambda_K(w)
+<
+A_K
+\frac{2^{\varepsilon-\sigma}-1}
+{2^\varepsilon-1}.
+}
+\tag{8.2}
+]
+
+When the first-hit endpoint is known to be a local minimum, its adjacent (2)-(3)-adic endpoint cylinder supplies an additional congruence for (\Delta). Since (D_K) is coprime to (6), the prefix class and endpoint-cylinder class combine by CRT into one class modulo their product. The least positive representative of that combined class must still lie below the right side of (8.2).
+
+This is categorically different from maximizing
+
+[
+\gcd(D,q_{\mathcal S}).
+]
+
+A large gcd records projected absorption. Equation (8.2) demands an **exceptionally small positive integer lift** with a prescribed first-hit origin and a complementary return segment.
+
+## Sharp primary theorem target
+
+The cleanest target is:
+
+[
+\boxed{
+\begin{gathered}
+w\text{ primitive, coefficient-first-hit, and cycle-completable}\
+\Longrightarrow\
+\lambda_K(w)
+\ge
+A_K
+\frac{2^{\varepsilon-\sigma}-1}
+{2^\varepsilon-1}.
+\end{gathered}}
+\tag{8.3}
+]
+
+This would exclude every proper first hit.
+
+It is a restricted, completion-sensitive form of the coefficient-stopping conjecture, not the full conjecture.
+
+---
+
+# 9. A clean cross-row record theorem
+
+For each denominator (q), define the closest positive-row error
+
+[
+\eta(q)
+:=
+\lceil q\alpha\rceil-q\alpha.
+]
+
+Suppose the full cycle lies on the closest row,
+
+[
+\varepsilon=\eta(u).
+]
+
+A proper first hit with (K<u) would have
+
+[
+\sigma=\eta(K)
+]
+
+and, by (7.1),
+
+[
+0<\eta(K)<\eta(u).
+]
+
+Therefore:
+
+[
+\boxed{
+\eta(u)<\eta(q)\quad(1\le q<u)
+\Longrightarrow
+\text{the first positive coefficient crossing occurs only at the full period.}
+}
+\tag{9.1}
+]
+
+Thus on every record upper-approximation row, a hypothetical cycle word must be a **coefficient-first-return word**:
+
+[
+\boxed{
+t-\alpha K(t)\le0
+\quad(0<t<n),
+\qquad
+n-\alpha u>0.
+}
+\tag{9.2}
+]
+
+This creates a natural two-branch reduction:
+
+[
+\boxed{
+\begin{array}{ll}
+\text{proper-first-hit branch:}
+&
+\text{exclude the tiny positive lift in (8.2)},[1mm]
+\text{full-first-return branch:}
+&
+\text{exclude zero lift on the restricted first-return language.}
+\end{array}}
+\tag{9.3}
+]
+
+Rows with (\varepsilon>1) necessarily belong to the proper-first-hit branch: one final even step can increase the discrepancy by only (1), so a first crossing cannot jump from a nonpositive value to a value above (1) only at the full period.
+
+This is the strongest cross-row reorganization presently visible.
+
+---
+
+# 10. An Occam adversarial model: the (A/B) language
+
+The same two excursion types used to defeat bounded-radius matching yield a compact exact model:
+
+[
+A(x)=\frac{3x+1}{4},
+\qquad
+B(x)=\frac{9x+5}{8}.
+\tag{10.1}
+]
+
+For (x>1),
+
+[
+A(x)<x,
+\qquad
+B(x)>x.
+]
+
+Moreover,
+
+[
+A^a(x)-1
+========
+
+\left(\frac34\right)^a(x-1),
+\tag{10.2}
+]
+
+and
+
+[
+B^b(x)+5
+========
+
+\left(\frac98\right)^b(x+5).
+\tag{10.3}
+]
+
+This is the simplest language containing both actual-minimum ascents and descents while retaining the D1 optimizer profile.
+
+## Exact two-block exclusion theorem
+
+Consider the cyclic two-block ordering
+
+[
+B^bA^a,
+]
+
+which is equivalent by rotation to (A^aB^b). Put
+
+[
+u=a+2b,
+\qquad
+n=2a+3b,
+\qquad
+D=2^n-3^u>0.
+]
+
+The unique rational fixed point at the beginning of the (B)-block is
+
+[
+\boxed{
+x=
+\frac{
+2^{2a+3b}
+---------
+
+6,3^a8^b
++
+5,3^{a+2b}
+}{D}.
+}
+\tag{10.4}
+]
+
+Modulo (D), its numerator is
+
+[
+6,3^a(9^b-8^b).
+]
+
+Because
+
+[
+\gcd(D,6\cdot3^a)=1,
+]
+
+integer closure requires
+
+[
+\boxed{
+D\mid9^b-8^b.
+}
+\tag{10.5}
+]
+
+Consequently,
+
+[
+\boxed{
+D>9^b-8^b
+\Longrightarrow
+\text{the two-block (A/B) skeleton is not integer-admissible.}
+}
+\tag{10.6}
+]
+
+In row-separation form, the sufficient exclusion condition is
+
+[
+\boxed{
+2^\varepsilon-1
+
+>
+
+3^{-a}\left(1-\left(\frac89\right)^b\right).
+}
+\tag{10.7}
+]
+
+On closest rows,
+
+[
+a=2z-u
+======
+
+# (2\alpha-3)u+o(u)
+
+0.169925\ldots,u+o(u).
+]
+
+Thus the right side of (10.7) is exponentially small in (u). An effective logarithmic-form lower bound for (n\log2-u\log3), of the same general kind already imported elsewhere in the packet, is only polynomially small in the exponents.  It follows that:
+
+[
+\boxed{
+\text{all sufficiently large two-block (A/B) closest-row skeletons are excluded.}
+}
+\tag{10.8}
+]
+
+An explicit threshold would require carrying through the constants in the logarithmic-form estimate and checking the remaining finite range.
+
+This is a genuine positive result. It also explains the qualitative direction of the compute:
+
+* concentrated or lumpy arrangements are vulnerable to small modular representatives;
+* distributed arrangements can survive local packing;
+* the hard adversary is likely to require growing alternation complexity.
+
+The compute’s two length-(7) lumps are not literally this (A/B) two-block family, but they express the same concentration phenomenon.
+
+---
+
+# 11. Two exact nonlinear laws for extending the block theorem
+
+The (A/B) model has unusually simple global identities.
+
+## Projective cocycle
+
+Define
+
+[
+\phi(x):=\log\frac{x-1}{x+5}.
+]
+
+Then
+
+[
+\phi(Ax)-\phi(x)
+================
+
+-\log\left(1+\frac2{x+5}\right),
+\tag{11.1}
+]
+
+while
+
+[
+\phi(Bx)-\phi(x)
+================
+
+\log\left(1+\frac{2}{3(x-1)}\right).
+\tag{11.2}
+]
+
+Around any cyclic (A/B) orbit,
+
+[
+\boxed{
+\sum_{i:,B}
+\log\left(1+\frac{2}{3(m_i-1)}\right)
+=====================================
+
+\sum_{i:,A}
+\log\left(1+\frac2{m_i+5}\right).
+}
+\tag{11.3}
+]
+
+This is an exact nonlinear actual-orbit law. It is not a transfer-invariant additive modular observable and therefore is not covered by the cyclic-cokernel factorization.
+
+It says that the (B)-ascents and (A)-descents must occupy compatible absolute height regimes; count balance alone is insufficient.
+
+## Adjacent-swap law
+
+The two maps also satisfy
+
+[
+\boxed{
+(B\circ A)(x)-(A\circ B)(x)=\frac3{16}.
+}
+\tag{11.4}
+]
+
+Embedded in a longer word, an adjacent (AB\leftrightarrow BA) exchange changes the affine numerator by an explicit positive prefix/suffix weight. This gives a monotone inversion calculus for ordering the (A)- and (B)-excursions.
+
+Together, (11.3) and (11.4) suggest the next block theorem:
+
+> For every fixed number (s) of cyclic (A/B) blocks, all sufficiently large closest-row skeletons with at most (s) blocks are nonintegral.
+
+The two-block case is already established above. A quantitative extension of the form
+
+[
+\text{largest homogeneous block}=O(\log u)
+]
+
+would imply
+
+[
+\boxed{
+\text{(A/B) alternation count}
+==============================
+
+\Omega!\left(\frac{u}{\log u}\right).
+}
+\tag{11.5}
+]
+
+That would be a true actual-orbit complexity theorem, directly aligned with the compute’s contrast between concentrated exclusion and distributed survival.
+
+---
+
+# 12. What should be retained and what should be parked
+
+## Primary direction: first-hit small-lift exclusion
+
+The best general target is now the first-hit interval
+
+[
+0<
+\lambda_K(w)
+<
+A_K
+\frac{2^{\varepsilon-\sigma}-1}
+{2^\varepsilon-1},
+]
+
+together with the mechanical-defect identity (6.1). This is:
+
+* cross-row;
+* actual-orbit based;
+* order-sensitive;
+* Archimedean and modular simultaneously;
+* substantially narrower than arbitrary cycle closure.
+
+The search space should be coefficient-first-hit words, preferably organized by weighted deviation from the mechanical word, rather than arbitrary cyclic skeletons.
+
+## Secondary direction: bounded-block exclusion
+
+The (A/B) language should be retained as the adversarial calibration model. The immediate theoretical task is to extend the exact two-block divisibility reduction to three blocks and then fixed block number (s).
+
+A successful bounded-block theorem would force growing alternation, which is exactly what the matching return suggests.
+
+## Conditional supporting direction: logarithmic-radius cylinders
+
+Cylinders remain useful only after imposing first-hit or long-block structure. Radius must grow at least like
+
+[
+R\asymp\log(1/\varepsilon),
+]
+
+not remain fixed. At that scale, cylinder density may become comparable to the tiny row demand. Without first-hit conditioning, this risks becoming an expensive approximation to the original recurrence.
+
+## Parked as terminal mechanisms
+
+The following remain useful diagnostics but should not be treated as prospective final separators:
+
+[
+\boxed{
+\begin{gathered}
+\text{whole-cycle adjacent-cylinder matching},\
+\text{standalone D1 envelope optimization},\
+\text{Knight plateau preprocessing},\
+\text{maximization of }\gcd(D,q_{\mathcal S}).
+\end{gathered}}
+]
+
+The packet already records that exact reconstruction and multiple fixed-row presentations do not themselves supply coercivity; the current compute now supplies the analogous warning for independent actual-state cylinder occupation. 
+
+---
+
+## Strongest current formulation
+
+The cycle-exclusion problem has been reduced to a sharper disjunction:
+
+[
+\boxed{
+\begin{aligned}
+&\textbf{Proper first hit:}\
+&\qquad
+\text{exclude a cycle-completable first-hit word whose scaled}\
+&\qquad
+\text{numerator has a positive representative below }B(K;\varepsilon,\sigma);
+[2mm]
+&\textbf{Full first return:}\
+&\qquad
+\text{exclude zero residue on the primitive coefficient-first-return language.}
+\end{aligned}}
+]
+
+The matching return supports this shift. It shows that unconstrained cylinder capacity is not the obstruction. The obstruction, if it exists, must be in the simultaneous occurrence of:
+
+[
+\boxed{
+\text{first-hit order}
++
+\text{near-mechanical numerator}
++
+\text{tiny positive lift}
++
+\text{exact complementary return}.
+}
+]
+
+That is the most economical live edge, while bounded-block (A/B) exclusion supplies the strongest current adversarial subtheory and a plausible path toward a genuine growing-complexity theorem.
+
+[1]: https://arxiv.org/html/2502.00948v4 "Paradoxical behavior in Collatz sequences"

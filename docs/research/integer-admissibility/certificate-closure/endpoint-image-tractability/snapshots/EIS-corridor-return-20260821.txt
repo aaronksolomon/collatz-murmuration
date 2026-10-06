@@ -1,0 +1,1319 @@
+The four qualifications are correct. The main architectural correction is:
+
+[
+\boxed{\text{Do not assert a total triple-to-legal-cell map }\Xi.}
+]
+
+There is, however, a canonical rooted statistic, a wrap-safe synchronization formalism, and an exact **Pascal-corridor rectification theorem**. Together they replace the undefined (\Xi)-stage by a disjoint algebraic trichotomy and reveal that guaranteed rooted-to-Frobenius closure occurs only at **linear replica order**, not at a fixed order such as (3) or (21).
+
+The legal ideal and positive-mass systems remain the correct one-sheet target, but all rotations of one necklace canonicalize to the same ideal.   A nontrivial rooted construction must therefore retain marked-root information before canonicalization.
+
+---
+
+# 1. Rooted-code statistic without a necklace partition
+
+Let
+
+[
+\mathcal W_{n,u}
+:=
+{w\in{0,1}^n:|w|_1=u},
+]
+
+let (R) denote cyclic left rotation, and put
+
+[
+Z_D(w):=\mathbf 1_{{D\mid\rho(w)}}.
+]
+
+Let (\vartheta(w)) be the first-critical type from EIS-R22–R23.
+
+Define the rooted cyclic autocorrelation
+
+[
+\boxed{
+\begin{aligned}
+\operatorname{RotCritCol}^{\ne}*3(0;D)
+:=
+\frac16
+\sum*{w\in\mathcal W_{n,u}}
+\ \sum_{\substack{i,j\in\mathbb Z/n\mathbb Z\setminus{0}\i\ne j}}
+&Z_D(w)Z_D(R^iw)Z_D(R^jw)
+[-1mm]
+&{}\times
+\mathbf1_{{
+\vartheta(w)=\vartheta(R^iw)=\vartheta(R^jw)
+}} .
+\end{aligned}}
+\tag{1}
+]
+
+This is computed directly from:
+
+* the rooted endpoint code;
+* the rotation action;
+* and the critical-type function.
+
+It does not require constructing or storing a zero-necklace partition.
+
+Because (\gcd(n,u)=1), every necklace is primitive and has (n) distinct roots. For a zero necklace (\mathfrak N), if
+
+[
+H_D^{\mathrm{cyc}}(\vartheta,\mathfrak N)
+]
+
+denotes the number of its roots of type (\vartheta), then direct orbit counting gives
+
+[
+\boxed{
+\operatorname{RotCritCol}^{\ne}_3(0;D)
+======================================
+
+\sum_{\mathfrak N}
+\sum_{\vartheta}
+\binom{
+H_D^{\mathrm{cyc}}(\vartheta,\mathfrak N)
+}{3}.}
+\tag{2}
+]
+
+Equation (2) is a theorem about the rooted statistic, not its definition.
+
+If the number of critical types is at most (z+1) and
+
+[
+n>2(z+1),
+]
+
+then every zero necklace has three same-type roots. Consequently,
+
+[
+\boxed{
+\operatorname{RotCritCol}^{\ne}*3(0;D)>0
+\iff
+N*{\rho,D}^{\mathrm{root}}(0)>0.}
+\tag{3}
+]
+
+This remains an exact detection reformulation rather than an estimate. Its advantage is that it is a cubic cyclic correlation amenable to rooted-code and transfer analysis without first quotienting by necklaces.
+
+It also avoids profile-dependent gauges, which preserve zero but do not preserve general nonzero fibers. 
+
+---
+
+# 2. Wrapped synchronization should be defined intrinsically
+
+Let (\mathfrak w) be a cyclic word indexed by (\mathbb Z/n\mathbb Z). For a cut (r) and a critical prefix length (k), define
+
+[
+P_r:=\mathfrak w[r,r+k),
+\qquad
+S_r:=\mathfrak w[r+k,r),
+\tag{4}
+]
+
+where both intervals are read cyclically.
+
+A synchronized root at (r) is the equation
+
+[
+\operatorname{Dec}_{\vartheta}(P_r)=S_r.
+\tag{5}
+]
+
+For two cuts (r,s), take the distinct endpoints
+
+[
+r,\quad r+k,\quad s,\quad s+k
+\qquad\text{in }\mathbb Z/n\mathbb Z,
+]
+
+place them in cyclic order, and let the intervening arcs be
+
+[
+B_0,\ldots,B_{m-1}.
+]
+
+Each of
+
+[
+P_r,\ S_r,\ P_s,\ S_s
+]
+
+is then a cyclic concatenation of consecutive (B_j)'s. The two decoder equations are the synchronization square. This definition contains all overlap, disjoint, and wrapped cases without a no-wrap assumption.
+
+## Exact sufficient condition for the old linear block forms
+
+Let
+
+[
+d_2(D):=n-\log_2D,
+\qquad
+\Theta_D=u+d_2(D).
+]
+
+For a first-critical type (\vartheta=(\sigma,k)),
+
+[
+\sigma\in
+\left{
+\lceil\Theta_D\rceil,,
+\lceil\Theta_D\rceil+1
+\right}.
+]
+
+Feasibility gives
+
+[
+k\le\frac{z+\sigma}{2}
+<
+\frac{n+d_2(D)+2}{2}.
+\tag{6}
+]
+
+Among three cuts, some adjacent cyclic pair has separation
+
+[
+d\le\frac n3.
+]
+
+Therefore
+
+[
+\boxed{
+d_2(D)\le\frac n3-2
+\quad\Longrightarrow\quad
+d+k<n.}
+\tag{7}
+]
+
+Under (7), the earlier nonwrapped block decompositions are valid for the closest pair. Since (d_2(D)=o(n)) in the intended full-determinant regime, (7) holds eventually. Nevertheless, the cyclic-arc definition should be retained as the theorem-level formulation.
+
+---
+
+# 3. Exact absolute state pinning
+
+Let a critical root be
+
+[
+w=ps,
+]
+
+with
+
+[
+|p|=k,\qquad |p|_1=A,\qquad
+|s|=N,\qquad |s|_1=U=u-A.
+]
+
+If
+
+[
+\rho(w)=xD,
+]
+
+then
+
+[
+xD=3^U\rho(p)+2^k\rho(s).
+\tag{8}
+]
+
+Hence
+
+[
+\boxed{
+x\equiv-3^{-A}\rho(p)\pmod{2^k},}
+\tag{9}
+]
+
+and
+
+[
+\boxed{
+x\equiv2^{k-n}\rho(s)\pmod{3^U}.}
+\tag{10}
+]
+
+Also,
+
+[
+x
+<
+\frac{2^z3^u}{D}
+================
+
+2^{(\lambda_3-1)u+d_2(D)}.
+\tag{11}
+]
+
+Since (A=\sigma-k) and (U=u-\sigma+k),
+
+[
+\begin{aligned}
+k+\lambda_3U
+&=(1+\lambda_3)k+\lambda_3(u-\sigma)\
+&\ge
+\lambda_3u-\frac{\lambda_3-1}{2}\sigma\
+&>
+\frac{\lambda_3+1}{2}u
+-\frac{\lambda_3-1}{2}d_2(D)
+-(\lambda_3-1).
+\end{aligned}
+\tag{12}
+]
+
+Thus the exact condition
+
+[
+\boxed{
+(3-\lambda_3)u
+
+>
+
+(\lambda_3+1)d_2(D)
++
+2(\lambda_3-1)}
+\tag{13}
+]
+
+implies
+
+[
+\boxed{
+2^k3^U
+
+>
+
+2^{(\lambda_3-1)u+d_2(D)}
+
+>
+
+x.}
+\tag{14}
+]
+
+Therefore the two congruences (9)–(10) uniquely determine the actual positive state (x), not merely its residue class.
+
+---
+
+# 4. The canonical rooted precursor to (\Xi)
+
+The natural rooted object does not initially live in the Frobenius gap poset. It lives in the full inversion rectangle.
+
+Let
+
+[
+\mathscr R_{u,z}
+:=
+{1,\ldots,z}\times{1,\ldots,u}.
+]
+
+For a word (w), label its zeros from left to right as
+
+[
+Z_1,\ldots,Z_z,
+]
+
+and its ones from right to left as
+
+[
+O_1,\ldots,O_u.
+]
+
+Define the inversion diagram
+
+[
+\mathscr I(w)
+:=
+{(a,b)\in\mathscr R_{u,z}:
+Z_a\text{ occurs before }O_b}.
+\tag{15}
+]
+
+Give a rectangle cell the weight
+
+[
+\operatorname{wt}_u(a,b)
+:=
+2^{u+a-b-1}3^{b-1}.
+\tag{16}
+]
+
+## Proposition 1 — Exact rooted numerator diagram
+
+For every length-(n), weight-(u) word,
+
+[
+\boxed{
+\rho(w)
+=======
+
+3^u-2^u
++
+\sum_{(a,b)\in\mathscr I(w)}
+2^{u+a-b-1}3^{b-1}.}
+\tag{17}
+]
+
+The proof is by adjacent interchanges. Replacing (10) by (01), where the exchanged zero is (Z_a) and the exchanged one is (O_b), changes the numerator by precisely (16).
+
+The polynomial form is more useful. With
+
+[
+\operatorname{Pas}_u[a,b](X)
+============================
+
+X^{u+a-b}(X+1)^b,
+]
+
+one has
+
+[
+\boxed{
+X(X+1)
+\left(
+\operatorname{Num}_w(X)
+-----------------------
+
+\bigl((X+1)^u-X^u\bigr)
+\right)
+=======
+
+(X-1)
+\operatorname{Pas}_u(\mathscr I(w))(X).}
+\tag{18}
+]
+
+This is an exact identity over (\mathbb Z[X]).
+
+## Pair wrap chain
+
+For two distinct zero roots (v,w), let
+
+[
+\rho(v)=x_vD,
+\qquad
+\rho(w)=x_wD.
+]
+
+Then
+
+[
+\widetilde\Xi^\square(v,w)
+:=
+\mathbf1_{\mathscr I(v)}
+------------------------
+
+\mathbf1_{\mathscr I(w)}
+\tag{19}
+]
+
+is a canonical signed rectangle configuration satisfying
+
+[
+\boxed{
+\sum_{a,b}
+\widetilde\Xi^\square(v,w)_{a,b}
+\operatorname{wt}_u(a,b)
+========================
+
+(x_v-x_w)D.}
+\tag{20}
+]
+
+If (x_v>x_w),
+
+[
+\operatorname{Pas}_u
+\bigl(
+\widetilde\Xi^\square(v,w)
+\bigr)(2)
+=========
+
+6(x_v-x_w)D.
+\tag{21}
+]
+
+## Genuine three-root circuit
+
+Order a same-type triple by state:
+
+[
+x_1<x_2<x_3.
+]
+
+Put
+
+[
+g:=\gcd(x_2-x_1,x_3-x_2),
+]
+
+and define
+
+[
+c_1:=\frac{x_3-x_2}{g},
+\qquad
+c_2:=-\frac{x_3-x_1}{g},
+\qquad
+c_3:=\frac{x_2-x_1}{g}.
+\tag{22}
+]
+
+Then
+
+[
+c_1+c_2+c_3=0,
+\qquad
+c_1x_1+c_2x_2+c_3x_3=0.
+]
+
+Hence
+
+[
+\widetilde\Xi^\square_0(\mathcal T)
+:=
+\sum_{i=1}^3c_i\mathbf1_{\mathscr I(w_i)}
+\tag{23}
+]
+
+satisfies
+
+[
+\boxed{
+\operatorname{Pas}_u
+\bigl(
+\widetilde\Xi^\square_0(\mathcal T)
+\bigr)(2)=0.}
+\tag{24}
+]
+
+This is canonical, representative-independent, and genuinely uses all three roots. It is an evaluation alias at (X=2); it is a formal Pascal alias only if its Pascal normal form actually vanishes.
+
+The important limitation is that (\mathscr R_{u,z}) includes:
+
+* positive Frobenius cells;
+* reflected negative-rank cells;
+* two semigroup boundary sheets;
+* and the zero corner.
+
+Thus (\widetilde\Xi^\square) is not yet the requested one-sheet Frobenius configuration.
+
+---
+
+# 5. Exact Pascal corridor theorem
+
+The obstruction to moving from the rooted rectangle to legal Frobenius cells can be characterized completely.
+
+Let
+
+[
+P_{u,z}
+=======
+
+{\Phi(a,b)=au-bz>0:
+1\le a\le z-1,\ 1\le b\le u-1}.
+]
+
+These are the legal Frobenius cells used by (S_+). 
+
+Put
+
+[
+q:=\left\lfloor\frac uz\right\rfloor,
+\qquad
+d_{\mathrm{Pas}}:=z+q,
+\qquad
+B:=u-q-1=n-d_{\mathrm{Pas}}-1.
+\tag{25}
+]
+
+## Theorem 2 — Legal Pascal image
+
+The integer polynomial image of all finite signed Frobenius-cell configurations is exactly
+
+[
+\boxed{
+\operatorname{Pas}*u
+\bigl(\mathbb Z[P*{u,z}]\bigr)
+==============================
+
+\left{
+X^{d_{\mathrm{Pas}}}(X+1)R(X):
+R\in\mathbb Z[X],\ \deg R\le B-1
+\right}.}
+\tag{26}
+]
+
+### Proof
+
+For every (\Phi(a,b)\in P_{u,z}),
+
+[
+au-bz>0.
+]
+
+Elementary optimization gives
+
+[
+u+a-b\ge z+\left\lfloor\frac uz\right\rfloor
+=d_{\mathrm{Pas}}.
+\tag{27}
+]
+
+Also (b\ge1) and (u+a\le n-1). Thus every legal Pascal polynomial is:
+
+* divisible by (X^{d_{\mathrm{Pas}}}(X+1));
+* and has degree at most (n-1).
+
+For (1\le b\le B), define
+
+[
+a_b:=1+\left\lfloor\frac{bz}{u}\right\rfloor.
+\tag{28}
+]
+
+Then
+
+[
+\beta_b:=\Phi(a_b,b)\in P_{u,z}.
+]
+
+The (B) polynomials
+
+[
+G_b(X):=
+X^{u+a_b-b}(X+1)^b
+\tag{29}
+]
+
+form an integer basis of the right side of (26). Indeed, after dividing by
+(X^{d_{\mathrm{Pas}}}(X+1)) and setting (T=X+1), they become
+
+[
+(T-1)^{e_b}T^{b-1},
+\qquad
+e_b:=u+a_b-b-d_{\mathrm{Pas}}\ge0.
+\tag{30}
+]
+
+Their lowest (T)-terms are
+
+[
+(-1)^{e_b}T^{b-1},
+]
+
+so the change-of-basis matrix against
+
+[
+1,T,\ldots,T^{B-1}
+]
+
+is triangular with diagonal entries (\pm1). It is therefore unimodular. ∎
+
+This theorem supplies a canonical signed Frobenius representative. For any polynomial (Q) in the corridor (26), let
+
+[
+\operatorname{CorrRect}*{u,z}(Q)
+\in\mathbb Z[P*{u,z}]
+\tag{31}
+]
+
+be its unique expansion in the basis (\beta_1,\ldots,\beta_B).
+
+This is an algebraic normal form in the image of (\operatorname{Pas}_u). It does **not** prove connectivity or confluence of the legal EIS-R7 rewrite graph.
+
+---
+
+# 6. Exact pairwise rectification criterion
+
+Let (v,w) be distinct words of length (n) and weight (u), and set
+
+[
+Q_{v,w}(X)
+:=
+\operatorname{Pas}*u
+\left(
+\mathbf1*{\mathscr I(v)}
+------------------------
+
+\mathbf1_{\mathscr I(w)}
+\right)(X).
+]
+
+Equation (18) gives
+
+[
+\boxed{
+Q_{v,w}(X)
+==========
+
+\frac{X(X+1)}{X-1}
+\left(
+\operatorname{Num}_v(X)-\operatorname{Num}_w(X)
+\right).}
+\tag{32}
+]
+
+Let
+
+[
+h:=\operatorname{lcp}(v,w),
+]
+
+and let (\operatorname{tr}_1(w)) denote the trailing run of ones.
+
+Then
+
+[
+\nu_X
+\left(
+\operatorname{Num}_v-\operatorname{Num}_w
+\right)
+=======
+
+h,
+]
+
+so
+
+[
+\nu_X(Q_{v,w})=h+1.
+\tag{33}
+]
+
+Moreover,
+
+[
+[X^n]Q_{v,w}
+============
+
+\operatorname{tr}_1(v)-\operatorname{tr}_1(w).
+\tag{34}
+]
+
+Combining (26), (33), and (34) gives:
+
+## Corollary 3 — Pair corridor criterion
+
+[
+\boxed{
+Q_{v,w}\in
+\operatorname{Pas}*u(\mathbb Z[P*{u,z}])
+\iff
+\begin{cases}
+\operatorname{lcp}(v,w)\ge
+z+\lfloor u/z\rfloor-1,[1mm]
+\operatorname{tr}_1(v)=\operatorname{tr}_1(w).
+\end{cases}}
+\tag{35}
+]
+
+Thus an exact pairwise rooted-to-Frobenius rectification exists only after:
+
+* a common prefix of linear length, approximately (z);
+* and exact agreement of the terminal one-run.
+
+When (35) holds, define
+
+[
+\boxed{
+\Xi^{\mathrm{pair}}(v,w)
+:=
+\operatorname{CorrRect}*{u,z}
+\left(
+4Q*{v,w}
+\right).}
+\tag{36}
+]
+
+If (v,w) are zero roots, then
+
+[
+\boxed{
+S_+
+\left(
+\Xi^{\mathrm{pair}}(v,w)
+\right)
+=======
+
+\bigl(x_v-x_w\bigr)D.}
+\tag{37}
+]
+
+Equation (35) is an exact early falsifier for every construction that secretly selects one pair from the triple. Same critical type alone does not supply these two conditions.
+
+---
+
+# 7. Conditional three-root map and exact trichotomy
+
+For a same-type triple
+
+[
+\mathcal T=(w_1,w_2,w_3),
+]
+
+define the corridor-jet column
+
+[
+\mathbf j_{\mathrm{Pas}}(w_i)
+:=
+\begin{pmatrix}
+1\
+[X^0]\operatorname{Num}*{w_i}\
+\vdots\
+[X^{d*{\mathrm{Pas}}-2}]\operatorname{Num}_{w_i}\
+\operatorname{tr}*1(w_i)
+\end{pmatrix}
+\in\mathbb Z^{d*{\mathrm{Pas}}+1}.
+\tag{38}
+]
+
+Let
+
+[
+\mathsf J_{\mathrm{Pas}}(\mathcal T)
+:=
+\begin{pmatrix}
+\mathbf j_{\mathrm{Pas}}(w_1)&
+\mathbf j_{\mathrm{Pas}}(w_2)&
+\mathbf j_{\mathrm{Pas}}(w_3)
+\end{pmatrix},
+]
+
+and define
+
+[
+K_{\mathrm{Pas}}(\mathcal T)
+:=
+\ker_{\mathbb Z}
+\mathsf J_{\mathrm{Pas}}(\mathcal T).
+\tag{39}
+]
+
+For (c=(c_1,c_2,c_3)\in K_{\mathrm{Pas}}(\mathcal T)), put
+
+[
+\xi_c^\square
+:=
+\sum_{i=1}^3
+c_i\mathbf1_{\mathscr I(w_i)}.
+\tag{40}
+]
+
+The first row in (38) ensures
+
+[
+\sum_i c_i=0.
+]
+
+The low-jet rows and terminal-run row ensure
+
+[
+\operatorname{Pas}*u(\xi_c^\square)
+\in
+X^{d*{\mathrm{Pas}}}(X+1)
+\mathbb Z[X]*{\le n-d*{\mathrm{Pas}}-2}.
+]
+
+Therefore the following map is defined:
+
+[
+\boxed{
+\Xi_c(\mathcal T)
+:=
+\operatorname{CorrRect}_{u,z}
+\left(
+4\operatorname{Pas}_u(\xi_c^\square)
+\right).}
+\tag{41}
+]
+
+Let
+
+[
+m_c:=c_1x_1+c_2x_2+c_3x_3.
+]
+
+Then
+
+[
+\boxed{
+S_+\bigl(\Xi_c(\mathcal T)\bigr)=m_cD.}
+\tag{42}
+]
+
+This gives a precise disjoint trichotomy:
+
+[
+\boxed{
+\begin{array}{ll}
+K_{\mathrm{Pas}}(\mathcal T)=0:
+&
+\text{no Pas-preserving rooted-to-Frobenius rectification exists};
+[1mm]
+K_{\mathrm{Pas}}(\mathcal T)\ne0,\quad
+x|*{K*{\mathrm{Pas}}}=0:
+&
+\text{only zero-mass evaluation aliases are produced};
+[1mm]
+x|*{K*{\mathrm{Pas}}}\ne0:
+&
+\text{a nonzero full-}D\text{ signed Frobenius configuration exists}.
+\end{array}}
+\tag{43}
+]
+
+These alternatives are defined, disjoint, and exhaustive.
+
+In the third case, order roots by state and choose canonically the primitive
+(c\in K_{\mathrm{Pas}}) minimizing
+
+[
+\left(
+m_c>0,,
+m_c,,
+|c|*1,,
+|c|*\infty,,
+c_1,c_2,c_3
+\right)
+]
+
+lexicographically. Equation (41) then defines a representative-independent and pair-independent map on that subdomain.
+
+## Relation to Pascal normal form
+
+By construction,
+
+[
+\boxed{
+\operatorname{NF}^{\mathrm{Pas}}_u
+\bigl(\Xi_c(\mathcal T)\bigr)
+=============================
+
+\operatorname{NF}^{\mathrm{Pas}}_u
+\bigl(4\xi_c^\square\bigr).}
+\tag{44}
+]
+
+If (m_c\ne0), this normal form is nonzero because its evaluation at (2) is
+
+[
+24m_cD\ne0.
+]
+
+If (m_c=0), vanishing of the normal form is exactly the formal-alias case; nonvanishing gives a genuine evaluation alias at (X=2).
+
+No “Pascal rank” is needed or asserted.
+
+---
+
+# 8. Exact anchored-polynomial and containment relation
+
+For a signed Frobenius configuration (\eta), define its gap polynomial
+
+[
+G_\eta(Y)
+:=
+\sum_{g\in P_{u,z}}\eta_gY^g.
+\tag{45}
+]
+
+If (I,J\in J(P_{u,z})) are legal ideals and
+
+[
+\eta=\mathbf1_J-\mathbf1_I,
+]
+
+then the anchored polynomials satisfy
+
+[
+\boxed{
+A_J(Y)-A_I(Y)
+=============
+
+Y^nG_\eta(Y).}
+\tag{46}
+]
+
+Also,
+
+[
+E_D(J)-E_D(I)
+=============
+
+\kappa_D S_+(\eta).
+]
+
+Therefore, if (I) is a zero ideal and
+
+[
+S_+(\eta)=mD,
+]
+
+then (J) is also a zero ideal.
+
+For a proper upper filter (F\subset I),
+
+[
+J=I\setminus F,
+\qquad
+\eta=-\mathbf1_F,
+]
+
+and
+
+[
+\boxed{
+A_{I\setminus F}(Y)-A_I(Y)
+==========================
+
+-Y^n\sum_{g\in F}Y^g.}
+\tag{47}
+]
+
+Thus a conditional (\Xi_c) yields neutral containment precisely when either
+(\Xi_c) or (-\Xi_c):
+
+1. has coefficients in ({0,1});
+2. is supported inside the canonical ideal;
+3. is an upper filter there;
+4. and is nonempty and proper.
+
+That is the exact legal-realization gate. It is not proved by the corridor theorem.
+
+The anchored polynomial is already the established target-specific one-sign-change object, while only row-scale moving support remains open.  The corridor configuration is automatically row-scale: its canonical basis has
+
+[
+B=u-\left\lfloor\frac uz\right\rfloor-1
+]
+
+available cells.
+
+---
+
+# 9. Why a total triple map cannot yet be claimed
+
+There are two independent obstructions.
+
+## 9.1 Canonical-rooting collapse
+
+All rotations of one primitive zero necklace canonicalize to one legal ideal. Therefore any rootwise map of the form
+
+[
+w\longmapsto F\bigl(I_{\operatorname{can}(w)}\bigr)
+]
+
+takes the same value on all three roots.
+
+Consequently:
+
+* every pair difference is zero;
+* every signed combination with coefficient sum zero is zero;
+* and no nonzero pair wrap can be preserved.
+
+Thus a viable (\Xi) cannot canonicalize the three roots separately. It must first form a **joint marked-root circuit** and only then rectify it into Frobenius cells.
+
+## 9.2 Linear-size corridor cancellation
+
+A legal Frobenius configuration has a Pascal polynomial with a zero corridor of length
+
+[
+d_{\mathrm{Pas}}
+================
+
+z+\left\lfloor\frac uz\right\rfloor.
+]
+
+A generic rooted pair or triple does not possess this corridor. The target equation only gives vanishing at the single point (X=2); it does not imply the approximately (z) independent low-coefficient cancellations required by (26).
+
+The always-available state syzygy (22) cancels evaluation at (2), but need not lie in the corridor kernel (39). This is the precise distinction between:
+
+[
+\text{target equality at one point}
+]
+
+and
+
+[
+\text{legal Frobenius representability across a linear coefficient corridor}.
+]
+
+Therefore the requested total map
+
+[
+\Xi:
+{\text{all same-type synchronized rooted triples}}
+\to
+\mathbb Z[P_{u,z}]
+]
+
+remains open. Equations (38)–(43) define exactly when it exists and what it must preserve.
+
+---
+
+# 10. A genuine linear-scale transition from all rotations
+
+The corridor analysis gives a stronger scale result than the triple formulation.
+
+Let (w_j=R^jw), (0\le j<n), be all rooted rotations of a hypothetical zero necklace. Form the matrix
+
+[
+\mathsf J_{\mathrm{Pas}}(w)
+:=
+\begin{pmatrix}
+\mathbf j_{\mathrm{Pas}}(w_0)&
+\cdots&
+\mathbf j_{\mathrm{Pas}}(w_{n-1})
+\end{pmatrix}.
+\tag{48}
+]
+
+It has (d_{\mathrm{Pas}}+1) rows and (n) columns. Hence
+
+[
+\boxed{
+\operatorname{rank}*{\mathbb Z}
+\ker\mathsf J*{\mathrm{Pas}}(w)
+\ge
+n-d_{\mathrm{Pas}}-1
+====================
+
+u-\left\lfloor\frac uz\right\rfloor-1.}
+\tag{49}
+]
+
+Thus the full rotation family always has a linear-dimensional lattice of Pas-corridor relations.
+
+Let
+
+[
+\mathbf x:=(x_0,\ldots,x_{n-1}).
+]
+
+Exactly one of the following holds.
+
+### Branch A — Nonzero wrap relation
+
+There exists
+
+[
+c\in\ker_{\mathbb Z}\mathsf J_{\mathrm{Pas}}(w)
+]
+
+with
+
+[
+\mathbf x\cdot c\ne0.
+]
+
+Then (41) produces a nonzero signed Frobenius configuration satisfying
+
+[
+\boxed{
+S_+(\Xi_c)
+==========
+
+(\mathbf x\cdot c)D.}
+\tag{50}
+]
+
+### Branch B — Local-jet state representation
+
+Every corridor relation annihilates the state vector. Equivalently,
+
+[
+\mathbf x
+\in
+\operatorname{rowspan}*{\mathbb Q}
+\mathsf J*{\mathrm{Pas}}(w).
+]
+
+Hence there are rational constants
+
+[
+\lambda_{-1},
+\lambda_0,\ldots,\lambda_{d_{\mathrm{Pas}}-2},
+\lambda_{\mathrm{tr}}
+]
+
+such that for every rotation (j),
+
+[
+\boxed{
+x_j
+===
+
+\lambda_{-1}
++
+\sum_{r=0}^{d_{\mathrm{Pas}}-2}
+\lambda_r
+[X^r]\operatorname{Num}*{w_j}(X)
++
+\lambda*{\mathrm{tr}}
+\operatorname{tr}_1(w_j).}
+\tag{51}
+]
+
+Equation (51) is an extremely rigid exceptional alternative: the full state profile around the cycle is a fixed rational linear functional of a depth-(d_{\mathrm{Pas}}) rooted numerator jet and one terminal-run observable.
+
+This is the first exact realization of the proposed scale-only closure principle:
+
+[
+\boxed{
+\text{fixed }q\text{ supplies no forced legal corridor, but }
+q>d_{\mathrm{Pas}}+1=\Theta(n)
+\text{ does}.}
+\tag{52}
+]
+
+The first dimensionally guaranteed replica order is
+
+[
+\boxed{
+q_{\mathrm{Pas}}
+================
+
+z+\left\lfloor\frac uz\right\rfloor+2.}
+\tag{53}
+]
+
+For near-critical rows, this is approximately (z), hence linear in (n).
+
+A fixed order such as (21) may remain relevant as an entropy or collision amplifier, but it cannot by dimension alone force the rooted-to-Frobenius corridor required for (\Xi). The structural inverse theory is therefore fundamentally **linear-replica**, with (q=3) serving as an adversarial microscope rather than the guaranteed closure order.
+
+---
+
+# 11. Revised program
+
+## A. Promote the rooted autocorrelation
+
+Use (\operatorname{RotCritCol}^{\ne}_3(0;D)), not a necklace-defined statistic. It is the exact same-necklace triple detector computable in rooted coordinates.
+
+## B. Use (q=3) as the first falsification gate
+
+For every supplied synchronized triple, compute
+
+[
+K_{\mathrm{Pas}}(\mathcal T).
+]
+
+The exact outcomes are:
+
+[
+K=0,\qquad
+K\ne0\text{ but }x|_K=0,\qquad
+x|_K\ne0.
+]
+
+A scalable family with (K=0) refutes every universal triple-(\Xi) theorem. A scalable alias-only family refutes every claim that three replicas force a nonzero wrap.
+
+## C. Make the all-rotation dichotomy the main theoretical target
+
+Attack Branch B, equation (51).
+
+The next theorem should be:
+
+[
+\boxed{
+\text{No primitive positive zero cycle has its full state vector in the
+row span of its Pascal-corridor jet matrix.}}
+\tag{54}
+]
+
+A proof of (54) produces a nonzero full-(D) signed Frobenius configuration automatically.
+
+This is a sharply defined dynamical problem: compare the nonlinear state recurrence
+
+[
+2x_{j+1}=3^{w_j}x_j+w_j
+]
+
+with the shift-covariant local-jet representation (51).
+
+## D. Separate Frobenius rectification from legal realization
+
+Once (\Xi_c) exists, test successively:
+
+[
+\begin{aligned}
+&\Xi_c\in{-1,0,1}^{P_{u,z}},\
+&\Xi_c=\mathbf1_J-\mathbf1_I
+\quad\text{for legal ideals }I,J,\
+&J\subsetneq I,\
+&I\setminus J\text{ is an upper filter}.
+\end{aligned}
+\tag{55}
+]
+
+These are exact, increasingly strong gates. They must not be compressed into the undefined word “rectification.”
+
+## E. Apply anchored compression to the canonical boundary-spine form
+
+The corridor representative is supported on the canonical cells
+
+[
+\beta_b
+=======
+
+\Phi\left(
+1+\left\lfloor\frac{bz}{u}\right\rfloor,,
+b
+\right),
+\qquad
+1\le b\le
+u-\left\lfloor\frac uz\right\rfloor-1.
+\tag{56}
+]
+
+Thus the resulting anchored perturbation is
+
+[
+Y^n
+\sum_b\gamma_bY^{\beta_b},
+\tag{57}
+]
+
+a highly structured row-scale moving core rather than an arbitrary legal polynomial. This is the proper interface with anchored-polynomial compression and the macroscopic-neutrality theorem. Non-alias full-(D) configurations must already have row-scale capacity, so no contradiction with the established lower bound arises. 
+
+---
+
+# Resulting status
+
+The corrected theory now supports the following exact statement:
+
+[
+\boxed{
+\begin{aligned}
+\text{same-type rooted triple}
+&\Longrightarrow
+\text{a canonical rectangle circuit};\
+\text{Pascal-corridor kernel relation}
+&\Longrightarrow
+\text{a canonical signed Frobenius configuration};\
+\text{nonzero state pairing}
+&\Longrightarrow
+S_+(\Xi)=mD;\
+\text{ideal-difference realization}
+&\Longrightarrow
+\text{a second canonical zero};\
+\text{one-sided upper-filter realization}
+&\Longrightarrow
+\text{forbidden neutral containment}.
+\end{aligned}}
+\tag{58}
+]
+
+Only the first implication is unconditional for (q=3).
+
+At linear replica order, the second implication is dimensionally forced, leaving the exact fork:
+
+[
+\boxed{
+\text{nonzero full-}D\text{ Frobenius wrap}
+\quad\text{or}\quad
+\text{global state profile lies in a linear-depth local-jet space}.}
+\tag{59}
+]
+
+That fork is now the strongest and most faithful formulation of the weakest link.
