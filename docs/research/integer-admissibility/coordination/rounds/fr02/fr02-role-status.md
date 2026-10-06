@@ -29,7 +29,7 @@ Unclaimed reservations are not active researchers. No old identity is inherited.
 | Reserved ID | Common starting task | Claim token | First contribution |
 |---|---|---|---|
 | MAPLE02 | Compulsory low-event population versus same-root closure, r1 | MAPLE02-20261006T0246-U2XJHH801A | [2026-10-06-fr02-MAPLE02-01-work.md](2026-10-06-fr02-MAPLE02-01-work.md) |
-| SPRUCE02 | Compulsory low-event population versus same-root closure, r1 | unclaimed | — |
+| SPRUCE02 | Compulsory low-event population versus same-root closure, r1 | SPRUCE02-20261006T0321-Q8M4F7 | [2026-10-06-fr02-SPRUCE02-01-work.md](2026-10-06-fr02-SPRUCE02-01-work.md) |
 | OAK02 | Compulsory low-event population versus same-root closure, r1 | OAK02-20261006T0250-Q6N4 | [2026-10-06-fr02-OAK02-01-work.md](2026-10-06-fr02-OAK02-01-work.md) |
 | BIRCH02 | Compulsory low-event population versus same-root closure, r1 | BIRCH02-20261006T0243-R7KV | [2026-10-06-fr02-BIRCH02-01-work.md](2026-10-06-fr02-BIRCH02-01-work.md) |
 | ELM02 | Compulsory low-event population versus same-root closure, r1 | ELM02-20261006T0243-V7LM | [2026-10-06-fr02-ELM02-01-work.md](2026-10-06-fr02-ELM02-01-work.md) |
