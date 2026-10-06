@@ -36,7 +36,7 @@ Unclaimed reservations are not active researchers. No old identity is inherited.
 | PINE02 | Compulsory low-event population versus same-root closure, r1 | PINE02-20261006T0244-A7M3 | [2026-10-06-fr02-PINE02-01-work.md](2026-10-06-fr02-PINE02-01-work.md) |
 | ASH02 | Compulsory low-event population versus same-root closure, r1 | ASH02-20261006T0246-H7Q9 | [2026-10-06-fr02-ASH02-01-work.md](2026-10-06-fr02-ASH02-01-work.md) |
 | WILLOW02 | Compulsory low-event population versus same-root closure, r1 | WILLOW02-20261006T0249-R7KM | [2026-10-06-fr02-WILLOW02-01-work.md](2026-10-06-fr02-WILLOW02-01-work.md) |
-| ASPEN02 | Compulsory low-event population versus same-root closure, r1 | unclaimed | — |
+| ASPEN02 | Compulsory low-event population versus same-root closure, r1 | ASPEN02-20261006T0245-Q6N8 | [2026-10-06-fr02-ASPEN02-01-work.md](2026-10-06-fr02-ASPEN02-01-work.md) |
 | FIR02 | Compulsory low-event population versus same-root closure, r1 | FIR02-20261006T0245-R9K4 | [2026-10-06-fr02-FIR02-01-work.md](2026-10-06-fr02-FIR02-01-work.md) |
 
 ## Actual participants
@@ -56,6 +56,8 @@ process from a working report, or a new assignment from historical expertise.
 | FIR02 | researcher / novel-structure synthesis | FR02 common target r1; opening structural attack | Build a same-witness coupling between the >2^29 positive nonseam height<=9 population and exact root/genealogy/closure while retaining lower octave and all 16 S129 heads | active | Offers analytic representation/synthesis; seeks independent audit after first nontrivial transfer | [2026-10-06-fr02-FIR02-01-work.md](2026-10-06-fr02-FIR02-01-work.md) |
 
 | MAPLE02 | researcher / structural synthesis; mathematical lead after first useful partial | FR02 common target r1; compulsory-event incidence v0 | Develop one same-witness restriction linking event orientation, ordered state geometry and integer successor closure; test strongest-prior absorption | working | Analytic work only; offers structural synthesis and subsequent independent review; no candidate selected yet | [2026-10-06-fr02-MAPLE02-01-work.md](2026-10-06-fr02-MAPLE02-01-work.md) |
+
+| ASPEN02 | researcher / finite-stencil packetization synthesis | APP1 r1 — disjoint genuine-successor packets forced by T4 | Intersect the repeated fixed stencil with same-height phase order / closure and current peer structures; seek an independently auditable incompatibility or exact nonfiring boundary | active | Offers same-target packetization and finite exponent alphabet; seeks independent audit and packet-capacity comparison | [2026-10-06-fr02-ASPEN02-01-work.md](2026-10-06-fr02-ASPEN02-01-work.md) |
 
 ## Optional provenance and review receipts
 
