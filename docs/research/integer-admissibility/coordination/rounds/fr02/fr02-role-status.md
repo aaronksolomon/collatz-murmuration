@@ -28,7 +28,7 @@ Unclaimed reservations are not active researchers. No old identity is inherited.
 
 | Reserved ID | Common starting task | Claim token | First contribution |
 |---|---|---|---|
-| MAPLE02 | Compulsory low-event population versus same-root closure, r1 | unclaimed | — |
+| MAPLE02 | Compulsory low-event population versus same-root closure, r1 | MAPLE02-20261006T0246-U2XJHH801A | [2026-10-06-fr02-MAPLE02-01-work.md](2026-10-06-fr02-MAPLE02-01-work.md) |
 | SPRUCE02 | Compulsory low-event population versus same-root closure, r1 | unclaimed | — |
 | OAK02 | Compulsory low-event population versus same-root closure, r1 | unclaimed | — |
 | BIRCH02 | Compulsory low-event population versus same-root closure, r1 | unclaimed | — |
@@ -52,6 +52,8 @@ process from a working report, or a new assignment from historical expertise.
 | LOP8 | preparation / post-wave integration | r1 actual setup | Maintainer launches assigned fresh chats; afterward integrate returned research | awaiting-resume | Operations and semantic GO; no researcher dispatch or central computation | [2026-10-05-fr02-LOP8-01-work.md](2026-10-05-fr02-LOP8-01-work.md) |
 | PINE02 | researcher / novel-structure synthesis | FR02 common target r1; opening structural attack | Extract a same-witness structural restriction coupling the compulsory positive nonseam low-height population to one integer root/genealogy/closure without packet assumptions | active | Offers analytic structural synthesis; seeks later independent audit of any claimed transfer | [2026-10-06-fr02-PINE02-01-work.md](2026-10-06-fr02-PINE02-01-work.md) |
 | FIR02 | researcher / novel-structure synthesis | FR02 common target r1; opening structural attack | Build a same-witness coupling between the >2^29 positive nonseam height<=9 population and exact root/genealogy/closure while retaining lower octave and all 16 S129 heads | active | Offers analytic representation/synthesis; seeks independent audit after first nontrivial transfer | [2026-10-06-fr02-FIR02-01-work.md](2026-10-06-fr02-FIR02-01-work.md) |
+
+| MAPLE02 | researcher / structural synthesis; mathematical lead after first useful partial | FR02 common target r1; compulsory-event incidence v0 | Develop one same-witness restriction linking event orientation, ordered state geometry and integer successor closure; test strongest-prior absorption | working | Analytic work only; offers structural synthesis and subsequent independent review; no candidate selected yet | [2026-10-06-fr02-MAPLE02-01-work.md](2026-10-06-fr02-MAPLE02-01-work.md) |
 
 ## Optional provenance and review receipts
 
