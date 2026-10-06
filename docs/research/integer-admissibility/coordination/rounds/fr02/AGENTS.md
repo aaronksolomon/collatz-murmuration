@@ -47,6 +47,10 @@ commit only owned or explicitly authorized paths/fields, fetch/reconcile, publis
 non-force against current head, and verify the remote result. On a race, reapply
 only your changes to the new head. Published claim entries and evidence are
 append-only; preserve source versions and artifacts, and append corrections.
+Stage only explicit owned contribution/artifact paths and, when required, this
+round's board; never use repository-wide staging or commit-all. Inspect the staged
+name/status list before committing. Any unexpected path or deletion is a hard stop,
+including paths absent from a sparse, partial or interrupted checkout.
 Check literal-safe UTF-8, control characters, TeX escapes, fences and local links
 before publication; do not rewrite an entire contribution for a status change.
 
