@@ -7,8 +7,8 @@ theorem layer. Together with [the contract](AGENTS.md),
 local startup context. Before substantive work, every agent must read the
 [IA structural heuristics](../../../reference/ia-structural-heuristics.md);
 this is the only required external intake. The theorem and review links below
-are optional references for a specific proof dependency or audit; they are not
-onboarding assignments.
+are important references for relevant proof directions, dependencies and audits.
+They are not universal startup reading; consult them as the approach requires.
 Canonical entries are reviewed at their displayed hypotheses, while
 coordination-local entries retain their separate status. Novel structures,
 representations and syntheses remain the objective.

@@ -7,8 +7,9 @@ navigation selection for fresh connected agents. Together with
 substantive work, every agent must read the
 [IA structural heuristics](../../../reference/ia-structural-heuristics.md); this
 is the only required external intake. The theorem, review and FR01
-links below are optional references for a specific proof dependency or audit;
-they are not onboarding assignments. The full genuine target remains distinct
+links below are important references for relevant proof directions, dependencies
+and audits. They are not universal startup reading; consult them as the approach
+requires. The full genuine target remains distinct
 from older partial relaxations, and these checked interfaces do not form a new
 results namespace.
 
