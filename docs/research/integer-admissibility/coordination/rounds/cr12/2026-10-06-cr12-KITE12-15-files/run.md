@@ -26,3 +26,27 @@
      analytic divisor condition, not as evidence for a generic theorem.
 
 Status before execution: preregistered; no computation yet.
+
+
+## Execution outcome
+
+Environment: current Python environment, exact integer arithmetic.
+
+Executed the preregistered deterministic trial-divisor test on
+`N=42150895613` through
+``isqrt(N)=205306``.
+
+Result:
+
+- no integer divisor exists in `2 <= d <= 205306`;
+- therefore `42150895613` is prime;
+- exact multiplication/factorization check returns the original integer;
+- positive divisors at most 400: `[1]`.
+
+A separate exact factorization call returned
+`{42150895613: 1}`, consistent with the exhaustive trial-divisor certificate.
+
+No other rows or integers were searched.
+
+Status after execution: completed; finite evidence may be used only for the
+declared second-J=2-row specialization.
