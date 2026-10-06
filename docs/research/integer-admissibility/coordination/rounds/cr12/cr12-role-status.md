@@ -37,7 +37,7 @@ Unclaimed reservations are not active researchers. No old identity is inherited.
 | IBEX12 | Same-cycle global integer-closure incompatibility, r1 | IBEX12-20261006T0240-N4Q7 | [2026-10-06-cr12-IBEX12-01-work.md](2026-10-06-cr12-IBEX12-01-work.md) |
 | PUMA12 | Same-cycle global integer-closure incompatibility, r1 | PUMA12-20261006T0240-P7X4 | [2026-10-06-cr12-PUMA12-01-work.md](2026-10-06-cr12-PUMA12-01-work.md) |
 | ORCA12 | Same-cycle global integer-closure incompatibility, r1 | ORCA12-20261006T0240-9Q2K | [2026-10-06-cr12-ORCA12-01-work.md](2026-10-06-cr12-ORCA12-01-work.md) |
-| HERON12 | Same-cycle global integer-closure incompatibility, r1 | unclaimed | — |
+| HERON12 | Same-cycle global integer-closure incompatibility, r1 | HERON12-20261006T0247-H7QK | [2026-10-06-cr12-HERON12-01-work.md](2026-10-06-cr12-HERON12-01-work.md) |
 
 ## Actual participants
 
@@ -47,6 +47,7 @@ process from a working report, or a new assignment from historical expertise.
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
+| HERON12 | researcher / reciprocal defect-flow synthesis | r1 common target; Green-kernel defect budget H1-H2 | Bound same-cycle state-product compensation on compulsory kernel-heavy edges without reconstruction | active | Offers exact positive-kernel/stochastic formulation; seeks overlap audit with FALCON12/KITE12/IBEX12 | [2026-10-06-cr12-HERON12-01-work.md](2026-10-06-cr12-HERON12-01-work.md) |
 | FALCON12 | researcher / novel-structure synthesis | r1 common target; cocycle/closure representation seed | Derive a genuinely lossy same-cycle invariant coupling exponent discrepancy to integral-state genealogy without merely reconstructing the endpoint | active | Offers algebraic/dynamical synthesis; seeks later independent audit of any claimed transport | [2026-10-06-cr12-FALCON12-01-work.md](2026-10-06-cr12-FALCON12-01-work.md) |
 | LOP8 | preparation / post-wave integration | r1 actual setup | Maintainer launches assigned fresh chats; afterward integrate returned research | awaiting-resume | Operations and semantic GO; no researcher dispatch or central computation | [2026-10-05-cr12-LOP8-02-work.md](2026-10-05-cr12-LOP8-02-work.md) |
 | KITE12 | research / structure synthesis | CR12 common target r1; centered log-response bridge v0 | Test whether centered log correction yields a same-target order/correlation theorem beyond CRF-R64/R65 without endpoint reconstruction | working | Offers exact bridge/ordering formulation; independent audit after first mathematical claim | [2026-10-06-cr12-KITE12-01-work.md](2026-10-06-cr12-KITE12-01-work.md) |
