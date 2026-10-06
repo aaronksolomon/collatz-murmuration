@@ -1269,3 +1269,13 @@ is compulsory actual arc/cofactor demand, possibly composite, on one witness.
 No search, paid call or external estimate was used.
 
 [Standalone review and pruning receipt](../../../coordination/rounds/cr10/2026-10-03-cr10-LOP8-10-work.md).
+
+
+## Entry 12 — CR11 reviewed core extraction (2026-10-05)
+
+Integrated [RBN-R15](../results/RBN-content-results.md) from PACG1's named reviewed subsets,
+with the exact source/review and pruning map in
+[LOP8/07](../../../coordination/rounds/cr11/2026-10-05-cr11-LOP8-07-int.md).
+Exact complementary content is transferred to endpoint gcds with its full determinant absorber. The explicit bound removes absorption for prime determinants in the stated size domain, but supplies no content occurrence or new closure budget.
+Source history and evidence are preserved. No mathematical search or prior
+fixture panel was rerun; no direction change or round closure is implied.

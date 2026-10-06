@@ -1660,3 +1660,13 @@ Substitution in R37--R38 leaves the adjacent-swap monomial,
 $j_p=(\operatorname{pos}(p)-q)\bmod n$, and the discrepancy
 $np-u\operatorname{pos}(p)=\delta$ verbatim-equivalent to their prior forms.
 Earlier ledger entries retain positional $d_p$ as a historical alias.
+
+
+## Entry 30 — CR11 reviewed core extraction (2026-10-05)
+
+Integrated [CRF-R55–R63](../results/CRF-integrality-results.md) from PACG1's named reviewed subsets,
+with the exact source/review and pruning map in
+[LOP8/07](../../../coordination/rounds/cr11/2026-10-05-cr11-LOP8-07-int.md).
+The same-root interval kernel, selected block carries, sparse transition identity, canonical seam, LCM denominator split and genuine terminal-run remainders are consolidated. Exact decoder parity and private-prime scope guards are retained. SA/MIN/INV and HERON binary run-count bootstraps remain held; no generic cycle exclusion is inferred.
+Source history and evidence are preserved. No mathematical search or prior
+fixture panel was rerun; no direction change or round closure is implied.

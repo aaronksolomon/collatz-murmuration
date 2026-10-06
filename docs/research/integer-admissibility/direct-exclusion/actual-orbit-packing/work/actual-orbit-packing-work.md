@@ -950,3 +950,13 @@ asserted. The repaired P4 depth-22 nonfiring construction and remaining ancestry
 R28 and exact-product limits stay in the retained method-boundary records.
 
 [CR09 pruning, reused reviews, corrections and supporting algebra](../../../coordination/rounds/cr09/2026-10-01-cr09-LOP8-17-int.md#pruning-disposition).
+
+
+## Entry 29 — CR11 reviewed core extraction (2026-10-05)
+
+Integrated [AOP-R47–R52](../results/AOP-integrality-results.md) from PACG1's named reviewed subsets,
+with the exact source/review and pruning map in
+[LOP8/07](../../../coordination/rounds/cr11/2026-10-05-cr11-LOP8-07-int.md).
+Exact fixed-sum class floors and one simultaneous moment system are consolidated with reversal identities, the chiral paired-integer carrier, equal-partition limitation and reviewed pairwise-coprime sieve. Full-word ordinary moments remain reconstructive; the union requires full reversal integrality and chirality.
+Source history and evidence are preserved. No mathematical search or prior
+fixture panel was rerun; no direction change or round closure is implied.

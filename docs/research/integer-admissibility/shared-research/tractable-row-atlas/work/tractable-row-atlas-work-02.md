@@ -2129,3 +2129,13 @@ another independent resource. High placement and weighted arithmetic remain open
 no exclusion or filter attainment follows. No numerical panel was rerun.
 
 [CR10 selection, review reuse and pruning](../../../coordination/rounds/cr10/2026-10-03-cr10-LOP8-13-int.md).
+
+
+## Entry 38 — CR11 reviewed core extraction (2026-10-05)
+
+Integrated [TRA-S140](../results/TRA-complement-capacity-results.md) from PACG1's named reviewed subsets,
+with the exact source/review and pruning map in
+[LOP8/07](../../../coordination/rounds/cr11/2026-10-05-cr11-LOP8-07-int.md).
+The independently reviewed exact complement span and twice-determinant spacing give an all-row actual-cycle multiplicity bound and sufficient uniform singleton horizon. Earlier type-specific uniqueness and arithmetic content forcing remain separate.
+Source history and evidence are preserved. No mathematical search or prior
+fixture panel was rerun; no direction change or round closure is implied.
