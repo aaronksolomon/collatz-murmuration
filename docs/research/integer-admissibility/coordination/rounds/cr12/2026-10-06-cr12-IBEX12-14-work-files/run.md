@@ -69,3 +69,21 @@ For the three nonfiring rows, the exact (C-1) numerators were respectively
 ]
 
 Disposition: only the (k=2) row is excluded by this sufficient direct-envelope certificate. The (k=1) row is a genuine near miss and is retained; no extrapolation from its decimal proximity is made.
+
+## Follow-up preregistration — mechanical fractional-part gain
+
+This is a derived check on the already computed (k=1) row only; no new rows or search.
+
+- Analytic target: use the exact mechanical-root identity
+  [
+  \rho_0=3^{u-1}\sum_{j=0}^{u-1}r^j2^{-\{jn/u\}},
+  \qquad r=2^{n/u}/3,
+  ]
+  and prove its weighted loss factor is (<73/75) relative to CB-R3 on the (J=2,k=1) row.
+- The only exact-arithmetic predicate to check is whether the already defined CB certificate quantity
+  [
+  C_1=3\cdot2^{71}L_2\left(\frac nu-\Lambda_+\right)
+  ]
+  satisfies (C_1>73/75).
+- Arithmetic/environment: the same Python 3 `Fraction` construction and the same 40-term enclosures already used above; one rational comparison, no float decision.
+- If true, the analytic factor (<73/75) implies (M(n,u)<2^{71}) for the (k=1) row. If false, no exclusion is claimed.
