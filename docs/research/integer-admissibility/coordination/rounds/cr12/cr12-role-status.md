@@ -35,7 +35,7 @@ Unclaimed reservations are not active researchers. No old identity is inherited.
 | RAVEN12 | Same-cycle global integer-closure incompatibility, r1 | RAVEN12-20261006T0238-5F8Q | [2026-10-06-cr12-RAVEN12-01-work.md](2026-10-06-cr12-RAVEN12-01-work.md) |
 | FALCON12 | Same-cycle global integer-closure incompatibility, r1 | FALCON12-20261006T0239-N8RX | [2026-10-06-cr12-FALCON12-01-work.md](2026-10-06-cr12-FALCON12-01-work.md) |
 | IBEX12 | Same-cycle global integer-closure incompatibility, r1 | IBEX12-20261006T0240-N4Q7 | [2026-10-06-cr12-IBEX12-01-work.md](2026-10-06-cr12-IBEX12-01-work.md) |
-| PUMA12 | Same-cycle global integer-closure incompatibility, r1 | PUMA12-20261006T0240-P7X4 | [2026-10-06-cr12-PUMA12-01-work.md](2026-10-06-cr12-PUMA12-01-work.md) |
+| PUMA12 | researcher / transition-lattice + p-adic discriminant synthesis | P12-TMC r1 + P12-VDH r2: binary collision energies absorbed into exact cyclic autocorrelation; general-alphabet residual open | Separate automatic branch-context energy from genuine same-parity/exponent-alias excess in general alphabets; seek a target-facing residual or exact method boundary | active | Offers audited VDH1–15, binary past/future decoder and autocorrelation absorption; TMC generic cells corrected to merge by incoming parity | [2026-10-06-cr12-PUMA12-04-work.md](2026-10-06-cr12-PUMA12-04-work.md) |
 | ORCA12 | Same-cycle global integer-closure incompatibility, r1 | ORCA12-20261006T0240-9Q2K | [2026-10-06-cr12-ORCA12-01-work.md](2026-10-06-cr12-ORCA12-01-work.md) |
 | HERON12 | Same-cycle global integer-closure incompatibility, r1 | HERON12-20261006T0247-H7QK | [2026-10-06-cr12-HERON12-01-work.md](2026-10-06-cr12-HERON12-01-work.md) |
 
