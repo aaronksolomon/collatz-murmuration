@@ -323,7 +323,8 @@ Sum the geometric pieces for CRF-R60.4 and use
 $R_{A,B}/2^n<(3/2)(3/2)^B4^{-C}$ for its sharper exclusion.
 These are run-deformation family results, not mere rotated full numerators.
 Sources: BISON AFAR, HERON H-TRF (independent OTTR10/36), ORCA TTR1–4
-(independent PACG1/03 D10). Later HERON run-count claims remain held.
+(independent PACG1/03 D10). Subsequently audited binary run-count refinements are in
+[CRF-R65](CRF-seam-run-results.md).
 
 ## CRF-R61 — Short-horizon coefficient dependence
 
@@ -459,9 +460,11 @@ PUMA11/25 SPR1–4, independent PACG1/03 D16.
 
 ## Open Boundary
 
-No positive seam margin is forced here. SA/MIN/INV, stronger run-count
-bootstraps, unselected residual normal forms and other metadata-only extensions
-remain source-local pending their exact reviews. A selected carry condition,
+No positive seam margin is forced by this file. The subsequently reviewed
+SA/MIN/INV branch classification and binary run bootstrap are in
+[CRF-R64–R65](CRF-seam-run-results.md); their stated domains remain essential.
+Unselected residual normal forms and other metadata-only extensions remain
+source-local pending their exact reviews. A selected carry condition,
 local primary coherence or finite-field return pattern is not a second
 integrality gate after CC-R5. No generic cycle exclusion is claimed.
 

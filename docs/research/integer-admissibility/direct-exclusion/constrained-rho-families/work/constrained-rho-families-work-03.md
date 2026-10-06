@@ -1670,3 +1670,16 @@ with the exact source/review and pruning map in
 The same-root interval kernel, selected block carries, sparse transition identity, canonical seam, LCM denominator split and genuine terminal-run remainders are consolidated. Exact decoder parity and private-prime scope guards are retained. SA/MIN/INV and HERON binary run-count bootstraps remain held; no generic cycle exclusion is inferred.
 Source history and evidence are preserved. No mathematical search or prior
 fixture panel was rerun; no direction change or round closure is implied.
+
+## Entry 31 — CR11 late audits resolve seam and run holds (2026-10-05)
+
+KITE10/37 independently accepts OTTR SA/MIN/INV; BISON10/27 independently
+accepts HERON's complete binary run bootstrap with explicit finite onset.
+Integrated one [seam-separated branch theorem and one fourteen-run theorem](../results/CRF-seam-run-results.md)
+as CRF-R64–R65, preserving the difference between sign activation, low-placement
+activation and cycle exclusion. Ten-/twelve-run milestones are supporting steps,
+not separate constraints. The active positive-margin, nonactive three-valued,
+and binary seven-plus-run branches remain open. Earlier held status is historical,
+not rewritten in its receipt. Exact intake and independent assembly review are in
+[LOP8/08](../../../coordination/rounds/cr11/2026-10-05-cr11-LOP8-08-int.md).
+No mathematical regression or search was rerun and no direction changed.
