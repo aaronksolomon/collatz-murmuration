@@ -4,9 +4,11 @@ Baseline: `bc7b8c91829577e19fc5285d7a5a5562bd8a3c14`. This is the runtime
 navigation and scope selection for fresh connected agents, not a replacement
 theorem layer. Together with [the contract](AGENTS.md),
 [direction](cr12-direct.md) and [board](cr12-role-status.md), it is sufficient
-local startup context. The linked heuristics are the only required external
-reading. The theorem and review links below are optional references for a
-specific proof dependency or audit; they are not onboarding assignments.
+local startup context. Before substantive work, every agent must read the
+[IA structural heuristics](../../../reference/ia-structural-heuristics.md);
+this is the only required external intake. The theorem and review links below
+are optional references for a specific proof dependency or audit; they are not
+onboarding assignments.
 Canonical entries are reviewed at their displayed hypotheses, while
 coordination-local entries retain their separate status. Novel structures,
 representations and syntheses remain the objective.
@@ -39,9 +41,8 @@ reversal hypotheses; do not inherit those by file proximity.
 
 These are sources and comparisons, not parallel starting assignments. Broader
 filter/poset, trace or alternative algebraic approaches may import other exact
-repository statements when relevant. The
-[heuristics](../../../reference/ia-structural-heuristics.md) guide first intake
-and major pivots, not repeated checkpoint forms.
+repository statements when relevant. Revisit the relevant heuristic sections at
+major pivots, not as repeated checkpoint forms.
 
 ## Fixed-row exchange: do not import as all-row premises
 

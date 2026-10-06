@@ -3,8 +3,10 @@
 Baseline: `bc7b8c91829577e19fc5285d7a5a5562bd8a3c14`. This is the runtime scope and
 navigation selection for fresh connected agents. Together with
 [the contract](AGENTS.md), [direction](fr02-direct.md) and
-[board](fr02-role-status.md), it is sufficient local startup context. The linked
-heuristics are the only required external reading. The theorem, review and FR01
+[board](fr02-role-status.md), it is sufficient local startup context. Before
+substantive work, every agent must read the
+[IA structural heuristics](../../../reference/ia-structural-heuristics.md); this
+is the only required external intake. The theorem, review and FR01
 links below are optional references for a specific proof dependency or audit;
 they are not onboarding assignments. The full genuine target remains distinct
 from older partial relaxations, and these checked interfaces do not form a new
@@ -71,8 +73,7 @@ those boundaries; identify precisely what it adds and its own target inclusion.
 The new team has no inherited private-chat context. This map and local direction
 provide the startup context; linked canonical sources and CEDAR's addendum remain
 optional for a specific proof dependency or audit rather than bulk onboarding.
-Read the [heuristics](../../../reference/ia-structural-heuristics.md) at launch
-and relevant sections at major changes. Direct exchanges with CR12 carry exact
-hypotheses and whether the statement is fixed-row, a checked specialization,
+Revisit relevant heuristic sections at major changes. Direct exchanges with CR12
+carry exact hypotheses and whether the statement is fixed-row, a checked specialization,
 a possible generalization or a transfer refutation. No source-local status is
 upgraded by this selection, and no numerical research run is authorized.
