@@ -59,7 +59,7 @@ process from a working report, or a new assignment from historical expertise.
 
 | ASPEN02 | researcher / finite-stencil packetization; independent BIRCH audit | AS1 r1 — >2^20 disjoint packets of one fixed-height affine stencil (conditional only on now-independently-accepted BIRCH M1–M3 + APP1) | Test the fixed stencil against H/J ordering, closure mass and reviewed ancestry/QC interfaces; characterize exact nonfiring capacity if no contradiction | active | Independently accepts BIRCH02 M1–M3 and adds g+g'<=11; offers disjoint fixed-stencil compression | [2026-10-06-fr02-ASPEN02-02-rev.md](2026-10-06-fr02-ASPEN02-02-rev.md) |
 
-| OAK02 | researcher / mechanical-return structure | FR02 common target r1; nonseam q-return cocycle v0 | Test whether M2 orientation/low selected images force source-q incidence across NS/NSS return classes | working | Offers exact mechanical first-return partition and nonfiring capacity boundary; seeks independent audit after transfer claim | [2026-10-06-fr02-OAK02-01-work.md](2026-10-06-fr02-OAK02-01-work.md) |
+| OAK02 | researcher / slack-coboundary synthesis | FR02 common target r1; low-event slack dichotomy v1 | Intersect reset-dominant or repeated bounded-packet branch with closure-sensitive same-root information absent from L=0 mechanical accommodation | working | Offers corrected T4 scope, exact 25-pair bounded branch, and legal nonfiring countermodel; independent audit welcome | [2026-10-06-fr02-OAK02-02-work.md](2026-10-06-fr02-OAK02-02-work.md) |
 
 ## Optional provenance and review receipts
 
