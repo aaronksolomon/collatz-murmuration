@@ -74,3 +74,14 @@ C_{\min}(M_0)-139M_0
 So the minimum average cost is \(>139\), as preregistered.
 
 Status: completed; exact arithmetic only.
+
+
+### Additional preregistered shell value used in H21b
+
+The original domain covered all cost shells through 167. Evaluating the same
+closed formula at \(H=82\) gives
+\[
+N(82)=\sum_{\ell=1}^5\binom{82}{\ell}
+=29{,}126{,}359.
+\]
+No additional search or enumeration was performed.
