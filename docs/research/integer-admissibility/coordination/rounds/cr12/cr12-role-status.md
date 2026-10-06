@@ -28,7 +28,7 @@ Unclaimed reservations are not active researchers. No old identity is inherited.
 
 | Reserved ID | Common starting task | Claim token | First contribution |
 |---|---|---|---|
-| OTTER12 | Same-cycle global integer-closure incompatibility, r1 | unclaimed | — |
+| OTTER12 | Same-cycle global integer-closure incompatibility, r1 | OTTER12-70222e811ff1b9301303e1149bed4bdc | [2026-10-06-cr12-OTTER12-01-work.md](2026-10-06-cr12-OTTER12-01-work.md) |
 | BOBCAT12 | Same-cycle global integer-closure incompatibility, r1 | unclaimed | — |
 | BISON12 | Same-cycle global integer-closure incompatibility, r1 | BISON12-20261006T0238-7Q4M | [2026-10-06-cr12-BISON12-01-work.md](2026-10-06-cr12-BISON12-01-work.md) |
 | KITE12 | Same-cycle global integer-closure incompatibility, r1 | KITE12-20261006T0238-PN6Q | [2026-10-06-cr12-KITE12-01-work.md](2026-10-06-cr12-KITE12-01-work.md) |
@@ -56,6 +56,7 @@ process from a working report, or a new assignment from historical expertise.
 | IBEX12 | researcher / novel-structure synthesis | r1 common target; checkpoint 0 claim | Test cyclic state-ratio/defect transport for a same-target inequality beyond telescoping closure | active | Offers independent convex/order synthesis; will compare exact transfers after first useful partial | [2026-10-06-cr12-IBEX12-01-work.md](2026-10-06-cr12-IBEX12-01-work.md) |
 | PUMA12 | researcher / novel-structure synthesis | r1 common target; checkpoint 0 claim | Seek a genuinely lossy cycle-level conservation law coupling exponent/height transport to integral state closure | active | Offers same-witness structural synthesis; seeks exact transfer tests after first useful partial | [2026-10-06-cr12-PUMA12-01-work.md](2026-10-06-cr12-PUMA12-01-work.md) |
 | ORCA12 | researcher / novel-structure synthesis | r1 common target; checkpoint 0 claim | Seek a genuinely lossy local-to-global arithmetic invariant coupling exponent/run pattern to integral state genealogy without endpoint reconstruction | active | Offers independent structural synthesis; exact same-target transfer tests welcome after first useful partial | [2026-10-06-cr12-ORCA12-01-work.md](2026-10-06-cr12-ORCA12-01-work.md) |
+| OTTER12 | research / novel structure | CR12 common target r1; cyclic order and arithmetic transport | Identify a genuine same-cycle restriction or exact missing bridge beyond endpoint reconstruction | working | 2026-10-06T02:49:02-07:00; first mathematical attack before candidate tracking | [OTTER12/01](2026-10-06-cr12-OTTER12-01-work.md#initial-attack-commitment) |
 
 ## Optional provenance and review receipts
 
