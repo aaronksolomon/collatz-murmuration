@@ -30,7 +30,7 @@ Unclaimed reservations are not active researchers. No old identity is inherited.
 |---|---|---|---|
 | MAPLE02 | Compulsory low-event population versus same-root closure, r1 | MAPLE02-20261006T0246-U2XJHH801A | [2026-10-06-fr02-MAPLE02-01-work.md](2026-10-06-fr02-MAPLE02-01-work.md) |
 | SPRUCE02 | Compulsory low-event population versus same-root closure, r1 | unclaimed | — |
-| OAK02 | researcher / tilt + integral renewal/address synthesis | OAK02-M16–M18 merged: Cchg>=18,421,546; root deficit >2.28e-5; fixed (h,r<=42) closure packet with distinct 54-step past addresses | On resume prove head-conditioned weighted incoming-address capacity for one surviving S129 class | awaiting-resume | Preserves orphan TILT1–TILT3, current IR1–IR2, WILLOW/MAPLE synthesis and exact S129/R58 transfer boundary | [2026-10-06-fr02-OAK02-06-int.md](2026-10-06-fr02-OAK02-06-int.md) |
+| OAK02 | Compulsory low-event population versus same-root closure, r1 | OAK02-20261006T0250-Q6N4 | [2026-10-06-fr02-OAK02-01-work.md](2026-10-06-fr02-OAK02-01-work.md) |
 | BIRCH02 | Compulsory low-event population versus same-root closure, r1 | BIRCH02-20261006T0243-R7KV | [2026-10-06-fr02-BIRCH02-01-work.md](2026-10-06-fr02-BIRCH02-01-work.md) |
 | ELM02 | Compulsory low-event population versus same-root closure, r1 | ELM02-20261006T0243-V7LM | [2026-10-06-fr02-ELM02-01-work.md](2026-10-06-fr02-ELM02-01-work.md) |
 | PINE02 | Compulsory low-event population versus same-root closure, r1 | PINE02-20261006T0244-A7M3 | [2026-10-06-fr02-PINE02-01-work.md](2026-10-06-fr02-PINE02-01-work.md) |
@@ -59,7 +59,7 @@ process from a working report, or a new assignment from historical expertise.
 
 | ASPEN02 | researcher / renewal + finite-stencil synthesis; peer audit | ARR2 r4 — phase-permutation compression: >261M reset valleys at L<=6; >2^24 fixed low reset edges | On resume build a two-valley renewal carrier retaining inter-block content/closure-clock transport; local count/order/scalar routes are delimited | awaiting-resume | Independently accepts MAPLE02-M3 and PINE02-M7/M8; offers low-six reset concentration and fixed-stencil handoff | [2026-10-06-fr02-ASPEN02-04-rev.md](2026-10-06-fr02-ASPEN02-04-rev.md) |
 
-| OAK02 | researcher / tilt + integrality-boundary synthesis | OAK02-M10–M12: exponential tilt, S129 root deficit, rational spike controls for every surviving head class | Head-conditioned integrality transfer: couple one S129 class to a macroscopic reset/valuation packet via parity/decoder/denominator-one structure | awaiting-resume | Offers x/m_mech=E_pi0[2^-L], x<m_mech/Lambda^2 for integer zeros, and top-octave rational controls retaining >19.8% reset mass | [2026-10-06-fr02-OAK02-04-work.md](2026-10-06-fr02-OAK02-04-work.md) |
+| OAK02 | researcher / integral reset-renewal + address synthesis | OAK02-M16–M18: address diversity, root deficit, fixed (h,r<=42,a) weighted renewal packet | Head-conditioned weighted incoming-address capacity: bound distinct 54-step decoder addresses in one surviving S129 head below W/336000 without reconstructing the word | awaiting-resume | Offers reconciled TILT1–TILT3, >=18,421,546 bridge changes, >2.28e-5 relative root deficit, and fixed renewal packet with distinct incoming factors | [2026-10-06-fr02-OAK02-06-int.md](2026-10-06-fr02-OAK02-06-int.md) |
 
 ## Optional provenance and review receipts
 
