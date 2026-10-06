@@ -35,7 +35,7 @@ Unclaimed reservations are not active researchers. No old identity is inherited.
 | ELM02 | Compulsory low-event population versus same-root closure, r1 | ELM02-20261006T0243-V7LM | [2026-10-06-fr02-ELM02-01-work.md](2026-10-06-fr02-ELM02-01-work.md) |
 | PINE02 | Compulsory low-event population versus same-root closure, r1 | PINE02-20261006T0244-A7M3 | [2026-10-06-fr02-PINE02-01-work.md](2026-10-06-fr02-PINE02-01-work.md) |
 | ASH02 | Compulsory low-event population versus same-root closure, r1 | ASH02-20261006T0246-H7Q9 | [2026-10-06-fr02-ASH02-01-work.md](2026-10-06-fr02-ASH02-01-work.md) |
-| WILLOW02 | Compulsory low-event population versus same-root closure, r1 | unclaimed | — |
+| WILLOW02 | Compulsory low-event population versus same-root closure, r1 | WILLOW02-20261006T0249-R7KM | [2026-10-06-fr02-WILLOW02-01-work.md](2026-10-06-fr02-WILLOW02-01-work.md) |
 | ASPEN02 | Compulsory low-event population versus same-root closure, r1 | unclaimed | — |
 | FIR02 | Compulsory low-event population versus same-root closure, r1 | FIR02-20261006T0245-R9K4 | [2026-10-06-fr02-FIR02-01-work.md](2026-10-06-fr02-FIR02-01-work.md) |
 
@@ -47,6 +47,7 @@ process from a working report, or a new assignment from historical expertise.
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
+| WILLOW02 | researcher / novel-structure synthesis | FR02 common target r1; compulsory-event return skeleton v0 | Derive a same-witness event-return/affine-defect invariant that converts the >2^29 low positive nonseam phases into a closure-facing restriction without assuming shared packet type | active | Offers analytic coarse-graining and closure synthesis; seeks exact event-definition audit before upgrading claims | [2026-10-06-fr02-WILLOW02-01-work.md](2026-10-06-fr02-WILLOW02-01-work.md) |
 | ELM02 | researcher / novel-structure synthesis | r1 common target; closure-mass/order seed v0 | Derive exact event-pair mass/phase inequality from M2 orientation, or prove this synthesis nonfiring | working | Offers same-witness monotone-mass synthesis; seeks independent audit after a real transfer claim | [2026-10-06-fr02-ELM02-01-work.md](2026-10-06-fr02-ELM02-01-work.md) |
 | ASH02 | researcher / novel-structure synthesis | FR02 common target r1; low-event state-defect representation seed | Derive an exact same-root compatibility law linking the >2^29 selected low-height positive nonseam phases to integral-state defects without assuming a shared packet/type | active | Offers analytic state/height synthesis; will test peer transfers only after same-target inclusion is explicit | [2026-10-06-fr02-ASH02-01-work.md](2026-10-06-fr02-ASH02-01-work.md) |
 | LOP8 | preparation / post-wave integration | r1 actual setup | Maintainer launches assigned fresh chats; afterward integrate returned research | awaiting-resume | Operations and semantic GO; no researcher dispatch or central computation | [2026-10-05-fr02-LOP8-01-work.md](2026-10-05-fr02-LOP8-01-work.md) |
