@@ -32,3 +32,45 @@
   independent of this check.
 
 Status: preregistered; execution not yet performed.
+
+
+## Execution outcome
+
+Executed exactly the preregistered closed-form arithmetic with Python 3
+standard integers and \`math.comb\`; no words or cycles were enumerated.
+
+\[
+N(166)=\sum_{\ell=1}^5\binom{166}{\ell}
+=1{,}019{,}726{,}214,
+\]
+\[
+C(166)=\sum_{\ell=1}^5
+\ell\binom{167}{\ell+1}
+=141{,}731{,}261{,}563.
+\]
+The cost-167 shell has
+\[
+\sum_{\ell=1}^5\binom{166}{\ell-1}
+=31{,}270{,}417
+\]
+words, which exceeds
+\[
+M_0-N(166)
+=1{,}031{,}249{,}999-1{,}019{,}726{,}214
+=11{,}523{,}785.
+\]
+Therefore the exact minimum cost of \(M_0=1{,}031{,}249{,}999\) distinct
+length-at-most-five positive words is
+\[
+C_{\min}(M_0)
+=C(166)+167(M_0-N(166))
+=143{,}655{,}733{,}658.
+\]
+Finally
+\[
+C_{\min}(M_0)-139M_0
+=311{,}983{,}797>0.
+\]
+So the minimum average cost is \(>139\), as preregistered.
+
+Status: completed; exact arithmetic only.
