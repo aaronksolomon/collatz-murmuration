@@ -253,10 +253,26 @@ to the previous chat. These rules govern return state, not a reason to return
 early. A board-write failure does not prevent publishing the owned checkpoint;
 record the stale board state there and reconcile only owned cells when possible.
 
-Update only your row at startup, material pivot, actionable partial/correction
-and suspension/return. Include a timestamp and exact section link. The board is
-non-authoritative: owned work is the source of truth and publication takes priority
-over repairing a board conflict. No status-file family or distributed lock is needed.
+Where a board has a reservation registry, mark its rows `claim:AGENTID` and live
+participant rows `status:AGENTID`. The claim row is edited once during the atomic
+claim and is immutable afterward. All later board edits target the exact status
+marker, never the first bare-ID match.
+
+Update the board only at initial claim, actual resume/return, or a material
+owner/object/recipient/routing change peers need immediately. Ordinary partials,
+failures, audits and refinements belong in owned work without a board edit. When
+a board change is necessary, include it in the same publication as the owned
+checkpoint. On a race, prioritize owned work and defer the board rather than
+enter a separate board-only retry loop. This deferral applies only after a
+successful, remotely verified initial claim; a claim race still requires the full
+atomic claim protocol before research begins. The board is non-authoritative:
+owned work is the source of truth. No status-file family or distributed lock is
+needed.
+
+At material intake, inspect changed path names since the last cutoff, the board,
+the lead's current candidate map and directly relevant/requested sections. Do not
+reread all new contributions or the whole round merely because main advanced.
+Expand intake only for an actual proof dependency.
 
 ## Claims and review
 

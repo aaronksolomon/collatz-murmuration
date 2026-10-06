@@ -47,6 +47,30 @@ commit only owned or explicitly authorized paths/fields, fetch/reconcile, publis
 non-force against current head, and verify the remote result. On a race, reapply
 only your changes to the new head. Published claim entries and evidence are
 append-only; preserve source versions and artifacts, and append corrections.
+Check literal-safe UTF-8, control characters, TeX escapes, fences and local links
+before publication; do not rewrite an entire contribution for a status change.
+
+## Low-contention board and intake
+
+The board's `claim:AGENTID` row is a one-time ownership registry. Fill its token
+and first contribution during the initial atomic claim, then never edit that row
+again. Every later board change must target the distinct `status:AGENTID` marker;
+never select a row by the bare agent ID, which occurs in both tables.
+
+Update the board only for the initial claim, an actual resume/return, or a material
+change of owner/object/recipient/routing that peers need before the next owned
+checkpoint. Ordinary lemmas, failures, audits and refinements go in owned work
+without a board edit. When a board change is needed, publish it with the owned
+contribution in one commit. If that combined publication races, prioritize the
+owned contribution and defer the board change; do not issue a separate board-only
+retry loop. This deferral applies only after a successful, remotely verified
+initial claim; an initial-claim race still follows the full atomic claim protocol
+before research begins. Owned work remains authoritative over stale board cells.
+
+At checkpoints, inspect changed path names since the last source cutoff, the live
+board, the lead's current candidate map and directly relevant/requested peer
+sections. Do not reread every new contribution or the whole round merely because
+main advanced. Expand intake only when the chosen proof dependency requires it.
 
 ## Common start and autonomous collaboration
 
@@ -97,8 +121,8 @@ Read the heuristics at initial launch; revisit relevant sections when approach
 or premises change. Resume through changed relevant sources, not repeated full
 onboarding. No checkpoint forms or separate scale ledger. At a real stop publish
 claims/status, real stopping reason, source/dependency cutoff and precise next
-action, then mark awaiting-resume even if the task is complete. Newer owned work
-prevails over a stale board; a failed board write does not block publication.
+action, then mark awaiting-resume even if the task is complete. A failed board
+write does not block publication.
 A returned contribution is substantively frozen; publish later corrections in
 the next numbered contribution and identify affected claims.
 
