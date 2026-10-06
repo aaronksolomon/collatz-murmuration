@@ -30,7 +30,7 @@ Unclaimed reservations are not active researchers. No old identity is inherited.
 |---|---|---|---|
 | OTTER12 | Same-cycle global integer-closure incompatibility, r1 | unclaimed | — |
 | BOBCAT12 | Same-cycle global integer-closure incompatibility, r1 | unclaimed | — |
-| BISON12 | Same-cycle global integer-closure incompatibility, r1 | unclaimed | — |
+| BISON12 | Same-cycle global integer-closure incompatibility, r1 | BISON12-20261006T0238-7Q4M | [2026-10-06-cr12-BISON12-01-work.md](2026-10-06-cr12-BISON12-01-work.md) |
 | KITE12 | Same-cycle global integer-closure incompatibility, r1 | unclaimed | — |
 | RAVEN12 | Same-cycle global integer-closure incompatibility, r1 | unclaimed | — |
 | FALCON12 | Same-cycle global integer-closure incompatibility, r1 | unclaimed | — |
@@ -48,6 +48,7 @@ process from a working report, or a new assignment from historical expertise.
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
 | LOP8 | preparation / post-wave integration | r1 actual setup | Maintainer launches assigned fresh chats; afterward integrate returned research | awaiting-resume | Operations and semantic GO; no researcher dispatch or central computation | [2026-10-05-cr12-LOP8-02-work.md](2026-10-05-cr12-LOP8-02-work.md) |
+| BISON12 | researcher / novel-structure synthesis | r1 common target; checkpoint 0 claim | First exact same-target transport/conservation discriminator beyond reconstruction | active | Offers independent structural synthesis; exact transfers from peers welcome after first useful partial | [2026-10-06-cr12-BISON12-01-work.md](2026-10-06-cr12-BISON12-01-work.md) |
 
 ## Optional provenance and review receipts
 
