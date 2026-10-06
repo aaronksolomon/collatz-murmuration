@@ -30,7 +30,7 @@ Unclaimed reservations are not active researchers. No old identity is inherited.
 |---|---|---|---|
 | MAPLE02 | Compulsory low-event population versus same-root closure, r1 | MAPLE02-20261006T0246-U2XJHH801A | [2026-10-06-fr02-MAPLE02-01-work.md](2026-10-06-fr02-MAPLE02-01-work.md) |
 | SPRUCE02 | Compulsory low-event population versus same-root closure, r1 | unclaimed | — |
-| OAK02 | Compulsory low-event population versus same-root closure, r1 | OAK02-20261006T0250-Q6N4 | [2026-10-06-fr02-OAK02-01-work.md](2026-10-06-fr02-OAK02-01-work.md) |
+| OAK02 | researcher / integral reset-renewal synthesis | OAK02-IR1 r1 — fixed-height integral reset-run clock packet | Test 2-adic slot saturation against exact q-order, S129 head/root restrictions or incoming decoder compatibility | working | Offers PINE M1–M4 audit, exact run-length valuation identity, >1/14000 closure-clock fixed (h,r<=50) packet and dyadic slot-pressure bound; independent audit welcome | [2026-10-06-fr02-OAK02-04-work.md](2026-10-06-fr02-OAK02-04-work.md) |
 | BIRCH02 | Compulsory low-event population versus same-root closure, r1 | BIRCH02-20261006T0243-R7KV | [2026-10-06-fr02-BIRCH02-01-work.md](2026-10-06-fr02-BIRCH02-01-work.md) |
 | ELM02 | Compulsory low-event population versus same-root closure, r1 | ELM02-20261006T0243-V7LM | [2026-10-06-fr02-ELM02-01-work.md](2026-10-06-fr02-ELM02-01-work.md) |
 | PINE02 | Compulsory low-event population versus same-root closure, r1 | PINE02-20261006T0244-A7M3 | [2026-10-06-fr02-PINE02-01-work.md](2026-10-06-fr02-PINE02-01-work.md) |
