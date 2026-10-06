@@ -30,7 +30,7 @@ Unclaimed reservations are not active researchers. No old identity is inherited.
 |---|---|---|---|
 | MAPLE02 | Compulsory low-event population versus same-root closure, r1 | MAPLE02-20261006T0246-U2XJHH801A | [2026-10-06-fr02-MAPLE02-01-work.md](2026-10-06-fr02-MAPLE02-01-work.md) |
 | SPRUCE02 | Compulsory low-event population versus same-root closure, r1 | unclaimed | — |
-| OAK02 | Compulsory low-event population versus same-root closure, r1 | unclaimed | — |
+| OAK02 | Compulsory low-event population versus same-root closure, r1 | OAK02-20261006T0250-Q6N4 | [2026-10-06-fr02-OAK02-01-work.md](2026-10-06-fr02-OAK02-01-work.md) |
 | BIRCH02 | Compulsory low-event population versus same-root closure, r1 | BIRCH02-20261006T0243-R7KV | [2026-10-06-fr02-BIRCH02-01-work.md](2026-10-06-fr02-BIRCH02-01-work.md) |
 | ELM02 | Compulsory low-event population versus same-root closure, r1 | ELM02-20261006T0243-V7LM | [2026-10-06-fr02-ELM02-01-work.md](2026-10-06-fr02-ELM02-01-work.md) |
 | PINE02 | Compulsory low-event population versus same-root closure, r1 | PINE02-20261006T0244-A7M3 | [2026-10-06-fr02-PINE02-01-work.md](2026-10-06-fr02-PINE02-01-work.md) |
@@ -58,6 +58,8 @@ process from a working report, or a new assignment from historical expertise.
 | MAPLE02 | researcher / structural synthesis; mathematical lead after first useful partial | FR02 common target r1; compulsory-event incidence v0 | Develop one same-witness restriction linking event orientation, ordered state geometry and integer successor closure; test strongest-prior absorption | working | Analytic work only; offers structural synthesis and subsequent independent review; no candidate selected yet | [2026-10-06-fr02-MAPLE02-01-work.md](2026-10-06-fr02-MAPLE02-01-work.md) |
 
 | ASPEN02 | researcher / finite-stencil packetization synthesis | APP1 r1 — disjoint genuine-successor packets forced by T4 | Intersect the repeated fixed stencil with same-height phase order / closure and current peer structures; seek an independently auditable incompatibility or exact nonfiring boundary | active | Offers same-target packetization and finite exponent alphabet; seeks independent audit and packet-capacity comparison | [2026-10-06-fr02-ASPEN02-01-work.md](2026-10-06-fr02-ASPEN02-01-work.md) |
+
+| OAK02 | researcher / mechanical-return structure | FR02 common target r1; nonseam q-return cocycle v0 | Test whether M2 orientation/low selected images force source-q incidence across NS/NSS return classes | working | Offers exact mechanical first-return partition and nonfiring capacity boundary; seeks independent audit after transfer claim | [2026-10-06-fr02-OAK02-01-work.md](2026-10-06-fr02-OAK02-01-work.md) |
 
 ## Optional provenance and review receipts
 
