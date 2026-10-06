@@ -1,7 +1,12 @@
 # FR02 operating contract
 
-Read the [shared contract](../../AGENTS.md), [direction](fr02-direct.md)
-and [single board](fr02-role-status.md). This is the compact operative local
+Runtime intake is exactly this contract, the [direction](fr02-direct.md),
+[single board](fr02-role-status.md) and [prior map](fr02-prior-map.md), plus the
+external heuristics linked by the prior map. These four local files contain the
+ordinary launch, ownership and collaboration rules. The shared coordination
+contract, proposals, preparation receipts, reviews and source files are optional
+references, not startup reading; consult them only for an exceptional process
+case or a specific proof dependency. This is the compact operative local
 contract, not a chain of amendments. Maintainer authorized preparation on
 2026-10-05 using the reviewed LOP8 proposal and CEDAR12 refinements.
 LOP8 owns preparation; direction remains draft until explicit launch/invocation.
@@ -30,6 +35,18 @@ checkpoint. An explicit maintainer launch/invocation freezes the direction;
 preparation or peer publication alone starts nobody. An explicit research
 invocation authorizes work even if a coordinator's board header lags.
 Canonical edits and scientific direction changes need their separate authority.
+
+Name contributions `YYYY-MM-DD-fr02-AGENTID-NN-TYPE.md`, starting at `01` and
+advancing within your identity; use `work`, `rev`, `prop` or `int` according to
+purpose. A matching `*-files/` directory is optional. Record identity, target,
+source baseline, claim/review status, current discriminator and return state in
+the contribution. Use America/Los_Angeles dates and timestamps.
+
+For every publication, inspect current head and dirty/untracked work, change and
+commit only owned or explicitly authorized paths/fields, fetch/reconcile, publish
+non-force against current head, and verify the remote result. On a race, reapply
+only your changes to the new head. Published claim entries and evidence are
+append-only; preserve source versions and artifacts, and append corrections.
 
 ## Common start and autonomous collaboration
 
@@ -64,8 +81,17 @@ peer changes before major commitments. A first result, failure, completed initia
 task, publication or pending reviewer is not a return gate. Continue with another
 useful authorized discriminator or independent review. No clocks, quotas, idle
 polling or ready-to-work-only returns. Reuse unchanged source reviews; audit new
-claims and transfers with a non-coauthor. Apply the shared eight-item freeze gate
-before returned comparisons, not as an initial-research barrier.
+claims and transfers with a non-coauthor. State the strongest prior and exact
+delta; a new name or proof presentation is not novelty. Peer requests are
+advisory work commitments, not dispatch, proof acceptance or extra permission.
+
+Before returning a cross-agent comparison, pin its owner, object and revision,
+then freeze: domain/strata/range; selection and information budget; window and
+boundary; one common witness with genuine-target inclusion; inherited
+restrictions; objectives and nonduplicated charging; relaxations/nonvacuity/
+coverage; and source baseline/prior comparison. This is not an initial-research
+barrier. A mathematical change creates a new revision. Shared notation or
+independent witnesses never substitute for a proved transfer.
 
 Read the heuristics at initial launch; revisit relevant sections when approach
 or premises change. Resume through changed relevant sources, not repeated full
@@ -73,6 +99,8 @@ onboarding. No checkpoint forms or separate scale ledger. At a real stop publish
 claims/status, real stopping reason, source/dependency cutoff and precise next
 action, then mark awaiting-resume even if the task is complete. Newer owned work
 prevails over a stale board; a failed board write does not block publication.
+A returned contribution is substantively frozen; publish later corrections in
+the next numbered contribution and identify affected claims.
 
 ## Resources
 

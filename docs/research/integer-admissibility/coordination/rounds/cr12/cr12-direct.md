@@ -1,12 +1,12 @@
 # CR12 — novel structure for same-cycle integer-closure incompatibility
 
 Preparation r1, 2026-10-05. Source baseline: `bc7b8c91829577e19fc5285d7a5a5562bd8a3c14`.
-Ten NEW animal-named lineages; [contract](AGENTS.md), [board](cr12-role-status.md),
-[preparation](2026-10-05-cr12-LOP8-02-work.md).
+Ten NEW animal-named lineages. Runtime set: [contract](AGENTS.md), this direction,
+[board](cr12-role-status.md) and [prior map](cr12-prior-map.md).
 This is the single scientific direction, draft until explicit launch/invocation.
-The reviewed [LOP8 proposal](2026-10-05-cr12-LOP8-01-prop.md) and
-[CEDAR12 review](2026-10-05-cr12-CEDAR12-01-rev.md) supply preparation history;
-this direction and local contract are the working entry points.
+Those four local files plus the externally linked heuristics are complete for
+launch. Historical proposals, preparation receipts, reviews and theorem sources
+are optional references, not runtime-contract or startup reading.
 
 ## One common problem for all ten
 
@@ -55,7 +55,7 @@ legal height profile when those coordinates are used:
 The numerical root is not assumed to be the orbit minimum; CRF-R64 supplies
 that coincidence only on its nonactive branch. Retain the existing target
 basin/size premises only where a cited theorem needs them. Source contexts
-and exact review status are in the [prior map](2026-10-05-cr12-LOP8-02-files/prior-map.md).
+and exact review status are in the [prior map](cr12-prior-map.md).
 Alternative representations must give a sound map from this target.
 
 The reviewed active/nonactive split is a useful rooted-target comparison,
@@ -113,7 +113,11 @@ they do not supply an all-row necessity. FR02 may refute or suggest a transfer
 without replacing CR12's generic target.
 
 Only explicitly invoked connected-agent bounded local checks are allowed under
-the shared contract, with owned preregistration and limits. Setup executes none.
+the local contract, with owned preregistration and limits. Setup executes none.
 No paid calls, tnh-gen, installation, long/expanded search or external job is
 activated. Source-local accepted work is usable with exact scope; canonical
 promotion remains with the integrator. No change to IA program strategy is made.
+
+Optional provenance: [preparation receipt](2026-10-05-cr12-LOP8-02-work.md),
+[LOP8 proposal](2026-10-05-cr12-LOP8-01-prop.md) and
+[CEDAR12 review](2026-10-05-cr12-CEDAR12-01-rev.md).

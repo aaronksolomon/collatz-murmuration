@@ -1,12 +1,12 @@
 # FR02 — novel structure in compulsory low-event integer compatibility
 
 Preparation r1, 2026-10-05. Source baseline: `bc7b8c91829577e19fc5285d7a5a5562bd8a3c14`.
-Ten NEW tree-named lineages; [contract](AGENTS.md), [board](fr02-role-status.md),
-[preparation](2026-10-05-fr02-LOP8-01-work.md).
+Ten NEW tree-named lineages. Runtime set: [contract](AGENTS.md), this direction,
+[board](fr02-role-status.md) and [prior map](fr02-prior-map.md).
 This is the single scientific direction, draft until explicit launch/invocation.
-It uses the reviewed [LOP8 proposal](../cr12/2026-10-05-cr12-LOP8-01-prop.md)
-and [CEDAR12 review/addendum](../cr12/2026-10-05-cr12-CEDAR12-01-rev.md);
-older proposals and FR01's successive tasks are history, not extra contracts.
+Those four local files plus the externally linked heuristics are complete for
+launch. Historical proposals, preparation receipts, reviews and theorem sources
+are optional references, not runtime-contract or startup reading.
 
 ## One common problem for all ten
 
@@ -123,7 +123,7 @@ The weak-ratio real problem has equality at the geometric progression;
 strict-ratio lists have an unattained infimum. This is a necessary moment
 bound, not the attainable arithmetic spectrum of integer phases. It supplies
 neither a low/high allocation nor packet class membership.
-The [prior map](2026-10-05-fr02-LOP8-01-files/prior-map.md) supplies definitions,
+The [prior map](fr02-prior-map.md) supplies definitions,
 review scopes and strongest surviving packet/relaxation boundaries.
 
 ## Collective work and useful outcomes
@@ -162,3 +162,7 @@ reopen old MCC/probe allocations, pending enumerations or numerical reruns.
 Source/evidence inspection, analytic derivations and mechanical document checks
 are allowed. Computation or expanded resources require a later explicit decision;
 no paid calls, tnh-gen, installation or external job is activated by setup.
+
+Optional provenance: [preparation receipt](2026-10-05-fr02-LOP8-01-work.md),
+[LOP8 proposal](../cr12/2026-10-05-cr12-LOP8-01-prop.md) and
+[CEDAR12 review/addendum](../cr12/2026-10-05-cr12-CEDAR12-01-rev.md).

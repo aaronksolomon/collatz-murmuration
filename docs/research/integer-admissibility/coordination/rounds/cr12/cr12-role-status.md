@@ -3,7 +3,9 @@
 Reviewed preparation r1; ready for explicit maintainer launch/invocation.
 Ten fresh reserved researcher identities, zero invoked researchers.
 Source baseline: `bc7b8c91829577e19fc5285d7a5a5562bd8a3c14`. States are last authored reports, not process telemetry.
-[Contract](AGENTS.md); [direction](cr12-direct.md); [preparation](2026-10-05-cr12-LOP8-02-work.md).
+[Contract](AGENTS.md); [direction](cr12-direct.md); [prior map](cr12-prior-map.md).
+Together with this board, these are the complete local runtime set. Only the
+heuristics linked by the prior map are required external startup reading.
 Publication does not invoke workers or convert reservations into participants.
 
 ## Common problem and emerging object
@@ -47,7 +49,7 @@ process from a working report, or a new assignment from historical expertise.
 |---|---|---|---|---|---|---|
 | LOP8 | preparation / post-wave integration | r1 actual setup | Maintainer launches assigned fresh chats; afterward integrate returned research | awaiting-resume | Operations and semantic GO; no researcher dispatch or central computation | [2026-10-05-cr12-LOP8-02-work.md](2026-10-05-cr12-LOP8-02-work.md) |
 
-## Review receipts
+## Optional provenance and review receipts
 
 CEDAR12 reviewed the proposals, not these subsequently drafted setup files.
 [CEDAR12 direction/workflow and mathematical review](../cr12/2026-10-05-cr12-CEDAR12-01-rev.md).
