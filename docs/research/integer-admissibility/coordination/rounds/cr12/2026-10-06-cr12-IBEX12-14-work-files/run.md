@@ -31,3 +31,41 @@
   certificate numerator sign for each row; no extrapolation outside these
   four rows.
 - Source cutoff before execution: main@950a8bdfa2cdd137513cf5803f51679a9791c799.
+
+## Outcome
+
+Executed exactly the preregistered four predicates using Python 3 `fractions.Fraction` and the stated 40-term enclosures. No floating-point value was used for a decision.
+
+For each row, the table reports the sign of
+[
+3\cdot2^{71}L_2\left(\frac nu-\Lambda_+\right)-1.
+]
+
+| k | n | u | predicate | exact numerator sign | decimal orientation only |
+|---:|---:|---:|:---:|:---:|---:|
+| -1 | 217976794617 | 137528045312 | false | negative | 0.0462855524 |
+| 0 | 228416655208 | 144114863982 | false | negative | 0.5417429955 |
+| 1 | 238856515799 | 150701682652 | false | negative | 0.9938898625 |
+| 2 | 249296376390 | 157288501322 | **true** | **positive** | 1.4081673443 |
+
+Exact numerator of (C-1) for (k=2):
+[
+2319718677337912820805320092427217931089950378993703688320188197038899607372311>0.
+]
+Its exact positive denominator was
+[
+5683253963051740495639444375344072155887841525154836504441930594084864978529600.
+]
+
+For the three nonfiring rows, the exact (C-1) numerators were respectively
+[
+-3369311341192556425753976528757226469988648270602014165788089314740207968663161,
+]
+[
+-7664109455382875038820398387658507583387158503361042244760161631093569125963399,
+]
+[
+-122743951312798501485685660259071955407783914327077593872988924671174208744919.
+]
+
+Disposition: only the (k=2) row is excluded by this sufficient direct-envelope certificate. The (k=1) row is a genuine near miss and is retained; no extrapolation from its decimal proximity is made.
