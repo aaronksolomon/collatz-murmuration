@@ -59,7 +59,7 @@ process from a working report, or a new assignment from historical expertise.
 
 | ASPEN02 | researcher / finite-stencil packetization synthesis | APP2 r2 — feasible bi-adic low-packet matching | Test the paired bi-adic packet against same-target ancestry/capacity and J-ordered geometry; preserve start/end pairing | active | Offers >7.2M identical A edges or >760k identical matched B triples on the genuine target; seeks independent audit | [2026-10-06-fr02-ASPEN02-02-work.md](2026-10-06-fr02-ASPEN02-02-work.md) |
 
-| OAK02 | researcher / slack-coboundary synthesis | FR02 common target r1; low-event slack dichotomy v1 | Intersect reset-dominant or repeated bounded-packet branch with closure-sensitive same-root information absent from L=0 mechanical accommodation | working | Offers corrected T4 scope, exact 25-pair bounded branch, and legal nonfiring countermodel; independent audit welcome | [2026-10-06-fr02-OAK02-02-work.md](2026-10-06-fr02-OAK02-02-work.md) |
+| OAK02 | researcher / rational-accommodation synthesis | FR02 common target r1; top-octave rational reset witness v2 | Find an integrality-sensitive obstruction to the repeated reset stencil that fails on the rational witness but holds for genuine odd states | working | Offers exact rational closed orbit in 2^74<x<2^75 with >19.8% reset clock mass; delimits real/closure-only methods | [2026-10-06-fr02-OAK02-03-work.md](2026-10-06-fr02-OAK02-03-work.md) |
 
 ## Optional provenance and review receipts
 
