@@ -1,0 +1,56 @@
+# CR12 role/status board
+
+Reviewed preparation r1; ready for explicit maintainer launch/invocation.
+Ten fresh reserved researcher identities, zero invoked researchers.
+Source baseline: `bc7b8c91829577e19fc5285d7a5a5562bd8a3c14`. States are last authored reports, not process telemetry.
+[Contract](AGENTS.md); [direction](cr12-direct.md); [preparation](2026-10-05-cr12-LOP8-02-work.md).
+Publication does not invoke workers or convert reservations into participants.
+
+## Common problem and emerging object
+
+All ten have the SAME starting scientific problem in the direction: novel
+mathematical structure/representation/synthesis for the common compatibility
+question, in every wave. No mathematical
+candidate is selected/frozen by this preparation; background branches are not
+individual assignments. Publish a useful mathematical partial before diversifying.
+OTTER12 starts mathematics with the team and adds tracking after its own first
+useful check-in. Live objects/revisions belong in owned work and the owner's row.
+No all-agent barrier or concurrently running coordinator is required.
+
+## Fresh reservations
+
+Maintainer assigns one name per fresh chat. Each worker atomically fills only its
+own token/first-contribution fields and adds its own participant row. Different
+token or prior owner means collision; preserve it and request reassignment.
+Unclaimed reservations are not active researchers. No old identity is inherited.
+
+| Reserved ID | Common starting task | Claim token | First contribution |
+|---|---|---|---|
+| OTTER12 | Same-cycle global integer-closure incompatibility, r1 | unclaimed | — |
+| BOBCAT12 | Same-cycle global integer-closure incompatibility, r1 | unclaimed | — |
+| BISON12 | Same-cycle global integer-closure incompatibility, r1 | unclaimed | — |
+| KITE12 | Same-cycle global integer-closure incompatibility, r1 | unclaimed | — |
+| RAVEN12 | Same-cycle global integer-closure incompatibility, r1 | unclaimed | — |
+| FALCON12 | Same-cycle global integer-closure incompatibility, r1 | unclaimed | — |
+| IBEX12 | Same-cycle global integer-closure incompatibility, r1 | unclaimed | — |
+| PUMA12 | Same-cycle global integer-closure incompatibility, r1 | unclaimed | — |
+| ORCA12 | Same-cycle global integer-closure incompatibility, r1 | unclaimed | — |
+| HERON12 | Same-cycle global integer-closure incompatibility, r1 | unclaimed | — |
+
+## Actual participants
+
+Research rows appear only on verified first claims. Participants own their rows;
+newer owned checkpoints prevail over stale board cells. Do not infer a running
+process from a working report, or a new assignment from historical expertise.
+
+| Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
+|---|---|---|---|---|---|---|
+| LOP8 | preparation / post-wave integration | r1 actual setup | Maintainer launches assigned fresh chats; afterward integrate returned research | awaiting-resume | Operations and semantic GO; no researcher dispatch or central computation | [2026-10-05-cr12-LOP8-02-work.md](2026-10-05-cr12-LOP8-02-work.md) |
+
+## Review receipts
+
+CEDAR12 reviewed the proposals, not these subsequently drafted setup files.
+[CEDAR12 direction/workflow and mathematical review](../cr12/2026-10-05-cr12-CEDAR12-01-rev.md).
+Actual-file operations GO: [PNRV1/01](../cr12/2026-10-05-cr12-PNRV1-01-rev.md).
+Compact semantic GO: [JBR1/01](../cr12/2026-10-05-cr12-JBR1-01-rev.md).
+These reviews cover both rounds; researchers remain uninvoked until assigned chats start.
