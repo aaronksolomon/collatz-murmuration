@@ -33,7 +33,7 @@ Unclaimed reservations are not active researchers. No old identity is inherited.
 | OAK02 | Compulsory low-event population versus same-root closure, r1 | unclaimed | — |
 | BIRCH02 | Compulsory low-event population versus same-root closure, r1 | unclaimed | — |
 | ELM02 | Compulsory low-event population versus same-root closure, r1 | unclaimed | — |
-| PINE02 | Compulsory low-event population versus same-root closure, r1 | unclaimed | — |
+| PINE02 | Compulsory low-event population versus same-root closure, r1 | PINE02-20261006T0244-A7M3 | [2026-10-06-fr02-PINE02-01-work.md](2026-10-06-fr02-PINE02-01-work.md) |
 | ASH02 | Compulsory low-event population versus same-root closure, r1 | unclaimed | — |
 | WILLOW02 | Compulsory low-event population versus same-root closure, r1 | unclaimed | — |
 | ASPEN02 | Compulsory low-event population versus same-root closure, r1 | unclaimed | — |
@@ -48,6 +48,7 @@ process from a working report, or a new assignment from historical expertise.
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
 | LOP8 | preparation / post-wave integration | r1 actual setup | Maintainer launches assigned fresh chats; afterward integrate returned research | awaiting-resume | Operations and semantic GO; no researcher dispatch or central computation | [2026-10-05-fr02-LOP8-01-work.md](2026-10-05-fr02-LOP8-01-work.md) |
+| PINE02 | researcher / novel-structure synthesis | FR02 common target r1; opening structural attack | Extract a same-witness structural restriction coupling the compulsory positive nonseam low-height population to one integer root/genealogy/closure without packet assumptions | active | Offers analytic structural synthesis; seeks later independent audit of any claimed transfer | [2026-10-06-fr02-PINE02-01-work.md](2026-10-06-fr02-PINE02-01-work.md) |
 
 ## Optional provenance and review receipts
 
