@@ -85,3 +85,25 @@ N(82)=\sum_{\ell=1}^5\binom{82}{\ell}
 =29{,}126{,}359.
 \]
 No additional search or enumeration was performed.
+
+
+## Pre-execution addendum
+
+One analytic constant in RAVEN12-RB2 is also certified in the same bounded
+integer-arithmetic run:
+
+- with \(K=2^{71}\) and
+  \(q_*=2-\log_2(3+K^{-1})\), verify
+  \[
+  q_*/2-1/5>3/400.
+  \]
+- Exact integer predicate: after clearing the \(2^{-71}\) denominator, verify
+  \[
+  (3\cdot2^{71}+1)^{200}<2^{14517}.
+  \]
+  This is equivalent to \(3+2^{-71}<2^{317/200}\), which implies the displayed
+  \(q_*\) margin.
+- Numerical limits: one comparison of two positive integers below 3,000 bits.
+
+The addendum changes no mathematical search domain and is recorded before
+execution.
