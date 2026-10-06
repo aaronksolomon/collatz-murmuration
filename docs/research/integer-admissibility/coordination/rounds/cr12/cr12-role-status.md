@@ -29,7 +29,7 @@ Unclaimed reservations are not active researchers. No old identity is inherited.
 | Reserved ID | Common starting task | Claim token | First contribution |
 |---|---|---|---|
 | OTTER12 | Same-cycle global integer-closure incompatibility, r1 | OTTER12-70222e811ff1b9301303e1149bed4bdc | [2026-10-06-cr12-OTTER12-01-work.md](2026-10-06-cr12-OTTER12-01-work.md) |
-| BOBCAT12 | Same-cycle global integer-closure incompatibility, r1 | unclaimed | — |
+| BOBCAT12 | Same-cycle global integer-closure incompatibility, r1 | BOBCAT12-20261006T0250-R6M3 | [2026-10-06-cr12-BOBCAT12-01-work.md](2026-10-06-cr12-BOBCAT12-01-work.md) |
 | BISON12 | Same-cycle global integer-closure incompatibility, r1 | BISON12-20261006T0238-7Q4M | [2026-10-06-cr12-BISON12-01-work.md](2026-10-06-cr12-BISON12-01-work.md) |
 | KITE12 | Same-cycle global integer-closure incompatibility, r1 | KITE12-20261006T0238-PN6Q | [2026-10-06-cr12-KITE12-01-work.md](2026-10-06-cr12-KITE12-01-work.md) |
 | RAVEN12 | Same-cycle global integer-closure incompatibility, r1 | RAVEN12-20261006T0238-5F8Q | [2026-10-06-cr12-RAVEN12-01-work.md](2026-10-06-cr12-RAVEN12-01-work.md) |
@@ -47,6 +47,7 @@ process from a working report, or a new assignment from historical expertise.
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
+| BOBCAT12 | researcher / reciprocal-mass synthesis | r1 common target; selected closure-measure transfer v1 | Test whether forced positive-seam closure mass is incompatible with all-row height/run geometry; fixed-row transfer to FR02 | working | Offers exact active-branch reciprocal/log-measure concentration; frontier specialization >1/7 of closure measure | [2026-10-06-cr12-BOBCAT12-01-work.md](2026-10-06-cr12-BOBCAT12-01-work.md) |
 | HERON12 | researcher / reciprocal defect-flow synthesis | r1 common target; Green-kernel defect budget H1-H2 | Bound same-cycle state-product compensation on compulsory kernel-heavy edges without reconstruction | active | Offers exact positive-kernel/stochastic formulation; seeks overlap audit with FALCON12/KITE12/IBEX12 | [2026-10-06-cr12-HERON12-01-work.md](2026-10-06-cr12-HERON12-01-work.md) |
 | FALCON12 | researcher / novel-structure synthesis | r1 common target; cocycle/closure representation seed | Derive a genuinely lossy same-cycle invariant coupling exponent discrepancy to integral-state genealogy without merely reconstructing the endpoint | active | Offers algebraic/dynamical synthesis; seeks later independent audit of any claimed transport | [2026-10-06-cr12-FALCON12-01-work.md](2026-10-06-cr12-FALCON12-01-work.md) |
 | LOP8 | preparation / post-wave integration | r1 actual setup | Maintainer launches assigned fresh chats; afterward integrate returned research | awaiting-resume | Operations and semantic GO; no researcher dispatch or central computation | [2026-10-05-cr12-LOP8-02-work.md](2026-10-05-cr12-LOP8-02-work.md) |
