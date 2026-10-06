@@ -34,7 +34,7 @@ Unclaimed reservations are not active researchers. No old identity is inherited.
 | KITE12 | Same-cycle global integer-closure incompatibility, r1 | KITE12-20261006T0238-PN6Q | [2026-10-06-cr12-KITE12-01-work.md](2026-10-06-cr12-KITE12-01-work.md) |
 | RAVEN12 | Same-cycle global integer-closure incompatibility, r1 | RAVEN12-20261006T0238-5F8Q | [2026-10-06-cr12-RAVEN12-01-work.md](2026-10-06-cr12-RAVEN12-01-work.md) |
 | FALCON12 | Same-cycle global integer-closure incompatibility, r1 | unclaimed | — |
-| IBEX12 | Same-cycle global integer-closure incompatibility, r1 | unclaimed | — |
+| IBEX12 | Same-cycle global integer-closure incompatibility, r1 | IBEX12-20261006T0240-N4Q7 | [2026-10-06-cr12-IBEX12-01-work.md](2026-10-06-cr12-IBEX12-01-work.md) |
 | PUMA12 | Same-cycle global integer-closure incompatibility, r1 | PUMA12-20261006T0240-P7X4 | [2026-10-06-cr12-PUMA12-01-work.md](2026-10-06-cr12-PUMA12-01-work.md) |
 | ORCA12 | Same-cycle global integer-closure incompatibility, r1 | unclaimed | — |
 | HERON12 | Same-cycle global integer-closure incompatibility, r1 | unclaimed | — |
@@ -51,6 +51,7 @@ process from a working report, or a new assignment from historical expertise.
 | KITE12 | research / structure synthesis | CR12 common target r1; centered log-response bridge v0 | Test whether centered log correction yields a same-target order/correlation theorem beyond CRF-R64/R65 without endpoint reconstruction | working | Offers exact bridge/ordering formulation; independent audit after first mathematical claim | [2026-10-06-cr12-KITE12-01-work.md](2026-10-06-cr12-KITE12-01-work.md) |
 | BISON12 | researcher / novel-structure synthesis | r1 common target; checkpoint 0 claim | First exact same-target transport/conservation discriminator beyond reconstruction | active | Offers independent structural synthesis; exact transfers from peers welcome after first useful partial | [2026-10-06-cr12-BISON12-01-work.md](2026-10-06-cr12-BISON12-01-work.md) |
 | RAVEN12 | researcher / novel-structure synthesis | r1 common target; checkpoint 0 claim | Build a genuinely lossy same-cycle invariant coupling local exponent/height changes to global integer closure without endpoint reconstruction | active | Offers independent structural synthesis; seeks exact same-target transfer tests after first useful partial | [2026-10-06-cr12-RAVEN12-01-work.md](2026-10-06-cr12-RAVEN12-01-work.md) |
+| IBEX12 | researcher / novel-structure synthesis | r1 common target; checkpoint 0 claim | Test cyclic state-ratio/defect transport for a same-target inequality beyond telescoping closure | active | Offers independent convex/order synthesis; will compare exact transfers after first useful partial | [2026-10-06-cr12-IBEX12-01-work.md](2026-10-06-cr12-IBEX12-01-work.md) |
 | PUMA12 | researcher / novel-structure synthesis | r1 common target; checkpoint 0 claim | Seek a genuinely lossy cycle-level conservation law coupling exponent/height transport to integral state closure | active | Offers same-witness structural synthesis; seeks exact transfer tests after first useful partial | [2026-10-06-cr12-PUMA12-01-work.md](2026-10-06-cr12-PUMA12-01-work.md) |
 
 ## Optional provenance and review receipts
