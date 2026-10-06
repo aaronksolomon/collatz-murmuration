@@ -36,7 +36,7 @@ Unclaimed reservations are not active researchers. No old identity is inherited.
 | FALCON12 | Same-cycle global integer-closure incompatibility, r1 | FALCON12-20261006T0239-N8RX | [2026-10-06-cr12-FALCON12-01-work.md](2026-10-06-cr12-FALCON12-01-work.md) |
 | IBEX12 | Same-cycle global integer-closure incompatibility, r1 | IBEX12-20261006T0240-N4Q7 | [2026-10-06-cr12-IBEX12-01-work.md](2026-10-06-cr12-IBEX12-01-work.md) |
 | PUMA12 | Same-cycle global integer-closure incompatibility, r1 | PUMA12-20261006T0240-P7X4 | [2026-10-06-cr12-PUMA12-01-work.md](2026-10-06-cr12-PUMA12-01-work.md) |
-| ORCA12 | Same-cycle global integer-closure incompatibility, r1 | unclaimed | — |
+| ORCA12 | Same-cycle global integer-closure incompatibility, r1 | ORCA12-20261006T0240-9Q2K | [2026-10-06-cr12-ORCA12-01-work.md](2026-10-06-cr12-ORCA12-01-work.md) |
 | HERON12 | Same-cycle global integer-closure incompatibility, r1 | unclaimed | — |
 
 ## Actual participants
@@ -54,6 +54,7 @@ process from a working report, or a new assignment from historical expertise.
 | RAVEN12 | researcher / novel-structure synthesis | r1 common target; checkpoint 0 claim | Build a genuinely lossy same-cycle invariant coupling local exponent/height changes to global integer closure without endpoint reconstruction | active | Offers independent structural synthesis; seeks exact same-target transfer tests after first useful partial | [2026-10-06-cr12-RAVEN12-01-work.md](2026-10-06-cr12-RAVEN12-01-work.md) |
 | IBEX12 | researcher / novel-structure synthesis | r1 common target; checkpoint 0 claim | Test cyclic state-ratio/defect transport for a same-target inequality beyond telescoping closure | active | Offers independent convex/order synthesis; will compare exact transfers after first useful partial | [2026-10-06-cr12-IBEX12-01-work.md](2026-10-06-cr12-IBEX12-01-work.md) |
 | PUMA12 | researcher / novel-structure synthesis | r1 common target; checkpoint 0 claim | Seek a genuinely lossy cycle-level conservation law coupling exponent/height transport to integral state closure | active | Offers same-witness structural synthesis; seeks exact transfer tests after first useful partial | [2026-10-06-cr12-PUMA12-01-work.md](2026-10-06-cr12-PUMA12-01-work.md) |
+| ORCA12 | researcher / novel-structure synthesis | r1 common target; checkpoint 0 claim | Seek a genuinely lossy local-to-global arithmetic invariant coupling exponent/run pattern to integral state genealogy without endpoint reconstruction | active | Offers independent structural synthesis; exact same-target transfer tests welcome after first useful partial | [2026-10-06-cr12-ORCA12-01-work.md](2026-10-06-cr12-ORCA12-01-work.md) |
 
 ## Optional provenance and review receipts
 
