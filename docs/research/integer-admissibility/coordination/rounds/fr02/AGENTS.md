@@ -6,8 +6,8 @@ contract, not a chain of amendments. Maintainer authorized preparation on
 2026-10-05 using the reviewed LOP8 proposal and CEDAR12 refinements.
 LOP8 owns preparation; direction remains draft until explicit launch/invocation.
 Maintainer-authorized naming exception: ten fresh TREE02 IDs are reserved.
-These supersede animal naming for this round only. CEDAR02 is a new researcher,
-not the CEDAR12 preparation-reviewer lineage.
+These supersede animal naming for this round only. SPRUCE02 replaces the
+previously reserved CEDAR02 name to avoid confusion with CEDAR12.
 
 ## Identity, claims and ownership
 

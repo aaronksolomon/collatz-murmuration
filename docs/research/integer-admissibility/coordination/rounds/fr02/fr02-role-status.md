@@ -27,7 +27,7 @@ Unclaimed reservations are not active researchers. No old identity is inherited.
 | Reserved ID | Common starting task | Claim token | First contribution |
 |---|---|---|---|
 | MAPLE02 | Compulsory low-event population versus same-root closure, r1 | unclaimed | — |
-| CEDAR02 | Compulsory low-event population versus same-root closure, r1 | unclaimed | — |
+| SPRUCE02 | Compulsory low-event population versus same-root closure, r1 | unclaimed | — |
 | OAK02 | Compulsory low-event population versus same-root closure, r1 | unclaimed | — |
 | BIRCH02 | Compulsory low-event population versus same-root closure, r1 | unclaimed | — |
 | ELM02 | Compulsory low-event population versus same-root closure, r1 | unclaimed | — |
