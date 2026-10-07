@@ -93,3 +93,65 @@ external/paid job.
    numerical conclusion in a later theorem.
 
 Environment: local Python 3, standard library only.
+
+
+## Outcomes
+
+Execution completed within the preregistered box and method.
+
+Integrity checks:
+
+- all five \(H_m=2^E-3^T\) were positive and odd;
+- each exact continued fraction reconstructed \(H_m/2^E\);
+- convergent denominators were strictly increasing and terminated at \(2^E\);
+- no declared parameter triple had \(N\le10000\), so checkpoint 4's direct
+  residue scan had no applicable case;
+- no mismatch or nonmonotone good set occurred.
+
+Continued-fraction lengths for rungs \(m=1,\ldots,5\) were respectively
+
+\[
+90,\ 123,\ 167,\ 229,\ 284.
+\]
+
+The exact collision-free suffix thresholds are
+
+\[
+\boxed{
+\begin{array}{c|ccccccc}
+ &h=0&1&2&3&4&5&6\\ \hline
+m=1&38&39&40&41&42&43&44\\
+m=2&37&38&39&40&41&42&43\\
+m=3&39&40&41&42&43&44&45\\
+m=4&38&39&40&41&42&43&44\\
+m=5&40&41&42&43&44&45&46
+\end{array}}
+\]
+
+where an entry \(r_0\) means
+
+\[
+r\ge r_0
+\Longrightarrow
+\mu_m(N_{m,h,r})\ge\varepsilon_{m,h,r}.
+\]
+
+Equivalently, in compact form:
+
+\[
+\boxed{
+\begin{array}{c|c}
+m&\text{collision-free sufficient threshold}\\ \hline
+1&r\ge h+38\\
+2&r\ge h+37\\
+3&r\ge h+39\\
+4&r\ge h+38\\
+5&r\ge h+40.
+\end{array}}
+\]
+
+In every row the good \(r\)-values form exactly the displayed terminal
+interval through \(47\); there are no exceptional holes.
+
+These are exact integer-arithmetic outcomes of the preregistered rational
+rotation test.  No cycle, state, word or root enumeration was performed.
