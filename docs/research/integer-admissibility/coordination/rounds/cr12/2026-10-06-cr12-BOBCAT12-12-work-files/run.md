@@ -260,3 +260,95 @@ Report, for each ((m,h)), the first (r) at which this packing capacity is
 strictly below the required BOBCAT12-C31 earlier-start weight.  Verify
 monotonicity directly in the finite table; if it fails, report every exception.
 No new row, state, word, q-value, or root enumeration is authorized.
+
+
+## Packing-extension outcome
+
+The preregistered packing extension was re-executed after its publication.
+
+- Domain: unchanged 1,386 no-wrap triples.
+- For each triple, (q_0) was taken as the first principal convergent
+  denominator whose exact residual is strictly below the target interval
+  width.  By the best-approximation property this is the least possible
+  positive return denominator.
+- Capacity was
+  (C_{m pack}=1+lfloor N/q_0floor), or 1 if (q_0>N).
+- The finite exclusion predicate
+  (C_{m pack}2^{-h}
+   <6{,}365{,}600{,}000/333{,}000{,}000)
+  was monotone in r for every one of the 35 ((m,h)) rows.  No exception
+  occurred.
+
+First excluded r:
+
+| m \ h | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+|1|34|35|35|35|36|37|37|
+|2|36|36|36|36|37|37|37|
+|3|35|35|36|37|37|38|39|
+|4|36|36|36|37|37|38|39|
+|5|35|36|37|37|38|38|39|
+
+Representative immediately surviving boundary rows:
+
+| (m,h,r) | N | q0 | C_pack |
+|---|---:|---:|---:|
+|(1,0,33)|14,660,155,038|230,945,629|64|
+|(2,0,35)|5,497,558,139|231,717,979|24|
+|(3,0,34)|14,660,155,038|492,526,247|30|
+|(4,0,35)|9,162,596,899|349,233,705|27|
+|(5,0,34)|21,990,232,556|254,588,154|87|
+
+These are exact integer computations except for punctuation/formatting of the
+displayed integers.  No state, word, phase or orbit enumeration was performed.
+
+## Preregistered extension: Ostrowski / block-discrepancy capacity
+
+Before computing the stronger visit-capacity bound, extend the same finite
+domain and exact source rationals as follows.
+
+For each no-wrap triple, use the continued-fraction denominators (q_i) of
+(eta_m) to form the greedy Ostrowski decomposition
+
+[
+N=sum_i b_iq_i
+]
+
+with the standard digit constraints induced by the continued fraction.
+For an interval indicator (1_I), (I=[0,arepsilon)), use the
+Denjoy--Koksma bound on every (q_i)-block,
+
+[
+left|
+sum_{j=0}^{q_i-1}1_I(x+jeta_m)-q_iarepsilon
+ight|
+le2,
+]
+
+valid uniformly in the starting phase (x).  Concatenating the blocks gives
+the deterministic maximum-visit bound
+
+[
+C_{m DK}
+le
+leftlfloor Narepsilon+2sum_i b_iightfloor+1.
+]
+
+The computation will:
+
+1. construct the greedy denominator-block decomposition of each already
+   declared (N_{m,h,r});
+2. record (sum b_i);
+3. evaluate the displayed rational upper bound exactly;
+4. compare (C_{m DK}2^{-h}) with the same required
+   (6{,}365{,}600{,}000/333{,}000{,}000);
+5. report first excluded r for every ((m,h)), checking monotonicity.
+
+Validation:
+- for artificial small (Nle20{,}000) generated from the same five rotations,
+  directly enumerate orbit points for several starting phases and verify they
+  never exceed the computed DK upper bound;
+- this diagnostic validation does not enter the proof.
+
+No root/state/word enumeration, network call, package installation, or
+external job is authorized.
