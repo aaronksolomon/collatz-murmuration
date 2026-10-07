@@ -21,3 +21,10 @@
   no scan, search, randomness, floating-point decision, installation, external job,
   or expansion beyond this one row.
 - Checkpoint: append the exact sign/difference here before citing it in owned work.
+
+- Supplemental exact checks (same single-row derivation): verify
+  114208327604*753110839881 - 72057431991*1193652440098 = 6,
+  and
+  114208327604*137528045312 - 72057431991*217976794617 = 1.
+  These establish the two rational gaps used to upper- and lower-bound the
+  half-row logarithmic drift; no additional rows are examined.
