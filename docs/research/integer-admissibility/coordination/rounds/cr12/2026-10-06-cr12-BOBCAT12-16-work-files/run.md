@@ -98,3 +98,47 @@ No all-q scan except checkpoint 4 below.
 Append exact outcomes here before using them in a theorem.
 
 Environment: local Python 3 standard library only.
+
+
+## Outcomes
+
+Execution completed exactly on the preregistered active deep-renewal domain.
+
+Integrity checks:
+
+- all seven \(H=2^E-3^T\) were positive and odd;
+- every exact continued fraction reconstructed its source rational;
+- convergent denominators strictly increased and terminated at \(2^E\);
+- no applicable case had \(N\le10000\), so the direct-scan checkpoint had no
+  case to execute;
+- there were no failed triples and no exceptional holes.
+
+Continued-fraction lengths for
+\(T=653,706,759,812,865,918,971\) were
+
+\[
+620,\ 640,\ 685,\ 744,\ 763,\ 842,\ 931.
+\]
+
+Most importantly,
+
+\[
+\boxed{
+\text{every preregistered triple }
+0\le h\le6,\quad h+40\le r\le47
+\text{ is collision-free on all seven }k=3\text{ rungs}.
+}
+\]
+
+Equivalently, for every such \((T,h,r)\),
+
+\[
+\min_{1\le q\le N_{T,h,r}}\|q\beta_T\|
+\ge
+c_T2^{h-r-2}.
+\]
+
+Thus each exact \(k=3\) rung contains at most one passing BOBCAT earlier start
+on the active deep-renewal branch.
+
+No cycle, state, exponent-word or root enumeration was performed.
