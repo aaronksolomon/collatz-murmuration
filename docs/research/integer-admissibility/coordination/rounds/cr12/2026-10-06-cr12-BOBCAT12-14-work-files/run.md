@@ -91,3 +91,59 @@ No loop over all \(q\le N\) except the checkpoint below.
    in a later theorem.
 
 Environment: local Python 3, standard library only.
+
+
+## Outcomes
+
+Execution completed inside the preregistered six-rational box.
+
+Integrity:
+
+- every \(H=2^E-3^T\) was positive and odd;
+- every continued fraction reconstructed its source rational exactly;
+- all convergent denominators strictly increased and terminated at \(2^E\);
+- no applicable table case had \(N\le10000\), so the direct-scan checkpoint
+  had no case to execute;
+- no mismatch, exception, or nonmonotone good set occurred.
+
+Continued-fraction lengths for the six \(k=2\) rungs were
+
+\[
+310,\ 364,\ 429,\ 465,\ 532,\ 559.
+\]
+
+The exact collision-free threshold table is
+
+\[
+\boxed{
+\begin{array}{c|ccccccc}
+T&h=0&1&2&3&4&5&6\\ \hline
+347&38&39&40&41&42&43&44\\
+400&39&40&41&42&43&44&45\\
+453&38&39&40&41&42&43&44\\
+506&39&40&41&42&43&44&45\\
+559&38&39&40&41&42&43&44\\
+612&39&40&41&42&43&44&45
+\end{array}}
+\]
+
+where an entry \(r_0\) means every \(r\ge r_0\) in the declared domain is
+collision-free.  Equivalently:
+
+\[
+\boxed{
+\begin{array}{c|c}
+T&\text{collision-free threshold}\\ \hline
+347&r\ge h+38\\
+400&r\ge h+39\\
+453&r\ge h+38\\
+506&r\ge h+39\\
+559&r\ge h+38\\
+612&r\ge h+39.
+\end{array}}
+\]
+
+Each good set is exactly the displayed suffix through \(r=47\); there are no
+holes.
+
+No cycle, state, word or root enumeration was performed.
