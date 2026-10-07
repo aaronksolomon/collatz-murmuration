@@ -28,3 +28,21 @@
   114208327604*137528045312 - 72057431991*217976794617 = 1.
   These establish the two rational gaps used to upper- and lower-bound the
   half-row logarithmic drift; no additional rows are examined.
+
+
+## Outcome
+
+Executed exactly the preregistered integer/rational checks.
+
+- Determinant to the certified lower convergent:
+  114208327604*753110839881 - 72057431991*1193652440098 = 6.
+- Determinant to the FR02 upper row:
+  114208327604*137528045312 - 72057431991*217976794617 = 1.
+- The exact comparison
+  L > 2^71 + 137528045312/3
+  is true.
+- Exact positive difference:
+  L - 2^71 - 137528045312/3
+  = 246376813308841893822883 / 840 > 0.
+
+No floating-point value was used for a decision.
