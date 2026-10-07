@@ -1,0 +1,176 @@
+{
+  "identity": "OTTER12",
+  "claim_token": "OTTER12-70222e811ff1b9301303e1149bed4bdc",
+  "repository": "aaronksolomon/Collatz_Project",
+  "state": "awaiting-resume",
+  "kind": "unexpected-main-deletion",
+  "first_missing_read_head": "7aad355adacbca44cbad2ffa722c002d7f1d89d6",
+  "deletion_commit": "847cc61b559f538282bb04ced9bdfdc712645179",
+  "intact_parent": "e505eac4ba8004d481e38fd6081319fd2ba04eca",
+  "last_OTTER_main_publication": "f8eee7a3d48b3727bdd3ef98055b93ef7904efd7",
+  "last_OTTER_work_blob": "189877c03866352ee9ef9e388fd2d3d49955abdc",
+  "contract_blob": "63672fd3b6fef83d2c033cf44f149e7f2c0b6067",
+  "intact_files": 5601,
+  "deletion_commit_files": 2,
+  "removed_file_count": 5599,
+  "removed_CR12": 121,
+  "removed_FR02": 96,
+  "removed_owned_files": [
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/code/dyadic_order_controls.py",
+      "sha": "ca912ae12f48c132a48cd71dab7cd281a09362c8"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/evidence/alias-update-independent-audit.md",
+      "sha": "f24d59531542e547d72d1a9d9e0aa3cdb7ac6c2a"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/evidence/bidirectional-run-independent-audit.md",
+      "sha": "5e74633616dff719d7ecf9fb30557aef4db56e26"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/evidence/final-mr-sharpenings-audit.md",
+      "sha": "faddcbf4b7de9d45227592ba82b1fd2497f6ce34"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/evidence/ibex-kite-md-independent-audit.md",
+      "sha": "e51ee0a88ed81d2a04fb1a094ec123e34da47e1f"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/evidence/ibex-selected-corridor-independent-audit.md",
+      "sha": "d686478be7c6b7c1b8eaa5af4eb4fed616241597"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/evidence/kite-hso10-12-independent-audit.md",
+      "sha": "d5de89ead72bf590cb60b047a4fd5544017972ea"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/evidence/kite-hso9-independent-audit.md",
+      "sha": "0717e56b6a5506cfec0a75a760787ae4e4dbf345"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/evidence/local-shadow-independent-audit.md",
+      "sha": "5e7f07ae3b6ad043f30b38542e5e3555e1f8af88"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/evidence/local-shadow-original.txt",
+      "sha": "94c0aa5049262fc876b47a20c88f3bd69c4c9bc3"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/evidence/local-shadow-prior-comparison.md",
+      "sha": "daf1e787f89a182fc06032be4ab45d3860e4b574"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/evidence/maple-difference-prior-review.md",
+      "sha": "d6953d060b3a31f78b45779304c3efa859e8e900"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/evidence/mechanical-denominator-and-controls.md",
+      "sha": "6ed61e1bf631258bb063ec1086130a251b65b42e"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/evidence/mechanical-independent-audit.md",
+      "sha": "73fd4ed8bf2db4e0e7c4abe89f12ffb57f3600b7"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/evidence/mr-independent-audit.md",
+      "sha": "da8e9f8d381a3ec55014abefafa908f7cb286f6b"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/evidence/oak-harmonic-independent-audit.md",
+      "sha": "fa438fe06cfb1488b4108a6ace4c988071776e8d"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/evidence/orca-run-prior-independent-audit.md",
+      "sha": "ca8ead83f2d121f829dbc6486a23506f361f60da"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/evidence/pair-transport-generalization.md",
+      "sha": "cc5a1192846ad5b3742f852ef7c941a6454ab7b6"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/evidence/pair-valuations-independent-audit.md",
+      "sha": "ad9dbcfc306e2f8df22ca0c77fc39088e2edbec0"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/evidence/puma-independent-audit.md",
+      "sha": "f601c49d4a21fa2921586c53043dc99cfe759afe"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/evidence/puma-run-independent-audit.md",
+      "sha": "954a68114668a9d765e1fb35e3b38422cb3c54da"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/evidence/selected-renewal-mass.md",
+      "sha": "898b6c750746a13105ca8f6325a45038e3a45f27"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/evidence/shifted-lattice-mr-independent-audit.md",
+      "sha": "6358a9a8b165a38335996089e57374b383aff39a"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/evidence/shifted-lattice-original.txt",
+      "sha": "9803532f71fd36e3fa7aeba32fa7bdb40320f46a"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/evidence/slope-run-independent-audit.md",
+      "sha": "e5583522a2ecc143a0d84c5be50f15e9c16ab5d6"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/evidence/two-sided-run-proof.md",
+      "sha": "6c35c3a7c58fbff6e72bc4167ab14e9f151b12e2"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/results/order-controls.json",
+      "sha": "a37a942123c34a3657b75cf6b3f587faa73455e5"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-files/run.md",
+      "sha": "76bbe9ce9752eaa87445f740a2e801dce3726fb9"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/2026-10-06-cr12-OTTER12-01-work.md",
+      "sha": "189877c03866352ee9ef9e388fd2d3d49955abdc"
+    }
+  ],
+  "removed_round_runtime": [
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/AGENTS.md",
+      "sha": "63672fd3b6fef83d2c033cf44f149e7f2c0b6067"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/cr12-direct.md",
+      "sha": "a90cf2897a45af2cf8ebb1ef3ed7146b8ec4f4d5"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/cr12/cr12-prior-map.md",
+      "sha": "2228b63cba1419aa6d955b7cba0bc724fe6ab96c"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr02/AGENTS.md",
+      "sha": "6651f445567c4c3e855fa99885a1ac4e2c2dfa60"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr02/fr02-direct.md",
+      "sha": "c58ea2b48bbd69749294a8dd021af32f78776170"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr02/fr02-prior-map.md",
+      "sha": "a8539a00f7252fef720dbcab9099835a29130843"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr02/fr02-role-status.md",
+      "sha": "ae65a6407ae02afb38a9b510938e940113a06d0a"
+    }
+  ],
+  "tree_response_truncated": false,
+  "publication_action": "M7 main publication aborted during current-head reads before tree/commit/ref mutation. Preserve only owned changes and exact owned return row on an isolated branch from intact_parent; do not restore peer paths on main.",
+  "remaining_missing_at_observed_head": {
+    "total": 215,
+    "CR12": 119,
+    "FR02": 96,
+    "OTTER12": 29
+  },
+  "note": "The deletion commit removed 5599 paths. Subsequent main history restored much of the repository; the separate observed-head counts describe the remaining loss.",
+  "preservation_branch": "otter12/cr12-01-awaiting-resume-70222e81"
+}
