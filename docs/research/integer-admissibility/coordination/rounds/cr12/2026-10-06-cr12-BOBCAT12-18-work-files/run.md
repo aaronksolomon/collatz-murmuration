@@ -73,3 +73,55 @@ At most \(20\times7=140\) comparisons.  No state/word/cycle enumeration,
 network, installation or external job.
 
 Append outcomes here before theorem use.
+
+
+## Outcomes
+
+Execution completed exactly on the 20 preregistered exceptional cells.
+
+Integrity checks:
+
+- \(3H\bmod2^{2024}\) was nonzero and odd;
+- its exact continued fraction reconstructed the source rational;
+- convergent denominators strictly increased and terminated at \(2^{2024}\);
+- no declared \(Q\)-value was at most \(10000\), so the direct-scan checkpoint
+  had no applicable case;
+- every cell obtained a certified packing bound with \(p\le3\); no
+  preregistered failure occurred.
+
+The continued-fraction length of
+\[
+(3H\bmod2^{2024})/2^{2024}
+\]
+was \(1164\).
+
+For every height \(h\), the result depends only on \(r-h\):
+
+\[
+\boxed{
+\begin{array}{c|c|c}
+r-h&\text{capacity in each allowed }n\bmod3\text{ class}
+&\text{total actual-start capacity}\\ \hline
+40&2&4\\
+41&1&2\\
+42&1&2.
+\end{array}}
+\]
+
+At offset \(40\), the \(p=2\) test fails but \(p=3\) passes.
+At offsets \(41,42\), the \(p=2\) test already passes.
+
+Combined with BOBCAT12/17's ordinary singleton result, the exact \(T=1277\)
+capacity on the active deep-renewal domain is therefore
+
+\[
+\boxed{
+\operatorname{cap}_{1277}(h,r)\le
+\begin{cases}
+4,&r=h+40,\\
+2,&r=h+41\text{ or }h+42,\\
+1,&r\ge h+43.
+\end{cases}}
+\]
+
+No cycle, state, exponent-word or root enumeration was performed.
