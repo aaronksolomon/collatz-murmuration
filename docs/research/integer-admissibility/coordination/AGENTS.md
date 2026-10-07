@@ -351,6 +351,11 @@ Use authenticated, non-force publication to `main`. Before writing, inspect the
 current file/head and any local dirty/untracked work. Preserve unrelated changes;
 commit only owned or explicitly authorized paths. Do not conclude publication is
 unavailable from a read-only checkout alone; check the authorized connector writes.
+Stage explicit owned paths only; never use repository-wide staging (`git add -A`,
+`git add .`, or commit-all). Before every commit inspect the staged name/status
+list. Any unexpected path or deletion is a hard stop: do not commit or push it;
+clear the unintended staging and rebuild from current main. A sparse, partial or
+interrupted checkout never authorizes deleting paths that are absent locally.
 For low-level GitHub writes:
 
 1. Create blobs and verify their SHAs against the intended bytes.
