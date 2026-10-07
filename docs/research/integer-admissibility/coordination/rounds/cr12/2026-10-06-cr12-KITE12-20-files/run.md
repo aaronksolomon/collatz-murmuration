@@ -25,3 +25,33 @@
   - if the (a=16) inequality passes, prove a source-local CFO one-step extension and its doubled-row mismatch consequence;
   - if it fails, record the exact nonfiring boundary and do not tune constants or search larger approximants.
 - Checkpoint state before execution: preregistered; no outcome yet.
+
+
+## Outcome
+
+Executed exactly the preregistered two-comparison `fractions.Fraction` calculation using the repository's 40-term atanh enclosure formulas.
+
+Results:
+
+- `a16_pass = True`
+- `a15_pass = False`
+- exact-enclosure margin
+  [
+  M_+=0.541742995453721ldots
+  ]
+- threshold at (a=16):
+  [
+  rac{1620}{187cdot16}
+  =0.541443850267380ldots
+  ]
+- threshold at (a=15):
+  [
+  rac{1620}{187cdot15}
+  =0.577540106951872ldots
+  ]
+
+The exact rational difference (M_+-1620/(187cdot16)) is positive; the corresponding (a=15) difference is negative.
+
+Disposition: (a=16) is the smallest integer alphabet gcd certified by this exact argument to put the target row-slope gap below the next upper semiconvergent gap. No further candidate, approximant, constant tuning, or search was performed.
+
+Important scope correction made after the check: this comparison extends the **row-slope/best-approximation denominator lock**, not BISON CFO-A's arbitrary-block endpoint-order theorem. The latter still depends on a local correction-product bound and is not claimed here.
