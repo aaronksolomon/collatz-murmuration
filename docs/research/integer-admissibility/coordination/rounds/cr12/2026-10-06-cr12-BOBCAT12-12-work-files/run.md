@@ -155,3 +155,108 @@ interval through \(47\); there are no exceptional holes.
 
 These are exact integer-arithmetic outcomes of the preregistered rational
 rotation test.  No cycle, state, word or root enumeration was performed.
+
+
+## Outcome
+
+Execution completed on the preregistered domain.
+
+### Integrity checks
+
+- All five (H=2^E-3^T) values were positive and odd.
+- Exact continued fractions reconstructed (H/2^E) exactly.
+- Convergent denominators were strictly increasing and terminated at (2^E).
+- The continued-fraction lengths were:
+  - m=1: 90
+  - m=2: 123
+  - m=3: 167
+  - m=4: 229
+  - m=5: 284.
+- There were no preregistered parameter triples with (Nle10{,}000), so the
+  direct-small-(N) cross-check clause had no instances.  Independent spot
+  scans at generic (Nle10{,}000) agreed with the convergent record rule;
+  these spot scans are diagnostic only and are not used as mathematical
+  evidence.
+- Number of no-wrap triples evaluated: 1,386.
+
+### Exact collision-free threshold table
+
+Writing (s=r-h), collision-free means
+
+[
+min_{1le qle N}|qeta_m|ge c_m2^{-s-2}.
+]
+
+The exact threshold is:
+
+| m | T | E | first collision-free s |
+|---:|---:|---:|---:|
+| 1 | 94 | 149 | 38 |
+| 2 | 147 | 233 | 37 |
+| 3 | 200 | 317 | 39 |
+| 4 | 253 | 401 | 38 |
+| 5 | 306 | 485 | 40 |
+
+For every larger s in the declared parameter box the conclusion remains true:
+the index-span (N) decreases and the target interval shrinks.
+
+### Boundary certificates
+
+The following records use (h=0,r=s); all other heights with the same
+(s=r-h) have the identical normalized comparison.
+
+| m | s | N | best convergent q | residual / target | collision-free |
+|---:|---:|---:|---:|---:|:---|
+|1|37|916259690|782737152|0.03265876485|no|
+|1|38|458129845|230945629|22.27756876|yes|
+|2|36|2748779070|2396108291|0.3213731962|no|
+|2|37|1374389535|231717979|2.379702514|yes|
+|3|38|916259690|492526247|0.7019845007|no|
+|3|39|458129845|335485044|32.36296706|yes|
+|4|37|2290649225|349233705|0.5650472834|no|
+|4|38|1145324613|349233705|1.130094567|yes|
+|5|39|687194768|639536303|0.9096709372|no|
+|5|40|343597384|254588154|34.27024894|yes|
+
+The comparison itself was performed with exact integer residuals
+
+[
+min(qHmod2^E, 2^E-(qHmod2^E))
+]
+
+against (c_m2^{E-s-2}); the decimal ratios above are presentation only.
+
+### Disposition
+
+This finite arithmetic check supports only BOBCAT12-C36's collision-free
+high-renewal pruning.  It does not enumerate target states or prove row
+exclusion.  The immediately lower (s)-level fails the collision-free
+criterion on every rung and is retained.
+
+## Preregistered extension for the packing refinement
+
+Before computing any packing conclusion, extend the same bounded check as
+follows; the domain and five source rationals are unchanged.
+
+For every already-declared no-wrap triple, find
+
+[
+q_0=min{qge1:|qeta_m|<arepsilon_{m,h,r}}.
+]
+
+Use the first principal convergent whose exact residual is below the threshold.
+The best-approximation theorem implies no smaller positive denominator can
+pass.  Record the deterministic packing capacity
+
+[
+C_{m pack}=1+leftlfloor N/q_0ightfloor
+]
+
+(with (C_{m pack}=1) when (q_0>N)).  Compare the conservative clock
+capacity (C_{m pack}2^{-h}) to the required
+(6{,}365{,}600{,}000/333{,}000{,}000).
+
+Report, for each ((m,h)), the first (r) at which this packing capacity is
+strictly below the required BOBCAT12-C31 earlier-start weight.  Verify
+monotonicity directly in the finite table; if it fails, report every exception.
+No new row, state, word, q-value, or root enumeration is authorized.
