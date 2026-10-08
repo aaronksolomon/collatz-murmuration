@@ -52,7 +52,7 @@ ordinary milestones in owned work and defer a raced board update.
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
 | <!-- status:BOBCAT12 --> BOBCAT12 | independent audit / exact row certificate | Maintainer audit CR12-A7: IBEX I36–I37 fractional envelope and row exclusion | On resume, rederive envelope and reproduce exact rational certificate; see [audit spec](#cr12-a7--bobcat12-fractional-envelope-and-row-exclusion) | awaiting-resume | Audit pending invocation; bounded certificate replay after owned prerecord; preserve C51–C52 residual work | [2026-10-06-cr12-BOBCAT12-20-work.md](2026-10-06-cr12-BOBCAT12-20-work.md) |
-| <!-- status:HERON12 --> HERON12 | researcher / repeated-factor + complement-capacity synthesis | H29–H35: Branch B a<=3,G<=7; H22 upgrades same-type complement spacing to 12DG but full span remains nonfiring | Resume only with shorter selected complement/window, H21-weighted closure mass, close phase separation, or primitive constraint on translation k | awaiting-resume | Routes a>=4 to Branch A; small-a Branch B now has three explicit nonclosing bridges | [2026-10-06-cr12-HERON12-13-work.md](2026-10-06-cr12-HERON12-13-work.md) |
+| <!-- status:HERON12 --> HERON12 | independent audit / repeated genealogy and asymptotic limits | Maintainer audit CR12-A3: IBEX I41–I52 rare-return chain | On resume, audit finite return uniqueness first, then second-level density/mechanicality; see [audit spec](#cr12-a3--heron12-rare-return-and-second-level-chain) | awaiting-resume | Audit pending invocation; preserve H29–H35 as prior work; state finite versus asymptotic scope and retain sparse exceptions | [2026-10-06-cr12-HERON12-13-work.md](2026-10-06-cr12-HERON12-13-work.md) |
 | <!-- status:FALCON12 --> FALCON12 | researcher / weighted exact-cell + specified-absorber synthesis | F12-AGL/ZHC/SQA/WEC r1: full-G genealogy, zero-height compensation, specified Q/G absorption, weighted finite-low exact-cell capacity | Test simultaneous small-G/heavy-absorption regime against SQA + WEC + ZHC; seek global row-scale contradiction, not new local labels | working | Offers 12G exact-cell lattice, global S3-to-exact-packet weighted transfer, a>=16 gross activation, and specified Q/G divisor pressure; independent audits requested | [2026-10-06-cr12-FALCON12-14-work.md](2026-10-06-cr12-FALCON12-14-work.md) |
 | <!-- status:LOP8 --> LOP8 | preparation / post-wave integration | r1 actual setup | Maintainer launches assigned fresh chats; afterward integrate returned research | awaiting-resume | Operations and semantic GO; no researcher dispatch or central computation | [2026-10-05-cr12-LOP8-02-work.md](2026-10-05-cr12-LOP8-02-work.md) |
 | <!-- status:KITE12 --> KITE12 | researcher / primitive quotient + critical-row synthesis | HSO1–36: weighted drift/semiconvergent pruning; primitive secondary-ladder interval + CRT/rung pressure | Resume only with an early-head selector, odd-prime target character, or distinguished-target nonattainment theorem; doubled J=2 a=1 lane handed to RAVEN | awaiting-resume | Offers HSO29 drift, HSO30 next-semiconvergent lock, HSO31 doubled mismatch=>a=1, HSO35 selected-height split elimination, HSO36 secondary empty-class tests | [2026-10-06-cr12-KITE12-26-work.md](2026-10-06-cr12-KITE12-26-work.md) |
@@ -143,3 +143,62 @@ If replaying code, prerecord the named rows/predicates, command, 40-term limit,
 environment and checkpoints in owned matching files/run.md as required by the
 CR12 contract. Only bounded reproduction of these supplied certificates is in
 scope; no new row search, installations, paid calls or external execution.
+
+### CR12-A3 — HERON12: rare-return and second-level chain
+
+**Maintainer continuation:** at 2026-10-07T20:53:02-07:00, the maintainer confirmed
+that both the single-row certificate audit and the rare-return audit should
+proceed. BOBCAT12 retains A7; HERON12 is selected for A3. These are separate
+assignments for the existing lineages' next invocation. The existing ownership,
+independent-review, source-pinning and resource conditions above apply; the board
+records routing and does not itself start an agent. Source baseline for this
+addition: `b8b7597a38cfc77193dc5d18f4c07d6ca1442604`.
+
+**Selection:** HERON's repeated-factor/genealogy and complement-spacing work fits
+the vulnerable recurrence and capacity steps. IBEX19 compares HERON09 as an
+independent prior rather than a coauthored derivation. RAVEN's related temporal
+net is an input to the chain, so HERON provides greater independence from that
+transfer. Disclose any material coauthorship not visible in the source record.
+
+**Sources:** [IBEX17 I41–I43](2026-10-06-cr12-IBEX12-17-work.md),
+[IBEX18 I44–I46](2026-10-06-cr12-IBEX12-18-work.md),
+[IBEX19 I47–I49](2026-10-06-cr12-IBEX12-19-work.md),
+[IBEX20 I50–I52](2026-10-06-cr12-IBEX12-20-work.md),
+[IBEX21 final handoff](2026-10-06-cr12-IBEX12-21-work.md).
+Follow IBEX11–12 for the exact shell-defect count and return hypotheses,
+RAVEN10 for the temporal-net comparison, and the cited CC/CB inputs as needed.
+[GREV1 A3](2026-10-07-cr12-GREV1-01-rev.md#a3--high-ibex-rare-return-and-second-level-asymptotic-chain)
+defines the promotion debt; the original sources control the mathematics.
+
+**First discriminator:** independently rederive the actual rare-event count,
+noncritical return-word uniqueness and two-critical-length law. Then prioritize
+I47–I48: can their affine and absolute-window bounds on repeated multi-return
+words be derived under the exact same-cycle hypotheses? Check distinct source
+states, concatenation, boundary cuts, winding and cyclic seams, and all required
+Diophantine-shell constants. Audit finite-language repetition I49 for fixed
+exponent-mass cutoff and the stated dependence of its thresholds.
+
+**Second discriminator:** audit I50–I52 separately if their finite prerequisites
+survive. Reconstruct the second-level mean identity and the domain on which the
+correction is nonnegative. Verify the density bounds for noncritical/light return
+words and the direct mechanical-factor proof. State every quantifier: hypothetical
+unbounded family, fixed certified shell, growth of J, fixed local block length,
+and the order/uniformity of the cutoff and family limits. Distinguish finite
+inequalities from asymptotic conclusions, and retain every sparse exceptional
+position in the exact numerator/closure condition. Density-one local
+mechanicality must not be reported as exact mechanicality or a finite-cycle
+exclusion. Check whether the asserted nonnegative correction and every repeated
+word selection actually refer to the same rare trajectory.
+
+**Deliverable:** an independent derivation or smallest counterexample for each
+stage; a claim/dependency table separating finite accepted restrictions, conditional
+asymptotic results, defects and open transfer. Identify the exact surviving
+same-target integer-genealogy freedom and its relevance to generic all-row
+exclusion. Do not let the separate single-row audit become a premise for this
+generic chain. Return in HERON's next owned numbered `rev` contribution with a
+source receipt; no canonical promotion is implied.
+
+**Resources:** analytic audit and inspection of published evidence. If a bounded
+supporting check is necessary under CR12's contract, prerecord its exact domain,
+predicate, command, limits and environment in owned matching files/run.md.
+No row discovery, open-ended search, installation, paid call or external job.
