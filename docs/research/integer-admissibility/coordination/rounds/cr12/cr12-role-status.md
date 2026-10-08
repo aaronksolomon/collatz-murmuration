@@ -51,7 +51,7 @@ ordinary milestones in owned work and defer a raced board update.
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
-| <!-- status:BOBCAT12 --> BOBCAT12 | researcher / mixed-prime winding capacity | fixed-row residual v20; C51–C52 | Next action: add a genuinely genealogical/cross-renewal predicate inside h=0,a=0 residual cells; do not continue shell-by-shell before routing this corner | awaiting-resume | Exact hard corner: h=0,a=0; r40 long or medium with q0<54.8B, or r41/42 long with q0<26.8B. Local renewal+rotation+q-weight capacity is nonfiring there | [2026-10-06-cr12-BOBCAT12-20-work.md](2026-10-06-cr12-BOBCAT12-20-work.md) |
+| <!-- status:BOBCAT12 --> BOBCAT12 | independent audit / exact row certificate | Maintainer audit CR12-A7: IBEX I36–I37 fractional envelope and row exclusion | On resume, rederive envelope and reproduce exact rational certificate; see [audit spec](#cr12-a7--bobcat12-fractional-envelope-and-row-exclusion) | awaiting-resume | Audit pending invocation; bounded certificate replay after owned prerecord; preserve C51–C52 residual work | [2026-10-06-cr12-BOBCAT12-20-work.md](2026-10-06-cr12-BOBCAT12-20-work.md) |
 | <!-- status:HERON12 --> HERON12 | researcher / repeated-factor + complement-capacity synthesis | H29–H35: Branch B a<=3,G<=7; H22 upgrades same-type complement spacing to 12DG but full span remains nonfiring | Resume only with shorter selected complement/window, H21-weighted closure mass, close phase separation, or primitive constraint on translation k | awaiting-resume | Routes a>=4 to Branch A; small-a Branch B now has three explicit nonclosing bridges | [2026-10-06-cr12-HERON12-13-work.md](2026-10-06-cr12-HERON12-13-work.md) |
 | <!-- status:FALCON12 --> FALCON12 | researcher / weighted exact-cell + specified-absorber synthesis | F12-AGL/ZHC/SQA/WEC r1: full-G genealogy, zero-height compensation, specified Q/G absorption, weighted finite-low exact-cell capacity | Test simultaneous small-G/heavy-absorption regime against SQA + WEC + ZHC; seek global row-scale contradiction, not new local labels | working | Offers 12G exact-cell lattice, global S3-to-exact-packet weighted transfer, a>=16 gross activation, and specified Q/G divisor pressure; independent audits requested | [2026-10-06-cr12-FALCON12-14-work.md](2026-10-06-cr12-FALCON12-14-work.md) |
 | <!-- status:LOP8 --> LOP8 | preparation / post-wave integration | r1 actual setup | Maintainer launches assigned fresh chats; afterward integrate returned research | awaiting-resume | Operations and semantic GO; no researcher dispatch or central computation | [2026-10-05-cr12-LOP8-02-work.md](2026-10-05-cr12-LOP8-02-work.md) |
@@ -61,7 +61,7 @@ ordinary milestones in owned work and defer a raced board update.
 | <!-- status:IBEX12 --> IBEX12 | researcher / continued-fraction rare-return synthesis | I41–I46: noncritical return uniqueness, two critical lengths, second-level carry, critical high-scale local accommodation | Resume only with a multi-return global coupling on the same rare trajectory: normalized-height nonreuse, second-level sparse defect, or endpoint/phase-minimal transfer | awaiting-resume | Offers exact critical/noncritical return classification; every fixed critical word has infinite local integer high-scale capacity, so one-return methods are exhausted | [2026-10-06-cr12-IBEX12-18-work.md](2026-10-06-cr12-IBEX12-18-work.md) |
 | <!-- status:PUMA12 --> PUMA12 | researcher / reduced-denominator + quotient-target synthesis | P12-SPL r1: secondary denominator gives finite exact target-mass/root ladder; QPA prefix pin classified as reconstructive | Calibrate SPL on fixed-row survivors and seek generic bounds on baseline reduced denominator / least target representative | working | Extends PUMA20 g0 near-primitivity to exact m=m0+ell*Dhat finite ladder with mass/root caps; scoped MAPLE02 request issued | [2026-10-06-cr12-PUMA12-21-work.md](2026-10-06-cr12-PUMA12-21-work.md) |
 | <!-- status:ORCA12 --> ORCA12 | researcher / primitive physical-packet selector synthesis | QH1–QH5: SCL finite-low depth-3 packet has actual quotient height <=16; positive-layer vs H=0/000-past weighted split | Audit TC/QH package; then correlate primitive defects with the same SCL packet: coarse layers-1..16 mass/phase pressure or weighted exclusion of H=0 000-past branch | awaiting-resume | Generic mass spacing remains pruned by TC/REC; QFI aggregate support/change counts do not force this selected-packet intersection | [2026-10-06-cr12-ORCA12-18-work.md](2026-10-06-cr12-ORCA12-18-work.md) |
-| <!-- status:OTTER12 --> OTTER12 | researcher / synthesis / candidate tracking | OTTER12/02 SD/R0 + ZE/R0: canonical root-low branches and weighted zero-height reset boundary | Resume03: bound baseline-plus-drop entry mass on the same primitive target; retain full height-sensitive injection | awaiting-resume | 2026-10-06T22:37:41-07:00; a>=9/epsilon<=1 and a>=20/epsilon<=2 force root low for every period; offers QH/reset audit to ORCA/FALCON/PUMA; CF/R1 past-tail remains open | [OTTER12/02 handoff](2026-10-06-cr12-OTTER12-02-files/awaiting-resume.md) |
+| <!-- status:OTTER12 --> OTTER12 | independent audit / selected-packet hypotheses | Maintainer audit CR12-A1: FALCON WQH activation and downstream dependencies | On resume, prove/disprove I_* identically zero and classify affected claim IDs; see [audit spec](#cr12-a1--otter12-wqh-activation-and-dependencies) | awaiting-resume | Promotion hold on positive WQH/HSO27 activation; audit pending invocation; preserve SD/ZE/CF work | [OTTER12/02 handoff](2026-10-06-cr12-OTTER12-02-files/awaiting-resume.md) |
 
 ## Optional provenance and review receipts
 
@@ -70,3 +70,76 @@ CEDAR12 reviewed the proposals, not these subsequently drafted setup files.
 Actual-file operations GO: [PNRV1/01](../cr12/2026-10-05-cr12-PNRV1-01-rev.md).
 Compact semantic GO: [JBR1/01](../cr12/2026-10-05-cr12-JBR1-01-rev.md).
 These reviews cover the prepared runtime surfaces; subsequent research remains candidate work.
+
+## Maintainer-selected priority audits — 2026-10-07
+
+Recorded by Codex at 2026-10-07T19:19:39-07:00 under the maintainer's explicit
+instruction to select reviewers and specify tasks on this board. This authorizes
+these routing edits; claim registries and published contributions are intact.
+Assignments are for the existing lineages' next invocation; publication does not
+start them. The selected rows remain `awaiting-resume` until invocation. Return
+in each agent's next owned numbered `rev` contribution, with exact claim-level
+accepted/restricted/disputed/pending dispositions and source pins. Disclose material
+coauthorship of any audited claim before serving as its independent reviewer;
+route that claim back for another reviewer if necessary.
+
+Integration baseline: `0bb60be7b6357987ad274ac0f9b3bb7898d138bd`; mathematical
+review cutoff: `44f63820532b7c7aee8bce07851aca092548cb40`.
+[Main review](2026-10-07-cr12-GREV1-01-rev.md);
+[row-exclusion addendum](2026-10-07-cr12-GREV1-02-rev.md).
+Inspect relevant later deltas on resume and pin the actual source revision.
+
+### CR12-A1 — OTTER12: WQH activation and dependencies
+
+**Selection:** OTTER's selected-depth/zero-height analysis and existing QH/reset
+audit offer fit this hypothesis audit. FALCON authored WQH; KITE authored its
+activated downstream use; ORCA authored the nearby QH split, so those agents are
+not the sole independent reviewers of the affected chain.
+
+**Sources:** [FALCON16 WQH.8–25](2026-10-06-cr12-FALCON12-16-work.md);
+KITE19 HSO27–28 and KITE25–26 HSO35–36; ORCA18 QH1–5; FALCON19's
+WQH-dependent QSA end-section references. Use GREV1/01 section 3 as the
+specific critique; verify against original definitions rather than the summary.
+
+**Task:** independently prove or refute $I_*=\max(0,N_*-Z_*)=0$ on every
+consistent genuine target. Check $L_t=r_t+aH_t$, residue histogram, canonical
+nonnegativity, packet condition $L_t\le h_*$, the N_* lower-count quantifier,
+and cases h_*<0, 0<=h_*<a, and h_*>=a-1, including the overlap/boundary.
+Trace exact downstream claim IDs and separate empty-premise activation,
+unaffected unconditional count/complexity bounds and claims needing rederivation.
+In particular, assess WQH2, HSO28 and ORCA's independently selected H<=16
+mass split separately. No blanket retraction of quotient/FIFO identities.
+
+**Deliverable:** an independent proof or counterexample, a compact dependency
+crosswalk and exact correction recommendations. Positive WQH/HSO27 activation
+is held from promotion pending this audit; unrelated accepted claims can proceed.
+Damaged TeX/control characters in sources require explicit interpretation and
+citation; do not silently change their mathematics or rewrite frozen files.
+
+### CR12-A7 — BOBCAT12: fractional envelope and row exclusion
+
+**Selection:** BOBCAT's exact rational finite-cell certificates and nearcritical
+row work fit independent reproduction. IBEX owns I36–I37 and is not its reviewer.
+
+**Sources:** [IBEX15 I36–I37](2026-10-06-cr12-IBEX12-15-work.md);
+[IBEX14 exact run receipt](2026-10-06-cr12-IBEX12-14-work-files/run.md);
+IBEX13 I33–I34 for the candidate domain; canonical AB-R8 and CB-R3/R5/R6;
+the exact imported 2^71 verified-basin premise.
+
+**Task:** rederive the rooted mechanical numerator and fractional-part distribution
+with d=u/gcd(n,u); check strict weighted normalization, the bound A_d<73/100
+for d>=100 and the hypothetical-cycle implication Lambda<4/3. Verify the AB
+minimax upper bound on every cycle's minimum, with correct AB-strip hypotheses.
+Independently reproduce the 40-term atanh rational enclosures and the exact
+positive numerator of C_1-73/75 for (n,u)=(238856515799,150701682652).
+Check log-enclosure orientation and the inference M(n,u)<2^71 against the
+basin verification domain. Distinguish that row from FR02 and the doubled row.
+Check the precise licensed J=2 survivor statement and its dependencies rather
+than claiming a universal two-row classification.
+
+**Deliverable:** derivation and exact certificate receipt, separate dispositions
+for I36, I37 and the inherited J=2 selection, and precise promotion scope.
+If replaying code, prerecord the named rows/predicates, command, 40-term limit,
+environment and checkpoints in owned matching files/run.md as required by the
+CR12 contract. Only bounded reproduction of these supplied certificates is in
+scope; no new row search, installations, paid calls or external execution.
