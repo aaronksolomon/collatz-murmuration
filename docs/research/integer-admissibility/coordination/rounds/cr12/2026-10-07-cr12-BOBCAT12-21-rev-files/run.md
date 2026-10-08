@@ -113,3 +113,174 @@ Checkpoints:
 3. compare the primary exact numerator with the owner receipt;
 4. stop on any mismatch in named row arithmetic or certificate numerator;
 5. append exact outcomes here before issuing the audit disposition.
+
+
+## Outcomes
+
+Executed exactly the preregistered rational replay with Python 3 standard-library
+\`fractions.Fraction\`. No floating-point value was used for a decision.
+
+### Log enclosure integrity
+
+For both \(a=2,3\),
+
+\[
+0<L_a<U_a.
+\]
+
+The quotient orientation is exactly
+
+\[
+\boxed{
+\lambda_-=\frac{L_3}{U_2}
+<
+\lambda_3=\frac{\ln3}{\ln2}
+<
+\lambda_+=\frac{U_3}{L_2}.
+}
+\]
+
+Thus the I37/CB-R6 lower gap
+
+\[
+\frac nu-\lambda_+
+<
+\frac nu-\lambda_3
+\]
+
+has the correct direction whenever the left side is positive.
+
+### Primary I37 row
+
+For
+
+\[
+(n,u)=(238856515799,150701682652)
+\]
+
+the exact checks give
+
+\[
+\gcd(n,u)=1,\qquad d=u=150701682652>100,
+\]
+
+\[
+\frac32<\frac nu<2,
+\qquad
+\frac nu-\lambda_+>0,
+\]
+
+and
+
+\[
+\frac{u}{3\cdot2^{71}}<\frac14.
+\]
+
+The last comparison has integer margin
+
+\[
+3\cdot2^{71}-4u
+=
+7083549723701661089936>0.
+\]
+
+The reproduced certificate is
+
+\[
+C_1=
+3\cdot2^{71}L_2
+\left(\frac nu-\lambda_+\right)
+\]
+
+with
+
+\[
+\boxed{C_1>\frac{73}{75}.}
+\]
+
+The exact reduced numerator of
+
+\[
+C_1-\frac{73}{75}
+\]
+
+is
+
+\[
+\boxed{
+412951365979909547013949306433940692608426541119046498110122914857875175125673
+>0,
+}
+\]
+
+with positive denominator
+
+\[
+20088574398476551818736311250987974300607892079229653449366693982339351895147200.
+\]
+
+This matches the IBEX12/14 receipt exactly.
+
+### Four supplied \(J=2\) rows
+
+Using
+
+\[
+P=10439860591,\qquad Q=6586818670,
+\]
+
+\[
+(P_+,Q_+)=(114208327604,72057431991),
+\]
+
+every supplied row satisfies exactly
+
+\[
+Pu-Qn=2
+\]
+
+and
+
+\[
+(n,u)=(2P_++Pk,\ 2Q_++Qk)
+\]
+
+for its displayed \(k=-1,0,1,2\).
+
+The replay of the older direct-envelope quantity
+
+\[
+3\cdot2^{71}L_2\left(\frac nu-\lambda_+\right)-1
+\]
+
+reproduces the owner signs and exact numerators:
+
+\[
+\begin{array}{c|c|l}
+k&\text{sign}&\text{exact numerator}\\ \hline
+-1&-&
+-3369311341192556425753976528757226469988648270602014165788089314740207968663161\\
+0&-&
+-7664109455382875038820398387658507583387158503361042244760161631093569125963399\\
+1&-&
+-122743951312798501485685660259071955407783914327077593872988924671174208744919\\
+2&+&
+2319718677337912820805320092427217931089950378993703688320188197038899607372311
+\end{array}
+\]
+
+Thus the original direct certificate excludes \(k=2\) only, while the I36/I37
+fractional refinement removes the \(k=1\) near miss.
+
+The row gcds are respectively
+
+\[
+1,\ 2,\ 1,\ 2.
+\]
+
+No other row was generated or tested.
+
+## Replay disposition
+
+All preregistered checkpoints passed.  There was no certificate mismatch,
+orientation reversal, row-arithmetic mismatch, or out-of-domain evaluation.
