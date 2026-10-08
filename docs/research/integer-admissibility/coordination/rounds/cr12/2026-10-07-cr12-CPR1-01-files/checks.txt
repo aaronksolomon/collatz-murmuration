@@ -1,0 +1,13 @@
+PASS: I37 reduced denominator equals u
+PASS: I37 exact positive numerator
+PASS: I37 exact denominator
+PASS: I37 AB strip
+PASS: I37 basin product condition
+PASS: rare shell gamma < 1/1025
+PASS: rare shell eta_* > 0 via log(1+x) < x
+PASS: HERON determinant
+PASS: Q < 2^33
+PASS: CC-R11 exponential constant < 2^9
+PASS: domination at L=1024
+PASS: domination derivative
+Completed: fixed certificates only.
