@@ -66,3 +66,134 @@ Environment and limits: Python 3 standard integer arithmetic only; three
 cross-multiplied integer comparisons; no search.
 
 Status: preregistered; not yet executed.
+
+
+## Execution results
+
+Both preregistered bounded checks were executed using only standard integer
+arithmetic plus elementary fixed-constant evaluations. No row, word, orbit,
+state or profile search was performed.
+
+### First check
+
+With
+\[
+P=10{,}439{,}860{,}591,\quad
+Q=6{,}586{,}818{,}670,
+\]
+\[
+q_-=753{,}110{,}839{,}881,\quad
+p_-=1{,}193{,}652{,}440{,}098,
+\]
+the exact cross-determinant is
+\[
+\boxed{Pq_- - Qp_-=11.}
+\]
+
+Thus
+\[
+\gamma=P-Q\lambda_3<\frac{11}{q_-}
+\]
+and exact integer comparison gives
+\[
+q_- - 11(68{,}000{,}000{,}001)
+=
+5{,}110{,}839{,}870>0,
+\]
+so
+\[
+\boxed{1/\gamma-1>68{,}000{,}000{,}000.}
+\]
+
+Also
+\[
+Q<2^{33},
+\]
+and at the strict return ceiling
+\[
+\ell<160{,}217{,}820{,}495,
+\]
+\[
+U=(\ell-1)Q
+<
+1{,}055{,}325{,}731{,}296{,}587{,}822{,}980
+<2^{70},
+\]
+with margin
+\[
+2^{70}-1{,}055{,}325{,}731{,}296{,}587{,}822{,}980
+=
+125{,}265{,}889{,}420{,}823{,}480{,}444.
+\]
+
+For the fixed CC-R11 constant,
+\[
+13.3\cdot0.46057=6.125581
+<
+\frac{56}{9}
+<
+9\ln2,
+\]
+using the repository's reviewed \(\ln2>56/81\).
+
+For the I47 polynomial/exponential comparison, at \(L=1024\),
+\[
+L-\bigl(482+13.3\log_2L\bigr)
+=
+1024-(482+133)=409>0.
+\]
+The derivative of
+\[
+L-13.3\log_2L
+\]
+is positive for every \(L\ge1024\), already from \(\ln2>1/2\). Hence the
+declared domination holds for all \(L\ge1024\).
+
+### Second check
+
+Let
+\[
+B=2^{71},\quad Q_+=72{,}057{,}431{,}991,
+\qquad
+\eta_0=\frac{2B-QQ_+}{2BQ_+}.
+\]
+The exact numerator is
+\[
+2B-QQ_+
+=
+4{,}247{,}737{,}244{,}519{,}071{,}141{,}726>0.
+\]
+
+The two cross-multiplied margins are
+\[
+137{,}500{,}000{,}000(2B-QQ_+)-2BQ_+
+=
+243{,}782{,}269{,}445{,}414{,}955{,}483{,}126{,}818{,}251{,}264>0,
+\]
+and
+\[
+160{,}217{,}820{,}495(2B-QQ_+)-4BQ_+
+=
+367{,}809{,}780{,}794{,}608{,}976{,}898>0.
+\]
+
+Therefore
+\[
+137{,}500{,}000{,}000\,\eta_0>1,
+\qquad
+\boxed{\frac2{\eta_0}<160{,}217{,}820{,}495.}
+\]
+
+This confirms that I42's numerical return ceiling is genuinely row-independent:
+\[
+\ell
+<
+\frac{1+\gamma}{\eta_*}
+<
+\frac2{\eta_0}
+<
+160{,}217{,}820{,}495,
+\]
+and does not import the \(J=2\) hypothesis from the surrounding I34 discussion.
+
+Status: completed; exact bounded arithmetic only.
