@@ -29,3 +29,40 @@
   its positive-integer/positive-linear-form hypotheses match the substitutions.
 
 Status: preregistered; not yet executed.
+
+
+## Second bounded check — preregistration
+
+Purpose: verify the scope-critical row-independent return ceiling used by I42
+without importing the \(J=2\) hypothesis.
+
+Fixed integers:
+\[
+B=2^{71},\quad Q=6{,}586{,}818{,}670,\quad
+Q_+=72{,}057{,}431{,}991.
+\]
+Define exactly
+\[
+\eta_0=\frac{2B-QQ_+}{2BQ_+}.
+\]
+
+Checks:
+1. verify \(2B-QQ_+>0\);
+2. verify \(137{,}500{,}000{,}000\,\eta_0>1\);
+3. verify
+   \[
+   \frac2{\eta_0}<160{,}217{,}820{,}495.
+   \]
+Together with the analytic inequalities
+\(\eta_*>\eta_0\) and \(1+\gamma<2\), this certifies the general implication
+\[
+\ell<\frac{1+\gamma}{\eta_*}
+<\frac2{\eta_0}
+<160{,}217{,}820{,}495
+\]
+for every rare return, independently of \(J\).
+
+Environment and limits: Python 3 standard integer arithmetic only; three
+cross-multiplied integer comparisons; no search.
+
+Status: preregistered; not yet executed.
