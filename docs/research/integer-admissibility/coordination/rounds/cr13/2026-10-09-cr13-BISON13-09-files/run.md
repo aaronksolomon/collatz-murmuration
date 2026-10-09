@@ -396,3 +396,68 @@ structural failure. The mathematical proof
 must separately verify swap locality,
 nonnegative heights and residue injectivity;
 the count alone does not prove the general lemma.
+
+
+## Fourth completed registered count — exponential properness without enumeration
+
+Executed exactly one bounded O(u) deterministic count on
+the existing original ORCA13/05 canonical word #2,
+reproduced at rotation **53**, with the *same*
+918-element canonical interior I and corridor H>=9.
+Counted all indices i such that
+i,i+1 in I and (b_i,b_{i+1})=(1,0).
+**Result: m=141 disjoint legal swap sites**.
+First sites [412,418,438,443,450,458,460,465,472,476,493,511,515,518,526];
+last sites [1234,1244,1248,1272,1279,1288,1302,1304,1317,1322].
+Their supports [i,i+1] are pairwise disjoint, verified directly.
+No other word was generated, and no 2^m enumeration was run.
+Original minimum interior quotient height **12**, leaving room
+above the certified corridor h*=9.
+
+**Separate analytic proof of the exponential statement.**
+For any subset T of those 141 sites, replace each 10
+at i,i+1 by 01. Since no sites overlap,
+these choices commute and their effects on cumulative
+quotient gaps are localized: H_{i+1} increases by
+exactly one, while all other height coordinates remain
+unchanged. Thus every resulting word has exact
+quotient weight k, binary b and exact physical
+gap gcd a=3, is canonically legal (H>=0),
+and retains the *same boundary* quotient heights,
+indexed E_t values, physical corridor H_t>=9,
+P_partial, U_I and CRT boundary observations.
+All 2^141 choices are distinct words.
+
+Their numerator values are distinct as **integers**.
+If T≠T', let i be their first differing swap site.
+At t=i+1 the exponent E_t differs by exactly a=3,
+giving a numerator-summand difference with
+2-adic valuation min(E_t(T),E_t(T')).
+All later summand differences have strictly
+higher 2-adic valuation, because the rooted
+exponent prefix E_t strictly increases in
+both genuine legal words; earlier summands
+agree. Therefore the full numerator difference
+is nonzero (the standard earliest-difference
+integer-injectivity argument).
+
+Every numerator also belongs to the same strict
+interval (P_partial,P_partial+U_I] of width
+U_I<D. Therefore their 2^141 full-D residues
+are **pairwise distinct**. The previously
+verified boundary interval has **no integer
+endpoint** because its unique root x_partial=243
+fails the exact residual bound and the shared
+CRT condition; hence all 2^141 residues are
+nonzero, excluded by **one and the same proper
+lossy boundary certificate**.
+
+**Scope firewall:** every member is a *legal*
+quotient/cycle-facing rational word, not an actual
+integer cycle. Only the specifically tested
+original word #2 and one interior-swap successor
+were shown to pass **all 79 actual R4
+factor-height bands**. That property is **not
+established for all 2^141 words**, and this
+does not imply an unbounded scale law or generic
+zero-selective coverage.
