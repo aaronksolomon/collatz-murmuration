@@ -1,0 +1,54 @@
+{
+  "identity": "ELM03/12 JTH1-r1",
+  "date": "2026-10-09",
+  "scope": "original ARR-selected genuine source population, all licensed roots/heads; ell=53..59",
+  "experiment_run": "published prerecord dec4bff2ec070fbc82241bf61c7410c71e5caf27",
+  "source_blob_sha": "187b02304d2c820c94acdaba6562f82615d95bbb",
+  "source_sha256": "ae1b7f5a01c650c6547e451375e1fde1d22e6ed77ab23617e7503249e526bdcf",
+  "local_full_result_sha256": "2a96a514b467c01fa29f0c01c648f08e4b0e1fb6cb248b69af5f9d3c7b2eeba0",
+  "local_log_sha256": "8b0d5992707141c0855cef1c701af8e151b59a01e975cf800bba7f71dda2c64f",
+  "source_cells": 56,
+  "P6_factor_upper": "40856296111/1000000000",
+  "compulsory_mass": "583575000/68",
+  "regression": "all 7 coarse exact WILLOW03/16 fractions matched",
+  "results": [
+    [
+      53,
+      "5275736393566075659/256000000000",
+      false
+    ],
+    [
+      54,
+      "7927411724958814799/512000000000",
+      false
+    ],
+    [
+      55,
+      "5941972017997665803/512000000000",
+      false
+    ],
+    [
+      56,
+      "4365512339994797003/512000000000",
+      true
+    ],
+    [
+      57,
+      "1604627847366786201/256000000000",
+      true
+    ],
+    [
+      58,
+      "2294560701618346569/512000000000",
+      true
+    ],
+    [
+      59,
+      "826609576872394143/256000000000",
+      true
+    ]
+  ],
+  "ell56_margin": "483890220088450949/8704000000000",
+  "status": "author finite proof candidate, independent noncoauthor audit pending; no cycle exclusion",
+  "first_omitted_gates": "complete full words beyond stopped code; exact integer-to-fine-phase and R5 reset image; shared reset paths; other lengths/root closure"
+}
