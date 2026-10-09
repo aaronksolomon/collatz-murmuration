@@ -42,3 +42,20 @@ After FA-H4's exact potential, extend the *same* bounded finite experiment to h=
 ## Further bounded prerecord: height-seven through height-twelve boundary
 
 Next authorized local standard-library only check: for h=7,...,12 construct exact (h+1)-state T_c matrices, A_g=T_1*T_0^g, and compute <=70 positive power iterations for A_4. Test rational kappa values 17/10, 12/7, 19/11, 26/15 (the last is >sqrt3 and is diagnostic only), with up to 50 integer roundings of the approximated positive vector. For each test verify exact integer inequalities A_g w<=kappa^(g+1)w for g from 4 through max(12,ceil(h/(kappa-1))); at most 6*4*50*70*(13x13 matrix-vector multiplications), below 10 million scalar operations. If a subcritical supersolution exists, certify analytically for all longer g by the binomial ratio bound 1+h/g; if none exists record only failure of this finite candidate search. Also print diagnostic positive Perron eigenvalue estimates for A_4, explicitly not proof without a rational vector. This evaluates only the legal-language upper-bound mechanism; endpoint equality and actual orbit are never asserted. Preserve exact smallest success/failure and code. No paid calls, installations or external jobs.
+
+
+## Late bounded check and preservation
+
+The preregistered height-7–12 candidate-vector test was executed in the local Python 3 standard-library kernel. The search used exactly the specified fixed set of rational comparison bases and exact componentwise checks for the finite \(g\) range; eigenvalue approximations were only used to seed trial vectors. It found, for each \(h=7,\ldots,12\), a **positive integer** candidate vector verifying a common cone bound at finitely many \(g\) with rational \(\kappa<\sqrt3\). For h=7,8,9 a passing base is \(\kappa=17/10\); for h=10,11,12 a passing base is \(\kappa=12/7\), with the latter tests run through \(g=15,16,17\), respectively. The binomial growth ratio \(1+h/g\) can extend those inequalities analytically beyond the checked range; these results are **supporting finite matrix certifications only**, since the later ORCA-COMP1/FALCON-UNI1 stars-and-bars factor inequality already gives a stronger all-height consequence. We did not turn these computations into a new series of separately credited exclusion theorems.
+
+The exact 3/4/6-height verifier is now committed as [verify_potential.py](verify_potential.py) alongside this run. It checks the rational cone inequalities, their induction threshold, and two exact absorbed-row factor-capacity evaluations using integer arithmetic only; running it produces:
+
+\`\`\`text
+height=3, kappa=5/3, checked g=4..5 PASS
+height=4, kappa=5/3, checked g=4..6 PASS
+height=6, kappa=17/10, checked g=4..9 PASS
+absorbed row u=282, k=55, gcd=1, s=15, mechanical factors=16, height-3 path capacity=395965
+absorbed row u=600, k=117, gcd=3, s=16, mechanical factors=17, height-3 path capacity=679334
+\`\`\`
+
+All examined finite row capacities exceed \(u\), i.e. the local-path upper bound is **non-firing**. No actual endpoint \(D\mid\rho\) was found or sought in this test. Work file /06 records the corrected strongest prior (ORCA-COMP1/UNI1), the absorbed-branch target scope, and the separate FALCON-BNP1 root-envelope/anchored-prefix connector. Nothing in these runs supplies the missing actual integer middle-state genealogy.
