@@ -1,0 +1,48 @@
+{
+  "status": "exact_witness_found",
+  "domain_max": 2001,
+  "solves": [
+    {
+      "multiplicity_bound": 1,
+      "solver_status": 0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "elapsed": 2.7556778960001793,
+      "exact_witness": {
+        "states": [7, 73, 715, 1073, 1265],
+        "true_successors": [11, 55, 1073, 805, 949],
+        "exponents": [1, 2, 1, 2, 2],
+        "u": 5,
+        "n": 8,
+        "D": "13",
+        "rho": "319",
+        "root_defect": "228",
+        "rational_root": "319/13",
+        "canonical_cut": 0,
+        "heights": [0, 0, 0, 0, 0, 0],
+        "max_height": 0,
+        "gap_gcd": 1,
+        "word_period": 5,
+        "distinct_states": true,
+        "minimum_state": 7,
+        "maximum_state": 1265,
+        "basin_2_to_71": false,
+        "state_product": "495926355925",
+        "successor_product": "495926355925",
+        "same_successor_multiset": false,
+        "exact_indexed_edges": 1,
+        "all_prime_balances_zero": true,
+        "prime_balances": {"5": 0, "7": 0, "11": 0, "13": 0, "23": 0, "29": 0, "37": 0, "73": 0}
+      },
+      "proposed_multiplicities": [[7, 1], [73, 1], [715, 1], [1073, 1], [1265, 1]],
+      "exact_verification_passed": true
+    }
+  ],
+  "python": "3.13.5",
+  "scipy": "1.17.0",
+  "numpy": "2.3.5",
+  "source_sha256": "99f7bb769dab46de1393aa520ace9fe01665e533cefeccc0e856b13af83b9d5e",
+  "candidate_states": 666,
+  "prime_rows": 350,
+  "matrix_shape": [351, 666],
+  "elapsed_seconds": 3.781376
+}
