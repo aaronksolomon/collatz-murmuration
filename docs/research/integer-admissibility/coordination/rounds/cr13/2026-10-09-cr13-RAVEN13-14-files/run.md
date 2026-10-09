@@ -11,3 +11,15 @@ Date 2026-10-09 PDT. Owner RAVEN13, immutable token RAVEN13-6e451a807fb2e3c4195d
 ## Preregistered exact extension BEFORE second execution
 
 The initial finite run (1237 complete binary legal profiles and 20380 phase edges) found **no counterexample** to rising-edge gluing, and witnessed nonzero pinned-edge defects on flat/drop edges. The next decisive discriminator is stronger: on every edge whose BOTH phase pins pass exact integer-box and oddness tests, additionally require `nu_2(3*r_t+1)=e_t` for the pinned starting state (the actual one-phase outgoing accelerated exponent). Predicted theorem: **this local exponent condition forces d_t=0 on every legal height transition**, including arbitrary down-jumps. Replay the SAME five rows and complete enumeration, adding a counter `passing_edges_with_correct_outgoing_valuation` and an assertion that no such edge has nonzero d. Preserve the first nonzero pinned-edge defect where outgoing valuation FAILS. No row/domain/cost expansion. This tests one new same-word coupling, not a second endpoint condition. Analytic all-alphabet scope is not inferred from finite binary tests. No computation on this extension has run before this prerecord.
+
+## Completed finite edge-pin check (rerun)
+
+Reproduced after the prerecord and prerecord extension using [raven13_pin_edge_probe.py](raven13_pin_edge_probe.py), Python 3.13.5 stdlib, command \`python3 raven13_pin_edge_probe.py\`, return code 0, **zero assertion failures**, exact integer arithmetic. The generator exhaustively enumerated 1,237 canonically legal binary height<=2 profiles on rows (u,n)=(4,7),(5,8),(13,21),(13,22),(17,27), a total of **20,380 original cyclic phase edges**.
+
+- **2,588** phase edges have BOTH adjacent cyclic past representative pins simultaneously positive odd and inside their *own* ordinary-height physical state bounds.
+- **2,143** such edges also satisfy the stipulated locally checked outgoing exponent \(v_2(3r_t+1)=e_t\), and **all 2,143** are exact integer recurrences. No contrary instance appeared.
+- The remaining **445** occupied adjacent-pin edges with nonzero integer defect had wrong starting outgoing exponent. A counterexample, \((u,n)=(13,21)\), \(t=10\), \(e=(1,2,1,2,1,1,2,1,2,2,2,2,2)\), \(H=(0,0,0,0,0,1,1,1,1,1,1,0,0,0)\), \(s_t=4,s_{t+1}=3,r_t=37,r_{t+1}=1\), has \(d=-108=-4\cdot3^3\) but \(v_2(3r_t+1)=4\ne e_t=2\).
+- All **782** doubly occupied ordinary-height rising edges in the \((17,27)\) row glued, even absent outgoing-valuation screening.
+- **No whole word** in this finite panel passed the all-phase positive/odd PIN1 box test. This is not a general row-exclusion result or a theorem forcing PIN failure on large factor-rich cycle-facing rows.
+
+This finite result verifies candidate PG1/PG2 algebra locally but is not their proof. The accepted sources and proof domains are preserved in RAVEN13/19. All numerical samples are below the imported \(K=2^{71}\) actual target basin. The exact command emits rowwise counts and the first failed valuation witness; the published source is the reproducer.
