@@ -10,3 +10,11 @@
 - **Command:** \`python3 /mnt/data/elm03_jth12/probe.py\`. Python 3 stdlib \`fractions, math, json\` only, no installation, network, external jobs. Source will be committed as \`2026-10-09-fr03-ELM03-12-files/probe.py\` before execution, followed by exact result JSON and matching successor review. Limit 90 seconds, one deterministic execution and at most one bug-fix rerun with recorded changes.
 - **Checkpoints:** 56 unique cuts, correct exact max cell width \(a+b=2688674476\), \(N(41,8)=843944\), WILLOW printed exact \(B_\ell\) for \(53..59\), cap never exceeds untruncated coarse \(B_\ell\), all rational ceilings strictly proved. Preserve failed checks and smallest witness. No high-length claim becomes a fixed-row exclusion without all \(\ell=1..63\) covered.
 - **Status:** NOT EXECUTED at prerecord publication.
+
+
+## Registered run outcome — 2026-10-09
+
+- Code committed before run: Git blob \`187b02304d2c820c94acdaba6562f82615d95bbb\`, identical to \`git hash-object\` of the executed local file; SHA256 \`ae1b7f5a01c650c6547e451375e1fde1d22e6ed77ab23617e7503249e526bdcf\`.
+- Executed the single preregistered Python command; exit status 0; no expansions or reruns. Exact \`N(41,8)\`, 56 cuts, seven WILLOW baseline rational checks, monotone upper and strict capture-inside-run assertions passed.
+- Main observed result: candidate exact \(B_{\rm JTH}(56)=4365512339994797003/512000000000<583575000/68\); ell53–55 nonfiring; ell57–59 also below. Full result SHA256 \`2a96a514b467c01fa29f0c01c648f08e4b0e1fb6cb248b69af5f9d3c7b2eeba0\`, log SHA256 \`8b0d5992707141c0855cef1c701af8e151b59a01e975cf800bba7f71dda2c64f\`. Exact summary/log and [12-work](../2026-10-09-fr03-ELM03-12-work.md) accompany this append-only prerecord outcome.
+- Remaining first genuine gate: the surviving ell55 codes need their own actual integer/phase/word/reset-path connection; no cycle or method escape is inferred from a capacity survivor. Independent review required before promoting the ell56 exclusion.
