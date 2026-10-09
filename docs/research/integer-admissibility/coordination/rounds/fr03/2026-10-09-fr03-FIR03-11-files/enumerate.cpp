@@ -1,4 +1,4 @@
-// FIR03/10 preregistered exact absolute-H85 stopped-code source-residue/weight at ell=40.
+// FIR03/11 preregistered exact absolute-H85 stopped-code source-residue/weight at ell=40.
 // No actual cycles, root searches, random sampling or outside jobs.
 #include <algorithm>
 #include <cstdint>
