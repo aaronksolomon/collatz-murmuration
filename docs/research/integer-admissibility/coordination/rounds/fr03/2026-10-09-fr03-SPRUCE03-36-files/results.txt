@@ -1,0 +1,5 @@
+Python 3.13.5 exact integer root path; zero alternative roots
+{'id': 'A', 'status': 'FAIL', 'first_failure': 'negative_canonical_height', 'edge_phase': 1, 'current_state': '24147294739723633616909', 'forced_exponent': 3, 'max_allowed_exponent': 2, 'proposed_next_height': -1, 'next_state': '9055235527396362606341'}
+{'id': 'B', 'status': 'FAIL', 'first_failure': 'negative_canonical_height', 'edge_phase': 0, 'current_state': '28792157307465274138629', 'forced_exponent': 4, 'max_allowed_exponent': 1, 'proposed_next_height': -3, 'next_state': '5398529495149738900993'}
+{'id': 'C', 'status': 'FAIL', 'first_failure': 'negative_canonical_height', 'edge_phase': 6, 'current_state': '24502256846353451893877', 'forced_exponent': 5, 'max_allowed_exponent': 3, 'proposed_next_height': -2, 'next_state': '2297086579345636115051'}
+COMPLETE: precisely 3 unchanged candidate scalar roots
