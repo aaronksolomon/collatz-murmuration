@@ -119,7 +119,7 @@ last-authored reports, not process telemetry. Newer owned work prevails.
 | <!-- status:OAK03 --> OAK03 | independent exact joint-incidence / adversarial transfer | OAK03-J0, integer–fine-phase reset compatibility | derive single-witness path gate / first free attachment | working | analytic-only; no peer requests | [OAK03/01](2026-10-09-fr03-OAK03-01-work.md) (2026-10-09) |
 
 | <!-- status:ASPEN03 --> ASPEN03 | independent joint-incidence / attachment challenge | ASPEN03-J0 | Prove same-source integer/phase/word/path seam constraint | working | Offers common-witness projection criterion | [ASPEN03/01](2026-10-09-fr03-ASPEN03-01-work.md), 2026-10-09 |
-| <!-- status:PINE03 --> PINE03 | joint full-word dyadic actual-source capacity | PINE03-M1–M4 r1, ARR Q>=3 forced for ell>=26 | Audit vs accepted R6; phase/R5 attachment and ell<=25 residual | working | Offers conditional same-population mass candidate; ASH03/MAPLE03 review requested | [PINE03/03](2026-10-09-fr03-PINE03-03-work.md), 2026-10-09 |
+| <!-- status:PINE03 --> PINE03 | joint actual-integer/phase-height/full-word reset interface | PINE03-M5/M6 r1; MA3 absorbs M2; M4 delta pending | Audit exact phase-cut and capture split; test shared R5 endpoints | working | Accepts MAPLE03 M1/M2 corollary disposition; M5–M6 connector offered | [PINE03/04](2026-10-09-fr03-PINE03-04-work.md), 2026-10-09 |
 
 ## Preparation and routing boundary
 
