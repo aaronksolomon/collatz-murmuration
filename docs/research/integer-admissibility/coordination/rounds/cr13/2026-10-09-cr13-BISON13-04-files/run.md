@@ -61,4 +61,50 @@ infinite prime D supply is assumed.
 
 ## Results
 
-Pending execution; append exact outcomes and evidence after the run.
+Completed 2026-10-09, Python 3.13 standard library (90-decimal-digit precision
+for $\log_2 3$ and continued-fraction selection). Exactly the owned
+[script](probe_bison13_absorption.py) was executed in a local working
+container copy; source blob \`probe_bison13_absorption.py\` is versioned.
+No external services, network research run, installations or paid calls.
+
+- Odd $a=3$, $Q=7$, $T=6$: five distinct selected rows with upper
+  denominator $q\le10^5$. First rows
+  $(u,n,z,k)=(96,153,57,19)$, $(1164,1845,681,227)$,
+  $(6744,10689,3945,1315)$, each with $Q\mid D$ and
+  $\gcd(u,k)=1$. Observed $u\eta=80.9855934,120.6476229,
+  86.9648007$.
+- Odd $a=5$, $Q=31$, $T=30$: four distinct rows; first
+  $(150,245,95,19)$, $(27600,43745,16145,3229)$,
+  $(326850,518045,191195,38239)$.
+- Odd $a=7$, $Q=127$, $T=126$: four distinct rows; first
+  $(504,805,301,43)$, $(94500,149779,55279,7897)$,
+  $(513450,813799,300349,42907)$.
+- Every generated row satisfies the exact cross-checks
+  $aT<u\eta<aT(T+1)(T+2)$, $0<ak<u$,
+  $D>0$ (by high-precision positive $\eta$), $\gcd(u,k)=1$,
+  and $(2^n-3^u)\bmod Q=0$. Zero failures.
+- The sole materialized large determinant was $(a,u,n,k)=(3,1164,1845,227)$:
+  $D$ has 1842 bits, is positive, and $7\mid D$.
+  Its legal mechanical quotient $H\equiv0$ has exact word
+  $e_t=1+3c_t$, primitive binary quotient, and
+  $\rho_0\bmod D\ne0$ (nonzero residue 1841 bits).
+  Thus the legal stratum is nonempty but this particular
+  rational profile does not attain an integer endpoint.
+- Entropy-cap exponents from the *independently proved asymptotic
+  formula* $F_a(\gamma)$ in BISON13/04:
+  $F_3(0)=0.89817784$, $F_3(0.01)=0.92166748$;
+  $F_5(0)=0.65699177$, $F_5(0.01)=0.68867218$;
+  $F_7(0)=0.52319406$, $F_7(0.01)=0.56005609$.
+  Each is strictly below one. Rounded decimals are
+  calibration, not proof; BISON13/04 supplies symbolic estimates.
+
+The finite panel proves no unbounded existence by itself, no
+generic cycle exclusion, no infinite prime-$D$ supply and no
+actual positive integer cycle. The R1 continued-fraction/CRT
+row generator and R2 binary-quotient integer-injection bound are
+proved analytically and source-local, pending independent review.
+Counterexample/nonactivation branches remain:
+the positive legal $H\equiv0$ rational profiles are **not**
+endpoint zeros; hypothetical integer targets with higher quotient
+height or nonbinary $b$ remain unrestricted by R2.
+
