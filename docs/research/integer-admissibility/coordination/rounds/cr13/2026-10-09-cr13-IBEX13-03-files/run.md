@@ -184,3 +184,19 @@ For `beta3=(log2(3)−1)/3`, the diagnostic rate is `psi_gap≈0.4977577766` and
 - **Successor decision:** if a plausible gain remains, recommend a distinct nonduplicate height-five proof only if it changes C1 residual target inclusion. If PF lower already exceeds unrestricted all-gap entropy or zero-exclusion threshold, preserve the exact mathematical barrier for this **specific matrix majorant method**, not a universal proof-complexity result. Do not infer a high-height genuine cycle from an underpowered bound.
 
 **Status:** preregistered; no code run under this new scope yet.
+
+## Fixed-height 4/5-gap Perron frontier outcome — 2026-10-09
+
+Executed the preregistered [ibex13_h5_frontier.py](ibex13_h5_frontier.py) in local Python 3.13.5 using only standard library. Executed source Git hash `2386d775a731b9150ab6f133fd9b7c46c71a05e3` matches the published script.
+
+At the genuine `a=3` limiting quotient slope `beta3≈0.19498750024`, the comparator unrestricted-alphabet composition entropy is `J(beta3)≈0.53163939584`; the R4 contradiction threshold on ordinary `epsilon∼1/u` is `(ln3)/2≈0.54930614433`.
+
+| Height cap | numerical PF root for `T1*T0^4` | PF root for `T1*T0^5` | absolute per-gap PF majorant lower-rate | corresponding optimistic detuning exponent |
+|---:|---:|---:|---:|---:|
+| 4 | 12.36870749660 | 14.64761190928 | 0.49466491080 | 1.22092221 |
+| 5 | 13.04168626551 | 15.44335150641 | 0.50499357416 | 1.17549756 |
+| 6 | 13.48377341905 | 15.96405416259 | 0.51148931352 | 1.14786949 |
+
+For `beta3>1/6`, both weights `6beta3−1` and `1−5beta3` are positive, so the finite-vector majorant class `B4*w<=L4*w, B5*w<=L5*w` requires `L4>=rho(B4)`, `L5>=rho(B5)` separately by Perron–Frobenius. Its **optimistic** weighted exponent is at least `(6beta3−1)ln rho(B4)+(1−5beta3)ln rho(B5)`. These diagnostics are **below** the unrestricted all-gap `J(beta3)` for heights 4,5,6, so the exploratory test does **not** establish a height-five or -six method-class impossibility; positive-vector refinements could still improve the exceptional-gap exponent. Treating any of these spectral decimals as a rigorous all-word bound would be invalid: the noncommuting matrices require a **single common positive rational vector** and truthful gap-count/endpoint conditions.
+
+**Decision:** H4g is not obviously the natural ceiling of this method, but extending to h5/h6 currently risks marginal factor-entropy optimization already dominated on ordinary-gap rows by BISON/ORCA. Prioritize **independent audit of the h4g same-profile C1 theorem and an actual middle integer genealogy connector** before allocating another height extension. No actual cycle, generic exclusion or probabilistic cycle claim emerges from this run.
