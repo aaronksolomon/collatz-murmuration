@@ -1,0 +1,11 @@
+SPRUCE03/12 bounded genuine ARR Q=3 source/word/reset test
+python=3.13.5 implementation=CPython upper_U=38685626227703317962686464
+ell=52 Q=3 r=[30,47] words=24804 tests=446472 CRT+upper=0 source-floor=0 full-word+reset=0
+ell=53 Q=3 r=[31,47] words=26235 tests=445995 CRT+upper=0 source-floor=0 full-word+reset=0
+ell=54 Q=3 r=[32,47] words=27720 tests=443520 CRT+upper=0 source-floor=0 full-word+reset=0
+ell=55 Q=3 r=[32,47] words=29260 tests=468160 CRT+upper=0 source-floor=0 full-word+reset=0
+ell=56 Q=3 r=[33,47] words=30856 tests=462840 CRT+upper=0 source-floor=0 full-word+reset=0
+ell=57 Q=3 r=[34,47] words=32509 tests=455126 CRT+upper=0 source-floor=0 full-word+reset=0
+ell=58 Q=3 r=[34,47] words=34220 tests=479080 CRT+upper=0 source-floor=0 full-word+reset=0
+ell=59 Q=3 r=[35,47] words=35990 tests=467870 CRT+upper=0 source-floor=0 full-word+reset=0
+TOTAL tests=3669063 CRT+upper=0 source-floor=0 full-word+reset=0 time_sec=4.825
