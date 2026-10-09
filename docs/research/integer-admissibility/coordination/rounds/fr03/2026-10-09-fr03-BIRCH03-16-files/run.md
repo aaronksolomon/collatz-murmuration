@@ -14,3 +14,12 @@
 - **Command:** \`python3 /mnt/data/birch03_16_probe.py\` (byte-identical local copy of the published [probe.py](probe.py)). CPython 3 stdlib only, no numpy/sympy/network; deterministic no pseudorandom search. Emit counters for tried words, successful cylinder candidates, complete validated witnesses (stop at 3), first failure categories, and exact integer witness data. Preserve negative or positive outcome and code.
 - **Bounds:** one process, at most 150,000 55-edge candidate words, at most 150,000 100-bit modular congruences and 3 fully verified integer trajectories; expected ≤45 seconds and <100 MB RAM, stop if beyond this bounded set. Do not search multiple root/head domains, vary r, or expand effort without new prerecord. No installation, paid/external job, or independent research workers.
 - **Environment:** ChatGPT Linux container-backed CPython3, local standard library. Publication through authorized GitHub connector; no local checkout push. Before execution, confirm both this prerecord and published source on main. After execution append code hash, exact command/outcome and genuine-versus-relaxed deficit vector in a successor BIRCH-owned report; preserve the prerecord.
+
+
+## Completed run — 2026-10-09
+
+Both this prerecord and the byte-identical source [probe.py](probe.py), Git blob 91752598ea2b3a151a6614847e03d3bb96499437, were remotely verified before execution. Ran once with \`python3 /mnt/data/birch03_16_probe.py\` (CPython 3.13.5, stdlib, Linux), output stdout SHA256 \`d28e96b33be9b5f5153e8a3f7b5f924a6135e49608abd89dde7c8534d9561793\`.
+
+Results: 3204 complete \(\ell=33,Q=5\) ordered words tested, 2151 root-range failures, 1050 source 3-divisibility failures, **3 valid complete exact integer/word/fine-phase/reset witnesses**, all physical floors, heights, prime-to-three incoming edges and realized R5 passed. Full certified tuples and exact limitations are reported in [BIRCH03/17-work](../2026-10-09-fr03-BIRCH03-17-work.md), with subsequent same-integer paths in [BIRCH03/19-work](../2026-10-09-fr03-BIRCH03-19-work.md).
+
+First real missing genuine gate: certified S129 head-to-source actual path and original ARR incoming-54 multi-change selection/mass; all three scalar roots differ, and no full period is constructed. No inference from finite hit frequency to cycle probabilities. No extra search beyond the prerecord. This completion record is appended, not a retroactive change to the run definition.
