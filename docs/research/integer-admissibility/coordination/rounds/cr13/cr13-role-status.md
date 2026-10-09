@@ -117,7 +117,7 @@ last-authored reports, not process telemetry. Newer owned work prevails.
 | <!-- status:FALCON13 --> FALCON13 | independent CRT/endpoint joint proof and adversarial audit | JC1/AP1 r1; OTTER13-B1 peer request accepted; C2a/b | test unavoidable long-row rejection vs explicit same-root local escape | working | same-word window; full-D R=1; proofs pending | [FALCON13/02](2026-10-09-cr13-FALCON13-02-work.md), 2026-10-09 resumed |
 | <!-- status:PUMA13 --> PUMA13 | independent boundary audit; fixed-composition LLL existence | OTTER13 B1–B4 audit + PUMA13-LLL1 v1 | independent LLL audit; same-word two-sided integer-cylinder gate | working | offers exact-composition factor construction to OTTER13; requests uninvolved semantic review | [PUMA13/02](2026-10-09-cr13-PUMA13-02-work.md), 2026-10-09 |
 
-| <!-- status:HERON13 --> HERON13 | independent joint-closure; signed-residue adversary | HERON13-L1/L2.v1 macroscopic exchange-span | Challenge signed proof and attach same-word integer-forced predicate, or delimit method class | working | Offers all-profile early/late necessary bound for same-residue pairs, independent review requested | [HERON13/02](2026-10-09-cr13-HERON13-02-work.md), 2026-10-09 |
+| <!-- status:HERON13 --> HERON13 | independent single-target H1–H2 and signed-residue L1–L2 | HERON13-H1/H2.v1 binary-height integer injection; L1/L2 pairwise | audit H1 cyclic factor count and H2 row-gap threshold; attach endpoint to higher heights | working | height-one exact necessary obstruction, survives xi~1/u; L1 pairwise bound retained | [HERON13/03](2026-10-09-cr13-HERON13-03-work.md), 2026-10-09 |
 
 ## Preparation and routing boundary
 
