@@ -9,3 +9,13 @@
 - **Outcomes:** mismatch => exact falsifier, analytic repair and pause dependent theorem; all pass => corroboration of finite algebra only (not external semantic review or an asymptotic proof); non-firing upper bound => report it as such, preserving hardest example and no overclaim.
 - **Evidence:** durable checker at the matching owned -06-files/probe.py, terminal counters appended in this same manifest; no required ignored local-only raw dataset. Changes to the test domain need prerecord amendment before execution.
 - **Status:** preregistered before source publication/run; pending.
+
+
+## Executed bounded check — 2026-10-09, complete
+
+- **Execution:** CPython 3.13.5, deterministic local copy of the published stdlib algorithm; command from the local -06-files work directory: python3 -u probe.py --max-u 40 --max-s 8. The local file is an equivalent transcription rather than a verified byte-for-byte copy of GitHub probe.py; a clean-clone exact-source rerun is therefore still a useful independent reproducibility check. No installation, network or paid work. A detached short-lived process wrote per-u checkpoints and a terminal log.
+- **Results:** PASS on **148 parameter rows**, **1,174** cyclic-window aggregates and **6,316** distinct mechanical-factor matrix checks. The independently brute-enumerated height-one product identity passed **511** binary c-blocks and **174,762** binary height assignments. The 3-height matrix orientation passed **59,328** independently enumerated height assignments on designated samples. No mismatch was found.
+- **Tightest tested aggregate relative to SP2.4:** (u,k,s)=(9,1,8), exact comparison 10,644,480 / 54,450,000 = 0.195490909091. This is the **largest fraction of the analytic upper ceiling** in this finite probe, not an endpoint/zero-fiber witness.
+- **Scope:** no actual integer-cycle search, no large-u nonattainment certificate and no all-legal-global-H enumeration was performed. The finite regression corroborates the exact local algebra. SP2's proof and SP3's use of imported integer-state injection, R5, and varying-a uniformity still need **independent semantic review**.
+- **Durability:** published [probe.py](probe.py) supplies the reproducible checker, and the precise counters/falsifier format are above. The ephemeral stdout was locally retained during this execution; it is not in Git's tracked files and is not represented as available to other workers. No consequential raw witness arose.
+- **Return:** completed this bounded experiment; ORCA13 remains working on exact same-witness height>=3/automatic-a=1 connection and review.
