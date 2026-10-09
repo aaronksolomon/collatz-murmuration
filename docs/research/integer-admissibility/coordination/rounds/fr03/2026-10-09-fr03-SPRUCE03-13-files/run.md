@@ -10,3 +10,18 @@
 - **Numerical limits:** at most \(2\) roots × \(2\) tuples × \(2\) cells × \(19,600\) suffixes = **156,800** suffix-label cases, each with 47 modular sum terms. No trajectory length above 110 edges; no optimization or extension beyond those frozen choices in this run. Resource guard: at most one bounded CPU process, no extra workers; checkpoint counters at each tuple/root/cell; abort on unexpected symbolic width or ambiguous Decimal interval boundary, preserving the partial result.
 - **Output/acceptance:** JSON counts by source tuple/cell/root and suffix j for each gate; first surviving/failing example, if available; verify at most one cell endpoint per suffix; attach the script and literal outputs in owned files. Zero observed incidence is a **sample** of a broad necessary relation, not a proof for any actual S129 root, all suffixes (j>=4 remains unchecked), or ell<=62. Positive partial incidence is not an actual complete reset word/cycle. If all fail, export earliest failing attachment and suggest an exact uniform bound as the proof debt.
 - **Checkpoint status:** preregistration only; execution has **not yet occurred** when this file is initially published.
+
+
+## Completed run and exact outcomes — appended after execution
+
+- Executed committed source bytes exactly as published; local \`git hash-object\` was \`a30582bb64fd21ecb5dcd4a66592015a005cb3c5\`, the repository blob of \`probe.py\`. Original prerecord above is unchanged.
+- Command run: \`python3 /mnt/data/spruce_ts47_probe.py > /mnt/data/spruce_ts47_result.json\`; local structured JSON: 17,942 bytes. A compact permanent evidence/first-falsifier report is [results.md](results.md).
+- Exact cases: 156,800 suffix tests. Coarse endpoint envelopes: 348 passed. Reduced endpoint PI and original mechanical source label: 66 passed. Source R5 preimage satisfying the exact renewal valuation: **zero**. Source PI, complete word: therefore zero reached these downstream gates.
+- Breakdown by late suffix excess j=0,1,2,3 (cases / envelope / endpoint PI / preimage):
+  - 0: 8 / 0 / 0 / 0
+  - 1: 376 / 0 / 0 / 0
+  - 2: 9024 / 19 / 4 / 0
+  - 3: 147392 / 329 / 62 / 0
+- First explicit endpoint-phase pass in results.md: Y=4869429510479148216019 with r=44, Q=7; its required source b interval has integer lower bound 23521404796 but upper bound 23521404795, establishing a *rigorous pointwise* R5-source failure.
+- Aborts / exceptions: none. No expansion past preregistered tuples, roots, source cells or j<=3. All 56 mechanical cuts and \(3^{47}\) envelope-width assertions passed. No software dependencies were installed.
+- **Scientific disposition:** the joint R5 input gate is nonautomatic and was the first failing condition after 66 jointly phase-compatible endpoints. The run does **not** exclude any genuine original ARR population, establish head coverage, or support a probabilistic cycle-likelihood inference. Full suffix j>=4 and the majority of original selected labels remain unchecked. The already proved TS47 mass statement is independent of this numerical sample.
