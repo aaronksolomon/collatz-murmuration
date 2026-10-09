@@ -1,0 +1,27 @@
+# CAP27 exact closed-vs-direct preregistered arithmetic run
+# Git source blob 25f378bab094e9c69a6fea311cbbf1e115569322, byte matched before execution
+# script SHA-256 ab9e43fca98254ffca097f5272cd74431b429fca8b2114501fec6d4a6a2db075
+# command: (ulimit -v 262144; timeout 10s python3 -S -u /mnt/data/spruce_cap27/cap27_check.py > results.txt)
+# exit 0, Python3 stdlib fractions.Fraction/math.comb; output SHA256 1e66bb7d99c2b6c04400573154772aa6e086465da6c714c7b3af1f396ac65a85
+ell,closed,direct,uncaptured_strata
+27,14580805/8,14580805/8,632
+Q,hmin,wordcount,contribution
+0,-11,1,20480
+1,-9,27,138240
+2,-6,378,241920
+3,-3,3654,292320
+4,-1,27405,548100
+5,2,169911,339822
+6,5,906192,283185/2
+7,7,4272048,801009/8
+28,2056589/8,2056589/8,467
+29,509301/16,509301/16,322
+30,53505/16,53505/16,207
+31,2299/8,2299/8,122
+32,155/8,155/8,57
+33,119/128,119/128,21
+34,3/128,3/128,6
+35,0,0,0
+PASS all exact arithmetic and monotonicity
+# The numerically verified bounds are formal physical-cylinders upper capacities,
+# not proof any source/root/head is realized, and not independent peer math review.
