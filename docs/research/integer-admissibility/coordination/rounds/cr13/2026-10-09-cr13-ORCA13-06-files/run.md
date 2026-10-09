@@ -29,3 +29,22 @@
 - **Command and evidence:** python3 probe_h3.py from same owned -06-files directory after durable script publication. Preserve exact matrices/certificate, first failure or success, counters in this manifest. The checker is small and durable; stdout is local-only unless its decisive integers are pasted here.
 - **Implication/limits:** if a common positive lower subeigenvector exists, every product of T1*T0^g for g=4,5 has a lower growth bound on *path counts*. That still does not show a particular global legal H has distinct b-factors, nor prove the required irrational-slope frequency and boundary transfer. Further exact matching is needed for beta≈0.195 and true endpoint selection. If A4 threshold fails, pursue a tighter numerical lower bound or report the method not certified.
 - **State:** preregistered before script creation and execution. Existing Phase A evidence remains unchanged.
+
+
+## Phase B outcome — bounded probe and stronger exact contradiction to proposed growth escape
+
+- Executed local CPython-stdlib *equivalent transcription* of published probe_h3.py with 200 rounds and 1,400 candidate integer vectors; no vector satisfied A4 w>=16w and A5 w>=28w. This absence from a bounded search alone would prove nothing universal.
+- Exact computed transfer matrices on heights 0..3:
+  A4=[[5,1,0,0],[15,5,1,0],[35,15,5,1],[35,15,5,1]];
+  A5=[[6,1,0,0],[21,6,1,0],[56,21,6,1],[56,21,6,1]].
+  The *exact* positive integer vector w=(10,63,244,244) instead gives A4w=(113,709,2759,2759) **strictly below** 12w=(120,756,2928,2928), and A5w=(123,832,3591,3591) **strictly below** 15w=(150,945,3660,3660). This is a rigorous Collatz–Wielandt upper certificate: rho(A4)<12<16 and rho(A5)<15<28, hence NO positive vector can satisfy the intended A4w>=16w (the latter is impossible independently of the numerical search).
+- **Decision:** the proposed local height-three supercritical transfer escape **fails** even on the pure 4-zero periodic comparison. This does not itself prove a factor-language cap for all mechanical words; the surviving route is a uniform **upper** path-cap certificate for arbitrary g>=4 and both boundaries. The negative is substantive because the original height-two exclusion route may extend to height three.
+- Temporary stdout and local reimplementation not tracked; exact matrix and vector certificates and the durable checker provide independent reproducible evidence. This phase used no external work.
+
+## Phase C preregistration — exact upper matrix/boundary certificate (before run)
+
+- **Target:** test the proposed uniform height-three local path cap for *all* quotient slopes beta<=1/5, avoiding a height-three g in {4,5} assumption. Let tau=5/3, w=(10,63,244,244), T0/T1 as Phase B. Exact proposed certificates: (i) (T1*T0^g)w <= tau^(g+1)w for all integer g>=4; (ii) T1*T0^g *1 <=tau^g w for every g>=0; (iii) 1^T*T0^g*w <=600 tau^g for every g>=0. All inequalities use exact cross-multiplication by powers 3 and 5.
+- **Finite computation domain:** check each three inequality families at 0<=g<=100 where licensed and verify the inductive-base cases g=4..8 for (i), g=0..8 for (ii)/(iii). The general g>100 extension requires a **separate analytic degree<=3 positive-coefficient polynomial ratio argument**, not numerical extrapolation.
+- **Exact command:** python3 probe_h3_upper.py in the owned -06-files folder, CPython stdlib only, no installation or external call; at most 101*3 four-dimensional integer products, prints first smallest failing g, vector, comparison integers, or PASS and maximal tested ratio.
+- **Branching:** falsifier -> preserve and repair (or weaken constant/tau); all PASS -> finish analytic induction and one-profile cycle implication, then publish a successor claim marked author-proved/unreviewed; unconditional odd cycles remain unexcluded unless genuine forced-height/coverage attached.
+- **State:** preregistered before code and execution; no Phase C run at this point.
