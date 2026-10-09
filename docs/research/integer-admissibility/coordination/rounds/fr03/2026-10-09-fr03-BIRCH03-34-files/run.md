@@ -31,3 +31,9 @@ These are sound upper bounds on the **same actual original selected** disjoint Q
 - Success: a strict H<compulsory mass forces **same-population** captured Q>=35-ell mass into reviewed RUL2; it is NOT cycle exclusion or original selected-root existence. Failure: retain first surviving/high-capacity ell/r/Q and exact omitted source/phase/54-genealogy/shared-path test; it is not a countercycle or generic method lower bound.
 
 **Status: prerecord only, no new run yet.**
+
+## Completed bounded execution, exact results
+
+One preregistered local CPython3 standard-library calculation was completed on ell25..29 and all declared r/Q closed summands; there was no candidate orbit generation, random sample, installation or external job. The prepublished source Git blob 25016492026e156ffef9eb285c620d2e23462130 matched the executed local file. Local stdout SHA-256: 9e703f14a90529a10f0e9b6868dfb29322f3adb06ce6d4c59382e99029affbf1. All original and refined exact fractions, strong/nonfiring outcomes and source hashes are preserved in [results.md](results.md).
+
+The first firing length is ell=29: the genuine low-Q<=5 hybrid upper is H29<2,267,694, forcing original same-selected Q>=6 mass >6,314,292 into the physical word/phase/reset candidate relation, and >6,314,257 after the common head's ≤35 early weight deletions. Ell28 remains nonfiring with H28>9,626,899 versus compulsory W_*>8,581,985. The method reduction is real relative to full-word-only B28>27.8 million, but it does not establish actual occupancy, cyclic paths or nonexistence. Independent mathematical and computational review remains pending.
