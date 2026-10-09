@@ -54,3 +54,27 @@ Every tested mechanical factor satisfied the preregistered polynomial boundary e
 - **Evidence:** preserve the script and exact pass/fail outputs; any discrepancy with H3b supersolution halts dependent theorem. A non-firing small-row certificate is reported as such. No claim about actual prime-D family or all-cycle exclusion.
 
 **Status:** supplemental test preregistered; execution not yet performed.
+
+## Supplemental H3b bounded execution outcome — 2026-10-09
+
+Executed the exact owned [ibex13_h3b_audit.py](ibex13_h3b_audit.py) with Python 3.13.5, standard library, no network/external job. The **Git blob hash is `1eda4438a0dc04f92d46576babba38d1fef1e5d7`** for both the local executed file and the published GitHub script.
+
+- **197/197** exact rational positive-vector inequalities passed for every integer `g=4,...,200`; no failing gap.
+- The fixed arithmetic certificate `343^2 < 25^2 * 3^5` passed. This is a true integer inequality, not a floating entropy fit.
+- Eight of the fifteen declared candidate rows survived the numeric determinant/slope filters and had `s<u`. The others were explicitly skipped rather than interpreted as counterexamples or no-availability.
+- For each retained row, all distinct cyclic mechanical length-`s` factors were enumerated; every matrix path-count satisfied the declared refined polynomial Jensen envelope. Output:
+
+| `u,k,n` | `s` | distinct mechanical factors | largest endpoint-free local height-path count | `7\mid D` |
+|---|---:|---:|---:|---|
+| 25,5,40 | 11 | 5 | 4,741 | no |
+| 30,6,48 | 11 | 5 | 4,741 | yes |
+| 41,8,65 | 14 | 15 | 22,030 | no |
+| 60,12,96 | 11 | 5 | 4,741 | yes |
+| 66,13,105 | 12 | 13 | 8,265 | yes |
+| 90,18,144 | 11 | 5 | 4,741 | yes |
+| 96,19,153 | 11 | 12 | 4,741 | yes |
+| 102,20,162 | 12 | 13 | 8,265 | yes |
+
+These rowwise grammar counts are **not** exhaustive enumerations of full globally legal quotient profiles and do **not** establish any integer endpoint hit. Small-row acceptance of local languages is a non-firing calibration. The claimed large-u exclusion, if sound, is proved algebraically using the growth exponent and the *same actual integer states*. The run cannot certify independent mathematical review.
+
+**No dependency claims:** H3b symbolic proof is in the owned work ledger; the test only checks its coefficients and finite local grammar. The earlier H3a test/results remain preserved, not overwritten.
