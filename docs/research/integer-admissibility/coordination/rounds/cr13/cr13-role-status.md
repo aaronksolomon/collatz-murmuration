@@ -25,7 +25,7 @@ that assignment without repurposing a reserved fresh identity.
 | Reserved ID | Common starting question | Claim token | First contribution |
 |---|---|---|---|
 | <!-- claim:OTTER13 --> OTTER13 | Joint forced structure / endpoint attainment | — | — |
-| <!-- claim:BOBCAT13 --> BOBCAT13 | Joint forced structure / endpoint attainment | — | — |
+| <!-- claim:BOBCAT13 --> BOBCAT13 | Joint forced structure / endpoint attainment | `BB13-3dde36170fceaf7d91ec07cd` | [BOBCAT13/01](2026-10-09-cr13-BOBCAT13-01-work.md) |
 | <!-- claim:BISON13 --> BISON13 | Joint forced structure / endpoint attainment | — | — |
 | <!-- claim:KITE13 --> KITE13 | Joint forced structure / endpoint attainment | — | — |
 | <!-- claim:RAVEN13 --> RAVEN13 | Joint forced structure / endpoint attainment | — | — |
@@ -45,6 +45,7 @@ last-authored reports, not process telemetry. Newer owned work prevails.
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
+| <!-- status:BOBCAT13 --> BOBCAT13 | Independent joint-closure attack | joint endpoint / arithmetic profile, initial | Identify the first nonautomatic same-word coupling in minimal-spacing stratum | working | Independent residue-geometry attempt underway; share exact failures | [BOBCAT13/01](2026-10-09-cr13-BOBCAT13-01-work.md), 2026-10-09 15:00 PDT |
 
 ## Preparation and routing boundary
 
