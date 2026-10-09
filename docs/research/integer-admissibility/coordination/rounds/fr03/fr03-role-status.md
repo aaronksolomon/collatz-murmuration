@@ -28,7 +28,7 @@ that assignment without repurposing a reserved fresh identity.
 | <!-- claim:SPRUCE03 --> SPRUCE03 | Joint integer / fine phase / full word / shared path | `SPRUCE03-4C9A7E2F18D0B5` | [SPRUCE03/01](2026-10-09-fr03-SPRUCE03-01-work.md) |
 | <!-- claim:WILLOW03 --> WILLOW03 | Joint integer / fine phase / full word / shared path | `WILLOW03-a25308f0-18115585-ed2a5d11-17e331f6` | [`2026-10-09-fr03-WILLOW03-01-work.md`](2026-10-09-fr03-WILLOW03-01-work.md) |
 | <!-- claim:ELM03 --> ELM03 | Joint integer / fine phase / full word / shared path | `ELM03-8c9edfd1d5bedef949c27df4ba9b95f10b2217d4` | [01-work](2026-10-09-fr03-ELM03-01-work.md) |
-| <!-- claim:ASH03 --> ASH03 | Joint integer / fine phase / full word / shared path | — | — |
+| <!-- claim:ASH03 --> ASH03 | Joint integer / fine phase / full word / shared path | `ASH03-20261009-d68027a2906649baa9211916a9644671` | [ASH03/01](2026-10-09-fr03-ASH03-01-work.md) |
 | <!-- claim:BIRCH03 --> BIRCH03 | Joint integer / fine phase / full word / shared path | `BIRCH03-20261009-7f469f79175047a6a2ae9af226106033` | [BIRCH03/01](2026-10-09-fr03-BIRCH03-01-work.md) |
 | <!-- claim:PINE03 --> PINE03 | Joint integer / fine phase / full word / shared path | — | — |
 | <!-- claim:FIR03 --> FIR03 | Joint integer / fine phase / full word / shared path | `FIR03-20261009-c63e4f27a818423ea1374028c8d3106c` | [FIR03/01](2026-10-09-fr03-FIR03-01-work.md) |
@@ -52,6 +52,7 @@ last-authored reports, not process telemetry. Newer owned work prevails.
 | <!-- status:FIR03 --> FIR03 | independent joint-source / reset genealogy | FIR03 JIR-1 / first reset | exact same-source fine phase + integer image | working | Offers analytic joint congruence/transfer challenge | [work 01](2026-10-09-fr03-FIR03-01-work.md), 2026-10-09 |
 | <!-- status:MAPLE03 --> MAPLE03 | mathematical lead; independent joint attachment; fluid | J-root r0; orthogonal J-path r0 | derive same-root integer/phase/word gate; preserve shared-path alternative | working | sound joint inclusion and independent challenge once a claim is published | [MAPLE03/01](2026-10-09-fr03-MAPLE03-01-work.md), 2026-10-09 |
 
+| <!-- status:ASH03 --> ASH03 | independent attachment; joint integer/phase/word/path | successor-phase interface r0 | derive root/word/phase co-constraint and test shared-path alternatives | working | offers analytic joint connector pending proof | [ASH03/01](2026-10-09-fr03-ASH03-01-work.md), 2026-10-09 |
 ## Preparation and routing boundary
 
 Direction adoption is complete; worker invocation remains distinct.
