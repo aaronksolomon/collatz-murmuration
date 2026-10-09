@@ -203,3 +203,68 @@ inferred. The key discrimination is which predicates
 survive jointly when the exact $6J$ subclass,
 the original full-band factor tests and the
 **same** root are enforced.
+
+
+## Third prerecord — decisive boundary numerator pinch (before execution)
+
+New source to compare: FALCON13/09 BNP1–BNP2, blob
+\`b5fdd6c3f032bc3ec8a860f4f6363a861f3141e8\`.
+The mathematical question is **not** whether another near-root
+real shadow exists, but whether its **same-root integer CRT**
+can survive the independently justified partial-numerator
+root interval of the original high-height quotient profile.
+
+Reuse precisely the deterministic original #2 word on the
+same $(a,u,k,n)=(3,1836,358,2910)$ absorbed row.
+The 4 original source quota blocks (lengths 459) have
+original interior indices $I_{\rm orig}=[459,1377)$,
+and original boundary indices in $[0,459)\cup[1377,1836)$.
+Map them to canonical $t=(t_{\rm orig}-r)\bmod u$
+using the exact *same* rotation $r=53$ (recompute
+rather than assume it). Check $H_t\ge h_*=9$
+on every mapped interior phase, otherwise report the
+first failed corridor and stop.
+
+Compute **exact** $P_\partial$ and $U_I$ from FALCON
+BNP1 on this exact root and word:
+$P_\partial=\sum_{t\notin I}2^{E_t}3^{u-1-t}$;
+$U_I=\sum_{t\in I}2^{m_t-r_t-3h_*}3^{u-1-t}$,
+where $m_t=\lfloor tn/u\rfloor$ and
+$r_t=\lfloor3kt/u\rfloor-3\lfloor kt/u\rfloor$.
+Verify $0<\rho-P_\partial\le U_I$.
+If $U_I<D$, compute its **only** permissible
+physical integer root $x_\partial=\lfloor
+P_\partial/D\rfloor+1$, and independently test
+both exact residual $1\le Dx_\partial-P_\partial
+\le U_I$ and the depth-two shared-root CRT
+$x_\partial\equiv r\pmod J$.
+Report separate pass/fail **without** looking
+at the original full numerator to select x.
+
+For properness, select exactly the first interior
+adjacent binary pair $(1,0)$ in the canonical b
+word, swap it to $(0,1)$, verify unchanged exact
+boundary exponents/heights, fixed total k, exact
+gap gcd a=3, nonnegative legal canonical height,
+and $H\ge h_*$ over I. Check that its full numerator
+is **different** from the original, and optionally
+recompute all 79 exact physical-height factor bands,
+recording the first failed band if any; the
+boundary interval is valid regardless of that
+optional full-band check. No other words, swaps,
+rows, roots or expanded search.
+
+All operations exact Python 3 standard library,
+same deterministic generator already published.
+New owned script:
+\`BISON13-09-files/probe_bison13_boundary_pinch.py\`,
+command \`python3 probe_bison13_boundary_pinch.py\`.
+At most two 1836-bit words and 2*79 height-band
+checks, <30 seconds anticipated. No installation,
+internet, paid/external execution or endpoint
+candidate search. Strong-success branch means a
+**proper** lossily specified rejection of both
+sampled legal interior completions (and all
+other completions respecting the same corridor),
+not generic cycle exclusion; nonfiring reveals
+the exact surviving root/CRT compatibility.
