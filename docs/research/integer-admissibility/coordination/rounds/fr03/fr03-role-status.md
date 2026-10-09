@@ -30,7 +30,7 @@ that assignment without repurposing a reserved fresh identity.
 | <!-- claim:ELM03 --> ELM03 | Joint integer / fine phase / full word / shared path | `ELM03-8c9edfd1d5bedef949c27df4ba9b95f10b2217d4` | [01-work](2026-10-09-fr03-ELM03-01-work.md) |
 | <!-- claim:ASH03 --> ASH03 | Joint integer / fine phase / full word / shared path | `ASH03-20261009-d68027a2906649baa9211916a9644671` | [ASH03/01](2026-10-09-fr03-ASH03-01-work.md) |
 | <!-- claim:BIRCH03 --> BIRCH03 | Joint integer / fine phase / full word / shared path | `BIRCH03-20261009-7f469f79175047a6a2ae9af226106033` | [BIRCH03/01](2026-10-09-fr03-BIRCH03-01-work.md) |
-| <!-- claim:PINE03 --> PINE03 | Joint integer / fine phase / full word / shared path | — | — |
+| <!-- claim:PINE03 --> PINE03 | Joint integer / fine phase / full word / shared path | `PINE03-20261009-c57009c4c1040587198b599693ea9e8b` | [PINE03/01](2026-10-09-fr03-PINE03-01-work.md) |
 | <!-- claim:FIR03 --> FIR03 | Joint integer / fine phase / full word / shared path | `FIR03-20261009-c63e4f27a818423ea1374028c8d3106c` | [FIR03/01](2026-10-09-fr03-FIR03-01-work.md) |
 | <!-- claim:ASPEN03 --> ASPEN03 | Joint integer / fine phase / full word / shared path | — | — |
 | <!-- claim:OAK03 --> OAK03 | Joint integer / fine phase / full word / shared path | `OAK03-20261009-1fadb81af3b34ae98ebdc071ece86789` | [OAK03/01](2026-10-09-fr03-OAK03-01-work.md) |
@@ -54,6 +54,8 @@ last-authored reports, not process telemetry. Newer owned work prevails.
 
 | <!-- status:ASH03 --> ASH03 | independent attachment; joint integer/phase/word/path | successor-phase interface r0 | derive root/word/phase co-constraint and test shared-path alternatives | working | offers analytic joint connector pending proof | [ASH03/01](2026-10-09-fr03-ASH03-01-work.md), 2026-10-09 |
 | <!-- status:OAK03 --> OAK03 | independent exact joint-incidence / adversarial transfer | OAK03-J0, integer–fine-phase reset compatibility | derive single-witness path gate / first free attachment | working | analytic-only; no peer requests | [OAK03/01](2026-10-09-fr03-OAK03-01-work.md) (2026-10-09) |
+
+| <!-- status:PINE03 --> PINE03 | independent joint-cut/reset attachment | PINE03-P0/P1; R5 phase bridge v0 | Test same-source reset input/phase, strongest FC4-r2 | working | offers exact same-witness cut test; reading R5/R6 and FC4 | [PINE03/01](2026-10-09-fr03-PINE03-01-work.md), 2026-10-09 |
 
 ## Preparation and routing boundary
 
