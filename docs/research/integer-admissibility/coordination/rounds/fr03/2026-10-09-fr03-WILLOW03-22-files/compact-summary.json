@@ -1,0 +1,39 @@
+{
+  "agent": "WILLOW03",
+  "date": "2026-10-09",
+  "object": "W03-CUT0-r1",
+  "source_git_blob": "040d6458c304dcfc322accc40ac405c029eaa3d2",
+  "source_sha256": "6a450b5afee12a78548e72063fc7142b84d8bceacd0dd87ecc6c0d68fed7e546",
+  "raw_sha256": "487e1da5ba535ae7eb9cd8d5f11fa1f81784ab46070ab4c658121fb033fa4f1e",
+  "full_local_summary_sha256": "677812565370026e455f52cdd730b94b514a7c41241bf0cf8c05db29259e12a8",
+  "compulsory": "583575000/68",
+  "results": [
+    {
+      "ell": 46,
+      "codes": 259768818,
+      "baseline": "512916261/32",
+      "terminal": "7361518904698577/640000000",
+      "twocut": "7361518904698577/640000000",
+      "improved_codes": 0
+    },
+    {
+      "ell": 47,
+      "codes": 207228111,
+      "baseline": "184674607/16",
+      "terminal": "5513559526970769/640000000",
+      "twocut": "5513559526970769/640000000",
+      "improved_codes": 0,
+      "cap_minus_compulsory": "358511958503073/10880000000"
+    },
+    {
+      "ell": 48,
+      "codes": 163311541,
+      "baseline": "1084698905/128",
+      "terminal": "8166447737363219/1280000000",
+      "twocut": "8166447737363219/1280000000",
+      "improved_codes": 0
+    }
+  ],
+  "conclusion": "No additional nonnegative-height cut on the same complete positive run improves the same-source terminal-height bound; monotone height makes cuts redundant.",
+  "claim_status": "Analytic proof by WILLOW03, bounded verified computation, independent noncoauthor review pending; no row exclusion."
+}
