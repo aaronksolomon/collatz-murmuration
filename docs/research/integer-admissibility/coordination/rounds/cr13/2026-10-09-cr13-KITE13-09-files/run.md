@@ -14,3 +14,11 @@
 ## Results
 
 Pending.
+
+## Registered correction and additional gate, BEFORE second execution
+
+**Correction to the preflight wording:** distinct cyclic factors at the largest depth s_2 **do not imply** distinct factors at smaller depths s_1 or s_0; lower-height states require their own injection tests among the corresponding low-height population. The first run therefore checked *all-phase maximum-depth diversity* only. Any label "full R4" on that first result is provisional and must be narrowed until the additional tests pass.
+
+Second exact check, using the SAME deterministic seed, row list, sampled legal words, and limits (no added trials): compute `s_h=min{s:3^s>=2^(h+1)M}` independently for h=0,1,2. A word passes the **entire low-height factor-injection package** iff for EACH h in {0,1,2}, all cyclic length-s_h past factors at phases with H_t<=h are distinct. Record for each row: all-phase s2 distinct count, three-height-package passing count, packet-pass profiles rejected by the previously preregistered height<=1 ternary residue-placement predicate, and one exact same-word first-failure witness. The suffix modular residue formula, state cap and sample budget remain unchanged.
+
+Use a separate local `/mnt/data/kite13_residue_placement_levels.py` derived from the owned fixed-seed generator, and mirror it to `KITE13-09-files/placement_levels.py`. Any absence of a packet-qualified word is an inconclusive small-panel outcome, not a claim that the sieve is independent of full factor injection. No new runtime authority is requested.
