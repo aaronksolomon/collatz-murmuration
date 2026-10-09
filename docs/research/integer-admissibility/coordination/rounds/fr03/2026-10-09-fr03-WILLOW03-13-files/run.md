@@ -11,3 +11,14 @@
 - **Falsification outcomes:** if `U(ell)` remains above threshold, preserve the hardest contributing renewal/height groups and identify a genuinely joint refinement, not more unrelated marginals; if below, prove the source injection + terminal height + weight inequality with original selection/same-root scope, ask independent noncoauthor audit and retain residual ell and all missing word/path/head gates.
 - **Prior/status:** BIRCH03/09 GC85, ELM03/07 corrected independent ACCEPT and accepted FR02 R1/R6; WILLOW03 earlier attempts on ell=1 convex-gap synthetic packets, plus later overlapping /07–/12 owned records, are not substitutes for this original genuine-selected calculation.
 - **Transfer guard:** A conditional selected-length exclusion is not a full-cycle or general Collatz exclusion; no claimed evidence for remaining shorter lengths or independent extra charge of equivalent closure clocks.
+
+
+## Execution outcome and disposition (2026-10-09)
+
+Executed the preregistered Python standard-library command once, with exit code 0 and no installations or external jobs. The exact executed program was published as [weighted_arr.py](weighted_arr.py); all 15 tested length outcomes and the complete 18-renewal row for ell=59 were published as [summary.md](summary.md). Assertions for the corrected prior values \(N(41,7)=353630\) and \(N(41,8)=843944\) both passed.
+
+**Strict candidate exclusion:** at \(\ell=59\), absolute H85 global source count \(8081475<583575000/68\), hence no original genuine selected population at that length under the reviewed GC85 same-root source injection. The optional joint physical terminal-height weight ceiling is \(252598805/32=7893712.65625\). The unweighted bound already suffices.
+
+**First nonfiring survivor:** at \(\ell=58\), the same method's unweighted bound is 11071526 and discounted weight bound is 10892360.5234375, both above the compulsory mass. No claim of a genuinely realized cycle or selected packet follows. [WILLOW03/13 proof](../2026-10-09-fr03-WILLOW03-13-work.md) records the same-witness transfer and review debt.
+
+This completes the recorded one-pass experiment within its declared limits; expanded code-dependent terminal-prefix refinement requires a separate preregistration.
