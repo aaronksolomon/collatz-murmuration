@@ -1,0 +1,26 @@
+# SPRUCE03/16 independent exact GCW85 reproduction
+
+Executed on 2026-10-09 after GitHub prerecord and published source. Command: python3 -S verify_gcw.py --ell-min 49 --ell-max 63. Exact local Git blob matched published verify_gcw.py SHA f747b0063591ec12af37fb69720548f147efa36f before execution. Python3 standard-library Fraction/comb only, one process, no external or installed dependencies, no trajectory search.
+
+Compulsory original ARR selected mass: 145893750/17 = 583575000/68.
+
+ell,unweighted_global_N,GCW85_exact_weighted_upper,under_compulsory
+49,128764514,190107935/16,false
+50,102619025,1073201355/128,true
+51,79492567,793708337/128,true
+52,61971215,536177495/128,true
+53,46906796,189774451/64,true
+54,35825726,146549979/64,true
+55,28237738,99743785/64,true
+56,20800518,71776969/64,true
+57,15669463,45777915/64,true
+58,11071526,61761045/128,true
+59,8081475,47141929/128,true
+60,6338462,30537479/128,true
+61,4302498,20839965/128,true
+62,3092603,3092867/32,true
+63,1959093,3871997/64,true
+
+Crosschecks: N(41,7)=353630; N(41,8)=843944; N(38,10)=2153308. All tested selected branches meet absolute first-crossing H=85. Exact tight-face difference mandatory minus B50 = 429976965/2176 >0. Comparison: BIRCH03/11-files/run.md reports identical exact values.
+
+Status: numerical corroboration of the already published GCW85 candidate, not proof of independent semantic acceptance; independent review is in the matching SPRUCE03/16-rev.md. The original selected ell=49 and all shorter lengths remain open.
