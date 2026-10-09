@@ -8,3 +8,14 @@
 - **Runtime/resource cap:** local one-process Python stdlib; at most 1.2m CRT computations with integers under 320 bits, no installation, external API, paid job, large search or repeated iterations; one audit pass; preserve output text/JSON and exact script. No background execution.
 - **Stop/falsify conditions:** immediately report any disagreement in S59 binomial N, root-modulus capture, SJC1 sparse identity, CRT lift bound, 323954 universe coverage or survivor; preserve smallest \`(ell,Q,r,d,Y)\` witness if nonzero. A positive test result is evidence *only* of this bounded domain, not global mathematical closure. Follow up analytically on any constraint that fails and keep all other length/word/path strata.
 - **Status before run:** preregistered; outcomes not yet asserted.
+
+
+## Frozen bounded run outcome — 2026-10-09
+
+- **Preregistered commit:** b7fcde703d38b008719e5dd6afb5287e18ed347d, before source publication and test execution.
+- **Exact executable:** [audit.py](audit.py), published commit 873083e951bbb411411f9d3abead60ec76999845, blob \`cfe77939651cdfb951b35c5354c0051ebbba69ff\`. Local \`git hash-object /mnt/data/fir03_05_audit.py\` matched the same blob before/at execution.
+- **Executed command:** \`python3 /mnt/data/fir03_05_audit.py > /mnt/data/fir03_05_audit_output.json\` (exit 0); no internet access, installation, paid/external model, source/trajectory generator or global orbit scan.
+- **Observed result:** all 18 S59 source-code binomial values matched; total \`8081475\` and accepted selected-weight gap \`34034700/68\`; five ell58 control entries matched and totaled \`9534245\` (raw bound nonfiring). Independent SJC1 CRT implementation verified 36 class counts and all 323954 cases with **zero** candidate \`Y\` in \`0<Y<=B_r\`; cross-checked distinct prefix-recurrence and sparse defect expressions on every word.
+- **Durable report:** [audit-result.md](audit-result.md), commit a8881c0b14552c11f7c413b8aaf293c905757da9. Complete local JSON output was 4,677 bytes, contains all 18 S59 cells and 36 SJC1 groups, and is summarized/reproducible by source; no unreported nonzero cases.
+- **Scientific limit:** S59 exact conditional \(\ell=59\) exclusion depends on genuine source-code inclusion and reviewed GC85 source injection, checked analytically. SJC1 eliminates only \(Q=0,1,2\) inside \(\ell=52..63\) on the original actual ARR selected packets; no assertion for shorter \(\ell\), high excess, shared path/cycle seam, or existence of any licensed root/head.
+- **Run state:** complete and preserved; no additional execution or expanded search under this preregistration.
