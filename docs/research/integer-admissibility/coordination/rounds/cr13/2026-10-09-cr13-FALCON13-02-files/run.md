@@ -11,3 +11,83 @@ Date: 2026-10-09 America/Los_Angeles. Author FALCON13. Explicitly active CR13 th
 **Limits:** at most 4 words per 2 rows, 306 odd-cycle phases per word; at most 5,000 iterations of 306-term big-integer sums, integer bit length ~1000, no enumeration of whole family; Python stdlib only, 15-second local compute budget, abort with explicit partial counts if exceeded. No installs/external/paid model calls or repository mutation from the code. After execution append exact output and reproduction snippet to this file.
 
 **Potential falsifiers:** central zero sites can be consecutive, e not binary, Cq not 2|T|, canonical/root bounds fail, CRT has no root in window on illustrated rows, backward formula fails, the row is not an upper rational approximation. Any counterexample stops promotion and corrects the mathematical proof. For small rows the basin K>2^71 cannot be met; the proof promises it only asymptotically.
+
+
+## Executed finite check (after prerecord; Python 3.13.5 stdlib)
+
+An actual local exact-integer Python execution checked 4 deterministic subsets on each of the two preregistered rows (no exhaustive subset enumeration and no external jobs). The code computed every cyclic rational numerator, asserted \(2\rho_j\ge\rho_{\rm mech}\) for every phase, canonical legality, binary exponents, exact gcd one, pairwise state distinction, and \(C_q=2|T|\); checked CRT and the exact positive odd forward and backward integer histories.
+
+| \((u,n)\) | central sites \(N\) | subset \(|T|\) | \(C_q\) | \(s=t\) | CRT \(r\bmod W\) | common \(x\in(M/2,M)\) | \(\rho_0\bmod D\) |
+|---|---:|---:|---:|---:|---|---:|---|
+| (41,65) | 6 | 0 | 0 | 2 | 91 mod 144 | 523 | 58670268004859192 |
+| (41,65) | 6 | 6 | 12 | 2 | 91 mod 144 | 523 | 164023793407475668 |
+| (41,65) | 6 | 3 (even sites) | 6 | 2 | 91 mod 144 | 523 | 15506423747816896 |
+| (41,65) | 6 | 3 (odd sites) | 6 | 2 | 91 mod 144 | 523 | 207187637664517964 |
+| (306,485) | 43 | 0 | 0 | 4 | 9595 mod 10368 | 40699 | 6645330620515616393364125874218247111806634501394389408147106106007622911535143295774413491813796893452178491220787895537817483533493629866423 |
+| (306,485) | 43 | 43 | 86 | 4 | 9595 mod 10368 | 40699 | 93305266345150988291348083822869965180942123881109739455802718818898306281773428365055204840164349579247439813254056971172029370503286156522542 |
+| (306,485) | 43 | 22 | 44 | 4 | 9595 mod 10368 | 40699 | 51089896657511655968402309631107628473291599023922115977474141216698265787594001298628871060704424829937905399093896911429834514916325873791766 |
+| (306,485) | 43 | 21 | 42 | 4 | 9595 mod 10368 | 40699 | 48860700308154948716309900065980583819457159358582012886475683708207663405714570362200747271273721642761712905380947955280012339120453912597199 |
+
+Additional exact checks: \(D>0\), \(\gcd(u,k)=1\), all 41 or 306 rational cyclic numerator values are distinct on each word; \(M\) is approximately \(867.139528\) and \(72058.065109\), respectively. The minimum of all observed positive integer local states equals the common root \(523\) or \(40699\); neither small row meets \(K=2^{71}\), as the construction only guarantees that for asymptotically large upper convergents. Every displayed endpoint remainder is nonzero, but this is a sample, not a family-wide exclusion.
+
+### Core reproducible verification procedure
+
+~~~python
+from math import gcd
+
+def inspect(u, n):
+    k, D = n-u, 2**n-3**u
+    q = [j*k//u for j in range(u+1)]
+    c = [q[j+1]-q[j] for j in range(u)]
+    m = [j*n//u for j in range(u)]
+    mech = sum(2**m[j]*3**(u-1-j) for j in range(u))
+    A,B = (u+2)//3,2*u//3
+    sites = [j for j in range(A,B+1) if c[j]==0]
+    s = (u.bit_length()-1)//2
+    for subset in [[], sites, sites[::2], sites[1::2]]:
+        H = [int(j in subset) for j in range(u+1)]
+        e = [1+c[j]+H[j]-H[j+1] for j in range(u)]
+        E = [0]
+        for v in e: E.append(E[-1]+v)
+        assert E[-1]==n and all(E[j]<=m[j] for j in range(u))
+        assert all(v in (1,2) for v in e) and gcd(*(v-1 for v in e))==1
+        assert sum(H[j]!=H[j+1] for j in range(u))==2*len(subset)
+        rho = []
+        for j in range(u):
+            N, cum = 0, 0
+            for h in range(u):
+                N += 2**cum*3**(u-1-h)
+                cum += e[(j+h)%u]
+            assert 2*N >= mech
+            rho.append(N)
+        assert len(set(rho))==u
+        pref = sum(3**(s-1-j)*2**E[j] for j in range(s))
+        m2=2**(E[s]+1)
+        r2=(2**E[s]-pref)*pow(3**s,-1,m2)%m2
+        F=0; Btail=0
+        for h in range(1,s+1):
+            f=e[u-h]; F+=f
+            Btail=2**f*Btail+3**(h-1)
+        m3=3**s
+        r3=Btail*pow(2**F,-1,m3)%m3
+        W=m2*m3
+        r=(r2 + m2*((r3-r2)*pow(m2,-1,m3)%m3))%W
+        lower=mech//(2*D)+1; upper=(mech-1)//D
+        x=r+max(0,(lower-r+W-1)//W)*W
+        assert lower<=x<=upper
+        y=x
+        for v in e[:s]:
+            assert (3*y+1)%(2**v)==0
+            y=(3*y+1)//(2**v)
+            assert y>0 and y%2
+        y=x
+        for v in reversed(e[-s:]):
+            assert (2**v*y-1)%3==0
+            y=(2**v*y-1)//3
+            assert y>0 and y%2
+        print(u,n,len(sites),len(subset),r,W,x,rho[0]%D)
+inspect(41,65)
+inspect(306,485)
+~~~
+
+**Run outcome:** all checks passed. Four sampled subsets per row. No expensive search, other code, network calls or repository changes by the Python execution. Mathematical generality depends on the symbolic proof, not these finite tests.
