@@ -1,0 +1,49 @@
+{
+  "identity": "PINE03/09",
+  "type": "finite_exact_original_row_test",
+  "row": {
+    "n": 217976794617,
+    "u": 137528045312,
+    "z": 80448749305
+  },
+  "ell": 42,
+  "Q": 5,
+  "r_min": 27,
+  "r_max": 47,
+  "word_support_max": 2,
+  "word_count": 3486,
+  "bound": {
+    "endpoint_modulus": "834385168331080533771857328695283",
+    "endpoint_strict_bound_denominator": "19342813113834066795298816",
+    "endpoint_strict_bound_numerator": "852203810297412104973703458797511469293589781960196096",
+    "maximum_physical_endpoint": "44057904363864846170855571456",
+    "minimal_physical_state": "2361183241434822606848",
+    "modulus_3_exponent": 69
+  },
+  "counters": {
+    "all_patterns": 3486,
+    "support_1": 42,
+    "support_2": 3444
+  },
+  "first_failure": {
+    "endpoint_residue_exceeds_strict_bound": 3486
+  },
+  "smallest_residue": {
+    "defects": [
+      [
+        21,
+        2
+      ],
+      [
+        24,
+        3
+      ]
+    ],
+    "residue": "171182940720384660458582783089",
+    "excess_above_bound": "127125036356519814287727211633"
+  },
+  "complete_local_witnesses": [],
+  "residue_digest_sha256": "8129304d4e485dd4c46a11ef928d6aa4cd9b9c2b22e486465bc991cbef3fea0a",
+  "independent_verifier": "verify09.py",
+  "limitations": "All tested patterns fail before root/head/phase/genealogy; cannot infer exclusion for Q=5 with >=3 nonzero excess positions, other ell or Q, or an entire cycle."
+}
