@@ -1,0 +1,32 @@
+OAK03/24 exact finite dyadic prefix test
+python=3.13.5 cases=26 R=53 E=84 modulus=2^85
+root_min=2361183241434822606851 root_upper_exclusive=37778931862957161709568
+IR7  ell= 1 residue=  26970081398402440168542207 hex=164f230ace77a06ec90fff root_window=0
+IR7  ell= 2 residue=   1435823659602610399250431 hex=01300c2813d0ca632087ff root_window=0
+IR7  ell= 3 residue=   8779987142973540183223295 hex=07433c0e8688dd3a52abff root_window=0
+IR7  ell= 4 residue=  14373266982000949758509567 hex=0be3a85d4801a14e7bc1ff root_window=0
+IR7  ell= 5 residue=  11917255968484093920092927 hex=09db93bd9500170f7522ff root_window=0
+IR7  ell= 6 residue=   5884191017926936555074687 hex=04de06a25e1066f662b47f root_window=0
+IR7  ell= 7 residue=  11479309845361520088059583 hex=097ed6a236ce1d5bb60ebf root_window=0
+IR24 ell= 6 residue=   2768094691582443257855999 hex=024a2ab6c2ffffffffffff root_window=0
+IR24 ell= 7 residue=  33555589449231917377388543 hex=1bc1ac26247fffffffffff root_window=0
+IR24 ell= 8 residue=   2754806871477013673148415 hex=02475a6136bfffffffffff root_window=0
+IR24 ell= 9 residue=  34703340942395229893296127 hex=1cb4b7e1d21fffffffffff root_window=0
+IR24 ell=10 residue=   6811800557864896232947711 hex=05a27472bb2fffffffffff root_window=0
+IR24 ell=11 residue=  26116751251428814509572095 hex=159a6fec18c7ffffffffff root_window=0
+IR24 ell=12 residue=   3273381807986928301113343 hex=02b52a62252bffffffffff root_window=0
+IR24 ell=13 residue=  20149241585921106104025087 hex=10aac49337c1ffffffffff root_window=0
+IR24 ell=14 residue=  31687980456011986267799551 hex=1a3630dcd3a2ffffffffff root_window=0
+IR24 ell=15 residue=   2103174053693466636976127 hex=01bd5d4b3d747fffffffff root_window=0
+IR24 ell=16 residue=  38025453059812608595460095 hex=1f7433f0dc2ebfffffffff root_window=0
+IR24 ell=17 residue=   1051278308342296003739647 hex=00de9de94a461fffffffff root_window=0
+IR24 ell=18 residue=  15331400139681644396150783 hex=0cae8cddef692fffffffff root_window=0
+IR24 ell=19 residue=  21491845893107767182360575 hex=11c7134ce71dc7ffffffff root_window=0
+IR24 ell=20 residue=    213040536081151756861439 hex=002d1cf35aacabffffffff root_window=0
+IR24 ell=21 residue=   3969950095379963385479167 hex=0348ab6d080301ffffffff root_window=0
+IR24 ell=22 residue=  22927110282503449976242175 hex=12f701238c0482ffffffff root_window=0
+IR24 ell=23 residue=  19978002918037017772163071 hex=108681b55206c47fffffff root_window=0
+IR24 ell=24 residue=  10813085922536245671493631 hex=08f1c28ffb0a26bfffffff root_window=0
+root_window_hits=0
+minimum_residue=213040536081151756861439, from=IR24, ell=20
+root_upper=37778931862957161709568, min_residue_exceeds_upper=True
