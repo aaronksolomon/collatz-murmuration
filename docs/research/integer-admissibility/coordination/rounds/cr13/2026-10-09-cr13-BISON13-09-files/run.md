@@ -62,3 +62,84 @@ or a proof of ORCA13/05's asymptotic probability bounds.
 Output exact root, defect sign/bitlength, rational
 return error bound, factor-band count, and first failing
 predicate or successful end-to-end evidence.
+
+
+## First completed registered run (2026-10-09; before C3 refinement)
+
+Executed: \`python3 /mnt/data/probe_bison13_absorbed_nearreturn.py\`,
+Python 3.13.5, standard library only. A locally transcribed
+equivalent implementation of the GitHub-preserved checker was run;
+the local copy adds printed observed-state lists and is **not
+claimed byte-identical** to the published source.
+Local-execution SHA256:
+\`d7a9930d959b31a347a8a2231b8746e1763faf8295887cbaf76d9be6bc43c3b8\`.
+The registered source reproduces the same deterministic generator and
+predicates; no installation, internet, paid call or extended search.
+
+On the **one** $(a,u,k,n)=(3,1836,358,2910)$ absorbed row,
+replayed ORCA13 original word #2 with SHA256
+\`a0f94d16a52bbfb5ecd51d1040685c70d67313f100472d6cd4ae221fb9ae4863\`,
+rotation 53, $H_{\max}=26$, $L_{\max}=78$, $C_q=584$.
+All **79/79 exact physical-height factor-band** tests passed.
+$D$ is positive, has 2903 bits, and is divisible by seven.
+The ordinary mechanical root cap has $\lfloor M\rfloor=72058$.
+
+The single selected CRT root **for both tested depths** was
+$x=223$, strictly below its **same full word's**
+rational periodic root $y_0\approx242.0205590974807$:
+
+| d | CRT root class | Exact local observed integer states, phases -d..d |
+|---|---|---|
+| 1 | $x\equiv7\pmod{36}$ | $(1189,223,335)$ |
+| 2 | $x\equiv7\pmod{216}$ | $(6341,1189,223,335,503)$ |
+
+Both arms passed exact oddness, predecessor guard, mod-three units
+and observed-state distinctness. The same $x$ and **all 1,837**
+phase positions passed exact integer cross-multiplication checks:
+$2^{E_j}3^{u-j}(Y_j-Z_j)=\rho-Dx>0$;
+$0<Z_j<Y_j<y_j$, and both full *formal* real histories
+below the correct original physical-height caps.
+The defect is a **nonzero positive 2907-bit integer**.
+$\delta=y_0-x\approx19.020559097480724<1836^{3/4}\approx280.48$.
+The formal one-turn return is
+$T_e(x)-x\approx0.1163043218301525$, strictly between 0 and 1;
+the maximum normalized two-history seam
+$\max_j(Y_j-Z_j)/y_j\approx0.0004835120592535823$.
+
+Exact valuation inspection on the same original word/root gives
+$\nu_2(\Delta)=5$, $\nu_3(\Delta)=3$.
+First forward **nonodd** phase is 5, first forward
+**noninteger** phase is 6; the backward trace is
+noninteger for inverse distance at least four, so
+BOTH traces are noninteger at every phase $6,\ldots,1832$.
+These are direct arithmetic failures of the actual middle
+genealogy, not failed rational positivity or factor tests.
+The state basin $K=2^{71}$ is **not activated at this small row**;
+the independent unbounded ORCA AB1 argument, not this panel,
+is needed to realize true large-basin numerical inequalities.
+
+## Second prerecord — exact 6J subcylinder frontier test
+
+Before running any further check, preregister the exact
+BISON13-C3 question on the *same* stored word #2 and row.
+For each $d=1,2$ retain the original prefix/guarded-suffix
+CRT class $x\equiv r\pmod J$. Starting at its first
+representative below $y_0$, inspect at most **six**
+successive smaller positive representatives and retain the
+first satisfying $\gcd((\rho-Dx)/J,6)=1$.
+Report if no eligible positive root remains or if the finite
+nearness/full-positive-real-state test fails.
+Assert exact $\nu_2(\Delta)=E_d+1$,
+$\nu_3(\Delta)=d+1$ for any successful refined root;
+check the first forward even/noninteger and last
+backward noninteger cuts, full 1837 formal seam/cap
+identities and whether its formal one-turn return is <1.
+No fresh sampled words, row searches, altered factor
+bands or independent root optimization across predicates.
+Command: Python 3 standard library single snippet reusing
+the exact replay routine already executed; at most
+12 CRT roots across two depths and full big-integer
+phase checks only for successful refined roots.
+This tests the new *mod-6* subclass, not another
+height panel; no finite failure can refute the asymptotic
+positive-density residue-class argument.
