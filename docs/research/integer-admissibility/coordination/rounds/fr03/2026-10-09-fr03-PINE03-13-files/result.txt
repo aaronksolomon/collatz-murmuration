@@ -1,0 +1,21 @@
+Command: python3 2026-10-09-fr03-PINE03-13-files/nd1_audit.py
+Local byte-identical code Git blob: 859045ffd2cd59a6755d424fe4fd7196a79cf71e
+Environment: Python3, standard library only. Run preregistered before execution.
+Exact source review: 50 floor-sum counts
+{"47": [0, 1, 3, 3, 7, 16, 33, 64, 128, 257], "48": [2, 3, 4, 9, 18, 35, 65, 129, 258, 511], "49": [2, 3, 5, 9, 16, 32, 64, 128, 257, 512], "50": [2, 4, 6, 10, 17, 33, 64, 127, 256, 512], "51": [4, 8, 12, 20, 36, 67, 129, 258, 513, 1028]}
+SHA256(sorted_compact_table_json) ae41902fcb0a7dabe1f4ab0faccd3a137576b2b66117c8fc2e27310912e87700
+weighted Fractions [(47, '2345/512'), (48, '6079/512'), (49, '3041/256'), (50, '1643/128'), (51, '6627/256')]
+maximum_weighted_bound 6627/256
+controlled_same_input_modular_cases 1280
+small_direct_ranges 15 all equal by assert
+50_count_mismatches {}
+five_weight_mismatches []
+ND1_input_bound_verified True
+
+Notes: 50 exact counts and weighted sums agree cell-for-cell with MAPLE03/08;
+1280 deterministic j values across 5 ell pass all three distinct representations:
+(1) actual rounded R5 image divisibility, (2) odd residue mod MK,
+(3) half-residue mod m. 15 direct finite truncated floor-sum checks pass.
+All checks use true integer arithmetic. Source/target inclusion independently
+analyzed in accompanying PINE03/13-rev.md. No arbitrary input is claimed
+to be physically realized by the rounded R5 map.
