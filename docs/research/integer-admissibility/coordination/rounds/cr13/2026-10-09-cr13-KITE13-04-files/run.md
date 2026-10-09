@@ -8,6 +8,13 @@
 - Expected outcomes: above-threshold topological path count (a possible height-two language escape, not a realized integer cycle), below threshold (further small-height obstruction possible), or inconclusive; do not infer arbitrary slope/word selection or zero attainment from the fixed 7/12 panel.
 - Report matrix, exact characteristic polynomial, certified comparison and source-level scope in owned work; no novelty claim based on this finite calibration.
 
+## Registered finite extension BEFORE second computation
+
+- The 12/7 input is below the physical critical ratio and therefore a language-control test only.
+- Extend the same exact 3x3 product and threshold comparison to two specified **cycle-facing** rational mechanical slopes: (u,k)=(41,24), n/u=65/41, and (u,k)=(306,179), n/u=485/306. Both have k/u > log_2(3)-1 and gcd(u,k)=1.
+- At each fixed length compute T(c_{u-1})...T(c_0), its exact integer characteristic polynomial, and compare spectral radius with 3^(u/2). Use integer L=ceil(sqrt(3^u)); if charpoly(L)<0, this certifies a positive eigenvalue > L >=3^(u/2). For large u, use integer arithmetic only (isqrt, no floating root necessary).
+- Resource limits: 12+41+306 fixed 3x3 matrix products; no word or cycle search, no package installation, no external job. Record exact matrix traces and sign certificates. This is a language-capacity panel; even cycle-facing finite rows do not supply a generic stratum or actual representative.
+
 ## Outcome
 
-Pending execution.
+12/7 first bounded computation recorded below; finite extension pending exact check.
