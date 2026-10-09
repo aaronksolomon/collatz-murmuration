@@ -1,0 +1,920 @@
+{
+  "domain": "genuine ARR ell=53..63; r=1..47; Q>=0 in original cone; h>=ell+Q-ceil((r+ell)z/u); exact R6.3 and R6.6",
+  "source_constants": {
+    "n_u": 137528045312,
+    "n_z": 80448749305,
+    "S55_upper": "1046/25",
+    "ARR_strict_floor": "583575000/68"
+  },
+  "rows": [
+    {
+      "ell": 53,
+      "C_ell": 59,
+      "Q_max_cone": 12,
+      "max_saturation_j": 27,
+      "low_Q_le_5_capacity": {
+        "numerator": 22508779337,
+        "denominator": 6400,
+        "approximate": 3516996.77140625
+      },
+      "full_cone_capacity": {
+        "numerator": 84354235387,
+        "denominator": 3200,
+        "approximate": 26360698.5584375
+      },
+      "high_Q_ge_6_capacity": {
+        "numerator": 146199691437,
+        "denominator": 6400,
+        "approximate": 22843701.78703125
+      },
+      "all_Q_below_compulsory": false,
+      "low_Q_below_compulsory": true,
+      "capacities_by_Q": {
+        "0": {
+          "numerator": 3584119,
+          "denominator": 3200,
+          "approximate": 1120.0371875
+        },
+        "1": {
+          "numerator": 11833921,
+          "denominator": 800,
+          "approximate": 14792.40125
+        },
+        "2": {
+          "numerator": 293559377,
+          "denominator": 3200,
+          "approximate": 91737.3053125
+        },
+        "3": {
+          "numerator": 225203277,
+          "denominator": 640,
+          "approximate": 351880.1203125
+        },
+        "4": {
+          "numerator": 6355376233,
+          "denominator": 6400,
+          "approximate": 993027.53640625
+        },
+        "5": {
+          "numerator": 6606205987,
+          "denominator": 3200,
+          "approximate": 2064439.3709375
+        },
+        "6": {
+          "numerator": 20603824011,
+          "denominator": 6400,
+          "approximate": 3219347.50171875
+        },
+        "7": {
+          "numerator": 12922617151,
+          "denominator": 3200,
+          "approximate": 4038317.8596875
+        },
+        "8": {
+          "numerator": 7425958279,
+          "denominator": 1600,
+          "approximate": 4641223.924375
+        },
+        "9": {
+          "numerator": 13776948111,
+          "denominator": 3200,
+          "approximate": 4305296.2846875
+        },
+        "10": {
+          "numerator": 21487021433,
+          "denominator": 6400,
+          "approximate": 3357347.09890625
+        },
+        "11": {
+          "numerator": 7589497241,
+          "denominator": 3200,
+          "approximate": 2371717.8878125
+        },
+        "12": {
+          "numerator": 5826887871,
+          "denominator": 6400,
+          "approximate": 910451.22984375
+        }
+      }
+    },
+    {
+      "ell": 54,
+      "C_ell": 60,
+      "Q_max_cone": 12,
+      "max_saturation_j": 26,
+      "low_Q_le_5_capacity": {
+        "numerator": 18819527923,
+        "denominator": 6400,
+        "approximate": 2940551.23796875
+      },
+      "full_cone_capacity": {
+        "numerator": 130855945679,
+        "denominator": 6400,
+        "approximate": 20446241.51234375
+      },
+      "high_Q_ge_6_capacity": {
+        "numerator": 28009104439,
+        "denominator": 1600,
+        "approximate": 17505690.274375
+      },
+      "all_Q_below_compulsory": false,
+      "low_Q_below_compulsory": true,
+      "capacities_by_Q": {
+        "0": {
+          "numerator": 6783833,
+          "denominator": 6400,
+          "approximate": 1059.97390625
+        },
+        "1": {
+          "numerator": 2170973,
+          "denominator": 160,
+          "approximate": 13568.58125
+        },
+        "2": {
+          "numerator": 518434733,
+          "denominator": 6400,
+          "approximate": 81005.42703125
+        },
+        "3": {
+          "numerator": 509364867,
+          "denominator": 1600,
+          "approximate": 318353.041875
+        },
+        "4": {
+          "numerator": 1097182349,
+          "denominator": 1280,
+          "approximate": 857173.71015625
+        },
+        "5": {
+          "numerator": 1335512403,
+          "denominator": 800,
+          "approximate": 1669390.50375
+        },
+        "6": {
+          "numerator": 2061568199,
+          "denominator": 800,
+          "approximate": 2576960.24875
+        },
+        "7": {
+          "numerator": 2134388627,
+          "denominator": 640,
+          "approximate": 3334982.2296875
+        },
+        "8": {
+          "numerator": 22985625633,
+          "denominator": 6400,
+          "approximate": 3591504.00515625
+        },
+        "9": {
+          "numerator": 10550430361,
+          "denominator": 3200,
+          "approximate": 3297009.4878125
+        },
+        "10": {
+          "numerator": 17488368449,
+          "denominator": 6400,
+          "approximate": 2732557.57015625
+        },
+        "11": {
+          "numerator": 4760362213,
+          "denominator": 3200,
+          "approximate": 1487613.1915625
+        },
+        "12": {
+          "numerator": 388050833,
+          "denominator": 800,
+          "approximate": 485063.54125
+        }
+      }
+    },
+    {
+      "ell": 55,
+      "C_ell": 60,
+      "Q_max_cone": 12,
+      "max_saturation_j": 26,
+      "low_Q_le_5_capacity": {
+        "numerator": 7905286733,
+        "denominator": 3200,
+        "approximate": 2470402.1040625
+      },
+      "full_cone_capacity": {
+        "numerator": 98110196031,
+        "denominator": 6400,
+        "approximate": 15329718.12984375
+      },
+      "high_Q_ge_6_capacity": {
+        "numerator": 16459924513,
+        "denominator": 1280,
+        "approximate": 12859316.02578125
+      },
+      "all_Q_below_compulsory": false,
+      "low_Q_below_compulsory": true,
+      "capacities_by_Q": {
+        "0": {
+          "numerator": 6327777,
+          "denominator": 6400,
+          "approximate": 988.71515625
+        },
+        "1": {
+          "numerator": 9796313,
+          "denominator": 800,
+          "approximate": 12245.39125
+        },
+        "2": {
+          "numerator": 239705021,
+          "denominator": 3200,
+          "approximate": 74907.8190625
+        },
+        "3": {
+          "numerator": 448591221,
+          "denominator": 1600,
+          "approximate": 280369.513125
+        },
+        "4": {
+          "numerator": 2271556883,
+          "denominator": 3200,
+          "approximate": 709861.5259375
+        },
+        "5": {
+          "numerator": 8908986493,
+          "denominator": 6400,
+          "approximate": 1392029.13953125
+        },
+        "6": {
+          "numerator": 819604283,
+          "denominator": 400,
+          "approximate": 2049010.7075
+        },
+        "7": {
+          "numerator": 8157841341,
+          "denominator": 3200,
+          "approximate": 2549325.4190625
+        },
+        "8": {
+          "numerator": 4350909697,
+          "denominator": 1600,
+          "approximate": 2719318.560625
+        },
+        "9": {
+          "numerator": 8301528269,
+          "denominator": 3200,
+          "approximate": 2594227.5840625
+        },
+        "10": {
+          "numerator": 5661309209,
+          "denominator": 3200,
+          "approximate": 1769159.1278125
+        },
+        "11": {
+          "numerator": 5593042019,
+          "denominator": 6400,
+          "approximate": 873912.81546875
+        },
+        "12": {
+          "numerator": 243489449,
+          "denominator": 800,
+          "approximate": 304361.81125
+        }
+      }
+    },
+    {
+      "ell": 56,
+      "C_ell": 61,
+      "Q_max_cone": 11,
+      "max_saturation_j": 26,
+      "low_Q_le_5_capacity": {
+        "numerator": 13231272923,
+        "denominator": 6400,
+        "approximate": 2067386.39421875
+      },
+      "full_cone_capacity": {
+        "numerator": 2981508463,
+        "denominator": 256,
+        "approximate": 11646517.43359375
+      },
+      "high_Q_ge_6_capacity": {
+        "numerator": 15326609663,
+        "denominator": 1600,
+        "approximate": 9579131.039375
+      },
+      "all_Q_below_compulsory": false,
+      "low_Q_below_compulsory": true,
+      "capacities_by_Q": {
+        "0": {
+          "numerator": 1457601,
+          "denominator": 1600,
+          "approximate": 911.000625
+        },
+        "1": {
+          "numerator": 73846031,
+          "denominator": 6400,
+          "approximate": 11538.44234375
+        },
+        "2": {
+          "numerator": 215224437,
+          "denominator": 3200,
+          "approximate": 67257.6365625
+        },
+        "3": {
+          "numerator": 1522932591,
+          "denominator": 6400,
+          "approximate": 237958.21734375
+        },
+        "4": {
+          "numerator": 1962046529,
+          "denominator": 3200,
+          "approximate": 613139.5403125
+        },
+        "5": {
+          "numerator": 1454824393,
+          "denominator": 1280,
+          "approximate": 1136581.55703125
+        },
+        "6": {
+          "numerator": 2087009011,
+          "denominator": 1280,
+          "approximate": 1630475.78984375
+        },
+        "7": {
+          "numerator": 2575619669,
+          "denominator": 1280,
+          "approximate": 2012202.86640625
+        },
+        "8": {
+          "numerator": 3527762089,
+          "denominator": 1600,
+          "approximate": 2204851.305625
+        },
+        "9": {
+          "numerator": 11778525363,
+          "denominator": 6400,
+          "approximate": 1840394.58796875
+        },
+        "10": {
+          "numerator": 3880690857,
+          "denominator": 3200,
+          "approximate": 1212715.8928125
+        },
+        "11": {
+          "numerator": 4342339819,
+          "denominator": 6400,
+          "approximate": 678490.59671875
+        }
+      }
+    },
+    {
+      "ell": 57,
+      "C_ell": 61,
+      "Q_max_cone": 11,
+      "max_saturation_j": 25,
+      "low_Q_le_5_capacity": {
+        "numerator": 10616851361,
+        "denominator": 6400,
+        "approximate": 1658883.02515625
+      },
+      "full_cone_capacity": {
+        "numerator": 26754285183,
+        "denominator": 3200,
+        "approximate": 8360714.1196875
+      },
+      "high_Q_ge_6_capacity": {
+        "numerator": 8578343801,
+        "denominator": 1280,
+        "approximate": 6701831.09453125
+      },
+      "all_Q_below_compulsory": true,
+      "low_Q_below_compulsory": true,
+      "capacities_by_Q": {
+        "0": {
+          "numerator": 5579887,
+          "denominator": 6400,
+          "approximate": 871.85734375
+        },
+        "1": {
+          "numerator": 67540743,
+          "denominator": 6400,
+          "approximate": 10553.24109375
+        },
+        "2": {
+          "numerator": 46781827,
+          "denominator": 800,
+          "approximate": 58477.28375
+        },
+        "3": {
+          "numerator": 169560261,
+          "denominator": 800,
+          "approximate": 211950.32625
+        },
+        "4": {
+          "numerator": 1642911929,
+          "denominator": 3200,
+          "approximate": 513409.9778125
+        },
+        "5": {
+          "numerator": 5527170169,
+          "denominator": 6400,
+          "approximate": 863620.33890625
+        },
+        "6": {
+          "numerator": 3967435637,
+          "denominator": 3200,
+          "approximate": 1239823.6365625
+        },
+        "7": {
+          "numerator": 399845529,
+          "denominator": 256,
+          "approximate": 1561896.59765625
+        },
+        "8": {
+          "numerator": 2485337317,
+          "denominator": 1600,
+          "approximate": 1553335.823125
+        },
+        "9": {
+          "numerator": 4006354159,
+          "denominator": 3200,
+          "approximate": 1251985.6746875
+        },
+        "10": {
+          "numerator": 2803877789,
+          "denominator": 3200,
+          "approximate": 876211.8090625
+        },
+        "11": {
+          "numerator": 699448171,
+          "denominator": 3200,
+          "approximate": 218577.5534375
+        }
+      }
+    },
+    {
+      "ell": 58,
+      "C_ell": 62,
+      "Q_max_cone": 10,
+      "max_saturation_j": 25,
+      "low_Q_le_5_capacity": {
+        "numerator": 8500597759,
+        "denominator": 6400,
+        "approximate": 1328218.39984375
+      },
+      "full_cone_capacity": {
+        "numerator": 38578452233,
+        "denominator": 6400,
+        "approximate": 6027883.16140625
+      },
+      "high_Q_ge_6_capacity": {
+        "numerator": 15038927237,
+        "denominator": 3200,
+        "approximate": 4699664.7615625
+      },
+      "all_Q_below_compulsory": true,
+      "low_Q_below_compulsory": true,
+      "capacities_by_Q": {
+        "0": {
+          "numerator": 207631,
+          "denominator": 256,
+          "approximate": 811.05859375
+        },
+        "1": {
+          "numerator": 15034681,
+          "denominator": 1600,
+          "approximate": 9396.675625
+        },
+        "2": {
+          "numerator": 342047753,
+          "denominator": 6400,
+          "approximate": 53444.96140625
+        },
+        "3": {
+          "numerator": 18193601,
+          "denominator": 100,
+          "approximate": 181936.01
+        },
+        "4": {
+          "numerator": 323094233,
+          "denominator": 800,
+          "approximate": 403867.79125
+        },
+        "5": {
+          "numerator": 4344076179,
+          "denominator": 6400,
+          "approximate": 678761.90296875
+        },
+        "6": {
+          "numerator": 3157741681,
+          "denominator": 3200,
+          "approximate": 986794.2753125
+        },
+        "7": {
+          "numerator": 744762983,
+          "denominator": 640,
+          "approximate": 1163692.1609375
+        },
+        "8": {
+          "numerator": 7254130813,
+          "denominator": 6400,
+          "approximate": 1133457.93953125
+        },
+        "9": {
+          "numerator": 616768147,
+          "denominator": 640,
+          "approximate": 963700.2296875
+        },
+        "10": {
+          "numerator": 2892928999,
+          "denominator": 6400,
+          "approximate": 452020.15609375
+        }
+      }
+    },
+    {
+      "ell": 59,
+      "C_ell": 63,
+      "Q_max_cone": 10,
+      "max_saturation_j": 25,
+      "low_Q_le_5_capacity": {
+        "numerator": 880093417,
+        "denominator": 800,
+        "approximate": 1100116.77125
+      },
+      "full_cone_capacity": {
+        "numerator": 14699988719,
+        "denominator": 3200,
+        "approximate": 4593746.4746875
+      },
+      "high_Q_ge_6_capacity": {
+        "numerator": 11179615051,
+        "denominator": 3200,
+        "approximate": 3493629.7034375
+      },
+      "all_Q_below_compulsory": true,
+      "low_Q_below_compulsory": true,
+      "capacities_by_Q": {
+        "0": {
+          "numerator": 2363437,
+          "denominator": 3200,
+          "approximate": 738.5740625
+        },
+        "1": {
+          "numerator": 438797,
+          "denominator": 50,
+          "approximate": 8775.94
+        },
+        "2": {
+          "numerator": 300425321,
+          "denominator": 6400,
+          "approximate": 46941.45640625
+        },
+        "3": {
+          "numerator": 37876183,
+          "denominator": 256,
+          "approximate": 147953.83984375
+        },
+        "4": {
+          "numerator": 2134405363,
+          "denominator": 6400,
+          "approximate": 333500.83796875
+        },
+        "5": {
+          "numerator": 3598119187,
+          "denominator": 6400,
+          "approximate": 562206.12296875
+        },
+        "6": {
+          "numerator": 5005299849,
+          "denominator": 6400,
+          "approximate": 782078.10140625
+        },
+        "7": {
+          "numerator": 9096539,
+          "denominator": 10,
+          "approximate": 909653.9
+        },
+        "8": {
+          "numerator": 5911112837,
+          "denominator": 6400,
+          "approximate": 923611.38078125
+        },
+        "9": {
+          "numerator": 2007175153,
+          "denominator": 3200,
+          "approximate": 627242.2353125
+        },
+        "10": {
+          "numerator": 32133643,
+          "denominator": 128,
+          "approximate": 251044.0859375
+        }
+      }
+    },
+    {
+      "ell": 60,
+      "C_ell": 63,
+      "Q_max_cone": 10,
+      "max_saturation_j": 24,
+      "low_Q_le_5_capacity": {
+        "numerator": 688832317,
+        "denominator": 800,
+        "approximate": 861040.39625
+      },
+      "full_cone_capacity": {
+        "numerator": 21055847681,
+        "denominator": 6400,
+        "approximate": 3289976.20015625
+      },
+      "high_Q_ge_6_capacity": {
+        "numerator": 3109037829,
+        "denominator": 1280,
+        "approximate": 2428935.80390625
+      },
+      "all_Q_below_compulsory": true,
+      "low_Q_below_compulsory": true,
+      "capacities_by_Q": {
+        "0": {
+          "numerator": 4493093,
+          "denominator": 6400,
+          "approximate": 702.04578125
+        },
+        "1": {
+          "numerator": 393819,
+          "denominator": 50,
+          "approximate": 7876.38
+        },
+        "2": {
+          "numerator": 251959957,
+          "denominator": 6400,
+          "approximate": 39368.74328125
+        },
+        "3": {
+          "numerator": 50960597,
+          "denominator": 400,
+          "approximate": 127401.4925
+        },
+        "4": {
+          "numerator": 330396359,
+          "denominator": 1280,
+          "approximate": 258122.15546875
+        },
+        "5": {
+          "numerator": 2736445307,
+          "denominator": 6400,
+          "approximate": 427569.57921875
+        },
+        "6": {
+          "numerator": 1889158111,
+          "denominator": 3200,
+          "approximate": 590361.9096875
+        },
+        "7": {
+          "numerator": 563334283,
+          "denominator": 800,
+          "approximate": 704167.85375
+        },
+        "8": {
+          "numerator": 1947396253,
+          "denominator": 3200,
+          "approximate": 608561.3290625
+        },
+        "9": {
+          "numerator": 477631319,
+          "denominator": 1280,
+          "approximate": 373149.46796875
+        },
+        "10": {
+          "numerator": 488624779,
+          "denominator": 3200,
+          "approximate": 152695.2434375
+        }
+      }
+    },
+    {
+      "ell": 61,
+      "C_ell": 64,
+      "Q_max_cone": 9,
+      "max_saturation_j": 24,
+      "low_Q_le_5_capacity": {
+        "numerator": 1106411207,
+        "denominator": 1600,
+        "approximate": 691507.004375
+      },
+      "full_cone_capacity": {
+        "numerator": 766143223,
+        "denominator": 320,
+        "approximate": 2394197.571875
+      },
+      "high_Q_ge_6_capacity": {
+        "numerator": 681076227,
+        "denominator": 400,
+        "approximate": 1702690.5675
+      },
+      "all_Q_below_compulsory": true,
+      "low_Q_below_compulsory": true,
+      "capacities_by_Q": {
+        "0": {
+          "numerator": 4112349,
+          "denominator": 6400,
+          "approximate": 642.55453125
+        },
+        "1": {
+          "numerator": 21777197,
+          "denominator": 3200,
+          "approximate": 6805.3740625
+        },
+        "2": {
+          "numerator": 8978341,
+          "denominator": 256,
+          "approximate": 35071.64453125
+        },
+        "3": {
+          "numerator": 8244049,
+          "denominator": 80,
+          "approximate": 103050.6125
+        },
+        "4": {
+          "numerator": 1320732423,
+          "denominator": 6400,
+          "approximate": 206364.44109375
+        },
+        "5": {
+          "numerator": 2173263217,
+          "denominator": 6400,
+          "approximate": 339572.37765625
+        },
+        "6": {
+          "numerator": 1524802839,
+          "denominator": 3200,
+          "approximate": 476500.8871875
+        },
+        "7": {
+          "numerator": 3280135187,
+          "denominator": 6400,
+          "approximate": 512521.12296875
+        },
+        "8": {
+          "numerator": 681819933,
+          "denominator": 1600,
+          "approximate": 426137.458125
+        },
+        "9": {
+          "numerator": 368039807,
+          "denominator": 1280,
+          "approximate": 287531.09921875
+        }
+      }
+    },
+    {
+      "ell": 62,
+      "C_ell": 64,
+      "Q_max_cone": 9,
+      "max_saturation_j": 24,
+      "low_Q_le_5_capacity": {
+        "numerator": 333130603,
+        "denominator": 640,
+        "approximate": 520516.5671875
+      },
+      "full_cone_capacity": {
+        "numerator": 5104433453,
+        "denominator": 3200,
+        "approximate": 1595135.4540625
+      },
+      "high_Q_ge_6_capacity": {
+        "numerator": 1719390219,
+        "denominator": 1600,
+        "approximate": 1074618.886875
+      },
+      "all_Q_below_compulsory": true,
+      "low_Q_below_compulsory": true,
+      "capacities_by_Q": {
+        "0": {
+          "numerator": 456579,
+          "denominator": 800,
+          "approximate": 570.72375
+        },
+        "1": {
+          "numerator": 7981503,
+          "denominator": 1280,
+          "approximate": 6235.54921875
+        },
+        "2": {
+          "numerator": 188212533,
+          "denominator": 6400,
+          "approximate": 29408.20828125
+        },
+        "3": {
+          "numerator": 242054337,
+          "denominator": 3200,
+          "approximate": 75641.9803125
+        },
+        "4": {
+          "numerator": 195566959,
+          "denominator": 1280,
+          "approximate": 152786.68671875
+        },
+        "5": {
+          "numerator": 1637589881,
+          "denominator": 6400,
+          "approximate": 255873.41890625
+        },
+        "6": {
+          "numerator": 10733529,
+          "denominator": 32,
+          "approximate": 335422.78125
+        },
+        "7": {
+          "numerator": 1111924673,
+          "denominator": 3200,
+          "approximate": 347476.4603125
+        },
+        "8": {
+          "numerator": 479066431,
+          "denominator": 1600,
+          "approximate": 299416.519375
+        },
+        "9": {
+          "numerator": 295370003,
+          "denominator": 3200,
+          "approximate": 92303.1259375
+        }
+      }
+    },
+    {
+      "ell": 63,
+      "C_ell": 65,
+      "Q_max_cone": 8,
+      "max_saturation_j": 23,
+      "low_Q_le_5_capacity": {
+        "numerator": 1279305593,
+        "denominator": 3200,
+        "approximate": 399782.9978125
+      },
+      "full_cone_capacity": {
+        "numerator": 1709999231,
+        "denominator": 1600,
+        "approximate": 1068749.519375
+      },
+      "high_Q_ge_6_capacity": {
+        "numerator": 2140692869,
+        "denominator": 3200,
+        "approximate": 668966.5215625
+      },
+      "all_Q_below_compulsory": true,
+      "low_Q_below_compulsory": true,
+      "capacities_by_Q": {
+        "0": {
+          "numerator": 684607,
+          "denominator": 1280,
+          "approximate": 534.84921875
+        },
+        "1": {
+          "numerator": 1381243,
+          "denominator": 256,
+          "approximate": 5395.48046875
+        },
+        "2": {
+          "numerator": 14614189,
+          "denominator": 640,
+          "approximate": 22834.6703125
+        },
+        "3": {
+          "numerator": 376657801,
+          "denominator": 6400,
+          "approximate": 58852.78140625
+        },
+        "4": {
+          "numerator": 767551139,
+          "denominator": 6400,
+          "approximate": 119929.86546875
+        },
+        "5": {
+          "numerator": 615153123,
+          "denominator": 3200,
+          "approximate": 192235.3509375
+        },
+        "6": {
+          "numerator": 1577146771,
+          "denominator": 6400,
+          "approximate": 246429.18296875
+        },
+        "7": {
+          "numerator": 845922689,
+          "denominator": 3200,
+          "approximate": 264350.8403125
+        },
+        "8": {
+          "numerator": 1012393589,
+          "denominator": 6400,
+          "approximate": 158186.49828125
+        }
+      }
+    }
+  ],
+  "ell_below_compulsory": [
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63
+  ]
+}
