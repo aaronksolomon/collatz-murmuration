@@ -13,4 +13,15 @@
 
 ## Results
 
-Pending independent execution.
+## Completed independent exact run (2026-10-09)
+
+- Reproducer: [independent_h2a_audit.py](independent_h2a_audit.py), standard-library-only exact Fraction intercept enumeration and **three independent start-height dynamic programs** per input word. Local Python 3.13.5, no installation/network/paid services.
+- All 60-letter rational-slope switches in the closed interval: `73/125, 31/53, 24/41, 293/500`; seven endpoint and between-cut samples.
+- Factors per seven samples in that order: `61,61,53,61,41,61,61`. Union: **89** distinct factors.
+- Exact SHA-256 (sorted factors joined with newline): `b3927069bb7856f56017d4ce14dadfe4ffef0f875d6439dd365887513dab539d`. Matches RAVEN/03 original.
+- Independent minimum row sum: **234181462823043**, above `3^30=205891132094649`. Minimum entry: **25644026406001**. Both exact values match RAVEN/04-H2A; no mismatches.
+- Row-sum minimizing word: `110101101011010101101011010101101011010110101011010110101011`. Its third row is `[26895118160850,90236940081131,117049404581062]`; row sum 234181462823043.
+- Entry-minimizing word: `110101101010110101101010110101101010110101101010110101101011`; entry (row 2, col 0, zero-based) is 25644026406001.
+- Scope: accepts the **finite coverage/certificate** for RAVEN-H2A given the exact Farey switching argument. Does not alone independently validate H2B's probabilistic lemma, H2C's same-root bound/guards or any genuine-cycle implication. No counterexample occurred, so no falsifier is supplied.
+- Outcome branch: finite positive. Continue analytic audit of conditional bridge law (including overlaps) and H2C at its exact genuine/model scope; no large numerical expansion required.
+
