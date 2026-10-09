@@ -1,0 +1,74 @@
+{
+  "identity": "PINE03/11",
+  "date_local": "2026-10-09",
+  "source": "python3 /mnt/data/pine03_fr03_11_probe.py",
+  "prerecord": "run.md",
+  "reproduction": "probe11.py",
+  "row": {
+    "n": 217976794617,
+    "u": 137528045312,
+    "z": 80448749305
+  },
+  "ell": 42,
+  "Q": 5,
+  "excess_support": 3,
+  "r_min": 27,
+  "r_max": 47,
+  "candidates_total": 68880,
+  "endpoint_modulus": "834385168331080533771857328695283",
+  "endpoint_floor": "2361183241434822606848",
+  "endpoint_upper_strict_integer": "44057904363864846170855571456",
+  "source_upper_loose": "38685626227703317962686464",
+  "counts": {
+    "total": 68880,
+    "endpoint_in_physical_range": 10,
+    "endpoint_correct_reset_parity": 1,
+    "positive_word_exact": 1,
+    "postzero_source_divisibility": 1,
+    "fully_admissible_source_zero_run": 0
+  },
+  "smallest_tag": {
+    "value": "6475627297487235814197951610",
+    "positive_excess": [
+      [
+        7,
+        3
+      ],
+      [
+        26,
+        1
+      ],
+      [
+        35,
+        1
+      ]
+    ]
+  },
+  "one_exact_positive_word_survivor": {
+    "positive_excess": [
+      [
+        22,
+        1
+      ],
+      [
+        25,
+        1
+      ],
+      [
+        33,
+        3
+      ]
+    ],
+    "endpoint": "8205772714943233854795867739",
+    "r_possible": 27,
+    "source_required_r27": "817019467877105968088583503871",
+    "failed_gate": "source violates universal actual-root interval ceiling < 2^85 + 2^45"
+  },
+  "digest_sha256": "48db5ba96389f363d811f98121cce81c60ca3352e5536476370c4486f09c2748",
+  "first_failures": {
+    "endpoint_outside_physical_window": 68870,
+    "endpoint_wrong_reset_parity": 9,
+    "exact_positive_word_but_source_too_large": 1
+  },
+  "limitations": "This exhaustive family has no complete physically bounded integer reset block. Remaining support >=4, all other ell/Q and genuine root/phase/head/ARR selected ancestry, common paths and cyclic closure remain untested. The local exploratory script had an unused support_3 counter left at 0; 68880 is certified by the fixed 3-position generator and total assertion."
+}
