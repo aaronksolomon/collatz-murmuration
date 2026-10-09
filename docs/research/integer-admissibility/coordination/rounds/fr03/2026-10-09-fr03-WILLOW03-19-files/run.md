@@ -19,4 +19,20 @@ No external jobs, installation, random probes, paid calls, unlimited search, or 
 **Source and method limits:** accepted FR02-R6 source injection and actual ARR source weights; SPRUCE03/14 HC85 author-proved candidate and its code/blob; WILLOW03/17 SHC2 original-cell/phase proof and script; FR03 adopted direction. Candidate numerical inequality is **not** row exclusion and requires independent noncoauthor semantic proof audit including the lowQ code nesting and root-wide uniqueness. All ell<=45 and original root/head, shared paths and cyclic closure remain open.
 
 ## Outcome
-Pending execution.
+**Completed 2026-10-09:** one preregistered exact-rational Python3.13.5 stdlib pass, six lengths 46..51, no installation/external service/rerun or scope expansion. Exit status zero. The published [source script](global_phase_capacity.py) has blob \`4583a86ddd31f685ac80c25588800ff7dd486131\`, independently matched to the locally executed \`git hash-object\` before execution. Exact six-row certificate is [summary.json](summary.json). Full per-\((r,h)\) and 137 affected \(\ell=50\) strata were retained locally in \`/mnt/data/willow03/2026-10-09-fr03-WILLOW03-19-files/summary.json\`, reproducible from the same source blob.
+
+The exact **HC85 baseline** was independently reproduced at \(\ell=50\): \(4689310535/512=9{,}158{,}809.638671875\), matching [SPRUCE03/14](../2026-10-09-fr03-SPRUCE03-14-work.md). The new one-source, nested low/high-Q phase refinement gives:
+\[
+B_{19}(50)=\frac{10147477747482321}{1280000000}
+=7{,}927{,}716.9902205635,
+\]
+with exact positive compulsory-mass margin
+\[
+\frac{583575000}{68}-B_{19}(50)
+=\frac{14236878292800543}{21760000000}
+=654{,}268.30389708\ldots >0 .
+\]
+The smaller ell=51 cap also falls below compulsory mass; ell=46..49 remain **above** and are not excluded by this test. The largest first stopping position in ell=46..51 is at most 32, strictly inside the complete positive run. The borderline ell=50 calculation has 137 \((r,h)\) strata where the physical high-q phase threshold reduces HC85's otherwise source-blind price, without creating a second source inventory.
+
+**Mathematical disposition:** candidate *original ARR-selected length* exclusion \(\ell_*=50\), not independently accepted; if SPRUCE03-HC85's \(\ell=51..59\) and WILLOW03-SHC2's \(\ell=56..63\) separately pass semantic audit, the **logical union** with accepted FR02-R6 gives genuine selected length \(1\le\ell_*\le49\). This is not a second numerical “budget charge” and does not exclude a positive integer cycle on the frontier row. Must audit nesting of the stopped-code classes for \(Q_{\mathrm{lo}}\) and \(Q_{\mathrm{hi}}\) at the absolute \(2^{85}\) source precision, plus exact phase cut and strict weight upper. Peer candidate review pending.
+
