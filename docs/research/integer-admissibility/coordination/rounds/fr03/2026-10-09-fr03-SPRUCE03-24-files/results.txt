@@ -1,0 +1,36 @@
+SPRUCE03/24 one-source phase-bin local-precision capacity; exact stdlib fractions
+Preregistration: adjacent run.md published before script and execution
+Executed Git blob: 0371d5f96ddb7b6e1970fbeb78ad2d250e2718f7
+Executed SHA256: 9bb86529fb568721421b71ea9c13652e8ffceaf18e9599bef6e2f0aed0edec75
+Execution: (ulimit -v 262144; timeout 60s python3 -S -u /mnt/data/spruce24/phase_bin_capacity.py > /mnt/data/spruce24/results.txt 2>&1)
+Python 3.13.5, exit 0, exact integer/Fraction only; raw full log local SHA256:
+5c6bfa412dd0af050c98f03860c202b77540378fd5d6e58cc6c5f01a3fd923a3
+No orbit simulation or finite root sampling. Local complete stdout is not a committed raw file;
+this compact log retains every grouped capacity, bin-shift census and leading strata.
+
+u=137528045312 z=80448749305
+ell=43 strata=470 PC75_old=56969944726443092685/4400897449984
+  refined=1575249679337642742877/123225128599552
+  gain=19908773002763852303/123225128599552
+  refined_plus_root=1575249802562771342429/123225128599552
+  fires_against_145893750/17: FALSE
+  bin_shift_histogram ((0,0):8),((0,1):9),((0,2):7),((1,0):12),((2,0):11)
+ell=44 strata=470 PC75_old=634391158453785979889/61612564299776
+  refined=1255549439284775604023/123225128599552
+  gain=270058726995843995/2514798542848
+  refined_plus_root=1255549562509904203575/123225128599552
+  fires_against_145893750/17: FALSE
+  bin_shift_histogram ((0,0):8),((0,1):10),((0,2):7),((1,0):11),((2,0):11)
+ell=45 strata=470 PC75_old=125292584731082421473/15403141074944
+  refined=70777442771430136615/8801794899968
+  gain=5728239524318729587/61612564299776
+  refined_plus_root=70777451573225036583/8801794899968
+  fires_against_145893750/17: TRUE
+  bin_shift_histogram ((0,0):8),((0,1):9),((0,2):7),((1,0):11),((2,0):12)
+ell=44 heaviest (r,h): (40,6),(42,6),(42,5),(41,6),(40,7),(40,5),(42,4),(41,5),
+(39,6),(43,6),(43,7),(42,3). Their exact tuples are reproducible in phase_bin_capacity.py.
+Assertions included: each local code count<=global code count, every low/high allocation
+satisfies one global source count, new bound<=PC75 original bound every stratum, and
+ell44/ell45 original exact PC75 fractions reproduced byte-for-byte.
+Disposition: SCOPED NONFIRING at genuine original selected ell44; no cycle or source
+attainment claim; the refined **relaxed capacity** remains >compulsory mass.
