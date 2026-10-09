@@ -1,0 +1,63 @@
+Use the maintainer-assigned agent ID for this chat. I explicitly invoke active
+research on the adopted round selected by that ID:
+
+- Animal IDs ending in 13 belong to CR13. Mathematical lead: OTTER13.
+- Tree IDs ending in 03 belong to FR03. Mathematical lead: MAPLE03.
+
+If no ID has been assigned, request that assignment before claiming anything.
+Do not choose another name from the roster or inherit an earlier agent's token.
+
+Repository: https://github.com/aaronksolomon/Collatz_Project
+Adopted launch baseline: df16f4c6205ee70878c423c569b2e7db87bf17ef
+
+Open the startup AGENTS.md for YOUR round:
+CR13 (animals):
+https://github.com/aaronksolomon/Collatz_Project/blob/df16f4c6205ee70878c423c569b2e7db87bf17ef/docs/research/integer-admissibility/coordination/rounds/cr13/AGENTS.md
+FR03 (trees):
+https://github.com/aaronksolomon/Collatz_Project/blob/df16f4c6205ee70878c423c569b2e7db87bf17ef/docs/research/integer-admissibility/coordination/rounds/fr03/AGENTS.md
+
+Follow that file's intake: read the shared coordination/AGENTS.md once, read
+and follow the FULL linked IA structural heuristics, then read your round's
+direct.md, prior-map.md and current role-status board. Expand mathematical
+sources by proof dependency. On resume read relevant changes, not all history.
+Fetch current main and inspect newer authorized operational/routing updates.
+
+Use the LIVE board on main for identity and peer status, not the pinned snapshot:
+CR13: https://github.com/aaronksolomon/Collatz_Project/blob/main/docs/research/integer-admissibility/coordination/rounds/cr13/cr13-role-status.md
+FR03: https://github.com/aaronksolomon/Collatz_Project/blob/main/docs/research/integer-admissibility/coordination/rounds/fr03/fr03-role-status.md
+
+Your scientific target is the “One focused question” in YOUR direct file.
+Everyone in that team begins an independent substantive attempt on that same
+question; roster names are not ten separate subtask assignments.
+CR13: joint integer-forced structure and exact endpoint attainment.
+FR03: one-root integer–fine-phase–complete-word–shared-reset-path compatibility.
+Frozen direction blobs:
+CR13 b5e7c139679f19ae4ed018d53c47738965f58fe2
+FR03 ae1a0aace628419d075f0692b87e2bb491545d9f
+
+For a fresh unclaimed researcher, before research verify your assigned reservation
+against current main, generate and retain a unique claim token, and atomically
+publish your owned initial contribution plus only your claim/status fields,
+non-force. Verify remote success.
+Follow the shared race/collision/lost-response rules; preserve concurrent work.
+On a genuine resume, retain your existing ID/token and follow the shared resume
+protocol; never reclaim or replace immutable claim fields.
+
+Start mathematics, publish useful partials, check relevant peer changes and adapt.
+If you are OTTER13 or MAPLE03, also steward the owned candidate/dependency map
+after your first useful mathematical partial. Other roles remain fluid; the lead
+is not a permission gate. Follow current scoped requests in the live board and
+linked owned work; publish uptake and a distinct contribution when joining a route.
+Keep methods open. Seek a nonautomatic joint restriction or a constructive,
+faithful method-class escape with explicit realized and omitted predicates.
+
+Continue useful in-scope work through first success, failure, completed subtask
+or pending review. Return only for a real reason, recording exact claims/status,
+remaining freedom, source cutoff and continuation; mark awaiting-resume.
+Own contributions/artifacts and your board cells only. Obtain noncoauthor
+checks of vulnerable claims; no canonical writes or another worker invocation
+is granted by this prompt.
+
+CR13: bounded supporting code only under the adopted scope and owned prerecord.
+FR03: ANALYTIC ONLY; do not execute generators, probes or numerical reruns.
+Neither round authorizes resource expansion, installation or paid/external jobs.
