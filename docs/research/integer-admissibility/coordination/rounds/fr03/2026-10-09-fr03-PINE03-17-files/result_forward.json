@@ -1,0 +1,99 @@
+{
+  "identity": "PINE03/17-stage2",
+  "prerecorded": "run.md second-stage amendment before execution",
+  "source": "forward_check.py",
+  "git_blob_sha": "7c3093efd88e522bc5e5a26630e00faf9d7dbf84",
+  "executed_command": "python3 /mnt/data/pine03_17_forward_check.py",
+  "original_row": [
+    217976794617,
+    137528045312,
+    80448749305
+  ],
+  "input_census": "ALL 287 Stage1 real-integer odd source cores, r=39..47, no omitted support or code label",
+  "gate_counts": {
+    "source_within_physical_outer_bound": 287,
+    "initial_actual_r_exponent_one_edges": 287,
+    "actual_42_positive_exponent_letters": 0,
+    "actual_full_first_reset_and_R5": 0,
+    "actual_T94_residual_and_later_r>=25": 0
+  },
+  "failures": {
+    "actual_next_zero_gap_prior_to_42_positive_letters": 287
+  },
+  "per_r": [
+    {
+      "r": 39,
+      "exact_candidate_cores": 33,
+      "failure": "first exponent-one edge before completing 42 positive-gap letters",
+      "full_first_reset_blocks": 0,
+      "full_two_block_paths": 0
+    },
+    {
+      "r": 40,
+      "exact_candidate_cores": 31,
+      "failure": "first exponent-one edge before completing 42 positive-gap letters",
+      "full_first_reset_blocks": 0,
+      "full_two_block_paths": 0
+    },
+    {
+      "r": 41,
+      "exact_candidate_cores": 32,
+      "failure": "first exponent-one edge before completing 42 positive-gap letters",
+      "full_first_reset_blocks": 0,
+      "full_two_block_paths": 0
+    },
+    {
+      "r": 42,
+      "exact_candidate_cores": 33,
+      "failure": "first exponent-one edge before completing 42 positive-gap letters",
+      "full_first_reset_blocks": 0,
+      "full_two_block_paths": 0
+    },
+    {
+      "r": 43,
+      "exact_candidate_cores": 32,
+      "failure": "first exponent-one edge before completing 42 positive-gap letters",
+      "full_first_reset_blocks": 0,
+      "full_two_block_paths": 0
+    },
+    {
+      "r": 44,
+      "exact_candidate_cores": 31,
+      "failure": "first exponent-one edge before completing 42 positive-gap letters",
+      "full_first_reset_blocks": 0,
+      "full_two_block_paths": 0
+    },
+    {
+      "r": 45,
+      "exact_candidate_cores": 32,
+      "failure": "first exponent-one edge before completing 42 positive-gap letters",
+      "full_first_reset_blocks": 0,
+      "full_two_block_paths": 0
+    },
+    {
+      "r": 46,
+      "exact_candidate_cores": 32,
+      "failure": "first exponent-one edge before completing 42 positive-gap letters",
+      "full_first_reset_blocks": 0,
+      "full_two_block_paths": 0
+    },
+    {
+      "r": 47,
+      "exact_candidate_cores": 31,
+      "failure": "first exponent-one edge before completing 42 positive-gap letters",
+      "full_first_reset_blocks": 0,
+      "full_two_block_paths": 0
+    }
+  ],
+  "furthest_first_positive_prefix": {
+    "r": 46,
+    "b": "46850034907",
+    "X_source": "6593556242170622819434495",
+    "actual_early_zero_gap_at_zero_based_positive_index": 10,
+    "preceding_exact_positive_letters": 10,
+    "prior_excess": 10
+  },
+  "local_survivors": [],
+  "scope": "Proves by reproducible finite integer enumeration that original selected ell42 Q_s12, T94 matched inversion, later Q_t>=4 necessary two-block class has NO actual complete first positive word; independent code/semantic audit pending.",
+  "remaining": "Other Q_s or ell, far T>110, original selected short lengths, genuine head/phase, all cyclic paths."
+}
