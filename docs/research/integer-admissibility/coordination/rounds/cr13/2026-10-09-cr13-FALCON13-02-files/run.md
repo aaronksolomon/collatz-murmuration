@@ -91,3 +91,50 @@ inspect(306,485)
 ~~~
 
 **Run outcome:** all checks passed. Four sampled subsets per row. No expensive search, other code, network calls or repository changes by the Python execution. Mathematical generality depends on the symbolic proof, not these finite tests.
+
+
+## Prerecord B — finite connector calibration, after board amendment
+
+**Scientific claim being probed:** On positive upper-approximation rows,
+canonical legal exact-weight binary words can jointly have complete
+past-factor separation at the imported TRA/IAQH depth and a common
+(two-ended) integer-root cylinder inside the licensed mechanical window;
+failure at these small rows does not refute the asymptotic local-lemma
+construction. This tests the same-word, same-root joint *relaxation*, not
+Collatz cycles.
+
+**Inputs:** Only (u,n)=(41,65) and (306,485); D>0,
+k=n-u, a=1, exact k ones in b=e-1. Randomized deterministic-seed
+fixed-weight word proposals, maximum-centered-prefix canonical rotation,
+full exact legal H; cyclic binary factors at
+s=ceil((7/4) ln u) and at the actual
+s_h=min{r:3^r D>=2^(Hmax+1) rho_mech}.
+Define two-sided local windows d=1 for u=41, d=3 for u=306,
+with guard d+1 backwards. Choose x in [M/4,M/2] satisfying
+the exact forward 2-adic and backward 3-adic CRT residue;
+validate actual odd local states, no full-cycle claim.
+
+**Command / algorithm:** Python 3 stdlib-only code, fixed seed 13132026,
+no installations, network, paid resources or repository program mutation.
+First sample 200 uniform fixed-weight binary words per row, inspect
+cyclic length-s and length-s_h collisions; then run up to
+5 deterministic annealing restarts of at most 25000 swap proposals
+per row, minimizing pair-collision count at length s. Record best
+word/exponent data (or closest falsifier), counts, Hmax, p_b,
+CRT window and x availability, exact endpoint remainder.
+The annealer is a heuristic: absence of a word proves nothing.
+
+**Limits:** 2 rows, <=125000 binary swaps per row, <=400 random samples,
+u<=306, length-s windows <=306, at most 20 million basic word-pair
+comparisons/small-state checks; terminate early on perfect witness or
+document stopped limit. All numerical claims labeled finite and scoped.
+Preserve a complete reproducible script/seed and exact witness if found.
+No fresh generic/source theorem is inferred from the run.
+
+**Possible falsifiers:** invalid legality from canonical rotation;
+binary alphabet or exact gcd violated; alleged unique factors fail
+at imported s_h; positive root CRT class misses the licensed
+window; local predecessor parity/integrality or cap fails;
+the chosen word's actual full endpoint accidentally integral (report,
+do not suppress); factor-perfect s not found before budget (report as
+limit not impossibility).
