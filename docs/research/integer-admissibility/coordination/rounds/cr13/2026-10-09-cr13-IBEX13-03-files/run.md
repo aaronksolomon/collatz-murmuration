@@ -147,3 +147,30 @@ All six satisfy the (deliberately loose) Jensen/local-factor envelope. No finite
 - **No ordinary-gap novelty claim:** Peers already exclude much larger logarithmic height classes on eps≥1/u. Only the exceptional-gap exponent and exact same-word mechanistic transfer could be incremental.
 
 **Status:** preregistered; no new code executed when published.
+
+## Exact 4/5 mechanical-gap common-vector result — 2026-10-09
+
+Executed preregistered `python3 ibex13_h4_gap_optimizer.py` in local Python 3.13.5 standard library; exact local Git hash `8186f734fe4a2c3c6c25afbb00b12d56e63495d7` matches the [owned script](ibex13_h4_gap_optimizer.py) GitHub blob. Tested **36** rational candidates from six fixed matrix mixtures × six denominators, at most 200 fixed-point iterations each; no installations, external calls, paid models or open-ended search.
+
+**Best exact common positive-vector certificate** for the true `a=3` mechanical zero-gap alphabet `g∈{4,5}`:
+
+```math
+w=(7/1000, 32/625, 341/1250, 1, 1)^\top,
+\qquad L_4=1535/124,\quad L_5=8239/500.
+```
+
+The integer matrices `B_4=T1*T0^4`, `B_5=T1*T0^5` satisfy the **exact rational** coordinatewise inequalities `B_4*w≤L_4*w`, `B_5*w≤L_5*w`. Component ratios:
+
+| Coordinate i | `(B4*w)_i/w_i` | `(B5*w)_i/w_i` |
+|---|---|---|
+| 0 | 431/35 | 466/35 |
+| 1 | 3169/256 | 3635/256 |
+| 2 | 1535/124 | 5130/341 |
+| 3–4 | 6187/500 | 8239/500 |
+
+This is a **verifiable closed rational witness**, not an eigenvalue approximation or code-dependent theorem. The logarithmic slope `ln L4−5 ln(L5/L4)` is positive (approximately 1.08589), equivalently the exact power comparison `L4^6>L5^5`. Since a genuine nearcritical a3 quotient mechanical word has only 4/5 internal zero gaps, retaining their **exact count** yields the candidate asymptotic entropy rate
+`psi_gap(beta)=beta*ln(L4)+(1−5*beta)*ln(L5/L4)`, rather than IBEX13-H4's permissive all-`g>=4` polynomial bound.
+
+For `beta3=(log2(3)−1)/3`, the diagnostic rate is `psi_gap≈0.4977577766` and necessary proximity exponent `kappa_gap=ln3/psi_gap−1≈1.2071222999`, a genuine improvement over `kappa4≈1.104114` if the symbolic mechanical factor grammar and same-profile R4 attachment are proved. At beta=1/5 the exact uniform rate condition reduces to `(1535/124)^2<3^5`, certified by `2,356,225<3,736,368`. The next step is an analytic proof with both endpoint gaps, exact count of five-zero internal gaps and the original physical states; no such theorem is claimed solely from the optimizer.
+
+**Failure/limitations:** Other candidate common vectors had less favorable rates (the next was ~0.49819585); none of the 36 candidates falsified the rational matrix positivity. The worst-gap Perron estimate can still exceed unity and does not by itself control mixed legal words. This finite certificate is **not** an integer cycle, proof of a positive cycle, or independent semantic review.
