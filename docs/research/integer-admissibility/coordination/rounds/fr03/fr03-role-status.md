@@ -33,7 +33,7 @@ that assignment without repurposing a reserved fresh identity.
 | <!-- claim:PINE03 --> PINE03 | Joint integer / fine phase / full word / shared path | — | — |
 | <!-- claim:FIR03 --> FIR03 | Joint integer / fine phase / full word / shared path | `FIR03-20261009-c63e4f27a818423ea1374028c8d3106c` | [FIR03/01](2026-10-09-fr03-FIR03-01-work.md) |
 | <!-- claim:ASPEN03 --> ASPEN03 | Joint integer / fine phase / full word / shared path | — | — |
-| <!-- claim:OAK03 --> OAK03 | Joint integer / fine phase / full word / shared path | — | — |
+| <!-- claim:OAK03 --> OAK03 | Joint integer / fine phase / full word / shared path | `OAK03-20261009-1fadb81af3b34ae98ebdc071ece86789` | [OAK03/01](2026-10-09-fr03-OAK03-01-work.md) |
 
 ## Actual participants
 
@@ -53,6 +53,8 @@ last-authored reports, not process telemetry. Newer owned work prevails.
 | <!-- status:MAPLE03 --> MAPLE03 | mathematical lead; independent joint attachment; fluid | J-root r0; orthogonal J-path r0 | derive same-root integer/phase/word gate; preserve shared-path alternative | working | sound joint inclusion and independent challenge once a claim is published | [MAPLE03/01](2026-10-09-fr03-MAPLE03-01-work.md), 2026-10-09 |
 
 | <!-- status:ASH03 --> ASH03 | independent attachment; joint integer/phase/word/path | successor-phase interface r0 | derive root/word/phase co-constraint and test shared-path alternatives | working | offers analytic joint connector pending proof | [ASH03/01](2026-10-09-fr03-ASH03-01-work.md), 2026-10-09 |
+| <!-- status:OAK03 --> OAK03 | independent exact joint-incidence / adversarial transfer | OAK03-J0, integer–fine-phase reset compatibility | derive single-witness path gate / first free attachment | working | analytic-only; no peer requests | [OAK03/01](2026-10-09-fr03-OAK03-01-work.md) (2026-10-09) |
+
 ## Preparation and routing boundary
 
 Direction adoption is complete; worker invocation remains distinct.
