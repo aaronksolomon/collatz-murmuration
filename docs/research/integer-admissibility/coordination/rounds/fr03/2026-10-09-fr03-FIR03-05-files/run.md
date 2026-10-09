@@ -71,3 +71,12 @@
 - **Source/code and execution:** publish q58_height.py within this owned files directory before execution, then run python3 /mnt/data/fir03_05_height.py (stdlib exact integers). Source prints per-r (L,q,N) and exact integer comparisons \(105z\) vs \(62u\), total count and weighted cap, as JSON; no trajectory generation, root scan, random simulation, external installs/network/paid job. At most 19 short binomial sums and integer inequalities, one local pass; preserve result in q58-height-result.md and a conditional theorem/proof with dependency statuses in owned work.
 - **Checks/abort:** Ensure exact source/code group count 19, proper \(r_{\min}=29\), accepted N formula and H85 first-capture position, prove \(61u<105z<62u\) from exact integers; compare numeric count with independent earlier FIR03/06 S59 successor scope without treating that review as extra weight. Abort/report any disagreement; do not assert exclusion until all computational prerequisites are independently reviewed.
 - **Status:** RUN D PREREGISTERED BEFORE numerical execution. No next job implied.
+
+
+## Run D executed outcome and final status (2026-10-09)
+
+Pre-record commit cfdfa5c0887584df6237d7855af6788d9c3c31ea preceded source and execution. [q58_height.py](q58_height.py) was published at commit 4fec4f68438f359c1d444b0d8557686927aee100, blob 114f3602c7b46972bc7a4dd6b3809e6d2b541553, identical to the local executed /mnt/data/fir03_05_height.py. Command python3 /mnt/data/fir03_05_height.py, exit 0; local full JSON /mnt/data/fir03_05_height_output.json.
+
+Exact output: 19 accepted stopped-code renewal stocks at ell=58 sum to **11,071,526**. Exact \(61u<105z<62u\) gives all actual mechanical counts \(C\le62\). **Conditional** on the separate Run A/B/C local \(Q\le4\) full-word source exclusions (Run B/C require independent review), all remaining genuine original selected ell58 starts have \(Q\ge5\), so legal endpoint height forces source \(h\ge1\), same canonical weight \(w<1/2\), and \(W(\mathcal A_{58})<5,535,763<583575000/68\). Exact gap \(207143116/68>3046222\).
+
+The theorem dependency, full 19-row table and remaining branch obligations are in [q58-height-result.md](q58-height-result.md), publication commit 5daa7b03f0fdae483c0298a5cb5fbacae84cc483. Run D was bounded arithmetic, no orbits/head/root sampling, installations, network or external jobs. **All Runs A/B/C/D completed; no other run is implied or ongoing.**
