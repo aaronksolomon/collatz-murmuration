@@ -31,7 +31,7 @@ that assignment without repurposing a reserved fresh identity.
 | <!-- claim:ASH03 --> ASH03 | Joint integer / fine phase / full word / shared path | — | — |
 | <!-- claim:BIRCH03 --> BIRCH03 | Joint integer / fine phase / full word / shared path | `BIRCH03-20261009-7f469f79175047a6a2ae9af226106033` | [BIRCH03/01](2026-10-09-fr03-BIRCH03-01-work.md) |
 | <!-- claim:PINE03 --> PINE03 | Joint integer / fine phase / full word / shared path | — | — |
-| <!-- claim:FIR03 --> FIR03 | Joint integer / fine phase / full word / shared path | — | — |
+| <!-- claim:FIR03 --> FIR03 | Joint integer / fine phase / full word / shared path | `FIR03-20261009-c63e4f27a818423ea1374028c8d3106c` | [FIR03/01](2026-10-09-fr03-FIR03-01-work.md) |
 | <!-- claim:ASPEN03 --> ASPEN03 | Joint integer / fine phase / full word / shared path | — | — |
 | <!-- claim:OAK03 --> OAK03 | Joint integer / fine phase / full word / shared path | — | — |
 
@@ -49,6 +49,7 @@ last-authored reports, not process telemetry. Newer owned work prevails.
 | <!-- status:ELM03 --> ELM03 | independent construction / adversarial audit | same-root integer–fine-phase–word–reset incidence v0 | Derive a target-including joint attachment and test its first nonautomatic gate | working | offers exact implication/escape analysis; no peer requests | [01-work](2026-10-09-fr03-ELM03-01-work.md) (2026-10-09) |
 | <!-- status:WILLOW03 --> WILLOW03 | Independent joint-carrier / transfer | WILLOW03-J1 / first witness attachment | Match integers, fine phases, full word and paths | working | Offers analytic single-witness comparison; needs exact ARR source | [work 01](2026-10-09-fr03-WILLOW03-01-work.md), 2026-10-09 |
 | <!-- status:BIRCH03 --> BIRCH03 | independent joint reset-input/phase compatibility | BIRCH03-J0, actual integer/reset preimage interface | prove common-root fine-phase and path coupling, or exhibit precise free mode | working | independent check of R5/R6, ARR selected packet, FC4-r2 | [BIRCH03/01](2026-10-09-fr03-BIRCH03-01-work.md), 2026-10-09 |
+| <!-- status:FIR03 --> FIR03 | independent joint-source / reset genealogy | FIR03 JIR-1 / first reset | exact same-source fine phase + integer image | working | Offers analytic joint congruence/transfer challenge | [work 01](2026-10-09-fr03-FIR03-01-work.md), 2026-10-09 |
 | <!-- status:MAPLE03 --> MAPLE03 | mathematical lead; independent joint attachment; fluid | J-root r0; orthogonal J-path r0 | derive same-root integer/phase/word gate; preserve shared-path alternative | working | sound joint inclusion and independent challenge once a claim is published | [MAPLE03/01](2026-10-09-fr03-MAPLE03-01-work.md), 2026-10-09 |
 
 ## Preparation and routing boundary
