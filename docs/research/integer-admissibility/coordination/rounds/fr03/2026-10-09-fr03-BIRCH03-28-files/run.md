@@ -26,3 +26,9 @@ All terms are **exact rational upper weights on actual distinct full-word/source
 - Checkpoints: emit exact \(B_\ell\) Fraction and margin \(145893750/17-B_\ell\), flag firing/nonfiring; print unweighted code-source multiplicity bound separately to diagnose the actual-reset weight gain; prove worst Q/r terms without conflating them with an occupied selected packet. Assert \(\mu\ge1,\ f\in(0,1]\), q_0 nonnegative, and exact source/root domain. Preserve both signs, source SHA and output with one owned successor. A candidate threshold is subject to independent mathematical and arithmetic/code review, even though the analytic sum is exact.
 
 **Status before executing:** prerecord only; not a claim that any short length fires. No existing root/head or selected packet is constructed.
+
+## Completed bounded exact result
+
+One local Python3 standard-library rational evaluation completed within the prerecorded domain ell27..34, q0=34-ell. No random samples, Collatz orbit generation, network or installation. The remotely published source Git blob f63f99f3c04c2fd898dcd8df9641369f1ece6d63 matched the local executed source, and local full stdout SHA-256 was d644ad449c17d26e706b221ca5855bbd2bc88314c72e3727f98e0605c7de5d49. The complete compact exact result, comparisons, six ell29 Q-stratum upper bounds and first nonfiring ell28 are in [results.md](results.md).
+
+**Outcome:** the actual next-reset-weighted whole-word/source bound first fires at ell=29 in this domain; exact B29=3687058940854002325907030785432609/618970019642690137449562112<5,956,765, forcing genuine original-selected Q>=6 mass >2,625,220 on that same root into reviewed RUL2 physical source/word/phase/next-reset candidate relation. It fires for all ell30..34 with the declared thresholds, but does not fire at ell27/28. No claim of accepted mathematical review, cycle exclusion, root/head realization, or shared global path closure is made. Independent math/code review is requested.
