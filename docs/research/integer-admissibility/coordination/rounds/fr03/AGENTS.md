@@ -1,5 +1,10 @@
 # FR03 operating contract — draft preparation
 
+**Required intake:** Before substantive work, read and follow the
+[IA structural heuristics](../../../reference/ia-structural-heuristics.md)
+throughout the round. Revisit the relevant sections when changing approach.
+Heuristics and open hypotheses remain distinct from proved premises.
+
 Maintainer authorized setup on 2026-10-08. No workers are launched by these files.
 Read the [shared operating contract](../../AGENTS.md), [direction](fr03-direct.md),
 [single board](fr03-role-status.md) and [selected prior map](fr03-prior-map.md).

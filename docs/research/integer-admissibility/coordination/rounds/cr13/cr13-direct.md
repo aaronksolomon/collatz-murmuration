@@ -1,5 +1,10 @@
 # CR13 — joint structure and exact endpoint attainment
 
+**Required intake:** Before substantive work, read and follow the
+[IA structural heuristics](../../../reference/ia-structural-heuristics.md)
+throughout the round. Revisit the relevant sections when changing approach.
+Heuristics and open hypotheses remain distinct from proved premises.
+
 Draft preparation r1, 2026-10-08, America/Los_Angeles.
 Source baseline: `d6ae3f5ca64986bbd07fbb3394aa30e73502e5ff`.
 Maintainer authorized preparation; this draft launches no researchers.
@@ -145,7 +150,7 @@ audit that dependency; preparation does not close CR12 or promote it silently.
 CR13 keeps CR12's resource boundary: after explicit active invocation, bounded
 local supporting checks are allowed under the shared contract with an owned
 files/run.md prerecord. No central search or resource expansion is launched.
-Long/open-ended computations, installations, paid calls, tnh-gen and external
+Long/open-ended computations, installations, paid calls and external
 jobs require separate authorization. Preparation permits inspection, writing
 and mechanical document checks only.
 

@@ -2,7 +2,7 @@
 
 Source baseline: `d6ae3f5ca64986bbd07fbb3394aa30e73502e5ff`.
 This is a navigation/status map, not a new theorem or reviewed compact export.
-Read the [IA structural heuristics](../../../reference/ia-structural-heuristics.md),
+Required intake: read and follow the [IA structural heuristics](../../../reference/ia-structural-heuristics.md),
 especially sections 2–3 on duplicate obstruction budgets and faithful hard cases.
 They are method guidance, not mathematical premises. Consult theorem sections
 below only as needed for the focused [direction](cr13-direct.md).

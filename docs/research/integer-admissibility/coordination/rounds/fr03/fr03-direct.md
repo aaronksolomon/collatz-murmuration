@@ -1,5 +1,10 @@
 # FR03 — joint integer, phase, word and reset-path compatibility
 
+**Required intake:** Before substantive work, read and follow the
+[IA structural heuristics](../../../reference/ia-structural-heuristics.md)
+throughout the round. Revisit the relevant sections when changing approach.
+Heuristics and open hypotheses remain distinct from proved premises.
+
 Draft preparation r1, 2026-10-08, America/Los_Angeles.
 Source baseline: `d6ae3f5ca64986bbd07fbb3394aa30e73502e5ff`.
 Maintainer authorized preparation; this draft launches no researchers.
@@ -155,7 +160,7 @@ Preparing FR03 does not declare FR02 closed.
 FR03 remains **analytic only**, carrying FR02's resource boundary. Inspection of
 published evidence, analytic derivations and mechanical document checks are allowed.
 Research enumeration, probes, data generation and numerical reruns require a later
-explicit decision. No installation, paid call, tnh-gen or external job is launched.
+explicit decision. No installation, paid call or external job is launched.
 
 Status: draft until agreed launch/invocation freezes this direction. Independent
 semantic and operations review of the actual setup remains a prelaunch gate.

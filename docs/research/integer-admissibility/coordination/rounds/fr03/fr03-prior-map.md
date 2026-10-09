@@ -2,7 +2,7 @@
 
 Source baseline: `d6ae3f5ca64986bbd07fbb3394aa30e73502e5ff`.
 This is navigation and status selection, not a new theorem or compact export.
-Read the [IA structural heuristics](../../../reference/ia-structural-heuristics.md),
+Required intake: read and follow the [IA structural heuristics](../../../reference/ia-structural-heuristics.md),
 especially sections 2–3 on common witnesses and omitted hard-case predicates.
 They are method guidance. Consult the linked source sections by dependency;
 do not load the whole FR02 ledger as onboarding.
