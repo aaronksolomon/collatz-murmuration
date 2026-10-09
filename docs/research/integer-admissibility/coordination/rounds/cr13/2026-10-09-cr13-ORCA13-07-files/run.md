@@ -9,3 +9,31 @@
 - **Checkpoints:** print counters after each finished $u$, preserve any failure immediately, terminal counts/first material exact examples in this run.md; code preserved with its exact command. Stop on any invariant failure with nonzero exit.
 - **Favored:** no inequality violations and demonstrably nonempty absorbed nearcritical rows; next analytic proof audit of ENT1–ENT3 and a genuinely higher-height factor-rich same-root carrier. **Adverse:** smallest explicit false bound, fix/withdraw dependent theorem before using it. **Null:** no eligible row under cap, preserve reason and use analytic infinite generator without finite extrapolation.
 - **Source revision:** frozen CR13 blob b5e7c139679f19ae4ed018d53c47738965f58fe2; [ORCA13/07](../2026-10-09-cr13-ORCA13-07-work.md), candidate ENT1–ENT3. No independent theorem approval inferred.
+
+
+## Completed finite return (2026-10-09)
+
+- Python 3.13.5, standard-library deterministic checks; runnable checker [check.py](check.py). An initial scratch output contained repeated convergent pairs; a deduplicated rerun gives **two distinct** absorbed rows. No installations, long jobs or paid/external models.
+- Exact exhaustive small combinatorial domain: 26 $(u,k)$ pairs with $6\le u\le18$, $k\le\lfloor u/5\rfloor$; **235** canonically legal binary words and **3,488** indexed factor-window checks; **zero violations** of ENT1.1–ENT1.2.
+- Generated nontrivially absorbed critical rows all passed exact $D>0$, $D\bmod7=0$, coprimality $\gcd(u,k)=1$, and valid canonical primitive binary height-one swap checks.
+
+| Row $(u,n,k)$ | $u\varepsilon$ (approx) | $B=0$: $(s,\text{cap})$ | $B=1$ | $B=2$ |
+|---|---:|---|---|---|
+| $(96,153,19)$ | 80.985593 | $(6,22)$ fires | $(8,93)$ fires | $(10,386)$ does not fire |
+| $(1164,1845,227)$ | 120.647623 | $(10,56)$ fires | $(12,794)$ fires | $(14,3473)$ does not fire |
+
+The exact determinant at $(u,n)=(96,153)$ is
+$D=5055296100511736689991458993057426860171756671$, a positive
+multiple of $7$. **Fires** means the finite binary-language cap is
+strictly less than $u$; at $(96,153,19)$, at most 93 distinct length-8
+binary quotient factors cannot distinguish 96 integer cyclic states.
+Thus there is **no** primitive positive integer endpoint in the stated
+binary height-$\le1$ subdomain. It is *not* a whole-row or arbitrary-alphabet
+exclusion. Non-firing $B=2$ supplies no endpoint existence.
+
+Exact arithmetic was used for the determinants, numerators, modular residues,
+factor counts and bounds; 90-digit Decimal logs selected/checked
+continued-fraction parameters. This finite return corroborates the
+combinatorial theorem but is neither its proof nor an independent audit.
+A stronger arbitrary-nonnegative-alphabet analytic companion now appears
+in [ORCA13/08](../2026-10-09-cr13-ORCA13-08-work.md).
