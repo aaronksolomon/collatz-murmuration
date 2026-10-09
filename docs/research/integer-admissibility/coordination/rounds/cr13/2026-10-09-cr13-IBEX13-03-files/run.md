@@ -102,3 +102,15 @@ Executed [ibex13_h4_viability.py](ibex13_h4_viability.py) with local Python 3.13
 | 8 | 21.48326476095 | 1.08879 |
 
 This is a **local Perron diagnostic**, not a uniform bound for mixed zero gaps, cyclic legal profiles, or the distinguished endpoint. The rates crossing one at g=6 show why preserving the exact total number of zero symbols and using Jensen is necessary; a naïve worst-gap PF estimate would be underpowered. No evidence here favors actual positive integer cycles. A rigorous all-gap height-four positive-vector argument requires a **new explicit symbolic proof**, separate from this calculation, and comparison to BISON13-A2/A4 and ORCA13-PH2 before any originality claim.
+
+## Supplemental prerecord — height-four exact symbolic factor capacity
+
+**2026-10-09 PDT, before execution.** **Genuine target and proof test:** Same positive least-odd-period integer cycle, exact gap gcd odd `a>=3`, legal `H_max<=4`, exact `D`, TRA-S135–S136 integer past-factor injectivity. Audit a proposed **supporting** 5x5 grammar bound (independent of target congruence) whose only possible gain over existing BISON13-A4/ORCA13-PH2 is the **extraordinary gap exponent** for `epsilon=o(1/u)`, not more finite-height exclusion on ordinary-gap rows.
+
+- **Matrices:** `T0[i,j]=1(j<=i)`, `T1[i,j]=1(j<=min(i+1,4))`, integers for i,j=0..4. Candidate rational positive vector `w=(1/144,1/20,1/4,1,1)`; `T1*T0^g*w<=((g+4)^4/300)*w` for all integer g>=4. Prove symbolically via nonnegative coefficients of each polynomial difference in `h=g-4`.
+- **Exact counting:** mechanical slope beta<=1/5 gives internal gaps g>=4. Check finite random-*free* local grammar at `u in {30,41,60,66,90,102}`, `a=3`, `k=floor((log2(3)-1)u/3)+1` when D>0, `s=ceil(log3(2^(5a) M))<u`. Every distinct mechanical s-factor obtains exact 5x5 matrix path count. Compare to `90000(s+1)(s+5)^8 exp(s Psi4(beta))` via rational Jensen envelope where `Psi4(beta)=beta ln(((1/beta+3)^4)/300)`.
+- **Rate certificate:** `(1024/75)^2<3^5` equivalent integer `1024^2<75^2*243`; compare candidate sharp exceptional-gap exponent `ln3/Psi4((log2 3-1)/3)-1` to BISON13-A4's stars-and-bars exponent for a3. Do not infer prime-D supply.
+- **Execution/environment:** local stdlib Python 3.13, `python3 ibex13_h4_audit.py`, exact `fractions.Fraction` for matrices and integer coefficients; `math.log` only for diagnostic exponent, no dependencies, no installation/network/payed calls, bounded `g=4..200` and six rows, target under 20 seconds. Publish script and results, failures, limits. If false, do not publish downstream theorem, preserve the smallest falsifier.
+- **Review/novelty:** ORCA13-PH2 and BISON13-A2/A4 already rule out sufficiently low height on ordinary-gap rows. This H4 result can be original only in unusually small-gap quantitative residual or tighter **declared** observation scope; no claim that it extends prior C1 parameter coverage absent a proof.
+
+**Status:** prerecord only; script not executed at time of publication.
