@@ -18,3 +18,5 @@ Row witness counts: (4,7):72; (5,8):145; (13,21):8,884; (13,22):8,378; (17,27):8
 **Guard necessity:** for the same e and x=7, the first forward state 11 and one backward predecessor 9 are odd, but the extra backward guard predecessor \((4\cdot9-1)/3=35/3\) is nonintegral. Here defect=101-47*7=-228 has v_3=1=b, not b+1=2. Therefore omitting the guard invalidates the claimed extra factor 3. The correct unguarded product uses \(3^b\), not \(3^{b+1}\). This counterexample is in the unrestricted positive-root algebraic domain, not an actual root-window cycle witness.
 
 Local matching executable \`/mnt/data/raven13_gap_probe.py\` produced these exact counters without installation or external service. GitHub script publication is separate; only a verified repository path should be cited as delivered.
+
+**Publication verification:** the matching reproducible Python source is now committed at [raven13_gap_probe.py](raven13_gap_probe.py), blob `313039ef5996b3cb711e690296eade9959dc98b1`. The earlier local runtime path is not a repository artifact; this linked owned file is the persistent reproducer.
