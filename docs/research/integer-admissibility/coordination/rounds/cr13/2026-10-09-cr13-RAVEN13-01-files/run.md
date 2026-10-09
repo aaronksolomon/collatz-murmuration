@@ -38,3 +38,15 @@ Time budget 60 seconds for whole script, expected far lower.
 Printed JSON summaries will be copied verbatim or as a compact table into parent
 work with verified counters, check failures, and any unforeseen coverage limits.
 Code and prerecord are auditable source; publication via owned files only.
+
+
+## Completed preregistered bounded check (2026-10-09 PDT)
+
+Execution: Python 3.13.5 stdlib only; frozen reproduction source [raven13_probe.py](raven13_probe.py). No installation, paid/external calls or remote jobs. Enumerated every legal service vector in two declared rows, 9,690 and 22,610, below the 500,000 per-row cap. Reconstructed numerator independently from actual exponent gaps; tested exact first delayed service dyadic valuation, consecutive arbitrary-pair valuation and terminal delayed-batch ternary parity. **Zero assertion failures**.
+
+| (u,a,k) | D | rho0 | floor(rho0/D) | profiles | odd/even terminal batches | exact integer endpoints | first-valuation surviving roots |
+|---|---:|---:|---:|---:|---:|---:|---|
+| (13,1,8) | 502829 | 5805215 | 11 | 9690 | 6504 / 3185 | 0 | one: 7 |
+| (13,1,9) | 2599981 | 8185039 | 3 | 22610 | 14553 / 8056 | 0 | none |
+
+For J=2,3,4 the counts of realized legal service prefixes were 75,327,1099 (row k=8) and 77,345,1206 (row k=9), respectively; **all** lacked any integer root in the positive baseline root box under their necessary dyadic prefix congruence. The baseline zero-mass branch is retained. These small-row certificate calibrations fail the large-cycle \(K=2^{71}\) basin and have **no direct exclusion or uniform inference**. E1's unbounded constructive proof uses none of these counts.
