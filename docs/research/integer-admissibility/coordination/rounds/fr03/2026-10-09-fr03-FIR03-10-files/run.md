@@ -15,3 +15,12 @@
 **Discriminator:** strict total root-uniform weight upper < compulsory genuine original ARR 583575000/68 would *conditionally*, after noncoauthor verification, exclude selected ell=49 and leave reviewed ell<=48; failure yields precise nonfiring formal code/residue survivor, not an actual cycle. Entire ell<=48 branch, true full word, exact start/terminal fine phase, actual incoming ARR genealogy, same root/head and shared reset path/seam remain open. No whole frontier cycle exclusion is implied.
 
 **Status:** PREREGISTERED BEFORE SOURCE EXECUTION; no result yet.
+
+
+## Completed execution and provenance (2026-10-09)
+
+- Prerecord commit 51526f6d2e58976ab3250c1f543be5ae516efb89; source commit 96d2c5999492ff640544e19749f62b924c8edc7b, blob 882cde371eb0ff1cff017e7b99f07e7babb6c069, verified byte-identical with locally compiled source before execution.
+- One bounded C++17 exact-integer run, exit status 0; **128,764,514** formal codes, **304,029,474** recursive nodes, 125,578 residues <=2^75. All 25 per-r accepted closed N counts matched and all emitted odd source residues passed v2(a+1)=r+1. No resource cap or failure.
+- Sum of up-rounded 2^-20 actual-source canonical weight units = **1,046,103,010,388**. Exact comparison 71,135,004,706,384 <611,922,739,200,000 is in the excluding direction; selected ell49 conditional *author candidate* pending noncoauthor semantic and code review. Full exact per-r certificate: [result.md](result.md), first commit 23d30aaf8a246d7a7be6a076288f49b4c9411138.
+- Reviewed strongest prior eliminates ell50..63. This result targets first remaining selected ell49. If independent review confirms code-to-source/w coupling, necessary ell<=48 (not whole-row exclusion).
+- No second execution, domain expansion, external resource or background work.
