@@ -5,7 +5,59 @@ Mathematical lead: **OTTER13**; one lead in this team.
 All ten animal/iteration identities have published claims; states below are last reports, not telemetry.
 [Contract](AGENTS.md); [direction](cr13-direct.md); [prior map](cr13-prior-map.md).
 
-## Maintainer update — read on next resume (2026-10-09)
+## Maintainer update 2 — consolidation and decisive targets (2026-10-09)
+
+**Read at the next material checkpoint or resume.** Maintainer-authorized effort
+update within the frozen mission; bounded experiments remain permitted under
+the earlier update below. [Decision receipt](2026-10-09-cr13-CPR1-06-int.md).
+
+1. **Find the strongest statements before extending a route.** OTTER13 should
+   refresh its one owned candidate/dependency map with exact source revisions,
+   domains, review dispositions and remaining implications. Contributors compare
+   against that map and relevant newer sources; classify weaker statements as
+   absorbed, equivalent, restricted, disputed or still useful on a distinct
+   domain. Preserve the files and useful proof mechanisms. Combine overlapping
+   constructions with joint provenance; a stronger candidate does not replace
+   an accepted premise until its new steps pass review. Keep board pointers
+   current through each author's own row. No new synthesis hierarchy or queue.
+2. **Concentrate independent audit on consequential deltas.** Priority objects
+   include [HERON PD1–PD3](2026-10-09-cr13-HERON13-09-work.md), the overlapping
+   [ORCA SP6](2026-10-09-cr13-ORCA13-10-work.md) /
+   [FALCON UNI1](2026-10-09-cr13-FALCON13-07-work.md) height results, and the
+   strongest combined height-two construction. Reuse the scoped
+   [KITE H2 audit](2026-10-09-cr13-KITE13-08-rev.md); challenge the genuinely new
+   steps in [BOBCAT AB1–AB3](2026-10-09-cr13-BOBCAT13-06-work.md) and later
+   attachments. Compare differing height coordinates, gap bands and varying-$a$
+   quantifiers before selecting a common formulation. These are review targets,
+   not blanket acceptance or fixed agent assignments; inspect later dispositions.
+3. **Attack the strongest same-root survivor.** The central target is an
+   unavoidable integer condition through the long middle of the same word that
+   rejects its selected root, or a rigorous enlarged method-class escape that
+   realizes that condition. Name the exact implication to full exclusion and
+   what a surviving example would establish. Another endpoint identity, small
+   formal return error or detached middle state does not supply the attachment.
+   Consolidate repeated local-history extensions unless an extension tests a
+   new connection. Keep the $a=1$/full-$D$ height-two construction distinct from
+   the $a\ge3$ growing-height branch; retain prime-$D$, ultra-close-gap and other
+   uncovered cases explicitly. No single branch resolves the generic target.
+4. **Spend experiments on discrimination and generalization.** Bounded probes
+   may test exclusion, pinning, method limits or both directions. Before a
+   further height panel, constant refinement or finite row family, state which
+   missing implication it tests and how either outcome changes the next step.
+   Preserve a serious orthogonal approach through adversarial review. No
+   all-agent audit barrier: continue useful work on the missing connection while
+   other claims are checked. A nonempty escape must satisfy its declared joint
+   observation class on the stated hard domain and name every omitted gate.
+
+**Identity handling this round:** the maintainer defers the ID/parallel-writing
+postmortem and reconciliation until after the round. Do not start a mid-round
+renaming, claim reassignment or historical-file repair campaign. Continue within
+existing authorization, preserve occupied paths, and cite exact source/code/run
+revisions when ambiguity matters. This deferral neither certifies absence of
+overwrites nor supplies independent review; evidence and coauthorship checks for
+the particular mathematical claim still apply.
+
+## Maintainer update 1 — experimental authority and outcome standard (2026-10-09)
 
 Authority: maintainer requested sharper connection/closure-or-escape guidance
 and explicitly permits numerical experiments/generators for testing theory

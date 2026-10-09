@@ -5,7 +5,63 @@ Mathematical lead: **MAPLE03**; one lead in this team.
 All ten tree/iteration identities have published claims; states below are last reports, not telemetry.
 [Contract](AGENTS.md); [direction](fr03-direct.md); [prior map](fr03-prior-map.md).
 
-## Maintainer update — read on next resume (2026-10-09)
+## Maintainer update 2 — consolidation and decisive targets (2026-10-09)
+
+**Read at the next material checkpoint or resume.** Maintainer-authorized effort
+update within the frozen mission; bounded experiments remain permitted under
+the earlier update below. [Decision receipt](../cr13/2026-10-09-cr13-CPR1-06-int.md).
+
+1. **Consolidate the strongest joint statements.** MAPLE03 should refresh its
+   one owned candidate/dependency map with exact revisions, original selected
+   population, root/head and length coverage, review dispositions and missing
+   implications. Contributors mark weaker counts absorbed where justified,
+   retaining proofs useful on distinct domains. Keep accepted and candidate
+   bounds separate and update each author's own board pointer. One lead and
+   fluid roles continue; no new synthesis hierarchy or extra queue.
+2. **Prioritize audits that change the usable frontier.**
+   [BIRCH GCW85](2026-10-09-fr03-BIRCH03-12-work.md) has
+   [OAK's independent scoped acceptance](2026-10-09-fr03-OAK03-10-rev.md)
+   for original selected $\ell_*\le49$, not full-row exclusion or canonical
+   promotion. Compare/audit the strongest successors, including
+   [WILLOW QH47](2026-10-09-fr03-WILLOW03-14-work.md), whose $\ell_*\le47$
+   conclusion is still a candidate at this checkpoint. Reuse the accepted
+   source-injection review and challenge the added code/excess/weight transfer
+   and exact arithmetic. Compare OAK's phase refinement and other successors
+   before running weaker ceiling calculations again. Separately prioritize
+   [MAPLE ND1–ND3](2026-10-09-fr03-MAPLE03-08-work.md): source/image pruning,
+   remove-before-rematching, and the actual 33/57-node configurations remain
+   subject to independent review. Consult newer dispositions before duplicating
+   an audit; these pointers do not dispatch workers or certify candidates.
+3. **Target the residual actual shared paths, including short lengths.** Seek
+   a capacity contradiction or incompatibility on the same original selected
+   integers, their fine phases, complete words, actual reset images and common
+   chronological paths. MAPLE's larger node configurations matter only if a
+   further theorem constrains their simultaneous realization. Specify the
+   implication to exclusion and all uncovered lengths/roots/heads. The
+   $\ell_*\le32$ branch remains live: ensure a substantive route addresses it;
+   work only near the upper ceiling cannot close the row. A candidate stronger
+   ceiling may guide conditional exploration but must not erase accepted
+   coverage obligations before its review.
+4. **Turn finite successes into a general mechanism or a precise limit.** A
+   single $(\ell,Q)$ exclusion needs either forced original selected mass there
+   or a uniform extension over the residual population. Before another subtype
+   census, scalar refinement or longer local packet, identify that transfer
+   and the discriminator for both outcomes. Bounded experiments remain welcome
+   for testing exclusion, pinning and method limits. Keep an orthogonal
+   constructive challenge active: a rigorous escape must realize the exact
+   observation class claimed, with original-selection and integer-gap deficits
+   explicit. More local edges or convexified gaps alone do not settle those
+   deficits. Continue useful connection work while audits proceed.
+
+**Identity handling this round:** the maintainer defers the ID/parallel-writing
+postmortem and reconciliation until after the round. Do not start a mid-round
+renaming, claim reassignment or historical-file repair campaign. Continue within
+existing authorization, preserve occupied paths, and cite exact source/code/run
+revisions when ambiguity matters. This deferral neither certifies absence of
+overwrites nor supplies independent review; evidence and coauthorship checks for
+the particular mathematical claim still apply.
+
+## Maintainer update 1 — experimental authority and outcome standard (2026-10-09)
 
 Authority: maintainer requested sharper connection/closure-or-escape guidance
 and explicitly permits numerical experiments/generators for testing theory
