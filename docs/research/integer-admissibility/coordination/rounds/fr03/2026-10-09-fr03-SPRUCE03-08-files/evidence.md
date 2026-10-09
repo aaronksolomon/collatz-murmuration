@@ -136,3 +136,64 @@ was tested. **Result: zero bounded physical source residues across 323,954 compl
 The first genuinely difficult survivor is the *same genuine root* with \(Q\ge3\) on long blocks or unrestricted \(\ell\le51\), carrying its actual PI phase, full exponent word, common R5 reset image, prescribed incoming genealogy and the compulsory original ARR weight. The current finite zero result tests a **strong subtype** and cannot be separately charged against the independently proved stopping-code or late-suffix counts. A closing theorem needs a sound source-weight bound against the original ARR selected carrier **over all surviving \(\ell\)**, or a rigorous same-witness constructive method limit specifying every omitted gate.
 
 The repository also contains parallel SPRUCE03 sequence authorships, including a separate \`08-work.md\` on JD2. These artifacts deliberately remain in the owned \`08-files\` directory and do not overwrite that work. **Maintainer reconciliation of concurrent SPRUCE03 lineage/numbering is needed before describing this test as a new agent-independent audit or promoting it.**
+
+
+## Third/fourth runs — contiguous original-ARR low-excess boundary (computational candidate)
+
+**Status 2026-10-09:** exact necessary arithmetic lemma proved here; its finite exhaustion is supported by three preregistered standard-library scripts, committed code and complete grouped logs, **independent noncoauthor mathematical/code review pending**. Concurrent [SPRUCE03/14 HC85](../2026-10-09-fr03-SPRUCE03-14-work.md) claims a different *whole-selected-length* capacity bound for \(\ell=51,\ldots,59\); this does not independently review or import that candidate. The new claim below addresses original genuine reset **subtypes** at \(Q\le2\), and does not replace HC85's stronger whole-length question.
+
+### Candidate FR03-SPRUCE-LOWQ37 (target-including local arithmetic exclusion)
+
+On any hypothetical **genuine** fixed frontier-row positive least-odd-period cycle, let a member \(v\) of the actual compulsory ARR10/ARR11-selected reset population have following complete positive-run length \(37\le\ell\le63\), initial zero-run length \(1\le r\le47\), positive excess \(Q=\sum d_i\), and the accepted cone
+\[
+2\ell+5Q\le3r+29.
+\]
+Then the candidate computational conclusion is
+\[
+\boxed{\quad 37\le\ell\le63\quad\Longrightarrow\quad Q\ge3
+\quad\text{for each actual selected reset block.}\quad}
+\tag{DS.4}
+\]
+**It is not independently audited and is not claimed a promoted theorem.**
+
+**Complete mathematical reduction.** Accepted FR02 source scale on the *same selected integer* gives \(0<X_v<U_0:=2^{85}+2^{45}\). Its genuine first \(r\) exponent-one odd steps force \(X_v+1=2^rj\), \(X_{v+r}=3^rj-1\) with \(j>0\). For a full positive exponent word \(e_i=2+d_i\) with total \(E=2\ell+Q\), the next actual reset parity \(X_w\equiv3\pmod4\) forces precisely the dyadic residue (DS.3). Its positive representatives within the physical size bound are
+\[
+j=j_0+k2^{E+2}\in
+[1,\lfloor U_0/2^r\rfloor] .
+\tag{DS.5}
+\]
+Every genuine selected block in the displayed subtype must occur among these source-first cases; head, exact PI phase, mechanical endpoint height, internal genealogy and seam constraints can only **remove** candidates. Each ordered excess word is among the weak compositions with \(\sum d_i=Q\). Hence exhaustive zero over those word/r cases yields the boxed statement *if* mathematical hypotheses and the finite certificate receive independent audit. No artificial determinant prime, minimum root or binary exponent alphabet is assumed.
+
+**Full finite coverage, including the honest boundary:**
+
+| Original selected length \(\ell\) | Q tested | Complete \((\ell,Q,r,\mathbf d)\) cases | Possible physical \(j\) lifts | Evidence |
+|---|---|---:|---:|---|
+| \(36\) (control) | 0,1,2 | 21,165 | **6** (Q=0:2; Q=1:0; Q=2:4) | [short-length log](dual_lowell_results.txt) |
+| \(37\)–\(50\) | 0,1,2 | 351,470 | **0** | [short-length log](dual_lowell_results.txt) |
+| \(51\) | 0,1,2 | 27,665 | **0** | [bridge log](dual_bridge51_results.txt) |
+| \(52\)–\(63\) | 0,1,2 | 323,954 | **0** | [source-first log](dual_sjc1_results.txt) |
+| **\(37\)–\(63\)** | **0,1,2** | **703,089** | **0** | Three source-first exact integer scripts |
+
+The 36-row source-independent physical test does not stop at 36 due to an assumed constant: it actually **admits** positive local integer words there. The two exact audited-by-author examples in the short-length log preserve all odd integer edges, including initial r=15 or18 zero-run edges, full \(\ell=36\) positive letters, terminal next-reset parity \(X_w\equiv3\pmod4\), and the actual local integer state floor. For the \(r=15,Q=0\) example,
+\[
+X_v=19723030120411378923798527,\quad
+X_{v+15}=8636594389525808041972203521,\quad
+X_{v+51}=274503575655622782423271.
+\]
+The second example \(r=18,Q=2\) has excess placements \([2,4]\), source
+\(31735450925065713392025599\) and endpoint
+\(372677202934389602550271\). The complete local trajectories were checked by iterated exact \(v_2(3X+1)\). They are **not** attached to licensed S129 roots, correct PI phase, canonical heights, prescribed ARR ancestry, one global shared reset path or a cycle. Consequently they delimit the **source-bound/full-word/terminal-reset test**, not full genuine selected compatibility.
+
+**Execution and reproducibility:**
+
+- Preregistered [run.md](run.md) before every program, with unchanged fixed cone, full word universe, bounded resources and both positive/negative evidence requirements.
+- [dual_lowell.py](dual_lowell.py): Git blob \`413dc65fc006287af38fb8b2f707a1f2cee50e47\`, executed SHA-256 \`62953172a902d6b28e871211cec41b19f2ce6dcdeefe03fe0ae99f5caa4adf32\`. 372,635 cases, 45 Q/length groups, 6 positive source classes, exit 0; full raw log SHA-256 \`c48182f0efdfb9e651e215b3a542a18e2865dcbc12fb5811a93052d0519814ef\`.
+- [dual_bridge51.py](dual_bridge51.py): Git blob \`de891da548d26b992440a89bf15dbc4df4cb6203\`, executed SHA-256 \`b30ebadd90bbef5fecae617f6f6314332c2635ec51340497647aa40b05f1eb23\`. 27,665 cases, 3 Q groups, zero candidates, exit 0; raw log SHA-256 \`17bab3bec5bd23764220a1bcd28c07dda97e40647536ffdffbdb99c7e0ef1bb3\`.
+- [dual_sjc1.py](dual_sjc1.py): source-first cross-implementation of preceding SJC1 over \(52\)–\(63\), 323,954 cases, 36 Q groups, zero candidates, exit 0. Its committed log and limitations appear in the preceding section.
+- All three were exact integer enumerations (no statistical frequencies, floating-point outcome gates, unbounded jobs or installations), with the preregistered command using \`python3 -S\`, 256-MiB virtual-memory and 60-second wall-time ceilings. Source-first residue arithmetic is deliberately a different implementation of the earlier sparse-defect SJC1 code, **not a second mathematical exclusion to add**.
+
+### Relation to the hard original target
+
+DS.4 alone never supplies a contradiction: the actual selected length could be \(\ell\le36\) with \(Q\) arbitrary, or \(37\le\ell\le63\) with **\(Q\ge3\)**. Every surviving case still must attach its complete actual word to its own exact phase, input/output R5 reset map, historical reset ancestry, actual ARR membership, shared paths and cyclic root. The accepted FR02 source/cell/stopping bounds and concurrent HC85 give other possibly stronger restrictions; those **must not** be multiplied as independent charges if they describe the same source information.
+
+**First genuinely necessary successor:** derive a nonautomatic same-root weighted incidence upper bound on *this high-Q survivor* for \(37\le\ell\le63\), or prove the compulsory ARR selection forces \(\ell\le36\) and then attack that branch with a richer source/phase/word/path connector. The explicit \(\ell=36\) local integer witnesses show why no theorem following solely from (DS.3)+(DS.2) can exclude every Q≤2 block at all lengths: stronger genuine phase/height/genealogy or absolute head constraints are indispensable. Nothing here establishes a probability of integer cycles, fixed-row global exclusion or universal method complexity.
