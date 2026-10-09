@@ -36,3 +36,13 @@ For \(r=\lceil(2\ell-29)/3\rceil,\ldots,47\), \(L=85-r\), \(q=\lfloor(3r+29-2\el
 - **Checkpoints:** (1) prerecord and published source, (2) exact closed-code per-r count equals independently audited N(L,q), (3) each a odd and v2(a+1)=r+1, (4) pure integer \(\sum c_C\) and rational comparison, (5) smallest falsifier or exact histogram, (6) semantic independent review before scientific promotion.
 
 **Status:** PREREGISTERED BEFORE EXECUTION; no results yet. 
+
+
+## Outcome receipt (2026-10-09, single preregistered execution)
+
+- **Source:** published [enumerate.cpp](enumerate.cpp), commit 639279b239a48d4653da81cadbd8db10032cb1f6, Git blob c72e7701d1f14d7cdc6f17f2d749307961c8cd60, **same SHA as compiled/executed local source**.
+- **Command executed once:** g++ -O2 -std=c++17 /mnt/data/fir03_ell58_weight.cpp -o /mnt/data/fir03_ell58_weight ; /mnt/data/fir03_ell58_weight, stdout written to /mnt/data/fir03_ell58_weight_result.json. Bounded finite run completed normally within the preregistered wall limit, zero code/language/valuation assertions failed.
+- **Full result and per-r certificate:** [result.md](result.md), commit e74c7eeaaf151554429a08aad0562d2bbf873614. Exactly 11,071,526 first-capture code leaves; 10,706 positive residue classes at or below 2^75. Upward-rounded canonical source weight units sum = **89,738,192,189**, unit denominator **1,048,576**. Candidate upper **85,581.009091...** vs accepted compulsory original selected lower **8,581,985.294117...**. Integer inequality **6,102,197,068,852 < 611,922,739,200,000** passes.
+- **Independent mechanical cross checks on output:** Sum of per-renewal source counts and sum of full residue-bit-length histogram counts both equal 11,071,526; corresponding summed upward-rounded weight units both equal 89,738,192,189. All per-r counts match the separately preregistered FIR03/06 exact accepted R6 code inventory, and every emitted residue was positive odd with expected v2(a+1)=r+1.
+- **Scientific status:** **promising conditional ell=58 face-exclusion *candidate*, NOT independently accepted**. Next external/adversarial obligation is first-capture code-to-absolute-residue/source transfer plus root-uniform actual-weight inequality on the **same** selected source, followed by an independent code audit. No root/head/path/cycle existed or was searched in this run.
+- **Resource final:** No expansion beyond 11,071,526 formal codes, no independent random distribution assumption, no long/open-ended job or external compute, no subsequent invocation/background execution.
