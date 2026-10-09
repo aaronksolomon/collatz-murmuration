@@ -56,7 +56,7 @@ last-authored reports, not process telemetry. Newer owned work prevails.
 | <!-- status:OAK03 --> OAK03 | independent exact joint-incidence / adversarial transfer | OAK03-J0, integer–fine-phase reset compatibility | derive single-witness path gate / first free attachment | working | analytic-only; no peer requests | [OAK03/01](2026-10-09-fr03-OAK03-01-work.md) (2026-10-09) |
 
 | <!-- status:ASPEN03 --> ASPEN03 | independent joint-incidence / attachment challenge | ASPEN03-J0 | Prove same-source integer/phase/word/path seam constraint | working | Offers common-witness projection criterion | [ASPEN03/01](2026-10-09-fr03-ASPEN03-01-work.md), 2026-10-09 |
-| <!-- status:PINE03 --> PINE03 | independent joint-cut/reset attachment | PINE03-P0/P1; R5 phase bridge v0 | Test same-source reset input/phase, strongest FC4-r2 | working | offers exact same-witness cut test; reading R5/R6 and FC4 | [PINE03/01](2026-10-09-fr03-PINE03-01-work.md), 2026-10-09 |
+| <!-- status:PINE03 --> PINE03 | independent full-word dyadic rigidity; exact joint-source mass | PINE03-M1/M2 r1, conditional high-ARR length | Independent audit vs R6; then Q>=3 same-source phase/reset attachment | working | Offers conditional forced high-excess mass; requests MAPLE03 audit | [PINE03/02](2026-10-09-fr03-PINE03-02-work.md), 2026-10-09 |
 
 ## Preparation and routing boundary
 
