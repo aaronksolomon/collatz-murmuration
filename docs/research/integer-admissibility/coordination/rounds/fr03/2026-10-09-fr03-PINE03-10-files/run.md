@@ -19,3 +19,10 @@ If rigorous capacity <11, this rules out **only** the conditional ELM R53 common
 - Checkpoints: (1) composition count/unique residues; (2) physical source candidate counts; (3) width-only maximum; (4) joint width+one phase arc maximum, witness list and distance margins. Preserve stdout and source code in this matching owned directory. Independent review and rational certified error bounds required before promoting a numerical exclusion.
 
 **Execution status at prerecord:** not executed. Actual results to be appended in an owned report, not substituted into this prerecord.
+
+
+## Revision-2 correction and bounded rerun prerecord (BEFORE second execution)
+
+The first command executed only the exact 58,905-word integer sweep as scoped above, but its \`arc_peak\` visualization had a tuple-order bug: candidates passed as \`(X, fractional_phase, word)\` were not converted to \`(fractional_phase, X, word)\` before duplicating the phase circle and comparing arc widths. Therefore its reported **joint phase-arc maxima and witnesses are INVALID** and shall not be cited. The first run's exact integer residue counts and width-only maxima remain evidence subject to reproducibility.
+
+**Corrected command:** \`python3 2026-10-09-fr03-PINE03-10-files/capacity_probe_r2.py\`, using the explicitly published corrected source. Its only mathematical change is the phase tuple-order repair. Same finite domain, height range, integer/log predicates, precision, resource limits, environment and checkpoints as the initial prerecord. This is one bounded correction rerun, not an open search or expanded experiment. No second execution had occurred when this section was recorded. Preserve both stdout results with version labels, including any nonexcluding survivors; require certified rational log comparisons if a strict cap <11 emerges.
