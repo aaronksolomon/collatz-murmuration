@@ -143,3 +143,63 @@ phase checks only for successful refined roots.
 This tests the new *mod-6* subclass, not another
 height panel; no finite failure can refute the asymptotic
 positive-density residue-class argument.
+
+
+## Second completed registered check — 6J frontiers
+
+Executed the previously preregistered **at most six** downward
+representatives of each $d=1,2$ root class, on the **same
+original word #2**; independent exact integer arithmetic
+using the existing local verifier; no new random words or rows.
+The parent class's first $x=223$ has
+$(\nu_2\Delta,\nu_3\Delta)=(5,3)$ and is
+**not** a $6J$ unit subclass representative.
+
+- $d=1$, $J=36$, $E_1=1$: first refined root
+  **$x=187$**, next below 223, with
+  $\gcd(\Delta/J,6)=1$ and exact
+  $(\nu_2\Delta,\nu_3\Delta)=(2,2)
+  =(E_1+1,d+1)$.
+  The common local observed odd integers at phases
+  $-1,0,1$ are $(997,187,281)$, all positive, distinct
+  and prime to three. All **1,837** complete rational
+  phase seam/positivity/height-cap checks pass. Its
+  $\delta=y_0-x\approx55.020559097480724$,
+  one-turn return $T_e(x)-x\approx0.33643221$ is
+  **strictly between zero and one**, and maximum
+  normalized seam is about $0.00139864994$.
+  By exact valuations both *formal* histories are
+  **noninteger at every middle phase 3 through 1833**.
+  This is a finite **positive** witness for the
+  stronger C3 observation conjunction, except
+  for the omitted $2^{71}$ genuine-cycle basin.
+
+- $d=2$, $J=216$, $E_2=2$: first refined root
+  **$x=7$** (next below 223), with
+  $\gcd(\Delta/J,6)=1$ and exact valuations
+  $(3,3)=(E_2+1,d+1)$.
+  Observed odd integer states at phases $-2..2$
+  are $(197,37,7,11,17)$, positive, distinct and
+  prime to three. Again all **1,837** complete
+  formal real seam/positivity/height-cap checks pass,
+  with exact noninteger central interval
+  phases $4,\ldots,1832$.
+  But $T_e(x)-x\approx1.43707168>1$.
+  **This finite refined depth-two root fails the
+  extra small-return test**, because the mod-$6J$
+  subclass is too coarse inside the small
+  $y_0\approx242.02$ root window. It does not
+  contradict the asymptotic C3 theorem, which
+  has $\Omega(u^{1/4})$ eligible roots with
+  $J=o(u^{3/4})$ and $\delta=o(y_0)$.
+
+A successful exact full-root cycle is **not** present:
+every listed $\Delta>0$ is a nonzero large integer
+and every middle-integrality assertion of a true
+integer cycle fails as identified. The numerical
+rows do not reach the state basin $X_t>2^{71}$,
+and no density/likelihood of genuine cycles is
+inferred. The key discrimination is which predicates
+survive jointly when the exact $6J$ subclass,
+the original full-band factor tests and the
+**same** root are enforced.
