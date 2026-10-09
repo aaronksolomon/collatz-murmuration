@@ -1,0 +1,59 @@
+sha256=113e88d11eceec993ef286bbfcd3a32486121024c37e9130c72323d9c62a8622
+fixed u=137528045312 z=80448749305 H=85 log2LOW=53056/76545 threshold=145893750/17
+ell=47 degree=3 B_old_floor=21465633 Chord_ceiling=16593846 Taylor_upper_ceiling=16070953 fires=False positive_margin=-7488966.95488173
+ell=47 degree=5 B_old_floor=21465633 Chord_ceiling=16593846 Taylor_upper_ceiling=16057305 fires=False positive_margin=-7475318.76074785
+ell=47 degree=7 B_old_floor=21465633 Chord_ceiling=16593846 Taylor_upper_ceiling=16057167 fires=False positive_margin=-7475181.30374981
+ell=47 exact_old=686900265/32 exact_chord=584222505342329880417/35207179599872
+ell=47 taylor7_ceiling_integer=16057167 strict_int_certificate=False
+ell=47 top_sources:
+    r=47 Q=10 codes=2153308 h0=2 f=67833993911/68764022656 upper_ceil=533304
+    r=47 Q=8 codes=511822 h0=0 f=67833993911/68764022656 upper_ceil=507047
+    r=47 Q=9 codes=1009242 h0=1 f=67833993911/68764022656 upper_ceil=499913
+    r=46 Q=9 codes=1388293 h0=1 f=55219238517/137528045312 upper_ceil=458450
+    r=47 Q=11 codes=3505386 h0=3 f=67833993911/68764022656 upper_ceil=434085
+    r=46 Q=10 codes=2532359 h0=2 f=55219238517/137528045312 upper_ceil=418125
+    r=46 Q=11 codes=5028503 h0=3 f=55219238517/137528045312 upper_ceil=415135
+    r=45 Q=10 codes=3541601 h0=3 f=28074633631/34382011328 upper_ceil=389841
+ell=48 degree=3 B_old_floor=15508286 Chord_ceiling=12135550 Taylor_upper_ceiling=11711610 fires=False positive_margin=-3129624.12843867
+ell=48 degree=5 B_old_floor=15508286 Chord_ceiling=12135550 Taylor_upper_ceiling=11703482 fires=False positive_margin=-3121496.30833568
+ell=48 degree=7 B_old_floor=15508286 Chord_ceiling=12135550 Taylor_upper_ceiling=11703406 fires=False positive_margin=-3121419.73541354
+ell=48 exact_old=992530329/64 exact_chord=427258487194517299191/35207179599872
+ell=48 taylor7_ceiling_integer=11703406 strict_int_certificate=False
+ell=48 top_sources:
+    r=47 Q=10 codes=2153308 h0=2 f=78588691815/137528045312 upper_ceil=399981
+    r=47 Q=8 codes=511822 h0=0 f=78588691815/137528045312 upper_ceil=380287
+    r=47 Q=9 codes=1009242 h0=1 f=78588691815/137528045312 upper_ceil=374937
+    r=46 Q=9 codes=1388293 h0=2 f=67833993911/68764022656 upper_ceil=343835
+    r=47 Q=11 codes=3505386 h0=3 f=78588691815/137528045312 upper_ceil=325566
+    r=46 Q=10 codes=2532359 h0=3 f=67833993911/68764022656 upper_ceil=313592
+    r=46 Q=11 codes=5028503 h0=4 f=67833993911/68764022656 upper_ceil=311349
+    r=45 Q=10 codes=3541601 h0=3 f=55219238517/137528045312 upper_ceil=292382
+ell=49 degree=3 B_old_floor=11881745 Chord_ceiling=8811354 Taylor_upper_ceiling=8510887 fires=True positive_margin=71098.98626466
+ell=49 degree=5 B_old_floor=11881745 Chord_ceiling=8811354 Taylor_upper_ceiling=8501791 fires=True positive_margin=80194.57594646
+ell=49 degree=7 B_old_floor=11881745 Chord_ceiling=8811354 Taylor_upper_ceiling=8501699 fires=True positive_margin=80286.56759413
+ell=49 exact_old=190107935/16 exact_chord=310222905860619348559/35207179599872
+ell=49 taylor7_ceiling_integer=8501699 strict_int_certificate=True
+ell=49 top_sources:
+    r=47 Q=10 codes=2153308 h0=2 f=672168619/4297751416 upper_ceil=299987
+    r=47 Q=8 codes=511822 h0=0 f=672168619/4297751416 upper_ceil=285217
+    r=47 Q=9 codes=1009242 h0=1 f=672168619/4297751416 upper_ceil=281204
+    r=46 Q=9 codes=1388293 h0=2 f=78588691815/137528045312 upper_ceil=257878
+    r=47 Q=11 codes=3505386 h0=3 f=672168619/4297751416 upper_ceil=244176
+    r=46 Q=10 codes=2532359 h0=3 f=78588691815/137528045312 upper_ceil=235195
+    r=46 Q=11 codes=5028503 h0=4 f=78588691815/137528045312 upper_ceil=233513
+    r=45 Q=10 codes=3541601 h0=4 f=67833993911/68764022656 upper_ceil=219285
+ell=50 degree=3 B_old_floor=8384385 Chord_ceiling=6393867 Taylor_upper_ceiling=6168009 fires=True positive_margin=2413977.17417974
+ell=50 degree=5 B_old_floor=8384385 Chord_ceiling=6393867 Taylor_upper_ceiling=6162594 fires=True positive_margin=2419391.62656560
+ell=50 degree=7 B_old_floor=8384385 Chord_ceiling=6393867 Taylor_upper_ceiling=6162540 fires=True positive_margin=2419446.02627852
+ell=50 exact_old=1073201355/128 exact_chord=32158572244633434137/5029597085696
+ell=50 taylor7_ceiling_integer=6162540 strict_int_certificate=True
+ell=50 top_sources:
+    r=47 Q=10 codes=2153308 h0=3 f=101958145113/137528045312 upper_ceil=224989
+    r=47 Q=8 codes=511822 h0=1 f=101958145113/137528045312 upper_ceil=213911
+    r=47 Q=9 codes=1009242 h0=2 f=101958145113/137528045312 upper_ceil=210902
+    r=46 Q=9 codes=1388293 h0=2 f=672168619/4297751416 upper_ceil=193410
+    r=47 Q=11 codes=3505386 h0=4 f=101958145113/137528045312 upper_ceil=183131
+    r=46 Q=10 codes=2532359 h0=3 f=672168619/4297751416 upper_ceil=176397
+    r=46 Q=11 codes=5028503 h0=4 f=672168619/4297751416 upper_ceil=175136
+    r=45 Q=10 codes=3541601 h0=4 f=78588691815/137528045312 upper_ceil=164465
+PASS exact GCW B49/B50 and OAK PH85/07 B49 chord independent regression
