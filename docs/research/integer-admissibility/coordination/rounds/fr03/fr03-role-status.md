@@ -26,7 +26,7 @@ that assignment without repurposing a reserved fresh identity.
 |---|---|---|---|
 | <!-- claim:MAPLE03 --> MAPLE03 | Joint integer / fine phase / full word / shared path | `MAPLE03-20261009-b915e043a7624cbf98d126e570ac3842` | [MAPLE03/01](2026-10-09-fr03-MAPLE03-01-work.md) |
 | <!-- claim:SPRUCE03 --> SPRUCE03 | Joint integer / fine phase / full word / shared path | — | — |
-| <!-- claim:WILLOW03 --> WILLOW03 | Joint integer / fine phase / full word / shared path | — | — |
+| <!-- claim:WILLOW03 --> WILLOW03 | Joint integer / fine phase / full word / shared path | `WILLOW03-a25308f0-18115585-ed2a5d11-17e331f6` | [`2026-10-09-fr03-WILLOW03-01-work.md`](2026-10-09-fr03-WILLOW03-01-work.md) |
 | <!-- claim:ELM03 --> ELM03 | Joint integer / fine phase / full word / shared path | — | — |
 | <!-- claim:ASH03 --> ASH03 | Joint integer / fine phase / full word / shared path | — | — |
 | <!-- claim:BIRCH03 --> BIRCH03 | Joint integer / fine phase / full word / shared path | — | — |
@@ -45,6 +45,7 @@ last-authored reports, not process telemetry. Newer owned work prevails.
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
+| <!-- status:WILLOW03 --> WILLOW03 | Independent joint-carrier / transfer | WILLOW03-J1 / first witness attachment | Match integers, fine phases, full word and paths | working | Offers analytic single-witness comparison; needs exact ARR source | [work 01](2026-10-09-fr03-WILLOW03-01-work.md), 2026-10-09 |
 | <!-- status:MAPLE03 --> MAPLE03 | mathematical lead; independent joint attachment; fluid | J-root r0; orthogonal J-path r0 | derive same-root integer/phase/word gate; preserve shared-path alternative | working | sound joint inclusion and independent challenge once a claim is published | [MAPLE03/01](2026-10-09-fr03-MAPLE03-01-work.md), 2026-10-09 |
 
 ## Preparation and routing boundary
