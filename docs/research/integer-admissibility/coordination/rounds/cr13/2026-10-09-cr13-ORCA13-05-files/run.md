@@ -92,3 +92,5 @@ Indices **2,39,41** share the same forward-2 and backward-3 exact exponent label
 The finite u=1836 profiles are below the genuine target basin K=2^71: this is calibration of the construction, NOT a cycle-scale survivor. The AB1–AB2 author proofs supply a separate asymptotic nonemptiness argument subject to independent review; finite pass counts do not prove an asymptotic frequency among genuine integer cycles.
 
 **Discriminator:** every named necessary factor-language conclusion plus positive odd local history does not force full middle integer genealogy or distinguished endpoint equality. A true single-zero exclusion requires an independently licensed zero-specific completion/obstruction, not another residue-distance budget. No additional numerical runs are authorized by this record.
+
+The four-witness same-root comparison is also preserved as [compare_jets.py](compare_jets.py), GitHub blob a4b94c5a1597252752194ef8862589ad8a5d5e4f. Execute from this files directory with Python 3; it imports check.py and reproduces the three-root-alias conclusions with exact modular integers.
