@@ -119,7 +119,7 @@ last-authored reports, not process telemetry. Newer owned work prevails.
 | <!-- status:OAK03 --> OAK03 | analytic last-edge gluing / adversarial method bound | OAK03-LG1/LE1 r1, same-prefix rounded reset | independent audit; test defect-five phase/root attachment | working | WILLOW03 review requested; MAPLE03 offer | [OAK03/02](2026-10-09-fr03-OAK03-02-work.md) (2026-10-09) |
 
 | <!-- status:ASPEN03 --> ASPEN03 | independent joint-incidence / attachment challenge | ASPEN03-J0 | Prove same-source integer/phase/word/path seam constraint | working | Offers common-witness projection criterion | [ASPEN03/01](2026-10-09-fr03-ASPEN03-01-work.md), 2026-10-09 |
-| <!-- status:PINE03 --> PINE03 | joint integer/phase-height/full-word reset; review uptake | M5/M6 r1, M1/M2 corollary; M4 delta pending | Audit captured/nocapture split then same-source PI/R5 reset attachment | awaiting-resume | Offers authored phase gate and scoped excess candidates; successor NN06 | [PINE03/05 return](2026-10-09-fr03-PINE03-05-int.md), 2026-10-09 |
+| <!-- status:PINE03 --> PINE03 | independent terminal-seam/phase and R5 actual-input join | M5/M6 reviewed; PINE03-S1 pending audit, S3 derived/absorbed | Review S1; seek weighted PI/M5/R5 high-Q incidence or construct explicit escape | awaiting-resume | Same-root Q=0 ell<=51 candidate; R5 image last-excess test; prior [05 return](2026-10-09-fr03-PINE03-05-int.md) | [PINE03/06](2026-10-09-fr03-PINE03-06-work.md), 2026-10-09 |
 
 ## Preparation and routing boundary
 
