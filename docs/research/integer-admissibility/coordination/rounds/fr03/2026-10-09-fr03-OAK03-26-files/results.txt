@@ -1,0 +1,15 @@
+OAK03/26 IR31 root cylinder python=3.13.5
+domain=ell25..31, regression=ell23,24, R=53, E=84
+root_lower=2361183241434822606851, root_upper_exclusive=37778931862957161709568
+ell=23 type=CONTROL residue=  19978002918037017772163071 hex=108681b55206c47fffffff root_window=0
+ell=24 type=CONTROL residue=  10813085922536245671493631 hex=08f1c28ffb0a26bfffffff root_window=0
+ell=25 type=NEW     residue=  26268824759350973521985535 hex=15baa3d7f88f3a1fffffff root_window=0
+ell=26 type=NEW     residue=  30487409219368570119520255 hex=1937f5c3f4d6d72fffffff root_window=0
+ell=27 type=NEW     residue=  18228051432820041454714879 hex=0f13f0a5ef4242c7ffffff root_window=0
+ell=28 type=NEW     residue=  20692985141349601721188351 hex=111de8f8e6e3642bffffff root_window=0
+ell=29 type=NEW     residue=  27412700253180515057663999 hex=16acdd755a551641ffffff root_window=0
+ell=30 type=NEW     residue=  24194088905165964140609535 hex=14034c30077fa162ffffff root_window=0
+ell=31 type=NEW     residue=  31455430079290429512089599 hex=1a04f2480b3f72147fffff root_window=0
+new_cases=7 root_window_hits=0
+minimum_new_residue=18228051432820041454714879 at_ell=27
+all_new_residues_above_root_upper=True
