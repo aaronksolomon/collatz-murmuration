@@ -1,0 +1,1 @@
+RAVEN13/03 preregistered bounded exact transfer test. Domain: binary exponent words, height h=1,2,3, exact rational mechanical slopes 0.584..0.586, block lengths <=60. Check matrix path growth against sqrt(3), using stdlib Python; cap 500000 words and 60 seconds. Preserve code/results and scope. No external jobs or installations. 
