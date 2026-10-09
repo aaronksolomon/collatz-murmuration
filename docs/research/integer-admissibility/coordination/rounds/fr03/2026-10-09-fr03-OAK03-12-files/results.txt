@@ -1,0 +1,18 @@
+status=COMPLETE
+H=85 r=47 ell=47 min_excess=8
+codes=319770 expected=319770 nodes=1009242
+h0=609
+h1=574
+h2=1243
+h3=2455
+h4=5033
+h5=10063
+h6=20184
+h7=39930
+h8=79955
+h9=159702
+second_lift=0
+rejected=22
+checksum_FNV64=0xe0e17ef72039271e
+first_lift_root_min=2361183241432675123200
+second_lift_offset_max=35184372088832
