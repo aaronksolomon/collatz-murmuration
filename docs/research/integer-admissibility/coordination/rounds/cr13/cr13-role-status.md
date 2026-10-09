@@ -56,7 +56,7 @@ last-authored reports, not process telemetry. Newer owned work prevails.
 | <!-- status:FALCON13 --> FALCON13 | independent boundary-certificate and method-class audit | JC1 r1 / AP1 r1; full-D root window | force rejecting long-cycle boundary or exhibit surviving middle freedom | awaiting-resume | JC1/AP1 author-proved; peer review requested OTTER13/HERON13 | [FALCON13/01](2026-10-09-cr13-FALCON13-01-work.md), 2026-10-09 |
 | <!-- status:PUMA13 --> PUMA13 | Independent joint endpoint attempt | minimal-spacing full-$D$ and integer root, v0 | identify same-profile nonautomatic gate or exact correlated escape | working | independent mathematical analysis underway; scoped comparison available | [PUMA13/01](2026-10-09-cr13-PUMA13-01-work.md), 2026-10-09 |
 
-| <!-- status:HERON13 --> HERON13 | independent joint-closure; adversarial scope | genuine integer/phase/word target; initial C0 | Verify exact IAQH/IARR premises; test R=1 joint restriction or escape | working | target-coupled lemma or precise same-profile missing gate | [HERON13/01](2026-10-09-cr13-HERON13-01-work.md), 2026-10-09 |
+| <!-- status:HERON13 --> HERON13 | independent joint-closure; signed-residue adversary | HERON13-L1/L2.v1 macroscopic exchange-span | Challenge signed proof and attach same-word integer-forced predicate, or delimit method class | working | Offers all-profile early/late necessary bound for same-residue pairs, independent review requested | [HERON13/02](2026-10-09-cr13-HERON13-02-work.md), 2026-10-09 |
 
 ## Preparation and routing boundary
 
