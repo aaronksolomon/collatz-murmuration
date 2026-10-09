@@ -17,3 +17,27 @@ Python 3.13.5, stdlib, seed 130513; \`python3 check.py\` returned in 0.058 secon
 ### Supplemental prerecord, *before* a finite CRT correction run
 
 On precisely the same deterministic first sample of the above row, calculate the single selected length-\(d=2\) forward and backward congruence cylinder and its integer roots in the exact interval \([M/4,M/2]\), verify positive odd two-step local histories from the same \(x\), and record \(\rho-Dx\) exactly for the first representative (or prove the interval empty). This repairs the original vacuous \(d=0\) diagnostic only. Command: standard-library deterministic replay of seed 130513 first sample and the already preregistered CRT predicate with \(d=2\). No added rows, random words, broader search or paid jobs; <30 seconds, one big-integer numerator evaluation. Preserve positive and negative findings.
+
+
+## Supplemental \(d=2\) CRT calibration outcome (completed)
+
+On exactly the first seed-130513 sample \((u,n,k,a)=(1836,2910,358,3)\), its canonical rotation is 11 and \(H_{\max}=30\). Using the stated \(\rho(e)\), \(D=2^{2910}-3^{1836}\), and \(M=\rho_{\rm mech}/D\), the interval \([M/4,M/2]\cap\mathbb Z\) is **[18015,36029]**. The first two prefix and last two suffix exponent congruences give
+
+~~~math
+x\equiv7\pmod{72},\quad 250\text{ integer representatives in the interval}.
+~~~
+
+The first is \(x=18079\); the exact positive odd forward states at lengths \(0,1,2\) are \((18079,27119,40679)\), and the exact backward integer states at lengths \(0,1,2\) are \((18079,96421,514245)\). The exact defect is
+
+~~~math
+\mathfrak d(e,18079)
+=\sum_{t=0}^{1835}2^{t+3\sum_{i<t}b_i}3^{1835-t}
+-18079(2^{2910}-3^{1836})<0,\quad
+|\mathfrak d|\text{ has 2917 binary bits},
+~~~
+
+with \(b\) the uniquely reproducible first generated/rotated seed-130513 word. It is nonzero. **Important guard failure:** \(514245\) is divisible by \(3\): the two-step backward boundary has no asserted predecessor beyond its oldest retained state. This experiment verifies only two positive odd *local* histories, not the theorem's stronger guarded nondivisibility claim. It is also missing the finite short boundary factor test and is **not** an all-observation AB1 witness.
+
+### Additional prerecord — backward predecessor guard, before execution
+
+On the **same single first sample**, \(d=2\) forward steps and **three** backward steps (one additional predecessor guard), calculate the exact \(2^{E_2+1}3^3\)-CRT cylinder in \([M/4,M/2]\), take its first positive representative, and verify all states at \(-2,\ldots,2\) are odd, positive, **not divisible by three**, and have pairwise distinct values. Report precise root/modulus, number of candidates and exact nonzero defect; report failure if any. Python 3 stdlib exact arithmetic, same seed/code, no new sample/row, <30 seconds; results appended after execution.
