@@ -11,3 +11,38 @@
 - **Interpretation:** finite positive/negative growth is a **method-selector**, not cycle evidence, an endpoint-zero theorem or asymptotic existence of prime-\(D\) rows. A quantified theorem for actual canonical mechanical factors and a same-witness realization of tested predicates remain necessary for a C1 or C2b outcome.
 
 **Outcome:** pending first bounded execution.
+
+## Run 1 result (completed)
+
+21 bounded coprime mechanical transfer products all passed exact
+`(Pv)_i^2>3^u v_i^2` using `v=P(1,1,1)`; no negative or
+inconclusive samples. Preserve reproducer `probe.py` and
+`summary.json`. B13-TM1 is the subsequent analytic theorem.
+
+## Run 2 — same-word factor probe (preregistered before execution)
+
+- **Question/predicate:** for one rooted legal binary height-two
+  profile on each coprime upper row, does its actual cyclic word have
+  `p_b(s_2)=u`, with `3^{s_2}D>=8rho_mech`? This is the
+  TRA-S135/S136 distinct integer-state necessary condition,
+  not proof of integrality.
+- **Domain:** only (u,k)=(41,24),(306,179), `a=R=1`,
+  `D=2^{u+k}-3^u>0`, heights 0,1,2, H_0=H_u=0,
+  b=c+H-H' binary.
+- **Method/limits:** Python 3 stdlib, deterministic seed
+  1313004; exact backward integer DP counts for uniformly drawn
+  rooted height paths; 400 draws per row, max 800; bounded memory,
+  no installation/external call.
+- **Command:** `python3 docs/research/integer-admissibility/coordination/rounds/cr13/2026-10-09-cr13-BOBCAT13-04-files/factor_probe.py`.
+- **Checks/output:** exact path legality, weight k, gcd(u,k)=1
+  primitivity, Hmax/Cq/support, cyclic distinct s_2 factors,
+  full-D residue rho(H) mod D, first/best same-word witness;
+  preserve `factor_probe.py`, `factor-summary.json`, negative
+  findings and this run outcome. Require s_2<u.
+- **Boundary:** these small rows are *not* hypothetical large-cycle
+  basin candidates. A realized factor gate does not supply
+  2^71 size, actual integer states, the other necessary gates,
+  or exact endpoint divisibility. Lack of success in 400 draws
+  cannot prove absence.
+
+**Run 2 outcome:** pending.
