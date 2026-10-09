@@ -60,3 +60,35 @@ Replay **only the same 64 deterministic quota-compatible words** already sampled
 ### Additional prerecord — same-root local-jet aliases among the four exact-filter passers
 
 Restrict to precisely the four passing indices \(\{2,38,39,41\}\) already found in the preregistered 64-word \(m=306\) sample. Compare the **same** first-two-exponent and last-three-exponent labels, the resulting \(2^{E_2+1}3^3\) CRT class, and the first root in \([M/4,M/2]\). For each, compute its exact \(\rho(e)\bmod D\), \(\mathfrak d(e,x)\), \(C_q\), and checks of the retained five actual integer local states, under the original fixed sample/word/root. Report any indistinguishable two-jet pair with distinct full endpoint residues or that no such pair exists. This checks whether the *full height-band factor-injection conclusions* plus the stated local jets can still admit different middle completions without globally reconstructing the endpoint; it is **not** an actual Collatz-cycle counterexample. Only four fixed words, Python 3 stdlib, exact integers, <30s; no new random draws or parameter searches. Preserve the smallest pair and all negatives.
+
+
+## Completed preregistered guarded and all-band reruns (2026-10-09)
+
+Python 3.13.5 standard library, deterministic seed 130513, exact bigint arithmetic, no packages/network/external compute. The complete 64-word generator and exact-height-band check, including the guarded CRT, are preserved in [check.py](check.py) (Git blob 85c32961a0273ca8395f66680e4be7804b3c6b4d). Run with Python 3; no experiment exceeded its prerecord.
+
+**Guarded sample #0:** On the same first word, first two forward and last *three* backward exponent constraints give x congruent to 7 mod 216, exactly 83 integer candidates in the licensed interval [18015,36029]. The least is x=18151 with the same-word observed odd integer states at phases -2,-1,0,1,2 equal to (516293,96805,18151,27227,40841). All five are positive, distinct and nonzero modulo 3; the oldest backward state is now guarded by an actual earlier odd predecessor. The exact defect rho(e)-18151D is negative with 2917 binary bits. Sample #0 is **not** an all-band survivor because of its h=8 past-factor violation.
+
+**Exact actual R4/TRA-S136 height bands (same original 64-word sample):** At each h=0,...,Lmax, use exact s_h=min{s>=1:3^s D>=2^(h+1) rho_mech} and test distinct cyclic length-s_h *past* factors at precisely the phases with physical L_t<=h. **Four words pass every band: indices 2, 38, 39, 41.** The other 60 each have at least one failure. Sample #0 fails exactly h=8, s_h=16, at selected phases 15 and 24. These are checks of the *necessary factor-injection conclusion*, not actual integer-state injection or global cyclic closure.
+
+**First full-band survivor #2:**
+- (u,n,k,a)=(1836,2910,358,3); Q=C=7 and R=1; full D composite, divisible by 7.
+- Canonical rotation 53, Hmax=26, physical Lmax=78, Cq=584, distinct global cyclic length-91 factors; exact gcd a=3 and primitive e=1+3b.
+- Canonical b SHA256: a0f94d16a52bbfb5ecd51d1040685c70d67313f100472d6cd4ae221fb9ae4863
+- Numerator is nonzero modulo full D; numerator-residue SHA256: b7431db538439b2273f023d134731ca8910d772451ea8d37d3bc5c5e7f5be2e6.
+- Ordinary mechanical M=floor 72058 plus fractional part. CRT x=7 mod 216 has 83 roots in [18015,36029]; least x=18151. Retained observed local integer states in phase order -2,-1,0,1,2 are (516293,96805,18151,27227,40841); corresponding physical L=(4,2,0,0,1). All observed physical caps y_t<2^(L_t+1)M pass.
+- Exact global defect at x=18151 is negative and has 2917 bits; magnitude SHA256: 9a904cd853152f8b8152aef4af3b2a5116672201c04afe8a87fa4f0cd8f6045b.
+
+**Four-witness same-root boundary comparison, as preregistered:**
+
+| Sample | First 2 / last 3 exponents | CRT class mod 216 | Least root | Cq | SHA256 of exact rho mod D |
+|---|---|---|---|---|---|
+| 2 | (1,1)/(1,4,4) | 7 | 18151 | 584 | b7431db538439b2273f023d134731ca8910d772451ea8d37d3bc5c5e7f5be2e6 |
+| 38 | (1,1)/(1,1,4) | 199 | 18127 | 570 | 3650816c201eaf6d7f91255a704d132fb24b635d2491e3f323bdc84dc21a1930 |
+| 39 | (1,1)/(1,4,4) | 7 | 18151 | 586 | 64fc4820ca72b5f625e24b5b57d44c42cd389400a8ef37b6e88936f45067f376 |
+| 41 | (1,1)/(1,4,4) | 7 | 18151 | 596 | ab0b88035935110273d9aa90add56c7797a9ee56edf71f6771c6fc80f3bcb079 |
+
+Indices **2,39,41** share the same forward-2 and backward-3 exact exponent labels, exact CRT root x=18151, and exactly the same five local integer states; each passes *every* actual past-factor height-band test, but their numerators have three distinct **nonzero full-D** residues. This is a finite, same-root boundary/middle ambiguity; the full exact completion does not match the observed jets, and these are NOT actual positive integer cycles. Sample 38 is a separate-boundary control and does not share that root.
+
+The finite u=1836 profiles are below the genuine target basin K=2^71: this is calibration of the construction, NOT a cycle-scale survivor. The AB1–AB2 author proofs supply a separate asymptotic nonemptiness argument subject to independent review; finite pass counts do not prove an asymptotic frequency among genuine integer cycles.
+
+**Discriminator:** every named necessary factor-language conclusion plus positive odd local history does not force full middle integer genealogy or distinguished endpoint equality. A true single-zero exclusion requires an independently licensed zero-specific completion/obstruction, not another residue-distance budget. No additional numerical runs are authorized by this record.
