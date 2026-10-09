@@ -53,3 +53,54 @@ s_h not <u; Shannon inequality passes because h is
 too high; numerical sign ambiguity in Decimal calculation.
 A finite hit is only finite C1 scope, not all-row or prime-D
 transfer. Mathematical proof remains independent.
+
+
+## Actual bounded execution and exact outcome
+
+Preregistered scan executed in local CPython 3.13.5, stdlib
+Decimal precision 70, no network/packages/paid calls.
+The reproducible [Python script](probe_a3.py) records all
+parameters and computes the exact mechanical numerator,
+root-cap depth and exact endpoint congruence. All
+1,915 tested multiples of six in 516<=u<=12000
+were examined with the preregistered selector
+k=ceil((log_2 3−1)u/3). Exactly one met
+1<=u(n-u log_2 3)<6 and gcd(u,k)=1:
+
+| u | n | k | u epsilon | s_(Lmax≤2) | empirical h(k/u) | s h(p)−ln u |
+|---:|---:|---:|---:|---:|---:|---:|
+| 918 | 1455 | 179 | 4.06154226437814 | 13 | 0.4933768864524989 | −0.4082978667380048 |
+
+At this row, D=2^1455−3^918>0,
+Q=7 divides D, R=1 and D_*=D/7>1,
+gcd(u,k)=1, and the quotient-mechanical
+binary b=c has ordinary maximal r=2,
+hence ordinary Lmax=2. The entropy
+necessary condition (derived independently
+in the accompanying successor theory report)
+fails strictly. The endpoint numerator for
+this particular mechanical word is also
+not divisible by D; this direct check is
+corroboration, not an independent budget.
+
+**Crucial scope:** u=918 does NOT meet the
+established K=2^71 basin threshold (its
+mechanical state scale is only quadratic
+in u). This is a finite algebraic
+calibration, not fresh exclusion of any
+previously surviving physical cycle.
+The construction of infinitely many
+absorbed rows with c/u<=epsilon<=C/u
+is a separate analytic argument. The
+current scan **does not** generate that
+continued-fraction family, prove all-row
+coverage, or assert any prime-D family.
+
+Both the sign and exact s are reproducible
+without floating-point ambiguity in the
+integer root-depth comparison:
+s=13 is the first integer with
+3^s·D ≥ 8·rho_mech. The strictly negative
+entropy margin is computed using 70-digit
+Decimal logarithms, with ample gap ~0.408.
+No long/open-ended computation was started.
