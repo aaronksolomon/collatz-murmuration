@@ -1,0 +1,29 @@
+{
+  "domain": {
+    "max_r": 3,
+    "max_ell": 4,
+    "max_q": 3,
+    "max_e": 5
+  },
+  "counts": {
+    "words": 207,
+    "le1_escapes": 102,
+    "le1_failures": 0,
+    "exponent_two_prefixes": 720,
+    "exponent_two_accepted": 90,
+    "exponent_two_failures": 0
+  },
+  "first_escape": {
+    "r": 1,
+    "word": [
+      3
+    ],
+    "b": 3,
+    "source": 11,
+    "prelast": 17,
+    "rounded": 7,
+    "residual": 5
+  },
+  "smallest_falsifiers": [],
+  "total_falsifiers": 0
+}
