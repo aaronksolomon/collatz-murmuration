@@ -80,4 +80,10 @@ $u=512,z=300$ with $a\mid300$, $a\le85$ and $1\le d\le512$.
 CPU under 20 seconds, log counts/first counterexample; no large output.
 The proof still must establish the analytic $u\ge512$ basin transfer
 independently.
-Results: pending at preregistration.
+Results (completed after this prerecord, 2026-10-09; local stdlib Python):
+- 2,000 sampled cycle-facing parameter rows; 1,997 satisfy $D_*>2^{z+u/2}$.
+- 77,063 tested $(u,z,a,d)$ instances: **zero failures** of the complementary gcd identity and no $d\le u$ resonance in qualifying rows.
+- Two small nonqualifying control instances $(u,z,a,d)=(5,3,1,4)$ and $(5,3,3,4)$ admit resonance $d=4$; these do not contradict L3.
+- At $u=512,z=300$, all 15 tested $a\mid300$, $a\le85$ satisfy the threshold and have no resonance for $1\le d\le512$.
+- All conclusions in BISON13/02 are symbolic; the finite checks are supporting evidence only. No cycle search, installation or paid task.
+
