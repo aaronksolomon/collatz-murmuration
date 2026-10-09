@@ -1,0 +1,6 @@
+ell=56 r=46..47 H=85 qnew=11 qold=10
+r=46 all=5028503 new=2496144 high=2491519 h0_possible=4625 expected_extra=2496144
+r=47 all=3505386 new=1352078 high=1349507 h0_possible=2571 expected_extra=1352078
+total_all=8533889 nodes=13942201 new=3848222 high=3841026 h0_possible=7196 hash=0x501d9e5dac6232d6
+first_h0_residue=8187338223614097883135
+weightedUpper512=4058411218/512 compulsoryLower=583575000/68 strictBelow=yes
