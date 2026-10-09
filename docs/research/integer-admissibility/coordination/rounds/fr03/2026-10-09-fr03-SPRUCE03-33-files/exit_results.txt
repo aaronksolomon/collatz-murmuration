@@ -1,0 +1,59 @@
+# SPRUCE03: exact original-ARR source-first full-word/exit-height capture intersection
+# Prerecorded as "New preregistered test B" in 33-files/run.md BEFORE code/run
+# Code exit_capture.py, Git blob 716d9962c71dc1acf6905112e4d8963a130f66ca
+# Python 3.13.5 -S stdlib exact Fraction, exit code 0, 30-sec/256MiB limits
+# Source SHA256 9e36cffc35f9da9d52b9dd19d50187aa3d5d320b461ddffe38f5a02b086cbdee
+# Full original local stdout SHA256 8dad9a08b1f3bb2d721dfb9b63f9ebf371a8a9b1e1b31f3dc30835c8567acf17
+# Compulsory selected mass F=145893750/17; conservative root exception +1
+# Table: actual uncaptured true-source canonical weight <= V_ell
+ell=20 terms=2557 V=662898639117/4 strict=NO
+ell=21 terms=2202 V=493419188641/16 strict=NO
+ell=22 terms=1877 V=91543752713/16 strict=NO
+ell=23 terms=1572 V=2113866763/2 strict=NO
+ell=24 terms=1297 V=193066811 strict=NO
+ell=25 terms=1052 V=1105820001/32 strict=NO
+ell=26 terms=827 V=191899329/32 captured_mass_gt=1406310863/544 strict=YES
+  Q=0 rmin=8 actual_height_renewal_pairs=165 upper=79200
+  Q=1 rmin=10 actual_height_renewal_pairs=137 upper=284232
+  Q=2 rmin=11 actual_height_renewal_pairs=112 upper=840294
+  Q=3 rmin=13 actual_height_renewal_pairs=86 upper=986076
+  Q=4 rmin=15 actual_height_renewal_pairs=63 upper=1828827/2
+  Q=5 rmin=16 actual_height_renewal_pairs=47 upper=2636361/2
+  Q=6 rmin=18 actual_height_renewal_pairs=29 upper=6626529/8
+  Q=7 rmin=20 actual_height_renewal_pairs=14 upper=420732
+  Q=8 rmin=21 actual_height_renewal_pairs=6 upper=10413117/32
+ell=27 terms=632 V=3952293/4 CAP27prior=14580805/8 captured_mass_gt=516385951/68 strict=YES
+  Q=0 upper=10932
+  Q=1 upper=64638
+  Q=2 upper=113778
+  Q=3 upper=140679
+  Q=4 upper=1013985/4
+  Q=5 upper=1529199/8
+  Q=6 upper=113274
+  Q=7 upper=801009/8
+ell=28 terms=467 V=602147/4 CAP27prior=2056589/8 captured_mass_gt=573338433/68 strict=YES
+  Q=0 upper=2394
+  Q=1 upper=8428
+  Q=2 upper=15631
+  Q=3 upper=37555
+  Q=4 upper=283185/8
+  Q=5 upper=25172
+  Q=6 upper=207669/8
+ell=29 terms=322 V=328891/16 CAP27prior=509301/16 captured_mass_gt=2328708581/272 strict=YES
+  Q=0 upper=301
+  Q=1 upper=2233/2
+  Q=2 upper=16095/4
+  Q=3 upper=40455/8
+  Q=4 upper=4495
+  Q=5 upper=89001/16
+ell=30 terms=207 V=38691/16 CAP27prior=53505/16 captured_mass_gt=2333641981/272 strict=YES
+  Q=0 upper=77/2
+  Q=1 upper=555/2
+  Q=2 upper=4185/8
+  Q=3 upper=620
+  Q=4 upper=15345/16
+TOTAL_TERMS=13012
+STRICT_LENGTHS=26,27,28,29,30
+# Original ell<=25 remains unforced by this bound; all licensed root/head, selected mass, actual word and reset-marker retained.
+# Actual source/phase/word/R5/shared-path occupancy and cyclic closure still entirely unproved as exclusion.
+# This is author source/code and finite arithmetic evidence, NOT independent noncoauthor review.
