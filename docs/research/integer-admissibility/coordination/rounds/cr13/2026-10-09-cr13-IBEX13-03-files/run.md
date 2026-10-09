@@ -114,3 +114,25 @@ This is a **local Perron diagnostic**, not a uniform bound for mixed zero gaps, 
 - **Review/novelty:** ORCA13-PH2 and BISON13-A2/A4 already rule out sufficiently low height on ordinary-gap rows. This H4 result can be original only in unusually small-gap quantitative residual or tighter **declared** observation scope; no claim that it extends prior C1 parameter coverage absent a proof.
 
 **Status:** prerecord only; script not executed at time of publication.
+
+## Exact H4 polynomial/grammar audit outcome — 2026-10-09
+
+Executed the preregistered `python3 ibex13_h4_audit.py` using local Python 3.13, standard library only. The **executed source Git blob `22fd6286d7b04fa97bf714b3aa71c6751d0f2af6`** matches the [owned published code](ibex13_h4_audit.py); no packages, paid calls, network, jobs or external data.
+
+- **Symbolic coefficient proof:** For `w=(1/144,1/20,1/4,1,1)`, `K4(g)=(g+4)^4/300`, and `h=g-4`, every coefficient of all five exact polynomials `K4(4+h)-(T1*T0^(4+h) w)_i/w_i` is strictly positive; exact common polynomial coefficient rows preserved by the executable source and printed. Thus **the positive-vector inequality holds for every real h>=0** by coefficientwise positivity, a rigorous symbolic check independent of finite-g extrapolation.
+- **Finite rational falsification:** all 197 gaps g=4..200 pass the 5x5 matrix inequality, with no discrepancy between direct rational matrix products and the closed polynomial bound.
+- **Exact critical exponent integer certificate:** `1024^2=1,048,576 < 75^2*3^5=1,366,875` PASS. The diagnostic height-four a3 exceptional exponent is `kappa4≈1.1041141894`, against the stronger-prior unrestricted alphabet stars-and-bars comparator `kappaCOMP≈1.0664613971`. This rate comparison does **not** establish generic exclusion or outcompete BISON13's strong ordinary-gap height lower bound.
+- **Finite endpoint-free local grammar:** all declared six row candidates met the determinant/slope and `s<u` filters. Results below enumerate only distinct mechanical factors and all locally legal unrestricted-endpoint height-four paths, **not** complete globally integral Collatz cycles:
+
+| `u,k,n` | global R4 depth `s` | mechanical s-factors | largest local 5-height path count | `7\mid D` |
+|---|---:|---:|---:|---|
+| 30,6,48 | 13 | 5 | 53,775 | yes |
+| 41,8,65 | 16 | 17 | 242,665 | no |
+| 60,12,96 | 13 | 5 | 53,775 | yes |
+| 66,13,105 | 14 | 15 | 85,890 | yes |
+| 90,18,144 | 13 | 5 | 53,775 | yes |
+| 102,20,162 | 14 | 15 | 85,890 | yes |
+
+All six satisfy the (deliberately loose) Jensen/local-factor envelope. No finite case establishes rejection at the distinguished zero target; the large-row contradiction, if proved, comes from one actual integer orbit's factor-injection requirement. For the hard absorbed a3 population, this experiment tests the transfer inequality, not endpoint availability.
+
+**Scientific decision:** height four remains analytically controllable at ordinary gap scale and yields a somewhat stronger `epsilon=o(1/u)` necessary approximation law than the stars-and-bars count in a3. The arithmetic comparison to ORCA13-PH2/BISON13-A2 requires placing H4's claim as a **scoped exceptional-gap refinement**, not an independent ordinary-gap result. Author theorem/review still pending.
