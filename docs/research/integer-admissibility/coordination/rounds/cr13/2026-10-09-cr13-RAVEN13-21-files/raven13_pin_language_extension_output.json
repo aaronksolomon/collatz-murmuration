@@ -1,0 +1,120 @@
+{
+  "status": "no positive branching SCC at s13..16",
+  "operations": 2913,
+  "rows": [
+    {
+      "s": 13,
+      "allowed": 4058,
+      "nonconstant": [
+        {
+          "size": 16,
+          "edges": 16,
+          "mean": [
+            23,
+            16
+          ],
+          "positive": false,
+          "branching": false
+        },
+        {
+          "size": 15,
+          "edges": 15,
+          "mean": [
+            23,
+            15
+          ],
+          "positive": false,
+          "branching": false
+        },
+        {
+          "size": 17,
+          "edges": 17,
+          "mean": [
+            26,
+            17
+          ],
+          "positive": false,
+          "branching": false
+        }
+      ]
+    },
+    {
+      "s": 14,
+      "allowed": 8141,
+      "nonconstant": [
+        {
+          "size": 28,
+          "edges": 28,
+          "mean": [
+            3,
+            2
+          ],
+          "positive": false,
+          "branching": false
+        }
+      ]
+    },
+    {
+      "s": 15,
+      "allowed": 16347,
+      "nonconstant": [
+        {
+          "size": 6,
+          "edges": 6,
+          "mean": [
+            3,
+            2
+          ],
+          "positive": false,
+          "branching": false
+        },
+        {
+          "size": 19,
+          "edges": 19,
+          "mean": [
+            31,
+            19
+          ],
+          "positive": true,
+          "branching": false
+        }
+      ]
+    },
+    {
+      "s": 16,
+      "allowed": 32628,
+      "nonconstant": [
+        {
+          "size": 30,
+          "edges": 30,
+          "mean": [
+            22,
+            15
+          ],
+          "positive": false,
+          "branching": false
+        },
+        {
+          "size": 3,
+          "edges": 3,
+          "mean": [
+            4,
+            3
+          ],
+          "positive": false,
+          "branching": false
+        },
+        {
+          "size": 7,
+          "edges": 7,
+          "mean": [
+            10,
+            7
+          ],
+          "positive": false,
+          "branching": false
+        }
+      ]
+    }
+  ]
+}
