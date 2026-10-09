@@ -11,3 +11,21 @@ Date: 2026-10-09 America/Los_Angeles. WILLOW03 immutable token \`WILLOW03-a25308
 **Rigorous weight lower:** each source's exact phase-formula weight \(w=2^{-h-q/u}\Lambda^{s/u-1}\) satisfies \(w>2^{-h}(1-2^{-40})P_3(t)\), \(t=(7/10)q/u\), \(P_3(t)=1-t+t^2/2-t^3/6\), since \(\ln2<7/10\), \(e^{-t}\ge P_3(t)\) for \(0<=t<=7/10\). Sum \(P_3((7/10)(112j/u))\) *exactly as rational* over each contiguous batch j=a..b using closed sums of j, j² and j³ (no per-label enumeration). Output total lower, exact threshold gap, phase slots, event allocations and hardest high-release classes. A nonfiring lower does **not** prove absence of another stronger placement.
 
 **Execution/environment/limits:** exactly one Python3 standard-library (fractions.Fraction, math.comb, heapq, json) bounded pass, at most 246 r,h groups, <=492 batches, <=1000 event operations; no loop over up to 903m labels, no random experiments, actual Collatz trajectory enumeration, packages, internet, paid or external jobs. Staged source \`/mnt/data/fr03_willow03_30/chronology_grid.py\`; command \`python3 /mnt/data/fr03_willow03_30/chronology_grid.py > /mnt/data/fr03_willow03_30/result.json\`. Before execution, this prerecord must be published; after execution preserve exact source, complete output, errors/survivors and a work disposition in owned /30-files and /30-work. If failed, do not broaden scope without a new prerecord. Source width/word/selected-head/length coverage debts stated above apply to either outcome.
+
+
+## Executed exact bounded test and preservation (2026-10-09)
+
+**One preregistered execution completed, exit status 0**:
+\`python3 /mnt/data/fr03_willow03_30/chronology_grid.py > /mnt/data/fr03_willow03_30/result.json\`.
+It used Python 3 standard library only, one ell=44 case, <=246 r/h groups, 417 compressed event batches (below preregistered 1000), no per-label or Collatz-orbit enumeration, no install, random sample, external or paid call. Source and complete exact output are preserved here as [chronology_grid.py](chronology_grid.py) and [result.json](result.json). The executed source file is byte-identical to the Git blob \`f8891964d4e6bb7b901d4336a6b2c5f8924d935f\`; the printed JSON was reserialized for GitHub without changing its parsed exact integer/rational fields (original local JSON Git blob \`cd17273cbabf12bf34084b03bfc1feb5a86db833\`, published equivalent JSON Git blob \`fd377362f490f476cdcd1fe6726fb73e72bb3c15\`).
+
+**Exact outcomes:** 903697215 PC75 formal stopped-code labels all assigned to 903697215 chronologically disjoint source positions on the 112-lattice, with 27705204 q-grid slots remaining after last assignment, 417 compressed blocks, deterministic compressed-schedule SHA256 \`5dc3c30193bb1288f4a88dd80e90b1ec9eb68a323af2c19352b3d7ba23c0e029\`. The **attained formal phase-weight lower**, using a pointwise rigorous rational Taylor lower instead of an average, is
+\[
+\frac{801600653479439999878658286804186547395179718499233}
+{83383384254776613213107387915120956890152960}
+\approx9613433.907049896>
+\frac{145893750}{17}\approx8581985.294117647.
+\]
+Its exact positive difference is in result.json. Formal one-block height words are compatible with one global nonnegative legal integer-height bridge by an explicit >=20-edge gap gluing lemma. These are **not actual odd-integer successor paths** and do **not** establish original ARR membership or \(W(L)=3\delta x/\Lambda\).
+
+**Mathematical disposition and independent-review request:** [WILLOW03/30-work](../2026-10-09-fr03-WILLOW03-30-work.md), object W03-GLB44-r1, a quantified restricted method-class nonfiring construction; no real cycle, root/head admission or full-row exclusion. Audit the 112↔phase lattice, chronological spacing, global height gluing, exact rational lower and all missing integer-source/path/closure gates. The first truly new required connector is same-root stopped-code **integer residue** to actual fine phase and complete R5 source/image, followed by shared integer path compatibility on the genuine original selected population including short lengths \(\ell\le32\). Independent semantic review is pending.
