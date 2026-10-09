@@ -11,3 +11,11 @@ The congruence gives m≡-2*(4^ell)^(-1) mod 3^r. Enumerate all positive lifts u
 **Command:** python3 2026-10-09-fr03-BIRCH03-17-files/probe.py (a byte-identical local copy may be run at /mnt/data/birch03_17_probe.py). Code is Python3 stdlib math only, exact integers. At most 12 lengths, 48 renewals, 10,000 candidate lifts each, ≤100 accelerated edges per survivor; no search outside fixed range, no network/installation/external jobs. One run, target ≤15 seconds and <64 MB. Print per-length number of allowed r, lifts, parity survivors, full actual-segment survivors, and least residual witnesses or modular falsifier data. If empty, preserve exact code and per-r modulus/residue/kmax certificate for independent review. Nothing about cycle likelihood inferred.
 
 **Pre-execution status:** no code run or outcome claimed. Findings must be appended or delivered in owned successor, distinguishing analytic proof, finite computation, and review status.
+
+## Pre-execution correction to the source magnitude bound
+
+The initial prerecord abbreviates the common-root source bound as `X<2^85`. This is **too strong**: the accepted genuine corridor only supplies `X<Lambda*2^85<2^85+2^45`. The *diameter* of the common low-height source interval is below `2^85`, but its upper endpoint may exceed `2^85`. The corrected safe uniform bound for this preregistered experiment is therefore
+
+`U=2^85+2^45,quad X<U,quad X+1<=U` for odd integer `X`.
+
+Replace the printed m maximum by `floor((3^r*U - 2^(r+1))/(2^r*4^ell))`. This adjustment is recorded **before script publication and before any execution**, not inferred from outputs. It preserves every licensed root/head and may only admit additional candidates. On a fixed root a code still identifies at most one integer in its actual interval of diameter less than `2^85`; no root-independent absolute representative is assumed.
