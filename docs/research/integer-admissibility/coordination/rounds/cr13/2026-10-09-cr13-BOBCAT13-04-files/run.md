@@ -46,3 +46,28 @@ inconclusive samples. Preserve reproducer `probe.py` and
   cannot prove absence.
 
 **Run 2 outcome:** pending.
+
+## Run 2 outcome — completed (2026-10-09 PDT)
+
+Executed bounded Python 3 standard-library suffix-DP generator with
+seed 1313004, exactly 400 samples on each of the two specified rows.
+Results and witness strings in `factor-summary.json`; runnable
+script `factor_probe.py`.
+
+| Row (u,k,n) | Exact s2 | Full-injective (p_b(s2)=u) samples | First successful sample | Endpoint zeros |
+|---|---:|---:|---:|---:|
+| (41,24,65) | 9 | 163 / 400 | 2 | 0 |
+| (306,179,485) | 13 | 1 / 400 | 28 | 0 |
+
+The u=306 same witness has Hmax=2, Cq=138, support=249,
+306 distinct length-13 cyclic factors and **nonzero full-D residue**.
+An alternate direct Horner/cyclic-rational implementation by this same
+author checked both stored witness strings, exact 3^s threshold and
+nonzero residue; this is **not independent peer proof review**.
+Both finite rows have 8M<2^71 and therefore do not test the actual
+large-cycle basin. No computation was expanded beyond preregistration.
+A zero count in 400 samples does not prove all legal profiles nonzero.
+
+**Next discriminator:** uniform same-word factor diversity plus licensed
+basin/root and exact full-D attachment; bounded finite calibration alone
+does not establish the method limit in the genuine target domain.
