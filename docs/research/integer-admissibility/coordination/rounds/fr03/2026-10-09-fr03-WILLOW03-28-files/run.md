@@ -22,3 +22,17 @@ Compare the same-domain CAP27 no-terminal bound \(U_\ell^{CAP}\) and the genuine
 **Strongest priors/status:** SPRUCE03 CAP27-r1 (author proof independent review pending), PC75 accepted independently ELM03/13 (selected ell<=44), WILLOW BF54/BFH53/TRQ all-length source/ancestry interface. This calculation is a **same-source physical terminal-height refinement** of CAP27's *uncaptured mass* only; it is not a second independent budget, and it does not by itself bound captured mass above or exclude any selected length. A meaningful gain requires a proven compulsory captured lower in original ARR and later nonautomatic phase/word/reset/path bound. If it succeeds, request independent noncoauthor semantic review of CAP27 and the new terminal transfer before mathematical acceptance.
 
 **Evidence:** publish executed code and complete exact \`output.json\` with digest/short summary in this owned /28-files directory, and theorem or negative outcome in own /28-work.md. Stop at declared limits; amendments before any expanded run.
+
+
+## Completed bounded execution (2026-10-09)
+
+**Outcome:** one standard-library Python 3.13.5 pass with the preregistered command, exit status 0; no installations, external calls, stochastic sampling or domain expansion. Executed source SHA256 \`d96eda2ad4cbc3ad8bfa302efd8e282303dcfe162cb1a4e75e2ba6845c232c49\`, full exact 44-length stdout SHA256 \`f3815692ae5a6fbc335aaac0d944f1cc043e5508956a2105646f64493a817639\`. Published equivalent [reproducible source](cap_terminal.py) and all 44 exact evaluated totals in [summary](summary.md); complete 135KB stdout remains a local artifact available through the current model workspace.
+
+The independent unrefined triple-sum reproduces CAP27's closed \(\ell=27\) \`14580805/8\`, its formula at **every** 27–44, and zero missing mass when ell>=35. In the new *same full word plus mandatory terminal height* test:
+\[
+U_{25}^{term}=1105820001/32 > 145893750/17,\qquad
+U_{26}^{term}=191899329/32 <145893750/17-1 .
+\]
+Hence at \(\ell=26\) the **genuine original selected** H_h-captured nonroot mass is forced above \(1406310863/544\), under the existing accepted FR02-R6 source selection/weight. This is **conditional coverage only**; the test does not exclude ell=26 or certify a licensed head/cycle.
+
+The most expensive surviving ell25 inventory classes are \((r,Q,h)=(12,3,6..9)\), each of mass ceiling 748800; no actual occupancy of such classes is asserted. Next proper discriminator: actual same-root source/H-code/fine-phase/full-word/R5 endpoint/shared reset path capacity on the compulsory ell26 captured source population, and an alternative source representation for ell<=25. This run does not supply the required nonautomatic capacity inequality; WILLOW03/28 author proof requires independent noncoauthor review.
