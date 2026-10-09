@@ -29,3 +29,21 @@ Positive finite control: row (u,k)=(41,24), sample 112, has all 41 factors disti
 No new word search or larger domain. Reanalyse ONLY the three exact saved words, measuring for each h=0,1,2 the distinct past s_h=ceil(log_3(2^(h+1)M)) factors among the actual phases H_t<=h. Rename the old Boolean as global-s0 sufficiency and separately record all three true source predicates, witnesses of any duplicated phase pair, and the whole-word factor counts. This fixes a diagnostic implementation/interpretation error, not a theorem falsifier.
 
 For the same three words also instantiate AF3's strict depth choice d=max(1,floor(0.3 ln u)), within the previously allowed boundary limit, and rerun the exact AF1/AF2/AF3 identities on at most 100 nearby roots per word. Preserve failure of head coverage or basin rather than selecting a different word for those gates. Command: `python /mnt/data/otter13_resume/recheck.py`, importing the corrected `probe.py`. Same 40-second cap, no installations, no new sampled words, no third run. Preserve `run01-probe.py`, `run01-summary.json`, `run01-witnesses.json` alongside second-run outputs. Second run: NOT EXECUTED at this amendment.
+
+## Run 2 outcome — completed, appended after execution
+
+Completed in 2.759270 seconds, Python 3.13.5, with ZERO new sampled words. All 19 retained roots and 10,358 seam phases passed the exact arithmetic/frontier assertions. The declared two-run probe is closed; no third execution was performed.
+
+Corrected source R4 counts, reported as distinct/selected at h=0,1,2:
+- (u,k)=(41,24): 18/18 at depth 7; 35/35 at depth 8; 41/41 at depth 9. All three predicates pass.
+- (306,179): 81/83 at depth 11; 227/229 at depth 12; 306/306 at depth 13. The first two predicates fail. First duplicate phase pairs: (71,155), (72,156).
+- (971,568): 210/227 at depth 12; 690/751 at depth 13; 929/971 at depth 14. All three fail. First duplicates: (10,205), (163,171), (9,204).
+
+These are only the three SAME saved selected words. Their longest repeated heads have lengths 2,3,5, exceeding the now-retained prefix depths 1,1,2. No retained root satisfies the 2^71 basin. On (306,179), x=40051 has all-phase absolute seam mismatch below one, yet both formal histories are nonintegers at all 301 central cuts. It still fails source R4 at low heights, head coverage and basin, so it is a scoped calibration, not an executed full asymptotic survivor.
+
+Exact saved words/roots/diagnostics are published in [saved-words.json](saved-words.json), blob `b7e435fbe0f8af3b1ab215a334659d95f5a97919`, verified against local serialization. Full mathematical/evidence interpretation and SHA256 manifest are in [OTTER13/10](../2026-10-09-cr13-OTTER13-10-work.md). The byte-exact executed source and COMPLETE original output JSON are preserved in the conversation archive `OTTER13_CR13_run_evidence.zip`; contrary to the prerecord's intended all-files publication, they are NOT asserted to be committed source files in this repository. The repository now holds the exact retained indexed witness data and receipts. This publication-scope difference is explicit; no local-only code is claimed remotely delivered.
+
+Run 2 probe SHA256: `334432ef20d015ca9a6e91864b1b2e5ab02705410e6abeeea5d5cf034b7f30d6`.
+Run 2 recheck SHA256: `e9dd53402738bc20420f912f194df2323cd0b64044b5e161401ceffa842ad66e`.
+Run 2 summary SHA256: `05cea19df6c3e8204f62f7d867ab2fecf2a148cc119ee4cb83fee3206db0eba8`.
+Run 2 witnesses SHA256: `f4ce0b5a2f4c9dc369e31c82c040631843dc9f32cd806fb3ec4cc52c273e20d9`.
