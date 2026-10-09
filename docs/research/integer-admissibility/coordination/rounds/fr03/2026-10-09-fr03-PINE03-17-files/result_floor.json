@@ -1,0 +1,141 @@
+{
+  "identity": "PINE03/17-stage1",
+  "prerecorded": "run.md",
+  "source": "t94_floor.py",
+  "git_blob_sha": "6736ffc664f41ccd67cb4d0f981daeb5d6d7a577",
+  "executed_command": "python3 /mnt/data/pine03_17_t94_floor.py",
+  "row": [
+    217976794617,
+    137528045312,
+    80448749305
+  ],
+  "scope": "necessary on original ARR ell42 Q_s12 T94 pairs; later selected Q_t>=4/r_t>=25; one R5 image, unique H1 residual word, exact later 2^26 valuation; root-free outer physical source limit",
+  "total_valid_odd_cores": 287,
+  "max_in_any_single_same_root_source_height_and_mechanical55_cell": 6,
+  "cases": [
+    {
+      "r": 39,
+      "D": 13,
+      "complete_exact_candidate_count": 33,
+      "uniform_one_cell_window_strict_diameter_core": "549755813888",
+      "max_in_one_cell": 2,
+      "attaining_candidate_odd_cores": [
+        "4758347159019",
+        "5020999703435"
+      ],
+      "sha256_of_every_core_sorted_one_per_line": "1a39024ceeb2862fb746927c48201301f191f87b3ac2e3766a4a3283f972c7d1",
+      "direct_small_core_checks": 5000
+    },
+    {
+      "r": 40,
+      "D": 12,
+      "complete_exact_candidate_count": 31,
+      "uniform_one_cell_window_strict_diameter_core": "274877906944",
+      "max_in_one_cell": 1,
+      "attaining_candidate_odd_cores": [
+        "348392532047"
+      ],
+      "sha256_of_every_core_sorted_one_per_line": "767a63ca6fbda5ceb5a95d8716f3a08a6ea1354c266550ce2f77eb2a75d3ca2f",
+      "direct_small_core_checks": 5000
+    },
+    {
+      "r": 41,
+      "D": 11,
+      "complete_exact_candidate_count": 32,
+      "uniform_one_cell_window_strict_diameter_core": "137438953472",
+      "max_in_one_cell": 2,
+      "attaining_candidate_odd_cores": [
+        "3182741876533",
+        "3287708099699"
+      ],
+      "sha256_of_every_core_sorted_one_per_line": "99490c23b779bfb1512c833f6b67197d108d5d7730cb1be0f5255871f9924622",
+      "direct_small_core_checks": 5000
+    },
+    {
+      "r": 42,
+      "D": 10,
+      "complete_exact_candidate_count": 33,
+      "uniform_one_cell_window_strict_diameter_core": "68719476736",
+      "max_in_one_cell": 1,
+      "attaining_candidate_odd_cores": [
+        "122645916193"
+      ],
+      "sha256_of_every_core_sorted_one_per_line": "e086dcff791ff7a8a523176df3e6163de8944f0e2a73312c9558d1171361e3af",
+      "direct_small_core_checks": 5000
+    },
+    {
+      "r": 43,
+      "D": 9,
+      "complete_exact_candidate_count": 32,
+      "uniform_one_cell_window_strict_diameter_core": "34359738368",
+      "max_in_one_cell": 3,
+      "attaining_candidate_odd_cores": [
+        "418572102245",
+        "432058991933",
+        "445545881621"
+      ],
+      "sha256_of_every_core_sorted_one_per_line": "d1911433322367e196d1dc8a709af1c97a2cd8e747adeeb7cf94bfdd53e3bec9",
+      "direct_small_core_checks": 5000
+    },
+    {
+      "r": 44,
+      "D": 8,
+      "complete_exact_candidate_count": 31,
+      "uniform_one_cell_window_strict_diameter_core": "17179869184",
+      "max_in_one_cell": 6,
+      "attaining_candidate_odd_cores": [
+        "602500234439",
+        "604748049387",
+        "606995864335",
+        "609243679283",
+        "611491494231",
+        "613739309179"
+      ],
+      "sha256_of_every_core_sorted_one_per_line": "3a123c1792ba9cee01a901e80ca307b3a19cc29f5f2222d3a53d623dfdd82f75",
+      "direct_small_core_checks": 5000
+    },
+    {
+      "r": 45,
+      "D": 7,
+      "complete_exact_candidate_count": 32,
+      "uniform_one_cell_window_strict_diameter_core": "8589934592",
+      "max_in_one_cell": 4,
+      "attaining_candidate_odd_cores": [
+        "23877820827",
+        "25001728301",
+        "26125635775",
+        "27249543249"
+      ],
+      "sha256_of_every_core_sorted_one_per_line": "03a646b4b1e887c481311621a90d3e631a98bba21801e2d4ed7da4d0386c518d",
+      "direct_small_core_checks": 5000
+    },
+    {
+      "r": 46,
+      "D": 6,
+      "complete_exact_candidate_count": 32,
+      "uniform_one_cell_window_strict_diameter_core": "4294967296",
+      "max_in_one_cell": 2,
+      "attaining_candidate_odd_cores": [
+        "7112165125",
+        "8236072599"
+      ],
+      "sha256_of_every_core_sorted_one_per_line": "8720243567ac6a0f15c269d05b9a49adb205393a0411c3926ce17a1590fad7b6",
+      "direct_small_core_checks": 5000
+    },
+    {
+      "r": 47,
+      "D": 5,
+      "complete_exact_candidate_count": 31,
+      "uniform_one_cell_window_strict_diameter_core": "2147483648",
+      "max_in_one_cell": 2,
+      "attaining_candidate_odd_cores": [
+        "3837059431",
+        "5352315571"
+      ],
+      "sha256_of_every_core_sorted_one_per_line": "7828b59210fd65654a4ea0860576660eb0b1bd443262c7969b2b0e87f875a68b",
+      "direct_small_core_checks": 5000
+    }
+  ],
+  "limits": "These are arithmetic necessary cores, not physically realized full first positive words or actual original ARR source incidences; missing actual word/head/phase/far return and cyclic closure.",
+  "full_candidate_listing": "Generated deterministically by t94_floor.py and preserved in active local evidence /mnt/data/pine03_17_result.json; Git artifact stores full reproducible generator, per-r complete SHA digests and maximizers."
+}
