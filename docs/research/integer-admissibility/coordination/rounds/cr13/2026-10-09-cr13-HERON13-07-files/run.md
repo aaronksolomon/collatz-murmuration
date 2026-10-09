@@ -15,3 +15,26 @@ Possible outcomes: full 42-factor match + inequalities (independent numeric corr
 ## Results
 
 Not yet executed at prerecord. Append exact machine output, time/environment and the semantic disposition only after the bounded run.
+
+
+## Execution result — after prerecord
+
+Ran the preregistered command \`python3 -I /mnt/data/heron13_07_audit.py\` locally on 2026-10-09 using only Python 3 standard-library integer operations. Byte-identity of the local execution copy and published \`check.py\` was verified by the exact Git blob SHA \`04fd1ded40e59cc6c5305747734e9a1e26075f3c\` (2604 UTF-8 bytes).
+
+Exact output:
+
+~~~text
+{'pass': True, 'slopes': [(179, 306), (31, 53), (55, 94)],
+ 'factors_per_slope': [42, 42, 42],
+ 'factor_sets_equal': True,
+ 'minimum_weighted_ratio': (6948727664, 1),
+ 'weighted_minimizer': ('01010110101101010110101101010110101101011', 0),
+ 'minimum_root_ratio': (1024696597, 1),
+ 'root_minimizer': ('01010110101101010110101101010110101101011', 0),
+ 'mu_square_minus_3pow41': 11811819771268110493,
+ 'inequalities': 252}
+~~~
+
+All three factor sets agree exactly (42 words each); **252 of 252** direct vector inequalities (2 input vectors ×3 coordinates ×42 words) passed. The exact tight weighted inequality and factor match KITE13's independently written matrix-product certificate. The least first-column ratio is 1,024,696,597. The positive square gap confirms \(\mu^{1/41}>\sqrt3\). No failed predicate or sample omission was suppressed.
+
+**Scope:** successful independent computational corroboration of the small finite F2 certificate and supporting Farey factor stability tests, *not* an experiment exhibiting any single cyclic factor-rich height-two word or integer endpoint. KITE13-F3's asymptotic legal-path counting requires its separate analytic induction, reviewed in the matching HERON13/07-rev.md. No rowwise Collatz exclusion, prime supply or cycle likelihood is inferred.
