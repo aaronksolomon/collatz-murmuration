@@ -169,3 +169,89 @@ early on zero. No package installation, networks, other
 models or paid calls. Failure to reach zero is algorithmic
 nonattainment only, not proof no legal h=2 word exists.
 Preserve exact best witness and code.
+
+
+## Execution B/C results — bounded probes completed
+
+**Environment:** CPython 3.13.5; stdlib only, local container; no
+installation, API/LLM calls, network work or repository program mutation.
+Both runs were executed after their corresponding GitHub prerecords.
+The exact height-two witness is independently checked by
+[verify_h2.py](verify_h2.py), independently of the random generator.
+
+### B — fixed-weight cyclic-factor search
+
+Random seed 13132026. For each row: 200 uniformly shuffled exact-weight
+binary baselines; at most five annealing restarts of 25,000 pair swaps.
+The runs stopped on zero collisions (unordered pairs of equal
+cyclic length-s factors).
+
+| Row (u,n) | s=ceil(1.75 ln u) | baseline min/median | perfect samples / 200 | proposals before zero | max canonical H | TRA s_(Hmax) | factor count at both depths | CRT / x |
+|---|---:|---|---:|---:|---:|---:|---|---|
+| (41,65) | 7 | 0 / 6 | 6 | 39 | 2 | 9 | 41 / 41 | r=19 mod 36; x=235 |
+| (306,485) | 11 | 10 / 29 | 0 | 5666 | 8 | 16 | 306 / 306 | r=1135 mod 1296; x=19279 |
+
+The row-41 canonical exponent word (1/2 digits) is
+11122211112222112122221212212221211222122.
+Its M≈867.139528; rho mod D =173993552802049000≠0.
+Both finite endpoints are nonintegral. The initial 306 witness
+had height 8; experiment C below gives the stronger height-two
+witness on the same row. These finite examples do not satisfy
+the established K=2^71 large-cycle basin.
+
+### C — height-two *actual legal* grammar realization
+
+Seed 20261313; 500 random return-feasible legal H paths; then
+at most 10 restarts × 25,000 single-site ±1 proposals preserving
+H∈{0,1,2}, H_0=H_u=0 and binary b=c+H-Hnext. The 500 samples
+had minimum collision count zero, median 14. First annealing chain
+reached zero after 496 proposals, of which 107 were legal and
+89 accepted; unused budget was not executed.
+
+Exact certificate on row (u,n,k)=(306,485,179):
+- a=Q=C=R=1 and D_*=D, with D=2^485−3^306>0;
+  determinant primality not assumed.
+- Binary b=e−1 is the 306-bit integer
+  0x55eada939ba979cd7caa9cad77ad1d2b9eaabf44dbae8d7353cb66ce7e2f1cdb1b4d765ae57f
+  left-zero-padded to 306 bits; SHA-256 of the
+  literal bit string: be7b7015adebf89eacef9a0e3f4c3579bb6d1c152b9f2bba75ae2985be43f627.
+- Exact canonical heights H_t=floor(179t/306)−sum_(i<t)b_i
+  obey H_0=H_u=0 and 0≤H_t≤2, with 124 height-two sites,
+  C_q=138. The genuine R4 factor depth at h=2 is s_h=13:
+  3^12 D < 8 rho_mech ≤3^13 D.
+  All 306 cyclic length-13 binary **past** factors are distinct.
+- A guarded three-forward/four-backward CRT cylinder gives
+  x≡15 (mod 16), x≡1 (mod 81), or x≡1135 (mod 1296).
+  With M≈72058.065109, choose x=19279 ∈[M/4,M/2].
+  The retained seven local odd integer states for times −3,...,3
+  are (45697,34273,25705,19279,28919,43379,65069).
+  They are positive, distinct, prime to 3 and satisfy all
+  seven same-word phase-indexed TRA root ceilings.
+- Exact endpoint FAILURE: rho(e) modulo D is
+  52724811582941429045029799108489889058715103433440498903976927180541416868820647266932827408612419434792149690664510067662117088544178163451791.
+
+The [exact stdlib verifier](verify_h2.py) recomputes all claims
+directly from the encoded bit string (without stochastic search),
+including nonzero full endpoint, canonical legality, exact language
+depth, physical common root, local integrality and imported caps.
+
+### Reproduction and method boundary
+
+B sampled shuffled fixed-count strings, minimizing
+the sum over window values v of choose(count(v),2).
+Adjacent-stage proposals swapped two opposite-valued bits;
+temperature T=max(0.2,2(1−j/25000)^2), with Metropolis
+acceptance exp(−delta/T); rotate at the maximum of
+u·prefix_count−k·t.
+C dynamically sampled paths reaching H_u=0 with height in
+{0,1,2}, and proposed random interior H_t±1 only when
+the adjacent b remained binary, with
+T=max(0.2,2.5(1−j/25000)^2).
+The finite certificate itself does not rely on reproducing
+the random optimization. The experiment proves **one**
+height-two word can realize the strongest row-306 factor
+separation and same-root local integer cylinders, not a
+positive integer cycle or an asymptotic height-two family.
+KITE13's h=2 language-growth capacity panel is a prior;
+this is one faithful legal representative, not a competing
+general entropy theorem.
