@@ -13,3 +13,18 @@ At phase s=1000 and canonical source height 9. For each of four branch codes (th
 Command: python3 /mnt/data/birch03_25_incoming.py using byte-identical published incoming.py beside this file. One bounded standard-library CPython3 process, at most 12 paths x 54 backwards and 54 forwards =1296 exact edges, expected <20seconds, <100MB. No changing roots, additional candidate search, randomization, installation, external/network/paid work or Collatz cycle generation. On failure save first exact failed gate and state; on success save all 12 compact witness histories and exit-clock/height maxima.
 
 Publish this prerecord and source before running; verify both on GitHub main and compare local blob SHA to fetched source SHA. Append precise result, source/output digests and persistent witness record after. Method limitation: success only defeats claims that the finite original numeric hard branch cannot have four consecutive fully physical reset packets; it does not test original ARR selected status, head/period or mass. Independent noncoauthor review remains required.
+
+
+## First bounded attempt — failed validator, evidence preserved (before correction)
+
+The published incoming.py Git blob 4bbb0d2e91f0fc182011372ee069edfc83c9bb0c was executed once with byte-identical local source \`python3 /mnt/data/birch03_25_incoming.py\`. It stopped on the first tested path, at inverse-zero gadget phase 988 for witness A:
+
+~~~text
+AssertionError: ('gadget_zero_1', 989,
+  33230244969809938149933132411619,
+  49845367454714907224899698617429)
+~~~
+
+This is **not** a mathematical counterexample to JH3: the script had asserted \`old>cur\` for **every** inverse exponent, whereas a genuine exponent-one inverse is \((2Y-1)/3<Y\) for all \(Y>1\). The verified proof's backward height and scale estimates already allow e=1 to decrease the physical integer. The correct necessary predicate for e=1 is a *positive, odd, prime-to-three* predecessor above the physical floor, not growth. The original source/check remains published; do not erase this failure.
+
+**Corrected validation prerecord (before rerun):** publish a distinct owned incoming_fix.py, replacing \`assert old>cur\` with \`assert old>0 and (e==1 or old>cur)\`, and changing **no** prescribed source/root, modular exponents, phase/height/floor/valuation/clock checks or 12-history domain. Execute the same one bounded 3×4×54 inverse plus forward replay run only after remote source verification and exact local Git blob match. Abort and publish any further actual failed predicate; do not conceal failures by silently widening the mathematics. One further short run is within the declared local bounded JH3 check. Still no original ARR/root/head/period attainment claimed.
