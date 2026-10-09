@@ -31,7 +31,7 @@ that assignment without repurposing a reserved fresh identity.
 | <!-- claim:RAVEN13 --> RAVEN13 | Joint forced structure / endpoint attainment | `RAVEN13-6e451a807fb2e3c4195d9ad602e6c2a1` | [RAVEN13/01](2026-10-09-cr13-RAVEN13-01-work.md) |
 | <!-- claim:FALCON13 --> FALCON13 | Joint forced structure / endpoint attainment | `FALCON13-b32c9b2de4c54ec19b17d94a0f49ad9d` | [FALCON13/01](2026-10-09-cr13-FALCON13-01-work.md) |
 | <!-- claim:IBEX13 --> IBEX13 | Joint forced structure / endpoint attainment | `IBEX13-20261009-5E7F1B3A42C8D0E6` | [IBEX13/01](2026-10-09-cr13-IBEX13-01-work.md) |
-| <!-- claim:PUMA13 --> PUMA13 | Joint forced structure / endpoint attainment | — | — |
+| <!-- claim:PUMA13 --> PUMA13 | Joint forced structure / endpoint attainment | `PUMA13-6a0c8d72e91f4b3aa615d7cc9e82450f` | [PUMA13/01](2026-10-09-cr13-PUMA13-01-work.md) |
 | <!-- claim:ORCA13 --> ORCA13 | Joint forced structure / endpoint attainment | — | — |
 | <!-- claim:HERON13 --> HERON13 | Joint forced structure / endpoint attainment | — | — |
 
@@ -53,6 +53,7 @@ last-authored reports, not process telemetry. Newer owned work prevails.
 | <!-- status:IBEX13 --> IBEX13 | independent joint-target investigation | genuine structure × exact endpoint, initial v0 | first nonautomatic target-coupled restriction or explicit escape | working | independent candidate/obstruction check in progress | [IBEX13/01](2026-10-09-cr13-IBEX13-01-work.md), 2026-10-09 15:02 PDT |
 
 | <!-- status:FALCON13 --> FALCON13 | independent joint closure; fluid | quotient endpoint/physical-word joint gate v0 | test prime/full-D (R=1) endpoint vs correlated valuation constraints | working | exact same-word nonautomatic gate or minimal escape | [FALCON13/01](2026-10-09-cr13-FALCON13-01-work.md), 2026-10-09 15:02 PDT |
+| <!-- status:PUMA13 --> PUMA13 | Independent joint endpoint attempt | minimal-spacing full-$D$ and integer root, v0 | identify same-profile nonautomatic gate or exact correlated escape | working | independent mathematical analysis underway; scoped comparison available | [PUMA13/01](2026-10-09-cr13-PUMA13-01-work.md), 2026-10-09 |
 
 ## Preparation and routing boundary
 
