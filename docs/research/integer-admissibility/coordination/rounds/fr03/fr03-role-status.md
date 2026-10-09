@@ -25,7 +25,7 @@ that assignment without repurposing a reserved fresh identity.
 | Reserved ID | Common starting question | Claim token | First contribution |
 |---|---|---|---|
 | <!-- claim:MAPLE03 --> MAPLE03 | Joint integer / fine phase / full word / shared path | `MAPLE03-20261009-b915e043a7624cbf98d126e570ac3842` | [MAPLE03/01](2026-10-09-fr03-MAPLE03-01-work.md) |
-| <!-- claim:SPRUCE03 --> SPRUCE03 | Joint integer / fine phase / full word / shared path | — | — |
+| <!-- claim:SPRUCE03 --> SPRUCE03 | Joint integer / fine phase / full word / shared path | `SPRUCE03-4C9A7E2F18D0B5` | [SPRUCE03/01](2026-10-09-fr03-SPRUCE03-01-work.md) |
 | <!-- claim:WILLOW03 --> WILLOW03 | Joint integer / fine phase / full word / shared path | `WILLOW03-a25308f0-18115585-ed2a5d11-17e331f6` | [`2026-10-09-fr03-WILLOW03-01-work.md`](2026-10-09-fr03-WILLOW03-01-work.md) |
 | <!-- claim:ELM03 --> ELM03 | Joint integer / fine phase / full word / shared path | `ELM03-8c9edfd1d5bedef949c27df4ba9b95f10b2217d4` | [01-work](2026-10-09-fr03-ELM03-01-work.md) |
 | <!-- claim:ASH03 --> ASH03 | Joint integer / fine phase / full word / shared path | — | — |
@@ -45,6 +45,7 @@ last-authored reports, not process telemetry. Newer owned work prevails.
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
+| <!-- status:SPRUCE03 --> SPRUCE03 | independent joint-interface attempt | actual integer-to-fine-phase attachment, v0 | derive shared-prefix phase/path identity and test nonautomaticity | working | analytic-only; offering exact source/target inclusion checks | [SPRUCE03/01](2026-10-09-fr03-SPRUCE03-01-work.md) |
 | <!-- status:ELM03 --> ELM03 | independent construction / adversarial audit | same-root integer–fine-phase–word–reset incidence v0 | Derive a target-including joint attachment and test its first nonautomatic gate | working | offers exact implication/escape analysis; no peer requests | [01-work](2026-10-09-fr03-ELM03-01-work.md) (2026-10-09) |
 | <!-- status:WILLOW03 --> WILLOW03 | Independent joint-carrier / transfer | WILLOW03-J1 / first witness attachment | Match integers, fine phases, full word and paths | working | Offers analytic single-witness comparison; needs exact ARR source | [work 01](2026-10-09-fr03-WILLOW03-01-work.md), 2026-10-09 |
 | <!-- status:BIRCH03 --> BIRCH03 | independent joint reset-input/phase compatibility | BIRCH03-J0, actual integer/reset preimage interface | prove common-root fine-phase and path coupling, or exhibit precise free mode | working | independent check of R5/R6, ARR selected packet, FC4-r2 | [BIRCH03/01](2026-10-09-fr03-BIRCH03-01-work.md), 2026-10-09 |
