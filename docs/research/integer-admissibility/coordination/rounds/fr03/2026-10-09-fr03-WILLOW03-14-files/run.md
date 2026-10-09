@@ -29,3 +29,28 @@ The **same** source weight is bounded by \(w_s<2^{-H}\); sum \(\binom{s+j-2}{j-2
 **Limits and checks:** one bounded deterministic pass; 15 lengths, <=47 renewals, <=30 positions j and <=20 excess levels; exact integer/rational arithmetic. Assert each code multiplicity total reproduces FR02-R6.3 \(N(L,q)\), check corrected \(N(41,7)=353630\), \(N(41,8)=843944\), assert strengthened upper never increases over preceding WILLOW03/13 coarse-height bound, and print all remaining length/renewal upper and strict exclusion flags.
 
 **Evidence/outcome branches:** preserve executed source and compact full table in same owned files. If a bound strictly falls below \(583575000/68\), derive independent analytic proof of target-inclusive same-source transfer and request noncoauthor audit; record whether terminal-only or crossing addition is needed. If nonfiring, expose largest same-compatible survivor classes, *not* an independent randomized success rate or global no-go theorem. Comparisons: accepted FR02-R6; BIRCH03 GC85/ELM03 corrected review; WILLOW03/13 global ell59 exclusion. Other selected high-length populations and synthetic convex-gap controls remain separate.
+
+## Observed bounded execution and disposition (2026-10-09)
+
+Executed **once** the prerecorded Python standard-library command
+\`python3 /mnt/data/fr03_willow03_14/code_weight.py > /mnt/data/fr03_willow03_14/output.json\`
+in the declared bounded \(\ell=45,\ldots,59\) domain. **Exit 0**, all \(N(L,q)\) agreement assertions, corrected \(N(41,7)=353630\), \(N(41,8)=843944\), and monotonicity checks passed. No install, paid/external service or broadened domain. The local executed source SHA-256 is
+\`1310d79ada6e2a9f10cac75f840963dec90e14ef387c155be72b3ba33a94c6c9\`.
+The corresponding published source is [code_weight.py](code_weight.py); full exact closed fractions and counts in [summary.md](summary.md).
+
+The *same-original-ARR-code* terminal height upper is strictly below
+\(583575000/68\) at **every \(\ell=48,\ldots,59\)**, first crossing at
+\(\ell=48\) with \(1084698905/128=8474210.1953125\). At the surviving
+\(\ell=47\), its upper is \(184674607/16=11542162.9375\), hence the
+test is **nonfiring**. The additional same-code crossing-cut height constraint
+was exactly equal to the terminal-only upper in every tested length; no independent
+obstruction or second mass is charged.
+
+The conditional analytic selected-length exclusion and its source-transfer
+audit obligations are written in [WILLOW03/14](../2026-10-09-fr03-WILLOW03-14-work.md).
+The numeric test verifies finite arithmetic, not existence/absence of a
+physical selected configuration. The unreviewed candidate is
+\(1\le\ell_*\le47\) for the original genuine fixed-row ARR selection,
+**not a cycle/row exclusion**. A noncoauthor audit of the stopped-code
+prefix content, saturation counting, and same-source height transfer remains
+required. A further experiment at \(\ell=47\) needs separate preregistration.
