@@ -1,0 +1,168 @@
+{
+  "exact_finite_claim": "all nonconstant positive SCCs for 1<=s<=12 are simple cycles of primitive period <s",
+  "scope": "fixed uniform PIN depth s; does not apply automatically to varying physical s_t, nor establish integer cycles",
+  "rows": [
+    {
+      "s": 1,
+      "allowed": 1,
+      "nonconstant_SCC": 0,
+      "positive_nonconstant_SCC": [],
+      "max_nonconstant_mean": null
+    },
+    {
+      "s": 2,
+      "allowed": 1,
+      "nonconstant_SCC": 0,
+      "positive_nonconstant_SCC": [],
+      "max_nonconstant_mean": null
+    },
+    {
+      "s": 3,
+      "allowed": 3,
+      "nonconstant_SCC": 0,
+      "positive_nonconstant_SCC": [],
+      "max_nonconstant_mean": null
+    },
+    {
+      "s": 4,
+      "allowed": 4,
+      "nonconstant_SCC": 0,
+      "positive_nonconstant_SCC": [],
+      "max_nonconstant_mean": null
+    },
+    {
+      "s": 5,
+      "allowed": 12,
+      "nonconstant_SCC": 1,
+      "positive_nonconstant_SCC": [],
+      "max_nonconstant_mean": [
+        11,
+        8
+      ]
+    },
+    {
+      "s": 6,
+      "allowed": 32,
+      "nonconstant_SCC": 1,
+      "positive_nonconstant_SCC": [],
+      "max_nonconstant_mean": [
+        15,
+        11
+      ]
+    },
+    {
+      "s": 7,
+      "allowed": 69,
+      "nonconstant_SCC": 2,
+      "positive_nonconstant_SCC": [
+        {
+          "size": 6,
+          "edges": 6,
+          "max_mean": [
+            5,
+            3
+          ],
+          "positive": true,
+          "simple_cycle": true,
+          "fixed_constant_2": false
+        }
+      ],
+      "max_nonconstant_mean": [
+        5,
+        3
+      ]
+    },
+    {
+      "s": 8,
+      "allowed": 127,
+      "nonconstant_SCC": 1,
+      "positive_nonconstant_SCC": [],
+      "max_nonconstant_mean": [
+        44,
+        29
+      ]
+    },
+    {
+      "s": 9,
+      "allowed": 255,
+      "nonconstant_SCC": 0,
+      "positive_nonconstant_SCC": [],
+      "max_nonconstant_mean": null
+    },
+    {
+      "s": 10,
+      "allowed": 514,
+      "nonconstant_SCC": 4,
+      "positive_nonconstant_SCC": [],
+      "max_nonconstant_mean": [
+        17,
+        11
+      ]
+    },
+    {
+      "s": 11,
+      "allowed": 1017,
+      "nonconstant_SCC": 2,
+      "positive_nonconstant_SCC": [],
+      "max_nonconstant_mean": [
+        28,
+        19
+      ]
+    },
+    {
+      "s": 12,
+      "allowed": 2039,
+      "nonconstant_SCC": 1,
+      "positive_nonconstant_SCC": [
+        {
+          "size": 7,
+          "edges": 7,
+          "max_mean": [
+            13,
+            7
+          ],
+          "positive": true,
+          "simple_cycle": true,
+          "fixed_constant_2": false
+        }
+      ],
+      "max_nonconstant_mean": [
+        13,
+        7
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "s": 7,
+      "word": "221212",
+      "u": 6,
+      "n": 10,
+      "D": 295,
+      "residues": [
+        361,
+        271,
+        407,
+        1399,
+        2099,
+        481
+      ]
+    },
+    {
+      "s": 12,
+      "word": "2221222",
+      "u": 7,
+      "n": 13,
+      "D": 6005,
+      "residues": [
+        362497,
+        271873,
+        203905,
+        152929,
+        114697,
+        86023,
+        129035
+      ]
+    }
+  ]
+}
