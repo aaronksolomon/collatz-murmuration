@@ -9,4 +9,35 @@
 
 ## Execution result
 
-Pending. This file records the question and finite domain **before** code execution.
+See executed output below; prerecord above is retained unchanged.
+
+
+### Executed bounded result (2026-10-09, Python 3 stdlib, after prerecord)
+
+Command executed in one local Python 3 kernel (3.11+ compatible) using \`math.log\`; no external calls/packages and no repository modifications by the script.
+
+~~~python
+from math import log
+rho, A, lam = 3/5, 2/log(3), log(2)/log(3)
+def G(x): return (1+x)*log(1+x)-x*log(x)
+def F(a,v):
+    S=A+lam*a*v
+    return S*G(rho/a+v/S)
+def dF(a,v):
+    S=A+lam*a*v
+    x=rho/a+v/S
+    return lam*a*G(x)+(A/S)*log(1+1/x)
+assert 2**480 * 3**283 < 5**400
+records = []
+for a in range(3, 10001):
+    v_max = 1/(500*log(a+1))
+    for v in (0, v_max/2, v_max):
+        records.append((F(a,v),dF(a,v)/log(a+1),a,v))
+assert all(x[0] < 1 and x[1] < 5.2 for x in records)
+print(max(records, key=lambda x:x[0]))
+print(max(records, key=lambda x:x[1]))
+~~~
+
+Exact integer inequality true. Evaluated **29,994** \((a,v)\) pairs across \(3\le a\le10000\) with the 3 predeclared values of \(v\). Maximum \(F_a(v)\) approximately **0.9883433815132504**, at \(a=3,\ v=0.0014426950408889636=1/[500\ln4]\). Maximum normalized derivative \(F'_a(v)/\ln(a+1)\) approximately **2.030694525712311**, at \(a=3,v=0\). No threshold violations or exceptions. \(F_3(0)\approx0.9842843671356434\); conservative symbolic margin \(1-(197/200+5.2/500)=0.0046>0\).
+
+These finite tests are **not** the uniform \(a\to\infty\) proof: exact integer certification and the analytic monotonicity/differentiation bounds in FALCON13/12 supply that. No Collatz existence/cycle assertion follows.
