@@ -1,0 +1,46 @@
+{
+  "id": "PINE03/16",
+  "row": [
+    217976794617,
+    137528045312,
+    80448749305
+  ],
+  "a": 414308493,
+  "b": 2274365983,
+  "rightmost_phase_sector_size": 414308493,
+  "selected_nonseam_source_phase": 72057431991,
+  "q_s": 137528045311,
+  "q_w": 8480331920,
+  "q_t": 135667987821,
+  "phases": {
+    "w": 72057432080,
+    "t": 72057432085,
+    "last": 72057432115
+  },
+  "residual_words_checked": 126,
+  "max_residual_words": 53130,
+  "h_source_proposed": 9,
+  "h_w": 8,
+  "h_t": 9,
+  "h_last": 27,
+  "scalar_root_not_S129_certified": "4722366482869645213697",
+  "source_residue": "24320473247",
+  "parity_modulus": "274877906944",
+  "word": "1^4,2,1^30",
+  "X_w": "1261716941579306097506463",
+  "X_t": "4790581512558927838969855",
+  "X_t_plus_30": "918599079374646413190297155405",
+  "min_state": "1261716941579306097506463",
+  "Lambda_minus_one": "8.9865487086219626068977559542841589191034331332664790700102077222003576178013865522107915111E-13",
+  "clock_price": "0.00423568491639248224353072157353632128120093080952875262950581828186171545153417669988863747280432536895375",
+  "source_interval_width": "1133848075198.23577433990087197520031517866112628449642381412847383207682343892246481707633998",
+  "minimum_clock_slack": "954115042.45186049924984100877437869466529358682605673125033878864189769495254919392141091548",
+  "physical_complete_word_verified": true,
+  "later_renewal_r": 30,
+  "unverified_gates": [
+    "preceding original selected full (r,ell,Q) reset block",
+    "same integer X_w equals preceding actual F_{R,G} image",
+    "later selected complete positive run and incoming ARR genealogy",
+    "licensed S129 root head and global cyclic closure"
+  ]
+}
