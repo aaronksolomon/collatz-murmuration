@@ -9,3 +9,12 @@
 - **Script/command:** publish new [enumerate.cpp](enumerate.cpp), mirror local /mnt/data/fir03_ell55_57.cpp; compile with system g++ -O2 -std=c++17 to /mnt/data/fir03_ell55_57, run once with stdout redirected to /mnt/data/fir03_ell55_57_result.json. Source checksum and exact counters in [result.md](result.md). Independent prior code census is [FIR03/06](../2026-10-09-fr03-FIR03-06-files/result.md), not produced by this new run.
 - **Interpretation and open classes:** No formal code is asserted a genuine actual source, phase, complete word or shared reset path. \(1\le\ell\le54\), licensed heads, original full population and cycle seam remain open regardless of output. A low upper on each face is evidence for conditional computer-assisted exclusions, not a full Collatz proof.
 - **Status:** PREREGISTERED BEFORE new script execution. Results unknown.
+
+
+## Completed execution and provenance (2026-10-09)
+
+- Prerecord commit ba50ab442402b585463a8efecfe63316d8e2c81d. Published source commit 06b4074eef328d42d33ce4259b315e5af32ce91c, Git blob 39a36e9547a053697b693232e570657895976742; identical to compiled local source.
+- Exactly **64,707,719** admissible formal codes, **164,749,628** recursion nodes, all accepted closed per-r N counts and exact initial zero-run residue valuations passed, runtime bounded, zero failures.
+- Upward 2^-20 source-weight units respectively ell55 **229,072,945,758**, ell56 **168,682,415,720**, ell57 **127,082,561,190**. Strictly below compulsory actual original ARR weight in all three conditional faces. Per-renewal and integer proof transfer in [result.md](result.md), commit 7e8ac1745ba0b37950a6e4f692f065846b6c4b58.
+- **Stronger prior comparison (update after execution):** Independently reviewed SPRUCE03/19 accepted BIRCH GCW85 excludes **all ell50..63**. Therefore these three face exclusions are **absorbed**, not active novel frontier reduction. Their separate absolute-integer canonical-weight method is now independently tested at the **reviewed first survivor ell49** in FIR03/10.
+- No rerun or expansion in this registered ell55..57 test; no background execution.
