@@ -1,0 +1,22 @@
+status=COMPLETE
+H=85 r=47 ell=46 min_excess=10 Qmax=15
+codes=1144066 nodes=3505386 checksum_FNV64=0x75b893bc449987cc
+first_lift=1144004 second_lift=0 potential=1144004 outside=62 prefix_bad=0
+prefix_r47_accepted=1144004 Q_exceeded=100197 complete_46_positive=0
+next_reset_parity_failed=0 actual_complete_reset=0
+first_early_e1_at_positive_letter_15=563028
+first_early_e1_at_positive_letter_16=268131
+first_early_e1_at_positive_letter_17=122408
+first_early_e1_at_positive_letter_18=53458
+first_early_e1_at_positive_letter_19=22460
+first_early_e1_at_positive_letter_20=8893
+first_early_e1_at_positive_letter_21=3416
+first_early_e1_at_positive_letter_22=1290
+first_early_e1_at_positive_letter_23=457
+first_early_e1_at_positive_letter_24=173
+first_early_e1_at_positive_letter_25=67
+first_early_e1_at_positive_letter_26=14
+first_early_e1_at_positive_letter_27=9
+first_early_e1_at_positive_letter_28=2
+first_early_e1_at_positive_letter_29=1
+total_early_positive_fail=1043807
