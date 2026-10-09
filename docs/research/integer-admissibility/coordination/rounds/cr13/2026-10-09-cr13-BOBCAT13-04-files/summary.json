@@ -1,0 +1,166 @@
+{
+  "status": "bounded exact probe completed 2026-10-09",
+  "source": "probe.py",
+  "method": "P=prod(T_c), v=P*(1,1,1); all (P*v)_i^2 - 3^u*v_i^2 > 0",
+  "sample_count": 21,
+  "results": [
+    {
+      "k": 24,
+      "u": 41,
+      "comparison": "greater",
+      "certificate_iterations": 1
+    },
+    {
+      "k": 179,
+      "u": 306,
+      "comparison": "greater",
+      "certificate_iterations": 1
+    },
+    {
+      "k": 55,
+      "u": 94,
+      "comparison": "greater",
+      "certificate_iterations": 1
+    },
+    {
+      "k": 41,
+      "u": 70,
+      "comparison": "greater",
+      "certificate_iterations": 1
+    },
+    {
+      "k": 58,
+      "u": 99,
+      "comparison": "greater",
+      "certificate_iterations": 1
+    },
+    {
+      "k": 17,
+      "u": 29,
+      "comparison": "greater",
+      "certificate_iterations": 1
+    },
+    {
+      "k": 44,
+      "u": 75,
+      "comparison": "greater",
+      "certificate_iterations": 1
+    },
+    {
+      "k": 27,
+      "u": 46,
+      "comparison": "greater",
+      "certificate_iterations": 1
+    },
+    {
+      "k": 37,
+      "u": 63,
+      "comparison": "greater",
+      "certificate_iterations": 1
+    },
+    {
+      "k": 47,
+      "u": 80,
+      "comparison": "greater",
+      "certificate_iterations": 1
+    },
+    {
+      "k": 57,
+      "u": 97,
+      "comparison": "greater",
+      "certificate_iterations": 1
+    },
+    {
+      "k": 10,
+      "u": 17,
+      "comparison": "greater",
+      "certificate_iterations": 1
+    },
+    {
+      "k": 53,
+      "u": 90,
+      "comparison": "greater",
+      "certificate_iterations": 1
+    },
+    {
+      "k": 43,
+      "u": 73,
+      "comparison": "greater",
+      "certificate_iterations": 1
+    },
+    {
+      "k": 33,
+      "u": 56,
+      "comparison": "greater",
+      "certificate_iterations": 1
+    },
+    {
+      "k": 56,
+      "u": 95,
+      "comparison": "greater",
+      "certificate_iterations": 1
+    },
+    {
+      "k": 23,
+      "u": 39,
+      "comparison": "greater",
+      "certificate_iterations": 1
+    },
+    {
+      "k": 59,
+      "u": 100,
+      "comparison": "greater",
+      "certificate_iterations": 1
+    },
+    {
+      "k": 36,
+      "u": 61,
+      "comparison": "greater",
+      "certificate_iterations": 1
+    },
+    {
+      "k": 49,
+      "u": 83,
+      "comparison": "greater",
+      "certificate_iterations": 1
+    },
+    {
+      "k": 13,
+      "u": 22,
+      "comparison": "greater",
+      "certificate_iterations": 1
+    }
+  ],
+  "smallest_certificate": {
+    "k": 10,
+    "u": 17,
+    "matrix": [
+      [
+        "1081",
+        "3749",
+        "5048"
+      ],
+      [
+        "2269",
+        "7898",
+        "10677"
+      ],
+      [
+        "1660",
+        "5809",
+        "7898"
+      ]
+    ],
+    "v": [
+      "9878",
+      "20844",
+      "15367"
+    ],
+    "delta_signs": [
+      1,
+      1,
+      1
+    ]
+  },
+  "caveat": "full exact matrices and certificate vectors for every row reproduced by probe.py; these count legal height paths, not one actual cycle; no endpoint or basin attainment is implied"
+}
