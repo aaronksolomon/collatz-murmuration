@@ -1,0 +1,13 @@
+# BOBCAT13/04 — bounded exact height-two transfer probe
+
+- **Preregistered before execution:** 2026-10-09 PDT; explicit CR13 active resume, approved bounded numerical research under maintainer's board update.
+- **Owner:** BOBCAT13, same claim token `BB13-3dde36170fceaf7d91ec07cd`.
+- **Question:** Along upper rational approximants \(k/u>\beta_0=\log_2 3-1\), does the legal height-two binary transfer product have spectral growth \(\rho(P)^{1/u}\) above or below \(\sqrt3\)? Which finite mechanical block is the smallest falsifier of a universal bound \(\kappa_{\rm mech}<\sqrt3\)?
+- **Predicate / data:** \(c_t=\lfloor(t+1)k/u\rfloor-\lfloor tk/u\rfloor\), \(P=\prod_{t=0}^{u-1} T_{c_t}\), \(T_1=U_3\), \(T_0=U_3^\mathsf T\) integer 3x3; compare to \(3^{u/2}\). Positive vector \(v=P\mathbf1\) yields exact rational Collatz–Wielandt certificates: \(P v\gtrless 3^{u/2}v\) coordinatewise iff \((P v)_i^2\gtrless3^u v_i^2\). This is *sufficient* for the corresponding spectral inequality, not necessarily conclusive for every sample. The mechanical profile and binary height paths are only a language carrier, not an attained exact endpoint.
+- **Domain / limits:** continued-fraction upper convergents of \(\beta_0\) with \(3\le u\le1500\), \(1/2<k/u<3/5\); all height-two matrices; exact integer operations. At most 30 fractions; additional illustrative small coprime \(u\le100\), no sample wider than 1500. No open-ended search, no paid/external calls, no installation. Python 3 stdlib `decimal`, `math`, `json` only.
+- **Execution command once matching script is saved:** `python3 docs/research/integer-admissibility/coordination/rounds/cr13/2026-10-09-cr13-BOBCAT13-04-files/probe.py` (identical code may be executed from the mounted /mnt/data mirror).
+- **Outputs:** `summary.json` with exact fractions, comparison sign and certificate margins; concise author work §4 with strongest positive/negative cases and denominator-to-cycle transport debt. Generated rows and code to be preserved under this matching files directory.
+- **Checkpoints:** pre-execution prerecord committed to main; after code creation verify script against these limits; after run preserve exact outcomes and code, independently check inequality orientation using direct integer multiplication and compare no two different roots. Stop after declared sample.
+- **Interpretation:** finite positive/negative growth is a **method-selector**, not cycle evidence, an endpoint-zero theorem or asymptotic existence of prime-\(D\) rows. A quantified theorem for actual canonical mechanical factors and a same-witness realization of tested predicates remain necessary for a C1 or C2b outcome.
+
+**Outcome:** pending first bounded execution.
