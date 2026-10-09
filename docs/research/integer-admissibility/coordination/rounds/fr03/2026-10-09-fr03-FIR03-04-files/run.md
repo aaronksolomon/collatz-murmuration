@@ -11,3 +11,14 @@
 - **Environment:** local sandbox Python 3 (no installs, no external network, no paid/external processing), bounded RAM and one-pass trivial integer work; no repeat or expansion without a new prerecord. No background jobs.
 - **Checkpoints and aborts:** (1) Assert exact row gcd(z,u)=1, 7/12<z/u<3/5; (2) enumerate cone with explicit H>=0, maintain exact integer inequalities; (3) stop on first counterexample to the published RA7 bound, preserving its full tuple; (4) report exact worst-case k and any successful sharper uniform envelope; (5) publish bounded results and structural deficits (not a proof of cycle exclusion).
 - **Status:** preregistered **before** execution; no outcomes yet. Append observed exact output, source commit SHA and any proof corrections after run. 
+
+
+## Execution receipt and frozen outcome (2026-10-09)
+
+- **Prerecord commit:** b5f5dabfd97a74ff4484d9dd34a480c0a1b428fd, confirmed before execution.
+- **Executed command:** python3 /mnt/data/fir03_ra7_probe.py with standard-library exact integers and stdout saved as JSON, no network or install. Published identical [probe.py](probe.py) Git blob 68e0a810b033963b0400e8155a9e0b92d6813feb, creation commit a02e047dd5876cb35a9665f82c53b3c87ed05d03.
+- **Published complete per-length results:** [probe-results.md](probe-results.md), commit 4b9adaeff33e9b5981fc6fea89bcf962555226b4. No unreported failures. A local machine-readable JSON output was retained; its table and summary appear in the published result.
+- **Actual counters:** 25 lengths, 4551 checked nonnegative endpoint-height cone labels, zero negative-height envelopes skipped. Every selected RA7-r1 depth passed with no falsifier. Exactly bounded integer loop only, no sampled orbit, head/root or full words.
+- **Sharper analytic result:** \(H_\ell^\sharp=9+\lceil(47+\ell)z/u\rceil-\ell\), \(k_\ell^\sharp=\min\{k\ge1:4\cdot3^k>2^{H_\ell^\sharp+36}\}\); all \(39\le\ell\le63\) have \(k_\ell^\sharp\le\ell-4\), with \(k_{39}^\sharp=35,\ k_{63}^\sharp=29\). No worse-case exception; reduction by as many as 2 letters from r1.
+- **Interpretation:** finite exact-arithmetic check validates a conservative *phase-width envelope*, not a realization of original ARR-selected source/word/phase/path membership. The proof of uniformity uses the exact mechanical difference bound \(C\le\lceil(47+\ell)z/u\rceil\); not extrapolated from 4551 samples. Original lengths 1..38 and all shared-path/seam gates remain open.
+- **Result status:** bounded test completed and source/output published. No expansion or repeat invoked.
