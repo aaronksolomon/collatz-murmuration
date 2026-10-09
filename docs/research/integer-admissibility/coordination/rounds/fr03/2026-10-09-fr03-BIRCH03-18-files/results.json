@@ -1,0 +1,83 @@
+{
+  "run": "BIRCH03/18",
+  "python": "3.13.5",
+  "fixed_inputs": 3,
+  "max_additional_edges_per_input": 128,
+  "published_input": "BIRCH03/17",
+  "script_blob_sha": "26ed6c7ab6e61a5447be7517a724580713d38e24",
+  "raw_stdout_sha256": "5df0b7c14ab036b4caad754f59e60be42988b90e0894fae509bf3578520f2f63",
+  "not_S129_licensed": true,
+  "not_original_ARR_selected_mass": true,
+  "no_global_cycle_closure": true,
+  "results": [
+    {
+      "witness": "A",
+      "scalar_root_x": "16098196493149089077939",
+      "first_reset_source_phase": 1000,
+      "second_source_phase": 1055,
+      "shared_actual_integer": "282922955215528245469111",
+      "second_exponents": [
+        1,
+        1,
+        3
+      ],
+      "second_r": 2,
+      "second_ell": 1,
+      "second_Q": 1,
+      "second_endpoint_phase": 1058,
+      "second_endpoint_height": 3,
+      "second_endpoint_integer": "238716243463101957114563",
+      "following_phase": 1059,
+      "following_state": "358074365194652935671845",
+      "R5_verified": true,
+      "fine_phases_legal": true
+    },
+    {
+      "witness": "B",
+      "scalar_root_x": "28792157307465274138629",
+      "first_reset_source_phase": 1000,
+      "second_source_phase": 1055,
+      "shared_actual_integer": "506017070665345645588567",
+      "second_exponents": [
+        1,
+        1,
+        4,
+        4
+      ],
+      "second_r": 2,
+      "second_ell": 2,
+      "second_Q": 4,
+      "second_endpoint_phase": 1059,
+      "second_endpoint_height": 0,
+      "second_endpoint_integer": "40026740941301755168627",
+      "following_phase": 1060,
+      "following_state": "60040111411952632752941",
+      "R5_verified": true,
+      "fine_phases_legal": true
+    },
+    {
+      "witness": "C",
+      "scalar_root_x": "8604359057155670349563",
+      "first_reset_source_phase": 1000,
+      "second_source_phase": 1055,
+      "shared_actual_integer": "151220088114962065134535",
+      "second_exponents": [
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "second_r": 2,
+      "second_ell": 3,
+      "second_Q": 0,
+      "second_endpoint_phase": 1060,
+      "second_endpoint_height": 4,
+      "second_endpoint_integer": "143540943015374147764423",
+      "following_phase": 1061,
+      "following_state": "215311414523061221646635",
+      "R5_verified": true,
+      "fine_phases_legal": true
+    }
+  ]
+}
