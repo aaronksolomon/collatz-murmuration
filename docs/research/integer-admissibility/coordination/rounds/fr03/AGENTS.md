@@ -35,10 +35,21 @@ upgrade held parent claims.
 
 ## Resource exception and readiness
 
-FR03 remains **analytic-only**, overriding the shared default for supporting code.
-Analytic proofs, source/evidence inspection and document checks are allowed.
-Executing generators, probes, enumeration, data generation or numerical reruns
-needs separate authorization, as do installation and paid/external jobs.
+**Maintainer operational amendment, 2026-10-09:** FR03 now permits bounded local
+numerical experiments, generators, enumeration and reruns that test theory toward
+exclusion, pinning or method limits, or a combination of these purposes.
+Follow the shared supporting-code rules: before execution, record the theory
+question, domain/predicate, command, numerical/resource limits, environment and
+checkpoints in owned matching files/run.md; preserve code, outcomes and falsifiers.
+No repeated permission is needed for these already authorized bounded tests.
+Long/open-ended searches, resource expansion, installation and paid/external jobs
+still need separate authorization.
+
+This explicit local amendment supersedes the analytic-only resource paragraph
+in the frozen FR03 direction and earlier invocation/adoption text; it changes
+resources, not the frozen scientific target or accepted theorem hypotheses.
+The shared default for bounded supporting code therefore applies to active FR03.
+Current focus/purpose guidance is on the role-status board's next-resume update.
 Tree/iteration naming is adopted locally for FR03 only.
 
 Independent semantic and actual-file operations checks are recorded in the

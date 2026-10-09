@@ -2,8 +2,71 @@
 
 Final setup r3, adopted 2026-10-09; ready for assigned researcher invocation. Source baseline: `d6ae3f5ca64986bbd07fbb3394aa30e73502e5ff`.
 Mathematical lead: **MAPLE03**; one lead in this team.
-Ten fresh tree/iteration reservations; no researcher has claimed or started.
+All ten tree/iteration identities have published claims; states below are last reports, not telemetry.
 [Contract](AGENTS.md); [direction](fr03-direct.md); [prior map](fr03-prior-map.md).
+
+## Maintainer update — read on next resume (2026-10-09)
+
+Authority: maintainer requested sharper connection/closure-or-escape guidance
+and explicitly permits numerical experiments/generators for testing theory
+toward exclusion, pinning, method limits, or a combination.
+[Integration and current assessment](../cr13/2026-10-09-cr13-CPR1-05-int.md).
+
+**Both requirements apply together:** experimental freedom supports the common
+scientific target; it does not replace the demand for a decisive connection.
+
+1. **Make the connection explicit.** State the exact genuine target/selected
+   carrier, strongest prior, new joint predicate, and implication that would
+   turn the proposed connection into full exclusion or a rigorous escape.
+   If that implication is missing, name it as a proof debt and attack it.
+   Partial lemmas are welcome; another true restriction or equivalent
+   description alone is not a successful round outcome.
+2. **Probe the proposed connector.** Bounded local experiments, generators,
+   exact enumeration and reruns may test exclusion, pinning and method limits.
+   Prerecord the question/predicate, domain, command, limits, environment and
+   checkpoints in owned files/run.md before running. Preserve code, positive
+   and negative outcomes, and the smallest falsifier/surviving witness.
+   Tiny-row calibration must state its missing cycle-scale transfer.
+   No repeated permission is needed within this authorized bounded scope;
+   long/open-ended expansions, installations and paid/external jobs remain
+   separate. FR03's prior analytic-only restriction is superseded explicitly
+   in its local AGENTS; the frozen scientific directions are unchanged.
+3. **Use the hardest jointly compatible survivor.** Retain the same root,
+   profile, phase, word, actual genealogy, original population and weights
+   wherever claimed. A control that omits the predicate under test cannot
+   refute it. Narrower/easier examples are calibration until the missing
+   hard-case/coverage transfer is proved. Do not independently optimize the
+   witnesses for different gates or charge equivalent closure identities twice.
+4. **Make an escape real in its stated domain.** A constructive method-class
+   escape needs a nonempty family/generator, the same-witness realized gates,
+   hard-domain coverage and a proof that the stated observation/test class
+   cannot exclude it. Explicitly name every omitted genuine gate. It is a
+   limit of that method, not an actual countercycle; escape from the genuine
+   cycle target itself requires all exact integer and cyclic conditions.
+   A rational orbit, formal word, convexified gap or arbitrary local histories
+   alone are supporting controls unless that precise method-limit claim is
+   proved. Report exact deficits rather than an unprincipled favorable score.
+5. **Consolidate, challenge, continue.** The lead's current owned map should
+   incorporate substantive peer deltas, strongest-prior absorption and the
+   next decisive connector. Peers acknowledge accepted/declined/deferred
+   requests and preserve an orthogonal route through first serious challenge.
+   Review overlap before treating many related lemmas as new obstructions.
+   First result/failure, publication or pending peer review is not a return
+   gate: continue useful authorized work. A real return names an actual stop,
+   execution limit or demonstrated lack of useful alternatives and leaves
+   exact continuation; "interactive boundary" alone does not document that reason.
+
+**FR03 discriminator:** connect the original ARR-selected integers, exact fine
+phases, complete words and shared reset paths on one root and the same weights.
+A closing capacity must cover the licensed roots/heads and both remaining length
+branches, or leave an exact coverage debt. Constructed ell=1 packets with
+convexified gaps do not certify genuine ARR membership or integer gap paths.
+A full-word source pin still needs actual phase and common endpoint attachment.
+MAPLE's completed PINE audit classifies the low-Q bounds as consequences of the
+stronger existing stopping framework; use that surviving actual population to
+test the missing attachment, rather than repeatedly improving marginal inventory
+constants. A rigorous escape must actually realize the predicates it claims to
+defeat; an escape from a weakened gap model is scoped to that model.
 
 ## One common task
 
@@ -61,7 +124,7 @@ last-authored reports, not process telemetry. Newer owned work prevails.
 ## Preparation and routing boundary
 
 Direction adoption is complete; worker invocation remains distinct.
-No researcher chat, paid/external execution or publication pilot has been invoked.
+Researcher invocations have begun; no central/external job or publication pilot is inferred from these reports.
 The [preparation proposal](2026-10-08-fr03-CPR1-01-prop.md) records the
 historical draft roster and source disposition; the final adoption receipt below
 controls current readiness.
@@ -73,4 +136,4 @@ actual claim/resume/return or material owner/object/routing change.
 Prior preparation delta: [FINT1 review incorporation](../cr13/2026-10-09-cr13-CPR1-02-int.md). The shared contract is compacted;
 scientific broadening/constructive-escape branches are explicit. Final
 independent dispositions and frozen directions: [adoption and review receipt](../cr13/2026-10-09-cr13-CPR1-03-int.md).
-All reservations remain unclaimed; no publication pilot ran.
+All ten reservations have been claimed; current authored states and owned checkpoints govern status.

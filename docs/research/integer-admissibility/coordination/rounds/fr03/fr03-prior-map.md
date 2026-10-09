@@ -58,8 +58,9 @@ claims is an initial assignment.
 A joint relation's phase projection must inherit its actual weights and original
 ARR selection through a sound genuine-target inclusion. Multiplying independent
 integer, phase and word capacities does not supply that relation.
-Constructive descriptions and proofs remain analytic; numerical execution of
-generators has no new authorization.
+Constructive descriptions, proofs and bounded numerical tests follow the current
+resource amendment in [local AGENTS](AGENTS.md); generators/experiments are now
+authorized for testing exclusion, pinning and method limits with an owned prerecord.
 
 ## Held source references and cleanup boundary
 
@@ -72,4 +73,5 @@ root/word/path configuration. Its first omitted predicates remain essential.
 These references are optional candidate/dependency sources, not theorem inputs
 accepted wholesale. If a route needs one, prove or independently review the
 specific bridge on its original population. Preparation neither closes FR02 nor
-launches all its remaining audits. FR03 retains analytic-only resources.
+launches all its remaining audits. The former analytic-only resource rule is
+superseded by the maintainer's 2026-10-09 amendment in local AGENTS.

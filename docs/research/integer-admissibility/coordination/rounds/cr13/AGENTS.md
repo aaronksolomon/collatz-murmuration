@@ -37,7 +37,13 @@ upgrade held parent claims.
 
 Preparation permits inspection, writing and document checks only. After explicit
 active invocation, bounded supporting code follows the shared prerecord/resource
-rules. No long search, installation, paid call or external job is authorized by setup.
+rules. The maintainer confirms numerical experiments and generators for testing
+theory toward exclusion, pinning or method limits, or their combination.
+Record the theory question and bounded domain before execution, then preserve
+code, outcomes and falsifiers. No repeated permission is needed for such tests.
+No long search, resource expansion, installation, paid call or external job is
+authorized by this standing bounded-test permission. See the board's next-resume
+update for the joint-connection and outcome standard.
 
 Independent semantic and actual-file operations checks are recorded in the
 adoption receipt. Changed rules/selections need delta review. Invocation uses
