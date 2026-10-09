@@ -1,0 +1,58 @@
+# FR03 role/status board
+
+Draft preparation r1, 2026-10-08. Source baseline: `d6ae3f5ca64986bbd07fbb3394aa30e73502e5ff`.
+Proposed mathematical lead: **MAPLE03**; one lead in this team.
+Ten fresh tree/iteration reservations; no researcher has claimed or started.
+[Contract](AGENTS.md); [direction](fr03-direct.md); [prior map](fr03-prior-map.md).
+
+## One common task
+
+**Joint integer / fine phase / full word / shared path.** All researchers begin a substantive attempt on the same
+question. Different methods and fluid roles are welcome; no permanent lanes
+or implied per-seat subtask assignments. The lead also develops mathematics.
+The current candidate/dependency map belongs in the lead’s owned contribution;
+this is the sole shared role/routing board, not a second mathematical ledger.
+
+## Claim registry — immutable after claim
+
+These are reservations for maintainer-assigned fresh chats, not active participants.
+A worker atomically fills only its own token/first-contribution fields and adds
+its own `status:ID` row. The fields are immutable after verified claim.
+Fresh IDs do not inherit prior-round ownership. Existing continuing lineages
+retain their established ID when explicitly assigned; the maintainer reconciles
+that assignment without repurposing a reserved fresh identity.
+
+| Reserved ID | Common starting question | Claim token | First contribution |
+|---|---|---|---|
+| <!-- claim:MAPLE03 --> MAPLE03 | Joint integer / fine phase / full word / shared path | — | — |
+| <!-- claim:SPRUCE03 --> SPRUCE03 | Joint integer / fine phase / full word / shared path | — | — |
+| <!-- claim:WILLOW03 --> WILLOW03 | Joint integer / fine phase / full word / shared path | — | — |
+| <!-- claim:ELM03 --> ELM03 | Joint integer / fine phase / full word / shared path | — | — |
+| <!-- claim:ASH03 --> ASH03 | Joint integer / fine phase / full word / shared path | — | — |
+| <!-- claim:BIRCH03 --> BIRCH03 | Joint integer / fine phase / full word / shared path | — | — |
+| <!-- claim:PINE03 --> PINE03 | Joint integer / fine phase / full word / shared path | — | — |
+| <!-- claim:FIR03 --> FIR03 | Joint integer / fine phase / full word / shared path | — | — |
+| <!-- claim:ASPEN03 --> ASPEN03 | Joint integer / fine phase / full word / shared path | — | — |
+| <!-- claim:OAK03 --> OAK03 | Joint integer / fine phase / full word / shared path | — | — |
+
+## Actual participants
+
+No researcher participant rows until verified claims. An initial participant
+row uses the exact `status:ID` marker, separate from its reservation marker.
+Use `working`, `awaiting-resume`, `returned` or `parked` under the shared
+contract; every real invocation return uses `awaiting-resume`. These are
+last-authored reports, not process telemetry. Newer owned work prevails.
+
+| Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
+|---|---|---|---|---|---|---|
+
+## Preparation and routing boundary
+
+Preparation, review, direction adoption and worker invocation are distinct.
+There is no launch, no paid/external execution and no initial researcher dispatch.
+The [preparation proposal](2026-10-08-fr03-CPR1-01-prop.md) records the
+draft roster, source disposition and remaining independent-review gates.
+After launch, peer requests name the object/revision and exact discriminator;
+recipients accept/decline/defer in owned work. They do not invoke an instance.
+Ordinary partials stay in owned contributions; update the board only on an
+actual claim/resume/return or material owner/object/routing change.

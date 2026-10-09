@@ -1,0 +1,161 @@
+# FR03 — joint integer, phase, word and reset-path compatibility
+
+Draft preparation r1, 2026-10-08, America/Los_Angeles.
+Source baseline: `d6ae3f5ca64986bbd07fbb3394aa30e73502e5ff`.
+Maintainer authorized preparation; this draft launches no researchers.
+Local intake: [contract](AGENTS.md), this direction, [board](fr03-role-status.md)
+and [prior map](fr03-prior-map.md). Mathematical sources are read by dependency.
+
+## One focused question
+
+> Can one common canonical root support the required actual integer
+> representatives at their exact fine phases, complete valid exponent words,
+> and shared reset paths; which joint attachment fails or remains free?
+
+All workers begin a substantive independent attempt on this conjunction.
+The target is the genuine fixed frontier row. Methods are open; a particular
+decoder, capacity statistic, reset map or geometric representation is not
+prescribed. Partial work is useful when it constricts attainable joint
+configurations or identifies a precise surviving attachment. Further independent
+marginal counts, without a consequence for this conjunction, are inadequate
+as the round's research outcome.
+
+## Genuine target
+
+Fix one hypothetical positive odd integer cycle of least odd period $u$:
+
+~~~math
+(n,u,z)=(217976794617,137528045312,80448749305),\quad
+n=u+z,\quad \gcd(u,z)=1,\quad
+D=2^n-3^u>0,\quad \Lambda=2^n/3^u=1+\delta,
+\quad0<\delta<2^{-40},\quad u\log_2\Lambda<1/4.
+\tag{FR03-T1}
+~~~
+
+Retain one canonical root, all licensed root intervals, sixteen surviving
+S129 heads and all legal tails. Use the unrestricted positive exponent alphabet:
+
+~~~math
+2^{71}\le\min_tX_t,\quad 2^{71}+3\le x=X_0<2^{75},\quad
+U_t=\lfloor tz/u\rfloor,\quad m_t=t+U_t,\quad
+B_t=m_t-L_t,\quad e_t=B_{t+1}-B_t\ge1,
+\quad L_0=L_u=0,\ L_t\ge0.
+\tag{FR03-T2a}
+~~~
+
+~~~math
+2^{e_t}X_{t+1}=3X_t+1,\quad X_u=X_0,\quad
+Dx=\rho(L)=\sum_{t<u}3^{u-1-t}2^{B_t}.
+\tag{FR03-T2}
+~~~
+
+No minimum-root shortcut, determinant primality or reversed integrality is
+supplied. A formal phase assignment or partial FR01 carrier must not be
+silently treated as this genuine successor cycle.
+
+## Accepted starting inputs and distinct populations
+
+Use [FR02-results revision 2](../fr02/2026-10-08-fr02-CPR1-01-files/results/FR02-results.md),
+with its own common context and reviewed source guards:
+
+- **R1:** one monotone closure clock, a compulsory low reset population and
+  logarithmic mass. Its canonical weights, integer count and log correction
+  are views of the same resource.
+- **R5:** actual complete reset blocks have
+  $F_{R,G}(Z)=2\lceil3^RZ/2^{R+G+1}\rceil$, $Z=X+1$, with reset parity.
+  This specifies the transformation on realized inputs; it does not realize
+  arbitrary inputs or identify images of different starts.
+- **R6:** the compulsory ARR10/ARR11 selected population has common
+  complete following positive-run length $1\le\ell_*\le63$ on every licensed
+  root/head, with the stated narrow-support exclusion.
+- **R10:** the corrected twelve-pair $(14,2)$ saturation face is conditional
+  on its different synchronized PINE/BIRCH carrier and no-map-collision branch.
+  It is not compulsory ARR data.
+
+For the primary ARR selection, retain its actual canonical weights and cone:
+
+~~~math
+w_t=2^{-L_t-q_t/u}\Lambda^{t/u-1},\quad q_t=[tz]_u,\quad
+W=\sum_{t<u}w_t=\frac{3\delta x}{\Lambda},\quad
+W(\mathcal A_{\ell_*})>\frac{7781}{5440000}W,\quad W>6\cdot10^9.
+\tag{FR03-T3a}
+~~~
+
+~~~math
+h\le9,\quad r\le47,\quad Q\ge0,\quad
+2\ell_*+5Q\le3r+29,\quad 1\le\ell_*\le63.
+\tag{FR03-T3}
+~~~
+
+The bound concerns this selected population, not all positive runs.
+The $\ell_*\le32$ and $33\le\ell_*\le63$ branches must both remain covered;
+late-excess refinements whose premise is $\ell_*\ge33$ cannot remove the first.
+Independent PINE/ASH/FIR/OAK high-length populations remain separate unless a
+proved inclusion connects them to this selection.
+
+## Hard case and first discriminator
+
+The hardest retained interface is to attach stopped-prefix integer sources to
+their **actual** fine phase and complete legal word, while retaining the same
+root/head and shared reset paths. Local ancestry and scalar phase capacity can
+be ample without supplying this attachment.
+
+A useful first discriminator is a joint incidence bound below the compulsory
+ARR mass, or a precise accommodation showing which attachment still survives.
+Keep discarded suffixes and path constraints as explicit existential conditions;
+do not assume their realizability from the stopped code or count independent
+choices for shared states. Alternative joint invariants are welcome.
+
+The FC4-r2 control realizes stopped prefixes and first stopping edges in a
+relaxation. Its assigned fine phases, full word/excess, legal head, shared path
+and cyclic closure are not certified. Its low scalar reference is not an
+asserted licensed canonical root. A new control must state its own exact
+retained and omitted predicates and compare against this strongest prior.
+
+## Outcome tree and next mathematical action
+
+| Node / discriminator | Useful payload | Successor |
+|---|---|---|
+| F0: Do the integers, phases, words, weights and paths belong to the same selected carrier? | A sound joint carrier/inclusion, or an explicit failed transfer | Sound to F1; missing attachment to F2 |
+| F1: Can joint configurations carry the compulsory mass on the retained root/head and length domains? | Exact joint capacity/exclusion, or a faithful accommodation | Exclusion to F3 coverage; accommodation to F2 |
+| F2: What dependence was omitted or can be eliminated without reconstructing the full orbit? | A proved cross-path/phase/word restriction, or delimited method boundary | Test that attachment at F1; if the method class is exhausted, preserve its precise limit and change representation |
+| F3: Does the result cover all licensed roots/heads and both length branches? | Explicit coverage and residual obligation | Covered domain closes; surviving domain returns to F1 with its exact hard case |
+| Marginal statistic is automatic, nonfiring or admits independent choices | Exact surviving free mode and the omitted compatibility predicate | F0 on a justified joint observation; no repeated scalar tuning |
+
+Conditional subset exclusions are welcome but must retain their complement.
+An accommodation missing the proposed joint condition does not refute it.
+No genuine countercycle is claimed by a relaxed model, and finitely sampled
+survivors do not establish a universal no-go theorem.
+
+## One mathematical lead and fluid roles
+
+Proposed fresh lead: **MAPLE03**. The lead develops mathematics with the team
+and keeps one current candidate/premise/dependency map in owned work. At uptake
+it records the leading joint object, original population, first vulnerable
+attachment, hardest surviving case and decisive next test.
+
+There is one mathematical lead in this team. Other researchers choose useful
+construction, challenge, audit, synthesis or generalization roles as partials
+arrive. No permanent lanes, all-agent synchronization barrier or extra coordinator
+approval layer is added. Methods remain broad around the focused question.
+Apply the shared contract's sustained-work, publication and independent-review rules.
+
+## Cross-round interface, predecessor debt and resources
+
+CR13 asks for generic structural/arithmetic coupling. Exchange exact lemmas,
+checked specializations and transfer refutations directly; fixed-row constants
+and selected witness membership do not become generic premises.
+
+FR02's held R2–R4/R7–R9 and A2/A4/A5/A6/full A7 reconciliation remain recorded
+in the [prior map](fr03-prior-map.md). They are candidate references, not accepted
+starting theorems. If essential to an emerging route, discharge the smallest
+dependent audit/rederivation; do not restart every old audit as initial work.
+Preparing FR03 does not declare FR02 closed.
+
+FR03 remains **analytic only**, carrying FR02's resource boundary. Inspection of
+published evidence, analytic derivations and mechanical document checks are allowed.
+Research enumeration, probes, data generation and numerical reruns require a later
+explicit decision. No installation, paid call, tnh-gen or external job is launched.
+
+Status: draft until agreed launch/invocation freezes this direction. Independent
+semantic and operations review of the actual setup remains a prelaunch gate.

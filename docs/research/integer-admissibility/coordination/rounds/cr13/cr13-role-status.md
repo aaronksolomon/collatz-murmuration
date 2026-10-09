@@ -1,0 +1,58 @@
+# CR13 role/status board
+
+Draft preparation r1, 2026-10-08. Source baseline: `d6ae3f5ca64986bbd07fbb3394aa30e73502e5ff`.
+Proposed mathematical lead: **OTTER13**; one lead in this team.
+Ten fresh animal/iteration reservations; no researcher has claimed or started.
+[Contract](AGENTS.md); [direction](cr13-direct.md); [prior map](cr13-prior-map.md).
+
+## One common task
+
+**Joint forced structure / endpoint attainment.** All researchers begin a substantive attempt on the same
+question. Different methods and fluid roles are welcome; no permanent lanes
+or implied per-seat subtask assignments. The lead also develops mathematics.
+The current candidate/dependency map belongs in the lead’s owned contribution;
+this is the sole shared role/routing board, not a second mathematical ledger.
+
+## Claim registry — immutable after claim
+
+These are reservations for maintainer-assigned fresh chats, not active participants.
+A worker atomically fills only its own token/first-contribution fields and adds
+its own `status:ID` row. The fields are immutable after verified claim.
+Fresh IDs do not inherit prior-round ownership. Existing continuing lineages
+retain their established ID when explicitly assigned; the maintainer reconciles
+that assignment without repurposing a reserved fresh identity.
+
+| Reserved ID | Common starting question | Claim token | First contribution |
+|---|---|---|---|
+| <!-- claim:OTTER13 --> OTTER13 | Joint forced structure / endpoint attainment | — | — |
+| <!-- claim:BOBCAT13 --> BOBCAT13 | Joint forced structure / endpoint attainment | — | — |
+| <!-- claim:BISON13 --> BISON13 | Joint forced structure / endpoint attainment | — | — |
+| <!-- claim:KITE13 --> KITE13 | Joint forced structure / endpoint attainment | — | — |
+| <!-- claim:RAVEN13 --> RAVEN13 | Joint forced structure / endpoint attainment | — | — |
+| <!-- claim:FALCON13 --> FALCON13 | Joint forced structure / endpoint attainment | — | — |
+| <!-- claim:IBEX13 --> IBEX13 | Joint forced structure / endpoint attainment | — | — |
+| <!-- claim:PUMA13 --> PUMA13 | Joint forced structure / endpoint attainment | — | — |
+| <!-- claim:ORCA13 --> ORCA13 | Joint forced structure / endpoint attainment | — | — |
+| <!-- claim:HERON13 --> HERON13 | Joint forced structure / endpoint attainment | — | — |
+
+## Actual participants
+
+No researcher participant rows until verified claims. An initial participant
+row uses the exact `status:ID` marker, separate from its reservation marker.
+Use `working`, `awaiting-resume`, `returned` or `parked` under the shared
+contract; every real invocation return uses `awaiting-resume`. These are
+last-authored reports, not process telemetry. Newer owned work prevails.
+
+| Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
+|---|---|---|---|---|---|---|
+
+## Preparation and routing boundary
+
+Preparation, review, direction adoption and worker invocation are distinct.
+There is no launch, no paid/external execution and no initial researcher dispatch.
+The [preparation proposal](2026-10-08-cr13-CPR1-01-prop.md) records the
+draft roster, source disposition and remaining independent-review gates.
+After launch, peer requests name the object/revision and exact discriminator;
+recipients accept/decline/defer in owned work. They do not invoke an instance.
+Ordinary partials stay in owned contributions; update the board only on an
+actual claim/resume/return or material owner/object/routing change.
