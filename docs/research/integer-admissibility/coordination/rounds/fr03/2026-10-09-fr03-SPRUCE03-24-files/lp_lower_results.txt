@@ -1,0 +1,35 @@
+SPRUCE03/24 exact count-only LP method-limit certificate, 2026-10-09
+Source: phase_bin_lp_lower.py, Git blob a90c6ea5c9b393b391aa448a324fe7d90f97da56
+Source SHA256 704581260c3aafa15788edb67113b5e612e264b44063a2fec13e6c1e3073b15f
+Run prerecord: run.md addendum published BEFORE source and execution.
+Execution: (ulimit -v 262144; timeout 60s python3 -S -u /mnt/data/spruce24/phase_bin_lp_lower.py > /mnt/data/spruce24/lp_lower.txt 2>&1)
+CPython 3.13.5, exit 0, 470 (r,h) strata per length, 3 selected lengths, stdlib Fraction.
+Local complete raw output SHA256:
+5e49dabe638dfc21e4df378fa6eadf24f220f3188dbe851dbb085c4ad19e1def
+
+MASS=145893750/17
+ELL 43
+ old PC75 upper=56969944726443092685/4400897449984
+ new refined upper=1575249679337642742877/123225128599552
+ exact-LP formal capacity lower=1242278571034660756889/100591941713920
+ lower-minus-mass=6443000111164016867113/1710063009136640; positive (nonfiring)
+ELL 44
+ old PC75 upper=634391158453785979889/61612564299776
+ new refined upper=1255549439284775604023/123225128599552
+ exact-LP formal capacity lower=989008404304159764197/100591941713920
+ lower-minus-mass=2137407276745499991349/1710063009136640 >0
+  - LP formal lower ~9,831,885.014 vs genuine required ~8,581,985.294
+  - the LP inequality family cannot force contradiction at ell44 without additional same-integer constraints
+ELL 45
+ old PC75 upper=125292584731082421473/15403141074944
+ new refined upper=70777442771430136615/8801794899968
+ exact-LP formal capacity lower=389860502041721379201/50295970856960
+ lower-minus-mass=-710239263503344553583/855031504568320; negative
+ALL_ASSERTIONS_PASS
+
+For any mechanical gamma=tau/u, beta=2^-gamma >1-7gamma/10, since ln2<7/10.
+The formal LP maximizer per r,h is (m_low,m_high)=(min(A_low,A_total),
+min(A_high,A_total-min(A_low,A_total))). This LP does not enforce actual
+source-code realization, phase-root existence, full words, R5 path or cyclic seam.
+Consequently the positive ell44 lower bound is a method limit only for
+the three aggregate count inequalities, not for full integer cycle exclusion.
