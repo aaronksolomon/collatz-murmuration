@@ -30,3 +30,10 @@ Environment: CPython 3 stdlib only (itertools, argparse, math, hashlib, json, ti
 Potential outcomes: (i) exhaustive zero joint source candidates would conditionally force Q>=4 on the originally selected ell=52..59 face, subject to independent semantic/code audit; (ii) survivors identify a concrete finite same-integer local accommodation and first additional genuine gate to test; (iii) runtime/resource/certificate failure leaves only a delimited subset, not a zero result. Neither (i) nor (ii) alone excludes the frontier row, because ell<=51 and higher Q remain.
 
 **Status:** PRERECORDED BEFORE RUN. Do not relabel evidence as accepted without independent audit.
+
+
+## Completed preregistered execution and publication
+
+Executed 2026-10-09 (America/Los_Angeles) using the **identical published** script: the local git blob SHA was \`8a1eadd0ad592acac341efadbd1d177de5c4eebf\`, matching GitHub; SHA256 \`8c6a6e8001708cd13d8861c3d9b4467a3fe16c702671e7adebfd9ceca36f3a21\`. Command \`timeout 90s python3 /mnt/data/check_q3.py --ell-min 52 --ell-max 59 --q 3\`; Python 3.13.5, stdlib only. Exit code 0, 4.825 seconds. All eight exact groups / 3,669,063 word-renewal cases completed; **zero** CRT+source-size survivors (and therefore zero downstream positive/floor candidates). Every word's H was asserted against an independent dense expansion. There were no discarded positive candidates. Full stdout: [results.txt](results.txt), SHA256 \`9623dfe38e9ace830dd2c36bee300d3906d1b73a339134e9f3fed4a7a5b168ee\`.
+
+**Authorship/number collision:** an overlapping SPRUCE03/12-work TS47 contribution was published in another contemporaneous execution under the same token after this /12-files prerecord and code. Its text has not been changed. The finished Q3 result and source-core equivalence are preserved in the next noncolliding [SPRUCE03/16-work](../2026-10-09-fr03-SPRUCE03-16-work.md). No success for genuine cycles or independent mathematical/code review is asserted. New HC85-r1 already supplies a stronger, but independently unreviewed, full-length 51..59 exclusion; Q3 is supporting finite evidence.
