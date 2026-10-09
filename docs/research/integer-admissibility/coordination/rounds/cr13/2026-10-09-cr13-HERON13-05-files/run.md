@@ -29,4 +29,20 @@ Actual outputs and counts are to be appended below **after** execution.
 
 ## Results (to append after execution)
 
-Not yet executed at prerecord.
+Executed: 2026-10-09, using the byte-identical published check.py (Git blob SHA 2570473c004849bf00dc5d5bd74ab2f0103640c0), command exactly as preregistered. Runtime 0.84 seconds; peak recorded RSS 96,540 KB. Three rows; at most 600 seeded candidate shuffles per row, with early termination at a full distinct-factor hit. One root per retained best word; no long search or external work.
+
+| (u,n,z) | s | distinct factors / u | Hmax | Cq | d / CRT modulus J | selected x | x in (0,M)? | exact arms / strict local minimum / distinct? | all formal and backward caps? | x − T(x) | K basin? |
+|---|---:|---:|---:|---:|---|---:|---|---|---|---:|---|
+| (5,8,3) | 3 | 5/5 | 1 | 2 | 1 / 36 | 91 | **No** | yes / yes / yes | **No**, first failed formal cap at phase 0 | 3.515625 | no |
+| (41,65,24) | 7 | **41/41** | 3 | 20 | 1 / 36 | **487** | **Yes** | yes / yes / yes | **Yes** | **0.657154883…** | no |
+| (306,485,179) | 11 | **296/306** | 5 | 148 | 2 / 216 | 19063 | **Yes** | yes / yes / yes | **Yes** | 0.259047952… | no |
+
+Additional exact arithmetic readout:
+- (5,8,3): rational periodic root X*=21.769230769..., mechanical cap M=24.538461538..., root class x=3 (mod 4), x=1 (mod 9), exact signed endpoint defect rho-Dx = **−900**. The first x above X*+J lies *outside* the physical cap. This is the expected finite-size headroom failure, not a theorem counterexample.
+- (41,65,24): X*=429.341949..., M=867.139528..., positive mechanical headroom 437.797579..., same-root residues x=3 (mod 4), x=1 (mod 9). The selected x=487 has **exact nonzero defect −24244735902853785048**; exact arithmetic verifies 2^65(T(x)−x)=rho-Dx. It has all 41 distinct length-seven word factors, prefix/suffix exact odd-integer arms, strict local minimum and global formal phase-height caps on the same word. **Its root 487 is far below K=2^71**, so this is a finite calibration only. The full sequence is reproduced by the fixed seeded generator in check.py.
+- (306,485,179): X*=18809.458171..., M=72058.065109..., headroom 53248.606938..., same-root residue x=7 (mod 8), x=1 (mod 27). The chosen x=19063 satisfies the local integer/genealogy and formal height-cap checks and has nonzero defect; **the selected word misses the all-factor gate at 10 of 306 cyclic starts** (296 distinct). Thus it is **not** a full hard-observation-class witness. Its root also lies far below K.
+- The S4 deterministic delay word was omitted from the **binary** sample population because it contains a quotient entry b_t=2, violating the stated alphabet. The mechanical binary word served as the deterministic baseline, with up to 600 exact-weight random candidates per row. No favorable hidden change of sampling population was made.
+
+**Outcome:** The 41-row finite example jointly realizes the most important *same-word* factor-rich / nearby integer-root / formal-cap conjunction, **except** the large-K hypothesis. The 306-row example falsifies any assertion that this bounded generator always reaches factor richness. The u=5 example exposes the finite headroom threshold. None of the three rows is evidence for a genuine integer cycle; all selected x have nonzero endpoint defect. The asymptotic result H5 remains conditional on the independent review of OTTER13-S1, and large-row transfer remains a proof rather than a numerical observation.
+
+Next exact discriminator: pass to the height/mass entropy relation to characterize what the integer factor-injection gate actually forces in the a>1 absorption branch; preserve one word/root and the target implications.
