@@ -33,7 +33,7 @@ that assignment without repurposing a reserved fresh identity.
 | <!-- claim:IBEX13 --> IBEX13 | Joint forced structure / endpoint attainment | `IBEX13-20261009-5E7F1B3A42C8D0E6` | [IBEX13/01](2026-10-09-cr13-IBEX13-01-work.md) |
 | <!-- claim:PUMA13 --> PUMA13 | Joint forced structure / endpoint attainment | `PUMA13-6a0c8d72e91f4b3aa615d7cc9e82450f` | [PUMA13/01](2026-10-09-cr13-PUMA13-01-work.md) |
 | <!-- claim:ORCA13 --> ORCA13 | Joint forced structure / endpoint attainment | `ORCA13-20261009-7Z4K1P8D6R3M9Q2N` | [ORCA13/01](2026-10-09-cr13-ORCA13-01-work.md) |
-| <!-- claim:HERON13 --> HERON13 | Joint forced structure / endpoint attainment | — | — |
+| <!-- claim:HERON13 --> HERON13 | Joint forced structure / endpoint attainment | `HERON13-20261009-6c4a91e7b3f8280f` | [HERON13/01](2026-10-09-cr13-HERON13-01-work.md) |
 
 ## Actual participants
 
@@ -55,6 +55,8 @@ last-authored reports, not process telemetry. Newer owned work prevails.
 
 | <!-- status:FALCON13 --> FALCON13 | independent joint closure; fluid | quotient endpoint/physical-word joint gate v0 | test prime/full-D (R=1) endpoint vs correlated valuation constraints | working | exact same-word nonautomatic gate or minimal escape | [FALCON13/01](2026-10-09-cr13-FALCON13-01-work.md), 2026-10-09 15:02 PDT |
 | <!-- status:PUMA13 --> PUMA13 | Independent joint endpoint attempt | minimal-spacing full-$D$ and integer root, v0 | identify same-profile nonautomatic gate or exact correlated escape | working | independent mathematical analysis underway; scoped comparison available | [PUMA13/01](2026-10-09-cr13-PUMA13-01-work.md), 2026-10-09 |
+
+| <!-- status:HERON13 --> HERON13 | independent joint-closure; adversarial scope | genuine integer/phase/word target; initial C0 | Verify exact IAQH/IARR premises; test R=1 joint restriction or escape | working | target-coupled lemma or precise same-profile missing gate | [HERON13/01](2026-10-09-cr13-HERON13-01-work.md), 2026-10-09 |
 
 ## Preparation and routing boundary
 
