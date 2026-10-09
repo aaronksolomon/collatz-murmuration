@@ -268,3 +268,93 @@ sampled legal interior completions (and all
 other completions respecting the same corridor),
 not generic cycle exclusion; nonfiring reveals
 the exact surviving root/CRT compatibility.
+
+
+## Third completed registered run — boundary pinch and proper two-word certificate
+
+Command: \`python3 /mnt/data/probe_bison13_boundary_pinch.py\`,
+Python 3.13.5 standard library, exact big integers.
+The local copy is an independently transcribed equivalent
+of the GitHub-owned source script and does not claim
+byte-identical Git blobs; local file SHA256
+\`863b3a65f07f27287cd05c7c25a96d87f0992f13dd3574aaae71338d11fcfe9d\`.
+No new sampled row or random search was used.
+
+Reproduced ORCA word #2, exact hash
+\`a0f94d16a52bbfb5ecd51d1040685c70d67313f100472d6cd4ae221fb9ae4863\`,
+canonical rotation 53, physical $(H_{\max},L_{\max})=(26,78)$
+and all original **79/79** actual R4 factor-height bands.
+
+Designated *original* middle two quota blocks
+$t_{\mathrm{orig}}\in[459,1377)$ map by the **same**
+canonical rotation to precisely 918 interior
+phase indices. All their quotient heights satisfy
+$H_t\ge12$, so the preregistered lower corridor
+$h_*=9$ holds. Boundary has 918 phases.
+Compute exact FALCON13-BNP1:
+$P_\partial=\sum_{t\notin I}2^{E_t}3^{u-1-t}$,
+$U_I=\sum_{t\in I}2^{m_t-r_t-3h_*}3^{u-1-t}$,
+confirm $0<\rho-P_\partial\le U_I$.
+
+**Numerical results, with decisions established by exact integer comparisons:**
+
+- $D$ has 2903 bits, $U_I$ has 2891 bits,
+  $U_I<D$, $U_I/D\approx0.0001565606815506176$.
+- $\lfloor P_\partial/D\rfloor=242$;
+  the **only possible physical integer endpoint** among
+  all completions respecting this same boundary and
+  corridor is $x_\partial=243$.
+- $Dx_\partial-P_\partial>U_I$
+  (normalized residual $\approx0.979440912322568$,
+  vs upper width $\approx0.00015656$).
+  Therefore **no integer endpoint in this
+  entire boundary/corridor completion fiber**.
+- Independently the **same** boundary's length-two
+  forward/guarded backward CRT is
+  $x\equiv7\pmod{216}$, while
+  $243\equiv27\pmod{216}$; this also rejects
+  the unique candidate, but it is a
+  projection of the same endpoint target,
+  **not a second independent divisibility charge**.
+- The near-rational-root BISON09 witness
+  $x=223$ fails the stronger **physical partial-root
+  lower bound** $x>P_\partial/D$ even though
+  its full formal near-return is small.
+
+**Properness:** The *first* interior canonical adjacent
+binary pair $(b_{412},b_{413})=(1,0)$ was swapped
+to $(0,1)$, preserving exact row/gap gcd,
+canonical legal nonnegative heights, the entire
+boundary $E_t,H_t$, the interior lower corridor
+$H_t\ge9$, the fixed $\rho_{\rm mech}$,
+and hence the same **$P_\partial,U_I$ and unique-root
+nonattainment certificate**. The second distinct word
+has SHA256
+\`6e2ffd4e0525355d6e9d71a2e70b19b64f9fdb5514fac767d776034fdd57169b\`.
+Its full numerator differs exactly by
+$-7\cdot2^{E_{413}-3}3^{u-414}\ne0$,
+so the partial observation is genuinely lossy.
+Crucially the swapped word **also passes all 79/79
+exact physical-height R4 factor bands**.
+Thus the rejecting boundary certificate is
+valid simultaneously for at least two
+different same-row fully factor-compatible
+legal words, without using their different
+interior full numerators in its decision.
+
+**Scientific scope:** a finite high-height,
+large-$D$ factor-compatible partial-fiber certificate
+on a single genuinely absorbed $a=3,R=1$ row,
+**not** a new theorem excluding hypothetical
+large-period Collatz cycles beyond their
+existing integer-state minimum/basin;
+neither this row's $x_\partial=243$ nor
+the two rational candidates satisfy the
+required $2^{71}$ actual-cycle state basin.
+FALCON13-BNP1 supplies the analytic interval
+principle; this probe demonstrates its
+properness and its interaction with the
+strongest finite full-factor/root carrier.
+The hard missing implication remains
+coverage of every possible genuine-target
+boundary cylinder at unbounded scale.
