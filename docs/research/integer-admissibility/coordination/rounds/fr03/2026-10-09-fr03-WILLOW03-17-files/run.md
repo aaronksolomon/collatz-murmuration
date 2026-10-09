@@ -14,6 +14,9 @@ Resource cap: 14 lengths; r<=47, Q<=14, h<=9, 56 cells, degree-six rational poly
 
 **Comparison/limitations.** Original actual ARR population and canonical mass/phase are retained. WILLOW03/08 (coarse r-dependent height) is the strict baseline; results with a value below the compulsory strict floor are **candidate selected-length exclusions pending independent source-injection and rational arithmetic review**, not full cycle exclusion. The root/head and \(\ell\le49\) branches, and full global shared-path/closure, remain open.
 
+
+**Pre-execution mathematical precision correction:** at q=0, exp(-a q/u)=2^{-q/u}=P6(0)=1; the inequalities in the phase-cap statement are weak (<=) at zero and strict for q>0. The actual nonroot canonical source weight inequality remains strict throughout, so summation still yields a strict mass ceiling. No run has occurred before this correction.
+
 ## Actual execution record
 
 Pending.
