@@ -1,0 +1,67 @@
+# SPRUCE03/33: exact closed source/endpoint word-capture bound output.
+# Prerecorded run.md + source capture_short.py (git blob 1b15a184a32a7df9b73cf2f43be8170506381d13).
+# Actual local Python3.13.5 -S, 30-second cap, stdlib only, exit 0.
+# Executed source SHA256 aab62900766f6d372a410723d8daff39b11e3b39173f7593d20737fedba35aa8
+# Full local stdout SHA256 d202458fec934219e67c887f9deff543896f224371ea61a031a46d66fc89fc56
+# This file preserves all exact per-length and all critical per-Q fractions; the full stdout remains container-local.
+# B is an upper on the UNCAPTURED original genuine ARR source canonical mass.
+# Compulsory mass threshold L = 145893750/17.
+
+ell=20 cases=485 B=11138573537665/8 strict=NO
+ell=21 cases=455 B=2051657321119/8 strict=NO
+ell=22 cases=425 B=757780792083/16 strict=NO
+ell=23 cases=394 B=8758146084 strict=NO
+ell=24 cases=363 B=13010037983/8 strict=NO
+ell=25 cases=332 B=4846067759/16 strict=NO
+ell=26 cases=300 B=1787603321/32 strict=NO
+ell=27 cases=268 B=19806041/2 strict=NO
+  Q=0 upper=100369
+  Q=1 upper=463590
+  Q=2 upper=878094
+  Q=3 upper=1271592
+  Q=4 upper=2411640
+  Q=5 upper=2378754
+  Q=6 upper=2661939/2
+  Q=7 upper=1068012
+ell=28 cases=236 B=12970097/8 captured_gt=946658351/136 strict=YES
+  Q=0 upper=17171
+  Q=1 upper=65072
+  Q=2 upper=141694
+  Q=3 upper=361340
+  Q=4 upper=1793505/4
+  Q=5 upper=302064
+  Q=6 upper=2284359/8
+ell=29 cases=203 B=1879269/8 captured_gt=1135202427/136 strict=YES
+  Q=0 upper=2325
+  Q=1 upper=10150
+  Q=2 upper=39150
+  Q=3 upper=130355/2
+  Q=4 upper=220255/4
+  Q=5 upper=504339/8
+ell=30 cases=170 B=462061/16 captured_gt=2326444963/272 strict=YES
+  Q=0 upper=351
+  Q=1 upper=2730
+  Q=2 upper=27435/4
+  Q=3 upper=7750
+  Q=4 upper=179025/16
+ell=31 cases=137 B=2882 captured_gt=145844756/17 strict=YES
+  Q=0 upper=92
+  Q=1 upper=465
+  Q=2 upper=1581/2
+  Q=3 upper=3069/2
+ell=32 cases=103 B=1759/8 captured_gt=1167120097/136 strict=YES
+  Q=0 upper=61/4
+  Q=1 upper=52
+  Q=2 upper=1221/8
+ell=33 cases=69 B=733/64 captured_gt=9337187539/1088 strict=YES
+  Q=0 upper=53/32
+  Q=1 upper=627/64
+ell=34 cases=35 B=39/128 captured_gt=18674399337/2176 strict=YES
+  Q=0 upper=39/128
+TOTAL_TERMS=3975
+STRICT_LENGTHS=28,29,30,31,32,33,34
+
+# If 35<=ell<=44, 8(ell+Q)>=280>=3h+252 (max 279) so all selected sources are captured.
+# Therefore for ANY genuine selected ell in 28..44, compulsory captured mass > 946658351/136.
+# Limit: ell<=27 has no positive mass implication from this relaxed counting certificate.
+# No complete row exclusion, source/code occupancy, root/head/ARR coverage beyond the selected-actual hypothesis, or cyclic seam is established.
