@@ -1,0 +1,9 @@
+source_sha256=a9d720bf6d3d50a517261033defc502358e860170fb8ccdfb801fa7934d14199
+ell=48 lower_X=2361183241434822606848 upper_X_exclusive=38685626227703317962686464
+Q=0 rmin=23 rmax=47 compositions=1 exact_combos=25 X_in_global_root_range=0
+Q=1 rmin=24 rmax=47 compositions=48 exact_combos=1152 X_in_global_root_range=0
+Q=2 rmin=26 rmax=47 compositions=1176 exact_combos=25872 X_in_global_root_range=0
+Q=3 rmin=28 rmax=47 compositions=19600 exact_combos=392000 X_in_global_root_range=0
+TOTAL_exhaustive_triples=419049 expected=419049 full_word_source_candidates=0 candidates_with_3_unit_and_floor=0
+PASS source-cylinder and complete word coverage assertions
+STRICT_EMPTY_ROOT_ENVELOPE: no ell48 genuine ARR complete reset block with Q<=3
