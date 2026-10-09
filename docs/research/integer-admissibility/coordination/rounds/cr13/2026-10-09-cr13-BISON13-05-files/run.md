@@ -78,4 +78,21 @@ full-R4 absorption family follows from samples.
 
 ## Outcome
 
-Pending before running.
+## Completed bounded run, 2026-10-09
+
+Executed the deterministic closed panel with Python standard library. Exact runnable code is preserved in [probe_bison13_shadow.py](probe_bison13_shadow.py).
+
+Absorbed a=3, Q=C=7, R=1 row pairs (u,n) tested:
+(246,390), (282,447), (564,894), (600,951), (846,1341), (882,1398).
+At each row exactly 12 canonical primitive exact-gcd-3 words were tested.
+
+- 72 absorbed legal words and 216 full-time, two-direction exact band/seam checks; no mismatches.
+- 144 valid same-word, same-root short positive odd-integer CRT history pairs, all with nonzero exact endpoint defect.
+- **Zero of 72 words** passed the full numerical IAQH-R4 past-factor distinctness tests at every occupied physical height cutoff.
+- All 2 original a=1 control profiles passed both full-time L8 bands and their exact seams.
+- An additional exact cross-product check verified relative seam error below 16/u at all 42 and 307 phases of control rows (41,65) and (306,485) respectively.
+
+First absorbed R4 falsifier: (u,n,z)=(246,390,144), sample zero, primitive quotient bits, Lmax=26; CRT local root x=367, modulus 72. At actual physical height cutoff h=4 and depth s_h=10, phases 13 and 234 have the identical cyclic past quotient factor `0000000100`. Hence the same word passes local integer arms but fails this necessary full actual-integer-history language gate. No actual integer cycle is asserted.
+
+These are **finite controls below the 2^71 basin**, not an asymptotic exclusion or probability statement. The first omitted hard transfer is a factor-rich same-word carrier respecting complete R4 in the nontrivial absorption branch; scalar Cq abundance is insufficient. Numerical validation is not independent semantic review of L8–L10.
+
