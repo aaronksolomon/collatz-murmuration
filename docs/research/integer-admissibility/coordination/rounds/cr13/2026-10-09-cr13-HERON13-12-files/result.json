@@ -1,0 +1,67 @@
+{
+  "source": "exact frozen same-word witnesses",
+  "checked_rows": 2,
+  "results": [
+    {
+      "u": 41,
+      "k": 24,
+      "s_shells": [
+        7,
+        8,
+        9
+      ],
+      "collisions": [
+        0,
+        0,
+        0
+      ],
+      "root_cap_floor": 867,
+      "Hmax": 2,
+      "tests": [
+        {
+          "integer_root": "487",
+          "x_minus_periodic_root_approx": -14.198518804,
+          "max_abs_seam_gap_approx": 1.196015589,
+          "gap_lt_one_cuts": 41,
+          "two_integer_cuts": [],
+          "nonclosing": true
+        }
+      ]
+    },
+    {
+      "u": 306,
+      "k": 179,
+      "s_shells": [
+        11,
+        12,
+        13
+      ],
+      "collisions": [
+        0,
+        0,
+        0
+      ],
+      "root_cap_floor": 72058,
+      "Hmax": 2,
+      "tests": [
+        {
+          "integer_root": "37423",
+          "x_minus_periodic_root_approx": -4746.302037448,
+          "max_abs_seam_gap_approx": 37.757708139,
+          "gap_lt_one_cuts": 0,
+          "two_integer_cuts": [],
+          "nonclosing": true
+        },
+        {
+          "integer_root": "42175",
+          "x_minus_periodic_root_approx": 5.697962552,
+          "max_abs_seam_gap_approx": 0.045328343,
+          "gap_lt_one_cuts": 307,
+          "two_integer_cuts": [],
+          "nonclosing": true
+        }
+      ]
+    }
+  ],
+  "pass": true
+}
