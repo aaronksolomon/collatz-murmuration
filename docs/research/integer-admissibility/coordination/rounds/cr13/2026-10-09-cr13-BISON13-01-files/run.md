@@ -38,4 +38,25 @@ here; no large output or artifact necessary.
 
 ## Results
 
-Pending; prerecord only.
+Run completed 2026-10-09, local Python 3.13.5 standard library. No
+installations, network activity or paid/external tasks. The script created
+sample legal nondecreasing service vectors from the declared parameter rows,
+applied all four sign combinations and distances $1\le d\le4$, checked
+full-vector legality, computed IAQH-R7 mass directly and compared both
+modular factor predictions and exact integer four-sign identities.
+
+- Cycle-facing parameter rows: 168 ($5\le u\le26$, $1\le a\le5$, $1\le k\le8$; $z=ak<u$, $D>0$).
+- Sampled legal service schedules: 16,800 (up to 100/row).
+- Legal paired edits checked for modular criterion: 246,719; mismatches: **0**.
+- Modularly invariant paired edits encountered: **0**. This sparse
+  sample supplies no uniform nonexistence claim.
+- Four-sign exact **integer factorization** checks in a second
+  deterministic sampling pass: 7,445; mismatches: **0**.
+- Modular absorption panel $2\le a\le15,\ 1\le u\le72$:
+  16 $(a,u)$ absorption hits, all $a$ odd and $u$ even; no counterexample.
+  Observed hits: $a=3$ with $u=6,12,\dots,72$;
+  $a=5$ with $u=30,60$; $a=9$ with $u=36,72$.
+  These are residue checks without asserting $D>0$ for each $k$.
+- The mathematical proofs in work 01 do not depend on the finite panel.
+  No attempt to enumerate actual positive integer cycles was made.
+
