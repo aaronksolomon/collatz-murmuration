@@ -29,3 +29,17 @@ The first declared bounded command **aborted with exit nonzero**, before produci
 **Before the one corrective rerun**, restrict using the accepted \(N(L,Q)\) inventory to \(Q<L\), where its first crossing index is at least 1 and the accepted formula is well-typed. When the genuine actual positive run crosses H but \(Q\ge L\), **do not apply a questionable stopped-count bound**; fall back to the already valid full-word parity-cylinder upper \(U_{\rm word}\). Distinguish these skipped high-excess cases from genuinely un-captured \(E<H\) in output. This is a conservative target-including relaxation on the unchanged \(1\le\ell\le44\) domain, not an enlargement or mathematical assertion that these words do not exist. The anticipated all-captured \(33\le\ell\le44\) region also has \(Q<L\) throughout, to be explicitly asserted in the rerun.
 
 The script was corrected locally only after recording the aborted exception; run once more with exactly the same bounded command and resource limits. Preserve the corrected script, full output, and outcome. No new network, installation, paid job, or trajectory generator is authorized or invoked.
+
+
+## Corrected bounded run: completed exact outcomes (2026-10-09)
+
+After the first **failed** run and the explicit amended conservative code-domain preregistration above, executed the same bounded local Python command once more, exit **0**, no packages, external/paid services, trajectory enumeration, unbounded workload, or permission expansion. The corrected **executed source bytes** were published at [combined_capture.py](combined_capture.py), Git blob \`887134e8eec545725164578d883006fc202d4018\`, with local SHA256 \`d8f5050dcde5649caff38f40d86cb43e0824aeeb8d01a65b7204c0f153ff5aaa\`. The complete local stdout JSON path is \`/mnt/data/fr03_willow03_35/results.json\`, SHA256 \`5d7dda5040c0af8a7fab04b91eef5a4556934b7f79fafe6aba3562e3e1eea67e\`. All 44-length compact decision rows are committed in [results.csv](results.csv).
+
+The test asserts:
+- all \(33\le\ell\le44\) captured at \(H=h+70\) on the real full positive word and within \(Q<L\), so no stop formula extrapolation;
+- corrected accepted \(N(41,8)=843944\);
+- concrete ell44 old full-word admissible label \(r=23,h=6,Q=2\) now excluded because \(N(53,2)=352<T'_{44}=403\).
+
+**Nonfiring branch:** despite that strict label rejection, all 44 live selected lengths retain some **formal necessary-capacity** label; the ell44 first surviving excess-two label has stopped cap \(N(56,2)=406\ge403\) at \(r=23,h=9,Q=2\). On ell44 the stopped-only intersection rules out 222 more \((r,h,Q)\) formal labels (1253 remain). On ell1–13, some code cases remain conservatively untested when \(Q\ge L\), while on ell1–32 others have \(E<H\); none is treated as impossible. The original selected full integer/root/head/shared path remains unconstructed and the genuine cycle is **not excluded**.
+
+The mathematical target-transfer proof and precise deficit are in [WILLOW03/35-work](../2026-10-09-fr03-WILLOW03-35-work.md). The conclusion is author-proved/finite-checked but **independent semantic review pending**. It must not be multiplied as an independent mass loss with SC3, PC75, or any unrelated witness population.
