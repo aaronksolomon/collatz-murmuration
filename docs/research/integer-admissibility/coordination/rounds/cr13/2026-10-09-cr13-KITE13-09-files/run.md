@@ -22,3 +22,31 @@ Pending.
 Second exact check, using the SAME deterministic seed, row list, sampled legal words, and limits (no added trials): compute `s_h=min{s:3^s>=2^(h+1)M}` independently for h=0,1,2. A word passes the **entire low-height factor-injection package** iff for EACH h in {0,1,2}, all cyclic length-s_h past factors at phases with H_t<=h are distinct. Record for each row: all-phase s2 distinct count, three-height-package passing count, packet-pass profiles rejected by the previously preregistered height<=1 ternary residue-placement predicate, and one exact same-word first-failure witness. The suffix modular residue formula, state cap and sample budget remain unchanged.
 
 Use a separate local `/mnt/data/kite13_residue_placement_levels.py` derived from the owned fixed-seed generator, and mirror it to `KITE13-09-files/placement_levels.py`. Any absence of a packet-qualified word is an inconclusive small-panel outcome, not a claim that the sieve is independent of full factor injection. No new runtime authority is requested.
+
+## First and corrected exact run outcomes
+
+The original fixed-seed 2000/150 sample (source [placement_probe.py](placement_probe.py)) tested all-`u` cyclic factor uniqueness at **only the maximum depth** `s_2` and then height≤1 ternary residue placement. It gave:
+- (u,n)=(41,65): `s_2=9, r=8, 3^r=6561`; 753 of 2000 sampled height≤2 words had all 41 length-9 factors distinct; **all 753** failed at least one height≤1 ternary window. This is a **weaker factor test**, NOT the full R4 packet; the first trial's word `00000110110111100101011100110101011110111` fails the height-one shorter-depth injection and is **not** a fully qualified witness.
+- (u,n)=(306,485): `s_2=13, r=12, 3^r=531441`; 0 of 150 sampled profiles had all 306 length-13 factors distinct. Inconclusive for the residue check on that row.
+
+The second preregistered, same-seed, same-budget rerun, source [placement_levels.py](placement_levels.py), **correctly enforces all three actual R4 distinct-factor tests**, each only among the phases with `H_t<=h` at that phase's own `s_h`:
+
+| (u,n) | (s0,s1,s2) | Max-depth distinct | Entire three-height package | Full-package residue failures | Full-package residue survivors |
+|---|---|---:|---:|---:|---:|
+| (41,65) | (7,8,9) | 753 / 2000 | **217** | **217** | **0** |
+| (306,485) | (11,12,13) | 0 / 150 | 0 | — | — |
+
+Among the 753 first-row max-depth cases, **382** failed the height-0 test and **444** failed the height-1 test (overlapping categories). Thus the number **217**, not 753, is the legitimate complete-factor-versus-residue comparison.
+
+**Exact same-word first full-qualified falsifier** (41 phases, `u=41,n=65,k=24,D=420491770248316829`):
+- deterministic trial index `4` (zero-based), gap word `b=00101011001101001011110101010011011101111`, all bits 0/1, canonical legal height `H_max=2`, terminal `H_41=0`, weight 24, primitive (gcd(41,24)=1).
+- low-height populations: 8 phases with H=0, 35 with H<=1, 41 with H<=2.
+- all low-height factor populations inject at their **correct respective lengths** 7, 8, 9; nevertheless **19** low-height phases fail the extra state-residue/cap test.
+- first failure: phase `t=0,H_0=0`, `r=8`, least positive ternary state residue `2026 mod6561`, while the true necessary strict cap is
+`X_0 < 2M = 729250070146591099870 / 420491770248316829 ≈1734.3`. Exact rejection:
+`2026 * 420491770248316829 >=729250070146591099870`.
+- No integer root/endpoint was asserted for this rational legal word. This is a **proper additional same-word necessary test** beyond the three **factor uniqueness** tests on this finite row, but the phase residue arises from the already-known backward congruence (XRS-R30a/CC composition), not an independent closure identity.
+
+The exact numerical first-failure witness and code are preserved. No universal conclusion is warranted from 217/217 sampled rejections. In particular, the 306-phase trial never entered the full-packet population. **Next proof debt:** show whether *every* valid zero candidate (not merely this finite random subpopulation) must incur at least one rejected residue/height window, while retaining genuine near-critical, full-D, prime if relevant, and middle integrality. A small-row finding is not a scale-transfer theorem.
+
+**Implementation note:** the first run and rerun use the identical RNG algorithm/seed/profile order. Two separate source files `placement_probe.py` and `placement_levels.py` reproduce their respective tests. Initial local rerun encountered a pure Python import-name mismatch when porting source to the owned files; it was corrected before the successful exact rerun, with no change to the sample domain, logic or budget.
