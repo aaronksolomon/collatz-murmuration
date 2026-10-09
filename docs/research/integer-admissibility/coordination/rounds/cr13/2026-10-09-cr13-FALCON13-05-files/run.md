@@ -1,0 +1,12 @@
+# CR13 FALCON13/05 — preregistered bounded exact arithmetic and sparse-height transfer checks
+
+Date: 2026-10-09 America/Los_Angeles; FALCON13 continuation. Resource authority: CR13 local AGENTS and 2026-10-09 board update explicitly permit bounded research tests with prerecord.
+
+**Theory question**: For a genuine absorbed \(a>1,R=1\) positive integer cycle with \(X_t>2^{71}\) and quotient \(H_{\max}\le2\), can the SP2 exact legal-language bound and integer past-factor injection exclude all asymptotic rows with \(\eta=n-u\log_23\ge u^{-7/5}\)? Which sparse-height transfer \(h=3,4\) can attain growth above \(\sqrt3\) near \(\beta=(\log_2 3-1)/3\)? A positive finite growth bound is a *local method-capacity check*, not a single globally factor-rich word or integer cycle.
+
+**Before execution:**
+1. Exact integer comparison \(39^{12}\) versus \(4^{12}3^{25}\), and decimal \(\psi(1/5)\), \(\frac{12}{25\ln3}\ln(39/4)\), critical exponent \(5\ln3/\ln(39/4)-1\).
+2. Python 3 stdlib only (no packages, calls, installations or external jobs), construct \(T_0^{(h)}\) with rows \(i\) and columns \(j\) indicating \(0\le j\le i\), and \(T_1^{(h)}\) indicating \(0\le j\le i+1\) on \(h+1\) states, for \(h=2,3,4,5\). For rational slopes \(\beta\in\{19/100,39/200,1/5\}\), construct 3 mechanical words of length 100–300 using phase \(x=0\), sample products of sizes 10,20,40,60 (plus 5-period block for \(\beta=1/5\)); compare the positive-matrix Perron per-letter growth by bounded nonnegative rational vector iteration 80 steps and/or integer interval Collatz-Wielandt bounds. The output is deliberately **finite samples**, not uniform mechanical-factor coverage.
+3. Optionally inspect all distinct mechanical factors of length L=15 on rational \(\beta=39/200\) by generating all phases \(x=j/200\), \(0\le j<200\), and report minimum/maximum matrix row sums for \(h=2,3,4\). This is exact only at that one rational slope; do not extrapolate to the irrational critical density.
+
+**Limits and environment:** Python 3 stdlib; at most 4 heights, 3 slopes, 4 lengths, 80 vectors per product, all matrix dimension <=6, total <=200,000 small arithmetic operations and integer sizes <1000 digits; abort and report if exceeded. No network from execution. Store exact code and full exact integer inequality and bounded summaries here. Negative findings should trigger a changed mathematical route, not unprincipled constant tuning. Semantic audits remain proofs written separately in owned /05 work.
