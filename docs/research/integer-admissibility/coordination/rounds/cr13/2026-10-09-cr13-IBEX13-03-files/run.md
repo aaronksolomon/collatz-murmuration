@@ -44,3 +44,13 @@ For the six rows with `s<u`, legal profiles exist with `p_b(s)=u`; in particular
 Every tested mechanical factor satisfied the preregistered polynomial boundary envelope; there were no arithmetic/grammar bound failures. The actual large-row C1 consequence follows, if correct, from the analytic growth exponent and the imported same-profile R4 injection, not from this table.
 
 **Source preservation:** the executable code is [ibex13_h3_audit.py](ibex13_h3_audit.py). There is no external dataset or untracked long-run output on which the mathematical claim depends.
+
+## Supplemental prerecord — exact-gap height-three strengthened connector H3b
+
+**Created before execution:** 2026-10-09 America/Los_Angeles, same active IBEX13 invocation. **Theory question:** Can the height-three transfer bound be sharpened from odd a>=5 to odd a>=3 by respecting the exact `s-m` zero mass of each length-s mechanical factor? Candidate positive vector `(1/24,1/4,1,1)`, all internal gaps g>=4, and `T1*T0^g*w <= ((g+3)^3/25)*w`. Under beta<=1/5, exact number of m one-symbols gives a sharpened Jensen exponent `Psi(beta)=beta*ln(((1/beta+2)^3)/25)`. Test polynomial coefficients and finite factor grammar; do not mistake finite positive words for endpoint hits.
+
+- **Bounded domain:** exact rational matrix inequalities for integer g=4..200, plus beta=1/5 rational constant certificate `(343/25)^2 < 3^5`. Local mechanical factors at `u in {25,30,36,41,42,48,54,60,66,72,78,84,90,96,102}`, `k=floor((log2(3)-1)*u/3)+1` provided `k/u<=1/5` and `D=2^(u+3k)-3^u>0`. Evaluate at `s=ceil(log_3(2^12 M))` when s<u; exact local grammar `1^T product(T_c)1`, not exhaustive full-word integer cycles. At most 15 rows; report failure or largest grammar count and boundary s.
+- **Command/environment:** Python 3.13 standard library only; `python3 ibex13_h3b_audit.py` on local copy of owned source. No external resources, installations, network or background work. Stop after 200 g values/15 rows; target under 20 seconds.
+- **Evidence:** preserve the script and exact pass/fail outputs; any discrepancy with H3b supersolution halts dependent theorem. A non-firing small-row certificate is reported as such. No claim about actual prime-D family or all-cycle exclusion.
+
+**Status:** supplemental test preregistered; execution not yet performed.
