@@ -15,4 +15,21 @@ Sources: [FR02 accepted R6](../fr02/2026-10-08-fr02-CPR1-01-files/results/FR02-r
 
 ## Outcome
 
-Pending execution.
+Executed once, 2026-10-09, with the registered Python 3.13.5 command and parameters; exit status zero. Locally executed code Git blob \`d06693ab6e28a5d61c7a9fcb6508357c35464789\` matches the verified remote script. Exact rational data, including each Q slice, are in [summary.json](summary.json); source and all figures are preserved. The /07 result is not overwritten.
+
+| Selected ell | Joint exact-capacity upper (approx.) | Status vs compulsory >8,581,985.294 |
+|---:|---:|:---|
+| 53 | 26,360,698.56 | survives the upper bound |
+| 54 | 20,446,241.51 | survives |
+| 55 | 15,329,718.13 | survives |
+| 56 | 11,646,517.43 | survives |
+| 57 | 8,360,714.1196875 | **below compulsory** |
+| 58 | 6,027,883.16140625 | **below** |
+| 59 | 4,593,746.4746875 | **below** |
+| 60 | 3,289,976.20015625 | **below** |
+| 61 | 2,394,197.571875 | **below** |
+| 62 | 1,595,135.4540625 | **below** |
+| 63 | 1,068,749.519375 | **below** |
+
+The first positive-run stopping index never exceeds 27 (and <=25 on ell>=57), so the complete chosen length always extends past stopping in this domain. The winning ell=57 exact cap is \(8\,360\,714.1196875\), separated from \(583575000/68\) by >221,271.17. These are **candidate conditional selected-length exclusions** pending independent semantic review of the FR02 stopped-code injection at new lengths and the same-root/cell/height/weight transfer; no full fixed row or S129 head is excluded. A further exact 55-cell mechanical-placement restriction, rather than scalar retuning, is the next sound discriminator. No unregistered search or installed software.
+
