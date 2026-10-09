@@ -358,3 +358,41 @@ strongest finite full-factor/root carrier.
 The hard missing implication remains
 coverage of every possible genuine-target
 boundary cylinder at unbounded scale.
+
+
+## Fourth prerecord — multiplicity of the *same* zero-free boundary fiber
+
+Before any further computation, use the **same** original ORCA
+word #2, canonical rotation 53 and existing 918-phase
+interior I. Count only positions $i$ with $i,i+1\in I$
+and $(b_i,b_{i+1})=(1,0)$; call their count $m$.
+These adjacent $10$ pairs are automatically disjoint
+and the local swaps $10\to01$ commute.
+Compute the count with one O(u) pass, **do not**
+enumerate any $2^m$ words.
+
+Mathematical prediction (separately proved):
+each subset of these disjoint swaps produces a
+different binary quotient word with the same
+total k, same legal canonical cut, boundary
+heights/exponents and interior floor $H\ge9$.
+Its numerator lies in the same interval of
+width $U_I<D$, and every different subset
+has a distinct exact numerator by earliest
+two-adic differing phase. Therefore all
+$2^m$ endpoint residues are pairwise
+distinct modulo D, nonzero, and excluded by
+the one shared FALCON-BNP1 certificate.
+This claims **factor-band passage only for the
+two explicitly verified words**, not automatically
+for the entire $2^m$ class.
+
+Execute once with the already published deterministic
+generator/checker, Python3 standard library, at
+most 918 adjacency tests and no new row/word
+sampling, paid/external execution or exhaustive
+enumeration. Report m, and zero or first
+structural failure. The mathematical proof
+must separately verify swap locality,
+nonnegative heights and residue injectivity;
+the count alone does not prove the general lemma.
