@@ -1,0 +1,13 @@
+# SPRUCE03 ell51 original genuine ARR source-first bridge check, 2026-10-09
+# Preregistered in run.md before source dual_bridge51.py and execution.
+# CPython 3.13.5, integer arithmetic only, exit 0, no candidate root/head/phase assumed.
+# script SHA256 b30ebadd90bbef5fecae617f6f6314332c2635ec51340497647aa40b05f1eb23
+# raw log SHA256 17bab3bec5bd23764220a1bcd28c07dda97e40647536ffdffbdb99c7e0ef1bb3
+ell,Q,r_min,r_max,ordered_words,tests,nonempty_physical_classes,possible_source_lifts
+51,0,25,47,1,23,0,0
+51,1,26,47,51,1122,0,0
+51,2,28,47,1326,26520,0,0
+TOTAL,27665,0,0
+# Audited mathematical/source correctness remains unverified by a noncoauthor.
+# Only ell51/Q<=2 physically necessary source/complete-positive-word/following-reset parity rejected.
+# All ell<=36, all Q>=3, licensed-head/phase/source genealogy and cyclic closure remain open.
