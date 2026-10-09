@@ -13,3 +13,5 @@
 **First omitted binding to test afterward:** same root/head S129, original incoming multichange ARR ancestry and compulsory mass, deterministic following selected block on other sources, full same-cycle reset genealogy and period endpoint. A generator without these is an exact scoped method-class control only, not a generic cycle-likelihood claim.
 
 **Outcome appendix:** PENDING until executable and finite results have actually been checked.
+
+**Execution disposition (2026-10-09):** NOT RUN. Attempted to publish the matching bounded Python source before execution as required, but the repository-write operation was blocked by platform safety checks. No program or generator was executed, no codes enumerated, and no positive/negative mathematical finding or root candidate is claimed. This prerecord records a deferred proposed experiment only; any future test requires a successfully published and verified matching code source first. The analytic FR03 work continues independently in ASPEN03/14–15.
