@@ -78,3 +78,13 @@ Executed the exact owned [ibex13_h3b_audit.py](ibex13_h3b_audit.py) with Python 
 These rowwise grammar counts are **not** exhaustive enumerations of full globally legal quotient profiles and do **not** establish any integer endpoint hit. Small-row acceptance of local languages is a non-firing calibration. The claimed large-u exclusion, if sound, is proved algebraically using the growth exponent and the *same actual integer states*. The run cannot certify independent mathematical review.
 
 **No dependency claims:** H3b symbolic proof is in the owned work ledger; the test only checks its coefficients and finite local grammar. The earlier H3a test/results remain preserved, not overwritten.
+
+## Supplemental prerecord — height-four escape/broadening viability
+
+**Date:** 2026-10-09 (America/Los_Angeles), before execution. **Question:** Does the four-state entropy mechanism plausibly extend to height `H<=4` in the hardest absorbed odd-a=3, beta≈(log2(3)-1)/3 case, or does height four introduce an actual *factor-rich method survivor* that defeats this approach? This checks the requested C1/C2 fork, not a broad search.
+
+- **Domain:** two local 5x5 transfer matrices for mechanically sparse c=0/1, gap `g in {4,5,6,7,8}`, only; estimate the Perron root of `T1*T0^g` numerically with power iteration. Evaluate the heuristic growth rate `beta*ln(lambda(g))*(2/ln3)` at fixed beta=(log2(3)-1)/3, and compare against one. Values are **diagnostic**, not uniform long-word entropy bounds.
+- **Command/environment:** `python3 ibex13_h4_viability.py`, local Python 3.13 standard library (`math`, `fractions`), no network/jobs/installations, <20-second bounded run. Save the complete code and per-gap results. Report failures, scope, and missing joint height-to-middle transfer.
+- **Next branch:** if even the optimistic spectral diagnostic is >1, treat H4 as a viable **method-escape candidate** requiring a globally legal one-word construction; if <1, pursue a rigorous all-gap comparison instead of claiming an unreviewed improvement. Never infer an actual positive integer cycle from a local spectral diagnostic.
+
+**Status:** preregistered, no execution performed at the time of this entry.

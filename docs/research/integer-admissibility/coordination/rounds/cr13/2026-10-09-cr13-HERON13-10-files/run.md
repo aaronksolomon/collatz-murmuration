@@ -13,3 +13,26 @@
 ## Outcome
 
 Not run at prerecord time.
+
+
+## Actual bounded outcome — 2026-10-09
+
+Executed the preregistered standard-library Python command on an exact-byte local copy of \`check.py\`. The local Git blob SHA was verified as \`345b9e6b70d493941ab1138bd98ce4e4d96e665a\`, exactly matching the repository source.
+
+~~~text
+dyck_prefix_input_words: 255
+all_legal_test_paths: 286528
+max_paths_one_word_start: 7072
+rooted_low_end_paths: 74613
+rooted_exception_sum: 197268
+clean_input_words: 2047
+max_clean_to_bound_ratio: 2/3
+old_balanced_encoding_collision: ((0,0),(0,1))
+corrected_prefix_collision_count: 0
+450000*169**125 < 192**125: True
+observed_failures: 0
+~~~
+
+All binary input blocks of lengths 0–7, all permitted nonnegative local height paths from starts 0,1,2, all low-endpoint defect counts, and clean blocks of lengths 0–10 completed without assertion failure. **Important negative result:** the explicitly anticipated old balanced-encoding collision was reproduced; this is why HERON13/09's original proof cannot be used and HERON13/10 is the controlling correction. No counterexample to the corrected local statement was found in the declared finite domain.
+
+**Interpretation:** finite mechanical verification only. It does not certify the unbounded theorem independently, prove the quoted universal inequality for all paths, establish actual endpoint divisibility, or rule out any Collatz cycle. Independent semantic audit remains pending; full command and source are preserved in \`check.py\`.

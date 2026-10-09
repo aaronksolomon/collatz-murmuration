@@ -1,0 +1,11 @@
+SPRUCE03/17 exact closed inventory (Python 3.13.5; H_h=h+76). Genuine original ARR selected, one actual source; root+1 allowance sufficient if any root source.
+Compulsory W(A_ell)>145893750/17=8581985.294117647. All viable r,h captured; no trajectory enumeration.
+ell  eligible  exact height-local upper V76         outcome V76+1 vs compulsory
+45   237       6131860351/512                 NONFIRING
+46   233       2422530183/256                 NONFIRING
+47   225       3736527211/512                 CANDIDATE EXCLUDED
+48   217       2862067055/512                 CANDIDATE EXCLUDED
+49   212       276335553/64                   CANDIDATE EXCLUDED
+50   204       1684908095/512                 CANDIDATE EXCLUDED
+51   196       1300005725/512                 CANDIDATE EXCLUDED
+The published stopped_hlocal.py contains all 7 original 45..51 cases and detailed renewal bins for 49..51; source Git blob identity independently verified against the executed local copy. H85 comparisons were simultaneously checked and each new upper was <= the corresponding H85 bound. This is author-only code/arithmetic evidence, independent semantic review pending. The first nonfiring face is 46.

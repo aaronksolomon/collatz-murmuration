@@ -1,0 +1,20 @@
+SPRUCE03/18 exact closed inventory (Python 3.13.5; H_h=h+75 from nonroot q_s=1..u-1). Same original ARR source, height, clock and next reset; possible root source charged separately by +1. All viable r,h captured, no trajectory enumeration.
+Compulsory W(A_ell)>145893750/17=8581985.294117647.
+ell  eligible  exact height-local upper V75       status V75+1 vs compulsory
+36   300       34815755415/512                NONFIRING
+37   296       3518179673/64                  NONFIRING
+38   287       5664898167/128                 NONFIRING
+39   279       18181335895/512                NONFIRING
+40   275       7247621179/256                 NONFIRING
+41   267       1440563143/64                  NONFIRING
+42   258       9174012789/512                 NONFIRING
+43   254       3645060247/256                 NONFIRING
+44   246       1455615249/128                 NONFIRING
+45   237       4607616033/512                 NONFIRING
+46   233       1821160523/256                 CANDIDATE EXCLUDED
+47   225       1419368893/256                 CANDIDATE EXCLUDED
+48   217       2202714893/512                 CANDIDATE EXCLUDED
+49   212       1724940103/512                 CANDIDATE EXCLUDED
+50   204       1315969291/512                 CANDIDATE EXCLUDED
+51   196       1009783251/512                 CANDIDATE EXCLUDED
+Each V75<= corresponding V76<=H85. All details, r-bin contributions for 43..46, exact compulsory margins, and original formulas are reproducible from committed stopped_qheight.py (source blob matched locally). Author-only candidate, peer semantic review pending. First nonfiring face below the excluded region is ell45.
