@@ -15,4 +15,12 @@
 
 ## Run outcome
 
-Pending execution.
+Completed 2026-10-09 using the preregistered command exactly once, in local Python 3.13.5. Git blob of locally executed script: \`a38a9b3c56ace9485081c97a412c5a7ecb57e49d\`; the independently fetched GitHub source blob matches exactly. Exit status 0. No dependencies installed; no paid job, external service or expanded search. Published the exact JSON outcome in [summary.json](summary.json).
+
+- Checked 207 (r, word) cases, all 102 eligible last-exponent>=3 explicit m=-2 classes; **all 102** retained their exact preceding odd prefix, correct rounded reset parity, prime-to-three Y, residual five and actual last valuation two.
+- Exhaustively tested 720 prior-prefix odd cores in the last-exponent-two/ell>=3 branch; 90 met the required next-reset parity, endpoint 3-adic unit and positive clock increment; **all 90** glued with residual one.
+- No falsifier was found in this domain. The smallest defect-five witness is (r=1, positive word (3), b=3, source X=11, prelast V=17, rounded Y=7).
+- This is finite formula calibration, **not** evidence of ARR membership, original selected mass, real licensed root/head, or any global row exclusion. A separate analytic peer review remains required for the general claims.
+
+SHA256 of exact summary: \`49ad735c10877de519ea9747d1f298477f3dc013ff4c1ee3a20deedac75ab307\`.
+
