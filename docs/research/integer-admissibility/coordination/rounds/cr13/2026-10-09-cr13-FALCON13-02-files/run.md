@@ -138,3 +138,34 @@ window; local predecessor parity/integrality or cap fails;
 the chosen word's actual full endpoint accidentally integral (report,
 do not suppress); factor-perfect s not found before budget (report as
 limit not impossibility).
+
+
+## Prerecord C — height-two genuine factor-language attachment
+
+**New discriminator, distinct from prerecord B:** KITE13's exact h=2
+transfer grammar has growth above sqrt(3) on the cycle-facing (u,k)
+=(306,179) row. Test whether a **single actual canonically legal
+binary word with Hmax=2** can realize all 306 distinct cyclic
+length-s_h past factors at the correct h=2 root cap depth,
+where \(s_h=\lceil\log_3(8M)\rceil=13\) for this row.
+This would show capacity has at least one legal representative,
+but not any endpoint-integral cycle or an asymptotic transfer.
+
+**Method:** bounded Python 3 stdlib random legal H-paths
+under exact height range 0,1,2, transitions c=1 permit
+stay/rise and c=0 stay/fall. Exact-weight and canonical
+legality follow by b=c+H-Hnext. Randomized local
+single-site ±1 moves are admitted only when the two adjacent
+b remain binary, so no relaxed witness is optimized.
+Collision objective = number of pairs of equal cyclic
+length-13 b-factors. Retain best witness, root CRT d=3
+with guard d+1, exact factor count, \(C_q\), full-D residue,
+and existence/nonexistence of candidate x in [M/4,M/2].
+
+**Limits:** only row (306,485); seed 20261313; up to
+10 restarts × 25,000 legal/illegal local proposals plus
+500 initial random H paths, ≤300,000 proposals total; stop
+early on zero. No package installation, networks, other
+models or paid calls. Failure to reach zero is algorithmic
+nonattainment only, not proof no legal h=2 word exists.
+Preserve exact best witness and code.
