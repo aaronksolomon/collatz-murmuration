@@ -1,0 +1,90 @@
+{
+  "identity": "PINE03/12",
+  "source_code": "probe12.py",
+  "preregistered": "run.md",
+  "date_local": "2026-10-09",
+  "row": {
+    "n": 217976794617,
+    "u": 137528045312,
+    "z": 80448749305
+  },
+  "ell": 42,
+  "Q": 5,
+  "excess_supports": [
+    4,
+    5
+  ],
+  "counts": {
+    "total": 1298388,
+    "four_support": 447720,
+    "five_support": 850668,
+    "physical_endpoint": 71,
+    "reset_parity": 17,
+    "integer_postzero": 17,
+    "exact_positive_word": 17,
+    "source_r_divides": 24,
+    "source_within_root_envelope": 0,
+    "whole_local_reset": 0
+  },
+  "modulus": "834385168331080533771857328695283",
+  "endpoint_bound_max": "44057904363864846170855571456",
+  "source_bound_max_loose": "38685626227703317962686464",
+  "minimum_residue": {
+    "tag": "341626045220176179059750143",
+    "positive_excess": [
+      [
+        3,
+        1
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        28,
+        1
+      ],
+      [
+        36,
+        1
+      ]
+    ]
+  },
+  "ordered_tag_sha256": "d5a9c485f780953990f2e5825f16d216741f0bccf4eeaad58c29637c11f6a707",
+  "physical_full_positive_word_cases": 17,
+  "compact_source_failure_certificate": {
+    "min_Xs_among_17": "1932537319150649953400027724951809",
+    "max_v3_of_Xs_plus_one_among_17": 29,
+    "exact_valid_r_range_for_any_of_17": "27 <= r <= min(47,v3(Xs+1)) <= 29",
+    "lower_bound_from_min_Xs_and_r_max29": "(2^29 / 3^29) * (1932537319150649953400027724951809 + 1) - 1",
+    "floor_of_uniform_source_lower_bound": "15117548713018259812595648283",
+    "source_root_upper_bound": "38685626227703317962686464",
+    "gap_numerator_inequality": "2^29*(min_Xs+1) - 3^29*(source_root_upper_bound+1) = 1034868063879840411963857271726237160342125 > 0",
+    "interpretation": "Each of 17 potential postzero integer positive-word sources requires Xv > universal genuine root/height bound; none realizes any actual permitted r zero run from a canonical reset source."
+  },
+  "first_four_support_positive_word": {
+    "positive_excess": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        26,
+        1
+      ]
+    ],
+    "Xw": "37107362559955485142490747815",
+    "Xs": "209911872837886169821585770960310445",
+    "required_r27_Xv": "3694647495883927376416183681023"
+  },
+  "summary": "Every one of the 1,298,388 excess support 4/5 words fails to realize a complete root-scale-admissible integer reset block on this original row. Together with separately preregistered 72,366 support<=3 tests, this excludes the entire candidate ell42 Q5 subtype conditional on independent semantic and code review.",
+  "limitations": "No strict selected ARR mass exclusion, no exclusion of other ell,Q or the fixed row, no licensed root/head construction or full cyclic orbit. Original complete enumeration source and verbose local JSON remain in conversation container; published reproducible verifier emits all 17 remaining positive-word cases."
+}
