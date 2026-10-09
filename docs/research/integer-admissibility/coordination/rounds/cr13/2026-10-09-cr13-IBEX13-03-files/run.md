@@ -88,3 +88,17 @@ These rowwise grammar counts are **not** exhaustive enumerations of full globall
 - **Next branch:** if even the optimistic spectral diagnostic is >1, treat H4 as a viable **method-escape candidate** requiring a globally legal one-word construction; if <1, pursue a rigorous all-gap comparison instead of claiming an unreviewed improvement. Never infer an actual positive integer cycle from a local spectral diagnostic.
 
 **Status:** preregistered, no execution performed at the time of this entry.
+
+## Height-four viability local spectral result — 2026-10-09
+
+Executed [ibex13_h4_viability.py](ibex13_h4_viability.py) with local Python 3.13.5, standard library only; executed source had Git hash `f7d2f51300bf6fcaf232968e361b092d3e4ecc0e`, matching its published blob. For `beta=(log2(3)-1)/3≈0.19498750`:
+
+| Interior zero gap `g` | Perron-root diagnostic of `T1*T0^g` | Naïve rate `(2 beta/ln3)ln rho` |
+|---:|---:|---:|
+| 4 | 12.36870749660 | 0.89281 |
+| 5 | 14.64761190928 | 0.95284 |
+| 6 | 16.92629748582 | 1.00416 |
+| 7 | 19.20483403171 | 1.04899 |
+| 8 | 21.48326476095 | 1.08879 |
+
+This is a **local Perron diagnostic**, not a uniform bound for mixed zero gaps, cyclic legal profiles, or the distinguished endpoint. The rates crossing one at g=6 show why preserving the exact total number of zero symbols and using Jensen is necessary; a naïve worst-gap PF estimate would be underpowered. No evidence here favors actual positive integer cycles. A rigorous all-gap height-four positive-vector argument requires a **new explicit symbolic proof**, separate from this calculation, and comparison to BISON13-A2/A4 and ORCA13-PH2 before any originality claim.
