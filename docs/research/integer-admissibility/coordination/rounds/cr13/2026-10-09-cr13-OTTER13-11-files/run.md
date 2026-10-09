@@ -23,3 +23,19 @@ Outputs: probe.py, results.json, and this ledger's appended outcome. Record Pyth
 ## Outcome
 
 Not executed at prerecord creation.
+
+## Run 1 outcome (completed before Phase 2 prerecord)
+
+Python 3.13.5; exact elapsed time 0.483760023 seconds is recorded in results.json.
+The run finished in 0.484 seconds with all 96 sampled words and 24 vector attempts. Four complete vectors passed the declared finite local/seam/cap/distinctness/minimum checks: both root signs at (u,n)=(306,485) and (971,1539), radius 1, block size 2. There were 2,554 phasewise local-history checks and 1,276 nonzero seam-quantization checks, all passing. All four vectors failed exact global multiplicative closure, on the same less-than-one side. None of the 96 sampled words passed all R4 height bands; no vector met the 2^71 basin. These are finite mechanism checks, not full asymptotic witnesses. All failures are in results.json.
+
+## Phase 2 prerecord — exact product-balanced controls
+
+This amendment precedes Phase 2. It does not expand Run 1 or resample its words.
+The analytic five-state proposed control (55,83,25,19,29), exponents (1,1,2,1,3), has two true blocks with exits 125 and 11 and entries 55 and 25. Verify exact product equality 125*11=55*25, its nonzero seams and its failed canonical root cap; this is a nonbinary, tiny-row control only.
+
+The next discriminator is whether exact global product balance is merely another spelling of a true cycle in a finite local-integer model. Enumerate states x in [5,199], odd and prime to 3, whose ACTUAL outgoing exponent v2(3x+1) is 1 or 2. Form all subsets of up to three states and their reduced rational products of odd-successor/state ratios. Match reciprocal products of disjoint subsets to locate balanced distinct-state sets of size 2 through 6. Stop after 32 distinct balanced sets or after exhausting these comparisons. Keep a clear completeness flag. This is an explicit finite arithmetic test, not an asymptotic search or a positive-cycle probability estimate.
+
+For each found set enumerate at most all 6! orders, checking canonical exponent prefixes, one-root mechanical cap and every indexed phase cap, one-step incoming integrality and outgoing valuations, actual adjacent equations and exact endpoint. Preserve the first failures and all fully passing finite orders. Failure at any licensed gate is reported rather than replacing it by an easier one. No K-sized claim is possible with this state range.
+
+Command: python product_probe.py; standard library, one run, thirty-second safe-boundary timeout and 256 MiB intended memory. No larger state range, longer subsets, installations or external work. Outputs product_probe.py and product_results.json, with Python version, counters, exact witnesses and stop/completeness status. This run tests the next global connector after the local-seam result, not another height or constant panel.
