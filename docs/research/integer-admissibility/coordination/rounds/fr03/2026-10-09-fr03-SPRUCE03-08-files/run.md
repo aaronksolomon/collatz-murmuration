@@ -17,3 +17,8 @@
 - **Observed outcome:** process reached the 60-second ceiling without producing `results.json`; user-facing analysis received a transport timeout while the process was running. Process was checked and later confirmed stopped. No mathematical result or row coverage is inferred. This is a failed execution/implementation gate, not a negative Collatz observation.
 - **Diagnostic correction authorized under the same bounded objective:** inspect the script and measure where it stalls with a no-network, <=10-second instrumented single-phase trace, and correct only implementation errors. Record the precise changed script SHA and rerun at the **same or fewer** declared roots/phases/candidates/forward edges; never expand the search. A correction must still retain the one-root/one-integer arithmetic semantics. If the hard memory/time cap recurs, stop with the failure and do analytic work instead.
 - Outputs from any successful corrected rerun are candidate evidence only and must be accompanied by explicit original ARR/root/head/closure omissions.
+
+## Diagnostic finding and corrected execution command (before rerun)
+
+- A startup-only check showed `python3 -u -c 'print(...)'` itself timed out under the 256 MiB virtual-memory limit; `python3 -S -u -c 'print(...)'` exited successfully. The Python environment's automatic site initialization, not any tested Collatz statement, is the observed bottleneck.
+- **Correction:** retain the exact published `probe.py` code and every declared domain/candidate/edge cap. Execute **`ulimit -v 262144; timeout 60s python3 -S /mnt/data/spruce03_probe08/probe.py`** to disable only automatic site imports. All referenced modules are Python standard library. The scientific predicate is unchanged; no search expansion.
