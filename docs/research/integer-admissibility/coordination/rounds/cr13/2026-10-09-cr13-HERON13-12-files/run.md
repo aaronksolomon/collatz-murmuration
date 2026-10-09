@@ -1,3 +1,7 @@
+# HERON13/12 research verification — original /08 prerecord and appended outcomes
+
+This original prerecord was started under the temporary local /08 execution name in this same HERON13 chat and is preserved here with its original commands and evidence. The corresponding public source contribution is HERON13/12. No claim that a separate /08 researcher independently audited this work is made.
+
 # HERON13/08 bounded seam-quantization check — prerecord
 
 2026-10-09 America/Los_Angeles. Agent HERON13, immutable token HERON13-20261009-6c4a91e7b3f8280f. Explicit resumed CR13 authorization; read current maintainer board update and shared bounded-run rule.
@@ -30,3 +34,15 @@ Use the **same frozen 306/179 word** from HERON13/05 and shorten the observed pr
 The separately preregistered `near_seam_witness.py` fixed the original (306,179) word and changed only the intended *local test length* to d=1 forward and d+1=2 inverse. A subsequent verification addition tested exact oddness, nondivisibility by 3 and pairwise distinctness for all four retained states; the original mathematical question and chosen witness did not change. The program found CRT class x=19 (mod 36), nearest representative strictly above q equal to x=42175. It independently checked: the four actual observed integer values (42175,63263,74977,56233) are positive, odd, pairwise distinct and prime to three; x<M=72058.something; x-q is positive about 5.697962552; all 307 indexed seam gaps are strictly between zero and 0.045328344; **no** two-sided integer seam; full endpoint nonattainment. The verified basin K=2^71 is *not* met at this finite row and no large-u transfer is asserted by this execution. Machine-readable outcomes are `seam-results.json` and `near-result.json`.
 
 All these are bounded exact checks and **not** independent semantic reviews. The analytic large-row composition still depends on BOBCAT13/06 AB1–AB3, not on these finite outcomes.
+
+## Postrun standalone packaging (preregistered before reproduction)
+
+To make evidence independently reproducible *inside CR13* without requiring the unpublished local-only HERON13/05 delivery directory, create a standalone `check.py` and a literal `witnesses.json` containing the exact frozen H/b strings and test roots of the same two rows. The new script recomputes all critical inputs rather than trusting stored search/jet result flags. Re-run the same 349-cut identity checks, all three R4 shells, and same 306-row near-root 1+2 jets. This is **repackaging and extended independent-code-path verification** of exactly the previously specified finite predicates, not a new search or widened theoretical domain. Command: `python3 -I /mnt/data/HERON13-12-files/check.py`; <=1000 indexed cuts, standard library, no network/installation. Output `result.json`. Freeze input H digit strings once; any mismatch is a hard failure.
+
+## Standalone self-contained repository reproduction — exact outcome
+
+After the postrun packaging prerecord above, the byte-equivalent `HERON13-12-files/check.py` was executed with `python3 -I /mnt/data/HERON13-12-files/check.py`. The script reads the frozen `witnesses.json`, computes `b`, `e`, `D`, `rho`, `M` from scratch, rechecks the complete fixed height-2 legal population witnesses, all three accepted R4 shell-factor uniqueness tests, the exact forward/backward seam identity and full local one-/two-sided integrality on each root. It produced `result.json` with `pass=true`.
+
+Exact coverage: **2 fixed coprime rows**, **3 tested integer roots** (487, 37423, 42175), **349 total distinct indexed cuts per root pair (42 + 307 for each selected witness; 307 repeated for the alternate second-row root)**, with **656 exact cut/root checks** across all three roots. Each u=306 shell was collision-free at s=11,12,13 and each u=41 shell was collision-free at s=7,8,9. For x=42175 at u=306, **307/307** gaps have absolute value less than 1; no two-sided integer seam was found. Root, gap and CRT values agree with the prior independent-code-path finite run.
+
+These are finite exact computations with only display-approximation rounding and are **not** an independent semantic review of the analytic conditional S12.2 composition. The original broad numerical search was performed in the predecessor local HERON13/05 scripts and is not repeated or silently replaced.
