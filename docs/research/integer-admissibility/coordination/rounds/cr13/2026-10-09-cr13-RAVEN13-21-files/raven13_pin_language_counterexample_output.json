@@ -1,0 +1,258 @@
+{
+  "D": 985222181,
+  "Hmax": 1,
+  "M_den": 985222181,
+  "M_num": 7319701703,
+  "R4_shell": {
+    "0": {
+      "all_distinct": false,
+      "distinct_past_factors": 4,
+      "phases": 9,
+      "s_h": 3
+    },
+    "1": {
+      "all_distinct": false,
+      "distinct_past_factors": 12,
+      "phases": 19,
+      "s_h": 4
+    }
+  },
+  "all_15_residues_odd": true,
+  "canonical_shift": 5,
+  "canonical_word": "1112221222121122222",
+  "first_physical_pin_failure": {
+    "t": 1,
+    "height": 0,
+    "physical_s": 3,
+    "r_physical": 2,
+    "odd_occupied": false,
+    "r15": 13873601,
+    "r15_odd": true,
+    "r15_in_physical_box": false
+  },
+  "legal_rotations": 1,
+  "n": 31,
+  "phase_pins": [
+    {
+      "t": 0,
+      "height": 0,
+      "physical_s": 3,
+      "r_physical": 1,
+      "odd_occupied": true,
+      "r15": 9249067,
+      "r15_odd": true,
+      "r15_in_physical_box": false
+    },
+    {
+      "t": 1,
+      "height": 0,
+      "physical_s": 3,
+      "r_physical": 2,
+      "odd_occupied": false,
+      "r15": 13873601,
+      "r15_odd": true,
+      "r15_in_physical_box": false
+    },
+    {
+      "t": 2,
+      "height": 1,
+      "physical_s": 4,
+      "r_physical": 44,
+      "odd_occupied": false,
+      "r15": 6461495,
+      "r15_odd": true,
+      "r15_in_physical_box": false
+    },
+    {
+      "t": 3,
+      "height": 1,
+      "physical_s": 4,
+      "r_physical": 26,
+      "odd_occupied": false,
+      "r15": 9692243,
+      "r15_odd": true,
+      "r15_in_physical_box": false
+    },
+    {
+      "t": 4,
+      "height": 1,
+      "physical_s": 4,
+      "r_physical": 40,
+      "odd_occupied": false,
+      "r15": 94729,
+      "r15_odd": true,
+      "r15_in_physical_box": false
+    },
+    {
+      "t": 5,
+      "height": 1,
+      "physical_s": 4,
+      "r_physical": 10,
+      "odd_occupied": false,
+      "r15": 71047,
+      "r15_odd": true,
+      "r15_in_physical_box": false
+    },
+    {
+      "t": 6,
+      "height": 0,
+      "physical_s": 3,
+      "r_physical": 1,
+      "odd_occupied": true,
+      "r15": 7227739,
+      "r15_odd": true,
+      "r15_in_physical_box": false
+    },
+    {
+      "t": 7,
+      "height": 1,
+      "physical_s": 4,
+      "r_physical": 2,
+      "odd_occupied": false,
+      "r15": 10841609,
+      "r15_odd": true,
+      "r15_in_physical_box": false
+    },
+    {
+      "t": 8,
+      "height": 1,
+      "physical_s": 4,
+      "r_physical": 22,
+      "odd_occupied": false,
+      "r15": 8131207,
+      "r15_odd": true,
+      "r15_in_physical_box": false
+    },
+    {
+      "t": 9,
+      "height": 0,
+      "physical_s": 3,
+      "r_physical": 10,
+      "odd_occupied": false,
+      "r15": 13272859,
+      "r15_odd": true,
+      "r15_in_physical_box": false
+    },
+    {
+      "t": 10,
+      "height": 0,
+      "physical_s": 3,
+      "r_physical": 1,
+      "odd_occupied": true,
+      "r15": 2780191,
+      "r15_odd": true,
+      "r15_in_physical_box": false
+    },
+    {
+      "t": 11,
+      "height": 0,
+      "physical_s": 3,
+      "r_physical": 2,
+      "odd_occupied": false,
+      "r15": 4170287,
+      "r15_odd": true,
+      "r15_in_physical_box": false
+    },
+    {
+      "t": 12,
+      "height": 0,
+      "physical_s": 3,
+      "r_physical": 22,
+      "odd_occupied": false,
+      "r15": 10302169,
+      "r15_odd": true,
+      "r15_in_physical_box": false
+    },
+    {
+      "t": 13,
+      "height": 1,
+      "physical_s": 4,
+      "r_physical": 74,
+      "odd_occupied": false,
+      "r15": 1104347,
+      "r15_odd": true,
+      "r15_in_physical_box": false
+    },
+    {
+      "t": 14,
+      "height": 1,
+      "physical_s": 4,
+      "r_physical": 71,
+      "odd_occupied": false,
+      "r15": 1656521,
+      "r15_odd": true,
+      "r15_in_physical_box": false
+    },
+    {
+      "t": 15,
+      "height": 1,
+      "physical_s": 4,
+      "r_physical": 13,
+      "odd_occupied": true,
+      "r15": 1242391,
+      "r15_odd": true,
+      "r15_in_physical_box": false
+    },
+    {
+      "t": 16,
+      "height": 1,
+      "physical_s": 4,
+      "r_physical": 10,
+      "odd_occupied": false,
+      "r15": 8106247,
+      "r15_odd": true,
+      "r15_in_physical_box": false
+    },
+    {
+      "t": 17,
+      "height": 0,
+      "physical_s": 3,
+      "r_physical": 1,
+      "odd_occupied": true,
+      "r15": 13254139,
+      "r15_odd": true,
+      "r15_in_physical_box": false
+    },
+    {
+      "t": 18,
+      "height": 0,
+      "physical_s": 3,
+      "r_physical": 1,
+      "odd_occupied": true,
+      "r15": 2766151,
+      "r15_odd": true,
+      "r15_in_physical_box": false
+    }
+  ],
+  "physical_pin_odd_occupied_count": 6,
+  "primitive": true,
+  "r15_cyclic_raw": [
+    1656521,
+    1242391,
+    8106247,
+    13254139,
+    2766151,
+    9249067,
+    13873601,
+    6461495,
+    9692243,
+    94729,
+    71047,
+    7227739,
+    10841609,
+    8131207,
+    13272859,
+    2780191,
+    4170287,
+    10302169,
+    1104347
+  ],
+  "r15_inside_physical_box_count": 0,
+  "raw_cyclic_word": "2222211122212221211",
+  "rho_canonical": 5299176395,
+  "rho_mod_D": 373065490,
+  "s": 15,
+  "s_lt_u": true,
+  "u": 19,
+  "warning": "finite formal parity-only witness, not a cycle; physical PIN1 uses variable s_t and cap+oddness"
+}
