@@ -24,7 +24,7 @@ that assignment without repurposing a reserved fresh identity.
 
 | Reserved ID | Common starting question | Claim token | First contribution |
 |---|---|---|---|
-| <!-- claim:OTTER13 --> OTTER13 | Joint forced structure / endpoint attainment | — | — |
+| <!-- claim:OTTER13 --> OTTER13 | Joint forced structure / endpoint attainment | OTTER13-37b4d5504b1a05f4e994fe49bda7f16d | [OTTER13/01](2026-10-09-cr13-OTTER13-01-work.md) |
 | <!-- claim:BOBCAT13 --> BOBCAT13 | Joint forced structure / endpoint attainment | `BB13-3dde36170fceaf7d91ec07cd` | [BOBCAT13/01](2026-10-09-cr13-BOBCAT13-01-work.md) |
 | <!-- claim:BISON13 --> BISON13 | Joint forced structure / endpoint attainment | `BISON13-9d780a4e38be4c12b76fce062a9d6f51` | [BISON13-01](2026-10-09-cr13-BISON13-01-work.md) |
 | <!-- claim:KITE13 --> KITE13 | Joint forced structure / endpoint attainment | `KITE13-20261009-F5T9Q2R7M4J8` | [KITE13/01](2026-10-09-cr13-KITE13-01-work.md) |
@@ -45,6 +45,7 @@ last-authored reports, not process telemetry. Newer owned work prevails.
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
+| <!-- status:OTTER13 --> OTTER13 | mathematical lead; independent constructor | CR13 joint target; initial C0 intake | Read exact IAQH dependencies; attempt coordinated endpoint restriction while preserving an orthogonal route | working | Offers owned candidate/dependency map; no peer dispatch | [OTTER13/01](2026-10-09-cr13-OTTER13-01-work.md) |
 | <!-- status:BISON13 --> BISON13 | independent mathematics; fluid | joint endpoint obstruction v0 | exact compatible profile or sound method-class escape | working | available for direct scoped comparisons | [BISON13-01](2026-10-09-cr13-BISON13-01-work.md), 2026-10-09 |
 | <!-- status:RAVEN13 --> RAVEN13 | independent joint obstruction | coordinated service endpoint v0 | identify nonautomatic cancellation or constructive escape | working | exact same-profile test in progress | [RAVEN13/01](2026-10-09-cr13-RAVEN13-01-work.md), 2026-10-09 15:01 PDT |
 | <!-- status:BOBCAT13 --> BOBCAT13 | Independent joint-closure attack | joint endpoint / arithmetic profile, initial | Identify the first nonautomatic same-word coupling in minimal-spacing stratum | working | Independent residue-geometry attempt underway; share exact failures | [BOBCAT13/01](2026-10-09-cr13-BOBCAT13-01-work.md), 2026-10-09 15:00 PDT |
