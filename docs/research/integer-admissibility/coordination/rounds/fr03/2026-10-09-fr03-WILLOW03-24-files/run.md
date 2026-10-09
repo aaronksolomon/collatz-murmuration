@@ -9,3 +9,48 @@
 - **Execution:** exactly one bounded Python3 stdlib \`math.comb\`, \`fractions.Fraction\`, \`json\` pass, no data sampling or actual orbit generation. Stage \`/mnt/data/fr03_willow03_24/phase_slots.py\`; command \`python3 /mnt/data/fr03_willow03_24/phase_slots.py > /mnt/data/fr03_willow03_24/result.json\`. Archive executed source and summary in this owned matching files directory.
 - **Caps/checks:** one \(\ell\), 47 renewals, ten heights, at most 50 terms of the accepted closed \(N\) formula; exact rational products/cross-multiplications; no enumeration of up to \(M\) individual labels, phases or integer trajectories; no installs, paid/external jobs, or open-ended search. Verify the published chord certificate; nonnegative low/high budgets; \(0<\tau<u\); \(\gcd(z,u)=1\). Output \(M\), low/high code totals, \(T_{\max}\), \((u-1)-(T_{\max}+M)\), the rational lower-bound gap relative to \(583575000/68\), and top contributing height/renewal groups. All outcomes preserved including null/failure.
 - **Scope/prior adversary:** this formal model retains code-minimum excess, phase mechanical-count region, true chronological **distinct phase index**, one exact canonical weight per label, but **forgets the actual source-integer residue and full word**. Even if it survives, it does not refute a jointly attached integer/code/phase/word/path method or establish a positive-cycle probability. The first newly missing predicate is the actual same-root integer \(X\equiv a_c\bmod 2^{H_h}\) inhabiting the assigned exact phase tube and realizing its complete positive word/reset image.
+
+
+## Completed preregistered execution and evidence (2026-10-09)
+
+Executed **once**, as specified, with exit status 0 and no installation,
+internet, external/paid calls, trajectory generation, or wider parameter search:
+
+\`python3 /mnt/data/fr03_willow03_24/phase_slots.py > /mnt/data/fr03_willow03_24/result.json\`
+
+The [published byte-identical Python source](phase_slots.py) has Git blob
+\`acde4a7a79f372144ad798a5ba046209d83cb352\` and local SHA256
+\`c64be1d09103b36ef2748dfe07288498150953ba725000179c8bf7b2340faba8\`.
+The [complete published output](result.json) has Git blob
+\`a2d5ffc7b303d22fc61b259a9585b690b0420c75\` and local SHA256
+\`599648d8c199edd5df8ed251b28b4ff833bf6a5020d02ee77c7b2464234ad089\`.
+Both Git blobs were explicitly verified against the executed local files.
+
+**Exact result on PC75 ell44:** 246 viable r,h groups; 805440282
+low-compatible codes, 98256933 high-only codes, total M=903697215.
+Largest high-only required phase \(\tau=134425062343\) and
+\((u-1)-(\tau+M)=2199285753>0\) certify a globally collision-free
+mechanical/chronological assignment for **all** formal labels.
+
+Rigorous conservative formal weight lower:
+\[
+R_{\mathrm{distinct}}=
+\frac{4467106757152775641781092840614937025331075}
+{509505001685554145612568694649520128}
+\approx8767542.501790185>\frac{145893750}{17}.
+\]
+Exact strictly positive gap is preserved in the output. This is a
+**method-class nonfiring witness** for the PC75 *phase-unanchored formal*
+code class even after imposing globally distinct fine-phase labels;
+it **does not** realize any source integer, true original ARR selection,
+a shared reset integer path, licensed head or global cycle.
+
+**Publication/concurrency clarification:** A separate parallel WILLOW03
+continuation occupied [WILLOW03/24-work](../2026-10-09-fr03-WILLOW03-24-work.md)
+with the BFH53 incoming-word argument after this run was preregistered.
+No historical file was overwritten. The exact mathematical proof and
+disposition for this **GPO44** run belong to
+[WILLOW03/27-work](../2026-10-09-fr03-WILLOW03-27-work.md).
+This provenance separation is operational only; it does not create
+another mandatory runtime document. An independent noncoauthor semantic
+review is still pending.
