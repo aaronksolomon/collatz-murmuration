@@ -1,0 +1,163 @@
+{
+  "date": "2026-10-09",
+  "owner": "WILLOW03",
+  "claim": "WILLOW03-a25308f0-18115585-ed2a5d11-17e331f6",
+  "code_blob": "ac69f13249d999487b4eff92ea9d71c563be8efc",
+  "source": "same stopped code from QH47, forced total excess Qmin, actual terminal height and high phase cut; one absolute source code per physical source",
+  "parameters": {
+    "u": "137528045312",
+    "z": "80448749305",
+    "original_selected_mass_lower": "583575000/68",
+    "phase_upper": "degree 6 rational Taylor rounded upward 1e-7"
+  },
+  "rows": [
+    {
+      "ell": 43,
+      "QH47_baseline": {
+        "numerator": "4633746753",
+        "denominator": "128"
+      },
+      "phase_refined": {
+        "numerator": "34147275882499721",
+        "denominator": "1280000000"
+      },
+      "compulsory_minus_refined": {
+        "numerator": "-393759690002495257",
+        "denominator": "21760000000"
+      },
+      "last_stop_index": 33,
+      "number_of_possible_source_codes": 502736918,
+      "number_of_infeasible_height_codes": 0,
+      "strictly_below_compulsory": false
+    },
+    {
+      "ell": 44,
+      "QH47_baseline": {
+        "numerator": "1808273949",
+        "denominator": "64"
+      },
+      "phase_refined": {
+        "numerator": "3243093372853309",
+        "denominator": "160000000"
+      },
+      "compulsory_minus_refined": {
+        "numerator": "-31789587338506253",
+        "denominator": "2720000000"
+      },
+      "last_stop_index": 33,
+      "number_of_possible_source_codes": 404236666,
+      "number_of_infeasible_height_codes": 0,
+      "strictly_below_compulsory": false
+    },
+    {
+      "ell": 45,
+      "QH47_baseline": {
+        "numerator": "2704639769",
+        "denominator": "128"
+      },
+      "phase_refined": {
+        "numerator": "19617335382422733",
+        "denominator": "1280000000"
+      },
+      "compulsory_minus_refined": {
+        "numerator": "-146750701501186461",
+        "denominator": "21760000000"
+      },
+      "last_stop_index": 32,
+      "number_of_possible_source_codes": 325773069,
+      "number_of_infeasible_height_codes": 0,
+      "strictly_below_compulsory": false
+    },
+    {
+      "ell": 46,
+      "QH47_baseline": {
+        "numerator": "512916261",
+        "denominator": "32"
+      },
+      "phase_refined": {
+        "numerator": "7361518904698577",
+        "denominator": "640000000"
+      },
+      "compulsory_minus_refined": {
+        "numerator": "-31773821379875809",
+        "denominator": "10880000000"
+      },
+      "last_stop_index": 32,
+      "number_of_possible_source_codes": 259768818,
+      "number_of_infeasible_height_codes": 0,
+      "strictly_below_compulsory": false
+    },
+    {
+      "ell": 47,
+      "QH47_baseline": {
+        "numerator": "184674607",
+        "denominator": "16"
+      },
+      "phase_refined": {
+        "numerator": "5513559526970769",
+        "denominator": "640000000"
+      },
+      "compulsory_minus_refined": {
+        "numerator": "-358511958503073",
+        "denominator": "10880000000"
+      },
+      "last_stop_index": 32,
+      "number_of_possible_source_codes": 207228111,
+      "number_of_infeasible_height_codes": 0,
+      "strictly_below_compulsory": false
+    },
+    {
+      "ell": 48,
+      "QH47_baseline": {
+        "numerator": "1084698905",
+        "denominator": "128"
+      },
+      "phase_refined": {
+        "numerator": "8166447737363219",
+        "denominator": "1280000000"
+      },
+      "compulsory_minus_refined": {
+        "numerator": "47914388464825277",
+        "denominator": "21760000000"
+      },
+      "last_stop_index": 31,
+      "number_of_possible_source_codes": 163311541,
+      "number_of_infeasible_height_codes": 0,
+      "strictly_below_compulsory": true
+    }
+  ],
+  "hard_ell47": {
+    "same_code_bound": {
+      "numerator": "5513559526970769",
+      "denominator": "640000000"
+    },
+    "excess_above_compulsory": {
+      "numerator": "358511958503073",
+      "denominator": "10880000000"
+    },
+    "numerical_excess": 32951.466774179506,
+    "leading_renewal_contributions": [
+      {
+        "r": 47,
+        "phase_cap_approx": 1545013.31
+      },
+      {
+        "r": 46,
+        "phase_cap_approx": 1392298.28
+      },
+      {
+        "r": 45,
+        "phase_cap_approx": 1282628.21
+      },
+      {
+        "r": 44,
+        "phase_cap_approx": 1086497.51
+      },
+      {
+        "r": 43,
+        "phase_cap_approx": 869093.69
+      }
+    ]
+  },
+  "status": "exact rational necessary-test nonfiring at ell47; does not build any actual cycle or ARR carrier; semantic audit pending"
+}
