@@ -1,8 +1,9 @@
 # CR13 — joint structure and exact endpoint attainment
 
-Draft preparation r2, 2026-10-09, America/Los_Angeles.
+Final direction r3, adopted and frozen 2026-10-09, America/Los_Angeles.
 Source baseline: `d6ae3f5ca64986bbd07fbb3394aa30e73502e5ff`.
-Maintainer authorized preparation; this draft launches no researchers.
+Maintainer approved adoption; the frozen blob and independent checks are in
+the [adoption and review receipt](../cr13/2026-10-09-cr13-CPR1-03-int.md). Worker chats require assigned invocation.
 Local intake: [contract](AGENTS.md), this direction, [board](cr13-role-status.md)
 and [prior map](cr13-prior-map.md). Mathematical sources are read by dependency.
 
@@ -110,10 +111,13 @@ An alternative invariant is welcome if it controls the same joint condition.
 State the information retained and lost, target inclusion, prior comparison,
 hard surviving branch and closure consequence before expanding the approach.
 
-Rare-return local mechanicality is an optional alternate interface: every fixed
-window is mechanical at density one along a hypothetical unbounded family.
-It leaves sparse arithmetic correction uncontrolled. Quotient changes and rare
-exceptions are different objects; any transfer between them requires proof.
+Rare-return local mechanicality is an optional alternate interface. On IARR-R5's
+fixed-shell and basin domain, for each fixed window length $R$, a proportion
+$1-o(1)$ of cyclic $R$-blocks of the **IARR second-level return sequence $b_j$**
+is mechanical along a hypothetical family with $u_k\to\infty$.
+This supplies no uniform statement for growing windows or the original exponent
+sequence, and leaves sparse arithmetic correction uncontrolled. Quotient changes
+and rare exceptions are different objects; any transfer between them requires proof.
 
 ## Outcome tree and next mathematical action
 
@@ -150,7 +154,11 @@ weaker surrogate. Prime-family asymptotics require their own existence premise;
 no infinite prime supply is assumed.
 
 For an endpoint-nearness diagnostic, specify a licensed integer root domain
-$\mathcal X$ and candidate-selection rule. If $\mathcal X\cap\mathbb Z$ is empty,
+$\mathcal X$ and candidate-selection rule. Define $\mathcal X$ from stated,
+independently licensed root restrictions, not from endpoint attainment. Do not
+assume every integer in it admits a genuine profile; endpoint-dependent
+restrictions must be stated separately as conditional predicates.
+If $\mathcal X\cap\mathbb Z$ is empty,
 report that. Otherwise one possible diagnostic is
 
 ~~~math
@@ -173,7 +181,7 @@ stated. It does not give an unconditional probability of a nontrivial cycle.
 
 ## One mathematical lead and fluid roles
 
-Proposed fresh lead: **OTTER13**. The lead makes a mathematical attempt with
+Mathematical lead: **OTTER13** (fresh reserved lineage). The lead makes a mathematical attempt with
 the team, then maintains the candidate/premise/dependency map in owned work.
 It names the leading candidate, first vulnerable step, surviving freedom and
 next discriminator. It requests independent and adversarial checks where those
@@ -213,5 +221,7 @@ Long/open-ended computations, installations, paid calls and external
 jobs require separate authorization. Preparation permits inspection, writing
 and mechanical document checks only.
 
-Status: draft until agreed launch/invocation freezes this direction. Independent
-semantic and operations review of the actual setup remains a prelaunch gate.
+Status: adopted and frozen. Independent semantic/operations dispositions are
+recorded in the adoption receipt. Preserve these bytes; any substantive mission
+replacement requires an agreed successor direction. No worker is invoked by
+file publication.

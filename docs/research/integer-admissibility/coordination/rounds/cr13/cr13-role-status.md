@@ -1,7 +1,7 @@
 # CR13 role/status board
 
-Draft preparation r2, 2026-10-09. Source baseline: `d6ae3f5ca64986bbd07fbb3394aa30e73502e5ff`.
-Proposed mathematical lead: **OTTER13**; one lead in this team.
+Final setup r3, adopted 2026-10-09; ready for assigned researcher invocation. Source baseline: `d6ae3f5ca64986bbd07fbb3394aa30e73502e5ff`.
+Mathematical lead: **OTTER13**; one lead in this team.
 Ten fresh animal/iteration reservations; no researcher has claimed or started.
 [Contract](AGENTS.md); [direction](cr13-direct.md); [prior map](cr13-prior-map.md).
 
@@ -48,15 +48,17 @@ last-authored reports, not process telemetry. Newer owned work prevails.
 
 ## Preparation and routing boundary
 
-Preparation, review, direction adoption and worker invocation are distinct.
-There is no launch, no paid/external execution and no initial researcher dispatch.
+Direction adoption is complete; worker invocation remains distinct.
+No researcher chat, paid/external execution or publication pilot has been invoked.
 The [preparation proposal](2026-10-08-cr13-CPR1-01-prop.md) records the
-draft roster, source disposition and remaining independent-review gates.
+historical draft roster and source disposition; the final adoption receipt below
+controls current readiness.
 After launch, peer requests name the object/revision and exact discriminator;
 recipients accept/decline/defer in owned work. They do not invoke an instance.
 Ordinary partials stay in owned contributions; update the board only on an
 actual claim/resume/return or material owner/object/routing change.
 
-Latest preparation delta: [FINT1 review incorporation](../cr13/2026-10-09-cr13-CPR1-02-int.md). The shared contract is compacted;
-scientific broadening/constructive-escape branches are explicit. Independent
-review of the amended actual files remains pending; no launch or pilot ran.
+Prior preparation delta: [FINT1 review incorporation](../cr13/2026-10-09-cr13-CPR1-02-int.md). The shared contract is compacted;
+scientific broadening/constructive-escape branches are explicit. Final
+independent dispositions and frozen directions: [adoption and review receipt](../cr13/2026-10-09-cr13-CPR1-03-int.md).
+All reservations remain unclaimed; no publication pilot ran.

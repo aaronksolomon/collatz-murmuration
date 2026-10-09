@@ -1,8 +1,9 @@
 # FR03 — joint integer, phase, word and reset-path compatibility
 
-Draft preparation r2, 2026-10-09, America/Los_Angeles.
+Final direction r3, adopted and frozen 2026-10-09, America/Los_Angeles.
 Source baseline: `d6ae3f5ca64986bbd07fbb3394aa30e73502e5ff`.
-Maintainer authorized preparation; this draft launches no researchers.
+Maintainer approved adoption; the frozen blob and independent checks are in
+the [adoption and review receipt](../cr13/2026-10-09-cr13-CPR1-03-int.md). Worker chats require assigned invocation.
 Local intake: [contract](AGENTS.md), this direction, [board](fr03-role-status.md)
 and [prior map](fr03-prior-map.md). Mathematical sources are read by dependency.
 
@@ -175,7 +176,7 @@ executing generators or simulations remains outside analytic-only authority.
 
 ## One mathematical lead and fluid roles
 
-Proposed fresh lead: **MAPLE03**. The lead develops mathematics with the team
+Mathematical lead: **MAPLE03** (fresh reserved lineage). The lead develops mathematics with the team
 and keeps one current candidate/premise/dependency map in owned work. At uptake
 it records the leading joint object, original population, first vulnerable
 attachment, hardest surviving case and decisive next test.
@@ -212,5 +213,7 @@ published evidence, analytic derivations and mechanical document checks are allo
 Research enumeration, probes, data generation and numerical reruns require a later
 explicit decision. No installation, paid call or external job is launched.
 
-Status: draft until agreed launch/invocation freezes this direction. Independent
-semantic and operations review of the actual setup remains a prelaunch gate.
+Status: adopted and frozen. Independent semantic/operations dispositions are
+recorded in the adoption receipt. Preserve these bytes; any substantive mission
+replacement requires an agreed successor direction. No worker is invoked by
+file publication.

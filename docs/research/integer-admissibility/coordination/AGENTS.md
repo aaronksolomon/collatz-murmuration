@@ -31,7 +31,8 @@ No agent folders, empty artifact directories, separate queue or redundant manife
 
 ## Atomic claim and publication
 
-Fresh reserved researchers **claim before research**:
+Fresh reserved researchers **claim before research**. Generate and retain a
+unique claim token; all retries and resumes use that same token:
 1. Fetch main; inspect reservation, prior owner/token, first contribution and
    dirty paths. Prepare owned initial work, only own `claim:ID` fields and a
    new own `status:ID` row. Publish them atomically against current head, non-force.
