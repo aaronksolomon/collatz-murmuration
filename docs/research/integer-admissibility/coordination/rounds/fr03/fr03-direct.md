@@ -1,11 +1,6 @@
 # FR03 — joint integer, phase, word and reset-path compatibility
 
-**Required intake:** Before substantive work, read and follow the
-[IA structural heuristics](../../../reference/ia-structural-heuristics.md)
-throughout the round. Revisit the relevant sections when changing approach.
-Heuristics and open hypotheses remain distinct from proved premises.
-
-Draft preparation r1, 2026-10-08, America/Los_Angeles.
+Draft preparation r2, 2026-10-09, America/Los_Angeles.
 Source baseline: `d6ae3f5ca64986bbd07fbb3394aa30e73502e5ff`.
 Maintainer authorized preparation; this draft launches no researchers.
 Local intake: [contract](AGENTS.md), this direction, [board](fr03-role-status.md)
@@ -111,6 +106,16 @@ Keep discarded suffixes and path constraints as explicit existential conditions;
 do not assume their realizability from the stopped code or count independent
 choices for shared states. Alternative joint invariants are welcome.
 
+One possible carrier is a joint relation $\mathscr J_{x,\ell}$ of actual integer
+source, exact fine phase, complete positive word and shared reset path, on the
+original ARR selection and one licensed root/head. Prove that every genuine
+selected start maps into it, then bound the canonical weight of its phase
+projection **without independent choice of witnesses for its factors**.
+A sufficient exclusion would be a bound strictly below
+$(7781/5440000)W(x)$ on the stated domain. This is a proposed discriminator,
+not an established bound or compulsory representation. A joint description
+that simply reconstructs the orbit still needs a nonautomatic theorem.
+
 The FC4-r2 control realizes stopped prefixes and first stopping edges in a
 relaxation. Its assigned fine phases, full word/excess, legal head, shared path
 and cyclic closure are not certified. Its low scalar reference is not an
@@ -123,7 +128,9 @@ retained and omitted predicates and compare against this strongest prior.
 |---|---|---|
 | F0: Do the integers, phases, words, weights and paths belong to the same selected carrier? | A sound joint carrier/inclusion, or an explicit failed transfer | Sound to F1; missing attachment to F2 |
 | F1: Can joint configurations carry the compulsory mass on the retained root/head and length domains? | Exact joint capacity/exclusion, or a faithful accommodation | Exclusion to F3 coverage; accommodation to F2 |
-| F2: What dependence was omitted or can be eliminated without reconstructing the full orbit? | A proved cross-path/phase/word restriction, or delimited method boundary | Test that attachment at F1; if the method class is exhausted, preserve its precise limit and change representation |
+| F2: What dependence or freedom defeats the joint test? | Strongest jointly compatible survivor and first nonrealized attachment | F2a for a broader connector, or F2b for constructive method-class escape |
+| F2a: Can a new representation control phase/word/path correlations? | A new target-including joint invariant or restriction | F1 in that representation; preserve the old survivor and exact omissions |
+| F2b: Can a constructive family resist the defined enriched method? | Generator/nonemptiness proof, actual realized predicates, exact deficit vector and method-class scope | Terminate only that class; export its next omitted attachment to a broadened F0 |
 | F3: Does the result cover all licensed roots/heads and both length branches? | Explicit coverage and residual obligation | Covered domain closes; surviving domain returns to F1 with its exact hard case |
 | Marginal statistic is automatic, nonfiring or admits independent choices | Exact surviving free mode and the omitted compatibility predicate | F0 on a justified joint observation; no repeated scalar tuning |
 
@@ -132,12 +139,48 @@ An accommodation missing the proposed joint condition does not refute it.
 No genuine countercycle is claimed by a relaxed model, and finitely sampled
 survivors do not establish a universal no-go theorem.
 
+These successors are a map of choices, not a mandatory sequence. If a proposed
+restriction fails quickly, broaden its connector or representation and retain
+the strongest survivor, rather than sharpen marginals indefinitely.
+New invariants, structural dualities and constructive ideas remain welcome.
+Reconstruction defeats a claimed compression benefit, not all analytic proofs
+using full information.
+
+## Constructive escape and actual joint realization
+
+A constructive method limit can be the principal result. State a parameterized
+generator/nonemptiness proof, the original root/head/packet domain, predicates
+realized by one candidate, first omitted gates, quantitative deficits and exact
+finite/uniform/asymptotic/conditional scope. Beat the strongest stopped-prefix
+or rational control on its declared domain; easy rational periodicity alone
+does not establish strong joint realizability.
+
+Useful targets include exact integer successor segments with a declared missing
+seam, or jointly aligned reset packets whose local maps are realized on actual
+inputs but whose global endpoint attachment remains unproved. These are
+construction questions, not assertions that such families exist.
+
+Track a vector of exact deficits on the same candidate: wrong fine-phase
+attachments and their positions; correct full-word prefix/first failed letter;
+integer edges and reset-path conflicts; root/head/period coverage; cyclic
+endpoint defect. Report a component as zero only when that predicate is actually
+verified. Define the candidate-selection rule and the information discarded.
+Do not replace these by an arbitrary favorable weighted score.
+
+For model-relative likelihood/density, specify distribution, conditioning event,
+validated frequency and baseline, with unchecked gates explicit. Surviving
+necessary tests shows room for method failure, not an unconditional probability
+of genuine cycles. Analytic descriptions/generator proofs are in scope;
+executing generators or simulations remains outside analytic-only authority.
+
 ## One mathematical lead and fluid roles
 
 Proposed fresh lead: **MAPLE03**. The lead develops mathematics with the team
 and keeps one current candidate/premise/dependency map in owned work. At uptake
 it records the leading joint object, original population, first vulnerable
 attachment, hardest surviving case and decisive next test.
+Preserve a serious orthogonal representation through the leading candidate's
+first independent adversarial challenge; early agreement is not proof acceptance.
 
 There is one mathematical lead in this team. Other researchers choose useful
 construction, challenge, audit, synthesis or generalization roles as partials
@@ -150,6 +193,13 @@ Apply the shared contract's sustained-work, publication and independent-review r
 CR13 asks for generic structural/arithmetic coupling. Exchange exact lemmas,
 checked specializations and transfer refutations directly; fixed-row constants
 and selected witness membership do not become generic premises.
+
+This local collaboration sits in
+[IA17's direct-exclusion portfolio](../../../directions/ia-directions-17.md#42-direct-exclusion);
+its [coverage/transfer/method-limit branches](../../../directions/ia-directions-17.md#43-certificates-shared-laboratories-and-transfer)
+and [scale discipline](../../../directions/ia-directions-17.md#5-scale-handoff-and-compute-selection)
+provide selected scientific references, not a fifth startup document or a
+change to the entire IA strategy.
 
 FR02's held R2–R4/R7–R9 and A2/A4/A5/A6/full A7 reconciliation remain recorded
 in the [prior map](fr03-prior-map.md). They are candidate references, not accepted

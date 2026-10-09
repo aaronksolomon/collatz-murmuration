@@ -1,6 +1,6 @@
 # CR13 role/status board
 
-Draft preparation r1, 2026-10-08. Source baseline: `d6ae3f5ca64986bbd07fbb3394aa30e73502e5ff`.
+Draft preparation r2, 2026-10-09. Source baseline: `d6ae3f5ca64986bbd07fbb3394aa30e73502e5ff`.
 Proposed mathematical lead: **OTTER13**; one lead in this team.
 Ten fresh animal/iteration reservations; no researcher has claimed or started.
 [Contract](AGENTS.md); [direction](cr13-direct.md); [prior map](cr13-prior-map.md).
@@ -56,3 +56,7 @@ After launch, peer requests name the object/revision and exact discriminator;
 recipients accept/decline/defer in owned work. They do not invoke an instance.
 Ordinary partials stay in owned contributions; update the board only on an
 actual claim/resume/return or material owner/object/routing change.
+
+Latest preparation delta: [FINT1 review incorporation](../cr13/2026-10-09-cr13-CPR1-02-int.md). The shared contract is compacted;
+scientific broadening/constructive-escape branches are explicit. Independent
+review of the amended actual files remains pending; no launch or pilot ran.

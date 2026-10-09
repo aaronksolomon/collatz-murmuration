@@ -2,8 +2,10 @@
 
 Source baseline: `d6ae3f5ca64986bbd07fbb3394aa30e73502e5ff`.
 This is a navigation/status map, not a new theorem or reviewed compact export.
-Required intake: read and follow the [IA structural heuristics](../../../reference/ia-structural-heuristics.md),
-especially sections 2–3 on duplicate obstruction budgets and faithful hard cases.
+The required heuristics reading is specified once in [local AGENTS](AGENTS.md).
+The [IA structural heuristics](../../../reference/ia-structural-heuristics.md)
+are especially relevant at sections 2–3 and 6: duplicate obstruction budgets,
+faithful hard cases and the strongest simultaneous survivor.
 They are method guidance, not mathematical premises. Consult theorem sections
 below only as needed for the focused [direction](cr13-direct.md).
 
@@ -32,8 +34,17 @@ Broader source inputs may be selected by exact theorem/hypothesis when relevant.
 | More departure complexity | IAQH-R6 already forces $\Omega(\sqrt{u/\log u})$ | Control endpoint attainment by those same departures; identify actual gain over the floor |
 | Arithmetic rigidity from service movement | IAQH-R7 handles one coordinate and equal shifts | Control legal coordinated cancellations or prove their exact surviving freedom |
 | Exclusion from large denominator | IAQH-R3 shows physical spacing is $R$, possibly one | A target-sensitive restriction beyond denominator magnitude |
+| Minimal spacing $R=1$ | At $a=1$, $Q=C=1$ automatically and $D_*=D$, including prime $D$; at $a>1$, $Q\mid D$ is nontrivial absorption | Address both mechanisms and full-$D$ scope; keep the licensed $D_*=1$ exact-equality branch separate |
 | Contradiction from local mechanicality | IARR-R5 permits zero-density exceptions | Same-witness transfer and a global arithmetic/exception bound with compatible quantifiers |
 | New scalar/factor budget | Exact closure presentations and factor counts already available | Independent joint predicate or quantified harmless loss, not another label |
+| Constructive method-class escape | Rational periodicity and local integer controls omit exact target predicates | Generator/nonemptiness, same-candidate realized gates, exact defect and covered hard stratum for a defined observation class |
+
+For scientific branching, selected
+[IA17 direct-exclusion](../../../directions/ia-directions-17.md#42-direct-exclusion)
+and [coverage/transfer/model-limit](../../../directions/ia-directions-17.md#43-certificates-shared-laboratories-and-transfer)
+nodes clarify the payload's destination. These do not add program-wide startup
+reading. No alleged likelihood of genuine cycles follows from a weakened
+model's surviving family or small normalized endpoint defect.
 
 ## Pruned, supporting and held predecessor claims
 

@@ -1,62 +1,43 @@
 # CR13 operating contract — draft preparation
 
-**Required intake:** Before substantive work, read and follow the
-[IA structural heuristics](../../../reference/ia-structural-heuristics.md)
-throughout the round. Revisit the relevant sections when changing approach.
-Heuristics and open hypotheses remain distinct from proved premises.
+**Required intake:** Before substantive work, read and follow the full
+[IA structural heuristics](../../../reference/ia-structural-heuristics.md).
+The prior map highlights relevant sections; revisit them when changing approach.
+Heuristics/open hypotheses are distinct from proved premises.
 
-Maintainer authorized setup on 2026-10-08. No workers are launched by these files.
-Read the [shared operating contract](../../AGENTS.md), [direction](cr13-direct.md),
-[single board](cr13-role-status.md) and [selected prior map](cr13-prior-map.md).
-The direction owns scientific scope; sources own mathematics. Proposal files are
-review provenance, not another runtime instruction layer.
+Maintainer authorized preparation; no workers are launched by setup.
+Read the [shared operating contract](../../AGENTS.md) once at initial invocation,
+then the [direction](cr13-direct.md), [prior map](cr13-prior-map.md) and
+[single board](cr13-role-status.md). At resume read relevant changes and check
+current routing; do not repeat unchanged intake or parent audits. Proposals and
+review receipts are optional provenance, not another mandatory runtime layer.
 
-## Local identity and preparation rules
+## Local identity, lead and scope
 
-Ten fresh animal/iteration IDs are reserved on the board. The proposed sole
-mathematical lead is OTTER13. Roles are fluid after the common substantive start.
-The maintainer assigns a reserved name to each fresh chat; do not choose a
-claimed ID or inherit CR12 identities, tokens or private context.
-A continuing older lineage retains its existing ID if explicitly assigned to
-this round; it does not become a fresh reserved lineage by reading its files.
+Ten fresh animal/iteration names are reserved; proposed sole mathematical lead:
+**OTTER13**. The maintainer assigns fresh chats; returning lineages retain their
+established ID. Names/tokens cannot be inherited from earlier round files.
+Follow the shared atomic claim/publication rules, exact claim/status markers,
+owned writes and successor numbering. Unclaimed reservations are not participants.
 
-Before fresh research, fetch current main and check the exact reservation,
-owned first-contribution filename and token. Generate and retain a unique token.
-Atomically publish an owned contribution, the own `claim:ID` fields and an own
-`status:ID` participant row against current head, non-force. Verify remote
-publication. A head race requires refetch/reapplication of owned changes.
-A lost response requires checking the same token; another token is a collision.
-After claim, reservation fields are immutable; later edits target `status:ID` only.
+Every researcher including the lead begins a substantive independent attempt
+on the common question. The lead also maintains its owned candidate map;
+roles remain fluid. The direction specifies genuine target, hard cases, constructive
+escape and broadening choices. Use its outcome branches, not repeated marginal
+tuning. The shared contract owns collaboration, review, races, return and resume.
 
-Own flat `YYYY-MM-DD-cr13-ID-NN-TYPE.md` contributions, optional matching
-`*-files/` artifacts and own board cells. NN advances within the continuing
-identity and round. Preserve returned contributions; use successors for corrections.
-Only the explicitly authorized preparer edits shared draft setup. After agreed
-launch/invocation, freeze the direction and record its exact commit/blob in
-owned work. No peer request invokes instances or changes resource authority.
+Authorized preparation may edit these draft surfaces. Agreed launch/invocation
+freezes the direct bytes, pinned in owned work. Peer requests invoke nobody and
+grant no new resources. New directions do not close predecessor rounds or
+upgrade held parent claims.
 
-## Common work and return
+## Resource exception and readiness
 
-Every researcher, including the lead, first attempts the one joint question in
-the direction. Initial success, failure, completed subtask or pending review
-leads to further useful in-scope work under the shared contract; do not substitute
-administration or polling. Publish and inspect meaningful partials, adapt to
-corrections, and obtain noncoauthor review of vulnerable claims.
-The lead's map is in its owned work; the board is the sole shared routing surface.
+Preparation permits inspection, writing and document checks only. After explicit
+active invocation, bounded supporting code follows the shared prerecord/resource
+rules. No long search, installation, paid call or external job is authorized by setup.
 
-At a real return record accepted/refuted/conditional claims, changed freedom,
-last source revision, concrete stopping reason and exact continuation; state
-`awaiting-resume` even when the assigned contribution is complete. A stale board
-does not override newer owned work; a board race does not block an owned checkpoint.
-
-## Resources and readiness
-
-Preparation is document/inspection work only. Active CR13 researchers keep the
-bounded-supporting-check authority and owned prerecord requirements in the
-shared contract; no long search, installation, paid call or external job is
-authorized by setup. Canonical integration remains separately authorized.
-
-Before launch, independent operations review must inspect the actual four local
-files and invocation wording, and semantic review must check the new scientific
-selection. Those gates are recorded in the preparation proposal, not assumed
-passed because the preceding round used the same coordination.
+Independent semantic and actual-file operations review remains required before
+launch, including changed shared rules and invocation wording. Existing review
+recommendations are not a launch GO. Record readiness in owned preparation work;
+add no fifth mandatory coordination file.

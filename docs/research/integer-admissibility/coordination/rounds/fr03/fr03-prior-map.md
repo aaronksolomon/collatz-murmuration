@@ -2,8 +2,10 @@
 
 Source baseline: `d6ae3f5ca64986bbd07fbb3394aa30e73502e5ff`.
 This is navigation and status selection, not a new theorem or compact export.
-Required intake: read and follow the [IA structural heuristics](../../../reference/ia-structural-heuristics.md),
-especially sections 2–3 on common witnesses and omitted hard-case predicates.
+The required heuristics reading is specified once in [local AGENTS](AGENTS.md).
+The [IA structural heuristics](../../../reference/ia-structural-heuristics.md)
+are especially relevant at sections 2–3 and 6: common witnesses, omitted
+hard-case predicates and the strongest simultaneous survivor.
 They are method guidance. Consult the linked source sections by dependency;
 do not load the whole FR02 ledger as onboarding.
 
@@ -51,6 +53,13 @@ claims is an initial assignment.
 | Few reset aggregate maps | R5/R10 already collapse words at aggregate resolution | Bound admissible joint input/image placement; formulas alone do not realize paths |
 | Another selected length ceiling | R6 already excludes $\ell_*\ge64$ on ARR | A joint incompatibility or scoped elimination with coverage of the lower-length branch |
 | Many repeated pairs or log transitions | Held source selections have distinct partners, winds and diluted offsets | Independent same-witness inheritance and a charged joint consequence |
+| Constructive joint partial realization | Scalar phase mass and individually realized prefixes do not attach whole paths | One root/head, proven nonempty generator, actual integer edges/phase/word/path gates, exact missing seam/extension deficit and method-class scope |
+
+A joint relation's phase projection must inherit its actual weights and original
+ARR selection through a sound genuine-target inclusion. Multiplying independent
+integer, phase and word capacities does not supply that relation.
+Constructive descriptions and proofs remain analytic; numerical execution of
+generators has no new authorization.
 
 ## Held source references and cleanup boundary
 

@@ -1,11 +1,6 @@
 # CR13 — joint structure and exact endpoint attainment
 
-**Required intake:** Before substantive work, read and follow the
-[IA structural heuristics](../../../reference/ia-structural-heuristics.md)
-throughout the round. Revisit the relevant sections when changing approach.
-Heuristics and open hypotheses remain distinct from proved premises.
-
-Draft preparation r1, 2026-10-08, America/Los_Angeles.
+Draft preparation r2, 2026-10-09, America/Los_Angeles.
 Source baseline: `d6ae3f5ca64986bbd07fbb3394aa30e73502e5ff`.
 Maintainer authorized preparation; this draft launches no researchers.
 Local intake: [contract](AGENTS.md), this direction, [board](cr13-role-status.md)
@@ -91,9 +86,22 @@ resonant descents; arbitrary simultaneous moves are not classified.
 
 ## Hard case and proposed first discriminator
 
-Confront fully absorbed content ($R=1$), sparse but diverging departures,
-and coordinated service changes whose weighted effects cancel modulo $D_*$.
-Large reduced denominator alone does not give large physical root spacing.
+Confront **minimal physical-root spacing $R=1$** through two distinct mechanisms:
+
+~~~math
+a=1\Longrightarrow Q=C=R=1,\quad D_*=D;\qquad
+a>1,\ R=1\Longleftrightarrow Q\mid D.
+\tag{CR13-T5}
+~~~
+
+The first is automatic and includes prime $D$ with the full remaining modulus;
+the second is nontrivial Mersenne absorption. Neither may be dropped to obtain
+a generic conclusion. Also retain sparse but diverging departures and coordinated
+service changes whose weighted effects cancel modulo $D_*$. Large reduced
+denominator alone does not give large physical root spacing.
+For $D_*=1$, the congruence is vacuous; the exact equality, legal profile,
+positive root and period conditions remain. Apply this branch only at its
+licensed domain, without bypassing stronger imported large-period bounds.
 No individual-move theorem supplies the missing multi-coordinate bound.
 
 A natural first discriminator is the set of endpoint residues attainable by
@@ -113,7 +121,9 @@ exceptions are different objects; any transfer between them requires proof.
 |---|---|---|
 | C0: Does the proposed carrier retain the genuine target and a nonautomatic joint predicate? | Exact inclusion and dependency map, or the smallest missing predicate | If sound, C1; if reconstruction/automatic, C2 with the exposed free mode |
 | C1: Can legal structured profiles attain the distinguished endpoint target? | Scoped nonattainment proof, attained-class restriction, or faithful accommodation | Nonattainment to C3 coverage; target survives to C2 |
-| C2: What correlated freedom defeats the proposed restriction? | A proved accommodation/method boundary with declared omissions, or a new coupling lemma | Test that specific omitted attachment at C1; if this method class is delimited, record its terminal scope and switch representation |
+| C2: What correlated freedom defeats the proposed restriction? | Strongest jointly compatible survivor and exact missing gate | C2a for a broader connector, or C2b for constructive method-class escape |
+| C2a: Can a broader correlated invariant constrain the retained target? | New residue, placement, genealogy or other coupling with sound inclusion | C1 in the new representation; preserve the strongest survivor of the old one |
+| C2b: Does a constructive family escape the declared observation/cancellation class? | A generator/nonemptiness proof, jointly realized gates, quantitative deficit and method-class scope | Terminate only that class; export its first missing attachment to a broader C0 |
 | C3: Does the exclusion cover every retained stratum? | Exact coverage and residual-domain partition | Covered domain closes; uncovered branch returns to C1 with its precise surviving condition |
 | Inactive selection, empty premise or underpowered count | Nonactivation proof and exact selector/weight debt | C0 on a new justified joint selector; never continue the old activation by renaming it |
 
@@ -122,6 +132,45 @@ A few sample survivors do not prove a uniform method-impossibility theorem.
 Each result must say what it removes from or reveals about the hardest retained
 case. Constant sharpening requires a stated consequence for C1 or C3.
 
+C2a/C2b are choices, not a mandatory sequence. A quick defeat should broaden
+the connector or representation, rather than trap the team in that particular
+restriction. New invariants, dualities and other early mathematical structures
+are welcome when their new joint question and strongest prior are clear.
+Reconstruction defeats a claimed compression benefit, not all full-information
+analytic arguments.
+
+## Constructive escape as a principal outcome
+
+A proved constructive method limit may be the main outcome of this round.
+Specify the parameter domain, a generator and nonemptiness proof, which genuine
+predicates the **same witness** satisfies, the first omitted gates, hardest
+covered stratum and precise finite/uniform/asymptotic/conditional scope.
+Compare against the strongest rational or local-integer control, not an easy
+weaker surrogate. Prime-family asymptotics require their own existence premise;
+no infinite prime supply is assumed.
+
+For an endpoint-nearness diagnostic, specify a licensed integer root domain
+$\mathcal X$ and candidate-selection rule. If $\mathcal X\cap\mathbb Z$ is empty,
+report that. Otherwise one possible diagnostic is
+
+~~~math
+d_{\rm end}(H;\mathcal X)=
+\min_{x\in\mathcal X\cap\mathbb Z}|A_0-RS(H)-D_*x|.
+\tag{CR13-T6}
+~~~
+
+Record the exact defect/residue as well as physical discrepancy $d_{\rm end}/D_*$
+and root-window size. Small normalized error with a huge modulus is weak
+evidence; this diagnostic is optional and is not an independent obstruction.
+At $D_*=1$, test exact root/legal conditions rather than invent a modular gate.
+Report actual integer successor/valuation and cyclic predicates separately
+from merely legal rational periodicity.
+
+A family surviving necessary tests shows room for a method to fail. Use
+likelihood/density language only relative to an explicit candidate distribution,
+conditioning event, validated frequency and baseline, with unchecked gates
+stated. It does not give an unconditional probability of a nontrivial cycle.
+
 ## One mathematical lead and fluid roles
 
 Proposed fresh lead: **OTTER13**. The lead makes a mathematical attempt with
@@ -129,6 +178,8 @@ the team, then maintains the candidate/premise/dependency map in owned work.
 It names the leading candidate, first vulnerable step, surviving freedom and
 next discriminator. It requests independent and adversarial checks where those
 change the decision. Selection for effort is not proof acceptance.
+Preserve a serious orthogonal representation through the leading candidate's
+first adversarial challenge; agreement alone must not narrow the mathematics.
 
 There is one mathematical lead in this team. Other researchers may construct,
 challenge, generalize, audit or synthesize as the mathematics requires; no
@@ -141,6 +192,14 @@ contract's published-partial, acknowledgment, race and sustained-work rules.
 FR03 tests a fixed-row joint integer/phase/word/path conjunction. Send exact
 parameterized lemmas or checked specializations directly to its lead and peers;
 no constants or witness intersections transfer by analogy.
+
+This is a local direct-exclusion collaboration within
+[IA17 X-COMPAT/X-ARITH/X-INTEGER](../../../directions/ia-directions-17.md#42-direct-exclusion).
+Scoped failures and coverage debts can export to
+[COVER/V-TRANSFER/C-MODEL](../../../directions/ia-directions-17.md#43-certificates-shared-laboratories-and-transfer)
+under its [scale/transfer discipline](../../../directions/ia-directions-17.md#5-scale-handoff-and-compute-selection).
+These are selected scientific references, not extra mandatory startup documents
+or an amendment of the full IA portfolio.
 
 The [prior map](cr13-prior-map.md) separates accepted imports from CR12's held
 selected-packet, doubled-row and control claims. Those remain preserved
