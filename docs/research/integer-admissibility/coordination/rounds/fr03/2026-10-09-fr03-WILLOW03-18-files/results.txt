@@ -1,0 +1,46 @@
+{"Q": 0, "actual_path_and_state_floor": 1, "crt_and_upper": 2, "ell": 36, "examples": [{"Y": "8636594389525808041972203520", "d": [], "r": 15, "source": "19723030120411378923798527", "source_floor": true, "source_unit": true, "terminal": "274503575655622782423271"}, {"Y": "8636594389525808041972203520", "d": [], "r": 16, "source": "13148686746940919282532351", "source_floor": true, "source_unit": false, "terminal": "274503575655622782423271"}], "rmin": 15, "source_floor": 2, "source_nonmultiple3": 1, "tests": 33, "words": 1}
+{"Q": 1, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 36, "examples": [], "rmin": 16, "source_floor": 0, "source_nonmultiple3": 0, "tests": 1152, "words": 36}
+{"Q": 2, "actual_path_and_state_floor": 4, "crt_and_upper": 4, "ell": 36, "examples": [{"Y": "46901565231416553647889734848", "d": [[2, 1], [4, 1]], "r": 18, "source": "31735450925065713392025599", "source_floor": true, "source_unit": true, "terminal": "372677202934389602550271"}, {"Y": "46901565231416553647889734848", "d": [[2, 1], [4, 1]], "r": 19, "source": "21156967283377142261350399", "source_floor": true, "source_unit": true, "terminal": "372677202934389602550271"}], "rmin": 18, "source_floor": 4, "source_nonmultiple3": 4, "tests": 19980, "words": 666}
+{"Q": 0, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 37, "examples": [], "rmin": 15, "source_floor": 0, "source_nonmultiple3": 0, "tests": 33, "words": 1}
+{"Q": 1, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 37, "examples": [], "rmin": 17, "source_floor": 0, "source_nonmultiple3": 0, "tests": 1147, "words": 37}
+{"Q": 2, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 37, "examples": [], "rmin": 19, "source_floor": 0, "source_nonmultiple3": 0, "tests": 20387, "words": 703}
+{"Q": 0, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 38, "examples": [], "rmin": 16, "source_floor": 0, "source_nonmultiple3": 0, "tests": 32, "words": 1}
+{"Q": 1, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 38, "examples": [], "rmin": 18, "source_floor": 0, "source_nonmultiple3": 0, "tests": 1140, "words": 38}
+{"Q": 2, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 38, "examples": [], "rmin": 19, "source_floor": 0, "source_nonmultiple3": 0, "tests": 21489, "words": 741}
+{"Q": 0, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 39, "examples": [], "rmin": 17, "source_floor": 0, "source_nonmultiple3": 0, "tests": 31, "words": 1}
+{"Q": 1, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 39, "examples": [], "rmin": 18, "source_floor": 0, "source_nonmultiple3": 0, "tests": 1170, "words": 39}
+{"Q": 2, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 39, "examples": [], "rmin": 20, "source_floor": 0, "source_nonmultiple3": 0, "tests": 21840, "words": 780}
+{"Q": 0, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 40, "examples": [], "rmin": 17, "source_floor": 0, "source_nonmultiple3": 0, "tests": 31, "words": 1}
+{"Q": 1, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 40, "examples": [], "rmin": 19, "source_floor": 0, "source_nonmultiple3": 0, "tests": 1160, "words": 40}
+{"Q": 2, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 40, "examples": [], "rmin": 21, "source_floor": 0, "source_nonmultiple3": 0, "tests": 22140, "words": 820}
+{"Q": 0, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 41, "examples": [], "rmin": 18, "source_floor": 0, "source_nonmultiple3": 0, "tests": 30, "words": 1}
+{"Q": 1, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 41, "examples": [], "rmin": 20, "source_floor": 0, "source_nonmultiple3": 0, "tests": 1148, "words": 41}
+{"Q": 2, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 41, "examples": [], "rmin": 21, "source_floor": 0, "source_nonmultiple3": 0, "tests": 23247, "words": 861}
+{"Q": 0, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 42, "examples": [], "rmin": 19, "source_floor": 0, "source_nonmultiple3": 0, "tests": 29, "words": 1}
+{"Q": 1, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 42, "examples": [], "rmin": 20, "source_floor": 0, "source_nonmultiple3": 0, "tests": 1176, "words": 42}
+{"Q": 2, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 42, "examples": [], "rmin": 22, "source_floor": 0, "source_nonmultiple3": 0, "tests": 23478, "words": 903}
+{"Q": 0, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 43, "examples": [], "rmin": 19, "source_floor": 0, "source_nonmultiple3": 0, "tests": 29, "words": 1}
+{"Q": 1, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 43, "examples": [], "rmin": 21, "source_floor": 0, "source_nonmultiple3": 0, "tests": 1161, "words": 43}
+{"Q": 2, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 43, "examples": [], "rmin": 23, "source_floor": 0, "source_nonmultiple3": 0, "tests": 23650, "words": 946}
+{"Q": 0, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 44, "examples": [], "rmin": 20, "source_floor": 0, "source_nonmultiple3": 0, "tests": 28, "words": 1}
+{"Q": 1, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 44, "examples": [], "rmin": 22, "source_floor": 0, "source_nonmultiple3": 0, "tests": 1144, "words": 44}
+{"Q": 2, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 44, "examples": [], "rmin": 23, "source_floor": 0, "source_nonmultiple3": 0, "tests": 24750, "words": 990}
+{"Q": 0, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 45, "examples": [], "rmin": 21, "source_floor": 0, "source_nonmultiple3": 0, "tests": 27, "words": 1}
+{"Q": 1, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 45, "examples": [], "rmin": 22, "source_floor": 0, "source_nonmultiple3": 0, "tests": 1170, "words": 45}
+{"Q": 2, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 45, "examples": [], "rmin": 24, "source_floor": 0, "source_nonmultiple3": 0, "tests": 24840, "words": 1035}
+{"Q": 0, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 46, "examples": [], "rmin": 21, "source_floor": 0, "source_nonmultiple3": 0, "tests": 27, "words": 1}
+{"Q": 1, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 46, "examples": [], "rmin": 23, "source_floor": 0, "source_nonmultiple3": 0, "tests": 1150, "words": 46}
+{"Q": 2, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 46, "examples": [], "rmin": 25, "source_floor": 0, "source_nonmultiple3": 0, "tests": 24863, "words": 1081}
+{"Q": 0, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 47, "examples": [], "rmin": 22, "source_floor": 0, "source_nonmultiple3": 0, "tests": 26, "words": 1}
+{"Q": 1, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 47, "examples": [], "rmin": 24, "source_floor": 0, "source_nonmultiple3": 0, "tests": 1128, "words": 47}
+{"Q": 2, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 47, "examples": [], "rmin": 25, "source_floor": 0, "source_nonmultiple3": 0, "tests": 25944, "words": 1128}
+{"Q": 0, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 48, "examples": [], "rmin": 23, "source_floor": 0, "source_nonmultiple3": 0, "tests": 25, "words": 1}
+{"Q": 1, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 48, "examples": [], "rmin": 24, "source_floor": 0, "source_nonmultiple3": 0, "tests": 1152, "words": 48}
+{"Q": 2, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 48, "examples": [], "rmin": 26, "source_floor": 0, "source_nonmultiple3": 0, "tests": 25872, "words": 1176}
+{"Q": 0, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 49, "examples": [], "rmin": 23, "source_floor": 0, "source_nonmultiple3": 0, "tests": 25, "words": 1}
+{"Q": 1, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 49, "examples": [], "rmin": 25, "source_floor": 0, "source_nonmultiple3": 0, "tests": 1127, "words": 49}
+{"Q": 2, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 49, "examples": [], "rmin": 27, "source_floor": 0, "source_nonmultiple3": 0, "tests": 25725, "words": 1225}
+{"Q": 0, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 50, "examples": [], "rmin": 24, "source_floor": 0, "source_nonmultiple3": 0, "tests": 24, "words": 1}
+{"Q": 1, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 50, "examples": [], "rmin": 26, "source_floor": 0, "source_nonmultiple3": 0, "tests": 1100, "words": 50}
+{"Q": 2, "actual_path_and_state_floor": 0, "crt_and_upper": 0, "ell": 50, "examples": [], "rmin": 27, "source_floor": 0, "source_nonmultiple3": 0, "tests": 26775, "words": 1275}
+{"SUMMARY": {"Q": [0, 2], "actual_full_floor": 5, "crt": 6, "ell": [36, 50], "test_bound": 1000000, "tests": 372635}}
