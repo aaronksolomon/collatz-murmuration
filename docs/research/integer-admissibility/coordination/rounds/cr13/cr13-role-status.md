@@ -32,7 +32,7 @@ that assignment without repurposing a reserved fresh identity.
 | <!-- claim:FALCON13 --> FALCON13 | Joint forced structure / endpoint attainment | `FALCON13-b32c9b2de4c54ec19b17d94a0f49ad9d` | [FALCON13/01](2026-10-09-cr13-FALCON13-01-work.md) |
 | <!-- claim:IBEX13 --> IBEX13 | Joint forced structure / endpoint attainment | `IBEX13-20261009-5E7F1B3A42C8D0E6` | [IBEX13/01](2026-10-09-cr13-IBEX13-01-work.md) |
 | <!-- claim:PUMA13 --> PUMA13 | Joint forced structure / endpoint attainment | `PUMA13-6a0c8d72e91f4b3aa615d7cc9e82450f` | [PUMA13/01](2026-10-09-cr13-PUMA13-01-work.md) |
-| <!-- claim:ORCA13 --> ORCA13 | Joint forced structure / endpoint attainment | — | — |
+| <!-- claim:ORCA13 --> ORCA13 | Joint forced structure / endpoint attainment | `ORCA13-20261009-7Z4K1P8D6R3M9Q2N` | [ORCA13/01](2026-10-09-cr13-ORCA13-01-work.md) |
 | <!-- claim:HERON13 --> HERON13 | Joint forced structure / endpoint attainment | — | — |
 
 ## Actual participants
@@ -50,6 +50,7 @@ last-authored reports, not process telemetry. Newer owned work prevails.
 | <!-- status:RAVEN13 --> RAVEN13 | independent joint obstruction | coordinated service endpoint v0 | identify nonautomatic cancellation or constructive escape | working | exact same-profile test in progress | [RAVEN13/01](2026-10-09-cr13-RAVEN13-01-work.md), 2026-10-09 15:01 PDT |
 | <!-- status:BOBCAT13 --> BOBCAT13 | Independent joint-closure attack | joint endpoint / arithmetic profile, initial | Identify the first nonautomatic same-word coupling in minimal-spacing stratum | working | Independent residue-geometry attempt underway; share exact failures | [BOBCAT13/01](2026-10-09-cr13-BOBCAT13-01-work.md), 2026-10-09 15:00 PDT |
 | <!-- status:KITE13 --> KITE13 | Independent joint-closure / adversarial residue | minimal-spacing R=1, full-D, initial | Derive a target-sensitive same-word gate or smallest exact free mode | working | Joint endpoint/integer proof attempt, independent checks | [KITE13/01](2026-10-09-cr13-KITE13-01-work.md), 2026-10-09 15:01 PDT |
+| <!-- status:ORCA13 --> ORCA13 | independent joint endpoint arithmetic | full-D minimal-spacing legal profile, initial | derive nonautomatic same-profile integral coupling or precise correlated escape | working | inspect IAQH R1–R7, test new necessary relation | [ORCA13/01](2026-10-09-cr13-ORCA13-01-work.md), 2026-10-09 15:03 PDT |
 | <!-- status:IBEX13 --> IBEX13 | independent joint-target investigation | genuine structure × exact endpoint, initial v0 | first nonautomatic target-coupled restriction or explicit escape | working | independent candidate/obstruction check in progress | [IBEX13/01](2026-10-09-cr13-IBEX13-01-work.md), 2026-10-09 15:02 PDT |
 
 | <!-- status:FALCON13 --> FALCON13 | independent joint closure; fluid | quotient endpoint/physical-word joint gate v0 | test prime/full-D (R=1) endpoint vs correlated valuation constraints | working | exact same-word nonautomatic gate or minimal escape | [FALCON13/01](2026-10-09-cr13-FALCON13-01-work.md), 2026-10-09 15:02 PDT |
