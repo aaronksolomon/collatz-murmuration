@@ -1,0 +1,258 @@
+{
+  "description": "Exact rational compact evidence extract, full per-Q for all lengths in local run output; GitHub source script deterministically reproduces complete JSON. Numerators/denominators are decimal strings, not JS floats.",
+  "date": "2026-10-09",
+  "source_script_blob": "c00bc66d8f05cd291adb5cfe8496e88069c55460",
+  "domain": "actual ARR ell 50..63; exact 56 source cells, canonical weight and physical terminal-height, stopped-code N(L,Q)",
+  "source_constants": {
+    "u": "137528045312",
+    "z": "80448749305",
+    "S55": "1046/25",
+    "original_ARR_strict_floor": "583575000/68",
+    "all_cell_weight_ceiling": "408563153/10000000",
+    "precision": "1/10000000"
+  },
+  "rows": [
+    {
+      "ell": 50,
+      "exact_weight_cap": {
+        "numerator": "240956091380330577",
+        "denominator": "5120000000"
+      },
+      "Qmax": 14,
+      "max_stop_index": 28,
+      "below_compulsory": false
+    },
+    {
+      "ell": 51,
+      "exact_weight_cap": {
+        "numerator": "46025717250363869",
+        "denominator": "1280000000"
+      },
+      "Qmax": 13,
+      "max_stop_index": 27,
+      "below_compulsory": false
+    },
+    {
+      "ell": 52,
+      "exact_weight_cap": {
+        "numerator": "140429549825371879",
+        "denominator": "5120000000"
+      },
+      "Qmax": 13,
+      "max_stop_index": 27,
+      "below_compulsory": false
+    },
+    {
+      "ell": 53,
+      "exact_weight_cap": {
+        "numerator": "52757390900167221",
+        "denominator": "2560000000"
+      },
+      "Qmax": 12,
+      "max_stop_index": 27,
+      "below_compulsory": false
+    },
+    {
+      "ell": 54,
+      "exact_weight_cap": {
+        "numerator": "79274157561093337",
+        "denominator": "5120000000"
+      },
+      "Qmax": 12,
+      "max_stop_index": 26,
+      "below_compulsory": false
+    },
+    {
+      "ell": 55,
+      "exact_weight_cap": {
+        "numerator": "59419750619372949",
+        "denominator": "5120000000"
+      },
+      "Qmax": 12,
+      "max_stop_index": 26,
+      "below_compulsory": false
+    },
+    {
+      "ell": 56,
+      "exact_weight_cap": {
+        "numerator": "1746205834079089",
+        "denominator": "204800000"
+      },
+      "Qmax": 11,
+      "max_stop_index": 26,
+      "below_compulsory": true
+    },
+    {
+      "ell": 57,
+      "exact_weight_cap": {
+        "numerator": "16046286715766277",
+        "denominator": "2560000000"
+      },
+      "Qmax": 11,
+      "max_stop_index": 25,
+      "below_compulsory": true
+    },
+    {
+      "ell": 58,
+      "exact_weight_cap": {
+        "numerator": "22945618906496047",
+        "denominator": "5120000000"
+      },
+      "Qmax": 10,
+      "max_stop_index": 25,
+      "below_compulsory": true
+    },
+    {
+      "ell": 59,
+      "exact_weight_cap": {
+        "numerator": "1653219995027551",
+        "denominator": "512000000"
+      },
+      "Qmax": 10,
+      "max_stop_index": 25,
+      "below_compulsory": true
+    },
+    {
+      "ell": 60,
+      "exact_weight_cap": {
+        "numerator": "11943729047315863",
+        "denominator": "5120000000"
+      },
+      "Qmax": 10,
+      "max_stop_index": 24,
+      "below_compulsory": true
+    },
+    {
+      "ell": 61,
+      "exact_weight_cap": {
+        "numerator": "2071598158212571",
+        "denominator": "1280000000"
+      },
+      "Qmax": 9,
+      "max_stop_index": 24,
+      "below_compulsory": true
+    },
+    {
+      "ell": 62,
+      "exact_weight_cap": {
+        "numerator": "116122734941513",
+        "denominator": "102400000"
+      },
+      "Qmax": 9,
+      "max_stop_index": 24,
+      "below_compulsory": true
+    },
+    {
+      "ell": 63,
+      "exact_weight_cap": {
+        "numerator": "960153547449159",
+        "denominator": "1280000000"
+      },
+      "Qmax": 8,
+      "max_stop_index": 23,
+      "below_compulsory": true
+    }
+  ],
+  "ell56_by_Q": [
+    {
+      "Q": 0,
+      "exact_weight_cap": {
+        "numerator": "1065954210347",
+        "denominator": "1280000000"
+      }
+    },
+    {
+      "Q": 1,
+      "exact_weight_cap": {
+        "numerator": "51339045565133",
+        "denominator": "5120000000"
+      }
+    },
+    {
+      "Q": 2,
+      "exact_weight_cap": {
+        "numerator": "145112536672599",
+        "denominator": "2560000000"
+      }
+    },
+    {
+      "Q": 3,
+      "exact_weight_cap": {
+        "numerator": "202283144635017",
+        "denominator": "1024000000"
+      }
+    },
+    {
+      "Q": 4,
+      "exact_weight_cap": {
+        "numerator": "239371467063183",
+        "denominator": "512000000"
+      }
+    },
+    {
+      "Q": 5,
+      "exact_weight_cap": {
+        "numerator": "841858544906251",
+        "denominator": "1024000000"
+      }
+    },
+    {
+      "Q": 6,
+      "exact_weight_cap": {
+        "numerator": "6105820049911661",
+        "denominator": "5120000000"
+      }
+    },
+    {
+      "Q": 7,
+      "exact_weight_cap": {
+        "numerator": "7469392578084499",
+        "denominator": "5120000000"
+      }
+    },
+    {
+      "Q": 8,
+      "exact_weight_cap": {
+        "numerator": "520942435981933",
+        "denominator": "320000000"
+      }
+    },
+    {
+      "Q": 9,
+      "exact_weight_cap": {
+        "numerator": "6993717516474933",
+        "denominator": "5120000000"
+      }
+    },
+    {
+      "Q": 10,
+      "exact_weight_cap": {
+        "numerator": "2145704803083723",
+        "denominator": "2560000000"
+      }
+    },
+    {
+      "Q": 11,
+      "exact_weight_cap": {
+        "numerator": "2499476071537869",
+        "denominator": "5120000000"
+      }
+    }
+  ],
+  "excluded_length_candidates": [
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63
+  ],
+  "boundary_gap_ell56": {
+    "numerator": "193540820655487",
+    "denominator": "3481600000",
+    "approximate": 55589.6199033453
+  },
+  "audit_status": "author exact rational computation; independent semantic review of source injection and arithmetic pending; not a global cycle exclusion"
+}
