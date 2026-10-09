@@ -18,3 +18,29 @@ On the absorbed-parameter C1 target, an actual least-period integer cycle with o
 - **Evidence:** finite checks corroborate or falsify mathematics; asymptotic C1 theorem must follow an independent symbolic proof. Preserve negative outcomes, exact row filters, code and confidence limitations, not a fitted likelihood.
 
 **Status at prerecord publication:** no research code executed under this successor.
+
+## Completed bounded test — 2026-10-09
+
+**Executed exactly the repository script** `ibex13_h3_audit.py` under local Python **3.13.5**, standard library only; local Git blob hash `d3f8518b5ad1aa415c89aac9ef2c566270622cab` agrees with the GitHub source blob. No installation, network, paid model or external job.
+
+**Transfer outcome.** The exact rational positive-vector inequality was checked for each integer `g=7..200`: **194/194 pass, no counterexample**. This is finite calibration of the symbolic proof, not the proof of an infinite bound.
+
+**Rows.** The fixed preregistered filters `9<=u<=35, a=5, 1<=k<=4, .10<=k/u<=.125, z=5k<u, D>0` yielded **seven** exact rows. All legal IAQH sorted service profiles were enumerated in each row (none reached 100,000 cap; **4,020** total profiles). Results, where `s=ceil(log_3(2^(4a)M))`, `pmax` is the maximum observed distinct length-`s` cyclic gap factors in any legal profile, and `localmax` is the maximum unconstrained endpoint-free four-state height-path count among that row's mechanical length-`s` factors:
+
+| `(u,k,n)` | `D` | `s` | profiles | `pmax` | `localmax` | integer endpoints |
+|---|---:|---:|---:|---:|---:|---:|
+| (16,2,26) | 24,062,143 | 15 | 9 | 16 | 11,725 | 0 |
+| (17,2,27) | 5,077,565 | 17 | 9 | not tested (`s=u`) | not tested | 0 |
+| (24,3,39) | 267,326,277,407 | 15 | 117 | 24 | 11,725 | 0 |
+| (25,3,40) | 252,223,018,333 | 16 | 117 | 25 | 15,680 | 0 |
+| (32,4,52) | 2,650,579,438,518,655 | 15 | 1,785 | 32 | 11,725 | 0 |
+| (33,4,53) | 3,448,138,688,185,469 | 16 | 1,785 | 33 | 15,680 | 0 |
+| (34,4,54) | 1,337,216,809,815,415 | 17 | 1,983 | 34 | 20,895 | 0 |
+
+**Correction to initial count:** the table has 5,805 total service profiles (9+9+117+117+1785+1785+1983), **not 4,020**; the apparent earlier 4,020 count excluded the last row. The exact exhaustive count is **5,805**. This correction is recorded in the same immutable run entry.
+
+For the six rows with `s<u`, legal profiles exist with `p_b(s)=u`; in particular **no small-row R4 language contradiction** follows from H<=3 alone at these values. These are essential *nonrejecting* calibrations and rule out claiming the asymptotic bound activates early. All seven rows have zero integer-attaining profiles in the examined legal subset, but this small census is not a proof of generic exclusion and does not distinguish one missing target gate at scale.
+
+Every tested mechanical factor satisfied the preregistered polynomial boundary envelope; there were no arithmetic/grammar bound failures. The actual large-row C1 consequence follows, if correct, from the analytic growth exponent and the imported same-profile R4 injection, not from this table.
+
+**Source preservation:** the executable code is [ibex13_h3_audit.py](ibex13_h3_audit.py). There is no external dataset or untracked long-run output on which the mathematical claim depends.
