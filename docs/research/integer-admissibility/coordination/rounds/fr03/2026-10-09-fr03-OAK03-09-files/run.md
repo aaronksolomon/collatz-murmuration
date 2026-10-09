@@ -1,0 +1,13 @@
+# OAK03/09 — independent exact-arithmetic audit prerecord
+
+Identity OAK03, immutable token OAK03-20261009-1fadb81af3b34ae98ebdc071ece86789; date 2026-10-09 America/Los_Angeles. Current FR03 AGENTS explicitly authorizes bounded local research execution if prerecorded. This is **before** the audit run; no claimed outcome yet.
+
+**Question / strongest prior:** Independently verify source-size and phase-height capacity behind BIRCH03-GCW85 (original compulsory ARR10/ARR11 selected population) and OAK03-PH85 r1/r2, especially whether replacing OAK/07's coarse (1+f)/2 phase majorant by a rigorously tighter *rational reciprocal exponential* cap strictly excludes selected ell49. Treat FR02-R6 source/word and BIRCH absolute stopped-code transfer as a **mathematical proof premise** to audit separately, not independently assumed by numeric script. Test both positive and negative outcome without prejudgment.
+
+**Exact numerical domain:** fixed u=137528045312,z=80448749305,H=85, ell=47..50, r=ceil((2ell-29)/3)..47, Q=0..floor((3r+29-2ell)/5). Use accepted stopped-code inventory N(H-r,Q), source exit height at actual mechanical phase q, and original source weight. Compare BIRCH exact B49=190107935/16, B50=1073201355/128; compare OAK coarse PH bound on ell49 if available. Compulsory mass exact threshold T=145893750/17. No orbit/cycle simulation.
+
+**Rational upper certificate:** for 0<a<1, log2>2(1/3+1/81+1/1215+1/15309)=L0; so 2^{-a}<1/(sum_{j=0}^d (aL0)^j/j!) for d=3,5,7, since e^t has strictly positive higher terms. This is a strict **upper** bound. The script uses exact Fraction comparisons; its float prints are display only and cannot establish strictness.
+
+**Command / environment / limits:** Publish an exact sibling taylor_check.py then execute the byte-identical local copy under python3 /mnt/data/oak03_09_taylor_check.py with Python3 stdlib Fraction, comb, factorial. Four ell, <150 r-values, <=32 Q each, max 7 Taylor terms, no packages, installation, network, external job, trajectories or unbounded search. Limit 30 seconds, <128 MB RAM. Preserve source SHA256 and full stdout as sibling results.txt, with largest residual (r,Q) terms. A mismatch with exact B49/B50 regression stops any new mathematical claim.
+
+**Next review:** independently inspect soundness of global absolute H85 residue, terminal saturation, and exact-Q stratum counting; compare new bound to original ARR mass on **same** source/head/root. If certificate fires, report a *conditional necessary selected-length bound*, not frontier exclusion; if not, retain the first nonfiring joint (r,Q) survivor and pivot to shared root/word/path coupling. Independently peer-review pending.
