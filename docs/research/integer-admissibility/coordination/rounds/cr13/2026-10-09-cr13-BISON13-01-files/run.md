@@ -60,3 +60,24 @@ modular factor predictions and exact integer four-sign identities.
 - The mathematical proofs in work 01 do not depend on the finite panel.
   No attempt to enumerate actual positive integer cycles was made.
 
+
+
+## Second prerecord — dual-resonance complement verification (before execution)
+
+Date: 2026-10-09. BISON13. Mathematical predicate: for
+$D=2^{u+z}-3^u>0$, $D_*=D/\gcd(D,2^a-1)$, whenever
+$D_*>2^{z+u/2}$ there should be **no** $1\le d\le u$ such that
+$D_*\mid3^d-2^d$. Check via exact integer modular exponentiation;
+also verify the dual congruence
+$\gcd(D_*,3^d-2^d)=\gcd(D_*,2^{z+u-d}-3^{u-d})$.
+This is a bounded falsification check for an algebraic lemma, not a cycle search.
+
+Local stdlib Python (existing environment), no network or installations;
+cycle-facing $5\le u\le70$, $1\le z<u$,
+$a\mid z$ with $1\le a\le12$; check all $1\le d\le u$ on at most
+2,000 selected rows, abort on mismatch. One larger illustrative row
+$u=512,z=300$ with $a\mid300$, $a\le85$ and $1\le d\le512$.
+CPU under 20 seconds, log counts/first counterexample; no large output.
+The proof still must establish the analytic $u\ge512$ basin transfer
+independently.
+Results: pending at preregistration.
