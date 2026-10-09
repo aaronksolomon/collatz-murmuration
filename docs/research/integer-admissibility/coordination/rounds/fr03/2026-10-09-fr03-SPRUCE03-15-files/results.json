@@ -1,0 +1,464 @@
+{
+  "baseline": "FR02-R6 + BIRCH GCW85-r1 (independent review pending)",
+  "threshold": [
+    145893750,
+    17
+  ],
+  "rows": [
+    {
+      "ell": 36,
+      "terms": 350,
+      "uncovered": [],
+      "single_use": [
+        6684375813,
+        32
+      ],
+      "existing_GCW": [
+        7269035769,
+        16
+      ],
+      "single_use_below": false,
+      "existing_GCW_below": false
+    },
+    {
+      "ell": 37,
+      "terms": 337,
+      "uncovered": [],
+      "single_use": [
+        165190571,
+        1
+      ],
+      "existing_GCW": [
+        45680097975,
+        128
+      ],
+      "single_use_below": false,
+      "existing_GCW_below": false
+    },
+    {
+      "ell": 38,
+      "terms": 323,
+      "uncovered": [],
+      "single_use": [
+        2062447753,
+        16
+      ],
+      "existing_GCW": [
+        35062803291,
+        128
+      ],
+      "single_use_below": false,
+      "existing_GCW_below": false
+    },
+    {
+      "ell": 39,
+      "terms": 310,
+      "uncovered": [],
+      "single_use": [
+        12945303393,
+        128
+      ],
+      "existing_GCW": [
+        13623048687,
+        64
+      ],
+      "single_use_below": false,
+      "existing_GCW_below": false
+    },
+    {
+      "ell": 40,
+      "terms": 298,
+      "uncovered": [],
+      "single_use": [
+        9944183733,
+        128
+      ],
+      "existing_GCW": [
+        20539298577,
+        128
+      ],
+      "single_use_below": false,
+      "existing_GCW_below": false
+    },
+    {
+      "ell": 41,
+      "terms": 285,
+      "uncovered": [],
+      "single_use": [
+        7680484999,
+        128
+      ],
+      "existing_GCW": [
+        15671745359,
+        128
+      ],
+      "single_use_below": false,
+      "existing_GCW_below": false
+    },
+    {
+      "ell": 42,
+      "terms": 273,
+      "uncovered": [],
+      "single_use": [
+        6041628587,
+        128
+      ],
+      "existing_GCW": [
+        12301276189,
+        128
+      ],
+      "single_use_below": false,
+      "existing_GCW_below": false
+    },
+    {
+      "ell": 43,
+      "terms": 261,
+      "uncovered": [],
+      "single_use": [
+        4633746753,
+        128
+      ],
+      "existing_GCW": [
+        9256790307,
+        128
+      ],
+      "single_use_below": false,
+      "existing_GCW_below": false
+    },
+    {
+      "ell": 44,
+      "terms": 249,
+      "uncovered": [],
+      "single_use": [
+        1808273949,
+        64
+      ],
+      "existing_GCW": [
+        7146774993,
+        128
+      ],
+      "single_use_below": false,
+      "existing_GCW_below": false
+    },
+    {
+      "ell": 45,
+      "terms": 238,
+      "uncovered": [],
+      "single_use": [
+        2704639769,
+        128
+      ],
+      "existing_GCW": [
+        2613416723,
+        64
+      ],
+      "single_use_below": false,
+      "existing_GCW_below": false
+    },
+    {
+      "ell": 46,
+      "terms": 227,
+      "uncovered": [],
+      "single_use": [
+        512916261,
+        32
+      ],
+      "existing_GCW": [
+        3909997739,
+        128
+      ],
+      "single_use_below": false,
+      "existing_GCW_below": false
+    },
+    {
+      "ell": 47,
+      "terms": 216,
+      "uncovered": [],
+      "single_use": [
+        184674607,
+        16
+      ],
+      "existing_GCW": [
+        686900265,
+        32
+      ],
+      "single_use_below": false,
+      "existing_GCW_below": false
+    },
+    {
+      "ell": 48,
+      "terms": 205,
+      "uncovered": [],
+      "single_use": [
+        1084698905,
+        128
+      ],
+      "existing_GCW": [
+        992530329,
+        64
+      ],
+      "single_use_below": true,
+      "existing_GCW_below": false
+    },
+    {
+      "ell": 49,
+      "terms": 195,
+      "uncovered": [],
+      "single_use": [
+        834105329,
+        128
+      ],
+      "existing_GCW": [
+        190107935,
+        16
+      ],
+      "single_use_below": true,
+      "existing_GCW_below": false
+    },
+    {
+      "ell": 50,
+      "terms": 185,
+      "uncovered": [],
+      "single_use": [
+        598991195,
+        128
+      ],
+      "existing_GCW": [
+        1073201355,
+        128
+      ],
+      "single_use_below": true,
+      "existing_GCW_below": true
+    },
+    {
+      "ell": 51,
+      "terms": 175,
+      "uncovered": [],
+      "single_use": [
+        55950171,
+        16
+      ],
+      "existing_GCW": [
+        793708337,
+        128
+      ],
+      "single_use_below": true,
+      "existing_GCW_below": true
+    },
+    {
+      "ell": 52,
+      "terms": 166,
+      "uncovered": [],
+      "single_use": [
+        9650987,
+        4
+      ],
+      "existing_GCW": [
+        536177495,
+        128
+      ],
+      "single_use_below": true,
+      "existing_GCW_below": true
+    },
+    {
+      "ell": 53,
+      "terms": 156,
+      "uncovered": [],
+      "single_use": [
+        27794481,
+        16
+      ],
+      "existing_GCW": [
+        189774451,
+        64
+      ],
+      "single_use_below": true,
+      "existing_GCW_below": true
+    },
+    {
+      "ell": 54,
+      "terms": 147,
+      "uncovered": [],
+      "single_use": [
+        172583205,
+        128
+      ],
+      "existing_GCW": [
+        146549979,
+        64
+      ],
+      "single_use_below": true,
+      "existing_GCW_below": true
+    },
+    {
+      "ell": 55,
+      "terms": 139,
+      "uncovered": [],
+      "single_use": [
+        119577805,
+        128
+      ],
+      "existing_GCW": [
+        99743785,
+        64
+      ],
+      "single_use_below": true,
+      "existing_GCW_below": true
+    },
+    {
+      "ell": 56,
+      "terms": 130,
+      "uncovered": [],
+      "single_use": [
+        43597897,
+        64
+      ],
+      "existing_GCW": [
+        71776969,
+        64
+      ],
+      "single_use_below": true,
+      "existing_GCW_below": true
+    },
+    {
+      "ell": 57,
+      "terms": 122,
+      "uncovered": [],
+      "single_use": [
+        28358231,
+        64
+      ],
+      "existing_GCW": [
+        45777915,
+        64
+      ],
+      "single_use_below": true,
+      "existing_GCW_below": true
+    },
+    {
+      "ell": 58,
+      "terms": 114,
+      "uncovered": [],
+      "single_use": [
+        39103571,
+        128
+      ],
+      "existing_GCW": [
+        61761045,
+        128
+      ],
+      "single_use_below": true,
+      "existing_GCW_below": true
+    },
+    {
+      "ell": 59,
+      "terms": 106,
+      "uncovered": [],
+      "single_use": [
+        3758913,
+        16
+      ],
+      "existing_GCW": [
+        47141929,
+        128
+      ],
+      "single_use_below": true,
+      "existing_GCW_below": true
+    },
+    {
+      "ell": 60,
+      "terms": 99,
+      "uncovered": [],
+      "single_use": [
+        9899975,
+        64
+      ],
+      "existing_GCW": [
+        30537479,
+        128
+      ],
+      "single_use_below": true,
+      "existing_GCW_below": true
+    },
+    {
+      "ell": 61,
+      "terms": 92,
+      "uncovered": [],
+      "single_use": [
+        13724261,
+        128
+      ],
+      "existing_GCW": [
+        20839965,
+        128
+      ],
+      "single_use_below": true,
+      "existing_GCW_below": true
+    },
+    {
+      "ell": 62,
+      "terms": 85,
+      "uncovered": [],
+      "single_use": [
+        1036191,
+        16
+      ],
+      "existing_GCW": [
+        3092867,
+        32
+      ],
+      "single_use_below": true,
+      "existing_GCW_below": true
+    },
+    {
+      "ell": 63,
+      "terms": 78,
+      "uncovered": [],
+      "single_use": [
+        5338667,
+        128
+      ],
+      "existing_GCW": [
+        3871997,
+        64
+      ],
+      "single_use_below": true,
+      "existing_GCW_below": true
+    }
+  ],
+  "single_use_exclusions": [
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63
+  ],
+  "GCW_exclusions": [
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63
+  ],
+  "first_nonfiring_sharp": 36
+}
