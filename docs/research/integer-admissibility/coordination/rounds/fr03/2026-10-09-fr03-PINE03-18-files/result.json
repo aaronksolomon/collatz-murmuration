@@ -1,0 +1,144 @@
+{
+  "identity": "PINE03/18",
+  "scope": "original ARR genuine selected ell42 Q_s11 T94 same cell inversion, later Q_t>=4/r_t>=25; all possible H2 complete residual reset words",
+  "prerecord": "run.md",
+  "source": "h2_sieve.py",
+  "git_blob_sha": "12f9590033906b5dca8ed1a605cff3bc25854f89",
+  "executed_command": "python3 /mnt/data/pine03_18_h2_sieve.py",
+  "row": [
+    217976794617,
+    137528045312,
+    80448749305
+  ],
+  "residual_words_exactly": 99,
+  "word_and_source_candidate_pairs_exact": 1588,
+  "distinct_integer_source_cores_exact": 1588,
+  "maximum_any_one_root_height_mechanical_cell_cores": 9,
+  "exact_actual_first_block_failures": {
+    "early_zero_gap_before_42": 1578,
+    "positive_excess_above_11_before_42": 10
+  },
+  "realized_complete_first_selected_blocks": 0,
+  "realized_complete_two_block_paths": 0,
+  "furthest_source": {
+    "r": 37,
+    "b": "72146606862547",
+    "X_source": "19831508287488546064826367",
+    "actual_positive_steps_before_first_wrong_valued_edge": 10,
+    "first_bad_condition": "early_zero_gap"
+  },
+  "per_r": [
+    {
+      "r": 37,
+      "D": 15,
+      "residual_words": 14,
+      "source_word_pair_candidates": 222,
+      "distinct_source_cores": 222,
+      "max_in_source_cell_outer_span": 8,
+      "word_candidate_sha256": "6e5597c1c69a86d8db9763b7e2483b8b378c4896b8b81a52fb6eaadb9bd64a48",
+      "unique_core_sha256": "2d4348bfb52b0a8606562fbf321d886ea440be5c5d10802a9ae7ee60b660eedf"
+    },
+    {
+      "r": 38,
+      "D": 14,
+      "residual_words": 13,
+      "source_word_pair_candidates": 213,
+      "distinct_source_cores": 213,
+      "max_in_source_cell_outer_span": 6,
+      "word_candidate_sha256": "f97dbdf205e38e58873bd55a2c8322beb02b01c2767a4fa8068eefb00d56dbcd",
+      "unique_core_sha256": "db42df78ab4d90b34fa9cedd79d42be3f5e1088caaeb8adaf7440868043f9456"
+    },
+    {
+      "r": 39,
+      "D": 13,
+      "residual_words": 12,
+      "source_word_pair_candidates": 192,
+      "distinct_source_cores": 192,
+      "max_in_source_cell_outer_span": 6,
+      "word_candidate_sha256": "ea5fad4011ec9cb7643b3e6a3cf37684bdec7f09af36fc8b04c269f225925c19",
+      "unique_core_sha256": "a7c9aa83aff0c1a016e7f95cb74e32e744c770ab37618f9fb4813a2f87c38c5a"
+    },
+    {
+      "r": 40,
+      "D": 12,
+      "residual_words": 11,
+      "source_word_pair_candidates": 177,
+      "distinct_source_cores": 177,
+      "max_in_source_cell_outer_span": 6,
+      "word_candidate_sha256": "8d887c99fc6648d20592678e6f9e7ed5813554e69fcf98fd9d54b232dfe21a64",
+      "unique_core_sha256": "fdf3e9a9bbc76f4f85a0d8be207d84bde0a6bde1d9007cd9ef4bdf794aad1065"
+    },
+    {
+      "r": 41,
+      "D": 11,
+      "residual_words": 10,
+      "source_word_pair_candidates": 160,
+      "distinct_source_cores": 160,
+      "max_in_source_cell_outer_span": 6,
+      "word_candidate_sha256": "e7e6f5945deaad5519271e1d20d7572616425cc3cabd05fa30ab2eca7d1eeee2",
+      "unique_core_sha256": "c27186070b483ca982daa2f2181ac8ca926377d60643761423b23c9ed0da0d9c"
+    },
+    {
+      "r": 42,
+      "D": 10,
+      "residual_words": 9,
+      "source_word_pair_candidates": 148,
+      "distinct_source_cores": 148,
+      "max_in_source_cell_outer_span": 6,
+      "word_candidate_sha256": "d8baa1a49460b87686a756b532af1d63164ea952644e4c0a6d2fdf37bcc4bb54",
+      "unique_core_sha256": "4d0ff15a20c77774809cc70df7b4db1e663d9439f618120c95db4cf4862fe5e3"
+    },
+    {
+      "r": 43,
+      "D": 9,
+      "residual_words": 8,
+      "source_word_pair_candidates": 125,
+      "distinct_source_cores": 125,
+      "max_in_source_cell_outer_span": 5,
+      "word_candidate_sha256": "c18cb14440f48a84f4b94427d9874909eb816343adf61a8e8d9cb33e0eb11700",
+      "unique_core_sha256": "2be9046ee12f85ecbaeb242202a3ae90d67427beb23d7e01064dfc8ee9f3e3b2"
+    },
+    {
+      "r": 44,
+      "D": 8,
+      "residual_words": 7,
+      "source_word_pair_candidates": 110,
+      "distinct_source_cores": 110,
+      "max_in_source_cell_outer_span": 9,
+      "word_candidate_sha256": "796118eb242ef3114c58b3e8b481752de619d001c33a73037e565540915a9eb7",
+      "unique_core_sha256": "2e7f1d127c171d5bd62930c0dbe58c75a6069396c2ed649766ff3402bebcc455"
+    },
+    {
+      "r": 45,
+      "D": 7,
+      "residual_words": 6,
+      "source_word_pair_candidates": 97,
+      "distinct_source_cores": 97,
+      "max_in_source_cell_outer_span": 6,
+      "word_candidate_sha256": "699327f1182394c1b52ff64d67ebd5e829bd03a0a4a8f4c694aa22db497f104e",
+      "unique_core_sha256": "1868982ee550262ec951581fb573d3d34eda0e9a6d198173e90ec53251ccc62c"
+    },
+    {
+      "r": 46,
+      "D": 6,
+      "residual_words": 5,
+      "source_word_pair_candidates": 80,
+      "distinct_source_cores": 80,
+      "max_in_source_cell_outer_span": 4,
+      "word_candidate_sha256": "db72fc706049314425f2ec0b5fcb1e70f8b6e9ef1fc70b734fea4b890daa020a",
+      "unique_core_sha256": "ebdafc22fff47d287978c3e8164a1ef3b21c28dd3ffed111c3517a36bfaf3f58"
+    },
+    {
+      "r": 47,
+      "D": 5,
+      "residual_words": 4,
+      "source_word_pair_candidates": 64,
+      "distinct_source_cores": 64,
+      "max_in_source_cell_outer_span": 3,
+      "word_candidate_sha256": "b3c6ac57b8d003d356c27a0af6a3aea694b28a0f02a704f2b2cc1c02a5242a39",
+      "unique_core_sha256": "a75b20632faafc65e1ec06f5e76b4f553fe5368dabfff4c32a61afee0b3c05e0"
+    }
+  ],
+  "limitations": "Computational certificate not independently audited; excludes ONLY earlier ell42 Q_s11 and later Q_t>=4 T94 short inversion, not other selected Q, all roots as a cycle, or far/short-length paths.",
+  "reproducibility": "Published exact source regenerates all candidates and full per-r witnesses, preserving these complete ordered candidate digests. Full generated JSON remains in active local execution environment /mnt/data/pine03_18_result.json."
+}
