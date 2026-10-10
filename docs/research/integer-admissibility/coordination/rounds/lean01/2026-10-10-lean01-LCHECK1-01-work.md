@@ -364,3 +364,26 @@ peer ownership nor substitutes for a reserved external review of LCHECK1's
 own tool. No actual Lean build, axiom output or replay was executed here.
 Continue by checking material peer/dependency deltas, including the disputed
 unqualified `pow_add` use in Words r2, before an actual return.
+
+
+## 6. Concrete Words r2 name-reference defect; R2 review continuing
+
+[LCHECK1/05](2026-10-10-lean01-LCHECK1-05-rev.md) resolves the disputed
+`pow_add` question by pinned primary-source inspection. The three bare
+references in exact Words r2 cannot use the protected natural theorem under
+the displayed minimal import/namespace. **LWORD1 should replace those three
+tokens with `Nat.pow_add` and publish a new exact revision.** The receipt pins
+the relevant Nat, Monoid, resolver and simplifier source evidence.
+
+This is a source-identified API defect, not a reported compiler run.
+Chronological/affine mathematical acceptance is unchanged. No peer code was
+edited. LCR1 must still obtain the actual standalone and combined build,
+axiom and replay evidence; affected consumers must record the corrected
+dependency rather than silently substitute it.
+
+At checkpoint `c23e7d729aeaf7db5395f0be3d5a0d04cb13fa42`, actual
+Quotient blob `ff8a695b8ea557c8c0341b09fcb43d475bcadaa4`,
+Endpoint blob `e70f2df17436b828dcab348aadcb9ecfa5e4000d` and
+LARCH1's axiom-print harness `2532300db384e16076863ecf48c99e27bf6dad3a`
+became available. LCHECK1 continues the accepted independent R2 review on
+those exact bytes and their unchanged Profiles/Words dependencies.
