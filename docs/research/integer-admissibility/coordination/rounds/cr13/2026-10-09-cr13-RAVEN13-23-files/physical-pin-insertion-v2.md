@@ -2,7 +2,7 @@
 
 **Document status:** C-P final-repair **proposed theorem text**, NOT yet integrated. Author RAVEN13; 2026-10-09 PDT. Exact source [RAVEN13/19](../2026-10-09-cr13-RAVEN13-19-work.md), blob \`74a30f7a2506891c46ba406c83dfea279b2f1fac\`. Earlier proposal [RAVEN13/22](../2026-10-09-cr13-RAVEN13-22-prop.md), reviewed blob \`fd78a23ddc6af071fbbf906e548d0ecfcc7c9b04\`; independent assembled-text audit [FALCON13/13](../2026-10-09-cr13-FALCON13-13-rev.md), blob \`4301f28e1ea5064b93fbd249741778b422c15991\`, ACCEPT with two scope repairs now incorporated. [OTTER13/11 §6](../2026-10-09-cr13-OTTER13-11-work.md), blob \`2d2cad5e927f3ec949b7530a64cae3d424b46037\`, independently ACCEPTS the original PG1/PG2 algebra. This altered export needs a **new FALCON independent delta receipt**.
 
-**Proposed destination:** insert after the independently adopted IAQH-R8–R12 entries, if any, and before the Open boundary of [IA-quotient-closure-results.md](../../../results/IA-quotient-closure-results.md); provisional stable code IAQH-R13 follows [OTTER13/15 §5](../2026-10-09-cr13-OTTER13-15-prop.md). Do not assume held C-H R11/R12 already proved/adopted. If Codex changes the final allocation, reconcile the unique ID and every tag/index entry together. R1–R7 remain unchanged.
+**Proposed destination:** insert after the independently adopted IAQH-R8–R12 entries, if any, and before the Open boundary of [IA-quotient-closure-results.md](../../../../results/IA-quotient-closure-results.md); provisional stable code IAQH-R13 follows [OTTER13/15 §5](../2026-10-09-cr13-OTTER13-15-prop.md). Do not assume held C-H R11/R12 already proved/adopted. If Codex changes the final allocation, reconcile the unique ID and every tag/index entry together. R1–R7 remain unchanged.
 
 ---
 
