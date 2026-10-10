@@ -15,6 +15,33 @@ the target list or schedule, and manuscript release is no longer a prerequisite
 for migration planning. The detailed architecture and wave gates below remain
 proposals; this document does not launch implementation or research rounds.
 
+## Lean as the shared mathematical language
+
+The maintainer-approved destination is:
+
+> Lean is the canonical language for established mathematical definitions,
+> claims and dependencies. Mathematical notation and prose remain the shared
+> language of discovery, explanation and interpretation, for both humans and
+> agents.
+
+This migration should make Lean the repository's mathematical lingua franca:
+agents import accepted definitions and theorem interfaces directly, compose
+proofs against them, and check their obligations. The purpose is precise,
+checkable reuse and coordination. We do not assume Lean is generally easier
+for agents to reason in or that formal syntax improves every stage of discovery.
+
+Exploration can use conventional notation, prose, examples and diagrams alongside
+Lean experiments. These remain substantive working tools for agents as well as
+human explanations. As a result stabilizes, its accepted Lean declaration should
+anchor downstream use; its mathematical exposition should explain the idea,
+significance and proof architecture while linking to that declaration.
+
+Lean checks the statement encoded, so independent semantic review must still
+establish that the encoding captures the intended mathematics. The pilot should
+evaluate whether shared interfaces reduce ambiguity and repeated reconstruction,
+while recording representation and proof-engineering costs. The transition to
+formal authority occurs through the acceptance gates below, family by family.
+
 ## Scope and authority
 
 This proposal replaces the Lean selection and sequencing in
@@ -34,11 +61,13 @@ can remain useful clients; replacing their implementations is a later decision
 based on mathematical need and performance.
 
 Preserve original sources, frozen coordination returns and notebook outputs.
-During migration, existing results/proofs retain their current authority; Lean
-adds a reviewed formal counterpart. A later explicit policy adoption should
-make accepted Lean statements authoritative for formal scope while source
-documents retain explanations, attribution and provenance. A mismatch requires
-resolution, not an automatic preference for whichever statement compiles.
+During migration, existing results/proofs retain their current authority until
+their formal counterparts pass review and adoption. The destination above is
+agreed; implementation must record the authority transition for each accepted
+family. Accepted Lean statements then govern formal scope, while source documents
+retain explanations, attribution and provenance. Unconverted or unresolved
+families keep their existing status. A mismatch requires resolution, not an
+automatic preference for whichever statement compiles.
 
 ## Select from current coordination dependencies
 
