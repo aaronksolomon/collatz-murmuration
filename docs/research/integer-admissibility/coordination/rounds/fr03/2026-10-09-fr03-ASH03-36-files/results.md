@@ -47,18 +47,13 @@ x_{\min}L-B_*=
 }
 \tag{ASH36.5}
 \]
-For readability only, the quotient is \(\approx0.0126390619390437260566248115229866117606\); the **sign is exact rational**, not a 60-digit Decimal cancellation. Consequently \(h>L>B_*/x_{\min}>0\), and \(e^h-1>h\) gives
+For readability only, the quotient is \(\approx0.0126390619390437260566248115229866117606\); the **sign is exact rational**, not a 60-digit Decimal cancellation. Consequently \(h>L>B_*/x_{\min}>0\), and \(e^h-1>h\) gives the **strict final bound** with its correct non-strict first step:
 \[
-\boxed{\delta x>(2^n/3^u-1)x_{\min}>h\,x_{\min}>L\,x_{\min}>B_*
+\boxed{\delta x\ge\delta x_{\min}>h\,x_{\min}>L\,x_{\min}>B_*
 \quad\text{for every real }x\ge x_{\min}.}
 \tag{ASH36.6}
 \]
-In the first inequality the correct chain uses \(x\ge x_{\min}\), i.e. the logically exact form is
-\[
-\delta x\ge\delta x_{\min}>h x_{\min}>L x_{\min}>B_*.
-\tag{ASH36.7}
-\]
-The initial chain in (ASH36.6) is shorthand with strict symbols; **use the corrected exact non-strict first step (ASH36.7) when extracting this proof**. The strict final result is unchanged. No assumption of genuine odd integer-cycle closure is used to derive the scalar interval implication.
+The first comparison is equality at \(x=x_{\min}\); all comparisons thereafter are strict. No genuine odd integer-cycle closure assumption was used to derive this scalar interval implication.
 
 ## Numeric prerecord / first probe scope
 
@@ -66,6 +61,6 @@ The earlier [ASH03/35 prerecord](../2026-10-09-fr03-ASH03-35-files/run.md) and i
 
 ## Review disposition
 
-The specific MAPLE03/19 r3 R9 wording \`2^{71}+3<=x<2^{75} (so δx>B_* on this row)\` is **mathematically true for this exact fixed row** even for arbitrary scalar \(x\) in its numerical interval, as proved by (ASH36.1–5,7). It must **not** be generalized to other \((n,u)\) rows, nor be read as the existence of an S129-licensed root, full genuine cycle, true ARR-selected population or simultaneously joined incoming histories. This is only one premise-verification certificate within a much larger independently source-reviewed *local method-limit* theorem (MAPLE BP54, reviewed ELM03/20 and ASPEN03/19).
+The specific MAPLE03/19 r3 R9 wording \`2^{71}+3<=x<2^{75} (so δx>B_* on this row)\` is **mathematically true for this exact fixed row** even for arbitrary scalar \(x\) in its numerical interval, as proved by (ASH36.1–6). It must **not** be generalized to other \((n,u)\) rows, nor be read as the existence of an S129-licensed root, full genuine cycle, true ARR-selected population or simultaneously joined incoming histories. This is only one premise-verification certificate within a much larger independently source-reviewed *local method-limit* theorem (MAPLE BP54, reviewed ELM03/20 and ASPEN03/19).
 
 **Audit independence boundary:** ASH03 authored the auxiliary rational verification; it does not by itself independently promote a new theorem relying materially on these exact constants. A downstream parametric or global-cycle assertion would need another source and independent review. For the exact MAPLE19 existing local-scalar text, this check can support the scoped independent audit of the **other author's** r3 wording and removes the suspected but unsupported root-interval implication defect. No separate theorem result ID or canonical export is proposed.
