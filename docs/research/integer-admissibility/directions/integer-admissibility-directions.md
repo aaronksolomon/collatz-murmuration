@@ -1,9 +1,12 @@
 # Integer admissibility — current directions
 
-Updated: 2026-09-19. Stable pointer after user-approved reconciliation;
+Updated: 2026-10-09. Stable pointer after user-approved reconciliation;
 research-investment and handoff policy clarified without changing the portfolio.
 
 The active strategy is [Direction 17 — Closure-Thrust Portfolio](ia-directions-17.md).
+Its [2026-10-09 warning addendum](ia-directions-17.md#7-neutral-source-existence-warning-and-inactive-selection)
+makes generic MCC/neutral-source existence inactive pending explicit maintainer
+reactivation. Its proved interfaces remain available to other justified routes.
 Its [research-investment rule](ia-directions-17.md#11-research-investment-and-the-theoretical-objective)
 prioritizes structural theory and adversarial method limits across AI rounds
 and bounded probes; finite bound extension is not an independent default goal.

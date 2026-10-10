@@ -2,6 +2,12 @@
 
 Date: 2026-09-15. Status: active, user-adopted program architecture.
 
+**Current selection amendment, 2026-10-09:** neutral-source existence / generic
+MCC completion is **inactive and not to be pursued actively**. The
+[warning addendum](#7-neutral-source-existence-warning-and-inactive-selection)
+overrides earlier selection language for that route; proved mathematics and
+other descent/direct-exclusion questions remain available.
+
 Policy clarification: 2026-09-19, user-adopted research-investment and focused
 handoff rules. The portfolio, node identities and retained open areas are
 unchanged; this clarifies selection within the existing architecture.
@@ -388,3 +394,65 @@ reciprocal repayment, Borel–Hall enrichment and previously scoped method
 retirements. It does not override this direction's current questions. Any
 newly discovered omitted open area must receive an explicit home before a
 future reconciliation is accepted; it cannot be retired by omission.
+
+## 7. Neutral-source existence: warning and inactive selection
+
+Date: 2026-10-09. **Maintainer-directed strategy amendment.** This addendum
+changes effort selection within IA17; it does not falsify positive MCC, amend
+proved results, or retire the entire descent/completion thrust. Earlier portfolio
+and continuity statements preserve historical scope, not current authorization
+to reactivate the route described here.
+
+### Evidence and logical boundary
+
+[RR-R16 — signed exposed zero without a neutral descendant](../descent-completion/relative-response/results/relative-response-results.md#rr-r16-signed-exposed-zero-without-a-neutral-descendant)
+gives an exact counterexample on the actual negative cycle rooted at $-17$:
+$(n,u,z)=(11,7,4)$, $D=-139$, positive cell mass $351$ and exposure
+$287>|D|$. No proper legal upper-filter removal has mass $139$ or $278$.
+Thus integer zero, exposure, legal-poset structure and sufficient total
+removable mass do **not** force neutral-source existence when both signs are
+allowed. This is an exhaustive symbolic filter-mass certificate, not sampled
+failure. The positive cell/poset representation itself does not distinguish
+the two signs sufficiently to rescue that implication.
+
+Positive MCC remains an open, sign-specific assertion. The positive cyclic
+inverse supplies useful inequalities **after an appropriate source is supplied**;
+it does not currently force an attained legal removal mass. The negative example
+does not formally disprove positive MCC, but there is no established general
+source-forcing consequence of positivity in the retained theory. Positivity
+must be used in a specific new argument, not offered as a reason to expect the
+source to exist.
+
+[TRA-S120 — MCC and minimal-zero reduction](../shared-research/tractable-row-atlas/results/tra-mcc-results.md#tra-s120--mcc-and-minimal-zero-reduction)
+identifies MCC with every inclusion-minimal positive zero being unexposed.
+Where an independent no-wrap-zero exclusion is established, MCC is equivalent
+to full row exclusion on that domain. A counterexample to the nontrivial
+positive MCC claim would require an actual positive exposed zero and a complete
+no-child certificate. Absence of such a known parent does not support the
+conjecture; empty zero fibers satisfy it vacuously. Rational, negative or local
+controls can falsify proposed sufficient mechanisms, but cannot silently
+falsify positive MCC itself.
+
+### Effort disposition and reactivation
+
+- **Inactive:** generic MCC/neutral-source existence campaigns, survivor
+  occupancy from exposure alone, and further rounds that merely characterize
+  necessary completion conditions while leaving the same existence implication
+  unsupported. Do not use source existence as an assumed premise in another
+  closure argument. This overrides the earlier D-SOURCE/MCC selection where
+  it selects that existential route.
+- **Retained inputs:** exact response, cell-mass, landing, conditional completion
+  and source-obstruction theorems, their counterexamples and useful typed scopes.
+  They may support independently justified direct incompatibility or a scoped
+  method-limit argument without asserting a neutral source exists. No deletion
+  or blanket rejection of relative-response/positive-cell methods is implied.
+- **Other routes remain open:** parent-only exclusion, additional zero-sensitive
+  structural laws, direct integer/path compatibility, and other legal descent
+  mechanisms with explicit hypotheses. An empty survivor description is not a
+  new restriction merely because it has been renamed.
+- **Reactivation requires an explicit maintainer decision** based on a concrete
+  proposed positive-domain source-forcing mechanism, its strongest-prior and
+  $-17$ comparison, and an independently assessable implication beyond the
+  neutrality/minimality/exclusion equivalence. More admitted carries, exposure,
+  root headroom, formal saturation or a finer decoder do not by themselves
+  meet that condition. This addendum authorizes no new runs or assignments.
