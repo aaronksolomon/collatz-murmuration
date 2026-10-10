@@ -1,9 +1,9 @@
 # Collatz Boundary Release Strategy
 
 Lean supersession notice, 2026-10-09: at the maintainer's direction, the
-[repository Lean migration proposal](../research/planning/lean-migration-strategy.md)
+[repository Lean integration proposal](../research/planning/lean-integration-strategy.md)
 supersedes this document's manuscript-first Lean scope, target selection and
-sequencing, including the Z1 prerequisite for Lean work and §§5–6. Migration
+sequencing, including the Z1 prerequisite for Lean work and §§5–6. Integration
 now prioritizes foundations used by current coordination work and eventual
 repository-wide coverage. Detailed implementation remains proposed. The
 publication, Zenodo, Palomar and outreach controls remain in force. The earlier

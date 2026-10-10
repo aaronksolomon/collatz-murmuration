@@ -1,18 +1,18 @@
-# Repository Lean Migration Strategy Proposal
+# Repository Lean Integration Strategy Proposal
 
 Date: 2026-10-09. Status: draft implementation strategy.
 Source baseline: `8afadfc86dd796ec17dd210ea2ee15c18a88fba1`.
 
-Move the repository's mathematical core into Lean in dependency-ordered waves,
+Integrate Lean into the repository's mathematical core in dependency-ordered waves,
 starting with foundations that support current coordination work. The end state
 is repository-wide formal coverage of mathematical definitions, established
 results and proof-relevant computational interfaces. Lean should become the
 checked mathematical backbone used by continuing research.
 
-The maintainer has directed that this migration supersede the manuscript-focused
+The maintainer has directed that this integration supersede the manuscript-focused
 Lean plan. The manuscript inventory and publication value no longer determine
 the target list or schedule, and manuscript release is no longer a prerequisite
-for migration planning. The detailed architecture and wave gates below remain
+for integration planning. The detailed architecture and wave gates below remain
 proposals; this document does not launch implementation or research rounds.
 
 ## Lean as the shared mathematical language
@@ -24,7 +24,7 @@ The maintainer-approved destination is:
 > language of discovery, explanation and interpretation, for both humans and
 > agents.
 
-This migration should make Lean the repository's mathematical lingua franca:
+This integration should make Lean the repository's mathematical lingua franca:
 agents import accepted definitions and theorem interfaces directly, compose
 proofs against them, and check their obligations. The purpose is precise,
 checkable reuse and coordination. We do not assume Lean is generally easier
@@ -61,7 +61,7 @@ can remain useful clients; replacing their implementations is a later decision
 based on mathematical need and performance.
 
 Preserve original sources, frozen coordination returns and notebook outputs.
-During migration, existing results/proofs retain their current authority until
+During integration, existing results/proofs retain their current authority until
 their formal counterparts pass review and adoption. The destination above is
 agreed; implementation must record the authority transition for each accepted
 family. Accepted Lean statements then govern formal scope, while source documents
@@ -129,7 +129,7 @@ Use standard Mathlib structures where suitable, checking the pinned library
 before creating parallel arithmetic infrastructure. Module boundaries should
 follow reusable mathematics, not round names or manuscript section numbering.
 
-## Migration waves and completion gates
+## Integration waves and completion gates
 
 | Wave | Deliverable | Gate for completion |
 |---|---|---|
@@ -166,7 +166,7 @@ Use the existing [coordination protocol](../integer-admissibility/coordination/R
 and [agent contract](../integer-admissibility/coordination/AGENTS.md), adapted in
 an explicitly adopted Lean round contract before launch. Each round has one
 bounded mathematical objective, a pinned source/toolchain baseline, a direction,
-one role/status board, and owned work/review/proposal records. Use the migration
+one role/status board, and owned work/review/proposal records. Use the integration
 crosswalk for declaration dependencies and formal coverage; the round's lead
 map links to it rather than maintaining a competing theorem inventory.
 
@@ -274,7 +274,7 @@ until their own computational certificate chain is covered.
 
 ## Provenance and continuing research
 
-Maintain one migration crosswalk in the Lean package once implementation starts.
+Maintain one integration crosswalk in the Lean package once implementation starts.
 It should record source IDs/revisions, formal declarations, direct dependencies,
 status, semantic review, trust assumptions and active consumers. Generate coverage
 views from it; do not create a second global research queue or mirror IA debts.
