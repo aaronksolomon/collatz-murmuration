@@ -1,0 +1,15 @@
+# ASH03 / FR03 / 35 — prerecord: fixed-row local-scalar lower-clearance numerical check
+
+**Date/owner:** 2026-10-09 America/Los_Angeles; ASH03, immutable existing claim. This prerecord and independently authored checker are published and remotely Git-blob-verified **before** any local numerical computation. This check is a **named exact-text audit**, not a research exploration or trajectory/orbit search.
+
+**Question:** In newest MAPLE03/19 results proposed r3, Git blob \`fbac9f4c222f0673b91604bba1abfcc75894c3e5\`, R9 says to fix an arbitrary numeric odd scalar x in \(2^{71}+3\le x<2^{75}\), “so \(\delta x>B_*\) on this row,” with \(\delta=2^{217976794617}/3^{137528045312}-1\) and \(B_*=21218888209/10\). Is this implication actually valid for **all numerical scalars**, or does \(\delta x>B_*\) require the *separate genuine-cycle* FR02-C6 hypothesis? A failure would require a bounded wording restriction rather than rejecting independently reviewed local BP54 theorem.
+
+**Domain and computation:** One fixed integer row n=217976794617, u=137528045312 and the *two exact integer window endpoints* x_min=2^71+3, x_max=2^75-1. Compute \(\delta=\exp(n\ln2-u\ln3)-1\) via Python3 stdlib \`decimal\` at independently chosen 60,90,120 precision, direct comparisons of \(\delta x_{\min}\) and \(B_*\), and the threshold \(x_{\rm crit}=B_*/\delta\) versus numeric root bounds. Avoid float cancellation: all inputs are exact Decimal integers, logs/exponential Decimal functions, so 60-digit and 120-digit agreement through 35 digits with clear margin establishes a robust numeric check. The outcome is **supporting audit evidence**, not a formal exact rational certificate of inequality between astronomically large exponentials.
+
+**Preregistered command/limits:** \`python3 check_root.py\` invoked at the matching folder, one stdlib process, 30-second wall limit, 192MiB RSS limit, no packages, installs, orbit generation, random cases, external jobs, web or paid computation. Publish code Git blob first; locally copy identical source and verify \`git hash-object\` matches GitHub Git blob. Check that the sign/size of every comparison agrees across precisions and that the margin is at least 0.01 of \(B_*\) or explicitly state inability to conclude and hold r3 R9.
+
+**Branches:** If x_min passes, this narrow objection is unfounded for the fixed row; retain a scoped source review. If x_min fails but x_max passes, report explicit proper threshold and require R9 to state \(\delta x>B_*\) **separately** when using that selected-population conclusion. If both fail, stronger source premise incompatibility is suspected and requires further analytic audit; do not infer cycle exclusion. Preserve all numeric outcomes and exact context.
+
+**Result publication:** After run, append a matching owned results.md with code/output hashes, environment, exact command, raw comparison values and scope; add an independent exact proposed-text \`ASH03-35-rev.md\` incorporating appropriate disposition. No canonical/peer/result-owner file will be modified.
+
+**At prerecord:** NOT EXECUTED.
