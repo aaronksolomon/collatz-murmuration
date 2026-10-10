@@ -1,6 +1,9 @@
 # Repository Lean Integration Strategy Proposal
 
-Date: 2026-10-09. Status: draft implementation strategy.
+Date: 2026-10-09. Status: revised draft for maintainer final review.
+Codex owner: **LCR1**, this continuing Lean integration conversation.
+Revision disposition: [LCR1/01](2026-10-09-lean-LCR1-01-int.md), responding to
+[GLR1/01](2026-10-09-lean-GLR1-01-rev.md).
 Source baseline: `8afadfc86dd796ec17dd210ea2ee15c18a88fba1`.
 
 Integrate Lean into the repository's mathematical core in dependency-ordered waves,
@@ -125,6 +128,17 @@ natural subtraction must not silently replace a signed determinant or height
 difference. A quotient profile and an ordinary profile need distinct definitions
 and a proved conversion. Canonical rooting must not imply orbit minimality.
 
+Define the finite-word numerator once and prove equality with profile-based
+expressions. Distinguish the empty-word numerator from the quotient-mechanical
+baseline in Lean names. Prefer balance equations where natural subtraction
+would hide a needed bound, with explicit conversions to signed forms. Start
+with a rooted indexed word and a chosen legal cut, proving cut existence and
+rotation transfer without assuming uniqueness. Derive useful interface fields
+from raw recurrence assumptions; a common structure does not itself establish
+same-witness alignment. Do not require a nontrivial positive cycle as a witness
+of nonemptiness. Check general foundations on signed/trivial examples, repeated
+words, divisor-versus-exact-gcd cases and licensed degenerate cases.
+
 Use standard Mathlib structures where suitable, checking the pinned library
 before creating parallel arithmetic infrastructure. Module boundaries should
 follow reusable mathematics, not round names or manuscript section numbering.
@@ -134,7 +148,7 @@ follow reusable mathematics, not round names or manuscript section numbering.
 | Wave | Deliverable | Gate for completion |
 |---|---|---|
 | 0 — Dependency intake and pilot design | Small source-to-Lean crosswalk for CR13 and FR03 dependency chains; exact source pins, corrections, external imports and proposed shared definitions | One complete pilot chain selected; statement/domain choices reviewed; missing dependencies named |
-| 1 — Shared foundations | Pinned build, finite words, branch/odd-step recurrence, numerator composition, cyclic transfer, root/profile foundations and scoped integrality bridge needed by the pilot | A complete source-matched chain builds without proof holes; at least one active coordination consumer is expressed using it |
+| 1 — Shared foundations | Pinned build, finite words, branch/odd-step recurrence, numerator composition, cyclic transfer, root/profile foundations and scoped integrality bridge needed by the pilot | A complete source-matched chain builds without proof holes; a CR13 endpoint corollary is proved using it |
 | 2 — Active core interfaces | IAQH R1–R3 and dependencies, followed by the audited response, rare-return and source/word interfaces most needed by current rounds | Selected chains include all required imports or expose named assumptions; two current consumers reuse common definitions without duplicate models |
 | 3 — Reviewed coordination results | Accepted CR/FR result families, adverse constructions and method limits in dependency order; proposed statements can develop separately | Independent scope review and explicit adoption for each accepted target; all same-root, population, coverage and conditional interfaces checked |
 | 4 — Remaining canonical mathematics | Remaining IA families, cycle bounds, AB minimax and other workspaces, including signed/noncoprime and unbounded-trajectory developments | Every maintained canonical family has a recorded disposition and dependency coverage; external theorem gaps remain visible |
@@ -145,13 +159,31 @@ stable, independent families may advance concurrently under separately assigned
 work. A difficult analytic import should not block unrelated finite algebra.
 Wave 2 order must follow Wave 0 findings rather than the order of names above.
 
-For the first vertical pilot, propose the chain from an exponent word and
-recurrence through numerator composition and legal quotient reconstruction to
-one IAQH endpoint identity used by CR13. Wave 0 should select the exact statement
-after inspecting its full proof and imports. Then test reuse against an FR03
-source/word interface. This tests a useful common foundation before committing
-to the entire architecture. Do not start with giant-row enumeration or the
-hardest asymptotic theorem.
+The first pilot has two acceptance checkpoints. First prove chronological
+composition for one finite exponent-word numerator, IAQH-R1 reconstruction in
+both directions, the weighted-mass identity and endpoint equivalence in
+IAQH-R2.2–R2.3, and the cyclic one-root integrality bridge. Finish with a proved
+CR13 endpoint corollary. Integer closure must produce the positive odd cyclic
+profile with the prescribed exponents; least period is a separate conclusion.
+Coverage labels name these substatements, not all of IAQH-R2.
+
+The second checkpoint proves the generic finite incoming-word congruence and
+local converse from
+[WILLOW03/23 BF54.3–4](../integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md),
+reviewed in
+[MAPLE03/14 section 2](../integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-MAPLE03-14-rev.md).
+It must reuse the accepted word/numerator definitions. A local predecessor path
+does not supply global closure, canonical heights, basin bounds or original
+FR03 population membership. A proposition merely restated in Lean does not
+satisfy either consumer gate. The first chain may be adopted independently;
+expansion beyond the pilot waits for the second consumer and measured costs.
+
+Wave 0 pins these exact source statements and dependencies. Modular-inverse
+forms, physical-root ladders and primitivity can follow in the next batch;
+logarithmic bounds, verified-basin imports and rare-return asymptotics are outside
+the initial endpoint chain. Certificate work moves earlier whenever an actual
+dependency requires it. Resolve the CC-R1/CC-R5 proof-text issues recorded in
+GLR1 section 4 through source review before claiming matching coverage.
 
 ## Five agent Lean teams and Codex integration
 
@@ -226,11 +258,12 @@ the delegation return as proposals.
 
 ## Formal acceptance and trust
 
-Record formalization status separately from informal proof, independent review
-and repository adoption. Use: mapped, statement reviewed, proof in progress,
-kernel checked, semantically reviewed, adopted, or stale. A conditional theorem
-may be fully checked as an implication while its application remains blocked
-by an unproved premise. Do not label that application fully formalized.
+Keep independent crosswalk fields for source identity/revision, Lean declaration/
+revision, proof/check state, semantic-review receipt, adoption disposition, and
+source freshness/unresolved premises. These are not exclusive stages of one
+status field: a theorem can remain checked and adopted at its old revision while
+coverage of a corrected source is stale. A checked conditional theorem does not
+discharge its unproved premises or establish the intended application.
 
 Each adopted result needs:
 
@@ -247,10 +280,22 @@ Each adopted result needs:
 4. A transitive axiom audit for exported declarations, plus an import boundary
    separating candidate modules from accepted modules. Reject `sorryAx`, custom
    unproved mathematical axioms and unapproved computational trust extensions.
-   Standard foundational axioms such as choice, propositional extensionality
-   and quotient soundness should be explicitly allowed and reported as applicable.
+   Use the explicit ordinary allowlist `propext`, `Classical.choice` and
+   `Quot.sound`; reject every other transitive axiom unless a separate trust-policy
+   decision licenses it. Do not rely on version-specific native-axiom names.
 5. A clean build of the accepted library and affected consumers, with retained
    statement-review and axiom-audit evidence at the accepted revision.
+
+Provide an explicit accepted root/build target and a separate candidate target.
+Automate checks that accepted imports exclude candidates and every adopted
+crosswalk declaration exists, lies in the accepted build closure and is audited.
+A successful default build alone does not establish this coverage. Supply a
+reproducible acceptance command and CI enforcement when the package is created.
+Replay accepted proofs at adoption checkpoints with a checker supported by the
+pinned toolchain, following the official
+[proof-validation guidance](https://lean-lang.org/doc/reference/latest/ValidatingProofs/).
+Record replay scope and trusted dependencies; measure the cost in the pilot.
+Heavier independent-checker workflows remain a milestone-specific option.
 
 A text search for `sorry` is insufficient. Lean's official
 [axiom reference](https://lean-lang.org/doc/reference/latest/find/?domain=Verso.Genre.Manual.section&name=axiom-declarations)
@@ -267,7 +312,11 @@ is a useful lead, not an already completed local verification.
 
 Python computations provide comparisons and witnesses. To support a formal
 claim, prove the relevant algorithm or implement a proved certificate checker
-and supply its exact input. A hash of unavailable data is insufficient.
+and supply its exact input. Require both checker soundness and a checked proof
+that the particular input/certificate is accepted. Executing a checker or
+`#eval` alone does not supply that second proof. Exhaustive claims additionally
+need a proved coverage argument for the advertised domain. A hash of unavailable
+data is insufficient.
 Finite exhaustive checks retain their finite domain; sampled checks never
 become universal proofs. Imported verified-basin hypotheses remain hypotheses
 until their own computational certificate chain is covered.
@@ -275,10 +324,12 @@ until their own computational certificate chain is covered.
 ## Provenance and continuing research
 
 Maintain one integration crosswalk in the Lean package once implementation starts.
-It should record source IDs/revisions, formal declarations, direct dependencies,
-status, semantic review, trust assumptions and active consumers. Generate coverage
-views from it; do not create a second global research queue or mirror IA debts.
-Existing work ledgers continue to own research chronology.
+It should record the independent fields above, trust assumptions and active
+consumers. Derive formal dependency and coverage views where practical; do not
+create a second global research queue or mirror IA debts.
+Existing work ledgers continue to own research chronology. At first family
+adoption, clarify the existing results-file standard's relationship to accepted
+Lean scope; do not create another authority document.
 
 New coordination work should reuse accepted definitions where practical and
 identify any new definition or stronger premise. Exploratory mathematics can
@@ -292,6 +343,34 @@ unresolved assumptions, semantic discrepancies found and downstream rebuild
 cost. Raw declaration counts are supporting statistics. Estimate later wave
 effort from the first pilot's actual implementation and review costs, separating
 routine algebra, representation work and missing external infrastructure.
+
+## Build discipline and repository footprint
+
+Pin compatible Lean/Mathlib versions and record the effective toolchain. Review
+upgrades separately from ordinary acceptance. A clean acceptance build rebuilds
+project outputs against identified dependencies; it need not rebuild all Mathlib
+on every delivery. Separate mutable outputs per worktree and use supported
+pinned caches instead of a shared writable build directory. Cache keys must
+respect toolchain, dependency revisions and platform. Do not introduce a new
+cache service without a measured need.
+
+Before the first build, exclude `.lake/`, compiled products, local worktrees,
+generated documentation and routine logs while preserving source, package pins,
+`lake-manifest.json` and required evidence. Keep acceptance receipts compact.
+Retain large essential certificates at immutable retrievable locations with
+verification instructions; ignored inaccessible data cannot support adoption.
+Track package growth and flag new ordinary source/metadata files above a proposed
+1 MiB warning threshold, with justified certificate exceptions. This is a review
+trigger, not a hard limit or permission for historical cleanup. Ordinary Python
+imports/tests should not require Lean; run affected Python checks only where an
+interface changes.
+
+Measure setup, incremental proof iteration, clean project rebuild, affected
+consumers and replay separately, including memory where practical and aggregate
+storage/resource use. Track representation repair, semantic review and integration
+waiting as well as proof work. Five agents are an initial capacity choice, not a
+throughput claim. The decisive reuse test is whether the second consumer uses
+the core without reopening its definitions; do not add an all-agent barrier.
 
 ## Failure branches and next actions
 
@@ -315,9 +394,10 @@ agent assignments, build/resource allowance and independent review routing,
 then obtain the existing protocol's operations and semantic reviews. This
 proposal does not invoke agents.
 
-The first return should contain the small dependency crosswalk, proposed shared
-definitions, one complete checked pilot chain, its independent scope review,
-and a measured recommendation for the next batch. It should also identify any
+The pilot return should contain the small dependency crosswalk, shared
+definitions, the checked endpoint chain and second consumer, their independent
+scope reviews, and a measured recommendation for the next batch. An intermediate
+return may adopt the first chain at its own checkpoint. Each return identifies any
 source correction and unresolved imported premise. The implementation assignment
 can settle toolchain version and resource limits without treating approval of
 this long-term strategy as blanket authorization for all later work.
