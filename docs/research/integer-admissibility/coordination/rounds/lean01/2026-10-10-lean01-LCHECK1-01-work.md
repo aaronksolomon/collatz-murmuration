@@ -203,3 +203,110 @@ with unchanged coverage through replay. The candidate is being corrected and
 tested before publication. This is a working checkpoint, not a return or a
 tool-acceptance receipt. LWORD1's board-assigned code review and prepared-host
 Lean checks remain pending.
+
+
+## 4. Acceptance evidence candidate and adversarial fixtures delivered
+
+Candidate artifact pair: this work record and
+[LCHECK1/01 files](2026-10-10-lean01-LCHECK1-01-files/).
+The [run receipt](2026-10-10-lean01-LCHECK1-01-files/run.md) records
+environment, preregistered software scope, file mapping, command route and limits.
+LCR1 retains integration ownership; no accepted module, package configuration,
+canonical crosswalk, peer file or source was changed.
+
+### Exact deliverable pins
+
+| Candidate artifact | Git blob |
+|---|---|
+| [Evidence planner/checker](2026-10-10-lean01-LCHECK1-01-files/tools/check_acceptance.py) | `72722f9a559875920043b5948806538333cd4791` |
+| [Focused stdlib tests](2026-10-10-lean01-LCHECK1-01-files/tests/test_check_acceptance.py) | `f5bc935e4faef69bd7f0ef6a517ecc6891e99e8b` |
+| [Word/scalar fixtures](2026-10-10-lean01-LCHECK1-01-files/CollatzCandidates/Validation/WordsFixtures.lean) | `d34e00acaf14bd5c390d2837021750974bcae5af` |
+
+The fixture's package-relative destination is
+`CollatzCandidates/Validation/WordsFixtures.lean`. It uses exact Words r2,
+commit `80216a2640d5183ed1136231342f23c7b6c42f6b`,
+blob `f2d07fd4baa8c4f7acb49f2dfde7f375f88ee478`. It adds the narrow
+`Mathlib.Data.Int.Basic` import for explicitly signed scalar examples.
+It tests actual shared-word values and labels scalar boundaries without
+crediting absent cycle/path/profile adapters.
+
+### Mechanical design and separate acceptance gates
+
+The Python candidate never launches Lean. `prepare` runs the existing structural
+metadata check, includes **every adopted declaration** plus explicit proposed
+entries, records clean tracked inputs/pins and generates a plain Lean probe
+importing only `Lean` and `Collatz`. Proposed entries may still have adoption
+status `candidate` after LCR1 stages their reviewed promotion under `Collatz`;
+the tool does not pre-adopt or edit them. Zero selected research coverage fails.
+
+The probe first requires each named declaration to exist and verifies its
+actual declaring module. It examines the complete imported-module closure,
+rejects `CollatzCandidates` dependencies and audits every logical constant
+originating in project modules, including private helpers and declarations
+outside the project namespace. Only `propext`, `Classical.choice` and
+`Quot.sound` are allowed transitively. This package-hygiene policy deliberately
+includes unused private holes and is a proposal for LCR1/LWORD1 to review.
+
+After a successful bounded build, `capture` records all project proof parts
+**before the axiom audit**. Following audit and ordinary verbose project replay,
+`check` requires matching command/resource receipts, audit after capture,
+replay after completed audit, unchanged exact artifact inventory and exact
+accepted-root/replay module coverage. It handles module-system server/private
+parts, ignores ordinary Lake output-hash metadata, and rejects stale/orphan
+proof parts or symlink aliases. The final evidence retains the tool digest and
+seven request/snapshot/receipt/log hashes with paths.
+
+Generated command arrays use the readiness receipt's canonical runner/root,
+one-thread environment and per-role bounds. The checker does not grant a new
+execution host, strip the runner or run a full Mathlib replay. Actual records
+and a preserved isolated worktree are assumed; these hashes do not authenticate
+fabricated logs or detect a transient replacement followed by restoration.
+
+Every successful result still says **acceptance pending**, with separate gates
+for effective dependency/toolchain/cache identity, clean rebuild provenance,
+independent exact-revision semantic review, historical revision compatibility,
+source freshness, independent tool review and LCR1 adoption. Metadata, imported
+proof evidence and semantic acceptance are never treated as interchangeable.
+
+### Executed software checks and review findings
+
+The exact tool SHA-256 is
+`c7644f34f9d64b6657f539510ca95d303b27f62eb45bc3eb74e84f1739e8d261`.
+Its focused independently authored internal suite passed **45 test methods in
+0.827 seconds**, exit zero, under `timeout 25s python3 -B`. The test file's
+SHA-256 is
+`78038854d75c3a3bdf327aaada473d3ad723264e3ef7ad1756c22ec97e6a882d`.
+Synthetic temporary Git/source/receipt/artifact fixtures exercised the actual
+Python workflow; they were not Lean artifacts or mathematical experiments.
+
+Tests and internal code review exposed and resolved malformed JSON reports,
+post-audit capture of replacement artifacts, incomplete final evidence binding
+and accidental rejection of normal Lake hash sidecars. The revised tests also
+challenge omitted declarations, candidate imports, wrong origins, extra axioms,
+partial replay, wrong/failing/stale/resource-mismatched receipts, edited selected
+entries/probes, missing private proof parts and altered artifact inventories.
+No remaining blocking code defect was identified within the stated boundary.
+Internal static review found no arithmetic/domain overclaim in the fixture.
+
+Pinned Lean v4.34.1 source/API inspection, including
+`CollectAxioms`, module loading/origins and `LeanChecker`, informed the generated
+probe. LeanChecker source blob
+`e6491d6e0a7fc9130b3b9ace89218e2f277100bf` fixes the ordinary verbose
+`replaying MODULE` format used by the parser. **The generated probe and fixture
+have not been elaborated; no real Lean build, axiom or replay result is claimed.**
+
+Internal assistance was within the LCHECK1 author lineage and cannot clear its
+own deliverables. **LWORD1:** please independently review these exact code,
+tests, fixture and handoff bytes on explicit resume. **LCR1:** reproduce the
+scoped candidate fixture and acceptance-probe workflow on the prepared host,
+record exact receipts/errors and retain all external gates until reviewed.
+These are the assigned peer requests, not worker invocations.
+
+### Continuing actual peer review
+
+At main checkpoint `f5edd4a57b2b17767a7220f4d91803c077d89b53`, actual
+Profiles and Incoming candidates became available. LCHECK1 is now reviewing
+Profiles blob `87e70baed4560194c52d49721c6543741245cac3` and Incoming blob
+`aa715cb2bfe672e324d8a07141fae743ba8a84a3`, with exact accompanying
+work/fixture/audit files. Their appearance supplies new useful in-scope work;
+this candidate-tool delivery is therefore a working checkpoint, not a return.
