@@ -49,6 +49,18 @@ def numerator : ExponentWord → ℕ
   | [] => 0
   | e :: es => 3 ^ es.length + 2 ^ e * numerator es
 
+
+/-- Derived closed-form evaluator with an explicit accumulated prefix exponent.
+
+`prefixWeightedSum p w` is the finite sum
+`∑ⱼ 3 ^ (|w| - 1 - j) * 2 ^ (p + Eⱼ)`, written recursively to avoid
+introducing a second foundational numerator.  The theorem
+`prefixWeightedSum_eq` below identifies it with `2 ^ p * numerator w`. -/
+def prefixWeightedSum (prefix : ℕ) : ExponentWord → ℕ
+  | [] => 0
+  | e :: es =>
+      3 ^ es.length * 2 ^ prefix + prefixWeightedSum (prefix + e) es
+
 /-- The numerator of the cleared affine map applied to an initial integer `x`.
 For an actual Collatz exponent word this is the right-hand side of
 
@@ -69,6 +81,24 @@ def affineNumerator (w : ExponentWord) (x : ℕ) : ℕ :=
 
 @[simp] theorem numerator_singleton (e : ℕ) : numerator [e] = 1 := by
   simp [numerator]
+
+
+/-- Closed-sum identity for the shared numerator.
+
+The left side is the explicit BF54.3 sum with initial prefix `prefix`;
+specializing `prefix = 0` gives the source numerator exactly. -/
+theorem prefixWeightedSum_eq (prefix : ℕ) (w : ExponentWord) :
+    prefixWeightedSum prefix w = 2 ^ prefix * numerator w := by
+  induction w generalizing prefix with
+  | nil =>
+      simp [prefixWeightedSum, numerator]
+  | cons e es ih =>
+      simp only [prefixWeightedSum, numerator_cons, ih, pow_add, Nat.mul_add]
+      ac_rfl
+
+theorem numerator_eq_closed_sum (w : ExponentWord) :
+    numerator w = prefixWeightedSum 0 w := by
+  simpa using (prefixWeightedSum_eq 0 w).symm
 
 theorem totalExponent_append (a b : ExponentWord) :
     totalExponent (a ++ b) = totalExponent a + totalExponent b := by
