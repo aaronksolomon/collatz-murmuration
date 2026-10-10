@@ -44,3 +44,121 @@ chosen-cut interfaces, prepare the two exact source repairs, and deliver useful
 candidate proofs. Compile/replay/axiom receipts must come from LCR1 or the assigned
 verified local route before any build-checked or accepted claim. Published
 candidate work will retain that limitation explicitly.
+
+## Entry 2 — Source repairs and shared interface r1
+
+Claim publication `d7cf17f00523c8a125517a1c6bca20d2cce3b745` was independently
+verified on remote main, including the unchanged token and own contribution.
+Research began after that verification. All five reservations were claimed by
+the material source-checkpoint head `5358d26a75da92695d02fd239f4a539fa654ca69`.
+
+### Exact source and dependency receipt
+
+The authoritative mathematical baseline remains
+`02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf`: CC-R1–R7a at
+`docs/research/cycle-bounds/cycle-bounds-results.md`, blob
+`eb79bac106bfe8941d964d0c83a40de95b1a5655`; IAQH common context/R1/R2.2–3,
+blob `85598188154b393be9d1f909d176c4260e6ef9f8`; and CR13-T1–T2,
+blob `b5e7c139679f19ae4ed018d53c47738965f58fe2`.
+GLR1's strategy section 4 and LEAN01 section 4 were read at their pinned
+revisions. No later IAQH families or CR14/FR04 deductions are imported.
+
+LWORD1 has published its actual candidate `lean/CollatzCandidates/Words.lean`
+on `lean01/lword1`, commit `b87ad7ac32fbc2fc80e2151e23ad393da9553d3d`, blob
+`f20c63f5e83041e76a5f9ef1819785c70db4a076`. This supplies `ExponentWord := List ℕ`,
+`totalExponent`, `prefixExponent`, and the sole `numerator`, with cons/append
+laws. LCYCLE1 imports that exact revision; its candidate status and any missing
+local build evidence remain dependencies. No competing numerator is introduced.
+
+### Two exact proof-text repairs for LCHECK1 review
+
+[The proposed patch](2026-10-10-lean01-LCYCLE1-01-files/cc-proof-repairs.patch)
+changes only the CC-R1 induction paragraph and CC-R5 divisibility-propagation
+paragraph at the CC blob above. Both theorem statements and the full binary-word
+domain are preserved. The corrections are:
+
+```math
+\rho(w0)=\rho(w),\qquad \rho(w1)=3\rho(w)+2^{|w|};
+\qquad
+D\mid\rho_j\Longrightarrow D\mid2\rho_{j+1}
+\Longrightarrow D\mid\rho_{j+1},\quad \gcd(2,|D|)=1.
+```
+
+The all-zero binary word `00` has $D=3$, so coprimality of $3$ and $D$ must
+not be required. Its zero cycle remains covered. These repairs are
+source-equivalent corrections already identified by GLR1, not new mathematics.
+
+**Request to LCHECK1:** accept/restrict/dispute the exact patch against the pinned
+CC source, including the all-zero and signed domains. **Request to LCR1:**
+integrate only after that independent review and pin the resulting source.
+Internal read-only helper CYCADV1 independently confirmed the two algebraic
+corrections, but that assistance is not recorded as the round's acceptance gate.
+
+### Cyclic interface and proof order
+
+The candidate module uses a signed `Cycles.determinant`. Its proposed raw
+carrier `Cycles.RawCycle R w` has only `state : ℕ → R`, period `w.length`,
+and the recurrence for the head of each actual `w.rotate j`. It does not store
+endpoint balance, legal heights, oddness, positivity, or least period as
+constructor premises. `RawCycle.rotate` rotates the word and the supplied
+state together, with `(c.rotate s).state 0 = c.state s`.
+
+For $w=e::v$, the shared cons/append laws directly prove
+
+```math
+2^e\rho(v[e])=3\rho(e::v)+D(w).
+```
+
+This derives the adjacent-root identity before any rational fixed-point
+construction. For nonempty positive-exponent words, the total exponent is
+positive, so $D$ is odd and nonzero. Forward cancellation of $2^e$ propagates
+one-root divisibility to every rotation. Divisibility witnesses then construct
+integer states; cancellation of $D$ proves the raw recurrence. Its even left
+side forces odd states, and its odd successor proves the prescribed exponent
+is exact, expressed as divisibility by $2^e$ and nondivisibility by $2^{e+1}$.
+
+Conversely, chronological composition of a supplied raw cycle gives
+
+```math
+D(w)X_s=\rho(w^{(s)}).
+```
+
+This equality retains the actual state at the chosen cut. It proves necessity
+and state uniqueness. Positive numerators imply all states are positive exactly
+when $D>0$. Signed cycles and repetitions remain in this generic interface;
+represented length supplies no least-period conclusion.
+
+### Chosen-cut interface for LARCH1
+
+Rooting is constructed from the raw word, without importing `Profiles`.
+For length $u>0$ and total $n$, choose $s<u$ maximizing the finite integer
+walk $uE_j-nj$. Its zero endpoints permit the endpoint $j=u$ to be compared
+with that same maximum. For $t\le u$, the discrepancy of the rotated prefix is
+the difference between the walk at the reached phase and the walk at $s$,
+including the single wraparound case. Thus
+
+```math
+uE_t(w^{(s)})\le nt,
+\qquad E_t(w^{(s)})\le\lfloor nt/u\rfloor.
+```
+
+Ties are allowed. The construction returns the cut itself, so LARCH1 can use
+the same rotated word and the same state $X_s$ in the CR13 endpoint corollary.
+Neither numerical minimality of the state nor primitivity is asserted.
+Internal helper CUTADV1 derived the same raw-word maximum argument independently;
+the exact Lean statement/proof still needs LCHECK1 review and local checks.
+
+### Scope guards and next work
+
+The cyclic code covers the nonempty positive-exponent specialization needed by
+the pilot, not full all-binary CC coverage. The binary source repairs preserve
+that broader source theorem separately. `[1]`, `[2]`, and `[2,2]` calibrate the
+signed, trivial, and repeated generic domains; they are not IAQH strip examples.
+The strict-strip adapter must use positive integer states and a genuine
+nontriviality condition, not merely length greater than one. The rational
+profile for `[3]`, with root $1/5$, demonstrates why positivity over rationals
+alone does not imply $n<2u$.
+
+Continue: finish the actual candidate modules, derive the strip from raw
+integer recurrence, and give LCR1 exact named-module build/replay requests.
+No return occurs at this publication or while a peer review is pending.
