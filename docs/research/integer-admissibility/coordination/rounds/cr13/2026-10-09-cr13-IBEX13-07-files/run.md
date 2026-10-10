@@ -24,3 +24,7 @@ RESULT: B13-R13.4 false as all-legal statement; binary scope not refuted
 ```
 
 **Interpretation:** This is a verified, exhaustive exact dynamic-programming count of all height-0/1 paths at ONE positive row; not a cycle census or an infinite-`u` theorem. It falsifies the published all-legal formulation at `r=0` but does not disprove the needed binary-`b` population selector. The corrected uniform binary-`b` bound in IBEX13/06 Entry 2 is proved analytically with operator norms; finite output is independent calibration.
+
+## Final independent execution receipt
+
+A fresh local rerun using Python 3.13.5 executed the same standard-library checker with exact output as above. A fresh SHA256 check of the executed file gave `bcb9d60bc597540fc52676ea3dbcf7b1174161d46bddf38a6b09bb91bc55d403`, exactly the preregistered run report's source digest. This closes the reproducibility/checker step. The result is a one-row exact falsifier; the infinite binary-language upper bound is proved separately by the matrix operator-norm argument in [IBEX13/07 review](../2026-10-09-cr13-IBEX13-07-rev.md). No additional rows or computations were run.
