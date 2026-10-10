@@ -7,3 +7,20 @@
 - **Code/command:** run committed `ibex13_count_repair.py` using `python3 ibex13_count_repair.py`, Python 3 standard library only. Explicit limit one row and <=17 temporal transitions, <1 second of integer arithmetic expected; hard wall 15 seconds. No installation, network, external paid compute or data generation.
 - **Outputs:** stdout exact counts, `c` and (D), binary v. all-legal transfer comparison. Preserve checker and exact output in this run record. A failing check is reported, never silently repaired.
 - **Status:** preregistered, pending execution.
+
+## Executed exact checker — after registration
+
+- **Command:** `python3 /mnt/data/ibex13_count_repair.py` (same content as [committed checker](ibex13_count_repair.py)).
+- **Environment:** Python 3 standard library, local container; finite one-row exact matrix product, completed within the preregistered bound.
+- **Source SHA256:** `bcb9d60bc597540fc52676ea3dbcf7b1174161d46bddf38a6b09bb91bc55d403` for the executed local checker; committed source is GitHub file `2026-10-09-cr13-IBEX13-07-files/ibex13_count_repair.py` at commit `a5a445973f08bd69b2e5182c4f16de252df28894`.
+- **Exact stdout:**
+
+```text
+u=17, k=10, D=5077565, c=01010110101101011
+unrestricted legal height<=1: 5832
+restricted binary-gap height<=1: 485
+Lucas(18)=5778; phi^18 < 5778 < 5832
+RESULT: B13-R13.4 false as all-legal statement; binary scope not refuted
+```
+
+**Interpretation:** This is a verified, exhaustive exact dynamic-programming count of all height-0/1 paths at ONE positive row; not a cycle census or an infinite-`u` theorem. It falsifies the published all-legal formulation at `r=0` but does not disprove the needed binary-`b` population selector. The corrected uniform binary-`b` bound in IBEX13/06 Entry 2 is proved analytically with operator norms; finite output is independent calibration.
