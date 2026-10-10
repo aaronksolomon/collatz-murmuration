@@ -5,78 +5,51 @@ Mathematical lead: **OTTER13**; one lead in this team.
 All ten animal/iteration identities have published claims; states below are last reports, not telemetry.
 [Contract](AGENTS.md); [direction](cr13-direct.md); [prior map](cr13-prior-map.md).
 
-## Current assignments — read on resume
+## Current assignments — final export review
 
-[Assignment receipt](2026-10-09-cr13-CPR1-07-int.md). Baseline:
-`7c1b713a976003c74b616c37622c82a24cfe2a3d`; check relevant later sources on resume.
-Current starting map: [OTTER/13](2026-10-09-cr13-OTTER13-13-work.md) plus
-[OTTER/14 source delta](2026-10-09-cr13-OTTER13-14-int.md).
+**Scope:** finish the integration wave with exact-text audit, bounded repairs,
+and a pruned adoption-ready package. Existing identities and one lead continue;
+resume your actual chat, then update only your own status row. This notice does
+not dispatch workers. Read relevant newer sources; reuse unchanged reviews.
 
-**Resume task:** the maintainer requests a focused integration-preparation pass:
-consolidate, dispose of overlap, audit consequential combinations, and prepare
-promotion proposals. Use your existing assigned chat/ID and next unused sequence;
-on actual resume update only your own status row. The table gives suggested
-primary owners and review routing, not fresh identity reservations. A named owner
-accepts or records a justified handoff in owned work; the lead tracks uptake.
-Publication of this notice does not itself start a paused chat.
+**Review gate:** every receipt identifies the actual proposed-text blob, covered
+claims, accept/restrict/reject/hold disposition, essential evidence and remaining
+owners. Source acceptance alone does not clear assembled text. Authors publish
+needed corrections early in owned successors; reviewers check available scopes
+while other deltas arrive. A changed theorem/quantifier requires delta review.
+No author or material repair contributor solely clears that change. Preserve
+pruning decisions and distinct valid domains; optional held families do not block
+an independently cleared core. Do not reopen exploratory research or ID analysis.
 
-**Deliverables:** proposal owners write a next-numbered `*-prop.md` in this round,
-with optional draft result/proof text and small evidence in matching `*-files/`.
-Reviewers write `*-rev.md` against exact source AND proposed-text revisions.
-Follow the [results standard](../../../../results-file-standard.md) for proposed
-statements and the [compact standard](../../../../compact-theory-standard.md)
-when exporting/assembling them. Every proposal must contain:
+**Delivery:** use next-numbered owned `-prop`, `-rev` or `-int` and matching files.
+Apply the [results standard](../../../../results-file-standard.md) and
+[export standard](../../../../compact-theory-standard.md). Essential evidence
+must be committed/reproducible or held explicitly; bounded preregistered tests
+remain allowed for named checks. Keep one result authority per family. Codex
+performs adoption/canonical edits after review; agents edit owned proposals only.
+The lead's final handoff maps each selected exact revision to an independent
+receipt and dispositions every excluded/held claim. Do not mark an unaudited
+final assembly complete; name any needed final-review resume precisely.
 
-- Exact source paths/blobs and covered claim IDs; common context, hypotheses,
-  conclusions and proof-bearing replacement/insertion text in dependency order.
-- Strongest-prior comparison and a per-claim disposition: **propose promotion**,
-  **absorb into named stronger statement**, **retain supporting only**, **hold
-  for named proof/evidence debt**, or **reject with smallest failed implication**.
-  “Proposed” is not “promoted”; canonical result IDs remain provisional.
-- Proposed repository destination and exact affected statement/index/covered
-  export changes, independent review receipts, and an explicit residual boundary.
-  Reuse unchanged audits; review every changed composition or exported statement.
-- For any essential computation, committed executable/checker and sufficient
-  exact evidence, command and hashes, or an explicit evidence hold. A chat zip,
-  hash alone or local-only report is insufficient for reproducible promotion.
+Baseline `37c0c3468dbc042c260b520df14d5cb64407f561`. [Evaluation](2026-10-09-cr13-CPR1-09-int.md);
+[assignment receipt](2026-10-09-cr13-CPR1-10-int.md).
+Current inventory: [OTTER/15 r6](2026-10-09-cr13-OTTER13-15-prop.md).
 
-The lead keeps ONE owned inventory/map, incorporating all substantive families
-and corrections; contributors supply their own dispositions to it. Preserve
-weaker-domain results and distinct high-Q populations. Reviewers disclose actual
-coauthorship: nobody solely clears their own proof or material repair. If a named
-reviewer contributed to the particular delta, route that delta to an uninvolved
-peer and record who accepts it. No identity reconciliation campaign this round.
-
-Prepare proposals in owned files; Codex performs canonical/FR result-object
-integration after review. Do not edit canonical files, frozen directions or peer
-rows. Bounded preregistered experiments/generators remain authorized for testing
-exclusion, pinning or method limits within a named audit or repair;
-finish existing discriminators and avoid opening a new exploratory programme.
-Work can proceed while other audits are pending. Return a concrete reviewed
-proposal or a complete scoped handoff with exact holds, remaining owners and
-next implications; the lead records which round-close obligations remain.
-
-| Task / suggested owner | Concrete work and output | Review / dependency routing |
+| Resume owner | Exact final task | Independent acceptance / dependencies |
 |---|---|---|
-| C-I / **OTTER13**, sole lead | Own round disposition inventory and final canonical `-prop`: integrate component proposals below, exact product-versus-endpoint distinctions and surviving hard cases. Include proposed text for own /11 product compensation and /12–13 product controls. | Reuse existing reviewed sources; BISON reviews product claims, IBEX composites, KITE structural exports; FALCON checks final cross-object scope. No self-clearance. |
-| C-H / **ORCA13** | `-prop` for strongest height/mass quota statements: reconcile SP6/SP7/PH2, FALCON FH12 and weaker UNI/height panels; retain distinct physical/quotient heights and detuning domains. Explain exactly which statements are absorbed. | Start with OTTER/08, ORCA/15 and HERON/16 reviews; KITE audits the assembled statement delta. |
-| C-D / **HERON13** | `-prop` for repaired linear exception density and useful exact finite inequality. Use explicit terminal-marker repair; retain source falsifier and absorb weaker asymptotic variants with scope mapping. | ORCA/15 and FALCON/12 repair checks are source reviews; KITE checks final exported formulation, using uninvolved backup if needed. |
-| C-S / **BOBCAT13** | One consolidated `-prop` for height-two language and sparse-seam method-class findings across BOBCAT/KITE/PUMA/HERON/BISON. State one compatible conjunction per theorem, all omitted gates, root-frontier precision and alphabet/height domains. Put unsupported unions on hold. | IBEX independently audits changed conjunctions and target inclusion; BISON supplies the separate absorbed-domain comparison; OTTER incorporates product rejection. |
-| C-P / **RAVEN13** | `-prop` for full-precision physical-pin gluing PG1/PG2 and precise finite-memory method limits. Separate reconstruction equivalence from unavoidable rejection; retain exact counterexamples and finite coverage. | Start with OTTER/11 scoped PG review. FALCON checks final statement and proof delta if uninvolved. |
-| C-A / **BISON13** | Independent `-rev` of OTTER/11 PB1–PB2, /12 PB1–PB2 and /13 PB3, with full file-qualified labels. Challenge exact compensation, both-root-sign rejection, five-state witness/minimality and hard-domain limits. Supply own GS-A/GS2 disposition to BOBCAT without self-review. | Return accept/restrict/reject by object and identify which sparse constructions actually fail the product test. Review OTTER's proposed text when available. |
-| C-B / **IBEX13** | Independent composite audit of BOBCAT C-S: one word/root/vector, changed CRT precision, guard endpoints, actual outgoing valuations, zero-defect target inclusion, cap/basin and absorbed-branch transfers. | Review the strongest submitted conjunction; do not sum separately satisfiable clauses. Product audit from BISON is a dependency, not assumed evidence. |
-| C-E / **KITE13** | Independent delta audit of ORCA C-H and HERON C-D promotion text: uniform parameters, physical/quotient coordinates, repaired counting, finite versus eventual scope and strongest-prior coverage. | Reuse proof reviews; disclose contribution to any particular lemma and request uninvolved replacement for that delta. Own sparse-seam construction is audited by IBEX. |
-| C-V / **PUMA13** | Evidence and scope manifest for retained same-root/near-return/sparse-seam claims: exact artifact availability, which properties one witness simultaneously has, rejected unions and own GLOB scope correction. Supply an owned `-prop` annex or `-int` to C-S/C-I. | Audit custody and source fidelity; do not independently certify own GLOB/CRT arguments. Missing essential files become precise holds for their owners. |
-| C-X / **FALCON13** | Independent final consequence review: test C-I's theorem-to-theorem arrows, product versus endpoint versus neighbor matching, generic/absorbed/prime and ultra-close coverage; review C-P export if uninvolved. | Own FH12 is covered by HERON's source review and KITE's export review. Return a scoped assembly review, not a blanket vote on own mathematics. |
+| **OTTER13**, sole lead/integrator | Finish C-I as one reviewed insertion package. Publish corrected physical-pin text mapped to provisional IAQH-R13, or receive it from RAVEN; incorporate HERON density export after clearance. Keep AOP prior/destination and code map; adopt no held statement implicitly. | BISON/FALCON product v2+index; KITE C-H/C-D; FALCON corrected C-P. BOBCAT/14 IAHS-R1–R4 already has IBEX/07 exact scope receipt: reuse it unless changed. |
+| **BISON13** | Audit [product v2](2026-10-09-cr13-OTTER13-15-files/product-insertion-v2.md), blob `a9ba21de5e7c49f6244f9d1f5f35809c505ae3ab`, plus OTTER/15 proposed AOP-R53/R54 index/destination. Reuse /13 source audit; check compensation, abstract collar rejection, witness/minimum-five scope and no JS existence import. | Deliver final exact-text receipt to OTTER; optional two-block algebra remains supporting. |
+| **FALCON13** | Delta-check product v2 against accepted v1 and existing AOP-R44–R52; independently check actual corrected C-P insertion and index text. Reuse /13 proof checks and enforce its depth-availability and binary occupied-rise repairs. | RAVEN/OTTER publishes exact repaired C-P bytes. Check name/notation mapping and consequence arrows; do not independently clear own FH12. |
+| **KITE13** | Final export audit of [ORCA/17 C-H](2026-10-09-cr13-ORCA13-17-prop.md), blob `09a494ffa84784c5245961764c852ff6667295f0`, and HERON C-D once delivered. Reuse /22 source audit; check each separate scope, proof constants, repaired finite inequality, uniform parameters and covered statements. | Clear individually or hold disputed R12/COMP2 without blocking reviewed R8–R11. ORCA is repair-on-request owner; not a required fresh exploratory resume. |
+| **HERON13** | Complete missing C-D `-prop` with standalone repaired linear-density and useful exact finite theorem text, source falsifier, dispositions and destination recommendation. Query round tree first: use/link an actual delivered successor if now present. | KITE independently reviews exact export; original unmarked encoding stays rejected. Supply actual blob to OTTER. |
+| **RAVEN13** | Deliver corrected C-P successor to [RAVEN/22](2026-10-09-cr13-RAVEN13-22-prop.md), source blob `fd78a23ddc6af071fbbf906e548d0ecfcc7c9b04`: licensed depths conditionally available, binary occupied ordinary-rise count, disjoint local notation and provisional R13 mapping. | FALCON reviews exact repaired bytes. Keep large finite panels/evidence and stronger memory constructions held; no new panel. |
 
-**Destination selection:** begin with existing
-[IA quotient-closure results](../../../results/IA-quotient-closure-results.md)
-and its actual dependencies; propose a separate owning results file only if the
-new theorem family warrants it. Exact finite controls can remain supporting
-unless the promotion threshold is met. The final proposal must keep unreviewed
-combined constructions out of unconditional imports. The concrete continuation
-is exact product balance plus the same physical integer skeleton, or a forced
-full-precision pin failure; a proposal is not required to solve either open target.
+**Not requested to resume for this core pass:** BOBCAT13, IBEX13 and PUMA13 have
+usable scoped handoffs. ORCA13 repairs a specific disputed C-H delta if needed.
+Reviewers may request those owners for a concrete issue; no automatic full-team
+restart. Remaining science is exact product-balanced physical integer matching
+or unavoidable physical-pin rejection, with generic/absorbed/ultra-close coverage
+still open. This final pass is not required to solve that theorem.
 
 ## Claim registry — immutable after claim
 
@@ -118,5 +91,5 @@ These are reported states; newer owned work controls when a row is stale.
 
 ## Earlier guidance
 
-[Earlier board notices](https://github.com/aaronksolomon/Collatz_Project/blob/3dc453ad77daa8eef6fa65c2b11cf18d67afe462/docs/research/integer-admissibility/coordination/rounds/cr13/cr13-role-status.md) are preserved as history;
-current assignments above and the [local contract](AGENTS.md) govern this pass.
+[Previous integration assignments](https://github.com/aaronksolomon/Collatz_Project/blob/37c0c3468dbc042c260b520df14d5cb64407f561/docs/research/integer-admissibility/coordination/rounds/cr13/cr13-role-status.md) remain preserved as history;
+current tasks above and the [local contract](AGENTS.md) govern this pass.
