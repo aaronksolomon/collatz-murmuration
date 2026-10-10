@@ -11,7 +11,9 @@ do not load the whole FR02 ledger as onboarding.
 
 ## Accepted starting theorem interfaces
 
-Current authority:
+Current FR03-local successor authority:
+[adopted FR03 R1–R9](2026-10-09-fr03-CPR1-01-files/results/FR03-results.md),
+with [adoption receipt](2026-10-09-fr03-CPR1-01-int.md). The frozen parent remains:
 [FR02-results revision 2](../fr02/2026-10-08-fr02-CPR1-01-files/results/FR02-results.md),
 with [repair/adoption receipt](../fr02/2026-10-08-fr02-CPR1-01-int.md).
 FINT1 revision 1 is preserved provenance and superseded for these imports.
@@ -34,7 +36,8 @@ claims is an initial assignment.
 ## Population and supersession guardrails
 
 - ARR10/ARR11 has one shared selected $\ell_*$; $h,r,Q$ may vary within its
-  source bounds. Both $\ell_*\le32$ and $33\le\ell_*\le63$ remain live.
+  source bounds. FR03-R2 leaves $1\le\ell_*\le44$ live; $\ell_*\le25$ retains uncaptured
+  short-word precision, while R3 gives captured-mass coverage on26..44.
 - Its earlier 65/67 ceilings are superseded; its ASPEN/WILLOW continuation
   needing $\ell_*\ge70$ is inactive on that population only.
 - PINE/ASH high-future, FIR PC2, OAK second-generation and PINE/BIRCH R10

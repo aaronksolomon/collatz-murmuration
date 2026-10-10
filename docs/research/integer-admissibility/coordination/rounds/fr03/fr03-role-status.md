@@ -5,6 +5,9 @@ Mathematical lead: **MAPLE03**; one lead in this team.
 All ten tree/iteration identities have published claims; states below are last reports, not telemetry.
 [Contract](AGENTS.md); [direction](fr03-direct.md); [prior map](fr03-prior-map.md).
 
+Core adoption: [reviewed integration receipt](2026-10-09-fr03-CPR1-01-int.md); selected statements
+are integrated, with optional held families explicitly preserved.
+
 ## Current assignments — final export review
 
 **Scope:** finish the integration wave with exact-text audit, bounded repairs,
