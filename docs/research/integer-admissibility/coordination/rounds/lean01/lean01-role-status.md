@@ -1,8 +1,8 @@
 # LEAN01 roles and status
 
 Readiness r2, 2026-10-10. Five reserved researchers; none invoked or claimed.
-Status: **READY for explicit assigned invocation** after published-revision
-verification and prepared-worktree synchronization recorded in LCR1/03.
+Status: **READY for explicit assigned invocation**. Published-revision
+verification and all five worktree synchronizations are complete in LCR1/03.
 Integrator/preparer: **LCR1**, outside the five-agent team. Mathematical lead:
 **LARCH1** when assigned and invoked. Status rows are last reports, not telemetry.
 [Contract](AGENTS.md); [direction](lean01-direct.md); [prior map](lean01-prior-map.md).
