@@ -39,3 +39,19 @@ The next discriminator is whether exact global product balance is merely another
 For each found set enumerate at most all 6! orders, checking canonical exponent prefixes, one-root mechanical cap and every indexed phase cap, one-step incoming integrality and outgoing valuations, actual adjacent equations and exact endpoint. Preserve the first failures and all fully passing finite orders. Failure at any licensed gate is reported rather than replacing it by an easier one. No K-sized claim is possible with this state range.
 
 Command: python product_probe.py; standard library, one run, thirty-second safe-boundary timeout and 256 MiB intended memory. No larger state range, longer subsets, installations or external work. Outputs product_probe.py and product_results.json, with Python version, counters, exact witnesses and stop/completeness status. This run tests the next global connector after the local-seam result, not another height or constant panel.
+
+
+## Phase 2 outcome and evidence cutoff
+
+Completed in 0.07822836600007577 seconds, Python 3.13.5. All 49 permitted states, 19,649 subset products and 20,923 reciprocal lookups were covered. No balanced distinct-state set of size two through six was found; no ordering check was needed. The 32-set cap and the timeout did not fire; completeness is true for the declared finite domain only. The separate positive nonbinary control has exact product equality and two nonzero seams, but fails root/phase caps, incoming one-step consistency and strict root minimum. Neither run supplies a full R4-plus-basin or cycle-scale survivor. No rerun or expanded search occurred.
+
+Exact executed-file SHA256:
+
+| File | SHA256 |
+|---|---|
+| probe.py | `b9f2e1e869eb3b754aa29e7ffeda819feb1dbf02d4a42848059ca61985289359` |
+| results.json | `2c9f08bab310dce4ae99145bdbcd6e979dc288ccd66c3e6b99ba9a4fe9400fc2` |
+| product_probe.py | `c29116e490b2b89434c3344d8f1c620c24ba31f6f0d820157675bec9aaa26901` |
+| product_results.json | `26e0fc36bfc6fd2555292557459746009ecc9438c2cd1386940b47ffbbcdbbc2` |
+
+Full executed sources and complete outputs are preserved in the conversation evidence archive. Repository publication is distinguished explicitly in the accompanying work receipt; an artifact's presence in that archive alone does not claim it was committed to main. No compute artifacts are independent semantic review.
