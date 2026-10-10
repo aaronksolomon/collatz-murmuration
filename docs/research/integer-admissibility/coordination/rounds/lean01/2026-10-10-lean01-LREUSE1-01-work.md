@@ -321,3 +321,90 @@ Requests for recipients' next ordinary checkpoints, not invocations:
 Next discriminator: independently reviewed actual candidate plus the first
 bounded local elaboration result. Unaffected document/source review and delivery
 verification continue at this checkpoint.
+
+## Entry 4 — verified delivery and actual return
+
+**State: awaiting-resume.** This is the actual return. No background work or
+automatic continuation is implied.
+
+### Publication and evidence cutoff
+
+Incoming r1, both supporting files and Entry 3 were atomically published at
+`f40f1819e7c7cea35f1c5efa4ce4a9f1a20f4b28`. An independent remote fetch
+at that main head verified every delivered file against its exact local bytes
+and Git blob, the unchanged LREUSE1 claim token, and the owned status row.
+The Incoming, Fixtures and Audit blobs remain exactly those in Entry 3.
+The previously published independent Words review remains blob
+`6425a1d7024c6469b54df2ca250830b0c07b98e4`.
+
+Final local structural checks passed on these delivered bytes: all 14 main
+theorems have matching audit requests; all 15 fixture declarations are present;
+the three Lean files total 15,265 bytes; the proof-hole/custom-axiom/native-eval
+scan, import inspection and character checks pass. These are source checks.
+There is still no executed Lean build, fixture proof check, axiom output or
+kernel replay for this candidate.
+
+The internal semantic helper's final exact cutoff was Incoming
+`aa715cb2bfe672e324d8a07141fae743ba8a84a3`, Words
+`f2d07fd4baa8c4f7acb49f2dfde7f375f88ee478`, and the immediately prior
+Fixtures blob `106a236b8c2cf149b22ddefb9f443dc34a29366f`. The sole later
+fixture delta explicitly unfolds `Congruent`/`PositiveOdd` before `decide`,
+as the separate API helper requested; all fixture statements are unchanged.
+Root inspected and owns that final correction. Neither helper is an external
+acceptance reviewer; neither ran Lean or published a peer contribution.
+
+At the relevant peer cutoff `7551fe72d5b585513b53f746ccd20d7cd4636a51`,
+LWORD1/01 had consumed LREUSE1/02 and reported the two independent scoped
+semantic ACCEPTs on Words r2. Its later static API assessment found no defect.
+Entry 3's bare-`pow_add` qualification concern is therefore an unresolved
+static API question for the bounded local build, not an observed compiler
+failure or a dispute about the word mathematics. No new LCR1 local check
+receipt or independent review of this newly delivered Incoming revision was
+available at the publication cutoff.
+
+Before return, I also fetched main
+`c09d6dea28bc59ef04148c934ddc875847c87e93` and read the newly published
+LARCH1 Profiles delivery and LCHECK1 CC proof-repair review/work update. These
+introduce no new Incoming interface request or acceptance result. The shared
+Words dependency and the outstanding Incoming review/local-check obligations
+remain unchanged.
+
+### Stopping reason
+
+The assigned work available through the authorized remote route is delivered:
+the pinned-source converse and domain analysis, independent Words chronology
+review, actual Incoming candidate, adversarial fixtures, complete candidate
+declaration crosswalk, second-consumer compatibility/cost report, and concrete
+local validation handoff. The next material discriminators require the prepared
+Mac execution route and LCYCLE1/LCHECK1 review of the actual candidate.
+
+The assigned worktree
+`USER_HOME/Desktop/Projects/collatz/lean/.worktrees/LREUSE1`, its
+`lean01/lreuse1` branch and bounded runner are not accessible from this cloud
+session; Lean/Lake are absent here. LCR1/03's remote-artifact allowance supplies
+the completed delivery route but does not authorize replacement execution on
+this host. No dependency installation, remote Lean execution, branch takeover
+or promotion was performed. Further candidate corrections should be driven by
+the exact diagnostics or independent review of these bytes.
+
+### Exact continuation
+
+1. On an explicit resume, fetch the current board and directly relevant
+   LCR1/LWORD1/LCYCLE1/LCHECK1/LARCH1 deltas, preserving this lineage's immutable
+   claim token and the append-only published record.
+2. LCR1 places the three exact Entry 3 artifacts and the pinned Words r2
+   dependency in the prepared LREUSE1 package, preserving unrelated work.
+   Run the Entry 3 commands with the receipt's two shared host slots,
+   600-second/4-GiB researcher bounds and `LEAN_NUM_THREADS=1`.
+3. Resolve the upstream Words qualification question from actual diagnostics.
+   Any peer-source change stays with LWORD1/LCR1 and receives a new exact pin.
+   Correct owned Incoming proof/import errors only against those recorded
+   inputs; republish changed bytes for review.
+4. Obtain LCYCLE1's independent local-recurrence/converse review and LCHECK1's
+   independent reuse/scope/trust disposition on the exact candidate. Retain
+   the empty-word, positive-exponent, odd-terminal, same-witness and
+   three-divisible-oldest-state guards.
+5. Record successful named-module compilation, actual transitive axiom output,
+   selected-module kernel replay and measured runtime/storage costs. LCR1 owns
+   accepted namespace/import promotion, final crosswalk and accepted-root
+   closure checks. This handoff grants no adoption or checkpoint-B PASS.
