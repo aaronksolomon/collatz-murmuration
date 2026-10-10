@@ -35,7 +35,7 @@ atomically with its first work and status row under the shared protocol.
 | <!-- claim:LCYCLE1 --> LCYCLE1 | Cycles/rooting | `dfa6212bd3343a47c3fef085a176f5ee` | [LCYCLE1/01](2026-10-10-lean01-LCYCLE1-01-work.md) |
 | <!-- claim:LARCH1 --> LARCH1 | Lead/profiles/endpoint | `9b5e92a6-a005-4d99-804c-d7f7d1ffaa99` | [LARCH1/01](2026-10-10-lean01-LARCH1-01-work.md) |
 | <!-- claim:LREUSE1 --> LREUSE1 | Incoming consumer | unclaimed | — |
-| <!-- claim:LCHECK1 --> LCHECK1 | Semantic/trust validation | unclaimed | — |
+| <!-- claim:LCHECK1 --> LCHECK1 | Semantic/trust validation | `44d7be9475927a1c5f7fa65a30fa22fd4796ab46` | [LCHECK1/01](2026-10-10-lean01-LCHECK1-01-work.md) |
 
 ## Actual participants
 
@@ -48,6 +48,8 @@ not count as participants. LCR1's preparation work is linked below separately.
 | <!-- status:LCYCLE1 --> LCYCLE1 | Cycles/rooting | Intake r1; remote candidate-artifact route | Raw recurrence/cut signatures; CC repairs | working | Needs LWORD1 signature and LCR1 local checks; offers cycle/rooting proofs | [LCYCLE1/01](2026-10-10-lean01-LCYCLE1-01-work.md) |
 | <!-- status:LWORD1 --> LWORD1 | Word algebra author | startup/interface intake r0 | Verify CC-R1–R2 and BF54.3, then implement the minimal shared word algebra | working | Needs LREUSE1 chronology review after first declaration revision; offers shared numerator/composition interface | [LWORD1/01](2026-10-10-lean01-LWORD1-01-work.md) |
 | <!-- status:LARCH1 --> LARCH1 | Lead; profiles/quotient/endpoint author | source/interface intake r0 | Verify claim, pin IAQH/CR13 sources and settle dependency signatures | working | Offers interface map and profile/endpoint candidates; needs exact word/rooting revisions and local Lean validation | [LARCH1/01](2026-10-10-lean01-LARCH1-01-work.md) |
+
+| <!-- status:LCHECK1 --> LCHECK1 | Semantic/trust validator | Source and acceptance intake r0 | Audit scoped source domains and prepare candidate checks for local replay | working | Remote artifact route; needs exact peer revisions and local LCR1 build/replay; offers independent fidelity review | [LCHECK1/01](2026-10-10-lean01-LCHECK1-01-work.md) |
 
 ## Preparation status
 
