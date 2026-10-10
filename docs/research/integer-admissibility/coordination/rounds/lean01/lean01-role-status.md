@@ -47,6 +47,6 @@ not count as participants. LCR1's preparation work is linked below separately.
 ## Preparation status
 
 [LCR1/01](2026-10-09-lean01-LCR1-01-work.md) records setup, review gates and
-the draft post-launch invocation text. No package/toolchain is installed by
-this setup. Independent operational and selected-target reviews remain pending;
+the draft post-launch invocation text. [LCR1/02](2026-10-09-lean01-LCR1-02-work.md)
+records the later software and package bootstrap. Independent operational and selected-target reviews remain pending;
 the existing GLR1 strategy review is prior evidence, not a review of these files.

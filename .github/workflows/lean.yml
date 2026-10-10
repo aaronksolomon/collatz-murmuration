@@ -1,0 +1,53 @@
+name: Lean scaffold and build
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'lean/**'
+      - 'tools/check_lean_scaffold.py'
+      - 'tests/test_check_lean_scaffold.py'
+      - '.github/workflows/lean.yml'
+  pull_request:
+    paths:
+      - 'lean/**'
+      - 'tools/check_lean_scaffold.py'
+      - 'tests/test_check_lean_scaffold.py'
+      - '.github/workflows/lean.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  scaffold:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.12'
+      - run: python tools/check_lean_scaffold.py
+      - run: python -m unittest discover -s tests -p test_check_lean_scaffold.py
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      LEAN_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: leanprover/lean-action@f061402b660e0c34644504b324e830f2991d4865 # v1
+        with:
+          lake-package-directory: lean
+          auto-config: 'false'
+          build: 'true'
+          build-args: 'Collatz CollatzCandidates CollatzSetup'
+          test: 'false'
+          lint: 'false'
+          use-mathlib-cache: 'true'
+          leanchecker: 'true'
+          leanchecker-args: 'Collatz CollatzCandidates CollatzSetup'
+      - name: Check dependency pins stayed unchanged
+        run: |
+          git ls-files --error-unmatch lean/lean-toolchain lean/lake-manifest.json
+          git diff --exit-code -- lean/lean-toolchain lean/lake-manifest.json

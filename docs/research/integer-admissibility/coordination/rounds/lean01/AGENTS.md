@@ -69,8 +69,9 @@ integrated revision and reconciles remote advances before acceptance/publication
 ## Resources and startup gates
 
 Preparation permits document/source inspection, drafting and document checks.
-Lean installation, dependency acquisition, package implementation and worker
-execution are not launched by publishing this setup. Before invocation, Codex
+The maintainer subsequently authorized LCR1's software installation and package
+bootstrap, recorded in [LCR1/02](2026-10-09-lean01-LCR1-02-work.md).
+That authorization does not invoke the five reserved researchers. Before invocation, Codex
 records the selected Lean/Mathlib pins, validated commands, execution environment
 and approved build allowance in the existing preparation receipt.
 

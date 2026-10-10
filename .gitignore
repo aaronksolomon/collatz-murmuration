@@ -16,6 +16,11 @@ env/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+# Lean dependencies, compiled outputs and local development state
+lean/.lake/
+lean/.worktrees/
+lean/.elan/
+lean/.cache/
 .coverage
 htmlcov/
 dist/

@@ -1,0 +1,85 @@
+# Lean library scaffold
+
+This directory prepares the repository for the
+[Lean integration strategy](../docs/research/planning/lean-integration-strategy.md).
+It contains no research declarations or accepted results. The environment uses
+Lean 4.34.1 and Mathlib v4.34.1, pinned to commit
+`d13f23b723b8a846827a245b89c10fc7d3f11612`. Lake records the resolved dependency
+closure in `lake-manifest.json`. `CollatzSetup.lean` is a small Mathlib import
+and arithmetic smoke check, separate from both research library roots.
+
+## Package boundaries
+
+- `Collatz.lean` is the root of the default `Collatz` target. Accepted modules
+  will live under `Collatz/` and must never depend on `CollatzCandidates` modules.
+- `CollatzCandidates.lean` is the root of the separate `CollatzCandidates`
+  target. Candidate modules will live under `CollatzCandidates/` and may reuse
+  accepted modules. Building this target does not adopt its contents.
+- `crosswalk.json` records source identities and revisions, declarations and
+  revisions, proof state, independent semantic review, adoption, freshness and
+  unresolved premises separately. Its empty result list claims no coverage.
+
+The minimal target configuration follows the official
+[Lake reference](https://lean-lang.org/doc/reference/latest/Build-Tools-and-Distribution/Lake/).
+The Python package remains independent of this package. Plan narrow Mathlib and
+project imports once the library version and shared mathematical interfaces are
+selected. The smoke target imports `Mathlib.Data.Nat.Basic`; research imports
+will be chosen by actual proof dependencies.
+
+## Environment and acceptance work
+
+With elan on PATH, run from this directory:
+
+```sh
+lake exe cache get Mathlib.Data.Nat.Basic
+lake build Collatz CollatzCandidates CollatzSetup
+lake env leanchecker Collatz CollatzCandidates CollatzSetup
+```
+
+The cache command fetches only the smoke import and its dependencies. As research
+imports grow, fetch their cache or use `lake exe cache get` for the full library.
+Dependency upgrades are separate reviewed changes; do not run `lake update`
+as routine acceptance. Keep `.lake/` untracked.
+
+From the repository root, structural metadata checks use Python 3.12 (for the
+existing development environment):
+
+```sh
+uv run --no-sync python tools/check_lean_scaffold.py
+uv run --no-sync python -m unittest discover -s tests -p test_check_lean_scaffold.py
+```
+
+The checker validates the empty scaffold and crosswalk record consistency.
+Each future result records source path/revision/result ID, declaration, module,
+Lean revision, proof status and proof-check receipt, semantic-review receipt,
+adoption status, freshness and unresolved application premises. Accepted
+conditional theorems can retain application obligations; their proofs must be
+complete. Historical acceptance can remain recorded while source coverage is
+stale. The checker does not verify declaration existence, proof validity,
+reviewer independence or actual import closure.
+
+The [CI workflow](../.github/workflows/lean.yml) runs structural checks, focused
+unit tests, all three setup targets and project proof replay. It uses pinned
+CI actions and verifies that tracked dependency pins did not drift. This checks
+the package, not adoption of any research result.
+
+Repository structural validation is not proof acceptance. Before any adoption,
+extend and independently review the acceptance command and CI for actual
+research declarations against the selected toolchain. It must establish declaration coverage in
+the accepted import closure, exclude candidate dependencies, build the accepted
+library and affected consumers, audit transitive axioms, and retain exact
+revision evidence. Only `propext`, `Classical.choice` and `Quot.sound` are allowed
+without a separate trust-policy decision. Replay accepted proofs at adoption
+checkpoints with a checker supported by that toolchain. Independently review
+the encoded mathematics against its source and record explicit adoption;
+successful compilation alone does not establish semantic fidelity.
+
+## Team work
+
+[LEAN01 coordination](../docs/research/integer-admissibility/coordination/rounds/lean01/lean01-direct.md)
+owns the initial pilot assignments and launch gates. LCR1 owns integration,
+package configuration and shared crosswalk changes. Creating this scaffold
+does not launch the five-agent team or transfer mathematical authority from
+existing sources. Lean becomes canonical for each established result family
+only after its reviewed adoption; mathematical notation and prose remain tools
+of discovery and interpretation for agents and people.
