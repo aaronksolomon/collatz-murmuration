@@ -31,7 +31,7 @@ atomically with its first work and status row under the shared protocol.
 
 | Reserved ID | Initial role | Claim token | First contribution |
 |---|---|---|---|
-| <!-- claim:LWORD1 --> LWORD1 | Word algebra | unclaimed | — |
+| <!-- claim:LWORD1 --> LWORD1 | Word algebra | `LWORD1-20261010T0850PDT-7E4A9C12` | [LWORD1/01](2026-10-10-lean01-LWORD1-01-work.md) |
 | <!-- claim:LCYCLE1 --> LCYCLE1 | Cycles/rooting | unclaimed | — |
 | <!-- claim:LARCH1 --> LARCH1 | Lead/profiles/endpoint | unclaimed | — |
 | <!-- claim:LREUSE1 --> LREUSE1 | Incoming consumer | unclaimed | — |
@@ -45,6 +45,7 @@ not count as participants. LCR1's preparation work is linked below separately.
 
 | Agent | Role | Object/revision | Next discriminator | State | Needs/offers | Owned update |
 |---|---|---|---|---|---|---|
+| <!-- status:LWORD1 --> LWORD1 | Word algebra author | startup/interface intake r0 | Verify CC-R1–R2 and BF54.3, then implement the minimal shared word algebra | working | Needs LREUSE1 chronology review after first declaration revision; offers shared numerator/composition interface | [LWORD1/01](2026-10-10-lean01-LWORD1-01-work.md) |
 
 ## Preparation status
 
