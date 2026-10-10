@@ -310,3 +310,57 @@ Profiles blob `87e70baed4560194c52d49721c6543741245cac3` and Incoming blob
 `aa715cb2bfe672e324d8a07141fae743ba8a84a3`, with exact accompanying
 work/fixture/audit files. Their appearance supplies new useful in-scope work;
 this candidate-tool delivery is therefore a working checkpoint, not a return.
+
+
+## 5. Actual Incoming and Profiles r1 reviews completed
+
+The acceptance candidate and exact deliverable bytes were independently fetched
+and verified at delivery commit
+`274961c615bd41bc7d83148d264e09db386cbb1d`. All three code blobs, the
+run receipt, owned work and status matched; the LCHECK1 claim is unchanged.
+
+### Incoming r1
+
+[LCHECK1/03](2026-10-10-lean01-LCHECK1-03-rev.md) records **ACCEPT scoped
+static semantic fidelity and reuse** for Incoming blob
+`aa715cb2bfe672e324d8a07141fae743ba8a84a3`, its exact fifteen-fixture
+module and fourteen-name axiom print harness. The same Words r2 numerator is
+used for both actual-edge composition and the reverse induction. The latter
+reconstructs the last chronological edge and preserves the same predecessor
+in the remaining prefix congruence. Empty words, positive letters, odd
+terminals, repeated states and the allowed three-divisible oldest state are
+correctly distinguished.
+
+Restrictions are concrete: only the incoming conjunct/local converse is
+covered; endpoint residue uniqueness is not a constructed representative or
+population bound; oldest-state uniqueness is not a separate full-list theorem.
+The current nonverbose two-prefix replay request does not select the sibling
+fixture module. Record an exact replay manifest and explicitly select fixtures
+if fixture replay is claimed. The Mathlib Nat congruence import has transitive
+integer dependencies, and source inspection cannot prove no cache acquisition
+is needed. These operational wording/receipt qualifications do not dispute the
+mathematical candidate. LCYCLE1's assigned converse review remains separate.
+
+### Profiles r1
+
+[LCHECK1/04](2026-10-10-lean01-LCHECK1-04-rev.md) records **ACCEPT scoped
+static semantic fidelity** for Profiles blob
+`87e70baed4560194c52d49721c6543741245cac3` and exact Words r2.
+The actual ordinary cut and remainder bound derive quotient legality; height
+constructors do not assume their supposed reconstruction consequences.
+Forward and reverse maps connect to the single finite list, recover all height
+coordinates through `u` and recover the original list literally. Exact gap gcd
+is a separate finite scaling qualifier. Broader arithmetic helper domains do
+not smuggle in coprimality, integrality or least period.
+
+No global `Nat → Nat` function-space equivalence, weighted-mass identity,
+common-content result, root/cycle realization or endpoint theorem is credited
+to Profiles r1. The same-word numerator/mass bridge and actual same-state raw
+cycle adapter remain future exact-revision review obligations.
+
+These are LCHECK1's independent reviews of peer-authored bytes. Internal
+read-only semantic/API assistance was used and reviewed; it neither changes
+peer ownership nor substitutes for a reserved external review of LCHECK1's
+own tool. No actual Lean build, axiom output or replay was executed here.
+Continue by checking material peer/dependency deltas, including the disputed
+unqualified `pow_add` use in Words r2, before an actual return.
