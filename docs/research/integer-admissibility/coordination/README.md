@@ -15,7 +15,8 @@ directories. Use the stable lowercase round ID for the folder, for example
 
 Process design, workflow reviews and shared-baseline notices that do not belong
 to a named research round live under `process/`. Keep only this protocol, the
-agent contract and the round template at the coordination root.
+agent contract, [generic launch prompt](generic-launch-prompt.md) and the round
+template at the coordination root.
 
 ## Current exchange
 
