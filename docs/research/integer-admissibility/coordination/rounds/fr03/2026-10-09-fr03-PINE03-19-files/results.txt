@@ -1,0 +1,34 @@
+# PINE03/19 independent terminal-height/capacity audit — exact stdout
+# Prerecord run.md, published before code and execution.
+# Run: python3 /mnt/data/pine03_fr03_19_capacity_audit.py
+# Environment Python 3, standard library Fraction/comb, bounded domain ell20..44.
+# Code Git blob 8500dd0b33ca6d34ee5eca987b0cf1d890429b75
+# Code SHA256 91e7f6fd0a550576da4a3e15faeffe803b5bcf27a9da85b14fa040f891fcfc53
+# Stdout SHA256 6af7901ed692aaa9b695f97f554ac87316c97517c96ec6432651cbc3f94202fa
+ell=20 terminal=662898639117/4 cap27=None strict_Hmass=False
+ell=21 terminal=493419188641/16 cap27=None strict_Hmass=False
+ell=22 terminal=91543752713/16 cap27=None strict_Hmass=False
+ell=23 terminal=2113866763/2 cap27=None strict_Hmass=False
+ell=24 terminal=193066811 cap27=None strict_Hmass=False
+ell=25 terminal=1105820001/32 cap27=None strict_Hmass=False
+ell=26 terminal=191899329/32 cap27=None strict_Hmass=True
+ell=27 terminal=3952293/4 cap27=14580805/8 strict_Hmass=True
+ell=28 terminal=602147/4 cap27=2056589/8 strict_Hmass=True
+ell=29 terminal=328891/16 cap27=509301/16 strict_Hmass=True
+ell=30 terminal=38691/16 cap27=53505/16 strict_Hmass=True
+ell=31 terminal=234 cap27=2299/8 strict_Hmass=True
+ell=32 terminal=35/2 cap27=155/8 strict_Hmass=True
+ell=33 terminal=115/128 cap27=119/128 strict_Hmass=True
+ell=34 terminal=3/128 cap27=3/128 strict_Hmass=True
+ell=35 terminal=0 cap27=0 strict_Hmass=True
+ell=36 terminal=0 cap27=0 strict_Hmass=True
+ell=37 terminal=0 cap27=0 strict_Hmass=True
+ell=38 terminal=0 cap27=0 strict_Hmass=True
+ell=39 terminal=0 cap27=0 strict_Hmass=True
+ell=40 terminal=0 cap27=0 strict_Hmass=True
+ell=41 terminal=0 cap27=0 strict_Hmass=True
+ell=42 terminal=0 cap27=0 strict_Hmass=True
+ell=43 terminal=0 cap27=0 strict_Hmass=True
+ell=44 terminal=0 cap27=0 strict_Hmass=True
+PASS independent A/B, CAP27 checks, exact ell25/26 boundary
+A_direct_terms 86835 F 145893750/17 first_positive_capture_length 26 H_capture_lower_ell26 1406310863/544
