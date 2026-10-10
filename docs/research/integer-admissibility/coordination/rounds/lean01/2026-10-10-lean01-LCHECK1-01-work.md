@@ -50,3 +50,129 @@ No research-acceptance gate is reported passed by this startup record.
 Next discriminator: the smallest source/domain or trust-policy mismatch exposed
 by the authoritative statements and actual available package/peer interfaces.
 Return: not yet; continue useful in-scope work and publish material evidence.
+
+
+## 2. Verified claim, source fidelity and first exact-revision review
+
+Remote claim and first-contribution bytes were independently verified at
+`af060a1c917c93723d4aaa261d97c196d8e7a543`.
+The substantive source baseline is
+`02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf`.
+Exact source snapshots were byte-checked against the prior-map blobs: CC
+`eb79bac106bfe8941d964d0c83a40de95b1a5655`,
+IAQH `85598188154b393be9d1f909d176c4260e6ef9f8`,
+CR13 `b5e7c139679f19ae4ed018d53c47738965f58fe2`,
+WILLOW03/23 `38e51cf784a208096aace1ee52ae8f10bd1d439c`
+and MAPLE03/14 `78456df92ad6673e5c9019e508b852f8cdaef6ac`.
+No later IAQH families or FR population claims enter this review.
+
+At material checkpoint
+`13f5be6a6e7609bdcb621602e3c1462325ad54d0`,
+I read LARCH1/01 interface map r1, LWORD1/01 through r2 and return, LREUSE1/01,
+and the current board. **LARCH1's request for independent R1/R2 and same-root
+endpoint review is accepted.** The actual declaration/proof delta is still
+needed; the request is not a dispatch or an acceptance receipt.
+
+### Selected-source disposition
+
+No new false theorem conclusion was found in IAQH common context/R1/R2.2–R2.3,
+CC's selected affine/integrality statements or the generic incoming converse.
+The two previously identified CC proof-prose defects remain LCYCLE1-owned
+repair obligations. LCHECK1 will review the actual proposed text rather than
+silently replace the source.
+
+Keep these interfaces explicit:
+
+- R1 and R2.2–R2.3 concern legal profiles, without an integer-cycle or least-period
+  assumption. Neither a coprime-row hypothesis nor exact gap gcd belongs in
+  their general divisor-$a$ domain.
+- A raw positive nontrivial cycle must supply the strip and the same rotated
+  word/state through proved adapters. Rooting supplies its prefix inequality
+  without depending on Profiles for the legality Profiles derives.
+- The incoming history has positive exponents and positive odd terminal state;
+  its oldest predecessor may be divisible by three. Empty words are included.
+- Exact itinerary requires odd successors; an integral affine edge by itself
+  does not prove an exact power-of-two valuation.
+- General signed/trivial foundations remain available outside IAQH's strip.
+
+### LWORD1 r2 — independent static semantic review
+
+Actual candidate:
+`lean/CollatzCandidates/Words.lean`,
+commit `80216a2640d5183ed1136231342f23c7b6c42f6b`,
+blob `f2d07fd4baa8c4f7acb49f2dfde7f375f88ee478`.
+This reviewer did not author or edit the candidate. Internal read-only audit
+assistance is disclosed below; it is not a substitute for LCR1's local replay
+or LREUSE1's assigned chronology review.
+
+**Accept the scoped mathematical statements on static inspection:** the single
+head-recursive numerator has the chronological BF54.3 orientation, allows the
+empty word, and its append law is
+$\rho(a{+}{+}b)=3^{|b|}\rho(a)+2^{E(a)}\rho(b)$.
+The total/prefix bookkeeping and elementary identities agree with that carrier.
+The displayed proof terms have no source-level algebraic gap identified.
+Compilation, imported tactic availability and transitive axiom status are
+**not checked** in this environment.
+
+**Restrict coverage of two names/descriptions:**
+
+1. `numerator_eq_closed_sum` proves equality with the recursive
+   evaluator `prefixWeightedSum 0 w`. This is a faithful recursive
+   formulation of BF54.3, but it is not an explicit indexed-sum theorem using
+   `prefixExponent` or `Finset.sum`.
+   LARCH1 may induct on this evaluator or request a proved indexed-sum adapter
+   if the mass proof needs that form. Do not credit an adapter that is absent.
+2. `affineNumerator_append` quantifies its input over
+   `Nat` and proves a polynomial numerator identity. It does not
+   yet state signed/rational trajectory composition or derive a path from raw
+   edge equations. LCYCLE1/LREUSE1 must prove their path/cast bridge using this
+   numerator; no second numerator or needless binary carrier is requested.
+
+The review grants no CC-R2/CC-R5, incoming-converse, root-selection, positivity,
+least-period or endpoint-assembly coverage to Words r2.
+
+### Concrete validation targets
+
+These are hand-derived scope fixtures, not numerical searches or coverage
+certificates.
+
+| Fixture | Exact expected result | Incorrect strengthening exposed |
+|---|---|---|
+| $[1,2]$ versus $[2,1]$ | Numerators $5$ versus $7$ | Reversed chronological order |
+| Empty word | Numerator $0$, affine identity, incoming modulus $1$ | Applying positive-length fixed-point uniqueness |
+| $[1]$ at $-1$; $[2]$ at $1$ | Signed and trivial odd fixed points | Importing IAQH's strip into general cycles |
+| $[2,2]$ at $(1,1)$ | $D=\rho=7$, least odd period $1$ | Conflating represented and least period |
+| Incoming $[1]$, terminal $5$ | Oldest predecessor $3$ | Requiring every displayed predecessor prime to three |
+| $2^1\cdot2=3\cdot1+1$ | Successor is even; exponent $1$ is not exact | Deriving exact exponent from integrality alone |
+| $u=3,n=5,e=(1,1,3),a=1,k=2$ | $H=(0,0,1,0)$, gap gcd $2$, $\rho_0=23$, $S=4$, $\rho=19$, $D=5$ | Divisor equals exact gcd; legality gives integrality |
+| Same word with $a=2,k=1$ | $H=0$, ordinary height $r=(0,0,1,0)$, $\rho_0=19$, $S=0$ | Quotient-mechanical equals ordinary-mechanical |
+| $e=(2,1,2)$ rotated at cut $1$ | $e'=(1,2,2)$, $\rho'=23$, rotated root $23/5$; old root $29/5$ | Keeping an unrelated old root after rotation |
+
+A unit-modulus check belongs in the generic arithmetic/empty/trivial domain,
+or as a conditional IAQH branch. No actual C1 unit-modulus witness is claimed.
+
+### Acceptance-tool design discriminator
+
+The scaffold explicitly supplies metadata checks only. The candidate validator
+will generate a plain (non-`module`) Lean probe importing only
+`Lean` and the accepted `Collatz` root. It will verify
+actual declaration existence and declaring module before collecting axioms,
+inspect the imported closure for candidate dependencies, and check every adopted
+crosswalk entry. This order is essential: the pinned
+`Lean.collectAxioms` implementation can return an empty array for a
+missing name.
+
+The candidate will also audit all constants originating in accepted project
+modules. Rejecting an unused private axiom/proof hole is an explicitly proposed
+package-hygiene extension of exported-declaration checking; it does not reject
+parameters of conditional theorems or erase application premises.
+Replay must include every project module observed in the accepted closure;
+a root-only success marker is insufficient evidence of module coverage.
+Source/pin hashes, actual execution evidence, independent semantic review,
+adoption and freshness remain separate.
+
+Internal assistance: source-fidelity, word/cycle and trust-design read-only
+subtasks supplied challenges and API inspection within this LCHECK1 lineage.
+They did not claim peer identities or publish/edit peer work. All such input is
+reviewed by LCHECK1; future acceptance-tool code still needs the board's
+independent LWORD1 review and LCR1 reproduction.

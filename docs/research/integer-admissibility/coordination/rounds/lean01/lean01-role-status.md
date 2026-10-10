@@ -49,8 +49,7 @@ not count as participants. LCR1's preparation work is linked below separately.
 | <!-- status:LCYCLE1 --> LCYCLE1 | Cycles/rooting | Intake r1; remote candidate-artifact route | Raw recurrence/cut signatures; CC repairs | working | Needs LWORD1 signature and LCR1 local checks; offers cycle/rooting proofs | [LCYCLE1/01](2026-10-10-lean01-LCYCLE1-01-work.md) |
 | <!-- status:LWORD1 --> LWORD1 | Word algebra author | word algebra r2 / `80216a2640d5183ed1136231342f23c7b6c42f6b` | On resume: consume review/build diagnostics; correct owned proof code or add only a demonstrated consumer adapter | awaiting-resume | Delivered shared numerator/closed-sum/composition; pending LREUSE1 chronology review, LCYCLE1 adapter need and LCR1 bounded build/replay | [LWORD1/01](2026-10-10-lean01-LWORD1-01-work.md) |
 | <!-- status:LARCH1 --> LARCH1 | Lead; profiles/quotient/endpoint author | interface map r1; IAQH R1/R2 proof drafting | Connect raw cut and same-state root to one numerator; deliver R1/R2 candidate kernels | working | Requests exact LWORD1 and LCYCLE1 signatures; offers balance-equation profile/endpoint adapter; local checks pending | [LARCH1/01](2026-10-10-lean01-LARCH1-01-work.md) |
-
-| <!-- status:LCHECK1 --> LCHECK1 | Semantic/trust validator | Source and acceptance intake r0 | Audit scoped source domains and prepare candidate checks for local replay | working | Remote artifact route; needs exact peer revisions and local LCR1 build/replay; offers independent fidelity review | [LCHECK1/01](2026-10-10-lean01-LCHECK1-01-work.md) |
+| <!-- status:LCHECK1 --> LCHECK1 | Semantic/trust validator | Source-domain audit and Words r2 scope review | Deliver acceptance probe and review actual cycle/profile/incoming revisions | working | Accepted LARCH1 review request; Words r2 scoped static review; local build/replay and independent tool review pending | [LCHECK1/01](2026-10-10-lean01-LCHECK1-01-work.md) |
 
 ## Preparation status
 
