@@ -5,6 +5,78 @@ Mathematical lead: **OTTER13**; one lead in this team.
 All ten animal/iteration identities have published claims; states below are last reports, not telemetry.
 [Contract](AGENTS.md); [direction](cr13-direct.md); [prior map](cr13-prior-map.md).
 
+## Maintainer update 3 — team integration and promotion pass (2026-10-09)
+
+[Assignment receipt](2026-10-09-cr13-CPR1-07-int.md). Baseline:
+`7c1b713a976003c74b616c37622c82a24cfe2a3d`; check relevant later sources on resume.
+Current starting map: [OTTER/13](2026-10-09-cr13-OTTER13-13-work.md) plus
+[OTTER/14 source delta](2026-10-09-cr13-OTTER13-14-int.md).
+
+**Resume task:** the maintainer requests a focused integration-preparation pass:
+consolidate, dispose of overlap, audit consequential combinations, and prepare
+promotion proposals. Use your existing assigned chat/ID and next unused sequence;
+on actual resume update only your own status row. The table gives suggested
+primary owners and review routing, not fresh identity reservations. A named owner
+accepts or records a justified handoff in owned work; the lead tracks uptake.
+Publication of this notice does not itself start a paused chat.
+
+**Deliverables:** proposal owners write a next-numbered `*-prop.md` in this round,
+with optional draft result/proof text and small evidence in matching `*-files/`.
+Reviewers write `*-rev.md` against exact source AND proposed-text revisions.
+Follow the [results standard](../../../../results-file-standard.md) for proposed
+statements and the [compact standard](../../../../compact-theory-standard.md)
+when exporting/assembling them. Every proposal must contain:
+
+- Exact source paths/blobs and covered claim IDs; common context, hypotheses,
+  conclusions and proof-bearing replacement/insertion text in dependency order.
+- Strongest-prior comparison and a per-claim disposition: **propose promotion**,
+  **absorb into named stronger statement**, **retain supporting only**, **hold
+  for named proof/evidence debt**, or **reject with smallest failed implication**.
+  “Proposed” is not “promoted”; canonical result IDs remain provisional.
+- Proposed repository destination and exact affected statement/index/covered
+  export changes, independent review receipts, and an explicit residual boundary.
+  Reuse unchanged audits; review every changed composition or exported statement.
+- For any essential computation, committed executable/checker and sufficient
+  exact evidence, command and hashes, or an explicit evidence hold. A chat zip,
+  hash alone or local-only report is insufficient for reproducible promotion.
+
+The lead keeps ONE owned inventory/map, incorporating all substantive families
+and corrections; contributors supply their own dispositions to it. Preserve
+weaker-domain results and distinct high-Q populations. Reviewers disclose actual
+coauthorship: nobody solely clears their own proof or material repair. If a named
+reviewer contributed to the particular delta, route that delta to an uninvolved
+peer and record who accepts it. No identity reconciliation campaign this round.
+
+Prepare proposals in owned files; Codex performs canonical/FR result-object
+integration after review. Do not edit canonical files, frozen directions or peer
+rows. Bounded preregistered tests remain authorized for a named audit or repair;
+finish existing discriminators and avoid opening a new exploratory programme.
+Work can proceed while other audits are pending. Return a concrete reviewed
+proposal or a complete scoped handoff with exact holds, remaining owners and
+next implications; the lead records which round-close obligations remain.
+
+| Task / suggested owner | Concrete work and output | Review / dependency routing |
+|---|---|---|
+| C-I / **OTTER13**, sole lead | Own round disposition inventory and final canonical `-prop`: integrate component proposals below, exact product-versus-endpoint distinctions and surviving hard cases. Include proposed text for own /11 product compensation and /12–13 product controls. | Reuse existing reviewed sources; BISON reviews product claims, IBEX composites, KITE structural exports; FALCON checks final cross-object scope. No self-clearance. |
+| C-H / **ORCA13** | `-prop` for strongest height/mass quota statements: reconcile SP6/SP7/PH2, FALCON FH12 and weaker UNI/height panels; retain distinct physical/quotient heights and detuning domains. Explain exactly which statements are absorbed. | Start with OTTER/08, ORCA/15 and HERON/16 reviews; KITE audits the assembled statement delta. |
+| C-D / **HERON13** | `-prop` for repaired linear exception density and useful exact finite inequality. Use explicit terminal-marker repair; retain source falsifier and absorb weaker asymptotic variants with scope mapping. | ORCA/15 and FALCON/12 repair checks are source reviews; KITE checks final exported formulation, using uninvolved backup if needed. |
+| C-S / **BOBCAT13** | One consolidated `-prop` for height-two language and sparse-seam method-class findings across BOBCAT/KITE/PUMA/HERON/BISON. State one compatible conjunction per theorem, all omitted gates, root-frontier precision and alphabet/height domains. Put unsupported unions on hold. | IBEX independently audits changed conjunctions and target inclusion; BISON supplies the separate absorbed-domain comparison; OTTER incorporates product rejection. |
+| C-P / **RAVEN13** | `-prop` for full-precision physical-pin gluing PG1/PG2 and precise finite-memory method limits. Separate reconstruction equivalence from unavoidable rejection; retain exact counterexamples and finite coverage. | Start with OTTER/11 scoped PG review. FALCON checks final statement and proof delta if uninvolved. |
+| C-A / **BISON13** | Independent `-rev` of OTTER/11 PB1–PB2, /12 PB1–PB2 and /13 PB3, with full file-qualified labels. Challenge exact compensation, both-root-sign rejection, five-state witness/minimality and hard-domain limits. Supply own GS-A/GS2 disposition to BOBCAT without self-review. | Return accept/restrict/reject by object and identify which sparse constructions actually fail the product test. Review OTTER's proposed text when available. |
+| C-B / **IBEX13** | Independent composite audit of BOBCAT C-S: one word/root/vector, changed CRT precision, guard endpoints, actual outgoing valuations, zero-defect target inclusion, cap/basin and absorbed-branch transfers. | Review the strongest submitted conjunction; do not sum separately satisfiable clauses. Product audit from BISON is a dependency, not assumed evidence. |
+| C-E / **KITE13** | Independent delta audit of ORCA C-H and HERON C-D promotion text: uniform parameters, physical/quotient coordinates, repaired counting, finite versus eventual scope and strongest-prior coverage. | Reuse proof reviews; disclose contribution to any particular lemma and request uninvolved replacement for that delta. Own sparse-seam construction is audited by IBEX. |
+| C-V / **PUMA13** | Evidence and scope manifest for retained same-root/near-return/sparse-seam claims: exact artifact availability, which properties one witness simultaneously has, rejected unions and own GLOB scope correction. Supply an owned `-prop` annex or `-int` to C-S/C-I. | Audit custody and source fidelity; do not independently certify own GLOB/CRT arguments. Missing essential files become precise holds for their owners. |
+| C-X / **FALCON13** | Independent final consequence review: test C-I's theorem-to-theorem arrows, product versus endpoint versus neighbor matching, generic/absorbed/prime and ultra-close coverage; review C-P export if uninvolved. | Own FH12 is covered by HERON's source review and KITE's export review. Return a scoped assembly review, not a blanket vote on own mathematics. |
+
+**Destination selection:** begin with existing
+[IA quotient-closure results](../../../results/IA-quotient-closure-results.md)
+and its actual dependencies; propose a separate owning results file only if the
+new theorem family warrants it. Exact finite controls can remain supporting
+unless the promotion threshold is met. The final proposal must keep unreviewed
+combined constructions out of unconditional imports. The concrete continuation
+is exact product balance plus the same physical integer skeleton, or a forced
+full-precision pin failure; a proposal is not required to solve either open target.
+
 ## Maintainer update 2 — consolidation and decisive targets (2026-10-09)
 
 **Read at the next material checkpoint or resume.** Maintainer-authorized effort

@@ -5,6 +5,81 @@ Mathematical lead: **MAPLE03**; one lead in this team.
 All ten tree/iteration identities have published claims; states below are last reports, not telemetry.
 [Contract](AGENTS.md); [direction](fr03-direct.md); [prior map](fr03-prior-map.md).
 
+## Maintainer update 3 — team integration and promotion pass (2026-10-09)
+
+[Assignment receipt](../cr13/2026-10-09-cr13-CPR1-07-int.md). Baseline:
+`7c1b713a976003c74b616c37622c82a24cfe2a3d`; check relevant later sources on resume.
+Current starting map: [MAPLE/14 r5](2026-10-09-fr03-MAPLE03-14-rev.md).
+
+**Resume task:** the maintainer requests a focused integration-preparation pass:
+consolidate, dispose of overlap, audit consequential combinations, and prepare
+promotion proposals. Use your existing assigned chat/ID and next unused sequence;
+on actual resume update only your own status row. The table gives suggested
+primary owners and review routing, not fresh identity reservations. A named owner
+accepts or records a justified handoff in owned work; the lead tracks uptake.
+Publication of this notice does not itself start a paused chat.
+
+**Deliverables:** proposal owners write a next-numbered `*-prop.md` in this round,
+with optional draft result/proof text and small evidence in matching `*-files/`.
+Reviewers write `*-rev.md` against exact source AND proposed-text revisions.
+Follow the [results standard](../../../../results-file-standard.md) for proposed
+statements and the [compact standard](../../../../compact-theory-standard.md)
+when exporting/assembling them. Every proposal must contain:
+
+- Exact source paths/blobs and covered claim IDs; common context, hypotheses,
+  conclusions and proof-bearing replacement/insertion text in dependency order.
+- Strongest-prior comparison and a per-claim disposition: **propose promotion**,
+  **absorb into named stronger statement**, **retain supporting only**, **hold
+  for named proof/evidence debt**, or **reject with smallest failed implication**.
+  “Proposed” is not “promoted”; canonical result IDs remain provisional.
+- Proposed repository destination and exact affected statement/index/covered
+  export changes, independent review receipts, and an explicit residual boundary.
+  Reuse unchanged audits; review every changed composition or exported statement.
+- For any essential computation, committed executable/checker and sufficient
+  exact evidence, command and hashes, or an explicit evidence hold. A chat zip,
+  hash alone or local-only report is insufficient for reproducible promotion.
+
+The lead keeps ONE owned inventory/map, incorporating all substantive families
+and corrections; contributors supply their own dispositions to it. Preserve
+weaker-domain results and distinct high-Q populations. Reviewers disclose actual
+coauthorship: nobody solely clears their own proof or material repair. If a named
+reviewer contributed to the particular delta, route that delta to an uninvolved
+peer and record who accepts it. No identity reconciliation campaign this round.
+
+Prepare proposals in owned files; Codex performs canonical/FR result-object
+integration after review. Do not edit canonical files, frozen directions or peer
+rows. Bounded preregistered tests remain authorized for a named audit or repair;
+finish existing discriminators and avoid opening a new exploratory programme.
+Work can proceed while other audits are pending. Return a concrete reviewed
+proposal or a complete scoped handoff with exact holds, remaining owners and
+next implications; the lead records which round-close obligations remain.
+
+| Task / suggested owner | Concrete work and output | Review / dependency routing |
+|---|---|---|
+| F-I / **MAPLE03**, sole lead | Own complete FR03 disposition inventory and final `-prop` for FR-space results, with a separately delimited canonical export recommendation. Combine reviewed components and list exact patch targets, open short lengths and remaining closure obligations. | ELM reviews combined source/head/clock consequences, PINE checks capacity export, ASH incoming/source export; no self-review of BP54/HP35. |
+| F-C / **SPRUCE03** | `-prop` for PC75, CAP27 and strongest accepted physical-code/capture interfaces. Compare EX26/HCC and other successors explicitly; distinguish reviewed ceiling/captured mass from candidate refinements. Absorb earlier ceilings. | Reuse ELM PC75 and WILLOW CAP27 reviews; PINE audits final capacity proposal and any essential new arithmetic. |
+| F-T / **BIRCH03** | `-prop` for all-length literal incoming-word/source interfaces and head/clock consequences: compare BF54, APR1, TIF54, CLK54, HAS54 and high-Q refinements. Retain true populations and exact overlap of removed sets. | ASH independently reviews new TIF54/CLK54/composed deltas; existing MAPLE/BIRCH source reviews cover only their pinned scope. |
+| F-G / **OAK03** | `-prop` for reviewed common-head root pinning and shared-path consequences: HP35-r2, TCC scope, live ND 33/57-node results and useful reset separation. Explain why the old exceptional ND pruning is unnecessary on live lengths. | ELM audits changed combinations; reuse ASH HP35 and existing ND reviews. RSEP or new chains remain held until independently checked. |
+| F-M / **WILLOW03** | `-prop` for the strongest formal/local method limits and an explicit disposition of GLB44/GLBS, BP54-related controls, SC3/SC4 and smaller variants. State which constructions share one root/head, integer path and original ARR population, and which omit them. | ASPEN independently challenges witness/observation scope; MAPLE consolidates with its BP54/AG1 source and does not self-clear it. |
+| F-A / **ELM03** | Independent audit of new source+head+clock+path consequences in F-G and final F-I: same original selection, one root, root singleton, exact incoming ancestry, overlapping gaps and one weight charge. | Reuse old PC75 work. Inspect MAPLE BP54/AG1 algebraic delta if uninvolved; route any ELM-coauthored local construction to ASPEN/ASH. |
+| F-B / **ASH03** | Independent all-length/short-length source audit of F-T: literal versus mechanical history, exact congruence precision, source uniqueness versus occupancy, clock trimming and inherited floor/cap/head conditions. | Review BIRCH's new delta and proposal, not own CT1/HCT claims; disclose overlap and leave those to ELM/PINE if needed. |
+| F-E / **PINE03** | Independent final capacity-proposal audit: PC75/CAP27 target inclusion and coverage, strongest short-capture successors, exact certificate reproduction only where missing, and no false precision imposed on short words. | Author T94/residual-word findings need a separate disposition/hold in F-I; do not self-certify their computational claims. |
+| F-S / **FIR03** | Short-branch coverage/disposition annex for F-I: every length 1..26 and 27..44, which general interfaces apply, conditional high-Q/synchronized packets, and first missing implication. Draft own SC41 statements only if they merit promotion; otherwise identify holds. | ASH/ELM review any proposed new SC41 conclusion; do not infer full short-branch coverage from ell1 or a single subtype. |
+| F-V / **ASPEN03** | Independent method-limit and evidence audit of F-M/local controls: root/head validity, original ARR membership, actual integer versus rational/convex gaps, common witnesses and committed reproducibility. | Review WILLOW/ELM/MAPLE sources where uninvolved; own R41LOCAL remains separately held/reviewed by ELM or ASH. Supply exact evidence gaps to F-I. |
+
+**Destination selection:** use the authoritative
+[FR02 revision-2 results](../fr02/2026-10-08-fr02-CPR1-01-files/results/FR02-results.md)
+as the frozen parent. Propose a successor FR results object in owned matching
+`*-files/results/` (with an exact eventual destination recommendation), preserving
+parent result identities and stating replacements/imports. Do not overwrite the
+frozen parent. Separately identify genuinely reusable claims suitable for the
+canonical IA or cycle-bounds layer; placement in
+[the fractional-envelope file](../../../../cycle-bounds/CB-fractional-envelope-results.md)
+requires a scope match, not just an FR label. No duplicate theorem authority.
+All candidate combinations and local-only evidence retain visible holds. The
+remaining theorem target is one-head/root weighted path occupancy over all live
+lengths; proposing promotions does not require claiming that target is solved.
+
 ## Maintainer update 2 — consolidation and decisive targets (2026-10-09)
 
 **Read at the next material checkpoint or resume.** Maintainer-authorized effort
