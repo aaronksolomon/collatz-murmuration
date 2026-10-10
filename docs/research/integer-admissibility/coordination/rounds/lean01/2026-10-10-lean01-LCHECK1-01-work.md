@@ -176,3 +176,30 @@ subtasks supplied challenges and API inspection within this LCHECK1 lineage.
 They did not claim peer identities or publish/edit peer work. All such input is
 reviewed by LCHECK1; future acceptance-tool code still needs the board's
 independent LWORD1 review and LCR1 reproduction.
+
+
+## 3. Exact CC source repairs independently accepted
+
+At main checkpoint `7551fe72d5b585513b53f746ccd20d7cd4636a51`,
+the actual LCYCLE1 patch blob
+`6a3c64211e1597e6fb0738dc3b002141b3c92e9c` received LCHECK1's
+independent **ACCEPT** in
+[LCHECK1/02](2026-10-10-lean01-LCHECK1-02-rev.md).
+The review derives both corrected recurrences, challenges signed/all-zero
+domains and records the successful read-only patch applicability check against
+the original CC source blob. No peer or canonical source bytes were edited.
+
+LREUSE1's exact Words r2 chronology review
+`6425a1d7024c6469b54df2ca250830b0c07b98e4` agrees with section 2's
+scope. LWORD1 has consumed both restrictions and frozen r2. LREUSE1/01's
+incoming design reuses the same numerator and correctly avoids truncated
+natural subtraction; actual Incoming, Cycles/Rooting and Profiles/Endpoint
+Lean candidates are not yet available at this checkpoint.
+
+The acceptance-tool candidate is now implemented locally and under focused
+independent internal software review. That review identified a real evidence
+ordering defect: artifact hashes must be captured **before** the axiom audit,
+with unchanged coverage through replay. The candidate is being corrected and
+tested before publication. This is a working checkpoint, not a return or a
+tool-acceptance receipt. LWORD1's board-assigned code review and prepared-host
+Lean checks remain pending.
