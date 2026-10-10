@@ -7,7 +7,7 @@ import Lean.Elab.Tactic.Omega
 /-!
 # IAQH-R1 profiles and the shared chronological word
 
-LARCH1 candidate r1, 2026-10-10. STATUS: UNCOMPILED.
+LARCH1 candidate r2, 2026-10-10. STATUS: UNCOMPILED.
 No Lean build, kernel replay, axiom audit or independent semantic acceptance
 has been performed on these bytes. Internal author-side source/API review is
 not independent acceptance. LCR1 owns integration and promotion.
@@ -31,6 +31,12 @@ Neither domain assumes integer-cycle realization, exact gap gcd or least
 period. The gcd-one qualifier is a separate theorem about the actual finite
 coefficient list. General lemmas deliberately need less than the full positive
 IAQH strip; the Boolean-increment result carries the extra slope assumption.
+
+The r2 appendix computes the exact gap gcd and quotient count from the actual
+word, derives their positivity and weight, and packages the supplied cut as
+DivisorWordLegal. The r1 declaration bodies are unchanged. Their independent
+semantic receipt is recorded separately; this added parameter delta needs its
+own review. Raw-cycle positivity, strip and cut existence remain external.
 -/
 
 namespace CollatzCandidates.ProfileKernel
@@ -814,5 +820,235 @@ theorem wordHeight_exactGapGcd_iff {u a k : Nat} {w : Words.ExponentWord}
   have h := wordFromHeight_exactGapGcd_iff u a k (wordHeight u a k w) ha
   rw [wordFromHeight_wordHeight hu ha hw] at h
   exact h
+
+/-- The finite gcd divides every member of the actual finite list. -/
+theorem coefficientGcd_dvd_mem (bs : List Nat) :
+    ∀ b, b ∈ bs → coefficientGcd bs ∣ b := by
+  induction bs with
+  | nil =>
+      intro b hb
+      cases hb
+  | cons x xs ih =>
+      intro b hb
+      rcases List.mem_cons.mp hb with hhead | htail
+      · subst b
+        exact Nat.gcd_dvd_left x (coefficientGcd xs)
+      · exact Nat.dvd_trans (Nat.gcd_dvd_right x (coefficientGcd xs))
+          (ih b htail)
+
+/-- The finite gcd divides the shared total of the same list. -/
+theorem coefficientGcd_dvd_total (bs : List Nat) :
+    coefficientGcd bs ∣ Words.totalExponent bs := by
+  induction bs with
+  | nil =>
+      exact Nat.dvd_zero 0
+  | cons x xs ih =>
+      exact Nat.dvd_add (Nat.gcd_dvd_left x (coefficientGcd xs))
+        (Nat.dvd_trans (Nat.gcd_dvd_right x (coefficientGcd xs)) ih)
+
+/-- The source divisor is exactly the gcd of this word's actual finite gaps. -/
+def wordGapGcd (w : Words.ExponentWord) : Nat :=
+  coefficientGcd (w.map (fun e => e - 1))
+
+/-- The source quotient count is the actual excess divided by its gap gcd. -/
+def wordQuotientCount (w : Words.ExponentWord) : Nat :=
+  (Words.totalExponent w - w.length) / wordGapGcd w
+
+/-- The derived divisor divides every gap at a valid chronological position. -/
+theorem wordGapGcd_dvd_gap (w : Words.ExponentWord) (i : Nat)
+    (hi : i < w.length) : wordGapGcd w ∣ w.getD i 0 - 1 := by
+  have hmem : w.getD i 0 ∈ w :=
+    List.mem_iff_getElem.mpr ⟨i, hi, List.getElem_eq_getD 0⟩
+  unfold wordGapGcd
+  exact coefficientGcd_dvd_mem (w.map (fun e => e - 1)) (w.getD i 0 - 1)
+    (List.mem_map_of_mem (f := fun e : Nat => e - 1) hmem)
+
+/-- Positive exponents split into one per letter plus their actual gaps. -/
+theorem positive_word_total_eq_length_add_gaps (w : Words.ExponentWord)
+    (hpos : ∀ i, i < w.length → 1 ≤ w.getD i 0) :
+    Words.totalExponent w =
+      w.length + Words.totalExponent (w.map (fun e => e - 1)) := by
+  revert hpos
+  induction w with
+  | nil =>
+      intro hpos
+      rfl
+  | cons e es ih =>
+      intro hpos
+      have he : 1 ≤ e := by
+        simpa only [List.getD_cons_zero] using hpos 0 (by simp)
+      have htail : ∀ i, i < es.length → 1 ≤ es.getD i 0 := by
+        intro i hi
+        have hi' : i + 1 < (e :: es).length := by
+          simp only [List.length_cons]
+          omega
+        simpa only [List.getD_cons_succ] using hpos (i + 1) hi'
+      have hsum := ih htail
+      simp only [Words.totalExponent_cons, List.length_cons, List.map_cons]
+      omega
+
+/-- The actual finite gap total equals `n - u`, with subtraction justified. -/
+theorem positive_word_gap_total (w : Words.ExponentWord)
+    (hpos : ∀ i, i < w.length → 1 ≤ w.getD i 0) :
+    Words.totalExponent (w.map (fun e => e - 1)) =
+      Words.totalExponent w - w.length := by
+  have hsum := positive_word_total_eq_length_add_gaps w hpos
+  omega
+
+/-- The exact derived gcd divides the actual excess exponent count. -/
+theorem wordGapGcd_dvd_excess (w : Words.ExponentWord)
+    (hpos : ∀ i, i < w.length → 1 ≤ w.getD i 0) :
+    wordGapGcd w ∣ Words.totalExponent w - w.length := by
+  unfold wordGapGcd
+  rw [← positive_word_gap_total w hpos]
+  exact coefficientGcd_dvd_total (w.map (fun e => e - 1))
+
+/-- A strictly positive gap total forces its finite gcd to be positive. -/
+theorem wordGapGcd_pos (w : Words.ExponentWord)
+    (hpos : ∀ i, i < w.length → 1 ≤ w.getD i 0)
+    (hlo : w.length < Words.totalExponent w) : 0 < wordGapGcd w := by
+  exact Nat.pos_of_dvd_of_pos (wordGapGcd_dvd_excess w hpos) (by omega)
+
+/-- Divisibility makes the division in the derived quotient count exact. -/
+theorem wordGapGcd_mul_quotientCount (w : Words.ExponentWord)
+    (hpos : ∀ i, i < w.length → 1 ≤ w.getD i 0) :
+    wordGapGcd w * wordQuotientCount w =
+      Words.totalExponent w - w.length := by
+  unfold wordQuotientCount
+  exact Nat.mul_div_cancel' (wordGapGcd_dvd_excess w hpos)
+
+/-- The source weight identity with both parameters computed from the word. -/
+theorem word_parameter_total (w : Words.ExponentWord)
+    (hpos : ∀ i, i < w.length → 1 ≤ w.getD i 0) :
+    Words.totalExponent w = w.length + wordGapGcd w * wordQuotientCount w := by
+  have hsum := positive_word_total_eq_length_add_gaps w hpos
+  have hfactor := wordGapGcd_mul_quotientCount w hpos
+  omega
+
+/-- The strict lower strip bound gives a positive derived quotient count. -/
+theorem wordQuotientCount_pos (w : Words.ExponentWord)
+    (hpos : ∀ i, i < w.length → 1 ≤ w.getD i 0)
+    (hlo : w.length < Words.totalExponent w) : 0 < wordQuotientCount w := by
+  have htotal := word_parameter_total w hpos
+  by_contra hnot
+  have hz : wordQuotientCount w = 0 := by omega
+  rw [hz, Nat.mul_zero, Nat.add_zero] at htotal
+  omega
+
+/-- The strict upper strip bound gives the source inequality `a*k < u`. -/
+theorem word_parameter_gap_lt_length (w : Words.ExponentWord)
+    (hpos : ∀ i, i < w.length → 1 ≤ w.getD i 0)
+    (hhi : Words.totalExponent w < 2 * w.length) :
+    wordGapGcd w * wordQuotientCount w < w.length := by
+  have htotal := word_parameter_total w hpos
+  omega
+
+/--
+Noncircular prefix scaling: only positive letters and their gap divisibility
+are assumed. Neither a cut, a prescribed total, nor `DivisorWordLegal` is used.
+-/
+theorem word_prefix_scaled_of_divisible_gaps (a : Nat) (w : Words.ExponentWord)
+    (ha : 0 < a)
+    (hpos : ∀ i, i < w.length → 1 ≤ w.getD i 0)
+    (hdiv : ∀ i, i < w.length → a ∣ w.getD i 0 - 1)
+    (t : Nat) (ht : t ≤ w.length) :
+    Words.prefixExponent w t = t + a * coefficientPrefix (coefficientAt a w) t := by
+  rw [← coefficientPrefix_list w t]
+  calc
+    coefficientPrefix (fun i => w.getD i 0) t =
+        coefficientPrefix (fun i => 1 + a * coefficientAt a w i) t := by
+      apply coefficientPrefix_congr
+      intro i hi
+      have hiw : i < w.length := by omega
+      exact (exponent_of_divisible_gap a (w.getD i 0) ha
+        (hpos i hiw) (hdiv i hiw)).symm
+    _ = t + a * coefficientPrefix (coefficientAt a w) t :=
+      scaled_prefix a (coefficientAt a w) t
+
+/-- Full-length version of the noncircular positive-gap prefix identity. -/
+theorem word_total_scaled_of_divisible_gaps (a : Nat) (w : Words.ExponentWord)
+    (ha : 0 < a)
+    (hpos : ∀ i, i < w.length → 1 ≤ w.getD i 0)
+    (hdiv : ∀ i, i < w.length → a ∣ w.getD i 0 - 1) :
+    Words.totalExponent w =
+      w.length + a * coefficientPrefix (coefficientAt a w) w.length := by
+  have h := word_prefix_scaled_of_divisible_gaps a w ha hpos hdiv
+    w.length (Nat.le_refl w.length)
+  rw [Words.prefixExponent_length] at h
+  exact h
+
+/-- The decoded coefficient sum is the quotient count computed from `n-u`. -/
+theorem word_coefficient_total_eq_quotientCount (w : Words.ExponentWord)
+    (hpos : ∀ i, i < w.length → 1 ≤ w.getD i 0)
+    (hlo : w.length < Words.totalExponent w) :
+    coefficientPrefix (coefficientAt (wordGapGcd w) w) w.length =
+      wordQuotientCount w := by
+  have ha := wordGapGcd_pos w hpos hlo
+  have hscaled := word_total_scaled_of_divisible_gaps (wordGapGcd w) w ha hpos
+    (fun i hi => wordGapGcd_dvd_gap w i hi)
+  have htotal := word_parameter_total w hpos
+  apply Nat.mul_left_cancel ha
+  omega
+
+/--
+The supplied actual word cut gives the existing R1 legal-word predicate with
+both parameters now derived from this word. No cycle interpretation is used.
+-/
+theorem divisorWordLegal_of_word_parameters (w : Words.ExponentWord)
+    (hpos : ∀ i, i < w.length → 1 ≤ w.getD i 0)
+    (hcut : ∀ t, t ≤ w.length →
+      Words.prefixExponent w t ≤ t * Words.totalExponent w / w.length) :
+    DivisorWordLegal w.length (wordGapGcd w) (wordQuotientCount w) w := by
+  refine ⟨rfl, word_parameter_total w hpos, ?_, ?_⟩
+  · intro i hi
+    exact ⟨hpos i hi, wordGapGcd_dvd_gap w i hi⟩
+  · intro t ht
+    change Words.prefixExponent w t ≤
+      t * (w.length + wordGapGcd w * wordQuotientCount w) / w.length
+    rw [← word_parameter_total w hpos]
+    exact hcut t ht
+
+/--
+The exact-gcd qualifier is now proved for the decoded coefficient word,
+because the chosen scale is the original word's actual gap gcd.
+-/
+theorem word_parameter_coefficientGcd_one (w : Words.ExponentWord)
+    (hu : 0 < w.length)
+    (hpos : ∀ i, i < w.length → 1 ≤ w.getD i 0)
+    (hlo : w.length < Words.totalExponent w)
+    (hcut : ∀ t, t ≤ w.length →
+      Words.prefixExponent w t ≤ t * Words.totalExponent w / w.length) :
+    coefficientGcd
+      (coefficientWord w.length (wordQuotientCount w)
+        (wordHeight w.length (wordGapGcd w) (wordQuotientCount w) w)) = 1 := by
+  have ha := wordGapGcd_pos w hpos hlo
+  have hw := divisorWordLegal_of_word_parameters w hpos hcut
+  exact (wordHeight_exactGapGcd_iff hu ha hw).mp rfl
+
+/--
+R1 parameter package for an actual finite shared word with the supplied source
+strip and cut. All displayed parameters and coefficient data come from `w`.
+-/
+theorem word_source_parameters (w : Words.ExponentWord)
+    (hu : 0 < w.length)
+    (hpos : ∀ i, i < w.length → 1 ≤ w.getD i 0)
+    (hlo : w.length < Words.totalExponent w)
+    (hhi : Words.totalExponent w < 2 * w.length)
+    (hcut : ∀ t, t ≤ w.length →
+      Words.prefixExponent w t ≤ t * Words.totalExponent w / w.length) :
+    0 < wordGapGcd w ∧
+      0 < wordQuotientCount w ∧
+      Words.totalExponent w = w.length + wordGapGcd w * wordQuotientCount w ∧
+      wordGapGcd w * wordQuotientCount w < w.length ∧
+      DivisorWordLegal w.length (wordGapGcd w) (wordQuotientCount w) w ∧
+      coefficientGcd
+        (coefficientWord w.length (wordQuotientCount w)
+          (wordHeight w.length (wordGapGcd w) (wordQuotientCount w) w)) = 1 := by
+  exact ⟨wordGapGcd_pos w hpos hlo,
+    wordQuotientCount_pos w hpos hlo,
+    word_parameter_total w hpos,
+    word_parameter_gap_lt_length w hpos hhi,
+    divisorWordLegal_of_word_parameters w hpos hcut,
+    word_parameter_coefficientGcd_one w hu hpos hlo hcut⟩
 
 end CollatzCandidates.ProfileKernel

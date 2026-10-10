@@ -3,7 +3,7 @@ import CollatzCandidates.Quotient
 /-!
 # IAQH endpoint equivalence and the same-root consumer
 
-LARCH1 candidate r1, 2026-10-10. STATUS: UNCOMPILED.
+LARCH1 candidate r2, 2026-10-10. STATUS: UNCOMPILED.
 No Lean build, replay, axiom audit, independent acceptance or adoption is
 claimed. This imports the exact Profiles/Quotient modules delivered with it and
 their LWORD1 r2 Words dependency; all source and artifact pins are in the owned
@@ -27,6 +27,11 @@ chosen cut. Raw recurrence-to-root, existence of that cut, integer strip and
 full cyclic realization remain peer dependencies; they are not constructor
 fields or conclusions of this file. Least period is separate. Zero mass and
 reduced modulus one are included by the same additive arithmetic.
+
+The r2 wordDerivedEndpointOfComposition appendix computes the source a, k, H
+and D from the same word, and derives positivity of its supplied X. It adds no
+new realization premise or peer import. Existing r1 declaration bodies remain
+unchanged; all added declarations require exact-revision semantic review.
 -/
 
 namespace CollatzCandidates.EndpointArithmetic
@@ -220,5 +225,50 @@ theorem reducedEndpoint_sourceSubtraction {u a k D X : Nat} {H : Nat → Nat}
       (D / Nat.gcd D (2 ^ a - 1)) * X := by
   unfold reducedEndpoint at h
   omega
+
+/-- Conditional CR13 input adapter with a, k, H and D computed from this same
+word. Positivity/strip/cut/composition are still actual-word input facts whose
+origin in LCYCLE1's raw cycle must be proved separately. The supplied X is
+retained, and its positivity is derived instead of introducing another root. -/
+theorem wordDerivedEndpointOfComposition (w : Words.ExponentWord) (X : Nat)
+    (hu : 0 < w.length)
+    (hpos : ∀ i, i < w.length → 1 ≤ w.getD i 0)
+    (hlo : w.length < Words.totalExponent w)
+    (hhi : Words.totalExponent w < 2 * w.length)
+    (hcut : ∀ t, t ≤ w.length →
+      Words.prefixExponent w t ≤ t * Words.totalExponent w / w.length)
+    (hpow : 3 ^ w.length < (2 : Nat) ^ Words.totalExponent w)
+    (hcycle : 2 ^ Words.totalExponent w * X =
+      3 ^ w.length * X + Words.numerator w) :
+    let u := w.length
+    let a := wordGapGcd w
+    let k := wordQuotientCount w
+    let H := wordHeight u a k w
+    let D := 2 ^ Words.totalExponent w - 3 ^ u
+    0 < a ∧ 0 < k ∧ a * k < u ∧
+      HeightLegal u (floorC u k) H ∧
+      coefficientGcd (coefficientWord u k H) = 1 ∧
+      Nat.Coprime ((2 ^ a - 1) / Nat.gcd D (2 ^ a - 1))
+        (D / Nat.gcd D (2 ^ a - 1)) ∧
+      0 < X ∧ reducedEndpoint u a k D H X := by
+  have hp := word_source_parameters w hu hpos hlo hhi hcut
+  have hw := hp.2.2.2.2.1
+  have hD : 0 < (2 : Nat) ^ Words.totalExponent w - 3 ^ w.length := by
+    omega
+  have hdet : ((2 : Nat) ^ Words.totalExponent w - 3 ^ w.length) +
+      3 ^ w.length = 2 ^ (w.length + wordGapGcd w * wordQuotientCount w) := by
+    calc
+      _ = 2 ^ Words.totalExponent w := Nat.sub_add_cancel (Nat.le_of_lt hpow)
+      _ = _ := by rw [hp.2.2.1]
+  have hend := wordEndpointOfCyclicComposition hu hp.1 hw hD hdet hcycle
+  have hroot := (wordEndpointIff hu hp.1 hw hD hdet X).mpr hend
+  have hrho := legalWordNumeratorPositive hu hw
+  have hX : 0 < X := by
+    by_contra hn
+    have hz : X = 0 := by omega
+    rw [hz, Nat.mul_zero] at hroot
+    omega
+  exact ⟨hp.1, hp.2.1, hp.2.2.2.1, wordHeight_legal hu hp.1 hw,
+    hp.2.2.2.2.2, reducedFactorsCoprime _ _ hD, hX, hend⟩
 
 end CollatzCandidates.EndpointArithmetic

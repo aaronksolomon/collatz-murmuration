@@ -43,3 +43,6 @@ that any axiom check has run or passed.
 #print axioms CollatzCandidates.EndpointArithmetic.wordEndpointOfCyclicComposition
 #print axioms CollatzCandidates.EndpointArithmetic.reducedEndpoint_strictMassBound
 #print axioms CollatzCandidates.EndpointArithmetic.reducedEndpoint_sourceSubtraction
+#print axioms CollatzCandidates.ProfileKernel.word_coefficient_total_eq_quotientCount
+#print axioms CollatzCandidates.ProfileKernel.word_source_parameters
+#print axioms CollatzCandidates.EndpointArithmetic.wordDerivedEndpointOfComposition
