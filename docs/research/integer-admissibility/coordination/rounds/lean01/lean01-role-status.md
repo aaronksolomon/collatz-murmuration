@@ -1,0 +1,52 @@
+# LEAN01 roles and status
+
+Preparation r1, 2026-10-09. Five reserved researchers; none invoked or claimed.
+Integrator/preparer: **LCR1**, outside the five-agent team. Mathematical lead:
+**LARCH1** when assigned and invoked. Status rows are last reports, not telemetry.
+[Contract](AGENTS.md); [direction](lean01-direct.md); [prior map](lean01-prior-map.md).
+
+## Assigned roles and review routing
+
+| Reserved ID | Primary responsibility | First useful work | Independent review route |
+|---|---|---|---|
+| LWORD1 | Word algebra author | Propose minimal chronological-word/numerator signatures and prove composition | LREUSE1 reviews source/chronology; LCHECK1 audits accepted declaration scope |
+| LCYCLE1 | Cycles and rooting author | Scope raw recurrence, one-root integrality and cut existence; propose CC proof-text repairs | LCHECK1 primary; LREUSE1 alternate for uninvolved cycle deltas |
+| LARCH1 | Mathematical lead; profiles/quotient/endpoint author | Own compact interface/dependency map; prove IAQH reconstruction and endpoint chain | LCHECK1 reviews endpoint assembly; LCYCLE1 may review profile deltas only where not a material coauthor |
+| LREUSE1 | Incoming-path consumer author | Derive generic BF54 incoming congruence/converse and test core signatures | LCYCLE1 reviews local recurrence/converse; LCHECK1 verifies reuse and scope |
+| LCHECK1 | Semantic/trust validator; acceptance-tool candidate author | Challenge source/domain fidelity, design build-closure/axiom/replay checks and small fixtures | LWORD1 reviews tool code; LCR1 reproduces acceptance; LCHECK1 cannot solely clear own fixtures or material proof repairs |
+
+Review routes identify intended responsibility, not proof acceptance or worker
+invocation. Disclose material coauthorship per delta and reroute when necessary.
+LCR1 resolves review-capacity gaps without allowing self-approval. Agents may
+help outside their primary role by request; code ownership changes require an
+explicit recorded handoff before edits. Broader proposals go to LCR1.
+
+## Claim registry
+
+IDs were searched in repository documentation before reservation. Only the
+invoked assigned fresh lineage fills its own token/first-contribution cells,
+atomically with its first work and status row under the shared protocol.
+
+| Reserved ID | Initial role | Claim token | First contribution |
+|---|---|---|---|
+| <!-- claim:LWORD1 --> LWORD1 | Word algebra | unclaimed | — |
+| <!-- claim:LCYCLE1 --> LCYCLE1 | Cycles/rooting | unclaimed | — |
+| <!-- claim:LARCH1 --> LARCH1 | Lead/profiles/endpoint | unclaimed | — |
+| <!-- claim:LREUSE1 --> LREUSE1 | Incoming consumer | unclaimed | — |
+| <!-- claim:LCHECK1 --> LCHECK1 | Semantic/trust validation | unclaimed | — |
+
+## Actual participants
+
+Only actual invoked/claimed researchers add their own row with exact
+`status:ID` marker. New rows carry the columns below. Unclaimed reservations do
+not count as participants. LCR1's preparation work is linked below separately.
+
+| Agent | Role | Object/revision | Next discriminator | State | Needs/offers | Owned update |
+|---|---|---|---|---|---|---|
+
+## Preparation status
+
+[LCR1/01](2026-10-09-lean01-LCR1-01-work.md) records setup, review gates and
+the draft post-launch invocation text. No package/toolchain is installed by
+this setup. Independent operational and selected-target reviews remain pending;
+the existing GLR1 strategy review is prior evidence, not a review of these files.

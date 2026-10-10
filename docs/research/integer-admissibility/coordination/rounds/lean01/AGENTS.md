@@ -1,0 +1,97 @@
+# LEAN01 operating contract
+
+Preparation r1, 2026-10-09. Owner/integrator: **LCR1**.
+The maintainer approved initial setup and the integration strategy. This round
+is a draft awaiting launch review; reservations do not invoke agents.
+
+Read the [shared contract](../../AGENTS.md) once, then this contract,
+[direction](lean01-direct.md), [prior map](lean01-prior-map.md) and
+[board](lean01-role-status.md). These four local files are the runtime entry;
+source statements are read by assigned dependency. The strategy and preparation
+receipts are provenance, not extra mandatory startup documents.
+
+## Specific roles and authority
+
+**Local exception:** the maintainer requested specific Lean implementation roles.
+Agents inspect the common interfaces, then begin their assigned component;
+they do not all independently attempt the whole pilot. The board assigns five
+roles and a review route. Methods within a component remain open. The lead can
+propose reassignment; Codex records accepted ownership changes before overlapping
+edits. No all-agent barrier or recurring coordinator approval is required for
+work already within an assignment.
+
+LARCH1 is the proposed mathematical team lead and a proof author. LCR1 is the
+continuing Codex integrator, outside the five-agent team. Codex owns accepted
+code, package/CI configuration, canonical source repairs and final adoption.
+Agents may propose broader workflow or repository changes in owned `-prop`
+records. Direct repository changes require a scoped delegation naming paths,
+base, checks and publication authority; no such delegation is granted here.
+
+## Identity and publication
+
+Fresh chats claim only their assigned reservation using the shared atomic
+claim/token protocol. A continuing known lineage retains its identity; Codex
+reconciles a reservation before invocation rather than renaming a continuing
+agent. First contributions use `2026-10-09-lean01-ID-01-work.md` only if created
+on that date; otherwise use the actual America/Los_Angeles date. Sequence numbers
+continue within `(lean01, ID)` across all document types and dates.
+
+Publish owned contribution and own claim/status cells atomically; verify the
+remote token before research. Later edits target exact `status:ID` markers.
+Reservations are not participant rows. LCR1's existing lineage is recorded in
+the preparation receipt and does not need a fresh researcher claim.
+
+## Code ownership and independent review
+
+Each component has one writer. Deliver candidate code in an assigned isolated
+branch/worktree, or the author's matching `*-files/` directory with intended
+package-relative paths. Do not create per-agent foundational libraries. Agents
+may locally compose exact peer revisions to test interfaces, retaining their
+candidate status and attributing every dependency. No agent edits a peer's
+published artifacts or another component without an explicit ownership change.
+
+The lead's owned map links to source pins, interface revisions and the eventual
+single package crosswalk. A changed shared definition requires an impact proposal
+to Codex and affected owners; continue independent work on unaffected modules.
+Keep one candidate numerator/word interface rather than five competing defaults.
+
+Review the actual source and Lean statement/proof revision, including definitions,
+quantifiers and imports. A material coauthor cannot independently clear that
+delta. LCHECK1 has primary semantic-review responsibility but is not the sole
+gate for everything: use the board's alternate reviewers or request an uninvolved
+reviewer through Codex. Review proposals do not dispatch inactive agents.
+
+Delivery includes explicit paths and base/patch commits, declaration/source
+crosswalk delta, exact dependency revisions, commands and build/replay/axiom
+outcomes, scope review and unresolved premises. Codex reproduces checks on the
+integrated revision and reconciles remote advances before acceptance/publication.
+
+## Resources and startup gates
+
+Preparation permits document/source inspection, drafting and document checks.
+Lean installation, dependency acquisition, package implementation and worker
+execution are not launched by publishing this setup. Before invocation, Codex
+records the selected Lean/Mathlib pins, validated commands, execution environment
+and approved build allowance in the existing preparation receipt.
+
+After launch, the recorded allowance covers repeated assigned Lean proof
+iteration without per-command permission. Probes, paid models, external jobs,
+dependency upgrades and broader searches remain outside that allowance unless
+explicitly included. Routine build evidence belongs in owned work with logs in
+ignored storage; bounded mathematical experiments use the shared `run.md`
+contract. Long jobs follow the computation contract's preservation rules.
+
+Before launch, require independent actual-file operations review, semantic review
+of the selected targets/role interfaces, and a recorded readiness disposition.
+Freeze the adopted direction blob on launch; a changed mission uses a successor.
+Keep these receipts in owned work, not a fifth mandatory runtime document.
+
+## Working and returning
+
+Inspect relevant board/source deltas at material milestones. Publish useful
+partial proofs and precise dependency failures while continuing independent
+in-scope work. A first lemma, completed subtask or pending review is not itself
+a return gate. On actual return record `awaiting-resume`, the real stopping
+reason, exact next obligation, current revisions and outstanding peer requests.
+Do not imply background activity. Explicit resume continues the same identity
+and authorized scope under the shared rules.

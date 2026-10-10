@@ -1,6 +1,6 @@
 # Repository Lean Integration Strategy Proposal
 
-Date: 2026-10-09. Status: revised draft for maintainer final review.
+Date: 2026-10-09. Status: maintainer-approved strategy; initial round in preparation.
 Codex owner: **LCR1**, this continuing Lean integration conversation.
 Revision disposition: [LCR1/01](2026-10-09-lean-LCR1-01-int.md), responding to
 [GLR1/01](2026-10-09-lean-GLR1-01-rev.md).
@@ -15,8 +15,10 @@ checked mathematical backbone used by continuing research.
 The maintainer has directed that this integration supersede the manuscript-focused
 Lean plan. The manuscript inventory and publication value no longer determine
 the target list or schedule, and manuscript release is no longer a prerequisite
-for integration planning. The detailed architecture and wave gates below remain
-proposals; this document does not launch implementation or research rounds.
+for integration planning. The maintainer approved this strategy and initial
+[LEAN01 setup](../integer-admissibility/coordination/rounds/lean01/lean01-direct.md).
+The round contract resolves implementation details and launch gates; strategy
+approval and preparation do not invoke researchers.
 
 ## Lean as the shared mathematical language
 
