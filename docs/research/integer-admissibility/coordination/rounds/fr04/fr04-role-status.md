@@ -2,7 +2,7 @@
 
 Mathematical lead reservation: **MAPLE04**. No identities claimed or agents invoked.
 [Contract](AGENTS.md); [direction](fr04-direct.md);
-[proposal](../cr14/2026-10-09-cr14-CPR1-01-prop.md). Prior intake is deferred until integration finishes.
+[proposal](../cr14/2026-10-09-cr14-CPR1-01-prop.md). [Adopted prior intake](fr04-prior-map.md); final adoption/launch pending.
 
 ## Current focus
 
@@ -10,7 +10,8 @@ Mathematical lead reservation: **MAPLE04**. No identities claimed or agents invo
 One lead attempts mathematics and keeps one owned strongest-prior/dependency map.
 Preserve an orthogonal route through first serious challenge. No permanent lanes.
 
-Require a nonautomatic same-witness connection with an implication to full scoped
+Focus on the hardest resisting joint configurations and strongest excluding or
+faithfully escaping counterfamilies. Require a nonautomatic same-witness connection with an implication to full scoped
 exclusion, or a constructive nonempty method-class escape with exact realized
 and omitted gates, hard-domain coverage and a useful broader successor. Additional
 restrictions, approximate closure or separate feasible witnesses alone do not
@@ -21,8 +22,7 @@ invocation under the local/shared resource rules.
 
 ## Before launch
 
-Finish predecessor integration; prepare and independently review final prior
-intake and target dependencies; resolve substantive draft-review issues; record
+Verify reviewed adopted prior intake and target dependencies; resolve substantive draft-review issues; record
 adoption/frozen direction and operational readiness. Preparation invokes nobody.
 Fresh chats use reserved names below; continuing predecessor chats retain their
 actual IDs and require explicit maintainer assignment, never inherited tokens.

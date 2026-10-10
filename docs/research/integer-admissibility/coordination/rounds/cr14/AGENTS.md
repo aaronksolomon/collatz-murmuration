@@ -10,10 +10,9 @@ Preparation draft copied from CR13; adoption and launch are pending.
 [Preparation proposal](../cr14/2026-10-09-cr14-CPR1-01-prop.md). Read the
 [shared operating contract](../../AGENTS.md) once at initial invocation, then the
 [direction](cr14-direct.md) and [board](cr14-role-status.md).
-**Draft intake exception:** prior-map preparation is explicitly deferred by the
-maintainer until predecessor integration finishes. No prior map is supplied or
-required for preparation; final reviewed prior intake must be installed before
-launch. On resume read relevant changes; do not repeat unchanged intake.
+Read the [prior map](cr14-prior-map.md) for adopted source selection.
+On resume read relevant changes; do not repeat unchanged intake. Final direction
+adoption and launch remain pending; installed priors do not invoke workers.
 
 ## Local identity, lead and scope
 

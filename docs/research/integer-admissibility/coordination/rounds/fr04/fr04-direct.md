@@ -3,8 +3,17 @@
 Draft direction r1, 2026-10-09, America/Los_Angeles; copied from FR03 r3.
 Preparation baseline: `6fe998b985d0121798f8b7e0c1e5ae6abd3e6d8d`. [Proposal](../cr14/2026-10-09-cr14-CPR1-01-prop.md).
 Local intake: [contract](AGENTS.md), this direction and [board](fr04-role-status.md).
-Prior map deferred until integration completes; launch is not yet authorized.
-Reviewed predecessor proposals are not automatically adopted result objects.
+Adopted inputs and exact scopes: [prior map](fr04-prior-map.md).
+Final direction adoption and launch remain pending.
+
+## Effort selection
+
+Focus precisely on the hardest resisting joint configurations, strongest
+exclusion/pinning conditions and faithful limiting/escaping counterfamilies.
+A new step must decide an incompatibility or enlarge a rigorous same-witness
+escape class, with its first missing genuine gate explicit. Methods stay broad;
+a promising representation is not a permanent lane. Additional restrictions or
+weaker examples need a named consequence for that decision.
 
 ## One focused question
 
@@ -73,8 +82,8 @@ with its own common context and reviewed source guards:
   It is not compulsory ARR data.
 
 For the primary ARR selection, retain its actual canonical weights and cone.
-The 44 ceiling in FR04-T3 additionally assumes the forthcoming integrated and
-independently reviewed FR03 successor; it is not an FR02-R6 conclusion:
+The 44 ceiling in FR04-T3 uses adopted FR03-R2, selected in the prior map;
+it is not an FR02-R6 conclusion:
 
 ~~~math
 w_t=2^{-L_t-q_t/u}\Lambda^{t/u-1},\quad q_t=[tz]_u,\quad
@@ -97,11 +106,10 @@ proved inclusion connects them to this selection.
 
 ## Precision target for the successor
 
-**Integration dependency:** the proposed predecessor successor retains the
-original ARR selection and selected length $1\le\ell_*\le44$. This draft uses
-that reviewed scope conditionally; the adopted result/review baseline and prior
-map will be supplied after FR03 integration finishes. Parent FR02 alone gives
-63, not 44. No draft statement overrides that parent without the new premise.
+**Adopted successor:** FR03 R1–R9 preserves the original ARR selection with
+$1\le\ell_*\le44$; its exact authority/reviews are linked in the prior map.
+FR02 alone supplies63. Captured coverage on26..44 and all-length ancestry retain
+their stated premises; the short uncaptured branch is not discarded.
 
 The central missing theorem is a sound upper on one head/root's **jointly
 occupied** source/phase/literal incoming54/complete outgoing word/actual reset
@@ -153,8 +161,8 @@ relaxation. Its assigned fine phases, full word/excess, legal head, shared path
 and cyclic closure are not certified. Its low scalar reference is not an
 asserted licensed canonical root. A new control must state its own exact
 retained and omitted predicates and compare against this preserved stopped-prefix
-control. Final intake after integration will identify the strongest predecessor
-comparison; it is not selected in this preparation draft.
+control. The prior map identifies stronger adopted interfaces and the exact remaining
+deficits; this old control is supporting comparison only.
 
 ## Outcome tree and next mathematical action
 
@@ -235,7 +243,7 @@ and [scale discipline](../../../directions/ia-directions-17.md#5-scale-handoff-a
 provide selected scientific references, not a fifth startup document or a
 change to the entire IA strategy.
 
-Predecessor integration and the final prior map are deferred preparation gates.
+Adopted predecessor sources and held families are separated in the prior map.
 Do not silently promote held FR03 claims or close earlier rounds. Essential
 source dependencies must carry their own exact review and adoption status.
 

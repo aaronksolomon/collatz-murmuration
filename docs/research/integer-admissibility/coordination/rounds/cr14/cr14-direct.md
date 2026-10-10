@@ -3,8 +3,17 @@
 Draft direction r1, 2026-10-09, America/Los_Angeles; copied from CR13 r3.
 Preparation baseline: `6fe998b985d0121798f8b7e0c1e5ae6abd3e6d8d`. [Proposal](../cr14/2026-10-09-cr14-CPR1-01-prop.md).
 Local intake: [contract](AGENTS.md), this direction and [board](cr14-role-status.md).
-Prior map deferred until integration completes; launch is not yet authorized.
-Reviewed predecessor proposals are not automatically adopted result objects.
+Adopted inputs and exact scopes: [prior map](cr14-prior-map.md).
+Final direction adoption and launch remain pending.
+
+## Effort selection
+
+Focus precisely on the hardest resisting joint configurations, strongest
+exclusion/pinning conditions and faithful limiting/escaping counterfamilies.
+A new step must decide an incompatibility or enlarge a rigorous same-witness
+escape class, with its first missing genuine gate explicit. Methods stay broad;
+a promising representation is not a permanent lane. Additional restrictions or
+weaker examples need a named consequence for that decision.
 
 ## One focused question
 
@@ -228,7 +237,7 @@ under its [scale/transfer discipline](../../../directions/ia-directions-17.md#5-
 These are selected scientific references, not extra mandatory startup documents
 or an amendment of the full IA portfolio.
 
-Predecessor integration and the final prior map are deferred preparation gates.
+Adopted predecessor sources and held families are separated in the prior map.
 Do not silently promote held CR13 claims or close earlier rounds. Essential
 source dependencies must carry their own exact review and adoption status.
 
