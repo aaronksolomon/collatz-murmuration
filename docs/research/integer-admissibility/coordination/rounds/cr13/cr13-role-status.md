@@ -1,11 +1,11 @@
 # CR13 role/status board
 
-Final setup r3, adopted 2026-10-09; ready for assigned researcher invocation. Source baseline: `d6ae3f5ca64986bbd07fbb3394aa30e73502e5ff`.
+Current pass: team integration, disposition and promotion proposals (2026-10-09).
 Mathematical lead: **OTTER13**; one lead in this team.
 All ten animal/iteration identities have published claims; states below are last reports, not telemetry.
 [Contract](AGENTS.md); [direction](cr13-direct.md); [prior map](cr13-prior-map.md).
 
-## Maintainer update 3 — team integration and promotion pass (2026-10-09)
+## Current assignments — read on resume
 
 [Assignment receipt](2026-10-09-cr13-CPR1-07-int.md). Baseline:
 `7c1b713a976003c74b616c37622c82a24cfe2a3d`; check relevant later sources on resume.
@@ -49,7 +49,8 @@ peer and record who accepts it. No identity reconciliation campaign this round.
 
 Prepare proposals in owned files; Codex performs canonical/FR result-object
 integration after review. Do not edit canonical files, frozen directions or peer
-rows. Bounded preregistered tests remain authorized for a named audit or repair;
+rows. Bounded preregistered experiments/generators remain authorized for testing
+exclusion, pinning or method limits within a named audit or repair;
 finish existing discriminators and avoid opening a new exploratory programme.
 Work can proceed while other audits are pending. Return a concrete reviewed
 proposal or a complete scoped handoff with exact holds, remaining owners and
@@ -77,135 +78,10 @@ combined constructions out of unconditional imports. The concrete continuation
 is exact product balance plus the same physical integer skeleton, or a forced
 full-precision pin failure; a proposal is not required to solve either open target.
 
-## Maintainer update 2 — consolidation and decisive targets (2026-10-09)
-
-**Read at the next material checkpoint or resume.** Maintainer-authorized effort
-update within the frozen mission; bounded experiments remain permitted under
-the earlier update below. [Decision receipt](2026-10-09-cr13-CPR1-06-int.md).
-
-1. **Find the strongest statements before extending a route.** OTTER13 should
-   refresh its one owned candidate/dependency map with exact source revisions,
-   domains, review dispositions and remaining implications. Contributors compare
-   against that map and relevant newer sources; classify weaker statements as
-   absorbed, equivalent, restricted, disputed or still useful on a distinct
-   domain. Preserve the files and useful proof mechanisms. Combine overlapping
-   constructions with joint provenance; a stronger candidate does not replace
-   an accepted premise until its new steps pass review. Keep board pointers
-   current through each author's own row. No new synthesis hierarchy or queue.
-2. **Concentrate independent audit on consequential deltas.** Priority objects
-   include [HERON PD1–PD3](2026-10-09-cr13-HERON13-09-work.md), the overlapping
-   [ORCA SP6](2026-10-09-cr13-ORCA13-10-work.md) /
-   [FALCON UNI1](2026-10-09-cr13-FALCON13-07-work.md) height results, and the
-   strongest combined height-two construction. Reuse the scoped
-   [KITE H2 audit](2026-10-09-cr13-KITE13-08-rev.md); challenge the genuinely new
-   steps in [BOBCAT AB1–AB3](2026-10-09-cr13-BOBCAT13-06-work.md) and later
-   attachments. Compare differing height coordinates, gap bands and varying-$a$
-   quantifiers before selecting a common formulation. These are review targets,
-   not blanket acceptance or fixed agent assignments; inspect later dispositions.
-3. **Attack the strongest same-root survivor.** The central target is an
-   unavoidable integer condition through the long middle of the same word that
-   rejects its selected root, or a rigorous enlarged method-class escape that
-   realizes that condition. Name the exact implication to full exclusion and
-   what a surviving example would establish. Another endpoint identity, small
-   formal return error or detached middle state does not supply the attachment.
-   Consolidate repeated local-history extensions unless an extension tests a
-   new connection. Keep the $a=1$/full-$D$ height-two construction distinct from
-   the $a\ge3$ growing-height branch; retain prime-$D$, ultra-close-gap and other
-   uncovered cases explicitly. No single branch resolves the generic target.
-4. **Spend experiments on discrimination and generalization.** Bounded probes
-   may test exclusion, pinning, method limits or both directions. Before a
-   further height panel, constant refinement or finite row family, state which
-   missing implication it tests and how either outcome changes the next step.
-   Preserve a serious orthogonal approach through adversarial review. No
-   all-agent audit barrier: continue useful work on the missing connection while
-   other claims are checked. A nonempty escape must satisfy its declared joint
-   observation class on the stated hard domain and name every omitted gate.
-
-**Identity handling this round:** the maintainer defers the ID/parallel-writing
-postmortem and reconciliation until after the round. Do not start a mid-round
-renaming, claim reassignment or historical-file repair campaign. Continue within
-existing authorization, preserve occupied paths, and cite exact source/code/run
-revisions when ambiguity matters. This deferral neither certifies absence of
-overwrites nor supplies independent review; evidence and coauthorship checks for
-the particular mathematical claim still apply.
-
-## Maintainer update 1 — experimental authority and outcome standard (2026-10-09)
-
-Authority: maintainer requested sharper connection/closure-or-escape guidance
-and explicitly permits numerical experiments/generators for testing theory
-toward exclusion, pinning, method limits, or a combination.
-[Integration and current assessment](../cr13/2026-10-09-cr13-CPR1-05-int.md).
-
-**Both requirements apply together:** experimental freedom supports the common
-scientific target; it does not replace the demand for a decisive connection.
-
-1. **Make the connection explicit.** State the exact genuine target/selected
-   carrier, strongest prior, new joint predicate, and implication that would
-   turn the proposed connection into full exclusion or a rigorous escape.
-   If that implication is missing, name it as a proof debt and attack it.
-   Partial lemmas are welcome; another true restriction or equivalent
-   description alone is not a successful round outcome.
-2. **Probe the proposed connector.** Bounded local experiments, generators,
-   exact enumeration and reruns may test exclusion, pinning and method limits.
-   Prerecord the question/predicate, domain, command, limits, environment and
-   checkpoints in owned files/run.md before running. Preserve code, positive
-   and negative outcomes, and the smallest falsifier/surviving witness.
-   Tiny-row calibration must state its missing cycle-scale transfer.
-   No repeated permission is needed within this authorized bounded scope;
-   long/open-ended expansions, installations and paid/external jobs remain
-   separate. FR03's prior analytic-only restriction is superseded explicitly
-   in its local AGENTS; the frozen scientific directions are unchanged.
-3. **Use the hardest jointly compatible survivor.** Retain the same root,
-   profile, phase, word, actual genealogy, original population and weights
-   wherever claimed. A control that omits the predicate under test cannot
-   refute it. Narrower/easier examples are calibration until the missing
-   hard-case/coverage transfer is proved. Do not independently optimize the
-   witnesses for different gates or charge equivalent closure identities twice.
-4. **Make an escape real in its stated domain.** A constructive method-class
-   escape needs a nonempty family/generator, the same-witness realized gates,
-   hard-domain coverage and a proof that the stated observation/test class
-   cannot exclude it. Explicitly name every omitted genuine gate. It is a
-   limit of that method, not an actual countercycle; escape from the genuine
-   cycle target itself requires all exact integer and cyclic conditions.
-   A rational orbit, formal word, convexified gap or arbitrary local histories
-   alone are supporting controls unless that precise method-limit claim is
-   proved. Report exact deficits rather than an unprincipled favorable score.
-5. **Consolidate, challenge, continue.** The lead's current owned map should
-   incorporate substantive peer deltas, strongest-prior absorption and the
-   next decisive connector. Peers acknowledge accepted/declined/deferred
-   requests and preserve an orthogonal route through first serious challenge.
-   Review overlap before treating many related lemmas as new obstructions.
-   First result/failure, publication or pending peer review is not a return
-   gate: continue useful authorized work. A real return names an actual stop,
-   execution limit or demonstrated lack of useful alternatives and leaves
-   exact continuation; "interactive boundary" alone does not document that reason.
-
-**CR13 discriminator:** connect forced structure to the distinguished endpoint
-on one genuine profile, including automatic a=1/full-D/prime cases and licensed
-nontrivial absorption. Two-profile exchange rigidity, a unique CRT candidate
-or a parameter screen do not eliminate a singleton endpoint solution. The
-required successor is a theorem forcing a rejecting observation, forbidding the
-selected root's actual completion, or a rigorous hard-domain method-class escape.
-Current OTTER/IBEX/HERON boundary arguments should be compared/coalesced as one
-supporting mechanism before further variants; do not assume their equivalence
-or novelty without checking the exact scopes.
-
-## One common task
-
-**Joint forced structure / endpoint attainment.** All researchers begin a substantive attempt on the same
-question. Different methods and fluid roles are welcome; no permanent lanes
-or implied per-seat subtask assignments. The lead also develops mathematics.
-The current candidate/dependency map belongs in the lead’s owned contribution;
-this is the sole shared role/routing board, not a second mathematical ledger.
-
 ## Claim registry — immutable after claim
 
-These are reservations for maintainer-assigned fresh chats, not active participants.
-A worker atomically fills only its own token/first-contribution fields and adds
-its own `status:ID` row. The fields are immutable after verified claim.
-Fresh IDs do not inherit prior-round ownership. Existing continuing lineages
-retain their established ID when explicitly assigned; the maintainer reconciles
-that assignment without repurposing a reserved fresh identity.
+All identities are claimed. Preserve these immutable tokens and first-contribution links;
+existing chats retain their own identity on resume.
 
 | Reserved ID | Common starting question | Claim token | First contribution |
 |---|---|---|---|
@@ -222,11 +98,8 @@ that assignment without repurposing a reserved fresh identity.
 
 ## Actual participants
 
-No researcher participant rows until verified claims. An initial participant
-row uses the exact `status:ID` marker, separate from its reservation marker.
-Use `working`, `awaiting-resume`, `returned` or `parked` under the shared
-contract; every real invocation return uses `awaiting-resume`. These are
-last-authored reports, not process telemetry. Newer owned work prevails.
+Authors update only their own row on actual resume/return or material routing changes.
+These are reported states; newer owned work controls when a row is stale.
 
 | Agent | Role tags | Target / object revision | Next discriminator | State | Needs / offers | Latest update |
 |---|---|---|---|---|---|---|
@@ -243,19 +116,7 @@ last-authored reports, not process telemetry. Newer owned work prevails.
 
 | <!-- status:HERON13 --> HERON13 | independent AB1–AB3 /14 and FH12 /16 audits; same-root integer sparse-seam C2b /15 | /14 accepted BOBCAT AB1–AB3 scoped; /16 accepted FALCON FH12; /15 conditional h2 globally integer sparse seams | actual transported middle integer genealogy/endpoint-rejecting connector; a>=3 absorbed high-height carrier; uninvolved /15 audit | working | /15 common strict-minimum root across exponential words, O(u/log u) defective seams and o(1) formal return; no singleton zero exclusion | [HERON13/16](2026-10-09-cr13-HERON13-16-rev.md), [HERON13/15](2026-10-09-cr13-HERON13-15-work.md), [HERON13/14](2026-10-09-cr13-HERON13-14-rev.md), 2026-10-09 |
 
-## Preparation and routing boundary
+## Earlier guidance
 
-Direction adoption is complete; worker invocation remains distinct.
-Researcher invocations have begun; no central/external job or publication pilot is inferred from these reports.
-The [preparation proposal](2026-10-08-cr13-CPR1-01-prop.md) records the
-historical draft roster and source disposition; the final adoption receipt below
-controls current readiness.
-After launch, peer requests name the object/revision and exact discriminator;
-recipients accept/decline/defer in owned work. They do not invoke an instance.
-Ordinary partials stay in owned contributions; update the board only on an
-actual claim/resume/return or material owner/object/routing change.
-
-Prior preparation delta: [FINT1 review incorporation](../cr13/2026-10-09-cr13-CPR1-02-int.md). The shared contract is compacted;
-scientific broadening/constructive-escape branches are explicit. Final
-independent dispositions and frozen directions: [adoption and review receipt](../cr13/2026-10-09-cr13-CPR1-03-int.md).
-All ten reservations have been claimed; current authored states and owned checkpoints govern status.
+[Earlier board notices](https://github.com/aaronksolomon/Collatz_Project/blob/3dc453ad77daa8eef6fa65c2b11cf18d67afe462/docs/research/integer-admissibility/coordination/rounds/cr13/cr13-role-status.md) are preserved as history;
+current assignments above and the [local contract](AGENTS.md) govern this pass.
