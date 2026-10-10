@@ -34,19 +34,27 @@ jobs:
     timeout-minutes: 30
     env:
       LEAN_NUM_THREADS: '2'
+      MATHLIB_NO_CACHE_ON_UPDATE: '1'
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - uses: leanprover/lean-action@f061402b660e0c34644504b324e830f2991d4865 # v1
         with:
           lake-package-directory: lean
           auto-config: 'false'
-          build: 'true'
-          build-args: 'Collatz CollatzCandidates CollatzSetup'
+          build: 'false'
           test: 'false'
           lint: 'false'
-          use-mathlib-cache: 'true'
-          leanchecker: 'true'
-          leanchecker-args: 'Collatz CollatzCandidates CollatzSetup'
+          use-mathlib-cache: 'false'
+          use-github-cache: 'false'
+      - name: Fetch cache for current imports
+        working-directory: lean
+        run: lake exe cache get Mathlib.Data.Nat.Basic
+      - name: Build explicit package targets
+        working-directory: lean
+        run: lake build Collatz CollatzCandidates CollatzSetup
+      - name: Replay project modules
+        working-directory: lean
+        run: lake env leanchecker Collatz CollatzCandidates CollatzSetup
       - name: Check dependency pins stayed unchanged
         run: |
           git ls-files --error-unmatch lean/lean-toolchain lean/lake-manifest.json
