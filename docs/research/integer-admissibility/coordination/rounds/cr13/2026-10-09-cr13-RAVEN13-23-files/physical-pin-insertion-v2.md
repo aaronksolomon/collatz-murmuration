@@ -62,7 +62,7 @@ When **every** minimal depth \(s_t^{\min}=\min\{s\ge1:3^s\ge U_t\}\) obeys \(s_t
 
 **Local gluing conclusion.** At any original indexed edge \(t\to t+1\), suppose its two PIN representatives are positive **odd** integers within their **respective physical** caps, and the PIN at the outgoing phase has the prescribed actual \(2\)-adic valuation:
 \[
- \pi_t,\pi_{t+1}\in2\mathbb Z_{>0}+1,\qquad
+ \pi_t,\pi_{t+1}\in2\mathbb Z_{\ge0}+1,\qquad
  \pi_t<U_t,\quad \pi_{t+1}<U_{t+1},\qquad
  \nu_2(3\pi_t+1)=e_t.
 \tag{IAQH-R13.4}
