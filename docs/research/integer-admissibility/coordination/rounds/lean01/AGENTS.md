@@ -1,8 +1,9 @@
 # LEAN01 operating contract
 
-Preparation r1, 2026-10-09. Owner/integrator: **LCR1**.
+Adopted preparation r2, 2026-10-10. Owner/integrator: **LCR1**.
 The maintainer approved initial setup and the integration strategy. This round
-is a draft awaiting launch review; reservations do not invoke agents.
+is ready for explicit invocation on the local route recorded in
+[LCR1/03](2026-10-10-lean01-LCR1-03-int.md); reservations do not invoke agents.
 
 Read the [shared contract](../../AGENTS.md) once, then this contract,
 [direction](lean01-direct.md), [prior map](lean01-prior-map.md) and
@@ -20,7 +21,7 @@ propose reassignment; Codex records accepted ownership changes before overlappin
 edits. No all-agent barrier or recurring coordinator approval is required for
 work already within an assignment.
 
-LARCH1 is the proposed mathematical team lead and a proof author. LCR1 is the
+LARCH1 is the mathematical team lead and a proof author. LCR1 is the
 continuing Codex integrator, outside the five-agent team. Codex owns accepted
 code, package/CI configuration, canonical source repairs and final adoption.
 Agents may propose broader workflow or repository changes in owned `-prop`
@@ -41,11 +42,20 @@ remote token before research. Later edits target exact `status:ID` markers.
 Reservations are not participant rows. LCR1's existing lineage is recorded in
 the preparation receipt and does not need a fresh researcher claim.
 
+On the prepared local route, keep code commits in the assigned worktree branch.
+LCR1 serializes main publication of owned coordination changes, including atomic
+first claims, from the worker's exact submitted delta. Workers must verify their
+own published token before research and must not share main's staging area.
+An independently authorized atomic connector publication route remains possible;
+it must preserve the same ownership, remote verification and race rules.
+
 ## Code ownership and independent review
 
 Each component has one writer. Deliver candidate code in an assigned isolated
-branch/worktree, or the author's matching `*-files/` directory with intended
-package-relative paths. Do not create per-agent foundational libraries. Agents
+branch/worktree, or the author's matching `*-files/` directory with candidate
+package-relative paths. Candidate files/imports/namespaces use `CollatzCandidates`
+even in an isolated branch. `Collatz` destinations in the direction are promotion
+homes; LCR1 owns that mapping and review of promoted bytes. Do not create per-agent foundational libraries. Agents
 may locally compose exact peer revisions to test interfaces, retaining their
 candidate status and attributing every dependency. No agent edits a peer's
 published artifacts or another component without an explicit ownership change.
@@ -71,9 +81,12 @@ integrated revision and reconciles remote advances before acceptance/publication
 Preparation permits document/source inspection, drafting and document checks.
 The maintainer subsequently authorized LCR1's software installation and package
 bootstrap, recorded in [LCR1/02](2026-10-09-lean01-LCR1-02-work.md).
-That authorization does not invoke the five reserved researchers. Before invocation, Codex
-records the selected Lean/Mathlib pins, validated commands, execution environment
-and approved build allowance in the existing preparation receipt.
+That authorization does not invoke the five reserved researchers. The subsequent
+ready-to-launch authorization and final pins, commands, assigned local worktrees
+and resource allowance are recorded in LCR1/03. Use its bounded command runner:
+two host-wide command slots, fixed per-role time/RSS limits and one Lean thread.
+The receipt identifies enforcement and overrun handling; ordinary in-scope
+iteration requires no repeated permission.
 
 After launch, the recorded allowance covers repeated assigned Lean proof
 iteration without per-command permission. Probes, paid models, external jobs,
@@ -82,9 +95,12 @@ explicitly included. Routine build evidence belongs in owned work with logs in
 ignored storage; bounded mathematical experiments use the shared `run.md`
 contract. Long jobs follow the computation contract's preservation rules.
 
-Before launch, require independent actual-file operations review, semantic review
-of the selected targets/role interfaces, and a recorded readiness disposition.
-Freeze the adopted direction blob on launch; a changed mission uses a successor.
+Independent actual-file operations and selected-target review, plus correction
+delta review, are linked in LCR1/03. The maintainer's 2026-10-10 ready-status
+instruction authorizes freezing the adopted direction before individual invocation;
+this is the local prelaunch-freeze exception to the shared default. A changed
+mission uses a successor. Invocation must identify the exact readiness receipt,
+frozen direction blob, assigned identity and actual worktree/delivery location.
 Keep these receipts in owned work, not a fifth mandatory runtime document.
 
 ## Working and returning

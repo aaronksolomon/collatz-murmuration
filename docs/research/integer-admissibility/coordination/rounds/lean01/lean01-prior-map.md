@@ -11,7 +11,7 @@ theorem authority. Read exact source sections for definitions and proofs.
 | Target | Source sections | Relationship and required formal delta | Owner |
 |---|---|---|---|
 | Chronological word composition | [CC-R1–R2](../../../../cycle-bounds/cycle-bounds-results.md), [BF54.3](../fr03/2026-10-09-fr03-WILLOW03-23-work.md) | Existing formulas; prove shared finite exponent-word algebra and any binary-word conversion used | LWORD1 |
-| Cyclic integer realization | Same CC source, R3–R6; [IAQH imported foundations](../../../results/IA-quotient-closure-results.md) | Existing criterion; formally derive full positive odd profile and prescribed exponents, keeping least period separate | LCYCLE1 |
+| Cyclic integer realization | Same CC source, R3–R6 and R7a; [IAQH imported foundations](../../../results/IA-quotient-closure-results.md) | Existing criterion; formally derive full positive odd profile and prescribed exponents, keeping least period separate | LCYCLE1 |
 | Root and legal profile | IAQH common context and R1; [CR13 T1–T2](../cr13/cr13-direct.md) | Existing chosen-cut representation; prove raw-target-to-interface transfer and do not assume unique cut | LCYCLE1 with LARCH1 interface |
 | Quotient reconstruction and endpoint | IAQH R1 and R2.2–R2.3 | Existing theorem substatements; formal reconstruction, exact-gcd qualification, mass and divisibility/equality equivalence | LARCH1 |
 | CR13 consumer | CR13 T1–T4 and IAQH above | Corollary/adapter to the accepted generic cycle interface; no new exclusion or unproved realization field | LARCH1 |
@@ -59,6 +59,22 @@ Do not inherit FR03 populations, head/root attachments, source-injection counts
 or unresolved global occupancy claims. Its oldest predecessor need not have
 another predecessor. Empty-word conventions, positive-length cyclic profiles,
 and repeated-period cases need separate explicit treatment at intake.
+
+## Reviewed source freshness and intake guards
+
+[GLR1 prelaunch review](2026-10-09-lean01-GLR1-01-rev.md) verifies the selected
+IAQH common context/R1/R2 sections remained byte-identical when its source file
+advanced to `d1e5fbaded3d67573075620a1aa6aff64649ce6a`; the original pins above
+remain the mathematical intake baseline. Later added results are not pilot
+imports. Its small dependency correction adds existing CC-R7a for the raw-target
+positive-strip adapter; this is not a new mathematical result.
+
+Use separate generic empty-word and positive-length cyclic domains, positive
+exponents for the incoming-history converse, and an oldest predecessor with no
+extra three-coprimality requirement. Rooting supplies the chosen-cut prefix
+inequality independently of Profiles. These are signature guards supported by
+the selected sources; exact future Lean statements still need their own review.
+CIRRUS's CR14/FR04 review deductions are not pilot imports.
 
 ## Dependency handoff
 

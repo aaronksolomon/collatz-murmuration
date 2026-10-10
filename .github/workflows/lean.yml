@@ -7,12 +7,16 @@ on:
       - 'lean/**'
       - 'tools/check_lean_scaffold.py'
       - 'tests/test_check_lean_scaffold.py'
+      - 'tools/run_lean_command.py'
+      - 'tests/test_run_lean_command.py'
       - '.github/workflows/lean.yml'
   pull_request:
     paths:
       - 'lean/**'
       - 'tools/check_lean_scaffold.py'
       - 'tests/test_check_lean_scaffold.py'
+      - 'tools/run_lean_command.py'
+      - 'tests/test_run_lean_command.py'
       - '.github/workflows/lean.yml'
   workflow_dispatch:
 
@@ -29,6 +33,7 @@ jobs:
           python-version: '3.12'
       - run: python tools/check_lean_scaffold.py
       - run: python -m unittest discover -s tests -p test_check_lean_scaffold.py
+      - run: python -m unittest discover -s tests -p test_run_lean_command.py
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 30

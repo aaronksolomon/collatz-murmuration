@@ -1,8 +1,9 @@
 # LEAN01 shared foundations and two consumer pilot
 
-Preparation r1, 2026-10-09. Status: draft, not launched.
+Adopted pilot direction r2, 2026-10-10. Status: frozen for the ready-to-launch
+local execution route; individual researchers require explicit invocation.
 Source baseline: `02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf`.
-Owner: LCR1; proposed five-agent implementation team and assignments on the
+Owner: LCR1; five-agent implementation team and assignments on the
 [board](lean01-role-status.md). [Contract](AGENTS.md); [sources](lean01-prior-map.md).
 
 ## Objective and destinations
@@ -41,9 +42,20 @@ is identified and the scope is explicitly revised.
 ## Shared interfaces and component ownership
 
 The following names are proposed module boundaries, finalized in intake without
-silently changing mathematical scope. All paths are relative to `lean/`.
+silently changing mathematical scope. All paths in the table are eventual
+accepted destinations relative to `lean/`. Candidate files, module imports and
+namespaces use `CollatzCandidates/<same suffix>` in the assigned worktree or
+owned artifact tree. LCR1 owns promotion to `Collatz/<same suffix>`, import and
+namespace changes, and checks/review of the actual promoted revision. Isolation
+in a branch does not override the candidate-directory convention.
 
-| Owner | Candidate module responsibility | Interface supplied |
+Build each actual candidate by module name, for example
+`lake build +CollatzCandidates.Words`, through the bounded runner in the
+readiness receipt. Building an otherwise empty candidate root is not evidence
+that a new module was checked. Candidate dependencies retain their exact peer
+revisions and candidate status until promotion.
+
+| Owner | Eventual accepted destination | Interface supplied |
 |---|---|---|
 | LWORD1 | `Collatz/Words.lean` | Finite chronological words, prefix sums, one numerator, affine composition; binary-to-odd-word adapter if required |
 | LCYCLE1 | `Collatz/Cycles.lean`, `Collatz/Rooting.lean` | Raw rational/integer recurrence, cyclic integrality and positivity, prescribed exact exponents, chosen-cut existence/rotation |
@@ -60,10 +72,22 @@ assembly. No five-way duplicated foundation effort is required.
 Prove conversions rather than assuming equalities between independently built
 witnesses. Preserve chronological order, the distinguished cut and ties, signed
 determinants outside the positive domain, exact exponents and separate least
-period. Prefer natural-number balance equations where appropriate and prove
+period. Generic word composition and incoming paths allow length zero; cyclic
+root uniqueness requires positive length. Incoming positive-history reconstruction
+requires exponents at least one and permits the oldest predecessor to be divisible
+by three. Odd-word coverage must not be labeled full all-binary CC coverage.
+Prefer natural-number balance equations where appropriate and prove
 bounds before subtraction. Use distinct names for the empty-word numerator and
 the quotient-mechanical baseline. Test signed/trivial cycles, repeated words,
 divisor-versus-exact-gcd examples, zero mass and modulus one on licensed domains.
+
+The raw nontrivial-positive-cycle adapter also uses existing CC-R7a to establish
+the positive strip before importing IAQH. LCYCLE1 proves chosen-cut existence
+and exposes its prefix inequality from raw cyclic word data; LARCH1 derives
+ordinary and quotient profiles from it. Rooting must not depend on Profiles
+for the very legality statement Profiles then imports. The CR13 corollary must
+identify its endpoint root with the same actual rotated cycle state, rather
+than supplying an unrelated existential root.
 
 ## Dependency order and ongoing work
 
@@ -95,8 +119,8 @@ checked acceptance proof for the actual input, plus coverage for exhaustive
 claims. No such numerical certificate programme is commissioned in this pilot.
 
 Track source/configuration/pins and compact receipts; exclude `.lake/`, build
-outputs and routine logs. Preserve required evidence. The proposed 1 MiB new
-ordinary-file warning remains a setup choice. Keep worktree outputs separate.
+outputs and routine logs. Preserve required evidence. A new ordinary source/metadata file above 1 MiB triggers review, with explicit
+certificate exceptions; it is a warning threshold, not a hard limit. Keep worktree outputs separate.
 Measure setup, proof iteration, clean project rebuild, consumer rebuild, replay,
 review/integration waiting and aggregate storage/resource use. No new cache
 service or full Python suite is part of this assignment.
@@ -114,9 +138,12 @@ service or full Python suite is part of this assignment.
 
 ## Launch boundary
 
-This draft authorizes no worker execution. Complete source/role semantic review,
-actual-file operations review and the package/environment/build allowance before
-launch. Record readiness and adopted direction blob in LCR1's owned preparation
-work. Then explicitly invoke each assigned identity using the four local entry
-files. Agents retain all ongoing-work, review, return and publication obligations
-in the local and shared contracts.
+The maintainer authorized the required corrections and ready-to-launch status
+on 2026-10-10. Independent review and the local environment/resource disposition
+are recorded in [LCR1/03 readiness](2026-10-10-lean01-LCR1-03-int.md), which pins
+this adopted direction blob. Actual worker execution starts only on an explicit
+assigned invocation referencing that receipt, the frozen revision, worktree and
+identity. The published reservation is not an invocation. Other hosts or
+execution topologies require a recorded environment delta before using this
+readiness disposition. Agents retain all ongoing-work, review, return and
+publication obligations in the local and shared contracts.

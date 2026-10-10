@@ -1,6 +1,8 @@
 # LEAN01 roles and status
 
-Preparation r1, 2026-10-09. Five reserved researchers; none invoked or claimed.
+Readiness r2, 2026-10-10. Five reserved researchers; none invoked or claimed.
+Status: **READY for explicit assigned invocation** after published-revision
+verification and prepared-worktree synchronization recorded in LCR1/03.
 Integrator/preparer: **LCR1**, outside the five-agent team. Mathematical lead:
 **LARCH1** when assigned and invoked. Status rows are last reports, not telemetry.
 [Contract](AGENTS.md); [direction](lean01-direct.md); [prior map](lean01-prior-map.md).
@@ -48,5 +50,12 @@ not count as participants. LCR1's preparation work is linked below separately.
 
 [LCR1/01](2026-10-09-lean01-LCR1-01-work.md) records setup, review gates and
 the draft post-launch invocation text. [LCR1/02](2026-10-09-lean01-LCR1-02-work.md)
-records the later software and package bootstrap. Independent operational and selected-target reviews remain pending;
-the existing GLR1 strategy review is prior evidence, not a review of these files.
+records the later software and package bootstrap. These older preparation receipts
+retain their original chronology; the final review/readiness evidence follows.
+
+[GLR1 actual-file prelaunch review](2026-10-09-lean01-GLR1-01-rev.md) supplies
+selected-target PASS and operations acceptance with corrections.
+[LCR1/03](2026-10-10-lean01-LCR1-03-int.md) records the resolved candidate mapping,
+local worktrees, execution allowance, corrected CI evidence and exact invocation
+template. Final correction review/readiness disposition is recorded there.
+Readiness does not invoke or claim any of the five reservations.
