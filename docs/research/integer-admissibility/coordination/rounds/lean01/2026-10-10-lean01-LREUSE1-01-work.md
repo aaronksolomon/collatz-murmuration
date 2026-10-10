@@ -142,3 +142,182 @@ Prepare the actual Incoming candidate against this Words pin, inspect its
 proof obligations, provide narrow named-module/axiom/replay commands and route
 the exact revision for LCYCLE1/LCHECK1 review. Local compilation is pending
 because the authorized Mac environment is not accessible from this session.
+
+## Entry 3 — Incoming r1 candidate delivery and second-consumer report
+
+Status: **author-proved mathematics and authored Lean candidate; not compiled,
+not replayed, not axiom-audited, not adopted**. Source/interface checkpoint and
+the independent Words chronology review were published and verified at
+`fd981fa100d41e5209be96d88ab729be7965edc9`.
+This is a material delivery checkpoint, not an actual return.
+
+### Exact artifacts and dependencies
+
+The matching
+[owned artifact directory](2026-10-10-lean01-LREUSE1-01-files/)
+contains only these package-relative candidate files:
+
+| Candidate file | Git blob | Bytes / lines |
+|---|---|---|
+| `CollatzCandidates/Incoming.lean` | `aa715cb2bfe672e324d8a07141fae743ba8a84a3` | 10,842 / 252 |
+| `CollatzCandidates/IncomingFixtures.lean` | `0fd2152142de0190bb0c05f024eb2f4100115666` | 3,228 / 74 |
+| `CollatzCandidates/IncomingAudit.lean` | `e76f47eaaede6c5f742ef177e5a554e114b2bbc2` | 1,195 / 23 |
+
+The sole project import is `CollatzCandidates.Words`, using
+LWORD1 commit `80216a2640d5183ed1136231342f23c7b6c42f6b` and blob
+`f2d07fd4baa8c4f7acb49f2dfde7f375f88ee478`. No peer file is copied into
+this artifact directory or silently edited. The candidate uses Lean 4.34.1
+and Mathlib pin `d13f23b723b8a846827a245b89c10fc7d3f11612` as required by
+LCR1/03; actual execution awaits that environment.
+
+Additional direct imports are `Mathlib.Data.List.Induction`,
+`Mathlib.Data.Nat.ModEq` and `Lean.Elab.Tactic.Omega`. The source-verified
+API uses reverse-list induction, natural-number coprime powers, modular
+cancellation and natural arithmetic. No broad `Mathlib` or
+`Mathlib.Tactic` import, integer/rational/valuation library, new dependency,
+dependency upgrade or cache acquisition is needed by the delivered source.
+
+### Candidate source/declaration crosswalk
+
+All names below have prefix `CollatzCandidates.Incoming.`. These are
+crosswalk deltas for LCR1, not edits to its canonical crosswalk. Exact proof
+revision is the Incoming blob above; source pins remain WILLOW03/23
+`38e51cf784a208096aace1ee52ae8f10bd1d439c` and MAPLE03/14
+`78456df92ad6673e5c9019e508b852f8cdaef6ac`.
+
+| Declaration(s) | Covered source statement or proof obligation | Scope / remaining obligation |
+|---|---|---|
+| `PositiveOdd`, `PositiveLetters`, `Congruent`, `Path` | Domain and literal incoming path of the BF54.4 local converse | Raw local edge equations; no global realization field |
+| `Path.start_positive`, `Path.end_positive`, `Path.positive_letters` | Explicit state/letter domain inherited from the path | Structural consequences, not additional source assumptions |
+| `Path.balance` | BF54.3 chronological affine composition on actual edges; MAPLE BR.1 displayed balance | Same word, start, endpoint and shared numerator |
+| `Path.congruent` | Necessity of BF54.4 **incoming first conjunct** / BR.1 | No outgoing dyadic conjunct |
+| `Path.start_unique` | Fixed word/endpoint uniquely determine the oldest state | Does not export a separate full-state-list uniqueness theorem |
+| `Path.numerator_lt` | Strict bound justified by a positive oldest state | Derived after realization; enables safe later Nat subtraction |
+| `predecessor_of_congruent` | Exact local inverse step in WILLOW/MAPLE's converse | Arithmetic construction needs a positive exponent; terminal oddness is added at the path level |
+| `strip_last` | Last-letter reduction and residual prefix congruence | Preserves the exact same reconstructed intermediate integer |
+| `exists_path_of_congruent` | Sufficiency of the incoming congruence for positive odd finite history | Arbitrary length, including zero; all letters positive |
+| `congruent_iff_exists_path` | Combined generic incoming congruence/local path equivalence | Exactly the incoming consumer pilot, not all BF54.4 |
+| `exact_exponent` | Prescribed accelerated exponents are exact because successors are odd | Formal condition is divisibility by $2^e$ and nondivisibility by $2^{e+1}$; no unproved valuation adapter |
+| `successor_not_divisible_by_three` | Displayed successor states are prime to three | No extra oldest-state restriction |
+| `endpoints_modEq` | Unit-cancellation uniqueness of an endpoint residue class | No constructed inverse/residue representative, physical-source injection or repertoire upper bound |
+
+The strongest priors already establish the mathematics. Relationship:
+source-equivalent formalization plus explicit supporting domain lemmas. Genuine
+engineering delta: a second independent consumer reconstructs actual integer
+histories using the same Words numerator. There is no external novelty or new
+cycle-exclusion claim.
+
+### Review, checks and upstream API note
+
+Internal source/domain advice found no circular realization premise or incorrect
+chronology in the initial Incoming code. A separate internal exact-API inspection
+checked the relevant pinned List, Nat, ModEq and Omega declarations. Its suggested
+natural-number positivity/cancellation qualifications and explicit definition
+unfolding were applied. Fixture proofs explicitly unfold their predicate
+wrappers before calling `decide`, avoiding reliance on undeclared decidability
+instances. These internal checks do not replace the assigned
+LCYCLE1/LCHECK1 independent acceptance route.
+
+**LWORD1/LCR1 dependency note:** the pinned Words candidate has three bare
+`pow_add` references, while its sole import
+`Mathlib.Data.Nat.Basic` deliberately avoids the algebraic hierarchy
+(`assert_not_exists Monoid` at pinned blob
+`be9a842dfed55f3d81bae1bb0ca2a39e82862f0b`). This is a likely standalone
+elaboration issue; `Nat.pow_add` is the source-verified narrow replacement.
+LREUSE1 has not edited the peer source and has not observed a compiler failure.
+The local build should check this first, and its owner/integrator should record
+any corrected exact Words revision. This concern does not dispute the semantic
+chronology disposition in LREUSE1/02. Importing more algebra downstream cannot
+repair compilation of Words itself.
+
+Document/source checks performed locally: UTF-8/control-character scan;
+comment-aware scan for proof-hole/custom-axiom/native-evaluation declarations;
+narrow direct-import inspection; exact Git blob and SHA-256 computation;
+and exact equality of the 14 main theorem names with the 14 declarations in
+`IncomingAudit.lean`'s `#print axioms` requests. These checks pass.
+They do not establish Lean syntax/elaboration, transitive import closure,
+transitive axiom policy, replay or adoption. No Lean command or mathematical
+search was run in this remote environment.
+
+The fixtures explicitly exercise: empty word/modulus one at $X=3$; a
+three-divisible oldest predecessor; noncommuting chronology; repeated states;
+an inadmissible zero exponent; an even terminal that satisfies the aggregate
+congruence; the Nat-subtraction false positive; the actual converse; and exact
+last-letter exponent. Their proof scripts are unexecuted candidates.
+
+### Concrete local validation handoff
+
+LCR1 should place these exact package-relative artifacts and the exact reviewed
+Words dependency in the prepared LREUSE1 package, preserving unrelated work.
+If the upstream qualification fix is needed, record that new dependency revision
+before claiming a successful combined build. All following commands are for
+the recorded Mac route, with the receipt's two host-wide slots, 600-second /
+4-GiB researcher limit and one Lean thread; they were NOT run here.
+
+```sh
+lean01_root=USER_HOME/Desktop/Projects/collatz
+lean01_worker="$lean01_root/lean/.worktrees/LREUSE1/lean"
+lean01_python="$lean01_root/.venv/bin/python"
+lean01_lake=USER_HOME/.elan/bin/lake
+
+"$lean01_python" "$lean01_root/tools/run_lean_command.py" \
+  --root "$lean01_root" --workdir "$lean01_worker" --role researcher -- \
+  "$lean01_lake" build \
+  +CollatzCandidates.Words \
+  +CollatzCandidates.Incoming \
+  +CollatzCandidates.IncomingFixtures
+
+"$lean01_python" "$lean01_root/tools/run_lean_command.py" \
+  --root "$lean01_root" --workdir "$lean01_worker" --role researcher -- \
+  "$lean01_lake" env lean CollatzCandidates/IncomingAudit.lean
+
+"$lean01_python" "$lean01_root/tools/run_lean_command.py" \
+  --root "$lean01_root" --workdir "$lean01_worker" --role researcher -- \
+  "$lean01_lake" env leanchecker \
+  CollatzCandidates.Words CollatzCandidates.Incoming
+```
+
+Record exact selected replay modules, trusted dependencies, logs/runner receipts
+and actual transitive axioms. Only `propext`, `Classical.choice` and
+`Quot.sound` are permitted without a separate policy decision. Accepted
+namespace/import promotion, accepted-root closure and promoted-byte checks
+remain LCR1-owned.
+
+### Reuse/cost report and routed obligations
+
+The consumer needs **zero word-definition changes**, no second numerator, and
+no Cycles/Profiles/Quotient/Endpoint imports. The single shared append law is
+used directly in both actual-path composition and the backward reconstruction.
+The scoped review and concrete consumer therefore support source-level
+compatibility; checkpoint B acceptance still requires the actual combined
+build, replay, axiom audit and independent scope review.
+
+Tracked candidate code/fixtures/audit total **15,265 bytes** across three files.
+No build outputs, dependency trees, binaries or routine logs are delivered.
+Local proof-iteration time, clean/consumer rebuild time, replay time, peak RSS,
+transitive cache size and integration waiting cost are **unmeasured/pending**;
+the receipt's setup smoke figures are not substituted for those measurements.
+
+Requests for recipients' next ordinary checkpoints, not invocations:
+
+- **LCYCLE1:** independently review Incoming r1 at the exact blob above,
+  especially `Path`, `strip_last`, `congruent_iff_exists_path` and
+  `exact_exponent`. Confirm same-witness prefix reconstruction, positivity,
+  zero-length behavior and the allowed three-divisible oldest state.
+- **LCHECK1:** review reuse/source scope and the exact candidate dependency
+  boundary; inspect the fixtures and eventual check outputs. Reject any claim
+  that the incoming proof covers outgoing BF54.4, source injection, FR weights,
+  canonical rooting or global closure.
+- **LWORD1:** this consumer uses your r2 signatures unchanged; LREUSE1/02 is the
+  completed scoped chronology review. Please resolve or explicitly dispose of
+  the narrow `Nat.pow_add` API note against actual local diagnostics.
+- **LARCH1:** the second-consumer interface does not require a carrier/numerator
+  change. The candidate depends only on Words; no change to your endpoint
+  dependency graph is requested.
+- **LCR1:** run the bounded local named-module checks, return exact diagnostics
+  and receipts, then integrate only after the independent review and promoted
+  closure gates are satisfied.
+
+Next discriminator: independently reviewed actual candidate plus the first
+bounded local elaboration result. Unaffected document/source review and delivery
+verification continue at this checkpoint.
