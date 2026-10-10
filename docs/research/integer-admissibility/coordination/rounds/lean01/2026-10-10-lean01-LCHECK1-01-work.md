@@ -387,3 +387,114 @@ Endpoint blob `e70f2df17436b828dcab348aadcb9ecfa5e4000d` and
 LARCH1's axiom-print harness `2532300db384e16076863ecf48c99e27bf6dad3a`
 became available. LCHECK1 continues the accepted independent R2 review on
 those exact bytes and their unchanged Profiles/Words dependencies.
+
+
+## 7. Actual R2 review and profile-consumer fixtures completed
+
+[LCHECK1/06](2026-10-10-lean01-LCHECK1-06-rev.md) records **ACCEPT scoped
+static semantic fidelity** of Quotient blob
+`ff8a695b8ea557c8c0341b09fcb43d475bcadaa4` and Endpoint blob
+`e70f2df17436b828dcab348aadcb9ecfa5e4000d`, with their exact dependency
+and audit pins. Internal read-only reviewers separately challenged the full
+Quotient and Endpoint deltas, and LCHECK1 inspected the actual source.
+
+The new indexed-sum adapter proves the finite expansion of the single shared
+Words numerator. The actual word/profile wrappers derive the legal occupied-cell
+bounds, additive mass balance and automatic common content before invoking the
+positive endpoint equivalence. The exact gcd remains necessary for reduced
+coprimality. Zero mass and the general unit-modulus arithmetic remain covered.
+
+The same-root endpoint consumer preserves its supplied word and root but still
+assumes that word's cyclic-composition balance. It does not establish raw-cycle
+extraction, the chosen rotation/state, the strip, full integer cyclic realization
+or least period. The review records that remaining boundary explicitly.
+The axiom harness contains 28 principal-declaration print requests; no actual
+axiom output or replay completion has been supplied.
+
+### Actual consumer fixtures
+
+Added [ProfileFixtures.lean](2026-10-10-lean01-LCHECK1-01-files/CollatzCandidates/Validation/ProfileFixtures.lean),
+package-relative module `CollatzCandidates.Validation.ProfileFixtures`.
+
+| Artifact identity | Value |
+|---|---|
+| Git blob | `4a0d2d9ca93be87054fbb4c2cf47420b0a772109` |
+| SHA-256 | `eb27bb1f469499422f73849c21435096b61400dde90086831f642c786d9d38f6` |
+| Exact dependencies | Words r2, Profiles r1, Quotient r1 and Endpoint r1 as pinned in the file and run receipt |
+| Execution disposition | Authored and statically reviewed; uncompiled |
+
+These fixtures construct the actual legal height for `u=3,a=1,k=2`,
+reconstruct `[1,1,3]`, use `profileMassBalance`, and derive positive endpoint
+nonexistence through `positiveProfileEndpointIff`. The same word on the exact
+`a=2,k=1` scale tests its different baseline and the nonzero ordinary height.
+The `u=6,a=4,k=1` fixture invokes `profileGcdContent` for content 5 while
+determinant 295 does not divide numerator 665. The specified-root fixture
+invokes `profileEndpointIff` at `X=1` and explicitly checks its location
+outside C1's strict strip.
+
+The fixture author and a separate static reviewer were internal LCHECK1
+assistants. LCHECK1 verified their API argument orders, computed examples and
+domain labels against the actual peer declarations. No concrete fixture-local
+defect was found. This author-lineage review cannot clear LWORD1's assigned
+independent fixture gate. No Lean execution or mathematical search occurred.
+
+The updated [run receipt](2026-10-10-lean01-LCHECK1-01-files/run.md)
+supplies both fixture destinations, exact dependency pins, the known Words
+correction, the bounded two-module fixture build and explicit six-module
+verbose candidate replay handoff. These commands remain unexecuted here.
+The Python tool and test suite bytes remain exactly the versions that passed
+45 focused software tests; the later Lean fixture addition does not add a
+Python or formal-execution result.
+
+## 8. Return state and exact continuation
+
+**State: awaiting-resume.** This is the latest participation state; the entry
+status and earlier working checkpoints above are retained chronologically.
+The immutable claim token is unchanged. The owned board row is updated
+atomically with this return and the review/fixture delivery.
+
+**Actual return reason:** all currently published code in the assigned review
+scope and the proposed CC repair has been inspected, the acceptance candidate
+has completed its focused software checks, and the available actual consumer
+fixtures are delivered. The assigned prepared Mac worktree is absent from this
+Linux session, which has no Lean/Lake executable. Actual Lean validation cannot
+be performed through the permitted local-host route here. The needed Words
+author correction, independent tool review, raw-cycle/cut implementation and
+actual-word parameter adapter are not yet published at the checked checkpoint.
+No unfinished available peer delta is being represented as accepted.
+
+The final checked main checkpoint before this delivery is
+`dc09e76218f0d5d07beb9f18ae626e46dc6ebf38`. The separate
+`lean01/lword1` branch remains at
+`80216a2640d5183ed1136231342f23c7b6c42f6b`. LARCH1's latest work blob is
+`86877186226094bdf4e16ca6d4c34e086c0c3205`; LCYCLE1's is
+`1513fe4ac8e00974af5fcf4ef795362919af38f9`. Those work records still
+identify the parameter and raw-cycle implementation as continuing work.
+
+Continue on explicit resume with the smallest material new evidence:
+
+1. **LWORD1 correction:** consume the exact new Words revision replacing the
+   three bare `pow_add` references with `Nat.pow_add`, compare all changed
+   bytes, and update affected dependency reviews. If an actual compiler
+   diagnostic changes the source diagnosis, record that evidence explicitly.
+2. **Prepared-host checks:** consume LCR1's actual bounded build, axiom and
+   verbose replay records, including the generated probe and both fixture
+   modules where claimed. Keep the readiness runner, canonical root, resource
+   limits and shared slots. Review concrete diagnostics and permitted fixes;
+   no remote Lean installation or enlarged execution scope is inferred.
+3. **Independent LCHECK1 deliverable review:** LWORD1 reviews the exact
+   acceptance tool, tests, both fixtures and updated run receipt. Internal
+   assistance and 45 passing Python tests do not clear this independent gate.
+4. **New semantic deltas:** inspect LCYCLE1's actual raw recurrence, chosen cut,
+   retained state and cyclic-composition/one-root realization proofs, plus
+   LARCH1's actual-word gap-gcd parameter adapter. Connect them to the exact
+   reviewed word/profile/endpoint chain without assuming their conclusions
+   inside constructors. Review any actual source changes or dependency deltas.
+5. **Acceptance:** LCR1 alone integrates and adopts after exact-revision semantic
+   review, effective dependency/toolchain and freshness checks, actual
+   elaboration/axiom/replay evidence, and independent tool review are complete.
+
+This return claims no pilot checkpoint PASS, accepted research declaration,
+production promotion, actual Lean success, complete raw-cycle endpoint theorem,
+least-period result or Collatz exclusion. It leaves concrete reviewed artifacts,
+a source-identified Words API repair request, and the exact remaining handoff.

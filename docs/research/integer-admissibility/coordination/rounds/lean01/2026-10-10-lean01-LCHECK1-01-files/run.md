@@ -10,6 +10,7 @@ package configuration, crosswalk or accepted source is modified by this delivery
 | `tools/check_acceptance.py` | Standalone candidate evidence planner/checker; LCR1 decides any repository integration. |
 | `tests/test_check_acceptance.py` | Focused Python evidence-accounting tests beside the candidate tool. |
 | `CollatzCandidates/Validation/WordsFixtures.lean` | Candidate package-relative module `CollatzCandidates/Validation/WordsFixtures.lean`; compose with exact Words r2. |
+| `CollatzCandidates/Validation/ProfileFixtures.lean` | Actual Profiles/Quotient/Endpoint consumer fixtures; compose with the exact dependency table below and record the pending Words correction. |
 | `run.md` | Preregistered scope, exact workflow, outcomes and pending review/host checks. |
 
 ## Prerecorded scope and environment
@@ -33,10 +34,25 @@ python3 -m py_compile tools/check_acceptance.py
 python3 -m unittest discover -s tests -p test_check_acceptance.py -v
 ```
 
-The Lean fixture module requires the exact Words r2 candidate at
-`80216a2640d5183ed1136231342f23c7b6c42f6b` and
-`Mathlib.Data.Int.Basic` in addition to Words' existing Nat import. LCR1 owns
-narrow cache/import-list adjustments and exact dependency composition.
+`WordsFixtures` was authored against Words r2 at
+`80216a2640d5183ed1136231342f23c7b6c42f6b` and adds
+`Mathlib.Data.Int.Basic` for its signed scalar examples. `ProfileFixtures`
+imports only `CollatzCandidates.Endpoint` and uses the actual imported
+profile, mass, common-content and endpoint APIs. Its exact reviewed inputs are:
+
+| Dependency | Git blob |
+|---|---|
+| Words r2 | `f2d07fd4baa8c4f7acb49f2dfde7f375f88ee478` |
+| Profiles r1 | `87e70baed4560194c52d49721c6543741245cac3` |
+| Quotient r1 | `ff8a695b8ea557c8c0341b09fcb43d475bcadaa4` |
+| Endpoint r1 | `e70f2df17436b828dcab348aadcb9ecfa5e4000d` |
+
+[LCHECK1/05](../2026-10-10-lean01-LCHECK1-05-rev.md) identifies the three
+bare `pow_add` references in Words r2 that its owner should qualify as
+`Nat.pow_add`. This is a pinned-source API finding, not an observed compiler
+run. The correction and its new revision remain pending; do not silently
+substitute corrected bytes into the recorded dependency composition.
+LCR1 owns narrow cache/import-list adjustments and exact dependency composition.
 
 ## What the candidate checker does
 
@@ -121,13 +137,43 @@ USER_HOME/Desktop/Projects/collatz/.venv/bin/python \
   --root USER_HOME/Desktop/Projects/collatz \
   --workdir USER_HOME/Desktop/Projects/collatz/lean/.worktrees/LCHECK1/lean \
   --role researcher -- USER_HOME/.elan/bin/lake \
-  build +CollatzCandidates.Validation.WordsFixtures
+  build +CollatzCandidates.Validation.WordsFixtures \
+    +CollatzCandidates.Validation.ProfileFixtures
 ```
 
-Compose the exact Words r2 source and this fixture into that worktree first;
-building the empty candidate root is not this check. Lean fixture statements are
-adversarial cases, not exhaustive proof or a substitute for actual consumer
-adapters. This command, its replay and axiom audit have not run remotely.
+Compose the reviewed dependencies and both fixtures into that worktree first,
+recording the separately reviewed Words correction. Building the empty candidate
+root is not this check. The existing allowance permits repeated bounded checks
+after concrete fixes; no new execution route or larger limits are requested.
+
+For candidate fixture replay, retain the same bounded runner/root/workdir and
+use the inner command below. The explicit sibling prefixes avoid mistaking a
+Words-only or root-only replay for fixture coverage:
+
+```sh
+USER_HOME/.elan/bin/lake env leanchecker -v \
+  CollatzCandidates.Words CollatzCandidates.Profiles \
+  CollatzCandidates.Quotient CollatzCandidates.Endpoint \
+  CollatzCandidates.Validation.WordsFixtures \
+  CollatzCandidates.Validation.ProfileFixtures
+```
+
+This inner command is not authorization to bypass the runner. Keep the complete
+verbose module manifest, successful receipt, exact dependency/fixture revisions
+and reviewed axiom evidence. Candidate replay does not adopt these modules.
+Both commands and the actual fixture axiom audit remain unexecuted here.
+
+The new profile fixtures prove a concrete legal nonzero height, reconstruct
+`[1,1,3]`, check its mass 4 and baseline 23, and derive failure of the positive
+endpoint through `positiveProfileEndpointIff`. The same word on its exact
+gap-gcd-2 scale has zero quotient height and baseline 19; its ordinary height
+at index 2 is still 1. A separate actual profile invokes `profileGcdContent`
+for common content 5 while its determinant 295 does not divide its numerator
+665. The unit-modulus fixture invokes `profileEndpointIff` at the explicit
+root 1 and explicitly checks that it lies outside C1's strict strip.
+
+These are small adversarial consumer checks, not exhaustive proof, a raw-cycle
+construction, or a replacement for independent exact-revision review.
 
 ## Evidence limits and review route
 
@@ -186,3 +232,13 @@ Current actual Lean build, axiom and replay disposition: **not run;
 prepared-host validation pending**. The acceptance tool, generated probe and
 fixtures are candidates. LWORD1 reviews these exact artifacts; LCR1 reproduces
 the actual compiled/imported/replayed result and owns adoption.
+
+The later `ProfileFixtures.lean` addition does not change the tested Python
+tool or suite above. Its exact Git blob is
+`4a0d2d9ca93be87054fbb4c2cf47420b0a772109`; SHA-256 is
+`eb27bb1f469499422f73849c21435096b61400dde90086831f642c786d9d38f6`.
+An internal LCHECK1 reviewer other than its author checked the actual imported
+API calls, hypotheses, natural-number computations and scope labels. That static
+check reports no concrete fixture defect and does not clear LWORD1's gate or
+establish elaboration. No additional Python test claim is made for this Lean
+addition.
