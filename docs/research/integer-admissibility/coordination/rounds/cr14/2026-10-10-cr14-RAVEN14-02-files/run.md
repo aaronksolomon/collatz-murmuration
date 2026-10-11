@@ -30,3 +30,12 @@ Bound: at most 32 phase checks, no word enumeration, no scaling-divisor enumerat
 - **Review**: theorem is independently reproducible, but author's run is NOT independent mathematical review.
 
 After execution, append counts, check status, exact code/output filenames and source-cutoff to this immutable record; evidence remains source-local and no canonical files change.
+
+## Completed bounded run — 2026-10-10 / RAVEN14
+
+- Executed the preregistered Python 3 standard-library command after remote verification of the RAVEN14 claim.
+- Preserved exact program [raven14_one_vertex_check.py](raven14_one_vertex_check.py) and complete 32-phase output [splice-check-output.json](splice-check-output.json).
+- All input validators passed: u=13/n=21 and u=19/n=31, legal binary canonical physical heights 0<=L<=2, determinant positive and detuning 0<eta<1; full numerator decompositions, rational cyclic recurrences, cap and mechanical-bound checks passed.
+- 13 of 13 cyclic positions for D=502829 and 19 of 19 positions for D=985222181 had **no nonclosing integer j** in the necessary congruence class and strict bound 5<=j<64u/3. Minimum least residues were respectively 30187 and 164339181, both above the corresponding windows.
+- Zero candidates reached downstream divisor, parity, outgoing valuation, cap, basin or product-completion checks; no claim those checks were discriminating in this run. No invalid input, long search, installation or external job.
+- Companion analytic [report](../2026-10-10-cr14-RAVEN14-02-work.md) has an author-only conditional proof; this finite run is not an independent semantic review. A separate exact BigInt implementation checked the residue endpoints before publication.
