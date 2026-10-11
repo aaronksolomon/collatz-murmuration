@@ -28,6 +28,19 @@ def walk (w : ExponentWord) (j : ℕ) : ℤ :=
   simp [walk, prefixExponent_length]
   ring
 
+
+/-- Prefix exponent for a short prefix of the first summand. -/
+theorem prefixExponent_append_short (a b : ExponentWord) (t : ℕ)
+    (ht : t ≤ a.length) :
+    prefixExponent (a ++ b) t = prefixExponent a t := by
+  simp [prefixExponent, List.take_append_of_le_length ht]
+
+/-- Prefix exponent after the entire first chronological summand. -/
+theorem prefixExponent_append_shift (a b : ExponentWord) (t : ℕ) :
+    prefixExponent (a ++ b) (a.length + t) =
+      totalExponent a + prefixExponent b t := by
+  simp [prefixExponent, List.take_append, totalExponent_append]
+
 /-- Every nonempty word has a chosen maximizing cut among its actual phases.
 This includes equal maxima; no uniqueness or numerical state minimum is used. -/
 theorem exists_max_walk (w : ExponentWord) (hw : w ≠ []) :

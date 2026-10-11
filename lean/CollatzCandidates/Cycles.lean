@@ -78,6 +78,18 @@ theorem Path.balance {w : ExponentWord} {x y : ℤ}
         _ = (3 : ℤ) ^ w.length * 3 * x +
             ((3 : ℤ) ^ w.length + (2 : ℤ) ^ e * (numerator w : ℤ)) := by ring
 
+
+/-- Cast signed affine composition to nonnegative roots/endpoints. The state
+equality is transported from the ACTUAL path, not constructed by quotient. -/
+theorem Path.balanceNat {w : ExponentWord} {X Y : ℕ}
+    (h : Path w (X : ℤ) (Y : ℤ)) :
+    (2 : ℕ) ^ totalExponent w * Y =
+      (3 : ℕ) ^ w.length * X + numerator w := by
+  have hc : (((2 : ℕ) ^ totalExponent w * Y : ℕ) : ℤ) =
+      (((3 : ℕ) ^ w.length * X + numerator w : ℕ) : ℤ) := by
+    simpa using h.balance
+  exact Int.ofNat.inj hc
+
 /-- A rooted raw cycle is a closed path. It has no derived facts as fields. -/
 structure RawCycle (w : ExponentWord) where
   root : ℤ
@@ -90,6 +102,17 @@ theorem RawCycle.balance {w : ExponentWord} (c : RawCycle w) :
   dsimp [determinant]
   rw [sub_mul]
   omega
+
+
+/-- Nat composition at this literal raw-cycle root when the root is specified
+to be a Nat. The source root is retained, not reselected. -/
+theorem RawCycle.balanceNat {w : ExponentWord} (c : RawCycle w)
+    (X : ℕ) (hX : c.root = (X : ℤ)) :
+    (2 : ℕ) ^ totalExponent w * X =
+      (3 : ℕ) ^ w.length * X + numerator w := by
+  have hpath : Path w (X : ℤ) (X : ℤ) := by
+    simpa only [hX] using c.path
+  exact hpath.balanceNat
 
 /-- One root of a raw integer cycle satisfies the numerator divisor criterion. -/
 theorem RawCycle.oneRootNecessary {w : ExponentWord} (c : RawCycle w) :
