@@ -27,3 +27,12 @@ Check legality, zero endpoints, nonnegative gaps and gap sum z; coprimality/prim
 - Code: separate `rp01_dense_nonunit_probe_gadgets.py`, derived from first probe with only the row selection and gadget density changed; Python standard library, no installations or external jobs.
 - Planned command: `python3 rp01_dense_nonunit_probe_gadgets.py`; report every checked case and any nonactivation.
 - At prerecord: no #2 execution yet. The first probe output/source will be preserved unchanged.
+
+## Completed executions and preservation
+
+- **Run #1:** Executed after the first preregistration was published as commit `8d869334b6f76912809a22101162e521cc3fa219`. Command: `python3 rp01_dense_nonunit_probe.py`. One upper convergent row (485,306) and k=1,2,3 produced three activated cases. All exact legality, valuations, cost and (u<=500) rational recurrence checks passed. Its floor(u/1000) gadget target was **zero**; this was not silently credited as a dense test.
+- **Run #2:** Executed after the second preregistration was published as commit `e1d3466b2e03bea62677bba93492ec9c7115cd89`. Command: `python3 rp01_dense_nonunit_probe_gadgets.py` after the exact recorded source transformation. Three coprime near-ceiling rows u=1009,2017,3001, k=1,2,3 each: nine activated cases with 5,10,15 height-two gadgets respectively. All exact legality/valuation/cost checks passed.
+- **Environment:** Python 3.13.5, Linux 6.18.44 x86_64, no additional dependencies.
+- **Source preservation:** [run #1 source](rp01_dense_nonunit_probe.py); [exact run #2 variant builder](create_gadget_variant.py), which reconstructs the second source from the first by the original deterministic replacements.
+- **Complete row/case/outcome report:** [results.md](results.md), with exact count, run activation/nonactivation, 3-adic valuations, mechanical cost, gap ceilings and separate full-D outcomes.
+- **Falsifier boundary:** All 12 finite `rho % D` evaluations were nonzero. This is a *missing integral gate* for the generated rational examples, not evidence of a global zero-fiber theorem. No prime-D, full-D, actual integer orbit or asymptotic theorem follows from the finite probes.
