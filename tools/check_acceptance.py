@@ -215,6 +215,79 @@ end CollatzCandidates.Validation
     return template.replace("__EXPECTED__", expected).replace("__REQUEST_ID__", request_id)
 
 
+def validate_declared_pins(root: Path) -> None:
+    """Recheck the actual committed pin files at every evidence boundary."""
+    require((root / "lean/lean-toolchain").read_text(encoding="utf-8").strip() == TOOLCHAIN,
+            "toolchain pin changed; review tool delta")
+    manifest = load_json(root / "lean/lake-manifest.json")
+    require(isinstance(manifest, dict) and isinstance(manifest.get("packages"), list),
+            "malformed dependency manifest")
+    packages = manifest["packages"]
+    require(all(isinstance(item, dict) for item in packages), "malformed dependency package")
+    mathlib = [item for item in packages if item.get("name") == "mathlib"]
+    require(len(mathlib) == 1 and mathlib[0].get("rev") == MATHLIB_REVISION,
+            "Mathlib pin changed; review tool delta")
+
+
+def command_plan(root: Path, coordinator: Path, probe: Path, lake: Path,
+                 python: Path, role: str) -> tuple[dict[str, list[str]], dict[str, list[str]]]:
+    """The fixed build/audit/replay commands; request data cannot supply their tails."""
+    inner = {
+        "build": [str(lake), "build", "Collatz"],
+        "audit": [str(lake), "env", "lean", str(probe)],
+        "replay": [str(lake), "env", "leanchecker", "-v", "Collatz"],
+    }
+    prefix = [str(python), str(coordinator / "tools/run_lean_command.py"),
+              "--root", str(coordinator), "--workdir", str(root / "lean"),
+              "--role", role, "--"]
+    return inner, {stage: prefix + command for stage, command in inner.items()}
+
+
+def request_path(value: Any, field: str) -> Path:
+    require(isinstance(value, str) and bool(value) and "\0" not in value,
+            f"{field}: expected an absolute path string")
+    path = Path(value)
+    require(path.is_absolute(), f"{field}: explicit absolute path required")
+    return path
+
+
+def validate_request_plan(request: Any) -> Path:
+    """Validate canonical structure, not just agreement with a mutable request.
+
+    Absolute executable locations are LCR1-selected inputs. This validates their
+    consistent use and fixed command shapes, not executable provenance or log
+    authenticity; the effective-environment and evidence gates remain external.
+    """
+    require(isinstance(request, dict), "request must be a JSON object")
+    require(type(request.get("schema_version")) is int and request["schema_version"] == 1,
+            "expected request schema_version 1")
+    request_id = request.get("request_id")
+    require(isinstance(request_id, str) and re.fullmatch(r"[0-9a-f]{32}", request_id) is not None,
+            "invalid request id")
+    role = request.get("role")
+    require(isinstance(role, str) and role in LIMITS, "invalid request role")
+    require(finite_number(request.get("created_unix")) and request["created_unix"] >= 0,
+            "invalid request creation time")
+    require(request.get("declared_toolchain") == TOOLCHAIN, "request toolchain pin changed")
+    require(request.get("declared_mathlib_revision") == MATHLIB_REVISION,
+            "request Mathlib pin changed")
+    root = request_path(request.get("repository"), "repository")
+    coordinator = request_path(request.get("coordinator_root"), "coordinator_root")
+    probe = request_path(request.get("probe"), "probe")
+    inner, bounded = request.get("inner_commands"), request.get("bounded_commands")
+    require(isinstance(inner, dict) and isinstance(bounded, dict), "missing command plan")
+    build, bounded_build = inner.get("build"), bounded.get("build")
+    require(isinstance(build, list) and bool(build), "invalid build command")
+    require(isinstance(bounded_build, list) and bool(bounded_build), "invalid bounded build command")
+    lake = request_path(build[0], "Lake executable")
+    python = request_path(bounded_build[0], "Python executable")
+    expected_inner, expected_bounded = command_plan(root, coordinator, probe, lake, python, role)
+    require(inner == expected_inner, "inner commands differ from the canonical acceptance plan")
+    require(bounded == expected_bounded, "bounded commands differ from the canonical runner plan")
+    validate_declared_pins(root)
+    return root
+
+
 def prepare(args: argparse.Namespace) -> None:
     root, out, coordinator = args.repo.resolve(strict=True), args.out.resolve(), args.coordinator_root.resolve(strict=True)
     require(not out.exists(), "use a new evidence directory; existing evidence is preserved")
@@ -224,23 +297,14 @@ def prepare(args: argparse.Namespace) -> None:
     require(structural.returncode == 0, f"scaffold metadata check failed: {structural.stdout}{structural.stderr}")
     entries = select_entries(load_json(root / "lean/crosswalk.json"), args.proposed)
     snapshot = source_snapshot(root, entries)
-    require((root / "lean/lean-toolchain").read_text().strip() == TOOLCHAIN, "toolchain pin changed; review tool delta")
-    manifest = load_json(root / "lean/lake-manifest.json")
-    mathlib = [item for item in manifest["packages"] if item["name"] == "mathlib"]
-    require(len(mathlib) == 1 and mathlib[0]["rev"] == MATHLIB_REVISION, "Mathlib pin changed; review tool delta")
+    validate_declared_pins(root)
     runner = coordinator / "tools/run_lean_command.py"
     require(runner.is_file(), "canonical bounded runner unavailable")
     request_id = uuid.uuid4().hex
     probe = out / "CollatzCandidates/Validation/AcceptedAudit.lean"
     probe.parent.mkdir(parents=True)
     probe.write_text(render_probe(entries, request_id), encoding="utf-8")
-    inner = {
-        "build": [str(args.lake), "build", "Collatz"],
-        "audit": [str(args.lake), "env", "lean", str(probe)],
-        "replay": [str(args.lake), "env", "leanchecker", "-v", "Collatz"],
-    }
-    prefix = [str(args.python), str(runner), "--root", str(coordinator), "--workdir", str(root / "lean"),
-              "--role", args.role, "--"]
+    inner, bounded = command_plan(root, coordinator, probe, args.lake, args.python, args.role)
     request = {
         "schema_version": 1, "request_id": request_id, "created_unix": time.time(),
         "repository": str(root), "run_revision": git(root, "rev-parse", "HEAD").decode().strip(),
@@ -248,7 +312,7 @@ def prepare(args: argparse.Namespace) -> None:
         "tool_sha256": digest(Path(__file__).resolve()),
         "probe": str(probe), "probe_sha256": digest(probe), "inputs": snapshot, "entries": entries,
         "proposed": args.proposed, "inner_commands": inner,
-        "bounded_commands": {stage: prefix + command for stage, command in inner.items()},
+        "bounded_commands": bounded,
         "declared_toolchain": TOOLCHAIN, "declared_mathlib_revision": MATHLIB_REVISION,
         "pending_external_gates": PENDING_GATES,
     }
@@ -257,8 +321,7 @@ def prepare(args: argparse.Namespace) -> None:
 
 
 def stable_inputs(request: dict[str, Any]) -> Path:
-    require(isinstance(request, dict), "request must be a JSON object")
-    root = Path(request["repository"])
+    root = validate_request_plan(request)
     require(digest(Path(__file__).resolve()) == request["tool_sha256"], "acceptance tool changed")
     require(git(root, "rev-parse", "HEAD").decode().strip() == request["run_revision"], "worktree revision changed")
     entries = select_entries(load_json(root / "lean/crosswalk.json"), request["proposed"])

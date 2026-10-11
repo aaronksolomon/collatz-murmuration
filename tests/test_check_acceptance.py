@@ -169,6 +169,98 @@ class SelectionTests(unittest.TestCase):
         self.assertFalse(any(line.startswith("import CollatzCandidates") for line in imports))
 
 
+class RequestPlanMetadataTests(unittest.TestCase):
+    """The recorded plan has a fixed command grammar before any evidence is read."""
+
+    def setUp(self):
+        self.temporary = tempfile.TemporaryDirectory(prefix="lcheck1-plan-")
+        self.addCleanup(self.temporary.cleanup)
+        base = Path(self.temporary.name)
+        self.root, coordinator = base / "repository", base / "coordinator"
+        self.root.mkdir()
+        put(self.root / "lean/lean-toolchain", "leanprover/lean4:v4.34.1\n")
+        put_json(self.root / "lean/lake-manifest.json", {"packages": [
+            {"name": "mathlib", "rev": "d13f23b723b8a846827a245b89c10fc7d3f11612"},
+        ]})
+        runner = put(coordinator / "tools/run_lean_command.py", "# Never executed.\n")
+        probe = put(base / "evidence/AcceptedAudit.lean", "-- Never elaborated.\n")
+        lake = str(put(base / "DO_NOT_EXECUTE_lake", "# Never executed.\n"))
+        self.req = request()
+        self.req.update(repository=str(self.root), coordinator_root=str(coordinator),
+                        probe=str(probe), declared_toolchain="leanprover/lean4:v4.34.1",
+                        declared_mathlib_revision="d13f23b723b8a846827a245b89c10fc7d3f11612")
+        self.req["inner_commands"] = {
+            "build": [lake, "build", "Collatz"],
+            "audit": [lake, "env", "lean", str(probe)],
+            "replay": [lake, "env", "leanchecker", "-v", "Collatz"],
+        }
+        prefix = [sys.executable, str(runner), "--root", str(coordinator),
+                  "--workdir", str(self.root / "lean"), "--role", "integrator", "--"]
+        self.req["bounded_commands"] = {
+            stage: prefix + command for stage, command in self.req["inner_commands"].items()
+        }
+
+    def test_valid_plan_accepts_both_recorded_resource_roles(self):
+        for role in ("integrator", "researcher"):
+            with self.subTest(role=role):
+                planned = copy.deepcopy(self.req)
+                planned["role"] = role
+                for command in planned["bounded_commands"].values():
+                    command[7] = role
+                self.assertEqual(checker.validate_request_plan(planned), self.root)
+
+    def test_request_and_schema_types_are_checked_before_paths(self):
+        for malformed in (None, [], "request", 1):
+            with self.subTest(request=malformed), self.assertRaises(ValueError):
+                checker.validate_request_plan(malformed)
+        for version in (None, True, "1", 0, 2):
+            malformed = copy.deepcopy(self.req)
+            malformed["schema_version"] = version
+            with self.subTest(schema=version), self.assertRaises(ValueError):
+                checker.validate_request_plan(malformed)
+
+    def test_request_id_is_a_lowercase_hex_identifier(self):
+        for identifier in (None, [], 7, "", "a" * 31, "g" * 32, "A" * 32):
+            malformed = copy.deepcopy(self.req)
+            malformed["request_id"] = identifier
+            with self.subTest(request_id=identifier), self.assertRaises(ValueError):
+                checker.validate_request_plan(malformed)
+
+    def test_role_must_name_an_existing_resource_allowance(self):
+        for role in (None, [], True, "", "unbounded"):
+            malformed = copy.deepcopy(self.req)
+            malformed["role"] = role
+            with self.subTest(role=role), self.assertRaises(ValueError):
+                checker.validate_request_plan(malformed)
+
+    def test_creation_time_is_finite_and_nonnegative(self):
+        for value in (None, True, "1000", -1, float("inf"), float("nan")):
+            malformed = copy.deepcopy(self.req)
+            malformed["created_unix"] = value
+            with self.subTest(created_unix=value), self.assertRaises(ValueError):
+                checker.validate_request_plan(malformed)
+
+    def test_repository_coordinator_and_probe_require_absolute_paths(self):
+        for field in ("repository", "coordinator_root", "probe"):
+            for value in (None, 7, "relative/path"):
+                malformed = copy.deepcopy(self.req)
+                malformed[field] = value
+                with self.subTest(field=field, value=value), self.assertRaises(ValueError):
+                    checker.validate_request_plan(malformed)
+
+    def test_executable_paths_cannot_be_relative_even_when_the_plan_agrees(self):
+        relative_lake = copy.deepcopy(self.req)
+        for stage, command in relative_lake["inner_commands"].items():
+            command[0] = "lake"
+            relative_lake["bounded_commands"][stage][9] = "lake"
+        relative_python = copy.deepcopy(self.req)
+        for command in relative_python["bounded_commands"].values():
+            command[0] = "python3"
+        for malformed in (relative_lake, relative_python):
+            with self.subTest(plan=malformed), self.assertRaises(ValueError):
+                checker.validate_request_plan(malformed)
+
+
 class AuditReportTests(unittest.TestCase):
     def setUp(self):
         self.req = request()
@@ -589,6 +681,105 @@ class SyntheticWorkflowTests(unittest.TestCase):
                 self.assertEqual(code, 1, error)
                 self.assertFalse(rejected_result.exists())
                 return error
+
+            def rejected_request_plan(label, tampered):
+                # Rebind every receipt and the synthetic capture record to the
+                # edited request. Rejection must concern the plan itself, not
+                # a stale request digest or a mismatching recorded command.
+                preserved = {path: path.read_bytes() for path in
+                             (req_path, build_receipt, audit_receipt, replay_receipt, snapshot_path)}
+                try:
+                    put_json(req_path, tampered)
+                    for stage, path, started in (("build", build_receipt, 1001.0),
+                                                 ("audit", audit_receipt, 1004.0),
+                                                 ("replay", replay_receipt, 1006.0)):
+                        put_json(path, recorded_receipt(tampered, stage, started=started))
+                    matching_snapshot = json.loads(preserved[snapshot_path])
+                    matching_snapshot["request_sha256"] = hashlib.sha256(req_path.read_bytes()).hexdigest()
+                    matching_snapshot["build_receipt_sha256"] = hashlib.sha256(build_receipt.read_bytes()).hexdigest()
+                    put_json(snapshot_path, matching_snapshot)
+                    rejected_capture = out / (label + "-capture-must-not-exist.json")
+                    code, _, error = invoke([
+                        "capture", *base_args, "--snapshot", str(rejected_capture),
+                    ], 1003.0)
+                    self.assertEqual(code, 1, error)
+                    self.assertFalse(rejected_capture.exists())
+                    rejected_check(label)
+                finally:
+                    for path, data in preserved.items():
+                        path.write_bytes(data)
+
+            inner_mutations = (
+                ("candidate-root-build", "build", [str(lake), "build", "CollatzCandidates"]),
+                ("version-instead-of-build", "build", [str(lake), "--version"]),
+                ("different-audit-probe", "audit", [str(lake), "env", "lean", str(out / "Other.lean")]),
+                ("replay-without-verbose", "replay", [str(lake), "env", "leanchecker", "Collatz"]),
+                ("fresh-replay-plan", "replay", [str(lake), "env", "leanchecker", "--fresh", "-v", "Collatz"]),
+                ("different-replay-lake", "replay",
+                 [str(base / "OTHER_DO_NOT_EXECUTE_lake"), "env", "leanchecker", "-v", "Collatz"]),
+            )
+            for label, stage, command in inner_mutations:
+                with self.subTest(case="edited inner command and matching receipt", mutation=label):
+                    tampered = copy.deepcopy(req)
+                    tampered["inner_commands"][stage] = command
+                    bounded = tampered["bounded_commands"][stage]
+                    prefix_end = bounded.index("--") + 1
+                    tampered["bounded_commands"][stage] = bounded[:prefix_end] + command
+                    rejected_request_plan(label, tampered)
+
+            bounded_mutations = (
+                ("unwrapped-build", "build", None, None),
+                ("foreign-runner", "audit", 1, str(root / "tools/run_lean_command.py")),
+                ("wrong-coordinator", "build", 3, str(root)),
+                ("wrong-workdir", "replay", 5, str(coordinator / "lean")),
+                ("different-bounded-role", "audit", 7, "researcher"),
+                ("different-bounded-python", "replay", 0, str(base / "OTHER_DO_NOT_EXECUTE_python")),
+            )
+            for label, stage, index, value in bounded_mutations:
+                with self.subTest(case="edited bounded runner plan", mutation=label):
+                    tampered = copy.deepcopy(req)
+                    if index is None:
+                        tampered["bounded_commands"][stage] = tampered["inner_commands"][stage]
+                    else:
+                        tampered["bounded_commands"][stage][index] = value
+                    rejected_request_plan(label, tampered)
+            with self.subTest(case="bounded replay command omitted"):
+                tampered = copy.deepcopy(req)
+                del tampered["bounded_commands"]["replay"]
+                rejected_request_plan("missing-bounded-replay", tampered)
+
+            for field, value in (("declared_toolchain", "leanprover/lean4:SYNTHETIC_CHANGED"),
+                                 ("declared_mathlib_revision", "0" * 40)):
+                with self.subTest(case="declared dependency pin edited", field=field):
+                    tampered = copy.deepcopy(req)
+                    tampered[field] = value
+                    rejected_request_plan("changed-" + field, tampered)
+
+            pin_mutations = (
+                ("lean/lean-toolchain", "leanprover/lean4:SYNTHETIC_CHANGED\n"),
+                ("lean/lake-manifest.json", json.dumps({"packages": [
+                    {"name": "mathlib", "rev": "0" * 40},
+                ]}) + "\n"),
+            )
+            for relative, changed_bytes in pin_mutations:
+                with self.subTest(case="current pin changed with refreshed revision and input hashes", pin=relative):
+                    try:
+                        put(root / relative, changed_bytes)
+                        local_git("add", relative)
+                        local_git("-c", "commit.gpgsign=false", "-c", "core.hooksPath=/dev/null",
+                                  "commit", "--quiet", "-m", "synthetic changed dependency pin")
+                        tampered = copy.deepcopy(req)
+                        tampered["run_revision"] = local_git("rev-parse", "HEAD")
+                        # Neutralize the pre-existing clean-revision/input-hash
+                        # checks. The pinned value must be rechecked on disk.
+                        with mock.patch.object(checker.subprocess, "run", side_effect=forbid_lean_and_runner):
+                            tampered["inputs"] = checker.source_snapshot(root, tampered["entries"])
+                        self.assertNotEqual(tampered["inputs"][relative], req["inputs"][relative])
+                        rejected_request_plan("changed-current-" + Path(relative).name, tampered)
+                    finally:
+                        # This repository is created solely inside this test's
+                        # TemporaryDirectory; no user checkout is touched.
+                        local_git("reset", "--hard", run_revision)
 
             with self.subTest(case="audit before pre-audit artifact capture"):
                 original = audit_receipt.read_bytes()

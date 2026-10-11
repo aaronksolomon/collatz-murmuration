@@ -22,7 +22,7 @@
     },
     {
       "agent": "LARCH1",
-      "commit": "6e07f826b0fa63b440428d434980b33e59aae809",
+      "commit": "1bd6c8fec0f35d805623a569fc6a5d125d3c484d",
       "files": [
         "lean/CollatzCandidates/Profiles.lean",
         "lean/CollatzCandidates/Quotient.lean",
