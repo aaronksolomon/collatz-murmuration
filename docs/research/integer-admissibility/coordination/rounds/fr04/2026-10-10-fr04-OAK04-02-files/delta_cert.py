@@ -9,7 +9,7 @@ Bstar=F(21218888209,10)
 N=100
 
 def log_bounds(q):
-    part=sum((2*q**(2*j+1)/F(2*j+1)) for j in range(N),F(0))
+    part=sum((2*q**(2*j+1)/F(2*j+1) for j in range(N)), F(0))
     rem=(2*q**(2*N+1))/((2*N+1)*(1-q*q))
     return part,part+rem
 
