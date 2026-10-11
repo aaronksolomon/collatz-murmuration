@@ -1,0 +1,22 @@
+ORCA14/03 independent exact BISON14-C1 audit: ALL ASSERTIONS PASSED
+u,n,z,D 17 27 10 5077565
+outgoing actual accelerated T(X) [263, 395, 593, 445, 167, 251, 377, 283, 425, 83, 125, 47, 71, 107, 161, 121, 91]
+outgoing valuations [1, 1, 1, 2, 3, 1, 1, 2, 1, 3, 1, 3, 1, 1, 1, 2, 2]
+false indexed edges unrotated [8, 16]
+two seam actual/assigned values 425 221 91 175
+product seam equality 38675 38675
+canonical rotation 12
+canonical X (47, 71, 107, 161, 121, 175, 263, 395, 593, 445, 167, 251, 377, 283, 221, 83, 125)
+canonical e (1, 1, 1, 2, 2, 1, 1, 1, 2, 3, 1, 1, 2, 1, 3, 1, 3)
+canonical ordinary heights [0, 0, 1, 1, 1, 0, 1, 2, 2, 2, 0, 1, 2, 1, 2, 0, 1, 0]
+canonical false indexed edges [4, 13]
+mechanical numerator,D 548440271 5077565
+all cap margins [858234987, 736373427, 1650461629, 1376273119, 1579375719, 208306667, 858361489, 2381883993, 1376526123, 2128005743, 248927187, 919292269, 2473280163, 756810189, 3265380303, 675442647, 1559065459]
+min cap margin 208306667 at phase 5
+canonical rho, D*x0, difference 300148531 238645555 61502976
+displacement signs +,- 9 8
+P1,P2,A1,A2,B1,B2 8192 16384 19683 6561 37075 40963
+noncanonical d,dprime, product 78775 19279 1518703225
+canonical d,dprime 40963 37075
+basin min 47 > 2^71? False
+physical large-cycle source guard u>=512? False
