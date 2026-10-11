@@ -1,0 +1,128 @@
+{
+  "complete": true,
+  "counts": {
+    "K_basin": 0,
+    "balanced": 1,
+    "canonical_words": 21,
+    "cap": 0,
+    "cap_3free_distinct_gt1": 0,
+    "cap_3free_distinct_gt1_rootmin": 0,
+    "cap_3free_distinct_gt1_rootmin_underM": 0,
+    "cuts": 137,
+    "divisors_tested": 943,
+    "noncanonical_balanced": 1
+  },
+  "elapsed_sec": 0.00155,
+  "known_prior": {
+    "D": 13,
+    "K_basin": false,
+    "a": 5,
+    "b": 1,
+    "canonical": false,
+    "cap": false,
+    "cap_prime_distinct": false,
+    "capmin_diff": -441,
+    "cut": 2,
+    "d": 145,
+    "dprime": 1,
+    "e": [
+      1,
+      1,
+      2,
+      1,
+      3
+    ],
+    "max_height": 1,
+    "n": 8,
+    "rootmin": false,
+    "states": [
+      55,
+      83,
+      25,
+      19,
+      29
+    ],
+    "u": 5,
+    "upper_root": false,
+    "w": 11,
+    "x": 55,
+    "y": 25,
+    "z": 125
+  },
+  "python": "3.13.5",
+  "samples": {
+    "first_balanced": {
+      "D": 13,
+      "K_basin": false,
+      "a": 1,
+      "b": 23,
+      "canonical": false,
+      "cap": false,
+      "cap_prime_distinct": false,
+      "capmin_diff": -5199,
+      "cut": 2,
+      "d": 1,
+      "dprime": 115,
+      "e": [
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "max_height": 0,
+      "n": 8,
+      "rootmin": true,
+      "states": [
+        11,
+        17,
+        299,
+        449,
+        337
+      ],
+      "u": 5,
+      "upper_root": true,
+      "w": 253,
+      "x": 11,
+      "y": 299,
+      "z": 13
+    },
+    "first_noncanonical": {
+      "D": 13,
+      "K_basin": false,
+      "a": 1,
+      "b": 23,
+      "canonical": false,
+      "cap": false,
+      "cap_prime_distinct": false,
+      "capmin_diff": -5199,
+      "cut": 2,
+      "d": 1,
+      "dprime": 115,
+      "e": [
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "max_height": 0,
+      "n": 8,
+      "rootmin": true,
+      "states": [
+        11,
+        17,
+        299,
+        449,
+        337
+      ],
+      "u": 5,
+      "upper_root": true,
+      "w": 253,
+      "x": 11,
+      "y": 299,
+      "z": 13
+    }
+  },
+  "scope": "binary e, u=5..9, canonical, gcd(u,n-u)=1, D>0"
+}
