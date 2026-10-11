@@ -1,0 +1,49 @@
+{
+  "agent": "LCYCLE1",
+  "cache_roots": [],
+  "commands": [],
+  "dependencies": [],
+  "diagnostic_truncated": false,
+  "error": "owner files and explicit targets are required",
+  "evidence_kind": "candidate-compiler-feedback",
+  "finished_at": "2026-10-11T03:19:36.541548+00:00",
+  "full_log": "USER_HOME/work/Collatz_Project/Collatz_Project/feedback/report.log",
+  "infrastructure_commit": "df22432ebdb6320c120f7f9c8b5a6e7f389ce9ee",
+  "limits": {
+    "lean_threads": 1,
+    "rss_mib": 4096,
+    "seconds_per_command": 600
+  },
+  "manifest_blob": "c1f7e1f780c22bf171840ba61aa91c75714befc9",
+  "manifest_sha256": "862a0a40ed8bdb94a4ff2d41c54c4e95e0ce629bea517b82d1717bea621beca4",
+  "mode": "candidate",
+  "pins": {
+    "lean": "leanprover/lean4:v4.34.1",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612"
+  },
+  "plan": {
+    "agent": "LCYCLE1",
+    "dependencies": [
+      {
+        "agent": "LWORD1",
+        "commit": "7c93334ad2c8ab926b6e430e961df32cfd9ed12e",
+        "files": [
+          "lean/CollatzCandidates/Words.lean"
+        ]
+      }
+    ],
+    "files": [],
+    "schema_version": 1,
+    "targets": []
+  },
+  "run_attempt": "1",
+  "run_id": "38107995780",
+  "schema_version": 2,
+  "source_branch": "lean01/lcycle1",
+  "source_commit": "3990713813fecee6160e2a768c76274875bd49ff",
+  "source_files": [],
+  "started_at": "2026-10-11T03:19:36.537462+00:00",
+  "status": "not_ready",
+  "targets": [],
+  "workflow_commit": "3990713813fecee6160e2a768c76274875bd49ff"
+}
