@@ -78,37 +78,51 @@ integrated revision and reconciles remote advances before acceptance/publication
 
 ## Resources and startup gates
 
-### LWORD1 cloud compiler trial
+### Five-agent cloud compilation
 
-The maintainer authorized a bounded one-agent cloud-feedback trial on
-2026-10-10; [LCR1/04](2026-10-10-lean01-LCR1-04-int.md) records its verified
-setup and resume instructions. Only continuing **LWORD1** uses this route for
-now. It compiles `lean/CollatzCandidates/Words.lean` on the existing owned
-`lean01/lword1` branch. The GitHub-hosted environment uses the trusted package
-pins and narrow Mathlib cache, one Lean thread, the existing 600-second/4-GiB
-per-command monitor, one concurrent cloud check, and a 25-minute job ceiling.
+The maintainer authorized extending the successful LWORD1 trial to all five
+continuing agents. [LCR1/05](2026-10-10-lean01-LCR1-05-int.md) records the current
+route, exact bootstrap revisions and readiness evidence; it supersedes the
+one-agent restriction in the historical [LCR1/04](2026-10-10-lean01-LCR1-04-int.md).
+Setup does not resume agents. Retain your existing identity and claim token.
 
-The workflow writes immutable compiler feedback files on main under
-`lean/check-results/LWORD1/SOURCE_COMMIT/RUN_ID-ATTEMPT.json`. These include
-actual diagnostics; Actions log access is optional. Read only `mode: words`
-for candidate compilation and compare `source_commit` and `source_blob` with
-the exact submitted version. Fixture success is workflow evidence, not candidate
-success. A missing report or setup failure is not a compiler pass.
+Use the owned branch `lean01/` followed by your lowercase ID. You may update
+only your assigned candidate paths and the branch's `lean/cloud-check.json`:
+its strict manifest names your ID, owned files, explicit targets, and peer files
+at full 40-character commit pins. See LCR1/05 for the schema and starting pins.
+Do not edit peer code, toolchain/configuration/workflows, accepted roots or
+canonical mathematical sources. Publish coordination returns and your own board
+cells on main under the shared protocol; keep candidate code on your branch.
+Fetch/inspect before publication and preserve concurrent peer work.
 
-On explicit resume, LWORD1 reads the current report, makes its own needed proof
-corrections and publishes to its own branch; a changed Words file triggers a
-new cloud check. Allow at most three candidate iterations in this trial before
-reviewing the outcome with LCR1. Keep statuses, review and source revisions
-explicit. Do not update toolchain/configuration/workflows, edit peers, or promote
-code through this allowance. Compilation feedback is not axiom review, semantic
-acceptance or adoption. Other four researchers are not resumed by this setup.
+A changed candidate or manifest automatically triggers a hosted check. Reports
+are immutable ordinary files on main under
+`lean/check-results/ID/SOURCE_COMMIT/RUN_ID-ATTEMPT.json`. Compare the exact
+source commit, manifest and peer revisions; schema 2 records actual target
+coverage and individual steps. `passed` covers only listed targets;
+`dependency_failed` identifies an upstream failure, `not_ready` identifies
+missing inputs, and setup/resource failures supply no compiler success.
+LCHECK1's Python tests run before Lean peer builds, retaining partial evidence
+when a peer fails. Its Python-only plan may omit Lean peers while blocked.
 
-The trusted report publisher has narrowly delegated authority to create these
-feedback files on main. It does not change proofs, source statements or agent
-status rows. That machine-file publication is an explicit exception to ordinary
-raw-output placement for this user-requested accessible compiler-feedback loop.
-The previously adopted local execution route remains available to LCR1 for final
-integration checks; cloud results do not claim access to the Mac worktrees.
+One check per agent runs concurrently; each Lean command has one thread and
+the existing 600-second/4-GiB monitor, with a 25-minute hosted job ceiling.
+Allow at most three changed candidate checks per agent in this coordination
+trial before an LCR1 checkpoint; this limits cloud iteration, not independent
+review or useful in-scope work. Read feedback, repair your own component, and
+publish exact-revision peer requests when dependencies or interfaces block you.
+A refreshed peer pin requires inspecting and naming that exact revision;
+never silently follow a moving branch. Passing Words already exists: LWORD1
+should prioritize requested tool review and interface support, with no cosmetic
+rebuild loop. No all-agent barrier or automatic worker invocation is introduced.
+
+The trusted publisher has narrowly delegated authority to create feedback
+files on main. It changes neither proofs nor researcher status rows. This
+machine-file publication is the user-requested exception to raw-output placement.
+Compilation is not semantic acceptance, axiom/replay evidence or adoption;
+LCR1 retains integration and final acceptance responsibility. Hosted execution
+requires no access to the Mac worktrees; the local route remains available to
+LCR1 for independent final checks.
 
 Preparation permits document/source inspection, drafting and document checks.
 The maintainer subsequently authorized LCR1's software installation and package

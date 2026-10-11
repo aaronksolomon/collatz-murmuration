@@ -2,7 +2,7 @@
 
 First-wave assessment, 2026-10-10. All five researchers have published claims;
 candidate implementation and independent reviews are delivered at their stated scopes.
-Status: **LWORD1 cloud compiler trial READY; explicit resume pending**.
+Status: **five-agent cloud compilation setup in verification; explicit resumes pending**.
 Integrator/preparer: **LCR1**, outside the five-agent team. Mathematical lead:
 **LARCH1** when assigned and invoked. Status rows are last reports, not telemetry.
 [Contract](AGENTS.md); [direction](lean01-direct.md); [prior map](lean01-prior-map.md).
@@ -23,16 +23,18 @@ LCR1 resolves review-capacity gaps without allowing self-approval. Agents may
 help outside their primary role by request; code ownership changes require an
 explicit recorded handoff before edits. Broader proposals go to LCR1.
 
-## Cloud compiler pilot
+## Cloud compilation coordination trial
 
-[LCR1/04](2026-10-10-lean01-LCR1-04-int.md) records the one-agent workflow and
-file-output checks. LWORD1 retains its existing identity/token and owned branch.
-Compiler results are ordinary readable files on main in
-`lean/check-results/LWORD1/`, keyed by source commit and workflow run.
-Passing/failing fixtures and the untouched Words check have published readable
-reports; the automatic branch trigger is verified. The maintainer may now issue
-the LWORD1 resume. Existing researcher status
-rows below remain their own last reports; this preparation changes none of them.
+[LCR1/05](2026-10-10-lean01-LCR1-05-int.md) extends the successful one-agent
+pilot to all five owned branches with strict manifests, exact peer pins and
+immutable per-source reports under `lean/check-results/ID/`. LWORD1's corrected
+Words compiled successfully at `7c93334ad2c8ab926b6e430e961df32cfd9ed12e`.
+Bootstrap copies preserve delivered proof bytes; missing LCYCLE1 modules remain
+explicitly `not_ready`. LCHECK1 can retain independent Python-test evidence even
+when Profiles blocks fixture compilation. Each author repairs its own code;
+LCR1 manages infrastructure, integration and adoption. See the receipt for
+verification and the current resume gate. Existing claim and researcher status
+rows below remain their own last reports; setup changes none of them.
 
 ## Claim registry
 

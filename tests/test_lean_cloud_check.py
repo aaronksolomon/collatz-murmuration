@@ -2,14 +2,31 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
+import os
 import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from tools.lean_cloud_check import MAX_REPORT_BYTES, SOURCE, finalize, initialize, run
+from tools.lean_cloud_check import (
+    MANIFEST,
+    MAX_REPORT_BYTES,
+    OWNERS,
+    PYTHON_TEST_PROGRAM,
+    SOURCE,
+    NotReadyError,
+    blob_sha,
+    cache_roots,
+    fetch_peer,
+    finalize,
+    initialize,
+    run,
+    validate_plan,
+)
 
 
 class CloudCheckTests(unittest.TestCase):
@@ -189,6 +206,297 @@ class CloudCheckTests(unittest.TestCase):
         argv = report["commands"][0]["argv"]
         self.assertIn("researcher", argv)
         self.assertIn(str(self.infra), argv)
+
+
+class TeamCloudCheckTests(CloudCheckTests):
+    def write_plan(
+        self,
+        agent: str = "LCYCLE1",
+        files: list[str] | None = None,
+        targets: list[str] | None = None,
+        dependencies: list[dict] | None = None,
+    ) -> dict:
+        files = files if files is not None else list(OWNERS[agent])
+        targets = (
+            targets
+            if targets is not None
+            else [path.removeprefix("lean/").removesuffix(".lean").replace("/", ".") for path in files]
+        )
+        dependencies = (
+            dependencies if dependencies is not None else [{"agent": "LWORD1", "commit": "c" * 40, "files": [SOURCE]}]
+        )
+        plan = {"schema_version": 1, "agent": agent, "files": files, "targets": targets, "dependencies": dependencies}
+        for path in files:
+            candidate = self.source / path
+            candidate.parent.mkdir(parents=True, exist_ok=True)
+            if path.endswith(".lean"):
+                candidate.write_text("import CollatzCandidates.Words\nimport Mathlib.Data.Nat.GCD.Basic\n")
+            else:
+                candidate.write_text("# original candidate Python\n")
+        (self.source / MANIFEST).write_text(json.dumps(plan))
+        self.source_sha = self.commit(self.source)
+        return plan
+
+    def team_init(self, agent: str = "LCYCLE1") -> dict:
+        with patch("tools.lean_cloud_check.fetch_peer", return_value=(self.bytes, blob_sha(self.bytes))):
+            return initialize(self.infra, self.source, self.output, self.sha, "12", "1", "candidate", agent)
+
+    def test_team_builds_pinned_dependencies_first(self) -> None:
+        plan = self.write_plan()
+        report = self.team_init("lcycle1")
+        self.assertEqual(report["schema_version"], 2)
+        self.assertEqual(report["status"], "setup_pending")
+        self.assertEqual(report["manifest_sha256"], hashlib.sha256((self.source / MANIFEST).read_bytes()).hexdigest())
+        self.assertEqual(report["dependencies"][0]["commit"], "c" * 40)
+        self.assertEqual(report["cache_roots"], ["Mathlib.Data.Nat.Basic", "Mathlib.Data.Nat.GCD.Basic"])
+        with patch("tools.lean_cloud_check.execute", return_value=0) as execute:
+            report = run(self.infra, self.source, self.output)
+        self.assertEqual(report["status"], "passed")
+        self.assertEqual(execute.call_args_list[2].args[-1], ["lake", "build", "+CollatzCandidates.Words"])
+        self.assertEqual(
+            execute.call_args_list[3].args[-1], ["lake", "build", *["+" + target for target in plan["targets"]]]
+        )
+        self.assertEqual((self.infra / SOURCE).read_bytes(), self.bytes)
+        for path in plan["files"]:
+            self.assertEqual((self.infra / path).read_bytes(), (self.source / path).read_bytes())
+
+    def test_dependency_failure_distinct_from_owner_failure(self) -> None:
+        self.write_plan()
+        self.team_init()
+        with patch("tools.lean_cloud_check.execute", side_effect=[0, 0, 1]) as execute:
+            report = run(self.infra, self.source, self.output)
+        self.assertEqual(report["status"], "dependency_failed")
+        self.assertEqual(execute.call_count, 3)
+        self.team_init()
+        with patch("tools.lean_cloud_check.execute", side_effect=[0, 0, 0, 1]):
+            report = run(self.infra, self.source, self.output)
+        self.assertEqual(report["status"], "failed")
+
+    def test_empty_target_and_missing_owned_file_are_not_ready(self) -> None:
+        self.write_plan(files=[], targets=[])
+        report = self.team_init()
+        self.assertEqual(report["status"], "not_ready")
+        self.write_plan()
+        (self.source / OWNERS["LCYCLE1"][0]).unlink()
+        report = self.team_init()
+        self.assertEqual(report["status"], "not_ready")
+        with patch("tools.lean_cloud_check.execute") as execute:
+            self.assertEqual(run(self.infra, self.source, self.output)["status"], "not_ready")
+        execute.assert_not_called()
+
+    def test_rejects_unowned_files_peer_pins_and_duplicate_paths(self) -> None:
+        plan = self.write_plan()
+        cases = [
+            {**plan, "files": [SOURCE]},
+            {**plan, "files": plan["files"] * 2},
+            {**plan, "targets": ["Collatz"]},
+            {**plan, "dependencies": [{"agent": "LCYCLE1", "commit": "c" * 40, "files": [SOURCE]}]},
+            {**plan, "dependencies": [{"agent": "OTHER", "commit": "c" * 40, "files": [SOURCE]}]},
+            {**plan, "dependencies": [{"agent": "LWORD1", "commit": "short", "files": [SOURCE]}]},
+            {**plan, "dependencies": [{"agent": "LWORD1", "commit": "c" * 40, "files": [SOURCE, SOURCE]}]},
+            {**plan, "dependencies": [{"agent": "LWORD1", "commit": "c" * 40, "files": ["lean/lakefile.toml"]}]},
+        ]
+        for case in cases:
+            with self.subTest(case=case), self.assertRaises(ValueError):
+                validate_plan(case, "LCYCLE1")
+        with self.assertRaises(NotReadyError):
+            validate_plan({**plan, "dependencies": []}, "LCYCLE1")
+
+    def test_peer_staged_bytes_tampering_rejected_without_fetch_in_run(self) -> None:
+        self.write_plan()
+        self.team_init()
+        (self.output.with_suffix(".inputs") / SOURCE).write_bytes(b"tampered")
+        with patch("tools.lean_cloud_check.execute") as execute, patch("tools.lean_cloud_check.fetch_peer") as fetch:
+            report = run(self.infra, self.source, self.output)
+        self.assertEqual(report["status"], "setup_failed")
+        execute.assert_not_called()
+        fetch.assert_not_called()
+
+    def test_lcheck_python_executes_before_peer_compilation(self) -> None:
+        dependencies = [
+            {"agent": "LWORD1", "commit": "c" * 40, "files": [SOURCE]},
+            {"agent": "LARCH1", "commit": "d" * 40, "files": ["lean/CollatzCandidates/Profiles.lean"]},
+        ]
+        files = list(OWNERS["LCHECK1"])
+        targets = [
+            "python-tests",
+            "CollatzCandidates.Validation.WordsFixtures",
+            "CollatzCandidates.Validation.ProfileFixtures",
+        ]
+        self.write_plan("LCHECK1", files, targets, dependencies)
+        self.team_init("LCHECK1")
+        with patch("tools.lean_cloud_check.execute", side_effect=[0, 0, 0, 1]) as execute:
+            report = run(self.infra, self.source, self.output)
+        self.assertEqual(report["status"], "dependency_failed")
+        self.assertEqual(report["python_tests"]["status"], "passed")
+        self.assertEqual(execute.call_args_list[0].kwargs["workdir"], self.infra / "CandidateTools")
+        self.assertEqual(
+            (self.infra / "CandidateTools/tools/check_acceptance.py").read_bytes(),
+            (self.source / "tools/check_acceptance.py").read_bytes(),
+        )
+
+    def test_narrow_import_roots_exclude_comments_and_core(self) -> None:
+        roots = cache_roots(
+            [
+                (
+                    "example.lean",
+                    b"/- import Mathlib /- nested -/ -/\nimport Lean.Elab.Tactic.Omega\n"
+                    b"import Init.Data.Nat.Basic\nimport Mathlib.Data.Nat.Basic -- Mathlib.Tactic\n",
+                )
+            ]
+        )
+        self.assertEqual(roots, ["Mathlib.Data.Nat.Basic"])
+        for umbrella in (b"import Mathlib\n", b"import Mathlib.Tactic\n"):
+            with self.assertRaises(ValueError):
+                cache_roots([("example.lean", umbrella)])
+
+    def test_python_only_checker_needs_no_lean_dependencies_or_commands(self) -> None:
+        self.write_plan(
+            "LCHECK1",
+            files=["tools/check_acceptance.py", "tests/test_check_acceptance.py"],
+            targets=["python-tests"],
+            dependencies=[],
+        )
+        report = self.team_init("LCHECK1")
+        self.assertEqual(report["status"], "setup_pending")
+        self.assertEqual(report["dependencies"], [])
+        self.assertEqual(report["cache_roots"], [])
+        with patch("tools.lean_cloud_check.execute", return_value=0) as execute:
+            report = run(self.infra, self.source, self.output)
+        self.assertEqual(report["status"], "passed")
+        self.assertEqual(report["python_tests"]["status"], "passed")
+        self.assertEqual(execute.call_count, 1)
+        self.assertNotIn("lake", execute.call_args.args[-1])
+        self.assertEqual(execute.call_args.kwargs["workdir"], self.infra / "CandidateTools")
+
+    def test_zero_discovered_python_tests_fail(self) -> None:
+        self.write_plan(
+            "LCHECK1",
+            files=["tools/check_acceptance.py", "tests/test_check_acceptance.py"],
+            targets=["python-tests"],
+            dependencies=[],
+        )
+        self.team_init("LCHECK1")
+        # Execute the trusted test program itself; the platform sandbox blocks ps
+        # used by the RSS supervisor, whose limits are verified separately.
+        result = subprocess.run(
+            [sys.executable, "-c", PYTHON_TEST_PROGRAM],
+            cwd=self.source,
+            capture_output=True,
+            text=True,
+            check=False,
+            timeout=10,
+        )
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("zero tests", result.stderr)
+        with patch("tools.lean_cloud_check.execute", return_value=result.returncode) as execute:
+            report = run(self.infra, self.source, self.output)
+        self.assertEqual(report["status"], "failed")
+        self.assertEqual(report["failed_stage"], "python-tests")
+        self.assertEqual(execute.call_count, 1)
+        self.assertEqual(execute.call_args.args[-1], [sys.executable, "-c", PYTHON_TEST_PROGRAM])
+
+    def test_optional_cycle_dependencies_build_in_topological_order(self) -> None:
+        from tools.lean_cloud_check import candidate_build_commands
+
+        word = {"agent": "LWORD1", "commit": "a" * 40, "files": [SOURCE]}
+        cycle = {"agent": "LCYCLE1", "commit": "b" * 40, "files": list(OWNERS["LCYCLE1"])}
+        arch = {"agent": "LARCH1", "commit": "c" * 40, "files": list(OWNERS["LARCH1"])}
+        reuse = {"agent": "LREUSE1", "commit": "d" * 40, "files": ["lean/CollatzCandidates/Incoming.lean"]}
+        plan = self.write_plan("LARCH1", dependencies=[cycle, word])
+        validate_plan(plan, "LARCH1")
+        plan = self.write_plan(
+            "LCHECK1", files=list(OWNERS["LCHECK1"]), targets=["python-tests"], dependencies=[reuse, arch, cycle, word]
+        )
+        validate_plan(plan, "LCHECK1")
+        report = {
+            "cache_roots": [],
+            "targets": plan["targets"],
+            "source_files": [{"path": path} for path in plan["files"]],
+            "dependencies": [
+                {**dependency, "files": [{"path": path} for path in dependency["files"]]}
+                for dependency in plan["dependencies"]
+            ],
+        }
+        commands = candidate_build_commands(report)
+        builds = [command for stage, command in commands if stage == "dependency-build"]
+        self.assertEqual(
+            builds,
+            [
+                ["lake", "build", "+CollatzCandidates.Words"],
+                ["lake", "build", "+CollatzCandidates.Cycles", "+CollatzCandidates.Rooting"],
+                [
+                    "lake",
+                    "build",
+                    "+CollatzCandidates.Profiles",
+                    "+CollatzCandidates.Quotient",
+                    "+CollatzCandidates.Endpoint",
+                ],
+                [
+                    "lake",
+                    "build",
+                    "+CollatzCandidates.Incoming",
+                ],
+            ],
+        )
+
+    def test_fetch_peer_authenticates_pinned_contents_without_logging_credentials(self) -> None:
+        import base64
+        import io
+        from urllib.error import HTTPError
+
+        payload = json.dumps(
+            {
+                "type": "file",
+                "path": SOURCE,
+                "encoding": "base64",
+                "content": base64.b64encode(self.bytes).decode(),
+                "sha": blob_sha(self.bytes),
+            }
+        ).encode()
+        with (
+            patch.dict(os.environ, {"GH_TOKEN": "test-secret"}),
+            patch("tools.lean_cloud_check.urllib.request.urlopen", return_value=io.BytesIO(payload)) as request,
+        ):
+            self.assertEqual(fetch_peer("owner/repo", "c" * 40, SOURCE), (self.bytes, blob_sha(self.bytes)))
+        self.assertEqual(
+            request.call_args.args[0].full_url,
+            f"https://api.github.com/repos/owner/repo/contents/{SOURCE}?ref=" + "c" * 40,
+        )
+        for code, exception in ((404, NotReadyError), (403, ValueError)):
+            with (
+                patch.dict(os.environ, {"GH_TOKEN": "test-secret"}),
+                patch(
+                    "tools.lean_cloud_check.urllib.request.urlopen",
+                    side_effect=HTTPError("url", code, "test-secret", {}, None),
+                ),
+                self.assertRaises(exception) as caught,
+            ):
+                fetch_peer("owner/repo", "c" * 40, SOURCE)
+            self.assertNotIn("test-secret", str(caught.exception))
+
+    def test_import_modifiers_and_legacy_modes_have_clear_identity(self) -> None:
+        roots = cache_roots([("example.lean", b"public import Mathlib.Data.Nat.Basic\nmeta import Lean\n")])
+        self.assertEqual(roots, ["Mathlib.Data.Nat.Basic"])
+        for mode in ("words", "smoke-pass", "smoke-fail"):
+            with self.assertRaises(ValueError):
+                initialize(self.infra, self.source, self.output, self.sha, "12", "1", mode, "LCYCLE1")
+        self.write_plan()
+        self.assertEqual(self.team_init("LEAN01/LCYCLE1")["agent"], "LCYCLE1")
+
+    def test_execute_does_not_inherit_tokens(self) -> None:
+        from tools.lean_cloud_check import execute
+
+        report = self.init()
+        with (
+            patch.dict(os.environ, {"GH_TOKEN": "sensitive", "GITHUB_TOKEN": "sensitive"}),
+            patch("tools.lean_cloud_check.subprocess.run", side_effect=self.fake_command([0])) as process,
+        ):
+            execute(self.infra, self.output, report, ["lake", "env", "lean", "--version"])
+        environment = process.call_args.kwargs["env"]
+        self.assertNotIn("GH_TOKEN", environment)
+        self.assertNotIn("GITHUB_TOKEN", environment)
+        self.assertNotIn("sensitive", self.output.read_text())
 
 
 if __name__ == "__main__":

@@ -76,17 +76,25 @@ successful compilation alone does not establish semantic fidelity.
 
 ## Team work
 
-The bounded LWORD1 cloud trial uses
-[candidate checks](../.github/workflows/lean-candidate.yml) on the agent's
-`lean01/lword1` branch. Compiler stdout/stderr and exact revision metadata are
-published as immutable JSON files on main under `lean/check-results/LWORD1/`.
-Full diagnostic files are also retained as Actions artifacts. The separate
-[report publisher](../.github/workflows/lean-candidate-report.yml) runs trusted
-main code and never executes candidate Lean. Only `Words.lean` is copied into
-the trusted pinned package for this trial. Read the exact source-commit report,
-not merely the most recent passing fixture. See
-[LCR1/04](../docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-10-lean01-LCR1-04-int.md)
-for the resume boundary and tested feedback path.
+The bounded five-agent cloud route uses
+[candidate checks](../.github/workflows/lean-candidate.yml) on each owned
+`lean01/<lowercase-ID>` branch. A strict `lean/cloud-check.json` manifest lists
+owned candidate files, explicit Lean modules or `python-tests`, and peer files
+at full commit pins. Trusted main infrastructure validates ownership and stages
+only these exact sources into the pinned package; candidate package/workflow
+configuration is not an execution input. Module dependencies build first.
+LCHECK1's candidate Python tests run independently before Lean dependencies.
+
+Immutable schema-2 reports on main under `lean/check-results/ID/` retain stdout,
+stderr, target coverage, source and manifest identity, pinned peer revisions and
+per-step outcomes. Full diagnostics are also Actions artifacts. The separate
+[report publisher](../.github/workflows/lean-candidate-report.yml) uses trusted
+main code, authenticates revisions and creates files without executing candidate
+code. Read the exact source report; partial tests, fixtures, missing inputs and
+upstream failures do not establish complete candidate success. See
+[LCR1/05](../docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-10-lean01-LCR1-05-int.md)
+for ownership, manifests, bootstrap revisions, limits and resume readiness.
+The historical LWORD1 schema-1 reports remain readable.
 
 [LEAN01 coordination](../docs/research/integer-admissibility/coordination/rounds/lean01/lean01-direct.md)
 owns the initial pilot assignments and launch gates. LCR1 owns integration,
