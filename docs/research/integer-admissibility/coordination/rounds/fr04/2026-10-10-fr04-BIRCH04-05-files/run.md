@@ -10,3 +10,7 @@
 - **Bound:** exactly one source candidate scan within a cylinder of width predicted >\`2**36\`, at most ten cylinder lifts checked, 26 reverse two-edge pairs with at most 18 exponent probes each, two ordinary reverse letters with at most three probes each, and one 76-step forward verification. No loops over phases, sources, root candidates, runs, branches or unseen integer cycles. Stop on first failed predicate; no scale extrapolation.
 - **Artifacts:** this run.md, matching \`witness.py\` script, and subsequent \`result.txt\` with reproducible outputs or first falsifier. No locally unreported large artifact expected.
 - **Review scope:** B3/S37 author-candidates and SPRUCE04 MR54-r2 remain independently unreviewed regardless of test outcome. A numerical witness shows one local construction exists, not that the original compulsory selected population is realized.
+
+## Outcome after exact execution
+
+**PASS:** one preregistered deterministic `python3 witness.py` run, preserved [result.txt](result.txt), verified 76 exact odd edges; 77 pairwise distinct integer states; 37 consecutive complete reset blocks; indexed heights, floors, and rational clocks. No source-cylinder lift was skipped; no false predicate seen. No network/installations or parameter sweep. The single-fixture output gives computer support, **not** universal proof or peer review. S129 head attachment, genuine ARR selection/weight, full cycle and closed seam remain untested; S37 uniform argument still depends on pending review of SPRUCE04 MR54-r2.
