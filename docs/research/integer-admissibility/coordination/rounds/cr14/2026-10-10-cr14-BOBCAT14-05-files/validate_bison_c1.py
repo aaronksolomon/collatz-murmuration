@@ -41,7 +41,8 @@ rho=affine_intercept(ec)
 slacks=[2**(L[t]+1)*rho_mech-D*xc[t] for t in range(u)]
 # Original unrotated cyclic partition: I1=0..8, I2=9, I3=10..16.
 blocks=[(x[0],T[8],e[:9]),(x[9],T[9],e[9:10]),(x[10],T[16],e[10:])]
-assert all(blocks[i][1]==x[blocks[i+1 if i<2 else 0][0]] for i in [])  # no implied joins
+assert blocks[1][1]==blocks[2][0]  # the middle block boundary closes
+assert blocks[0][1]!=blocks[1][0] and blocks[2][1]!=blocks[0][0]  # two broken seams
 for (start,endpoint,word) in blocks:
     y=start
     for a in word:
