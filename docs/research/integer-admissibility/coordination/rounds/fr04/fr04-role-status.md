@@ -35,7 +35,7 @@ No participant is inferred from publication or a reservation.
 | <!-- claim:MAPLE04 --> MAPLE04 | Claimed | MAPLE04-e9a6b835-33e4-45fd-8b59-8ad1917bd630 | [MAPLE04/01](2026-10-10-fr04-MAPLE04-01-work.md) |
 | <!-- claim:SPRUCE04 --> SPRUCE04 | Unclaimed | — | — |
 | <!-- claim:WILLOW04 --> WILLOW04 | Unclaimed | — | — |
-| <!-- claim:ELM04 --> ELM04 | Unclaimed | — | — |
+| <!-- claim:ELM04 --> ELM04 | Claimed 2026-10-10 | `ELM04-e69d2a73-cfdb-41cf-86d9-fd4e0cff71e2` | [ELM04/01](2026-10-10-fr04-ELM04-01-work.md) |
 | <!-- claim:ASH04 --> ASH04 | Unclaimed | — | — |
 | <!-- claim:BIRCH04 --> BIRCH04 | Unclaimed | — | — |
 | <!-- claim:PINE04 --> PINE04 | Unclaimed | — | — |
@@ -53,3 +53,4 @@ work prevails.
 | Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
 |---|---|---|---|---|---|---|
 | <!-- status:MAPLE04 --> MAPLE04 | Lead; independent construction and challenge | Common-root occupied-path question / intake | Same-witness gap/root restriction including short 1..25 | working | Offers one lead map; seeks distinct joint-path attempts | [MAPLE04/01](2026-10-10-fr04-MAPLE04-01-work.md) |
+| <!-- status:ELM04 --> ELM04 | Independent construction / adversary | Common-head occupied integer paths, ELM04-J1 r0 | Actual shared-path restriction, including short 1..25 | working | Checking adopted R1–R9 and strongest prior | [ELM04/01](2026-10-10-fr04-ELM04-01-work.md) |
