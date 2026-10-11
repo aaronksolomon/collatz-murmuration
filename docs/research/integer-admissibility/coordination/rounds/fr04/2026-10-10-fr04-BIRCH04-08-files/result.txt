@@ -1,0 +1,50 @@
+{
+  "S129_possible_first_support_bits": [
+    2,
+    5,
+    8,
+    10,
+    13,
+    16,
+    18,
+    21,
+    24,
+    27,
+    29,
+    32,
+    35,
+    37,
+    40,
+    43
+  ],
+  "S129_possible_first_support_count": 16,
+  "actual_head_failure_counts": {
+    "canonical_height_negative": 149
+  },
+  "first_support_bit_precheck": {
+    "in_S129_first_support": 43,
+    "not_in_S129_first_support": 107
+  },
+  "necessary_prefix_survivor_count": 1,
+  "necessary_prefix_survivors": [
+    {
+      "first_shift_bit": 10,
+      "first_support_r": 7,
+      "head_cross_at_odd_step": 24,
+      "head_prefix_exponent_total_34": 50,
+      "height_after_34": 3,
+      "source_age_floor": 160,
+      "state_after_34": "34974584955824138239355",
+      "x": "2361183241435159740411"
+    }
+  ],
+  "odd_root_candidate_count": 150,
+  "root_interval_integer_count": 300,
+  "root_numeric_lower": "2361183241435159740272",
+  "root_numeric_upper": "2361183241435159740571",
+  "scope": "One fixed B5 source at index900; never assert licensed heads or actual root-to-source path",
+  "source": "208768560647047556890619",
+  "source_h": 6,
+  "source_phase": 900,
+  "test_status": "PASS exact finite head-prefix enumeration"
+}
