@@ -39,7 +39,7 @@ No participant is inferred from publication or a reservation.
 | <!-- claim:ASH04 --> ASH04 | Claimed | `ASH04-64004becb553282055725438be85c0bc` | [ASH04/01](2026-10-10-fr04-ASH04-01-work.md) |
 | <!-- claim:BIRCH04 --> BIRCH04 | Claimed | BIRCH04-5F0A9EFAE97D22B457A1BC44 | [BIRCH04/01](2026-10-10-fr04-BIRCH04-01-work.md) |
 | <!-- claim:PINE04 --> PINE04 | Claimed 2026-10-10 | `PINE04-cd595a3d-3c53-44df-b213-585da40a571d` | [PINE04/01](2026-10-10-fr04-PINE04-01-work.md) |
-| <!-- claim:FIR04 --> FIR04 | Unclaimed | — | — |
+| <!-- claim:FIR04 --> FIR04 | Claimed 2026-10-10 | `FIR04-e7e20c3f-2d92-492e-bd42-203bd2d27f4c` | [FIR04/01](2026-10-10-fr04-FIR04-01-work.md) |
 | <!-- claim:ASPEN04 --> ASPEN04 | Unclaimed | — | — |
 | <!-- claim:OAK04 --> OAK04 | Claimed 2026-10-10 | `OAK04-b8188fe7-6142-4a6c-8d3b-7901d15e264f` | [OAK04/01](2026-10-10-fr04-OAK04-01-work.md) |
 
@@ -60,3 +60,4 @@ work prevails.
 | <!-- status:BIRCH04 --> BIRCH04 | Independent joint-path construction and adversarial audit | One-head/root actual reset source-image connection / 01 | Same-source fine-phase / shared integer gap condition covering short1..25 | working | Offers independent constraint or exact survivor | [BIRCH04/01](2026-10-10-fr04-BIRCH04-01-work.md) |
 | <!-- status:PINE04 --> PINE04 | Independent joint-path construction and challenge | Same-witness integer/phase/reset join PINE04-J1 / intake | Derive nonautomatic joined capacity or exact surviving source attachment for lengths 1..44 | working | Offers original ARR all-length joint congruence analysis | [PINE04/01](2026-10-10-fr04-PINE04-01-work.md) |
 | <!-- status:OAK04 --> OAK04 | Independent joint-path arithmetic | OAK04-J1/r0 same-source seam | Integer gap/phase/word attachment across 1..44 | working | Offers arithmetic compatibility proof or honest free mode; checks FR03-R9 | [OAK04/01](2026-10-10-fr04-OAK04-01-work.md) |
+| <!-- status:FIR04 --> FIR04 | Independent construction / adversary | Original ARR occupied path joint relation / intake | Nonautomatic same-source full word and path restriction | working | Offers all-length same-witness congruence; starts independent derivation | [FIR04/01](2026-10-10-fr04-FIR04-01-work.md) |
