@@ -8,3 +8,12 @@
 - **Execution:** local `python3 or notebook Python` standard library, one foreground run, time cap 30 seconds, <200 MB target, no network/external jobs/installation. Command: `python3 orca14_two_seam_probe.py` in scratch directory. Source to be preserved at matching `01-files/orca14_two_seam_probe.py`, outputs at matching `01-files/results.txt` if executed. Halt after 15 full witnesses; detect and disclose incomplete scans if stop reached.
 - **Falsifiers:** no matched divisor pair anywhere; only matching pairs; a matched nonclosing pair whose caps fail; nonclosing cap-valid pair; or discovered error in divisor equivalence. Positive example outside basin is NOT a genuine-cycle candidate. Follow C1/C2a/C2b as appropriate.
 - **Prerecord status:** before numerical execution. Outcomes and full code to be added without altering original prerecord text.
+
+## Executed run / observed outcome (append-only)
+
+- Execution: completed normal foreground Python stdlib enumeration in approximately 0.054 s within 30 s preregistered bound. Scan complete for `5<=u<=8`.
+- Preserved [exact source](orca14_two_seam_probe.py) and [complete output](results.txt); executed source SHA256 `a4f6fb538b79b9d8dfef8782f62c4d1356ddd0bb8bba498521958f145807c644`.
+- 1,039 canonically legal words; 6,882 (word, split) cases; six satisfying integer divisor assignments, all at `u=5,n=8,D=13`, all distinct positive odd 3-coprime, with exactly two failed indexed edges, correct outgoing valuations and exact product. **Zero** satisfies all original phase caps, zero satisfies basin `x_t>2^71`.
+- Main exemplar: `e=(1,1,1,2,3)`, split `p=3`, `x=(95,143,215,17,13)`; true outgoing list `(143,215,323,13,5)`. Three internal indexed edges correct, seams differ, and `323*5=95*17=1615`.
+- Falsifier/result classification: exact two-seam product-integer nonclosure exists, including `a=1,R=1,D=13`, but only **outside** physical cap and basin in this panel. No positive result on hard-domain escape, generic coverage or unbounded families. The divisor factorization is independent symbolic proof work and needs peer audit; the scan is not that proof.
+- Next discriminator: derive exact divisor classification and nearcritical root-distance gap; then test whether cap windows can admit nondistinguished divisors on any rigorously selected hard row without presuming unattained integer profiles. No expansion of numerical scope undertaken here.
