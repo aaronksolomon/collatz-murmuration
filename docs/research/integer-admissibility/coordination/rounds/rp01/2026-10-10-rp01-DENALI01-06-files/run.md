@@ -15,3 +15,13 @@ Assertions/checks (no search beyond the stated rows/k): endpoint zero, legality 
 - **Limit:** at most 12 attempted (row,k) cases; u<=3001, O(u + u*gadget_count) per case, no long/open-ended searches, no downloads/installations/external compute.
 - **Archive:** code, tested rows, activated/skipped cases, counts, first failure or exact passed summaries in this matching files directory.
 - **Explicit inferential limit:** These are legal rational affine words and *not* verified full-D admitted integer cycles; even perfect envelope equality would only corroborate the analytic relaxation theorem.
+
+## Completed execution receipt — following preregistration
+
+- **Preregistration:** committed to main first at `c870d6dd7547092d2b0580236799264a4351ca18`.
+- **Command executed:** `python3 rp01_envelope_probe.py` on local Python 3.13.5 / Linux 6.18.44 x86_64; exact source subsequently archived at [rp01_envelope_probe.py](rp01_envelope_probe.py), commit `0784ab0ad83030afbbbd683f3e4c7479bc6115e1`.
+- **Activation:** 3 rows × 4 heights, all 12 activated; 0 skipped; gadgets 5/10/15.
+- **Outcome:** all preregistered exact algebraic assertions passed: legal bridge, nonnegative gaps summing to z, protected high impulse of v3=k with both sign configurations, >=gadget-count distinct v3=1 internal coefficients, full actual Q-derived signed/valuation DNI-L1 envelope `hatL==L` at every site (including wrap), and strict exact-integer rooted-loss bound.
+- **Nonzero-phase/full-D:** `rho % D != 0` in **all 12** finite cases. Thus no exact integral orbit/cycle is exhibited; the research result remains a narrow legal/rational relaxation.
+- **All case outputs:** [results.md](results.md), commit `a07790e60866e4b54e3dabb494b47e915eb1878d`. No out-of-scope expanded experiment, external compute, package installation or background job.
+- **First failure/falsifier:** none within tested algebraic implications; every example fails the full-D integrality gate, which is separately recorded as an essential missing premise. This does not establish general arithmetic nonattainment.
