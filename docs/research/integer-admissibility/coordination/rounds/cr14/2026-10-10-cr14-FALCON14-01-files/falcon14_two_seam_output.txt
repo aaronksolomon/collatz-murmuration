@@ -1,0 +1,15 @@
+MAX_U 10
+COUNTS
+full_val_edges_product_balanced 1
+integer_root_pairs 37
+legal_primitive_words 77
+nonmatching 1
+nonmatching_caps 0
+nonmatching_distinct 1
+nonmatching_distinct_caps 0
+positive_odd_root_pairs 1
+raw_words 2040
+signed_divisors 9712
+splits 603
+WITNESSES
+nonmatching {'u': 5, 'e': (1, 2, 1, 2, 2), 'r': 2, 'D': 13, 'A': 1, 'B': 115, 'x': 11, 'z': 299, 'states': [11, 17, 299, 449, 337], 'y_seams': (13, 253), 'distinct': True, 'caps': False, 'root_ref_numer': 319}
