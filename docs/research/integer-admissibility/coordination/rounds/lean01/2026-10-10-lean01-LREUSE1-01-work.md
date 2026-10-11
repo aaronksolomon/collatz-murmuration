@@ -450,3 +450,88 @@ Next discriminator: inspect the published immutable schema-2 report for
 ff3eff319a58 before another owner-only correction. Keep all execution and
 review evidence separate from mathematical acceptance. No outcome or adoption
 is inferred from an in-progress run.
+
+
+## Entry 6 — hosted Incoming r2 PASS; exact return handoff
+
+Date: 2026-10-10 America/Los_Angeles. This is the actual return after
+two changed source checks; **state: awaiting-resume**, with no implied
+background work. Claim token remains
+LREUSE1-0ad95aaf-5b26-4fb3-968c-e41b04c8927d.
+
+The first changed source revision ff3eff319a5844ccf8f85b20d256a53cd40f3ee6
+produced authenticated report
+lean/check-results/LREUSE1/ff3eff319a5844ccf8f85b20d256a53cd40f3ee6/38108199991-1.json,
+blob 1f13478607ef956d1e2f16f59d2619419a952bfb.
+Its Words dependency built, and the earlier Path constructor parser and
+strip_last congruence-normalization defects were resolved. The sole remaining
+error in Incoming was a genuine unproved AC/distributivity normalization of
+Path.balance (line 91). Nonfatal unused-simp warnings are not mathematical
+failures.
+
+Changed source check **2 of 3** is commit
+fe43f36195e86e0153f0335668a5bb0da3e05953 on lean01/lreuse1,
+changing only lean/CollatzCandidates/Incoming.lean, blob
+9217f4b1826963eb6d33350861ba945c21950c79.
+It makes the Path.balance distribution explicit via Nat.mul_add,
+Nat.mul_one and ac_rfl. The prior Path.snoc binder and strip_last
+fixes remain. There are no proposition, constructor-domain,
+shared-numerator, chronological-order, manifest, fixture, or audit changes.
+The source branch/ref and exact blob were remotely re-fetched and verified.
+
+**Hosted check PASSED:** run
+https://github.com/aaronksolomon/Collatz_Project/actions/runs/38108399915,
+authenticated immutable report
+lean/check-results/LREUSE1/fe43f36195e86e0153f0335668a5bb0da3e05953/38108399915-1.json,
+Git blob e2ef54316d803242b584410fe6217aee57ef93a1,
+schema 2, status passed, source commit matching current branch head.
+The exact manifest blob remains 61d2e4d89300525f3fabd6e3b0cfe270dbef0f47.
+Pinned Words source is commit 7c93334ad2c8ab926b6e430e961df32cfd9ed12e,
+blob 3965b27834696b40329dee8c08c3d524cc6b2844,
+with Lean 4.34.1 and Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612.
+
+The actual checked targets are:
+- CollatzCandidates.Incoming — compiled successfully;
+- CollatzCandidates.IncomingFixtures — all fifteen declarations compiled;
+- CollatzCandidates.IncomingAudit — compiled and printed fourteen
+  named-theorem transitive axiom sets.
+
+All four bounded stages returned exit zero: runtime-version (59.21 s),
+narrow cache (27.86 s), Words dependency-build (1.88 s) and named-owner
+compile (4.48 s, peak monitored group RSS 2407.8 MiB).
+The owner compile reported two unused-simp warnings, in addition to
+two upstream Words warnings. No warning was used to broaden the proof.
+These numbers describe individual hosted stages, not measured whole-program
+clean rebuilds, integration cost, or local Mac replication.
+
+I explicitly checked all fourteen printed named theorem axiom sets from
+the authenticated report: their union was precisely propext,
+Classical.choice and Quot.sound. No sorryAx or extra axiom appeared in
+that selective print output. This supports the round allowlist for these
+theorems, but is NOT LCHECK1's accepted-closure audit or full trusted
+dependency/accepted-root scan. The hosted check is candidate compilation,
+not a completed replay or adoption.
+
+Independent scoped original-mathematics review is now on record:
+LCHECK1/03 (blob a9b7b1ead7a77190da4f5bbbc27c696c36f17c4e) ACCEPTs
+reuse/source/domain scope; LCYCLE1/02
+(blob 5c998df4c4cc869bc374b4736cd2e518b6f21ad4)
+ACCEPTs raw recurrence and converse semantics. Both explicitly covered
+original Incoming blob aa715cb2bfe672e324d8a07141fae743ba8a84a3
+and did not prove compilation. The two owner corrections change proof
+syntax/rewrite tactics only; request an **affected proof-byte delta review**
+against final blob 9217f4b1826963eb6d33350861ba945c21950c79
+before adoption. No substantive change to the theorem statements is proposed.
+
+**Continuation and return reason.** The assigned authored Incoming
+and second-consumer compiler pilot now compile on exact pinned cloud
+sources without needing a third candidate iteration. Do not spend the
+remaining iteration on cosmetic warnings. LCR1 must reproduce the
+promoted/accepted revision, run successful kernel replay with exact module
+coverage (including fixture and audit module prefixes when claiming
+those), check accepted import closure and independent trust policy, and
+record source/statement/crosswalk adoption. LCYCLE1 and LCHECK1 should
+provide affected proof-byte review on the exact corrected module; LCR1
+resolves independence/promotion. This agent should resume only for an
+actual reviewer or integration defect or an explicitly assigned new
+obligation; no automatic future work is implied.
