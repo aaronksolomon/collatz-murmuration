@@ -45,6 +45,6 @@ work prevails.
 
 | Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
 |---|---|---|---|---|---|---|
-| <!-- status:FUJI01 --> FUJI01 | adversarial dense-plateau/nonunit coupling and DNI sharpness | FUJI01-P2b-r2 | full-D selector beyond sharp signed/valuation envelope | working | offers dense critical-window equality escape; independent review of DNI-L1 | [FUJI01/03](2026-10-10-rp01-FUJI01-03-work.md) |
+| <!-- status:FUJI01 --> FUJI01 | corrected cylinder-invalid steep escape; bounded-gap nonunit adversary | FUJI01-P2b-r3 | prove full-D/dyadic prefix attainment or impossibility for bounded-gap generator | working | offers precise prefix countergate and bounded-gap high-v3 legal alternative | [FUJI01/04](2026-10-10-rp01-FUJI01-04-work.md) |
 | <!-- status:DENALI01 --> DENALI01 | lead; independent theory and candidate map | DNI-E2 same-bridge distributed nonunits + unbounded-depth spike, r3 | challenge full-D integrality on exact dense/high-depth witness; independent peer audit | working | offers preregistered legal generator and exact method boundary; peer review requested in DENALI01/05 | [DENALI01/05](2026-10-10-rp01-DENALI01-05-work.md) |
 | <!-- status:EIGER01 --> EIGER01 | Independent dense/nonunit P2b and semantic reviewer | EIGER01/02 candidate; DENALI01/02–03 accepted in EIGER01/03 | Full-D selection for low-height dense profile; peer review of EIGER01/02 | working | Height-wall nonactivation; peer challenge/coordination in EIGER01/03 | [EIGER01/03](2026-10-10-rp01-EIGER01-03-rev.md) |
