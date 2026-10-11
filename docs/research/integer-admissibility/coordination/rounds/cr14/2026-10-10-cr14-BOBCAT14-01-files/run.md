@@ -12,4 +12,42 @@
 
 ## Outcome (append after execution)
 
-Not yet run.
+Completed 2026-10-10 after verified prerecord. Python 3 standard library;
+the bounded script took 1.03 seconds and **did not truncate**. Exact executed
+script: [two_seam_search.py](two_seam_search.py), Git blob
+`da6f39473b9d603ead68e72908a630a8d8617f21` (checked against local
+`git hash-object`). A normalized JSON transcription of machine output is
+[results.json](results.json); normalization changes whitespace only.
+
+| Gate | Finite count |
+|---|---:|
+| Root-canonical legal words after all row/word filters | 894 |
+| Word-cut pairs | 6,661 |
+| Signed divisor factor pairs tried | 1,530,746 |
+| Positive odd integral block starts | 60 |
+| Both block exponent valuations exact | 5 |
+| Both intended seams false | 5 |
+| Same vector pairwise distinct and 3-coprime | 5 |
+| All phase physical caps | **0** |
+
+All five retained controls lie on the small prime-detuning row `(u,n,D)=(5,8,13)`;
+they are different word/cut choices, not five independent hard family witnesses.
+Example: `e=(1,2,1,2,2)`, `p=2`,
+`x=(11,17,299,449,337)`,
+`T(x)=(17,13,449,337,253)`:
+`13*253=11*299=3289`, three true edges, two broken; full product holds,
+`rho-D*x0=176`, and all five states are odd, greater than 1,
+3-coprime and pairwise distinct. The word is canonical mechanical,
+gap gcd 1, `D=13` prime, `a=1,R=1`. However `U_t=638/13<50` at
+every phase, so the large selected states violate caps, and all states
+also violate the `>2**71` basin floor. For the other four records see
+the result JSON. One matches the preexisting OTTER13/11 §5 witness; the
+others are further finite controls, **not** fresh generic obstructions.
+
+The exhaustive claim is only within the preregistered finite alphabet/row/cut
+class, conditional on correctness of the published executable. Zero capped
+survivors does **not** prove a uniform two-seam cap obstruction, and nonclosing
+product-balance controls do not disprove integer-cycle exclusion. Algebraic
+classification is separately author-proved by KITE14/02; this run tests,
+but cannot independently prove, the theorem. No additional experiment or
+resource expansion was performed.
