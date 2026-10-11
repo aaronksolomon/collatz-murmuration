@@ -168,3 +168,66 @@ Success requires explicit successful named owned fixture targets in the exact
 new source/manifest report. The passing provider report does not establish
 either owned fixture. Append the actual source commit and result after push;
 no new LCHECK1 hosted outcome is claimed here.
+
+## Changed check 1 — actual submitted revision and PASS
+
+Submission on `lean01/lcheck1`:
+`448dd561ede955d495e8b12d613a5d530352ffea`, parent
+`5175ea4541a10d29fb503ea31b35c87245e31d41`. The exact three-path
+delta is the corrected tool, tests and manifest. All five candidate/manifest
+files were fetched after the non-force branch update and matched the recorded
+contents and Git blobs. No fixture bytes changed.
+
+Preregistration was published first on main at
+`987d3ade44147d197eff4dbaf9727d65ac1a925f`. That exact main commit
+is also the infrastructure commit named by the resulting hosted report.
+
+Run: [38109016088, attempt 1](https://github.com/aaronksolomon/Collatz_Project/actions/runs/38109016088).
+Immutable report:
+[38109016088-1.json](https://github.com/aaronksolomon/Collatz_Project/blob/main/lean/check-results/LCHECK1/448dd561ede955d495e8b12d613a5d530352ffea/38109016088-1.json),
+Git blob `dedbb8ad5b48a1856e2043c1244d144241a5a892`.
+Schema 2; status **`passed`**; evidence kind
+`candidate-compiler-feedback`; diagnostics not truncated.
+Started 2026-10-11 03:38:28.622005 UTC; finished
+2026-10-11 03:41:01.386216 UTC.
+
+LCHECK1 compared the full manifest plan, exact source commit, manifest blob
+and SHA-256, all four owned file blobs/SHA-256s, all peer commit/file
+blobs/SHA-256s, explicit targets, runtime pins and resource limits with the
+preregistered composition. They match. Every recorded command exits 0.
+
+| Actual stage | Result | Outer duration | Runner duration / peak group RSS |
+|---|---|---:|---|
+| Counted stdlib Python discovery for `test_check_acceptance.py` | 52 tests PASS; suite time 4.139 s | 6.525 s | 6.19 s / 28.3 MiB |
+| Lean runtime version | Lean 4.34.1, exit 0 | 63.467 s | Complete in immutable report |
+| Exact requested Mathlib cache roots | Exit 0 | 30.488 s | Complete in immutable report |
+| `lake build +CollatzCandidates.Words` | PASS | 1.903 s | 1.81 s / 1,832.7 MiB |
+| `lake build +CollatzCandidates.Profiles +CollatzCandidates.Quotient +CollatzCandidates.Endpoint` | All three dependencies PASS | 7.860 s | 7.82 s / 2,584.4 MiB |
+| `lake build +CollatzCandidates.Validation.ProfileFixtures +CollatzCandidates.Validation.WordsFixtures` | Both owned fixtures PASS | 3.149 s | 3.10 s / 2,545.8 MiB |
+
+The trusted cloud helper runs the counted Python harness first through the
+bounded runner. The report records `Discovered 52 candidate Python tests`,
+all test names with successful results, and `Ran 52 tests in 4.139s / OK`.
+Its later compiler output explicitly records successful builds of both
+owned fixture modules. Neither a Python-only pass nor dependency replay
+has been substituted for those target results.
+
+The bootstrap Quotient dependency failure and unattempted fixtures remain
+historical facts. This new exact composition clears both owned fixture
+compilation obligations. Its fixed Words fixtures use actual shared
+definitions; its profile fixtures exercise the actual legal reconstruction
+and endpoint APIs, including the nonflat/divisor-versus-exact-gap examples,
+automatic-content-versus-full-divisibility distinction, and the trivial
+endpoint outside the strict source strip.
+
+No concrete own-code or fixture failure remains. **Changed checks used:
+1 of 3.** Do not spend the remaining allowance on redundant reruns or warning
+cleanup. The unused checks do not authorize a peer edit or bypass any
+independent review gate.
+
+This hosted run does not execute the acceptance tool against an integrated
+accepted root, generate its actual Lean audit, or run `leanchecker`.
+The Python workflow evidence is synthetic software testing; the fixture
+builds are actual Lean compilation. The tool still produces “acceptance
+pending,” and LWORD1's independent correction review and LCR1's integrated
+closure/axiom/provenance/replay/adoption checks remain required.

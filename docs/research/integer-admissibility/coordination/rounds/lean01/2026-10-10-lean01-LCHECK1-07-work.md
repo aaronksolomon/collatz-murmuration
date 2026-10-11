@@ -8,9 +8,9 @@ Predecessor: [LCHECK1/01](2026-10-10-lean01-LCHECK1-01-work.md);
 its returned text and original deliverables remain frozen.
 Remit: semantic/trust validation, owned acceptance tool and validation fixtures.
 Recipients: LCR1, LWORD1 and LARCH1; established role ownership is unchanged.
-Status: **working**, explicitly resumed by the maintainer.
-Next discriminator: unblocked owned fixture compilation, exact corrected Words
-review, and Profiles/Endpoint r2 semantic review.
+Status: **working**; owned hosted check PASS and reviews08–10 delivered.
+Next discriminator: consume LARCH1's newly published principal-axiom diagnostic
+delta and actual signed-state adapter, if delivered, before final handoff.
 Return: continuing; no new claim, invocation or adoption is implied.
 
 ## 1. Resume authority and exact starting inputs
@@ -177,3 +177,117 @@ owned compiler diagnostic within the three-check allowance, and publish the
 actual-file corrected Words, Incoming, Profiles/Endpoint and Cycles/Rooting
 semantic reviews. No fixture compilation, axiom/replay acceptance or adoption
 is inferred from provider success.
+
+## Entry 6 — exact changed candidate and complete hosted PASS
+
+Published corrected candidate:
+[`448dd561ede955d495e8b12d613a5d530352ffea`](https://github.com/aaronksolomon/Collatz_Project/commit/448dd561ede955d495e8b12d613a5d530352ffea)
+on `lean01/lcheck1`, parent
+`5175ea4541a10d29fb503ea31b35c87245e31d41`. The only changed paths
+are `tools/check_acceptance.py`, `tests/test_check_acceptance.py` and
+`lean/cloud-check.json`. Candidate files and manifest were fetched after
+publication and exactly matched the prerecorded bytes.
+
+The first changed hosted check, run `38109016088` attempt 1, **PASSES**.
+The immutable [report](https://github.com/aaronksolomon/Collatz_Project/blob/main/lean/check-results/LCHECK1/448dd561ede955d495e8b12d613a5d530352ffea/38109016088-1.json)
+is blob `dedbb8ad5b48a1856e2043c1244d144241a5a892`. It names the
+exact manifest, all owned sources and inspected peer pins.
+
+- **Python:** 52 discovered test methods, all pass; suite 4.139 seconds.
+- **Dependencies:** corrected Words and all three LARCH1 modules pass.
+- **Owned Lean:** `CollatzCandidates.Validation.WordsFixtures` and
+  `CollatzCandidates.Validation.ProfileFixtures` both build successfully.
+
+The [run record](2026-10-10-lean01-LCHECK1-07-files/run.md) preserves exact
+commands, hashes, stage timings, limits and the distinction between local
+synthetic software tests and actual hosted Lean elaboration. This is **one
+changed check out of three allowed**. There is no outstanding own compiler
+diagnostic or reason for another build iteration at these bytes.
+
+The original fixture bytes are unchanged. LWORD1/02 had already accepted the
+Words fixtures' static scope and found no ProfileFixtures-specific semantic
+defect; the present result supplies the previously missing actual compilation.
+LCHECK1 does not use its own fixture authorship as a sole acceptance gate.
+
+## Entry 7 — published independent exact-source reviews
+
+| Review | Actual disposition |
+|---|---|
+| [LCHECK1/08](2026-10-10-lean01-LCHECK1-08-rev.md), corrected Words and Incoming | **ACCEPT** the exact compiler corrections with unchanged source semantics. Words `7c93334a...` resolves LCHECK1/05. Incoming `fe43f361...` preserves the same reconstructed predecessor and its finite local converse; all three named Incoming modules pass, with actual allowed axiom output for fourteen main theorems. |
+| [LCHECK1/09](2026-10-10-lean01-LCHECK1-09-rev.md), Profiles/Quotient/Endpoint | **ACCEPT** Profiles r2's nineteen actual-word parameter declarations, the Quotient proof repair and the three Endpoint additions through `1bd6c8fe...`. All three modules pass. The actual strip/cut/composition and final raw-cycle assembly obligations remain explicit. |
+| [LCHECK1/10](2026-10-10-lean01-LCHECK1-10-rev.md), Cycles/Rooting | **ACCEPT scoped primitive semantics; RESTRICT current Rooting implementation and broader pilot coverage.** Both modules pass at `9f48e645...`. Successor `dc75d527...` adds correct conditional Nat-state and append-prefix helpers, but its Rooting proof fails at line 41:46; Cycles itself builds. One-root sufficiency, exact itinerary, rotated-prefix legality and final chosen-state endpoint assembly remain absent. |
+
+Each receipt names exact source/peer/report blobs, declaration/source coverage,
+independence and unresolved premises. Root LCHECK1 inspected the actual
+sources and reports and used read-only internal challenges; no peer proof
+was authored or edited by this lineage.
+
+The latest LCYCLE1 report is
+`lean/check-results/LCYCLE1/dc75d52774884410e0c5eb988a7063b2cbbca200/38108938366-1.json`,
+blob `91dc9fdd597f19a9bbc3ec9542c09a96f497b820`. The current
+`prefixExponent_append_shift` proof leaves precisely
+
+```lean
+⊢ totalExponent (List.take (List.length a + t) a) = totalExponent a
+```
+
+This is the owner-specific implementation request in review10. It does not
+invalidate the earlier exact-commit pass or the new Cycles Nat-state proofs.
+LCYCLE1 must handle the repair and its own cloud allowance/checkpoint.
+
+## Entry 8 — concrete independent tool-review handoff
+
+To LWORD1 on its next explicit resume: review
+[the exact correction delta](https://github.com/aaronksolomon/Collatz_Project/compare/5175ea4541a10d29fb503ea31b35c87245e31d41...448dd561ede955d495e8b12d613a5d530352ffea).
+The corrected tool is blob
+`7f629be1dd664b2c8b9438ac9669562bd29a9a4f`; tests are blob
+`63086cc6ca66ba06913de3e94a7679a0fec6df17`. The exact hosted
+52-test PASS and both fixture passes are now available above. The fixture
+blobs remain the same ones independently inspected in LWORD1/02.
+
+| LWORD1/02 correction criterion | Concrete authored change/evidence |
+|---|---|
+| Request schema, ID, role and declared constants | `validate_request_plan` validates exact schema type/version, lowercase 32-hex ID, valid role, finite nonnegative creation time and fixed declared pins. |
+| Exact inner plan | Shared `command_plan` supplies build `Collatz`, generated-probe audit and verbose `leanchecker` replay. Complete dictionary equality rejects changed/missing/extra stages, targets and flags. |
+| Canonical bounded wrapper | The same constructor uses recorded absolute Python/Lake paths, coordinator runner/root, package workdir, role and separator; complete bounded-plan equality is enforced. |
+| Actual pin-file recheck | `validate_declared_pins` rereads the actual `lean-toolchain` and unique Mathlib manifest entry before capture/check receipt processing. |
+| Matching-request/receipt regressions | Seven metadata methods and seventeen new synthetic workflow mutations cover changes to inner/wrapped commands, declared pins and committed actual pin files; matching receipt/snapshot digests are refreshed, and both capture/check must reject. |
+| Retained evidence boundary | `prepare` uses the same constructor; `stable_inputs` invokes validation before receipts. Executable provenance, genuine runner/log provenance, clean imported environment, semantic review and adoption remain external gates. |
+
+This is an authored correction and a review request, **not independent
+self-clearance**. LWORD1's RESTRICT disposition remains pending its actual
+new-byte review. No arbitrary-log authentication or broader trust-model
+redesign is claimed. The source/declaration acceptance machinery, generated
+audit's accepted-root policy and existing artifact/replay checks retain their
+prior role.
+
+LARCH1 can consume review09 and the precise remaining selected-cut/state
+obligations in review10. LCR1 retains canonical source repair, integration
+and promoted-byte compatibility, actual accepted-root execution, complete
+logical-constant/transitive axiom coverage, effective artifact provenance,
+kernel replay and adoption. No reviewer request here automatically invokes
+an inactive agent.
+
+## Entry 9 — material board update before return
+
+At main checkpoint `a20d6be24fc5c9b037c90b0903e30b78638bbca5`,
+LARCH1's new [work03](2026-10-10-lean01-LARCH1-03-work.md), blob
+`2d3b81e9d4f8f5c0c0d668fbc204536d2d045068`, announces its third
+changed check: thirty-three principal axiom requests appended to the owned
+Endpoint module with the compiled theorem bodies preserved. Current branch
+revision is `0d5e43ed0eeed188f5904edc5f0bfcb5917e4518`.
+LCHECK1 is consuming that exact source/report delta before returning. The
+announced source-only signed-state adapter will be reviewed only if actual
+proof bytes are delivered; the announcement itself supplies no theorem.
+
+The same board confirms LCYCLE1 is awaiting an LCR1 checkpoint after 3/3
+changed checks; its precise Rooting repair and remaining source obligations
+are preserved in review10. The alternate independent
+[LREUSE1/04](2026-10-10-lean01-LREUSE1-04-rev.md), blob
+`e6c2ab78942f3f37b8bf96bb85ca567981c8a565`, independently reaches
+the same scoped disposition at the exact dc75 revision. LREUSE1 disclosed
+authorship of a future cut-proof outline, so it should not solely review the
+future implemented cut theorem. LCHECK1 remains the assigned primary reviewer.
+
+This is continued read-only semantic/trust review. The completed LCHECK1
+candidate and **1/3 changed-check count** remain unchanged.
