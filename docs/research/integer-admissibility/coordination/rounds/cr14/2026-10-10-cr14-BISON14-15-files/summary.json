@@ -1,0 +1,142 @@
+{
+  "provenance": {
+    "owner": "BISON14",
+    "date": "2026-10-10",
+    "original_script_blob": "a77f7cdf9fab54da8e46f345c2f64981bef93ad9",
+    "pair_script_blob": "1f9389d5007aba117fb57fd3a441b5604da4a2a0",
+    "original_complete_json_sha256": "c78c0650c9ab4735d04b6511ad1d5161e7313b128500f2edc138b564e4696e5e",
+    "pair_complete_json_sha256": "335bc85397d68b5ff8b0d2d1f7a30e27b9aca9ab7c36cd9c84bac015da77c3ad",
+    "environment": "Python 3, standard library; exact integer arithmetic; preregistered bounded run, no external jobs"
+  },
+  "domain": {
+    "u": "5..11",
+    "n_max": 21,
+    "require_coprime": true,
+    "require_canonical_prefix_legal": true,
+    "require_D_positive": true,
+    "word_cap": 120000,
+    "phase_cap": 1400000,
+    "stopped_early": false,
+    "rows_visited": [
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        8,
+        15
+      ],
+      [
+        9,
+        16
+      ],
+      [
+        9,
+        17
+      ],
+      [
+        10,
+        17
+      ],
+      [
+        10,
+        19
+      ],
+      [
+        11,
+        18
+      ],
+      [
+        11,
+        19
+      ],
+      [
+        11,
+        20
+      ],
+      [
+        11,
+        21
+      ]
+    ]
+  },
+  "primary_counts": {
+    "rows": 15,
+    "words": 39880,
+    "licensed_words": 39874,
+    "unlicensed_words": 6,
+    "phase_tests": 425642,
+    "receiver_pin_valid_phase_tests": 94052,
+    "source_cap_failures": 8729,
+    "omega_2_source_cap_failures": 8729,
+    "all_phase_individual_pin_valid_words": 0
+  },
+  "paired_source_failure_counts": {
+    "total": 8729,
+    "previous_pin_bad": 8563,
+    "previous_pin_even_or_zero": 6467,
+    "previous_pin_over_cap": 2096,
+    "both_adjacent_pins_individually_valid": 166,
+    "e3": 95,
+    "e4": 57,
+    "e5": 5,
+    "e6": 9,
+    "ordinary_height_rise_failures_with_both_pins_valid": 0
+  },
+  "witness": {
+    "u": 7,
+    "n": 12,
+    "D": 1909,
+    "exponents": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      3
+    ],
+    "L": [
+      0,
+      0,
+      1,
+      2,
+      1,
+      1,
+      1,
+      0
+    ],
+    "mechanical_rho": 5095,
+    "edge": 6,
+    "omega": 2,
+    "pin_source": 1,
+    "pin_receiver": 5,
+    "cap_source_numerator": 20380,
+    "cap_receiver_numerator": 10190,
+    "cap_denominator": 1909,
+    "source_inequality_left": 76360,
+    "source_inequality_right": 63049,
+    "source_cap_violating_predecessor_for_receiver5": 13
+  },
+  "interpretation": "Finite activation versus receiver-only and two adjacent positivity/cap baselines; the all-phase native PIN baseline already rejects every tested word, so no strongest-baseline gain or large-row transport is established. Outgoing valuation of the source PIN in the witness is nu_2(3*1+1)=2 rather than prescribed 3, so full IAQH-R13 local PIN/valuation gluing also detects the failure."
+}
