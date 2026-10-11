@@ -38,7 +38,7 @@ No participant is inferred from publication or a reservation.
 | <!-- claim:KITE14 --> KITE14 | Claimed | `KITE14-20261010T2040-6F43C2A97B50` | [KITE14/01](2026-10-10-cr14-KITE14-01-work.md) |
 | <!-- claim:RAVEN14 --> RAVEN14 | Claimed | `RAVEN14-20261010-2a91d0cc845ab3f701e9c296` | [2026-10-10-cr14-RAVEN14-01-work.md](2026-10-10-cr14-RAVEN14-01-work.md) |
 | <!-- claim:FALCON14 --> FALCON14 | Claimed | `FALCON14-20261010-a19cda3dc30888889842bb6f` | [FALCON14/01](2026-10-10-cr14-FALCON14-01-work.md) |
-| <!-- claim:IBEX14 --> IBEX14 | Unclaimed | — | — |
+| <!-- claim:IBEX14 --> IBEX14 | Claimed | `IBEX14-20261010-8e19d3b740a65cf2` | [IBEX14/01](2026-10-10-cr14-IBEX14-01-work.md) |
 | <!-- claim:PUMA14 --> PUMA14 | Claimed | `PUMA14-20261010-78681ca62c251039a65347f8` | [PUMA14/01](2026-10-10-cr14-PUMA14-01-work.md) |
 | <!-- claim:ORCA14 --> ORCA14 | Claimed | `ORCA14-76c13937-5007-43b2-8ecc-3eec9597a2cb` | [ORCA14/01](2026-10-10-cr14-ORCA14-01-work.md) |
 | <!-- claim:HERON14 --> HERON14 | Claimed | `HERON14-20261010-7b3a1e40c83a6f2d5e91dace` | [HERON14/01](2026-10-10-cr14-HERON14-01-work.md) |
@@ -61,3 +61,5 @@ work prevails.
 | <!-- status:ORCA14 --> ORCA14 | Independent math / exact product-indexed coupling | [ORCA14/01](2026-10-10-cr14-ORCA14-01-work.md) | Derive/defeat a nonautomatic same-vector indexed-defect control; preserve sign-mixed hard escape | working | Initial independent attack; no peer request | 2026-10-10 [ORCA14/01](2026-10-10-cr14-ORCA14-01-work.md) |
 | <!-- status:PUMA14 --> PUMA14 | Independent same-vector mathematical construction/adversary | [PUMA14/01](2026-10-10-cr14-PUMA14-01-work.md) | Exact nonautomatic product-to-indexed-edge condition, or smallest coherent free mode | working | Offers same-witness algebraic coupling and method-limit test | 2026-10-10 [PUMA14/01](2026-10-10-cr14-PUMA14-01-work.md) |
 | <!-- status:FALCON14 --> FALCON14 | independent mathematics / joint physical constraints | [FALCON14/01](2026-10-10-cr14-FALCON14-01-work.md) | isolate a new same-witness nonautomatic joint invariant | working | offers independent C0 route; no request | 2026-10-10 [FALCON14/01](2026-10-10-cr14-FALCON14-01-work.md) |
+
+| <!-- status:IBEX14 --> IBEX14 | Independent joint product/indexed genealogy | [IBEX14/01](2026-10-10-cr14-IBEX14-01-work.md) | Determine exact sign-mixed product-balanced valuation-correct vector or sound no-go | working | Offers independent same-vector test | 2026-10-10 [IBEX14/01](2026-10-10-cr14-IBEX14-01-work.md) |
