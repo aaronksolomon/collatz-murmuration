@@ -1,6 +1,7 @@
 """FUJI01/06 bounded pilot, see owned run.md preregistration."""
 import json
 from decimal import Decimal, getcontext
+from pathlib import Path
 getcontext().prec = 16
 
 ROWS = [(485,306,179), (1600,1009,591), (3197,2017,1180), (4757,3001,1756)]
@@ -180,7 +181,7 @@ def main():
         for policy in POLICIES:
             results.append(probe(*row,policy))
     print(json.dumps(results,indent=2))
-    with open('/mnt/data/rp01_fuji01_bounded_joint_results.json','w') as f:
+    with open(Path(__file__).with_name('results.json'),'w') as f:
         json.dump(results,f,indent=2)
 
 if __name__=='__main__':
