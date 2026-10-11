@@ -1,6 +1,6 @@
 import CollatzCandidates.Cycles
 import Mathlib.Data.Finset.Max
-import Mathlib.Tactic.Omega
+import Lean.Elab.Tactic.Omega
 import Mathlib.Tactic.Ring
 
 /-!

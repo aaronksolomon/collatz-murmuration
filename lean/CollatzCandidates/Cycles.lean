@@ -1,5 +1,5 @@
 import CollatzCandidates.Words
-import Mathlib.Tactic.Omega
+import Lean.Elab.Tactic.Omega
 import Mathlib.Tactic.Ring
 import Mathlib.Data.List.Rotate
 
