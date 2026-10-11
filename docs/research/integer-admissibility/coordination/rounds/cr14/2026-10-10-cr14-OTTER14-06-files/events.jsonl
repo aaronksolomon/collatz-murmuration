@@ -1,0 +1,8 @@
+{"cases": 2, "python": "3.12.14", "stage": "start"}
+{"name": "Q27", "stage": "case_start"}
+{"false_edges": 7, "name": "Q27", "stage": "integer_product_moment_caps_checked", "true_edges": 20}
+{"above_reference": 24, "below_reference": 3, "endpoint": -9020966755224, "name": "Q27", "occupied_phases": [12, 13, 14, 15], "past_steps": 166, "stage": "case_complete", "status": "complete_all_assertions_pass"}
+{"name": "Q27-P1", "stage": "case_start"}
+{"false_edges": 9, "name": "Q27-P1", "stage": "integer_product_moment_caps_checked", "true_edges": 18}
+{"above_reference": 19, "below_reference": 8, "endpoint": -7622376086424, "name": "Q27-P1", "occupied_phases": [12, 13, 14, 15], "past_steps": 170, "stage": "case_complete", "status": "complete_all_assertions_pass"}
+{"cases": 2, "stage": "complete", "status": "complete_all_assertions_pass"}

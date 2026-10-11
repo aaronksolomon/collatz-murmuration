@@ -19,3 +19,28 @@ Checkpoints/output: events.jsonl flushed on start and after structural validatio
 Artifact paths: q27_exact_audit.py, events.jsonl, q27_exact_audit.json. Preserve this prerecord and append exact outcome after execution.
 
 No code for this candidate was executed before this record.
+
+
+## Outcome appended after execution
+
+Prerecord/source publication verified on main: commit
+4ef6f519d720da7870f2e6b305d7f9c08030b121.
+Environment reported Python 3.12.14; command and 10-second / 256-MiB limits unchanged.
+Exit code 0; platform process time 0.037 seconds. Both cases completed, all assertions
+passed; no errors, resource-limit event, further case or search.
+
+Q27: 20 true / 7 false edges, exact product and zero first moment, all caps and strict
+minimum root; depth-one failures [16,23]; full occupied physical phases [12,13,14,15];
+endpoint -9020966755224; reference signs 24 above / 3 below; 166 composed past steps.
+
+Q27-P1: 18 true / 9 false edges, exact product and zero first moment, all caps and
+strict minimum root; no depth-one failures; full occupied phases [12,13,14,15];
+endpoint -7622376086424; reference signs 19 above / 8 below; 170 composed past steps.
+
+All 336 composed past steps agree with the separately computed exact cyclic reference
+residues. Each complete phase-level record is in q27_exact_audit.json; events.jsonl
+preserves start, structure validation and completion checkpoints. Both candidates
+still fail the hard basin, endpoint and most full physical PINs. Exact audit success
+is not independent mathematical review and does not establish asymptotic transport.
+
+The bounded process has ended. No background computation remains.
