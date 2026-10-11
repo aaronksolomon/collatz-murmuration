@@ -56,10 +56,10 @@ def numerator : ExponentWord → ℕ
 `∑ⱼ 3 ^ (|w| - 1 - j) * 2 ^ (p + Eⱼ)`, written recursively to avoid
 introducing a second foundational numerator.  The theorem
 `prefixWeightedSum_eq` below identifies it with `2 ^ p * numerator w`. -/
-def prefixWeightedSum (prefix : ℕ) : ExponentWord → ℕ
+def prefixWeightedSum (p : ℕ) : ExponentWord → ℕ
   | [] => 0
   | e :: es =>
-      3 ^ es.length * 2 ^ prefix + prefixWeightedSum (prefix + e) es
+      3 ^ es.length * 2 ^ p + prefixWeightedSum (p + e) es
 
 /-- The numerator of the cleared affine map applied to an initial integer `x`.
 For an actual Collatz exponent word this is the right-hand side of
@@ -87,13 +87,13 @@ def affineNumerator (w : ExponentWord) (x : ℕ) : ℕ :=
 
 The left side is the explicit BF54.3 sum with initial prefix `prefix`;
 specializing `prefix = 0` gives the source numerator exactly. -/
-theorem prefixWeightedSum_eq (prefix : ℕ) (w : ExponentWord) :
-    prefixWeightedSum prefix w = 2 ^ prefix * numerator w := by
-  induction w generalizing prefix with
+theorem prefixWeightedSum_eq (p : ℕ) (w : ExponentWord) :
+    prefixWeightedSum p w = 2 ^ p * numerator w := by
+  induction w generalizing p with
   | nil =>
       simp [prefixWeightedSum, numerator]
   | cons e es ih =>
-      simp only [prefixWeightedSum, numerator_cons, ih, pow_add, Nat.mul_add]
+      simp only [prefixWeightedSum, numerator_cons, ih, Nat.pow_add, Nat.mul_add]
       ac_rfl
 
 theorem numerator_eq_closed_sum (w : ExponentWord) :
@@ -129,7 +129,7 @@ theorem numerator_append (a b : ExponentWord) :
       simp [numerator, totalExponent]
   | cons e a ih =>
       simp only [List.cons_append, numerator_cons, List.length_append,
-        totalExponent_cons, ih, pow_add, Nat.mul_add, Nat.add_mul]
+        totalExponent_cons, ih, Nat.pow_add, Nat.mul_add, Nat.add_mul]
       ac_rfl
 
 /-- One-step append form used directly by the BF54 incoming-word induction:
@@ -144,7 +144,7 @@ theorem affineNumerator_append (a b : ExponentWord) (x : ℕ) :
     affineNumerator (a ++ b) x =
       3 ^ b.length * affineNumerator a x +
         2 ^ totalExponent a * numerator b := by
-  simp only [affineNumerator, List.length_append, numerator_append, pow_add,
+  simp only [affineNumerator, List.length_append, numerator_append, Nat.pow_add,
     Nat.mul_add]
   ac_rfl
 
