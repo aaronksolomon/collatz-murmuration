@@ -40,3 +40,33 @@ a theorem claim. Operations/source inspection and math proof are separate.
 ## Outcome
 
 Pending execution; append results without replacing this prerecord.
+
+
+## Recorded run and verification
+
+Executed the preregistered command `python3 /mnt/data/falcon14_two_seam.py`
+against `u=3..10`, integer-only, no dependencies installed, with
+complete program in [falcon14_two_seam.py](falcon14_two_seam.py) and exact
+stdout in [falcon14_two_seam_output.txt](falcon14_two_seam_output.txt).
+
+- Raw words: 2,040; legal primitive row words: 77; splits: 603;
+  tested signed divisors: 9,712.
+- Integer root pairs after both modular congruences: 37; positive odd
+  root pairs: 1; full exact outgoing-valuation words with product balance: **1**.
+- The unique fully passing typed witness is nonmatching, has five distinct
+  odd, prime-to-three states and exactly two defective indexed seams.
+- Physical-cap-compatible witnesses: **zero** in this finite panel;
+  the observed witness is not a basin / hard-domain countermodel.
+- Exact witness: `u=5, e=(1,2,1,2,2), n=8, D=13`,
+  split `r=2`, block numerators `beta=5,delta=23`,
+  signed factors `A=1,B=115`, roots `x=11,z=299`,
+  states `(11,17,299,449,337)`,
+  outgoing values `(17,13,449,337,253)`.
+  Seam product: `13*253=11*299=3289`.
+  All outgoing valuations exactly equal prescribed `e_t`.
+  True indexed edges are `0->1,2->3,3->4`; the other two are false.
+  The word has `L_t=0` at all phases and `M=319/13`; hence cap
+  `2M=638/13<50`, violated by 299,449,337.
+- Result is *finite compute evidence only*. The displayed witness is
+  independently hand-checkable; no count is promoted as a uniform theorem.
+  No prime-family asymptotic, large-basin transfer or coverage is claimed.
