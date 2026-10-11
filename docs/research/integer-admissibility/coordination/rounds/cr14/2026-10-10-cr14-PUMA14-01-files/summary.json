@@ -1,0 +1,282 @@
+{
+  "by_u": {
+    "3": {
+      "exchange_pairs": 6,
+      "legal_rooted_words": 2,
+      "rows": 1,
+      "two_cut_configurations": 6
+    },
+    "4": {
+      "exchange_pairs": 51,
+      "legal_rooted_words": 5,
+      "rows": 1,
+      "two_cut_configurations": 30
+    },
+    "5": {
+      "all_outgoing_exact": 13,
+      "distinct": 13,
+      "exchange_pairs": 564,
+      "integral_a_b": 13,
+      "legal_rooted_words": 21,
+      "odd_a_b": 13,
+      "rows": 2,
+      "three_coprime": 13,
+      "two_cut_configurations": 210
+    },
+    "6": {
+      "exchange_pairs": 3452,
+      "legal_rooted_words": 65,
+      "rows": 2,
+      "two_cut_configurations": 975
+    },
+    "7": {
+      "exchange_pairs": 19260,
+      "legal_rooted_words": 198,
+      "rows": 2,
+      "two_cut_configurations": 4158
+    },
+    "8": {
+      "exchange_pairs": 118449,
+      "legal_rooted_words": 755,
+      "rows": 3,
+      "two_cut_configurations": 21140
+    },
+    "9": {
+      "exchange_pairs": 616169,
+      "legal_rooted_words": 2522,
+      "rows": 3,
+      "two_cut_configurations": 90792
+    }
+  },
+  "counts": {
+    "all_outgoing_exact": 13,
+    "distinct": 13,
+    "exchange_pairs": 757951,
+    "integral_a_b": 13,
+    "legal_rooted_words": 3568,
+    "odd_a_b": 13,
+    "rows": 14,
+    "three_coprime": 13,
+    "two_cut_configurations": 117311
+  },
+  "domain": {
+    "all_coprime_divisor_pairs": true,
+    "all_two_cut_configurations": true,
+    "every_legal_rooted_e": true,
+    "no_basins_for_u_under_512": true,
+    "u_max": 9,
+    "u_min": 3
+  },
+  "first_examples": {
+    "all_outgoing_exact": {
+      "A": 143,
+      "B": 7,
+      "D": 13,
+      "L": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        0
+      ],
+      "P": 65,
+      "Q": 1,
+      "X": [
+        7,
+        143,
+        215,
+        323,
+        485
+      ],
+      "a": 11,
+      "actual_successors": [
+        11,
+        215,
+        323,
+        485,
+        91
+      ],
+      "all_distinct": true,
+      "b": 7,
+      "cap_by_phase": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "cap_ok": false,
+      "cut_edges": [
+        0,
+        4
+      ],
+      "e": [
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "gap_gcd": 3,
+      "gcd_u_z": 1,
+      "k": 4,
+      "l": 1,
+      "n": 8,
+      "p": 13,
+      "primitive_word": true,
+      "product": "33714505825",
+      "q": 1,
+      "residual": [
+        264,
+        0,
+        0,
+        0,
+        -1344
+      ],
+      "small_basin_guard_applicable": false,
+      "three_coprime": true,
+      "u": 5
+    },
+    "distinct": {
+      "A": 143,
+      "B": 7,
+      "D": 13,
+      "L": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        0
+      ],
+      "P": 65,
+      "Q": 1,
+      "X": [
+        7,
+        143,
+        215,
+        323,
+        485
+      ],
+      "a": 11,
+      "actual_successors": [
+        11,
+        215,
+        323,
+        485,
+        91
+      ],
+      "all_distinct": true,
+      "b": 7,
+      "cap_by_phase": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "cap_ok": false,
+      "cut_edges": [
+        0,
+        4
+      ],
+      "e": [
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "gap_gcd": 3,
+      "gcd_u_z": 1,
+      "k": 4,
+      "l": 1,
+      "n": 8,
+      "p": 13,
+      "primitive_word": true,
+      "product": "33714505825",
+      "q": 1,
+      "residual": [
+        264,
+        0,
+        0,
+        0,
+        -1344
+      ],
+      "small_basin_guard_applicable": false,
+      "three_coprime": true,
+      "u": 5
+    },
+    "three_coprime": {
+      "A": 143,
+      "B": 7,
+      "D": 13,
+      "L": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        0
+      ],
+      "P": 65,
+      "Q": 1,
+      "X": [
+        7,
+        143,
+        215,
+        323,
+        485
+      ],
+      "a": 11,
+      "actual_successors": [
+        11,
+        215,
+        323,
+        485,
+        91
+      ],
+      "all_distinct": true,
+      "b": 7,
+      "cap_by_phase": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "cap_ok": false,
+      "cut_edges": [
+        0,
+        4
+      ],
+      "e": [
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "gap_gcd": 3,
+      "gcd_u_z": 1,
+      "k": 4,
+      "l": 1,
+      "n": 8,
+      "p": 13,
+      "primitive_word": true,
+      "product": "33714505825",
+      "q": 1,
+      "residual": [
+        264,
+        0,
+        0,
+        0,
+        -1344
+      ],
+      "small_basin_guard_applicable": false,
+      "three_coprime": true,
+      "u": 5
+    }
+  }
+}
