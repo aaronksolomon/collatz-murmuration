@@ -271,4 +271,53 @@ theorem wordDerivedEndpointOfComposition (w : Words.ExponentWord) (X : Nat)
   exact ⟨hp.1, hp.2.1, hp.2.2.2.1, wordHeight_legal hu hp.1 hw,
     hp.2.2.2.2.2, reducedFactorsCoprime _ _ hD, hX, hend⟩
 
+
+/-- For a nonempty shared chronological word, actual natural cyclic
+composition forces the strict determinant power inequality. It is not an
+independent cycle hypothesis. The root need not be assumed positive: if it
+were zero, composition would contradict numerator positivity. -/
+theorem compositionImpliesStrictPower (w : Words.ExponentWord) (X : Nat)
+    (hw : w ≠ [])
+    (hcycle : 2 ^ Words.totalExponent w * X =
+      3 ^ w.length * X + Words.numerator w) :
+    3 ^ w.length < (2 : Nat) ^ Words.totalExponent w := by
+  have hrho : 0 < Words.numerator w :=
+    wordsNumeratorPositive w hw
+  by_contra hbad
+  have hle : (2 : Nat) ^ Words.totalExponent w ≤ 3 ^ w.length :=
+    Nat.le_of_not_gt hbad
+  have hmul := Nat.mul_le_mul_right X hle
+  omega
+
+/-- Same-word / same-state endpoint package with strict determinant power
+inequality derived from cyclic composition, not requested from the caller.
+The source strip, prefix cut and actual closed composition still need to come
+from the raw positive nontrivial cycle and its chosen rotation. -/
+theorem wordDerivedEndpointOfCompositionNoPowerPremise (w : Words.ExponentWord)
+    (X : Nat)
+    (hu : 0 < w.length)
+    (hpos : ∀ i, i < w.length → 1 ≤ w.getD i 0)
+    (hlo : w.length < Words.totalExponent w)
+    (hhi : Words.totalExponent w < 2 * w.length)
+    (hcut : ∀ t, t ≤ w.length →
+      Words.prefixExponent w t ≤ t * Words.totalExponent w / w.length)
+    (hcycle : 2 ^ Words.totalExponent w * X =
+      3 ^ w.length * X + Words.numerator w) :
+    let u := w.length
+    let a := wordGapGcd w
+    let k := wordQuotientCount w
+    let H := wordHeight u a k w
+    let D := 2 ^ Words.totalExponent w - 3 ^ u
+    0 < a ∧ 0 < k ∧ a * k < u ∧
+      HeightLegal u (floorC u k) H ∧
+      coefficientGcd (coefficientWord u k H) = 1 ∧
+      Nat.Coprime ((2 ^ a - 1) / Nat.gcd D (2 ^ a - 1))
+        (D / Nat.gcd D (2 ^ a - 1)) ∧
+      0 < X ∧ reducedEndpoint u a k D H X := by
+  have hw : w ≠ [] := by
+    intro hz
+    simp [hz] at hu
+  exact wordDerivedEndpointOfComposition w X hu hpos hlo hhi hcut
+    (compositionImpliesStrictPower w X hw hcycle) hcycle
+
 end CollatzCandidates.EndpointArithmetic
