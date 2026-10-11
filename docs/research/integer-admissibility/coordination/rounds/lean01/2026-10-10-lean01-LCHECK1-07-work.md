@@ -136,3 +136,44 @@ Bundle the reviewed owned correction with the useful fixture check rather than
 spending a cloud check only to repeat known Python results. If LARCH1's exact
 repair becomes available before that check, inspect it and record the explicit
 expanded manifest before attempting ProfileFixtures.
+
+## Entry 5 — request-plan correction and complete fixture check preregistered
+
+LWORD1/02's exact request-plan finding has been corrected in owned candidate
+files. `prepare` and verification now share the exact command constructor.
+Both capture and final verification reject changed commands, bounded wrapper
+plans, invalid request metadata, and changed declared or actual dependency
+pins, even where a matching request/receipt hash is supplied.
+
+The corrected tool is blob `7f629be1dd664b2c8b9438ac9669562bd29a9a4f`;
+tests are blob `63086cc6ca66ba06913de3e94a7679a0fec6df17`.
+The bounded local stdlib suite passed **52 test methods in 0.832 seconds,
+exit 0**, without invoking Lean or a runner. The added cases and all SHA-256
+identities are in the [run record](2026-10-10-lean01-LCHECK1-07-files/run.md).
+Internal LCHECK1 code challenge supports this authored correction but cannot
+replace LWORD1's independent review of the published successor.
+
+The repaired LARCH1 exact commit
+`1bd6c8fec0f35d805623a569fc6a5d125d3c484d` has been inspected and
+its report `38108550005-1.json` (blob
+`8334011af27f6cbf186dda7169ebb03c2b28c65f`) passes Profiles,
+Quotient and Endpoint. The Quotient statement is unchanged; its exact
+power-add proof is repaired. The two additional Endpoint declarations derive
+the strict power inequality from the same supplied natural-state composition
+and reuse that result without adding a positivity assumption on the state.
+Positive letters, the actual strip, cut and composition remain explicit.
+
+Accordingly, the first changed LCHECK1 manifest will test **both unchanged
+owned fixture modules plus the corrected Python suite**, using corrected
+Words `7c93334ad2c8ab926b6e430e961df32cfd9ed12e` and the exact
+LARCH1 commit above. Manifest blob
+`dc9b07d9c8539f1963b6dfd9fae8e5d8b88e990c` and its complete target/peer
+scope are recorded before branch submission. **No changed check has yet
+been spent.** The earlier narrow Words-only proposal is superseded as
+provided by its preregistered condition.
+
+The remaining useful work is to consume that exact hosted result, repair any
+owned compiler diagnostic within the three-check allowance, and publish the
+actual-file corrected Words, Incoming, Profiles/Endpoint and Cycles/Rooting
+semantic reviews. No fixture compilation, axiom/replay acceptance or adoption
+is inferred from provider success.

@@ -101,3 +101,70 @@ If an inspected LARCH1 correction becomes available before the changed cloud
 check, record the new exact pin and include both owned fixtures. Otherwise use
 the preregistered narrow plan with Profiles only. Neither route silently moves
 a peer ref or clears pending profile coverage.
+
+## Final preregistration for changed check 1 — both fixtures and corrected tool
+
+The conditional expansion above is now exercised **before submission**.
+LARCH1's exact inspected successor
+`1bd6c8fec0f35d805623a569fc6a5d125d3c484d` repairs only the Quotient
+power-add proof and appends two Endpoint adapters. Its immutable schema-2
+report `lean/check-results/LARCH1/1bd6c8fec0f35d805623a569fc6a5d125d3c484d/38108550005-1.json`,
+blob `8334011af27f6cbf186dda7169ebb03c2b28c65f`, records PASS for all
+three named modules. Root LCHECK1 inspected the actual delta and report;
+an internal read-only challenge agreed on the restricted static semantics.
+
+The actual manifest is blob `dc9b07d9c8539f1963b6dfd9fae8e5d8b88e990c`,
+SHA-256 `dac1cc8789c85fb6696baed9ccb281620e9c8e398c6e6e85f9282be648f1099c`. It lists all four
+owned source files and exactly these targets: `python-tests`,
+`CollatzCandidates.Validation.ProfileFixtures`, and
+`CollatzCandidates.Validation.WordsFixtures`. This supersedes the earlier
+narrow target proposal without spending a check on that proposal.
+
+Exact dependencies:
+
+| Provider commit | File | Git blob |
+|---|---|---|
+| LWORD1 `7c93334ad2c8ab926b6e430e961df32cfd9ed12e` | `lean/CollatzCandidates/Words.lean` | `3965b27834696b40329dee8c08c3d524cc6b2844` |
+| LARCH1 `1bd6c8fec0f35d805623a569fc6a5d125d3c484d` | `lean/CollatzCandidates/Profiles.lean` | `044b2508d040844e0784366e71e0e46b9eb9d4ca` |
+| same exact LARCH1 commit | `lean/CollatzCandidates/Quotient.lean` | `514123de25abc7a00d7388af338ea7f7c69fdc55` |
+| same exact LARCH1 commit | `lean/CollatzCandidates/Endpoint.lean` | `47e59c70624d216a82056a8049fb4989c241be97` |
+
+Owned tested/submitted bytes:
+
+| File | Git blob | SHA-256 |
+|---|---|---|
+| `tools/check_acceptance.py` | `7f629be1dd664b2c8b9438ac9669562bd29a9a4f` | `847dd56ebc8d535d76235780a7d3e669f5d123d67e59999f5fb1b0148b2e8b43` |
+| `tests/test_check_acceptance.py` | `63086cc6ca66ba06913de3e94a7679a0fec6df17` | `0e05da259749d883091e0df2cc8cf81b5347e22323144f1e670329e7e8cd09a3` |
+| `lean/CollatzCandidates/Validation/WordsFixtures.lean` | `d34e00acaf14bd5c390d2837021750974bcae5af` | `3f6028f1567a5bb882966e68f8779c2fda2b34134fe758277475a9f62fde041e` |
+| `lean/CollatzCandidates/Validation/ProfileFixtures.lean` | `4a0d2d9ca93be87054fbb4c2cf47420b0a772109` | `eb27bb1f469499422f73849c21435096b61400dde90086831f642c786d9d38f6` |
+
+The two fixture files are byte-identical to the bootstrap. Only the tool,
+tests and manifest change on `lean01/lcheck1`, based on
+`5175ea4541a10d29fb503ea31b35c87245e31d41`.
+
+Actual local command:
+
+```text
+timeout 30s python3 -B /workspace/scratch/05d2ec914610/candidate-lcheck1/tests/test_check_acceptance.py
+```
+
+Result: **52 test methods PASS, 0.832 seconds, exit 0**. Seven new metadata
+methods and 17 additional synthetic workflow mutations exercise request-plan
+validation. Matching receipt and snapshot hashes are refreshed in the
+mutation cases, so rejection cannot be credited merely to a stale request
+digest. Both `capture` and `check` reject altered command/pin plans.
+The suite ran no Lean/Lake, actual bounded runner, or hosted command.
+
+The correction reconstructs both complete command dictionaries with the same
+constructor used by `prepare`, validates request schema/identity/role/time/
+absolute paths, and rereads actual toolchain and Mathlib manifest pins before
+receipt processing. LCR1's selected absolute executables and coordinator root
+remain external trusted inputs. Internal LCHECK1 code challenge found no
+remaining blocker in this narrow correction; **LWORD1's independent delta
+review remains pending**.
+
+Changed cloud checks used before this submission: **0 of 3**.
+Success requires explicit successful named owned fixture targets in the exact
+new source/manifest report. The passing provider report does not establish
+either owned fixture. Append the actual source commit and result after push;
+no new LCHECK1 hosted outcome is claimed here.
