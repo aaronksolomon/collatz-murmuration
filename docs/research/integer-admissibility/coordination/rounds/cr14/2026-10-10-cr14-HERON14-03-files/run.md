@@ -12,3 +12,22 @@
 - Resource limit: exactly one deterministic script invocation, 15 s shell timeout, no network, no install, no other processes/jobs, no search, no unbounded data, no random trials.
 - Falsifiers/checkpoints: any assertion failing, product/valuation/index mismatch, min-cap value differing from published, factorization/congruence failure, or rational product/seam count failure; stop and record explicit failure, do not repair source evidence silently. Report checked gates and omissions separately.
 - Preservation: after execution append literal stdout/stderr/status here, publish the exact source in this matching files directory, and report review disposition in own 03-rev file. Only document source compile/check has run before this prerecord, no research audit execution.
+
+## Single preregistered execution outcome
+
+- Command: python3 -B /mnt/data/heron14/audit.py. Exit code 0, no stderr; all assertions passed.
+- Environment: Python 3.13.5, stdlib fractions.Fraction only, exact small arithmetic, no network/other jobs.
+- Preserved [source](audit.py): Git blob ea1eceeabbcb7c9069edff79dfc0d706c1477e57, SHA256 a5cab1c4cab54a13ce1d5cdcf901fe74c937bb9e515bffbc1e55ab791db75da0. Byte-for-byte verified against executed source.
+~~~text
+B14-C1: u,n,D: 17 27 5077565
+B14-C1: true indexed edges, bad indices: 15 (8, 16)
+B14-C1: mechanical numerator, canonical endpoint numerator: 548440271 300148531
+B14-C1: canonical L: (0, 0, 1, 1, 1, 0, 1, 2, 2, 2, 0, 1, 2, 1, 2, 0, 1, 0)
+B14-C1: minimum cap margin, signed reference offsets: 208306667 (9, 8)
+B14-C1: endpoint defect rho-D*x0: 61502976
+H14-G1 three blocks: K, d, dprime, target: 422763577 20717825 1388387 28764358898275
+H14-G1 congruences, reconstructed free starts: PASS 263 221
+H14-G2: rational near-reference, exact product, all caps: PASS; bad indices (4, 10, 16)
+H14-G2: rational perturbation absolute: 1/10000000000 rational c displacement sign: negative
+~~~
+- Finite B14-C1 passes caps/product/valuations but not exact endpoint, large-cycle basin or u>=512. H14-G2 model rational-only, omits integral states and outgoing valuations.
