@@ -8,3 +8,7 @@
 - Command: `python3 age_gate.py` using only Python 3 standard library `fractions.Fraction`; no randomness, network, external jobs, installations or dependencies. Arithmetic integer sizes under 2000 bits; at most 76 forward and 76 reverse steps; no unbounded loops.
 - Files: this prerecord `run.md`, the owned `age_gate.py`, one `result.txt` after execution.
 - Inference limit: passing a necessary prefix-clock bound proves **not** genuine cycle/root/head/ARR selection or attained FR03-R6.3 gap; failure of original fixture is only a fixed numerical-root/phase/word-cylinder statement. Results cannot be promoted as independent proof without review.
+
+## Outcome after exact execution
+
+**PASS**, one preregistered bounded check using Python 3 exact integers and Fraction; see [age_gate.py](age_gate.py) and [result.txt](result.txt). The original x0 word cylinder contains zero sources in the necessary 0<P_900<300 root-age interval; the recentered x1 yields exactly one, with unchanged 76 actual edges, 37 complete shared reset blocks, and all local 77 clock values in [100,101). No licensed S129 head, original ARR selection, head-to-oldest attained word, or cyclic closure was tested or established.
