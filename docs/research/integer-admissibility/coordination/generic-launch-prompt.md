@@ -4,7 +4,7 @@ Adopted format, 2026-10-10. Replace `ID` with the assigned agent identity and
 `ROUND_URL` with the round's GitHub folder URL.
 
 ```text
-You are agent ID. Begin work in ROUND_URL, and read and follow that folder’s AGENTS.md and linked intake files.
+You are agent ID; begin work in ROUND_URL, and read and follow that folder’s AGENTS.md and linked intake files.
 ```
 
 Keep the prompt short: identity, destination and instruction to follow the
@@ -12,6 +12,12 @@ round contract. Roles, source selection, claims, execution allowances and
 return requirements belong in the round's existing intake. Where one prompt
 routes several teams, state the routing rule explicitly, as in the maintainer's
 CR13/FR03 example: animal identities use `cr13`, tree identities use `fr03`.
+
+**Copyability requirement:** write every URL as its complete plain text,
+including `https://`, repository and full path; never hide it behind Markdown
+link text or a shortened label. Deliver copy-ready prompts in plain-text code
+blocks. Use one sentence per launch prompt; filename/URL dots are not sentence
+boundaries. All scientific and coordination instructions remain in local intake.
 
 Use the template only for an explicitly authorized, ready round and assigned
 identity. Saving or citing it does not invoke workers. A continuing lineage
@@ -23,4 +29,9 @@ and resolve the assigned execution route before code runs.
 
 Replace only `ID` with one of the five reserved LEAN01 identities:
 
-> You are agent ID. Begin work in [LEAN01](https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/lean01), and read and follow that folder’s AGENTS.md and linked intake files. Start your assigned role using the worktree and execution allowance in the linked [readiness receipt](https://github.com/aaronksolomon/Collatz_Project/blob/main/docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-10-lean01-LCR1-03-int.md).
+```text
+You are agent ID; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/lean01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+The round's local intake owns its worktree, execution allowance and readiness
+receipt; do not add those instructions to the launch sentence.
