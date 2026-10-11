@@ -114,3 +114,45 @@ hard-domain coverage. Compute counters using the exact
 BISON14/02 published e and states only.
 
 **Outcome:** pending execution.
+
+
+### Second run — exact recorded outcome
+
+Executed the *fixed previously preregistered* 17-state code
+`python3 /mnt/data/falcon14_bison_pin_audit.py`. Full verbatim stdout in
+[falcon14_bison_pin_audit_output.txt](falcon14_bison_pin_audit_output.txt);
+full source in [falcon14_bison_pin_audit.py](falcon14_bison_pin_audit.py).
+
+Independent exact recomputation **confirms** BISON14-B14-C1's
+legal canonical heights, all 17 outgoing valuations, 15 true original
+indexed edges, all physical phase caps (least margin 208306667),
+and product balance at the two remaining seams `91*425=175*221=38675`.
+The signed canonical endpoint residual is
+`D*x_0-rho_0=-61502976`, so no actual cycle exists on this assigned
+word/root/vector. No basin or large-period implication is claimed.
+
+Uniform depth `s_t=7` at all cyclic phases is licensed:
+`3^7=2187`; `max_t U_t=4387522168/5077565<2187` and
+`7<17`. Exact full-precision PIN occupancy occurs at indices
+`{3,4,11,12,13}`; **both** bad-seam receiving block starts
+are **unoccupied**:
+`x_5=175 != pi_5=91`,
+`x_14=221 != pi_14=425`.
+Both seam-terminal *outgoing* states are precisely the
+next phase's actual physical PINs:
+`T(x_4)=91=pi_5`, `T(x_13)=425=pi_14`,
+even though the next *assigned* start uses 175 or 221.
+This is a simultaneous product, caps, five full PIN occupations,
+and two incorrect *selected* original edges on one vector, **not**
+an actual cyclic integer orbit.
+
+The reduced cross-cut transfer is `p/q=25/13`,
+`nu_3(p-q)=1`. Every phase satisfies the independent exact
+PUMA14 TD2 check `nu_3(D*x_t-rho_t)=1+h(t)`,
+where `h(t)` is the number of true edges since its block start;
+therefore pin occupancy begins exactly when `h(t)>=6`
+for this common depth. This separately validates PP1's two-start
+gate prediction *in this one finite adversarial model*, and
+illustrates why terminal/deep-in-block PIN occupancy is not
+itself a target-closing certificate. It is not proof of general
+PP1/TD2, proof of reviewer acceptance, or a transport theorem.
