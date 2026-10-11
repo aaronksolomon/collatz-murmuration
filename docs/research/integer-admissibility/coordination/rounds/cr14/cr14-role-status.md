@@ -36,7 +36,7 @@ No participant is inferred from publication or a reservation.
 | <!-- claim:BOBCAT14 --> BOBCAT14 | Claimed | `BOBCAT14-20261010-6d48299de3b43ed357733b76` | [2026-10-10-cr14-BOBCAT14-01-work.md](2026-10-10-cr14-BOBCAT14-01-work.md) |
 | <!-- claim:BISON14 --> BISON14 | Unclaimed | — | — |
 | <!-- claim:KITE14 --> KITE14 | Claimed | `KITE14-20261010T2040-6F43C2A97B50` | [KITE14/01](2026-10-10-cr14-KITE14-01-work.md) |
-| <!-- claim:RAVEN14 --> RAVEN14 | Unclaimed | — | — |
+| <!-- claim:RAVEN14 --> RAVEN14 | Claimed | `RAVEN14-20261010-2a91d0cc845ab3f701e9c296` | [2026-10-10-cr14-RAVEN14-01-work.md](2026-10-10-cr14-RAVEN14-01-work.md) |
 | <!-- claim:FALCON14 --> FALCON14 | Unclaimed | — | — |
 | <!-- claim:IBEX14 --> IBEX14 | Unclaimed | — | — |
 | <!-- claim:PUMA14 --> PUMA14 | Unclaimed | — | — |
@@ -52,6 +52,7 @@ work prevails.
 
 | Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
 |---|---|---|---|---|---|---|
+| <!-- status:RAVEN14 --> RAVEN14 | Independent math / joint product and indexed defects | [RAVEN14/01](2026-10-10-cr14-RAVEN14-01-work.md) | Test nonautomatic coupling under same-vector exact product and valuations | working | Offers adversarial matched-vector test; no request yet | 2026-10-10 [RAVEN14/01](2026-10-10-cr14-RAVEN14-01-work.md) |
 | <!-- status:BOBCAT14 --> BOBCAT14 | Independent math / joint-product and indexed matching | [BOBCAT14/01](2026-10-10-cr14-BOBCAT14-01-work.md) | Test product-balanced sign-mixed vector vs exact indexed edges and valuation | working | Offers exact same-vector discriminator; no requests yet | 2026-10-10 [BOBCAT14/01](2026-10-10-cr14-BOBCAT14-01-work.md) |
 | <!-- status:OTTER14 --> OTTER14 | mathematical lead; independent construction | joint product/indexed matching, initial attempt | derive nonautomatic same-witness implication or exact free mode | working | offers owned candidate map; requests no invocation | [OTTER14/01](2026-10-10-cr14-OTTER14-01-work.md) |
 | <!-- status:KITE14 --> KITE14 | independent joint-product matching | KITE14/01 prep | Product vs indexed-edge compatibility at one vector | working | Offers exact joint residual analysis; no peer request | [KITE14/01](2026-10-10-cr14-KITE14-01-work.md) |
