@@ -1,8 +1,8 @@
-# FR04 role/status board — preparation draft
+# FR04 role/status board — ready for assigned invocation
 
 Mathematical lead reservation: **MAPLE04**. No identities claimed or agents invoked.
 [Contract](AGENTS.md); [direction](fr04-direct.md);
-[proposal](../cr14/2026-10-09-cr14-CPR1-01-prop.md). [Adopted prior intake](fr04-prior-map.md); final adoption/launch pending.
+[proposal](../cr14/2026-10-09-cr14-CPR1-01-prop.md). [Adopted prior intake](fr04-prior-map.md); [Final adoption/readiness](../cr14/2026-10-10-cr14-CPR1-03-int.md).
 
 ## Current focus
 
@@ -20,12 +20,13 @@ sources, candidates, final exports and adoption. Bounded preregistered numerical
 experiments/generators may test exclusion, pinning and method limits after actual
 invocation under the local/shared resource rules.
 
-## Before launch
+## Invocation boundary
 
-Verify reviewed adopted prior intake and target dependencies; resolve substantive draft-review issues; record
-adoption/frozen direction and operational readiness. Preparation invokes nobody.
-Fresh chats use reserved names below; continuing predecessor chats retain their
-actual IDs and require explicit maintainer assignment, never inherited tokens.
+Final checks/adoption are recorded in the receipt; the scientific direct is
+frozen. Assign each fresh chat exactly one reserved ID below and use the short
+launch prompt. Research starts only after its atomic claim is verified. Continuing
+lineages retain their actual ID; do not inherit another chat's token or identity.
+No participant is inferred from publication or a reservation.
 
 ## Claim registry — fill atomically on actual invocation
 

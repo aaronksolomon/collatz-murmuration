@@ -1,10 +1,11 @@
 # FR04 — joint integer, phase, word and reset-path compatibility
 
-Draft direction r1, 2026-10-09, America/Los_Angeles; copied from FR03 r3.
+Final direction r1, adopted 2026-10-10, America/Los_Angeles; copied from FR03 r3.
 Preparation baseline: `6fe998b985d0121798f8b7e0c1e5ae6abd3e6d8d`. [Proposal](../cr14/2026-10-09-cr14-CPR1-01-prop.md).
 Local intake: [contract](AGENTS.md), this direction and [board](fr04-role-status.md).
 Adopted inputs and exact scopes: [prior map](fr04-prior-map.md).
-Final direction adoption and launch remain pending.
+Adopted/frozen direction and final readiness: [receipt](../cr14/2026-10-10-cr14-CPR1-03-int.md).
+Worker invocation remains separate.
 
 ## Effort selection
 
@@ -255,7 +256,7 @@ outcomes and falsifiers. Long/open-ended searches, resource expansions,
 installations, paid calls and external jobs require separate authorization.
 No worker is invoked by publication or readiness review.
 
-Status: preparation draft, not adopted or frozen. The inherited outcome tree,
+Status: adopted and frozen. The inherited outcome tree,
 one-lead workflow and stringent exclusion/method-limit requirements remain.
-Substantive successor selection and final intake require reviewed adoption
-before any researcher launch.
+The final intake and target selection are reviewed. Preserve these bytes; a
+substantive mission replacement requires an agreed successor direction.

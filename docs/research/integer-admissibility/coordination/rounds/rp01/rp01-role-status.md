@@ -1,8 +1,8 @@
-# RP01 role/status board — preparation draft
+# RP01 role/status board — ready for assigned invocation
 
 Mathematical lead reservation: **DENALI01**. No identities claimed or agents invoked.
 [Contract](AGENTS.md); [direction](rp01-direct.md);
-[proposal](2026-10-10-rp01-CPR1-01-prop.md). [Adopted prior intake](rp01-prior-map.md); final adoption/launch pending.
+[proposal](2026-10-10-rp01-CPR1-01-prop.md). [Adopted prior intake](rp01-prior-map.md); [Final adoption/readiness](../cr14/2026-10-10-cr14-CPR1-03-int.md).
 
 ## Current focus
 
@@ -20,12 +20,13 @@ sources, candidates, final exports and adoption. Bounded preregistered numerical
 experiments/generators may test exclusion, pinning and method limits after actual
 invocation under the local/shared resource rules.
 
-## Before launch
+## Invocation boundary
 
-Verify selected prior scopes and target dependencies; resolve substantive draft-review issues; record
-adoption/frozen direction and operational readiness. Preparation invokes nobody.
-Fresh chats use the three mountain reservations below; continuing predecessor chats retain their
-actual IDs and require explicit maintainer assignment, never inherited tokens.
+Final checks/adoption are recorded in the receipt; the scientific direct is
+frozen. Assign each fresh chat exactly one reserved ID below and use the short
+launch prompt. Research starts only after its atomic claim is verified. Continuing
+lineages retain their actual ID; do not inherit another chat's token or identity.
+No participant is inferred from publication or a reservation.
 
 ## Claim registry — fill atomically on actual invocation
 

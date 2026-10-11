@@ -1,8 +1,8 @@
 # RP01 — global repayment beyond sparse unit impulses
 
-Draft direction r1, 2026-10-10 (America/Los_Angeles). Preparation baseline: a7692f1b58d5d5966450cbc7db539a07fed6c45c.
+Final direction r1, adopted 2026-10-10 (America/Los_Angeles). Preparation baseline: a7692f1b58d5d5966450cbc7db539a07fed6c45c.
 [Contract](AGENTS.md), [prior map](rp01-prior-map.md), [board](rp01-role-status.md),
-[proposal](2026-10-10-rp01-CPR1-01-prop.md). Preparation is not adoption or invocation.
+[proposal](2026-10-10-rp01-CPR1-01-prop.md). Adoption/frozen direction: [receipt](../cr14/2026-10-10-cr14-CPR1-03-int.md); worker invocation remains separate.
 
 ## One focused question
 
@@ -156,4 +156,4 @@ Preparation permits inspection/writing/document checks only. After actual
 invocation, bounded preregistered experiments/generators may test exclusion,
 pinning or method limits; preserve code, outcomes and falsifiers. Long searches,
 resource expansions, installations, paid/external calls need separate authority.
-Draft setup does not launch a worker, research run or canonical promotion.
+Direction adoption does not launch a worker, research run or canonical promotion.
