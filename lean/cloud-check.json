@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "agent": "LARCH1",
+  "files": [
+    "lean/CollatzCandidates/Endpoint.lean",
+    "lean/CollatzCandidates/Profiles.lean",
+    "lean/CollatzCandidates/Quotient.lean"
+  ],
+  "targets": [
+    "CollatzCandidates.Endpoint",
+    "CollatzCandidates.Profiles",
+    "CollatzCandidates.Quotient"
+  ],
+  "dependencies": [
+    {
+      "agent": "LWORD1",
+      "commit": "7c93334ad2c8ab926b6e430e961df32cfd9ed12e",
+      "files": [
+        "lean/CollatzCandidates/Words.lean"
+      ]
+    }
+  ]
+}
