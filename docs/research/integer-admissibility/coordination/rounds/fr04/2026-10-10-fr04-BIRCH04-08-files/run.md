@@ -7,3 +7,7 @@
 - Command: python3 prefix_heads.py, Python 3 standard library fractions.Fraction, integer-only deterministic algorithm, no random samples, no installs/network/paid/external jobs. At most 301 roots by exact interval proof, at most 34 odd steps per root, 0–1 enumeration passes.
 - Artifacts: this prerecord, owned matching prefix_heads.py and result.txt after execution. Run only after this prerecord is published.
 - Strongest prior: adopted TRA-S113/S129, FR03-C5/C6/R5/R6; the operation is a reproducible fixed-witness specialization, not a new uniform S129 theorem.
+
+## Outcome after exact execution
+
+**PASS**, one exhaustive, preregistered fixed-source numerical-root interval check. The age source interval contains 300 consecutive integers, 150 odd candidates; 107 fail TRA-S129's first-shift allowed set, 43 pass it. Independently, 149 of all 150 actual deterministic 34-step heads violate the canonical nonnegative height condition; only x=2361183241435159740411 survives the combined head-prefix tests (first support r=7, first shift bit 10, first exponent-34 crossing at odd step24). These two rejection counts **overlap**, not additive. Exact script/result: [prefix_heads.py](prefix_heads.py), [result.txt](result.txt). The fixed late 37-reset path is unchanged and numerically-root/clock-compatible at this one surviving head prefix, but no attained head-to-phase846 path, full S129 root or ARR selected mass is certified.
