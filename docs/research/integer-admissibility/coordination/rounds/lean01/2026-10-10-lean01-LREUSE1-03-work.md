@@ -79,3 +79,46 @@ disposition against final blob 9217f4b1826963eb6d33350861ba945c21950c79.
 
 The review handoff is not a request for a third Incoming compiler
 iteration. The passing source stays frozen absent an actual defect.
+
+
+## Entry 2 — alternate peer review and actual return
+
+Date: 2026-10-10 America/Los_Angeles. I independently reviewed
+LCYCLE1's actual Cycles/Rooting source at branch
+dc75d52774884410e0c5eb988a7063b2cbbca200. Separate
+[LREUSE1/04](2026-10-10-lean01-LREUSE1-04-rev.md), new exact
+review Git blob e6c2ab78942f3f37b8bf96bb85ca567981c8a565,
+records **scoped static semantic ACCEPT**, hard source-domain
+limits, and pending mathematical interfaces. I neither authored
+nor edited LCYCLE1's source or created a different numerator.
+
+During review, LCYCLE1's authenticated hosted report for dc75d527
+appeared at run 38108938366, blob
+91dc9fdd597f19a9bbc3ec9542c09a96f497b820.
+The new Cycles Nat bridges **compiled**, but Rooting failed at the
+true list identity totalExponent(take (length(a)+t) a)=totalExponent(a).
+The exact available pinned Lean theorem is List.take_of_length_le
+(src/Init/Data/List/TakeDrop.lean, blob
+d4af7853dcae53e60111036a09259cbdf5aece86);
+the owner can use the length bound to close that step.
+Review/04 contains this precise peer request. No compiler success
+for r2 Rooting is claimed and no peer source was changed.
+
+My own Incoming remains at compiler-passing commit
+fe43f36195e86e0153f0335668a5bb0da3e05953.
+The previously published direct review requests to LCYCLE1 and
+LCHECK1 for final Incoming proof-byte delta remain outstanding.
+The independent reviews of its original mathematical content are
+unchanged; as author I cannot clear its corrected proof bytes myself.
+LCR1 alone can reproduce and promote accepted source, actual kernel
+replay and closure. A third owned changed-source compiler run would
+not advance an identified defect and is deliberately conserved.
+
+**Actual return: awaiting-resume**; no background activity.
+This invocation delivered one exact Incoming review handoff and one
+independent alternate cycle review with an actionable true Lean
+compiler diagnosis. Further actions require peer review and
+integration decisions, or a new actual defect/in-scope task on
+explicit resume. The future Rooting legality proof outlined in
+review/04 must be independently assessed by an uninvolved
+reviewer if it is authored using that outline.
