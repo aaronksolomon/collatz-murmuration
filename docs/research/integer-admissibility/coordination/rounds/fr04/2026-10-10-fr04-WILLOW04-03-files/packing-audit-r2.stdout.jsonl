@@ -1,0 +1,27 @@
+{"event": "start", "python": "3.12.14", "scope": "six mod-9 rows and nineteen fixed comparisons"}
+{"exponent": 2, "name": "greedy_residue_1", "passed": true, "potential_upper": 4, "predecessor_mod3": 1, "residue": 1}
+{"exponent": 2, "name": "greedy_residue_4", "passed": true, "potential_upper": 3, "predecessor_mod3": 2, "residue": 4}
+{"exponent": 4, "name": "greedy_residue_7", "passed": true, "potential_upper": 4, "predecessor_mod3": 1, "residue": 7}
+{"exponent": 3, "name": "greedy_residue_2", "passed": true, "potential_upper": 4, "predecessor_mod3": 2, "residue": 2}
+{"exponent": 3, "name": "greedy_residue_5", "passed": true, "potential_upper": 5, "predecessor_mod3": 1, "residue": 5}
+{"exponent": 5, "name": "greedy_residue_8", "passed": true, "potential_upper": 5, "predecessor_mod3": 1, "residue": 8}
+{"n": 217976794617, "name": "row_identity", "passed": true, "u": 137528045312, "z": 80448749305}
+{"name": "incoming_floor", "passed": true, "value": 31}
+{"name": "stride_floor", "passed": true, "value": 175}
+{"name": "first_oldest_phase_U", "passed": true, "value": 357}
+{"name": "head_endpoint_U", "passed": true, "value": 20}
+{"chain_count_ceiling": 458426816, "name": "chain_count_ceiling", "passed": true, "source_count": 137528044546}
+{"kappa": {"denominator": 3486784401, "numerator": 22791125017}, "lhs": 154618822656, "name": "chain_geometric_mass", "passed": true, "rhs": 156905298045}
+{"cleared_difference": 7634272844666, "lower": {"denominator": 6000, "numerator": 68764022273}, "name": "designated_mass_above_F", "passed": true, "threshold": {"denominator": 17, "numerator": 145893750}}
+{"lower": 1, "name": "interchain_gap_excess", "passed": true}
+{"lower": 202, "name": "head_gap_excess", "passed": true}
+{"name": "interchain_gap_length", "passed": true, "value": 224}
+{"name": "minimum_tail_length", "passed": true, "value": 79}
+{"name": "full_clock_upper_exact", "passed": true, "value": {"denominator": 16, "numerator": 1031460899}}
+{"exact_upper": {"denominator": 16, "numerator": 1031460899}, "name": "full_clock_upper_rounded", "passed": true, "rounded_upper": 65000000}
+{"declared_lower": 6000000000, "lower_from_imported_delta_bound": {"denominator": 325, "numerator": 2037013268064}, "name": "required_clock_lower", "passed": true}
+{"name": "clock_ratio", "passed": true, "ratio": {"denominator": 1200, "numerator": 13}}
+{"comparison": 73786976294838206464, "name": "induced_root_floor_failure", "passed": true, "strict_root_upper": {"denominator": 75, "numerator": 3836922767331586736128}}
+{"exponents": [1, 1, 2], "family_modulus": 8192, "name": "actual_three_letter_prefix", "passed": true, "representative": 3623}
+{"actual_exponent": 2, "edge_phase": 37, "formal_exponent": 1, "name": "wrong_formal_edge_is_even", "passed": true, "representative_even_value": 12230}
+{"check_count": 25, "event": "finish", "status": "passed"}

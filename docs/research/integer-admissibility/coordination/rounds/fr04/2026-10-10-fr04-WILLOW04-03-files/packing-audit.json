@@ -1,0 +1,85 @@
+{
+  "check_count": 10,
+  "failure": "ArithmeticError: first_oldest_phase_U",
+  "fixed_comparison_count": 19,
+  "limits": {
+    "integer_connectors_tested": false,
+    "orbit_or_root_search": false,
+    "whole_chain_collection_generated": false
+  },
+  "python": "3.12.14",
+  "records": [
+    {
+      "exponent": 2,
+      "name": "greedy_residue_1",
+      "passed": true,
+      "potential_upper": 4,
+      "predecessor_mod3": 1,
+      "residue": 1
+    },
+    {
+      "exponent": 2,
+      "name": "greedy_residue_4",
+      "passed": true,
+      "potential_upper": 3,
+      "predecessor_mod3": 2,
+      "residue": 4
+    },
+    {
+      "exponent": 4,
+      "name": "greedy_residue_7",
+      "passed": true,
+      "potential_upper": 4,
+      "predecessor_mod3": 1,
+      "residue": 7
+    },
+    {
+      "exponent": 3,
+      "name": "greedy_residue_2",
+      "passed": true,
+      "potential_upper": 4,
+      "predecessor_mod3": 2,
+      "residue": 2
+    },
+    {
+      "exponent": 3,
+      "name": "greedy_residue_5",
+      "passed": true,
+      "potential_upper": 5,
+      "predecessor_mod3": 1,
+      "residue": 5
+    },
+    {
+      "exponent": 5,
+      "name": "greedy_residue_8",
+      "passed": true,
+      "potential_upper": 5,
+      "predecessor_mod3": 1,
+      "residue": 8
+    },
+    {
+      "n": 217976794617,
+      "name": "row_identity",
+      "passed": true,
+      "u": 137528045312,
+      "z": 80448749305
+    },
+    {
+      "name": "incoming_floor",
+      "passed": true,
+      "value": 31
+    },
+    {
+      "name": "stride_floor",
+      "passed": true,
+      "value": 175
+    },
+    {
+      "name": "first_oldest_phase_U",
+      "passed": false,
+      "value": 357
+    }
+  ],
+  "residue_case_count": 6,
+  "status": "failed"
+}
