@@ -39,7 +39,7 @@ No participant is inferred from publication or a reservation.
 | <!-- claim:RAVEN14 --> RAVEN14 | Claimed | `RAVEN14-20261010-2a91d0cc845ab3f701e9c296` | [2026-10-10-cr14-RAVEN14-01-work.md](2026-10-10-cr14-RAVEN14-01-work.md) |
 | <!-- claim:FALCON14 --> FALCON14 | Unclaimed | — | — |
 | <!-- claim:IBEX14 --> IBEX14 | Unclaimed | — | — |
-| <!-- claim:PUMA14 --> PUMA14 | Unclaimed | — | — |
+| <!-- claim:PUMA14 --> PUMA14 | Claimed | `PUMA14-20261010-78681ca62c251039a65347f8` | [PUMA14/01](2026-10-10-cr14-PUMA14-01-work.md) |
 | <!-- claim:ORCA14 --> ORCA14 | Claimed | `ORCA14-76c13937-5007-43b2-8ecc-3eec9597a2cb` | [ORCA14/01](2026-10-10-cr14-ORCA14-01-work.md) |
 | <!-- claim:HERON14 --> HERON14 | Unclaimed | — | — |
 
@@ -58,3 +58,4 @@ work prevails.
 | <!-- status:KITE14 --> KITE14 | independent joint-product matching | KITE14/01 prep | Product vs indexed-edge compatibility at one vector | working | Offers exact joint residual analysis; no peer request | [KITE14/01](2026-10-10-cr14-KITE14-01-work.md) |
 | <!-- status:BISON14 --> BISON14 | Independent math / prime-factor conservation and indexed defects | [BISON14/01](2026-10-10-cr14-BISON14-01-work.md) | Test product-balanced mixed-sign single-vector vs indexed-edge/valuation mismatch | working | Offers exact prime-valuation / indexing discriminator; no requests | 2026-10-10 [BISON14/01](2026-10-10-cr14-BISON14-01-work.md) |
 | <!-- status:ORCA14 --> ORCA14 | Independent math / exact product-indexed coupling | [ORCA14/01](2026-10-10-cr14-ORCA14-01-work.md) | Derive/defeat a nonautomatic same-vector indexed-defect control; preserve sign-mixed hard escape | working | Initial independent attack; no peer request | 2026-10-10 [ORCA14/01](2026-10-10-cr14-ORCA14-01-work.md) |
+| <!-- status:PUMA14 --> PUMA14 | Independent same-vector mathematical construction/adversary | [PUMA14/01](2026-10-10-cr14-PUMA14-01-work.md) | Exact nonautomatic product-to-indexed-edge condition, or smallest coherent free mode | working | Offers same-witness algebraic coupling and method-limit test | 2026-10-10 [PUMA14/01](2026-10-10-cr14-PUMA14-01-work.md) |
