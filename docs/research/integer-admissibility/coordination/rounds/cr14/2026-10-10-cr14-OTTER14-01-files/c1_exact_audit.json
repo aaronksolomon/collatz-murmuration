@@ -1,0 +1,288 @@
+{
+  "source_blob": "369f9f5f10d2cdee7209b6b6d0c685d2581aa940",
+  "python": "3.12.14",
+  "cases": 1,
+  "u": 17,
+  "n": 27,
+  "D": 5077565,
+  "canonical_rotation": 12,
+  "canonical_states": [
+    47,
+    71,
+    107,
+    161,
+    121,
+    175,
+    263,
+    395,
+    593,
+    445,
+    167,
+    251,
+    377,
+    283,
+    221,
+    83,
+    125
+  ],
+  "canonical_exponents": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    2,
+    3,
+    1,
+    1,
+    2,
+    1,
+    3,
+    1,
+    3
+  ],
+  "ordinary_heights": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    2,
+    2,
+    2,
+    0,
+    1,
+    2,
+    1,
+    2,
+    0,
+    1,
+    0
+  ],
+  "primitive_exponent_word": true,
+  "gap_gcd": 1,
+  "quotient_gcd": 1,
+  "distinct_states": true,
+  "all_outgoing_valuations_correct": true,
+  "broken_edges_unrotated": [
+    8,
+    16
+  ],
+  "broken_edges_canonical": [
+    4,
+    13
+  ],
+  "true_indexed_edges": 15,
+  "product_balanced": true,
+  "mechanical_rho": 548440271,
+  "minimum_cap_numerator_margin": 208306667,
+  "all_phase_caps": true,
+  "tighter_root_cap": true,
+  "canonical_root_is_unique_minimum": true,
+  "minimum_state": 47,
+  "large_basin_pass": false,
+  "large_period_pass": false,
+  "canonical_rho": 300148531,
+  "root_endpoint_defect_Dx_minus_rho": -61502976,
+  "positive_displacements": 9,
+  "negative_displacements": 8,
+  "first_moment_defect": 120,
+  "eta_less_than_one_over_u": true,
+  "eta_test_exact": "2^(n*u-1) < 3^(u*u)",
+  "block_data": [
+    {
+      "length": 9,
+      "exponent_sum": 13,
+      "P": 8192,
+      "A": 19683,
+      "B": 37075,
+      "start": 175,
+      "endpoint": 425
+    },
+    {
+      "length": 8,
+      "exponent_sum": 14,
+      "P": 16384,
+      "A": 6561,
+      "B": 40963,
+      "start": 221,
+      "endpoint": 91
+    }
+  ],
+  "reduced_divisors": [
+    78775,
+    19279
+  ],
+  "determinant_congruences": [
+    0,
+    0
+  ],
+  "reduced_seam_transfer": [
+    25,
+    13
+  ],
+  "pin_checks": [
+    {
+      "phase": 0,
+      "state": 47,
+      "required_depth": 5,
+      "largest_passing_depth": 4,
+      "pin": 128,
+      "matches_assigned_state": false,
+      "pin_positive_odd_under_cap": false
+    },
+    {
+      "phase": 1,
+      "state": 71,
+      "required_depth": 5,
+      "largest_passing_depth": 5,
+      "pin": 71,
+      "matches_assigned_state": true,
+      "pin_positive_odd_under_cap": true
+    },
+    {
+      "phase": 2,
+      "state": 107,
+      "required_depth": 6,
+      "largest_passing_depth": 6,
+      "pin": 107,
+      "matches_assigned_state": true,
+      "pin_positive_odd_under_cap": true
+    },
+    {
+      "phase": 3,
+      "state": 161,
+      "required_depth": 6,
+      "largest_passing_depth": 7,
+      "pin": 161,
+      "matches_assigned_state": true,
+      "pin_positive_odd_under_cap": true
+    },
+    {
+      "phase": 4,
+      "state": 121,
+      "required_depth": 6,
+      "largest_passing_depth": 8,
+      "pin": 121,
+      "matches_assigned_state": true,
+      "pin_positive_odd_under_cap": true
+    },
+    {
+      "phase": 5,
+      "state": 175,
+      "required_depth": 5,
+      "largest_passing_depth": 1,
+      "pin": 91,
+      "matches_assigned_state": false,
+      "pin_positive_odd_under_cap": true
+    },
+    {
+      "phase": 6,
+      "state": 263,
+      "required_depth": 6,
+      "largest_passing_depth": 2,
+      "pin": 137,
+      "matches_assigned_state": false,
+      "pin_positive_odd_under_cap": true
+    },
+    {
+      "phase": 7,
+      "state": 395,
+      "required_depth": 7,
+      "largest_passing_depth": 3,
+      "pin": 206,
+      "matches_assigned_state": false,
+      "pin_positive_odd_under_cap": false
+    },
+    {
+      "phase": 8,
+      "state": 593,
+      "required_depth": 7,
+      "largest_passing_depth": 4,
+      "pin": 1403,
+      "matches_assigned_state": false,
+      "pin_positive_odd_under_cap": false
+    },
+    {
+      "phase": 9,
+      "state": 445,
+      "required_depth": 7,
+      "largest_passing_depth": 5,
+      "pin": 2146,
+      "matches_assigned_state": false,
+      "pin_positive_odd_under_cap": false
+    },
+    {
+      "phase": 10,
+      "state": 167,
+      "required_depth": 5,
+      "largest_passing_depth": 6,
+      "pin": 167,
+      "matches_assigned_state": true,
+      "pin_positive_odd_under_cap": true
+    },
+    {
+      "phase": 11,
+      "state": 251,
+      "required_depth": 6,
+      "largest_passing_depth": 7,
+      "pin": 251,
+      "matches_assigned_state": true,
+      "pin_positive_odd_under_cap": true
+    },
+    {
+      "phase": 12,
+      "state": 377,
+      "required_depth": 7,
+      "largest_passing_depth": 8,
+      "pin": 377,
+      "matches_assigned_state": true,
+      "pin_positive_odd_under_cap": true
+    },
+    {
+      "phase": 13,
+      "state": 283,
+      "required_depth": 6,
+      "largest_passing_depth": 9,
+      "pin": 283,
+      "matches_assigned_state": true,
+      "pin_positive_odd_under_cap": true
+    },
+    {
+      "phase": 14,
+      "state": 221,
+      "required_depth": 7,
+      "largest_passing_depth": 1,
+      "pin": 425,
+      "matches_assigned_state": false,
+      "pin_positive_odd_under_cap": true
+    },
+    {
+      "phase": 15,
+      "state": 83,
+      "required_depth": 5,
+      "largest_passing_depth": 2,
+      "pin": 38,
+      "matches_assigned_state": false,
+      "pin_positive_odd_under_cap": false
+    },
+    {
+      "phase": 16,
+      "state": 125,
+      "required_depth": 6,
+      "largest_passing_depth": 3,
+      "pin": 422,
+      "matches_assigned_state": false,
+      "pin_positive_odd_under_cap": false
+    }
+  ],
+  "full_precision_pins_match_all": false,
+  "full_precision_occupancy_pass_all": false,
+  "first_mismatching_phase": 0,
+  "scope": "One fixed finite vector only; no search, generic exclusion or hard-family transport."
+}
