@@ -1,8 +1,8 @@
 # LEAN01 roles and status
 
-Readiness r2, 2026-10-10. Five reserved researchers; none invoked or claimed.
-Status: **READY for explicit assigned invocation**. Published-revision
-verification and all five worktree synchronizations are complete in LCR1/03.
+First-wave assessment, 2026-10-10. All five researchers have published claims;
+candidate implementation and independent reviews are delivered at their stated scopes.
+Status: **LWORD1 cloud compiler trial in setup; explicit resume pending**.
 Integrator/preparer: **LCR1**, outside the five-agent team. Mathematical lead:
 **LARCH1** when assigned and invoked. Status rows are last reports, not telemetry.
 [Contract](AGENTS.md); [direction](lean01-direct.md); [prior map](lean01-prior-map.md).
@@ -22,6 +22,15 @@ invocation. Disclose material coauthorship per delta and reroute when necessary.
 LCR1 resolves review-capacity gaps without allowing self-approval. Agents may
 help outside their primary role by request; code ownership changes require an
 explicit recorded handoff before edits. Broader proposals go to LCR1.
+
+## Cloud compiler pilot
+
+[LCR1/04](2026-10-10-lean01-LCR1-04-int.md) records the one-agent workflow and
+file-output checks. LWORD1 retains its existing identity/token and owned branch.
+Compiler results are ordinary readable files on main in
+`lean/check-results/LWORD1/`, keyed by source commit and workflow run.
+The maintainer will issue the resume after setup. Existing researcher status
+rows below remain their own last reports; this preparation changes none of them.
 
 ## Claim registry
 

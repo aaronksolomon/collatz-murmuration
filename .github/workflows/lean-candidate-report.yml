@@ -1,0 +1,54 @@
+name: Publish Lean candidate report
+
+on:
+  workflow_run:
+    workflows: ['Lean candidate cloud check']
+    types: [completed]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lean-cloud-report-publication
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: >-
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      (github.event.workflow_run.event == 'workflow_dispatch' ||
+       (github.event.workflow_run.event == 'push' &&
+        github.event.workflow_run.head_branch == 'lean01/lword1'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - name: Check out trusted publisher only
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.12'
+      - name: Download the exact completed run's feedback
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: lean-LWORD1-feedback-${{ github.event.workflow_run.id }}-${{ github.event.workflow_run.run_attempt }}
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+          path: feedback
+      - name: Publish immutable repository file
+        env:
+          GH_TOKEN: ${{ github.token }}
+          UPSTREAM_RUN: ${{ github.event.workflow_run.id }}
+          UPSTREAM_ATTEMPT: ${{ github.event.workflow_run.run_attempt }}
+          UPSTREAM_COMMIT: ${{ github.event.workflow_run.head_sha }}
+          UPSTREAM_EVENT: ${{ github.event.workflow_run.event }}
+        run: |
+          python tools/publish_lean_cloud_report.py \
+            --report feedback/report.json --repository "$GITHUB_REPOSITORY" \
+            --run-id "$UPSTREAM_RUN" --attempt "$UPSTREAM_ATTEMPT" \
+            --workflow-commit "$UPSTREAM_COMMIT" --event "$UPSTREAM_EVENT"

@@ -13,3 +13,6 @@ Read the root `AGENTS.md` and this directory's `README.md` first.
   infer researcher launch permission from the presence of `lakefile.toml`.
 - Keep generated dependencies and build products untracked. Once real pins are
   selected, track `lean-toolchain` and `lake-manifest.json` with configuration.
+- `check-results/LWORD1/` is the user-authorized immutable cloud compiler
+  feedback surface. The trusted Actions publisher creates per-run JSON files;
+  agents read them and never rewrite or treat them as adoption receipts.

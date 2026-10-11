@@ -76,6 +76,18 @@ successful compilation alone does not establish semantic fidelity.
 
 ## Team work
 
+The bounded LWORD1 cloud trial uses
+[candidate checks](../.github/workflows/lean-candidate.yml) on the agent's
+`lean01/lword1` branch. Compiler stdout/stderr and exact revision metadata are
+published as immutable JSON files on main under `lean/check-results/LWORD1/`.
+Full diagnostic files are also retained as Actions artifacts. The separate
+[report publisher](../.github/workflows/lean-candidate-report.yml) runs trusted
+main code and never executes candidate Lean. Only `Words.lean` is copied into
+the trusted pinned package for this trial. Read the exact source-commit report,
+not merely the most recent passing fixture. See
+[LCR1/04](../docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-10-lean01-LCR1-04-int.md)
+for the resume boundary and tested feedback path.
+
 [LEAN01 coordination](../docs/research/integer-admissibility/coordination/rounds/lean01/lean01-direct.md)
 owns the initial pilot assignments and launch gates. LCR1 owns integration,
 package configuration and shared crosswalk changes. Creating this scaffold

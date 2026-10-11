@@ -78,6 +78,38 @@ integrated revision and reconciles remote advances before acceptance/publication
 
 ## Resources and startup gates
 
+### LWORD1 cloud compiler trial
+
+The maintainer authorized a bounded one-agent cloud-feedback trial on
+2026-10-10; [LCR1/04](2026-10-10-lean01-LCR1-04-int.md) records its verified
+setup and resume instructions. Only continuing **LWORD1** uses this route for
+now. It compiles `lean/CollatzCandidates/Words.lean` on the existing owned
+`lean01/lword1` branch. The GitHub-hosted environment uses the trusted package
+pins and narrow Mathlib cache, one Lean thread, the existing 600-second/4-GiB
+per-command monitor, one concurrent cloud check, and a 25-minute job ceiling.
+
+The workflow writes immutable compiler feedback files on main under
+`lean/check-results/LWORD1/SOURCE_COMMIT/RUN_ID-ATTEMPT.json`. These include
+actual diagnostics; Actions log access is optional. Read only `mode: words`
+for candidate compilation and compare `source_commit` and `source_blob` with
+the exact submitted version. Fixture success is workflow evidence, not candidate
+success. A missing report or setup failure is not a compiler pass.
+
+On explicit resume, LWORD1 reads the current report, makes its own needed proof
+corrections and publishes to its own branch; a changed Words file triggers a
+new cloud check. Allow at most three candidate iterations in this trial before
+reviewing the outcome with LCR1. Keep statuses, review and source revisions
+explicit. Do not update toolchain/configuration/workflows, edit peers, or promote
+code through this allowance. Compilation feedback is not axiom review, semantic
+acceptance or adoption. Other four researchers are not resumed by this setup.
+
+The trusted report publisher has narrowly delegated authority to create these
+feedback files on main. It does not change proofs, source statements or agent
+status rows. That machine-file publication is an explicit exception to ordinary
+raw-output placement for this user-requested accessible compiler-feedback loop.
+The previously adopted local execution route remains available to LCR1 for final
+integration checks; cloud results do not claim access to the Mac worktrees.
+
 Preparation permits document/source inspection, drafting and document checks.
 The maintainer subsequently authorized LCR1's software installation and package
 bootstrap, recorded in [LCR1/02](2026-10-09-lean01-LCR1-02-work.md).
