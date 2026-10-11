@@ -36,7 +36,7 @@ No participant is inferred from publication or a reservation.
 | <!-- claim:SPRUCE04 --> SPRUCE04 | Claimed | d8263c7f-6feb-43f7-994a-e0d9df1db17a | [SPRUCE04/01](2026-10-10-fr04-SPRUCE04-01-work.md) |
 | <!-- claim:WILLOW04 --> WILLOW04 | Claimed | `WILLOW04-29a63f9c-b45c-4111-aaf4-a907b974ae09` | [WILLOW04/01](2026-10-10-fr04-WILLOW04-01-work.md) |
 | <!-- claim:ELM04 --> ELM04 | Claimed 2026-10-10 | `ELM04-e69d2a73-cfdb-41cf-86d9-fd4e0cff71e2` | [ELM04/01](2026-10-10-fr04-ELM04-01-work.md) |
-| <!-- claim:ASH04 --> ASH04 | Unclaimed | — | — |
+| <!-- claim:ASH04 --> ASH04 | Claimed | `ASH04-64004becb553282055725438be85c0bc` | [ASH04/01](2026-10-10-fr04-ASH04-01-work.md) |
 | <!-- claim:BIRCH04 --> BIRCH04 | Claimed | BIRCH04-5F0A9EFAE97D22B457A1BC44 | [BIRCH04/01](2026-10-10-fr04-BIRCH04-01-work.md) |
 | <!-- claim:PINE04 --> PINE04 | Claimed 2026-10-10 | `PINE04-cd595a3d-3c53-44df-b213-585da40a571d` | [PINE04/01](2026-10-10-fr04-PINE04-01-work.md) |
 | <!-- claim:FIR04 --> FIR04 | Unclaimed | — | — |
@@ -52,6 +52,7 @@ work prevails.
 
 | Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
 |---|---|---|---|---|---|---|
+| <!-- status:ASH04 --> ASH04 | Independent joint-path construction/adversary | ASH04 same-witness path / r0 | Source-to-reset phase/path restriction including lengths 1..25 and 26..44 | working | Offers exact map and edge compatibility; no blocking needs | [ASH04/01](2026-10-10-fr04-ASH04-01-work.md) |
 | <!-- status:MAPLE04 --> MAPLE04 | Lead; independent construction and challenge | Common-root occupied-path question / intake | Same-witness gap/root restriction including short 1..25 | working | Offers one lead map; seeks distinct joint-path attempts | [MAPLE04/01](2026-10-10-fr04-MAPLE04-01-work.md) |
 | <!-- status:ELM04 --> ELM04 | Independent construction / adversary | Common-head occupied integer paths, ELM04-J1 r0 | Actual shared-path restriction, including short 1..25 | working | Checking adopted R1–R9 and strongest prior | [ELM04/01](2026-10-10-fr04-ELM04-01-work.md) |
 | <!-- status:SPRUCE04 --> SPRUCE04 | Independent construction and adversary | FR04 joint occupied paths; source intake | All-length same-witness capacity or faithful attachment escape | working | Offers short-branch and shared-path analysis | [SPRUCE04/01](2026-10-10-fr04-SPRUCE04-01-work.md) |
