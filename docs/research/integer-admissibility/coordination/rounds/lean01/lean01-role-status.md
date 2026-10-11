@@ -2,7 +2,7 @@
 
 First-wave assessment, 2026-10-10. All five researchers have published claims;
 candidate implementation and independent reviews are delivered at their stated scopes.
-Status: **LWORD1 cloud compiler trial in setup; explicit resume pending**.
+Status: **LWORD1 cloud compiler trial READY; explicit resume pending**.
 Integrator/preparer: **LCR1**, outside the five-agent team. Mathematical lead:
 **LARCH1** when assigned and invoked. Status rows are last reports, not telemetry.
 [Contract](AGENTS.md); [direction](lean01-direct.md); [prior map](lean01-prior-map.md).
@@ -29,7 +29,9 @@ explicit recorded handoff before edits. Broader proposals go to LCR1.
 file-output checks. LWORD1 retains its existing identity/token and owned branch.
 Compiler results are ordinary readable files on main in
 `lean/check-results/LWORD1/`, keyed by source commit and workflow run.
-The maintainer will issue the resume after setup. Existing researcher status
+Passing/failing fixtures and the untouched Words check have published readable
+reports; the automatic branch trigger is verified. The maintainer may now issue
+the LWORD1 resume. Existing researcher status
 rows below remain their own last reports; this preparation changes none of them.
 
 ## Claim registry
