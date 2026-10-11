@@ -50,7 +50,8 @@ theorem cellStepBalance (a t q h : ℕ) (hq : h + 1 ≤ q) :
         (2 ^ a - 1) * 2 ^ (t + a * (q - (h + 1))) =
         2 ^ (t + a * (q - (h + 1))) * ((2 ^ a - 1) + 1) := by ring
     _ = 2 ^ (t + a * (q - (h + 1))) * 2 ^ a := by rw [htwo]
-    _ = 2 ^ ((t + a * (q - (h + 1))) + a) := by rw [pow_add]
+    _ = 2 ^ ((t + a * (q - (h + 1))) + a) := by
+      exact (Nat.pow_add 2 (t + a * (q - (h + 1))) a).symm
     _ = 2 ^ (t + a * (q - h)) := by
       rw [hq']
       congr 1
