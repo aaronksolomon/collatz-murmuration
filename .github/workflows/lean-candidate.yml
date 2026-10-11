@@ -2,34 +2,43 @@ name: Lean candidate cloud check
 
 on:
   push:
-    branches: ['lean01/lword1']
+    branches: ['lean01/lword1', 'lean01/lcycle1', 'lean01/larch1', 'lean01/lreuse1', 'lean01/lcheck1']
     paths:
-      - 'lean/CollatzCandidates/Words.lean'
+      - 'lean/CollatzCandidates/**'
+      - 'lean/cloud-check.json'
+      - 'tools/check_acceptance.py'
+      - 'tests/test_check_acceptance.py'
       - '.github/workflows/lean-candidate.yml'
   workflow_dispatch:
     inputs:
+      agent:
+        description: Assigned candidate owner
+        type: choice
+        options: [lword1, lcycle1, larch1, lreuse1, lcheck1]
+        default: lword1
       mode:
         description: Candidate check or independent workflow fixture
         type: choice
-        options: [words, smoke-pass, smoke-fail]
-        default: words
+        options: [candidate, words, smoke-pass, smoke-fail]
+        default: candidate
 
 permissions:
   contents: read
 
 concurrency:
-  group: lean-cloud-LWORD1
+  group: lean-cloud-${{ github.event_name == 'push' && github.ref_name || format('lean01/{0}', github.event.inputs.agent || 'lword1') }}
   cancel-in-progress: false
 
 jobs:
   compile:
-    if: github.event_name == 'workflow_dispatch' || github.ref == 'refs/heads/lean01/lword1'
+    if: github.event_name == 'workflow_dispatch' || contains(fromJSON('["refs/heads/lean01/lword1","refs/heads/lean01/lcycle1","refs/heads/lean01/larch1","refs/heads/lean01/lreuse1","refs/heads/lean01/lcheck1"]'), github.ref)
     runs-on: ubuntu-latest
     timeout-minutes: 25
     env:
       LEAN_NUM_THREADS: '1'
       MATHLIB_NO_CACHE_ON_UPDATE: '1'
-      CHECK_MODE: ${{ github.event.inputs.mode || 'words' }}
+      CHECK_MODE: ${{ github.event.inputs.mode || 'candidate' }}
+      CHECK_BRANCH: ${{ github.event_name == 'push' && github.ref_name || format('lean01/{0}', github.event.inputs.agent || 'lword1') }}
     steps:
       - name: Check out trusted infrastructure
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -40,7 +49,7 @@ jobs:
       - name: Check out candidate snapshot
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
-          ref: ${{ github.event_name == 'push' && github.sha || 'lean01/lword1' }}
+          ref: ${{ github.event_name == 'push' && github.sha || env.CHECK_BRANCH }}
           path: source
           persist-credentials: false
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
@@ -49,13 +58,30 @@ jobs:
       - name: Initialize file report before toolchain setup
         env:
           TRIGGER_COMMIT: ${{ github.sha }}
+          GH_TOKEN: ${{ github.token }}
+        working-directory: infra
         run: |
-          python infra/tools/lean_cloud_check.py init \
+          python -m tools.lean_cloud_check init \
             --infra "$GITHUB_WORKSPACE/infra" --source "$GITHUB_WORKSPACE/source" \
             --output "$GITHUB_WORKSPACE/feedback/report.json" \
             --workflow-commit "$TRIGGER_COMMIT" --run-id "$GITHUB_RUN_ID" \
-            --run-attempt "$GITHUB_RUN_ATTEMPT" --mode "$CHECK_MODE"
+            --run-attempt "$GITHUB_RUN_ATTEMPT" --mode "$CHECK_MODE" --agent "$CHECK_BRANCH"
+      - name: Resolve whether the plan has runnable targets
+        id: plan
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          report = json.loads(Path('feedback/report.json').read_text())
+          ready = report['status'] == 'setup_pending'
+          targets = report.get('targets', [report.get('target')])
+          needs_lean = ready and (any(t != 'python-tests' for t in targets) or any(f['path'].endswith('.lean') for f in report.get('source_files', [])))
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
+              out.write(f'ready={str(ready).lower()}\n')
+              out.write(f'needs_lean={str(needs_lean).lower()}\n')
+          PY
       - name: Install pinned Lean environment
+        if: steps.plan.outputs.needs_lean == 'true'
         uses: leanprover/lean-action@f061402b660e0c34644504b324e830f2991d4865 # v1
         with:
           lake-package-directory: infra/lean
@@ -66,21 +92,23 @@ jobs:
           use-mathlib-cache: 'false'
           use-github-cache: 'false'
       - name: Run bounded check and capture diagnostics
+        working-directory: infra
         run: |
-          python infra/tools/lean_cloud_check.py run \
+          python -m tools.lean_cloud_check run \
             --infra "$GITHUB_WORKSPACE/infra" --source "$GITHUB_WORKSPACE/source" \
             --output "$GITHUB_WORKSPACE/feedback/report.json"
       - name: Finalize even when setup fails
         if: always()
+        working-directory: infra
         run: |
-          if test -f feedback/report.json; then
-            python infra/tools/lean_cloud_check.py finalize --output feedback/report.json
+          if test -f "$GITHUB_WORKSPACE/feedback/report.json"; then
+            python -m tools.lean_cloud_check finalize --output "$GITHUB_WORKSPACE/feedback/report.json"
           fi
       - name: Preserve report and complete diagnostic files
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
-          name: lean-LWORD1-feedback-${{ github.run_id }}-${{ github.run_attempt }}
+          name: lean-candidate-feedback-${{ github.run_id }}-${{ github.run_attempt }}
           path: feedback/
           if-no-files-found: error
           retention-days: 14

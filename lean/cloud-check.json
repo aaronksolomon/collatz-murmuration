@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "agent": "LWORD1",
+  "files": [
+    "lean/CollatzCandidates/Words.lean"
+  ],
+  "targets": [
+    "CollatzCandidates.Words"
+  ],
+  "dependencies": []
+}
