@@ -32,7 +32,7 @@ No participant is inferred from publication or a reservation.
 
 | Reserved ID | Claim state | Claim token | First contribution |
 |---|---|---|---|
-| <!-- claim:MAPLE04 --> MAPLE04 | Unclaimed | — | — |
+| <!-- claim:MAPLE04 --> MAPLE04 | Claimed | MAPLE04-e9a6b835-33e4-45fd-8b59-8ad1917bd630 | [MAPLE04/01](2026-10-10-fr04-MAPLE04-01-work.md) |
 | <!-- claim:SPRUCE04 --> SPRUCE04 | Unclaimed | — | — |
 | <!-- claim:WILLOW04 --> WILLOW04 | Unclaimed | — | — |
 | <!-- claim:ELM04 --> ELM04 | Unclaimed | — | — |
@@ -52,3 +52,4 @@ work prevails.
 
 | Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
 |---|---|---|---|---|---|---|
+| <!-- status:MAPLE04 --> MAPLE04 | Lead; independent construction and challenge | Common-root occupied-path question / intake | Same-witness gap/root restriction including short 1..25 | working | Offers one lead map; seeks distinct joint-path attempts | [MAPLE04/01](2026-10-10-fr04-MAPLE04-01-work.md) |
