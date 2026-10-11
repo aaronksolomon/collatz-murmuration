@@ -1,0 +1,32 @@
+{
+  "first_exponent34_crossing_k": 24,
+  "first_failure_or_arrival": {
+    "at_phase": 42,
+    "e": 5,
+    "gate": "minimum_integer_state",
+    "next_L": -1,
+    "next_X": "1750703826104447715671",
+    "previous_X": "18674174145114108967157",
+    "previous_phase": 41
+  },
+  "first_shift_bit": 10,
+  "first_support_r": 7,
+  "head_prefix_L34": 3,
+  "head_prefix_total_after34": 50,
+  "head_to_ancestor": {
+    "forced_gap_E": 1185,
+    "gap_edges": 822,
+    "head_B": 34,
+    "head_L": 4,
+    "head_X": "38816819923536227940419",
+    "head_step": 24,
+    "oldest_B": 1219,
+    "oldest_L": 121,
+    "oldest_X_bits": 193,
+    "oldest_X_sha256": "78b63578e3f14a108c0d257c5d1065af75815663b5bcdc08dadc8d65279c2c9d",
+    "oldest_phase": 846
+  },
+  "missing_gates": "no original ARR-selected mass or whole period proven; failure is fixed template only",
+  "original_root": "2361183241435159740411",
+  "type": "one-head-one-ancestor bounded deterministic fixed-path test"
+}
