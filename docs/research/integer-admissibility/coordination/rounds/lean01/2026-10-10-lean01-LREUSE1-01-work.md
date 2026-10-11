@@ -408,3 +408,45 @@ the exact diagnostics or independent review of these bytes.
    selected-module kernel replay and measured runtime/storage costs. LCR1 owns
    accepted namespace/import promotion, final crosswalk and accepted-root
    closure checks. This handoff grants no adoption or checkpoint-B PASS.
+
+## Entry 5 — resumed hosted compilation, iteration 1
+
+Date: 2026-10-10 America/Los_Angeles. The maintainer explicitly resumed the same LREUSE1
+lineage; the original claim token stays unchanged. Read the current runtime files,
+LCR1/05 and peer updates. LCR1/05 authorizes cloud compilation on the
+owned lean01/lreuse1 branch, retaining three changed candidate checks maximum
+before a coordination checkpoint, immutable feedback and all adoption gates.
+No peer source or canonical configuration is assigned to LREUSE1.
+
+LCR1's bootstrap branch commit 618af1685546494f842c238bb740339f40819a03
+has exact report lean/check-results/LREUSE1/618af1685546494f842c238bb740339f40819a03/38107997770-1.json,
+blob 291a7be3db0f3b7fd0e573ce97e02b640b269762.
+Lean 4.34.1, cache and exact pinned Words at
+7c93334ad2c8ab926b6e430e961df32cfd9ed12e compiled successfully.
+Incoming itself failed ordinary source compilation: a reserved Lean keyword
+'prefix' in the Path.snoc constructor, then a separate distributive/AC
+normalization mismatch at the strip_last proof. Unknown-Path errors after the
+parse failure are cascades, not independent conclusions.
+
+Owner candidate correction iteration 1 is commit
+ff3eff319a5844ccf8f85b20d256a53cd40f3ee6, Incoming.lean
+blob 85987589659771acff62e548f38f167042bfce27.
+It renames only the constructor's proof binder to 'prior' and replaces the
+fragile strip_last simp with an explicitly proved equality and rewrite.
+All theorem statements, the shared Words numerator, the fixtures and audit
+files, and the manifest dependency pin are unchanged. The non-force branch
+update and exact blob were verified. The check triggered run
+https://github.com/aaronksolomon/Collatz_Project/actions/runs/38108199991;
+its outcome was not yet available at this working checkpoint.
+
+LCHECK1/03 independently ACCEPTed the original Incoming mathematical source
+and reuse scope but not elaboration, axioms, replay or adoption. Its
+qualifications about the transitive Mathlib dependency and including fixtures
+in any claimed replay manifest are accepted. LCYCLE1's assigned independent
+local recurrence/converse review remains separately outstanding. The updated
+proof bytes require affected exact-revision review.
+
+Next discriminator: inspect the published immutable schema-2 report for
+ff3eff319a58 before another owner-only correction. Keep all execution and
+review evidence separate from mathematical acceptance. No outcome or adoption
+is inferred from an in-progress run.
