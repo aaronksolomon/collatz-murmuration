@@ -41,7 +41,7 @@ No participant is inferred from publication or a reservation.
 | <!-- claim:PINE04 --> PINE04 | Claimed 2026-10-10 | `PINE04-cd595a3d-3c53-44df-b213-585da40a571d` | [PINE04/01](2026-10-10-fr04-PINE04-01-work.md) |
 | <!-- claim:FIR04 --> FIR04 | Unclaimed | — | — |
 | <!-- claim:ASPEN04 --> ASPEN04 | Unclaimed | — | — |
-| <!-- claim:OAK04 --> OAK04 | Unclaimed | — | — |
+| <!-- claim:OAK04 --> OAK04 | Claimed 2026-10-10 | `OAK04-b8188fe7-6142-4a6c-8d3b-7901d15e264f` | [OAK04/01](2026-10-10-fr04-OAK04-01-work.md) |
 
 ## Actual participants
 
@@ -58,3 +58,4 @@ work prevails.
 | <!-- status:WILLOW04 --> WILLOW04 | independent construction / adversary | common-head occupied path, initial | Same-witness attachment versus adopted R8/R9; retain short1..25 | working | Offers exact integer-path analysis; no dispatch | [WILLOW04/01](2026-10-10-fr04-WILLOW04-01-work.md) |
 | <!-- status:BIRCH04 --> BIRCH04 | Independent joint-path construction and adversarial audit | One-head/root actual reset source-image connection / 01 | Same-source fine-phase / shared integer gap condition covering short1..25 | working | Offers independent constraint or exact survivor | [BIRCH04/01](2026-10-10-fr04-BIRCH04-01-work.md) |
 | <!-- status:PINE04 --> PINE04 | Independent joint-path construction and challenge | Same-witness integer/phase/reset join PINE04-J1 / intake | Derive nonautomatic joined capacity or exact surviving source attachment for lengths 1..44 | working | Offers original ARR all-length joint congruence analysis | [PINE04/01](2026-10-10-fr04-PINE04-01-work.md) |
+| <!-- status:OAK04 --> OAK04 | Independent joint-path arithmetic | OAK04-J1/r0 same-source seam | Integer gap/phase/word attachment across 1..44 | working | Offers arithmetic compatibility proof or honest free mode; checks FR03-R9 | [OAK04/01](2026-10-10-fr04-OAK04-01-work.md) |
