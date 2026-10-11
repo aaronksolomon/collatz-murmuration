@@ -1,0 +1,187 @@
+{
+  "active_stage": "compile",
+  "agent": "LREUSE1",
+  "cache_roots": [
+    "Mathlib.Data.List.Induction",
+    "Mathlib.Data.Nat.Basic",
+    "Mathlib.Data.Nat.ModEq"
+  ],
+  "commands": [
+    {
+      "argv": [
+        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "USER_HOME/work/Collatz_Project/Collatz_Project/infra/tools/run_lean_command.py",
+        "--root",
+        "USER_HOME/work/Collatz_Project/Collatz_Project/infra",
+        "--workdir",
+        "USER_HOME/work/Collatz_Project/Collatz_Project/infra/lean",
+        "--role",
+        "researcher",
+        "--",
+        "lake",
+        "env",
+        "lean",
+        "--version"
+      ],
+      "duration_seconds": 46.091620933,
+      "exit_code": 0,
+      "stage": "runtime-version",
+      "stderr": "info: mathlib: cloning https://github.com/leanprover-community/mathlib4.git\ninfo: mathlib: checking out revision 'd13f23b723b8a846827a245b89c10fc7d3f11612'\ninfo: plausible: cloning https://github.com/leanprover-community/plausible\ninfo: plausible: checking out revision '118aa17ee84656b8bd727fef7c458ee8c833385c'\ninfo: LeanSearchClient: cloning https://github.com/leanprover-community/LeanSearchClient\ninfo: LeanSearchClient: checking out revision 'ddf04cf3949fa556442341e87d47f9f6e6074707'\ninfo: importGraph: cloning https://github.com/leanprover-community/import-graph\ninfo: importGraph: checking out revision 'e928b72544873815af278d38681b31c0293588e3'\ninfo: proofwidgets: cloning https://github.com/leanprover-community/ProofWidgets4\ninfo: proofwidgets: checking out revision '106ff4fafc74ef4ac99d81dbf3ab399118f497a5'\ninfo: aesop: cloning https://github.com/leanprover-community/aesop\ninfo: aesop: checking out revision '355695d523e41d0554926416cba2a2b3544fbbc9'\ninfo: Qq: cloning https://github.com/leanprover-community/quote4\ninfo: Qq: checking out revision '6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259'\ninfo: batteries: cloning https://github.com/leanprover-community/batteries\ninfo: batteries: checking out revision 'f2effa3d803fda822b1f97b806c47cf2adfbcbc2'\ninfo: Cli: cloning https://github.com/leanprover/lean4-cli\ninfo: Cli: checking out revision 'e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204'\n",
+      "stdout": "LEAN01 heartbeat: 15.1s, group RSS 223.1 MiB\nLEAN01 heartbeat: 30.3s, group RSS 253.0 MiB\nLEAN01 heartbeat: 45.5s, group RSS 875.5 MiB\nLean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)\nLEAN01: completed; 46.06s; peak group RSS 916.8 MiB; receipt USER_HOME/work/Collatz_Project/Collatz_Project/infra/working_data/lean01/command-runs/640858c1197d4ad9859e860c7170d1f3.json\n"
+    },
+    {
+      "argv": [
+        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "USER_HOME/work/Collatz_Project/Collatz_Project/infra/tools/run_lean_command.py",
+        "--root",
+        "USER_HOME/work/Collatz_Project/Collatz_Project/infra",
+        "--workdir",
+        "USER_HOME/work/Collatz_Project/Collatz_Project/infra/lean",
+        "--role",
+        "researcher",
+        "--",
+        "lake",
+        "exe",
+        "cache",
+        "get",
+        "Mathlib.Data.List.Induction",
+        "Mathlib.Data.Nat.Basic",
+        "Mathlib.Data.Nat.ModEq"
+      ],
+      "duration_seconds": 21.633619676999984,
+      "exit_code": 0,
+      "stage": "cache",
+      "stderr": "✔ [1/5] Built Cache.Cli (225ms)\n✔ [3/8] Built Cache.Lean (272ms)\n✔ [5/11] Built Batteries.Tactic.OpenPrivate (577ms)\n✔ [6/12] Built Cache.IO (916ms)\n✔ [7/12] Built Cache.Env (234ms)\n✔ [8/12] Built Cache.Hashing (539ms)\n✔ [9/12] Built Cache.Infra (283ms)\n✔ [10/12] Built Cache.Requests (1.2s)\n✔ [11/15] Built Cache.Marker (433ms)\n✔ [12/15] Built Cache.Upload.Dest (454ms)\n✔ [13/19] Built Cache.Upload.Curl (454ms)\n✔ [14/20] Built Cache.Upload.Azure (434ms)\n✔ [16/42] Built Cache.Upload.Rclone (455ms)\n✔ [17/42] Built Cache.Query (512ms)\n✔ [18/42] Built Cache.Upload.S3 (515ms)\n✔ [19/42] Built Cache.Cli:c.o (83ms)\n✔ [20/42] Built Cache.Lean:c.o (85ms)\n✔ [21/42] Built Batteries.Tactic.OpenPrivate:c.o (651ms)\n✔ [22/42] Built Cache.IO:c.o (833ms)\n✔ [23/42] Built Cache.Hashing:c.o (247ms)\n✔ [24/42] Built Cache.Env:c.o (89ms)\n✔ [25/42] Built Cache.Infra:c.o (130ms)\n✔ [26/42] Built Cache.Requests:c.o (1.4s)\n✔ [27/42] Built Cache.Marker:c.o (70ms)\n✔ [28/42] Built Cache.Upload.Dest:c.o (70ms)\n✔ [29/42] Built Cache.Upload.Curl:c.o (107ms)\n✔ [30/42] Built Cache.Upload.Azure:c.o (82ms)\n✔ [31/42] Built Cache.Upload.Rclone:c.o (101ms)\n✔ [32/42] Built Cache.Query:c.o (169ms)\n✔ [33/42] Built Cache.Upload.S3:c.o (178ms)\n✔ [34/42] Built Cache.Warning (473ms)\n✔ [35/42] Built Cache.Upload.Defs (498ms)\n✔ [36/42] Built Cache.Warning:c.o (145ms)\n✔ [37/42] Built Cache.Upload.Defs:c.o (82ms)\n✔ [38/42] Built Cache.Upload (406ms)\n✔ [39/42] Built Cache.Upload:c.o (67ms)\n✔ [40/42] Built Cache.Main (721ms)\n✔ [41/42] Built Cache.Main:c.o (503ms)\n✔ [42/42] Built cache:exe (728ms)\n\rDownloaded: 1 file(s) [attempted 1/607 = 0%, 194 KB/s], Decompressed: 0\rDownloaded: 29 file(s) [attempted 29/607 = 4%, 166 KB/s], Decompressed: 17\rDownloaded: 125 file(s) [attempted 125/607 = 20%, 2274 KB/s], Decompressed: 29\rDownloaded: 248 file(s) [attempted 248/607 = 40%, 467 KB/s], Decompressed: 48\rDownloaded: 342 file(s) [attempted 342/607 = 56%, 136 KB/s], Decompressed: 48\rDownloaded: 452 file(s) [attempted 452/607 = 74%, 383 KB/s], Decompressed: 48\rDownloaded: 570 file(s) [attempted 570/607 = 93%, 1779 KB/s], Decompressed: 48\rDownloaded: 607 file(s) [attempted 607/607 = 100%, 1779 KB/s], Decompressed: 48\n",
+      "stdout": "LEAN01 heartbeat: 15.0s, group RSS 1651.9 MiB\nCurrent branch: HEAD\nUsing cache from origin: (some leanprover-community/mathlib4)\nAttempting to download 607 file(s) from leanprover-community/mathlib4 cache at https://cache.mathlib.org/mathlib4-master\nDecompressed 607 file(s)\nAlready decompressed 607 file(s)\nLEAN01: completed; 21.56s; peak group RSS 1695.1 MiB; receipt USER_HOME/work/Collatz_Project/Collatz_Project/infra/working_data/lean01/command-runs/d3c82dc1564c4afe8f182440fe5aabeb.json\n"
+    },
+    {
+      "argv": [
+        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "USER_HOME/work/Collatz_Project/Collatz_Project/infra/tools/run_lean_command.py",
+        "--root",
+        "USER_HOME/work/Collatz_Project/Collatz_Project/infra",
+        "--workdir",
+        "USER_HOME/work/Collatz_Project/Collatz_Project/infra/lean",
+        "--role",
+        "researcher",
+        "--",
+        "lake",
+        "build",
+        "+CollatzCandidates.Words"
+      ],
+      "duration_seconds": 1.7017394330000002,
+      "exit_code": 0,
+      "stage": "dependency-build",
+      "stderr": "",
+      "stdout": "⚠ [135/135] Built CollatzCandidates.Words (605ms)\nwarning: CollatzCandidates/Words.lean:113:24: This simp argument is unused:\n  totalExponent\n\nHint: Omit it from the simp argument list.\n  [apply] simp [prefixExponent]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: CollatzCandidates/Words.lean:132:58: This simp argument is unused:\n  Nat.add_mul\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [List.cons_append, numerator_cons, List.length_append, totalExponent_cons, ih, Nat.pow_add,\n    Nat.mul_add]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nBuild completed successfully (135 jobs).\nLEAN01: completed; 1.55s; peak group RSS 1741.6 MiB; receipt USER_HOME/work/Collatz_Project/Collatz_Project/infra/working_data/lean01/command-runs/dc6201e458614af5aeea8910a2095e53.json\n"
+    },
+    {
+      "argv": [
+        "/opt/hostedtoolcache/Python/3.12.15/x64/bin/python",
+        "USER_HOME/work/Collatz_Project/Collatz_Project/infra/tools/run_lean_command.py",
+        "--root",
+        "USER_HOME/work/Collatz_Project/Collatz_Project/infra",
+        "--workdir",
+        "USER_HOME/work/Collatz_Project/Collatz_Project/infra/lean",
+        "--role",
+        "researcher",
+        "--",
+        "lake",
+        "build",
+        "+CollatzCandidates.Incoming",
+        "+CollatzCandidates.IncomingAudit",
+        "+CollatzCandidates.IncomingFixtures"
+      ],
+      "duration_seconds": 2.105470500999985,
+      "exit_code": 1,
+      "stage": "compile",
+      "stderr": "error: build failed\n",
+      "stdout": "⚠ [134/367] Replayed CollatzCandidates.Words\nwarning: CollatzCandidates/Words.lean:113:24: This simp argument is unused:\n  totalExponent\n\nHint: Omit it from the simp argument list.\n  [apply] simp [prefixExponent]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: CollatzCandidates/Words.lean:132:58: This simp argument is unused:\n  Nat.add_mul\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [List.cons_append, numerator_cons, List.length_append, totalExponent_cons, ih, Nat.pow_add,\n    Nat.mul_add]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n✖ [624/626] Building CollatzCandidates.Incoming (952ms)\ntrace: .> LEAN_PATH=USER_HOME/work/Collatz_Project/Collatz_Project/infra/lean/.lake/packages/Cli/.lake/build/lib/lean:USER_HOME/work/Collatz_Project/Collatz_Project/infra/lean/.lake/packages/batteries/.lake/build/lib/lean:USER_HOME/work/Collatz_Project/Collatz_Project/infra/lean/.lake/packages/Qq/.lake/build/lib/lean:USER_HOME/work/Collatz_Project/Collatz_Project/infra/lean/.lake/packages/aesop/.lake/build/lib/lean:USER_HOME/work/Collatz_Project/Collatz_Project/infra/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:USER_HOME/work/Collatz_Project/Collatz_Project/infra/lean/.lake/packages/importGraph/.lake/build/lib/lean:USER_HOME/work/Collatz_Project/Collatz_Project/infra/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:USER_HOME/work/Collatz_Project/Collatz_Project/infra/lean/.lake/packages/plausible/.lake/build/lib/lean:USER_HOME/work/Collatz_Project/Collatz_Project/infra/lean/.lake/packages/mathlib/.lake/build/lib/lean:USER_HOME/work/Collatz_Project/Collatz_Project/infra/lean/.lake/build/lib/lean USER_HOME/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean USER_HOME/work/Collatz_Project/Collatz_Project/infra/lean/CollatzCandidates/Incoming.lean -o USER_HOME/work/Collatz_Project/Collatz_Project/infra/lean/.lake/build/lib/lean/CollatzCandidates/Incoming.olean -i USER_HOME/work/Collatz_Project/Collatz_Project/infra/lean/.lake/build/lib/lean/CollatzCandidates/Incoming.ilean -c USER_HOME/work/Collatz_Project/Collatz_Project/infra/lean/.lake/build/ir/CollatzCandidates/Incoming.c --setup USER_HOME/work/Collatz_Project/Collatz_Project/infra/lean/.lake/build/ir/CollatzCandidates/Incoming.setup.json --json\nerror: CollatzCandidates/Incoming.lean:52:7: unexpected token 'prefix'; expected '_' or identifier\nerror: CollatzCandidates/Incoming.lean:52:15: unexpected identifier; expected prec\nerror: CollatzCandidates/Incoming.lean:57:9: Function expected at\n  Path\nbut this term has type\n  ?m.1\n\nNote: Expected a function because this term is being applied to the argument\n  w\n\nHint: The identifier `Path` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.\nerror: CollatzCandidates/Incoming.lean:63:9: Function expected at\n  Path\nbut this term has type\n  ?m.1\n\nNote: Expected a function because this term is being applied to the argument\n  w\n\nHint: The identifier `Path` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.\nerror: CollatzCandidates/Incoming.lean:69:9: Function expected at\n  Path\nbut this term has type\n  ?m.1\n\nNote: Expected a function because this term is being applied to the argument\n  w\n\nHint: The identifier `Path` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.\nerror: CollatzCandidates/Incoming.lean:81:9: Function expected at\n  Path\nbut this term has type\n  ?m.1\n\nNote: Expected a function because this term is being applied to the argument\n  w\n\nHint: The identifier `Path` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.\nerror: CollatzCandidates/Incoming.lean:101:9: Function expected at\n  Path\nbut this term has type\n  ?m.1\n\nNote: Expected a function because this term is being applied to the argument\n  w\n\nHint: The identifier `Path` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.\nerror: CollatzCandidates/Incoming.lean:101:40: unsolved goals\nx✝ : Sort u_1\nPath : x✝\nw : ExponentWord\nV X : ℕ\nh : sorry\n⊢ 2 ^ totalExponent w * X ≡ numerator w [MOD 3 ^ List.length w]\nerror: CollatzCandidates/Incoming.lean:108:10: Function expected at\n  Path\nbut this term has type\n  ?m.1\n\nNote: Expected a function because this term is being applied to the argument\n  w\n\nHint: The identifier `Path` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.\nerror: CollatzCandidates/Incoming.lean:108:28: Function expected at\n  Path\nbut this term has type\n  ?m.1\n\nNote: Expected a function because this term is being applied to the argument\n  w\n\nHint: The identifier `Path` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.\nerror: CollatzCandidates/Incoming.lean:108:51: unsolved goals\nx✝ : Sort u_1\nPath : x✝\nw : ExponentWord\nV U X : ℕ\nhV : sorry\nhU : sorry\n⊢ V = U\nerror: CollatzCandidates/Incoming.lean:116:9: Function expected at\n  Path\nbut this term has type\n  ?m.1\n\nNote: Expected a function because this term is being applied to the argument\n  w\n\nHint: The identifier `Path` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.\nerror: CollatzCandidates/Incoming.lean:116:64: unsolved goals\nx✝ : Sort u_1\nPath : x✝\nw : ExponentWord\nV X : ℕ\nh : sorry\n⊢ numerator w < 2 ^ totalExponent w * X\nerror: CollatzCandidates/Incoming.lean:173:4: Type mismatch: After simplification, term\n  hfull\n has type\n  (Y * 3 + 1) * 2 ^ totalExponent w ≡ 3 * numerator w + 2 ^ totalExponent w [MOD 3 * 3 ^ List.length w]\nbut is expected to have type\n  Y * (3 * 2 ^ totalExponent w) + 2 ^ totalExponent w ≡ 3 * numerator w + 2 ^ totalExponent w [MOD\n    3 * 3 ^ List.length w]\nerror: CollatzCandidates/Incoming.lean:184:15: Function expected at\n  Path\nbut this term has type\n  ?m.1\n\nNote: Expected a function because this term is being applied to the argument\n  w\n\nHint: The identifier `Path` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.\nerror: CollatzCandidates/Incoming.lean:187:15: Function expected at\n  Path\nbut this term has type\n  x✝\n\nNote: Expected a function because this term is being applied to the argument\n  w\nerror: CollatzCandidates/Incoming.lean:189:14: Invalid field notation: Field projection operates on types of the form `C ...` where C is a constant. The expression\n  Path\nhas type `x✝` which does not have the necessary form.\nerror: CollatzCandidates/Incoming.lean:196:14: Invalid field notation: Field projection operates on types of the form `C ...` where C is a constant. The expression\n  Path\nhas type `x✝` which does not have the necessary form.\nerror: CollatzCandidates/Incoming.lean:202:29: Function expected at\n  Path\nbut this term has type\n  ?m.1\n\nNote: Expected a function because this term is being applied to the argument\n  w\n\nHint: The identifier `Path` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.\nwarning: CollatzCandidates/Incoming.lean:237:21: This simp argument is unused:\n  Nat.mul_mod\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Nat.add_mod] at hmod\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nSome required targets logged failures:\n- CollatzCandidates.Incoming\nLEAN01: child-failed; 2.08s; peak group RSS 2394.7 MiB; receipt USER_HOME/work/Collatz_Project/Collatz_Project/infra/working_data/lean01/command-runs/048bc1eef40b461eab5c0619a07e935c.json\n"
+    }
+  ],
+  "dependencies": [
+    {
+      "agent": "LWORD1",
+      "commit": "7c93334ad2c8ab926b6e430e961df32cfd9ed12e",
+      "files": [
+        {
+          "blob": "3965b27834696b40329dee8c08c3d524cc6b2844",
+          "path": "lean/CollatzCandidates/Words.lean",
+          "sha256": "a341e82e793e76b6949bc88a60da2869c0d25b43c00549cd23593857fc549dbb"
+        }
+      ]
+    }
+  ],
+  "diagnostic_truncated": false,
+  "evidence_kind": "candidate-compiler-feedback",
+  "failed_exit_code": 1,
+  "failed_stage": "compile",
+  "finished_at": "2026-10-11T03:21:21.617583+00:00",
+  "full_log": "USER_HOME/work/Collatz_Project/Collatz_Project/feedback/report.log",
+  "infrastructure_commit": "df22432ebdb6320c120f7f9c8b5a6e7f389ce9ee",
+  "limits": {
+    "lean_threads": 1,
+    "rss_mib": 4096,
+    "seconds_per_command": 600
+  },
+  "manifest_blob": "61d2e4d89300525f3fabd6e3b0cfe270dbef0f47",
+  "manifest_sha256": "366a1025b7cd8a25285aa0b1ff93895280bc62825d70eb854a280b108727dd6a",
+  "mode": "candidate",
+  "pins": {
+    "lean": "leanprover/lean4:v4.34.1",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612"
+  },
+  "plan": {
+    "agent": "LREUSE1",
+    "dependencies": [
+      {
+        "agent": "LWORD1",
+        "commit": "7c93334ad2c8ab926b6e430e961df32cfd9ed12e",
+        "files": [
+          "lean/CollatzCandidates/Words.lean"
+        ]
+      }
+    ],
+    "files": [
+      "lean/CollatzCandidates/Incoming.lean",
+      "lean/CollatzCandidates/IncomingAudit.lean",
+      "lean/CollatzCandidates/IncomingFixtures.lean"
+    ],
+    "schema_version": 1,
+    "targets": [
+      "CollatzCandidates.Incoming",
+      "CollatzCandidates.IncomingAudit",
+      "CollatzCandidates.IncomingFixtures"
+    ]
+  },
+  "run_attempt": "1",
+  "run_id": "38107997770",
+  "schema_version": 2,
+  "source_branch": "lean01/lreuse1",
+  "source_commit": "618af1685546494f842c238bb740339f40819a03",
+  "source_files": [
+    {
+      "blob": "aa715cb2bfe672e324d8a07141fae743ba8a84a3",
+      "path": "lean/CollatzCandidates/Incoming.lean",
+      "sha256": "3e7c1ec1b40eb75fdf41f7c85fc774e5c71fad1bbac107bab404959411c56a36"
+    },
+    {
+      "blob": "e76f47eaaede6c5f742ef177e5a554e114b2bbc2",
+      "path": "lean/CollatzCandidates/IncomingAudit.lean",
+      "sha256": "6a84e87b5b272a58f1998611ee137d9a73210eac5c189e6a04628719be055efb"
+    },
+    {
+      "blob": "0fd2152142de0190bb0c05f024eb2f4100115666",
+      "path": "lean/CollatzCandidates/IncomingFixtures.lean",
+      "sha256": "2b05a7b55c1fd71a55042d7a8a4c66ff051d570000142b04abc38d3cb5f9cfde"
+    }
+  ],
+  "started_at": "2026-10-11T03:19:34.773367+00:00",
+  "status": "failed",
+  "targets": [
+    "CollatzCandidates.Incoming",
+    "CollatzCandidates.IncomingAudit",
+    "CollatzCandidates.IncomingFixtures"
+  ],
+  "workflow_commit": "618af1685546494f842c238bb740339f40819a03"
+}
