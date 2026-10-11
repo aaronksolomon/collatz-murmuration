@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "agent": "LREUSE1",
+  "files": [
+    "lean/CollatzCandidates/Incoming.lean",
+    "lean/CollatzCandidates/IncomingAudit.lean",
+    "lean/CollatzCandidates/IncomingFixtures.lean"
+  ],
+  "targets": [
+    "CollatzCandidates.Incoming",
+    "CollatzCandidates.IncomingAudit",
+    "CollatzCandidates.IncomingFixtures"
+  ],
+  "dependencies": [
+    {
+      "agent": "LWORD1",
+      "commit": "7c93334ad2c8ab926b6e430e961df32cfd9ed12e",
+      "files": [
+        "lean/CollatzCandidates/Words.lean"
+      ]
+    }
+  ]
+}
