@@ -18,3 +18,12 @@ Check legality, zero endpoints, nonnegative gaps and gap sum z; coprimality/prim
 - Intended command: `python3 rp01_dense_nonunit_probe.py`.
 - Outcome expectations: successful generator/inequality sanity checks or exact smallest failed assumption. The asymptotic existence proof is analytic and not established by samples.
 - Preserve probe source, environment, input rows, checks, failures and summary adjacent to this run file.
+
+
+## Additional bounded check #2 — preregistered before execution
+
+- Purpose: Check a nonzero linear-density selection of height-two gadgets; first convergent run included only (485,306), for which floor(u/1000)=0, so it did not test gadget interactions.
+- Scope: For u in {1009,2017,3001}, n=ceil(u*log_2 3) via Decimal 70-digit calculation; keep gcd(n,u)=1, D>0. For each, k in {1,2,3} subject to the same inverse-distance ramp condition; target floor(u/200) gadgets. At most nine cases, u<=3001. All other exact checks as in #1; no claim that these rows are continued-fraction convergents or that the asymptotic lower phase bound applies at these finite scales.
+- Code: separate `rp01_dense_nonunit_probe_gadgets.py`, derived from first probe with only the row selection and gadget density changed; Python standard library, no installations or external jobs.
+- Planned command: `python3 rp01_dense_nonunit_probe_gadgets.py`; report every checked case and any nonactivation.
+- At prerecord: no #2 execution yet. The first probe output/source will be preserved unchanged.
