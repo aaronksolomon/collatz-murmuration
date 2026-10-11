@@ -1,0 +1,36 @@
+# BIRCH04/05 exact witness execution result
+
+- Command: `python3 witness.py`, one preregistered fixture, exact Python integers and Fraction.
+- **PASS**, 76 actual 2-adic Collatz successor valuations; 77 distinct positive odd states; 38 boundaries of 37 consecutive literal shared-state reset blocks; all 77 mechanical heights, source-root floors and exact rational clocks valid.
+- Root x numerical only, not S129-certified; original ARR selection, mass, true head attachment, closed seam and least period untested.
+
+~~~json
+{
+  "distinct_integer_states": 77,
+  "edges": 76,
+  "incoming_pair_k_list_chronological": [8,4,5,6,5,8,8,3,9,5,4,4,6,7,7,3,8,6,6,5,11,3,7,14,7,9],
+  "integer_states": 77,
+  "max_clock_floor": 337133720,
+  "max_height": 121,
+  "min_clock_floor": 337133720,
+  "min_height": 6,
+  "oldest_state_bits": 193,
+  "oldest_state_sha256": "78b63578e3f14a108c0d257c5d1065af75815663b5bcdc08dadc8d65279c2c9d",
+  "ordinary_incoming_exponents": [4,3],
+  "reset_blocks": 37,
+  "reset_boundaries": 38,
+  "root_x": "2361183241434822606851",
+  "source_P_lower_bound_floor": 337133720,
+  "source_P_upper_margin_floor": 1784755100,
+  "source_X": "208768560647047556890619",
+  "source_candidates_skipped_mod3": 0,
+  "source_h": 6,
+  "source_mod_2_pow_35": "34359738363",
+  "source_phase": 900,
+  "terminal_state_bits": 80,
+  "terminal_state_sha256": "8655c0cc798567a9e4fafa41103217267c0e1d63c0a4893e680e4a9ed48c6e53",
+  "tests": "PASS exact odd valuations, phase heights, floors, rational clocks, 37 shared reset blocks"
+}
+~~~
+
+One numeric root; one `s=900` source chosen from a full-word congruence cylinder; 26 reverse two-edge reset pairs + two earlier ordinary reverse letters; eleven forward two-edge reset blocks; one 76-edge forward rerun. Exact clock checks used rational `A_t=3**t/2**B_t` and the adopted numerical bound `delta*x > Bstar`, rather than constructing astronomical `D`. Deterministic choice code and falsifiers: [witness.py](witness.py), [run.md](run.md). Source contents match the executed Python 3 script.
