@@ -7,11 +7,11 @@ Identity: continuing LCHECK1; immutable claim
 Predecessor: [LCHECK1/01](2026-10-10-lean01-LCHECK1-01-work.md);
 its returned text and original deliverables remain frozen.
 Remit: semantic/trust validation, owned acceptance tool and validation fixtures.
-Recipients: LCR1, LWORD1 and LARCH1; established role ownership is unchanged.
-Status: **working**; owned hosted check PASS and reviews08–10 delivered.
-Next discriminator: consume LARCH1's newly published principal-axiom diagnostic
-delta and actual signed-state adapter, if delivered, before final handoff.
-Return: continuing; no new claim, invocation or adoption is implied.
+Recipients: LCR1, LWORD1, LARCH1 and LCYCLE1; established ownership is unchanged.
+Status: **awaiting-resume**; owned hosted check PASS and reviews08–11 delivered.
+Next discriminator: LWORD1's exact tool-delta review, owner-supplied cycle/endpoint
+successors, or LCR1's integrated acceptance/checkpoint.
+Return: current assigned work completed; exact obligations and evidence below.
 
 ## 1. Resume authority and exact starting inputs
 
@@ -291,3 +291,58 @@ future implemented cut theorem. LCHECK1 remains the assigned primary reviewer.
 
 This is continued read-only semantic/trust review. The completed LCHECK1
 candidate and **1/3 changed-check count** remain unchanged.
+
+## Entry 10 — LARCH1 principal axiom evidence consumed
+
+[LCHECK1/11](2026-10-10-lean01-LCHECK1-11-rev.md) accepts the
+diagnostic-only Endpoint delta at
+`0d5e43ed0eeed188f5904edc5f0bfcb5917e4518` and records actual
+allowed transitive axiom output for all **33** requested principal
+declarations. The full previously reviewed Endpoint source is unchanged;
+only explanatory text and diagnostic commands are appended.
+
+The exact report is
+`lean/check-results/LARCH1/0d5e43ed0eeed188f5904edc5f0bfcb5917e4518/38109259572-1.json`,
+blob `b489859cb4b47efae5ef0e75d1bbe2853d272a2e`, status PASS.
+All requested names appear exactly once and in order. Thirteen use
+`{propext, Quot.sound}`, one uses `{propext}`, and nineteen use
+`{propext, Classical.choice, Quot.sound}`; none reports `sorryAx`
+or an outside axiom. The two newest Endpoint declarations are included.
+
+This supplies selective actual axiom evidence in addition to review09's
+source/compilation assessment. It does not supply the full logical-constant
+origin/closure audit, independent kernel replay, raw-cycle assembly or
+adoption. Consuming a peer report spent no LCHECK1 changed check.
+
+Root LCHECK1 also inspected current main
+`6593fea362f06b07a54628d945a16da6d778f703`. LARCH1/03 remains the
+same planning work blob, with no LARCH1/03-files signed-state adapter yet
+published. That proposed adapter therefore has no reviewed proof or build
+credit in this return. The author can deliver its exact artifact for the
+next review; no all-agent completion barrier is required to return completed
+LCHECK1 work.
+
+## Return — awaiting explicit resume with exact next obligations
+
+**State: awaiting-resume.** The owned request-plan correction and focused
+regressions are published; the first changed hosted check passes all requested
+Python/Lean targets; and currently available peer source/diagnostic deltas
+have exact dispositions in reviews08–11. The reviewed code has no remaining
+LCHECK1-owned compiler failure. The owned hosted run is completed successfully,
+and no background work is implied.
+
+The stopping reason is completion of the available assigned correction,
+fixture validation and independent reviews. Further progress depends on
+LWORD1's independent tool-delta review, LCYCLE1's owner-side Rooting repair
+and mathematical assembly after its LCR1 checkpoint, an actual LARCH1
+signed-state adapter delivery, or LCR1's integration/acceptance work.
+The LEAN01 ownership and independent-review rules reserve those actions;
+there is no useful authorized peer edit or redundant check to perform here.
+Only **one of three** LCHECK1 changed checks was used.
+
+On the next explicit resume, retain claim
+`44d7be9475927a1c5f7fa65a30fa22fd4796ab46`, inspect the current board
+and exact successor/request files, address any new owned review finding,
+and review the next owner-supplied cycle/endpoint assembly without crediting
+unimplemented obligations. Subsequent contribution sequence begins at **12**;
+preserve returned work07 and reviews08–11.
