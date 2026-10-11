@@ -321,3 +321,44 @@ theorem wordDerivedEndpointOfCompositionNoPowerPremise (w : Words.ExponentWord)
     (compositionImpliesStrictPower w X hw hcycle) hcycle
 
 end CollatzCandidates.EndpointArithmetic
+
+/-!
+LARCH1/03 selective axiom diagnostics. These preserve the original 31-name
+print scope and include both later composition declarations. This is not a
+full imported-closure policy check or kernel replay. Exact execution evidence
+belongs to the immutable hosted report for this source commit.
+-/
+
+#print axioms CollatzCandidates.ProfileKernel.floor_mechanical_decomposition
+#print axioms CollatzCandidates.ProfileKernel.floor_residue_lt
+#print axioms CollatzCandidates.ProfileKernel.floorC_zero_or_one
+#print axioms CollatzCandidates.ProfileKernel.prefixWord_recover
+#print axioms CollatzCandidates.ProfileKernel.wordHeight_legal
+#print axioms CollatzCandidates.ProfileKernel.wordHeight_prefix
+#print axioms CollatzCandidates.ProfileKernel.wordHeight_ordinary
+#print axioms CollatzCandidates.ProfileKernel.wordFromHeight_legal
+#print axioms CollatzCandidates.ProfileKernel.wordHeight_wordFromHeight
+#print axioms CollatzCandidates.ProfileKernel.wordFromHeight_wordHeight
+#print axioms CollatzCandidates.ProfileKernel.wordHeight_exactGapGcd_iff
+#print axioms CollatzCandidates.QuotientArithmetic.wordsNumerator_eq_range
+#print axioms CollatzCandidates.QuotientArithmetic.profileCellSubtractionsExact
+#print axioms CollatzCandidates.QuotientArithmetic.cellWeightPositive
+#print axioms CollatzCandidates.QuotientArithmetic.wordMassBalance
+#print axioms CollatzCandidates.QuotientArithmetic.profileMassBalance
+#print axioms CollatzCandidates.QuotientArithmetic.wordGcdContent
+#print axioms CollatzCandidates.QuotientArithmetic.profileGcdContent
+#print axioms CollatzCandidates.QuotientArithmetic.baselineGcdContent
+#print axioms CollatzCandidates.QuotientArithmetic.reducedFactorsCoprime
+#print axioms CollatzCandidates.EndpointArithmetic.wordEndpointIff
+#print axioms CollatzCandidates.EndpointArithmetic.profileEndpointIff
+#print axioms CollatzCandidates.EndpointArithmetic.positiveWordEndpointIff
+#print axioms CollatzCandidates.EndpointArithmetic.positiveProfileEndpointIff
+#print axioms CollatzCandidates.EndpointArithmetic.positiveDeterminantProfileEndpointIff
+#print axioms CollatzCandidates.EndpointArithmetic.wordEndpointOfCyclicComposition
+#print axioms CollatzCandidates.EndpointArithmetic.reducedEndpoint_strictMassBound
+#print axioms CollatzCandidates.EndpointArithmetic.reducedEndpoint_sourceSubtraction
+#print axioms CollatzCandidates.ProfileKernel.word_coefficient_total_eq_quotientCount
+#print axioms CollatzCandidates.ProfileKernel.word_source_parameters
+#print axioms CollatzCandidates.EndpointArithmetic.wordDerivedEndpointOfComposition
+#print axioms CollatzCandidates.EndpointArithmetic.compositionImpliesStrictPower
+#print axioms CollatzCandidates.EndpointArithmetic.wordDerivedEndpointOfCompositionNoPowerPremise
