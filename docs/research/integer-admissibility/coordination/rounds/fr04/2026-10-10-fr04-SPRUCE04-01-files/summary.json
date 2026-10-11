@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "scope": "finite exact checks only",
+  "counts": {
+    "kernel_cases": 18,
+    "histories": 444,
+    "exact_edges": 25308,
+    "gap_paths": 12,
+    "gap_edges": 23910
+  },
+  "elapsed_seconds": 0.851541
+}

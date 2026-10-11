@@ -1,0 +1,9 @@
+{"kind": "start", "python": "3.12.14", "root": "2361183241434822606851", "wall_limit": 45}
+{"completed": "mr_source", "counts": {"exact_edges": 6156, "gap_edges": 0, "gap_paths": 0, "histories": 108, "kernel_cases": 18}, "height": 0, "kind": "progress", "phase": 900}
+{"completed": "mr_source", "counts": {"exact_edges": 12312, "gap_edges": 0, "gap_paths": 0, "histories": 216, "kernel_cases": 18}, "height": 9, "kind": "progress", "phase": 900}
+{"completed": "mr_source", "counts": {"exact_edges": 18468, "gap_edges": 0, "gap_paths": 0, "histories": 324, "kernel_cases": 18}, "height": 0, "kind": "progress", "phase": 2048}
+{"completed": "mr_source", "counts": {"exact_edges": 24624, "gap_edges": 0, "gap_paths": 0, "histories": 432, "kernel_cases": 18}, "height": 9, "kind": "progress", "phase": 2048}
+{"completed": "jp_packet", "counts": {"exact_edges": 24852, "gap_edges": 0, "gap_paths": 0, "histories": 436, "kernel_cases": 18}, "kind": "progress", "phase": 2048}
+{"completed": "jp_packet", "counts": {"exact_edges": 25080, "gap_edges": 0, "gap_paths": 0, "histories": 440, "kernel_cases": 18}, "kind": "progress", "phase": 4096}
+{"completed": "jp_packet", "counts": {"exact_edges": 25308, "gap_edges": 0, "gap_paths": 0, "histories": 444, "kernel_cases": 18}, "kind": "progress", "phase": 6144}
+{"counts": {"exact_edges": 25308, "gap_edges": 23910, "gap_paths": 12, "histories": 444, "kernel_cases": 18}, "elapsed_seconds": 0.851541, "kind": "complete", "scope": "finite exact checks only", "status": "passed"}
