@@ -1,0 +1,25 @@
+OAK04/02 — fixed-row exact-rational bounded certificate outcome
+Source: delta_cert.py and pair_cert.py, Python3 Fraction only, N=100 atanh terms and rigorous tails.
+Method: deterministic single sample s=1000, x=2**74+3, t given in EX1.8, and second source offset +6144.
+External/network/paid/installation runs: none.
+
+Single-source run (initial prerecord):
+EXACT RATIONAL CERTIFICATE: PASS
+term_count 100 lnLambda_positive True delta*x>Bstar True
+s 1000 h 4 DeltaU2 2
+x 18889465931478580854787 t 71893777966534734751 t_mod6 1
+source_bits 79 next_reset_bits 75 floor_all True
+source_3unit True root_3unit True
+local_exponents (1, 7, 1, 4) canonical_heights (4, 5, 0, 0, -2)
+P corridor True
+delta_lo_times_x_gt_Bstar True
+lnLambda rational interval decimal approximation (display only): 8.986548708617925e-13 8.986548708617925e-13
+
+Paired-source run (separately preregistered extension, same scalar/phase/word):
+BAD X_bits 79 Y_bits 75 incoming_exponent 4 source3unit True exponents (1, 7, 1, 4) heights [4, 5, 0, 0, -2] first-exit REJECT first_reset_return False image_div4_mod4 1
+GOOD X_bits 79 Y_bits 75 incoming_exponent 2 source3unit True exponents (1, 7, 1, 2) heights [4, 5, 0, 0, 0] first-exit PASS first_reset_return True image_div4_mod4 3
+EXACT TWO-SOURCE CERTIFICATE: PASS
+same_outgoing_word (1, 7) same_phase 1000 same_source_height 4 scalar_root 18889465931478580854787 root_corridor_both True terminal_class_mod1024 995
+
+Both runs executed with the same Python 3 exact-rational expressions preserved in GitHub source scripts; the first execution included an additional diagnostic X mod 9=7, t mod 9=1. All asserted mathematical inequalities use Fraction, not decimal formatting.
+No proof of ARR original selection, sixteen-head S129 licensing, global root or cyclic closure. Integer validation is limited to the stated finite sampled segments.

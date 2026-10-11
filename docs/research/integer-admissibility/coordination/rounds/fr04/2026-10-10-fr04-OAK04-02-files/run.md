@@ -9,7 +9,7 @@
 - Decision: report PASS only if all rational inequalities and integer identities are exact; otherwise report which assertion fails and restrict/withdraw the analytic witness. Do not claim genuine head/root, ARR10/11 membership, cyclic closure or all selected lengths.
 - Limits: 100 terms for each two rational series; constant many big integers/exponents (largest `3**1000`); no unbounded loops except a fixed 100-term sum. Preserve source and output. No statistical estimate or numerical-search inference.
 - Falsifiers: nonpositive `dlo`, insufficient `dlo*x`, empty normalized root corridor, failed integer valuations/reset marker, unexpected canonical height nonnegativity at forbidden step, failure of prescribed fixed-row height profile or physical source floor.
-- Outcome: pending prerecord execution; append results and identify exact revision for any changes.
+- Outcome (initial): PASS with exact rational verification; source and output preserved in `delta_cert.py` and `results.txt` (OAK04/02).
 
 ## Bounded follow-up prerecord — same-code source-lift pair
 
@@ -19,4 +19,4 @@
 - Test their exact reverse one-edge 3-unit reset source evidence (for bad: incoming exponent 4; for good: incoming exponent 2), root corridor and height constraints; the identical complete (1,7) reset word, actual output values, next two deterministic exponent letters, and positive floor; compare next phase legality at s+4. Report all status distinctions without claiming head licensing, ARR selection, literal incoming54 history, common orbit, or true cycle.
 - Limits: two large integer candidates and five adjacent phase indices, at most 100 exact log terms as above, no external jobs/installations/searches.
 - Falsifiers: different initial word or indexed source heights, non-3-unit incoming predecessors, failure of relative scalar interval, same first-exit feasibility for both, failure of good image to reach an actual reset at s+4.
-- Outcome: pending at prerecord publication, to be appended after execution.
+- Outcome (follow-up): PASS on two fixed source lifts, with a strict canonical-height separation and a fully realized second local reset block. See `pair_cert.py` and `results.txt`; no ARR/cycle claim.
