@@ -49,7 +49,7 @@ oldest state may be divisible by three, and states may repeat. -/
 inductive Path : ExponentWord → ℕ → ℕ → Prop
   | nil (X : ℕ) (terminal : PositiveOdd X) : Path [] X X
   | snoc {w : ExponentWord} {V Y X e : ℕ}
-      (prefix : Path w V Y) (letter : 0 < e)
+      (prior : Path w V Y) (letter : 0 < e)
       (terminal : PositiveOdd X) (step : 3 * Y + 1 = 2 ^ e * X) :
       Path (w ++ [e]) V X
 
@@ -166,11 +166,17 @@ theorem strip_last {w : ExponentWord} {e X : ℕ}
   have hlast : Nat.ModEq 3 (2 ^ e * X) 1 :=
     Nat.ModEq.cancel_left_of_coprime hunit hscaled
   obtain ⟨Y, hY, hstep⟩ := predecessor_of_congruent e X he hlast
+  have hleft :
+      2 ^ totalExponent w * (2 ^ e * X) =
+        3 * (2 ^ totalExponent w * Y) + 2 ^ totalExponent w := by
+    rw [← hstep]
+    simp only [Nat.mul_add, Nat.mul_one]
+    ac_rfl
   have hsubstituted : Nat.ModEq (3 * 3 ^ w.length)
       (3 * (2 ^ totalExponent w * Y) + 2 ^ totalExponent w)
       (3 * numerator w + 2 ^ totalExponent w) := by
-    rw [← hstep] at hfull
-    simpa [Nat.mul_add, Nat.mul_assoc, Nat.mul_comm, Nat.mul_left_comm] using hfull
+    rw [hleft] at hfull
+    exact hfull
   have hcancel : Nat.ModEq (3 * 3 ^ w.length)
       (3 * (2 ^ totalExponent w * Y)) (3 * numerator w) :=
     Nat.ModEq.add_right_cancel' (2 ^ totalExponent w) hsubstituted
