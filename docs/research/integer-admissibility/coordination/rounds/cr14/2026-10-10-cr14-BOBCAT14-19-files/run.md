@@ -19,4 +19,4 @@
 
 ## Outcome
 
-Not yet run.
+Completed independent fixed two-case Python standard-library audit after remote prerecord verification. Local Python script SHA256 e31966aa399e6dafbdfeb5787ed5563a7617a6fb8cc37fe32ca9270d7afe2025; raw local JSON SHA256 b3f24a17cb8c13fb04e040a662a736d6eabc163f3e0345d2c2c169200dbc9339. Reproducing Python source and independently generated BigInt-crosschecked full JSON are preserved in this owned folder (not claimed byte-identical to original Python artifact). Q27 20 true / 7 false, depth-one 25/27, full PIN 4/27, endpoint -9020966755224; P1 18 true / 9 false, depth-one 27/27, full PIN 4/27, endpoint -7622376086424. Both exact product and moment, every phase cap. Independent acceptance with hard-basin restrictions in BOBCAT14/19 review.
