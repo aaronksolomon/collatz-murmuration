@@ -1,0 +1,11 @@
+--- a/lean/CollatzCandidates/Rooting.lean
++++ b/lean/CollatzCandidates/Rooting.lean
+@@ -39,7 +39,9 @@ theorem prefixExponent_append_shift (a b : ExponentWord) (t : ℕ) :
+     prefixExponent (a ++ b) (a.length + t) =
+       totalExponent a + prefixExponent b t := by
+-  simp [prefixExponent, List.take_append, totalExponent_append]
++  have htake : a.take (a.length + t) = a :=
++    List.take_of_length_le (by omega)
++  simp [prefixExponent, List.take_append, totalExponent_append, htake]
+ 
+ /-- Every nonempty word has a chosen maximizing cut among its actual phases.
