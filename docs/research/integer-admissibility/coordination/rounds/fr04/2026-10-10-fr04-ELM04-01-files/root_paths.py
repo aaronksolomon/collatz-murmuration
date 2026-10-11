@@ -137,10 +137,10 @@ def packets(data: dict) -> list[dict]:
     return found
 
 
-def grouping(items: list[dict], require_clock: bool = False) -> dict[int, list[dict]]:
+def grouping(items: list[dict], require_clock: bool = False, require_late: bool = False) -> dict[int, list[dict]]:
     groups: dict[int, list[dict]] = defaultdict(list)
     for packet in items:
-        if not require_clock or packet["clock_gt30"]:
+        if (not require_clock or packet["clock_gt30"]) and (not require_late or packet["phase_ge666"]):
             groups[packet["ell"]].append(packet)
     return dict(groups)
 
@@ -179,7 +179,7 @@ def main() -> None:
               "head_exponent": HEAD_EXPONENT, "max_steps": MAX_STEPS,
               "python": platform.python_version(), "heads": heads,
               "processed_roots": 0, "total_legal_edges": 0,
-              "best_by_head": {}, "best_clock30_by_head": {},
+              "best_by_head": {}, "best_clock30_by_head": {}, "best_clock30_phase666_by_head": {},
               "completion": "partial"}
     print(json.dumps({"event": "start", "python": record["python"], "heads": heads}), flush=True)
     with (OUT / "scan.jsonl").open("a", buffering=1) as stream:
@@ -189,6 +189,7 @@ def main() -> None:
             head_roots = 0
             best = None
             best_clock = None
+            best_clock_late = None
             for root in range(first, HIGH, modulus):
                 if root % 3 == 0:
                     continue
@@ -199,6 +200,7 @@ def main() -> None:
                 found = packets(data)
                 groups = grouping(found)
                 clock_groups = grouping(found, True)
+                clock_late_groups = grouping(found, True, True)
                 for ell in sorted(groups):
                     item = candidate(data, groups[ell])
                     if best is None or score(item) > score(best):
@@ -207,6 +209,10 @@ def main() -> None:
                     item = candidate(data, clock_groups[ell])
                     if best_clock is None or score(item) > score(best_clock):
                         best_clock = item
+                for ell in sorted(clock_late_groups):
+                    item = candidate(data, clock_late_groups[ell])
+                    if best_clock_late is None or score(item) > score(best_clock_late):
+                        best_clock_late = item
                 row = {"first_support": first_support, "root": str(root),
                        "legal_edges": len(data["exponents"]),
                        "failure_phase": (data["failure"] or {}).get("phase"),
@@ -220,6 +226,7 @@ def main() -> None:
                 head_roots += 1
             record["best_by_head"][str(first_support)] = best
             record["best_clock30_by_head"][str(first_support)] = best_clock
+            record["best_clock30_phase666_by_head"][str(first_support)] = best_clock_late
             write_snapshot(record, "witnesses.partial.json")
             print(json.dumps({"event": "head_complete", "first_support": first_support,
                               "roots": head_roots,
@@ -237,3 +244,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+

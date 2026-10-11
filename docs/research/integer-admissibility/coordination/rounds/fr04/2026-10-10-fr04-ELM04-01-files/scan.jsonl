@@ -1,0 +1,297 @@
+{"first_support": 2, "root": "3541774862152233910271", "legal_edges": 167, "failure_phase": 168, "packets_by_ell": {"1": 6, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 2, "root": "4132070672510939561983", "legal_edges": 154, "failure_phase": 155, "packets_by_ell": {"2": 1, "4": 1, "1": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 2, "root": "5312662293228350865407", "legal_edges": 166, "failure_phase": 167, "packets_by_ell": {"1": 6, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 2, "root": "5902958103587056517119", "legal_edges": 171, "failure_phase": 172, "packets_by_ell": {"1": 3, "2": 6}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 2, "root": "7083549724304467820543", "legal_edges": 167, "failure_phase": 168, "packets_by_ell": {"1": 6, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 2, "root": "7673845534663173472255", "legal_edges": 205, "failure_phase": 206, "packets_by_ell": {"2": 1, "1": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 2, "root": "8854437155380584775679", "legal_edges": 170, "failure_phase": 171, "packets_by_ell": {"1": 3, "2": 6}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 2, "root": "9444732965739290427391", "legal_edges": 168, "failure_phase": 169, "packets_by_ell": {"1": 6, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 2, "root": "10625324586456701730815", "legal_edges": 151, "failure_phase": 152, "packets_by_ell": {"1": 2, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 2, "root": "11215620396815407382527", "legal_edges": 183, "failure_phase": 184, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 2, "root": "12396212017532818685951", "legal_edges": 149, "failure_phase": 150, "packets_by_ell": {"2": 1, "4": 1, "1": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 2, "root": "12986507827891524337663", "legal_edges": 173, "failure_phase": 174, "packets_by_ell": {"4": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 2, "root": "14167099448608935641087", "legal_edges": 152, "failure_phase": 153, "packets_by_ell": {"1": 2, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 2, "root": "14757395258967641292799", "legal_edges": 141, "failure_phase": 142, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 2, "root": "15937986879685052596223", "legal_edges": 150, "failure_phase": 151, "packets_by_ell": {"1": 2, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 2, "root": "16528282690043758247935", "legal_edges": 150, "failure_phase": 151, "packets_by_ell": {"2": 1, "4": 1, "1": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 2, "root": "17708874310761169551359", "legal_edges": 143, "failure_phase": 144, "packets_by_ell": {"2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 2, "root": "18299170121119875203071", "legal_edges": 178, "failure_phase": 179, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 4, "root": "2689125358300770191131", "legal_edges": 160, "failure_phase": 161, "packets_by_ell": {"3": 2, "2": 1, "1": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 4, "root": "3869716979018181494555", "legal_edges": 217, "failure_phase": 218, "packets_by_ell": {"2": 1, "1": 3}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 4, "root": "4460012789376887146267", "legal_edges": 148, "failure_phase": 149, "packets_by_ell": {"1": 3, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 4, "root": "5640604410094298449691", "legal_edges": 136, "failure_phase": 137, "packets_by_ell": {"3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 4, "root": "6230900220453004101403", "legal_edges": 148, "failure_phase": 149, "packets_by_ell": {"3": 2, "1": 6}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 4, "root": "7411491841170415404827", "legal_edges": 178, "failure_phase": 179, "packets_by_ell": {"3": 3, "1": 8}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 4, "root": "8001787651529121056539", "legal_edges": 224, "failure_phase": 225, "packets_by_ell": {"1": 1, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 4, "root": "9182379272246532359963", "legal_edges": 178, "failure_phase": 179, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 4, "root": "9772675082605238011675", "legal_edges": 125, "failure_phase": 126, "packets_by_ell": {"1": 1, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 4, "root": "10953266703322649315099", "legal_edges": 162, "failure_phase": 163, "packets_by_ell": {"1": 2, "2": 2, "4": 1, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 4, "root": "11543562513681354966811", "legal_edges": 175, "failure_phase": 176, "packets_by_ell": {"4": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 4, "root": "12724154134398766270235", "legal_edges": 136, "failure_phase": 137, "packets_by_ell": {"2": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 4, "root": "13314449944757471921947", "legal_edges": 142, "failure_phase": 143, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 4, "root": "14495041565474883225371", "legal_edges": 130, "failure_phase": 131, "packets_by_ell": {"2": 1, "1": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 4, "root": "15085337375833588877083", "legal_edges": 133, "failure_phase": 134, "packets_by_ell": {"1": 3, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 4, "root": "16265928996551000180507", "legal_edges": 180, "failure_phase": 181, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 4, "root": "16856224806909705832219", "legal_edges": 165, "failure_phase": 166, "packets_by_ell": {"1": 3, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 4, "root": "18036816427627117135643", "legal_edges": 136, "failure_phase": 137, "packets_by_ell": {"1": 4, "3": 1, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 4, "root": "18627112237985822787355", "legal_edges": 226, "failure_phase": 227, "packets_by_ell": {"2": 8, "3": 1, "1": 7}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 6, "root": "3177394732301181038843", "legal_edges": 209, "failure_phase": 210, "packets_by_ell": {"1": 3, "2": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 6, "root": "3767690542659886690555", "legal_edges": 170, "failure_phase": 171, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 6, "root": "4948282163377297993979", "legal_edges": 189, "failure_phase": 190, "packets_by_ell": {"2": 2, "1": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 6, "root": "5538577973736003645691", "legal_edges": 150, "failure_phase": 151, "packets_by_ell": {"3": 2, "1": 6}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 6, "root": "6719169594453414949115", "legal_edges": 125, "failure_phase": 126, "packets_by_ell": {"2": 3, "1": 3, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 6, "root": "7309465404812120600827", "legal_edges": 187, "failure_phase": 188, "packets_by_ell": {"1": 5, "3": 2, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 6, "root": "8490057025529531904251", "legal_edges": 165, "failure_phase": 166, "packets_by_ell": {"1": 7, "3": 1, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 6, "root": "9080352835888237555963", "legal_edges": 211, "failure_phase": 212, "packets_by_ell": {"3": 1, "1": 3, "2": 3}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 6, "root": "10260944456605648859387", "legal_edges": 178, "failure_phase": 179, "packets_by_ell": {"4": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 6, "root": "10851240266964354511099", "legal_edges": 122, "failure_phase": 123, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 6, "root": "12031831887681765814523", "legal_edges": 161, "failure_phase": 162, "packets_by_ell": {"1": 2, "4": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 6, "root": "12622127698040471466235", "legal_edges": 153, "failure_phase": 154, "packets_by_ell": {"2": 1, "3": 1, "1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 6, "root": "13802719318757882769659", "legal_edges": 143, "failure_phase": 144, "packets_by_ell": {"3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 6, "root": "14393015129116588421371", "legal_edges": 174, "failure_phase": 175, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 6, "root": "15573606749833999724795", "legal_edges": 151, "failure_phase": 152, "packets_by_ell": {"1": 2, "2": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 6, "root": "16163902560192705376507", "legal_edges": 168, "failure_phase": 169, "packets_by_ell": {"1": 4, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 6, "root": "17344494180910116679931", "legal_edges": 175, "failure_phase": 176, "packets_by_ell": {"1": 3, "2": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 6, "root": "17934789991268822331643", "legal_edges": 143, "failure_phase": 144, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 7, "root": "3349058260142121502715", "legal_edges": 172, "failure_phase": 173, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 7, "root": "3939354070500827154427", "legal_edges": 168, "failure_phase": 169, "packets_by_ell": {"4": 2, "2": 1, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 7, "root": "5119945691218238457851", "legal_edges": 202, "failure_phase": 203, "packets_by_ell": {"1": 5, "2": 5}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 7, "root": "5710241501576944109563", "legal_edges": 166, "failure_phase": 167, "packets_by_ell": {"2": 1, "1": 1, "5": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 7, "root": "6890833122294355412987", "legal_edges": 181, "failure_phase": 182, "packets_by_ell": {"1": 3, "2": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 7, "root": "7481128932653061064699", "legal_edges": 110, "failure_phase": 111, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 7, "root": "8661720553370472368123", "legal_edges": 188, "failure_phase": 189, "packets_by_ell": {"2": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 7, "root": "9252016363729178019835", "legal_edges": 110, "failure_phase": 111, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 7, "root": "10432607984446589323259", "legal_edges": 160, "failure_phase": 161, "packets_by_ell": {"4": 1, "1": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 7, "root": "11022903794805294974971", "legal_edges": 161, "failure_phase": 162, "packets_by_ell": {"1": 2, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 7, "root": "12203495415522706278395", "legal_edges": 127, "failure_phase": 128, "packets_by_ell": {"1": 4, "2": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 7, "root": "12793791225881411930107", "legal_edges": 176, "failure_phase": 177, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 7, "root": "13974382846598823233531", "legal_edges": 160, "failure_phase": 161, "packets_by_ell": {"1": 2, "4": 1, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 7, "root": "14564678656957528885243", "legal_edges": 158, "failure_phase": 159, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 7, "root": "15745270277674940188667", "legal_edges": 207, "failure_phase": 208, "packets_by_ell": {"3": 4, "1": 10, "2": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 7, "root": "16335566088033645840379", "legal_edges": 125, "failure_phase": 126, "packets_by_ell": {"2": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 7, "root": "17516157708751057143803", "legal_edges": 166, "failure_phase": 167, "packets_by_ell": {"1": 2, "2": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 7, "root": "18106453519109762795515", "legal_edges": 119, "failure_phase": 120, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 9, "root": "2397351343212630817787", "legal_edges": 168, "failure_phase": 169, "packets_by_ell": {"2": 2, "1": 2, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 9, "root": "2987647153571336469499", "legal_edges": 133, "failure_phase": 134, "packets_by_ell": {"2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 9, "root": "4168238774288747772923", "legal_edges": 125, "failure_phase": 126, "packets_by_ell": {"1": 3, "7": 1, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 9, "root": "4758534584647453424635", "legal_edges": 168, "failure_phase": 169, "packets_by_ell": {"1": 3, "3": 2, "5": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 9, "root": "5939126205364864728059", "legal_edges": 170, "failure_phase": 171, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 9, "root": "6529422015723570379771", "legal_edges": 110, "failure_phase": 111, "packets_by_ell": {"2": 2, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 9, "root": "7710013636440981683195", "legal_edges": 149, "failure_phase": 150, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 9, "root": "8300309446799687334907", "legal_edges": 99, "failure_phase": 100, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 9, "root": "9480901067517098638331", "legal_edges": 121, "failure_phase": 122, "packets_by_ell": {"2": 2, "1": 6, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 9, "root": "10071196877875804290043", "legal_edges": 146, "failure_phase": 147, "packets_by_ell": {"1": 2, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 9, "root": "11251788498593215593467", "legal_edges": 121, "failure_phase": 122, "packets_by_ell": {"1": 3, "2": 3, "4": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 9, "root": "11842084308951921245179", "legal_edges": 181, "failure_phase": 182, "packets_by_ell": {"3": 1, "1": 2, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 9, "root": "13022675929669332548603", "legal_edges": 183, "failure_phase": 184, "packets_by_ell": {"1": 4, "7": 1, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 9, "root": "13612971740028038200315", "legal_edges": 94, "failure_phase": 95, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 9, "root": "14793563360745449503739", "legal_edges": 133, "failure_phase": 134, "packets_by_ell": {"1": 4, "2": 3}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 9, "root": "15383859171104155155451", "legal_edges": 184, "failure_phase": 185, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 9, "root": "16564450791821566458875", "legal_edges": 122, "failure_phase": 123, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 9, "root": "17154746602180272110587", "legal_edges": 141, "failure_phase": 142, "packets_by_ell": {"2": 4, "4": 1, "1": 3}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 9, "root": "18335338222897683414011", "legal_edges": 142, "failure_phase": 143, "packets_by_ell": {"1": 1, "6": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 11, "root": "2535215989873148517371", "legal_edges": 119, "failure_phase": 120, "packets_by_ell": {"1": 2, "3": 1, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 11, "root": "3125511800231854169083", "legal_edges": 119, "failure_phase": 120, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 11, "root": "4306103420949265472507", "legal_edges": 214, "failure_phase": 215, "packets_by_ell": {"3": 2, "1": 6, "4": 1, "2": 3, "5": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 11, "root": "4896399231307971124219", "legal_edges": 132, "failure_phase": 133, "packets_by_ell": {"2": 4, "1": 9, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 11, "root": "6076990852025382427643", "legal_edges": 128, "failure_phase": 129, "packets_by_ell": {"1": 3, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 11, "root": "6667286662384088079355", "legal_edges": 168, "failure_phase": 169, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 11, "root": "7847878283101499382779", "legal_edges": 163, "failure_phase": 164, "packets_by_ell": {"1": 4, "6": 1, "2": 5, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 11, "root": "8438174093460205034491", "legal_edges": 120, "failure_phase": 121, "packets_by_ell": {"1": 2, "2": 3}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 11, "root": "9618765714177616337915", "legal_edges": 110, "failure_phase": 111, "packets_by_ell": {"1": 1, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 11, "root": "10209061524536321989627", "legal_edges": 135, "failure_phase": 136, "packets_by_ell": {"1": 2, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 11, "root": "11389653145253733293051", "legal_edges": 184, "failure_phase": 185, "packets_by_ell": {"3": 1, "1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 11, "root": "11979948955612438944763", "legal_edges": 132, "failure_phase": 133, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 11, "root": "13160540576329850248187", "legal_edges": 128, "failure_phase": 129, "packets_by_ell": {"2": 1, "4": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 11, "root": "13750836386688555899899", "legal_edges": 118, "failure_phase": 119, "packets_by_ell": {"3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 11, "root": "14931428007405967203323", "legal_edges": 140, "failure_phase": 141, "packets_by_ell": {"1": 1, "3": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 11, "root": "15521723817764672855035", "legal_edges": 156, "failure_phase": 157, "packets_by_ell": {"1": 3, "2": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 11, "root": "16702315438482084158459", "legal_edges": 115, "failure_phase": 116, "packets_by_ell": {"1": 1, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 11, "root": "17292611248840789810171", "legal_edges": 118, "failure_phase": 119, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 11, "root": "18473202869558201113595", "legal_edges": 167, "failure_phase": 168, "packets_by_ell": {"3": 1, "2": 2, "1": 10, "6": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 12, "root": "2460997072340706810875", "legal_edges": 139, "failure_phase": 140, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 12, "root": "3051292882699412462587", "legal_edges": 140, "failure_phase": 141, "packets_by_ell": {"2": 3, "1": 7, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 12, "root": "4231884503416823766011", "legal_edges": 126, "failure_phase": 127, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 12, "root": "4822180313775529417723", "legal_edges": 144, "failure_phase": 145, "packets_by_ell": {"1": 2, "4": 1, "3": 3}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 12, "root": "6002771934492940721147", "legal_edges": 142, "failure_phase": 143, "packets_by_ell": {"3": 1, "2": 2, "1": 3}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 12, "root": "6593067744851646372859", "legal_edges": 125, "failure_phase": 126, "packets_by_ell": {"3": 1, "1": 1, "2": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 12, "root": "7773659365569057676283", "legal_edges": 111, "failure_phase": 112, "packets_by_ell": {"1": 3}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 12, "root": "8363955175927763327995", "legal_edges": 134, "failure_phase": 135, "packets_by_ell": {"2": 1, "4": 1, "1": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 12, "root": "9544546796645174631419", "legal_edges": 134, "failure_phase": 135, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 12, "root": "10134842607003880283131", "legal_edges": 136, "failure_phase": 137, "packets_by_ell": {"1": 9, "2": 2, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 12, "root": "11315434227721291586555", "legal_edges": 130, "failure_phase": 131, "packets_by_ell": {"4": 1, "1": 1, "2": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 12, "root": "11905730038079997238267", "legal_edges": 96, "failure_phase": 97, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 12, "root": "13086321658797408541691", "legal_edges": 159, "failure_phase": 160, "packets_by_ell": {"1": 4, "2": 2, "4": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 12, "root": "13676617469156114193403", "legal_edges": 141, "failure_phase": 142, "packets_by_ell": {"1": 2, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 12, "root": "14857209089873525496827", "legal_edges": 134, "failure_phase": 135, "packets_by_ell": {"1": 1, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 12, "root": "15447504900232231148539", "legal_edges": 144, "failure_phase": 145, "packets_by_ell": {"1": 7, "2": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 12, "root": "16628096520949642451963", "legal_edges": 111, "failure_phase": 112, "packets_by_ell": {"2": 1, "1": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 12, "root": "17218392331308348103675", "legal_edges": 113, "failure_phase": 114, "packets_by_ell": {"1": 5, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 12, "root": "18398983952025759407099", "legal_edges": 115, "failure_phase": 116, "packets_by_ell": {"4": 1, "1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 14, "root": "2362038515630784535547", "legal_edges": 118, "failure_phase": 119, "packets_by_ell": {"2": 3, "1": 3}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 14, "root": "2952334325989490187259", "legal_edges": 115, "failure_phase": 116, "packets_by_ell": {"2": 3, "1": 6}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 14, "root": "4132925946706901490683", "legal_edges": 133, "failure_phase": 134, "packets_by_ell": {"1": 2, "2": 5}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 14, "root": "4723221757065607142395", "legal_edges": 125, "failure_phase": 126, "packets_by_ell": {"1": 4}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 14, "root": "5903813377783018445819", "legal_edges": 123, "failure_phase": 124, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 14, "root": "6494109188141724097531", "legal_edges": 149, "failure_phase": 150, "packets_by_ell": {"1": 6, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 14, "root": "7674700808859135400955", "legal_edges": 103, "failure_phase": 104, "packets_by_ell": {"3": 1, "2": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 14, "root": "8264996619217841052667", "legal_edges": 142, "failure_phase": 143, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 14, "root": "9445588239935252356091", "legal_edges": 173, "failure_phase": 174, "packets_by_ell": {"4": 1, "1": 4, "5": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 14, "root": "10035884050293958007803", "legal_edges": 126, "failure_phase": 127, "packets_by_ell": {"1": 6, "2": 3, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 14, "root": "11216475671011369311227", "legal_edges": 98, "failure_phase": 99, "packets_by_ell": {"1": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 14, "root": "11806771481370074962939", "legal_edges": 135, "failure_phase": 136, "packets_by_ell": {"1": 2, "2": 4}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 14, "root": "12987363102087486266363", "legal_edges": 170, "failure_phase": 171, "packets_by_ell": {"3": 1, "1": 7, "2": 3}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 14, "root": "13577658912446191918075", "legal_edges": 135, "failure_phase": 136, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 14, "root": "14758250533163603221499", "legal_edges": 126, "failure_phase": 127, "packets_by_ell": {"1": 6, "3": 1, "2": 3}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 14, "root": "15348546343522308873211", "legal_edges": 132, "failure_phase": 133, "packets_by_ell": {"1": 3, "2": 2, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 14, "root": "16529137964239720176635", "legal_edges": 77, "failure_phase": 78, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 14, "root": "17119433774598425828347", "legal_edges": 112, "failure_phase": 113, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 14, "root": "18300025395315837131771", "legal_edges": 127, "failure_phase": 128, "packets_by_ell": {"1": 5}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 16, "root": "3061136434589127826427", "legal_edges": 96, "failure_phase": 97, "packets_by_ell": {"1": 3}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 16, "root": "3651432244947833478139", "legal_edges": 105, "failure_phase": 106, "packets_by_ell": {"5": 1, "1": 1, "2": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 16, "root": "4832023865665244781563", "legal_edges": 164, "failure_phase": 165, "packets_by_ell": {"7": 1, "1": 3, "4": 1, "2": 2, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 16, "root": "5422319676023950433275", "legal_edges": 139, "failure_phase": 140, "packets_by_ell": {"1": 2, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 16, "root": "6602911296741361736699", "legal_edges": 97, "failure_phase": 98, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 16, "root": "7193207107100067388411", "legal_edges": 101, "failure_phase": 102, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 16, "root": "8373798727817478691835", "legal_edges": 107, "failure_phase": 108, "packets_by_ell": {"1": 3}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 16, "root": "8964094538176184343547", "legal_edges": 154, "failure_phase": 155, "packets_by_ell": {"2": 1, "1": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 16, "root": "10144686158893595646971", "legal_edges": 172, "failure_phase": 173, "packets_by_ell": {"1": 7, "2": 3, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 16, "root": "10734981969252301298683", "legal_edges": 186, "failure_phase": 187, "packets_by_ell": {"2": 1, "3": 1, "1": 1, "4": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 16, "root": "11915573589969712602107", "legal_edges": 151, "failure_phase": 152, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 16, "root": "12505869400328418253819", "legal_edges": 93, "failure_phase": 94, "packets_by_ell": {"2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 16, "root": "13686461021045829557243", "legal_edges": 109, "failure_phase": 110, "packets_by_ell": {"1": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 16, "root": "14276756831404535208955", "legal_edges": 156, "failure_phase": 157, "packets_by_ell": {"3": 1, "2": 1, "1": 1, "5": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 16, "root": "15457348452121946512379", "legal_edges": 134, "failure_phase": 135, "packets_by_ell": {"2": 2, "1": 8, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 16, "root": "16047644262480652164091", "legal_edges": 106, "failure_phase": 107, "packets_by_ell": {"1": 1, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 16, "root": "17228235883198063467515", "legal_edges": 121, "failure_phase": 122, "packets_by_ell": {"1": 7, "2": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 16, "root": "17818531693556769119227", "legal_edges": 145, "failure_phase": 146, "packets_by_ell": {"1": 12, "2": 4, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 18, "root": "2501965186279132781563", "legal_edges": 93, "failure_phase": 94, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 18, "root": "3682556806996544084987", "legal_edges": 81, "failure_phase": 82, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 18, "root": "4272852617355249736699", "legal_edges": 110, "failure_phase": 111, "packets_by_ell": {"1": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 18, "root": "5453444238072661040123", "legal_edges": 107, "failure_phase": 108, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 18, "root": "6043740048431366691835", "legal_edges": 89, "failure_phase": 90, "packets_by_ell": {"1": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 18, "root": "7224331669148777995259", "legal_edges": 113, "failure_phase": 114, "packets_by_ell": {"1": 4}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 18, "root": "7814627479507483646971", "legal_edges": 113, "failure_phase": 114, "packets_by_ell": {"2": 2, "1": 1, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 18, "root": "8995219100224894950395", "legal_edges": 116, "failure_phase": 117, "packets_by_ell": {"2": 1, "1": 4, "5": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 18, "root": "9585514910583600602107", "legal_edges": 162, "failure_phase": 163, "packets_by_ell": {"2": 2, "1": 2, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 18, "root": "10766106531301011905531", "legal_edges": 139, "failure_phase": 140, "packets_by_ell": {"4": 2, "1": 4, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 18, "root": "11356402341659717557243", "legal_edges": 132, "failure_phase": 133, "packets_by_ell": {"2": 1, "1": 5, "4": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 18, "root": "12536993962377128860667", "legal_edges": 145, "failure_phase": 146, "packets_by_ell": {"1": 6, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 18, "root": "13127289772735834512379", "legal_edges": 79, "failure_phase": 80, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 18, "root": "14307881393453245815803", "legal_edges": 83, "failure_phase": 84, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 18, "root": "14898177203811951467515", "legal_edges": 134, "failure_phase": 135, "packets_by_ell": {"2": 1, "3": 1, "1": 1, "4": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 18, "root": "16078768824529362770939", "legal_edges": 122, "failure_phase": 123, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 18, "root": "16669064634888068422651", "legal_edges": 131, "failure_phase": 132, "packets_by_ell": {"1": 4, "2": 4}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 18, "root": "17849656255605479726075", "legal_edges": 125, "failure_phase": 126, "packets_by_ell": {"1": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 18, "root": "18439952065964185377787", "legal_edges": 91, "failure_phase": 92, "packets_by_ell": {"3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 19, "root": "2857573580521712016379", "legal_edges": 113, "failure_phase": 114, "packets_by_ell": {"2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 19, "root": "4038165201239123319803", "legal_edges": 142, "failure_phase": 143, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 19, "root": "4628461011597828971515", "legal_edges": 103, "failure_phase": 104, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 19, "root": "5809052632315240274939", "legal_edges": 134, "failure_phase": 135, "packets_by_ell": {"1": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 19, "root": "6399348442673945926651", "legal_edges": 91, "failure_phase": 92, "packets_by_ell": {"1": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 19, "root": "7579940063391357230075", "legal_edges": 94, "failure_phase": 95, "packets_by_ell": {"1": 2, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 19, "root": "8170235873750062881787", "legal_edges": 108, "failure_phase": 109, "packets_by_ell": {"1": 2, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 19, "root": "9350827494467474185211", "legal_edges": 156, "failure_phase": 157, "packets_by_ell": {"1": 2, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 19, "root": "9941123304826179836923", "legal_edges": 107, "failure_phase": 108, "packets_by_ell": {"2": 2, "1": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 19, "root": "11121714925543591140347", "legal_edges": 142, "failure_phase": 143, "packets_by_ell": {"2": 4, "3": 1, "4": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 19, "root": "11712010735902296792059", "legal_edges": 103, "failure_phase": 104, "packets_by_ell": {"3": 1, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 19, "root": "12892602356619708095483", "legal_edges": 154, "failure_phase": 155, "packets_by_ell": {"4": 1, "2": 6, "1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 19, "root": "13482898166978413747195", "legal_edges": 166, "failure_phase": 167, "packets_by_ell": {"1": 5, "4": 1, "2": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 19, "root": "14663489787695825050619", "legal_edges": 94, "failure_phase": 95, "packets_by_ell": {"2": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 19, "root": "15253785598054530702331", "legal_edges": 113, "failure_phase": 114, "packets_by_ell": {"4": 1, "1": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 19, "root": "16434377218771942005755", "legal_edges": 164, "failure_phase": 165, "packets_by_ell": {"1": 5, "3": 1, "4": 1, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 19, "root": "17024673029130647657467", "legal_edges": 128, "failure_phase": 129, "packets_by_ell": {"1": 1, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 19, "root": "18205264649848058960891", "legal_edges": 107, "failure_phase": 108, "packets_by_ell": {"2": 1, "3": 1, "1": 3}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 19, "root": "18795560460206764612603", "legal_edges": 112, "failure_phase": 113, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 21, "root": "2741422295819778677755", "legal_edges": 91, "failure_phase": 92, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 21, "root": "3922013916537189981179", "legal_edges": 115, "failure_phase": 116, "packets_by_ell": {"2": 3, "1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 21, "root": "4512309726895895632891", "legal_edges": 89, "failure_phase": 90, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 21, "root": "5692901347613306936315", "legal_edges": 86, "failure_phase": 87, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 21, "root": "6283197157972012588027", "legal_edges": 103, "failure_phase": 104, "packets_by_ell": {"1": 3}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 21, "root": "7463788778689423891451", "legal_edges": 116, "failure_phase": 117, "packets_by_ell": {"1": 4, "4": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 21, "root": "8054084589048129543163", "legal_edges": 119, "failure_phase": 120, "packets_by_ell": {"2": 2, "1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 21, "root": "9234676209765540846587", "legal_edges": 87, "failure_phase": 88, "packets_by_ell": {"5": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 21, "root": "9824972020124246498299", "legal_edges": 164, "failure_phase": 165, "packets_by_ell": {"1": 6, "2": 6, "4": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 21, "root": "11005563640841657801723", "legal_edges": 117, "failure_phase": 118, "packets_by_ell": {"5": 1, "1": 4, "2": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 21, "root": "11595859451200363453435", "legal_edges": 86, "failure_phase": 87, "packets_by_ell": {"1": 1, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 21, "root": "12776451071917774756859", "legal_edges": 107, "failure_phase": 108, "packets_by_ell": {"3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 21, "root": "13366746882276480408571", "legal_edges": 106, "failure_phase": 107, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 21, "root": "14547338502993891711995", "legal_edges": 153, "failure_phase": 154, "packets_by_ell": {"1": 8, "2": 2, "4": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 21, "root": "15137634313352597363707", "legal_edges": 95, "failure_phase": 96, "packets_by_ell": {"1": 4, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 21, "root": "16318225934070008667131", "legal_edges": 133, "failure_phase": 134, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 21, "root": "16908521744428714318843", "legal_edges": 124, "failure_phase": 125, "packets_by_ell": {"3": 1, "1": 2, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 21, "root": "18089113365146125622267", "legal_edges": 110, "failure_phase": 111, "packets_by_ell": {"1": 2, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 21, "root": "18679409175504831273979", "legal_edges": 148, "failure_phase": 149, "packets_by_ell": {"1": 4, "2": 4, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 23, "root": "3031707249657197255675", "legal_edges": 173, "failure_phase": 174, "packets_by_ell": {"2": 4, "3": 2, "1": 13, "4": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 23, "root": "3622003060015902907387", "legal_edges": 167, "failure_phase": 168, "packets_by_ell": {"3": 2, "2": 4, "1": 7}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 23, "root": "4802594680733314210811", "legal_edges": 165, "failure_phase": 166, "packets_by_ell": {"1": 8, "2": 2, "3": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 23, "root": "5392890491092019862523", "legal_edges": 73, "failure_phase": 74, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 23, "root": "6573482111809431165947", "legal_edges": 104, "failure_phase": 105, "packets_by_ell": {"1": 4, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 23, "root": "7163777922168136817659", "legal_edges": 99, "failure_phase": 100, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 23, "root": "8344369542885548121083", "legal_edges": 83, "failure_phase": 84, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 23, "root": "8934665353244253772795", "legal_edges": 95, "failure_phase": 96, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 23, "root": "10115256973961665076219", "legal_edges": 170, "failure_phase": 171, "packets_by_ell": {"2": 2, "1": 11, "3": 3}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 23, "root": "10705552784320370727931", "legal_edges": 92, "failure_phase": 93, "packets_by_ell": {"1": 1, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 23, "root": "11886144405037782031355", "legal_edges": 96, "failure_phase": 97, "packets_by_ell": {"2": 1, "1": 4}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 23, "root": "12476440215396487683067", "legal_edges": 100, "failure_phase": 101, "packets_by_ell": {"2": 2, "4": 1, "1": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 23, "root": "13657031836113898986491", "legal_edges": 160, "failure_phase": 161, "packets_by_ell": {"3": 1, "1": 4, "2": 2, "4": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 23, "root": "14247327646472604638203", "legal_edges": 99, "failure_phase": 100, "packets_by_ell": {"1": 2, "2": 1, "4": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 23, "root": "15427919267190015941627", "legal_edges": 137, "failure_phase": 138, "packets_by_ell": {"2": 6, "3": 1, "1": 6, "4": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 23, "root": "16018215077548721593339", "legal_edges": 115, "failure_phase": 116, "packets_by_ell": {"2": 2, "1": 4}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 23, "root": "17198806698266132896763", "legal_edges": 106, "failure_phase": 107, "packets_by_ell": {"3": 1, "2": 2, "1": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 23, "root": "17789102508624838548475", "legal_edges": 100, "failure_phase": 101, "packets_by_ell": {"1": 2, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 24, "root": "2437088815883438939131", "legal_edges": 111, "failure_phase": 112, "packets_by_ell": {"1": 3, "5": 1, "2": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 24, "root": "3617680436600850242555", "legal_edges": 91, "failure_phase": 92, "packets_by_ell": {"1": 2, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 24, "root": "4207976246959555894267", "legal_edges": 101, "failure_phase": 102, "packets_by_ell": {"5": 1, "3": 1, "1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 24, "root": "5388567867676967197691", "legal_edges": 106, "failure_phase": 107, "packets_by_ell": {"1": 4, "2": 3}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 24, "root": "5978863678035672849403", "legal_edges": 103, "failure_phase": 104, "packets_by_ell": {"2": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 24, "root": "7159455298753084152827", "legal_edges": 80, "failure_phase": 81, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 24, "root": "7749751109111789804539", "legal_edges": 84, "failure_phase": 85, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 24, "root": "8930342729829201107963", "legal_edges": 125, "failure_phase": 126, "packets_by_ell": {"4": 1, "1": 6, "5": 2, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 24, "root": "9520638540187906759675", "legal_edges": 79, "failure_phase": 80, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 24, "root": "10701230160905318063099", "legal_edges": 98, "failure_phase": 99, "packets_by_ell": {"1": 2, "4": 1, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 24, "root": "11291525971264023714811", "legal_edges": 115, "failure_phase": 116, "packets_by_ell": {"1": 4, "7": 1, "2": 3}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 24, "root": "12472117591981435018235", "legal_edges": 96, "failure_phase": 97, "packets_by_ell": {"1": 3, "2": 1, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 24, "root": "13062413402340140669947", "legal_edges": 149, "failure_phase": 150, "packets_by_ell": {"1": 10, "3": 3, "4": 1, "2": 3}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 24, "root": "14243005023057551973371", "legal_edges": 113, "failure_phase": 114, "packets_by_ell": {"1": 3, "2": 2, "7": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 24, "root": "14833300833416257625083", "legal_edges": 81, "failure_phase": 82, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 24, "root": "16013892454133668928507", "legal_edges": 114, "failure_phase": 115, "packets_by_ell": {"2": 1, "1": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 24, "root": "16604188264492374580219", "legal_edges": 96, "failure_phase": 97, "packets_by_ell": {"2": 3, "1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 24, "root": "17784779885209785883643", "legal_edges": 90, "failure_phase": 91, "packets_by_ell": {"3": 1, "1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 24, "root": "18375075695568491535355", "legal_edges": 96, "failure_phase": 97, "packets_by_ell": {"1": 3, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 26, "root": "3218386398474976254971", "legal_edges": 79, "failure_phase": 80, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 26, "root": "3808682208833681906683", "legal_edges": 90, "failure_phase": 91, "packets_by_ell": {"1": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 26, "root": "4989273829551093210107", "legal_edges": 172, "failure_phase": 173, "packets_by_ell": {"1": 17, "3": 2, "2": 4}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 26, "root": "5579569639909798861819", "legal_edges": 61, "failure_phase": 62, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 26, "root": "6760161260627210165243", "legal_edges": 93, "failure_phase": 94, "packets_by_ell": {"1": 3, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 26, "root": "7350457070985915816955", "legal_edges": 118, "failure_phase": 119, "packets_by_ell": {"1": 5, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 26, "root": "8531048691703327120379", "legal_edges": 113, "failure_phase": 114, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 26, "root": "9121344502062032772091", "legal_edges": 70, "failure_phase": 71, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 26, "root": "10301936122779444075515", "legal_edges": 67, "failure_phase": 68, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 26, "root": "10892231933138149727227", "legal_edges": 120, "failure_phase": 121, "packets_by_ell": {"1": 8, "2": 4, "4": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 26, "root": "12072823553855561030651", "legal_edges": 101, "failure_phase": 102, "packets_by_ell": {"1": 1, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 26, "root": "12663119364214266682363", "legal_edges": 156, "failure_phase": 157, "packets_by_ell": {"1": 3, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 26, "root": "13843710984931677985787", "legal_edges": 81, "failure_phase": 82, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 26, "root": "14434006795290383637499", "legal_edges": 88, "failure_phase": 89, "packets_by_ell": {"1": 2, "2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 26, "root": "15614598416007794940923", "legal_edges": 151, "failure_phase": 152, "packets_by_ell": {"2": 5, "1": 11, "5": 1, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 26, "root": "16204894226366500592635", "legal_edges": 90, "failure_phase": 91, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 26, "root": "17385485847083911896059", "legal_edges": 108, "failure_phase": 109, "packets_by_ell": {"1": 6, "2": 1, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 26, "root": "17975781657442617547771", "legal_edges": 93, "failure_phase": 94, "packets_by_ell": {"3": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 28, "root": "3256988904824447589371", "legal_edges": 63, "failure_phase": 64, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 28, "root": "3847284715183153241083", "legal_edges": 110, "failure_phase": 111, "packets_by_ell": {"1": 2, "5": 1, "2": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 28, "root": "5027876335900564544507", "legal_edges": 81, "failure_phase": 82, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 28, "root": "5618172146259270196219", "legal_edges": 73, "failure_phase": 74, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 28, "root": "6798763766976681499643", "legal_edges": 70, "failure_phase": 71, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 28, "root": "7389059577335387151355", "legal_edges": 85, "failure_phase": 86, "packets_by_ell": {"1": 3}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 28, "root": "8569651198052798454779", "legal_edges": 93, "failure_phase": 94, "packets_by_ell": {"3": 1, "1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 28, "root": "9159947008411504106491", "legal_edges": 71, "failure_phase": 72, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 28, "root": "10340538629128915409915", "legal_edges": 133, "failure_phase": 134, "packets_by_ell": {"1": 7, "2": 2}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 28, "root": "10930834439487621061627", "legal_edges": 87, "failure_phase": 88, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 28, "root": "12111426060205032365051", "legal_edges": 91, "failure_phase": 92, "packets_by_ell": {"2": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 28, "root": "12701721870563738016763", "legal_edges": 87, "failure_phase": 88, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 28, "root": "13882313491281149320187", "legal_edges": 80, "failure_phase": 81, "packets_by_ell": {"1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 28, "root": "14472609301639854971899", "legal_edges": 186, "failure_phase": 187, "packets_by_ell": {"5": 1, "1": 10, "2": 2, "3": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 28, "root": "15653200922357266275323", "legal_edges": 120, "failure_phase": 121, "packets_by_ell": {"3": 1, "2": 1, "1": 1}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 28, "root": "16243496732715971927035", "legal_edges": 70, "failure_phase": 71, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 28, "root": "17424088353433383230459", "legal_edges": 81, "failure_phase": 82, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}
+{"first_support": 28, "root": "18014384163792088882171", "legal_edges": 86, "failure_phase": 87, "packets_by_ell": {}, "clock30_by_ell": {}, "phase666_packets": 0}

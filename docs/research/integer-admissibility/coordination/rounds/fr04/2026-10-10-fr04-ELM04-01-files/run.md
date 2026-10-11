@@ -72,3 +72,75 @@
 ## Execution record
 
 Pending; no research execution has occurred at prerecord creation.
+
+### Pre-execution independent check and correction
+
+Support ERV4 inspected the prerecord and generator without execution. The clock
+bound above must read $0<P_t\le t/3$, with strict inequality for $t\ge2$;
+$P_1=1/3$. This leaves the $683<\delta x$ conclusion unchanged. EQA4 independently
+identified the same endpoint. The implementation's strict check is only at
+packet phases greater than 54 and remains valid. Preserve a separate best
+certificate satisfying both $P_s>30$ and $s\ge666$, using the same roots,
+trajectories and already recorded predicates; this does not widen the run.
+
+### First panel — completed outcome
+
+Python 3.12.14 completed the prescribed panel: 297 three-free roots, 38,677
+legal edges, maximum legal prefix 226. All sixteen first-support classes have
+saved same-root, same-length short-packet witnesses (6–17 packets). No root in
+this finite panel supplied a qualifying packet with clock above 30, and no
+eligible phase reached 666. These are generator-reported coverage/ranking
+claims; the saved-certificate checker below separately verifies only the
+retained numerical witnesses. The probe took approximately 0.14 seconds and
+hit no resource ceiling. `scan.jsonl` records every tested root, while
+`witnesses.json` preserves each selected complete legal exponent word and its
+first failed edge. `witnesses.partial.json` is the preceding local checkpoint
+and need not be published redundantly.
+
+The forced first negative canonical height **rules out genuine canonical
+completion from that particular numeric root**. It is not merely an untested
+cyclic seam. The retained positive prefix still certifies its declared local
+integer/head/path predicates. Thus this panel neither supplies a genuine cycle
+nor refutes a test that includes full canonical completion. The stronger
+clock-interior target remains a failed construction on this panel.
+
+### Independent saved-certificate verification — prerecord
+
+Internal support EQA4 wrote `check_root_paths.py` independently, without
+importing the generator or running it. Run sequentially, with no concurrent
+numerical research job, using:
+
+```sh
+python -u check_root_paths.py witnesses.json > check-root-paths.jsonl
+```
+
+Domain: only the at most 48 non-null retained records in the three saved
+per-head maps; each has at most 2048 edges and 4096-bit states. No new root is
+enumerated. Limit: 60 seconds. Independently replay exact valuations, affine
+numerators, canonical heights, first support/head cylinder, literal incoming54,
+actual complete reset words and images, the head and interpacket attained
+integer gaps, clocks, weights, and each forced first illegal edge. Check all
+qualifying same-length packets within each saved word. Do not infer global
+bestness, absent witnesses, tested-root count, exhaustive root coverage,
+template membership, original ARR selection, or a full-period trajectory from
+this certificate-only check. Preserve any failing assertion and its scope.
+
+### Independent verification — completed outcome
+
+The command exited successfully after approximately 0.34 seconds. It verified
+16 retained records on 16 distinct trajectories, replaying 2,588 legal edges
+plus their first failed edges. All checked integer/head/packet/gap/clock/weight
+identities passed, as did each forced negative-height/first-descent boundary.
+The 32 null entries in the two stronger maps are explicitly not independently
+audited for nonexistence. The checker makes no global selection or exhaustive
+scan claim. Preserved output: `check-root-paths.jsonl`.
+
+Checked certificate SHA-256:
+`5f8e97c30d4d6a72f0d7e5b9f3cc9d29399c9f43ac6ac57923ab83791ab02696`.
+The generator, independent checker, all-root scan, selected certificates and
+checker output are compact enough to publish together. No files from this
+completed panel are treated as a theorem excluding untested roots or as
+evidence for simultaneous original selected mass. The root-connected route
+is retained as an orthogonal finite control; the next substantial effort
+switches to the analytic shared-path exponent-budget restriction in ELM04/02.
+
