@@ -1,0 +1,12 @@
+{
+  "counters": {
+    "cap_cases": 850,
+    "disjoint": 41,
+    "inventories": 13,
+    "masks": 8192,
+    "raw_seeds": 13,
+    "zero_moment": 1
+  },
+  "stage": "complete",
+  "status": "complete_no_capped_union"
+}

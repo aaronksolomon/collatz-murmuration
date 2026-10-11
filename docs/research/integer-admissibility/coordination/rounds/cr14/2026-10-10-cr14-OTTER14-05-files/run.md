@@ -24,3 +24,14 @@ Parent [OTTER14/05](../2026-10-10-cr14-OTTER14-05-work.md).
 **Artifacts:** archived source, union_probe.py, seed_catalog.json, events.jsonl, checkpoint.json and final result.json; the wrapper emits Python version and terminal counters. Preserve partial evidence if timeout/error. Append actual outcome here after execution.
 
 No execution preceded this prerecord.
+
+
+## Outcome — completed, no capped whole-packet union
+
+Prerecord commit: 150e0742c2553cd4cb7452a2ded6cbb2ce72113e, verified before launch.
+Command completed with exit code 0 under the stated timeout and memory ceilings.
+Interpreter: Python 3.12.14. No resource change, dependency installation or external call.
+
+The reconstruction returned the expected 21 words, 210 cuts, 564 exchange pairs and 13 correct-outgoing configurations. All 13 had different state inventories. All 8192 inventory masks were scanned; 41 were pairwise disjoint together with C1. Exactly one had zero successor first moment: inventory IDs [1,8], with defects -48 and -72. The 850 complete packet embeddings all failed caps, before the 10000-case ceiling. Terminal status: complete_no_capped_union.
+
+Artifacts: [seed_catalog.json](seed_catalog.json), [result.json](result.json), [events.jsonl](events.jsonl), [checkpoint.json](checkpoint.json), [union_probe.py](union_probe.py), and the unchanged [archived PUMA source](puma_two_cut_exchange.py). The main work note states the exact failure and later manual representation change. No additional code was executed from this run series.

@@ -1,0 +1,5 @@
+{"counters": {"cap_cases": 0, "disjoint": 0, "inventories": 0, "masks": 0, "raw_seeds": 0, "zero_moment": 0}, "domain": {"cap_case_limit": 10000, "u_seed": 5}, "python": "3.12.14", "stage": "start"}
+{"counters": {"cap_cases": 0, "disjoint": 0, "inventories": 13, "masks": 0, "raw_seeds": 13, "zero_moment": 0}, "stage": "catalog_complete"}
+{"counters": {"cap_cases": 0, "disjoint": 41, "inventories": 13, "masks": 8192, "raw_seeds": 13, "zero_moment": 1}, "stage": "subsets_complete", "zero_moment_subsets": [[1, 8]]}
+{"counters": {"cap_cases": 500, "disjoint": 41, "inventories": 13, "masks": 8192, "raw_seeds": 13, "zero_moment": 1}, "stage": "cap_progress"}
+{"counters": {"cap_cases": 850, "disjoint": 41, "inventories": 13, "masks": 8192, "raw_seeds": 13, "zero_moment": 1}, "stage": "complete", "status": "complete_no_capped_union"}
