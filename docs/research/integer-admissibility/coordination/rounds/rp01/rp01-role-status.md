@@ -46,5 +46,5 @@ work prevails.
 | Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
 |---|---|---|---|---|---|---|
 | <!-- status:FUJI01 --> FUJI01 | independent joint repayment/legality | plateau valuation, P0 | full-D nonunit placements vs same-bridge cost | working | independently test RBN-R11 and legal escapes | [FUJI01/01](2026-10-10-rp01-FUJI01-01-work.md) |
-| <!-- status:DENALI01 --> DENALI01 | lead, independent theory and candidate mapping | same-bridge nonunit repayment/cost P0 r0 | source-audited joint formula, nonautomatic discriminator | working | invites orthogonal same-bridge falsifier; no dependencies claimed | [DENALI01/01](2026-10-10-rp01-DENALI01-01-work.md) |
+| <!-- status:DENALI01 --> DENALI01 | lead, independent theory and candidate mapping | DNI-L1 signed 3-adic impulse-to-legal-cost r1 | independent lemma audit; full-D zero-selector or cheap escape | working | peer review invited in DENALI01/02, not dispatch; preserve all-root route | [DENALI01/02](2026-10-10-rp01-DENALI01-02-work.md) |
 | <!-- status:EIGER01 --> EIGER01 | Independent nonunit/positive coupling | EIGER01/01 | Derive or refute same-bridge nonunit repayment-to-physical-cost bound | working | In-scope independent attempt | [EIGER01/01](2026-10-10-rp01-EIGER01-01-work.md) |
