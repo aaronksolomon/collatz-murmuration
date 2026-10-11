@@ -2,7 +2,7 @@
 
 First-wave assessment, 2026-10-10. All five researchers have published claims;
 candidate implementation and independent reviews are delivered at their stated scopes.
-Status: **five-agent cloud compilation setup in verification; explicit resumes pending**.
+Status: **five-agent cloud compilation READY; explicit resumes pending**.
 Integrator/preparer: **LCR1**, outside the five-agent team. Mathematical lead:
 **LARCH1** when assigned and invoked. Status rows are last reports, not telemetry.
 [Contract](AGENTS.md); [direction](lean01-direct.md); [prior map](lean01-prior-map.md).
@@ -33,7 +33,9 @@ Bootstrap copies preserve delivered proof bytes; missing LCYCLE1 modules remain
 explicitly `not_ready`. LCHECK1 can retain independent Python-test evidence even
 when Profiles blocks fixture compilation. Each author repairs its own code;
 LCR1 manages infrastructure, integration and adoption. See the receipt for
-verification and the current resume gate. Existing claim and researcher status
+verified report links and the READY resume gate. All five reports published;
+Words passes, LARCH1/LREUSE1 require owned repairs, LCHECK1 has 45 Python passes
+with a pinned LARCH1 Lean failure. Existing claim and researcher status
 rows below remain their own last reports; setup changes none of them.
 
 ## Claim registry
