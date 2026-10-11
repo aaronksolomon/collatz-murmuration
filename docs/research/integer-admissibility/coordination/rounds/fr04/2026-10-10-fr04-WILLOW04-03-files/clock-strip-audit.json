@@ -1,0 +1,349 @@
+{
+  "checks": [
+    {
+      "arguments": [
+        0,
+        7,
+        3,
+        -5
+      ],
+      "direct": 0,
+      "euclidean": 0,
+      "name": "floor_sum_example_0",
+      "passed": true
+    },
+    {
+      "arguments": [
+        1,
+        1,
+        37,
+        -9
+      ],
+      "direct": -9,
+      "euclidean": -9,
+      "name": "floor_sum_example_1",
+      "passed": true
+    },
+    {
+      "arguments": [
+        1,
+        19,
+        31,
+        -65
+      ],
+      "direct": -4,
+      "euclidean": -4,
+      "name": "floor_sum_example_2",
+      "passed": true
+    },
+    {
+      "arguments": [
+        2,
+        7,
+        3,
+        0
+      ],
+      "direct": 0,
+      "euclidean": 0,
+      "name": "floor_sum_example_3",
+      "passed": true
+    },
+    {
+      "arguments": [
+        3,
+        5,
+        2,
+        1
+      ],
+      "direct": 1,
+      "euclidean": 1,
+      "name": "floor_sum_example_4",
+      "passed": true
+    },
+    {
+      "arguments": [
+        4,
+        7,
+        3,
+        1
+      ],
+      "direct": 2,
+      "euclidean": 2,
+      "name": "floor_sum_example_5",
+      "passed": true
+    },
+    {
+      "arguments": [
+        11,
+        13,
+        0,
+        9
+      ],
+      "direct": 0,
+      "euclidean": 0,
+      "name": "floor_sum_example_6",
+      "passed": true
+    },
+    {
+      "arguments": [
+        17,
+        9,
+        -5,
+        -17
+      ],
+      "direct": -115,
+      "euclidean": -115,
+      "name": "floor_sum_example_7",
+      "passed": true
+    },
+    {
+      "arguments": [
+        31,
+        16,
+        47,
+        -43
+      ],
+      "direct": 1268,
+      "euclidean": 1268,
+      "name": "floor_sum_example_8",
+      "passed": true
+    },
+    {
+      "arguments": [
+        41,
+        65537,
+        1048579,
+        65535
+      ],
+      "direct": 13120,
+      "euclidean": 13120,
+      "name": "floor_sum_example_9",
+      "passed": true
+    },
+    {
+      "arguments": [
+        27,
+        23,
+        -29,
+        73
+      ],
+      "direct": -370,
+      "euclidean": -370,
+      "name": "floor_sum_example_10",
+      "passed": true
+    },
+    {
+      "arguments": [
+        29,
+        2,
+        5,
+        -101
+      ],
+      "direct": -457,
+      "euclidean": -457,
+      "name": "floor_sum_example_11",
+      "passed": true
+    },
+    {
+      "arguments": [
+        11,
+        16,
+        4,
+        -5,
+        1
+      ],
+      "direct": 0,
+      "euclidean": 0,
+      "name": "strict_strip_example_0",
+      "passed": true
+    },
+    {
+      "arguments": [
+        17,
+        32,
+        20,
+        -99,
+        2
+      ],
+      "direct": 0,
+      "euclidean": 0,
+      "name": "strict_strip_example_1",
+      "passed": true
+    },
+    {
+      "arguments": [
+        19,
+        64,
+        12,
+        3,
+        4
+      ],
+      "direct": 1,
+      "euclidean": 1,
+      "name": "strict_strip_example_2",
+      "passed": true
+    },
+    {
+      "arguments": [
+        23,
+        128,
+        24,
+        -301,
+        8
+      ],
+      "direct": 1,
+      "euclidean": 1,
+      "name": "strict_strip_example_3",
+      "passed": true
+    },
+    {
+      "arguments": [
+        29,
+        16,
+        1,
+        0,
+        4
+      ],
+      "direct": 3,
+      "euclidean": 3,
+      "name": "strict_strip_example_4",
+      "passed": true
+    },
+    {
+      "arguments": [
+        31,
+        32,
+        7,
+        19,
+        16
+      ],
+      "direct": 15,
+      "euclidean": 15,
+      "name": "strict_strip_example_5",
+      "passed": true
+    },
+    {
+      "arguments": [
+        37,
+        64,
+        65,
+        -101,
+        2
+      ],
+      "direct": 1,
+      "euclidean": 1,
+      "name": "strict_strip_example_6",
+      "passed": true
+    },
+    {
+      "arguments": [
+        41,
+        128,
+        256,
+        127,
+        1
+      ],
+      "direct": 0,
+      "euclidean": 0,
+      "name": "strict_strip_example_7",
+      "passed": true
+    },
+    {
+      "count": 6291457,
+      "name": "strip_count_range_475",
+      "passed": true
+    },
+    {
+      "count": 6291457,
+      "grid_upper": 6578127,
+      "name": "grid_bound_475",
+      "passed": true
+    },
+    {
+      "count": 6291453,
+      "name": "strip_count_range_476",
+      "passed": true
+    },
+    {
+      "count": 6291453,
+      "grid_upper": 6587472,
+      "name": "grid_bound_476",
+      "passed": true
+    },
+    {
+      "kappa": {
+        "denominator": "3486784401",
+        "numerator": "22791125017"
+      },
+      "name": "geometric_factor_upper",
+      "passed": true
+    },
+    {
+      "name": "universal_calendar_constant",
+      "passed": true,
+      "value": 148504582
+    },
+    {
+      "name": "universal_mass_constant",
+      "passed": true,
+      "value": {
+        "denominator": "64",
+        "numerator": "519766037"
+      }
+    },
+    {
+      "name": "universal_mass_margin",
+      "passed": true,
+      "value": {
+        "denominator": "1088",
+        "numerator": "501177371"
+      }
+    }
+  ],
+  "conclusions": {
+    "approximation_route_verified": true,
+    "coarse_below_F": true,
+    "coarse_calendar_upper": 148504582,
+    "coarse_mass_upper": {
+      "denominator": "64",
+      "numerator": "519766037"
+    },
+    "exact_below_F": true,
+    "exact_calendar_upper": 146800638,
+    "exact_mass_upper": {
+      "denominator": "64",
+      "numerator": "513802233"
+    },
+    "strip_counts": [
+      {
+        "approximation_verified": true,
+        "block_count": 98181,
+        "exponent": 475,
+        "hits_per_block_upper": 67,
+        "p": 377151996,
+        "q": 268774421,
+        "strip_count": 6291457,
+        "translated_grid_upper": 6578127,
+        "universal_strip_upper": 7143427
+      },
+      {
+        "approximation_verified": true,
+        "block_count": 137239,
+        "exponent": 476,
+        "hits_per_block_upper": 48,
+        "p": 134907173,
+        "q": 192281084,
+        "strip_count": 6291453,
+        "translated_grid_upper": 6587472,
+        "universal_strip_upper": 7143427
+      }
+    ],
+    "strip_sum": 12582910
+  },
+  "direct_summands": 375,
+  "error": null,
+  "large_euclidean_steps": 159,
+  "python": "3.12.14",
+  "scope": "fixed nonwrapping consecutive stride300, h7, (1,2)^11, first root octave",
+  "status": "passed"
+}

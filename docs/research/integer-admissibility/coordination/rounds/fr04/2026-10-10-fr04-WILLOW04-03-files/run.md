@@ -104,3 +104,109 @@ Scientific disposition: exact supporting constant evidence for SP/r1 with
 the documented correction. The algebraic construction and scope received
 separate independent semantic review. These are candidate evidence and
 review, not Codex reproduction or canonical adoption.
+
+### Prerecord 4 — fixed-calendar integer cylinders on one monotone clock
+
+No MC300 numerical evaluation has occurred. The analytic candidate concerns
+any consecutive stride-300 calendar of height-seven first sources, on one
+numerical root 2^71+3<=x<2^72, each with the actual complete (1,2)^11 word
+and terminal reset. Each source is X=2^35*k-5, with
+2^43+1<=k<=2^45. The source clock lies in (0,delta*x), delta*x<2^32.
+This is a declared artificial class, not a proved cover of original ARR.
+
+For a in {475,476}, put M=2^35, Q=3^300, d_a=M*2^a,
+b=M*Q, c_a=5*(2^a-Q), h_a=d_a/2^22. Count only the integer k in that
+fixed interval with [b*k+c_a] modulo d_a > d_a-h_a. Evaluate the exact
+two counts by four Euclidean floor sums, retaining an arithmetic trace.
+No k values, calendars, roots or trajectories are enumerated.
+
+Also compute one fixed continued-fraction certificate per ratio Q/2^a:
+the first convergent with denominator q>=2^27, requiring q<=2^40 and
+q*abs(q*Q-p*2^a)<2^a. Reduced p/q then gives |Q/2^a-p/q|<1/q^2.
+The analytic translated-grid bound limits each strip to at most
+7,143,427 points. It therefore gives at most 148,504,582 consecutive
+calendar sources on one increasing clock, and designated eleven-source
+mass below 519,766,037/64<F. This is a certificate-dependent proposed
+bound before this execution. The exact floor sums provide a tighter
+check of the same predicate, not a parameter sweep or a probability.
+
+Command from this matching directory:
+
+~~~sh
+timeout 10s python3 -u clock-strip-audit.py
+~~~
+
+Limits: one Python 3.12 standard-library process, ten seconds; two ratios,
+four large floor sums and two bounded Euclidean convergent calculations,
+at most 4,000 total large Euclidean iterations. Validate the implementation
+against exactly twelve fixed direct floor-sum examples and eight fixed
+strict-residue-indicator examples, with fewer than 2,000 elementary direct
+summands. These checks address signed offsets, empty sums, quotient
+normalization and strict interval endpoints. No dependencies, external
+jobs, new source generation or unbounded search.
+
+Save exclusive-create clock-strip-audit.py, clock-strip-audit.json,
+clock-strip-audit.stdout.jsonl and clock-strip-certificate.json. Preserve
+all failure or null outputs. A helper failure halts the run. If the exact
+comparison or the specified approximation certificate is nonfiring,
+record that result and restrict only its dependent claim; do not silently
+tune thresholds, calendar stride or convergent selection.
+
+Favored outcome: a uniform below-F mass cap for this consecutive calendar
+class under a necessary common-clock condition, independent of filler
+and incoming-history choice. Adverse/null outcome: preserve the remaining
+source-clock freedom and compare the fixed first attachment; no inference
+of joint attainability. The stronger SPRUCE JP1+26 ordered-clock control,
+arbitrary subsequences/other calendars, higher root octaves and the
+original selected lengths 1..44 remain separate in every outcome.
+
+### Run 4 outcome — both certificates and both exact counts pass
+
+The prescribed command completed with exit 0 in 0.161 seconds using
+Python 3.12.14. It used 159 large Euclidean iterations, twelve direct
+floor-sum examples and eight strict-strip examples totaling 375 direct
+summands. There was no failure, null result, domain expansion, parameter
+tuning, source/calendar/orbit enumeration or background process.
+
+| Ratio exponent a | First prescribed p/q | Exact strip count | Certified q-block upper |
+|---:|---|---:|---:|
+| 475 | 377151996/268774421 | 6291457 | 6578127 |
+| 476 | 134907173/192281084 | 6291453 | 6587472 |
+
+Each reduced approximation meets 2^27<=q<=2^40 and the exact integer
+inequality abs(3^300*q-2^a*p)*q<2^a. The universal grid bound therefore
+establishes the proposed analytic mass upper 519766037/64<F. The exact
+strip sum 12582910 sharpens the cardinality to N<=146800638 and its
+mass bound to 513802233/64<F. These are bounds for the declared MC300
+class, not original ARR inclusion or global integer-path existence.
+
+| Artifact | SHA-256 |
+|---|---|
+| [clock-strip-audit.py](clock-strip-audit.py) | 0952d5e210a5073dad93d1a36dce92286eea4d8501604374b61373b155f6dcf0 |
+| [clock-strip-audit.json](clock-strip-audit.json) | 32ba241c32f2b0795c423d360a61b85f9fe150bcd065e5ce569c582b13fca100 |
+| [clock-strip-audit.stdout.jsonl](clock-strip-audit.stdout.jsonl) | afc14c31010f5f3ff384ab5a3bde911274fb516c1cc94e53ad512f09fe1dfab8 |
+| [clock-strip-certificate.json](clock-strip-certificate.json) | da88217185d969f1d18345192968496cd20fadc60e7b26e09eb0146cc7a7673f |
+
+The full certificate contains all four floor-sum quotient traces, both
+continued-fraction traces, exact inputs and residual comparisons. Integers
+outside the exact binary64 range are serialized as decimal strings to
+preserve their digits across readers. No evidence from a prior run changed.
+Independent semantic review and any independent execution or canonical
+adoption remain separate from this successful author-side calculation.
+
+### Run 4 semantic review disposition
+
+The uninvolved /root/independent_audit reviewed the exact mathematics,
+prerecord, implementation and recorded evidence and accepted MC300 and
+its interrupted-calendar corollary at the stated scope. The
+[independent receipt](independent-review-mc300.md) pins the unchanged
+Sections 3–4 SHA-256
+e4d48ac100a6d361a31fcd3e73753085597ed1a787beb69de8cc834121764610.
+The reviewer performed no numerical execution and did not manually
+replay every large quotient trace. Its acceptance of the separate
+short-certificate mass cap does not rely on the exact floor-sum counts.
+
+No further research execution occurred for this review or disposition.
+The preceding failure, corrected rerun, exact MC300 outputs and all
+their hashes remain unchanged. Canonical adoption and any independent
+execution remain pending separate authority/action.
