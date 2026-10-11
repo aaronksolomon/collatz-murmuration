@@ -70,3 +70,47 @@ stdout in [falcon14_two_seam_output.txt](falcon14_two_seam_output.txt).
 - Result is *finite compute evidence only*. The displayed witness is
   independently hand-checkable; no count is promoted as a uniform theorem.
   No prime-family asymptotic, large-basin transfer or coverage is claimed.
+
+
+## Preregistered second bounded test: BISON14-B14-C1 physical PIN audit
+
+Date: 2026-10-10 America/Los_Angeles. **Preregistered before this
+second numerical execution.**
+
+**Object and source:** exactly the canonical 17-phase word and assigned
+odd state vector from BISON14/02, candidate B14-C1, source blob
+`369f9f5f10d2cdee7209b6b6d0c685d2581aa940`. No search
+over new words, no tuning or wide scan. Domain `u=17,n=27,D=5077565`,
+`e_can=(1,1,1,2,2,1,1,1,2,3,1,1,2,1,3,1,3)`,
+`x_can=(47,71,107,161,121,175,263,395,593,445,167,251,377,283,221,83,125)`.
+
+**Questions:** recompute word legality/height/caps from integer formulas,
+all actual outgoing valuations, exact product equality via two seams,
+full endpoint defect, and `3`-adic rational residues `Pin_t(s)`
+at a uniform licensed depth `s=7` (if `3^7>=max U_t`),
+then classify occupied vs unoccupied physical PINs and the exact
+nonclosing seam adjacency. Check PP1's specific prediction: the two
+block starts at canonical indices 5 and 14 are *both* unoccupied
+at uniform licensed depth, despite product and physical-cap passing.
+Separately check which deep block phases automatically become PINs;
+do not assert that occupancy implies global closure without the
+required pin pairs and outgoing valuations.
+
+**Falsifiers:** failure of the stated B14-C1 same-vector cap/product/val
+claim or failure of PP1's predicted start-PIN nonoccupancy
+under a licensed uniform depth, or any incorrect modular phase
+formula. If the chosen depth is not licensed, report this explicitly,
+rather than interpreting it as a theorem counterexample.
+
+**Execution/environment:** Python 3 standard library only,
+exact integer arithmetic, fixed `17` phases and one
+small modulus `3**7=2187`, command
+`python3 /mnt/data/falcon14_bison_pin_audit.py`. Preserve
+the code as `.../falcon14_bison_pin_audit.py` and complete
+stdout in `.../falcon14_bison_pin_audit_output.txt`.
+No network, large job, installation, nondeterminism or adaptation;
+numerical result is a finite audit, not a proof of theorem/general
+hard-domain coverage. Compute counters using the exact
+BISON14/02 published e and states only.
+
+**Outcome:** pending execution.
