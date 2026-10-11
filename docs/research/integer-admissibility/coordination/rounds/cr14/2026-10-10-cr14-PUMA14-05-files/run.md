@@ -1,0 +1,9 @@
+# CR14 PUMA14/05 — preregistered BISON14-C1 PIN attachment check
+
+- Registered: 2026-10-10, America/Los_Angeles, **before running test code**.
+- Owner: PUMA14, active and verified claim PUMA14-20261010-78681ca62c251039a65347f8.
+- Source: BISON14/02 B14-C1, Git blob 369f9f5f10d2cdee7209b6b6d0c685f2581aa940, independent finite review HERON14/03 and ORCA14/03; adopted IAQH-R13 physical past-PIN definition; PUMA14/02 TD2 (unreviewed). KITE14-D2 and FALCON14-PP1 are contemporary overlap controls.
+- Decision/falsifier: On **only** the published canonical rotation of BISON14's 17-state, two-seam product-balanced, cap-valid witness, determine at each phase whether actual assigned positive odd x_t equals the correct same-word ordinary physical PIN of minimum depth s_t with 3^{s_t}>=U_t. Compare against predicted exact criterion h(t)+v_3(p-q)>=s_t from TD2, h counting true indexed edges since corresponding post-cut start. Any mismatch falsifies implementation or the claim; correct before publishing. Report complete exact phase table, caps and omitted genuine gates. No asymptotics or cycle existence inferred.
+- Fixed inputs: u=17,n=27; e_can=(1,1,1,2,2,1,1,1,2,3,1,1,2,1,3,1,3); x_can=(47,71,107,161,121,175,263,395,593,445,167,251,377,283,221,83,125); mechanical numerator 548440271; D=5077565; two missing edges at canonical phases 13 and 4, arc starts canonical 14 and 5.
+- Command: CPython3 standard library only; one fixed input, no searches/random sampling/installations/network/external work; preserve source as PUMA14/05-files/pin_check.py and exact output pin_check.json. Run: python3 pin_check.py --output pin_check.json.
+- Results fields: complete per-phase PIN residues, s_t, h_t, predicate, first nonactivation and exact count; source and output hashes; append outcome here. New numerical domain requires separate prerecord.
