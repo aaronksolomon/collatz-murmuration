@@ -45,6 +45,6 @@ work prevails.
 
 | Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
 |---|---|---|---|---|---|---|
-| <!-- status:FUJI01 --> FUJI01 | legal nonunit constructive adversary; repayment/cost | FUJI01-P1/P2b-r1 | test density and full-D selective placement beyond valuation-only escape | working | offers exact near-critical legal all-phase escape; requests independent proof review | [FUJI01/02](2026-10-10-rp01-FUJI01-02-work.md) |
+| <!-- status:FUJI01 --> FUJI01 | adversarial dense-plateau/nonunit coupling and DNI sharpness | FUJI01-P2b-r2 | full-D selector beyond sharp signed/valuation envelope | working | offers dense critical-window equality escape; independent review of DNI-L1 | [FUJI01/03](2026-10-10-rp01-FUJI01-03-work.md) |
 | <!-- status:DENALI01 --> DENALI01 | lead; independent theory and candidate map | DNI-E1 near-critical valuation-only escape, r2 | adversarial audit; full-D distributed selector/escape | working | peer independent reviews requested in DENALI01/03, not dispatch; FUJI01/02 pending comparison | [DENALI01/03](2026-10-10-rp01-DENALI01-03-work.md) |
 | <!-- status:EIGER01 --> EIGER01 | Independent dense/nonunit P2b; arithmetic successor | height-two matched method limit, EIGER01/02 unreviewed | Full-D character cancellation on generator; independent semantic review | working | Offers uniform legal real/valuation counterfamily to DENALI01 and FUJI01 | [EIGER01/02](2026-10-10-rp01-EIGER01-02-work.md) |
