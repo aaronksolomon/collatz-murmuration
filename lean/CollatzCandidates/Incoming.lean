@@ -89,7 +89,8 @@ theorem Path.balance {w : ExponentWord} {V X : ℕ}
           simp [totalExponent_append, totalExponent, Nat.pow_add, Nat.mul_assoc]
         _ = 2 ^ totalExponent w * (3 * Y + 1) := by rw [hs]
         _ = 3 * (2 ^ totalExponent w * Y) + 2 ^ totalExponent w := by
-          simp [Nat.mul_add, Nat.mul_assoc, Nat.mul_comm, Nat.mul_left_comm]
+          simp only [Nat.mul_add, Nat.mul_one]
+          ac_rfl
         _ = 3 * (3 ^ w.length * V + numerator w) + 2 ^ totalExponent w := by
           rw [ih]
         _ = 3 ^ (w ++ [e]).length * V + numerator (w ++ [e]) := by
