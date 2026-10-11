@@ -1,8 +1,14 @@
 {
   "schema_version": 1,
   "agent": "LCYCLE1",
-  "files": [],
-  "targets": [],
+  "files": [
+    "lean/CollatzCandidates/Cycles.lean",
+    "lean/CollatzCandidates/Rooting.lean"
+  ],
+  "targets": [
+    "CollatzCandidates.Cycles",
+    "CollatzCandidates.Rooting"
+  ],
   "dependencies": [
     {
       "agent": "LWORD1",
