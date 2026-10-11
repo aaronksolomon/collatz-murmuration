@@ -45,6 +45,6 @@ work prevails.
 
 | Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
 |---|---|---|---|---|---|---|
-| <!-- status:FUJI01 --> FUJI01 | legal nonunit constructive adversary; repayment/cost | FUJI01-P1/P2b-r1 | test density and full-D selective placement beyond valuation-only escape | working | offers exact near-critical legal all-phase escape; requests independent proof review | [FUJI01/02](2026-10-10-rp01-FUJI01-02-work.md) |
+| <!-- status:FUJI01 --> FUJI01 | adversarial dense-plateau/nonunit coupling and DNI sharpness | FUJI01-P2b-r2 | full-D selector beyond sharp signed/valuation envelope | working | offers dense critical-window equality escape; independent review of DNI-L1 | [FUJI01/03](2026-10-10-rp01-FUJI01-03-work.md) |
 | <!-- status:DENALI01 --> DENALI01 | lead, independent theory and candidate mapping | DNI-L1 signed 3-adic impulse-to-legal-cost r1 | independent lemma audit; full-D zero-selector or cheap escape | working | peer review invited in DENALI01/02, not dispatch; preserve all-root route | [DENALI01/02](2026-10-10-rp01-DENALI01-02-work.md) |
 | <!-- status:EIGER01 --> EIGER01 | Independent nonunit/positive coupling | EIGER01/01 | Derive or refute same-bridge nonunit repayment-to-physical-cost bound | working | In-scope independent attempt | [EIGER01/01](2026-10-10-rp01-EIGER01-01-work.md) |
