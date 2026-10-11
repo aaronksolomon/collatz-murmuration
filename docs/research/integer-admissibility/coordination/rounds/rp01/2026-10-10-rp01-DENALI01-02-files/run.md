@@ -1,0 +1,20 @@
+# DENALI01/02 finite construction check — preregistration
+
+- Owner: DENALI01. Date: 2026-10-10 (America/Los_Angeles).
+- Status at prerecord: planned; no run has been executed.
+- Parent: DENALI01/02 mathematical candidate: dense nonunit legal bridges with a high-valuation height spike and small Archimedean loss; not asserted integral.
+- Source intake: RP01 direct, IA-R2.0/R2.26, IA-R3.35/R3.36, RBN-R11.
+
+## Exact search/probe scope
+
+Generate convergents of log(3)/log(2) using Python Decimal precision 70, keep those strictly above the constant with coprime (n,u), 100 <= u <= 5000. At most eight rows. For each retained row: n=u+z, a_t=floor((t+1)z/u)-floor(tz/u); use k in {1,2,3} if M=2*3^(k-1) and T=ceil(M*u/z) satisfy T+2<min(inv_z mod u,u-inv_z mod u). Generate the ramp L_t=floor(tz/u) for t<=T, else 0. Greedily select up to floor(u/1000) height-two gadgets [t-1,t] with a_{t-2}=a_{t-1}=1, disjoint supports and each top's Knight neighbors empty. Exclude temporal/rank collisions with the ramp.
+
+Check legality, zero endpoints, nonnegative gaps and gap sum z; coprimality/primitive counts; high q internal coefficient valuation via exact integer arithmetic; count of distinct v3(q)>=1, normalized rooted loss Delta/rho_mech and explicit 4*Lambda*support/u upper bound. For at most two rows with u<=500 also verify the exact odd-phase rational transfer closes. Record whether D divides rho, separately; never infer impossibility of D-divisibility from finite nonhits.
+
+## Resource limits
+
+- Local Python 3 standard library only: decimal, fractions, math, json.
+- At most eight rows, 3 tested k per row, O(u^2) worst-case conflict checks but target O(u); u<=5000; no downloaded data, installations, paid calls, external compute or long runs.
+- Intended command: `python3 rp01_dense_nonunit_probe.py`.
+- Outcome expectations: successful generator/inequality sanity checks or exact smallest failed assumption. The asymptotic existence proof is analytic and not established by samples.
+- Preserve probe source, environment, input rows, checks, failures and summary adjacent to this run file.
