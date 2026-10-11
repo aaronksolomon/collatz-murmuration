@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "agent": "LCHECK1",
+  "files": [
+    "lean/CollatzCandidates/Validation/ProfileFixtures.lean",
+    "lean/CollatzCandidates/Validation/WordsFixtures.lean",
+    "tests/test_check_acceptance.py",
+    "tools/check_acceptance.py"
+  ],
+  "targets": [
+    "python-tests",
+    "CollatzCandidates.Validation.ProfileFixtures",
+    "CollatzCandidates.Validation.WordsFixtures"
+  ],
+  "dependencies": [
+    {
+      "agent": "LWORD1",
+      "commit": "7c93334ad2c8ab926b6e430e961df32cfd9ed12e",
+      "files": [
+        "lean/CollatzCandidates/Words.lean"
+      ]
+    },
+    {
+      "agent": "LARCH1",
+      "commit": "6e07f826b0fa63b440428d434980b33e59aae809",
+      "files": [
+        "lean/CollatzCandidates/Profiles.lean",
+        "lean/CollatzCandidates/Quotient.lean",
+        "lean/CollatzCandidates/Endpoint.lean"
+      ]
+    }
+  ]
+}
