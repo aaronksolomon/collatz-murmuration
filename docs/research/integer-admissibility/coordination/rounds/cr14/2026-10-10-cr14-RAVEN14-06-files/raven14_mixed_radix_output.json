@@ -1,0 +1,90 @@
+{
+  "bison": {
+    "D": 5077565,
+    "all_outgoing_valuations": true,
+    "all_phase_caps": true,
+    "blocks": [
+      {
+        "block_numerator": 37075,
+        "cap_denominator": 5077565,
+        "cap_numerator": 1096880542,
+        "combined_modulus": 49152,
+        "dyadic_modulus": 16384,
+        "exponent_sum": 13,
+        "indexed_join_closed": false,
+        "length": 9,
+        "receiving_assigned": 221,
+        "start_phase": 5,
+        "ternary_precision": 1,
+        "true_outgoing_endpoint": 425,
+        "unique_cap_root": 175
+      },
+      {
+        "block_numerator": 40963,
+        "cap_denominator": 5077565,
+        "cap_numerator": 4387522168,
+        "combined_modulus": 98304,
+        "dyadic_modulus": 32768,
+        "exponent_sum": 14,
+        "indexed_join_closed": false,
+        "length": 8,
+        "receiving_assigned": 175,
+        "start_phase": 14,
+        "ternary_precision": 1,
+        "true_outgoing_endpoint": 91,
+        "unique_cap_root": 221
+      }
+    ],
+    "broken_edges": [
+      4,
+      13
+    ],
+    "integer_endpoint_attained": false,
+    "mechanical_numerator": 548440271,
+    "n": 27,
+    "physical_heights": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      2,
+      2,
+      2,
+      0,
+      1,
+      2,
+      1,
+      2,
+      0,
+      1,
+      0
+    ],
+    "product_balanced": true,
+    "u": 17
+  },
+  "environment": "Python 3 standard library; fixed-source exact integers",
+  "legacy_controls": [
+    {
+      "D": 502829,
+      "minimum_residue": 30187,
+      "n": 21,
+      "name": "RAVEN13-19",
+      "nonclosing_candidates": 0,
+      "phases": 13,
+      "u": 13
+    },
+    {
+      "D": 985222181,
+      "minimum_residue": 164339181,
+      "n": 31,
+      "name": "RAVEN13-21",
+      "nonclosing_candidates": 0,
+      "phases": 19,
+      "u": 19
+    }
+  ],
+  "prerecord": "2026-10-10-cr14-RAVEN14-06-files/run.md"
+}
