@@ -1,0 +1,366 @@
+{
+  "prerecord": "2026-10-10-cr14-RAVEN14-02-files/run.md",
+  "method": "Python 3 exact integer arithmetic; two fixed legal binary words",
+  "cases": [
+    {
+      "sample": "RAVEN13-19-example",
+      "u": 13,
+      "n": 21,
+      "D": 502829,
+      "canonical_heights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "rho_mechanical": 5805215,
+      "linear_j_bound_strict_numerator": 832,
+      "linear_j_bound_denominator": 3,
+      "exact_formula_checks": true,
+      "phases_tested": 13,
+      "phase_residues": [
+        {
+          "m": 0,
+          "C": 1938199,
+          "j_mod_D": 274055
+        },
+        {
+          "m": 1,
+          "C": 1582933,
+          "j_mod_D": 411082
+        },
+        {
+          "m": 2,
+          "C": 2370823,
+          "j_mod_D": 434019
+        },
+        {
+          "m": 3,
+          "C": 1907401,
+          "j_mod_D": 148199
+        },
+        {
+          "m": 4,
+          "C": 2857525,
+          "j_mod_D": 362564
+        },
+        {
+          "m": 5,
+          "C": 4544855,
+          "j_mod_D": 292431
+        },
+        {
+          "m": 6,
+          "C": 3537925,
+          "j_mod_D": 438646
+        },
+        {
+          "m": 7,
+          "C": 5303311,
+          "j_mod_D": 454692
+        },
+        {
+          "m": 8,
+          "C": 4106767,
+          "j_mod_D": 430623
+        },
+        {
+          "m": 9,
+          "C": 3078287,
+          "j_mod_D": 71553
+        },
+        {
+          "m": 10,
+          "C": 2306927,
+          "j_mod_D": 53665
+        },
+        {
+          "m": 11,
+          "C": 1728407,
+          "j_mod_D": 40249
+        },
+        {
+          "m": 12,
+          "C": 1294517,
+          "j_mod_D": 30187
+        }
+      ],
+      "candidate_checks": [],
+      "first_rejections": [
+        {
+          "m": 0,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 1,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 2,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 3,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 4,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 5,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 6,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 7,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 8,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 9,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 10,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 11,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 12,
+          "why": "no_residue_in_linear_window"
+        }
+      ],
+      "survivor_count": 0
+    },
+    {
+      "sample": "RAVEN13-21-PIN-control",
+      "u": 19,
+      "n": 31,
+      "D": 985222181,
+      "canonical_heights": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "rho_mechanical": 7319701703,
+      "linear_j_bound_strict_numerator": 1216,
+      "linear_j_bound_denominator": 3,
+      "exact_formula_checks": true,
+      "phases_tested": 19,
+      "phase_residues": [
+        {
+          "m": 0,
+          "C": 2455877953,
+          "j_mod_D": 716825146
+        },
+        {
+          "m": 1,
+          "C": 4026977597,
+          "j_mod_D": 582626628
+        },
+        {
+          "m": 2,
+          "C": 6383627063,
+          "j_mod_D": 381328851
+        },
+        {
+          "m": 3,
+          "C": 4959300631,
+          "j_mod_D": 571993276
+        },
+        {
+          "m": 4,
+          "C": 3756838079,
+          "j_mod_D": 182689412
+        },
+        {
+          "m": 5,
+          "C": 2854991165,
+          "j_mod_D": 875933695
+        },
+        {
+          "m": 6,
+          "C": 4357211959,
+          "j_mod_D": 164339181
+        },
+        {
+          "m": 7,
+          "C": 3439489303,
+          "j_mod_D": 246508771
+        },
+        {
+          "m": 8,
+          "C": 2616979583,
+          "j_mod_D": 677492669
+        },
+        {
+          "m": 9,
+          "C": 2000097293,
+          "j_mod_D": 508119502
+        },
+        {
+          "m": 10,
+          "C": 3074871151,
+          "j_mod_D": 627395172
+        },
+        {
+          "m": 11,
+          "C": 2477733697,
+          "j_mod_D": 448481667
+        },
+        {
+          "m": 12,
+          "C": 3791325757,
+          "j_mod_D": 828972341
+        },
+        {
+          "m": 13,
+          "C": 6030149303,
+          "j_mod_D": 258236330
+        },
+        {
+          "m": 14,
+          "C": 4694192311,
+          "j_mod_D": 879965585
+        },
+        {
+          "m": 15,
+          "C": 3558006839,
+          "j_mod_D": 659974189
+        },
+        {
+          "m": 16,
+          "C": 2705867735,
+          "j_mod_D": 494980642
+        },
+        {
+          "m": 17,
+          "C": 2066763407,
+          "j_mod_D": 617541027
+        },
+        {
+          "m": 18,
+          "C": 1587435161,
+          "j_mod_D": 955766861
+        }
+      ],
+      "candidate_checks": [],
+      "first_rejections": [
+        {
+          "m": 0,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 1,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 2,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 3,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 4,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 5,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 6,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 7,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 8,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 9,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 10,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 11,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 12,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 13,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 14,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 15,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 16,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 17,
+          "why": "no_residue_in_linear_window"
+        },
+        {
+          "m": 18,
+          "why": "no_residue_in_linear_window"
+        }
+      ],
+      "survivor_count": 0
+    }
+  ]
+}
