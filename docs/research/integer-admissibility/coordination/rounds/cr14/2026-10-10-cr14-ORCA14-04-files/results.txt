@@ -1,0 +1,19 @@
+ORCA14/04 exact physical past PIN test: ALL ASSERTIONS PASSED
+u n D mechanical_numerator 17 27 5077565 548440271
+ordinary heights [0, 0, 1, 1, 1, 0, 1, 2, 2, 2, 0, 1, 2, 1, 2, 0, 1]
+minimal licensed physical depths [5, 5, 6, 6, 6, 5, 6, 7, 7, 7, 5, 6, 7, 6, 7, 5, 6]
+physical past PIN representatives [128, 71, 107, 161, 121, 91, 137, 206, 1403, 2146, 167, 251, 377, 283, 425, 38, 422]
+assigned states [47, 71, 107, 161, 121, 175, 263, 395, 593, 445, 167, 251, 377, 283, 221, 83, 125]
+occupied PIN mask [False, True, True, True, True, False, False, False, False, False, True, True, True, True, False, False, False]
+occupied PIN phases [1, 2, 3, 4, 10, 11, 12, 13]
+false original edges [4, 13]
+SEAM phase 4 to 5 current 121 next 175 actual_outgoing 91 difference -84 v3 1 depths 6 5 nu 5 m 486 diff_mod_m 402 both_PINS_occupied False
+SEAM phase 13 to 14 current 283 next 221 actual_outgoing 425 difference 204 v3 1 depths 6 7 nu 7 m 4374 diff_mod_m 204 both_PINS_occupied False
+TRANSFER MODULUS 2 p-q mod m 0 seam1 (425-221) mod m 0 seam2 (91-175) mod m 0
+TRANSFER MODULUS 4 p-q mod m 0 seam1 (425-221) mod m 0 seam2 (91-175) mod m 0
+TRANSFER MODULUS 6 p-q mod m 0 seam1 (425-221) mod m 0 seam2 (91-175) mod m 0
+TRANSFER MODULUS 12 p-q mod m 0 seam1 (425-221) mod m 0 seam2 (91-175) mod m 0
+TRANSFER MODULUS 18 p-q mod m 12 seam1 (425-221) mod m 6 seam2 (91-175) mod m 6
+TRANSFER MODULUS 486 p-q mod m 12 seam1 (425-221) mod m 204 seam2 (91-175) mod m 402
+TRANSFER MODULUS 4374 p-q mod m 12 seam1 (425-221) mod m 204 seam2 (91-175) mod m 4290
+PT.6 automatic activation word-only at seam depths? False False
