@@ -1,0 +1,243 @@
+{
+  "program": "EIGER01/03 source-consistent bounded audit",
+  "provenance": {
+    "environment": "Python 3.13.5 standard library",
+    "command": "python3 eiger01_probe_fixed.py",
+    "raw_results_sha256": "43263b1c99943dcd56ee256e0671133e9022787115b79062b2fe28db34ae5bdb",
+    "raw_results_bytes": 19653,
+    "executed_script_sha256": "9b498e054ca513627712db20a1267c1380dfb96326bc6f4c694d0d7d28067c8b",
+    "raw_full_results": "local-only; reproducible with included script"
+  },
+  "bounds": {
+    "height_max": 2,
+    "terminal_cap_per_row": 50000,
+    "dfs_node_cap_per_row": 200000,
+    "prime_samples": [
+      11,
+      13,
+      17,
+      19,
+      23
+    ]
+  },
+  "rows": [
+    {
+      "u": 8,
+      "z": 5,
+      "D": 1631,
+      "completed": 81,
+      "exhaustive_under_height_cap": true,
+      "nonzero": 80,
+      "nonunit": 56,
+      "three_units_with_nonunit": 35,
+      "grade_zero_nonunit": 24,
+      "selector_rejects_nonunit": 1,
+      "first_rejected_witness": {
+        "L": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "q": [
+          3,
+          0,
+          -1,
+          0,
+          0,
+          1,
+          0,
+          -1
+        ],
+        "c": [
+          3,
+          -1,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        "grade": 4,
+        "rho_mod_D": 1207
+      }
+    },
+    {
+      "u": 13,
+      "z": 8,
+      "D": 502829,
+      "completed": 4113,
+      "exhaustive_under_height_cap": true,
+      "nonzero": 4112,
+      "nonunit": 3471,
+      "three_units_with_nonunit": 386,
+      "grade_zero_nonunit": 356,
+      "selector_rejects_nonunit": 221,
+      "first_rejected_witness": {
+        "L": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          1
+        ],
+        "q": [
+          4,
+          0,
+          -3,
+          3,
+          0,
+          -2,
+          2,
+          -2,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "c": [
+          4,
+          0,
+          0,
+          0,
+          0,
+          2,
+          -2,
+          2,
+          -2,
+          0,
+          3,
+          -3,
+          0
+        ],
+        "grade": 4,
+        "rho_mod_D": 354058
+      }
+    },
+    {
+      "u": 21,
+      "z": 13,
+      "D": 6719515981,
+      "completed": 50000,
+      "exhaustive_under_height_cap": false,
+      "nonzero": 49999,
+      "nonunit": 46809,
+      "three_units_with_nonunit": 288,
+      "grade_zero_nonunit": 2615,
+      "selector_rejects_nonunit": 4512,
+      "first_rejected_witness": {
+        "L": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2
+        ],
+        "grade": 9,
+        "rho_mod_D": 775415626
+      }
+    }
+  ],
+  "prime_samples": [
+    {
+      "ell": 11,
+      "u": 127,
+      "z": 81,
+      "m": 7,
+      "r": 6,
+      "A": 43,
+      "T": 84,
+      "k_inverse": 69,
+      "full_support": 127,
+      "nonunit": 46,
+      "grade": 0,
+      "full_D_attained": false
+    },
+    {
+      "ell": 13,
+      "u": 133,
+      "z": 82,
+      "m": 8,
+      "r": 3,
+      "A": 44,
+      "T": 88,
+      "k_inverse": 73,
+      "full_support": 133,
+      "nonunit": 46,
+      "grade": 0,
+      "full_D_attained": false
+    },
+    {
+      "ell": 17,
+      "u": 197,
+      "z": 116,
+      "m": 10,
+      "r": 10,
+      "A": 65,
+      "T": 131,
+      "k_inverse": 107,
+      "full_support": 197,
+      "nonunit": 66,
+      "grade": 0,
+      "full_D_attained": false
+    },
+    {
+      "ell": 19,
+      "u": 193,
+      "z": 122,
+      "m": 12,
+      "r": 3,
+      "A": 64,
+      "T": 129,
+      "k_inverse": 106,
+      "full_support": 193,
+      "nonunit": 64,
+      "grade": 0,
+      "full_D_attained": false
+    },
+    {
+      "ell": 23,
+      "u": 243,
+      "z": 148,
+      "m": 14,
+      "r": 13,
+      "A": 81,
+      "T": 163,
+      "k_inverse": 133,
+      "full_support": 243,
+      "nonunit": 80,
+      "grade": 0,
+      "full_D_attained": false
+    }
+  ]
+}
