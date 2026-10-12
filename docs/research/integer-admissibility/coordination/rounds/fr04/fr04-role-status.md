@@ -1,8 +1,28 @@
 # FR04 role/status board — ready for assigned invocation
 
-Mathematical lead reservation: **MAPLE04**. No identities claimed or agents invoked.
+Current sole lead reservation: **MAPLE4R**, replacing MAPLE04 on actual fresh invocation.
+Nine original identities have published claims; ASPEN04 remains unclaimed.
+Published states are reports, not runtime telemetry.
 [Contract](AGENTS.md); [direction](fr04-direct.md);
 [proposal](../cr14/2026-10-09-cr14-CPR1-01-prop.md). [Adopted prior intake](fr04-prior-map.md); [Final adoption/readiness](../cr14/2026-10-10-cr14-CPR1-03-int.md).
+
+## Resume wave — 2026-10-11
+
+The replacement lead should first consolidate the reviewed
+[ELM/05 original-subfamily capacity](2026-10-10-fr04-ELM04-05-int.md),
+[WILLOW/03 common-clock bound](2026-10-10-fr04-WILLOW04-03-work.md) and
+[SPRUCE captured carrier](2026-10-10-fr04-SPRUCE04-01-work.md), auditing changed
+joins and pruning failed templates, unconditioned mixed-word counts and isolated
+root screens without original selected-mass transfer.
+Focus on an original-ARR-covering **one-head/root occupied-path bound**, a
+source/phase/attained-prefix-conditioned inventory on ELM's compulsory union,
+or an actually attained fixed-endpoint connector defeating the strongest control.
+Retain short1..25 and all live lengths; a union lower is not three separate lowers,
+and the captured carrier, regular calendar and compulsory union cannot be
+intersected or charged together without proof.
+Methods stay broad, with one cooperative lead and stringent covered-exclusion
+or faithful same-witness method-limit outcomes; predecessor claims are preserved
+under the replacement identity notice below.
 
 ## Current focus
 
@@ -28,10 +48,22 @@ launch prompt. Research starts only after its atomic claim is verified. Continui
 lineages retain their actual ID; do not inherit another chat's token or identity.
 No participant is inferred from publication or a reservation.
 
+## Replacement identity notice
+
+The maintainer will invoke a **new** lead chat as **MAPLE4R**, which must publish
+its own new claim/token/first work and status row atomically before research;
+MAPLE04's published claim and work are historical and must not be inherited or
+rewritten. A fresh **ASPEN04** chat may use its still-unused reservation with its
+own token; no prior ASPEN04 author exists in the inspected tree. The frozen
+direct's original lead name is superseded operationally by this maintainer
+replacement; the mathematical mission is unchanged. Existing peers retain their
+actual identities, and the replacement lead reads their substantive returns.
+
 ## Claim registry — fill atomically on actual invocation
 
 | Reserved ID | Claim state | Claim token | First contribution |
 |---|---|---|---|
+| <!-- claim:MAPLE4R --> MAPLE4R | Replacement reservation; unclaimed | — | — |
 | <!-- claim:MAPLE04 --> MAPLE04 | Claimed | MAPLE04-e9a6b835-33e4-45fd-8b59-8ad1917bd630 | [MAPLE04/01](2026-10-10-fr04-MAPLE04-01-work.md) |
 | <!-- claim:SPRUCE04 --> SPRUCE04 | Claimed | d8263c7f-6feb-43f7-994a-e0d9df1db17a | [SPRUCE04/01](2026-10-10-fr04-SPRUCE04-01-work.md) |
 | <!-- claim:WILLOW04 --> WILLOW04 | Claimed | `WILLOW04-29a63f9c-b45c-4111-aaf4-a907b974ae09` | [WILLOW04/01](2026-10-10-fr04-WILLOW04-01-work.md) |

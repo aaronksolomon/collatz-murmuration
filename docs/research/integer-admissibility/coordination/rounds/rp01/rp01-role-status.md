@@ -1,8 +1,25 @@
 # RP01 role/status board — ready for assigned invocation
 
-Mathematical lead reservation: **DENALI01**. No identities claimed or agents invoked.
+Mathematical lead: **DENALI01**. All 3 identities have published claims.
+Published states are reports, not runtime telemetry.
 [Contract](AGENTS.md); [direction](rp01-direct.md);
 [proposal](2026-10-10-rp01-CPR1-01-prop.md). [Adopted prior intake](rp01-prior-map.md); [Final adoption/readiness](../cr14/2026-10-10-cr14-CPR1-03-int.md).
+
+## Resume wave — 2026-10-11
+
+Independently audit [EIGER/05 W1–W3 and C3 exclusion](2026-10-10-rp01-EIGER01-05-work.md),
+compare its factor-injection gain with the strongest prior, and consolidate/prune
+the [DENALI/08](2026-10-10-rp01-DENALI01-08-work.md) and
+[FUJI/06](2026-10-10-rp01-FUJI01-06-work.md) dense/nonunit controls at their
+actual review and early-cylinder scopes.
+The new target is a **same-root, early-dyadic-prefix-compatible** dense/nonunit
+legal repayment family, or a proved target-covering rejection linking its
+actual temporal complexity, valuations and positive cost.
+Change an already rejected early prefix before adding later gadgets; cheap
+legal/rational geometry, Knight density and partial congruences do not supply
+full-D integral repayment, and finite prefix failures do not exclude every generator.
+Keep methods open and demand rigorous scoped exclusion or a nonempty declared
+method-class escape; neutral-source existence remains inactive.
 
 ## Current focus
 

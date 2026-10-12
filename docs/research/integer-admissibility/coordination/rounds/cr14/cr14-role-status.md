@@ -1,8 +1,23 @@
 # CR14 role/status board — ready for assigned invocation
 
-Mathematical lead reservation: **OTTER14**. No identities claimed or agents invoked.
+Mathematical lead: **OTTER14**. All 10 identities have published claims.
+Published states are reports, not runtime telemetry.
 [Contract](AGENTS.md); [direction](cr14-direct.md);
 [proposal](../cr14/2026-10-09-cr14-CPR1-01-prop.md). [Adopted prior intake](cr14-prior-map.md); [Final adoption/readiness](../cr14/2026-10-10-cr14-CPR1-03-int.md).
+
+## Resume wave — 2026-10-11
+
+Consolidate the [OTTER/09 frontier](2026-10-10-cr14-OTTER14-09-int.md), reuse its
+scoped reviews and audit only consequential new deltas, pruning duplicate
+normalizations, nonactivating PIN thresholds and completed small fixtures.
+Focus on a genuinely new same-word/root ordinary-integer mechanism satisfying
+**exact product and first moment** with the hard physical gates, or a proper
+receiving-start PIN selector proved unavoidable on the genuine target.
+Keep finite Q27/P1, one-rational-slot exact-product, all-integer finite-precision
+M9 and symmetric rational controls distinct: their successes cannot be combined
+across witnesses.
+Methods remain broad; require a scoped exclusion with coverage or a nonempty
+rigorous escape retaining the new joint condition, with every missing gate explicit.
 
 ## Current focus
 

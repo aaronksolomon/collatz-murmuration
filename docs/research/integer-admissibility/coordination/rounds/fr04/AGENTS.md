@@ -16,7 +16,10 @@ unchanged intake. Assigned fresh chats require their own actual invocation.
 ## Local identity, lead and scope
 
 Ten fresh TREE04 names are reserved; sole mathematical lead:
-**MAPLE04**. The maintainer assigns fresh chats; returning lineages retain their
+**MAPLE4R**, the maintainer-authorized fresh replacement for MAPLE04.
+The board's replacement notice supersedes the frozen direct's historical lead
+name operationally; keep MAPLE04's immutable claim and work intact. ASPEN04 is
+still an unused fresh reservation. The maintainer assigns fresh chats; returning lineages retain their
 established ID. Names/tokens cannot be inherited from earlier round files.
 Follow the shared atomic claim/publication rules, exact claim/status markers,
 owned writes and successor numbering. Unclaimed reservations are not participants.
