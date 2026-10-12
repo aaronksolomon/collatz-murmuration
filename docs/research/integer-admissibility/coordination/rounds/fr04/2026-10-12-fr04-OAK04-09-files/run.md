@@ -8,3 +8,7 @@
 - **Limits/checkpoints:** Exactly 56 residues, ≤56 widths, \(O(56\log56)\) sort; deterministic printed JSON/text certificate. Save complete raw output \`cell_widths-result.txt\`, source code, command, environment and checksum. Abort on failed gcd/cut/count/sum assertion; preserve the failure.
 - **Consequence boundary:** This audit tests only the exact finite \(\chi_{55}\) partition constants inherited from the adopted source-cell setup. It does **not** compute/claim occupancy, ARR selected source inclusion, actual integer paths, full-period closure, nor diminish the J6 same-head source-weight threshold.
 - **Pre-execution status:** Preregistered; computation has **not** run at publication of this record. Results and review boundary to be appended in a later owned successor; do not rewrite or erase the prerecord.
+
+## Outcome 2026-10-12
+
+Exact 56-residue audit succeeded with Python 3.13.5. The width spectrum is 414308493 (3 cells), 2274365983 (15 cells), and 2688674476 (38 cells), summing to u=137528045312. The maximum is 12z-7u and is less than u/50. The source code is in cell_widths.py, all ordered cuts and widths in cell_widths-result.txt, and lossless original raw stdout in cell_widths-pretty-stdout.gz.b64. The theorem application is in OAK04/10. No cycle-search execution occurred. Independent mathematical review remains pending.
