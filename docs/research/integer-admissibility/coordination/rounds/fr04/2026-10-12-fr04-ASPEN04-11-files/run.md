@@ -13,3 +13,11 @@
 - Command/env: python3 pair_cell_check.py > result.txt; Python 3.13 stdlib only (`fractions.Fraction`, `json`, `hashlib`), exact integer/rational, five rows, one core, <=45s. No random input, external jobs, packages, specialized computation, root search, cycle generation or Lean.
 - Preserve matching source `pair_cell_check.py`, *all* five output rows and formula checks in `result.txt`, and append actual PASS/FAIL and hashes to this run record after execution. Negative/failed tests are preserved; no claim is made before execution that all five are positive.
 - Mathematical obligations not machine-certified: correctness of root/phase/source height stratification, first-source and long-gap deletion by exact source weights, CHNEAR/OAK matching, true q-cell source classification, q-cell width geometry, source HWX semantic membership, and independent semantic review of author-candidate LCLOCK and PCHAIN3. Computational confirmation alone is not a proof or canonical adoption.
+
+## Actual bounded execution receipt (after prerecord)
+
+- Command: `timeout 45s python3 pair_cell_check.py > result.txt`, Python **3.13.5**, one fixed five-row rational pass, exit **0**. No research root search or random/Lean execution.
+- Code SHA256 from the executed local exact script: `801ce2cc7b88487ea97c68d9cb0d1af9d98c8af7be83b5e5fedc12d9577111c5`. Output SHA256: `62bef078e155be9999a78d75bf95b7bce937af0c4a1f75dc84aaa3c4281bad6c`.
+- Full output is preserved in [result.txt](result.txt) and checker source in [pair_cell_check.py](pair_cell_check.py). The validated 56-cell width identity is `12z-7u=2688674476` with `50*dmax<u`.
+- Five fixed rows **all yield positive exact near-later-source weight** and forced disjoint matching counts of, respectively, 2824 (all selected; m20,T4m), 18 (hard union; m10,T1bn), 773 (ell25 Q>=3; m19,T20m), 71 (ell25 Q>=3; m20,T20m), 1738 (ell26..44 Q>=3; m20,T4m).
+- The checker verifies **only** exact finite arithmetic and the amplitude width comparisons, not semantic source selection, actual root existence, full-word/path attainment for an independently constructed packet, or mathematical originality. The analytic argument and inherited premise/review status are in the matching ASPEN04/11-work successor.
