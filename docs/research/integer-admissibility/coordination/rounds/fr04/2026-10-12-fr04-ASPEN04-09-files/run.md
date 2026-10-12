@@ -1,0 +1,11 @@
+# ASPEN04/09 finite exact audit prerecord — prior to execution
+
+- Identity: ASPEN04, continued user-invoked FR04 researcher, original token ASPEN04-007dd8ff-80f6-4db8-a9ba-014239320f8c.
+- Timestamp/date: 2026-10-12 America/Los_Angeles; recorded before any local arithmetic program is run.
+- Objective: independently recompute the exact FIR04-HWX/r1 low-outgoing-excess Q<=2 upper from FIR04/13, using its stated actual-source per-height congruence cap and exit legality, and determine whether the original ARR selected length=25 and 26..44 have compulsory Q>=3 subpopulations. This audits finite arithmetic only, not the semantic correctness of the source lemma.
+- Fixed data: u=137528045312, z=80448749305, F=145893750/17. Domain: selected ell=1..44; Q=0,1,2; r between max(1,ceil((2ell+5Q-29)/3)) and 47; h=0..9. No artificial source sampling, no randomized inputs, no root candidate generation and no cycle search.
+- Predicate: for each (r,ell,Q), E=r+2ell+Q, R=r+ell, h0=max(0,ell+Q-ceil(Rz/u)), C=sum_{h=h0}^9 2^{-h}*2^max(0,h+73-E). Independent fixed-word weight ceiling min(C,2^max(0,83-E)); number of ordered words binom(ell+Q-1,Q); one root weight unit added once to the whole sum.
+- Command/environment: run `python3 hwx_independent.py` with Python 3 standard library only (fractions.Fraction, math.comb and json). Resource allowance: <=45 seconds, <=1 core, loops <=44*3*47*10, modest memory; no packages/installations/external jobs/Lean.
+- Preserve: `hwx_independent.py` (code), `result.txt` (complete concise 44-length rational output, exact test decisions and run metadata), and append pass/fail outcome here after execution.
+- Primary predicted discriminators to *test*, not assume: FIR04-HWX.9 displayed ell24/25/26/27/28/29 exact bounds; first FIR high-Q forcing at ell25; nonincreasing upper across ell25..44 and stronger uniform ell26..44 upper. Any discrepancy in a fraction, monotonicity or first firing is a failure to report with the first witness ell/Q/r/h.
+- Proof boundary: numeric reproduction does not establish source coverage, root singleton treatment, outgoing word/source injection, actual ARR selection, legal cyclic path or canonical result adoption. Keep FIR04/13 author candidate and downstream ASPEN04 pair conclusions conditional pending semantic review.
