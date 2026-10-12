@@ -1,0 +1,17 @@
+EXECUTED_SOURCE_SHA256 bbc2bd7321c0ea93258afd41c4d3590a0b02c0989c217863e4ed8f2bcf2dd5bc
+WORD e=(1,2,2), u=3, n=5, D=5, blocks all singleton
+c= (3/2, 3/4, 3/4) beta= (1/2, 1/4, 1/4) m= 2 h(z)= 4 - z
+F(x,z)= -(10*x**2*z - 18*x**2 - 5*x*z**2 + 2*x*z - 45*x + 9*z**2 - 36*z - 13)/32
+F_POLYNOMIAL_EXPANDED= -5*x**2*z/16 + 9*x**2/16 + 5*x*z**2/32 - x*z/16 + 45*x/32 - 9*z**2/32 + 9*z/8 + 13/32
+F_FACTORIZATION_COUNT= 1 FACTORS= (-1/32, [(10*x**2*z - 18*x**2 - 5*x*z**2 + 2*x*z - 45*x + 9*z**2 - 36*z - 13, 1)])
+A(z)= -(5*z - 9)/16
+B(z)= (5*z**2 - 2*z + 45)/32
+C(z)= -(3*z - 13)*(3*z + 1)/32
+QUARTIC= (25*z**4 - 380*z**3 + 2542*z**2 - 2252*z + 1089)/1024
+QUARTIC_DEGREE= 4
+QUARTIC_LEADING_COEFF= 25/1024 SQUARE= 25/1024
+GCD_QUARTIC_DERIVATIVE= 1 GCD_DEGREE= 0
+QUARTIC_DISCRIMINANT= 99481025/67108864
+reference starts= (23/5, 37/5, 29/5) outputs= (37/5, 29/5, 23/5) moment= 0 product_diff= 0 F= 0 y_relation= 0
+swap starts= (23/5, 29/5, 37/5) outputs= (37/5, 23/5, 29/5) moment= 0 product_diff= 0 F= 0 y_relation= 0
+RESULT SMOOTH_GENUS_ONE_QUARTIC ALL_ASSERTIONS_PASSED
