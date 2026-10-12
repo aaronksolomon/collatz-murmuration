@@ -9,3 +9,11 @@
 - **Branches:** (a) first-pass success passes initial cylinder, reports true full-(D) target separately, leaves every later integral/prime-power gate explicit; (b) legal or coefficient check fails, store exact first failed predicate and rejected prefix; (c) no compatible prefixes/gadgets, report counts and a controlled broader next mathematical question. No adaptive expansion of limits after seeing results. Do not infer an infinite family or a generic hard-domain survivor from one sample.
 - **Source scopes:** DENALI01/08 and FUJI01/06 exact finite prefix-rejection controls; EIGER01/06 global low-height factor capacity; IA-R1.7 and IA-R2.26–28. These do not prove a row-wide impossibility.
 - **Outcome:** RESERVED; append exact execution provenance, source digest, summary counters and reproducibility after running.
+
+## Second preregistration: exact same-witness short-factor audit (2026-10-12, prior to execution)
+- **Scope:** Only the first bridge saved in `results.json` by the initial preregistered `eiger01_prefix_construct.py`, no new bridge/row/gadget choices, no enumeration.
+- **Hypothesis:** Exact original-root prefix compatibility may coexist with failure of all-phase short-factor capacity; both firing and non-firing are admissible outcomes.
+- **Command:** `python3 eiger01_factor_audit.py`, Python 3 standard library, local 07-files directory; input is the initial `results.json`.
+- **Predicates:** Compute the exact mechanical numerator `rho_mech`; for `h=2` and `h=M`, take the least integer b with `2**b * D > 2**(h+2)*rho_mech` (a proved safe bound on odd-phase integer sizes). For the global physical-phase criterion take the least b with `2**b * D > 6*2**M*rho_mech + D` (safe bound from E05.6). Count exact distinct cyclic b-factors among all phases, and among the odd phases whose corresponding bridge height is at most h; report collisions, `u`, `n`, `N_low`, and target-inclusion status without extrapolation.
+- **Limit:** One word and exactly these three b tests, each at most 485 cyclic starting phases. Report and preserve success/failed inequalities and first collision; full-D numerator remains independently nonzero.
+- **Evidence:** Publish source `eiger01_factor_audit.py`, summary `factor-results.json`, digest, and measured outcome. No network/installations/Lean/extra compute.
