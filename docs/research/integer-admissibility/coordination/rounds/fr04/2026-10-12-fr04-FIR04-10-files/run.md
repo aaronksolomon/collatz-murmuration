@@ -18,3 +18,11 @@ Resource: <=7 fixed T values and <=4 exact rational weight lower comparisons, no
 Falsifiers: a mismatched quotient or constant in CHNEAR source; loss of a source after head (early trim overlap); an improperly doubled count; a nonpositive new Gamma20 near-pair lower; an unproved intersection with ELM's hard union or CIS set. The algebraic premises and semantic same-witness conditions are audited separately; a PASS result certifies arithmetic only.
 
 Run only after this prerecord is visible in main.
+
+## Executed exact check (post-prerecord)
+
+- Run: Python 3 standard-library exact fractions.Fraction script near_pair_audit.py, saved adjacent to this receipt. The original bounded run used the same calculations as published source (only whitespace/comments differ).
+- Outcome: **PASS**, five exact CHNEAR selected-length/threshold calculations, two additional original HG20-conditioned near-pair calculations, and independent rational OAK-J3 m=20 threshold check. Full output is saved as [result.txt](result.txt).
+- Exact new cases: T=21000, Q_T=6548954, compulsory later-endpoint weight >1919968/17, at least 56470 disjoint actual selected-source pairs; T=25000, Q_T=5501121, later weight >19733129/17, at least 580387 pairs. Both have true-head surplus Gamma>=20 at both original endpoints under the genuine-cycle premise.
+- All five previously published WILLOW04 CN.7/9/10 numeric pair counts matched exactly. No automatic proof of actual-cycle selection, SRC image separation, strict occupied capacity or external novelty follows from this arithmetic.
+- Follow-up sources: [FIR04/10 review](../2026-10-12-fr04-FIR04-10-rev.md) audits the CHNEAR semantic proof; [FIR04/11 work](../2026-10-12-fr04-FIR04-11-work.md) gives the new composed conditional theorem and its precise next missing gate.
