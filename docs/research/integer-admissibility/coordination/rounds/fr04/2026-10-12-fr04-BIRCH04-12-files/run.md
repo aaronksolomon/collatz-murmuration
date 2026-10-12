@@ -13,3 +13,11 @@
 - **Purpose:** test the exact rational lower `F-1-T_26 - floor(C8/(62+26))/512`, proving positive captured mass in `{h<=8} union {incoming54 contains e=1}` after all-positive high-height (h=9) capacity is subtracted. Cross-check that H=8 gives a nonpositive lower, so a stronger low-height restriction cannot be inferred by this same simple subtraction.
 - **Execution:** one `python3 cap_h9.py` with standard-library fractions; just H=7,8,9 at ell=26, exact rational arithmetic and asserted sign. At most three entries, no orbit computation or search.
 - **Preserve:** `cap_h9.py`, `h9-result.txt`, source-pinned mathematical implication in BIRCH04/12, no changes to prior scripts/evidence.
+
+## Outcome records (after the corresponding prerecords)
+
+**First bounded run:** `python3 cap_intersection.py` passed all exact Fraction assertions on ell26..44. At H=7, ell26 is nonfiring: -10010998273/2176. For ell27..44, the strict lower is monotone increasing, with minimum **531898411/1088 > 488877** at ell27. Preserved exact code and all 19 rational rows: [cap_intersection.py](cap_intersection.py), [result.txt](result.txt).
+
+**Second bounded run:** `python3 cap_h9.py` passed all three exact Fraction assertions. At ell26 H=7 and H=8 the lower signs are nonpositive; H=9 gives **6864732083/8704 > 788687**. Preserve [cap_h9.py](cap_h9.py), [h9-result.txt](h9-result.txt).
+
+No orbit simulation, proof assistant execution, random samples, parallel compute or unreported external work was used. Both computations audit only arithmetic derived from ELM04-B1.2 and adopted FR03-R3.6; they do not establish new source-covering premises. The substantive analytic proof and root/compulsory-population guards appear in BIRCH04/12; independent semantic review remains open.
