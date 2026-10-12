@@ -1,0 +1,10 @@
+# ORCA14/18 — preregistered exact plane-cubic structural calibration
+
+- Date: 2026-10-12 America/Los_Angeles. Agent ORCA14, explicitly active original CR14 invocation, unchanged immutable claim.
+- Source mathematical object: [ORCA14/18 CUB1/CUB2](../2026-10-12-cr14-ORCA14-18-work.md), author proof pending independent review. Purpose: stress-check the exact one-case plane-cubic/quartic reduction, factorization/smoothness and rational points before recommending any genus-one arithmetic strategy. No genuine cycle or hard integer conclusion.
+- **Fixed domain:** one original positive word e=(1,2,2), u=3, n=5, D=5, cyclic partition into three singleton blocks, q=(23/5,37/5,29/5). No enumeration of other words/parameters or extrapolation to u>=512.
+- **Algorithm:** Python3 plus already installed SymPy, exact c=(3/2,3/4,3/4), beta=(1/2,1/4,1/4); eliminate the exact successor first moment, form cubic F(x,z), quadratic coefficients A(z),B(z),C(z); check degree three, quartic discriminant degree four, square leading coefficient. Compute exact factorization of F, gcd(D4,D4'), discriminant-of-discriminant. Directly substitute rational reference (23/5,37/5,29/5) and swapped (23/5,29/5,37/5) into scalar equations and cubic, print exact certificates.
+- **Command and limits:** one local foreground command: python3 orca14_cubic_probe.py. SymPy is already installed; no packages/installation, network, paid jobs, remote execution or Lean/Lake checks. Expected under ten seconds; hard cap 20 seconds, less than 200 MB.
+- **Evidence:** preserve executed Python source at matching 18-files/orca14_cubic_probe.py and literal stdout at 18-files/results.txt. Append actual command, SHA256 of executed source, run status and result in this run.md afterward.
+- **Falsifiers/outcomes:** cubic/quartic degree failure, identities fail, reducible cubic, repeated quartic root/singular curve, smooth/squarefree quartic, or run error; the outcome changes the toy example only. A smooth toy curve implies no hard odd integer witness, infinite integer point supply or positive cycle.
+- **Status:** prerecord only, published before execution.
