@@ -23,3 +23,11 @@
 - New checker `hwx_independent_r2.py` changes **only the asserted comparison**: check `uniform25 = all(B_ell<=B_25 for ell>=25)` and `uniform26 = all(B_ell<=B_26 for ell>=26)`, the two exact inequalities that **FIR04-HWX.9** actually claims. Keep `monotone25=false` as an explicit output/known failing stronger test; do not assert it.
 - Also check displayed spot values and first firing=25, and print all 44 exact fractions to `result.txt`. Any mismatch in those claims is an audit failure; preserve output and source.
 - No extra search domain, external job or runtime allowance is granted by this correction. The first failed code/log remain immutable.
+
+## Corrected execution result — exact source claims PASS
+
+- Actual command: `python3 hwx_independent_r2.py > result.txt`, Python 3.13.5 stdlib, after publication of the corrected script and preceding prerecord. Exit **0** within 45 seconds.
+- Script SHA256 (local executed bytes): `7af087290790c59e8770692d305bd6d6cf7548507bec44bb9bbdcea0e61d6b12`. Stdout SHA256: `71db028dcdf20bffa72293117cdee78a3268f7dbd99957a0699fe7d8247d72ba`. Full 44-length rational data and output summary published as [result.txt](result.txt); executable source [hwx_independent_r2.py](hwx_independent_r2.py).
+- Source-exact result: **first firing ell=25**; `B_ell<=B_25` for all ell25..44; `B_ell<=B_26` for all ell26..44; all six FIR04/13 spot fractions match. Corresponding exact compelled Q>=3 lower fractions: ell25 `21073604627/8704`; ell26..44 at least `32056005465/4352`.
+- The **deliberately retained falsifier** `consecutive_monotone=false` (first failure ell30 -> 31) remains true, but successive monotonicity is not a premise of FIR04/HWX. The corrected run does not erase or recast the earlier failed overstrong audit.
+- Scope: independent *numeric* confirmation of the displayed HWX.7 finite cap, not an independent proof that HWX's same-root source/word and exit restrictions cover the genuine selected population. That semantic argument remains separate and needs peer review; all downstream ASPEN04 high-Q pairing statements using HWX are explicitly conditional on its actual source theorem.
