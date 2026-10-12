@@ -9,3 +9,13 @@
 - **Outputs:** owned hc2_audit.py, result.txt, FIR04/08 independent review. Preserve the raw exact integer checks and printed mismatches; do not silently repair ELM's files.
 - **Falsifiers:** a negative/non-strict positive margin at any covered ell; a label or M count greater than the purported conservative table bound; a failed cutoff inequality; unexpected recasting of separate CIS/ELM populations as independent additive mass. Proof-scope defects are assessed separately, not decided by integer arithmetic alone.
 - **Status:** prerecord committed before any bounded numerical/exact execution; later result and checks appended as evidence.
+
+
+## Executed outcome (after prerecord and source publication)
+
+- **Command:** python3 hc2_audit.py, Python 3 standard library, local container; output preserved verbatim in [result.txt](result.txt).
+- **Scope:** 11 length/filter instances (all 38–44 at \(Q\ge3\), all 42–44 at \(Q\ge4\) and the stronger phase cutoff on 44), three rational J3 cutoffs.
+- **Result:** PASS, no nonpositive matching margins and no violated published conservative \(M\) or label caps. The smallest exact arithmetic margin is \(64391981/8704>0\) on \((\ell,a,b)=(42,4,115000)\).
+- **Source SHA-256:** ffd011acf5f675c54366b73a89f3e5203dacda3acc9650576638674045db1255.
+- **Result SHA-256:** 1439d8c70d587bd09703b72708f6df3e3b1222454962a9ac8712d77f4b752207.
+- **Scientific limit:** finite integer agreement is not independent review of the source/phase/population inclusion, matched-images theorem or fixed-head ownership. Those are examined separately in FIR04/08 review.
