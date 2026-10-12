@@ -1,0 +1,143 @@
+{
+  "bridge": {
+    "bump_end": 29,
+    "first_40_heights": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      2,
+      1,
+      2,
+      1,
+      2,
+      3,
+      2,
+      3,
+      3,
+      4,
+      3,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      5,
+      5,
+      6,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gadget_tops": [
+      101,
+      106,
+      113
+    ],
+    "gap_max": 6,
+    "knight_inverse": 53,
+    "legal": true,
+    "max_height": 6,
+    "spike_time": 28,
+    "support": 31,
+    "temporal_variation": 34,
+    "word_length": 485,
+    "word_weight": 306
+  },
+  "cylinder": {
+    "B_parity_matches_27": true,
+    "floor_mechanical_root": 72058,
+    "least_B": 17,
+    "original_R_32": 27,
+    "original_R_B": 27,
+    "root_27_below_mechanical_ceiling": true
+  },
+  "domain": {
+    "bump_target_height": 6,
+    "n": 485,
+    "planned_gadgets": 3,
+    "prefix_bits": 32,
+    "seed": 27,
+    "u": 306,
+    "z": 179
+  },
+  "full_D": {
+    "D_digits": 144,
+    "admissible": false,
+    "rho_digits": 148,
+    "rho_mod_D": "867461384502981720945805597445975515509779291090507482543933649688230506675298148804509450151644061847553322804230329801055484341620450115352",
+    "root_floor": 66163
+  },
+  "knight": {
+    "gadget_count": 3,
+    "gadget_rank_q": [
+      [
+        25,
+        -48
+      ],
+      [
+        2,
+        -48
+      ],
+      [
+        31,
+        -48
+      ]
+    ],
+    "nonunit_coefficient_count": 26,
+    "nonzero_coefficient_count": 63,
+    "peak_q": -63,
+    "peak_rank": 116,
+    "peak_v3": 2
+  },
+  "machine": {
+    "python": "3.13.5"
+  },
+  "prefix": {
+    "completed_prefix_odd_gaps": 23,
+    "completed_prefix_physical_length": 33,
+    "first_32_bits": "11011111010110111011110100111011",
+    "first_odd_gaps": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      2,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "first_odd_terminal": 319,
+    "greedy_initial_L_at_T": 3
+  },
+  "source_note": "Candidate is original-root 32-bit cylinder compatible, NOT a full-D cycle."
+}
