@@ -37,3 +37,13 @@ Pending execution at publication of this prerecord.
 - Exit code zero. All 57 threshold/length comparisons and all asserted rational/pair/fiber constants passed. Output is retained in [threshold-results.json](threshold-results.json).
 - The high9 ell26 and high8 ell27 lower bounds, and the 1,100,049/1,965/5,895 and 20,485/37/111 combinatorial consequences, are **arithmetic observations conditional on their source theorems**. They do not independently review the proof or certify any actual-cycle existence.
 - No resource expansion, seed search, Collatz path iteration, package installation or Lean execution occurred.
+
+### Evidence provenance clarification
+
+The archived `results.json` and `threshold-results.json` preserve
+all returned JSON key/value data and rational table entries. Their
+repository presentation was reformatted from the local captured
+stdout; byte-for-byte identity of JSON whitespace is not claimed.
+Each executed Python source file *was* Git blob hash-verified against
+the committed matching source before the corresponding run. Both
+completed with exit code zero and all assertions passing.
