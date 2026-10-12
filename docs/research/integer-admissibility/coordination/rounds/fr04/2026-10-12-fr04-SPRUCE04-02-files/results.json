@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "domain": "ell=26..44; exact constants only",
+  "ell27_uniform_lower_strict": "501004651/1088",
+  "ell32_uniform_lower_strict": "31515795/17",
+  "monotone_unmatched_upper": "928205751/512",
+  "matching_excess": "356589273/17408",
+  "forced_matching_edges_min": 20485,
+  "forced_pairs_in_one_fiber_min": 37,
+  "forced_distinct_reset_nodes_one_fiber_min": 111,
+  "rows": [
+    {"ell": 26, "miss_T": "191899329/32", "cell_N": 142506, "high_positive_U": "919778925/128", "conditioned_L": "-10323245569/2176", "conditioned_positive": false},
+    {"ell": 27, "miss_T": "3952293/4", "cell_N": 27405, "high_positive_U": "454722165/64", "conditioned_L": "501004651/1088", "conditioned_positive": true},
+    {"ell": 28, "miss_T": "602147/4", "cell_N": 4060, "high_positive_U": "899339393/128", "conditioned_L": "3047071375/2176", "conditioned_positive": true},
+    {"ell": 29, "miss_T": "328891/16", "cell_N": 435, "high_positive_U": "889456543/128", "conditioned_L": "3505806617/2176", "conditioned_positive": true},
+    {"ell": 30, "miss_T": "38691/16", "cell_N": 30, "high_positive_U": "879788537/128", "conditioned_L": "3710511199/2176", "conditioned_positive": true},
+    {"ell": 31, "miss_T": "234", "cell_N": 1, "high_positive_U": "870328445/128", "conditioned_L": "3876148659/2176", "conditioned_positive": true},
+    {"ell": 32, "miss_T": "35/2", "cell_N": 0, "high_positive_U": "13454213/2", "conditioned_L": "31515795/17", "conditioned_positive": true},
+    {"ell": 33, "miss_T": "115/128", "cell_N": 0, "high_positive_U": "852005741/128", "conditioned_L": "130879501/68", "conditioned_positive": true},
+    {"ell": 34, "miss_T": "3/128", "cell_N": 0, "high_positive_U": "843130681/128", "conditioned_L": "1084755489/544", "conditioned_positive": true},
+    {"ell": 35, "miss_T": "0", "cell_N": 0, "high_positive_U": "208609653/32", "conditioned_L": "1121696795/544", "conditioned_positive": true},
+    {"ell": 36, "miss_T": "0", "cell_N": 0, "high_positive_U": "825923933/128", "conditioned_L": "4631536723/2176", "conditioned_positive": true},
+    {"ell": 37, "miss_T": "0", "cell_N": 0, "high_positive_U": "817581267/128", "conditioned_L": "4773362045/2176", "conditioned_positive": true},
+    {"ell": 38, "miss_T": "0", "cell_N": 0, "high_positive_U": "404702727/64", "conditioned_L": "2456175433/1088", "conditioned_positive": true},
+    {"ell": 39, "miss_T": "0", "cell_N": 0, "high_positive_U": "801391539/128", "conditioned_L": "5048587421/2176", "conditioned_positive": true},
+    {"ell": 40, "miss_T": "0", "cell_N": 0, "high_positive_U": "793534759/128", "conditioned_L": "5182152681/2176", "conditioned_positive": true},
+    {"ell": 41, "miss_T": "0", "cell_N": 0, "high_positive_U": "392915269/64", "conditioned_L": "2656562219/1088", "conditioned_positive": true},
+    {"ell": 42, "miss_T": "0", "cell_N": 0, "high_positive_U": "778274475/128", "conditioned_L": "5441577509/2176", "conditioned_positive": true},
+    {"ell": 43, "miss_T": "0", "cell_N": 0, "high_positive_U": "770862337/128", "conditioned_L": "5567583855/2176", "conditioned_positive": true},
+    {"ell": 44, "miss_T": "0", "cell_N": 0, "high_positive_U": "763590051/128", "conditioned_L": "5691212717/2176", "conditioned_positive": true}
+  ]
+}
