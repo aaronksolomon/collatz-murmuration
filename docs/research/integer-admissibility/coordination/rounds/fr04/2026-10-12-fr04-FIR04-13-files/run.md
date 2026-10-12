@@ -18,7 +18,7 @@
 ## Executed exact results (after both prerecord stages)
 
 - Both Python 3 standard-library codes [hweighted.py](hweighted.py) (first no-exit phase) and [hweighted_exit.py](hweighted_exit.py) (exit-height refined) were executed as bounded exact rational sums. The complete refined console record is saved in [result.txt](result.txt), which also includes each unrefined cap for comparison.
-- Stage one: first selected length at which the height-weighted word bound falls below F was ell25? No: pilot first F-firing ell26 and H3-firing ell29. This is retained, not overwritten by the stronger stage-two result.
+- Stage one: the height-weighted pilot without exit-height screening first fires below F at ell26, and below H3 at ell29. These baseline outcomes remain preserved alongside the stronger stage-two result.
 - Stage two: adding the genuine h>=h0 exit-height screen gives first F-firing at ell25 and first H3-firing at ell29. Principal exact capacities: ell24=21189784527/512>F, ell25=3154352669/512<F, ell26=311340855/256<F, ell27=51910753/256, ell28=20495129/512, ell29=9517043/512<H3. Exact all-length table includes ell17..44; code evaluates ell1..44.
 - Strict lower on original selected Q>=3 mass for ell25: F-3154352669/512=21073604627/8704>0. For ell26: F-311340855/256=32056005465/4352>0. Root source s=0 costs at most one weight unit in the full cap; no multiple root charges.
 - Semantic status: arithmetic PASS, but this is FIR04 author math pending independent proof review. The only new ingredient beyond adopted FR03-R3 and ASH FW2 is the common-root per-height weighted cap applied to every actual low-Q complete word and the original exit-height necessity; it does not establish an attained head gap, upper on high-Q occupation or exclusion.
