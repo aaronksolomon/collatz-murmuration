@@ -23,3 +23,7 @@ timeout 10s python3 -u flex3-audit.py
 ```
 
 Success: six rational witnesses and the strict uniform below-F constant, with mathematical proof and scope comparison to MC300 and ELM-B3 to be supplied in owned work. Failure/null: retain all failed records, report that the claimed universal three-gap certificate has not fired, and pivot to a different exact joint observation rather than modify this test. No additional runtime, installation, paid or external research call is authorized by this prerecord. Any future experiment requires a new prerecord and files. Peer review, canonical adoption and independent replay are separate.
+
+## Pre-execution mechanical source correction
+
+Before any research execution, inspection of saved `flex3-audit.py` found two escaped literal backslash-n output separators instead of newline characters. The script was corrected in commit `d847ce93e49461b8371b4d390f3962d7021ac112` (new blob `9c825b4c02445d7a6faafbc8ae93f3584db893cd`). Both changes are strictly to JSONL/JSON line formatting, not to the six ratios, test thresholds, mathematical predicates or result claims. No code was run before this correction. The original prerecord and its execution budget remain unchanged.
