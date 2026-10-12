@@ -5,3 +5,11 @@
 - **Falsifiers:** nonpositive bound at any ell >=27; wrong imported T list; failure of exact rational monotonocity; invalid use of independent lower bounds instead of subtraction; mistaken scalar captured definition; attempt to infer 26 or <=25 inclusion. The script checks only arithmetic, not semantic proof or original-source coverage.
 - **Execution:** one `python3 cap_intersection.py`, Python standard library `fractions.Fraction`, 19 exact entries; no randomization, enumeration of root classes, Collatz orbit simulation, network, dependencies, installations, or external jobs.
 - **Artifacts:** this prerecord, matching `cap_intersection.py` and `result.txt`; mathematical proof, source pinning and guarded scope in the owned BIRCH04/12 work file. Preservation of distinct FR03 captured and SPRUCE CIS sets is mandatory.
+
+
+## Second prerecord — H=9 length-26 complementary branch
+
+- **Time/order:** recorded after first exact H=7 run and **before** second computation. The initial /12 script and results remain immutable. This second check changes only the comparison height threshold to `H=9` on the same original `ell=26` sources.
+- **Purpose:** test the exact rational lower `F-1-T_26 - floor(C8/(62+26))/512`, proving positive captured mass in `{h<=8} union {incoming54 contains e=1}` after all-positive high-height (h=9) capacity is subtracted. Cross-check that H=8 gives a nonpositive lower, so a stronger low-height restriction cannot be inferred by this same simple subtraction.
+- **Execution:** one `python3 cap_h9.py` with standard-library fractions; just H=7,8,9 at ell=26, exact rational arithmetic and asserted sign. At most three entries, no orbit computation or search.
+- **Preserve:** `cap_h9.py`, `h9-result.txt`, source-pinned mathematical implication in BIRCH04/12, no changes to prior scripts/evidence.
