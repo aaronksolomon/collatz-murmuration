@@ -1,0 +1,5 @@
+ell25 highQ head-inner: T=100000, Q=1375280, available_later_weight>9101592083/8704 ≈1045679.237477, disjoint_pairs> 9101592083/17408, min_count=522840
+ell25 highQ+Gamma20: T=300000, Q=458426, available_later_weight>370983955/8704 ≈42622.237477, disjoint_pairs> 370983955/17408, min_count=21312
+ell26..44 highQ+Gamma20: T=30000, Q=4584268, available_later_weight>3749030745/4352 ≈861450.079274, disjoint_pairs> 3749030745/8704, min_count=430726
+ell26..44 highQ head-inner: T=20000, Q=6876402, available_later_weight>2129116249/4352 ≈489227.079274, disjoint_pairs> 2129116249/8704, min_count=244614
+PASS all four high-Q original same-subset near-pair lower certificates
