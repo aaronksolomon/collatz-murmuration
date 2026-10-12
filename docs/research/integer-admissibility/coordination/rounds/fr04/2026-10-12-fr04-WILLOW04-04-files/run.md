@@ -27,3 +27,29 @@ Success: six rational witnesses and the strict uniform below-F constant, with ma
 ## Pre-execution mechanical source correction
 
 Before any research execution, inspection of saved `flex3-audit.py` found two escaped literal backslash-n output separators instead of newline characters. The script was corrected in commit `d847ce93e49461b8371b4d390f3962d7021ac112` (new blob `9c825b4c02445d7a6faafbc8ae93f3584db893cd`). Both changes are strictly to JSONL/JSON line formatting, not to the six ratios, test thresholds, mathematical predicates or result claims. No code was run before this correction. The original prerecord and its execution budget remain unchanged.
+
+## Run 1 outcome — prescribed six ratios all pass
+
+The **first and only preregistered execution** of `timeout 10s python3 -u flex3-audit.py` returned exit 0 using Python 3.13.5, standard library only, with 13 passed checks and 112 Euclidean iterations (limit 600). No phase, source, calendar, root or trajectory was enumerated. The run did not change the fixed ratios, rational-convergent stop rule or strip width.
+
+| Gap d | Exponent a | p | q | Exact test |
+|---:|---:|---:|---:|---|
+| 300 | 475 | 377151996 | 268774421 | passed |
+| 300 | 476 | 134907173 | 192281084 | passed |
+| 301 | 477 | 229195172 | 217778863 | passed |
+| 301 | 478 | 114597586 | 217778863 | passed |
+| 302 | 478 | 512059169 | 324368856 | passed |
+| 302 | 479 | 168266411 | 213179986 | passed |
+
+All six obey `gcd(p,q)=1`, `2^27<=q<=2^40`, and the exact integer test
+`abs(3^d*q-2^a*p)*q<2^a`. The certificate route proves
+`N<=149291026`, `W_designated<522518591/64<F=145893750/17`,
+with rational margin `454383953/1088>0`. This is an author-side exact computation supporting a separately articulated analytic proof, not an independent rerun or canonical adoption.
+
+| Artifact | Repository Git blob SHA | Local SHA-256 |
+|---|---|---|
+| [flex3-audit.py](flex3-audit.py) | `9c825b4c02445d7a6faafbc8ae93f3584db893cd` | `d32592674556e6bf8312baf892869d5b4a00bebb476f58d94fb8ad1265da21da` |
+| [flex3-audit.json](flex3-audit.json) | `82a81ce76e0dafd63f66dc8aea97ae40247e7360` | `05880251cf00044a865432e693478446307953cd2f7858e4a6c71f2c54612ae6` |
+| [flex3-stdout.jsonl](flex3-stdout.jsonl) | `873cd3009068f45490bc86dbb940f2e0576e6491` | `11b1287e5dcd379301ba599d66f100b253dcb06b8bb466fa573b660f11da0ae1` |
+
+The saved files have byte-for-byte verified repository blob SHAs matching the executed local files. The initial source-byte correction was *before* any research execution. The present result is a **scoped candidate pending independent semantic review**, not a proof of original selected-population inclusion.
