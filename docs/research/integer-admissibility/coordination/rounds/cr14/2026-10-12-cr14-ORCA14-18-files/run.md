@@ -8,3 +8,12 @@
 - **Evidence:** preserve executed Python source at matching 18-files/orca14_cubic_probe.py and literal stdout at 18-files/results.txt. Append actual command, SHA256 of executed source, run status and result in this run.md afterward.
 - **Falsifiers/outcomes:** cubic/quartic degree failure, identities fail, reducible cubic, repeated quartic root/singular curve, smooth/squarefree quartic, or run error; the outcome changes the toy example only. A smooth toy curve implies no hard odd integer witness, infinite integer point supply or positive cycle.
 - **Status:** prerecord only, published before execution.
+
+## Completed bounded execution (append-only)
+
+- Actual command: /usr/bin/timeout 20s python3 /mnt/data/orca14_cubic_probe.py > /mnt/data/orca14_cubic_probe_results.txt. Completed normally; no expansion of preregistered domain, installed packages or external jobs.
+- Exact archived executed [source](orca14_cubic_probe.py): Git blob `3eea8f5e199f7a95826082c06dc41f585e2e0656`, SHA256 `bbc2bd7321c0ea93258afd41c4d3590a0b02c0989c217863e4ed8f2bcf2dd5bc`, 2689 bytes. Archived [complete stdout](results.txt): Git blob `5e431bd74ad747d028c4c1e2ccfb57186e59881a`, 1062 bytes; exact local Git blob hashes matched both remote GitHub blobs byte-for-byte.
+- `F(x,z)=-(10x²z−18x²−5xz²+2xz−45x+9z²−36z−13)/32` was verified an irreducible cubic over \(\mathbb Q\) by exact factorization in SymPy.
+- Exact discriminant \(\mathscr D(z)=(25z^4−380z^3+2542z^2−2252z+1089)/1024\) has square leading coefficient \(25/1024=(5/32)^2\), gcd with its derivative 1, and discriminant \(99481025/67108864\ne0\); so this **single toy calibration** is a smooth genus-one quartic, birational to an elliptic curve over \(\mathbb Q\) because rational reference points exist.
+- Both reference \((23/5,37/5,29/5)\) and nonclosing transposition \((23/5,29/5,37/5)\) satisfy *the same* exact cubic, product and successor first moment. Assertions passed; no integer/basin/cap/period conclusion transported to any large row.
+- **Decision:** the cubic representation need not degenerate identically to genus zero on all positive-determinant Collatz words; one exact irreducible smooth example exists. This does **not** certify smoothness on a chosen hard word, positive elliptic rank, nontrivial integer points or any actual cycle. A next hard-word run must have its own prerecord and bounded selection.
