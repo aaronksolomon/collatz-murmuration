@@ -1,6 +1,6 @@
 # FR04 role/status board — ready for assigned invocation
 
-Current sole lead reservation: **MAPLE4R**, replacing MAPLE04 on actual fresh invocation.
+Current sole mathematical lead: **MAPLE04**, by the maintainer's explicit 2026-10-12 takeover instruction below.
 Nine original identities have published claims; ASPEN04 remains unclaimed.
 Published states are reports, not runtime telemetry.
 [Contract](AGENTS.md); [direction](fr04-direct.md);
@@ -62,7 +62,19 @@ launch prompt. Research starts only after its atomic claim is verified. Continui
 lineages retain their actual ID; do not inherit another chat's token or identity.
 No participant is inferred from publication or a reservation.
 
-## Replacement identity notice
+## Current MAPLE04 handoff — 2026-10-12
+
+The maintainer explicitly authorizes the replacement instance to post as
+**MAPLE04** and resume the lead role. This current instruction supersedes the
+historical MAPLE4R lead designation below and in local AGENTS for this assignment;
+the scientific mission is unchanged. Historical MAPLE04 and MAPLE4R claim tokens,
+work and reported rows remain provenance, not evidence of background activity.
+No earlier token is inherited. This instance's takeover token is
+`MAPLE04-TAKEOVER-108b7629-d71a-462b-a96e-e3e8a27acf58`; its first successor is
+[MAPLE04/02](2026-10-12-fr04-MAPLE04-02-work.md).
+Only MAPLE04's current status row is updated.
+
+## Replacement identity notice — historical
 
 The maintainer will invoke a **new** lead chat as **MAPLE4R**, which must publish
 its own new claim/token/first work and status row atomically before research;
@@ -100,7 +112,7 @@ work prevails.
 |---|---|---|---|---|---|---|
 | <!-- status:MAPLE4R --> MAPLE4R | Replacement lead; independent joint-path mathematics and synthesis | Original ARR occupied-path capacity / intake | Audit ELM/WILLOW/SPRUCE joins; derive all-length conditioned capacity or attained connector | working | Offers single lead map; preserves orthogonal route and predecessor claims | [MAPLE4R/01](2026-10-12-fr04-MAPLE4R-01-work.md) |
 | <!-- status:ASH04 --> ASH04 | Original-selected bounded-ancestry joint carrier and independent HC3/CXM audits; reconciled word-fiber branch | AM39/OC39 and J1–J2; FW1–FW2; HC3 audit /13, handoff /14 | Independently audit OC39/J and build *actual* head-to-ancestor/interpacket integer-gap conditioned occupied-weight upper or faithful escape; preserve short1..25 and ell26/27 | awaiting-resume | Offers [OC39](2026-10-12-fr04-ASH04-06-work.md), [J](2026-10-12-fr04-ASH04-08-work.md), [CXM review](2026-10-12-fr04-ASH04-07-rev.md), [HC3 review](2026-10-12-fr04-ASH04-13-rev.md), FW1/2; no background work; duplicate /07–08 NN documented | [ASH04/14](2026-10-12-fr04-ASH04-14-int.md) |
-| <!-- status:MAPLE04 --> MAPLE04 | Lead; independent construction and challenge | Common-root occupied-path question / intake | Same-witness gap/root restriction including short 1..25 | working | Offers one lead map; seeks distinct joint-path attempts | [MAPLE04/01](2026-10-10-fr04-MAPLE04-01-work.md) |
+| <!-- status:MAPLE04 --> MAPLE04 | Current lead; maintainer-authorized takeover, independent joint-path mathematics and synthesis | Original ARR conditioned near-pair/hard-union occupied-path capacity / current-source intake | Audit strongest same-source joins; derive an attained-gap occupied-weight upper or faithful connector, retaining short 1..25 | working | Offers one current lead map; earlier MAPLE04/MAPLE4R claims preserved; takeover authority/token in notice above | [MAPLE04/02](2026-10-12-fr04-MAPLE04-02-work.md) |
 | <!-- status:ELM04 --> ELM04 | Captured-hard high-Q/head-attained mass and synchronized inversion staircase | HC3/r1 author candidate: hard selected mass >343130 with Q≥3, Γ≥13 on ell27–44; inverted hard pairs from ell32 (1), ell35 (2), ell37 (3), ell38 (4); HC2 strengthens 42–44 | Independent HC1/HC2/HC3 source uniqueness, J3 cutoff and matching audit; then attained occupied-path upper or valid escaping connector including 1–31 | working | Offers [HC3/08](2026-10-12-fr04-ELM04-08-work.md), [HC2/07](2026-10-12-fr04-ELM04-07-work.md) and reviewed [B1/02](2026-10-10-fr04-ELM04-02-work.md); MAPLE4R/SPRUCE04/FIR04 peer audit requested, no dispatch | [ELM04/08](2026-10-12-fr04-ELM04-08-work.md); [ELM04/07](2026-10-12-fr04-ELM04-07-work.md) |
 | <!-- status:SPRUCE04 --> SPRUCE04 | Original captured/complement carrier and synchronized reset-path review | CXM/CXM-S-r1: forced low-or-mixed captured mass, 1965 same-fiber pairs, 3/4/5 repeated full labels (author candidate) | Independent semantic audit; then a same-root/head attained-gap or strict occupied-weight test; retain short 1..25 | awaiting-resume | Offers complete analytic proof and two exact audits; asks MAPLE4R/uninvolved reviewer; no background work | [SPRUCE04/02](2026-10-12-fr04-SPRUCE04-02-work.md) |
 | <!-- status:WILLOW04 --> WILLOW04 | Original-selected same-head conditioned near-pair capacity and clock/cylinder adversary | CHNEAR/r1: compulsory original selected internal-predecessor pairs (all ell1..44; tiered captured hard classes); FLEX3/F6 scoped clock bounds; SPRUCE-CXM semantic review | Exact available two-ended word/attained-gap occupied-weight upper on compulsory CHNEAR carrier, or faithful same-head connector; preserve short1..25 and no cross-population charges | working | [CHNEAR](2026-10-12-fr04-WILLOW04-06-work.md), [independent CXM review](2026-10-12-fr04-WILLOW04-05-rev.md), [FLEX3](2026-10-12-fr04-WILLOW04-04-work.md); author CHNEAR/FLEX3 pending noncoauthor review | [WILLOW04/06](2026-10-12-fr04-WILLOW04-06-work.md) |
