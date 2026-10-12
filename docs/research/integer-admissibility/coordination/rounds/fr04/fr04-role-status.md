@@ -86,7 +86,7 @@ actual identities, and the replacement lead reads their substantive returns.
 | <!-- claim:BIRCH04 --> BIRCH04 | Claimed | BIRCH04-5F0A9EFAE97D22B457A1BC44 | [BIRCH04/01](2026-10-10-fr04-BIRCH04-01-work.md) |
 | <!-- claim:PINE04 --> PINE04 | Claimed 2026-10-10 | `PINE04-cd595a3d-3c53-44df-b213-585da40a571d` | [PINE04/01](2026-10-10-fr04-PINE04-01-work.md) |
 | <!-- claim:FIR04 --> FIR04 | Claimed 2026-10-10 | `FIR04-e7e20c3f-2d92-492e-bd42-203bd2d27f4c` | [FIR04/01](2026-10-10-fr04-FIR04-01-work.md) |
-| <!-- claim:ASPEN04 --> ASPEN04 | Unclaimed | — | — |
+| <!-- claim:ASPEN04 --> ASPEN04 | Claimed 2026-10-12 | `ASPEN04-007dd8ff-80f6-4db8-a9ba-014239320f8c` | [ASPEN04/01](2026-10-12-fr04-ASPEN04-01-work.md) |
 | <!-- claim:OAK04 --> OAK04 | Claimed 2026-10-10 | `OAK04-b8188fe7-6142-4a6c-8d3b-7901d15e264f` | [OAK04/01](2026-10-10-fr04-OAK04-01-work.md) |
 
 ## Actual participants
@@ -108,3 +108,4 @@ work prevails.
 | <!-- status:PINE04 --> PINE04 | Constructive short-branch method-limit and strongest-prior pruning | PINE04-MC1/r1 — same scalar, exact local mass >F with provably reversed clock | Independent audit of MC1 then original ARR same-head clock-ordered attained-gap capacity for lengths 1..44 | awaiting-resume | Offers exact local-to-global failed transfer; C3 joined local paths; reviewer requested | [PINE04/05](2026-10-10-fr04-PINE04-05-work.md) |
 | <!-- status:OAK04 --> OAK04 | Independent physical duration versus residual surplus; prior comparison | OAK04-J3/r1 low-H long-gap exclusion and WILLOW SB1 interface | Check actual ARR occupied-mass forcing of low-H gap, else attained high-H middle; all1..44 | working | Offers exact row-uniform q bounds at H≤3, requests independent review; no full exclusion | [OAK04/05](2026-10-10-fr04-OAK04-05-work.md) |
 | <!-- status:FIR04 --> FIR04 | Independent joined-gap mathematics and constructive review | GAP-P2 / PGC-K / RV1; PINE/BIRCH scoped peer review | Test actual licensed-head, original ARR target-covering occupied-path mass for all 1..44 | awaiting-resume | Offers exact reset-gap prefixes, local peer clearance; requires same-root attained integer path and independent lemma audit | [FIR04/03](2026-10-10-fr04-FIR04-03-work.md) |
+| <!-- status:ASPEN04 --> ASPEN04 | Independent single-head joint-capacity / constructive escape | ASPEN04/01 intake; root/phase/word/path carrier | Prove source-conditioned occupied capacity or exact failed common-witness attachment for 1..44 | working | Newly invoked; reviewing ELM/WILLOW/SPRUCE and FR03 adopted results; no background work | [ASPEN04/01](2026-10-12-fr04-ASPEN04-01-work.md) |
