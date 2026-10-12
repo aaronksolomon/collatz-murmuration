@@ -1,0 +1,19 @@
+{
+  "best_ratio_example": null,
+  "counts": {
+    "linear_matched_quads": 2037,
+    "nonzero_delta_quads": 1796,
+    "odd_entries": 174,
+    "positive_entries": 45857,
+    "positive_integer_center": 45857,
+    "t_checked": 235276
+  },
+  "domain": {
+    "output": "/mnt/data/puma14/triple_window_3unit.json",
+    "shift": 16,
+    "t_max": 150,
+    "t_min": 20
+  },
+  "examples": [],
+  "parameter_families": 0
+}
