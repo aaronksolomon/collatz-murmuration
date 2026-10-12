@@ -1,0 +1,39 @@
+{
+  "scope": "bounded outgoing ell26..28, h6, one source; local only",
+  "summary_counts": {
+    "candidate_triples": 71,
+    "cylinder_source_not_positive_odd_3free_minimum": 25,
+    "numeric_root_outside_strip": 70,
+    "valid_joint_local_witnesses": 1
+  },
+  "witness": {
+    "E": 81,
+    "Q": 0,
+    "S129_licensed_head_and_root": "not shown",
+    "X": "3286578278039413688631295",
+    "X_bits": 82,
+    "all_positive_actual_edges": true,
+    "attained_head_to_ancestor_gap": "not shown",
+    "common_full_period_and_selected_mass": "not shown",
+    "ell": 27,
+    "end_state_bits": 87,
+    "first_12_incoming_exponents": [4,5,2,3,2,2,2,2,5,2,5,2],
+    "full_integer_decoder_equality": true,
+    "full_original_ARR_selection": "not shown",
+    "h": 6,
+    "incoming_edges": 54,
+    "last_12_incoming_exponents": [2,3,3,2,3,2,4,2,2,4,4,4],
+    "max_P_floor": 1060944411,
+    "max_height": 84,
+    "min_P_floor": 1060944411,
+    "min_height": 6,
+    "outgoing_edges": 54,
+    "r": 27,
+    "s": 900,
+    "source_P_floor": 1060944411,
+    "source_cylinder_modulus_bits": 83,
+    "terminal_next_reset_mod4": 3,
+    "x_bits": 75,
+    "x_numeric_only": "37171370668646765684643"
+  }
+}
