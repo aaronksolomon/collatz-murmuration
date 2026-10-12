@@ -1,0 +1,198 @@
+{
+  "counts": {
+    "K_divisible_72": 3,
+    "all_six_3unit": 5,
+    "feasible_slope_pairs": 1,
+    "integral_odd_3unit_N": 11,
+    "linear_cancel": 479,
+    "positive_K": 36,
+    "shifts": 479,
+    "slope_triples": 38,
+    "t_tests": 533
+  },
+  "domain": {
+    "distinct_positive_R_S": true,
+    "shifts": "a,b,c=-12..12",
+    "slopes": "P=1..10,Q<=P,V<=Q",
+    "stop_at": 5,
+    "t": "50..300"
+  },
+  "stopped_at_result_limit": true,
+  "witnesses": [
+    {
+      "A": [
+        88595,
+        89243,
+        89125
+      ],
+      "B": [
+        89375,
+        88877,
+        88711
+      ],
+      "K": 72,
+      "N": 88595,
+      "W": 780,
+      "asymptotic_ratio_N_over_W_cubed": [
+        12,
+        62208
+      ],
+      "progression_step": 432,
+      "shifts": {
+        "a": -12,
+        "b": 7,
+        "c": -9,
+        "d": -11,
+        "e": -3
+      },
+      "slopes": {
+        "p": 6,
+        "q": 2,
+        "r": 5,
+        "s": 4,
+        "v": 1
+      },
+      "t0": 67
+    },
+    {
+      "A": [
+        106237,
+        106925,
+        106799
+      ],
+      "B": [
+        107065,
+        106535,
+        106361
+      ],
+      "K": 72,
+      "N": 106237,
+      "W": 828,
+      "asymptotic_ratio_N_over_W_cubed": [
+        12,
+        62208
+      ],
+      "progression_step": 432,
+      "shifts": {
+        "a": -12,
+        "b": 7,
+        "c": -9,
+        "d": -11,
+        "e": -3
+      },
+      "slopes": {
+        "p": 6,
+        "q": 2,
+        "r": 5,
+        "s": 4,
+        "v": 1
+      },
+      "t0": 71
+    },
+    {
+      "A": [
+        126071,
+        126799,
+        126665
+      ],
+      "B": [
+        126947,
+        126385,
+        126203
+      ],
+      "K": 72,
+      "N": 126071,
+      "W": 876,
+      "asymptotic_ratio_N_over_W_cubed": [
+        12,
+        62208
+      ],
+      "progression_step": 432,
+      "shifts": {
+        "a": -12,
+        "b": 7,
+        "c": -9,
+        "d": -11,
+        "e": -3
+      },
+      "slopes": {
+        "p": 6,
+        "q": 2,
+        "r": 5,
+        "s": 4,
+        "v": 1
+      },
+      "t0": 75
+    },
+    {
+      "A": [
+        131387,
+        132125,
+        131989
+      ],
+      "B": [
+        132275,
+        131705,
+        131521
+      ],
+      "K": 72,
+      "N": 131387,
+      "W": 888,
+      "asymptotic_ratio_N_over_W_cubed": [
+        12,
+        62208
+      ],
+      "progression_step": 432,
+      "shifts": {
+        "a": -12,
+        "b": 7,
+        "c": -9,
+        "d": -11,
+        "e": -3
+      },
+      "slopes": {
+        "p": 6,
+        "q": 2,
+        "r": 5,
+        "s": 4,
+        "v": 1
+      },
+      "t0": 76
+    },
+    {
+      "A": [
+        154141,
+        154919,
+        154775
+      ],
+      "B": [
+        155077,
+        154475,
+        154283
+      ],
+      "K": 72,
+      "N": 154141,
+      "W": 936,
+      "asymptotic_ratio_N_over_W_cubed": [
+        12,
+        62208
+      ],
+      "progression_step": 432,
+      "shifts": {
+        "a": -12,
+        "b": 7,
+        "c": -9,
+        "d": -11,
+        "e": -3
+      },
+      "slopes": {
+        "p": 6,
+        "q": 2,
+        "r": 5,
+        "s": 4,
+        "v": 1
+      },
+      "t0": 80
+    }
+  ]
+}
