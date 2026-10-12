@@ -28,3 +28,12 @@ One genuine FR04 original ARR selected length ell=1..44, r=1..47, Q in {0,1,2}, 
 ## Interpretation
 
 This computation checks only an exact outer word/source count. Original selection and one canonical weight per actual source require an independent mathematical inclusion proof. No purported attained path, global head, cycle, source-weight independence or external theorem novel claim. PINE03-M4's Q>=3 claims for lengths26..63 are author-candidate/held, not imported as adopted theorem; compare them explicitly after this run.
+
+
+## Completed fixed run — 2026-10-12
+
+- After publishing prerecord and script, executed **once**: python3 q2_word_fiber.py, standard Python 3 only, exact integers and rational formatting; entire stdout saved in [result.txt](result.txt).
+- Local SHA-256 of [q2_word_fiber.py](q2_word_fiber.py): 4225390558c21c041c9f6ff1f479c49413af03e7c5d858dc1a367c4a793efd51, 2,115 bytes; exact result SHA-256: 36e11a645595f6a819ef49fb0ecbd31552bc279695df4a601dc6674a22dfb2c9, 2,281 bytes. Remote evidence published under this matching 11-files prefix.
+- All printed sanity checks **PASS**. No other tests or open-ended search. Full original selected F-B_ell first becomes positive at ell=28; ELM hard-union H3-B_ell first becomes positive at ell=32. On ell32..44, maximum of the nineteen printed values is 25,922 (ell44), giving the uniform hard-union Q>=3 lower H3-25922=11772055/1088>10800.
+- Relevant exact values: B[26]=255334654, B[27]=41033221, B[28]=5694353, B[29]=1204648, B[30]=201040, B[31]=40079, B[32]=21739, B[33]=19267, B[34]=19606, B[44]=25922.
+- The code computes a **necessary upper on possible numeric source fibers per literal complete word**, not realization/number of actual cycles, rooted ARR source enumeration or attained reset-gap constraints. Independent semantic review remains pending. Compare retained prior source PINE03/03 M4 as unpromoted author candidate, not an adopted hypothesis.
