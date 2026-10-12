@@ -54,7 +54,7 @@ def run():
         def emit(r):
             line = json.dumps(encode(r), sort_keys=True)
             print(line, flush=True)
-            stream.write(line+"\\n")
+            stream.write(line+"\n")
             stream.flush()
         def check(name, ok, **detail):
             nonlocal check_count
@@ -103,7 +103,7 @@ def run():
                             "no_sources_or_orbits_enumerated":True})
             with paths[0].open("x",encoding="utf-8") as f:
                 json.dump(encode(summary),f,sort_keys=True,indent=2)
-                f.write("\\n")
+                f.write("\n")
             emit({"event":"finish","status":summary["status"],"Euclidean_steps":steps})
     return 0 if summary["status"]=="passed" else 1
 
