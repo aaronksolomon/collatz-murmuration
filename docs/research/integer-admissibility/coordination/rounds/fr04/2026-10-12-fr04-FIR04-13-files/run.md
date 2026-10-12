@@ -1,0 +1,10 @@
+# FIR04/13 prerecord — height-weighted full-word cylinder capacity (new conditional original-source upper)
+
+- Identity FIR04; active user-resumed, 2026-10-12 America/Los_Angeles.
+- **Hypothesis domain:** one genuine FR04 fixed frontier positive odd cycle, original ARR-selected common ell=1..44, 1<=r<=47, Q=0,1,2, cone 2ell+5Q<=3r+29, canonical height h=0..9, root singleton handled outside all nonroot bands.
+- **Reviewed imports:** FR03-R1.2 full-word residue modulo 2^(E+2); FR03-R1.3 fixed-root same-height interval width <2^(h+75); FR03-R3.1 same-height source-lift cap M_h(E)=2^max(0,h+73-E) and actual weight w_s<2^-h; ASH04-FW2 global source strip m(E)=2^max(0,83-E) independently reviewed by FIR04/12.
+- **Proposed tested upper:** for each (ell,r,Q), E=r+2ell+Q and C(E)=sum_{h=0}^9 2^-h M_h(E), use nonroot weighted word occupancy <=min(m(E),C(E)); add one possible selected root source weight<1 once to whole capacity. Sum over compositions comb(ell+Q-1,Q). This has no claim of source/word/phase independence; compare total with F=145893750/17 and H3=39975191/1088.
+- **Run:** Python3 stdlib fractions.Fraction and math.comb, independently implemented hweighted.py, calculate exact Bheight_ell for ell=1..44; check thresholds and comparison to ASH B_ell and PINE M4 held 26..32, selected root exception, monotonicity (do not assume).
+- **Budget:** <=44*3*47*10=62,040 arithmetic operations, small memory, no random sampling, external network, installation or Lean execution. Save exact script and all relevant output.
+- **Falsifiers:** Bheight not below F at ell26/27; an incorrect height-lattice-width cap for nonroot on fixed actual root; forgotten root singleton; unsafe min across mutually different witness classes; double counting source weight or later claimed strict result on synthetic/unattained paths.
+- **Scientific status:** analytic result is candidate until semantic review and source audit; a numerically smaller bound alone does not exclude cycles. Execute only after prerecord is published.
