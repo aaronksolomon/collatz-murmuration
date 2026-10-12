@@ -1,0 +1,15 @@
+# BISON14 / CR14 / 17 — preregistered exact two-free-block joint-scalar audit
+
+Owner: **BISON14**, continuing claim `BISON14-20261010-66c9f92727e246fd885e671f27896775`. Date: 2026-10-12 America/Los_Angeles.
+
+**Domain and predicate.** Exactly two fully specified published small calibration vectors, no search:
+1. BISON14-C1 (17 original positive odd states, exponents, three consecutive blocks of lengths 9,1,7); freeze the final length-7 genuine block, leave first two block starts formally free.
+2. OTTER14-Q27 (27 original positive odd states and exponent word, seven consecutive blocks of lengths 2,5,9,3,4,3,1); freeze blocks 3 through 7, leave the first two block starts formally free.
+
+For each: verify all supplied outgoing 2-valuations; all indexed equations internal to each block; exact block affine intercepts; actual assigned product and successor first-moment defects; calculate the BOBCAT-M1 fixed-outside product fiber `R,S,Lambda,M` and new BISON candidate moment coefficients `alpha,beta,C`, quadratic discriminant `Delta=C^2-4alpha*beta*M`. Check `isqrt(Delta)^2==Delta`, and if false retain integer consecutive-square enclosure; test the original vector's d,d' against the *product* identity and moment residual. All arithmetic exact Python integers, including negative/zero edge cases.
+
+**Prediction/falsifiers.** Every genuine same-vector exact product+moment integer completion must pass the discriminant-square and d-divisor/congruence filters. The Q27 published genuine product+moment incomplete vector **must** yield a square discriminant and a passing original d; a failure falsifies our derivation or transcription. C1 fails moment, so its Delta may or may not be square; a nonsquare would prove no *rational* scalar-balanced completion with its designated fixed outside block (not an all-C1 row impossibility). A square C1 Delta requires testing full factor/congruence filters before drawing any conclusion. At most 2 positive scalar completions follow algebraically, not by census.
+
+**Resource envelope.** Two fixed words, lengths 17 and 27, 9 integer block records, no enumeration beyond two quadratic roots, no external resources/packages, no open-ended search. Python 3 standard library only; preserve runnable source and complete output in this owned `-files/` directory. Proposed command: `python3 joint_two_free_audit.py`. Future extension or randomized/growing-row experiments require a separate prerecord.
+
+**Scientific baseline and limitations.** BOBCAT14-M1 (positive odd fixed-outside divisor fiber) and independently accepted M5a (opposite real-slope uniqueness) are strongest priors. This audit tests a *new explicit integer perfect-square / at-most-two filter* from jointly paying exact product and successor first moment, not a second determinant modulus. The published finite vectors fail hard `X>2^71` basin and are not cycles; do not infer genuine-row coverage or a global integer-cycle proof.
