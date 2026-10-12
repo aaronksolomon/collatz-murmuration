@@ -20,3 +20,12 @@ Independent bit/cylinder sanity: for each row compute the parity word's exact ca
 ## Execution resources and falsifiers
 
 Standard Python 3 only (math, decimal, json); <=8 rows, u<=74, <=9 factor lengths, <=20 bits, <=8*74*20 *constant operations. No installs, Lean compilation, external/paid jobs or long searches. Planned command `python3 rp01_two_sheet_probe.py`. Record every validation check and first failed row/counterexample; preserve script, outputs, outcome summary in this matching folder. No output is a proof without analytic argument; no actual integer cycle is claimed.
+
+## Completed execution receipt
+
+- **Prerecord verified remotely before compute:** initial files/run.md commit `bef740ee7340aea8ce934e56b0ee39d7907ffb31`; immutable selected prime set and nine factor lengths.
+- **Actual command:** `python3 /mnt/data/rp01_two_sheet_probe.py`; source archived unchanged at [rp01_two_sheet_probe.py](rp01_two_sheet_probe.py), commit `a2f0f321f6c20655dcc54826cc246b42ba79f2dd`. Python 3.13.5, Linux 6.18.44 x86_64, Decimal 70 precision, exact modular integers. No external jobs, installations, paid calls or Lean compilation.
+- **Activated:** exactly eight rows and nine lengths per row (all within n). All input-domain, legal-transition, original-word length and weight, internal canonical nonunit v3(q)=1, V=2C, g_max<=2, exact Bezout Knight evaluation/endpoint equivalence and factor-count assertions passed.
+- **Full-D target:** all eight D|rho(L) flags are false. These are **finite** nonhits; a separate symbolic theorem is needed to conclude eventual exclusion of the infinite family.
+- **Evidence:** p/u/z, V, nonunit counts, nine factor counts and flags in [results.md](results.md), commit `dd74c3e5c22d8f4238a9a998039fcfe13d9422a9`. The original stdout was held locally as `/mnt/data/rp01_two_sheet_results.json` (not pushed; archived script reproduces it exactly). The pushed report preserves all intended counters and outcomes.
+- **Falsification:** no failed in-scope assertion; no conclusion for untested rows, prime determinants, integer cycles or proof complexity. Work is not running asynchronously.
