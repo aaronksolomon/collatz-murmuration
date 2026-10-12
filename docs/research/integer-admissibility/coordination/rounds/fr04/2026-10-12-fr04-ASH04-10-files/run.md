@@ -35,3 +35,12 @@ The population inclusion and injectivity proof are *mathematics*, not consequenc
 ## Interpretation limits
 
 The run checks a combinatorial upper over **formal complete words**. It does not prove that any word is realized, that two independently selected endpoints form one attained integer trajectory, or that a source is in the compulsory original ARR selection. Original inclusion and the canonical weight argument must be proved separately from adopted FR03. Only on the one genuine selected original population may the ELM H3 union lower be intersected with this *same-source* E-low exclusion, charging the discarded source weights once. This is not an independent mass budget or a transferable lower on other captured subfamilies.
+
+
+## Completed bounded run — 2026-10-12
+
+- Executed **once**, after prerecord and script publication, using exactly Python 3 standard library command: python3 word_fiber_inventory.py. A local exact copy was run with stdout redirected to result.txt.
+- Full stdout and all decomposition rows preserved in [result.txt](result.txt). Local SHA-256 of [script](word_fiber_inventory.py): af3d067638029c7b23d31202533161ba4464c64551db5c14a3dd44561927c009; of stdout: 3605988787ab84c88268dca8f570b3fd914ae49b96764ed32f24d5256bf56029. Preserved files have respectively 2,283 and 3,027 bytes.
+- All preregistered exact checks **PASS**: C[31]=57536, C[32]=4382, C[33]=228, C[34]=6; H3 minus C32 strictly positive, H3 minus C31 nonpositive. No failure, exception, timeout, third-party library or unapproved follow-on execution.
+- Additionally, the complete exact row table shows C[29]=4837600, C[30]=582000, and C[ell]=0 on 35..44. C[28]=34669936>F, whereas C[29]=4837600<F: the full original selected mass forces a high-E source class starting at selected length 29, while ELM-H3 hard union forces high-E mass starting at length 32.
+- Output certificate is a **finite integer combinatorial inventory only**; no source integer/cycle/word existence search or head-root test. The rigorous theorem must separately prove original selection inclusion, absolute source interval and one-word source injection. Independent semantic review and canonical integration have not occurred.
