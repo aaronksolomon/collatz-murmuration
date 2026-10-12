@@ -9,3 +9,17 @@
 - Preserve: `hwx_independent.py` (code), `result.txt` (complete concise 44-length rational output, exact test decisions and run metadata), and append pass/fail outcome here after execution.
 - Primary predicted discriminators to *test*, not assume: FIR04-HWX.9 displayed ell24/25/26/27/28/29 exact bounds; first FIR high-Q forcing at ell25; nonincreasing upper across ell25..44 and stronger uniform ell26..44 upper. Any discrepancy in a fraction, monotonicity or first firing is a failure to report with the first witness ell/Q/r/h.
 - Proof boundary: numeric reproduction does not establish source coverage, root singleton treatment, outgoing word/source injection, actual ARR selection, legal cyclic path or canonical result adoption. Keep FIR04/13 author candidate and downstream ASPEN04 pair conclusions conditional pending semantic review.
+
+## First execution / failure (preserved, 2026-10-12)
+
+- Actual command: `python3 hwx_independent.py > result.txt` under Python 3.13.5, standard library only, within the 45-second bound.
+- Actual exit: **1**, at `assert monotone25`; source output preserved verbatim in [result-r1.txt](result-r1.txt), local original stdout SHA256 `b6dd0a57dd9a677a430a6fb41dbb5000e406683e1ad2538685710e59cab29a70`, code SHA256 `bf1a81d34bfa333eff4eb3d020058242278a4831043140ff66db28651f55586c`.
+- Exact calculator reproduced **all six** published ell24–29 fractions, `first_firing=25`, and `uniform26=true`. The stronger author's prerecord hypothesis of **successive nonincrease for every ell>=25 failed**: already B31=3720897/256 exceeds B30=3720119/256. This is **not a contradiction of FIR04-HWX**, which claims only a uniform envelope, not successive monotonicity.
+- Do not relabel the first execution as a pass or erase the false stronger precondition. This recorded failure narrows the proper audit target.
+
+## Corrective second run prerecord — written before rerun
+
+- Retain identical frozen mathematical loops, row, 44 length scope, physical source-count formula, root-once convention and 45-second limit.
+- New checker `hwx_independent_r2.py` changes **only the asserted comparison**: check `uniform25 = all(B_ell<=B_25 for ell>=25)` and `uniform26 = all(B_ell<=B_26 for ell>=26)`, the two exact inequalities that **FIR04-HWX.9** actually claims. Keep `monotone25=false` as an explicit output/known failing stronger test; do not assert it.
+- Also check displayed spot values and first firing=25, and print all 44 exact fractions to `result.txt`. Any mismatch in those claims is an audit failure; preserve output and source.
+- No extra search domain, external job or runtime allowance is granted by this correction. The first failed code/log remain immutable.
