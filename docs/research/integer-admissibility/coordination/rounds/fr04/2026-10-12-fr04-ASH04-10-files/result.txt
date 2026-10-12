@@ -1,0 +1,83 @@
+ASH04/10 exact outgoing-word low-E inventory (no source/word realization)
+Cone: 1<=ell<=44, 1<=r<=47, Q>=0, 2ell+5Q<=3r+29
+E = r + 2ell + Q; only E<=82; cap per word = 2^(83-E)
+ELM-H3=39975191/1088; original full selected weight F=145893750/17
+ell | C_ell | H3-C_ell (negative = no positive intersection bound)
+26 | 1327400840 | -1444172138729/1088
+27 | 222997056 | -242580821737/1088
+28 | 34669936 | -37680915177/1088
+29 | 4837600 | -5223333609/1088
+30 | 582000 | -593240809/1088
+31 | 57536 | -22623977/1088
+32 | 4382 | 35207575/1088
+33 | 228 | 39727127/1088
+34 | 6 | 39968663/1088
+35 | 0 | 39975191/1088
+36 | 0 | 39975191/1088
+37 | 0 | 39975191/1088
+38 | 0 | 39975191/1088
+39 | 0 | 39975191/1088
+40 | 0 | 39975191/1088
+41 | 0 | 39975191/1088
+42 | 0 | 39975191/1088
+43 | 0 | 39975191/1088
+44 | 0 | 39975191/1088
+DECOMPOSITION ell=31:
+  r=11 Q= 0 E=73 words=       1 cap=1024
+  r=12 Q= 0 E=74 words=       1 cap=512
+  r=13 Q= 0 E=75 words=       1 cap=256
+  r=13 Q= 1 E=76 words=      31 cap=3968
+  r=14 Q= 0 E=76 words=       1 cap=128
+  r=14 Q= 1 E=77 words=      31 cap=1984
+  r=15 Q= 0 E=77 words=       1 cap=64
+  r=15 Q= 1 E=78 words=      31 cap=992
+  r=15 Q= 2 E=79 words=     496 cap=7936
+  r=16 Q= 0 E=78 words=       1 cap=32
+  r=16 Q= 1 E=79 words=      31 cap=496
+  r=16 Q= 2 E=80 words=     496 cap=3968
+  r=16 Q= 3 E=81 words=    5456 cap=21824
+  r=17 Q= 0 E=79 words=       1 cap=16
+  r=17 Q= 1 E=80 words=      31 cap=248
+  r=17 Q= 2 E=81 words=     496 cap=1984
+  r=17 Q= 3 E=82 words=    5456 cap=10912
+  r=18 Q= 0 E=80 words=       1 cap=8
+  r=18 Q= 1 E=81 words=      31 cap=124
+  r=18 Q= 2 E=82 words=     496 cap=992
+  r=19 Q= 0 E=81 words=       1 cap=4
+  r=19 Q= 1 E=82 words=      31 cap=62
+  r=20 Q= 0 E=82 words=       1 cap=2
+  total=57536
+DECOMPOSITION ell=32:
+  r=12 Q= 0 E=76 words=       1 cap=128
+  r=13 Q= 0 E=77 words=       1 cap=64
+  r=14 Q= 0 E=78 words=       1 cap=32
+  r=14 Q= 1 E=79 words=      32 cap=512
+  r=15 Q= 0 E=79 words=       1 cap=16
+  r=15 Q= 1 E=80 words=      32 cap=256
+  r=15 Q= 2 E=81 words=     528 cap=2112
+  r=16 Q= 0 E=80 words=       1 cap=8
+  r=16 Q= 1 E=81 words=      32 cap=128
+  r=16 Q= 2 E=82 words=     528 cap=1056
+  r=17 Q= 0 E=81 words=       1 cap=4
+  r=17 Q= 1 E=82 words=      32 cap=64
+  r=18 Q= 0 E=82 words=       1 cap=2
+  total=4382
+DECOMPOSITION ell=33:
+  r=13 Q= 0 E=79 words=       1 cap=16
+  r=14 Q= 0 E=80 words=       1 cap=8
+  r=14 Q= 1 E=81 words=      33 cap=132
+  r=15 Q= 0 E=81 words=       1 cap=4
+  r=15 Q= 1 E=82 words=      33 cap=66
+  r=16 Q= 0 E=82 words=       1 cap=2
+  total=228
+DECOMPOSITION ell=34:
+  r=13 Q= 0 E=81 words=       1 cap=4
+  r=14 Q= 0 E=82 words=       1 cap=2
+  total=6
+CHECK C[31]: expected=57536 actual=57536 PASS
+CHECK C[32]: expected=4382 actual=4382 PASS
+CHECK C[33]: expected=228 actual=228 PASS
+CHECK C[34]: expected=6 actual=6 PASS
+CHECK positive original H3 high-precision intersection ell32: PASS
+CHECK ell31 comparator does not fire: PASS
+FINISHED: exactly 44*47 short r/Q grids, no orbit search
