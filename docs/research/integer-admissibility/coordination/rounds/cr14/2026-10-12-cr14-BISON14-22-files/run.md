@@ -6,3 +6,16 @@
 - **Budget:** at most 1000 slope triples, 15,625 shifts per triple, and 251 t evaluations only after positive K filter; stop after 5 independently exact passing configurations. Standard Python 3 with only math/json; single local process, no installation/network, no arbitrary target row, no paid compute, no random search. Preserve exact generated code and complete JSON/counts.
 - **Predicted branches/falsifiers:** a passing fixed slope/shift and t0 proves a *symbolic infinite* scalar family along t=t0+6Kj after independently checking all polynomial identities and modulo-6 preservation, with explicit N~c t^3,W~w t and a positive limiting ratio. A null finite search establishes **no** generic impossibility and should prompt reconsidering slope/shift range, not an uncontrolled expanded search. All examples must be labeled **static**, with missing original Collatz affine-block maps, genuine rooted word, phase caps, PINs and hard period gates explicit. Do not infer occurrence among integer cycles.
 - Proposed command: python3 triple_slope_scan.py, from this directory; output to scan.json.
+
+
+## Executed result — 2026-10-12
+
+Ran **the byte-exact published** Python3 standard-library source (Git blob 465e014f0074cb444b4a4d19fcd9ca9a870edff3) within the original preregistration limits. Verified the local original source with git hash-object before execution. No external job, installation, Lean compilation, paid call or expanded search.
+
+[Complete exact JSON](scan.json) was published and fetched back at Git blob 13d2c74ecc80f58ec15c69d986b729abdd7a4bfb, byte-identical to the executed output. Full JSON SHA-256 585557d80f056d0ebcc8ae40d280746a495ac6e42e92db58c5ad1f0c53fb7f44.
+
+Early stop at five successful configurations **as explicitly preregistered**, so the following are **partial-prefix counters only**: 38 slope triples, 1 positive distinct integer slope pair, 479 constant shifts tested, 36 positive K values, 3 K divisible72, 533 t cases checked after the K sieve, 11 integral odd 3-unit N values, 5 complete six-boundary 3-unit successes. The five successes have the same slopes and shifts, not five different families.
+
+The first witness (t=67) is A=(88595,89243,89125), B=(89375,88877,88711). It has **equal exact sum and product**, six positive odd pairwise-distinct 3-units, unequal unordered triples, N=88595, W=780 and K=72. The source-led hypotheses and symbolic proof for **every** t=67+432j are in [BISON14/22 U3C](../2026-10-12-cr14-BISON14-22-work.md). In that family N/W^3 tends to 1/5184, and the second elementary symmetric difference equals **288** exactly, so the second power-moment defect equals **576** exactly.
+
+**Falsifiers and scope**: The program checks static two-triple arithmetic only; it does not construct or test a canonical Collatz exponent word, any genuine accelerated block or outgoing exponent valuation, original phase caps, a proper receiving PIN or integer-cycle endpoint. The unbounded family follows from the exact algebra and residue progression, **not** from extrapolating five bounded samples. This is a C2b method limit on the scalar-inventory observation class, not a hard positive integer cycle or a global proof.
