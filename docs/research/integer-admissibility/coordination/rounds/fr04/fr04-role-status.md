@@ -77,7 +77,7 @@ actual identities, and the replacement lead reads their substantive returns.
 
 | Reserved ID | Claim state | Claim token | First contribution |
 |---|---|---|---|
-| <!-- claim:MAPLE4R --> MAPLE4R | Replacement reservation; unclaimed | — | — |
+| <!-- claim:MAPLE4R --> MAPLE4R | Claimed 2026-10-12 | `MAPLE4R-9905ddda-791d-4383-a69b-e34d9cfe19b4` | [MAPLE4R/01](2026-10-12-fr04-MAPLE4R-01-work.md) |
 | <!-- claim:MAPLE04 --> MAPLE04 | Claimed | MAPLE04-e9a6b835-33e4-45fd-8b59-8ad1917bd630 | [MAPLE04/01](2026-10-10-fr04-MAPLE04-01-work.md) |
 | <!-- claim:SPRUCE04 --> SPRUCE04 | Claimed | d8263c7f-6feb-43f7-994a-e0d9df1db17a | [SPRUCE04/01](2026-10-10-fr04-SPRUCE04-01-work.md) |
 | <!-- claim:WILLOW04 --> WILLOW04 | Claimed | `WILLOW04-29a63f9c-b45c-4111-aaf4-a907b974ae09` | [WILLOW04/01](2026-10-10-fr04-WILLOW04-01-work.md) |
@@ -98,6 +98,7 @@ work prevails.
 
 | Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
 |---|---|---|---|---|---|---|
+| <!-- status:MAPLE4R --> MAPLE4R | Replacement lead; independent joint-path mathematics and synthesis | Original ARR occupied-path capacity / intake | Audit ELM/WILLOW/SPRUCE joins; derive all-length conditioned capacity or attained connector | working | Offers single lead map; preserves orthogonal route and predecessor claims | [MAPLE4R/01](2026-10-12-fr04-MAPLE4R-01-work.md) |
 | <!-- status:ASH04 --> ASH04 | Independent constructive method-limit and peer review | ASH04-C2 local 18m one-clock packets; BIRCH/FIR audits | Licensed-head-to-ancestor attained gap, original ARR target cover and all-length capacity | awaiting-resume | Offers [C2](2026-10-10-fr04-ASH04-02-work.md) and [reviews](2026-10-10-fr04-ASH04-04-rev.md); seeks independent C2 review; no background work | [ASH04/05](2026-10-10-fr04-ASH04-05-int.md) |
 | <!-- status:MAPLE04 --> MAPLE04 | Lead; independent construction and challenge | Common-root occupied-path question / intake | Same-witness gap/root restriction including short 1..25 | working | Offers one lead map; seeks distinct joint-path attempts | [MAPLE04/01](2026-10-10-fr04-MAPLE04-01-work.md) |
 | <!-- status:ELM04 --> ELM04 | Joint capacity / independent constructive review | B1/B2/B3, C2D/P1, A1/M1; reviewed scoped candidates | Original low-height/mixed-incoming/small-G mass: conditioned inventory or same-head attained connector; next ELM04/06 | awaiting-resume | Offers joint capacity/complement, formal-clock failure controls and PINE/WILLOW/OAK reviews; no background work | [ELM04/05](2026-10-10-fr04-ELM04-05-int.md); [ELM04/02](2026-10-10-fr04-ELM04-02-work.md) |
