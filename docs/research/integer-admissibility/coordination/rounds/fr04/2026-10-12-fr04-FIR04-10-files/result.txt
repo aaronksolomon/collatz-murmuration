@@ -1,0 +1,8 @@
+CN7 all-length ELM union: T=4000000 floor=34382, later_weight>2370647/1088 (approx 2178.903493), endpoint_disjoint_pairs> 2370647/2176 => at least 1090
+CN9 captured H9 ell26+: T=300000 floor=458426, later_weight>1625594291/8704 (approx 186764.049977), endpoint_disjoint_pairs> 1625594291/17408 => at least 93383
+CN9 captured H8 ell27+: T=60000 floor=2292134, later_weight>3744600347/2176 (approx 1720864.130055), endpoint_disjoint_pairs> 3744600347/4352 => at least 860433
+CN9 captured H7 ell32+: T=100000 floor=1375280, later_weight>8136018/17 (approx 478589.294118), endpoint_disjoint_pairs> 8136018/34 => at least 239295
+CN10 all-length head-interior: T=20000 floor=6876402, later_weight>28991839/17 (approx 1705402.294118), endpoint_disjoint_pairs> 28991839/34 => at least 852702
+FIR NS20 gamma>=20, T=21000: T=21000 floor=6548954, later_weight>1919968/17 (approx 112939.294118), endpoint_disjoint_pairs> 1919968/34 => at least 56470
+FIR NS20 gamma>=20, T=25000: T=25000 floor=5501121, later_weight>19733129/17 (approx 1160772.294118), endpoint_disjoint_pairs> 19733129/34 => at least 580387
+PASS: 5 CHNEAR and 2 new HG20 near-pair exact arithmetic cases; cutoff check PASS
