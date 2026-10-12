@@ -14,3 +14,12 @@
 ## Outcome
 
 Pending: the prerecord and checker were published before execution.
+
+
+### Completed R1 — exact-byte retained outcome
+
+- **Prerecord first published:** commit \`9edafd4fc3315ebf9601e47060899c02b7126d2d\`; prerecord blob \`f319e10ecf03843754501b0fe8751419b262b31b\`, checker blob \`78adfcb1ab764475a91806069655444c24946087\`.
+- **Environment:** Python 3.13.5, standard library. Script reconstructed locally from published source and checked by \`git hash-object\` to match \`78adfcb1ab764475a91806069655444c24946087\` **before execution**.
+- **Outcome:** exit 0, all assertions passed, including HC3 critical length-32 and 35/37 thresholds, the 18000/80000 head age conversion, all 18 lengths \(\ell=27..44\) at \(T=500000\) and all 13 lengths \(\ell=32..44\) at \(T=200000\). No failed row, larger rerun, Collatz-cycle search, Lean action, installation or scope expansion.
+- **Full evidence:** the complete terminal Python JSON output is retained in [results.json](results.json), Git blob \`26b2a1cb071406ed7cd6d6b55d26bc9d2a30cf55\`. Deterministic transfer to the repository was checked **byte for byte** against the local \`git hash-object\` of the Python stdout; they match. Eighteen and thirteen per-length rows, exact rational lower bounds and repeated-earlier-label thresholds are preserved.
+- **Scientific scope:** this verifies the finite arithmetic **only**. ELM-HC3 and HN1 semantic reviews and root-inclusive attained occupied-capacity claims are separate. In particular it cannot verify or construct a full genuine cycle or reject every allowed true-head integer gap.

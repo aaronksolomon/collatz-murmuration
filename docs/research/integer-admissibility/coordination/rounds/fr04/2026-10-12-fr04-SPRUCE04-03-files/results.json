@@ -1,0 +1,463 @@
+{
+  "status": "passed",
+  "scope": "exact finite constants only, no cycle or integer-gap search",
+  "head_cutoff": {
+    "power_10": "1073741824/9765625",
+    "upper_nine_excess": "52250/3"
+  },
+  "q500k": 275056,
+  "q200k": 687640,
+  "rows": [
+    {
+      "ell": 27,
+      "M3": 14673,
+      "n3": 371,
+      "L3_80000": "398000427/1088",
+      "near500k": {
+        "ell": 27,
+        "b": 80000,
+        "T": 500000,
+        "source_lower": "398000427/1088",
+        "late_weight_lower": "98738411/1088",
+        "matching_weight_lower": "98738411/2176",
+        "forced_disjoint_pairs": 45377,
+        "max_earlier_labels": 415520,
+        "forced_common_earlier_label_pairs": 1
+      }
+    },
+    {
+      "ell": 28,
+      "M3": 15285,
+      "n3": 357,
+      "L3_80000": "2839731215/2176",
+      "near500k": {
+        "ell": 28,
+        "b": 80000,
+        "T": 500000,
+        "source_lower": "2839731215/2176",
+        "late_weight_lower": "2241207183/2176",
+        "matching_weight_lower": "2241207183/4352",
+        "forced_disjoint_pairs": 514984,
+        "max_earlier_labels": 399840,
+        "forced_common_earlier_label_pairs": 2
+      }
+    },
+    {
+      "ell": 29,
+      "M3": 16307,
+      "n3": 343,
+      "L3_80000": "3296242585/2176",
+      "near500k": {
+        "ell": 29,
+        "b": 80000,
+        "T": 500000,
+        "source_lower": "3296242585/2176",
+        "late_weight_lower": "2697718553/2176",
+        "matching_weight_lower": "2697718553/4352",
+        "forced_disjoint_pairs": 619881,
+        "max_earlier_labels": 384160,
+        "forced_common_earlier_label_pairs": 2
+      }
+    },
+    {
+      "ell": 30,
+      "M3": 16927,
+      "n3": 330,
+      "L3_80000": "3499598047/2176",
+      "near500k": {
+        "ell": 30,
+        "b": 80000,
+        "T": 500000,
+        "source_lower": "3499598047/2176",
+        "late_weight_lower": "2901074015/2176",
+        "matching_weight_lower": "2901074015/4352",
+        "forced_disjoint_pairs": 666608,
+        "max_earlier_labels": 369600,
+        "forced_common_earlier_label_pairs": 2
+      }
+    },
+    {
+      "ell": 31,
+      "M3": 17490,
+      "n3": 317,
+      "L3_80000": "3664010419/2176",
+      "near500k": {
+        "ell": 31,
+        "b": 80000,
+        "T": 500000,
+        "source_lower": "3664010419/2176",
+        "late_weight_lower": "3065486387/2176",
+        "matching_weight_lower": "3065486387/4352",
+        "forced_disjoint_pairs": 704386,
+        "max_earlier_labels": 355040,
+        "forced_common_earlier_label_pairs": 2
+      }
+    },
+    {
+      "ell": 32,
+      "M3": 18548,
+      "n3": 304,
+      "L3_80000": "29840479/17",
+      "near500k": {
+        "ell": 32,
+        "b": 80000,
+        "T": 500000,
+        "source_lower": "29840479/17",
+        "late_weight_lower": "25164510/17",
+        "matching_weight_lower": "12582255/17",
+        "forced_disjoint_pairs": 740133,
+        "max_earlier_labels": 340480,
+        "forced_common_earlier_label_pairs": 3
+      }
+    },
+    {
+      "ell": 33,
+      "M3": 19109,
+      "n3": 291,
+      "L3_80000": "124140089/68",
+      "near500k": {
+        "ell": 33,
+        "b": 80000,
+        "T": 500000,
+        "source_lower": "124140089/68",
+        "late_weight_lower": "105436213/68",
+        "matching_weight_lower": "105436213/136",
+        "forced_disjoint_pairs": 775267,
+        "max_earlier_labels": 325920,
+        "forced_common_earlier_label_pairs": 3
+      }
+    },
+    {
+      "ell": 34,
+      "M3": 19602,
+      "n3": 279,
+      "L3_80000": "1030572001/544",
+      "near500k": {
+        "ell": 34,
+        "b": 80000,
+        "T": 500000,
+        "source_lower": "1030572001/544",
+        "late_weight_lower": "880940993/544",
+        "matching_weight_lower": "880940993/1088",
+        "forced_disjoint_pairs": 809689,
+        "max_earlier_labels": 312480,
+        "forced_common_earlier_label_pairs": 3
+      }
+    },
+    {
+      "ell": 35,
+      "M3": 20684,
+      "n3": 267,
+      "L3_80000": "1066924699/544",
+      "near500k": {
+        "ell": 35,
+        "b": 80000,
+        "T": 500000,
+        "source_lower": "1066924699/544",
+        "late_weight_lower": "917293691/544",
+        "matching_weight_lower": "917293691/1088",
+        "forced_disjoint_pairs": 843101,
+        "max_earlier_labels": 299040,
+        "forced_common_earlier_label_pairs": 3
+      }
+    },
+    {
+      "ell": 36,
+      "M3": 21165,
+      "n3": 255,
+      "L3_80000": "4411401683/2176",
+      "near500k": {
+        "ell": 36,
+        "b": 80000,
+        "T": 500000,
+        "source_lower": "4411401683/2176",
+        "late_weight_lower": "3812877651/2176",
+        "matching_weight_lower": "3812877651/4352",
+        "forced_disjoint_pairs": 876121,
+        "max_earlier_labels": 285600,
+        "forced_common_earlier_label_pairs": 4
+      }
+    },
+    {
+      "ell": 37,
+      "M3": 21567,
+      "n3": 244,
+      "L3_80000": "4552352253/2176",
+      "near500k": {
+        "ell": 37,
+        "b": 80000,
+        "T": 500000,
+        "source_lower": "4552352253/2176",
+        "late_weight_lower": "3953828221/2176",
+        "matching_weight_lower": "3953828221/4352",
+        "forced_disjoint_pairs": 908509,
+        "max_earlier_labels": 273280,
+        "forced_common_earlier_label_pairs": 4
+      }
+    },
+    {
+      "ell": 38,
+      "M3": 22661,
+      "n3": 232,
+      "L3_80000": "2344480265/1088",
+      "near500k": {
+        "ell": 38,
+        "b": 80000,
+        "T": 500000,
+        "source_lower": "2344480265/1088",
+        "late_weight_lower": "2045218249/1088",
+        "matching_weight_lower": "2045218249/2176",
+        "forced_disjoint_pairs": 939899,
+        "max_earlier_labels": 259840,
+        "forced_common_earlier_label_pairs": 4
+      }
+    },
+    {
+      "ell": 39,
+      "M3": 23041,
+      "n3": 221,
+      "L3_80000": "4824370205/2176",
+      "near500k": {
+        "ell": 39,
+        "b": 80000,
+        "T": 500000,
+        "source_lower": "4824370205/2176",
+        "late_weight_lower": "4225846173/2176",
+        "matching_weight_lower": "4225846173/4352",
+        "forced_disjoint_pairs": 971013,
+        "max_earlier_labels": 247520,
+        "forced_common_earlier_label_pairs": 4
+      }
+    },
+    {
+      "ell": 40,
+      "M3": 23331,
+      "n3": 211,
+      "L3_80000": "4957304425/2176",
+      "near500k": {
+        "ell": 40,
+        "b": 80000,
+        "T": 500000,
+        "source_lower": "4957304425/2176",
+        "late_weight_lower": "4358780393/2176",
+        "matching_weight_lower": "4358780393/4352",
+        "forced_disjoint_pairs": 1001558,
+        "max_earlier_labels": 236320,
+        "forced_common_earlier_label_pairs": 5
+      }
+    },
+    {
+      "ell": 41,
+      "M3": 24425,
+      "n3": 200,
+      "L3_80000": "2542947819/1088",
+      "near500k": {
+        "ell": 41,
+        "b": 80000,
+        "T": 500000,
+        "source_lower": "2542947819/1088",
+        "late_weight_lower": "2243685803/1088",
+        "matching_weight_lower": "2243685803/2176",
+        "forced_disjoint_pairs": 1031106,
+        "max_earlier_labels": 224000,
+        "forced_common_earlier_label_pairs": 5
+      }
+    },
+    {
+      "ell": 42,
+      "M3": 24683,
+      "n3": 190,
+      "L3_80000": "5213787301/2176",
+      "near500k": {
+        "ell": 42,
+        "b": 80000,
+        "T": 500000,
+        "source_lower": "5213787301/2176",
+        "late_weight_lower": "4615263269/2176",
+        "matching_weight_lower": "4615263269/4352",
+        "forced_disjoint_pairs": 1060493,
+        "max_earlier_labels": 212800,
+        "forced_common_earlier_label_pairs": 5
+      }
+    },
+    {
+      "ell": 43,
+      "M3": 24840,
+      "n3": 180,
+      "L3_80000": "5339452015/2176",
+      "near500k": {
+        "ell": 43,
+        "b": 80000,
+        "T": 500000,
+        "source_lower": "5339452015/2176",
+        "late_weight_lower": "4740927983/2176",
+        "matching_weight_lower": "4740927983/4352",
+        "forced_disjoint_pairs": 1089368,
+        "max_earlier_labels": 201600,
+        "forced_common_earlier_label_pairs": 6
+      }
+    },
+    {
+      "ell": 44,
+      "M3": 25922,
+      "n3": 170,
+      "L3_80000": "5460726445/2176",
+      "near500k": {
+        "ell": 44,
+        "b": 80000,
+        "T": 500000,
+        "source_lower": "5460726445/2176",
+        "late_weight_lower": "4862202413/2176",
+        "matching_weight_lower": "4862202413/4352",
+        "forced_disjoint_pairs": 1117235,
+        "max_earlier_labels": 190400,
+        "forced_common_earlier_label_pairs": 6
+      }
+    }
+  ],
+  "rows200k": [
+    {
+      "ell": 32,
+      "b": 18000,
+      "T": 200000,
+      "source_lower": "30894479/17",
+      "late_weight_lower": "19204582/17",
+      "matching_weight_lower": "9602291/17",
+      "forced_disjoint_pairs": 564841,
+      "max_earlier_labels": 340480,
+      "forced_common_earlier_label_pairs": 2
+    },
+    {
+      "ell": 33,
+      "b": 80000,
+      "T": 200000,
+      "source_lower": "124140089/68",
+      "late_weight_lower": "77380501/68",
+      "matching_weight_lower": "77380501/136",
+      "forced_disjoint_pairs": 568975,
+      "max_earlier_labels": 325920,
+      "forced_common_earlier_label_pairs": 2
+    },
+    {
+      "ell": 34,
+      "b": 80000,
+      "T": 200000,
+      "source_lower": "1030572001/544",
+      "late_weight_lower": "656495297/544",
+      "matching_weight_lower": "656495297/1088",
+      "forced_disjoint_pairs": 603397,
+      "max_earlier_labels": 312480,
+      "forced_common_earlier_label_pairs": 2
+    },
+    {
+      "ell": 35,
+      "b": 80000,
+      "T": 200000,
+      "source_lower": "1066924699/544",
+      "late_weight_lower": "692847995/544",
+      "matching_weight_lower": "692847995/1088",
+      "forced_disjoint_pairs": 636809,
+      "max_earlier_labels": 299040,
+      "forced_common_earlier_label_pairs": 3
+    },
+    {
+      "ell": 36,
+      "b": 80000,
+      "T": 200000,
+      "source_lower": "4411401683/2176",
+      "late_weight_lower": "2915094867/2176",
+      "matching_weight_lower": "2915094867/4352",
+      "forced_disjoint_pairs": 669829,
+      "max_earlier_labels": 285600,
+      "forced_common_earlier_label_pairs": 3
+    },
+    {
+      "ell": 37,
+      "b": 80000,
+      "T": 200000,
+      "source_lower": "4552352253/2176",
+      "late_weight_lower": "3056045437/2176",
+      "matching_weight_lower": "3056045437/4352",
+      "forced_disjoint_pairs": 702217,
+      "max_earlier_labels": 273280,
+      "forced_common_earlier_label_pairs": 3
+    },
+    {
+      "ell": 38,
+      "b": 80000,
+      "T": 200000,
+      "source_lower": "2344480265/1088",
+      "late_weight_lower": "1596326857/1088",
+      "matching_weight_lower": "1596326857/2176",
+      "forced_disjoint_pairs": 733607,
+      "max_earlier_labels": 259840,
+      "forced_common_earlier_label_pairs": 3
+    },
+    {
+      "ell": 39,
+      "b": 80000,
+      "T": 200000,
+      "source_lower": "4824370205/2176",
+      "late_weight_lower": "3328063389/2176",
+      "matching_weight_lower": "3328063389/4352",
+      "forced_disjoint_pairs": 764721,
+      "max_earlier_labels": 247520,
+      "forced_common_earlier_label_pairs": 4
+    },
+    {
+      "ell": 40,
+      "b": 80000,
+      "T": 200000,
+      "source_lower": "4957304425/2176",
+      "late_weight_lower": "3460997609/2176",
+      "matching_weight_lower": "3460997609/4352",
+      "forced_disjoint_pairs": 795266,
+      "max_earlier_labels": 236320,
+      "forced_common_earlier_label_pairs": 4
+    },
+    {
+      "ell": 41,
+      "b": 80000,
+      "T": 200000,
+      "source_lower": "2542947819/1088",
+      "late_weight_lower": "1794794411/1088",
+      "matching_weight_lower": "1794794411/2176",
+      "forced_disjoint_pairs": 824814,
+      "max_earlier_labels": 224000,
+      "forced_common_earlier_label_pairs": 4
+    },
+    {
+      "ell": 42,
+      "b": 80000,
+      "T": 200000,
+      "source_lower": "5213787301/2176",
+      "late_weight_lower": "3717480485/2176",
+      "matching_weight_lower": "3717480485/4352",
+      "forced_disjoint_pairs": 854201,
+      "max_earlier_labels": 212800,
+      "forced_common_earlier_label_pairs": 5
+    },
+    {
+      "ell": 43,
+      "b": 80000,
+      "T": 200000,
+      "source_lower": "5339452015/2176",
+      "late_weight_lower": "3843145199/2176",
+      "matching_weight_lower": "3843145199/4352",
+      "forced_disjoint_pairs": 883076,
+      "max_earlier_labels": 201600,
+      "forced_common_earlier_label_pairs": 5
+    },
+    {
+      "ell": 44,
+      "b": 80000,
+      "T": 200000,
+      "source_lower": "5460726445/2176",
+      "late_weight_lower": "3964419629/2176",
+      "matching_weight_lower": "3964419629/4352",
+      "forced_disjoint_pairs": 910943,
+      "max_earlier_labels": 190400,
+      "forced_common_earlier_label_pairs": 5
+    }
+  ]
+}
