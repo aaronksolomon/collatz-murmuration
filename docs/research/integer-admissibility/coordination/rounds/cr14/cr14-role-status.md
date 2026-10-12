@@ -19,6 +19,20 @@ across witnesses.
 Methods remain broad; require a scoped exclusion with coverage or a nonempty
 rigorous escape retaining the new joint condition, with every missing gate explicit.
 
+## Optional Lean drafts — maintainer instruction, 2026-10-12
+
+You may draft Lean propositions, definitions or proof outlines when they help
+clarify the mathematical claim, using owned work/artifacts and identifying the
+intended notation, hypotheses and unresolved obligations.
+Lean use in these research rounds is **drafting only**: no Lean/Lake compilation,
+elaboration, tactic testing, editor proof diagnostics or local/cloud formal checks;
+this restriction overrides the general supporting-code allowance for Lean execution.
+Label every such artifact **uncompiled and formally unchecked**, retain the
+ordinary mathematical statement/proof, and leave compilation, formal proof checks,
+semantic acceptance and library adoption to the separate Lean integration workflow.
+Lean drafting is optional and should not delay exploration; ordinary mathematical
+reasoning and independent proof review continue as before.
+
 ## Current focus
 
 **Exact product/physical integer matching or full-precision pin rejection.** All researchers start the same question; methods and roles are fluid.
