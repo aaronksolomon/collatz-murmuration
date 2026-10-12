@@ -1,0 +1,50 @@
+# BIRCH04/24 — exact finite source-type/count audit result
+
+Command: python3 high_q_pair_audit.py; status PASS; pure Python 3 standard-library Fraction and comb.
+Source sha256: 4cb5f6543c4e98d17c515dbf46d40ebbc4caa41b58041f63ba87e03684a003e3.
+Full emitted JSON sha256: 13a0485ca8f523061201929df38818546d189b9f39ff5e3b3620a2719fc1be53.
+
+u=137528045312, early trim s<18000, outgoing actual Q>=3, true head-to-incoming54-ancestor surplus Gamma>=10 (provided by cited OAK-J3/ELM-HC3).
+One original ARR selected actual length, one hypothetical licensed root/head, one captured original CIS low set under conditional HM26/HM4. Not a cycle simulation or cycle exclusion.
+
+Table: V = # admissible (r,Q>=3) packet labels; M = max # low-Q (Q=0,1,2) complete-source words; pair counts are conservative strict lower guarantees if positive.
+| ell | V | M | T350m | T400m | T450m | T500m | T550m | T600m |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 26 | 362 | 10206 | 23340 | 58746 | 86205 | 107882 | 125947 | 141121 |
+| 27 | 356 | 11368 | nonfiring | nonfiring | nonfiring | 12154 | 29815 | 44650 |
+| 28 | 348 | 12615 | nonfiring | nonfiring | nonfiring | 15912 | 33176 | 47678 |
+| 29 | 339 | 13950 | nonfiring | nonfiring | nonfiring | 20174 | 36992 | 51118 |
+| 30 | 329 | 15376 | nonfiring | nonfiring | 5352 | 24938 | 41259 | 54969 |
+| 31 | 317 | 16896 | nonfiring | nonfiring | 11879 | 30750 | 46476 | 59686 |
+| 32 | 304 | 18513 | nonfiring | nonfiring | 18964 | 37062 | 52143 | 64811 |
+| 33 | 291 | 19108 | nonfiring | 4617 | 26560 | 43884 | 58320 | 70447 |
+| 34 | 279 | 19602 | nonfiring | 12562 | 33600 | 50209 | 64050 | 75677 |
+| 35 | 267 | 20684 | nonfiring | 20212 | 40346 | 56240 | 69486 | 80613 |
+| 36 | 255 | 21165 | 3368 | 28163 | 47392 | 62572 | 75223 | 85849 |
+| 37 | 244 | 21567 | 11746 | 35471 | 53870 | 68396 | 80500 | 90668 |
+| 38 | 232 | 22661 | 20557 | 43116 | 60610 | 74421 | 85930 | 95598 |
+| 39 | 221 | 23041 | 28946 | 50434 | 67099 | 80256 | 91219 | 100429 |
+| 40 | 211 | 23331 | 36599 | 57116 | 73026 | 85587 | 96055 | 104848 |
+| 41 | 200 | 24425 | 44631 | 64078 | 79159 | 91065 | 100987 | 109321 |
+| 42 | 190 | 24683 | 52300 | 70775 | 85102 | 96413 | 105839 | 113756 |
+| 43 | 180 | 24840 | 60020 | 77523 | 91096 | 101811 | 110741 | 118242 |
+| 44 | 170 | 25922 | 67278 | 83808 | 96627 | 106747 | 115181 | 122265 |
+
+Quantified critical cases (later canonical weight on chosen endpoint-disjoint matching):
+- ell26, T400000000: W_later > 939935/16; pairs >= 58746; a single identical (h,r,Q,C) class has >= 10 true disjoint intervals.
+- ell26, T350000000: W_later > 2987421/128; pairs >= 23340; a single identical (h,r,Q,C) class has >= 4 true disjoint intervals.
+- ell27, T500000000: W_later > 48615/4; pairs >= 12154; a single identical (h,r,Q,C) class has >= 3 true disjoint intervals.
+- ell27, T550000000: W_later > 477035/16; pairs >= 29815; a single identical (h,r,Q,C) class has >= 6 true disjoint intervals.
+- ell27, T600000000: W_later > 357199/8; pairs >= 44650; a single identical (h,r,Q,C) class has >= 9 true disjoint intervals.
+
+Uniform ell27..44 checks (the worst actual selected length is shown; ALL 19 lengths were evaluated):
+- T=350000000: all fire=False, lowest matching later weight > -1127991/16, worst ell=27, min pair count=0.
+- T=400000000: all fire=False, lowest matching later weight > -35884, worst ell=27, min pair count=0.
+- T=450000000: all fire=False, lowest matching later weight > -72315/8, worst ell=27, min pair count=0.
+- T=500000000: all fire=True, lowest matching later weight > 48615/4, worst ell=27, min pair count=12154.
+- T=550000000: all fire=True, lowest matching later weight > 477035/16, worst ell=27, min pair count=29815.
+- T=600000000: all fire=True, lowest matching later weight > 357199/8, worst ell=27, min pair count=44650.
+
+Preserved failures: T<=450m does NOT give a positive uniform ell27..44 guarantee. The source script prints exact per-length fractions and flags the failed strata; do not infer those populations empty.
+
+Omitted/external predicates: full actual root/period independent construction, strict occupied mass upper, full two-ended attained numerator rejection. Conditional same genuine cycle supplies actual physical paths, not external examples. Pair endpoints disjoint; intervals may overlap across different label groups, so no physical gap costs added. Earlier HM low masses and HC3 head-surplus premises remain at their published source/review status.
