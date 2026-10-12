@@ -8,3 +8,9 @@
 - **Budget:** <=44*3*47*10=62,040 arithmetic operations, small memory, no random sampling, external network, installation or Lean execution. Save exact script and all relevant output.
 - **Falsifiers:** Bheight not below F at ell26/27; an incorrect height-lattice-width cap for nonroot on fixed actual root; forgotten root singleton; unsafe min across mutually different witness classes; double counting source weight or later claimed strict result on synthetic/unattained paths.
 - **Scientific status:** analytic result is candidate until semantic review and source audit; a numerically smaller bound alone does not exclude cycles. Execute only after prerecord is published.
+
+## Prerecorded phase/exit-height refinement before second exact run
+
+- Extend the bounded analytic test to the independently adopted FR03-R3.1 necessary exit-height gate: for R=r+ell, Q=0..2, C_s=U_{s+R}-U_s <=ceil(R*z/u), true reset exit height h_out=h+C_s-(ell+Q)>=0 implies h>=h0=max(0, ell+Q-ceil(R*z/u)). For fixed row z/u=80448749305/137528045312, evaluate ceil exactly with integer arithmetic.
+- Repeat the same <=44*3*47*10 weight and source-cylinder sums using only h in h0..9. This is a strengthening of the same potential source inventory, not a second independent density/mass constraint; combine with original global-width cap as a minimum per word and maintain the one global possible root source correction.
+- Falsify first: any incorrect exit-height sign, R count, or claim that an endpoint is realized merely because it passes h0. Compare thresholds and all hard domains with unconditioned output and the original FR03 R3 bound. Keep the initial h-unrestricted output as historical evidence; save second exact code/output separately.
