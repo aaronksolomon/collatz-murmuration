@@ -57,3 +57,61 @@ run as of this preregistration.
 Pending execution. This section will be followed by an append-only dated
 execution receipt, result links, counters, first failing gate or inconclusive
 boundary, and independent check.
+
+
+## Execution 1 — generating run, 2026-10-12
+
+The initial registration and exact generator were published and byte-verified
+before execution at commit `8542698f39099107ee55048636f5d4abba909c79`.
+The registered command ran once with CPU limit ten seconds and address-space
+limit 256 MiB, standard Python3.12.14 on Linux x86_64. It stopped after
+128 odd transitions and recorded129 states; maximum observed state size
+87 bits. The generator reported elapsed loop time approximately0.000126s;
+that metadata is not a mathematical certificate or an independent timing check.
+
+The observed first failing phase is128:
+```math
+X_{128}=2165514900981837779695<2^{71}=2361183241434822606848,
+\quad E_{128}=206,\quad U_{128}=74,\quad L_{128}=-4.
+```
+
+Both required target gates fail at that phase. No additional root, extended
+trajectory or expanded search was run. The result concerns only FJ's
+specific scalar; it does not exclude the fixed row or any entire S129 class.
+
+Evidence:
+[result JSON](results/root_gate_result.json),
+[complete finite CSV](results/root_gate_trace.csv) and
+[full generating stdout](results/root_gate_stdout.txt).
+Generator SHA256:
+`76cbaea9155a7e405620dcddda57fe632e9d69bdb4018b692d8d5cdd63c9a66a`.
+CSV SHA256:
+`5422e6c400f145313ef78c35b218c5ab0a32977b69b362ffcf50a219da0c7145`.
+The CSV's original CRLF bytes are retained for that hash.
+
+## Before independent verification — exact additional command
+
+The already planned independent replay now has a separately authored
+[verifier](root_gate_verify.py), SHA256
+`5c169b4fb90189577509abd539cdbea9772932cb525c87f6e9c0bb87f3ac9a73`.
+It is authored by the helper who constructed FJ, separately from the
+generator's author MAPLE04. Its arithmetic replay is independent of the
+generator's valuation implementation; it is not described as a second
+noncoauthor review of FJ itself.
+
+It recomputes every supplied transition by repeated division by two,
+accumulated exponent, exact row height, first failure and source hashes.
+It also checks the already proved first48 formula and the analytical
+continuation through69. It verifies supplied rows only and does not
+continue an orbit or extend the root domain. Limits remain one process,
+five seconds, ten CPU seconds, 256 MiB,10000 transitions,4096-bit states
+and20 MiB trace. A verification failure will be preserved, not overwritten.
+
+Run from repository root, after applying the same shell limits:
+
+```bash
+python3 docs/research/integer-admissibility/coordination/rounds/fr04/2026-10-12-fr04-MAPLE04-06-files/root_gate_verify.py --trace docs/research/integer-admissibility/coordination/rounds/fr04/2026-10-12-fr04-MAPLE04-06-files/results/root_gate_trace.csv --result docs/research/integer-admissibility/coordination/rounds/fr04/2026-10-12-fr04-MAPLE04-06-files/results/root_gate_result.json --generator docs/research/integer-admissibility/coordination/rounds/fr04/2026-10-12-fr04-MAPLE04-06-files/root_gate_check.py --report docs/research/integer-admissibility/coordination/rounds/fr04/2026-10-12-fr04-MAPLE04-06-files/results/root_gate_verification.json
+```
+
+This exact verification command is recorded before its first execution.
+Its outcome will be appended below.
