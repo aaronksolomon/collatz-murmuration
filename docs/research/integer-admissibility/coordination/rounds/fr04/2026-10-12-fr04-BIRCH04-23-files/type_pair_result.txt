@@ -1,0 +1,46 @@
+# BIRCH04/23 — exact preregistered finite certificate
+Command executed: python3 /mnt/data/birch04_23_type_pair_audit.py
+Exit: 0; tests: PASS. All values exact Python Fraction. 19 captured lengths, 4 T bounds; no simulation of a hypothetical Collatz cycle.
+
+u=137528045312; z=80448749305
+Captured admissible (r,Q) labels by selected length (R=r+ell >=47, original ARR cone):
+ell : V_ell
+26:443  27:440  28:435  29:429  30:422  31:413
+32:403  33:391  34:378  35:364  36:350  37:337
+38:323  39:310  40:298  41:285  42:273  43:261  44:249
+ALL <=443, maximum at ell26. Mechanical C at most 2 per (r,Q).
+
+Same-(h,r,Q,C), T=600000000 (Q_T=floor((u-1)/T)=229, C_T=230):
+- ell26, H=8, low source weight >642837, V=443:
+  deleted weight bound = 26032895/64
+  retained SAME-TYPE near later-source weight > 15108673/64
+  endpoint-disjoint matching later weight > 15108673/128
+  => >=118037 actual same-type pairs across classes; >=15 within some single class.
+- uniform ell27..44, H=6, low source weight >443629, V<=443:
+  deleted weight bound <=6470015/16
+  retained SAME-TYPE near later-source weight > 628049/16
+  endpoint-disjoint matching later weight >628049/32
+  => >=19627 actual same-type pairs across classes; >=4 within some single class.
+- ell27 exact V=440 improves count to >=20996; ell44 V=249 improves to >=108170.
+- No physical interval-disjointness is claimed across distinct classes; endpoints are disjoint.
+
+Important NONFIRING branch, unchanged stronger (h,r,Q,C) grouping:
+At T=300000000, uniform ell27..44 and ell26 bounds are negative; this shorter T does NOT force any same-type near pairs by this lemma. See executable for 500m,800m and every actual ell.
+
+All-length same-height-only corollary based on BIRCH G12/19's conditional actual hard low/small-G mass W>17191 after head:
+- selected ell1..11, H=9, T=20000000, deleted weight < 7035171/512,
+  near later weight >1766621/512, endpoint matching later weight >1766621/1024,
+  >=1726 endpoint-disjoint equal-height actual selected pairs.
+- ell12..44, H=6, T=20000000, deleted weight <873379/64,
+  near later weight >226845/64, endpoint matching later weight >226845/128,
+  >=1773 endpoint-disjoint equal-height actual selected pairs.
+  No per-length mass is asserted for all ell simultaneously. At ell<=11 the matched high-height pair, if any, necessarily has small outgoing G<=11; low-height and small-G source union is not split into independent mass lower bounds.
+
+Scientific caveats:
+- Actual low-source mass inputs HM26/HM4 and improved all-length G12 are earlier BIRCH author candidates requiring independent semantic review; their review status is NOT upgraded by this run.
+- Literal same-cycle, same head/root, actual original ARR selection, incoming54, captured full outgoing and numeric phases remain premises under hypothetical genuine-cycle target.
+- No strict occupied-weight upper, physical gap exclusion, full period or cycle-exclusion theorem follows.
+- Script source: type_pair_audit.py; the entire JSON result is re-creatable via python3 type_pair_audit.py without third-party dependencies.
+Local reproducibility digests after execution:
+  script SHA256 94d555083848f72ad2617a8fba8c98e62d26687b6e8fd6c043eaf9fe00498677
+  full generated JSON SHA256 c7e98d1e097d4e3ec91e75e91034875f73332e3d0be4e7f962cbf27b5bc06bf9
