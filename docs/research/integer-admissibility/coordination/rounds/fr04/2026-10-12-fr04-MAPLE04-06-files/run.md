@@ -115,3 +115,37 @@ python3 docs/research/integer-admissibility/coordination/rounds/fr04/2026-10-12-
 
 This exact verification command is recorded before its first execution.
 Its outcome will be appended below.
+
+
+## Verification 1 — accepted finite replay, 2026-10-12
+
+The exact verifier command and code were published and remotely byte-verified
+at commit `e761459c53d0a988f1e1e508d61ebd89c5f3216f` before execution.
+The one registered replay returned **PASS** with exit0. It independently
+checked128 transitions,129 states, every exact accumulated exponent and
+canonical height, both first required-gate failures at128, the first48
+closed formula and the analytic continuation through69. Maximum state
+size was87 bits and maximum transition numerator size88 bits.
+
+The previous height is3; the exact final e=8 with mechanical letter0
+gives height−4. The final integer is below2^71 by
+195668340452984827153. No earlier state fails either required gate.
+There is no repeated state in the supplied certificate, and no
+continuation beyond128 was performed.
+
+Evidence:
+[verification JSON](results/root_gate_verification.json),
+[complete verifier stdout](results/root_gate_verification_stdout.txt),
+[scoped acceptance receipt](analysis/root_gate_review.md).
+Verification JSON SHA256:
+`f32a2fd7811c10df8c11a135b01f1461735dbb7ec0c43fd5edc78481aa64f54a`.
+The verifier reported approximately0.001057s; it does not independently
+verify the generator's elapsed-time metadata. No mathematical conclusion
+uses timing.
+
+**Completed run scope:** one fixed-scalar generating run and one independent
+replay of its finite certificate. No failed run was overwritten, no root
+domain or resource limit was expanded, and no Lean was executed. The
+specific scalar's required canonical high-floor attachment is rejected;
+the accepted FJ local theorem is unchanged. This registration authorizes
+no replacement-root search or ongoing job.
