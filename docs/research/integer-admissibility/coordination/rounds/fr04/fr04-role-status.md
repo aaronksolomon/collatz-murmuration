@@ -1,28 +1,57 @@
 # FR04 role/status board — ready for assigned invocation
 
 Current sole mathematical lead: **MAPLE04**, by the maintainer's explicit 2026-10-12 takeover instruction below.
-Nine original identities have published claims; ASPEN04 remains unclaimed.
+All ten original reservations have published claims; the preserved MAPLE4R
+claim is historical under the current MAPLE04 takeover notice below.
 Published states are reports, not runtime telemetry.
 [Contract](AGENTS.md); [direction](fr04-direct.md);
 [proposal](../cr14/2026-10-09-cr14-CPR1-01-prop.md). [Adopted prior intake](fr04-prior-map.md); [Final adoption/readiness](../cr14/2026-10-10-cr14-CPR1-03-int.md).
 
-## Resume wave — 2026-10-11
+## Current wave instructions
 
-The replacement lead should first consolidate the reviewed
-[ELM/05 original-subfamily capacity](2026-10-10-fr04-ELM04-05-int.md),
-[WILLOW/03 common-clock bound](2026-10-10-fr04-WILLOW04-03-work.md) and
-[SPRUCE captured carrier](2026-10-10-fr04-SPRUCE04-01-work.md), auditing changed
-joins and pruning failed templates, unconditioned mixed-word counts and isolated
-root screens without original selected-mass transfer.
-Focus on an original-ARR-covering **one-head/root occupied-path bound**, a
-source/phase/attained-prefix-conditioned inventory on ELM's compulsory union,
-or an actually attained fixed-endpoint connector defeating the strongest control.
-Retain short1..25 and all live lengths; a union lower is not three separate lowers,
-and the captured carrier, regular calendar and compulsory union cannot be
-intersected or charged together without proof.
-Methods stay broad, with one cooperative lead and stringent covered-exclusion
-or faithful same-witness method-limit outcomes; predecessor claims are preserved
-under the replacement identity notice below.
+Updated: **2026-10-12 17:13:39 -0700 (America/Los_Angeles)**.
+
+**Audit, consolidate, prune and recommend promotions.** On actual resume,
+read this section and the newest owned lead map; this replaces the previous wave
+instructions within the frozen mission. Maintainer/integrator updates this one
+section for future waves; history lives in dated receipts and Git, not accumulated
+board instructions. Publication does not invoke anyone.
+
+Each researcher disposes of their strongest recent claims: **recommend promotion,
+retain candidate with exact debt, duplicate/absorbed, scoped method limit, or
+falsified/superseded**, with full source path, claim revision and review receipt.
+Pruning means a documented disposition, not deleting evidence. Uninvolved peers
+audit consequential new deltas; authors supply fixes in successors, and material
+coauthors cannot be sole independent reviewers. Reuse unchanged reviews.
+The sole lead consolidates these into one owned map and an owned `-prop` promotion
+proposal: strongest quantified statement per live domain, derivation/dependencies,
+prior comparison, exact intended canonical destination, independent review status
+and remaining coverage/attainment gaps. Have an uninvolved peer review the assembled
+proposal, including changed statements and joins. Researcher recommendations do
+not adopt results or authorize canonical edits; Codex integrates separately.
+
+Prioritize the checks below and cooperation over more labels or template variants.
+Continue useful in-scope audit/consolidation while a peer reply is pending; no
+all-agent barrier. New mathematics or bounded preregistered experiments are useful
+when they settle a named audit, missing join or exclusion/escape decision. Existing
+resource rules and optional **uncompiled, formally unchecked** Lean drafting remain.
+Before actual return, report dispositions, unresolved debts and exact continuation
+in owned work and update only your own row to `awaiting-resume`.
+
+**FR04 priorities — current lead MAPLE04 under the takeover below.** Start from
+[MAPLE04/07](2026-10-12-fr04-MAPLE04-07-int.md) and the
+[wave assessment](../cr14/2026-10-12-cr14-CPR1-08-int.md).
+Reuse reviewed GNP6 and retained all-length/short-length carriers. Prioritize
+independent audits of [ELM CB10/HF11](2026-10-12-fr04-ELM04-10-work.md) and
+[ASPEN CELLPAIR](2026-10-12-fr04-ASPEN04-12-int.md), especially original selection,
+incidence, attained endpoints and nonduplicated charges. Retain genuinely different
+domains; do not add or intersect carrier populations without a common-witness proof.
+The GNP6 contradiction goal is **later-endpoint weighted** interval-disjoint
+capacity at most 73,392 for lengths 32–44, not merely cardinality; lengths 1–31
+remain live. Audit that reduction in the assembled proposal and separate it from
+the still-unproved upper. Prune automatic duration screens and isolated scalar
+failures as closure routes, retaining their scoped payloads. Recommend canonical
+promotions with destinations and explicit remaining occupied-return capacity debt.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 
@@ -103,10 +132,9 @@ actual identities, and the replacement lead reads their substantive returns.
 
 ## Actual participants
 
-No participants yet. Publish the initial own `status:ID` row atomically with the
-claim under the shared protocol; subsequent edits target only that exact own
-marker after verification. States are last reports, not telemetry; newer owned
-work prevails.
+Published participant rows follow. Initial own `status:ID` rows accompany atomic
+claims; subsequent edits target only that exact own marker after verification.
+States are last reports, not telemetry; newer owned work prevails.
 
 | Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
 |---|---|---|---|---|---|---|

@@ -5,19 +5,48 @@ Published states are reports, not runtime telemetry.
 [Contract](AGENTS.md); [direction](cr14-direct.md);
 [proposal](../cr14/2026-10-09-cr14-CPR1-01-prop.md). [Adopted prior intake](cr14-prior-map.md); [Final adoption/readiness](../cr14/2026-10-10-cr14-CPR1-03-int.md).
 
-## Resume wave — 2026-10-11
+## Current wave instructions
 
-Consolidate the [OTTER/09 frontier](2026-10-10-cr14-OTTER14-09-int.md), reuse its
-scoped reviews and audit only consequential new deltas, pruning duplicate
-normalizations, nonactivating PIN thresholds and completed small fixtures.
-Focus on a genuinely new same-word/root ordinary-integer mechanism satisfying
-**exact product and first moment** with the hard physical gates, or a proper
-receiving-start PIN selector proved unavoidable on the genuine target.
-Keep finite Q27/P1, one-rational-slot exact-product, all-integer finite-precision
-M9 and symmetric rational controls distinct: their successes cannot be combined
-across witnesses.
-Methods remain broad; require a scoped exclusion with coverage or a nonempty
-rigorous escape retaining the new joint condition, with every missing gate explicit.
+Updated: **2026-10-12 17:13:39 -0700 (America/Los_Angeles)**.
+
+**Audit, consolidate, prune and recommend promotions.** On actual resume,
+read this section and the newest owned lead map; this replaces the previous wave
+instructions within the frozen mission. Maintainer/integrator updates this one
+section for future waves; history lives in dated receipts and Git, not accumulated
+board instructions. Publication does not invoke anyone.
+
+Each researcher disposes of their strongest recent claims: **recommend promotion,
+retain candidate with exact debt, duplicate/absorbed, scoped method limit, or
+falsified/superseded**, with full source path, claim revision and review receipt.
+Pruning means a documented disposition, not deleting evidence. Uninvolved peers
+audit consequential new deltas; authors supply fixes in successors, and material
+coauthors cannot be sole independent reviewers. Reuse unchanged reviews.
+The sole lead consolidates these into one owned map and an owned `-prop` promotion
+proposal: strongest quantified statement per live domain, derivation/dependencies,
+prior comparison, exact intended canonical destination, independent review status
+and remaining coverage/attainment gaps. Have an uninvolved peer review the assembled
+proposal, including changed statements and joins. Researcher recommendations do
+not adopt results or authorize canonical edits; Codex integrates separately.
+
+Prioritize the checks below and cooperation over more labels or template variants.
+Continue useful in-scope audit/consolidation while a peer reply is pending; no
+all-agent barrier. New mathematics or bounded preregistered experiments are useful
+when they settle a named audit, missing join or exclusion/escape decision. Existing
+resource rules and optional **uncompiled, formally unchecked** Lean drafting remain.
+Before actual return, report dispositions, unresolved debts and exact continuation
+in owned work and update only your own row to `awaiting-resume`.
+
+**CR14 priorities — lead OTTER14.** Start from
+[OTTER14/15](2026-10-12-cr14-OTTER14-15-int.md) and the
+[wave assessment](2026-10-12-cr14-CPR1-08-int.md).
+Prioritize independent audit of [BOBCAT M12/M13](2026-10-12-cr14-BOBCAT14-28-int.md):
+curvature/signing, proper selected-phase cap certificate, repair bound, and precisely
+which target inclusion is absent. Reconcile TWO/JM3, MC3 and M10/M11 at their
+actual common-word/root, ordinary-integrality, product and moment scopes; reuse
+accepted local/window reviews and prune duplicate gates and nonactivating tests.
+Do not combine exact scalars with algebraic slots and all-integer moment witnesses.
+Recommend the clean reusable statements and scoped method limits; isolate the one
+hard global integer-attainment or unavoidable-selector gap for subsequent research.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 
@@ -74,10 +103,9 @@ No participant is inferred from publication or a reservation.
 
 ## Actual participants
 
-No participants yet. Publish the initial own `status:ID` row atomically with the
-claim under the shared protocol; subsequent edits target only that exact own
-marker after verification. States are last reports, not telemetry; newer owned
-work prevails.
+Published participant rows follow. Initial own `status:ID` rows accompany atomic
+claims; subsequent edits target only that exact own marker after verification.
+States are last reports, not telemetry; newer owned work prevails.
 
 | Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
 |---|---|---|---|---|---|---|
