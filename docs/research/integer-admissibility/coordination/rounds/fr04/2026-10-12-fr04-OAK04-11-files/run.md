@@ -8,3 +8,7 @@
 - Intended command: python3 review_calc.py (one run), with explicit success/failure status; no libraries installed, no network calls, external workers, paid jobs, stochastic sampling, Lean/Lake compilation or unbounded enumeration.
 - Premise discipline: finite arithmetic does not independently verify the source's central geometric 55-cell unmatched bound, physical cyclic overlap counting, target-inclusion, exact head-size or selected reset spacing; those require a semantic audit recorded in OAK04/11-rev. Count agreement is not proof acceptance.
 - Status at publication: prerecord only, no execution performed.
+
+## Execution outcome — 2026-10-12
+
+One bounded exact Python 3 standard-library Fraction/comb audit completed successfully (PASS); 18 high-Q label values for ell=27..44 independently agree under r and R parametrizations and are strictly decreasing from 356 to 170. Head series exactly equals 162281022873/5859375; arithmetic 27783 cutoff and original-subpopulation mass/strict CB10 ten-pair upper all checked. Complete output and exact formula comparisons are preserved in [result.txt](result.txt); reproducible script [review_calc.py](review_calc.py). The source's geometric 55-cell lemma, original selection and cyclic-head hypotheses receive a separate semantic review in [OAK04/11](../2026-10-12-fr04-OAK04-11-rev.md); this numerical PASS does not establish cycle exclusion or canonical adoption.
