@@ -33,3 +33,8 @@ consequence. Stronger KITE/PUMA/BISON guarded/global-vector joins, selected work
 exports and unreproduced finite panels remain held at the CR13 disposition receipt;
 they may be researched but are not unconditional priors. Old false Dyck/unrestricted
 population counts are explicitly rejected there. No identity postmortem is implied.
+
+
+## 2026-10-12 adopted extension
+
+[Reviewed adoption and result locations](2026-10-12-cr14-CPR1-13-int.md). Earlier intake/source histories remain preserved; use each new statement only at its own domain and review status.

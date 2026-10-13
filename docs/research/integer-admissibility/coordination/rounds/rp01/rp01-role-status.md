@@ -7,22 +7,18 @@ Published states are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-12 21:27:19 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-12 22:37:33 -0700 (America/Los_Angeles)**.
 
-**One remaining assembled-proposal review.** The source audits and
-DENALI01/31 promotion proposal have returned, but /31 explicitly lacks an
-uninvolved review of the complete assembled joins. **HERON14** is recommended
-for that review under the [targeted assignment](../cr14/2026-10-12-cr14-CPR1-11-prop.md),
-retaining its CR14 identity and owned receipt. DENALI01 resumes for repairs if
-that review identifies them; no blanket RP01 research resume is requested.
-Canonical integration remains separate. The three-person FR04/CR14 code team
-has its own assignment; RP01's mathematical mission is unchanged.
+HERON14/21 completed the uninvolved DENALI01/31 assembly review without
+requiring an author repair. [CPR1/02 adoption](2026-10-12-rp01-CPR1-02-int.md)
+records IATI-R1–R6 and their source derivations in the temporal-information owner.
+No further completion resume is needed. Full-D, primitive/coprime, eventual-onset
+and exact family guards remain required; no irregular full-D integer escape
+or generic cycle exclusion was proved. Subsequent research still needs an actual
+maintainer resume; canonical adoption alone invokes nobody.
 
-Assignments apply only on actual maintainer resume; publication invokes nobody.
-Keep existing IDs/tokens, owned writes and returned evidence. Link claims and
-reviews at full source/revision; prune by disposition, preserving blackboards.
-The frozen missions, resource rules and optional unchecked-Lean guidance remain;
-the code assignment restricts research execution to the separate Codex handoff.
+Keep existing identities/tokens, owned writes and preserved blackboards. New mathematical
+statements or changed joins require independent review. Publication invokes nobody.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 

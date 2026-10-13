@@ -36,3 +36,8 @@ FIR ell1 extension, larger cohorts, PINE finite subtypes and stronger joined
 controls remain held in the MAPLE disposition inventory. They do not block use
 of the adopted core or discharge all live lengths. No generic IA/CB transfer is
 licensed by these fixed-row interfaces.
+
+
+## 2026-10-12 adopted extension
+
+[Reviewed adoption and result locations](2026-10-12-fr04-CPR1-01-int.md). Earlier intake/source histories remain preserved; use each new statement only at its own domain and review status.

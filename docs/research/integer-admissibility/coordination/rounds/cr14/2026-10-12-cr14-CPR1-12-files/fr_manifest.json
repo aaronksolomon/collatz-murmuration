@@ -1,0 +1,440 @@
+{
+  "caps": {
+    "attempted_seeds": 64,
+    "bit_length_per_state": 512,
+    "flush_every_observed_steps": 32,
+    "odd_steps_per_seed": 1024,
+    "total_odd_steps": 65536,
+    "wall_seconds": 300,
+    "workers": 1
+  },
+  "license_state": "UNLICENSED_DEVELOPMENT_ONLY",
+  "root_lower_inclusive": "2361183241434822606851",
+  "root_upper_exclusive": "37778931862957161709568",
+  "row_u": 137528045312,
+  "row_z": 80448749305,
+  "runtime_execution": "BLOCKED_UNTIL_CODEX_APPROVES_SEPARATE_LICENSE_MANIFEST_OR_EXPLICIT_UNLICENSED_CONTROL",
+  "schema": "fr04_odd_probe_seeds_v1",
+  "seed_count": 64,
+  "seeds": [
+    {
+      "ordinal": 0,
+      "root": "24375933984994870551935",
+      "seed_id": "U00",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 1,
+      "root": "4189455440078243945977",
+      "seed_id": "U01",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 2,
+      "root": "32738957285207804233275",
+      "seed_id": "U02",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 3,
+      "root": "9359080025277328353193",
+      "seed_id": "U03",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 4,
+      "root": "14834711803234267739365",
+      "seed_id": "U04",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 5,
+      "root": "8391904943854774723547",
+      "seed_id": "U05",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 6,
+      "root": "19062046599725541842703",
+      "seed_id": "U06",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 7,
+      "root": "7377396248206501639419",
+      "seed_id": "U07",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 8,
+      "root": "12339161116731185931323",
+      "seed_id": "U08",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 9,
+      "root": "19270169535097294778061",
+      "seed_id": "U09",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 10,
+      "root": "10957798103956168706413",
+      "seed_id": "U10",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 11,
+      "root": "35213633165084339464313",
+      "seed_id": "U11",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 12,
+      "root": "3027804622475942346877",
+      "seed_id": "U12",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 13,
+      "root": "27787445376521043558007",
+      "seed_id": "U13",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 14,
+      "root": "31083009283422175853483",
+      "seed_id": "U14",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 15,
+      "root": "15307749421418468350177",
+      "seed_id": "U15",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 16,
+      "root": "27983967592858183890779",
+      "seed_id": "U16",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 17,
+      "root": "5084682582296816168125",
+      "seed_id": "U17",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 18,
+      "root": "7669711771811342594301",
+      "seed_id": "U18",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 19,
+      "root": "28498373695777826512563",
+      "seed_id": "U19",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 20,
+      "root": "13657195804426066562869",
+      "seed_id": "U20",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 21,
+      "root": "8652579733189994379807",
+      "seed_id": "U21",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 22,
+      "root": "16485981719753443223491",
+      "seed_id": "U22",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 23,
+      "root": "25992135400550412047049",
+      "seed_id": "U23",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 24,
+      "root": "29130762072006054493391",
+      "seed_id": "U24",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 25,
+      "root": "37761462791236483895685",
+      "seed_id": "U25",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 26,
+      "root": "25761869967127859194157",
+      "seed_id": "U26",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 27,
+      "root": "18255571277641305286825",
+      "seed_id": "U27",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 28,
+      "root": "15245493607069014078655",
+      "seed_id": "U28",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 29,
+      "root": "29095872219035089318567",
+      "seed_id": "U29",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 30,
+      "root": "2722730511857163383059",
+      "seed_id": "U30",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "ordinal": 31,
+      "root": "33382050666086584290049",
+      "seed_id": "U31",
+      "stratum": "uniform_odd_numeric_band_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 2,
+      "ordinal": 32,
+      "root": "3434448351177923791783",
+      "seed_id": "H02-0",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 2,
+      "ordinal": 33,
+      "root": "4507713460921024976719",
+      "seed_id": "H02-1",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 5,
+      "ordinal": 34,
+      "root": "5580978570664126161691",
+      "seed_id": "H05-0",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 5,
+      "ordinal": 35,
+      "root": "6654243680407227346587",
+      "seed_id": "H05-1",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 8,
+      "ordinal": 36,
+      "root": "7727508790150328531707",
+      "seed_id": "H08-0",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 8,
+      "ordinal": 37,
+      "root": "8800773899893429716731",
+      "seed_id": "H08-1",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 10,
+      "ordinal": 38,
+      "root": "9874039009636530903035",
+      "seed_id": "H10-0",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 10,
+      "ordinal": 39,
+      "root": "10947304119379632087035",
+      "seed_id": "H10-1",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 13,
+      "ordinal": 40,
+      "root": "12020569229122733276155",
+      "seed_id": "H13-0",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 13,
+      "ordinal": 41,
+      "root": "13093834338865834458107",
+      "seed_id": "H13-1",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 16,
+      "ordinal": 42,
+      "root": "14167099448608935730171",
+      "seed_id": "H16-0",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 16,
+      "ordinal": 43,
+      "root": "15240364558352036879355",
+      "seed_id": "H16-1",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 18,
+      "ordinal": 44,
+      "root": "16313629668095138356219",
+      "seed_id": "H18-0",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 18,
+      "ordinal": 45,
+      "root": "17386894777838239636475",
+      "seed_id": "H18-1",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 21,
+      "ordinal": 46,
+      "root": "18460159887581342751739",
+      "seed_id": "H21-0",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 21,
+      "ordinal": 47,
+      "root": "19533424997324445080571",
+      "seed_id": "H21-1",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 24,
+      "ordinal": 48,
+      "root": "20606690107067570478075",
+      "seed_id": "H24-0",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 24,
+      "ordinal": 49,
+      "root": "21679955216810668612603",
+      "seed_id": "H24-1",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 27,
+      "ordinal": 50,
+      "root": "22753220326553749969915",
+      "seed_id": "H27-0",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 27,
+      "ordinal": 51,
+      "root": "23826485436296948767739",
+      "seed_id": "H27-1",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 29,
+      "ordinal": 52,
+      "root": "24899750546040550218747",
+      "seed_id": "H29-0",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 29,
+      "ordinal": 53,
+      "root": "25973015655783749016571",
+      "seed_id": "H29-1",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 32,
+      "ordinal": 54,
+      "root": "27046280765526410943483",
+      "seed_id": "H32-0",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 32,
+      "ordinal": 55,
+      "root": "28119545875274978450427",
+      "seed_id": "H32-1",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 35,
+      "ordinal": 56,
+      "root": "29192810985053610728443",
+      "seed_id": "H35-0",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 35,
+      "ordinal": 57,
+      "root": "30266076094759228562427",
+      "seed_id": "H35-1",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 37,
+      "ordinal": 58,
+      "root": "31339341204499206134779",
+      "seed_id": "H37-0",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 37,
+      "ordinal": 59,
+      "root": "32412606314342262922235",
+      "seed_id": "H37-1",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 40,
+      "ordinal": 60,
+      "root": "33485871425422270290939",
+      "seed_id": "H40-0",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 40,
+      "ordinal": 61,
+      "root": "34559136534165815450619",
+      "seed_id": "H40-1",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 43,
+      "ordinal": 62,
+      "root": "35632401659402035026939",
+      "seed_id": "H43-0",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    },
+    {
+      "necessary_first_shift_bit": 43,
+      "ordinal": 63,
+      "root": "36705666765946556931067",
+      "seed_id": "H43-1",
+      "stratum": "forced_S129_first_shift_bit_UNLICENSED"
+    }
+  ],
+  "selected_selection": "two roots per necessary S129 bit; not a licensed head",
+  "selection_seed": "sha256:FR04-BIRCH04-31-UNLICENSED-UNIFORM-v1",
+  "uniform_selection": "SHA256(counter4+trial4), rejection before mod N, x=LO+2*(k mod N)"
+}

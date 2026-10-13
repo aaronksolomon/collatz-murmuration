@@ -33,3 +33,8 @@ The frozen local space-scale charging mechanism supplies historical limitations,
 not an active template to rerun. This round selects a new joint repayment
 question; method failure and legal-realization gaps must be explicitly scoped.
 No new canonical source, compact companion or numerical job is created here.
+
+
+## 2026-10-12 adopted extension
+
+[Reviewed adoption and result locations](2026-10-12-rp01-CPR1-02-int.md). Earlier intake/source histories remain preserved; use each new statement only at its own domain and review status.

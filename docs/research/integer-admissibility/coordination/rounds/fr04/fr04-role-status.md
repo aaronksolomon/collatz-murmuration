@@ -9,24 +9,20 @@ Published states are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-12 21:27:19 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-12 22:37:33 -0700 (America/Los_Angeles)**.
 
-**Targeted probe-code preparation.** Read the
-[probe-team assignment](../cr14/2026-10-12-cr14-CPR1-11-prop.md). Resume
-**ASH04** for FR04 trajectory/return-recovery code and assembled delivery,
-**BIRCH04** for independent mathematical/code checking, with **IBEX14** owning
-CR14 continuation code. First establish which predicates and sampling strata
-are measurable on finite actual paths; preserve root/head/phase and selection
-scope. Deliver reviewed runnable candidates, tests and a bounded experiment
-proposal for Codex to integrate and run; no empirical searches in this assignment.
-MAPLE04/09 has final assembly acceptance and has returned; no completion resume
-is required now. Other researchers retain their returns until assigned a resume.
+The targeted implementation/run and promotion handoff is complete. See
+[FR04-R1–R8 adoption](2026-10-12-fr04-CPR1-01-int.md) and
+[CPR1/12 tested code and finite pilot outcomes](../cr14/2026-10-12-cr14-CPR1-12-work.md).
+The local numeric-band/necessary-shift controls fail trajectory gates before
+incoming54; they do not sample original ARR or late GNP6/CB10 populations.
+Late ASH/BIRCH candidate sources remain preserved; CPR1's separately reviewed
+producer and Git-available independent checker supplied the completed pilot.
+No further completion resume is needed. Later research retains the actual
+root/head, one selected original population and unproved weighted occupied upper.
 
-Assignments apply only on actual maintainer resume; publication invokes nobody.
-Keep existing IDs/tokens, owned writes and returned evidence. Link claims and
-reviews at full source/revision; prune by disposition, preserving blackboards.
-The frozen missions, resource rules and optional unchecked-Lean guidance remain;
-the code assignment restricts research execution to the separate Codex handoff.
+Keep existing identities/tokens, owned writes and preserved blackboards. New mathematical
+statements or changed joins require independent review. Publication invokes nobody.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 

@@ -1,9 +1,12 @@
 # Integer moments, reversal and arithmetic state inventories
 
-Date: 2026-10-09. Status: reviewed analytic results, AOP-R47–AOP-R54.
+Date: 2026-10-12. Status: reviewed analytic results, AOP-R47–AOP-R58; R55–R58 are the CR14 extension.
 This file follows the [results standard](../../../../results-file-standard.md).
 It extends [AOP-R1–R46](actual-orbit-packing-results.md); source/review selection
 is recorded in [PACG1/03](../../../coordination/rounds/cr11/2026-10-05-cr11-PACG1-03-int.md).
+
+
+The2026-10-12 extension is adopted in [CPR1/13](../../../coordination/rounds/cr14/2026-10-12-cr14-CPR1-13-int.md), including independent changed-export review and exact source identities.
 
 ## Common Result Context
 
@@ -446,6 +449,382 @@ Every allowed state is at least five and $3<3+1/x\le16/5$. For one or two states
 ### Additional open boundary for R53–R54
 
 Product compensation does not supply a product-balanced integer vector in a prescribed physical/root class, and product balance does not supply successor-multiset or indexed primitive closure. R54 is outside the hard capped/basin-valid almost-complete skeleton. The existing AOP quota/incidence/moment and histogram hypotheses remain required wherever used. Exact sign-mixed product balance on the same hard integer skeleton, or an unavoidable full-precision pin failure, remains open.
+
+
+
+
+## CR14 common result context — arbitrary assignments override cyclic-orbit defaults
+
+**Override of an actual-cycle context.** Fix $u\ge1$, an original word $e_t\in\mathbb Z_{\ge1}$, cyclic indices, $E_j=\sum_{t<j}e_t$, $n=E_u$, and
+
+~~~math
+D=2^n-3^u>0,\qquad
+\rho(e)=\sum_{t<u}2^{E_t}3^{u-1-t},\qquad
+q_t=\rho_t(e)/D,\qquad
+2^{e_t}q_{t+1}=3q_t+1.
+\tag{CR14-C1}
+~~~
+
+Thus $q>0$ is the unique rational periodic reference. An assigned vector $x>0$ need not follow the indexed recurrence. Define, with the **original $n$ fixed even under edits**,
+
+~~~math
+\Pi(x)=2^{-n}\prod_{t<u}(3+1/x_t),\quad
+L(x)=\ln\Pi(x),\quad
+\mathcal M(x)=\sum_{t<u}\left(\frac{3x_t+1}{2^{e_t}}-x_t\right).
+\tag{CR14-C2}
+~~~
+
+The reference has $\Pi(q)=1$ and $\mathcal M(q)=0$. Product and first moment are separately imposed resources. If every $x_t$ is an ordinary positive odd integer with actual outgoing valuation $e_t$, splitting into true blocks telescopes them to $\prod z_i=\prod r_i$ and $\sum(z_i-r_i)=0$. These scalar equations do not identify original indexed joins. Even $Dx_0=\rho(e)$ does not identify an arbitrary broken assignment with $q$ at its other phases.
+
+For the binary constructions write $k=n-u$, $\gcd(u,k)=1$, $c_t=\lfloor(t+1)k/u\rfloor-\lfloor tk/u\rfloor$, $e_t=1+b_t$, and
+$b_t=c_t+L_t-L_{t+1}\in\{0,1\}$, $L_0=L_u=0$, $0\le L_t\le2$.
+An **R2-good word** has, for $s_0=\lfloor2\log_3u-5\rfloor$, all $u$ cyclic length-$s_0$ factors distinct, maximum height two,
+
+~~~math
+\#\{t:L_t=2\}>u/1000,\quad
+\sigma:=\#\{t:L_t>0\}>u/100,\quad
+C_q:=\#\{t:L_t\ne L_{t+1}\}>u/100.
+\tag{CR14-C3}
+~~~
+
+Its actual exponent-gap gcd is $a=1$, the quotient branch is $R=1$, and its word is primitive; an actual least-period orbit is not thereby supplied. Put $M=\rho_{\rm mech}/D$ and $U_t=2^{L_t+1}M$ for the **original phase caps**.
+
+| Population and quantified choice | Reference bounds and endpoint selection | Used by |
+|---|---|---|
+| IAHS-R3 infinite coprime rows, $1/u\le\eta=n-u\log_2 3<6/u$; choose an R2-good word specifically satisfying $D\nmid\rho(e)$ | $u^2/36<M<u^2$; $q_t\ge M/4$ and $q_t<U_t\le8M$ | TWO and its same-history local refinement |
+| The same moderate-detuning row sequence; any R2-good word on a sufficiently large row | The same mechanical-scale and cap bounds; the specially nonattaining R3 word is **not required** | M12 |
+| Coprime reduced upper convergents, $0<\eta<1/u$; any selected R2-good word on a sufficiently large source row | $q_t\ge M/4$, $M\ge c u^2$ for an absolute $c>0$; **no bound $M<u^2$ is imported** | M10/M11 |
+
+In the first two rows the positive-height identity gives
+$U_t-q_t>u^2/7200$ for every phase and $M-q_0>u^2/7200$.
+The corresponding upper-convergent margin is
+$U_t-q_t,\ M-q_0>\sigma u/(24\ln2)$.
+These are original canonical-root margins, not claims that $x_0$ is the numerical minimum. Reusing the algebraic cap identity across rows does not reuse the disjoint detuning hypothesis.
+
+Reviewed CR14 promotion adopted2026-10-12; this additional context does not alter preceding theorem domains. R3, upper-convergent, real, algebraic and ordinary-integer populations stay distinct.
+
+
+**Legacy equation aliases.** Within these CR14 statements, A1–A7 = AOP-R55.1–7; B1–B8 = AOP-R56.1–8; C1–C8 = IAHS-R5.1–8; D1–D3 = IAHS-R6.1–3; E1–E3 = IAHS-R7.1–3; F1–F9 = AOP-R57.1–9; G1–G3 = IAHS-R8.1–3; H1 = AOP-R58.1. Bare section letters refer to those same groups. Source-derivation appendices retain their explicitly source-local labels.
+
+<a id="aop-r55"></a>
+
+## AOP-R55 — One portable product-potential and completion resource
+
+**Status: Proved.** Source/assembly reviews are retained in the adoption receipt.
+
+
+**Sources and status:** BOBCAT M12/M13; all-positive strengthening in RAVEN EDIT1, FALCON and BOBCAT M13+; exact capped real threshold in HERON/17. Independently audited in [OTTER/17](../../../coordination/rounds/cr14/2026-10-12-cr14-OTTER14-17-rev.md), with additional source reviews in the register.
+### A.1 Curvature and necessary first variation
+
+Let $f(v)=\ln(3+1/v)$, $w(v)=1/[v(3v+1)]$, $\delta_t=x_t-q_t$, $V=\sum\delta_t^2$, and $H=\sum w(q_t)\delta_t$. Then
+
+~~~math
+f'=-w,\quad f''(v)=\frac{6v+1}{v^2(3v+1)^2}>0,\qquad
+L(x)=-H+\sum_t\delta_t^2\int_0^1(1-s)f''(q_t+s\delta_t)\,ds.
+\tag{AOP-R55.1}
+~~~
+
+**Bound Result.** If $M\ge16$ and every $x_t,q_t\in[M/16,9M]$, then
+
+~~~math
+L(x)=-H+\mathcal C,\qquad
+\mathcal C\ge\frac{V}{3888M^3},\qquad
+\Pi(x)=1\Longrightarrow H=\mathcal C\ge\frac{V}{3888M^3}.
+\tag{AOP-R55.2}
+~~~
+
+The bound follows from $f''(v)\ge3/(8v^3)\ge1/(1944M^3)$ on that box and the integral of $1-s$. Both displacement signs are allowed. If $V>0$, exact product forces strictly positive weighted first variation. This refines the same AOP-R53 product identity and adds no conserved quantity.
+
+### A.2 Proper strict-cap envelope: an exact positive-real criterion
+
+Let $F\subsetneq\{0,\ldots,u-1\}$ be fixed phases, $R=F^c\ne\varnothing$, fixed positive values $x_t$ on $F$, and finite positive caps $U_t$ on $R$. Define
+
+~~~math
+\mathcal E_U(F;x)=
+\sum_{t\in F}f(x_t)+\sum_{t\in R}f(U_t)-n\ln2.
+\tag{AOP-R55.3}
+~~~
+
+There is a positive-real completion $y$, with $y_t=x_t$ on $F$, $0<y_t<U_t$ on $R$ and $\Pi(y)=1$, **if and only if**
+
+~~~math
+\mathcal E_U(F;x)<0.
+\tag{AOP-R55.4}
+~~~
+
+Indeed every such completion has $L(y)>\mathcal E_U$ by strict monotonicity. Conversely use $y_t=\lambda U_t$ on all free phases: as $\lambda$ runs from $0$ to $1$, its continuous log-product decreases from $+\infty$ to $\mathcal E_U$. Thus $\mathcal E_U\ge0$, including equality, rejects. For rational fixed values and caps the condition is an exact rational product comparison
+$2^{-n}\prod_F(3+1/x_t)\prod_R(3+1/U_t)<1$; clear positive denominators for an integer certificate.
+
+Without replacement caps the identical argument, scaling all free values to infinity, replaces each $f(U_t)$ by $\ln3$. This also requires a nonempty free set. Real completion supplies neither integer type, actual valuations, first moment, caps on already fixed phases if not assumed, nor physical selection.
+
+### A.3 All-positive repair cost and exact capped minimum
+
+For an old vector with $L(x)>0$, let $R\ne\varnothing$ contain the changed coordinates and let $y>0$ agree with $x$ off $R$. Put $g(v)=f(v)-\ln3=\ln(1+1/(3v))$. Then
+
+~~~math
+L(y)>L(x)-\sum_{t\in R}g(x_t),\qquad
+\Pi(y)=1\Longrightarrow\sum_{t\in R}g(x_t)>L(x).
+\tag{AOP-R55.5}
+~~~
+
+**Bound Result.** If the old values on $R$ are at least $A>0$, every exact-product repair changing $r=|R|$ coordinates satisfies
+
+~~~math
+r>\frac{L(x)}{\ln(1+1/(3A))}>3A\,L(x).
+\tag{AOP-R55.6}
+~~~
+
+Only positivity of replacements is used: $f(y_t)>\ln3$. Conversely, for a prescribed nonempty $R$, $\sum_R g(x_t)>L(x)$ is sufficient for a positive-real repair: set all free values to a common $v>0$ and vary $v$ from zero to infinity. This is also the uncapped exact feasibility criterion of A.2. The strict formula requires $r\ge1$; with zero edits the product is unchanged and already fails. Replacement caps, integer type and original outgoing valuations are unnecessary for this lower bound.
+
+If the old vector also obeys $x_t<U_t$, let $h_t=f(x_t)-f(U_t)>0$. By A.2, repair on a specified nonempty set $R$ within its original strict caps is possible over positive reals exactly when
+$\sum_{R}h_t>L(x)$. Sorting $h_{(1)}\ge\cdots\ge h_{(u)}$ gives
+
+~~~math
+r_{\min}^{\rm cap,real}=
+\min\left\{r\ge1:\sum_{i=1}^r h_{(i)}>L(x)\right\}.
+\tag{AOP-R55.7}
+~~~
+
+If the set is empty use $+\infty$. For the licensed word caps the full reference $q<U$ makes it nonempty. This is HERON's exact real diagnostic, not an integer attainment theorem. It absorbs weaker collar-only or cap-only repair bounds but does not remove the strict caps from A.2.
+
+<a id="aop-r56"></a>
+
+## AOP-R56 — One fixed-outside integer product fiber and its joint-moment filter
+
+**Status: Proved.** Source/assembly reviews are retained in the adoption receipt.
+
+
+**Sources and status:** BOBCAT M1, equivalent HERON G1/PB2 normalization; BISON JM3; PUMA/21 exact TWO specialization. Independently accepted source mathematics.
+Partition any original word in (CR14-C1) into $k\ge2$ nonempty consecutive blocks. For block $i$ set $\ell_i$ equal to its number of steps, $N_i$ to its exponent sum, $E_{i,j}$ to its prefix sum, and
+
+~~~math
+P_i=2^{N_i},\quad A_i=3^{\ell_i},\quad
+B_i=\sum_{j<\ell_i}2^{E_{i,j}}3^{\ell_i-1-j}>0,\qquad
+P_i z_i=A_i x_i+B_i.
+\tag{AOP-R56.1}
+~~~
+
+Freeze the **same** genuine positive odd ordinary-integer histories for $i\ge3$. Put $R=\prod_{i\ge3}z_i$, $S=\prod_{i\ge3}x_i$, $T_{\rm out}=\sum_{i\ge3}(z_i-x_i)$, with empty values $1,1,0$. Define
+
+~~~math
+\begin{aligned}
+\Lambda&=SP_1P_2-RA_1A_2,& M_J&=RSB_1B_2,\\
+\alpha&=P_1-A_1,&\beta&=P_2-A_2,\\
+C_J&=B_1(SP_2-RA_2)+B_2(SP_1-RA_1)+\Lambda T_{\rm out}.
+\end{aligned}
+\tag{AOP-R56.2}
+~~~
+
+If $\Lambda\le0$, no positive product completion exists. If $\Lambda>0$, product-balanced positive odd integer completions with correct original steps are in bijection with positive odd pairs $d,d'$ satisfying
+
+~~~math
+dd'=M_J,\qquad
+P_1d+RA_2B_1\equiv0\pmod\Lambda,\qquad
+P_2d'+RA_1B_2\equiv0\pmod\Lambda.
+\tag{AOP-R56.3}
+~~~
+
+Their starts and outputs are
+
+~~~math
+x_1=\frac{P_1d+RA_2B_1}{\Lambda},\quad
+x_2=\frac{P_2d'+RA_1B_2}{\Lambda},\quad
+z_1=\frac{A_1d+SP_2B_1}{\Lambda},\quad
+z_2=\frac{A_2d'+SP_1B_2}{\Lambda}.
+\tag{AOP-R56.4}
+~~~
+
+**Derivation and converse.** Expanding product gives
+$\Lambda x_1x_2=R(A_1B_2x_1+A_2B_1x_2+B_1B_2)>0$.
+Set $d=(\Lambda x_1-RA_2B_1)/P_1=RB_2z_1/x_2>0$ and analogously $d'$. The original block congruences make them odd integers; multiplication gives (B3). Conversely the two filters make $x_i$ integers; $\Lambda$ is odd, hence coprime to $P_i$, so (B4) also makes $z_i$ odd integers. The block affine identity then gives integral intermediate values: reduce its numerator at each prefix modulo the corresponding power of two. Every intermediate state is odd because its next step is integral, and the terminal is odd; thus all prescribed outgoing valuations are exact. All values are positive. The construction reverses.
+
+**Joint moment.** On precisely that fiber, additionally paying $\mathcal M(x)=0$ is equivalent to
+
+~~~math
+\alpha d+\beta d'=C_J,\qquad
+\alpha d^2-C_Jd+\beta M_J=0.
+\tag{AOP-R56.5}
+~~~
+
+This follows by subtracting starts from outputs in (B4) and adding the fixed $T_{\rm out}$. Since $\alpha,\beta$ are nonzero odd integers, the discriminant is
+$\Delta_J=C_J^2-4\alpha\beta M_J=(\alpha d-\beta d')^2$ on any passing pair. It must be an even square. **Bound Result:** at most two positive odd integer completions occur per fixed outside fiber, and at most one when $\alpha\beta<0$. A square alone is insufficient: odd divisors and **both** original start congruences remain required.
+
+Distinctness, original phase caps, basin, canonical cut, full indexed joins and actual least period are separate same-vector tests. Product-only M1 is not discarded merely because JM3 adds a moment hypothesis. Existing opposite-slope real uniqueness is its typed corollary; it is not a new arithmetic budget.
+
+### B.1 TWO is the same gate in singleton coordinates
+
+Use the same outside histories as C below, with $A=\prod r_i$, $Z=\prod z_i$, $K=\sum(z_i-r_i)\in2\mathbb Z$, $C=4K+3$. For free exponents $1,2$ the exact equations are
+$Z(3s+1)(3t+1)=8Ast$ and $t=2s+C$.
+Set $P(s)=Z(3s+1)(3(2s+C)+1)-8As(2s+C)$ and
+
+~~~math
+\Lambda=8A-9Z>0,\qquad
+g=AC-3Z(3K/2+1)\in\mathbb Z.
+\tag{AOP-R56.6}
+~~~
+
+PUMAOP-R55's direct expansion and JM3 specialization give
+
+~~~math
+\operatorname{Disc}(P)=64(g^2+AZ)=16\Delta_J,\qquad
+dd'=AZ,\quad d'-d=2g,
+\tag{AOP-R56.7}
+~~~
+
+~~~math
+2d+3Z\equiv0\pmod\Lambda,\quad
+4d'+3Z\equiv0\pmod\Lambda,\qquad
+s=\frac{2d+3Z}{\Lambda},\quad t=\frac{4d'+3Z}{\Lambda}.
+\tag{AOP-R56.8}
+~~~
+
+If $m^2=g^2+AZ$ with $m>0$, the only positive candidate pair is $d=m-g$, $d'=m+g$. It must be odd and pass both congruences. Thus the TWO square and JM3 factor-gap tests are **one global arithmetic gate on one fixed outside history**. Their common formula does not construct an admissible outside history or establish the selected integer root.
+
+<a id="aop-r57"></a>
+
+## AOP-R57 — Strongest scalar windows, static adversaries and paid physical activation
+
+**Status: Proved.** Source/assembly reviews are retained in the adoption receipt.
+
+
+**Sources and status:** BISON U3W.v2/U3C/PW3; PUMA W3S-E1; BISON UBL and OTTER WIN1. The original source acceptance is recorded in OTTER/18 §§1–6 and the listed receipts. OTTER/18 §7 separately audits U3W.v2 and derives the changed PW3/UBL constants; the independent assembly receipt covers that actual delta. These statements override any default cyclic-profile context.
+
+### F.1 Exact scalar moduli and sufficient six-value windows
+
+Let $A,B$ be triples of positive odd ordinary integers with equal exact sums and products, repetitions allowed. Write $E_2(A)=\sum_{i<j}A_iA_j$ and suppose **all six** entries lie in $[N,N+W]$, where $N>0$, $W\ge0$ are real. Then
+
+~~~math
+32\mid E_2(A)-E_2(B).
+\tag{AOP-R57.1}
+~~~
+
+If every entry is prime to three, the divisor improves to $288$.
+**Bound Result:** respectively,
+
+~~~math
+512N\ge W^3\Longrightarrow A=B\ \hbox{as multisets};
+\qquad
+4608N\ge W^3\Longrightarrow A=B\ \hbox{as multisets}
+\quad\hbox{in the three-unit case}.
+\tag{AOP-R57.2}
+~~~
+
+The weak threshold, including equality, is valid. Neither coefficient is asserted optimal and no original indexed ordering is inferred.
+
+**Derivation.** A nonmatching pair shares no value, because a shared value would leave two pairs with the same quadratic roots. Let $m$ be the actual odd minimum and $w$ the actual width. After reordering write
+$A=(m,m+2r,m+2s)$, $B=(m+2p,m+2q,m+2v)$, with $p,q,v>0$. Equal scalars imply
+
+~~~math
+r+s=p+q+v=:S\le w,\qquad
+mK=2pqv,\quad K=rs-pq-pv-qv>0,\qquad
+E_2(A)-E_2(B)=4K.
+\tag{AOP-R57.3}
+~~~
+
+Parity first gives $4\mid K$; if exactly one power of two divided $pqv$, the two possibilities for the odd pair modulo four contradict $r+s=S$. Thus $8\mid K$. In the three-unit case, equal sum/product modulo three fix the number of each unit residue. Relabeling $B_i=A_i+3t_i$ and using product modulo nine gives $9\mid E_2(A)-E_2(B)$ and hence $72\mid K$.
+
+For the stronger geometric step, take $p=\max(p,q,v)$ and $t=q+v$. Since $rs\le(p+t)^2/4$ and $K>0$, we have $(p-t)^2>4qv$. If $p\le t$, maximality gives $0\le t-p\le\min(q,v)\le\sqrt{qv}$, a contradiction. Thus $0<t<p$. Now $qv\le t^2/4$ and $qv<(p-t)^2/4$. The first bound is strictly below $p^2/16$ if $t<p/2$; the second is strictly below or equal to that threshold if $t\ge p/2$. In both cases $qv<p^2/16$. Consequently $pqv<p^3/16\le w^3/128$, because $2p\le w$. Thus $m<w^3/512$, or $m<w^3/4608$ for three-units. Since $m\ge N,w\le W$, F2 follows. OTTER/18 retains the detailed parity cases and the separate v2 geometry audit.
+
+### F.2 Explicit static controls: retain both number domains
+
+For every integer $j\ge0$, let
+
+~~~math
+t=67+432j,\quad p=6t-12,\quad q=2t+7,\quad v=t-9,\quad
+r=5t-11,\quad s=4t-3,\quad
+N=\frac{(t-2)(2t+7)(t-9)}6.
+\tag{AOP-R57.4}
+~~~
+
+Then $A=(N,N+2r,N+2s)$ and $B=(N+2p,N+2q,N+2v)$ are nonmatching triples of six distinct positive odd three-units with equal exact sums/products,
+
+~~~math
+W=12(t-2),\quad
+\frac{N}{W^3}\longrightarrow\frac1{5184},\quad
+E_2(A)-E_2(B)=288,\quad
+\sum B_i^2-\sum A_i^2=576.
+\tag{AOP-R57.5}
+~~~
+
+Indeed $r+s=p+q+v$, $K=72$ and $N=2pqv/72$; the stated progression makes $N$ an odd integer of residue two modulo three and all six entries units. The exact 288 and 576 gaps are attained.
+
+Retain PUMAOP-R55's **odd-only** family as a separate stronger coefficient control on that larger domain. For $m\ge1$ put $t=12m+3$ and
+$C_m=2160m^3+1068m^2+76m-3$,
+
+~~~math
+A_m=(C_m+7t-11,C_m-12,C_m-7t+23),\quad
+B_m=(C_m+3t-11,C_m+5t-9,C_m-8t+20).
+\tag{AOP-R57.6}
+~~~
+
+These have equal sums/products and different multisets, with
+$N_m=2160m^3+1068m^2-20m-7$, $W_m=180m+14$ and $N_m/W_m^3\to1/2700$.
+Direct expansion gives a product difference $-96C_m+96C_m=0$.
+This family contains multiples of three. Consequently the sufficient-coefficient bounds currently bracket the odd-only case by $[512,2700]$ and the three-unit case by $[4608,5184]$, with optimum unknown. Both families prove cubic-scale necessity in their own scalar domains.
+
+These are static inventories. Their growing numerical minimum supplies no original word, accelerated block genealogy, caps, incoming PINs, rooted endpoint or actual period. U3C absorbs the older three-unit quadratic-scale JM2 example; it does not absorb the odd-only 2700 control.
+
+### F.3 Paid receiver precision and actual-block length debt
+
+Let the triples in F.1 be three-units and let $h\ge2$ be an integer. If two corresponding entries on distinct indices agree modulo $3^h$, product-unit cancellation gives the third. The resulting three congruences, together with exact sum and product, imply $3^h\mid E_2(A)-E_2(B)$. Combining this with F1 and the v2 geometry gives
+
+~~~math
+32\cdot3^h\mid E_2(A)-E_2(B),\qquad
+512\cdot3^h N\ge W^3\Longrightarrow A=B\ \hbox{as multisets}.
+\tag{AOP-R57.7}
+~~~
+
+For three genuine original blocks use $A=(z_1,z_2,z_3)$ and the **cyclic receiver ordering** $B=(r_2,r_3,r_1)$. If the three starts also have pairwise distinct residues modulo $3^h$, multiset equality plus the attached congruences forces the original joins $z_i=r_{i+1}$. For $h=2$ the scalar coefficient 4608 is already available without labels from (AOP-R57.2); for $h>2$ the extra receiver precision is explicitly paid. When $3^h>W$, the labels alone already force matching. Abstract residue relabeling in the modulus proof does not pay original physical receiver attachments.
+
+Every true positive-exponent block of length $\ell\ge1$ has $z=cr+b$ with
+
+~~~math
+c=\frac{3^\ell}{2^E},\qquad
+0<b\le(3/2)^\ell-1,\qquad
+|c-1|\ge\frac1{2\cdot3^\ell}.
+\tag{AOP-R57.8}
+~~~
+
+Put $\gamma_h=8\cdot3^{h/3}$. Therefore, **Bound Result**, the common-window condition in F7 forces, for every block,
+
+~~~math
+3^\ell>\frac{N^{2/3}}{2(\gamma_h+1)}
+=\frac{N^{2/3}}{16\cdot3^{h/3}+2}.
+\tag{AOP-R57.9}
+~~~
+
+To see this, $|z-r|\ge N/(2\cdot3^\ell)-((3/2)^\ell-1)$. If F9 failed, $(3/2)^\ell\le3^{\ell/2}<N^{1/3}$ and the gap would exceed $\gamma_hN^{1/3}\ge W$.
+
+For the unlabelled three-unit condition $4608N\ge W^3$, the same argument gives
+$3^\ell>N^{2/3}/[2(4608^{1/3}+1)]$, whose denominator is less than 36. If all three starts exceed $2^{71}$, that active window first implies $N>2^{70}$: otherwise $W\le(4608\cdot2^{70})^{1/3}<2^{70}$ would put every start below $2^{71}$. Since $36\cdot3^{26}<2^{140/3}<N^{2/3}$, every block has $\ell\ge27$. The exact numerical comparison follows on cubing from $3^{84}<2^{134}$, using $3^{17}<2^{27}$ and $3^8<2^{13}$. Outgoing terminals were not assumed to share the starts' basin beforehand. This fixed-coefficient floor is not uniform in growing $h$ in F9.
+
+The original narrower hypothesis $1944N\ge W^3$ still has UBL's stronger simpler bound $\ell>(2/3)\log_3N-3$. That denominator 27, the old PW3 denominator $12\cdot3^{h/3}+2$, and its singleton denominator 1728 are not inherited under the wider v2 window.
+
+For an exponent-one singleton at $r>0$, its actual output differs by $(r+1)/2$, so $W>r/2$, $N\le r$. F7 activation needs $3^h>r^2/4096$. More generally WIN1 states that for any fixed $c>0$, $r^2\ge8c$ forces $W^3>cN$. Thus fixed cubic-window constants and fixed or merely linear-in-$r$ ternary precision do not activate this mixed-singleton selector at unbounded starts. Neither result eliminates every other partition or produces a target-covering narrow window.
+
+<a id="aop-r58"></a>
+
+## AOP-R58 — A small orthogonal capacity corollary: LOC1
+
+**Status: Proved.** Source/assembly reviews are retained in the adoption receipt.
+
+
+**Sources and status:** ORCA LOC1, independently accepted by RAVEN/21, using only the dyadic-cylinder part of reviewed RAVEN MX1 and adopted TRA-S135.
+For $u\ge1024$, $u<n<8u/5$, $D>0$, take any canonical maximum-walk-rooted legal positive exponent word with
+$L_t=\lfloor tn/u\rfloor-E_t$ and $0\le L_t\le u/8$. Its exponent alphabet and gap gcd may be arbitrary inside these hypotheses. Partition the same cyclic word into three consecutive blocks, all with $\ell_i\ge\lfloor u/3\rfloor$. Then
+
+~~~math
+U_{a_i}=2^{L_{a_i}+1}M<2^{N_i+1},\qquad
+r_i\equiv q_{a_i}\pmod{2^{N_i+1}}
+\tag{AOP-R58.1}
+~~~
+
+allows at most one positive ordinary integer $r_i<U_{a_i}$ per block with the full prescribed odd itinerary and outgoing valuation. **Bound Result:** there is at most one triple of such starts, before imposing product, moment, interior caps, cross-block joins, basin, root admission, distinctness or least period.
+
+Indeed TRA-S135 gives $M<(1000/3)n^{14.3}$. Thus it suffices that
+$5u/24-1>9+15\log_2(2u)$; at $u=1024$ its two sides exceed 212 and equal 174 respectively, and the difference is increasing thereafter. The cylinder modulus is larger than the strict cap interval, proving H1 and the count. The cylinder is an exact local ordinary-integer condition; no ternary-attachment hypotheses from other parts of MX1 are imported.
+
+This permits a deterministic test of the sole possible triple for **one word and cut**, if it exists. It does not prove zero candidates across the legal word family or supply the missing global integer/receiving conflict. Short-block or higher-height architectures remain outside this capacity theorem.
 
 
 ## Open Boundary

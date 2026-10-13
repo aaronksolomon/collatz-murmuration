@@ -1,0 +1,54 @@
+{
+  "cr-c1": {
+    "assigned_landing_count": 0,
+    "case": "bison14-c1-canonical-root-cap-prefix-11",
+    "first_wrong_count": 13,
+    "odd_steps": 321,
+    "seeds": 13,
+    "verdict": "independent_exact_replay_PASS"
+  },
+  "cr-q27": {
+    "assigned_landing_count": 0,
+    "case": "otter14-q27-canonical-root-cap-prefix-11",
+    "first_wrong_count": 5,
+    "odd_steps": 69,
+    "seeds": 5,
+    "verdict": "independent_exact_replay_PASS"
+  },
+  "fr-continuation": {
+    "attempts": 64,
+    "complete_local_packets": 3054,
+    "eligible_with_incoming54": 0,
+    "first_failure_phase_max": 41,
+    "first_failure_phase_min": 1,
+    "incomplete_packets": 64,
+    "locally_cone_lowheight_packets": 238,
+    "mode": "continuation_control",
+    "odd_steps": 12526,
+    "positive_recovery_gap_pairs": 6,
+    "recovery_pairs": 197,
+    "recovery_pairs_with_both_incoming54": 0,
+    "rejected": 0,
+    "source_claim": "finite necessary-condition controls, no original ARR membership",
+    "traces": 64,
+    "verdict": "independent_exact_replay_PASS"
+  },
+  "fr-strict": {
+    "attempts": 64,
+    "complete_local_packets": 195,
+    "eligible_with_incoming54": 0,
+    "first_failure_phase_max": 41,
+    "first_failure_phase_min": 3,
+    "incomplete_packets": 38,
+    "locally_cone_lowheight_packets": 195,
+    "mode": "strict",
+    "odd_steps": 758,
+    "positive_recovery_gap_pairs": 0,
+    "recovery_pairs": 160,
+    "recovery_pairs_with_both_incoming54": 0,
+    "rejected": 22,
+    "source_claim": "finite necessary-condition controls, no original ARR membership",
+    "traces": 42,
+    "verdict": "independent_exact_replay_PASS"
+  }
+}

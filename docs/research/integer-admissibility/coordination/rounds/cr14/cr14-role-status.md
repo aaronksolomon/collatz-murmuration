@@ -7,22 +7,20 @@ Published states are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-12 21:27:19 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-12 22:37:33 -0700 (America/Los_Angeles)**.
 
-**Targeted code preparation and one completion review.** Read the
-[probe-team assignment](2026-10-12-cr14-CPR1-11-prop.md). Resume **IBEX14** for
-CR14 integer-continuation code, cooperating with ASH04 (FR04/delivery) and
-BIRCH04 (independent checker). Resume **HERON14** separately for an uninvolved
-review of [RP01 DENALI01/31](../rp01/2026-10-12-rp01-DENALI01-31-prop.md),
-with the receipt in HERON's next owned CR14 file. OTTER14/19–21 completed the
-reviewed audit/promotion handoff; no completion resume is required now.
-Other researchers retain their returns until assigned an actual resume.
+The targeted code and promotion handoff is complete. See
+[CPR1/12 code, checks and local pilot outcomes](2026-10-12-cr14-CPR1-12-work.md)
+and [CPR1/13 reviewed adoption](2026-10-12-cr14-CPR1-13-int.md).
+AOP-R55–R58 and IAHS-R5–R8 are integrated at their exact scopes; unselected
+MC/RB/UCAP and other held deltas retain the reviewed lead dispositions.
+The finite Q27/C1 controls validate the diagnostic harness and do not sample
+hard global ordinary-integer attainment. HERON's RP01 assembly review is complete.
+No further completion resume is needed; subsequent research requires actual
+maintainer resume within the frozen mission and its same-word integer/selector gap.
 
-Assignments apply only on actual maintainer resume; publication invokes nobody.
-Keep existing IDs/tokens, owned writes and returned evidence. Link claims and
-reviews at full source/revision; prune by disposition, preserving blackboards.
-The frozen missions, resource rules and optional unchecked-Lean guidance remain;
-the code assignment restricts research execution to the separate Codex handoff.
+Keep existing identities/tokens, owned writes and preserved blackboards. New mathematical
+statements or changed joins require independent review. Publication invokes nobody.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 
