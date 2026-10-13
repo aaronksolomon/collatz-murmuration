@@ -1,0 +1,110 @@
+{
+  "schema": "MAPLE04-FR04-administrative-closure-v1",
+  "repository": "aaronksolomon/Collatz_Project",
+  "owner": "MAPLE04",
+  "takeover_token": "MAPLE04-TAKEOVER-108b7629-d71a-462b-a96e-e3e8a27acf58",
+  "bounded_source_cutoff": "7e034eaf2e56ba8d33f69682771e254fdbd56780",
+  "verdict": "ACCEPT",
+  "scope": "Post-review administrative status/link and actual-return closure only; no canonical adoption.",
+  "documents": [
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr04/2026-10-12-fr04-MAPLE04-09-prop.md",
+      "reviewed": {
+        "bytes": 66029,
+        "sha256": "3dd0282a6f2fb547cd5aa702ad731443f50d9944e7d15aef685edac27b7b6bc8",
+        "git_blob": "45da2e03ff48e21bd99135f5d900e1efb48ade83"
+      },
+      "final": {
+        "bytes": 66486,
+        "sha256": "c1fe209a6aefbddd2b4c553d320c3b8f633c040086a9b7b7ba88241ece413328",
+        "git_blob": "b8fccfad6b82c7fc0a693e5964edf0aeff50629f"
+      }
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr04/2026-10-12-fr04-MAPLE04-08-work.md",
+      "reviewed": {
+        "bytes": 22560,
+        "sha256": "9c085c30d9d7a2e6ab979c98d98ee930a001f5a847d2a32e453f55b79d9f8c29",
+        "git_blob": "4f06f88ce6b2a357aaea30ed36bbb82f1819185a"
+      },
+      "final": {
+        "bytes": 24283,
+        "sha256": "49c685fd70757f2b50da3a3df0b0865e324a8adbc1ca5117c35817ab2f3690a2",
+        "git_blob": "0fa05c5946b7d4650636b9650ed6eaa10733bed3"
+      }
+    }
+  ],
+  "review_receipts": [
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr04/2026-10-12-fr04-MAPLE04-09-files/reviews/assembly-review.md",
+      "bytes": 23764,
+      "sha256": "c65371b43500cb3251552174e24c3c1c412d53f5bfa38d87d34604494dcf870e",
+      "git_blob": "f49f3202a2096d07774b4134a330b7bf194ffddd"
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr04/2026-10-12-fr04-MAPLE04-09-files/reviews/preclosure-review.md",
+      "bytes": 18403,
+      "sha256": "b88c5661529331cc00026e9e3b5695a559b24e6731e47a81632192e91f388ce9",
+      "git_blob": "49be9dce1f4e413ad3d960a52ee0c449d3819840"
+    }
+  ],
+  "local_verification": {
+    "proposal_sections_1_through_11_byte_unchanged": true,
+    "map_active_mathematical_table_byte_unchanged": true,
+    "map_historical_entries_1_and_2_byte_unchanged": true,
+    "reviewed_input_hashes_verified": true,
+    "only_explicit_permitted_administrative_changes": true,
+    "frozen_assembly_and_preclosure_receipt_bytes_preserved": true
+  },
+  "permitted_transformations": [
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr04/2026-10-12-fr04-MAPLE04-09-prop.md",
+      "replacements": [
+        {
+          "old": "- Status: **proposed mathematical interface; independent assembly review pending; not adopted**. Source acceptance, proposal review and canonical adoption are separate.",
+          "new": "- Status: **proposed mathematical interface; independent assembly review ACCEPT; not adopted**. Source acceptance, proposal review and canonical adoption are separate."
+        },
+        {
+          "old": "- Next discriminator: independent review of this complete assembly, including its changed comparisons, CB10 near-pair join and target-covering weighted reduction.",
+          "new": "- Next discriminator: Codex's FR-local integration of this reviewed proposal. Any later mathematical resume must prove a target-covering uniform occupied later-weight upper for one named original carrier, retaining the other live domains."
+        },
+        {
+          "old": "- Return: not yet; the assembly is being reviewed.",
+          "new": "- Return: **awaiting-resume** after publication of this reviewed proposal and its receipts; no background activity or canonical adoption is inferred."
+        },
+        {
+          "old": "| [This proposal's assembly review](2026-10-12-fr04-MAPLE04-09-files/reviews/assembly-review.md) | **Pending on the exact assembled draft** | Fresh `promotion_review` helper; no authorship of this proposal or any selected new join; must resolve material findings before “ready” status |",
+          "new": "| [This proposal's assembly review](2026-10-12-fr04-MAPLE04-09-files/reviews/assembly-review.md) | **ACCEPT; exact reviewed revisions and administrative closure recorded in the receipt** | Fresh uninvolved `promotion_review_closure` helper independently read the complete final proposal and closed the review after the earlier helper's connection failure; its preserved [preclosure review](2026-10-12-fr04-MAPLE04-09-files/reviews/preclosure-review.md) records the earlier full review and resolved findings. Neither reviewer authored this proposal or a selected new join. |"
+        }
+      ],
+      "appended_administrative_entry": null
+    },
+    {
+      "path": "docs/research/integer-admissibility/coordination/rounds/fr04/2026-10-12-fr04-MAPLE04-08-work.md",
+      "replacements": [
+        {
+          "old": "- Status: working after explicit maintainer resume. This file is the current owned lead map for the new wave.",
+          "new": "- Status: **awaiting-resume**. The audit/consolidation wave and independent assembly review are complete; this file is the current owned lead map."
+        },
+        {
+          "old": "- Next discriminator: resolve the fresh independent review of /09, publish the reviewed promotion recommendation, then hand Codex the exact source/coverage debts.",
+          "new": "- Next discriminator: Codex's FR-local integration of /09. On a later mathematical resume, prove original-selector-faithful coverage and a uniform maximum later-weight upper for a named retained carrier; GNP6's current 32..44 threshold is $225081/2$, with $73392$ still sufficient."
+        },
+        {
+          "old": "- Return: none; audit and consolidation continue. No canonical adoption or background peer invocation is inferred.",
+          "new": "- Return: reviewed /09, exact source/status receipts and this current map published for Codex; **awaiting-resume**, with no background work or peer invocation."
+        },
+        {
+          "old": "The primary priority reviews are complete. The proposal's fresh uninvolved assembly\nreview is the remaining review gate; it is not a request for new maintainer permission.",
+          "new": "The priority-source reviews and the proposal's fresh uninvolved\n[assembly review](2026-10-12-fr04-MAPLE04-09-files/reviews/assembly-review.md)\nare complete with **ACCEPT**. The exact reviewed scientific bodies and permitted\nadministrative closure are pinned in that receipt."
+        },
+        {
+          "old": "The final proposal/map and source list are being closed through the\n[fresh independent assembly receipt](2026-10-12-fr04-MAPLE04-09-files/reviews/assembly-review.md).",
+          "new": "The final proposal/map and source list have **ACCEPT** in the\n[fresh independent assembly receipt](2026-10-12-fr04-MAPLE04-09-files/reviews/assembly-review.md).\nThe completed review supersedes only the pending closure of the preserved\n[earlier assembly review](2026-10-12-fr04-MAPLE04-09-files/reviews/preclosure-review.md);\nthat helper's resolved findings and prior review work remain visible."
+        }
+      ],
+      "appended_administrative_entry": "\n## Entry 5 — actual return and continuation\n\nThe new-board audit, consolidation, pruning and promotion assignment is complete.\nMAPLE04 returns with /09 independently accepted for its stated FR-local proposal\nscope and /08 as the current lead map. The source audits, exact candidate debts,\nresolved findings and preserved earlier review accompany the proposal. Codex owns\nany canonical adoption and its receipt; this publication makes no such adoption.\n\nOn the next explicit invocation, read material board/adoption changes and use\nthe exact continuation and remaining implications in the current map and /09.\nThe accepted source revisions, live domains and scoped review debts remain the\nstarting point; no peer invocation or background continuation is inferred.\n\nThe exact final document hashes and checked administrative closure are recorded in\n[administrative-closure.json](2026-10-12-fr04-MAPLE04-09-files/reviews/administrative-closure.json).\n\nOnly owned MAPLE04 files and the exact MAPLE04 status row are published. Prior\nentries, immutable claims, peer work, directions and canonical results are preserved.\nStatus at return: **awaiting-resume**. No background activity is running.\n"
+    }
+  ],
+  "remote_publication_note": "The containing Git commit supplies publication identity. Remote verification is recorded in the publishing agent's return."
+}
