@@ -1,0 +1,14 @@
+{
+  "schema": "fr04_probe_config_v1",
+  "run_id": "FR04-ROOTED-LOCAL-RECOVERY-PILOT-REQUIRES-S129-MANIFEST",
+  "sampling_salt": "FR04-2026-10-12-CODEX-REVIEW-SEED-V1",
+  "max_seeds": 128,
+  "max_odd_steps_per_seed": 15000,
+  "max_total_odd_steps": 2000000,
+  "max_wall_seconds": 300,
+  "max_bits": 256,
+  "recovery_steps": 256,
+  "chunk_steps": 64,
+  "stop_on_root_gate_failure": true,
+  "strata": []
+}

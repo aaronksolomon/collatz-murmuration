@@ -1,0 +1,45 @@
+{
+  "schema": "fr04_probe_config_v1",
+  "run_id": "FR04-DEVELOPMENT-NOT-S129-NOT-A-RESEARCH-PILOT",
+  "sampling_salt": "fixed-development-fixture-only",
+  "max_seeds": 1,
+  "max_odd_steps_per_seed": 8,
+  "max_total_odd_steps": 8,
+  "max_wall_seconds": 10,
+  "max_bits": 256,
+  "recovery_steps": 4,
+  "chunk_steps": 2,
+  "stop_on_root_gate_failure": true,
+  "strata": [
+    {
+      "id": "NECESSARY-ENVELOPE-DEVELOPMENT-NOT-LICENSED",
+      "lower": "2361183241434822606851",
+      "upper": "2361183242534334234627",
+      "head_exponents": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "authority": "necessary_only_development",
+      "provenance": {
+        "source_path": "FR04-T2 numerical necessary envelope only",
+        "class_id": "NO-S129-CERTIFICATION"
+      }
+    }
+  ]
+}

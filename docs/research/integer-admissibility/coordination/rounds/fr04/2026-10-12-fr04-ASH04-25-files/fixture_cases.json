@@ -1,0 +1,23 @@
+{
+  "status": "deterministic_correctness_fixtures_only_not_FR04_roots",
+  "cases": [
+    {
+      "seed": "157",
+      "states_prefix": ["157", "59", "89", "67", "101", "19", "29", "11"],
+      "exponents_prefix": [3, 1, 2, 1, 4, 1, 3],
+      "complete_packets": [
+        {"source": 1, "r": 1, "ell": 1, "Q": 0, "next_reset": 3},
+        {"source": 3, "r": 1, "ell": 1, "Q": 2, "next_reset": 5},
+        {"source": 5, "r": 1, "ell": 1, "Q": 1, "next_reset": 7}
+      ],
+      "root_prefix_consistent": false
+    },
+    {
+      "seed": "59",
+      "states_prefix": ["59", "89", "67", "101", "19"],
+      "exponents_prefix": [1, 2, 1, 4],
+      "root_prefix_consistent_through": 3
+    },
+    {"seed": "1", "states_prefix": ["1", "1"], "exponents_prefix": [2], "stop": "repeat_observed"}
+  ]
+}
