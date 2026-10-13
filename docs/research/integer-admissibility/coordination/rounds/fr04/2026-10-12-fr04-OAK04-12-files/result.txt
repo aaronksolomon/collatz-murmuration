@@ -1,0 +1,14 @@
+# OAK04/12 independent CELLPAIR rational audit — PASS
+
+Fixed exact row: u=137528045312, z=80448749305. 56 distinct ordered [jz]_u cuts (j=-1..54), positive widths sum u. Width spectrum: 414308493 x3, 2274365983 x15, 2688674476 x38; maximum <u/50.
+
+Five original-source conditional rows checked independently using Fraction:
+1. all ell1..44: m20, T4000000, tau524318, Qtime34382, later-weight L=3440044857/1088, matching count >=2824, true head Gamma>=L_k+917503.
+2. ELM H3 all ell1..44: m10, T1000000000, tau542, Qtime137, L=21308477/1088, count >=18, Gamma>=L_k+895.
+3. ell25 Q>=3: m19, T20000000, tau262174, Qtime6876, L=7529450987/8704, count >=773, Gamma>=L_k+458751.
+4. ell25 Q>=3: m20, T20000000, tau524318, Qtime6876, L=684346859/8704, count >=71, Gamma>=L_k+917503.
+5. ell26..44 Q>=3: m20, T4000000, tau524318, Qtime34382, L=8467384893/4352, count >=1738, Gamma>=L_k+917503.
+
+Every L equals M - [90 + 3*tau + 56*(1023/512)*(1+floor((u-1)/T))], with the corresponding source M exactly as in ASPEN04/11. Each count is 1+floor(L/1120), since later-source individual weights <1. Gamma label is 7*2^(m-3)-1.
+
+The exact arithmetic PASS does not establish source inclusion, independently attained endpoints, full cycle existence, or occupied-path capacity. The width theorem is already in FR02-R6.6; ASPEN04/11 depends on OAK-J6's generic pairing, so OAK's changed-delta review is not sole independent review of the combined proof. 
