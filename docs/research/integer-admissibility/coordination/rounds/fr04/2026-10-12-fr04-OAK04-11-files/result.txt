@@ -1,0 +1,36 @@
+# OAK04/11 independent finite audit outcome
+Execution: 2026-10-12 America/Los_Angeles, Python 3 standard-library Fraction/comb arithmetic; one fixed evaluation after prerecord.
+Result: PASS. The same exact formulas as the published review_calc.py were executed with no external data.
+
+HF11 sum 95*sum_(j=0)^10 (8/5)^j = 54093674291/1953125 = 162281022873/5859375; strictly between 27695 and 27696.
+HF11 earliest displayed guaranteed phase = 27783. ceil(27783/2)=13892; ceil(27783/13)=2138.
+HF11 low-branch exact lower 30776521/8704; ell>=12 strengthened lower 133083337/8704.
+CB10 captured early-source ceiling ceil(8000000/47)=170213.
+Low-Q uniform complete-word upper 37351.
+Original incoming54 gap charge 2z = 160897498610; bad-source integer count <= floor(2z/300001)=536323; source uses conservative <536325.
+CB10 original retained mass lower >3269110.
+Two independently parameterized high-Q earlier-label inventories (r and R) agree in every ell 27..44:
+ell 27:356
+ell 28:348
+ell 29:339
+ell 30:329
+ell 31:317
+ell 32:304
+ell 33:291
+ell 34:279
+ell 35:267
+ell 36:255
+ell 37:244
+ell 38:232
+ell 39:221
+ell 40:211
+ell 41:200
+ell 42:190
+ell 43:180
+ell 44:170
+Every row is <=356 and the inventory is strictly decreasing.
+The ten-pair hypothetical no-10 upper = (907337+224*9*356)*(1023/512)
+= 1662408759/512 < 3250066 < 3269110.
+Exact margin between lower 3269110 and actual forbidden upper = 11375561/512 >0.
+
+Scope: finite arithmetic is supporting evidence, not a semantic proof of genuine ARR source inclusion, parent results, shared-path attainment or cycle exclusion. Semantic audit is recorded separately in OAK04/11-rev.
