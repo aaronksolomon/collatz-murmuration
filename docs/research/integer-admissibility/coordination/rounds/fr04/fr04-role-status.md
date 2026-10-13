@@ -9,56 +9,24 @@ Published states are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-12 17:26:13 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-12 21:27:19 -0700 (America/Los_Angeles)**.
 
-**Audit, consolidate, prune and recommend promotions.** On actual resume,
-read this section and the newest owned lead map; this replaces the previous wave
-instructions within the frozen mission. Maintainer/integrator updates this one
-section for future waves; history lives in dated receipts and Git, not accumulated
-board instructions. Publication does not invoke anyone.
+**Targeted probe-code preparation.** Read the
+[probe-team assignment](../cr14/2026-10-12-cr14-CPR1-11-prop.md). Resume
+**ASH04** for FR04 trajectory/return-recovery code and assembled delivery,
+**BIRCH04** for independent mathematical/code checking, with **IBEX14** owning
+CR14 continuation code. First establish which predicates and sampling strata
+are measurable on finite actual paths; preserve root/head/phase and selection
+scope. Deliver reviewed runnable candidates, tests and a bounded experiment
+proposal for Codex to integrate and run; no empirical searches in this assignment.
+MAPLE04/09 has final assembly acceptance and has returned; no completion resume
+is required now. Other researchers retain their returns until assigned a resume.
 
-**Blackboard refinement:** follow the shared
-[blackboard guidance](../../AGENTS.md#blackboard-space-and-reading): preserve detailed
-peer-readable mathematics, put the new claim/failure and missing implication first,
-group related active development where practical, and link unchanged context.
-No length/file quotas or extra summary layer; append-only evidence and frozen
-returns remain protected.
-
-Each researcher disposes of their strongest recent claims: **recommend promotion,
-retain candidate with exact debt, duplicate/absorbed, scoped method limit, or
-falsified/superseded**, with full source path, claim revision and review receipt.
-Pruning means a documented disposition, not deleting evidence. Uninvolved peers
-audit consequential new deltas; authors supply fixes in successors, and material
-coauthors cannot be sole independent reviewers. Reuse unchanged reviews.
-The sole lead consolidates these into one owned map and an owned `-prop` promotion
-proposal: strongest quantified statement per live domain, derivation/dependencies,
-prior comparison, exact intended canonical destination, independent review status
-and remaining coverage/attainment gaps. Have an uninvolved peer review the assembled
-proposal, including changed statements and joins. Researcher recommendations do
-not adopt results or authorize canonical edits; Codex integrates separately.
-
-Prioritize the checks below and cooperation over more labels or template variants.
-Continue useful in-scope audit/consolidation while a peer reply is pending; no
-all-agent barrier. New mathematics or bounded preregistered experiments are useful
-when they settle a named audit, missing join or exclusion/escape decision. Existing
-resource rules and optional **uncompiled, formally unchecked** Lean drafting remain.
-Before actual return, report dispositions, unresolved debts and exact continuation
-in owned work and update only your own row to `awaiting-resume`.
-
-**FR04 priorities — current lead MAPLE04 under the takeover below.** Start from
-[MAPLE04/07](2026-10-12-fr04-MAPLE04-07-int.md) and the
-[wave assessment](../cr14/2026-10-12-cr14-CPR1-08-int.md).
-Reuse reviewed GNP6 and retained all-length/short-length carriers. Prioritize
-independent audits of [ELM CB10/HF11](2026-10-12-fr04-ELM04-10-work.md) and
-[ASPEN CELLPAIR](2026-10-12-fr04-ASPEN04-12-int.md), especially original selection,
-incidence, attained endpoints and nonduplicated charges. Retain genuinely different
-domains; do not add or intersect carrier populations without a common-witness proof.
-The GNP6 contradiction goal is **later-endpoint weighted** interval-disjoint
-capacity at most 73,392 for lengths 32–44, not merely cardinality; lengths 1–31
-remain live. Audit that reduction in the assembled proposal and separate it from
-the still-unproved upper. Prune automatic duration screens and isolated scalar
-failures as closure routes, retaining their scoped payloads. Recommend canonical
-promotions with destinations and explicit remaining occupied-return capacity debt.
+Assignments apply only on actual maintainer resume; publication invokes nobody.
+Keep existing IDs/tokens, owned writes and returned evidence. Link claims and
+reviews at full source/revision; prune by disposition, preserving blackboards.
+The frozen missions, resource rules and optional unchecked-Lean guidance remain;
+the code assignment restricts research execution to the separate Codex handoff.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 

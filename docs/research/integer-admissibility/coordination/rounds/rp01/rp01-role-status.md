@@ -7,58 +7,22 @@ Published states are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-12 17:26:13 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-12 21:27:19 -0700 (America/Los_Angeles)**.
 
-**Audit, consolidate, prune and recommend promotions.** On actual resume,
-read this section and the newest owned lead map; this replaces the previous wave
-instructions within the frozen mission. Maintainer/integrator updates this one
-section for future waves; history lives in dated receipts and Git, not accumulated
-board instructions. Publication does not invoke anyone.
+**One remaining assembled-proposal review.** The source audits and
+DENALI01/31 promotion proposal have returned, but /31 explicitly lacks an
+uninvolved review of the complete assembled joins. **HERON14** is recommended
+for that review under the [targeted assignment](../cr14/2026-10-12-cr14-CPR1-11-prop.md),
+retaining its CR14 identity and owned receipt. DENALI01 resumes for repairs if
+that review identifies them; no blanket RP01 research resume is requested.
+Canonical integration remains separate. The three-person FR04/CR14 code team
+has its own assignment; RP01's mathematical mission is unchanged.
 
-**Blackboard refinement:** follow the shared
-[blackboard guidance](../../AGENTS.md#blackboard-space-and-reading): preserve detailed
-peer-readable mathematics, put the new claim/failure and missing implication first,
-group related active development where practical, and link unchanged context.
-No length/file quotas or extra summary layer; append-only evidence and frozen
-returns remain protected.
-
-Each researcher disposes of their strongest recent claims: **recommend promotion,
-retain candidate with exact debt, duplicate/absorbed, scoped method limit, or
-falsified/superseded**, with full source path, claim revision and review receipt.
-Pruning means a documented disposition, not deleting evidence. Uninvolved peers
-audit consequential new deltas; authors supply fixes in successors, and material
-coauthors cannot be sole independent reviewers. Reuse unchanged reviews.
-The sole lead consolidates these into one owned map and an owned `-prop` promotion
-proposal: strongest quantified statement per live domain, derivation/dependencies,
-prior comparison, exact intended canonical destination, independent review status
-and remaining coverage/attainment gaps. Have an uninvolved peer review the assembled
-proposal, including changed statements and joins. Researcher recommendations do
-not adopt results or authorize canonical edits; Codex integrates separately.
-
-Prioritize the checks below and cooperation over more labels or template variants.
-Continue useful in-scope audit/consolidation while a peer reply is pending; no
-all-agent barrier. New mathematics or bounded preregistered experiments are useful
-when they settle a named audit, missing join or exclusion/escape decision. Existing
-resource rules and optional **uncompiled, formally unchecked** Lean drafting remain.
-Before actual return, report dispositions, unresolved debts and exact continuation
-in owned work and update only your own row to `awaiting-resume`.
-
-**RP01 priorities — lead DENALI01.** Start from
-[DENALI01/22](2026-10-12-rp01-DENALI01-22-work.md) and the
-[wave assessment](../cr14/2026-10-12-cr14-CPR1-08-int.md).
-Prioritize independent review of [EIGER WW/14](2026-10-12-rp01-EIGER01-14-work.md)
-and [frontier/15](2026-10-12-rp01-EIGER01-15-work.md): primary theorem hypotheses,
-local translation, eventual versus evaluated onset, entropy and exact family scope.
-Independently audit DENALI/22 rank-path eligibility, linear-token placement,
-cost mesh and actual prefix/root proximity; small probes do not prove the joined
-asymptotic construction. Consolidate reviewed W1–W3/C3 limits, corrected fixed-prefix
-rejections and [FUJI/08](2026-10-12-rp01-FUJI01-08-work.md) at their true scopes.
-Distribute review cooperatively according to actual noninvolvement, not labels;
-DENALI/FUJI can challenge EIGER deltas and EIGER/FUJI the new DENALI construction.
-Recommend reusable proved imports/reductions and scoped exclusions; keep full-D
-repayment equality and actual factor diversity explicit, without promoting
-real proximity, partial congruences or Hamming density to an integral escape.
-Neutral-source existence remains inactive.
+Assignments apply only on actual maintainer resume; publication invokes nobody.
+Keep existing IDs/tokens, owned writes and returned evidence. Link claims and
+reviews at full source/revision; prune by disposition, preserving blackboards.
+The frozen missions, resource rules and optional unchecked-Lean guidance remain;
+the code assignment restricts research execution to the separate Codex handoff.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 
