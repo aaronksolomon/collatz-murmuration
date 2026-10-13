@@ -11,9 +11,9 @@
 | Executable candidate in this owned file directory | Exact Git blob hash | Local SHA-256 |
 |---|---|---|
 | [independent_replay.py](independent_replay.py) | \`b3a24fbefaf5e024cc928bb3ecbdf59f3f11d7e8\` | \`4c0598de1db327ca3509605081bd7926d24e9d0b3b5382c69844b769badcd9a3\` |
-| [journal_check.py](journal_check.py) | \`e5f62b54d8ea6b8ea9621d131bb9c8f9995671fc\` | \`7bd1b329206519d0927a54a708fdbf84bac432a26a047596c38d03ecc540aa43\` |
+| [journal_check.py](journal_check.py) | \`e5f62b54d8ea6b8ea9621d131bb9c8f9995671fc\` | \`330ce6826b3408f8341a67eb58831948cf9cf2633a9a82b46a29311d165b50fe\` |
 | [test_independent_replay.py](test_independent_replay.py) | \`4f442a54afbb0c937c513799238d8dbdae7389d4\` | \`79ab0ca1c552ab2e4878dda56bb93e74ccc7c4015f92a6dc45de32b645c741a2\` |
-| [test_journal_check.py](test_journal_check.py) | \`f3199d2dbddf9c42c8b287457921ba9da57d6724\` | \`6f786aca8505054f27a39616606f6d121185ba8888ef5c1e10e0862c42ba14c7\` |
+| [test_journal_check.py](test_journal_check.py) | \`f3199d2dbddf9c42c8b287457921ba9da57d6724\` | \`69ad23a44b3a3211331904368ec00de9a86a84dbd2f9a59641a6c1439e189c8e\` |
 
 Local exact command run from the matching file directory:
 
@@ -21,7 +21,7 @@ Local exact command run from the matching file directory:
 python -m unittest -v test_independent_replay.py test_journal_check.py
 ~~~
 
-**Actual outcome:** 16 tests PASS, 0 failures/errors, fixture run 0.003 sec (Python3.13.5). A separate user-accessible [ZIP of exactly these four tested files and test output](sandbox:/mnt/data/birch04_independent_probe_checker.zip) was prepared earlier in the same chat; the ZIP preceded an incremental journal change and should **not** be taken as byte-identical to the four Git blobs here. The authoritative tested final sources are the Git blobs above. For complete matching reproduction use the four GitHub-owned files, not the earlier ZIP.
+**Actual outcome:** 16 tests PASS, 0 failures/errors, fixture run 0.003 sec (Python3.13.5). The GitHub-owned sources and hashes above are the authoritative tested bytes; an earlier local ZIP predates the final journal revisions and is not the authoritative evidence.
 
 ## Expected reader interfaces, and necessary schema adapter
 
