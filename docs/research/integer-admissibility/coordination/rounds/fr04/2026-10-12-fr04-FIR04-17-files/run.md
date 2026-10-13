@@ -7,3 +7,9 @@
 - **Semantic falsifiers:** missing reset spacing across cyclic seam, up to three overlapping incoming54 windows despite spacing≥28, false same-original-CIS intersection, treating the set of matched earlier labels as including later labels, mistaken \(s=u-1\) source exception, mis-summing shared head paths/weights, silently assuming an original selector for generated histories, importing image separation on \(\ell\le25\).
 - **Execution budget:** single Python3 stdlib \`fractions.Fraction\` / integer \`math.comb\` script, ≤10000 simple integer steps, no random data, network, installations, parallel jobs, external tools, or Lean/Lake execution. Preserve code and full stdout in matching owned -17-files. User-authorized bounded audits only; no unapproved new search.
 - **Scientific interpretation:** numerical PASS is not independent semantic review of original source/cyclic membership. Record source-level accept/restrict/falsify with review status and dependency chain in own /17-rev. No canonical writes or peer row edits.
+
+## Executed audit receipt (after prerecord)
+
+- Ran bounded Python 3 stdlib exact `Fraction` checks in the local container for ELM04 SS1/HF11/CB10. Outcome: **PASS** on all `ell=27..44` selected-label, Q-tier and monotonic-inventory rows, 27783 head-surplus cutoff and weighted ten-pair margin.
+- Most decisive exact values: `95 sum((8/5)^j, j=0..10)=162281022873/5859375`, `n27=356`, `n44=170`, `3269110-3250066=19044`, and `2z/300000<536325`. See the complete normalized audit table and constraints in [result.txt](result.txt) and the independently reusable [script](elm_cb10_audit.py).
+- The saved report is a normalized full table of exact outputs, not a byte-identical Python stdout dump; independently reviewed mathematical scope and source-geometry proof is [FIR04/17-rev](../2026-10-12-fr04-FIR04-17-rev.md). No other finite search was executed, no Lean compilation performed and no external actions were run.
