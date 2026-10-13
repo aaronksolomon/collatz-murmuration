@@ -1,0 +1,48 @@
+# BIRCH04/27: independent ELM04/10 SS1/HF11/CB10 finite audit
+
+Status: PASS; preregistered exact standard-library Python Fraction/integer calculation, no cycle sampling.
+Inspected primary ELM04/10 blob: 463144ca684b5d364c08abd7e58ac8cb1ed72dae.
+Repository replay source: elm10_audit.py (mathematically identical assertions to the
+locally executed checker; formatting/metadata differ, so no byte-identical hash claimed).
+
+HF11:
+  95 * sum_(j=0..10) (8/5)^j = 162281022873/5859375 = 54093674291/1953125
+  27695 < value < 27696; 27783 - 53 - 34 = 27696.
+  universal early-source bound ceil(27783/2)=13892.
+  uniform late hard-low mass strict lower = 30776521/8704 (>3535).
+  ell>=12 late hard-low mass strict lower = 133083337/8704 (>15289).
+  Q_50m=floor((u-1)/50000000)=2750, Q_20m=6876.
+  corresponding parity matching weight >392 and >4206; counts at least 393 and 4207.
+
+CB10:
+  H8 captured original source strict lower W > 8732286107/2176.
+  s<8000000 captured 47-gap deletion: ceil(8000000/47)=170213.
+  Q=0,1,2 captured word-source loss <= 39 + 38*44 + 36*990 = 37351.
+  total actual 54-window surplus <=2z=160897498610; 2z/300000 <536325.
+  retained one-original-source strict lower W > 7113583643/2176
+    = 3269110 + 283/2176 > 3269110.
+  s>=8000000 and C_s^-<=300000 => attained head surplus
+    Gamma >= floor(7*8000000/12)-34-9-300000 = 4366623.
+  finite enumeration Q>=3 earlier (r,Q) labels with R>=47:
+  ell : count, old positive terms, appended term
+  27:356,28,20    28:348,29,20    29:339,30,20
+  30:329,31,19    31:317,32,19    32:304,31,18
+  33:291,30,18    34:279,30,18    35:267,29,17
+  36:255,28,17    37:244,28,16    38:232,27,16
+  39:221,26,16    40:211,26,15    41:200,25,15
+  42:190,24,14    43:180,24,14    44:170,23,14
+  Exact recurrence n_(ell+1)=n_ell-A_ell+b_ell verified on all ell27..43;
+  A_ell >=24, b_ell <=20, hence monotone strictly decreasing.
+  S=sum_(h=0..9)2^-h = 1023/512.
+  907337+224*9*356 = 1625033.
+  strict no-ten matching upper = 1625033 * 1023/512
+     = 1662408759/512 < 3250066 < 7113583643/2176.
+  exact retained minus forbidden no-ten bound
+     = 193385669/8704 > 0.
+  Thus original same-source conditioning and independently reviewed matching
+  imply 10 earlier-label inversion pairs, conditional on the genuine cycle.
+
+Scope: number-theoretic source population inclusion and map/image uniqueness still
+require human semantic review; this audit checks arithmetic only. Short selected 1..25,
+captured 26, and any strict occupied-return weight upper remain unproved by CB10.
+No Lean execution or new original integer-cycle construction.
