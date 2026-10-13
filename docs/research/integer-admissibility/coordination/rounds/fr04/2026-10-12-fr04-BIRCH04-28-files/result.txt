@@ -1,0 +1,65 @@
+# BIRCH04/28 independent ASPEN04 CELLPAIR exact finite arithmetic audit
+
+Status: PASS, one preregistered five-row exact Fraction/integer audit.
+Primary source ASPEN04/11 exact blob 157a6dd1f1021dc2dad920673536778ee25f904e.
+Executed local script SHA256: 0580a333b002825551c644d19c33ebde2da1600ac7299db319330ddbb00af4fc.
+Executed local JSON SHA256: 56fb4a242269365bb635f31a3416a5caa2889eeb872bf9f012a7202e61be842c.
+Published matching checker has the same mathematical assertions; do not infer byte-hash identity from text formatting.
+
+u=137528045312; z=80448749305; S10=1023/512; 56 cells; 1120 fixed-height/cell/parity slots.
+Width check: 3*(53z-31u) + 15*(24u-41z) + 38*(12z-7u) = u;
+source-widths (a,b,a+b)=(414308493, 2274365983, 2688674476);
+50*(a+b)<u. q-width only, NOT chronological time width.
+
+For every row:
+  m-th true head cutoff tau=2^(m-1)+30;
+  Q_T=floor((u-1)/T);
+  D_cell =90+3*tau+56*(1023/512)*(1+Q_T);
+  near later-weight strictly > M-D_cell;
+  one matching in one fixed (h,55-cell,parity) later weight strictly > (M-D_cell)/1120.
+  An integer pair count is at least floor((M-D_cell)/1120)+1 when positive.
+
+1. Entire original selected A_ell, one actual ell1..44:
+  m20; tau524318; T4000000; Q_T34382;
+  deleted weight D_cell=346891479/64;
+  near later weight >3440044857/1088;
+  one matching later weight >3440044857/1218560;
+  >=2824 endpoint-disjoint true integer pairs in one h/55-cell;
+  both actual head-to-incoming ancestor surplus Gamma >=L_k+917503.
+
+2. Original ELM hard union, one actual ell1..44:
+  m10; tau542; T1000000000; Q_T137;
+  D_cell=549021/32;
+  near later weight >21308477/1088;
+  one matching later weight >21308477/1218560;
+  >=18 true one-cell/h actual pairs;
+  both actual Gamma>=L_k+895.
+
+3. Selected ell25, original Q>=3:
+  m19; tau262174; T20000000; Q_T6876;
+  D_cell=99589365/64;
+  near later weight >7529450987/8704;
+  one matching later weight >7529450987/9748480;
+  >=773 true one-cell/h physical pairs;
+  both actual Q>=3, Gamma>=L_k+458751.
+
+4. Same original ell25 Q>=3, alternative stronger head cutoff:
+  m20; tau524318; T20000000; Q_T6876;
+  D_cell=149921013/64;
+  near later weight >684346859/8704;
+  one matching later weight >97763837/1392640;
+  >=71 one-cell/h true physical pairs;
+  both actual Q>=3, Gamma>=L_k+917503.
+
+5. Selected actual ell26..44, original Q>=3:
+  m20; tau524318; T4000000; Q_T34382;
+  D_cell=346891479/64;
+  near later weight >8467384893/4352;
+  one matching later weight >8467384893/4874240;
+  >=1738 true one-cell/h physical pairs;
+  both actual Q>=3, Gamma>=L_k+917503.
+
+All five exact source displayed fractions, clocks, row scopes and pair thresholds verified.
+No row combines separate populations, and no independent head-surplus charge is added.
+These are necessary consequences if an original genuine cycle exists. No occupied
+integer-return weighted upper, globally realized cycle or target exclusion proved.
