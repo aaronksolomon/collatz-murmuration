@@ -1,0 +1,8 @@
+FIR04 independent LCLOCK/CELLPAIR audit 2026-10-12. Source ASPEN04/11 blob 157a6dd1f1021dc2dad920673536778ee25f904e.
+q width dmax 2688674476, u-50*dmax=3094321512 >0. 56 cells in q-space (NOT chronological time), 10 heights, 2 match parity ->1120.
+original: m=20 tau=524318, T=4000000 Q=34382, loss=346891479/64, W_near>3440044857/1088, single_matching_weight>3440044857/1218560, min_pairs=2824, gamma>=L_k+917503
+ELM union: m=10 tau=542, T=1000000000 Q=137, loss=549021/32, W_near>21308477/1088, single_matching_weight>21308477/1218560, min_pairs=18, gamma>=L_k+895
+Q3 ell25 m19: m=19 tau=262174, T=20000000 Q=6876, loss=99589365/64, W_near>7529450987/8704, single_matching_weight>7529450987/9748480, min_pairs=773, gamma>=L_k+458751
+Q3 ell25 m20: m=20 tau=524318, T=20000000 Q=6876, loss=149921013/64, W_near>684346859/8704, single_matching_weight>97763837/1392640, min_pairs=71, gamma>=L_k+917503
+Q3 ell26..44: m=20 tau=524318, T=4000000 Q=34382, loss=346891479/64, W_near>8467384893/4352, single_matching_weight>8467384893/4874240, min_pairs=1738, gamma>=L_k+917503
+PASS five Fraction rows, cell geometry, 0..100 integer-H finite test of grouped LC price bound. Analytic semantic proof checked in FIR04/18-rev; a finite H test is not a uniform theorem.
