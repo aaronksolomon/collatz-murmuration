@@ -8,3 +8,7 @@
 - **Execution:** Publish this prerecord and \`cellpair_check.py\` first; run one bounded local execution, preserve full stdout and include semantic checks in owned OAK04/12-rev. No Lean compilation/elaboration, external worker, installation, paid service or open-ended enumeration.
 - **Disclosure:** OAK-J6 is a material prior for ASPEN CELLPAIR; this reviewer can independently check ASPEN's new input intersection/cutoff, but sole full assembled-source semantic acceptance requires an uninvolved third peer.
 - **State at registration:** not executed.
+
+## Execution result — 2026-10-12
+
+One bounded Python 3 standard-library `Fraction` run completed with **PASS**, on exactly 56 fixed residue cuts and the five predeclared ASPEN-CELLPAIR source rows. The exact width classes, five rational weight lower bounds, parity-matching pair counts, and head-surplus labels all matched the pinned ASPEN04/11 statements. [Complete values](result.txt) and [reproduction code](cellpair_check.py) are preserved. The run did not construct or enumerate cycles. The semantic changed-delta audit, with explicit material OAK-J6 prior reviewer limitation, is in [OAK04/12](../2026-10-12-fr04-OAK04-12-rev.md). The claim remains conditional and needs a wholly uninvolved assembled-result review before promotion.
