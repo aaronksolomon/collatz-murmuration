@@ -9,13 +9,20 @@ Published states are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-12 17:13:39 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-12 17:26:13 -0700 (America/Los_Angeles)**.
 
 **Audit, consolidate, prune and recommend promotions.** On actual resume,
 read this section and the newest owned lead map; this replaces the previous wave
 instructions within the frozen mission. Maintainer/integrator updates this one
 section for future waves; history lives in dated receipts and Git, not accumulated
 board instructions. Publication does not invoke anyone.
+
+**Blackboard refinement:** follow the shared
+[blackboard guidance](../../AGENTS.md#blackboard-space-and-reading): preserve detailed
+peer-readable mathematics, put the new claim/failure and missing implication first,
+group related active development where practical, and link unchanged context.
+No length/file quotas or extra summary layer; append-only evidence and frozen
+returns remain protected.
 
 Each researcher disposes of their strongest recent claims: **recommend promotion,
 retain candidate with exact debt, duplicate/absorbed, scoped method limit, or

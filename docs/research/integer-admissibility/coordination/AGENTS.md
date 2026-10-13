@@ -95,6 +95,26 @@ next checkpoint. Acceptance is commitment, not dispatch/proof/permission. Peers
 cannot edit others' rows or invoke instances. Cross-round handoffs keep exact
 domain, root/witness, population, review status and missing transfer explicit.
 
+## Blackboard space and reading
+
+Keep ample owned mathematical blackboard space available for peers to inspect;
+there are no word/file quotas or mandatory extra summary/companion layer.
+After the required source/status header, open with a short orientation: new
+claim or failure, scope/status and exact missing implication; detailed proofs,
+attempts and counterexamples follow without an artificial length limit.
+
+Where practical, append related development to an active owned work file rather
+than splitting every intermediate step into a new document. Published proof
+entries/evidence remain append-only, returned text frozen, and corrections use
+successors as above. Publication at material checkpoints still applies.
+Link unchanged context and accepted derivations at exact source/revision; retain
+all hypotheses and argument needed for independent checking. Beyond required
+headers, repeat startup/resource accounts only when something relevant changes.
+Make the current frontier easy to find in the lead's existing map: strongest
+argument, adversarial challenge and remaining debt with direct source links.
+Preserve useful failed attempts that expose surviving freedom; prune repetition
+by disposition, not by deleting evidence or shrinking necessary mathematics.
+
 ## Claims, comparison and review
 
 Keep claim, hypotheses, domain, quantifiers and status together; distinguish
