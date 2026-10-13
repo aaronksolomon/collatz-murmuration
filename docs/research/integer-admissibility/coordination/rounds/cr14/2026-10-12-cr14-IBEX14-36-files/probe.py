@@ -260,6 +260,11 @@ def feasibility(config: dict[str, Any]) -> dict[str, Any]:
     raw = intersect_cylinder(cylinder, v["lower"], v["upper"])
     lo, hi = v["lower"], v["upper"]
     notes: list[str] = []
+    if v["scope"] == "explicit_source_word" and not geo.physical_caps_licensed:
+        notes.append("explicit CR original source must be canonically rooted, legal and positive D")
+        return {"status": "unlicensed_source_word", "raw_count": raw.count, "count": 0,
+                "cylinder": cylinder, "geometry": geo, "notes": notes,
+                "lower": lo, "upper": hi, "first": None, "values": ()}
     if v["require_root_cap"]:
         if not geo.physical_caps_licensed:
             notes.append("requested root cap is not licensed by legal positive-D word")
