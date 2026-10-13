@@ -1,0 +1,32 @@
+FR04 exact finite audit: ELM-CB10/HF11, ASPEN-CELLPAIR
+HF11 duration rational: 54093674291/1953125 vs stated: 54093674291/1953125 strict 27695<rational<27696: True
+HF11 all-length low-branch exact lower: 30776521/8704
+ELM CB10 labels ell / n_Qge3 / lowQcomplete count:
+27 356 14673
+28 348 15285
+29 339 16307
+30 329 16927
+31 317 17490
+32 304 18548
+33 291 19109
+34 279 19602
+35 267 20684
+36 255 21165
+37 244 21567
+38 232 22661
+39 221 23041
+40 211 23331
+41 200 24425
+42 190 24683
+43 180 24840
+44 170 25922
+CB10 exact mass lower: 7113583643/2176 forbidden matched/unmatched upper: 1662408759/512 positive gap: 193385669/8704
+ASPEN 56 source-q cell spectrum: (2688674476, 2274365983, 414308493) max_width/u: 672168619/34382011328
+ASPEN CELLPAIR five exact rows:
+ALL20 theta= 524318 T= 4000000 Q_T= 34382 L= 3440044857/1088 claim= 3440044857/1088 pairs= 2824
+HARD10 theta= 542 T= 1000000000 Q_T= 137 L= 21308477/1088 claim= 21308477/1088 pairs= 18
+Q3_ELL25_M19 theta= 262174 T= 20000000 Q_T= 6876 L= 7529450987/8704 claim= 7529450987/8704 pairs= 773
+Q3_ELL25_M20 theta= 524318 T= 20000000 Q_T= 6876 L= 684346859/8704 claim= 684346859/8704 pairs= 71
+Q3_ELL26_44_M20 theta= 524318 T= 4000000 Q_T= 34382 L= 8467384893/4352 claim= 8467384893/4352 pairs= 1738
+GNP6 weighted target 73392 distinct from matching cardinality; no capacity upper verified.
+PASS exact arithmetic only; semantic target inclusion and attained capacity remain separate.
