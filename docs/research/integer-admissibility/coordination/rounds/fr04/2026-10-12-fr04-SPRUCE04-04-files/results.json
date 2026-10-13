@@ -1,0 +1,77 @@
+{
+  "status": "pass",
+  "scope": "finite rational arithmetic for pinned source formulas only",
+  "head_duration_bound": "54093674291/1953125",
+  "HF11_low": "30776521/8704",
+  "HF11_low_ell12plus": "133083337/8704",
+  "CB10_ell27_mass_lower": "7113583643/2176",
+  "CB10_max_earlier_labels": 356,
+  "CB10_weight_under_nine": "1662408759/512",
+  "pair_rows": [
+    {
+      "name": "entire",
+      "m": 20,
+      "tau": 524318,
+      "span": 4000000,
+      "q": 34382,
+      "strict_later_weight": "3440044857/1088",
+      "forced_pairs": 2824
+    },
+    {
+      "name": "hard_union",
+      "m": 10,
+      "tau": 542,
+      "span": 1000000000,
+      "q": 137,
+      "strict_later_weight": "21308477/1088",
+      "forced_pairs": 18
+    },
+    {
+      "name": "ell25_Q3_weak",
+      "m": 19,
+      "tau": 262174,
+      "span": 20000000,
+      "q": 6876,
+      "strict_later_weight": "7529450987/8704",
+      "forced_pairs": 773
+    },
+    {
+      "name": "ell25_Q3_strong",
+      "m": 20,
+      "tau": 524318,
+      "span": 20000000,
+      "q": 6876,
+      "strict_later_weight": "684346859/8704",
+      "forced_pairs": 71
+    },
+    {
+      "name": "ell26plus_Q3",
+      "m": 20,
+      "tau": 524318,
+      "span": 4000000,
+      "q": 34382,
+      "strict_later_weight": "8467384893/4352",
+      "forced_pairs": 1738
+    }
+  ],
+  "n_labels_by_ell": {
+    "27": 356,
+    "28": 348,
+    "29": 339,
+    "30": 329,
+    "31": 317,
+    "32": 304,
+    "33": 291,
+    "34": 279,
+    "35": 267,
+    "36": 255,
+    "37": 244,
+    "38": 232,
+    "39": 221,
+    "40": 211,
+    "41": 200,
+    "42": 190,
+    "43": 180,
+    "44": 170
+  }
+}

@@ -16,3 +16,10 @@
 
 ## Outcome
 Pending execution; no research run preceded this committed prerecord.
+
+## Completed R1
+
+- Outcome **PASS**, process exit 0, original 45-second limit unchanged. Executed local code Git SHA \`070d6dfd2eed47848953c15aa20f3820112e4104\` matched the preregistered published blob; local output is 1,622 bytes, Git blob expected \`fac18a8732fd028944a29829725b3dde10314727\`.
+- Exact verified domains: 18 consecutive \(\ell=27..44\) high-\(Q\) earlier-label inventories and all five ASPEN one-source-set matched later-weight rows. All HF11/CB10 constants and the 356-label, \(3269110\) lower and strict upper comparisons passed.
+- [results.json](results.json) preserves the full exact arithmetic output; standard stderr was empty. No timeout, root/orbit enumeration, gap-word generator, rerun or resource expansion.
+- This is **finite arithmetic support only**, not semantic proof of original-source membership or any positive cycle or genuine connector. The separately authored independent semantic audit is in the matching SPRUCE04/04 review entry.
