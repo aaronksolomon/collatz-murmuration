@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "case_id": "bison14-c1-canonical-root-cap-prefix-11",
+  "word_source_scope": "finite_control",
+  "source_revision": "docs/research/integer-admissibility/coordination/rounds/cr14/2026-10-10-cr14-BISON14-02-work.md@369f9f5f10d2cdee7209b6b6d0c685d2581aa940",
+  "root_phase": 0,
+  "word_exponents": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    2,
+    3,
+    1,
+    1,
+    2,
+    1,
+    3,
+    1,
+    3
+  ],
+  "protected_prefix_steps": 2,
+  "seed_interval": {
+    "low": "1",
+    "high": "107",
+    "interpretation": "finite_control_declared_small_root_range_not_hard_basin"
+  },
+  "require_root_cap": true,
+  "minimum_odd_state": null,
+  "seed_selection": "all_or_report_infeasible",
+  "assigned_comparison_states": [
+    47,
+    71,
+    107,
+    161,
+    121,
+    175,
+    263,
+    395,
+    593,
+    445,
+    167,
+    251,
+    377,
+    283,
+    221,
+    83,
+    125
+  ],
+  "trace_policy": "full",
+  "limits": {
+    "max_seeds": 64,
+    "max_total_odd_steps": 2000,
+    "max_odd_steps_per_seed": 120,
+    "max_wall_seconds": 300,
+    "max_state_bits": 256
+  }
+}
