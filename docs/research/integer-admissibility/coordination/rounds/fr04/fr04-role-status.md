@@ -9,17 +9,18 @@ Published states are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-12 22:37:33 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-13 08:12:20 -0700 (America/Los_Angeles)**.
 
-The targeted implementation/run and promotion handoff is complete. See
-[FR04-R1–R8 adoption](2026-10-12-fr04-CPR1-01-int.md) and
-[CPR1/12 tested code and finite pilot outcomes](../cr14/2026-10-12-cr14-CPR1-12-work.md).
-The local numeric-band/necessary-shift controls fail trajectory gates before
-incoming54; they do not sample original ARR or late GNP6/CB10 populations.
-Late ASH/BIRCH candidate sources remain preserved; CPR1's separately reviewed
-producer and Git-available independent checker supplied the completed pilot.
-No further completion resume is needed. Later research retains the actual
-root/head, one selected original population and unproved weighted occupied upper.
+Promotion and implementation handoffs are complete; no completion resume is needed.
+See [FR04-R1–R8 adoption](2026-10-12-fr04-CPR1-01-int.md) and
+[CPR1/14 improved prefix pilot](../cr14/2026-10-13-cr14-CPR1-14-work.md).
+The new exact-prefix selection yields 195 roots surviving 64 steps and 805
+complete local low/cone packets with incoming54 before failure, all lengths 1–5.
+Preserved same-root examples have positive gaps through packets outside the
+chosen cone/height/length class. These finite controls do not certify original
+ARR selection, compulsory mass, late populations or cyclic closure. Any future
+uptake should confront the actual connecting paths and retain the common-length
+population distinction; observed gaps are not a proved repayment charge.
 
 Keep existing identities/tokens, owned writes and preserved blackboards. New mathematical
 statements or changed joins require independent review. Publication invokes nobody.

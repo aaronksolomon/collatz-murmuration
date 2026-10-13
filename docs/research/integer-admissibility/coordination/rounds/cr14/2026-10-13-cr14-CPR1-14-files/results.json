@@ -1,0 +1,65 @@
+{
+  "recovery_pairs": 3472,
+  "positive_recovery_gap_pairs": 3,
+  "recovery_pairs_with_both_incoming54": 616,
+  "verdict": "independent_exact_replay_PASS",
+  "mode": "strict",
+  "attempts": 195,
+  "rejected": 0,
+  "traces": 195,
+  "odd_steps": 14785,
+  "first_failure_phase_min": 65,
+  "first_failure_phase_max": 124,
+  "complete_local_packets": 3670,
+  "locally_cone_lowheight_packets": 3667,
+  "eligible_with_incoming54": 805,
+  "incomplete_packets": 195,
+  "source_claim": "finite necessary-condition controls, no original ARR membership",
+  "prefix_replayed_roots": 195,
+  "valid_incoming54_packets": 805,
+  "positive_gaps_before_failure": 3,
+  "positive_gaps_both_incoming54_before_failure": 2,
+  "selection": {
+    "attempted_extensions": 110501,
+    "depth": 64,
+    "elapsed_seconds": 1.4159944579005241,
+    "endpoint_discarded": 0,
+    "retained_cylinders": 195,
+    "seeds": 195,
+    "status": "completed_bounded_beam"
+  },
+  "incoming54_ell_counts": {
+    "1": 507,
+    "2": 184,
+    "3": 77,
+    "4": 30,
+    "5": 7
+  },
+  "same_length_incoming54_pairs": {
+    "1": {
+      "pairs": 336,
+      "positive_gap_pairs": 85,
+      "max_gap": 22
+    },
+    "2": {
+      "pairs": 71,
+      "positive_gap_pairs": 40,
+      "max_gap": 39
+    },
+    "3": {
+      "pairs": 14,
+      "positive_gap_pairs": 8,
+      "max_gap": 54
+    },
+    "4": {
+      "pairs": 1,
+      "positive_gap_pairs": 1,
+      "max_gap": 2
+    },
+    "5": {
+      "pairs": 0,
+      "positive_gap_pairs": 0,
+      "max_gap": null
+    }
+  }
+}

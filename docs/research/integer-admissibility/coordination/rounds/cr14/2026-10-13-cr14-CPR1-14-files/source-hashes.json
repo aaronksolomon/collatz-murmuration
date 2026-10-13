@@ -1,0 +1,9 @@
+{
+  "python": "3.12.4 (main, Jul 25 2024, 22:11:22) [Clang 18.1.8 ]",
+  "sources": {
+    "docs/research/integer-admissibility/coordination/rounds/cr14/2026-10-13-cr14-CPR1-14-files/audit.py": "644637cc98f3d8dd9a3ce3e35f1990a26c6aacdead97e9c5d80dc61a4101b3e2",
+    "docs/research/integer-admissibility/coordination/rounds/cr14/2026-10-13-cr14-CPR1-14-files/test_prefix.py": "a2465c3cf12a391f87a3181335859f82ce8832015a31d130fdc4266d28c08b96",
+    "docs/research/integer-admissibility/coordination/rounds/cr14/2026-10-13-cr14-CPR1-14-files/select_prefix.py": "a86132fad267d918cba306e497c69798b133d2f5a1a2e7292d47ec7cf667d690",
+    "docs/research/integer-admissibility/coordination/rounds/cr14/2026-10-12-cr14-CPR1-12-files/fr_probe.py": "4599dd92e2dd550c0a623fa9c84375e10b9c17a356e180e5c2da47fce4531fa7"
+  }
+}
