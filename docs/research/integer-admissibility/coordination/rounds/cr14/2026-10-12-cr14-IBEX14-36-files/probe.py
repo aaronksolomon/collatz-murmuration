@@ -128,7 +128,8 @@ class WordGeometry:
     def cap_numerator(self, phase: int) -> int:
         if not self.physical_caps_licensed or not 0 <= phase < self.u:
             raise ValueError("not a licensed original-phase physical cap")
-        assert self.mechanical_rho is not None  # narrow local optional, no validation via assert
+        if self.mechanical_rho is None:
+            raise ValueError("physical numerator unavailable")
         return (1 << (self.heights[phase] + 1)) * self.mechanical_rho
 
 
@@ -199,6 +200,8 @@ def validate_config(config: dict[str, Any]) -> dict[str, Any]:
         raise ValueError("total odd transitions exceed first-pilot ceiling")
     if not 1 <= per <= MAX_PILOT_PER_SEED:
         raise ValueError("per-seed odd transitions exceed first-pilot ceiling")
+    if per < prefix or total < prefix:
+        raise ValueError("time ceilings must permit at least one full protected prefix")
     if not 1 <= wall <= MAX_PILOT_WALL_SECONDS:
         raise ValueError("wall seconds exceed first-pilot ceiling")
     if not 1 <= state_bits <= 32768:
@@ -264,7 +267,8 @@ def feasibility(config: dict[str, Any]) -> dict[str, Any]:
                     "cylinder": cylinder, "geometry": geo, "notes": notes,
                     "lower": lo, "upper": hi, "first": None, "values": ()}
         # x*D < mechanical_rho, exact strict cap at root.
-        assert geo.mechanical_rho is not None
+        if geo.mechanical_rho is None:
+            raise ArithmeticError("licensed root cap numerator unavailable")
         hi = min(hi, (geo.mechanical_rho - 1) // geo.determinant)
         notes.append("strict canonical root cap intersected; not automatic for finite path")
     if v["minimum_odd_state"] is not None:
