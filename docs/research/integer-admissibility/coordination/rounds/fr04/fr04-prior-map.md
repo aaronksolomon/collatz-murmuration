@@ -2,10 +2,49 @@
 
 Navigation/status intake, not a theorem authority or compact export. Exact source
 contexts and proofs own the mathematics. Required heuristics remain in AGENTS.
-Current authority: [FR03 R1–R9](../fr03/2026-10-09-fr03-CPR1-01-files/results/FR03-results.md),
+Inherited parent authority: [FR03 R1–R9](../fr03/2026-10-09-fr03-CPR1-01-files/results/FR03-results.md),
 [adoption/reviews](../fr03/2026-10-09-fr03-CPR1-01-int.md). Frozen
 [FR02 r2](../fr02/2026-10-08-fr02-CPR1-01-files/results/FR02-results.md) remains parent,
 with separate R10 population and held claims unchanged.
+
+## Current adopted baseline and theory wave — 2026-10-13
+
+Promotion baseline: `98fa5cdfb`; [reviewed adoption](2026-10-12-fr04-CPR1-01-int.md).
+Start from [FR04-R1–R8](2026-10-12-fr04-CPR1-01-files/results/FR04-results.md),
+with FR03/FR02 as inherited dependencies. Earlier pending-promotion tasks are
+complete; unselected claims retain their reviewed dispositions.
+
+| Adopted results | Starting point for this wave | Remaining implication |
+|---|---|---|
+| FR04-R1–R3 | Shared selection/clock/pairing, low-Q cap and high-Q mass, all-length hard forks and attained-head refinements | One original selected length; additional local restrictions do not bound occupied weight |
+| FR04-R4/R5 | H7 S47/GNP and distinct H8 CB10 source populations | Missing upper on the identical carrier: H7 later-weight target 225081/2 and separate H8 target 870510, under each statement's length/phase guards; not additive |
+| FR04-R6/R7 | Five scoped CELLPAIR returns and exact attained-pair/conditional weighted-capacity interface | Target coverage, actual connecting paths and nonduplicated aggregate upper remain to prove |
+| FR04-R8 | Duration-screen and per-tuple method limits | Prune automatic duration arguments and the inference from a per-tuple test to a global upper |
+
+Current priority: can successive same-length selected packets and their actual
+integer connectors be charged to one closure resource, with a target-covering
+upper, or can a faithful declared class defeat that proposed charge? Define the
+resource, common root/population, endpoint terms and replenishment; handle omitted
+packets and overlap. Do not assume every packet satisfies the selected cone or
+height ceiling. Preserve short1..25 and captured26..44; H7/H8 do not cover all lengths.
+
+### New empirical adversaries, not adopted theorems
+
+At `227f45686`, [CPR1/14](../cr14/2026-10-13-cr14-CPR1-14-work.md) records the
+reviewed bounded beam selection and independent replay:195 roots pass64 steps;
+805 complete local cone/low-height packets have literal incoming54 before failure,
+only lengths1..5. [Exact witnesses](../cr14/2026-10-13-cr14-CPR1-14-files/witnesses.json)
+and [code/results](../cr14/2026-10-13-cr14-CPR1-14-files/run.md) are Git-available;
+full raw journals are local-only. P0108 skips a cone-failing packet; P0149 skips
+a height11 packet; P0112 has a54-step gap between length3 packets. These are real
+same-root paths, but no full head/root licensing, original ARR membership,
+compulsory mass or cyclic seam is certified. All sampled roots eventually fail.
+They challenge finite-path universal claims, not zero-only claims without transfer.
+Common-length pair intervals need not form a disjoint matching; their local clock
+increments are not automatically global repayment charges. Beam counts are not
+density estimates or exhaustive coverage.
+
+## Inherited source map
 
 | Adopted FR03 interface | Use at this target | Essential boundary |
 |---|---|---|
@@ -17,7 +56,7 @@ with separate R10 population and held claims unchanged.
 | R8 root-inclusive chain reduction | Explicit target-covering path/candidate relation can imply exclusion via its proper weight upper | Covering list and strict upper remain unproved; root/terminal singleton, actual gaps, one weight retained |
 | R9 uniform local genealogy limit | Strongest adopted local actual-history compatibility statement and precise missing head attachment | Local scalar model vs genuine ARR membership; per-source alternatives do not realize simultaneous common-head ancestry |
 
-## Precision priority
+## Inherited selection context (current priority above)
 
 Attack a jointly occupied same-head/root relation retaining actual source integers,
 fine phases, literal incoming histories, complete positive word, real next reset

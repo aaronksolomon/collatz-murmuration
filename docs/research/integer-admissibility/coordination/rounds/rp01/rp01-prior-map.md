@@ -6,6 +6,33 @@ Main authoritative source:
 [RBN-R1–R12](../../../direct-exclusion/reciprocal-band-norm/results/reciprocal-band-norm-results.md).
 Its setup imports wall-unification and constrained-rho sources at exact scopes.
 
+## Current adopted baseline and theory wave — 2026-10-13
+
+Promotion baseline: `98fa5cdfb`; [reviewed adoption](2026-10-12-rp01-CPR1-02-int.md).
+Start from [IATI-R1–R6](../../../results/IA-temporal-information-results.md) with
+the RBN/positive legal geometry sources below as dependencies. DENALI01/31 and
+HERON14/21 assembly work is complete; earlier pending-review rows are historical.
+
+| Adopted results | Starting point for this wave | Remaining implication |
+|---|---|---|
+| IATI-R1/R2 | Temporal/local cylinder capacity and same-index Hamming separation | Integer injection requires distinguished original full-D attainment and exact source hypotheses |
+| IATI-R3/R4 | Eventual Wu–Wang/entropy transfer and conditional support footprint | Eventual onset is unevaluated; finite14.3 bound retains its scope; support/complexity alone does not force excessive physical cost |
+| IATI-R5 | Distinct temporal-sheet and rank-parity-sheet limits, including the regular greedy path | Do not conflate the two sheet models or extrapolate regular-path rejection to irregular subsets |
+| IATI-R6 | Legal Knight-rank geometry and ordered positive costs | Cost proximity and finite integer prefixes do not supply full-D repayment |
+
+Current priority: bridge the strongest arithmetic demand to excessive positive
+cost on the same legal object, or construct a faithful irregular dense/nonunit
+family defeating the precisely declared method. Keep original full-D, primitive/
+coprime, coefficient-unit and physical-versus-Knight-height guards explicit.
+Prune restated repayment identities and marginal density bounds without this join.
+
+The [FR04 connector examples](../cr14/2026-10-13-cr14-CPR1-14-work.md) may challenge
+an explicitly transferred finite-path cost claim. Their locally normalized clock
+and fixed-row packet gaps are not RBN repayment, a full-D example or a second
+budget. Establish the translation before using them; RP01 retains its own domain.
+
+## Inherited source map
+
 | Source | Retained use | Strongest-prior boundary |
 |---|---|---|
 | RBN-R1/R2 | Actual all-root reciprocal cuts and positive sliding closure measure | Neither identity bounds bridge rank, forces concentration or gives excessive Green cost |
@@ -18,7 +45,7 @@ Its setup imports wall-unification and constrained-rho sources at exact scopes.
 | [Canonical legal/Green geometry](../../../results/ia-canonical-results.md) | Positive legal bridge, weighted loss and operator identities | Signed polynomial/source response need not preserve positive legal components |
 | [IAQH](../../../results/IA-quotient-closure-results.md), [AOP product](../../../direct-exclusion/actual-orbit-packing/results/AOP-integrality-results.md) | Checked generic structural bounds and exact product compensation for proposed cross-thrust joins | Physical versus Knight/quotient height; all same-witness transfer premises required; no independent obstruction budgets |
 
-## Selection and inactive mechanisms
+## Inherited selection context and inactive mechanisms
 
 The hardest requested gain is a nonunit-aware global repayment restriction plus
 a same-bridge cost contradiction, or a faithful dense/nonunit method escape.

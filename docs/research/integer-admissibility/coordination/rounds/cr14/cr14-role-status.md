@@ -7,20 +7,25 @@ Published states are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-12 22:37:33 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-13 12:39:23 -0700 (America/Los_Angeles)**.
 
-The targeted code and promotion handoff is complete. See
-[CPR1/12 code, checks and local pilot outcomes](2026-10-12-cr14-CPR1-12-work.md)
-and [CPR1/13 reviewed adoption](2026-10-12-cr14-CPR1-13-int.md).
-AOP-R55–R58 and IAHS-R5–R8 are integrated at their exact scopes; unselected
-MC/RB/UCAP and other held deltas retain the reviewed lead dispositions.
-The finite Q27/C1 controls validate the diagnostic harness and do not sample
-hard global ordinary-integer attainment. HERON's RP01 assembly review is complete.
-No further completion resume is needed; subsequent research requires actual
-maintainer resume within the frozen mission and its same-word integer/selector gap.
+Resume the existing CR14 team under OTTER14 from adopted AOP-R55–R58 and IAHS-R5–R8.
+Focus on the missing same-word ordinary-integer incompatibility or unavoidable paid
+rejecting activation, and attack any proposed inequality with the strongest adopted
+controls. A faithful declared method escape is equally useful; do not repeat scalar
+matching or import FR04 finite paths as generic cyclic witnesses. Methods remain open.
 
-Keep existing identities/tokens, owned writes and preserved blackboards. New mathematical
-statements or changed joins require independent review. Publication invokes nobody.
+Each researcher starts a substantive attempt on the common implication; the
+existing sole lead also maintains one strongest-candidate/dependency map. Pair
+construction with an uninvolved adversarial review, compare against the updated
+adopted priors, and consolidate/prune absorbed or failed claims with exact scopes;
+retain the strongest falsifier and a broader successor. Prepare destination-specific
+promotion proposals only for independently reviewed new results. Bounded experiments
+remain allowed under existing contracts when they test a named inequality, pinning
+claim or method limit and state what outcome changes the decision; first use saved
+witnesses where applicable. More samples or restrictions alone are not the wave goal.
+Existing identities/tokens and owned status updates continue; publication does not
+resume external chats, and participant states change only on actual re-entry.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 

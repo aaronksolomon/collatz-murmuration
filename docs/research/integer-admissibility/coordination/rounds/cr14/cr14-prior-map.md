@@ -4,6 +4,30 @@ Navigation/status intake, not a theorem authority or compact export. Read exact
 source contexts and proofs by dependency; heuristics intake remains in AGENTS.
 [CR13 integration receipt](../cr13/2026-10-09-cr13-CPR1-11-int.md).
 
+## Current adopted baseline and theory wave — 2026-10-13
+
+Promotion baseline: `98fa5cdfb`; [reviewed adoption](2026-10-12-cr14-CPR1-13-int.md).
+These actual result objects supersede pending-promotion wording in earlier
+candidate maps and participant rows. Unselected claims retain their dispositions.
+
+| Adopted results | Starting point for this wave | Remaining implication |
+|---|---|---|
+| [AOP-R55–R58](../../../direct-exclusion/actual-orbit-packing/results/AOP-integrality-results.md) | Portable product/completion resource; fixed-outside integer fiber with joint moment; scalar windows and paid activation; LOC1 capacity | A resource identity or static feasible vector does not force a rejecting selector on every genuine word |
+| [IAHS-R5–R8](../../../results/IA-height-two-sparse-seam-results.md) | TWO algebraic scalar matching; M10/M11 ordinary integer moment controls; M12 curvature/repair family; mixed-slope original word cuts | Algebraic slots are not ordinary integers; moment controls do not meet exact product; selected repair families and word cuts are not unavoidable |
+
+Current priority: force a nonautomatic incompatibility or paid rejecting activation
+on one ordinary-integer word, or construct a rigorous surviving class retaining
+the exact predicates challenged. Compare every proposed cost against AOP-R55's
+existing resource before treating it as additional. Joint accounting is an angle,
+not a required representation; retain an orthogonal route through its first audit.
+
+The [FR04 prefix controls](2026-10-13-cr14-CPR1-14-work.md) are optional adversaries
+for claims covering finite positive integer paths. They are not generic cyclic
+counterexamples; the small Q27/C1 pilots likewise supply no hard-domain attainment.
+Do not substitute either panel for the strongest adopted CR14 controls.
+
+## Inherited source map
+
 | Adopted source | Use at this target | Essential boundary |
 |---|---|---|
 | [IAQH R1–R7](../../../results/IA-quotient-closure-results.md) | Exact word/root closure, quotient coordinates and inherited factor/service constraints | Same target; equivalent closure presentations are one budget; genuine cycle/basin/minimality guards retained |
@@ -14,7 +38,7 @@ source contexts and proofs by dependency; heuristics intake remains in AGENTS.
 | [IAQH R13](../../../results/IA-quotient-closure-results.md#iaqh-r13) | Strongest local physical-pin/outgoing-valuation gluing | Licensed depth, occupied odd pins and same word/phase; full test reconstructs closure. No unavoidable rejecting selector |
 | [IARR R1–R5](../../../results/IA-rare-return-results.md) | Optional literal rare-return representation | Fixed shell, fixed second-level window, sparse corrections; no growing-window/original-exponent transfer |
 
-## Precision priority
+## Inherited selection context (current priority above)
 
 Use the hardest **same-witness** survivor against the strongest rejecting joint
 condition. R4 plus exact product is currently incompatible for its all-above

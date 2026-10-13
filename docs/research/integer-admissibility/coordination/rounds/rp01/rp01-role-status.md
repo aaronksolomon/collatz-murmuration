@@ -7,18 +7,26 @@ Published states are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-12 22:37:33 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-13 12:39:23 -0700 (America/Los_Angeles)**.
 
-HERON14/21 completed the uninvolved DENALI01/31 assembly review without
-requiring an author repair. [CPR1/02 adoption](2026-10-12-rp01-CPR1-02-int.md)
-records IATI-R1–R6 and their source derivations in the temporal-information owner.
-No further completion resume is needed. Full-D, primitive/coprime, eventual-onset
-and exact family guards remain required; no irregular full-D integer escape
-or generic cycle exclusion was proved. Subsequent research still needs an actual
-maintainer resume; canonical adoption alone invokes nobody.
+Resume DENALI01, FUJI01 and EIGER01 under DENALI01 from adopted IATI-R1–R6.
+Target the same-object implication from dense/nonunit full-D repayment requirements
+to excessive positive physical cost, or a faithful irregular-family method escape.
+Attack proposed cost inequalities without conflating temporal/rank sheets or using
+the regular greedy-path failure as general exclusion; FR04 connector examples require
+an explicit domain/normalization transfer before they bear on this question.
 
-Keep existing identities/tokens, owned writes and preserved blackboards. New mathematical
-statements or changed joins require independent review. Publication invokes nobody.
+Each researcher starts a substantive attempt on the common implication; the
+existing sole lead also maintains one strongest-candidate/dependency map. Pair
+construction with an uninvolved adversarial review, compare against the updated
+adopted priors, and consolidate/prune absorbed or failed claims with exact scopes;
+retain the strongest falsifier and a broader successor. Prepare destination-specific
+promotion proposals only for independently reviewed new results. Bounded experiments
+remain allowed under existing contracts when they test a named inequality, pinning
+claim or method limit and state what outcome changes the decision; first use saved
+witnesses where applicable. More samples or restrictions alone are not the wave goal.
+Existing identities/tokens and owned status updates continue; publication does not
+resume external chats, and participant states change only on actual re-entry.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 

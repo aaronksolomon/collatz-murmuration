@@ -9,21 +9,27 @@ Published states are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-13 08:12:20 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-13 12:39:23 -0700 (America/Los_Angeles)**.
 
-Promotion and implementation handoffs are complete; no completion resume is needed.
-See [FR04-R1–R8 adoption](2026-10-12-fr04-CPR1-01-int.md) and
-[CPR1/14 improved prefix pilot](../cr14/2026-10-13-cr14-CPR1-14-work.md).
-The new exact-prefix selection yields 195 roots surviving 64 steps and 805
-complete local low/cone packets with incoming54 before failure, all lengths 1–5.
-Preserved same-root examples have positive gaps through packets outside the
-chosen cone/height/length class. These finite controls do not certify original
-ARR selection, compulsory mass, late populations or cyclic closure. Any future
-uptake should confront the actual connecting paths and retain the common-length
-population distinction; observed gaps are not a proved repayment charge.
+Resume the existing FR04 team under MAPLE04 for a theory wave using the newly
+adopted FR04-R1–R8 and CPR1/14 integer-path controls in the updated prior map.
+Seek a target-covering joint packet/connector accounting inequality, or a rigorous
+counterfamily to a specified method: one original selected length/root, actual
+intervening packets, replenishment, endpoint terms and no duplicate interval charges.
+Use the short-length witnesses adversarially while retaining the separate captured,
+H7/H8 and all-head obligations; finite local eligibility is not original ARR selection.
 
-Keep existing identities/tokens, owned writes and preserved blackboards. New mathematical
-statements or changed joins require independent review. Publication invokes nobody.
+Each researcher starts a substantive attempt on the common implication; the
+existing sole lead also maintains one strongest-candidate/dependency map. Pair
+construction with an uninvolved adversarial review, compare against the updated
+adopted priors, and consolidate/prune absorbed or failed claims with exact scopes;
+retain the strongest falsifier and a broader successor. Prepare destination-specific
+promotion proposals only for independently reviewed new results. Bounded experiments
+remain allowed under existing contracts when they test a named inequality, pinning
+claim or method limit and state what outcome changes the decision; first use saved
+witnesses where applicable. More samples or restrictions alone are not the wave goal.
+Existing identities/tokens and owned status updates continue; publication does not
+resume external chats, and participant states change only on actual re-entry.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 
