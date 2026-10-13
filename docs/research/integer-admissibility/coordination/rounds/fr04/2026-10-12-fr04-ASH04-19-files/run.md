@@ -9,3 +9,10 @@
 - PASS conditions: correct CB10 high-Q label inventory and 356 maximum; strict CB10-10 matching contradiction; HF11 exact 27783 cutoff and lower; ASPEN five exact Fraction lower values and guaranteed one-cell pair integers; FR02-R6.6 56 q-width and 1/50 test; GNP6 weighted threshold `73392` counted as distinct from a cardinality upper.
 - Falsifiers: any numeric discrepancy, negative exact margin, invalid source-reported monotonicity, or table pair threshold mismatch. Report full failing line, not replace it with a claimed theorem. Even PASS is **mechanical finite arithmetic**, not independent semantic or canonical proof acceptance.
 - Intended artifacts: `ash04_audit.py`, `result.txt` appended outcome in this record, scientific disposition in owned ASH04 review. No independent runtime claims before execution.
+
+## Execution and post-run verification, 2026-10-12 PDT
+
+- Ran `python3 ash04_audit.py` as preregistered. Single standard-library Python 3 execution; process exit code **0**; all assertions passed within the declared scope; total output 32 lines. No numerical cycle search, sampling, hardware acceleration, external model, network job, or Lean execution.
+- Git blob hash of **the executed local Python script**: `d7a24caf6f95e1199205e6ba4aba58ac85a4b4e1`, equal to committed `ash04_audit.py`. Git blob hash of exact complete stdout `fcf52634c2dddf700bdae8acc369948c5443d4d9`, equal to committed `result.txt`.
+- Exact results: ELM HF11 27783/low-branch rational pass; CB10 labels for all ell27..44 decrease from 356 to 170 and upper source weight contradicts the at-most-nine-earlier-label-pairs assumption by positive rational gap `193385669/8704`; ASPEN five cell-matching Fraction source bounds and all 5 pair counts pass; 56-cell width partition and amplitude comparison pass.
+- **Status limit:** mechanical independent exact arithmetic and source-blob match; semantic scope and review disposition are separate in ASH04's owned review. No independently produced actual genuine cycle or strict occupied-return upper follows.
