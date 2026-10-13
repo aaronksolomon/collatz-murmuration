@@ -1,0 +1,10 @@
+# OAK04/11 independent ELM10 finite arithmetic audit — prerecord
+
+- Owner: OAK04, original claim OAK04-b8188fe7-6142-4a6c-8d3b-7901d15e264f.
+- Date: 2026-10-12 America/Los_Angeles. Explicitly resumed current FR04 audit/consolidation wave.
+- Exact mathematical object: ELM04/10 author candidates SS1/r1, HF11/r1 and CB10/r1. Source file blob 463144ca684b5d364c08abd7e58ac8cb1ed72dae.
+- Independent audit purpose: verify in exact rational/integer arithmetic (i) HF11 95*sum_(j=0)^10 (8/5)^j and source s=27783 cutoff, (ii) low source counts ceiling 27783/(ell+1) with ell=1..44 and 8,000,000/47, (iii) all 18 actual captured ell 27..44 values of the high-Q earlier (r,Q) label inventory using two independent parametrizations R and r, including maximum<=356, (iv) CB10 low-Q upper 37351, (v) exact strict 10-pair contradiction below mass 3269110, and (vi) no implicit premise that every selected length is simultaneous. Falsifiers: any source count mismatch, missed r>=1 guard, nonmonotone count, failed rational margin or wrong head cutoff.
+- Domain and limits: fixed row u=137528045312, z=80448749305; ell=27..44 (18 integer cases) plus finite j<=10 HF11 expression and a few arithmetic comparisons; no Collatz trajectories or parameter scan. Use Python 3 standard-library fractions/math with one deterministic script review_calc.py. Expected <=2000 integer operations. Keep complete stdout and source as append-only audit evidence.
+- Intended command: python3 review_calc.py (one run), with explicit success/failure status; no libraries installed, no network calls, external workers, paid jobs, stochastic sampling, Lean/Lake compilation or unbounded enumeration.
+- Premise discipline: finite arithmetic does not independently verify the source's central geometric 55-cell unmatched bound, physical cyclic overlap counting, target-inclusion, exact head-size or selected reset spacing; those require a semantic audit recorded in OAK04/11-rev. Count agreement is not proof acceptance.
+- Status at publication: prerecord only, no execution performed.
