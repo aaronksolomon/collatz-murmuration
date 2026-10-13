@@ -177,6 +177,8 @@ class ExactStepAndCylinderTests(unittest.TestCase):
         cfg["word_source_scope"] = "existential_R3_not_explicit"
         with self.assertRaises(ValueError):
             validate_config(cfg)
+        cfg["word_source_scope"] = "explicit_source_word"
+        self.assertEqual(feasibility(cfg)["status"], "unlicensed_source_word")
 
 
 class StreamPreservationTests(unittest.TestCase):
