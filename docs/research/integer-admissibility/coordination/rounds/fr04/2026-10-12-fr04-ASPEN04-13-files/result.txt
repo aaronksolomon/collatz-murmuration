@@ -1,0 +1,21 @@
+SUMMARY {"captured_deducted": "7113583643/2176", "checks": {"CB10_compulsory_lower": true, "CB10_early_captured": true, "CB10_forbidden_matching_cap": true, "CB10_head_gamma": true, "CB10_high_C_budget": true, "CB10_low_Q_word_count": true, "CB10_n27": true, "CB10_n_bound": true, "CB10_n_monotone": true, "CB10_n_per_label_uniform_cone": true, "HF11_early": true, "HF11_fraction": true, "HF11_low_all_fraction": true, "HF11_low_long_fraction": true, "HF11_matched_long_count": true, "HF11_matched_weak_count": true, "HF11_threshold": true}, "early_captured": 170213, "forbidden_weight_cap": "1662408759/512", "hf11_fraction": "54093674291/1953125", "hf11_low_all": "30776521/8704", "hf11_low_long": "133083337/8704", "low_Q_count": 37351, "margin_3269110_minus_forbidden": "11375561/512", "n27_Qge3": 356, "n27_all": 440, "python": "3.13.5", "source": "ELM04/10 at Git blob 463144ca684b5d364c08abd7e58ac8cb1ed72dae", "strict_C_sources_max": 536323}
+ELL,N_Q_GE3
+27,356
+28,348
+29,339
+30,329
+31,317
+32,304
+33,291
+34,279
+35,267
+36,255
+37,244
+38,232
+39,221
+40,211
+41,200
+42,190
+43,180
+44,170
+END: PASS
