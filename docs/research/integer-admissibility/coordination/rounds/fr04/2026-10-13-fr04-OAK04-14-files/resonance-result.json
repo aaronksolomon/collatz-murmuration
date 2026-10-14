@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "method": "fixed exact BigInt census after prerecord",
+  "u": "137528045312",
+  "z": "80448749305",
+  "a": "414308493",
+  "dmax": "2688674476",
+  "strict_modular_certificate": "53*dmax+144*a=202160170220 < 2*u=275056090624",
+  "near_resonances": [
+    {
+      "R": 12,
+      "G": 7,
+      "residual": "2688674476"
+    },
+    {
+      "R": 41,
+      "G": 24,
+      "residual": "2274365983"
+    },
+    {
+      "R": 53,
+      "G": 31,
+      "residual": "414308493"
+    }
+  ],
+  "nearest_exterior": {
+    "R": 65,
+    "G": 38,
+    "residual": "3102982969"
+  },
+  "high_Q_original": {
+    "length25": {
+      "exceptional_source_cap": "593775",
+      "remaining_near_weight_lower": "2361233387/8704",
+      "guaranteed_disjoint_pairs": 243,
+      "m": 19,
+      "T": 20000000
+    },
+    "length26": {
+      "exceptional_source_cap": "142506",
+      "remaining_near_weight_lower": "7847198781/4352",
+      "guaranteed_disjoint_pairs": 1610,
+      "m": 20,
+      "T": 4000000
+    },
+    "length27": {
+      "exceptional_source_cap": "27405",
+      "remaining_near_weight_lower": "8348118333/4352",
+      "guaranteed_disjoint_pairs": 1713,
+      "m": 20,
+      "T": 4000000
+    },
+    "length28": {
+      "exceptional_source_cap": "4060",
+      "remaining_near_weight_lower": "8449715773/4352",
+      "guaranteed_disjoint_pairs": 1734,
+      "m": 20,
+      "T": 4000000
+    },
+    "length29_to44": {
+      "exceptional_source_cap": "0",
+      "remaining_near_weight_lower": "8467384893/4352",
+      "guaranteed_disjoint_pairs": 1738,
+      "m": 20,
+      "T": 4000000
+    }
+  },
+  "stronger_distinct_scope": {
+    "length32_to44": "full original FR04-R6 all-length m20/T4m yields >=2824 pairs; no R,G with G>=32 is near-resonant"
+  },
+  "note": "Source-weight bounds and pairing are adopted FR04-R2/R6. Exact finite audit supports arithmetic only. Actual genuine-cycle existence, upper capacity and sampled-local-to-selected transfer are not asserted."
+}
