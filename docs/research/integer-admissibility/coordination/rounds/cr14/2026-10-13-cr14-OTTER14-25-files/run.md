@@ -26,3 +26,22 @@ Local Python 3.13.5, Linux, standard library only (fractions, itertools, math, r
 4. Resource cap: preserve reached counts and partial output, mark unfinished, no claim of full panel coverage.
 
 No run has been performed when this preregistration is created. Outcomes will be appended with source hash, counters and artifact identities.
+
+## Appended outcome — one execution, complete
+
+Preregistration commit `c358c1dfb76d2e613160b8800b85e46052e9091c` was verified before execution. Executed [check_rank.py](check_rank.py), SHA-256 `990d5c2f728e3a5c610bc344a37cdc5eb15e3d5212b4854be331b4bec573ed6c`, Git blob `dfcb77954bcda79d4977a46b7c44eb570e79217d`, unchanged source published at `ff6b6fe581c7edf98f6c8ff96318d9e2ed1b8a3c`. Observed elapsed time 1.111209 seconds, Python3.13.5/Linux; all arithmetic predicates used integers/Fraction, not floating-point values. The 45-second and512-MiB limits were installed by the script. No new packages, research retries or altered bounds.
+
+A completed:240 seeded grids,18,433 grid points completely enumerated,2,384 signed-moment targets compared, zero mismatches. B completed:1030 fibers (240 triples,790 quadruples). Every fiber had both real and integer moment feasibility. Exact joint dispositions:117 real rejections (55 triples,62 quadruples),7 additional integer-product rejections (2 triples,5 quadruples),906 minima below1 undecided for integer equality (183 triples,723 quadruples). No moment-only added rejection and no integer minimum equal to1. The saved original product/moment/outgoing/cap assertions passed, as did every returned integer vector and rank boundary certificate.
+
+Lexicographically first separator: free indices(1,8,11), attaining integer tuple(107,857,107), normalized minimum176136551225159/176130073433015>1, while real infimum24502463708523202604036767660781267/24504124273172443637752212674303360<1. The stronger exposition in [work /25](../2026-10-13-cr14-OTTER14-25-work.md) uses the other three-free separator(2,4,10), whose attaining tuple(95,425,91) retains all-state distinctness and three-coprimality. Its direct exact proof and real interpolation are in O25.3–7, with cap arithmetic clarified in [handoff /26](../2026-10-13-cr14-OTTER14-26-int.md). These follow-up hand equalities use only a discovered panel row, not a new search or population.
+
+Full raw outputs, retained locally and attached in the current conversation:
+
+| Artifact | Bytes | SHA-256 |
+|---|---:|---|
+| panel.csv | 212654 | d27c026372a3c43d40448f3a0c7c011b3b7d5b539e4555236540058c1cfa138a |
+| summary.json | 4260 | 78049ba357d24a124e9efc9960e102bac2820f1a661b6b2ffbb451e9bd60d813 |
+
+The complete CSV is not claimed committed. The exact repository source regenerates every row; the JSON elapsed time is naturally nondeterministic. All seven separator tuples and their rational products, both-negative/undecided counts and original source pins are preserved in the work file. Supporting probe evidence is not independent mathematical acceptance or a hard-domain theorem.
+
+Late independent receipt [BISON14/39](../2026-10-13-cr14-BISON14-39-rev.md), blob `c59457eea00259e7ef7f8396f85ef3a40ea76dea`, accepts the parent lattice minimum and the /25 rank lemma at their pre-experiment source revisions, but explicitly does not audit this numerical panel or subsequent finite certificate. Preserve that review boundary. No additional finite panel is commissioned by this outcome.
