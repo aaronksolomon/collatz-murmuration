@@ -1,0 +1,76 @@
+# ASPEN04/16 exact finite-path replenishment replay — result.txt
+
+STATUS: PASS (3 predetermined real odd-integer prefixes, 18 complete true reset blocks)
+DATE: 2026-10-13 America/Los_Angeles
+SOURCE: CPR1/14 witnesses.json, Git blob c5e3bbc5a82c7084521b7fdcd2211f48fbfee98d
+EXECUTED: python3 replenishment_compact.py > result.txt (local actual full stdout; this Git file is a compact exact certificate)
+EXECUTED CODE: replenishment_compact.py Git blob 4b373c696dfbb89ba430564981e1d5a6768e27d6; local SHA256 b08fc43f449b9c9134c9bd521fcca11016de763df721032844a2db005a877356
+LOCAL FULL JSON OUTPUT SHA256: d10d4e2d0c794cf6b12f729fe63438e331fd231179f67101e89148b2e9ae95c8; full unabridged local path /mnt/data/fr04_aspen16/result.txt (not asserted Git-hosted).
+SCOPE: actual finite accelerated positive odd integer paths and their true reset starts; no global cycle, actual original ARR selected population, licensed S129 head or cyclic closure.
+CHECK: 3/3 exact valuations, published word/length/surplus, nonnegative canonical prefix height until next selected source, strict actual reset boundaries, exact edge/clock/endpoint and block sums, and each affine block defect in [1/2,2). All PASS.
+
+Exact source exponents SHA256:
+P0112 c1d2de4a830c3698a2ddd17a723258f71b84be962f4430507b7a0ec3c3e7c7ab
+P0108 a8ff852622e51641219f539fe5ae0eb2cc10f84ca1ca2e3b80f0e277b990feae
+P0149 e312697c012939f78fd76370d6d3e750b6938f7789703f1251e5e053c32015cd
+
+For every true block a->c, let B_c=sum(e_j:j<c), and D_c=(X_c+1)-(A_c/A_a)(X_a+1), A_c=3^c/2^B_c.
+Its exact normalized replenishment is (D_c)*2^B_c/3^c.
+All D_c fractions are reduced and all intermediate block contributions are strictly positive. Hence all per-block exact rational replenishments are retained by this table plus the fixed-code exponent/source input.
+
+P0112: root 28086369906650861427707
+local selected source58 complete next reset62: r1 ell3 Q1, height4, word (1,2,3,2), cone PASS.
+next locally eligible same-ell3 source116 completes at reset122: r3 ell3 Q3, height3, word (1,1,1,3,3,3), cone PASS.
+proper connector 62->116, 54 actual odd steps, actual gap excess31; endpoints X62=270497848965580081613983, X116=406594911626034660727375.
+actual reset indices: 62,67,71,75,81,83,86,89,91,93,95,100,106,109,114,116.
+15 complete intermediate true reset blocks; all source heights<=9 and all cones PASS; actual following positive lengths are ONLY 1,2,5 (never the chosen selected ell3).
+exact replenishment = 9510827068529067455365880912991459745410382943850856448/22185312344622607535965183080365494317672538611578408721
+ordinary clock increment = 10281879934382472758381078908662237662788829324366577664/22185312344622607535965183080365494317672538611578408721
+endpoint 1/A116-1/A62 = -771052865853405303015197995670777917378446380515721216/22185312344622607535965183080365494317672538611578408721
+approx physical selected preceding packet DRL cost=0.124923040694; connector DRL cost=0.428699263765; connector supplies ~77.4353% of DRL[58,116), 3.4317 times that selected packet.
+
+P0112 BLOCKS: columns a,c,B_c,D_c,r,ell,Q,h,cone,height_le9
+62,67,101,1/2,4,1,0,3,1,1
+67,71,106,1/2,3,1,0,5,1,1
+71,75,111,1/2,3,1,0,6,1,1
+75,81,122,781/512,1,5,0,7,1,1
+81,83,125,1/2,1,1,0,6,1,1
+83,86,129,1/2,2,1,0,6,1,1
+86,89,135,15/16,1,2,1,7,1,1
+89,91,138,1/2,1,1,0,6,1,1
+91,93,141,1/2,1,1,0,6,1,1
+93,95,144,1/2,1,1,0,6,1,1
+95,100,153,33/32,3,2,2,6,1,1
+100,106,165,63/64,5,1,5,5,1,1
+106,109,170,3/4,2,1,1,3,1,1
+109,114,177,3/4,4,1,1,2,1,1
+114,116,180,1/2,1,1,0,3,1,1
+
+P0108: root 28620478945370358832123
+local selected ell1 packet source88->reset90: r1 Q0 h6 cone PASS.
+next ell1 source98->reset101: r2 Q1 h0 cone PASS.
+proper connector 90->98, 8 real odd steps, gap surplus11, actual reset indices 90,98.
+single omitted complete reset packet 90->98, word 11122228, r3 ell5 Q6 h6: local cone FAIL (2*5+5*6=40>3*3+29=38), height PASS.
+X90=2867546120097164776014127, X98=35884800136485096159799.
+exact replenishment=46046857445241012295432220285842744942067187712/57264168970223481226273458862846808078011946889
+ordinary clock increment=946474986648575079815568668095017374072176640/57264168970223481226273458862846808078011946889
+endpoint correction=45100382458592437215616651617747727567995011072/57264168970223481226273458862846808078011946889
+packet R prior to connector approx 0.004990413013; connector approx 0.804112908181; connector supplies ~99.3832% of R[88,98).
+P0108 BLOCK a,c,B_c,D_c,r,ell,Q,h,cone,height_le9:
+90,98,155,33037/32768,3,5,6,6,0,1
+
+P0149: root 22452399238371927284731
+local selected ell1 packet source66->reset68: r1 Q0 h8 cone PASS.
+next ell1 source79->reset81: r1 Q0 h6 cone PASS.
+proper connector 68->79, 11 real odd steps, gap surplus9, reset indices 68,76,79.
+two true reset blocks: 68->76 with r6 ell2 Q0 h8 cone PASS; 76->79 with r1 ell2 Q5 h11 cone PASS but height ceiling 9 FAIL.
+X68=9852319934516499154812031, X79=1664456290664476657655227.
+exact replenishment=838312553738130841962587790153613312/49269609804781974438694403402127765867
+ordinary clock increment=285978806284987982404152501374812160/49269609804781974438694403402127765867
+endpoint correction=552333747453142859558435288778801152/49269609804781974438694403402127765867
+preceding packet R approx 0.001139447328; connector R approx 0.017014799936; connector supplies ~93.7235% of R[66,79).
+P0149 BLOCK a,c,B_c,D_c,r,ell,Q,h,cone,height_le9:
+68,76,109,7/8,6,2,0,8,1,1
+76,79,119,317/256,1,2,5,11,1,0
+
+END: all three proper connectors yield positive DRL cost; no cycle-specific ARR-selected contradiction. These three distinct omitted-block mechanisms falsify only the explicit finite-path packet-only/zero-connector accounting method class. The original full JSON raw locally persists, while this compact source-complete 18-block certificate is Git-published and regenerable from the checked code.
