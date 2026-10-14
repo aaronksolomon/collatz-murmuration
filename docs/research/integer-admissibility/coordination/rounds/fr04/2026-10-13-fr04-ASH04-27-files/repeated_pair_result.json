@@ -1,0 +1,122 @@
+{
+  "kind": "one_explicit_root_numeric_prefix_not_genuine_cycle",
+  "root": "18889465931478580854779",
+  "K": 24,
+  "first_shift_bit": 10,
+  "first_canonical_height_support": 7,
+  "head_crossing_phase": 23,
+  "reset_marker_exponent_at_phase48": 1,
+  "observed_odd_steps": 48,
+  "starting_integer": "18889465931478580854779",
+  "ending_integer": "319065772307490039453439",
+  "endpoint_defect": "300176306376011458598660",
+  "min_height": 0,
+  "max_height": 4,
+  "min_state": "18889465931478580854779",
+  "exact_normalized_mass": [
+    "375220382970014323248325",
+    "26588814358957503287787"
+  ],
+  "exact_normalized_clock": [
+    "375220382970014323248325",
+    "79766443076872509863361"
+  ],
+  "completed_nonroot_reset_packet_count": 23,
+  "completed_nonroot_reset_packet_sources": [
+    {
+      "phase": 2,
+      "height": 0
+    },
+    {
+      "phase": 4,
+      "height": 0
+    },
+    {
+      "phase": 6,
+      "height": 0
+    },
+    {
+      "phase": 8,
+      "height": 0
+    },
+    {
+      "phase": 10,
+      "height": 0
+    },
+    {
+      "phase": 12,
+      "height": 1
+    },
+    {
+      "phase": 14,
+      "height": 1
+    },
+    {
+      "phase": 16,
+      "height": 1
+    },
+    {
+      "phase": 18,
+      "height": 1
+    },
+    {
+      "phase": 20,
+      "height": 1
+    },
+    {
+      "phase": 22,
+      "height": 1
+    },
+    {
+      "phase": 24,
+      "height": 2
+    },
+    {
+      "phase": 26,
+      "height": 2
+    },
+    {
+      "phase": 28,
+      "height": 2
+    },
+    {
+      "phase": 30,
+      "height": 2
+    },
+    {
+      "phase": 32,
+      "height": 2
+    },
+    {
+      "phase": 34,
+      "height": 2
+    },
+    {
+      "phase": 36,
+      "height": 3
+    },
+    {
+      "phase": 38,
+      "height": 3
+    },
+    {
+      "phase": 40,
+      "height": 3
+    },
+    {
+      "phase": 42,
+      "height": 3
+    },
+    {
+      "phase": 44,
+      "height": 3
+    },
+    {
+      "phase": 46,
+      "height": 3
+    }
+  ],
+  "original_ARR_selection": "UNOBSERVED",
+  "full_S129_license": "UNOBSERVED",
+  "global_cyclic_closure": "NOT_ESTABLISHED_AND_FINITE_ENDPOINT_DIFFERS"
+}
