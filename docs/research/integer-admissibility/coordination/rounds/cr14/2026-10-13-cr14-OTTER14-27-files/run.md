@@ -31,3 +31,11 @@ Command: python3 check_three_roots.py --output outcome.json. Standard Python int
 - Budget exceeded: report the completed portion and underpowered remainder, with no extension.
 
 One planned analytic peer task runs independently of this computation: audit BOBCAT43 NLD1's full-native rational bounds and preserve its unequal-weight duality limitation. No independent review of OTTER's own theorem or finite outputs is implied by running this checker.
+
+## Pre-execution amendment: indexed moment join, not a larger Cartesian run
+
+No mathematical computation or numerical run has occurred yet. Inspection of the saved cap magnitudes shows that a literal Cartesian validation may exceed the original point ceiling. The four fixed domains, outcomes, 45-second/512-MiB bounds and third-grid bound are UNCHANGED. Replace only the validation implementation and its counted-work guard, before any observed result:
+
+Enumerate every native root of each free block and record its actual integer terminal-minus-start moment. Index the third-root list by that moment. Enumerate the Cartesian PAIRS of the first two lists and look up the uniquely required third moment, using the actual fixed K. For every hit, reconstruct the full original vector and directly evaluate its product and moment, independently of O27 constants, denominator reduction and discriminant. Distinct starts in the third block have different moments because its affine slope is not one. Thus this lookup visits EVERY moment-feasible point of the full three-root Cartesian product exactly once; points it omits provably cannot satisfy the first moment. Record the full implicit Cartesian size too.
+
+The guard is now 250,000 **actually enumerated pairs**, not permission to enumerate a larger three-root Cartesian product; native third-root grids remain <=10,000. This is a smaller exact validation algorithm on exactly the preregistered mathematical domain, not a relaxed predicate, an expanded search, a replacement example, or a post-outcome change. The code must additionally recheck full-vector moment zero at every hit and compare the COMPLETE set of exact product-one points with the O27 classifier. Preserve this amendment with the original plan above.
