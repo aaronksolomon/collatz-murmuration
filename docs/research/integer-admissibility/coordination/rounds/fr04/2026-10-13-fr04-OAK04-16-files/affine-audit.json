@@ -1,0 +1,105 @@
+{
+  "status": "PASS",
+  "explanation": "Independent affine recurrence calculation C_(j+1)=3C_j+2^(sum previous exponents) for all reported prefixes; exactly 2^E*terminal=3^T*source+C_T. Unique odd residue of first53 word modulo2^85 and source size bound verified for both.",
+  "cases": [
+    {
+      "case": "ell3",
+      "source": "6957576226317295540153343",
+      "T": 308,
+      "E": 571,
+      "terminal": "1",
+      "first53residue": "6957576226317295540153343",
+      "wordModulus": "38685626227668133590597632",
+      "nextPositiveSource": "45643202453985429130750975",
+      "globalSourceBoundUpper": "38685626227703317962686464",
+      "totalNumeratorBits": 569,
+      "affine_terminal_equality": true,
+      "prefix_checkpoints": {
+        "53": {
+          "state": "6972119745595093929115567",
+          "exponentSum": 84
+        },
+        "59": {
+          "state": "620443761540383724893219",
+          "exponentSum": 97
+        },
+        "62": {
+          "state": "1022459812108786656013",
+          "exponentSum": 111
+        },
+        "73": {
+          "state": "5397966156471825533",
+          "exponentSum": 136
+        },
+        "88": {
+          "state": "36067755133082009",
+          "exponentSum": 167
+        },
+        "308": {
+          "state": "1",
+          "exponentSum": 571
+        }
+      },
+      "first_violation": {
+        "offset": 62,
+        "phase": "65470613395",
+        "height": -4,
+        "state": "1022459812108786656013",
+        "exponent": 8
+      }
+    },
+    {
+      "case": "ell5",
+      "source": "11917255968484093920092927",
+      "T": 211,
+      "E": 418,
+      "terminal": "1",
+      "first53residue": "11917255968484093920092927",
+      "wordModulus": "38685626227668133590597632",
+      "nextPositiveSource": "50602882196152227510690559",
+      "globalSourceBoundUpper": "38685626227703317962686464",
+      "totalNumeratorBits": 416,
+      "affine_terminal_equality": true,
+      "prefix_checkpoints": {
+        "53": {
+          "state": "11942166775966234215928799",
+          "exponentSum": 84
+        },
+        "59": {
+          "state": "34007185858122596653953497",
+          "exponentSum": 92
+        },
+        "62": {
+          "state": "1793347691736933807923329",
+          "exponentSum": 101
+        },
+        "73": {
+          "state": "9467785464171249069935",
+          "exponentSum": 126
+        },
+        "88": {
+          "state": "2024358110447899773395",
+          "exponentSum": 152
+        },
+        "211": {
+          "state": "1",
+          "exponentSum": 418
+        }
+      },
+      "first_violation": {
+        "offset": 73,
+        "phase": "65470613406",
+        "state": "9467785464171249069935",
+        "height": -2,
+        "exponent": 5
+      },
+      "first_floor": {
+        "offset": 88,
+        "phase": "65470613421",
+        "state": "2024358110447899773395",
+        "height": -4,
+        "exponent": 3
+      }
+    }
+  ]
+}
