@@ -1,0 +1,56 @@
+EXECUTED_SOURCE_SHA256= cda9600a18b10d7703ab49b08aeeeb06b3c10661efeeb2078eba3aebbcbc76bd
+GRAPH H1: states= [(0, 1), (0, 2), (1, 1), (1, 2), (2, 1), (2, 2), (3, 1), (3, 2), (4, 1), (4, 2)]
+MATRIX_ROWS=
+  0 0 0 0 0 0 1 0 0 1
+  0 0 0 0 0 0 1 0 0 1
+  0 0 0 1 1 0 0 0 0 0
+  0 0 0 1 0 0 0 0 0 0
+  0 0 1 0 0 0 0 1 0 0
+  0 0 0 0 0 0 0 1 0 0
+  1 1 0 0 0 0 0 0 0 0
+  1 1 0 0 0 0 0 0 0 0
+  0 0 0 0 0 1 0 0 1 0
+  0 0 0 0 0 1 0 0 0 0
+CHAR_POLY= X**10 - 2*X**9 - 2*X**8 + 6*X**7 - 3*X**6 + 2*X**4 - 4*X**3 + 2*X**2
+FACTORIZATION= X**2*(X - 1)**3*(X + 1)*(X**4 - 2*X**2 - 2)
+FACTOR= X + 1 MULTIPLICITY= 1
+ REAL_ROOT_INTERVAL= (-1, -1) multiplicity= 1 square_upper_lt_3= False
+FACTOR= X MULTIPLICITY= 2
+ REAL_ROOT_INTERVAL= (0, 0) multiplicity= 1 square_upper_lt_3= False
+FACTOR= X - 1 MULTIPLICITY= 3
+ REAL_ROOT_INTERVAL= (1, 1) multiplicity= 1 square_upper_lt_3= True
+FACTOR= X**4 - 2*X**2 - 2 MULTIPLICITY= 1
+ REAL_ROOT_INTERVAL= (-15119/9147, -14919/9026) multiplicity= 1 square_upper_lt_3= False
+ REAL_ROOT_INTERVAL= (14919/9026, 15119/9147) multiplicity= 1 square_upper_lt_3= True
+SPECTRAL_RADIUS_RATIONAL_BRACKET= (14919/9026, 15119/9147)
+SPECTRAL_RADIUS_STRICTLY_BELOW_SQRT3= True
+SPECTRAL_RADIUS_STRICTLY_BELOW_5_OVER_3= True
+
+GRAPH H2: states= [(0, 1), (0, 2), (1, 1), (1, 2), (2, 1), (2, 2), (3, 1), (3, 2), (4, 1), (4, 2)]
+MATRIX_ROWS=
+  0 0 0 0 0 0 1 0 0 1
+  0 0 0 0 0 0 1 0 0 1
+  0 0 0 0 1 0 0 0 0 0
+  0 0 0 1 1 0 0 0 0 0
+  0 0 1 0 0 0 0 0 0
+  0 0 1 0 0 0 0 0 1
+  1 1 0 0 0 0 0 0 0 0
+  1 1 0 0 0 0 0 0 0 0
+  0 0 0 0 0 1 0 0 1 0
+  0 0 0 0 0 1 0 0 1 0
+CHAR_POLY= X**10 - 2*X**9 - 2*X**8 + 6*X**7 - 3*X**6 - 2*X**5 + 4*X**4 - 2*X**3
+FACTORIZATION= X**3*(X - 1)**2*(X + 1)*(X**4 - X**3 - 2*X**2 + 2*X - 2)
+FACTOR= X + 1 MULTIPLICITY= 1
+ REAL_ROOT_INTERVAL= (-1, -1) multiplicity= 1 square_upper_lt_3= False
+FACTOR= X - 1 MULTIPLICITY= 2
+ REAL_ROOT_INTERVAL= (1, 1) multiplicity= 1 square_upper_lt_3= True
+FACTOR= X MULTIPLICITY= 3
+ REAL_ROOT_INTERVAL= (0, 0) multiplicity= 1 square_upper_lt_3= False
+FACTOR= X**4 - X**3 - 2*X**2 + 2*X - 2 MULTIPLICITY= 1
+ REAL_ROOT_INTERVAL= (-11251/7128, -9349/5923) multiplicity= 1 square_upper_lt_3= False
+ REAL_ROOT_INTERVAL= (27643/15150, 28725/15743) multiplicity= 1 square_upper_lt_3= False
+SPECTRAL_RADIUS_RATIONAL_BRACKET= (27643/15150, 28725/15743)
+SPECTRAL_RADIUS_STRICTLY_BELOW_SQRT3= False
+SPECTRAL_RADIUS_STRICTLY_BELOW_5_OVER_3= False
+
+COMPLETE
