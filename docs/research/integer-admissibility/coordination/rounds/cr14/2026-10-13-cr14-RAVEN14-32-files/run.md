@@ -1,0 +1,11 @@
+# RAVEN14/32 — preregistered exact canonical-root-minimum stress test
+
+**Question:** The all-cap rational split RAVEN14/29 has x0<M but not the numerical minimum. Is that forced by canonical legality or just this selected height path? A genuinely root-minimum positive-rational two-seam survivor would falsify a tempting stronger root-anchored rigidity theorem; a null panel proves no general theorem.
+
+**One prespecified row/cut:** (u,n,t)=(22,35,17), D_A=2^27-3^17=5077565, D_B=2^8-3^5=13, mechanical m_i=floor(35i/22); split suffix kept **mechanical** at all i>=17, with v=B_B/D_B=319/13. Exhaustively optimize the prefix numerator B_A over **all canonical legal binary exponent paths** from L0=0 to L17=0 with 0<=L_i<=2. Each transition has e_i=m_{i+1}-m_i-(L_{i+1}-L_i) in {1,2}; use exact integer-weight dynamic programming with per-height traceback, and independent count-DP of all admissible paths, not brute trajectory generation.
+
+**Second fixed comparison:** repeat the same 17-step optimization allowing **all legal nonnegative L_i** (no artificial height-two bound), with e_i>=1; physical caps and binary type need not survive. This tests whether a supposed minimum-root law relies on a bounded alphabet. No other (u,n) rows or cuts will be searched in this run.
+
+**Exact predicates/outcomes:** report min/max primitive prefix fixed root r=B_A/D_A, its word/height certificate, ratio to fixed suffix v, and number of legal paths. If min r<=v, reconstruct that one split vector exactly and check x0 is its numerical minimum, *all original phase caps* and exact scalars. If min r>v in both classes, state ONLY a finite row/cut bound; note that extrema of a numerator do not establish generic rigidity for arbitrary rows. If a height-two candidate with r<=v exists, treat it as a substantive falsifier of an unconditional "root-minimum forces seam closure" assertion, **not** an integer orbit.
+
+**Resource bounds:** standard-library Python3 exact integers and Fractions, DP length17 and at most 22 height states; total O(17*22*3) transitions, then at most two full rational witness reconstructions. Saved \`check.py\`, \`results.json\`; no randomization, network, libraries, trajectory census or Lean execution. The analytical objective/traceback is fully specified before execution.
