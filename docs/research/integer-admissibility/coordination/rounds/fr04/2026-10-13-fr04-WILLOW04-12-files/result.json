@@ -4,21 +4,104 @@
   "H8": 3269110,
   "S10": "1023/512",
   "best": [
-    {"A":1826035,"B":599131,"score":35377427,"cap_fraction":"36191107821/512","cap_decimal":70685757.46289062,"identity":true,"k":1068162},
-    {"A":1635498,"B":611930,"score":35903634,"cap_fraction":"18364708791/256","cap_decimal":71737143.71484375,"identity":true,"k":956705},
-    {"A":1444961,"B":624729,"score":36429841,"cap_fraction":"37267727343/512","cap_decimal":72788529.96679688,"identity":true,"k":845248},
-    {"A":1254424,"B":637528,"score":36956048,"cap_fraction":"2362877319/32","cap_decimal":73839916.21875,"identity":true,"k":733791},
-    {"A":1063887,"B":650327,"score":37482255,"cap_fraction":"38344346865/512","cap_decimal":74891302.47070312,"identity":true,"k":622334},
-    {"A":873350,"B":663126,"score":38008462,"cap_fraction":"19441328313/256","cap_decimal":75942688.72265625,"identity":true,"k":510877},
-    {"A":682813,"B":675925,"score":38534669,"cap_fraction":"39420966387/512","cap_decimal":76994074.97460938,"identity":true,"k":399420},
-    {"A":492276,"B":688724,"score":39060876,"cap_fraction":"9989819037/128","cap_decimal":78045461.2265625,"identity":true,"k":287963},
-    {"A":301739,"B":701523,"score":39587083,"cap_fraction":"40497585909/512","cap_decimal":79096847.47851562,"identity":true,"k":176506},
-    {"A":111202,"B":714322,"score":40113290,"cap_fraction":"20517947835/256","cap_decimal":80148233.73046875,"identity":true,"k":65049}
+    {
+      "A": 1826035,
+      "B": 599131,
+      "cap_decimal": 70685757.46289062,
+      "cap_fraction": "36191107821/512",
+      "identity": true,
+      "k": 1068162,
+      "score": 35377427
+    },
+    {
+      "A": 1635498,
+      "B": 611930,
+      "cap_decimal": 71737143.71484375,
+      "cap_fraction": "18364708791/256",
+      "identity": true,
+      "k": 956705,
+      "score": 35903634
+    },
+    {
+      "A": 1444961,
+      "B": 624729,
+      "cap_decimal": 72788529.96679688,
+      "cap_fraction": "37267727343/512",
+      "identity": true,
+      "k": 845248,
+      "score": 36429841
+    },
+    {
+      "A": 1254424,
+      "B": 637528,
+      "cap_decimal": 73839916.21875,
+      "cap_fraction": "2362877319/32",
+      "identity": true,
+      "k": 733791,
+      "score": 36956048
+    },
+    {
+      "A": 1063887,
+      "B": 650327,
+      "cap_decimal": 74891302.47070312,
+      "cap_fraction": "38344346865/512",
+      "identity": true,
+      "k": 622334,
+      "score": 37482255
+    },
+    {
+      "A": 873350,
+      "B": 663126,
+      "cap_decimal": 75942688.72265625,
+      "cap_fraction": "19441328313/256",
+      "identity": true,
+      "k": 510877,
+      "score": 38008462
+    },
+    {
+      "A": 682813,
+      "B": 675925,
+      "cap_decimal": 76994074.97460938,
+      "cap_fraction": "39420966387/512",
+      "identity": true,
+      "k": 399420,
+      "score": 38534669
+    },
+    {
+      "A": 492276,
+      "B": 688724,
+      "cap_decimal": 78045461.2265625,
+      "cap_fraction": "9989819037/128",
+      "identity": true,
+      "k": 287963,
+      "score": 39060876
+    },
+    {
+      "A": 301739,
+      "B": 701523,
+      "cap_decimal": 79096847.47851562,
+      "cap_fraction": "40497585909/512",
+      "identity": true,
+      "k": 176506,
+      "score": 39587083
+    },
+    {
+      "A": 111202,
+      "B": 714322,
+      "cap_decimal": 80148233.73046875,
+      "cap_fraction": "20517947835/256",
+      "identity": true,
+      "k": 65049,
+      "score": 40113290
+    }
   ],
-  "best_less_H8": false,
   "best_less_H7": false,
+  "best_less_H8": false,
   "cells": 56,
-  "opposite_sign_known_190537": {"A_z_plus_B_mod_u": 0, "negative_remainder_B": 12799},
+  "opposite_sign_known_190537": {
+    "A_z_plus_B_mod_u": 0,
+    "negative_remainder_B": 12799
+  },
   "python": "3.13.5",
   "status": "finite exact tested A range; no root/cycle statements",
   "u": 137528045312,
