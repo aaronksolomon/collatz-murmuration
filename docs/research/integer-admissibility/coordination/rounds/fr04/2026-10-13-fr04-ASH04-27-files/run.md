@@ -49,3 +49,8 @@ node docs/research/integer-admissibility/coordination/rounds/fr04/2026-10-13-fr0
 \`\`\`
 
 **Review/interpretation guard:** actual exact deterministic source tests support only the named finite paths and the proof's local algebra; they do not validate external S129 licensing or original ARR selected membership. The arbitrary-\(K\) nonempty cylinder and saturated price are **proved symbolically** using adopted FR03-R1.2 plus the \((1,2)\) transfer. The 24-case numeric fixture does not by itself establish arbitrary \(K\), a selected mass bound or a uniform failure on the genuine root interval. User/maintainer authorization of another theory-wave computation would require a separate prerecord with clear decision consequences.
+
+
+### Post-publication audit clarification (no re-execution)
+
+The three saved CPR1/14 witness arrays contain **ten**, not eleven, \`same_length_positive_gaps\` records: 1+3+6 by seed. The checked pure function iterated precisely those ten, validating their integer paths and saved rational clocks; earlier prose “11” is corrected in [ASH04/27 Entry 5](../2026-10-13-fr04-ASH04-27-work.md). The root-bound P0112 earlier length3 packet has \(Q=1\), later has \(Q=3\), so the example does not meet FR04-R4/R5's *both-endpoint* high-\(Q\ge3\) carrier. No new run or data file revision is needed. Historical output bytes remain unchanged.
