@@ -73,3 +73,18 @@ Therefore AOP-R55 product-only admits a strictly capped positive-real completion
 **Preregistration deviation:** The Stage 2 script finished the complete *same three named fixed-source domains* after finding the first mechanical locally true-edge hit, rather than immediately stopping; this was to challenge the first hit's missing stricter root gate. All three stayed below the original 100,000 tuple per-source ceilings (17, 396, 458 first-source candidates respectively), no new word, horizon or sampling family was introduced. This is disclosed as a stop-rule deviation, not concealed as a perfectly followed prerecord. Future probes should honor their stated stop rules or prerecord a fresh continuation.
 
 **Result status:** fixed exact integer/rational witness verified by two simple independent local calculations; the broad water-filling theorem and the published checker remain **author-claimed until uninvolved mathematical/source review**. The full genuine integer target remains unproved, with required original incoming PIN/indexed receiver assignment absent. No empirical Collatz cycle frequency, global n/u exclusion, claimed prime-family supply or background work.
+
+
+## Stage 3 pre-execution — test whether the odd-lattice correction adds *genuinely integer-only* rejection
+
+After JPM1's author proof and C1 fixed certificate, test its dependent [JPM2 integer-spacing corollary](../2026-10-13-cr14-IBEX14-39-work.md#5-orthogonal-integer-lattice-challenge--jpm2-conditional-convexity-penalty) only on the **same three preregistered finite words** and **same or stricter source phase root caps**. Candidate fixed F sets are (a) original assigned \(e\ge3\) phases plus **one** correctly valued, odd 3-free capped \(e1/e2\) integer state ≤1024; (b) those \(e\ge3\) phases plus **one nonwrapping actual adjacent mixed e1/e2 true edge** generated and capped exactly as Stage 2. Preserve the named original root cap \(V_0=M\) for every free or fixed phase0 (stricter than the original \(U_0=2M\)). At most **100,000 fixed tuples per source**, no new word, rotations or larger integer phase state.
+
+For each candidate compute exact three rational tests:
+
+1. **AOP-R55 product-only feasibility** \(P_{\mathrm{cap}}<2^n\).
+2. **Sharp JPM1 positive-real TWO-scalar feasibility** \(P_{\min}^{\rm mom}<2^n\), **not merely** the weaker Jensen condition. Compute capped equalization by sorting each original \(V_t\) list and solving \(\sum\min(V_t,\tau)=S\) in exact \`Fraction\`; reject a source with moment-infeasible interval \(S_*\le S_-\).
+3. **Strictly extra integer lattice no-go** \(J(1+\Delta_{\rm lat})\ge2^n\), with \(J=P_F(3+a/S_*)^a(3+b/T_*)^b<2^n\) and \(\Delta_{\rm lat}=a(a^2-1)/(4V_{1,\max}^3)+b(b^2-1)/V_{2,\max}^3\).
+
+A **new integer-only activation** is counted only when (1) and (2) pass but (3) rejects. If the Jensen factor without its lattice multiplier already rejects, or if the **sharp** real \(P_{\min}\) rejects, **do not** count that case as integer-lattice information. Compare one fixed fully scalar-pass Q27 control to catch false exclusion. Stop at first valid event and save exact rational group sums, Pmin/J factors, cap data and all fixed exponents; otherwise report full bounded candidate counts and **nonactivation**, not a global theorem. Avoid random sampling, binary-step trajectories, new FR04 probes and Lean/Lake execution.
+
+**Status:** PRE-EXECUTION; only existing mathematical proof and saved finite controls have been used before this prerecord. This changes neither board authorization nor resource ceiling.
