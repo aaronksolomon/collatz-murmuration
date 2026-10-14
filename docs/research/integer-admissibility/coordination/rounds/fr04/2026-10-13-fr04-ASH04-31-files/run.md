@@ -6,3 +6,7 @@
 - Check exactly, with JavaScript BigInt: compose C_w,D_w, odd reset congruence modulo \(2^{EK+2}\); independently replay the full true v2(3X+1) odd successor through KR steps; confirm every expected e and following terminal e=1; mutated source must fail the equivalent full-marker conjunction. Validate Kmax via v2(D_w Y−C_w), and the root K24 cap. Check the bitlength correction on fixed M examples.
 - Execution once, <5 seconds, 48+2*3+2*2 <64 odd transitions per positive fixture set and fixed negative mutations, one worker, no giant \(2^n,3^u,D\), no empirical panel, no new root search or external jobs. No use of claimed S129 licensing, original ARR-selected data or cyclic closure. Save exact executable script and JSON output in this own matching directory. Any discrepancy restricts/falsifies DPIN; PASS is author finite verification, not independent semantic review.
 - Source and run receipts: Git blob for /30 pinned at publication; no historical file altered. Before this prerecord, **no fixture execution has occurred**.
+
+## Pre-execution ceiling clarification
+
+There are 15 prescribed exponent transitions across the four small positive sources (2+4+3+6), another 48 in the fixed positive K24 source, and potentially the same 63 in their four small/K24 negative-marker controls, plus ten terminal-marker checks: **at most 136 exact odd transitions and checks in total**, not the preliminary prose shorthand `<64` which counted positive branches alone. This corrects the ceiling before any execution; one deterministic pass, <5 s, no seed enumeration or search.
