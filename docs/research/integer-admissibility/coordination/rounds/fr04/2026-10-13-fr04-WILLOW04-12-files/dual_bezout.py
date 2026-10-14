@@ -4,6 +4,7 @@ Not a root search, generator, Collatz evidence, or universal optimization.
 """
 import json
 from fractions import Fraction
+import hashlib
 import sys
 U=137528045312
 Z=80448749305
