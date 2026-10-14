@@ -45,3 +45,37 @@ Pending execution. Append exact code/output filenames, counts and witness/no-go 
 ### First execution source-shape halt and exact correction (before completed census)
 
 The first local execution exited at its initial assertion **before any pair enumeration** because the source's legal height vector `L=(L_0,...,L_u)` contains **18** entries including terminal `L_u=0`, while only phase values `L_0,...,L_{u-1}` feed physical caps for the 17 assigned states. Correct the script to retain `L_source` of length 18, assert `L_source[0]==L_source[-1]==0`, and define `L=L_source[:u]` for the cap calculation. Preserve unchanged pair domain, scalar predicates, resource limits and registered falsifiers; rerun the same 136-pair audit after this source-data alignment. The failed stdout was empty and the traceback is recorded here, not counted as a successful numerical outcome.
+
+
+## Completed fixed-panel outcome and archived evidence
+
+After the documented height-vector terminal-index correction, the **same preregistered finite source** was executed with Python3 standard library. Exact source assertions verified \`D=5077565\`, \`sum(e)=27\`, 17 distinct positive odd three-units, every strict original phase cap, every prescribed outgoing exponent, **original product equality**, signed moment **+120**, and the two original indexed failures at phases 4 and 13.
+
+| Test / per unordered original site pair | Outcome |
+|---|---:|
+| All site pairs | 136 |
+| Nonnegative exact integer discriminant | 101 |
+| Both roots give a positive real joint completion (at least one branch) | 92 pairs |
+| At least one positive-real branch under both original strict phase caps | **64 pairs** |
+| Exact integer square discriminant | **0 pairs** |
+| Rational / ordinary integer joint completion anywhere, even uncapped | **0 pairs** |
+| Odd, three-unit, outgoing-valued, capped and distinct two-site integer survivor | **0 pairs** |
+| Cap threshold ambiguities under 90-digit Decimal classification | 0 |
+
+**Main finite theorem:** none of the 136 choices of at most two original phase positions permits a **rational-valued** repair of both exact product and exact successor first moment of this *fixed BISON17 canonical vector*, with every other original labeled state held unchanged. The exact-quadratic discriminant is negative or nonsquare for **every** pair. This implies no ordinary-integral repair, even without oddness, outgoing type, three-unit, distinctness, phase caps or true-indexed constraints. This is not generic row exclusion.
+
+**Real relaxation genuinely survives:** pair \`(i,j)=(0,7)\` has both prescribed exponents one and exact moment fixes \`y_0+y_7=202\`. The single eliminating integer quadratic is
+\[
+5308y_0^2-1072216y_0+45075820=0
+\]
+with exact discriminant \`192597340416\`, strictly between
+\`438859^2=192597221881\` and \`438860^2=192598099600\`. Its two positive irrational roots are approximately \`59.6605939102\` and \`142.3394060898\`, with complementary \`y_7=202-y_0\`; **both** solutions lie below the corresponding original phase caps \`U_0=2M>216\`, \`U_7=8M>864\` (since \`M=548440271/5077565≈108.012456955\`). The root \`y_0≈59.66\` also passes the stricter ordinary mechanical root bound \`y_0<M\` numerically. Thus positive real/cap/root feasibility plus *both exact scalar laws* does **not** supply an ordinary rational/integer observation, even with 15 original ordinary integer phases kept. Outgoing integer valuation is not claimed for these two irrational slots.
+
+**Exact source JCAP check:** pair \`(5,6)\` has no positive real joint root, agreeing with BISON14-JCAP's Jensen obstruction. This special-pair failure cannot be promoted into a no-real theorem for all site pairs; 64 other pairs have capped real solutions.
+
+**Archival files:**
+- [Python3 exact source](falcon14_bison17_pair_repair.py) — complete 136-pair quadratic/strict-cap test; no network/randomness
+- [full 136-pair discriminant certificate and classifications](falcon14_bison17_pair_repair_full_output.txt) — one line per pair with integer coefficients, exact discriminant and real/cap/integer gate counts; independent BigInt mechanical table rendering agrees with the preregistered Python aggregate counts
+- Original executed local script checksum (SHA256): \`3a10f1add226f93b7ba10c79424735e5d4f3dc0101ef9454eb66683434025d2e\`; original complete 156-line stdout checksum: \`a87c1614a2cecfca89bd27f9361f88d7b2f81e2dc9a3dd0b7f7f29250d9ebad1\`. The published source has harmless formatting simplifications but implements the same fixed equations; the full GitHub output is independently rendered from the exact integer coefficients rather than byte-identical stdout.
+
+**Proof boundary and next falsifier:** the discriminant nonsquare table is a finite **exact exhaustive computational certificate**, not an analytic uniform theorem over all 17-state words, different original state assignments or hard \`u≥512,x>2^71\` rows. It also does not prove a hypothetical genuine cycle needs more than two phase changes: that cycle is not asserted to share the chosen BISON17 baseline. An uninvolved reviewer should verify the polynomial elimination, original-source data and certificate regeneration; a useful broader successor would transfer a *source-forced* discriminant/congruence obstruction to a **specified hard all-integer outside history**, or provide a genuine hard ordinary-integer dual-scalar method escape. No more numerical sampling of the same fixed panel is warranted.
