@@ -27,3 +27,25 @@ Independently replay one explicitly defined \(K=24\) **composite** positive odd 
 W_{24}=(1,2)^{27}\Vert(1,2,2,2)\Vert(1,2)^{24}\Vert(1,2,2,2)
 \]
 with terminal \(X_d\equiv3\bmod4\). Its length is \(d=110\) and exponent sum \(E=167\); use adopted FR03-R1.2's unique odd integer residue modulo \(2^{E+2}\), taking a deterministic positive representative and a prescribed additive modulus lift only if needed to make minimum state \(>2^{71}\) and \(\delta x>P_d\). This is a **single exact cylinder witness, no enumeration of roots**, no artificial closure: verify all 110 *actual* odd exponents, final terminal marker, both local \(\ell=3,Q=0,r=1\) packets at phases 54 and 106, **24** fully joined omitted \((1,2)\) complete packets between phases58 and106, literal incoming54 at both, local canonical heights \(0\le L_j\le9\), exact physical octave, source root restriction failure \(x>2^{75}\), and \(\Gamma_{\rm connector}\) plus normalized packet/clock cost. Source proof should not depend on the fixture, only use it to catch an algebraic error. Use native \`BigInt\`, ≤111 transitions, no network search, wall <5 seconds. Preserve fixture/checker/output in own files; if a different source lift is chosen, report that exact choice. No original ARR selection, S129 full licensing, or global cycle is inferred.
+
+
+## Executed saved-data and deterministic fixture outcomes (2026-10-13 PDT)
+
+All three explicitly preregistered audits were performed **once** as exact native-\`BigInt\` pure-function executions in the provided isolated V8 runtime. The committed \`.mjs\` sources preserve these exact pure-function bodies with small Node CLI entrypoints for Codex/peer reproduction; **the Node CLI was not independently run**, so an independent Node20+/Python checker remains reviewer work. No root-search panel, arbitrary candidate enumeration, Lean execution, external model or paid compute was run.
+
+| Executed fixed source | Exact source Git blob | Exact result Git blob | Outcome |
+|---|---|---|---|
+| \`audit_saved_packets.mjs\`, full three-CPR1/14 witness replay | \`eebbbb562e4a1c7ba24fa29b1d58f0dd56ffe43e\` | \`5f28e7661aa8b8e59c3bbd08b48e190f25291654\` | **PASS**: pinned witness input \`c5e3bbc5a82c7084521b7fdcd2211f48fbfee98d\`, all 331 observed odd transitions, 3 recorded failure endpoints, 11 saved same-length positive-gap quotients, disjoint full omitted packet partition. P0112 length3 54-step gap contains 15 fully locally eligible omitted packets, 21 positive-run letters, total extra \(Q=10\), surplus31 and \(L_{62}=L_{116}=3\). |
+| \`repeated_pair_fixture.mjs\`, prescribed \(x=2^{74}-5\) | \`5996c147f8b2a671534aa1ce9d25834aaf2faa31\` | \`f207d58391698cd881ad28608b3e645a6a3aab93\` | **PASS**: fixed root in necessary numeric band, actual \((1,2)^{24}\) 48 odd edges, terminal e48=1, 23 nonroot complete reset packets, all indexed heights0..4 and strict physical floors, necessary S129 shift bit10, first canonical height support7, first exponent34 crossing23. Correct exact clock and nonzero endpoint defect. Not a full S129 license or cycle. |
+| \`composite_packet_fixture.mjs\`, prescribed \(K=24\) finite word cylinder | \`214bfa6593f7ac3105467d7f071e2d3d83740a20\` | \`c7be0f796884489522c3d19df4339455326c3bf8\` | **PASS**: unique least positive R1.2 cylinder residue at modulus \(2^{169}\), 110 *actual* odd transitions + terminal reset marker, both genuine local length3 packets at 54/106 with full incoming54, 24 complete intervening \((1,2)\) packets, all heights0..8 and strict physical floors, min> \(2^{71}\), normalized gap clock identical to the first repeated fixture. Its root \(>2^{75}\), **proved out of FR04 admissible numerical root band**; no original ARR/cyclic gate. |
+
+Executable review commands in a checked-out repository, **not claims of additional runs**:
+
+\`\`\`bash
+node docs/research/integer-admissibility/coordination/rounds/fr04/2026-10-13-fr04-ASH04-27-files/audit_saved_packets.mjs \
+ docs/research/integer-admissibility/coordination/rounds/cr14/2026-10-13-cr14-CPR1-14-files/witnesses.json
+node docs/research/integer-admissibility/coordination/rounds/fr04/2026-10-13-fr04-ASH04-27-files/repeated_pair_fixture.mjs
+node docs/research/integer-admissibility/coordination/rounds/fr04/2026-10-13-fr04-ASH04-27-files/composite_packet_fixture.mjs
+\`\`\`
+
+**Review/interpretation guard:** actual exact deterministic source tests support only the named finite paths and the proof's local algebra; they do not validate external S129 licensing or original ARR selected membership. The arbitrary-\(K\) nonempty cylinder and saturated price are **proved symbolically** using adopted FR03-R1.2 plus the \((1,2)\) transfer. The 24-case numeric fixture does not by itself establish arbitrary \(K\), a selected mass bound or a uniform failure on the genuine root interval. User/maintainer authorization of another theory-wave computation would require a separate prerecord with clear decision consequences.
