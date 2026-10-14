@@ -1,0 +1,150 @@
+{
+  "scope": "explicit_unlicensed_root_above_band_finite_actual_odd_path",
+  "root": "420362032559487956330795552895323447532879358197755",
+  "root_exceeds_2_75": true,
+  "source_modulus_power": 169,
+  "root_mod_2_83": "9671406556917033397649403",
+  "odd_transitions": 110,
+  "total_exponent_sum": 167,
+  "terminal_next_reset_exponent": 1,
+  "required_head_first_crossing_34": 23,
+  "necessary_shift_bit": 10,
+  "first_positive_canonical_height_phase": 7,
+  "h_min": 0,
+  "h_max": 8,
+  "floor_every_nonroot": true,
+  "min_ge_2_71": true,
+  "first_selected_local": {
+    "s": 54,
+    "v": 58,
+    "ell": 3,
+    "r": 1,
+    "Q": 0,
+    "h": 4,
+    "source": "10109777309243677844624845728273512990249178274764715",
+    "image": "6397593453505764886051660187423082439142058126999547"
+  },
+  "second_selected_local": {
+    "s": 106,
+    "v": 110,
+    "ell": 3,
+    "r": 1,
+    "Q": 0,
+    "h": 8,
+    "source": "108063039132858072418383591440841011876749508247706027",
+    "image": "68383641951261748952258366458657202828255548188001471"
+  },
+  "observed_incoming54_for_both": true,
+  "skip_count": 24,
+  "skip_phases": [
+    {
+      "s": 58,
+      "h": 3
+    },
+    {
+      "s": 60,
+      "h": 4
+    },
+    {
+      "s": 62,
+      "h": 4
+    },
+    {
+      "s": 64,
+      "h": 4
+    },
+    {
+      "s": 66,
+      "h": 4
+    },
+    {
+      "s": 68,
+      "h": 4
+    },
+    {
+      "s": 70,
+      "h": 4
+    },
+    {
+      "s": 72,
+      "h": 5
+    },
+    {
+      "s": 74,
+      "h": 5
+    },
+    {
+      "s": 76,
+      "h": 5
+    },
+    {
+      "s": 78,
+      "h": 5
+    },
+    {
+      "s": 80,
+      "h": 5
+    },
+    {
+      "s": 82,
+      "h": 5
+    },
+    {
+      "s": 84,
+      "h": 6
+    },
+    {
+      "s": 86,
+      "h": 6
+    },
+    {
+      "s": 88,
+      "h": 6
+    },
+    {
+      "s": 90,
+      "h": 6
+    },
+    {
+      "s": 92,
+      "h": 6
+    },
+    {
+      "s": 94,
+      "h": 6
+    },
+    {
+      "s": 96,
+      "h": 7
+    },
+    {
+      "s": 98,
+      "h": 7
+    },
+    {
+      "s": 100,
+      "h": 7
+    },
+    {
+      "s": 102,
+      "h": 7
+    },
+    {
+      "s": 104,
+      "h": 7
+    }
+  ],
+  "gap_surplus": 24,
+  "normalized_gap_mass": [
+    "375220382970014323248325",
+    "26588814358957503287787"
+  ],
+  "normalized_gap_clock": [
+    "375220382970014323248325",
+    "79766443076872509863361"
+  ],
+  "endpoint_defect": "67963279918702260995927570905761879380722668829803716",
+  "original_ARR_selected": "UNOBSERVED",
+  "S129_full_root_license": "UNOBSERVED_AND_ROOT_OUTSIDE_NUMERIC_BAND",
+  "cyclic_closure": "FAILED_AT_FINITE_ENDPOINT"
+}
