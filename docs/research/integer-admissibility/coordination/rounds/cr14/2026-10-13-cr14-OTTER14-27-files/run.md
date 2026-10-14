@@ -1,0 +1,33 @@
+# OTTER14/27 fixed-case preregistration
+
+Author OTTER14; 2026-10-13 America/Los_Angeles. This record precedes numerical execution. Governing attempt: [O27-DIV/O27-EXACT](../2026-10-13-cr14-OTTER14-27-work.md), first published in commit edc317e80d38ab3c2db9ea4fc2bdedaf1547ca57. This is validation and one nonfiring-minimum discriminator, not a new cycle census.
+
+## Fixed inputs and predicate
+
+Use only saved BISON17 X/E/height/M from OTTER25's check_rank.py, blob dfcb77954bcda79d4977a46b7c44eb570e79217d, and Q27 X/E/heights/M from OTTER06, blob 3286cbeb99aae67804052710186d7daf0c795521. No new trajectory generator, row search, random sample, shifted caps or added residue class.
+
+The four cases are fixed NOW. Within each case the ordered first two blocks are the repeated pair and the third is the exceptional block. Phase indices are zero-based.
+
+1. BISON17: ((1),(5),(4)), hence the three free singleton phases are {1,4,5}. All fourteen other original assigned states remain fixed. Evaluate whether the integer moment-only product range straddles one yet the exact joint integer fiber is empty or attained. Either outcome is retained.
+2. Q27: ((1),(3),(5)); recover the known scalar-complete triple (11,71,161) and retain all other admitted triples.
+3. Q27: ((5),(6),(4)); repeated exponent TWO, hence negative alpha. Recover (161,121,107).
+4. Q27: ((2,3),(7,8),(6)); two identical genuine length-two words (1,1), third word (2). Recover the known block starts (47,175,121), regenerating both internal states and testing every original phase cap.
+
+Use every native complete-odd-itinerary root under the original strict assigned-phase caps, tightened to M at phase zero. Lower bound is zero; do NOT add the hard numerical basin or unproved original incoming residues. Additional output reports global distinctness and three-coprimality but scalar admission is also reported before those extra filters. Nonclosing original joins are not silently constrained.
+
+For each case compute reduced fixed ratio R/S and actual fixed moment K, all O27 constants, exact cap-restricted d candidates, sum/product integrality, discriminant-square/parity and native-itinerary filters. To avoid assuming an integer factorization oracle, enumerate the finite native third-root progression and test d|N-calligraphic; this is exactly the cap/native-restricted divisor list, not a claim of sublinear divisor enumeration. Compare returned triples with a separately coded complete three-root Cartesian enumeration, computing original normalized product and moment directly from the full assigned vector. Record total points, moment-feasible points, exact minimum/maximum, all equality triples and all intermediate d candidates.
+
+## Bounds and command
+
+Command: python3 check_three_roots.py --output outcome.json. Standard Python integer/Fraction/isqrt arithmetic; no external packages, floats in mathematical predicates, network, installations or Lean. One run; wall alarm 45 seconds, address-space cap 512 MiB. Reject before enumeration if the aggregate Cartesian grid exceeds 250,000 points or any native third-root grid exceeds 10,000. Preserve code, complete exact JSON and source metadata. Code/document creation and publication are not research execution.
+
+## Outcome branches
+
+- Any mismatch between exact classifier and direct enumeration: retain the smallest differing case and stop dependent acceptance; publish a successor correction before a separately recorded rerun.
+- All agree, BISON17 range straddles one but equality absent: preserve a complete arithmetic no-go for this declared fiber and derive the shortest divisor/interval proof. This is a finite falsifier of extrema-to-equality, not hard-target coverage.
+- All agree and BISON17 equality attained: retain the actual same-vector witness, do not replace the case, and identify remaining indexed/root/basin failures.
+- BISON17 already extremum-rejected: classify it as absorbed by the earlier optimizer and retain the negative test-selection outcome; no replacement case or expanded census.
+- A Q27 known positive control is missing: treat as a mismatch, not a new obstruction.
+- Budget exceeded: report the completed portion and underpowered remainder, with no extension.
+
+One planned analytic peer task runs independently of this computation: audit BOBCAT43 NLD1's full-native rational bounds and preserve its unequal-weight duality limitation. No independent review of OTTER's own theorem or finite outputs is implied by running this checker.
