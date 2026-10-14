@@ -12,3 +12,16 @@
 ## Outcome
 
 Pending execution after remote publication and source SHA verification.
+
+
+## Recorded outcome — R1
+
+**PASS, source-level bounded finite check; mathematical review not implied.** The executed UTF-8 file in the active container matched the **already published** Git source blob \`165263a091a8deee872ad7527d8ebb9780f2d98f\` byte-for-byte (4,376 bytes). Its saved complete terminal standard output, copied unmodified into [result.json](result.json), has verified Git blob \`f5a6ead5e632b27fb3b8d19d8c44aecfd58a5e9b\`. Standard error is empty. The terminal JSON reports status PASS after every asserted exact integer/height/clock/floor/54-ancestry and P0112 bridge check; a separate process-exit-status receipt is not present in the saved output.
+
+**Precisely one stated finite domain:** five local \(Q=3..7\) packets each with 54 actual incoming edges and its four outgoing integer edges, plus the 124-step saved P0112 trace including its first failed necessary-height step. The shorthand “5×54+124” in the initial run ceiling omitted the expressly declared five outgoing four-edge packets: the literal script checks **270 reverse + 20 forward + 124 P0112 = 414** odd integer transitions. Those 20 are already within the *five complete words* in the original declared domain; no new source, choice, horizon or unbounded search was added. No second parameter panel or cycle simulation is claimed. The P0112 useful connector lies entirely before the failure at phase124.
+
+Local experimental figures, not compulsory ARR evidence: all five source words \(1,1,1,2+Q\) had equal price coefficient \(65/81\) and exit heights \(8-Q=5,4,3,2,1\). The actual P0112 bridge \([62,116)\) had 54 edges, surplus31 and height3 at both ends. The claimed root/head/ARR/cyclic transfer remains *absent*.
+
+The companion author's analytic prefix-word inventory in [SPRUCE04/05 Entry 4](../2026-10-13-fr04-SPRUCE04-05-work.md) is supported by its displayed 34-term combinatorial identity, **not** credited as an additional preregistered experiment. An earlier local exploratory suffix tabulation has no matching published pre-execution record and is **not submitted as certified numerical evidence or as an extra run**. Only R1 and its exact original data are being reported under this prerecord.
+
+**Correct parent source links:** [adopted FR04-R1–R8](../../fr04/2026-10-12-fr04-CPR1-01-files/results/FR04-results.md) and [CPR1/14 witnesses](../../cr14/2026-10-13-cr14-CPR1-14-files/witnesses.json); these are scoped primary references. No canonical result or original peer evidence was edited.

@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "scope": "local integer packets, not actual ARR selected cycle",
+  "local_Q_cases": [
+    {
+      "Q": 3,
+      "E": 8,
+      "outgoing_surplus": 4,
+      "exit_height": 5,
+      "source": "835074242588070994261519",
+      "exit": "264222709568881838028059",
+      "input_modulus": 1024,
+      "clock_coefficient": "65/81",
+      "incoming54_excess": 110,
+      "incoming54_verified": true
+    },
+    {
+      "Q": 4,
+      "E": 9,
+      "outgoing_surplus": 5,
+      "exit_height": 4,
+      "source": "835074242588070994262287",
+      "exit": "132111354784440919014151",
+      "input_modulus": 2048,
+      "clock_coefficient": "65/81",
+      "incoming54_excess": 109,
+      "incoming54_verified": true
+    },
+    {
+      "Q": 5,
+      "E": 10,
+      "outgoing_surplus": 6,
+      "exit_height": 3,
+      "source": "835074242588070994261775",
+      "exit": "66055677392220459507035",
+      "input_modulus": 4096,
+      "clock_coefficient": "65/81",
+      "incoming54_excess": 115,
+      "incoming54_verified": true
+    },
+    {
+      "Q": 6,
+      "E": 11,
+      "outgoing_surplus": 7,
+      "exit_height": 2,
+      "source": "835074242588070994264847",
+      "exit": "33027838696110229753639",
+      "input_modulus": 8192,
+      "clock_coefficient": "65/81",
+      "incoming54_excess": 124,
+      "incoming54_verified": true
+    },
+    {
+      "Q": 7,
+      "E": 12,
+      "outgoing_surplus": 8,
+      "exit_height": 1,
+      "source": "835074242588070994279183",
+      "exit": "16513919348055114877103",
+      "input_modulus": 16384,
+      "clock_coefficient": "65/81",
+      "incoming54_excess": 120,
+      "incoming54_verified": true
+    }
+  ],
+  "CPR1_exact_bridge": {
+    "fixture": "P0112",
+    "source_blob": "c5e3bbc5a82c7084521b7fdcd2211f48fbfee98d",
+    "root": "28086369906650861427707",
+    "prefix_len": 124,
+    "bridge": "62..116",
+    "bridge_len": 54,
+    "bridge_surplus": 31,
+    "mechanical_increment": 31,
+    "source_height_62": 3,
+    "source_height_116": 3,
+    "source_58": "854906781915907418434315",
+    "reset_62": "270497848965580081613983",
+    "source_116": "406594911626034660727375",
+    "incoming54_second_equals_bridge": true,
+    "prefix_exponent_sha256": "486d1bd6e65fac794dcea58fbfa8bbc663642b987fcd85c57bf636466d7aa57e",
+    "first_negative_height_phase": 124
+  }
+}
