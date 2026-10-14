@@ -18,3 +18,12 @@ The authoritative witness bytes are already available through the read-only GitH
 ## Second scoped deterministic algebraic fixture (prerecord before run)
 
 Test one **explicit prescribed root**, not a root search: \(K=24,\ x=2^{74}-5\), and the exact odd word \((1,2)^{24}\) plus observed following reset marker. Derive from \(X_{2j}+5=4\cdot 9^j8^{24-j}\) its 48 true odd transitions, head first-crossing 34, shift bit \(v_2(7153x+1568693)\), canonical indexed \(L_j\) and minimum/floor. Validate the formula for normalized total packet edge mass \(15(1-(8/9)^{24})\) and clock \(5(1-(8/9)^{24})\), endpoint defect \(4(9^{24}-8^{24})\). This is **one deterministic theorem-check fixture**, not an empirical sample and not an attempted S129-licensed-root/cycle proof. Resource ≤49 steps, exact BigInt, single run, <5 seconds. Preserve source and output in sibling \`repeated_pair_fixture.mjs\` / \`repeated_pair_result.json\`. A mismatch falsifies the claimed formula; a pass supports only the exact example, with written algebra as primary proof. Independently review missing global ARR/head/closure gates before promotion.
+
+
+## Third deterministic prescribed-word proof fixture (preregistered before execution)
+
+Independently replay one explicitly defined \(K=24\) **composite** positive odd exponent word
+\[
+W_{24}=(1,2)^{27}\Vert(1,2,2,2)\Vert(1,2)^{24}\Vert(1,2,2,2)
+\]
+with terminal \(X_d\equiv3\bmod4\). Its length is \(d=110\) and exponent sum \(E=167\); use adopted FR03-R1.2's unique odd integer residue modulo \(2^{E+2}\), taking a deterministic positive representative and a prescribed additive modulus lift only if needed to make minimum state \(>2^{71}\) and \(\delta x>P_d\). This is a **single exact cylinder witness, no enumeration of roots**, no artificial closure: verify all 110 *actual* odd exponents, final terminal marker, both local \(\ell=3,Q=0,r=1\) packets at phases 54 and 106, **24** fully joined omitted \((1,2)\) complete packets between phases58 and106, literal incoming54 at both, local canonical heights \(0\le L_j\le9\), exact physical octave, source root restriction failure \(x>2^{75}\), and \(\Gamma_{\rm connector}\) plus normalized packet/clock cost. Source proof should not depend on the fixture, only use it to catch an algebraic error. Use native \`BigInt\`, ≤111 transitions, no network search, wall <5 seconds. Preserve fixture/checker/output in own files; if a different source lift is chosen, report that exact choice. No original ARR selection, S129 full licensing, or global cycle is inferred.
