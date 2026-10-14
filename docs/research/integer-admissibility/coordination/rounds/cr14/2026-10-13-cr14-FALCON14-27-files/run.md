@@ -41,3 +41,7 @@ The script must assert the source's first moment, original cap, outgoing type an
 ## Outcome
 
 Pending execution. Append exact code/output filenames, counts and witness/no-go details after the registered run; do not rewrite this prerecord.
+
+### First execution source-shape halt and exact correction (before completed census)
+
+The first local execution exited at its initial assertion **before any pair enumeration** because the source's legal height vector `L=(L_0,...,L_u)` contains **18** entries including terminal `L_u=0`, while only phase values `L_0,...,L_{u-1}` feed physical caps for the 17 assigned states. Correct the script to retain `L_source` of length 18, assert `L_source[0]==L_source[-1]==0`, and define `L=L_source[:u]` for the cap calculation. Preserve unchanged pair domain, scalar predicates, resource limits and registered falsifiers; rerun the same 136-pair audit after this source-data alignment. The failed stdout was empty and the traceback is recorded here, not counted as a successful numerical outcome.
