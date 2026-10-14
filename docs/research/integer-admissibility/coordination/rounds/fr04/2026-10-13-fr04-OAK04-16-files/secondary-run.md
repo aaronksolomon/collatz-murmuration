@@ -11,3 +11,10 @@
 ## Schema correction before numerical execution
 
 The first connected replay attempt **aborted before computing any trajectory**, because the frozen OAK15 JSON has \`common_length_28.successes=2\` as an integer count, not a list. The successful data are in \`common_length_28.rows.filter(r=>r.success)\`; the fixed word must be reconstructed from the second row's \(r_1,r_2,\ell,Q_1,Q_2,\mathrm{pos1},\mathrm{pos2}\), not read from a nonexistent \`word\` field. The original \`secondary_gate_check.mjs\` is preserved as failed reproducibility evidence; the schema-fixed executable is \`secondary_gate_check_v2.mjs\`, to be committed before the sole substantive secondary continuation. No parameter or candidate changes result from the correction.
+
+
+## Executed corrected comparison — 2026-10-13
+
+The first metadata read aborted **before any numerical iteration** because the frozen panel's \`successes\` field is the integer 2; the original failed \`secondary_gate_check.mjs\` remains preserved. After publishing \`secondary_gate_check_v2.mjs\` with the **same fixed second successful row** (no changed source or word), a single bounded exact BigInt physical continuation completed PASS and reached 1 after **211** odd steps. It verified all 53 stipulated \(\ell=5\) literal exponents, both actual reset packet boundaries and equal height 9 at offset53. The first negative canonical height is **−2 at offset73**; the first state below \(2^{71}\) occurs at **offset88**, \(X=2024358110447899773395\), height−4. Peak state is 105 bits; no bit/step cap fired. Full exponent trace and milestones are [secondary-result.json](secondary-result.json).
+
+An independent source/numerator computation in [affine-audit.json](affine-audit.json) verifies \(2^{418}=3^{211}X_s+C_{211}\) and the **unique physically possible** positive source residue of the first 53-word (total exponent84, modulus \(2^{85}\)). Both fixed words, and only those fixed words, are excluded from genuine FR04 cycles by the exact source uniqueness plus reached-1 certificates.
