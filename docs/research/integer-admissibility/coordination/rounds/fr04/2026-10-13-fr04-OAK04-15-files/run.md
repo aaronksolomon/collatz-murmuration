@@ -8,3 +8,14 @@
 - **Execution bounds:** at most15 fixed exponent words, each ≤106 edges, 168 exponent bits, no root search, no random data, no external workers/packages, no Lean execution. One deterministic bounded replay via connected exact JS BigInt after code/prerecord publication, save full output in owned files. It probes a specified method class, not the entire original ARR source domain.
 - **Distinction:** Even an actual shorter positive odd source near \(2^{80..85}\) has no proof it lies in a true globally licensed head/root corridor, original selected mass or closing cycle. A local nonempty cylinder is not a full-condition escape.
 - **Status:** prerecord before execution.
+
+
+## Fixed follow-up selected before phase/root check — 2026-10-13
+
+The preregistered 15-word cylinder test reported the original 106-word source at 168 bits and a 53-edge successful exact odd/reset-marker candidate for the **already enumerated** row \(\ell=4,r=8,Q=3\) with excess placed in the *first* of four positive letters. Freeze **only this** candidate for one deterministic canonical local interface check; no other word, phase or root panel is searched.
+
+Use the source \(X_s=12800427981868930004874751\) obtained from the fixed 53-edge cylinder, full word \(1^8(5,2,2,2)1^{17}2^{24}\), total exponent \(84\); require \(e_s=1\), \(e_{s+12}=1\), \(e_{s+53}=1\), source and all local states 3-units, exact positive odd valuations, physical floor \(X_j\ge2^{71}\), original first selected \((r,\ell,Q)=(8,4,3)\) cone, scale \(\alpha>1/64\), and mechanical height \(L_s=L_{s+12}=L_{s+53}=9\) with nonnegative/integer upper \(L_j\le U_j\).
+
+Choose **one predetermined interior** 55-cell residue \(q_s=d_{\max}+1=2688674477\); solve the unique \(s\equiv q_s z^{-1}\pmod u\), check \(900\le s<u-53\) and that \(q_{s+53}=q_s+(53z-31u)\) belongs to that same *actual* 55-cell. No other s selection. For a common numerical scalar root \(x\), do not use unverified floating logs: prove via the exact inequalities for \(A_s=2^{9+q_s/u}\Lambda^{-s/u}\) and \(t=X_s/A_s\) that the odd-integer interval \((t/\Lambda,t)\cap[2^{71}+3,2^{75})\) is nonempty and admits an \(x\) with both \(P_s=t-x>0\) and \(P_{s+53}<\delta x\). Use \(\delta x>B_*=21218888209/10\) and an interior \(x\), plus \(0<P_{j+1}-P_j=1/(3A_j)<1/3\), without asserting actual root-to-s attachment. Falsifiers include wrong phase/cell, source too large/small, lost height/floor, terminal not reset, or insufficient scalar clock margin.
+
+Output exact phase and local integer state/canonical-height extrema, boundary reset markers, cone; separately record only a **proved existence** of numerical \(x\) from inequalities, not a fictitious explicit integer root. No broader search. This follow-up remains bounded by one 53-edge path and one modular inverse.
