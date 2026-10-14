@@ -1,0 +1,23 @@
+{
+  "D": 2978678759,
+  "L": [0, 0, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0],
+  "M": [176086441085, 2978678759],
+  "canonical_root_below_M": true,
+  "cap_failing_indices": [],
+  "e": [1, 1, 1, 1, 1, 2, 2, 1, 2, 1, 2, 2, 2, 2, 2, 2, 2, 1, 2, 1, 2, 2],
+  "first_cap_failure": null,
+  "full_caps_ok": true,
+  "full_reference_q0": [15399682463, 425525537],
+  "max_cap_ratio": [6148522439576163563, 7152722801822064200],
+  "n": 35,
+  "ordinary_integer_phases": false,
+  "prefix_root": [267416963, 5077565],
+  "root_full_D_attained": false,
+  "scalar_moment_equal": true,
+  "scalar_product_equal": true,
+  "seam_defects": [[-7426709136,66008345], [7426709136,66008345]],
+  "start_caps_ok": true,
+  "suffix_root": [319,13],
+  "t": 17,
+  "u": 22
+}
