@@ -1,0 +1,75 @@
+{
+  "actual_maximum_state": "358128989068058569242131844501582035242512981774577",
+  "actual_minimum_state": "620443761540383724893219",
+  "all_3unit": true,
+  "all_true_odd_steps": true,
+  "backward_exponents": 54,
+  "clock_at_source_and_return": [
+    "6023734335.71384665007684049554926699111288186768669629797125653047466265998218490905160652847568047456877681919517392667285690010118",
+    "6023734335.71853418471708245167082290700188422262124805815205650097374880041719705192056393828935693257080565360918946619736575745497"
+  ],
+  "concrete_numerical_scalar_root": "13406112918861828944495",
+  "delta_times_root": "12047468673.86379786710495333434183319486222700605827124658143324649254761743265074279239509315614768463494487410264815083225539236524360144573402",
+  "exact_53_word_cylinder_least_source": "6957576226317295540153343",
+  "forward_exponents": 59,
+  "lambda_decimal": "1.2964849256630198185992141580233559394375552075603616545577954606258358922807532971858246142847636722217693560369217078179E-12",
+  "mathematical_scope": "Actual local fixed-phase single integer history and valid in-band root scalar; NOT an attained root-to-oldest ancestry, full S129 head, original heavy ARR selection or period.",
+  "max_height": 94,
+  "min_clock_margin": "6023734335.71349780644101177009850916405114863092202981302664602657589606149385703940722935385028825117070693376655395180403791353275",
+  "min_height": 5,
+  "oldest_integer": "358128989068058569242131844501582035242512981774577",
+  "reset_heights": [
+    9,
+    9,
+    9,
+    5
+  ],
+  "reset_phases": [
+    65470613333,
+    65470613345,
+    65470613386,
+    65470613392
+  ],
+  "same_cell_cut": [
+    "2688674476",
+    "5377348952"
+  ],
+  "source": 65470613333,
+  "source_and_return_q": [
+    "2688674477",
+    "3102982970"
+  ],
+  "source_integer": "6957576226317295540153343",
+  "status": "PASS fixed OAK IRL3 exact 113 odd-edge audit",
+  "sum_excess_on_return_53": 31,
+  "three_complete_selected_shape_packets": [
+    {
+      "Q": 4,
+      "ell": 3,
+      "image_integer": "7052500280933932989415423",
+      "image_phase": 65470613345,
+      "r": 9,
+      "source_integer": "6957576226317295540153343",
+      "source_phase": 65470613333
+    },
+    {
+      "Q": 21,
+      "ell": 3,
+      "image_integer": "6972119745595093929115567",
+      "image_phase": 65470613386,
+      "r": 38,
+      "source_integer": "7052500280933932989415423",
+      "source_phase": 65470613345
+    },
+    {
+      "Q": 4,
+      "ell": 3,
+      "image_integer": "620443761540383724893219",
+      "image_phase": 65470613392,
+      "r": 3,
+      "source_integer": "6972119745595093929115567",
+      "source_phase": 65470613386
+    }
+  ],
+  "total_edges": 113
+}
