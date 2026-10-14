@@ -1,0 +1,37 @@
+Q=0 E=9 c=1327 M=2048 source=1670148485176230405438767 exit=2378004386120062432743871 L_exit=6 next_reset_e=1 incoming_oldest=167906158925064565106261879657505720029328765101
+   source_h=6 local_out_heights=[6, 7, 7, 8, 7, 7, 6] incoming_h_minmax=(6,82)
+   min_integer=1670148485176230405438767; earliest_incoming_e=3, entry_e=5, incoming_surplus=108
+   back_incoming54_oldest_to_source=[3, 2, 2, 4, 4, 2, 2, 2, 4, 3, 2, 2, 4, 3, 2, 2, 5, 2, 4, 3, 2, 5, 3, 2, 4, 2, 4, 2, 4, 2, 2, 4, 3, 3, 2, 3, 2, 4, 2, 4, 4, 4, 2, 3, 3, 2, 4, 2, 4, 2, 5, 2, 4, 5]
+   normalized_packet_clock=809/729; exit_to_source_weight_ratio=512/729; source_P_clock_band=(1e9,1e9+1e5)
+Q=1 E=10 c=2863 M=4096 source=1670148485176230405434159 exit=1189002193060031216368655 L_exit=5 next_reset_e=1 incoming_oldest=20988269865633070638224827257301696020352201649
+   source_h=6 local_out_heights=[6, 7, 7, 8, 7, 7, 5] incoming_h_minmax=(6,79)
+   min_integer=1189002193060031216368655; earliest_incoming_e=2, entry_e=5, incoming_surplus=105
+   back_incoming54_oldest_to_source=[2, 4, 4, 3, 2, 5, 2, 5, 2, 5, 3, 3, 2, 3, 2, 3, 2, 2, 2, 2, 3, 2, 5, 2, 3, 2, 3, 2, 4, 3, 3, 2, 2, 4, 3, 3, 2, 2, 5, 3, 3, 2, 4, 2, 4, 2, 3, 2, 5, 2, 4, 3, 2, 5]
+   normalized_packet_clock=809/729; exit_to_source_weight_ratio=1024/729; source_P_clock_band=(1e9,1e9+1e5)
+Q=2 E=11 c=1839 M=8192 source=1670148485176230405449519 exit=594501096530015608189795 L_exit=4 next_reset_e=1 incoming_oldest=10494134932816535319208924673315780044459961345
+   source_h=6 local_out_heights=[6, 7, 7, 8, 7, 7, 4] incoming_h_minmax=(6,78)
+   min_integer=594501096530015608189795; earliest_incoming_e=2, entry_e=3, incoming_surplus=104
+   back_incoming54_oldest_to_source=[2, 2, 2, 2, 3, 2, 4, 2, 2, 4, 2, 5, 3, 3, 3, 3, 2, 2, 5, 3, 3, 2, 5, 2, 4, 2, 4, 4, 2, 5, 2, 2, 2, 2, 5, 3, 2, 4, 4, 4, 4, 2, 2, 3, 2, 2, 4, 2, 2, 5, 3, 3, 2, 3]
+   normalized_packet_clock=809/729; exit_to_source_weight_ratio=2048/729; source_P_clock_band=(1e9,1e9+1e5)
+Q=3 E=12 c=16175 M=16384 source=1670148485176230405455663 exit=297250548265007804095991 L_exit=3 next_reset_e=1 incoming_oldest=41976539731266141276990121242878631641670540721
+   source_h=6 local_out_heights=[6, 7, 7, 8, 7, 7, 3] incoming_h_minmax=(6,80)
+   min_integer=297250548265007804095991; earliest_incoming_e=2, entry_e=3, incoming_surplus=106
+   back_incoming54_oldest_to_source=[2, 4, 3, 2, 4, 5, 2, 4, 2, 4, 4, 2, 2, 2, 3, 3, 2, 5, 2, 5, 2, 4, 2, 2, 5, 2, 3, 2, 2, 3, 2, 4, 5, 2, 3, 2, 2, 5, 3, 2, 2, 3, 2, 3, 3, 3, 2, 4, 5, 2, 2, 2, 5, 3]
+   normalized_packet_clock=809/729; exit_to_source_weight_ratio=4096/729; source_P_clock_band=(1e9,1e9+1e5)
+Q=4 E=13 c=12079 M=32768 source=1670148485176230405517103 exit=148625274132503902053463 L_exit=2 next_reset_e=1 incoming_oldest=687743626957064458707506306805519380209590041441461
+   source_h=6 local_out_heights=[6, 7, 7, 8, 7, 7, 2] incoming_h_minmax=(6,94)
+   min_integer=148625274132503902053463; earliest_incoming_e=5, entry_e=5, incoming_surplus=120
+   back_incoming54_oldest_to_source=[5, 2, 5, 3, 3, 2, 4, 2, 4, 2, 2, 2, 3, 2, 4, 4, 4, 5, 2, 5, 2, 5, 2, 5, 3, 3, 2, 3, 3, 3, 2, 4, 4, 2, 5, 3, 2, 4, 4, 4, 5, 2, 2, 4, 3, 2, 4, 4, 4, 2, 2, 3, 2, 5]
+   normalized_packet_clock=809/729; exit_to_source_weight_ratio=8192/729; source_P_clock_band=(1e9,1e9+1e5)
+Q=5 E=14 c=36655 M=65536 source=1670148485176230405443375 exit=74312637066251951023451 L_exit=1 next_reset_e=1 incoming_oldest=343871813478532229338573074791670979349603644028725
+   source_h=6 local_out_heights=[6, 7, 7, 8, 7, 7, 1] incoming_h_minmax=(6,93)
+   min_integer=74312637066251951023451; earliest_incoming_e=5, entry_e=5, incoming_surplus=119
+   back_incoming54_oldest_to_source=[5, 3, 2, 5, 2, 5, 3, 2, 4, 4, 5, 2, 3, 2, 4, 3, 2, 2, 5, 3, 2, 4, 5, 2, 5, 3, 2, 2, 5, 2, 5, 2, 5, 3, 2, 4, 4, 2, 4, 2, 4, 4, 3, 2, 4, 2, 2, 3, 2, 5, 2, 2, 2, 5]
+   normalized_packet_clock=809/729; exit_to_source_weight_ratio=16384/729; source_P_clock_band=(1e9,1e9+1e5)
+Q=6 E=15 c=20271 M=131072 source=1670148485176230405492527 exit=37156318533125975512819 L_exit=0 next_reset_e=1 incoming_oldest=167906158925064565111666549483557546615406449409
+   source_h=6 local_out_heights=[6, 7, 7, 8, 7, 7, 0] incoming_h_minmax=(6,82)
+   min_integer=37156318533125975512819; earliest_incoming_e=2, entry_e=3, incoming_surplus=108
+   back_incoming54_oldest_to_source=[2, 2, 2, 4, 2, 5, 2, 2, 5, 3, 3, 3, 2, 3, 2, 4, 4, 4, 4, 5, 3, 3, 2, 3, 2, 2, 4, 4, 5, 3, 3, 2, 3, 2, 4, 3, 2, 4, 4, 2, 3, 2, 4, 4, 2, 2, 3, 3, 2, 4, 2, 2, 3, 3]
+   normalized_packet_clock=809/729; exit_to_source_weight_ratio=32768/729; source_P_clock_band=(1e9,1e9+1e5)
+PASS: seven exact cone-bound local source/packet/full incoming54 constructions; common numerical root/phase/height and packet clock, distinct integer source/terminal images
+SCOPE: NOT a genuine S129 head, original ARR-selected population, same single global path, canonical full cycle or cyclic closure.
