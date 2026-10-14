@@ -34,3 +34,13 @@ For each \(1\le\ell\le7\) and each of four choices (first packet surplus \(Q_1=7
 Each word has 53 edges, E=84, both complete packets follow the **same** \(\ell\), and both pass the public cone (verify). Compute exact unique final-odd 2-adic source modulo \(2^{85}\), full positive odd replay, terminal exponent-one marker, 3-unit, source within the conservative \(2^{81}<X_s<(3/4)2^{84}\) window. Select **first** satisfying row in lexicographic (ell, first placement, second placement) order, if any; then use the *same fixed* \(q_s=d_{\max}+1\) phase, height \(h=9\), corridor/floor tests, no root search. Preserve all failed rows and give the first exact failed predicate if none survives.
 
 This is a strictly stronger **local observation-class test**, not a new original heavy-selection claim; the finite 28-cylinder check and its source/height/phase proof must be recorded before treating the candidate as an actual same-length local path. No larger search or external computation is authorized by this prerecord.
+
+
+## Fixed first common-length success: local phase and successor discriminator
+
+The 28-word census has exactly two rows meeting the **predeclared** conservative source-size, 3-unit and terminal reset-marker tests; the **first lexicographic success** is frozen:
+\(\ell=3,r_1=9,Q_1=4\) terminal; \(r_2=38,Q_2=21\) first; \(X_s=6957576226317295540153343\), total packet length 53 and sum84, positive word \(1^9,2,2,6,1^{38},23,2,2\). The other \(\ell=5\) success remains only a reported comparison, not chosen as a new search branch.
+
+Compute its exact height/floor at the **same predetermined** \(q_s=d_{\max}+1\), same unique \(s\), starting \(h_s=9\), along all 53 edges, verifying the two complete packet boundaries, source and next-reset markers, the \(\ell=3\) public cone at both packet starts, and the physical floor \(X_t>2^{71}\). The selected pair endpoints *at the same source 55-cell* are \(s\) and \(s+53\), but the latter is currently only a reset marker, **not** a verified complete outgoing length-three packet. To test that missing local selector gate, extend **only this exact terminal integer** by at most 60 accelerated odd edges until its first following reset, record its true \(r_b,\ell_b,Q_b\), then stop. A mismatch with \(\ell=3\) is a first missing gate, not evidence the earlier actual path is false. No alternative source/root or new parameter sweep.
+
+If this terminal successor packet is actually \(\ell=3\), the observed local pair is a stronger common-length, same-height/cell, attained connector witness (still not a full licensed cycle). If not, preserve the strongest attained two-complete-packet counterfamily and explicitly state the nontransfer to the original same-\(\ell\) selected pair theorem.
