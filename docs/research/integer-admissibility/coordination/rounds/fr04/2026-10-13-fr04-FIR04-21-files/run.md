@@ -28,3 +28,14 @@ A_v=A_s(3/2)^r(3/4)^\ell2^{-Q},\qquad
 Test the existing exact local \(r=\ell=3\) words with two **additional actual e=1** edges at phase906 (one per alternative), both within the physical source/floor/clock tube. Predict first-gap prices \(512/(2187A_s)\) at \(Q=0\) and \(4096/(2187A_s)\) at \(Q=3\); the original packet price remains \(809/(729A_s)\) both.
 - **Global hypothesis scope:** For any actual original selected chronological source family \(s_i\), packet intervals \([s_i,v_i)\) are disjoint. A proposed inequality may add the one actual first connector edge \([v_i,v_i+1)\) **only** when \(v_i<s_{i+1}\) (or an independently nonoverlapping terminal edge), never when \(v_i=s_{i+1}\). Compare to full \(\delta x\) once; preserve initial/terminal/root singleton.
 - **Decision/falsifiers:** Check exact factor \(2^Q\) and all four rational local clock numbers; if the factor or postpacket e_v=1 fails, reject the stronger bound. Do not infer compulsory original selected **proper-gap weight** from CPR1's finite biased witness or CB10's few matched pairs. No new root/phase or sampling expansion; only two additional exact odd integer transitions and analytic proof.
+
+## Preregistered renewal-count price theorem audit (before exact combinatorial execution)
+
+- **Candidate exact bound:** An actual reset-to-reset gap of \(d\ge2m\) odd edges comprising exactly \(m\ge1\) complete primitive reset blocks has
+\[
+A_v(P_t-P_v)\ge F(d,m)=1+(2/3)^{d-2m+2}[9-10(8/9)^{m-1}].
+\]
+Equality is expected on word \(1^{d-2m+1}2(12)^{m-1}\), every positive letter exponent two. For \(m=1\), this is FR03-R8's \(1-(2/3)^d\); for \(m\ge2\), predicted \(F(d,m)>1\).
+- **Bounded exact falsifier:** Independently enumerate every length \(2\le d\le12\) binary exponent word with first exponent one and last exponent two, determine \(m=1+\#(2\to1)\), compute exact rational \(A_v\Phi=(1/3)\sum_{j=0}^{d-1}(2/3)^j2^{\sum_{i<j}(e_i-1)}\), compare with \(F(d,m)\), verify every equality right-justified word. Independently check \(d=54,m=15\) versus the exact CPR1/14 P0112 local normalized cost \(259551139597142877556442873/58149737003040059690390169\).
+- **Execution:** Python3 stdlib \`fractions.Fraction\` and \`itertools.product\`; fewer than 10000 small binary words, one core, small memory, no random/network/installation/Lean. Save \`renewal_price_audit.py\`, \`renewal-result.txt\`, and receipt. Any false bound, incorrect marker count, failed sharp equality or missing \(m\ge2\) strictness is a falsifier. The mathematical proof and original-selected transfer remain separate.
+- **Coverage guard:** A lower depending on an actually observed primitive reset count \(m\) is *not* a selected-source target-covering upper unless one proves that much omitted reset occupation on the original root/head/gap; local CPR witness selection does not transfer to original ARR population.
