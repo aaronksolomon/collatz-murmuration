@@ -19,3 +19,18 @@ Use the source \(X_s=12800427981868930004874751\) obtained from the fixed 53-edg
 Choose **one predetermined interior** 55-cell residue \(q_s=d_{\max}+1=2688674477\); solve the unique \(s\equiv q_s z^{-1}\pmod u\), check \(900\le s<u-53\) and that \(q_{s+53}=q_s+(53z-31u)\) belongs to that same *actual* 55-cell. No other s selection. For a common numerical scalar root \(x\), do not use unverified floating logs: prove via the exact inequalities for \(A_s=2^{9+q_s/u}\Lambda^{-s/u}\) and \(t=X_s/A_s\) that the odd-integer interval \((t/\Lambda,t)\cap[2^{71}+3,2^{75})\) is nonempty and admits an \(x\) with both \(P_s=t-x>0\) and \(P_{s+53}<\delta x\). Use \(\delta x>B_*=21218888209/10\) and an interior \(x\), plus \(0<P_{j+1}-P_j=1/(3A_j)<1/3\), without asserting actual root-to-s attachment. Falsifiers include wrong phase/cell, source too large/small, lost height/floor, terminal not reset, or insufficient scalar clock margin.
 
 Output exact phase and local integer state/canonical-height extrema, boundary reset markers, cone; separately record only a **proved existence** of numerical \(x\) from inequalities, not a fictitious explicit integer root. No broader search. This follow-up remains bounded by one 53-edge path and one modular inverse.
+
+
+## Second bounded discriminator: genuine same-length two-packet shape (prerecorded before execution)
+
+The first fixed physical word succeeded but its intervening complete packet had a different length (4 vs 24). The round's original selected-carrier question retains **one common complete following positive-run length**. Test a second **fully deterministic finite class of at most 28 words**, without changing \((R,G)=(12,7)+(41,24)\):
+
+For each \(1\le\ell\le7\) and each of four choices (first packet surplus \(Q_1=7-\ell\) placed on its first or last positive edge; second packet surplus \(Q_2=24-\ell\) placed on its first or last positive edge), form
+\[
+1^{12-\ell}(2+d_1)\cdots(2+d_\ell)\ \cdot\
+1^{41-\ell}(2+c_1)\cdots(2+c_\ell),
+\quad \sum d_i=7-\ell,\ \sum c_i=24-\ell.
+\]
+Each word has 53 edges, E=84, both complete packets follow the **same** \(\ell\), and both pass the public cone (verify). Compute exact unique final-odd 2-adic source modulo \(2^{85}\), full positive odd replay, terminal exponent-one marker, 3-unit, source within the conservative \(2^{81}<X_s<(3/4)2^{84}\) window. Select **first** satisfying row in lexicographic (ell, first placement, second placement) order, if any; then use the *same fixed* \(q_s=d_{\max}+1\) phase, height \(h=9\), corridor/floor tests, no root search. Preserve all failed rows and give the first exact failed predicate if none survives.
+
+This is a strictly stronger **local observation-class test**, not a new original heavy-selection claim; the finite 28-cylinder check and its source/height/phase proof must be recorded before treating the candidate as an actual same-length local path. No larger search or external computation is authorized by this prerecord.
