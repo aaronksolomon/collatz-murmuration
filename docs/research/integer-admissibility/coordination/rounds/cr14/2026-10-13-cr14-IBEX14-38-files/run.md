@@ -29,3 +29,47 @@ Exact Python standard-library \`Fraction\` arithmetic with lexicographic one-ext
 Reusing **only the same three named legal words** and integer cap data, inspect each nonwrapping pair \(i,i+1\), \(0\le i<u-1\), with \(e_i,e_{i+1}\in\{1,2\}\) and opposite types. Choose every original positive odd 3-free integer \(x_i\) under its strict original cap (at root additionally \(x_0<M\)), \(x_i\le1024\), and true outgoing exponent \(e_i\); **deterministically set \(x_{i+1}=T(x_i)\)** and require it under its original cap, odd/3-free and with true outgoing exponent \(e_{i+1}\). Fix source-assigned \(e\ge3\) phases as stage1. All other phases remain e1/e2 free, both nonempty. On exactly this one-word genuine true-edge partial assignment, test product-only cap iff versus Jensen joint moment infeasibility/no-go using exact \`Fraction\` and integer comparisons. Stop at first product-only pass but joint failure, preferring a **moment-feasible Jensen rejection**; report candidate/exclusion counters. Hard upper bound \(\le100000\) adjacent pair/state candidates **per source**. No new word, seed panels, synthetic root rotation or changed family. If no strict witness, report that this finite **one-edge activation** attempt did not fire, not a theorem forbidding longer/genuine trajectories.
 
 **Stage2 at prerecord:** NOT EXECUTED. No extra job, external worker, package install or Lean check.
+
+
+## Actual stage 2 and root-cap adversarial check — 2026-10-13
+
+**Interpreter:** Python 3.13.5, stdlib \`fractions.Fraction\`; no installation, network search, engine/model call, FR04 panel or unregistered word. Private bounded scripts: \`/mnt/data/ibex38_check.py\` SHA256 \`665ed519e5aacdbf1b5bfaac599a6a18eedc504b07b7fa016c01a979a503e673\`, \`/mnt/data/ibex38_edgecheck.py\` SHA256 \`ed6b9f13527e0dc3b75fde71150e113374edf8bba51309f7974cfdf96f87de6b\`; small JSON outputs SHA256 \`5e4d18c6e6c64da2497a029aa02e5a06d5e2146063cd3b78420e0d7d5032acc4\`, \`149b86a2231f20cdd43ecab16d1c382f1158a8f9c3154b8c72498077beaab76e\`. These scratch paths are **local-only**, not claimed to be available in Git; the exact decisive fixed certificate is published at [envelope_certificate.py](envelope_certificate.py), which an independent peer must run on its actual source blob.
+
+Initial execution hit and corrected a standard-library call error (\`math.prod(..., F(1))\` has keyword-only \`start\`; replaced by \`math.prod(..., start=F(1))\`) **before** producing any stage-one outcome. The corrected standalone script completed the stated preregistered finite domain.
+
+Stage 2 exact attempted counters, *with the original* \(U_0=2M\) cap (the stronger canonical strict root cap is checked separately below):
+
+| Named finite source | Mixed-type adjacent original pairs | Candidate first-phase odd, 3-free, correctly valued under cap | Locally true two-phase edges with both outgoing types/caps | Product-only passes | Jensen rejects | Product-only passes AND Jensen rejects |
+|---|---:|---:|---:|---:|---:|---:|
+| Mechanical5 | 3 | 17 | 4 | 2 | 3 | 1 |
+| BISON-C1 | 5 | 396 | 90 | 85 | 6 | 1 |
+| OTTER-Q27 | 7 | 458 | 115 | 115 | 0 | 0 |
+
+Q27 is a **passing comparison control**: its saved fully assigned integer vector already has both exact scalars; none of these 115 partial edge fibers was rejected by this sufficient Jensen screen. This panel is a finite fixed-source arithmetic calibration, *not* statistical evidence for large-cycle prevalence.
+
+The first mechanical true-edge partial is \((x_1,x_2)=(25,19)\), with actual \(\nu_2(3\cdot25+1)=2,\ T(25)=19,\ \nu_2(3\cdot19+1)=1\). Original-cap product-only passes and moment-bound fails. **But the stronger canonical \(x_0<M\) cap causes product-only to fail already**, so this is pruned as a physical selector. Likewise the earlier one-phase \((x_1=17)\) witness is pruned by \(x_0<M\). Do not claim a new physical obstruction from either.
+
+A stronger **C1 fixed partial** survives this audit:
+\[
+F=\{9:445,\ 12:41,\ 13:31,\ 14:221,\ 16:125\},
+\]
+on the original C1 canonical \(u=17,n=27,D=5{,}077{,}565\) word. The pair \(41\xrightarrow{e_{12}=2}31\) is an actual original-indexed true edge, all five fixed values are positive odd 3-units with correct outgoing valuations and strictly under their own caps. Impose **the tighter canonical root cap** \(0<y_0<M=548440271/5077565\) on the free root phase and ordinary phase-specific caps on every other free phase. Exact frozen moment sum \(M_F=-488\), free group sizes \(a=9,b=3\), \(C=-1931\) give
+\[
+S_1^*=\frac{18579822351}{10155130},\qquad
+S_2^*=\frac{8775044336}{5077565},\qquad
+P_F=\frac{125415215104}{504018125}.
+\]
+**Exact independent \`Fraction\` comparisons** (no floating-point inference):
+\[
+P_F\prod_{i\notin F}(3+1/V_i)<2^{27}-131102
+\quad\text{while}\quad
+P_F(3+9/S_1^*)^9(3+3/S_2^*)^3
+>2^{27}+218582 .
+\]
+Therefore AOP-R55 product-only admits a strictly capped positive-real completion **even with the tighter root cap**, while the exact first moment makes simultaneous positive-real product completion **impossible**. The published fixed [envelope_certificate.py](envelope_certificate.py) independently recalculates these exact inequalities for source review.
+
+**Adversarial original-genealogy boundary:** C1's selected actual edge does **not** extend to the preceding original index: a hypothetical exponent-one predecessor of \(x_{12}=41\) would be \((2\cdot41-1)/3=27\), divisible by three, so not a 3-free cycle state. Nor is the phase-13 actual output \(T(31)=47\) equal to the fixed phase-14 integer 221. Hence this finite one-edge positive-scalar fiber is **not a target-containing original indexed profile**; a stricter integer-genealogy test can reject its chosen assignment without needing the two-scalar envelope. The result is precisely a **nonautomatic scalar information/partial-fiber rejection**, not zero-fiber exclusion.
+
+**Preregistration deviation:** The Stage 2 script finished the complete *same three named fixed-source domains* after finding the first mechanical locally true-edge hit, rather than immediately stopping; this was to challenge the first hit's missing stricter root gate. All three stayed below the original 100,000 tuple per-source ceilings (17, 396, 458 first-source candidates respectively), no new word, horizon or sampling family was introduced. This is disclosed as a stop-rule deviation, not concealed as a perfectly followed prerecord. Future probes should honor their stated stop rules or prerecord a fresh continuation.
+
+**Result status:** fixed exact integer/rational witness verified by two simple independent local calculations; the broad water-filling theorem and the published checker remain **author-claimed until uninvolved mathematical/source review**. The full genuine integer target remains unproved, with required original incoming PIN/indexed receiver assignment absent. No empirical Collatz cycle frequency, global n/u exclusion, claimed prime-family supply or background work.
