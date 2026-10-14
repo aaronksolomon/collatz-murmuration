@@ -1,0 +1,159 @@
+{
+  "inputSha": "e000376f6abd0a1bd3de30b70be9939604d21ff7",
+  "verified": true,
+  "tests": {
+    "AA": {
+      "edges": 34,
+      "min17589Margin": 33123,
+      "minLocalMargin": 39,
+      "maxV": 139,
+      "declaredLambda": "27/16"
+    },
+    "AB": {
+      "edges": 34,
+      "min17589Margin": 18463,
+      "minLocalMargin": 18463,
+      "maxV": 15788,
+      "declaredLambda": "17589/10000"
+    },
+    "AC": {
+      "edges": 34,
+      "min17589Margin": 35178,
+      "minLocalMargin": 30,
+      "maxV": 590,
+      "declaredLambda": "27/16"
+    },
+    "BA": {
+      "edges": 34,
+      "min17589Margin": 48188,
+      "minLocalMargin": 121,
+      "maxV": 756,
+      "declaredLambda": "87/50"
+    },
+    "BB": {
+      "edges": 34,
+      "min17589Margin": 33123,
+      "minLocalMargin": 36,
+      "maxV": 206,
+      "declaredLambda": "27/16"
+    },
+    "BC": {
+      "edges": 34,
+      "min17589Margin": 33123,
+      "minLocalMargin": 31,
+      "maxV": 226,
+      "declaredLambda": "27/16"
+    },
+    "CA": {
+      "edges": 34,
+      "min17589Margin": 35178,
+      "minLocalMargin": 67,
+      "maxV": 318,
+      "declaredLambda": "55/32"
+    },
+    "CB": {
+      "edges": 34,
+      "min17589Margin": 28657,
+      "minLocalMargin": 399,
+      "maxV": 2023,
+      "declaredLambda": "349/200"
+    },
+    "CC": {
+      "edges": 34,
+      "min17589Margin": 33123,
+      "minLocalMargin": 44,
+      "maxV": 164,
+      "declaredLambda": "27/16"
+    }
+  },
+  "sourceGamma": "44/25",
+  "graphLambda": "17589/10000",
+  "tileAValues": [
+    64,
+    137,
+    102
+  ],
+  "tileAIntegerMargins": [
+    1280,
+    441,
+    7606
+  ],
+  "tileCValues": [
+    376,
+    746,
+    501
+  ],
+  "tileCIntegerMargins": [
+    373550520,
+    28842394,
+    110007629
+  ],
+  "allNineGraphNames": [
+    "AA",
+    "AB",
+    "AC",
+    "BA",
+    "BB",
+    "BC",
+    "CA",
+    "CB",
+    "CC"
+  ],
+  "jacobianResidues": [
+    {
+      "expanding": 1,
+      "contracting": 1,
+      "val": 2,
+      "allowed": true
+    },
+    {
+      "expanding": 1,
+      "contracting": 2,
+      "val": 2,
+      "allowed": true
+    },
+    {
+      "expanding": 1,
+      "contracting": 4,
+      "val": 0,
+      "allowed": false
+    },
+    {
+      "expanding": 2,
+      "contracting": 1,
+      "val": 2,
+      "allowed": true
+    },
+    {
+      "expanding": 2,
+      "contracting": 2,
+      "val": 2,
+      "allowed": true
+    },
+    {
+      "expanding": 2,
+      "contracting": 4,
+      "val": 0,
+      "allowed": false
+    },
+    {
+      "expanding": 4,
+      "contracting": 1,
+      "val": 1,
+      "allowed": true
+    },
+    {
+      "expanding": 4,
+      "contracting": 2,
+      "val": 1,
+      "allowed": true
+    },
+    {
+      "expanding": 4,
+      "contracting": 4,
+      "val": 4,
+      "allowed": true
+    }
+  ],
+  "claim": "Exact finite graph, dyadic tile and 5-adic residue arithmetic only; no source population or integer attainment inferred."
+}
