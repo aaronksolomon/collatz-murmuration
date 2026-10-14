@@ -1,0 +1,1138 @@
+{
+  "scope": "fixed_saved_CPR1_14_witness_replay_only_not_ARR_selected",
+  "source_git_blob": "c5e3bbc5a82c7084521b7fdcd2211f48fbfee98d",
+  "row": {
+    "u": "137528045312",
+    "z": "80448749305"
+  },
+  "records": [
+    {
+      "seed_id": "P0108",
+      "root": "28620478945370358832123",
+      "head_necessary_shift": 24,
+      "observed_odd_steps": 108,
+      "failure": {
+        "gates": [
+          "negative_canonical_height"
+        ],
+        "height": -2,
+        "phase": 108,
+        "root": "28620478945370358832123",
+        "seed_id": "P0108",
+        "state": "8083196881329759380875",
+        "stratum": "biased_exact_prefix_depth_64_head_24"
+      },
+      "packet_count": 26,
+      "locally_eligible_with_incoming54": 10,
+      "checked_same_length_examples": [
+        {
+          "ell": 1,
+          "source_phase": 88,
+          "reset_phase": 90,
+          "next_source_phase": 98,
+          "gap": 8,
+          "actual_gap_exponent_surplus": 11,
+          "gap_start_state": "2867546120097164776014127",
+          "gap_end_state": "35884800136485096159799",
+          "endpoint_height": [
+            6,
+            0
+          ],
+          "prior_packet_normalized_mass": [
+            "5",
+            "3"
+          ],
+          "connector_normalized_mass_to_prior_source": [
+            "86920",
+            "19683"
+          ],
+          "connector_over_prior_packet_mass": [
+            "17384",
+            "6561"
+          ],
+          "connector_mass_over_next_source_weight": [
+            "32595",
+            "524288"
+          ],
+          "connector_local_clock_over_gap_source_inverse_A": [
+            "10865",
+            "6561"
+          ],
+          "weight_replenishment_ratio_w_t_over_w_v": [
+            "524288",
+            "6561"
+          ],
+          "full_selected_interval_normalized_mass": [
+            "119725",
+            "19683"
+          ],
+          "omitted_reset_packets": [
+            {
+              "s": 90,
+              "v": 98,
+              "r": 3,
+              "ell": 5,
+              "Q": 6,
+              "h": 6,
+              "cone": false,
+              "eligible_incoming54": false,
+              "source": "2867546120097164776014127",
+              "image": "35884800136485096159799",
+              "E": 19,
+              "relative_mass_to_gap_source": [
+                "10865",
+                "2187"
+              ],
+              "passes_original_length": false
+            }
+          ],
+          "omission_count": 1,
+          "omitted_cone_fail": [
+            90
+          ],
+          "omitted_height_fail": [],
+          "omitted_different_length": [
+            90
+          ]
+        }
+      ]
+    },
+    {
+      "seed_id": "P0149",
+      "root": "22452399238371927284731",
+      "head_necessary_shift": 35,
+      "observed_odd_steps": 99,
+      "failure": {
+        "gates": [
+          "negative_canonical_height"
+        ],
+        "height": -2,
+        "phase": 99,
+        "root": "22452399238371927284731",
+        "seed_id": "P0149",
+        "state": "10556687321577954452989",
+        "stratum": "biased_exact_prefix_depth_64_head_35"
+      },
+      "packet_count": 26,
+      "locally_eligible_with_incoming54": 10,
+      "checked_same_length_examples": [
+        {
+          "ell": 1,
+          "source_phase": 66,
+          "reset_phase": 68,
+          "next_source_phase": 79,
+          "gap": 11,
+          "actual_gap_exponent_surplus": 9,
+          "gap_start_state": "9852319934516499154812031",
+          "gap_end_state": "1664456290664476657655227",
+          "endpoint_height": [
+            8,
+            6
+          ],
+          "prior_packet_normalized_mass": [
+            "5",
+            "3"
+          ],
+          "connector_normalized_mass_to_prior_source": [
+            "3609560",
+            "531441"
+          ],
+          "connector_over_prior_packet_mass": [
+            "721912",
+            "177147"
+          ],
+          "connector_mass_over_next_source_weight": [
+            "1353585",
+            "1048576"
+          ],
+          "connector_local_clock_over_gap_source_inverse_A": [
+            "451195",
+            "177147"
+          ],
+          "weight_replenishment_ratio_w_t_over_w_v": [
+            "1048576",
+            "177147"
+          ],
+          "full_selected_interval_normalized_mass": [
+            "4495295",
+            "531441"
+          ],
+          "omitted_reset_packets": [
+            {
+              "s": 68,
+              "v": 76,
+              "r": 6,
+              "ell": 2,
+              "Q": 0,
+              "h": 8,
+              "cone": true,
+              "eligible_incoming54": true,
+              "source": "9852319934516499154812031",
+              "image": "63126045986682373979220451",
+              "E": 10,
+              "relative_mass_to_gap_source": [
+                "6433",
+                "2187"
+              ],
+              "passes_original_length": false
+            },
+            {
+              "s": 76,
+              "v": 79,
+              "r": 1,
+              "ell": 2,
+              "Q": 5,
+              "h": 11,
+              "cone": true,
+              "eligible_incoming54": false,
+              "source": "63126045986682373979220451",
+              "image": "1664456290664476657655227",
+              "E": 10,
+              "relative_mass_to_gap_source": [
+                "277504",
+                "59049"
+              ],
+              "passes_original_length": false
+            }
+          ],
+          "omission_count": 2,
+          "omitted_cone_fail": [],
+          "omitted_height_fail": [
+            76
+          ],
+          "omitted_different_length": [
+            68,
+            76
+          ]
+        },
+        {
+          "ell": 1,
+          "source_phase": 79,
+          "reset_phase": 81,
+          "next_source_phase": 85,
+          "gap": 4,
+          "actual_gap_exponent_surplus": 5,
+          "gap_start_state": "1872513326997536239862131",
+          "gap_end_state": "296237459935157100446939",
+          "endpoint_height": [
+            6,
+            3
+          ],
+          "prior_packet_normalized_mass": [
+            "5",
+            "3"
+          ],
+          "connector_normalized_mass_to_prior_source": [
+            "1256",
+            "243"
+          ],
+          "connector_over_prior_packet_mass": [
+            "1256",
+            "405"
+          ],
+          "connector_mass_over_next_source_weight": [
+            "471",
+            "512"
+          ],
+          "connector_local_clock_over_gap_source_inverse_A": [
+            "157",
+            "81"
+          ],
+          "weight_replenishment_ratio_w_t_over_w_v": [
+            "512",
+            "81"
+          ],
+          "full_selected_interval_normalized_mass": [
+            "1661",
+            "243"
+          ],
+          "omitted_reset_packets": [
+            {
+              "s": 81,
+              "v": 85,
+              "r": 1,
+              "ell": 3,
+              "Q": 2,
+              "h": 6,
+              "cone": true,
+              "eligible_incoming54": true,
+              "source": "1872513326997536239862131",
+              "image": "296237459935157100446939",
+              "E": 9,
+              "relative_mass_to_gap_source": [
+                "157",
+                "27"
+              ],
+              "passes_original_length": false
+            }
+          ],
+          "omission_count": 1,
+          "omitted_cone_fail": [],
+          "omitted_height_fail": [],
+          "omitted_different_length": [
+            81
+          ]
+        },
+        {
+          "ell": 2,
+          "source_phase": 68,
+          "reset_phase": 76,
+          "next_source_phase": 87,
+          "gap": 11,
+          "actual_gap_exponent_surplus": 14,
+          "gap_start_state": "63126045986682373979220451",
+          "gap_end_state": "333267142427051738002807",
+          "endpoint_height": [
+            11,
+            3
+          ],
+          "prior_packet_normalized_mass": [
+            "6433",
+            "2187"
+          ],
+          "connector_normalized_mass_to_prior_source": [
+            "38970702848",
+            "387420489"
+          ],
+          "connector_over_prior_packet_mass": [
+            "5567243264",
+            "162798093"
+          ],
+          "connector_mass_over_next_source_weight": [
+            "114171981",
+            "33554432"
+          ],
+          "connector_local_clock_over_gap_source_inverse_A": [
+            "38057327",
+            "177147"
+          ],
+          "weight_replenishment_ratio_w_t_over_w_v": [
+            "33554432",
+            "177147"
+          ],
+          "full_selected_interval_normalized_mass": [
+            "40110289499",
+            "387420489"
+          ],
+          "omitted_reset_packets": [
+            {
+              "s": 76,
+              "v": 79,
+              "r": 1,
+              "ell": 2,
+              "Q": 5,
+              "h": 11,
+              "cone": true,
+              "eligible_incoming54": false,
+              "source": "63126045986682373979220451",
+              "image": "1664456290664476657655227",
+              "E": 10,
+              "relative_mass_to_gap_source": [
+                "271",
+                "9"
+              ],
+              "passes_original_length": true
+            },
+            {
+              "s": 79,
+              "v": 81,
+              "r": 1,
+              "ell": 1,
+              "Q": 0,
+              "h": 6,
+              "cone": true,
+              "eligible_incoming54": true,
+              "source": "1664456290664476657655227",
+              "image": "1872513326997536239862131",
+              "E": 3,
+              "relative_mass_to_gap_source": [
+                "5120",
+                "81"
+              ],
+              "passes_original_length": false
+            },
+            {
+              "s": 81,
+              "v": 85,
+              "r": 1,
+              "ell": 3,
+              "Q": 2,
+              "h": 6,
+              "cone": true,
+              "eligible_incoming54": true,
+              "source": "1872513326997536239862131",
+              "image": "296237459935157100446939",
+              "E": 9,
+              "relative_mass_to_gap_source": [
+                "1286144",
+                "6561"
+              ],
+              "passes_original_length": false
+            },
+            {
+              "s": 85,
+              "v": 87,
+              "r": 1,
+              "ell": 1,
+              "Q": 0,
+              "h": 3,
+              "cone": true,
+              "eligible_incoming54": true,
+              "source": "296237459935157100446939",
+              "image": "333267142427051738002807",
+              "E": 3,
+              "relative_mass_to_gap_source": [
+                "20971520",
+                "59049"
+              ],
+              "passes_original_length": false
+            }
+          ],
+          "omission_count": 4,
+          "omitted_cone_fail": [],
+          "omitted_height_fail": [
+            76
+          ],
+          "omitted_different_length": [
+            79,
+            81,
+            85
+          ]
+        }
+      ]
+    },
+    {
+      "seed_id": "P0112",
+      "root": "28086369906650861427707",
+      "head_necessary_shift": 27,
+      "observed_odd_steps": 124,
+      "failure": {
+        "gates": [
+          "negative_canonical_height"
+        ],
+        "height": -1,
+        "phase": 124,
+        "root": "28086369906650861427707",
+        "seed_id": "P0112",
+        "state": "20352700921466166755923",
+        "stratum": "biased_exact_prefix_depth_64_head_27"
+      },
+      "packet_count": 33,
+      "locally_eligible_with_incoming54": 18,
+      "checked_same_length_examples": [
+        {
+          "ell": 1,
+          "source_phase": 56,
+          "reset_phase": 58,
+          "next_source_phase": 62,
+          "gap": 4,
+          "actual_gap_exponent_surplus": 4,
+          "gap_start_state": "854906781915907418434315",
+          "gap_end_state": "270497848965580081613983",
+          "endpoint_height": [
+            4,
+            3
+          ],
+          "prior_packet_normalized_mass": [
+            "5",
+            "3"
+          ],
+          "connector_normalized_mass_to_prior_source": [
+            "1064",
+            "243"
+          ],
+          "connector_over_prior_packet_mass": [
+            "1064",
+            "405"
+          ],
+          "connector_mass_over_next_source_weight": [
+            "399",
+            "256"
+          ],
+          "connector_local_clock_over_gap_source_inverse_A": [
+            "133",
+            "81"
+          ],
+          "weight_replenishment_ratio_w_t_over_w_v": [
+            "256",
+            "81"
+          ],
+          "full_selected_interval_normalized_mass": [
+            "1469",
+            "243"
+          ],
+          "omitted_reset_packets": [
+            {
+              "s": 58,
+              "v": 62,
+              "r": 1,
+              "ell": 3,
+              "Q": 1,
+              "h": 4,
+              "cone": true,
+              "eligible_incoming54": true,
+              "source": "854906781915907418434315",
+              "image": "270497848965580081613983",
+              "E": 8,
+              "relative_mass_to_gap_source": [
+                "133",
+                "27"
+              ],
+              "passes_original_length": false
+            }
+          ],
+          "omission_count": 1,
+          "omitted_cone_fail": [],
+          "omitted_height_fail": [],
+          "omitted_different_length": [
+            58
+          ]
+        },
+        {
+          "ell": 1,
+          "source_phase": 71,
+          "reset_phase": 75,
+          "next_source_phase": 81,
+          "gap": 6,
+          "actual_gap_exponent_surplus": 5,
+          "gap_start_state": "6580519745732887763352235",
+          "gap_end_state": "2342382272773083583732315",
+          "endpoint_height": [
+            7,
+            6
+          ],
+          "prior_packet_normalized_mass": [
+            "65",
+            "27"
+          ],
+          "connector_normalized_mass_to_prior_source": [
+            "57760",
+            "19683"
+          ],
+          "connector_over_prior_packet_mass": [
+            "11552",
+            "9477"
+          ],
+          "connector_mass_over_next_source_weight": [
+            "5415",
+            "2048"
+          ],
+          "connector_local_clock_over_gap_source_inverse_A": [
+            "1805",
+            "729"
+          ],
+          "weight_replenishment_ratio_w_t_over_w_v": [
+            "2048",
+            "729"
+          ],
+          "full_selected_interval_normalized_mass": [
+            "105145",
+            "19683"
+          ],
+          "omitted_reset_packets": [
+            {
+              "s": 75,
+              "v": 81,
+              "r": 1,
+              "ell": 5,
+              "Q": 0,
+              "h": 7,
+              "cone": true,
+              "eligible_incoming54": true,
+              "source": "6580519745732887763352235",
+              "image": "2342382272773083583732315",
+              "E": 11,
+              "relative_mass_to_gap_source": [
+                "1805",
+                "243"
+              ],
+              "passes_original_length": false
+            }
+          ],
+          "omission_count": 1,
+          "omitted_cone_fail": [],
+          "omitted_height_fail": [],
+          "omitted_different_length": [
+            75
+          ]
+        },
+        {
+          "ell": 1,
+          "source_phase": 83,
+          "reset_phase": 86,
+          "next_source_phase": 89,
+          "gap": 3,
+          "actual_gap_exponent_surplus": 3,
+          "gap_start_state": "4446866345967650865991819",
+          "gap_end_state": "1876021739705102709090299",
+          "endpoint_height": [
+            7,
+            6
+          ],
+          "prior_packet_normalized_mass": [
+            "19",
+            "9"
+          ],
+          "connector_normalized_mass_to_prior_source": [
+            "368",
+            "243"
+          ],
+          "connector_over_prior_packet_mass": [
+            "368",
+            "513"
+          ],
+          "connector_mass_over_next_source_weight": [
+            "69",
+            "64"
+          ],
+          "connector_local_clock_over_gap_source_inverse_A": [
+            "23",
+            "27"
+          ],
+          "weight_replenishment_ratio_w_t_over_w_v": [
+            "64",
+            "27"
+          ],
+          "full_selected_interval_normalized_mass": [
+            "881",
+            "243"
+          ],
+          "omitted_reset_packets": [
+            {
+              "s": 86,
+              "v": 89,
+              "r": 1,
+              "ell": 2,
+              "Q": 1,
+              "h": 7,
+              "cone": true,
+              "eligible_incoming54": true,
+              "source": "4446866345967650865991819",
+              "image": "1876021739705102709090299",
+              "E": 6,
+              "relative_mass_to_gap_source": [
+                "23",
+                "9"
+              ],
+              "passes_original_length": false
+            }
+          ],
+          "omission_count": 1,
+          "omitted_cone_fail": [],
+          "omitted_height_fail": [],
+          "omitted_different_length": [
+            86
+          ]
+        },
+        {
+          "ell": 1,
+          "source_phase": 93,
+          "reset_phase": 95,
+          "next_source_phase": 100,
+          "gap": 5,
+          "actual_gap_exponent_surplus": 4,
+          "gap_start_state": "2671132516103554443216463",
+          "gap_end_state": "1267744534010085409573439",
+          "endpoint_height": [
+            6,
+            5
+          ],
+          "prior_packet_normalized_mass": [
+            "5",
+            "3"
+          ],
+          "connector_normalized_mass_to_prior_source": [
+            "2072",
+            "729"
+          ],
+          "connector_over_prior_packet_mass": [
+            "2072",
+            "1215"
+          ],
+          "connector_mass_over_next_source_weight": [
+            "777",
+            "512"
+          ],
+          "connector_local_clock_over_gap_source_inverse_A": [
+            "259",
+            "243"
+          ],
+          "weight_replenishment_ratio_w_t_over_w_v": [
+            "512",
+            "243"
+          ],
+          "full_selected_interval_normalized_mass": [
+            "3287",
+            "729"
+          ],
+          "omitted_reset_packets": [
+            {
+              "s": 95,
+              "v": 100,
+              "r": 3,
+              "ell": 2,
+              "Q": 2,
+              "h": 6,
+              "cone": true,
+              "eligible_incoming54": true,
+              "source": "2671132516103554443216463",
+              "image": "1267744534010085409573439",
+              "E": 9,
+              "relative_mass_to_gap_source": [
+                "259",
+                "81"
+              ],
+              "passes_original_length": false
+            }
+          ],
+          "omission_count": 1,
+          "omitted_cone_fail": [],
+          "omitted_height_fail": [],
+          "omitted_different_length": [
+            95
+          ]
+        },
+        {
+          "ell": 2,
+          "source_phase": 86,
+          "reset_phase": 89,
+          "next_source_phase": 95,
+          "gap": 6,
+          "actual_gap_exponent_surplus": 3,
+          "gap_start_state": "1876021739705102709090299",
+          "gap_end_state": "2671132516103554443216463",
+          "endpoint_height": [
+            6,
+            6
+          ],
+          "prior_packet_normalized_mass": [
+            "23",
+            "9"
+          ],
+          "connector_normalized_mass_to_prior_source": [
+            "69440",
+            "6561"
+          ],
+          "connector_over_prior_packet_mass": [
+            "69440",
+            "16767"
+          ],
+          "connector_mass_over_next_source_weight": [
+            "3255",
+            "512"
+          ],
+          "connector_local_clock_over_gap_source_inverse_A": [
+            "1085",
+            "729"
+          ],
+          "weight_replenishment_ratio_w_t_over_w_v": [
+            "512",
+            "729"
+          ],
+          "full_selected_interval_normalized_mass": [
+            "86207",
+            "6561"
+          ],
+          "omitted_reset_packets": [
+            {
+              "s": 89,
+              "v": 91,
+              "r": 1,
+              "ell": 1,
+              "Q": 0,
+              "h": 6,
+              "cone": true,
+              "eligible_incoming54": true,
+              "source": "1876021739705102709090299",
+              "image": "2110524457168240547726587",
+              "E": 3,
+              "relative_mass_to_gap_source": [
+                "5",
+                "3"
+              ],
+              "passes_original_length": false
+            },
+            {
+              "s": 91,
+              "v": 93,
+              "r": 1,
+              "ell": 1,
+              "Q": 0,
+              "h": 6,
+              "cone": true,
+              "eligible_incoming54": true,
+              "source": "2110524457168240547726587",
+              "image": "2374340014314270616192411",
+              "E": 3,
+              "relative_mass_to_gap_source": [
+                "40",
+                "27"
+              ],
+              "passes_original_length": false
+            },
+            {
+              "s": 93,
+              "v": 95,
+              "r": 1,
+              "ell": 1,
+              "Q": 0,
+              "h": 6,
+              "cone": true,
+              "eligible_incoming54": true,
+              "source": "2374340014314270616192411",
+              "image": "2671132516103554443216463",
+              "E": 3,
+              "relative_mass_to_gap_source": [
+                "320",
+                "243"
+              ],
+              "passes_original_length": false
+            }
+          ],
+          "omission_count": 3,
+          "omitted_cone_fail": [],
+          "omitted_height_fail": [],
+          "omitted_different_length": [
+            89,
+            91,
+            93
+          ]
+        },
+        {
+          "ell": 3,
+          "source_phase": 58,
+          "reset_phase": 62,
+          "next_source_phase": 116,
+          "gap": 54,
+          "actual_gap_exponent_surplus": 31,
+          "gap_start_state": "270497848965580081613983",
+          "gap_end_state": "406594911626034660727375",
+          "endpoint_height": [
+            3,
+            3
+          ],
+          "prior_packet_normalized_mass": [
+            "133",
+            "27"
+          ],
+          "connector_normalized_mass_to_prior_source": [
+            "66445091736868576654449375488",
+            "1570042899082081611640534563"
+          ],
+          "connector_over_prior_packet_mass": [
+            "66445091736868576654449375488",
+            "7733915021404327938821892477"
+          ],
+          "connector_mass_over_next_source_weight": [
+            "778653418791428632669328619",
+            "38685626227668133590597632"
+          ],
+          "connector_local_clock_over_gap_source_inverse_A": [
+            "259551139597142877556442873",
+            "58149737003040059690390169"
+          ],
+          "weight_replenishment_ratio_w_t_over_w_v": [
+            "38685626227668133590597632",
+            "58149737003040059690390169"
+          ],
+          "full_selected_interval_normalized_mass": [
+            "74179006758272904593271267965",
+            "1570042899082081611640534563"
+          ],
+          "omitted_reset_packets": [
+            {
+              "s": 62,
+              "v": 67,
+              "r": 4,
+              "ell": 1,
+              "Q": 0,
+              "h": 3,
+              "cone": true,
+              "eligible_incoming54": true,
+              "source": "270497848965580081613983",
+              "image": "1027046520291186872378095",
+              "E": 6,
+              "relative_mass_to_gap_source": [
+                "211",
+                "81"
+              ],
+              "passes_original_length": false
+            },
+            {
+              "s": 67,
+              "v": 71,
+              "r": 3,
+              "ell": 1,
+              "Q": 0,
+              "h": 5,
+              "cone": true,
+              "eligible_incoming54": true,
+              "source": "1027046520291186872378095",
+              "image": "2599711504487066770707055",
+              "E": 5,
+              "relative_mass_to_gap_source": [
+                "4160",
+                "6561"
+              ],
+              "passes_original_length": false
+            },
+            {
+              "s": 71,
+              "v": 75,
+              "r": 3,
+              "ell": 1,
+              "Q": 0,
+              "h": 6,
+              "cone": true,
+              "eligible_incoming54": true,
+              "source": "2599711504487066770707055",
+              "image": "6580519745732887763352235",
+              "E": 5,
+              "relative_mass_to_gap_source": [
+                "133120",
+                "531441"
+              ],
+              "passes_original_length": false
+            },
+            {
+              "s": 75,
+              "v": 81,
+              "r": 1,
+              "ell": 5,
+              "Q": 0,
+              "h": 7,
+              "cone": true,
+              "eligible_incoming54": true,
+              "source": "6580519745732887763352235",
+              "image": "2342382272773083583732315",
+              "E": 11,
+              "relative_mass_to_gap_source": [
+                "118292480",
+                "387420489"
+              ],
+              "passes_original_length": false
+            },
+            {
+              "s": 81,
+              "v": 83,
+              "r": 1,
+              "ell": 1,
+              "Q": 0,
+              "h": 6,
+              "cone": true,
+              "eligible_incoming54": true,
+              "source": "2342382272773083583732315",
+              "image": "2635180056869719031698855",
+              "E": 3,
+              "relative_mass_to_gap_source": [
+                "671088640",
+                "3486784401"
+              ],
+              "passes_original_length": false
+            },
+            {
+              "s": 83,
+              "v": 86,
+              "r": 2,
+              "ell": 1,
+              "Q": 0,
+              "h": 6,
+              "cone": true,
+              "eligible_incoming54": true,
+              "source": "2635180056869719031698855",
+              "image": "4446866345967650865991819",
+              "E": 4,
+              "relative_mass_to_gap_source": [
+                "20401094656",
+                "94143178827"
+              ],
+              "passes_original_length": false
+            },
+            {
+              "s": 86,
+              "v": 89,
+              "r": 1,
+              "ell": 2,
+              "Q": 1,
+              "h": 7,
+              "cone": true,
+              "eligible_incoming54": true,
+              "source": "4446866345967650865991819",
+              "image": "1876021739705102709090299",
+              "E": 6,
+              "relative_mass_to_gap_source": [
+                "395136991232",
+                "2541865828329"
+              ],
+              "passes_original_length": false
+            },
+            {
+              "s": 89,
+              "v": 91,
+              "r": 1,
+              "ell": 1,
+              "Q": 0,
+              "h": 6,
+              "cone": true,
+              "eligible_incoming54": true,
+              "source": "1876021739705102709090299",
+              "image": "2110524457168240547726587",
+              "E": 3,
+              "relative_mass_to_gap_source": [
+                "5497558138880",
+                "22876792454961"
+              ],
+              "passes_original_length": false
+            },
+            {
+              "s": 91,
+              "v": 93,
+              "r": 1,
+              "ell": 1,
+              "Q": 0,
+              "h": 6,
+              "cone": true,
+              "eligible_incoming54": true,
+              "source": "2110524457168240547726587",
+              "image": "2374340014314270616192411",
+              "E": 3,
+              "relative_mass_to_gap_source": [
+                "43980465111040",
+                "205891132094649"
+              ],
+              "passes_original_length": false
+            },
+            {
+              "s": 93,
+              "v": 95,
+              "r": 1,
+              "ell": 1,
+              "Q": 0,
+              "h": 6,
+              "cone": true,
+              "eligible_incoming54": true,
+              "source": "2374340014314270616192411",
+              "image": "2671132516103554443216463",
+              "E": 3,
+              "relative_mass_to_gap_source": [
+                "351843720888320",
+                "1853020188851841"
+              ],
+              "passes_original_length": false
+            },
+            {
+              "s": 95,
+              "v": 100,
+              "r": 3,
+              "ell": 2,
+              "Q": 2,
+              "h": 6,
+              "cone": true,
+              "eligible_incoming54": true,
+              "source": "2671132516103554443216463",
+              "image": "1267744534010085409573439",
+              "E": 9,
+              "relative_mass_to_gap_source": [
+                "145804037936119808",
+                "450283905890997363"
+              ],
+              "passes_original_length": false
+            },
+            {
+              "s": 100,
+              "v": 106,
+              "r": 5,
+              "ell": 1,
+              "Q": 5,
+              "h": 5,
+              "cone": true,
+              "eligible_incoming54": true,
+              "source": "1267744534010085409573439",
+              "image": "225631290354822329975351",
+              "E": 12,
+              "relative_mass_to_gap_source": [
+                "191673200140888309760",
+                "328256967394537077627"
+              ],
+              "passes_original_length": false
+            },
+            {
+              "s": 106,
+              "v": 109,
+              "r": 2,
+              "ell": 1,
+              "Q": 1,
+              "h": 3,
+              "cone": true,
+              "eligible_incoming54": true,
+              "source": "225631290354822329975351",
+              "image": "190376401236881340916703",
+              "E": 5,
+              "relative_mass_to_gap_source": [
+                "22431240793630814765056",
+                "8862938119652501095929"
+              ],
+              "passes_original_length": false
+            },
+            {
+              "s": 109,
+              "v": 114,
+              "r": 4,
+              "ell": 1,
+              "Q": 1,
+              "h": 2,
+              "cone": true,
+              "eligible_incoming54": true,
+              "source": "190376401236881340916703",
+              "image": "361417699223141920646555",
+              "E": 7,
+              "relative_mass_to_gap_source": [
+                "7971354623083961120718848",
+                "2153693963075557766310747"
+              ],
+              "passes_original_length": false
+            },
+            {
+              "s": 114,
+              "v": 116,
+              "r": 1,
+              "ell": 1,
+              "Q": 0,
+              "h": 3,
+              "cone": true,
+              "eligible_incoming54": true,
+              "source": "361417699223141920646555",
+              "image": "406594911626034660727375",
+              "E": 3,
+              "relative_mass_to_gap_source": [
+                "24178516392292583494123520",
+                "19383245667680019896796723"
+              ],
+              "passes_original_length": false
+            }
+          ],
+          "omission_count": 15,
+          "omitted_cone_fail": [],
+          "omitted_height_fail": [],
+          "omitted_different_length": [
+            62,
+            67,
+            71,
+            75,
+            81,
+            83,
+            86,
+            89,
+            91,
+            93,
+            95,
+            100,
+            106,
+            109,
+            114
+          ]
+        }
+      ]
+    }
+  ]
+}
