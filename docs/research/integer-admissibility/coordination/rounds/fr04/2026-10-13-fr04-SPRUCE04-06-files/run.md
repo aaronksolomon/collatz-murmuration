@@ -12,3 +12,12 @@
 
 ## Outcome
 Pending publication, verification and first run.
+
+
+## Completed execution and independent evidence (R1)
+
+This outcome supplements, and does not rewrite, the original prerecord above. The original 127-letter word and three \(q=0,1,3\) positive odd trajectories were executed **once** within the declared finite limits. Source bytes were matched **before** execution: published Git blob \`25024c816e460ba08e4d1b151062ee4337cfa772\`, file size 3774 bytes, SHA256 \`276c9af10ed65418ff6563a5afb9af0cf59723fc5bb8ee3538f3a4c6f41f66cc\`.
+
+**Process exit code 0; stderr empty; JSON result \`status=PASS\`; output 2975 bytes.** The raw output was preserved byte-for-byte as [result.json](result.json), Git blob \`c1dede4149483c1bee106c29fa61e1b011b02788\`, SHA256 \`7ef6c47de87bf06dcb147f7638cfedd665b76eb0110dad1490217081512f5752\`. Exact finite checks independently validated the 200-bit root residue and root-strip rejection, 381 positive odd transitions, 128 true indexed heights, 16 complete heterogeneous omitted packets and local cone/height guards, four-edge attained defect \(7/8\) and normalized \(7\cdot2^{98}/3^{66}\), and the prescribed lifts' identical words. Python runtime: 3.13.5. No new roots/words were sampled beyond the three preregistered choices.
+
+The source-level mathematical independent acceptance and its **missing genuine original-cycle gate** are in the matching [SPRUCE04/06 work, Section 5](../2026-10-13-fr04-SPRUCE04-06-work.md). This finite PASS alone does not certify an original selected population, licensed head/root, positive cycle, or a uniformly weighted matching upper. No external peer or background process was invoked.
