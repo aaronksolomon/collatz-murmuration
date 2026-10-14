@@ -1,0 +1,338 @@
+{
+  "status": "PASS independent BigInt replay of all 331 saved odd transitions; Python source artifact is candidate for Codex focused execution",
+  "original_witness_blob": "c5e3bbc5a82c7084521b7fdcd2211f48fbfee98d",
+  "source_copy_git_blob": "6fde85dd32af490f530468a29a48c99e889d914c",
+  "finite_first_failures": [
+    {
+      "seed": "P0108",
+      "phase": 108,
+      "L": -2,
+      "head": 23
+    },
+    {
+      "seed": "P0149",
+      "phase": 99,
+      "L": -2,
+      "head": 22
+    },
+    {
+      "seed": "P0112",
+      "phase": 124,
+      "L": -1,
+      "head": 24
+    }
+  ],
+  "counterexample": {
+    "root": "28086369906650861427707",
+    "head_crossing": 24,
+    "selected_ell": 3,
+    "source_a": 58,
+    "source_b": 116,
+    "image": 62,
+    "phase_distance": 54,
+    "source_states": [
+      "270497848965580081613983",
+      "406594911626034660727375"
+    ],
+    "image_and_next_heights": [
+      3,
+      3
+    ],
+    "sum_surplus": 31,
+    "mechanical_increment": 31,
+    "net_height_debt": 0,
+    "positive_debits": 6,
+    "negative_credits": 6,
+    "omitted": [
+      {
+        "s": 62,
+        "end": 67,
+        "r": 4,
+        "ell": 1,
+        "Q": 0,
+        "G": 1,
+        "deltaU": 3,
+        "debt": -2,
+        "h0": 3,
+        "h1": 5,
+        "locally_eligible": true
+      },
+      {
+        "s": 67,
+        "end": 71,
+        "r": 3,
+        "ell": 1,
+        "Q": 0,
+        "G": 1,
+        "deltaU": 2,
+        "debt": -1,
+        "h0": 5,
+        "h1": 6,
+        "locally_eligible": true
+      },
+      {
+        "s": 71,
+        "end": 75,
+        "r": 3,
+        "ell": 1,
+        "Q": 0,
+        "G": 1,
+        "deltaU": 2,
+        "debt": -1,
+        "h0": 6,
+        "h1": 7,
+        "locally_eligible": true
+      },
+      {
+        "s": 75,
+        "end": 81,
+        "r": 1,
+        "ell": 5,
+        "Q": 0,
+        "G": 5,
+        "deltaU": 4,
+        "debt": 1,
+        "h0": 7,
+        "h1": 6,
+        "locally_eligible": true
+      },
+      {
+        "s": 81,
+        "end": 83,
+        "r": 1,
+        "ell": 1,
+        "Q": 0,
+        "G": 1,
+        "deltaU": 1,
+        "debt": 0,
+        "h0": 6,
+        "h1": 6,
+        "locally_eligible": true
+      },
+      {
+        "s": 83,
+        "end": 86,
+        "r": 2,
+        "ell": 1,
+        "Q": 0,
+        "G": 1,
+        "deltaU": 2,
+        "debt": -1,
+        "h0": 6,
+        "h1": 7,
+        "locally_eligible": true
+      },
+      {
+        "s": 86,
+        "end": 89,
+        "r": 1,
+        "ell": 2,
+        "Q": 1,
+        "G": 3,
+        "deltaU": 2,
+        "debt": 1,
+        "h0": 7,
+        "h1": 6,
+        "locally_eligible": true
+      },
+      {
+        "s": 89,
+        "end": 91,
+        "r": 1,
+        "ell": 1,
+        "Q": 0,
+        "G": 1,
+        "deltaU": 1,
+        "debt": 0,
+        "h0": 6,
+        "h1": 6,
+        "locally_eligible": true
+      },
+      {
+        "s": 91,
+        "end": 93,
+        "r": 1,
+        "ell": 1,
+        "Q": 0,
+        "G": 1,
+        "deltaU": 1,
+        "debt": 0,
+        "h0": 6,
+        "h1": 6,
+        "locally_eligible": true
+      },
+      {
+        "s": 93,
+        "end": 95,
+        "r": 1,
+        "ell": 1,
+        "Q": 0,
+        "G": 1,
+        "deltaU": 1,
+        "debt": 0,
+        "h0": 6,
+        "h1": 6,
+        "locally_eligible": true
+      },
+      {
+        "s": 95,
+        "end": 100,
+        "r": 3,
+        "ell": 2,
+        "Q": 2,
+        "G": 4,
+        "deltaU": 3,
+        "debt": 1,
+        "h0": 6,
+        "h1": 5,
+        "locally_eligible": true
+      },
+      {
+        "s": 100,
+        "end": 106,
+        "r": 5,
+        "ell": 1,
+        "Q": 5,
+        "G": 6,
+        "deltaU": 4,
+        "debt": 2,
+        "h0": 5,
+        "h1": 3,
+        "locally_eligible": true
+      },
+      {
+        "s": 106,
+        "end": 109,
+        "r": 2,
+        "ell": 1,
+        "Q": 1,
+        "G": 2,
+        "deltaU": 1,
+        "debt": 1,
+        "h0": 3,
+        "h1": 2,
+        "locally_eligible": true
+      },
+      {
+        "s": 109,
+        "end": 114,
+        "r": 4,
+        "ell": 1,
+        "Q": 1,
+        "G": 2,
+        "deltaU": 3,
+        "debt": -1,
+        "h0": 2,
+        "h1": 3,
+        "locally_eligible": true
+      },
+      {
+        "s": 114,
+        "end": 116,
+        "r": 1,
+        "ell": 1,
+        "Q": 0,
+        "G": 1,
+        "deltaU": 1,
+        "debt": 0,
+        "h0": 3,
+        "h1": 3,
+        "locally_eligible": true
+      }
+    ],
+    "all_locally_eligible": true
+  },
+  "adversarial_controls": {
+    "P0108": {
+      "root": "28620478945370358832123",
+      "head_crossing": 23,
+      "selected_ell": 1,
+      "source_a": 88,
+      "source_b": 98,
+      "image": 90,
+      "phase_distance": 8,
+      "source_states": [
+        "2867546120097164776014127",
+        "35884800136485096159799"
+      ],
+      "image_and_next_heights": [
+        6,
+        0
+      ],
+      "sum_surplus": 11,
+      "mechanical_increment": 5,
+      "net_height_debt": 6,
+      "positive_debits": 6,
+      "negative_credits": 0,
+      "omitted": [
+        {
+          "s": 90,
+          "end": 98,
+          "r": 3,
+          "ell": 5,
+          "Q": 6,
+          "G": 11,
+          "deltaU": 5,
+          "debt": 6,
+          "h0": 6,
+          "h1": 0,
+          "locally_eligible": false
+        }
+      ],
+      "all_locally_eligible": false
+    },
+    "P0149": {
+      "root": "22452399238371927284731",
+      "head_crossing": 22,
+      "selected_ell": 1,
+      "source_a": 66,
+      "source_b": 79,
+      "image": 68,
+      "phase_distance": 11,
+      "source_states": [
+        "9852319934516499154812031",
+        "1664456290664476657655227"
+      ],
+      "image_and_next_heights": [
+        8,
+        6
+      ],
+      "sum_surplus": 9,
+      "mechanical_increment": 7,
+      "net_height_debt": 2,
+      "positive_debits": 5,
+      "negative_credits": 3,
+      "omitted": [
+        {
+          "s": 68,
+          "end": 76,
+          "r": 6,
+          "ell": 2,
+          "Q": 0,
+          "G": 2,
+          "deltaU": 5,
+          "debt": -3,
+          "h0": 8,
+          "h1": 11,
+          "locally_eligible": true
+        },
+        {
+          "s": 76,
+          "end": 79,
+          "r": 1,
+          "ell": 2,
+          "Q": 5,
+          "G": 7,
+          "deltaU": 2,
+          "debt": 5,
+          "h0": 11,
+          "h1": 6,
+          "locally_eligible": false
+        }
+      ],
+      "all_locally_eligible": false
+    }
+  },
+  "method_limit": "No positive net canonical height loss per omitted complete reset packet on the declared actual finite path; NOT an original ARR cycle.",
+  "certification": "The full exponent, odd endpoint and physical floor were recomputed from actual saved roots; all packets checked for complete next reset and local cone/height."
+}
