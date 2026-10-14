@@ -1,0 +1,200 @@
+{
+  "status": "PASS",
+  "R_G_resonance": [
+    [
+      12,
+      7,
+      2688674476
+    ],
+    [
+      41,
+      24,
+      2274365983
+    ],
+    [
+      53,
+      31,
+      414308493
+    ]
+  ],
+  "near_exterior_counterexamples": [],
+  "distance_margin": 3102982969,
+  "RNC1_source_exception_and_matching": [
+    {
+      "ell": 25,
+      "Q_exception": 6,
+      "exceptional_count": 593775,
+      "near_weight_remaining_lower": "2361233387/8704",
+      "forced_one_cell_pairs": 243
+    },
+    {
+      "ell": 26,
+      "Q_exception": 5,
+      "exceptional_count": 142506,
+      "near_weight_remaining_lower": "7847198781/4352",
+      "forced_one_cell_pairs": 1610
+    },
+    {
+      "ell": 27,
+      "Q_exception": 4,
+      "exceptional_count": 27405,
+      "near_weight_remaining_lower": "8348118333/4352",
+      "forced_one_cell_pairs": 1713
+    },
+    {
+      "ell": 28,
+      "Q_exception": 3,
+      "exceptional_count": 4060,
+      "near_weight_remaining_lower": "8449715773/4352",
+      "forced_one_cell_pairs": 1734
+    },
+    {
+      "ell": 29,
+      "Q_exception": null,
+      "exceptional_count": 0,
+      "near_weight_remaining_lower": "8467384893/4352",
+      "forced_one_cell_pairs": 1738
+    },
+    {
+      "ell": 30,
+      "Q_exception": null,
+      "exceptional_count": 0,
+      "near_weight_remaining_lower": "8467384893/4352",
+      "forced_one_cell_pairs": 1738
+    },
+    {
+      "ell": 31,
+      "Q_exception": null,
+      "exceptional_count": 0,
+      "near_weight_remaining_lower": "8467384893/4352",
+      "forced_one_cell_pairs": 1738
+    },
+    {
+      "ell": 32,
+      "Q_exception": null,
+      "exceptional_count": 0,
+      "near_weight_remaining_lower": "3440044857/1088",
+      "forced_one_cell_pairs": 2824
+    },
+    {
+      "ell": 33,
+      "Q_exception": null,
+      "exceptional_count": 0,
+      "near_weight_remaining_lower": "3440044857/1088",
+      "forced_one_cell_pairs": 2824
+    },
+    {
+      "ell": 34,
+      "Q_exception": null,
+      "exceptional_count": 0,
+      "near_weight_remaining_lower": "3440044857/1088",
+      "forced_one_cell_pairs": 2824
+    },
+    {
+      "ell": 35,
+      "Q_exception": null,
+      "exceptional_count": 0,
+      "near_weight_remaining_lower": "3440044857/1088",
+      "forced_one_cell_pairs": 2824
+    },
+    {
+      "ell": 36,
+      "Q_exception": null,
+      "exceptional_count": 0,
+      "near_weight_remaining_lower": "3440044857/1088",
+      "forced_one_cell_pairs": 2824
+    },
+    {
+      "ell": 37,
+      "Q_exception": null,
+      "exceptional_count": 0,
+      "near_weight_remaining_lower": "3440044857/1088",
+      "forced_one_cell_pairs": 2824
+    },
+    {
+      "ell": 38,
+      "Q_exception": null,
+      "exceptional_count": 0,
+      "near_weight_remaining_lower": "3440044857/1088",
+      "forced_one_cell_pairs": 2824
+    },
+    {
+      "ell": 39,
+      "Q_exception": null,
+      "exceptional_count": 0,
+      "near_weight_remaining_lower": "3440044857/1088",
+      "forced_one_cell_pairs": 2824
+    },
+    {
+      "ell": 40,
+      "Q_exception": null,
+      "exceptional_count": 0,
+      "near_weight_remaining_lower": "3440044857/1088",
+      "forced_one_cell_pairs": 2824
+    },
+    {
+      "ell": 41,
+      "Q_exception": null,
+      "exceptional_count": 0,
+      "near_weight_remaining_lower": "3440044857/1088",
+      "forced_one_cell_pairs": 2824
+    },
+    {
+      "ell": 42,
+      "Q_exception": null,
+      "exceptional_count": 0,
+      "near_weight_remaining_lower": "3440044857/1088",
+      "forced_one_cell_pairs": 2824
+    },
+    {
+      "ell": 43,
+      "Q_exception": null,
+      "exceptional_count": 0,
+      "near_weight_remaining_lower": "3440044857/1088",
+      "forced_one_cell_pairs": 2824
+    },
+    {
+      "ell": 44,
+      "Q_exception": null,
+      "exceptional_count": 0,
+      "near_weight_remaining_lower": "3440044857/1088",
+      "forced_one_cell_pairs": 2824
+    }
+  ],
+  "P0108_phase98": {
+    "numerical_root": "28620478945370358832123",
+    "first_head_k": 23,
+    "phase_s": 98,
+    "phase_v": 101,
+    "incoming54_range": [
+      44,
+      98
+    ],
+    "actual_e": [
+      1,
+      1,
+      3
+    ],
+    "states": [
+      "35884800136485096159799",
+      "30277800115159299884831"
+    ],
+    "U": [
+      57,
+      59
+    ],
+    "B": [
+      155,
+      160
+    ],
+    "L": [
+      0,
+      0
+    ],
+    "full_next_marker": 1,
+    "normal_weight_ratio": "32/27",
+    "log_defect_sign": "positive",
+    "height_credit": 0
+  },
+  "interpretation": "RNC opposite signed logarithmic deficit does not force canonical-height supplier; finite actual after-head P0108 controls that transfer. No global original ARR or S129 license."
+}
