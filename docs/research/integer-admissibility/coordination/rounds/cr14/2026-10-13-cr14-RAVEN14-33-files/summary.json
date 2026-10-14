@@ -1,0 +1,199 @@
+{
+  "preregistered_panel": [
+    7,
+    256
+  ],
+  "method": "published exact Python3 integer/Fraction DP; 15 eligible coprime rows, 12 exceptional root-anchored cuts",
+  "counts": {
+    "eligible_rows": 15,
+    "rows_with_positive_prefix_cuts": 8,
+    "exceptional_cuts": 12,
+    "unrestricted_extremal_bound_nonpositive": 6,
+    "binary_height_two_minimum_bound_nonpositive": 2,
+    "numerical_minimum_root_and_all_physical_caps": 2
+  },
+  "rows_with_cuts": [
+    [
+      8,
+      13,
+      1
+    ],
+    [
+      13,
+      21,
+      2
+    ],
+    [
+      22,
+      35,
+      1
+    ],
+    [
+      27,
+      43,
+      2
+    ],
+    [
+      46,
+      73,
+      2
+    ],
+    [
+      70,
+      111,
+      1
+    ],
+    [
+      135,
+      214,
+      1
+    ],
+    [
+      241,
+      382,
+      2
+    ]
+  ],
+  "adverse_unrestricted_cuts": [
+    [
+      27,
+      43,
+      22
+    ],
+    [
+      46,
+      73,
+      29
+    ],
+    [
+      70,
+      111,
+      41
+    ],
+    [
+      135,
+      214,
+      94
+    ],
+    [
+      241,
+      382,
+      147
+    ],
+    [
+      241,
+      382,
+      200
+    ]
+  ],
+  "height_two_realized": [
+    {
+      "row": [
+        135,
+        214,
+        94
+      ],
+      "prefix_len": 94,
+      "suffix_len": 41,
+      "prefix_weight": 149,
+      "suffix_weight": 65,
+      "heights_run_length": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          4,
+          89,
+          2
+        ],
+        [
+          90,
+          91,
+          1
+        ],
+        [
+          92,
+          135,
+          0
+        ]
+      ],
+      "prefix_start_num": "4731856192582965665952508769611778940233001209",
+      "prefix_start_den": "6658797337875234031939788887132653648015943",
+      "suffix_start_num": "364625035073295549935",
+      "suffix_start_den": "420491770248316829",
+      "max_cap_ratio": [
+        "389337609244477972679932618597193622302931978942396290703653378331435343211429423713",
+        "713039657453922768372346500729708884004845359859915098648192026481985960603697338998"
+      ],
+      "minimum_at_x0": true,
+      "strict_caps_all_phases": true,
+      "canonical_x0_below_M": true,
+      "all_states_ordinary_integers": false,
+      "all_states_distinct": true,
+      "odd_2adic_and_three_units": true,
+      "exponent_word_sha256": "ba9889c0aea23bbc33a975caa5f6996780ff234cc2352f7ce7d9d53b6d828cdb"
+    },
+    {
+      "row": [
+        241,
+        382,
+        147
+      ],
+      "prefix_len": 147,
+      "suffix_len": 94,
+      "prefix_weight": 233,
+      "suffix_weight": 149,
+      "heights_run_length": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          4,
+          142,
+          2
+        ],
+        [
+          143,
+          144,
+          1
+        ],
+        [
+          145,
+          241,
+          0
+        ]
+      ],
+      "prefix_start_num": "135442456158617967619265019361466214567790713329861420385695833748537243",
+      "prefix_start_den": "100215470057906355436149411528249268366177189165848154207107510496805",
+      "suffix_start_num": "16112163110701369502855352789293245599454382237",
+      "suffix_start_den": "6658797337875234031939788887132653648015943",
+      "max_cap_ratio": [
+        "400506763771970867363356898132597122066231353435431491889788610056713162830300151959660825393086213334058256038096560146781633335548300398793763046307290739127",
+        "580723917485967008496218888731115155215670750206506680609377019812245442644949922968061157112338231141492243111976779749985831696769814808477411970830878868122"
+      ],
+      "minimum_at_x0": true,
+      "strict_caps_all_phases": true,
+      "canonical_x0_below_M": true,
+      "all_states_ordinary_integers": false,
+      "all_states_distinct": true,
+      "odd_2adic_and_three_units": true,
+      "exponent_word_sha256": "0f474b3d56f39cf9596bdc047f775254abde840171e4ea825781b64cfe9bd41c"
+    }
+  ],
+  "scope": "finite controls only; each has two nonclosing original seams, all symmetric successor moments equal, but lacks ordinary integer states and nontrivial basin; all cap and root assertions checked exactly",
+  "sourceGitBlob": "1da7505c52e3fb6e6184856ab5fde05c2d50e258"
+}
