@@ -1,0 +1,32 @@
+ORCA14/31 independent finite graph certificate audit — 2026-10-13 PDT
+PARENT_OTTER14_23_SHA 6ae05404f048b8c784942dba405c94c0736108ae
+SAVED_MATRIX_DATA_SHA e000376f6abd0a1bd3de30b70be9939604d21ff7
+RECONSTRUCTION 20 ordered (q,a,b) states, q=0..4, a,b=1,2; c=1,2 edges
+RECURRENCE q_next=((3*q+1)*(b==1?3:4)) mod 5; next_state=(q_next,b,c)
+BRANCH0 event E=(2,1,1) C=(1,2,2); BRANCH1 E=(2,1,2) C=(1,2,1)
+RESIDUE_GROUPS low={1,2} high={4}
+ABSENCE A: remove expanding events in low and high; B: remove contracting events in low and high
+ABSENCE C: remove expanding events in high and contracting events in low
+GRAPH_CHECK every independently reconstructed successor multiplicity matches exact archived successor arrays
+INEQUALITY_CHECK for each graph and every row i, 10000*sum_{edges i->j} v[j] < 17589*v[i]
+GRAPHS 9 STATES 20 ROWS 180 EDGES 306 ALL_VECTOR_ENTRIES_POSITIVE true
+GRAPH  EDGES  MIN_STRICT_INTEGER_SLACK  TIGHTEST_ROW
+AA     34       33123                  5
+AB     34       18463                  19
+AC     34       35178                  18
+BA     34       48188                  5
+BB     34       33123                  4
+BC     34       33123                  4
+CA     34       35178                  18
+CB     34       28657                  7
+CC     34       33123                  4
+GLOBAL_MIN_SLACK 18463 at AB row19
+BAD_GRAPH_ROWS 0 BAD_INEQUALITY_ROWS 0
+THETA_LT_GAMMA 17589/10000 < 44/25 VERIFIED exact: 439725 < 440000
+MECHANICAL_TILE A=01, TA=VU, v=(20,44,29), TA*v=(64,137,102)
+TILE_A_STRICT 25^2*(TA*v)-44^2*v=(1280,441,7606) all positive
+MECHANICAL_TILE C=01011, TC=VUVU^2, TC*v=(376,746,501)
+TILE_C_STRICT 25^5*(TC*v)-44^5*v=(373550520,28842394,110007629) all positive
+CORRECTION_OF_SCRATCH_CHECK initial checker accidentally used TA^2 (four steps) when comparing length-two tile A; corrected direct TA*v reproduces source. Neither graph certificate nor claimed tile formula failed.
+SCOPE finite matrix and exact transfer-vector arithmetic verified. Infinite R2 word-rate, parity-coprime row selection, Archimedean caps, actual one polynomial with 2/3/5 roots require separate semantic verification. No global ordinary integer root, hard countercycle or Collatz exclusion.
+RESULT ALL_180_GRAPH_ROWS_AND_BOTH_TILE_CERTIFICATES_PASS
