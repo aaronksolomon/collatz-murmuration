@@ -1,0 +1,646 @@
+{
+  "witness_file_sha": "c5e3bbc5a82c7084521b7fdcd2211f48fbfee98d",
+  "epsilon": "7781/5440000",
+  "method": "height-only additive source-endpoint potential",
+  "witnesses": [
+    {
+      "seed": "P0108",
+      "root": "28620478945370358832123",
+      "steps": 108,
+      "head_k": 23,
+      "first_failure_phase": 108,
+      "first_failure_height": -2,
+      "root_in_fr04_band": true,
+      "locally_named_pairs": 1,
+      "finite_prefix_odd_replay": "PASS"
+    },
+    {
+      "seed": "P0149",
+      "root": "22452399238371927284731",
+      "steps": 99,
+      "head_k": 22,
+      "first_failure_phase": 99,
+      "first_failure_height": -2,
+      "root_in_fr04_band": true,
+      "locally_named_pairs": 3,
+      "finite_prefix_odd_replay": "PASS"
+    },
+    {
+      "seed": "P0112",
+      "root": "28086369906650861427707",
+      "steps": 124,
+      "head_k": 24,
+      "first_failure_phase": 124,
+      "first_failure_height": -1,
+      "root_in_fr04_band": true,
+      "locally_named_pairs": 6,
+      "finite_prefix_odd_replay": "PASS"
+    }
+  ],
+  "groups": [
+    {
+      "seed": "P0108",
+      "ell": 1,
+      "edges": [
+        {
+          "a": 88,
+          "b": 98,
+          "v": 90,
+          "g": 8,
+          "earlier_r": 1,
+          "earlier_Q": 0,
+          "omitted": [
+            {
+              "s": 90,
+              "v": 98,
+              "r": 3,
+              "ell": 5,
+              "Q": 6,
+              "height": 6,
+              "cone": false,
+              "low": true
+            }
+          ],
+          "h_a": 6,
+          "h_b": 0,
+          "cell_a": 27,
+          "cell_b": 18,
+          "source_incoming_after_head": true,
+          "connector_surplus": 11,
+          "connector_height_delta": -6,
+          "K": "119725/19683",
+          "R": "4194304/59049",
+          "ratio_if_self_loop": null
+        }
+      ],
+      "cycles_found": 0,
+      "best": null,
+      "best_disjoint": null
+    },
+    {
+      "seed": "P0149",
+      "ell": 1,
+      "edges": [
+        {
+          "a": 66,
+          "b": 79,
+          "v": 68,
+          "g": 11,
+          "earlier_r": 1,
+          "earlier_Q": 0,
+          "omitted": [
+            {
+              "s": 68,
+              "v": 76,
+              "r": 6,
+              "ell": 2,
+              "Q": 0,
+              "height": 8,
+              "cone": true,
+              "low": true
+            },
+            {
+              "s": 76,
+              "v": 79,
+              "r": 1,
+              "ell": 2,
+              "Q": 5,
+              "height": 11,
+              "cone": true,
+              "low": false
+            }
+          ],
+          "h_a": 8,
+          "h_b": 6,
+          "cell_a": 35,
+          "cell_b": 12,
+          "source_incoming_after_head": false,
+          "connector_surplus": 9,
+          "connector_height_delta": -2,
+          "K": "4495295/531441",
+          "R": "8388608/1594323",
+          "ratio_if_self_loop": null
+        },
+        {
+          "a": 79,
+          "b": 85,
+          "v": 81,
+          "g": 4,
+          "earlier_r": 1,
+          "earlier_Q": 0,
+          "omitted": [
+            {
+              "s": 81,
+              "v": 85,
+              "r": 1,
+              "ell": 3,
+              "Q": 2,
+              "height": 6,
+              "cone": true,
+              "low": true
+            }
+          ],
+          "h_a": 6,
+          "h_b": 3,
+          "cell_a": 12,
+          "cell_b": 41,
+          "source_incoming_after_head": true,
+          "connector_surplus": 5,
+          "connector_height_delta": -3,
+          "K": "1661/243",
+          "R": "4096/729",
+          "ratio_if_self_loop": null
+        }
+      ],
+      "cycles_found": 0,
+      "best": null,
+      "best_disjoint": null
+    },
+    {
+      "seed": "P0149",
+      "ell": 2,
+      "edges": [
+        {
+          "a": 68,
+          "b": 87,
+          "v": 76,
+          "g": 11,
+          "earlier_r": 6,
+          "earlier_Q": 0,
+          "omitted": [
+            {
+              "s": 76,
+              "v": 79,
+              "r": 1,
+              "ell": 2,
+              "Q": 5,
+              "height": 11,
+              "cone": true,
+              "low": false
+            },
+            {
+              "s": 79,
+              "v": 81,
+              "r": 1,
+              "ell": 1,
+              "Q": 0,
+              "height": 6,
+              "cone": true,
+              "low": true
+            },
+            {
+              "s": 81,
+              "v": 85,
+              "r": 1,
+              "ell": 3,
+              "Q": 2,
+              "height": 6,
+              "cone": true,
+              "low": true
+            },
+            {
+              "s": 85,
+              "v": 87,
+              "r": 1,
+              "ell": 1,
+              "Q": 0,
+              "height": 3,
+              "cone": true,
+              "low": true
+            }
+          ],
+          "h_a": 8,
+          "h_b": 3,
+          "cell_a": 44,
+          "cell_b": 50,
+          "source_incoming_after_head": false,
+          "connector_surplus": 14,
+          "connector_height_delta": -8,
+          "K": "40110289499/387420489",
+          "R": "34359738368/1162261467",
+          "ratio_if_self_loop": null
+        }
+      ],
+      "cycles_found": 0,
+      "best": null,
+      "best_disjoint": null
+    },
+    {
+      "seed": "P0112",
+      "ell": 1,
+      "edges": [
+        {
+          "a": 56,
+          "b": 62,
+          "v": 58,
+          "g": 4,
+          "earlier_r": 1,
+          "earlier_Q": 0,
+          "omitted": [
+            {
+              "s": 58,
+              "v": 62,
+              "r": 1,
+              "ell": 3,
+              "Q": 1,
+              "height": 4,
+              "cone": true,
+              "low": true
+            }
+          ],
+          "h_a": 4,
+          "h_b": 3,
+          "cell_a": 43,
+          "cell_b": 15,
+          "source_incoming_after_head": false,
+          "connector_surplus": 4,
+          "connector_height_delta": -1,
+          "K": "1469/243",
+          "R": "2048/729",
+          "ratio_if_self_loop": null
+        },
+        {
+          "a": 71,
+          "b": 81,
+          "v": 75,
+          "g": 6,
+          "earlier_r": 3,
+          "earlier_Q": 0,
+          "omitted": [
+            {
+              "s": 75,
+              "v": 81,
+              "r": 1,
+              "ell": 5,
+              "Q": 0,
+              "height": 7,
+              "cone": true,
+              "low": true
+            }
+          ],
+          "h_a": 6,
+          "h_b": 6,
+          "cell_a": 30,
+          "cell_b": 21,
+          "source_incoming_after_head": false,
+          "connector_surplus": 5,
+          "connector_height_delta": -1,
+          "K": "105145/19683",
+          "R": "65536/59049",
+          "ratio_if_self_loop": "19683/105145"
+        },
+        {
+          "a": 83,
+          "b": 89,
+          "v": 86,
+          "g": 3,
+          "earlier_r": 2,
+          "earlier_Q": 0,
+          "omitted": [
+            {
+              "s": 86,
+              "v": 89,
+              "r": 1,
+              "ell": 2,
+              "Q": 1,
+              "height": 7,
+              "cone": true,
+              "low": true
+            }
+          ],
+          "h_a": 6,
+          "h_b": 6,
+          "cell_a": 31,
+          "cell_b": 4,
+          "source_incoming_after_head": true,
+          "connector_surplus": 3,
+          "connector_height_delta": -1,
+          "K": "881/243",
+          "R": "1024/729",
+          "ratio_if_self_loop": "243/881"
+        },
+        {
+          "a": 93,
+          "b": 100,
+          "v": 95,
+          "g": 5,
+          "earlier_r": 1,
+          "earlier_Q": 0,
+          "omitted": [
+            {
+              "s": 95,
+              "v": 100,
+              "r": 3,
+              "ell": 2,
+              "Q": 2,
+              "height": 6,
+              "cone": true,
+              "low": true
+            }
+          ],
+          "h_a": 6,
+          "h_b": 5,
+          "cell_a": 22,
+          "cell_b": 28,
+          "source_incoming_after_head": true,
+          "connector_surplus": 4,
+          "connector_height_delta": -1,
+          "K": "3287/729",
+          "R": "4096/2187",
+          "ratio_if_self_loop": null
+        }
+      ],
+      "cycles_found": 2,
+      "best": {
+        "intervals": [
+          [
+            83,
+            89
+          ]
+        ],
+        "disjoint": true,
+        "kappa": "243/881",
+        "approx": 0.2758229284903519,
+        "defeats_epsilon": true
+      },
+      "best_disjoint": {
+        "intervals": [
+          [
+            83,
+            89
+          ]
+        ],
+        "disjoint": true,
+        "kappa": "243/881",
+        "approx": 0.2758229284903519,
+        "defeats_epsilon": true
+      }
+    },
+    {
+      "seed": "P0112",
+      "ell": 2,
+      "edges": [
+        {
+          "a": 86,
+          "b": 95,
+          "v": 89,
+          "g": 6,
+          "earlier_r": 1,
+          "earlier_Q": 1,
+          "omitted": [
+            {
+              "s": 89,
+              "v": 91,
+              "r": 1,
+              "ell": 1,
+              "Q": 0,
+              "height": 6,
+              "cone": true,
+              "low": true
+            },
+            {
+              "s": 91,
+              "v": 93,
+              "r": 1,
+              "ell": 1,
+              "Q": 0,
+              "height": 6,
+              "cone": true,
+              "low": true
+            },
+            {
+              "s": 93,
+              "v": 95,
+              "r": 1,
+              "ell": 1,
+              "Q": 0,
+              "height": 6,
+              "cone": true,
+              "low": true
+            }
+          ],
+          "h_a": 7,
+          "h_b": 6,
+          "cell_a": 17,
+          "cell_b": 32,
+          "source_incoming_after_head": true,
+          "connector_surplus": 3,
+          "connector_height_delta": 0,
+          "K": "86207/6561",
+          "R": "32768/19683",
+          "ratio_if_self_loop": null
+        }
+      ],
+      "cycles_found": 0,
+      "best": null,
+      "best_disjoint": null
+    },
+    {
+      "seed": "P0112",
+      "ell": 3,
+      "edges": [
+        {
+          "a": 58,
+          "b": 116,
+          "v": 62,
+          "g": 54,
+          "earlier_r": 1,
+          "earlier_Q": 1,
+          "omitted": [
+            {
+              "s": 62,
+              "v": 67,
+              "r": 4,
+              "ell": 1,
+              "Q": 0,
+              "height": 3,
+              "cone": true,
+              "low": true
+            },
+            {
+              "s": 67,
+              "v": 71,
+              "r": 3,
+              "ell": 1,
+              "Q": 0,
+              "height": 5,
+              "cone": true,
+              "low": true
+            },
+            {
+              "s": 71,
+              "v": 75,
+              "r": 3,
+              "ell": 1,
+              "Q": 0,
+              "height": 6,
+              "cone": true,
+              "low": true
+            },
+            {
+              "s": 75,
+              "v": 81,
+              "r": 1,
+              "ell": 5,
+              "Q": 0,
+              "height": 7,
+              "cone": true,
+              "low": true
+            },
+            {
+              "s": 81,
+              "v": 83,
+              "r": 1,
+              "ell": 1,
+              "Q": 0,
+              "height": 6,
+              "cone": true,
+              "low": true
+            },
+            {
+              "s": 83,
+              "v": 86,
+              "r": 2,
+              "ell": 1,
+              "Q": 0,
+              "height": 6,
+              "cone": true,
+              "low": true
+            },
+            {
+              "s": 86,
+              "v": 89,
+              "r": 1,
+              "ell": 2,
+              "Q": 1,
+              "height": 7,
+              "cone": true,
+              "low": true
+            },
+            {
+              "s": 89,
+              "v": 91,
+              "r": 1,
+              "ell": 1,
+              "Q": 0,
+              "height": 6,
+              "cone": true,
+              "low": true
+            },
+            {
+              "s": 91,
+              "v": 93,
+              "r": 1,
+              "ell": 1,
+              "Q": 0,
+              "height": 6,
+              "cone": true,
+              "low": true
+            },
+            {
+              "s": 93,
+              "v": 95,
+              "r": 1,
+              "ell": 1,
+              "Q": 0,
+              "height": 6,
+              "cone": true,
+              "low": true
+            },
+            {
+              "s": 95,
+              "v": 100,
+              "r": 3,
+              "ell": 2,
+              "Q": 2,
+              "height": 6,
+              "cone": true,
+              "low": true
+            },
+            {
+              "s": 100,
+              "v": 106,
+              "r": 5,
+              "ell": 1,
+              "Q": 5,
+              "height": 5,
+              "cone": true,
+              "low": true
+            },
+            {
+              "s": 106,
+              "v": 109,
+              "r": 2,
+              "ell": 1,
+              "Q": 1,
+              "height": 3,
+              "cone": true,
+              "low": true
+            },
+            {
+              "s": 109,
+              "v": 114,
+              "r": 4,
+              "ell": 1,
+              "Q": 1,
+              "height": 2,
+              "cone": true,
+              "low": true
+            },
+            {
+              "s": 114,
+              "v": 116,
+              "r": 1,
+              "ell": 1,
+              "Q": 0,
+              "height": 3,
+              "cone": true,
+              "low": true
+            }
+          ],
+          "h_a": 4,
+          "h_b": 3,
+          "cell_a": 52,
+          "cell_b": 48,
+          "source_incoming_after_head": false,
+          "connector_surplus": 31,
+          "connector_height_delta": 0,
+          "K": "74179006758272904593271267965/1570042899082081611640534563",
+          "R": "9903520314283042199192993792/4710128697246244834921603689",
+          "ratio_if_self_loop": null
+        }
+      ],
+      "cycles_found": 0,
+      "best": null,
+      "best_disjoint": null
+    }
+  ],
+  "lifted_family": {
+    "seed": "P0112",
+    "N": 100,
+    "B_N": 153,
+    "x0": "28086369906650861427707",
+    "root_shift_modulus_exponent": 154,
+    "formula": "x_m=x0+m*2^154 (m>=0); all first 100 exact odd exponents and canonical heights preserved",
+    "note": "m>=1 outside the fixed FR04 root band; only m=0 is the saved in-band finite control",
+    "source_83": "2635180056869719031698855",
+    "image_86": "4446866345967650865991819",
+    "source_89": "1876021739705102709090299",
+    "word_83_89": [
+      1,
+      1,
+      2,
+      1,
+      2,
+      3
+    ],
+    "head_k": 24,
+    "literal_incoming54_after_head_83_89": true
+  },
+  "scalar_weighted_control": {
+    "all_named_gap_edges_weight_increase": true,
+    "minimum_R_minus_1": "6487/59049",
+    "uniform_c_minus10_satisfies_all_at_kappa_zero": true,
+    "note": "A finite scalar source-weighted potential survives these named controls; this does NOT validate a global cycle/seam certificate"
+  }
+}
