@@ -1,12 +1,23 @@
 # RP01 — selected repayment priors and hard boundary
 
+## Final adopted closure baseline — 2026-10-14
+
+Start with [IATI-R7.A–F with dependent G](../../../results/IA-temporal-information-results.md#iati-r7), retaining the inherited result dependencies below.
+One source-grammar information/cost hierarchy; repaired recognition padding and independently accepted fixed-count correction. No general grammar inclusion or numerical Wu–Wang onset.
+[Adoption and final source dispositions](../cr14/2026-10-14-cr14-CPR1-17-int.md) supersede earlier pending
+promotion/review labels. Supporting finite controls and held extensions keep
+their exact final-map status; they are not additional adopted constraints.
+This round's research/integration pass is closed; the next-round boundary is
+recorded in the adoption receipt, without activating a new mission.
+
+
 Navigation/status intake, not a theorem authority or compact export. Read source
 contexts and proof sections by dependency; full heuristics intake is in AGENTS.
 Main authoritative source:
 [RBN-R1–R12](../../../direct-exclusion/reciprocal-band-norm/results/reciprocal-band-norm-results.md).
 Its setup imports wall-unification and constrained-rho sources at exact scopes.
 
-## Current adopted baseline and theory wave — 2026-10-13
+## Previous-wave adopted baseline — 2026-10-13
 
 Promotion baseline: `98fa5cdfb`; [reviewed adoption](2026-10-12-rp01-CPR1-02-int.md).
 Start from [IATI-R1–R6](../../../results/IA-temporal-information-results.md) with
@@ -20,7 +31,7 @@ HERON14/21 assembly work is complete; earlier pending-review rows are historical
 | IATI-R5 | Distinct temporal-sheet and rank-parity-sheet limits, including the regular greedy path | Do not conflate the two sheet models or extrapolate regular-path rejection to irregular subsets |
 | IATI-R6 | Legal Knight-rank geometry and ordered positive costs | Cost proximity and finite integer prefixes do not supply full-D repayment |
 
-Current priority: bridge the strongest arithmetic demand to excessive positive
+Previous-wave priority: bridge the strongest arithmetic demand to excessive positive
 cost on the same legal object, or construct a faithful irregular dense/nonunit
 family defeating the precisely declared method. Keep original full-D, primitive/
 coprime, coefficient-unit and physical-versus-Knight-height guards explicit.

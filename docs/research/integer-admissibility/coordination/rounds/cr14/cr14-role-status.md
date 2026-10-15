@@ -7,40 +7,19 @@ Published states are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-14 19:58:20 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-14 21:37:56 -0700 (America/Los_Angeles)**.
 
-**Closure team: OTTER14 (assembler) and FALCON14 (independent reviewer).**
-HERON14 has a separate cross-round RP01 assembly-review assignment linked below.
+**Research and integration pass closed.** Adopted [AOP-R59–R61 and IAHS-R9](../../../direct-exclusion/actual-orbit-packing/results/AOP-integrality-results.md#aop-r59);
+[final adoption, independent reviews and complete disposition pointers](2026-10-14-cr14-CPR1-17-int.md).
+Native exact equality and optimization retain their fixed-outside/source hypotheses. Local/global and two-break method limits do not supply unavoidable target selection.
 
-| Agent | Concrete closure task |
-|---|---|
-| **OTTER14** | Use [current return/29](2026-10-13-cr14-OTTER14-29-int.md) and /27–28 to assemble one CR14 proposal for existing AOP/IAHS owners. Prioritize the reviewed O27 three-free-block classifier, strongest native-integer moment/product methods, and reviewed local/global or seam-count method limits; consolidate equivalent formulations and dependent corollaries. Preserve the two-repeated-map hypothesis, ordinary-integer versus algebraic type and absence of unavoidable target selection. Inventory every other author's latest return, including older KITE and IBEX dispositions; accepted source mathematics and later finite evidence have separate status. |
-| **FALCON14** | Independently review OTTER's assembly and audit the later fixed-C1 O27 reduction/divisor completeness identified in /29, including positive controls and the uncapped conclusion. Reuse BISON/47's general theorem acceptance; disclose the downloadable-only four-case output and verify whether Git-available code/evidence suffices. If the finite audit cannot close, hold that certificate without blocking the unchanged accepted theorem. Check native itinerary, exact equality versus range bounds, source/cap/basin gates and duplicate optimization resources. Review only claims you did not materially coauthor; route your own ENT/DCR claims to held or another existing independent receipt. |
-| **HERON14** | On this explicit resume, take the **RP01 independent assembly review** in [RP01 current wave](../rp01/rp01-role-status.md#current-wave-instructions). Retain HERON14 identity and own CR14 contribution paths; link your review from the RP proposal through DENALI's owned work. No RP claim/token or new lead role. Your own CR14 extensions can be held in OTTER's disposition map rather than reopen research. |
-
-Finish with a small canonical shortlist, exact proof/evidence links, and one hard
-next-round target. A selected nonattaining outside fiber is not generic exclusion.
-
-This is a finite closure pass: assemble, independently audit, prune and deliver
-promotion recommendations under the existing frozen mission. For every material
-claim in the wave, record **promote / supporting / absorbed-pruned / held /
-next-round continuation**, with full source filename/revision, exact scope, review
-receipt and destination or reason. Reuse unchanged source reviews; changed joins
-and assembled statements require uninvolved review. An author's own claim needs
-another reviewer; otherwise hold it explicitly. Resolve corrections and missing
-evidence before proposing promotion. New exploratory extensions may be parked
-with a precise successor instead of delaying closure.
-
-Assemblers publish an owned destination-specific `-prop` and final disposition map;
-reviewers publish owned `-rev` accept/restrict/repair/hold receipts against exact
-assembly revisions. Publish a usable draft early; reviewers inspect sources and
-available evidence while assembly proceeds, then check the final revision.
-Bounded preregistered checks remain permitted when they settle a named audit
-obligation; broader searches need separate authorization. Preserve evidence,
-existing identities/tokens and peer rows; cite full filenames where NN/type collide.
-Only update your own status on actual resume/return. Researchers propose; Codex
-integrates canonical results. Publication invokes nobody. The other agents remain
-paused unless separately resumed by the maintainer.
+All six assigned closure returns and final assembly reviews are delivered.
+No completion resume is required. Accepted source statements are integrated;
+explicit supporting, absorbed/pruned, held and next-round dispositions remain
+in the linked final maps. Held extensions are preserved without promotion.
+Existing participant rows remain their own reports; older working labels are
+not telemetry. Future work needs an actual maintainer invocation. Frozen
+scientific directions and existing identity/ownership rules remain in force.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 

@@ -1,4 +1,6 @@
 # Integer moments, reversal and arithmetic state inventories
+2026-10-14 closure supplement: AOP-R59–R61; [adoption and exact review boundaries](../../../coordination/rounds/cr14/2026-10-14-cr14-CPR1-17-int.md). Earlier result identities and domains remain.
+
 
 Date: 2026-10-12. Status: reviewed analytic results, AOP-R47–AOP-R58; R55–R58 are the CR14 extension.
 This file follows the [results standard](../../../../results-file-standard.md).
@@ -827,6 +829,240 @@ $5u/24-1>9+15\log_2(2u)$; at $u=1024$ its two sides exceed 212 and equal 174 res
 This permits a deterministic test of the sole possible triple for **one word and cut**, if it exists. It does not prove zero candidates across the legal word family or supply the missing global integer/receiving conflict. Short-block or higher-height architectures remain outside this capacity theorem.
 
 
+
+<a id="aop-r59"></a>
+
+## AOP-R59 — Repeated-complete-word three-block integer equality
+
+**Status: Proved conditional.** **Bound Result.** For the explicitly specified original-word, fixed-outside or scalar-profile domain below. These domains override cyclic-orbit defaults; indexed closure is not assumed. This is a dependent use of AOP-R56 product and a separately imposed first moment.
+
+**Sources and review.** [OTTER14/27](../../../coordination/rounds/cr14/2026-10-13-cr14-OTTER14-27-work.md), independently accepted in [BISON14/47](../../../coordination/rounds/cr14/2026-10-13-cr14-BISON14-47-rev.md); final [OTTER14/30 r2](../../../coordination/rounds/cr14/2026-10-14-cr14-OTTER14-30-prop.md) accepted in [FALCON14/40](../../../coordination/rounds/cr14/2026-10-14-cr14-FALCON14-40-rev.md) and [FALCON14/44](../../../coordination/rounds/cr14/2026-10-14-cr14-FALCON14-44-rev.md). The later C1/Q27 certificate audit is supporting evidence and does not enlarge this domain.
+
+### AOP-R59.A.1 Original fixed-outside domain
+
+Fix one original positive exponent word and partition its original cyclic order into nonempty blocks. All fixed blocks carry genuine positive odd ordinary-integer histories with their prescribed actual outgoing valuations. Free blocks 1 and 2 have the **same complete ordered exponent word**, hence the same affine map; free block 3 is arbitrary. Let their starts be x,z,y and maps
+
+```math
+T(v)=(Av+B)/P,\qquad V(y)=(Cy+E)/Q,
+\qquad A=3^\ell,\ P=2^N,\ C=3^m,\ Q=2^J.
+\tag{AOP-R59.1}
+```
+
+B,E are the actual positive odd block numerators, prime to three. Let R/S be the reduced fixed-terminal-product/fixed-start-product ratio, and K the actual fixed sum of terminal-minus-start differences. Empty outside data give R=S=1,K=0. If a fixed start is divisible by three, product equality is impossible: every actual odd terminal is a three-unit. Otherwise R,S are positive odd coprime three-units and K is even. Original phase labels, n and fixed data do not change.
+
+Put s=x+z,p=xz and
+
+```math
+\alpha=Q(A-P),\quad \beta=P(C-Q),\quad
+\gamma=2QB+PE+PQK,
+\quad H=P^2QS-A^2CR,\quad J_0=A^2ER.
+\tag{AOP-R59.2}
+```
+
+The exact first moment and normalized product-one equations are equivalent to
+
+```math
+\alpha s+\beta y+\gamma=0,
+\qquad (Hy-J_0)p=RB(As+B)(Cy+E).                 (A1)
+\tag{AOP-R59.3}
+```
+
+This follows by multiplying the moment by PQ and expanding
+R(Ax+B)(Az+B)(Cy+E)=SP^2Qxzy. Internal paths telescope; indexed joins are not assumed.
+
+### AOP-R59.A.2 Nonzero finite divisor list
+
+If H<=0 there is no positive solution of (A1). Assume H>0 and define
+
+```math
+U=-A\beta,\quad V_0=\alpha B-A\gamma,
+\quad W=UJ_0+V_0H,\quad Z_0=CJ_0+EH=EP^2QS,
+\quad \mathcal N=RBWZ_0.
+\tag{AOP-R59.4}
+```
+
+Every positive ordinary-integer completion has
+
+```math
+d=Hy-J_0>0,\qquad d\mid\mathcal N\ne0,
+\qquad y\le (|\mathcal N|+J_0)/H.              (A2)
+\tag{AOP-R59.5}
+```
+
+**Proof.** Alpha is nonzero. Moment gives alpha(As+B)=Uy+V_0. Substitute y=(d+J_0)/H into the product equation to obtain
+
+```math
+\alpha H^2dp=RB(Ud+W)(Cd+Z_0).
+\tag{AOP-R59.6}
+```
+
+Reduction modulo the positive integer d proves divisibility even when alpha<0. Positivity of the original product equation proves d>0. Modulo three, alpha,V_0,H are units, while U,J_0 are zero. Thus W is a three-unit and cannot vanish; R,B,Z_0 are nonzero. This excludes a hidden zero-remainder branch and proves finite supply before any cap is imposed.
+
+### AOP-R59.A.3 Exact admission and same-vector filters
+
+For each positive divisor d of |N-calligraphic|, require
+
+```math
+y=(d+J_0)/H\in\mathbb Z_{>0},\qquad
+s=-(\beta y+\gamma)/\alpha\in\mathbb Z_{>0},\qquad
+p=RB(As+B)(Cy+E)/d\in\mathbb Z_{>0}.            (A3)
+\tag{AOP-R59.7}
+```
+
+Require s^2-4p=v^2 for an integer v>=0 with s and v of the same parity, and form the positive ordered pair x,z=(s+v,s-v)/2 and its swap. Finally require the exact native complete-odd-itinerary classes modulo 2P for x and z, and modulo 2Q for y. These are necessary filters, not consequences of a square. Full block numerator divisibility implies integrality at every prefix; positivity and an integral next step make every source odd, and the terminal oddness makes all outgoing valuations exact. Conversely every original odd block meets its native class. Therefore (A3), the pair-square tests and all three native classes classify exactly the positive odd ordinary-integer completions paying both original scalars.
+
+There are at most 2 tau(|N-calligraphic|) ordered triples; an equal pair is counted once. Each optional phase cap, canonical-root bound, basin, receiving constraint, distinctness or indexed-join predicate is tested on the same reconstructed vector. A pair swap is retested against the original different phase intervals. No complexity bound for factorization, hard source nonemptiness, unavoidable outside selection, actual least period or cycle exclusion follows.
+
+Every three-singleton binary pattern contains a repeated exponent, so is covered, including all-equal free types. Two identical composite words are also covered. Three arbitrary different maps and unconditioned many-free-block equality are outside this export.
+
+
+
+<a id="aop-r60"></a>
+
+## AOP-R60 — Native integer moment/product bounds and paid common-step optimum
+
+**Status: Proved conditional.** **Bound Result.** For the explicitly specified original-word, fixed-outside or scalar-profile domain below. These domains override cyclic-orbit defaults; indexed closure is not assumed. This is a dependent use of AOP-R56 product and a separately imposed first moment.
+
+### AOP-R60.B.1 Sources, exact domain and weights
+
+**Sources:** [2026-10-13-cr14-BOBCAT14-43-work.md](../../../coordination/rounds/cr14/2026-10-13-cr14-BOBCAT14-43-work.md), NLD1, blob `fbe3bec7a35b031e9a8b4384bcf7d92b56d4bd10`; [2026-10-13-cr14-OTTER14-24-work.md](../../../coordination/rounds/cr14/2026-10-13-cr14-OTTER14-24-work.md), blob `578a8a0410bae35404d3257d480c1c6667c7e3f4`; [2026-10-13-cr14-BOBCAT14-44-work.md](../../../coordination/rounds/cr14/2026-10-13-cr14-BOBCAT14-44-work.md), blob `201cac6e822a2018051a629bbf3e11c9fbefbe35`, **with** [2026-10-13-cr14-BOBCAT14-45-work.md](../../../coordination/rounds/cr14/2026-10-13-cr14-BOBCAT14-45-work.md), blob `a14a7501cc57062cecdc4700edbad08efe4ce5fc`. Binary rank corollary: [2026-10-13-cr14-OTTER14-25-work.md](../../../coordination/rounds/cr14/2026-10-13-cr14-OTTER14-25-work.md), initial reviewed blob `0bf42e15b294094fc4a6b943854941dc526f5bdd`, not its later panel by implication.
+
+**Independent receipts:** [2026-10-13-cr14-BISON14-46-rev.md](../../../coordination/rounds/cr14/2026-10-13-cr14-BISON14-46-rev.md), blob `2661621e679337cbee6f98f45755fa33a8470592`, accepts NLD1 and corrected NLD2, and absorbs NLD3's exclusion into adopted R55; [2026-10-13-cr14-BISON14-39-rev.md](../../../coordination/rounds/cr14/2026-10-13-cr14-BISON14-39-rev.md), blob `c59457eea00259e7ef7f8396f85ef3a40ea76dea`, accepts O24 and initial O25 rank; independent NLD1 corroboration [2026-10-13-cr14-OTTER14-28-rev.md](../../../coordination/rounds/cr14/2026-10-13-cr14-OTTER14-28-rev.md), blob `86e294c4529aae8c3bcbac4ed55fdbb4c52c96f0`. The assembler's O28 review is not independent acceptance of this merged compact or its O24/O25 authored parts.
+
+Fix one original word, actual fixed outside positive odd integer block histories, and nonempty free original true-internal blocks. Let
+
+```math
+z_i(r)=(A_i r+B_i)/P_i,\quad A_i=3^{\ell_i},\quad P_i=2^{N_i}.
+\tag{AOP-R60.1}
+```
+
+The exact native full odd itinerary is `A_i r+B_i = P_i (mod 2P_i)`. It is one residue class because A_i is odd. The converse follows by full terminal oddness and prefix divisibility as in AOP-R59.A.3. Actual original phase upper/lower bounds map through positive affine prefixes to a root interval. Intersect that interval with the whole native class, or an explicitly paid refinement, to get
+
+```math
+r_i=a_i+d_i k_i,\quad d_i=2P_i h_i,\quad h_i\in\mathbb Z_{>0},
+\quad k_i\in\{0,\ldots,m_i\}.                         (B1)
+\tag{AOP-R60.2}
+```
+
+An empty progression rejects first. Native means h_i=1. Any extra residue refinement must retain target coverage separately; it is not free. Cross-block distinctness and indexed joins are not part of this Cartesian product domain. Three-coprimality at starts is not automatic away from exact product equality.
+
+Put C_fix equal to the actual fixed terminal/start product ratio and Delta equal to the full moment defect at all k_i=0. Each block start and terminal is odd, hence Delta is even. Then
+
+```math
+\omega_i=h_i(A_i-P_i)\ne0,\quad b=-\Delta/2\in\mathbb Z,
+\quad \mathcal M=0\iff\sum_i\omega_i k_i=b,
+\quad F_i(r)=(A_i r+B_i)/(P_i r),\quad
+\Pi(k)=C_{\rm fix}\prod_iF_i(r_i).                    (B2)
+\tag{AOP-R60.3}
+```
+
+This is the original product and separately imposed moment; original n is unchanged. The gcd of the weights dividing b is necessary but is not sufficient with bounded capacities.
+
+### AOP-R60.B.2 Exact native dual bound, including equality
+
+For any positive rational t define finite rational extrema over integer k:
+
+```math
+L_i(t)=\min_{0\le k\le m_i}F_i(a_i+d_i k)t^{\omega_i k},\qquad
+H_i(t)=\max_{0\le k\le m_i}F_i(a_i+d_i k)t^{\omega_i k}.
+\tag{AOP-R60.4}
+```
+
+Every moment-feasible point satisfies
+
+```math
+C_{\rm fix}t^{-b}\prod_i L_i(t)\le\Pi(k)
+\le C_{\rm fix}t^{-b}\prod_i H_i(t).                  (B3)
+\tag{AOP-R60.5}
+```
+
+**Proof.** On the same actual moment fiber the inserted powers multiply to t^b and cancel; bounding each positive factor proves both inequalities. A strict lower bound above one or strict upper bound below one rejects exact product. If a bound equals one, product-one attainment requires each index to be an extremizer of its individual tilted sequence AND these indices to satisfy the exact joint integer moment. Failure of that finite selector test also rejects. Equality without the selector check is not a rejection; nonfiring is not existence.
+
+For r>0 the exact marginal ratio is
+
+```math
+R_i(r)=F_i(r)/F_i(r+d_i)
+=1+B_i d_i/[r(A_i(r+d_i)+B_i)]>1.                   (B4)
+\tag{AOP-R60.6}
+```
+
+It strictly decreases in r. The tilted successive ratio is t^{omega_i}/R_i(a_i+d_i k), strictly increasing. Therefore the minimum is at its threshold crossing, possibly two adjacent equal minima; the maximum is at an endpoint. Threshold search and verification use exact rational comparisons. This does not assert strong duality for unequal native moment weights, or a polynomial bit-complexity bound for large integer powers.
+
+### AOP-R60.B.3 Paid common moment increments: exact attained minimum, not another resource
+
+Suppose additionally |omega_i|=g for one genuinely paid common integer g>0 and both sign classes are present. Require g|b; put B=b/g and epsilon_i=omega_i/g in {+1,-1}. Let H_+,H_- be the sums of capacities in the respective classes and B_0=H_+-H_-. Because each index interval is complete, the exact moment fiber is nonempty iff
+
+```math
+-H_-\le B\le H_+,\qquad B\in\mathbb Z.              (B5)
+\tag{AOP-R60.7}
+```
+
+At every product minimum, if B<B_0 the negative class is saturated and the positive class uses B+H_- increments; if B>B_0 reverse the classes and use H_+-B negative increments. At B=B_0 all indices are at their maxima at the unique product minimum. **The entire feasible moment fiber need not be unique.** This is the mandatory BOBCAT45 correction.
+
+**Proof.** If a variable of each sign has slack, increasing both indices by one preserves moment and strictly decreases both factors. Thus one class must saturate; comparing total capacities selects it. In the remaining class take the required number S of globally largest marginal ratios (B4). Strict decrease along each coordinate makes this choice prefix closed, so it is an actual integer vector. Telescoping gives the exact attained product minimum. Ties are resolved consistently; they may yield more than one minimum when B differs from B_0.
+
+There is also an exact rational dual certificate **after normalizing the weights**. Use a positive rational V and factors F_i(a_i+d_i k)V^{epsilon_i k}. Choose V between the last selected and first unselected marginal ratios in the positive residual class; for the negative residual class use V^{-1} between them. At zero residual increments choose the price beyond every available ratio; use V=1 in the all-max case. All thresholds are rational. The opposite saturated sign class minimizes its tilt in the required direction. Thus the independent tilted minima admit a joint moment-paying selection and the lower dual value equals the attained integer minimum. This uses rational V for the DIVIDED signed-unit equation; it does not require V to be a rational g-th power of a raw multiplier t.
+
+For general native blocks a common step may require the O24 subdivision: with H=lcm_i|A_i-P_i|, choose d_i=2P_i H/|A_i-P_i|, so g=H. Each native class splits into H/|A_i-P_i| residue subclasses. Exactness holds inside each paid stratum; the number of strata and their nonemptiness can be expensive. AOP-R60.B.2 is the alternative retaining whole unequal-step native classes with possibly loose bounds.
+
+### AOP-R60.B.4 Binary rank implementation and nonattainment guard
+
+For free singleton exponents1/2, native steps4/8 have moment weights+1/-1. A common paid refinement factor Q gives steps4Q/8Q and weights+Q/-Q. Fixed phases may have ANY original positive exponent; they enter only the fixed ratio and moment. This retains the BOBCAT41 correction to BOBCAT40's initially overrestricted whole-word binary wording.
+
+After sign saturation, the remaining class has one common step delta. The gains are ordered by increasing old state. For each progression a_i,a_i+delta,...,a_i+(m_i-1)delta, the count at most v is
+
+```math
+C(v)=\sum_i\min\{m_i,\max(0,\lfloor(v-a_i)/\delta\rfloor+1)\}.       (B6)
+\tag{AOP-R60.8}
+```
+
+For 0<S<sum m_i choose the least integer theta with C(theta)>=S; take every old state below theta and the necessary tied states at theta in fixed order. This selects feasible prefixes and the exact minimum. Zero/all increments are endpoint cases. Binary search gives O(number of variables times log(2+integer span)) arithmetic operations, not unit-cost bit complexity or a complexity result for Collatz. This is an implementation corollary of the SAME optimum, not an additional canonical resource.
+
+A normalized minimum above one excludes; equality supplies its returned integer scalar vector, subject to all remaining physical/global predicates; a minimum below one does NOT establish an integer point exactly at one. The independently reviewed O27 C1 evidence in OTTER14/30 §5 gives a supporting finite example where the full moment product range straddles one and exact equality is nevertheless absent. Distinctness cannot be silently added to those extrema.
+
+
+
+<a id="aop-r61"></a>
+
+## AOP-R61 — Two-break scalar rigidity and the disjoint-cycle boundary
+
+**Status: Proved conditional.** **Bound Result.** For the explicitly specified original-word, fixed-outside or scalar-profile domain below. These domains override cyclic-orbit defaults; indexed closure is not assumed. This is a dependent use of AOP-R56 product and a separately imposed first moment.
+
+**Sources:** [2026-10-13-cr14-RAVEN14-28-work.md](../../../coordination/rounds/cr14/2026-10-13-cr14-RAVEN14-28-work.md), blob `5cd67236b823682c022e9b647e7deb8964546542`, original two-block dichotomy; [2026-10-13-cr14-HERON14-34-work.md](../../../coordination/rounds/cr14/2026-10-13-cr14-HERON14-34-work.md), blob `74586d9c2216c53d3214e98dafdd0730350fec70`, and [2026-10-13-cr14-HERON14-35-work.md](../../../coordination/rounds/cr14/2026-10-13-cr14-HERON14-35-work.md), blob `f18d4a3b3d7ddc4bb04feb26eec5fd60bafa88c4`, arbitrary cyclic positions and oriented length classifier; [2026-10-13-cr14-ORCA14-35-work.md](../../../coordination/rounds/cr14/2026-10-13-cr14-ORCA14-35-work.md), blob `aa5f68ebf5672a90d71f9f1759558e7b0469751d`, and [2026-10-13-cr14-ORCA14-36-work.md](../../../coordination/rounds/cr14/2026-10-13-cr14-ORCA14-36-work.md), blob `1be3c4c478c6a9b875c033a68cf7c319f14f3040`, integer two-cycle interpretation. **Independent joined-source receipt:** [2026-10-13-cr14-BISON14-44-rev.md](../../../coordination/rounds/cr14/2026-10-13-cr14-BISON14-44-rev.md), blob `be76a98670afb2f30c314953bd3c41a27ee90380`. This is one dependent method note with the source hypotheses stated separately.
+
+Fix one original positive exponent word, u>=2, n=sum e_t, and positive REAL assigned x_t with prescribed formal successors Y_t=(3x_t+1)/2^{e_t}. Impose BOTH exact scalar equations prod Y=prod x and sum Y=sum x, with at most two false original indexed joins Y_t=x_{t+1}. One false join is impossible by product telescoping across the other true edges. With two, cut at those exact original positions: true affine blocks have starts r,v, terminals z,w, and
+
+```math
+zw=rv,\qquad z+w=r+v.                               (C1)
+\tag{AOP-R61.1}
+```
+
+Hence {z,w}={r,v}. The intended orientation closes both joins. The other orientation requires each block to return to its own start; when r=v the orientations coincide and the joins also close. No canonical reroot or integer condition is needed for this dichotomy.
+
+Assume gcd(u,n)=1 and eta=n-u log_2 3>0. For a block of length ell and exponent sum E set J=ell n-uE, a nonzero integer. Its multiplier c_A and complementary c_B satisfy
+
+```math
+u\log_2 c_A=J-\ell\eta,\qquad
+u\log_2 c_B=-J-(u-\ell)\eta.                        (C2)
+\tag{AOP-R61.2}
+```
+
+If 0<eta<1/u, nonzero integral J forces at least one multiplier above one. Its strictly positive affine intercept prevents positive self-return. Therefore every such at-most-two-break scalar assignment closes all indexed joins and equals the unique positive rational periodic reference. If all phases are ordinary integers, the original endpoint divisibility follows. This does NOT exclude a true closing cycle.
+
+For 0<eta<1, orient the block labels so J>0. Both multipliers are below one exactly when 0<J<ell eta. Thus the exponent sum must be E=floor(ell n/u), and J is the least positive residue [ell n]_u. The permitted ORIENTED lengths are
+
+```math
+\mathcal T_\eta=\{1\le\ell<u:[\ell n]_u<\ell\eta\},\qquad
+|\mathcal T_\eta|\le\max(0,\lceil u\eta\rceil-1).     (C3)
+\tag{AOP-R61.3}
+```
+
+Coprime multiplication permutes residues1,...,u-1, proving the bound. In 1<=u eta<6 there are at most FIVE oriented lengths, not five arbitrary unoriented ordered cuts. For an actual original segment also require its exponent sum to be E. Its and its complement's positive fixed roots are B_A/(2^E-3^ell) and B_B/(2^{n-E}-3^{u-ell}); they give the self-return scalar branch, nonclosing unless the roots coincide. Ordinary integrality, original native replay, caps, basin, distinctness and receiving PINs remain separate. No new integer attainment is inferred from these rational roots.
+
+**Integer corollary, with different hypotheses stated explicitly:** for globally pairwise-distinct positive ODD ORDINARY INTEGER phases, all original outgoing exponents actual, all phases above the licensed nontrivial basin threshold2^71, exactly two wrong joins and both scalars imply TWO DISJOINT genuine nontrivial odd cycles: the two true internal blocks each self-return, global distinctness supplies least-period disjointness, and the basin excludes1. This corollary does not require coprime row detuning. Conversely two disjoint nontrivial cycles give the relaxed concatenated two-break scalar assignment, but no claim of its original canonical phase caps, root, endpoint or least-period convention is supplied. At the globally least nontrivial odd cycle period, a nonclosing two-break hard assignment of that length would give shorter nontrivial cycles and is therefore unavailable as a shortcut.
+
+**Discussion.** A nonclosing hard ordinary-integer scalar assignment outside the two-cycle branch must have at least three actual bad joins. AOP-R57 static triples only show failure of the abstract two-boundary permutation inference at arity3; they do not realize an integer Collatz genealogy. The note makes no third conserved scalar or generic cycle-exclusion claim.
+
 ## Open Boundary
 
 The moment relaxation need not attain an orbit. Reconstructive coordinates
@@ -843,3 +1079,7 @@ No numerical census is promoted; their existing evidence remains source-local.
 
 CR13 product additions R53–R54: OTTER13/15 v2, independently reviewed by
 BISON13/14 and FALCON13/14; [integration receipt](../../../coordination/rounds/cr13/2026-10-09-cr13-CPR1-11-int.md).
+
+The 2026-10-14 additions retain the independently accepted OTTER14/30 r2
+assembly: [FALCON14/44 final review](../../../coordination/rounds/cr14/2026-10-14-cr14-FALCON14-44-rev.md). Finite C1/Q27 checks
+remain supporting evidence; no sample is assigned a new theorem identity.

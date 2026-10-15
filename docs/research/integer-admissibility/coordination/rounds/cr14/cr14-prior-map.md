@@ -1,10 +1,21 @@
 # CR14 — adopted priors and resisting joint target
 
+## Final adopted closure baseline — 2026-10-14
+
+Start with [AOP-R59–R61 and IAHS-R9](../../../direct-exclusion/actual-orbit-packing/results/AOP-integrality-results.md#aop-r59), retaining the inherited result dependencies below.
+Native exact equality and optimization retain their fixed-outside/source hypotheses. Local/global and two-break method limits do not supply unavoidable target selection.
+[Adoption and final source dispositions](2026-10-14-cr14-CPR1-17-int.md) supersede earlier pending
+promotion/review labels. Supporting finite controls and held extensions keep
+their exact final-map status; they are not additional adopted constraints.
+This round's research/integration pass is closed; the next-round boundary is
+recorded in the adoption receipt, without activating a new mission.
+
+
 Navigation/status intake, not a theorem authority or compact export. Read exact
 source contexts and proofs by dependency; heuristics intake remains in AGENTS.
 [CR13 integration receipt](../cr13/2026-10-09-cr13-CPR1-11-int.md).
 
-## Current adopted baseline and theory wave — 2026-10-13
+## Previous-wave adopted baseline — 2026-10-13
 
 Promotion baseline: `98fa5cdfb`; [reviewed adoption](2026-10-12-cr14-CPR1-13-int.md).
 These actual result objects supersede pending-promotion wording in earlier
@@ -15,7 +26,7 @@ candidate maps and participant rows. Unselected claims retain their dispositions
 | [AOP-R55–R58](../../../direct-exclusion/actual-orbit-packing/results/AOP-integrality-results.md) | Portable product/completion resource; fixed-outside integer fiber with joint moment; scalar windows and paid activation; LOC1 capacity | A resource identity or static feasible vector does not force a rejecting selector on every genuine word |
 | [IAHS-R5–R8](../../../results/IA-height-two-sparse-seam-results.md) | TWO algebraic scalar matching; M10/M11 ordinary integer moment controls; M12 curvature/repair family; mixed-slope original word cuts | Algebraic slots are not ordinary integers; moment controls do not meet exact product; selected repair families and word cuts are not unavoidable |
 
-Current priority: force a nonautomatic incompatibility or paid rejecting activation
+Previous-wave priority: force a nonautomatic incompatibility or paid rejecting activation
 on one ordinary-integer word, or construct a rigorous surviving class retaining
 the exact predicates challenged. Compare every proposed cost against AOP-R55's
 existing resource before treating it as additional. Joint accounting is an angle,

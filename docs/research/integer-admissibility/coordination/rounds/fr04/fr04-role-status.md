@@ -9,41 +9,19 @@ Published states are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-14 19:58:20 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-14 21:37:56 -0700 (America/Los_Angeles)**.
 
-**Closure team: MAPLE04 (assembler) and ASPEN04 (independent reviewer).**
+**Research and integration pass closed.** Adopted [FR04-R9–R14](2026-10-12-fr04-CPR1-01-files/results/FR04-results.md#fr04-r9);
+[final adoption, independent reviews and complete disposition pointers](../cr14/2026-10-14-cr14-CPR1-17-int.md).
+R9/R10 are principal conditional interfaces; R11–R14 are supporting method/comparison lemmas. No original selected-length or occupied matching-weight upper is proved.
 
-| Agent | Concrete closure task |
-|---|---|
-| **MAPLE04** | Produce one FR-local supplemental `-prop` and current final disposition map from [MAPLE/13](2026-10-13-fr04-MAPLE04-13-rev.md), [ELM/22](2026-10-13-fr04-ELM04-22-int.md), [WILLOW/20](2026-10-13-fr04-WILLOW04-20-int.md), [FIR/27](2026-10-13-fr04-FIR04-27-int.md), and all remaining final returns. Prioritize reviewed RNC compensation, potential/terminal-tax method limits and strongest source-dependent word sieves. Consolidate packet ledgers into inherited accounting, carry IMG-ABS pruning, and distinguish reviewed source theorems from later TVP/DJOIN/HC32/PFK/TCPAIR extensions. Supersede stale lead-map statuses with a successor; account for older PINE, BIRCH and SPRUCE work too. |
-| **ASPEN04** | Independently audit the proposed assembly, strongest-prior comparisons and actual reviewed revisions. Check root/head/original ARR inclusion, one selected length, literal versus formal histories, endpoint/marker arithmetic and nonduplicated weight. Verify retained source-bound/forward-failure certificates against durable evidence; concentrate on claims MAPLE selects for promotion rather than auditing every held variant. For unreviewed optional extensions, close a bounded decisive audit if practical or give an explicit held disposition. Your own DRL/UCM results require another independent receipt or remain supporting/held. |
-
-All H7/H8/CELLPAIR populations keep their own source/length guards; no occupied
-later-weight upper was established. Preserve short1..25 and captured26..44, and
-record the exact missing heterogeneous-connector capacity theorem for the next
-round. Repeated-word subset pruning and two forbidden words do not exclude a
-selected length or the full row. Deliver one strongest formulation per mechanism.
-
-This is a finite closure pass: assemble, independently audit, prune and deliver
-promotion recommendations under the existing frozen mission. For every material
-claim in the wave, record **promote / supporting / absorbed-pruned / held /
-next-round continuation**, with full source filename/revision, exact scope, review
-receipt and destination or reason. Reuse unchanged source reviews; changed joins
-and assembled statements require uninvolved review. An author's own claim needs
-another reviewer; otherwise hold it explicitly. Resolve corrections and missing
-evidence before proposing promotion. New exploratory extensions may be parked
-with a precise successor instead of delaying closure.
-
-Assemblers publish an owned destination-specific `-prop` and final disposition map;
-reviewers publish owned `-rev` accept/restrict/repair/hold receipts against exact
-assembly revisions. Publish a usable draft early; reviewers inspect sources and
-available evidence while assembly proceeds, then check the final revision.
-Bounded preregistered checks remain permitted when they settle a named audit
-obligation; broader searches need separate authorization. Preserve evidence,
-existing identities/tokens and peer rows; cite full filenames where NN/type collide.
-Only update your own status on actual resume/return. Researchers propose; Codex
-integrates canonical results. Publication invokes nobody. The other agents remain
-paused unless separately resumed by the maintainer.
+All six assigned closure returns and final assembly reviews are delivered.
+No completion resume is required. Accepted source statements are integrated;
+explicit supporting, absorbed/pruned, held and next-round dispositions remain
+in the linked final maps. Held extensions are preserved without promotion.
+Existing participant rows remain their own reports; older working labels are
+not telemetry. Future work needs an actual maintainer invocation. Frozen
+scientific directions and existing identity/ownership rules remain in force.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 

@@ -1,4 +1,6 @@
 # Integer admissibility — height-two languages and sparse integer seams
+2026-10-14 closure supplement: IAHS-R9; [adoption and exact review boundaries](../coordination/rounds/cr14/2026-10-14-cr14-CPR1-17-int.md). Earlier result identities and domains remain.
+
 
 Date: 2026-10-12. Status: canonical analytic statements IAHS-R1–R8; R5–R8 are the reviewed CR14 extension, with separate source domains.
 This file follows the [results standard](../../results-file-standard.md).
@@ -2036,8 +2038,133 @@ zero seam defects are allowed for target inclusion. Within R1–R4, no stronger 
 common-root or growing-precision composite is imported; R5–R8 have their own
 separately reviewed context and status above.
 
+
+<a id="iahs-r9"></a>
+
+## IAHS-R9 — Conditional selected same-polynomial local/global integer obstruction
+
+**Status: Proved conditional.** **Bound Result.** Retain the explicitly widened source and inherited conditional word supply below; this is a selected method-class obstruction, with no unavoidable cycle-source inclusion.
+
+### IAHS-R9.1 Exact sources and conditional source selection
+
+**Selected source:** [2026-10-13-cr14-PUMA14-41-work.md](../coordination/rounds/cr14/2026-10-13-cr14-PUMA14-41-work.md), LG357, blob `5d91edf677f277569b748c670adf137646f492cf`; dependent rational height [2026-10-13-cr14-PUMA14-42-work.md](../coordination/rounds/cr14/2026-10-13-cr14-PUMA14-42-work.md), blob `8a0ccbceaa7067ba2d99908892979d8ec1f730d5`. **Independent receipt:** [2026-10-13-cr14-HERON14-41-rev.md](../coordination/rounds/cr14/2026-10-13-cr14-HERON14-41-rev.md), blob `8468c0cac5ba939176533bc4f03c150ac4971261`, ACCEPT/RESTRICT of that SAME widened-row family and both sources.
+
+**Necessary source dependency, to retain alongside this IAHS entry rather than silently assume:** [2026-10-13-cr14-OTTER14-23-work.md](../coordination/rounds/cr14/2026-10-13-cr14-OTTER14-23-work.md), blob `6ae05404f048b8c784942dba405c94c0736108ae`; [2026-10-13-cr14-PUMA14-34-rev.md](../coordination/rounds/cr14/2026-10-13-cr14-PUMA14-34-rev.md), blob `a47f8d9f92ee41af111ea592c48bbcb748aa7b49`; correction uptake [2026-10-13-cr14-OTTER14-26-int.md](../coordination/rounds/cr14/2026-10-13-cr14-OTTER14-26-int.md), blob `138568f093b1de6994f3b210d9a8b6c207afe432`. Its source-transfer and nine-class selector are independently reviewed, not unconditional proof of the inherited conditional IAHS-R2 population. The construction is conditional on that inherited population and strengthened compatible selector; it does not establish the population independently.
+
+On the source's unbounded coprime rows choose a single primitive canonically rooted R2-good binary height-two NONATTAINING word with
+
+```math
+k=n-u\text{ odd},\quad 1\le u\eta<12,\quad5\nmid D,
+\quad D=2^n-3^u>0,\quad \eta=n-u\log_2 3.             (D1)
+\tag{IAHS-R9.1}
+```
+
+R2-good retains all original factor-distinctness, occupation/support/change hypotheses of IAHS-R2. The reviewed selector provides nonroot nonadjacent singleton phases j of exponent1 and l of exponent2, with neighbor patterns(211;122) or(212;121); their reference starts AND singleton outputs are five-units and
+`w(q_j)+2w(q_l) != 0 (mod5)`, where `w(v)=1/[v(3v+1)] (mod5)`. These labels are selected before integer starts.
+
+Let q be the same rational periodic profile, M=rho_mech/D and original caps U_t=2^{L_t+1}M. The actually licensed bounds are
+
+```math
+u^2/72<M<u^2,\quad q_t>u^2/288,\quad
+U_t-q_t>u^2/14400,\quad M-q_0>u^2/14400.             (D2)
+\tag{IAHS-R9.2}
+```
+
+Do not use the unsupported stronger ratio q>=M/4 across the widened source. The safe relative comparison is q>=M/8; the stated numerical floor follows directly from rho_t>u3^{u-1}/8 and D<12*3^u/u. No infinite supply of five-coprime rows in the NARROW old1<=u eta<6 class or of prime D is asserted.
+
+### IAHS-R9.2 Same outside histories and priced construction
+
+Set b=floor(ln u/8), S=floor(log_6 u/8)>=2, k_7=floor(ln u/(4 ln7)) and Q_7=7^{k_7}. Partition the ordinary complement into original blocks of length at most b with five-unit reference endpoints. This is possible by cuts after b or b-1 steps because a zero residue at5 is immediately followed by a nonzero residue; the last shorter remainder has its prescribed unit endpoint. The number of blocks is B=(8+o(1))u/ln u. Phase zero need not be a cut and remains an ordinary internal phase.
+
+For each binary block, with actual affine numerator B_i, exponent total N_i and length ell_i,
+
+```math
+0<B_i\le4^{\ell_i}-3^{\ell_i}<4^b<Q_7              (D3)
+\tag{IAHS-R9.3}
+```
+
+eventually, since ln4/8<1/4 and u^{1/4}/7<Q_7<=u^{1/4}. This inequality does NOT assume the B_i are seven-units.
+
+Fix epsilon_0 in(0,3/8), and any h>=1 with5^h<=u^{3/8-epsilon_0}. Choose the first ordinary integer r_i strictly above q at its original block start satisfying BOTH
+
+```math
+r_i\equiv q_{a_i}\pmod{2^{N_i+S}3^S5^h},\qquad Q_7\mid r_i.       (D4)
+\tag{IAHS-R9.4}
+```
+
+The reference congruence is well-defined because D is coprime30; the7 condition needs no7-adic reference or7-coprimality of D. One CRT supplies one root, not separate field-specific outside histories. The height-two cyclic estimate2^{N_i}<=C3^{ell_i} yields a uniform displacement budget
+
+```math
+J:=\max_i Q_7 2^{N_i+S}3^S5^h
+=O(u^{3/4+(\ln3)/8-\epsilon_0})=O(u^{1-\delta_0}),\qquad
+\delta_0=(2-\ln3)/8+\epsilon_0>0.                   (D5)
+\tag{IAHS-R9.5}
+```
+
+All true internal phases and terminals are ordinary positive odd three-units with the actual original outgoing exponents; endpoint five-unit labels persist. The same-word affine multiplier bounds give phase errorsO(J), so the original caps, ordinary canonical root below M and eventually every fixed numerical basin floor survive.
+
+### IAHS-R9.3 One scalar polynomial: real and three local solutions
+
+For THESE actual outside histories set A=prod r_i, Z=prod z_i, K=sum(z_i-r_i) even, and C_*=4K+3. The two scalar equations for exceptional s=x_j,t=x_l are
+
+```math
+t=2s+C_*,\qquad
+P(s)=Z(3s+1)(3(2s+C_*)+1)-8As(2s+C_*)=0.           (D6)
+\tag{IAHS-R9.6}
+```
+
+Outside log-product error isO(J/u^3), and the reference moment error inducesO(uJ) displacement. On the exact moment line, the remaining log-product derivative is
+`-1/[s(3s+1)]-2/[t(3t+1)] = -Theta(u^{-4})`
+in the source neighborhood. The intermediate-value argument of IAHS-R5, with (D2),(D5), supplies the positive cap-valid REAL two-scalar solution with exceptional errorsO(uJ)=o(u^2). All but those two assigned phases are ordinary integers; the exceptions are algebraic of degree at most two, not asserted ordinary.
+
+The unchanged exact outside2^{N_i+S} and3^S congruences and the same compatible original singleton neighbor labels satisfy the adopted DYAD1/TWO4 correlated hypotheses; multiplying the CRT by5^h Q_7 does not change them. Thus THIS integer polynomial has the corresponding simple local roots in Q2 and Q3. Its coefficients agree with the reference aggregates modulo5^h, so P(q_j)=0 modulo5^h; the selected unit Jacobian makes its derivative nonzero modulo5. Simple lifting supplies a reference-compatible Q5 root and t5=2s5+C_*. These are local realizations of one polynomial, not a single rational/ordinary integer solution and not an assertion that the local root lies in the real physical interval.
+
+### IAHS-R9.4 Global ordinary integer and dependent rational-height barrier
+
+From2^{N_i}z_i=3^{ell_i}r_i+B_i, Q_7|r_i and0<B_i<Q_7,
+
+```math
+v_7(z_i)=v_7(B_i)<k_7,\qquad
+E_7:=v_7(A)-v_7(Z)
+\ge B(k_7-b\ln4/\ln7)
+\ge ((2-\ln4)/\ln7+o(1))u.                         (D7)
+\tag{IAHS-R9.7}
+```
+
+If s,t were positive ORDINARY INTEGERS inside the original caps, product equality alone would require
+
+```math
+7^{E_7}\mid(3s+1)(3t+1)<(24u^2+1)^2,              (D8)
+\tag{IAHS-R9.8}
+```
+
+impossible eventually because the left logarithm is linear in u while the cap's logarithm isO(ln u). Therefore this same outside history has a positive real and Q2/Q3/Q5 scalar polynomial but NO joint positive capped integer completion, even before imposing exceptional outgoing types, moment or indexed joins on a putative integer pair.
+
+**Dependent height clause:** conditionally on a positive reduced rational s=a/d solving both scalars, t=(2a+C_*d)/d. Clearing denominators gives
+
+```math
+Z(3a+d)(6a+(3C_*+1)d)=8A a(2a+C_*d).
+\tag{IAHS-R9.9}
+```
+
+The positive left-factor product is divisible by7^{E_7} and is less than d^2(24u^2+1)^2. Hence
+
+```math
+d>7^{E_7/2}/(24u^2+1),\qquad
+\ln d\ge(1-\ln2-o(1))u-O(\ln u).                  (D9)
+\tag{IAHS-R9.10}
+```
+
+This does not assert rationality or rational-point attainment. It is the same product/seven-surplus argument, not another invariant.
+
+**Exact scope losses:** D retains the conditional widened R2 source, a=1, original height2/root/caps, ordinary outside histories, both real scalar laws and the same three local fields. It does NOT retain PUMA38 LG7's additional long original physical past windows. Global distinctness, all occupied receiving PINs, least odd period, prime-D supply, nonbinary/high-height/absorbed a>1 strata and unavoidable selection of the imposed seven-loaded outside values are not proved. The later PUMA44-work Q7-root improvement, balanced-seven alternatives and HERON many-free/growing-prime extensions are HELD at their separate review states, not smuggled into D. A genuine cycle's outside inventory need not be this deliberately chosen one.
+
 ## Source map
 
 BOBCAT13/14 R1–R4, exact proposed text; independent IBEX13/07, with source
 reviews named there. Stronger joins and absorbed/high-height transfers remain
 at their explicit holds in OTTER13/19 and the integration receipt.
+
+The 2026-10-14 additions retain the independently accepted OTTER14/30 r2
+assembly: [FALCON14/44 final review](../coordination/rounds/cr14/2026-10-14-cr14-FALCON14-44-rev.md). Finite C1/Q27 checks
+remain supporting evidence; no sample is assigned a new theorem identity.

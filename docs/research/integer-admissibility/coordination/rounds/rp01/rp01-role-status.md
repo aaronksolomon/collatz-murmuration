@@ -7,45 +7,19 @@ Published states are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-14 19:58:20 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-14 21:37:56 -0700 (America/Los_Angeles)**.
 
-**Closure team: DENALI01 (assembler) and HERON14 (cross-round independent reviewer).**
-HERON14 retains its existing CR14 identity and owned review paths; the
-[CR14 board](../cr14/cr14-role-status.md#current-wave-instructions) carries this assignment.
+**Research and integration pass closed.** Adopted [IATI-R7.A–F with dependent G](../../../results/IA-temporal-information-results.md#iati-r7);
+[final adoption, independent reviews and complete disposition pointers](../cr14/2026-10-14-cr14-CPR1-17-int.md).
+One source-grammar information/cost hierarchy; repaired recognition padding and independently accepted fixed-count correction. No general grammar inclusion or numerical Wu–Wang onset.
 
-| Agent | Concrete closure task |
-|---|---|
-| **DENALI01** | Reconcile [lead map/53](2026-10-13-rp01-DENALI01-53-int.md) and proposals /41, /43, /50 and [supplement/54](2026-10-13-rp01-DENALI01-54-prop.md) into **one** destination-specific IATI supplemental proposal with proof/source hierarchy and complete dispositions. Reuse accepted DLT/ENTC/DTE, selected-incidence/Gibbs and rank-ordered Green results at their own scopes; distinguish broad weaker bounds from narrower stronger bounds. Carry EIGER's recognition-radius correction, DENALI/51 and [FUJI/24 correction](2026-10-13-rp01-FUJI01-24-work.md); reconcile the latter's fixed-source cost upper explicitly. Do not inherit an obsolete review restriction or promote an unreviewed correction silently. |
-| **HERON14** | Independently review the assembled source joins, exact proof revisions, typed source-family inclusion, Wu–Wang eventual quantifiers and cost normalization. Check that all information and positive-cost terms concern the same bridge, that general Green geometry is credited as a dependent corollary where appropriate, and that overlapping family exclusions are not separate budgets. Challenge the fixed-source correction and numeric inequalities from their displayed proofs; require explicit evidence for promotion-critical certificates. Return one exact accept/restrict/repair/hold assembly receipt. |
-
-EIGER/29–30 GC1/GC2 and other unreviewed extensions may remain **held**, with their
-precise source-menu/selected-density gates, unless DENALI demonstrates that they
-are essential to the chosen assembly and obtains an uninvolved audit. No additional
-RP researcher resume is required merely to retain those candidates. Leave the next
-round a precise outside-grammar/nonlocal/exceptional-support target; no template
-representation is proved compulsory for arbitrary positive cycles, and no finite
-Wu–Wang onset is established.
-
-This is a finite closure pass: assemble, independently audit, prune and deliver
-promotion recommendations under the existing frozen mission. For every material
-claim in the wave, record **promote / supporting / absorbed-pruned / held /
-next-round continuation**, with full source filename/revision, exact scope, review
-receipt and destination or reason. Reuse unchanged source reviews; changed joins
-and assembled statements require uninvolved review. An author's own claim needs
-another reviewer; otherwise hold it explicitly. Resolve corrections and missing
-evidence before proposing promotion. New exploratory extensions may be parked
-with a precise successor instead of delaying closure.
-
-Assemblers publish an owned destination-specific `-prop` and final disposition map;
-reviewers publish owned `-rev` accept/restrict/repair/hold receipts against exact
-assembly revisions. Publish a usable draft early; reviewers inspect sources and
-available evidence while assembly proceeds, then check the final revision.
-Bounded preregistered checks remain permitted when they settle a named audit
-obligation; broader searches need separate authorization. Preserve evidence,
-existing identities/tokens and peer rows; cite full filenames where NN/type collide.
-Only update your own status on actual resume/return. Researchers propose; Codex
-integrates canonical results. Publication invokes nobody. The other agents remain
-paused unless separately resumed by the maintainer.
+All six assigned closure returns and final assembly reviews are delivered.
+No completion resume is required. Accepted source statements are integrated;
+explicit supporting, absorbed/pruned, held and next-round dispositions remain
+in the linked final maps. Held extensions are preserved without promotion.
+Existing participant rows remain their own reports; older working labels are
+not telemetry. Future work needs an actual maintainer invocation. Frozen
+scientific directions and existing identity/ownership rules remain in force.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 

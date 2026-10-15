@@ -1,5 +1,16 @@
 # FR04 — adopted priors and resisting shared-path target
 
+## Final adopted closure baseline — 2026-10-14
+
+Start with [FR04-R9–R14](2026-10-12-fr04-CPR1-01-files/results/FR04-results.md#fr04-r9), retaining the inherited result dependencies below.
+R9/R10 are principal conditional interfaces; R11–R14 are supporting method/comparison lemmas. No original selected-length or occupied matching-weight upper is proved.
+[Adoption and final source dispositions](../cr14/2026-10-14-cr14-CPR1-17-int.md) supersede earlier pending
+promotion/review labels. Supporting finite controls and held extensions keep
+their exact final-map status; they are not additional adopted constraints.
+This round's research/integration pass is closed; the next-round boundary is
+recorded in the adoption receipt, without activating a new mission.
+
+
 Navigation/status intake, not a theorem authority or compact export. Exact source
 contexts and proofs own the mathematics. Required heuristics remain in AGENTS.
 Inherited parent authority: [FR03 R1–R9](../fr03/2026-10-09-fr03-CPR1-01-files/results/FR03-results.md),
@@ -7,7 +18,7 @@ Inherited parent authority: [FR03 R1–R9](../fr03/2026-10-09-fr03-CPR1-01-files
 [FR02 r2](../fr02/2026-10-08-fr02-CPR1-01-files/results/FR02-results.md) remains parent,
 with separate R10 population and held claims unchanged.
 
-## Current adopted baseline and theory wave — 2026-10-13
+## Previous-wave adopted baseline — 2026-10-13
 
 Promotion baseline: `98fa5cdfb`; [reviewed adoption](2026-10-12-fr04-CPR1-01-int.md).
 Start from [FR04-R1–R8](2026-10-12-fr04-CPR1-01-files/results/FR04-results.md),
@@ -21,7 +32,7 @@ complete; unselected claims retain their reviewed dispositions.
 | FR04-R6/R7 | Five scoped CELLPAIR returns and exact attained-pair/conditional weighted-capacity interface | Target coverage, actual connecting paths and nonduplicated aggregate upper remain to prove |
 | FR04-R8 | Duration-screen and per-tuple method limits | Prune automatic duration arguments and the inference from a per-tuple test to a global upper |
 
-Current priority: can successive same-length selected packets and their actual
+Previous-wave priority: can successive same-length selected packets and their actual
 integer connectors be charged to one closure resource, with a target-covering
 upper, or can a faithful declared class defeat that proposed charge? Define the
 resource, common root/population, endpoint terms and replenishment; handle omitted

@@ -1,4 +1,6 @@
 # IA temporal information and distinguished integer attainment
+2026-10-14 closure supplement: IATI-R7; [adoption and exact review boundaries](../coordination/rounds/cr14/2026-10-14-cr14-CPR1-17-int.md). Earlier result identities and domains remain.
+
 
 Date:2026-10-12. Status: adopted, independently reviewed analytic result groups IATI-R1–R6.
 
@@ -1465,6 +1467,232 @@ d(r)-d(r+j)<\frac{2j\ln2}{u}\,\frac98\Lambda W.
 This **strict Knight-rank price ordering** is independent of temporal-position gaps, which can be macroscopic under the modular inverse map.
 
 
+
+
+<a id="iati-r7"></a>
+
+## IATI-R7 — Local source-template information and original positive cost
+
+**Status: Proved conditional.** **Bound Result.** Modules A–F retain their separate source grammars; G is a dependent geometry lemma, not an additional integer-selective resource.
+
+**Domain.** one coprime positive determinant row $n=u+z,\ 0<z<u,\gcd(n,u)=1,\ D=2^n-3^u>1$, one original maximum-root endpoint-zero **legal** height bridge $L$ with $a_t=\lfloor(t+1)z/u\rfloor-\lfloor tz/u\rfloor$, $g_t=a_t+L_t-L_{t+1}\ge0$, original parity word $w(L)=\prod_t 10^{g_t}$, and its *same-root physical* mechanical word $m$. $\rho_{\rm mech}=\sum_t\omega_t,\ \Delta=\rho_{\rm mech}-\rho(L)=\sum_t\omega_t(1-2^{-L_t}),\ \omega_t=3^{u-1}\Lambda^{t/u}2^{-[tz]_u/u},\ \Lambda=2^n/3^u>1$. Original full distinguished $D\mid\rho(L)$ is **required** for an ordinary positive primitive **integer** cycle and parity-cylinder injectivity (IA-R1.7); a legal word, positive rational affine orbit, finite genuine integer parity prefix, near-real cost or nonunit signed coefficient by itself does **not** attain D. RBN-R7 and IA-R3.35–37 remain stronger proved repayment/all-gap inputs, not new R7 discoveries.
+**Eventual domain.** the sharper Wu–Wang $\log2,\log3$ three-term theorem imported in adopted IATI-R3 yields an eventually safe cylinder exponent $C_\sigma=5.1163051+\sigma$ for every fixed $\sigma>0$; a convenient $C_0=5.3663051$ is used below. **Its explicit numerical onset $H_0(\sigma)$ is NOT established**, so IATI-R7 asymptotic exclusions are NOT claims about finite calibration rows. The already adopted finite-effective $14.3$ exponent remains available separately.
+**Scope.** R7 does **not** assert every hypothetical Collatz cycle has any of these low-height disjoint equal-length physical rewrite grammars. Source opportunity lists must be grounded in actual mechanical clock patterns on the *same* original root; source height, source temporal time, Knight rank and physical start are different coordinates. FR04 incoming54 has **no** demonstrated clock/gap/normalization transfer and contributes zero premise here.
+
+
+### R7.0 — Shared original-source/cylinder prerequisites (ADOPTED imports, not new promotion)
+
+Adopted IATI-R1 mechanical $p_m(b)\le b+1$, original local odd and physical Green $0<X_j<2^b$ for low starting height $L_t\le h$, actual integer-cylinder injectivity only under full distinguished D and primitivity, IATI-R3 Wu–Wang eventual row bound, and IA-R2 Green loss all enter subsequent proofs. On positive coprime nearcritical upper convergents $0<\varepsilon=n-u\log_2 3<1/u$, $\beta=z/u\to\alpha:=\log_2(3/2)$, $\Lambda\to1$, $W=3^{u-1}$, $\rho_{\rm mech}/(uW)\to A_0=(2\ln2)^{-1}$.
+
+**Exceptional blocks:** Each is an endpoint-zero temporal component, with zero bridge height at both endpoints, positive temporal interior and no selected ordinary rewrite physically crossing its padded interval. If $q$ components contain $S_{\rm exc}$ positive interior sites, telescoping $g_t-a_t=L_t-L_{t+1}$ shows their *same physical endpoints* as the mechanical word. A physical length-$b$ window meeting padded exceptions starts in at most $(1+\beta)S_{\rm exc}+q(b+2w_f+1+\beta)$ positions for rewrite footprint width $w_f$, or the sharper unpadded single-five-source count where proven. For $S_{\rm exc}=o(u),q\log u=o(u),b=O(\log u)$, this is $o(n)$. **Low-height parity injectivity counts only the other actual normal physical/odd starts.**
+
+### IATI-R7.A — Literal single eligible-11 binary five-bit source: original source information and cost
+
+**Bound Result.** **Primary:** [DENALI01/32-work](../coordination/rounds/rp01/2026-10-13-rp01-DENALI01-32-work.md) (DLT.1–12), independent [EIGER01/20-rev](../coordination/rounds/rp01/2026-10-13-rp01-EIGER01-20-rev.md) and [FUJI01/16-rev](../coordination/rounds/rp01/2026-10-13-rp01-FUJI01-16-rev.md) both **ACCEPT**. At $\tfrac12<\beta=z/u\le\tfrac35$, every ordinary chosen mechanically eligible **11** two-site bridge rise/drop has aligned *five-bit* rewrite $10101\mapsto11100$. Its all-eligible starts in *any* physical $b$-window number at most $\lceil b/8\rceil+8$, even if selected Knight ranks are arbitrarily irregular. Consequently its actual normal factor repertoire is bounded by
+
+```math
+F_{11}(b)=(b+9)2^{\lceil b/8\rceil+8}.
+\tag{IATI-R7.1}
+```
+
+A **true** primitive positive full-D integer orbit within this grammar needs
+
+```math
+u\le(1+\beta)S_{\rm exc}+q(b+1+\beta)+F_{11}(b),
+\quad b=2+\lceil C_0\log_2n\rceil
+\tag{IATI-R7.2}
+```
+
+**eventually**, and by already proved positive Green prices (for positive bracket only)
+
+```math
+\frac{\Delta}{\rho_{\rm mech}}>
+\frac{[u-q(b+1+\beta)-F_{11}(b)]_+}
+{4u\Lambda(1+\beta)}.
+\tag{IATI-R7.3}
+```
+
+Along upper convergents, $q\log u=o(u)$ and $C_0/8<1$ imply the actual hypothetical full-D source $S_{\rm exc}/u\ge(1+\alpha)^{-1}-o(1)$, hence $\liminf\Delta/\rho_{\rm mech}\ge[4(1+\alpha)]^{-1}\approx0.15773$. Thus an exact *same-root* pinned required loss under $0.045$ excludes every such ordinary selected-gadget completion eventually. **Not** a general exclusion of other 10/010 pulses or arbitrary positive legal sources. No template-site count is inferred from rank-sheet parity.
+
+**Derivation.** Mechanical increments have neither consecutive zeros nor three consecutive ones in the stated strip. Eligible 11 centers have disjoint five-bit footprints. Enclosing a physical window in complete mechanical gap blocks bounds its eligible centers by the displayed ceiling plus boundary allowance. A mechanical factor and the chosen binary images determine the normal actual factor, giving F_11. Under full-D attainment, two distinct bounded positive odd states cannot have the same b-bit factor: their common parity cylinder is a single residue modulo 2^b, while both states lie below 2^b. Exceptions remove only the displayed endpoint-zero component allowance. Every exceptional positive site costs more than 3^{u-1}/4, whereas rho_mech is at most u Lambda 3^{u-1}; combining the factor shortage and this same-source loss gives the stated bound. Since C_0/8<1, F_11=o(u), proving the eventual conclusion.
+
+### IATI-R7.B — Full five-choice eligible-110 Shannon/Gibbs source: original source information and cost
+
+**Bound Result.** **Primary:** [EIGER01/21-work](../coordination/rounds/rp01/2026-10-13-rp01-EIGER01-21-work.md), independent [DENALI01/38-rev](../coordination/rounds/rp01/2026-10-13-rp01-DENALI01-38-rev.md) **ACCEPT**; later [EIGER01/25-int](../coordination/rounds/rp01/2026-10-13-rp01-EIGER01-25-int.md) carries a dependent 4.93%-approx source price corollary, not a separate character. At each eligible $110$ clock center, choose **one of five** zero-ended height pairs $(0,0),(1,0),(0,1),(1,1),(1,2)$ giving five distinct 5-bit images and the *same original word's* weighted prices $k_j\omega_t$, $k=(0,3/8,1/2,7/8,9/8)$. Exceptional positive support must satisfy $S_{\rm exc}=o(u),q\log u=o(u)$.
+
+For empirical selected five-symbol distribution $P$ at eligible centers, its **single deterministic cyclic word** has normal factor Shannon entropy $\le\log_2(b+9)+(b+4)p_e H(P)+o(b)$, $p_e\to p_*=(2\alpha-1)/(1+\alpha)<27/250$. Full-D integer phase diversity requires $1\le C_0p_*H(P)+o(1)$. The actual rooted source prices have $k$-weighted mean $\bar k$; normalized $\Delta/\rho_{\rm mech}\ge(\kappa_*+o(1))\bar k$, $\kappa_*=2\ln2(2\alpha-1)2^{-(2\alpha-1)}>1/5$. Gibbs at inverse parameter 4 bounds
+
+```math
+H(P)\le\log_2(1+2^{-3/2}+2^{-2}+2^{-7/2}+2^{-9/2})+4\bar k.
+\tag{IATI-R7.4}
+```
+
+A cost allowance $\Delta/\rho_{\rm mech}\le9/200=0.045$ forces $H(P)<1.7$ and $C_0p_*H(P)<1$, impossible under **true full D** for all sufficiently large source rows. **This five-choice eligible-11 source is not the distinct mechanical 010 opportunity population**; no all10/110 reinterpretation.
+
+**Derivation.** Condition a uniformly chosen normal physical start on its mechanical source factor. That factor fixes eligible source positions; selected five-choice labels determine the actual factor. The entropy chain rule and concavity bound their total by the source frequency times the single original word's empirical label entropy, plus the mechanical/boundary code. Actual integer factor injectivity supplies the opposite logarithmic phase-count bound. The five disjoint-support Green prices give the stated cost mean on this same word. Gibbs' inequality for probabilities proportional to 2^{-4k_j} gives the displayed entropy upper, and the strict constants contradict the required factor diversity at cost at most 9/200. Exception frequency is o(1); no finite onset follows.
+
+### IATI-R7.C — Typed bounded local source and selected-window bound: repaired physical/recognition padding
+
+**Bound Result.** **Primary:** [DENALI01/35-work](../coordination/rounds/rp01/2026-10-13-rp01-DENALI01-35-work.md) DTE1–3 and [DENALI01/37-work](../coordination/rounds/rp01/2026-10-13-rp01-DENALI01-37-work.md) DTE4–5. Independent [EIGER01/23-rev](../coordination/rounds/rp01/2026-10-13-rp01-EIGER01-23-rev.md) **ACCEPT CONDITIONAL**, materially **RESTRICTED/CORRECTED** by independent [EIGER01/24-rev](../coordination/rounds/rp01/2026-10-13-rp01-EIGER01-24-rev.md).
+
+Each normal rewrite has fixed physical footprint length at most **$w_f$** and possible eligibility/image recognized using at most **$w_r$** *additional external mechanical symbols at each footprint end*. Selected physical footprints are pairwise disjoint and preserve original physical endpoint alignment and length; images per eligible type $j$ number at most $a_j$, including unchanged. Every physical $b$-window meets at most $E_j(b)=\lfloor\delta_jb+A_j\rfloor$ **all eligible** footprints, with uniform source constants. **SAFE amended exact mechanical codebook length $b+2(w_f+w_r)$,** never the old $b+2w_f$ for a source permitting external recognition. Its normal factor count satisfies
+
+```math
+F_\mathcal G(b)\le
+[b+2(w_f+w_r)+1]\prod_j a_j^{E_j(b)}.
+\tag{IATI-R7.5}
+```
+
+If the **ACTUAL SAME ORIGINAL WORD** additionally satisfies the independently verified *every-normal-$b$-window* selected-site cap $K_j(b)$ (not implied by global $N_j$), then
+
+```math
+F_{\rm sel}(b)\le
+[b+2(w_f+w_r)+1]\prod_j
+\sum_{\ell=0}^{\min(E_j(b),K_j(b))}
+\binom{E_j(b)}{\ell}(a_j-1)^\ell.
+\tag{IATI-R7.6}
+```
+
+The old exceptional physical-start ledger depends on selected **physical footprints $w_f$**, not $w_r$; safe overpadding by $w_f+w_r$ is allowed but weaker. Under true full D, normal-height $\le h$, and the same exceptional block hypotheses, put $b=h+\lceil C_\sigma\log_2n\rceil$ eventually; then
+
+```math
+u\le(1+\beta)S_{\rm exc}+q[b+2w_f+1+\beta]+F_\mathcal G(b)
+\tag{IATI-R7.7}
+```
+
+or its $F_{\rm sel}$ improvement. Genuine integer information forces weighted exceptional Green mass; when $C_\sigma\sum_j\delta_j\log_2 a_j<1$ (or the verified selected-binomial entropy exponent is $<1/C_\sigma$), with $q\log u=o(u)$, nearcritical true integer sequences must have $S_{\rm exc}/u\ge(1+\alpha)^{-1}-o(1)$ and normalized rooted cost $\ge[4(1+\alpha)]^{-1}$. This is a *method-class sufficient exclusion test*, not universal low entropy of arbitrary legal words. The old literal single-five-bit families use $w_r=0$ or fixed mechanical padding, and their stronger exact A/B expressions are preferred where applicable.
+
+**Derivation.** Extend a physical window by w_f at each end to include every intersecting footprint, then by w_r to decide all eligible images. The balanced mechanical word has at most its extended length plus one such factors. Independently enumerating all eligible choices overcounts the disjoint legal selections, so it is a valid upper. When a separate every-window selected cap is proved, enumeration by selected subsets yields the binomial sum; a global count alone cannot justify that replacement. Endpoint-zero components have the stated mechanical-aligned physical extent by telescoping g_t-a_t. Removing their padded windows, integer-cylinder injectivity bounds the remaining normal phases by the resulting factor repertoire. The positive Green price and the sublinear repertoire give the same exceptional-support and cost implication as A.
+
+### IATI-R7.D — Selected-incidence and global empirical composition: two distinct information lemmas
+
+**Bound Result.** **D1 primary:** [FUJI01/20-work](../coordination/rounds/rp01/2026-10-13-rp01-FUJI01-20-work.md) STI1/STI2; independent [DENALI01/47-rev](../coordination/rounds/rp01/2026-10-13-rp01-DENALI01-47-rev.md) and [EIGER01/26-rev](../coordination/rounds/rp01/2026-10-13-rp01-EIGER01-26-rev.md) **ACCEPT**. Selected equal-*one-count*, equal-length, physically disjoint, locally mechanically recognizable bounded local patches from original $m$, outside $S_{\rm exc}+qb=o(u)$ exception support. All eligible starts in any physical $b$-window number $\le\delta b+O(1)$, normal actual odd heights bounded $h$. Mechanical balance + preservation of each patch's ones shows any selected footprint occurs in at most $(u/n)b+O(1)$ forward factors rooted at **actual odd** positions. Under true integer full D, scarce-selected-factor $b$-words have at most $O(b)2^{b\delta H_2(\tau/\delta)+o(b)}=o(u)$ possible forms if $C_0\delta H_2(\tau/\delta)<1$. Distinct actual odd integer phases force
+
+```math
+\boxed{\liminf N/n\ge\tau.}
+\tag{IATI-R7.8}
+```
+
+For all mechanical10+11 eligible sources $\delta=3/8,\tau=1/25=.04$; for genuinely disjoint isolated010+110 sources $\delta=.265,\tau=.05$, both strict entropy inequalities verified in original/peer review. The source-fixed selected populations of DENALI36/39 and FUJI17/18 are consequently **eventually full-D nonattaining** even though their legal/rational geometry is valid. No claim above-threshold $N/n$ suffices for D.
+
+**D2 primary:** [DENALI01/40-work](../coordination/rounds/rp01/2026-10-13-rp01-DENALI01-40-work.md) DEC1/DEC2 and [DENALI01/44-work](../coordination/rounds/rp01/2026-10-13-rp01-DENALI01-44-work.md) MIX-DEC, independent [FUJI01/21-rev](../coordination/rounds/rp01/2026-10-13-rp01-FUJI01-21-rev.md), [EIGER01/27-rev](../coordination/rounds/rp01/2026-10-13-rp01-EIGER01-27-rev.md) **ACCEPT**. This is a different *all normal physical starts* entropy/Jensen bound that distinguishes actual **global selected counts by template type** without requiring any selected **every-window** cap. In a binary-choice grammar with mechanically recognizable eligible type slots $K_j(b)=\lceil\delta_jb+A_j\rceil$, physical starts $G$ with distinct bounded integer factors $g=|G|$, and actually selected counts $N_j$, full D forces
+
+```math
+\boxed{\log_2g\le
+\log_2[b+2(w_f+w_r)+1]+
+\sum_j K_j(b)\,H_2\!\left(
+\min\{\tfrac12,(b+w_f)N_j/[gK_j(b)]\}\right).}
+\tag{IATI-R7.9}
+```
+
+Do not confuse odd-only D1 sampling, all-physical D2 sampling, or F_R7.C's every-window cap. For selected isolated010/110 $N_{110}/u\le.002+o(1)$, even **unbounded other selected solo count**, exact entropy at $\mu=g/n=.25$ gives $C_0[\delta_{010}+\delta_{110}H_2(.002/[.25(2\alpha-1)])]=0.9874507208\ldots<1$, hence hypothetical full D forces $S_{\rm exc}/u\ge.75-o(1)$. For selected FUJI-MIX $N_{10}/u=.029,N_{11}/u=.018$, at $\mu=5/7$, entropy exponent $0.9976884363\ldots<1$ forces $S_{\rm exc}/u\ge2/7-o(1)$. The same-root rank-ordered positive-cost improvement belongs to **dependent geometry result G** below; do not invent a second charge or double-count overlapping named family exclusions.
+
+**Derivation.** For D1, an equal-one-count selected patch is incident to at most (u/n)b+O(1) actual odd-root forward windows, by mechanical balance and the two cut footprints. Sum this incidence over all selected patches. For each fixed deficient selection threshold, binomial counting with the actual eligible list gives o(u) distinct words at the stated strict entropy exponent. Integer injectivity forces almost all normal odd starts above that threshold; summing their patch incidences yields N/n at least tau in the limit. For D2, use all normal physical starts instead: each selected footprint lies in at most b+w_f windows. Condition on the bounded extended mechanical factor and apply entropy subadditivity to the type bits, then Jensen to their actual mean incidences. This proves the displayed finite entropy inequality. At the stated good-start fractions, its strict exponent is below one, forcing the exceptional positive supports shown; G converts that support on the same bridge into cost.
+
+### IATI-R7.E — Isolated010 plus 110 binary-choice, unrestricted composition Gibbs cost: source-dependent cost
+
+**Bound Result.** **Primary:** [FUJI01/22-work](../coordination/rounds/rp01/2026-10-13-rp01-FUJI01-22-work.md), GEC1, independently [DENALI01/48-rev](../coordination/rounds/rp01/2026-10-13-rp01-DENALI01-48-rev.md) **ACCEPT**. Only mechanically **isolated010** pulse $101\mapsto110$ and **110** two-site height-two $10101\mapsto11100$, unchanged or selected at locally recognizable **zero increment** clock source. Eligible temporal populations are $2u-3z$ and $2z-u$, which partition zeros, and their physical frequencies tend to $\delta_0=(2-3\alpha)/(1+\alpha),\delta_1=(2\alpha-1)/(1+\alpha)$. Pairwise selected footprint disjointness and $S_{\rm exc}=o(u),q\log u=o(u)$; *no assumption* on selected fractions $P_0,P_1$.
+
+Original full-D integer cylinder imposes $1\le C_0[\delta_0H_2(P_0)+\delta_1H_2(P_1)]+o(1)$. Actual original source rooted prices have *uniform lower* $d_{010}\ge3W/8+o(W)$, $d_{110}\ge W+o(W)$. Gibbs parameter 3 then gives
+
+```math
+\boxed{
+\liminf\Delta/\rho_{\rm mech}\ge
+\frac{2\ln3}{3}\left[
+C_0^{-1}-
+\delta_0\log_2(1+2^{-9/8})-
+\delta_1\log_2(1+2^{-3})
+\right]
+=0.061467994827\ldots .
+}
+\tag{IATI-R7.10}
+```
+
+This implies eventual full-D **NONattainment** of any family in *this exact source* with same-word normalized actual loss $\le9/200=.045$. The corrected [DENALI01/39-work](../coordination/rounds/rp01/2026-10-13-rp01-DENALI01-39-work.md) fixed actual populations $(N_{010},N_{110})/u=(.06,.002)$ have the explicit source cost $\limsup\Delta/\rho_{\rm mech}\le(.06+(9/4)(.002))\ln2=0.0645\ln2=0.044707993146\ldots<.045$. This establishes source-uniform family nonattainment **without borrowing another high-seed annulus**. The legal high actual integer *finite prefix* and protected 3-nonunit sources remain source-valid but not integral cycles.
+
+**Derivation.** Mechanical balance fixes the two eligible-source physical frequencies delta_0 and delta_1. Conditional factor entropy is bounded by the sum of their binary entropies; full-D integer injectivity gives the lower information demand. The displayed minimum loss per selected source is 3W/8 and W. Here eligible densities are per n physical starts, so N_selected/u tends to (1+alpha) delta_j P_j. Dividing by rho_mech/(uW) tending to 1/(2 ln 2) gives 2 ln 2 (1+alpha)=2 ln 3 as the coefficient of the weighted selection mean. Applying binary Gibbs with parameter 3 proves the displayed cost floor. The independent fixed-count source upper uses counts per u instead and therefore has coefficient 2 ln 2. These are conversions of one source measure, not two loss budgets.
+
+### IATI-R7.F — Rank-banded Gibbs, broader all mechanical10+11 binary source: rank price and corrected fixed-source application
+
+**Bound Result.** **Primary:** [DENALI01/46-work](../coordination/rounds/rp01/2026-10-13-rp01-DENALI01-46-work.md), DGB1/DGB2, independent [FUJI01/22-rev](../coordination/rounds/rp01/2026-10-13-rp01-FUJI01-22-rev.md) **ACCEPT THE CORE**, with one source-family **RESTRICT** corrected in [FUJI01/24-work](../coordination/rounds/rp01/2026-10-13-rp01-FUJI01-24-work.md) and the author’s [DENALI01/51-work](../coordination/rounds/rp01/2026-10-13-rp01-DENALI01-51-work.md). **The fixed-source correction in FUJI01/24 was independently checked and accepted in HERON14/45 and /46; the calculation below is a dependent same-source consequence.** The other parts of the original review remain applicable.
+
+Allow any physically compatible selections at **all** mechanical10 sources (including 110 contexts) and eligible11 height-two sources, normal source heights $\le2$, bounded physical/context recognition, disjoint equal-length selected footprints, $S_{\rm exc}=o(u),q\log u=o(u)$, coprime upper convergents. No selected counts assumed. Mechanical physical odd one position $j_t=\lfloor tn/u\rfloor$ has rotation intercept $\{j_tu/n\}=1-r_t/n$ for $r_t=[tz]_u>0$, root seam $r=0$ separate. A fixed **eight** band partition of actual eligible Knight ranks, and $O(b)$ mechanical physical rotation intercept cuts for all relative positions in a $b$-factor, encode *source type AND rank-price band* with only $O(b)$ cell codewords. Gibbs over the selected/unselected source bits charges original **rank-dependent** rooted prices once. At genuine full D,
+
+```math
+1\le\frac{C_0}{1+\alpha}
+\big[I_8(4)+4\liminf\Delta/\rho_{\rm mech}\big],
+\tag{IATI-R7.11}
+```
+
+
+```math
+I_8(4)=\sum_{\ell=1}^8\sum_{j=10,11}
+\frac{c_j}8\log_2\big(1+2^{-4k_j(\ell c_j/8)}\big),
+\quad c_{10}=1-\alpha,\ c_{11}=2\alpha-1,\quad
+k_{10}(x)=\ln2\,2^{-x},\
+k_{11}(x)=\frac94\ln2\,2^{-x}.
+\tag{IATI-R7.12}
+```
+
+Its explicit fixed elementary certificate (8 bands, Gibbs parameter 4) is
+
+```math
+I_8(4)=0.111152281581\ldots,\qquad
+\boxed{\liminf\Delta/\rho_{\rm mech}\ge
+\delta_*:=\tfrac14[(1+\alpha)/C_0-I_8(4)]
+=0.046050561176\ldots>0.045.}
+\tag{IATI-R7.13}
+```
+
+**Broader source, weaker numeric bound than R7.E**; never infer the 6.147% E figure for all mechanical10+11 words.
+
+**FUJI01/24 correction — original DTX39 same-root fixed-source cost:** The earlier [FUJI01/22-rev](../coordination/rounds/rp01/2026-10-13-rp01-FUJI01-22-rev.md) wrongly concluded DGB *alone* cannot exclude DENALI39 because it compared $\delta_*$ only to a weak upper $0.128$. FUJI01/24 points out the existing **actual original selected counts** are $N_{010}/u\to.06,N_{110}/u\to.002$, with exact same-source individual prices $d_{010}(t)=\omega_t/2,\ d_{110}(t)=9\omega_t/8$, and same-source exceptional loss $O(\log u/u)$, while $\omega_t\le\Lambda W,\ \rho_{\rm mech}/(uW)\to(2\ln2)^{-1}$. Thus **on that same word, uniformly over all legal compatible placements**
+
+```math
+\begin{aligned}
+\frac{\Delta}{\rho_{\rm mech}}
+&\le
+\frac{\Lambda W}{\rho_{\rm mech}}
+\left(\frac{N_{010}}2+\frac{9N_{110}}8\right)
++\frac{\Delta_{\rm exc}}{\rho_{\rm mech}},\\
+\limsup\frac{\Delta}{\rho_{\rm mech}}
+&\le\ln2(.06+\tfrac94 .002)
+=0.0645\ln2
+=0.044707993146\ldots
+<\underbrace{0.046050561176\ldots}_{\delta_*}.
+\end{aligned}
+\tag{IATI-R7.14}
+```
+
+Therefore **DGB plus DENALI39's actual published source count/cost data DOES eventually exclude that entire fixed source**, without adding a separately assumed 4.4% seed annulus. This reverses **only** the earlier restrictive *application* in the original independent FUJI22 review and the cautious overcorrection [DENALI01/51-work](../coordination/rounds/rp01/2026-10-13-rp01-DENALI01-51-work.md); R7.F's reviewed core theorem remains unchanged. The fixed-source correction and its placement-independent price bounds,
+$O(\log u)$ exceptional normalization and strict numerical gap were independently
+accepted in HERON14/45 and the final HERON14/46 assembly review. The narrower
+DEC1/STI/GEC family exclusions remain dependent alternatives, not additional loss
+charges.
+
+
+**Named sources without independent generic promotion:** FUJI17/FUJI18 [FUJI01/17-work](../coordination/rounds/rp01/2026-10-13-rp01-FUJI01-17-work.md), [FUJI01/18-work](../coordination/rounds/rp01/2026-10-13-rp01-FUJI01-18-work.md) had actual high integer *finite* original prefix and real pinned $<0.04430$ cost. Their legal/rational geometry is independently audited [DENALI01/45-rev](../coordination/rounds/rp01/2026-10-13-rp01-DENALI01-45-rev.md), but under true integer full D the original root would equal their chosen actual seed $r$ and require this loss, contradicting R7.F $\ge0.04605$. The whole fixed-source family is **eventually full-D NONattaining**. Its exponentially many rational/legal shapes do not witness any actual full D. For DENALI39 the *rooted source price upper* above, **not** a detached FUJI high-seed annulus, is sufficient.
+
+**Derivation.** The mechanical rotation intercept determines both source positions and rank-price bands after only O(b) shifted partition cuts. Conditional on this cell, encode each actual selected bit with the Gibbs distribution at its source's lower band price. Entropy subadditivity bounds the normal factor information by the sum of log_2(1+2^{-4k}) terms and four times the single original normalized loss. Mechanical balance gives the stated asymptotic band frequencies; the cell cost is O(log b)=o(b). Integer factor injectivity requires the displayed lower information rate. Summing the fixed eight bands gives I_8(4); rearrangement gives delta_*. For DTX39 use its actual selected counts and exact disjoint-support prices to obtain the uniform upper shown. The strict upper/lower separation excludes only that same source family.
+
+### IATI-R7.G — Universal rank-ordered Green footprint: Supporting dependent Green geometry
+
+**Bound Result.** **Primary:** [FUJI01/23-work](../coordination/rounds/rp01/2026-10-13-rp01-FUJI01-23-work.md) WORD1/2, independent [DENALI01/52-rev](../coordination/rounds/rp01/2026-10-13-rp01-DENALI01-52-rev.md) **ACCEPT**. For **every nonzero coprime original legal bridge** even without integer admission, let $S=|\{t:L_t>0\}|$; Knight ranks $r_t=[tz]_u$ permute $0,\ldots,u-1$, and original Green weights satisfy $\omega_t=W\Lambda^{t/u}2^{-r_t/u}$. Since every positive site costs at least half its weight, ordering rank masses by the **S largest ranks** gives exact strict
+
+```math
+\boxed{\frac{\Delta}{\rho_{\rm mech}}>\frac{2^{S/u}-1}{2\Lambda}.}
+\tag{IATI-R7.15}
+```
+
+This is a **corollary** of existing IA-R2.31/32 positive Green/permutation (rearrangement) and is strictly stronger than their usual uniform $S/(4u\Lambda)$ floor. It is retained here as a supporting proof-note corollary of that geometry,
+with no separate integer-repayment theorem identity. No noncoprime multiplicity transfer.
+
+**Dependent stronger physical-cost readings (do not add):** Under R7.D2’s type 010+110 true integer low-$N_{110}/u\le .002$ sector, stricter $\mu=.25$ entropy budget $0.9874507208<1$ forces $S_{\rm exc}/u\ge3/4-o(1)$; then G yields $\liminf\Delta/\rho_{\rm mech}\ge(2^{3/4}-1)/2\approx0.3408964153$ instead of the older 20.8%. Under FUJI-MIX selected $(N_{10},N_{11})=(.029,.018)u$, $\mu=5/7$ empirical exponent $0.9976884363<1$ forces $S_{\rm exc}/u\ge2/7-o(1)$; then G yields $\liminf\Delta/\rho_{\rm mech}\ge(2^{2/7}-1)/2\approx0.1095068271$, instead of 8.66%. Both are **same bridge**, source-conditional and already excluded by additional methods; these are *quantitative improvements*, not new excluded family populations. General adopted IATI-R4 support $S/u\ge3/203-o(1)$ on hypothetical primitive full-D nearcritical sequences gives $\liminf\Delta/\rho_{\rm mech}\ge(2^{3/203}-1)/2\approx0.00514810$, still nonclosing.
+
+**Derivation.** Since L_t is a positive integer on its S support sites, each contributes at least omega_t/2 to Delta. The coprime rank map permutes 0,...,u-1 and Lambda^{t/u} is at least one. The minimum sum of S terms 2^{-r/u} uses the S largest ranks; summing that geometric tail and dividing by the upper bound rho_mech<=Lambda 3^{u-1} sum_r 2^{-r/u} yields (2^{S/u}-1)/(2 Lambda), with strictness from Lambda>1 and a nonzero bridge. The displayed support consequences use this same inequality once.
+
+
+Independent final assembly and correction acceptance: [HERON14/46](../coordination/rounds/cr14/2026-10-14-cr14-HERON14-46-rev.md).
 
 ## Open boundary
 
