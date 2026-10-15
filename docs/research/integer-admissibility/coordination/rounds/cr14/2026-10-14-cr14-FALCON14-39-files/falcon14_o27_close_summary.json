@@ -1,0 +1,199 @@
+{
+  "review": "FALCON14 independent O27 fixed-source finite audit, 2026-10-14",
+  "source_unchanged": "OTTER14/27 completed Git blob d4af4b575bde75e64f0dba491e99dd1054781ed7",
+  "executed_local_source_sha256": "dde9c5a3efcb02337596eb567307a71d0cc31c91f4c42b4b9f8591f355601eb2",
+  "executed_local_complete_json_sha256": "676ddb4eb8f8873e0606c71bdca862d115c38f2be9fbd513e85408e33dc4c2c6",
+  "local_code_bytes": 8008,
+  "local_complete_json_bytes": 257727,
+  "local_artifacts_not_git": [
+    "/mnt/data/falcon14_o27_close.py",
+    "/mnt/data/falcon14_o27_close.json"
+  ],
+  "otter_git_code": [
+    "2026-10-13-cr14-OTTER14-27-files/check_three_roots.py",
+    "2026-10-13-cr14-OTTER14-27-files/certify_c1_uncapped.py"
+  ],
+  "otter_git_complete_uncapped": "2026-10-13-cr14-OTTER14-27-files/c1_uncapped.json",
+  "otter_first_full_outcome_status": "downloadable-only in prior conversation; not Git",
+  "cases": [
+    {
+      "name": "C1_1_5_4",
+      "free": [
+        [
+          1
+        ],
+        [
+          5
+        ],
+        [
+          4
+        ]
+      ],
+      "grid_sizes": [
+        54,
+        54,
+        54
+      ],
+      "native_root_pairs": 2916,
+      "implicit_cartesian": 157464,
+      "moment_points": 780,
+      "product_min": "2282860657/2283163753",
+      "min_roots": [
+        79,
+        79,
+        425
+      ],
+      "product_max": "310625/253269",
+      "max_roots": [
+        3,
+        3,
+        121
+      ],
+      "joint_roots": []
+    },
+    {
+      "name": "Q27_1_3_5",
+      "free": [
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ]
+      ],
+      "grid_sizes": [
+        23,
+        46,
+        46
+      ],
+      "native_root_pairs": 1058,
+      "implicit_cartesian": 48668,
+      "moment_points": 782,
+      "joint_roots": [
+        [
+          11,
+          71,
+          161
+        ],
+        [
+          71,
+          11,
+          161
+        ]
+      ]
+    },
+    {
+      "name": "Q27_5_6_4",
+      "free": [
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          4
+        ]
+      ],
+      "grid_sizes": [
+        46,
+        46,
+        92
+      ],
+      "native_root_pairs": 2116,
+      "implicit_cartesian": 194672,
+      "moment_points": 2071,
+      "joint_roots": [
+        [
+          121,
+          161,
+          107
+        ],
+        [
+          161,
+          121,
+          107
+        ]
+      ],
+      "alpha": -2
+    },
+    {
+      "name": "Q27_two_length2",
+      "free": [
+        [
+          2,
+          3
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          6
+        ]
+      ],
+      "repeated_exponent_word": [
+        1,
+        1
+      ],
+      "grid_sizes": [
+        15,
+        30,
+        46
+      ],
+      "native_root_pairs": 450,
+      "implicit_cartesian": 20700,
+      "moment_points": 144,
+      "joint_roots": [
+        [
+          47,
+          175,
+          121
+        ]
+      ]
+    }
+  ],
+  "totals": {
+    "native_root_pairs": 6540,
+    "implicit_cartesian": 421504,
+    "moment_points": 3777
+  },
+  "uncapped_c1": {
+    "fixed_free_orig_indices": [
+      1,
+      5,
+      4
+    ],
+    "R": 214775,
+    "S": 365833,
+    "K": 26,
+    "alpha": 4,
+    "beta": -2,
+    "gamma": 218,
+    "H": 54403,
+    "J0": 1932975,
+    "W": -23764100,
+    "Z0": 5853328,
+    "N": "-29875003172648920000",
+    "absolute_factorization": {
+      "2": 6,
+      "5": 4,
+      "11": 2,
+      "13": 1,
+      "71": 1,
+      "107": 1,
+      "167": 1,
+      "263": 1,
+      "1423": 1
+    },
+    "divisors_checked": 6720,
+    "residue_modulus": 54403,
+    "residue_required": 25533,
+    "residue_passing": [],
+    "uncapped_positive_integer_joint_roots": 0
+  },
+  "status": "exact finite PASS; no generic cycle exclusion; independent reviewer source"
+}
