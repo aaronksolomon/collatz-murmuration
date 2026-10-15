@@ -1,0 +1,41 @@
+# ASPEN04/18 — independent fixed OAK-PFK source and deterministic future certificate
+
+STATUS: PASS, exactly TWO fixed literal 53-edge words. Execution 2026-10-14 America/Los_Angeles.
+Author-source: OAK04/16 Git blob eae794fd4ac459562c74e4b82c0c55e98ad7040d.
+Executed own source: pfk_two_word_audit.py, Git blob 6beb6061fb9042119a9b6958d877159accfde04a, SHA256 835e1e235711ed02e8818f2ba70949233f875b8f00fef4a14f6ccb999e95a017.
+Complete unabridged executed local JSON is /mnt/data/aspen18/result.json, 4806 bytes, SHA256 342b7ec116a4f3598a7493b3b926a8671bc716d227a38fc6bd6351d4457f3cad. The complete local JSON is not claimed published here; this compact certificate and executed code reconstruct it.
+
+Fixed original-source upper: 0<X_s<Lambda*2^85<2^85+2^45 = 38685626227703317962686464.
+Fixed root-independent word-cylinder period: 2^85 = 38685626227668133590597632.
+Source phase 65470613333 used ONLY for checking exact canonical height deficits, not for deterministic odd1/floor/source pinning.
+
+Case A, selected-shaped ell3:
+ literal word (1 repeated9, 2,2,6, 1 repeated38, 23,2,2); T=53, E=84.
+ source y = 6957576226317295540153343 (83-bit, odd).
+ least odd 53-word source residue mod 2^85 = exactly y; next representative
+ y+2^85 = 45643202453985429130750975 > source ceiling.
+ actual X53 = 6972119745595093929115567; next exponent e53=1, marker PASS.
+ first negative canonical height at offset62: L=-4, X62=1022459812108786656013.
+ first state under 2^71 also at offset62, same X62.
+ first deterministic accelerated odd state1 at offset308, total exponent sum571.
+ exact terminal affine equality PASS:
+   2^571 = 3^308 * 6957576226317295540153343 + C_308,
+   C_{j+1}=3*C_j+2^(sum_{i<j}e_i), C_0=0, e_i from actual odd valuations.
+ full actual exponent sequence CSV SHA256 22a7db16ba7a3e449f89e4741cef2fed40465ff034f4339515dc3e24216d6df0.
+
+Case B, selected-shaped ell5:
+ literal word (1 repeated7, 2,2,2,2,4, 1 repeated36, 2,2,2,2,21); T=53, E=84.
+ source y = 11917255968484093920092927 (84-bit, odd).
+ least odd residue modulo 2^85 = exactly y; next representative
+ y+2^85 = 50602882196152227510690559 > source ceiling.
+ actual X53 = 11942166775966234215928799; next exponent e53=1, marker PASS.
+ first negative canonical height at offset73: L=-2, X73=9467785464171249069935.
+ first state under 2^71 at offset88: X88=2024358110447899773395.
+ first deterministic accelerated odd state1 at offset211, total exponent sum418.
+ exact terminal affine equality PASS:
+   2^418 = 3^211 * 11917255968484093920092927 + C_211.
+ full actual exponent sequence CSV SHA256 5458112178de12f3fb31209eccd2cb21b680ef99a9057fd40a2020c61bcc6b68.
+
+Both first full words pin unique physical source by adopted FR03/FR04 cylinder, and both deterministic sources later reach odd1. A genuine nontrivial least-period FR04 cycle containing either literal selected packet word is impossible. This does NOT exclude all other words, the 28-word historical panel, any selected length, any licensed root class, or the full row. Source requires h<=9 and source corridor; even without the height/floor phase certificate, odd1 suffices to reject the fixed source for nontrivial odd cycles.
+
+Competing durable evidence independently agrees: OAK04/16-files/future-result.json blob a588f87b21c31709c77f6b95084559f6f84ba868; secondary-result.json blob c8de95e5fad2fa11b2419e933b3b4f9f7df303af; affine-audit.json blob a3c2842093bf34c8b5d785c0d24d41900b011545. Their prerecords explain the secondary first aborted metadata-only read; our deterministic replay did not depend on that failed first attempt.
