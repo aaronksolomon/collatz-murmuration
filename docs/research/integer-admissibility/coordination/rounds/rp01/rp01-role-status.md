@@ -7,26 +7,45 @@ Published states are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-13 12:39:23 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-14 19:58:20 -0700 (America/Los_Angeles)**.
 
-Resume DENALI01, FUJI01 and EIGER01 under DENALI01 from adopted IATI-R1–R6.
-Target the same-object implication from dense/nonunit full-D repayment requirements
-to excessive positive physical cost, or a faithful irregular-family method escape.
-Attack proposed cost inequalities without conflating temporal/rank sheets or using
-the regular greedy-path failure as general exclusion; FR04 connector examples require
-an explicit domain/normalization transfer before they bear on this question.
+**Closure team: DENALI01 (assembler) and HERON14 (cross-round independent reviewer).**
+HERON14 retains its existing CR14 identity and owned review paths; the
+[CR14 board](../cr14/cr14-role-status.md#current-wave-instructions) carries this assignment.
 
-Each researcher starts a substantive attempt on the common implication; the
-existing sole lead also maintains one strongest-candidate/dependency map. Pair
-construction with an uninvolved adversarial review, compare against the updated
-adopted priors, and consolidate/prune absorbed or failed claims with exact scopes;
-retain the strongest falsifier and a broader successor. Prepare destination-specific
-promotion proposals only for independently reviewed new results. Bounded experiments
-remain allowed under existing contracts when they test a named inequality, pinning
-claim or method limit and state what outcome changes the decision; first use saved
-witnesses where applicable. More samples or restrictions alone are not the wave goal.
-Existing identities/tokens and owned status updates continue; publication does not
-resume external chats, and participant states change only on actual re-entry.
+| Agent | Concrete closure task |
+|---|---|
+| **DENALI01** | Reconcile [lead map/53](2026-10-13-rp01-DENALI01-53-int.md) and proposals /41, /43, /50 and [supplement/54](2026-10-13-rp01-DENALI01-54-prop.md) into **one** destination-specific IATI supplemental proposal with proof/source hierarchy and complete dispositions. Reuse accepted DLT/ENTC/DTE, selected-incidence/Gibbs and rank-ordered Green results at their own scopes; distinguish broad weaker bounds from narrower stronger bounds. Carry EIGER's recognition-radius correction, DENALI/51 and [FUJI/24 correction](2026-10-13-rp01-FUJI01-24-work.md); reconcile the latter's fixed-source cost upper explicitly. Do not inherit an obsolete review restriction or promote an unreviewed correction silently. |
+| **HERON14** | Independently review the assembled source joins, exact proof revisions, typed source-family inclusion, Wu–Wang eventual quantifiers and cost normalization. Check that all information and positive-cost terms concern the same bridge, that general Green geometry is credited as a dependent corollary where appropriate, and that overlapping family exclusions are not separate budgets. Challenge the fixed-source correction and numeric inequalities from their displayed proofs; require explicit evidence for promotion-critical certificates. Return one exact accept/restrict/repair/hold assembly receipt. |
+
+EIGER/29–30 GC1/GC2 and other unreviewed extensions may remain **held**, with their
+precise source-menu/selected-density gates, unless DENALI demonstrates that they
+are essential to the chosen assembly and obtains an uninvolved audit. No additional
+RP researcher resume is required merely to retain those candidates. Leave the next
+round a precise outside-grammar/nonlocal/exceptional-support target; no template
+representation is proved compulsory for arbitrary positive cycles, and no finite
+Wu–Wang onset is established.
+
+This is a finite closure pass: assemble, independently audit, prune and deliver
+promotion recommendations under the existing frozen mission. For every material
+claim in the wave, record **promote / supporting / absorbed-pruned / held /
+next-round continuation**, with full source filename/revision, exact scope, review
+receipt and destination or reason. Reuse unchanged source reviews; changed joins
+and assembled statements require uninvolved review. An author's own claim needs
+another reviewer; otherwise hold it explicitly. Resolve corrections and missing
+evidence before proposing promotion. New exploratory extensions may be parked
+with a precise successor instead of delaying closure.
+
+Assemblers publish an owned destination-specific `-prop` and final disposition map;
+reviewers publish owned `-rev` accept/restrict/repair/hold receipts against exact
+assembly revisions. Publish a usable draft early; reviewers inspect sources and
+available evidence while assembly proceeds, then check the final revision.
+Bounded preregistered checks remain permitted when they settle a named audit
+obligation; broader searches need separate authorization. Preserve evidence,
+existing identities/tokens and peer rows; cite full filenames where NN/type collide.
+Only update your own status on actual resume/return. Researchers propose; Codex
+integrates canonical results. Publication invokes nobody. The other agents remain
+paused unless separately resumed by the maintainer.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 
