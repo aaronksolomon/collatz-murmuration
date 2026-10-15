@@ -9,19 +9,36 @@ Published states are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-14 21:37:56 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-14 21:47:12 -0700 (America/Los_Angeles)**.
 
-**Research and integration pass closed.** Adopted [FR04-R9–R14](2026-10-12-fr04-CPR1-01-files/results/FR04-results.md#fr04-r9);
-[final adoption, independent reviews and complete disposition pointers](../cr14/2026-10-14-cr14-CPR1-17-int.md).
-R9/R10 are principal conditional interfaces; R11–R14 are supporting method/comparison lemmas. No original selected-length or occupied matching-weight upper is proved.
+**Targeted held-claim audit.** The prior adopted integration remains closed;
+this supplemental review determines whether one retained candidate deserves
+promotion or a sharper next-round disposition.
 
-All six assigned closure returns and final assembly reviews are delivered.
-No completion resume is required. Accepted source statements are integrated;
-explicit supporting, absorbed/pruned, held and next-round dispositions remain
-in the linked final maps. Held extensions are preserved without promotion.
-Existing participant rows remain their own reports; older working labels are
-not telemetry. Future work needs an actual maintainer invocation. Frozen
-scientific directions and existing identity/ownership rules remain in force.
+**Resume ELM04 — independent review of WILLOW-HC32.**
+
+Audit [WILLOW04/18 HC32-A–F](2026-10-13-fr04-WILLOW04-18-work.md), with
+[final scope/20](2026-10-13-fr04-WILLOW04-20-int.md), against **adopted FR04-R10**.
+Check the heterogeneous literal $(1,2+q_i)$ source-image modulus/terminal marker,
+absolute image-height envelope and source injection; exact K=32/J=3 caps 7176/6580/6545;
+then source deletion **before** same-population pairing, later-weight bounds and
+true connector-tail terms. Test whether this genuinely extends the identical-word
+interface and exports a reusable source-cap argument. Preserve the total-excess
+restriction and unrestricted complement; the larger-J nonfiring bound is a method
+boundary, not evidence of actual occupancy. No full heterogeneous matching upper
+or original selected-length exclusion follows. Do not audit your own TVP/REN here.
+
+Return one owned `-rev` against exact source revisions: **accept / restrict /
+repair / hold**, followed by **promote / supporting-absorbed / retain-held** and
+its reason, exact delta beyond the adopted baseline, and next-round relevance.
+Include the smallest defensible statement if promotion is warranted. Declare
+independence; a material coauthor cannot supply the sole acceptance. Use focused
+bounded preregistered arithmetic checks only when needed to settle a named audit
+obligation under existing resource rules; preserve evidence. Existing Lean
+restrictions apply. This is a finite review assignment; keep unrelated exploration
+and other held extensions parked. No canonical edits or peer-row changes;
+publication invokes nobody. Only the named reviewer is requested for this round;
+all other researchers remain paused unless separately resumed by the maintainer.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 

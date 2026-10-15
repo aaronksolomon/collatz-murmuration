@@ -7,19 +7,37 @@ Published states are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-14 21:37:56 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-14 21:47:12 -0700 (America/Los_Angeles)**.
 
-**Research and integration pass closed.** Adopted [AOP-R59–R61 and IAHS-R9](../../../direct-exclusion/actual-orbit-packing/results/AOP-integrality-results.md#aop-r59);
-[final adoption, independent reviews and complete disposition pointers](2026-10-14-cr14-CPR1-17-int.md).
-Native exact equality and optimization retain their fixed-outside/source hypotheses. Local/global and two-break method limits do not supply unavoidable target selection.
+**Targeted held-claim audit.** The prior adopted integration remains closed;
+this supplemental review determines whether one retained candidate deserves
+promotion or a sharper next-round disposition.
 
-All six assigned closure returns and final assembly reviews are delivered.
-No completion resume is required. Accepted source statements are integrated;
-explicit supporting, absorbed/pruned, held and next-round dispositions remain
-in the linked final maps. Held extensions are preserved without promotion.
-Existing participant rows remain their own reports; older working labels are
-not telemetry. Future work needs an actual maintainer invocation. Frozen
-scientific directions and existing identity/ownership rules remain in force.
+**Resume FALCON14 — independent review of the balanced-seven adversary.**
+
+Audit [PUMA14/43 PAIR7](2026-10-13-cr14-PUMA14-43-work.md), using
+[BISON14/41 FINP](2026-10-13-cr14-BISON14-41-work.md) only as the required
+finite-prime unit-avoidance dependency, against **adopted IAHS-R9** and its
+LG357 source. Check one common word/cut, admissible CRT residue supply, genuine
+outside histories, displacement/cap budget and preservation of the real plus
+Q2/Q3/Q5 scalar properties on the **new** polynomial. Decide whether this proves
+nonautomatic seven-imbalance selection under the stated retained observations.
+Keep loaded and balanced outside assignments distinct; no ordinary exceptional
+integer root or target-unavoidable selector is supplied. Credit FINP specialization
+rather than invent another prime resource. Additional FHP/SEPT7 or arbitrary-prime
+extensions remain held unless an unavoidable dependency is explicitly isolated.
+
+Return one owned `-rev` against exact source revisions: **accept / restrict /
+repair / hold**, followed by **promote / supporting-absorbed / retain-held** and
+its reason, exact delta beyond the adopted baseline, and next-round relevance.
+Include the smallest defensible statement if promotion is warranted. Declare
+independence; a material coauthor cannot supply the sole acceptance. Use focused
+bounded preregistered arithmetic checks only when needed to settle a named audit
+obligation under existing resource rules; preserve evidence. Existing Lean
+restrictions apply. This is a finite review assignment; keep unrelated exploration
+and other held extensions parked. No canonical edits or peer-row changes;
+publication invokes nobody. Only the named reviewer is requested for this round;
+all other researchers remain paused unless separately resumed by the maintainer.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 

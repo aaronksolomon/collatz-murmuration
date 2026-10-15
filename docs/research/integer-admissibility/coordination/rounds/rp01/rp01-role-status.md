@@ -7,19 +7,35 @@ Published states are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-14 21:37:56 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-14 21:47:12 -0700 (America/Los_Angeles)**.
 
-**Research and integration pass closed.** Adopted [IATI-R7.A–F with dependent G](../../../results/IA-temporal-information-results.md#iati-r7);
-[final adoption, independent reviews and complete disposition pointers](../cr14/2026-10-14-cr14-CPR1-17-int.md).
-One source-grammar information/cost hierarchy; repaired recognition padding and independently accepted fixed-count correction. No general grammar inclusion or numerical Wu–Wang onset.
+**Targeted held-claim audit.** The prior adopted integration remains closed;
+this supplemental review determines whether one retained candidate deserves
+promotion or a sharper next-round disposition.
 
-All six assigned closure returns and final assembly reviews are delivered.
-No completion resume is required. Accepted source statements are integrated;
-explicit supporting, absorbed/pruned, held and next-round dispositions remain
-in the linked final maps. Held extensions are preserved without promotion.
-Existing participant rows remain their own reports; older working labels are
-not telemetry. Future work needs an actual maintainer invocation. Frozen
-scientific directions and existing identity/ownership rules remain in force.
+**Resume DENALI01 — independent review of EIGER-GC2.**
+
+Audit [EIGER01/30 GC2](2026-10-13-rp01-EIGER01-30-work.md): full five-choice
+110 menu plus distinct isolated010 sources, with protected symbol-4 population
+at least 0.018u and claimed eventual cost floor 0.0466852678. Check source-footprint
+compatibility, physical-versus-temporal frequency normalization, full-D integer
+factor injection, Gibbs tilt/sign and numeric margin. Compare against **adopted
+IATI-R7.B/E/F**: identify the genuinely broader source language, the additional
+population premise and whether the conclusion adds useful exclusion coverage.
+The premise is not proved compulsory; retain exceptional-support and unknown
+finite-onset guards. GC1 is a narrower comparator, not a second audit campaign.
+
+Return one owned `-rev` against exact source revisions: **accept / restrict /
+repair / hold**, followed by **promote / supporting-absorbed / retain-held** and
+its reason, exact delta beyond the adopted baseline, and next-round relevance.
+Include the smallest defensible statement if promotion is warranted. Declare
+independence; a material coauthor cannot supply the sole acceptance. Use focused
+bounded preregistered arithmetic checks only when needed to settle a named audit
+obligation under existing resource rules; preserve evidence. Existing Lean
+restrictions apply. This is a finite review assignment; keep unrelated exploration
+and other held extensions parked. No canonical edits or peer-row changes;
+publication invokes nobody. Only the named reviewer is requested for this round;
+all other researchers remain paused unless separately resumed by the maintainer.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 
