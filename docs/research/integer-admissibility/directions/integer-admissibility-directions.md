@@ -1,7 +1,7 @@
 # Integer admissibility — current directions
 
-Updated: 2026-10-09. Stable pointer after user-approved reconciliation;
-research-investment and handoff policy clarified without changing the portfolio.
+Updated: 2026-10-16. Stable pointer after user-approved reconciliation;
+proposal discovery and research-investment policy preserve the portfolio.
 
 The active strategy is [Direction 17 — Closure-Thrust Portfolio](ia-directions-17.md).
 Its [2026-10-09 warning addendum](ia-directions-17.md#7-neutral-source-existence-warning-and-inactive-selection)
@@ -10,6 +10,9 @@ reactivation. Its proved interfaces remain available to other justified routes.
 Its [research-investment rule](ia-directions-17.md#11-research-investment-and-the-theoretical-objective)
 prioritizes structural theory and adversarial method limits across AI rounds
 and bounded probes; finite bound extension is not an independent default goal.
+Its [2026-10-16 proposal addendum](ia-directions-17.md#8-proposed-investigation-return-precision-and-closure-freedom)
+records return precision and loss of closure freedom as a candidate investigation,
+with source comparisons and adverse/null outcomes; no round or run is activated.
 The [adoption record](../snapshots/ia17-adoption-2026-09-15.md) preserves the
 user's decision and claim statuses. The direction's continuity audit explicitly
 retains every open front and outcome branch from 16.5; no open area was newly

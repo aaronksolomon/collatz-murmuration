@@ -456,3 +456,38 @@ falsify positive MCC itself.
   neutrality/minimality/exclusion equivalence. More admitted carries, exposure,
   root headroom, formal saturation or a finer decoder do not by themselves
   meet that condition. This addendum authorizes no new runs or assignments.
+
+## 8. Proposed investigation: return precision and closure freedom
+
+Date: 2026-10-16. **Maintainer-requested proposal, recorded for selection; not
+an activated round or replacement architecture.** The detailed
+[CPR1/19 proposal](../coordination/rounds/cr14/2026-10-16-cr14-CPR1-19-prop.md)
+owns the source comparison, diagnostics, experiment designs and adverse/null
+outcome tree. Direction 17 remains active; a decimal successor is deferred until
+an accepted development changes the active interfaces or theorem debts.
+
+The proposed question is where arithmetic, physical size and indexed attachment
+remove the freedom to turn locally admissible integer segments into an exact
+return to the **same** integer root. Return precision means actual endpoint
+agreement; it is distinct from congruence precision, many correct edges in a
+broken vector, or aggregate product/moment balance. Existing pilots do not
+establish that optimal return precision deteriorates with trajectory length.
+
+Candidate work compares (1) actual return quality after controlling source scale
+and near-neutral multiplier, (2) loss of feasible integer assignments as seams
+are joined, and (3) forward/backward attachment on a shared root. XRS-R20 and
+XRS-R23–R24 already supply exact trace matching and reconstruction boundaries;
+re-encoding the endpoint condition is not a new obstruction. The first proposed
+investment is a saved-path analysis and a small seam study, with no execution
+authorized by this addendum. CR controls and the FR occupied-capacity target
+retain their different domains and missing transfer obligations.
+
+This sits within X-INTEGER/X-ARITH and H-COORD, with C-MODEL available for a
+precisely scoped method limit. It does not assume a universal local cost or
+coverage mechanism exists. Whole-target coverage remains necessary for an
+exclusion claim; a proof need not locate a fatal local packet. Useful outcomes
+include a new coupling, a lawful repair family, a scoped obstruction or a
+demonstrated diagnostic limitation. Continued nonresolution is also possible.
+Progress is judged by what is learned about exact closure, not by accumulating
+restrictions or presuming that they must eventually conflict. The inactive
+neutral-source selection in §7 remains in force.
