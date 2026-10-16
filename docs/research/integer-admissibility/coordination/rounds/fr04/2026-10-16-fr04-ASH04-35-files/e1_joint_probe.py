@@ -27,10 +27,12 @@ def step(x: int) -> tuple[int,int]:
     e = (n & -n).bit_length() - 1
     return n >> e, e
 
-def iterate(x: int, exponents: list[int]) -> list[int]:
+def iterate(x: int, exponents: list[int], *, max_bits:int=512) -> list[int]:
+    if x.bit_length()>max_bits: raise ValueError("root state bit ceiling")
     states=[x]
     for j,e in enumerate(exponents):
         v, actual=step(states[-1])
+        if v.bit_length()>max_bits: raise ValueError(f"state bit ceiling at {j+1}")
         if actual != e: raise ValueError(f"wrong observed exponent at {j}: {e}/{actual}")
         states.append(v)
     return states
