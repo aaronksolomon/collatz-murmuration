@@ -491,3 +491,12 @@ demonstrated diagnostic limitation. Continued nonresolution is also possible.
 Progress is judged by what is learned about exact closure, not by accumulating
 restrictions or presuming that they must eventually conflict. The inactive
 neutral-source selection in §7 remains in force.
+
+**Study-design refinement, 2026-10-16:** the maintainer requested incorporation
+of [LYRA16's constructive review](../coordination/rounds/cr14/2026-10-16-cr14-LYRA16-01-rev.md).
+The [CPR1/20 bounded-probe assignment](../coordination/rounds/cr14/2026-10-16-cr14-CPR1-20-prop.md)
+accepts its nearest-cylinder, parity, telescoping, component-count and cut-rescaling
+baselines. The first study must distinguish an interaction beyond these known
+effects. Two builders and an independent checker prepare runnable configurations
+for maintainer-authorized bounded local execution by Codex after review; this
+does not change the portfolio or adopt a new exclusion mechanism.

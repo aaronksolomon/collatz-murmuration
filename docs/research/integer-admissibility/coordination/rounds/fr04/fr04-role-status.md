@@ -9,36 +9,29 @@ Published states are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-14 21:47:12 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-16 13:50:57 -0700 (America/Los_Angeles)**.
 
-**Targeted held-claim audit.** The prior adopted integration remains closed;
-this supplemental review determines whether one retained candidate deserves
-promotion or a sharper next-round disposition.
+**Bounded local-probe construction — resume ASH04 and BIRCH04.**
+The [CPR1/20 assignment](../cr14/2026-10-16-cr14-CPR1-20-prop.md) incorporates
+[LYRA16's constructive review](../cr14/2026-10-16-cr14-LYRA16-01-rev.md) of
+[CPR1/19](../cr14/2026-10-16-cr14-CPR1-19-prop.md); these are required changed intake.
+ASH owns E1 actual-return code and the linked team delivery. Include the exact
+nearest-cylinder optimum and parity/telescoping baselines; investigate a declared
+itinerary feature across words, with observed FR gates separated from full-row
+selection and closure. IBEX14 builds the E2 seam producer in CR14.
 
-**Resume ELM04 — independent review of WILLOW-HC32.**
+BIRCH independently challenges both designs, writes separate replay and checks
+the actual final code/configs. Deliver runnable owned Python, exact bounded
+configs, fixtures, commands and outcome branches, not just a prose contract.
+The empirical series will run locally under Codex after review; this wave permits
+fixed correctness tests and saved-witness replay. The detailed assignment owns
+ceilings and delivery requirements. Retain identities and next sequences; own
+files/status rows only. Other FR04 agents stay paused unless separately resumed.
+This is the current targeted task; frozen directions and broader focus below
+remain background. ASH coordinates delivery, while existing round leadership remains.
 
-Audit [WILLOW04/18 HC32-A–F](2026-10-13-fr04-WILLOW04-18-work.md), with
-[final scope/20](2026-10-13-fr04-WILLOW04-20-int.md), against **adopted FR04-R10**.
-Check the heterogeneous literal $(1,2+q_i)$ source-image modulus/terminal marker,
-absolute image-height envelope and source injection; exact K=32/J=3 caps 7176/6580/6545;
-then source deletion **before** same-population pairing, later-weight bounds and
-true connector-tail terms. Test whether this genuinely extends the identical-word
-interface and exports a reusable source-cap argument. Preserve the total-excess
-restriction and unrestricted complement; the larger-J nonfiring bound is a method
-boundary, not evidence of actual occupancy. No full heterogeneous matching upper
-or original selected-length exclusion follows. Do not audit your own TVP/REN here.
-
-Return one owned `-rev` against exact source revisions: **accept / restrict /
-repair / hold**, followed by **promote / supporting-absorbed / retain-held** and
-its reason, exact delta beyond the adopted baseline, and next-round relevance.
-Include the smallest defensible statement if promotion is warranted. Declare
-independence; a material coauthor cannot supply the sole acceptance. Use focused
-bounded preregistered arithmetic checks only when needed to settle a named audit
-obligation under existing resource rules; preserve evidence. Existing Lean
-restrictions apply. This is a finite review assignment; keep unrelated exploration
-and other held extensions parked. No canonical edits or peer-row changes;
-publication invokes nobody. Only the named reviewer is requested for this round;
-all other researchers remain paused unless separately resumed by the maintainer.
+[ELM04/23](2026-10-15-fr04-ELM04-23-rev.md) has returned from the previous
+held-claim review; its scoped recommendation awaits separate integration.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 

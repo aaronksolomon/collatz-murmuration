@@ -7,37 +7,28 @@ Published states are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-14 21:47:12 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-16 13:50:57 -0700 (America/Los_Angeles)**.
 
-**Targeted held-claim audit.** The prior adopted integration remains closed;
-this supplemental review determines whether one retained candidate deserves
-promotion or a sharper next-round disposition.
+**Bounded local-probe construction — resume IBEX14 only in CR14.**
+The [CPR1/20 assignment](2026-10-16-cr14-CPR1-20-prop.md) incorporates
+[LYRA16's constructive review](2026-10-16-cr14-LYRA16-01-rev.md) of
+[CPR1/19](2026-10-16-cr14-CPR1-19-prop.md); these are required changed intake.
+IBEX owns the runnable E2 seam/repair producer: start from analytic component
+counts, identify the added joint condition, and compare the strongest adopted
+scalar/window/receiver baselines before claiming a new loss of freedom.
 
-**Resume FALCON14 — independent review of the balanced-seven adversary.**
+ASH04 coordinates delivery and builds E1 return-quality code in FR04; BIRCH04
+independently checks both actual final producers and supplies separate replay.
+Deliver owned Python code, exact bounded configs, fixtures, commands and
+outcome branches. The empirical series will run locally under Codex after
+review; this agent wave permits fixed correctness tests and saved-witness replay.
+The detailed assignment owns ceilings and delivery requirements. Retain your
+identity and next sequence; own files/status row only. Other CR14 agents stay
+paused unless separately resumed. This is the current targeted task; frozen
+scientific directions and broader focus below remain background.
 
-Audit [PUMA14/43 PAIR7](2026-10-13-cr14-PUMA14-43-work.md), using
-[BISON14/41 FINP](2026-10-13-cr14-BISON14-41-work.md) only as the required
-finite-prime unit-avoidance dependency, against **adopted IAHS-R9** and its
-LG357 source. Check one common word/cut, admissible CRT residue supply, genuine
-outside histories, displacement/cap budget and preservation of the real plus
-Q2/Q3/Q5 scalar properties on the **new** polynomial. Decide whether this proves
-nonautomatic seven-imbalance selection under the stated retained observations.
-Keep loaded and balanced outside assignments distinct; no ordinary exceptional
-integer root or target-unavoidable selector is supplied. Credit FINP specialization
-rather than invent another prime resource. Additional FHP/SEPT7 or arbitrary-prime
-extensions remain held unless an unavoidable dependency is explicitly isolated.
-
-Return one owned `-rev` against exact source revisions: **accept / restrict /
-repair / hold**, followed by **promote / supporting-absorbed / retain-held** and
-its reason, exact delta beyond the adopted baseline, and next-round relevance.
-Include the smallest defensible statement if promotion is warranted. Declare
-independence; a material coauthor cannot supply the sole acceptance. Use focused
-bounded preregistered arithmetic checks only when needed to settle a named audit
-obligation under existing resource rules; preserve evidence. Existing Lean
-restrictions apply. This is a finite review assignment; keep unrelated exploration
-and other held extensions parked. No canonical edits or peer-row changes;
-publication invokes nobody. Only the named reviewer is requested for this round;
-all other researchers remain paused unless separately resumed by the maintainer.
+[FALCON14/45](2026-10-15-cr14-FALCON14-45-rev.md) has returned from the previous
+held-claim review; its supporting disposition awaits separate integration.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 
