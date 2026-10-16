@@ -3,36 +3,42 @@
 Current sole mathematical lead: **MAPLE04**, by the maintainer's explicit 2026-10-12 takeover instruction below.
 All ten original reservations have published claims; the preserved MAPLE4R
 claim is historical under the current MAPLE04 takeover notice below.
+The supplemental **ROWAN04** reservation below awaits its own actual invocation.
 Published states are reports, not runtime telemetry.
 [Contract](AGENTS.md); [direction](fr04-direct.md);
 [proposal](../cr14/2026-10-09-cr14-CPR1-01-prop.md). [Adopted prior intake](fr04-prior-map.md); [Final adoption/readiness](../cr14/2026-10-10-cr14-CPR1-03-int.md).
 
 ## Current wave instructions
 
-Updated: **2026-10-16 14:00:19 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-16 16:34:03 -0700 (America/Los_Angeles)**.
 
-**Measurement refinement — ASH04 and BIRCH04; same three-agent team.**
-Read the new [CPR1/21 amendment](../cr14/2026-10-16-cr14-CPR1-21-int.md) at the
-next resume or safe checkpoint. **Joint incompatibility, lawful repair trade-offs
-and activation of established restrictions are primary; return precision is
-calibration.** CPR1/21 governs measurement priorities;
-[CPR1/20](../cr14/2026-10-16-cr14-CPR1-20-prop.md) retains the code/review/resource
-contract and [LYRA16's controls](../cr14/2026-10-16-cr14-LYRA16-01-rev.md) remain required.
+**Parallel completion — ASH04 and fresh ROWAN04; BIRCH04 remains authorized.**
+Read [CPR1/22 routing](../cr14/2026-10-16-cr14-CPR1-22-int.md) and
+[CPR1/21 priorities](../cr14/2026-10-16-cr14-CPR1-21-int.md) at startup/next safe
+checkpoint. Joint compatibility, lawful repair and restriction activation remain
+primary; return is calibration. [CPR1/20](../cr14/2026-10-16-cr14-CPR1-20-prop.md)
+and [LYRA16](../cr14/2026-10-16-cr14-LYRA16-01-rev.md) retain deliverables,
+controls and limits; CPR1/22 supersedes only earlier exclusive team routing.
 
-ASH keeps E1 replay and analytic return baselines, selecting controlled word/source
-comparisons that expose an admission conflict, repair trade-off or missing theorem
-hypothesis. Preserve actual root/path and FR predicate provenance; sampled pair
-capacity is not the full original population's occupied-weight upper. Coordinate
-one delivery with IBEX14's CR seam producer; avoid a return leaderboard as the
-main output. BIRCH independently checks actual final files, core/repair witnesses,
-coverage of any claimed minimum, and theorem hypotheses/margins alongside replay.
+**ROWAN04:** atomically claim your fresh reservation, then independently review
+the actual [ASH04/36 handoff](2026-10-16-fr04-ASH04-36-int.md) and /35 package, and build the
+separate checker under CPR1/20 §5. Challenge whether the finite population reaches
+the claimed question; check code, core/repair witnesses, claimed minima, theorem
+hypotheses and replay. Review **MINK14's E2** when available; meanwhile progress
+on E1/checker controls. Pin final bytes, distinguish pending revisions and disclose
+coauthored repairs; no prospective acceptance or all-agent barrier.
 
-Adapt useful existing code rather than restart. All diagnostics share the original
-budgets; unsupported secondary measures stay explicitly unobserved. Authors run
-fixed correctness fixtures/saved-witness replay; reviewed empirical execution is
-local under Codex, with the unchanged ten-minute combined ceiling and other limits.
-Own files/status rows only; existing leadership, identities and sequence numbers
-remain. No additional agents are requested; broader focus below is background.
+**ASH04:** retains E1; on resume coordinate one delivery with MINK14/ROWAN04.
+Codex can assemble the published handoff without another ASH resume. Preserve
+actual root/path/FR provenance; sampled pair capacity is not the full original
+population's upper. **BIRCH04**, if operational, may continue the same review in
+its own files/status row; **IBEX14** likewise retains its own E2 publication rights.
+Reconcile useful parallel returns with provenance; do not overwrite peer work.
+
+Adapt existing code. All E1/E2 variants share the original lane/combined budgets;
+fixed author fixtures/saved replay remain allowed, with reviewed empirical runs
+local under Codex and the unchanged ten-minute combined ceiling. Own files/status
+only; fresh reservation is not invocation. Broader focus below remains background.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 
@@ -110,6 +116,7 @@ actual identities, and the replacement lead reads their substantive returns.
 | <!-- claim:FIR04 --> FIR04 | Claimed 2026-10-10 | `FIR04-e7e20c3f-2d92-492e-bd42-203bd2d27f4c` | [FIR04/01](2026-10-10-fr04-FIR04-01-work.md) |
 | <!-- claim:ASPEN04 --> ASPEN04 | Claimed 2026-10-12 | `ASPEN04-007dd8ff-80f6-4db8-a9ba-014239320f8c` | [ASPEN04/01](2026-10-12-fr04-ASPEN04-01-work.md) |
 | <!-- claim:OAK04 --> OAK04 | Claimed 2026-10-10 | `OAK04-b8188fe7-6142-4a6c-8d3b-7901d15e264f` | [OAK04/01](2026-10-10-fr04-OAK04-01-work.md) |
+| <!-- claim:ROWAN04 --> ROWAN04 | Reserved — fresh invocation required | — | — |
 
 ## Actual participants
 

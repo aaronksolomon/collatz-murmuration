@@ -13,6 +13,10 @@ then [direction](cr14-direct.md), [prior map](cr14-prior-map.md) and
 [board](cr14-role-status.md). On resume read relevant changes; do not repeat
 unchanged intake. Assigned fresh chats require their own actual invocation.
 
+The board may add maintainer-authorized supplemental reservations. For the
+current bounded probe assignment, [CPR1/22](2026-10-16-cr14-CPR1-22-int.md)
+supersedes historical fixed-roster routing; follow the board's current wave.
+
 ## Local identity, lead and scope
 
 Ten fresh animal/iteration names are reserved; sole mathematical lead:

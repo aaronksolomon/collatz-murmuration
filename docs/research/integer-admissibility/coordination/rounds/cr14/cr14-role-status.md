@@ -1,36 +1,41 @@
 # CR14 role/status board — ready for assigned invocation
 
-Mathematical lead: **OTTER14**. All 10 identities have published claims.
+Mathematical lead: **OTTER14**. All 10 original identities have published claims;
+the supplemental **MINK14** reservation below awaits its own actual invocation.
 Published states are reports, not runtime telemetry.
 [Contract](AGENTS.md); [direction](cr14-direct.md);
 [proposal](../cr14/2026-10-09-cr14-CPR1-01-prop.md). [Adopted prior intake](cr14-prior-map.md); [Final adoption/readiness](../cr14/2026-10-10-cr14-CPR1-03-int.md).
 
 ## Current wave instructions
 
-Updated: **2026-10-16 14:00:19 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-16 16:34:03 -0700 (America/Los_Angeles)**.
 
-**Measurement refinement — IBEX14; same bounded three-agent team.**
-Read the new [CPR1/21 amendment](2026-10-16-cr14-CPR1-21-int.md) at the next
-resume or safe checkpoint. **Joint incompatibility, lawful repair trade-offs
-and activation of established restrictions are primary; return precision is
-calibration.** CPR1/21 takes precedence over earlier measurement priorities;
-[CPR1/20](2026-10-16-cr14-CPR1-20-prop.md) retains the code, review and resource
-contract and [LYRA16's controls](2026-10-16-cr14-LYRA16-01-rev.md) remain required.
+**Parallel completion — fresh MINK14; IBEX14 remains authorized.**
+Read [CPR1/22 routing](2026-10-16-cr14-CPR1-22-int.md) and
+[CPR1/21 priorities](2026-10-16-cr14-CPR1-21-int.md) at startup/next safe checkpoint.
+**Joint compatibility, lawful repair trade-offs and restriction activation are
+primary; return precision is calibration.** [CPR1/20](2026-10-16-cr14-CPR1-20-prop.md)
+retains the deliverables/limits and [LYRA16](2026-10-16-cr14-LYRA16-01-rev.md)
+the analytic controls. CPR1/22 supersedes only earlier exclusive team routing.
 
-IBEX owns E2: preserve joint survivors and certified incompatible predicate sets,
-then test a bounded repair or a named theorem's activation condition. Distinguish
-inclusion-minimal cores from order-dependent failure, proved costs from best
-observed, and known component/scalar collapse from new interaction. All checks
-share the existing limits; do not add exhaustive subset/edit searches by default.
-ASH04 coordinates delivery and builds actual-path calibration/comparisons in
-FR04; BIRCH04 independently checks both final producers and witness claims.
+**MINK14:** claim the fresh reservation atomically, then complete the E2 runnable
+producer/config/tests/witnesses under CPR1/20 §4 and CPR1/21. Preserve joint
+survivors or certified incompatible sets; distinguish proved minimality/repair
+cost from observed failure, and known component/scalar collapse from new interaction.
+Choose one substantive coupling and adverse control; no mandatory exhaustive
+subset/edit search. Reuse attributed code where useful; do not wait for IBEX14.
 
-Keep useful code already written and adapt its selection/output. Authors run
-fixed correctness fixtures and saved-witness replay; Codex runs reviewed empirical
-configs locally under the unchanged ten-minute combined ceiling and other limits.
-Own files/status row only; preserve identities and sequence numbers. No additional
-agents are requested. Frozen directions and the broader focus below remain
-background to this targeted assignment; no new result or probe outcome is claimed.
+**IBEX14:** if operational, continue the same assigned E2 work in your own files
+and own status row; identity/token and publication authority are preserved.
+**ASH04** keeps E1/delivery coordination; fresh **ROWAN04** independently checks
+both actual producers, with **BIRCH04** free to continue its own parallel review.
+Keep source revisions and peer ownership explicit; no all-agent barrier.
+
+One E1/E2 delivery remains the goal. All E2 variants share the existing E2
+allowance; no additional run budget. Fixed author fixtures/saved replay are allowed;
+reviewed empirical configs run locally under Codex within the same ten-minute
+combined ceiling and other CPR1/20 limits. Fresh reservation is not invocation.
+Frozen directions and broader focus below remain background to this assignment.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 
@@ -84,6 +89,7 @@ No participant is inferred from publication or a reservation.
 | <!-- claim:PUMA14 --> PUMA14 | Claimed | `PUMA14-20261010-78681ca62c251039a65347f8` | [PUMA14/01](2026-10-10-cr14-PUMA14-01-work.md) |
 | <!-- claim:ORCA14 --> ORCA14 | Claimed | `ORCA14-76c13937-5007-43b2-8ecc-3eec9597a2cb` | [ORCA14/01](2026-10-10-cr14-ORCA14-01-work.md) |
 | <!-- claim:HERON14 --> HERON14 | Claimed | `HERON14-20261010-7b3a1e40c83a6f2d5e91dace` | [HERON14/01](2026-10-10-cr14-HERON14-01-work.md) |
+| <!-- claim:MINK14 --> MINK14 | Reserved — fresh invocation required | — | — |
 
 ## Actual participants
 
