@@ -1,0 +1,22 @@
+{
+  "mode": "saved_tracked_witnesses",
+  "source": "CPR1/14 witnesses.json Git blob c5e3bbc5a82c7084521b7fdcd2211f48fbfee98d",
+  "max_seeds": 3,
+  "max_steps_per_seed": 2048,
+  "max_segment_pairs_per_seed": 2,
+  "max_total_segments": 6,
+  "per_seed_wall_seconds": 30,
+  "state_bits": 512,
+  "output_max_bytes": 2097152,
+  "empirical_panel_run": false,
+  "original_selected_status": "UNOBSERVED",
+  "licensed_S129_status": "UNOBSERVED",
+  "joint_predicates": [
+    "exact_word",
+    "same_numeric_start",
+    "source_window",
+    "canonical_FR_necessary"
+  ],
+  "repair_edit_class": "first exponent +/-1 one position, same start; report first physical failure",
+  "return_calibration": "native odd-terminal cylinder clipped optimum and parity floor"
+}
