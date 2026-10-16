@@ -7,28 +7,30 @@ Published states are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-16 13:50:57 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-16 14:00:19 -0700 (America/Los_Angeles)**.
 
-**Bounded local-probe construction — resume IBEX14 only in CR14.**
-The [CPR1/20 assignment](2026-10-16-cr14-CPR1-20-prop.md) incorporates
-[LYRA16's constructive review](2026-10-16-cr14-LYRA16-01-rev.md) of
-[CPR1/19](2026-10-16-cr14-CPR1-19-prop.md); these are required changed intake.
-IBEX owns the runnable E2 seam/repair producer: start from analytic component
-counts, identify the added joint condition, and compare the strongest adopted
-scalar/window/receiver baselines before claiming a new loss of freedom.
+**Measurement refinement — IBEX14; same bounded three-agent team.**
+Read the new [CPR1/21 amendment](2026-10-16-cr14-CPR1-21-int.md) at the next
+resume or safe checkpoint. **Joint incompatibility, lawful repair trade-offs
+and activation of established restrictions are primary; return precision is
+calibration.** CPR1/21 takes precedence over earlier measurement priorities;
+[CPR1/20](2026-10-16-cr14-CPR1-20-prop.md) retains the code, review and resource
+contract and [LYRA16's controls](2026-10-16-cr14-LYRA16-01-rev.md) remain required.
 
-ASH04 coordinates delivery and builds E1 return-quality code in FR04; BIRCH04
-independently checks both actual final producers and supplies separate replay.
-Deliver owned Python code, exact bounded configs, fixtures, commands and
-outcome branches. The empirical series will run locally under Codex after
-review; this agent wave permits fixed correctness tests and saved-witness replay.
-The detailed assignment owns ceilings and delivery requirements. Retain your
-identity and next sequence; own files/status row only. Other CR14 agents stay
-paused unless separately resumed. This is the current targeted task; frozen
-scientific directions and broader focus below remain background.
+IBEX owns E2: preserve joint survivors and certified incompatible predicate sets,
+then test a bounded repair or a named theorem's activation condition. Distinguish
+inclusion-minimal cores from order-dependent failure, proved costs from best
+observed, and known component/scalar collapse from new interaction. All checks
+share the existing limits; do not add exhaustive subset/edit searches by default.
+ASH04 coordinates delivery and builds actual-path calibration/comparisons in
+FR04; BIRCH04 independently checks both final producers and witness claims.
 
-[FALCON14/45](2026-10-15-cr14-FALCON14-45-rev.md) has returned from the previous
-held-claim review; its supporting disposition awaits separate integration.
+Keep useful code already written and adapt its selection/output. Authors run
+fixed correctness fixtures and saved-witness replay; Codex runs reviewed empirical
+configs locally under the unchanged ten-minute combined ceiling and other limits.
+Own files/status row only; preserve identities and sequence numbers. No additional
+agents are requested. Frozen directions and the broader focus below remain
+background to this targeted assignment; no new result or probe outcome is claimed.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 

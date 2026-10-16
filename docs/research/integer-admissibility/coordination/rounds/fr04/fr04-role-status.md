@@ -9,29 +9,30 @@ Published states are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-16 13:50:57 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-16 14:00:19 -0700 (America/Los_Angeles)**.
 
-**Bounded local-probe construction — resume ASH04 and BIRCH04.**
-The [CPR1/20 assignment](../cr14/2026-10-16-cr14-CPR1-20-prop.md) incorporates
-[LYRA16's constructive review](../cr14/2026-10-16-cr14-LYRA16-01-rev.md) of
-[CPR1/19](../cr14/2026-10-16-cr14-CPR1-19-prop.md); these are required changed intake.
-ASH owns E1 actual-return code and the linked team delivery. Include the exact
-nearest-cylinder optimum and parity/telescoping baselines; investigate a declared
-itinerary feature across words, with observed FR gates separated from full-row
-selection and closure. IBEX14 builds the E2 seam producer in CR14.
+**Measurement refinement — ASH04 and BIRCH04; same three-agent team.**
+Read the new [CPR1/21 amendment](../cr14/2026-10-16-cr14-CPR1-21-int.md) at the
+next resume or safe checkpoint. **Joint incompatibility, lawful repair trade-offs
+and activation of established restrictions are primary; return precision is
+calibration.** CPR1/21 governs measurement priorities;
+[CPR1/20](../cr14/2026-10-16-cr14-CPR1-20-prop.md) retains the code/review/resource
+contract and [LYRA16's controls](../cr14/2026-10-16-cr14-LYRA16-01-rev.md) remain required.
 
-BIRCH independently challenges both designs, writes separate replay and checks
-the actual final code/configs. Deliver runnable owned Python, exact bounded
-configs, fixtures, commands and outcome branches, not just a prose contract.
-The empirical series will run locally under Codex after review; this wave permits
-fixed correctness tests and saved-witness replay. The detailed assignment owns
-ceilings and delivery requirements. Retain identities and next sequences; own
-files/status rows only. Other FR04 agents stay paused unless separately resumed.
-This is the current targeted task; frozen directions and broader focus below
-remain background. ASH coordinates delivery, while existing round leadership remains.
+ASH keeps E1 replay and analytic return baselines, selecting controlled word/source
+comparisons that expose an admission conflict, repair trade-off or missing theorem
+hypothesis. Preserve actual root/path and FR predicate provenance; sampled pair
+capacity is not the full original population's occupied-weight upper. Coordinate
+one delivery with IBEX14's CR seam producer; avoid a return leaderboard as the
+main output. BIRCH independently checks actual final files, core/repair witnesses,
+coverage of any claimed minimum, and theorem hypotheses/margins alongside replay.
 
-[ELM04/23](2026-10-15-fr04-ELM04-23-rev.md) has returned from the previous
-held-claim review; its scoped recommendation awaits separate integration.
+Adapt useful existing code rather than restart. All diagnostics share the original
+budgets; unsupported secondary measures stay explicitly unobserved. Authors run
+fixed correctness fixtures/saved-witness replay; reviewed empirical execution is
+local under Codex, with the unchanged ten-minute combined ceiling and other limits.
+Own files/status rows only; existing leadership, identities and sequence numbers
+remain. No additional agents are requested; broader focus below is background.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 

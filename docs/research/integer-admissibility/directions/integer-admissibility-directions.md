@@ -11,8 +11,10 @@ Its [research-investment rule](ia-directions-17.md#11-research-investment-and-th
 prioritizes structural theory and adversarial method limits across AI rounds
 and bounded probes; finite bound extension is not an independent default goal.
 Its [2026-10-16 proposal addendum](ia-directions-17.md#8-proposed-investigation-return-precision-and-closure-freedom)
-records return precision and loss of closure freedom as a candidate investigation,
-with source comparisons and adverse/null outcomes; no round or run is activated.
+records the investigation of lost closure freedom. Its current objective
+refinement prioritizes joint compatibility, repair trade-offs and activation of
+established restrictions; return precision is calibration. The linked bounded
+probe assignment carries the separate preparation and local-execution authority.
 The [adoption record](../snapshots/ia17-adoption-2026-09-15.md) preserves the
 user's decision and claim statuses. The direction's continuity audit explicitly
 retains every open front and outcome branch from 16.5; no open area was newly

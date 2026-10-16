@@ -500,3 +500,27 @@ baselines. The first study must distinguish an interaction beyond these known
 effects. Two builders and an independent checker prepare runnable configurations
 for maintainer-authorized bounded local execution by Codex after review; this
 does not change the portfolio or adopt a new exclusion mechanism.
+
+**Current objective refinement, 2026-10-16 — maintainer-adopted:**
+[CPR1/21](../coordination/rounds/cr14/2026-10-16-cr14-CPR1-21-int.md)
+now governs the investigation's measurement priorities. Joint incompatibility,
+lawful repair trade-offs and activation of established restrictions are primary;
+return precision is calibration. This supersedes earlier first-study wording
+where it makes increasingly accurate returns the principal objective. The
+question is which interaction prevents the remaining admissible choices from
+repairing a failed connection, rather than how small an endpoint error can be.
+
+Preserve exact joint survivors or certified incompatible predicate sets,
+rechecked repairs within a declared move class, and the verified/failed/unknown
+hypotheses of a named existing theorem. Minimality and unavoidable cost require
+proof or complete coverage of the declared finite family; search failure supplies
+neither. These diagnostics must be compared with the existing analytic nulls
+and strongest completion/repair results. They add no independent budget merely
+by receiving separate names. For the FR04-R7 route, the population-facing target
+remains occupied matching weight on its licensed original carrier; a sampled
+capacity or near return cannot substitute for its uniform upper.
+
+The existing three-agent construction assignment and bounded local-run authority
+remain unchanged. No additional search or exhaustive diagnostic is required
+beyond those limits. Scoped failure, surviving repairs and continued nonresolution
+remain legitimate outcomes; Direction 17 and its other retained routes stay active.
