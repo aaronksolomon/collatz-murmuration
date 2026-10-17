@@ -131,12 +131,14 @@ class ExactFixtures(unittest.TestCase):
         self.assertEqual(int(analytic['5']['count']),count_02)
 
     def test_repair_requires_old_join_subset_preserved(self):
-        a={'source_roots':[3,11,17]}
-        b={'source_roots':[11,3,17]}
+        a={'source_roots':[3,11,17], 'bad_join_indices':[0,1]}
+        b={'source_roots':[11,3,17], 'bad_join_indices':[0]}
         self.assertIn('no observed',e2.observed_repair({1:a,6:b})['status'])
         found=e2.observed_repair({4:a,6:b})
         self.assertEqual(found['examples'][0]['preserved_join_mask'],4)
         self.assertEqual(found['examples'][0]['newly_satisfied_bits'],2)
+        self.assertEqual(found['examples'][0]['newly_true_original_joins'],[1])
+        self.assertEqual(found['examples'][0]['coordination_cyclic_distance'],1)
 
     def test_cli_fixed_trivial_smoke_and_durable_output(self):
         fixed={'name':'fixture:trivial','slots':[{'word':[2],'start':None}

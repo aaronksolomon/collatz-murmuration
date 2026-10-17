@@ -389,12 +389,20 @@ def observed_repair(representatives: dict[int, dict]) -> dict:
             gain = mm.bit_count() - m.bit_count()
             if gain <= 0 or (m & mm) != m:
                 continue
+            old_bad, new_bad = set(from_w['bad_join_indices']), set(to_w['bad_join_indices'])
+            if not new_bad.issubset(old_bad):
+                continue
             before, after = from_w['source_roots'], to_w['source_roots']
             changed = [i for i, (x, y) in enumerate(zip(before, after)) if x != y]
             if changed:
                 options.append({'old_mask': m, 'new_mask': mm, 'added_joins': gain,
                                 'preserved_join_mask': m, 'newly_satisfied_bits': mm ^ m,
                                 'changed_blocks': changed, 'changed_count': len(changed),
+                                'newly_true_original_joins': sorted(old_bad - new_bad),
+                                'lost_true_original_joins': [],
+                                'coordination_cyclic_distance': max(
+                                    (min(abs(i-j), len(before)-abs(i-j))
+                                     for i in changed for j in changed if i < j), default=0),
                                 'largest_abs_root_shift': max(abs(after[i] - before[i]) for i in changed),
                                 'before': before, 'after': after, 'cost_status': 'observed representatives only'})
     if not options:
@@ -414,6 +422,7 @@ def run_case(instance: dict, lim: Limits, emit_survivor) -> dict:
     row = {'name': instance['name'], 'source': instance['source'], 'n': instance['n'],
            'u': instance['u'], 'D': str(d), 'cycle_facing_window': instance['u'] < instance['n'] < 2 * instance['u'] and d > 0,
            'coprime_row': gcd(instance['u'], instance['n']) == 1,
+           'repeated_complete_maps': len(set(tuple(b.word) for b in instance['blocks'])) < len(instance['blocks']),
            'original_target_coverage': 'unproved: bounded finite calibration only',
            'words': [list(b.word) for b in instance['blocks']], 'free_indices': free,
            'selected_join_indices': instance['chosen'],
