@@ -1,0 +1,157 @@
+{
+  "status": "EXACT_FIXED_Q27_REPLAY",
+  "author": "ROWAN04",
+  "date": "2026-10-16",
+  "source": "MINK14 E2 Q27 control selected from published OTTER14/27 exact-scalar survivors",
+  "q27_config_git_blob": "6edcc4baa022e4724fee65a010c90439d5540fb4",
+  "producer_early_git_blob": "b21070a60fdbe1a2989f3575582bb07634ea3e76",
+  "method": "independent V8 BigInt exact formula and canonical cap replay, no MINK producer invocation",
+  "n": "43",
+  "u": "27",
+  "D": "1170495537221",
+  "rho": "53749761723047",
+  "source_caps_min": 45,
+  "source_caps_max": 2938,
+  "witnesses": [
+    {
+      "free_source_indices": [
+        1,
+        3,
+        5
+      ],
+      "free_source_values": [
+        71,
+        11,
+        161
+      ],
+      "initial_label_zero_source": 7,
+      "odd_blocks_verified": 27,
+      "canonical_strict_start_caps_verified": 27,
+      "all_block_terminals_at_most_700": true,
+      "sum_sources": "6199",
+      "sum_terminals": "6199",
+      "product_sources": "101516154792321974522234877461113409523427558541827220703125",
+      "product_terminals": "101516154792321974522234877461113409523427558541827220703125",
+      "min_integer_cap_slack": 20,
+      "exact_true_original_join_indices": [
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        19,
+        20,
+        21,
+        23,
+        24
+      ],
+      "original_true_join_count": 17,
+      "original_failed_join_count": 10,
+      "selected_join_indices": [
+        1,
+        3,
+        5
+      ],
+      "selected_join_mask": 4,
+      "joined_on_original_cycle": false
+    },
+    {
+      "free_source_indices": [
+        1,
+        3,
+        5
+      ],
+      "free_source_values": [
+        11,
+        71,
+        161
+      ],
+      "initial_label_zero_source": 7,
+      "odd_blocks_verified": 27,
+      "canonical_strict_start_caps_verified": 27,
+      "all_block_terminals_at_most_700": true,
+      "sum_sources": "6199",
+      "sum_terminals": "6199",
+      "product_sources": "101516154792321974522234877461113409523427558541827220703125",
+      "product_terminals": "101516154792321974522234877461113409523427558541827220703125",
+      "min_integer_cap_slack": 38,
+      "exact_true_original_join_indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        19,
+        20,
+        21,
+        23,
+        24
+      ],
+      "original_true_join_count": 20,
+      "original_failed_join_count": 7,
+      "selected_join_indices": [
+        1,
+        3,
+        5
+      ],
+      "selected_join_mask": 6,
+      "joined_on_original_cycle": false
+    }
+  ],
+  "changed_source_indices": [
+    1,
+    3
+  ],
+  "changed_source_values_before": [
+    71,
+    11
+  ],
+  "changed_source_values_after": [
+    11,
+    71
+  ],
+  "changed_exponent_words": 0,
+  "preserved_true_join_indices": [
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    17,
+    19,
+    20,
+    21,
+    23,
+    24
+  ],
+  "gained_true_join_indices": [
+    0,
+    2,
+    3
+  ],
+  "lost_true_join_indices": [],
+  "interpretation": "exact lawful same-assignment-class capped scalar-preserving repair on fixed-outside Q27; neither full indexed closure nor any original hard S129/ARR membership certified"
+}
