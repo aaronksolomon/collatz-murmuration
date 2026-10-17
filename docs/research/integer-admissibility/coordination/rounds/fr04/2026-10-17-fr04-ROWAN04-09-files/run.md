@@ -14,3 +14,8 @@ Intended command (must append actual executable/runtime SHA/result later):
 python3 pair_family_probe.py --max-k 90 --max-m 90 --max-queries 100000 --max-witnesses 100 --output-dir /mnt/data/rowan04-pair-results
 
 Outputs and actual counters will be recorded in a successor note after completion. Source code must be published at ../2026-10-17-fr04-ROWAN04-09-files/pair_family_probe.py; no source claim is made before its existence.
+## Preflight environment correction, before successful execution (2026-10-17)
+
+Published generator Git blob `03e901ed1969dfab4cfcdcf5c26ff6147944118c`; a byte-identical Python3.13.5 local copy was py_compile checked. First attempted startup used `ulimit -v 131072` (128 MiB **virtual-address** reservation), causing Python startup to hang before creating `summary.json`. It was stopped; `stdout.log` is empty; no pair query or scientific result was made. Even a fixed `python3 -c 'from fractions import Fraction'` under that tiny RLIMIT_AS stalled; without it the import succeeds. This is a **preflight environment failure**, not a failed/no-hit search.
+
+**Adjusted process enforcement before the new run:** use 1 GiB RLIMIT_AS (within CPR1/24 absolute maximum) and separately inspect actual resident memory, with 128MiB still the intended resident cap. Keep max-k=90, max-m=90, max-queries=100000, max-witnesses=100, 30s wall supervision, <2MiB output and all arithmetic/transition/domain controls unchanged. Interpreter Python3.13.5 is installed; Python3.12 is not. A short completed connected-GPT process with durable checkpoint/results/logs is allowed as platform execution equivalent; no detached continuing job is requested. Commands and outcome to follow.
