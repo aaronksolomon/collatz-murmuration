@@ -139,6 +139,8 @@ class Limits:
         return self.stop_requested or time.monotonic() - self.start >= self.max_seconds
 
     def count_replay(self, w: tuple[int, ...], root: int):
+        if len(w) > 2048:
+            raise RuntimeError('2048 odd-transitions-per-root ceiling')
         key = w, root
         if key not in self.roots:
             if len(self.roots) >= self.max_roots:

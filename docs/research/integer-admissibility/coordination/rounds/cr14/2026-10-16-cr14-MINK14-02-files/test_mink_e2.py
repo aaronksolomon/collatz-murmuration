@@ -161,6 +161,12 @@ class ExactFixtures(unittest.TestCase):
             self.assertEqual(survivors[0]['roots'],[1,1,1])
             self.assertEqual(int(case['analytic_component_counts']['7']['count']),1)
 
+    def test_per_root_odd_transition_ceiling(self):
+        lim=e2.Limits(config(1))
+        with self.assertRaisesRegex(RuntimeError,'per-root'):
+            lim.count_replay(tuple([1]*2049),1)
+        self.assertEqual(lim.transitions,0)
+
     def test_exact_affine_moment_weight(self):
         b=e2.block((1,2))
         for k in (0,1,3):
