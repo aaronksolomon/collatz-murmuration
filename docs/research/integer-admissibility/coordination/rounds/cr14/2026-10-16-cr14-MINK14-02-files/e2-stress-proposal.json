@@ -1,0 +1,29 @@
+{
+  "scope": "optional reviewed-only E2 extension of LYRA16 triples of length one/two, exponents 1,2,3, all state/terminal values in [1,255]; partial if any limit fires; includes both D signs; no hard-target coverage",
+  "mode": "family",
+  "family": {
+    "exponents": [
+      1,
+      2,
+      3
+    ],
+    "block_lengths": [
+      1,
+      2
+    ]
+  },
+  "max_state": 255,
+  "cap_mode": "uniform",
+  "terminal_canonical_cap": false,
+  "limits": {
+    "max_cases": 1728,
+    "max_pairs": 600000,
+    "max_roots": 2048,
+    "max_transitions": 200000,
+    "max_output_bytes": 32000000,
+    "max_state_bits": 512,
+    "max_exponent_sum": 4096,
+    "max_seconds": 300,
+    "heartbeat_pairs": 5000
+  }
+}

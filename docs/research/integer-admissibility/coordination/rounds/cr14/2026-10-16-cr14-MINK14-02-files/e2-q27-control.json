@@ -1,0 +1,194 @@
+{
+  "scope": "fixed OTTER14/27 saved Q27 one-row scalar nonclosing control; all 27 exponents and 24 fixed original integer starts preserved; 3 free singletons at phase positions 1,3,5; strict original canonical upper caps, uniform terminal bound 700. This is not a hard-target sample.",
+  "mode": "presets",
+  "cap_mode": "canonical",
+  "max_state": 700,
+  "terminal_canonical_cap": false,
+  "cases": [
+    {
+      "name": "Q27-free-1-3-5",
+      "source": "OTTER14/27 Q27 original vector and exponent word, blob d4af4b575bde75e64f0dba491e99dd1054781ed7; OTTER14/27 source; not newly constructed",
+      "cap_mode": "canonical",
+      "selected_joins": [
+        1,
+        3,
+        5
+      ],
+      "slots": [
+        {
+          "word": [
+            1
+          ],
+          "start": 7
+        },
+        {
+          "word": [
+            1
+          ],
+          "start": null
+        },
+        {
+          "word": [
+            1
+          ],
+          "start": 47
+        },
+        {
+          "word": [
+            1
+          ],
+          "start": null
+        },
+        {
+          "word": [
+            1
+          ],
+          "start": 107
+        },
+        {
+          "word": [
+            2
+          ],
+          "start": null
+        },
+        {
+          "word": [
+            2
+          ],
+          "start": 121
+        },
+        {
+          "word": [
+            1
+          ],
+          "start": 175
+        },
+        {
+          "word": [
+            1
+          ],
+          "start": 263
+        },
+        {
+          "word": [
+            1
+          ],
+          "start": 395
+        },
+        {
+          "word": [
+            2
+          ],
+          "start": 593
+        },
+        {
+          "word": [
+            3
+          ],
+          "start": 445
+        },
+        {
+          "word": [
+            1
+          ],
+          "start": 167
+        },
+        {
+          "word": [
+            1
+          ],
+          "start": 251
+        },
+        {
+          "word": [
+            2
+          ],
+          "start": 377
+        },
+        {
+          "word": [
+            1
+          ],
+          "start": 283
+        },
+        {
+          "word": [
+            2
+          ],
+          "start": 481
+        },
+        {
+          "word": [
+            2
+          ],
+          "start": 361
+        },
+        {
+          "word": [
+            1
+          ],
+          "start": 271
+        },
+        {
+          "word": [
+            1
+          ],
+          "start": 143
+        },
+        {
+          "word": [
+            1
+          ],
+          "start": 215
+        },
+        {
+          "word": [
+            1
+          ],
+          "start": 323
+        },
+        {
+          "word": [
+            4
+          ],
+          "start": 485
+        },
+        {
+          "word": [
+            3
+          ],
+          "start": 221
+        },
+        {
+          "word": [
+            1
+          ],
+          "start": 83
+        },
+        {
+          "word": [
+            3
+          ],
+          "start": 125
+        },
+        {
+          "word": [
+            2
+          ],
+          "start": 17
+        }
+      ]
+    }
+  ],
+  "limits": {
+    "max_cases": 1,
+    "max_pairs": 100000,
+    "max_roots": 2048,
+    "max_transitions": 100000,
+    "max_output_bytes": 8000000,
+    "max_state_bits": 512,
+    "max_exponent_sum": 4096,
+    "max_seconds": 300,
+    "heartbeat_pairs": 1000
+  }
+}

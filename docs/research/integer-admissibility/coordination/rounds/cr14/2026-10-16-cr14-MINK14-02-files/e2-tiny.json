@@ -1,0 +1,28 @@
+{
+  "scope": "independently declared all 27 ordered triples of singleton blocks, e in {1,2,3}, every intermediate/terminal odd state in [1,63]; not a genuine-cycle-covering population",
+  "mode": "family",
+  "family": {
+    "exponents": [
+      1,
+      2,
+      3
+    ],
+    "block_lengths": [
+      1
+    ]
+  },
+  "max_state": 63,
+  "cap_mode": "uniform",
+  "terminal_canonical_cap": false,
+  "limits": {
+    "max_cases": 27,
+    "max_pairs": 100000,
+    "max_roots": 2048,
+    "max_transitions": 100000,
+    "max_output_bytes": 8000000,
+    "max_state_bits": 512,
+    "max_exponent_sum": 4096,
+    "max_seconds": 300,
+    "heartbeat_pairs": 1000
+  }
+}
