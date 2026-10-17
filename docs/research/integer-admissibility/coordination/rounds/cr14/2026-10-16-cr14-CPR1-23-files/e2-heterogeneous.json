@@ -1,0 +1,34 @@
+{
+  "scope": "optional reviewed-only E2 extension of LYRA16 triples of length one/two, exponents 1,2,3, all state/terminal values in [1,255]; partial if any limit fires; includes both D signs; no hard-target coverage",
+  "mode": "family",
+  "family": {
+    "exponents": [
+      1,
+      2,
+      3
+    ],
+    "block_lengths": [
+      1,
+      2
+    ]
+  },
+  "max_state": 255,
+  "cap_mode": "uniform",
+  "terminal_canonical_cap": false,
+  "limits": {
+    "max_cases": 1728,
+    "max_pairs": 300000,
+    "max_roots": 2048,
+    "max_transitions": 150000,
+    "max_output_bytes": 32000000,
+    "max_state_bits": 512,
+    "max_exponent_sum": 4096,
+    "max_seconds": 60,
+    "heartbeat_pairs": 5000
+  },
+  "provenance": {
+    "original_config": "docs/research/integer-admissibility/coordination/rounds/cr14/2026-10-16-cr14-MINK14-02-files/e2-stress-proposal.json",
+    "sha256": "ae26f079703b368bd72f51400da24159ac21e1205a028159a2a1ef053a63a98d",
+    "change": "tighter computational ceilings only; finite population unchanged"
+  }
+}

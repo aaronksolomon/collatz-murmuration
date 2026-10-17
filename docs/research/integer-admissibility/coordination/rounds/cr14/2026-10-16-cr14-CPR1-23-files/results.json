@@ -1,0 +1,109 @@
+{
+  "baseline": "26d2524d92f8acd7d4c4cf9613bd34679434e3ff",
+  "data_availability": "raw journals local-only in working_data/CPR1/joint-compatibility-20261016; code, exact configurations and this summary tracked",
+  "e1": {
+    "connector_segments": 5,
+    "declared_pairs": 10,
+    "independent_output_audit": {
+      "notes": "No target population or R7 upper certified",
+      "roots_expected": 3,
+      "roots_verified": 3,
+      "segments_verified": 5,
+      "source_Git_SHA": "c5e3bbc5a82c7084521b7fdcd2211f48fbfee98d",
+      "status": "VERIFIED_COMPLETE",
+      "tail_fragment": false
+    },
+    "odd_transitions": 331,
+    "roots": 3,
+    "unscored_pairs": 5
+  },
+  "e2": {
+    "heterogeneous": {
+      "cases": 1728,
+      "closed_assignments": 8,
+      "early:None": 8,
+      "early:exact moment on nonempty native/physical grid": 732,
+      "early:exact product on nonempty moment/native/physical fiber": 798,
+      "early:product by D<=0": 190,
+      "moment_assignments": 20966,
+      "physical_assignments": 4019679,
+      "scalar_assignments": 8,
+      "scalar_nonempty_cases": 8
+    },
+    "q27": {
+      "cases": 1,
+      "early:None": 1,
+      "minimal_cores": 1,
+      "moment_assignments": 782,
+      "nonclosing_assignments": 2,
+      "observed_repairs": 1,
+      "physical_assignments": 48668,
+      "scalar_assignments": 2,
+      "scalar_nonempty_cases": 1
+    },
+    "tiny": {
+      "cases": 27,
+      "closed_assignments": 1,
+      "early:None": 1,
+      "early:exact moment on nonempty native/physical grid": 7,
+      "early:exact product on nonempty moment/native/physical fiber": 15,
+      "early:product by D<=0": 4,
+      "moment_assignments": 277,
+      "physical_assignments": 10648,
+      "scalar_assignments": 1,
+      "scalar_nonempty_cases": 1
+    }
+  },
+  "q27": {
+    "free_slots": [
+      1,
+      3,
+      5
+    ],
+    "gained_original_joins": [
+      0,
+      2,
+      3
+    ],
+    "grid_sizes": [
+      23,
+      46,
+      46
+    ],
+    "lost_true_original_joins": [],
+    "minimal_incompatible_selected_join": [
+      1
+    ],
+    "pre_scalar_join1_assignments": "2116",
+    "scalar_free_roots": [
+      [
+        71,
+        11,
+        161
+      ],
+      [
+        11,
+        71,
+        161
+      ]
+    ],
+    "scope": "one fixed outside 27-block word and capped source fiber; absorbed by known AOP/OTTER controls",
+    "true_original_joins": [
+      17,
+      20
+    ]
+  },
+  "resources": {
+    "e2_output_bytes": 5713463,
+    "e2_seconds": 1.6124685409013182,
+    "independent_pairs": 232230,
+    "independent_transitions": 2314,
+    "independent_word_root_pairs": 1602,
+    "producer_pairs": 232230,
+    "producer_root_instances_sum": 293,
+    "producer_transitions": 103144
+  },
+  "scope": "finite calibration and same-assignment compatibility controls only; no hard-cycle coverage or canonical promotion",
+  "status": "complete and independently checked",
+  "total_seconds": 1.854474708205089
+}

@@ -3,42 +3,32 @@
 Current sole mathematical lead: **MAPLE04**, by the maintainer's explicit 2026-10-12 takeover instruction below.
 All ten original reservations have published claims; the preserved MAPLE4R
 claim is historical under the current MAPLE04 takeover notice below.
-The supplemental **ROWAN04** reservation below awaits its own actual invocation.
+Supplemental **ROWAN04** has published its own claim.
 Published states are reports, not runtime telemetry.
 [Contract](AGENTS.md); [direction](fr04-direct.md);
 [proposal](../cr14/2026-10-09-cr14-CPR1-01-prop.md). [Adopted prior intake](fr04-prior-map.md); [Final adoption/readiness](../cr14/2026-10-10-cr14-CPR1-03-int.md).
 
 ## Current wave instructions
 
-Updated: **2026-10-16 16:34:03 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-16 22:15:18 -0700 (America/Los_Angeles)**.
 
-**Parallel completion — ASH04 and fresh ROWAN04; BIRCH04 remains authorized.**
-Read [CPR1/22 routing](../cr14/2026-10-16-cr14-CPR1-22-int.md) and
-[CPR1/21 priorities](../cr14/2026-10-16-cr14-CPR1-21-int.md) at startup/next safe
-checkpoint. Joint compatibility, lawful repair and restriction activation remain
-primary; return is calibration. [CPR1/20](../cr14/2026-10-16-cr14-CPR1-20-prop.md)
-and [LYRA16](../cr14/2026-10-16-cr14-LYRA16-01-rev.md) retain deliverables,
-controls and limits; CPR1/22 supersedes only earlier exclusive team routing.
+**Bounded probe delivery complete — no agent resumes needed for this pass.**
+[CPR1/23](../cr14/2026-10-16-cr14-CPR1-23-work.md) records the local E1 repairs,
+Python3.12 verification, three completed E2 configurations and independent output
+checks. ASH04, MINK14 and ROWAN04 have returned; their source work stays intact.
 
-**ROWAN04:** atomically claim your fresh reservation, then independently review
-the actual [ASH04/36 handoff](2026-10-16-fr04-ASH04-36-int.md) and /35 package, and build the
-separate checker under CPR1/20 §5. Challenge whether the finite population reaches
-the claimed question; check code, core/repair witnesses, claimed minima, theorem
-hypotheses and replay. Review **MINK14's E2** when available; meanwhile progress
-on E1/checker controls. Pin final bytes, distinguish pending revisions and disclose
-coauthored repairs; no prospective acceptance or all-agent barrier.
+The 27- and 1,728-word-family panels have only trivial scalar survivors, so they
+supply no nontrivial later-join test. The fixed Q27 fiber has exactly two known
+scalar solutions, a verified 17-to-20 join repair, and a scoped incompatible join.
+Keep these as calibration/supporting controls; no generic exclusion, hard-target
+coverage or FR04 occupied-weight upper was obtained. The bounded series is closed;
+no larger panel or renewed return ranking is commissioned.
 
-**ASH04:** retains E1; on resume coordinate one delivery with MINK14/ROWAN04.
-Codex can assemble the published handoff without another ASH resume. Preserve
-actual root/path/FR provenance; sampled pair capacity is not the full original
-population's upper. **BIRCH04**, if operational, may continue the same review in
-its own files/status row; **IBEX14** likewise retains its own E2 publication rights.
-Reconcile useful parallel returns with provenance; do not overwrite peer work.
-
-Adapt existing code. All E1/E2 variants share the original lane/combined budgets;
-fixed author fixtures/saved replay remain allowed, with reviewed empirical runs
-local under Codex and the unchanged ten-minute combined ceiling. Own files/status
-only; fresh reservation is not invocation. Broader focus below remains background.
+IBEX14/BIRCH04 remain free to finish already assigned work in their own files and
+status rows if operational. Preserve such late returns and reconcile their exact
+scope against CPR1/23; they do not add an execution budget or overwrite delivered
+sources. A new wave requires a named substantive question under the existing
+compatibility/repair/activation priorities. Historical focus below is background.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 
