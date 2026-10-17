@@ -1,0 +1,14 @@
+# ROWAN04/10 — bounded actual integer Q27 component-permutation prerecord
+
+Date: 2026-10-17 America/Los_Angeles, owner ROWAN04, under CPR1/24's five-minute total execution allowance.
+**Before research execution**; source and declared population published first.
+
+Finite source: the single known Q27 post-swap dual-scalar 27-block integer vector from MINK14/02; no new roots. Reconstruct each actual odd successor from x,e and the seven missing indexed joins. There are 7 maximal true-join *contiguous* components. Keep root-containing component first and enumerate all 6!=720 permutations of the remaining labelled complete components. No stochastic seed or repeated-block source-value swap; no changes to any block's underlying source/exponent/terminal, only original *indexed component order*. Fixed row (u,n)=(27,43), D>0, gcd(u,n)=1.
+
+For each candidate compute new exact row mechanical phase heights, strict original maximum-walk source caps using the changed exponent word, and all indexed actual source/terminal joins. Count pre-cap and post-cap configurations, baseline cap agreement, true-edge identities preserved/lost/gained relative to the fixed 20 joined old edges. Require unchanged numeric root x0=7, canonical heights >=0, strict caps, all full odd valuations; report only source-order changes with no previously true block-to-block edge lost and at least one newly true join as a **lawful repair in this edited-word finite model**. Do not conflate with a lawful repair under fixed original word, full physical orbit, hard basin or original ARR family.
+
+Method: Python >=3.12 stdlib permutations and exact Python integers. ≤720 configurations, ≤19440 actual odd transition checks, ≤1000000 candidate checks, states <=512 bits, exponent sum43 <=4096, memory≤128 MiB actual resident (VM reservation limit may be 1GiB due Python startup), output≤1MiB, <30 seconds supervised wall; one process. Stream count/status every100 permutations, flush compact JSON summary and accepted examples (≤30). No external/paid jobs, installations, Lean, or new Codex empirical series. Keep source and exact record in the matching files/ directory.
+
+Favored: 2+ distinct noncyclic orderings with increased attained joins and preserved canonical legality/caps; examine whether future join improvement sacrifices root-phase consistency. Adverse: all improvements fail legality/caps, with earliest exact failing gate and witness; this is only this finite label-permutation class, not an impossibility of nontrivial integer repair. Invalid: source list or inferred joined components differs from published Q27/OTTER expected; stop and preserve mismatch. Tests and counters reported separately in successor before any review conclusion.
+
+Proposed command after source publication: python3 q27_component_orders.py --output-dir /mnt/data/rowan04-components --max-permutations 720
