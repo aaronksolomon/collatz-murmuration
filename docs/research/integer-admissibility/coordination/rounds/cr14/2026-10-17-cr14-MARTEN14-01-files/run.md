@@ -115,3 +115,69 @@ One checkpoint per completed candidate. Store exact counters,
 accepted controls, strongest admitted witnesses and nonfiring
 branches as durable JSON; stop on any failed invariant. No
 automatic reroot or further permutation generation beyond 720.
+
+
+## Actual completed run 2 — seven original components, all anchored orders
+
+**Executed 2026-10-17 (America/Los_Angeles):** Python3.13.5,
+Git source blob \`35cb5f2fb5ad63da7d1840637e8ebda44e5bb111\`,
+local executed source SHA-256
+\`aa5c0c429ea3c17c9876192075a4820e527a67d89938897a688a4e3d61ddcfdd\`.
+Direct ordinary-integer replay, exit0. Exactly 720 scored
+assignments and 19,467 checked odd transitions including 27
+original control, all scalar/native asserted. Script body 0.022805
+seconds. Full local output \`/mnt/data/marten14/seams720.json\`
+size 119,186 bytes, SHA-256
+\`d4872430b605426e59b8443aeeeb8972eaacb320eeec4a2722a8d177def60f5a\`.
+Its [tracked complete-category summary](seams720-summary.json)
+records all six join/legality/cap categories and the four exactly
+cap-admitted rooted word orders. Canonical legal 175/720,
+canonical cap 4/720 (all 20 joins), zero cap-admitted 21-join
+or 22-join cases; 29 legal (but uncapped) 21-join removal controls.
+No source, run or word change occurred during execution.
+Total scored runs 1+2: 744; total checked odd transitions:
+20,142. Harmless Python bootstrap stderr warmup occurred
+before script, with successful return code and asserted results.
+All empirical statements are author-only until independent replay.
+
+## Bounded run 3 prerecord — split C at an observed 21-join cap failure
+
+**Declared and recorded before execution.** The 720 family has
+29 legal 21-join but no cap-accepted repair. Example
+\`AGBCDEF\` first cap failure occurs at phase 10, within
+original C=(7,..,15). Change the edit class **only** by splitting
+that path at the failure boundary into C1=(7,8),
+C2=(9,..,15), preserving all immutable native
+(exponent,source,terminal) triples and exact scalar inventories.
+With A=(0,1) first and seven components
+B,C1,C2,D,E,F,G freely ordered, check EXACTLY 7!=5,040
+candidate rooted words once; original baseline remains control.
+No new source optimization, no deletion of original data,
+no padding, no all-word/cycle claim.
+
+Predictions/falsifiers: baseline 20-join cap pass must replay,
+and every candidate's join count must equal
+19 (true internal joins) plus three indicators for contiguous
+A->G, F->B, C1->C2. Some orders may make 21 or 22 indexed
+joins; if at least one makes 21+ with strict canonical legality
+and caps, publish its full rooted word/states, exact joins,
+physical costs and missing target gates and compare against
+7-component impossibility. If zero 21+ cap survives, report
+first failing phase and a precise delimited no-go for this
+split architecture, and move on rather than more blind
+permutation growth.
+
+[Source to execute](marten_q27_split_c.py), planned command
+\`python3 marten_q27_split_c.py split5040.json\`. No installations,
+network, Lean, external/paid tools. Python3 standard library
+and imported *unchanged* \`marten_q27_paths.py\`.
+This run ceiling: at most 5,040 scored + 1 control,
+136,107 ordinary odd transitions,
+state bits <=512, word sum43 <=4096, 15sec script wall,
+64MiB memory, output <=1MiB. Across entire MARTEN14
+CPR1/24 activation including runs1–2, max ~5,785 scored,
+<157,000 checked odd transitions, <5min; global per-agent
+ceilings unchanged. Record counts, distinct cap-admitted
+exact witnesses, all strongest joins, first failure, and
+SHA-256 of output. Checkpoint each completed candidate.
+Stop on any invariant failure; no adaptive enlargement.
