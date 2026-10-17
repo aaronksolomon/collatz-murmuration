@@ -181,3 +181,53 @@ ceilings unchanged. Record counts, distinct cap-admitted
 exact witnesses, all strongest joins, first failure, and
 SHA-256 of output. Checkpoint each completed candidate.
 Stop on any invariant failure; no adaptive enlargement.
+
+
+## Run 3 attempt 1 — resource-limited failure before evidence output
+
+The original preregistered source
+[marten_q27_split_c.py](marten_q27_split_c.py), Git blob
+\`ac9902c873e663b421f01305ca3084a72a978bfa\`,
+matched the executed local Git blob hash. Python3.13.5, command
+\`ulimit -v 65536; timeout 15s python3 marten_q27_split_c.py split5040.json\`
+failed with \`MemoryError\` while \`json.dumps(result, sort_keys=True,
+indent=2)\` serialized the accumulated 5,040 records, **after** all
+candidate loops. It returned exit code 1, no durable result file
+was created, and no success counts from the failed attempt are
+adopted as run outcomes. Conservatively charge all 5,040
+candidate checks and 136,107 odd transitions inclusive control
+against the CPR1/24 aggregate allowance. The source did not
+fail a mathematical invariant; this is an engineering/runtime
+failure, not evidence for or against a repair witness.
+The 64-MiB ceiling, 15-s timeout and original 5,040-item
+scientific selection remain unchanged for the retry.
+
+### Correction and prerecord before run 3 attempt 2
+
+Do not mutate the executed source. A corrected successor
+[marten_q27_split_c_v2.py](marten_q27_split_c_v2.py)
+streams a compact one-line result for **each** completed original
+candidate immediately to a small JSONL journal
+\`split5040.json.journal.jsonl\`, flushing after each row.
+It keeps in memory only six-category counters and bounded
+high-join/cap witness lists (at most 12 each); the final output
+\`split5040.json\` contains only summary and selected exact
+full source/word witnesses, not 5,040 large Python dicts.
+Exact same 7! selections, original source states, numerical
+predicates, native valuations, baseline control and cap rule.
+Before execution verify *both* corrected and imported source
+Git blobs. No new candidate or domain is added and no previous
+false conclusion is retained.
+
+Run \`ulimit -v 65536; timeout 15s python3
+marten_q27_split_c_v2.py split5040.json\`, same 64-MiB
+RAM, 15s wall, <=1MiB **combined** JSON+JSONL and 512-bit
+states. Conservatively cumulative through attempt2:
+744 earlier successes + 5,040 aborted + 5,040 retry
+= 10,824 scored; 20,142 earlier transitions + 136,107
+aborted + 136,107 retry = 292,356 checked odd
+transitions. All remain below standing 5min/1m/2m/1GiB
+limits. If any journal/output exceeds the cap or the
+script exits nonzero, preserve status as failure,
+not as a valid finite certificate. The retained journal
+makes future interruption/counter reporting explicit.
