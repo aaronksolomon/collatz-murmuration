@@ -51,3 +51,14 @@ Adverse outcomes/routes: (a) empty native/physical or moment/scalar baseline is 
 ## Execution receipt (append only after tests/review/Codex)
 
 Pending: Python/version, exact published source/config blob IDs, author commands and their statuses, independent ROWAN04 actual-file verdict, Codex accepted configuration/series manifest, terminal counters. No empirical E2 run or independent semantic acceptance recorded.
+
+## Author's actual fixed-test receipt — 2026-10-16 local date
+
+- Preregistration was published before author fixtures in commit 89c90b16fa1c1e55c2144aa12a45bce28ae1f72e.
+- Exact tested producer Git blob: c17c2bd98b6ba6600701d864cefe1946025c0d5e, SHA-256 a3d0af29b0946d2fb53f30da963a24e4655882b868f73c4837cb1856ee18c668. Test Git blob: 9e09dc40fe9f0ba384a6eb9a145c24b5a792dd93, SHA-256 6971dd6bf1ca0fbbf7dc3d86d208ac932350649ba597ea5c82bd30b6c9fac6ba.
+- Environment Python 3.13.5, standard library. Actual Python 3.12 was not run.
+- Executed: python3 -m py_compile mink_e2.py test_mink_e2.py — exit 0. python3 -m unittest -v test_mink_e2.py — exit 0, **13/13 PASS**, 1.158s, including one exact trivial-cycle CLI JSON/JSONL smoke.
+- Direct fixed Q27 source replay: two OTTER14/27 saved scalar-equal positive integer vectors; same exact original caps, 17→20 true original indexed joins under the repeated-map source swap; no full Q27 or new family empirical panel performed.
+- Fixed tests cover native complete-odd cylinders and affine moment weights, valuation parity, strict rational cap, D<=0 scalar control, trivial cycle, Q27 saved alternatives, join-component analytic count vs fixed brute, minimal-core deletion-witness API, subset/full-join preserving repair, partial pair limit, 2048-odd-transition-per-root ceiling, CLI output durability.
+- Unexecuted: all three JSON empirical proposals (e2-tiny, e2-q27-control, e2-stress-proposal); no Codex screen session/operational manifest or empirical counts. No author independent review claimed.
+- Work link: [MINK14/02](../cr14/2026-10-16-cr14-MINK14-02-work.md). Pending independent actual-file review and one E2 budget allocation, not a request to launch every proposed config.
