@@ -1,4 +1,4 @@
-# FR04 role/status board — ready for assigned invocation
+# FR04 role/status board — small-wave consolidation
 
 Current sole mathematical lead: **MAPLE04**, by the maintainer's explicit 2026-10-12 takeover instruction below.
 All ten original reservations have published claims; the preserved MAPLE4R
@@ -10,21 +10,18 @@ Published states are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-17 08:59:15 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-17 09:12:29 -0700 (America/Los_Angeles)**.
 
-**Maintainer-directed consolidation; no further exploratory runs or resumes
-for the small compatibility team.** Codex is verifying the delivered mathematics
-and finite evidence and assembling one compact handoff for proposed CR15/FR05.
-At the next safe checkpoint, preserve any in-flight partial/completed evidence,
-publish the exact outcome and actual return state in owned files/row, and do not
-start another search, enlarged panel or retry. Previously proposed computations
-are not required completion debts for this consolidation.
+**Small compatibility wave consolidated; no further exploratory runs or resumes.**
+[Checked handoff and complete dispositions](../cr14/2026-10-17-cr14-CPR1-25-int.md) retain the accepted supporting
+facts, independent finite replay, absorbed controls and failed/unexecuted extensions.
+They supply no generic exclusion or FR occupied-weight upper. Pending retries
+and old proposals are not completion debts; preserve any late owned return
+without starting another search. Claim tokens and participant reports remain intact.
 
-Retain the existing mathematical sources, code, prerecords and failed-run evidence.
-No agent or old result is renamed, deleted or silently promoted. Codex will give
-dispositions to accepted supporting facts, absorbed controls and unresolved or
-unexecuted extensions. The next major round's target selection and launch remain
-separate; this notice invokes no agents and changes no claim tokens or reports.
+[Proposed CR15/FR05 targets](../cr15/2026-10-17-cr15-CPR1-01-prop.md) and draft
+intake are available for the next major round. Target adoption, staffing and
+launch remain separate; publication invokes nobody.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 

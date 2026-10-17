@@ -1,0 +1,255 @@
+{
+  "checks": {
+    "components": {
+      "admitted": [
+        {
+          "bad": [
+            1,
+            6,
+            15,
+            18,
+            22,
+            25,
+            26
+          ],
+          "order": "ABCDEFG",
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1,
+            1,
+            1,
+            2,
+            3,
+            1,
+            1,
+            2,
+            1,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            4,
+            3,
+            1,
+            3,
+            2
+          ]
+        },
+        {
+          "bad": [
+            1,
+            6,
+            15,
+            18,
+            22,
+            23,
+            26
+          ],
+          "order": "ABCDEGF",
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1,
+            1,
+            1,
+            2,
+            3,
+            1,
+            1,
+            2,
+            1,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            4,
+            2,
+            3,
+            1,
+            3
+          ]
+        },
+        {
+          "bad": [
+            1,
+            6,
+            15,
+            18,
+            19,
+            23,
+            26
+          ],
+          "order": "ABCDGEF",
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1,
+            1,
+            1,
+            2,
+            3,
+            1,
+            1,
+            2,
+            1,
+            2,
+            2,
+            1,
+            2,
+            1,
+            1,
+            1,
+            4,
+            3,
+            1,
+            3
+          ]
+        },
+        {
+          "bad": [
+            1,
+            6,
+            15,
+            16,
+            19,
+            23,
+            26
+          ],
+          "order": "ABCGDEF",
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1,
+            1,
+            1,
+            2,
+            3,
+            1,
+            1,
+            2,
+            1,
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            4,
+            3,
+            1,
+            3
+          ]
+        }
+      ],
+      "counts_joins_legality_cap": {
+        "20/0/0": 358,
+        "20/1/0": 142,
+        "20/1/1": 4,
+        "21/0/0": 163,
+        "21/1/0": 29,
+        "22/0/0": 24
+      },
+      "first_encountered_failure": {
+        "admitted": 4,
+        "cap": 692,
+        "height": 24
+      },
+      "five_chain_orders": 24,
+      "five_chain_rotation_checks": 648,
+      "fixed_inventory_max_joins": 22,
+      "height_legal_improving": 29,
+      "raw_improving": 216,
+      "seven_orders": 720
+    },
+    "four_sources": {
+      "cases": [
+        {
+          "free": [
+            1,
+            3,
+            5,
+            6
+          ],
+          "grid_sizes": [
+            23,
+            46,
+            46,
+            46
+          ],
+          "survivors": 4
+        },
+        {
+          "free": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "grid_sizes": [
+            23,
+            46,
+            92,
+            46
+          ],
+          "survivors": 4
+        },
+        {
+          "free": [
+            1,
+            3,
+            5,
+            7
+          ],
+          "grid_sizes": [
+            23,
+            46,
+            46,
+            92
+          ],
+          "survivors": 4
+        }
+      ],
+      "method": "three-root enumeration, fourth eliminated by moment",
+      "root_triples": 194672
+    },
+    "moment_neutral_pairs": {
+      "B_options": 30,
+      "four_A_subsets": 487635,
+      "hits": []
+    }
+  },
+  "progress": {
+    "check": "moment_neutral_pairs",
+    "completed_units": 480000
+  },
+  "seconds": 2.5858932081609964,
+  "source_baseline": "e09aad84c",
+  "status": "complete",
+  "verifier_sha256": "a1292d3f64af14f6554f100498a03c53b936f32f537355c7f4daee315b7da3ea"
+}
