@@ -13,15 +13,18 @@ then [direction](cr14-direct.md), [prior map](cr14-prior-map.md) and
 [board](cr14-role-status.md). On resume read relevant changes; do not repeat
 unchanged intake. Assigned fresh chats require their own actual invocation.
 
-The board may add maintainer-authorized supplemental reservations. For the
-current bounded probe assignment, [CPR1/22](2026-10-16-cr14-CPR1-22-int.md)
-supersedes historical fixed-roster routing; follow the board's current wave.
+The board may add maintainer-authorized supplemental reservations. The current
+family-construction assignment [CPR1/24](2026-10-17-cr14-CPR1-24-prop.md) names
+fresh lead MARTEN14 with continuing MINK14/ROWAN04 and supersedes the older
+probe roster/execution routing for this task; follow the board's current wave.
 
 ## Local identity, lead and scope
 
-Ten fresh animal/iteration names are reserved; sole mathematical lead:
-**OTTER14**. The maintainer assigns fresh chats; returning lineages retain their
-established ID. Names/tokens cannot be inherited from earlier round files.
+The ten original animal/iteration names and later supplemental reservations
+retain their claims. Original round lead: **OTTER14**; sole lead for the current
+focused wave: **MARTEN14**, under CPR1/24. The maintainer assigns fresh chats;
+returning lineages retain their established ID. Names/tokens cannot be inherited
+from earlier round files.
 Follow the shared atomic claim/publication rules, exact claim/status markers,
 owned writes and successor numbering. Unclaimed reservations are not participants.
 

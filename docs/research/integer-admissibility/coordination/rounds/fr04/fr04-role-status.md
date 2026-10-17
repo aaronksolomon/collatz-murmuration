@@ -10,25 +10,32 @@ Published states are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-16 22:15:18 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-17 07:46:26 -0700 (America/Los_Angeles)**.
 
-**Bounded probe delivery complete — no agent resumes needed for this pass.**
-[CPR1/23](../cr14/2026-10-16-cr14-CPR1-23-work.md) records the local E1 repairs,
-Python3.12 verification, three completed E2 configurations and independent output
-checks. ASH04, MINK14 and ROWAN04 have returned; their source work stays intact.
+**Find a nontrivial integer family with genuine repair freedom:**
+[CPR1/24](../cr14/2026-10-17-cr14-CPR1-24-prop.md).
+Launch fresh **MARTEN14** in CR14 as this wave's sole mathematical lead; resume
+only the recent **MINK14** (independent construction/code) and **ROWAN04**
+(independent family/scope review, working from FR04). All three attempt the same
+question with fluid roles; no older-thread resume or waiting barrier is needed.
+Publication reserves/assigns work and invokes nobody; existing status rows remain
+last author reports. MARTEN14 must make a fresh atomic claim before research.
 
-The 27- and 1,728-word-family panels have only trivial scalar survivors, so they
-supply no nontrivial later-join test. The fixed Q27 fiber has exactly two known
-scalar solutions, a verified 17-to-20 join repair, and a scoped incompatible join.
-Keep these as calibration/supporting controls; no generic exclusion, hard-target
-coverage or FR04 occupied-weight upper was obtained. The bounded series is closed;
-no larger panel or renewed return ranking is commissioned.
+Construct a declared family of actual positive odd integer blocks that jointly
+pays moment/product balance and retained indexed joins, with meaningful choices
+beyond known swaps. Show nonemptiness and explain remaining freedom before
+proposing a census; then test what repairing another join changes elsewhere.
+A scoped obstruction to such a family is equally useful. Prune absorbed controls,
+consolidate the strongest candidates in MARTEN14's owned map, and independently
+audit actual witnesses and claimed repair coverage. Methods stay open, including
+bounded preregistered witness-directed experiments under CPR1/24; no Lean checks.
 
-IBEX14/BIRCH04 remain free to finish already assigned work in their own files and
-status rows if operational. Preserve such late returns and reconcile their exact
-scope against CPR1/23; they do not add an execution budget or overwrite delivered
-sources. A new wave requires a named substantive question under the existing
-compatibility/repair/activation priorities. Historical focus below is background.
+[CPR1/23](../cr14/2026-10-16-cr14-CPR1-23-work.md) closes the previous pilot and
+supersedes old pending-test/review requests in participant rows: short-block
+panels had only trivial scalar survivors; Q27 retained two known alternatives.
+Those controls supply no general exclusion or FR occupied-weight upper. Follow
+the new assignment's nonfiring/obstruction branches; do not merely enlarge the
+old panels. Preserve late IBEX14/BIRCH04 owned returns without depending on them.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 
