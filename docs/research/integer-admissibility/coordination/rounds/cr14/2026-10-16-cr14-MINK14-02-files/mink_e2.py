@@ -195,8 +195,8 @@ def validation(case: dict, cfg: dict, lim: Limits):
         raise ValueError('every slot needs a word')
     exps = tuple(e for s in slots for e in s['word'])
     u, n = len(exps), sum(exps)
-    if n > lim.max_exponent_sum or n > lim.max_state_bits:
-        raise ValueError('exponent/bit budget exceeded')
+    if n > lim.max_exponent_sum:
+        raise ValueError('exponent-sum budget exceeded')
     dd = (1 << n) - 3 ** u
     caps = bounds_for_case(case, cfg)
     blocks = [block(tuple(s['word'])) for s in slots]
@@ -234,7 +234,9 @@ def validation(case: dict, cfg: dict, lim: Limits):
     return {'name': case['name'], 'source': case.get('source'), 'slots': slots, 'blocks': blocks,
             'free': free, 'grids': selections, 'n': n, 'u': u, 'D': dd, 'caps': caps,
             'fixed_delta': fixed_delta, 'fixed_start_prod': fixed_start_prod,
-            'fixed_terminal_prod': fixed_terminal_prod, 'chosen': chosen}
+            'fixed_terminal_prod': fixed_terminal_prod, 'chosen': chosen,
+            'max_state': cfg['max_state'], 'terminal_canonical_cap': cfg.get('terminal_canonical_cap', False),
+            'positions': positions}
 
 
 def witness(instance: dict, choices: list[Choice], mask: int) -> dict:
@@ -264,6 +266,99 @@ def activation(instance: dict, row: dict) -> dict:
             'full_labeled_criterion_activated': units and margin >= 0 and len(set(residues)) == 3 and receiver_paid}
 
 
+def ceil_div(x: int, d: int) -> int:
+    if d <= 0:
+        raise ValueError('positive divisor required')
+    return -((-x) // d)
+
+
+def join_components(size: int, active: set[int]) -> tuple[list[list[int]], bool]:
+    """Cyclic directed path components of the exact active indexed joins."""
+    if size <= 0 or any(j < 0 or j >= size for j in active):
+        raise ValueError('invalid cyclic join labels')
+    if len(active) == size:
+        return [list(range(size))], True
+    paths = []
+    for start in range(size):
+        if (start - 1) % size in active:
+            continue
+        path = [start]
+        while path[-1] in active:
+            path.append((path[-1] + 1) % size)
+        paths.append(path)
+    assert len({j for path in paths for j in path}) == size
+    return paths, False
+
+
+def component_cylinder(instance: dict, chain: list[int], closes: bool = False) -> dict:
+    """Closed-form native-cylinder/interval count, WITHOUT scalar coupling.
+
+    The true indexed joins concatenate a component into one complete odd
+    itinerary. Positivity and every phase/fixed-source/terminal cap pull back
+    to an integral interval on its first source, then the one native class
+    intersects that interval exactly (LYRA16 component null).
+    """
+    slots, blocks, caps = instance['slots'], instance['blocks'], instance['caps']
+    complete = block(tuple(e for i in chain for e in blocks[i].word))
+    lo, hi = 1, instance['max_state']
+    a, b, p = 1, 0, 1
+    for i in chain:
+        fixed = slots[i].get('start')
+        if fixed is not None:
+            numer = p * fixed - b
+            value, rem = divmod(numer, a)
+            if rem:
+                return {'count': '0', 'interval': None, 'native': complete.native,
+                        'modulus': complete.modulus, 'cause': 'inconsistent fixed source'}
+            lo = max(lo, value)
+            hi = min(hi, value)
+        for j, exp in enumerate(blocks[i].word):
+            upper = caps[instance['positions'][i] + j]
+            lo = max(lo, ceil_div(p - b, a))
+            hi = min(hi, (p * upper - b) // a)
+            a, b, p = 3 * a, 3 * b + p, p << exp
+    last = chain[-1]
+    final_phase = (instance['positions'][last] + len(blocks[last].word)) % len(caps)
+    terminal_bound = (caps[final_phase] if instance['terminal_canonical_cap']
+                      else instance['max_state'])
+    lo = max(lo, ceil_div(p - b, a))
+    hi = min(hi, (p * terminal_bound - b) // a)
+    if closes:
+        # Every cyclic join, including the last-to-first one, is imposed.
+        den = p - a
+        if den <= 0 or b % den:
+            return {'count': '0', 'interval': None, 'native': complete.native,
+                    'modulus': complete.modulus, 'cause': 'positive periodic-root/denominator failure'}
+        root = b // den
+        lo = max(lo, root)
+        hi = min(hi, root)
+    if hi < lo:
+        count = 0
+        k0 = None
+    else:
+        k0 = max(0, ceil_div(lo - complete.native, complete.modulus))
+        k1 = (hi - complete.native) // complete.modulus
+        count = max(0, k1 - k0 + 1)
+    return {'count': str(count), 'interval': [lo, hi], 'native': complete.native,
+            'modulus': complete.modulus, 'first_root': complete.native + k0 * complete.modulus if count else None,
+            'cause': None if count else 'empty capped native cylinder'}
+
+
+def analytic_components(instance: dict) -> dict:
+    """All proper join subsets before product/moment; no marginal multiplication after scalars."""
+    joins = instance['chosen']
+    n = len(instance['slots'])
+    output = {}
+    for mask in range(1 << len(joins)):
+        active = {j for bit, j in enumerate(joins) if mask & (1 << bit)}
+        paths, closes = join_components(n, active)
+        entries = [{'slots': path, **component_cylinder(instance, path, closes=closes)} for path in paths]
+        output[str(mask)] = {'count': str(prod(int(e['count']) for e in entries)),
+                             'component_counts': entries,
+                             'scope': 'native, fixed-source, physical windows, selected joins only; no scalar coupling'}
+    return output
+
+
 def subset_results(counts: Counter[int], representatives: dict[int, dict], chosen: list[int]):
     length = len(chosen)
     feasibility = {}
@@ -290,12 +385,13 @@ def observed_repair(representatives: dict[int, dict]) -> dict:
     for m, from_w in representatives.items():
         for mm, to_w in representatives.items():
             gain = mm.bit_count() - m.bit_count()
-            if gain <= 0:
+            if gain <= 0 or (m & mm) != m:
                 continue
             before, after = from_w['source_roots'], to_w['source_roots']
             changed = [i for i, (x, y) in enumerate(zip(before, after)) if x != y]
             if changed:
                 options.append({'old_mask': m, 'new_mask': mm, 'added_joins': gain,
+                                'preserved_join_mask': m, 'newly_satisfied_bits': mm ^ m,
                                 'changed_blocks': changed, 'changed_count': len(changed),
                                 'largest_abs_root_shift': max(abs(after[i] - before[i]) for i in changed),
                                 'before': before, 'after': after, 'cost_status': 'observed representatives only'})
@@ -322,6 +418,8 @@ def run_case(instance: dict, lim: Limits, emit_survivor) -> dict:
            'grid_sizes': [len(grid) for grid in grids],
            'physical_assignments': str(prod(len(grid) for grid in grids)),
            'method': 'third native index eliminated by exact first moment'}
+    row['analytic_component_counts'] = analytic_components(instance)
+    assert int(row['analytic_component_counts']['0']['count']) == int(row['physical_assignments'])
     if any(not g for g in grids):
         row.update(status='complete; empty physical/native grid', earliest_empty='native/physical')
         return row
@@ -348,6 +446,8 @@ def run_case(instance: dict, lim: Limits, emit_survivor) -> dict:
                 break
             lim.pairs += 1
             checked += 1
+            if lim.pairs % lim.heartbeat_pairs == 0:
+                print(f"heartbeat case={instance['name']} pairs={lim.pairs} moments={moment_count} scalars={scalar_count}", flush=True)
             k_num = -const - h0 * c0.k - h1 * c1.k
             if k_num % h2:
                 continue
@@ -374,8 +474,6 @@ def run_case(instance: dict, lim: Limits, emit_survivor) -> dict:
                 indexed_all += 1
             emit_survivor({'case': instance['name'], 'roots': starts, 'mask': mask,
                            'bad_join_indices': exact['bad_join_indices']})
-            if lim.pairs % lim.heartbeat_pairs == 0:
-                print(f"heartbeat case={instance['name']} pairs={lim.pairs} scalars={scalar_count}", flush=True)
         if truncated:
             break
     row.update(status='partial; budget/stop' if truncated else 'complete',
@@ -467,6 +565,8 @@ def main():
             summary['error'] = stop_reason
         finally:
             summary['status'] = 'partial' if stop_reason else 'complete'
+            summary.update(pair_trials=lim.pairs, forward_transitions=lim.transitions,
+                           root_instances=len(lim.roots), output_bytes=bytes_out)
             summary['stop_reason'] = stop_reason
             summary['elapsed_seconds'] = time.monotonic() - lim.start
             atomic_json(out / 'summary.json', summary)
