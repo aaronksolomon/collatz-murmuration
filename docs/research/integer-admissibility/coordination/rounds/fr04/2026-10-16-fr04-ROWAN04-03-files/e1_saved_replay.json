@@ -1,0 +1,129 @@
+{
+  "reviewer": "ROWAN04",
+  "date": "2026-10-16",
+  "mode": "fixed tracked saved-witness exact BigInt replay only",
+  "environment": "V8 isolate BigInt (GitHub connector JS execution, not Python3.12 producer run)",
+  "witness_blob_sha": "c5e3bbc5a82c7084521b7fdcd2211f48fbfee98d",
+  "roots_verified": 3,
+  "odd_steps_verified": 331,
+  "scored_connector_segments": 5,
+  "declared_connector_segments": 10,
+  "first_failure_checks": "3/3 matched original source metadata",
+  "all_scored_pair_words_gap_clock_and_affine": true,
+  "records": [
+    {
+      "seed_id": "P0108",
+      "root": "28620478945370358832123",
+      "valid_full_valuations": 108,
+      "first_necessary_failure": {
+        "phase": 108,
+        "reason": "height_or_floor_or_minimum",
+        "height": -2,
+        "state": "8083196881329759380875"
+      },
+      "total_saved_pairs": 1,
+      "first_two_pairs": [
+        {
+          "cut_start_phase": 90,
+          "cut_end_phase": 98,
+          "upstream_packet_source_phase": 88,
+          "ell": 1,
+          "gap": 8,
+          "return": "-2831661319960679679854328",
+          "C": "10865",
+          "D": "517727",
+          "saved_clock_matches": true,
+          "terminal_following_exponent_one": true
+        }
+      ],
+      "unscored_declared_pairs": 0,
+      "original_ARR_selection": "UNOBSERVED",
+      "full_S129_license": "UNOBSERVED",
+      "cyclic_closure": "UNOBSERVED"
+    },
+    {
+      "seed_id": "P0149",
+      "root": "22452399238371927284731",
+      "valid_full_valuations": 99,
+      "first_necessary_failure": {
+        "phase": 99,
+        "reason": "height_or_floor_or_minimum",
+        "height": -2,
+        "state": "10556687321577954452989"
+      },
+      "total_saved_pairs": 3,
+      "first_two_pairs": [
+        {
+          "cut_start_phase": 68,
+          "cut_end_phase": 79,
+          "upstream_packet_source_phase": 66,
+          "ell": 1,
+          "gap": 11,
+          "return": "-8187863643852022497156804",
+          "C": "451195",
+          "D": "871429",
+          "saved_clock_matches": true,
+          "terminal_following_exponent_one": true
+        },
+        {
+          "cut_start_phase": 81,
+          "cut_end_phase": 85,
+          "upstream_packet_source_phase": 79,
+          "ell": 1,
+          "gap": 4,
+          "return": "-1576275867062379139415192",
+          "C": "157",
+          "D": "431",
+          "saved_clock_matches": true,
+          "terminal_following_exponent_one": true
+        }
+      ],
+      "unscored_declared_pairs": 1,
+      "original_ARR_selection": "UNOBSERVED",
+      "full_S129_license": "UNOBSERVED",
+      "cyclic_closure": "UNOBSERVED"
+    },
+    {
+      "seed_id": "P0112",
+      "root": "28086369906650861427707",
+      "valid_full_valuations": 124,
+      "first_necessary_failure": {
+        "phase": 124,
+        "reason": "height_or_floor_or_minimum",
+        "height": -1,
+        "state": "20352700921466166755923"
+      },
+      "total_saved_pairs": 6,
+      "first_two_pairs": [
+        {
+          "cut_start_phase": 58,
+          "cut_end_phase": 62,
+          "upstream_packet_source_phase": 56,
+          "ell": 1,
+          "gap": 4,
+          "return": "-584408932950327336820332",
+          "C": "133",
+          "D": "175",
+          "saved_clock_matches": true,
+          "terminal_following_exponent_one": true
+        },
+        {
+          "cut_start_phase": 75,
+          "cut_end_phase": 81,
+          "upstream_packet_source_phase": 71,
+          "ell": 1,
+          "gap": 6,
+          "return": "-4238137472959804179619920",
+          "C": "1805",
+          "D": "1319",
+          "saved_clock_matches": true,
+          "terminal_following_exponent_one": true
+        }
+      ],
+      "unscored_declared_pairs": 4,
+      "original_ARR_selection": "UNOBSERVED",
+      "full_S129_license": "UNOBSERVED",
+      "cyclic_closure": "UNOBSERVED"
+    }
+  ]
+}
