@@ -1,0 +1,16 @@
+# ROWAN04/09 research run prerecord — 2026-10-17
+
+Author: ROWAN04. Status: PREREGISTERED BEFORE EXECUTION, under CPR1/24. Exact question is whether the analytically surviving one-B, four-A moment-neutral actual-odd singleton-block class contains a finite-box exact product-one assignment with any potential genuine indexed joins.
+
+Domain: four distinct A parameters 1<=k1<k2<k3<k4<=90, each k nonmultiple of 3; one B parameter 1<=m<=90 with m congruent 1 modulo 3. Pair source/successor/exponent formulas and proof of separate moment-zero are in [ROWAN04/09](../2026-10-17-fr04-ROWAN04-09-work.md). Target row u=10, n=16, D=6487>0. Check product of all ten actual odd terminal integers exactly equals product of all ten source integers. Any hit must recheck exact full valuation and record all potential z_i=x_j joins (distinct i,j); it does not establish full indexed closure or hard-basin/FR root licensing.
+
+Method: Python 3.12+ standard-library fractions with deterministic two-A-pair product hash table. For each B candidate and each A pair, compute required complementary A-pair product. Test all exact equal-ratio second pairs with disjoint parameters, canonicalize to count each 4-set once; source and terminal equations independently verified on hits. Do not enumerate unbounded k or all original words.
+
+Ceilings across THIS connected-ROWAN research run: max k90,m90; at most 100000 pair queries, 100 independently verified witnesses, 1 million scored/generated candidates, 2 million odd transitions (actual planned <=1000 on accepted hits), 512-bit source states and exponent sum<=4096, 128MiB memory, 2MiB output, <=30 seconds CPU and within the CPR1/24 five-minute agent-wide allowance. Single process. No stochastic seed, installation, paid or external job, other worker, or Lean check. Checkpoint attempted query count and witness counts every 1000 queries; append/flush any exact witness to JSONL immediately and preserve final/partial status JSON. If any hard cap is crossed, report partial only. Use a short supervised/local execution with durable output and logs under /mnt/data/rowan04-pair-results; no new Codex empirical series.
+
+Favor exact positive integer dual-scalar nontrivial witness, then analyze nonduplicated joins and remaining root/ancestry/period conditions. Adverse no-hit is **only** the stated finite k/m box; do not claim p=4 impossibility or generic Collatz exclusion. Reject mutated full valuations, source divisibility by3, arithmetic mismatch or duplicate 4-set as invalid. Next alternative on null: symbolic obstruction for the p=4 Diophantine identity, or construction with non-neutral components / more than one B with explicit new premises.
+
+Intended command (must append actual executable/runtime SHA/result later):
+python3 pair_family_probe.py --max-k 90 --max-m 90 --max-queries 100000 --max-witnesses 100 --output-dir /mnt/data/rowan04-pair-results
+
+Outputs and actual counters will be recorded in a successor note after completion. Source code must be published at ../2026-10-17-fr04-ROWAN04-09-files/pair_family_probe.py; no source claim is made before its existence.
