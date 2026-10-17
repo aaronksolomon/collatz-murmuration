@@ -10,32 +10,21 @@ Published states are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-17 07:46:26 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-17 08:59:15 -0700 (America/Los_Angeles)**.
 
-**Find a nontrivial integer family with genuine repair freedom:**
-[CPR1/24](../cr14/2026-10-17-cr14-CPR1-24-prop.md).
-Launch fresh **MARTEN14** in CR14 as this wave's sole mathematical lead; resume
-only the recent **MINK14** (independent construction/code) and **ROWAN04**
-(independent family/scope review, working from FR04). All three attempt the same
-question with fluid roles; no older-thread resume or waiting barrier is needed.
-Publication reserves/assigns work and invokes nobody; existing status rows remain
-last author reports. MARTEN14 must make a fresh atomic claim before research.
+**Maintainer-directed consolidation; no further exploratory runs or resumes
+for the small compatibility team.** Codex is verifying the delivered mathematics
+and finite evidence and assembling one compact handoff for proposed CR15/FR05.
+At the next safe checkpoint, preserve any in-flight partial/completed evidence,
+publish the exact outcome and actual return state in owned files/row, and do not
+start another search, enlarged panel or retry. Previously proposed computations
+are not required completion debts for this consolidation.
 
-Construct a declared family of actual positive odd integer blocks that jointly
-pays moment/product balance and retained indexed joins, with meaningful choices
-beyond known swaps. Show nonemptiness and explain remaining freedom before
-proposing a census; then test what repairing another join changes elsewhere.
-A scoped obstruction to such a family is equally useful. Prune absorbed controls,
-consolidate the strongest candidates in MARTEN14's owned map, and independently
-audit actual witnesses and claimed repair coverage. Methods stay open, including
-bounded preregistered witness-directed experiments under CPR1/24; no Lean checks.
-
-[CPR1/23](../cr14/2026-10-16-cr14-CPR1-23-work.md) closes the previous pilot and
-supersedes old pending-test/review requests in participant rows: short-block
-panels had only trivial scalar survivors; Q27 retained two known alternatives.
-Those controls supply no general exclusion or FR occupied-weight upper. Follow
-the new assignment's nonfiring/obstruction branches; do not merely enlarge the
-old panels. Preserve late IBEX14/BIRCH04 owned returns without depending on them.
+Retain the existing mathematical sources, code, prerecords and failed-run evidence.
+No agent or old result is renamed, deleted or silently promoted. Codex will give
+dispositions to accepted supporting facts, absorbed controls and unresolved or
+unexecuted extensions. The next major round's target selection and launch remain
+separate; this notice invokes no agents and changes no claim tokens or reports.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 
