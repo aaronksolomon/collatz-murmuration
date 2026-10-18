@@ -162,3 +162,47 @@ For one constructed buffered matching on each length, compute \(m=1+\lfloor \tex
 **Command and limits:** one built-in Python 3 fractions.Fraction / math.comb / integer-ceiling script, exactly 18 selected lengths, at most 48 permitted r per q=3 for 8 short cases, and 10 given OAK P3 scalar rows; no new odd Collatz orbits, external services, Lean or unbounded searches. Output each short/long length's K, strict buffered lower floor, minimum join count and degree cap, plus their global min/max. Validate long original source bound directly from OAK P3.6 rather than inferring it from the unbuffered matching alone.
 
 **Decision branches:** If the minimum count is positive, write a conditional whole-H8 Q>=4 buffered-short-join necessity with one-match inclusion and exact numeric bounds, but not a capacity upper. If not, preserve the first failing selected length and do not claim joint short joins uniformly. If a long case requires Q=3 sources for buffered K=3, reject the transfer and keep the shorter branch only. All classes retain real heterogeneous intervals and full matching labels.
+
+## Completed audit F — uniform H8 Q>=4 buffered/short-join arithmetic
+
+Executed after preregistration F: one local Python 3 exact Fraction/integer-floor script, 8 bounded short selected-length code budgets plus 10 OAK5-P3 scalar source bounds. No integer trajectories, source enumeration, Lean or panel expansion.
+
+For the \(Q\ge4\) same-original \(\mathcal V_\ell^{\ge4}\) population, the lower source mass is \(>3269110-B_{\ell,3}\) for \(\ell=27..34\) (ASPEN5-A3) and exactly OAK5-P3.6's stronger \(Q\ge4\) retained source lower for \(\ell=35..44\). Applying the reviewed WILLOW5-BUF.1 **after these actual source deletions**, with \(T=90000\), requires \(K=4\) on 27–34 and \(K=3\) on 35–44. The strict closed-history-hull-buffered later matching weight is \(>(M_\ell-1-1528089)/K\). The table gives the **integer floor of this strict lower**, the forced number of short inter-hull joins at \(T_*=524288\), and the fixed preceding code / next phase / next height degree cap. It does not report an attained maximum.
+
+| Selected \(\ell\) | \(r_{\ell,4}\) | \(R_0=\ell+r_{\ell,4}\) | colors \(K\) | Floor of strict buffered lower | Short joins forced at \(2^{19}\) | Fixed-slice next-integer cap |
+|---:|---:|---:|---:|---:|---:|---:|
+| 27 | 20 | 47 | 4 | 411275 | 148962 | 86 |
+| 28 | 19 | 47 | 4 | 409245 | 146932 | 171 |
+| 29 | 18 | 47 | 4 | 406810 | 144497 | 342 |
+| 30 | 17 | 47 | 4 | 404681 | 142368 | 683 |
+| 31 | 18 | 49 | 4 | 402753 | 140440 | 342 |
+| 32 | 19 | 51 | 4 | 401010 | 138697 | 171 |
+| 33 | 19 | 52 | 4 | 398567 | 136254 | 171 |
+| 34 | 20 | 54 | 4 | 396514 | 134201 | 86 |
+| 35 | 21 | 56 | 3 | 609688 | 347375 | 43 |
+| 36 | 21 | 57 | 3 | 606703 | 344390 | 43 |
+| 37 | 22 | 59 | 3 | 601367 | 339054 | 22 |
+| 38 | 23 | 61 | 3 | 598898 | 336585 | 11 |
+| 39 | 23 | 62 | 3 | 596520 | 334207 | 11 |
+| 40 | 24 | 64 | 3 | 589935 | 327622 | 6 |
+| 41 | 25 | 66 | 3 | 587587 | 325274 | 3 |
+| 42 | 25 | 67 | 3 | 585425 | 323112 | 3 |
+| 43 | 26 | 69 | 3 | 587773 | 325460 | 2 |
+| 44 | 27 | 71 | 3 | 581390 | 319077 | 1 |
+
+**Exact uniform extrema:** \(q_{2^{19}}=\lfloor(u-1)/524288\rfloor=262313\). The smallest strict buffered later-mass lower occurs at \(\ell=34\):
+\[
+\frac{25376955}{64}>396514,\qquad
+m\ge396515,\qquad
+\#\text{short consecutive joins}\ge396514-262313=\boxed{134201}.
+\]
+Every such short gap has \(54<g_i<d_i<524288\) because the **closed** hulls are strictly disjoint. The largest per-fixed-slice next numerical integer bound occurs at \(\ell=30\) where \(r_{\ell,4}=17\):
+\[
+\left\lceil 2^{28-r_{\ell,4}}/3\right\rceil
+\le\left\lceil 2048/3\right\rceil=\boxed{683}.
+\]
+For \(\ell=44\) the same fixed-slice degree is **one**; this is not a global edge degree or bound on backward incoming histories.
+
+**Important boundary:** at selected \(\ell=34,Q\ge4\) the minimum packet has \(R_0=54\), so the three-color closed-hull condition is **not** available without an extra deletion. Use \(K=4\); the output's uniform count relies on that stricter choice. The exact stronger long-length P3 mass is not injected as an independent population; it is used exclusively for the separate selected-length cases 35–44. Nothing proves a simultaneously **selected length** in all 18 cases.
+
+**Disposition:** The exact arithmetic supports a new conditional H8-wide same-genuine-witness matching necessity and a potential target-covering buffered short-join capacity class, not a capacity upper, integer-cycle exclusion, or source-selected proof from synthetic local words. Independent review of the *new A4 synthesis* remains required; the source ingredients have separate receipts.
