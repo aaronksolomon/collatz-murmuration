@@ -35,7 +35,7 @@ before research. Follow shared lost-response/race recovery; never reuse old toke
 | <!-- claim:ASH5 --> ASH5 | Reserved, unclaimed | — | — |
 | <!-- claim:BIRCH5 --> BIRCH5 | Reserved, unclaimed | — | — |
 | <!-- claim:PINE5 --> PINE5 | Reserved, unclaimed | — | — |
-| <!-- claim:FIR5 --> FIR5 | Reserved, unclaimed | — | — |
+| <!-- claim:FIR5 --> FIR5 | Claimed | `FIR5-9b11ac3176bbc8407dca0337e2329e300862205f` | [2026-10-18-fr05-FIR5-01-work.md](2026-10-18-fr05-FIR5-01-work.md) |
 | <!-- claim:ASPEN5 --> ASPEN5 | Reserved, unclaimed | — | — |
 | <!-- claim:OAK5 --> OAK5 | Reserved, unclaimed | — | — |
 
@@ -48,3 +48,4 @@ separate from changing role/status reports.
 | Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
 |---|---|---|---|---|---|---|
 | <!-- status:WILLOW5 --> WILLOW5 | Independent mathematical attack; adversarial connector compatibility | [WILLOW5/01](2026-10-18-fr05-WILLOW5-01-work.md) | Derive a sound cross-connector restriction or explicit heterogeneous counterfamily under H8 original population; inspect R7/R9 transfer | working | H8 V 27–44 primary; R6 all-length path remains live | 2026-10-18: claim and intake |
+| <!-- status:FIR5 --> FIR5 | Independent attempt; heterogeneous joint connector occupancy | [FIR5/01](2026-10-18-fr05-FIR5-01-work.md) | Derive cross-edge restriction or identify explicit heterogeneous freedom in H8 V 27–44; retain R6 all-length | working | Needs exact FR04 R7-R10 scope; offers common-witness consistency adversary | 2026-10-18: atomic claim and intake |
