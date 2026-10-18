@@ -278,3 +278,45 @@ Take WILLOW5-BUF.1 with pair span \(T=90000\), \(q_T=1528089\), strict later buf
 **Command/resources:** bounded one Python 3 exact integer/Fraction/math.comb routine, 18 lengths, for \(\ell=27..34\) at most 16 \((\ell,Q)\) source-budget sums with ≤47 run values each; no odd-root search, no complete trajectory simulation, no Lean, no external model or file packages. Emit exact fractions or floors per length, \(\min\) buffered lower, \(\min\) short-join count, \(\max\) fixed-slice next integer bound, and check arithmetic consistency with earlier audits D and G.
 
 **Outcome decision:** if all case bounds are strictly positive with uniform \(Q\ge5\), publish a **conditional necessary** genuinely common-root target structure with new exact buffered/short-join threshold and no occupied-capacity upper. If some cases fail, retain first failing selected length and report a partial result, without arbitrary source deletion, enlargement or pretending a Q4 endpoint is Q5. A tighter capacity upper is never inferred from the degree count.
+
+## Completed audit H — exact selected-length-uniform Q>=5 buffered and short-join bounds
+
+Executed strictly after preregistration H in one Python 3 process with built-in math.comb / fractions.Fraction and exact integer floors/ceilings; eighteen fixed length cases, no physical trajectories or source searches. All previously audited \(B_{\ell,3/4}\) values in D were recomputed and agreed. In this table \(M_\ell\) is a conservative strict **actual original source** \(W(S_\ell)\) lower with \(S_\ell=\mathcal V_\ell\cap\{Q\ge5\}\); the source lower differs by selected-length case as preregistered. Buffered lower means \((M_\ell-1528090)/K_\ell\). A short join is a **consecutive gap between strictly separated closed extended history hulls**, with \(54<g_i<d_i<2^{21}\), not an arbitrary edge.
+
+| One selected \(\ell\) | Minimum \(r_{\ell,5}\) | Minimum packet \(R_0\) | History colors \(K\) | Floor of strict buffered later weight | Forced short joins at \(2^{21}\) | Fixed-slice next integer cap |
+|---:|---:|---:|---:|---:|---:|---:|
+| 27 | 20 | 47 | 4 | 242563 | 176985 | 342 |
+| 28 | 19 | 47 | 4 | 217997 | 152419 | 683 |
+| 29 | 18 | 47 | 4 | 194140 | 128562 | 1366 |
+| 30 | 19 | 49 | 4 | 171149 | 105571 | 683 |
+| 31 | 20 | 51 | 4 | 148953 | 83375 | 342 |
+| 32 | 20 | 52 | 4 | 120598 | 55020 | 342 |
+| 33 | 21 | 54 | 4 | 93687 | 28109 | 171 |
+| 34 | 22 | 56 | 3 | 92170 | 26592 | 86 |
+| 35 | 22 | 57 | 3 | 363638 | 298060 | 86 |
+| 36 | 23 | 59 | 3 | 521702 | 456124 | 43 |
+| 37 | 24 | 61 | 3 | 620283 | 554705 | 22 |
+| 38 | 24 | 62 | 3 | 620283 | 554705 | 22 |
+| 39 | 25 | 64 | 3 | 620283 | 554705 | 11 |
+| 40 | 26 | 66 | 3 | 620283 | 554705 | 6 |
+| 41 | 26 | 67 | 3 | 620283 | 554705 | 6 |
+| 42 | 27 | 69 | 3 | 620283 | 554705 | 3 |
+| 43 | 28 | 71 | 3 | 620283 | 554705 | 2 |
+| 44 | 28 | 72 | 3 | 620283 | 554705 | 2 |
+
+**Exact minimum:** occurs at the unique worst short selected length \(\ell=34\). Its preregistered height-weighted \(B_{34,3}+B_{34,4}=93728565/64\), hence \(M_{34}=3269110-93728565/64=115494475/64\). Since its **Q>=5** run constraint gives \(r_{\min}=22\) and \(R_0=56>54\), it is licensed to use 3 strict closed-hull colors here (in contrast to A4's \(Q\ge4\) ell34 borderline \(R_0=54\), which correctly used 4 colors). Thus the exact minimum strict buffered later matching weight is
+\[
+\frac{115494475/64-1528090}{3}
+=\frac{5898905}{64}
+=\frac{17696715}{192}
+>92170.
+\]
+Every actual later source weighs \(<1\), so that matching has **at least 92171 pairs**. With \(q_*=\lfloor(u-1)/2097152\rfloor=65578\), a common selected-length-uniform consequence is **at least \(92170-65578=26592\)** short actual inter-hull joins in one genuine genealogy. The fixed preceding source/word plus next phase/height dyadic clock screen has maximum at ell29 \(r_{\ell,5}=18\):
+\[
+\left\lceil\frac{2^{30-18}}{3}\right\rceil=1366.
+\]
+This bound concerns distinct candidate next integers/deterministic outgoing words at that fixed slice, not a global branch degree or matching-capacity upper.
+
+**Distinct unbuffered all-H8 consequence:** A3's selected 27–34 source matching \(Q\ge5\) has later weight \(>17696715/128\), while the 35–36 extension in G and reviewed MAPLE5-M2 37–44 produce stronger weights on those **alternative** selected lengths. Therefore by a single selected-length case split the uniform unbuffered Q>=5 lower is \(>17696715/128>138255\). It is a different matching than the new strictly buffered one; **not additive**.
+
+**Outcomes and constraints:** All eighteen branches nonempty and positive. It would be invalid to infer (a) Q>=5 for any selected \(\ell<27\), (b) original FR04-R7.3 outer weight upper at its original threshold, (c) an independent unsigned physical packet charge from dyadic clock filtering, or (d) positive periodic closure of independently realized local words. Only a new conditional target structure is established, pending review of the combined mathematics.
