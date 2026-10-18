@@ -78,3 +78,32 @@ Its least positive residue exceeds \(2^{85}\), and in particular there is no sta
 **Crucial first omitted genuine-cycle gate, already failing:** although \(W\)'s source is height 6 and below \(2^{82}\), its terminal state is \(5006141613622128354546475>2^{82}=4835703278458516698824704\), yet the formal endpoint height is again 6. A nonroot actual selected state in the FR04 genuine context has \(X_{s+52}<2^{h_{s+52}+76}=2^{82}\) (FR04-C7), so \(W\) already fails this necessary global root-amplitude predicate. Thus the pair cannot count as two independently admissible **actual retained H8 sources**, and its concatenation failure does **not** isolate a new nonautomatic cross-connector obstruction beyond known amplitude bookkeeping. The test shows only local word-cylinder freedom and the importance of enforcing **both** endpoint amplitude gates.
 
 **Disposition:** keep the arithmetic exact and retain the invalid-model branch; do not automatically change word families, source bands or panel size. Move analytically to the original genuine H8 population and its forced mass. The accompanying owned work entry A1 derives a \(Q\ge4\) compulsory weighted stratum from adopted complete-word capture, while A2 demonstrates an independently realizable finite incoming54 ancestor. Neither lifts the C experiment to a positive-cycle witness.
+
+## Preregistered arithmetic audit D — weighted complete-code surplus slices
+
+2026-10-18; **before** the D calculation. Status: no numerical outcomes recorded yet.
+
+**Aim/domain:** Test the analytic height-weighted extension of ASPEN5-A1 on the original H8 \(\mathcal V_\ell\) source populations for exactly the eight possible selected lengths \(\ell=27,\dots,34\) and the two surpluses \(Q=3,4\). **No full trajectory search, no source-set substitution.**
+
+For each allowed complete packet run \(r\), use the original selected cone \(2\ell+5Q\le3r+29\), retained length \(R=r+\ell\ge47\), \(r\le47\), and the actual exit height floor
+\[
+h_s\ge H_{\min}(\ell,Q,r):=
+\max\{0,\ \ell+Q-\lceil(r+\ell)z/u\rceil\},
+\]
+from \(0\le L_{s+R}=h_s+\lfloor(q_s+Rz)/u\rfloor-(\ell+Q)\). Combine \(w_s<2^{-h_s}\) with complete-code source injectivity to obtain the **rational code upper**
+\[
+B_{\ell,Q}:=\binom{\ell+Q-1}{Q}
+\sum_{r=\max(1,47-\ell,\lceil(2\ell+5Q-29)/3\rceil)}^{47}
+2^{-H_{\min}(\ell,Q,r)}.
+\]
+Each sum has at most 48 terms. Test the two derived strict lower targets: from the **same original** H8 \(>870510\) matching,
+\[
+\sum_{\substack{(a,b)\in\mathscr M\\Q_b\ge4}}w_b
+>870510-B_{\ell,3},
+\]
+and for \(\ell=27\), \(\sum_{Q_b\ge5} w_b>870510-B_{27,3}-B_{27,4}\).
+Also test whether deleting \(Q=3\) from the whole retained set and **reapplying** FR04-R1.5 produces a better \(Q\ge4\) matching than simply slicing the old one. Do not assume the new matched set is the old matching.
+
+**Command/bounds:** One local Python 3 script with built-in \`math.comb\` and \`fractions.Fraction\` only; evaluate integer floor/ceiling using the exact adopted \(u=137528045312,z=80448749305\), at most 16 length-surplus pairs and ≤48 runs per pair. Print all \(\ell,Q\), \(r_{\min}\), rational weighted budgets \(B_{\ell,Q}\), unweighted comparison \(N_{\ell,Q}\), the exact residual matching strict bounds, and whether a re-matched bound improves them. No stochastic, external, Lean, or large state enumeration.
+
+**Outcome branches:** If budgets are lower, publish proof with exact quantitative gains and all source/length limitations. If equal/automatic, mark absorbed and pivot to physical join constraints. If arithmetic gives a negative lower, preserve as non-firing; never infer zero-free cycles from low-mass deletion. Do not expand the length range or alter formulas automatically. Compare explicitly against independently accepted OAK5-P3 at \(\ell=35,\dots,44\), without claiming domination.
