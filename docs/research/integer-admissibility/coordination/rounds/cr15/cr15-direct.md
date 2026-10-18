@@ -1,9 +1,13 @@
 # CR15 — uniform compatibility with variable outside history
 
-Draft r2, 2026-10-17; proposed, not adopted/frozen/launched.
+Prepared launch direction r3, 2026-10-17; scientific target unchanged from r2; no worker invoked.
 [Selection rationale](2026-10-17-cr15-CPR1-01-prop.md),
 [contract](AGENTS.md), [priors](cr15-prior-map.md), [board](cr15-role-status.md).
 [SABLE review integration](2026-10-17-cr15-CPR1-02-int.md).
+
+[Readiness and launch baseline](2026-10-17-cr15-CPR1-03-int.md).
+The maintainer's explicit launch freezes the reviewed direction bytes identified
+there; publication alone is not launch or research authorization.
 
 ## Common question
 
@@ -12,7 +16,7 @@ joint completion or physical receiver condition while the word and outside
 history vary—or can a faithful integer family defeat that proposed implication?
 
 All researchers begin an independent substantive attempt on this question.
-One lead, to be selected at staffing, attempts mathematics and maintains one
+Sole mathematical lead **OTTER15** attempts mathematics and maintains one
 owned candidate/dependency map. Roles stay fluid; preserve a serious orthogonal
 representation through the leading candidate's first adversarial review.
 
@@ -108,7 +112,7 @@ successor before execution; methods remain open within the common question.
 
 Prune overlap without deleting evidence; consolidate the strongest statement
 and its exact scope before requesting promotion. Exchange candidate lemmas,
-transfer questions and counterexamples with exact source revisions, hypotheses,
+transfer questions and counterexamples with FR05/RP02 using exact source revisions, hypotheses,
 population/witness data and review status. Keep missing transfers explicit; use
 a cross-round result as a premise on the receiving target only after its required
 domain and witness transfer is proved. Shared resource, publication, bounded-code

@@ -1,9 +1,13 @@
 # FR05 — simultaneous occupancy by heterogeneous integer connectors
 
-Draft r2, 2026-10-17; proposed, not adopted/frozen/launched.
+Prepared launch direction r3, 2026-10-17; scientific target unchanged from r2; no worker invoked.
 [Selection rationale](../cr15/2026-10-17-cr15-CPR1-01-prop.md),
 [contract](AGENTS.md), [priors](fr05-prior-map.md), [board](fr05-role-status.md).
 [SABLE review integration](../cr15/2026-10-17-cr15-CPR1-02-int.md).
+
+[Readiness and launch baseline](../cr15/2026-10-17-cr15-CPR1-03-int.md).
+The maintainer's explicit launch freezes the reviewed direction bytes identified
+there; publication alone is not launch or research authorization.
 
 ## Common question
 
@@ -12,7 +16,7 @@ intervening connector is an actual integer trajectory—or does a target-scale
 accommodation expose the exact limit of the proposed joint observation class?
 
 All researchers begin an independent substantive attempt on this question.
-One lead, to be selected at staffing, attempts mathematics and maintains one
+Sole mathematical lead **MAPLE5** attempts mathematics and maintains one
 owned candidate/dependency map. Roles stay fluid; preserve a serious orthogonal
 or all-length approach through the leading candidate's first adversarial review.
 
@@ -149,7 +153,7 @@ At material checkpoints consolidate the strongest statement, compare adopted
 priors, independently challenge the weak step, and prune duplication/automatic
 costs by disposition. A new restriction needs a named incompatibility, coverage
 or escape consequence. Exchange candidate lemmas, transfer questions and
-counterexamples with exact source revisions, hypotheses, population/witness data
+counterexamples with CR15/RP02 using exact source revisions, hypotheses, population/witness data
 and review status. Keep missing transfers explicit; use a cross-round result as
 a premise on the receiving target only after its required domain and witness
 transfer is proved. Shared workflow and resources remain in AGENTS.

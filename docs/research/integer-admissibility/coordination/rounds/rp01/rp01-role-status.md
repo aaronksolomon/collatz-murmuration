@@ -7,35 +7,18 @@ Published states are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-14 21:47:12 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-17 22:45:29 -0700 (America/Los_Angeles)**.
 
-**Targeted held-claim audit.** The prior adopted integration remains closed;
-this supplemental review determines whether one retained candidate deserves
-promotion or a sharper next-round disposition.
+**RP01's research/integration pass is closed; no old-agent resume is requested.**
+The targeted [DENALI01/57 GC2 review](2026-10-15-rp01-DENALI01-57-rev.md)
+returned accept/restrict. GC2 remains a reviewed source-specific candidate,
+not a canonical adoption or required startup promotion. Preserve its premises,
+GC1's held status and the existing proof/return records.
 
-**Resume DENALI01 — independent review of EIGER-GC2.**
-
-Audit [EIGER01/30 GC2](2026-10-13-rp01-EIGER01-30-work.md): full five-choice
-110 menu plus distinct isolated010 sources, with protected symbol-4 population
-at least 0.018u and claimed eventual cost floor 0.0466852678. Check source-footprint
-compatibility, physical-versus-temporal frequency normalization, full-D integer
-factor injection, Gibbs tilt/sign and numeric margin. Compare against **adopted
-IATI-R7.B/E/F**: identify the genuinely broader source language, the additional
-population premise and whether the conclusion adds useful exclusion coverage.
-The premise is not proved compulsory; retain exceptional-support and unknown
-finite-onset guards. GC1 is a narrower comparator, not a second audit campaign.
-
-Return one owned `-rev` against exact source revisions: **accept / restrict /
-repair / hold**, followed by **promote / supporting-absorbed / retain-held** and
-its reason, exact delta beyond the adopted baseline, and next-round relevance.
-Include the smallest defensible statement if promotion is warranted. Declare
-independence; a material coauthor cannot supply the sole acceptance. Use focused
-bounded preregistered arithmetic checks only when needed to settle a named audit
-obligation under existing resource rules; preserve evidence. Existing Lean
-restrictions apply. This is a finite review assignment; keep unrelated exploration
-and other held extensions parked. No canonical edits or peer-row changes;
-publication invokes nobody. Only the named reviewer is requested for this round;
-all other researchers remain paused unless separately resumed by the maintainer.
+[RP02 preparation](../rp02/2026-10-17-rp02-CPR1-01-prop.md) carries the sharper
+outside-grammar same-bridge arithmetic/cost question with fresh mountain IDs.
+Publication does not invoke them or reactivate this round; old claim/status rows
+below remain their authors' historical reports.
 
 ## Optional Lean drafts — maintainer instruction, 2026-10-12
 

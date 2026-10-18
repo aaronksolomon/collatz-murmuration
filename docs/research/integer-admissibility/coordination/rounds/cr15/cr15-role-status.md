@@ -1,29 +1,49 @@
-# CR15 role/status board — draft preparation
+# CR15 role/status board — prepared for assigned launch
 
 [Contract](AGENTS.md) · [direction](cr15-direct.md) · [prior map](cr15-prior-map.md)
-· [joint proposal](2026-10-17-cr15-CPR1-01-prop.md).
+· [proposal](2026-10-17-cr15-CPR1-01-prop.md) · [readiness](2026-10-17-cr15-CPR1-03-int.md).
+Sole mathematical lead: **OTTER15**. Reservations are not participants;
+published status rows are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-17 22:35:17 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-17 22:45:29 -0700 (America/Los_Angeles)**.
 
-**Preparation only; no researcher invocation or resume.** Draft r2 retains
-uniform compatibility while actual outside history varies. At the first
-substantive checkpoint after invocation, state the candidate domain, new coupling,
-target inclusion, consequence and residual scope; constructive tests declare
-true internal histories, the exact true/false/unchecked indexed joins and omitted
-gates. Candidate exchange is welcome with missing transfers explicit. Follow the
-revised adverse-outcome tree and prune overlap before promotion. Staffing, one
-lead and final target adoption remain open; pending Q27 retries are not startup
-debts. [SABLE integration](2026-10-17-cr15-CPR1-02-int.md) records the changes.
+**Preparation only until explicit maintainer launch; no worker is invoked by
+this board.** On assigned launch, make and verify your own atomic claim, then begin an
+independent attempt on uniform compatibility while actual outside history varies.
+At the first substantive checkpoint record the candidate domain, new coupling,
+target inclusion, consequence and residual scope. Constructive tests declare
+true internal histories, true/false/unchecked indexed joins and omitted gates.
+Use the reviewed adverse-outcome tree, exchange candidates with transfer debts
+explicit, and prune overlap before promotion. Pending Q27 retries are not startup
+debts; the [SABLE integration](2026-10-17-cr15-CPR1-02-int.md) remains in force.
 
-## Staffing and claim registry
+## Claim registry — fill atomically on actual invocation
 
-No reserved identities or claimed participants yet. Animals will identify this
-team. The 23-agent allocation across teams is pending; do not inherit a prior
-chat's identity/token. At staffing, add fresh claim reservations and select one
-mathematical lead under the shared contract. Actual claims precede research.
+Animals use suffix `15`. All reservations are for fresh chats. Claim only the
+assigned ID, with a newly generated immutable token and owned first contribution;
+publish those together with your own new `status:ID` row and verify remote claim
+before research. Follow shared lost-response/race recovery; never reuse old tokens.
+
+| Reserved ID | Claim state | Claim token | First contribution |
+|---|---|---|---|
+| <!-- claim:OTTER15 --> OTTER15 | Reserved, unclaimed | — | — |
+| <!-- claim:BOBCAT15 --> BOBCAT15 | Reserved, unclaimed | — | — |
+| <!-- claim:BISON15 --> BISON15 | Reserved, unclaimed | — | — |
+| <!-- claim:KITE15 --> KITE15 | Reserved, unclaimed | — | — |
+| <!-- claim:RAVEN15 --> RAVEN15 | Reserved, unclaimed | — | — |
+| <!-- claim:FALCON15 --> FALCON15 | Reserved, unclaimed | — | — |
+| <!-- claim:IBEX15 --> IBEX15 | Reserved, unclaimed | — | — |
+| <!-- claim:PUMA15 --> PUMA15 | Reserved, unclaimed | — | — |
+| <!-- claim:ORCA15 --> ORCA15 | Reserved, unclaimed | — | — |
+| <!-- claim:HERON15 --> HERON15 | Reserved, unclaimed | — | — |
 
 ## Actual participants
 
-None. Publication, review and a reservation do not invoke an agent.
+None yet. On actual invocation add only your own `status:ID` row below; after
+claim verification update only that exact marker. Keep immutable claim fields
+separate from changing role/status reports.
+
+| Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
+|---|---|---|---|---|---|---|

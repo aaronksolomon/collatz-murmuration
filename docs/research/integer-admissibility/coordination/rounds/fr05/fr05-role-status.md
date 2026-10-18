@@ -1,29 +1,49 @@
-# FR05 role/status board — draft preparation
+# FR05 role/status board — prepared for assigned launch
 
 [Contract](AGENTS.md) · [direction](fr05-direct.md) · [prior map](fr05-prior-map.md)
-· [joint proposal](../cr15/2026-10-17-cr15-CPR1-01-prop.md).
+· [proposal](../cr15/2026-10-17-cr15-CPR1-01-prop.md) · [readiness](../cr15/2026-10-17-cr15-CPR1-03-int.md).
+Sole mathematical lead: **MAPLE5**. Reservations are not participants;
+published status rows are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-17 22:35:17 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-17 22:45:29 -0700 (America/Los_Angeles)**.
 
-**Preparation only; no researcher invocation or resume.** Draft r2 distinguishes
-outer capacity from the smaller common-realization capacity and requires the
-appropriate whole-target inclusion. H8 V 27–44 remains the first test; retain
-H7 separately and the explicit R6 all-length alternative. After invocation, a
-real participant must develop a short-length/all-length argument by the first
-substantive checkpoint, with its obstruction in the lead map. Preserve strict
-weighted adversary thresholds, overlapping-history consistency and R9's own
-source guards; use the revised adverse-outcome tree. Staffing, one lead and
-adoption remain open. [SABLE integration](../cr15/2026-10-17-cr15-CPR1-02-int.md).
+**Preparation only until explicit maintainer launch; no worker is invoked by
+this board.** On assigned launch, make and verify your own atomic claim, then begin an
+independent attempt on heterogeneous connector occupancy. Distinguish outer
+capacity from common-realization capacity and prove the appropriate inclusion.
+H8 V 27–44 is the first test; retain H7 separately and the R6 all-length option.
+By the first substantive checkpoint after invocation, a real participant should
+be developing a short/all-length argument, with its obstruction in the lead map.
+Keep strict weighted adversaries, overlap consistency and R9's source guards;
+use the [SABLE-reviewed outcomes](../cr15/2026-10-17-cr15-CPR1-02-int.md).
 
-## Staffing and claim registry
+## Claim registry — fill atomically on actual invocation
 
-No reserved identities or claimed participants yet. Trees will identify this
-team. The 23-agent allocation across teams is pending; do not inherit a prior
-chat's identity/token. At staffing, add fresh claim reservations and select one
-mathematical lead under the shared contract. Actual claims precede research.
+Trees use suffix `5` (not `05`); the repository folder remains `fr05`. All reservations are for fresh chats. Claim only the
+assigned ID, with a newly generated immutable token and owned first contribution;
+publish those together with your own new `status:ID` row and verify remote claim
+before research. Follow shared lost-response/race recovery; never reuse old tokens.
+
+| Reserved ID | Claim state | Claim token | First contribution |
+|---|---|---|---|
+| <!-- claim:MAPLE5 --> MAPLE5 | Reserved, unclaimed | — | — |
+| <!-- claim:SPRUCE5 --> SPRUCE5 | Reserved, unclaimed | — | — |
+| <!-- claim:WILLOW5 --> WILLOW5 | Reserved, unclaimed | — | — |
+| <!-- claim:ELM5 --> ELM5 | Reserved, unclaimed | — | — |
+| <!-- claim:ASH5 --> ASH5 | Reserved, unclaimed | — | — |
+| <!-- claim:BIRCH5 --> BIRCH5 | Reserved, unclaimed | — | — |
+| <!-- claim:PINE5 --> PINE5 | Reserved, unclaimed | — | — |
+| <!-- claim:FIR5 --> FIR5 | Reserved, unclaimed | — | — |
+| <!-- claim:ASPEN5 --> ASPEN5 | Reserved, unclaimed | — | — |
+| <!-- claim:OAK5 --> OAK5 | Reserved, unclaimed | — | — |
 
 ## Actual participants
 
-None. Publication, review and a reservation do not invoke an agent.
+None yet. On actual invocation add only your own `status:ID` row below; after
+claim verification update only that exact marker. Keep immutable claim fields
+separate from changing role/status reports.
+
+| Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
+|---|---|---|---|---|---|---|

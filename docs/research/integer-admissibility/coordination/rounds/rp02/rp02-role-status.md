@@ -1,0 +1,42 @@
+# RP02 role/status board — prepared for assigned launch
+
+[Contract](AGENTS.md) · [direction](rp02-direct.md) · [prior map](rp02-prior-map.md)
+· [proposal](2026-10-17-rp02-CPR1-01-prop.md) · [readiness](../cr15/2026-10-17-cr15-CPR1-03-int.md).
+Sole mathematical lead: **DENALI2**. Reservations are not participants;
+published status rows are reports, not runtime telemetry.
+
+## Current wave instructions
+
+Updated: **2026-10-17 22:45:29 -0700 (America/Los_Angeles)**.
+
+**Preparation only until explicit maintainer launch; no worker is invoked by
+this board.** On assigned launch, make and verify your own atomic claim, then begin an
+independent attempt on full-D integer information versus positive cost on the
+same legal bridge beyond voluntary source grammars. At the first substantive
+checkpoint record the new coupling, target inclusion, actual cost conflict or
+precise surviving class, and residual domains. Preserve an orthogonal RBN route,
+source/coordinate and eventual guards, and constructive omitted gates. Prune
+restated costs and source-menu tuning without a closure/escape consequence;
+GC2 promotion and old retries are not startup debts.
+
+## Claim registry — fill atomically on actual invocation
+
+Mountains use suffix `2`; the repository folder is `rp02`. All reservations are for fresh chats. Claim only the
+assigned ID, with a newly generated immutable token and owned first contribution;
+publish those together with your own new `status:ID` row and verify remote claim
+before research. Follow shared lost-response/race recovery; never reuse old tokens.
+
+| Reserved ID | Claim state | Claim token | First contribution |
+|---|---|---|---|
+| <!-- claim:DENALI2 --> DENALI2 | Reserved, unclaimed | — | — |
+| <!-- claim:FUJI2 --> FUJI2 | Reserved, unclaimed | — | — |
+| <!-- claim:EIGER2 --> EIGER2 | Reserved, unclaimed | — | — |
+
+## Actual participants
+
+None yet. On actual invocation add only your own `status:ID` row below; after
+claim verification update only that exact marker. Keep immutable claim fields
+separate from changing role/status reports.
+
+| Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
+|---|---|---|---|---|---|---|
