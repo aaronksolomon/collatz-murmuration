@@ -125,3 +125,52 @@ for T in range(90000,120001):
 \`\`\`
 
 A wrong input or mismatch with FR03's authoritative T table stops the export. Append full outcome and clarify comparison with ASPEN5-A1/A3, OAK5-P3/P4, PINE5-WQ3, MAPLE5 M1/M2 and ELM5-L3 only on their original length and source domains.
+
+
+## Executed outcome 2 — exact adopted C9 length-sensitive audit (2026-10-18)
+
+Ran the second preregistration exactly with Python 3 standard library Fraction and comb; **18 rows** and a bounded integer \(T\) scan for length27. No whole-trajectory computation, external service, Lean, or resource expansion.
+
+| Selected \(\ell\) | Exact \(C_\ell\) from adopted C9, H=8 | Outgoing \(Q=3\) cap | Strict \(Q\ge4\) near-matching weight lower, \(T=90000\) | Original 90k \(>870510\)? |
+|---:|---:|---:|---:|:---:|
+| 27 | \(8732286107/2176\) | 102312 | \(3565828891/4352\) | No |
+| 28 | \(21382912431/4352\) | 117740 | \(10982855343/8704\) | **Yes** |
+| 29 | \(22132374465/4352\) | 134850 | \(11657854657/8704\) | Yes |
+| 30 | \(22377427527/4352\) | 153760 | \(11820611399/8704\) | Yes |
+| 31 | \(22547880883/4352\) | 174592 | \(11900403891/8704\) | Yes |
+| 32 | \(354784801/68\) | 185504 | \(187675957/136\) | Yes |
+| 33 | \(22860385661/4352\) | 196350 | \(12118217853/8704\) | Yes |
+| 34 | \(23011265489/4352\) | 214200 | \(12191414481/8704\) | Yes |
+| 35 | \(5789757691/1088\) | 225330 | \(3072685499/2176\) | Yes |
+| 36 | \(23303780307/4352\) | 236208 | \(12388150483/8704\) | Yes |
+| 37 | \(23445605629/4352\) | 255892 | \(12444311037/8704\) | Yes |
+| 38 | \(11792297225/2176\) | 266760 | \(6268001161/4352\) | Yes |
+| 39 | \(23720831005/4352\) | 277160 | \(12626978077/8704\) | Yes |
+| 40 | \(23854396265/4352\) | 298480 | \(12667758697/8704\) | Yes |
+| 41 | \(11992684011/2176\) | 308525 | \(6377507307/4352\) | Yes |
+| 42 | \(24113821093/4352\) | 317856 | \(12842859173/8704\) | Yes |
+| 43 | \(24239827439/4352\) | 340560 | \(12870057711/8704\) | Yes |
+| 44 | \(24363456301/4352\) | 349140 | \(12956346413/8704\) | Yes |
+
+**Uniform purely monotone-source coarse check** for 28–44, using only \(T_\ell\le T_{28}\), \(N_\ell\le N_{28}=4060\), floor term at \(\ell=28\), and \(N_{\ell,3}\le349140\):
+\[
+L_{\mathrm{coarse},28..44}
+=\frac{9975802543}{8704}>1146117>870510.
+\]
+Thus a **single analytic uniform envelope** works even without an 18-row argument.
+
+**Stronger individual-row outcome:** All 17 \(T=90000\) values at 28–44 exceed the length28 lower
+\[
+L_{28}=\frac{10982855343}{8704}>1261817,
+\]
+with at least **1261818** actual pairs. This numerical monotonicity is subject to the algebraic finite-difference proof in the work file; the table itself is exact rational and is not an independent semantic proof.
+
+**Length27:** the baseline \(T=90000\) \(Q\ge4\) lower is only \(3565828891/4352\approx819354.065\), so **non-firing** for the original 870510 threshold; do not claim the 90k Q4 necessity at length27. The first positive integer span in the preregistered 90k–120k range for this source/word upper is
+\[
+T=96459,\quad q_T=1425766,\quad
+L_{27,T}=\frac{3788483739}{4352}>870515,\quad
+|\mathscr M|\ge870516.
+\]
+The fixed closed-form R1.5 bound is non-firing against 870510 at all smaller \(T\) in the scanned interval; this is a **certificate interface** threshold, not an impossibility theorem for all other matching proofs.
+
+**Disposition:** The 28–44 original-span Q4 matching is a stronger, entirely **source-preserving conditional necessity** than the earlier 32–34 isolated route and than the uniform \(T=116653\) route. It is not a new capacity upper or a positive-cycle exclusion. Inherited C9's exact T values are independently adopted inputs (FR03-R3.6), not findings of this execution. External semantic review still required on the whole-paper transport and the 28–44 finite-difference proof.
