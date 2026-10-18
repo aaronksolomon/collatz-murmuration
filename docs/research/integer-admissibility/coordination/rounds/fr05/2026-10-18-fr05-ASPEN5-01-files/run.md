@@ -107,3 +107,33 @@ Also test whether deleting \(Q=3\) from the whole retained set and **reapplying*
 **Command/bounds:** One local Python 3 script with built-in \`math.comb\` and \`fractions.Fraction\` only; evaluate integer floor/ceiling using the exact adopted \(u=137528045312,z=80448749305\), at most 16 length-surplus pairs and ≤48 runs per pair. Print all \(\ell,Q\), \(r_{\min}\), rational weighted budgets \(B_{\ell,Q}\), unweighted comparison \(N_{\ell,Q}\), the exact residual matching strict bounds, and whether a re-matched bound improves them. No stochastic, external, Lean, or large state enumeration.
 
 **Outcome branches:** If budgets are lower, publish proof with exact quantitative gains and all source/length limitations. If equal/automatic, mark absorbed and pivot to physical join constraints. If arithmetic gives a negative lower, preserve as non-firing; never infer zero-free cycles from low-mass deletion. Do not expand the length range or alter formulas automatically. Compare explicitly against independently accepted OAK5-P3 at \(\ell=35,\dots,44\), without claiming domination.
+
+## Completed arithmetic D — exact rational output and disposition
+
+Executed **after** the D prerecord, using Python 3 math.comb, fractions.Fraction and integer floor/ceiling only; 8 lengths \(\ell=27,\dots,34\), 2 surpluses \(q=3,4\), and ≤48 runs per pair; no Collatz trajectory enumeration or scope expansion. The exact source-budget formula is the one preregistered in D. For each length, the post-deletion fresh near-matching strict bound is
+\[
+\mathrm{lower}_{Q\ge t}=\frac12\bigl(1741020-\sum_{q=3}^{t-1}B_{\ell,q}\bigr),
+\]
+because adopted original \(W(\mathcal V_\ell)>3269110\) and \(1+\lfloor(u-1)/90000\rfloor=1528090\). Floors in the last two columns are **floors of strict lower bounds**, not actual maxima.
+
+| Selected \(\ell\) | Exact height-weighted \(B_{\ell,3}\) | Exact \(B_{\ell,4}\) | Floor of strict \(Q\ge4\) re-matching lower | Floor of strict \(Q\ge5\) re-matching lower |
+|---:|---:|---:|---:|---:|
+| 27 | 191835/2 | 5398785/8 | 822551 | 485127 |
+| 28 | 208075/2 | 12239885/16 | 818491 | 435994 |
+| 29 | 1820475/16 | 3402715/4 | 813620 | 388280 |
+| 30 | 122295 | 7473015/8 | 809362 | 342299 |
+| 31 | 520025/4 | 8121597/8 | 805506 | 297907 |
+| 32 | 273955/2 | 8973195/8 | 802021 | 241196 |
+| 33 | 9392075/64 | 78049125/64 | 797134 | 187375 |
+| 34 | 2479365/16 | 83811105/64 | 793029 | 138255 |
+
+The weighted budgets are **strictly smaller** than the corresponding unweighted complete-code capacities for every audited pair. They are monotone increasing as tabulated, so one uniform \(\ell=27..34\) bound is
+\[
+B_{\ell,3}\le\frac{2479365}{16},\quad
+B_{\ell,3}+B_{\ell,4}\le\frac{93728565}{64}.
+\]
+Reapplying FR04-R1.5 after removing these sources from the **same original** \(\mathcal V_\ell\) forces a \(Q\ge4\) matching of later weight \(>\frac{25376955}{32}>793029\), and a separately extracted \(Q\ge5\) matching of later weight \(>\frac{17696715}{128}>138255\). These two matchings need not be the same and **cannot be added**. Source, length, phase, root/head and canonical weights are inherited from the actual selected population. This is a **new scoped lower necessity**, not a uniform H8 occupied-capacity upper.
+
+**Comparison/limit:** OAK5-P3, independently accepted by ASPEN5/02, gives \(Q\ge4\) matching weight \(>872085\) on \(\ell=35..44\), stronger than slicing ASPEN5-A1 there. Combined *by a case split over the one selected length*, not by adding populations, it yields \(Q\ge4\) compulsory matching \(>25376955/32\) on any H8 selected length 27–44. It does not extend the \(Q\ge5\) lower to 35–44, and neither theorem covers selected lengths 1–26. A proof in ASPEN5/01 follows; no positive Collatz cycle is constructed or excluded.
+
+**Reproducibility arithmetic:** For each \((\ell,q)\), set \(\rho=\max(1,47-\ell,\lceil(2\ell+5q-29)/3\rceil)\); loop \(r=\rho,\dots,47\), compute \(t=\max(0,\ell+q-\lceil(r+\ell)z/u\rceil)\), add \(2^{-t}\) using rational integers; multiply the sum by \(\binom{\ell+q-1}{q}\), subtract from \((3269110-1-1528089)/2=870510\) only **after** preserving the appropriate fresh re-matching factor \(1/2\). No hidden runtime metrics or physical source searches underlie this table.
