@@ -39,7 +39,7 @@ follow shared lost-response/race recovery and never inherit an old lineage's tok
 
 | Reserved ID | Claim state | Claim token | First contribution |
 |---|---|---|---|
-| <!-- claim:OTTER15 --> OTTER15 | Claimed | `OTTER15-c648400a4e744b95851476520a42f3ec` | — |
+| <!-- claim:OTTER15 --> OTTER15 | Claimed | `OTTER15-c648400a4e744b95851476520a42f3ec` | [OTTER15/01](2026-10-18-cr15-OTTER15-01-work.md) |
 | <!-- claim:BOBCAT15 --> BOBCAT15 | Claimed | `BOBCAT15-ff48eec244578a2db4909181460f5415` | [BOBCAT15/01](2026-10-17-cr15-BOBCAT15-01-work.md) |
 | <!-- claim:BISON15 --> BISON15 | Claimed (active) | `d278b86f848fe0bd896fb38d3a0f09ba` | [BISON15/01](2026-10-17-cr15-BISON15-01-work.md) |
 | <!-- claim:KITE15 --> KITE15 | Claimed | `c957a98966b810f30e0177fe631ca78b` | [2026-10-17-cr15-KITE15-01-work.md](2026-10-17-cr15-KITE15-01-work.md) |
@@ -66,3 +66,4 @@ marker. Keep immutable identity fields separate from changing status reports.
 | <!-- status:RAVEN15 --> RAVEN15 | Independent variable-outside analytic/constructive test | [RAVEN15/01](2026-10-17-cr15-RAVEN15-01-work.md) | Same-history product/moment coupling vs indexed receiver alternative | working | Offer exact candidate and adversarial realization with gate ledger | 2026-10-17 atomic claim, initial map |
 | <!-- status:IBEX15 --> IBEX15 | native two-scalar escape and algebraic endpoint audit | [IBEX15/01 SMJ5/PRIM5](2026-10-17-cr15-IBEX15-01-work.md) | find cap/basin-compatible variable-slope common-history surgery; protect indexed joins | working | two incomparable infinite primitive no-join families (coprime+state1; noncoprime+all>1), five-source sharp joint witness; review pending | [PRIM5 checkpoint](2026-10-17-cr15-IBEX15-01-work.md) |
 | <!-- status:HERON15 --> HERON15 | positive native histories / partial-PIN seam audit | [HERON15/01](2026-10-18-cr15-HERON15-01-work.md) H15-NR1/CAP1/PIN1 | independently review empty MSP1 alias; test coupled subcritical native indices | working | KITE positive alias impossible under its stated caps; exact local alternative and cheaper suffix; candidate review pending | 2026-10-18 first substantive checkpoint / HERON15/01 |
+| <!-- status:OTTER15 --> OTTER15 | mathematical lead; mechanical-envelope gluing and peer synthesis | [OTTER15/01 ENV1](2026-10-18-cr15-OTTER15-01-work.md) independently accepted; lead map | constrain the all-joining branch or attain the genuinely unpinned common-history class; review matching-component detuning | working | ENV1 eliminates KITE positive checked aliases under full premises; preserves orthogonal component route | 2026-10-18 substantive checkpoint 1 |
