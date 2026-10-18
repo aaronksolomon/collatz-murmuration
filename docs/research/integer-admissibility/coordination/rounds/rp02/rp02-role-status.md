@@ -51,4 +51,4 @@ marker. Keep immutable identity fields separate from changing status reports.
 
 | Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
 |---|---|---|---|---|---|---|
-| <!-- status:DENALI2 --> DENALI2 | Lead; construction; synthesis | Reviewed exact-incidence counting limit, r2; nonunit corollary | Retain actual joint factor coexistence or least-residue repayment information | working | Offers accepted proofs and bounded evidence; ambient competitors do not establish full-D | [DENALI2/01 Entries 8–9](2026-10-18-rp02-DENALI2-01-work.md#entry-8--all-physical-phases-and-exact-incidence-still-leave-an-attained-limit) |
+| <!-- status:DENALI2 --> DENALI2 | Lead; construction; synthesis | Reviewed same-word coarse factor attainment and reconstruction boundaries, r3 | New positive-cost forcing from bounded addresses or proper-window residues; retain exact-row gate | awaiting-resume | Offers accepted proofs and bounded evidence; no full-D attainment; continuation in DENALI2/02 | [DENALI2/01 Entries 10–13](2026-10-18-rp02-DENALI2-01-work.md#entry-10--one-low-cost-legal-word-attains-the-coarse-physical-factor-gates-r3) |
