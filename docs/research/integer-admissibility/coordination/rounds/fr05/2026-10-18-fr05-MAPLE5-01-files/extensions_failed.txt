@@ -1,0 +1,8 @@
+Initial fixed extension audit: Python3.12.14, exit1.
+Failed assertion at verify_extensions.py line40:
+assert F(rows[0]["combined_weight_cap"]) == cap35
+AssertionError
+Expected hand-entered cap35=48877185/32 was incorrect.
+The (ell,Q)=(35,4) image-height ceiling is H=18, not19.
+The initial script and prerecord remain preserved unchanged.
+No assertion failure concerned the already reviewed M1-M6 proof statements.
