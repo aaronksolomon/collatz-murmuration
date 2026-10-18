@@ -80,3 +80,48 @@ Every \(M_\ell>3269110\), and every \(L_\ell>870510\). The strict later matching
 **Decision:** the predeclared success branch fires on **all three** 32–34 lengths. The proposed newly surviving \(Q\ge4,R\ge55\) subset on each *one actual selected* length admits a same-source, closed-interval-disjoint matching of span \(<90000\) and weight strictly greater than 870510, conditional on the paper inclusion and each analytic deletion bound. The candidate's independent semantic review is **pending**; neither a capacity upper nor a cycle-exclusion theorem is asserted.
 
 **Repeatability and invalid-model guard:** Program prints the complete 18 outgoing counts and three exact rational rows; no environment-dependent floating point or experimental extrapolation was used. A tool-free semantic proof must still check physical \(\mu_\ell\), the **last-source** prefix correction, the correct sequential source deletions, and the restriction to dynamically captured actual original source words. If any transfer fails, the arithmetic result alone cannot rescue the mathematical conclusion.
+
+
+## Preregistration 2 — length-sensitive FR04-C9 H8 source upgrade (before execution)
+
+**Domain:** One selected \(\ell=27,\ldots,44\), same original FR04 \(\mathcal R_\ell\cap H8\) and exact numerical row. Input FR04-C9 at \(H=8\); exact *adopted* FR03-R3.6 missed-capture values, \(T_{27}=3952293/4,T_{28}=602147/4,T_{29}=328891/16,T_{30}=38691/16,T_{31}=234,T_{32}=35/2,T_{33}=115/128,T_{34}=3/128,T_{35},\ldots,T_{44}=0\). Captured-exception \(N_\ell=\binom{30}{31-\ell}\) for \(27\le\ell\le31\), otherwise zero. The H8 source lower is
+\[
+C_\ell=F-991-T_\ell-N_\ell
+-\frac{1}{256}\left\lfloor\frac{80940545457}{62+\ell}\right\rfloor
+\quad(F=145893750/17).
+\]
+Preserve FR04-R5's **unchanged** same-source deletion charges \(37351,170213,536325\), totaling \(743889\), to form \(V_\ell^{\rm lb}=C_\ell-743889\). Then subtract captured outgoing \(Q=3\) source cap \(N_{\ell,3}=(48-r_{\min})\binom{\ell+2}{3}\) from the **same** \(\mathcal V_\ell\), and reapply FR04-R1.5 at \(T=90000\), \(q_T=1528089\):
+\[
+L_{\ell,90000}=(C_\ell-743889-N_{\ell,3}-1-1528089)/2.
+\]
+The finite check is **support for an analytic source-inclusion proof**, not a search or promotion of cycles. For a uniform 28–44 result, use only \(T_\ell\le T_{28}\), \(N_\ell\le N_{28}\), the monotone floor, and \(N_{\ell,3}\le349140\); report its exact rational lower \(L_{\mathrm{uniform}}\), compare with 870510. For length 27, check whether \(L_{27,90000}\) passes; if it fails, solve exact minimum integer \(T>90000\) with the same \(C_{27}\) and \(q_T=\lfloor(u-1)/T\rfloor\) certifying \(L_{27,T}\ge870510\). Do not expand to another family or optimize a cycle search.
+
+**Outcome branches:** (a) 28–44 uniform success, retain exact Q4 matching lower and request peer review; (b) partial success, report exact lengths that fail instead of asserting a uniform result; (c) complete failure, preserve source formula and branch to another analysis. For length27, state positive/negative original90k outcome and longer-span threshold if needed. **Resource cap:** 18 exact rational row calculations and a bounded exact integer quotient search over \(T\in\{90000,\ldots,120000\}\) only if a failing 27 row needs its next threshold; no network beyond source reads, no Lean, no whole-orbit simulation. Python 3 standard library only.
+
+**Registered check:**
+
+\`\`\`python
+from fractions import Fraction as F
+from math import comb
+u,z=137528045312,80448749305
+Tvals={27:F(3952293,4),28:F(602147,4),29:F(328891,16),
+30:F(38691,16),31:F(234),32:F(35,2),33:F(115,128),34:F(3,128)}
+def cd(a,b):return -(-a//b)
+def rmin(l):return max(47-l,cd(2*l-14,3))
+def C(l):
+    N=comb(30,31-l) if l<=31 else 0
+    return F(145893750,17)-991-Tvals.get(l,F(0))-N-F((80940545457//(62+l)),256)
+def q3(l):return (48-rmin(l))*comb(l+2,3)
+def val(l,T):return (C(l)-743889-q3(l)-1-(u-1)//T)/2
+for l in range(27,45):
+    print(l,"C",C(l),"Q3",q3(l),"L90",val(l,90000),"PASS",val(l,90000)>=870510)
+U=(F(145893750,17)-991-F(602147,4)-4060-F(80940545457//90,256)
+   -743889-349140-1-(u-1)//90000)/2
+print("Uniform28-44",U,"passes",U>=870510)
+for T in range(90000,120001):
+    if val(27,T)>=870510:
+        print("first 27",T,"q", (u-1)//T,"L",val(27,T))
+        break
+\`\`\`
+
+A wrong input or mismatch with FR03's authoritative T table stops the export. Append full outcome and clarify comparison with ASPEN5-A1/A3, OAK5-P3/P4, PINE5-WQ3, MAPLE5 M1/M2 and ELM5-L3 only on their original length and source domains.
