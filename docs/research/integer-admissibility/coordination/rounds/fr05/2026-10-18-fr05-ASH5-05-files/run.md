@@ -70,3 +70,61 @@ For each (ell,Q), declare exactly these ordered tail patterns of Q surplus acros
 For each candidate, compute `r0=max(1,47-ell,ceil((2ell+5Q-29)/3))`, `m=ell+r0`, `H=9+ceil((47+ell)*z/u)-ell-Q`, the actual suffix word `f=(1^r0, 2+d1,...,2+dell)`, its exact exponent sum E and numerator C, then the unique CRT image class `Y≡2^(-E)C mod 3^m`, `Y≡3 mod4` modulo `4*3^m`. As `4*3^m>2^(H+76)` for these classes, its least positive Y is the **only candidate image** in the genuine height/root envelope. Record whether `0<Y<2^(H+76)`; for survivors, also test `(2^E Y−C)/3^m` is positive integer and odd. No claim of actual ARR-selection membership or a complete cyclic witness follows, even for a survivor.
 
 Discriminator: if any locally image-admissible tail exists, identify its exact tail positions and the first missing genuine physical/source/phase attachment; if none, classify only this fixed patterned subset as nonfiring, do **not** expand to the full tail repertoire. The hypotheses of the accepted MAPLE-M1 image formula remain necessary, not sufficient. Store counts and example residue values; no global density/randomness claim from this finite panel.
+
+### Third mini-panel outcome — exact arithmetic, no expansion
+
+Ran exactly **328** distinct preregistered ordered tail patterns,
+with Python 3 arbitrary-precision integer arithmetic and
+the true mod-\(4\cdot3^m\) reset-image CRT constraint.
+All computations were on specified local suffix words;
+no root, orbit, cycle or large code census was searched.
+
+| Selected ell | Q | r0 | m | H | Tail patterns | Image candidates below \(2^{H+76}\) |
+|---:|---:|---:|---:|---:|---:|---:|
+| 37 | 5 | 24 | 61 | 17 | 75 | **1** |
+| 37 | 6 | 25 | 62 | 16 | 75 | 0 |
+| 44 | 5 | 28 | 72 | 14 | 89 | 0 |
+| 44 | 6 | 30 | 74 | 13 | 89 | 0 |
+
+The sole permitted-image residue among the sampled templates
+has \(\ell=37,Q=5\), template A with **all five**
+surplus units at tail position 2.
+The unique positive reset-image candidate is
+
+\[
+Y=837869714468704822697196175
+<2^{93},
+\]
+and the exact preceding state at the beginning of the
+fixed suffix \((1^{24},2+d_1,\ldots,2+d_{37})\) is
+
+\[
+Z=\frac{2^{E_f}Y-C_f}{3^{61}}
+=66814313152358533563542405119>0,
+\quad Z\ {\rm odd},\quad Z\bmod3=1.
+\]
+
+**First omitted source attachment tested, as planned.**
+If the full initial run is \(r=r_0=24\), this Z would
+be the genuine selected source and violates the
+adopted source bound \(X_s<2^{85}+2^{45}\)
+(its bitlength is 96). If \(r>24\), the full word
+would need at least one additional preceding exponent-one
+edge, requiring \(Z+1\equiv0\pmod3\);
+instead \(Z\bmod3=1\), so that inverse edge does
+not exist as an integer. **This sampled tail is
+excluded from every genuine original-source run
+\(24\le r\le47\).**
+
+For the other **327** sampled templates the unique
+CRT image representative is already above the
+physical image-height upper, so no extra precursor
+check was needed. The null observations concern
+only these fixed single-position/two-position/
+front-and-back patterns. They **do not exclude
+the full Q5/Q6 tail alphabets**, give a source-mass
+bound, imply randomness or justify an enlarged
+search. The exact ancestor/source-gate argument
+for this one positive residue is developed
+analytically in ASH5-R3; no new experiment is
+preregistered or automatically launched.
