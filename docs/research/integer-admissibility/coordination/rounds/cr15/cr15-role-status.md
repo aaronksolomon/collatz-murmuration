@@ -31,7 +31,7 @@ before research. Follow shared lost-response/race recovery; never reuse old toke
 | <!-- claim:OTTER15 --> OTTER15 | Reserved, unclaimed | — | — |
 | <!-- claim:BOBCAT15 --> BOBCAT15 | Claimed | `BOBCAT15-ff48eec244578a2db4909181460f5415` | [BOBCAT15/01](2026-10-17-cr15-BOBCAT15-01-work.md) |
 | <!-- claim:BISON15 --> BISON15 | Claimed (active) | `d278b86f848fe0bd896fb38d3a0f09ba` | [BISON15/01](2026-10-17-cr15-BISON15-01-work.md) |
-| <!-- claim:KITE15 --> KITE15 | Reserved, unclaimed | — | — |
+| <!-- claim:KITE15 --> KITE15 | Claimed | `c957a98966b810f30e0177fe631ca78b` | [2026-10-17-cr15-KITE15-01-work.md](2026-10-17-cr15-KITE15-01-work.md) |
 | <!-- claim:RAVEN15 --> RAVEN15 | Claimed, fresh invocation 2026-10-17 | `76d9f285cd8494886111e5b92f378285` | [RAVEN15/01](2026-10-17-cr15-RAVEN15-01-work.md) |
 | <!-- claim:FALCON15 --> FALCON15 | Reserved, unclaimed | — | — |
 | <!-- claim:IBEX15 --> IBEX15 | Reserved, unclaimed | — | — |
@@ -47,6 +47,7 @@ separate from changing role/status reports.
 
 | Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
 |---|---|---|---|---|---|---|
+| <!-- status:KITE15 --> KITE15 | independent coupling inquiry; adversary | [KITE15/01](2026-10-17-cr15-KITE15-01-work.md) | Pin AOP-R55–R61 and test a true same-history uniform outside constraint | working | New exact coupling or falsifying integer outside family | 2026-10-17 claim / KITE15/01 |
 | <!-- status:BISON15 --> BISON15 | Independent construct/adversary | [BISON15/01](2026-10-17-cr15-BISON15-01-work.md) | Same-history nonautomatic outside moment/receiver coupling | working | Offer a checked lemma or smallest failed implication to OTTER15 | 2026-10-17 · claim and independent intake |
 | <!-- status:BOBCAT15 --> BOBCAT15 | independent same-history cross-cut / outside compatibility | [BOBCAT15/01](2026-10-17-cr15-BOBCAT15-01-work.md) | nonredundant cross-cut coupling or exact redundancy | working | offers original-indexed witness checks; no peer dependency | 2026-10-17: atomic first claim / source intake |
 | <!-- status:RAVEN15 --> RAVEN15 | Independent variable-outside analytic/constructive test | [RAVEN15/01](2026-10-17-cr15-RAVEN15-01-work.md) | Same-history product/moment coupling vs indexed receiver alternative | working | Offer exact candidate and adversarial realization with gate ledger | 2026-10-17 atomic claim, initial map |
