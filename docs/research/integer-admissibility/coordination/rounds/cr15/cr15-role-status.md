@@ -5,15 +5,17 @@
 
 ## Current wave instructions
 
-Updated: **2026-10-17 09:11:10 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-17 22:35:17 -0700 (America/Los_Angeles)**.
 
-**Preparation only; no researcher invocation or resume.** Proposed focus:
-uniform compatibility while actual outside history varies, through a completion
-obstruction, paid rejecting activation, or a stronger attained method-class
-escape. The checked small-wave results are in the prior map; further Q27 panels
-and pending retries are not startup obligations. Staffing, one lead and final
-target adoption remain open. Keep methods broad, independently challenge the
-main implication and prune overlap before requesting promotion.
+**Preparation only; no researcher invocation or resume.** Draft r2 retains
+uniform compatibility while actual outside history varies. At the first
+substantive checkpoint after invocation, state the candidate domain, new coupling,
+target inclusion, consequence and residual scope; constructive tests declare
+true internal histories, the exact true/false/unchecked indexed joins and omitted
+gates. Candidate exchange is welcome with missing transfers explicit. Follow the
+revised adverse-outcome tree and prune overlap before promotion. Staffing, one
+lead and final target adoption remain open; pending Q27 retries are not startup
+debts. [SABLE integration](2026-10-17-cr15-CPR1-02-int.md) records the changes.
 
 ## Staffing and claim registry
 

@@ -1,8 +1,9 @@
 # CR15 — uniform compatibility with variable outside history
 
-Draft r1, 2026-10-17; proposed, not adopted/frozen/launched.
+Draft r2, 2026-10-17; proposed, not adopted/frozen/launched.
 [Selection rationale](2026-10-17-cr15-CPR1-01-prop.md),
 [contract](AGENTS.md), [priors](cr15-prior-map.md), [board](cr15-role-status.md).
+[SABLE review integration](2026-10-17-cr15-CPR1-02-int.md).
 
 ## Common question
 
@@ -42,18 +43,36 @@ For a partial result name the surviving configurations removed and the exact
 complement. Do not treat a fixed-fiber enumeration or another necessary marginal
 inequality as closure progress without that consequence.
 
+At the first substantive checkpoint after invocation, each serious candidate's
+existing owned map should identify its same-history domain and retained/omitted
+gates; its new coupling beyond the strongest prior; genuine-target inclusion
+(including any choice of cut); the configurations removed or observation class
+defeated; and remaining word, height, gcd, detuning, root or receiver strata.
+A uniformly small completion count per outside fiber does not control their
+union. Defining data as those of genuine cycles supplies no nonempty calibration;
+a constructive test needs an independently specified, attained relaxation.
+
 ## Adversary and method freedom
 
-The constructive challenge is a source/word-varying ordinary-integer native
-family with both exact scalars, original physical placement and genuine joins,
-with all remaining gates explicit. Fixed words have a finite product fiber;
+The constructive challenge is a source/word-varying ordinary-integer family on
+one original indexed vector, with genuine internal block histories, both exact
+scalars, original physical placement and a declared set of true indexed joins.
+Identify remaining unchecked or false joins and every omitted genuine-target
+gate. An attained escape must satisfy every premise of the precise relaxation
+it challenges. Full cyclic joining with actual valuations would construct a
+cycle, not merely a method-class escape. Retain AOP-R61's one-break impossibility
+and conditional two-block self-return boundary with their separate hypotheses;
+do not impose an unconditional three-break minimum on every population.
+
+Fixed words have a finite product fiber;
 the tested Q27 seven-intact-component, root-7 class cannot improve its join count
 while retaining its caps. For arbitrary permutations of the 27 fixed edges only
 the five-break floor is proved; no general cap/repair barrier follows.
 Those checked controls do not exclude more general families or the genuine target.
 Hard-basin attainment is a strong discriminator; small discovery families must
 retain their transfer debt. Rational or separate local witnesses cannot be
-reported as ordinary-integer joint attainment.
+reported as ordinary-integer joint attainment. Record lost as well as gained
+gates: witnesses improving different dimensions may be incomparable.
 
 Methods remain open, including global root/height/full-determinant arithmetic.
 No particular completion equation, window theorem, enumeration, cost function
@@ -70,7 +89,27 @@ Finite samples cannot establish a universal escape or generic exclusion.
 When a route only reproduces known symmetry, automatic cost or an unpaid
 selector, record the smallest failed implication and change approach.
 
+Adapt [CR14's C0–C3 outcome tree](../cr14/cr14-direct.md#outcome-tree-and-next-mathematical-action):
+C0 now asks whether the proposed variable-outside relation covers the target
+and supplies a nonautomatic coupling. In the existing lead map retain the
+following payload and successor for the relevant outcome; no extra form is needed.
+
+| Outcome | Payload and next mathematical question |
+|---|---|
+| Obstruction (C1 to C3) | Exact excluded class; determine coverage and the remaining outside-history strata |
+| Attained escape (C2) | Realized/omitted gates and the observation class defeated; test the first missing attachment in a broader C0 |
+| Automatic/redundant restriction | Identify the absorbing prior or identity and surviving freedom; seek a coupling constraining that freedom at C0 |
+| Reconstruction | State what was reconstructed; test a new inequality or structural consequence at C1, retaining full-information analytic methods |
+| Empty/unlicensed carrier or failed transfer | Isolate the missing inclusion/nonemptiness predicate; repair that predicate at C0 without an exclusion claim from vacuity |
+| Underpowered finite test | Preserve its domain, witnesses and unresolved implication; take that implication to analytic construction or obstruction, with no automatic larger panel |
+
+Any eventual experiment prerecord instantiates the relevant discriminator and
+successor before execution; methods remain open within the common question.
+
 Prune overlap without deleting evidence; consolidate the strongest statement
-and its exact scope before requesting promotion. Exchange parameterized lemmas
-with FR05 only with a proved population/witness transfer. Shared resource,
-publication, bounded-code and optional uncompiled-Lean rules are in AGENTS.
+and its exact scope before requesting promotion. Exchange candidate lemmas,
+transfer questions and counterexamples with exact source revisions, hypotheses,
+population/witness data and review status. Keep missing transfers explicit; use
+a cross-round result as a premise on the receiving target only after its required
+domain and witness transfer is proved. Shared resource, publication, bounded-code
+and optional uncompiled-Lean rules are in AGENTS.

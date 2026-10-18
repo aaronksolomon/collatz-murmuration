@@ -21,5 +21,15 @@ For candidate comparison ask whether the **same integer history** supplies outsi
 data, completion, original receiver labels, phase/root caps and target membership.
 Keep fixed-word finiteness distinct from a uniform bound over word growth.
 Rational or independently local witnesses do not pay missing integer attachment.
+Small per-fiber completion counts do not control the union of variable-outside
+fibers. Constructive tests specify an independently described relaxation, true
+internal histories and an explicit set of indexed joins, with unchecked/false
+joins and lost gates recorded. Full indexed closing would be an actual cycle;
+R61's one-break and conditional two-block boundaries keep their separate scopes.
+Compare incomparable witness families without claiming one dominates the other.
 The [draft direction](cr15-direct.md) selects effort, not additional premises;
 the broad IA17 portfolio and inactive neutral-source route remain unchanged.
+
+[SABLE's review](2026-10-17-cr15-SABLE15-01-rev.md) and
+[integration dispositions](2026-10-17-cr15-CPR1-02-int.md) refine this intake;
+adopted source mathematics is unchanged.

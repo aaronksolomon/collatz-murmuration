@@ -21,3 +21,14 @@ Lean propositions or proof outlines may be drafted if mathematically useful,
 marked **uncompiled and formally unchecked**. No Lean/Lake compilation,
 elaboration, tactic testing, editor diagnostics or local/cloud formal checks in
 this research round; formal checking belongs to the separate integration workflow.
+
+## Launch template — inactive until adoption and assignment
+
+Follow the [one-sentence, full-URL prompt specification](../../generic-launch-prompt.md).
+After final readiness/adoption and actual assignment, replace `ID` with the
+reserved fresh identity or verified continuing lineage; this saved template
+does not invoke a worker or reserve an identity.
+
+```text
+You are agent ID; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/cr15, and read and follow that folder's AGENTS.md and linked intake files.
+```
