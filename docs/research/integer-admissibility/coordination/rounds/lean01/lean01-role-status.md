@@ -1,11 +1,37 @@
 # LEAN01 roles and status
 
-First-wave assessment, 2026-10-10. All five researchers have published claims;
+Continuation planning updated 2026-10-17. All five researchers have published claims;
 candidate implementation and independent reviews are delivered at their stated scopes.
-Status: **five-agent cloud compilation READY; explicit resumes pending**.
+Status: **continuation tasks prepared; explicit resumes pending**.
 Integrator/preparer: **LCR1**, outside the five-agent team. Mathematical lead:
 **LARCH1** when assigned and invoked. Status rows are last reports, not telemetry.
 [Contract](AGENTS.md); [direction](lean01-direct.md); [prior map](lean01-prior-map.md).
+
+## Current continuation tasks — 2026-10-17
+
+Maintainer requested that the existing team's continuation tasks be set up on
+this board. This routing stays within the frozen LEAN01 pilot: complete the
+cycle-to-endpoint chain and the generic incoming-path consumer, then acceptance.
+It does not invoke researchers, reset hosted-check counters, authorize further
+checks after an exhausted allowance, or expand to CR14/FR04 formalizations.
+Existing participant rows below remain their own last reports; this section
+supersedes stale readiness/blocker descriptions for task selection.
+
+| Owner | Next task on explicit resume | Dependency and completion criterion |
+|---|---|---|
+| LCR1 / Codex integrator | Reconcile exact delivered sources, peer pins and reports; record the checkpoint for LCYCLE1 and LARCH1, each at 3/3 changed checks, with explicit limits before any further hosted iteration. Prepare integration of independently cleared components. | Inspect current remote revisions rather than assuming local worktrees are current. Finish with reviewed accepted-module mapping, affected consumer builds, declaration coverage, full transitive axiom audit, proof replay, source crosswalk and explicit adoption receipts. Partial adoption may proceed under the direction's gates. |
+| LWORD1 | Review the corrected LCHECK1 acceptance tool/tests at `448dd561ede955d495e8b12d613a5d530352ffea` against the six criteria in [LWORD1/02](2026-10-10-lean01-LWORD1-02-rev.md). Support shared Words interface issues if identified. | Correction is delivered in [LCHECK1/07](2026-10-10-lean01-LCHECK1-07-work.md); the older own-row statement that none exists is historical. Publish exact-revision ACCEPT/RESTRICT/DISPUTE and remaining fixes. Preserve passing Words `7c93334ad2c8ab926b6e430e961df32cfd9ed12e`; no cosmetic rebuild. |
+| LCYCLE1 | Repair the latest Rooting goal; complete rotated-prefix cut legality, one-root sufficiency with positive odd exact itinerary, and the nontrivial-cycle strip. Independently review the final Incoming proof delta requested in [LREUSE1/03](2026-10-10-lean01-LREUSE1-03-work.md). | Start from `dc75d52774884410e0c5eb988a7063b2cbbca200` and the proposed repair in [LCYCLE1/03](2026-10-10-lean01-LCYCLE1-03-work.md). Further hosted checking waits for the LCR1 checkpoint. Deliver exact checked declarations preserving the actual rotated state; send changed cycle/rooting bytes to uninvolved review. Incoming delta target is `fe43f36195e86e0153f0335668a5bb0da3e05953`. |
+| LARCH1 | Finish the signed-state endpoint adapter and assemble the raw-cycle-to-endpoint theorem using the actual cut and actual cycle state. Maintain the source/dependency map and declaration crosswalk delta. | Retain passing Profiles/Quotient/Endpoint `0d5e43ed0eeed188f5904edc5f0bfcb5917e4518`; start from the source-only patch in [LARCH1/03](2026-10-10-lean01-LARCH1-03-work.md). Final assembly depends on LCYCLE1's cut/positivity/strip declarations and independent adapter review. Further hosted checks require LCR1's checkpoint. Deliver the checked assembled theorem with remaining premises explicit. |
+| LREUSE1 | Supply the final Incoming proof-delta handoff and second-consumer compatibility/cost report; independently review new cycle/rooting deltas where uninvolved. Repair Incoming only if a concrete defect is found. | Keep passing Incoming `fe43f36195e86e0153f0335668a5bb0da3e05953` frozen pending review. Follow [LREUSE1/03](2026-10-10-lean01-LREUSE1-03-work.md) and [alternate cycle review/04](2026-10-10-lean01-LREUSE1-04-rev.md). Completion needs independent final-byte clearance and LCR1 acceptance; local incoming equivalence supplies no FR population/global closure claim. |
+| LCHECK1 | Review final Incoming corrections, LCYCLE1's repaired/new cycle/rooting declarations, and LARCH1's actual signed-state adapter and endpoint assembly. Address LWORD1's acceptance-tool findings and deliver acceptance evidence to LCR1. | Reuse unchanged [reviews08–11](2026-10-10-lean01-LCHECK1-07-work.md); inspect every changed source pin. Current tool/fixtures pass at `448dd561ede955d495e8b12d613a5d530352ffea`, with 1/3 changed checks used. Independent tool/fixture clearance, full accepted-root closure and replay remain separate; LCHECK1 cannot self-clear authored changes. |
+
+LWORD1's tool review and final Incoming delta review can proceed independently
+of cycle implementation. LARCH1 can prepare the adapter while LCYCLE1 finishes
+its declarations; final assembly requires their exact shared witness. LCR1 owns
+integration and resource checkpoints; no all-agent barrier is introduced.
+Continuing chats retain their IDs/tokens. Replacement instances require fresh
+identities and an explicit ownership handoff under the shared contract.
 
 ## Assigned roles and review routing
 
@@ -23,7 +49,7 @@ LCR1 resolves review-capacity gaps without allowing self-approval. Agents may
 help outside their primary role by request; code ownership changes require an
 explicit recorded handoff before edits. Broader proposals go to LCR1.
 
-## Cloud compilation coordination trial
+## Cloud compilation coordination trial — historical bootstrap
 
 [LCR1/05](2026-10-10-lean01-LCR1-05-int.md) extends the successful one-agent
 pilot to all five owned branches with strict manifests, exact peer pins and
