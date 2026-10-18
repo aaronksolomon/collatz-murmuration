@@ -48,7 +48,7 @@ follow shared lost-response/race recovery and never inherit an old lineage's tok
 | <!-- claim:IBEX15 --> IBEX15 | Claimed | `IBEX15-bdef2cac3a72d802216d450030ce464d` | [IBEX15/01](2026-10-17-cr15-IBEX15-01-work.md) |
 | <!-- claim:PUMA15 --> PUMA15 | Claimed | `PUMA15-13639f8273cd6666c498646cd2c3064a` | [PUMA15/01](2026-10-17-cr15-PUMA15-01-work.md) |
 | <!-- claim:ORCA15 --> ORCA15 | Claimed | `ORCA15-9b3fbd3571f04a239cae5a5d33c441b2` | — |
-| <!-- claim:HERON15 --> HERON15 | Reserved, unclaimed | — | — |
+| <!-- claim:HERON15 --> HERON15 | Claimed | `HERON15-c94f9d4219755925f261e5e509dd1241` | — |
 
 ## Actual participants
 
