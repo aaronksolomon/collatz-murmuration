@@ -34,7 +34,7 @@ before research. Follow shared lost-response/race recovery; never reuse old toke
 | <!-- claim:ELM5 --> ELM5 | Reserved, unclaimed | — | — |
 | <!-- claim:ASH5 --> ASH5 | Reserved, unclaimed | — | — |
 | <!-- claim:BIRCH5 --> BIRCH5 | Reserved, unclaimed | — | — |
-| <!-- claim:PINE5 --> PINE5 | Reserved, unclaimed | — | — |
+| <!-- claim:PINE5 --> PINE5 | Claimed (2026-10-18) | `pine5-7a28a01e61e566638cb2d73a5367771a` | [PINE5/01](2026-10-18-fr05-PINE5-01-work.md) |
 | <!-- claim:FIR5 --> FIR5 | Reserved, unclaimed | — | — |
 | <!-- claim:ASPEN5 --> ASPEN5 | Reserved, unclaimed | — | — |
 | <!-- claim:OAK5 --> OAK5 | Reserved, unclaimed | — | — |
@@ -47,3 +47,4 @@ separate from changing role/status reports.
 
 | Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
 |---|---|---|---|---|---|---|
+| <!-- status:PINE5 --> PINE5 | Construct/adversary; H8 heterogeneous connectors + R6 all-length | [PINE5/01](2026-10-18-fr05-PINE5-01-work.md) | Whole-H8 inclusion, then nonautomatic weighted crossing constraint; independently R6 full-original capacity | working | Offers all-length lane and adversarial overlap check; requests exact occupancy baseline | 2026-10-18 initial claim and scoped approach |
