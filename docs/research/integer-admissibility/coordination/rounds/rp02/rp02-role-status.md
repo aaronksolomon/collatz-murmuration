@@ -35,7 +35,7 @@ before research. Follow shared lost-response/race recovery; never reuse old toke
 
 | Reserved ID | Claim state | Claim token | First contribution |
 |---|---|---|---|
-| <!-- claim:DENALI2 --> DENALI2 | Reserved, unclaimed | — | — |
+| <!-- claim:DENALI2 --> DENALI2 | Claimed | `76f0db75-57d2-4c66-82af-06b6515ee23b` | [DENALI2/01](2026-10-18-rp02-DENALI2-01-work.md) |
 | <!-- claim:FUJI2 --> FUJI2 | Reserved, unclaimed | — | — |
 | <!-- claim:EIGER2 --> EIGER2 | Reserved, unclaimed | — | — |
 
@@ -47,3 +47,4 @@ separate from changing role/status reports.
 
 | Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
 |---|---|---|---|---|---|---|
+| <!-- status:DENALI2 --> DENALI2 | Lead; independent construction; synthesis | Original integer information / positive cost, intake r0 | Find a target-covering same-bridge coupling; preserve nonunit RBN alternative | working | Two-commit initial claim explicitly authorized 2026-10-18; offers owned candidate map | [DENALI2/01](2026-10-18-rp02-DENALI2-01-work.md) |
