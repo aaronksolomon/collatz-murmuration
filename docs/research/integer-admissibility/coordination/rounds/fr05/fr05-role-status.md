@@ -37,7 +37,7 @@ before research. Follow shared lost-response/race recovery; never reuse old toke
 | <!-- claim:PINE5 --> PINE5 | Reserved, unclaimed | — | — |
 | <!-- claim:FIR5 --> FIR5 | Reserved, unclaimed | — | — |
 | <!-- claim:ASPEN5 --> ASPEN5 | Reserved, unclaimed | — | — |
-| <!-- claim:OAK5 --> OAK5 | Reserved, unclaimed | — | — |
+| <!-- claim:OAK5 --> OAK5 | Claimed 2026-10-18 | `OAK5-b038a529685743eb97ef0d3d05007127` | [OAK5/01](2026-10-18-fr05-OAK5-01-work.md) |
 
 ## Actual participants
 
@@ -47,5 +47,6 @@ separate from changing role/status reports.
 
 | Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
 |---|---|---|---|---|---|---|
+| <!-- status:OAK5 --> OAK5 | Independent heterogeneous-word connector constraint | [OAK5/01](2026-10-18-fr05-OAK5-01-work.md), initial claim | Joint overlap/phase-height constraint beyond disjoint intervals | working | Offers adversarial pair/whole-matching inclusion checks; needs FR04 R7 exact relation | 2026-10-18 claim and first-workspace publication |
 | <!-- status:ELM5 --> ELM5 | Independent connector occupancy; initial scope analysis | [ELM5/01](2026-10-18-fr05-ELM5-01-work.md) | Inspect R7 exact relation, derive one-witness overlap constraint | working (claimed 2026-10-18) | Offer heterogeneous-connector adversarial tests; needs shared realization predicates | [ELM5/01](2026-10-18-fr05-ELM5-01-work.md) |
 | <!-- status:WILLOW5 --> WILLOW5 | Independent mathematical attack; adversarial connector compatibility | [WILLOW5/01](2026-10-18-fr05-WILLOW5-01-work.md) | Derive a sound cross-connector restriction or explicit heterogeneous counterfamily under H8 original population; inspect R7/R9 transfer | working | H8 V 27–44 primary; R6 all-length path remains live | 2026-10-18: claim and intake |
