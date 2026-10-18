@@ -72,3 +72,46 @@ without silently enlarging/replacing the prerecord.
   verifying original root/period; if none, report.
 - More candidates than limit or an invalid check:
   stop and mark inconclusive.
+
+
+## Completed bounded execution — 2026-10-18
+
+Status: **completed within preregistered domain**, no input change,
+search expansion, external tools, installation or Lean checks.
+Implementation: [scan.py](scan.py), Python 3 standard library
+\`itertools.product\`, \`math.prod\`, \`collections.Counter\`;
+exact outcome: [verification.json](verification.json).
+The exact fixed-row Cartesian lists, in original index order, were
+~~~text
+t=0: (7,19,31,43)
+t=1: (11,23,35,47)
+t=2: (17,41,65,89)
+t=3: (1,25,49)
+t=4: (1,25,49)
+~~~
+All values pass the exact outgoing valuation,
+positive odd type, incoming one-step past congruence
+and corresponding strict original physical center cap.
+
+Cartesian population $4\cdot4\cdot4\cdot3\cdot3=576$;
+96 pass the separate first moment. Among those moment
+survivors, 63 have 0 original joins, 27 have 1,
+and 6 have 2. Sixty-eight have pairwise distinct
+sources; 53 additionally pass the stricter root
+bound $13x_0<319$ (these counts are separate
+marginals on the 96).
+**No one of the 576 passes exact product balance**,
+so none passes both scalars. Thus joint-join,
+joint-distinct and joint-root populations are empty.
+The output is a *finite null* before global root
+and least-period tests, not a theorem over variable words.
+
+A separately checked short **analytic prime-support
+certificate** accounts for the entire product null
+without trusting the enumeration; see
+[BOBCAT15/02 checkpoint PINSIEVE1](../2026-10-18-cr15-BOBCAT15-02-work.md).
+This shows the product gate, after the paid local
+mixed genealogy/caps, is first decisive here.
+No additional panel was opened. Negative and
+moment-only branches remain recorded above,
+rather than being interpreted as cycle witnesses.
