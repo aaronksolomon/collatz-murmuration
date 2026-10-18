@@ -217,3 +217,37 @@ for l in range(27,45):
 \`\`\`
 
 **Successor:** If positive and stronger on same 28–34 original span, prove the formula and source-to-whole-matching transfer, then explicitly compare external prior Q5 predicates and request independent semantic review. The *joint heterogeneous occupied-capacity upper* remains a separate F1 obligation.
+
+
+## Executed outcome 3 — Q4 word-count deletion and fresh Q>=5 source-matching
+
+The third preregistered exact arithmetic check was executed unchanged with Python 3 Fraction/math.comb on all 18 lengths; no trajectories or unplanned domain expansion. Values are **strict** analytic lower certificates, *not observed cycles or maximum matchings*.
+
+| One selected \(\ell\) | Complete \(Q=4\) word cap \(N_{\ell,4}\) | Strict residual Q>=5 source lower \(M_{\ell,5}\) | Strict later matching lower \(L_{\ell,5}\) at \(T<90000\) | Floor \(L_{\ell,5}\) |
+|---:|---:|---:|---:|---:|
+| 27 | 767340 | \(5221220891/2176\) | \(1896097051/4352\) | 435684 |
+| 28 | 912485 | \(13661968303/4352\) | \(7011720623/8704\) | **805574** |
+| 29 | 1078800 | \(13613164737/4352\) | \(6962917057/8704\) | 799967 |
+| 30 | 1268520 | \(12950260039/4352\) | \(6300012359/8704\) | 723806 |
+| 31 | 1391280 | \(12495801011/4352\) | \(5845553331/8704\) | 671593 |
+| 32 | 1518440 | \(188332157/68\) | \(84422037/136\) | 620750 |
+| 33 | 1708245 | \(11334183293/4352\) | \(4683935613/8704\) | 538135 |
+| 34 | 1849260 | \(10793682641/4352\) | \(4143434961/8704\) | **476038** |
+| 35 | 1993005 | \(2566857979/1088\) | \(904296059/2176\) | 415577 |
+| 36 | 2220777 | \(9373576659/4352\) | \(2723328979/8704\) | 312882 |
+| 37 | 2376140 | \(8753597437/4352\) | \(2103349757/8704\) | 241653 |
+| 38 | 2531750 | \(4084037001/2176\) | \(758913161/4352\) | 174382 |
+| 39 | 2798250 | \(7099241757/4352\) | \(448994077/8704\) | 51584 |
+| 40 | 2961840 | \(6428078697/4352\) | \(-222168983/8704\) | -25525 (non-firing) |
+| 41 | 3122273 | \(2908565099/2176\) | \(-416558741/4352\) | -95717 (non-firing) |
+| 42 | 3426885 | \(4579303333/4352\) | \(-2070944347/8704\) | -237931 (non-firing) |
+| 43 | 3590070 | \(3896320751/4352\) | \(-2753926929/8704\) | -316398 (non-firing) |
+| 44 | 3745665 | \(3305460013/4352\) | \(-3344787667/8704\) | -384282 (non-firing) |
+
+**Positive scoped consequence:** On each actually selected \(\ell=28,\ldots,34\), all \(Q=3,4\) true \(\mathcal V_\ell\) sources may be deleted (with *distinct full code* upper charges) and R1.5 re-applied to the same remaining actual selected sources, giving a \(Q\ge5\), \(<90000\) closed-disjoint matching of later weight **strictly above \(4143434961/8704>476038\)** and at least **476039** pairs. The weakest in this seven-case table is \(\ell=34\), not the largest word count alone as an unlicensed population swap.
+
+At \(\ell=27\), the raw code envelope yields only \(>435684\); the earlier independently proposed ASPEN5-A3 height-weighted Q5 necessity is stronger there (\(>485127\)), but that peer claim awaits its own semantic review and is **not** imported as a premise for this new source result.
+
+At \(\ell=35..39\), positive but weaker raw-code matching lower bounds survive; on40..44 they become negative, so no Q>=5 matching is certified by this **specific unweighted code deletion**. Never interpret negative as absence of \(Q\ge5\) actual sources. Independently proposed/accepted longer-suffix results of peers may supply different positive Q5 necessity under their exact source guards.
+
+**Review debt:** The whole-source deletion and matching transfer, numerical table and comparison must be independently checked; the run is owner arithmetic, not a peer semantic review. The number of different complete Q4 syntactic words gives at most that many *actual* selected sources because of dynamic capture and least period; it does not certify all those words are simultaneously attainable or bound the already much larger heterogeneous complement by itself.
