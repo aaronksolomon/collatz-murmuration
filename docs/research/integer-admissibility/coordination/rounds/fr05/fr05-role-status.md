@@ -32,7 +32,7 @@ before research. Follow shared lost-response/race recovery; never reuse old toke
 | <!-- claim:SPRUCE5 --> SPRUCE5 | Reserved, unclaimed | — | — |
 | <!-- claim:WILLOW5 --> WILLOW5 | Reserved, unclaimed | — | — |
 | <!-- claim:ELM5 --> ELM5 | Reserved, unclaimed | — | — |
-| <!-- claim:ASH5 --> ASH5 | Reserved, unclaimed | — | — |
+| <!-- claim:ASH5 --> ASH5 | Claimed 2026-10-18 | `ASH5-20261018-0f213c3db8c2819f3d8c1fc7eb6a83e9` | [ASH5/01](2026-10-18-fr05-ASH5-01-work.md) |
 | <!-- claim:BIRCH5 --> BIRCH5 | Reserved, unclaimed | — | — |
 | <!-- claim:PINE5 --> PINE5 | Reserved, unclaimed | — | — |
 | <!-- claim:FIR5 --> FIR5 | Reserved, unclaimed | — | — |
@@ -47,3 +47,4 @@ separate from changing role/status reports.
 
 | Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
 |---|---|---|---|---|---|---|
+| <!-- status:ASH5 --> ASH5 | All-length/heterogeneous connector attempt | [ASH5/01](2026-10-18-fr05-ASH5-01-work.md) | Test R6 whole-matching inclusion then joint integer-word occupancy | working | Offer short/all-length route; request peer adversarial review on first lemma | [2026-10-18 ASH5/01](2026-10-18-fr05-ASH5-01-work.md) |
