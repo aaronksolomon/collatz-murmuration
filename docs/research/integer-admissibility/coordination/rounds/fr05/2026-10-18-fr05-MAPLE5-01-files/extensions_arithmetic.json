@@ -1,0 +1,351 @@
+{
+  "python": "3.12.14",
+  "domain": "20 source-formula strata; 4 short matching substitutions",
+  "uniform_Q5_35_44": "2610531387/2176",
+  "uniform_Q5_37_44": "944955654711/583168",
+  "long_rows": [
+    {
+      "ell": 35,
+      "strata": [
+        {
+          "Q": 3,
+          "r0": 19,
+          "m": 54,
+          "H": 19,
+          "image_mult": 171,
+          "retained_runs": 29,
+          "per_tail_weight": "1333/64",
+          "source_weight_cap": "5178705/32"
+        },
+        {
+          "Q": 4,
+          "r0": 21,
+          "m": 56,
+          "H": 18,
+          "image_mult": 10,
+          "retained_runs": 10,
+          "per_tail_weight": "10",
+          "source_weight_cap": "738150"
+        }
+      ],
+      "mu": 64,
+      "C9": "5789757691/1088",
+      "combined_weight_cap": "28799505/32",
+      "matching_lower": "2679614457/2176",
+      "minimum_pairs": 1231441
+    },
+    {
+      "ell": 36,
+      "strata": [
+        {
+          "Q": 3,
+          "r0": 20,
+          "m": 56,
+          "H": 19,
+          "image_mult": 19,
+          "retained_runs": 19,
+          "per_tail_weight": "19",
+          "source_weight_cap": "160284"
+        },
+        {
+          "Q": 4,
+          "r0": 21,
+          "m": 57,
+          "H": 18,
+          "image_mult": 4,
+          "retained_runs": 4,
+          "per_tail_weight": "4",
+          "source_weight_cap": "329004"
+        }
+      ],
+      "mu": 65,
+      "C9": "23303780307/4352",
+      "combined_weight_cap": "489288",
+      "matching_lower": "164566062775/113152",
+      "minimum_pairs": 1454381
+    },
+    {
+      "ell": 37,
+      "strata": [
+        {
+          "Q": 3,
+          "r0": 20,
+          "m": 57,
+          "H": 19,
+          "image_mult": 7,
+          "retained_runs": 7,
+          "per_tail_weight": "7",
+          "source_weight_cap": "63973"
+        },
+        {
+          "Q": 4,
+          "r0": 22,
+          "m": 59,
+          "H": 18,
+          "image_mult": 1,
+          "retained_runs": 1,
+          "per_tail_weight": "1",
+          "source_weight_cap": "91390"
+        }
+      ],
+      "mu": 67,
+      "C9": "23445605629/4352",
+      "combined_weight_cap": "155363",
+      "matching_lower": "956088914999/583168",
+      "minimum_pairs": 1639475
+    },
+    {
+      "ell": 38,
+      "strata": [
+        {
+          "Q": 3,
+          "r0": 21,
+          "m": 59,
+          "H": 18,
+          "image_mult": 1,
+          "retained_runs": 1,
+          "per_tail_weight": "1",
+          "source_weight_cap": "9880"
+        },
+        {
+          "Q": 4,
+          "r0": 23,
+          "m": 61,
+          "H": 17,
+          "image_mult": 1,
+          "retained_runs": 1,
+          "per_tail_weight": "1",
+          "source_weight_cap": "101270"
+        }
+      ],
+      "mu": 69,
+      "C9": "11792297225/2176",
+      "combined_weight_cap": "111150",
+      "matching_lower": "504267514093/300288",
+      "minimum_pairs": 1679280
+    },
+    {
+      "ell": 39,
+      "strata": [
+        {
+          "Q": 3,
+          "r0": 22,
+          "m": 61,
+          "H": 18,
+          "image_mult": 1,
+          "retained_runs": 1,
+          "per_tail_weight": "1",
+          "source_weight_cap": "10660"
+        },
+        {
+          "Q": 4,
+          "r0": 23,
+          "m": 62,
+          "H": 17,
+          "image_mult": 1,
+          "retained_runs": 1,
+          "per_tail_weight": "1",
+          "source_weight_cap": "111930"
+        }
+      ],
+      "mu": 71,
+      "C9": "23720831005/4352",
+      "combined_weight_cap": "122590",
+      "matching_lower": "1044915013899/617984",
+      "minimum_pairs": 1690845
+    },
+    {
+      "ell": 40,
+      "strata": [
+        {
+          "Q": 3,
+          "r0": 22,
+          "m": 62,
+          "H": 17,
+          "image_mult": 1,
+          "retained_runs": 1,
+          "per_tail_weight": "1",
+          "source_weight_cap": "11480"
+        },
+        {
+          "Q": 4,
+          "r0": 24,
+          "m": 64,
+          "H": 16,
+          "image_mult": 1,
+          "retained_runs": 1,
+          "per_tail_weight": "1",
+          "source_weight_cap": "123410"
+        }
+      ],
+      "mu": 72,
+      "C9": "23854396265/4352",
+      "combined_weight_cap": "134890",
+      "matching_lower": "133235632561/78336",
+      "minimum_pairs": 1700823
+    },
+    {
+      "ell": 41,
+      "strata": [
+        {
+          "Q": 3,
+          "r0": 23,
+          "m": 64,
+          "H": 17,
+          "image_mult": 1,
+          "retained_runs": 1,
+          "per_tail_weight": "1",
+          "source_weight_cap": "12341"
+        },
+        {
+          "Q": 4,
+          "r0": 25,
+          "m": 66,
+          "H": 16,
+          "image_mult": 1,
+          "retained_runs": 1,
+          "per_tail_weight": "1",
+          "source_weight_cap": "135751"
+        }
+      ],
+      "mu": 74,
+      "C9": "11992684011/2176",
+      "combined_weight_cap": "148092",
+      "matching_lower": "275475080567/161024",
+      "minimum_pairs": 1710771
+    },
+    {
+      "ell": 42,
+      "strata": [
+        {
+          "Q": 3,
+          "r0": 24,
+          "m": 66,
+          "H": 17,
+          "image_mult": 1,
+          "retained_runs": 1,
+          "per_tail_weight": "1",
+          "source_weight_cap": "13244"
+        },
+        {
+          "Q": 4,
+          "r0": 25,
+          "m": 67,
+          "H": 16,
+          "image_mult": 1,
+          "retained_runs": 1,
+          "per_tail_weight": "1",
+          "source_weight_cap": "148995"
+        }
+      ],
+      "mu": 76,
+      "C9": "24113821093/4352",
+      "combined_weight_cap": "162239",
+      "matching_lower": "284426417471/165376",
+      "minimum_pairs": 1719878
+    },
+    {
+      "ell": 43,
+      "strata": [
+        {
+          "Q": 3,
+          "r0": 24,
+          "m": 67,
+          "H": 16,
+          "image_mult": 1,
+          "retained_runs": 1,
+          "per_tail_weight": "1",
+          "source_weight_cap": "14190"
+        },
+        {
+          "Q": 4,
+          "r0": 26,
+          "m": 69,
+          "H": 15,
+          "image_mult": 1,
+          "retained_runs": 1,
+          "per_tail_weight": "1",
+          "source_weight_cap": "163185"
+        }
+      ],
+      "mu": 77,
+      "C9": "24239827439/4352",
+      "combined_weight_cap": "177375",
+      "matching_lower": "1157763941091/670208",
+      "minimum_pairs": 1727470
+    },
+    {
+      "ell": 44,
+      "strata": [
+        {
+          "Q": 3,
+          "r0": 25,
+          "m": 69,
+          "H": 16,
+          "image_mult": 1,
+          "retained_runs": 1,
+          "per_tail_weight": "1",
+          "source_weight_cap": "15180"
+        },
+        {
+          "Q": 4,
+          "r0": 27,
+          "m": 71,
+          "H": 15,
+          "image_mult": 1,
+          "retained_runs": 1,
+          "per_tail_weight": "1",
+          "source_weight_cap": "178365"
+        }
+      ],
+      "mu": 79,
+      "C9": "24363456301/4352",
+      "combined_weight_cap": "193545",
+      "matching_lower": "1192947348195/687616",
+      "minimum_pairs": 1734904
+    }
+  ],
+  "short_rows": [
+    {
+      "ell": 21,
+      "span": 40000000,
+      "cap_per_word": 1793,
+      "exceptional_weight_cap": 3175403,
+      "matching_lower": "29754696957/216903680",
+      "unreduced_numerator": 29754696957,
+      "unreduced_denominator": 216903680,
+      "minimum_pairs": 138
+    },
+    {
+      "ell": 22,
+      "span": 40000000,
+      "cap_per_word": 1793,
+      "exceptional_weight_cap": 453629,
+      "matching_lower": "103786949757/216903680",
+      "unreduced_numerator": 103786949757,
+      "unreduced_denominator": 216903680,
+      "minimum_pairs": 479
+    },
+    {
+      "ell": 22,
+      "span": 20000000,
+      "cap_per_word": 1793,
+      "exceptional_weight_cap": 453629,
+      "matching_lower": "29288288289/216903680",
+      "unreduced_numerator": 29288288289,
+      "unreduced_denominator": 216903680,
+      "minimum_pairs": 136
+    },
+    {
+      "ell": 20,
+      "span": 40000000,
+      "cap_per_word": 282,
+      "exceptional_weight_cap": 2497110,
+      "matching_lower": "48204266557/216903680",
+      "unreduced_numerator": 48204266557,
+      "unreduced_denominator": 216903680,
+      "minimum_pairs": 223
+    }
+  ],
+  "status": "PASS"
+}
