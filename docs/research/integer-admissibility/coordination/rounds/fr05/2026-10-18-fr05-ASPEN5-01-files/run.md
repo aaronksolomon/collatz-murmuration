@@ -226,3 +226,41 @@ For \(\ell=35,36\), **only as a separately labeled possible successor**, calcula
 **Command/limits:** One local Python 3 process using math.comb, fractions.Fraction and exact integer exponents/floors/ceilings; 20 parameter pairs and at most 47 source-runs for each scalar bound (no enumeration of words or actual odd trajectories), plus two scalar chronologically packed counts. Recheck proof of \(X_v<2^{H+76}\) separately in symbolic algebra, distinguishing terminal root and nonroot source and not replacing \(\Lambda\) by1 without the valid \(q_v/u\) margin.
 
 **Outcomes:** If the exact M1/matching numbers and full-source transfer check, publish an **independent semantic accept/restrict** review and record the 35–36 branch with its original-source predicates and first missing capacity upper. If a hypothesis/number fails, publish the precise first failed inequality and restrict M1/M2 without extrapolating. This review does not claim original \(\ell=1..26\) coverage or a positive cycle.
+
+## Completed exact review arithmetic G — M1/M2 verified; positive 35–36 Q>=5 boundary
+
+Executed after prerecord G with built-in Python 3 exact integers, math.comb and fractions.Fraction, evaluating exactly \(\ell=35,\dots,44\), \(Q=3,4\); no actual Collatz root/word enumeration, unbounded search, Lean or external services.
+
+| Selected \(\ell\) | Image class counts \(Q=3\) | Image class counts \(Q=4\) | Combined conservative source count | Floor of strict \(Q\ge5\) re-matched later weight |
+|---:|---:|---:|---:|---:|
+| 35 | 225330 | 738150 | 963480 | 545458 |
+| 36 | 160284 | 329004 | 489288 | 782554 |
+| 37 | 63973 | 91390 | 155363 | 949516 |
+| 38 | 9880 | 101270 | 111150 | 971623 |
+| 39 | 10660 | 111930 | 122590 | 965903 |
+| 40 | 11480 | 123410 | 134890 | 959753 |
+| 41 | 12341 | 135751 | 148092 | 953152 |
+| 42 | 13244 | 148995 | 162239 | 946078 |
+| 43 | 14190 | 163185 | 177375 | 938510 |
+| 44 | 15180 | 178365 | 193545 | 930425 |
+
+The counts use \(\binom{\ell+Q-1}{Q}\min(48-r_0,\lceil2^{H+76}/(4\cdot3^m)\rceil)\), exactly MAPLE5-M1, **not** independently realized source genealogies. At 38–44, image multiplicity is exactly 1 per fixed tail vector, while at 37 the \(Q=3\) case permits at most 7, \(Q=4\) at most1. For 35–36 it is strictly insufficient to force the old \(\ge870510\) H8 threshold but does force positive same-original \(Q\ge5\) matchings after deletion.
+
+The exact **source-rematched** lower on 37–44 using the uniform \(Q=3,4\) allowance193545 is
+\[
+\frac12\left(\frac{7795489819}{2176}-193545-1528090\right)
+=\boxed{\frac{4049212059}{4352}}>930425,
+\]
+agreeing with MAPLE5-M2.2. With at least 930426 matched edges and \(q_{196608}=\lfloor(u-1)/196608\rfloor=699503\), the reviewed FIR5-J1 short-interedge gap argument forces \(\ge230922\) short joins. At \(Q\ge5,\ell\ge37\), source-run minimum \(\ge24\) yields per-fixed-next-phase/height degree ≤2, improving to ≤1 at 39–44. None is a global matching-capacity upper.
+
+**Separately preregistered 35–36 extension:** the *same* image-suffix lemma and independently reviewed OAK5-P2 original source lower give
+\[
+\ell=35:\quad
+\sum_{\mathscr M_{\ge5}}w_b>\frac{2373833499}{4352}>545458,
+\qquad
+\ell=36:\quad
+\sum_{\mathscr M_{\ge5}}w_b>\frac{3405675291}{4352}>782554.
+\]
+These matchings are newly extracted in the same retained \(\mathcal V_\ell\) after \(Q=3,4\) deletion, carry \(Q\ge5\) at both endpoints, and remain genuine necessary source families **only under the hypothetical actual cycle**. They are **not** additional masses to add to MAPLE5's 37–44 matching or ASPEN5-A3's 27–34 matching. Source proof is reviewed independently in ASPEN5/04; a later all-H8 case split will explicitly name this dependency. If the long-suffix multiplicity is retracted, this extension is retracted with it.
+
+**Scope and disposition:** Exact arithmetic M1/M2 checks; independently confirm the symbolic stronger-than-54 suffix and nonroot octave, including terminal-root image. The next missing theorem remains a uniform weighted *upper* in a declared joint connector family, not a lower source/edge count. Original selected lengths1–26 and separate H7 remain live.
