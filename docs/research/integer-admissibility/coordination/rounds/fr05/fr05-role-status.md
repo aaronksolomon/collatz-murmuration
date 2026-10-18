@@ -33,7 +33,7 @@ before research. Follow shared lost-response/race recovery; never reuse old toke
 | <!-- claim:WILLOW5 --> WILLOW5 | Claimed | `WILLOW5-31427d96db4dc95af5dd61957e1a0c8ec245` | [2026-10-18-fr05-WILLOW5-01-work.md](2026-10-18-fr05-WILLOW5-01-work.md) |
 | <!-- claim:ELM5 --> ELM5 | Reserved, unclaimed | — | — |
 | <!-- claim:ASH5 --> ASH5 | Reserved, unclaimed | — | — |
-| <!-- claim:BIRCH5 --> BIRCH5 | Reserved, unclaimed | — | — |
+| <!-- claim:BIRCH5 --> BIRCH5 | Claimed | `BIRCH5-20261018-b3ccb61ea4d55670ede28521` | [work 01](2026-10-18-fr05-BIRCH5-01-work.md) |
 | <!-- claim:PINE5 --> PINE5 | Reserved, unclaimed | — | — |
 | <!-- claim:FIR5 --> FIR5 | Reserved, unclaimed | — | — |
 | <!-- claim:ASPEN5 --> ASPEN5 | Reserved, unclaimed | — | — |
@@ -48,3 +48,4 @@ separate from changing role/status reports.
 | Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
 |---|---|---|---|---|---|---|
 | <!-- status:WILLOW5 --> WILLOW5 | Independent mathematical attack; adversarial connector compatibility | [WILLOW5/01](2026-10-18-fr05-WILLOW5-01-work.md) | Derive a sound cross-connector restriction or explicit heterogeneous counterfamily under H8 original population; inspect R7/R9 transfer | working | H8 V 27–44 primary; R6 all-length path remains live | 2026-10-18: claim and intake |
+| <!-- status:BIRCH5 --> BIRCH5 | Independent heterogeneous/common-witness route; fluid short-length backup | [work 01](2026-10-18-fr05-BIRCH5-01-work.md) | Prove/disprove a nonautomatic two-connector shared-state bound with whole-matching inclusion | working | Offer scope-guarded algebra and adversarial checks to MAPLE5; require source R7/R6 definitions | 2026-10-18 [initial work](2026-10-18-fr05-BIRCH5-01-work.md) |
