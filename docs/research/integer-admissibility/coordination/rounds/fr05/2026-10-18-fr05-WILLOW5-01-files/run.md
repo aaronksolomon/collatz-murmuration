@@ -53,3 +53,28 @@ for ell in range(27,36):
 \`\`\`
 
 Check program output against closed-form source packet word capacities; print complete nine-row table only. Evidence stays in this run file; no promoted theorem without independent semantic review.
+
+
+## Executed exact-arithmetic outcome — 2026-10-18
+
+Environment: Python 3, standard-library \`math.comb\` and \`fractions.Fraction\`, no network or external computation. The registered code completed exactly the nine requested lengths; no scope expansion. Results:
+
+| \(\ell\) | Number of eligible \((r,Q)\) labels | Exact \(B_\ell^{54}\) (upper) | Exact \((1741020-B)/3\) | Beats untrimmed 4-color \(435255\)? |
+|---:|---:|---:|---:|:---:|
+| 27 | 54 | 931145775/16 | -301096485/16 | No; three-color certificate non-firing |
+| 28 | 46 | 81271891/4 | -74307811/12 | No; non-firing |
+| 29 | 38 | 100160287/16 | -72303967/48 | No; non-firing |
+| 30 | 30 | 26963025/16 | 297765/16 | No; positive but weaker |
+| 31 | 22 | 391468 | 1349552/3 | **Yes** |
+| 32 | 14 | 616913/8 | 13311247/24 | **Yes** |
+| 33 | 8 | 802417/64 | 110622863/192 | **Yes** |
+| 34 | 4 | 101745/64 | 37107845/64 | **Yes** |
+| 35 | 1 | 3885/32 | 18569585/32 | **Yes** |
+
+The finite ceiling inputs are
+\(\lceil R z/u\rceil=(28,29,29,30,30,31,32,32)\) for
+\(R=(47,48,49,50,51,52,53,54)\), respectively; these can be checked by multiplying each entry's bounding integers by \(u\), without decimal approximations.
+
+**Disposition.** Retain BUF.6 four-color threshold for 27–30, use the stronger weighted-trim three-color bound for 31–35, and cone-only three-color threshold \(580340\) for 36–44. Negative lower formulas are not failures of the underlying actual population; they only show this coarse word-capacity envelope fails to certify a three-color matching. Strict inequalities are preserved. No upper on any capacity, no ARR source enumeration and no Collatz exclusion follow.
+
+**Reproducibility and audit debt.** All sums are rational with power-of-two denominators; there was no random search. Independently review the closed-form envelope's use of *captured singleton per complete word* and the exact height lower \(h\ge G-\lceil Rz/u\rceil\), then the nine exact substitutions; this owner execution alone does not count as independent semantic review.
