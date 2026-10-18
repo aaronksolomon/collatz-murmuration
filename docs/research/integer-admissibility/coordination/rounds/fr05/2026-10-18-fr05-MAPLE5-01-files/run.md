@@ -56,3 +56,29 @@ It does not expand the original experiment into a trajectory or tail census.
   repair the affected analytic statement. No automatic domain enlargement.
   Passing verifies closed arithmetic only; all new semantic implications
   require independent review before acceptance.
+
+### Extension audit outcome — failed hand-entered equality, stopped
+
+The single preregistered execution exited1 at the equality asserting that the
+length35 combined weighted allowance equals48877185/32. The candidate's manual
+substitution used the wrong image-height ceiling at `(35,4)`: the exact formula
+gives18, not19. The underlying M1 formula and its published37–44 corollaries are
+unchanged; no new matching theorem used this unverified equality. The failure
+is preserved in `extensions_failed.txt`, and the initial checker remains intact.
+
+### Corrected extension audit prerecord — same finite domain, not yet executed
+
+The mathematical repair uses the simpler **raw M1 uniform allowance963480**
+on35–44: at35 the Q3 run-count cap is225330 and the Q4 image-count cap is
+`10*binom(38,4)=738150`; their sum is963480. At36 a safe allowance811965
+suffices, and37–44 already have193545. This avoids depending on the mistaken
+weighted equality. The computed height-weighted values must be below this
+proved raw upper; they are not asserted equal to it.
+
+One corrective execution of `verify_extensions_corrected.py` is preregistered
+on exactly the same20 source-formula strata and four short matching rows,
+with the same10second/1MiB/standard-library limits. Its command from `fr05/` is
+`python 2026-10-18-fr05-MAPLE5-01-files/verify_extensions_corrected.py > 2026-10-18-fr05-MAPLE5-01-files/extensions_arithmetic.json`.
+This resolves a concrete failed arithmetic check and introduces no trajectory,
+root, packet, phase or expanded parameter search. Preserve any further failure;
+passing remains arithmetic support, not semantic proof.
