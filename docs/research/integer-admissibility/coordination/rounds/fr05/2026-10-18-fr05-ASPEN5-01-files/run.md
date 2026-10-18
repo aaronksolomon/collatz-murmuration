@@ -58,3 +58,23 @@ This new, bounded test specifically repairs B's retained-source guard. Fix the s
 Compute the complete W||V terminal reset cylinder modulus `2^(E_W+E_V+2)=2^166`; ask whether **any** first source in `[2^77,2^82)` satisfies it, and whether the actual W output satisfies V's cylinder. Keep whole words, selected source inequalities, root-scale envelope and incoming-54 premise separable. A simple exact backward extension lemma will be proved *analytically* if relevant: for any positive odd `Y` coprime3, one can build 54 positive predecessor steps with e∈{3,...,8}, total incoming surplus ≤378, all backward heights nonnegative and all states ≥Y; this supplies true earlier reset markers but not root/head or original `A_ell` membership.
 
 **Outcomes:** incompatible C gives a scoped pair of separately attained, dynamically-capturable H8-form sources without an attained concatenation; seek an independent mass/whole-matching transfer, not an inferred global upper. Compatible C shows local survival; test the first omitted root/head and ARR-selected conditions. Null preserves which source predicate failed. There will be no automatic further panels.
+
+## Completed run C — 3654-pattern local cylinder test; image amplitude kills proposed common realization
+
+**Status:** bounded supporting arithmetic only; no original H8 selected-source attainment, original ARR weight or positive cycle is asserted. Python 3 built-in integers, no external calls, no expanded panel. Independent source checks used a lexicographically ordered multiset of three zero-based tail positions (equivalently weak-composition vectors in descending lex order); this is the precise tested order for the preregistered "lexicographic" selection. All 3654 weak compositions are included.
+
+The fixed data are \(u=137528045312\), \(z=80448749305\), \(s=8000000\), and \(\ell=27,r=25,Q=3,R=52,E=82\) in each packet. \(U_{s+52}-U_s=U_{s+104}-U_{s+52}=30\), so each packet begun at canonical height 6 ends at height 6 and has nonnegative intermediate formal heights. Both selected-packet inequalities hold \(2\ell+5Q=69\le104=3r+29\), as do \(R\ge47\) and numerical dynamic-capture requirement \(E\ge h+75=81\).
+
+- First individually admitted packet \(W\): surplus-3 allocations at zero-based tail indices \((0,0,1)\); local exact start \(Y_W=3746774275340072443183103\), terminal reset \(X_{s+52}=5006141613622128354546475\). Its terminal-reset cylinder modulo \(2^{84}=19342813113834066795298816\) has least positive start residue \(3746774275340072443183103\). It has all exact true odd valuations, physical floor at least \(2^{71}\), and \(3\nmid Y_W\). The source is in the prescribed \([2^{77},2^{82})\) numerical band.
+- First distinct independently admitted packet \(V\): allocations at \((0,0,6)\); local source \(Y_V=2442200384299466357735423\), image \(3263073800071884771930283\); same start modulus \(2^{84}\). The second anchor phase is \(s+52=8000052\). Formal height is also 6 to 6, exact positive odd valuations and floor hold, and \(3\nmid Y_V\).
+- Joint literal concatenation \(W\|V\) has total exponent sum \(164\), length 104 and terminal-reset cylinder
+\[
+X_s\equiv57684523091942644924308955170640825952687987097599
+\pmod {93536104789177786765035829293842113257979682750464}
+\quad(=2^{166}).
+\]
+Its least positive residue exceeds \(2^{85}\), and in particular there is no start in the prescribed first source band \([2^{77},2^{82})\); the actual \(W\) image is not in \(V\)'s source cylinder.
+
+**Crucial first omitted genuine-cycle gate, already failing:** although \(W\)'s source is height 6 and below \(2^{82}\), its terminal state is \(5006141613622128354546475>2^{82}=4835703278458516698824704\), yet the formal endpoint height is again 6. A nonroot actual selected state in the FR04 genuine context has \(X_{s+52}<2^{h_{s+52}+76}=2^{82}\) (FR04-C7), so \(W\) already fails this necessary global root-amplitude predicate. Thus the pair cannot count as two independently admissible **actual retained H8 sources**, and its concatenation failure does **not** isolate a new nonautomatic cross-connector obstruction beyond known amplitude bookkeeping. The test shows only local word-cylinder freedom and the importance of enforcing **both** endpoint amplitude gates.
+
+**Disposition:** keep the arithmetic exact and retain the invalid-model branch; do not automatically change word families, source bands or panel size. Move analytically to the original genuine H8 population and its forced mass. The accompanying owned work entry A1 derives a \(Q\ge4\) compulsory weighted stratum from adopted complete-word capture, while A2 demonstrates an independently realizable finite incoming54 ancestor. Neither lifts the C experiment to a positive-cycle witness.
