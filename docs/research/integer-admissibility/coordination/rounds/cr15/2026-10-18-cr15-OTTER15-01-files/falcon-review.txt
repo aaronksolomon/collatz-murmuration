@@ -1,0 +1,213 @@
+OTRY15 — independent semantic review of FALCON15 GLUE1 and WIN1
+Date: 2026-10-18, America/Los_Angeles.
+Status: ACCEPT mathematical statements at the exact scopes below; RESTRICT broad nonreconstruction/novelty readings. One harmless strict-inequality typography correction is identified.
+Reviewer: OTRY15, internal support for OTTER15. I did not coauthor FALCON15/01 or /02.
+No numerical experiments, formal checks, repository edits or remote writes were performed.
+
+Exact reviewed objects
+
+1. FALCON15/01, Entry 5 GLUE1 and its bounded-height activation, authoritative Git blob e59164a86f779d9039169e7d7f810f53d8f9f018:
+   docs/research/integer-admissibility/coordination/rounds/cr15/2026-10-17-cr15-FALCON15-01-work.md
+2. FALCON15/02, reference projection, WIN1–WIN4 and interpretation, authoritative Git blob 9eb478f61b70e589dcf735a06ce367f15f31ca85:
+   docs/research/integer-admissibility/coordination/rounds/cr15/2026-10-17-cr15-FALCON15-02-rev.md
+
+The parent reports OTRZ15 fetched/rechecked these remote blobs on main. Both hashes equal independent git hash-object calculations on the exact local review bytes.
+
+Dependencies read directly: BOBCAT15/01 MIX1 and MIX3; IAQH common context and R13/R14; AOP-R60 native complete-itinerary class. The reviewed FALCON source pins earlier authoritative versions of those results. My audit proves the new seam and window calculations independently from the displayed definitions and uses the explicitly licensed strict cap 0<q_t<U_t from IAQH-R13. It does not assume a peer claim is true merely because FALCON called it reviewed.
+
+Orientation and disposition
+
+GLUE1 is sound. It compares neighboring original residues on one fixed word, forces each original integer seam defect to be a multiple of the local mixed modulus, and then kills that integer multiple using strict physical caps. Every phase must participate. WIN1 is also sound: it prevents one specified coarse single-center endpoint-size inference on bounded-detuning rows, but does not obstruct GLUE1's accumulated all-phase reconstruction. The results use different divisibility comparisons and are compatible.
+
+Per-claim dispositions
+
+- Original past/future CRT merger and terminal-height identity: ACCEPT on the same original word and phase.
+- F15-REV.4, xi = rho_t D^{-1} modulo K_t: ACCEPT; an exact rational-reference projection, not independent closure arithmetic.
+- F15-GLUE1.4–5, K_t divides the original seam d_t: ACCEPT for the stated FIXED lengths a,b translated cyclically at every phase.
+- F15-GLUE1.6, strict physical seam bound and K_t=4U_t boundary: ACCEPT, including equality in the selector.
+- GLUE1 equivalence between full orbit and all-phase capped representatives: ACCEPT under the all-phase selector and licensed caps.
+- Primitive-word least period and exclusion of the trivial repeated-one orbit by n<2u: ACCEPT.
+- GLUE1.7 bounded-height activation: ACCEPT with ordinary height L, common h, s>=1 and 2s<u.
+- GLUE1.8 logarithmic choice: ACCEPT on its eta>=1/u, M<u^2 and proper-window guards; no arbitrary-height/ultra-close extension is inherited.
+- WIN1 exact equality and quantitative inequality: ACCEPT for every canonical phase and proper a,b>=1 with a+b<u.
+- WIN3 displayed strict comparison at j=0: RESTRICT the middle-to-final comparison to >= at j=0. The source prose already notes equality there; the total strict lower bound and all conclusions remain correct.
+- WIN2, K_t<D U_t for eta in (0,1] and u>=8: ACCEPT, including the limiting numerical threshold.
+- WIN's nonreconstruction language: RESTRICT to the stated ONE-CENTER coarse cap-difference argument. It is not a limit on all local certificates, tighter intervals, actual candidate differences or accumulated multi-phase compatibility.
+- Claimed relationship with R13/native forward classes: ACCEPT as a dependent arrangement/gluing theorem; RESTRICT any claimed new independent resource, reduced total information cost, generic exclusion or computational lower bound.
+- Relationship to ENV1: NO comparison order or transfer is claimed in this receipt. GLUE1's mixed-modulus representatives and ENV1's observation class must not be identified without an explicit same-word map of hypotheses and witnesses.
+
+1. Common context and local CRT source
+
+Let e be one positive integer word of length u, sum n, with u<n<2u and D=2^n-3^u>0. At a canonical maximum-walk root put
+
+  m_t=floor(t n/u), E_t=sum_{i<t}e_i,
+  L_t=m_t-E_t>=0, M=rho_mech/D, U_t=2^{L_t+1}M.
+
+Use cyclic extensions m_{t+u}=m_t+n, E_{t+u}=E_t+n and L_{t+u}=L_t. The strict phase bound 0<q_t<U_t for the unique rational periodic profile q_t=rho_t/D is licensed by IAQH-R13/TRA-S135. It is not an assumed minimum-root relation.
+
+For fixed a,b>=1 with a+b<u, write F_t=E^+(t,b)=sum_{i=0}^{b-1}e_{t+i} and
+
+  K_t=3^a 2^{F_t+1}.
+
+The past a-step block gives r congruent to 2^{-E^-}B^- modulo 3^a. The future b-step block gives
+
+  3^b r+B^+ = 2^{F_t} (mod 2^{F_t+1}),
+
+where the extra one dyadic digit is essential: its terminal is odd. These coprime moduli yield a single CRT class. Its dyadic representative is odd, because B^+ is odd and 2^{F_t} is even; hence its least nonnegative CRT residue is in fact a positive odd v_t in {1,...,K_t-1}.
+
+All phase labels, both words and their lengths must be those at the same specified original center. Separate convenient histories at different phases do not establish global attachment. GLUE1 itself will not assume such attachment in its converse direction: it proves attachment from the accumulated congruences and caps.
+
+2. Independent verification of rational-reference projection
+
+D is odd and is not divisible by three, so it is invertible modulo every K_t. Each cyclic rho_t is odd: the prefix-zero summand is odd and every later summand has a positive power of two. Therefore q_t belongs to Z_3 and is an odd unit in Z_2.
+
+The rational profile satisfies the exact original past/future affine identities. Reduction of the past identity in Z_3 gives the past residue. Reduction of the future identity in Z_2 uses q_{t+b} odd and gives the full native dyadic residue. CRT therefore yields
+
+  v_t = q_t (mod 3^a in Z_3),
+  v_t = q_t (mod 2^{F_t+1} in Z_2),
+  xi_t = rho_t D^{-1} (mod K_t).
+
+For an integer candidate r in that class,
+
+  D r-rho_t = K_t j_t, j_t in Z.
+
+This is an exact projection of the known full-word rational reference. It supplies no claim j_t=0 and no additional conserved scalar.
+
+3. Independent proof that the ORIGINAL seam is divisible by K_t
+
+Suppose every phase has its representative v_t. Define
+
+  d_t=2^{e_t}v_{t+1}-3v_t-1.
+
+Subtract the reference recurrence:
+
+  d_t=2^{e_t}(v_{t+1}-q_{t+1})-3(v_t-q_t).
+
+For the ternary part, both errors have 3-adic valuation at least a; multiplication by 2^{e_t} preserves that valuation and multiplication by 3 improves it. Hence 3^a divides the integer d_t.
+
+For the dyadic part, the fixed shifted future lengths give exactly
+
+  e_t+F_{t+1}=F_t+e_{t+b}.
+
+Consequently the first error term has dyadic valuation at least
+
+  e_t+F_{t+1}+1=F_t+e_{t+b}+1>=F_t+2,
+
+and the second has valuation at least F_t+1. Thus 2^{F_t+1} divides d_t. The factors are coprime, proving K_t divides d_t.
+
+This argument is sound over the two local integer rings even when q_t is nonintegral as an ordinary number, because d_t itself is an ordinary integer. It uses original adjacency, not an arbitrary pairing of receiver labels.
+
+The fixed-length guard matters. If a or b is chosen independently at different phases, the displayed divisibility need not hold at modulus K_t without replacement inequalities on adjacent depths. Such an adaptive-depth theorem is not included in the reviewed source.
+
+4. Independent proof of the strict cap bound, including equality
+
+Let omega_t=m_{t+1}-m_t. The row strip makes omega_t either 1 or 2. From the exact ordinary-height identity L_{t+1}-L_t=omega_t-e_t,
+
+  2^{e_t}U_{t+1}=2^{omega_t}U_t<=4U_t.
+
+If 0<v_t<U_t and 0<v_{t+1}<U_{t+1}, the positive odd integer v_t is at least 1, so U_t>1. Then
+
+  -3U_t-1<d_t<2^{e_t}U_{t+1}-1<=4U_t-1.
+
+The lower endpoint is strictly above -4U_t because U_t>1. The upper endpoint is strictly below 4U_t. Therefore
+
+  |d_t|<4U_t.
+
+Under K_t>=4U_t, this gives |d_t|<K_t. Since d_t is an integer multiple of K_t, d_t=0. Equality K_t=4U_t is fully safe: strictness comes from occupied open caps, not from a strict selector. If some U_t<=1, that phase has no positive integer representative under its cap, so the forward implication's hypothesis already fails; it is not an omitted special case.
+
+The constant 4 is a sufficient uniform constant, not asserted optimal. No separate endpoint determinant D enters this seam estimate.
+
+5. Orbit equivalence and the scope of reconstruction
+
+If every phase has 0<v_t<U_t and every K_t>=4U_t, the preceding proof makes all original d_t zero. All v_t are positive odd integers. Therefore the original indexed recurrence holds and every outgoing valuation is exactly e_t, because (3v_t+1)/2^{e_t}=v_{t+1} is odd. Cyclic telescoping gives D v_t=rho_t at every phase.
+
+Conversely, any positive odd integer orbit of the original word satisfies its local congruences and the licensed caps. Since K_t>=4U_t>U_t, it is the unique positive capped member of its CRT class and equals v_t. Thus every v_t is occupied. This establishes the claimed equivalence.
+
+If the exponent word is primitive, a shorter repeated state orbit would force a repeated actual exponent word, so least odd period is u. Without primitivity, only a closed positive odd profile is claimed. The trivial fixed point 1 repeated any number of times has every exponent 2 and n=2u, excluded by the standing strict row strip.
+
+Although each window is proper, the premise is occupation at ALL u original phases, with the full same-word physical caps and fixed shifted observation structure. Its accumulated success reconstructs the full indexed orbit and endpoint equation. It is not a proper lossy all-transcript rejection theorem, and it provides no inevitably empty phase on every target. A genuine cycle passes necessarily.
+
+6. Bounded-height activation and exact guards
+
+For a=b=s, the terminal-height cancellation gives
+
+  K_t/U_t=3^s 2^{m_{t+s}-m_t-L_{t+s}}/M.
+
+The floor difference is strictly greater than s n/u-1. If every L_j<=h, then
+
+  K_t/U_t > 3^s 2^{s n/u-1-h}/M
+            =9^s 2^{s eta/u}/(2^{h+1}M)
+            >9^s/(2^{h+1}M).
+
+Thus 9^s>=2^{h+3}M gives K_t/U_t>4 at every original phase, so the selector is paid. The strictness also covers equality in this power inequality. The assumptions s>=1 and 2s<u retain nonempty, proper, disjoint past/future windows.
+
+For the advertised choice s=ceil(log_9(2^{h+3}u^2)), the additional source bound M<u^2 makes the sufficient inequality hold. Its use under eta>=1/u is legitimate without circularly assuming an actual cycle: the mechanical estimate used in IAQH-R14 depends only on u,n and m_t. Directly,
+
+  rho_mech<=u 2^n/3,
+  M<=u/[3(1-2^{-eta})].
+
+For eta>=1/u this gives M<u^2 for sufficiently large u, exactly as advertised. In fact, if one wanted a separate strengthening, concavity of 1-2^{-x} on [0,1] gives 1-2^{-1/u}>=1/(2u), and hence M<=2u^2/3<u^2 already for all positive u; the source's weaker eventual guard is therefore safe. This elementary observation is not required as a new promoted result.
+
+For fixed ordinary h the stated s is O_h(log u) and 2s<u eventually. For growing h, 2s<u remains an explicit independent guard; nothing in this formula covers arbitrary unbounded height. The displayed eta>=1/u choice must not be transported to eta<1/u using M<u^2 without proof. GLUE1 itself remains available there only if its original K_t>=4U_t selector is actually established by another licensed argument.
+
+7. Independent proof of WIN1 and all boundary cases
+
+The exact cancellation gives
+
+  K_t/(D U_t)=3^a 2^{m_{t+b}-m_t-L_{t+b}}/rho_mech.
+
+For 0<=j<u,
+
+  2^{m_j}3^{u-1-j}
+  > (1/2)2^{j n/u}3^{u-1-j}
+  = (1/2)3^{u-1}2^{j eta/u}
+  >= (1/2)3^{u-1}.
+
+Thus rho_mech>(u/2)3^{u-1}. This is strict at every j, including j=0, because the FIRST floor inequality is strict. The source's displayed second '>' at j=0 should be '>=', as its prose already acknowledges; no theorem correction is needed.
+
+For every cyclic t, the extended mechanical floor also satisfies
+
+  m_{t+b}-m_t<b n/u+1.
+
+Using the canonical L_{t+b}>=0 gives
+
+  3^a2^{m_{t+b}-m_t-L_{t+b}}
+  <=3^a2^{m_{t+b}-m_t}
+  <2 3^{a+b}2^{b eta/u}.
+
+Dividing by the strict denominator estimate proves
+
+  K_t/(D U_t)
+  < (4/u)3^{a+b-u+1}2^{b eta/u}
+  <=4 2^eta/u.
+
+The last inequality uses a+b<=u-1, b<u and eta>0. No global height bound is needed, but nonnegative CANONICAL ordinary height at the terminal is essential. The theorem is rowwise and uses no determinant primality or prime-family premise, no specific gap gcd and no exponent-alphabet restriction.
+
+For 0<eta<=1 and u>=8, the last bound is at most 8/u<=1. The preceding strict inequality therefore gives K_t<D U_t, including the numerical endpoint u=8. The constant and endpoint conclusions are correct.
+
+8. Single-center coarse reconstruction versus all-phase reconstruction
+
+At one occupied center, r and q_t both lie in (0,U_t), so
+
+  D(r-q_t)=K_t j_t, j_t in Z,
+  |D(r-q_t)|<D U_t.
+
+The sufficient coarse single-center criterion K_t>=D U_t would force j_t=0, including equality because the difference bound is strict. WIN2 shows that this particular criterion is unavailable on its proper-window/nearcritical domain.
+
+That is the exact limit. K_t<D U_t does not show any occupied candidate exists, that j_t can actually be nonzero, that a sharper one-center interval cannot suffice, or that several centers cannot enforce compatibility. In particular GLUE1 uses the original integral seam d_t, whose bound is 4U_t rather than D U_t, and uses every center's actual neighboring congruence. These are distinct inference rules and information sets. It is entirely consistent for K_t>=4U_t at all phases while K_t<D U_t at every phase, whenever the word parameters permit it.
+
+No contradiction between WIN1 and GLUE1 exists. Equating them would silently change from one-center coarse endpoint reconstruction to an accumulated all-phase original-neighbor reconstruction. The lead map should preserve this distinction explicitly.
+
+9. Prior relation and remaining target debt
+
+IAQH-R13 already glues complete physical past PINs with its depth compatibility, cap and outgoing-valuation conditions. AOP-R60 supplies the native future odd-itinerary congruence. GLUE1 combines the two types at a common phase and proves a new sufficient seam-divisibility/cap arrangement. Its accepted proof does not license dropping R13's guards elsewhere or claiming a smaller total observation budget: both the mixed window size a+b and the all-phase transcript must be counted.
+
+WIN1 is a quantitative statement about the size of that proper mixed modulus relative to a particular full endpoint error envelope. It sharpens what the local projection does not immediately settle, but does not establish a general local-certificate impossibility theorem.
+
+Neither result supplies the CR15 missing rejecting selection theorem. A true cycle satisfies all the necessary local congruences and, in an activated GLUE1 domain, necessarily occupies every representative. The remaining task is an independently established word/history condition forcing a missing capped residue or another rejection, with same-target inclusion. Separate favorable local histories, generic attrition, or the fact that the all-phase transcript reconstructs the endpoint do not supply that condition.
+
+This receipt supplies no ENV1 dominance or equivalence claim. Any later comparison must explicitly transport the original same-word states, receiver indexing, moduli, strict cap intervals and retained observations; merely sharing the outcome 'gluing' is insufficient.
+
+Final review return
+
+ACCEPT F15-GLUE1 and F15-WIN1/WIN2 at the stated exact scopes. RESTRICT proof typography at WIN3 j=0 and any broad nonreconstruction, information-cost, target-exclusion or unproved ENV1-transfer interpretation. No mathematical DISPUTE was found in the assigned statements. This is an independent analytic review; author verification and the newly derived source claims are no longer the sole support for these two results.
