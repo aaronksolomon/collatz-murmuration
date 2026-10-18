@@ -17,3 +17,50 @@ Python 3 standard library `fractions.Fraction` and `math.comb`, 8*4 algebraic ta
 ## Outcomes/guardrails
 
 Preserve null, positive, underpowered and falsely over-transferred cases. Never add matching counts across selected lengths or different T. A guaranteed short join is conditional on a hypothetical genuine one-root cycle and **newly extracted matching**; fixed next-integer degree is per fixed preceding state/word and next phase/height, not across all next phases or incoming54 histories. No Lean test or external numerical panel is authorized.
+
+## Executed arithmetic and observed outcomes
+
+Execution: Python 3, standard-library `fractions.Fraction` and `math.comb`, exactly 8 selected lengths × 4 preregistered T values; no trajectory, exponent word, root, numeric source or counterexample search. Explicit code:
+
+```python
+from fractions import Fraction
+from math import comb, floor
+u=137528045312
+Wmin=Fraction(7795489819,2176)
+Ts=(90000,500000,1000000,4000000)
+qshort=(u-1)//196608
+for ell in range(37,45):
+    Nlow=(7*comb(39,3)+comb(40,4)+comb(41,5)) if ell==37 else (comb(ell+2,3)+comb(ell+3,4)+comb(ell+4,5))
+    for T in Ts:
+        q=(u-1)//T
+        lower=(Wmin-Nlow-1-q)/2
+        pairs=1+floor(lower) if lower>0 else 0
+        short=max(0,pairs-1-qshort)
+        print(ell,Nlow,T,q,lower,pairs,short)
+```
+
+Computed `qshort=699503`. Exact source-code allowance by selected length:
+
+| ell | Q3–Q5 source count ceiling |
+|---:|---:|
+| 37 | 904761 |
+| 38 | 961818 |
+| 39 | 1085188 |
+| 40 | 1220898 |
+| 41 | 1369851 |
+| 42 | 1532993 |
+| 43 | 1711314 |
+| 44 | 1905849 |
+
+The following are exact **minimum across ell=37,...,44**, attained by the weakest lower formula at ell44. Each cell is the result of a re-extracted *single* matching; no counts from different T are added.
+
+| Pair span T (strict) | q=floor((u-1)/T) | Strict later-weight lower | Guaranteed minimum pairs | Forced short interedge joins <196608 |
+|---:|---:|---:|---:|---:|
+| 90000 | 1528089 | 323238555/4352 | 74274 | 0 |
+| 500000 | 275056 | 3049838363/4352 | 700791 | 1287 |
+| 1000000 | 137528 | 3349099291/4352 | 769555 | 70051 |
+| 4000000 | 34382 | 3573544987/4352 | 821128 | 121624 |
+
+The ell37 and ell38 (the newly interesting degrees of freedom) specifically give for T=1m: ell37: `Nlow=904761`, at least `1270099` pairs and `570595` short joins; ell38: `Nlow=961818`, at least `1241570` pairs and `542066` short joins.
+
+**Dispositions:** The expected Q>=6 matching lower is positive even at the original 90000 horizon; this is *underpowered* for a forced 196608 short join, not evidence that no such joins occur. At T500000 the worst-case guaranteed short-join count is positive but only1287; T1000000 improves it to70051, still without returning to the original H8 90000 capacity threshold. All cases inherit source/phase legality from V and the adopted same-source matching lemma, not from a fabricated outer family. No new occupancy upper, cycle exclusion or experimental evidence of zero is claimed.
