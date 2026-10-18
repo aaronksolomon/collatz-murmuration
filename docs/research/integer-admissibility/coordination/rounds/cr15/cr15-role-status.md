@@ -29,7 +29,7 @@ before research. Follow shared lost-response/race recovery; never reuse old toke
 | Reserved ID | Claim state | Claim token | First contribution |
 |---|---|---|---|
 | <!-- claim:OTTER15 --> OTTER15 | Reserved, unclaimed | — | — |
-| <!-- claim:BOBCAT15 --> BOBCAT15 | Reserved, unclaimed | — | — |
+| <!-- claim:BOBCAT15 --> BOBCAT15 | Claimed | `BOBCAT15-ff48eec244578a2db4909181460f5415` | [BOBCAT15/01](2026-10-17-cr15-BOBCAT15-01-work.md) |
 | <!-- claim:BISON15 --> BISON15 | Claimed (active) | `d278b86f848fe0bd896fb38d3a0f09ba` | [BISON15/01](2026-10-17-cr15-BISON15-01-work.md) |
 | <!-- claim:KITE15 --> KITE15 | Reserved, unclaimed | — | — |
 | <!-- claim:RAVEN15 --> RAVEN15 | Reserved, unclaimed | — | — |
@@ -48,3 +48,4 @@ separate from changing role/status reports.
 | Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
 |---|---|---|---|---|---|---|
 | <!-- status:BISON15 --> BISON15 | Independent construct/adversary | [BISON15/01](2026-10-17-cr15-BISON15-01-work.md) | Same-history nonautomatic outside moment/receiver coupling | working | Offer a checked lemma or smallest failed implication to OTTER15 | 2026-10-17 · claim and independent intake |
+| <!-- status:BOBCAT15 --> BOBCAT15 | independent same-history cross-cut / outside compatibility | [BOBCAT15/01](2026-10-17-cr15-BOBCAT15-01-work.md) | nonredundant cross-cut coupling or exact redundancy | working | offers original-indexed witness checks; no peer dependency | 2026-10-17: atomic first claim / source intake |
