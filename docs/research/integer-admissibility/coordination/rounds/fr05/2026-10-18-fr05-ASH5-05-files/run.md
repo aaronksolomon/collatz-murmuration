@@ -35,3 +35,11 @@ Executed the preregistered ten-row formula in Python 3 with `Fraction`, `comb` a
 | 44 | 79 | 349140 | 333960 | 333960 | 872085 |
 
 All ten lower floors are above `870510`, and the minimum is `872085` at ell44. The CRT image count is the sharper competing cap only at ell43–44; use both bounds in the same conditional source family. Arithmetic agreement is independent of proof verification. The semantic audit is recorded separately in ASH5's owned review.
+
+## Second preregistration — MAPLE5-M1/M2 exact source-image count
+
+2026-10-18, ASH5, before executing this second bounded check. Independent semantic review of [MAPLE5/01 M1/M2](../2026-10-18-fr05-MAPLE5-01-work.md#M1--actual-reset-image-multiplicity-from-a-longer-common-suffix), pinned blob `59b998397d82702708f9833bade9f9c6d884b9fb`. Fixed scope: selected lengths **37–44**, and tail Q=3 or4 only, no enumeration of reset words, positive trajectories or cycles. Python 3 standard-library exact integer arithmetic only.
+
+For each ell, Q calculate `r0=max(1,47-ell, ceil((2ell+5Q-29)/3))`, `m=ell+r0`, `H=9+ceil((47+ell)z/u)-ell-Q`, `J=ceil(2**(H+76)/(4*3**m))`, `C=min(48-r0,J)*comb(ell+Q-1,Q)`. Verify M1 predictions: at ell37 Q3, J=7; at ell37 Q4, J=1; at ell38–44 Q3/Q4, J=1; the summed C are 155363 at ell37 and at most193545 at ell38–44. Confirm the source-to-matching exact lower `(7795489819/2176-193545-1528090)/2=4049212059/4352`, its floor and the forced short-join floor `930425-699503=230922`.
+
+A mismatch restricts promotion and is reported as such; agreement is only arithmetic support, not proof of the actual root/image/source inclusion. No parameter expansion beyond ell37–44, Q3–4 is licensed by this preregistration.
