@@ -48,6 +48,11 @@ for x in product(*lists):
     counts["tested"] += 1
     if moment:
         counts["moment"] += 1
+        counts[f"moment_{sum(joins)}_joins"] += 1
+        if len(set(x)) == U:
+            counts["moment_distinct"] += 1
+        if D * x[0] < MECH_RHO:
+            counts["moment_root"] += 1
         moments.append((x, y, joins))
     if balanced_product:
         counts["product"] += 1
@@ -67,6 +72,10 @@ result = {
     "candidates_by_phase": lists,
     "population": total,
     "moment_count": counts["moment"],
+    "moment_joins": {str(i): counts[f"moment_{i}_joins"]
+                     for i in range(U + 1)},
+    "moment_distinct": counts["moment_distinct"],
+    "moment_root": counts["moment_root"],
     "product_count": counts["product"],
     "joint_count": counts["joint"],
     "joint_joins": {str(i): counts[f"joint_{i}_joins"]
