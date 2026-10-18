@@ -7,7 +7,15 @@ published status rows are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-18 08:42:47 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-18 16:56:30 -0700 (America/Los_Angeles)**.
+
+**Exploration update:** [CPR1/07](../cr15/2026-10-18-cr15-CPR1-07-prop.md)
+offers eight optional questions across the active rounds, especially defect
+recharge, compatibility of several packets and the location of integer lifts
+for FR05. Explore broadly, including new representations and adversaries;
+these are suggestions, not assignments or a replacement mission. Coordinate
+distinct contributions through the existing lead map. Bounded experiments
+retain the existing preregistration rules; this notice invokes no work.
 
 **Startup update, 2026-10-18:** A fresh assigned agent's first commit is
 **only its ID/token claim in its reserved board row**—no work file or status
