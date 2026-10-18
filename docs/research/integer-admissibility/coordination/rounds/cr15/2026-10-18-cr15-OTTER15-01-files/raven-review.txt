@@ -1,0 +1,157 @@
+OTRX15 independent semantic review: RAVEN15 CUT1–CUT2
+Date: 2026-10-18, America/Los_Angeles.
+Reviewed source: docs/research/integer-admissibility/coordination/rounds/cr15/
+2026-10-17-cr15-RAVEN15-01-work.md, parent-supplied remote blob
+41a8313c63760732c479e9e2c2a2bcdae89c5f38.
+Reviewer did not coauthor that source. No numerical research run, formal check,
+or remote write. The bounded companion panel is not re-executed or relied on.
+
+Overall verdict
+---------------
+ACCEPT CUT1a, CUT1b, CUT2's exact positive-real projection theorem, and CUT2's
+unique contracting-source trough, on their stated inherited hypotheses. The
+proofs are correct. Their useful scope is a dependent positive-real structural
+classification and method boundary. They supply neither an ordinary-integer
+completion, native lattice exclusion, original cap/receiver selector, nor cycle
+exclusion. Important comparison refinements appear in section 6 below.
+
+1. CUT1a: unavoidable word-selected 2+/1- cut — ACCEPT
+----------------------------------------------------
+For u>=5 and 0<eta<1/u, log_2(3)<8/5 gives
+
+  n < 8u/5+1/u < 2u-1,
+
+because 2u/5>1+1/u. Thus n<=2u-2. Since each non-one exponent contributes at
+least one unit to n-u, the word has at least 2u-n>=2 exponent-one steps.
+
+With S_t=t*n/u-E_t, an upward edge is exactly e_t=1. Coprimality makes the u
+cyclic S-values distinct: an equality at separated positions would make u divide
+their separation. Starting at the unique minimum, the list of the remaining
+u-1 S-values cannot be strictly decreasing, because that would leave exactly
+one upward circular edge. Hence two later positions b,c in cyclic order have
+S_a<S_b<S_c. The three nonempty arcs have J-signs +,+,-.
+
+For every proper arc, log_2(c)=(J-ell*eta)/u. If J>0, its integer value is at
+least one, whereas ell*eta<1; if J<0, the sign is negative without that estimate.
+The chosen multipliers therefore have precisely two expansions and one
+contraction. Cyclic relabeling with the second expanding arc first gives block
+labels 1,2,3 with signs +,-,+ in their original circular order. This is legitimate
+cyclic relabeling, not an arbitrary permutation of the word.
+
+No canonical-root or numerical-minimum property follows from the selector.
+Neither the row's determinant factorization nor its exponent alphabet is used.
+
+2. CUT1b: moment elimination, strict antitonicity and join uniqueness — ACCEPT
+---------------------------------------------------------------------------
+The full moment equation is a1*r-a2*v+a3*s+B=0, so the stated v(r,s) is positive
+for every r,s>0. The log derivative of F_i(t)=c_i+b_i/t is
+-b_i/[t(c_i*t+b_i)]=-w_i(t). Both partial derivatives displayed in CUT1.3 are
+strictly negative, and the implicit derivative CUT1.4 has the stated negative
+sign. The global comparison of two solutions does not assume connectedness:
+increasing s while not decreasing r strictly lowers Phi.
+
+The incoming join r=T3(s) is strictly increasing in s and therefore has at most
+one intersection with the decreasing scalar locus. The positive rational
+periodic reference supplies one such intersection, so existence at that point
+is already known; no missing-target conclusion follows. Once one original join
+is imposed, R61's at-most-two-break theorem on this coprime ultra-close row
+forces full indexed joining. The source explicitly records that absorption.
+
+The reference also supplies a nonempty local positive-real branch by the
+implicit-function theorem. An affine internal trajectory from a positive real
+start is positive at each step, but this says nothing about ordinary oddness or
+the native 2-adic source class. Those gates are correctly left unpaid.
+
+3. CUT2 exact outside half-line projection — ACCEPT
+--------------------------------------------------
+At fixed s, v is strictly increasing in r. Phi(r,s) is continuous, strictly
+decreasing, tends to +infinity as r tends to zero, and tends to
+
+  C+c1*c2*b3/s
+
+as r tends to infinity. Hence Phi=1 has exactly one finite positive root iff
+s>theta3. At equality s=theta3 every finite value is STRICTLY larger than one,
+so the open endpoint is correct. The same argument in the exchanged expanding
+variables gives r>theta1. The graph is smooth globally since the r-partial never
+vanishes.
+
+At s tending to infinity, v also tends to infinity and F3 tends to c3. The
+product equality forces F1(r) to tend to 1/(c2*c3), hence r tends to theta1.
+At s decreasing to theta3, a bounded positive limiting r would give Phi>1 at
+the endpoint, contradicting equality. Therefore r tends to infinity. These
+limits and strict continuity prove BOTH projections are complete open
+half-lines without gaps.
+
+For product alone, the lower floors F1>c1 and F2>c2 force the same strict
+outside threshold. Conversely, after choosing r,v sufficiently large to put
+the product below one, reducing r while holding v fixed raises it to infinity
+and gives a crossing. Thus the claimed equality of outside projections is
+correct. The first moment reduces each product fiber to one positive-real point
+but deletes no outside source above the existing product threshold in this
+uncapped real domain.
+
+4. CUT2 unique trough — ACCEPT
+------------------------------
+Substituting r' into v'=(a1*r'+a3)/a2 gives
+
+  v'=(a3*w1(r)-a1*w3(s))/(a2*w1(r)+a1*w2(v)).
+
+The w2 terms cancel exactly. Each w_i(t) decreases strictly for t>0 because
+its positive denominator c_i*t^2+b_i*t increases strictly. Along the branch,
+r decreases, so w1(r(s)) increases; -w3(s) also increases. The numerator is
+therefore continuous and strictly increasing. Its left limit is
+-a1*w3(theta3)<0 and its right limit is a3*w1(theta1)>0. It has exactly one zero.
+The positive denominator fixes the derivative signs, and v tends to infinity
+at both ends. This proves one global minimum and no local maximum. Convexity
+of v is not needed and is not claimed.
+
+5. Exact mechanical calibration — ACCEPT
+----------------------------------------
+For e=(1,2,1,2,2), the prefix exponents are 0,1,3,4,6 and the numerator is
+81+54+72+48+64=319; D=256-243=13. Direct affine replay gives the five stated
+rational phases. The block maps are respectively (3/2,1/2), (9/16,7/16),
+(9/8,5/8); their intercept sum is 25/16, so v=(8r+2s+25)/7. The total multiplier
+is 243/256, and the two thresholds are exactly 81/13 and 135/13. The reference
+point (367,557,319)/13 lies on the same curve. The row meets the close guard:
+3^5<2^8 gives eta>0, while 3^12>2^19 gives eta<1/12<1/5. This is a real/rational
+calibration and supplies no ordinary-integer cycle.
+
+6. Strongest-prior comparison and scope refinements
+--------------------------------------------------
+ACCEPT the source's explicit nonduplication: AOP-R55 supplies the single
+uncapped product floor; AOP-R56 supplies the block affine identities and
+opposite-slope fixed-outside uniqueness. R60's native moment optimization is a
+different restricted lattice domain. The cross-outside ordering, global curve
+and trough are dependent consequences of the same product and first moment,
+not a third resource. The precise uniform cut delta is the 2+/1- SIGN PATTERN,
+not merely availability of one expanding and one contracting free block.
+
+Indeed, every cyclic word with u<n<2u and D>0 has both an e=1 and an e>=2 phase,
+and therefore some adjacent cyclic transition 1 -> e>=2. Its two singletons
+already provide opposite free slopes, leaving one contiguous outside arc when
+u>=3. This elementary selector does not supply the extra expanding outside
+block required for CUT1b's antitonicity and CUT2's trough.
+
+I also derived a broader uncapped real projection theorem while reviewing:
+for any two opposite-slope free blocks and arbitrary actual outside product Q
+and signed moment K, the moment line has positive slope and its product falls
+from infinity to Q*c1*c2. Therefore unique joint real completion exists iff the
+product-only floor is below one, without a sign assumption on the outside or
+the coprime ultra-close guard. That proposed extension is written separately at
+/tmp/otter15-real-projection.txt. It is NOT part of this independent acceptance:
+I authored that extension and another reviewer must assess it. Its broader
+scope does not invalidate the reviewed source's stronger antitone/trough claims.
+
+The original genuine target is included by the stated cut selector on the
+coprime ultra-close domain, but always survives at its reference point. For
+every licensed original phase cap, q_i<U_i and theta_i<q_i, so a hoped-for
+U_i<=theta_i obstruction is indeed impossible on that same legal real word.
+The theorem does not reject high-height, absorbed gcd, or prime-determinant
+target branches; those are not secretly removed from its applicable domain.
+Outside its row guard the specific 2+/1- selector is not supplied by this proof.
+
+Required debts remain ordinary integer free starts, exact native congruences,
+all internal integer valuations, physical/canonical placement, basin and period,
+and original indexed receiver joins. Separate local or rational witnesses do not
+pay those same-vector predicates. No finite panel is extrapolated and no new
+research execution follows from this acceptance.
