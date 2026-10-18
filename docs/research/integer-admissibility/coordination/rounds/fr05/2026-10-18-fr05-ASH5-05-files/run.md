@@ -60,3 +60,13 @@ Executed the preregistered exact integer/fractional calculations. All eight sele
 | 44 | (25,69,16,1,15180) | (27,71,15,1,178365) | 193545 |
 
 Exact common lower after Q=3/4 deletion and fresh T=90000 matching: `4049212059/4352`, floor `930425`, at least `930426` actual disjoint matched pairs if the analytic hypotheses hold. Short-join lower `930425-699503=230922`, agreeing with MAPLE5-M2.3. No mismatches. These checks are evidence of arithmetic consistency only; independent semantic review of the image injectivity and whole-matching hypotheses is separate.
+
+## Third preregistration — deterministic 328-tail reset-image CRT mini-panel
+
+Author: ASH5, 2026-10-18 (America/Los_Angeles). This fixed probe supports ASH5-M2's **new discriminator**, not a full Q6 census or a numerical-cycle search. Only `ell ∈ {37,44}`, `Q ∈ {5,6}`; four finite parameter cases. Same exact FR04 u and z, and MAPLE5-M1's formula for the longest common reset-image suffix. Python 3 standard library integers only; no network, installation, model calls, Lean, large scan or phase search.
+
+For each (ell,Q), declare exactly these ordered tail patterns of Q surplus across ell positions: (A) all Q at each one of the ell positions, (B) Q−1 at each one of positions 1..ell−1 with the remaining one at position ell, (C) one at each of the first Q positions, (D) one at each of the last Q positions. Remove duplicates if any. Hence exactly `(2ell+1)` or fewer tails per (ell,Q), at most **328** tails total. No random draws, automatic panel enlargement or runtime-dependent stopping.
+
+For each candidate, compute `r0=max(1,47-ell,ceil((2ell+5Q-29)/3))`, `m=ell+r0`, `H=9+ceil((47+ell)*z/u)-ell-Q`, the actual suffix word `f=(1^r0, 2+d1,...,2+dell)`, its exact exponent sum E and numerator C, then the unique CRT image class `Y≡2^(-E)C mod 3^m`, `Y≡3 mod4` modulo `4*3^m`. As `4*3^m>2^(H+76)` for these classes, its least positive Y is the **only candidate image** in the genuine height/root envelope. Record whether `0<Y<2^(H+76)`; for survivors, also test `(2^E Y−C)/3^m` is positive integer and odd. No claim of actual ARR-selection membership or a complete cyclic witness follows, even for a survivor.
+
+Discriminator: if any locally image-admissible tail exists, identify its exact tail positions and the first missing genuine physical/source/phase attachment; if none, classify only this fixed patterned subset as nonfiring, do **not** expand to the full tail repertoire. The hypotheses of the accepted MAPLE-M1 image formula remain necessary, not sufficient. Store counts and example residue values; no global density/randomness claim from this finite panel.
