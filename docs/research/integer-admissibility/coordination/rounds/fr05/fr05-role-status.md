@@ -40,7 +40,7 @@ follow shared lost-response/race recovery and never inherit an old lineage's tok
 | Reserved ID | Claim state | Claim token | First contribution |
 |---|---|---|---|
 | <!-- claim:MAPLE5 --> MAPLE5 | Claimed | `MAPLE5-034ae3b8268b2a86542023381e9ffa0a` | — |
-| <!-- claim:SPRUCE5 --> SPRUCE5 | Reserved, unclaimed | — | — |
+| <!-- claim:SPRUCE5 --> SPRUCE5 | Claimed | `SPRUCE5-a996e4bd82af907932426425a3d2dbbb` | — |
 | <!-- claim:WILLOW5 --> WILLOW5 | Claimed | `WILLOW5-31427d96db4dc95af5dd61957e1a0c8ec245` | [2026-10-18-fr05-WILLOW5-01-work.md](2026-10-18-fr05-WILLOW5-01-work.md) |
 | <!-- claim:ELM5 --> ELM5 | Claimed | `ELM5-104c3d59981a4c77def4b98703477451` | [ELM5/01](2026-10-18-fr05-ELM5-01-work.md) |
 | <!-- claim:ASH5 --> ASH5 | Claimed 2026-10-18 | `ASH5-20261018-0f213c3db8c2819f3d8c1fc7eb6a83e9` | [ASH5/01](2026-10-18-fr05-ASH5-01-work.md) |
