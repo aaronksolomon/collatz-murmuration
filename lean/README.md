@@ -131,6 +131,9 @@ digest in an independently held receipt before starting audit, then verify it
 again after replay. The existing checker supplies mechanical consistency under
 a trusted-integrator evidence model; it does not authenticate hostile logs.
 
-The main CI builds the staged root and replays its proof closure. Full
-acceptance additionally requires the reviewed declaration/axiom audit,
-pre-audit capture provenance, source freshness and promoted-byte review.
+The main CI builds the staged root, anchors a pre-audit snapshot in a separate
+workflow step, audits every declaration and transitive axiom, checks all configured
+local-library imports, and replays the root with the pinned checker. Run the same
+mechanical sequence locally with `tools/run_lean_acceptance.py prepare` and
+`audit`; `--help` shows the exact inputs. Source freshness, promoted-byte review
+and explicit adoption remain separate.

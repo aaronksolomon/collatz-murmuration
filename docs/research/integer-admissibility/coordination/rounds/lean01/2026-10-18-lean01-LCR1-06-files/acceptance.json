@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "kind": "LEAN01 staged mechanical acceptance evidence",
+  "status": "mechanical evidence matches plan; acceptance pending",
+  "run_revision": "250111ba6b7f659af2bb46e15384943828122f9c",
+  "request_id": "26bc8faf0fb54fa2a5215c0d543f9b49",
+  "tool_sha256": "847dd56ebc8d535d76235780a7d3e669f5d123d67e59999f5fb1b0148b2e8b43",
+  "module_blobs": {
+    "lean/Collatz/Words.lean": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+    "lean/Collatz/Incoming.lean": "186fdf13d4d74f9670d7a94465a08489393d64fe"
+  },
+  "selected_theorems": 27,
+  "audited_project_declarations": 80,
+  "replayed_modules": [
+    "Collatz",
+    "Collatz.Incoming",
+    "Collatz.Words"
+  ],
+  "observed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "forbidden_local_libraries": [
+    "CollatzCandidates",
+    "CollatzSetup"
+  ],
+  "forbidden_local_library_imports": [],
+  "snapshot_sha256": "43e006bb4442325f3ab71adab944ae1785f90ac163dbe41bea26c4b74826f120",
+  "evidence_sha256": {
+    "request": "cdfe2978030746f4f72da0e9b1af2c1bfb9920853a9856e3b89ada346a2327a9",
+    "snapshot": "43e006bb4442325f3ab71adab944ae1785f90ac163dbe41bea26c4b74826f120",
+    "build_receipt": "30e4349e823a8ba54aa2dde3033a7b3335c76686375e79aaff24e33fff4d9ecf",
+    "audit_receipt": "07bac7075839cec3a37a93e0f385e90ce22bce5279f211978849b02d7a9e63f9",
+    "audit_log": "8c93dae18ffa293ee947dd1767a08c50591857a39add0f6169f554e00fc2c903",
+    "replay_receipt": "42b00881c61cf6ede3dbae8b8836bb374477e1cdc8ba8acddac23ca4774b463a",
+    "replay_log": "16d44d3f5ee70faba81c3d47a703b13214b9d4e71fe9ed23cb01de840b6ab5c2"
+  },
+  "source_reviews_pending": true,
+  "adoption_status": "candidate"
+}

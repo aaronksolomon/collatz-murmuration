@@ -7,6 +7,8 @@ on:
       - 'lean/**'
       - '!lean/check-results/**'
       - 'tools/check_acceptance.py'
+      - 'tools/run_lean_acceptance.py'
+      - 'tests/test_run_lean_acceptance.py'
       - 'tests/test_check_acceptance.py'
       - 'tools/check_lean_scaffold.py'
       - 'tests/test_check_lean_scaffold.py'
@@ -22,6 +24,8 @@ on:
       - 'lean/**'
       - '!lean/check-results/**'
       - 'tools/check_acceptance.py'
+      - 'tools/run_lean_acceptance.py'
+      - 'tests/test_run_lean_acceptance.py'
       - 'tests/test_check_acceptance.py'
       - 'tools/check_lean_scaffold.py'
       - 'tests/test_check_lean_scaffold.py'
@@ -47,6 +51,7 @@ jobs:
           python-version: '3.12'
       - run: python tools/check_lean_scaffold.py
       - run: python -m unittest discover -s tests -p test_check_acceptance.py
+      - run: python -m unittest discover -s tests -p test_run_lean_acceptance.py
       - run: python -m unittest discover -s tests -p test_check_lean_scaffold.py
       - run: python -m unittest discover -s tests -p test_run_lean_command.py
       - run: python -m unittest discover -s tests -p test_lean_cloud_check.py
@@ -69,6 +74,9 @@ jobs:
           lint: 'false'
           use-mathlib-cache: 'false'
           use-github-cache: 'false'
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.12'
       - name: Fetch cache for current imports
         working-directory: lean
         run: lake exe cache get Mathlib.Data.Nat.Basic Mathlib.Data.List.Induction Mathlib.Data.Nat.ModEq
@@ -78,6 +86,11 @@ jobs:
       - name: Replay project modules
         working-directory: lean
         run: lake env leanchecker Collatz CollatzCandidates CollatzSetup
+      - name: Prepare accepted-root mechanical check and anchor pre-audit snapshot
+        id: acceptance_capture
+        run: python tools/run_lean_acceptance.py prepare --repo "$GITHUB_WORKSPACE" --out "$RUNNER_TEMP/lean-acceptance" --lake "$(command -v lake)" --github-output "$GITHUB_OUTPUT"
+      - name: Audit all local declarations and replay accepted root
+        run: python tools/run_lean_acceptance.py audit --repo "$GITHUB_WORKSPACE" --out "$RUNNER_TEMP/lean-acceptance" --expected-snapshot-sha256 "${{ steps.acceptance_capture.outputs.snapshot_sha256 }}"
       - name: Check dependency pins stayed unchanged
         run: |
           git ls-files --error-unmatch lean/lean-toolchain lean/lake-manifest.json
