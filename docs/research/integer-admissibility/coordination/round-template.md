@@ -38,9 +38,11 @@ authoring instance, not its remit; retain it across rounds. `NN` advances within
 
 Minimal invocation after explicit launch:
 
-> You are `AGENTID`. Work in `rounds/TOPIC/`: read its local `AGENTS.md`, the
-> frozen direction and live board, retain or safely claim your reserved identity,
-> follow the current assignment, check relevant board/peer updates and publish
+> You are `AGENTID`. Work in `rounds/TOPIC/`: a fresh assigned lineage first
+> publishes only its reserved ID/token claim under the shared protocol, then
+> verifies it and completes local AGENTS, direction, prior-map, board and required
+> heuristics intake; a continuing lineage retains its verified claim. Follow the
+> current assignment, check relevant board/peer updates and publish
 > partials frequently while continuing useful authorized research through the
 > invocation, then leave a reasoned `awaiting-resume`
 > checkpoint at a genuine stopping boundary.

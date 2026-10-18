@@ -7,17 +7,19 @@ published status rows are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-18 08:00:26 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-18 08:42:47 -0700 (America/Los_Angeles)**.
 
-**Operational update, 2026-10-18:** Do not invoke, request approval for or retry
-`github_create_tree` / `create_tree` or `github_create_branch` / `create_branch`;
-those connector prompts hang. Use the
-[direct Git/API publication protocol](../../AGENTS.md#atomic-claim-and-publication),
-retaining your existing claim token and verifying remote state before any retry.
+**Startup update, 2026-10-18:** A fresh assigned agent's first commit is
+**only its ID/token claim in its reserved board row**—no work file or status
+report. Use the current board SHA, verify the remote claim, then complete full
+intake and research; owned work and its board links/status follow separately.
+No per-agent exception approval or staging branch is needed. Existing verified
+claims/tokens remain valid. The create-tree/create-branch connector bans remain;
+use the [shared Contents/Git claim procedure](../../AGENTS.md#atomic-claim-and-publication).
 This notice does not invoke or resume workers.
 
 **Preparation only until explicit maintainer launch; no worker is invoked by
-this board.** On assigned launch, make and verify your own atomic claim, then begin an
+this board.** On assigned launch, publish and verify only your ID/token claim first, then begin an
 independent attempt on uniform compatibility while actual outside history varies.
 At the first substantive checkpoint record the candidate domain, new coupling,
 target inclusion, consequence and residual scope. Constructive tests declare
@@ -26,12 +28,14 @@ Use the reviewed adverse-outcome tree, exchange candidates with transfer debts
 explicit, and prune overlap before promotion. Pending Q27 retries are not startup
 debts; the [SABLE integration](2026-10-17-cr15-CPR1-02-int.md) remains in force.
 
-## Claim registry — fill atomically on actual invocation
+## Claim registry — ID-only first commit
 
 Animals use suffix `15`. All reservations are for fresh chats. Claim only the
-assigned ID, with a newly generated immutable token and owned first contribution;
-publish those together with your own new `status:ID` row and verify remote claim
-before research. Follow shared lost-response/race recovery; never reuse old tokens.
+assigned ID with one newly generated immutable token: the first commit changes
+only your own claim row and leaves its contribution link pending. Verify that
+remote claim before full intake/research. Publish owned work and then its link
+and your `status:ID` row separately. Retain the same token on retries/resume;
+follow shared lost-response/race recovery and never inherit an old lineage's token.
 
 | Reserved ID | Claim state | Claim token | First contribution |
 |---|---|---|---|
@@ -48,9 +52,9 @@ before research. Follow shared lost-response/race recovery; never reuse old toke
 
 ## Actual participants
 
-On actual invocation add only your own `status:ID` row below; after claim
-verification update only that exact marker. Keep immutable claim fields
-separate from changing role/status reports.
+After verifying your ID claim and publishing owned work, add only your own
+`status:ID` row below with its work reference; later update only that exact
+marker. Keep immutable identity fields separate from changing status reports.
 
 | Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
 |---|---|---|---|---|---|---|

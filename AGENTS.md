@@ -38,6 +38,10 @@ and existing task authorization take precedence. Paths are repository-relative.
   including namespaced variants; their user-prompt flows hang. Make authorized direct
   repository writes through local Git or the established direct GitHub API route,
   following the coordination contract's ownership, atomic publication and race rules.
+- A fresh assigned researcher's first commit is an ID-only claim in its reserved
+  board row, with a fresh immutable token and no work file or status report.
+  Verify that claim before full theory intake and research; publish work afterward
+  under the coordination contract. Existing verified claims retain their tokens.
 - Continue within existing authorization. Ask for a decision when scope, direction,
   resource commitment or an unresolved scientific choice changes. A proposed
   research round is not permission to run computations or external models.

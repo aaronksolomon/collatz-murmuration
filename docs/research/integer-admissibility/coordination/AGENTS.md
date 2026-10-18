@@ -1,8 +1,10 @@
 # Coordination agents
 
 Shared operating contract for `docs/research/integer-admissibility/coordination/`.
-Read once at initial invocation with local AGENTS, direct, prior map and board;
-on resume read relevant changes. User instructions take precedence; explicit
+On fresh assigned invocation, first make the ID-only claim below using only
+the minimal rules/board reads needed to do it safely. After verification, complete
+local AGENTS, direct, prior map, board and required heuristics intake before
+research. On resume read relevant changes. User instructions take precedence; explicit
 local exceptions override corresponding defaults. Root AGENTS governs Codex
 engineering/integration, not researcher startup. Proposals, README and history
 are optional references, not extra operational authority.
@@ -34,24 +36,46 @@ No agent folders, empty artifact directories, separate queue or redundant manife
 **Maintainer instruction, 2026-10-18:** Do not invoke the GitHub connector tools
 `github_create_tree` / `create_tree` or `github_create_branch` / `create_branch`
 (including namespaced variants), request approval to use them, or retry them:
-their user-prompt flows hang. Make authorized
-direct repository writes through local Git when available, otherwise through
-the established direct GitHub API write route. This tool restriction does not
-change ownership, immutable tokens, atomic initial publication or non-force
+their user-prompt flows hang. Make authorized direct repository writes through
+local Git or available GitHub Contents actions: `github_update_file` for the
+existing board and `github_create_file` for later owned work, on existing `main`.
+No staging branch or new Git tree is needed for this startup. Local Git requires
+its own credentials; connector authentication does not establish local credentials.
+Preserve ownership, immutable tokens, the atomic board-claim update and non-force
 race handling below. If no permitted write route is available, preserve owned
 work and report the missing capability; do not fall back to the prohibited tools.
 
-Fresh reserved researchers **claim before research**. Generate and retain a
-unique claim token; all retries and resumes use that same token:
-1. Fetch main; inspect reservation, prior owner/token, first contribution and
-   dirty paths. Prepare owned initial work, only own `claim:ID` fields and a
-   new own `status:ID` row. Publish them atomically against current head, non-force.
-2. Verify remote token, contribution and markers. On head race, refetch/reapply
-   owned changes only. On lost response check the **same token** before retry:
-   present means success; another owner/token is a collision—preserve it and
-   request reassignment. Research requires verified claim.
-3. Claim fields are immutable afterward. Later edits target exact `status:ID`,
-   never the first bare-ID occurrence.
+**ID-only first commit — maintainer instruction, 2026-10-18.** This replaces
+the former requirement to publish work plus claim/status together. Fresh assigned
+agents begin with this simple publication so the maintainer can complete write
+authentication immediately, before full intake, drafting or mathematics.
+This is standing permission for assigned agents; no additional per-agent
+exception approval is needed.
+
+1. Read the assigned reservation and current board, including its file SHA.
+   Generate and retain one fresh token. Inspect the exact `claim:ID` row for an
+   existing owner/token; never overwrite another claim.
+2. Make the **first commit a single board update** changing only your own
+   reserved claim row to claimed with your ID/token. Leave the first-contribution
+   link pending. Add no work file, research content, `status:ID` row or unrelated
+   change. Use a simple commit message such as `Claim DENALI2`. With the Contents
+   API, pass the board's current blob SHA to `github_update_file` on `main`.
+3. Read back the remote claim and verify the same ID/token before full intake
+   and research. On conflict, refetch and reapply only your own row. On a lost
+   response, inspect the **same token** before retrying: already present means
+   success; another token is a collision requiring reassignment. Never mint a
+   replacement token to retry or force an update.
+4. After the claim is verified, complete required intake and proceed with the
+   assigned research. Publish owned work separately; then fill your pending
+   first-contribution link once and add your own `status:ID` row with that work
+   reference, using a freshly fetched board/SHA. These later commits need not
+   be combined with the initial claim. Do not claim research progress before it
+   exists. A Git blob alone is not a published work file or a verified claim.
+
+ID/token fields are immutable after the claim. Once filled, the first-contribution
+link is immutable too. Later status edits target exact `status:ID`, never the
+first bare-ID occurrence. Existing verified claims remain valid; continuing
+lineages retain their tokens and do not repeat or reset the initial claim.
 
 For every publication inspect current head/status and explicit authorized paths.
 With local Git use `git status --short`, `git fetch origin`, `git add EXPLICIT_PATHS`,
@@ -160,8 +184,9 @@ needs/offers, owned update. States working/awaiting-resume/returned/parked are
 last reports, not telemetry. Update on claim, actual resume/return or material
 routing only; ordinary partials stay in owned work. Include necessary board edits
 with owned publication. After verified claim, a board race permits publishing
-owned work and noting/deferring the stale own row; initial-claim atomicity still
-applies. Newer owned work prevails; no distributed lock/status-file family.
+owned work and noting/deferring the stale own row. A fresh initial ID claim is
+one board update; work and status follow separately as specified above. Newer
+owned work prevails; no distributed lock/status-file family.
 
 Return for an explicit stop, actual execution limit or demonstrated lack of useful
 authorized work after considering alternatives. Do not invent limits or treat one

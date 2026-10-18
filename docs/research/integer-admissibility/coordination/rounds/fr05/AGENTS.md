@@ -1,13 +1,23 @@
 # FR05 operating contract — prepared for launch
 
+**First action for a fresh assigned agent: publish only your ID claim.**
+Read the minimum shared claim rules and latest board needed to update only your
+reserved `claim:ID` row with your ID and one fresh immutable token. The first
+commit contains **no work file, research content or status report**. Use the
+existing-board update action on `main`, then verify the remote ID/token. This
+allows the maintainer to complete authentication before full intake or research.
+Publish owned work afterward and then add its first-contribution link/status row;
+see the [shared claim procedure](../../AGENTS.md#atomic-claim-and-publication).
+Existing verified lineages keep their claims/tokens and skip this first step.
+
 **Repository writes:** Do not invoke, request approval for or retry the GitHub
 connector tools `github_create_tree` / `create_tree` or
 `github_create_branch` / `create_branch`, including namespaced variants; their
 prompt flows hang. Use authorized direct Git/API writes under the
 [shared atomic publication protocol](../../AGENTS.md#atomic-claim-and-publication).
 
-Read and follow the full [IA structural heuristics](../../../reference/ia-structural-heuristics.md)
-at initial intake; hypotheses and heuristics are not proved premises.
+After verifying your initial claim, read and follow the full [IA structural heuristics](../../../reference/ia-structural-heuristics.md)
+before research; hypotheses and heuristics are not proved premises.
 Then read the [shared coordination contract](../../AGENTS.md),
 [direction](fr05-direct.md), [prior map](fr05-prior-map.md) and
 [board](fr05-role-status.md). On resume, read relevant changes only.
@@ -22,7 +32,7 @@ Do not copy an old round's claim token, identity, first contribution or status.
 These are prepared launch files, not active research. The maintainer's explicit
 round launch adopts/freezes the reviewed direction bytes in the
 [readiness receipt](../cr15/2026-10-17-cr15-CPR1-03-int.md) and authorizes the assigned lineage to make its
-atomic claim. Verify that claim before research. Publication or a reservation
+ID-only claim. Verify that claim before full intake and research. Publication or a reservation
 alone does not invoke anyone. No separate agent-side adoption step is required
 after an explicit maintainer launch of this reviewed version.
 
