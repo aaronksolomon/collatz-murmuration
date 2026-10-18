@@ -82,3 +82,17 @@ with the same10second/1MiB/standard-library limits. Its command from `fr05/` is
 This resolves a concrete failed arithmetic check and introduces no trajectory,
 root, packet, phase or expanded parameter search. Preserve any further failure;
 passing remains arithmetic support, not semantic proof.
+
+### Corrected extension audit outcome — PASS
+
+The one corrective execution completed with Python3.12.14, exit0. All20 closed
+source-formula strata and all four specified short matching substitutions
+passed. The raw uniform Q5 lower is2610531387/2176 on35–44; the stronger
+37–44 lower is944955654711/583168. The exact short pair minima are138,479,136,
+and223 for the four preregistered rows in order. Full small rational output
+is preserved in `extensions_arithmetic.json`. No root, trajectory, tail-word,
+phase or valuation census was performed, and no formal verification was run.
+
+The first failed equality and original checker remain preserved. The correction
+was a fixed-domain arithmetic repair; semantic acceptance of M6–M8 is recorded
+separately in MAPLE5/02 and is not inferred from this PASS.
