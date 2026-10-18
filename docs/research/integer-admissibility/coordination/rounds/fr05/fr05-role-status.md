@@ -32,7 +32,7 @@ before research. Follow shared lost-response/race recovery; never reuse old toke
 | <!-- claim:SPRUCE5 --> SPRUCE5 | Reserved, unclaimed | — | — |
 | <!-- claim:WILLOW5 --> WILLOW5 | Claimed | `WILLOW5-31427d96db4dc95af5dd61957e1a0c8ec245` | [2026-10-18-fr05-WILLOW5-01-work.md](2026-10-18-fr05-WILLOW5-01-work.md) |
 | <!-- claim:ELM5 --> ELM5 | Claimed | `ELM5-104c3d59981a4c77def4b98703477451` | [ELM5/01](2026-10-18-fr05-ELM5-01-work.md) |
-| <!-- claim:ASH5 --> ASH5 | Reserved, unclaimed | — | — |
+| <!-- claim:ASH5 --> ASH5 | Claimed 2026-10-18 | `ASH5-20261018-0f213c3db8c2819f3d8c1fc7eb6a83e9` | [ASH5/01](2026-10-18-fr05-ASH5-01-work.md) |
 | <!-- claim:BIRCH5 --> BIRCH5 | Reserved, unclaimed | — | — |
 | <!-- claim:PINE5 --> PINE5 | Reserved, unclaimed | — | — |
 | <!-- claim:FIR5 --> FIR5 | Claimed | `FIR5-9b11ac3176bbc8407dca0337e2329e300862205f` | [2026-10-18-fr05-FIR5-01-work.md](2026-10-18-fr05-FIR5-01-work.md) |
@@ -51,3 +51,4 @@ separate from changing role/status reports.
 | <!-- status:ELM5 --> ELM5 | Independent connector occupancy; initial scope analysis | [ELM5/01](2026-10-18-fr05-ELM5-01-work.md) | Inspect R7 exact relation, derive one-witness overlap constraint | working (claimed 2026-10-18) | Offer heterogeneous-connector adversarial tests; needs shared realization predicates | [ELM5/01](2026-10-18-fr05-ELM5-01-work.md) |
 | <!-- status:WILLOW5 --> WILLOW5 | Independent mathematical attack; adversarial connector compatibility | [WILLOW5/01](2026-10-18-fr05-WILLOW5-01-work.md) | Derive a sound cross-connector restriction or explicit heterogeneous counterfamily under H8 original population; inspect R7/R9 transfer | working | H8 V 27–44 primary; R6 all-length path remains live | 2026-10-18: claim and intake |
 | <!-- status:FIR5 --> FIR5 | Independent attempt; heterogeneous joint connector occupancy | [FIR5/01](2026-10-18-fr05-FIR5-01-work.md) | Derive cross-edge restriction or identify explicit heterogeneous freedom in H8 V 27–44; retain R6 all-length | working | Needs exact FR04 R7-R10 scope; offers common-witness consistency adversary | 2026-10-18: atomic claim and intake |
+| <!-- status:ASH5 --> ASH5 | All-length/heterogeneous connector attempt | [ASH5/01](2026-10-18-fr05-ASH5-01-work.md) | Test R6 whole-matching inclusion then joint integer-word occupancy | working | Offer short/all-length route; request peer adversarial review on first lemma | [2026-10-18 ASH5/01](2026-10-18-fr05-ASH5-01-work.md) |
