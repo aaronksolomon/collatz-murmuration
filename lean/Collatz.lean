@@ -1,5 +1,8 @@
-/-
-Root reserved for accepted Collatz modules.
-This repository scaffold contains no mathematical declarations or adopted results.
-Add imports only after the corresponding modules pass the acceptance process.
+/-!
+Staged LEAN01 promotion: Words and generic Incoming consumer.
+Entries remain candidates in crosswalk.json until independent promoted-byte
+review, full acceptance evidence and explicit LCR1 adoption. Importing this
+root alone is not an adoption receipt.
 -/
+import Collatz.Words
+import Collatz.Incoming

@@ -1,4 +1,491 @@
 {
   "schema_version": 1,
-  "results": []
+  "results": [
+    {
+      "source": {
+        "path": "docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md",
+        "revision": "02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf",
+        "result_id": "BF54.3 word algebra"
+      },
+      "declaration": "Collatz.Words.totalExponent_nil",
+      "module": "Collatz.Words",
+      "lean_revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+      "proof_status": "proved",
+      "semantic_review": null,
+      "proof_check": null,
+      "adoption_status": "candidate",
+      "freshness": "current",
+      "unresolved_premises": [
+        "Promoted namespace/import mapping and crosswalk require independent delta review before adoption."
+      ]
+    },
+    {
+      "source": {
+        "path": "docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md",
+        "revision": "02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf",
+        "result_id": "BF54.3 word algebra"
+      },
+      "declaration": "Collatz.Words.totalExponent_cons",
+      "module": "Collatz.Words",
+      "lean_revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+      "proof_status": "proved",
+      "semantic_review": null,
+      "proof_check": null,
+      "adoption_status": "candidate",
+      "freshness": "current",
+      "unresolved_premises": [
+        "Promoted namespace/import mapping and crosswalk require independent delta review before adoption."
+      ]
+    },
+    {
+      "source": {
+        "path": "docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md",
+        "revision": "02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf",
+        "result_id": "BF54.3 word algebra"
+      },
+      "declaration": "Collatz.Words.numerator_nil",
+      "module": "Collatz.Words",
+      "lean_revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+      "proof_status": "proved",
+      "semantic_review": null,
+      "proof_check": null,
+      "adoption_status": "candidate",
+      "freshness": "current",
+      "unresolved_premises": [
+        "Promoted namespace/import mapping and crosswalk require independent delta review before adoption."
+      ]
+    },
+    {
+      "source": {
+        "path": "docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md",
+        "revision": "02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf",
+        "result_id": "BF54.3 word algebra"
+      },
+      "declaration": "Collatz.Words.numerator_cons",
+      "module": "Collatz.Words",
+      "lean_revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+      "proof_status": "proved",
+      "semantic_review": null,
+      "proof_check": null,
+      "adoption_status": "candidate",
+      "freshness": "current",
+      "unresolved_premises": [
+        "Promoted namespace/import mapping and crosswalk require independent delta review before adoption."
+      ]
+    },
+    {
+      "source": {
+        "path": "docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md",
+        "revision": "02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf",
+        "result_id": "BF54.3 word algebra"
+      },
+      "declaration": "Collatz.Words.numerator_singleton",
+      "module": "Collatz.Words",
+      "lean_revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+      "proof_status": "proved",
+      "semantic_review": null,
+      "proof_check": null,
+      "adoption_status": "candidate",
+      "freshness": "current",
+      "unresolved_premises": [
+        "Promoted namespace/import mapping and crosswalk require independent delta review before adoption."
+      ]
+    },
+    {
+      "source": {
+        "path": "docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md",
+        "revision": "02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf",
+        "result_id": "BF54.3 word algebra"
+      },
+      "declaration": "Collatz.Words.prefixWeightedSum_eq",
+      "module": "Collatz.Words",
+      "lean_revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+      "proof_status": "proved",
+      "semantic_review": null,
+      "proof_check": null,
+      "adoption_status": "candidate",
+      "freshness": "current",
+      "unresolved_premises": [
+        "Promoted namespace/import mapping and crosswalk require independent delta review before adoption."
+      ]
+    },
+    {
+      "source": {
+        "path": "docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md",
+        "revision": "02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf",
+        "result_id": "BF54.3 word algebra"
+      },
+      "declaration": "Collatz.Words.numerator_eq_closed_sum",
+      "module": "Collatz.Words",
+      "lean_revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+      "proof_status": "proved",
+      "semantic_review": null,
+      "proof_check": null,
+      "adoption_status": "candidate",
+      "freshness": "current",
+      "unresolved_premises": [
+        "Promoted namespace/import mapping and crosswalk require independent delta review before adoption."
+      ]
+    },
+    {
+      "source": {
+        "path": "docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md",
+        "revision": "02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf",
+        "result_id": "BF54.3 word algebra"
+      },
+      "declaration": "Collatz.Words.totalExponent_append",
+      "module": "Collatz.Words",
+      "lean_revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+      "proof_status": "proved",
+      "semantic_review": null,
+      "proof_check": null,
+      "adoption_status": "candidate",
+      "freshness": "current",
+      "unresolved_premises": [
+        "Promoted namespace/import mapping and crosswalk require independent delta review before adoption."
+      ]
+    },
+    {
+      "source": {
+        "path": "docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md",
+        "revision": "02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf",
+        "result_id": "BF54.3 word algebra"
+      },
+      "declaration": "Collatz.Words.prefixExponent_zero",
+      "module": "Collatz.Words",
+      "lean_revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+      "proof_status": "proved",
+      "semantic_review": null,
+      "proof_check": null,
+      "adoption_status": "candidate",
+      "freshness": "current",
+      "unresolved_premises": [
+        "Promoted namespace/import mapping and crosswalk require independent delta review before adoption."
+      ]
+    },
+    {
+      "source": {
+        "path": "docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md",
+        "revision": "02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf",
+        "result_id": "BF54.3 word algebra"
+      },
+      "declaration": "Collatz.Words.prefixExponent_length",
+      "module": "Collatz.Words",
+      "lean_revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+      "proof_status": "proved",
+      "semantic_review": null,
+      "proof_check": null,
+      "adoption_status": "candidate",
+      "freshness": "current",
+      "unresolved_premises": [
+        "Promoted namespace/import mapping and crosswalk require independent delta review before adoption."
+      ]
+    },
+    {
+      "source": {
+        "path": "docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md",
+        "revision": "02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf",
+        "result_id": "BF54.3 word algebra"
+      },
+      "declaration": "Collatz.Words.numerator_append",
+      "module": "Collatz.Words",
+      "lean_revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+      "proof_status": "proved",
+      "semantic_review": null,
+      "proof_check": null,
+      "adoption_status": "candidate",
+      "freshness": "current",
+      "unresolved_premises": [
+        "Promoted namespace/import mapping and crosswalk require independent delta review before adoption."
+      ]
+    },
+    {
+      "source": {
+        "path": "docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md",
+        "revision": "02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf",
+        "result_id": "BF54.3 word algebra"
+      },
+      "declaration": "Collatz.Words.numerator_append_singleton",
+      "module": "Collatz.Words",
+      "lean_revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+      "proof_status": "proved",
+      "semantic_review": null,
+      "proof_check": null,
+      "adoption_status": "candidate",
+      "freshness": "current",
+      "unresolved_premises": [
+        "Promoted namespace/import mapping and crosswalk require independent delta review before adoption."
+      ]
+    },
+    {
+      "source": {
+        "path": "docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md",
+        "revision": "02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf",
+        "result_id": "BF54.3 word algebra"
+      },
+      "declaration": "Collatz.Words.affineNumerator_append",
+      "module": "Collatz.Words",
+      "lean_revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+      "proof_status": "proved",
+      "semantic_review": null,
+      "proof_check": null,
+      "adoption_status": "candidate",
+      "freshness": "current",
+      "unresolved_premises": [
+        "Promoted namespace/import mapping and crosswalk require independent delta review before adoption."
+      ]
+    },
+    {
+      "source": {
+        "path": "docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md",
+        "revision": "02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf",
+        "result_id": "BF54.3\u20134 generic incoming congruence/local converse"
+      },
+      "declaration": "Collatz.Incoming.Path.start_positive",
+      "module": "Collatz.Incoming",
+      "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+      "proof_status": "proved",
+      "semantic_review": null,
+      "proof_check": null,
+      "adoption_status": "candidate",
+      "freshness": "current",
+      "unresolved_premises": [
+        "Promoted namespace/import mapping and crosswalk require independent delta review before adoption."
+      ]
+    },
+    {
+      "source": {
+        "path": "docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md",
+        "revision": "02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf",
+        "result_id": "BF54.3\u20134 generic incoming congruence/local converse"
+      },
+      "declaration": "Collatz.Incoming.Path.end_positive",
+      "module": "Collatz.Incoming",
+      "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+      "proof_status": "proved",
+      "semantic_review": null,
+      "proof_check": null,
+      "adoption_status": "candidate",
+      "freshness": "current",
+      "unresolved_premises": [
+        "Promoted namespace/import mapping and crosswalk require independent delta review before adoption."
+      ]
+    },
+    {
+      "source": {
+        "path": "docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md",
+        "revision": "02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf",
+        "result_id": "BF54.3\u20134 generic incoming congruence/local converse"
+      },
+      "declaration": "Collatz.Incoming.Path.positive_letters",
+      "module": "Collatz.Incoming",
+      "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+      "proof_status": "proved",
+      "semantic_review": null,
+      "proof_check": null,
+      "adoption_status": "candidate",
+      "freshness": "current",
+      "unresolved_premises": [
+        "Promoted namespace/import mapping and crosswalk require independent delta review before adoption."
+      ]
+    },
+    {
+      "source": {
+        "path": "docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md",
+        "revision": "02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf",
+        "result_id": "BF54.3\u20134 generic incoming congruence/local converse"
+      },
+      "declaration": "Collatz.Incoming.Path.balance",
+      "module": "Collatz.Incoming",
+      "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+      "proof_status": "proved",
+      "semantic_review": null,
+      "proof_check": null,
+      "adoption_status": "candidate",
+      "freshness": "current",
+      "unresolved_premises": [
+        "Promoted namespace/import mapping and crosswalk require independent delta review before adoption."
+      ]
+    },
+    {
+      "source": {
+        "path": "docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md",
+        "revision": "02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf",
+        "result_id": "BF54.3\u20134 generic incoming congruence/local converse"
+      },
+      "declaration": "Collatz.Incoming.Path.congruent",
+      "module": "Collatz.Incoming",
+      "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+      "proof_status": "proved",
+      "semantic_review": null,
+      "proof_check": null,
+      "adoption_status": "candidate",
+      "freshness": "current",
+      "unresolved_premises": [
+        "Promoted namespace/import mapping and crosswalk require independent delta review before adoption."
+      ]
+    },
+    {
+      "source": {
+        "path": "docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md",
+        "revision": "02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf",
+        "result_id": "BF54.3\u20134 generic incoming congruence/local converse"
+      },
+      "declaration": "Collatz.Incoming.Path.start_unique",
+      "module": "Collatz.Incoming",
+      "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+      "proof_status": "proved",
+      "semantic_review": null,
+      "proof_check": null,
+      "adoption_status": "candidate",
+      "freshness": "current",
+      "unresolved_premises": [
+        "Promoted namespace/import mapping and crosswalk require independent delta review before adoption."
+      ]
+    },
+    {
+      "source": {
+        "path": "docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md",
+        "revision": "02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf",
+        "result_id": "BF54.3\u20134 generic incoming congruence/local converse"
+      },
+      "declaration": "Collatz.Incoming.Path.numerator_lt",
+      "module": "Collatz.Incoming",
+      "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+      "proof_status": "proved",
+      "semantic_review": null,
+      "proof_check": null,
+      "adoption_status": "candidate",
+      "freshness": "current",
+      "unresolved_premises": [
+        "Promoted namespace/import mapping and crosswalk require independent delta review before adoption."
+      ]
+    },
+    {
+      "source": {
+        "path": "docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md",
+        "revision": "02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf",
+        "result_id": "BF54.3\u20134 generic incoming congruence/local converse"
+      },
+      "declaration": "Collatz.Incoming.predecessor_of_congruent",
+      "module": "Collatz.Incoming",
+      "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+      "proof_status": "proved",
+      "semantic_review": null,
+      "proof_check": null,
+      "adoption_status": "candidate",
+      "freshness": "current",
+      "unresolved_premises": [
+        "Promoted namespace/import mapping and crosswalk require independent delta review before adoption."
+      ]
+    },
+    {
+      "source": {
+        "path": "docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md",
+        "revision": "02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf",
+        "result_id": "BF54.3\u20134 generic incoming congruence/local converse"
+      },
+      "declaration": "Collatz.Incoming.strip_last",
+      "module": "Collatz.Incoming",
+      "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+      "proof_status": "proved",
+      "semantic_review": null,
+      "proof_check": null,
+      "adoption_status": "candidate",
+      "freshness": "current",
+      "unresolved_premises": [
+        "Promoted namespace/import mapping and crosswalk require independent delta review before adoption."
+      ]
+    },
+    {
+      "source": {
+        "path": "docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md",
+        "revision": "02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf",
+        "result_id": "BF54.3\u20134 generic incoming congruence/local converse"
+      },
+      "declaration": "Collatz.Incoming.exists_path_of_congruent",
+      "module": "Collatz.Incoming",
+      "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+      "proof_status": "proved",
+      "semantic_review": null,
+      "proof_check": null,
+      "adoption_status": "candidate",
+      "freshness": "current",
+      "unresolved_premises": [
+        "Promoted namespace/import mapping and crosswalk require independent delta review before adoption."
+      ]
+    },
+    {
+      "source": {
+        "path": "docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md",
+        "revision": "02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf",
+        "result_id": "BF54.3\u20134 generic incoming congruence/local converse"
+      },
+      "declaration": "Collatz.Incoming.congruent_iff_exists_path",
+      "module": "Collatz.Incoming",
+      "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+      "proof_status": "proved",
+      "semantic_review": null,
+      "proof_check": null,
+      "adoption_status": "candidate",
+      "freshness": "current",
+      "unresolved_premises": [
+        "Promoted namespace/import mapping and crosswalk require independent delta review before adoption."
+      ]
+    },
+    {
+      "source": {
+        "path": "docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md",
+        "revision": "02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf",
+        "result_id": "BF54.3\u20134 generic incoming congruence/local converse"
+      },
+      "declaration": "Collatz.Incoming.exact_exponent",
+      "module": "Collatz.Incoming",
+      "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+      "proof_status": "proved",
+      "semantic_review": null,
+      "proof_check": null,
+      "adoption_status": "candidate",
+      "freshness": "current",
+      "unresolved_premises": [
+        "Promoted namespace/import mapping and crosswalk require independent delta review before adoption."
+      ]
+    },
+    {
+      "source": {
+        "path": "docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md",
+        "revision": "02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf",
+        "result_id": "BF54.3\u20134 generic incoming congruence/local converse"
+      },
+      "declaration": "Collatz.Incoming.successor_not_divisible_by_three",
+      "module": "Collatz.Incoming",
+      "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+      "proof_status": "proved",
+      "semantic_review": null,
+      "proof_check": null,
+      "adoption_status": "candidate",
+      "freshness": "current",
+      "unresolved_premises": [
+        "Promoted namespace/import mapping and crosswalk require independent delta review before adoption."
+      ]
+    },
+    {
+      "source": {
+        "path": "docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-WILLOW03-23-work.md",
+        "revision": "02a9cff5e19985448ca42bb6bab8e05b3dcdf5bf",
+        "result_id": "BF54.3\u20134 generic incoming congruence/local converse"
+      },
+      "declaration": "Collatz.Incoming.endpoints_modEq",
+      "module": "Collatz.Incoming",
+      "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+      "proof_status": "proved",
+      "semantic_review": null,
+      "proof_check": null,
+      "adoption_status": "candidate",
+      "freshness": "current",
+      "unresolved_premises": [
+        "Promoted namespace/import mapping and crosswalk require independent delta review before adoption."
+      ]
+    }
+  ]
 }

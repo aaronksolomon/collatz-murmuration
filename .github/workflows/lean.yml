@@ -6,6 +6,8 @@ on:
     paths:
       - 'lean/**'
       - '!lean/check-results/**'
+      - 'tools/check_acceptance.py'
+      - 'tests/test_check_acceptance.py'
       - 'tools/check_lean_scaffold.py'
       - 'tests/test_check_lean_scaffold.py'
       - 'tools/run_lean_command.py'
@@ -19,6 +21,8 @@ on:
     paths:
       - 'lean/**'
       - '!lean/check-results/**'
+      - 'tools/check_acceptance.py'
+      - 'tests/test_check_acceptance.py'
       - 'tools/check_lean_scaffold.py'
       - 'tests/test_check_lean_scaffold.py'
       - 'tools/run_lean_command.py'
@@ -42,6 +46,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: python tools/check_lean_scaffold.py
+      - run: python -m unittest discover -s tests -p test_check_acceptance.py
       - run: python -m unittest discover -s tests -p test_check_lean_scaffold.py
       - run: python -m unittest discover -s tests -p test_run_lean_command.py
       - run: python -m unittest discover -s tests -p test_lean_cloud_check.py
@@ -66,7 +71,7 @@ jobs:
           use-github-cache: 'false'
       - name: Fetch cache for current imports
         working-directory: lean
-        run: lake exe cache get Mathlib.Data.Nat.Basic
+        run: lake exe cache get Mathlib.Data.Nat.Basic Mathlib.Data.List.Induction Mathlib.Data.Nat.ModEq
       - name: Build explicit package targets
         working-directory: lean
         run: lake build Collatz CollatzCandidates CollatzSetup

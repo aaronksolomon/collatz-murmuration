@@ -2,7 +2,9 @@
 
 This directory prepares the repository for the
 [Lean integration strategy](../docs/research/planning/lean-integration-strategy.md).
-It contains no research declarations or accepted results. The environment uses
+Words and Incoming are staged for promotion under `Collatz/`; all crosswalk
+entries remain candidates pending independent promoted-byte review and explicit
+adoption. No research result is adopted yet. The environment uses
 Lean 4.34.1 and Mathlib v4.34.1, pinned to commit
 `d13f23b723b8a846827a245b89c10fc7d3f11612`. Lake records the resolved dependency
 closure in `lake-manifest.json`. `CollatzSetup.lean` is a small Mathlib import
@@ -17,7 +19,7 @@ and arithmetic smoke check, separate from both research library roots.
   accepted modules. Building this target does not adopt its contents.
 - `crosswalk.json` records source identities and revisions, declarations and
   revisions, proof state, independent semantic review, adoption, freshness and
-  unresolved premises separately. Its empty result list claims no coverage.
+  unresolved premises separately. Its entries distinguish staged candidate coverage from adoption.
 
 The minimal target configuration follows the official
 [Lake reference](https://lean-lang.org/doc/reference/latest/Build-Tools-and-Distribution/Lake/).
@@ -49,7 +51,7 @@ uv run --no-sync python tools/check_lean_scaffold.py
 uv run --no-sync python -m unittest discover -s tests -p test_check_lean_scaffold.py
 ```
 
-The checker validates the empty scaffold and crosswalk record consistency.
+The checker validates package structure and crosswalk record consistency.
 Each future result records source path/revision/result ID, declaration, module,
 Lean revision, proof status and proof-check receipt, semantic-review receipt,
 adoption status, freshness and unresolved application premises. Accepted
@@ -64,8 +66,8 @@ CI actions and verifies that tracked dependency pins did not drift. This checks
 the package, not adoption of any research result.
 
 Repository structural validation is not proof acceptance. Before any adoption,
-extend and independently review the acceptance command and CI for actual
-research declarations against the selected toolchain. It must establish declaration coverage in
+use the independently reviewed `tools/check_acceptance.py` against the selected
+research declarations and pinned toolchain. It must establish declaration coverage in
 the accepted import closure, exclude candidate dependencies, build the accepted
 library and affected consumers, audit transitive axioms, and retain exact
 revision evidence. Only `propext`, `Classical.choice` and `Quot.sound` are allowed
@@ -103,3 +105,32 @@ does not launch the five-agent team or transfer mathematical authority from
 existing sources. Lean becomes canonical for each established result family
 only after its reviewed adoption; mathematical notation and prose remain tools
 of discovery and interpretation for agents and people.
+
+## Staged pilot acceptance
+
+`Collatz.Words` and `Collatz.Incoming` preserve the reviewed candidate proofs
+with only `CollatzCandidates` → `Collatz` substitutions. All 27 theorem
+crosswalk entries remain `candidate`; `lean_revision` identifies the exact
+promoted module Git blob. Prior source reviews are pinned in the
+[LCR1 integration receipt](../docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-int.md).
+Reviewers must inspect the promoted mapping before adoption. A successful build
+or mechanical evidence check does not complete that review.
+
+The exact reviewed acceptance tool and its 52-test suite are integrated from
+LCHECK1 `448dd561ede955d495e8b12d613a5d530352ffea`, with independent
+LWORD1/03 and /05 dispositions. Run `python tools/check_acceptance.py --help`
+for the prepare/capture/check interface. `prepare` executes no Lean commands;
+it writes the exact bounded build/audit/replay command plan. Use all 27 staged
+declarations as explicit `--proposed` inputs until adoption.
+
+The acceptance import policy excludes **every other configured project-local
+library** from the actual `Collatz` transitive closure, including
+`CollatzSetup` and `CollatzCandidates`. Apply this to the audit's real imported
+module inventory, not just source-text imports. Preserve the pre-audit snapshot
+digest in an independently held receipt before starting audit, then verify it
+again after replay. The existing checker supplies mechanical consistency under
+a trusted-integrator evidence model; it does not authenticate hostile logs.
+
+The main CI builds the staged root and replays its proof closure. Full
+acceptance additionally requires the reviewed declaration/axiom audit,
+pre-audit capture provenance, source freshness and promoted-byte review.

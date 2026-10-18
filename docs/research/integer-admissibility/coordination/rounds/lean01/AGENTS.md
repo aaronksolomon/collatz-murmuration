@@ -108,7 +108,8 @@ when a peer fails. Its Python-only plan may omit Lean peers while blocked.
 One check per agent runs concurrently; each Lean command has one thread and
 the existing 600-second/4-GiB monitor, with a 25-minute hosted job ceiling.
 Allow at most three changed candidate checks per agent in this coordination
-trial before an LCR1 checkpoint; this limits cloud iteration, not independent
+trial before an LCR1 checkpoint; the dated board checkpoint records any explicit
+additional allowance without resetting historical usage; this limits cloud iteration, not independent
 review or useful in-scope work. Read feedback, repair your own component, and
 publish exact-revision peer requests when dependencies or interfaces block you.
 A refreshed peer pin requires inspecting and naming that exact revision;

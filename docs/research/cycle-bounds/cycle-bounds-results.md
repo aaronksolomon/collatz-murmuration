@@ -15,6 +15,13 @@ promoted claim has an exact status, hypotheses, conclusion, and independently
 checkable derivation. Work and program notes provide provenance but are not
 required to use the results.
 
+Proof-text correction, 2026-10-18: CC-R1's chronological append induction and
+CC-R5's forward divisibility argument use the exact independently reviewed
+[LCYCLE1 patch](../integer-admissibility/coordination/rounds/lean01/2026-10-10-lean01-LCYCLE1-01-files/cc-proof-repairs.patch)
+and [LCHECK1/02 review](../integer-admissibility/coordination/rounds/lean01/2026-10-10-lean01-LCHECK1-02-rev.md).
+The theorem statements and domains are unchanged; no coprimality of three
+with the cycle determinant is needed in CC-R5.
+
 ## Part I — Classical Rational-Cycle Results
 
 This part isolates the classical rational-cycle framework used throughout the
@@ -62,12 +69,19 @@ D=2^n-3^u.
 w_j2^j3^{w_{j+1}+\cdots+w_{n-1}}.
 ```
 
-**Proof.** Induct on the word length. Appending a zero branch doubles the
-previous numerator's positional powers, while appending a one branch multiplies
-the previous affine coefficient by $3$ and adds the appropriate power of $2$.
-Equivalently, distribute the additive $1$ contributed at each one-bit through
-all later branches; it acquires one factor $3$ for every later one-bit and one
-factor $2$ from clearing each earlier denominator. $\square$
+**Proof.** Induct on the word length, starting with the empty-word numerator
+$0$. If $w$ has length $n$, appending $b\in\{0,1\}$ applies $T_b$ after
+$T_w$. Clearing the new denominator gives
+
+```math
+\rho(wb)=3^b\rho(w)+b2^n,
+\qquad
+\rho(w0)=\rho(w),\quad \rho(w1)=3\rho(w)+2^n.
+```
+
+The displayed sum obeys this same recursion and has the same empty-word value.
+Equivalently, each one-bit contributes $2^j$ multiplied by one factor $3$ for
+each later one-bit. $\square$
 
 #### CC-R2 — Adjacent-root recurrence
 
@@ -146,9 +160,11 @@ D\mid\rho_j
 
 for one, equivalently every, root $j$.
 
-**Proof.** Necessity follows from CC-R3. Conversely, reduce CC-R2 modulo $D$.
-Because $2$, $3$, and $D$ are pairwise coprime, divisibility at one root
-propagates cyclically to every root. Put $x_j=\rho_j/D\in\mathbb Z$. Dividing
+**Proof.** Necessity follows from CC-R3. Conversely, the nonempty word has
+$n\ge1$, so $D=2^n-3^u$ is odd and $\gcd(2,|D|)=1$. If $D\mid\rho_j$,
+CC-R2 gives $D\mid2\rho_{j+1}$, hence $D\mid\rho_{j+1}$. Iterating forward
+around the word proves divisibility at every root; no coprimality of $3$ and
+$D$ is required. Put $x_j=\rho_j/D\in\mathbb Z$. Dividing
 CC-R2 by $D$ gives
 
 ```math
