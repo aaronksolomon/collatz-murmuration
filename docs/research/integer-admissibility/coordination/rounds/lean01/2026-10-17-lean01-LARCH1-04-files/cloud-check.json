@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "agent": "LARCH1",
+  "files": [
+    "lean/CollatzCandidates/Endpoint.lean",
+    "lean/CollatzCandidates/Profiles.lean",
+    "lean/CollatzCandidates/Quotient.lean"
+  ],
+  "targets": [
+    "CollatzCandidates.Endpoint",
+    "CollatzCandidates.Profiles",
+    "CollatzCandidates.Quotient"
+  ],
+  "dependencies": [
+    {
+      "agent": "LWORD1",
+      "commit": "7c93334ad2c8ab926b6e430e961df32cfd9ed12e",
+      "files": [
+        "lean/CollatzCandidates/Words.lean"
+      ]
+    },
+    {
+      "agent": "LCYCLE1",
+      "commit": "dc75d52774884410e0c5eb988a7063b2cbbca200",
+      "files": [
+        "lean/CollatzCandidates/Cycles.lean"
+      ]
+    }
+  ]
+}
