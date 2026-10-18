@@ -206,3 +206,23 @@ For \(\ell=44\) the same fixed-slice degree is **one**; this is not a global edg
 **Important boundary:** at selected \(\ell=34,Q\ge4\) the minimum packet has \(R_0=54\), so the three-color closed-hull condition is **not** available without an extra deletion. Use \(K=4\); the output's uniform count relies on that stricter choice. The exact stronger long-length P3 mass is not injected as an independent population; it is used exclusively for the separate selected-length cases 35–44. Nothing proves a simultaneously **selected length** in all 18 cases.
 
 **Disposition:** The exact arithmetic supports a new conditional H8-wide same-genuine-witness matching necessity and a potential target-covering buffered short-join capacity class, not a capacity upper, integer-cycle exclusion, or source-selected proof from synthetic local words. Independent review of the *new A4 synthesis* remains required; the source ingredients have separate receipts.
+
+## Preregistered independent lead-review arithmetic G — MAPLE5 longer reset-image suffix
+
+2026-10-18; before execution. Reviewed object: [MAPLE5/01, M1–M2](../2026-10-18-fr05-MAPLE5-01-work.md), current Git blob 59b998397d82702708f9833bade9f9c6d884b9fb; adopted FR04-C3/C5/C7/C8/R1.5; separately reviewed OAK5-P2 source mass. No new actual trajectories or source populations are presumed.
+
+**Frozen exact finite scope:** for \(\ell=35,\dots,44\) and \(Q\in\{3,4\}\), compute
+\[
+r_0=\max(1,47-\ell,\lceil(2\ell+5Q-29)/3\rceil),\quad
+m=\ell+r_0,\quad
+H=9+\lceil(47+\ell)z/u\rceil-\ell-Q,
+\]
+then \(\operatorname{ImageMult}=\lceil2^{H+76}/(4\cdot3^m)\rceil\), outgoing full-code run cap \(48-r_0\), and combined low-surplus complete-tail source allowance
+\(N_\ell=\sum_{Q=3,4}\binom{\ell+Q-1}{Q}\min(48-r_0,\operatorname{ImageMult})\).
+Check MAPLE5-M1.7 at \(\ell=37\) and the 38–44 uniform cap193545; check M2 source-to-fresh-matching strict bound with \(W(\mathcal V_\ell)>7795489819/2176\), \(q_{90000}=1528089\), and the short-join \(q_{196608}\) / degree arithmetic.
+
+For \(\ell=35,36\), **only as a separately labeled possible successor**, calculate whether the same longer-image fingerprint plus the reviewed P2 source lower forces a **positive** \(Q\ge5\) matching; do not assume or infer target-scale \(\ge870510\), and retain any failure. This scope is fixed before execution, no automatic expansion to other lengths or \(Q\).
+
+**Command/limits:** One local Python 3 process using math.comb, fractions.Fraction and exact integer exponents/floors/ceilings; 20 parameter pairs and at most 47 source-runs for each scalar bound (no enumeration of words or actual odd trajectories), plus two scalar chronologically packed counts. Recheck proof of \(X_v<2^{H+76}\) separately in symbolic algebra, distinguishing terminal root and nonroot source and not replacing \(\Lambda\) by1 without the valid \(q_v/u\) margin.
+
+**Outcomes:** If the exact M1/matching numbers and full-source transfer check, publish an **independent semantic accept/restrict** review and record the 35–36 branch with its original-source predicates and first missing capacity upper. If a hypothesis/number fails, publish the precise first failed inequality and restrict M1/M2 without extrapolating. This review does not claim original \(\ell=1..26\) coverage or a positive cycle.
