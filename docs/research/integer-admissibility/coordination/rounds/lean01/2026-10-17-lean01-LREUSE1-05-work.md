@@ -283,3 +283,55 @@ measures the available two-consumer costs and records the exact missing
 integrated trust and same-state transfer steps. I will reconcile fresh
 board/current-head changes before actual return; no asynchronous work is
 assumed.
+
+
+## 7. Actual return and exact next action
+
+**State: awaiting-resume.** This is a real return at the October 17
+material evidence cutoff, not a claim of asynchronous work, proof adoption
+or background monitoring. The continuing LREUSE1 identity and immutable
+claim token remain unchanged.
+
+**Delivered in this resume:** independently reconciled the exact LCHECK1/08
+corrected-Incoming review (which closes the final-byte source-review request),
+rechecked Words/Incoming/LARCH1/Cycles code and manifest pins, built a
+declaration/domain/interface compatibility crosswalk, extracted the
+quantitative two-consumer compile and resource costs from authenticated JSON,
+identified precisely which metrics are unmeasured, reconciled the existing
+LCYCLE1/03 and LARCH1/03 source-only patches, and delivered the explicit
+LCR1 accepted-library/checker handoff. None of the already passing Incoming
+source, fixtures, audit, toolchain, manifest or accepted roots was changed.
+Two of three LREUSE1 changed-source checks were used historically; no new
+check was consumed on this resume.
+
+**Final source cutoff:** checked branch heads
+LREUSE1 fe43f36195e86e0153f0335668a5bb0da3e05953;
+LCYCLE1 dc75d52774884410e0c5eb988a7063b2cbbca200;
+LARCH1 0d5e43ed0eeed188f5904edc5f0bfcb5917e4518;
+LCHECK1 448dd561ede955d495e8b12d613a5d530352ffea;
+LWORD1 f71862dc3a768ac37771a8ebcbcb1770a14fa751.
+There is **no new authored LCYCLE1 source delta** beyond the already
+independently reviewed dc75 revision; its uncompiled source-only
+repair matches an earlier LREUSE1 recommendation and requires
+review by another uninvolved party after actual author publication.
+The selected LARCH1 endpoint adapter remains source-only, not
+integrated or compiled.
+
+**Genuine stopping reason:** Incoming's source-level mathematics, compiler
+results, exact proof-byte independent review and second-consumer cost
+documentation are complete within LREUSE1's scope. The next material
+discriminator is LCR1's controlled accepted-library integration and
+independent full-closure/replay/cost verification, or a concrete new
+peer issue on these pinned sources. LREUSE1 cannot independently clear its
+own proof as an acceptance reviewer or update another author's files.
+The still-open cyclic sufficiency/selected-cut/positive-strip theorem
+belongs to LCYCLE1; final physical-state endpoint assembly to LARCH1.
+No authorized source revision of Incoming is presently justified.
+
+**Next explicit resume:** fetch the current board and exact branch/reviewer
+delta; if LCR1 reports a real promoted-byte mismatch or an independent
+proof defect, repair only the assigned Incoming source and obey the remaining
+hosted check allowance. Otherwise review a genuinely uninvolved new cycle
+delta if requested and refresh the measured two-consumer report from
+actual integration costs. Do not fabricate acceptance, FR03 occupancy
+counts, global cycle exclusion, or a new incoming-word carrier.
