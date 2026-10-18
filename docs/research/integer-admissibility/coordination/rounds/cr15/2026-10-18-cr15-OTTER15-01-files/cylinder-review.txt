@@ -1,0 +1,327 @@
+# OTRX15 — independent review of resumed cylinder and seam sources
+
+Reviewer: OTRX15, internal support to OTTER15; 2026-10-18.
+No reserved CR15 identity is claimed. I did not coauthor the reviewed
+BOBCAT or PUMA sources. This is an analytic source review, with read-only
+source retrieval and scratch writing only; no research computation, peer
+mutation or board action.
+
+## 1. Exact source cutoff and disposition
+
+The three reviewed documents were independently retrieved at main commit
+fb3e216228c816b55a3b1ff1ddd7c5816cbf0744. The initial /02 and PUMA /03
+retrievals from main had the same blobs.
+
+| Source | Exact Git blob | Disposition |
+|---|---|---|
+| CR15/2026-10-18-cr15-BOBCAT15-02-work.md | 54d55dc9a5a5da7b21eda27017f6e1d8a31ae40e | ACCEPT JOIN1.A–C and JOIN2.A–C as exact conditional reconstruction theorems; restrict coverage and strictness language as below. |
+| CR15/2026-10-18-cr15-PUMA15-03-work.md | 7d1741daeb1d8b95bf612d78cd469de0461e0e8a | ACCEPT GLU1.A/B and KITE consequences; the advertised stronger bounded-window occupation is still a proposed question in this source. |
+| CR15/2026-10-18-cr15-BOBCAT15-03-rev.md | 8269a8ef2e71111efa586267e5c9795b530d3ad5 | ACCEPT the independent KITE review and author-derived alias correction, now independently checked here; this adds no separate JOIN2 theorem beyond /02. |
+
+The actual cutoff board, cr15-role-status.md, blob
+f4f9b0543dbf49caf0e25e59ec6910f3b3ae207a, links BOBCAT /03-rev.md,
+not /03-work.md. The latter does not exist at the cutoff. This was
+resolved by reading the linked path, without further checkpoint polling.
+
+Strongest comparison objects read:
+- IA-quotient-closure-results.md, adopted IAQH-R13/R14 context and proofs,
+  cited source blob d1e5fbaded3d67573075620a1aa6aff64649ce6a.
+- BOBCAT15/01 MIX1–MIX3, source 024351724175f1d9ac0efac063b18c18b09138e9.
+- PUMA15/02 exact local converse,
+  09241b865dba2f0ea40d67f8df91b8b021a6cb2c.
+- FALCON15/01 GLUE1 and LOCAL1; FALCON15/02 WIN1/WIN2.
+- OTTER15/01 ENV1, cutoff source
+  dd595e7e937be78037bf370c2d89170a9327f945. Its independent OTRZ15
+  acceptance is recorded separately; I use ENV1 here as a reviewed
+  comparator, not as a candidate needing its original proof redone.
+- Adopted AOP-R55–R61, cited source
+  7726e50008a7e30f054a41757f4dc0953fee2a10.
+
+## 2. JOIN1 — accepted, with a stronger comparison than the source records
+
+Take exactly the printed ordinary canonical word, native segment, actual
+source x and actual terminal z, attached original receiver y, source cap
+U_t and receiver cap U_v. Put A=3^s, P=2^N, Delta=m_v-m_t.
+
+### Positive past ancestry
+
+The past congruence makes x'=(Py-B)/A integral. The full identity implies
+integrality of every chronological prefix by reduction modulo its prefix
+power of two, since the remaining power of three is invertible. Starting
+from odd terminal y and running the integral recurrences backwards gives
+oddness at every intermediate. Each backward step
+w=(2^e w_next-1)/3 is strictly positive whenever the next positive odd
+integer w_next is given. Thus x'>0 and its whole prescribed native history
+is genuine. This is precisely the past-only PUMA15/02 converse.
+
+It is not permissible to treat this receiver as an arbitrary odd scalar
+that merely happens to share a numerical cap. Its exact past class is
+doing essential work.
+
+### Signed quantization and threshold
+
+Since z and y have the same terminal class modulo A and are both odd,
+
+    z-y=2A j,   x-x'=2P j,   j in Z.
+
+If j>0, x'>0 gives 2Pj<x<U_t. If j<0, z>0 gives
+2A(-j)<y<U_v. Therefore
+
+    -U_v/(2A) < j < U_t/(2P) = U_v/2^(Delta+1).
+
+All inequalities are strict. Consequently U_v<=min(2A,2^(Delta+1))
+excludes both j=1 and j=-1, including equality in either threshold.
+There is no sign or boundary error.
+
+Because D>0, n/u>log_2(3), while Delta>sn/u-1, one has
+2^(Delta+1)>A. Thus KITE's A>=U_v indeed forces j=0.
+At the canonical root receiver, Delta=ceil(sn/u)>s log_2(3), so
+2^(Delta+1)>2A, U_0=2M, and the sufficient threshold is A>=M.
+The factor-two ternary threshold saving is correct. The polynomial-M
+argument gives a proper suffix only with its stated sufficiently-large
+row guard; it is not a finite all-row selector.
+
+### Exact comparison with ENV1
+
+This is a useful strengthening that BOBCAT's own comparison does not yet
+include. Let R=X_v^mech/X_t^mech. ENV1 bounds the same defect by
+
+    -U_v < z-y < U_v R,
+
+and forces the join if U_v <= 2A/max(1,R).
+The mechanical segment itself has positive intercept B_mech and satisfies
+
+    2^Delta X_v^mech = A X_t^mech + B_mech,
+
+hence R>A/2^Delta. JOIN1's positive-alias bound
+j<U_v/2^(Delta+1) is therefore strictly tighter than the bound
+j<U_v R/(2A) obtained from ENV1's envelope. Its negative-alias bound is
+the same one as ENV1's.
+
+It follows that JOIN1's numerical zero guard
+
+    U_v <= min(2A,2^(Delta+1))
+
+weakly dominates ENV1.6 on their common ordinary-integer,
+positive-PIN/cap domain. If R<=1, both reduce to U_v<=2A:
+R>A/2^Delta implies 2^Delta>A. If R>1, both candidate terms in
+JOIN1's minimum are strictly larger than 2A/R, so its numerical threshold
+is strictly weaker than ENV1.6's.
+
+This is dominance of the sufficient numerical guard; no new attained
+row in the narrow difference between the guards is supplied by the source.
+ENV1 retains its distinct, useful positive-real entire-segment envelope,
+which requires neither integer receiver nor positive past ancestry.
+Both agree on the root suffix bound A>=M, and both remove KITE's
+positive alias throughout KITE's full printed domain.
+
+### Scope
+
+ACCEPT JOIN1 as a dependent native-ancestry strengthening, not a new
+resource. No original source PIN, global indexed joining, product,
+first moment, full root, basin, period or state distinctness is used.
+Conversely, a true cycle supplies all the ancestry and caps and already
+has j=0. The zero branch has not been excluded. The threshold remains
+a separate selector at general high-height or short receivers.
+
+## 3. JOIN2 — accepted genuinely joint conditional integer theorem
+
+### Exact same-vector equation
+
+For each original block, the preceding proof gives a unique integer j_i
+and its signed bounds. C_i=min(2*3^ell_i,2^(Delta_i+1)) yields the valid
+symmetric coarsening |j_i|<U_vi/C_i. The paid moment is exactly
+
+    sum_i (z_i-r_i)
+      = sum_i (z_i-r_(i+1))
+      = 2 sum_i 3^ell_i j_i.
+
+The first equality of sums uses the same cyclic list of original
+receivers; it is not an arbitrary terminal matching or a separately
+selected outside history. Thus JOIN2.5 is equivalent to the one moment
+under the preceding block hypotheses.
+
+### Distinct-length ladder
+
+Sort the lengths for the divisibility proof only. With
+ell_(1)<...<ell_(k), the equation modulo 3^ell_(2) says that
+j_(1) is divisible by 3^(ell_(2)-ell_(1)). The printed strict magnitude
+bound, following from the nonstrict cap selector, makes it zero.
+After removing it, the same argument applies to the next least length.
+The final term vanishes by the exact moment. This proves every original
+join, with no product equality, special detuning or matching permutation.
+
+The largest-length block needs no additional ladder bound. The argument
+is valid for k=2 and for every larger finite k. Original phase locations
+and cap heights remain attached when lengths are sorted.
+
+### Repeated-length groups
+
+Let J_h be the sum of signed aliases at length lambda_h. Then
+
+    |J_h| <= sum_{i in I_h}|j_i|
+           < sum_{i in I_h} U_vi/C_i.
+
+The strict inequality holds because each nonempty group is finite and
+each individual bound is strict. The printed group selector therefore
+supports the same modular induction. All group sums are zero, including
+the largest group by moment. If there is only one length, this is just
+the original moment and still correct.
+
+No individual vanishing follows inside a repeated-length group.
+Opposite signed aliases may cancel algebraically; an actual ordinary
+same-vector realization is neither given nor implied. A separately paid
+one-sign selector within a group would force individual zeros.
+
+### What is and is not a strict gain
+
+JOIN2 has a genuine conditional joint consequence: its sufficient
+length-gap guards are weaker than applying the independent local
+zero-alias guard at every seam, because the global moment supplies
+divisibility between differently weighted aliases. This is not obtained
+from AOP-R61 alone, which has different, two-scalar premises and no
+free receiver past-PIN attachment.
+
+The displayed local alias calibration is correct:
+
+    (u,n,e,D,M)=(3,5,(1,2,2),5,23/5),
+    7 -> 11 with e=1, receiver y=5 with past 3 -> 5,
+    d=6, j=1, U_0=U_1=46/5, C=4.
+
+It pays exactly one native segment and one positive receiver past class
+under their source/receiver caps. The actual terminal 11 is above the
+receiver cap, which is allowed: that cap is imposed on y, not z. The
+shadow source 3 is not a three-unit and no hard basin is asserted.
+The example pays neither a complete block partition nor the moment or
+product and does not demonstrate a full hard-domain scalar escape.
+
+Accordingly, accept the algebraic conditional improvement and reject any
+interpretation of this calibration as an attained nonclosing assignment
+under JOIN2's entire moment-and-ladder domain. Such an assignment is what
+the theorem excludes. The source appropriately disclaims this attainment.
+No comparison has yet shown a target-required partition satisfying a
+rejecting property; reconstruction remains compatible with every cycle.
+
+## 4. PUMA15/03 — GLU1 accepted; occupation question remains undeveloped here
+
+### GLU1.A
+
+The backward divisibility induction is exact. In particular
+B_s=3B_(s-1)+2^E_(s-1) gives both the last backward integrality condition
+and the remaining 3^(s-1) condition, so all native valuations are paid.
+Comparing the two terminal equations gives z-y=A k and x-x*=P k with
+even k. Receiver positivity and y<A exclude negative even k. Source
+positivity and x<U<=2P exclude positive even k. Thus k=0.
+
+“Sharp payment” should be read as identifying separately used kinds of
+bounds, not proving optimal constants. The theorem remains valid with
+the weaker receiver bound y<=2A (equivalently y<2A for an odd y).
+Dropping every receiver bound can indeed permit a negative alias:
+for e=1, x=3 -> z=5, y=11 has positive shadow source x*=7, and
+x<U=4=2P. Dropping U<=2P can permit a positive alias:
+for e=2, x*=y=1 and shifted x=9 -> z=7, with y<A=3.
+These are analytic local examples, not new research runs or global
+physical calibrations.
+
+### GLU1.B and KITE consequences
+
+The ratio 2P/U_t=2^(Delta+1)/U_v and
+2^(Delta+1)>A>=U_v give U_t<2P, while y<U_v<=A.
+Thus GLU1.A applies. All the stated KITE consequences follow:
+every checked seam joins before the moment; the positive alias set is
+empty; the all-checked profile closes without either scalar; the
+three-block reduction needs AOP-R61's separate remaining hypotheses.
+
+GLU1.B is absorbed by the common conclusion of JOIN1 and reviewed ENV1.
+GLU1.A is a clock-free positive-native lemma, while JOIN1 records the
+stronger signed interval and phase-specific threshold. They should be
+retained as alternative proofs/dependent scope refinements, not counted
+as three independent obstructions.
+
+### What the occupation paragraph currently proves
+
+The introductory scaling assertion is sound:
+for bounded 0<eta<=1,
+
+    rho_mech > (u/2)3^(u-1),
+    D=3^u(2^eta-1),
+    M > u/[6(2^eta-1)] >= u/6.
+
+For fixed depths and a bounded local exponent alphabet, the mixed
+modulus is uniformly bounded. Thus the center-only CRT progression is
+eventually occupied below U_t>=2M; this is the existing local converse
+and growing-cap observation.
+
+The fetched source does NOT yet prove its advertised stronger statement
+about a single local history with all its local physical caps, a fixed
+hard basin and local distinctness. Nor does it construct a globally
+compatible vector. Do not mark such occupation as an accepted source
+result merely from the heading or candidate paragraph.
+
+An independent constructive successor for this precise local question is
+being written separately at the lead's request. It is new construction,
+not a result independently reviewed by this receipt.
+
+## 5. BOBCAT15/03 review — accepted, no independent self-review credit
+
+The /03 review reproduces JOIN1's correct positive-past argument and
+signed interval, explicitly prunes KITE's nonzero alias branch, and
+correctly preserves KITE's conservative A/B/C inequalities. For a
+nonempty omitted set, its positive-alias repayment inequality reduces
+to the automatic 0<sum_C U_vi. If all seams are checked, closure is
+already forced without a moment.
+
+The root suffix improvement and ultra-close AOP-R61 reconstruction
+retain their own gcd, detuning, scalar and native gates. The source
+states explicitly that /03 is not independent review of BOBCAT's own
+JOIN1 strengthening. This OTRX15 audit supplies that independent check
+at the fixed source blobs, without modifying either peer source.
+
+## 6. Strongest prior and target-inclusion audit
+
+| Comparator | Exact relation |
+|---|---|
+| MIX1–MIX3 / PUMA local converse | Same native cylinder and its positive local realization. Exact capped one-center vacancy is a valid conditional word rejection. Proper CRT is the rational full-root projection modulo K, not independent determinant information. |
+| IAQH-R13 | Global indexed PIN/valuation transcripts reconstruct at licensed depths. JOIN1 has a different partial attachment: one receiver past cylinder plus an actual capped source segment. JOIN2 additionally uses the already-paid moment and separated lengths. Neither rejects a fully joining target. |
+| IAQH-R14 | The finite bound u<=P_r(s)+(2+s/(r+1))N and asymptotic N>=(1/202-o(1))u for eta>=1/u are one actual-cycle factor/height restriction. No new source supplies a contradictory upper N, and the eta<1/u residual is not covered by R14b. |
+| FALCON GLUE1 | All cyclic centers, overlapping windows, and K_t>=4U_t force a global native cyclic profile. The new seam theorems do not make this all-phase selector automatic and do not give local-occupation coherence across centers. |
+| FALCON WIN1/WIN2 | For 0<eta<=1 and u>=8, every proper mixed window has K<D U_t. This blocks only the coarse full-root difference-size reconstruction from one window. It proves neither occupancy nor inevitable vacancy; JOIN1/2 use different cross-boundary attachment information. |
+| ENV1 | Supplies a real whole-segment envelope. JOIN1's positive native shadow gives a tighter ordinary-integer signed alias bound and a weakly better zero guard; at the canonical root both yield A>=M. |
+| AOP-R55–R61 | Product, moment, native internal blocks, indexed joins, and matched receiver permutations are distinct payments. The new sources add no third scalar, global endpoint integrality or free receiver attachment to R55's fibers. |
+
+A minor source-attribution precision: BOBCAT /02's opening says both
+PUMA /02 and BISON /02 sharpened reconstruction to K>=DU_t. In the pinned
+PUMA /02 text, Section 4 still PRINTS the sufficient K>DU_t, although its
+strict defect proof immediately implies the equality-inclusive bound.
+The mathematical correction K>=DU_t is valid. Cite that proof or the
+explicit BISON correction rather than claiming the printed PUMA statement
+itself uses >= unless a separately pinned amendment is available.
+
+## 7. Productive next discriminator
+
+There are two different remaining issues.
+
+First, fixed-depth, bounded-alphabet one-center vacancy is a local
+feasibility question. Under bounded detuning, the uniformly growing M
+permits a direct positive-native interval argument. If completed with
+all local caps/basin/distinctness/units, it would give a rigorous boundary
+for vacancy at fixed depth; it would not defeat windows whose depths
+grow with u or local exponents grow without bound.
+
+Second, the CR15 target requires one globally shared original integer
+history. The new accepted theorems constrain partial interfaces by
+reconstructing joins; every true cycle already has those joins.
+Progress to exclusion needs a target-required property incompatible
+with the all-joined branch, such as a forced absent proper cylinder on
+a growing/variable scale or an independently proved actual-cycle upper
+population conflicting with R14. Alternatively, a constructive method
+boundary must pay one full ordinary same-vector scalar/native/cap/basin
+ledger with its indexed joins stated. Independently occupied local
+centers do not pay this, and neither do positive-real free completions.
+
+Overall disposition: ACCEPT the new conditional mathematics; PRUNE the
+KITE positive-alias search on its full original premises; RESTRICT all
+claims of uniform target rejection, hard-domain occupation and new
+independent resources. No mathematical defect requires a disputed
+verdict at the pinned revisions.
+
