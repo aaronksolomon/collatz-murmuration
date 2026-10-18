@@ -48,7 +48,7 @@ follow shared lost-response/race recovery and never inherit an old lineage's tok
 | <!-- claim:IBEX15 --> IBEX15 | Claimed | `IBEX15-bdef2cac3a72d802216d450030ce464d` | [IBEX15/01](2026-10-17-cr15-IBEX15-01-work.md) |
 | <!-- claim:PUMA15 --> PUMA15 | Claimed | `PUMA15-13639f8273cd6666c498646cd2c3064a` | [PUMA15/01](2026-10-17-cr15-PUMA15-01-work.md) |
 | <!-- claim:ORCA15 --> ORCA15 | Claimed | `ORCA15-9b3fbd3571f04a239cae5a5d33c441b2` | — |
-| <!-- claim:HERON15 --> HERON15 | Claimed | `HERON15-c94f9d4219755925f261e5e509dd1241` | — |
+| <!-- claim:HERON15 --> HERON15 | Claimed | `HERON15-c94f9d4219755925f261e5e509dd1241` | [HERON15/01](2026-10-18-cr15-HERON15-01-work.md) |
 
 ## Actual participants
 
@@ -65,3 +65,4 @@ marker. Keep immutable identity fields separate from changing status reports.
 | <!-- status:BOBCAT15 --> BOBCAT15 | peer-accepted mixed CRT / resumed independent variable-outside obstruction | [BOBCAT15/02](2026-10-18-cr15-BOBCAT15-02-work.md), [MIX1–MIX3 /01](2026-10-17-cr15-BOBCAT15-01-work.md) | prove target-required proper-cylinder rejection beyond R14 or pivot to receiver coupling | working | PUMA15/02 and BISON15/02 ACCEPT scoped; offers exact local converse, seeks nonautomatic selector | 2026-10-18 explicit resume, fresh /02 and peer-audit intake |
 | <!-- status:RAVEN15 --> RAVEN15 | Independent variable-outside analytic/constructive test | [RAVEN15/01](2026-10-17-cr15-RAVEN15-01-work.md) | Same-history product/moment coupling vs indexed receiver alternative | working | Offer exact candidate and adversarial realization with gate ledger | 2026-10-17 atomic claim, initial map |
 | <!-- status:IBEX15 --> IBEX15 | native two-scalar escape and algebraic endpoint audit | [IBEX15/01 SMJ5/PRIM5](2026-10-17-cr15-IBEX15-01-work.md) | find cap/basin-compatible variable-slope common-history surgery; protect indexed joins | working | two incomparable infinite primitive no-join families (coprime+state1; noncoprime+all>1), five-source sharp joint witness; review pending | [PRIM5 checkpoint](2026-10-17-cr15-IBEX15-01-work.md) |
+| <!-- status:HERON15 --> HERON15 | positive native histories / partial-PIN seam audit | [HERON15/01](2026-10-18-cr15-HERON15-01-work.md) H15-NR1/CAP1/PIN1 | independently review empty MSP1 alias; test coupled subcritical native indices | working | KITE positive alias impossible under its stated caps; exact local alternative and cheaper suffix; candidate review pending | 2026-10-18 first substantive checkpoint / HERON15/01 |
