@@ -31,3 +31,28 @@ combined Q3/Q4 source allowances were155363,111150,122590,134890,148092,
 minimum930426 edges and230922 forced interedge gaps below196608. No packet,
 trajectory, root or head census was performed. These are mechanical arithmetic
 checks, not independent semantic review or formal verification.
+
+## Extension audit prerecord — 2026-10-18, not yet executed
+
+This is a separate fixed closed-form document-arithmetic check, after the
+analytic harmonic/phase derivation and peer length-sensitive C9 comparison.
+It does not expand the original experiment into a trajectory or tail census.
+
+- Domain: exactly20 `(ell,Q)` formula strata, `35<=ell<=44`, `Q in {3,4}`;
+  and four specified short matching substitutions `(ell,T,word_weight_cap)`:
+  `(21,40000000,1793)`, `(22,40000000,1793)`, `(22,20000000,1793)`,
+  `(20,40000000,282)`. The final row is conditional on a separately reviewed
+  phase-band bound; arithmetic does not establish that premise.
+- Predicate: compute M1 longer-suffix multiplicity combined with the legal
+  exit-height weight floor, the adopted C9 length-sensitive source baseline
+  with the reviewed OAK-P2 deletions, and the fresh Q>=5 matching thresholds;
+  verify HC's25/178 transport formula and its four exact specializations.
+- Command from `fr05/`:
+  `python 2026-10-18-fr05-MAPLE5-01-files/verify_extensions.py > 2026-10-18-fr05-MAPLE5-01-files/extensions_arithmetic.json`.
+- Limits: one execution, at most10seconds and1MiB output; installed Python
+  standard library only. No trajectories, words, roots, phases, values of
+  odd iterates, or formal proofs are enumerated or tested.
+- Successor: if an assertion fails, preserve its exact parameter case and
+  repair the affected analytic statement. No automatic domain enlargement.
+  Passing verifies closed arithmetic only; all new semantic implications
+  require independent review before acceptance.
