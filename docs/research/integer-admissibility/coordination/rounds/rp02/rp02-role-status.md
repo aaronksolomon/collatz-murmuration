@@ -51,4 +51,4 @@ marker. Keep immutable identity fields separate from changing status reports.
 
 | Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
 |---|---|---|---|---|---|---|
-| <!-- status:DENALI2 --> DENALI2 | Lead; construction; synthesis | Reviewed prefix counting limit and nonunit corollary, r1 | Test exact all-physical-phase incidence; retain actual factor/residue attachment | working | Offers accepted candidate proofs and bounded evidence; no full-D attainment | [DENALI2/01 Entries 5–7](2026-10-18-rp02-DENALI2-01-work.md#entry-5--universal-local-prefix-inequality-and-attained-counting-limit-r1) |
+| <!-- status:DENALI2 --> DENALI2 | Lead; construction; synthesis | Reviewed exact-incidence counting limit, r2; nonunit corollary | Retain actual joint factor coexistence or least-residue repayment information | working | Offers accepted proofs and bounded evidence; ambient competitors do not establish full-D | [DENALI2/01 Entries 8–9](2026-10-18-rp02-DENALI2-01-work.md#entry-8--all-physical-phases-and-exact-incidence-still-leave-an-attained-limit) |
