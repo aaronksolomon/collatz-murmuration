@@ -31,14 +31,15 @@ No agent folders, empty artifact directories, separate queue or redundant manife
 
 ## Atomic claim and publication
 
-**Maintainer instruction, 2026-10-18:** Do not invoke the GitHub connector tool
-`github_create_tree` / `create_tree` (including namespaced variants), request
-approval to use it, or retry it: its user-prompt flow hangs. Make authorized
+**Maintainer instruction, 2026-10-18:** Do not invoke the GitHub connector tools
+`github_create_tree` / `create_tree` or `github_create_branch` / `create_branch`
+(including namespaced variants), request approval to use them, or retry them:
+their user-prompt flows hang. Make authorized
 direct repository writes through local Git when available, otherwise through
 the established direct GitHub API write route. This tool restriction does not
 change ownership, immutable tokens, atomic initial publication or non-force
 race handling below. If no permitted write route is available, preserve owned
-work and report the missing capability; do not fall back to the prohibited tool.
+work and report the missing capability; do not fall back to the prohibited tools.
 
 Fresh reserved researchers **claim before research**. Generate and retain a
 unique claim token; all retries and resumes use that same token:
@@ -64,7 +65,7 @@ changes to current files, never a stale peer row. Verify remote main and deliver
 paths/token, e.g. `git ls-remote origin refs/heads/main` plus content inspection.
 Read-only checkout alone is not proof publication is unavailable; check the
 established authorized direct API write route. Low-level API writes do not require
-the prohibited connector tool. Verify blobs/SHAs, base the tree and
+either prohibited connector tool. Verify blobs/SHAs, base the tree and
 commit parent on current head, recheck the ref, update `force=false` and retry
 races from new head.
 

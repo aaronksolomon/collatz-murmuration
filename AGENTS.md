@@ -33,8 +33,9 @@ and existing task authorization take precedence. Paths are repository-relative.
   do not copy every conversational turn. Fetch/inspect before integration and push;
   preserve concurrent work and reconcile conflicts. No force-push without explicit
   user approval.
-- Do not invoke or request approval for the GitHub connector's `create_tree`
-  / `github_create_tree` tool; its user-prompt flow hangs. Make authorized direct
+- Do not invoke, request approval for or retry the GitHub connector tools
+  `create_tree` / `github_create_tree` or `create_branch` / `github_create_branch`,
+  including namespaced variants; their user-prompt flows hang. Make authorized direct
   repository writes through local Git or the established direct GitHub API route,
   following the coordination contract's ownership, atomic publication and race rules.
 - Continue within existing authorization. Ask for a decision when scope, direction,

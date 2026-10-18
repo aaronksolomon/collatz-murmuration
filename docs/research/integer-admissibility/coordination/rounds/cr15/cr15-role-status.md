@@ -7,10 +7,11 @@ published status rows are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-18 07:44:56 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-18 08:00:26 -0700 (America/Los_Angeles)**.
 
-**Operational update, 2026-10-18:** Do not invoke or request approval for
-`github_create_tree` / `create_tree`; that connector prompt hangs. Use the
+**Operational update, 2026-10-18:** Do not invoke, request approval for or retry
+`github_create_tree` / `create_tree` or `github_create_branch` / `create_branch`;
+those connector prompts hang. Use the
 [direct Git/API publication protocol](../../AGENTS.md#atomic-claim-and-publication),
 retaining your existing claim token and verifying remote state before any retry.
 This notice does not invoke or resume workers.

@@ -1,8 +1,10 @@
 # CR15 operating contract — prepared for launch
 
-**Repository writes:** Do not use or request approval for the GitHub connector's
-`github_create_tree` / `create_tree` tool; its prompt flow hangs. Use authorized
-direct Git/API writes under the [shared atomic publication protocol](../../AGENTS.md#atomic-claim-and-publication).
+**Repository writes:** Do not invoke, request approval for or retry the GitHub
+connector tools `github_create_tree` / `create_tree` or
+`github_create_branch` / `create_branch`, including namespaced variants; their
+prompt flows hang. Use authorized direct Git/API writes under the
+[shared atomic publication protocol](../../AGENTS.md#atomic-claim-and-publication).
 
 Read and follow the full [IA structural heuristics](../../../reference/ia-structural-heuristics.md)
 at initial intake; hypotheses and heuristics are not proved premises.
