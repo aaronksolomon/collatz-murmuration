@@ -1,0 +1,286 @@
+OTRZ15 independent semantic review of ORTH1 v3 and assembled OTTER15 Entry 3
+Date: 2026-10-18 UTC
+Internal support review only; no reserved CR15 identity, canonical adoption,
+peer/board modification, remote write, experiment, external model run, or
+formal proof check.
+
+1. Exact objects and review boundary
+
+Constructor note: /tmp/otter15-orthogonal.txt
+Git blob: 67c6b6c5c5e43cb0420e88ecc0795100fcc1c920
+SHA-256: e0eb2afa835f23dc54bb013315d14d401440bbf1bc668c1cc072abaa473baccb
+Reviewed full Sections 1-10, including the two v3 additions.
+
+Assembled lead file:
+/workspace/scratch/10698546dc08/Collatz_Project/docs/research/integer-admissibility/coordination/rounds/cr15/2026-10-18-cr15-OTTER15-01-work.md
+Git blob: 2a59f2bac4ce86677af9fac36a8b9eb1978923b4
+SHA-256: 8f2d1516f41dfd63f449a1d116210f22630dca100e5e01a5c152c05d94d5a778
+Entry 3 suffix SHA-256:
+bff4da11e9d7415d3dccfee5e763496b67e58187c704561628ddebe4f5bd9508
+The suffix starts at the exact heading "## Entry 3 — ORTH1: uniform component
+restriction after boundary matching", line 340 in these bytes, and runs to EOF.
+This delta receipt covers Entry 3, Sections 3.1-3.7, including its rational
+calibration. ENV1 has its separate prior receipt in /tmp/otter15-audit.txt.
+No later unseen changes or entries are preaccepted.
+
+I did not construct or coauthor any ORTH1 proof or calibration. OTRY15
+constructed the original note. OTRX15 proposed the v3 real-distinctness and
+native-inventory refinements and the rational calibration; my checks of those
+are independent. Earlier reviewers' acceptance was not used as proof.
+
+2. Disposition
+
+ACCEPT the mathematical statements, proofs, paid-hypothesis boundaries, and
+calibration in the reviewed constructor and assembled objects.
+
+One minor wording correction is requested before final publication: in
+assembled Section 3.2 (and original Section 3 if it is reused), replace
+"(c-q)/(u-q) decreases" by "is nonincreasing". When c=u the expression is
+constant. The displayed minimum and every consequence remain correct; this
+is not a counterexample to any theorem. The s-refinement in the assembled
+text already states the needed all-component length premise and cs<=u.
+
+No restriction is required on O1-O6 / ORTH1.5-9 beyond their stated premises.
+Their inequalities are necessary restrictions, not sufficient conditions for
+attainment of every permitted component profile or order. The supplied real
+calibration establishes one nonempty surviving case, not universal attainment.
+
+3. Component arithmetic and minimization
+
+An occurrence cycle of matched blocks concatenates the actual positive
+internal affine histories. Its composite map has slope 3^ell/2^N and
+strictly positive intercept. Positive closure therefore forces
+2^N-3^ell>0 and epsilon_j=N-ell log_2(3)>0. This does not need determinism,
+ordinary integrality, pairwise distinct states, physical caps, or rerooting.
+
+For c>=2 and gcd(u,n)=1, 0<ell_j<u makes
+J_j=ell_j n-uN_j a nonzero integer. Summing gives zero, so both signs occur.
+The common positive and negative absolute sum is an integer at least
+max(c_+,c_-). Positivity gives the strict inequality
+J_j<ell_j epsilon_(n,u). Reserving one positive integer step for each
+negative component yields exactly ORTH1.4. There is no missing zero-J class
+in the coprime c>=2 domain.
+
+For q<=floor(c/2), the difference/derivative sign of
+(c-q)/(u-q) is controlled by c-u<=0. For q>=ceil(c/2), q/(u-q) is increasing.
+The floor-side middle choice wins at odd c because the numerators agree and
+its denominator is larger. The argument requires c<=u, supplied by nonempty
+components. Thus the minimum is ceil(c/2)/(u-floor(c/2)), including c=u.
+
+The strict positive-intercept inequality is preserved through the weak
+length-reservation bound. Consequently epsilon<=1/(u-1) really does reject
+every c>=2, with no need to replace <= by <. Similarly, the integer positive
+sum is <u epsilon, giving c<=2(ceil(u epsilon)-1) when c>=2. The text correctly
+counts matching components, not original false joins, cuts, or independent
+constraints.
+
+With every component length at least s, feasibility gives cs<=u. This
+licenses the same minimization with u-sq in the denominator and the stated
+u-s floor(c/2) result. An external lower bound on least period is enough
+because declared closed-history length is at least least period. A bound
+on only selected negative components, without an all-component premise,
+would not by itself license the stated midpoint minimization. The assembled
+version avoids that ambiguity.
+
+4. Exact gcd branch
+
+Writing d=gcd(u,n), u=d u0, n=d n0, the relation J_j=0 is equivalent to
+ell_j n0=u0 N_j, hence (ell_j,N_j)=a_j(u0,n0) with a_j positive integral.
+If all J_j vanish, sum a_j=d, so c<=d. Each such component retains positive
+detuning (ell_j/u) epsilon_(n,u). This is a viable proportional-total branch;
+neither positivity nor the proof excludes it.
+
+Otherwise the nonzero J_j/d still sum to zero and have at least one of each
+sign. The zero components consume at least c0 u0 steps. Put T=u-c0 u0;
+the remaining c1 nonempty components give T>=c1. The positive-J sum bound is
+d h<epsilon_(n,u)(T-q), with h>=max(c1-q,q). The same midpoint minimization is
+therefore justified by c1<=T and yields ORTH1.8. The displayed denominator
+is positive; it cannot be zero in an actually existing configuration.
+
+For c1>=2, its right side is at least d/(u-1). Thus the stated close gcd
+corollary forces all J_j=0 and c<=d. It does not prove repetition of the
+original exponent word, original indexed closure, or integer attainment of
+every proportional component allocation. These distinctions are retained.
+
+5. Occurrence matching, real distinctness, and native primitivity
+
+Arbitrary occurrence matching is legitimate. Even if different block starts
+have the same numerical value, a chosen bijection still connects a true
+terminal to a true start with equal value, so it creates genuine closed
+positive affine histories. The component theorem applies to every choice;
+it never uses uniqueness prematurely.
+
+On the close coprime branch, choose any matching. It has one component and
+visits every assigned source occurrence exactly once. If two distinct source
+positions have the same positive real value, the two arcs between them are
+nonempty positive closed affine histories. They have lengths ell,u-ell and
+integer exponent sums N,n-N. Their signed J values are opposite and nonzero
+by coprimality. Orient J>0. Positive self-return then gives
+
+  1<=J<ell epsilon_(n,u)<=(u-1)epsilon_(n,u)<=1,
+
+a contradiction. No deterministic map on real numbers, integer valuation,
+basin, or distinctness premise is hidden here. Equivalently, the assembled
+invocation of the two-component bound is valid: the reordered closed word
+is another positive exponent word with the same totals, and the theorem is
+uniform over such words without canonical-root/cap constraints.
+
+Every assigned source value is consequently distinct. Boundary starts and
+terminals are each pairwise distinct, making the occurrence matching unique.
+This conclusion is deduced; it is not used to prove the component theorem.
+
+For native odd ordinary histories, concatenation is a closed trajectory of
+the deterministic accelerated odd map. If its least period v were repeated
+m times, both u=m v and n=m n_min hold because actual outgoing valuations
+repeat with the states. Coprimality forces m=1. All source states are then
+distinct and least period is u. Since u>=2, the cycle is nontrivial; the
+only positive integer fixed point solves (2^e-3)x=1 and is e=2,x=1.
+
+The real argument is stronger on distinctness within the close coprime
+domain. The native argument remains a valid alternate proof with its actual
+valuation premise explicitly paid.
+
+6. Parity and the surviving order
+
+The sign calculation is exact:
+sign(pi tau^-1)=(-1)^(k-c)(-1)^(k-1)=(-1)^(c-1).
+Thus one matching component permits every even relative permutation; it
+does not force the relative identity. For three blocks, precisely the two
+3-cycles tau and tau^-1 remain. With distinct starts, the inverse order makes
+every original indexed boundary false.
+
+A true target supplies pi=tau and c=1. The rejection of other component
+counts, odd relative parity, or repeated values cannot itself reject that
+target. No favorable relabeling of original receiver congruences and no
+canonical-root/phase-cap transport under reordering is used. Any successor
+that forces forbidden patterns would need a new same-history theorem with
+its target inclusion established separately.
+
+7. Independent check of the rational nonempty calibration
+
+For the original singleton exponent word (1,2,2) and
+r=(23/5,29/5,37/5), direct symbolic substitution gives
+
+  (3*(23/5)+1)/2 = (74/5)/2 = 37/5,
+  (3*(29/5)+1)/4 = (92/5)/4 = 23/5,
+  (3*(37/5)+1)/4 = (116/5)/4 = 29/5.
+
+Thus z=(37/5,23/5,29/5), with identical start/terminal multisets and hence
+the same sum and product. The unique matching is tau^-1; each z_i differs
+from its original intended next source because the three source values are
+distinct. It is one matching cycle, with all three original boundaries false.
+
+The cumulative mechanical exponents for (u,n)=(3,5) are (0,1,3,5), exactly
+the original cumulative exponent sums. Therefore every original L_t=0.
+The mechanical numerator is 3^2+3*2^1+2^3=23, and D=2^5-3^3=5. Hence M=23/5,
+U=46/5, every source is strictly capped, and r0=M. These are original real
+root/cap statements, not transported properties of an integer reordering.
+
+Detuning is positive because 2^5>3^3. The close guard is exact:
+5-3 log_2(3)<1/2 is equivalent to log_2(3)>3/2, hence to 9>8.
+Coprimality of 3 and 5 is explicit. Every source is a positive noninteger
+rational, so this does not meet ordinary-integer/native valuation type.
+The assembled text correctly says so. This is a valid nonempty real
+counterexample to one-component-implies-original-indexing, even with the
+displayed original root and caps. It is not a hard ordinary escape.
+
+8. Matched ordinary inventories in the target strip
+
+With fully native positive odd ordinary histories and exact occurrence
+matching, every component is a closed trajectory. If every component uses
+only the trivial fixed point 1, each assigned source equals 1 and every actual
+exponent is 2. Then n=2u. Under u<n<2u this is impossible, so at least one
+component contains a nontrivial positive integer cycle. Its least period may
+be smaller than its declared length; distinctness is unnecessary for the
+existence conclusion. Basin, cap, gcd, and close detuning are also unnecessary.
+
+The forward argument only needs n<2u, but the stated target strip is valid.
+The constructor note's converse is valid as a global existential statement:
+any nontrivial integer cycle supplies its own actual word and a partition;
+its sum n satisfies u<n<2u. The latter follows from the positive closing
+intercept for the lower bound and the exact cycle product
+2^n=product(3+1/x_t)<4^u for the upper bound. This is not a converse for each
+fixed proposed (u,n,e). The assembled text does not assert that fixed-profile
+converse and is correctly scoped.
+
+9. Strongest-prior disposition
+
+AOP-integrality-results.md, authoritative source blob
+7726e50008a7e30f054a41757f4dc0953fee2a10, AOP-R61 lines 1027-1064:
+the positive affine self-return/detuning identity and the oriented condition
+0<J<ell epsilon are the core prior. Its at-most-two-false-join plus two-scalar
+premises derive the matching dichotomy. ORTH1 pays arbitrary-arity matching
+up front and gives a quantified component count and explicit gcd residual.
+The close threshold 1/(u-1) is already implicit in R61's oriented inequality;
+it is not a separate scalar or independent obstruction.
+
+The local AOP source mirror has an extra terminal newline and hashes as
+d7b40f8558859d7f31c6cf2516a23a724665c1ff. The authoritative remote blob above
+was verified earlier; the extra-newline mirror was not rewritten. The actual
+R61 section was reread for this review.
+
+FALCON15/01 Entry 3, exact source blob
+e59164a86f779d9039169e7d7f810f53d8f9f018, lines 47-68:
+already supplies the native distinct-state matched graph decomposition and
+globally minimal-period interpretation at arbitrary arity. ORTH1's native
+existence clarification removes unnecessary distinctness/basin for the
+existence of some nontrivial component when n<2u. It must not be sold as new
+conservation or a new cycle-exclusion mechanism. The assembled text preserves
+this distinction. Its positive-real quantified/gcd conclusion is the useful
+derived mathematical delta.
+
+At a globally least nontrivial integer cycle period, every smaller hard
+matched component would already contradict that minimality. R61's retained
+integer argument and FALCON's explicit arbitrary-component version absorb
+that particular c=1 conclusion independently of detuning. ORTH1 does not
+claim novelty there.
+
+AOP-R57 pays its all-six-value window and exact number-domain conditions to
+obtain triple multiset matching; original receiving precision and distinct
+residues are separate. ORTH1 donates none of those premises. BISON RIG1 pays
+an extra quadratic moment for its matching route. Product and first moment
+alone are not promoted to boundary multiset equality. Q27 and the cited IBEX
+two-scalar controls have unequal boundary inventories and are outside this
+theorem, not counterexamples to the count or the native matching boundary.
+
+10. Assembly delta and exact next check
+
+The assembled notation epsilon_(n,u), component ell_j,N_j, d=gcd(u,n), and
+c0/c1 preserves the constructor's algebra. Block-index i and component-index j
+are distinguishable from context. The s-refinement is more explicit than the
+support note. The v3 real-distinctness proof is shortened validly to an
+application of the two-component theorem. The native scope qualification is
+preserved. The rational calibration is newly supplied and independently
+accepted above. No mathematical claim from Sections 3.1-3.7 needs withdrawal.
+
+Requested final delta: change "decreases" to "is nonincreasing" in the first
+half of the minimization proof, update the assembled independent-review status
+to reflect this receipt, and send the resulting exact Entry 3 bytes/hash for
+confirmation. This is a local document correction, not an additional proof
+gate. Further mathematical work should keep the genuinely unmatched-boundary
+inventory branch and the all-joining target branch explicit; ORTH1 by itself
+does not eliminate either.
+
+11. Final exact two-change confirmation
+
+ACCEPT final Entry 3 at the observed pre-Entry-4 full lead-file Git blob
+0c65d520f464b8280265a051b0d4452684613ce8,
+full SHA-256 d2c497cdc345c82cfc2ee062558545d7d6f7c809e260bfefb6c4720392439f91,
+Entry 3 suffix SHA-256
+783204aa10036a68c3ebbe9b5e7bf9063a69c0585bf76a39a4364ac3ceaf39d8.
+
+The only Entry 3 changes from the previously reviewed suffix are the
+requested "decreases" -> "is nonincreasing" precision edit and the accurate
+independent-review status paragraph. Reversing precisely those two text
+changes reproduces the prior suffix SHA-256
+bff4da11e9d7415d3dccfee5e763496b67e58187c704561628ddebe4f5bd9508 exactly.
+This is a document-identity check, not a mathematical experiment. Both edits
+are accepted and the minor wording request is closed. The Entry 3 scope,
+proofs and rational calibration remain independently accepted in full.
+
+While this check was running, Entry 4 was appended with a separating LF.
+The raw bounded Entry 3 through the byte before the next heading now hashes
+5a8034ca8c92582960186b332be2fbc7aa0fbc35f04a334e457407d9e4f11253.
+Removing only that new separating LF recovers the accepted Entry 3 suffix
+783204aa10036a68c3ebbe9b5e7bf9063a69c0585bf76a39a4364ac3ceaf39d8.
+No Entry 4 or later mathematical change is covered by this confirmation.
