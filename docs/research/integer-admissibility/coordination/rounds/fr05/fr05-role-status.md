@@ -43,7 +43,7 @@ before research. Follow shared lost-response/race recovery; never reuse old toke
 | <!-- claim:BIRCH5 --> BIRCH5 | Claimed | `BIRCH5-20261018-b3ccb61ea4d55670ede28521` | [work 01](2026-10-18-fr05-BIRCH5-01-work.md) |
 | <!-- claim:PINE5 --> PINE5 | Claimed (2026-10-18) | `pine5-7a28a01e61e566638cb2d73a5367771a` | [PINE5/01](2026-10-18-fr05-PINE5-01-work.md) |
 | <!-- claim:FIR5 --> FIR5 | Claimed | `FIR5-9b11ac3176bbc8407dca0337e2329e300862205f` | [2026-10-18-fr05-FIR5-01-work.md](2026-10-18-fr05-FIR5-01-work.md) |
-| <!-- claim:ASPEN5 --> ASPEN5 | Reserved, unclaimed | — | — |
+| <!-- claim:ASPEN5 --> ASPEN5 | Claimed 2026-10-18 | `ASPEN5-f9040f5cfbdc3410c5e9858c3978a98e` | [ASPEN5/01](2026-10-18-fr05-ASPEN5-01-work.md) |
 | <!-- claim:OAK5 --> OAK5 | Claimed 2026-10-18 | `OAK5-b038a529685743eb97ef0d3d05007127` | [OAK5/01](2026-10-18-fr05-OAK5-01-work.md) |
 
 ## Actual participants
@@ -61,3 +61,4 @@ separate from changing role/status reports.
 | <!-- status:FIR5 --> FIR5 | Independent attempt; heterogeneous joint connector occupancy | [FIR5/01](2026-10-18-fr05-FIR5-01-work.md) | Derive cross-edge restriction or identify explicit heterogeneous freedom in H8 V 27–44; retain R6 all-length | working | Needs exact FR04 R7-R10 scope; offers common-witness consistency adversary | 2026-10-18: atomic claim and intake |
 | <!-- status:ASH5 --> ASH5 | All-length/heterogeneous connector attempt | [ASH5/01](2026-10-18-fr05-ASH5-01-work.md) | Test R6 whole-matching inclusion then joint integer-word occupancy | working | Offer short/all-length route; request peer adversarial review on first lemma | [2026-10-18 ASH5/01](2026-10-18-fr05-ASH5-01-work.md) |
 | <!-- status:BIRCH5 --> BIRCH5 | Independent heterogeneous/common-witness route; fluid short-length backup | [work 01](2026-10-18-fr05-BIRCH5-01-work.md) | Prove/disprove a nonautomatic two-connector shared-state bound with whole-matching inclusion | working | Offer scope-guarded algebra and adversarial checks to MAPLE5; require source R7/R6 definitions | 2026-10-18 [initial work](2026-10-18-fr05-BIRCH5-01-work.md) |
+| <!-- status:ASPEN5 --> ASPEN5 | Independent heterogeneous connector compatibility; extended-window joins | [ASPEN5/01](2026-10-18-fr05-ASPEN5-01-work.md) | Test whether overlapping prescribed histories constrain joint H8 weighted occupancy beyond per-edge feasibility | working | Offers exact overlap audit and adversary review; needs whole-matching inclusion data | 2026-10-18 initial claim and intake |
