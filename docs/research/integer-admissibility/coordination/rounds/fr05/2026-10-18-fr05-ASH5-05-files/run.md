@@ -128,3 +128,7 @@ search. The exact ancestor/source-gate argument
 for this one positive residue is developed
 analytically in ASH5-R3; no new experiment is
 preregistered or automatically launched.
+
+### Independent 328-pattern reproduction and correction-free checkpoint
+
+The deterministic Python 3 replay after publication of the outcomes independently reconstructed the exact affine numerator as `C=3*C+2**prefix` at each exponent step, the unique image class `Y mod 4*3**m`, and the exact suffix source `Z=(2**E*Y-C)//3**m`, asserting divisibility before taking the quotient. The four observed tuples were `(ell,Q,r0,m,H,patterns,allowed-images)` = `(37,5,24,61,17,75,1)`, `(37,6,25,62,16,75,0)`, `(44,5,28,72,14,89,0)`, `(44,6,30,74,13,89,0)`. The unique nonempty case exactly reproduced `Y=837869714468704822697196175`, `Z=66814313152358533563542405119`, `Z mod 3=1`, `bitlength(Z)=96`, and suffix exponent sum `E=103`. This is a correctness replay of the **same 328 preselected patterns**, not a new or enlarged computational experiment. The zero-after-source-gate conclusion and its finite scope stand unchanged.
