@@ -31,3 +31,27 @@ Command (after this record is remotely verified): `python3 q3_cylinder_audit.py`
 ## Resource and proof limitations
 
 Runtime is bounded by this finite enumeration; no stochastic panels or extrapolated density. The enumeration is supporting finite evidence and can become an exact bounded assertion only after independent code, arithmetic and inclusion review. A manuscript statement should distinguish a proved symbolic implication from a checked finite table. OAK5-P3's analytic upper B_ell remains authoritative until this audit is checked.
+
+## Completed bounded audit — 2026-10-18 (America/Los_Angeles)
+
+Execution: \`python3 /mnt/data/oak5_q3_cylinder_audit.py\`, Python 3.13.5 (standard library), single local run of the preregistered algorithm. Complete matching source script is [q3_cylinder_audit.py](q3_cylinder_audit.py), published Git blob \`eefae1f4b06d4f650e83b435b23111178a086ec2\` = local \`git hash-object\`; local source SHA-256 \`8c67ab61a296813d42b1f37cfb6e37820fa1ca3053a9546e09f2f16abf5399de\`. Exact case enumeration completed with no assertion or resource failures. Each admitted word separately passed the explicit prefix-power coefficient formula, original odd-valuation forward simulation, positivity and terminal marker \`Y % 4 == 3\`.
+
+| ell | First r | Syntactic templates | Admitted positive odd source cylinders with \`2^71<X<2^85+2^45\` |
+|---:|---:|---:|---:|
+| 35 | 19 | 225330 | 32 |
+| 36 | 20 | 236208 | 7 |
+| 37 | 20 | 255892 | 0 |
+| 38 | 21 | 266760 | 0 |
+| 39 | 22 | 277160 | 0 |
+| 40 | 22 | 298480 | 0 |
+| 41 | 23 | 308525 | 0 |
+| 42 | 24 | 317856 | 0 |
+| 43 | 24 | 340560 | 0 |
+| 44 | 25 | 349140 | 0 |
+| **Total** | — | **2875911** | **39** |
+
+Interpretation: every genuine original \(Q=3\), ell35..44 selected source must occur among these local admissible templates; the actual selected population may use **fewer or none**. For ell37..44, there are no such source integers even under the larger local class, so the genuinely selected \(Q=3\) subclass is empty in that conditional cycle setting. There is **no** new root/head admissibility claim, no cycle closure, no H8 capacity upper, and no sound extrapolation to ell27..34 or Q>=4.
+
+Conservative source-to-matching transfer through reviewed OAK5-P2 (same original selection, old H8 V predicates, fresh FR04-R1.5 matching) yields the **author-checked finite-supported candidate**: for each ell35..44, \(W(\mathcal V_\ell^{\ge4})>7795420187/2176\), and one original closed-interval-disjoint H8 matching on exactly those \(Q\ge4\) sources has later weight \(>4470296347/4352>1027182\) and at least 1027183 edges. Finer per-length cutoffs are documented in OAK5-P4. This replaces the weaker unreviewed P3 numerical cap for the same selected lengths, *conditional on independent review of the code and inclusion*. Old P3 stays intact as an analytic-only fallback.
+
+The regression checks compare the tail recurrence and direct prefix-power formula on declared samples and on all 39 hits; the exact modular residue computation enumerates all 2,875,911 candidates. The audit is a finite computation, not machine-checked formal verification. No expansion in ell, Q, source interval, or head/root search was performed.
