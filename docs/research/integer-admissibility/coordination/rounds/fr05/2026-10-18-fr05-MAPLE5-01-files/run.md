@@ -96,3 +96,30 @@ phase or valuation census was performed, and no formal verification was run.
 The first failed equality and original checker remain preserved. The correction
 was a fixed-domain arithmetic repair; semantic acceptance of M6–M8 is recorded
 separately in MAPLE5/02 and is not inferred from this PASS.
+
+## Q6/C9 audit prerecord — 2026-10-18, not yet executed
+
+Material source uptake: ASH5/09 at blob
+`80e65fb73a9f83140dacb13690d522b272ff2adf` identifies a same-V Q3–5
+tail deletion and a longer-span Q6 matching. MAPLE5 is checking its combination
+with the independently accepted length-indexed M7.5 source lower, including
+the length36 Q5 singleton from M1. This is a new specified analytic consequence,
+not an enlargement of a prior null panel.
+
+- Domain: exactly27 closed-form strata `(ell,Q)` with `36<=ell<=44` and
+  `Q in {3,4,5}`; nine C9/OAK source lower substitutions; one fixed pair-span
+  `T=90000` and one fixed join cutoff196608. No other parameters will be tried.
+- Predicate: check the sufficient raw low-Q allowances, the Q5 image-singleton
+  premise at36–37, strict Q6 source/matching thresholds, the claimed worst
+  length44 after the separate length36 comparison, and the resulting fixed
+  phase/height join count. Verify only binomials, integer powers/floors and
+  exact rational identities. No tails, words, phases, roots, actual integers
+  along orbits, valuations, head classes or trajectory cylinders are enumerated.
+- Command from `fr05/`:
+  `timeout 10s python 2026-10-18-fr05-MAPLE5-01-files/verify_q6_c9.py > 2026-10-18-fr05-MAPLE5-01-files/q6_c9_arithmetic.json`.
+- Limits: one execution, at most10seconds and1MiB output, installed Python
+  standard library only. Preserve any failure and repair the affected analytic
+  statement before reuse; no automatic parameter expansion or further scan.
+- Semantic proof and independent review remain separate. In particular, a PASS
+  cannot establish the genuine same-source transfer, full matching inclusion,
+  or an occupied-capacity upper.
