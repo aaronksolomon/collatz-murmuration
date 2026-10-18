@@ -1,0 +1,442 @@
+OTRY15 — independent review of OTRX15 RP1 v1
+Date: 2026-10-18, America/Los_Angeles.
+Reviewer: OTRY15, internal support for OTTER15; not a coauthor of RP1.
+Status: ACCEPT the mathematical statements at their declared real-completion scope. RESTRICT the result to an explicit dependent AOP-R55/R56 corollary and preserve every ordinary/cap/receiver debt.
+No numerical experiments, formal checks, repository edits or remote writes.
+
+Exact reviewed object
+
+  /tmp/otter15-real-projection.txt, RP1 v1
+  SHA-256 d89ac1356c243d8ffdf47983ea5bb6b68b3a550bd6594649ab8704672336062b
+
+Directly compared source: RAVEN15/01 CUT1–CUT2, Git blob
+41a8313c63760732c479e9e2c2a2bcdae89c5f38, confirmed by git hash-object of the
+reviewed local bytes. Authoritative AOP-R55/R56 definitions and positive-factor
+parametrization were read directly from AOP-integrality-results.md, including
+the CR14 arbitrary-assignment override. CPR1/25 fixed-word finiteness was read
+earlier and is used below only for an explicitly labeled scope observation.
+
+Orientation
+
+The theorem is correct. For two free positive affine maps with one slope above
+one and one below one, the exact moment cuts out a positive ray. The product
+along that ray decreases continuously from infinity to the same strict floor
+that controls product-only feasibility. Consequently adding the moment changes
+the real completion within each outside fiber, but removes no product-feasible
+outside fiber. Q and K may be correlated arbitrarily by genuine histories; the
+proof evaluates both from the same outside object and never replaces either by
+a separately favorable witness.
+
+This is not an ordinary-integer projection theorem. It is also recoverable
+directly from the existing AOP-R56 factor coordinates, so its role is an explicit
+uniform real-domain consequence and method boundary, not a new arithmetic
+resource or a new independent obstruction.
+
+Per-claim disposition
+
+- RP1.1 exact product and moment equations on one indexed assignment: ACCEPT.
+- RP1.2 positive-real joint existence iff Q c1 c2<1, including uniqueness and
+  exclusion of equality: ACCEPT.
+- RP1.3 exact positive domain for arbitrary signed outside moment: ACCEPT.
+- RP1.4 logarithmic derivative and all three lower-end limits: ACCEPT.
+- Smooth dependence within the open feasible real parameter domain: ACCEPT.
+- RP1.6 equality of outside projections for word-varying, same-history outside
+  classes: ACCEPT, provided any retained class predicate depends only on that
+  outside object and specified word, not on additional unpaid free coordinates.
+- Generic adjacent e=1 followed by e>=2 selector on every target word in
+  u<n<2u: ACCEPT; the complementary outside arc is one true actual history on a
+  genuine target.
+- RP1.7 native ordinary outside calibration and arbitrarily high OUTSIDE states:
+  ACCEPT; free starts remain real and fixed original caps are not paid.
+- Comparison with RAVEN's projection theorem: ACCEPT as an explicit transfer
+  of its projection component; no transfer of its antitone or one-trough
+  conclusions is accepted on RP1's larger domain.
+- New-resource, ordinary/capped/receiver or target-exclusion interpretations:
+  RESTRICT. No such conclusion is proved, and the candidate expressly omits it.
+- No mathematical DISPUTE was found in the exact reviewed version.
+
+1. Exact original scalar equations
+
+Let the designated free maps be
+
+  z1=c1 x+b1, z2=c2 y+b2,
+  c1>1, 0<c2<1, b1,b2>0.
+
+Let Q>0 be the product of terminal/start ratios of the SAME fixed native
+outside histories and K their summed terminal-minus-start differences. Exact
+telescoping inside these original blocks gives
+
+  Q(c1+b1/x)(c2+b2/y)=1,
+  (c1-1)x+(c2-1)y+b1+b2+K=0.
+
+This uses one product resource and a separately imposed first moment. No
+interblock join is assumed. For positive-real free inputs, all internal affine
+states are positive, but the fixed exponents are merely prescribed real affine
+steps; ordinary oddness or actual 2-adic outgoing valuations are not supplied
+at those free positions.
+
+2. Independent real existence and uniqueness proof
+
+Write alpha=c1-1>0, beta=1-c2>0 and d=b1+b2+K, with no sign assumption on d.
+The moment equation is
+
+  y=(alpha/beta)x+d/beta.
+
+Its positive solutions are exactly
+
+  x>ell=max(0,-d/alpha).
+
+This domain is never empty, even when d is very negative: taking x sufficiently
+large makes both sources positive. Let lambda=alpha/beta and put
+
+  G(x)=Q(c1+b1/x)(c2+b2/(lambda x+d/beta)).
+
+On the domain, direct differentiation gives
+
+  (log G)'(x)
+   =-b1/[x(c1 x+b1)]-lambda b2/[y(c2 y+b2)]<0.
+
+All quantities in both denominators are positive. This verifies strict
+monotonicity without any sign supposition on the actual outside moment K.
+
+If d>0, x tends to zero at the left endpoint and y tends to d/beta>0, so the
+first factor diverges while the second remains positive finite. If d=0, both
+sources tend to zero and both factors diverge. If d<0, the left endpoint is
+positive, y tends to zero and the second factor diverges while the first
+remains positive finite. Thus the left limit of G is infinity in every case.
+
+As x tends to infinity, y does too and G tends to Q c1 c2. Every finite value
+is strictly above this limit, since b1,b2>0. Continuity and strict decrease
+give range (Q c1 c2,infinity), with every value taken once. Therefore product
+one on the moment ray occurs exactly once iff Q c1 c2<1.
+
+The strict threshold is essential. At Q c1 c2=1 no finite point attains one;
+the endpoint is approached only as both sources tend to infinity. At a larger
+floor all products are even larger than one. The hypotheses b_i>0 and strict
+opposite slopes are likewise material to the displayed proof and are satisfied
+by nonempty Collatz affine blocks of the stated types.
+
+For product alone, each factor exceeds its slope, proving necessity of the
+same floor. Under the strict floor choose x,y sufficiently large so their
+product is below one. Keeping that y fixed and taking x towards zero raises
+the product to infinity. Continuity supplies a product-one point. Thus adding
+the moment does not change existence on the outside fiber.
+
+For the smooth-dependence clause, at every attained point G=1 the derivative
+G'(x)=G(x)(log G)'(x) is nonzero. The implicit-function theorem applies locally
+to the open parameter domain Q>0, c1>1, 0<c2<1, b_i>0, Q c1 c2<1, K real.
+Uniqueness makes the local smooth graphs agree. This gives smooth dependence
+where input parameters vary smoothly, but gives no universal monotonicity in
+an arbitrary outside parameter because both Q and K can vary.
+
+3. Same-history and variable-word quantifiers
+
+Fix any independently specified class D_out of outside objects. Each object
+includes one original word, the designated free blocks and one actual outside
+assignment; the coefficients and Q,K are functions of that SAME object. The
+preceding theorem is pointwise for every such object. Therefore its exact
+projection sets coincide:
+
+  {o: a positive-real product completion exists}
+   ={o: a positive-real product-and-moment completion exists}
+   ={o: Q(o)c1(o)c2(o)<1}.
+
+No unattained pair (Q,K) is used in an application: the proof being valid for
+all abstract pairs implies it remains valid on whatever correlated subset the
+actual outside histories attain. Word variation introduces no independence
+assumption or exchange of quantifiers.
+
+The necessary restriction is that a retained predicate in D_out is a predicate
+on the outside object and specified word. Original free-state caps, required
+receiver joins, free native congruences or a specified free canonical root are
+additional joint predicates and cannot be hidden in D_out while preserving
+this equality. The candidate's explicit omission of them is correct.
+
+4. Generic adjacent opposite-slope selector
+
+In any cyclic positive-integer exponent word with u<n<2u, there must be at
+least one exponent 1; otherwise the sum is at least 2u. There must also be an
+exponent at least 2; otherwise n=u. A nonempty proper set of positions carrying
+ones in a cyclic sequence has an outgoing boundary to a non-one position.
+Thus some adjacent pair has exponents (1,E), E>=2.
+
+Choose those original adjacent singleton blocks. Their maps are
+
+  c1=3/2, b1=1/2,
+  c2=3/2^E<1, b2=1/2^E.
+
+For u>=3 the remaining u-2 phases form one nonempty contiguous outside arc,
+which is a genuine true integer history on any genuine target. Subdivision at
+true internal joins preserves its Q and K by exact telescoping. No favorable
+cyclic reroot, full-word reordering, or assumption that the free position is
+the canonical root is needed.
+
+This selector covers every genuine target word in the strip, independent of
+gcd, detuning, prime/composite determinant, ordinary height, exponent alphabet
+or numerical minimum. It does not force a second expanding outside arc; the
+complementary arc can be expanding or contracting. Consequently it does not
+inherit RAVEN's additional 2+/1- geometric conclusions.
+
+For a genuine original cycle, its actual free states give a joint positive
+solution, so Q c1 c2<1 and uniqueness recovers those same two states. The
+selector and projection theorem therefore do not reject the genuine target.
+
+5. Independent audit of the native outside calibration
+
+For the fixed selected word, write the complementary outside map as
+
+  z=c3 s+b3,
+  c3=3^ell/2^N>0, b3=B3/2^N>0.
+
+The total word slope is C_total=c1 c2 c3=3^u/2^n<1. The actual outside data
+are the SAME functions
+
+  Q(s)=c3+b3/s, K(s)=(c3-1)s+b3.
+
+Then Q(s)c1 c2<1 is exactly
+
+  s>c1 c2 b3/(1-C_total),
+
+with a strict positive finite threshold. The formula is correct and no outside
+moment has been changed separately.
+
+The native complete odd itinerary is
+
+  A3 s+B3 = P3 (mod 2P3),
+  A3=3^ell odd, P3=2^N.
+
+Since A3 is invertible modulo 2P3, this is one residue class modulo 2P3. It is
+an odd class because B3 is odd and P3 even. Every positive member gives an odd
+integer terminal and the entire prescribed positive odd itinerary: full
+numerator divisibility yields divisibility at every dyadic prefix; successive
+integer steps force odd sources, and the final odd terminal makes the last
+outgoing valuation exact. This is precisely the adopted native replay result.
+
+The progression is unbounded, so infinitely many starts exceed the product
+threshold. Its step 2P3 is prime to three, so excluding starts divisible by
+three still leaves infinitely many. Every later actual odd source is already
+a three-unit, since 3x+1 is a three-unit and division by a power of two preserves
+that property. Each of the finitely many prefix states is a positive affine
+function of s with positive slope, so all OUTSIDE states exceed any fixed
+basin threshold eventually.
+
+For each such ordinary outside history the two free starts are the unique
+positive REAL completion. The proof does not make them ordinary integers,
+odd, native, distinct, capped or joined to their original receivers. Varying
+s within a fixed word eventually violates its finite original outside cap.
+Thus the infinite family is a nonempty calibration of native outside data with
+real free completion; it is not a full ordinary or hard physically admitted
+method-class escape.
+
+The fixed-word integer product-finiteness result in CPR1/25 is compatible and
+even sharper about this limitation: at most finitely many of these unbounded
+outside starts can have a fully ordinary integer free completion in the fixed
+word, since such a completion belongs to that finite integer product fiber.
+This is a dependent scope observation, not an additional new obstruction.
+
+6. Strongest-prior check: the real theorem is directly visible in AOP-R56
+
+This supplies an independent algebraic verification and prevents overclaiming
+novelty. Use AOP-R56's actual block parameters A_i,P_i,B_i and same outside
+R=product z_out, S=product r_out. Then
+
+  Lambda=S P1 P2-R A1 A2
+         =S P1 P2(1-Q c1 c2).
+
+Thus the same floor is Lambda>0. Let
+
+  M_J=R S B1 B2>0,
+  alpha0=P1-A1<0, beta0=P2-A2>0.
+
+On the positive REAL product fiber, AOP-R56's moment equation is
+
+  alpha0 d+beta0 d'=C_J, dd'=M_J.
+
+For d>0 substitute d'=M_J/d. The function
+
+  h(d)=alpha0 d+beta0 M_J/d
+
+has derivative alpha0-beta0 M_J/d^2<0 and ranges from positive infinity to
+negative infinity. Therefore every real C_J, hence every actual outside K,
+has exactly one positive d. The source inverse formulas
+
+  x1=(P1 d+R A2 B1)/Lambda,
+  x2=(P2 d'+R A1 B2)/Lambda
+
+then produce positive free starts. These are algebraic identities over the
+positive real domain; their integer divisor/congruence filters must not be
+imported as automatic.
+
+Hence RP1's arbitrary-K existence and projection equality follow directly
+from the same established factor/moment parametrization once its REAL fiber
+is made explicit. The useful packaging is its uniform same-outside projection
+interpretation and generic opposite-singleton selection. It is an explicit
+dependent corollary/extension in scope, not a new independently charged
+mathematical resource. The candidate's own final paragraph acknowledges this.
+
+7. Exact relationship to RAVEN CUT2
+
+RAVEN's retained sign pattern has c1,c3>1 and 0<c2<1, with outside source s.
+The transfer into RP1 is exactly
+
+  Q(s)=c3+b3/s,
+  K(s)=(c3-1)s+b3.
+
+Then RP1's moment becomes RAVEN's
+
+  y=[(c1-1)x+(c3-1)s+b1+b2+b3]/(1-c2),
+
+and RP1's floor becomes
+
+  s>c1 c2 b3/(1-c1 c2 c3)=theta3.
+
+Thus RAVEN's outside-projection equality is a genuine special case. RP1's
+arbitrary signed outside moment includes cases outside RAVEN's expanding
+outside-arc hypothesis. It does not give RAVEN's antitone graph in an arbitrary
+outside parameter, exact first-free-source range, or unique contracting-source
+trough. Those use additional sign and one-parameter structure, and remain
+separate accepted statements at their own domain.
+
+8. Final disposition and next discriminator
+
+ACCEPT RP1 v1 in full at its explicit uncapped positive-real scope, including
+native outside nonemptiness and the generic original adjacent singleton
+selector. RESTRICT its mathematical status to a dependent AOP-R55/R56
+corollary with a broader explicit outside-projection formulation. No new
+independent resource, ordinary-integer completion, cap admission, receiver
+joining, full endpoint closure or generic cycle exclusion follows.
+
+The exact remaining discriminator is the intersection of the unique real free
+completion with BOTH original native integer congruences and the original
+physical/root/receiver conditions, on that same outside object. Those gates
+may shrink the outside projection. Moment feasibility alone cannot do so on
+the declared free positive-real domain. This review supplies no claim that the
+intersection is nonempty, uniformly empty, or selected by every target.
+
+9. Assembled REAL1 Entry 4 independent delta review, 2026-10-18
+
+Exact assembled source reviewed:
+  docs/research/integer-admissibility/coordination/rounds/cr15/
+  2026-10-18-cr15-OTTER15-01-work.md, Sections 4.1--4.5.
+  Full Git blob: a291b53aa4f8a15dafd0a917cc973ea10fe084e8.
+  Full SHA256: b147a648a2b5d04aa5237f62023fd9d8dcf7e721ce01049d99305a67def376f7.
+  Suffix starting exactly at "## Entry 4 — REAL1:" SHA256:
+    ea5d574b1b341be19e57115888ac0bc8c8332cdc200c02ed13155889fb75a5a7.
+All three pins were independently recomputed from the assembled local bytes.
+For the newly incorporated native attempt, also inspected its original
+constructor's Section 1 in /tmp/otter15-independent.txt, SHA256
+  4d04a687b6c01c285475220a7300a35889877c1883084ffbe95119ca64c19523.
+I did not coauthor REAL1 or that integer attempt. This review used symbolic
+algebra and exact source inspection, with no experiments or formal execution.
+
+9.1 ACCEPT the assembled Sections 4.1--4.4
+
+The RP1 to REAL1 label change and alpha/beta line coefficients renamed to
+lambda_line/gamma_line preserve every formula and domain in the reviewed
+theorem. Omitting optional smooth dependence loses no needed premise or
+conclusion. The three signed-d boundary cases remain exhaustive; the strict
+floor and its equality exclusion are unchanged. Pointwise projection retains
+one jointly attained outside object, so arbitrary unions over allowed words
+and histories do not create an independence assumption.
+
+The explicit u>=3 guard is correct: u=1 admits no integer n with u<n<2u;
+u=2 forces n=3 and D=8-9<0. Thus a genuine target in the displayed strip
+and D>0 has a nonempty remaining outside arc. A cyclic boundary from exponent
+1 to some exponent at least 2 exists because both exponent types occur.
+Selecting this boundary need not change any original root or receiver label.
+
+The native outside progression remains exactly the prescribed full odd
+itinerary class modulo 2P3, under the already adopted native converse. The
+positive progression is unbounded; deleting its one residue modulo three
+leaves infinitely many starts. Each later actual odd state is a three-unit,
+and all finitely many prescribed outside source states tend to infinity with
+s. This pays only the stated outside native and eventual outside basin
+predicates. It pays no free-slot integer, cap, root, or receiver predicate.
+No new finite-word integer escape has been introduced in the assembly.
+
+9.2 ACCEPT the exact REAL1.9 endpoint formulas and native singleton steps
+
+For positive integers a,b, put
+  A=(6a-1)(6b+1), B_pair=(4a-1)(8b+1), h=2ab+a+b.
+Both singleton steps have the exact displayed native exponents:
+  3(4a-1)+1=2(6a-1),
+  3(8b+1)+1=4(6b+1),
+and both quotients on the right are positive odd. Their combined moment is
+2(a-b). Therefore the two scalar equations for a positive outside start r
+and endpoint z are
+  z-r=-2(a-b), z/r=B_pair/A.
+Direct subtraction gives A-B_pair=2h>0. Hence z<r and positivity forces
+a>b. Conversely, solving these two equations gives exactly
+  r=(a-b)A/h, z=(a-b)B_pair/h,
+which are positive for a>b. There is no assertion that these rational
+endpoints are integral or that an actual itinerary joins them. Those are
+separate predicates as the assembly explicitly says.
+
+If one additionally requires all original sources to be three-units, the
+two free sources impose a,b not congruent to 1 modulo 3. This omitted filter
+does not invalidate the displayed two-scalar surface: it is a remaining
+native/physical admission condition, not supplied by that formula.
+
+9.3 ACCEPT the a=3,b=2 same-history attachment failure
+
+Here h=17, A=17*13 and B_pair=11*17, so r=13,z=11. The free native
+steps are 11 -> 17 of exponent 1 and 17 -> 13 of exponent 2. The actual
+outside continuation is uniquely determined:
+  3*13+1=2^3*5,
+  3*5+1=2^4*1,
+  3*1+1=2^2*1.
+Thus no positive-length true native history beginning at 13 ends at 11.
+This is a fully proved failed attachment, not an asserted true outside
+history and not a new scalar escape. The word "first" is read as the
+constructor's first exhibited small failure; no minimality census is claimed.
+
+9.4 ACCEPT the absorbed determinant consequence; retain its exact meaning
+
+The independent attempt identifies the inequality intended by the assembly's
+compressed last sentence. Algebra gives
+  8A-9B_pair=12a+24b+1>0,
+so the demanded endpoint ratio satisfies z/r<8/9. For an actually attached
+nonempty outside word of length ell, exponent sum N and actual numerator
+B_out>0, one also has
+  3^ell/2^N < z/r < 8/9.
+Its COARSER slope consequence
+  8*2^N > 9*3^ell
+is exactly
+  D_total=2^(N+3)-3^(ell+2)>0
+after restoring the two free exponents 1 and 2. This is the original total
+determinant positivity and supplies no additional independently charged cost.
+
+RESTRICT the equivalence to that named coarser inequality. The full stronger
+relation 3^ell/2^N<z/r, or the exact affine identity
+2^N z=3^ell r+B_out, is NOT equivalent to D_total>0 and is not paid by it.
+The assembled paragraph already preserves this missing identity immediately
+before the determinant sentence. For maximum precision, that sentence may
+spell out "the coarser consequence 8*2^N>9*3^ell". This is a clarification
+of its correct intended interpretation, not a dispute of REAL1.9.
+
+9.5 Final assembled disposition
+
+ACCEPT REAL1 Sections 4.1--4.5 at the exact pinned version, retaining the
+scope restrictions in Sections 8 and 9.4 of this receipt. Its real theorem
+is an explicit dependent AOP-R55/R56 corollary. Its native outside family is
+nonempty only in the declared mixed domain with two free positive-real
+slots. Its integer surface and explicit failed genealogy are useful exact
+attachment diagnostics, not an attained ordinary-integer completion family.
+No genuine target is rejected, and no new independent arithmetic resource,
+uniform integer rejection, cap admission, original receiver join, endpoint
+closure, or least-period statement has been added by this assembly.
+
+10. Explicit multiplier wording delta, independently confirmed 2026-10-18
+
+Updated assembled source full Git blob:
+  54b1ccaf53d50fdfb84a729ad8645d71cf6809bf.
+Full SHA256:
+  19a17fa336e4dd3a39230d8db3c6fdb1ec24f3ffc521da4b4124b1d6b8a75112.
+Entry 4 suffix SHA256:
+  da18d4efa5c5092b96bd31f5421755ad179dd96b7ff75b59fa053a0983a2c4f1.
+All pins independently recomputed. The added display is exactly
+8/9-z/r=(12a+24b+1)/(9(6a-1)(6b+1))>0. The revised following sentence
+now names 8*2^N>9*3^ell as the determinant-equivalent consequence,
+while retaining the stronger actual-history inequality separately.
+ACCEPT this checkability delta. It resolves the compressed-reference
+qualification in Section 9.4 without changing the theorem or its scope.
