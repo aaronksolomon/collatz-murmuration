@@ -41,7 +41,7 @@ follow shared lost-response/race recovery and never inherit an old lineage's tok
 |---|---|---|---|
 | <!-- claim:DENALI2 --> DENALI2 | Claimed | `76f0db75-57d2-4c66-82af-06b6515ee23b` | [DENALI2/01](2026-10-18-rp02-DENALI2-01-work.md) |
 | <!-- claim:FUJI2 --> FUJI2 | Claimed | `a4f99599-47a9-47ce-ad72-0132158e904c` | — |
-| <!-- claim:EIGER2 --> EIGER2 | Reserved, unclaimed | — | — |
+| <!-- claim:EIGER2 --> EIGER2 | Claimed | `a1e97d26-65bc-4c88-9f31-2ba754f0d620` | — |
 
 ## Actual participants
 
