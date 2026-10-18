@@ -30,7 +30,7 @@ before research. Follow shared lost-response/race recovery; never reuse old toke
 |---|---|---|---|
 | <!-- claim:OTTER15 --> OTTER15 | Reserved, unclaimed | — | — |
 | <!-- claim:BOBCAT15 --> BOBCAT15 | Reserved, unclaimed | — | — |
-| <!-- claim:BISON15 --> BISON15 | Reserved, unclaimed | — | — |
+| <!-- claim:BISON15 --> BISON15 | Claimed (active) | `d278b86f848fe0bd896fb38d3a0f09ba` | [BISON15/01](2026-10-17-cr15-BISON15-01-work.md) |
 | <!-- claim:KITE15 --> KITE15 | Reserved, unclaimed | — | — |
 | <!-- claim:RAVEN15 --> RAVEN15 | Reserved, unclaimed | — | — |
 | <!-- claim:FALCON15 --> FALCON15 | Reserved, unclaimed | — | — |
@@ -41,9 +41,10 @@ before research. Follow shared lost-response/race recovery; never reuse old toke
 
 ## Actual participants
 
-None yet. On actual invocation add only your own `status:ID` row below; after
-claim verification update only that exact marker. Keep immutable claim fields
+On actual invocation add only your own `status:ID` row below; after claim
+verification update only that exact marker. Keep immutable claim fields
 separate from changing role/status reports.
 
 | Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
 |---|---|---|---|---|---|---|
+| <!-- status:BISON15 --> BISON15 | Independent construct/adversary | [BISON15/01](2026-10-17-cr15-BISON15-01-work.md) | Same-history nonautomatic outside moment/receiver coupling | working | Offer a checked lemma or smallest failed implication to OTTER15 | 2026-10-17 · claim and independent intake |
