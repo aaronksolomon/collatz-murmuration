@@ -174,3 +174,46 @@ L_{27,T}=\frac{3788483739}{4352}>870515,\quad
 The fixed closed-form R1.5 bound is non-firing against 870510 at all smaller \(T\) in the scanned interval; this is a **certificate interface** threshold, not an impossibility theorem for all other matching proofs.
 
 **Disposition:** The 28–44 original-span Q4 matching is a stronger, entirely **source-preserving conditional necessity** than the earlier 32–34 isolated route and than the uniform \(T=116653\) route. It is not a new capacity upper or a positive-cycle exclusion. Inherited C9's exact T values are independently adopted inputs (FR03-R3.6), not findings of this execution. External semantic review still required on the whole-paper transport and the 28–44 finite-difference proof.
+
+
+## Preregistration 3 — Q4 code repertoire and fresh same-source Q>=5 matching
+
+**Recorded before execution, 2026-10-18.** Fixed **one actually selected** \(\ell=27,\ldots,44\), same original \(\mathcal V_\ell\) and exactly the already audited \(C_\ell\) from FR04-C9/FR03-R3.6; use FR04-R5's same-source 743889 deletion and captured complete-code injectivity. No new root, independent source population or energy charge.
+
+For each \(\ell\), put
+\[
+r_{\min,4}=\max(47-\ell,\lceil(2\ell-9)/3\rceil),\quad
+N_{\ell,4}=(48-r_{\min,4})\binom{\ell+3}{4}.
+\]
+The captured outgoing word pins at most one actual source integer and, by least period, one phase on a common real cycle; the independently author-proposed Q4.20–22 root-clock uniqueness gives an alternative rooted **outer** gate but is *not* assumed for this source bound. The full original \(\mathcal V_\ell^{\ge5}\) retains weight strictly above
+\[
+M_{\ell,5}=C_\ell-743889-N_{\ell,3}-N_{\ell,4}.
+\]
+Reapply FR04-R1.5 anew on this same remaining actual source subset at \(T=90000,q_T=1528089\), yielding strict lower \((M_{\ell,5}-1-q_T)/2\); negative outputs are merely non-firing.
+
+**Exact finite discriminator:** Compute all 18 \(\ell=27,\ldots,44\) rational \(M_{\ell,5}\) and later matching lower, its integer floor, and compare to ASPEN5-A3's independently **unreviewed** uniform \(Q\ge5\) matching \(>138255\) on 27–34 and its length27-specific \(>485127\). For 28–34, check the smallest lower and whether all exceed a common analytic threshold; do not claim 35–44 coverage if later bound non-firing. Preserve all zero/negative, weak and strong cases; if no gain, record the absorbing code repertoire and pivot back to F1.
+
+**Resources:** Python 3 standard-library integer/combinatorial Fraction evaluation, exactly 18 table rows with no state search or network/Lean/long computation. Use all pre-frozen \(C_\ell\), previous Q3 outgoing counts and source guards; no source matrix bigger than the fixed analytic table. The operation is a calculation of finite exact rational formula, **not** a physical source enumeration.
+
+**Command:**
+
+\`\`\`python
+from fractions import Fraction as F
+from math import comb
+u=137528045312
+Tvals={27:F(3952293,4),28:F(602147,4),29:F(328891,16),30:F(38691,16),
+31:F(234),32:F(35,2),33:F(115,128),34:F(3,128)}
+def cd(a,b):return -(-a//b)
+def C(l):
+  return F(145893750,17)-991-Tvals.get(l,F(0))-(comb(30,31-l) if l<=31 else 0)-F(80940545457//(62+l),256)
+def count(l,q):
+  rmin=max(47-l,cd(2*l+5*q-29,3))
+  return max(0,48-rmin)*comb(l+q-1,q)
+for l in range(27,45):
+  n3,n4=count(l,3),count(l,4)
+  src=C(l)-743889-n3-n4
+  pair=(src-1-((u-1)//90000))/2
+  print(l,"N3",n3,"N4",n4,"M5",src,"L5",pair,"floor",pair.numerator//pair.denominator)
+\`\`\`
+
+**Successor:** If positive and stronger on same 28–34 original span, prove the formula and source-to-whole-matching transfer, then explicitly compare external prior Q5 predicates and request independent semantic review. The *joint heterogeneous occupied-capacity upper* remains a separate F1 obligation.
