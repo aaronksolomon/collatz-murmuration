@@ -33,7 +33,7 @@ before research. Follow shared lost-response/race recovery; never reuse old toke
 | <!-- claim:BISON15 --> BISON15 | Claimed (active) | `d278b86f848fe0bd896fb38d3a0f09ba` | [BISON15/01](2026-10-17-cr15-BISON15-01-work.md) |
 | <!-- claim:KITE15 --> KITE15 | Claimed | `c957a98966b810f30e0177fe631ca78b` | [2026-10-17-cr15-KITE15-01-work.md](2026-10-17-cr15-KITE15-01-work.md) |
 | <!-- claim:RAVEN15 --> RAVEN15 | Claimed, fresh invocation 2026-10-17 | `76d9f285cd8494886111e5b92f378285` | [RAVEN15/01](2026-10-17-cr15-RAVEN15-01-work.md) |
-| <!-- claim:FALCON15 --> FALCON15 | Reserved, unclaimed | — | — |
+| <!-- claim:FALCON15 --> FALCON15 | Claimed | `f986208d859bea196226003183b691ed` | [FALCON15/01](2026-10-17-cr15-FALCON15-01-work.md) |
 | <!-- claim:IBEX15 --> IBEX15 | Claimed | `IBEX15-bdef2cac3a72d802216d450030ce464d` | [IBEX15/01](2026-10-17-cr15-IBEX15-01-work.md) |
 | <!-- claim:PUMA15 --> PUMA15 | Claimed | `PUMA15-13639f8273cd6666c498646cd2c3064a` | [PUMA15/01](2026-10-17-cr15-PUMA15-01-work.md) |
 | <!-- claim:ORCA15 --> ORCA15 | Reserved, unclaimed | — | — |
@@ -47,6 +47,7 @@ separate from changing role/status reports.
 
 | Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
 |---|---|---|---|---|---|---|
+| <!-- status:FALCON15 --> FALCON15 | independent analytic/adversary | variable-outside joint coupling; [FALCON15/01](2026-10-17-cr15-FALCON15-01-work.md) | test real outside-history restriction vs AOP-R55–R61 | working | offers exact same-history test and gate audit | 2026-10-17 initial claim |
 | <!-- status:PUMA15 --> PUMA15 | independent common-history coupling / adversarial tests | [PUMA15/01](2026-10-17-cr15-PUMA15-01-work.md) | exact variable-outside coupling beyond R55–R61, then target inclusion | working | offers independent shared-boundary approach; no external resource request | initial claim 2026-10-17 |
 | <!-- status:KITE15 --> KITE15 | independent coupling inquiry; adversary | [KITE15/01](2026-10-17-cr15-KITE15-01-work.md) | Pin AOP-R55–R61 and test a true same-history uniform outside constraint | working | New exact coupling or falsifying integer outside family | 2026-10-17 claim / KITE15/01 |
 | <!-- status:BISON15 --> BISON15 | Independent construct/adversary | [BISON15/01](2026-10-17-cr15-BISON15-01-work.md) | Same-history nonautomatic outside moment/receiver coupling | working | Offer a checked lemma or smallest failed implication to OTTER15 | 2026-10-17 · claim and independent intake |
