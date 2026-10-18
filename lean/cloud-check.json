@@ -18,6 +18,13 @@
       "files": [
         "lean/CollatzCandidates/Words.lean"
       ]
+    },
+    {
+      "agent": "LCYCLE1",
+      "commit": "dc75d52774884410e0c5eb988a7063b2cbbca200",
+      "files": [
+        "lean/CollatzCandidates/Cycles.lean"
+      ]
     }
   ]
 }

@@ -1,4 +1,6 @@
 import CollatzCandidates.Quotient
+import Init.Data.Int.Order
+import CollatzCandidates.Cycles
 
 /-!
 # IAQH endpoint equivalence and the same-root consumer
@@ -362,3 +364,200 @@ belongs to the immutable hosted report for this source commit.
 #print axioms CollatzCandidates.EndpointArithmetic.wordDerivedEndpointOfComposition
 #print axioms CollatzCandidates.EndpointArithmetic.compositionImpliesStrictPower
 #print axioms CollatzCandidates.EndpointArithmetic.wordDerivedEndpointOfCompositionNoPowerPremise
+
+/-!
+# Proposed signed-cycle consumer for the LARCH1 endpoint
+
+SOURCE-ONLY DRAFT. No Lean execution, compilation, acceptance or integration is
+claimed for this file. Material LARCH1 coauthor contribution; it is not an
+independent review of LCYCLE1.
+
+Consumed source revisions:
+* LCYCLE1 Cycles.lean: dc75d52774884410e0c5eb988a7063b2cbbca200,
+  blob 73b5185488ec09270328f58f67b3a16a3e8652ee.
+* LARCH1 Endpoint.lean: 0d5e43ed0eeed188f5904edc5f0bfcb5917e4518.
+* Core Int definitions/order: Lean v4.34.1.
+* Mathlib Int ring instance: d13f23b723b8a846827a245b89c10fc7d3f11612.
+
+These declarations consume LCYCLE1's actual signed Path and RawCycle and the
+single shared Words numerator. They add no cycle carrier or legality fields.
+The natural composition is supplied by the peer's RawCycle.balanceNat, which
+in turn consumes Path.balanceNat. Nonnegativity licenses the exact toNat root
+equality. Path balance propagates that sign fact to a chosen rotation, so the
+chosen root need not receive a second independent sign premise.
+
+For the final endpoint, positive letters, the strict source strip and the actual
+floor prefix cut remain external word facts. No Rooting module is imported;
+the actual prefix-cut fact remains an explicit caller premise in this proposal.
+No independent strict determinant power premise is added: the endpoint derives
+it from the actual natural composition. The signed determinant is never changed
+to truncated natural subtraction before that derivation.
+-/
+
+namespace CollatzCandidates.EndpointArithmetic
+
+open ProfileKernel QuotientArithmetic
+
+/-- A nonnegative initial state yields a nonnegative final state along the
+actual path. This uses raw chronological composition and no word legality. -/
+theorem pathEndNonnegative {w : Words.ExponentWord} {x y : Int}
+    (hp : Cycles.Path w x y) (hx : 0 ≤ x) : 0 ≤ y := by
+  have htwo : 0 < (2 : Int) ^ Words.totalExponent w := by
+    change (0 : Int) < ((2 ^ Words.totalExponent w : Nat) : Int)
+    exact Int.ofNat_lt.mpr (Nat.two_pow_pos _)
+  have hthree : 0 ≤ (3 : Int) ^ w.length := by
+    change (0 : Int) ≤ ((3 ^ w.length : Nat) : Int)
+    exact Int.natCast_nonneg _
+  have hproduct : 0 ≤ (2 : Int) ^ Words.totalExponent w * y := by
+    rw [hp.balance]
+    exact Int.add_nonneg (Int.mul_nonneg hthree hx)
+      (Int.natCast_nonneg (Words.numerator w))
+  exact Int.nonneg_of_mul_nonneg_right hproduct htwo
+
+/-- Retain LCYCLE1's actual prefix path and selected signed state while deriving
+the sign premise needed by the Nat consumer. No cut legality is asserted. -/
+theorem rawCycleRotateAtNonnegative {w : Words.ExponentWord}
+    (c : Cycles.RawCycle w) (hroot : 0 ≤ c.root)
+    (s : Nat) (hs : s ≤ w.length) :
+    ∃ (y : Int) (c' : Cycles.RawCycle (w.rotate s)),
+      Cycles.Path (w.take s) c.root y ∧ c'.root = y ∧ 0 ≤ c'.root := by
+  obtain ⟨y, c', hprefix, hsame⟩ := c.rotateAt s hs
+  refine ⟨y, c', hprefix, hsame, ?_⟩
+  rw [hsame]
+  exact pathEndNonnegative hprefix hroot
+
+/-- Conditional endpoint for the actual signed cycle at its supplied cut.
+All parameters come from this word, and the first conclusion certifies that
+the retained Nat root is exactly the supplied signed physical root.
+
+When called after rawCycleRotateAtNonnegative, every word premise below must
+refer to the same rotated word, and c must be that theorem's returned cycle. -/
+theorem wordDerivedEndpointOfRawCycle (w : Words.ExponentWord)
+    (c : Cycles.RawCycle w) (hroot : 0 ≤ c.root)
+    (hu : 0 < w.length)
+    (hpos : ∀ i, i < w.length → 1 ≤ w.getD i 0)
+    (hlo : w.length < Words.totalExponent w)
+    (hhi : Words.totalExponent w < 2 * w.length)
+    (hcut : ∀ t, t ≤ w.length →
+      Words.prefixExponent w t ≤ t * Words.totalExponent w / w.length) :
+    let X := c.root.toNat
+    let u := w.length
+    let a := wordGapGcd w
+    let k := wordQuotientCount w
+    let H := wordHeight u a k w
+    let D := 2 ^ Words.totalExponent w - 3 ^ u
+    (X : Int) = c.root ∧
+      0 < a ∧ 0 < k ∧ a * k < u ∧
+      HeightLegal u (floorC u k) H ∧
+      coefficientGcd (coefficientWord u k H) = 1 ∧
+      Nat.Coprime ((2 ^ a - 1) / Nat.gcd D (2 ^ a - 1))
+        (D / Nat.gcd D (2 ^ a - 1)) ∧
+      0 < X ∧ reducedEndpoint u a k D H X := by
+  have hX := Int.toNat_of_nonneg hroot
+  refine ⟨hX, ?_⟩
+  exact wordDerivedEndpointOfCompositionNoPowerPremise w c.root.toNat
+    hu hpos hlo hhi hcut (c.balanceNat c.root.toNat hX.symm)
+
+end CollatzCandidates.EndpointArithmetic
+
+#print axioms CollatzCandidates.EndpointArithmetic.pathEndNonnegative
+#print axioms CollatzCandidates.EndpointArithmetic.rawCycleRotateAtNonnegative
+#print axioms CollatzCandidates.EndpointArithmetic.wordDerivedEndpointOfRawCycle
+
+/-!
+LARCH1/04 source-only rotation assembly; not compiled, independently reviewed,
+checked for complete axiom closure, or promoted. The three earlier signed-state
+declarations above are also still uncompiled. This appendix supplies literal
+length/exponent transport before reusing the identical physical rotation root.
+The rotated positive-letter predicate and prefix cut are still inputs; they
+remain obligations of LCYCLE1's source-derived chosen cut.
+-/
+
+namespace CollatzCandidates.EndpointArithmetic
+
+open ProfileKernel QuotientArithmetic
+
+/-- Rotation retains the literal number of odd-step letters, including empty
+words. This uses the same word rotated at the actual path split. -/
+theorem rotatedWordLength (w : Words.ExponentWord)
+    (s : Nat) (hs : s ≤ w.length) :
+    (w.rotate s).length = w.length := by
+  rw [List.rotate_eq_drop_append_take hs, List.length_append]
+  simp only [List.length_drop, List.length_take]
+  omega
+
+/-- Rotation retains the literal sum of the same chronological exponents.
+It does not replace the word by an existentially equal-weight word. -/
+theorem rotatedTotalExponent (w : Words.ExponentWord)
+    (s : Nat) (hs : s ≤ w.length) :
+    Words.totalExponent (w.rotate s) = Words.totalExponent w := by
+  have hparts : Words.totalExponent w =
+      Words.totalExponent (w.take s) + Words.totalExponent (w.drop s) := by
+    simpa only [List.take_append_drop] using
+      (Words.totalExponent_append (w.take s) (w.drop s))
+  rw [List.rotate_eq_drop_append_take hs, Words.totalExponent_append]
+  omega
+
+/-- Conditional full endpoint package for the physically rotated raw cycle.
+The resulting y and c' are those obtained by splitting the original actual
+path at s; the Nat root X is *definitionally* c'.root.toNat, with its cast
+proved equal to y. Original-word strip bounds transfer by rotation.
+
+An eventual maximum-cut theorem can supply s and the missing rotated hcut;
+this statement DOES NOT infer the cut from arbitrary s or a bare maximum.
+The rotated positive-letter predicate remains a supplied fact, and there is
+no assumption/conclusion about least period or one-root sufficiency. -/
+theorem wordDerivedEndpointOfPhysicallyRotatedCycle
+    {w : Words.ExponentWord}
+    (c : Cycles.RawCycle w) (hroot : 0 ≤ c.root)
+    (s : Nat) (hs : s ≤ w.length)
+    (hu : 0 < w.length)
+    (hpos : ∀ i, i < (w.rotate s).length →
+      1 ≤ (w.rotate s).getD i 0)
+    (hlo : w.length < Words.totalExponent w)
+    (hhi : Words.totalExponent w < 2 * w.length)
+    (hcut : ∀ t, t ≤ (w.rotate s).length →
+      Words.prefixExponent (w.rotate s) t ≤
+        t * Words.totalExponent (w.rotate s) / (w.rotate s).length) :
+    ∃ (y : Int) (c' : Cycles.RawCycle (w.rotate s)) (X : Nat),
+      Cycles.Path (w.take s) c.root y ∧
+      c'.root = y ∧
+      (X : Int) = y ∧
+      X = c'.root.toNat ∧
+      (let u := (w.rotate s).length
+       let a := wordGapGcd (w.rotate s)
+       let k := wordQuotientCount (w.rotate s)
+       let H := wordHeight u a k (w.rotate s)
+       let D := 2 ^ Words.totalExponent (w.rotate s) - 3 ^ u
+       0 < a ∧ 0 < k ∧ a * k < u ∧
+         HeightLegal u (floorC u k) H ∧
+         coefficientGcd (coefficientWord u k H) = 1 ∧
+         Nat.Coprime ((2 ^ a - 1) / Nat.gcd D (2 ^ a - 1))
+           (D / Nat.gcd D (2 ^ a - 1)) ∧
+         0 < X ∧ reducedEndpoint u a k D H X) := by
+  have hlen := rotatedWordLength w s hs
+  have htotal := rotatedTotalExponent w s hs
+  have hu' : 0 < (w.rotate s).length := by
+    rw [hlen]
+    exact hu
+  have hlo' : (w.rotate s).length <
+      Words.totalExponent (w.rotate s) := by
+    rw [hlen, htotal]
+    exact hlo
+  have hhi' : Words.totalExponent (w.rotate s) <
+      2 * (w.rotate s).length := by
+    rw [hlen, htotal]
+    exact hhi
+  obtain ⟨y, c', hprefix, hsame, hnonneg⟩ :=
+    rawCycleRotateAtNonnegative c hroot s hs
+  have hend := wordDerivedEndpointOfRawCycle (w.rotate s)
+    c' hnonneg hu' hpos hlo' hhi' hcut
+  refine ⟨y, c', c'.root.toNat, hprefix, hsame, ?_, rfl, ?_⟩
+  · exact hend.1.trans hsame
+  · exact hend.2
+
+end CollatzCandidates.EndpointArithmetic
+
+#print axioms CollatzCandidates.EndpointArithmetic.rotatedWordLength
+#print axioms CollatzCandidates.EndpointArithmetic.rotatedTotalExponent
+#print axioms CollatzCandidates.EndpointArithmetic.wordDerivedEndpointOfPhysicallyRotatedCycle
