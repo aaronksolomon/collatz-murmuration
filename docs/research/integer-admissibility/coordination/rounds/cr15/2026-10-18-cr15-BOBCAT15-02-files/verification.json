@@ -1,0 +1,189 @@
+{
+  "author": "BOBCAT15",
+  "status": "completed 2026-10-18",
+  "prerecord": "run.md",
+  "script": "scan.py",
+  "mathematical_population": "one original word e=(1,1,2,2,2); one-step native future + past PIN + every phase physical source cap",
+  "row": {
+    "u": 5,
+    "n": 8,
+    "D": 13,
+    "rho_mechanical": 319,
+    "M_numerator": 319,
+    "M_denominator": 13,
+    "caps_numerator": [
+      638,
+      638,
+      1276,
+      638,
+      638
+    ],
+    "caps_denominator": 13
+  },
+  "candidates_by_phase": [
+    [
+      7,
+      19,
+      31,
+      43
+    ],
+    [
+      11,
+      23,
+      35,
+      47
+    ],
+    [
+      17,
+      41,
+      65,
+      89
+    ],
+    [
+      1,
+      25,
+      49
+    ],
+    [
+      1,
+      25,
+      49
+    ]
+  ],
+  "total": 576,
+  "moment_count": 96,
+  "moment_joins": {
+    "0": 63,
+    "1": 27,
+    "2": 6,
+    "3": 0,
+    "4": 0,
+    "5": 0
+  },
+  "moment_distinct": 68,
+  "moment_root_stricter_x0_less_M": 53,
+  "product_count": 0,
+  "joint_count": 0,
+  "joint_by_joins": {},
+  "joint_distinct": 0,
+  "joint_root": 0,
+  "first_five_moment_only": [
+    {
+      "x": [
+        7,
+        11,
+        17,
+        1,
+        25
+      ],
+      "y": [
+        11,
+        17,
+        13,
+        1,
+        19
+      ],
+      "joins": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "x": [
+        7,
+        11,
+        17,
+        25,
+        1
+      ],
+      "y": [
+        11,
+        17,
+        13,
+        19,
+        1
+      ],
+      "joins": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "x": [
+        7,
+        11,
+        41,
+        1,
+        1
+      ],
+      "y": [
+        11,
+        17,
+        31,
+        1,
+        1
+      ],
+      "joins": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "x": [
+        7,
+        23,
+        17,
+        1,
+        49
+      ],
+      "y": [
+        11,
+        35,
+        13,
+        1,
+        37
+      ],
+      "joins": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "x": [
+        7,
+        23,
+        17,
+        25,
+        25
+      ],
+      "y": [
+        11,
+        35,
+        13,
+        19,
+        19
+      ],
+      "joins": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  ],
+  "method": "standard-library exact integer Cartesian enumeration; hard limit 10000; no expansion",
+  "limitations": "finite single-word observation class only; no generic cycle exclusion or hard-basin transfer; no compiled proof"
+}
