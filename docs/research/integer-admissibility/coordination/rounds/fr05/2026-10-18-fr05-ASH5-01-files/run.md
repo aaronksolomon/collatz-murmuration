@@ -46,3 +46,47 @@ Do not claim exclusion or additive weight across lengths. If L<=0, retain
 the exact failure and test a logically different bound before expanding
 finite checks. Require independent mathematical review of root treatment,
 source-height cap, exception classification and matching reuse.
+
+## Recorded execution and exact outcome (after preregistration)
+
+Execution: Python 3 standard library, bounded arithmetic only; no endpoint
+search, simulation, web resources or Lean. Fixed script:
+
+```python
+from fractions import Fraction
+from math import comb, floor
+u = 137528045312
+F = Fraction(145893750, 17)
+S10 = Fraction(1023, 512)
+for ell in (21, 22, 23, 24):
+    exception_cap = 1 + 2560 * comb(23, ell-1) + comb(30, ell-1)
+    for T in (4_000_000, 20_000_000, 1_000_000_000):
+        q = (u-1) // T
+        L = F - exception_cap - 90 - 3*524318 - 56*S10*(1+q)
+        pairs = (1 + floor(L/1120)) if L > 0 else 0
+        print(ell, T, q, L, pairs)
+```
+
+The requested 21–24 part yields:
+
+| ell | Exception cap | T=4,000,000: L | T=20,000,000: L | T=1,000,000,000: L |
+|---|---:|---:|---:|---:|
+| 21 | 34,578,776 | -34181663431/1088 | -30833165509/1088 | -15006389933/544 |
+| 22 | 14,954,831 | -12830811271/1088 | -9482313349/1088 | -4330963853/544 |
+| 23 | 5,911,806 | -2992000071/1088 | **356497851/1088** | 588441747/544 |
+| 24 | 2,038,361 | **1222308089/1088** | 4570806011/1088 | 2695595827/544 |
+
+For the selected positive cases, strict later-weight bounds are respectively
+`356497851/1218560` (at least 293 pairs) and
+`1222308089/1218560` (at least 1004 pairs).
+The ell=23/T=4,000,000 failure was preserved, not silently replaced by an
+optimistic short span. ell=21/22 have a cap already exceeding F, even before
+any clock/edge deletion. The ell=25 case was deliberately not evaluated
+with the two-exception formula because (41,24) is unavailable there;
+FR04-R9 gives a distinct adopted high-Q route for 25.
+
+**Disposition:** arithmetic supports the proposed *necessary* shortened
+matching with R9 compensation at ell=23/24; it does not prove any
+universal occupied-weight upper. Analytic proof, root allowance and scope
+are in [ASH5/01](../2026-10-18-fr05-ASH5-01-work.md#ash5-s1--candidate-short-length-exceptional-source-sieve-and-compensated-matching).
+Independent semantic review remains pending.
