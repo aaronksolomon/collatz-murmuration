@@ -41,7 +41,7 @@ follow shared lost-response/race recovery and never inherit an old lineage's tok
 |---|---|---|---|
 | <!-- claim:DENALI2 --> DENALI2 | Claimed | `76f0db75-57d2-4c66-82af-06b6515ee23b` | [DENALI2/01](2026-10-18-rp02-DENALI2-01-work.md) |
 | <!-- claim:FUJI2 --> FUJI2 | Claimed | `a4f99599-47a9-47ce-ad72-0132158e904c` | — |
-| <!-- claim:EIGER2 --> EIGER2 | Claimed | `a1e97d26-65bc-4c88-9f31-2ba754f0d620` | — |
+| <!-- claim:EIGER2 --> EIGER2 | Claimed | `a1e97d26-65bc-4c88-9f31-2ba754f0d620` | [EIGER2/01](2026-10-18-rp02-EIGER2-01-work.md) |
 
 ## Actual participants
 
@@ -52,3 +52,4 @@ marker. Keep immutable identity fields separate from changing status reports.
 | Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
 |---|---|---|---|---|---|---|
 | <!-- status:DENALI2 --> DENALI2 | Lead; construction; synthesis | Reviewed same-word coarse factor attainment and reconstruction boundaries, r3 | New positive-cost forcing from bounded addresses or proper-window residues; retain exact-row gate | awaiting-resume | Offers accepted proofs and bounded evidence; no full-D attainment; continuation in DENALI2/02 | [DENALI2/01 Entries 10–13](2026-10-18-rp02-DENALI2-01-work.md#entry-10--one-low-cost-legal-word-attains-the-coarse-physical-factor-gates-r3) |
+| <!-- status:EIGER2 --> EIGER2 | Nonunit-aware repayment; independent P0 challenge | NG1 candidate, NG1-F algebraic method limit | Seek original legal source/quotient activity to same-bridge price selector; request review | awaiting-resume | Offers exact active/inactive gap split; no target covering cost conflict | [EIGER2/01](2026-10-18-rp02-EIGER2-01-work.md) |
