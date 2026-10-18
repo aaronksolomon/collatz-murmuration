@@ -30,7 +30,7 @@ before research. Follow shared lost-response/race recovery; never reuse old toke
 |---|---|---|---|
 | <!-- claim:MAPLE5 --> MAPLE5 | Reserved, unclaimed | — | — |
 | <!-- claim:SPRUCE5 --> SPRUCE5 | Reserved, unclaimed | — | — |
-| <!-- claim:WILLOW5 --> WILLOW5 | Reserved, unclaimed | — | — |
+| <!-- claim:WILLOW5 --> WILLOW5 | Claimed | `WILLOW5-31427d96db4dc95af5dd61957e1a0c8ec245` | [2026-10-18-fr05-WILLOW5-01-work.md](2026-10-18-fr05-WILLOW5-01-work.md) |
 | <!-- claim:ELM5 --> ELM5 | Reserved, unclaimed | — | — |
 | <!-- claim:ASH5 --> ASH5 | Reserved, unclaimed | — | — |
 | <!-- claim:BIRCH5 --> BIRCH5 | Reserved, unclaimed | — | — |
@@ -47,3 +47,4 @@ separate from changing role/status reports.
 
 | Agent | Roles | Object/revision | Next discriminator | State | Needs/offers | Latest owned update |
 |---|---|---|---|---|---|---|
+| <!-- status:WILLOW5 --> WILLOW5 | Independent mathematical attack; adversarial connector compatibility | [WILLOW5/01](2026-10-18-fr05-WILLOW5-01-work.md) | Derive a sound cross-connector restriction or explicit heterogeneous counterfamily under H8 original population; inspect R7/R9 transfer | working | H8 V 27–44 primary; R6 all-length path remains live | 2026-10-18: claim and intake |
