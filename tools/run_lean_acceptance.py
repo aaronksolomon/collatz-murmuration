@@ -48,7 +48,7 @@ def prepare(args: argparse.Namespace) -> None:
     out = args.out.resolve()
     if out.exists():
         raise ValueError(f"preserve existing evidence: {out}")
-    out.mkdir(parents=True)
+    out.parent.mkdir(parents=True, exist_ok=True)
     root = repo / "lean"
     crosswalk = json.loads((root / "crosswalk.json").read_text(encoding="utf-8"))
     proposed = [entry["declaration"] for entry in crosswalk["results"]
