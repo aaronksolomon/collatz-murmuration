@@ -67,3 +67,63 @@ authorization/preregistration.
 - If no sampled pair clears \(0.045\): record the scoped method failure and
   retain the short-component grammar as a precise surviving class; do not
   enlarge the search automatically.
+
+
+## Outcome
+
+Executed exactly the preregistered standard-library calculation. No rows,
+words, cycles, moduli, random samples, external data, or enlarged parameter
+sets were used.
+
+Primary inherited pair:
+\[
+(s,t)=(8,4),
+\]
+gave
+\[
+I_8^{H1}(4)=0.11722327805797844,
+\]
+\[
+\delta_{8,4}^{H1}=0.0445328120572155.
+\]
+Thus the inherited eight-band pair does **not** clear \(0.045\), triggering
+the declared bounded grid.
+
+The complete declared grid
+\[
+s\in\{8,16,32\},\qquad
+t\in\{1,1.25,\ldots,8\}
+\]
+was then evaluated. Its maximum sampled floor is
+\[
+\boxed{
+(s,t)=(32,4),\qquad
+I_{32}^{H1}(4)=0.1149154885788416,
+}
+\]
+\[
+\boxed{
+\delta_{32,4}^{H1}
+=
+0.04510975942699971
+>
+0.045.}
+\]
+At the comparison cost \(0.045\), the corresponding DGB information side is
+\[
+\frac{C_0}{1+\alpha}
+\left[I_{32}^{H1}(4)+4(0.045)\right]
+=
+0.9985135230073552<1,
+\]
+with numerical margin
+\[
+1-0.9985135230073552
+=
+0.001486476992644814.
+\]
+
+No parameter search beyond the preregistered grid was run. The theorem
+candidate therefore pins the explicit fixed pair \((32,4)\). The decimal
+evaluation is supporting evidence only; an independent semantic/numeric audit
+of this fixed elementary expression remains required before canonical use.
