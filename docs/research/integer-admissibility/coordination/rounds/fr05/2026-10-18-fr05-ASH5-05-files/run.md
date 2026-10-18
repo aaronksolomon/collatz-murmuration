@@ -43,3 +43,20 @@ All ten lower floors are above `870510`, and the minimum is `872085` at ell44. T
 For each ell, Q calculate `r0=max(1,47-ell, ceil((2ell+5Q-29)/3))`, `m=ell+r0`, `H=9+ceil((47+ell)z/u)-ell-Q`, `J=ceil(2**(H+76)/(4*3**m))`, `C=min(48-r0,J)*comb(ell+Q-1,Q)`. Verify M1 predictions: at ell37 Q3, J=7; at ell37 Q4, J=1; at ell38–44 Q3/Q4, J=1; the summed C are 155363 at ell37 and at most193545 at ell38–44. Confirm the source-to-matching exact lower `(7795489819/2176-193545-1528090)/2=4049212059/4352`, its floor and the forced short-join floor `930425-699503=230922`.
 
 A mismatch restricts promotion and is reported as such; agreement is only arithmetic support, not proof of the actual root/image/source inclusion. No parameter expansion beyond ell37–44, Q3–4 is licensed by this preregistration.
+
+### Second audit execution/outcome
+
+Executed the preregistered exact integer/fractional calculations. All eight selected lengths agree with MAPLE5-M1/M2's stated bounds; details:
+
+| ell | Q=3: (r0,m,H,J,source cap) | Q=4: (r0,m,H,J,source cap) | Combined source cap |
+|---:|---|---|---:|
+| 37 | (20,57,19,7,63973) | (22,59,18,1,91390) | 155363 |
+| 38 | (21,59,18,1,9880) | (23,61,17,1,101270) | 111150 |
+| 39 | (22,61,18,1,10660) | (23,62,17,1,111930) | 122590 |
+| 40 | (22,62,17,1,11480) | (24,64,16,1,123410) | 134890 |
+| 41 | (23,64,17,1,12341) | (25,66,16,1,135751) | 148092 |
+| 42 | (24,66,17,1,13244) | (25,67,16,1,148995) | 162239 |
+| 43 | (24,67,16,1,14190) | (26,69,15,1,163185) | 177375 |
+| 44 | (25,69,16,1,15180) | (27,71,15,1,178365) | 193545 |
+
+Exact common lower after Q=3/4 deletion and fresh T=90000 matching: `4049212059/4352`, floor `930425`, at least `930426` actual disjoint matched pairs if the analytic hypotheses hold. Short-join lower `930425-699503=230922`, agreeing with MAPLE5-M2.3. No mismatches. These checks are evidence of arithmetic consistency only; independent semantic review of the image injectivity and whole-matching hypotheses is separate.
