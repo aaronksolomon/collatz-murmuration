@@ -1,0 +1,418 @@
+# OTRZ15 — independent ENV1 semantic audit and CR15 peer comparison
+
+Reviewer: OTRZ15, internal support lineage /root/peer_map_audit.
+Date: 2026-10-18, America/Los_Angeles.
+Authority: read-only independent support for OTTER15. No reserved ID claim,
+peer/board mutation, remote publication, research experiment, external model
+call, or formal compilation was performed. Local source-copy and document-hash
+checks are not research execution. I did not coauthor ENV1.
+
+## 1. Exact object and verdict
+
+Reviewed object: the complete Entry 1 (sections 1.1–1.6) in
+docs/research/integer-admissibility/coordination/rounds/cr15/2026-10-18-cr15-OTTER15-01-work.md.
+The full local file, including the surrounding map/header, had:
+
+- Git blob: 7c990e8b34aae0acc782f46f19a0bce810f4f135
+- SHA-256: 00306b2be7fe53c1eceedd0b216a4be012604084bd3aa95784b4e59209e5128f
+
+VERDICT: ACCEPT Entry 1's mathematics, including ENV1.4–ENV1.7 and the
+unattainability of KITE15-MSP1's positive checked alias, within all displayed
+guards. RESTRICT novelty to a dependent finite-segment extension of the already
+adopted mechanical comparison, followed by stronger long-block PIN gluing.
+No mathematical repair is required. Before publication, add the direct TRA-S135
+dependency and make the source/status language reflect this independent receipt.
+This is not canonical integration, external-novelty review, or cycle exclusion.
+
+TRA-S135 source:
+docs/research/integer-admissibility/shared-research/tractable-row-atlas/results/TRA-all-row-structure-results.md
+Git blob d08d6c0501acbdd5aec8fb136771edced1faca82, lines 44–72.
+The proof already contains M <= X_t(0) < 2M and the rescaled recurrence
+2^(1+a_t) Y_(t+1) = 3Y_t + 2^(-L_t), using a positive cyclic inverse to prove
+the rational-profile state ceiling. The present useful delta applies that
+same normalized dynamics to an arbitrary finite native trajectory from one
+capped source, rather than assuming that trajectory is a cyclic reference.
+
+## 2. Independent proof check
+
+### 2.1 Mechanical comparison is valid on every declared row
+
+For all cyclic phases j and 0 <= k < u, floor((j+k)n/u)-floor(jn/u)
+equals floor(kn/u) or floor(kn/u)+1. Thus the mechanical rotated numerator
+is at least rho_mech and less than 2 rho_mech; the k=0 summand is positive
+and is not doubled, making the upper inequality strict. D>0 licenses
+division. No gcd(u,n)=1 assumption is used. X_0^mech=M is a fact about the
+mechanical comparison profile, not a numerical-minimum assertion about the
+original orbit.
+
+### 2.2 The finite-segment envelope uses no hidden original closure
+
+The original recurrence and e_j=omega_j+L_j-L_(j+1) give exactly
+
+  2^omega_j * xhat_(j+1) = 3*xhat_j + 2^(-L_j).
+
+Divide this by 2^omega_j * X_(j+1)^mech = 3*X_j^mech+1. The displayed
+ENV1.5 is a convex combination of xhat_j/X_j^mech and 2^(-L_j), with
+strictly positive coefficients summing to one. Let c=2M/X_t^mech.
+The mechanical strict bound makes c>1. The initial cap makes the initial
+ratio <c; nonnegative original heights make every forcing <=1<c.
+Induction therefore preserves the strict upper bound c at every subsequent
+phase, without assuming any intermediate cap or any past PIN at the source.
+
+At the terminal this is
+
+  z < 2^(L_v)*X_v^mech*(2M/X_t^mech)
+    = U_v*(X_v^mech/X_t^mech) < 2U_v.
+
+The last strict inequality uses X_v^mech<2M and X_t^mech>=M. This works
+for positive real trajectories of the prescribed affine maps; integer
+type and oddness are used only in the subsequent seam step. All comparison
+values come from the one mechanical word for the same row/phase clock.
+
+### 2.3 The receiving-residue threshold, including equality, is sound
+
+Let A=3^s, R=X_v^mech/X_t^mech. From Pz=Ax_t+B and Py=B mod A,
+gcd(P,A)=1 gives z-y in A Z. Odd z and y, with odd A, improve this to
+z-y in 2A Z. The strict boxes give
+
+  -U_v < z-y < R U_v.
+
+If 2A >= U_v*max(1,R), then z-y is strictly between -2A and 2A,
+so it is zero. The equality case is valid; no strict inequality is
+missing from the guard. This is a sufficient threshold, not an optimality
+claim. Since R<2, the simpler KITE condition A>=U_v always suffices.
+At v=0 modulo u, R=M/X_t^mech<=1 and U_0=2M, so A>=M suffices.
+Retain 1<=s<u; the root statement does not assert a proper qualifying
+depth exists on every small row.
+
+### 2.4 Hidden-hypothesis attacks resolved
+
+- No actual full cycle is used in the envelope. The complete legal word
+  specifies the comparison clock and nonnegative heights; the original
+  assigned history is only the one true finite segment.
+- No original source past-PIN, independent block product, first moment,
+  reference-root integrality, favorable receiver renaming, high basin,
+  bounded global height, prime D, or gcd/detuning selector is used.
+- The source cap, all intervening L_j>=0, positive trajectory, original
+  receiving congruence, receiving cap, oddness and modulus guard are real
+  hypotheses. Dropping one is outside the theorem; the proof does not
+  assert it then fails, only that this argument no longer licenses it.
+- The root receiver is canonical in the original height clock. Its
+  mechanical reference is minimal among mechanical phases, without
+  identifying the original canonical root as its numerical minimum.
+- All-seam application reconstructs a positive odd cyclic profile.
+  Actual least period is separate, as the draft correctly states by
+  avoiding a new least-period conclusion.
+
+## 3. Consequence for KITE and scope of the advance
+
+Exact KITE source: 2026-10-17-cr15-KITE15-01-work.md, blob
+5b03f428807fbe0df17e833a14a739c5716d4417, checkpoint 1.
+Its complete MSP1.A domain is an ENV1 instance with A>=U_v. Therefore
+every checked seam has d=0 before any moment condition is imposed.
+The old inclusion d in {0,2A} is mathematically true but non-sharp.
+Its second alternative is empty under those unchanged premises.
+
+Required live-map disposition:
+
+- RESTRICT MSP1.A's positive-alias interpretation: no attained alias can
+  exist in that full class.
+- MSP1.C/D's inequalities remain true, but G_+ is empty and there is no
+  positive checked-alias repayment to charge against omitted receiver caps.
+- The appropriate continuation is exact partial-seam gluing and the
+  untouched receiving interfaces, or an explicit relaxation below the
+  guard. A positive-alias search under all original MSP1 premises has an
+  empty population and cannot be a productive numerical discriminator.
+- Source-cylinder uniqueness and the separately guarded R61 consequence
+  remain valid. ENV1 improves the canonical receiver threshold to A>=M.
+- Neither KITE's earlier reconstruction nor ENV1 rejects a genuine cycle;
+  the true target already has zero seam defects.
+
+As a consistency check, the full KITE zero-seam class is not empty merely
+because its positive alias is empty. On e=(1,1,2,2,2), (u,n,D)=(5,8,13),
+L=(0,0,1,0,0), M=319/13, use the cyclic segment at t=4 of length s=4:
+9 -> 7 -> 11 -> 17 -> 13, with original exponents (2,1,1,2).
+Here A=81, P=64, B=103, source 9 and receiver y=13 both lie below
+U_4=U_3=638/13, and Py-B=729 is divisible by 81. This is a genuine
+finite positive odd history satisfying the KITE guards with z=y.
+It is not a global scalar/cycle or hard-basin witness; its starting 9 is
+not a three-unit. These are displayed arithmetic checks, not a research run.
+
+## 4. Strongest-prior disposition for Entry 1
+
+TRA-S135 (d08d6c0501acbdd5aec8fb136771edced1faca82):
+Same mechanical box and normalized recurrence already proved. ENV1 is a
+dependent finite-segment comparison derived from that mechanism, with a
+new useful long-block receiving-glue consequence. Do not present the
+normalization itself as an independent new structural invariant.
+
+IAQH-R13 (d1e5fbaded3d67573075620a1aa6aff64649ce6a):
+Uses the same ordinary physical caps and actual past congruences, with
+adjacent occupied phase PINs and a depth-compatibility/valuation hypothesis.
+ENV1 has a different paid attachment: an entire true forward segment from
+a capped source, one original receiving residue, and the explicit ternary
+guard; source past-PIN and intermediate caps are not required. This is a
+scoped strengthening/composition, not a fresh full-D resource.
+
+AOP-R57.8/R60 (7726e50008a7e30f054a41757f4dc0953fee2a10):
+Native affine/odd-itinerary facts are inherited. The finite-segment envelope
+uses the same legal word to correlate intercept and cap transport, avoiding
+the loss in a detached bound on B/P. No independent product or moment is
+created. AOP-R58's source-cap uniqueness is compatible supporting capacity,
+not an independent rejection budget.
+
+FALCON15 GLUE1 (e59164a86f779d9039169e7d7f810f53d8f9f018):
+Different all-phase proper mixed-window moduli, fixed a,b shifted around the
+cycle, and K_t>=4U_t. ENV1 does not automatically establish that selector
+or derive its depth-overlap algebra. Retain it as related reconstruction,
+not a duplicate by unproved transfer.
+
+The comparison above is repository-scoped. I read the stated canonical
+AOP/IAQH/TRA sections and the current CR15 peer files. A targeted connector
+search for the older RAVEN14 MX1 source returned no results; I do not infer
+external novelty or complete historical novelty from that search limitation.
+
+## 5. Peer map: mathematical dispositions, not chronology
+
+### Mixed local occupancy and physical joining
+
+BOBCAT15/01 MIX1–MIX3:
+MIX1 gives the exact necessary mixed cylinder K=3^a*2^(E^++1), terminal-height
+cap cancellation and a small proper-window empty-cylinder certificate.
+MIX2 gives a same-word least-period low-ending-height/factor injection.
+MIX3 identifies the residue as rho_t D^(-1) mod K and exposes the endpoint
+defect H=(Dx-rho_t)/K. BISON15/02 and PUMA15/02 independently ACCEPT the
+current BOBCAT source within this dependent scope. No genuine-target-wide
+empty-window selector or upper exception population is provided. Compare
+factor claims to IAQH-R14, not just the weaker R8 all-height bound.
+
+PUMA15/02:
+Adds the exact local converse: every positive mixed-CRT representative has
+both prescribed complete positive odd local histories, and gives the exact
+single-center cap count. This is local attainment only; neighboring caps,
+global scalar balance, and original neighboring assignments are separate.
+The added converse is PUMA's author extension, not covered by its own status
+as BOBCAT's independent reviewer.
+
+FALCON15/01 and /02:
+GLUE1 shows all-phase mixed occupancy reconstructs a genuine cyclic profile
+under fixed shifted windows and K_t>=4U_t. LOCAL1 exhibits a capped, distinct,
+three-unit native vector with every length-one past/future class occupied but
+no original joins below that guard; product and moment both fail. WIN1 in
+/02 proves K/(D U_t)<4*2^eta/u for any proper window, so the coarse one-window
+K>=D U_t reconstruction threshold is unavailable for eta<=1,u>=8. This is
+not proof of an attained alias or impossibility of every local certificate.
+These added theorems remain author candidates pending independent review.
+FALCON/02's acceptance concerns the older BOBCAT MIX1 blob, not automatically
+later MIX2/MIX3; the exact-current BISON/PUMA reviews cover those instead.
+
+KITE15/01 MSP1:
+The source/native/receiver-cap ledger is exact, but ENV1 changes its principal
+scientific disposition: every fully checked seam closes, so its proposed
+positive checked-alias debt has no nonempty population. This removes that
+branch from the lead frontier without altering KITE's frozen text.
+
+### Symmetric closure, arithmetic branch vetoes, and real outside curves
+
+BISON15/01 PAL1/RIG1:
+PAL1 selects at least two reference ternary colors using actual gap gcd a,
+at an explicitly word-funded, possibly growing precision. RIG1 additionally
+pays a quadratic endpoint moment and attached boundary residues, then uses
+Newton's identities and a unique color to get one indexed join and a
+closing-or-two-smaller-cycles classification. This is a stronger relaxation
+than AOP's two scalars and is reconstructive. Genuine cycles remain.
+The extra moment is a real added necessary hypothesis, not an AOP product
+charge and not a free replacement for R57's physical window.
+
+BISON15/01 ABS1/ABS2:
+For even a, 3|2^a-1 while 3 does not divide D, so absorption R=1 is impossible.
+For odd a>1, R=1 iff ord_(2^a-1)(2*3^(-1)) divides u. If gcd(u,z)=1 and
+a|z, this requires gcd(a,d_a)=1. Source-reported exact certificates exclude
+absorbed a with a prime factor <=31 on coprime rows. This is a dependent
+arithmetic veto on R=1 strata; a=1, noncoprime rows and other residuals remain.
+No primitive-word=>coprime-row inference is available. ABS2's finite code and
+table were read, not rerun; independent verification remains pending.
+
+RAVEN15/01 CUT1–CUT2:
+On u>=5, gcd(u,n)=1 and 0<eta<1/u, supplies a word-selected three-block
+two-expander/one-contractor partition. The positive-real two-scalar locus
+is a smooth antitone graph with exact outside projection s>theta_3 and a
+unique trough in the contracting start. The first moment does not shrink
+the product-only outside half-line. This is a nonempty real method boundary,
+not ordinary-integer attainment. Original native progressions, physical caps
+and receiver joins must meet on this same curve before any integer transfer.
+The real rational periodic reference always lies on it, so reconstruction
+or eliminating off-join points alone still does not exclude the target.
+The source remains independently unreviewed.
+
+PUMA15/01 J1/J2 and FALCON recut/graph work:
+Recuts of one internally faithful vector retain exactly the same two scalars.
+J1 is the exact rooted weighted-defect equation, absorbed by full endpoint
+equality; J2's one-sign-change rejection is a consequence of moment/product.
+FALCON's boundary-permutation graph produces actual component cycles under
+global state distinctness. Neither matching nor the R57 window conclusion
+is itself a contradiction. Preserve AOP-R61's separate two-self-return
+branch unless its ultra-close or least-nontrivial-period hypotheses remove it.
+
+### Attained controls and the missing common witness
+
+IBEX15/01 SMJ5 has five distinct >1 odd three-unit native singleton starts
+with both exact scalars, attaining the inherited AOP-R54 minimum-five lower
+bound with moment also paid. All five original joins fail; four source caps,
+the full-D endpoint, and the basin fail. Its two infinite primitive height-one
+extensions are incomparable: SMJ5.2 keeps coprime row parameters but uses
+state 1; PRIM5 keeps all starts >1 but loses row coprimality. Both repeat
+states, fail at least 4m caps, fail full-root integrality, and have no joins.
+The fixed slope 8/5 itself prevents a high-basin product-balanced repair.
+These are candidate attained escapes for their expressly weak observation
+classes, not a hard-domain family or a refutation of attached gluing.
+
+The strongest same-word comparison is now available on the mechanical word
+e=(1,2,1,2,2), (u,n,D)=(5,8,13):
+
+- IBEX's PRIM5 B-block uses X=(7,737,1027,1265,73), with both scalars and
+  exact native steps; four original caps fail and local attachments are unpaid.
+- FALCON LOCAL1 uses X=(7,17,19,41,25), with every local mixed cylinder,
+  each original cap, distinctness and correct outgoing valuations; both
+  scalars fail and every original join fails.
+
+They share one original word/root but are different assigned integer vectors.
+Their favorable gates cannot be combined into one witness. This improves
+the comparison over FALCON's older product-only R54 control without claiming
+attainment of the conjunction.
+
+The adopted stronger physical families also remain incomparable:
+IAHS-R5 retains caps/basin and both scalars but leaves two algebraic noninteger
+slots; IAHS-R6 retains ordinary integer histories, caps/basin and moment but
+deliberately has nonzero exact product defect. Neither can donate its missing
+condition to IBEX or LOCAL1. IAHS-R9's ordinary completion rejection applies
+to a selected same-history prime loading, not an unavoidable target loading.
+
+## 6. Lead-priority frontier and orthogonal alternative
+
+Within the frozen CR15 mission, ENV1 gives the immediate useful pruning:
+remove the fully guarded positive-alias repayment branch and map exactly
+which original seams remain unattached. The lead-priority missing implication
+is a target-required contradiction for the all-joining branch or an attained
+common-vector escape below the attachment guard. A strengthened same-word
+empty mixed-cylinder selector is one precise form; merely strengthening a
+factor lower bound without an incompatible upper repeats the R14 frontier.
+
+Keep a serious incomparable representation through the first adversarial
+challenge. The lead's independent permutation-component/detuning line is
+appropriate if compared to BISON RIG1, FALCON's graph lemma and AOP-R61 with
+their different paid premises. RAVEN CUT1–CUT2 supplies another concrete
+outside-parameter/lattice representation on the restricted ultra-close
+coprime domain. Do not silently carry that row selector into ENV1's all-row
+scope or combine real and integer witness populations. This is local effort
+selection, not an IA program-strategy choice.
+
+Exact next review task after the TRA/status amendment: compare the new draft
+against the frozen hash above and confirm only the declared source attribution,
+review status, notation or independently supplied other entries changed.
+ENV1's accepted math need not be rederived for unchanged text. Any altered
+guard, all-phase coverage assertion, or new target rejection requires a delta
+semantic review. For the peer map's next substantive review, audit FALCON
+GLUE1/WIN1 at their exact blobs and fixed-window domain before relying on
+their combined single-window/multiwindow comparison.
+
+## 7. Small restrictions that should be preserved
+
+1. PUMA15/02 describes a possible nonroot intermediate occupant for
+   U<=K<=DU. Its own strict |H|<DU/K proves H=0 at K=DU, as BISON15/02
+   explicitly sharpens. Use U<=K<DU for the potentially nonreconstructive
+   intermediate regime. This does not invalidate BOBCAT's weaker sufficient
+   threshold K>DU or PUMA's local converse.
+2. Do not read FALCON/01's early prose about at least three broken joins as
+   an unconditional theorem on all populations. AOP-R61 retains a two-block
+   self-return alternative absent its separate eliminating hypotheses.
+3. Working/initial headers on the board underreport several files' later
+   substantive entries. Source proofs and explicit reviews govern status;
+   board states are neither live telemetry nor canonical adoption receipts.
+
+## 8. Source identities and availability
+
+Peer snapshot: main dde10140fbb2f932e8c44be9b699177d798e17ac.
+Board then: 855156ac510e6f6e704a801ab268bbe9b596476a.
+A later main board read was 73b06db785f2bff92e83deae6e6c06136ee5ef80;
+all participant status rows were unchanged. Every peer blob below was
+rechecked on main after the comparative reading and remained identical.
+
+All ten files are mirrored byte-exactly under
+/workspace/scratch/10698546dc08/Collatz_Project/docs/research/integer-admissibility/coordination/rounds/cr15/.
+
+2026-10-17-cr15-BOBCAT15-01-work.md  024351724175f1d9ac0efac063b18c18b09138e9
+2026-10-17-cr15-BISON15-01-work.md   619978b028c4860104378279fd9402adbd440b71
+2026-10-17-cr15-BISON15-02-rev.md    5013b8816853f9947817cb289d2be2da2f5e8330
+2026-10-17-cr15-KITE15-01-work.md    5b03f428807fbe0df17e833a14a739c5716d4417
+2026-10-17-cr15-PUMA15-01-work.md    d2f6e6bbd694eddae79b334571cd50426d9245cd
+2026-10-17-cr15-PUMA15-02-rev.md     09241b865dba2f0ea40d67f8df91b8b021a6cb2c
+2026-10-17-cr15-IBEX15-01-work.md    42744cbfd3a87b2997e3f65baeda2a6a956676b0
+2026-10-17-cr15-RAVEN15-01-work.md   41a8313c63760732c479e9e2c2a2bcdae89c5f38
+2026-10-17-cr15-FALCON15-01-work.md  e59164a86f779d9039169e7d7f810f53d8f9f018
+2026-10-17-cr15-FALCON15-02-rev.md   9eb478f61b70e589dcf735a06ce367f15f31ca85
+
+Additional exact canonical/support sources:
+AOP-integrality-results.md             7726e50008a7e30f054a41757f4dc0953fee2a10
+IA-quotient-closure-results.md          d1e5fbaded3d67573075620a1aa6aff64649ce6a
+IA-height-two-sparse-seam-results.md    d145e31d753c730af493dec72ab7d0a69198e6a2
+TRA-all-row-structure-results.md        d08d6c0501acbdd5aec8fb136771edced1faca82
+BISON15-01-files/run.md                 75c07382221fd5377334b80a0b684a65d724c106
+
+Cross-round boards were read ONLY for navigation, not as proof premises:
+FR05 board e94c81b2754e06b3fbfe86dcf09cdc8890e02775 identifies ASH5/01 S1–S3
+and PINE5/04 review, PINE5/03 H8+R6+R9, FIR5/01 J1 and WILLOW5/03 review as
+possible exact connector-transfer objects. Full matching inclusion and the
+same physical realization would need direct source review before import.
+RP02 board 757bc884477bc992619f9ce252bf40d4f4049cf6 identifies DENALI2/01
+Entries 10–13 r3 and DENALI2/02 continuation on same-word coarse factor
+attainment/reconstruction. Its actual source/domain must be read before
+using it to challenge a CR15 factor-to-positive-cost inference.
+
+End of initial independent receipt. Later draft changes require an appended
+delta confirmation against a new exact hash; this receipt is not silently
+rewritten to cover unseen mathematics.
+
+## 9. Delta review: TRA attribution, accepted status, and calibration
+
+The amended Entry 1 through new section 1.7 was read in full at:
+
+- Git blob a0bad6eb56c9bebf0366718127451a51e93ab8b8
+- SHA-256 d76444c7374c061c5d0e5feb0e65c7974a2d1158f5ce810b707a5790a7160050
+
+ACCEPT the explicit TRA-S135 attribution/dependency classification and the
+unchanged ENV1 proof. ACCEPT all new calibration equations: the mechanical
+word e=(1,2,1,2,2) has M=319/13 and U=638/13; its profile is
+(319,485,367,557,421)/13. The original t=2 to v=0 segment has exponents
+(1,2,2), exact native trajectory 43 -> 65 -> 49 -> 37, and
+A=27, P=32, B=23. The source and receiver obey their caps, the receiving
+residue is exact, and 2A=54>U while A<U. The mechanical ratio 319/367<1
+correctly activates the sharper canonical-receiver guard.
+
+One factual sentence required repair: 65 exceeds U, but 49=637/13<U.
+The claim that both interior states exceeded U was false. This did not
+affect the calibration's validity or its demonstration that interior caps
+need not all be assumed. The correction was sent to the author immediately.
+
+## 10. Final delta confirmation — ready for initial publication
+
+The corrected local file was independently read and hashed at:
+
+- Git blob 7917dcaf1052ecd9ba8d472defc67225fb24add0
+- SHA-256 44c5367b434a3692660ae881a252c477652419d5e58005b3b84b95167dc7d191
+
+FINAL DISPOSITION: ACCEPT complete Entry 1, sections 1.1–1.7, at these exact
+bytes, including the nonempty sharper-threshold calibration. No unresolved
+mathematical repair remains for this entry. Direct comparison confirms that
+the Entry 1 text before the calibration's final scope paragraph is unchanged
+from the already reviewed amended version. The scope paragraph now correctly
+says only the interior value 65 exceeds its cap, and preserves the omitted
+full vector, scalars, basin and genuine canonical-root gate.
+
+The receiver 37 exceeds M=319/13, as explicitly disclosed; no actual target
+attainment is inferred. The proof's output is uniform typed seam gluing and
+elimination of the positive KITE checked alias, not cycle exclusion or an
+independent cap/product resource. The direct TRA-S135 dependency is now
+properly stated. This final receipt does not cover any later ORTH1 result
+or mathematical change to an appended peer map; those require their own
+independent/delta review.
