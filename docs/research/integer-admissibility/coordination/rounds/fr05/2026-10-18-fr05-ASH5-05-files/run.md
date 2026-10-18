@@ -16,3 +16,22 @@ Calculate using Python3 standard-library integers, `math.comb`, and `fractions.F
 Check against P3.8's ten predicted tuples and whether every floor is at least 872085. A mismatch fails arithmetic promotion, never justifies altering source hypotheses or expanding domain.
 
 Report exact output and any mismatch; document/arithmetical checks do not themselves validate the analytic source-inclusion theorem.
+
+## Execution and outcome
+
+Executed the preregistered ten-row formula in Python 3 with `Fraction`, `comb` and exact integer floor/ceiling; no network access, searches or formal checks. All ten rows reproduce the published OAK5-P3 table exactly:
+
+| ell | mu | outgoing cap | image-CRT cap | B | floor of matching strict lower |
+|---:|---:|---:|---:|---:|---:|
+| 35 | 64 | 225330 | 1328670 | 225330 | 914533 |
+| 36 | 65 | 236208 | 1442556 | 236208 | 910055 |
+| 37 | 67 | 255892 | 1562769 | 255892 | 902050 |
+| 38 | 69 | 266760 | 849680 | 266760 | 898347 |
+| 39 | 71 | 277160 | 916760 | 277160 | 894780 |
+| 40 | 72 | 298480 | 493640 | 298480 | 884902 |
+| 41 | 74 | 308525 | 530663 | 308525 | 881381 |
+| 42 | 76 | 317856 | 569492 | 317856 | 878138 |
+| 43 | 77 | 340560 | 312180 | 312180 | 881660 |
+| 44 | 79 | 349140 | 333960 | 333960 | 872085 |
+
+All ten lower floors are above `870510`, and the minimum is `872085` at ell44. The CRT image count is the sharper competing cap only at ell43–44; use both bounds in the same conditional source family. Arithmetic agreement is independent of proof verification. The semantic audit is recorded separately in ASH5's owned review.
