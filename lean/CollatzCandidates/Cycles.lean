@@ -327,7 +327,7 @@ theorem Path.of_divisible_split (a : ExponentWord) :
             change 3 * (numerator ((e :: a) ++ b) : ℤ) +
                 determinant ((e :: a) ++ b) =
                   determinant ((e :: a) ++ b) * (3 * x + 1)
-            rw [← hx]
+            rw [hx]
             ring
       have hz' : determinant ((e :: a) ++ b) * z =
           (numerator (b ++ (e :: a)) : ℤ) := by
