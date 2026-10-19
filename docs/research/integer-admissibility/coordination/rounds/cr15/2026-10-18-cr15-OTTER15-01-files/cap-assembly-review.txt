@@ -1,0 +1,270 @@
+OTRZ15 independent assembly review: OTTER15/01 Entry 5, CAP1
+Date: 2026-10-18. Analytic semantic review; no experiment, formal execution,
+remote write, board mutation or peer-file edit.
+
+Reviewer independence: OTRZ15 did not construct CAP1.1--CAP1.6, the CUT3
+source, or BISON's cap-margin source. OTTER15 constructed CAP1.2--CAP1.5;
+OTRY15 independently reviewed that base and then proposed the separate
+CAP1.6 length refinement. This receipt independently reviews the full
+assembled statement, including OTRY15's added refinement.
+
+1. Exact bytes and source pins
+
+Reviewed file:
+  docs/research/integer-admissibility/coordination/rounds/cr15/
+  2026-10-18-cr15-OTTER15-01-work.md
+Local root: /workspace/scratch/10698546dc08/Collatz_Project/
+  Full Git blob bde64a7df82e22d9324325f3a119007edeaed469.
+  Full SHA256 5a3efb4d9d7b0bc62851da581efb0ae1f1ab8f794c8538add26d36c585890572.
+  Exact suffix beginning "## Entry 5" SHA256
+    e790845682711d5a3f9663019ded6826464b999f67cd3d1d8adcc5da98b72324.
+  At inspection Entry 5 was the final entry, lines 861 onward.
+The entire Entry 5 was read, together with its inherited Entry 1 domain.
+These byte identities were independently recomputed. Later entries, if
+appended, are outside this receipt; a future delta can delimit at Entry 6.
+
+Direct source copies independently read and rehashed:
+  /tmp/otter15-new-scalar-sources/2026-10-18-cr15-RAVEN15-02-work.md
+    Git blob 6d83a8f1bedf981fa4156924a372057a169740b9.
+    SHA256 3237144cbafe4595b0541a97e4b63d62c0b4207ed1ce0db955b3dc25225cee45.
+  /tmp/otter15-new-scalar-sources/2026-10-18-cr15-BISON15-04-work.md
+    Git blob 7a04f665677b60f7593d7e53af2c0bb3e77a4f9d.
+    SHA256 de48acb14fa454bd79567930c40a92993a1600d2f714e74617afafef6fc06ff0.
+Their repository paths are the same CR15 folder plus the respective
+basenames. RAVEN's full CUT3 argument, rational test and calibration were
+read; BISON Section 2 was independently checked. The unrelated BISON family
+and collar claims are not premises adopted by this receipt.
+
+The selected-cut interface was also checked directly in CR15 source
+2026-10-17-cr15-RAVEN15-01-work.md, CUT1a:
+  Git blob 41a8313c63760732c479e9e2c2a2bcdae89c5f38.
+  SHA256 dc8910d3997a99ad88354e7f914b19bbb5ba6582f33fa9770fa748559e1016f8.
+
+Prior constructor/reviewer ledger read:
+  /tmp/otter15-cap-projection-review.txt
+    Git blob 4a88661f6fb9da68cea2c5f7effc69a5e52089a4.
+    SHA256 9d2dc37c150c77839cf3d0ac2dcf6782b44f36e06bbdc261e8c35c9a76a0f790.
+Its Sections 1--9 record OTRY15's independent base review; Section 10 is
+OTRY15's proposed length refinement, not that agent's independent review
+of its own addition. No source-order or first-discovery inference is made.
+
+2. Verdict and exact quantifiers
+
+ACCEPT Entry 5 as assembled, including CAP1.1--CAP1.6 and its conditional
+target interpretation. No mandatory mathematical correction was found.
+The pending-review header can be updated to record this acceptance, with
+the resulting bytes treated as a separately pinned editorial delta.
+
+The population is one original canonical positive exponent word with
+u>=2, u<n<2u, D=2^n-3^u>0, L_j=floor(jn/u)-E_j>=0, and a selected
+partition into three nonempty original consecutive blocks. The maps must
+have two expanding multipliers and one contracting multiplier, as stated.
+The tested relaxation pays exactly two scalars on the same three-block
+vector, the contracting block's complete native positive odd history, and
+its one strict original SOURCE cap. The other two sources are free positive
+reals carrying the prescribed affine word maps.
+
+Nonfiring means this particular mixed relaxation has a feasible completion.
+For each word/cut a completion may be chosen separately. It does not say
+every prescribed numerical choice of the two outside sources completes,
+or that witnesses for different cuts agree on one common global vector.
+No extra interior cap, free-source cap, free-source integrality, three-unit
+condition, basin, distinctness, root window or original receiver join is
+being paid. The assembly explicitly preserves these omissions.
+
+3. ACCEPT: exact CUT3 source and distinct projection
+
+At fixed contracting value v, positive moment gives R+S=t>0. With
+lambda=R/t, alpha=A/t, gamma=G/t the variable product factor is
+  1 + alpha(1+gamma)/lambda + gamma(1+alpha)/(1-lambda).
+Its second derivative is strictly positive on (0,1), and both boundary
+limits are infinite. Its unique minimum is
+  1 + (sqrt(alpha(1+gamma))+sqrt(gamma(1+alpha)))^2.
+This reproduces CAP1.1. Each positive coefficient decreases strictly with
+v and so does the positive prefactor. Thus Psi decreases continuously
+from infinity to C<1. A target product of one has zero, one or two ordered
+expanding-source completions according as Psi is above, equal to or below
+one. In particular the exact contracting projection is [v_star,infinity),
+including its endpoint.
+
+The product-only threshold is strict: c1*c3*F2(v)<1 is necessary and
+sufficient when r,s range freely over positive reals. At the attained joint
+endpoint, F1(r)>c1 and F3(s)>c3 imply v_star>theta2, so its projection is
+strictly narrower. CUT3's rational test is exactly Z>=0 and
+Z^2>=4AG(t+A)(t+G); the initial sign test cannot be omitted. The assembly
+retains it. REAL1 leaves a different pair of coordinates free and therefore
+does not absorb or contradict this contracting-source projection.
+
+CUT3.C's rejection predicate is precisely: the contractor's strict-capped
+native class is empty, or its maximum lies below v_star. At equality
+v_max=v_star it does not reject. This agrees with the source's split
+moment-floor/Psi formulation, since v_star>B/a2.
+
+The five-step source certificate is also correct. Its three actual maps
+are (3/2,1/2), (9/16,7/16), (9/8,5/8), the cap is 638/13, and native
+contractor values below it are exactly 1 and 33. The first gives negative
+t; the second gives 4r+s=103 and product
+  (171/176)(1+1/(3r))(1+5/(9s)).
+CUT3.21's reciprocal lower bound exceeds 5/171, proving product>1. For
+the calibration (31,33,4465/147), the three ratios 47/31, 19/33,
+1023/893 multiply to one because 1023=31*33 and 893=47*19. Its moment
+is 16-14+650/147=944/147>0. All displayed values are below the original
+cap. The third block is real, whereas the first two are native integers;
+the assembly does not convert this into an all-native or hard-basin witness.
+
+4. ACCEPT: original rational profile and all-height cap margin
+
+For any such original word, D>0 gives its unique positive rational periodic
+profile q. The canonical inequality E_j<=m_j compares its positive root
+numerator term by term with the mechanical numerator, proving q0<=M.
+Normalizing h_j=2^(-L_j)q_j gives exactly
+  2^(m_(j+1)-m_j) h_(j+1) = 3h_j + 2^(-L_j).
+Since L_j>=0, comparison with the mechanical recurrence yields
+h_j<=X_j^mech at all original phases. This uses neither integer admission
+nor a height ceiling.
+
+The rotated mechanical numerator formula holds also across the root:
+  D X_j^mech = sum_(k=0)^(u-1) 2^(m_(j+k)-m_j) 3^(u-1-k).
+For every j,k, floor((j+k)n/u)-floor(jn/u) is either m_k or m_k+1.
+All terms of 2DM-DX_j^mech are therefore nonnegative, and the k=0 term
+is exactly 3^(u-1). Consequently
+  U_j-q_j >= 2^L_j(2M-X_j^mech)
+           >= 2^L_j*3^(u-1)/D
+           = 2^L_j/[3(2^epsilon-1)] > 0.
+This confirms CAP1.2 at all original heights and without any coprimality,
+determinant-primality or detuning-rate premise beyond the inherited domain.
+
+BISON15/04 Section 2 already displays this normalized comparison and the
+exact k=0 margin calculation. It drops the factor 2^L_j for its family
+bound. Retaining that factor and removing family assumptions unused in
+the calculation is an extraction of that written proof. The assembly
+accurately credits it; the claimed new use is its composition with CUT3's
+native contracting projection, not a new cap or conservation resource.
+
+5. ACCEPT: native converse and strict/equality rounding
+
+The same original rational profile closes the three original block seams,
+so telescoping supplies both moment and product on one positive-real
+vector. Hence q_v>=v_star. This is a real feasibility witness and assumes
+no ordinary-integer cycle.
+
+For the prescribed contracting word, A2*v+B2 == P2 (mod 2P2) is one odd
+source class modulo W=2P2=2^(N2+1). Its full congruence implies all prefix
+states are odd integers with the exact positive exponents; positivity of
+the source and affine maps makes the entire history positive. Removing
+multiples of three would change this native class and is not permitted here.
+
+Choose v_nat=v0+W*ceil((q_v-v0)/W). Then
+  q_v <= v_nat < q_v+W.
+If W<=U_v-q_v, this representative is positive, native, strictly below
+U_v, and at least v_star. Therefore the capped native set is nonempty and
+v_max>=v_nat>=v_star. Both possible CUT3.C rejection branches are blocked.
+When W=U_v-q_v the last cap is still STRICT, since the progression distance
+is strictly less than W. When q_v is itself native, the selected distance
+is zero and causes no problem.
+
+Thus firing implies W>U_v-q_v, strictly, and CAP1.4 follows. The condition
+is only necessary: the progression can intersect [v_star,U_v) even when
+W>U_v-q_v. Any other native or cap gates would define a stronger population
+and are not supplied by the free positive-real completion.
+
+6. ACCEPT: exponent-sum and odd-step-length consequences
+
+For 0<epsilon<=1, convexity on [0,1] gives 2^epsilon-1<=epsilon. Combining
+with the strict contrapositive above proves CAP1.5 on 0<epsilon<1/u.
+For each fixed exponent-sum bound N_bound, every selected cut with
+N2<=N_bound is nonfiring once u>=3*2^(N_bound+1). This conclusion is
+uniform over legal original words and their two complementary blocks.
+
+The stronger CAP1.6 uses the exact original height identity. Extend m,E
+AFFINE-periodically by m_(j+u)=m_j+n and E_(j+u)=E_j+n; extend L and q
+periodically. For w=v+ell, including w>=u,
+  N2 = E_w-E_v = (m_w-m_v)+L_v-L_w.
+As L_w>=0,
+  W/2^L_v = 2^(m_w-m_v-L_w+1)
+          <= 2^(m_w-m_v+1)
+          < 4*3^ell*2^(ell*epsilon/u).
+The strict floor bound is valid even at a root endpoint:
+  m_w-m_v = ell*n/u + frac(v*n/u)-frac(w*n/u) < ell*n/u+1.
+No alphabet or height bound was used. The source-height factor is canceled
+on the same original segment; there is no change of root or physical cap.
+
+Combining with W/2^L_v>1/[3(2^epsilon-1)] proves exactly
+  12(2^epsilon-1)*3^ell*2^(ell*epsilon/u)>1.
+This is the correctly strict necessary firing condition CAP1.6. In the
+ultra-close regime it implies
+  3^ell > u/[12*2^(ell*epsilon/u)] > u/[12*2^epsilon],
+because the other two blocks are nonempty and thus 1<=ell<=u-2<u.
+
+One explicit quantifier form is: for every fixed positive integer K,
+for every legal row with 0<epsilon<1/u and u>=24*3^K, every selected
+CUT3 cut whose contracting odd-step length ell<=K is nonfiring. Indeed
+2^epsilon<2, so firing would imply
+  3^ell > u/(12*2^epsilon) > u/24 >= 3^K >= 3^ell,
+a contradiction. Equality at the proposed u cutoff is safe. This proves
+the claimed no-bounded-length conclusion even when individual exponents
+and physical heights are allowed to grow without a bound.
+
+The conclusion concerns each exact CUT3.C relaxation. It is not a claim
+that arbitrary simultaneous intersections of several cuts' stronger native
+constraints have a common feasible vector, nor that every bounded-length
+integer/cap method is nonrejecting.
+
+7. Target, prior interpretation and next discriminator
+
+Every actual positive odd cycle realizing the selected word would equal
+its unique rational periodic profile and supply the paid native source,
+cap and two scalars. This proves the stated conditional target containment.
+RAVEN15/01 CUT1a supplies the sign-pattern selector only under its own
+u>=5, u<n<2u, gcd(u,n)=1, 0<epsilon<1/u hypotheses; its argument was also
+read and checked for this interface. It selects a sign pattern, not a
+contractor satisfying the separate firing inequality. CAP1 does not assume
+or supply the missing firing selector and does not contradict the exact
+five-step rejection.
+
+RESTRICT any reuse to the explicit mixed relaxation and inherited canonical
+domain above. No target exclusion, all-native scalar-balanced adversary,
+free numerical-root cap, three-unit requirement or hard basin follows.
+The existing stronger AOP-R60 gate system can still exclude words on which
+this one-native projection is nonfiring. Likewise, checking all short cuts
+separately is weaker than demanding one common vector satisfy all their
+native constraints at once.
+
+Exact productive next task: take growing ORIGINAL contracting segments
+that survive CAP1.4 and CAP1.6, or explicitly retain a second native source
+coordinate with its licensed cap on the same scalar vector; then compare
+the resulting projection to AOP-R60 and supply a target-required selector.
+Large exponent sum alone cannot rescue a bounded odd-step length on
+arbitrarily large ultra-close rows, because the original source-height
+factor cancels. Passing any CAP1 necessary inequality is not a rejection.
+
+Final disposition: ACCEPT the full assembled mathematics and its stated
+scope at the pinned Entry 5 bytes. Constructor/reviewer separation is intact.
+
+8. Final Entry 5 editorial and explicit-corollary delta, 2026-10-19 UTC
+
+Reviewed full-file Git blob 056c624ea8a07bd07515ce270bf05551173ee824,
+full SHA256 5b36a05850c7e23bfb206f5dc46a3ba1ba775bf1d43e0ec2228796841159e58d.
+The exact Entry 5 slice, beginning at "## Entry 5" and ending immediately
+before "## Entry 6", has SHA256
+0149edf788b3b92e5d533d6e237e710d2e47bb823166bb0faf470f677817adc1.
+
+ACCEPT this final Entry 5 delta independently of the later map's status.
+The changes are the accurate accepted-review header, the explicit fixed-K
+corollary already proved in Section 6 of this receipt, and one separator
+newline before Entry 6. Reversing exactly those changes reproduces the
+previously accepted Entry 5 SHA256
+e790845682711d5a3f9663019ded6826464b999f67cd3d1d8adcc5da98b72324.
+Thus no other mathematical text changed.
+
+The new corollary preserves all strict and weak endpoints: for ell<=K,
+u>=24*3^K and 0<epsilon<1/u, firing would imply
+3^ell>u/(12*2^epsilon)>u/24>=3^K>=3^ell. The contradiction is valid
+also at equality in the row cutoff. Its added per-cut qualifier is exact:
+each cut may use a different mixed completion, and no common intersection
+of multiple cuts' native constraints is asserted. The text accurately
+records OTRZ15's independently checked quantified consequence and OTTER15's
+separate check. No new target or native/cap/basin hypothesis is introduced.
+
+This delta receipt accepts Entry 5 only. Entries 6--7 receive their own
+separate assembly review and are not prerequisites for publishing CAP1.
