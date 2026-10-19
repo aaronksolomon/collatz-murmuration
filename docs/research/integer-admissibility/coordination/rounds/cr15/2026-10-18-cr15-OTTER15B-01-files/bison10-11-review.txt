@@ -1,0 +1,345 @@
+OTBS2 — FOCUSED INTERNAL SEMANTIC AUDIT OF BISON15/10--11
+2026-10-19 UTC; advisory to OTTER15B
+
+Reviewer: internal support OTBS2, /root/orthogonal_arithmetic.
+No external write, CR15 identity claim, peer-file edit, research computation,
+or Lean was performed. This is an internal scoped review recommendation,
+not a canonical adoption or an edit to the peers' public review statuses.
+The prior RTD-R7 review receipt remains frozen and unchanged.
+
+EXACT REMOTE SOURCES READ
+
+Repository: aaronksolomon/Collatz_Project.
+Directory: docs/research/integer-admissibility/coordination/rounds/cr15/.
+The following were fetched from main during this review on 2026-10-19:
+
+  BISON15/10 UNILOSS1
+  2026-10-18-cr15-BISON15-10-work.md
+  Git blob 02c3667931e9f2a2f01a9190bd127bf5cbc49631
+
+  BISON15/11 LAB1--2
+  2026-10-18-cr15-BISON15-11-work.md
+  Git blob 2e34b46fd58520f147e0fc9fe0a5b749970c1829
+
+  BISON15/09, with LOSS1 checked as the direct native-prefix prerequisite
+  2026-10-18-cr15-BISON15-09-work.md
+  Git blob ce3d41c42b20e72bd7d59b313a9f6e3aacab57f3
+
+  OTTER15/01 CAP1.2, exact general phase-cap margin and proof
+  2026-10-18-cr15-OTTER15-01-work.md
+  Git blob ae7a1094ea625d9ae509f6c48671564f612ee47c
+
+Adopted AOP-R56/R59/R60/R61 were checked in
+docs/research/integer-admissibility/direct-exclusion/actual-orbit-packing/
+results/AOP-integrality-results.md,
+authoritative blob 7726e50008a7e30f054a41757f4dc0953fee2a10.
+This blob was independently fetched and matched to the local mirror during
+the preceding R7 review. The relevant sections were reread for this audit.
+
+The contemporaneous role board was fetched at blob
+f0ac46d4591b0812b091a8d9dd5efd3e3e05f2bb. Its combined BISON09--12 status
+must not be read as giving BISON10 alone the root-origin conclusion of
+BISON12. ROOTLOSS1 in BISON12 is outside this focused receipt.
+
+RECOMMENDATIONS
+
+UNILOSS1: ACCEPT the displayed mathematical attainment at its exact
+all-binary-height-at-most-two upper-convergent word domain. The selected
+actual itinerary begins at a NONROOT source i. The canonical assigned
+root x_0 is fixed below q_0 and is not joined to that actual start.
+
+LAB1: ACCEPT the identical-complete-map, fixed-outside scalar classification
+and the at-most-one distinctly labelled ordered integer candidate. Its
+admission conclusion must retain every native and original phase test.
+
+LAB2: ACCEPT the at-most-one integer parameter conclusion on BISON10's
+one frozen outside line. RESTRICT the branch prose to: at most one of the
+two SELECTED continuation classes contains an exact root; an existing root
+may lie in neither. Those two classes are not generally exhaustive.
+
+Strongest-prior recommendation: LAB2's uniqueness is already implied by
+BISON10's own unit-derivative polynomial calculation, not just by the new
+exchange argument. LAB1 is an explicit label-filter corollary of adopted
+AOP-R56/R59. Neither result supplies exact-product attainment or exclusion
+over variable outside histories or a generic target-covered word union.
+
+1. UNILOSS1 — EXACT WORD DOMAIN AND PHYSICAL INPUTS
+
+The source is every sufficiently large reduced upper continued-fraction
+convergent n/u>log2(3), with 0<eta<1/u, and EVERY canonically rooted
+binary exponent word e_j in {1,2} with L_j=floor(jn/u)-E_j in {0,1,2}.
+It does not require the R2-good factor-rich conditions, determinant
+primality, or endpoint nonintegrality. The mechanical word supplies
+nonemptiness; coprimality gives primitiveness. Both exponent populations
+are linear, and the binary gap alphabet has a=1. Factor-rich R2-good
+words are included when independently supplied on these rows.
+
+The displayed lower bounds are correct. The mechanical numerator has
+each summand at least 3^(u-1)/2. Since 2^eta-1<=eta<1/u,
+M>=u/[6(2^eta-1)]>u^2/6. Heights at most two give q_0>=M/4.
+The positive original affine prefix gives
+q_v>=3^v q_0/2^E_v>=2^(-eta v/u)q_0>q_0/2,
+so q_v>u^2/48. The independently read CAP1.2 proof supplies
+U_v-q_v>=2^L_v/[3(2^eta-1)]>u/3. The canonical root satisfies
+q_0<=M, with equality allowed; this is why a nearest root strictly
+below q_0 is used instead of assuming a positive root headroom.
+
+CAP1.2 itself uses the normalized original recurrence, comparison with
+the same mechanical profile, and the positive k=0 term in
+2*rho_mech-rho_mech_rotated. Its domain does include these arbitrary
+nonnegative-height words. No factor-complexity or integer endpoint premise
+is required for this cap bound.
+
+2. UNILOSS1 — THE ALL-WORD TWO-COLOR SELECTOR
+
+The proof that two different incoming colors can be found at exponent-two
+sources off the root is correct and uniform. Six consecutive ones would
+raise L by at least floor(6n/u)-6>=3, contradicting its range {0,1,2}.
+With R one-runs, R>=N_1/5, and there are R occurrences of 1->2.
+There are N_2-R>=N_2-N_1=(2log2(3)-3+o(1))u occurrences of 2->2.
+Both supplies are linear, so two distinct nonroot phases i,j can be
+chosen. In fact the canonical root exponent is one, but the proof's
+more conservative root exclusions cause no problem.
+
+The rational recurrence modulo three gives q_i=2 and q_j=1 modulo
+three, according to the actual preceding exponents one and two.
+These are original phase attachments on the selected word, not freely
+assigned colors. This is a target-covered selector within the stated
+WORD class. It does not attach the constructed nonroot path to the
+constructed canonical root, nor impose any target membership on the
+subsequently chosen nonreference integer vector.
+
+3. UNILOSS1 — ORDINARY BASELINE, MOMENT, AND PRODUCT DIGITS
+
+The complete one-step native classes are 3 modulo four for exponent one
+and 1 modulo eight for exponent two. D is prime to six, so the original
+q_v has well-defined ternary residues. The nearest combined class point
+has error at most 2B or 4B off the root. The greatest class point strictly
+below q_0 has positive displacement from q_0 at most W_0 B. Positivity
+and the basin follow from q_v of order at least u^2 versus errors of
+order u. This construction remains available if q_0 happens to be an
+ordinary integer: it deliberately takes a different root below it.
+
+Every native terminal matches the next reference modulo B. Thus the
+ordinary moment is divisible by B; every source and terminal is odd,
+so it is divisible by 2B. The real error estimate gives
+|mu_0|<=(u+1)B. Reserving i,j and root zero still leaves more than
+(u+1)/2 exponent-two correction slots eventually. Their shifts 8B a_v,
+a_v in {-1,0,1}, change moment by -2B a_v and realize every required
+integer sum. This pays the exact moment on one ordinary indexed baseline.
+
+The reserved sources remain at their original nearest centers. Moving
+x_i(t)=x_i(0)+8Bt, x_j(t)=x_j(0)-8Bt preserves the moment and all
+original native/PIN classes, while their successors move by +/-6Bt.
+With the SAME fixed outside products C_x,C_y, F(t) is the displayed
+quadratic integer product defect. Since B=3^h divides F(0), G=F/B
+is an integer polynomial. Its quadratic coefficient is divisible by
+three and its linear coefficient is
+-8 C_x(x_j-x_i) modulo three, a unit. Therefore G is nonzero and
+has one root class modulo 3^m, obtained by exact one-digit lifting.
+This is a finite product congruence, not exact product equality.
+
+4. UNILOSS1 — NATIVE CRT BRANCHES AND ALL CAPS
+
+LOSS1 is correct as an elementary form of AOP-R60: two positive odd
+starts share s native exponents exactly when their difference is a
+multiple of 2^(E_s+1). Its proof uses the same affine prefix and odd
+terminal, and its converse checks every intermediate odd state. No
+global cycle or assigned join is presumed.
+
+In BISON10, exponent e_i=2 is already fixed, and the step 8B makes
+the parameter traverse exactly the native classes modulo 2^(E_s-2).
+The r-step class has 2^(e_(i+r)) lifts to H=2^(E_(r+1)-2).
+One lift follows r+1 exponents; any other chosen lift follows r and
+fails the next valuation. CRT with the unique product class modulo
+3^m gives two different parameter classes modulo H3^m. The centered
+representative and its two neighbors have |t|<=3H3^m/2. At most two
+roots of nonzero F can occur, so one of each triple has F!=0. The two
+selected vectors are distinct and have exactly the same frozen outside
+baseline and the same assigned canonical root.
+
+The source error bound 4*2^E*B*3^m<=u/2^15 is correct, including
+the reserved nearest errors and all distributed moment corrections.
+Each assigned native terminal amplifies by at most 3/2. Heights at
+most two give inverse-past amplification below 16 and forward-prefix
+amplification below eight. Thus past errors are below u/2048 and
+actual followed-prefix errors below u/4096, both far below the
+original u/3 cap headroom. The one-sided assigned root is unchanged,
+so x_0<q_0<=M remains exact without an assumed root margin.
+
+Every center's h-1-step past is an ordinary odd connected history.
+At backward depth s it retains h-s>=1 ternary digits, paying the
+oldest three-unit guard. Its capped values need not agree with other
+centers' histories or other assigned coordinates. In the first-loss
+branch the actual reached source after r steps is capped; no cap
+after its wrong transition is asserted. In the survival branch the
+output after r+1 correct steps is also capped.
+
+The maximal h gives
+u/(3*2^(17+E))<3^(h+m)<=u/2^(17+E),
+with h=log3 u-o(log u) and 3^(h+m)=u^(1-o(1)). This is a sufficient
+constructive CRT/physical-error budget for the selected family. It is
+not a necessary tradeoff for every admitted integer or for a genuine
+cycle. Increasing m reallocates the available depth against h and E;
+the construction does not claim a new independent scalar law.
+
+5. UNILOSS1 — EXACT PAID AND UNPAID GATES
+
+Paid together: one original word; a common frozen canonical assigned
+root across branches; all assigned native one-step types; ordinary odd
+three-unit sources and terminals; original caps and basin; all-center
+growing ternary pins with separately genuine capped pasts; exact first
+moment; nonzero finite product congruence; and a controlled deterministic
+prefix from one selected NONROOT integer x_i.
+
+Not paid: a true indexed path from x_0 to x_i; a root-origin first-loss
+statement; a true assigned receiver block corresponding to the actual
+future; prescribed locations or a density-one set of assigned true joins;
+global assigned-state distinctness; R53 signed-mass compensation; global
+overlap of the reconstructed pasts; exact product; or endpoint attachment.
+The wrong exponent's exact value is not specified, only its disagreement
+with the prescribed next exponent. BISON12's root-origin statement is
+separate and is not imported into BISON10 by the combined board row.
+
+At least two false assigned joins follow correctly: all joins would
+give the unique rational periodic profile q, contradicting x_0<q_0;
+one false join is impossible with exact moment. This is a property of
+the selected vector, distinct from its actual nonroot first-loss outcome.
+
+Target containment needs precise wording. The underlying WORD population
+is not chosen by endpoint nonattainment, and the relaxed necessary native,
+cap, PIN, moment and finite-product predicates can contain genuine targets.
+But the selected fixed-root fiber x_0<q_0, the nonzero product defect,
+false joins and chosen first loss are NOT target-required properties.
+In particular every fully joined same-word target has x_0=q_0.
+Any prose calling the selected nonreference fiber target-containing must
+be restricted to the relaxation with those deliberate witness properties
+removed. The source generally acknowledges this distinction elsewhere.
+
+6. LAB1 — EXACT IDENTICAL-MAP SCALAR CLASSIFICATION
+
+For two identical COMPLETE ordered native blocks with map (Av+B)/P,
+the exact fixed outside moment gives
+S=x+z=-(2B+P T_out)/(A-P).
+Here A!=P because the positive powers of three and two cannot agree.
+The exact fixed outside product expands to
+K xz=C_y B(AS+B), K=P^2 C_x-A^2 C_y.
+For a positive completion S>0, the right side is positive, so K>0
+and V=xz is the specified positive rational value. Integer completion
+requires integral S,V, a nonnegative square discriminant S^2-4V,
+and the correct parity. These give one unordered positive integer pair,
+with at most two possible orderings.
+
+Different original residues alpha!=beta modulo a common Q eliminate
+an equal pair and prevent both swapped orderings from satisfying the
+same two original labels. Thus at most one ordered candidate survives.
+The proof does not need a special width window or an additional scalar.
+Native complete histories, positivity/oddness, each original phase cap,
+basin and receiver predicates remain same-vector admission tests.
+
+The precise converse should be read as an admissibility statement:
+passing the scalar filters and all native/original tests characterizes
+the admitted completion paying both equations. Formal scalar equality
+alone is not equivalent to native admissibility; a sum/product root
+can satisfy those formal equations and still fail its native class.
+The source's proof and its warning about square-only filters support
+this restricted interpretation.
+
+Empty outside is correctly allowed. As a useful check, with C_x=C_y=1
+and T_out=0, positive moment would require P>A, and the scalar formulas
+give S=2B/(P-A), V=B^2/(P-A)^2 and discriminant zero. Distinct labels
+then reject. This special case is also consistent with adopted two-block
+scalar/indexed rigidity; it is not a new cycle obstruction.
+
+7. LAB2 — VALID UNIQUENESS, BRANCH RESTRICTION, AND A STRONGER PRIOR
+
+For BISON10's exponent-two singleton line A=3,B=1,P=4,Q=3, so
+(16C_x-9C_y)x_i x_j=C_y(3S+1).
+If 16C_x<=9C_y, positive exact product is impossible on that fixed line.
+Otherwise S,V determine the pair and the original colors 2,1 eliminate
+its exchange. Since t maps injectively to x_i(t), at most one integer
+t can be a physically admitted exact-product point on the line.
+
+RESTRICTION TO LAB2'S PROSE: the two chosen native continuation classes
+are not an exhaustive partition of integer t. Before choosing the last
+lift, the parameter might fail the r-step prefix already. Even inside
+that prefix, a next exponent two has several failing lifts and BISON10
+selects only one. Hence uniqueness implies that at most one of the two
+selected classes can contain an exact root. If an exact root exists on
+the full line, it may belong to NEITHER chosen class. No inference of
+an exhaustive winning branch is licensed. This is the required reading
+of the phrase about any root living in exactly one class.
+
+STRONGEST PRIOR ALREADY INSIDE BISON10: write G(t)=a t^2+b t+c.
+Proof 3 gives 3|a and 3 does not divide b. If G(t_1)=G(t_2) for
+two integers, then
+0=(t_1-t_2)[a(t_1+t_2)+b].
+The bracket is a three-unit, hence nonzero. Therefore t_1=t_2.
+In particular G, and hence F, already has at most one exact integer
+root on that frozen line. Equivalently, its unique root modulo every
+3^k forces any two exact integer roots to agree modulo all 3^k.
+Thus LAB2 is stronger than the crude degree-at-most-two estimate USED
+for avoidance in BISON10, but not stronger mathematical supply than
+BISON10's own unit-derivative premise. Its three-parameter avoidance
+remains valid and conservative.
+
+LAB1's general distinct-label statement is still a clean way to isolate
+exchange elimination, including distinct higher-depth labels that need
+not differ modulo three. It is a derived original-label filter applied
+to adopted AOP-R56's two-candidate classification. AOP-R59 already
+constructs a pair and its swap and explicitly retests the original
+phase filters. R59's additional free third block is not narrowed here.
+
+Additional inherited same-vector consequence: if the potential LAB2
+exact-product candidate is physically admitted, its fixed root remains
+x_0<q_0. It pays moment and exact product. Adopted AOP-R61 on this
+0<eta<1/u sector would close every assignment with at most two false
+indexed joins, forcing x=q. Therefore any such nonreference exact-product
+candidate must have at least THREE false original joins. This does not
+prove no exact root; BISON10 does not constrain the line to at most two
+breaks. It simply records the strongest relevant indexed-closure prior.
+
+8. WHAT REMAINS OWED FOR EXACT PRODUCT AND TARGET TRANSFER
+
+Neither UNILOSS1 nor LAB1--2 attains an exact ordinary product-one point
+under all the named physical and genealogy gates. UNILOSS1 intentionally
+selects F!=0. LAB1--2 leave zero-or-one candidate, with existence,
+native/cap/receiver admission and its actual itinerary unresolved.
+The discriminant or a 3-adic root is not an ordinary admissible completion.
+
+The outside histories are fully frozen in LAB1--2, not just chosen later
+to make C_y/C_x or T_out favorable. Varying those genuine outside values,
+the cut, row, word, or starting root changes the scalar fiber. An at-most-one
+bound per fiber gives no bound on that union and no proof that every target
+must encounter K<=0, a nonsquare, a failed native class or a receiver conflict.
+
+Within BISON10's WORD domain the two-color selector is uniformly available
+even on a hypothetical target. Applying LAB1 to the target's own genuine
+outside histories would simply return its own uniquely labelled pair.
+To get exclusion, one still needs a target-required failure of that pair's
+exact arithmetic or physical tests uniformly over the relevant outside
+history union. To get attainment, one needs a surviving exact integer
+candidate with the remaining shared genealogy and original phase gates.
+Neither bridge is supplied by finite digits, selected false joins, or
+frozen-root nonreference construction.
+
+Compared with the frozen RTD-R7-FB candidate, these results add broad
+arbitrary-word finite-digit/nonroot-prefix scope, not its same-vector
+assigned distinctness, density-one true joins, R53 compensation, positive
+curvature gap, or linear support-repair lower bound. LAB2's one-line
+candidate count does not subsume a support bound allowing many possible
+replacement coordinates. Conversely RTD-R7-FB's selected R2-good R7 rows
+and positive product defect do not subsume this arbitrary-word finite-digit
+selector or attain its exact-product candidate.
+
+FINAL SCOPED RECEIPT
+
+UNILOSS1 mathematical construction: ACCEPT at blob 02c3667931e9f2a2f01a9190bd127bf5cbc49631.
+LAB1 and LAB2 candidate-count algebra: ACCEPT at blob 2e34b46fd58520f147e0fc9fe0a5b749970c1829.
+LAB2 exhaustive two-branch interpretation: RESTRICT as above.
+Target containment of the deliberately nonreference frozen-root fiber:
+RESTRICT to the underlying target-containing relaxation, as above.
+LAB2 claim of additional uniqueness beyond BISON10's full Hensel premise:
+DISPUTE as a novelty claim; the count is already implied there.
+Exact-product attainment, global history compatibility and variable-outside
+target exclusion: still owed. No BISON12 conclusion reviewed in this receipt.
