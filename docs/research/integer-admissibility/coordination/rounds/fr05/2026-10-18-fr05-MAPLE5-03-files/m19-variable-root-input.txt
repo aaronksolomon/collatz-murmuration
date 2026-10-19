@@ -1,0 +1,131 @@
+# NN03 analytic corollary — retain the actual root in a frozen M19 branch table
+
+Author: **MAPLE5**. Status: **analytic candidate; independent review pending**.
+This is a new symbolic corollary of the independently accepted M19 input,
+blob `c6b59f7585d7b2d728b26fc87c48a1281868181e`, with independent receipt
+blob `c584bb4a3474fd138bfee0d71d5a052575617955`. No finite coefficient sum,
+new inventory, root scan or research program is evaluated here.
+
+## 1. One fixed branch table on one original root slice
+
+Retain exactly M19's genuine domain, one original selected length
+$\ell\in\{39,40\}$, all root/head licenses, actual source words and
+weights. Write $y=x/2^{71}>1$, with $y<Y$, where $Y=3/2$ at 39 and
+$Y=6/5$ at 40. All M19 notation $A,P,J,F_\pm,C_\pm,b,\kappa$ is reused.
+
+At each of its 470 strata, choose $J$ on the original sufficient phase
+gate. Elsewhere choose whichever of $A$ or $P(Y)$ is smaller, resolving
+an exact tie once by choosing $A$. Freeze that table. Its choices are
+independent of the actual unknown $y$ inside this original root slice.
+
+Each frozen branch has the following valid original-source upper with
+the actual $\kappa(y)=y/(1+y)$ retained:
+
+| Frozen branch | $a_{r,h}$ | $d_{r,h}$ |
+|---|---|---|
+| $A$ | $bF_++(1-b)F_-$ | $0$ |
+| $P$ | $C_+$ | $F_+-C_+$ |
+| $J$ | $bC_++(1-b)C_-$ | $F_+-C_+$ |
+
+Specifically,
+
+```math
+W_{r,h}\le2^{-h}\bigl(a_{r,h}+d_{r,h}\kappa(y)\bigr).
+\tag{VR.1}
+```
+
+For $P$ this is precisely TP.12. For $J$, TP.20 allows substitution of
+the rational phase upper $b$ while retaining the actual $\kappa(y)$;
+the original phase gate remains valid because $y<Y$. For $A$, the
+unchanged M17 stratum upper is independent of $y$. A branch chosen at
+$Y$ need not remain the minimum at every smaller $y$, but it remains a
+valid upper on the same actual stratum. No reoptimization is needed.
+
+Define the nonnegative rational coefficients
+
+```math
+a_\ell=1+\sum_{r=1}^{47}\sum_{h=0}^{9}2^{-h}a_{r,h}>0,
+\qquad
+d_\ell=\sum_{r=1}^{47}\sum_{h=0}^{9}2^{-h}d_{r,h}\ge0.
+\tag{VR.2}
+```
+
+The root charge is included once in $a_\ell$. Summing VR.1 and using
+the unchanged lower on the identical original selection gives
+
+```math
+\alpha_0y<W(\mathcal A_\ell)
+\le a_\ell+d_\ell\frac{y}{1+y},
+\qquad
+\mathcal U_\ell(Y)=a_\ell+d_\ell\frac{Y}{1+Y}.
+\tag{VR.3}
+```
+
+All coefficients can be read from M19's exact stratum values and branch
+labels. Their numerical sum is not evaluated in this note. This corollary
+does not execute, expand or repeat the M19 or M17 experiment.
+
+## 2. The exact positive-root condition
+
+Multiplication by $1+y>0$ gives the equivalent necessary inequality
+
+```math
+f_\ell(y):=\alpha_0y^2+
+(\alpha_0-a_\ell-d_\ell)y-a_\ell<0.
+\tag{VR.4}
+```
+
+Since $\alpha_0>0$ and $a_\ell>0$, this quadratic has one negative
+and one positive root. Its positive root is
+
+```math
+\rho_\ell=
+\frac{a_\ell+d_\ell-\alpha_0+
+\sqrt{(\alpha_0-a_\ell-d_\ell)^2+4\alpha_0a_\ell}}
+{2\alpha_0}.
+\tag{VR.5}
+```
+
+Every genuine root in the original slice must therefore satisfy
+$y<\rho_\ell$, as well as $1<y<Y$. This is a necessary root condition,
+not an assertion that any smaller root or formal code table is attained.
+
+In particular, the exact rational comparison
+
+```math
+2a_\ell+d_\ell\le2\alpha_0
+\tag{VR.6}
+```
+
+would exclude the entire original slice: it says $f_\ell(1)\ge0$,
+so the sole positive zero obeys $\rho_\ell\le1$, while every licensed
+root has $y>1$. No claim is made here about whether VR.6 holds for the
+presently unevaluated coefficients.
+
+## 3. A strict refinement when the constant bound does not close
+
+Let $R_\ell=\mathcal U_\ell(Y)/\alpha_0$ be M19's constant necessary
+root ceiling. If $1<R_\ell<Y$ and $d_\ell>0$, then
+
+```math
+\alpha_0R_\ell-
+\left(a_\ell+d_\ell\frac{R_\ell}{1+R_\ell}\right)
+=d_\ell\left(\frac{Y}{1+Y}
+-\frac{R_\ell}{1+R_\ell}\right)>0.
+\tag{VR.7}
+```
+
+Thus $f_\ell(R_\ell)>0$ and $\rho_\ell<R_\ell$. The quadratic
+condition is then a strict improvement over substituting the slice's
+largest root before summing. If $d_\ell=0$, it reduces to the same
+constant upper. If the coefficients fail VR.6, the positive zero exceeds
+one; this particular rational comparison leaves a residual interval.
+It does not certify an actual surviving root or a universal method limit.
+
+This refinement keeps the same two stopping precisions and the same
+frozen branch table. It adds no observed terminal bit, code, source,
+matching weight, incoming history or numerical-root sample. The change
+is to retain dependence on the one actual root in an already proved
+weight inequality. Any numerical use must preserve the exact coefficient
+table and undergo independent arithmetic review; no automatic adaptive
+root iteration is proposed.
