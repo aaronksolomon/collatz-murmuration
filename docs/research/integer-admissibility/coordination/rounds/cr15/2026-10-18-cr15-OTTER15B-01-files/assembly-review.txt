@@ -1,0 +1,305 @@
+OTBS4 independent semantic review for OTTER15B/01
+
+Role and independence
+---------------------
+OTBS4 is an internal noncoauthor reviewer, assigned by OTTER15B solely to
+review the assembled manuscript. OTBS4 did not propose or construct FL1,
+ROOTENV, UFLOSS, MX1, or RTD1 and has made no repository claim or remote
+write. This receipt is analytic review, not canonical adoption, a formal
+proof-checker result, or numerical evidence.
+
+The root/scoped CR15 contracts, direction, focused prior map, local board,
+full IA structural heuristics, and artifact/research rules were read. The
+mirror board is the initial intake snapshot; this reviewer does not use it
+as current remote status. Existing source hypotheses are read directly
+where material to the claims below.
+
+Review object, pass 1
+--------------------
+Path: docs/research/integer-admissibility/coordination/rounds/cr15/
+2026-10-18-cr15-OTTER15B-01-work.md
+Local file SHA-256:
+e9f0de6a72a512577e1a5413ca0082f31118e4b41f3e038668902db22fd339e6
+
+Reviewed spans include each named heading and end immediately before the
+next Entry heading; Entry 4 extends through the end of this revision.
+Trailing separator whitespace is included in these hashes:
+
+Entry 1 ROOTENV: 3689 bytes, SHA-256
+867ed289851cbf676bc5573b855031eed6047e9119ef65fcc62f3413d3bf5c9e
+
+Entry 2 FL1: 2853 bytes, SHA-256
+7c592fc92ebc2562b3ffd7736cced964497d7ae90fbe53e64a4ae79e4a1d66b9
+
+Entry 4 UFLOSS: 10828 bytes, SHA-256
+249d44a7e1bd0239a1732234159e53e9812d0b589344b7a37ac2ce7329518c58
+
+Disposition: ACCEPT Entries 1, 2, and 4 as analytic claims within their
+printed domains and limitations. Entry 3 is a lead map, not additional
+mathematical evidence. Entry 5 has not yet been supplied in this revision;
+the final assembly review will be appended with its own exact hash.
+
+FL1 independent noncoauthor review
+---------------------------------
+ACCEPT the finite positive odd reference-path criterion and its rational
+periodic-reference version. The quantified matching condition concerns the
+entire initial prefix of one fixed reference; it does not allow a later
+return to matching to erase an earlier wrong exponent.
+
+While preceding exponents match, the displayed difference has binary
+valuation v-E_j. Unequal valuations of the two numerator summands give
+the smaller valuation. Equal valuations give a strictly larger valuation;
+positivity of the actual numerator rules out a zero numerator. Thus the
+first wrong phase is exactly E_j < v <= E_(j+1), with the printed under-
+and overrun cases. Positive exponents make the crossing unique if it lies
+within the supplied reference path. The j=0 boundary is consistent with
+the nonzero even initial perturbation.
+
+For the rational reference, D is odd and each cyclic numerator rho_j is
+odd. Multiplication by D therefore preserves the same binary valuation
+argument. For an ordinary odd starting integer, the equivalent divisibility
+condition is 2^(E_j+1) | (D*x_0-rho_0). The zero-defect case is explicitly
+separate: it supplies the known positive odd integer periodic profile and
+does not establish that its least period equals the displayed word length.
+The claim never excludes that endpoint branch.
+
+The exact finite calibration is correct. The mechanical cumulative sums
+are (0,1,3,4,6,8), and its numerator is
+81+54+72+48+64=319, with D=256-243=13. Its residue class modulo 12 is 7,
+whose greatest member below 319/13 is 19. The first actual image is 29;
+the next numerator is 88 and has valuation 3, overrunning prescribed 2.
+Both source states lie below 638/13. The displayed past predecessor 25
+has exact exponent 2 and reaches 19. No full scalar or high-basin witness
+is inferred from this calibration.
+
+The PM5 application keeps the ternary and binary roles separate. Its
+seam parameter p does not alone fix the binary valuation of h, and the
+warning against adding delays across different false-seam references is
+necessary and correct.
+
+Strongest-prior disposition: FL1 exposes the exact first failure already
+encoded by the native cylinder and MIX3's rational-root projection. The
+manuscript labels it a derived claim, not an independent product or
+determinant obstruction. That disposition is accepted.
+
+ROOTENV review
+--------------
+ACCEPT with the printed canonical-root hypothesis 0 < r <= M and the
+fixed original canonical word, repeated periodically. The mechanical
+profile box holds without a coprimality hypothesis. The normalized
+recurrence is exactly the inherited ENV1 recurrence; its forcing and
+initial ratio are at most one. This proves the cap inequality for every
+prescribed affine time, including complete periods and the endpoint r=M.
+
+The actual-orbit inference stops at the first changed prescribed exponent.
+It does not impose the old next-phase cap on the new actual successor or
+identify independently reconstructed past occurrences. The manuscript
+retains these boundaries explicitly.
+
+The separate basin guard is sufficient as stated. Complete-period roots
+remain between r and q_0; the positive prefix multiplier exceeds 2^-eta
+on every proper prefix. The strict lower bound also holds at phase zero
+and for basin floor zero. The text does not infer this guard from r>T
+alone or silently impose it on every target.
+
+Strongest-prior disposition: the proof is a sharpened initial-condition
+corollary of ENV1/TRA's normalized recurrence. The substantive application
+is ruling out upper-cap first failure from a licensed root; it supplies
+no new independent cap resource or generic cycle contradiction.
+
+UFLOSS review
+-------------
+ACCEPT the original native/PIN class, reduced-denominator cancellation,
+nearest-cell conclusion, UF2 application, root-repair radius, and root-PIN
+budget with all printed endpoint and source restrictions.
+
+The factors g, 3^p, and the needed binary powers are coprime where used.
+The quotient c(r) is therefore integral, and its absolute-size bound
+correctly translates FL1 into a cost measured in original root-class
+spacings. Canonical legality and u<n<2u give e_0=1 without restricting
+other exponents. For a nonreference root within one class spacing,
+the reduced denominator bounds the binary lifetime. In 0<eta<=1,
+d_rat <= D < 2^(n-1), so an entire prescribed period is impossible in
+this nonreference class. No determinant-primality, row-coprimality,
+height, or bounded-alphabet premise is covertly needed by that abstract
+conclusion.
+
+The integer rational-root subcase d_rat=1 is handled correctly: its
+nearest lower class member is a different start and loses at the second
+transition, while the actual reference root remains permitted. This is
+not a contradiction between the nearest-root statement and the endpoint.
+
+The source UF2 fixes exactly the nearest lower root claimed here for all
+its parameter members. Its explicit constants imply kappa>T+W. The
+positive affine ratio comparison keeps the actual states above T and
+below their original caps until the source of the wrong step. The
+propagated ternary congruence and one concatenated source past history
+belong to that one actual path. The extra digit needed for an oldest
+past three-unit is accurately retained; separately reconstructed center
+histories are not glued by assertion.
+
+The phase horizon s_*, the exponent-ceiling tail count, and the stated
+weaker ultra-close estimate have the correct directions and endpoints.
+They are upper bounds on a correct initial prefix, not an assertion that
+the bound is attained or that different words lose at a common phase.
+
+The necessary full-period root radius and the |k| estimate follow from
+the same class and reduced denominator. Their scale does not prove a
+cap violation for every replacement. The manuscript correctly exempts
+the reference root and leaves changes of word or residue class unpaid.
+
+The exact defect interval in the root-PIN calculation is half open for
+r<=M. The manuscript uses the necessary strict threshold against B_root
+in that case and permits equality only under r<M. The coarser full-period
+budget 3^p < u/(6g) is strict in either case because the mechanical
+numerator's termwise bound is strict. Its zero-defect conclusion is
+endpoint reconstruction, not endpoint nonexistence.
+
+Strongest-prior disposition: MIX3 already owns the integral-defect/root
+projection. The useful UFLOSS addition is the uniform consequence on
+an independently attained, specified UF2 root family, with its physical
+and basin status and quantified same-class replacement cost. Because
+UF2 chooses x_0<q_0, this does not cover a genuine cycle's own root.
+There is no illicit transfer to the distinct IAHS-R6 root construction.
+
+Source audit for pass 1
+----------------------
+Inspected directly: OTTER15/01 ENV1.1-ENV1.5 and its comparison scope;
+ORCA15/02 UF2 sections 5.1-5.4 and relevant source-scope statements;
+BOBCAT15/01 MIX3; AOP-R60 native class statement; the current manuscript's
+proofs and source map. The following reported Git blob pins were checked
+against the local mirrors:
+
+OTTER15/01: ae7a1094ea625d9ae509f6c48671564f612ee47c
+ORCA15/02: 851bcb2023128eed9896c7ede5bde81fd57f2e26
+BOBCAT15/01: 024351724175f1d9ac0efac063b18c18b09138e9
+AOP results: 7726e50008a7e30f054a41757f4dc0953fee2a10
+
+Each local mirror has one extra terminal LF; removing that one byte
+reproduces its reported Git blob SHA exactly. This normalization affects
+no mathematical text. The checked manuscript span hashes above use the
+actual local bytes, with no normalization.
+
+No mathematical correction is required by this first pass. No Lean,
+enumeration, new numerical research, or external model was run. Hash and
+text checks identify the object reviewed; the acceptance rests on the
+analytic review stated above.
+
+
+Review object, pass 2: assembled MX1/RTD1
+---------------------------------------
+The same owned manuscript now includes Entry 5, with whole-file SHA-256
+abc4071872dd99e5a9e9bfdb2dd1be8d021822c6156a317329c786d204a7b27f
+(38277 bytes). Entry 5 sections 5.1-5.3 and their source comparison are
+ACCEPTED as assembled. Entries 1, 2, and 4 are unchanged and retain the
+pass-1 acceptance. No mathematical correction was required in this pass.
+
+Support compared directly: internal/otbs1.txt, SHA-256
+db2fcd4056abcfcbf9185c56f1f76f7cd5609fc144fa4d6fd20f65754b360c59.
+The complete support proof and appended strongest-prior attribution were
+read. The source IAHS-R6 M10/M11 derivations, adopted source corrections,
+and IAHS-R7 statement/proof and M12.5-M12.9 were read directly.
+
+The accepted parameter extension uses the R6 upper-convergent,
+coprime R2-good family, h2=1, ell tending to infinity, p>=1, and
+ell*T*3^ell=o(u), where T=2*3^p. The condition implies ell=O(log u),
+ell/u tending to zero, and p-1<u eventually. Thus the finite avoidance
+counts and the proper-prefix inverse estimate cover the stated
+asymptotic source and separate-past claims. No bound M=O(u^2) was
+imported from R7.
+
+The height identity gives the printed strict constants uniformly at
+every needed prefix, not merely on complete blocks. The improved
+Q_max upper bound is accompanied by the full-block Q_min bound.
+Consequently the leading unsigned displacement mass satisfies
+A>=c*J*u*T*3^ell, which pays the signed-mass error as well as the
+moment correction. Merely checking the displacement/cap error would
+not have paid the compensation gate; the manuscript performs the
+necessary stronger comparison explicitly.
+
+The phase-zero full-block placement is licensed. Canonical legality
+forces e_0=1, and the binary alphabet plus the last canonical prefix
+forces e_(u-1)=2. Since the exponent-one population is linear and
+ell=O(log u), the other reserved singleton can be chosen nonadjacent
+to the last one and outside the initial full block. The unchanged M10
+robust both-sign finite exclusions then retain distinct assigned
+sources, false boundary joins and avoidance of every full PIN. The
+two actual singleton correctors restore the exact integer moment.
+Their positive common parameter preserves native types and has a
+strictly decreasing product, so the source product-root avoidance
+remains valid. All displacement and singleton-mass estimates are
+uniform in the declared parameter region.
+
+The past-history paragraph has the right type: inverse original affine
+maps produce ordinary odd states because the required ternary digits
+are paid, and their remaining digit guarantees three-unit type. The
+uniform inverse multiplier and R6 margins pay their basin/caps. These
+are separate chronological pasts; no agreement across false seams or
+global distinctness of all past occurrences is claimed.
+
+RTD1's exact two-source surgery is correct. Both modified sources have
+exponent one; delta divisible by four preserves their native exponent.
+Their successor-minus-source changes cancel as +delta/2 and -delta/2.
+Only the first formerly true edge becomes false automatically; only
+the three printed old boundaries can accidentally close. The finite
+exclusions cover all of those possibilities.
+
+The old root reference remains one true block through the proposed
+wrong edge. Its cumulative exponent through phase K is 1+E_K^+,
+while the binary valuation of delta is 2+E_K^+. FL1 therefore gives
+exactly K+1 correct transitions and the first wrong exponent at phase
+K+1. The new source discrepancy there is exactly 2*3^(K+1)*B*t.
+For prescribed exponent two this forces exponent one; for prescribed
+exponent one the printed odd class modulo four forces exact exponent
+two. The bound K<=ell-3 places this edge strictly before the old
+terminal seam. It is not an extrapolation across another unjoined
+reference piece.
+
+The two moving assigned sources give at most 2u-3 collision roots.
+Three old seam closures, two full-PIN equalities, one root-reference
+equality, and at most two product roots give the stated total 2u+5.
+The chosen residue class supplies more candidate integers than this.
+The product formula is exact for the two exponent-one factors. Its
+positive numerator 3S+1 prevents an identity; the degenerate quadratic
+coefficient case has no solution. Exact product is deliberately
+excluded, not attained by this argument. Unit cancellation modulo T
+correctly transfers the retained phase product congruence to the
+refined true-block decomposition.
+
+Both physical control and compensation survive on this SAME modified
+vector. Delta=o(u^2) pays R6's strict root/cap/basin margins, including
+the actual matched prefix. The separate delta/A bounds pay the two
+reference-displacement masses. Caps after the first wrong step, exact
+product, full cyclic joining, numerical-minimum rooting, and all-root
+or all-word exclusion are not inferred.
+
+The three concrete parameter corollaries satisfy the indicated
+conditions eventually. The exact local minimum A_K is a consequence
+of preserving the fixed incoming class and the prescribed correct
+root prefix in this two-source architecture. The further O(u)
+factor belongs to the sufficient finite-avoidance policy; no necessity
+or unrestricted repair lower bound is claimed.
+
+Strongest-prior disposition is accepted. IAHS-R6 supplies the baseline
+same-vector gates; IAHS-R7 already supplies the sharp native modulus
+estimate and a stronger product-curvature conclusion in its DIFFERENT
+detuning sector. MX1 contributes the checked parameter region and RTD1
+the controlled first ACTUAL wrong valuation after the immediate false
+assigned join. The already-excluded noncoprime PM5 source is not used
+to assert R6 target coverage, and its absorbed-seven labels are not
+transferred. The accepted theorem is an attained limitation of the
+specified early-loss implication, not a generic cycle exclusion.
+
+Nonblocking notation suggestion sent to the author: explicitly call
+b_i the length of block i where S_i is first written. Its meaning is
+already unambiguous from the surrounding formulas and support proof;
+this does not restrict the mathematical acceptance.
+
+This pass does not review any proposed Entry 6 or R7 transfer. Such
+a transfer would have its own source domain and mathematical changes.
+
+Pass-2 span and source identification: Entry 5 from its heading through
+EOF of the 38277-byte manuscript is 12818 bytes, SHA-256
+dde4d7615cd6962ec93e3537a4735dc75156892b35b87bf6e4cf160e4b8c324e.
+The IAHS source pin d145e31d753c730af493dec72ab7d0a69198e6a2 is also
+reproduced exactly after removing the mirror's one extra terminal LF.
