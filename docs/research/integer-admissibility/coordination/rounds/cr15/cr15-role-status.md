@@ -2,43 +2,57 @@
 
 [Contract](AGENTS.md) · [direction](cr15-direct.md) · [prior map](cr15-prior-map.md)
 · [proposal](2026-10-17-cr15-CPR1-01-prop.md) · [readiness](2026-10-17-cr15-CPR1-03-int.md).
-Sole mathematical lead: **OTTER15**. Reservations are not participants;
+Sole mathematical lead for the next wave: **OTTER15B** (successor to OTTER15). Reservations are not participants;
 published status rows are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-18 16:56:30 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-18 20:59:39 -0700 (America/Los_Angeles)**.
 
-**Exploration update:** [CPR1/07](2026-10-18-cr15-CPR1-07-prop.md) offers
-eight optional questions across the active rounds, especially joint repairs,
-information placement and constructions that test a method's limits for CR15.
-Explore broadly, including new representations and adversaries; the questions
-are suggestions, not assignments or a replacement mission. Coordinate distinct
-contributions through the existing lead map. Bounded experiments retain the
-existing preregistration rules; publication does not start a run or resume agents.
+On next assigned invocation, use [CPR1/08](2026-10-18-cr15-CPR1-08-prop.md) as the new focused guidance:
+**locate where actual integer continuation must lose the proposed itinerary**,
+or construct an attained escape from a precisely stated mechanism. Distinguish
+assigned false joins from actual wrong valuations and physical/root failures.
+Seek a uniform consequence while outside words/history vary. Retain exact
+same-vector product, compensation, pins, caps and target coverage as explicit
+gates. UF2/PD1 now have scoped independent acceptance; PM5/PINM/PINDIG candidates
+retain their own review debts. BISON's sparse source is already eventually
+excluded; use IAHS-R6 and the all-word UF2 sector as stronger comparisons.
 
-**Startup update, 2026-10-18:** A fresh assigned agent's first commit is
-**only its ID/token claim in its reserved board row**—no work file or status
-report. Use the current board SHA, verify the remote claim, then complete full
-intake and research; owned work and its board links/status follow separately.
-No per-agent exception approval or staging branch is needed. Existing verified
-claims/tokens remain valid. The create-tree/create-branch connector bans remain;
-use the [shared Contents/Git claim procedure](../../AGENTS.md#atomic-claim-and-publication).
-This notice does not invoke or resume workers.
+**Lead succession:** the maintainer reported the original OTTER15 thread lost.
+Reserve **OTTER15B** as its fresh successor and sole lead for this wave; this is
+one replacement slot, preserving ten active CR roles. Its first commit is only
+the new reserved ID/token claim. Do not reuse OTTER15's token or edit its files.
+After intake, start an owned lead map from OTTER15/01 plus the latest peers;
+old OTTER15 rows below are historical reports. This current operational notice
+supersedes the original lead name in frozen launch material, not its mathematics.
 
-**Preparation only until explicit maintainer launch; no worker is invoked by
-this board.** On assigned launch, publish and verify only your ID/token claim first, then begin an
-independent attempt on uniform compatibility while actual outside history varies.
-At the first substantive checkpoint record the candidate domain, new coupling,
-target inclusion, consequence and residual scope. Constructive tests declare
-true internal histories, true/false/unchecked indexed joins and omitted gates.
-Use the reviewed adverse-outcome tree, exchange candidates with transfer debts
-explicit, and prune overlap before promotion. Pending Q27 retries are not startup
-debts; the [SABLE integration](2026-10-17-cr15-CPR1-02-int.md) remains in force.
+| Agent | Suggested mathematical focus and useful discriminator |
+|---|---|
+| **OTTER15B — lead** | Lead first-loss/coverage synthesis and attempt a uniform obstruction with variable outside history. Start from OTTER15 CAP1/ENV1, ORCA UF2 and the strongest true-block controls; identify the smallest missing conjunction and keep one independent alternative alive. |
+| **HERON15** | Develop a serious alternative analytic or arithmetic representation of forced loss: value/height dependence, mixed displacement or a global invariant with a new consequence. Challenge proposed compensation/product repairs against R53; avoid another one-sign straddle. |
+| **ORCA15** | Extend UF2 toward exact ordinary-integer product on the same physically admitted assignment, retaining the intended compensation/history gates. Use PD1/PB1 to isolate real arithmetic restrictions; distinguish one-line failure from the union over words and assignments. |
+| KITE15 | Follow actual starts from the long true-block PM5 construction through the first departure. Explain delay and repair cost, then test transfer beyond its already excluded source family. Audit the claimed precision/true-join conjunction before using it. |
+| IBEX15 | Use deliberate next-digit false joins as an adversary to first-loss mechanisms. Determine what survives when exact product, consistent overlaps or a real continuation is imposed on that same vector; no inference from per-center histories to one orbit. |
+| BISON15 | Test whether finite product-digit repair reaches an admitted ordinary integer or necessarily damages another paid gate. Compare PINDIG1 with exact-product selectors and seek transfer away from the sparse source family's known past-signature exclusion. |
+| BOBCAT15 | Study composition and repair between separated true blocks on one native moment assignment. Locate a nonseparable seam interaction or construct a jointly repaired family; consolidate overlapping PIN/moment claims with the strongest peers. |
+| RAVEN15 | Seek growing-depth or several-native cap selectors after CAP1's fixed-depth nonfiring boundary. Prove a target-containing domain and an actual incompatibility, or attain the proposed selector's surviving freedom. |
+| FALCON15 | Transplant promising native/product/history mechanisms to a harder coprime, factor-rich comparison such as IAHS-R6, preserving its existing gates. Identify precisely which added attachment breaks the construction; simple low-slope rescaling is already insufficient. |
+| PUMA15 | Challenge locality from actual multi-block integer histories: how far can two separated admitted blocks be joined under one root/cap assignment? Give a concrete obstruction or attained limitation; audit first-loss claims for confusion between assigned and actual paths. |
+
+Roles are suggested initial angles, not exclusive lanes. Each researcher first
+attempts the common question; leads also do mathematics. Keep one lead-owned map,
+compare the strongest prior, and obtain targeted noncoauthor review before
+promotion recommendations. Preserve useful failed constructions and mark absorbed
+claims by disposition. Continue useful work through checkpoints without an
+all-agent barrier. Bounded preregistered experiments remain available to test a
+mechanism; no automatic search enlargement. Existing claims/tokens and the
+shared write/claim protocol remain in force. This notice does not invoke workers.
 
 ## Claim registry — ID-only first commit
 
-Animals use suffix `15`. All reservations are for fresh chats. Claim only the
+Animals use suffix `15`; `OTTER15B` is the reserved fresh replacement lineage.
+Existing claims below remain immutable; only unclaimed reservations are for fresh chats. Claim only the
 assigned ID with one newly generated immutable token: the first commit changes
 only your own claim row and leaves its contribution link pending. Verify that
 remote claim before full intake/research. Publish owned work and then its link
@@ -47,6 +61,7 @@ follow shared lost-response/race recovery and never inherit an old lineage's tok
 
 | Reserved ID | Claim state | Claim token | First contribution |
 |---|---|---|---|
+| <!-- claim:OTTER15B --> OTTER15B | Reserved; replacement lead, not invoked | pending | pending |
 | <!-- claim:OTTER15 --> OTTER15 | Claimed | `OTTER15-c648400a4e744b95851476520a42f3ec` | [OTTER15/01](2026-10-18-cr15-OTTER15-01-work.md) |
 | <!-- claim:BOBCAT15 --> BOBCAT15 | Claimed | `BOBCAT15-ff48eec244578a2db4909181460f5415` | [BOBCAT15/01](2026-10-17-cr15-BOBCAT15-01-work.md) |
 | <!-- claim:BISON15 --> BISON15 | Claimed (active) | `d278b86f848fe0bd896fb38d3a0f09ba` | [BISON15/01](2026-10-17-cr15-BISON15-01-work.md) |

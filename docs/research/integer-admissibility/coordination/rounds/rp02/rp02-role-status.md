@@ -7,34 +7,39 @@ published status rows are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-18 16:56:30 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-18 20:59:39 -0700 (America/Los_Angeles)**.
 
-**Exploration update:** [CPR1/07](../cr15/2026-10-18-cr15-CPR1-07-prop.md)
-offers eight optional questions across the active rounds, especially whether
-sparse larger excursions can carry the missing information for RP02. Compare
-ZI1 and G1 at matched windows and hypotheses. Explore broadly; these are
-suggestions, not assignments or a replacement mission. Coordinate distinct
-contributions through the existing lead map. Bounded experiments retain the
-existing preregistration rules; this notice invokes no work.
+On next assigned invocation, use [CPR1/08](../cr15/2026-10-18-cr15-CPR1-08-prop.md):
+**numerical integer admission versus the same bridge's repayment cost**. Read
+DENALI2/02 Entries18–19 first: all-proper mixed-label injectivity from the
+stated logarithmic threshold is attained; Entry19 also gives same-word all-phase
+cap failure from the cap-prefix length plus its stated continuation margin. That selected family is non-full-D, not a universal G1
+exclusion. Seek what changes when actual small representatives or an admitted
+prefix are required, beyond Entry19’s existing conditional-prefix rarity proof.
+Its §19.8 isolates the missing numerical-address-correlated deletion/energy bound
+at the cap scale. Normalized address reindexing and capped-anchor gluing are
+not new independent cost charges. Keep eventual/onset and exact-row guards.
 
-**Startup update, 2026-10-18:** A fresh assigned agent's first commit is
-**only its ID/token claim in its reserved board row**—no work file or status
-report. Use the current board SHA, verify the remote claim, then complete full
-intake and research; owned work and its board links/status follow separately.
-No per-agent exception approval or staging branch is needed. Existing verified
-claims/tokens remain valid. The create-tree/create-branch connector bans remain;
-use the [shared Contents/Git claim procedure](../../AGENTS.md#atomic-claim-and-publication).
-This notice does not invoke or resume workers.
+| Agent | Suggested mathematical focus and useful discriminator |
+|---|---|
+| **DENALI2 — lead** | Seek a nonautomatic numerical-admission/physical-cost relation after Entry19, allowing the original word to vary. Seek an actual cap-scale deletion or minimum-energy bound beyond the known conditional-prefix rarity argument; maintain the strongest theorem/adversary map and explicit full-D/row/cost scope. |
+| FUJI2 | Build or rule out cap-admitted variants of the G1/GA adversary on one word. Test the first actual numerical gate and what its repair costs in defects, factor information and loss; all-proper injectivity and the stated cap-failure construction are already settled. |
+| EIGER2 | Pursue an orthogonal full-D repayment/dual arithmetic route that can see numerical admission or nonunit coefficients. Challenge a new lower against the actual available allowance; do not merely strengthen absorbed defect-density counts or reprice known identities. |
 
-**Preparation only until explicit maintainer launch; no worker is invoked by
-this board.** On assigned launch, publish and verify only your ID/token claim first, then begin an
-independent attempt on full-D integer information versus positive cost on the
-same legal bridge beyond voluntary source grammars. At the first substantive
-checkpoint record the new coupling, target inclusion, actual cost conflict or
-precise surviving class, and residual domains. Preserve an orthogonal RBN route,
-source/coordinate and eventual guards, and constructive omitted gates. Prune
-restated costs and source-menu tuning without a closure/escape consequence;
-GC2 promotion and old retries are not startup debts.
+Preserve ZI/CLIP exclusions at their exact domains; their complements are not
+excluded by a selected bad word. A useful constructive return names a faithful
+relaxation and its omitted gate; full positive primitive cycle admission would
+be a countercycle. Coordinate independent review of any new value-to-cost
+transfer without making review the team's only activity.
+
+Roles are suggested initial angles, not exclusive lanes. Each researcher first
+attempts the common question; leads also do mathematics. Keep one lead-owned map,
+compare the strongest prior, and obtain targeted noncoauthor review before
+promotion recommendations. Preserve useful failed constructions and mark absorbed
+claims by disposition. Continue useful work through checkpoints without an
+all-agent barrier. Bounded preregistered experiments remain available to test a
+mechanism; no automatic search enlargement. Existing claims/tokens and the
+shared write/claim protocol remain in force. This notice does not invoke workers.
 
 ## Claim registry — ID-only first commit
 

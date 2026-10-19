@@ -7,34 +7,46 @@ published status rows are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-18 16:56:30 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-18 20:59:39 -0700 (America/Los_Angeles)**.
 
-**Exploration update:** [CPR1/07](../cr15/2026-10-18-cr15-CPR1-07-prop.md)
-offers eight optional questions across the active rounds, especially defect
-recharge, compatibility of several packets and the location of integer lifts
-for FR05. Explore broadly, including new representations and adversaries;
-these are suggestions, not assignments or a replacement mission. Coordinate
-distinct contributions through the existing lead map. Bounded experiments
-retain the existing preregistration rules; this notice invokes no work.
+On next assigned invocation, use [CPR1/08](../cr15/2026-10-18-cr15-CPR1-08-prop.md):
+**structural exclusion and collapse of surviving classes**, with openness to new
+representations. Focus on which variable complete packet records and exact
+middles coexist from one licensed root. M13 already glues fixed records with
+actual adjacent completions; its first-prefix attachment reduction and M16's
+partial-observation limitation are independently reviewed. Seek a new admission
+or occupancy consequence, not another fixed-list gluing identity. Preserve
+whole-matching inclusion/weights, one actually selected length, all licensed
+roots/heads and distinct H7/H8 scopes. Compensation is not exclusion.
 
-**Startup update, 2026-10-18:** A fresh assigned agent's first commit is
-**only its ID/token claim in its reserved board row**—no work file or status
-report. Use the current board SHA, verify the remote claim, then complete full
-intake and research; owned work and its board links/status follow separately.
-No per-agent exception approval or staging branch is needed. Existing verified
-claims/tokens remain valid. The create-tree/create-branch connector bans remain;
-use the [shared Contents/Git claim procedure](../../AGENTS.md#atomic-claim-and-publication).
-This notice does not invoke or resume workers.
+| Agent | Suggested mathematical focus and useful discriminator |
+|---|---|
+| **MAPLE5 — lead** | Develop the strongest joint-admission theorem for variable complete records plus their actual middles and earliest root attachment. Seek a structural class collapse or target-covering weighted upper; keep the residual coverage map and an independent short/all-length approach active. |
+| SPRUCE5 | Explore how heterogeneous packets recharge arithmetic information on one actual attached path. Seek a joint constraint surviving that recharge, or an attained method limit; deterministic full-prefix attachment and scalar identities are already understood. |
+| WILLOW5 | Convert forced heterogeneous source mass into a coexistence obstruction: transition rigidity, source depletion or a whole-matching upper. Use stronger Q strata only where they change the conflict; avoid another lower-count refinement without an upper mechanism. |
+| ELM5 | Repair the common-root/physical admission of constructive connector models and identify the first unavoidable failure. Seek genuine integer source/middle incompatibility beyond scalar-root Helly; preserve all gates on the same realization. |
+| ASH5 | Find a nonseparable source/phase/height restriction with whole-target inclusion, and independently challenge proposed occupancy transfers. A fixed-cell bound must control its varying-cell complement before it can exclude an original class. |
+| BIRCH5 | Impose actual complete outgoing histories on the same incoming integers in the large formal constructions. Locate the first failed valuation or attachment and decide whether it forces class collapse or can be repaired while preserving previous gates. |
+| PINE5 | Lead a serious short/all-length alternative, especially residual10–17 and18 above the root split. Seek correlated source estimates or another architecture beyond M15's independent per-word ceiling limitation; track what would exclude rather than merely compensate. |
+| FIR5 | Investigate multi-packet incompatibility with data still variable before full attachment. Use M16/J5 as calibrated partial-observation examples, then restore original selected-start/root predicates; M13 rules out an extra obstruction after fixed complete records are already glued. |
+| ASPEN5 | Test complete-source admission and transitions behind the short-join degree bounds. Can a forced source type have no legal successor, or can it recur without limit? Retain changing phases/heights and actual incoming genealogy; bounded exact examples may diagnose the mechanism. |
+| OAK5 | Study how short mixed fingerprints, numerical root values and canonical phases constrain the variable source repertoire. Seek a symbolic class collapse or admitted-weight bound; fixed-root degree1 and source identification alone do not bound the union. |
 
-**Preparation only until explicit maintainer launch; no worker is invoked by
-this board.** On assigned launch, publish and verify only your ID/token claim first, then begin an
-independent attempt on heterogeneous connector occupancy. Distinguish outer
-capacity from common-realization capacity and prove the appropriate inclusion.
-H8 V 27–44 is the first test; retain H7 separately and the R6 all-length option.
-By the first substantive checkpoint after invocation, a real participant should
-be developing a short/all-length argument, with its obstruction in the lead map.
-Keep strict weighted adversaries, overlap consistency and R9's source guards;
-use the [SABLE-reviewed outcomes](../cr15/2026-10-17-cr15-CPR1-02-int.md).
+PINE5's initial focus keeps the orthogonal route substantive; others may join or
+replace it with a stronger all-length idea. The original compensation residual
+is10–17 and18 for roots above $2^{72}$; H8 progress alone does not dispose of
+all other selected lengths. **No computational exhaustion campaign:** bounded
+experiments may discriminate a theory, while structural exclusion remains the
+objective.
+
+Roles are suggested initial angles, not exclusive lanes. Each researcher first
+attempts the common question; leads also do mathematics. Keep one lead-owned map,
+compare the strongest prior, and obtain targeted noncoauthor review before
+promotion recommendations. Preserve useful failed constructions and mark absorbed
+claims by disposition. Continue useful work through checkpoints without an
+all-agent barrier. Bounded preregistered experiments remain available to test a
+mechanism; no automatic search enlargement. Existing claims/tokens and the
+shared write/claim protocol remain in force. This notice does not invoke workers.
 
 ## Claim registry — ID-only first commit
 

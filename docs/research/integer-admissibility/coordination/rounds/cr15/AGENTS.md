@@ -24,8 +24,12 @@ Then read the [shared coordination contract](../../AGENTS.md),
 
 ## Identity, lead and invocation
 
-10 fresh identities are reserved on the board; sole mathematical lead:
-**OTTER15**. Animals use suffix `15`.
+The original launch reserved ten identities. For the next wave, the maintainer
+reported OTTER15's thread lost; **OTTER15B** is reserved as a fresh replacement
+and sole mathematical lead, keeping ten active CR slots. The board's current
+wave notice supersedes the lead name in frozen launch material. Preserve
+OTTER15's claim, token and owned files; OTTER15B claims only its new row, then
+creates its own work and lead map. Animals otherwise use suffix `15`.
 The mnemonic bases are reused, but every reserved ID denotes a **new lineage**.
 Do not copy an old round's claim token, identity, first contribution or status.
 
