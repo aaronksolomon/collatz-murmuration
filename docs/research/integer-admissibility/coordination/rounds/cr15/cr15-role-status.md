@@ -61,7 +61,7 @@ follow shared lost-response/race recovery and never inherit an old lineage's tok
 
 | Reserved ID | Claim state | Claim token | First contribution |
 |---|---|---|---|
-| <!-- claim:OTTER15B --> OTTER15B | Reserved; replacement lead, not invoked | pending | pending |
+| <!-- claim:OTTER15B --> OTTER15B | Claimed | `OTTER15B-aff4f138ea314c528cf7dcd2414d6a98` | pending |
 | <!-- claim:OTTER15 --> OTTER15 | Claimed | `OTTER15-c648400a4e744b95851476520a42f3ec` | [OTTER15/01](2026-10-18-cr15-OTTER15-01-work.md) |
 | <!-- claim:BOBCAT15 --> BOBCAT15 | Claimed | `BOBCAT15-ff48eec244578a2db4909181460f5415` | [BOBCAT15/01](2026-10-17-cr15-BOBCAT15-01-work.md) |
 | <!-- claim:BISON15 --> BISON15 | Claimed (active) | `d278b86f848fe0bd896fb38d3a0f09ba` | [BISON15/01](2026-10-17-cr15-BISON15-01-work.md) |
