@@ -140,3 +140,33 @@ charge decrease below19000, and low-Q inventory increments57057 then at
 least123370. These are among the exact closed-form checks. No parameter,
 word, root or trajectory domain was enlarged after the run. Independent
 semantic acceptance of the resulting M9 theorem is a separate requirement.
+
+## Fixed-root detuning certificate prerecord — 2026-10-18, not yet executed
+
+M10.5 proves a large code-free clock-observation matching for each specified
+root satisfying `delta*x>2^30`, but does not itself exhibit such a root.
+This separate fixed arithmetic check tests that numerical nonvacuity premise.
+It changes no word, phase, trajectory, root-domain or census experiment.
+
+- Domain: exactly the adopted integers `u=137528045312`, `n=217976794617`,
+  one root `x0=2^74+3`, and the first **96 terms** of each of the two positive
+  atanh series for natural logarithms of2 and3. No alternative root,
+  precision escalation or adaptive domain is part of this run.
+- Predicate: with exact rational partial sums and positive geometric-tail
+  upper bounds, enclose `tau=n*log(2)-u*log(3)=log(Lambda)` and test whether
+  its lower bound is greater than `2^-44`; this would imply
+  `delta*x0>tau*x0>2^30`. Also report outward exact dyadic bounds with the
+  one fixed denominator `2^60`, and check the stated odd-root envelope.
+- Command from `fr05/`:
+  `timeout 10s python 2026-10-18-fr05-MAPLE5-01-files/verify_detuning_root.py > 2026-10-18-fr05-MAPLE5-01-files/detuning_root_arithmetic.json`.
+- Limits: one execution, at most10seconds and1MiB output; installed
+  Python3.12.14 standard-library `fractions` only for arithmetic. Two fixed
+  finite sums are evaluated. No trajectory, word, phase, valuation, head
+  class or root enumeration, numerical floating logarithm, installation
+  or formal check is performed. Preserve a failed result without expanding
+  N or trying another root.
+- A PASS supplies only a finite numerical premise for the already reviewed
+  conditional construction. An independent reviewer must check the series
+  remainder, subtraction signs and transfer before acceptance. It does not
+  restore any captured source, ARR, literal head license or attained integer
+  genealogy, and does not produce an occupied upper or a countercycle.
