@@ -1,0 +1,311 @@
+OTRY15 independent cross-round transfer review for OTTER15
+Date: 2026-10-18. Analytic/source inspection only.
+No numerical experiment, formal check, repository mutation or remote write.
+
+1. Exact sources and remit
+
+Reviewed DENALI2's exact RP02 sources, fetched by the lead and independently
+hash-verified from the bytes in /tmp/otter15-cross-sources/:
+
+2026-10-18-rp02-DENALI2-01-work.md
+  Git blob: 04dda8093bc94c00a0ecc9c17b116dffa51e8293.
+  SHA256: e98e8cd9e9d59468eee63ab00dc20d493c6441a87f8e3af986447350e61e80a6.
+  Read Entry 5.1 for original coordinates and Entries 10--13 in full,
+  including the r3 same-word construction and exact-row restriction 10.7.
+
+2026-10-18-rp02-DENALI2-02-work.md
+  Git blob: 0138c9d931c89ca2e98683edc47a85246bcedbba.
+  SHA256: aed904c36b98de62bdcaa84e6d10c77a73925acfb6a7c4b6ff337e2bca872faf.
+  Read the exact retained population and PW1/PW2/NG1 uptake in this revision.
+
+These source contents, not their board/status descriptions, are the premises
+for this comparison. I independently prove the transfers and obstructions to
+transfer below. I am not reissuing an independent review of every probabilistic
+construction or every cited canonical theorem. DENALI2's reported independent
+acceptance and its explicit source scopes remain attached to those inputs.
+
+Receiving CR15 REAL1 is OTTER15/01 Entry 4, reviewed separately in
+/tmp/otter15-real-projection-review.txt. Latest reviewed full blob:
+54b1ccaf53d50fdfb84a729ad8645d71cf6809bf. No broader CR15 population is
+silently substituted for REAL1's explicitly mixed positive-real domain.
+
+2. Exact common word and coordinate map
+
+DENALI2 retains n=u+z, 0<z<u, gcd(n,u)=1, D=2^n-3^u>1 and the
+original maximum-walk root. Its legal bridge has
+  L0=Lu=0, Lt>=0, gt=at+Lt-L(t+1)>=0.
+Writing mt=floor(tn/u), one has 1+at=m(t+1)-mt. Define the original
+odd exponent word by
+  et=1+gt=m(t+1)-mt+Lt-L(t+1).
+Its prefix sum is Et=mt-Lt, every et>=1, and sum et=n. Its physical
+parity word is the cyclic concatenation of 1 followed by et-1 zeros.
+The physical one at odd index t is at position Et. Thus this is the same
+word, root, original gap order, determinant and physical height profile used
+by CR15. There is no re-rooting, minimizer selection or external clock.
+
+On the upper-convergent rows selected by DENALI2, with
+alpha=log2(3/2), z/u>alpha and z/u-alpha=O(u^-2), the CR15 detuning is
+  eta=n-u log2(3)=z-u alpha>0, eta=O(1/u).
+Coprimality and primitive word structure transfer. These rows do not supply
+prime D, arbitrary-gcd coverage, every possible close-detuning constant, or
+a target-covering height-one restriction. The selected height-one grammar
+is an exhibited subfamily, not a selector for all CR15 targets.
+
+Let omega_t=3^(u-1-t)2^mt and rho_mech=sum omega_t. At height one,
+DENALI2's original loss is
+  delta_L=(1/(2 rho_mech)) sum_{Lt=1} omega_t.
+The actual original numerator is
+  rho(e)=sum omega_t 2^(-Lt)=(1-delta_L)rho_mech.
+Thus its rational cyclic root is exactly
+  q0=rho(e)/D=(1-delta_L) M, M=rho_mech/D.
+This verifies that its physical cost is the same original word functional.
+It is not a separate cost attached to whichever integer states a later
+construction may assign to that word.
+
+3. What the attained coarse family really supplies
+
+Entry 10 proves, for every sufficiently large selected row, the existence
+of one original legal height-one word w such that
+  1/24-1/K_n < delta_L < 1/24,
+  p_w(ceil(5 log2 n))=n,
+  K_n=8 floor(sqrt(log2 n)).
+The cost and all physical factor labels coexist on the SAME word. All
+longer factor lengths also have n distinct factors. No useful numerical
+onset, shorter exact-row attainment, bounded addresses or full-D admission
+is part of that theorem.
+
+There are two different legitimate CR15 transports of this word family.
+They must not be combined without a new intersection/attachment theorem.
+
+3.1 ACCEPT: preserving the original rational cyclic state profile
+
+Every such D>0 word has its unique positive rational cyclic profile q_t,
+with actual odd affine recurrences
+  2^et q(t+1)=3q_t+1.
+Its original indexed joins close. Therefore every original block partition
+has exact product and moment by telescoping on that one rational profile.
+It also has the inherited original odd physical caps. For completeness,
+put qhat_t=2^(-Lt)q_t and let X_t be the mechanical rational profile.
+Then
+  qhat(t+1)=(3qhat_t+2^(-Lt))/2^(m(t+1)-mt),
+  X(t+1)=(3X_t+1)/2^(m(t+1)-mt).
+Their difference has nonnegative forcing and full-lap multiplier
+3^u/2^n<1. The periodic inverse gives qhat_t<=X_t. Since
+M<=X_t<2M, this gives
+  0<q_t<2^(Lt+1)M=U_t.
+The source root formula also gives q0=(1-delta_L)M<M, and eventually
+q0>23M/24. These statements concern that rational cyclic profile.
+
+RESTRICT: its actual states have not been shown ordinary integers or native
+odd Collatz states. A rational realization of a symbolic parity word does
+not supply an ordinary native history with those same values.
+
+The smallest missing attachment is particularly sharp if these values are
+retained. Write q_t=R_t/D with integral phase numerator R_t. The recurrence
+gives
+  2^et R(t+1)=3R_t+D.
+Because D is coprime to both 2 and 3, divisibility D|R_t at any one phase
+propagates in both directions around the word. Thus integrality of even
+ONE retained rational outside start forces every phase integral. Each odd
+phase numerator R_t is odd and D is odd, so the integral odd states are odd;
+their positive recurrences then give precisely the prescribed valuations.
+Equivalently, a single integer state of this rational cycle is already full-D
+admission, D|rho(e). Compression/expansion supplies the actual indexed cycle.
+
+Consequently, replacing "rational outside arc" by "ordinary native outside
+arc with the same original cyclic values" is not a small automatic upgrade.
+It is the original integer admission problem. The two scalar equalities,
+caps, coarse distinctness, and positive rational genealogy have not paid it.
+
+3.2 ACCEPT: a composed mixed-domain family with true native outside histories
+
+There IS a useful, explicit word-level transfer to REAL1. For each chosen
+DENALI word, select in the original cyclic order an adjacent boundary
+e_i=1 followed by e_(i+1)=E>=2. Both exponent types occur since u<n<2u.
+Keep their original labels. These are the two free singleton maps, with
+  c1=3/2, b1=1/2, c2=3/2^E, b2=1/2^E.
+The complement is one true prescribed outside arc of length u-2>=1 and
+actual map
+  T3(s)=c3 s+b3=(A3 s+B3)/P3,
+  A3=3^(u-2), P3=2^(n-1-E), B3>0.
+Put C_total=c1 c2 c3=3^u/2^n<1.
+
+Choose any positive start s in the full native itinerary class
+  A3 s+B3 == P3 (mod 2P3)
+and above
+  s > c1 c2 b3/(1-C_total).
+The odd multiplier A3 makes this one residue class modulo 2P3. The native
+converse gives every actual internal positive odd state and exact valuation.
+Infinitely many such s exist. Removing starts divisible by three retains
+infinitely many, and all finitely many outside sources exceed any chosen
+fixed basin threshold once s is sufficiently large.
+
+From THIS SAME actual outside history put
+  Q(s)=c3+b3/s, K(s)=(c3-1)s+b3.
+Its threshold is exactly Q(s)c1c2<1. REAL1 therefore supplies the unique
+positive-real two-free-slot completion satisfying BOTH original product
+and first moment. No favorable product and moment summaries were chosen
+from different histories. This establishes a nonempty attained mixed-domain
+family with all of the following simultaneously:
+  - the selected original DENALI word, row, root index, height-one loss;
+  - its same-word coarse all-phase factor distinctness;
+  - one true positive odd ordinary native outside history;
+  - jointly attained outside Q and K;
+  - exact product and moment with two free positive-real singleton starts.
+
+RESTRICT: changing the outside values does not retain the rational cyclic
+profile from 3.1. It pays no numeric canonical root window, original caps,
+free-slot ordinary integrality/valuation, indexed seam joins, global
+distinctness or least period. The word's original root INDEX is retained;
+its assigned root VALUE is not thereby admitted. On each fixed word the
+unbounded s family eventually violates the fixed outside physical cap.
+Fixed-word integer product finiteness remains compatible: only finitely
+many starts could also have a fully ordinary integer completion there.
+
+This is an actual transfer to REAL1's stated mixed class and could be used
+as a precisely scoped coarse-information nonrejection calibration. It is
+not a new CR15 full ordinary-integer escape, or proof that imposing caps
+and integer free admission leaves any member of this family alive.
+
+3.3 The exact-row gate survives both comparisons
+
+DENALI2's stronger same-family necessary condition remains
+  B(n,u,1)=ceil log2(2+2/(2^(eta/u)-1)),
+  h_*=[alpha/(1+alpha)] H2(1/8),
+  liminf B/log2 n >=1/h_*
+on any unbounded full-D-admitted coded-family subsequence. Equivalently,
+  z/u-alpha <= n^(-1/h_*+o(1)).
+The construction does not show the exceptional rows exist, much less their
+integer admission. If B is shorter than ceil(5 log2 n), coarse distinctness
+cannot be promoted to distinctness at B. The mixed family in 3.2 may include
+words excluded by this full-integer exact-row requirement, because its free
+states are real. No logical conflict arises and no stronger gate is erased.
+
+4. ACCEPT the all-phase bounded-address reconstruction transfer, with scope
+
+Entry 12 has an exact, independently checkable map to CR15 closure.
+For the periodically extended physical word w, let a_j be the least positive
+length-b parity-cylinder address, so 1<=a_j<=2^b. If
+  H>=1, b>=1, 2^b>3H+1, and a_j<=H at EVERY physical phase,
+then adjacent overlaps give
+  T_(w_j)(a_j) == a_(j+1) (mod 2^(b-1)).
+Both sides are positive and strictly below 2^(b-1), since
+  T_(w_j)(a_j) <=(3H+1)/2<2^(b-1),
+  a_(j+1)<=H<2^(b-1).
+Hence equality holds at every original edge. One full lap gives
+  D a_0=rho(w).
+At the physical one positions E_t, set x_t=a_(E_t). The expanded native
+transitions then compress to
+  2^et x_(t+1)=3x_t+1
+with positive odd endpoints, exact valuations and ORIGINAL indexed joins.
+Thus the bounded-address hypothesis reconstructs the CR15 full integer
+profile; product and moment follow automatically. Coprimality gives least
+period. Neither scalar nor distinct factors was needed in this implication.
+
+On DENALI's original rational bridge, its imported physical cap is
+  H=2^height/(2^(eta/u)-1)+1/2.
+With b=ceil log2(3H+2), the preceding address condition is equivalent to
+full-D admission because the actual rational cyclic states already obey
+that H. This is the source's same-word reconstruction boundary, not a new
+positive charge. Its strict margin and positive representative convention,
+including address 2^b for the all-zero factor, must be retained.
+
+RESTRICT this transfer to the actual all-phase address observations.
+Coarse factor distinctness says the cylinder labels differ; it gives no
+bound on their integer representatives. A finite native CR15 outside block
+supplies only windows within its actual itinerary. Windows crossing an
+unjoined original boundary are not paid by separately true internal blocks.
+Caps on arbitrarily assigned odd block states also do not automatically
+give DENALI's rational-profile common physical H. A full transfer must
+supply every required periodic window and its bound on one assignment.
+
+This reconstruction uses accumulated overlapping future cylinders at ALL
+physical phases. It is not a single-center coarse reconstruction result.
+It has no direct proved numeric dominance over FALCON's two-sided mixed
+moduli or ENV1's one receiver/past-residue envelope. Those use different
+observations and cap hypotheses. The common fact that a bounded congruence
+can force equality is not a population-preserving transfer between them.
+
+5. Complete-lap repayment pins are not ordinary native histories
+
+Entry 11 works with the original canonical boundary repayment amplitudes
+y_i=beta_(r_i)/3^(ell_i-1), satisfying
+  A_i y_i-B_i y_(i+1)=q_i,
+and their complete-lap positive CRT representatives mu_i. These are
+repayment/source coordinates, not the ordinary odd Collatz states r_i
+and z_i of REAL1. Positivity/integrality of mu_i alone is no proof of a
+native itinerary with actual positive numerator B.
+
+The source proves
+  mu_i-y_i=(N_lap/D)k_i, 0<=k_i<D,
+  sum c_i mu_i-budget(L)=(N_lap/D)sum c_i k_i,
+  k_i all zero iff full-D admission.
+The c_i are positive. Therefore its exact excess is the existing full-D
+phase and vanishes on admitted targets. The two sides cannot be charged
+as independent resources. To use these mu_i as CR15 native block endpoints
+one would first need an explicit map to the same original affine histories,
+their actual numerators/valuations and physical caps. No such map is supplied
+by the coarse-factor family, the pin inequalities, or the fact that mu_i
+are positive integers. Inferring universal positive excess would merely
+assume the target exclusion this route still seeks.
+
+6. Limited useful transfers from /02 PW1/PW2 and the NG1 restriction
+
+PW1's physical carry
+  2a_(j+1)^(b)-3^(w_j)a_j^(b)-w_j=2^b kappa_j^(b)
+maps directly to the same physical branch operator on the common word.
+Different radii satisfy its digit compatibility. Multiplication by 2^b
+is invertible modulo the odd determinant, so their cokernel obstructions
+are the same original phase up to a unit. This does not mean their actual
+representative bounds are identical; it means they cannot be added as
+independent full-D divisibility charges. Integrality of the specific high
+part (X-a^(b))/2^b again reconstructs the integer cyclic profile. It does
+not follow from two scalar equalities on unmatched native blocks.
+
+PW2 has a clean word-statistic transfer in the common original coprime
+scope. Since the zeros following exponent et form a run of length et-1,
+  N00=sum_t (et-2)_+.
+Thus /02's accepted same-bridge Green inequality reads, for nonzero L,
+  delta_L > [2^(-z/u)/Lambda]
+            (2^((sum_t(et-2)_+)/u)-1), Lambda=2^n/3^u.
+This prices excess exponents above two on the SAME original legal word.
+The zero bridge is its separate zero-cost/null case. This transfer needs
+no native outside assumption or two scalars; it is already a legal geometry
+corollary of the existing Green allowance. No implication forcing enough
+such excess from integer admission, from true outside histories, or from
+the joint scalars is provided. There is no noncoprime extension here without
+rechecking the rank argument, and no new universal small-cost upper bound.
+
+Finally, /02 correctly retains IA-R3.35--36: a primitive original full-D
+canonical boundary already has nonzero repayment at every coefficient and
+therefore all-gap activity. This does not assert all-gap activity for a
+general signed source or an arbitrary partial CR15 history assignment.
+Their equality to that original canonical admitted repayment must first
+be proved. Searching for forced activity in the already-admitted canonical
+population would repeat a paid premise, not resolve the missing attachment.
+
+7. Exchange payload and next discriminator
+
+ACCEPT the two precise transfers: (i) a rational cyclic, capped, joined
+coarse-factor family on the same original words; (ii) by composing REAL1,
+a native-outside/two-real-free joint-scalar family retaining those words,
+their original geometric cost and their coarse factors. RESTRICT them to
+their different state domains. They do not prove their intersection.
+
+ACCEPT the exact all-phase bounded-address reconstruction implication and
+the PW2 exponent-statistic translation. Neither supplies a rejecting
+uniform receiver/completion restriction on the CR15 hard integer class.
+DISALLOW automatic import of complete-lap repayment representatives as
+ordinary histories or of factor labels as bounded integer addresses.
+
+The smallest concrete remaining attachment for the mixed family is to
+intersect, on the SAME selected original word and SAME outside history,
+the unique REAL1 free solution with both original native integer classes,
+all original caps/root constraints, the exact-row gate where required,
+and the retained receiving labels. If instead the original cyclic rational
+values are preserved, even one integer outside entrance is already full-D.
+If every periodic address is bounded with the Entry 12 margin, all joins
+are already reconstructed. A useful new statement must act below those
+complete reconstruction hypotheses, or produce an actual same-witness
+integer/cap attachment; neither follows from the existing coarse-factor
+attainment or from separate existence in its two relaxed realizations.
