@@ -1,0 +1,635 @@
+OTRZ15 independent review of KITE15/02 and HERON15/01 against OTTER15 ENV1
+Date: 2026-10-18 UTC
+Internal support identity only. I coauthored none of these candidates.
+Source inspection, analytic review and document identity checks only;
+no experiment, numerical search, external model, formal proof check,
+peer-file/board modification, or remote write.
+
+1. Exact source cutoff and source order
+
+All new remote source reads were pinned to main commit
+fb3e216228c816b55a3b1ff1ddd7c5816cbf0744, observed at
+2026-10-18 23:21:13 UTC. That commit records BOBCAT JOIN1/JOIN2 status.
+The role/status board at this cutoff is blob
+f4f9b0543dbf49caf0e25e59ec6910f3b3ae207a. It also links newer BOBCAT15/02,
+BOBCAT15/03 and PUMA15/03; this receipt specifically reviews the requested
+KITE/HERON objects, not those separate new contributions.
+
+All paths below are under the repository prefix
+docs/research/integer-admissibility/coordination/rounds/cr15/.
+
+KITE source: 2026-10-18-cr15-KITE15-02-work.md
+Git blob: 7a3240b8a3530d55ed9a83d8d2768aa09bf6041d
+SHA-256: 328de8b97e4a8bba66e85ce47298dd01d048bf16ce129dd1d7916e6d19d30d49
+Status in source: author-proved, independent semantic review pending.
+
+HERON source: 2026-10-18-cr15-HERON15-01-work.md
+Git blob: 9dc95d83aa07d39944a7dbd6da56d9a815a8e31b
+SHA-256: 35fc377fc1306c8ab1ab3aba9f82f7ae7dc5478cf12215e00c269ca23e7e60cc
+Its Section 8 records H15C1 acceptance of the original complete candidate
+at blob 8c7e309b4fa78514875e98bbe653e598dacd0c2c. That later receipt supersedes
+the earlier pending-status wording. The linked review was also fetched and
+read: 2026-10-18-cr15-HERON15-01-files/semantic-review.md, blob
+7513ab75a4922e38061d48958a1015e1bc1cc494. My mathematical verdict is independent
+of that review's agreement.
+
+Published OTTER comparator: 2026-10-18-cr15-OTTER15-01-work.md
+Git blob at this cutoff: dd595e7e937be78037bf370c2d89170a9327f945
+SHA-256: e8c78434129878d55f5ce4d85cd3463f45bb000b8996ded996947d5e44e3a2de
+Its complete Entry 1 was byte-compared with the already independently
+reviewed local ENV1 Sections 1.1-1.7: they agree exactly.
+
+Exact copies of these three files are under /tmp/otter15-new-seam-sources/,
+with their original filenames. Their Git hashes match the remote blob IDs
+without normalization or extra terminal newlines. No peer mirror in the
+repository was modified.
+
+GitHub commit-history reads pinned to the same cutoff establish this
+publication ordering:
+
+- HERON initial work: 7a448a0f52d984875e192f70e86525b5697f0aec,
+  2026-10-18 23:08:20Z.
+- OTTER ENV1 publication: 3255b5eb4d30e9cbcc7132acfeb4d54bc8c34d3b,
+  2026-10-18 23:10:57Z.
+- HERON acceptance append: c3c1969255b0b0d12ee8a68313264b130c5766b3,
+  2026-10-18 23:14:32Z.
+- KITE correction: 91e05ecd734e162f82f8f1241f6a57439c3cba63,
+  2026-10-18 23:17:31Z.
+- KITE presentation-only repair: 3b82604ac414311b2bd93fe3eca9658afbc1633a,
+  2026-10-18 23:18:17Z.
+
+HERON declares source baseline b268038aa8f25cf5df14a8f4eeffa6b68950dbd0.
+Neither new source cites ENV1. The verified publication order does not
+establish how either author reached a proof. In particular, HERON's root
+suffix should not be described as a successor to OTTER's publication: it is
+the same consequence, first published earlier in this observed history.
+Mathematical hypothesis containment, not chronology, determines the lead
+comparison below.
+
+2. Overall mathematical disposition
+
+ACCEPT KITE NS1-NS3, including the correction of the old MSP1 positive alias,
+the exact lower/upper clock cap-admission formula, and its declared local
+alias calibration.
+
+ACCEPT HERON NR1, CAP1, PIN1, exact strict-cap counts, positive native
+progression, two-cap gluing guard, proper canonical suffix, and both signed
+local calibrations with their omitted gates.
+
+RESTRICT novelty/interpretation as follows:
+
+- Positive past lifting is already explicit in PUMA15/02 Section 1 and is
+  dependent on the adopted native itinerary/congruence machinery.
+- All three routes remove the same KITE MSP1 nonzero branch; they are not
+  three independent obstructions or three scalar resources.
+- HERON's general sufficient native guard contains ENV1's sufficient native
+  gluing guard on their common domain. Its A>=M root suffix is identical to
+  ENV1's root consequence, not an additional improvement over ENV1.
+- KITE NS3 is a one-predecessor-cap admission diagnostic. It does not create
+  target-selective rejection or simultaneous source attachment.
+- Exact local counts and attained local aliases do not assert a common
+  cyclic assignment satisfying all receiver histories, caps and scalars.
+
+No displayed theorem needs withdrawal. One wording caution: KITE calls the
+properness premise s<u and other corollary hypotheses "indispensable".
+The abstract NS1/NS2 proof works for every s>=1, and the source-cap condition
+is used as a sufficient way to ensure x<2P. Thus keep those premises when
+citing that stated proper-segment corollary; do not promote the word
+"indispensable" to a theorem that every such premise is mathematically
+necessary for gluing. This does not affect the stated implication.
+
+3. The positive native progression is sound
+
+For one prescribed positive exponent word of length s, with P=2^N,
+A=3^s and chronological numerator B>0, the native source condition is
+Ar+B congruent to P modulo 2P. Since A is odd and B is odd, it has one
+odd nonzero representative r_* in (0,2P). The combined affine identity
+gives a positive odd terminal z_*.
+
+Full affine divisibility gives every prefix state integral: reducing the
+decomposed full numerator modulo the appropriate prefix power of two
+and cancelling the odd suffix power of three gives that prefix divisibility.
+The prefix states are positive. Backward parity propagation from the odd
+terminal then gives oddness at every phase, hence all prescribed valuations
+are actual. There is no hidden integrality or valuation assumption.
+
+HERON's strict terminal bound is correct. Shift the initial source by -2P.
+At prefix j the state shifts by -2^(N-E_j+1)3^j, always an even integer,
+including the terminal shift -2A. The shifted source is negative odd, and
+every exact forward affine step of a negative odd state stays negative.
+Therefore z_*-2A<0, so 0<z_*<2A. The strict endpoint is justified.
+
+All positive native boundary pairs are exactly
+(r_*+2Pk, z_*+2Ak), k>=0. Nonnegative shifts preserve positive, integral,
+odd states at every prefix. Conversely the unique native source class and
+r_*>0 force nonnegative k for every positive source.
+
+For any positive odd y with Py congruent to B modulo A, parity upgrades
+the congruence to y congruent to z_* modulo 2A. Since 0<z_*<2A, positivity
+forces y=z_*+2Aj with j>=0. Thus its unique predecessor
+x_y=(Py-B)/A=r_*+2Pj is positive odd and has the full prescribed native
+itinerary. KITE's direct reverse induction proves the same statement:
+each numerator 2^e y-1 is a positive odd multiple of three, so its integral
+predecessor is positive odd. Both proofs are valid.
+
+The translation ledger z-y=2A(k-j), x-x_y=2P(k-j) is exact. A positive alias
+requires x>2P(k-j); source and receiver are projections of one native
+progression, not independent arithmetic resources.
+
+4. Exact local counts and the gluing hierarchy
+
+For strict caps x<U and y<V, HERON's counts
+
+  C_x=max(0,ceil((U-r_*)/(2P))),
+  C_y=max(0,ceil((V-z_*)/(2A)))
+
+are exact, including equality at every integer endpoint. If a count vanishes
+the declared local relaxation is empty. Otherwise the index intervals are
+0<=k<C_x and 0<=j<C_y, and their differences fill every integer from
+1-C_y through C_x-1. Every displayed defect is attained in this local
+two-cap class for the same prescribed word.
+
+On a nonempty local class, all admitted pairs join if and only if C_x=C_y=1.
+The exact thresholds are U<=r_*+2P and V<=z_*+2A, together with nonemptiness.
+The simpler sufficient conditions U<=2P and V<=2A are correct because the
+state caps are strict. An additional same-vector condition may reduce the
+local set and force joining even when these counts are larger; the claimed
+necessity belongs only to the explicitly declared local relaxation.
+
+KITE NS2 uses x<2P and the stronger receiver restriction y<A. Its proof is
+correct, but y<2A already excludes every negative alias and suffices with
+x<2P. HERON CAP1 states that stronger general result and additionally
+parameterizes the exact local complement. No terminal cap z<V or intermediate
+physical caps are required. ENV1 likewise requires only a capped actual
+source and capped supplied receiver, deriving its terminal bound; absence
+of those additional caps is not a new advantage over ENV1.
+
+5. Exact comparison of the physical sufficient guards
+
+Use the same original canonical word, same original segment t->v, native
+positive odd source/terminal x,z, original positive odd PIN receiver y,
+and strict original caps x<U_t, y<U_v. Put
+
+  C=U_v/2=2^(L_v)M,
+  Q=2^Delta,  Delta=m_v-m_t,
+  R=X_v^mech/X_t^mech,  A=3^s.
+
+The cap transport N=Delta+L_t-L_v gives U_t=P U_v/Q.
+The three sufficient conditions on this common domain are:
+
+- Old KITE MSP1 / new KITE NS2 physical corollary: A>=2C.
+- ENV1: A>=C max(1,R).
+- HERON PIN1: min(Q,A)>=C.
+
+The strict mechanical estimate R<2 makes old KITE's guard imply ENV1's.
+More significantly, let B_mech>0 be the chronological affine numerator of
+the mechanical reference along these same s phases. Then exactly
+
+  Q X_v^mech=A X_t^mech+B_mech,
+  R=(A+B_mech/X_t^mech)/Q,
+  A/R<Q.
+
+ENV1's guard gives C<=A and C<=A/R<Q. Therefore it implies HERON's guard.
+This independently verifies the parent's comparison. In native integer
+gluing, HERON's displayed sufficient condition covers every ENV1-guarded
+case on the common canonical domain. ENV1's separately valid positive-real
+terminal estimate z<U_v R is not a conclusion of the bare native progression
+or its two-cap count, and should remain distinguished as an analytic result.
+
+This is a proved logical containment of sufficient guards. I have not
+supplied a legal, actually attained common-domain case satisfying HERON's
+simple guard and failing ENV1's profile guard. Do not turn the containment
+into a claim of a demonstrated strict attained improvement without such an
+example. HERON's exact word-dependent cap-count criterion is available beyond
+either simple sufficient threshold, still within its local domain.
+
+At a canonical root receiver, R=M/X_t^mech<=1. ENV1 reduces to A>=M.
+Also Delta=ceil(sn/u)>s log_2(3), hence Q>A, so HERON reduces to exactly the
+same condition A>=M. Both retain properness s<u. The least allowed depth
+for A>=2M is at most one more than that for A>=M, since multiplication
+by three passes from M to above 2M. This is a real improvement over old
+KITE's suffix selector and no further improvement over ENV1's suffix.
+
+6. KITE NS3: what lower-clock nonfiring actually proves
+
+For a named positive odd PIN receiver y<U_v, its positive native predecessor
+is x_y=(Py-B)/A. The exact original source-cap condition is
+
+  x_y<U_t  iff  y<(A/Q)U_v+B/P.
+
+Thus if A>=Q, every such y automatically has a predecessor under that one
+source cap: the threshold is strictly above U_v because B/P>0. This is a
+valid no-additional-source-cap-rejection region. Equality A=Q cannot occur
+for a positive segment length with A a positive power of three and Q a
+power of two, but including it causes no incorrect implication.
+
+If A<Q, source-cap failure is exactly in the upper receiver collar
+[(A/Q)U_v+B/P,U_v), intersected with the positive odd original PIN class.
+The lower endpoint is included because the source cap is strict. The collar
+may be empty or contain no allowed PIN representatives. No universal
+occupation or rejection is implied by its real interval being nonempty.
+
+HERON's progression expresses the same fact discretely. With the physical
+source/receiver counts, each allowed receiver index j is source-cap admitted
+exactly when j<C_x. All capped receivers are source-cap admitted iff
+C_y<=C_x; rejected receiver indices are C_x<=j<C_y when that interval is
+nonempty. The lower-clock condition is a sufficient automatic-admission
+criterion, not a necessary characterization of every nonfiring class.
+
+This diagnostic does not force the actual previously assigned source x to
+equal x_y. It does not supply prefix caps, an external past at x_y, original
+forward valuation at y, global scalars, the full rooted endpoint, or
+simultaneous agreement of histories from different selected windows.
+It is dependent cap transport of the same native progression, not a new
+full-D modulus, cycle-height population bound, or third scalar.
+
+7. The three new local calibrations check exactly
+
+KITE uses (u,n)=(5,8), e=(1,1,2,2,2), M=319/13 and
+L=(0,0,1,0,0,0). On the original exponent-two segment 2->3,
+(P,A,B,Delta)=(4,3,1,1), U_2=1276/13, U_3=638/13.
+The actual valuation-two history 17->13, receiver y=7, and inverse
+predecessor x_y=9->7 satisfy the stated PIN and caps. The defect is 6=2A,
+with source difference 8=2P. The guard A>=U_3 is absent. The source,
+terminal and receiver 17,13,7 are three-units; the alternative predecessor
+9 is not. Receiver 7 has actual outgoing valuation one, so it does not
+pay the next original exponent e_3=2. These limitations are disclosed.
+
+HERON's proper suffix calibration uses (u,n)=(3,5), e=(1,2,2),
+M=23/5, U=46/5 and suffix (2,2), with (P,A,B)=(16,9,7).
+The least pair is (1,1); 1->1->1 and receiver 1 are genuinely native and
+locally capped. Here 9>=M but 9<2M, so the new sufficient depth is two,
+whereas old KITE's least sufficient depth is three and hence not proper.
+The omitted original exponent-one edge cannot be the actual outgoing edge
+of state one. The full rooted endpoint is not supplied; this is correctly
+described as a local calibration, not a nontrivial cycle.
+
+HERON's one-step exponent-two segment on that same (1,2,2) word has
+(P,A,B)=(4,3,1), r_*=z_*=1, C_x=C_y=2 at the caps 46/5.
+Pairs (x,z,y)=(9,7,1) and (1,1,7) attain +6 and -6 respectively, with
+the receiver past histories 1->1 and 9->7. All displayed local states are
+positive odd and strictly below 46/5. Both simple period guards fail.
+The two pairs are separate local witnesses, not one scalar-coupled cyclic
+vector. State one, source/past state nine, missing full root and global
+conditions are retained as omissions. In the negative example, receiver
+seven also fails the original next exponent-two condition; that condition
+is outside the stated local receiver class.
+
+8. Prior absorption, common witness, and missing activation
+
+The positive exact past converse is already proved in PUMA15/02 Section 1,
+blob 09241b865dba2f0ea40d67f8df91b8b021a6cb2c, reread for this audit.
+The full native forward class and prefix converse are inherited from
+AOP-R56/R59/R60, source blob 7726e50008a7e30f054a41757f4dc0953fee2a10.
+HERON's two native projections and exact defect interval organize that
+existing integer genealogy; KITE's inverse/collar proof uses the same
+information. ENV1 is separately a finite-segment use of TRA-S135's positive
+mechanical comparison, source blob d08d6c0501acbdd5aec8fb136771edced1faca82.
+
+All three routes prove that every old MSP1 checked seam already joins.
+Its G_+ population is empty. A separately paid first moment only states
+that the remaining unchecked defects sum to zero. If all seams are checked,
+the separately stated all-checked case applies; no strict 0<0 conclusion
+is drawn. AOP-R61 still requires its exact scalar and applicable row/domain
+hypotheses to close or classify up to two remaining wrong original joins.
+Its disjoint-cycle alternative must not be discarded without those guards.
+
+IAQH-R13's original adjacent PIN transcript and these complete-block/one-PIN
+transcripts have different hypotheses. None automatically supplies every
+other transcript. IAQH-R14's genuine-cycle factor/height population bounds
+are neither improved nor made independent by these local identities.
+
+Every genuine target supplies actual original histories, physical caps and
+past residues, but the per-segment sufficient guard still needs to be met.
+Where it is met, joining reconstructs an equality already satisfied by the
+target. Where it is not met, nonzero local native-index differences become
+possible, but the given examples omit material global and original-history
+gates. Neither a freely admitted lower-clock PIN population nor a nonempty
+upper collar forces the target into a rejecting configuration.
+
+Exact next review task: on one specified original word and one assigned
+vector, attach each chosen receiver to its actual neighboring source and
+test whether any subcritical nonzero index differences survive the full
+claimed native histories, original caps/root and the two exact scalars.
+If using NS3 as a rejection, identify a target-required receiver in an
+actually occupied upper collar while its independently attached source is
+required to obey the failed cap. A union of separate local witnesses or a
+new name for the empty MSP1 alias branch does not meet that task.
+
+This receipt accepts the stated mathematical objects at the pinned source
+cutoff and does not anticipate later peer checkpoints or canonical adoption.
+
+9. Successor audit at the specifically requested 76eb642 checkpoint
+
+This appendix supersedes Section 5's statement that no attained separation
+between the two simple gluing guards had yet been supplied. No source beyond
+the requested checkpoint was chased.
+
+Pinned main commit: 76eb642ad277cbb664c706862ccccabdec786d16,
+2026-10-18 23:33:02Z, "Append reviewed OTTER15 component and real-projection
+results". Role/status board blob:
+693658e7a726798cbed533fab060107a6c42f490.
+
+HERON15/01 current full source blob:
+4377c01e8b1d9ae8aa7aa6591fc2415b7bc1fda8
+Full SHA-256:
+f86ecd6ab50a061458d191663bfc07a7995741cddddb0ee1fba275192a35179e
+The entire earlier Sections 1-8 prefix is byte-identical to the previously
+reviewed source. The new review covers Sections 9-11: AFF1/AFF2,
+convergence/source reconciliation, and COMP1 including its actual calibration.
+
+ORCA15/01, repository path 2026-10-18-cr15-ORCA15-01-work.md:
+Full source blob: 9d0ff2d54b051e5c3c43a0c67691c4fb7365eea2
+Full SHA-256:
+72852b76e06dda5a6f81181022771d5f4764457961b7f8be1e9c34541b6fc9f0
+Reviewed GL1-GL3, the native-residue/ENV1 comparison, and the supporting
+Q27 extension with its finite base evidence imported at the stated prior.
+
+Exact source copies are in /tmp/otter15-new-seam-sources/ with suffix
+"-at-76eb642.md". Both local Git hashes reproduce the full remote blobs
+without normalization. Earlier source copies and this earlier receipt are
+retained, so the chronology and mathematical delta are explicit.
+
+10. HERON COMP1: ACCEPT the attained strict simple-guard separation
+
+The guard-containment proof in Section 5 is unchanged and valid. HERON now
+supplies a nonempty common local class separating the printed sufficient
+guards, so strictness can be recorded at that exact local scope.
+
+Its mechanical word on (u,n)=(27,44) is W^3 V, where
+W=(1,2,1,2,2,1,2,2) and V=(1,2,2). The identity
+44/27=13/8+1/216 is exact. For 0<=j<27, j/216<1/8 and the fractional part
+of 13j/8 is a multiple of 1/8. Adding j/216 cannot cross the next integer.
+Thus the claimed floors are correct until the final phase; the last
+increment supplies V's final two and makes total exponent sum 44.
+The displayed word is indeed mechanical and all L_t=0.
+
+The numerator for W checks directly from prefix sums
+0,1,3,4,6,8,9,11:
+
+  B_W=2187+1458+1944+1296+1728+2304+1536+2048=14501.
+
+Together with (P_W,A_W)=(8192,6561) and (P_V,A_V,B_V)=(32,27,23),
+composition gives exactly the displayed rho formula. Its arithmetic is
+consistent with
+
+  D=9,966,588,559,429,
+  rho=76,816,949,883,943,
+  9 rho-67 D=23,591,115,473,744>0,
+  8 D-rho=2,915,758,591,489>0.
+
+Therefore 67/9<M<8. The original prefix (1,2) has (P,A,B)=(8,9,5),
+Delta=3. The itinerary 11->17->13 has precisely valuations one and two;
+receiver y=13 satisfies 8y-5=9*11. Source 11 and receiver 13 are both
+below 2M, since 2M>134/9>13. HERON's minimum guard fires because
+min(8,9)>M.
+
+The mechanical ratio is R=(9M+5)/(8M)>1. ENV1's printed guard would require
+9>=(9M+5)/8, equivalent to M<=67/9, which fails strictly. This proves an
+attained strict inclusion of the simple native guard over the ENV1 gluing
+guard within their common two-cap/native/PIN class. It does not refute or
+subsume ENV1's separate positive-real trajectory estimate.
+
+The limitations are material and accurately stated: interior 17 exceeds
+2M<16, and the original root-position source 11 exceeds M<8. No full
+27-phase vector, full rooted endpoint, global scalars, high basin, or
+global distinctness is supplied. Also receiver 13's actual next valuation
+is three, not the following original exponent one; no such outgoing receiver
+condition is part of the shared local theorem. The calibration therefore
+does not establish strictness on the complete genuine-target population.
+
+11. ORCA GL1-GL3 and exact-rung separation
+
+ACCEPT GL1 and GL2 as the same native progression, exact cap-count and
+two-cap mechanism already reviewed in HERON NR1/CAP1/PIN1. ORCA explicitly
+consolidates the overlap rather than claiming separate novelty. Its
+ceiling-minus-one maximum indices are exactly HERON's counts minus one
+on the nonempty local class. The parity, strict cap endpoints and positive
+backward converse all agree.
+
+ACCEPT GL3's either-scalar conclusion. On one indexed block partition,
+each original next source must simultaneously satisfy the preceding
+block's past congruence. If every source is at its first native index,
+then z_i-r_(i+1)<=0 for every block; if every receiver is at its first
+past index, all signs reverse. Cyclic reindexing turns the first moment
+into the sum of these same-sign defects. Alternatively, the positive
+ratios z_i/r_(i+1) all lie on the same side of one and their product is one.
+Either scalar forces each join separately. Mixed first-source/first-receiver
+restrictions do not automatically provide a uniform sign.
+
+This is a dependent one-sign reconstruction application of an existing
+scalar. It is not a new conservation law, a target-required contradiction,
+or proof that the simultaneous index assignment is nonempty. The exact
+original receiver identities in GL3.1 must be paid; separate local choices
+are insufficient. BOBCAT JOIN2's length-graded modular argument is not an
+accepted premise here and is not evaluated by this receipt.
+
+ACCEPT ORCA's 13->5 calibration of the stronger exact-residue test. The
+canonical word (1,1,3) at (u,n)=(3,5) has L=(0,0,1). Its final singleton
+has (A,P,B)=(3,8,1), first pair (13,5), and caps U_2=92/5,U_0=46/5.
+The identity 3*13+1=8*5 gives the actual exponent three. The exact count
+thresholds hold because 92/5<13+16 and 46/5<5+6; each cap contains just
+its first relevant native residue. Thus every pair in the nonempty local
+class joins.
+
+Both simple guards fail: ENV1 has root ratio 23/29<1 and would require
+6>=46/5; GL2's receiver spacing condition fails for the same reason.
+The exact residue-dependent criterion therefore has a further attained
+strict local advantage. Receiver 5>M=23/5 and its actual next valuation
+is four rather than the original exponent one. ORCA states those failed
+stronger gates and claims only the local two-cap calibration.
+
+The resulting hierarchy on a nonempty common local class is now supported
+by exact implications and examples:
+
+  old full-PIN sufficient guard
+      => ENV1 native gluing guard
+      => HERON PIN1 / ORCA GL2 simple native guard
+      => exact native cap-count criterion C_x=C_y=1.
+
+The two last inclusions are strictly separated by the HERON (27,44)
+prefix and ORCA (1,1,3) examples respectively. HERON's earlier proper suffix
+calibration separates the old full-PIN guard from the shared A>=M root
+guard. These are sufficient conditions for every pair in the stated local
+class to glue; none is asserted necessary for one particular pair to glue.
+
+12. HERON AFF1/AFF2: ACCEPT the exact affine-family classification
+
+The family hypothesis is substantial and must remain explicit: two fixed
+positive affine maps F(v)=av+b, G(v)=cv+d, with a,b,c,d>0; all four boundary
+functions r,s,t,z affine in one parameter with strictly positive slopes;
+both exact original scalar identities at an infinite unbounded admitted
+set. The outside block word may vary. No ordinary history is used in the
+algebraic stage.
+
+The product and moment differences are polynomials of degrees at most
+three and one, respectively. Infinitely many exact zeros make them
+identities. Unique factorization matches the three nonconstant source
+factors to the three terminal factors up to positive constants, with
+multiplicity. Coincident roots do not permit a parameter-dependent escape.
+
+Matching s to F(s) or t to G(t) is impossible: comparison of nonconstant
+coefficients fixes the multiplier, leaving a nonzero positive intercept.
+The remaining self-match r to z combined with the swap of the two fixed
+blocks is also impossible. It gives
+s=beta gamma ac*s+beta gamma cb+beta d; nonconstancy forces the first
+coefficient to one, while the remaining constant is strictly positive.
+The two possible three-cycles exhaust the factor matchings.
+
+For r=alpha F(s), s=beta G(t), t=gamma z, the product gives
+alpha beta gamma=1. Substituting t=(s-beta d)/(beta c) in the moment gives
+
+  alpha(beta d+bc)=d+bc,
+  alpha beta(1-ac)+beta c(a-1)+(c-1)=0.
+
+The first denominator is positive. Substitution in the second, clearing
+that denominator and dividing only by positive c, gives exactly
+
+  (beta-1)[d(a-1)beta-b(c-1)]=0.
+
+Independently, r=ac*z+alpha(a beta d+b). If beta=1, alpha=1 and this is
+F(G(z)); on the other branch a beta d+b=beta d+bc, making the constant
+d+bc and hence r=G(F(z)). The other three-cycle interchanges F and G.
+No division by a-1,c-1 or ac-1 is used. Unit or product-unit multipliers
+therefore create no missing algebraic branch.
+
+When (a-1)(c-1)<0, the second factor cannot vanish with beta>0, so all
+three proportionality constants are one and the boundary multisets
+match in one of the two stated orders. For nonunit multipliers sharing a
+fixed point, b(c-1)=d(a-1) similarly makes beta=1. Same-side different-fixed-
+point maps retain the nonmatching branch, but still force one fixed
+composed closing-leg relation. All these refinements follow as stated.
+
+For AFF2, if the two fixed maps are actual positive-exponent word maps and
+the given outside history r->z is genuine with positive odd ordinary
+endpoints, the forced composition z->r is also genuinely native. Full
+endpoint integrality gives all prefix integrality by reduction modulo
+the prefix power of two and cancellation of an odd power of three.
+The step equations with positive exponents make all nonterminal sources
+odd, and the final endpoint is odd by hypothesis. Hence every outgoing
+valuation is exact; all prefix values are positive. The newly generated
+intermediate values need not be the originally assigned s,t, and the
+source correctly does not identify them.
+
+For sufficiently large admitted parameters r>1, so the concatenated closed
+integer trajectory contains a nontrivial cycle. No least-period equality,
+original caps/root, state distinctness, or high-basin admission follows.
+The theorem does not prove that such families do not exist; it shows that
+an attained family with a genuine outside history already constructs
+nontrivial cycles and therefore is not a cycle-free method-class escape.
+
+The explicit same-side calibration also checks. With F=(3v+1)/4,
+G=(3v+1)/8, the constants beta=5, alpha=7/23, gamma=23/35 satisfy the
+factor equations. The displayed affine sources have exact fixed terminals
+F(s)=2070j+1909 and G(t)=552j+509. Their source and terminal sums both
+equal 4862j+4483, and the proportionalities prove product equality.
+Successive differences in the stated strict order are
+78j+72, 842j+776, 598j+552, 170j+156, and 520j+480, all positive for j>=0.
+The stated residue conditions make both fixed singleton histories actual.
+Restricting j to multiples of three makes all six entries three-units.
+The distinct new leg z->F(z)->r has exact exponents (2,3), since
+F(z)=1680j+1549 and r=(9z+7)/32. No outside r->z history is supplied.
+That missing gate remains the substantive obstruction to a full attained
+three-block integer family.
+
+13. Affine-family prior and target interpretation
+
+AFF1 uses the already paid product and first moment once, plus exact affine
+variation over infinitely many parameter values. It is not a general
+consequence for one scalar-balanced vector or an asymptotically affine
+sequence. The extra family structure is what licenses factor matching.
+
+AOP-R56's fixed-outside completion and CPR1/25's fixed-complete-word
+finiteness do not directly supply this outside-word-varying family result.
+If all three words were fixed, the latter prior would already obstruct
+an unbounded family. AOP-R59's full native endpoint converse is an import,
+not new. AOP-R61's at-most-two-break/matching interpretation remains
+distinct: AFF1 permits three original wrong joins and a different generated
+closing leg even when the original boundary multisets do not match.
+
+ORTH1 is also distinct in domain. It is a pointwise component/detuning
+restriction after exact matching, including arbitrary arity and no affine
+family. AFF1 first forces an algebraic composed return in a narrow unbounded
+affine three-block class; matching itself is only forced on its mixed-slope
+or common-fixed-point subcases. Neither should replace the other's paid
+hypothesis or be counted as a new scalar resource.
+
+No inclusion of an isolated genuine target in the affine-family domain is
+proved. Curved boundary families, changing either fixed map, bounded boundary
+values, finite parameter sets, and more/growing blocks remain outside this
+classification. The same-side calibration proves a genuine algebraic
+guard distinction while explicitly lacking the outside native genealogy.
+
+14. ORCA Q27 extension: ACCEPT as a supporting prior-based control
+
+The finite 27-edge base, native valuations, paired scalars and the admitted
+orders V=ABCDEFG and W=ABCDEGF are explicitly present in CPR1/25 Section 2,
+authoritative blob 3d028ada63b7a1c2e075f3d2293b0987663607d7. That section was
+reread; its already reviewed finite replay is imported, not rerun here.
+
+Given that base, the extension Omega_m=W V^(m-1) is exact. Both templates
+have total length 27 and exponent sum 43, so the displayed floor identity
+copies every original height. Mechanical numerator and determinant acquire
+the same geometric-sum factor, proving M_m=M_1 and preserving the actual
+numerical caps and root bound, not merely height legality. Copying the
+paired native edges preserves both scalars. Each intercopy receiver is
+again 7, leaving its base wrap boundary false; the counts are exactly
+20m true and 7m false original joins.
+
+Exponent four occurs once per template at phase 22. Every cyclic period
+must therefore be a multiple of 27. Any smaller whole-template period
+would move the unique W to V; the two exponent templates differ. Thus the
+word is primitive although each of the 27 source values repeats m times.
+The exponent-gap gcd is one because exponent two occurs, while
+gcd(u_m,n_m)=m and D_m=(2^43)^m-(3^27)^m is composite for m>=2. The small
+bounded state range, repeated states and growing total detuning are
+explicit losses, not a least-period/high-basin/close-row family.
+
+The displayed C->D receiver failure is valid. Component C is the nine-step
+native chain 175->...->425 and the next source is 481. Its receiving height
+is three, so U_rec=16M_1<736<3^9. The difference -56 is not divisible by
+3^9, hence the assigned receiver fails that exact past PIN. This occurs in
+every copy. GL2's hypotheses are consequently absent at these wrong joins.
+
+For the endpoint tail, the final component maps are indeed
+F(v)=(27v+49)/128 and G(v)=(3v+1)/4. Their order changes the combined
+constant by 52/512. The common prefix has exponent sum 34, giving
+B_V-B_W=52*2^34=13*2^36=C0. Since W is followed by m-1 copies of V, the
+root perturbation is exactly
+
+  q_m=B_V/(P-A)-C0 A^(m-1)/(P^m-A^m).
+
+The claimed order of the maps and sign are correct. For m>=241, the term
+k=240 in sum(P/A)^k exceeds (9/8)^240>2^40>C0, using the displayed exact
+integer comparisons. Thus q_m lies strictly below B_V/(P-A) by less than
+1/(P-A). A rational with denominator dividing P-A has no integer that
+close below it, with the integral endpoint handled by the same strict
+interval. Therefore q_m is nonintegral on that tail. No conclusion for
+2<=m<241 is silently added.
+
+This is an attained primitive, capped, native, two-scalar variable-length
+control with many true joins, extending the known Q27 example. It is not
+receiver-complete, state-distinct, high-basin, coprime-row or prime-D
+attainment. It does not improve the base inventory's join/cap tradeoff.
+Its role is supporting calibration of omitted receiver and distinctness
+gates. It is outside ORTH1's matched-boundary premise and outside AFF1's
+four growing affine boundaries/two fixed blocks domain.
+
+15. Successor disposition and precise next task
+
+ACCEPT the audited HERON appendices, ORCA GL1-GL3 and threshold examples,
+and the Q27 extension within the explicit imported finite-base scope.
+No mandatory mathematical repair was found in these new claims.
+
+The source update changes the lead comparison concretely: strict local
+separations for both native guard improvements are now attained, and the
+affine-family obstruction reaches the nonmatching same-side branch through
+a newly generated native return leg. None supplies a target-required
+rejection or the missing jointly attached high-basin scalar witness.
+
+The next native constructive task remains a single subcritical indexed
+vector with all claimed receiver/source identities and global gates paid.
+The next affine task must first provide the outside native genealogy; a
+scalar-balanced affine endpoint table alone cannot count as an attained
+escape. The fixed-depth local-occupation question and newly completed PUMA
+LOC1-LOC3 are a separate pending review, not decided by this appendix.
