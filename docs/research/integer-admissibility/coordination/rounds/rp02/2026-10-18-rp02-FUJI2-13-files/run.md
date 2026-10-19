@@ -108,3 +108,78 @@ preregistration.
 
 Python standard-library math only. No packages, optimization library,
 randomness, network, row/word generation, or grid enlargement.
+
+
+## Outcome
+
+Executed exactly the preregistered standard-library diagnostic. No grid
+enlargement, optimization library, row generation, word generation, or
+randomness was used.
+
+### Two-state validation
+
+The dynamic-programming construction was checked at the declared fixed
+phases and \(\lambda\) values against ZI1's explicit two-state matrices.
+The maximum absolute entry error was
+\[
+\boxed{
+5.551115123125783\times10^{-17}<10^{-12}.}
+\]
+Thus the three-state diagnostic was allowed to proceed.
+
+### Declared three-state grid
+
+The best point on the exact declared grid was
+\[
+\boxed{
+\lambda=5.5,\qquad
+R_1=1.3,\qquad
+R_2=1.5.}
+\]
+Its trapezoidal pressure estimate was
+\[
+I_2
+=
+0.11099735175730646,
+\]
+giving
+\[
+\boxed{
+Q_{\min}
+=
+0.22634280091426637.}
+\]
+The full-\(D\) information rate is
+\[
+\frac{25}{128}
+=
+0.1953125,
+\]
+so the declared proof form misses by
+\[
+\boxed{
+\frac{25}{128}-Q_{\min}
+=
+-0.031030300914266368.}
+\]
+
+For diagnostic context, the best \(Q\) at each declared \(\lambda\) was:
+
+| \(\lambda\) | best \(Q\) |
+|---:|---:|
+| 2.5 | 0.3150983110880579 |
+| 3.0 | 0.2825058514775631 |
+| 3.5 | 0.25868930512625066 |
+| 4.0 | 0.24173178537280757 |
+| 4.5 | 0.23388662187059597 |
+| 5.0 | 0.22697745893821059 |
+| 5.5 | 0.22634280091426637 |
+
+The minimum occurs at the upper edge of the declared \(\lambda\) grid, but
+the miss is large compared with the ZI1 strict margin. Per preregistration,
+**no larger \(\lambda\), vector, or phase grid is being tried automatically**.
+
+Disposition: scoped negative evidence for the simple global three-state
+common-vector extension. It does not prove that every height-two pressure
+argument fails, nor that a different state compression or target-specific
+selector cannot close the class.
