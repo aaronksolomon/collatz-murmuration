@@ -303,3 +303,445 @@ EOF of the 38277-byte manuscript is 12818 bytes, SHA-256
 dde4d7615cd6962ec93e3537a4735dc75156892b35b87bf6e4cf160e4b8c324e.
 The IAHS source pin d145e31d753c730af493dec72ab7d0a69198e6a2 is also
 reproduced exactly after removing the mirror's one extra terminal LF.
+
+
+Review pass 3: new R7 source transfer and fixed-small-budget support
+----------------------------------------------------------------
+Independent review object: internal/otbs1-r7.txt, 750 lines, SHA-256
+f47c5741b8274b6fa0fe4a4f490d68c9e6f4653b1f78c73962cd6d822a58e01b.
+The complete support sections 1-7 were read. OTBS4 remains a noncoauthor
+of both the R7 transfer and OTTER15B's fixed-budget extension.
+
+Disposition: ACCEPT the support's RTD-R7 and RTD-R7-FB theorems,
+including the fixed epsilon_*=10^(-15) allowance and the saturated
+Theta(u) positive-real repair-support conclusion, within their stated
+source/asymptotic/old-vector scope. This acceptance is independent of
+OTBS2's separate primary support review. The R7 source and AOP-R55
+sections were inspected directly, including the exact source corrections
+separating R6 and R7 and the complete three-coordinate proof.
+
+Typed source and inherited mechanism
+-----------------------------------
+The source is the R3 moderate-detuning sequence 1/u<=eta<6/u and ANY
+R2-good canonical binary height-two word on its sufficiently large rows.
+It does not assume the special R3 word with known endpoint nonattainment.
+The bound u^2/36<M<u^2 and the original cap/root margins are paid on
+this precise source. No upper bound for M is transferred into R6.
+
+The native modulus estimate, three-dimensional signing, Taylor curvature
+and positive-real support inequality are inherited IAHS-R7/AOP-R55
+machinery. The construction extends the parameter region and attaches
+the controlled actual-loss surgery to the SAME new vector. It does
+not supply another conserved quantity or a second independent product
+budget. Fixing h2=1 is retained as a loss relative to the published R7
+family's simultaneously diverging binary and ternary precisions.
+
+Uniform fixed-budget constants
+------------------------------
+The explicit prospective-path bound is valid: prefix multipliers below
+eight, Q_i<16Q, j_i<=2J and |theta_i|<=Q_i/2 give
+256JQ+64Q<257JQ for J>=100.
+
+The third signing coordinate is bounded by (16384/3)JQ, since
+w(q)<=64/(3M^2) and each prefix multiplier is below eight. The first
+two coordinate bounds are 224JQ and 256JQ. Thus C_0=6000 is safe,
+and three-coordinate rounding gives 18000JQ. Center moment error is
+at most 56uQ, while the two initial singleton errors add at most 2T.
+Consequently |Delta_0|<=18002JQ holds AFTER a balancing sign choice.
+
+Substituting this into the exact singleton corrections gives the
+printed 36005JQ and 72010JQ source-error bounds for every allowed
+s in 1,...,4u+20. Their outgoing multipliers give terminal errors
+below 54008JQ. Hence 73000JQ is a common bound, and J<=101u*ell
+makes E_base<=8*10^6*u*ell*Q conservative.
+
+The root surgery's 2^E_K<24*3^K and t<=116u give
+|delta|<5568uQ<6000uQ. Its assigned terminal shifts are below
+9000uQ; the actual followed-prefix shifts are below 48000uQ.
+Adding the baseline bound fits E_current<=10^7*u*ell*Q. The reverse
+prefix multiplier is below sixteen, so every demanded separate past
+fits E_past<=1.6*10^8*u*ell*Q.
+
+Under ell*Q<=10^(-15)*u, the largest of these allowances is at most
+1.6*10^(-7)*u^2. This is strictly below u^2/7200 and below M/16,
+using M>u^2/36. Therefore all claimed actual or assigned states and
+separate pasts lie strictly within their original physical bounds and
+above M/16; the root bound remains strict and the common interval
+[M/16,9M] is valid. The hard basin follows eventually. All finite
+candidate s and t values are covered by these bounds, once the signs
+have satisfied the three-coordinate balancing condition.
+
+The use of p-1 in the past statement is correct: at least one ternary
+digit remains at the oldest state. The parameter condition gives
+p=O(log u), so those lengths are proper eventually. All pasts are
+separate chronological histories; the proof does not identify overlaps.
+
+The baseline errors under this fixed budget are bounded by a fixed
+small fraction of u^2 and need not be o(u^2). The surgery error is
+O(uQ)=O(u^2/ell)=o(u^2). The support distinguishes these facts correctly.
+
+Mass, variance and product after the same surgery
+------------------------------------------------
+The finite native exclusions remain valid because ell=O(log u) and
+ell/u tends to zero. The unsigned leading mass is A>=c*J*u*Q.
+Balanced signed error, center error, and singleton mass divided by A
+are respectively O(ell/u), O(1/J), and O(1/u). The surgery costs
+delta/A=O(1/J). Thus P_+/P_- tends to one even though the baseline
+relative state error need not vanish.
+
+Every untouched full-block phase keeps a pointwise discrepancy at
+least c*J*Q. Removing the changed root leaves a linear number of
+such phases. Therefore V(x')>=c*u*J^2*Q^2 survives. The exact change
+to weighted first variation is [w(q_0)-w(q_r)]*delta, which fits the
+stated C*ell*J*Q/M^2 bound after three-coordinate signing and singleton
+correction. The sign, variance and weighted first variation all belong
+to this single modified vector.
+
+The common interval licenses the exact Taylor remainder lower bound
+V/(3888M^3). The ratio of this term to the possible adverse linear
+term is bounded below by c*u*J*Q/(ell*M)>=c'*Q. The fixed-budget
+premise still gives Q>=6*3^ell tending to infinity. Therefore the
+strict positive product gap follows eventually, uniformly over the
+remaining surgery parameter candidates. No product-root avoidance
+or numerical sign test is needed.
+
+Ordinary phase products have positive integer difference and retain
+their residues modulo T. Cancellation of positive internal factors,
+which are units modulo T, gives a positive nonzero current-block
+product defect in T*Z. Exact first-loss phase and exponent flip
+follow the already reviewed FL1 surgery on its true root block;
+the new uniform bounds pay its changed-source and actual-prefix
+admission on the R7 source.
+
+Support repair and saturation
+-----------------------------
+For a positive-real exact-product repair with fixed original n and
+old vector, each changed coordinate can reduce log product by less
+than ln(1+1/(3*x'_j))<16/(3M). Thus
+r>(3M/16)*L(x')>=c*ell^2*Q^2/u. The bound does not impose cap,
+native, integer, moment or overlap conditions on the replacements;
+it remains a necessary bound if those requirements are added.
+
+In the saturated choice with fixed epsilon>0, the floor in p gives
+epsilon*u/(3*ell)<Q<=epsilon*u/ell. Both directions are essential:
+the upper pays uniform admission and the lower yields r>c_epsilon*u.
+The original positive rational q repairs all u coordinates inside the
+original strict caps, so the minimum positive-real repair support,
+with or without those caps, is finite and Theta(u). This gives no
+ordinary-integer repair existence or limit r_min/u=1. The constant
+c_epsilon is positive but may be very small, and the onset is not
+claimed to be practical or uniform over arbitrary finite inputs.
+
+The earlier little-o parameter specialization is also correct and
+gives only r_min=u^(1-o(1)). It does not establish the linear lower
+bound; that uses the separate fixed budget and saturated floor.
+Both preserve p=(1-o(1))*log_3(u), density-one true joins, and the
+chosen actual first loss after an immediately false assigned join.
+
+Review of initial assembled Entry 6
+----------------------------------
+The initial assembled Entry 6 at whole-file SHA-256
+e58234aaf56685147edc8678289b9bc49cc01a38e4c62451a8926f25b9743b00
+was read in full. Its mathematics, including the new section 6.5
+seam-neighborhood corollary, agrees with the support and is sound.
+The corollary counts at most 2b=o(u) adjacent coordinates, or at
+most b*(2h+O(1))=o(u) coordinates for radius h=o(ell) around fixed
+original false boundaries. The saturated linear support lower bound
+therefore rules out exact product repair in those specified support
+classes. It does not restrict a global positive-real repair or a
+repair using changed indices, word or old assignment.
+
+One statement clarification was requested before final assembly
+acceptance: section 6.2's table preamble must not imply that the
+moment/singleton bounds hold for arbitrary unbalanced sign patterns.
+Those bounds require a sign vector supplied by three-coordinate
+balancing. The individual candidate-history cap bound covers either
+sign; the subsequent s/t bounds are uniform after balancing. It was
+also suggested to make the integer-valued ell,p,K parameters explicit.
+These requests do not change the proved source theorem or require
+a different construction. A final exact-hash assembly receipt follows
+after the clarifying wording is supplied.
+
+
+Review pass 4: final clarified Entry 6 assembly
+---------------------------------------------
+Reviewed manuscript path remains OTTER15B/01 as identified above.
+Whole file: 56377 bytes, SHA-256
+2032a8efd0338fb49451c9ffbf776596f93d8a6c88a2f763e082647a8bf5f9e1.
+Entry 6, from its heading through EOF including trailing separators:
+14130 bytes, SHA-256
+881bd55960b08ba6dbbe8f719af739a207f549232c91ece635367e39e8185de0.
+
+Disposition: ACCEPT assembled Entry 6 sections 6.1-6.5 at this exact
+revision, including RTD-R7-FB's fixed-small-budget statement, explicit
+uniform constants, positive product gap, saturated Theta(u) positive-real
+support-repair theorem, and the fixed-boundary seam-neighborhood
+consequence. All conditional source, asymptotic, original-row/old-vector,
+and target limitations stated in pass 3 remain part of this acceptance.
+
+The requested clarifications are present. The admission table now says
+that individual prospective histories cover both signs, while the moment
+and subsequent singleton/root-parameter bounds follow a balanced sign
+choice. It expressly disclaims arbitrary unbalanced sign patterns.
+The integer-valued ell,p functions and integer K are explicit. These
+changes resolve the only assembly wording concerns from pass 3 without
+changing the supporting construction.
+
+The independent review specifically accepts the new section 6.5 beyond
+the advisory: for the saturated family and its fixed original false
+boundaries, adjacency-only or radius h=o(ell) support has size o(u),
+whereas every positive-real exact-product repair needs at least a fixed
+positive fraction of u coordinates. The local classes are therefore
+excluded eventually, even before adding native or integer constraints.
+No claim is made about redefined seam locations during an unrestricted
+adaptive process, changed words or exponents, or a different old vector.
+The global capped real repair q and the absence of an integer repair
+existence assertion are retained explicitly.
+
+The section 5.4 checkpoint comparison was also read. Its mathematical
+scope and concurrent KITE attribution are accepted: the general R6
+delayed-loss consequence overlaps KITE FL5, while precise canonical
+root loss control, the exact binary flip and the reparameterized
+precision region remain distinct. KITE's h2 precision advantage and
+conditional scope are retained. The separate KITE review receipt,
+not section 5.4's historical pending status, records this reviewer's
+subsequent precise acceptance. Section 5.4 spans 3971 bytes from its
+heading to immediately before Entry 6, SHA-256
+84cbbbfc067f17f5fcacec8c57f23d497aa8de7b72b385a4cbd1937e4172b904.
+
+Preservation check: the first 16316 bytes of this receipt reproduce
+the previously published pass-1/pass-2 SHA-256
+eb02f14d4841d53d3a617105908522b60591dea5e83dbca10edc885f94d637d6.
+Passes 3 and 4 are appended; the prior receipt bytes were not rewritten.
+No numerical research or formal checking was performed for these passes.
+
+
+Review pass 5: fixed-fraction logarithmic loss specialization
+----------------------------------------------------------
+Reviewed manuscript: 57225 bytes, SHA-256
+e0dce979ac67f70eb409f5ede392a5f3f265a5405332f9c2876c6ad4c163da9d.
+New section 6.6, from its heading through EOF including separators:
+851 bytes, SHA-256
+7fa4002a54a5bd61200d8c0e94af0f7fb4a6e70950eaac0eb9f336a1a021ec73.
+
+Disposition: ACCEPT section 6.6 as an immediate parameter specialization
+of the reviewed RTD-R7-FB theorem. Epsilon and theta are fixed constants,
+with 0<epsilon<=epsilon_* and 0<theta<1. For
+ell=floor(theta*log_3(u)), the unchanged saturated floor formula for p
+gives p=(1-theta)*log_3(u)-log_3(log_3(u))+O_(epsilon,theta)(1),
+so p>=1 eventually and ell tends to infinity. The two-sided Q bound
+remains epsilon*u/(3*ell)<Q<=epsilon*u/ell. Thus the original fixed
+budget and the Theta(u) positive-real support-repair conclusion are
+retained on the same vector.
+
+With K=ell-3 the first wrong zero-based phase is K+1=ell-2,
+equal to theta*log_3(u)+O(1); the exact exponent flip still follows
+from the same native calculation. The number of false boundaries
+is u/ell+O(1), giving the printed true-join fraction. All source,
+distinctness, cap/root/basin, moment, compensation and separate-past
+guards are those of section 6.1 and remain satisfied.
+
+The statement does not preserve p=(1-o(1))*log_3(u) for a FIXED
+positive theta; it correctly prints the reduced leading coefficient
+1-theta instead. No necessity claim for this precision/delay allocation,
+no arbitrary theta(u) extension, and no new integer repair attainment
+is inferred. No additional numerical or formal checking was used.
+
+
+Review pass 6: final current lead map, source uptake and return scope
+-----------------------------------------------------------------
+2026-10-19 UTC. Independent noncoauthor reviewer remains internal OTBS4.
+No owned mathematical file, peer source or remote status was edited.
+
+FINAL REVIEWED MANUSCRIPT
+
+Path: source/docs/research/integer-admissibility/coordination/rounds/cr15/
+2026-10-18-cr15-OTTER15B-01-work.md
+Size: 74584 bytes.
+Whole-file SHA-256:
+e522277433f99b97df3c5cabe4542b4dfc8308a621fca9d6ed0272bd1868b1d1
+
+Opening header and Orientation, through immediately before Entry 1:
+2343 bytes, SHA-256
+69f50a2bcade8a0bb8facf59e24c29a0004186d342e852b34af8a046e91520da.
+Entry 7, from its heading through EOF including terminal separators:
+17193 bytes, SHA-256
+cd40e57af12f76bf595091a9d6c97e2fefd7a5033b2c79d2c28dc585121baaa7.
+
+DISPOSITION: ACCEPT the final header and Entry 7 as a correctly scoped
+current synthesis, source comparison, review ledger and continuation
+record. Earlier mathematical acceptances are retained at their exact
+domains. The final map correctly absorbs the later BISON/HERON overlap
+and does not turn a selected nonreference root, a finite product class,
+one scalar fiber, or one old-vector repair cost into target coverage.
+There is no unresolved mathematical defect in this reviewed assembly.
+
+EXACT SOURCE AND RECEIPT CHECKS
+
+The local new-source bytes reproduce these authoritative Git blob hashes
+without a final-newline normalization:
+  BISON15/10: 02c3667931e9f2a2f01a9190bd127bf5cbc49631.
+  BISON15/11: 2e34b46fd58520f147e0fc9fe0a5b749970c1829.
+  BISON15/12: 6ff95d41f85ca51daea5f0a6180acf068e731c29.
+  BISON15/13: ade7cc395ca733dfa0f8b0c628819aadba96404a.
+  HERON15/02: 28dacd4507f92922a25aae0e5a7638e57c9b668e.
+
+BISON10, BISON11, BISON12 and HERON02 were read directly in full during
+the scope reviews. For BISON13 I directly read the complete statement,
+overlap consequence, strongest-prior discussion, Checkpoint 2 and return
+scope, and independently checked the final sign restriction. The full
+ROOTBLOCK1 construction review belongs to the noncoauthor OTBS1 receipt
+below; this assembly pass does not silently replace its proof review.
+
+All four final peer receipts were read in full and their bytes checked:
+  internal/bison10-11-review.txt, 18831 bytes, SHA-256
+  fd8818f1d0c6550b0ab0714fe23a15ca49f727cf964fcb81ff5b751062ac88af;
+  internal/bison12-comparison.txt, 17803 bytes, SHA-256
+  98a18d9469deb69b3fd92991abea5c316bbb6d4855b6835da0fd591dc5718181;
+  internal/bison13-review.txt, 15433 bytes, SHA-256
+  e68b5bad1fc72cb8ef297cf76683cd7831510457a93da2def4bc88d69f33262d;
+  internal/heron02-review.txt, 10874 bytes, SHA-256
+  8dd6bbef54ebc3c0008ed4dfe59dee54c5880426160909147efeedcffd12281b.
+
+Entry 7 correctly reports their mathematical acceptances and explicit
+restrictions. It makes them owned scoped review dispositions, retains
+their adopted dependencies, and does not rewrite the peers' public
+review statuses or assert canonical promotion. The two final BISON13
+table labels now use the source's exact name ROOTBLOCK1.
+
+SPECIFIC SEMANTIC CHECKS
+
+1. Separate domains and simultaneous attainment.
+The R6 construction retains the R2-good source guards, h2=1, and its
+ell*T*3^ell=o(u) admission budget. The R7 fixed-budget theorem remains
+in 1/u<=eta<6/u with M=Theta(u^2). The linear positive-real repair
+conclusion in the lead map and section 7.3 is the SATURATED selected
+family of sections 6.4/6.6, with the old word, n and original vector
+fixed. It is not a linear lower bound at every unsaturated parameter.
+The exact positive rational reference still supplies a global capped
+real repair; ordinary-integer repair existence remains unproved.
+The all-word upper-convergent BISON constructions have broader word
+coverage but a different conjunction. Their paid gates are not spliced
+onto a separately chosen compensated/distinct R6 or R7 vector.
+
+2. BISON10/12 first-loss overlap and precision.
+UNILOSS1's actual start is a selected nonroot source; its numerical
+canonical root is fixed across its two separately selected branches.
+ROOTLOSS1 instead selects two different canonical root integers, one
+for each outcome. Canonical rooting does not mean one deterministic
+integer has two outcomes. ROOTLOSS1 already occupies canonical-root
+chosen-phase first loss, and an exact opposite binary digit is an
+elementary refinement of the same native selection, not an independent
+resource. The final map correctly drops exclusive novelty on these
+individual features and retains the paid same-vector conjunction.
+
+For s=r+1, canonical height gives E=floor(sn/u)-L_s, 0<=L_s<=2.
+Since s=O(log u)<u and eta<1/u, this yields
+3^s/8<2^E<2*3^s. Maximal h in BISON12's printed budget therefore gives
+3^(h+m)=Theta(u/3^r) and h=log3(u)-r-m+O(1). The sharper comparison
+is valid on its declared parameter domain. The conservative printed
+bound E<=2(r+1) must not manufacture a precision advantage here.
+
+3. LAB2 cardinality is not branch membership.
+BISON10 chooses one correct native lift and one failing lift. They
+do not exhaust the integer parameter line; even within the shorter
+prefix there can be additional failing lifts. An exact root may lie
+in neither selected class. Entry 7 correctly retains at-most-one
+membership and makes membership in their union an additional filter.
+
+The claimed strongest-prior absorption is also correct. For integer
+G(t)=a*t^2+b*t+c with 3|a and 3 not dividing b,
+G(s)-G(t)=(s-t)[a(s+t)+b]. The bracket is a three-unit, so equality
+forces s=t. This already proves at most one exact integer root from
+BISON10's own polynomial premise, including the linear special case.
+LAB1's general identical-map/original-label classifier remains a useful
+derived filter; neither it nor LAB2 controls variable outside fibers.
+
+4. BISON13 true attachment and necessary outside demands.
+The long branch locks sources through phase r, paying r specified true
+joins; the loss branch locks through r-1, paying r-1 true joins. Its
+first false assigned seam is y_(r-1)!=x_r, and its actual first wrong
+outgoing valuation is at the reached phase r. The specified count is
+not a classification of every other join. Agreement of reconstructed
+pasts inside the locked block applies to histories rooted at its
+locked sources, not arbitrary outside-center pasts sharing phase labels.
+
+The outside product/log/integral equations are one inherited resource;
+the moment equation is the separately paid moment on the SAME locked
+history. Their outside sums start at v=t, but x_t stays locked when
+the t true joins and numerical root are retained. The remaining free
+sources are beyond that boundary. Entry 7 does not incorrectly free
+x_t or claim that separately favorable outside vectors pay both laws.
+One true logarithmic root block does not supply density-one joins,
+global source distinctness, R53, full-PIN avoidance or exact product.
+
+The sign specialization was independently checked. For t=r or r-1>=1,
+canonical legality implies
+2^E_t-3^t <=3^t*(2^(t*eta/u)-1).
+With eta<1/u, t<=epsilon*log2(u), and fixed epsilon<1/2, the right side
+is O(u^(epsilon*log2(3)-2)*log u)=o(1). If the left side were
+nonnegative, distinct integer powers of two and three would make it
+at least one. Hence A_t=3^t/2^E_t>1 eventually. Since x_0<q_0,
+the required outside moment repayment -(A_t-1)*(x_0-q_0) is strictly
+positive. The final text correctly restricts the source's two-sign
+commentary without changing either exact identity or claiming repair
+attainment, an obstruction, or two-sign freedom on this family.
+
+5. HERON actual-return domain and target exception.
+RT requires a licensed ordinary root that ACTUALLY completes the whole
+first turn. Neither a moment-balanced assignment nor finite product
+digits supplies that premise. The even return Delta obeys |Delta|<u/3;
+for a nonzero return, v=nu2(Delta) and the next turn first fails at
+one-based h=min{j>=1:E_j>=v}, after exactly h-1 correct exponents.
+The bound h<=v<log2(u/3) and the same-root incoming refinement are
+correct derived uses of the inherited native/defect budget.
+
+Delta=0 retains the ordinary reference/closing branch, without a least
+period assertion. Original upper caps hold on the matching prefix.
+Positive Delta preserves a basin already paid at corresponding first-
+turn states; negative Delta needs the explicit pointwise additional
+margin. Entry 7 includes these qualifications. NR/RR and the g
+refinement are properly absorbed into UFLOSS. The polynomial alternative
+is only announced in this exact source; no proof disposition is borrowed
+from that announcement.
+
+6. Remaining goal and return statement.
+The final synthesis correctly separates exact ordinary-product/shared-
+history attainment from a target-required restriction over variable
+outside histories. The genuine Dx_0=rho_0 branch survives. No local
+fiber count or old-vector support cost covers that union. Earlier
+KITE-only novelty comparisons in this receipt are historical source-
+cutoff comparisons; the current BISON uptake supersedes any exclusive
+canonical-root/selected-loss distinction while preserving the proved
+R6/R7 conjunctions. The chosen return is an execution/context boundary,
+not mathematical exhaustion and not an assertion of background work.
+
+Operational commit/readback and board-status statements in section 7.4
+belong to the parent's execution record. This reviewer checked their
+logical scope, source pinning and intended actual-return semantics;
+it did not independently execute remote writes or remote publication
+verification. No later peer source inherits these mathematical reviews.
+
+PROOF AND RECEIPT PRESERVATION
+
+The previously reviewed Entry 1, Entry 2 and Entry 4 spans reproduce
+their recorded exact hashes. All other previously accepted proof text
+also matches; the following differences are separator LF bytes only:
+  Entry 5 before section 5.4 now spans 12817 bytes. Appending one LF
+  reproduces the pass-2 12818-byte Entry 5 hash.
+  Section 5.4 now spans 3973 bytes. Removing its two restored terminal
+  LFs reproduces the pass-4 3971-byte hash. The parent restored these
+  separators to preserve the published v2 body.
+  Entry 6 before section 6.6 now spans 14127 bytes. Appending three LFs
+  reproduces the pass-4 14130-byte hash.
+  Section 6.6 before Entry 7 now spans 847 bytes. Appending four LFs
+  reproduces the pass-5 851-byte hash.
+No mathematical sentence was altered in those previously accepted spans.
+
+Immediately before this append, this receipt was 29503 bytes with
+SHA-256 d06542b93231b02f8f45f27c20bc24bf5e640719b847bef5456c4c4e91152766.
+All of those bytes remain frozen. In particular its published first
+16316 bytes retain SHA-256
+eb02f14d4841d53d3a617105908522b60591dea5e83dbca10edc885f94d637d6.
+This pass is appended only. No numerical research, trajectory generation,
+formal checking, external communication, or external mutation occurred.
