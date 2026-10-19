@@ -1,0 +1,298 @@
+OTRY15 independent review: OTTER15 cap/progression nonfiring refinement
+Date: 2026-10-18. Pre-assembly proof receipt.
+Reviewer did not coauthor the proposed refinement or the cited peer results.
+Analytic source inspection only; no experiment, formal check or remote write.
+
+1. Exact source pins and mathematical status
+
+RAVEN15/02, /tmp/otter15-new-scalar-sources/
+2026-10-18-cr15-RAVEN15-02-work.md:
+  Git blob 6d83a8f1bedf981fa4156924a372057a169740b9.
+  SHA256 3237144cbafe4595b0541a97e4b63d62c0b4207ed1ce0db955b3dc25225cee45.
+Read the complete source. Independently checked the CUT3 projection proof
+needed below, including its closed endpoint and exact one-native/one-cap
+gate. The parent separately reviewed its full rational test and example.
+
+BISON15/04, /tmp/otter15-new-scalar-sources/
+2026-10-18-cr15-BISON15-04-work.md:
+  Git blob 7a04f665677b60f7593d7e53af2c0bb3e77a4f9d.
+  SHA256 de48acb14fa454bd79567930c40a92993a1600d2f714e74617afafef6fc06ff0.
+Read the complete source, independently verified the Section 2 cap-margin
+argument used here. The local collar/global assignment constructions in
+its other sections are not needed as premises and are not promoted by this
+receipt. Both source hashes were recomputed from the provided exact bytes.
+
+The root-derived proposed refinement is reviewed as described in OTTER15's
+task message. Its eventual assembled source/delta will be separately pinned
+below. No canonical adoption or new independently charged resource is assumed.
+
+2. Exact receiving population
+
+Take one original positive exponent word e of length u in odd steps, sum n, D>0,
+canonically maximum-walk rooted, with
+  mt=floor(tn/u), Et=sum_(j<t) ej, Lt=mt-Et>=0,
+  L0=Lu=0, eta=n-u log2 3>0,
+  M=rho_mech/D, U_t=2^(Lt+1)M.
+Use RAVEN CUT3's three nonempty consecutive original indexed blocks, with
+actual positive affine maps Ti(x)=ci x+bi and its required sign pattern
+  c1>1, 0<c2<1, c3>1, bi>0, C=c1c2c3=3^u/2^n<1.
+The original start phase of block 2 is denoted v_phase here to distinguish
+it from a variable numeric source v. Put U=U_(v_phase).
+
+Retain only the following state conditions in the relaxation under review:
+  - exact product and first moment on the one original three-block vector;
+  - the entire contracting block's native positive odd itinerary;
+  - its one strict source cap 0<v<U;
+  - the other two starts free over all positive reals, with actual positive
+    prescribed affine internal maps.
+No other source cap, interior cap, three-unit condition, free-slot integrality,
+basin, numerical root window, receiver join, global distinctness or least
+period condition is included. This is exactly the population in CUT3.C's
+finite set V2(e), not the stronger all-native CR15 hard population.
+
+The partition's existence is a separate word-selector premise. CUT3 itself
+accepts the sign pattern explicitly on arbitrary words. Its CUT1a selector
+has its own coprime ultra-close u>=5 domain; no bounded contracting exponent
+sum follows merely from that selector. None of the proof below requires
+gcd(n,u)=1 or a gap-gcd/prime-D restriction once the selected cut is given.
+
+3. ACCEPT: the original rational profile lies in the feasible projection
+
+The original word has a unique positive rational periodic profile q_t,
+with 2^et q_(t+1)=3q_t+1. At the three original block starts it gives
+one positive real vector whose terminals are its next original starts.
+Both product and moment therefore hold on that vector by telescoping.
+
+CUT3's exact positive-real contracting projection is [v_star,infinity).
+Independently, its proof reduces fixed v moment to R+S=t, with R,S>0,
+t=(1-c2)v-(b1+b2+b3). Its product is a positive prefactor times
+  1+alpha(1+gamma)/lambda+gamma(1+alpha)/(1-lambda),
+where alpha,gamma>0 and 0<lambda<1. This function is strictly convex,
+diverges at both endpoints, and has the stated unique interior minimum.
+That minimum Psi(v) strictly decreases from infinity to C<1 as v ranges
+from (b1+b2+b3)/(1-c2) to infinity. Thus the threshold is included and
+there is a positive real completion at every v>=v_star.
+
+In particular, with q=q_(v_phase), the SAME original rational vector proves
+  q>=v_star>(b1+b2+b3)/(1-c2).
+No integer cycle is assumed. It is the original positive rational solution,
+not a profile from a different word, root or cut. Its strict cap q<U will
+also follow quantitatively from Section 5 below.
+
+4. ACCEPT: native progression occupancy proves exact nonfiring
+
+For the actual contracting block write A2=3^ell2, P2=2^N2 and actual
+numerator B2. Its complete native source class is exactly
+  A2 v+B2 == P2 (mod 2P2),
+or one odd residue class v0 modulo W=2P2=2^(N2+1).
+This is CUT3.C's class; in particular it does NOT remove multiples of three.
+
+Every residue class modulo W has a representative in the half-open interval
+[q,q+W). Explicitly take
+  k=ceil((q-v0)/W), v=v0+kW.
+Then q<=v<q+W. Since q>0 this representative is positive, irrespective of
+which integer representative v0 was chosen for the class.
+
+Suppose W<=U-q. Then
+  v<q+W<=U, v>=q>=v_star.
+Thus V2(e) is nonempty and contains a positive odd native value inside its
+STRICT cap with a positive-real joint product/moment completion. If v_max
+denotes CUT3.C's maximal native capped value, then v_max>=v>=v_star.
+Neither of CUT3.C's rejection conditions can hold: v_max is above the
+moment floor and Psi(v_max)<=1.
+
+This also handles the equality W=U-q: the progression interval is open at
+its right endpoint, so the selected value is still strictly below U. Hence
+the contrapositive is the strict NECESSARY condition
+  if CUT3.C fires, then W>U-q.
+It is not sufficient for firing. A favorably placed progression may still
+meet [v_star,U) when W>U-q; q need not equal v_star.
+
+5. ACCEPT: the all-height mechanical cap margin
+
+This proof does not use BISON's special a=3 alphabet, height<=5, row family
+or local block construction. Let Z_t be the rational mechanical profile,
+so Z0=M and
+  2^(m(t+1)-mt) Z_(t+1)=3Z_t+1.
+For the original rational profile put h_t=2^(-Lt)q_t. Then
+  2^(m(t+1)-mt) h_(t+1)=3h_t+2^(-Lt).
+The canonical-root numerator comparison gives q0<=M: each prefix Et=mt-Lt
+has 2^Et<=2^mt in the positive numerator sum. Thus h0<=Z0. Since Lt>=0,
+the forcing 2^(-Lt)<=1, and induction gives h_t<=Z_t at every original
+phase. Equivalently one can use the positive periodic inverse; neither
+argument needs coprimality or an upper bound on L.
+
+At any original phase j, the rotated mechanical numerator is
+  D Z_j=sum_(k=0)^(u-1) 2^(m(j+k)-mj) 3^(u-1-k).
+The floor relation m(j+k)-mj is either mk or mk+1 yields
+  2D M-D Z_j
+   =sum_(k=0)^(u-1)
+      (2^(mk+1)-2^(m(j+k)-mj))3^(u-1-k)
+   >=3^(u-1).
+Every term is nonnegative and the k=0 term is exactly 3^(u-1).
+Consequently the margin, with its physical height factor retained, is
+  U_j-q_j
+    =2^Lj(2M-h_j)
+    >=2^Lj(2M-Z_j)
+    >=2^Lj 3^(u-1)/D
+    =2^Lj/[3(2^eta-1)] >0.
+
+All comparisons are on one original legal word and its mechanical reference
+at the same phase. This is valid at every physical height and arbitrary
+gap gcd, with D composite or prime. Strict positivity of the margin is
+obtained even when intermediate comparisons have equality.
+
+6. ACCEPT: close-detuning necessary precision and bounded-sum nonfiring
+
+Combining Sections 4 and 5, any firing of this exact one-native-block gate
+requires
+  W>U-q>=2^L_(v_phase)/[3(2^eta-1)].
+For 0<eta<1/u, eta<1. Convexity of 2^x on [0,1] gives
+2^eta<=1+eta, hence
+  W > 2^L_(v_phase)/(3eta) > 2^L_(v_phase)u/3.
+The displayed first inequality follows through the non-strict margin bound
+and the STRICT contrapositive W>U-q; equality thresholds are not lost.
+
+In particular, if the selected contracting exponent sum is uniformly bounded
+by some fixed integer N_bound, then W<=2^(N_bound+1). Because L>=0,
+every such cut in this close domain is nonfiring once
+  u>=3*2^(N_bound+1).
+This is uniform as all other block words, their original heights and the
+two free real starts vary, within the stated sign-pattern population.
+The more informative phase-dependent necessary condition keeps 2^L.
+
+RESTRICT the conclusion to CUT3's declared relaxation. It does not exhibit
+an all-native, all-capped integer vector, does not pay an outside prescribed
+native history in either expanding block, and does not assert that imposing
+those further predicates is nonrejecting. It does not show every genuine
+target admits a cut with bounded N2. Long contracting blocks remain outside
+this bounded-sum nonfiring result, as do other sign patterns unless separately
+analyzed. The same words can still be excluded by stronger AOP-R60 or other
+licensed gates.
+
+7. Strongest-prior comparison and exact delta
+
+BISON15/04 Section 2 already displays h<=Z and
+2DM-DZ_j>=3^(u-1). Its next line has
+U_j-q_j>=2^Lj(2M-Z_j) before dropping 2^Lj>=1 for its family-specific
+u/54 consequence. Retaining the physical height factor and removing
+family assumptions unused in that proof gives exactly Section 5 above.
+Therefore the all-height bound is an explicit general-domain extraction of
+that already written argument, itself a dependent TRA-S135/ENV1 mechanical
+comparison. It is not a new cap theorem or independently conserved resource.
+
+The useful additional content is the comparison with CUT3's contracting
+threshold: a known rational feasible point, the one native progression,
+and the inherited cap margin give a uniform necessary precision scale for
+the one-native mixed gate to reject. This is not available merely from a
+count of integer completions with outside data frozen, and its population
+is explicit. The source's strict contracting-source real gap remains true;
+the new result says a sufficiently short native progression cannot miss
+the allowed side of that gap throughout the available cap interval.
+
+No comparison changes REAL1's opposite-slope projection equality. REAL1
+leaves one expanding and one contracting map real; CUT3 instead leaves two
+expanding maps real and varies the contracting source. These are different
+projections. Likewise no ENV1 receiver or FALCON mixed-modulus gate follows
+automatically: their retained histories and observations differ.
+
+8. Disposition and next discriminator
+
+ACCEPT every mathematical implication of the root-proposed refinement at
+the precise domain above. RESTRICT its novelty to the dependent cap/lattice
+projection comparison and its conclusion to one native contracting block,
+one source cap, two scalars, and two other free real sources.
+
+An actual firing candidate in the close domain must have
+2^(N2+1)>2^L_(v_phase)u/3, and in fact must pass the stronger exact necessary
+test 2^(N2+1)>U_(v_phase)-q_(v_phase). Those conditions are not sufficient.
+A useful continuation must address such longer native progressions, or
+retain additional native/cap constraints on the same other-block histories.
+No bounded-N2 selector, all-native escape, native distinctness, original
+receiver gluing or generic cycle exclusion has been established here.
+
+9. Assembled CAP1 independent delta review, 2026-10-18
+
+Exact source: OTTER15/01 Entry 5, Sections 5.1--5.4.
+  Full Git blob 1930d382ce184a71566f16969a09bf49701ca7bd.
+  Full SHA256 133a28048a7be9951e281c351f93cc7756f24c913f75358534e1330fe789a14f.
+  Suffix starting at "## Entry 5 — CAP1:" SHA256
+    9422499cf832149be25cfc1f1e1254134100cc47fdb6b8bb43a56d38434c1da8.
+All pins independently recomputed; read the entire assembled entry.
+
+ACCEPT CAP1.1--CAP1.5 and the other stated mathematical implications,
+subject only to the depth-wording scope clarification below. The assembled
+epsilon_(n,u)=n-u log2 3 was already explicitly defined in Entry 3; the
+margin uses the same detuning. It preserves the original canonical profile,
+source cap, native progression, all-height factor and equality safeguards.
+The optional alphabet statement is correct: N2<=E*ell2 makes
+2^(E*ell2+1)>2^L_v*u/3 necessary when e_t<=E on that block.
+
+The condensed CUT3 explanation retains its distinct free coordinates and
+closed contracting threshold, and does not merge it with REAL1. I also
+independently verified the condensed original five-step example and its
+calibration from exact algebra. In that source's original cyclic order,
+the three maps are (3/2,1/2), (9/16,7/16), (9/8,5/8); rho_mech=319 and
+D=13, giving cap 638/13. Native v is 1 modulo 32 and the capped options
+are exactly 1 and 33. The first has negative moment t. For the second,
+moment is 4r+s=103 and the product is
+  (171/176)(1+1/(3r))(1+5/(9s)).
+CUT3.21's rational Cauchy lower bound is strictly greater than 5/171 for
+the two linear reciprocal terms, so this product is strictly above one.
+For its stated calibration, the three terminal/start ratios are
+47/31, 19/33 and 1023/893. Their product is one since 1023=31*33 and
+893=47*19. The moment is 16-14+650/147=944/147>0. All listed phase
+values satisfy the original strict cap; only the first two blocks are
+ordinary native. The assembly retains exactly that mixed-domain scope.
+
+Minor RESTRICTION on the final prose at this exact checkpoint: the phrase
+"fixed contractor-depth tests" should mean bounded exponent sum N2 unless
+a length bound is separately supplied. Fixed odd block length ell2 is not
+the same stated assumption when no exponent alphabet ceiling is retained.
+The theorem as written is fully proved for bounded N2. The following new
+candidate supplies a stronger length statement from the original height
+identity, but I am its constructor and cannot be its sole reviewer.
+
+10. OTRY15 proposed length-cancellation delta -- independent review required
+
+This is additional to the independently accepted root construction above.
+It is not yet promoted as independently accepted by this receipt.
+
+Let the contracting block start at original phase v and end at
+w=v+ell2, using the original periodic extensions. Its actual exponent sum is
+  N2=E_w-E_v=m_w-m_v+L_v-L_w.
+Because L_w>=0, its native period scaled by the physical source height obeys
+  W/2^L_v=2^(m_w-m_v-L_w+1)
+          <=2^(m_w-m_v+1)
+          <2^(ell2*n/u+2)
+          =4*3^ell2*2^(ell2*eta/u).
+The strict floor estimate m_w-m_v<ell2*n/u+1 holds for every original
+phase, including a wrapping block. No upper bound on e_t, L_t or their gcd
+was used. The other two blocks are nonempty, so 1<=ell2<=u-2<u.
+
+CAP1.4 says that firing requires
+  W/2^L_v>1/[3(2^eta-1)].
+Combining gives the stronger necessary LENGTH condition
+  12(2^eta-1)*3^ell2*2^(ell2*eta/u)>1.
+Under 0<eta<1/u, convexity and the strict detuning bound give
+  3^ell2>u/[12*2^(ell2*eta/u)]
+        >u/[12*2^eta].
+Thus bounded odd contracting length also eventually prevents firing,
+without any bounded-alphabet premise. For example, the fully explicit
+sufficient nonfiring guard u>=24*3^ell_bound works for all ell2<=ell_bound
+in this close domain: eta<1 implies 2^eta<2, so the necessary right-hand
+side is strictly greater than u/24>=3^ell_bound.
+
+The exact phase-specific predecessor is
+  3(2^eta-1)*2^(m_w-m_v-L_w+1)>1
+as a necessary condition. The displayed length-only inequality deliberately
+relaxes the actual terminal height and floor phase. A surviving cut still
+must satisfy CAP1's stronger actual margin test W>U_v-q_v. None of these
+conditions is sufficient for rejection. Scope remains the same one-native,
+one-source-cap, two-real-free relaxation; no new native, receiver or scalar
+resource is obtained.
+
+This delta turns the final "depth" statement into a precise logarithmic
+odd-step-length barrier if independently accepted. Its mathematical
+content is cancellation of the already retained original height in the
+native period, followed by the already accepted cap-margin inequality.
