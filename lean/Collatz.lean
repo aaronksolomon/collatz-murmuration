@@ -1,8 +1,7 @@
 /-
-Staged LEAN01 promotion: Words and generic Incoming consumer.
-Entries remain candidates in crosswalk.json until independent promoted-byte
-review, full acceptance evidence and explicit LCR1 adoption. Importing this
-root alone is not an adoption receipt.
+Accepted LEAN01 word algebra and generic finite incoming-path consumer.
+Formal coverage is exactly the reviewed entries in crosswalk.json; the
+cycle-to-endpoint chain is still candidate work.
 -/
 import Collatz.Words
 import Collatz.Incoming

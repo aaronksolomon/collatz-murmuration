@@ -11,9 +11,16 @@
       "module": "Collatz.Words",
       "lean_revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
       "proof_status": "proved",
-      "semantic_review": null,
-      "proof_check": null,
-      "adoption_status": "candidate",
+      "semantic_review": {
+        "revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCHECK1-20-rev.md",
+        "reviewer": "LCHECK1"
+      },
+      "proof_check": {
+        "revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-files/acceptance-final.json"
+      },
+      "adoption_status": "accepted",
       "freshness": "current",
       "unresolved_premises": []
     },
@@ -27,9 +34,16 @@
       "module": "Collatz.Words",
       "lean_revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
       "proof_status": "proved",
-      "semantic_review": null,
-      "proof_check": null,
-      "adoption_status": "candidate",
+      "semantic_review": {
+        "revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCHECK1-20-rev.md",
+        "reviewer": "LCHECK1"
+      },
+      "proof_check": {
+        "revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-files/acceptance-final.json"
+      },
+      "adoption_status": "accepted",
       "freshness": "current",
       "unresolved_premises": []
     },
@@ -43,9 +57,16 @@
       "module": "Collatz.Words",
       "lean_revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
       "proof_status": "proved",
-      "semantic_review": null,
-      "proof_check": null,
-      "adoption_status": "candidate",
+      "semantic_review": {
+        "revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCHECK1-20-rev.md",
+        "reviewer": "LCHECK1"
+      },
+      "proof_check": {
+        "revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-files/acceptance-final.json"
+      },
+      "adoption_status": "accepted",
       "freshness": "current",
       "unresolved_premises": []
     },
@@ -59,9 +80,16 @@
       "module": "Collatz.Words",
       "lean_revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
       "proof_status": "proved",
-      "semantic_review": null,
-      "proof_check": null,
-      "adoption_status": "candidate",
+      "semantic_review": {
+        "revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCHECK1-20-rev.md",
+        "reviewer": "LCHECK1"
+      },
+      "proof_check": {
+        "revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-files/acceptance-final.json"
+      },
+      "adoption_status": "accepted",
       "freshness": "current",
       "unresolved_premises": []
     },
@@ -75,9 +103,16 @@
       "module": "Collatz.Words",
       "lean_revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
       "proof_status": "proved",
-      "semantic_review": null,
-      "proof_check": null,
-      "adoption_status": "candidate",
+      "semantic_review": {
+        "revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCHECK1-20-rev.md",
+        "reviewer": "LCHECK1"
+      },
+      "proof_check": {
+        "revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-files/acceptance-final.json"
+      },
+      "adoption_status": "accepted",
       "freshness": "current",
       "unresolved_premises": []
     },
@@ -91,9 +126,16 @@
       "module": "Collatz.Words",
       "lean_revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
       "proof_status": "proved",
-      "semantic_review": null,
-      "proof_check": null,
-      "adoption_status": "candidate",
+      "semantic_review": {
+        "revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCHECK1-20-rev.md",
+        "reviewer": "LCHECK1"
+      },
+      "proof_check": {
+        "revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-files/acceptance-final.json"
+      },
+      "adoption_status": "accepted",
       "freshness": "current",
       "unresolved_premises": []
     },
@@ -107,9 +149,16 @@
       "module": "Collatz.Words",
       "lean_revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
       "proof_status": "proved",
-      "semantic_review": null,
-      "proof_check": null,
-      "adoption_status": "candidate",
+      "semantic_review": {
+        "revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCHECK1-20-rev.md",
+        "reviewer": "LCHECK1"
+      },
+      "proof_check": {
+        "revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-files/acceptance-final.json"
+      },
+      "adoption_status": "accepted",
       "freshness": "current",
       "unresolved_premises": []
     },
@@ -123,9 +172,16 @@
       "module": "Collatz.Words",
       "lean_revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
       "proof_status": "proved",
-      "semantic_review": null,
-      "proof_check": null,
-      "adoption_status": "candidate",
+      "semantic_review": {
+        "revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCHECK1-20-rev.md",
+        "reviewer": "LCHECK1"
+      },
+      "proof_check": {
+        "revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-files/acceptance-final.json"
+      },
+      "adoption_status": "accepted",
       "freshness": "current",
       "unresolved_premises": []
     },
@@ -139,9 +195,16 @@
       "module": "Collatz.Words",
       "lean_revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
       "proof_status": "proved",
-      "semantic_review": null,
-      "proof_check": null,
-      "adoption_status": "candidate",
+      "semantic_review": {
+        "revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCHECK1-20-rev.md",
+        "reviewer": "LCHECK1"
+      },
+      "proof_check": {
+        "revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-files/acceptance-final.json"
+      },
+      "adoption_status": "accepted",
       "freshness": "current",
       "unresolved_premises": []
     },
@@ -155,9 +218,16 @@
       "module": "Collatz.Words",
       "lean_revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
       "proof_status": "proved",
-      "semantic_review": null,
-      "proof_check": null,
-      "adoption_status": "candidate",
+      "semantic_review": {
+        "revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCHECK1-20-rev.md",
+        "reviewer": "LCHECK1"
+      },
+      "proof_check": {
+        "revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-files/acceptance-final.json"
+      },
+      "adoption_status": "accepted",
       "freshness": "current",
       "unresolved_premises": []
     },
@@ -171,9 +241,16 @@
       "module": "Collatz.Words",
       "lean_revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
       "proof_status": "proved",
-      "semantic_review": null,
-      "proof_check": null,
-      "adoption_status": "candidate",
+      "semantic_review": {
+        "revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCHECK1-20-rev.md",
+        "reviewer": "LCHECK1"
+      },
+      "proof_check": {
+        "revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-files/acceptance-final.json"
+      },
+      "adoption_status": "accepted",
       "freshness": "current",
       "unresolved_premises": []
     },
@@ -187,9 +264,16 @@
       "module": "Collatz.Words",
       "lean_revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
       "proof_status": "proved",
-      "semantic_review": null,
-      "proof_check": null,
-      "adoption_status": "candidate",
+      "semantic_review": {
+        "revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCHECK1-20-rev.md",
+        "reviewer": "LCHECK1"
+      },
+      "proof_check": {
+        "revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-files/acceptance-final.json"
+      },
+      "adoption_status": "accepted",
       "freshness": "current",
       "unresolved_premises": []
     },
@@ -203,9 +287,16 @@
       "module": "Collatz.Words",
       "lean_revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
       "proof_status": "proved",
-      "semantic_review": null,
-      "proof_check": null,
-      "adoption_status": "candidate",
+      "semantic_review": {
+        "revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCHECK1-20-rev.md",
+        "reviewer": "LCHECK1"
+      },
+      "proof_check": {
+        "revision": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-files/acceptance-final.json"
+      },
+      "adoption_status": "accepted",
       "freshness": "current",
       "unresolved_premises": []
     },
@@ -219,9 +310,16 @@
       "module": "Collatz.Incoming",
       "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
       "proof_status": "proved",
-      "semantic_review": null,
-      "proof_check": null,
-      "adoption_status": "candidate",
+      "semantic_review": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCHECK1-20-rev.md",
+        "reviewer": "LCHECK1"
+      },
+      "proof_check": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-files/acceptance-final.json"
+      },
+      "adoption_status": "accepted",
       "freshness": "current",
       "unresolved_premises": []
     },
@@ -235,9 +333,16 @@
       "module": "Collatz.Incoming",
       "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
       "proof_status": "proved",
-      "semantic_review": null,
-      "proof_check": null,
-      "adoption_status": "candidate",
+      "semantic_review": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCHECK1-20-rev.md",
+        "reviewer": "LCHECK1"
+      },
+      "proof_check": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-files/acceptance-final.json"
+      },
+      "adoption_status": "accepted",
       "freshness": "current",
       "unresolved_premises": []
     },
@@ -251,9 +356,16 @@
       "module": "Collatz.Incoming",
       "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
       "proof_status": "proved",
-      "semantic_review": null,
-      "proof_check": null,
-      "adoption_status": "candidate",
+      "semantic_review": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCHECK1-20-rev.md",
+        "reviewer": "LCHECK1"
+      },
+      "proof_check": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-files/acceptance-final.json"
+      },
+      "adoption_status": "accepted",
       "freshness": "current",
       "unresolved_premises": []
     },
@@ -267,9 +379,16 @@
       "module": "Collatz.Incoming",
       "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
       "proof_status": "proved",
-      "semantic_review": null,
-      "proof_check": null,
-      "adoption_status": "candidate",
+      "semantic_review": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCHECK1-20-rev.md",
+        "reviewer": "LCHECK1"
+      },
+      "proof_check": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-files/acceptance-final.json"
+      },
+      "adoption_status": "accepted",
       "freshness": "current",
       "unresolved_premises": []
     },
@@ -283,9 +402,16 @@
       "module": "Collatz.Incoming",
       "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
       "proof_status": "proved",
-      "semantic_review": null,
-      "proof_check": null,
-      "adoption_status": "candidate",
+      "semantic_review": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCHECK1-20-rev.md",
+        "reviewer": "LCHECK1"
+      },
+      "proof_check": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-files/acceptance-final.json"
+      },
+      "adoption_status": "accepted",
       "freshness": "current",
       "unresolved_premises": []
     },
@@ -299,9 +425,16 @@
       "module": "Collatz.Incoming",
       "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
       "proof_status": "proved",
-      "semantic_review": null,
-      "proof_check": null,
-      "adoption_status": "candidate",
+      "semantic_review": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCHECK1-20-rev.md",
+        "reviewer": "LCHECK1"
+      },
+      "proof_check": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-files/acceptance-final.json"
+      },
+      "adoption_status": "accepted",
       "freshness": "current",
       "unresolved_premises": []
     },
@@ -315,9 +448,16 @@
       "module": "Collatz.Incoming",
       "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
       "proof_status": "proved",
-      "semantic_review": null,
-      "proof_check": null,
-      "adoption_status": "candidate",
+      "semantic_review": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCHECK1-20-rev.md",
+        "reviewer": "LCHECK1"
+      },
+      "proof_check": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-files/acceptance-final.json"
+      },
+      "adoption_status": "accepted",
       "freshness": "current",
       "unresolved_premises": []
     },
@@ -331,9 +471,16 @@
       "module": "Collatz.Incoming",
       "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
       "proof_status": "proved",
-      "semantic_review": null,
-      "proof_check": null,
-      "adoption_status": "candidate",
+      "semantic_review": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCHECK1-20-rev.md",
+        "reviewer": "LCHECK1"
+      },
+      "proof_check": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-files/acceptance-final.json"
+      },
+      "adoption_status": "accepted",
       "freshness": "current",
       "unresolved_premises": []
     },
@@ -347,9 +494,16 @@
       "module": "Collatz.Incoming",
       "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
       "proof_status": "proved",
-      "semantic_review": null,
-      "proof_check": null,
-      "adoption_status": "candidate",
+      "semantic_review": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCHECK1-20-rev.md",
+        "reviewer": "LCHECK1"
+      },
+      "proof_check": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-files/acceptance-final.json"
+      },
+      "adoption_status": "accepted",
       "freshness": "current",
       "unresolved_premises": []
     },
@@ -363,9 +517,16 @@
       "module": "Collatz.Incoming",
       "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
       "proof_status": "proved",
-      "semantic_review": null,
-      "proof_check": null,
-      "adoption_status": "candidate",
+      "semantic_review": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCHECK1-20-rev.md",
+        "reviewer": "LCHECK1"
+      },
+      "proof_check": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-files/acceptance-final.json"
+      },
+      "adoption_status": "accepted",
       "freshness": "current",
       "unresolved_premises": []
     },
@@ -379,9 +540,16 @@
       "module": "Collatz.Incoming",
       "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
       "proof_status": "proved",
-      "semantic_review": null,
-      "proof_check": null,
-      "adoption_status": "candidate",
+      "semantic_review": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCHECK1-20-rev.md",
+        "reviewer": "LCHECK1"
+      },
+      "proof_check": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-files/acceptance-final.json"
+      },
+      "adoption_status": "accepted",
       "freshness": "current",
       "unresolved_premises": []
     },
@@ -395,9 +563,16 @@
       "module": "Collatz.Incoming",
       "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
       "proof_status": "proved",
-      "semantic_review": null,
-      "proof_check": null,
-      "adoption_status": "candidate",
+      "semantic_review": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCHECK1-20-rev.md",
+        "reviewer": "LCHECK1"
+      },
+      "proof_check": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-files/acceptance-final.json"
+      },
+      "adoption_status": "accepted",
       "freshness": "current",
       "unresolved_premises": []
     },
@@ -411,9 +586,16 @@
       "module": "Collatz.Incoming",
       "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
       "proof_status": "proved",
-      "semantic_review": null,
-      "proof_check": null,
-      "adoption_status": "candidate",
+      "semantic_review": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCHECK1-20-rev.md",
+        "reviewer": "LCHECK1"
+      },
+      "proof_check": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-files/acceptance-final.json"
+      },
+      "adoption_status": "accepted",
       "freshness": "current",
       "unresolved_premises": []
     },
@@ -427,9 +609,16 @@
       "module": "Collatz.Incoming",
       "lean_revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
       "proof_status": "proved",
-      "semantic_review": null,
-      "proof_check": null,
-      "adoption_status": "candidate",
+      "semantic_review": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCHECK1-20-rev.md",
+        "reviewer": "LCHECK1"
+      },
+      "proof_check": {
+        "revision": "186fdf13d4d74f9670d7a94465a08489393d64fe",
+        "receipt": "docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-files/acceptance-final.json"
+      },
+      "adoption_status": "accepted",
       "freshness": "current",
       "unresolved_premises": []
     }

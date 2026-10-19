@@ -26,6 +26,19 @@ creating a second theorem authority. Results retain derivations; selected source
 sections or reviewed compacts supply focused inputs. No companion must be created
 merely because a result is new or revised.
 
+### Accepted Lean coverage
+
+An accepted Lean declaration formalizes only its exact reviewed statement and
+imports. The repository results file remains the mathematical source, with its
+hypotheses, derivation and status. Record formal coverage, source freshness,
+independent semantic review, proof-check evidence and adoption separately in
+the Lean crosswalk; a compiled theorem with stronger hypotheses covers only
+that conditional scope. A correction to a source result can make formal
+coverage stale without invalidating the old checked proof. Lean adoption does
+not promote a new mathematical result or automatically formalize a whole
+source family. The first scoped adoption and evidence are in
+[LEAN01 LCR1/07](integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-07-int.md).
+
 ## 0. Reserved Terminology
 
 - **Probe outcome:** the factual output of a completed computation, including

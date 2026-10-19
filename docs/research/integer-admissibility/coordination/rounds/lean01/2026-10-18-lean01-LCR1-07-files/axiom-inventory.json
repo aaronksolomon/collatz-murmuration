@@ -1,0 +1,535 @@
+{
+  "schema_version": 1,
+  "kind": "LEAN01 executed local accepted-root axiom inventory",
+  "source_audits": {
+    "attempt2": "8c93dae18ffa293ee947dd1767a08c50591857a39add0f6169f554e00fc2c903",
+    "final-evidence2": "4243c90506279871fb049c66f433fee4d9a3d315c355fdf3d9a77a01fe7ee64c"
+  },
+  "module_blobs": {
+    "Collatz.Words": "5318c2f14b2ba6f8b8017f75b3158dea2f397ae7",
+    "Collatz.Incoming": "186fdf13d4d74f9670d7a94465a08489393d64fe"
+  },
+  "declaration_count": 80,
+  "observed_counts": {
+    "Classical.choice": 4,
+    "Quot.sound": 22,
+    "propext": 42
+  },
+  "observed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "declarations": [
+    {
+      "axioms": [
+        "propext"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.Congruent"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.Congruent.eq_1"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.Path"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.Path.balance"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.Path.below"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.Path.below.casesOn"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.Path.below.nil"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.Path.below.rec"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.Path.below.snoc"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.Path.brecOn"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.Path.casesOn"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.Path.congruent"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.Path.end_positive"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.Path.nil"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.Path.numerator_lt"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.Path.numerator_lt._proof_1_1"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.Path.positive_letters"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.Path.rec"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.Path.recOn"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.Path.snoc"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.Path.start_positive"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.Path.start_unique"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.PositiveLetters"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.PositiveLetters.eq_1"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.PositiveOdd"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.congruent_iff_exists_path"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.endpoints_modEq"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.exact_exponent"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.exact_exponent._proof_1_1"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.exists_path_of_congruent"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.predecessor_of_congruent"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.predecessor_of_congruent._proof_1_1"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.predecessor_of_congruent._proof_1_2"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.predecessor_of_congruent._proof_1_3"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.predecessor_of_congruent._proof_1_4"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.strip_last"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "module": "Collatz.Incoming",
+      "name": "Collatz.Incoming.successor_not_divisible_by_three"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.ExponentWord"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.affineNumerator"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.affineNumerator.eq_1"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.affineNumerator_append"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.numerator"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.numerator._f"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.numerator._sunfold"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.numerator._unsafe_rec"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.numerator.eq_1"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.numerator.eq_2"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.numerator.eq_def"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.numerator_append"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.numerator_append_singleton"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.numerator_cons"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.numerator_eq_closed_sum"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.numerator_nil"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.numerator_singleton"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.prefixExponent"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.prefixExponent.eq_1"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.prefixExponent_length"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.prefixExponent_zero"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.prefixWeightedSum"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.prefixWeightedSum._f"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.prefixWeightedSum._sunfold"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.prefixWeightedSum._unsafe_rec"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.prefixWeightedSum.eq_1"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.prefixWeightedSum.eq_2"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.prefixWeightedSum.eq_def"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.prefixWeightedSum_eq"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.totalExponent"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.totalExponent._f"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.totalExponent._sunfold"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.totalExponent._unsafe_rec"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.totalExponent.eq_1"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.totalExponent.eq_2"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.totalExponent.eq_def"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.totalExponent.match_1"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.totalExponent_append"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.totalExponent_cons"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "Collatz.Words.totalExponent_nil"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "_private.Collatz.Words.0.Collatz.Words.totalExponent.match_1.eq_1"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "_private.Collatz.Words.0.Collatz.Words.totalExponent.match_1.eq_2"
+    },
+    {
+      "axioms": [],
+      "module": "Collatz.Words",
+      "name": "_private.Collatz.Words.0.Collatz.Words.totalExponent.match_1.splitter"
+    }
+  ]
+}

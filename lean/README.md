@@ -2,9 +2,9 @@
 
 This directory prepares the repository for the
 [Lean integration strategy](../docs/research/planning/lean-integration-strategy.md).
-Words and Incoming are staged for promotion under `Collatz/`; all crosswalk
-entries remain candidates pending independent promoted-byte review and explicit
-adoption. No research result is adopted yet. The environment uses
+Words and the generic Incoming consumer are adopted under `Collatz/` at the
+27 declaration scopes recorded in `crosswalk.json`. The cycle-to-endpoint
+chain remains candidate work. The environment uses
 Lean 4.34.1 and Mathlib v4.34.1, pinned to commit
 `d13f23b723b8a846827a245b89c10fc7d3f11612`. Lake records the resolved dependency
 closure in `lake-manifest.json`. `CollatzSetup.lean` is a small Mathlib import
@@ -19,7 +19,7 @@ and arithmetic smoke check, separate from both research library roots.
   accepted modules. Building this target does not adopt its contents.
 - `crosswalk.json` records source identities and revisions, declarations and
   revisions, proof state, independent semantic review, adoption, freshness and
-  unresolved premises separately. Its entries distinguish staged candidate coverage from adoption.
+  unresolved premises separately. Its entries distinguish scoped accepted coverage from candidate work.
 
 The minimal target configuration follows the official
 [Lake reference](https://lean-lang.org/doc/reference/latest/Build-Tools-and-Distribution/Lake/).
@@ -110,18 +110,18 @@ of discovery and interpretation for agents and people.
 
 `Collatz.Words` and `Collatz.Incoming` preserve the reviewed candidate proofs
 with only `CollatzCandidates` → `Collatz` substitutions. All 27 theorem
-crosswalk entries remain `candidate`; `lean_revision` identifies the exact
-promoted module Git blob. Prior source reviews are pinned in the
+crosswalk entries are accepted at their stated scope; `lean_revision` identifies
+the exact promoted module Git blob. Prior source reviews are pinned in the
 [LCR1 integration receipt](../docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-18-lean01-LCR1-06-int.md).
-Reviewers must inspect the promoted mapping before adoption. A successful build
-or mechanical evidence check does not complete that review.
+The independent promoted mapping review and exact proof-check receipts are
+linked from the crosswalk; a successful build alone would not supply them.
 
 The exact reviewed acceptance tool and its 52-test suite are integrated from
 LCHECK1 `448dd561ede955d495e8b12d613a5d530352ffea`, with independent
 LWORD1/03 and /05 dispositions. Run `python tools/check_acceptance.py --help`
 for the prepare/capture/check interface. `prepare` executes no Lean commands;
-it writes the exact bounded build/audit/replay command plan. Use all 27 staged
-declarations as explicit `--proposed` inputs until adoption.
+it writes the exact bounded build/audit/replay command plan. Accepted crosswalk entries are selected automatically; use `--proposed` only
+for a staged candidate declaration under the accepted root.
 
 The acceptance import policy excludes **every other configured project-local
 library** from the actual `Collatz` transitive closure, including
@@ -135,5 +135,5 @@ The main CI builds the staged root, anchors a pre-audit snapshot in a separate
 workflow step, audits every declaration and transitive axiom, checks all configured
 local-library imports, and replays the root with the pinned checker. Run the same
 mechanical sequence locally with `tools/run_lean_acceptance.py prepare` and
-`audit`; `--help` shows the exact inputs. Source freshness, promoted-byte review
-and explicit adoption remain separate.
+`audit`; `--help` shows the exact inputs. Source freshness, promoted-byte review and explicit adoption are recorded
+separately in the crosswalk and LCR1/07 disposition.
