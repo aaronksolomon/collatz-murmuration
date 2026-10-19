@@ -1,0 +1,417 @@
+OTBS2 advisory mathematics for OTTER15B
+====================================
+
+Author/remit: internal independent support OTBS2, not a reserved CR15 identity.
+Source baseline: 97cf6bc4b51162b114b5c3a5396c2b51259eb52a.
+Status: analytic candidate and exact-prior comparison; not independently reviewed
+or canonically adopted. No experiment, Lean, remote write, claim or peer edit.
+
+Orientation
+-----------
+
+The useful consequence is a uniform actual-continuation limit for ORCA UF2's
+attained, root-frozen native/PIN/moment family. Its assigned root is the greatest
+integer in its original native/PIN class strictly below the rational root.
+Every integer member consequently starts the SAME actual deterministic orbit.
+That orbit must suffer a wrong prescribed outgoing valuation before completing
+the first period, on every word satisfying UF2's own hypotheses. Every original
+physical upper cap, the basin floor, and the growing original past PIN remain
+valid on the one actual prefix up to that loss. This locates a real missing
+attachment, rather than relabeling a false join of the assigned vector.
+
+The arithmetic mechanism is DEPENDENT on the native cylinder and full-root
+projection already in BOBCAT MIX3. Its defect divisibility is not new, and
+increasing its modulus to reconstruct a periodic endpoint is not generic
+exclusion. The new use consists of the exact actual-loss formula, a sharp
+canonical root interval, a detuning-cancelled full-period threshold, and the
+uniform UF2 family/repair consequence. The reference start itself survives.
+
+Sources inspected
+-----------------
+
+* Root AGENTS; coordination AGENTS; CR15 AGENTS/direct/prior map/board;
+  complete IA structural heuristics; current CPR1/08 guidance.
+* AOP-integrality-results, common contexts, R53, R55, R60, R61.
+* IA-quotient-closure-results, common context and R13.
+* IA-height-two-sparse-seam-results, R6 with M10/M11 source derivations.
+* OTTER15/01, ENV1, ORTH1 and lead-map dispositions.
+* ORCA15/02, UF2 (sections 5.1--5.8), PB1 and PD1 comparisons.
+* BOBCAT15/01 fetched at the baseline above; blob
+  024351724175f1d9ac0efac063b18c18b09138e9. MIX3.1--2 ALREADY identify
+  the mixed residue with rho D^{-1} and bound its integral endpoint defect.
+* CC-R5 fetched at the same baseline; source file blob
+  9556ab2c0b3c2e7ff972e8e32b1b7f227cc4aceb. One integral rational root
+  supplies the same-word integer cyclic profile; least period is separate.
+
+1. Exact actual-prefix and first-wrong-valuation statement
+--------------------------------------------------------
+
+Fix a positive cyclic exponent word e=(e_0,...,e_{u-1}), u>=2,
+u<n=sum e_t<2u, D=2^n-3^u>0. Repeat its exponents periodically when
+considering more than u future steps. Let E_0=0 and E_j=sum_{t<j} e_t.
+Let q_t=rho_t/D be its positive rational periodic profile. D is coprime
+to 6, and every q_t is an odd 2-adic unit and a 3-adic unit.
+
+For a specified positive odd ordinary integer r, put
+
+    N(r) = D r - rho_0.
+
+The actual accelerated odd Collatz orbit from r follows exactly the first j
+prescribed outgoing exponents if and only if
+
+    2^(E_j+1) divides N(r).                                  (A1)
+
+This is valid for j=0 and for arbitrarily many repeated-word steps. It is
+about the one deterministic orbit, not an independently assigned vector.
+
+Proof. The prescribed affine prefix satisfies
+
+    F_j(r) = q_j + [3^j / 2^E_j] (r-q_0).
+
+If the actual exponents agree through j, F_j(r) is an odd integer. Subtract
+the odd 2-adic rational q_j and use that D and 3 are 2-adic units to obtain
+(A1). Conversely, (A1) implies the same divisibility for every shorter
+prefix. Each prescribed F_i(r) is an odd 2-adic number. Its only possible
+ordinary denominator is a power of two, so it is an ordinary odd integer.
+All prescribed affine maps are positive on positive inputs. Hence every
+F_i(r) is positive, and the oddness of F_{i+1}(r) certifies that e_i is
+the exact valuation of 3F_i(r)+1. This proves the equivalence.
+
+For N(r) != 0 let k=nu_2(N(r)) (valuation of its absolute value), and let
+h be the unique nonnegative index with
+
+    E_h < k <= E_{h+1}.                                     (A2)
+
+The actual orbit has exactly h initial correct prescribed exponents.
+Its first wrong outgoing valuation is at phase h. Put b=k-E_h. If
+b<e_h, the actual valuation is exactly b, smaller than prescribed.
+If b=e_h, the actual valuation is strictly greater than e_h. Indeed
+
+    3F_h(r)+1 = 2^e_h q_{h+1}
+                 + 3^(h+1)N(r)/(D 2^E_h).
+
+In the first case the two terms have distinct valuations, and in the second
+they have the same valuation with odd unit parts, so an extra power of two
+is forced. Positivity rules out a zero integer in the latter case.
+
+If N(r)=0, r=q_0 is precisely the endpoint branch: it is an ordinary
+positive odd root, its entire rational profile is integral, and the actual
+orbit follows the word indefinitely. Nothing here rejects that branch.
+
+2. Canonical root interval and partial-prefix budget
+--------------------------------------------------
+
+Now take a canonical maximum-walk rooting, with
+
+    m_t=floor(t n/u), E_t<=m_t, L_t=m_t-E_t>=0,
+    rho_mech=sum_{t=0}^{u-1} 2^m_t 3^(u-1-t),
+    M=rho_mech/D, 0<q_0<=M.
+
+Require the original root cap 0<r<M and the original incoming PIN
+
+    r congruent q_0 modulo 3^p,                             (A3)
+
+where p>=0; p=0 imposes no past congruence. Genuine positive past-history
+attainment is not asserted from (A3) alone, and is unnecessary for this
+necessary-condition theorem. UF2 supplies it separately.
+
+The sharp open interval supplied by this root cap is
+
+    -rho_0 < N(r) < rho_mech-rho_0.
+
+Thus, with the theorem-local symmetric envelope
+
+    B_root=max(rho_0,rho_mech-rho_0),
+
+one has |N(r)|<B_root<=rho_mech. If r<q_0 is separately assumed, the
+negative half has the sharper |N(r)|<rho_0. The full signed interval is
+preferable to its symmetric envelope when inspecting a concrete root.
+
+Combining (A1) and (A3), every nonreference start following j steps obeys
+
+    2^(E_j+1) 3^p <= |N(r)| < B_root.                      (A4)
+
+Consequently
+
+    2^(E_j+1) 3^p >= B_root
+
+forces either a wrong valuation among the first j steps or N(r)=0.
+Equality in this threshold is valid because the cap interval is open.
+The raw modulus/defect argument is BOBCAT MIX3.2, with the sharper original
+root cap and the actual-prefix equivalence explicitly attached.
+
+The following coarse uniform estimate removes detuning from the full-period
+root budget. Write epsilon=n-u log_2 3>0. For 0<=t<u,
+
+    2^m_t 3^(u-1-t) / 2^n
+      <= (1/3) 2^((t/u-1) epsilon) < 1/3.
+
+Each term is strictly smaller than 1/3, for every positive epsilon, so
+
+    rho_mech < u 2^n/3.                                    (A5)
+
+At j=u, (A4)--(A5) give the strict necessary condition
+
+    N(r)!=0 and one full actual prescribed period
+      imply 3^p < u/6.                                    (A6)
+
+Thus 3^p>=u/6 rules out full-period actual continuation of every
+nonreference original-root-capped start, uniformly over legal words,
+outside histories, height, row gcd, gap gcd and determinant factorization.
+This DOES NOT reject a genuine periodic endpoint; it removes a declared
+nonreference actual-continuation class. The exact B_root criterion may
+fire earlier than the uniform u/6 sufficient condition.
+
+For a proper prefix the same bound reads
+
+    E_j < n + log_2(u/6) - p log_2 3                       (A7)
+
+whenever a nonreference start follows that prefix. This is a loss horizon,
+not a new resource independent of MIX3.
+
+At a general phase t, replace rho_0 by rho_t and use its genuinely paid
+start cap C_t with 0<q_t<C_t. Then
+
+    -rho_t < D r-rho_t < D C_t-rho_t,
+    B_t=max(rho_t,D C_t-rho_t),
+    2^(E_{t,j}+1)3^p < B_t
+
+is necessary for nonreference actual continuation. With the inherited cap
+C_t=U_t=2^(L_t+1)M, the coarse full-period consequence is
+
+    3^p < 2^L_t u/3.
+
+The root version uses C_0=M, half of U_0, and is correspondingly stronger.
+No numerical-minimum reroot is made.
+
+3. Native/PIN root-cell radius and repair cost
+-------------------------------------------
+
+Put d_0=3^p 2^(e_0+1), and suppose an ordinary start belongs to this
+original native/PIN class, equivalently d_0 divides D r-rho_0. For a
+nonreference start write N(r)=d_0 m with nonzero integer m. If
+
+    |r-q_0| <= J d_0,
+
+then |m|<=J D. Actual continuation for j>=1 forces
+
+    2^(E_j-e_0) divides m,
+    J >= 2^(E_j-e_0)/D.                                   (A8)
+
+In particular full-period continuation requires
+
+    J >= 2^(n-e_0)/D
+      = 1/[2^e_0 (1-2^(-epsilon))].                       (A9)
+
+These are root-cell radii relative to the rational root, not numbers of
+free vector coordinates. The necessary radius grows on the order of
+1/epsilon for bounded e_0 and small epsilon. An outside repair keeping the
+actual root unchanged does not change its deterministic orbit or (A2).
+
+For the nearest-below start a_0 in the d_0 class,
+
+    0<q_0-a_0<=d_0,
+    rho_0-D a_0=d_0 m_0, 1<=m_0<=D.                       (A10)
+
+Any same-class replacement is a_0+d_0 k with integer k. If it is
+nonreference and follows the whole period, the triangle inequality gives
+
+    |k| >= 2^(n-e_0)/D - 1.                               (A11)
+
+This is a necessary change in root cells; no claim is made that it alone
+forces a physical-cap failure. A larger root repertoire can remain inside
+the cap when 3^p<u/6. Moving exactly to q_0, when q_0 is integral, is the
+explicit endpoint exception and is not charged by (A8)--(A11).
+
+Optional denominator sharpening. Let g=gcd(D,rho_0) and
+d_rat=D/g be the reduced positive denominator of q_0. Since g is odd and
+prime to 3, every m above is divisible by g, and m/g is a nonzero integer
+with |m/g|<=J d_rat. Thus D can be replaced by d_rat in (A8)--(A11).
+For a nearest-below seed,
+
+    nu_2(N(a_0)) <= e_0+1+floor(log_2 d_rat).               (A12)
+
+Likewise (A6) sharpens to 3^p<u/(6g). The nonintegral prime-D branch
+retains g=1, so this reduction does not evade that hard sector. If q_0 is
+integral, d_rat=1 and its nearest-below seed has nu_2(N)=e_0+1: it follows
+exactly its first prescribed odd exponent and fails at the second. The
+genuine reference seed is still a different, surviving start.
+
+3b. Canonical simplification: e_0=1 and no alphabet ceiling needed
+----------------------------------------------------------------
+
+OTTER15B observed, and OTBS2 independently checked, that the canonical
+maximum-walk root on u<n<2u necessarily has e_0=1: legality gives
+e_0=E_1<=floor(n/u)=1, and e_0>=1. Thus d_0=4*3^p.
+
+If 0<epsilon<=1, then D<2^(n-1). Indeed epsilon<=1 gives
+3^u>=2^(n-1), with equality impossible because 3^u is odd and n>=3;
+hence D=2^n-3^u<2^(n-1). In particular d_rat<=D<2^(n-1).
+
+For ANY original canonical word in this detuning sector, without an
+exponent ceiling, root-height ceiling, row coprimality or prime determinant,
+every positive ordinary integer r with
+
+    r congruent q_0 modulo 4*3^p,
+    0<|r-q_0|<=4*3^p
+
+fails to follow the prescribed word for one full period. This follows
+from the reduced (A8): full continuation would require
+
+    1 >= 2^(n-1)/d_rat > 1.
+
+Both adjacent native/PIN lattice cells are covered, whenever their starts
+are positive. In particular the nearest-below a_0 is covered whenever
+a_0>0, and it automatically has the canonical root cap a_0<q_0<=M.
+An occupied class or a positive start is not assumed merely by defining
+that nearest-below value. UF2 supplies positive attainment.
+
+For a nearest-below seed, (A12)--(A13) become
+
+    nu_2(N(a_0)) <= 2+floor(log_2 d_rat),
+    every correct prefix obeys E_j<=1+floor(log_2 d_rat).
+
+The corresponding full-period root-cell cost is
+
+    J >= 2^(n-1)/d_rat
+      = g/[2(1-2^(-epsilon))].
+
+Thus UF2's V3 is needed for its attained simultaneous physical/native/
+moment family and the basin guarantees below, but not for the abstract
+nearest-cell first-period obstruction once 0<epsilon<=1 and positivity
+are assumed. The arbitrary e_0 formulas remain useful at a noncanonical
+starting phase or before specialization. No actual target is removed:
+r=q_0 has zero displacement and is explicitly outside this class.
+
+4. Uniform actual loss of the attained ORCA UF2 family
+----------------------------------------------------
+
+Import ORCA15/02 section 5's exact hypotheses, not just the word ceiling.
+In its notation: 1<=e_j<=E, E>=2, K>=1, T>=1,
+u>=max(12,4(E-1),K+1), 0<epsilon<=1, and
+
+    kappa=1/[3(2^epsilon-1)], zeta=3^K,
+    kappa > T + 3*2^(E K)*B.                              (UF2-V3)
+
+The UF2 constants give B>=C>=3^K 2^(E+1). Every integer member x(t)
+has x_0(t)=a_0, the greatest integer of the d_0=3^K 2^(e_0+1)
+class strictly below q_0. Thus (A10) holds, independent of t.
+
+By (A10), or the stronger reduced denominator version, every actual matching
+prefix j from that root obeys
+
+    E_j <= e_0+floor(log_2 D).                             (A13)
+
+In particular it cannot follow a full prescribed period whenever
+
+    D 2^e_0 < 2^n.
+
+This is automatic under UF2's own V3. Exactly,
+
+    D/2^n = 1/(3 kappa+1),
+
+and V3 with B>=3^K 2^(E+1) certainly gives 3 kappa+1>2^e_0.
+Thus e_0+floor(log_2 D)<=n-1, and j=u violates (A13).
+
+For a precise horizon, let
+
+    j_* = min{j>=1:E_j>=e_0+floor(log_2 D)+1}.
+
+The first wrong valuation occurs among the first j_* prescribed transitions,
+and j_*<=u. A simple uniform tail estimate uses the integer
+
+    k_* = floor((n-e_0-floor(log_2 D)-1)/E) >= 0.
+
+Because E_{u-k_*}>=n-E k_*>=e_0+floor(log_2 D)+1, the root cannot
+follow all u-k_* first exponents; it has at most u-k_*-1 correct initial
+transitions. Replacing D by d_rat improves both displayed bounds.
+Since
+
+    log_2 D = n + log_2(1-2^(-epsilon)),
+
+k_*=(1/E)log_2(1/epsilon)-O_E(1) as epsilon tends to zero. In the
+upper-convergent sector epsilon<1/u this gives
+
+    at most u-(log_2 u)/E+O_E(1) correct initial transitions.
+
+This is an upper bound on delay, not a claim of attainment or that all
+different words lose at a common phase. A2 supplies the exact phase once
+the root is known. No excluded sparse word family is used as a premise.
+
+Why the detected loss is genuinely a valuation failure. Let delta=q_0-a_0,
+so 0<delta<=d_0, and let F_j(r)=A_j r+B_j be a prescribed positive
+affine prefix (A_j>0,B_j>=0). Then
+
+    F_j(a_0)<q_j<U_j,
+    F_j(a_0)/q_j >= a_0/q_0 >= 1-d_0/q_0 > 1-d_0/kappa.
+
+UF2 supplies q_j>kappa at every phase and V3 implies kappa>T+d_0.
+Consequently every prescribed prefix state, and in particular every actual
+matching state, satisfies
+
+    T < kappa-d_0 < F_j(a_0) < q_j < U_j.                  (A14)
+
+Thus the actual orbit does not leave an original upper cap or the basin
+floor before the first wrong valuation. The original incoming congruence
+propagates as
+
+    F_j(a_0) congruent q_j modulo 3^(K+j),                 (A15)
+
+through the matching prefix, so these actual forward states are three-units.
+UF2 already supplies a physically admitted positive K-step past of a_0.
+Concatenating that one past with the one actual matching future gives a
+consistent K+j-step history; this does not glue any other UF2 center's
+independently reconstructed past. The oldest initial past state retains
+UF2's stated three-unit qualification unless an extra digit was paid.
+
+The exact zero moment, arbitrary product parameter, compensation constraints
+or changed assignments away from index zero cannot change this root's actual
+first loss. In particular finding an exact product-one integer on this line
+would NOT make that same assignment's prescribed word the full actual
+itinerary from its chosen root.
+
+5. Disposition, coverage and comparison
+-------------------------------------
+
+* BOBCAT MIX3 already owns the congruence and small-defect reconstruction
+  identity. A1 is native itinerary equivalence (also AOP-R60.1), and A4 is
+  its dependent mixed defect budget. None is a third scalar or a new modulus
+  budget. MIX3's stated proper-window scope does not obstruct the present
+  full-period extension: its rational residue proof works across overlapping
+  past/future observations, and A1 is separately proved for any prefix.
+* IAQH-R13 glues all occupied full physical PINs with paid outgoing values
+  into exact closure. This advisory instead identifies the outgoing valuation
+  that must fail on a specified nonreference actual path, at lower initial
+  past precision, while its subsequent actual PIN precision grows.
+* CC-R5 owns the N=0 endpoint. Removing N=0 by definition is legitimate
+  for a method-class limit and supplies no genuine-target exclusion.
+* UF2 remains a valid attained native/PIN/root/moment construction with both
+  product signs. The result excludes its extension by “one full actual
+  prescribed itinerary starting at its frozen original root,” uniformly over
+  all UF2 words and all outside/vector repairs that keep that root. It does
+  not say that UF2's original relaxation was invalid or empty.
+* The root-cell theorem extends that conclusion to an explicit bounded
+  neighborhood of roots, with the exact q_0 exception. A nonreference repair
+  must move on the order of 1/epsilon native/PIN cells (or more after
+  denominator reduction), or alter word/past precision/root licensing.
+  This does not prove that all physically capped repairs are unavailable.
+* IAHS-R6 is a stronger same-vector comparison for distinctness, long true
+  blocks and R53 compensation on its selected coprime family. It need not
+  obey UF2's nearest-below root-cell bound; no first-period conclusion is
+  transferred to it without a root-cell estimate. A4 and A6 apply with its
+  genuinely paid initial PIN and root cap, but its original precision may
+  lie below the firing threshold. Product is already nonzero for its chosen
+  witness, and that is not new evidence here.
+* No generic cycle word is ruled out. A genuine cycle enters the N=0 branch
+  at every root. Arbitrary outside histories at the actual target, high-height
+  root repertoires, non-nearest roots farther than the priced collar, other
+  word repairs, exact product/incoming-overlap compatibility, and physical
+  admission of the remaining full-period CRT root are still open.
+
+Independent derivation note: OTBS2 proposed A1--A7 and the UF2 consequence
+before root feedback. OTTER15B independently proposed the J-cell extension
+in A8--A11 and the canonical simplification in section 3b; OTBS2 has checked
+them analytically here. The denominator refinement
+and the basin/actual-history qualification were independently developed by
+OTBS2. A separate noncoauthor should review the assembled candidate before
+any promotion recommendation.
