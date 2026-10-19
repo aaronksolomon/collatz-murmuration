@@ -1,0 +1,224 @@
+# OTRX15 — OCC1 / PUMA15 LOC1–LOC3 exact comparison and independent delta audit
+
+Date: 2026-10-18. Reviewer/constructor roles are separated below.
+Latest PUMA source independently fetched:
+CR15/2026-10-18-cr15-PUMA15-03-work.md,
+Git blob 8d01bbfa335a8fd2d478cf70d6dbb02783bc1d40.
+
+The earlier independent source receipt used blob
+7d1741daeb1d8b95bf612d78cd469de0461e0e8a, which contained GLU1 but
+only proposed the occupation question. Its claim that occupation was
+not yet proved was correct at that cutoff; the present source adds
+the complete LOC1–LOC3 proof and supersedes that status.
+
+Independent construction chronology: /tmp/otter15-local-occupation.txt
+OCC1 v1, SHA-256
+fe688105584926d4dc4f6fa466dfe8361311eba74464aa53b594e680a9511dc0,
+was completed before I fetched/read the LOC1–LOC3 addition.
+Those exact OCC1 v1 bytes are preserved. I did not coauthor PUMA's
+source. The present PUMA review is independent, while OCC1 itself
+still needs OTRZ15's independent review. No first-novelty claim is
+made for our convergent construction.
+
+## 1. Disposition table
+
+| PUMA claim | Disposition | Exact retained scope |
+|---|---|---|
+| LOC1 headroom and local-cylinder construction | ACCEPT | Every selected bounded-alphabet window of bounded length on every sufficiently large stated canonical bounded-detuning row has many complete local ordinary histories satisfying all local caps, fixed hard basin, three-units and local distinctness. |
+| LOC1 explicit threshold | ACCEPT | The very loose printed integer threshold suffices; no numerical usefulness or optimality is claimed. |
+| LOC1 infinite primitive/coprime mechanical family | ACCEPT | Infinitely many prime LENGTHS u, with n=ceil(u log_2 3), give legal primitive words; determinant primality and integer-cycle existence are not inferred. |
+| LOC2 majority coverage | ACCEPT | More than half the original fixed-shape centers of every stated legal word have occupied local fibers, using E=2s and the specified larger threshold. |
+| LOC3 one-cluster simultaneous observations | ACCEPT / RESTRICT transcript wording | Every collection of the listed necessary predicates on subwindows of one bounded eligible cluster has a single shared local witness. An adaptive query policy can be answered from this witness. Arbitrarily preassigned inconsistent state replies or added global conditions are not covered. |
+| Global scalar/endpoint/cycle consequences | NOT ASSERTED / NOT SUPPLIED | Neither LOC1–LOC3 nor OCC1 constructs one global phase vector, pays both AOP scalars, or closes the full-D/root endpoint. |
+
+GLU1's mathematical checkpoint is unchanged in the new bytes. The prior
+independent acceptance therefore carries forward; the new source's
+reconciliation correctly treats it as a dependent alternative proof.
+JOIN1's signed bound is the strongest current ordinary-ancestry
+comparison to the ENV1 threshold, as detailed in
+/tmp/otter15-new-cylinder-review.txt.
+
+## 2. Independent verification of LOC1's exact threshold
+
+To avoid a notation collision with OCC1's basin H, write G for
+PUMA's integer H=(3*2^E)^S. The source fixes T=2^71 and sets
+
+    J=binom(S+1,2),  Q=3(J+1),
+    U_*=3G^2 [T+2(Q+1)].
+
+The floor proof is correct, including strictness at j=0:
+
+    rho_mech > (u/2)3^(u-1),
+    D=3^u(2^eta-1)<=3^u,
+    M>u/6,  U_j>=2M>u/3.
+
+This holds for all 0<eta<=1, including eta<1/u, with no height bound
+beyond original canonical L_j>=0.
+
+For a true positive odd step with 1<=e<=E,
+
+    x/2^E <= T_e(x) <= 2x,
+
+since 3x+1>=x and 3x+1<=4x for x>=1. For its true positive
+odd inverse,
+
+    y/3 <= (2^e y-1)/3 <= 2^E y,
+
+using y>=1. Hence after at most S steps in either direction,
+r/G<=v_j<=Gr is a valid deliberately coarse bound.
+The accepted exact local converse supplies every intermediate
+integer, its positivity, oddness and native valuation.
+
+For s=a+b<=S, the mixed modulus obeys
+
+    K=3^a 2^(E^++1) <= 2G.
+
+The printed strict row threshold u>U_* gives, for
+
+    I=(GT,u/(3G)),
+
+the exact length estimate
+
+    |I|=u/(3G)-GT > 2G(Q+1) >= K(Q+1).
+
+Thus I contains at least Q consecutive representatives of its
+center CRT progression, with ample endpoint margin. Every such
+positive representative gives ONE entire connected local native
+history, and simultaneously
+
+    v_j>=r/G>T,
+    v_j<=Gr<u/3<U_j.
+
+No independent past and future choices are being spliced.
+
+The earliest past state increments by
+2^(E^-+E^++1), prime to 3, on one center CRT step.
+Exactly two of every three consecutive representatives make it a
+three-unit; every later state is automatically a native three-unit
+output. This leaves 2(J+1) candidates.
+
+For each nonempty pair of local positions i<j, the equation v_i=v_j
+would force
+
+    (2^N-3^(j-i)) v_i = B_ij.
+
+The coefficient is nonzero. Since v_i is a strictly increasing
+affine function of r, each pair excludes at most one center.
+There are at most J pairs, so at least J+2 candidate centers
+remain. The simultaneous count is exact. No rounding, parity or
+collision-multiplicity defect appears.
+
+## 3. Independent verification of the explicit infinite family
+
+For every sufficiently large prime u, let n=ceil(u log_2 3).
+The irrationality of log_2 3 makes 0<eta<1, while for sufficiently
+large u one has u<n<2u. The mechanical differences are in {1,2},
+sum to n and give L=0. Both letters occur because u<n<2u.
+
+Prime u and u<n<2u imply gcd(u,n)=1. Any proper cyclic period d
+would force a repetition count u/d>1 dividing both u and n,
+contradicting coprimality. Thus the word is primitive. Its gap gcd
+gcd(e_j-1) is one because both zero and one gaps occur. These are
+legal automatic full-D words, irrespective of the prime/composite
+type of D.
+
+Infinitely many prime lengths exceed the fixed explicit threshold.
+The resulting family therefore witnesses failure of the declared
+bounded-window vacancy method on every original phase and every
+bounded mixed-window split individually. It does not witness a
+nontrivial ordinary integer cycle, a global phase assignment or
+two-scalar balance. The source preserves that distinction correctly.
+
+## 4. Independent verification of LOC2 and LOC3
+
+LOC2: with s=a+b fixed and E=2s,
+
+    E B_E <= sum_j(e_j-1)=z<u,
+    B_E<u/(2s).
+
+Each large-exponent edge belongs to exactly s original cyclic
+windows of the fixed shape, because s<u. The union bound makes
+fewer than u/2 centers bad. More than half therefore satisfy
+LOC1's local alphabet guard, and its attained fibers exist at all
+those centers. There is no assumed upper bound on the whole-word
+exponents or heights.
+
+The empty-fiber population is consequently less than u/2, even
+though some of those bad centers might also be occupied. This
+does not prevent one exceptional empty window from being selected.
+It cannot be added to R14 as an independent actual-cycle entropy
+bound: these local histories are not one simultaneous cycle.
+
+LOC3: choose one internal split of the selected consecutive cluster.
+The LOC1 witness assigns every state on the entire cluster.
+Restriction to each original subwindow preserves exact native steps,
+all its physical and basin conditions, parity and three-units.
+Composing its restricted past or future gives the corresponding
+local congruence. All overlaps use the identical original local
+states. Therefore any set of the stated necessary subwindow
+conditions has a common witness.
+
+The phrase “every finite or adaptive transcript” is valid in this
+predicate-only sense, or for replies generated consistently from
+one chosen complete local witness. It does not mean that every
+possible sequence of preassigned numerical replies is consistent.
+The source's explicit restriction to the listed necessary predicates
+and its omitted global-transfer paragraph support the narrow reading.
+No general adaptive-certificate complexity statement follows.
+
+## 5. OCC1 overlap and exact residual differences
+
+| Feature | PUMA latest LOC1–LOC3 | Preserved OCC1 v1 |
+|---|---|---|
+| Local window quantifier | All a,b>=1 with a+b<=S at one uniform threshold | Fixed a,b at one uniform threshold; a finite maximum yields the same bounded-S formulation. |
+| Local alphabet / global word | Bound E only inside the selected window; no outside alphabet or height bound | Same. |
+| Basin | Fixed T=2^71 | Any fixed finite H>=0. |
+| Upper state placement | All v_j<U_j, proved via v_j<u/3<U_j | All X_j<M<U_j, using explicit affine bounds and a slightly different interval/threshold. |
+| Units and local distinctness | Same progression-mod-3 and at-most-one collision-per-pair selection | Identical underlying proof, independently derived before reading the new source. |
+| Additional coverage | LOC2 majority and LOC3 shared bounded-cluster witnesses; explicit infinite mechanical family | Not separately formulated in v1, though the bounded-cluster restriction is immediate from its full local history. |
+| Global scalars and closure | Unpaid | Unpaid. |
+
+The substantive local-occupation gain in OCC1 is absorbed by the now
+published LOC1 construction. Arbitrary fixed basin and a uniform
+below-M placement are literal, useful parameter/interval refinements;
+they require no new native resource and should not be presented as
+a separate major theorem. PUMA's T can be replaced by any fixed
+nonnegative basin without changing its proof. To obtain below-M
+placement by its coarse multiplicative method, replace its upper
+center endpoint u/(3G) by M/G and pay the corresponding larger
+sufficient threshold. OCC1 supplies explicit affine constants for
+that version.
+
+Do not publish OCC1 v1's Section 8 sentence that PUMA still only
+“proposes the question” without this exact source update. That
+sentence was accurate at the old pinned PUMA blob printed there;
+it is superseded by the LOC1–LOC3 source above. Preserve the old
+bytes for independent review chronology and accompany any current
+reuse with this comparison.
+
+## 6. Strongest prior and productive successor
+
+The common proof uses PUMA02's already accepted exact local converse
+and the growing original cap. Its new useful scope is attained local
+ordinary histories under all local caps, basin, units and distinctness.
+It is a method-class boundary, not new determinant information.
+
+FALCON WIN1 alone establishes no occupation; LOC1 adds it on bounded
+length/alphabet. FALCON GLUE1's K_t>=4U_t overlap precision cannot
+remain active when K is bounded and U_t grows. R13/ENV1/JOIN1 require
+their own receiver/precision attachment, while R14 counts on one
+actual full cycle at growing factor depths. These comparisons do
+not turn local occupation into global target feasibility.
+
+The remaining discriminator should be two or more separated
+clusters WITH genuinely shared global data: original indexed
+receivers, both product and first moment, all required caps and
+explicit true/false joins. Separated bounded clusters without any
+such connecting equations merely give independent finite local
+choices and do not advance the common-history question. A proof
+that a target-required global coupling makes these otherwise
+occupied local fibers incompatible, or an attained full ordinary
+scalar/cap alternative, would go beyond LOC1–LOC3.
+
+No new numerical run or remote write was needed for this comparison.
+
