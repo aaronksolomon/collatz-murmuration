@@ -1,0 +1,169 @@
+# Independent review — M19's frozen-branch variable-root corollary
+
+Reviewer: **/root/joint_obstruction**, an internal noncoauthor reviewer, not a
+reserved FR05 participant. Date: **2026-10-19 UTC**.
+
+**Disposition: ACCEPT VR.1–VR.7 at the exact candidate pin below. No correction
+is required to the candidate.** The numerical coefficients remain unevaluated.
+This receipt does not incorporate their evaluation into any existing script
+or prerecord, and it claims no further selected-class exclusion.
+
+## 1. Exact input and independence
+
+The root-authored candidate is `maple5_nn03_variable_root_corollary.md`:
+
+- Bytes: **4,699**.
+- Git blob: **`2da0a651737a13620e7f77ea60f359c7e0c024ec`**.
+- SHA-256: **`40cd82fadba13b242393ef3e548a19308acd3795cf31a99b8ec3d10835923ccb`**.
+
+I read the entire file and checked its document pin. I did not derive its
+coefficient representation, quadratic condition or proposed refinement.
+I reuse the independently accepted M19 input at blob
+`c6b59f7585d7b2d728b26fc87c48a1281868181e` and my unchanged independent
+receipt at blob `c584bb4a3474fd138bfee0d71d5a052575617955`. Their direct
+adopted sources, actual source inclusion and numerical evidence boundaries
+remain as recorded there. No old or new inventory sum was evaluated.
+
+## 2. Frozen branches are valid on the entire stated slice
+
+Fix the one original selected length, 39 or 40, and the same licensed root,
+head, genuine source population and original canonical weights as M19.
+The original root slice has \(1<y<Y\), with \(Y=3/2\) or \(6/5\),
+and every other genuine license remains necessary.
+
+The branch table uses exactly TP.25 at its fixed \(Y\): choose \(J\)
+on the already proved phase gate; elsewhere choose the smaller of \(A\)
+and \(P(Y)\), with a tie resolved once in favor of \(A\). A branch
+does not have to remain minimal at a smaller actual root to remain an upper.
+
+For a frozen \(P\) branch, TP.12 gives
+
+\[
+C_++\kappa(y)(F_+-C_+).
+\]
+
+For a frozen \(J\) branch, the original gate ensures
+\(\beta>\kappa(Y)>\kappa(y)\), and TP.20 permits replacement of
+\(\beta\) by \(b\) while retaining the actual \(\kappa(y)\). This
+gives
+
+\[
+bC_++(1-b)C_-+\kappa(y)(F_+-C_+).
+\]
+
+A frozen \(A\) branch retains its M17 bound independent of \(y\).
+All coefficients in the table are nonnegative because
+\(0\le b\le1\), \(C_-\le C_+\), and \(C_+\le F_+\). Hence
+VR.1–2 are valid, with \(a_\ell\ge1>0\) after the one root charge and
+\(d_\ell\ge0\).
+
+Every stratum is a subset of the same actual original selection. Summing
+these bounds does not create new sources, combine different roots, add
+matching weight or infer attainment of formal codes. At \(y=Y\), the
+chosen branch values agree exactly with TP.25, including the fixed tie rule,
+so
+
+\[
+\mathcal U_\ell(Y)=a_\ell+d_\ell\frac{Y}{1+Y}.
+\]
+
+This is an identity between the stated finite expressions; it is not a
+numerical evaluation. Together with the unchanged lower on the identical
+original selection, it proves VR.3.
+
+## 3. Quadratic condition and positive root
+
+Since \(1+y>0\), the necessary strict inequality
+
+\[
+\alpha_0y<a_\ell+d_\ell\frac{y}{1+y}
+\]
+
+is equivalent to
+
+\[
+f_\ell(y)=\alpha_0y^2+
+(\alpha_0-a_\ell-d_\ell)y-a_\ell<0.
+\]
+
+The leading coefficient is positive and the constant coefficient negative,
+so the two real roots have opposite signs. The discriminant is strictly
+positive, and the positive root is exactly VR.5. On \(y>0\),
+\(f_\ell(y)<0\) therefore holds exactly when \(y<\rho_\ell\).
+The original slice and every other license must still be intersected with
+this necessary condition. No radical is evaluated or rounded here.
+
+At the relaxed lower boundary,
+
+\[
+f_\ell(1)=2\alpha_0-2a_\ell-d_\ell.
+\]
+
+Thus VR.6 implies \(\rho_\ell\le1\) and excludes the original slice,
+because every licensed root has \(y>1\). Equality is correctly included:
+\(\rho_\ell=1\) still contradicts the required strict interval.
+
+### Scope of any "if and only if" summary
+
+For the **relaxed real interval** \(1<y<Y\), VR.6 is also necessary for
+this quadratic to exclude every point. If VR.6 fails, then
+\(f_\ell(1)<0\), \(\rho_\ell>1\), and the real interval
+\((1,\min\{Y,\rho_\ell\})\) is nonempty.
+
+For the **full licensed-root set**, VR.6 is a sufficient condition, not a
+proved necessary condition for exclusion. That set also retains
+\(y\ge1+3/2^{71}\), integer-root restrictions and all other licenses.
+A positive zero between one and that sharper numerical lower bound would
+already leave no licensed root without satisfying VR.6. This is a logical
+scope distinction, not a claim about the unevaluated coefficients.
+
+The actual candidate states VR.6 as sufficient and says that a surviving
+real interval does not certify an actual root. Its wording is correct.
+A compact summary should retain that qualification rather than assert an
+unqualified "closure iff" for the full genuine target.
+
+## 4. Strict improvement over the constant substitution
+
+Let \(R_\ell=\mathcal U_\ell(Y)/\alpha_0\). Under the exact stated
+hypotheses \(1<R_\ell<Y\) and \(d_\ell>0\), substitute the identity
+for \(\mathcal U_\ell(Y)\):
+
+\[
+\alpha_0R_\ell-
+\left(a_\ell+d_\ell\frac{R_\ell}{1+R_\ell}\right)
+=d_\ell\left(\frac{Y}{1+Y}
+-\frac{R_\ell}{1+R_\ell}\right)>0.
+\]
+
+The last sign follows from strict monotonicity of \(t/(1+t)\) on positive
+\(t\). Multiplication by \(1+R_\ell>0\) gives
+\(f_\ell(R_\ell)>0\). Since \(R_\ell>0\), it lies strictly above
+the sole positive zero, proving \(\rho_\ell<R_\ell\).
+
+This improvement permits the quadratic to close a class even when the
+constant bound does not, but makes no assertion that it does so for these
+unevaluated coefficients. If \(d_\ell=0\), then
+\(f_\ell(y)=(1+y)(\alpha_0y-a_\ell)\), and the positive zero is
+exactly the old constant ceiling, as claimed.
+
+## 5. Scope, prior comparison and execution boundary
+
+The corollary retains dependence on the one actual root in M19's existing
+joint weight inequality. It adds no congruence, observed bit, source,
+trajectory, incoming word or independent budget. It keeps the original
+branch table and does not choose a new branch at each root value. Its
+strict refinement is an algebraic consequence of the accepted bound, with
+the new necessary root condition and its exact scope stated explicitly.
+
+I performed direct reading, manual algebra and document hashing only. No
+coefficient sums, numerical roots, branch reoptimization, inventories or
+research programs were evaluated. The current evaluator/prerecord scope
+does not change merely because this symbolic corollary is accepted. Any
+numerical coefficient output must be explicitly included in the immutable
+prerecord before its authorized run and reviewed with its saved evidence.
+
+**Final disposition: ACCEPT VR.1–VR.7 at the pin above; no candidate edit
+required.** The sole compact-language restriction is to keep VR.6 sufficient
+for the licensed-root target, or explicitly qualify an iff statement to the
+relaxed interval \(1<y<Y\). Both coefficients and any selected-class
+consequence remain numerically undecided.
