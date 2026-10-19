@@ -53,3 +53,65 @@ small h-vectors, no artifacts beyond this run record.
 Record the exact script/output before claiming mathematical consequences.
 Next step after exact audit: write proof in ASH5-owned work and request
 independent review. No automatic expansion.
+
+## Executed phase 1 — height-wise image caps (exact arithmetic)
+
+2026-10-18. Python 3 standard library only, over the preregistered 200
+height/length/surplus tuples, no path or word enumeration. Each column is the
+exact *strict* original later matching lower for Q>=5, T=90000. The existing
+PINE5-HS formulas were used literally, without cross-height source sharing.
+
+| ell | C(ell,3) | C(ell,4) | strict matching weight > |
+|---:|---:|---:|---:|
+| 27 | 12264651/64 | 172569285/128 | 27361489/272 (~100594) |
+| 28 | 26604165/128 | 476348635/512 | 13083509631/17408 (~751580) |
+| 29 | 39776255/256 | 21005135/32 | 4355913581/4352 (~1000899) |
+| 30 | 1805595/16 | 32331915/64 | 9800082859/8704 (~1125929) |
+| 31 | 137423/2 | 10718653/32 | 10903459019/8704 (~1252695) |
+| 32 | 858891/16 | 18136195/64 | 2837923761/2176 (~1304193) |
+| 33 | 9274265/256 | 112331835/512 | 23720499901/17408 (~1362621) |
+| 34 | 1786785/64 | 23578065/128 | 12200457291/8704 (~1401707) |
+| 35 (control) | 5574975/256 | 2435895/16 | 8183393943/8704 |
+| 36 (control) | 2300919/128 | 21138507/128 | 52989044581/56576 |
+
+**Important model weakness discovered before a proposed refinement:**
+height-specific caps N_h permit the *same fixed run r* to be counted
+independently in multiple height bins. This is safe for an **upper** but
+overly loose: dynamic absolute outgoing capture forces each complete word
+(r,d) to represent at most one genuine source across all heights.
+For ell27/28 the simple fixed-per-height arithmetic is weaker than
+the raw complete-word bound already available to WILLOW5. Do not claim
+the phase-1 ell27/28 estimates improve the strongest same-domain prior.
+
+### Phase 2 preregistration (before execution) — couple run and height budgets
+
+Keep the identical 27–36 × Q3/Q4 × 10 h data, no new domain.
+At each ordered **fixed tail** d, each permissible integer run r defines
+one *dynamically captured* complete outgoing word and therefore at most
+one actual source, independent of height. Put
+
+Rcount=48-max(1,47-ell,ceil((2ell+5Q-29)/3)).
+
+For that fixed d, write actual counts n_h. Both bounds hold:
+0<=n_h<=N_(ell,Q,h), and sum_h n_h<=Rcount.
+Maximize sum_h n_h/2^h over this explicitly declared integer
+polytope; since 2^(-h) decreases, greedy low-height filling is exact:
+remaining=Rcount; for h=0,...,9,
+a_h=min(N_h,remaining); remaining-=a_h.
+Then set C_joint(ell,Q)=binom(ell+Q-1,Q)*sum_h a_h/2^h.
+
+This **coupled** per-tail word/height bound is still an outer
+relaxation (does not enforce which r is compatible with which h),
+but is source-sound; no different hypothetical roots are combined.
+Print exact reduced C_joint and matching lower for 27–36,
+compare phase1 and WILLOW5 Q4.27; do not modify the selected
+original population or ordinal matching. The new question is whether
+ell28 also clears original H8 >870510, and whether 27 remains
+an adverse branch. A null result must be preserved.
+
+Execution: one further Python3 Fraction / comb computation over
+the *already preregistered 200 tuples* and the ten greedy height bins,
+plus exact rational subtraction; no orbit or packet-word enumeration,
+no external job, no interval-log approximations. The derivation of
+the greedy envelope and whole-target source membership will be
+documented in owned ASH5/12 work, with independent review pending.
