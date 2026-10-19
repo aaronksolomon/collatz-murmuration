@@ -64,3 +64,36 @@ for ell in range(27,35):
 \`\`\`
 
 Record all eight rows and rational values. If a displayed value looks suspicious, independently rederive its formula rather than changing scope or silently truncating. Preserve changed-source and independent-review status on follow-up.
+
+
+## Executed outcome — fixed eight-row exact-rational check
+
+**2026-10-18 PDT.** The preregistered Python 3 standard-library Fraction/binomial evaluation executed in its full eight-row domain only; no trajectory census, extended search, randomness, external service, installation or Lean checks. A separately transcribed algebraic substitution on the identical eight rows agreed. This remains an author's arithmetic check, **not** independent semantic review.
+
+| Selected \(\ell\) | \(C_\ell\) (FR04-C9) | \(B_{\ell,3}+B_{\ell,4}\) | \(D_{\ell,5}^{54}\) | \(\mu_{\ell,5}\) |
+|---:|---:|---:|---:|---:|
+|27|8732286107/2176|6166125/8|928752405/16|55|
+|28|21382912431/4352|13904485/16|323119479/16|55|
+|29|22132374465/4352|15431335/16|12371139/2|57|
+|30|22377427527/4352|8451375/8|26289395/16|59|
+|31|22547880883/4352|9161647/8|2950673/8|60|
+|32|354784801/68|10069015/8|263109/4|62|
+|33|22860385661/4352|5465075/4|435897/64|64|
+|34|23011265489/4352|93728565/64|0|65|
+
+Each long branch has \(55/\mu_{\ell,5}>1/2\), as preregistered. A large \(D^{54}\) on 27–29 makes that particular long-branch *lower certificate* fail; it does not establish that actual sources are absent.
+
+| \(\ell\) | Direct strict matching lower | Long-packet strict matching lower | Best strict lower; at least pairs |
+|---:|---:|---:|---:|
+|27|2111273803/4352|−1359178218111/47872|>485127; 485128 pairs|
+|28|7713239903/8704|−867905106363/95744|>886171; 886172 pairs|
+|29|8047398737/8704|−1001786080375/496128|>924563; 924564 pairs|
+|30|7892226919/8704|121494106029/513536|>906735; 906736 pairs|
+|31|7676292307/8704|22196015641/26112|>881926; 881927 pairs|
+|32|229407203/272|8138499623/8432|>965192; 965193 pairs|
+|33|7026731453/8704|8360902809/8704|>960581; 960582 pairs|
+|34|6750070461/8704|105589276569/113152|>933163; 933164 pairs|
+
+**Registered positive outcome:** On every *alternative* actually selected length \(28\le\ell\le34\), a whole actual H8 matching with \(Q_a,Q_b\ge5\), original span \(<90000\) and later canonical weight **strictly above 870510** follows *conditional on all paper source gates*; the minimum of the seven optimal displayed per-length lower bounds is the \(\ell=31\) direct value \(7676292307/8704>881926\). At \(\ell=27\), neither certificate exceeds 870510. All source/matching bounds are conditional necessities, **not** a capacity upper or exclusion.
+
+**Source check:** The \(T_\ell\) inputs were compared with the adopted [FR03-results](../../fr03/2026-10-09-fr03-CPR1-01-files/results/FR03-results.md#fr03-r3), read blob \`d8d37cefd34418db592c8c6b9101618cac0e3e46\`, specifically FR03-R3.6 for 27–34 and zero for 35 onward. The height-weight/unique complete-word code source rule is independently proposed in ASPEN5-A3, but the *new combined C9/long-packet transfer* awaits separate independent semantic review. Detailed proof and capacity distinction are in WILLOW5/05.
