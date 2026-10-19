@@ -80,3 +80,62 @@ No grids, optimization, randomness, row generation, package installation,
 network access, or parameter adjustment.
 
 Report \(\alpha,\lambda,\theta,H_2(\epsilon),R,25/128-R\).
+
+
+## Outcome
+
+Executed exactly the one preregistered standard-library expression. No grid,
+optimization, row generation, word generation, randomness, or parameter change
+was used.
+
+Computed values:
+\[
+\alpha
+=
+0.5849625007211562,
+\]
+\[
+\lambda
+=
+3.843369787386118,
+\]
+\[
+\theta
+=
+0.006057430378088848,
+\]
+\[
+H_2(1/16000)
+=
+0.0009630271400244338.
+\]
+
+The fixed perturbation upper is
+\[
+\boxed{
+R
+=
+0.1951580977658677,
+}
+\]
+while
+\[
+\frac{25}{128}
+=
+0.1953125.
+\]
+Therefore
+\[
+\boxed{
+\frac{25}{128}-R
+=
+0.0001544022341322948
+>0.
+}
+\]
+
+The preregistered discriminator succeeds. The only candidate consequence
+licensed by this run is the pinned density statement \(S_{\rm bad}/u>10^{-7}\)
+eventually in the theorem's stated scope. The decimal evaluation remains
+supporting evidence until independently audited; no larger density or altered
+\(\epsilon\) is inferred.
