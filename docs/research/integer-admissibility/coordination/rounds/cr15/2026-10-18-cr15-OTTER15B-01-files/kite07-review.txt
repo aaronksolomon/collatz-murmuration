@@ -1,0 +1,208 @@
+OTBS4 independent semantic review of KITE15/07 FL1, FL2 and FL5
+
+Role, object and precise disposition
+-----------------------------------
+Internal OTBS4 is a noncoauthor reviewer working for OTTER15B. OTBS4 did
+not construct KITE15's arguments, has no CR15 board claim, and makes no
+remote edits or communications. This receipt is analytic review, not
+canonical adoption or a formally checked proof.
+
+Reviewed source:
+docs/research/integer-admissibility/coordination/rounds/cr15/
+2026-10-18-cr15-KITE15-07-work.md
+Git blob: 6f8776d0552205d8cb4f70aacb56d39b3a277059
+37129 bytes, SHA-256:
+e10652f72a239ab50ed5a9b85b386b6eaf7f16c209b217680eeb6ff762a07aa1
+
+The local bytes reproduce the Git blob exactly, without normalization.
+Reviewed spans include each heading and its following separator space,
+ending immediately before the next named FL heading, or EOF for FL5:
+
+FL1: 3160 bytes, SHA-256
+6ade4d129d5d38a950dd41123ce88af7c5e49b8c68b80aa2c1d04efc646d0795
+FL2: 2657 bytes, SHA-256
+6d6aa66b4274056c284a0ec28b893b929b1ac3fc5a332afa35251d280faf55b5
+FL5: 15170 bytes, SHA-256
+0a15d5a21e8f17e53b575a6e27c48de0db42dd73c2e0126bd62a16858ad5b62a
+
+Disposition:
+ACCEPT FL1 and FL2 at their explicit finite-reference/positivity scopes.
+ACCEPT FL5 as a conditional transfer from the actual constructed M10/M11
+source witnesses with their adopted bounds and provenance, with the
+indexing and rooting interpretations stated below. No mathematical
+correction is needed under those interpretations.
+
+This is NOT acceptance of PM5, BISON source claims, FL3, or all of the
+manuscript's opening PM5 summary. Their conditional premises and review
+debts remain separate. FL5 does not rely on PM5 for its R6 attainment.
+The reviewer read FL3's horizon paragraph only to resolve the manuscript's
+indexing convention, without reviewing its PM5 quantitative premises.
+
+Source baseline checked directly:
+IA-height-two-sparse-seam-results.md, Git blob
+d145e31d753c730af493dec72ab7d0a69198e6a2, adopted R6/common context and
+full M10/M11 source derivations; AOP-R60 native cylinder and the R53
+source compensation scope. The IAHS local mirror has one extra terminal
+LF; deleting that LF reproduces the reported Git blob exactly. The
+mathematical source text is unaffected.
+
+FL1 and FL2
+-----------
+FL1 is the exact native-prefix congruence rewritten as a first-loss
+clock. For z-r_0=2*B*h with B odd, j prescribed transitions match exactly
+when 2^E_j divides h. Subtraction gives the stated even difference at
+every matching terminal. The first missing cumulative binary digit has
+the two printed branches: an unequal numerator valuation gives its
+minimum, and equality gives an overrun. Actual positive numerators cannot
+cancel to zero. The h=0 true-join branch is explicitly retained.
+
+FL1.5 is the exact nonzero full-native-period cost for the fixed odd B and
+fixed reference block. It is not an independent arithmetic invariant or
+unrestricted proof/repair complexity lower bound. This matches the
+manuscript's strongest-prior disposition.
+
+FL2 moves every state of one true block by the exact affine propagation
+of its initial native-period shift. Every intermediate and terminal
+shift is even and integral, so the prescribed valuations remain exact
+when positivity is retained. The remote exponent-one singleton shift
+is divisible by four and gives precisely the opposite successor-minus-
+source change. Hence the SAME indexed first moment is preserved.
+The paid odd modulus is retained in every changed state. Boundary joins
+and physical admission remain explicit separate conditions. The reversal
+is valid only where the reverse modified states stay positive/admitted.
+Its one-sign product observation is a derived monotonicity statement,
+not exact-product attainment.
+
+FL5: source and arithmetic typing
+--------------------------------
+The source is the adopted R6 upper-convergent, coprime, R2-good binary
+height-two construction with ell=max(2,floor(ln u/4)), h2,h3>=1 and
+T=2^h2*3^h3<=u^(1/4). All original word-level factor-richness and root/
+phase margins stay on that source. No R7 upper bound M=O(u^2) or BISON
+height-five estimate is imported.
+
+The theorem is accepted for witnesses produced by the M10/M11 construction
+with its O(J Q_max) displacement bound, nonzero long-block discrepancy,
+exact moment, distinctness, product nonzero, and M11 full-PIN avoidance.
+It should not be read as a theorem about every arbitrary vector satisfying
+only an abbreviated list of M10 gates without those construction bounds.
+The printed source setup supplies these provenance-specific premises.
+
+Choose an old full native block and leave its first source unchanged.
+The tail shift T*k*2^(N-E_j)*3^j is a genuine complete native-period shift
+because h2>=1. The singleton shift 2*T*k*(2^N-3^m) is divisible by four.
+Their first-moment changes are exact opposites. This accepts arbitrary
+adopted h2>=1, not only h2=1.
+
+The factor 3|k is essential and correctly included. The shifted tail
+phase has OLD block offset 1+j, so it needs 3^(h3+1+j), while an
+unrestricted k would only retain the weaker 3^(h3+j). The selected
+k=3v retains the stronger old-block partial PIN exactly. The remote
+singleton retains its own old offset-zero PIN. Full physical PIN
+nonoccupation is enforced separately; it does not follow merely from
+the partial congruence.
+
+The actual orbit whose delay is measured begins at the unchanged first
+source of the selected old full block. For all parameter choices, this
+actual orbit is the SAME old actual orbit and still follows ell correct
+original exponents. The new assigned join immediately after its first
+step is false because only the assigned receiver tail was shifted.
+There is no teleportation into the new tail and no assertion that its
+false value join is already a wrong actual valuation.
+
+FL5: bounds, finite avoidance and compensation
+--------------------------------------------
+The inherited prefix ratio bounds give the stated tail and compensator
+displacement bounds. With k<=3*K_u and K_u=20*u*(ell+1), all shifts are
+O(u*ell*Q_max)=o(u^2), uniformly over the entire candidate grid. The
+same source reference/physical/root margins thus pay positivity, the
+hard basin, assigned phase/source-terminal caps, and the original
+canonical numerical-root inequality, even if that root coordinate moves.
+
+At k=0, every pair of assigned states is distinct. Therefore an affine
+pair equality cannot hold identically; equal slopes with different
+intercepts give no solution, and otherwise there is at most one root.
+The stated pair count safely overcounts all pairs with at least one
+moving source. The old false seam equalities are also false at k=0
+and contribute only a bounded number of roots. The new split seam is
+automatically false for every positive k. Every moving full-PIN equality
+and possible changed canonical-root endpoint equality has at most one
+root. Thus the grid exceeds all finite collision/seam/PIN exclusions
+for sufficiently large u.
+
+The full phase product difference P(k) is an integer polynomial of
+degree at most m+1. The source block-product nonzero statement implies
+P(0)!=0 after multiplication by the old positive internal factors.
+Hence the polynomial cannot vanish identically and contributes at most
+m+1 further excluded parameters. All changed phase sources and native
+terminals preserve their classes modulo T. The retained phase-product
+defect is therefore a nonzero multiple of T. If expressed at the new
+true-block partition, cancellation of internal source factors is legal
+modulo T because all are odd three-units, and nonzero is unchanged.
+The argument retains product nonzero; it does not locate a product-one
+integer parameter or rule out other parameter families.
+
+For R53 compensation, the total absolute reference-mass change is
+O(ell*k*Q_max). Dividing by the source leading mass
+A>=c*J*u*2^ell*T gives O(ell*2^ell/u), which tends to zero under the
+adopted ell. This is the necessary SAME-vector comparison. The weaker
+individual cap displacement o(u^2) alone would not prove compensation.
+The manuscript makes the stronger comparison and retains P_+/P_-
+tending to one; no fixed one-sided sign of that ratio is claimed.
+
+Indexing, actual-start and target restrictions
+---------------------------------------------
+Read j_first_wrong in FL5.13 as the ONE-BASED ordinal number of the
+first wrong transition. This agrees with the preceding prefix convention
+and FL3.12: ell correct transitions give ell<j_first_wrong. In zero-based
+phase notation the corresponding statement is first_wrong_phase>=ell.
+The manuscript does not establish the stricter zero-based bound
+first_wrong_phase>ell. An explicit indexing sentence would remove this
+minor potential ambiguity without changing the accepted mathematics.
+
+The unchanged long-block actual start a has a nonzero discrepancy from
+its rational reference by the source's explicit signed displacement.
+The bound |a-q_a|=O(u*ell*Q_max), together with D/2^n<ln(2)/u, bounds
+the nonzero integer D*a-rho_a by 2^(n+O(log u)). A matching repeated-word
+prefix forces divisibility by 2^(E_j+1); a sufficiently large accumulated
+exponent sum contradicts that magnitude. Since one word contributes n
+and each subsequent exponent at least one, the printed upper horizon
+u+O(log u) follows. It applies to this particular unchanged start and
+does not assume nonintegrality of the whole R2-good word family.
+
+The selected actual start a is generally at an arbitrary long-block
+phase, not necessarily the canonical phase-zero numerical root. The
+phrase "same unchanged word/root" is accepted as the same canonical
+word ROOTING, not a claim that the numerical coordinate x_0 is always
+unchanged: the proof expressly handles x_0 moving if it lies in a
+modified phase. The assigned x_0<M condition remains valid. No global
+cap conclusion for the actual orbit after the old ell-step block is
+inferred from the assigned-vector caps.
+
+No conclusion identifies all separate past-history overlaps, imposes
+exact product one, closes every original indexed join, or excludes the
+genuine endpoint root. The retained nonreference start and nonzero
+product are constructed-witness properties, not necessary properties
+of a genuine cycle.
+
+Relationship to OTTER15B/01 Entry 5
+----------------------------------
+The exact native clock is duplicate underlying mathematics. FL5 now
+independently gives a stronger-source R6 delayed-actual-loss calibration
+after an immediate false assigned join, with distinctness and R53
+compensation retained. That broad attained-delay consequence is
+therefore not unique to OTTER15B's RTD1.
+
+The designs still differ. FL5 shifts a whole tail and compensates at a
+remote singleton, retains arbitrary adopted mixed precision h2>=1,
+and leaves its selected actual orbit unchanged. RTD1 fixes h2=1,
+changes the canonical phase-zero actual root, prescribes its exact
+first wrong phase and exact 1<->2 exponent flip, and uses MX1's wider
+ternary-precision/block-length parameter region. FL5 does not supply
+those last controls, and the comparison should not claim unrestricted
+dominance in either direction. Both constructions deliberately omit
+exact ordinary product and full cyclic joining.
+
+No numerical research, Lean execution, external model, or remote write
+was performed for this review. Hash/text checks identify the source;
+acceptance rests on the analytic checks above.
