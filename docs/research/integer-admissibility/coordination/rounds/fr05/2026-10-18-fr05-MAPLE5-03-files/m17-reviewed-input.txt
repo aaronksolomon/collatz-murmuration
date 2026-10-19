@@ -1,0 +1,365 @@
+## M17 — root-scaled source capacity excludes selected lengths 41–44
+
+**Status:** new conditional exclusion candidate, proof and one bounded exact
+arithmetic certificate supplied; **independent semantic review pending**.
+Author: MAPLE5. The internal all-length collaborator called attention to the
+unweakened FR03-C7 source lower; MAPLE5 derived the root-stratified stopped-code
+comparison below. No external-novelty claim is made.
+
+**Claim.** Under the complete genuine FR04 target context, with every licensed
+root and head retained, the one original ARR-selected length obeys
+
+$$
+\boxed{1\le\ell_*\le40.}
+\tag{M17.1}
+$$
+
+This is exclusion of the selected classes 41–44, not merely compensation.
+It does not exclude the fixed row: lengths1–40 remain, with the additional
+root restrictions on35–40 in M17.7 below. It does not bound the separately
+defined H8 outer matching capacity. The proof instead bounds the entire
+original selected source population on each genuine numerical root.
+
+### M17.1. Exact adopted sources and stronger original selection
+
+Use adopted [FR03 results](../fr03/2026-10-09-fr03-CPR1-01-files/results/FR03-results.md),
+Git blob `d8d37cefd34418db592c8c6b9101618cac0e3e46`, specifically C1–C7,
+R1's same-root interval and stopped-code cylinder, and R2's phase-conditioned
+nested-inventory argument. Its conditional context and original selection
+are imported by [FR04 results](../fr04/2026-10-12-fr04-CPR1-01-files/results/FR04-results.md),
+Git blob `7a71a7c90c2973d10769afacb71fe3ffbb05c642`.
+Reuse accepted [MAPLE5-M11](2026-10-18-fr05-MAPLE5-01-work.md) and its
+[receipt J](2026-10-18-fr05-MAPLE5-02-int.md) at their frozen return blobs
+`48cd258914c22f7998596804b52c6d471ec86954` and
+`cefc353ab7991d7a9cc70816f3536af4eb3e7fe6`. Its logarithm certificate is
+not rerun.
+
+Condition on one genuine positive integer cycle of least odd period
+$u=137528045312$, with $z=80448749305$, $n=u+z$, and
+$\Lambda=2^n/3^u=1+\delta$. Its single licensed canonical root satisfies
+$2^{71}+3\le x<2^{75}$; it need not be the minimum state. All sixteen
+head classes and every original root interval are retained. Write
+$h=L_s$, $q_s=[sz]_u$, and use the original canonical weights.
+
+FR03-C6–C7 give, for the **same one original ARR10/ARR11 selection**,
+
+$$
+W=\frac{3\delta x}{\Lambda},\qquad
+W(\mathcal A_\ell)>\frac{7781}{5440000}W
+=\frac{23343}{5440000}\frac{\delta x}{\Lambda}.
+\tag{M17.2}
+$$
+
+The previously used constant $F=145893750/17$ is a weakening of this
+root-dependent lower. No new selected population is chosen in (M17.2).
+The existing adopted exclusion45–63 already supplies $1\le\ell\le44$.
+
+M11 proves $\ln\Lambda>1036078/2^{60}$. Since
+$\delta>\ln(1+\delta)$ and $\Lambda<1+2^{-40}$,
+
+$$
+W(\mathcal A_\ell)>c_0x,\qquad
+c_0:=\frac{23343\cdot1036078}
+{5440000\cdot2^{20}(2^{40}+1)}.
+\tag{M17.3}
+$$
+
+In particular the exact base-band lower is
+
+$$
+\alpha_0:=c_0\,2^{71}
+=\frac{106367497058991174844416}{11682311045130625}
+>9000000.
+\tag{M17.4}
+$$
+
+### M17.2. Root-sensitive multiplicity of genuinely attained stopped codes
+
+Choose the unique band $J\in\{72,73,74,75\}$ containing the actual root:
+
+$$
+2^{J-1}\le x<2^J,\qquad K_J:=2^{J-72}.
+\tag{M17.5}
+$$
+
+For every nonroot actual source of height $h$, FR03-R1.3 supplies one
+same-root interval $I_h(x)$ of width $<x2^h<2^{h+J}$. Fix its actual
+initial exponent-one run $r\in\{1,\ldots,47\}$. Stop the actual outgoing
+word at its first cumulative-exponent crossing of
+
+$$
+H_h=h+72.
+\tag{M17.6}
+$$
+
+The stopped transcript records all preceding exponents and the stopping
+position, with a terminal saturation symbol rather than an independently
+chosen completion. FR03-R1.1 fixes the source in one residue modulo
+$2^{H_h}$. In an interval of width $<K_J2^{H_h}$ that class contains at
+most $K_J$ distinct integers: $K_J+1$ integers would span at least the
+interval's strict width upper. Least odd period converts this into at
+most $K_J$ distinct nonroot source phases per code.
+
+This is one actual interval on one root, not a count of independent roots.
+No extra terminal oddness bit or final reset bit is imported into the
+stopped-code modulus.
+
+**Every stop used here is genuinely attained.** For $\ell\ge34$, the
+original cone $2\ell+5Q\le3r+29$ and total exponent
+$E=r+2\ell+Q$ give
+
+$$
+3E\ge8(\ell+Q)-29\ge243,\qquad E\ge81\ge h+72.
+\tag{M17.7}
+$$
+
+Also $r\le47<H_h$, so the crossing occurs in the positive tail of the
+actual complete packet. For $\ell\ge35$ the stronger $E\ge84$ permits
+the alternative precision $h+J$ for every $J\le75$; that alternative
+has multiplicity one and is used only for the further root restrictions.
+
+### M17.3. Count stopped transcripts while retaining the exit-phase constraint
+
+Put $L=H_h-r>0$. The positive tail letters are $2+d_i$, $d_i\ge0$.
+For a total surplus budget $q$, the stopped-transcript inventory is
+
+$$
+N(L,q)=0\quad(q<0),
+$$
+$$
+N(L,q)=\sum_{j=\max(1,\lceil(L-q)/2\rceil)}^{\lfloor(L+1)/2\rfloor}
+\binom{\min(q,L-2j+1)+j-1}{j-1}\quad(q\ge0).
+\tag{M17.8}
+$$
+
+Here $j$ is the number of positive letters up to and including the
+crossing. If the $j-1$ preceding surplus letters sum to $a$, the actual
+conditions are
+
+$$
+2(j-1)+a<L,\qquad
+\max(a,L-2j)\le q.
+\tag{M17.9}
+$$
+
+The first is noncrossing before the last letter. The second says enough
+surplus remains for the terminal letter to reach the threshold. Thus
+$j\ge\lceil(L-q)/2\rceil$ and
+$0\le a\le\min(q,L-2j+1)$. Counting weak compositions of the prior
+surplus and summing gives (M17.8), including the empty prior vector when
+$j=1$. The actual packet crosses by its own end. Allowing extra formal
+stopping positions or completions in the inventory only enlarges this
+upper; no unobserved suffix is multiplied into an independent population.
+Budgets are nested, so $N(L,q)$ is nondecreasing in $q$.
+
+For each actual $(r,h)$ stratum let
+
+$$
+R=r+\ell,\quad k=\lfloor Rz/u\rfloor,\quad
+t=Rz-ku,\quad\tau=u-t,
+$$
+$$
+q_c=\lfloor(3r+29-2\ell)/5\rfloor,\quad
+q_- =\min(q_c,h+k-\ell),\quad
+q_+=\min(q_c,h+k+1-\ell).
+\tag{M17.10}
+$$
+
+All $1\le R<u$ here, and coprimality ensures $0<t<u$.
+The same source's true exit has nonnegative height
+
+$$
+L_{s+R}=h+\left\lfloor\frac{q_s+Rz}{u}\right\rfloor-(\ell+Q)\ge0.
+\tag{M17.11}
+$$
+
+Thus $Q\le q_-$ when $q_s<\tau$, and $Q\le q_+$ when
+$q_s\ge\tau$. This includes an actual packet ending at the root,
+whose exit height is zero. No outgoing word with an illegal exit is
+required to belong to the count.
+
+Let $m_-$ and $m_+$ count the actual low- and high-phase nonroot sources
+at fixed $(r,h)$. One common root interval and the nested code families give
+
+$$
+m_-\le K_JN(H_h-r,q_-),\qquad
+m_-+m_+\le K_JN(H_h-r,q_+).
+\tag{M17.12}
+$$
+
+Their weights satisfy $w_s<2^{-h}$ and, in the high region,
+$w_s<2^{-h}2^{-\tau/u}$. With $\beta=2^{-\tau/u}$, the entire stratum
+therefore has weight at most
+
+$$
+2^{-h}\bigl[m_-+\beta m_+\bigr]
+\le K_J2^{-h}\{\beta N_++(1-\beta)N_-\}.
+\tag{M17.13}
+$$
+
+Reuse the adopted rational upper
+
+$$
+b(v)=\begin{cases}1-4v/7,&0\le v\le1/2,\\
+13/14-3v/7,&1/2\le v\le1.
+\end{cases}
+\tag{M17.14}
+$$
+
+Convexity of $2^{-v}$ on each half interval and $1/\sqrt2<5/7$
+give $\beta\le b(\tau/u)$. Since $N_+\ge N_-$, substitution preserves
+the upper, rather than adding an independently selected phase inventory.
+
+### M17.4. Whole-original-source upper and all-root class collapse
+
+Define the exact finite sum
+
+$$
+B_{\ell,p}:=\sum_{r=1}^{47}\sum_{h=0}^{9}2^{-h}
+\{b(\tau/u)N(h+p-r,q_+)
++[1-b(\tau/u)]N(h+p-r,q_-)\}.
+\tag{M17.15}
+$$
+
+Summing (M17.13) over every actual $r,h$ and charging a possible selected
+root once by $w_0<1$ proves
+
+$$
+\boxed{W(\mathcal A_\ell)\le1+K_JB_{\ell,72}
+\quad(34\le\ell\le44).}
+\tag{M17.16}
+$$
+
+This upper contains the entire genuine selection, including every
+heterogeneous full tail, phase, height, root/head choice and actual
+middle. It forgets some restrictions when counting stopped codes; this
+enlarges the counted family and does not require those relaxed codes to
+have attained common middles. Target inclusion proceeds from each actual
+source to its actual stopped code on the same cycle. The upper never
+assumes that separately counted codes can be jointly realized.
+
+On the same band, (M17.3) and $x\ge K_J2^{71}$ give
+
+$$
+W(\mathcal A_\ell)>K_J\alpha_0.
+\tag{M17.17}
+$$
+
+Consequently every length with $1+B_{\ell,72}\le\alpha_0$ is
+excluded on **every** licensed root band, because
+
+$$
+1+K_JB_{\ell,72}\le K_J(1+B_{\ell,72})
+\le K_J\alpha_0.
+\tag{M17.18}
+$$
+
+The exact values are:
+
+| One selected length | $B_{\ell,72}$ | Certified comparison |
+|---:|---:|---|
+| 41 | $67158271653825308913/7701570537472$ | $1+B_{41,72}<9000000<\alpha_0$ |
+| 42 | $430919959203124540489/61612564299776$ | $1+B_{42,72}<9000000<\alpha_0$ |
+| 43 | $344682304023340149155/61612564299776$ | $1+B_{43,72}<9000000<\alpha_0$ |
+| 44 | $275637261655574492463/61612564299776$ | $1+B_{44,72}<9000000<\alpha_0$ |
+
+These four finite rational inequalities and (M17.18) prove (M17.1).
+No monotonicity in selected length is assumed, and no weights of
+different possible selections are added.
+
+### M17.5. Fixed exact arithmetic, independent of any orbit search
+
+The experiment was preregistered and remotely verified before execution:
+[run record](2026-10-18-fr05-MAPLE5-03-files/run.md), prerecord commit
+`faaca1260707d6e641cf64b05831f2fca14d1303`, blob
+`2935b0fa121b40dfdb7ca6e17f8ca7e1f63a32f4`.
+One Python3.12.14 evaluation used only exact integers, binomial coefficients
+and rational arithmetic on $\ell=34,\ldots,46$, $J=72,\ldots,75$,
+$r=1,\ldots,47$, $h=0,\ldots,9$. Lengths45–46 were controls.
+The closed inventory and a separate sum over preceding surplus agree at
+every queried argument. All three adopted $J=75$ controls at44–46
+reproduce exactly. The implementation checks actual threshold attainment;
+it flags the direct $\ell=34,J>72$ entries as invalid and does not use
+them as uppers. The coarser fixed72 argument remains valid there.
+
+Evidence: [script](2026-10-18-fr05-MAPLE5-03-files/root_source_capacity.py),
+[complete exact output](2026-10-18-fr05-MAPLE5-03-files/root_source_capacity.json),
+and [readable table](2026-10-18-fr05-MAPLE5-03-files/root_source_capacity.txt).
+Script SHA-256: `1958f76b8012d48b6fe004a0b3b95fa0df37933640dadd44558e9b38a8c05a35`.
+Output SHA-256: `74d3d0c5b82daae96afd078495cccf39485da0b1f928af161459243c62804348`.
+The table's displayed decimals are truncated diagnostics; all decisions and
+thresholds use the exact fractions. No orbit, integer-root, complete-word,
+modular-representative or probabilistic search was performed. No formal check.
+
+### M17.6. Strongest-prior comparison and precise delta
+
+| Strongest prior | Relationship and disposition |
+|---|---|
+| FR03-C6–C7, including its unweakened original source fraction | Used unchanged. The fixed $F$ was not the strongest available lower. No new mass resource is invented. |
+| FR03-R1/R2 physical stopped-code injection and phase-conditioned inventory | Same mechanism, extended to explicit root bands and fixed72 multiplicity. The numerical code allowance now tracks the same root as the compulsory lower. |
+| Adopted FR03-R2 exclusion45–63 and its nonfiring44 upper at precision75 | Reproduced exactly as controls. The new comparison excludes41–44 as well; it is a quantitative strengthening of this source-capacity method. |
+| FR04 direction's proposed root-dependent selected-capacity discriminator | Implements a target-containing version of that existing proposed discriminator; does not claim the principle itself is new. |
+| OAK5-R2/R3 proper-prefix identifiers and per-cell source counts | Related source compression. M17 uses neither a forced common H8 cell nor OAK's pending compressed-prefix count as a premise; the source interval and nested inventory are the adopted FR03 ones. |
+| MAPLE5-M13 and the earliest-prefix attachment reduction | Complementary. The contradiction occurs in an outward count before actual middle compatibility is charged. No new fixed-record gluing identity is claimed. |
+| M3/M6/M8/M12/M15 original-source compensation | Distinct conclusion. Their accepted inequalities remain valid on their scopes, but the selected41–44 branches become empty if M17 is accepted. Compensation elsewhere is not converted into exclusion. |
+
+The local mirror's directly relevant source search and GitHub searches for
+the adopted44 numerator, root-dependent selected capacity, and the explicit
+23343/5440000 coefficient found no prior delivered root-stratified exclusion
+of these four classes. Search failure is not an external-literature novelty
+claim; the mathematical proof and explicit adopted comparisons govern.
+
+### M17.7. Additional high-root class exclusions on selected35–40
+
+For $35\le\ell\le44$, every actual packet reaches $h+J\le84$.
+The same proof at precision $h+J$ has multiplicity one, so
+
+$$
+W(\mathcal A_\ell)\le1+B_{\ell,J},\qquad
+x<\Theta_{\ell,J}:=\frac{1+B_{\ell,J}}{c_0}.
+\tag{M17.19}
+$$
+
+This restriction is interpreted **inside its original band**
+$2^{J-1}\le x<2^J$. If $\Theta_{\ell,J}\le2^{J-1}$ the band is empty;
+if it lies inside the band, the upper part is excluded. The exact complete
+table is in the output, including bands where the test does not fire.
+These are alternative cases on the same root, not independent populations.
+
+For convenient global reporting the exact table implies the following
+conservative rational bounds. The full bandwise bounds are stronger.
+
+| Surviving selected length | Necessary root restriction, in addition to every original license |
+|---:|---|
+| 35 | $x<(17/2)2^{71}$ |
+| 36 | $x<(21/4)2^{71}$ |
+| 37 | $x<(17/4)2^{71}$ |
+| 38 | $x<(5/2)2^{71}$ |
+| 39 | $x<(3/2)2^{71}$ |
+| 40 | $x<(6/5)2^{71}$ |
+| 41–44 | Empty for every licensed root/head |
+
+For35 the last possibly surviving band is75; for36–37 it is74;
+for38 it is73; for39–40 it is72. Each bound follows by applying (M17.19)
+on that last possible band and using the smaller endpoints of all lower
+bands. The exact thresholds divided by $2^{71}$ on those bands are,
+respectively, about8.362925,5.027878,4.067465,2.460535,1.480857,1.192531;
+the rational bounds in the table round safely upward. All higher bands
+are separately certified empty, so no gap between dyadic bands is discarded.
+
+The fixed72 test on34 does not fire. No new exclusion for1–34 is asserted.
+Even after all M17 exclusions, the fixed row and all residual original
+selected/root/head cases require further work. H7/H8 necessities on surviving
+lengths retain their own scopes and weights.
+
+### M17.8. Independent-review request
+
+Challenge the use of the same unweakened original selection in both bounds,
+the root-dependent interval width, stopped-code multiplicity across bands,
+actual attainment of every recorded stop, nested surplus/phase counting,
+the possible root contribution and root-ending packets, and the exact
+all-root coverage. Verify that an upper on this outward source count is
+sufficient without constructing its relaxed tuples or their middles.
+Read the frozen one-run evidence; no repeated or expanded computation is
+requested. Acceptance must distinguish M17's actual class exclusion from
+the still-open full-row exclusion and from the independent compensation route.
