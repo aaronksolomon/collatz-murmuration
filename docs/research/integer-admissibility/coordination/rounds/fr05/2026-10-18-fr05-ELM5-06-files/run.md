@@ -29,3 +29,44 @@ Results branches:
 Python3 standard library \`math.comb\` and built-in arbitrary-precision integers, modular inverse via \`pow(3**R,-1,mod)\`. Enumerate exactly the 4060 ordered tails (weak compositions), no more. No networking, random sampling, external compute, Lean, root enumeration or source-height search. Explicitly verify generator cardinality, modular identity and each returned root's odd valuation history. Stop at phase103; do not automatically extend the temporal horizon or Q.
 
 Report count by Q of numerical root candidates; count canonical-legal retained candidates, next-run prefix matches and actual second-packet successes. Record at least one nonempty first-cylinder control if one exists. Proof claims from the finite result remain at this precisely declared bounded family; to transfer to original H8 one must prove the *whole original selection* lies within the defined pattern, which is not currently true.
+
+## Outcome — bounded exact computation completed after prerecord
+
+Environment: Python3 standard library, arbitrary-precision integers; no external inputs. Executed the exact finite 4,060-tail enumeration and deterministic accelerated-map prefix check. Program and bounded authoritative reproduction: [two_packet_probe_v2.py](two_packet_probe_v2.py), SHA-256 \`a9c7081e2e26a98c4d3d11b22ae29e73eb96b2f32d6de67e7b955a510b307acc\`. Complete stdout SHA-256 \`690847ec388c83e0cbb288ddfa057f1f1065207145711d5ef07d6a3ec0f3f66a\`.
+
+The initial prototype script [two_packet_probe.py](two_packet_probe.py) accidentally evaluated one *unused* additional odd step through phase104 while its return guards read only through phase103. Version 2 changes that call to exactly 103 steps, matching the preregistered horizon; the complete numerical outcomes are unchanged. Preserve both files for provenance; use **v2** for replication and review.
+
+| First packet \(Q\) | Distinct tails | Root-band source candidates | Height-legal and physical-floor-positive first resets | Image permits the next 24 exponent-one edges |
+|---:|---:|---:|---:|---:|
+| 0 | 1 | 0 | 0 | 0 |
+| 1 | 27 | 0 | 0 | 0 |
+| 2 | 378 | 4 | 4 | 0 |
+| 3 | 3654 | 4 | 4 | 0 |
+| **Total** | **4060** | **8** | **8** | **0** |
+
+Each admitted first source is the **unique** positive representative of its reset-marker congruence in \([2^{71}+3,2^{75})\). Each admitted first packet was independently replayed by actual integer valuation, every checked canonical height \(L_0,\ldots,L_{52}\) was nonnegative, and all actual odd states through the first reset exceeded \(2^{71}\). Hence the nonempty first-packet branch is genuine within the declared relaxed root-band/open-prefix class.
+
+All eight cases, with *0-based tail positions* indexed \(0,\ldots,26\) (repeated positions would mean several units on the same letter):
+
+| \(Q\) | Tail excess positions | Numerical root \(x\) | \((X_{52}+1)\bmod2^{25}\) | Exact initial run of 1-edges after phase52 | First incorrect exponent phase |
+|---:|---|---:|---:|---:|---:|
+| 2 | (3,6) | 8042546428630509027327 | 25258520 | 2 | 54 (actual \(e_{54}=5\)) |
+| 2 | (11,14) | 33272980480700645900287 | 21866124 | 1 | 53 (actual \(e_{53}=2\)) |
+| 2 | (12,19) | 28496774027235739828223 | 4541072 | 3 | 55 (actual \(e_{55}=4\)) |
+| 2 | (17,26) | 15925946193150698586111 | 17863452 | 1 | 53 (actual \(e_{53}=2\)) |
+| 3 | (1,19,21) | 12995789906232379179007 | 14768200 | 2 | 54 (actual \(e_{54}=2\)) |
+| 3 | (6,8,17) | 24636285137464716165119 | 23282652 | 1 | 53 (actual \(e_{53}=2\)) |
+| 3 | (7,16,25) | 21623492397541619662847 | 20373312 | 5 | 57 (actual \(e_{57}=3\)) |
+| 3 | (11,20,25) | 9442020922883080978431 | 6891892 | 1 | 53 (actual \(e_{53}=3\)) |
+
+The necessary and sufficient condition for the *second* packet's prescribed initial 24 exponent-one edges is
+\(X_{52}\equiv-1\pmod{2^{25}}\), equivalently \((X_{52}+1)\bmod2^{25}=0\).
+All eight checked residues are **nonzero**. Therefore the second prescribed run fails before its tail is even reached. No Q3/height0 subclass, incoming54 repetition, R9 same-cell condition, original ARR selection or root/head special class is required to obtain this **conditional fixed-skeleton exclusion**; imposing those additional original-cycle conditions would only remove candidate roots. The conclusion does **not** apply to other reset-phase skeletons, 1–44 selected-length alternatives, or arbitrary heterogeneous source repertoires.
+
+### Certificate interpretation and proof status
+
+The table is a finite **exact computation**, not a purely symbolic uniform theorem or independent review. Exhaustiveness is by the weak-composition generator \`combinations_with_replacement(range(27),q)\` and the assertions of 1,27,378,3654 tails. Completeness of each source candidate is the accepted odd-terminal/reset-cylinder congruence modulo \(2^{E+2}>2^{75}\), giving at most one root-band representative. The 8 candidates are then verified by a distinct direct accelerated-map valuation calculation. The second-run contradiction is an exact modular check on **one same numerical root and its actual first image**, not a fictitious pair of independently viable packets.
+
+The earliest possible second-run divergence among these eight occurs at phase53; the latest is phase57. The original unmodified L2 first packet fails already at valuation index50 by ELM5/04. Thus tail relocation repairs the *first* packet but **does not repair the demanded adjacent physical connector** in the finite two-packet class.
+
+Next: obtain an independent noncoauthor audit of the 4,060-tail exhaustive generator, complete-marker modulus, first-image residues, and canonical legality. Any move to additional source locations/tails, broader root choices, or a third packet requires a new independently justified discriminator and prerecord; no such expansion has been executed.
