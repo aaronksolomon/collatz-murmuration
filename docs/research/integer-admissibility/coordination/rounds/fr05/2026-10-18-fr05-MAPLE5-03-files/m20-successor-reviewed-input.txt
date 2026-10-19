@@ -1,0 +1,452 @@
+# NN03 — a forced successor record and a close-phase collision restriction
+
+**Derivation:** internal `all_length` assistant supporting MAPLE5; no additional FR05 participant identity is claimed.  
+**Status:** analytic candidate, independent review pending. The note gives an actual exceptional-source cap and a necessary record-collision test on the accepted close-phase carrier. It gives no upper below the required mass for the entire original selection or matching, and excludes no selected length.
+
+The earlier SCB note and all accepted compensation files remain unchanged.
+
+## 1. Exact context, sources, and three distinct conclusions
+
+Use one genuine least-odd-period cycle in the adopted row
+
+```math
+u=137528045312,\quad z=80448749305,\quad
+a=414308493,\quad b=2274365983,\quad d=a+b,
+\qquad 41z=24u-b.
+\tag{SRR.1}
+```
+
+Its one numerical root/head, original ARR selection, weights, physical floor, positive integer trajectory, literal incoming histories and terminal seam are retained. The root is not assumed to be the minimum. Fix its original selected length $\ell\in\{10,\ldots,18\}$, with actual population $\mathcal A_\ell$. Write
+
+```math
+N_\ell=\binom{23}{\ell-1},\qquad
+\Lambda=1+\delta,\qquad \lambda=\log_2\Lambda,\qquad
+2^{71}+3\le x<2^{75},\quad \delta<2^{-40},\quad 0<u\lambda<\tfrac14.
+\tag{SRR.2}
+```
+
+The exact sources used are:
+
+| Source | Pin and role |
+| --- | --- |
+| Adopted FR04 results | `7a71a7c90c2973d10769afacb71fe3ffbb05c642`: genuine context, C3, original source membership, source cylinders, incoming54 reconstruction, R9. |
+| Adopted FR03 results | `d8d37cefd34418db592c8c6b9101618cac0e3e46`: C7 original ARR membership and R1 full-word/terminal cylinders. |
+| Frozen MAPLE5/01 | `48cd258914c22f7998596804b52c6d471ec86954`: M8 danger subset, M12's elementary $\ln2<25/36$, M13 fixed-record distinctions. |
+| Direct PINE5/13 | File blob `5913cabbe7540d2cb79c5aa8e143be86bee5f088` at commit `6c0da3d98a7cc16e5c764e8ce4d67e2844e8a365`: actual next-image run split and long-run capture. That file remains author-checked with independent review pending at the read pin. |
+| SCB candidate, read and preserved | `maple5_nn03_pine13_continuation_boundary.md`, 20,703 bytes, blob `111e84fe1cbe49c9eb431d58a4a1a2f4cf9842a3`: actual short-successor aggregate restriction; independent review in progress when this note is written. The restriction is rederived below. |
+| Accepted close-phase strengthening | `maple5_nn03_close_phase_strengthening.md`, 14,208 bytes, blob `785d27bfa274b1908ad496fbca1c7c1a24634c8c`: CPD.2 endpoint amplitude and the same actual matching. |
+| Its independent acceptance | `maple5_nn03_close_phase_review.md`, 16,203 bytes, blob `2a9e1e4798920e8824d4707941bdcaae3189ba92`. |
+| Strongest related prefix prior | OAK5/02, blob `bd8998891e315f6c9039e3ce35ef4ad36224ea90`, R2–R3: ordinary-prefix capture and a larger same-cell source interval. The narrower interval here is derived directly from accepted CPD.2. |
+
+The new conclusions are kept separate.
+
+1. **An actual source-class cap.** The unique possible short successor of aggregate $(41,24)$ is a fixed word. It captures the entire original source record. Its original-source weight is $<N_\ell/512$.
+2. **A necessary collision rejection on the existing close-phase carrier.** If two matched sources share both their complete original $(41,24)$ word and the same complete next reset word of exponent sum $E'$, then necessarily $E'<h$. Such a repeated two-packet code can therefore use only $h\ge4$ and $E'\le8$.
+3. **A precise remaining integer-lift mode.** The small successor $(1,2)$ leaves many positive integer lifts in one fixed numerical-root height octave. They can pass the word, physical-floor and physical-amplitude screens. Their exact canonical root/phase clock, head, ARR and root-prefix admission are not supplied. This demonstrates the specific remaining gate, not an attained occupancy family.
+
+## 2. The exceptional short successor forces an absolute record
+
+Let $\mathcal D_\ell$ be the same original danger-source subset as MAPLE-M8 and PINE5/13: actual $(R,G)=(41,24)$ sources in the top open $a$-strip of a maximal original strict cell. Thus, for the cell $(c,c+d)$,
+
+```math
+q_s\in(c+b,c+d),\qquad v=s+41,\qquad
+q_v=q_s-b\in(c,c+a),\qquad L_v=L_s=h.
+\tag{SRR.3}
+```
+
+The true image $v$ is an interior reset state; it cannot be the terminal root. Split by its actual next one-run
+$r^+=\nu_2(X_v+1)-1$ as PINE5 does: long means $r^+\ge h+9$, short means $1\le r^+\le h+8$.
+
+Let the **whole actual next reset packet** have parameters $(r',\ell',Q')$, $R'=r'+\ell'$, $G'=\ell'+Q'$. In the short class, nonnegative exit height and $z/u<3/5$ give
+
+```math
+G'\le h+\left\lfloor(q_v+R'z)/u\right\rfloor
+<h+1+\tfrac35R',
+\qquad r'\le h+8.
+```
+
+Since $G'\ge R'-r'$, this implies $R'\le5h+22\le67$. If $(R',G')=(53,31)$ then $r'\ge22$, impossible. If $(R',G')=(41,24)$ then $r'\ge17$, so the only possibility is
+
+```math
+(h,r',\ell',Q')=(9,17,24,0).
+\tag{SRR.4}
+```
+
+In particular the complete successor is the **single fixed word**
+
+```math
+g_*=(1^{17},2^{24}),\qquad R_*=41,\qquad E_*=65.
+\tag{SRR.5}
+```
+
+Define $\mathcal E_\ell$ as the original dangerous short sources whose actual next packet has aggregate $(41,24)$. It is an actual subset of $\mathcal A_\ell$, not a newly selected source population.
+
+### 2.1 Exact two-packet phase and terminal restrictions
+
+Write $w=v+41=s+82$. The actual next-image formula gives
+
+```math
+q_w=[q_v-b]_u,\qquad
+L_w=9+\left\lfloor(q_v-b)/u\right\rfloor.
+\tag{SRR.6}
+```
+
+Thus $L_w$ is eight or nine. Since an actual complete next packet ends by the root and the root has height zero, $w$ cannot equal $u$. Therefore
+
+```math
+w<u,\qquad q_v\ne b,\qquad
+L_w=
+\begin{cases}
+8,&q_v<b,\\
+9,&q_v>b.
+\end{cases}
+\tag{SRR.7}
+```
+
+Equivalently the source cannot be the would-be phase $s=u-82$ with $q_s=2b$ in this exceptional class.
+
+The second image has also left the original cell. If $q_v>b$, then
+$q_w=q_v-b<c+a-b<c$ because $a<b$.
+If $q_v<b$, then $c<b$, whereas
+$q_w>u-b>c+d$; the final comparison follows from $2b+d<u$.
+Hence
+
+```math
+q_w\notin(c,c+d).
+\tag{SRR.8}
+```
+
+This is an exact two-packet record relation. Genuine heterogeneous middles need not stay inside the endpoint cell, so (SRR.8) is not a contradiction to a cycle or to M18.
+
+### 2.2 The complete two-packet word fixes the original integer
+
+For an original complete word
+
+```math
+g=(1^{41-\ell},2+d_1,\ldots,2+d_\ell),
+\qquad \sum_i d_i=24-\ell,
+\tag{SRR.9}
+```
+
+let $C_g$ be its usual affine constant. Its length is $41$ and exponent sum is $65$.
+
+The fixed word $g_*$ has affine constant
+
+```math
+C_*=3^{41}-2^{18}3^{24}+2^{65}.
+\tag{SRR.10}
+```
+
+Indeed seventeen exponent-one steps send $Y$ to
+$3^{17}(Y+1)/2^{17}-1$; twenty-four exponent-two steps then send that state to
+$1+(3^{24}/2^{48})(\,\cdot\,-1)$.
+This proves (SRR.10) directly.
+
+For the actual concatenation $g\,g_*$,
+
+```math
+2^{130}X_w
+=
+3^{82}X_s+C_{g,g_*},
+\qquad
+C_{g,g_*}=3^{41}C_g+2^{65}C_*.
+\tag{SRR.11}
+```
+
+The actual endpoint is a reset, $X_w\equiv3\bmod4$. It follows that
+
+```math
+X_s\equiv
+3^{-82}\bigl(3\cdot2^{130}-C_{g,g_*}\bigr)
+\pmod{2^{132}}.
+\tag{SRR.12}
+```
+
+Here $3^{-82}$ means the inverse modulo $2^{132}$; its existence uses only oddness of three, not any extra row or root gcd assumption.
+
+Let $\rho_g$ be the least nonnegative residue in (SRR.12). A genuine source in this class has height nine, so the common-root octave and the licensed root envelope give
+
+```math
+2^9x<X_s<2^{10}x<2^{85}.
+\tag{SRR.13}
+```
+
+The modulus in (SRR.12) exceeds this **entire all-root numerical envelope**. Consequently an admitted source must satisfy
+
+```math
+\boxed{X_s=\rho_g.}
+\tag{SRR.14}
+```
+
+If $\rho_g$ is outside the permitted height-nine numerical envelope, that particular original word has no source in $\mathcal E_\ell$. No value of $\rho_g$ has been enumerated or tested here.
+
+This is stronger than one-source-per-code inside a fixed root octave: the possible source integer of the exceptional record is absolute across the licensed root range. On any one genuine least-period cycle the integer cannot occur at two distinct source phases.
+
+There are $N_\ell$ possible original words $g$, and each actual source has weight $w_s<2^{-9}$. Therefore
+
+```math
+\boxed{W(\mathcal E_\ell)<\frac{N_\ell}{512}.}
+\tag{SRR.15}
+```
+
+The actual future $g_*$ is attached to the same source before counting. No independent future, incoming word, phase, head class, or numerical root is multiplied into this cap.
+
+### 2.3 The literal incoming record must agree with the future fingerprint
+
+The actual incoming54 word $f_s$ already fixes $X_s$ as its absolute ternary reconstruction $b(f_s)$ under the adopted source envelope. Equation (SRR.14) adds the explicit equality
+
+```math
+\boxed{b(f_s)=\rho_g.}
+\tag{SRR.16}
+```
+
+The subsequent integer states $X_v$ and $X_w$ then follow uniquely from the actual affine maps and all the intermediate true valuations. This is a sound common-record admission test on proposed labels. It does not assert statistical independence of ternary and dyadic residues.
+
+For a fixed root, (SRR.13) further requires $\rho_g\in(2^9x,2^{10}x)$. At a proposed indexed source phase $s$, its actual clock must also satisfy
+
+```math
+0<\frac{\rho_g}{A_s}-x<\delta x,
+\qquad
+A_s=2^{9+q_s/u}\Lambda^{-s/u}.
+\tag{SRR.17}
+```
+
+The equality of the code reconstructions and these necessary local restrictions do not themselves supply the licensed root-to-source prefix, original ARR membership or global closure.
+
+### 2.4 A clean price for deleting both captured successor classes
+
+PINE5's long branch has the inherited cap
+$W(\mathcal D_\ell^{\rm lift})<(1023/512)N_\ell$.
+Its proof uses the same actual continuation and the common-root octave; it can also be rederived by observing $g\,1^{h+9}$, whose ordinary-odd-terminal modulus is at least $2^{h+75}$.
+
+The long branch is disjoint from $\mathcal E_\ell$, because the latter has $h=9$ and $r^+=17<h+9$. Thus
+
+```math
+\boxed{
+W(\mathcal D_\ell^{\rm lift}\cup\mathcal E_\ell)
+<2N_\ell.
+}
+\tag{SRR.18}
+```
+
+Every dangerous source left after removing this union has a true short successor with $R'\le67$ and with neither aggregate $(41,24)$ nor $(53,31)$.
+
+This is a source-defined reduction with an actual occupied-weight price. It does not claim that all the remaining original sources are dangerous, or that the image of a remaining source belongs to $\mathcal A_\ell$. Original ARR membership is more than the displayed cone and height inequalities.
+
+The coarse allowance $2N_\ell$ already appears in PINE5/13's paper estimates of its long-branch price. Thus this stricter description of the residual can fit that coarse allowance without enlarging those displayed estimates. No new compensated count is asserted here; M18 already supplies unconditional compensation.
+
+## 3. M18's close amplitude gives an eight-bit stronger two-packet test
+
+Take any actual pair of the accepted close-phase matching. Its two sources have the same actual height $h$ and satisfy CPD.2:
+
+```math
+\left|\log_2(X_b/X_a)\right|<\epsilon,
+\qquad
+\epsilon:=\frac{384096353+1/4}{u}.
+\tag{SRR.19}
+```
+
+The original source bounds give
+$\max(X_a,X_b)<2^{h+1}x<2^{h+76}$.
+For positive $t$, $1-e^{-t}<t$, so
+
+```math
+|X_b-X_a|
+<
+2^{h+76}\epsilon\ln2.
+```
+
+Using the already proved elementary bound $\ln2<25/36$,
+
+```math
+512\cdot25\,(384096353+1/4)
+=4916433321600
+<
+4951009631232=36u,
+```
+
+and hence
+
+```math
+\boxed{|X_b-X_a|<2^{h+67}.}
+\tag{SRR.20}
+```
+
+This uses the actual canonical amplitude, weights and root of M18. It adds no new trim, endpoint choice, root restriction or clock charge.
+
+Suppose now that both endpoints share:
+
+* the same complete original $(41,24)$ word $g$; and
+* the same **whole actual next reset word** $\gamma$, whose total exponent is $E'$.
+
+The complete concatenation $g\gamma$ has exponent sum $65+E'$ and a true reset endpoint. The inherited full-word cylinder therefore gives
+
+```math
+2^{E'+67}\mid(X_b-X_a).
+\tag{SRR.21}
+```
+
+These are distinct actual source phases in a least-period cycle, so $X_a\ne X_b$. If $E'\ge h$, divisibility (SRR.21) contradicts the strict width (SRR.20). Therefore
+
+```math
+\boxed{
+\text{an M18 pair repeating the whole two-packet code }(g,\gamma)
+\quad\Longrightarrow\quad E'<h.
+}
+\tag{SRR.22}
+```
+
+The result applies whenever the pair has that repeated original word; it does not require chronological adjacency. If the two observed prefixes overlap, they are still the actual words on the same path, and the same cylinder argument applies. A true periodic lift supplies any necessary continuation across the root seam.
+
+This is a **necessary common-root record-collision exclusion on the existing whole matching**. Every genuine M18 witness satisfies it simultaneously for all its pairs. It does not pretend that arbitrary source records can be combined into a matching.
+
+For comparison, within the whole fixed-root height octave the same two-packet full-reset code is guaranteed to capture a source once $E'\ge h+8$. Equation (SRR.22) instead needs $E'\ge h$ because the close pair has the much narrower actual numerical separation. The general cylinder mechanism is inherited; the useful change is the guaranteed physical width on the accepted carrier.
+
+## 4. The only repeated-code successors not rejected are very small
+
+Every complete reset word $\gamma$ has $r'\ge1$, $\ell'\ge1$, $Q'\ge0$ and
+
+```math
+E'=r'+2\ell'+Q'\ge3.
+```
+
+Combining this with (SRR.22), any repeated-two-packet-code pair on M18 must have
+
+```math
+\boxed{
+\begin{gathered}
+4\le h\le9,\qquad 3\le E'\le h-1\le8,\\
+R'=r'+\ell'\le h-2\le7,\qquad
+r'\le h-3\le6,\\
+\ell'\le\lfloor(h-2)/2\rfloor\le3,\qquad
+Q'\le h-4\le5.
+\end{gathered}}
+\tag{SRR.23}
+```
+
+These are restrictions on **a repeated code at a close matched pair**, not on every successor in the original short class. Sources with larger, nonrepeated successor codes remain possible.
+
+There are at most forty-six complete successor words in the union of the possibilities $3\le E'\le8$. This count has a short algebraic derivation, not a word enumeration. For a fixed $E$, fixing $\ell'=j\ge1$ and summing all $r'\ge1$ and nonnegative tail surplus gives
+
+```math
+\#\{\gamma:E(\gamma)=E,\ \ell'=j\}
+=
+\binom{E-j-1}{j}.
+\tag{SRR.24}
+```
+
+Indeed $Q'$ ranges from zero to $E-2j-1$; the hockey-stick sum of its weak compositions is the displayed binomial coefficient. Therefore
+
+```math
+\#\{\gamma:E(\gamma)=E\}
+=
+\sum_{j=1}^{\lfloor(E-1)/2\rfloor}\binom{E-j-1}{j}
+=F_E-1,
+\tag{SRR.25}
+```
+
+where $F_1=F_2=1$ and $F_E=F_{E-1}+F_{E-2}$. The six values are
+$1,2,4,7,12,20$ for $E=3,\ldots,8$, whose sum is $46$.
+
+This is a finite bound on the word labels that can **escape this particular repeated-code rejection**. It is not a count of admitted numerical sources, not a claim that all forty-six labels occur, and not a capacity upper for a matching whose endpoints can use different original or successor words.
+
+## 5. A remaining integer-lift mode and the precise clock gate it misses
+
+The restriction in (SRR.23) leaves $\gamma_0=(1,2)$, with $E'=3$. This section checks concretely why a complete small successor does not by itself force source uniqueness or actual root attachment.
+
+### 5.1 One fixed numerical-root band still contains many integer local records
+
+Fix any odd numerical parameter $x\equiv3\pmod4$ in $[2^{74},2^{75})$ and height nine, and fix any one formal original word $g$ from (SRR.9). This is a single common numerical-root band; no numerical root is chosen independently for its different lifts. The parameter is not thereby proved a licensed root of a cycle.
+
+The complete two-packet word $g\gamma_0$ has exponent sum $68$ and a true reset endpoint. It fixes one source class modulo
+
+```math
+M_0=2^{70}.
+\tag{SRR.26}
+```
+
+The root-height octave $(2^9x,2^{10}x)$ has width $2^9x\ge2^{83}=8192M_0$. Thus every residue class modulo $M_0$ has at least $8191$ integers in that open interval. In particular the true-reset class of $g\gamma_0$ has that many positive integer representatives.
+
+Every such representative has the entire prescribed finite positive odd path with its true exponents and its two reset markers. This follows from the exact full-word cylinder; these are integer paths, not exponent assignments without integer witnesses.
+
+They also meet the physical floor throughout the local path. Put
+$\alpha=3^{41}/2^{65}$. From (SRR.1) and $b+41\lambda<u$ one has $\alpha>1/2$. The first packet sends its source $X$ to
+$Y=\alpha X+C_g/2^{65}>X/2$. Along its one-run the integers increase; along its exponents at least two they do not increase, so all states in that packet are at least $\min(X,Y)>X/2$. The following word $(1,2)$ increases from $Y$ to $(3Y+1)/2$ and then to $(9Y+5)/8>Y$. Because $X>2^9x\ge2^{83}$, every state is above $2^{82}$ and hence above the adopted $2^{71}$ floor.
+
+For reference the standalone true-reset word $(1,2)$ has the nonempty cylinder $Y\equiv27\bmod32$:
+$27+32k$ maps to $41+48k$ and then $31+36k$. The latter is $3\bmod4$. No trajectory search was used to obtain these affine identities.
+
+### 5.2 Even physical amplitude does not remove consecutive small-code lifts
+
+Choose two consecutive representatives $X$ and $X+M_0$ lying in the same octave; there are many because of the preceding length bound. They satisfy
+
+```math
+\log_2\frac{X+M_0}{X}
+<
+\frac{M_0/X}{\ln2}
+<
+2^{-12},
+\tag{SRR.27}
+```
+
+using $X>2^{83}$ and the elementary $\ln2>1/2$. Meanwhile
+$\epsilon>1/512$, since $512\cdot384096353>u$.
+Thus these two integer paths pass the **numerical amplitude inequality** in (SRR.19), while sharing the full word $g\gamma_0$.
+
+This does not furnish an M18 edge. Its exact chronological phase difference, indexed root clock, common root-to-source attainment and all original selected-source predicates have not been proved. The inequality shows only that integer divisibility plus that physical amplitude alone cannot reject this small-code mode.
+
+### 5.3 Nonnegative indexed heights do not supply the missing root clock
+
+For any formally fixed source phase in the top strip (SRR.3), the original packet $g$ starting at height nine has nonnegative canonical heights and returns to height nine at its image. The next word $(1,2)$ also has nonnegative indexed heights: its endpoint height is
+$9+\lfloor(q_v+2z)/u\rfloor-1\ge9$.
+This is the local height-language check already used in SCB.
+
+Those indexed heights are not asserted to be the genuine canonical heights of **each numerical lift at the fixed $x$**. Their required relation to its integer record is precisely the clock condition. At a proposed actual source phase $s$, the lift $\rho+kM_0$ must satisfy
+
+```math
+\boxed{
+A_sx<\rho+kM_0<\Lambda A_sx,\qquad
+A_s=2^{9+q_s/u}\Lambda^{-s/u}.
+}
+\tag{SRR.28}
+```
+
+At fixed $s$ this permitted interval has width
+
+```math
+\delta A_sx<2^{-40}\cdot2^{10}\cdot2^{75}=2^{45}\ll M_0.
+\tag{SRR.29}
+```
+
+So at most one integer lift can pass it at a specified phase. Whether any lift passes any of the allowed danger-strip phases at one common numerical root, and whether all retained histories then attach to that root/head and original ARR selection, is not settled by the aggregate restriction or by the construction in Section 5.
+
+The many local representatives therefore demonstrate a **remaining integer-lift freedom before exact root/phase admission**. No actual target-scale family, false-positive H8 witness, closed cycle, or root-licensed counterexample is claimed. The phase/clock failure cannot be repaired merely by relabelling an integer path's height.
+
+## 6. Strongest-prior comparison and consequence for continuation
+
+The positive cap (SRR.15) is an application of existing complete-word capture to a newly forced **single successor word**. SCB supplied the aggregate restriction but did not price that exceptional subclass or reconstruct its original integer from the two-packet future. PINE5/13 captures long next runs; the new exceptional class lies just below that long-run cutoff and can be removed with the remaining $N_\ell/512$ portion of the coarse $2N_\ell$ allowance.
+
+The incoming/future equality (SRR.16) fits the accepted M13 fixed-record gluing framework. It supplies no root-prefix attainment and does not contradict deterministic attachment results. In particular an arbitrary locally feasible image is not automatically a member of the original ARR-selected population, even if it satisfies the public cone.
+
+The collision test (SRR.22) is the familiar cylinder-versus-physical-width argument applied to the accepted M18 close-phase pair. OAK5-R3 already uses a larger original-cell interval for prefix capture. Here the exact CPD.2 amplitude yields the sharper width $2^{h+67}$ and, for an original exponent-65 packet, the successor threshold $E'\ge h$. There is no added root assumption, independent clock debit, or new matching selection.
+
+The forty-six-word remainder is deliberately a restriction on repeated two-packet codes only. There is no argument here forcing a prescribed number of repetitions among an arbitrary matching's different original and successor words. Thus this finite collision test does not yet bound the weighted occupancy of the whole M18 family.
+
+Section 5 isolates a specific mode which survives the simpler integer-word, floor, interval and amplitude checks while leaving the exact root/phase clock unpaid. Prior M16 already distinguishes local integer histories and root attachment; this section does not claim a new general failure of local methods. Its role is to identify that distinction for the particular complete original $(41,24)$ word and a complete nonexceptional successor that escapes (SRR.22).
+
+A useful next admission argument would control the simultaneous solutions of (SRR.28) for the surviving short two-packet codes, or use the forced absolute records (SRR.14–17) together with actual incoming/root/head attachments. An average density of phases or residues cannot be substituted for such a proof. No general occupied upper, selected-length exclusion, or guaranteed root-licensed survivor follows from the current results.
+
+## 7. Review and execution record
+
+Independent review should check the following distinct points:
+
+1. The actual short-successor restriction and fixed word $g_*$; the exact phase transition, terminal-root exclusion and cell departure.
+2. Both terminal reset bits in the complete two-packet modulus, the affine constant (SRR.10), and the absolute all-root reconstruction (SRR.14).
+3. Original-source weighting and disjointness in the strict $N_\ell/512$ and $2N_\ell$ caps; no head or root multiplicity.
+4. Derivation of $|X_b-X_a|<2^{h+67}$ from the accepted close amplitude, and the repeated-code criterion $E'<h$.
+5. The scope of the small successor constraints and the algebraic forty-six-word bound; these are not a census or an upper on all successors.
+6. The common numerical-root octave and actual finite integer paths in Section 5, while keeping its unpassed exact phase/clock, ARR and root/head/terminal attachments explicit.
+7. Preservation of the original matching's whole-witness inclusion without constructing a replacement matching or charging another trim.
+
+Only source reading, document writing and byte hashing were executed. Every displayed inequality and finite count is a paper derivation from the stated formulas. No trajectory/root search, word enumeration, numeric inventory run, parameter sweep, logarithm execution, research-code experiment, peer-file edit or remote write was performed.
+
