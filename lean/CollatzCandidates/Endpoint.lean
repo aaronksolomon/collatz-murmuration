@@ -561,3 +561,42 @@ end CollatzCandidates.EndpointArithmetic
 #print axioms CollatzCandidates.EndpointArithmetic.rotatedWordLength
 #print axioms CollatzCandidates.EndpointArithmetic.rotatedTotalExponent
 #print axioms CollatzCandidates.EndpointArithmetic.wordDerivedEndpointOfPhysicallyRotatedCycle
+
+/-!
+LARCH1/06 strengthened source-domain inference. The actual cyclic composition
+and nonnegative physical root imply the lower source strip, with no new
+integrality/legality constructor, least-period premise, or unrelated witness.
+The strict upper strip for nontrivial positive cycles is still separate.
+-/
+namespace CollatzCandidates.EndpointArithmetic
+
+/-- The lower half of the nontrivial source strip is automatic for an actual
+nonempty raw signed cycle when the original physical root is nonnegative.
+It does not apply to negative-root raw cycles. -/
+theorem rawCycleLowerStripOfNonnegativeRoot
+    {w : Words.ExponentWord}
+    (c : Cycles.RawCycle w) (hw : w ≠ [])
+    (hroot : 0 ≤ c.root) :
+    w.length < Words.totalExponent w := by
+  have hX := Int.toNat_of_nonneg hroot
+  have hbalance := c.balanceNat c.root.toNat hX.symm
+  have hpow := compositionImpliesStrictPower w c.root.toNat hw hbalance
+  have h23 (u : Nat) : (2 : Nat) ^ u ≤ 3 ^ u := by
+    induction u with
+    | zero => simp
+    | succ u ih =>
+        simp only [pow_succ]
+        omega
+  by_contra hn
+  have hnle : Words.totalExponent w ≤ w.length :=
+    Nat.le_of_not_gt hn
+  have htwo :
+      (2 : Nat) ^ Words.totalExponent w ≤
+        (2 : Nat) ^ w.length :=
+    Nat.pow_le_pow_right (by decide) hnle
+  have hle := htwo.trans (h23 w.length)
+  omega
+
+end CollatzCandidates.EndpointArithmetic
+
+#print axioms CollatzCandidates.EndpointArithmetic.rawCycleLowerStripOfNonnegativeRoot
