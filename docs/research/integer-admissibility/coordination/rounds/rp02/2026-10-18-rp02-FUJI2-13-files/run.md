@@ -262,3 +262,40 @@ For every enumerated object:
 
 Python standard library only. No randomness, packages, network, parameter
 extension, optimization, full-\(D\) filtering, or larger \(u\).
+
+
+### Outcome — finite ZR4 attachment sanity check
+
+Executed exactly the preregistered finite check. No randomness, packages,
+network access, optimization, full-\(D\) filtering, or parameter extension was
+used.
+
+Declared-domain totals:
+
+- coprime \((u,z)\) rows checked: **20**;
+- legal rooted height vectors checked: **866**;
+- selected physical start/factor checks: **20,253**.
+
+All five preregistered checks passed. In particular:
+
+1. every actual/cleaned word pair agreed outside the declared bad open arcs;
+2. every object satisfied \(|B|\le3S_{\rm bad}\);
+3. every selected factor satisfied the span inequality
+   \[
+   m<b+k+3;
+   \]
+4. every temporal index extending beyond the cleaned factor through the last
+   actual odd origin belonged to bad support, so no finite counterexample to
+   the terminal-component attachment was found;
+5. the relaxed positive-profile counts were exactly the Catalan numbers:
+   \[
+   \begin{array}{c|rrrrrrrr}
+   \ell&1&2&3&4&5&6&7&8\\ \hline
+   \#&1&2&5&14&42&132&429&1430.
+   \end{array}
+   \]
+
+**Disposition:** finite sanity check **PASS** on the complete declared domain.
+No failure witness was found. This does not prove the asymptotic ZR4 encoding,
+does not replace independent semantic review, and does not authorize a larger
+enumeration automatically.
