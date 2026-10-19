@@ -1,0 +1,283 @@
+OTRY15 independent semantic review of HERON15/01 Sections 12--13
+Date: 2026-10-19 UTC (source date 2026-10-18 America/Los_Angeles).
+No numerical census, experiment, formal check or remote write.
+Reviewer did not coauthor the reviewed constant-leg result.
+
+1. Exact source and scope of this receipt
+
+Reviewed /tmp/otter15-latest-sources/heron-at-b899.md:
+  Git blob 46a4b0790c53a3f8a64ad205c86614800179d143.
+  SHA256 c7a7bc9df144777160ce8b032b7d1be104e7a292f2e3093b068b014bc6d53e04.
+Both hashes independently recomputed from the exact source bytes.
+Read Sections 12--13 in full, Sections 1--2 for the least native pair and
+nonnegative receiver indices, and Section 9.1 for the previously reviewed
+AFF1 statement used in the affine-completion table. Rechecked the precise
+AOP-R56 and R59 domains from the canonical source, whose authoritative
+source pin is 7726e50008a7e30f054a41757f4dc0953fee2a10. CPR1/25's already
+read fixed-complete-word finiteness is retained at its exact prior scope.
+
+This receipt independently accepts the new CB1/CB2 algebra, exceptional
+closures, constant-boundary polynomial/affine cases and Section 13's joint
+receiver formulation. It is separate from OTRZ's earlier seam/AFF review.
+The all-positive-slope row of Section 12.3 uses that independently reviewed
+AFF1 theorem; I do not present its entire prior proof as newly reviewed here.
+
+2. ACCEPT the exact ordinary-integer nondegeneracy
+
+One fixed ACTUAL nonempty ordinary odd leg has endpoints S,U>0 odd.
+The second fixed nonempty word has map G(t)=(At+B)/P with
+A=3^ell odd, P=2^N even, B its positive odd actual numerator.
+The other ordinary odd values r,t,z and actual G(t) satisfy
+  z U G(t)=r S t,
+  z+U+G(t)=r+S+t.
+No actual outside word from r to z is needed for arithmetic finiteness.
+
+With delta=U-S, C=P-A, H=PS-AU, K=B+P delta and J=B-H,
+H is odd and nonzero because PS is even and AU is odd. No detuning,
+global determinant, coprimality, physical cap or cycle assumption proves
+this nondegeneracy; it comes directly from the retained native types.
+Also C is odd/nonzero, although the proof below mainly needs H!=0.
+
+3. ACCEPT CB1: fixed remainder and finite boundary triples
+
+Let q=Ht-UB. The moment gives r=z+(K-Ct)/P. Substituting into
+the product, after multiplying by P, gives
+  z(Ht-UB)=S t(Ct-K).
+For q!=0 this yields exactly
+  t=(q+UB)/H,
+  z=S t(Ct-K)/q,
+  r=U(Ct-K)(At+B)/(Pq).
+Thus a given q fixes at most one ordered boundary triple. The formulas
+do not independently guarantee positivity, odd integrality, native G(t)
+admission, outside genealogy or any omitted physical predicate.
+
+For integral z, the eliminated equation gives q|S t(Ct-K). Multiplication
+by H^2 and reduction modulo q uses Ht==UB (mod q), yielding
+  q | S U B(CUB-KH).
+No cancellation of H modulo q occurs; in particular gcd(q,H)=1 is NOT
+assumed or needed. Direct expansion gives
+  CUB-KH
+   =(P-A)UB-(B+P delta)(PS-AU)
+   =P delta(B-H)=P delta J.
+Hence
+  q | R_const, R_const=S U P B delta J.
+
+If delta J!=0, the remainder is a fixed nonzero integer, so q ranges over
+at most 2*tau(|R_const|) signed nonzero divisors. H!=0 then gives at most
+that many boundary triples. This proof already works before any outside
+map/length is specified. It therefore does give one finite union of
+possible endpoint triples while the outside word varies.
+
+The bound is necessary, not an exact divisor-only admission criterion.
+The original formulas and every desired same-vector filter remain. The
+claimed count is on ordered boundary triples, not on actual outside words,
+word lengths or factorization work. These restrictions are correctly stated
+in the source and are essential to any transfer.
+
+4. ACCEPT the pole analysis and CB2 exceptional closures
+
+At q=0 one has U G(t)=S t. The product equation then forces r=z,
+because all factors are positive. Moment becomes U+G(t)=S+t. Equal sum
+and product for the two positive pairs gives
+  {U,G(t)}={S,t}.
+Thus either U=S or t=U and G(U)=S. Every pole has delta J=0;
+there is no omitted q=0 branch in CB1's nonzero-remainder case.
+
+If delta=0, then U=S, H=S(P-A)=SC and K=B. Away from the pole,
+q=S(Ct-B), so the displayed formulas cancel to
+  z=t, r=G(t).
+The actual G block t -> r, followed by an ACTUAL outside history r -> t,
+is a closed positive odd trajectory. At the pole r=z instead, and the
+actual NONEMPTY outside history is itself closed. The nonemptiness guard
+is necessary; an empty history would not supply a positive-length cycle.
+
+If J=0, then B=H>0 and G(U)=S. The fixed actual leg S -> U followed by
+the fixed G word evaluated at U is a genuine closed integer trajectory.
+Indeed U and G(U)=S are positive odd integers; the full-endpoint native
+converse supplies all actual intermediate odd states and valuations in
+this G word. This closure is available independently of the variable
+outside word. It is nontrivial when U!=S.
+
+At J=0 and t!=U, q=B(t-U) and
+  Ct-K=C(t-U).
+The formulas therefore reduce to
+  z=(SC/B)t,
+  r=(UC/B)G(t).
+Their positivity requires C=P-A>0, exactly as the source says. If C<0,
+there is no positive off-pole branch; the pole still has r=z. The overlap
+delta=J=0 causes no inconsistency and need not be made disjoint.
+
+For U=S=1, the fixed first self-return can be trivial. Nevertheless an
+unbounded outside boundary in the off-pole or pole branch eventually has
+r>1, and the corresponding actual closed trajectory contains r, making
+that trajectory nontrivial. Thus the source correctly separates a closing
+relation from the additional assertion that the resulting cycle is nontrivial.
+
+5. ACCEPT CP1 as an absorbed polynomial predecessor
+
+Use G(t)=ct+d with c,d>0 and fixed odd S,U. For real polynomial t(tau)
+nonconstant and eventually growing positive, gcd(t,ct+d)=1 in R[tau]
+because their difference is the nonzero constant d. The polynomial product
+identity therefore gives t|z. Write
+  z=lambda t, r=(U/S)lambda G(t)
+with lambda a nonzero polynomial, eventually positive.
+
+With f=U/S, moment gives
+  lambda=[(1-c)t-d-delta]/[(1-cf)t-df].
+Here 1-cf!=0 by PS!=AU. Its denominator has degree deg(t), while the
+numerator has degree at most deg(t). A nonzero polynomial quotient must
+therefore be constant. Put mu=f lambda. Comparing the t and constant
+coefficients in moment yields
+  mu=1+delta/d, lambda=1+c delta/d.
+Combining with mu=(U/S)lambda gives
+  (U-S)(G(U)-S)=0.
+These are exactly the CB2 closing branches.
+
+This is a valid real-polynomial statement when only the fixed leg is
+ordinary odd. On the intended unbounded ordinary-integer boundary family,
+CB1--CB2 are stronger because they do not require ANY polynomial form.
+It must not be counted as an independent obstruction on that domain.
+"No genuinely nonlinear branch" means no new nonclosing relation; one may
+still reparameterize a closing branch by a higher-degree polynomial.
+
+6. ACCEPT the completion of affine constant cases, with the prior dependency
+
+For eventually positive affine boundaries with nonnegative slopes, a
+positive slope tends to infinity on the unbounded admissible parameter set.
+Actual nonempty native histories are retained at those parameter points.
+
+(a) All slopes positive: the previously reviewed AFF1 supplies one fixed
+composed return relation, r=F(G(z)) or r=G(F(z)). The full-endpoint native
+converse gives the actual composed leg from z to r; the actual outside
+history closes it. Its intermediate values need not equal the originally
+assigned free-block values. Original indexed closure/cap transfer does not
+follow, as the source explicitly says.
+
+(b) Exactly one free source is constant and r,z grow: its native endpoints
+S,U are fixed. CB1 excludes an unbounded integer boundary set in the
+nonclosing remainder branch. CB2 handles the exceptional branches. The
+other free-source case follows by exchanging the two fixed-block labels.
+
+(c) Both free sources constant and r,z grow: product fixes z/r while
+moment fixes z-r. These can both stay constant with growing r only when
+z=r. The nonempty actual outside history is closed and eventually contains
+a value above one.
+
+(d) r,z both constant and some free source grows: F(s)/s=a+b/s and
+G(t)/t=c+d/t are positive nonincreasing functions of the parameter, one
+strictly decreasing. Their product cannot equal the fixed r/z at infinitely
+many points. This is the existing AOP-R55 monotonicity, not a new resource.
+
+(e) Exactly one of r,z constant: since deg F(s)=deg s and deg G(t)=deg t
+for positive affine maps and eventually positive affine sources, product
+degree balance forces deg z=deg r, contradiction.
+
+These cases exhaust the advertised affine population. Nontriviality follows
+from the growing closed-trajectory state r>1, or from the fixed U!=S cycle
+in CB2. Least period equal to a concatenation length, original cyclic order,
+canonical root and physical caps are not obtained. Constant boundary vectors
+with changing outside word length are explicitly outside the unbounded-
+boundary conclusion; the finite-boundary theorem is not a word-count theorem.
+
+7. ACCEPT the stated nonlinear calibration
+
+The fixed actual leg is 73 -> 55 at exponent 2, because 3*73+1=4*55.
+For G(t)=(3t+1)/2 the constants are exactly
+  delta=-18, C=-1, H=-19, K=-35, J=20.
+Substitution in CB1.3 gives
+  z=73t(t-35)/(19t+55),
+  r=55(t-35)(3t+1)/(2(19t+55)).
+Both are positive for t>35 and grow without bound. The congruence t==3
+(mod 4) makes the G step native. It does not make r,z integral.
+The exact nonzero remainder has absolute value
+  73*55*2*18*20=2,890,800.
+Therefore integral t,z require 19t+55 to divide that fixed integer; this
+already leaves only finitely many t, before r or any outside history is
+tested. The example correctly exhibits a real-curve/integer-attachment
+failure. No integer census, actual outside trajectory or hard cap has been
+inferred from it.
+
+8. ACCEPT Section 13's shared receiver equations and sign consequences
+
+The original native-pair result used here is sound: for each complete word
+there is a least positive odd pair (r_*,z_*) with r_*<2P,z_*<2A, and all
+native pairs are (r_*+2Pk,z_*+2Ak), k>=0. The terminal upper bound follows
+by shifting the source down by 2P: all integral odd prefix states remain
+negative, so its terminal z_*-2A is negative. A positive odd receiver in
+the same ternary past class consequently has z_*+2Aj with j>=0.
+
+Thus if original boundary x_(i+1) is paid as the previous block's receiver,
+the two representations MUST be the same integer:
+  r_(i+1,*)+2P_(i+1)k_(i+1)=z_(i,*)+2A_i j_i.
+The actual defect is 2A_i(k_i-j_i), exact moment is
+sum_i A_i(k_i-j_i)=0, and exact product is the equality of the two displayed
+endpoint products. These are the same original vector's scalar equations,
+not separately chosen local data.
+
+The strict-cap implications are valid: a positive defect needs k_i>=1,
+hence U_i>r_(i,*)+2P_i>2P_i; a negative one needs j_i>=1, hence
+U_(i+1)>z_(i,*)+2A_i>2A_i. If some defect is nonzero and moment is zero,
+both signs occur. If every k_i=0 or every j_i=0, the one-sided signs and
+moment force all defects to vanish. This reconstructs joining and is not
+an exclusion of the all-zero genuine target. Independent local admissible
+differences do not solve the shared boundary equations.
+
+9. Strongest-prior and population comparison
+
+AOP-R56 fixes one complete original word, its two free maps and the same
+outside histories, obtaining at most two joint integer completions (one
+for opposite slopes) with both original congruences. If one attempts to use
+it here with the leg S->U as the frozen outside object, the remaining r->z
+map varies; R56's coefficients and remainder then vary. Its per-map bound
+does not by itself bound that union. Conversely, for any fixed complete
+word to which it applies, R56 may give a much smaller count than CB1.
+
+AOP-R59 additionally uses two free blocks with the SAME complete ordered
+word and fixed outside data. Its elimination/remainder/native-filter
+architecture is the closest familiar arithmetic mechanism, but CB1 assumes
+no repeated free maps and fixes an actual leg instead. Its divisor constant
+does not contain the variable outside map at all. The nonzero-versus-zero
+remainder classification and its exact closure exceptions are the relevant
+scope distinction; there is no new conserved quantity.
+
+CPR1/25 fixes the COMPLETE word for its product finiteness. CB1 genuinely
+extends uniformity over the third word/length while S,U,A,P,B are fixed,
+and even drops outside genealogy during the finite-boundary derivation.
+It does not extend uniformity when these fixed endpoint/map parameters vary.
+Their product and delta J control the changing divisor supply explicitly.
+
+AOP-R61 supplies the already familiar interpretation of the two-boundary
+matching and self-return cases; it is not a second new cycle mechanism.
+CB1--CB2 do not subsume that theorem's different at-most-two-wrong-join
+premises, nor does R61 by itself prove this fixed-leg finite boundary union.
+
+10. Final disposition, restrictions and productive successor
+
+ACCEPT the exact new Sections 12--13 at the pinned version. Their finite
+boundary theorem, pole exclusions, exceptional native closing relations,
+polynomial predecessor and affine constant-case completion are correct.
+Section 13 properly identifies an unresolved shared-receiver system rather
+than assuming local signs assemble into a global vector.
+
+RESTRICT all map summaries as follows:
+  - Fixed parameters are the ordinary endpoints S,U and the actual second
+    map A,P,B. Changing the first fixed leg's WORD while S,U remain fixed
+    does not evade CB1: its arithmetic never used that word beyond those
+    endpoints. Changing the outside word alone is already covered.
+  - The theorem excludes unbounded integer BOUNDARY families in the
+    nonclosing fixed-parameter branch, not isolated nonclosing triples and
+    not an unbounded count of outside words with bounded endpoints.
+  - A CB2 closure can use a newly reconstructed fixed composed leg and may
+    differ from the original assigned order/values. No original root/cap,
+    least-period or indexed closure assertion may be imported from it.
+  - There is no proved target inclusion in this voluntary fixed-leg or
+    affine-family architecture, and no generic integer cycle exclusion.
+
+The smallest genuine remaining arithmetic freedom is to vary S,U (for
+example by varying both free sources with their fixed maps), vary A,P,B,
+or change the three-block architecture, while actually paying both scalars,
+native outside genealogy and the declared physical/root/receiver gates on
+one original assignment. In those populations the divisor remainder varies;
+CB1 provides no uniform bound on that varying supply. Fully nonlinear
+two-free-source dependence is not classified by the affine factor matching.
+Its realization still needs ordinary integer and common-history admission.
