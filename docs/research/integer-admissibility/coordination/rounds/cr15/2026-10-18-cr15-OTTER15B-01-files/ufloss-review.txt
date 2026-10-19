@@ -1,0 +1,291 @@
+OTBS3 independent review receipt
+Reviewer: internal support OTBS3, no reserved CR15 identity or remote writes.
+Source baseline: 97cf6bc4b51162b114b5c3a5396c2b51259eb52a; later local
+objects below were supplied explicitly for review and their hashes verified.
+
+OBJECTS
+
+R1. source/docs/research/integer-admissibility/coordination/rounds/cr15/
+    2026-10-18-cr15-OTTER15B-01-work.md, assembled v1.
+    SHA-256:
+    1350a60937e8173bd2c4b6792620fe14115fc46709c02effde0d0878e812becc
+
+R2. internal/otbs2.txt, complete advisory as supplied.
+    SHA-256:
+    12407e0de0b5a5c528384c2f4ae2e4519e7c10c36e444f7001606845f9b34ce6
+
+No source object was edited by this reviewer. No research computation or
+formal checking was performed. Mathematical identities, finite calibration
+and inequalities were checked analytically.
+
+INDEPENDENCE
+
+ROOTENV was supplied by root as an already-derived theorem/proof after my
+separate first-loss attempt. I did not coauthor its proof or assembly.
+
+OTBS2's mixed root budget, root-cell repair theorem, reduced denominator and
+UF2 quantitative consequence were supplied as completed work. I did not
+coauthor those derivations. My earlier message identifying UF2 V7's nearest
+root bound was a source fact, not construction of this proof.
+
+FL1 in R1 explicitly credits my independent initial derivation. I checked
+its assembled algebra and calibration, but this receipt should not serve as
+the sole noncoauthor review of FL1. Use an additional nonauthor assembly
+review for that entry. The noncoauthor ACCEPTs below cover ROOTENV and the
+distinct OTBS2 root-budget/repair/UF2 results.
+
+DISPOSITIONS
+
+- R1 Entry 1 ROOTENV, including ENV.5 basin guard: ACCEPT independently.
+- R1 Entry 2 FL1: algebra/calibration ACCEPT; do not count as sole
+  noncoauthor acceptance because this reviewer is credited for its initial
+  independent construction.
+- R1 orientation, scope and candidate map: ACCEPT as a scoped working map;
+  the developing results remain developing and no theorem is promoted by
+  their inclusion.
+- R2 sections 1-3, 3b and 4: ACCEPT independently on their printed domains.
+- R2 section 5/source comparison: ACCEPT as the stated dependent native/
+  full-root application and attained-family obstruction, with the remaining
+  endpoint and repair classes preserved.
+
+No mathematical counterexample or off-by-one error was found. Two assembly
+cautions are recorded below; they do not dispute the supplied objects.
+
+1. R1 ROOTENV check
+
+The canonical exponent identity gives ENV.4 exactly, including across
+period boundaries under the printed periodic extensions. The mechanical
+comparison M<=X_t^mech<2M is the ENV1 source result. Starting with z_0<=1,
+the positive convex combination of z_t and 2^(-L_t)<=1 preserves
+0<z_t<=1 for every t>=0. Hence y_t<=2^L_t X_t^mech<U_t, and the repeated
+phase-zero value is <=M. Equality r=M is harmless. No minimum-root identity
+or determinant-primality condition is used.
+
+The theorem applies to all positive prescribed affine trajectories. An actual
+odd orbit matches that trajectory only while its valuations match. It follows
+correctly that the original upper caps cannot be the first failure on such a
+matching forward prefix. It does not attach separate past reconstructions.
+
+Basin: the period map has multiplier 2^(-eta) in (0,1) and fixed point q_0,
+so y_(ku)>=min(r,q_0). For 0<=j<u, the canonical slope is at least
+2^(-j eta/u)>2^(-eta). The additional affine term is positive for j>0.
+Thus min(r,q_0)>=2^eta T gives strict y_t>T. At j=0, eta>0 supplies the
+strict inequality when T>0; T=0 is covered by positivity. The entry properly
+labels this a sufficient guard and does not infer it from r>T alone.
+
+The scope and novelty statement are accurate: this is a sharper starting
+ratio and indefinite forward consequence of ENV1's existing normalized
+recurrence, not another cap or exclusion resource.
+
+2. R1 FL1 and calibration check
+
+The affine difference 3^j d/2^E_j is exact until an actual exponent changes.
+At the first candidate phase, comparison of valuations e_j and v-E_j gives
+the claimed underrun or strict overrun. The actual numerator is positive,
+so the equal-valuation case cannot be a zero numerator. The condition
+E_j<v is precisely the extra terminal-oddness bit, 2^(E_j+1)|N_0, and not
+merely 2^E_j|N_0. The N_0=0 branch remains the ordinary periodic reference;
+least period is separately retained.
+
+The mechanical calibration was checked directly:
+
+  rho=81+54+72+48+64=319, D=256-243=13,
+  M=319/13, native/past-one root class=7 modulo12,
+  nearest lower member=19, rho-13*19=72, v_2(72)=3,
+  19 ->29 under exponent1, and 3*29+1=88 has valuation3.
+
+The second prescribed exponent2 is therefore the first wrong valuation.
+The incoming predecessor (4*19-1)/3=25 is positive odd with exact outgoing
+valuation2. All stated calibration bounds are correct. No high-basin,
+moment or product claim is attached to this small path.
+
+3. R2 actual-prefix and root-budget checks
+
+A1 is a valid equivalence, not just a necessary terminal congruence. If
+2^(E_j+1)|N(r), every shorter prescribed affine value is an odd 2-adic
+number. Its ordinary denominator is a power of two, so it is an odd ordinary
+integer. Positive affine maps preserve positivity. Successor oddness then
+forces each exact outgoing exponent. This establishes one actual deterministic
+prefix for every finite j, including repeated-word j>u. The A2 phase and
+underrun/overrun cases have the correct indexing.
+
+On the printed STRICT root domain 0<r<M, the signed interval
+-rho_0<N<rho_mech-rho_0 is exact, giving |N|<B_root. Native 2-power and
+incoming 3-power divisibility are coprime and apply to the same N. Thus A4,
+including its weak rejection threshold and strict surviving inequality, is
+correct.
+
+For A5 each summand divided by2^n is at most
+(1/3)*2^((t/u-1)epsilon), strictly below1/3 since t<u and epsilon>0.
+Therefore rho_mech<u2^n/3 with no detuning loss. Dividing A4 at j=u by
+2^(n+1) yields 3^p<u/6, with the factor6 and strict equality boundary correct.
+The proper-prefix logarithmic form A7 is algebraically identical. The
+general-phase replacement gives 3^p<2^L_t u/3 using U_t; it does not
+silently reroot at a numerical minimum.
+
+The endpoint N=0 exception is necessary and is retained throughout. This is
+a nonreference actual-continuation restriction, not cycle exclusion.
+
+4. R2 root-cell and reduced-denominator checks
+
+Since d_0=3^p2^(e_0+1) divides N, write N=d_0 m. The radius bound implies
+|m|<=JD. For j>=1, exact continuation requires 2^(E_j-e_0)|m. A nonzero
+m therefore gives A8-A9. The nearest-below class member has displacement in
+(0,d_0], so its positive m_0 lies in[1,D]. Replacing it by a_0+d_0 k gives
+m=Dk-m_0, and the triangle inequality gives A11. This is a root-cell change,
+not a number of edited states or a proved physical-cap failure.
+
+For g=gcd(D,rho_0), g is coprime to6 and divides N. It is coprime to d_0,
+so g divides m. Dividing by g leaves all required 2- and 3-divisibilities
+unchanged and replaces D by d_rat=D/g in the radius bounds. The nearest
+seed consequently satisfies v_2(N)<=e_0+1+floor(log_2 d_rat). The same
+integer divisibility strengthens A6 to 3^p<u/(6g). The nonintegral prime-D
+case keeps g=1; the reduction does not remove that sector by definition.
+
+When d_rat=1 and the nearest-below seed is positive, its defect valuation
+is exactly e_0+1, so it follows its first exponent and loses the second.
+The reference q_0 itself remains the distinct zero-defect branch.
+
+5. R2 canonical simplification and all-word UF2 consequence
+
+On the canonical root, e_0=E_1<=floor(n/u)=1, hence e_0=1. The condition
+0<epsilon<=1 gives 3^u>=2^(n-1), with equality impossible; thus
+D<2^(n-1), and d_rat<=D. A nonreference point in the same class at distance
+at most one root-cell cannot complete a period, because A9 would require
+1>=2^(n-1)/d_rat>1. This applies without a global exponent or height ceiling.
+Positivity of the class member is correctly paid separately by UF2.
+
+UF2's frozen a_0 is indeed its nearest lower class member, from V7, and
+all integer family parameters share this one starting integer. Its necessary
+correct-prefix exponent bound E_j<=e_0+floor(log_2 D) follows directly from
+the defect valuation. The first-period obstruction is valid from the
+canonical simplification alone and also follows from UF2 V3 as written.
+The stronger UF2 condition is used for attainment and physical/basin gates,
+not presented as necessary for the abstract neighboring-cell obstruction.
+
+The j_* definition has the right off-by-one: reaching its threshold is
+impossible, so the first wrong exponent lies among its first j_* transitions.
+For k_*=floor((n-e_0-floor(log_2 D)-1)/E), E_(u-k_*) is at least that
+threshold. Therefore at most u-k_*-1 initial exponents are correct. The
+stated asymptotic upper bound u-(log_2 u)/E+O_E(1) on upper-convergent rows
+has the correct direction. It does not assert a common loss phase or attained
+delay. Reduced d_rat improves the same formulas.
+
+6. R2 basin, upper caps, incoming precision and repair scope
+
+For every positive affine prefix F_j, from a_0<q_0,
+
+  F_j(a_0)<q_j,
+  F_j(a_0)/q_j>=a_0/q_0>=1-d_0/q_0>1-d_0/kappa>0.
+
+UF2 supplies q_j>kappa and kappa>T+d_0, so
+T<kappa-d_0<F_j(a_0)<q_j<U_j. Strictness at j=0 also holds. Thus the
+actual matching prefix fails an exponent before any displayed physical
+upper cap or basin floor, not merely an assigned join.
+
+Incoming precision propagates by 3^j/2^E_j, giving the exact congruence
+modulo3^(K+j). The one genuine UF2 past ending at a_0 can be concatenated
+with that actual future. This does not glue other UF2 centers' pasts or
+identify their assigned states with the actual orbit. The oldest past-state
+three-unit qualification, and the additional paid digit to remove it, are
+correctly preserved.
+
+Repairs of other assigned coordinates cannot change a deterministic orbit
+whose root is fixed. Even exact product on that line would not turn its
+frozen nonreference root into a full actual prescribed itinerary. Conversely
+the argument does not show exact product is impossible on the line and does
+not exclude all farther roots, word changes or admitted repairs. The printed
+source and same-assignment scope preserve these distinctions.
+
+7. Strongest-prior and assembly cautions
+
+BOBCAT MIX3.1-MIX3.2 were read directly for comparison. They already give
+rho_t D^(-1) modulo the mixed native/past modulus and the small-defect
+reconstruction regime. R2 correctly treats the raw divisibility as dependent
+infrastructure. Its sharp root interval, actual-loss indexing and nearest-cell
+UF2 consequence are identified separately. AOP-R60 supplies the native class;
+IAQH-R13 supplies the chronological past and full-PIN gluing boundaries.
+No independent product or determinant budget is manufactured.
+
+R6 remains a stronger selected same-vector comparator for compensation,
+distinctness and true blocks, and it does not inherit the nearest-root-cell
+restriction. PM5's sparse source is already excluded. R1's map and R2's final
+comparison do not transfer the UF2 theorem to either construction without
+the missing root bound. No generic exclusion is required to accept this
+scoped, nonempty UF2 attachment obstruction.
+
+Caution C1: ROOTENV permits r<=M. R2 section2's SHARP B_root bound instead
+assumes r<M. If an eventual assembly extends that section to r=M, its upper
+signed endpoint is closed and |N|<B_root need not remain strict when the
+positive side dominates. The coarse |N|<rho_mech is still safe, but the
+sharp equality threshold needs the printed strict-root hypothesis or a
+separately adjusted bound. Both supplied objects are correct as written.
+
+Caution C2: the nearest-below root can be nonpositive on an arbitrary word.
+Section3b explicitly preserves positive attainment and UF2 supplies it. Keep
+that guard when quoting the integral-q_0, first-step/second-step statement in
+isolation; do not infer a positive seed simply from defining the nearest
+class member. The supplied complete advisory already includes this guard.
+
+This receipt accepts the exact hashes above. Later mathematical additions or
+scope changes require delta review; editorial status/link changes alone do not
+alter these mathematical dispositions.
+
+8. Independent delta review: root Entry 4 UFLOSS
+
+Object R3: source/docs/research/integer-admissibility/coordination/rounds/cr15/
+2026-10-18-cr15-OTTER15B-01-work.md, append Entry4 only, sections4.1-4.6.
+Observed and requested SHA-256:
+e9f0de6a72a512577e1a5413ca0082f31118e4b41f3e038668902db22fd339e6
+
+Disposition: ACCEPT independently, including the changed weak-root-cap
+assembly in section4.5. This acceptance does not review later additions or
+serve as sole noncoauthor acceptance of the earlier FL1 construction.
+
+UF.1-UF.3 correctly combine the native/PIN class with cancellation by
+g=gcd(D,rho_0); c(r) is a nonzero integer, and its root-radius upper is
+J*d_rat. The power2^(E_j-e_0) has the right exponent, and j>=1 is explicit.
+The canonical e_0=1 reduction and neighboring-cell obstruction in4.2 are
+correct without a ceiling on later exponents. Positivity of the nearest
+class member is retained, and the zero-displacement endpoint is excluded
+only from the declared nonreference class.
+
+UFLOSS section4.3 keeps UF2's actual full hypothesis import. The B>=C lower
+bound suffices to infer kappa>T+W from V3. The ratio proof gives the stated
+strict basin/physical sandwich at every prescribed state and hence at every
+actual matching state. In particular the proof detects a wrong valuation
+before a physical upper-cap or basin-floor failure. The concatenated past
+is only the one ending at the fixed a_0; other centers' histories remain
+unattached. The oldest-state additional-digit qualification is correct.
+
+The horizon b=1+floor(log_2 d_rat) and s_*=min{j:E_j>b} have the correct
+off-by-one. Since d_rat<2^(n-1), b<=n-1 and the set is nonempty. With the
+ceiling E, R_*=floor((n-b-1)/E)>=0 gives E_(u-R_*)>=b+1 and the correct
+upper count u-R_*-1. UF.11 is a valid weaker upper bound on ultra-close
+rows, and no attainment is claimed.
+
+UF.12-UF.13 preserve the exact reduced-denominator root-cell price and the
+unpriced endpoint exception. For eta<1/u,
+1-2^(-eta)<eta*ln2<(ln2)/u, so the required radius is indeed strictly
+larger than g*u/(2 ln2). This does not by itself imply a cap failure; the
+entry explicitly preserves that remaining possibility.
+
+Section4.5 correctly implements C1 from the earlier review. Under r<=M,
+the upper signed endpoint in UF.14 is CLOSED and the absolute bound in
+UF.15 is weak. The exact B_root test is consequently stated with strict
+>, while the r<M subcase regains the valid equality rejection. The
+termwise rho_mech bound remains strict, so UF.16 and its proper-prefix
+corollary are strict under either root convention. No illicit transfer of
+the older open interval into the weak-root-cap domain remains.
+
+Section4.6 accurately distinguishes the dependent mixed-root identity from
+the uniform attained-UF2 consequence. It does not infer exact product
+nonattainment from actual first loss, and does not transfer the nearest-cell
+root restriction to IAHS-R6 or to a genuine cycle. The genuine endpoint,
+farther root repairs and changed-word/past-class alternatives remain live.
+
+No mathematical correction is requested for this Entry4 revision. One minor
+editorial point, without effect on the acceptance: section4.3 says the ORCA
+source blob is recorded "below", whereas the current source table occurs
+above Entry4. A neutral phrase such as "in the source table" would avoid
+depending on its eventual placement.
