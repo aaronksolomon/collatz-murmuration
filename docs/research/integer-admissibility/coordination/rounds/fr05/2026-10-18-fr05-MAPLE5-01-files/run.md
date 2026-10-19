@@ -123,3 +123,20 @@ not an enlargement of a prior null panel.
 - Semantic proof and independent review remain separate. In particular, a PASS
   cannot establish the genuine same-source transfer, full matching inclusion,
   or an occupied-capacity upper.
+
+### Q6/C9 audit outcome — PASS
+
+The one preregistered execution completed with Python3.12.14, exit0. All27
+formula strata and nine exact source/matching substitutions passed. The uniform
+minimum is at44, with length36 checked separately: Q6 source weight
+`>1129613101283/343808`, distinct-tail count at least3285593; matching at
+span90000 with weight `>604243534563/687616`, at least878752 pairs and179248
+forced joins below196608. The length36 lower itself is
+`109082828215/113152`, at least964039 pairs. Full output is retained in
+`q6_c9_arithmetic.json`; source code is `verify_q6_c9.py`.
+
+The analytic monotonicity proof uses C9 increment below32000, entire prefix
+charge decrease below19000, and low-Q inventory increments57057 then at
+least123370. These are among the exact closed-form checks. No parameter,
+word, root or trajectory domain was enlarged after the run. Independent
+semantic acceptance of the resulting M9 theorem is a separate requirement.
