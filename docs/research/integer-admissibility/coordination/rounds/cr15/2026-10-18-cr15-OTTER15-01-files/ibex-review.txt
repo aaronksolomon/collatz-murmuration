@@ -1,0 +1,152 @@
+OTTER15 independent semantic review of IBEX15 NPG12 and C17
+Date: 2026-10-18, America/Los_Angeles.
+Reviewer is not a coauthor of the reviewed IBEX source.
+Source: CR15/2026-10-17-cr15-IBEX15-01-work.md, Git blob
+57489de6b5a1830ac814286ee46ab318641fc019.
+Reviewed sections: Checkpoint 3 NPG12, its (13,21,8) sign calibrations,
+and the continued C17 factor-cap theorem. The earlier SMJ5 base tuple is
+checked only as the stated length-five attainment. The entire earlier
+SMJ5.2/PRIM5 infinite-family proofs are not independently accepted by this
+receipt. No research code, numerical census, formal check or peer edit.
+
+Disposition
+
+ACCEPT NPG12's exact classification on its binary native, >1, three-unit,
+ordinary-integer source domain, including repeated values. ACCEPT the
+length-eight prime-11 argument and both length-13 moment-only sign controls.
+ACCEPT C17 on its exact strict caps, native classes and three-unit domain,
+including the mechanical (13,21) instantiation and nonempty unbalanced
+carrier. RESTRICT every conclusion to those domains. Product sign changes
+on an integer moment fiber are not exact product attainment. Neither theorem
+is a new conserved resource or a hard-basin generic cycle exclusion.
+
+1. NPG12 power and native envelopes
+
+Every positive odd source >1 which is a three-unit is at least 5. Exact
+product gives 3^u<2^n<= (16/5)^u. For 1<=u<=12, comparison with adjacent
+powers of two gives precisely the source's surviving pairs:
+(3,5),(5,8),(6,10),(8,13),(9,15),(10,16),(11,18),(12,20).
+The excluded lengths 1,2,4,7 have no integer exponent total in that interval.
+At e=1 the native source is 3 mod4, so the least allowed source is7 and
+the terminal/input factor is at most11/7. At e=2 it is1 mod8; excluding1
+and the three-divisible9 makes17 the minimum, with factor at most13/17.
+Both factors decrease strictly with their source.
+
+With p=2u-n and q=n-u, product balance therefore requires
+(11/7)^p(13/17)^q>=1. For u=3,6,9,12 this is a positive power of
+1859/2023<1. At u=11 the displayed factor comparison
+918701037397<985223153873 is correct. Thus only u=5,8,10 remain after
+these envelopes. No distinctness or joins were used.
+
+2. The length-eight prime-11 step
+
+Here (p,q)=(3,5). A nonminimal e=1 source is at least11, so its factor
+relative to the source7 maximum is at most119/121. The source's exact
+comparison simplifies to
+(119/121)(11/7)^3(13/17)^5
+=11*13^5/(7^2*17^4)=4084223/4092529<1.
+Consequently every e=1 source must be7, and all three corresponding
+terminals are11. Integer product equality now forces an input divisible
+by11. It cannot be one of the source7 positions.
+
+An e=2 source divisible by11 has x=33 mod88. The first candidate33 is
+not a three-unit; the next is121. Its terminal91 gives relative factor
+(91/121)/(13/17)=119/121. Any larger such source has an even smaller
+factor. The same strict estimate rejects product equality. This confirms
+the essential prime incidence step that the size envelope alone misses.
+
+3. Attainment at lengths five and ten
+
+The source's SMJ5 tuple has sources (7,737,1027,1265,73), actual exponents
+(1,2,1,2,2), and terminals (11,553,1541,949,55). Their sums are both3109.
+Prime factorizations are
+737=11*67, 1027=13*79, 1265=5*11*23,
+553=7*79, 1541=23*67, 949=13*73, 55=5*11.
+These prove equality of the integer products. All source conditions in
+NPG12 hold. Repeating those five transitions twice gives length ten because
+the theorem permits repeated sources. This proves the stated classification,
+not ordinary physical caps or a cyclic orbit.
+
+4. The length-thirteen moment controls
+
+For (u,n,z)=(13,21,8), D=2^21-3^13=502829 and the binary counts are (5,8).
+At t=0, four sources7, one31 and eight17 have terminals11,47 and13;
+both sums equal195. The exact product ratio is
+561326333849567/519212602091071>1.
+At t=2, the sources71,95 and97 with multiplicities4,1,8 have terminals
+107,143 and73. Both sums equal1155. To check its strict product deficit
+without a large decimal expansion, write the product ratio as
+(3^13/2^21)*product(1+1/(3x_i)). Here 3^13/2^21<4/5 and every x_i>=71.
+For nonnegative a_i with S=sum a_i<1,
+product(1+a_i)<=1/(1-S), by bounding each elementary symmetric sum by
+the corresponding power of S. Thus the correction factor is at most
+1/(1-13/213)=213/200, and the ratio is strictly less than
+(4/5)(213/200)=852/1000<1.
+
+On the printed integer family, sources7+32t,31+32t,17+40t and terminals
+11+48t,47+48t,13+30t give both sums195+480t. Exact valuations follow
+from their unchanged source residue classes. All three source forms are
+three-units precisely when t is not1 mod3. At t=0 and2 their source and
+terminal value sets are disjoint, so every original indexed join is false.
+No all-t disjointness claim is inferred. Repetitions within each tuple are
+explicit. These are moment-paying native sign controls and neither attains
+product one; discrete attainment, caps, basin and receivers remain unproved.
+
+5. C17 factor-cap theorem
+
+At an e=2 position with17<U_t<=25, the strict native/three-unit/>1 source
+conditions allow only17: source1 is excluded,9 is divisible by3, and25
+is outside its strict cap. Thus the input product has at least q17 factors
+of17. If instead such a position has U_t<=17, its domain is empty; this is
+a distinct nonadmission case.
+
+For an e=1 source x<79, a terminal divisible by17 is17k with k positive
+odd and x=(34k-1)/3. Integrality requires k=1 mod3, so the first two odd
+candidates are k=1 and7, giving x=11 and79. Only x=11 is admitted and
+its terminal17 contributes exactly one factor of17. For e=2,
+x=(68k-1)/3 requires k=2 mod3; the first positive odd choice k=5 gives
+x=113>79. Thus no e=2 terminal under the cap contributes17 and at most
+p factors occur in the whole terminal product. If q17>p, integer product
+equality is impossible. This proves both claimed valuation bounds with
+their strict endpoint conventions.
+
+6. Exact mechanical instantiation
+
+For u=13,n=21, the floor prefixes are
+0,1,3,4,6,8,9,11,12,14,16,17,19.
+The thirteen numerator terms are
+531441,354294,472392,314928,419904,559872,373248,
+497664,331776,442368,589824,393216,524288.
+Their sum is5805215. Consequently the physical cap is
+11610430/502829, strictly between17 and25:
+17*502829=8548093<11610430<12570725=25*502829.
+The original mechanical word has five exponent-one and eight exponent-two
+positions, all L_t=0. Hence q17=8>5 and C17 rejects every source-capped
+native three-unit >1 product-balanced vector on that particular word.
+The carrier assigning7 at each exponent-one position and17 at each
+exponent-two position is nonempty and native, but has the certified product
+failure. Its omitted global distinctness/root/PIN/join gates remain omitted.
+
+7. Strongest prior and target scope
+
+Adopted AOP-R54 gives the five-source floor under its distinct-source
+hypotheses. NPG12 treats a different, binary short-length class allowing
+repetition; its extra length-eight elimination uses the same integer product
+plus native type and prime incidence. C17 is an explicitly paid source-cap
+and native factor-17 specialization of that product resource. The real
+rational periodic profile passes the continuous cap/product conditions, so
+the integer factor deficit is substantive on this declared relaxation.
+Neither theorem adds a second product or a third conserved scalar.
+
+Every genuine nontrivial cycle is >1 and a three-unit at all odd phases;
+binary words and the displayed short lengths/caps are separate restrictions.
+The cap<=79 branch is far below the hard basin >2^71 and cannot be sold as
+new generic positive-cycle exclusion. Higher exponents, larger caps, different
+heights, variable outside histories and the unrestricted (13,21) exact
+product-plus-moment integer fiber remain open. The two old IBEX infinite
+families retain their incomparable gates and are not simultaneously repaired
+by these new short-row results.
+
+Routing: this receipt answers IBEX15's explicit OTTER15/peer review request
+at the pinned revision. Independent analytic ACCEPT is separate from any
+canonical promotion. No peer file or board row is modified.
