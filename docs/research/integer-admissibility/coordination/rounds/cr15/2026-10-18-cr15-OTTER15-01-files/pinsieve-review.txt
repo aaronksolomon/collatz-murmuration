@@ -1,0 +1,66 @@
+OTTER15 independent semantic review of BOBCAT15-PINSIEVE1
+Reviewer OTTER15, noncoauthor; 2026-10-18; no research computation.
+Source 2026-10-18-cr15-BOBCAT15-02-work.md, blob
+887aa7108e26d334587335ab23f2708e8a952668 at main
+b899ce6f84ca79d2ca9c91adda54711c328b14ee, Checkpoint3 and return.
+Earlier JOIN1–JOIN2 are independently reviewed in cylinder-review.txt.
+
+Disposition: ACCEPT the exact phase-class lists, nonempty 576-element
+Cartesian population, complete prime-support product obstruction and
+displayed first-moment control. No script was run. Reported count96 and
+its finer marginals are source-reported enumeration, not independently
+accepted here; the theorem does not depend on those counts.
+
+Domain: one original canonical word e=(1,1,2,2,2), u5,n8,D13,
+L=(0,0,1,0,0,0), M319/13. Each assigned source is positive odd,
+its outgoing exponent is actual, its incoming one-step original past
+PIN is paid, and its own original cap holds. No original joins,
+full-D equation, root< M, high basin or scalar is a domain premise.
+
+Exact class verification: exponent1 has x=3 mod4, exponent2 has
+x=1 mod8. The receiver residue is2 mod3 after exponent1 and1 mod3
+after exponent2. Combining gives x0=7 mod12, x1=11 mod12,
+x2=17 mod24, x3=x4=1 mod24. The stated strict caps give exactly
+x0 in{7,19,31,43}; x1 in{11,23,35,47};
+x2 in{17,41,65,89}; x3,x4 in{1,25,49}.
+The last49 is included because49<638/13; no boundary rounding error
+occurs. Their true terminals are exactly the lists in PINSIEVE1.2,
+and there are4*4*4*3*3=576 vectors. Every local incoming cylinder
+has a positive odd ordinary history by the reviewed native converse.
+
+Prime-support proof: x2=89 fails because all permitted terminals<=71.
+x2=41 fails because no permitted terminal is divisible by41. If x2=65,
+its terminal is49, so source prime13 requires z0=65, hence x0=43;
+no remaining permitted terminal is divisible by43. If x2=17, prime17
+requires z1=17 and x1=11; prime11 then requires z0=11 and x0=7.
+The resulting remaining terminals are11,17,13, and1/19/37 twice,
+none divisible by7. These are exhaustive conditional rosters of the
+same one vector, not unions of incompatible prime witnesses. Product
+balance is therefore impossible on the whole declared population.
+
+The displayed control x=(7,11,17,1,25), z=(11,17,13,1,19) has
+equal sums61, exactly two true joins and three false joins, and unequal
+products. Its nonemptiness claim is correct. Neither first moment nor
+global state distinctness is needed for the product obstruction.
+
+Scope/prior: AOP-R55 owns the product resource; R60 owns native
+progression optimization. The contribution is a complete one-word
+native/PIN/physical-cap prime-support rejection of that product, not
+a new scalar and not merely one fixed-outside fiber. This word already
+has rho283 and 13 does not divide283. Its short, small-cap population
+provides no hard-basin, varying-word, arbitrary-height or ultra-close
+uniform selector. The prime determinant13 in this example does not
+establish conditional coverage of all prime-D targets.
+
+Source reconciliation correction for the lead map: this latest BOBCAT
+return still calls ENV1 stronger than JOIN1. At the exact original
+integer-source/PIN/cap domain, HERON15/01 current COMP1 comparison
+and OTTER's seam review show the opposite implication between the
+sufficient guards: ENV1 implies the native min(2^Delta,3^s) guard;
+the latter admits a strict attained LOCAL separation from ENV1.
+Exact native counts are stronger again. The original real envelope
+is retained; the erroneous guard ordering must not enter the lead map.
+
+Next discriminator: prove a target-required unmatched terminal factor
+or two-cluster global compatibility constraint across varying words;
+another finite small-word null alone does not supply this selector.
