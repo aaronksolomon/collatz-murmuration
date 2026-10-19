@@ -1,0 +1,294 @@
+{
+  "word_inventory": [
+    {
+      "m": 5,
+      "E": 5,
+      "u": 6,
+      "n": 10,
+      "D": 295,
+      "v_total": 1,
+      "truncated_v": false
+    },
+    {
+      "m": 5,
+      "E": 6,
+      "u": 6,
+      "n": 11,
+      "D": 1319,
+      "v_total": 1,
+      "truncated_v": false
+    },
+    {
+      "m": 6,
+      "E": 6,
+      "u": 7,
+      "n": 12,
+      "D": 1909,
+      "v_total": 1,
+      "truncated_v": false
+    },
+    {
+      "m": 6,
+      "E": 7,
+      "u": 7,
+      "n": 13,
+      "D": 6005,
+      "v_total": 0,
+      "truncated_v": false
+    },
+    {
+      "m": 7,
+      "E": 6,
+      "u": 8,
+      "n": 13,
+      "D": 1631,
+      "v_total": 3,
+      "truncated_v": false
+    },
+    {
+      "m": 7,
+      "E": 7,
+      "u": 8,
+      "n": 14,
+      "D": 9823,
+      "v_total": 0,
+      "truncated_v": false
+    },
+    {
+      "m": 7,
+      "E": 8,
+      "u": 8,
+      "n": 15,
+      "D": 26207,
+      "v_total": 1,
+      "truncated_v": false
+    }
+  ],
+  "cases": [
+    {
+      "word": "1^5,6",
+      "u": 6,
+      "n": 11,
+      "D": 1319,
+      "v": 21,
+      "contract_terminal": 1,
+      "phase_candidate_counts": [
+        0,
+        0,
+        1,
+        2,
+        5
+      ],
+      "baseline": {
+        "status": "empty_phase",
+        "sum": 35
+      },
+      "distinct": {
+        "status": "skipped"
+      }
+    },
+    {
+      "word": "1^6,6",
+      "u": 7,
+      "n": 12,
+      "D": 1909,
+      "v": 21,
+      "contract_terminal": 1,
+      "phase_candidate_counts": [
+        1,
+        1,
+        2,
+        3,
+        5,
+        10
+      ],
+      "baseline": {
+        "status": 0,
+        "sum": 34,
+        "pairs": 22,
+        "starts": [
+          3,
+          3,
+          7,
+          7,
+          7,
+          7
+        ],
+        "ratio_num": 366025,
+        "ratio_den": 453789,
+        "ratio_sign": "below",
+        "verified_native": true
+      },
+      "distinct": {
+        "status": 2,
+        "sum": 34,
+        "pairs": 22
+      }
+    },
+    {
+      "word": "1^7,6",
+      "u": 8,
+      "n": 13,
+      "D": 1631,
+      "v": 21,
+      "contract_terminal": 1,
+      "phase_candidate_counts": [
+        3,
+        4,
+        6,
+        9,
+        18,
+        23,
+        35
+      ],
+      "baseline": {
+        "status": 0,
+        "sum": 33,
+        "pairs": 98,
+        "starts": [
+          3,
+          7,
+          3,
+          7,
+          3,
+          3,
+          7
+        ],
+        "ratio_num": 831875,
+        "ratio_den": 583443,
+        "ratio_sign": "above",
+        "verified_native": true
+      },
+      "distinct": {
+        "status": 2,
+        "sum": 33,
+        "pairs": 98
+      }
+    },
+    {
+      "word": "1^5,5",
+      "u": 6,
+      "n": 10,
+      "D": 295,
+      "v": 53,
+      "contract_terminal": 5,
+      "phase_candidate_counts": [
+        1,
+        2,
+        4,
+        6,
+        9
+      ],
+      "baseline": {
+        "status": 2,
+        "sum": 91,
+        "pairs": 22
+      },
+      "distinct": {
+        "status": "skipped"
+      }
+    },
+    {
+      "word": "1^7,8",
+      "u": 8,
+      "n": 15,
+      "D": 26207,
+      "v": 85,
+      "contract_terminal": 1,
+      "phase_candidate_counts": [
+        0,
+        0,
+        1,
+        2,
+        4,
+        9,
+        18
+      ],
+      "baseline": {
+        "status": "empty_phase",
+        "sum": 161
+      },
+      "distinct": {
+        "status": "skipped"
+      }
+    },
+    {
+      "word": "1^7,6",
+      "u": 8,
+      "n": 13,
+      "D": 1631,
+      "v": 149,
+      "contract_terminal": 7,
+      "phase_candidate_counts": [
+        3,
+        4,
+        6,
+        9,
+        18,
+        23,
+        35
+      ],
+      "baseline": {
+        "status": 0,
+        "sum": 277,
+        "pairs": 98,
+        "starts": [
+          11,
+          15,
+          23,
+          35,
+          63,
+          63,
+          67
+        ],
+        "ratio_num": 164256805,
+        "ratio_den": 186791913,
+        "ratio_sign": "below",
+        "verified_native": true
+      },
+      "distinct": {
+        "status": 0,
+        "sum": 277,
+        "pairs": 98,
+        "starts": [
+          11,
+          15,
+          23,
+          35,
+          63,
+          71,
+          59
+        ],
+        "ratio_num": 163024237,
+        "ratio_den": 185375817,
+        "ratio_sign": "below",
+        "verified_native": true
+      }
+    },
+    {
+      "word": "1^7,6",
+      "u": 8,
+      "n": 13,
+      "D": 1631,
+      "v": 277,
+      "contract_terminal": 13,
+      "phase_candidate_counts": [
+        3,
+        4,
+        6,
+        9,
+        18,
+        23,
+        35
+      ],
+      "baseline": {
+        "status": 2,
+        "sum": 521,
+        "pairs": 98
+      },
+      "distinct": {
+        "status": "skipped"
+      }
+    }
+  ]
+}
