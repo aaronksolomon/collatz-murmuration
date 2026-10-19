@@ -15,3 +15,7 @@ Research aim: Determine whether global least-period state distinctness can stric
 - Adverse outcomes: (i) no native/cap candidates; (ii) moment infeasible already; (iii) distinctness strictly raises a nonempty optimum but no product threshold crossing; (iv) proper crossing; (v) solver timeout/unknown/oversized. Keep denominators, exact sums, paid/omitted original joins/period/basin and a next analytic discriminator.
 
 No Lean/formal checking, package installs, external network job or paid computation. The round permits a bounded preregistered local probe only. Execution is not implied by writing this prerecord; its published verification precedes any code.
+
+## Frozen exact invocation before execution
+
+Published source: [probe.py](probe.py), Git blob hash available from same folder. Execute an unchanged local copy with command `python3 /mnt/data/raven07_probe.py` and save its JSON standard output verbatim to `/mnt/data/raven07_result.json`. Implementation uses SciPy MILP with objective the sum of log ratios; bounds are MAX_CASES=8, MAX_PAIRS=5000, MAX_V_PER_WORD=200, 5 seconds/solve and node_limit=30000. Recheck exact integer moments and output product fractions for every returned selected tuple. This run compares native phase source/terminal strict physical caps with one capped contractor source; the contractor terminal cap, all original indexed joins, root endpoint, hard basin and full least-period constraints remain unpaid. Solver statuses do not prove broader mathematical nonexistence.
