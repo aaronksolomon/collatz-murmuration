@@ -1,0 +1,264 @@
+# NN03 delta — a close phase pair strengthens the all-length compensation margin
+
+Author: internal collaborator `/root/all_length` for MAPLE5. This is a new analytic strengthening, with independent noncoauthor review pending.
+Scope: the identical one-root, one-head, one-original-selected-length FR04 population of the accepted all-length candidate.
+Execution: paper inequalities and source inspection only; no numeric table rerun, trajectory execution, word census, parameter search or formal check.
+
+## 1. Preserved accepted object and changed claim
+
+The accepted original draft remains byte-identical at
+[maple5_nn03_all_length_candidate.md](maple5_nn03_all_length_candidate.md):
+
+- 28,091 bytes;
+- Git blob `5d281357217f4c6b69865c0b2bc4543c0f496bb7`;
+- SHA-256 `ffad2a734d57d67652ef9e84baff809461b6c997d45dfa5dc3788e35f46b7d8a`.
+
+Its independent reviewer `/root/joint_obstruction` accepted APC.1–20 in
+[maple5_nn03_all_length_review.md](maple5_nn03_all_length_review.md),
+20,398 bytes, Git blob `0486248429f17a24a6331843fc51edf37a6a450d`,
+SHA-256 `ca38354504114c98f8c27d5bc1b9fc41ed4f1551332dbb6943fc3acfd02f9430`.
+That receipt does not review this delta.
+
+The all-length matching can be chosen with the **same two strict weight bounds, pair counts, clock cuts, head surpluses and span**, but with the stronger uniform connector drift
+
+```math
+|\mathfrak d([v_s,t))|
+>
+\sigma_{\rm close}
+:=
+\frac{120848559}{4u}
+>
+\frac{30212139}{u},
+\tag{CPD.1}
+```
+
+and the sharper endpoint-amplitude bound
+
+```math
+\left|\log_2\frac{X_t}{X_s}\right|
+<
+\frac{384096353+1/4}{u}.
+\tag{CPD.2}
+```
+
+The matching has the additional phase predicate
+$|q_t-q_s|\le384096353$.
+
+The proof uses a different choice of good pair inside each already prescribed block of eight sources: select two adjacent values in **phase order** with the smallest gap, then orient that pair in **chronological order**. The output need not be a neighboring pair chronologically.
+
+The accepted mixed-type triple and its class bound remain true statements with their original weak-good definition. This delta does not silently redefine that predicate: in particular APC.13's $367257/512$ class bound is **not** asserted for a class obtained by replacing the original drift threshold by $\sigma_{\rm close}$.
+
+## 2. The minimum packet residue applies to every original packet
+
+Use the canonical FR04 source
+`7a71a7c90c2973d10769afacb71fe3ffbb05c642`, especially C1–C7 and R9.1, and the exact actual pair identity already rederived in APC.9.
+
+One actual selected length satisfies $1\le\ell\le44$, every original run has $1\le r\le47$, and the complete packet has $R=r+\ell$. Thus $2\le R\le91$ for **every** such packet. Its surplus $G=\ell+Q$ is any integer permitted by the original cone; no extra cutoff on $Q$ is introduced.
+
+FR04-R9.1 applies to all integer $G$ in this range of $R$. Its only values with $|Rz-Gu|\le d$ are
+
+```math
+(12,7):\quad H=d,\qquad
+(41,24):\quad H=-b,\qquad
+(53,31):\quad H=a,
+```
+
+where
+
+```math
+a=414308493,\quad b=2274365983,\quad
+d=a+b=2688674476.
+```
+
+Every other permitted aggregate has $|H|\ge d+a$. Consequently the uniform statement needed here is
+
+```math
+|H|=|Rz-Gu|\ge a.
+\tag{CPD.3}
+```
+
+There is no zero-residue exception. The $(12,7)$ strict-cell boundary is retained and satisfies (CPD.3); the proof does not import its earlier weaker $1/u$ margin. It will obtain the new margin from closer endpoint phases.
+
+Since $R\le91<u$ and $u\lambda<1/4$, one also has $R\lambda<1/4<a$. Therefore the actual earlier packet drift $(-H+R\lambda)/u$ has sign $-\operatorname{sgn}(H)$.
+
+## 3. Eight integer phases have a sufficiently close pair
+
+Take any eight actual sources in one original strict cell of integer width $c\le d$ and one actual height. The cell endpoints are integer residues. Strict residence means that its eight integer phases, sorted as $p_1<\cdots<p_8$, satisfy
+
+```math
+p_8-p_1\le c-2\le d-2.
+```
+
+The seven consecutive gaps in **this phase order** sum to $p_8-p_1$. Hence at least one has size at most
+
+```math
+B:=\left\lfloor\frac{d-2}{7}\right\rfloor=384096353.
+\tag{CPD.4}
+```
+
+The displayed exact division is
+
+```math
+d-2=7\cdot384096353+3.
+```
+
+No additional minimum-root hypothesis or gcd assumption is used. Distinct phases are supplied by the original indexing, including the already adopted $\gcd(u,z)=1$. A duplicated phase would only make a zero gap; no occupancy or random phase-distribution assumption is involved.
+
+Choose a pair realizing such a gap and let its source indices in chronological order be $s<t$. Reversing phase order if necessary only changes the sign of
+$\Delta=q_t-q_s$, so
+
+```math
+|\Delta|\le B.
+\tag{CPD.5}
+```
+
+Both sources remain original selected resets. The true first reset after $s$ therefore ends at $v_s=s+R_s\le t$, even if the two chosen sources skip other selected sources. Put $g=t-v_s\ge0$.
+
+This chronological fact is indispensable: the phase-pigeonhole step does not manufacture an arbitrary forward transition between assigned integers. The pair's full connector and every overlapping record are already present on the same genuine cycle.
+
+## 4. Exact strengthened connector sign and magnitude
+
+The inherited actual identity is
+
+```math
+\mathfrak d([v_s,t))
+ =\frac{H-\Delta+g\lambda}{u},
+\qquad
+0\le g\lambda<\frac14.
+\tag{CPD.6}
+```
+
+Let
+
+```math
+K:=a-B=30212140.
+```
+
+If $H>0$, then (CPD.3–5) give
+
+```math
+H-\Delta+g\lambda
+ \ge a-|\Delta|
+ \ge K.
+```
+
+If $H<0$, they give
+
+```math
+H-\Delta+g\lambda
+ <-a+|\Delta|+\frac14
+ \le-K+\frac14.
+```
+
+Thus in either case the connector has sign $\operatorname{sgn}(H)$, opposite to its earlier actual packet, and
+
+```math
+|\mathfrak d([v_s,t))|
+>
+\frac{K-1/4}{u}
+=
+\frac{120848559}{4u}
+=
+\sigma_{\rm close}.
+\tag{CPD.7}
+```
+
+The positive-sign case has the slightly stronger non-strict bound $K/u$; it still satisfies the uniform strict inequality in (CPD.7).
+
+An empty connector would have drift zero. The same inequalities therefore prove $v_s<t$; nonemptiness is not assumed during the phase selection.
+
+This gives a shorter proof that every block of eight sources contains an original APC-good pair. It also supplies the new quantitative margin. The old mixed-type argument is preserved because it describes the all-pair structural restriction and its sharper weak-good class bound.
+
+## 5. The original matching proof and exact rows transfer unchanged
+
+The original draft fixed a single fresh clock-trimmed population and divided each height/cell group into consecutive chronological blocks of eight sources. In each block, replace the previously arbitrary choice of a weak-good pair by the close-phase choice in (CPD.4–5).
+
+This is a new selection from the **same** blocks, not a claim that every previously possible weak-good choice already had the stronger margin. The block transport applies to every internal pair:
+
+- the chosen interval lies within its block and distinct blocks have strictly separated endpoints;
+- the seven other source weights are each less than $(51/50)$ times the chosen original later weight;
+- hence the block weight is still less than $(407/50)w_t$;
+- at most seven terminal sources per group are still discarded;
+- long chosen intervals are removed only after this selection, with no regrouping;
+- within each group the selected intervals are closed and disjoint, so the same long-span charge applies;
+- one of the same 560 height/cell groups supplies the matching, with no parity divisor.
+
+Thus APC.17 and the independently checked arithmetic APC.18 remain unchanged:
+
+| One actually selected original length | Clock cut | Pair span | Strict original later-weight lower | At least pairs | Both head surpluses |
+|---|---|---:|---:|---:|---|
+| Any $\ell\in\{1,\ldots,44\}$ | $P>1054$ | $<20000000$ | $62980217383/123988480>507$ | 508 | $\Gamma\ge L_k+1791$ |
+| Any $\ell\in\{1,\ldots,44\}$ | $P>524318$ | $<20000000$ | $20281874983/123988480>163$ | 164 | $\Gamma\ge L_k+917503$ |
+
+The two rows retain one actual selection, one licensed numerical root and head, the original incoming54 and complete outgoing records, exact intermediate valuations and positive odd states, all canonical-height and physical-floor gates, and consistency of every overlap. No fresh trim, source deletion, word-count charge, root copy or head-class factor is introduced. There was no rerun of the arithmetic table.
+
+At each chosen pair, FR04-R6.4 gives
+
+```math
+\log_2\frac{X_t}{X_s}
+ =
+\frac{\Delta}{u}
+-\frac{(t-s)\lambda}{u}
++\log_2\frac{x+P_t}{x+P_s}.
+```
+
+The absolute value of the sum of the last two terms is strictly below $\lambda<1/(4u)$. With (CPD.5), this proves (CPD.2), which is stronger than the accepted original-cell amplitude bound.
+
+Every connector's complete-reset decomposition contains an actual packet of the connector's sign, and the pair intervals make such packets distinct between matched pairs. The new bound is on the **whole connector**; it does not assert that one individual packet has magnitude at least $\sigma_{\rm close}$.
+
+As in the original proof, a compensating packet may start at another original selected source skipped by the chosen endpoints. There is no automatic conclusion that the packet is unselected or carries a new independent selected weight.
+
+## 6. Whole-matching inclusion with the additional phase/margin predicates
+
+Define a containing realization family using the original source and witness requirements, now also retaining $|q_t-q_s|\le B$, the stronger connector margin and the amplitude bound above.
+
+The original cycle itself witnesses the **entire newly chosen matching**, including all literal histories, decoded images, canonical anchors, actual middles, root/head attachments and overlaps. This proves the necessary whole-matching inclusion for this stronger family. The conclusion does not come from modifying the old matching or from separately feasible edges.
+
+A uniform occupied-capacity upper at or below either displayed row would be sufficient only at that row's exact clock, span and source domain, with every licensed root/head covered. No upper is proved here. In particular, neither the stronger margin nor the tighter amplitude transfers the larger old FR04-R6 weight threshold into this family.
+
+## 7. Relation to prior and the remaining common-root freedom
+
+The local implication
+$|\Delta|<|H|$ together with the quarter-unit detuning guard is the existing ASH-S2 / FR04-R9 mechanism. The new application is that arbitrary pairs inside an eight-source block can be selected by closeness of their phases. The strict integer spread yields the explicit margin (CPD.7), while chronological block containment preserves the actual matching and its original weights.
+
+This is a strengthening of the newly accepted all-length conditional necessity, not a new independent phase invariant or clock budget. It complements the original mixed-type proof; it does not extend an older review automatically.
+
+### Direct common-root upper attempts: exact limits of what follows
+
+The new drift does force a physical correction from the earlier packet image to its later endpoint. Indeed on the common root,
+
+```math
+\log_2\frac{X_t}{X_{v_s}}
+ =
+-\mathfrak d([v_s,t))
++\log_2\frac{x+P_t}{x+P_{v_s}},
+\qquad
+0<\log_2\frac{x+P_t}{x+P_{v_s}}<\lambda.
+\tag{CPD.8}
+```
+
+Since $\sigma_{\rm close}>\lambda$, positive connector drift implies
+$X_t<X_{v_s}$, while negative connector drift implies
+$X_t>X_{v_s}$. This is the same exact clock correction identity on a more restricted pair family. The actual integers, phases, outgoing words and intermediate valuations still have to realize these movements together.
+
+No occupied upper follows by adding the signed drifts. Different connectors can have different signs, while the cycle total is the signed value $\lambda$. Subtracting the earlier packet merely recovers the endpoint drift already paid in the phase comparison. The known triangle upper on total unsigned drift remains at row scale, and the existence of 164 or 508 corrected connectors does not approach it. The tighter endpoint amplitude and larger correction margin therefore do not constitute a second resource to subtract from the shared $P$ clock.
+
+Nor does the large absolute numerical movement itself bound the number of connectors. Positive exponents permit large multiplicative movements in a few steps, and the original root is not assumed to be the cycle minimum. An additional minimum-root or whole-trajectory height cap cannot be inserted to create a displacement budget.
+
+The surviving question is still which variable complete records can all attach to the same licensed root, with their exact true middle trajectories and original selection. This delta supplies stronger predicates that such an occupied upper must retain. It does not show that the admission repertoire is too small, that a source class is globally empty, or that all genuine root attachments have been exhausted.
+
+The next useful discriminator is therefore an actual integer/root admission inequality on the stronger family, or a proved containing subfamily whose occupied weight is below the explicit row. A new scalar quantity that is just (CPD.8) or a sum of the already shared clock identities would not supply that missing bound.
+
+## 8. Requested independent delta review
+
+Please review only this new analytic strengthening against the pinned accepted original:
+
+1. $|Rz-Gu|\ge a$ really holds for every original $r,\ell,Q$ in the stated 1–44 domain, including the $(12,7)$ case.
+2. Strict integer cells give spread at most $d-2$ and the exact seven-gap quotient in (CPD.4).
+3. Phase order can be reversed into chronological order without changing $|\Delta|$, while $v_s\le t$ remains supplied by the actual first-reset property.
+4. The negative-sign quarter-unit correction and the uniform strict margin in (CPD.7) are correctly oriented.
+5. Nonemptiness, the whole-matching weight/interval argument, the single trim, head surpluses and physical gates all survive the changed pair selection.
+6. The old weak-good class bound is not relabeled as a stronger-threshold class bound, and no occupied upper or exclusion is claimed.
+
+The author is a material coauthor of this delta and cannot supply its independent acceptance.
+
