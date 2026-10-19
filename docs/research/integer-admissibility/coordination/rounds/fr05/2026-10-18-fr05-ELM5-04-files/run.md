@@ -44,3 +44,30 @@ for r in (24,25):
     print(r,R,E,c,M,c.bit_length(),c<2**76)
 \`\`\`
 Record outcomes as exact integers, explicit inequality, first omitted genuine gate and proof status; no automatic enlargement.
+
+## Outcome A — complete two-word reset marker check (executed after prerecord)
+
+Environment: Python 3 standard-library arbitrary-precision integers, local exact evaluation of the two specified words; no stochastic code or trajectory enumeration.
+Verified by direct modular substitution:
+
+| \(r\) | \(R\) | \(E\) | \(C(g_r)\) | \(2^{E+2}\) | unique odd source residue \(c_r\) |
+|---:|---:|---:|---:|---:|---:|
+| 24 | 51 | 81 | 2455669545386945692674907 | 9671406556917033397649408 | 9581044413864734730747903 |
+| 25 | 52 | 82 | 7065033053849449151660561 | 19342813113834066795298816 | 12834967313854512085598207 |
+
+Each residue satisfies \(3^Rc_r+C(g_r)\equiv3\cdot2^E\pmod{2^{E+2}}\) and is odd. Both exceed \(2^{76}\); their moduli exceed \(2^{76}\), so **no positive representative** of either reset-marker cylinder lies below \(2^{76}\). In particular r25 cannot begin at the proposed \(s_0=0\) with a licensed root \(x<2^{75}\). The result is a *complete-packet admission failure* for this particular two-word proxy; it is not a uniform failure over other packet words and not itself a first-wrong-valuation index.
+
+## Preregistered extension B — exact first failing valuation prefix of the SAME TWO words
+
+**Status: pre-execution discriminator recorded after Outcome A.** Still only the same two literal words \(g_{24},g_{25}\); there is no enlargement to other tails, lengths, root/head populations, or positive-integer trajectories.
+
+For each word and each prefix \(k=1,\ldots,R\), compute the unique exact-valuation prefix root residue
+\[
+c^{(k)}=[(2^{P_k}-C_k)(3^k)^{-1}]_{2^{P_k+1}},
+\qquad
+P_k=\sum_{i<k}e_i,\quad
+C_k=\sum_{i<k}3^{k-1-i}2^{P_i}.
+\]
+This is the *odd-terminal* cylinder; it preserves each exact exponent in the prefix. Enumerate **only the arithmetic residues for the 51 or 52 prefixes**, not the original roots. Determine whether any representative lies in the actual licensed canonical-root band \([2^{71}+3,2^{75})\), and report the largest feasible prefix and first empty prefix. For r24 this root-band comparison is a *hypothetical phase-zero root test*, since the L2 word g24 occurs at interior sources; separately report its conservative height-zero source band \((0,2^{76})\), without equating them.
+
+Discriminating branches: a prefix becomes impossible before the packet final edge; then report its first \(k\) and source-band guard. Or the entire valuation word is root-feasible but the **extra reset marker** is impossible; then identify the latter as the first unmet condition. Or a root-band prefix survives all; retain the exact residue and first omitted downstream attachment. Explicitly separate the first **uniform loss for the bounded root class** from any actual fixed-root first differing valuation. No more than 52 prefixes per word; Python3 integer arithmetic only, no Lean.
