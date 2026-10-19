@@ -1,0 +1,383 @@
+# OTRX15 — independent BISON15/06 moment-attainment review
+
+Reviewer: OTRX15, internal support to OTTER15; 2026-10-18.
+I did not coauthor the reviewed BISON source. This is an independent
+analytic audit, with source inspection and scratch writing only.
+No research computation, numerical experiment or remote mutation.
+
+## 1. Exact source and overall verdict
+
+Source:
+docs/research/integer-admissibility/coordination/rounds/cr15/
+2026-10-18-cr15-BISON15-06-work.md.
+
+Retrieved at commit b899ce6f84ca79d2ca9c91adda54711c328b14ee.
+Exact Git blob: fe63cd9076778093ccb69c27da26ae7fb1a16a73.
+An exact local copy is preserved at
+/tmp/otter15-new-scalar-sources/2026-10-18-cr15-BISON15-06-work.md;
+its Git blob hash was checked against the retrieval.
+
+**ACCEPT the complete conditional family theorem.** On every sufficiently
+large member of the independently established BISON15/03 word family,
+the proof constructs ONE full original-index ordinary integer vector
+with exact original outgoing exponents, three-unit sources and terminals,
+all original source/receiving caps, the fixed hard basin, numerical
+canonical-root bound, and exact first moment zero. At least two
+original indexed joins are false. This is actual integer co-attainment
+of these gates, not a real or separate-witness cancellation.
+
+**RESTRICT to the printed gate set.** Exact product, global distinctness,
+all-joins-false, a positive fraction of true original joins, full receiver
+PINs, full root equality and actual cyclic least period remain unproved.
+Do not carry /03's globally distinct multi-step block construction into
+this new singleton construction.
+
+The source family is genuinely infinite, established analytically in
+/03 and independently accepted in /tmp/otter15-bison-review.txt:
+u=6t, z=3s along upper convergents, actual a=3, Q=C=7, R=1,
+gcd(u,n)=gcd(u,z) in {3,6}, primitive original word e in {1,4},
+0<eta<18/u, 0<=L<=5, and C_q asymptotic to sqrt(u).
+This is not a coprime row or uniformly eta<1/u family. Its eventual
+nonintegral full endpoint is inherited IAQH-R8 rejection, not a new
+generic cycle obstruction.
+
+## 2. Native three-unit baseline — ACCEPT
+
+For e=1, x=3 mod 4 gives actual odd output and moment increment
++2 under x->x+4. For e=4, x=5 mod 32 gives actual odd output
+and moment increment -26 under x->x+32. These are exactly
+AOP-R60's native singleton classes, including terminal oddness.
+
+The bound |x_j^0-q_j|<=W_j, W_j=2^(e_j+1), is valid even after
+requiring a three-unit. The two consecutive native progression
+points bracketing q_j are within W_j of it. Since W_j is prime
+to three, they cannot both be divisible by three. At a progression
+endpoint that is divisible by three, the adjacent point at distance
+W_j works. Thus a native three-unit candidate lies within W_j.
+The eventual q_j>>u^2 lower bound ensures positivity.
+
+There is no reliance on a real intermediate-value argument or on
+a congruence in one completion being an ordinary integer in another.
+Each x_j^0 is an ordinary integer. Its actual output y_j^0 is a
+positive odd integer; 2^e y=3x+1 makes that output a three-unit.
+
+The exact bounds are therefore
+
+    |delta_j^0|<=4  for e_j=1,
+    |delta_j^0|<=32 for e_j=4.
+
+These baselines are chosen together as one vector on the same word.
+
+## 3. Exact bounded moment correction — ACCEPT
+
+### Baseline parity, magnitude and same-word identity
+
+Every y_j^0-x_j^0 is even. Thus mu_0 is an even INTEGER.
+The common rational reference has exact cyclic moment zero.
+Subtracting its recurrence at the identical indexed phases gives
+
+    mu_0 = (1/2) sum_(e=1) delta_j^0
+           -(13/16) sum_(e=4) delta_j^0.
+
+This is an equality for the already chosen same ordinary vector;
+the rational reference terms cancel globally rather than being
+supplied by an unrelated witness.
+
+Let k be the number of exponent-four indices. On the family,
+k/u->beta/6<1/4. For an exact check of the latter strict bound,
+beta=2log_2(3/2)<3/2 follows from 3^4=81<128=2^7.
+Therefore eventually k<u/4 and N_1=u-k>3u/4.
+
+It follows that
+
+    |mu_0| <= 2(u-k)+26k=2u+24k<8u,
+    K=-mu_0/2 in Z, |K|<4u.
+
+Parity and integrality of K are paid before any correction is chosen.
+
+### Three-unit residue adjustment
+
+Changing an e=1 source by 4h preserves its native class and adds
+2h to the original moment. Multiples of three for h preserve its
+three-unit residue. The special h=+1 at baseline residue one,
+or h=-1 at residue two, interchanges the two nonzero residues
+and also preserves three-coprimality.
+
+At least half the N_1 indices have the same baseline residue,
+hence the same permitted special sign epsilon. For large u this
+group has at least two members. The three numbers
+0,epsilon,2epsilon represent all residues modulo three, so one
+may choose j_* in {0,1,2} distinct special indices with
+j_* epsilon=K modulo three.
+
+The remainder K'=K-j_*epsilon is divisible by three and obeys
+|K'|<4u+2. This handles either sign of K; no unproved sign
+availability is needed for the large remaining correction.
+
+### Complete integer interval fills the remainder
+
+On each remaining e=1 index choose h=3v with v in {-2,-1,0,1,2}.
+With m=N_1-j_* such indices, the possible sums of v are exactly
+all integers in [-2m,2m]. This is the ordinary sum of complete
+integer intervals, with no gaps or modular obstruction.
+
+The displayed strict capacity inequality has the explicit sufficient
+guard u>28:
+
+    (4u+2)/3 < 2(3u/4-2) <= 2(N_1-j_*).
+
+Thus K'/3 is attained by such a choice. All these choices are made
+on the same selected vector, and
+
+    sum_(e=1) h_j=K,
+    mu_0+2 sum_(e=1)h_j=0
+
+holds exactly in Z. Exponent-four baselines do not move.
+The source's construction is uniform in phase, swap placement
+and the initial permitted baseline choices.
+
+This is a constructive integer moment-fiber admission theorem,
+not an argument that opposite moment signs interpolate.
+
+## 4. Caps, basin, three-units and original numerical root — ACCEPT
+
+The largest corrections are
+
+    |x_j-q_j|<=28 for e=1,
+    |x_j-q_j|<=32 for e=4.
+
+Their actual terminal deviations are bounded by
+
+    |y_j-q_(j+1)|=(3/2^e_j)|x_j-q_j|<=42.
+
+Every final source remains in its original native class and a
+nonzero residue modulo three. Outputs are automatically three-units.
+Thus all claimed ordinary/odd/native/three-unit types are retained.
+
+The inherited uniform margin U_j-q_j>u/54 exceeds 42 eventually.
+The inherited q_j>u^2/6912 exceeds 2^71+42 eventually.
+Hence both x_j and its separately recorded true terminal y_j
+lie above the basin and below their own original source/receiving
+caps, simultaneously at every cyclic index. For example, it is
+sufficient to combine the earlier family thresholds with u>2268
+and u^2>6912(2^71+42). No numerical run is needed to establish
+eventual availability of these conditions.
+
+For the optional root inequality, some selected quotient spike has
+ordinary L_j>=3. Its rooted numerator contribution gives
+
+    M-q_0 >= (7/8) [2^m_j 3^(u-1-j)/D]
+            >= (7/16)3^(u-1)/D
+            = 7/[48(2^eta-1)]
+            > 7u/864.
+
+The source uses |x_0-q_0|<=32, so x_0<M eventually, e.g. once
+7u/864>32. This is a numerical bound at the original canonical
+maximum-walk root. It does not identify that root with a numerical
+minimum and does not assert Dx_0=rho(e).
+
+## 5. Original joins and singleton scope — ACCEPT / RESTRICT exactly
+
+The word's eventual D not dividing rho(e) was independently accepted
+from /03's sparse-perturbation factor-injection argument. If every
+y_j equaled the originally assigned receiver x_(j+1), this full
+ordinary vector would realize the forbidden cyclic integer root.
+Therefore at least one original join is false.
+
+The paid moment also satisfies
+
+    0=sum_j(y_j-x_j)=sum_j(y_j-x_(j+1)),
+
+because the receiver list is the same cyclic permutation of the
+source list. A single false join would leave exactly one nonzero
+summand, impossible. Hence at least two joins are false.
+
+No product equality is used in this argument. It does NOT force all
+u joins to be false, nor prove any particular number of true joins.
+There is also no global source-state or terminal-state distinctness.
+
+This theorem uses u true SINGLETON histories x_j->y_j. In /03 and
+/04, each longer selected native block supplied many true original
+indexed internal joins. That u-O(u/log u) true-join count does not
+transfer to /06 merely because every outgoing valuation remains
+actual. The receiving x_(j+1) is a separately assigned value.
+
+Three-unit membership also does not itself pay the original incoming
+past-PIN color: y_j modulo three is fixed by e_j, whereas the assigned
+receiver x_(j+1) was only required to have SOME nonzero residue modulo
+three. Agreement even at the correct incoming depth-one color is
+not proved by this construction. Full long-past attachments are
+therefore certainly unpaid.
+
+AOP-R61 must retain its separate product and other displayed
+matching/distinctness/period hypotheses. Neither its two-scalar
+rigidity nor a global least-period conclusion follows from the
+present at-least-two-false-join count.
+
+## 6. Exact comparison with the earlier BISON vectors
+
+| Gate | /03 negative vector | /04 positive vector | /06 new moment vector |
+|---|---|---|---|
+| Original family and word | Same accepted a=3, R=1 family | Same | Same |
+| Native histories | Long blocks, lengths O(log u) | Long blocks, lengths O(log u) | Singletons |
+| All source/terminal phase caps and hard basin | Paid | Paid | Paid |
+| Every source a three-unit | Not explicitly paid | Not explicitly paid | Paid |
+| Global numerical distinctness | Paid, including recorded terminals | Not proved | Not proved |
+| Original false joins | Every designated block boundary | Every designated boundary can be false | At least two |
+| Many true original joins | u-O(u/log u) | u-O(u/log u) | No quantitative guarantee |
+| Product | Proven Pi>1 by /04 correction | Proven Pi<1 | Unchecked; no sign theorem |
+| First moment | Unchecked | Unchecked | Exactly zero |
+| Numerical canonical root bound | Paid | Paid on this family by the refinement in /03–04 review | Explicitly paid |
+| Full root/cyclic endpoint | Not paid; family eventually excluded | Not paid | Not paid |
+
+The old opposite product-sign vectors do not supply a product sign,
+root or exact product equality on the NEW moment-zero vector.
+Likewise, selecting one of the moment-zero baselines does not
+inherit /03's independent global collision avoidance.
+
+The new attainment is substantive within this particular family:
+caps/basin/native/three-unit admission and exact moment are now
+paid simultaneously. It still does not answer the joint product
+and moment compatibility question.
+
+## 7. Strongest prior — AOP-R56/R60 and IAHS-R6
+
+### AOP-R60
+
+For native singleton strides, the exact moment weights A_i-P_i
+are +1 at e=1 and -13 at e=4. BISON's proof freezes the exponent-four
+variables and uses sufficiently many exponent-one variables in a
+bounded neighborhood. Its mod-three selection pays the relevant
+residue constraint; the remaining moves have a common moment
+increment and a complete integer interval of capacities.
+
+This is an explicit application of the existing native moment
+resource to a new source family, not a stronger generic moment
+bound. AOP-R60's product bounds must be applied on the SAME
+moment fiber, with its actual native strides, caps, any selected
+three-unit residue refinements, and equality selectors intact.
+
+A future product-nonattainment statement must specify whether it
+ranges over the entire native capped fiber or only the small
+near-reference subfamily constructed here. Rejecting one selected
+subfamily does not reject every target-containing completion.
+
+### AOP-R56
+
+After freezing any concrete outside singleton histories from one
+such vector, the product-one completions of two remaining free
+blocks are still governed by the adopted positive divisor/factor
+equation and BOTH start congruences. The moment is an additional
+filter on exactly that fiber. In a free e=1/e=4 pair the affine
+slopes have opposite signs relative to one, so the at-most-one
+joint completion bound applies at its own paid outside data.
+It gives neither existence nor a uniform bound on the union as
+those outside histories vary.
+
+BISON's integer moment admission does not establish a passing
+divisor pair, discriminant or source-congruence selector. Nor may
+the /04 product-sign witnesses be imported as the same fixed
+outside history.
+
+### IAHS-R6 M10/M11
+
+I read the adopted common source-row context, complete R6 statement
+and its proof/fix paragraph. On its coprime reduced upper-convergent
+a=1 binary R2-good words with 0<eta<1/u, it already supplies a SAME
+ordinary integer assignment with:
+- pairwise distinct three-unit states and exact outgoing valuations;
+- original caps, hard basin, x_0<M and Dx_0!=rho(e);
+- many true original edges and every designated join false;
+- exact first moment;
+- growing partial product precision with NONZERO product defect;
+- growing partial ternary PIN agreement and optional zero full-PIN
+  occupation at every phase.
+
+That prior is stronger in attachment, distinctness, true-edge count
+and controlled product defect. Its row/word domain differs from
+the a=3, R=1, noncoprime, height-five sparse-perturbation family here.
+BISON's stated classification as a narrower attainment TRANSFER,
+rather than a replacement or first moment/cap coexistence theorem,
+is correct. The two domains should not be merged by dropping gcd,
+detuning, alphabet or R2-good/sparse-word conditions.
+
+## 8. Optional reviewer-derived product-root avoidance, separate from audit
+
+The following dependent observation is not needed to accept /06.
+It has been sent to OTTER15 for independent checking before reuse
+as an additional claim.
+
+Reserve one e=1 phase away from the canonical root and one e=4
+phase. They exist on all sufficiently large family words. Starting
+from /06's moment-zero vector, make the paired changes
+
+    x_(e=1) -> x_(e=1)+156t,
+    x_(e=4) -> x_(e=4)+96t,       t in {0,1}.
+
+The increments are native strides times multiples of three, so both
+native type and three-unit residues are preserved. The moment changes
+by +78t-78t=0 exactly. For t=1 the source deviations are at most
+184 and 128, and terminal deviations at most 276 and 24.
+The same cap/basin estimates absorb these fixed constants eventually.
+The root is unchanged, and the endpoint argument still guarantees
+at least two false joins.
+
+Both starts increase strictly from t=0 to t=1, so product strictly
+decreases. At most one of the two vectors can have Pi=1.
+Consequently one can select a moment-zero vector with Pi!=1 while
+retaining all these gates.
+
+This is the familiar AOP-R60/IAHS-R6 product-root-avoidance mechanism,
+not exact product-one admission. It does not establish which sign
+occurs, that signs straddle one, or that the integer product root
+exists anywhere in the fiber. It is deliberately separated from
+the independently reviewed SOURCE theorem, which leaves product
+unchecked.
+
+## 9. Final disposition and useful discriminator
+
+ACCEPT /06 as actual uniform integer moment co-attainment on the
+established absorbed near-critical family, including its explicit
+numerical root cap and at-least-two-false-join consequence.
+
+Retain the limitations: the word family is already excluded from
+integer cyclic closure by adopted factor injection; singleton
+three-unit histories do not pay original receiver PINs; global
+distinctness and a quantified true-edge supply are absent; and
+the original product equation is still not met.
+
+The useful next discriminator is exact product equality or
+nonattainment on a precisely declared SAME native integer moment
+fiber, with AOP-R60's full capacities and residue/equality selectors.
+Separate sign controls, product closeness, more local occupancy,
+or the already known all-joined endpoint contradiction do not
+supply that missing compatibility theorem.
+
+## 10. Independent acceptance receipt for the optional paired move
+
+The original source audit and proposed Section 8 refinement are
+preserved byte-for-byte in /tmp/otter15-bison-moment-review-v1.txt,
+SHA-256 0065bc03f9afdd9a2d2c8b52dc534c0e5e2c386290deaab2e7c971c75eaea938.
+This appendix updates the review status only; it changes no source
+disposition or mathematical premise in Sections 1–9.
+
+Construction credit: internal reviewer OTRX15 independently derived
+the paired native move in Section 8 after auditing the source.
+Independent noncoauthor review: OTTER15 subsequently checked and
+ACCEPTED that refinement. The exact acceptance confirms the native
+strides 156 and 96 and their preserved mod-three residues, the
+canceling moment changes +78 and -78, strict decrease of the
+original product potential, eventual absorption of the maximum
+terminal deviation 276 by the cap margin, preservation of the
+basin and unchanged root, and the resulting existence of a selected
+moment-zero control with product different from one.
+
+The pending-review sentence at the start of Section 8 is therefore
+historical. The appended refinement is now independently accepted
+in precisely that scope. It is an attained non-product moment
+control using the inherited AOP-R60 kernel mechanism. It neither
+states that every /06 source-selected vector misses product one
+nor supplies an exact product solution, a sign straddle, or a
+target-containing fiber exclusion. The source theorem remains
+independently accepted on its own, with product unretained.
+
