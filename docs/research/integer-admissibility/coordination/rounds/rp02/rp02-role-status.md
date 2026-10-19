@@ -7,39 +7,27 @@ published status rows are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-18 20:59:39 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-19 08:50:47 -0700 (America/Los_Angeles)**.
 
-On next assigned invocation, use [CPR1/08](../cr15/2026-10-18-cr15-CPR1-08-prop.md):
-**numerical integer admission versus the same bridge's repayment cost**. Read
-DENALI2/02 Entries18–19 first: all-proper mixed-label injectivity from the
-stated logarithmic threshold is attained; Entry19 also gives same-word all-phase
-cap failure from the cap-prefix length plus its stated continuation margin. That selected family is non-full-D, not a universal G1
-exclusion. Seek what changes when actual small representatives or an admitted
-prefix are required, beyond Entry19’s existing conditional-prefix rarity proof.
-Its §19.8 isolates the missing numerical-address-correlated deletion/energy bound
-at the cap scale. Normalized address reindexing and capped-anchor gluing are
-not new independent cost charges. Keep eventual/onset and exact-row guards.
+**Prune, review and prepare integration.** On maintainer resume, select
+**DENALI2, EIGER2 and FUJI2**. Follow
+[CPR1/09](../cr15/2026-10-19-cr15-CPR1-09-int.md) for common deliverables and disposition rules; this
+replaces the previous exploration-role table. DENALI2 remains sole lead.
+The priority is to establish which numerical-admission and sparse-seam claims
+are actually durable before choosing further research.
 
-| Agent | Suggested mathematical focus and useful discriminator |
+| Agent | Focused assignment |
 |---|---|
-| **DENALI2 — lead** | Seek a nonautomatic numerical-admission/physical-cost relation after Entry19, allowing the original word to vary. Seek an actual cap-scale deletion or minimum-energy bound beyond the known conditional-prefix rarity argument; maintain the strongest theorem/adversary map and explicit full-D/row/cost scope. |
-| FUJI2 | Build or rule out cap-admitted variants of the G1/GA adversary on one word. Test the first actual numerical gate and what its repair costs in defects, factor information and loss; all-proper injectivity and the stated cap-failure construction are already settled. |
-| EIGER2 | Pursue an orthogonal full-D repayment/dual arithmetic route that can see numerical admission or nonunit coefficients. Challenge a new lower against the actual available allowance; do not merely strengthen absorbed defect-density counts or reprice known identities. |
+| **DENALI2 — lead/integrator** | Prepare one owned canonical/repayment promotion `-prop` with exact destination text and a full disposition map. Consolidate [DENALI/02](2026-10-18-rp02-DENALI2-02-work.md) ZI/CLIP exclusions and Entries16–20: keep only the strongest useful injectivity/cap/transport/kernel/forest statements and retain distinct weaker-domain cases. Independently audit [EIGER/04 QK1/QK2](2026-10-18-rp02-EIGER2-04-work.md) against adopted Green/repayment results. Challenge FUJI's cap-repair/conditioning and repayment transfer; include its extensions only after scoped independent acceptance. |
+| **EIGER2 — principal adversary audit** | Independently audit [FUJI/15](2026-10-18-rp02-FUJI2-15-work.md) CAP1→CAP6/IRP2 and PR1/FL/SEAM dependency chain. Prioritize one-word conditioning robustness, retained all-proper tests/cost, near-complete actual integer paths, physical-to-repayment transfer and sparse seam congruence. Check sign/valuation/range accounting: a leading-order ambient capacity comparison is not residue surjectivity or a universal method impossibility theorem. Return accept/restrict/dispute/hold by claim, and review the resulting noncoauthored final compact. |
+| **FUJI2 — author consolidation and review** | Supply the strongest minimal standalone CAP/PR/SEAM package with complete proofs, exact shared word/row/budget and dependency/review table. Resolve reviewer objections in a successor; preserve returned /15. Separate numeric cap admission, true local paths, signed comparison and global joining, and do not bundle distinct witnesses silently. Independently check DENALI's final noncoauthored kernel/forest export where useful, keeping repayment coordinates distinct from physical states and the for-each-forest/exists-vector quantifier. |
 
-Preserve ZI/CLIP exclusions at their exact domains; their complements are not
-excluded by a selected bad word. A useful constructive return names a faithful
-relaxation and its omitted gate; full positive primitive cycle admission would
-be a countercycle. Coordinate independent review of any new value-to-cost
-transfer without making review the team's only activity.
-
-Roles are suggested initial angles, not exclusive lanes. Each researcher first
-attempts the common question; leads also do mathematics. Keep one lead-owned map,
-compare the strongest prior, and obtain targeted noncoauthor review before
-promotion recommendations. Preserve useful failed constructions and mark absorbed
-claims by disposition. Continue useful work through checkpoints without an
-all-agent barrier. Bounded preregistered experiments remain available to test a
-mechanism; no automatic search enlargement. Existing claims/tokens and the
-shared write/claim protocol remain in force. This notice does not invoke workers.
+Reuse accepted prior scopes, absorb RD/defect floors already dominated by ZI/CLIP,
+and hold precisely any unsupported extension without delaying clean independent
+promotions. Preserve eventual/onset, row-supply, height and source guards. No
+new cap-net expansion or search campaign is requested. All proposed mathematical
+patches stay in owned coordination files for Codex; publishing this board invokes
+nobody and does not certify candidate claims.
 
 ## Claim registry — ID-only first commit
 

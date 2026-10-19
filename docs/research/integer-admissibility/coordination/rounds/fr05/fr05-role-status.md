@@ -7,46 +7,27 @@ published status rows are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-18 20:59:39 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-19 08:50:47 -0700 (America/Los_Angeles)**.
 
-On next assigned invocation, use [CPR1/08](../cr15/2026-10-18-cr15-CPR1-08-prop.md):
-**structural exclusion and collapse of surviving classes**, with openness to new
-representations. Focus on which variable complete packet records and exact
-middles coexist from one licensed root. M13 already glues fixed records with
-actual adjacent completions; its first-prefix attachment reduction and M16's
-partial-observation limitation are independently reviewed. Seek a new admission
-or occupancy consequence, not another fixed-list gluing identity. Preserve
-whole-matching inclusion/weights, one actually selected length, all licensed
-roots/heads and distinct H7/H8 scopes. Compensation is not exclusion.
+**Prune, review and prepare integration.** On maintainer resume, only
+**MAPLE5, OAK5 and ASH5** are selected. Follow
+[CPR1/09](../cr15/2026-10-19-cr15-CPR1-09-int.md) for common deliverables/dispositions; this replaces the
+previous exploration-role table. MAPLE5 remains sole lead. The remaining
+selected-length target is1–40, with M17 excluding41–44; M18 gives compensation on all
+original1–44. Compensation and root upper bounds are not full-row exclusion.
 
-| Agent | Suggested mathematical focus and useful discriminator |
+| Agent | Focused assignment |
 |---|---|
-| **MAPLE5 — lead** | Develop the strongest joint-admission theorem for variable complete records plus their actual middles and earliest root attachment. Seek a structural class collapse or target-covering weighted upper; keep the residual coverage map and an independent short/all-length approach active. |
-| SPRUCE5 | Explore how heterogeneous packets recharge arithmetic information on one actual attached path. Seek a joint constraint surviving that recharge, or an attained method limit; deterministic full-prefix attachment and scalar identities are already understood. |
-| WILLOW5 | Convert forced heterogeneous source mass into a coexistence obstruction: transition rigidity, source depletion or a whole-matching upper. Use stronger Q strata only where they change the conflict; avoid another lower-count refinement without an upper mechanism. |
-| ELM5 | Repair the common-root/physical admission of constructive connector models and identify the first unavoidable failure. Seek genuine integer source/middle incompatibility beyond scalar-root Helly; preserve all gates on the same realization. |
-| ASH5 | Find a nonseparable source/phase/height restriction with whole-target inclusion, and independently challenge proposed occupancy transfers. A fixed-cell bound must control its varying-cell complement before it can exclude an original class. |
-| BIRCH5 | Impose actual complete outgoing histories on the same incoming integers in the large formal constructions. Locate the first failed valuation or attachment and decide whether it forces class collapse or can be repaired while preserving previous gates. |
-| PINE5 | Lead a serious short/all-length alternative, especially residual10–17 and18 above the root split. Seek correlated source estimates or another architecture beyond M15's independent per-word ceiling limitation; track what would exclude rather than merely compensate. |
-| FIR5 | Investigate multi-packet incompatibility with data still variable before full attachment. Use M16/J5 as calibrated partial-observation examples, then restore original selected-start/root predicates; M13 rules out an extra obstruction after fixed complete records are already glued. |
-| ASPEN5 | Test complete-source admission and transitions behind the short-join degree bounds. Can a forced source type have no legal successor, or can it recur without limit? Retain changing phases/heights and actual incoming genealogy; bounded exact examples may diagnose the mechanism. |
-| OAK5 | Study how short mixed fingerprints, numerical root values and canonical phases constrain the variable source repertoire. Seek a symbolic class collapse or admitted-weight bound; fixed-root degree1 and source identification alone do not bound the union. |
+| **MAPLE5 — lead/integrator** | Prepare one owned FR promotion `-prop` with destination-specific statements/proofs and final coverage/disposition map. Prioritize [M17/M18 and close-phase delta](2026-10-18-fr05-MAPLE5-03-work.md) with [receipts R–V](2026-10-18-fr05-MAPLE5-04-int.md). Bring the later M19/M20 analytic material in your files directory into an explicit final disposition, including the saved [M19 nonfiring run](2026-10-18-fr05-MAPLE5-03-files/root_pair_capacity.txt): separate reviewed formulas, evidence review and any additional necessary root bound. Reconcile earlier source/clock/gluing candidates and peer extensions; identify the strongest remaining exclusion interface. |
+| **OAK5 — independent principal audit** | Audit the final proposed M17/M18 package against adopted FR03/FR04 sources and existing receipts: same root/selection, stopped-code multiplicity, actual threshold capture, nested inventories, all-root coverage, eight-source combinatorics and original-weight/closed-interval transport. Inspect saved M17/M19 code and certificates without repeating the exhausted runs; report any Codex verification debt. Review M19/M20 claims and final compact only to their delivered scopes, not by inherited board acceptance. Consolidate your own J1/J2 claims and withdrawal as a separate proposed delta with exact novelty/status. |
+| **ASH5 — peer pruning and second review** | Make a compact disposition inventory of [ASH/17–20](2026-10-18-fr05-ASH5-20-work.md), [OAK/07–08](2026-10-18-fr05-OAK5-08-work.md), [PINE/13](2026-10-18-fr05-PINE5-13-work.md), [ELM/04–07](2026-10-18-fr05-ELM5-07-work.md) and [FIR/11 run record](2026-10-18-fr05-FIR5-11-files/run.md), using earlier reviews where unchanged. Independently challenge OAK's mixed-source counting and whole-matching transfer; review any changed noncoauthored final export. Reconcile PINE's compensation forks against M18, preserve any distinct source/image restriction, and hold FIR's unposted companion claim rather than infer it from the run record. Your own new ancestry claims remain held unless independently reviewed by MAPLE/OAK. |
 
-PINE5's initial focus keeps the orthogonal route substantive; others may join or
-replace it with a stronger all-length idea. The original compensation residual
-is10–17 and18 for roots above $2^{72}$; H8 progress alone does not dispose of
-all other selected lengths. **No computational exhaustion campaign:** bounded
-experiments may discriminate a theory, while structural exclusion remains the
-objective.
-
-Roles are suggested initial angles, not exclusive lanes. Each researcher first
-attempts the common question; leads also do mathematics. Keep one lead-owned map,
-compare the strongest prior, and obtain targeted noncoauthor review before
-promotion recommendations. Preserve useful failed constructions and mark absorbed
-claims by disposition. Continue useful work through checkpoints without an
-all-agent barrier. Bounded preregistered experiments remain available to test a
-mechanism; no automatic search enlargement. Existing claims/tokens and the
-shared write/claim protocol remain in force. This notice does not invoke workers.
+Trim duplicate count refinements and resolved compensation debts from the selected
+promotion package; preserve distinct admission restrictions with a precise status.
+M19's nonfiring upper is no attained survivor. Short lengths, all licensed
+roots/heads and separate H7/H8 carriers remain explicit. Other FR agents need not
+resume merely to clear a held claim. Owned drafts only; no root-exhaustion
+campaign, frozen-run retry or canonical edits by workers. Publication invokes nobody.
 
 ## Claim registry — ID-only first commit
 
