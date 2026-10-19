@@ -1,0 +1,379 @@
+OTBS1 INTERNAL COMPARISON — BISON15/12 ROOTLOSS1 VERSUS MX1/RTD1
+2026-10-19 UTC
+
+Author/reviewer: internal support OTBS1, /root/actual_continuation, for
+OTTER15B. This is an independent targeted reading of BISON15's proof, not
+a new CR15 role, a remote review, a board edit, canonical promotion, or
+review of every BISON15/09–12 claim. No research computation or Lean was
+performed. Existing author advisories were not edited.
+
+1. EXACT READ CUTOFF, REMOTE BLOBS, AND SOURCE STATUS
+
+Repository: aaronksolomon/Collatz_Project.
+Current main was resolved before reading the new files:
+5944c1bba88e23c90814c52c2992da8688cf78ce
+(branch metadata dated 2026-10-19T05:00:11Z).
+Every new-source read below was pinned to that commit, rather than main.
+
+The common directory is
+docs/research/integer-admissibility/coordination/rounds/cr15/.
+
+Authoritative remote Git blobs returned by the connector:
+
+- 2026-10-18-cr15-BISON15-12-work.md
+  6ff95d41f85ca51daea5f0a6180acf068e731c29
+  Full ROOTLOSS1 statement and Proofs 1–4 read.
+- 2026-10-18-cr15-BISON15-10-work.md
+  02c3667931e9f2a2f01a9190bd127bf5cbc49631
+  Full UNILOSS1 statement and proof read, particularly the all-word
+  reference/cap bounds and the nonroot two-color exponent-two selector.
+- 2026-10-18-cr15-BISON15-09-work.md
+  ce3d41c42b20e72bd7d59b313a9f6e3aacab57f3
+  Native-cylinder LOSS1 and its stated finite-true-block limitation read;
+  the sparse-family LOSS2 is not imported into the ROOTLOSS1 acceptance.
+- 2026-10-18-cr15-OTTER15-01-work.md
+  ae7a1094ea625d9ae509f6c48671564f612ee47c
+  CAP1.2 and its proof were independently refetched and checked.
+- cr15-role-status.md
+  f0ac46d4591b0812b091a8d9dd5efd3e3e05f2bb
+  BISON's status row explicitly says all BISON15/09–12 independent
+  review is pending.
+
+BISON15/11 LAB1 is not used by ROOTLOSS1 Proofs 1–4. This note does not
+supply a mathematical disposition of LAB1.
+
+The native/product background remains the adopted AOP file, remote blob
+7726e50008a7e30f054a41757f4dc0953fee2a10, and the R6 comparator remains
+IAHS remote blob d145e31d753c730af493dec72ab7d0a69198e6a2, pinned for our
+original work at main 97cf6bc4b51162b114b5c3a5396c2b51259eb52a. These are
+remote blob identities, not the hashes of newline-normalized local mirrors.
+
+Our exact comparison artifacts are:
+internal/otbs1.txt, SHA256
+db2fcd4056abcfcbf9185c56f1f76f7cd5609fc144fa4d6fd20f65754b360c59;
+internal/otbs1-r7.txt, SHA256
+f47c5741b8274b6fa0fe4a4f490d68c9e6f4653b1f78c73962cd6d822a58e01b.
+Both have separate OTBS2 ACCEPT receipts within their stated source scope.
+
+2. DISPOSITION
+
+INTERNAL SEMANTIC DISPOSITION: ACCEPT ROOTLOSS1's stated analytic
+construction on its precisely typed source domain. I found no mathematical
+defect in the two root lifts, the same-vector moment repair, the unit
+product derivative, the finite nonzero-product selection, or the physical
+and backward-history estimates. This is conditional on the cited adopted
+native-cylinder framework and the explicitly checked CAP1 comparison.
+
+PUBLIC STATUS AT THE READ CUTOFF REMAINS: author-checked, independent
+review pending. This local support note does not change that status.
+
+ADOPT FOR STRONGEST-PRIOR COMPARISON: ROOTLOSS1 already attains a chosen
+actual first-loss phase FROM THE ASSIGNED CANONICAL ROOT, together with
+moment, caps/basin, all-center growing past PINs and growing nonzero
+ordinary product divisibility, on a broader all-word R6 domain.
+Do not continue to describe canonical-root chosen-phase attainment alone
+as an unoccupied delta of RTD1.
+
+RESTRICT: neither ROOTLOSS1 nor this acceptance pays global source
+distinctness, a density-one set of true assigned joins, a specified first
+false assigned seam, R53 displacement compensation, zero full physical PIN
+occupancy, exact product one, or globally compatible reconstructed pasts.
+These omissions are substantive when comparing the common-vector
+conjunction to MX1/RTD1. Their absence is not a claim that every BISON
+witness fails them; they are not established by the stated proof.
+
+3. EXACT BISON12 DOMAIN AND PARAMETER TRADEOFF
+
+The theorem quantifies over every sufficiently large reduced upper
+continued-fraction convergent n/u of gamma=log2(3), and every canonically
+rooted binary height-at-most-two word on that row:
+
+  gcd(u,n)=1, 0<eta=n-u gamma<1/u, u<n<2u, D=2^n-3^u>0;
+  e_v in {1,2}, sum e_v=n;
+  L_v=floor(vn/u)-sum_(j<v)e_j in {0,1,2}, L_0=L_u=0.
+
+This includes R2-good words when those additional predicates are imposed,
+but the theorem does not require R2-goodness, distinct cyclic short
+factors, a special height pattern, a prime determinant, or a known
+nonintegral endpoint. Coprimality makes the WORD primitive; it does not
+establish distinctness of the assigned integer states.
+
+The all-word reference bounds are only
+
+  q_v>u^2/48, U_v-q_v>u/3, 0<q_0<=M.
+
+The root may have q_0=M, as for the mechanical word. BISON avoids needing
+a strict M-q_0 margin by selecting x_0<q_0. In contrast, MX1 uses the
+stronger R2/M11 cap AND root gaps of order u^2.
+
+Fix positive epsilon,delta with 2epsilon+delta<1. Define
+
+  r=floor(epsilon log2 u), m=floor(delta log3 u),
+  E=sum_(v=0)^r e_v,
+  h>=2 maximal with B=3^h and B 3^m 2^E<=u/2^17,
+  past length h-1.
+
+The declared two branches each pay all their stated gates separately.
+The long branch follows e_0,...,e_r (r+1 correct steps).
+The loss branch follows e_0,...,e_(r-1), then first has an actual wrong
+valuation at reached phase r. The theorem does not fix the value of that
+wrong exponent and does not assert first loss at r+1 for the long branch.
+
+Published lower bounds are
+
+  h >= (1-2epsilon-delta)log3 u-O(1),
+  B3^m >= [1/(3*2^19)] u^(1-2epsilon).
+
+IMPORTANT PRECISION COMPARISON, DERIVED HERE:
+Do not treat the loose exponent 2epsilon as an intrinsic cost. Put s=r+1.
+At the canonical root,
+
+  E=floor(sn/u)-L_s,
+
+so, since 0<=L_s<=2 and 0<eta<1,
+
+  3^s/8 < 2^E < 2*3^s.
+
+Maximality of h then gives, uniformly over the declared word family,
+
+  B3^m = Theta(u/3^r),
+  h = log3 u-r-m+O(1).
+
+For its prescribed r this is total product exponent
+1-epsilon*log2(3), up to the fixed constants, rather than the deliberately
+coarse printed 1-2epsilon lower bound. This is an analytic consequence of
+its displayed height/native budget, not a rewrite of its source statement
+or an additional attained gate.
+
+MX1 instead pays ell*T*3^ell=o(u), T=2*3^p, with actual first-loss phase
+K+1<=ell-2. Thus it pays an additional factor ell in the resource bound
+while retaining true blocks, global distinctness, R53 compensation, and
+interior ternary precision p+j. Comparing only the printed exponents would
+manufacture a false precision novelty for either construction.
+
+4. ROOT SELECTION AND THE SAME-VECTOR PROOF CHECK
+
+4.1 Root native classes and numerical root changes
+
+For s prescribed exponents with sum E_s, one complete positive odd source
+class modulo 2^(E_s+1) realizes exactly those exponents. The r-step class
+has 2^e_r lifts modulo 2^(E+1); precisely one realizes the next e_r.
+Any other lift follows the first r steps and actually fails e_r.
+
+Each chosen lift is combined with x_0=q_0 modulo B by CRT. Select the
+largest positive member strictly below q_0 in its class modulo
+
+  P_0=2^(E+1)B.
+
+Because q_0>u^2/24 whereas P_0=O(u), this member is positive eventually and
+
+  0<q_0-x_0<=P_0, x_0<q_0<=M.
+
+The two lifts produce DIFFERENT ordinary root integers. There is no
+same-numeric-root pair of alternative deterministic behaviors. After each
+root is selected, all later moment and product changes avoid that root,
+so the claimed future branch stays fixed on its own eventual full vector.
+
+This differs from BISON10, where the canonical root is frozen across two
+branches but the actual starting source is nonroot. BISON12 deliberately
+changes the numerical root between branches.
+
+RTD1 also changes its baseline numerical root, by
+delta=4*3^p*2^E_K*t, and compensates at one remote exponent-one singleton.
+It preserves the original root INDEX and root bound, not the old numeric
+root. Its root need not be below q_0. Neither construction may be described
+as two different outcomes of one deterministic root integer.
+
+4.2 Moment after the longer root displacement
+
+Each nonroot phase is chosen in its native one-step / B-PIN CRT class
+nearest its own q_v, with error <=2B for exponent one and <=4B for exponent
+two. The root's error is <=2^(E+1)B. Native terminal multipliers are 3/2
+and 3/4. Consequently the baseline integer moment mu_0 obeys
+
+  mu_0 in 2B Z,
+  |mu_0/(2B)| <= (u+2^E)/2.
+
+Divisibility by B follows by cyclic rational-reference telescoping modulo
+B; evenness follows because sources and terminals are odd.
+
+BISON10's two-color selector is valid on every declared word. A run of six
+ones would change L by at least three, so every one-run has length <=5.
+Thus there are linearly many 1->2 transitions, and because N_2>N_1
+eventually there are also linearly many 2->2 transitions. Choose one
+nonroot exponent-two phase i of each incoming type and a distinct j:
+
+  q_i=2 mod3, q_j=1 mod3.
+
+Reserve i,j and the root. Since N_2/u -> log2(3)-1>1/2 and
+2^E=O(u^(2epsilon))=o(u),
+
+  N_2-3>(u+2^E)/2
+
+eventually. The remaining exponent-two moves 8B*a_v with a_v in {-1,0,1}
+supply every integer moment correction required, each changing moment
+by -2B*a_v. All corrected nonroot sources are within 12B of q_v.
+
+This is a legitimate exact ordinary-integer correction for EACH root
+branch independently. It does not import separately favorable moment
+witnesses after choosing the actual root.
+
+4.3 Product precision on the already balanced vector
+
+On each branch move only the reserved exponent-two sources by +/-8Bt.
+Their native terminals move +/-6Bt and moment remains zero. The same
+selected root, all native classes and every B-PIN stay fixed. Write
+
+  F(t)=C_y(y_i+6Bt)(y_j-6Bt)
+       -C_x(x_i+8Bt)(x_j-8Bt).
+
+G=F/B is an integer polynomial because initial transitions agree modulo
+B and all moving coefficients contain B. The derivative is
+
+  G'(t)=-8 C_x(x_j-x_i) mod3 !=0,
+
+and the quadratic coefficient is divisible by three. Hence there is one
+root class modulo 3^m by elementary digit lifting. Three representatives
+t_0,t_0-3^m,t_0+3^m preserve the product congruence and all earlier gates.
+The polynomial is nonzero, degree at most two, so at least one gives F!=0.
+
+This proves an ORDINARY INTEGER defect divisible by 3^(h+m), not merely
+separate local residues or an unselected 3-adic parameter. Its sign is
+uncontrolled. F is automatically even because all factors are odd, but
+the nontrivial reported precision is ternary; no growing dyadic precision
+or new independent product resource is proved. It does not pay Pi=1.
+
+4.4 Original physical gates, actual forward states, and independent pasts
+
+For all three product candidates of either branch,
+
+  max_v |x_v-q_v| <=4*2^E*B*3^m<=u/2^15.
+
+The reserved initial errors are actually <=4B, their product shifts
+<=12B3^m, and E>=2,m>=1 make the displayed common bound valid.
+One-step terminal errors acquire at most a factor 3/2.
+
+The height/floor identity yields reverse multiplier <16 for every
+original past of length <=h-1, and forward multiplier <8 for each true
+prescribed root prefix of length <=r+1. Past errors are <u/2048;
+actual forward errors are <u/4096. These are strictly below the ORIGINAL
+cap gap u/3. The reference lower bound u^2/48 pays positivity and the
+hard basin eventually. No state after the wrong step needs to be capped.
+
+The B-PIN gives exact integral affine predecessors. Each predecessor is
+odd because its numerator is odd and its divisor is three. Its outgoing
+valuation is exact because its terminal is odd. At depth s<=h-1, at least
+one ternary digit remains, so the oldest state is still a three-unit.
+This justifies all stated separate past histories; it does not identify
+their overlaps with one another or with the assigned vector.
+
+The root is below q_0 by selection. Therefore all cyclic joins cannot
+hold, by uniqueness of the rational periodic profile. The exact moment
+is the sum of assigned seam defects, so one false seam is impossible.
+At least two false seams are proved, but their positions and total number
+are not controlled.
+
+5. GATE-BY-GATE COMPARISON AND RESTRICTIONS
+
+SOURCE WORDS:
+BISON12: every canonical binary height<=2 word on the upper-convergent
+coprime row; no R2-good hypothesis.
+MX1/RTD1: R2-good selected words, including the prescribed word-factor and
+height-pattern guards which pay order-u^2 margins. BISON therefore has
+broader word coverage for its weaker same-vector predicate set.
+
+ACTUAL ROOT FIRST LOSS:
+BISON12: for each word, two distinct numerical roots separately attain
+r+1 survival or first wrong at r, r=floor(epsilon log2 u).
+MX1/RTD1: for each chosen baseline and K<=ell-3, a two-source edit gives
+first wrong at K+1, with exact flip 1<->2, and first assigned seam already
+false. The following assigned receiver block stays true through the
+comparison. BISON supplies no specified first false assigned seam.
+The exact flip is an explicit refinement, not another arithmetic
+mechanism: native-cylinder selection can refine a wrong-lift condition
+by one additional dyadic bit when necessary. Do not lean on the flip
+alone as a major unoccupied prior gap.
+
+ASSIGNED TRUE JOINS:
+BISON12: only at least two false joins, no long assigned true block count.
+MX1/RTD1: exactly one newly false first seam; old designated false seams
+stay false; b=u/ell+O(1), true-join fraction 1-O(1/ell).
+
+DISTINCTNESS:
+BISON12: explicitly not claimed, no global collision selection is done.
+The three product parameters avoid a quadratic's roots, not all pairwise
+source collisions. Word primitivity is not source-state distinctness.
+MX1/RTD1: all u assigned phase sources pairwise distinct on the selected
+and surgically modified vector. Neither gives global terminal distinctness.
+
+R53:
+BISON12: no P_+/P_- balance estimate, no three-/two-coordinate signed
+selection, and no assertion of both R53.2 inequalities.
+Exact moment alone is a different weighted linear equation and does not
+provide displacement-sign compensation. Finite product divisibility is
+also insufficient to infer exact-product compensation. Classify R53 as
+UNPAID, not as disproved for every particular selected BISON vector.
+MX1/RTD1: P_+/P_-=1+o(1) proved using the retained unsigned mass scale, and
+both R53 necessary inequalities follow on the same vector.
+
+PAST / FULL PIN:
+BISON12: uniform h digits at EVERY assigned phase; a true independently
+capped h-1-step past at every center. No additional interior p+j guarantee
+because the assigned construction has no paid long true blocks. No full
+physical PIN avoidance selection and no coherent overlapping pasts.
+MX1/RTD1: p+j digits within each inherited block, p at the changed root and
+reserved singleton, separate p-1-step pasts at every center, zero occupied
+licensed full physical PINs. Global overlap still not paid.
+
+PRODUCT:
+BISON12: F!=0 and 3^(h+m)|F, paying m additional global ternary digits beyond
+the attached uniform h past precision. Three-value quadratic avoidance;
+product sign not selected.
+MX1/RTD1: nonzero product defect divisible by T=2*3^p, maintained under the
+two-source surgery; no additional independent product-digit lift. Product
+sign not supplied by the R6 construction.
+Neither pays exact integer product or full endpoint. BISON can have
+stronger product precision than what is separately stated at its uniform
+past depth; that distinction should be retained in the comparator.
+
+R7:
+BISON12 is in eta<1/u and supplies no R7 curvature/support theorem.
+RTD-R7-FB is in 1/u<=eta<6/u with M=Theta(u^2), retains the stronger
+same-vector joining/distinctness/R53 predicates, and proves positive exact
+product defect plus Theta(u) minimum positive-real repair support under a
+fixed small admission budget. IAHS-R7 supplies the entire curvature
+resource; our novelty claim remains this intersection and reparameterization.
+Do not import M<u^2 into BISON's upper-convergent domain.
+
+6. RECOMMENDED ROOT INTEGRATION AND NEXT MISSING IMPLICATION
+
+The strongest-prior paragraph should explicitly name BISON15/12 and its
+remote blob, report its public pending status at the read cutoff, and say
+that its proved construction already covers all-word canonical-root
+selected-phase first loss with moment/caps/pasts/finite product digits.
+
+Retain as the narrower RTD1 conjunction:
+a deliberately false FIRST assigned seam followed by a paid true receiver
+block, exact prescribed internal loss, global distinctness, density-one
+true assigned joins, interior precision/full-PIN avoidance, and R53
+compensation on the same selected integer vector.
+The R7 linear-support intersection is the stronger surviving additional
+result. All-word coverage and stronger independent ternary product lifting
+remain advantages of BISON's different, weaker-joining construction.
+No single theorem dominates the other on all predicates.
+
+The next missing implication for BOTH lines is not a further evaluation
+of the complete endpoint. One needs exact ordinary product together with
+a shared true indexed genealogy on the same word/root assignment, with
+control of the union over other outside histories and words. A genuine
+cycle's exact root cannot inherit the synthetically chosen root failure
+merely because these deliberately nonclosing roots fail. Conversely,
+BISON's separately attained long/loss branches do not supply two outcomes
+of one actual root or one common outside assignment.
+
+FINAL DISPOSITION: internally accept the exact scoped ROOTLOSS1 proof;
+adopt it as substantive overlapping prior; restrict every claim of global
+distinctness, R53, sparse false seams, full PIN avoidance, exact product,
+or cycle coverage; retain external review-pending status at the pinned
+board cutoff. Existing OTBS1 advisory files remain frozen.
+
