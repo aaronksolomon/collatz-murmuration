@@ -1,0 +1,342 @@
+# NN03 — the actual short successor and a stopped-continuation language limit
+
+**Derivation:** internal `all_length` assistant supporting MAPLE5. No additional FR05 participant identity is claimed.  
+**Status:** new analytic conditional lemmas and a precisely scoped method limit; independent review pending. This note is separate from the frozen, independently accepted all-length compensation theorem and its close-phase strengthening. It supplies no new compensated count, selected-length exclusion, or occupied-weight upper below a target.
+
+## 1. Sources, one actual target, and the question being tested
+
+The direct strongest-prior check is [PINE5/13](https://github.com/aaronksolomon/Collatz_Project/blob/6c0da3d98a7cc16e5c764e8ce4d67e2844e8a365/docs/research/integer-admissibility/coordination/rounds/fr05/2026-10-18-fr05-PINE5-13-work.md), exact file blob `5913cabbe7540d2cb79c5aa8e143be86bee5f088`. At that pin PINE5 explicitly marks its source-to-image run-lift and conditional compensation fork **author-checked, independent semantic review pending**. That status is not silently upgraded here.
+
+Other exact source pins are:
+
+| Source | Exact blob and scope used |
+| --- | --- |
+| Adopted FR04 results | `7a71a7c90c2973d10769afacb71fe3ffbb05c642`: canonical row, C3 clock and height identities, C6 strict cells, R7 prefix cylinder, R9 small residues. The local materialization has one extra terminal LF. |
+| Frozen MAPLE5/01 | `48cd258914c22f7998596804b52c6d471ec86954`: M8's original danger-source subset and M15's independent word/band/height ceiling-expression limit. |
+| OAK5/02 | `bd8998891e315f6c9039e3ce35ef4ad36224ea90`: R2.1 ordinary-odd-terminal prefix cylinder; R3 phase-interval prefix capture is also a relevant prior, not a new invariant here. |
+
+Fix **one hypothetical genuine least-odd-period cycle**, its one licensed numerical root/head, and its **one actual original ARR-selected** length $\ell\in\{10,\ldots,18\}$. Keep its entire original source set $\mathcal A_\ell$ and actual source weights. The current accepted compensation theorem already covers this original range; this note asks whether PINE5's new successor information supplies a further admission bound.
+
+Use the canonical notation
+
+```math
+u=137528045312,\qquad z=80448749305,\qquad
+\frac12<\frac zu<\frac35,
+\qquad
+\Lambda=1+\delta,\qquad
+\lambda=\log_2\Lambda,\qquad 0<u\lambda<\frac14,
+\tag{SCB.1}
+```
+
+with $2^{71}+3\le x<2^{75}$ and $F=145893750/17$. The ratio bounds in (SCB.1) are immediate exact comparisons $u<2z$ and $5z<3u$; no numerical logarithm or trajectory computation is used.
+
+At phase $t$, write $q_t=[tz]_u$, canonical height $L_t$, $A_t=2^{L_t+q_t/u}\Lambda^{-t/u}$, and $X_t=A_t(x+P_t)$. For actual nonroot phases $0<P_t<\delta x$ and $w_t=(\Lambda A_t)^{-1}<2^{-L_t}$.
+
+Let $\mathcal D_\ell$ be precisely the original dangerous subset used by MAPLE-M8 and PINE5/13: the **same actual selected sources** with aggregate $(R,G)=(41,24)$ and phase in a top open $a$-strip of one of the thirty-eight maximal original strict cells. Put
+
+```math
+a=414308493,\quad b=2274365983,\quad d=a+b=2688674476,
+\qquad
+q_s\in(c+b,c+d).
+\tag{SCB.2}
+```
+
+The true first reset image is $v=s+41$. Since $41z=24u-b$, its actual phase and height are
+
+```math
+q_v=q_s-b\in(c,c+a),\qquad L_v=L_s=h\in\{0,\ldots,9\}.
+\tag{SCB.3}
+```
+
+In particular $q_v>0$ and $v<u$: this image is not the terminal root. It is an actual reset start with $X_v\equiv3\bmod4$. Its true next one-run is $r^+=\nu_2(X_v+1)-1\ge1$.
+
+We retain PINE5's split
+
+```math
+\mathcal D_\ell^{\rm lift}=\{s\in\mathcal D_\ell:r^+\ge h+9\},
+\qquad
+\mathcal D_\ell^{\rm short}=\{s\in\mathcal D_\ell:1\le r^+\le h+8\}.
+\tag{SCB.4}
+```
+
+There are exactly
+
+```math
+N_\ell=\binom{23}{\ell-1}
+\tag{SCB.5}
+```
+
+complete $(41,24)$ source words at this selected length: $r=41-\ell$, $Q=24-\ell$, and the tail surplus is a weak composition of $Q$ into $\ell$ parts. All these are formal words from the one original selection; counting them does not assert that all are attained or allow a separate root per word.
+
+## 2. A restriction on the entire actual short successor packet
+
+Take $s\in\mathcal D_\ell^{\rm short}$ and its actual image $v$. Let the **whole next actual reset packet**, starting at $v$, have parameters
+
+```math
+r'=r^+,\qquad \ell'\ge1,\qquad Q'\ge0,\qquad
+R'=r'+\ell',\qquad G'=\ell'+Q'.
+\tag{SCB.6}
+```
+
+This is the actual following packet on the same orbit. Neither its tail length nor its surplus is chosen independently. The original root is a reset start, so its first following reset endpoint occurs at or before the terminal root; the canonical height formula applies at that endpoint, including equality with phase $u$.
+
+Nonnegative endpoint height gives
+
+```math
+G'\le h+\left\lfloor\frac{q_v+R'z}{u}\right\rfloor
+<h+1+\frac35R'.
+\tag{SCB.7}
+```
+
+Also $G'\ge\ell'=R'-r'$ and $r'\le h+8$. Consequently
+
+```math
+\frac25R'<h+r'+1\le2h+9,
+\qquad
+\boxed{R'\le5h+22\le67.}
+\tag{SCB.8}
+```
+
+The strict inequality is retained before taking the integer bound: $R'<5h+45/2$, and $R'$ is an integer. Thus this **entire actual successor** lies inside R9's $R\le91$ residue range. There is no assumed height or surplus on an independently selected future.
+
+The two small resonance aggregates now have a sharp restriction.
+
+* A successor $(R',G')=(53,31)$ is impossible. Since $\ell'\le G'=31$, it would require $r'=53-\ell'\ge22$, whereas $r'\le h+8\le17$.
+* A successor $(R',G')=(41,24)$ requires $r'=41-\ell'\ge17$. All inequalities can hold only with
+  $h=9$, $r'=17$, $\ell'=24$, and $Q'=0$.
+
+Thus
+
+```math
+\boxed{
+\begin{aligned}
+(R',G')&\ne(53,31),\\
+(R',G')=(41,24)
+&\Longrightarrow (h,r',\ell',Q')=(9,17,24,0).
+\end{aligned}}
+\tag{SCB.9}
+```
+
+This is a restriction on a **successor aggregate**, not a proof that the image belongs to the original selected $\mathcal A_\ell$. For the range $\ell=10,\ldots,18$, the possible exceptional successor in the second line even has a different tail length, $24$.
+
+Nor does (SCB.9) eliminate all successors. For example, the true-valued word $(1,2)$ has $r'=1$, $\ell'=1$, $Q'=0$ and $(R',G')=(2,1)$. It is compatible with a short next run and with nonnegative canonical height at every initial $h\ge0$ and every $q_v$: its first-step height increment is nonnegative, and after both steps the height is
+
+```math
+h+\left\lfloor\frac{q_v+2z}{u}\right\rfloor-1\ge h,
+\tag{SCB.10}
+```
+
+because $2z>u$. Its ordinary odd cylinder is nonempty and has positive integer representatives. This example asserts local valuation/canonical-height compatibility; it does **not** assert that a representative is admitted by a specified licensed root, incoming history, ARR selection, or closing cycle.
+
+The aggregate restriction is therefore useful conditional information, but it leaves ordinary nonexceptional packet types available. It is not an occupancy upper and needs no new compensation-count corollary.
+
+## 3. What the continuation capture actually prices
+
+For a genuine nonroot source at height $h$, the original canonical bounds give the sharper source octave
+
+```math
+x2^h<X_s<x2^{h+1}.
+\tag{SCB.11}
+```
+
+For completeness, $q_s\ge1$ and $s\lambda/u<\lambda<1/(4u)$ imply $A_s>2^h$, proving the lower bound. For the upper bound use $x+P_s<\Lambda x$ and
+
+```math
+\frac{q_s}{u}+\left(1-\frac su\right)\lambda
+<1-\frac1u+\lambda
+<1.
+```
+
+The width of the common octave at this fixed $h$ and **the same numerical root** is therefore $2^h x<2^{h+75}$.
+
+Every complete $(41,24)$ source word $g$ has total exponent $65$. Set
+
+```math
+H_h=h+9.
+\tag{SCB.12}
+```
+
+Follow the same source's actual future from its reset image, stopping at the first ordinary odd state for which the additional exponent total $p_m$ satisfies $p_m\ge H_h$.
+
+The true periodic lift is used if this short prefix passes the root seam. The ordinary odd cylinder remains valid there, and the actual periodic canonical heights remain nonnegative. Formal language codes below do not acquire a terminal-seam equality merely from their nonnegative-height check. Its true positive exponent word $\mathbf f=(f_1,\ldots,f_m)$ obeys
+
+```math
+f_1=1,\quad f_j\ge1,\quad
+p_{m-1}<H_h\le p_m,\qquad p_j=\sum_{i=1}^j f_i.
+\tag{SCB.13}
+```
+
+The concatenated prefix $g\mathbf f$ has total exponent $65+p_m\ge h+74$. The inherited ordinary-odd-terminal cylinder therefore fixes the source modulo $2^{65+p_m+1}\ge2^{h+75}$. Its modulus exceeds the width in (SCB.11), so one such code has **at most one actual source integer** at that height in the common root octave. Least odd period then gives at most one actual source phase per code. This is the same cylinder-and-width mechanism used by OAK5-R2 and PINE5-SR.12–15.
+
+The long-run branch $r^+\ge H_h$ has the single stopped prefix $1^{H_h}$. Pricing that code once at each actual height gives PINE5's cap
+$N_\ell\sum_{h=0}^9 2^{-h}=(1023/512)N_\ell$.
+The question is what happens when **all actual short-run continuations are restored**.
+
+Write $\mathcal U_{\rm loc}^{\rm short}$ for the part of the allowance (SCB.15) whose stopped code records its first non-one exponent, and hence the exact initial one-run. The unique all-one stopped word at each height is its long-run complement.
+
+Here is the exact independent-code allowance tested in this note. At each $h$, let $\mathcal C_h^{\rm loc}$ contain all first-threshold words (SCB.13) that satisfy the local nonnegative canonical-height condition for at least one allowed image phase $q_v$ in (SCB.3):
+
+```math
+h+j+\left\lfloor\frac{q_v+jz}{u}\right\rfloor-p_j\ge0
+\quad(1\le j\le m).
+\tag{SCB.14}
+```
+
+It includes both long and short runs, retains the exact positive integer valuation word and its canonical height language, and then charges $2^{-h}$ for each captured code. It does **not** yet reconstruct and test that code's source integer at the exact root/phase/head/ARR interface.
+
+The language is finite: $m\le H_h$ by first crossing, while (SCB.14), $q_v<u$ and $z<u$ give $p_m\le h+2m\le h+2H_h$. Its full independent-code price is
+
+```math
+\mathcal U_{\rm loc}(\ell)
+:=
+N_\ell\sum_{h=0}^9 2^{-h}\#\mathcal C_h^{\rm loc}.
+\tag{SCB.15}
+```
+
+This is a safe containing-code allowance for the **whole same actual** $\mathcal D_\ell$, not just its long-run part: every genuine source supplies its own actual stopped continuation and passes (SCB.14). The common-root octave injection just proved supports the one-source-per-code price. All original root/head/ARR/incoming/floor/terminal gates remain in the covered genuine target; the formal language may overcount codes that fail those gates.
+
+In particular, (SCB.15) does not attach separately chosen futures to an actual fixed source. For a genuine source the future is deterministic. The independent sum is an upper-bound relaxation over its possible code labels, not a simultaneous-witness construction. Exact source-interval admission, finer phase/clock admission and more accurate code weights would be further restrictions on this declared allowance, not consequences already priced in it.
+
+## 4. Many short-run codes survive the full local height language
+
+For each of the three **actual height strata** $h=7,8,9$, consider the following explicit sublanguage:
+
+* the first exponent is $f_1=1$;
+* every later exponent is one of $1,2,3$;
+* the total exponent is exactly $H_h=h+9$;
+* the all-one word is removed.
+
+Every such word stops at the first threshold crossing, because all exponents are positive and its final total is exactly $H_h$. Removing the all-one word forces a first exponent at least two somewhere in the word. The actual initial one-run is consequently well defined and satisfies
+
+```math
+1\le r^+\le H_h-2=h+7<h+9.
+\tag{SCB.16}
+```
+
+Thus these are all in PINE5's **short** branch. There is no long-run source hidden in this lower count.
+
+The canonical-height condition holds for **every** $q_v\in[0,u)$, not just a favorable phase. At any prefix of $j$ steps,
+
+```math
+p_j\le\min(3j-2,H_h),\qquad
+\left\lfloor\frac{q_v+jz}{u}\right\rfloor\ge\lfloor j/2\rfloor.
+\tag{SCB.17}
+```
+
+The second inequality follows from $z/u>1/2$ and $q_v\ge0$.
+
+For $1\le j\le5$, the largest value of
+$2j-\lfloor j/2\rfloor-2$ is $6$. Hence
+$3j-2\le h+j+\lfloor j/2\rfloor$ for $h\ge7$.
+For $j\ge6$, use $p_j\le H_h=h+9$ and
+$j+\lfloor j/2\rfloor\ge9$.
+Together these prove (SCB.14) at **every retained step**, including the ordinary terminal state.
+
+The original $(41,24)$ packet causes no missing local height check. Starting from the same top-band source phase, its one-run has nonnegative height increments; its exponents at least two then have nonpositive height increments; and (SCB.3) says it finishes at its starting height $h$. Thus all heights throughout that complete original packet are at least $h$. Appending one of the words above gives a full locally nonnegative height history through the captured prefix.
+
+Every finite positive exponent word here has its ordinary odd cylinder, and distinct zero-overshoot words give distinct source residues modulo $2^{h+75}$. Indeed their total exponent is the same; neither is a proper prefix of another; and two different true valuation words cannot occur from the same positive integer. Appending to a fixed $g$ preserves this separation. This is a statement about distinct code cylinders. It is **not** a statement that each cylinder has a representative admitted by the common bounded root and the original phase, head, floor, ARR or terminal conditions.
+
+The language calculation therefore restores a real short first run, the entire specified finite positive valuation word, and all its local canonical-height inequalities. It does not replace those word data by an independently assigned run length.
+
+## 5. Exact paper recurrence and the nonclosing allowance
+
+Let $T_n$ count ordered compositions of $n$ with parts in $\{1,2,3\}$, with
+
+```math
+T_0=1,\quad T_n=0\ (n<0),\qquad
+T_n=T_{n-1}+T_{n-2}+T_{n-3}\quad(n\ge1).
+\tag{SCB.18}
+```
+
+The recurrence is a partition by the last part, so it is an exact algebraic count of the declared language. After the first exponent $1$ there remain $H_h-1=h+8$ exponent units. Removing the unique all-one composition leaves $T_{h+8}-1$ short codes.
+
+The needed recurrence values follow by ordinary paper addition:
+
+```math
+\begin{aligned}
+(T_0,\ldots,T_5)&=(1,1,2,4,7,13),\\
+(T_6,\ldots,T_{11})&=(24,44,81,149,274,504),\\
+(T_{12},\ldots,T_{17})&=(927,1705,3136,5768,10609,19513).
+\end{aligned}
+\tag{SCB.19}
+```
+
+In particular the following part of (SCB.15) is already present:
+
+| Height $h$ | $H_h$ | Short zero-overshoot code count | Contribution with denominator $512$ |
+| --- | ---: | ---: | ---: |
+| $7$ | $16$ | $T_{15}-1=5767$ | $4\cdot5767=23068$ |
+| $8$ | $17$ | $T_{16}-1=10608$ | $2\cdot10608=21216$ |
+| $9$ | $18$ | $T_{17}-1=19512$ | $19512$ |
+
+Therefore **even the short part** of the declared independent-code price obeys
+
+```math
+\boxed{
+\mathcal U_{\rm loc}^{\rm short}(\ell)
+\ge
+\frac{23068+21216+19512}{512}N_\ell
+=
+\frac{15949}{128}\binom{23}{\ell-1}.}
+\tag{SCB.20}
+```
+
+The omitted heights, other short-run prefixes, overshooting prefixes and the long-run branch only add nonnegative terms to this particular expression.
+
+For $\ell=10,\ldots,18$, binomial unimodality and symmetry give
+$N_\ell\ge N_{18}=\binom{23}{17}=100947$. Hence
+
+```math
+\mathcal U_{\rm loc}(\ell)
+\ge \mathcal U_{\rm loc}^{\rm short}(\ell)
+\ge
+\frac{15949\cdot100947}{128}
+=
+\frac{1610003703}{128}
+>
+\frac{145893750}{17}=F.
+\tag{SCB.21}
+```
+
+The exact positive cross-product difference is
+
+```math
+\frac{1610003703}{128}-\frac{145893750}{17}
+=
+\frac{8695662951}{2176}>0.
+\tag{SCB.22}
+```
+
+Thus **this** restored all-branch independent-code allowance cannot prove a positive subtraction from the fixed $F$ source lower, even before paying a clock trim or matching-span charge. It also cannot, through this allowance alone, certify PINE5's stated small short-mass thresholds.
+
+Equations (SCB.20–22) are lower bounds on a specified **upper-bound expression**, not lower bounds on the actual deleted mass $W(\mathcal D_\ell)$, the actual short mass, or a simultaneously attained source repertoire. A cycle might admit far fewer of these formal cylinders, or none. No finite-cylinder false-positive census, exact-root test or numerical word inventory was run.
+
+The comparison is deliberately with the fixed $F$ baseline. The direct FR03-C7 source lower is stronger and depends on the same actual $x$. This note does **not** prove that (SCB.15), an improvement of it, or a different architecture fails against every such root-dependent lower.
+
+## 6. Strongest-prior comparison and the surviving admission question
+
+**PINE5/13 has a useful positive conditional cap.** Its long-next-run cap prices one continuation per full source word and actual height. The new restriction (SCB.8–9) concerns the other branch's **entire actual next packet**, and (SCB.20) explains what happens to a specified capture-code sum when many short continuations are restored. The long branch and the short branch are the two parts of the same original source set; neither is a new source population to add.
+
+**The older M15 limit has a different declared expression.** M15 bounds below an independent price over every original word, all thirty-eight phase bands and all ten heights, even as geometric widths shrink. Here the prefix itself is longer, it has an actual short initial one-run, the full finite exponent word is retained, and all its local canonical-height inequalities are imposed. The lower count uses only heights seven through nine and does not multiply by the thirty-eight bands. It is a separate failure test for the continuation-language refinement, not a replacement for M15 or a universal restriction on correlated proofs.
+
+**No new congruence or clock resource is claimed.** Source capture is the existing ordinary odd-prefix cylinder plus the existing common-root octave width. The height restriction is the canonical prefix identity. The allowance charges each of its retained code labels once; it does not charge a second conservation law or use independent source/root witnesses to assert actual occupancy.
+
+**The source-integer admission remains the decisive omitted step.** A captured code determines at most one possible integer in the common height octave. To improve on (SCB.20), a further argument could test that integer's exact root/phase/height clock window, its actual incoming54 and root/head attachment, the original ARR constraints, genuine physical floor, the terminal seam, or compatibility with other records on the same path. Codes rejected by such a joint test must be removed using that proved test, not by assuming an average fraction of formal cylinders is attained.
+
+This note does not bound the effect of those additional gates. In particular, it neither proves a positive actual root/phase admission family nor proves that enough of its formal codes survive to force target-scale occupancy. It preserves the distinction between an actual successor restriction, a formal locally admissible code, and a code admitted by one full genuine cycle.
+
+The accepted all-length compensated matching and its close-phase strengthening remain separate necessary consequences. Their existence is compatible with both branches of PINE5's partition. Neither larger drift nor the failure of the current continuation price supplies the missing common-root capacity upper.
+
+## 7. Review and execution record
+
+Independent review should check:
+
+1. The actual image relation (SCB.3), the endpoint-height inequality (SCB.7), the strict integer bound (SCB.8), and the complete list of possibilities in (SCB.9).
+2. Capture at total exponent $h+74$ uses the ordinary odd-terminal modulus $2^{h+75}$ and the width of the **same** root's height octave.
+3. Every actual dangerous source maps into the complete first-threshold language; the priced future is its true future, while formal unadmitted labels are only an upper relaxation.
+4. The first-exponent-one, non-all-one language lies in the short branch and satisfies every local canonical-height inequality for heights seven through nine.
+5. The recurrence, weighted addition and exact comparison with $F$; no claim about actual attained mass or all root-dependent source lowers is inferred.
+6. The precise omissions of source-integer/phase/head/ARR/physical/terminal admission in the formal language price.
+
+Only source reading, document preparation and byte hashing were executed. All displayed counts and inequalities are analytic paper derivations; no trajectory or root search, census, parameter sweep, logarithm computation, Lean work, or research-code execution was performed. Independent review is pending on the exact bytes of this note.
+
