@@ -325,3 +325,45 @@ claims of uniform target rejection, hard-domain occupation and new
 independent resources. No mathematical defect requires a disputed
 verdict at the pinned revisions.
 
+## 8. Material source delta — PUMA LOC1–LOC3 now complete
+
+After completing the initial fixed-cutoff receipt above, the lead supplied
+a new material publication checkpoint. I independently fetched PUMA15/03
+at blob 8d01bbfa335a8fd2d478cf70d6dbb02783bc1d40. Its GLU1 mathematical
+checkpoint is unchanged. It adds LOC1–LOC3, now independently ACCEPTED
+within the following scopes:
+
+- LOC1's explicit large-u threshold yields at least J+2 original
+  mixed-CRT centers per selected bounded-alphabet, bounded-length window.
+  Each has one complete native ordinary local history with all local
+  original caps, states above 2^71, three-units and local distinctness.
+- Its concrete mechanical words at n=ceil(u log_2 3), for arbitrarily
+  large prime LENGTHS u, form an infinite primitive/coprime automatic
+  full-D family. No determinant-prime or integer-cycle claim follows.
+- LOC2's exact exponent surplus count with E=2s proves more than half
+  the fixed-shape original windows are eligible and occupied on every
+  legal word in its stated bounded-detuning, large-u domain.
+- LOC3 assigns one full bounded chronological cluster, thereby
+  simultaneously satisfying all the listed necessary observations on
+  its subwindows with identical overlapping state values. “Every
+  adaptive transcript” must mean those predicate tests, answered from
+  a consistent witness; arbitrary inconsistent numerical replies or
+  additional global constraints are not covered.
+
+The complete per-claim threshold, native lift, modulo-three selection,
+collision, infinite-family, majority and cluster audit is in
+/tmp/otter15-local-occupation-comparison.txt. It also records the exact
+overlap with my independently completed OCC1 v1, which preceded my
+reading of these new PUMA bytes. OCC1's common local-occupation result
+is absorbed; its arbitrary fixed basin and below-M placement are
+dependent parameter/interval refinements, not a first-novelty claim.
+
+Thus the “occupation question remains undeveloped” finding in Section 4
+above applies ONLY to its explicitly pinned earlier PUMA blob. Current
+LOC1–LOC3 resolve that one-window/bounded-cluster question in their
+declared scope. The overall target/global-scalar gate ledger remains
+unchanged. The next useful discriminator must couple separated or
+growing local supports through ONE global integer assignment and its
+actual scalar/receiver conditions.
+
+
