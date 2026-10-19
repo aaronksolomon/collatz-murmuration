@@ -1,0 +1,218 @@
+OTBS2 — BOUNDED SOURCE-DELTA REVIEW OF HERON15/02
+2026-10-19 UTC; internal advisory to OTTER15B
+
+Reviewer: internal support OTBS2, /root/orthogonal_arithmetic.
+Scope: the actual-return RT theorem and incoming refinement, the NR/RR
+prior-absorption statement, reference/basin/indexing guards, and the status
+of the later polynomial alternative. This is one finite source review;
+no later revision was chased, no old receipt or owned work was edited,
+and no research computation, trajectory generator, or Lean was run.
+
+EXACT SOURCE
+
+Repository: aaronksolomon/Collatz_Project.
+Path: docs/research/integer-admissibility/coordination/rounds/cr15/
+2026-10-18-cr15-HERON15-02-work.md.
+Authoritative remote Git blob:
+28dacd4507f92922a25aae0e5a7638e57c9b668e.
+
+The reviewer fetched that exact blob by SHA and read sections 3--7.1,
+with the opening status and authorship/intake material for context.
+The local file's unmodified bytes independently hash to this same Git
+blob; no final-LF normalization was needed. The file ends after the
+section 7.1 announcement of the polynomial alternative (615 local lines).
+
+DISPOSITION
+
+RT.1--RT.4: ACCEPT at the exact conditional actual-orbit domain below.
+There is no off-by-one error in the next-turn first-loss index.
+The zero-return reference branch and the separate lower-basin requirement
+are essential and are correctly retained in the source.
+
+NR/RR: ACCEPT as concurrent weaker presentations of the already available
+UFLOSS nearest-root and root-repair consequences. Their section 7.1
+reduced-denominator uptake is correct and explicitly absorbs the route
+into the lead's stronger prior. No separate arithmetic resource or new
+target-coverage claim should be assigned to NR/RR.
+
+Polynomial/resultant alternative: ANNOUNCED ONLY at this source pin.
+No theorem, full classification proof, or attained ordinary adversary for
+that later branch is supplied in the reviewed file. It is not an accepted
+alternative result merely because the opening and closing prose name it.
+
+1. EXACT DOMAIN OF THE RETURN STATEMENT
+
+The word has u>=2 positive exponents with n=sum e_j and D=2^n-3^u>0.
+It is canonically legal: E_j<=m_j=floor(jn/u), with L_j=m_j-E_j>=0.
+The rational periodic reference q, mechanical M=rho_m/D, and original
+caps U_j=2^(L_j+1)M are kept fixed. No height ceiling, exponent ceiling,
+upper detuning bound, coprimality of (u,n), or determinant primality is
+used for RT.
+
+The root must be a positive odd ORDINARY integer with 0<x_0<=M that
+ACTUALLY follows all u original exponents. Its first turn is one genuine
+integer path, including the ordinary odd output x_u. This premise cannot
+be obtained by reading separately assigned native sources, by imposing
+moment or product, or by combining local past witnesses. In particular
+UF2 and IAHS-R6 do not supply it merely through their assigned vectors.
+
+2. RETURN SIZE AND THE CLOSING BRANCH
+
+For A=Dx_0-rho_0 and c=3^u/2^n in (0,1), the true full-turn affine
+identity is
+x_u=q_0+c(x_0-q_0),
+Delta=x_u-x_0=-(1-c)(x_0-q_0)=-A/2^n.
+
+Since x_0,q_0 lie in (0,M], their convex combination x_u also lies
+in (0,M]. Their distance is strictly less than M, even though the
+upper endpoint M is allowed. Therefore
+|Delta|<(1-c)M=rho_m/2^n=:B_0.
+Both actual endpoints are odd integers, so Delta is an EVEN integer.
+
+For every 0<=j<u,
+3^(u-1-j)2^m_j/2^n <= (1/3)2^[-eta(1-j/u)] < 1/3.
+Summing proves B_0<u/3 uniformly for every eta>0. This is the
+inherited mechanical numerator budget in return-displacement variables.
+
+Delta=0 is equivalent to A=0 and x_0=q_0. Under the actual full-turn
+premise it is already a closing positive integer itinerary; conversely
+an ordinary reference root supplies that itinerary by the native
+classes. No least-period conclusion is asserted. This is the surviving
+endpoint branch, not an error term that can be removed by an inequality.
+
+3. EXACT NEXT-TURN FIRST-LOSS INDEX
+
+Assume Delta!=0 and set p=nu_2(Delta)>=1. Compare the actual starts
+x_0 and x_u against the already attained first-turn native path. The
+second-turn start follows the next j prescribed exponents exactly when
+2^(E_j+1) divides Delta, equivalently E_j<p.
+
+Thus the first wrong next-turn exponent has ONE-BASED index
+h=min{j>=1:E_j>=p}.
+Its source is next-turn phase h-1, and exactly h-1 additional prescribed
+exponents were correctly followed. Equivalently
+E_(h-1)<p<=E_h.
+This confirms both the strict threshold and the index in RT.2.
+
+The same conclusion follows directly from the rational defect of the
+returned root: Dx_u-rho_0=3^u A/2^n, whose binary valuation is p.
+There is no missing extra terminal-oddness digit: it is precisely the
+strict inequality E_j<p above.
+
+Since every exponent is at least one, E_j>=j and h<=p. Also
+2^p<=|Delta|<B_0<u/3,
+so p<log2 B_0<log2(u/3). Consequently
+h<=ceil(log2(u/3))-1.
+This guarantees the loss is within the next turn. For u<=6 a nonzero
+even return would have magnitude at least two but strictly less than
+u/3<=2, so only the closing branch can occur under the full-turn premise.
+
+4. ORIGINAL UPPER CAPS AND THE SEPARATE BASIN GUARD
+
+The inherited ROOTENV/CAP.1 comparison applies to every positive prescribed
+affine prefix from a licensed root. Because the actual return x_u is
+again in (0,M], every still-matching next-turn state, including the source
+of the first wrong exponent, stays below its OWN original phase cap.
+No upper-cap claim after the changed actual exponent is licensed.
+
+A lower basin bound is not implied by x_0>0 or by these upper caps.
+During the matching next-turn prefix the exact relation is
+x_(u+j)=x_j+(3^j/2^E_j)Delta.
+
+If Delta>0, the second-turn state exceeds its first-turn counterpart;
+this preserves a lower basin threshold T only when the corresponding
+first-turn bound was already paid (or some other sufficient margin is
+proved). If Delta<0, the required and sufficient pointwise margin for
+that next-turn state to exceed T is
+x_j>T+(3^j/2^E_j)|Delta|.
+The source explicitly records this negative-return qualification.
+Accordingly RT forces an early outgoing-valuation departure, but without
+an independently paid basin margin it does not prove that exponent loss
+is the first failure among all forward gates.
+
+The small full-turn calibration in section 4.3 is expressly outside the
+hard-basin/UF2/R6 conjunction. This focused conditional-theorem receipt
+does not give that calibration any stronger admission status.
+
+5. JOINT INCOMING PIN REFINEMENT
+
+If the SAME actual root satisfies x_0=q_0 modulo 3^a, then 3^a divides
+A. Because Delta=-A/2^n is an ordinary integer and two is a unit modulo
+3^a, it follows that 3^a divides Delta. Together with its exact binary
+valuation this gives, in the nonzero branch,
+2^p*3^a <= |Delta| < B_0 < u/3.
+
+In particular 3^a>=u/6 excludes every nonzero return, so an attained
+licensed full native turn in that incoming class must close. It does not
+show that a first turn is attained, or exclude an ordinary reference root.
+The stated extension to any positive odd B already proved to divide the
+ACTUAL return is also correct. Such divisibility cannot be borrowed from
+a different assigned piece or from a formal return with no integer path.
+
+The source's section 7.1 reduced-denominator refinement also checks.
+For g=gcd(D,rho_0), g is prime to six and divides every numerator
+defect. With zeta=3^K, it is coprime to zeta; hence g*zeta divides
+the ordinary return whenever the same root has that incoming precision.
+Therefore
+2^p*g*zeta <= |Delta| < u/3,
+and a nonclosing licensed full turn requires zeta<u/(6g).
+This is exactly the lead's reduced-denominator root budget written using
+Delta; it is not an additional independent constraint to charge again.
+
+6. NR/RR PRIOR ABSORPTION AND REFERENCE EXCEPTION
+
+On u<n<2u, canonical legality forces e_0=1. The nearest lower class
+root has step 4*zeta and displacement at most that step. NR's value
+hypothesis kappa>T+4*zeta pays positivity and the below-reference basin
+comparison. Its estimates use D where UFLOSS can use D/g and the
+integer valuation bound involving floor(log2(D/g)). The statement that
+the UF2 root is unchanged across every parameter, so its actual first
+loss cannot be repaired by outside-coordinate edits, is the same
+already reviewed fixed-root UFLOSS consequence.
+
+The NR odd-step conversion is consistent: if the first wrong exponent
+has one-based index h_0 and the alphabet ceiling is E, then
+n-k>c and n-E_(h_0-1)<=E(u-h_0+1) give
+h_0<=u-floor(c/E). Its displayed maximum with zero handles the weak
+small-bound cases. No off-by-one correction is required.
+
+RR's nonclosing full-turn displacement lower bound follows from
+2^(n+1)*zeta dividing the nonzero ordinary defect. Triangle comparison
+with the nearest-lower root gives the displayed cell count; inserting g
+gives the lead's stronger reduced-denominator version. If q_0 is itself
+ordinary, its greatest strictly lower member in that same progression
+is exactly 4*zeta below it, so the ordinary closing reference is one
+cell away. This preserves the endpoint exception.
+
+That one-cell statement concerns the displayed root/itinerary domain.
+It does not claim that moving the root preserves an old broken vector's
+moment, product, other assigned values or every stricter construction
+predicate. The source explicitly says these must be rechecked.
+
+The source's own prepublication uptake accurately labels NR/RR as weaker
+concurrent presentations of UFLOSS. RT.2 is a useful explicit next-turn
+reading of the same defect and native-cylinder budget. It should not be
+listed as a new independent carry, product or endpoint resource.
+
+7. PROOF STATUS OF THE LATER ALTERNATIVE AND FINAL DISPOSITION
+
+At the exact reviewed blob, the opening introduces an intended arithmetic
+classification of variable-outside repairs; section 2 names a polynomial
+branch for later review; section 7 calls it a serious alternative being
+checked; and section 7.1 says the active alternative moves to polynomial
+resultants and ordinary native boundary families. No resulting theorem,
+classification formulas with proof, or attained ordinary witness is then
+provided before the file ends. It is therefore an announced direction,
+not a proved or independently reviewed polynomial alternative at this pin.
+
+Final recommendation:
+  * ACCEPT RT.1--RT.4, with the actual completed-turn, licensed-root,
+    zero-return, original-phase and basin qualifications above.
+  * ACCEPT the section 7.1 g refinement as an inherited UFLOSS corollary.
+  * ABSORB NR/RR into the stronger lead UFLOSS route; retain the cheap
+    ordinary-reference closing branch and do not infer target exclusion.
+  * RECORD the polynomial/resultant branch as announced and unproved
+    in this exact source; no additional result supplied here.
+
+No assigned scalar family was substituted for the actual full-turn premise,
+no closing reference was removed, and no subsequent source update was used.
