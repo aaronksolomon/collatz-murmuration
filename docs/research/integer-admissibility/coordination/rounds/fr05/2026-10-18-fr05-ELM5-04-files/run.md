@@ -71,3 +71,25 @@ C_k=\sum_{i<k}3^{k-1-i}2^{P_i}.
 This is the *odd-terminal* cylinder; it preserves each exact exponent in the prefix. Enumerate **only the arithmetic residues for the 51 or 52 prefixes**, not the original roots. Determine whether any representative lies in the actual licensed canonical-root band \([2^{71}+3,2^{75})\), and report the largest feasible prefix and first empty prefix. For r24 this root-band comparison is a *hypothetical phase-zero root test*, since the L2 word g24 occurs at interior sources; separately report its conservative height-zero source band \((0,2^{76})\), without equating them.
 
 Discriminating branches: a prefix becomes impossible before the packet final edge; then report its first \(k\) and source-band guard. Or the entire valuation word is root-feasible but the **extra reset marker** is impossible; then identify the latter as the first unmet condition. Or a root-band prefix survives all; retain the exact residue and first omitted downstream attachment. Explicitly separate the first **uniform loss for the bounded root class** from any actual fixed-root first differing valuation. No more than 52 prefixes per word; Python3 integer arithmetic only, no Lean.
+
+## Outcome B — exact bounded-root first valuation loss
+
+Environment: Python 3 exact integers only. Calculated all 51/52 prefixes of the two **already specified** words using the recurrence \(C_{k+1}=3C_k+2^{P_k}\), \(P_{k+1}=P_k+e_k\), and a modular inverse modulo \(2^{P_k+1}\). For an interval \([L,H)\) the first possible representative of residue \(c\bmod M\) is \(L+((c-L)\bmod M)\); it is admitted iff that integer is below \(H\). This is not enumeration over roots.
+
+For the actual first L2 packet \(r=25\) at \(s_0=0\), on the **necessary** root band \([2^{71}+3,2^{75})\):
+
+| Prefix \(k\) | Cumulative exponent \(P_k\) | Unique residue \(c^{(k)}\pmod{2^{P_k+1}}\) | Number of admitted roots |
+|---:|---:|---:|---:|
+| 48 | 71 | 4297579897686039986175 | 8 |
+| 49 | 73 | 9019946380555685199871 | 2 |
+| **50** | **75** | **65688344174991427764223** | **0** |
+| 51 | 77 | 141246207900905751183359 | 0 |
+| 52 | 82 | 3163560756937478687948799 | 0 |
+
+The two 49-step admissible candidates are \(9019946380555685199871\) and that number plus \(2^{74}\). The 50-step residue already exceeds \(2^{75}=37778931862957161709568\), and the modulus \(2^{76}\) also exceeds that upper; no root in the entire band follows 25 exponent-one edges and the next 25 exponent-two edges. At least one exact valuation disagrees by step50 for **every** root in the necessary numeric band. The direct 49-step accelerated simulation from the first candidate agrees with the first49 prescribed exponents. This latter check is a nonempty *necessary-root-band control*; it does not establish the 16 head-class or original ARR gates.
+
+For \(r=24\), the **hypothetical phase-zero root-band** 49-step residue is \(22974652536572818227199\) (one candidate), while its k50 residue \(60753584399529979936767\) already exceeds \(2^{75}\). The L2 occurrences of g24 are at **interior** height-zero phases, so this hypothetical root-band comparison is not a transfer to those occurrences.
+
+**Correction to preflight cap shorthand:** the general FR04 nonroot h0 upper is \(X_s<\Lambda 2^{76}\), not strictly \(2^{76}\). For *the special L2 constructed phases* one knows \(q_s/u<\beta<3/5\) and the genuine-cycle root band, which strengthens the source upper to \(X_s<\Lambda2^{3/5}2^{75}<2^{76}\); the last inequality follows from \(2^{3/5}<8/5\) and \(\Lambda<1+2^{-40}<5/4\). Under this L2-specific cap, r24's odd-terminal prefix first fails at k51 (last edge, exponent5), and r25's odd-terminal prefix first fails at k51 (penultimate exponent2). The complete reset-marker residue for both words is already far above \(2^{76}\). Neither statement applies to arbitrary height-zero sources outside the L2 phase window.
+
+**Scope and next action:** The earliest proved first loss for the **actual first** packet g25 is k50 even before requesting the final reset marker or any later packet. This is a *uniform root-band valuation admission failure*, not a detected first wrong valuation for one arbitrarily chosen root (which could diverge earlier), and not a theorem excluding other Q3 tail arrangements. The strongest repeat-width prior SPRUCE5-R1/ASH5-R1 gives an alternative later failure but is no longer the binding gate for this particular fixed g25 prototype.
