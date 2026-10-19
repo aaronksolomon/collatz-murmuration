@@ -1,0 +1,60 @@
+Standalone TP.25 evaluation: selected39/Y3/2/gate5/7; selected40/Y6/5/gate6/7
+Status: completed_exact_formula_evaluation
+Proof blob: c6b59f7585d7b2d728b26fc87c48a1281868181e
+Variable-root corollary blob: 2da0a651737a13620e7f77ea60f359c7e0c024ec
+Script SHA-256: 5bc3a996e288c6ca0f0c635580619398e690cf6474aa2bccd2c29390aef3db31
+M17 JSON input SHA-256: 74d3d0c5b82daae96afd078495cccf39485da0b1f928af161459243c62804348
+New JSON SHA-256: 2427407cfdfde95693e1c923e1af3e2ce7046cd4bae5e82cffcec8b74fa314df
+Progress/checkpoint file: root_pair_capacity.events.jsonl
+Completed compact stratum arrays: 940
+Completion requires this JSON/TXT, the matching final event and exit 0.
+
+Selected length 39
+Y = 3/2
+Gate tau/u <= 5/7
+M17 baseline B = 2119222744900746685/157174908928
+Whole TP.25 upper = 481016952935378557157/38507852687360
+Saving from M17 = 9548164518289267007/9626963171840
+alpha0 = 106367497058991174844416/11682311045130625
+Upper <= alpha0: False
+Necessary strict x upper = 147308928360043011873402223934665736192000/45474556425682324353
+Threshold / 2^71 = 1123877932434410185801713744618726625/819196781494166041736613659097956352
+Branches: {"baseline": 42, "joint": 340, "pair": 33, "tie": 55}
+Fixed-Y disposition: not_excluded_by_this_upper
+Frozen-branch a = 82216335280236551941/7701570537472
+Frozen-branch d = 1549764489/512
+U(Y) = a+d*kappa_Y: True
+2a+d = 93872214702602518183/3850785268736
+2alpha0 = 212734994117982349688832/11682311045130625
+2a+d <= 2alpha0: False
+Necessary quadratic coefficients [y^2,y,1] = 106367497058991174844416/11682311045130625, -413615238073537501433548323305059273/89972142554761749629697280000, -82216335280236551941/7701570537472
+Final disposition: not_excluded_by_either_preregistered_comparison
+All original licenses remain; no attained survivor is inferred from a nonfiring upper.
+
+Selected length 40
+Y = 6/5
+Gate tau/u <= 6/7
+M17 baseline B = 668989280491891193923/61612564299776
+Whole TP.25 upper = 6680645792823918546027/677738207297536
+Saving from M17 = 339118485162545942331/338869103648768
+alpha0 = 106367497058991174844416/11682311045130625
+Upper <= alpha0: False
+Necessary strict x upper = 426231846961765333549706921728899901440000/166740040227501855961
+Threshold / 2^71 = 26015127378037434909039729109429925625/24029772257162203890940667333540052992
+Branches: {"baseline": 22, "joint": 400, "pair": 21, "tie": 27}
+Fixed-Y disposition: not_excluded_by_this_upper
+Frozen-branch a = 512713741885038198753/61612564299776
+Frozen-branch d = 1441499413/512
+U(Y) = a+d*kappa_Y: True
+2a+d = 599446627892413062065/30806282149888
+2alpha0 = 212734994117982349688832/11682311045130625
+2a+d <= 2alpha0: False
+Necessary quadratic coefficients [y^2,y,1] = 106367497058991174844416/11682311045130625, -1462588262220527368899613413933719809/719777140438093997037578240000, -512713741885038198753/61612564299776
+Final disposition: not_excluded_by_either_preregistered_comparison
+All original licenses remain; no attained survivor is inferred from a nonfiring upper.
+
+All numerical decisions used exact integers and Fraction values.
+The JSON contains the schema and all 940 compact per-stratum branch/saving arrays.
+The affine pass reused those exact rows, chose A in ties, and made no inventory call.
+No further case, root sample, adaptive Y, or automatic follow-up evaluation was used.
+Runtime diagnostics: {"elapsed_wall_seconds_before_report": "0.152187", "peak_rss_kib_linux": 13184, "system_cpu_seconds": "0.024696", "user_cpu_seconds": "0.120560"}
