@@ -183,3 +183,82 @@ Disposition: scoped negative evidence for the simple global three-state
 common-vector extension. It does not prove that every height-two pressure
 argument fails, nor that a different state compression or target-specific
 selector cannot close the class.
+
+
+---
+
+## Preregistered finite ZR4 attachment sanity check
+
+Preregistered: 2026-10-18, America/Los_Angeles, after FUJI2/13 Entry 10 and
+before executing this check.
+
+Purpose: test only the finite combinatorial attachment used by candidate ZR4:
+open-arc localization, the temporal-span inequality, and the claim that any
+temporal indices entering the actual factor beyond the cleaned factor belong
+to the terminal bad component. This is **not** a full-\(D\) search, pressure
+calculation, threshold optimization, or evidence for asymptotic truth.
+
+### Declared finite domain
+
+Enumerate exactly:
+- \(3\le u\le8\);
+- \(1\le z<u\) with \(\gcd(u,z)=1\);
+- every rooted legal height vector
+  \[
+  L_0=L_u=0,\qquad L_t\ge0,\qquad
+  L_{t+1}\le L_t+a_t,
+  \]
+  where
+  \[
+  a_t=\lfloor(t+1)z/u\rfloor-\lfloor tz/u\rfloor;
+  \]
+- every physical factor length
+  \[
+  2\le b\le\min(6,n-1),\qquad n=u+z;
+  \]
+- every physical start outside the union \(B\) of open arcs of bad
+  components, with bad/good exactly as in FUJI2/12.
+
+No \(D>1\), integer-admission, cost, prime, or Wu--Wang condition is imposed:
+the checked statements are purely legal/coordinate claims.
+
+### Checks
+
+For every enumerated object:
+
+1. Construct the actual and cleaned physical words from
+   \(j_t=t+\lfloor tz/u\rfloor-L_t\). Verify they agree outside \(B\).
+2. Verify
+   \[
+   |B|\le3S_{\rm bad}.
+   \]
+3. Unwrap cyclic odd positions through one extra lap. For each selected start,
+   let \(m\) be the number of forward temporal transitions through the last
+   actual odd origin lying in the length-\(b\) factor, and \(k\) the number
+   of bad positive temporal sites among those \(m\) forward indices. Verify
+   \[
+   m<b+k+3.
+   \]
+4. Let \(m_{\rm clean}\) be the last temporal index whose cleaned odd origin
+   lies in the same physical factor. Verify that every forward temporal index
+   strictly after \(m_{\rm clean}\) and through \(m\) is bad support. This is
+   the terminal-component assertion used to avoid an unpriced cleaned
+   continuation.
+5. Independently enumerate the relaxed positive profiles of lengths
+   \(1\le\ell\le8\) satisfying
+   \[
+   L_1=1,\quad L_i>0,\quad L_{i+1}\le L_i+1
+   \]
+   and verify their counts equal the Catalan numbers \(C_\ell\).
+
+### Outcome rule
+
+- Any counterexample to checks 1--5 is a **failure signal**: record the first
+  exact row/height/start and treat FUJI2/13 ZR4 as requiring correction.
+- If all checks pass, record only a finite sanity check. It does not upgrade
+  ZR4's candidate status or replace independent semantic review.
+
+### Limits
+
+Python standard library only. No randomness, packages, network, parameter
+extension, optimization, full-\(D\) filtering, or larger \(u\).
