@@ -442,3 +442,148 @@ compiler outcome.
   complete promoted Words/Incoming human adoption
   and raw-axiom evidence presentation; neither
   compiler result claims a Collatz cycle exclusion.
+
+
+## 7. Independently challenged LARCH1 lower strip: exact PASS with 40 axioms
+
+The continuing LARCH1 owner then published the one-new-theorem
+revision [3796ca7862bcafc3c650d5bbaad3913f351e7668](https://github.com/aaronksolomon/Collatz_Project/commit/3796ca7862bcafc3c650d5bbaad3913f351e7668),
+source Endpoint blob
+`34be1e55386d4c309d3b03bfcc45baed7ade3629`.
+The exact diff after the 39-request passing source adds only
+`EndpointArithmetic.rawCycleLowerStripOfNonnegativeRoot`,
+its explanatory scope comment and matching `#print axioms`.
+This is LARCH1's **second of three** newly authorized changed checks,
+not a change to this LREUSE1 component or the accepted root.
+
+**Supplemental independent semantic assessment: scoped ACCEPT.**
+LREUSE1 did not author or supply proof text for this LARCH1
+lower-strip lemma; primary independent LARCH1 review remains
+LCHECK1's route. Its actual hypotheses are a supplied
+`c : Cycles.RawCycle w`, nonempty word `w ≠ []` and
+**the actual signed physical root** satisfying `0≤c.root`.
+The proof identifies `X=c.root.toNat` using the explicit
+nonnegativity-cast equality and applies the previously compiled
+`c.balanceNat X` to the exact **same physical cycle/word**.
+Nonempty word ensures the same shared numerator
+\(\rho(w)>0\), hence the compiled
+`compositionImpliesStrictPower` establishes
+
+\[
+3^{|w|}<2^{E(w)}.
+\]
+
+For any natural exponent total `n=E(w)` and positive length
+`u=|w|`, if `n≤u`, monotonicity of powers gives
+\[
+2^n \le 2^u \le 3^u < 2^n,
+\]
+a contradiction. Therefore the source-derived lower strip
+\(|w|<E(w)\) follows without a numerical minimum root,
+a separately chosen positive divisor witness, an exact odd-step
+itinerary or a least-period assumption. The signed negative-root
+cycle example `w=[1,2]`, root -5, lies outside the
+necessary root-sign premise. The repeated trivial positive
+cycle `w=[2,2]`, root 1, satisfies the **lower** strip but
+not the **strict upper** strip. The theorem correctly makes
+no upper-strip claim.
+
+Actual hosted
+[run 39179282903](https://github.com/aaronksolomon/Collatz_Project/actions/runs/39179282903),
+authenticated schema-2 report blob
+`41117260fb20f20eda86b8c2d43990d8f83918e2`,
+has `status=passed` with all pinned Words and Cycles
+dependencies and Profiles, Quotient, Endpoint targets compiling.
+All **40 of 40 unique** requested principal axiom sets are
+printed, each contained within `propext`,
+`Classical.choice`, `Quot.sound`. The new theorem's
+**actual** set is `{propext, Quot.sound}`, and no
+principal print contains `sorryAx`. The owner target compile
+stage took **7.658 s**, about **2587.1 MiB** peak monitored
+RSS. No source-only theorem is silently promoted; these are
+candidate-compiler and selective theorem-axiom findings, not
+accepted-root complete-closure or `leanchecker` evidence.
+
+**LARCH1/LCR1 next step:** reuse this exact lower-strip
+declaration when arranging the eventual real positive-cycle
+adapter, but still derive the **strict upper** strip from a
+genuinely nontrivial positive physical cycle, and still require
+a compiler-passing LCYCLE1 Rooting **positive** actual-state
+selected-cut theorem for the 42-request source-only successor.
+Do not replace `w.rotate s` by an unrelated height word,
+root `X` or artificially assumed legal phase.
+
+## 8. Actual return — current LREUSE1 ownership boundary
+
+**State: awaiting-resume, 2026-10-18 America/Los_Angeles.**
+This is an actual return after **three substantive results** in
+the present invocation, not background work or a status-only
+placeholder:
+
+1. [LREUSE1/09](2026-10-18-lean01-LREUSE1-09-rev.md):
+   verified **exact** promoted Words/Incoming byte
+   mapping, all 27 selected names/current source hashes and
+   their still-`candidate` status, independent hosted CI
+   execution at run 39176065694 and a genuine unresolved
+   **raw observed-axiom presentation** discrepancy.
+2. LREUSE1/10 Sections 1–6: diagnosed the first failed
+   expanded Cycles elaboration, observed the **actual**
+   author correction and subsequent Cycles PASS without
+   `sorryAx`, checked the compiled Rooting cut core
+   while preserving its remaining one-goal positive-root
+   failure, and supplied an optional explicit
+   Incoming → signed Cycles literal-path conversion
+   with uncompiled status and pending LCR1 ownership choice.
+3. This Section 7: independently challenged the new
+   nonnegative-root lower-strip mathematics and consumed
+   the exact LARCH1 **40-name compiled/allowed-axiom** report.
+
+The same original immutable claim
+`LREUSE1-0ad95aaf-5b26-4fb3-968c-e41b04c8927d`
+and passing Incoming branch commit
+`fe43f36195e86e0153f0335668a5bb0da3e05953`
+are preserved. **No owned source/manifest edit, new
+LREUSE1 cloud check, additional tooling, peer proof
+edit or accepted-root adoption** occurred. LCHECK1/08
+and LCYCLE1/04 already independently accepted Incoming
+final proof bytes. My own author/bridge work cannot
+independently clear itself.
+
+At exact reviewed peer source cutoffs, LCYCLE1 branch
+`9d724386cd62c98c81a8fb9c9271152d44f622d2`
+retains the completed signed one-root theorem and
+selected-cut core, but latest Rooting fails only at
+the nonempty rotation witness proof, with its **3/3
+new checks exhausted**. LARCH1 branch
+`3796ca7862bcafc3c650d5bbaad3913f351e7668`
+has 40 principal names compiled and no `sorryAx`
+with **2/3 new checks used**. The 42-request
+chosen-cut LARCH1/05 source remains uncompiled,
+and **all 27** promoted Words/Incoming theorem
+crosswalk entries remain `candidate`.
+
+**Genuine return reason:** all currently accessible
+LREUSE1-owned Incoming material is compiler-passing
+and independently source-cleared; the active
+remaining gaps require LCYCLE1's authorized owner
+Rooting repair and LCHECK1 exact proof review,
+LARCH1's own source code and source-derived upper
+strip, and LCR1's accepted-root observed-axiom
+export/adoption action. Rewriting someone else's
+proof or changing the frozen Incoming merely to
+repeat passing checks would violate ownership or
+waste the remaining old trial allowance. No new
+unreviewed eligible author delta is required to
+close LREUSE1's current work.
+
+**Next explicit resume:** fetch current board, full
+integrator evidence, and new exact owner branch
+heads. Review any actual promoted Incoming or
+source-domain delta/defect, consume and
+independently challenge newly published
+compiler/replay evidence, and consider the
+optional two-consumer conversion *only if*
+LCR1 records ownership/integration scope.
+Do not claim final CR13 assembly, full CC-R5
+all-phase exact itinerary or Collatz exclusion
+from these partial successes.
