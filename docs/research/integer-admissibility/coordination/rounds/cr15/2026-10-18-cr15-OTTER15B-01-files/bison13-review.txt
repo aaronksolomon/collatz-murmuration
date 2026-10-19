@@ -1,0 +1,323 @@
+OTBS1 INDEPENDENT BOUNDED REVIEW — BISON15/13 ROOTBLOCK1
+2026-10-19 UTC
+
+Reviewer: internal support OTBS1, /root/actual_continuation, for OTTER15B.
+I did not coauthor BISON15/13. This is a finite internal semantic review,
+not a claimed CR15 identity, remote review, board edit, canonical promotion,
+formal verification, or new construction. No later peer update was sought.
+
+1. EXACT SOURCE AND REVIEW SCOPE
+
+Read the complete local source, including Checkpoint 2 and the return
+boundary:
+source/docs/research/integer-admissibility/coordination/rounds/cr15/
+2026-10-18-cr15-BISON15-13-work.md
+
+Root supplied authoritative remote Git blob:
+ade7cc395ca733dfa0f8b0c628819aadba96404a
+
+Document-integrity verification of the local bytes gives exactly the SAME
+Git blob, with no newline normalization:
+ade7cc395ca733dfa0f8b0c628819aadba96404a
+Local source SHA256:
+ddbf2fe419ba727183c28c60725f9c598140c7d4bf99cf327d56491c00794a89
+Local source size: 27956 bytes; 1200 lines.
+The exact blob is the review pin; no newer main commit was probed.
+
+Dependencies retained from the previous independent review:
+BISON15/12 remote blob 6ff95d41f85ca51daea5f0a6180acf068e731c29;
+BISON15/10 remote blob 02c3667931e9f2a2f01a9190bd127bf5cbc49631;
+BISON15/09 LOSS1 remote blob ce3d41c42b20e72bd7d59b313a9f6e3aacab57f3;
+OTTER15/01 CAP1 source remote blob ae7a1094ea625d9ae509f6c48671564f612ee47c;
+adopted AOP remote blob 7726e50008a7e30f054a41757f4dc0953fee2a10.
+The prior bounded review is internal/bison12-comparison.txt. BISON15/11's
+labelled exact-completion result is explicitly unnecessary to the new
+construction; this receipt does not audit or import LAB1/LAB2.
+
+Scope: check the new locked assigned root block, the enlarged moment
+cost and outside corrector supply, unchanged outside Hensel product pair,
+all new cap/past bounds, and B15-13.14–18 exactly as same-history necessary
+outside identities. No claim of distinctness, R53 satisfaction, exact
+product attainment, or universal cycle exclusion is reviewed as proved.
+
+2. DISPOSITION
+
+ACCEPT ROOTBLOCK1's stated asymptotic construction and the exact
+Checkpoint 2 identities B15-13.14–18, conditional on the previously
+checked native/CRT/CAP1 background and the explicitly declared source.
+
+RESTRICT the sentence after B15-13.18 that A_t 'may be above or below
+one.' That is a general affine-prefix observation; it is not correct as
+an assertion of both possibilities within this eventual logarithmic
+canonical-prefix parameter regime. Here A_t>1 eventually, and the
+displayed outside moment repayment is strictly positive. Section 7 below
+proves this scope correction. Neither the construction nor any displayed
+identity depends on the inaccurate no-fixed-sign commentary.
+
+The file's public status remains author-proved, independent mathematical
+review pending at this pinned source. This internal receipt does not
+change that public disposition.
+
+3. EXACT ROOT ATTACHMENT AND INDEX GUARDS
+
+The source retains every sufficiently large reduced upper-convergent row
+gcd(u,n)=1, 0<eta=n-u*log2(3)<1/u, and every canonical binary word with
+L_v=floor(vn/u)-sum_(j<v)e_j in {0,1,2}, L_0=L_u=0.
+It uses q_v>u^2/48, U_v-q_v>u/3, and q_0<=M from BISON10/CAP1.
+
+For fixed epsilon,delta>0, 2epsilon+delta<1:
+r=floor(epsilon log2 u), m=floor(delta log3 u),
+E=sum_(v=0)^r e_v <=2(r+1),
+B=3^h maximal with B*3^m*2^E<=u/2^17, h>=2.
+Thus r,m,h tend to infinity; all finite requirements below, in particular
+r>=2 and m>=2, are valid after enlarging the unspecified asymptotic onset.
+
+Each root is selected below q_0 in its own combined full binary native
+lift and B-PIN class. The two roots differ. The long root follows r+1
+correct exponents; the loss root follows r correct exponents then first
+fails e_r. In either case 0<q_0-x_0<=2^(E+1)B.
+
+NEW LOCK:
+- Long branch sets x_v=T^v(x_0) for 0<=v<=r, locking r specified assigned
+  joins y_v=x_(v+1), 0<=v<r.
+- Loss branch sets x_v=T^v(x_0) for 0<=v<=r-1, locking r-1 specified
+  assigned joins, 0<=v<r-1.
+
+At reached phase r in the loss branch, X_r=y_(r-1) has wrong next
+valuation, while the independently assigned x_r has the prescribed
+native e_r. Hence X_r!=x_r exactly; this is the first false assigned
+join encountered from the root, at outgoing edge r-1. Its connection
+to actual loss at reached phase r is proved by native incompatibility.
+
+The r or r-1 joins are specified true joins, not a count of ALL true
+joins in the full vector. Further outside joins may hold accidentally.
+In the long branch the seam after x_r is not classified. No step after
+the first actual wrong valuation is claimed to retain its original cap.
+
+For each locked state the actual-reference difference is
+d_v=(3^v/2^E_v)d_0. It has real size <=16*2^E B and ternary depth at least
+h+v. It therefore pays the uniform h-digit PIN needed by the outside
+construction; it actually has the stronger internal phase depth too.
+All later moment and product changes exclude EVERY locked source.
+
+4. NEW INTEGER MOMENT COST AND OUTSIDE REPAYMENT CAPACITY
+
+With a_v=3/2^e_v-1 in {1/2,-1/4}, the baseline moment relative to the
+telescoping rational profile is sum a_v*(x_v-q_v).
+Every unlocked nearest native/PIN source contributes at most B in
+absolute value. There are at most r+1 locked sources, each with
+displacement <=16*2^E B and coefficient absolute value <=1/2.
+Thus B15-13.10 is valid:
+
+  |mu_0| <= [u+8(r+1)2^E]B,
+  |mu_0/(2B)| <= u/2+4(r+1)2^E.
+
+Also mu_0 belongs to 2B Z: every source/terminal is odd, and each native
+terminal equals its original receiver modulo B. This is the SAME full
+indexed vector's moment, including the newly locked root block.
+
+The two color types used for product repair still have Omega(u) available
+exponent-two phases. The height-two run argument gives linearly many
+1->2 and 2->2 transitions; removing O(log u) locked phases cannot exhaust
+either type. Their q_i mod3 colors are respectively 2 and 1, independent
+of whether their incoming assigned joins are true.
+
+After reserving these two phases, at least N_2-(r+1)-2 eligible
+exponent-two correctors remain. Since N_2/u -> gamma-1>1/2, gamma=log2(3),
+and uniformly over the stated word population
+
+  (r+1)2^E <=4(r+1)u^(2epsilon)=o(u),
+
+their number exceeds u/2+4(r+1)2^E eventually. For example the difference
+is bounded below by
+(gamma-3/2)u-(r+3)-16(r+1)u^(2epsilon),
+which is positive eventually. This checks the actual capacity margin,
+rather than just counting the still-unlocked phases.
+
+Each eligible source move 8B*a, a in {-1,0,1}, stays in the e=2 native
+class and B-PIN, moves its true terminal by 6B*a, and changes moment by
+-2B*a. Sums of the complete three-point integer intervals cover every
+integer from minus to plus the eligible count. Therefore the required
+mu_0/(2B) is exactly repayable while every locked source and true join
+remains fixed. Corrected unlocked errors remain <=12B.
+
+5. OUTSIDE PRODUCT PAIR AND ALL PHYSICAL BOUNDS
+
+On the two reserved unlocked exponent-two phases, the pair moves are
+x_i(t)=x_i+8Bt, x_j(t)=x_j-8Bt, with native outputs shifted +/-6Bt.
+Their moment changes -2Bt,+2Bt cancel. All locked root states, assigned
+true joins, phase PINs and native types remain unchanged.
+
+The full ordinary defect is
+F(t)=C_y(y_i+6Bt)(y_j-6Bt)-C_x(x_i+8Bt)(x_j-8Bt).
+G=F/B is an integer polynomial. Its quadratic coefficient is divisible
+by three and G'(t)=-8*C_x*(x_j-x_i) mod3 is a unit, since the two fixed
+incoming ternary colors differ and C_x is a three-unit.
+Thus elementary digit lifting gives one class mod3^m for B3^m|F.
+
+The centered representative and its two neighbors are three admissible
+ordinary parameters with |t|<=3*3^m/2. F is a nonzero polynomial of degree
+at most two, so at least one candidate has F!=0. This same-branch
+selection pays finite ordinary product digits, not product equality.
+The outside product pair is genuinely disjoint from the locked block.
+
+The new locked deviations <=16*2^E B fit the common source bound
+4*2^E B3^m once 3^m>=4. This is why m>=2 is an implicit eventual gate;
+m->infinity is explicitly part of the source theorem.
+The other corrected sources have errors <=12B. Reserved sources had
+nearest errors <=4B and acquire shifts <=12B3^m; their total is also
+<=4*2^E B3^m for E>=2, m>=1.
+Consequently, for all candidates and all sufficiently large rows,
+
+  max_v |x_v-q_v| <=4*2^E B3^m<=u/2^15.
+
+Native assigned terminal errors increase by at most 3/2. Every original
+past of length <=h-1 has reverse multiplier <16, yielding error
+<u/2048. Actual correctly followed root futures have forward multiplier
+<8 and error <8u/2^15. These bounds are uniformly smaller than U_v-q_v>u/3.
+The reference lower bound u^2/48 then pays positivity and basin 2^71.
+The root bound itself is paid directly by x_0<q_0<=M.
+
+Backward PIN inverses are ordinary integers, not merely separate
+congruence representatives: their denominators are powers of three,
+and q has denominator coprime to three. Remaining difference depth
+h-s>=1 makes every oldest past state a three-unit. A one-step inverse of
+an odd terminal has an odd numerator and remains odd after division by
+three; with odd terminal, its outgoing valuation is exactly prescribed.
+
+Histories ROOTED AT THE LOCKED SOURCES agree with the locked true block
+where their chronological ranges overlap it. This does not claim that
+an arbitrary unlocked center's reconstructed past agrees merely because
+it visits the same PHASE labels inside that block. Nor does it assert
+global all-center overlap. The root's own h-1 past can be concatenated
+with its r or r+1 actual correct future, giving the stated one two-sided
+chronological history; its outside values need not equal other assigned
+sources.
+
+6. CHECKPOINT 2 — EXACT SAME-HISTORY IDENTITIES
+
+Take t=r for the long branch, t=r-1 for the loss branch; eventually t>=1.
+The fixed joined prefix has t EDGES and t+1 locked sources x_0,...,x_t.
+Set A_t=3^t/2^E_t and
+b_t=sum_(j<t)2^E_j*3^(t-1-j)/2^E_t>0.
+Then x_t=A_t*x_0+b_t and q_t=A_t*q_0+b_t.
+
+Both actual and rational prefix products telescope. Hence
+
+  R_t = (prod_(v<t)y_v/x_v)/(prod_(v<t)q_(v+1)/q_v)
+      = x_t*q_0/(x_0*q_t)
+      = 1+b_t*(q_0-x_0)/(x_0*q_t)>1.
+
+This is an exact algebraic identity using the SAME locked history.
+If a future repair retains that history and pays full product equality,
+then necessarily
+
+  prod_(v=t)^(u-1) ((3x_v+1)/2^e_v)/x_v = x_0/x_t,
+
+and subtracting the rational outside logarithm gives
+
+  sum_(v=t)^(u-1) log[(3+1/x_v)/(3+1/q_v)] = -log R_t<0,
+  sum_(v=t)^(u-1) integral_(q_v)^(x_v) ds/[s(3s+1)]
+       = log R_t>0.
+
+These are B15-13.16–17 with correct signs and no approximation.
+At least one outside source must exceed its own q_v.
+
+BOUNDARY RESTRICTION: the outside sum starts at v=t but x_t is still the
+LOCKED terminal source. It cannot vary under a repair preserving the
+t true joins and root integer. The variable sources begin after it.
+Indeed x_t<q_t, so the strictly above-reference source demanded by the
+last identity must lie strictly beyond this fixed boundary. Treating
+x_t as a free outside coordinate would relax the locked-history problem.
+
+For the exact moment, true-prefix telescoping gives
+
+  sum_(v<t)[(y_v-x_v)-(q_(v+1)-q_v)]
+    = (A_t-1)(x_0-q_0).
+
+The global moment equals the zero rational moment, so
+
+  sum_(v=t)^(u-1)[(y_v-x_v)-(q_(v+1)-q_v)]
+    = -(A_t-1)(x_0-q_0).
+
+Thus B15-13.18 is exact. Both outside demands concern one common outside
+assignment retaining the same word, same root integer, and same locked
+prefix; they cannot be paid by separate product and moment witnesses.
+They are necessary identities, not an existence or exclusion theorem.
+The product/log/integral versions are one inherited AOP-R53/R55 resource.
+
+7. PRECISE RESTRICTION ON THE CHECKPOINT'S SIGN COMMENTARY
+
+For the particular t=r or r-1 in this construction, A_t>1 for every
+sufficiently large declared row. This is a direct check, not a new
+construction or a computational claim.
+
+Because L_t>=0,
+
+  E_t<=floor(tn/u),  2^E_t<=3^t*2^(t eta/u).
+
+If A_t<=1, then 2^E_t>=3^t. These positive powers of two and three are
+distinct integers for t>=1, so 2^E_t-3^t>=1. But, using
+2^a-1<=a for 0<=a<=1 and eta<1/u,
+
+  2^E_t-3^t <=3^t*(2^(t eta/u)-1)
+             <3^t*t/u^2
+             <=t*u^(epsilon*log2(3)-2)=o(1),
+
+since t<=r<=epsilon log2 u and epsilon<1/2. Contradiction.
+Therefore A_t>1 eventually. With x_0-q_0<0, the right side of
+B15-13.18 is strictly POSITIVE.
+
+The source's sentence that the moment demand need not have a fixed sign
+because A_t may be above or below one should therefore be restricted to
+arbitrary affine prefixes, not asserted as two-sign freedom here.
+No displayed identity, candidate supply, or physical bound relies on
+that sentence. The correct narrowed conclusion imposes a positive
+outside moment repayment as well as the positive integral response;
+it still yields no impossibility for the variable outside fiber.
+
+8. RELATION TO THE OTTER15B RESULT AND REMAINING GATES
+
+BISON13 materially improves BISON12: a logarithmically long actual
+canonical-root prefix is now embedded as TRUE assigned joins on the
+same capped, native, PIN-attached, moment-zero, finite-product vector.
+The loss seam is tied to actual native incompatibility at its receiver.
+This paid attachment and its within-block shared pasts must be absorbed
+into the strongest-prior comparison; a blanket statement that BISON has
+no joined actual root block is now stale at this exact source.
+
+Its guaranteed true-join count is only r or r-1=O(log u), with no global
+outside count. It proves neither global source distinctness nor the R53
+displacement inequalities on the constructed F!=0 vectors. Full physical
+PIN avoidance, coherent global pasts, exact ordinary product, product
+sign control, and a repair-support lower bound remain unpaid.
+Its all-word upper-convergent domain and extra global ternary product
+digits remain strengths of this differently scoped construction.
+
+RTD1/MX1 preserve a density-one set of true joins, global assigned-source
+distinctness, full-PIN avoidance and R53 compensation on the same vector,
+with a false FIRST seam followed by a true assigned receiver block and
+selected later actual loss. BISON13 instead makes the canonical prefix
+itself genuinely joined until the actual-loss receiver. These are
+different placements and conjunctions; neither should be described as
+implying every predicate of the other.
+
+RTD-R7-FB remains in the separate 1/u<=eta<6/u, M=Theta(u^2) source,
+with density-one true joins, global distinctness, R53, positive product
+defect and Theta(u) minimum unrestricted/capped-positive-real support
+for exact-product repair of the selected vector. BISON13 supplies no
+such density-one or linear-support theorem. R7's curvature/resource
+attribution remains fully owed to adopted IAHS-R7/AOP-R55.
+
+The retained missing implication is exact product and further true
+outside genealogy on ONE fixed locked root history, with control across
+variable outside assignments and words. The two exact repayment identities
+do not settle that union, and selected nonclosing roots do not force a
+hypothetical exact cyclic root to fail.
+
+FINAL: ACCEPT the construction and displayed Checkpoint 2 identities;
+RESTRICT the general sign commentary as in section 7 and keep the fixed
+boundary coordinate in any outside-repair interpretation. Preserve every
+stated unpaid gate and the source's public review-pending status.
+No older receipt or owned research file was edited.
+
