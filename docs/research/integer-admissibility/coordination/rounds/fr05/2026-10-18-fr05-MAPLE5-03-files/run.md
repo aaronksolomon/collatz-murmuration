@@ -587,3 +587,87 @@ published and read back exactly. The decision includes the explicit frozen
 root sample, changed branch, expansion of M17, or formal check.
 **State at this pre-execution entry: not run.** The actual outcome, process
 exit, counters and preserved artifact identities will be appended afterward.
+
+
+### M19 one-invocation outcome — completed, saved-evidence review pending
+
+Date: 2026-10-19 UTC / 2026-10-18 America/Los_Angeles.
+
+The full pre-execution manifest was published at commit
+`dad464d8b07451d00daea5f97129f6b91abf8421`, Git blob
+`bf2c2a06dfa53d56c0ee13c5ca94ff9d82294330`, 29,178 bytes, SHA-256
+`0101e9119164e93aa357407bf1b62bb69069e3d9664c103a1bd9a4f873a2113f`.
+Remote content was read back and matched the exact local bytes before the
+invocation. The raw reviewed prerecord inside it retains blob
+`f5c4a13e79e7605a7c53222dfe7a2f6b6211d3d3`; its independent static receipt
+is 17,831 bytes, blob `c76085f54b47d4580c9a4916a7950a4d9734d092`,
+SHA-256 `ce3e0daf858ccdae54272dd695c5c4bf53cebc4b27ae9252b32e29b472fa2fce`.
+The lead read that complete receipt before running.
+
+A fresh pre-execution comparison from the preceding source cutoff to
+`91878b7349c78a4743e16d750af5a2103869f017` found only the already verified
+owned evaluator and M20 successor input additions. A fresh board read
+retained blob `950f677ad542382e2dc08d6f7a0b933a0866c450` and the original
+MAPLE5 claim token/first link. No adopted mathematical input changed.
+
+Exactly one invocation was issued from the local `source/` mirror:
+
+```bash
+timeout --signal=KILL 15s python -I -B docs/research/integer-admissibility/coordination/rounds/fr05/2026-10-18-fr05-MAPLE5-03-files/root_pair_capacity.py
+```
+
+The process exited **0**. The execution tool recorded chunk `118bec` and
+wall time `0.147734762` seconds. The program separately recorded elapsed
+wall time `0.152187` seconds before its report and `0.163598` at the final
+completion event, user CPU `0.120560` seconds, system CPU `0.024696` seconds,
+and peak Linux RSS 13,184 KiB. These are separate runtime diagnostics, not
+research quantities or claims that the timing measurements share an origin.
+Python was 3.12.14; all preregistered limits stayed unchanged.
+
+The exclusive evidence contains **940 completed strata**, exactly **94
+flushed ten-stratum chunks**, and **109 sequential events**. The inventory
+cache records 685 distinct arguments and 3,075 hits; all independently grouped
+inventory controls passed. Both exact saved M17 baseline controls, all capture,
+cone, phase/nesting and sparse-saving guards passed. The frozen-row affine pass
+reports unchanged inventory calls, unchanged branch choices, and every row/whole
+identity. Completion event 109 follows final JSON/TXT output and names the same
+hashes and byte counts shown below. The final status is
+`completed_exact_formula_evaluation`; the failure field is null.
+
+| Selected length | Whole constant upper $U_\ell$ | Necessary constant ceiling $R_\ell=U_\ell/\alpha_0$ on $y=x/2^{71}$ | Frozen coefficient $a_\ell$ | Frozen coefficient $d_\ell$ | Constant / affine exclusions fire |
+|---|---|---|---|---|---|
+| 39 | `481016952935378557157/38507852687360` | `1123877932434410185801713744618726625/819196781494166041736613659097956352` | `82216335280236551941/7701570537472` | `1549764489/512` | false / false |
+| 40 | `6680645792823918546027/677738207297536` | `26015127378037434909039729109429925625/24029772257162203890940667333540052992` | `512713741885038198753/61612564299776` | `1441499413/512` | false / false |
+
+Both declared sufficient exclusion comparisons are **false**. The saved
+exact necessary conditions are $y<R_\ell$ and
+
+```math
+\alpha_0y^2+(\alpha_0-a_\ell-d_\ell)y-a_\ell<0,
+\qquad y=x/2^{71}.
+```
+
+The physical lower bound $x\ge2^{71}+3$, the earlier strict root ceilings,
+all original root/head/source/packet/clock licenses, and the same selected
+population remain in force. The two lengths are alternative selections;
+their bounds are not added. A nonfiring upper does not establish an attained
+surviving source, numerical root or cycle. No quadratic root was solved and
+no branch was reselected after the run. The analytic TP and VR acceptances
+are distinct from the saved-evidence review, which is pending at this entry.
+
+| Preserved artifact | Bytes | Git blob | SHA-256 | Verified publication commit |
+|---|---:|---|---|---|
+| [Event checkpoints](root_pair_capacity.events.jsonl) | 187,816 | `275c933312e5b90e500c99e399231fbccee97108` | `6858f392485bab7842be53b17b893193d88bd66b091bd6d1fab901881999a16f` | `790430c052c80216cb131e7ca71e107ef49329ca` |
+| [Exact JSON certificate](root_pair_capacity.json) | 164,759 | `68389e354fcb008dbc6f2c85a78a8f3a9f40668d` | `2427407cfdfde95693e1c923e1af3e2ce7046cd4bae5e82cffcec8b74fa314df` | `686a72c91f33d5f3608e9f665b4556ba67c1a93b` |
+| [Readable report](root_pair_capacity.txt) | 3,484 | `dbca8b93d2ce2cf3ec56b4c08f65e04929d8d12b` | `f9feedf5237af0b159522b594a8883ad96813fa3da3e7bdf48a5be27c49b9c7e` | `51f0588c474568da1672d44f2f16411185091d32` |
+
+All three remote files were read back exactly. The unchanged program remains
+at blob `8382bfe0c902d600b383b531856fdbb78497fed4`; no source repair or
+repeated invocation occurred. The complete published 29,178-byte prerecord
+is retained verbatim as this outcome's prefix, including the earlier M17
+run evidence. Old M17 code and outputs were not rerun or overwritten.
+
+**Execution disposition:** the one permitted M19 invocation is exhausted.
+The saved evidence is preserved for independent review. Continued analytic
+work is separate; this result authorizes no retry, adaptive root/phase
+calculation, new inventory panel, resource increase or formal check.
