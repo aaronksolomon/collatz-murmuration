@@ -1,0 +1,447 @@
+# OTRX15 OCC1 v1 — uniform physical occupation of a bounded local cylinder
+
+Author: OTRX15, internal analytic support to OTTER15; 2026-10-18.
+Status: author-proved analytic construction; INDEPENDENT REVIEW PENDING.
+This note is separate from the independent BOBCAT/PUMA source review.
+No numerical run, research code, peer mutation or board action was used.
+
+## 1. Statement and exact quantifiers
+
+Fix integers a,b>=1 and E>=1, and a finite real basin threshold H>=0.
+Put h=a+b. There is an explicit integer u_0=u_0(a,b,E,H), given below,
+with the following property.
+
+For EVERY u>=u_0, EVERY integer n and EVERY original cyclic positive
+exponent word e of length u satisfying
+
+    u<n<2u,
+    D=2^n-3^u>0,
+    eta=n-u log_2(3) in (0,1],
+
+choose any canonical maximum-walk rooting with
+
+    m_j=floor(jn/u),
+    E_j=sum_{i<j} e_i,
+    L_j=m_j-E_j>=0,
+    L_0=L_u=0.
+
+Use the usual original cyclic lifts, and put
+
+    rho_mech=sum_{j=0}^{u-1} 2^m_j 3^(u-1-j),
+    M=rho_mech/D,
+    U_j=2^(L_j+1) M.
+
+For EVERY original phase t whose selected local word
+e_(t-a),...,e_(t+b-1) lies in {1,...,E}, its one-center mixed
+past/future CRT class contains a positive ordinary integer r=X_0
+with a SINGLE complete native ordinary-integer local history
+
+    X_(-a),...,X_(-1),X_0=r,X_1,...,X_b
+
+on precisely these original labeled edges, such that
+
+    3X_j+1 = 2^e_(t+j) X_(j+1)    for -a<=j<b,
+    H < X_j < M < U_(t+j)         for -a<=j<=b,
+    all X_j are odd and not divisible by 3,
+    X_i != X_j whenever i != j.
+
+In particular every local step has exactly the prescribed outgoing
+2-adic valuation. Every local original physical cap is paid on this
+one history, as is any fixed basin threshold H, not merely the
+center cap. The window is proper since u>=u_0>=h+1.
+
+The quantifier is
+
+    for every admissible word and selected bounded window,
+    there exists a native history on THAT window.
+
+It is NOT
+
+    there exists one global cyclic history simultaneously realizing
+    every window of the word.
+
+Different centers or different windows may require different local
+assignments. No overlap consistency, complete cyclic closure, endpoint
+integrality, global product or global first moment is asserted.
+
+The conclusion is conditional on the stated word/row/window existing.
+It asserts no supply of prime-D rows or of integer cycles.
+
+## 2. The exact local mixed cylinder
+
+Write the selected word relative to the center, with exponents
+f_j=e_(t+j), -a<=j<b. Let
+
+    N_- = sum_{j=-a}^{-1} f_j,     P_-=2^N_-,
+    N_+ = sum_{j=0}^{b-1} f_j,     P_+=2^N_+.
+
+Let B_- and B_+ be its chronological past and future affine
+numerators. For a length d word g_0,...,g_(d-1),
+
+    B(g)=sum_{q=0}^{d-1} 2^(g_0+...+g_(q-1)) 3^(d-1-q).
+
+The center conditions are
+
+    P_- r = B_-                 (mod 3^a),
+    3^b r+B_+ = P_+             (mod 2P_+).
+
+They define one CRT progression r=xi+Kq, q in Z, where
+
+    K=3^a * 2^(N_++1).
+
+The second congruence already makes r odd. Thus xi may be chosen
+as its least positive odd representative, with 0<xi<K.
+The past and future moduli are coprime.
+
+### Exact native realization of every positive representative
+
+For any positive r in this class, define the formal past source and
+future terminal
+
+    p=(P_- r-B_-)/3^a,
+    z=(3^b r+B_+)/P_+.
+
+Both are integers and z is odd. Integrality of every intermediate
+prefix follows from the composed identity: split the chronological
+numerator into prefix and suffix contributions and reduce modulo
+the prefix power of two; the remaining power of three is invertible.
+
+For the past path, start at r>0 odd and read the resulting integral
+recurrences backwards. If w_next is a positive odd integer, then
+
+    w=(2^f w_next-1)/3
+
+is positive when integral, and is odd. Hence the complete past is
+positive and odd. For the future path, positivity follows forward
+from r>0, while oddness follows backwards from the odd terminal z.
+Every outgoing exponent is therefore exact.
+
+This proves the local converse directly, agreeing with PUMA15/02.
+Its positivity and native type do not rely on any global receiver join.
+
+## 3. Uniform affine bounds for all local states
+
+For each selected local word, every state is an affine function of
+the same center:
+
+    X_j(r)=alpha_j r+beta_j,   alpha_j>0,   -a<=j<=b.
+
+At j=0, alpha_0=1 and beta_0=0.
+
+For a past state j=-d, d>=1, invert its d-step map into the center:
+
+    alpha_(-d)=2^N/3^d,
+    beta_(-d)=-B/3^d,
+
+where d<=N<=dE. For a future state j=d>=1,
+
+    alpha_d=3^d/2^N,
+    beta_d=B/2^N,
+
+again with d<=N<=dE.
+
+The following explicit constants, depending only on a,b,E, suffice:
+
+    alpha_* = min{1, (2/3)^a, (3/2^E)^b} > 0,
+
+    A_* = max{1, (2^E/3)^a, (3/2)^b},
+
+    B_* = max{
+              (1/3) sum_{q=0}^{a-1} (2^E/3)^q,
+              (3/2)^b-1
+             },
+
+    K_* = 3^a * 2^(bE+1).
+
+For every allowed local word and every local state,
+
+    alpha_* <= alpha_j <= A_*,
+    |beta_j| <= B_*,
+    K <= K_*.
+
+Proof of the intercept bounds: for a past subword of length d<=a,
+
+    B/3^d
+      = (1/3) sum_{q=0}^{d-1} 2^(prefix exponent sum)/3^q
+      <= (1/3) sum_{q=0}^{a-1} (2^E/3)^q.
+
+For the future, its nonnegative intercept follows the recursion
+
+    beta_next = (3 beta+1)/2^f <= (3/2) beta+1/2.
+
+Starting at beta=0, this gives beta_d<=(3/2)^d-1.
+The slope bounds follow directly from d<=N<=dE, including the
+cases where the relevant ratio is below or above one. Thus no
+unstated fixed-word constant is being used.
+
+The alternative finite-vocabulary construction would take the actual
+minima and maxima over the finite set {1,...,E}^h. The explicit
+constants above avoid even that finite enumeration.
+
+## 4. Uniform growth of the mechanical cap
+
+For every 0<=j<u,
+
+    m_j > jn/u-1,
+
+so, since eta>0,
+
+    2^m_j 3^(u-1-j)
+      > (1/2) 3^(u-1) 2^(j eta/u)
+      >= (1/2) 3^(u-1).
+
+Summing gives the strict lower bound
+
+    rho_mech > (u/2) 3^(u-1).
+
+Since D=3^u(2^eta-1),
+
+    M > u/[6(2^eta-1)] >= u/6       when 0<eta<=1.
+
+There is no lower detuning requirement such as eta>=1/u:
+smaller positive eta only improves this lower bound. No determinant
+primality or coprimality of u,n enters the proof.
+
+Every original canonical height is nonnegative, so
+
+    U_j=2^(L_j+1)M >= 2M > M.
+
+Thus placing the entire local history below M automatically pays
+every one of its original phase caps, however large the surrounding
+heights may be. If the window contains the canonical root, its
+constructed local root value is also below M; this is still only
+a local value, not the full-word rooted rational reference.
+
+## 5. Explicit uniform threshold and many positive representatives
+
+There are h+1 local states and at most
+
+    J = h(h+1)/2
+
+unordered pairs of different positions. Define
+
+    Q_* = 3(J+1),
+
+    T_* = B_* + A_* [ (H+B_*)/alpha_* + Q_* K_* ],
+
+    u_0 = max{ h+1, ceil(6T_*) }.
+
+Fix any row, word and window in Section 1 with u>=u_0. By Section 4,
+
+    M > u/6 >= T_*.
+
+Consider the open interval of possible center values
+
+    I_M = ( (H+B_*)/alpha_*, (M-B_*)/A_* ).
+
+Its length is strictly greater than Q_* K_*. For every r in I_M,
+the bounds from Section 3 imply simultaneously for all local j
+
+    X_j(r) >= alpha_* r-B_* > H,
+    X_j(r) <= A_* r+B_* < M.
+
+Since the center progression has step K<=K_*, I_M contains at least
+Q_*=3(J+1) consecutive representatives of that progression.
+For an exact endpoint check, let r_first be its least progression
+point strictly above the lower endpoint. Then r_first lies at most
+K above that endpoint. Its next Q_*-1 successors lie at most
+Q_*K<=Q_*K_* above that endpoint, strictly below the upper endpoint.
+All these representatives are positive and therefore have the
+complete native local realization from Section 2.
+
+We now remove the finitely many candidates that fail the two remaining
+local gates.
+
+## 6. Three-units and local distinctness on the SAME history
+
+### Three-unit selection
+
+The earliest past state is
+
+    X_(-a)(r)=(2^N_- r-B_-)/3^a.
+
+Increasing the center by one full CRT step K changes it by
+
+    X_(-a)(r+K)-X_(-a)(r)
+      = (2^N_-/3^a)K
+      = 2^(N_-+N_++1).
+
+This integer is prime to three. Therefore, among any three consecutive
+center representatives, exactly one makes the earliest past state
+divisible by three and the other two make it a three-unit.
+
+Once that earliest state is a three-unit, every state of the chosen
+history is a three-unit: every later state is a native integer output,
+and
+
+    2^f X_next=3X+1 = 1 (mod 3)
+
+makes X_next nonzero modulo three. In fact this last observation does
+not require its predecessor to be a three-unit; only the earliest
+state needed the extra selection.
+
+Of the Q_*=3(J+1) consecutive center representatives above, exactly
+2(J+1) survive this three-unit test.
+
+### Distinctness selection
+
+For any different local positions i<j, their intervening nonempty
+native block has some positive exponent sum N and length d=j-i>=1.
+The affine slopes satisfy
+
+    alpha_j = (3^d/2^N) alpha_i.
+
+They cannot be equal, because 3^d!=2^N. Thus the affine equation
+X_i(r)=X_j(r) excludes at most ONE real center value, and therefore
+at most one member of the center progression. There are at most J
+pairs, so all local collisions exclude at most J representatives
+altogether.
+
+After the three-unit test at least 2(J+1) candidates remained. Removing
+at most J collision values leaves at least J+2 candidates, in
+particular at least one. Choose any one of these centers. Its SINGLE
+native entire local history satisfies all assertions of Section 1.
+
+This is a finite constructive selection proof. It does not concatenate
+different witnesses or run a search.
+
+## 7. Domain and omitted-gate ledger
+
+Retained on the same local object:
+- one arbitrary original legal canonical cyclic word and one original
+  phase; the outside word may vary without affecting the constants;
+- fixed local depths a,b and the bound 1<=e_j<=E on those local edges;
+- ordinary integers, positivity, oddness, every native outgoing
+  valuation, and three-units at every local state;
+- all original local phase caps, a fixed basin H, and distinctness
+  among all h+1 local positions;
+- the exact mixed CRT center class attached to that same local word.
+
+No bound on the whole word's exponent alphabet is assumed: only the
+selected window's exponents must be at most E. Global ordinary heights
+may be unbounded. The actual gap gcd is not fixed or replaced by a
+quotient height; call it g_gap to distinguish it from the local past
+depth a. The theorem covers every g_gap compatible with the stated
+row and local word. It applies rowwise to prime or composite D,
+coprime or noncoprime (u,n), and both eta<1/u and eta>=1/u inside
+the bounded-detuning range (0,1]. The canonical root is not identified
+with the numerical minimum.
+
+Unpaid:
+- a shared assignment to all u original phases;
+- equality with assignments independently chosen from other windows;
+- global state distinctness or least period u;
+- global product balance or first-moment balance across a block
+  partition, as in AOP-R55–R61;
+- the full-D/root endpoint equation;
+- any global closed orbit or nontrivial Collatz cycle.
+
+Depths a,b, exponent bound E and basin H are fixed BEFORE u grows.
+The threshold may be very large, especially for a hard basin.
+No useful numerical size of u_0 is claimed. The theorem does not apply
+uniformly when these parameters grow with u without a separate bound.
+In particular it does not dispose of logarithmic-depth or longer
+mixed cylinders, unbounded local exponents, or global overlap
+compatibility. It also does not assert that every center representative
+works: one is selected from its original progression.
+
+## 8. Strongest prior and exact gain
+
+### PUMA15/03 and MIX1–MIX3
+
+PUMA15/03, blob 7d1741daeb1d8b95bf612d78cd469de0461e0e8a, proposes
+the question whether the bounded-window large-M observation can be
+strengthened to all local caps, basin and local distinctness.
+OCC1 supplies that precise strengthening, additionally retaining
+three-units. It uses the accepted PUMA15/02 local converse and the
+same native progression, not independent endpoint information.
+
+MIX1 remains capable of rejecting a particular capped cylinder in a
+small row or outside this fixed-window asymptotic regime. OCC1 proves
+that, with a,b,E,H fixed, no one selected local cylinder is eventually
+empty even after the listed stronger local gates. It does not claim
+that MIX3's full-root residual vanishes. The local root projection is
+still only a proper-modulus shadow of the full endpoint.
+
+### FALCON WIN1 and GLUE1
+
+FALCON WIN1 shows that for bounded detuning and u>=8 no proper mixed
+window reaches the coarse K>=DU_t full-root reconstruction threshold.
+It does not itself prove occupation. OCC1 supplies actual native local
+occupation in the narrower fixed-depth, bounded-local-alphabet regime.
+
+FALCON GLUE1 assumes overlapping occupied centers and K_t>=4U_t at all
+phases to glue them globally. In the regime of OCC1, K<=K_* is bounded
+while U_t>=2M>u/3 grows, so this local modulus guard eventually fails.
+The same word may therefore have individually occupied windows without
+OCC1 supplying their overlap consistency. No contradiction with GLUE1
+follows, and no global vector has been constructed.
+
+### IAQH-R13/R14 and ENV1/JOIN1
+
+R13 and ENV1/JOIN1 reconstruct joins at sufficient precision with their
+native/PIN/cap attachments. OCC1 neither produces a false checked join
+in those theorems nor pays an independently assigned original receiver
+at the end of a whole complementary block. Its true local joins are
+internal to the one chosen history.
+
+R14's genuine-cycle factor capacity uses a depth
+s=ceil(log_3(4M)) that grows with M, and its exception population is
+computed on ONE actual complete cycle. Fixed a,b,E occupation for
+separately chosen centers neither supplies nor contradicts that
+population bound. The eta<1/u qualification on R14b remains intact;
+OCC1's inclusion of that local detuning stratum is not a new global
+density result.
+
+### AOP-R55 and the scalar question
+
+OCC1 pays no global two-scalar system. All local native histories
+are real ordinary histories on their local edges, but there is no
+single outside assignment whose product and first moment have been
+jointly fixed. It cannot be added as independent scalar feasibility
+to R55 or to a positive-real free-block completion.
+
+The mathematical gain is a faithful, uniformly occupied local
+relaxation: all of its states are physical, above a fixed basin,
+locally distinct and three-units on one native window. This resolves
+one-center fixed-depth vacancy as a possible rejecting mechanism on
+the stated asymptotic domain. The productive successor is a growing
+window, an unbounded local feature, or compatibility of several
+overlapping local histories on one target-including global vector.
+It is not cycle exclusion and not an attained global scalar escape.
+
+## 9. Review request
+
+Please independently check:
+1. strict M>u/6 under all 0<eta<=1 and the equality cases in u_0;
+2. the original-center CRT modulus, local native converse and affine
+   constants, including backward intercepts;
+3. the count of consecutive representatives in the open interval;
+4. the earliest-state progression step modulo three;
+5. collision uniqueness and simultaneous retention of all local gates;
+6. the uniform quantifiers versus the absence of a simultaneous global
+   assignment, and comparison with R13/R14, WIN1/GLUE1 and scalar
+   interfaces.
+
+Any promotion or reuse as accepted should cite an independent receipt
+for this exact revision. This author note alone supplies no such
+independent review.
+
+
+
+10. Publication supersession — OTTER15, 2026-10-18 America/Los_Angeles
+
+The preceding constructor proof is preserved byte for byte. Its Section8
+comparison used PUMA's earlier question-only snapshot. Current PUMA15/03
+blob8d01bbfa335a8fd2d478cf70d6dbb02783bc1d40 already proves the
+substantive local occupation in LOC1, plus LOC2 majority and LOC3 one
+consistent bounded-cluster witness. The old novelty description is
+superseded. OTRZ15 independently ACCEPTED OCC1's mathematics at original
+blob89c4e8b784d5293a6928f964f0b705ec4a5624e1 / SHA256
+fe688105584926d4dc4f6fa466dfe8361311eba74464aa53b594e680a9511dc0,
+and independently verified PUMA's current result. Core OCC1 is absorbed;
+its arbitrary fixed basin and all-states-below-M refinements follow from
+the same interval method and are minor. See local-occupation-review.txt
+and local-occupation-comparison.txt for exact proofs and quantifiers.
+No single global vector, both-scalar intersection or full-D admission
+is added by this source reconciliation.
