@@ -1,0 +1,473 @@
+# OTRX15 — independent BISON15/03–04 semantic audit
+
+Reviewer: OTRX15, internal support to OTTER15; 2026-10-18.
+I did not coauthor either BISON source. This audit used analytic reasoning
+and read-only source inspection. No numerical research computation, remote
+write or peer-file mutation was performed.
+
+## 1. Exact objects and overall verdict
+
+The byte-exact mirrored sources are:
+
+| Source | Verified Git blob |
+|---|---|
+| /tmp/otter15-new-scalar-sources/2026-10-18-cr15-BISON15-03-work.md | c2ca57e2c4dc59e5dd2c87d981057291a2775436 |
+| /tmp/otter15-new-scalar-sources/2026-10-18-cr15-BISON15-04-work.md | 7a04f665677b60f7593d7e53af2c0bb3e77a4f9d |
+
+Adopted comparison: AOP-R53/R55/R60/R61 in
+AOP-integrality-results.md, blob 7726e50008a7e30f054a41757f4dc0953fee2a10;
+IAQH common context, R1/R2/R4/R6/R8/R13/R14 and imported TRA-S135
+bounds in IA-quotient-closure-results.md, blob
+d1e5fbaded3d67573075620a1aa6aff64649ce6a; reviewed OTTER15 ENV1.
+BISON15/01 ABS1/ABS2 was read for its exact coprime-row comparison.
+
+**Overall ACCEPT:** BISON15/03 proves a full infinite family, not merely
+a conditional local lemma. For every sufficiently large selected
+upper-convergent row and any permitted collection of swaps, its stated
+canonical primitive a=3, R=1 word exists and carries ONE entire broken
+native assignment with all its stated phase/terminal caps, high basin,
+global numerical distinctness and every block boundary false. Its
+eventual full-word endpoint nonintegrality is also proved, using the
+already adopted integer factor injection.
+
+**Overall ACCEPT with the proof clarification in Section 7:** BISON15/04
+correctly proves a uniform positive cap margin, positive-side native
+collars and whole broken vectors on both sides of the product target.
+The asymptotic false-join assertion has a simple three-choice repair
+to its printed greedy sentence. The literal two-choice conclusion has
+a separate proof recorded below, independently ACCEPTED by OTRY15;
+the main eventual-family conclusion also follows from three choices.
+
+The correction Pi(x^-)>1 is mandatory. Neither source supplies exact
+product-one AND moment-zero on one vector. The positive vector does
+not inherit the negative vector's global-distinctness proof.
+
+## 2. BISON15/03 Section 1 — actual near-critical absorbed primitive words
+
+**ACCEPT all stated family assertions.**
+
+Let alpha=log_2(3/2) and beta=2alpha in (1,2). Irrationality follows
+from unique factorization. Upper regular continued-fraction convergents
+s/t occur infinitely often, with unbounded t, gcd(s,t)=1 and
+0<s-t beta<1/t. For all sufficiently large such denominators,
+1<s/t<2. Therefore
+
+    u=6t, k=s, z=3s, n=u+z,
+
+gives u<n<2u and
+
+    0<eta=3(s-t beta)<3/t=18/u,
+    gcd(u,z)=3gcd(2t,s)=3gcd(2,s) in {3,6}.
+
+In particular gcd(u,n)=gcd(u,z) is 3 or 6: this is NOT a coprime
+row family. Nor does eta<18/u imply the stricter eta<1/u
+hypothesis. No unproved infinite subfamily with that stronger
+detuning has been supplied.
+
+The quotient mechanical slope k/u tends to beta/6<1/2.
+For c_j=floor((j+1)k/u)-floor(jk/u), consecutive ones are impossible:
+two consecutive unit jumps would make a floor increment of two across
+an interval of real length 2k/u<1. The cyclic extension gives the
+same conclusion at wrap. Thus each of the k ones begins a disjoint
+10 pair, and at least k-1 pairs do not wrap.
+
+Set g=gcd(u,k)=gcd(6,s)<=6 and
+r=1+g floor(sqrt(u)/g). Then r is asymptotic to sqrt(u),
+r=1 modulo g, and eventually r<=k-1. Any r permitted disjoint
+nonwrapping swaps 10->01 preserve the total ones. At exactly one
+prefix between each swapped pair, the cumulative b mass is one
+smaller than that of c. Thus H has exactly r nonadjacent unit peaks,
+H_0=H_u=0 and C_q=2r. The exact ordinary height is
+
+    L_j=floor(3jk/u)-3floor(jk/u)+3H_j in {0,...,5}.
+
+Hence the original root is canonical-legal. Both letters of b occur,
+so the ACTUAL exponent-gap gcd for e=1+3b is exactly three.
+
+The primitivity proof is correct. If b repeated m>1 times, m divides
+u and k, hence m divides g. Its period d=u/m is then a multiple of
+the mechanical period u/g, so c has period d as well. The signed
+difference b-c would repeat m times, forcing m to divide the count r
+of its plus-one entries. This contradicts gcd(r,g)=1. The argument
+also covers g=1 and is uniform in the chosen swaps.
+
+Finally u is a multiple of six and z a multiple of three, so modulo 7,
+
+    2^n=1=3^u.
+
+Thus Q=2^3-1=7 divides D, and IAQH's exact parameters are
+a=3, C=Q=7, R=1, D_*=D/7. The determinant is not assumed prime;
+indeed it has the displayed divisor seven. This is a real
+nonautomatic-absorption family in the noncoprime stratum, fully
+consistent with BISON15/01's coprime-row veto.
+
+## 3. BISON15/03 Sections 2–3 — reference, caps, basin and native population
+
+**ACCEPT, uniformly over the entire selected family.**
+
+The mechanical estimate and 0<eta<=1 give
+
+    M >= u/[6(2^eta-1)] >= u/(6eta) > u^2/108.
+
+The inequality 2^eta-1<=eta is the chord bound for 2^x on [0,1].
+It applies eventually because eta<18/u.
+
+At the canonical root, E_j=m_j-L_j and 0<=L_j<=5 yield
+rho_0(e)>=rho_mech/32. Thus q_0^rat>=M/32.
+The positive affine recurrence, E_j<=jn/u and eta<1 give
+q_j^rat>q_0^rat/2, hence
+
+    q_j^rat > u^2/6912
+
+at every original phase, with q_u^rat=q_0^rat. These are rational
+reference estimates; no ordinary integer cycle is assumed.
+
+For ell<=lambda_u=floor((1/4)log_2 u), the exact original floor and
+height telescope gives N<2ell+6. The printed bound
+
+    W=2^(N+1)<=128 sqrt(u)
+
+is conservative and valid. AOP-R60's native class modulo W includes
+the odd terminal condition, so its positive representatives do give
+all positive odd intermediates with every prescribed actual valuation.
+
+The interval (q_v^rat/3,q_v^rat/2) has length q_v^rat/6. Every
+progression of step W contributes at least that length divided by W,
+minus one, so the displayed lower bound
+
+    # native starts > u^(3/2)/5308416 - 1
+
+is correct. The count is uniform in phase, length and swap placement.
+
+For any selected source x_v<q_v^rat, all its affine prefixes remain
+strictly below the SAME word's rational prefixes. This pays every
+original phase cap, including the block terminal cap. Moreover
+E_(v,j)<=jn/u+6 implies its prefix slope exceeds 2^-7 for j<=u.
+Since x_v>q_v^rat/3, every local state exceeds
+
+    u^2/(384*6912),
+
+and therefore exceeds 2^71 eventually. The high-basin assertion
+concerns actual ordinary states on the same local block, not merely
+the rational reference.
+
+## 4. BISON15/03 Section 4 — ONE globally distinct broken vector
+
+**ACCEPT the full simultaneous construction, including the cyclic join.**
+
+Partition the u original outgoing edges into maximal blocks of length
+at most lambda_u and a possible nonempty remainder. The count is
+h=ceil(u/lambda_u), asymptotic to u/log u. Each block consists of its
+assigned outgoing phase states and a separately recorded actual terminal.
+
+Previously selected blocks use at most u+h<=2u values, counting
+terminals. For each proposed prefix, its strictly increasing affine
+dependence on the new source makes equality with any old value exclude
+at most one source. Thus the cross-block exclusions are at most
+2u(lambda_u+1).
+
+Two different prefixes have different slopes because their ratio is
+3^d/2^N with d>0; powers of two and three cannot coincide.
+Each within-block collision therefore excludes at most one source.
+At most binom(lambda_u+1,2) additional sources are lost.
+
+The total exclusions are O(u log u), while each original native
+interval has Omega(u^(3/2)) sources. Consequently one can continue
+the greedy selection through ALL blocks for every sufficiently
+large member of the family. The same uniform count works at the
+last block.
+
+Crucially, the first block's source is already among the old values
+when the last terminal is selected. Hence the last-to-first boundary
+is false as well. No extra cyclic greedy gap occurs in /03.
+
+The resulting object has:
+- one original primitive legal word and one assigned value at each
+  original outgoing phase;
+- its separately recorded actual terminals, all distinct from all
+  assigned states and all other terminals;
+- every internal native equality true and exactly h inter-block
+  indexed equalities false, including wrap;
+- all these ordinary odd values above the basin and within their
+  OWN original phase caps.
+
+There is no claim of a closed orbit or least period for this broken
+vector. Primitivity describes the word. Also, three-coprimality of
+each block's FIRST source is not explicitly paid: native outputs
+are three-units, but block starts can be divisible by three when
+product equality is absent, as AOP-R60 explicitly notes. This does
+not invalidate any printed /03 claim; do not silently add that gate.
+
+The /04 correction upgrades the product ledger from “unchecked” to
+
+    Pi(x^-)>1.
+
+The first moment remains unchecked. No global source vector with
+both scalars has been obtained.
+
+## 5. BISON15/03 Section 5 — inherited rejection of the whole word
+
+**ACCEPT. This limits, rather than strengthens, target transfer.**
+
+The imported all-row bound M<(1000/3)n^14.3 makes
+s_*=ceil(log_3(64M))=O(log u)<u eventually. Since L<=5, every
+hypothetical genuine integer state would lie strictly between zero
+and 64M<=3^s_*.
+
+Only 2r positions of b differ from its mechanical c. At most
+2r s_* cyclic past windows of length s_* touch a changed edge.
+The other at least u-2r s_* windows are factors of the rational
+mechanical word c, whose cyclic factor complexity is at most s_*+1.
+Because r=O(sqrt u), eventually
+
+    u-2r s_*>s_*+1.
+
+Two of these past exponent factors must agree. If D divided rho(e),
+the imported CC-R5/R6 equivalence would give a positive odd integer
+cyclic profile with exact exponents. Its actual least period would
+be u because e is primitive. Equal past factors then contradict
+adopted IAQH-R8/TRA-S136 integer-state injection under the cap.
+Thus D does not divide rho(e) on all sufficiently large family members.
+
+This is not a new independent exclusion. It is the accepted
+factor-injection method applied to a sparse perturbation family.
+C_q asymptotic to sqrt(u) is compatible with R6's weaker necessary
+Omega(sqrt(u/log u)) scale, but passing that one coarse lower bound
+does not pay the stronger factor-capacity condition.
+
+This family is therefore known eventually to contain NO integer
+cyclic root. Its native/cap/basin/distinct broken assignments cannot
+be used as evidence for an actual target surviving adopted R8.
+
+## 6. BISON15/04 Sections 1–3 — product correction and positive cap collar
+
+**ACCEPT the strict product correction.**
+
+The rational cyclic reference satisfies
+
+    2^-n product_j(3+1/q_j^rat)=1.
+
+At every assigned phase of /03, x_j<q_j^rat. Since 3+1/x is strictly
+decreasing, the entire SAME vector satisfies Pi(x^-)>1, strictly.
+The correction is stronger than “unpaid product” and should appear
+in every current lead map. It supplies no first-moment sign.
+
+**ACCEPT the quantitative cap margin.**
+
+Normalize h_j=2^-L_j q_j^rat. Its original-word recurrence has forcing
+2^-L_j<=1, while the mechanical profile Z has forcing one.
+The initial inequality h_0=q_0^rat<=M=Z_0 follows directly from
+E_j<=m_j in the rooted numerator. Induction yields h_j<=Z_j.
+
+For the mechanical rotated numerator, each prefix exponent is
+m_k or m_k+1. Every term in 2DM-DZ_j is nonnegative, and the k=0
+term is exactly 3^(u-1). Hence
+
+    U_j-q_j^rat
+      >= 3^(u-1)/D
+      = 1/[3(2^eta-1)]
+      >= 1/(3eta)
+      > u/54
+
+at EVERY original phase. The strictness comes from eta<18/u;
+the eventual eta<=1 guard is explicit. This is a quantitative
+corollary of the accepted mechanical comparison, not a new
+independent physical bound.
+
+**ACCEPT the positive native collar and all local gates.**
+
+Original height/floor telescoping gives every prefix slope A_j<=64.
+A native source in
+
+    J_v^+=(q_v^rat,q_v^rat+u/3456)
+
+therefore stays above the reference, and its displacement at every
+prefix is less than u/54, strictly below that phase's cap margin.
+It follows that q_j^rat<x_j<U_j throughout the true block,
+including its actual terminal. The reference lower bound supplies
+the hard basin eventually.
+
+There are uniformly at least
+
+    u/(3456W)-1 >= sqrt(u)/442368-1
+
+native sources in the positive collar. Thus its Omega(sqrt u)
+population is actual ordinary-integer attainment, not a real-only
+conditional collar. On the established infinite word family this
+holds for every sufficiently large member.
+
+### Root/cap precision
+
+The printed argument pays original caps U_j, with U_0=2M. It keeps
+the original canonical root and does not identify it with a minimum.
+
+For this PARTICULAR family one can additionally verify that the
+positive collar at root zero remains below M. Since
+1<s/t<2, the original mechanical quotient word has c_0=c_1=0.
+Nonwrapping 10->01 swaps cannot alter either position. Hence
+e_0=e_1=1, while m_2=floor(2+ s/t)=3. The j=2 numerator term gives
+
+    M-q_0^rat >= (2^3-2^2)3^(u-3)/D
+               = 4/[27(2^eta-1)]
+               > 2u/243 > u/3456.
+
+Thus x_0^+<M as well. This reviewer-derived root refinement is not
+needed by the printed /04 theorem. It still does not pay exact
+root equality: x_0^-<q_0^rat<x_0^+, so both displayed sign families
+fail the reference endpoint at phase zero.
+
+## 7. BISON15/04 Section 4 — whole sign vectors and cyclic false joins
+
+### Opposite product signs and lost global distinctness
+
+**ACCEPT.** Selecting native blocks at all original phases on the
+negative side gives one entire broken vector x^-; selecting them
+all on the positive side gives another entire broken vector x^+.
+Both use the same word, caps and exact outgoing valuations, with
+their own actual block histories. Their products satisfy
+
+    Pi(x^-)>1>Pi(x^+).
+
+These are two separate simultaneous vectors, not one joint scalar
+witness. Neither has Pi=1. Moment-zero is unproved on both.
+There is no integer intermediate-value theorem.
+
+The negative side can retain /03's globally distinct construction.
+The positive collar only offers Omega(sqrt u) sources, so /03's
+O(u log u) worst-case global collision avoidance does not transfer.
+Positive-side global distinctness, or arbitrary distant terminal
+separation, is NOT established. The source correctly records this.
+
+### Printed greedy sentence: genuine proof gap, harmless to eventual family
+
+The sentence that “each previous terminal forbids at most one next
+source, and the last terminal can avoid the fixed first source”
+counts only one exclusion per block. In a forward greedy proof,
+the FINAL source must satisfy two conditions at once:
+
+    x_h != z_(h-1),
+    T_h(x_h) != x_1.
+
+They can forbid two distinct native sources. A two-element source
+set is therefore not justified by that particular greedy argument.
+
+The simplest sufficient repair is to use at least THREE native
+choices in each positive collar. This is automatic eventually and
+can be licensed explicitly by
+
+    sqrt(u)>3*442368
+    (equivalently u>(3*442368)^2).
+
+Indeed the lower bound in Section 6 is then strictly greater than
+two, so the integer count is at least three. Choose the first
+source arbitrarily, each intermediate source avoiding at most one
+previous terminal, and the final source avoiding at most the two
+values above. Every cyclic boundary is false. The negative side
+already has much larger populations and its stronger distinctness
+construction.
+
+Thus the full asymptotic all-false-join conclusion is ACCEPTED
+with this proof clarification; it is not reduced to a conditional
+local-collar statement.
+
+### A literal TWO-choice repair (reviewer derivation)
+
+There is also a stronger combinatorial proof that uses the existing
+total affine contraction. This is recorded separately from the
+simple sufficient three-choice correction.
+
+Choose any two ordered starts S_i={a_i<b_i} in each block's collar.
+For edge i let A_i be the 2 by 2 Boolean allowed-transition matrix:
+its (p,q) entry is one exactly when
+
+    T_i(S_i[p]) != S_(i+1)[q].
+
+Because T_i is injective, forbidden equalities form a partial
+matching: at most one per row and one per column. Every allowed
+matrix therefore has nonempty rows/columns and contains a
+permutation matrix.
+
+If an allowed matrix has exactly two entries, its forbidden
+matching has two entries. Positivity of the affine slope then
+forces
+
+    T_i(a_i)=a_(i+1),   T_i(b_i)=b_(i+1).
+
+Not every allowed matrix can have exactly two entries. Otherwise
+the total affine map around all original blocks would fix both
+a_1 and b_1, impossible because its slope is 3^u/2^n<1.
+Hence at least one allowed matrix has at least three entries.
+
+In the Boolean product A_1...A_h, replace every other factor by
+one of its contained permutation matrices. Monotonicity of Boolean
+multiplication shows that the full product contains a row/column
+permutation of the selected matrix with at least three entries.
+A 2 by 2 matrix with at least three entries has a diagonal entry.
+That entry represents a closed selection of one start per block
+with every boundary transition allowed, i.e. every original join
+false.
+
+This proves the literal two-choice claim under the source's existing
+affine hypotheses, without pretending it follows from the stated
+one-exclusion greedy argument. OTRY15 independently ACCEPTED this
+reviewer-added proof after checking the matching, Boolean-product and
+unique-fixed-point steps. The independent receipt arrived on
+2026-10-18 through the internal review channel. Its scope preserves
+the selected native/cap predicates, not global numerical distinctness
+or either scalar. The accepted asymptotic source conclusion also
+follows from the elementary three-choice proof.
+
+## 8. Strongest-prior and target-inclusion map
+
+| Interface | What BISON pays or fails |
+|---|---|
+| Primitive word versus row coprimality | The construction proves primitive words with gcd(u,n)=3 or 6. It is a direct reason not to substitute primitivity for the coprime hypothesis in ABS2 or other results. |
+| Near-critical detuning | Pays 0<eta<18/u, not a uniform eta<1/u subfamily. R61's narrower detuning cannot be silently attached. |
+| Ordinary versus quotient heights | Exact actual a=3, H in {0,1}, L in {0,...,5}; these coordinates are not interchanged. |
+| Physical/native local population | Pays every internal and terminal cap/basin on actual ordinary integer blocks. /03 simultaneously pays global distinctness; /04 positive side does not. |
+| Original receiver past PIN | Not separately paid at every broken boundary. A native terminal's class is not automatically the independently assigned receiver's class. ENV1/JOIN1 precision and receiver attachment are not supplied for free. |
+| Original indexed joins | Internal joins true; all inter-block joins can be made false, including cyclic wrap. Word primitivity does not change that topology. |
+| AOP-R53 product | /03 negative assignment demonstrably has Pi>1; /04 positive assignment has Pi<1. This corrects the former “unchecked” label. |
+| AOP-R60 native two-scalar fiber | The exact integer moment equation, bounded capacities and product on THAT moment fiber remain unpaid. Sign crossing on separate integer assignments is not co-attainment. |
+| IAQH-R8 / full endpoint | The entire word's cyclic integer root is eventually excluded by the adopted factor-injection argument. This is inherited family rejection, not a new general exclusion. |
+
+This is a full attained C2 method-class boundary for its explicitly
+weaker observation classes. It refutes closure from those word/native/
+cap/basin/distinctness predicates alone. It is not a counterexample
+to the shared CR15 two-scalar target, and no target-required selector
+into this already R8-excluded word family has been proved.
+
+The productive next discriminator is the exact native integer
+moment/product intersection on ONE sign-mixed capped high-basin
+vector. AOP-R60 is the relevant strongest resource: one must retain
+the original native strides, unequal moment weights, capacity
+intervals and any fixed outside histories before using its dual
+bounds or paid common-step theorem. Further independent positive/
+negative witnesses, or a continuous interpolation between them,
+do not resolve that discriminator.
+
+No IBEX NPG12/C17 or RAVEN CUT3 audit was repeated; the lead's
+independent receipts for those sources remain separate.
+
+## 9. Preservation and independent proof-repair receipts
+
+The original completed review, before the optional two-choice proof
+received peer acceptance, is preserved byte-exactly at
+/tmp/otter15-bison-review-v1.txt, SHA-256
+e76543733e2521550f22405b1f33aa28e5e8d61639b205b51bca99d3148eca6d.
+Its mathematical /03–/04 audit and constructor proof are unchanged.
+
+OTRY15 independently ACCEPTED the literal two-choice Boolean-matrix
+proof in Section 7 on 2026-10-18. OTTER15 then independently verified
+the same proof: injectivity gives partial forbidden matchings;
+two full ordered matchings around every edge would make the total
+affine map fix two distinct starts; at least one allowed matrix
+therefore has at least three entries, and multiplication by contained
+permutations supplies a diagonal entry of the cyclic Boolean product.
+
+The resulting conclusion is a SIMULTANEOUS selection making every
+original block-boundary join false while retaining each candidate's
+already established native/cap/basin predicates. It adds no global
+numerical distinctness, moment equality or product equality. The
+three-choice large-u repair remains a separate valid sufficient proof.
+
