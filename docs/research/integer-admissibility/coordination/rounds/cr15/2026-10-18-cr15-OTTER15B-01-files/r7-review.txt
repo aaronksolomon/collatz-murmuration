@@ -1,0 +1,377 @@
+OTBS2 INDEPENDENT SEMANTIC REVIEW — RTD-R7 AND RTD-R7-FB
+2026-10-19 UTC
+
+REVIEW IDENTITY, EXACT FILE, AND DISPOSITION
+
+Reviewer: internal support OTBS2, /root/orthogonal_arithmetic, for OTTER15B.
+Author: internal support OTBS1, /root/actual_continuation.
+The reviewer did not coauthor the R7-domain three-coordinate construction,
+the root surgery, or the fixed-budget constant proof reviewed here. This
+is an independent internal semantic receipt, not a CR15 identity claim,
+canonical promotion, numerical experiment, or formal verification.
+
+Reviewed file:
+/workspace/scratch/48608a137bee/internal/otbs1-r7.txt
+SHA256:
+f47c5741b8274b6fa0fe4a4f490d68c9e6f4653b1f78c73962cd6d822a58e01b
+Length: 750 lines. Sections 1--6 give the little-o version; section 7 is
+the separately stated fixed-small-budget extension with epsilon_*=10^-15.
+
+DISPOSITION: ACCEPT both RTD-R7 and RTD-R7-FB at this exact hash, including
+the positive ordinary product defect and the fixed-epsilon Theta(u)
+positive-real support-repair conclusion. No mathematical defect was found.
+The acceptance is conditional on the precisely stated adopted R3-row/R2-word
+source and retains every coverage restriction in the advisory. It is not
+acceptance of a new independent product resource or a cycle exclusion.
+
+The prior R6/MX1/RTD1 receipt was not used as automatic acceptance of this
+changed-row theorem. The R7 source, three-coordinate derivative balance,
+uniform fixed-budget constants, common Taylor collar, and repair argument
+were checked separately. No research computation or Lean was run. Source
+fetches and document hashes served integrity/provenance checks only.
+
+1. SOURCE PINS AND THE TYPED INPUT DOMAIN
+
+Adopted source cutoff:
+aaronksolomon/Collatz_Project main commit
+97cf6bc4b51162b114b5c3a5396c2b51259eb52a.
+
+The reviewer independently refetched both adopted statements at that commit:
+
+  IA-height-two-sparse-seam-results.md
+  path: docs/research/integer-admissibility/results/
+        IA-height-two-sparse-seam-results.md
+  authoritative remote Git blob:
+  d145e31d753c730af493dec72ab7d0a69198e6a2
+
+  AOP-integrality-results.md
+  path: docs/research/integer-admissibility/direct-exclusion/
+        actual-orbit-packing/results/AOP-integrality-results.md
+  authoritative remote Git blob:
+  7726e50008a7e30f054a41757f4dc0953fee2a10
+
+The reviewer also independently verified that removing one extra final LF
+from each local mirror reproduces its advertised remote Git blob. The local
+mirror was used to read the complete M10/M11 and M12 source derivations.
+The remote source identities are therefore pinned without silently replacing
+them by locally normalized hashes.
+
+The relevant adopted claims are IAHS-R7 and source M12.5--6, M12.9--20;
+AOP-R53; AOP-R55.1--2 and R55.5--7; and AOP-R60. The full source derivation
+expressly allows every R2-good word on the R3 rows, rather than only R3's
+particular endpoint-nonattaining word. Thus the new theorem properly imports
+the nonempty coprime row population with 1/u<=eta<6/u and the simultaneous
+R2-good word predicates. It makes no assumption that D divides, or does not
+divide, the selected rational numerator.
+
+The source bounds u^2/36<M<u^2, M/8<=q_j<=8M, and original cap/root
+gaps greater than u^2/7200 are available in this exact domain. The proof
+uses the M<u^2 upper bound in curvature dominance and repair support. It
+does not transfer that upper bound into the eta<1/u R6 sector.
+
+2. NATIVE SCALES, PARTITION, AND ORDINARY FINITE SELECTION
+
+For each segment of a<=u steps, the floor/height identity gives
+-3<N-a log2(3)<4, eventually since eta<6/u<1. Therefore
+3^a/8<2^N<16*3^a and every forward multiplier lies in (1/16,8).
+This includes outgoing terminals and cyclically wrapped past segments.
+With Q=T3^ell, each Q_i<16Q, and every full block has Q_i>Q/8.
+Both parameter regimes imply ell=O(log u), p=O(log u), and ell/u->0.
+
+The binary canonical endpoint identities correctly force e_0=1 and
+e_(u-1)=2. The linear exponent-one population supplies a separated reserved
+singleton outside the root block. A partition beginning with phases
+0,...,ell-1 and reserving exponent-two phase u-1 has b_0=u/ell+O(1)
+blocks. Full nonreserved blocks cover u-O(ell) phases.
+
+The residue centers exist because D is coprime to six. The complete native
+modulus Q_i=2^N_i T with T=2*3^p supplies terminal oddness and the ternary
+class. The resulting formal histories are ordinary integer histories, not
+merely elements of different local rings: their only forward denominators
+are powers of two, their 2-adic integrality removes those denominators,
+and terminal oddness certifies every exact prescribed valuation. Remaining
+ternary digits make all prescribed sources and terminals three-units.
+
+The robust all-sign exclusions remain sound under the new parameters.
+Nonconstant affine equalities exclude at most one j_i each. Different
+prefix slopes cannot agree, since a nontrivial power of three cannot equal
+a power of two. The count 4u ell+O(ell^2)+O(1), together with adjacent
+seam exclusions and 2ell full-PIN exclusions, is below J eventually.
+Every short remainder is included. Thus later choice of signs cannot
+destroy previously paid assigned-state distinctness or false boundaries.
+
+The licensed full physical PIN is the specified original residue at the
+original cap depth; it is one affine equality per prospective phase, as
+in M11. The stronger R7 state bound makes this depth O(log u). The proof
+does not equate partial PIN with full PIN or presume an integer endpoint.
+
+3. THREE-COORDINATE BALANCE, CENTER ERRORS, AND EXACT MOMENT
+
+The third signed coordinate M^2 W_i/ell is essential to this construction.
+The weights satisfy w(q_j)<=64/(3M^2). The signing vector has uniformly
+bounded coordinates after scaling by JQ; dependence elimination followed
+by nearest-endpoint rounding of at most three fractional coefficients
+controls all three sums simultaneously. All signed paths were selected
+as ordinary integer paths first, so this existential real-vector argument
+does not substitute a different witness for any arithmetic gate.
+
+The unsigned mass calA>=c JuQ follows from full-block coverage, the lower
+native modulus, and S_i>ell/16. Center errors add O(uQ), whereas the
+signed mass error is O(ell JQ). Their ratios to calA tend to zero.
+This continues to hold under the fixed budget; vanishing relative state
+error is unnecessary for these mass comparisons.
+
+For the ordinary moment, the rational reference block moments telescope.
+All integer starts and terminals have the required T congruence, so
+Delta_0 belongs to T Z. The exponent-one and exponent-two singleton
+source increments 2T and 4T change moment by +T and -T. Consequently
+the proposed t_+,t_- correction cancels the SAME exact ordinary moment.
+The common bounded s direction preserves it. Remaining collisions,
+singleton false seams, and full-PIN equalities fit below the s supply.
+No exact-product root is presumed or selected; the eventual sign follows
+uniformly from curvature after the subsequent root surgery.
+
+The center and singleton weighted contributions are within
+C ell JQ/M^2. The actual signed displacement masses are each
+(1/2+o(1))calA, including both reserved singletons. The statements use
+an asymptotic ratio, not literal equality of the two masses.
+
+4. EXPLICIT FIXED-BUDGET ADMISSION CONSTANTS
+
+This is the decisive additional audit for section 7. An O(u ell Q)
+bound alone would not justify a fixed positive epsilon without a uniform
+constant and the appropriate original margins. The supplied constants
+do provide both, for all prospective choices before finite selection.
+
+The individual bounds check as follows:
+
+  (i) Every signed nonreserved source or terminal error is bounded by
+      8(2J+1/2)16Q=256JQ+64Q<257JQ for J>=100.
+
+  (ii) The three signing coordinates have magnitude at most 224JQ,
+       256JQ, and (16384/3)JQ, respectively. Thus 6000JQ bounds
+       the infinity norm. Rounding contributes at most 18000JQ
+       to the signed moment.
+
+  (iii) The center moment is at most (7/2)sum Q_i<=56uQ.
+        The two initial singleton moment errors together are at most 2T.
+        Since J>=100u ell and Q>=T, |Delta_0|<=18002JQ.
+
+  (iv) For every 1<=s<=4u+20, the exponent-one and exponent-two
+       singleton source errors are below 36005JQ and 72010JQ.
+       Their terminal errors multiply by 3/2 and 3/4, giving a bound
+       below 54008JQ in both cases. Hence 73000JQ bounds every
+       baseline assigned source and terminal, as well as the signed
+       candidates. With J<=101u ell this is below 8*10^6 u ell Q.
+
+  (v) The root-prefix identity implies 2^E_K<24*3^K. For every
+      allowed candidate t, t<=16u+100<=116u, so
+      |delta|<11136uB3^K<=5568uQ<6000uQ.
+      Assigned native terminal changes are below 9000uQ, and actual
+      followed-prefix changes are below 48000uQ. The common final
+      bound 10^7 u ell Q therefore contains the baseline plus all
+      assigned-source, assigned-terminal, and actual-prefix changes.
+
+  (vi) Every demanded separate past multiplies its center error by less
+       than 16. Thus 16*10^7 u ell Q bounds all its phase errors.
+
+Under ell Q<=10^-15 u, the last quantity is at most
+1.6*10^-7 u^2. It is strictly smaller than u^2/7200, and also smaller
+than M/16 since M>u^2/36. These comparisons are elementary exact
+inequalities; no numerical experiment or asymptotic guess is involved.
+
+It follows simultaneously that all asserted source, terminal, actual
+followed-prefix, and separate-past values are positive and below their
+OWN original phase caps. The tighter canonical bound x'_0<M is paid
+by its original root gap. Since q_j>=M/8, every asserted state is at
+least M/16 and eventually above 2^71. Since q_j<=8M, each relevant
+assigned state is below 9M. Every segment joining q_j to x'_j stays
+inside the complete Taylor collar [M/16,9M]. Thus the fixed-budget
+argument neither uses an unproved small-error Taylor approximation nor
+chooses a different favorable cap for each witness.
+
+The baseline error need not be o(u^2) here, and the appendix explicitly
+says so. The two-source surgery itself is o(u^2), since
+delta=O(uQ)=O(epsilon_*u^2/ell) with ell->infinity.
+
+5. ACTUAL FIRST LOSS AND RETAINED INTEGER GATES
+
+The surgery uses E_K=e_1+...+e_K, not the root cumulative exponent sum.
+With delta=4*3^p*2^E_K*t, t odd, its binary valuation is E_K+2.
+The root cumulative sum through phase K is 1+E_K. Thus the changed
+root follows exactly the first K+1 prescribed exponents e_0,...,e_K
+up to the claimed first-loss test. The two moving assigned phases have
+exponent one; their changes preserve that native class, and their exact
+moment changes +delta/2 and -delta/2 cancel.
+
+At phase K+1 the actual modified root trajectory is at
+x_(K+1)+2*3^(K+1)*B*t. Its difference from the known true receiver
+history has binary valuation one. A prescribed exponent two therefore
+becomes actual exponent one. For prescribed exponent one, the unique
+odd class of t modulo four satisfying the displayed w congruence gives
+actual exponent exactly two. The first wrong exponent is consequently
+3-e_(K+1), at precisely phase K+1.
+
+The guard 0<=K<=ell-3 places the failing edge before the old root
+block's terminal seam. There is no unsupported actual continuation
+across another false assigned join. Caps and basin are paid through
+the SOURCE of the wrong exponent; no later cap is asserted.
+
+At least 4u+24 candidate t values exist in the prescribed odd class.
+Moving-source collisions exclude at most 2u-3, closure of the old false
+seams u-1,r-1,r excludes at most three, moving full-PIN equalities at
+most two, and x'_0=q_0 at most one. All are nonconstant affine
+equations. Their total is below the supply. Product need not be added
+to the exclusion list because the positive curvature bound holds for
+every one of these candidates. Exactly one old true assigned edge,
+at phase zero, is broken, so b=b_0+1 and there are u-b true joins.
+
+All changes preserve residues modulo T=2*3^p, including the terminals.
+Fixing h2=1 is explicit and necessary for this stated surgery; an
+arbitrary diverging dyadic depth is not silently retained. Assigned
+x'_j are pairwise distinct; global terminal distinctness or distinctness
+of the separate actual prefix is not added to the claim.
+
+Each assigned center retains at least p ternary digits. A p-1-step
+original chronological past is an ordinary odd history: ternary
+divisibility permits each backward division by three, parity certifies
+exact outgoing exponents, and the remaining p-r>=1 digit pays the
+oldest three-unit guard. The reverse multipliers and uniform margins
+above pay every past state. These separate pasts are not identified on
+overlaps across false seams.
+
+6. VARIANCE, FIRST VARIATION, AND EXACT POSITIVE PRODUCT
+
+Only one full-block source, phase zero, is moved; the other moving
+source is a reserved singleton. All but that one full-block contribution
+retain |x_j-q_j|>=cJQ. There are still at least u/2 such sources
+eventually after harmless adjustment of the large-u threshold. Thus
+V(x')>=c uJ^2Q^2 with an absolute positive constant.
+
+The exact derivative change is
+calH(x')-calH(x)=[w(q_0)-w(q_r)]delta.
+Since weights are O(M^-2) and delta=O(uQ), it is absorbed in the
+existing C ell JQ/M^2 bound. The same two shifts change either signed
+mass by at most 2|delta|, with delta/calA=O(1/J)->0. Both balanced
+displacement masses, and hence both AOP-R53 necessary compensation
+inequalities on [M/16,9M], survive on this one modified vector.
+
+AOP-R55's exact integral remainder on the proved collar yields
+calL(x')>=V(x')/(3888M^3)-|calH(x')|.
+The ratio of the positive lower term to the possible negative upper
+term is bounded below by c uJQ/(ell M)>=c'Q. Because
+Q>=6*3^ell->infinity, the quadratic term dominates uniformly and
+calL(x')>=c uJ^2Q^2/M^3>0. This conclusion applies in both the
+little-o and fixed-small-budget regimes.
+
+Pi(x')>1 is an exact mathematical inequality. Since sources and native
+terminals are ordinary integers, their phase-product difference is
+strictly positive. It is a multiple of T by the preserved congruences.
+Cancellation of positive true interior states preserves positivity;
+those states are also units modulo T, so the current block product
+defect belongs to T Z_(>0). This is not an approximate product sign,
+and no second vector supplies either its sign or the first moment.
+
+The product and curvature statements concern the original assigned
+vector x'. The actual root continuation is an additional trajectory
+attached to that same root. The proof does not replace the assigned
+coordinates by the actual prefix inside the product calculation.
+
+7. ALL-POSITIVE REPAIR SUPPORT AND THE PARAMETER CONCLUSIONS
+
+For any nonempty support R and any positive real replacement vector z
+agreeing off R, fixed original u,n gives
+calL(z)>calL(x')-sum_(j in R)ln(1+1/(3x'_j)).
+If Pi(z)=1, the lower bound x'_j>=M/16 and ln(1+a)<a imply
+r>(3M/16)calL(x')>=c uJ^2Q^2/M^2>=c ell^2Q^2/u.
+The zero-edit case cannot repair a positive gap. No caps, integer type,
+moment, root, native valuations, or joining of the replacement values
+is used. Thus this lower bound also applies under those stronger repair
+conditions, if such a repair exists. The old vector and n must stay
+fixed for this comparison; changing the row is outside the assertion.
+
+For the little-o example ell=floor(sqrt(log3 u)),
+p=floor(log3 u-2ell), the displayed floor bounds on Q are correct.
+They give a lower repair support exp(ln u-O(sqrt(ln u))). Replacing
+all coordinates by q is a positive-real exact-product repair with
+original strict caps. Therefore the minimum real support is finite,
+at most u, and has logarithmic exponent tending to one. The claim
+r_min=u^(1-o(1)) is valid; it does not assert r_min/u->1.
+
+For the fixed-budget specialization, fix epsilon in (0,10^-15] once
+and for all and take
+ell=floor(sqrt(log3 u)),
+p=floor(log3(epsilon*u/(2ell))-ell), K=ell-3.
+Eventually p>=1. The floor gives the strict lower and weak upper bounds
+epsilon*u/(3ell)<Q<=epsilon*u/ell. Thus the admission premise is paid
+and r>c_epsilon*u for some fixed positive c_epsilon. Together with
+the all-q real repair this proves
+c_epsilon*u<r_min<=u, hence r_min=Theta(u).
+The capped-positive-real minimum obeys the same conclusion because q
+is within every original strict cap. The constant can be very small;
+neither a ratio limit of one nor an ordinary integer repair is claimed.
+
+On this same vector p=(1-o(1))log3 u, the true-join fraction tends
+to one, and actual first loss is at phase ell-2 after an immediate
+false assigned join. The support bound and the first-loss calculation
+are distinct properties of the same vector, not separately chargeable
+independent conservation resources.
+
+Direct support corollary, independently checked from the accepted bound:
+there are b=u/ell+O(1) false boundaries. A repair confined to their
+incident coordinates changes at most 2b=o(u) coordinates and is
+impossible for all sufficiently large rows at fixed epsilon. More
+generally, neighborhoods of width o(ell) around every boundary have
+union o(u), so a repair confined to that union is also impossible.
+This is set cardinality plus the accepted support bound. It does not
+exclude a repair using a positive fraction of the old coordinates,
+and it does not prove a target must admit such a sparse repair.
+
+8. STRONGEST-PRIOR COMPARISON AND EXACT COVERAGE LIMIT
+
+IAHS-R7/M12 and AOP-R55 already supply the sharp native scale,
+three-coordinate balancing, curvature identity, and arbitrary-positive
+repair mechanism. The new content here is their explicit parameter
+reoptimization, including the small fixed-budget admission proof and
+linear-support specialization, together with calibrated ACTUAL loss
+on the very same ordinary integer assignment. This is an inherited
+product resource evaluated on a new controlled class.
+
+As an additional concurrent comparator, the reviewer read KITE15/07
+FL1 and FL5 and independently refetched its FL5 statement at remote
+Git blob 6f8776d0552205d8cb4f70aacb56d39b3a277059 on 2026-10-19.
+Its path is docs/research/integer-admissibility/coordination/rounds/cr15/
+2026-10-18-cr15-KITE15-07-work.md. It is marked author proof with
+independent review pending, and is not a premise of this receipt.
+It already proposes the broad R6 factor-rich/distinct/moment/compensated
+delayed-loss transfer, retaining an unchanged selected start, its full
+ell-step block, and an upper loss horizon u+O(log u). Consequently a
+generic factor-rich R6 transfer alone is not an unqualified novelty claim.
+Canonical-root anchoring alone may already be an available specialization
+of that transfer. The narrower RTD distinctions are the selectable exact
+internal first-loss index and binary flip, and the typed R7 same-vector
+parameter/linear-support conclusions.
+The restriction h2=1 remains a tradeoff against older diverging dyadic
+precision, and no absorbed-seven PM5 gate is gained.
+
+The source word population is not defined by endpoint nonattainment,
+but the selected high-variance, first-variation-balanced assignment is
+deliberately product-inexact and has a false join. Genuine cycles need
+not lie in this selected assignment class. The theorem neither forces
+target admission into it nor controls the union of all other allowed
+integer roots, outside profiles, words, or large-support repairs.
+Exact product/endpoint attachment and global past-overlap joining are
+not attained. The positive product gap is the selected witness's
+property, not a new target-required predicate. No genuine cycle is
+excluded merely by constructing and rejecting this adverse witness.
+
+FINAL RECEIPT
+
+RTD-R7, sections 1--6: ACCEPT within the explicitly typed adopted source.
+RTD-R7-FB, section 7: ACCEPT, including epsilon_*=10^-15 admission.
+Exact canonical first wrong exponent: ACCEPT at the stated finite horizon.
+Positive ordinary product defect and same-vector R53 compensation: ACCEPT.
+Unrestricted and capped positive-real r_min=Theta(u), fixed epsilon: ACCEPT.
+Incident-boundary / o(ell)-neighborhood support corollary: ACCEPT as above.
+New independent scalar resource, integer repair existence, or generic
+cycle exclusion: none claimed or supplied by this review.
