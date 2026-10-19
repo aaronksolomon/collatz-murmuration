@@ -19,3 +19,24 @@ No Lean/formal checking, package installs, external network job or paid computat
 ## Frozen exact invocation before execution
 
 Published source: [probe.py](probe.py), Git blob hash available from same folder. Execute an unchanged local copy with command `python3 /mnt/data/raven07_probe.py` and save its JSON standard output verbatim to `/mnt/data/raven07_result.json`. Implementation uses SciPy MILP with objective the sum of log ratios; bounds are MAX_CASES=8, MAX_PAIRS=5000, MAX_V_PER_WORD=200, 5 seconds/solve and node_limit=30000. Recheck exact integer moments and output product fractions for every returned selected tuple. This run compares native phase source/terminal strict physical caps with one capped contractor source; the contractor terminal cap, all original indexed joins, root endpoint, hard basin and full least-period constraints remain unpaid. Solver statuses do not prove broader mathematical nonexistence.
+
+
+## Completed frozen bounded run, 2026-10-18
+
+Executed local unchanged copy of [probe.py](probe.py) with the preregistered command and published [result.json](result.json). Python 3, SciPy/HiGHS; no package installations, external jobs, Lean/formal checks, enlargement, or second panel. Original word population: **7** valid rows of the declared 1^m,E family, with 7 capped contractor starts (no 200-start truncation). Only **7** contractor cases entered the attempted comparison, and **8** MILP solves were actually called (empty per-phase populations were rejected before solving). All returned selected tuples were rechecked with exact integer moment, native 2-adic class, source/terminal phase cap and rational product arithmetic by the script. The reported solver optimal/infeasible statuses remain finite computational evidence without independent MILP certificates.
+
+| Word \((m,E)\), contractor \(v\) | Baseline native-moment result | Added global distinctness | Interpretation |
+|---|---|---|---|
+| \((5,6),21\) | first two free phases have empty capped native class | not run | already rejected by native/cap |
+| \((6,6),21\) | returned moment witness \((3,3,7,7,7,7)\), exact \(\Pi=366025/453789<1\) | MILP infeasible; exact sum obstruction \(S=34<6(13)=78\) | distinctness adds a moment restriction, **but all-start three-unit gate already fails** (values 3) and product equality has not been attained |
+| \((7,6),21\) | moment witness \((3,7,3,7,3,3,7)\), exact \(\Pi=831875/583443>1\) | MILP infeasible; exact sum obstruction \(S=33<7(15)=105\) | native three-unit minimum \(7m=49>S\) already rejects; no new target-including effect |
+| \((5,5),53\) | MILP infeasible | skipped | finite null on declared caps, not a uniform proof |
+| \((7,8),85\) | empty early capped native phase classes | skipped | native/cap gate already rejects |
+| \((7,6),149\) | candidate min \((11,15,23,35,63,63,67)\), exact \(\Pi=164256805/186791913<1\) | candidate min \((11,15,23,35,63,71,59)\), exact \(\Pi=163024237/185375817<1\) | distinctness changes the approximate optimum by the **exact witness comparison** \(53548232/782471323557>0\), but does not cross 1; multiple sources (15,63) are divisible by three |
+| \((7,6),277\) | MILP infeasible | skipped | finite null only |
+
+The two candidate products at \(v=149\) were compared as exact positive rational numbers; the adjective "minimum" is a solver output, **not an independently mathematically certified global minimum**. No selected tuple satisfies \(\Pi=1\), and the run is not an attained two-scalar integer construction or a countercycle. In particular none meets all of physical caps, three-unit inputs, global distinctness and exact scalar product.
+
+**Outcome:** no case in this frozen panel demonstrates a **new rejection beyond the strongest full AOP-R60 plus three-unit/phase-genealogy baseline**. The apparent moment/distinctness exclusions at \(v=21\) are already caught by the simpler target-required three-unit minimum \(r_i\ge7\) on these native exponent-one classes. The \(v=149\) comparison shows a small gain relative to independent-coordinate native optimization but not a rejection. No larger panel is authorized by this null.
+
+**Successor question:** prove the general strict distinctness variance premium analytically, then ask whether it survives **three-unit, original phase caps, receiver/past-PIN, and stronger R60 scalar extrema** on a *single* target-covered word. If a stronger comparator always absorbs it in the tested family, change representation rather than merely increasing \(m\) or \(E\).
