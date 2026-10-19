@@ -9,15 +9,15 @@ For incoming depth $p\ge0$, put $W=4\cdot3^p$, $g=\gcd(D,\rho_0)$, and $d_{\rm r
 **Proof.** While exponents agree,
 $D(x_j-q_j)=3^j(Dx_0-\rho_0)/2^{E_j}$.
 The binary valuations of the two terms of the next numerator are $e_j$ and $v-E_j$. Their unequal valuations take the minimum; equal odd units add to a strictly higher valuation, proving the first-loss clock. The normalized mechanical recurrence for $z_j=2^{-L_j}x_j/X_j^{\rm mech}$ is
-\[
+~~~math
 z_{j+1}=\frac{3X_j^{\rm mech}}{3X_j^{\rm mech}+1}z_j+
 \frac{2^{-L_j}}{3X_j^{\rm mech}+1}.
-\]
+~~~
 It preserves $0<z_j\le1$ from $x_0\le M$ and proves the upper caps along matching prefixes. The nearest-class condition gives nonzero integer
-\[
+~~~math
 c(r)=\frac{Dr-\rho_0}{gW},\qquad
 0<|c(r)|\le d_{\rm rat}.
-\]
+~~~
 Since $e_0=1$, a matching $j$-prefix requires $2^{E_j-1}\mid c(r)$. A full turn would require $2^{n-1}\le d_{\rm rat}$, impossible because $0<\eta\le1$ implies $D<2^{n-1}$. The same defect calculation yields the stated native-class radius for an arbitrary nonreference full-turn replacement. For the UF2 nearest lower root $q_0-a_0\le W$, positivity of affine prefixes gives $x_j/q_j\ge a_0/q_0>1-W/\kappa$, and $q_j>\kappa$, proving the stated basin and upper caps up to the wrong source. QED.
 
 **Disposition:** The native clock and denominator are inherited AOP-R60/MIX3 resources. This export proposes ONLY their scoped attained UF2-family consequence and phase-cap priority as dependent corollaries. It does NOT provide the full original indexed joins or an exact product-one integer point, and does not cover a genuine cycle's unselected root.
