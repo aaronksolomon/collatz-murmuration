@@ -600,3 +600,78 @@ theorem rawCycleLowerStripOfNonnegativeRoot
 end CollatzCandidates.EndpointArithmetic
 
 #print axioms CollatzCandidates.EndpointArithmetic.rawCycleLowerStripOfNonnegativeRoot
+
+/-!
+LARCH1/06 same-root conditional consumers with no caller lower-strip
+assumption. This lower strip is a proved fact of the original actual
+nonnegative raw cycle. No new root or phase is selected.
+-/
+namespace CollatzCandidates.EndpointArithmetic
+
+/-- Original actual-word endpoint, deriving the lower strip at the same
+physical root rather than accepting it from an unrelated caller. -/
+theorem wordDerivedEndpointOfRawCycleNoLowerPremise (w : Words.ExponentWord)
+    (c : Cycles.RawCycle w) (hroot : 0 ≤ c.root)
+    (hu : 0 < w.length)
+    (hpos : ∀ i, i < w.length → 1 ≤ w.getD i 0)
+    (hhi : Words.totalExponent w < 2 * w.length)
+    (hcut : ∀ t, t ≤ w.length →
+      Words.prefixExponent w t ≤ t * Words.totalExponent w / w.length) :
+    let X := c.root.toNat
+    let u := w.length
+    let a := wordGapGcd w
+    let k := wordQuotientCount w
+    let H := wordHeight u a k w
+    let D := 2 ^ Words.totalExponent w - 3 ^ u
+    (X : Int) = c.root ∧
+      0 < a ∧ 0 < k ∧ a * k < u ∧
+      HeightLegal u (floorC u k) H ∧
+      coefficientGcd (coefficientWord u k H) = 1 ∧
+      Nat.Coprime ((2 ^ a - 1) / Nat.gcd D (2 ^ a - 1))
+        (D / Nat.gcd D (2 ^ a - 1)) ∧
+      0 < X ∧ reducedEndpoint u a k D H X := by
+  have hw : w ≠ [] := by
+    intro hz
+    simp [hz] at hu
+  exact wordDerivedEndpointOfRawCycle w c hroot hu hpos
+    (rawCycleLowerStripOfNonnegativeRoot c hw hroot) hhi hcut
+
+/-- Physically rotated endpoint preserves the exact supplied s,y,c',X and
+derives the original lower strip from the same c.root. -/
+theorem wordDerivedEndpointOfPhysicallyRotatedCycleNoLowerPremise
+    {w : Words.ExponentWord}
+    (c : Cycles.RawCycle w) (hroot : 0 ≤ c.root)
+    (s : Nat) (hs : s ≤ w.length)
+    (hu : 0 < w.length)
+    (hpos : ∀ i, i < (w.rotate s).length →
+      1 ≤ (w.rotate s).getD i 0)
+    (hhi : Words.totalExponent w < 2 * w.length)
+    (hcut : ∀ t, t ≤ (w.rotate s).length →
+      Words.prefixExponent (w.rotate s) t ≤
+        t * Words.totalExponent (w.rotate s) / (w.rotate s).length) :
+    ∃ (y : Int) (c' : Cycles.RawCycle (w.rotate s)) (X : Nat),
+      Cycles.Path (w.take s) c.root y ∧
+      c'.root = y ∧
+      (X : Int) = y ∧
+      X = c'.root.toNat ∧
+      (let u := (w.rotate s).length
+       let a := wordGapGcd (w.rotate s)
+       let k := wordQuotientCount (w.rotate s)
+       let H := wordHeight u a k (w.rotate s)
+       let D := 2 ^ Words.totalExponent (w.rotate s) - 3 ^ u
+       0 < a ∧ 0 < k ∧ a * k < u ∧
+         HeightLegal u (floorC u k) H ∧
+         coefficientGcd (coefficientWord u k H) = 1 ∧
+         Nat.Coprime ((2 ^ a - 1) / Nat.gcd D (2 ^ a - 1))
+           (D / Nat.gcd D (2 ^ a - 1)) ∧
+         0 < X ∧ reducedEndpoint u a k D H X) := by
+  have hw : w ≠ [] := by
+    intro hz
+    simp [hz] at hu
+  exact wordDerivedEndpointOfPhysicallyRotatedCycle c hroot s hs hu hpos
+    (rawCycleLowerStripOfNonnegativeRoot c hw hroot) hhi hcut
+
+end CollatzCandidates.EndpointArithmetic
+
+#print axioms CollatzCandidates.EndpointArithmetic.wordDerivedEndpointOfRawCycleNoLowerPremise
+#print axioms CollatzCandidates.EndpointArithmetic.wordDerivedEndpointOfPhysicallyRotatedCycleNoLowerPremise
