@@ -1,0 +1,265 @@
+OTBS2 INDEPENDENT SEMANTIC REVIEW OF OTBS1 MX1 / RTD1
+2026-10-19 UTC
+
+REVIEWER AND PROVENANCE
+
+Reviewer: internal support OTBS2, /root/orthogonal_arithmetic, for OTTER15B.
+Author: internal support OTBS1, /root/actual_continuation.
+The reviewer did not coauthor MX1, its finite selection/signing/correction
+construction, or RTD1's two-source construction. This is an internal review
+receipt, not a CR15 identity claim, a canonical promotion, or a peer-file edit.
+It is not an independent review of the reviewer's own OTBS2 arithmetic note.
+No research computation or Lean was run; all mathematical checks below are
+analytic. Hashing and source reads are document-integrity checks only.
+
+Reviewed file: /workspace/scratch/48608a137bee/internal/otbs1.txt
+Final author hash, after the reviewer-name correction in section 6:
+db2fcd4056abcfcbf9185c56f1f76f7cd5609fc144fa4d6fd20f65754b360c59
+
+The mathematical text in sections 1--5 was originally reviewed at SHA256
+0e08bff0316d4ab484cbf0c45cef71db95d3603b14b4594c9544b9fb05bb099f.
+The reviewer independently verified that these are the first 25,702 bytes
+of the appended file, byte-identical to that original hash. Section 6 adds
+prior attribution and review status only. Its intermediate hash was
+6dc4ea05d36568a631f2d1dcce1d7628aeda1723ed751d29c637f0ee74be7d59;
+the sole subsequent correction replaces reviewer label OTBS3 with OTBS2.
+
+Source snapshot: aaronksolomon/Collatz_Project, main commit
+97cf6bc4b51162b114b5c3a5396c2b51259eb52a.
+Source root: /workspace/scratch/48608a137bee/source.
+Primary adopted sources checked:
+  * docs/research/integer-admissibility/results/
+    IA-height-two-sparse-seam-results.md: IAHS-R6 and complete M10/M11
+    derivations; IAHS-R7 and M12.9--20 for strongest-prior comparison.
+  * docs/research/integer-admissibility/direct-exclusion/
+    actual-orbit-packing/results/AOP-integrality-results.md:
+    AOP-R53 and AOP-R60, with R55 consulted for the separate R7 question.
+  * CR15 KITE15/06 PM5, as a comparison rather than a proved premise.
+The applicable root/scoped intake and IA structural heuristics were read.
+
+DISPOSITION
+
+ACCEPT MX1 and RTD1 within the exact source, parameter, gate, and coverage
+scope stated below. No mathematical defect was found in the reviewed
+construction. The author's section 6 resolves the required strongest-prior
+attribution: the sharp Q_i approximately 3^ell T estimate already appears
+in adopted IAHS-R7/M12. It is not a new arithmetic resource.
+
+The accepted delta is the explicit reparameterized region, the retention
+of all enumerated R6 gates on one ordinary integer vector, and RTD1's
+calibrated actual first wrong valuation after an immediate false assigned
+join. The accepted construction does not attain exact product or endpoint
+attachment and proves no generic cycle exclusion. An optional R7 transfer
+with positive product gap/repair resistance is outside this receipt.
+
+1. SOURCE DOMAIN AND THE REPARAMETERIZED NATIVE ESTIMATE
+
+MX1 uses the adopted R6 upper-convergent sector, with 0<eta<1/u,
+gcd(u,n-u)=1, binary exponents, canonical height in {0,1,2}, and all
+simultaneous R2-good factor/height/density conditions. Its nonempty source
+population and the original q/M/cap margins are imported at exactly that
+conditional scope. The proof does not create a full-D integer endpoint.
+
+For every segment of b<=u steps, the cyclic floor/height identity gives
+N-b log2(3) in (-3,4). Consequently 3^b/8<2^N<16*3^b and the forward
+multiplier is in (1/16,8). This includes terminal steps and wrapped past
+segments. For full length-ell blocks Q_i is bounded above and below by
+absolute positive multiples of T3^ell; every remainder has the same upper
+bound. The estimate is valid on R6 even though its sharp use is an R7 prior.
+
+Under ell->infinity, p>=1, T=2*3^p, and ell*T3^ell=o(u), one has
+ell=O(log u), p=O(log u), J=ceil(100u ell), and
+J Qmax=O(u ell T3^ell)=o(u^2). The adopted positive lower bound for M
+and all original strict cap/root margins therefore pay every perturbation.
+No M=O(u^2) bound, R7 detuning condition, or R7 derivative estimate is
+imported. This distinction matters because the R6 detuning can be smaller.
+
+2. PARTITION, ROBUST FINITE EXCLUSIONS, AND ORDINARY INTEGRALITY
+
+The endpoint exponent facts are correct in this binary canonical domain:
+c_0=0,H_0=0 force b_0=H_1=0; c_(u-1)=1,H_u=0 force
+b_(u-1)=1,H_(u-1)=0. Thus exponent one is available at root zero and
+exponent two at u-1. The linear exponent-one population supplies a separated
+singleton r away from the first ell phases and u-2. The partition has one
+full root block, two reserved singletons, at most two short remainders,
+and k=u/ell+O(1). Full blocks cover u-O(ell) phases.
+
+The nearest center in the class modulo Q_i exists because D is prime to
+six. The two candidate signs, with j_i in [J,2J], produce ordinary odd
+three-unit histories, including native outgoing terminals: the binary
+precision pays exact native valuations and the ternary precision pays
+three-coprimality. Their real errors are uniformly O(JQmax)=o(u^2).
+
+The robust all-sign selection is adequate before signs are chosen.
+Every candidate equality against an earlier possible-sign phase is a
+nonconstant affine equation in the new j_i. Distinct same-block prefix
+slopes cannot agree, since equality would force a nontrivial power of two
+to equal a power of three. Counts for both signs are bounded by
+4u ell+O(ell^2)+O(1), plus O(1) adjacent-seam conditions and at most
+2ell full-PIN conditions. They remain strictly below J eventually.
+Short remainders are included, so no unselected segment is hidden.
+
+Full physical PIN means the licensed original residue pi_t at the source
+cap depth, exactly as in R6/M11. Avoiding that one specified value is an
+affine exclusion. Neither the proof nor this review upgrades partial PIN
+precision into full PIN or identifies overlapping histories across seams.
+
+3. SIGN BALANCING AND THE EXACT MOMENT CORRECTION
+
+The two-dimensional vector has coordinates (c_i-1)j_i Q_i and
+j_i Q_i S_i/ell. Its infinity norm is at most 16JQmax. Dependence
+elimination followed by nearest-endpoint rounding of at most two remaining
+fractional signs bounds both coordinate sums by 32JQmax. This is a valid
+existential real-vector rounding argument; it does not replace the earlier
+ordinary integer choices or mix incompatible signed histories.
+
+The unsigned displacement mass A satisfies
+A>=c J u T3^ell, using the full-block lower modulus and coverage. Thus
+ell JQmax/A=O(ell/u)->0. Center errors have mass O(A/J).
+This comparison is the necessary quantitative improvement over using only
+an o(u^2) state displacement. It gives both signed long-block masses
+(1/2+o(1))A and pays the singleton corrections as well.
+
+Every source and terminal is congruent to its rational reference modulo T
+in the local rings. Their sum difference is an ordinary integer, hence
+Delta_0 belongs to T Z. The exponent-one and exponent-two singleton steps
+2T and 4T change moment by +T and -T, respectively. The proposed
+t_+,t_- correction therefore makes the SAME integer moment exactly zero.
+The subsequent common s direction preserves it.
+
+The singleton displacement bound is
+O(sum Q_i+JQmax+uT)=o(u^2), so both singleton source and terminal caps
+remain valid. The available s interval dominates all remaining affine
+collision/seam/PIN exclusions. Each singleton phase factor is strictly
+decreasing with its positive source, so their product is strictly
+decreasing in s: there is at most one exact-product root, not a guaranteed
+root. Avoiding it leaves a nonzero ordinary product difference in T Z.
+
+After correction P_+/P_- tends to 1 and both masses are (1/2+o(1))A.
+The source box [M/8,9M] and AOP-R53's positive constant then pay both
+necessary mass-compensation inequalities.
+Assigned x_t are pairwise distinct. Global distinctness of all outgoing
+terminals, or of the separately perturbed actual prefix, is not claimed.
+
+4. RTD1: EXACT LOCAL ALGEBRA AND THE ACTUAL FIRST WRONG EXPONENT
+
+RTD1 fixes h2=1, B=3^p, and sets
+E_K=e_1+...+e_K, E_0=0, delta=4B*2^E_K*t, 0<=K<=ell-3,
+with t positive odd. This shifted E_K convention is crucial; it is not
+the root cumulative sum, which through phase K is 1+E_K.
+
+The shifts x_0'=x_0+delta and x_r'=x_r-delta preserve both prescribed
+exponent-one native classes. Their successors shift by +/-3delta/2,
+so their moment contributions shift by +/-delta/2 and cancel exactly.
+Only original true join zero is broken. The three previously false joins
+u-1,r-1,r can close for at most one t each. Avoiding them leaves exactly
+u-k-1 true joins and k+1 false boundaries.
+
+All source and terminal changes are multiples of T=2B. The ordinary
+phase-product congruence is preserved. Cancellation along the new true
+blocks is legitimate because every cancelled state is a unit modulo T.
+The old root block is now a root singleton plus an ell-1-phase block;
+the asserted global count of assigned true joins is the one above.
+
+The finite-prefix criterion FL1 is correct on its supplied genuine receiver
+trajectory: a nonzero difference d preserves j native exponents exactly
+when the prefix sum is smaller than v2(d). In RTD1 v2(delta)=E_K+2.
+The actual modified root therefore follows e_0,...,e_K, and at phase K+1
+its state is x_(K+1)+2*3^(K+1)*B*t, whose difference has valuation one.
+If e_(K+1)=2, the actual valuation is one. If e_(K+1)=1, the unique
+odd class of t modulo four making w+3^(K+2)Bt equal to 2 modulo four
+gives actual valuation exactly two. This proves an exact first flip 1<->2,
+not merely a false join or an unspecified later disagreement.
+
+The index restriction K<=ell-3 keeps the failing edge before the original
+root block's terminal seam. The proof needs no actual continuation across
+a later false assigned join. All followed-prefix states through the failing
+source retain their original phase caps and basin bounds, since their
+differences are bounded by 8|delta|. Nothing is asserted about the cap or
+itinerary after the wrong transition.
+
+5. THE SAME t PAYS DISTINCTNESS, NONZERO PRODUCT, AND COMPENSATION
+
+The chosen odd class modulo four contributes at least 4u+24 candidates in
+1<=t<=16u+100. Against them, the stated bounds are valid:
+2u-3 moving-source collision values; three old-seam closures; two moving
+full-PIN values; one root-reference equality; and at most two exact-product
+values. Their sum is at most 2u+5. Coincidences among forbidden values
+only reduce this count. Every candidate already satisfies the uniform
+positivity/cap bounds, so no uncounted interval truncation is necessary.
+
+For the product let a=x_0,b=x_r,S=a+b and let G>0 be the fixed product
+of all other factors. Direct multiplication gives
+Pi(t)=G[9/4+(3S+1)/(4(a+delta)(b-delta))].
+On the positive candidate range Pi=1 is a nonconstant quadratic equation,
+or has no solution if 4-9G=0. It cannot be an identity because 3S+1>0.
+This validates the two-root exclusion on the exact same moment-preserving
+line, with no appeal to a presumed positive real repair root.
+
+The height bound gives 2^E_K=Theta(3^K), so delta=O(uB3^K).
+MX1 yields delta=o(u^2) and delta/A=O(1/(u ell))->0.
+For the safe original R6 parameters the author's coarser estimate also
+works, with delta/A=O(2^ell/(u ell))->0. Since shifting two coordinates
+changes either compensation mass by at most 2|delta|, both balanced
+masses and both AOP-R53 inequalities persist. Their signed difference is
+in fact unchanged by the opposite shifts.
+
+Ternary precision remains at least p at each moved singleton, and all
+unchanged block interiors retain their stronger p+j precision. For the
+optional separate p-1-step pasts, reverse multipliers are less than 16;
+p=O(log u)<u and the source height estimate applies. Ordinary integrality,
+oddness, exact native exponents, positivity and original caps follow; the
+remaining p-r>=1 ternary digit pays the oldest three-unit guard. These
+separate genuine pasts are not asserted equal on overlaps across seams.
+
+6. PARAMETER COROLLARIES, PRIOR ATTRIBUTION, AND COVERAGE
+
+The safe original-parameter corollary is valid independently of MX1's new
+parameter range. The near-logarithmic choice
+ell=floor(sqrt(log3 u)), p=floor(log3 u-2ell)
+satisfies ell*T3^ell=o(u), has p=(1-o(1))log3 u, true-join density tending
+to one, and actual first loss at K+1=ell-2 after the immediate false join.
+The fixed-theta choice also satisfies the displayed condition and yields
+p+K=log3 u-O(log log u). Floors and the factor T=2*3^p only affect
+absolute constants. The universal quantifier is over sufficiently large
+selected R6 source rows and the stated parameter choices.
+
+The lower perturbation size 4B2^E_K is the necessary nonzero binary/ternary
+step within this particular two-source architecture and prescribed depth.
+The extra O(u) factor pays the author's finite avoidance method; it is not
+proved necessary for every construction or every repair mechanism.
+
+The required prior attribution is now present in section 6. Adopted
+IAHS-R7's proof and M12.9 already use Q_i approximately T3^ell and
+three-coordinate balancing. MX1 is a parameter reoptimization of an
+existing cylinder mechanism, not a new scalar resource. The separate R7
+sector has 1/u<=eta<6/u and M=Theta(u^2); its weighted derivative bound,
+positive product sign, and support-repair lower bound are not transferred
+to this R6 file. A separately typed R7 successor requires a new receipt.
+
+PM5's conditional seam discussion is properly confined to a known true
+future block; it cannot locate actual first loss beyond another false join.
+PM5's noncoprime/absorbed-seven gate is not subsumed by this coprime R2
+construction. UF2's exact-product/fiber route pays a different gate set.
+
+The attained relaxation keeps one word, the canonical assigned root and
+all original indexed caps, native valuations, exact ordinary moment,
+assigned distinctness, partial PINs, density-one true joins and necessary
+compensation. Its deliberately false join, root inequality, zero full-PIN
+occupation, nonzero product, and specified first loss are properties of
+the selected adverse witness, not extra requirements of the cycle target.
+It refutes a universal too-early actual-loss implication from the paid
+relaxation; it does not force all allowed roots, words, histories or product
+repairs to fail. Exact product/endpoint attachment remains the expressly
+unpaid gate. No changed target, different witness, or normalized surrogate
+is used to pay it.
+
+FINAL REVIEW RECEIPT
+
+MX1: ACCEPT, derived parameter-extension theorem at the stated R6 scope.
+RTD1: ACCEPT, same-vector controlled actual first wrong valuation theorem.
+FL1 as used inside RTD1: checked correct on the known finite true block.
+Safe and reparameterized corollaries: ACCEPT within the stated domain.
+Strongest-prior attribution: resolved by author section 6.
+Independent-resource / exact-product / generic-exclusion promotion: none.
+Optional R7 transfer: NOT REVIEWED AS AN ASSEMBLED THEOREM by this receipt.
