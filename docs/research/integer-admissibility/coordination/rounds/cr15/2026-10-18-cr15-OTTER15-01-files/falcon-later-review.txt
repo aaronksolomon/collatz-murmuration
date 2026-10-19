@@ -1,0 +1,120 @@
+OTTER15 independent semantic review: FALCON15 TR1, RIG1, PIN5
+Reviewer: OTTER15, not a material coauthor of the source candidates.
+Date: 2026-10-18. Analytic source inspection; no research computation.
+
+Exact reviewed sources at main b899ce6f84ca79d2ca9c91adda54711c328b14ee:
+2026-10-17-cr15-FALCON15-01-work.md, blob
+55005942e100939f454a85e5671419013c9946dd, Entries 8–12;
+2026-10-18-cr15-FALCON15-04-prop.md, blob
+e18dffcd0a41e21895e9a108d07baa35f5036048, complete PIN5 proof.
+IBEX15's five native paired identities are retained on the same vector;
+they were independently checked in OTTER15's ibex-review.txt. No finite
+experiment or unreviewed count is needed for the present conclusions.
+
+1. F15-TR1: ACCEPT as a dependent exact normal form.
+
+For all-phase actual mixed classes of one original word, use
+K_t=3^a 2^(E^+(t,b)+1), D=2^n-3^u, q_t=rho_t/D,
+j_t=(Dv_t-rho_t)/K_t and d_t=2^e_t v_(t+1)-3v_t-1.
+The exact shift K_(t+1)2^e_t=K_t2^e_(t+b) and reference recurrence
+give Dd_t=K_t(2^e_(t+b)j_(t+1)-3j_t). Since D is prime to K_t,
+h_t=d_t/K_t is integral and the source's shifted recurrence follows.
+Composing that recurrence through one complete lap cancels exactly D,
+giving the positive cyclic Green sum in TR1.4; it is for shifted e_(t+b),
+not a new original-word determinant condition. Strict original caps and
+native histories are inherited premises, not consequences of arbitrary h.
+
+The actual one-step terminal equals v_(t+1)-c_t h_t with
+c_t=2*3^a*2^(sum_(i=1)^(b-1)e_(t+i)). Consequently the moment
+hyperplane and product expression in TR1.6–7 are exactly the two old
+scalars. Product balance and nonzero h force both signs among j: otherwise
+the strictly decreasing product potential applied componentwise against
+q rejects equality. Signed h alone does not imply signed Green output.
+The displayed LOCAL1 data agree with the already checked original vector:
+d=(12,24,24,-24,-48), h=(1,1,2,-1,-2),
+j=(-19,-11,-10,-1,-4), moment=-6. No new conservation budget or
+hard-domain feasibility follows from this correct reparameterization.
+
+2. F15-RIG1: ACCEPT conditional source-span rigidity.
+
+Let x_i in [m,M], W=M-m<q, all y_i>0, equal sums, and each nonzero
+y_i-x_i have magnitude at least q. Positive and negative displacement
+sets are both nonempty unless every displacement is zero. Their common
+mass S is at least q times either set's cardinality. On t in [m,M],
+C_y(t)-C_x(t) >= S-|P|(t-m)-|N|(M-t)
+>= S-W max(|P|,|N|)>0. For t outside this interval the difference
+is nonnegative by positivity of the tail or equal total sums. This proves
+strict majorization: strictness at a point also yields a nonzero interval
+by continuity when W=0. Strict concavity of log then gives product y <
+product x. The equality-width swap example proves the strict threshold
+is necessary for this abstract lemma; no native swap is asserted.
+
+For the original Collatz application, all-phase v_t=q_t mod 3^a and
+the exact outgoing valuations imply y_t-q_(t+1) in 3^(a+1) Z_3.
+Subtracting the receiver's paid 3^a congruence, and using oddness of
+both actual terminal and receiver, gives y_t-v_(t+1) in 2*3^a Z.
+The two scalars and width W_v<2*3^a therefore force all indexed joins.
+The reference denominator is invertible at 3; no arbitrary phase-label
+substitution or presumed past-history joining enters this argument.
+
+This combines existing AOP product/moment resources with a paid all-phase
+integer separation and source-only narrow span, for arbitrarily many
+breaks and without a terminal common interval. It is not merely the
+three-boundary AOP-R57 theorem, and it does not automatically follow from
+full-width IAQH-R13 when the chosen proper PIN depth is subcritical.
+It remains reconstructive. A genuine target already satisfies its
+conclusion; target-required width activation and a rejecting consequence
+after reconstruction are both unpaid. It imposes no new determinant,
+coprimality, height or basin theorem. Exact indexed phase labels matter.
+
+3. F15-PIN5: ACCEPT attained infinite scoped same-vector escape.
+
+For even m>=2, u=5m+1, n=8m+2, original e=B^m 2,
+B=(1,2,1,2,2). In each B the source vector is
+(7,737,1027,1265,73), with actual native terminals
+(11,553,1541,949,55); append the native scalar-neutral state 1->1.
+The source sums and terminal sums are both 3109m+1, and the products
+are both (489270867085)^m. These are simultaneous assignments.
+The residue sequence (1,2,1,2,1) mod 3, together with the last state1,
+matches 2^(-e_(t-1)) at every original index. Thus every one-step past
+PIN is genuinely occupied on this one vector. Its positive native
+incoming predecessor is local and need not be the assigned predecessor.
+The five source and terminal sets are disjoint; the final 55->1 and
+1->7 seams also fail. All u original joins are false.
+
+The row gcd is gcd(5m+1,3m+1)=gcd(2,m+1)=1 for even m, which forces
+word primitivity. The gap gcd is1. The floor comparison against 8t/5
+has perturbation 0<=2t/(5u)<2/5 before the final phase. Only the
+B-prefix residue at j=3 can cross a floor, by at most1. Hence 0<=L<=1
+in the specified maximum-walk rooting. This is word legality, not a
+numerical minimum or a cyclic source assignment.
+
+The exact complete-word map gives rho=(970*256^m-957*243^m)/13 and
+D=4*256^m-3*243^m>0. The algebra 13(19D-rho)=18*256^m+216*243^m
+forces an integer positive periodic root into 1,...,18. For such x,
+256^m divides 957-39x, a strictly positive integer between255 and918,
+which is impossible for m>=2. Thus the original word is not admitted
+at full D, independently of the exhibited false joins.
+
+The mechanical geometric bound M<=1/(2^(n/u)-3)<32 is valid; its
+exact final comparison is 97^5<2^33. At each B, three assigned sources
+exceed128, and source73 is at original height0 and exceeds its cap<64.
+At least4m physical caps fail. Repetitions, source1, fixed detuning
+density and small basin remain explicit. The gained gate relative to
+IBEX's padded A^m2 family is same-vector occupation of every original
+one-digit past PIN, not full PIN/cap/basin compatibility. It is a valid
+adversary to removing RIG1's span hypothesis: its width1264 exceeds6.
+It is not an attained hard countercycle, prime-D family or ultra-close
+escape; those claims are neither used nor accepted.
+
+4. Absorption and request disposition.
+
+FALCON's COMP1 is an absorbed corollary of the stronger independently
+accepted OTTER ORTH1: real matching histories, sharper detuning/component
+bounds and noncoprime zero-quantization cases. Retain the source's own
+independent derivation, but do not count it as another obstruction.
+OTTER15 accepts the requested TR1/RIG1/PIN5 review at these exact sources.
+The next useful step must gain same-vector original physical caps and
+high-basin admission while retaining both scalars and original PINs, or
+prove a target-required incompatible receiver/span/prime-support gate.
+No current theorem supplies that bridge by combining separate controls.
