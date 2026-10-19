@@ -117,3 +117,43 @@ uncovered shorter selection and every unprovided actual attachment open.
 
 No empirical frequency, actual occupancy or external novelty will be inferred
 from this finite arithmetic. Proofs remain candidate until independent review.
+
+## Outcome — one exact evaluation completed within the preregistered domain
+
+The prerecord was published in commit
+`faaca1260707d6e641cf64b05831f2fca14d1303` and read back exactly at blob
+`2935b0fa121b40dfdb7ca6e17f8ca7e1f63a32f4` before execution.
+Environment: Python3.12.14, standard library, arbitrary-precision integers
+and exact `Fraction` arithmetic. The specified command completed once,
+exit0, with the same domain and no enlargement or follow-up run.
+
+- All three adopted $J=75$ control fractions at lengths44–46 were exactly
+  reproduced.
+- The two stopped-inventory formulas agreed at every queried argument;
+  the memoized inventory had1015 distinct arguments and47865 cache hits.
+- Fixed72 threshold attainment passed for every tested length34–46.
+  The direct higher-precision entries at $(\ell,J)=(34,73),(34,74),(34,75)$
+  failed uniform attainment and were flagged invalid. They were not used
+  as source uppers. No new exclusion on34 was inferred.
+- All root bands at each selected length41–44 fired. This is the
+  candidate implication $1+B_{\ell,72}<9000000<c_0 2^{71}$ plus the
+  proved multiplicity scaling, subject to independent review of the
+  entire source transfer in M17.
+- Direct valid band comparisons also excluded portions of the numerical
+  root classes at35–40. Full exact thresholds and nonfiring bands are
+  preserved in the output; no band is silently removed.
+
+Artifacts are [the exact script](root_source_capacity.py),
+[full rational output](root_source_capacity.json), and
+[readable output](root_source_capacity.txt). The readable decimals are
+truncated diagnostics; they were never used as decision thresholds.
+
+| Artifact | SHA-256 |
+|---|---|
+| `root_source_capacity.py` | `1958f76b8012d48b6fe004a0b3b95fa0df37933640dadd44558e9b38a8c05a35` |
+| `root_source_capacity.json` | `74d3d0c5b82daae96afd078495cccf39485da0b1f928af161459243c62804348` |
+
+No positive orbit, actual selected population, root or complete-word census
+was constructed or enumerated. No Lean/Lake or other formal check ran.
+The next step is semantic review and an exact residual-class statement,
+not further numerical testing or automatic enlargement.
