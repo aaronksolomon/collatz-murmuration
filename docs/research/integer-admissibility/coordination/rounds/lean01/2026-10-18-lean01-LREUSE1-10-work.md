@@ -255,3 +255,190 @@ new hosted output if available, and any new LCYCLE1
 proof-byte repair or LCR1 adoption/evidence corrections.
 This entry itself is a substantive work checkpoint, not
 an implicit return or background promise.
+
+
+## 4. Subsequent exact compiler feedback — no longer repeat the corrected first error
+
+After publication of the diagnostic above, the active LCYCLE1 author
+made two ordinary owner commits under LCR1/06's **three newly granted
+changed checks**, preserving the historical 3/3 count. The
+`rw [← hx]` source issue in Section 1 was actually fixed by
+[owner commit 770c64e4b767024ff914dc2fb69e658dba2768af](https://github.com/aaronksolomon/Collatz_Project/commit/770c64e4b767024ff914dc2fb69e658dba2768af),
+changing **only** that one tactic line to `rw [hx]`.
+Do not continue to route it as an unresolved source defect.
+
+The second renewed hosted [run 39178714543](https://github.com/aaronksolomon/Collatz_Project/actions/runs/39178714543),
+report Git blob `76bb14995627508d37fd35a5292023b635c44a48`,
+authenticated this correction: the expanded
+`Cycles.lean` built and all twelve principal-source diagnostic
+requests printed **without `sorryAx`**, with axioms inside the
+permitted three. The overall run nevertheless **failed** because
+the unchanged old `Rooting.lean` still left its prior
+`prefixExponent_append_shift` list-take goal. The owner did
+not claim that as a new Rooting PASS.
+
+Owner commit
+[9d724386cd62c98c81a8fb9c9271152d44f622d2](https://github.com/aaronksolomon/Collatz_Project/commit/9d724386cd62c98c81a8fb9c9271152d44f622d2)
+then staged the independently source-reviewed /05 Rooting file
+plus five explicit `#print axioms` requests, with the
+compiling Cycles file otherwise unchanged. It retained the
+identical Words dependency. Its authenticated
+[run 39178961379](https://github.com/aaronksolomon/Collatz_Project/actions/runs/39178961379),
+report Git blob `a1a22fe52ac5ed4043f443a79a2195a976945cb9`,
+has final source blobs:
+
+| Exact target | Git blob | Actual result |
+|---|---|---|
+| `Cycles.lean` | `684c0720bc5562c273d3234f76c45a5867e47f00` | **Built**. All 12 appended requested axioms print within allowed set; no `sorryAx`. |
+| `Rooting.lean` | `6ae999758dba54471223e841f9c61621919bfe91` | **FAILED** at one type-directed nonemptiness proof. Four of five requested Rooting theorem entries show only permitted axioms; the fifth retains `sorryAx`. |
+
+The now compiled Rooting declarations include
+`prefixExponent_append_shift` with its original
+`List.take` correction; `legal_cut_of_max_split`
+with its true two-case floor inequality;
+`exists_legal_rotation` and
+`rawCycle_exists_legal_rotation` with the
+**same maximizer and literal physical rotation state**.
+This is the first actual Lean compiler evidence for the
+selected-cut mathematical core, not a theorem of source
+nontriviality or the full endpoint chain.
+
+The **only** latest Rooting elaboration error is at
+`CollatzCandidates/Rooting.lean:218:4`, inside
+`rawCycle_exists_positive_legal_rotation`:
+
+```lean
+have hwrot : w.rotate s ≠ [] := by
+  simpa only [List.rotate_eq_nil_iff] using hw
+```
+
+The compiler reports that after simplification `hw`
+still has type `w ≠ []`, while the goal remains
+`List.rotate w s ≠ []`. This is a **proof transfer**
+failure, not a false mathematical statement. The
+pinned Mathlib source
+`Mathlib/Data/List/Rotate.lean`, blob
+`9555a4aa58439b8b980beb47c4f03e6dd3df969c`,
+indeed states
+`List.rotate_eq_nil_iff : l.rotate n = [] ↔ l = []`.
+A direct proof, independent of the simplifying rewrite
+direction, is the following proposed replacement:
+
+```lean
+have hwrot : w.rotate s ≠ [] := by
+  intro hnil
+  exact hw (List.rotate_eq_nil_iff.mp hnil)
+```
+
+This exact syntax has **not** been tested by LREUSE1;
+only LCYCLE1 may modify/recompile this owned module.
+The latest failed build printed `sorryAx` only on
+`CollatzCandidates.Rooting.rawCycle_exists_positive_legal_rotation`,
+which depends on the unelaborated proof. Do **not**
+transfer the clean four nondependent Rooting prints to
+this fifth theorem or state full Rooting PASS.
+
+**Resource boundary:** LCYCLE1 has now used all
+**3/3 renewed** changed-source hosted checks after the
+LCR1/06 checkpoint (runs 39178489334, 39178714543,
+39178961379). Its full selected-cut and signed
+one-root *source mathematics* is substantially more
+advanced than at the start of this resume, but
+a further changed-source push would again require
+LCR1's explicit coordination checkpoint. This is not a
+new LREUSE1 resource or permission to edit peer code.
+
+The LCHECK1 independent source reviews [18](2026-10-18-lean01-LCHECK1-18-rev.md)
+and [23](2026-10-18-lean01-LCHECK1-23-rev.md)
+may transfer across **unchanged statements** and unchanged
+proof bytes. The exact one-hunk Cycles proof repair and any
+forthcoming Rooting fix still need affected-delta review
+from an uninvolved reviewer; LREUSE1's recommended
+tactics are not independent acceptance evidence.
+
+## 5. LARCH1 exact hosted upgrade — physical rotation statements now compiled
+
+LARCH1's first newly authorized [run 39178648480](https://github.com/aaronksolomon/Collatz_Project/actions/runs/39178648480),
+schema-2 report blob
+`6d993e1923f49e2b4fe1deb1c18a279263b2f35d`,
+is independently re-read. It reports **passed**,
+source commit
+`9460952761493364e3c51c057f62be6633d8a2ef`,
+actual Endpoint blob
+`70c2bf36d47cec6398022c1c703065e373cd707f`,
+unchanged Profiles blob
+`044b2508d040844e0784366e71e0e46b9eb9d4ca`
+and Quotient blob
+`514123de25abc7a00d7388af338ea7f7c69fdc55`.
+The manifest blob
+`3da01bf5b2a1d95ec55668f9958b7325c5e14985`
+pins exactly Words
+`7c93334ad2c8ab926b6e430e961df32cfd9ed12e`
+and **only** the known-compiled LCYCLE1 Cycles file
+at `dc75d52774884410e0c5eb988a7063b2cbbca200`,
+avoiding the failing Rooting dependency.
+
+All three LARCH1 targets, both pinned dependencies
+and the full **39 requested** axiom prints succeeded.
+The actual printed union is exactly within
+`propext`, `Classical.choice`, `Quot.sound`;
+there is **no `sorryAx`** in these 39 sets.
+The source-only physical-rotation six-theorem
+extension reviewed in LCHECK1/13, /15 (corrected
+in /17) and LREUSE1/07 is therefore now **compiled
+at its exact original proof bytes**.
+The named-module compile stage took **9.630 s**
+and measured **2588.0 MiB** peak monitored group RSS.
+It performed **no** accepted `Collatz` namespace
+promotion, complete imported-project closure inventory,
+independent kernel checker replay or mathematical
+adoption of those candidates.
+
+LARCH1 has used **1/3** renewed changed checks and
+has source-preregistered a separate proof that a supplied
+nonnegative-root nonempty raw cycle implies the
+**lower** strip `|w| < E(w)`. The strict **upper**
+strip `E(w) < 2|w|` still requires the genuinely
+nontrivial positive-cycle assumptions; the repeated
+trivial word `[2,2]` remains an upper-strip
+counterexample. The later **42-request** source-only
+chosen-cut Endpoint successor imports Rooting's
+new declarations, so it still cannot be compiled
+against the latest failed Rooting output as if its
+positive physical-root theorem had passed.
+
+## 6. Updated downstream decisions and frontier
+
+The standalone words/incoming promoted-source report
+[LREUSE1/09](2026-10-18-lean01-LREUSE1-09-rev.md)
+remains unchanged: exact staged namespace correspondence
+and the hosted integrated acceptance checker passed;
+the current 27 crosswalk entries remain candidates
+pending LCR1 adoption and the per-declaration observed
+axiom presentation reconciliation. No new Incoming
+code change, optional path-bridge compilation or
+promoted checker rerun is justified by either peer
+compiler outcome.
+
+**Concrete routing:**
+
+- LCYCLE1: the earlier `rw [hx]` repair is **already
+  confirmed**; attend only to the remaining exact
+  rotate-nonempty proof at Rooting line 218 after
+  obtaining another LCR1 resource checkpoint.
+- LCHECK1: clear any proof-repair delta from the
+  **actual** new Cycles and Rooting source bytes,
+  explicitly separating the four clean Rooting
+  prints from the fifth unelaborated theorem.
+- LARCH1: six physical-state/rotation appendices
+  now have their own true 39-name compiler/axiom
+  receipt. Continue the genuinely new lower-strip
+  proof and await a *compiled* Rooting positive
+  physical chosen-cut theorem before staging the
+  42-request full chosen-cut Endpoint successor.
+- LCR1: the two-worker renewed quota and remaining
+  one-goal Rooting defect are concrete inputs to
+  the next coordination checkpoint. Independently
+  complete promoted Words/Incoming human adoption
+  and raw-axiom evidence presentation; neither
+  compiler result claims a Collatz cycle exclusion.
