@@ -1,0 +1,608 @@
+# NN03 candidate — source weights at two stopping precisions
+
+**Authors:** internal collaborator `/root/semantic_review` and MAPLE5.
+The internal collaborator derived the two-precision source-weight bound and
+the explicit three-stratum savings. MAPLE5 derived the combined phase/group
+linear bound and stronger rational phase gates. This is a **coauthored
+analytic candidate, not an independent review**. Neither author is its sole
+independent reviewer. No reserved FR05 participant is impersonated.
+
+Date: 2026-10-19 UTC. Status: **proof supplied; independent noncoauthor review
+pending**. The general finite upper below is not numerically evaluated here.
+No new research computation, script run, inventory census, trajectory,
+representative search, root scan, parameter expansion or formal check was
+performed. The only explicit new counts are elementary symbolic counts for
+total surplus at most one, proved directly in Section 7.
+
+## 1. Outcome, retained target and exact sources
+
+The new constraint concerns the **entire same original ARR-selected source
+population** on one genuine root. It does not start from a compensated
+matching, delete a selection and then reselect, or assume that independently
+counted codes can be realized together.
+
+At a root `x<2^72`, every fixed-height source interval can contain at most two
+sources with one stopped code at precision `h+71`. If two occur, their integer
+separation is exactly `2^(h+71)`. The larger source therefore has a smaller
+uniform canonical-weight ceiling. The simultaneous one-source-per-code bound
+at precision `h+72` turns this spacing restriction into a **weighted union
+upper**, even without evaluating the actual code residues.
+
+The phase-conditioned version combines that spacing cost with the low-phase
+code count. Section 6 gives an exact finite upper on all original selected
+sources, uniformly over each of M17's remaining root slices at lengths 39 and
+40. No value of that full new sum is asserted in this candidate.
+
+There is already a small, explicit consequence that needs no such evaluation.
+Put `s0=7/512`, `y=x/2^71`, and use M17's `alpha0=c0*2^71`. For either
+selected length 39 or 40, three simple strata prove the necessary inequality
+
+```math
+\alpha_0y
+<1+B_{\ell,72}-\frac{s_0}{1+y}.
+\tag{TP.1}
+```
+
+In particular, the following strict improvements of M17's direct root bounds
+hold, conditional on independent acceptance of this proof:
+
+```math
+\begin{array}{c|c}
+\ell&\text{necessary root restriction}\\\hline
+39&\displaystyle x<
+\frac{1+B_{39,72}-7/1280}{c_0}\\[3pt]
+40&\displaystyle x<
+\frac{1+B_{40,72}-35/5632}{c_0}.
+\end{array}
+\tag{TP.2}
+```
+
+These small explicit decrements alone do **not** exclude either class. The
+more extensive finite bound in Section 6 is a concrete further discriminator,
+pending a separately authorized, preregistered evaluation and independent
+review. All other genuine licenses remain necessary throughout.
+
+### Sources used directly
+
+| Source | Exact pin and use |
+|---|---|
+| Adopted FR03 results | Blob `d8d37cefd34418db592c8c6b9101618cac0e3e46`; C1–C7, R1 and R2 provide the same original selection, canonical clock, physical interval, attained stopped-code residues, and phase-conditioned inventory. |
+| Adopted FR04 results | Blob `7a71a7c90c2973d10769afacb71fe3ffbb05c642`; the full genuine target, physical floor and all root/head licenses remain in force. |
+| Accepted M17 candidate | `maple5_nn03_m17_candidate.md`, 15,178 bytes, blob `25d4e988a030725495f232bbf2b491c1df958cfc`, SHA-256 `3cd3a171ca92146f2429b5fb3ad2dd892f405382434a3d9551715924c5809526`. Its original source lower, code definitions, exact saved B values and remaining root slices are used unchanged. |
+| Independent M17 receipt | `maple5_nn03_m17_review.md`, 25,300 bytes, blob `0c08cba4eb5d26fc845caca50e50f998bf1376c7`, SHA-256 `ba8d0287b5b797c22878423012da040f5bf827de0463427854de03a773a1ba14`. The reviewer of M17 is a material author of the present new result and supplies no independent acceptance of it. |
+| Frozen MAPLE5/01 | Blob `48cd258914c22f7998596804b52c6d471ec86954`. M6.2 already uses the genuine harmonic inequality `w_s<x/X_s`; M11 gives the fixed-row natural-log lower used by accepted M17. The source-weight identity needed here is rederived below. |
+| Existing M17 arithmetic evidence | `root_source_capacity.json`, blob `f70ffd8dcf7878d1bdd29f88b849b16de425ada3`, SHA-256 `74d3d0c5b82daae96afd078495cccf39485da0b1f928af161459243c62804348`. Only previously saved precision-72 values are quoted. The new precision-71 sums are not evaluated. |
+
+The local adopted FR03 and FR04 materializations have exactly one extra final
+LF; deleting only that materialization LF gives the adopted pins. No source
+proof was modified. The accepted M17 and its receipt remain frozen.
+
+## 2. One actual source set at two genuinely attained precisions
+
+Fix one genuine cycle in the complete adopted context, and whichever one
+length the original ARR selection actually selects. In this note it is 39
+or 40. By M17 its canonical numerical root lies in the band
+
+```math
+2^{71}+3\le x<2^{72},\qquad y:=x/2^{71},
+```
+
+with the stronger bounds `y<3/2` at 39 and `y<6/5` at 40. The root is not
+assumed to be the minimum state. All sixteen head classes and every remaining
+original root license are retained.
+
+Fix a stratum `(r,h)` of actual **nonroot** selected sources. Here
+`1<=r<=47`, `0<=h<=9`, and the actual complete outgoing packet has word
+`(1^r,2+d_1,...,2+d_ell)`, with total surplus `Q=sum d_i>=0`. Use M17's
+
+```math
+\begin{gathered}
+R=r+\ell,\quad k=\lfloor Rz/u\rfloor,\quad
+t=[Rz]_u,\quad \tau=u-t,\quad v=\tau/u,\\
+q_c=\lfloor(3r+29-2\ell)/5\rfloor,\\
+q_- =\min(q_c,h+k-\ell),\qquad
+q_+ =\min(q_c,h+k+1-\ell),\\
+\beta=2^{-v}.
+\end{gathered}
+\tag{TP.3}
+```
+
+The same actual exit has nonnegative height, so the sources with `q_s<tau`
+have `Q<=q_-`, and all sources have `Q<=q_+`. A packet ending at the root is
+included with exit height zero, without adding a terminal source.
+
+Put
+
+```math
+M=2^{h+71},\qquad H_c=h+71,\qquad H_f=h+72,
+```
+```math
+F_\pm=N(h+72-r,q_\pm),\qquad
+C_\pm=N(h+71-r,q_\pm).
+\tag{TP.4}
+```
+
+Here `N` is the exact stopped-transcript inventory defined and proved in M17:
+
+```math
+N(L,q)=0\ (q<0),\qquad
+N(L,q)=
+\sum_{j=\max(1,\lceil(L-q)/2\rceil)}^{\lfloor(L+1)/2\rfloor}
+\binom{\min(q,L-2j+1)+j-1}{j-1}\quad(q\ge0).
+\tag{TP.5}
+```
+
+These are two stopping precisions on the **same actual complete packets**.
+No new words or longer histories are declared observed. The original cone
+gives `E>=84` at every selected length at least 35, so both thresholds are
+attained. Both exceed `r`; each crossing is inside the actual positive tail,
+possibly at its last letter. Moving from `H_f` to `H_c` forgets a stopping
+bit from an already attained observation.
+
+The inventories are nested in surplus, giving `C_-<=C_+` and `F_-<=F_+`.
+They are also nondecreasing with threshold:
+
+```math
+C_-\le F_-,\qquad C_+\le F_+.
+\tag{TP.6}
+```
+
+One direct injection proves the latter fact. For a transcript at `H_c`,
+choose the least allowed positive crossing exponent. If its resulting sum
+already reaches `H_f`, it defines a transcript there. If it reaches exactly
+`H_c`, record that exact crossing exponent and append one exponent-two letter;
+this adds no surplus and crosses `H_f`. The first crossing of `H_c` is
+recoverable from the new transcript, so distinct old transcripts remain
+distinct. Negative-budget inventories are empty. This is a proof about the
+existing finite transcript definition, not an executed inventory expansion.
+
+## 3. Two source integers in one coarse code have a weight cost
+
+Write `lambda=log2 Lambda` and `a=1/u-lambda>0`. Every nonroot source in
+the stratum lies in the same genuine-root interval
+
+```math
+I_h(x)=(x2^{h+a},x2^{h+1-a}),\qquad
+|I_h(x)|<x2^h=yM<2M.
+\tag{TP.7}
+```
+
+A fixed coarse transcript gives one residue modulo `M`; a fixed fine
+transcript gives one residue modulo `2M`. Least odd period makes distinct
+source phases distinct integers. Therefore a coarse transcript has at most
+two actual sources, and a fine transcript has at most one.
+
+If a coarse transcript has two actual sources, sort them by integer value,
+`X_1<X_2`. The strict interval width is below `2M`, while the difference is
+a positive multiple of `M`. Consequently
+
+```math
+X_2-X_1=M.
+\tag{TP.8}
+```
+
+This order need not be chronological. The weights below belong to the
+original source phases attached to these actual integers.
+
+For every nonroot genuine source, the clock gives
+
+```math
+w_sX_s=\frac{x+P_s}{\Lambda}<x,
+\qquad w_s<\frac{x}{X_s}.
+\tag{TP.9}
+```
+
+This is the same inequality used in M6's harmonic estimates. Since
+`X_1>x2^h`, the larger member of any double coarse group has
+
+```math
+w_2<\frac{x}{x2^h+M}
+=2^{-h}\kappa(y),\qquad
+\kappa(y):=\frac{y}{1+y}.
+\tag{TP.10}
+```
+
+The other member has the usual bound `w_1<2^-h`. In particular, two admitted
+fine codes sharing a coarse group cannot both carry weight arbitrarily close
+to `2^-h`. The raw source count may still be two; the saving concerns their
+combined canonical weight.
+
+Let `m` be the total number of actual sources and `g` the number of occupied
+coarse transcripts in the stratum. There are `D=m-g` double groups. The
+original genuine-to-code maps imply
+
+```math
+m\le F_+,\qquad g\le C_+,\qquad D\ge m-C_+.
+\tag{TP.11}
+```
+
+Charge at most `2^-h` for the smaller member of each occupied group, and at
+most `kappa(y)2^-h` for its possible second member. This proves the first
+new union upper:
+
+```math
+W_{r,h}\le 2^{-h}
+\{\kappa(y)F_+ +[1-\kappa(y)]C_+\}.
+\tag{TP.12}
+```
+
+Every source has one actual coarse code. Distinct codes yielding the same
+residue merely overcount possible groups. No independent set of roots or
+different normalization is being attached to a group.
+
+## 4. A genuine low-phase strip can use the shorter code once
+
+The actual phase residues are integers. A low-phase nonroot source satisfies
+`1<=q_s<=tau-1`, and the genuine clock implies
+
+```math
+X_s<x2^{h+(\tau-1)/u}\Lambda
+=x2^{h+v-a}<x2^{h+v}.
+\tag{TP.13}
+```
+
+Together with the lower endpoint in (TP.7), the nonempty low-source interval
+has width strictly less than
+
+```math
+x2^h(2^v-1).
+\tag{TP.14}
+```
+
+If the low region is empty, its source count is already zero. Thus the
+sufficient gate
+
+```math
+\beta=2^{-v}\ge\kappa(y)=\frac{y}{1+y}
+\tag{TP.15}
+```
+
+ensures that the low interval has width less than `M`. Every coarse low-budget
+code then supports at most one low source, so, with `l` the number of low
+sources,
+
+```math
+l\le C_-.
+\tag{TP.16}
+```
+
+The gate is **sufficient**, not asserted equivalent to the actual low strip
+having width below `M`: its strict canonical margins can make the real strip
+narrower still. Equality in (TP.15) is safe because (TP.13)–(TP.14) are strict.
+
+Moreover, the larger member of every double coarse group is high. Indeed its
+integer is greater than `x2^h+M`, whereas every low integer is below
+`x2^h/beta<=x2^h+M` under the gate. This proves the assertion directly from
+integer intervals; no identification of chronological, phase and numerical
+orders is assumed.
+
+## 5. The combined phase/group bound
+
+Continue under (TP.15). A low source has weight below `2^-h`; an arbitrary
+high source has weight below `beta*2^-h`. For each of the `D` double coarse
+groups, its larger source is high and has the smaller upper
+`kappa(y)*2^-h`. These are distinct high sources, one per double group.
+Therefore
+
+```math
+2^hW_{r,h}
+\le l+\beta(m-l)-[\beta-\kappa(y)]D.
+\tag{TP.17}
+```
+
+Use `D>=m-C_+`, `l<=C_-`, and `m<=F_+`. The coefficients of these
+substitutions have the correct signs: `beta-kappa(y)>=0`, `1-beta>=0`, and
+`kappa(y)>0`. It follows that
+
+```math
+2^hW_{r,h}
+\le\kappa(y)F_+
++[\beta-\kappa(y)]C_+
++(1-\beta)C_-.
+\tag{TP.18}
+```
+
+This remains valid when `m-C_+` is negative, since replacing the nonnegative
+`D` by that weaker lower bound only enlarges the right-hand side. Empty
+strata are safely included by the non-strict formulation.
+
+As in M17, put
+
+```math
+b(v)=\begin{cases}
+1-4v/7,&0\le v\le1/2,\\
+13/14-3v/7,&1/2\le v\le1.
+\end{cases}
+\tag{TP.19}
+```
+
+It satisfies `b(v)>=beta`. The right-hand side of (TP.18) can be rewritten
+
+```math
+C_-+\beta(C_+-C_-)+\kappa(y)(F_+-C_+).
+\tag{TP.20}
+```
+
+Both coefficients of `beta` and `kappa(y)` are nonnegative by (TP.6).
+Consequently, on a root slice `y<Y<2`, one may safely replace them by
+`b(v)` and `kappa_Y=Y/(1+Y)`, respectively. A rational phase gate ensuring
+`beta>kappa_Y` proves uniformly that
+
+```math
+W_{r,h}\le2^{-h}\left\{
+\kappa_YF_++[b(v)-\kappa_Y]C_++[1-b(v)]C_-\right\}.
+\tag{TP.21}
+```
+
+This is a combination of constraints on the **same actual sources**.
+It does not create separate low, high and double-group populations whose
+counts could be used independently.
+
+For comparison, M17's stratum upper is
+`2^-h{bF_++(1-b)F_-}`. Subtracting (TP.21) from it gives
+
+```math
+2^{-h}\left\{
+[b(v)-\kappa_Y](F_+-C_+)
++[1-b(v)](F_--C_-)
+\right\}\ge0
+\tag{TP.22}
+```
+
+on the safe gate. Thus the refinement is pointwise no larger than the
+adopted M17 stratum upper. It is also no larger than (TP.12) with
+`kappa(y)` replaced by `kappa_Y`; their difference is
+`2^-h(1-b)(C_+-C_-)>=0`.
+
+## 6. A concrete whole-selection upper on the remaining root slices
+
+The following rational gates require no logarithm evaluation:
+
+```math
+\begin{array}{c|c|c|c}
+\ell&Y&\kappa_Y&\text{sufficient gate}\\\hline
+40&6/5&6/11&v\le6/7\\
+39&3/2&3/5&v\le5/7.
+\end{array}
+\tag{TP.23}
+```
+
+For the first, the exact integer inequality
+
+```math
+2^6\,6^7=17915904<19487171=11^7
+```
+
+proves `2^(6/7)<11/6`, hence `beta>6/11` on the gate. For the second,
+
+```math
+2^5\,3^7=69984<78125=5^7
+```
+
+proves `2^(5/7)<5/3`, hence `beta>3/5`. The gate depends only on the exact
+phase threshold for this `(ell,r)`; no grid of root samples is used.
+
+For each stratum define the following three nonnegative expressions, with
+`b=b(v)`:
+
+```math
+A_{r,h}=bF_++(1-b)F_-,
+```
+```math
+P_{r,h}=\kappa_YF_++(1-\kappa_Y)C_+,
+```
+```math
+J_{r,h}=\kappa_YF_++(b-\kappa_Y)C_++(1-b)C_-.
+\tag{TP.24}
+```
+
+The expression `J` is used only on the appropriate safe gate. Put
+
+```math
+U_{r,h}=\begin{cases}
+J_{r,h},&\text{the safe gate in (TP.23) holds},\\
+\min(A_{r,h},P_{r,h}),&\text{otherwise},
+\end{cases}
+```
+```math
+\mathcal U_\ell(Y)=1+
+\sum_{r=1}^{47}\sum_{h=0}^9 2^{-h}U_{r,h}.
+\tag{TP.25}
+```
+
+Every constituent upper bounds the same actual stratum. Taking a minimum
+outside the gate is therefore valid. On the gate (TP.22) already shows that
+`J` is no larger than either older expression.
+
+Summing over all actual source heights and maximal initial one-runs, and
+charging the possible selected root once by `w0<1`, proves
+
+```math
+\boxed{W(\mathcal A_\ell)\le\mathcal U_\ell(Y)
+\quad\text{on the stated original root slice}.}
+\tag{TP.26}
+```
+
+Target inclusion is by each genuine nonroot source's two **actual attained**
+stopped codes and its original integer, phase, complete word and weight.
+All heterogeneous tails and heights remain. Every actual middle remains on
+the same genuine cycle, although no existence claim for relaxed counted
+middles is needed. A terminal root is an exit image, not another source.
+
+M17 still gives the strict lower
+
+```math
+W(\mathcal A_\ell)>c_0x=\alpha_0y,
+\qquad
+\alpha_0=
+\frac{106367497058991174844416}{11682311045130625}.
+\tag{TP.27}
+```
+
+Thus a separately certified comparison `U_ell(Y)<=alpha0` would exclude the
+whole remaining selected class, since every licensed root has `y>1`. A
+larger value could instead yield the exact necessary bound
+`x<U_ell(Y)/c0`. The validity of the analytic upper does not predict which
+outcome its presently unevaluated sum will have.
+
+The full precision-71 inventories and the sum (TP.25) have not been
+numerically evaluated. Section 7 gives only the stated closed-form
+surplus-one identities. If pursued, the next action is a separately
+authorized and preregistered fixed finite
+evaluation of (TP.25), with checks against the existing M17 fine inventory
+and an independent semantic review. No execution or expansion follows
+automatically from this note.
+
+## 7. Three elementary strata give a strict explicit saving now
+
+The special budget `q=1` needs no new census. For odd `L=2m+1`, a stopped
+positive transcript with surplus at most one either has its one
+exponent-three letter among the first `m` positive positions and crosses at
+position `m`, or consists of exponent-two letters through the later crossing.
+There are respectively
+`m` and one such transcripts. At the shorter threshold `2m`, the case with
+no earlier exponent three and the possible terminal exponent three share
+the one saturation transcript. Thus
+
+```math
+N(2m+1,1)=m+1,\qquad N(2m,1)=m.
+\tag{TP.28}
+```
+
+Equivalently this follows directly from (TP.5) at its two possible stopping
+indices. No root, representative, complete word or actual source is being
+enumerated. A later unseen surplus-one letter remains within the all-two
+stopped transcript rather than creating an additional completion count.
+
+The exact phase-floor facts needed for the following six strata are
+
+```math
+\begin{aligned}
+57z&=33u+47153215089,\\
+58z&=33u+127601964394,\\
+59z&=34u+70522668387,\\
+60z&=35u+13443372380.
+\end{aligned}
+\tag{TP.29}
+```
+
+Every displayed remainder lies strictly between zero and `u`. These are
+direct fixed integer identities, not an executed phase scan.
+
+At length 40, the following strata have `q_c=q_-=q_+=1`:
+
+| `(r,h)` | `R` | `k` | `L=h+72-r` | `F_-=F_+` | `C_-=C_+` |
+|---|---:|---:|---:|---:|---:|
+| `(19,8)` | 59 | 34 | 61 | 31 | 30 |
+| `(20,7)` | 60 | 35 | 59 | 30 | 29 |
+| `(20,9)` | 60 | 35 | 61 | 31 | 30 |
+
+At length 39, the corresponding strata are:
+
+| `(r,h)` | `R` | `k` | `L=h+72-r` | `F_-=F_+` | `C_-=C_+` |
+|---|---:|---:|---:|---:|---:|
+| `(18,7)` | 57 | 33 | 61 | 31 | 30 |
+| `(18,9)` | 57 | 33 | 63 | 32 | 31 |
+| `(19,8)` | 58 | 33 | 61 | 31 | 30 |
+
+In each stratum the cone cap is one and the lower exit cap is at least one,
+so no hidden phase case has a larger budget. The M17 stratum allowance is
+therefore `2^-h F_+`, independent of its phase line. By (TP.12) it can be
+replaced by `2^-h{F_+ -[1-kappa(y)]}`. This inequality holds whether or not
+all possible codes are occupied: filling the extra fine-code slot would
+require a double coarse group, with the weight cost already proved.
+
+The three source-height factors sum to
+
+```math
+2^{-7}+2^{-8}+2^{-9}=7/512=s_0.
+```
+
+Use this better bound on exactly these three disjoint strata and leave
+every other M17 stratum unchanged. This is one upper on the union of the
+same original selection, giving
+
+```math
+W(\mathcal A_\ell)
+\le1+B_{\ell,72}-\frac{7}{512(1+y)},
+\qquad\ell\in\{39,40\}.
+\tag{TP.30}
+```
+
+No source mass from different lengths is added. Combining with the original
+strict source lower proves (TP.1). The actual M17 bounds `y<3/2` at 39 and
+`y<6/5` at 40 give
+
+```math
+\frac7{512(1+y)}>\frac7{1280}\quad(\ell=39),
+\qquad
+\frac7{512(1+y)}>\frac{35}{5632}\quad(\ell=40),
+```
+
+and prove (TP.2). The stronger implicit condition (TP.1) may also be written
+without a rational function as
+
+```math
+\alpha_0y^2+
+[\alpha_0-(1+B_{\ell,72})]y+
+\left[\frac7{512}-(1+B_{\ell,72})\right]<0.
+\tag{TP.31}
+```
+
+For exact reference, the already saved M17 values used here are
+
+```math
+B_{39,72}=\frac{2119222744900746685}{157174908928},
+\qquad
+B_{40,72}=\frac{668989280491891193923}{61612564299776}.
+\tag{TP.32}
+```
+
+The small explicit decrements do not by themselves close a class: both
+displayed B values exceed ten million, while `alpha0<10000000`, and both
+subtracted rational decrements in (TP.2) are less than one. The full
+unevaluated bound (TP.25) contains additional savings, whose total is not
+inferred from those six easy strata.
+
+## 8. Strongest prior, scope, and independent-review request
+
+The first-crossing source congruence and same-root interval are adopted
+FR03-R1 mechanisms. Nested phase capacities and the rational line `b` are
+adopted FR03-R2 mechanisms reused in M17. The inequality `w_s<x/X_s` is the
+same genuine harmonic inequality already used in M6. No new invariant,
+extra terminal bit, probabilistic residue distribution or minimum-root
+assumption is claimed.
+
+The new quantitative step combines **two nested attained stopping precisions**
+with the actual integer separation of repeated coarse codes and their
+canonical weight cost. On the safe phase strip, every double group's larger
+integer is among the high sources. Charging that compulsory light member
+while preserving the low count and the total finer-code count gives (TP.18).
+This is an upper on an actual union, rather than a statement that each code
+is unique or that some compensated pairs must exist.
+
+The proof does not add information by imposing canonical legality inside a
+positive tail whose exit is already legal. It does not halve the inventory
+by appending a terminal oddness bit to a saturation code. Both pitfalls are
+avoided: all observations here already occur, and the gain is a joint weight
+restriction from exact integer spacing.
+
+The source values, complete words, phases and heights in this theorem stay
+attached to the same actual original selection. The code inventory still
+relaxes other conditions, so a nonfiring value of its upper would not certify
+an actual survivor or an independently realizable complete record family.
+No bound on the separate H8 outer matching family is asserted, and M18's
+all-length compensation result is not used as a mass or capacity premise.
+
+**Independent review should challenge:** the two-code source maps and actual
+capture; coarse multiplicity and exact separation; the normalization in
+`w_s<x/X_s`; the sufficient phase gate and its strict endpoint margins; the
+larger member's high-phase classification; all signs in (TP.17)–(TP.22);
+monotonicity in the stopping threshold; root and root-ending packet charges;
+the exact six surplus-one strata; whole-target inclusion; and the limits of
+the presently unevaluated sum. A coauthor must not supply its sole independent
+acceptance.
+
+This first immutable candidate includes MAPLE5's combined bound and the
+stronger rational gates. No earlier version of this authored note was pinned
+or published. Document pins are to be reported separately after saving.
