@@ -170,3 +170,26 @@ It changes no word, phase, trajectory, root-domain or census experiment.
   remainder, subtraction signs and transfer before acceptance. It does not
   restore any captured source, ARR, literal head license or attained integer
   genealogy, and does not produce an occupied upper or a countercycle.
+
+### Fixed-root detuning certificate outcome — PASS
+
+The one preregistered execution completed with Python3.12.14 and exit0.
+Exactly96 terms for each of the two fixed logarithm series were used, with
+positive exact rational remainder bounds. The output certifies
+`1036078/2^60 < log(Lambda) < 1036079/2^60`; in particular the tested
+`x0=2^74+3` satisfies the required `delta*x0>2^30`.
+
+The proof also observes directly from `1036078>2^19` that `delta>2^-41`.
+Multiplication by the standing `x>2^71` is an analytic corollary for every
+root in that envelope, not an additional root test or resource expansion.
+Full reduced rational endpoints and every exact comparison are preserved in
+`detuning_root_arithmetic.json`; output SHA-256
+`6ed2f6c1c8a035f901439ceb20e0d059a19c3f3b6827ddbe3700e69cb34daef5`.
+
+The prerecord was remotely verified before execution at commit
+`0935db2131e317e33fbded2ac609452b6549bd23`, blob
+`cab8c274719facaaef62b1ae4697ca5c3813fb36`; the checker had already been
+published at `0870fa1b73d027357898dd6ec23eb15605fc7b60`. No failure,
+alternative root, increased term count, numerical floating logarithm,
+trajectory/census execution or formal check occurred. Independent semantic
+review of M11's certificate and numerical-family transfer remains separate.
