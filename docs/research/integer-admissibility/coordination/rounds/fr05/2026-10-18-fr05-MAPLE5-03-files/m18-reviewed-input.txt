@@ -1,0 +1,457 @@
+# NN03 all-length candidate — eight sources force one compensated pair
+
+Author: internal mathematical collaborator `/root/all_length`, supporting the continuing MAPLE5 lineage; MAPLE5 is a material coauthor through the task, scope challenge and proof development. This internal collaborator makes no FR05 identity claim.
+Created: 2026-10-19 UTC, during the expressly resumed NN03 invocation.
+Status: **analytic conditional candidate; independent noncoauthor review pending**.
+Remit: the unchanged genuine FR04 original selected-source problem, with particular attention to selected lengths 10–17 and length 18 above the previous root split.
+Next discriminator: independently challenge the arbitrary-pair sign classification, the mixed-type triple, weighted block extraction and whole-matching inclusion.
+Execution: source reads, text work and document hashes only. No trajectory, word census, parameter scan, numerical logarithm execution, Lean check, install or external write was performed for this candidate. NN01/02 and their evidence were left unchanged.
+
+## 1. Orientation and exact source boundary
+
+**Every eight actual selected sources in one canonical height and strict source cell contain a compensated pair when pairs may skip intervening selected sources.** Both small resonances remain available. The proof does not price or delete either word repertoire.
+
+The exact new local restriction is stronger than an adjacency statement. If a chronological set has **no** compensated pair among any of its ordered pairs, its first all-but-last packet types cannot mix the two resonances. The resulting one-direction phase displacement bounds its size by seven. This collapses a declared class of uncompensated assignments and supplies an all-length compensated matching necessity.
+
+In the original genuine context, the candidate gives, for whichever **one** length $1\le\ell\le44$ the original ARR selection actually chooses, either of the following separately extracted matchings:
+
+| Clock cut | Pair span | Strict original later-weight lower | At least pairs | Both original head surpluses |
+|---|---:|---:|---:|---|
+| $P_s,P_t>1054$ | $0<t-s<20000000$ | $62980217383/123988480>507$ | 508 | $\Gamma_s,\Gamma_t\ge L_k+1791$ |
+| $P_s,P_t>524318$ | $0<t-s<20000000$ | $20281874983/123988480>163$ | 164 | $\Gamma_s,\Gamma_t\ge L_k+917503$ |
+
+Each matching lies in one actual height and strict source cell, has pairwise disjoint **closed** chronological intervals and retains the canonical endpoint-amplitude bound. Every entire actual connector is nonempty, has drift opposite to its earlier original packet and has absolute drift greater than $3/(4u)$. Each connector contains an actual complete reset packet of its drift sign.
+
+This supplies the previously uncovered original-source compensation cases 10–17 and all numerical roots at 18. It is **not cycle exclusion**, a source-weight upper for the unrestricted original population, or an occupied matching-capacity upper. The stronger drift margin and other quantitative advantages of previous theorems remain valid on their narrower classes. The two rows above are alternative extractions from the same original selection and cannot be added.
+
+### Sources directly inspected
+
+| Source | Exact adopted/read Git blob | Use |
+|---|---|---|
+| [FR04 results](source/docs/research/integer-admissibility/coordination/rounds/fr04/2026-10-12-fr04-CPR1-01-files/results/FR04-results.md) | `7a71a7c90c2973d10769afacb71fe3ffbb05c642` | C1–C7, R1.1–4, R6.3–4, R9.1–3: the genuine population, exact clock/phase identities, trim and resonance classification |
+| [ASH5/01 S2, with S1/S3 comparison](source/docs/research/integer-admissibility/coordination/rounds/fr05/2026-10-18-fr05-ASH5-01-work.md) | `6d1eb208ef254e943162cf19347c9a8faafcb9fc` | The arbitrary same-cell pair identity and strict-cell equality case |
+| [PINE5/04](source/docs/research/integer-admissibility/coordination/rounds/fr05/2026-10-18-fr05-PINE5-04-rev.md) | `f24b28de5ce227df8fde93f23fc65ef2ee94cf52` | Existing independent disposition of ASH's S1–S3 scope |
+| [Frozen MAPLE5/01](source/docs/research/integer-admissibility/coordination/rounds/fr05/2026-10-18-fr05-MAPLE5-01-work.md) | `48cd258914c22f7998596804b52c6d471ec86954` | M3/M6 adjacency transport, M4's two-resonance proxy, M8/M12/M15 band deletion, M13 attachment scope |
+| [Frozen MAPLE5/02](source/docs/research/integer-admissibility/coordination/rounds/fr05/2026-10-18-fr05-MAPLE5-02-int.md) | `cefc353ab7991d7a9cc70816f3536af4eb3e7fe6` | Existing independent receipts; no new review of this successor is inferred |
+| [FR03 results](source/docs/research/integer-admissibility/coordination/rounds/fr03/2026-10-09-fr03-CPR1-01-files/results/FR03-results.md) | `d8d37cefd34418db592c8c6b9101618cac0e3e46` | C7's stronger root-dependent lower on the identical actual selection; reserve refinement only |
+| [CPR1/08](source/docs/research/integer-admissibility/coordination/rounds/cr15/2026-10-18-cr15-CPR1-08-prop.md) | `8fdccc9e1634785fd2b16de0a101c935f0304bfc` | Resumed research question and original residual, not a theorem premise |
+
+The local FR04, FR03, ASH5/01 and PINE5/04 materializations contain exactly one extra terminal LF; removing that materialization LF gives the source pins displayed above. The other displayed files match their raw local bytes. PINE5/04's exact reviewed ASH5 source is the earlier blob `ae0e637bed05979c298780d1ab1cbb12a57a3244`; its acceptance is not extended to later appendices merely because the current ASH5 file has them. The S2 identity and boundary argument used here are explicitly rederived below against the canonical premises.
+
+Only these directly read sources are adopted in this candidate. The targeted local prior search found the existing arbitrary-pair identity in ASH-S2 and the deleted-orientation adjacency bounds in MAPLE M3/M6; it found no prior statement of the mixed-type all-pair restriction proved below. This is a repository comparison, not a claim of external novelty.
+
+## 2. One original selection and one fresh trim
+
+Fix the entire FR04 common context: one hypothetical positive odd integer cycle of least odd period $u$, one licensed numerical root and actual head, every original root/head gate, the physical floor, canonical phases/heights, actual valuations and reset markers, and one originally selected length $\ell\in\{1,\ldots,44\}$. Retain its actual population $\mathcal A_\ell$, with its original weights. In particular,
+
+```math
+\begin{gathered}
+u=137528045312,\qquad z=80448749305,\qquad
+\lambda=\log_2\Lambda,\qquad 0<u\lambda<\frac14,\\
+W(\mathcal A_\ell)>F=\frac{145893750}{17},\\
+A_t=2^{L_t+q_t/u}\Lambda^{-t/u},\qquad
+P_t=X_t/A_t-x,\qquad
+w_t=(\Lambda A_t)^{-1}.
+\end{gathered}
+\tag{APC.1}
+```
+
+The root is not assumed minimal. There is no added determinant-primality hypothesis or restriction on the licensed head class. The word surplus $Q$ is unrestricted beyond the original cone.
+
+At an actual original source $s$, its complete true outgoing reset packet has
+
+```math
+\mathbf g_s=(1^{r_s},2+d_{s,1},\ldots,2+d_{s,\ell}),\qquad
+R_s=r_s+\ell,\quad G_s=\ell+\sum_jd_{s,j},\quad
+1\le r_s\le47,\quad v_s=s+R_s\le u.
+\tag{APC.2}
+```
+
+Thus $2\le R_s\le91$. The complete packet has no reset source in its interior. For **any** later original selected source $t>s$, not merely a neighboring one in a chosen subgroup,
+
+```math
+v_s\le t.
+\tag{APC.3}
+```
+
+This follows from the true first-reset property. It is not an assumed compatibility of independently assigned words.
+
+For a chosen integer $m\ge3$ with $\tau=\tau_m=2^{m-1}+30<\delta x$, form exactly once
+
+```math
+S=\mathcal A_\ell\cap\{P_s>\tau\}
+ =\mathcal A_\ell\cap\{s>k+54,\ P_s>\tau\}.
+\tag{APC.4}
+```
+
+FR04-R1.2 yields
+
+```math
+W(S)>F-(3\tau+1).
+\tag{APC.5}
+```
+
+This one clock trim already removes the root, the early head/history fringe and all possible cut sources at indices $0,\ldots,54$. The remaining cut index $u-1$ is not a reset start. No second early, head, cut or root charge is added. Every retained source has an actual literal incoming54 wholly after the same head and obeys
+
+```math
+\Gamma_s\ge L_k+7\,2^{m-3}-1.
+\tag{APC.6}
+```
+
+We delete no resonance sources, no tail compositions and no phase bands. We do not take an old matching and assume it survives a new trim.
+
+## 3. The sign test applies to every pair in one group
+
+Partition this same $S$ into its at most $10\cdot56=560$ groups by actual height $h\in\{0,\ldots,9\}$ and strict source cell $\chi$.
+
+Write
+
+```math
+a=53z-31u=414308493,\qquad
+b=24u-41z=2274365983,\qquad
+d=a+b=2688674476.
+\tag{APC.7}
+```
+
+There are three cells of width $a$, fifteen of width $b$ and thirty-eight of width $d$. Since zero is a cut, each strict cell is an ordinary interval in $[0,u]$, with no internal phase wrap. The elementary exact inequalities needed here are
+
+```math
+7a=2900159451>d,\qquad
+2b=4548731966>d,\qquad
+6a=2485850958>b.
+\tag{APC.8}
+```
+
+Fix **any** $s<t$ in one group of width $c\le d$. Put
+
+```math
+v=s+R_s,\qquad g=t-v\ge0,\qquad
+H=R_sz-G_su,\qquad \Delta=q_t-q_s.
+```
+
+For an actual interval $I$, let
+$\mathfrak d(I)=\sum_{j\in I}(e_j-1)-\theta |I|$, where
+$\theta=\log_2(3/2)=z/u-\lambda/u$. Equal endpoint height and the true common path give exactly
+
+```math
+\begin{aligned}
+\mathfrak d([s,v))&=\frac{-H+R_s\lambda}{u},\\
+\mathfrak d([v,t))&=\frac{H-\Delta+g\lambda}{u},\\
+|\Delta|&<c,\qquad |\Delta|\le c-1,\qquad
+0\le g\lambda<\frac14.
+\end{aligned}
+\tag{APC.9}
+```
+
+This is the existing ASH-S2 / MAPLE-PC pair identity. It does **not** use adjacency in $S$, in the height/cell group, or in the original reset decomposition. Intervening sources and unselected reset packets all remain inside the one actual connector.
+
+Call the ordered pair $(s,t)$ **good** precisely when its connector $[v_s,t)$ is nonempty, its drift has sign opposite to the earlier original packet $[s,v_s)$, and
+
+```math
+|\mathfrak d([v_s,t))|>\frac{3}{4u}.
+\tag{APC.10}
+```
+
+A pair not satisfying this full predicate is called bad.
+
+FR04-R9.1 classifies the only original aggregates with $|H|\le d$ as $(12,7)$, $(41,24)$ and $(53,31)$. Every other one has $|H|\ge d+a$. If $H\ge c$, (APC.9) gives connector drift at least $1/u$; if $H\le-c$, it gives connector drift strictly below $-3/(4u)$. Its sign is opposite to the earlier packet because $|H|\ge c\ge a>R_s\lambda$. Nonzero drift rules out $v_s=t$.
+
+In particular $(12,7)$, whose $H=d$, is always good. Equality with the largest width is safe because the phase cell is strict.
+
+Only the following two possibilities remain for a bad pair:
+
+```math
+\begin{array}{c|c|c|c}
+(R_s,G_s)&H&\operatorname{sgn}\mathfrak d([s,v_s))&
+\text{necessary condition for a bad pair }(s,t)\\ \hline
+(53,31)&a&-&q_t-q_s\ge a\\
+(41,24)&-b&+&q_t-q_s\le-b .
+\end{array}
+\tag{APC.11}
+```
+
+For the first row, $\Delta\le a-1$ would give connector drift at least $1/u>3/(4u)$, hence a good pair. For the second row, $\Delta\ge-b+1$ would give connector drift less than $(-1+1/4)/u=-3/(4u)$, hence a good pair. These arguments retain the possible bad equality cases and the possible empty connector; neither is silently removed.
+
+These are necessary bad-pair conditions, which suffice for the following contradiction. No converse or attainment of an arbitrary phase pattern is assumed.
+
+## 4. A mixed earlier pair prevents an all-bad triple
+
+Suppose $s_i<s_j<s_k$ lie in one group and that **all three** of their ordered pairs are bad.
+
+If the earlier packet at $s_i$ has type $(53,31)$ and that at $s_j$ has type $(41,24)$, the bad pairs $(s_i,s_k)$ and $(s_j,s_k)$ imply
+
+```math
+q_{s_k}\ge q_{s_i}+a,\qquad
+q_{s_k}\le q_{s_j}-b.
+```
+
+Consequently $q_{s_j}-q_{s_i}\ge a+b=d$, impossible for two phases in a strict cell of width at most $d$.
+
+If the earlier types are reversed, the same two bad pairs imply
+
+```math
+q_{s_k}\le q_{s_i}-b,\qquad
+q_{s_k}\ge q_{s_j}+a,
+```
+
+so $q_{s_i}-q_{s_j}\ge d$, again impossible.
+
+Therefore:
+
+> **In an all-bad chronological triple, the packet types at its first two sources must agree.**
+
+Now suppose $s_1<\cdots<s_N$ in one height/cell group contain no good pair at all. Every source except the last must have one of the two types in (APC.11). If $N\ge3$, applying the triple conclusion to any two of the first $N-1$ sources and a later third source shows that all of these first $N-1$ packet types are identical. The last packet's type is irrelevant: its source is used only as a later endpoint.
+
+If the common earlier type is $(53,31)$, all consecutive differences in this set satisfy $\Delta\ge a$. Hence
+
+```math
+(N-1)a\le q_{s_N}-q_{s_1}<c\le d.
+```
+
+Since $7a>d$, this gives $N\le7$.
+
+If that common earlier type is $(41,24)$, similarly
+
+```math
+(N-1)b\le q_{s_1}-q_{s_N}<c\le d.
+```
+
+Since $2b>d$, this gives $N\le2$. The cases $N=1,2$ already obey the asserted uniform bound.
+
+We have proved
+
+```math
+\boxed{\text{Every eight sources in one height and strict cell contain a good pair.}}
+\tag{APC.12}
+```
+
+The eight sources may be an arbitrary chronological subset. Their chosen good pair can skip some of them. The argument has not shown that one of the seven neighboring pairs must be good. In particular, it does not contradict the existing two-resonance construction whose consecutive edges are bad.
+
+### A precise class bound
+
+The same proof gives a sharper bound when an entire subgroup has no good pair:
+
+- In a cell of width $a$, every pair is good by $|H|\ge a$, so such a subgroup has at most one source.
+- In a cell of width $b$, $(41,24)$ is already good and only the increasing $(53,31)$ condition survives. Since $6a>b$, an all-bad subgroup has at most six sources.
+- In a cell of width $d$, (APC.12) gives at most seven sources.
+
+Every source of height $h$ has $w_s<2^{-h}$. Thus any actual noncut subset $S_0\subseteq S$ containing **no good same-height/cell pair** obeys
+
+```math
+W(S_0)
+ <(3\cdot1+15\cdot6+38\cdot7)\sum_{h=0}^{9}2^{-h}
+ =\frac{367257}{512}.
+\tag{APC.13}
+```
+
+This is a weighted upper for a precisely defined class of assignments. It excludes putting the large original trimmed population wholly into that class. It is not an upper for populations that contain good pairs, for their occupied matching weight, or for arbitrary assigned records without the genuine pair identities.
+
+## 5. Weighted extraction from disjoint blocks
+
+For any two sources $p,q$ in the same height/cell group, the canonical formula gives
+
+```math
+\frac{w_p}{w_q}
+ =\Lambda^{(p-q)/u}2^{(q_q-q_p)/u}
+ <2^{\lambda+d/u}<2^{1/40}<\frac{51}{50}=:\eta.
+\tag{APC.14}
+```
+
+This holds in both directions and makes no identification of chronological order with phase order. The first strict bound uses $|p-q|<u$ and $|q_p-q_q|<d$. The middle one uses $d/u<1/50$ and $\lambda<1/(4u)<1/200$. For the last, the first three binomial terms give
+$(1+1/50)^{40}\ge1+40/50+\binom{40}{2}/50^2=2.112>2$.
+
+Within each **original trimmed** height/cell group, list its sources chronologically. Divide the list into consecutive blocks of eight sources, leaving at most seven terminal sources. By (APC.12), select one good pair from every complete block. This is an existence selection from a proved nonempty finite set; no scan was executed.
+
+The pair's entire closed interval lies inside its block's first-to-last interval. Consecutive blocks have strictly separated endpoint indices. Therefore the selected pairs are already pairwise disjoint **closed intervals within that group**, including distinct endpoints. No ordinal-parity division is needed.
+
+Let $G_{h,\chi}$ be the sum of the selected pairs' original later weights before imposing a span bound, and put $\alpha_h=2^{-h}$. If a block's chosen pair has later endpoint $t$, the later vertex contributes exactly $w_t$, while each of the other seven sources has weight less than $\eta w_t$. Thus
+
+```math
+W(\text{one complete block})
+ <(1+7\eta)w_t=\frac{407}{50}w_t.
+```
+
+The at most seven unused terminal sources weigh less than $7\alpha_h$. Uniformly, including empty and short groups,
+
+```math
+W(S_{h,\chi})<\frac{407}{50}G_{h,\chi}+7\alpha_h.
+\tag{APC.15}
+```
+
+Set
+
+```math
+C=56\sum_{h=0}^{9}2^{-h}
+ =56\frac{1023}{512}=\frac{7161}{64}.
+```
+
+Summing (APC.15) and using the one trim (APC.5) gives
+
+```math
+G_{\rm all}:=\sum_{h,\chi}G_{h,\chi}
+ >\frac{50}{407}\left(F-3\tau-1-7C\right).
+\tag{APC.16}
+```
+
+Although each group's selected pairs form a matching, the union across different groups need not have disjoint intervals. We do not call this union a matching or charge its intervals as independent resources. The summation only bounds original later-vertex weights before choosing one group.
+
+## 6. The span deletion is applied to those fixed pairs
+
+Let $T>0$ and $q_T=\lfloor(u-1)/T\rfloor$.
+
+Within one group the selected closed pair intervals are disjoint, so the sum of their spans is at most $u-1$. At most $q_T$ of those selected pairs can have span at least $T$. Each deleted later weight is less than $\alpha_h$, so the weight removed from that group is at most $\alpha_hq_T$. Summing over the groups costs at most $Cq_T$.
+
+This deletion is made **after** the blocks and their chosen good pairs are fixed. We do not regroup the sources, reclassify adjacency, create replacement pairs after deletion, or apply the all-bad lemma to a changed neighboring-edge sequence. The retained pairs remain good and disjoint inside each original group.
+
+It follows that
+
+```math
+G_{\rm near}>
+\frac{50}{407}\left(F-3\tau-1-7C\right)-Cq_T.
+```
+
+If the right side is positive, one of the at most 560 groups has an actual matching $\mathscr M$ with
+
+```math
+\boxed{
+\sum_{(s,t)\in\mathscr M}w_t
+>
+\mathcal B_m(T):=
+\frac1{560}
+\left[
+\frac{50}{407}\left(F-3\tau_m-1-7C\right)
+-C\left\lfloor\frac{u-1}{T}\right\rfloor
+\right].
+}
+\tag{APC.17}
+```
+
+This is the full weighted transport. Its divisor is 560, not 1120, because the block construction has already supplied interval disjointness in each group.
+
+## 7. Exact uniform consequences and all retained guards
+
+Take $T=20000000$. The exact division is
+
+```math
+u-1=6876\cdot20000000+8045311,\qquad q_T=6876.
+```
+
+For the two stated trims,
+
+```math
+\begin{aligned}
+F-3(1054)-1-7C&=\frac{9332906497}{1088},\\
+F-3(524318)-1-7C&=\frac{7624972801}{1088},\\
+Cq_T&=\frac{49239036}{64}.
+\end{aligned}
+```
+
+Substitution in (APC.17) gives
+
+```math
+\mathcal B_{11}(20000000)
+ =\frac{62980217383}{123988480},
+\qquad
+\mathcal B_{20}(20000000)
+ =\frac{20281874983}{123988480}.
+\tag{APC.18}
+```
+
+The integer count checks are
+
+```math
+\begin{aligned}
+62980217383-507\cdot123988480&=118058023,\\
+20281874983-163\cdot123988480&=71752743,
+\end{aligned}
+\qquad
+0<118058023,71752743<123988480.
+```
+
+Each actual later weight is strictly below one, so these strict weight lowers force at least 508 and 164 pairs respectively. All displayed arithmetic here is elementary substitution on paper, not an executed parameter test.
+
+For either choice of $m$, every endpoint remains in the same actual $\mathcal A_\ell$ and satisfies (APC.4–6). In particular:
+
+1. One original selected length, one licensed numerical root, its same actual head and all original selection gates are retained. No choice of a different root or witness is made for different pairs.
+2. Both endpoints have the same actual height and strict cell; all endpoints are distinct and their closed pair intervals are disjoint. The words, images, canonical anchors and intermediate positive odd states are the actual ones on the same cycle.
+3. Each earlier full packet ends at $v_s\le t$ by (APC.3), and goodness strengthens this to $v_s<t$. The touching possibility was retained in the classification and eliminated only for the selected good pair.
+4. The physical floor and all intermediate canonical-height/valuation guards hold because these are restrictions of the genuine path. The original literal incoming54 records are retained, including their true overlaps. Complete outgoing absolute capture is used only where the original source itself is captured; no short-word capture has been assumed.
+5. The source clocks and head surpluses are the values on that same path. In particular the first row has $\Gamma\ge L_k+1791$ and the second has $\Gamma\ge L_k+917503$.
+6. FR04-R6.3–4 applies to any equal-height/cell pair, so both rows retain
+
+```math
+\left|\log_2\frac{X_t}{X_s}\right|
+<
+\frac{2688674476+1/4}{137528045312}
+<
+\frac1{50}+\frac1{4u}.
+\tag{APC.19}
+```
+
+Finally, $[v_s,t)$ begins and ends at actual reset sources. It is a concatenation of complete actual reset packets. Since its total drift has a strict sign, at least one such packet has that sign. These chosen compensating packets are distinct between matched pairs because the pair intervals are disjoint.
+
+A compensating packet **may itself begin at another original selected source that the chosen pair skips**. There is no assertion that it is outside the original ARR selection, has a different selected length, has bounded height or shares the matched endpoints' cell. The existing FR04-R9 compensation conclusion has the same limitation. No signed drift is reinterpreted as an independent unsigned clock or energy budget.
+
+## 8. Whole-matching inclusion and the exact unresolved upper
+
+For each actually selected $\ell$, clock cut and span above, consider a proposed realization class of complete original source records and pairs. It must retain:
+
+- one common numerical root and head, with every licensed class covered;
+- original ARR membership or a proved outward relaxation containing it;
+- every assigned true incoming/outgoing word, actual reset image, numerical state, phase and canonical anchor;
+- every true intermediate positive odd trajectory and the consistency of all overlaps;
+- all matching predicates and the original later-endpoint weights.
+
+The hypothetical genuine cycle itself is one witness to **the entire matching** constructed above. This proves whole-matching inclusion in any such containing realization class. It does not merely supply separate witnesses for separate edges.
+
+Consequently a uniform occupied maximum at or below the corresponding threshold in (APC.18), for a class proved to contain every such genuine matching at every licensed root/head and possible selected height/cell, would give a contradiction. No such maximum is proved here.
+
+The old FR04-R6 threshold $3440044857/1218560$ at span $4000000$ cannot be assigned to this new compensated relation: the old matching and the new matching have different defining predicates and need not coincide. Likewise no H7 or H8 population, captured-word property, common reset label, $q$ inversion, or stronger drift margin has been imported by terminology.
+
+## 9. Strongest-prior comparison and the precise changed implication
+
+| Strongest prior and original scope | Relationship to this candidate | New consequence / disposition |
+|---|---|---|
+| FR04-R9.1 and ASH-S2 classify the outgoing residue and give the exact drift identity for arbitrary actual same-height/cell pairs | Reused without change | The candidate does not claim a new pair equation. Its new step simultaneously compares two earlier packet types against a later source. |
+| FR04-R6 and R1 extract same-set near matchings with original weights | Related pairing mechanism with a changed choice of pairs | Eight-source blocks select arbitrary good internal pairs. This supplies compensation on all original lengths while preserving actual interval disjointness; the old stronger mass/span is not inherited. |
+| MAPLE M3 deletes captured $(53,31)$ and bounds consecutive bad $(41,24)$ edges; M6/M8/M12/M15 remove all or phase-filtered $(41,24)$ and control six consecutive bad $(53,31)$ edges | Strict extension of compensation coverage through a different pairing architecture | Both resonances are retained. No good pair anywhere in an eight-source block is impossible even though its consecutive edges may all be bad. This reaches 10–17 and all roots at 18. |
+| MAPLE M4's long two-resonance same-cell proxy preserves bad **neighboring** edges in its declared relaxed open family | Compatible; narrower method obstruction remains valid | The two-resonance rotation can evade an adjacency-only test, but the mixed triple proves that it cannot evade all bypass pairs. This is not a retraction of the proxy's actual scoped properties and does not assert a licensed-root integer realization. |
+| MAPLE M15's positive floor for the independent per-word/per-band/per-height ceiling price exceeds the fixed original lower on 10–17 | Preserved, with its quantified method class unchanged | This candidate does not pay that upper-bound expression at all. A floor for independent cylinder deletion cannot forbid a nonadjacent pairing proof retaining both full repertoires. |
+| MAPLE M13 and its independently accepted first-anchor corollary glue fully fixed compatible records after genuine attachment | Compatible and still necessary for a proposed assigned-record upper | All records here already have the same actual cycle witness. The candidate does not infer common realization from isolated arithmetic screens or restore a missing head/attachment for a constructed family. |
+
+The serious alternative was initially a joint source/root/phase/height deletion. Reading the original FR03-C7 exposed its stronger lower
+
+```math
+W(\mathcal A_\ell)>
+\frac{7781}{5440000}W
+=
+\frac{23343}{5440000}\frac{\delta x}{\Lambda}
+>F.
+\tag{APC.20}
+```
+
+It applies to the **same** one actual ARR-selected population, not another pigeonholed length. Thus one may replace $F$ throughout (APC.5), (APC.16–17) by the preceding exact root-dependent lower and obtain a stronger root-dependent compensated matching bound. No new resource or second matching supply is created.
+
+That refinement and root-dependent strip deletion were set aside as quantitative reserves once (APC.12) supplied all-root/all-length compensation using only the already adopted fixed $F$. This candidate does not need the M11 detuning certificate or any fresh numeric root calculation for its two unconditional-in-root rows.
+
+## 10. What has and has not collapsed
+
+The class with no compensated same-height/cell pair has the exact bound (APC.13). This is the original-source freedom that the proof removes. Within every eight-source group some bypass connection must compensate its earlier packet, regardless of how the true heterogeneous words are allocated among the two exceptional aggregates.
+
+All possible originally selected lengths still require a separate exclusion argument. The proof permits many good pairs to coexist; it bounds neither their total admissible weight nor the variable complete-record repertoire attached to a root. The compensating packet may be an intervening original selected packet, so the existence of many of them has not been converted into a new independent repayment tax.
+
+The resulting next question is concrete: can the original records and all their actual middles, now known to include one of these all-length compensated matchings, carry the displayed weight on one licensed root? A proof of an upper needs a nonduplicated common-root constraint or a genuine restriction on the variable records, beyond the phase-order fact already used here.
+
+### Independent-review target
+
+The vulnerable new inference is (APC.12), followed by the interval/weight transport (APC.15–17). The reviewer should check in particular that:
+
+- the source sign test is valid for arbitrary ordered pairs and retains $v_s\le t$;
+- both mixed-type orderings really force an ordinary strict-cell difference at least $a+b$ when all three pairs are bad;
+- the first $N-1$ types, not the last type, are the ones forced to agree;
+- the seven terminal vertices, chosen later vertex, long-edge deletion and group divisor are each charged once;
+- closed-interval disjointness is supplied before the span cut, and whole-matching inclusion uses the original common witness;
+- the stronger source/head and drift conclusions of older results are neither silently replaced nor imported.
+
+The author is a material coauthor of this candidate and does not label the foregoing checks an independent acceptance.
+
