@@ -7,44 +7,44 @@
 ## Theorem (conditional on the adopted nonempty R3/R2 word source)
 
 Let $u$ run through the coprime R3 rows
-\[
+~~~math
 n=u+k,\quad \gcd(u,k)=1,\quad 4/7<k/u<3/5,\quad
 1/u\le\eta=n-u\log_2 3<6/u,\quad D=2^n-3^u>0.
-\]
+~~~
 On each sufficiently large row fix ANY R2-good canonical height-two binary word with $e_j\in\{1,2\}$, the R2 population guards and distinct cyclic short factors; do not assume its endpoint is nonintegral. Write $q_j=\rho_j(e)/D$, $M=\rho_{\rm mech}/D$, $U_j=2^{H_j+1}M$. Imported R7/M12 bounds give
-\[
+~~~math
 u^2/36<M<u^2,\quad M/8\le q_j\le8M,\quad
 U_j-q_j>u^2/7200,\quad M-q_0>u^2/7200. \tag{1}
-\]
+~~~
 For integer $\ell=\ell(u)\to\infty$, $p=p(u)\ge1$, fix $h_2=1$ and set
-\[
+~~~math
 B=3^p,\quad T=2B,\quad Q=T3^\ell,\quad
 J=\lceil100u\ell\rceil,\qquad \ell Q\le10^{-15}u. \tag{2}
-\]
+~~~
 For every integer $0\le K\le\ell-3$ there is one original-indexed ordinary integer vector $x'$, with $y'_j=(3x'_j+1)/2^{e_j}$, satisfying simultaneously:
 
 * All assigned sources and native terminals are positive odd three-units, eventually above $2^{71}$ and under their OWN original phase caps. The numerical root satisfies $x'_0<M$ and $x'_0\ne q_0$. Assigned sources are pairwise distinct; terminal or reconstructed-past global distinctness is not claimed.
 * The original first moment $\sum_j(y'_j-x'_j)=0$ exactly; $b=u/\ell+O(1)$ assigned joins are false (including the FIRST join) and $u-b$ are true. Every center has its original $p$-digit ternary incoming PIN; unchanged block interiors retain depth $p+j$ at offset $j$, and every assigned center has an individually genuine capped odd three-unit chronological past of length $p-1$. Every licensed full physical PIN is avoided. These pasts are NOT identified across false joins.
 * The actual deterministic odd orbit from $x'_0$ follows exponents $e_0,\ldots,e_K$, then first disagrees at zero-based phase $K+1$ with exact outgoing exponent $3-e_{K+1}$. Every actual source through the wrong-exponent source stays in its original cap and hard basin. Nothing is asserted after that wrong transition.
 * For $P_+=\sum_j(x'_j-q_j)_+$ and $P_-=\sum_j(q_j-x'_j)_+$, $P_+/P_-=1+o(1)$, paying both AOP-R53 necessary compensation inequalities. Let $f(v)=\log(3+1/v)$, $w(v)=1/[v(3v+1)]$, $\mathcal L=\sum_j f(x'_j)-n\log2=\log\Pi(x')$, $\mathcal H=\sum_j w(q_j)(x'_j-q_j)$ and $V=\sum_j(x'_j-q_j)^2$. Then for absolute positive $c,C$,
-\[
+~~~math
 V\ge cuJ^2Q^2,\qquad |\mathcal H|\le C\ell JQ/M^2,\qquad
 \mathcal L\ge cuJ^2Q^2/M^3>0. \tag{3}
-\]
+~~~
 The ordinary block product defect is a positive integer multiple of $T$.
 * For ANY positive-real $z$ with $\Pi(z)=1$ agreeing with $x'$ off $r$ ORIGINAL coordinates and keeping this $u,n$ and word,
-\[
+~~~math
 r>\frac{3M}{16}\mathcal L\ge c\frac{uJ^2Q^2}{M^2}
 \ge c\frac{\ell^2Q^2}{u}. \tag{4}
-\]
+~~~
 No cap, native, integer, moment or joining restriction on the replacements is needed; (4) remains necessary with those requirements.
 
 For fixed $0<\epsilon\le10^{-15}$, $0<\theta<1$, choose
-\[
+~~~math
 \ell=\lfloor\theta\log_3u\rfloor,\quad
 p=\left\lfloor\log_3(\epsilon u/(2\ell))-\ell\right\rfloor,\quad
 K=\ell-3.
-\]
+~~~
 Eventually $p\ge1$, and $\epsilon u/(3\ell)<Q\le\epsilon u/\ell$. The first actual wrong phase is $\theta\log_3u+O(1)$, the true-join fraction is $1-O(1/\log u)$, and every positive-real exact-product repair has support at least $c_\epsilon u$, while replacing all $u$ coordinates by the capped rational reference $q$ proves $r_{\min}\le u$. Thus $r_{\min}=\Theta(u)$ for unrestricted AND strictly capped positive-real repair. This proves neither existence of an ordinary integer repair nor $r_{\min}/u\to1$. Repairs confined to original false-boundary endpoints or to radius $o(\ell)$ around those boundaries touch $o(u)$ coordinates, so none can restore exact product even over positive reals.
 
 ## Proof
