@@ -1,0 +1,306 @@
+OTRZ15 independent semantic review — OCC1 and PUMA15 LOC1-LOC3
+Date: 2026-10-18 UTC
+Internal support receipt; not a reserved CR15 claim or canonical adoption.
+I coauthored neither OCC1 nor PUMA's construction. I read the completed
+OCC1 proof and the current PUMA source, checked their proofs independently,
+then compared OTRX15's supplied overlap analysis. No experiment, numerical
+search, external model run, formal proof check, peer/board mutation or
+remote write was used.
+
+1. Exact reviewed objects
+
+OCC1 v1: /tmp/otter15-local-occupation.txt
+Git blob: 89c4e8b784d5293a6928f964f0b705ec4a5624e1
+SHA-256: fe688105584926d4dc4f6fa466dfe8361311eba74464aa53b594e680a9511dc0
+The complete Sections 1-9 were read. These constructor bytes remain
+unchanged; no review edit was made to the candidate.
+
+OTRX15 comparison: /tmp/otter15-local-occupation-comparison.txt
+Git blob: 581d5d713419324971a749760a0119879290b186
+SHA-256: e817e6ee738417aa60db1a75cdbe2c375eb193dfa6c2cc98e3a440fb17f7f0c7
+This is the constructor's later source reconciliation and independent
+review of PUMA, not an independent acceptance of OCC1 itself.
+
+Strongest current peer source:
+docs/research/integer-admissibility/coordination/rounds/cr15/2026-10-18-cr15-PUMA15-03-work.md
+Git blob: 8d01bbfa335a8fd2d478cf70d6dbb02783bc1d40
+SHA-256: cdcf5590ff75f10848e3ae7a21e926bd96bd81b32016769ffb83061da3af3fe4
+Fetched at pinned main commit 76eb642ad277cbb664c706862ccccabdec786d16.
+The full LOC1-LOC3 statements, proofs, infinite family and gate ledgers were
+read. Exact source copy:
+/tmp/otter15-new-seam-sources/2026-10-18-cr15-PUMA15-03-work-at-76eb642.md
+Its local Git hash matches the remote blob byte for byte.
+
+The new PUMA source supersedes the older question-only snapshot
+7d1741daeb1d8b95bf612d78cd469de0461e0e8a cited in OCC1 Section 8.
+No claim of first derivation/publication follows from this receipt.
+
+2. Verdict and required interpretation
+
+ACCEPT OCC1 v1's mathematical construction, explicit sufficient threshold,
+all stated local gates, and uniform quantifiers.
+
+ACCEPT PUMA LOC1, its threshold and infinite primitive/coprime mechanical
+family, and LOC2's majority coverage. ACCEPT LOC3's single-cluster common-
+witness theorem, with the transcript restriction in Section 7 below.
+
+RESTRICT OCC1's current novelty/source wording: its Section 8 assertion
+that PUMA15/03 only proposes the physical-occupation question is no longer
+current. Any publication/reuse must carry the exact LOC1-LOC3 reconciliation.
+The substantive local-occupation result is already covered by that newer
+PUMA source. Arbitrary fixed basin and placement of every local state below
+M are valid literal refinements using the same proof mechanism; they are
+not a separate major resource or a new solution of an unproved question.
+
+No correction to OCC1's formulas or construction is required. No canonical
+adoption, global scalar feasibility, or existence of an integer cycle is
+accepted or implied.
+
+3. OCC1: exact native cylinder and uniform affine bounds
+
+Fix a,b,E and the finite basin H before u grows, and let h=a+b. The center
+congruences use the same original past/future words:
+
+  2^(N_-) r=B_- (mod 3^a),
+  3^b r+B_+=2^(N_+) (mod 2^(N_++1)).
+
+The moduli are coprime. The future congruence forces oddness because its
+right side is even and its numerator has odd intercept and odd source
+coefficient. The one class modulo K=3^a*2^(N_++1) consequently has a
+least positive odd representative strictly between zero and K.
+
+For every positive representative, the exact local converse supplies one
+entire native history. Full divisibility gives each prefix integral after
+cancelling the odd suffix coefficient. Past positivity and oddness follow
+backward from the positive odd center: every integral (2^e y-1)/3 is positive
+and odd. Future positivity follows forward, while parity propagates
+backward from the odd future terminal. Each next value is odd, making
+every prescribed outgoing valuation exact. The past and future share the
+same center; this is not a splice of independently chosen states.
+
+Every local state is alpha_j r+beta_j with alpha_j>0. For a d-step past,
+alpha=2^N/3^d and beta=-B/3^d. For a d-step future, alpha=3^d/2^N and
+beta=B/2^N. The bounds d<=N<=dE imply the stated alpha_* and A_*.
+Their explicit min/max with 1 correctly handles E=1 and the cases in which
+2^E/3 or 3/2^E lies on either side of one; no monotonicity case is omitted.
+
+The past intercept bound follows termwise from prefix exponent sum <=qE:
+
+  B/3^d <= (1/3) sum_(q=0)^(a-1) (2^E/3)^q.
+
+Extending the sum is valid even when the ratio is below one because all
+terms are positive. The future recursion beta_next<=(3/2)beta+1/2 gives
+beta_d<=(3/2)^d-1. Thus the stated B_* bounds every absolute intercept,
+and K<=K_*=3^a*2^(bE+1) uniformly over all selected words. No outside
+exponent bound or fixed-word-dependent constant is hidden.
+
+4. OCC1: mechanical headroom, equality cases, and selected representatives
+
+The strict floor inequality m_j>jn/u-1 holds also at j=0 and every
+integer-valued clock phase. Hence each mechanical numerator term is
+strictly greater than (1/2)3^(u-1)2^(j eta/u), which is at least
+(1/2)3^(u-1). Consequently
+
+  M>u/[6(2^eta-1)]>=u/6   for 0<eta<=1.
+
+The proof includes eta<1/u and has no lower positive-detuning cutoff.
+It needs no row gcd or determinant-prime assumption. Original canonical
+L_j>=0 then gives U_j>=2M>M at every original phase.
+
+With J=h(h+1)/2, Q_*=3(J+1), and the printed
+
+  T_*=B_*+A_*[(H+B_*)/alpha_*+Q_*K_*],
+  u_0=max(h+1,ceil(6T_*)),
+
+the case u=u_0 is safe: M>u/6>=T_* remains strict. Therefore the open
+center interval ((H+B_*)/alpha_*, (M-B_*)/A_*) has length strictly
+greater than Q_*K_*. Every center in it puts every local state strictly
+between H and M by the simultaneous affine bounds.
+
+For a progression of step K, its first point strictly above the lower
+endpoint is at most K above that endpoint, including the case when the
+endpoint itself is a progression point. Its Q_*-th consecutive point
+is at most Q_*K<=Q_*K_* above the lower endpoint and is strictly below
+the upper endpoint. Thus at least Q_* consecutive positive native
+representatives exist. All interval endpoints, strict caps and ceiling
+cases are handled correctly. Also u_0>=h+1 ensures h<u, so all h+1 local
+positions are distinct original phases even for a cyclically wrapped
+window.
+
+On one full center CRT step, the earliest past source changes by
+2^(N_-+N_++1), which is a nonzero residue modulo three. Exactly two
+of every three consecutive representatives therefore make that earliest
+source a three-unit. Every later state is automatically a three-unit
+because 2^e X_next=3X+1 is congruent to one modulo three. The Q_* points
+leave exactly 2(J+1) candidates after this selection.
+
+For any pair of local positions i<j, the ratio of their affine slopes is
+3^(j-i)/2^N, which cannot equal one. Their equality therefore excludes at
+most one real center, hence at most one progression member. There are
+at most J pairs; after removing all possible collisions at least J+2
+of the three-unit candidates remain. All other gates were already paid
+on each entire history. Thus one, indeed at least J+2, complete local
+histories retain every stated gate simultaneously.
+
+This proves the required per-window existence, not merely independent
+past/future feasibility or separate choices for each phase of the window.
+
+5. Independent PUMA LOC1 verification
+
+To avoid confusing PUMA's multiplicative constant with OCC1's basin H,
+write G=(3*2^E)^S. PUMA uses J=binom(S+1,2), Q=3(J+1), T=2^71 and
+
+  U_*=3G^2[T+2(Q+1)].
+
+The same strict mechanical bound gives M>u/6 and every U_j>u/3. The exact
+native converse is the same already proved local converse.
+
+For any positive odd native step with 1<=e<=E,
+x/2^E<=y<=2x. For an integral positive odd inverse,
+y/3<=x<=2^E y. These deliberately loose bounds hold also at the smallest
+positive state. Iterating at most S steps therefore gives r/G<=v_j<=Gr.
+The local mixed modulus obeys K<=2G.
+
+The strict condition u>U_* makes the open interval
+I=(GT,u/(3G)) have length greater than 2G(Q+1)>=K(Q+1). It consequently
+contains at least Q consecutive positive center representatives. Each
+whole native history has v_j>T and v_j<u/3<U_j. The same earliest-source
+modulo-three selection and at-most-one collision per pair leave at least
+J+2 good centers, including when the actual window length s<S. The use
+of J based on S is conservative and causes no count defect.
+
+PUMA thus already proves all local original caps, the fixed hard basin,
+ordinary/native type, three-units, local distinctness, and one connected
+history, uniformly over every selected bounded window in its row domain.
+It does not merely establish growing M or a capped center.
+
+Its explicit infinite family also checks. For each sufficiently large
+prime length u, n=ceil(u log_2 3) gives 0<eta<1 and u<n<2u. The mechanical
+word has exponents in {1,2}, both occurring, and L=0. Since u is prime and
+n lies strictly between u and 2u, gcd(u,n)=1. Any proper cyclic period would
+make the repetition count divide both u and n, impossible. The word is
+primitive and its exponent-gap gcd is one. Infinitely many prime lengths
+exceed the fixed threshold. This is no claim of prime D or integer-cycle
+existence. It supplies the stated all-window per-window occupation on an
+independently specified infinite legal-word family.
+
+6. Independent PUMA LOC2 verification
+
+For fixed window shape a+b=s and E=2s, every exceptional edge e_j>E has
+e_j-1>=E. The original exponent surplus satisfies
+
+  E B_E<=sum(e_j-1)=n-u<u,
+  B_E<u/(2s).
+
+Because s<u, each exceptional edge lies in exactly s distinct cyclic
+windows of that fixed ordered shape. The union bound therefore gives
+fewer than u/2 bad centers. Strictly more than half satisfy the local
+alphabet bound, so LOC1 supplies the stated at least binom(s+1,2)+2
+candidate histories at each such center. Arbitrary global heights and
+exponent alphabet are allowed; only this selected-window coverage is
+asserted.
+
+Empty fibers can occur only in the fewer-than-half exceptional centers,
+and those centers may themselves still be occupied. Thus LOC2 prevents
+an all-empty or majority-empty claim for that observation class. It does
+not prevent a selector finding one exceptional empty window, nor supply
+one shared global vector for the occupied centers. This is the elementary
+word surplus count combined with the local construction, not an additional
+actual-cycle entropy or height-exception resource.
+
+7. Independent PUMA LOC3 verification and transcript restriction
+
+One bounded original cluster of s edges has an internal center with
+nonempty past and future parts. Applying LOC1 to the full cluster gives
+one actual state assignment on all s+1 positions. Restricting that one
+history to any contained subwindow preserves its native equations,
+ordinary type, caps, basin, three-units and distinctness. Composing its
+restricted true past/future steps supplies the corresponding congruences.
+Every overlap uses exactly the same state at the same original phase.
+Therefore any collection of the stated necessary subwindow predicates
+has a common local witness; there is no exchange of incompatible
+per-subwindow choices inside that cluster.
+
+The phrase "every finite or adaptive transcript" is valid for those
+admissibility predicates when replies are generated consistently from one
+chosen full-cluster witness, or for an adaptive choice of which such
+necessary predicates to inspect. It is not a theorem that every arbitrary
+preassigned numerical answer string or inconsistent branch transcript has
+a witness. The source's express restriction to the listed necessary
+native/PIN/physical/basin predicates supports the restricted reading.
+Use the precise common-witness statement when integrating it; do not
+generalize it to arbitrary adaptive certificates or information complexity.
+
+Two clusters whose union exceeds the bounded support, fixed numerical
+replies not supplied by this witness, global scalars, full-D root closure,
+and global state distinctness remain outside the theorem. Two separated
+clusters with no connecting equations merely add independent local choices;
+that alone is not the missing common-history result.
+
+8. Exact overlap and residual refinements
+
+The current PUMA LOC1 proof substantially absorbs OCC1: the same growing
+mechanical cap, mixed native CRT progression, positive local converse,
+earliest-source modulo-three selection and collision count already produce
+the substantive attained local population. PUMA additionally formulates
+all bounded splits under one threshold, the concrete infinite family,
+majority coverage and shared observations inside one bounded cluster.
+
+OCC1's literal refinements are valid:
+
+- It permits any fixed finite basin H>=0 instead of fixing T=2^71.
+- It places every local state below M, paying even the numerical canonical
+  root bound when that root phase lies in the window.
+- It provides explicit affine slope/intercept constants for that placement.
+
+Neither is a new native or endpoint resource. PUMA's proof works unchanged
+with any fixed nonnegative basin. Using its coarse constant G, taking the
+upper center endpoint M/G rather than u/(3G), and requiring the sufficient
+larger threshold u>6G^2[H+2(Q+1)] gives the same below-M placement with
+ample progression length. OCC1 gives another explicit bound for that
+minor interval refinement; no useful numerical optimization is claimed.
+
+All these assertions remain
+
+  for every eligible original cluster, there exists a local history,
+
+with one shared history for all subwindows of that chosen cluster. They
+do not become
+
+  there exists one full cyclic history serving every original cluster.
+
+M or original phase caps do not impose the full-D endpoint equation by
+themselves. Even an assigned local root value below M is not the rational
+periodic root of the entire original word. Local states above the hard
+basin do not imply global least-period state distinctness or a cycle.
+
+9. Strongest-prior transfer and exact next action
+
+PUMA15/02's local converse and BOBCAT MIX1's single-center cylinder are
+the inherited native information. LOC1 adds actual local occupation with
+all stronger local gates; current OCC1 rederives it with the refinements
+above. FALCON WIN1's coarse full-root modulus limitation alone does not
+prove occupation. FALCON GLUE1's large relative overlap-modulus guard
+cannot remain active when local depth/alphabet are fixed, K is bounded,
+and U_j>=2M>u/3 grows. No contradictory global gluing is obtained.
+
+R13, ENV1 and the native seam tests retain their own original receiving
+attachments and precision conditions. The constructed local joins are
+already true within one window; no independently assigned complementary
+receiver is supplied. R14 uses growing factor depths and a population
+on one actual full cycle, not these independently chosen local centers.
+No product/first-moment system is solved, and no second scalar resource
+is created by ordinary local realization.
+
+Before publishing an OCC1-derived lead section, replace the outdated
+question-only PUMA comparison by the exact current 8d01bbf source and
+state absorption of the core construction. Preserve the all-X<M/general-
+basin statement only as a dependent refinement if it is useful.
+
+The next nonredundant review target is an explicitly specified set of
+separated or growing original clusters with genuinely shared receiver
+identities/global data and both exact scalars, original physical caps,
+and a true/false/unchecked-join ledger. A local fiber's existence is no
+longer the unresolved step on the fixed-depth bounded-alphabet domain.
+No global strategy choice, new computation or canonical adoption is made
+by this receipt.
