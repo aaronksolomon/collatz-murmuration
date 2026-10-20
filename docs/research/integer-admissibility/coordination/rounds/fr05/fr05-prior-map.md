@@ -1,5 +1,9 @@
 # FR05 — focused prior map (draft)
 
+**2026-10-19 adopted return:** FR05-R1/R2 are adopted: remaining originally selected lengths1–40; all-length compensation is necessary and does not exclude the full row. The older launch selection below is historical context.
+[Exact adoption and remaining dispositions](../cr15/2026-10-19-cr15-CPR1-11-int.md).
+
+
 Navigation and selection, not a new theorem authority. Baseline `e09aad84c`,
 2026-10-17. Read exact statements and common contexts in
 [FR04-results](../fr04/2026-10-12-fr04-CPR1-01-files/results/FR04-results.md).

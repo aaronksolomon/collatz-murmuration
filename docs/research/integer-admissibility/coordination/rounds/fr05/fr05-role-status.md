@@ -7,31 +7,18 @@ published status rows are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-19 18:54:55 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-19 21:42:43 -0700 (America/Los_Angeles)**.
 
-**Agent integration handoff complete for the selected FR05 core; no FR agents
-need resume in this final wave.** Follow the scope boundary in
-[CPR1/10](../cr15/2026-10-19-cr15-CPR1-10-int.md). MAPLE5 remains sole lead; no actual participant's
-reported state is changed by this notice.
+**Pruning and canonical integration complete for the selected package. No agent
+resumes are required for this pass.** [Adoption, verification and dispositions](../cr15/2026-10-19-cr15-CPR1-11-int.md).
 
-Selected destination text: [MAPLE5/05](2026-10-19-fr05-MAPLE5-05-prop.md)
-Sections2–3, with [OAK5/11 principal review](2026-10-19-fr05-OAK5-11-rev.md)
-and [ASH5/23–25 changed-export reviews](2026-10-19-fr05-ASH5-25-rev.md).
-M17 excludes original selected41–44 and restricts roots on35–40; M18/CPD gives
-all-length necessary compensation. The remaining selected-length target is1–40;
-no whole-row exclusion or occupied-capacity upper is supplied.
+**Adopted:** FR05-R1/R2. Original selected41–44 are excluded for every licensed root/head; selected1–40 remain, with necessary root restrictions on35–40. All-length compensation does not give an occupied-capacity upper. Optional M19 is deferred, and M20/partial experiments/ancestry extensions retain explicit holds.
 
-**Codex next:** verify saved M17 source/program/certificate provenance and apply
-the reviewed core to the selected FR result surfaces and index. Optional M19
-is separately scoped: OAK independently checked its 940 saved rows and accepted
-the nonfiring necessary-root refinement; retain its analytic/evidence/adoption
-status separately. M20, ELM/FIR and unreviewed ancestry extensions keep their
-recorded holds/deferred dispositions. Useful reviewed OAK/PINE restrictions
-remain available through the existing proposal/disposition map. None requires
-restarting the research team to finish the core handoff.
-
-All claims/tokens, peer reports, frozen proofs and evidence are preserved.
-This notice neither promotes results nor closes the round; publication invokes nobody.
+The earlier worker tasks are discharged or have explicit held/deferred
+dispositions in the receipt and linked source maps. Existing leads, claims,
+tokens, peer status reports and frozen evidence are preserved. Mathematical
+research remains open; this closes the integration pass, not the cycle problem.
+Publication invokes nobody.
 
 ## Claim registry — ID-only first commit
 

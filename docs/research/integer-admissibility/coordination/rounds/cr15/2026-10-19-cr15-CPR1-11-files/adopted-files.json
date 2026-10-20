@@ -1,0 +1,22 @@
+[
+  {
+    "path": "docs/research/integer-admissibility/direct-exclusion/actual-orbit-packing/results/AOP-integrality-results.md",
+    "sha256": "b1f5f0532ba3ed2600b8d64b3955e0c0c66181afda13deb789ba3879c453f629"
+  },
+  {
+    "path": "docs/research/integer-admissibility/results/IA-height-two-sparse-seam-results.md",
+    "sha256": "72790ff7da511c04b9baca0dc98318d48ab8fba7e68c17a2bccedc2dd0f7e2f3"
+  },
+  {
+    "path": "docs/research/integer-admissibility/results/IA-temporal-information-results.md",
+    "sha256": "121015a72e34a9900ec9784daa0066697f79aebcfe9f7d7792a5b111014ab5b2"
+  },
+  {
+    "path": "docs/research/integer-admissibility/results/ia-canonical-results.md",
+    "sha256": "c25269fd2641d4dcdc6c714dc771928abd654597f7ace81a09d60a4aae78c994"
+  },
+  {
+    "path": "docs/research/integer-admissibility/coordination/rounds/fr05/2026-10-19-fr05-CPR1-01-files/results/FR05-results.md",
+    "sha256": "c31023e1ae64eda2796cc00052f4d6d9da1f0e2895fb181ac978a0bf995a875e"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "saved_rows_checked": 52,
+  "independent_inventory_arguments": 1015,
+  "adopted_controls_checked": 3,
+  "selected_classes_excluded": [
+    41,
+    42,
+    43,
+    44
+  ],
+  "script_sha256": "1958f76b8012d48b6fe004a0b3b95fa0df37933640dadd44558e9b38a8c05a35",
+  "certificate_sha256": "74d3d0c5b82daae96afd078495cccf39485da0b1f928af161459243c62804348",
+  "frozen_script_executed": false,
+  "new_research_cases": 0
+}

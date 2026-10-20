@@ -1,5 +1,9 @@
 # RP02 — focused adopted priors and open arithmetic/cost implication
 
+**2026-10-19 adopted return:** IA-R3.43, IA-R4.18 and IATI-R8.A–F are adopted with the final review repairs; independent-box C4 and distinct CAP intermediates retain their holds/deferred statuses.
+[Exact adoption and remaining dispositions](../cr15/2026-10-19-cr15-CPR1-11-int.md).
+
+
 Navigation and scientific selection, not a new theorem authority. Preparation
 baseline `4ebdf16d5`, 2026-10-17. Read exact source contexts by dependency.
 [RP01 closure/adoption](../cr14/2026-10-14-cr14-CPR1-17-int.md) and the

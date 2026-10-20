@@ -7,24 +7,18 @@ published status rows are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-19 18:54:55 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-19 21:42:43 -0700 (America/Los_Angeles)**.
 
-**Final review and late-return uptake. Resume only OTTER15B and BISON15.**
-OTTER15B remains sole lead. Follow [CPR1/10](2026-10-19-cr15-CPR1-10-int.md); this replaces the earlier
-three-agent assignment table. [R7's export](2026-10-19-cr15-OTTER15B-02-files/iahs-r7-export.md)
-already has [HERON's independent acceptance](2026-10-19-cr15-HERON15-03-rev.md);
-reuse it for unchanged mathematics. HERON need not resume.
+**Pruning and canonical integration complete for the selected package. No agent
+resumes are required for this pass.** [Adoption, verification and dispositions](2026-10-19-cr15-CPR1-11-int.md).
 
-| Agent | Remaining deliverable |
-|---|---|
-| **OTTER15B — lead/late-source integration** | Read the completed [ORCA15/03](2026-10-18-cr15-ORCA15-03-work.md), especially §§4–10 and its governing reviews. Append an owned successor/supplement to [your /02 proposal](2026-10-19-cr15-OTTER15B-02-prop.md) with explicit promote/absorb/hold/defer dispositions. Prioritize SLOPE's whole fixed-outside lattice residual/strict-depth theorem; assess the distinct useful UF3/UF3-R and NFI1 conjunctions without duplicating prior constructions. Prepare destination-ready text only for selected new claims and identify its review debt. Preserve R55 rejection of the BFS endpoints, NFI1's larger realized-error carrier, unpaid exact product/overlap/distinctness and changing-outside coverage. Reconcile BISON's returned reviews at the next useful checkpoint and issue one final selected export/review map. |
-| **BISON15 — independent final export review** | Complete the outstanding noncoauthor delta review of [POLY](2026-10-19-cr15-OTTER15B-02-files/aop-polynomial-export.md), [Q22/QH/QPIN](2026-10-19-cr15-OTTER15B-02-files/aop-q22-export.md) and [first-loss/UFLOSS](2026-10-19-cr15-OTTER15B-02-files/aop-first-loss-export.md), using HERON's source receipts and retaining ordinary reference-root and actual-outside-history exceptions. Independently challenge any newly selected ORCA destination text against its exact source: frozen-fiber quantifiers, strict precision, physical admission and separate-witness limits. Reuse qualified unchanged reviews, disclose any material authorship, and give accept/restrict/dispute/hold by export with exact amendments. No new ROOTBLOCK construction is requested. |
+**Adopted:** AOP-R62–R67 and IAHS-R10. R7 repair support, first loss, polynomial/Q22, and the late ORCA source-typed results retain their distinct words, detuning domains and witnesses. Exact integer product, full overlap and target-wide coverage remain open.
 
-Do not merge R7, Q22 and ORCA word/row sectors or transfer gates between their
-witnesses. Hold an optional unreviewed late export with its exact source rather
-than block the accepted R7 core. All proposals/reviews stay in owned files;
-Codex performs canonical integration. Existing claims and status rows remain
-unchanged by this notice. Other CR agents need not resume; publication invokes nobody.
+The earlier worker tasks are discharged or have explicit held/deferred
+dispositions in the receipt and linked source maps. Existing leads, claims,
+tokens, peer status reports and frozen evidence are preserved. Mathematical
+research remains open; this closes the integration pass, not the cycle problem.
+Publication invokes nobody.
 
 ## Claim registry — ID-only first commit
 

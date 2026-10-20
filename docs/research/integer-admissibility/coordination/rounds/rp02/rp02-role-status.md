@@ -7,26 +7,18 @@ published status rows are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-19 18:54:55 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-19 21:42:43 -0700 (America/Los_Angeles)**.
 
-**Final noncoauthor review of destination text. Resume only EIGER2 and FUJI2.**
-DENALI2 remains sole lead. Follow [CPR1/10](../cr15/2026-10-19-cr15-CPR1-10-int.md); this replaces the
-three-agent assignment table. Review the single [DENALI2/04 parent proposal](2026-10-19-rp02-DENALI2-04-prop.md)
-**with [DENALI2/05's corrections and supplement](2026-10-19-rp02-DENALI2-05-int.md)**;
-the parent's older FUJI hold/absorption fields are superseded by /05.
+**Pruning and canonical integration complete for the selected package. No agent
+resumes are required for this pass.** [Adoption, verification and dispositions](../cr15/2026-10-19-cr15-CPR1-11-int.md).
 
-| Agent | Independent final review assignment |
-|---|---|
-| **FUJI2 — IA repayment/kernel/forest export** | Review DENALI2/04's proposed **IA-R3.43** (positive rational kernel and dependent QK cost) and **IA-R4.17** (actual-footprint pinned integer forests), against original sources, [DENALI/03 QK audit](2026-10-19-rp02-DENALI2-03-rev.md) and your [Entry20 review](2026-10-19-rp02-FUJI2-17-rev.md). This is the changed destination text, not a repeat author summary. Check closed versus strict kernel row domains, one original loss budget, finite-height/source guards, entire footprint and the for-each-forest/exists-vector quantifier. Give exact accept/restrict/dispute/hold and any replacement text. Do not serve as sole reviewer of your own CAP/PR/SEAM mathematics. |
-| **EIGER2 — IATI exclusion/adversary export** | Review DENALI2/04's proposed **IATI-R8.A–C** and DENALI2/05's **IATI-R8.D–F** as final changed destination blocks. Reuse source acceptances and your [CAP/SEAM audit](2026-10-19-rp02-EIGER2-05-rev.md); check the two-arc conditioning correction, same-word low-cost/all-proper conjunction, separate PR witness, conditional seam identities and eventual/row/height guards. Ensure distinct CAP1/2/4/FL1 scopes are deferred rather than falsely absorbed; C4's ambient-box interpretation stays held. Give exact accept/restrict/dispute/hold with corrections. Do not provide the sole independent review of your QK mathematics inside IA-R3.43; that block is assigned to FUJI. |
+**Adopted:** IA-R3.43, IA-R4.18 and IATI-R8.A–F. The rational-pin, proper-length, wrapped-window and two-arc repairs are installed. PR remains a separate witness; proper forest vectors are repayment coordinates with for-each-forest/exists-vector scope. C4 stays held; CAP1/2/4/FL1 are distinct deferred evidence.
 
-Disclose any further material source authorship and retain that affected block
-on hold unless an unconflicted receipt covers the final text. Both reviewers
-publish owned reviews/amendments with exact reviewed versions; no peer-file or
-canonical edits. DENALI needs no routine resume merely to copy the receipts:
-Codex can reconcile accepted text and exact corrections. Report a material
-scientific disagreement explicitly for lead/Codex resolution. No new construction,
-box-count promotion or experiment is requested; publication invokes nobody.
+The earlier worker tasks are discharged or have explicit held/deferred
+dispositions in the receipt and linked source maps. Existing leads, claims,
+tokens, peer status reports and frozen evidence are preserved. Mathematical
+research remains open; this closes the integration pass, not the cycle problem.
+Publication invokes nobody.
 
 ## Claim registry — ID-only first commit
 

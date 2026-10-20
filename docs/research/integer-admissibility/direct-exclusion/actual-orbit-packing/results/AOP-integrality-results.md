@@ -1,5 +1,6 @@
 # Integer moments, reversal and arithmetic state inventories
 2026-10-14 closure supplement: AOP-R59–R61; [adoption and exact review boundaries](../../../coordination/rounds/cr14/2026-10-14-cr14-CPR1-17-int.md). Earlier result identities and domains remain.
+2026-10-19 supplement: [reviewed CR15/FR05/RP02 adoption](../../../coordination/rounds/cr15/2026-10-19-cr15-CPR1-11-int.md). Earlier statements and source domains are preserved.
 
 
 Date: 2026-10-12. Status: reviewed analytic results, AOP-R47–AOP-R58; R55–R58 are the CR14 extension.
@@ -1062,6 +1063,660 @@ Coprime multiplication permutes residues1,...,u-1, proving the bound. In 1<=u et
 **Integer corollary, with different hypotheses stated explicitly:** for globally pairwise-distinct positive ODD ORDINARY INTEGER phases, all original outgoing exponents actual, all phases above the licensed nontrivial basin threshold2^71, exactly two wrong joins and both scalars imply TWO DISJOINT genuine nontrivial odd cycles: the two true internal blocks each self-return, global distinctness supplies least-period disjointness, and the basin excludes1. This corollary does not require coprime row detuning. Conversely two disjoint nontrivial cycles give the relaxed concatenated two-break scalar assignment, but no claim of its original canonical phase caps, root, endpoint or least-period convention is supplied. At the globally least nontrivial odd cycle period, a nonclosing two-break hard assignment of that length would give shorter nontrivial cycles and is therefore unavailable as a shortcut.
 
 **Discussion.** A nonclosing hard ordinary-integer scalar assignment outside the two-cycle branch must have at least three actual bad joins. AOP-R57 static triples only show failure of the abstract two-boundary permutation inference at arity3; they do not realize an integer Collatz genealogy. The note makes no third conserved scalar or generic cycle-exclusion claim.
+
+## CR15 common context — assigned pieces and original canonical phase bounds
+
+The following results retain the arbitrary-assignment override of the CR14
+context; assigned sources need not have true indexed joins. Their separate
+word, row and witness restrictions are stated individually. For an original
+word put $E_j=\sum_{i<j}e_i$, $n=E_u$, $D=2^n-3^u>0$,
+$\eta=n-u\log_2 3$, and let $\rho_j$ be its cyclic affine numerator, so
+$q_j=\rho_j/D$ and $2^{e_j}q_{j+1}=3q_j+1$.
+When canonical rooting is assumed, $m_j=\lfloor jn/u\rfloor$ and
+$L_j=m_j-E_j\ge0$, with
+```math
+\rho_{\rm mech}=\sum_{j<u}2^{m_j}3^{u-1-j},\qquad
+M=\rho_{\rm mech}/D,\qquad U_j=2^{L_j+1}M.
+\tag{CR15-C1}
+```
+The positive mechanical profile is defined by
+$X_0^{\rm mech}=M$ and
+$2^{m_{j+1}-m_j}X_{j+1}^{\rm mech}=3X_j^{\rm mech}+1$;
+it obeys $M\le X_j^{\rm mech}<2M$.
+The original fixed-word scalar is
+$\Pi(x)=2^{-n}\prod_j(3+1/x_j)$; first moment is
+$\sum_j((3x_j+1)/2^{e_j}-x_j)$.
+Neither scalar identifies different assigned pieces or their pasts. An actual
+cycle's own integer periodic reference remains a separate possibility.
+
+
+<a id="aop-r62"></a>
+
+## AOP-R62 — First actual loss and the nearest native/PIN root
+
+**Status: Proved conditional.** **Bound Result.**
+Source: [reviewed destination text](../../../coordination/rounds/cr15/2026-10-19-cr15-OTTER15B-02-files/aop-first-loss-export.md); adoption and exact review boundaries are in the [integration receipt](../../../coordination/rounds/cr15/2026-10-19-cr15-CPR1-11-int.md).
+
+**Statement.** Fix a canonical positive exponent word with $u<n<2u$, cumulative exponents $E_j$, mechanical $m_j=\lfloor jn/u\rfloor$, heights $L_j=m_j-E_j\ge0$, and $D=2^n-3^u>0$. Write $q_j=\rho_j(e)/D$, $M=\rho_{\rm mech}/D$, and $U_j=2^{L_j+1}M$. Canonical legality forces $e_0=1$. For any positive odd ordinary root $x_0$ with nonzero reference defect $A=Dx_0-\rho_0$ and $v=\nu_2(A)$, its actual orbit follows the initial $j$ prescribed odd exponents exactly if and only if $E_j<v$. Its first wrong outgoing exponent is at the unique zero-based phase $j$ with $E_j<v\le E_{j+1}$, when such a phase occurs. If $v<E_{j+1}$ the actual exponent is $v-E_j<e_j$; at equality it strictly exceeds $e_j$. If $A=0$, the ordinary root equals the rational periodic reference and its periodic itinerary is retained. Furthermore every prescribed affine prefix from any licensed $0<x_0\le M$ obeys $0<x_j\le2^{L_j}X_j^{\rm mech}<U_j$, where $M\le X_j^{\rm mech}<2M$. Hence original upper-cap failure cannot precede the first wrong exponent of a still-matching actual root; lower basin needs a separate guard.
+
+For incoming depth $p\ge0$, put $W=4\cdot3^p$, $g=\gcd(D,\rho_0)$, and $d_{\rm rat}=D/g$. Assume $0<\eta=n-u\log_2 3\le1$. Every positive nonreference ordinary start $r\equiv q_0\bmod W$ with $|r-q_0|\le W$ loses a prescribed exponent during its FIRST turn. In particular the ORCA UF2 family freezes the greatest member $a_0<q_0$ of this native/PIN class, and every family parameter shares that actual first-turn loss. Under the UF2 lower-basin hypotheses, writing $\kappa=1/[3(2^\eta-1)]>T+W$, all actual sources through the first wrong step satisfy $T<\kappa-W<x_j<q_j<U_j$. Independently assigned pasts at other centers are not glued. A different nonreference start in the same incoming class that follows a full period needs at least $g/[2(1-2^{-\eta})]$ native-class spacings from $q_0$; changing $a_0$ by $kW$ requires $|k|\ge g/[2(1-2^{-\eta})]-1$. The ordinary periodic-reference case $r=q_0$ is EXEMPT; it can be only one spacing above $a_0$ and supplies a genuine periodic itinerary.
+
+**Proof.** While exponents agree,
+$D(x_j-q_j)=3^j(Dx_0-\rho_0)/2^{E_j}$.
+The binary valuations of the two terms of the next numerator are $e_j$ and $v-E_j$. Their unequal valuations take the minimum; equal odd units add to a strictly higher valuation, proving the first-loss clock. The normalized mechanical recurrence for $z_j=2^{-L_j}x_j/X_j^{\rm mech}$ is
+```math
+z_{j+1}=\frac{3X_j^{\rm mech}}{3X_j^{\rm mech}+1}z_j+
+\frac{2^{-L_j}}{3X_j^{\rm mech}+1}.
+```
+It preserves $0<z_j\le1$ from $x_0\le M$ and proves the upper caps along matching prefixes. The nearest-class condition gives nonzero integer
+```math
+c(r)=\frac{Dr-\rho_0}{gW},\qquad
+0<|c(r)|\le d_{\rm rat}.
+```
+Since $e_0=1$, a matching $j$-prefix requires $2^{E_j-1}\mid c(r)$. A full turn would require $2^{n-1}\le d_{\rm rat}$, impossible because $0<\eta<1$ gives $3^u>2^{n-1}$ and thus $D<2^{n-1}$; the endpoint $\eta=1$ is impossible for positive integers $u,n$, since it would require $3^u=2^{n-1}$. The same defect calculation yields the stated native-class radius for an arbitrary nonreference full-turn replacement. For the UF2 nearest lower root $q_0-a_0\le W$, positivity of affine prefixes gives $x_j/q_j\ge a_0/q_0>1-W/\kappa$, and $q_j>\kappa$, proving the stated basin and upper caps up to the wrong source. QED.
+
+**Scope:** The native clock and denominator are inherited AOP-R60/MIX3 resources. This result retains only their scoped attained UF2-family consequence and phase-cap priority as dependent corollaries. It does NOT provide the full original indexed joins or an exact product-one integer point, and does not cover a genuine cycle's unselected root.
+
+
+<a id="aop-r63"></a>
+
+## AOP-R63 — Polynomial two-free-block boundary classification
+
+**Status: Proved conditional.** **Bound Result.**
+Source: [reviewed destination text](../../../coordination/rounds/cr15/2026-10-19-cr15-OTTER15B-02-files/aop-polynomial-export.md); adoption and exact review boundaries are in the [integration receipt](../../../coordination/rounds/cr15/2026-10-19-cr15-CPR1-11-int.md).
+
+**Theorem.** Let two fixed nonempty native block maps be $F(s)=as+b$, $G(t)=ct+d$, with positive coefficients, $a\ne1$, $c\ne1$, $ac\ne1$; native slopes are ratios of positive powers of 3 and 2. Suppose $r,z,s,t$ are eventually positive real polynomials in an unbounded parameter, with $s,t$ nonconstant and
+```math
+zF(s)G(t)=rst,\qquad z+F(s)+G(t)=r+s+t. \tag{AOP-R63.P1}
+```
+These are exact product and first-moment BOUNDARY equations, without an asserted actual integer outside history $r\to z$. Writing $S=\deg s$, $T=\deg t$, necessarily
+```math
+\deg r=\deg z=\max(S,T),\qquad
+\max(S,T)\le3\min(S,T). \tag{AOP-R63.P2}
+```
+
+If $F(s)=(3s+1)/p$ and $G(t)=(3t+1)/q$ for powers of two $p,q\ge2$, $T=3S>0$, the family is eventually positive and even one specialization has $s,z$ ordinary integers, necessarily $(p,q)=(4,2)$, up to exchange of BOTH source/map positions. This is only the extremal ratio-three singleton case.
+
+For $F(s)=(3s+1)/4$, $G(t)=(3t+1)/2$ and $\deg s=1<\deg t$, reparameterize by $s$. Exactly two eventually positive polynomial families satisfy (AOP-R63.P1):
+
+| Family | $t$ | $z$ | $r$ |
+|---|---|---|---|
+| Cubic; $A=s^2+3s-16$ | $(3s+1)A/48$ | $(3s-8)A/12$ | $(9s^3+6s^2-215s+360)/32$ |
+| Quadratic | $(3s+1)(s-4)/12$ | $(s-4)(3s-14)/3$ | $(3s-14)(3s-11)/8$ |
+
+They admit positive odd three-unit boundary specializations with exact free native singleton exponents. Actual outgoing order at $z$ is residue-dependent, and can differ from the ordering of the two ASSIGNED free pieces. An attempted canonical placement of $r$ at phase zero with either ordering of the terminal $(1,2)$ pair is illegal when $n/u>\log_2 3$, because $L_{u-2}=3-\lceil2n/u\rceil<0$. Any different canonical placement requires its own original phase caps and real outside history.
+
+**Proof of degree bound.** Set $U=F(s)$, $\delta=U-s$, $h=s-cU$, $J=d-h$, $C=1-c$, $K=d+\delta$, $\mathcal D=ht-dU$. Elimination of $r$ in (AOP-R63.P1) yields $\mathcal Dz=st(Ct-K)$ and the exact polynomial remainder
+```math
+\mathcal D\,[h^2z-s(C\mathcal D+2CdU-Kh)]=sdU\delta J. \tag{AOP-R63.P3}
+```
+The right-hand side is nonzero and has degree $4S$: $a\ne1$ makes $\delta\ne0$ and $ac\ne1$ makes $J\ne0$ with degree $S$. Also $\deg\mathcal D=S+T$ since $ht$ dominates $dU$. Divisibility forces $T\le3S$, and swapping two maps yields $S\le3T$. The product gives equal endpoint degrees $R$ and leading coefficient ratio $ac$. Unequal $S,T$ force $R=\max(S,T)$ by moment. If $S=T$ and $R<S$, then the nonzero polynomial $r-acz=z(ad/t+bc/s+bd/(st))>0$ tends to zero, impossible. This proves (AOP-R63.P2).
+
+**Proof of singleton and fixed-map classification.** At $T=3S$, the degree-$4S$ $\mathcal D$ is proportional to the quartic remainder. Put $H=pq-9$. Evaluating at a complex root of $s-3/H$ and solving the polynomial identities gives the explicit formulas of HERON15/02 §9; in particular the numerator of its $z$ is $-p^3q(q-3)$ modulo $H$. Thus ordinary integer $z$ forces $H\mid q-3$ since $\gcd(H,pq)=1$. For $pq\ge16$, $|H|>|q-3|$; for $pq=4$ the divisibility fails; $pq=8$ leaves only $(2,4)$ and $(4,2)$, and the first has negative leading $z$. For the remaining $(4,2)$ pair with linear $s$, the exact remainder is $s(3s+1)(1-s)(s+7)$, four distinct linear factors. Divisors of degree three or four give the displayed cubic and four quadratic candidates; three quadratics have negative eventual $t$, and the fourth is the displayed quadratic. Direct substitution proves both remaining identities. Denominator and local valuation checks for the stated ordinary specializations are in HERON15/02 §10.2; canonical suffix legality is the displayed $L_{u-2}$ calculation. QED.
+
+**Dependent original-cap corollary.** For one actual positive source vector with exact product and $0<\eta$, any source value $s$ gives $M<u(s+1/3)$. When $0<\eta<1/u$ this implies $u<3s$, $M<3s^2+s$. Proof: the mechanical formula gives $M<u2^\eta/[3(2^\eta-1)]$ and exact product gives $2^\eta=\prod_j(1+1/(3x_j))>1+1/(3s)$. Thus a capped outside source $r<2^{L_r+1}M$ in a polynomial family forces original height $L_r\ge(\max(S,T)-2\min(S,T))\log_2\tau-O(1)$ when the degree ratio exceeds two. No bounded-height cubic attachment exists in that sector on this chosen construction, but unbounded-height, nonpolynomial and general-map candidates are unclassified.
+
+**Boundary.** The complete outside integer trajectory is not attained, and (AOP-R63.P1) is not a normal form for an arbitrary cycle. The canonical-r attempted suffix fails BEFORE applying a cap; that forbidden placement cannot be counted again as a new cap exclusion. No generic Collatz cycle is excluded.
+
+
+<a id="aop-r64"></a>
+
+## AOP-R64 — Conditional Q22 weighted-height exclusion and exact PIN depth
+
+**Status: Proved conditional.** **Bound Result.**
+Source: [reviewed destination text](../../../coordination/rounds/cr15/2026-10-19-cr15-OTTER15B-02-files/aop-q22-export.md); adoption and exact review boundaries are in the [integration receipt](../../../coordination/rounds/cr15/2026-10-19-cr15-CPR1-11-int.md).
+
+### Conditional Q22 carrier and weighted-height theorem
+
+Let $F(v)=(3v+1)/4$, $s=2016k+1$ for $k\in\mathbb Z_{\ge1}$, and define
+```math
+t=\frac{(3s+1)(7s-4)}{12},\qquad
+z=\frac{(7s-4)(3s+4)}{21},\qquad
+r=\frac{(21s-5)(3s+4)}{112}. \tag{AOP-R64.Q1}
+```
+All of $r,z,s,t,F(s),F(t)$ are positive odd ordinary three-units, and the two ASSIGNED native singleton exponents are both two. The exact SCALAR equalities are
+```math
+zF(s)F(t)=rst,\qquad z+F(s)+F(t)=r+s+t. \tag{AOP-R64.Q2}
+```
+All three assigned boundary joins are false; no outside history is supplied. At the DIFFERENT actual terminal source $z$, the deterministic next two exponents are both two, with
+```math
+F(F(z))=r-378k. \tag{AOP-R64.Q3}
+```
+Thus, **conditionally on an actual positive odd outside history $r\to z$**
+whose word is followed by two exponent-two steps, the actual orbit
+follows the COMPLETE proposed exponent word for that first turn and
+returns to $r-378k$. It need not pass through the separately assigned
+$s,t$. Product and moment are exact on the assigned vector obtained by
+telescoping the true outside path with (AOP-R64.Q2); this does not make the last
+two assigned joins true.
+
+Now impose the additional, DIFFERENT hypotheses that the full word has
+length $u\ge3$, is canonical with $u<n<2u$ and
+$0<\eta=n-u\log_2 3<1/u$, and the original phase-$u-1$
+free-source cap $t<2M$ holds. The last two ordinary heights are
+$L_{u-2}=L_{u-1}=0$. Define
+```math
+\omega_j=\frac{3^{u-1-j}2^{m_j}}{\rho_{\rm mech}}>0,\quad
+\sum_j\omega_j=1,\quad
+\theta=\frac{q_0}{M}=\sum_j\omega_j2^{-L_j},\quad
+d=378k. \tag{AOP-R64.Q4}
+```
+Every ACTUALLY ATTACHED Q22 carrier with those hypotheses must satisfy
+```math
+\theta<\Theta(s):=
+\frac{1071s^2+2349s-732}{112(3s+1)(7s-4)}<\frac12. \tag{AOP-R64.Q5}
+```
+Consequently **NO** such carrier can have all ordinary heights
+$0\le L_j\le1$. This conclusion does not require root cap $r\le M$,
+other phase caps, basin, state distinctness, higher PIN, coprimality or
+global overlap. It is not an exclusion of all binary height-two words.
+
+If $W_{\ge2}=\sum_{j:L_j\ge2}\omega_j$, then necessarily
+```math
+W_{\ge2}>1-2\Theta(s),\qquad
+\liminf W_{\ge2}\ge5/56 \tag{AOP-R64.Q6}
+```
+on any unbounded such carrier family. If also $L_j\le2$ for all
+$j$, the sharper bound is
+```math
+W_2:=\sum_{j:L_j=2}\omega_j>2-4\Theta(s),\qquad
+\liminf W_2\ge5/28. \tag{AOP-R64.Q7}
+```
+These are **mechanical-numerator-weighted height proportions**, not
+counts of sites, quotient-height densities, or independently chargeable
+product resources.
+
+### Proof
+
+For $s\equiv1\bmod2016$, direct substitution in (AOP-R64.Q1) gives integer
+odd three-unit boundaries with $s,t\equiv1\bmod8$; at $s=1$
+the rational formulas all equal one, and the step preserves the
+denominators and residues. Factoring proves (AOP-R64.Q2). Writing
+$z=1+5568k+4064256k^2\equiv1\bmod32$ verifies its two actual
+exponents, while exact affine expansion gives (AOP-R64.Q3). The two actual
+terminal states must not be identified with $s,t$.
+
+Let $\beta=D/2^n=1-2^{-\eta}$. The actual full-turn relation yields
+$d=\beta(r-q_0)=\beta(r-\theta M)>0$, with $\beta<1/u$.
+Exact product on the SAME full assigned vector gives
+$M<u(s+1/3)$ by the adopted AOP product identity and mechanical
+numerator (HERON VAL), while $t<2M$ implies
+$u>t/[2(s+1/3)]=(7s-4)/8=1764k+3/8$. Therefore
+```math
+d<\frac{r-\theta M}{u}
+<\frac{r-\theta t/2}{u}
+<(s+1/3)(2r/t-\theta),
+```
+which after substituting (AOP-R64.Q1) proves the first inequality (AOP-R64.Q5).
+The second follows from
+```math
+\frac12-\Theta(s)=
+\frac{105s^2-2629s+508}{112(3s+1)(7s-4)}>0
+```
+for $s\ge2017$. If all $L_j\le1$, (AOP-R64.Q4) gives
+$\theta\ge1/2$, contradiction. For general heights,
+$\theta\ge(1-W_{\ge2})/2$, yielding (AOP-R64.Q6).
+When heights are at most two, $\theta\ge1/2-W_2/4$,
+yielding (AOP-R64.Q7). The limits use
+$\Theta(s)\to51/112$. QED.
+
+### Exact all-phase ternary PIN depth on an attained outside attachment
+
+This is a separate CONDITIONAL consequence, requiring only the same
+actual Q22 outside $r\to z$ of length $u-2\ge1$, its full word ending in
+$(2,2)$, and $D>0$. The ultra-close, canonical and $t$-cap premises
+are NOT needed until the last inequality. Let $a=\nu_3(k)$.
+For the full assigned vector consisting of the actual outside
+sources followed by $s,t$, its reference differences satisfy
+```math
+\nu_3(r-q_0)=a+3,\quad
+\nu_3(x_j-q_j)=a+3+j\ (0\le j\le u-3),\quad
+\nu_3(z-q_{u-2})=a+u+1,
+```
+while
+```math
+\nu_3(s-q_{u-2})=\nu_3(t-q_{u-1})=a+1. \tag{AOP-R64.Q8}
+```
+Consequently its **exact all-phase minimum original ternary residue
+depth** is $a+1$, and depth $h\ge1$ holds at every assigned phase
+if and only if
+```math
+h\le1+\nu_3(k). \tag{AOP-R64.Q9}
+```
+Under the earlier canonical ultra-close and original $t$-cap
+hypotheses, $u>1764k+3/8$, so additionally
+```math
+3^h\le3^{1+\nu_3(k)}\le3k<u/588. \tag{AOP-R64.Q10}
+```
+This is a precise incompatibility only with stronger requested
+all-phase congruence depth. It supplies no complete real capped past
+genealogies or global agreement of overlapping pasts.
+
+**Proof.** The full return gives
+$r-q_0=2^n(378k)/D$ with exact ternary valuation $a+3$.
+Actual affine forward propagation multiplies the difference by
+$3^j/2^{E_j}$, giving the outside and terminal valuations.
+The exact differences
+$z-s=3k(1184+1354752k)$ and
+$t-F(s)=3k(1568+2370816k)$
+have valuation $a+1$. Meanwhile
+$z-q_{u-2}$ has valuation $a+u+1$ and
+$F(s)-q_{u-1}$ valuation $a+2$.
+Unequal valuations preclude cancellation; hence the two free sources
+have exact depth $a+1$. This proves (AOP-R64.Q8)–(AOP-R64.Q10). QED.
+
+**Sharp local counterchallenge:** For EVERY fixed finite positive
+exponent word of sum $N$ and every fixed $h\ge1$, infinitely many
+positive Q22 parameters have exactly $\nu_3(k)=h-1$ and follow that
+finite actual word from $r(k)$. Write
+$r(k)=1+2f(k)$ with $f(k)=1755k+1143072k^2$.
+Since
+$f(k')-f(k)=(k'-k)(1755+1143072(k+k'))$
+and the second factor is odd, $f$ is bijective modulo $2^N$.
+The native cylinder gives one parameter class modulo $2^N$ for the
+word; CRT combines it with $k\equiv3^{h-1}\bmod3^h$.
+This pays a FINITE actual root prefix and the chosen congruence depth,
+not the complete outside endpoint or any canonical/cap/history
+conditions. It prevents promoting finite local residue feasibility
+as global carrier attainment or global exclusion.
+
+**Unpaid and residual class:** Neither the required actual $r\to z$
+outside path nor an original canonical full word with height at least
+two and all caps has been supplied. Even one such path would still
+need root, basin, distinctness and overlapping-past checks.
+Different polynomial maps/ratios, placements, unbounded heights and
+nonpolynomial outside behavior are not covered. The closing
+$Dx_0=\rho_0$ target branch remains. No general positive-cycle
+exclusion follows.
+
+
+<a id="aop-r65"></a>
+
+## AOP-R65 — Word-controlled product precision and fixed-outside moment fibers
+
+**Status: Proved conditional.** **Bound Result.**
+Source: [reviewed destination text](../../../coordination/rounds/cr15/2026-10-19-cr15-OTTER15B-03-files/aop-slope-export.md); adoption and exact review boundaries are in the [integration receipt](../../../coordination/rounds/cr15/2026-10-19-cr15-CPR1-11-int.md).
+
+### Statement: global order and automatic finite precision
+
+Fix an original cyclic, nonconstant positive-exponent word $e=(e_j)_{j\bmod u}$, $n=\sum_j e_j$, $D=2^n-3^u>0$, and its rational positive periodic profile $q_j$ satisfying $2^{e_j}q_{j+1}=3q_j+1$. All $q_j$ are three-adic units. Put
+
+```math
+b_j=3-2^{e_j},\quad a_j=b_j/2^{e_j},\quad
+\sigma_j=\frac{1}{b_jq_jq_{j+1}},\qquad
+\mathscr P(x)=\prod_j y_j-\prod_j x_j,\quad
+y_j=\frac{3x_j+1}{2^{e_j}}. \tag{AOP-R65.S.1}
+```
+
+An **ordinary native moment/PIN-$K$ assignment** is one positive odd integer vector $x_j$, with exact outgoing $e_j=\nu_2(3x_j+1)$, positive odd $y_j$, every $x_j\equiv q_j\pmod{3^K}$ in $\mathbb Z_3$, and $\sum_j(y_j-x_j)=0$. This does NOT impose phase caps, a numerical root license, indexed joins, or overlapping actual histories.
+
+For the nonconstant exponent word define
+
+```math
+h=\min_{i,j:e_i\ne e_j}\nu_3(2^{e_i}-2^{e_j}).
+\tag{AOP-R65.S.2}
+```
+
+For every $r\ge1$, equality of all $\sigma_j$ modulo $3^r$, equality of all $q_j$ modulo $3^r$, and equality of all $2^{e_j}$ modulo $3^r$ are equivalent. In particular
+
+```math
+\min_{i,j:\sigma_i\ne\sigma_j}\nu_3(\sigma_i-\sigma_j)=h.
+\tag{AOP-R65.S.3}
+```
+
+When both exponent parities occur $h=0$. Otherwise put $g=\gcd\{|e_i-e_j|:e_i\ne e_j\}>0$, which is even, and $h=1+\nu_3(g/2)$. For $K>h$, every such ordinary native moment/PIN-$K$ assignment satisfies
+
+```math
+3^{K+h}\mid\mathscr P(x).
+\tag{AOP-R65.S.4}
+```
+
+This is a LOWER bound on all attained product digits, not an assertion that every vector has exact valuation $K+h$, or even that its admitted physical subfiber is nonempty.
+
+### Theorem: the entire frozen-outside exact-moment fiber
+
+Fix mutable original phases $I$ with at least two members. Freeze all $x_j$ for $j\notin I$ at specified ordinary values. Assume this **same** outside, full native and all-phase PIN-$K$ conditions, and exact moment have at least one ordinary base point $x^*$. Put
+
+```math
+r_I=\min_{i,j\in I:\sigma_i\ne\sigma_j}
+\nu_3(\sigma_i-\sigma_j),\qquad 0\le r_I<K.
+\tag{AOP-R65.S.5}
+```
+
+Every native all-phase PIN-$K$ exact-moment vector with that SAME frozen outside has
+
+```math
+\boxed{\mathscr P(x)\equiv\mathscr P(x^*)\pmod{3^{K+r_I}}.}
+\tag{AOP-R65.S.6}
+```
+
+A nonzero common residual rules out ordinary exact-product completion **throughout this entire declared moment fiber**, even with physical conditions relaxed; any capped, basin-licensed or join-constrained subfiber is therefore empty. It does NOT imply the residual is nonzero for a genuine cycle or every changing outside assignment.
+
+On the zero-residual branch choose $i,j\in I$ attaining $r_I$ and set
+
+```math
+x_i(t)=x_i^*+3^K2^{e_i+1}b_jt,\qquad
+x_j(t)=x_j^*-3^K2^{e_j+1}b_it.
+\tag{AOP-R65.S.7}
+```
+
+Every other original value stays unchanged; native residue classes and exact moment remain preserved for every $t\in\mathbb Z$. For the **ordinary integer** polynomial $\mathscr P(x(t))=A_0+A_1t+A_2t^2$,
+
+```math
+3^{K+r_I}\mid A_0,\qquad
+\nu_3(A_1)=K+r_I,\qquad \nu_3(A_2)=2K.
+\tag{AOP-R65.S.8}
+```
+
+Hence $\mathscr P(x(t))/3^{K+r_I}$ reduces to a nonconstant affine polynomial modulo three, has one parameter root class modulo $3^m$ for each $m\ge1$, and one compatible root in $\mathbb Z_3$. The discriminant is a square in $\mathbb Q_3$, with normalized valuation $2(K+r_I)$, while the other parameter root has negative valuation $r_I-K$ and lies outside the specified integral PIN-$K$ parameter line. **Neither root is proved an ordinary integer product-one point within the original physical interval.** The AOP-R56 ordinary divisibility, square and labelled history/root/cap tests remain separate.
+
+The identical frozen-fiber and unit quadratic argument holds for genuine original native blocks $z_i=(A_ix_i+B_i)/P_i$, with $A_i=3^{\ell_i}$, $P_i=2^{N_i}$, $b_i=A_i-P_i$, and $\sigma_i=B_i/(b_iq_iq_i^{\mathrm{out}})$, using the actual ordered block numerators. The native starting step is $2P_i3^K$, and the moment-neutral pair uses $+2P_i3^Kb_jt$ and $-2P_j3^Kb_it$. Entire original block interiors remain actual native histories, subject to their own physical admission. The word-exponent equivalence (AOP-R65.S.3) is NOT transferred to arbitrary block slopes, and repeated blocks with coincident slopes are not covered by (AOP-R65.S.5).
+
+If all nonroot slopes agree modulo $3^r$ while the root slope differs from one at exact order $s<r<K$, exact product and moment imply the separate necessary deeper root PIN
+
+```math
+\boxed{x_0\equiv q_0\pmod{3^{K+r-s}}.}
+\tag{AOP-R65.S.9}
+```
+
+A root already in that deeper class survives; no generic root-cap violation follows.
+
+### Uniform mutable direction after freezing a small set
+
+Let $1\le e_j\le E$, $E\ge2$, $n=u\log_2 3+\eta$, $0<\eta\le1$. Define
+
+```math
+H_E=\max_{1\le a<b\le E}\nu_3(2^a-2^b),\quad
+B_E=H_E+1,\quad H_2=0,\quad
+H_E=1+\lfloor\log_3((E-1)/2)\rfloor\ (E\ge3).
+```
+
+Freeze any NONEMPTY $f$-phase set. If
+
+```math
+u\ge\max\{2(E-1)f(B_E+1),\ 3(f(B_E+1)+1)\},
+\tag{AOP-R65.S.10}
+```
+
+two mutable singleton slopes differ at order at most $H_E$. If $K>H_E$ and an ordinary native moment baseline exists with all-phase PIN depth $K+H_E$, its demanded PIN-$K$ frozen-fiber residual passes and the above pair admits formal ternary lifting. These may be $O(\log u)$ frozen phases on bounded-alphabet rows; the theorem does NOT cover a frozen complement of $u-2$ phases. A $3^K$ correction does not necessarily retain the baseline's **extra** $H_E$ PIN digits, physical caps or true joins.
+
+### Proof
+
+The native product derivative and original rational recurrence give
+
+```math
+\partial_j\mathscr P(q)=-
+\left(\prod_iq_i\right)a_j\sigma_j,\quad
+-\sigma_j^{-1}=q_j[1-3(q_{j+1}-q_j)].
+\tag{AOP-R65.S.11}
+```
+
+The right-hand identity starts an induction from common slope residues mod three to common state residues mod $3^r$: if all states agree mod $3^{r-1}$, their consecutive differences have that depth, and the right side increases common depth by one. Conversely common state residues immediately give common slopes; the native recurrence gives common exponent powers. If all powers are the same $s$ modulo $3^r$, the cyclic state recurrence has the unique constant solution $(s-3)^{-1}$, because $s^u-3^u$ is a three-unit. The exact $h$ formula follows from $\nu_3(4^a-1)=1+\nu_3(a)$, by binomial expansion and successive cubing.
+
+With $\Delta_j=x_j-q_j\in3^K\mathbb Z_3$, polynomial Taylor expansion has
+
+```math
+\mathscr P(x)=-
+\left(\prod_iq_i\right)\sum_j a_j\sigma_j\Delta_j+
+R(x),\quad R(x)\in3^{2K}\mathbb Z_3.
+\tag{AOP-R65.S.12}
+```
+
+The exact moment equals $\sum_j a_j\Delta_j=0$ after subtracting the rational zero moment. Subtract a common slope from every linear coefficient: globally this proves (AOP-R65.S.4) for $K>h$. Subtract expansions for two points with the same frozen outside; the mutable changes have zero moment, the mutable slopes are common modulo $3^{r_I}$, and $2K>K+r_I$. This proves (AOP-R65.S.6) for the entire fiber.
+
+Under (AOP-R65.S.7), the two moment changes are $+2\cdot3^Kb_ib_jt$ and its negative. If $X_{ij}$ and $Y_{ij}$ denote the unchanged source and terminal complementary products, then
+
+```math
+A_2=3^{2K}b_ib_j
+[2^{e_i+e_j+2}X_{ij}-36Y_{ij}].
+\tag{AOP-R65.S.13}
+```
+
+The first bracket term is a three-unit and the second divisible by nine, giving $\nu_3(A_2)=2K$. Derivatives at the reference differ by the pair slope difference at exact order $r_I$; errors caused by the baseline displacement start at order $2K>K+r_I$. Hence $\nu_3(A_1)=K+r_I$. The normalized quadratic term vanishes modulo three and the linear term is a unit. Digit lifting produces the unique three-adic parameter root. Its discriminant is dominated by $A_1^2$: $4A_2A_0$ has order at least $3K+r_I>2(K+r_I)$; the second root valuation is $r_I-K<0$. The block pair's quadratic coefficient is $4\cdot3^{2K}b_ib_j[P_iP_jX_{ij}-A_iA_jY_{ij}]$, whose first bracket term is a three-unit, proving the parallel block claim. For (AOP-R65.S.9), subtract the common nonroot slope times the moment: modulo $3^{K+r}$ the nonroot terms and quadratic remainder vanish, so the root displacement must carry $r-s$ extra factors of three.
+
+Finally assume, for contradiction, all mutable slopes agree modulo $3^{B_E}$. Every consecutive $B_E+1$ mutable-phase window forces one common exponent power modulo $3^{B_E}$ by repeated use of (AOP-R65.S.11). At most $f(B_E+1)$ starting windows meet the frozen set. By the definition of $H_E$, distinct exponents in $1,\ldots,E$ have distinct powers mod $3^{B_E}$, so outside those exceptional starts all exponents equal one $e_*$. If $e_*=1$, the size bound makes $n\le3u/2$. If $e_*\ge2$, it makes $n\ge5u/3+1$. Both contradict $3/2<\log_2 3<5/3$ and $0<\eta\le1$. Thus a mutable pair has difference order at most $H_E$. The extra baseline PIN gives residual zero at depth $K+r_I$, as claimed. QED.
+
+**Scope:** This is a same-fiber method boundary, NOT target-wide exclusion. A zero residual may still fail ordinary divisibility, discriminant square, physical bounds, root and overlapping actual history. A nonzero residual for one outside assignment is not forced across variable outside histories or words. A genuine integral reference-root cycle, if present, is the residual-zero branch and is never excluded by this statement.
+
+
+<a id="aop-r66"></a>
+
+## AOP-R66 — Centerwise actual histories and every declared root occurrence
+
+**Status: Proved conditional.** **Bound Result.**
+Source: [reviewed destination text](../../../coordination/rounds/cr15/2026-10-19-cr15-OTTER15B-03-files/aop-uf3-export.md); adoption and exact review boundaries are in the [integration receipt](../../../coordination/rounds/cr15/2026-10-19-cr15-CPR1-11-int.md).
+
+### UF3: a physically admitted native, PIN and two-sided actual integer history at every center
+
+Let $E\ge2$, $K,F\ge1$, $T\ge1$, and take an original canonically legal positive exponent word $e$, $1\le e_j\le E$, of length $u$, total $u<n<2u$, $D=2^n-3^u>0$, detuning $0<\eta=n-u\log_2 3\le1$, and positive rational periodic reference $q_j=\rho_j(e)/D$. Let $M=\rho_{\rm mech}/D$, $U_j=2^{L_j+1}M$, $\kappa=[3(2^\eta-1)]^{-1}$, $K+F<u$, $u\ge\max\{12,4(E-1)\}$. Define
+
+```math
+Q_{\rm hist}=3^K2^{E(F-1)},\quad
+A_{\rm hist}=\max\{2^{EK},(3/2)^F\},\quad c=2^E-3,
+```
+```math
+V=4(E-1)+1,\quad
+c_E=\max\{2^{E+1},4(6c+2)\},\quad
+h_E=2^{E+1}(12Vc+1),
+```
+```math
+J_E=\lceil49c_E/4\rceil,\quad
+\beta_E=c_E+J_Eh_E,\quad B=\beta_EQ_{\rm hist}.
+\tag{AOP-R66.U.1}
+```
+
+If
+```math
+\boxed{\kappa>T+3A_{\rm hist}B,} \tag{AOP-R66.U.2}
+```
+there exists a one-parameter family of ordinary positive odd original-indexed vectors $x(t)$, integer $-J_E\le t\le J_E$, for which **all members simultaneously** satisfy the original exact native outgoing exponents, the precise reference class
+```math
+x_j(t)\equiv q_j\pmod{2^{e_j+1}Q_{\rm hist}},
+\tag{AOP-R66.U.3}
+```
+and the exact moment $\sum_j(y_j-x_j)=0$, where $y_j=(3x_j+1)/2^{e_j}$. Its numerical assigned root is fixed at the greatest lower member $a_0<q_0\le M$ of the stated phase-zero fine class, is positive, and is the same for all parameters. Every phase-center has **one connected genuine ordinary odd positive $K$-past and $F$-future**, with the original prescribed exponents, attached at that SAME $x_j(t)$. Every reconstructed state has its own original phase cap $<U_{\mathrm{phase}}$ and basin $>T$, and its difference from the original reference at the same phase is at most $A_{\rm hist}B$; assigned center errors are bounded by $B$. The centers and future states are three-units. For the OLDEST $K$-past state to be guaranteed three-unit too, one additional incoming ternary digit and the corresponding stricter proper-length/size budget must be separately purchased.
+
+Every assigned member has at least **two false original indexed joins**. The two integer endpoint members have
+```math
+\Pi(x(-J_E))>1>\Pi(x(J_E)),
+\tag{AOP-R66.U.4}
+```
+while the monotone real interpolation admits only a REAL product root, with at most one integer parameter. An ordinary product-one point is not asserted. At a false assigned join $y_j\ne x_{j+1}$, the actual trajectory beginning at $y_j$ and the *different* actual trajectory beginning at $x_{j+1}$ each follow at least the next $F-1$ exponents while respecting the described individual caps and basin. This is not a claim that the original numerical root's ONE orbit visits all assigned centers or that different attached histories agree where their index labels overlap.
+
+The true actual root orbit from $a_0$ first loses a prescribed outgoing exponent at some zero-based
+```math
+F\le j_{\rm loss}\le u-K-1. \tag{AOP-R66.U.5}
+```
+It retains original caps and basin through the wrong-exponent SOURCE, not past its wrong successor. The upper bound and the reduced-denominator root spacing are dependent on AOP-R60/OTTER15B UFLOSS; the lower delay is paid by the future precision in (AOP-R66.U.3). It is a theorem about this specified nonreference root, not about a genuine integral periodic reference.
+
+### UF3-R: every phase-zero occurrence has the stronger numerical root cap
+
+For the same source set $f=K+F+1$, and freeze all center indices
+```math
+J=\{-F,-F+1,\ldots,K\}\pmod u
+\tag{AOP-R66.U.6}
+```
+at their greatest lower fine-class representatives. Assume additionally
+```math
+u\ge\max\{12,6(f+1),4(E-1)f\}. \tag{AOP-R66.U.7}
+```
+These are exactly the centers whose attached $[-K,F]$ histories encounter phase zero. Replace the radius and error constant by
+```math
+A_f=96f(9/4)^f,\quad
+J_{E,f}=\lceil(A_f+1)c_E/4\rceil,\quad
+\beta_{E,f}=c_E+J_{E,f}h_E,\quad
+B=\beta_{E,f}Q_{\rm hist}.
+\tag{AOP-R66.U.8}
+```
+If the correspondingly stronger (AOP-R66.U.2) holds with this $B$, both ordinary integer product endpoints and the whole connecting family retain all UF3 histories and moment properties, and EVERY occurrence of phase zero in EVERY declared attached local history is strictly
+```math
+T< x_{\text{occurrence at phase zero}}<q_0\le M.
+\tag{AOP-R66.U.9}
+```
+The endpoints still straddle product one because the first mutable phase beyond the frozen window supplies a logarithmic decrease outweighing all frozen negative displacements. This excess is paid in $A_f$ and the corresponding physical threshold; it cannot be treated as an uncharged correction.
+
+For fixed $E,T$, unbounded reduced upper-convergent rows $0<\eta<1/u$ permit $K=F=\ell\to\infty$ under the displayed constants, with
+```math
+\ell=\frac{\log u}{\log(243\cdot2^{2E-4})}
+-O_E(\log\log u). \tag{AOP-R66.U.10}
+```
+This describes sufficient **finite** depths along changing rows, not a limit of infinitely many histories inside a fixed finite cap. It does not assume every bounded-alphabet word escapes separate existing word exclusions.
+
+### Proof outline with quantitative dependencies
+
+Round each $q_j$ down to the special residue class mod $2^{e_j+1}Q_{\rm hist}$. The common $Q_{\rm hist}$ may be even. Yet all rounded assigned source/terminal seams are divisible by $2Q_{\rm hist}$; hence their summed integer moment is in $2Q_{\rm hist}\mathbb Z$. Nonroot exponent-one corrections by $4Q_{\rm hist}$ change moment by $2Q_{\rm hist}$, retaining the exact finer residue, and the inherited UF2 counting argument pays the correction outside the frozen root. A positive moment-neutral integer direction yields the interval family and the two endpoint signs, with $|x_j-q_j|\le B$.
+
+For any center and future length $s\le F$, affine propagation is
+```math
+z_s^{(j)}-q_{j+s}
+=\frac{3^s}{2^{N_{j,s}}}(x_j-q_j),\qquad
+N_{j,s}\le e_j+E(F-1).
+\tag{AOP-R66.U.11}
+```
+The dyadic depth in (AOP-R66.U.3) leaves a factor of two after every prescribed prefix division, ensuring positive odd **ordinary** successors and exact outgoing exponents. For $s\le K$ backward,
+```math
+z_{-s}^{(j)}-q_{j-s}=
+\frac{2^{N_{j-s,s}}}{3^s}(x_j-q_j).
+\tag{AOP-R66.U.12}
+```
+The ternary residue pays integer inverse histories, with oddness preserved; one remaining digit would be needed for the oldest three-unit. Real amplification is at most $A_{\rm hist}$; original margins $q_j>\kappa$, $U_j-q_j\ge\kappa$ and threshold (AOP-R66.U.2) pay every source and its matched past/future cap and basin. A fully joined vector would force the unique rational reference root $a_0=q_0$, contradiction; exactly one false join contradicts exact moment, so there are at least two.
+
+For UF3-R, removing the $f$ frozen centers leaves $>u/6$ exponent-one correctors and $>u/[4(E-1)]$ higher-exponent centers from original word counts, with a positive moment-neutral direction on the complement. Each attached phase-zero occurrence is generated from one frozen below-reference center by a **positive** affine forward or inverse coefficient; hence all such occurrences stay below $q_0\le M$. The larger $A_f$ pays the worst inverse-square comparison for a free phase within $f$ steps of the frozen window: the frozen logarithmic product excess has coefficient $16/3$, while its selected free decrease has $48/7>16/3$, proving the positive endpoint product remains below one. The strictly smaller negative endpoint raises product above one. Full root first-loss follows the native cylinder (AOP-R66.U.5). QED.
+
+**Exact omissions:** No product-one ordinary parameter, global assigned-source distinctness, R53 compensation in this **UF3-only** theorem, pairwise agreement of the individually attached center histories, all native class root choices, or global cycle exclusion is proved. The stronger binary BFS/NFI branches are considered separately and cannot be spliced with this arbitrary bounded-alphabet vector.
+
+
+<a id="aop-r67"></a>
+
+## AOP-R67 — Necessary product-interval attainment on a larger integer-history carrier
+
+**Status: Proved conditional.** **Bound Result.**
+Source: [reviewed destination text](../../../coordination/rounds/cr15/2026-10-19-cr15-OTTER15B-03-files/aop-nfi1-export.md); adoption and exact review boundaries are in the [integration receipt](../../../coordination/rounds/cr15/2026-10-19-cr15-CPR1-11-int.md).
+
+### Source sector, constants and theorem
+
+Fix one canonically legal binary exponent word $e_j\in\{1,2\}$, $u<n<2u$, $D=2^n-3^u>0$, $0<\eta=n-u\log_2 3\le1$, with positive periodic rational $q_j$, original phase caps $U_j=2^{L_j+1}M$, $M=\rho_{\rm mech}/D$ and $\kappa=[3(2^\eta-1)]^{-1}$. For integers $K,F\ge1$, $m\ge0$, $T\ge1$ require $K+F<u$, and write
+
+```math
+f=K+F+1,\quad J=\{-F,\ldots,K\}\pmod u,\quad
+u\ge6(f+1),
+```
+```math
+Q=3^K2^{2(F-1)},\quad
+A=\max\{4^K,(3/2)^F\},\quad
+h=3^m,\quad N=Qh,\quad
+S=\lceil4(9/4)^f\rceil,
+```
+```math
+R=\left\lceil\sqrt{\kappa h/Q}\right\rceil,\qquad
+B=16QR,\qquad
+\boxed{\kappa>2T+2^{36}AfS^2N.}
+\tag{AOP-R67.N.1}
+```
+
+Then there exists **one ordinary integer original-indexed assignment** $x=(x_j)_{j<u}$, with $y_j=(3x_j+1)/2^{e_j}$, paying on the SAME vector:
+
+* Every assigned source/terminal is positive odd three-unit with **exact** original outgoing exponent; the original $K$-digit PIN at every center and the finer prescribed native/F-future congruence $x_j\equiv q_j\pmod{2^{e_j+1}Q}$ are paid.
+* Exact first moment, $\sum_j(y_j-x_j)=0$, **plus** both AOP-R53 original compensation inequalities with
+  $\min(P_+,P_-)/\max(P_+,P_-)\ge39/41$, where $P_\pm$ are original reference-displacement masses.
+* Its product ratio satisfies the ternary congruence $\Pi(x)\equiv1\pmod{3^{K+m}}$; this is **not** exact ordinary product equality or a product sign.
+* At every assigned center there is one attached actual, ordinary, positive odd $K$-past and $F$-future with original prescribed exponents. Every such state is above the selected basin $T$ and strictly below its own original phase cap. Every phase-zero occurrence in EVERY declared local history comes from a center frozen in $J$ and obeys the stronger root bound $<q_0\le M$. The oldest past three-unit requires an additional paid ternary digit if demanded. Reconstructed histories of different centers are NOT shown to agree on overlaps.
+* The numerical original root is fixed and deliberately below $q_0$. At least two assigned indexed joins are false; on either side of every such seam each local actual continuation follows at least $F-1$ further prescribed exponents. Its actual root first loses the original word at the UFLOSS-derived bound $F\le j_{\rm loss}\le u-K-1$, with cap and basin control through the wrong-exponent source. Other assigned sources need not lie on that one root orbit.
+
+Define the *realized* maximum displacement $b(x)=\max_j|x_j-q_j|$, $q_{\min}=\min_jq_j$, the linear first variation $H(x)=\sum_j(x_j-q_j)/[q_j(3q_j+1)]$, and $V(x)=\sum_j(x_j-q_j)^2$. On this same vector,
+
+```math
+3\sqrt{\kappa N}\le b(x)<22\sqrt{\kappa N},
+\quad
+\boxed{0<H(x)\le\frac{8b(x)^2}{\kappa q_{\min}^2}.}
+\tag{AOP-R67.N.2}
+```
+
+These are NECESSARY Taylor-band inequalities for a nonreference exact-product point in this source error regime, not sufficient for $\Pi=1$. The previous BFS error allowance was $B_f=2^{16}fSN$. The actual NFI1 vector satisfies
+
+```math
+\frac{b(x)}{B_f}>
+12\sqrt{A/f}\ge6\sqrt2>1,
+\tag{AOP-R67.N.3}
+```
+
+so every constructed NFI1 member genuinely lies **outside** the smaller BFS carrier; an endpoint rejected by the smaller R55 screen has not become admitted by relabelling its error bound.
+
+If the ORIGINAL word/profile additionally obeys
+
+```math
+M/8\le q_j\le8M\quad\text{at every phase},
+\tag{AOP-R67.N.4}
+```
+
+one may choose the same construction so that its very same vector also passes the displayed adopted AOP-R55.2 lower screen:
+
+```math
+\boxed{\frac{V(x)}{3888M^3}<H(x)
+\le\frac{8b(x)^2}{\kappa q_{\min}^2}.}
+\tag{AOP-R67.N.5}
+```
+
+The extra profile condition is separately available, for example, on the R3/R2-good IAHS-R7 **row/word** sector $1/u\le\eta<6/u$ under sufficiently slow-growing parameters and (AOP-R67.N.1). It does **not** import the separate R7 constructed vector's global distinctness, true-join density, chosen first loss, positive product sign or linear repair-support bound. Without (AOP-R67.N.4), only AOP-R67.N.2 is claimed. AOP-R67.N.5 does NOT establish the exact equation $H(x)=\mathcal C(x)$, which is what $\Pi(x)=1$ requires by the strict AOP-R55 Taylor identity.
+
+### Proof — a paid larger integer rounding and first-variation step
+
+Begin with the root-frozen UF3-R/BFS3 fine native/PIN classes $x_j=a_j+2^{e_j+1}Qk_j$, with all $k_j=0$ on $J$. Preserve both exponent-group integer source totals chosen to make the moment EXACT; their total reference errors obey $|\sum_j(x_j-q_j)|\le6Q$. The main threshold implies
+```math
+R\ge4096fSh,\quad
+B\le32\sqrt{\kappa N},\quad
+3AB<\kappa/2,\quad T+3AB<\kappa,\quad
+B<\kappa/24<q_{\min}/24. \tag{AOP-R67.N.6}
+```
+Hence all prospective center past/future source differences bounded by $B$ have their original caps and basin, and all frozen occurrence bounds survive.
+
+In the integer parameter box $[-R,R]^{u-f}$, intersect the two group-total equations with the equation fixing $H$. A feasible real point remains from BFS3. An extreme point has at most three nonendpoint coordinates; integral group sums force all fractional coordinates to belong to the same exponent group. Round them to adjacent INTEGERS preserving their group sum. The resulting ordinary vector $b_0$ has
+```math
+|H(b_0)|\le20fQ/q_{\min}^2,\quad
+|b_{0,j}-q_j|\le8Q(R+1),\quad
+|\sum_j(b_{0,j}-q_j)|\le6Q.
+\tag{AOP-R67.N.7}
+```
+At least $u-f-3$ coordinates remain at box endpoints $\pm R$, so the eventual realized displacement cannot be faked by an excessively broad upper bound.
+
+The first same-current, opposite-predecessor parity pair (guaranteed outside the CONTIGUOUS frozen window by the binary word counts) takes a centered integer representative mod $3^m$, repairing the product digits with source change at most $4N$ and preserving moment, group totals, and all frozen values. The new $\widehat b$ has $|H(\widehat b)|\le24fN/q_{\min}^2$. A second same-current mutable pair near the mutable reference minimum has inverse-square slope gap
+```math
+\gamma=\omega(q_{\rm lo})-\omega(q_{\rm hi})
+>\frac1{256Sq_{\min}^2},
+\qquad \omega(v)=\frac1{v(3v+1)}.
+\tag{AOP-R67.N.8}
+```
+Its integer step is $d h$, $d\in\{4Q,8Q\}$, and the corresponding first-variation step is $c=d h\gamma$. In the general branch put $\beta=0$, and in the extra profile branch $\beta=uB^2/(3888M^3)$. Choose the explicit ORDINARY INTEGER
+```math
+t=1-\left\lceil\frac{H(\widehat b)-\beta}{c}\right\rceil.
+\tag{AOP-R67.N.9}
+```
+Then $\beta<H(x)\le\beta+c$, including at an integral quotient in the ceiling. The native change is a multiple of $h=3^m$ full steps and therefore preserves the product digits; it preserves both source group totals and every frozen root occurrence. The lower bound in (AOP-R67.N.8), the $\widehat b$ bound and the reference-profile estimate $\beta<5N/q_{\min}^2$ where needed give
+```math
+dh|t|<8192fSN,\quad
+|x_j-q_j|<11QR<B,\quad
+0<H(x)<8N/q_{\min}^2.
+\tag{AOP-R67.N.10}
+```
+
+At most four coordinates change after rounding. At least $u-f-7\ge14$ original endpoint coordinates remain, each with $|x_j-q_j|\ge3QR$. Thus $3QR\le b(x)<11QR$, giving the realized bounds AOP-R67.N.2 because $QR\ge\sqrt{\kappa N}$ and $QR<2\sqrt{\kappa N}$. Their absolute mass exceeds $240Q$; the signed total stays within $6Q$, implying the compensation ratio $39/41$ on this SAME vector. The threshold, the bounds for $b$ and the old $B_f$ yield N.3.
+
+For the extra profile branch $M/8\le q_j\le8M$, the reference product gives $\kappa u/M\le16$, so $\beta<5N/q_{\min}^2$; moreover $B<M/24$ pays the common $[M/16,9M]$ Taylor collar, with $M\ge16$ eventually. Since $V(x)\le uB^2$, $\beta=uB^2/(3888M^3)\ge V(x)/(3888M^3)$, and AOP-R67.N.9 gives the strict AOP-R67.N.5 bound. No equality between first variation and the ACTUAL curvature remainder is constructed. QED.
+
+### Ordinary exact two-source completion gate (dependent AOP-R56 selector)
+
+For any two mutable phases with equal outgoing exponent $e$, freeze all other actual sources and retain the exact first moment. Their source sum $S_p=x_i+x_j$ is then fixed. Write the actual outside terminal/source ratio in lowest positive odd three-unit terms $A_o/B_o$ and $D_o=2^{2e}B_o-9A_o$. Ordinary product-one completion of those two ORIGINAL labelled phases requires
+
+```math
+D_oP=A_o(3S_p+1),\quad P=r(S_p-r),\quad
+D_o>0,\quad D_o\mid(3S_p+1). \tag{AOP-R67.N.11}
+```
+
+Let $P_*=A_o(3S_p+1)/D_o$, $\Delta=S_p^2-4P_*$, $r_\pm=(S_p\pm\sqrt\Delta)/2$. Such a completion exists on the exact declared pair/history fiber **if and only if** $\Delta\ge0$ is an ordinary integer square and at least one of the two labelled roots lies in the intersection of original cap/source/terminal/positive actual-history intervals and the phase-$i$ native/PIN congruence $r_\pm\equiv x_i\pmod{2^{e+1}Q}$ (the other source automatically has the correct total and must pass the phase-$j$ label, explicitly checked). The sum is even, so the square-root parity needed for ordinary integrality follows automatically; oddness and native conditions still require checking the labelled congruences. The repeated root is allowed if it passes all conditions. If keeping the same NFI1 error box is required, impose it on BOTH resulting source values too.
+
+The finite ternary product congruence does not imply $D_o\mid3S_p+1$, an ordinary square discriminant, physical intervals or integer product equality. A three-adic local parameter root is not a positive-real root; the existing AOP-R56 selector is the stronger prior, not an additional product resource.
+
+**Essential scope:** The BFS3 straddling endpoints satisfy opposite product SIGNS and moment/R53/digits/histories, yet **BOTH FAIL** the stronger necessary interval $0<H\le8B_f^2/(\kappa q_{\min}^2)$. NFI1 is a DIFFERENT actually enlarged box and its own stated necessary interval is paid. Neither construction proves full R55 survival, exact ordinary product or consistent cross-center overlap, global source distinctness, target-required admission, or rejection of the changing-outside union.
 
 ## Open Boundary
 

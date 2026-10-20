@@ -1,4 +1,5 @@
 # Integer Admissibility Canonical Results
+2026-10-19 supplement: [reviewed CR15/FR05/RP02 adoption](../coordination/rounds/cr15/2026-10-19-cr15-CPR1-11-int.md). Earlier statements and source domains are preserved.
 
 Date: 2026-07-27
 
@@ -7273,6 +7274,172 @@ Thus removing the top binary digit lowers the bridge height by one and creates a
 
 **Explicit non-result boundary.** It is not proved that the debt $b^J$ can always be excluded by interval transfer or absorbed while preserving positive integral repayment. That peel-absorption claim remains conjectural and is not part of `IA-R3.42`.
 
+<a id="ia-r3-43"></a>
+
+### IA-R3.43 — Nearcritical Rational Canonical Repayment And Its Integer-Lattice Cost
+
+**Status: Proved conditional.** **Bound Result.** Source: RP02
+DENALI2/02 Entry 20 (independently reviewed as assembled and additionally
+accepted by FUJI2/17); EIGER2/04 QK1–QK2 (independently accepted at their
+specified scope by DENALI2/03). The integer-lattice corollary below is
+**dependent** on the existing RBN-R7/IA-R6.14 full-$D$ quotient criterion.
+
+Take coprime integers $u>1$, $0<z<u$, $n=u+z$ with
+$D=2^n-3^u>1$. Put
+$\alpha=\log_2(3/2)$, $\tau=z/u-\alpha>0$,
+$\Lambda=2^{u\tau}$, $\theta=2^{1/u}$, and let
+$\iota\in\{1,\ldots,u-1\}$ satisfy $\iota z\equiv1\pmod u$.
+Assume
+
+```math
+0<\tau\le\frac1{u\iota}.
+\tag{IA-R3.43a}
+```
+
+Let $L$ be any original maximum-walk-rooted legal bridge of finite
+height $M$, with Knight heights $H_s=L_{\pi(s)}$.
+Retain the **reversed** canonical polynomial
+
+```math
+\mathcal V_L(X)=\sum_{s=0}^{u-1}2^{M-H_s}X^{u-1-s},\qquad
+Q=[(X-1)\mathcal V_L]_{X^u=2}.
+```
+
+Writing $f=2X^z-3$, let $G_f=f^{-1}$ and
+$\beta_Q=[G_fQ]_{X^u=2}$ in $\mathbb Q[X]/(X^u-2)$.
+For $t(r)=[\iota r]_u$ its inverse coefficient is
+
+```math
+g_r=[X^r]G_f
+=\frac{\Lambda^{t(r)/u}\theta^{-r}}{3(\Lambda-1)}>0.
+\tag{IA-R3.43b}
+```
+
+Then **before any integrality assumption**,
+
+```math
+\boxed{
+g_r\le[X^r]\beta_Q\le2^Mg_r,\qquad
+\frac1{6(\Lambda-1)}<[X^r]\beta_Q
+<\frac{2^M\Lambda}{3(\Lambda-1)}.
+}
+\tag{IA-R3.43c}
+```
+
+In particular the original rational canonical repayment is
+coefficientwise strictly positive on the **closed** row interval
+(IA-R3.43a), at arbitrary finite legal height.
+
+**Proof.** Set $\mathcal K=[(X-1)G_f]_{X^u=2}$.
+Its coefficients are $2g_{u-1}-g_0$ at zero and
+$g_{r-1}-g_r$ elsewhere. For $r\ge1$,
+
+```math
+g_{r-1}/g_r\in
+\{2^{1/u-\iota\tau},
+\theta\Lambda^{(u-\iota)/u}\},
+```
+
+while $2g_{u-1}/g_0>1$. Therefore $\mathcal K$ is
+coefficientwise nonnegative under (IA-R3.43a), strictly
+positive in the open interval. With
+$S=1+\cdots+X^{u-1}$, $(X-1)S\equiv1\bmod(X^u-2)$,
+so $\mathcal KS=G_f$. The coefficientwise bounds
+$S\le\mathcal V_L\le2^MS$ survive multiplication by
+$\mathcal K$ and reduction modulo $X^u-2$, since each
+wrap factor is a positive power of two.
+Thus $G_f\le\beta_Q\le2^MG_f$. Finally
+$1/2<\theta^{-r}\le1$ and
+$1\le\Lambda^{t(r)/u}<\Lambda$ give (IA-R3.43c). $\square$
+
+There is one *strict-interior* full-$D$ consequence. Suppose
+$\tau<1/(u\iota)$ and $L\ne0$. Define
+
+```math
+d_s=2^M-2^{M-H_s}\ge0,\quad
+T_{rs}=[X^r][\mathcal K X^{u-1-s}]_{X^u=2}>0.
+```
+
+The wrap factors are retained; $\sum_sT_{rs}=g_r$.
+Let $\varpi_s$ be the original Knight-order Green
+weights, $\rho_{\rm mech}=\sum_s\varpi_s$, and
+$\delta_L=\Delta_{\rm mech}^{\rm root}(L)/\rho_{\rm mech}$.
+On the same bridge,
+
+```math
+\beta_r=2^Mg_r-\sum_sT_{rs}d_s,\qquad
+2^M\rho_{\rm mech}\delta_L=\sum_s\varpi_sd_s.
+\tag{IA-R3.43d}
+```
+
+If the bridge is **full-$D$ integer-admitted**, then
+$\beta_r\in\mathbb Z_{>0}$ by the already adopted RBN-R7
+quotient theorem. Since $\beta_r<2^Mg_r$, put
+
+```math
+b_r=2^Mg_r,\quad
+\zeta_r=
+\begin{cases}
+b_r-\lfloor b_r\rfloor,&b_r\notin\mathbb Z,\\
+1,&b_r\in\mathbb Z.
+\end{cases}
+```
+
+Then, for every coefficient $r$,
+
+```math
+\boxed{
+\delta_L\ge
+\frac{\zeta_r}{
+2^M\rho_{\rm mech}
+\max_s(T_{rs}/\varpi_s)}.}
+\tag{IA-R3.43e}
+```
+
+If the interval
+$[\lceil g_r\rceil,\ \lceil2^Mg_r\rceil-1]$
+contains no integer for even one $r$, the corresponding
+nonzero height-$M$ original legal bridge cannot be
+full-$D$ admitted on this row. The upper endpoint is
+the largest integer *strictly* below $2^Mg_r$.
+
+For completeness, this particular **nonnegative scalar
+first-moment method** has a uniform ceiling.
+For nonzero $a=(a_r)\in\mathbb Z_{\ge0}^u$, define
+$G_a=\sum_ra_rg_r$, $U_{as}=\sum_ra_rT_{rs}$,
+$C_a=\max_sU_{as}/\varpi_s$ and the strict
+nearest-integer gap $\zeta_a\in(0,1]$ below $2^MG_a$.
+Its certificate is
+$F_a=\zeta_a/(2^M\rho_{\rm mech}C_a)$, and
+
+```math
+\boxed{
+0<F_a<\frac{12\Lambda(\Lambda-1)}{2^M}.}
+\tag{IA-R3.43f}
+```
+
+Indeed $\sum_sU_{as}=G_a$ gives
+$C_a\ge G_a/(u\omega_{\max})$, while
+$u\omega_{\max}/\rho_{\rm mech}<2\Lambda$
+and $G_a>1/[6(\Lambda-1)]$.
+On G1 upper-convergent rows the right side is
+$O(u^{-1})$ for fixed $M=2$, while the accepted
+legal/rational G1 loss tends to $1/24$.
+This ceiling limits **only** scalar nonnegative
+integer aggregates converted through the
+largest one-site Green-price ratio; it does not
+limit correlated integer-repayment methods.
+
+**Boundary.** The kernel-sign proof does not apply outside
+(IA-R3.43a); the quantization corollary requires its
+strict interior. The inequality is a lower bound on
+the *same* original loss, not a second physical ledger.
+One coefficient's integrality already reconstructs
+the entire full-$D$ quotient by IA-R6.14/RBN-R7.
+No nontrivial cycle exclusion, universal upper allowance,
+noncoprime transfer or numerical onset is claimed.
+
+
 ### Current Family Boundary
 
 The family proves exact all-row integral cofactor repayment, coprime quotient repayment, the noncoprime sheet extension and decoder, legal reduced-block loss/Fourier decomposition, positive primitive repayment and orbit recovery, gap packing, repayment energy, two-wall and reciprocal realizations, the reduced-operator negative boundary, one exact finite height-two certificate, and the positive top-layer peel identity.
@@ -8118,6 +8285,223 @@ The least positive representative of the refined class cannot decrease when eith
 ```
 
 These quantitative statements use the CBR-R13.5 span identity and its positive coefficient bounds; they are not consequences of the abstract circuit theorem without that imported geometric budget.
+
+<a id="ia-r4-18"></a>
+
+### IA-R4.18 — Actual-Footprint Pinned Integer Paths Below One Positive Rational Repayment
+
+**Status: Proved conditional.** **Bound Result.** Source: RP02
+DENALI2/02 Entry 20 (independently reviewed as assembled and
+independently accepted by FUJI2/17), building on IA-R4.10–16
+and IA-R3.43.
+
+Retain the original coprime positive row, root and **closed**
+positive-kernel condition (IA-R3.43a) with arbitrary finite bridge
+height. Enumerate the nonzero canonical boundary coefficients
+in actual temporal Knight order by $t_i^\star$ and
+source spans $\ell_i=t_{i+1}^\star-t_i^\star$.
+The canonical contracted equations have the unique positive
+rational solution
+
+```math
+A_iY_i^*-B_iY_{i+1}^*=q_i^\star,\quad
+A_i=2^{n_i^{\rm sp}},\quad B_i=3^{\ell_{i+1}},
+```
+
+and the **one original** positive budget
+
+```math
+\mathcal B_L
+=\sum_i c_iY_i^*,\qquad
+c_i=\theta^{r_i}3^{\ell_i}
+\bigl(\Lambda^{\ell_i/u}-1\bigr)>0.
+\tag{IA-R4.18a}
+```
+
+Here $r_i=[zt_i^\star]_u$; every indexed span/product
+is taken on the original cyclic source circuit.
+
+Choose integers $b_-,b_+\ge1$, and its actual two-sided
+CRT modulus and least positive pin
+
+```math
+N_i=\prod_{j=1}^{b_-}A_{i-j}
+     \prod_{j=0}^{b_+-1}B_{i+j},\qquad
+\mu_i\in\{1,\ldots,N_i\},\qquad Y_i^*\equiv\mu_i\pmod{N_i}.
+```
+
+The pin congruence is reduction in $\mathbb Z[1/D]$. Since $\gcd(D,6)=1$, it is the original two-sided CRT pin and makes the correction defects ordinary integers.
+
+With $y_i=\mu_i+N_it_i$, exact elimination gives
+
+```math
+U_it_i-V_it_{i+1}=\delta_i\in\mathbb Z,\qquad
+U_i=A_{i-b_-},\quad V_i=B_{i+b_+}.
+\tag{IA-R4.18b}
+```
+
+No coefficientwise nonnegative correction vector is
+asserted for the unique rational cyclic solution.
+
+Take a directed path $I$ consisting of vertices
+$p,\ldots,p+k$, $k\ge0$, and define its primitive
+positive integer homogeneous direction
+
+```math
+h_i^I=
+\prod_{l=p}^{i-1}U_l\,
+\prod_{l=i}^{p+k-1}V_l,\qquad
+H_i^I=N_ih_i^I.
+```
+
+Its expanded endpoints and **entire** temporal footprint are
+
+```math
+\lambda=p-b_-,\quad \varrho=p+k+b_+,\quad
+T_I=t_{\varrho+1}^\star-t_\lambda^\star.
+```
+
+This includes the final source span, and the following
+criterion requires **$0<T_I<u$**, not merely the
+formal correction-path length $k<m$.
+If
+
+```math
+\boxed{4\Lambda(\Lambda-1)3^{T_I}\le1,}
+\tag{IA-R4.18c}
+```
+
+then this whole path admits one componentwise least
+positive **integer pinned repayment** vector
+$y^I$ satisfying every retained contracted equation,
+with
+
+```math
+\boxed{0<y_i^I<Y_i^*
+\quad(i\in I).}
+\tag{IA-R4.18d}
+```
+
+
+**Proof and explicit construction.** For a path of $k\ge1$
+correction edges, relabel its vertices $0,\ldots,k$ and put
+
+```math
+P_j=\prod_{\ell<j}U_\ell,\quad
+R_j=\prod_{\ell<j}V_\ell,\quad
+\Theta_j=\sum_{\ell<j}
+\delta_\ell R_\ell\,P_j/P_{\ell+1}.
+```
+
+The elimination identity is
+$P_jt_0-R_jt_j=\Theta_j$.
+Since $\gcd(P_k,R_k)=1$, choose the unique
+$r\in\{0,\ldots,R_k-1\}$ such that
+$P_kr\equiv\Theta_k\pmod{R_k}$. Then
+
+```math
+\pi_j=(P_jr-\Theta_j)/R_j\in\mathbb Z,
+\quad h_j=P_jR_k/R_j,
+\quad t_j=\pi_j+qh_j\ \ (q\in\mathbb Z).
+```
+
+Intermediate integrality follows by reduction of the
+terminal congruence modulo each $R_j$ and cancellation
+of the dyadic unit. The least nonnegative integer vector is
+
+```math
+q_{\min}=\left\lceil\max_j(-\pi_j/h_j)\right\rceil,
+\qquad t_j^{\min}=\pi_j+q_{\min}h_j.
+```
+
+For $k=0$, take $t_p^{\min}=0$.
+All homogeneous coordinates are positive, so this is
+componentwise least for the whole path.
+
+Write $d_i=t_i^\star-t_\lambda^\star$.
+Exact telescope of the **uncontracted** source products,
+including the closing footprint span, gives
+
+```math
+3^{\ell_i-1}H_i^I
+=3^{T_I-1}\Lambda^{d_i/u}
+\theta^{r_\lambda-r_i}.
+\tag{IA-R4.18e}
+```
+
+By the positive Green formula in IA-R3.43,
+
+```math
+\frac{3^{\ell_i-1}H_i^I}{g_{r_i}}
+<2\Lambda(\Lambda-1)3^{T_I}\le1/2.
+```
+
+Consequently $Y_i^*>2H_i^I\ge\mu_i+H_i^I$.
+The rational correction solution has the form
+$t_i^*=\pi_i+\sigma_Ih_i^I$ on this path;
+the displayed strict inequality makes
+$\sigma_I-\max_i(-\pi_i/h_i^I)>1$.
+Thus $\sigma_I>q_{\min}$, and
+$\mu_i+N_it_i^{\min}<Y_i^*$, proving
+(IA-R4.18d). $\square$
+
+There is a simultaneous, still **one-budget** conclusion.
+Take any collection of such admissible proper paths
+containing a zero-edge admissible path at every vertex,
+and define its coordinatewise minimum-floor envelope
+
+```math
+\mathfrak l_i=\max_{I\ni i}t_i^{\min,I}.
+```
+
+Every floor lies strictly below the same rational correction
+coordinate, so
+
+```math
+\boxed{
+\sum_i c_i(\mu_i+N_i\mathfrak l_i)
+<\sum_i c_iY_i^*=\mathcal B_L.}
+\tag{IA-R4.18f}
+```
+
+This envelope is a **necessary lower-bound test** for
+full-$D$ integral repayment; it is not claimed to be
+one solution of all path equations.
+
+For **every permitted forest** $\mathcal F$ of disjoint
+admissible proper correction paths (isolated vertices
+treated as zero-edge components), combine the least
+vector on each component. This produces its one vector
+$y^{\mathcal F}\in\mathbb Z_{>0}^m$ such that
+
+```math
+\boxed{
+\forall\mathcal F\ \exists y^{\mathcal F}:
+\quad y_i^{\mathcal F}<Y_i^*,\quad
+\sum_i c_i y_i^{\mathcal F}<\mathcal B_L.}
+\tag{IA-R4.18g}
+```
+
+It satisfies the original CRT pins, every retained
+contracted source equation and the reconstructed
+zero-source repayment equations. Different forests
+may require **different vectors**; the omitted
+cut equations are not silently restored.
+
+At height two on G1, the actual coefficient footprint
+allowed by (IA-R4.18c) reaches mechanical physical length
+$\log_2H_2-\log_2u-O(1)$, one logarithm of $u$
+below the physical cap scale. This is an eventual
+row-dependent comparison, not an effective onset.
+
+**Boundary.** The constructed integer variables are
+*contracted repayment coefficients*, not physical integer
+states. The strict scalar budget inequality is not
+the exact algebraic budget equality that would reconstruct
+all cyclic equations. Thus these proper integer forests,
+even on the same low-loss G1 word, do not establish full-$D$
+or physical parity admission.
+
 
 ### Family Boundary
 

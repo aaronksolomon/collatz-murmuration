@@ -1,5 +1,9 @@
 # CR15 — focused prior map (draft)
 
+**2026-10-19 adopted return:** AOP-R62–R67 and IAHS-R10 are now adopted at their separate source scopes; exact product, global overlap and changing-outside target coverage remain open.
+[Exact adoption and remaining dispositions](2026-10-19-cr15-CPR1-11-int.md).
+
+
 Navigation and selection, not a new theorem authority. Read source common contexts
 and exact claims for the chosen argument. Baseline `e09aad84c`, 2026-10-17.
 The [CR14 adoption receipt](../cr14/2026-10-14-cr14-CPR1-17-int.md) owns canonical

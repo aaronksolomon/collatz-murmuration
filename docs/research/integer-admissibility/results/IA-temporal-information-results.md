@@ -1,5 +1,6 @@
 # IA temporal information and distinguished integer attainment
 2026-10-14 closure supplement: IATI-R7; [adoption and exact review boundaries](../coordination/rounds/cr14/2026-10-14-cr14-CPR1-17-int.md). Earlier result identities and domains remain.
+2026-10-19 supplement: [reviewed CR15/FR05/RP02 adoption](../coordination/rounds/cr15/2026-10-19-cr15-CPR1-11-int.md). Earlier statements and source domains are preserved.
 
 
 Date:2026-10-12. Status: adopted, independently reviewed analytic result groups IATI-R1–R6.
@@ -1693,6 +1694,858 @@ with no separate integer-repayment theorem identity. No noncoprime multiplicity 
 
 
 Independent final assembly and correction acceptance: [HERON14/46](../coordination/rounds/cr14/2026-10-14-cr14-HERON14-46-rev.md).
+
+## IATI-R8 — Integer Information And Original Bridge Cost
+
+<a id="iati-r8-a"></a>
+
+### IATI-R8.A — Nearcritical Low-Cost Defect And High-Site Alternatives
+
+**Status: Proved conditional.** **Bound Result.**
+Source: RP02 DENALI2/02 Entries 6 (ZI1), 9 (ZI2) and
+13 (CLIP1), independently reviewed at their
+stated scopes; adopts IATI-R1's physical cylinder
+and IATI-R3's eventual Wu–Wang row bound.
+
+Let $\alpha=\log_2(3/2)$.
+For every sufficiently large coprime original
+maximum-walk-rooted legal row
+
+```math
+n=u+z,\quad 0<z<u,\quad D=2^n-3^u>1,\quad
+1<\Lambda=2^n/3^u\le1001/1000,
+\tag{IATI-R8.1}
+```
+
+put
+
+```math
+b_n=2+\left\lceil\frac{128}{25}\log_2n\right\rceil.
+```
+
+Let $\delta_L$ be the one original normalized rooted
+Green loss, $g_t=a_t+L_t-L_{t+1}$ its physical zero-run
+length, and
+
+```math
+N_{00}=\sum_t(g_t-1)_+,\qquad
+S_2=\#\{t:L_t\ge2\}.
+```
+
+Then the following **target-covering necessary conditions**
+hold, always with the displayed additional cost scope:
+
+1. **Height at most one (ZI2).** If
+   $L_t\in\{0,1\}$ and $\delta_L\le9/200$,
+   then original full-$D$ integer admission implies
+
+```math
+\boxed{N_{00}>u/50000.}
+   \tag{IATI-R8.2}
+```
+
+   There is no binary-gap assumption.
+2. **Arbitrary height (CLIP1).** With no maximum-height
+   restriction, if $\delta_L\le9/200$, then
+   original full-$D$ integer admission implies
+
+```math
+\boxed{
+   N_{00}>u/100000
+   \quad\text{or}\quad
+   S_2>19u/4800000.}
+   \tag{IATI-R8.3}
+```
+
+   The disjunction is rowwise; its branch need not be
+   fixed along a sequence.
+3. **Binary-gap height-one quantitative floor (ZI1).**
+   If additionally $L_t\in\{0,1\}$ and
+   every $g_t\in\{0,1\}$, any unbounded sequence with
+   all $n$ length-$b_n$ physical factors distinct obeys
+
+```math
+\liminf\delta_L\ge445000/9865856>9/200.
+   \tag{IATI-R8.4}
+```
+
+   If $\Lambda\to1$, the stronger lower
+   floor is $445/9856$.
+   This limiting statement is retained although its
+   fixed-$9/200$ exclusion is covered by (IATI-R8.2).
+
+**Proof (pressure and one physical budget).**
+At height $\le1$ with binary gaps, the exact legal
+height automaton includes persistent excursions.
+Using rank activity
+
+```math
+x(y)=(19/20)^{36\,2^{-y}},\qquad
+\lambda=\frac{36\log(20/19)}{(\log2)^2},
+```
+
+its complete zero-to-zero transition matrix admits
+the common positive comparison vector $(1,27/25)^T$.
+The resulting limiting partition exponent satisfies
+
+```math
+I<(1-\alpha)\log_2(5/4),\qquad
+\lambda<77/20.
+\tag{IATI-R8.5}
+```
+
+The fixed rational power/trapezoid/Jensen certificates
+are stated in source Entry 6, §§6.4–6.6.
+Uniform rotation averaging plus finite phase-cell
+encoding bounds the **minimum whole-occurrence**
+factor partition by $I/(1+\alpha)$; it includes all
+legal persistent paths, not only isolated pulses.
+
+For each physical length-$b$ window, charge its
+actual height sites once through
+$c_t=(\log2)\,2^{-[tz]_u/u}$.
+Every actual odd origin occurs in exactly $b$
+cyclic windows. With
+$\kappa_u=u3^{u-1}/(2\rho_{\rm mech}\log2)$ and
+$\kappa_u^{-1}\le(1001/1000)(1+o(1))$, exact
+cyclic incidence and the single $\delta_L$ give
+
+```math
+\log_2n
+\le \log_2Z_b(\lambda)+
+\lambda\,\frac{bu}{n\kappa_u}\delta_L.
+\tag{IATI-R8.6}
+```
+
+Using $b=b_n$, $\delta_L\le9/200$,
+$\alpha>7/12$ and (IATI-R8.5), its limiting
+right-hand rate is less than
+
+```math
+\Gamma=\frac{3706079}{19000000}
+<\frac{25}{128}
+=\lim\frac{\log_2n}{b_n}.
+\tag{IATI-R8.7}
+```
+
+This is the ZI1 contradiction.
+
+For general height-one legal gaps, mark each
+$g_t=2$ transition with activity $\zeta=2^{-16}$.
+It contributes one actual $00$ pair, so its
+exact incidence count is $N_{00}$.
+The full transition matrices perturb the
+binary-gap comparison by at most $1+4\zeta$
+per mechanical zero-to-zero block. Their
+pressure-rate increase is $<1/32768$,
+and the same-word mark incidence adds
+$16N_{00}/n$. If $N_{00}\le u/50000$, the
+mark term is at most $192/950000$.
+The strict elementary certificate
+
+```math
+\Gamma+\frac1{32768}+\frac{192}{950000}
+<\frac{25}{128}
+\tag{IATI-R8.8}
+```
+
+proves (IATI-R8.2).
+
+At arbitrary original height, clip
+$\bar L_t=\min(L_t,1)$.
+This preserves legality, root, odd count
+and physical length.
+The actual and clipped words differ at
+at most $2S_2$ physical bit sites.
+Enclosing maximal $L_t\ge2$ intervals between
+their unchanged outer odd origins gives a
+bad physical region $B$ with
+$|B|\le4S_2$.
+Outside $B$, the original IATI low-height
+state cap holds even if the later word
+crosses arbitrarily high regions, so
+under full-$D$ the actual length-$b_n$
+factors at the good starts are distinct.
+
+Pair each such actual factor with the
+clipped factor and its xor error mask.
+Write $d=|B|/n$ and
+$q=|w\oplus\bar w|/(n-|B|)$.
+The exact marked-partition argument gives
+
+```math
+\frac{\log_2(n-|B|)}{b_n}
+\le
+\frac{\log_2Z_{\zeta,b_n}}{b_n}
++
+\frac{\lambda u\delta_L/(n\kappa_u)+
+16N_{00}/n}{1-d}
++
+H_2(q).
+\tag{IATI-R8.9}
+```
+
+This inequality uses the actual original loss once,
+the clipped defect count $\le N_{00}$,
+and exact cyclic incidence of changed bits.
+
+If simultaneously $N_{00}\le u/100000$
+and $S_2\le19u/4800000$, then
+$d<1/100000$ and $q<1/199998$.
+The entropy correction is below $101/10^6$
+and the population inflation below
+$2/10^6$, with the inherited finite-row
+errors vanishing uniformly. The exact
+rational margin from source Entry 13 is
+
+```math
+\frac{25}{128}-\Gamma-
+\frac{192}{1900000}-\frac{103}{10^6}
+=
+\frac{1963}{38000000}
+>\frac1{32768}.
+\tag{IATI-R8.10}
+```
+
+This contradicts (IATI-R8.9) and proves
+(IATI-R8.3).
+
+Finally, original full-$D$ and coprimality
+supply the needed distinct factors:
+IATI's Wu–Wang bound gives
+$\Lambda^{1/u}-1>n^{-128/25}$ eventually.
+At every state covered by the specified
+height-one cap (or every good start after
+clipping), the positive integer state is
+strictly below $2^{b_n}$. Equal parity
+factors would force equal integer states,
+contradicting primitivity. The nonadmitted
+legal/rational words are never assumed to
+possess those integer states. $\square$
+
+**Coverage and limits.** All thresholds are
+eventual and none has an asserted finite onset.
+The cost ceiling $9/200$ is a **hypothesis**,
+not a theorem for all positive cycles.
+ZI2 is stronger at height one; CLIP1 adds
+arbitrary-height coverage using the actual
+high-site count $S_2$, not merely whole
+components containing a high site.
+The complementary dense-defect/high-site
+class survives these exclusions.
+
+<a id="iati-r8-b"></a>
+
+### IATI-R8.B — Exact Two-Sided Physical Integer Cylinders And Overlap Gluing
+
+**Status: Proved conditional.** **Bound Result.**
+Source: RP02 DENALI2/02 Entries 16 and 18,
+independently reviewed as assembled.
+
+For a finite binary word $v=v_0\cdots v_{\ell-1}$, set
+
+```math
+s(v)=\sum_i v_i,\quad
+C(v)=\sum_{i=0}^{\ell-1}
+v_i2^i3^{\sum_{r=i+1}^{\ell-1}v_r}.
+```
+
+Every physical finite itinerary satisfies
+$2^\ell Y=3^{s(v)}X+C(v)$.
+For one original cyclic word, fix an unwrapped proper interval with
+$a\ge0$, $b\ge1$ and $\ell=a+b<n$. Let $P$ be its length-$a$ past,
+$F$ its length-$b$ future, $m=s(P)$, $k=s(F)$, and define
+the least positive central CRT representative
+$r^{[a,b]}\in\{1,\ldots,M\}$ by
+
+```math
+M=2^b3^m,\qquad
+r\equiv2^{-a}C(P)\pmod{3^m},\qquad
+r\equiv-3^{-k}C(F)\pmod{2^b}.
+\tag{IATI-R8.11}
+```
+
+The first congruence is void for $m=0$.
+Exactly the positive central states
+$r+qM$, $q\ge0$, realize the **entire**
+finite two-sided parity itinerary as positive
+integers, including every prescribed past step.
+Thus $r\le H$ is equivalent to finite positive
+integer feasibility with a central state
+bounded by $H$.
+
+If at every physical phase $j$, for a fixed
+split, $r_j\le H$ and $M_j>3H+1$, the finite
+trajectories glue into a single positive
+integer cyclic orbit with that word.
+Indeed the first successor of $r_j$ is
+at most $(3H+1)/2$, and it agrees with
+$r_{j+1}$ modulo the next shared modulus
+$M_{j+1}/2>(3H+1)/2$.
+Their equality glues every edge.
+More generally, let a nonempty cyclic set of centers have successive forward gaps $1\le d\le g\le b$, all with the same fixed proper split $a,b$. If at each anchor $r_j\le H$ and $M_j>3^g(H+1)$, their finite trajectories also glue into one positive integer cycle. Indeed advancing a capped representative through $d$ prescribed steps gives a positive state at most $(3/2)^d(H+1)-1$. At the next anchor it is congruent to the next positive representative modulo $2^{b-d}3^{m_{j+d}}=M_{j+d}/2^d$, which exceeds both positive states under the displayed condition. Thus the next values are equal; repeating over all cyclic anchor gaps closes the actual orbit. This condition concerns **maximum gap**, not mere anchor density.
+
+For the entire forward factor $V=PF$
+of total length $\ell=a+b$, let
+$A(V)\in\{1,\ldots,2^\ell\}$ be its least
+positive ordinary forward address and
+let $X_s,X_j$ be the original rational
+cyclic states at the left and central phases.
+The exact transport identities are
+
+```math
+r_j^{[a,b]}
+=\frac{3^mA(V)+C(P)}{2^a},\qquad
+\boxed{
+\frac{r_j^{[a,b]}-X_j}{M_j}
+=\frac{A(V)-X_s}{2^\ell}.}
+\tag{IATI-R8.12}
+```
+
+For a fixed total length, the normalized
+signed-discrepancy multiset is therefore
+just a reindexing of the forward-address
+multiset, independent of the split.
+This is a **coordinate identity**, not
+an additional arithmetic obstruction or
+physical loss allowance.
+
+A mixed representative label need not
+determine its factor; an exact finite
+counterexample is source Entry 16.5.
+At fixed original height $M_{\rm ht}$,
+a typed label has at most
+
+```math
+\left\lfloor
+3^{M_{\rm ht}}\sum_{i=0}^{a-1}
+(2/3^{u/n})^i\right\rfloor+1
+```
+
+factor preimages. The corresponding
+whole-occurrence minimum-energy factor
+and label partitions differ by at most
+this multiplicative fiber count.
+For fixed height and logarithmic windows
+on nearcritical rows, this contributes
+$o(1)$ to the leading entropy rate.
+No numerical cap follows from raw-label
+injectivity or this entropy comparison.
+
+<a id="iati-r8-c"></a>
+
+### IATI-R8.C — One Legal Word Attains Every Proper Mixed-Label Test But Fails The Numerical Cap
+
+**Status: Proved conditional.** **Bound Result.**
+Source: RP02 DENALI2/02 Entries 7, 14, 17–19,
+with independent assembled review; earlier
+fixed-logarithmic-range statements are
+absorbed by Entry 19.
+
+Take the sufficiently late coprime **upper-convergent**
+rows satisfying
+
+```math
+0<\tau=z/u-\log_2(3/2)\le u^{-2},\qquad
+n=u+z,\quad D=2^n-3^u>1.
+```
+
+Put $K=8\lfloor\sqrt{\log_2n}\rfloor$,
+$b_5=\lceil5\log_2n\rceil$,
+$H_2=2+4/(2^\tau-1)$,
+$B_{54}=\lceil\log_2(54H_2)\rceil$
+and $L_{\rm cap}=B_{54}+b_5$.
+
+For **every sufficiently late supplied row**, there
+exists **one** original legal primitive
+maximum-rooted height-two word with
+
+```math
+\frac1{24}-\frac5K<\delta_L<\frac1{24},\qquad
+N_{00}\ge u/200,\qquad
+S_2=1,\ S_{\rm hi}=2,
+\tag{IATI-R8.13}
+```
+
+the original G1 source guards, a genuine
+canonical coefficient $-3$ and bounded
+canonical temporal source spans, such that
+
+```math
+\boxed{
+r_j^{[a,b]}\ne r_k^{[a,b]}
+\quad(j\ne k),\quad
+b_5\le a+b<n,\ a\ge0,\ b\ge1,}
+\tag{IATI-R8.14}
+```
+
+simultaneously for **all** proper total
+lengths, splits and distinct phase pairs.
+On that **same word**,
+
+```math
+\boxed{
+r_j^{[a,b]}>H_2\quad\text{for every }j,\
+L_{\rm cap}\le a+b<n.}
+\tag{IATI-R8.15}
+```
+
+It also retains the separately proved
+IA-R4.18 proper pinned-integer forest
+conclusion with the precise
+$\forall\mathcal F\,\exists y^{\mathcal F}$
+quantifier. Thus this **selected word** is
+certified non-full-$D$ by the numerical
+cap failure, despite satisfying the stated
+strong local information and cost tests.
+No admitted word or exceptional-row
+supply is constructed.
+
+**Proof of the simultaneous witness.**
+The G1 legal height-two patch, fixed
+rank-guard transversal and bounded source
+spans leave independent blocks of
+$K$ candidate dimers with a fixed
+selected count. The per-block entropy
+and all-site balancing give forcing rate
+
+```math
+h_->\frac{791}{3952}-\frac{68}{2^{22}}
+>1/5,\qquad
+5h_->1+1/2000=:\gamma.
+```
+
+At a fixed physical interval, all full
+blocks inside it force their orientations;
+partial, seam and patch blocks cost
+$2^{o(\log n)}$ at logarithmic lengths.
+For colliding mixed labels, the exact
+overlap congruence
+
+```math
+(3^s-2^d)r+C(S)\equiv0\pmod{M_d}
+```
+
+makes a fixed intervening seed admit
+only $O(\ell)$ complete factor
+completions; a bounded-height
+past-address fiber bound supplies the
+remaining polynomial factor. This
+handles overlapping centers, including
+zero seeds, and gives probability
+$\le n^{-\gamma}$ for every short
+collision event.
+
+For every proper total length $\ell$, let the two centers have shorter forward separation $1\le d\le n/2$. If $d<\ell$, the windows overlap on the unwrapped circle. Fix the intervening seed $S$ of length $d$; equality of raw mixed representatives implies
+
+```math
+(3^{s(S)}-2^d)r+C(S)\equiv0\pmod{M_d}.
+```
+
+For a seed containing a one, the coefficient is a unit modulo the dyadic and ternary parts of $M_d$. The only all-zero G1 seeds have $d\le2$, and are handled by the bounded exceptional solution count. The accepted uniform raw-label fiber bound is $7(18a+1)$, so each fixed seed has at most $147(18a+1)=O(\ell)$ colliding completions. The seed plus a completion determines the entire lifted union of the two factors. If $\ell+d>n$, repeated physical sites are consistency conditions, **not independent new samples**; the probability estimate counts only $L=\min(n,\ell+d)$ *distinct* physical sites. Thus, with the accepted prescribed-pattern lower and upper entropy rates $h_-,h_+$,
+
+```math
+\Pr(E)\le O(\ell)\,
+2^{\,h_+d-h_-\min(n,\ell+d)+o(\ell)}.
+```
+
+For $\ell+d\le n$, its negative exponent is at least $(2h_--h_+)\ell$; for $\ell+d>n$, using $d\le n/2$ it is at least $(2h_--h_+)\ell/2$. For disjoint windows $d\ge\ell$, necessarily $\ell\le n/2$, and conditioning on the first window leaves fresh full blocks in the second after its $O(K)$ boundary allowance. Its probability is $O(\ell)2^{-h_-\ell+o(\ell)}$. Since $2h_--h_+>1/5$, all these cases imply the uniform bound $\Pr(E)\le2^{-\ell/16}$ for sufficiently long proper events. This uses the **actual one-word, wrapped distinct-site** accounting of accepted Entry 19.4, not two independent witnesses.
+For numerical cap failure, expose
+the first $B_{54}$ bits at a physical
+phase. If their address exceeds $54H_2$,
+the longer small-address event is
+already impossible. Otherwise the
+positive integer address at that
+prefix is fixed, so the next $b_5$
+bits must match its deterministic
+integer continuation. Fresh full
+blocks make the conditional probability
+at most $n^{-\gamma}$ for the event
+$A_{L_{\rm cap}}(j)\le54H_2$.
+Thus the mixed-collision and cap events
+have the same short event ceiling,
+while their long-event tail is
+exponentially small.
+
+The asymmetric local lemma controls
+all $O(n^2\log^2n)$ short collisions,
+all long proper collisions and the
+$n$ cap events simultaneously:
+the short dependency degrees are
+$O(n\,\mathrm{polylog}\,n)$, their
+neighbor-weight sum tends to zero,
+and the global long-event weights
+are summable. Its positive
+avoidance probability dominates
+the exponentially smaller
+G1 loss and dense-defect failure
+probabilities, so one sample satisfies
+(IATI-R8.13)–(IATI-R8.15).
+The fixed guards, nonunit patch and
+proper forest statements hold
+uniformly over the sampling family.
+Finally the bounded-height transport
+$3^m/2^a>1/54$ for logarithmic
+windows carries the all-phase
+forward cap failure to every
+mixed split at each longer proper
+length; monotonicity of the
+least positive forward address
+propagates it to larger lengths.
+
+**Boundary.** This is an eventual
+non-full-$D$ **legal/rational adversary**
+to the specified collection of
+coarse/local observations, not a
+countercycle or an all-G1 exclusion.
+Its all-proper injectivity does not
+supply numerical representatives
+below $H_2$. The exact-row supply
+problem remains: no unbounded
+sequence with the additional required
+approximation $B_2\ge b_5$ has
+been proved. The entire earlier
+fixed-$C$ construction and the
+$36\log n$ cap-failure cutoff are
+absorbed by this stronger statement.
+
+<a id="iati-r8-d"></a>
+
+### IATI-R8.D — Near-complete positive integer pieces without full-D admission
+
+**Status: Proved conditional.** **Bound Result.** Source: FUJI2/15 CAP6, FUJI2/16 CAP-IRP, and
+EIGER2/05 independent ACCEPT with the two-arc likelihood restriction.
+Use the original G1 coprime positive-$D$ upper-convergent rows
+$0<\tau=z/u-\log_2(3/2)\le u^{-2}$.
+Put $H_2=2+4/(2^\tau-1)$,
+$B_2=\lceil\log_2H_2\rceil$,
+$b_5=\lceil5\log_2n\rceil$,
+$L_{\rm cap}=\lceil\log_2(54H_2)\rceil+b_5$,
+$\ell=B_2-5$, and
+$K=8\lfloor\sqrt{\log_2n}\rfloor$.
+
+For every sufficiently late row there is **one** original
+legal primitive maximum-rooted height-two word with
+
+```math
+1/24-5/K<\delta_L<1/24,\quad
+N_{00}\ge u/200,\quad S_2=1,\ S_{\rm hi}=2,
+\tag{IATI-R8.D1}
+```
+
+its original G1 nonunit and bounded source guards,
+and every proper raw mixed-label injectivity test
+$r_j^{[a,b]}\ne r_k^{[a,b]}$ for $j\ne k$ and
+$b_5\le a+b<n$. On this same word
+
+```math
+A_{L_{\rm cap}}(j)>54H_2
+\quad\text{for all physical }j,
+\tag{IATI-R8.D2}
+```
+
+so the selected word is **certified non-full-$D$**.
+It retains the separately accepted proper pinned
+integer forests under their *for every forest,
+there exists its vector* quantifier.
+
+The word carries pairwise disjoint physical
+segments of length $\ell$, each with a **genuine
+positive integer parity itinerary**, whose union
+covers $u-o(u)$ actual odd phases and $u-o(u)$
+internal odd-to-odd edges. On each local integer
+path, with its original legal heights $L_t$,
+
+```math
+\boxed{
+\eta_t=2^{2-L_t}x_t\in\mathbb Z_{>0},\quad
+v_2(\eta_t)=2-L_t,\quad
+2^{1+a_t}\eta_{t+1}-3\eta_t=2^{2-L_t}.
+}
+\tag{IATI-R8.D3}
+```
+
+These are **physical dense-repayment coordinates**
+on finite paths, not the contracted forest
+coordinates of IA-R4.18.
+
+**Proof.** Every G1 zero gap is at most two.
+In a length-$\ell$ factor choose its first odd bit
+among its first three positions as center,
+at offset $a\in\{0,1,2\}$.
+The past is all zeros and the future length
+$b=\ell-a\ge B_2-7$.
+Toggling only the final future bit gives the two
+lifts of one class modulo $2^{b-1}$; the smaller
+positive representative is
+$\le2^{b-1}\le2^{B_2-6}<H_2/32$.
+A free G1 dimer at that last factor bit and
+a later free dimer outside the factor exchange
+one constant-weight selected orientation.
+For a block with $M$ free positions and selected
+count $k$, its cap-conditioned likelihood ratio is
+exactly bounded by
+$\binom Mk/\binom{M-2}{k-1}
+=M(M-1)/[k(M-k)]<12$.
+
+Partition the physical circle into cells of length
+$R_n=\ell+32K$ and place one such switch in a
+full free G1 type block inside each nonexceptional
+cell, with its chosen factor and compensator both
+inside that cell. As $K=o(B_2)$, the number of
+retained cells is
+$m=n/R_n+O(1)$; their factors are disjoint and
+$m\ell=n-o(n)$.
+Group each cell's affected original independent
+G1 block variables into one supervariable;
+the groups are disjoint and independent.
+
+The **correct likelihood lemma** is restricted to
+events depending on the union of at most **two
+contiguous cyclic physical arcs** of total length
+$L$. Such a union meets at most $L/R_n+O(1)$
+cap cells, so the event law is inflated by
+at most
+
+```math
+12^{L/R_n+O(1)}
+=2^{o(L)+O(1)}
+\tag{IATI-R8.D4}
+```
+
+relative to the unchanged G1 law.
+No such bound is asserted for arbitrary
+scattered $L$ sites. Entry-19 mixed-label
+collisions use one or two physical windows,
+and the all-phase long-cap events use one
+window, so these are exactly the needed
+event classes. The short-window strict
+probability exponent
+$\gamma=1+1/2000$ absorbs the bounded
+inflation; the fixed long-window exponent
+absorbs the $o(L)$ loss. With adjusted
+weights, the asymmetric local lemma
+still avoids **all** proper collisions
+and every all-phase cap event.
+
+Each cap cell changes the expected original
+normalized loss by $O(1/u)$; the total shift
+$O(1/B_2)=o(1/K)$ preserves G1's strict
+cost margin. The dense-$00$ expected count
+changes by $o(u)$. Independent-cell
+bounded differences give failure
+probabilities $\exp[-\Omega(u/\log^2n)]$
+and $\exp[-\Omega(u/\log n)]$, both smaller
+than the local-lemma avoidance probability.
+Thus all properties hold on **one** word.
+
+The least positive mixed representative
+realizes the entire finite two-sided
+parity word in positive integers.
+Height-two discrepancy gives at least
+$(u/n)\ell-3$ odd phases per chosen factor;
+hence the union covers $u-o(u)$.
+Removing at most one terminal edge per
+segment leaves $u-o(u)$ internal edges.
+The actual odd recurrence
+$2^{1+g_t}x_{t+1}-3x_t=1$,
+with $g_t=a_t+L_t-L_{t+1}$,
+yields (IATI-R8.D3) by exact scaling.
+The retained all-phase cap failure
+rules out cyclic full-$D$ admission of
+this selected legal/rational word. $\square$
+
+**Boundary:** local admission on $1-o(1)$
+odd phases and edges is insufficient for
+global cyclic integer admission. The
+omitted joins may remain false; no
+positive integer countercycle is claimed.
+
+<a id="iati-r8-e"></a>
+
+### IATI-R8.E — A separate signed root integer path below the rational orbit
+
+**Status: Proved conditional.** **Bound Result.** Source: FUJI2/15
+PR1, FUJI2/16 PR, EIGER2/05.
+There exists, on every sufficiently
+late original G1 row, a **possibly
+different G1 word** satisfying the same
+low-loss/nonunit/source and all-proper
+mixed-label predicates and the all-phase
+long-cap nonadmission certificate, with
+one genuine integer root path of length
+$B_2-O(K)$ strictly below **its own**
+positive rational cyclic orbit at every
+state. The scaled dense physical integer
+path is strictly below the **same word's**
+rational dense repayment profile at all
+its odd phases.
+
+**Proof.** The adopted mechanical
+root floor, $X_{0,\mathrm{mech}}>
+1/[6(2^\tau-1)]$, and
+$\delta_L<1/24$ give
+
+```math
+X_0>(23/144)/(2^\tau-1)>H_2/32
+```
+
+eventually. The G1 free-block density
+supplies a two-free-site dimer block
+with first site $p$ in
+$[B_2-20K,B_2-6]$.
+A constant-weight exchange controls
+the last bit of the root prefix of
+length $\ell=p+1=B_2-O(K)$.
+Choose the smaller dyadic lift:
+$y_0=A_\ell(0)\le2^{B_2-6}
+<H_2/32<X_0$.
+The single-block $<12$ likelihood
+bound and existing Entry-19 event
+class yield one sample retaining
+the other stated predicates.
+
+Both integer and rational trajectories
+follow exactly these first $\ell$
+parities, hence for $0\le j\le\ell$
+
+```math
+X_j-Y_j=(3^{o_j}/2^j)(X_0-y_0)>0.
+```
+
+At odd phases scale by $2^{2-L_t}$;
+this preserves strict inequality
+and gives the dense physical
+repayment recurrence. $\square$
+
+**Boundary:** no same-sample
+conjunction with IATI-R8.D's packed
+local paths is claimed. Signed
+local positivity does not establish
+the missing cyclic genealogy.
+
+<a id="iati-r8-f"></a>
+
+### IATI-R8.F — Sparse integer seam defects on the packed word
+
+**Status: Proved conditional.** **Bound Result.**
+Source: FUJI2/15 SEAM, FUJI2/16 SEAM C1–C3,
+EIGER2/05 and DENALI2/03 local algebra check.
+
+Order IATI-R8.D's **same** finite paths
+around the physical circle. For path $i$
+let $y_i$ be its positive integer
+odd center; $P_i$ its true future
+word of length $b_i$ with terminal
+integer $z_i$; and $S_i$ the intervening
+physical seam of length $d_i$ to
+center $y_{i+1}$. Put
+$v_i=s(P_i)$, $s_i=s(S_i)$ and define
+
+```math
+J_i=2^{d_i}y_{i+1}
+-3^{s_i}z_i-C(S_i).
+\tag{IATI-R8.F1}
+```
+
+Then exact affine composition, with
+$C(P_iS_i)=3^{s_i}C(P_i)
++2^{b_i}C(S_i)$, gives
+
+```math
+\begin{aligned}
+2^{b_i+d_i}y_{i+1}
+&=3^{v_i+s_i}y_i+C(P_iS_i)+2^{b_i}J_i,\\
+D y_c&=\rho_c(w)+\sum_iW_iJ_i,
+\end{aligned}
+\tag{IATI-R8.F2}
+```
+
+where $W_i>0$ are dyadic/ternary
+products and units modulo $D$.
+Hence
+$\rho_c(w)+\sum_iW_iJ_i\equiv0\pmod D$.
+This is the original one-lap
+obstruction in assigned-local-path
+coordinates, **not** a second
+independent cost or full-D criterion.
+
+The center integers satisfy
+$y_i<H_2/32$, and every local
+future has $b_i\ge B_2-7$.
+Eventually $4(B_2-7)>L_{\rm cap}$.
+If four consecutive $J_i$ were zero,
+those local paths would glue into
+one actual positive integer itinerary
+of length greater than $L_{\rm cap}$,
+contradicting the all-phase cap failure.
+Thus no four consecutive seams vanish,
+and
+
+```math
+\#\{i:J_i\ne0\}\ge m/4
+=\Omega(n/B_2).
+\tag{IATI-R8.F3}
+```
+
+
+Let $A(S_i)$ denote the forward
+parity-cylinder address of its seam
+modulo $2^{d_i}$, and $B_3(S_i)$
+the terminal backward ternary residue
+modulo $3^{s_i}$. Reducing the same
+defect $J_i$ modulo those powers gives
+
+```math
+\begin{aligned}
+\min(d_i,v_2(J_i))
+&=\min(d_i,v_2(z_i-A(S_i))),\\
+\min(s_i,v_3(J_i))
+&=\min(s_i,v_3(y_{i+1}-B_3(S_i))).
+\end{aligned}
+\tag{IATI-R8.F4}
+```
+
+The first short dyadic valuation is
+the first wrong seam parity index.
+Full dyadic depth means that the
+left integer follows every seam
+parity bit. Full ternary depth means
+the right integer admits an integral
+backward lift. If both depths hold
+but $J_i\ne0$, the failed join
+is a **numerical value mismatch**
+between valid one-sided lifts,
+not necessarily a wrong bit.
+
+**Proof.** The first equation of
+(IATI-R8.F2) follows from the
+definition of $J_i$ and the exact
+future path relation
+$2^{b_i}z_i=3^{v_i}y_i+C(P_i)$.
+Iterate around one circle for the
+second. All vanishing $J_i$ would
+make a single cyclic integer orbit.
+Four consecutive vanishings are
+already excluded by the length
+estimate above. For (IATI-R8.F4),
+use $3^{s_i}A(S_i)+C(S_i)
+\equiv0\pmod{2^{d_i}}$ and
+$2^{d_i}B_3(S_i)-C(S_i)
+\equiv0\pmod{3^{s_i}}$,
+then cancel the appropriate
+prime-power units. $\square$
+
+**Boundary:** these are exact
+local integer genealogy failures
+on a certified non-full-$D$ word.
+The congruence supplies no proved
+cross-seam sign, occupancy or
+same-budget contradiction. The
+free ambient box count is not
+included; neither residue surjectivity
+nor a universal method ceiling follows.
+
 
 ## Open boundary
 
