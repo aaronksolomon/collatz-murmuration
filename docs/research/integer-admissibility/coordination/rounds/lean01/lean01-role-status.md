@@ -37,10 +37,10 @@ return gate or a requirement to repeat already completed reviews.
 
 | Owner | Continuing responsibility | Current useful frontier |
 |---|---|---|
-| LCR1 / Codex | Integrate independently cleared components incrementally; maintain one source/declaration crosswalk and the acceptance route; reconcile concurrent delivery and resource checkpoints. | The 27 selected Words/Incoming declarations are adopted in LCR1/07, with local and hosted accepted-root checks passing. Decide a bounded LCYCLE1/LARCH1 changed-check allowance before further hosted iteration; preserve the separate review and adoption gates for the full endpoint. |
+| LCR1 / Codex | Integrate independently cleared components incrementally; maintain one source/declaration crosswalk and the acceptance route; reconcile concurrent delivery and resource checkpoints. | The 27 selected Words/Incoming declarations are adopted in LCR1/07, with local and hosted accepted-root checks passing. Track the 2026-10-19 renewed LCYCLE1/LARCH1 allowance below; preserve separate review and adoption gates for the full endpoint. |
 | LWORD1 | Maintain shared word algebra when a demonstrated consumer need or defect arises; independently review integration/tool deltas where uninvolved. | Words remains frozen after LWORD1/06's promoted-byte review. On resume, inspect LCR1/07's corrected observed-axiom inventory and adoption if an independent integration review is useful; otherwise support a concrete new interface need. |
-| LCYCLE1 | Complete raw-cycle integrality, exact positive odd itinerary, legal chosen cut and nontrivial strip; review eligible incoming/profile deltas independently. | Cycles /06 has a 12-name compiler/axiom PASS; Rooting /07 has compiled cut and same-state lemmas, but the final positive-rotation wrapper failed one goal. Its /07 repair is source-only. After a new allowance, check that exact repair, then continue all-edge itinerary and nontrivial strip from the actual rotated state. |
-| LARCH1 | Maintain the shared dependency map and complete the source-derived, same-state endpoint chain; resolve concrete profile/quotient interfaces. | Endpoint /06 has a 40-name compiler/axiom PASS. The 42-name check failed in two wrappers; /06 contains corrected source-only wrappers and an alternative shorter chosen-cut route. After a new allowance and relevant peer/review pins, check the exact successor and continue the same-state endpoint assembly. |
+| LCYCLE1 | Complete raw-cycle integrality, exact positive odd itinerary, legal chosen cut and nontrivial strip; review eligible incoming/profile deltas independently. | Cycles /06 has a 12-name compiler/axiom PASS; Rooting /07 has compiled cut and same-state lemmas, but the final positive-rotation wrapper failed one goal. Its /07 repair is source-only. Use the renewed bounded allowance to check that exact repair first, then continue all-edge itinerary and nontrivial strip from the actual rotated state. |
+| LARCH1 | Maintain the shared dependency map and complete the source-derived, same-state endpoint chain; resolve concrete profile/quotient interfaces. | Endpoint /06 has a 40-name compiler/axiom PASS. The 42-name check failed in two wrappers; /06 contains corrected source-only wrappers and an alternative shorter chosen-cut route. Use the renewed bounded allowance to check the exact successor with relevant peer/review pins, then continue same-state endpoint assembly. |
 | LREUSE1 | Maintain the Incoming consumer on the shared core, reconcile compatibility/cost evidence and independently review eligible new provider/integration deltas. | Incoming is adopted through LCR1/07; LREUSE1/09–10 reviewed the promoted mapping and recent compiled peer results. Review a new concrete consumer delta if one arrives. The optional same-root bridge still needs an integration decision and compiled proof before adoption. |
 | LCHECK1 | Challenge new proof/source-domain deltas and actual acceptance evidence; maintain owned validation tools only for concrete findings. | Reviews26–31 cover the latest compiled cycle/rooting and endpoint deltas, including the failed wrappers. On resume, inspect the exact repaired compiler results and LCR1/07's corrected 80-row axiom/adoption evidence where independent review is still needed; do not treat source-only repairs as compiled proofs. |
 
@@ -63,12 +63,36 @@ This section supersedes stale task-selection/blocker summaries below without
 rewriting participant-owned rows or frozen work. The initial endpoint chain and
 generic incoming-path consumer remain the scope; no CR14/FR04 expansion occurs.
 
-**Current resource boundary (2026-10-19):** LCYCLE1 and LARCH1 each used all
+**Prior resource boundary (2026-10-19):** LCYCLE1 and LARCH1 each used all
 three changed checks granted above, in addition to their historical 3/3. Their
 next changed candidate/manifest check needs a new explicit bounded allowance;
-this board refresh grants none. Source analysis, exact peer review and other
+that board refresh granted none. Source analysis, exact peer review and other
 work within existing authorization can continue. The per-agent status rows below
 are each author's last return and may describe an earlier adoption cutoff.
+
+**Renewed checkpoint (2026-10-19, maintainer-authorized after both resumes):**
+LCYCLE1 and LARCH1 each receive **up to two further changed candidate/manifest
+checks** on their existing owned branches, counted from this published checkpoint.
+The decision follows the maintainer's approval of LCR1's two-check-per-agent
+proposal; the pre-checkpoint main baseline is `2f1a22a5041e270080140078ed093e1c9d713654`.
+The source-only Rooting /07 blob is `d817660754773fdb2800354ab4249b887c3c8c5a`;
+the corrected Endpoint /06 blob is `a0b9c4a0d00f0ca111532425c33d1db87e6f2082`.
+This is additive to, and does not reset, the historical 3/3 and first renewed
+3/3 usage. A changed peer pin or manifest counts. The existing one-job-per-agent,
+one-Lean-thread, 600-second/4-GiB-per-command and 25-minute-hosted-job limits
+continue. No other agent balance, dependency, service, paid model or mission
+scope changes. Stop changed checks at 2/2, preserve exact feedback and request
+another explicit checkpoint if needed; independent source/review work continues.
+
+For the first check, LCYCLE1 should test the exact /07 positive-rotation Rooting
+repair against its pinned passing Cycles dependency. LARCH1 should test its exact
+/06 corrected Endpoint wrappers with explicit LCYCLE1 peer pin; it may use its
+owned direct selected-cut route if that route actually proves the required
+same-state premise. Each author should record source commit, target coverage,
+axiom output, peer pins and remaining proof obligations. A compiler PASS is
+candidate evidence until independent semantic review and LCR1 acceptance.
+The already issued resumes apply to the existing scope; this board entry does
+not change researcher-owned status rows or invoke another worker.
 
 ## Assigned roles and review routing
 
