@@ -2,9 +2,9 @@
 
 **Status: Proved conditional in independently reviewed ORCA15/03 source; newly edited destination text still requires a separate noncoauthor review. Not adopted.** **Bound Result.**
 
-**Canonical destination:** New result after AOP-R61 in \`docs/research/integer-admissibility/direct-exclusion/actual-orbit-packing/results/AOP-integrality-results.md\`. Codex assigns stable ID and applies reviewed canonical text.
+**Canonical destination:** New result after AOP-R61 in `docs/research/integer-admissibility/direct-exclusion/actual-orbit-packing/results/AOP-integrality-results.md`. Codex assigns stable ID and applies reviewed canonical text.
 
-**Exact source and reviews:** ORCA15/03 §§1, 4.1–4.3, blob \`42b731be09fd45411b01840ce495c22b26972196\`; complete \`arithmetic_routes_slope_precision.md\`, blob \`ec77946934c4f57c163e8315427e46d5d9fcfc36\`, independently ACCEPTED in \`product_geometry_arithmetic_review.md\` (blob \`c0cfcf1687b33dd83312f8d35e6e9a9b84b30a17\`, source §§1–8) and \`continuation-slope9-review.md\` (blob \`bd814dbdb376bb0bfee4ce73ff179041ead94307\`, §9). Assembly §§4–7 separately ACCEPTED in \`continuation-assembly47-review.md\`, blob \`c2a8c8d2f93fac022774f5248eb98f0742c317f1\`. Strongest adopted prior AOP-R55/R56/R60 and ORCA15/02 PD1. Finite product digits in prior BISON/BOBCAT sources do not supply this whole fixed-outside statement.
+**Exact source and reviews:** ORCA15/03 §§1, 4.1–4.3, blob `42b731be09fd45411b01840ce495c22b26972196`; complete `arithmetic_routes_slope_precision.md`, blob `ec77946934c4f57c163e8315427e46d5d9fcfc36`, independently ACCEPTED in `product_geometry_arithmetic_review.md` (blob `c0cfcf1687b33dd83312f8d35e6e9a9b84b30a17`, source §§1–8) and `continuation-slope9-review.md` (blob `bd814dbdb376bb0bfee4ce73ff179041ead94307`, §9). Assembly §§4–7 separately ACCEPTED in `continuation-assembly47-review.md`, blob `c2a8c8d2f93fac022774f5248eb98f0742c317f1`. Strongest adopted prior AOP-R55/R56/R60 and ORCA15/02 PD1. Finite product digits in prior BISON/BOBCAT sources do not supply this whole fixed-outside statement.
 
 ## Statement: global order and automatic finite precision
 
