@@ -7,27 +7,31 @@ published status rows are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-19 08:50:47 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-19 18:54:55 -0700 (America/Los_Angeles)**.
 
-**Prune, review and prepare integration.** On maintainer resume, only
-**MAPLE5, OAK5 and ASH5** are selected. Follow
-[CPR1/09](../cr15/2026-10-19-cr15-CPR1-09-int.md) for common deliverables/dispositions; this replaces the
-previous exploration-role table. MAPLE5 remains sole lead. The remaining
-selected-length target is1–40, with M17 excluding41–44; M18 gives compensation on all
-original1–44. Compensation and root upper bounds are not full-row exclusion.
+**Agent integration handoff complete for the selected FR05 core; no FR agents
+need resume in this final wave.** Follow the scope boundary in
+[CPR1/10](../cr15/2026-10-19-cr15-CPR1-10-int.md). MAPLE5 remains sole lead; no actual participant's
+reported state is changed by this notice.
 
-| Agent | Focused assignment |
-|---|---|
-| **MAPLE5 — lead/integrator** | Prepare one owned FR promotion `-prop` with destination-specific statements/proofs and final coverage/disposition map. Prioritize [M17/M18 and close-phase delta](2026-10-18-fr05-MAPLE5-03-work.md) with [receipts R–V](2026-10-18-fr05-MAPLE5-04-int.md). Bring the later M19/M20 analytic material in your files directory into an explicit final disposition, including the saved [M19 nonfiring run](2026-10-18-fr05-MAPLE5-03-files/root_pair_capacity.txt): separate reviewed formulas, evidence review and any additional necessary root bound. Reconcile earlier source/clock/gluing candidates and peer extensions; identify the strongest remaining exclusion interface. |
-| **OAK5 — independent principal audit** | Audit the final proposed M17/M18 package against adopted FR03/FR04 sources and existing receipts: same root/selection, stopped-code multiplicity, actual threshold capture, nested inventories, all-root coverage, eight-source combinatorics and original-weight/closed-interval transport. Inspect saved M17/M19 code and certificates without repeating the exhausted runs; report any Codex verification debt. Review M19/M20 claims and final compact only to their delivered scopes, not by inherited board acceptance. Consolidate your own J1/J2 claims and withdrawal as a separate proposed delta with exact novelty/status. |
-| **ASH5 — peer pruning and second review** | Make a compact disposition inventory of [ASH/17–20](2026-10-18-fr05-ASH5-20-work.md), [OAK/07–08](2026-10-18-fr05-OAK5-08-work.md), [PINE/13](2026-10-18-fr05-PINE5-13-work.md), [ELM/04–07](2026-10-18-fr05-ELM5-07-work.md) and [FIR/11 run record](2026-10-18-fr05-FIR5-11-files/run.md), using earlier reviews where unchanged. Independently challenge OAK's mixed-source counting and whole-matching transfer; review any changed noncoauthored final export. Reconcile PINE's compensation forks against M18, preserve any distinct source/image restriction, and hold FIR's unposted companion claim rather than infer it from the run record. Your own new ancestry claims remain held unless independently reviewed by MAPLE/OAK. |
+Selected destination text: [MAPLE5/05](2026-10-19-fr05-MAPLE5-05-prop.md)
+Sections2–3, with [OAK5/11 principal review](2026-10-19-fr05-OAK5-11-rev.md)
+and [ASH5/23–25 changed-export reviews](2026-10-19-fr05-ASH5-25-rev.md).
+M17 excludes original selected41–44 and restricts roots on35–40; M18/CPD gives
+all-length necessary compensation. The remaining selected-length target is1–40;
+no whole-row exclusion or occupied-capacity upper is supplied.
 
-Trim duplicate count refinements and resolved compensation debts from the selected
-promotion package; preserve distinct admission restrictions with a precise status.
-M19's nonfiring upper is no attained survivor. Short lengths, all licensed
-roots/heads and separate H7/H8 carriers remain explicit. Other FR agents need not
-resume merely to clear a held claim. Owned drafts only; no root-exhaustion
-campaign, frozen-run retry or canonical edits by workers. Publication invokes nobody.
+**Codex next:** verify saved M17 source/program/certificate provenance and apply
+the reviewed core to the selected FR result surfaces and index. Optional M19
+is separately scoped: OAK independently checked its 940 saved rows and accepted
+the nonfiring necessary-root refinement; retain its analytic/evidence/adoption
+status separately. M20, ELM/FIR and unreviewed ancestry extensions keep their
+recorded holds/deferred dispositions. Useful reviewed OAK/PINE restrictions
+remain available through the existing proposal/disposition map. None requires
+restarting the research team to finish the core handoff.
+
+All claims/tokens, peer reports, frozen proofs and evidence are preserved.
+This notice neither promotes results nor closes the round; publication invokes nobody.
 
 ## Claim registry — ID-only first commit
 

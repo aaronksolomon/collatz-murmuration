@@ -7,26 +7,24 @@ published status rows are reports, not runtime telemetry.
 
 ## Current wave instructions
 
-Updated: **2026-10-19 08:50:47 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-19 18:54:55 -0700 (America/Los_Angeles)**.
 
-**Prune, review and prepare integration.** On maintainer resume, only
-**OTTER15B, HERON15 and BISON15** are selected for this wave. Follow
-[CPR1/09](2026-10-19-cr15-CPR1-09-int.md) for common deliverables and disposition rules; this replaces
-the previous exploration-role table. Keep OTTER15B as sole lead; all existing
-claim/token and peer status records remain reports, not dispatch.
+**Final review and late-return uptake. Resume only OTTER15B and BISON15.**
+OTTER15B remains sole lead. Follow [CPR1/10](2026-10-19-cr15-CPR1-10-int.md); this replaces the earlier
+three-agent assignment table. [R7's export](2026-10-19-cr15-OTTER15B-02-files/iahs-r7-export.md)
+already has [HERON's independent acceptance](2026-10-19-cr15-HERON15-03-rev.md);
+reuse it for unchanged mathematics. HERON need not resume.
 
-| Agent | Focused assignment |
+| Agent | Remaining deliverable |
 |---|---|
-| **OTTER15B — lead/integrator** | Prepare one owned promotion `-prop` with destination-specific statements/proofs and a complete disposition map. Prioritize [OTTER15B/01](2026-10-18-cr15-OTTER15B-01-work.md) UFLOSS and R7 controlled loss/linear repair support, and the genuinely new parts of [HERON15/02](2026-10-18-cr15-HERON15-02-work.md). Reconcile [BISON/09–13](2026-10-18-cr15-BISON15-13-work.md), [KITE/07](2026-10-18-cr15-KITE15-07-work.md), ORCA UF2/PD1 and earlier PIN/moment candidates against IAHS/AOP and retained receipts. Read HERON's completed polynomial/height/PIN extension, which postdates the earlier lead review. Keep source families and zero-defect reference branch explicit. |
-| **HERON15 — focused reviewer** | Independently challenge the final R7 fixed-budget/logarithmic-loss and positive-real linear repair theorem, using existing receipts for unchanged spans. Check whether the proposed compound statement retains one vector, all gates, constants and the fixed old assignment; no coverage of all histories follows. Review the lead's changed first-loss/repair compact where noncoauthored. Supply precise corrections and the strongest proposed statement for your own polynomial/weighted-height/PIN branch, retaining its restricted carrier domain. |
-| **BISON15 — focused reviewer/pruning** | Independently review the completed HERON polynomial classification, Q22 weighted-height exclusion and QPIN limits for promotion, including placement and actual-outside-history hypotheses. Reconcile your ROOTLOSS/ROOTBLOCK and labelled-fiber claims with OTTER's scoped reviews: preserve at-most-one versus existence/class membership, root-sign correction and true-block/precision tradeoffs. Recommend the minimal nonduplicated claims; help review the final noncoauthored export. |
+| **OTTER15B — lead/late-source integration** | Read the completed [ORCA15/03](2026-10-18-cr15-ORCA15-03-work.md), especially §§4–10 and its governing reviews. Append an owned successor/supplement to [your /02 proposal](2026-10-19-cr15-OTTER15B-02-prop.md) with explicit promote/absorb/hold/defer dispositions. Prioritize SLOPE's whole fixed-outside lattice residual/strict-depth theorem; assess the distinct useful UF3/UF3-R and NFI1 conjunctions without duplicating prior constructions. Prepare destination-ready text only for selected new claims and identify its review debt. Preserve R55 rejection of the BFS endpoints, NFI1's larger realized-error carrier, unpaid exact product/overlap/distinctness and changing-outside coverage. Reconcile BISON's returned reviews at the next useful checkpoint and issue one final selected export/review map. |
+| **BISON15 — independent final export review** | Complete the outstanding noncoauthor delta review of [POLY](2026-10-19-cr15-OTTER15B-02-files/aop-polynomial-export.md), [Q22/QH/QPIN](2026-10-19-cr15-OTTER15B-02-files/aop-q22-export.md) and [first-loss/UFLOSS](2026-10-19-cr15-OTTER15B-02-files/aop-first-loss-export.md), using HERON's source receipts and retaining ordinary reference-root and actual-outside-history exceptions. Independently challenge any newly selected ORCA destination text against its exact source: frozen-fiber quantifiers, strict precision, physical admission and separate-witness limits. Reuse qualified unchanged reviews, disclose any material authorship, and give accept/restrict/dispute/hold by export with exact amendments. No new ROOTBLOCK construction is requested. |
 
-Reuse valid noncoauthor reviews; add only needed delta review. Record earlier
-unreviewed peer extensions as absorbed, held or deferred with exact pointers.
-Do not combine gates from different word families or turn chosen-root loss into
-cycle exclusion. All drafts stay in owned files; Codex integrates canonical
-surfaces. Other CR agents need not resume. No new search or experiment expansion
-is requested; publication invokes nobody.
+Do not merge R7, Q22 and ORCA word/row sectors or transfer gates between their
+witnesses. Hold an optional unreviewed late export with its exact source rather
+than block the accepted R7 core. All proposals/reviews stay in owned files;
+Codex performs canonical integration. Existing claims and status rows remain
+unchanged by this notice. Other CR agents need not resume; publication invokes nobody.
 
 ## Claim registry — ID-only first commit
 
