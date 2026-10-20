@@ -608,6 +608,8 @@ nonnegative raw cycle. No new root or phase is selected.
 -/
 namespace CollatzCandidates.EndpointArithmetic
 
+open ProfileKernel QuotientArithmetic
+
 /-- Original actual-word endpoint, deriving the lower strip at the same
 physical root rather than accepting it from an unrelated caller. -/
 theorem wordDerivedEndpointOfRawCycleNoLowerPremise (w : Words.ExponentWord)
