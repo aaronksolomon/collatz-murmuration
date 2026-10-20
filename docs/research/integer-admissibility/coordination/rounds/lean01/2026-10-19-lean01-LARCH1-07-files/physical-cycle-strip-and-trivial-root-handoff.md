@@ -282,3 +282,62 @@ physical c.root is nonunit** under positive-letter conditions, allowing
 the strict upper-strip bound and the later Rooting maximum-cut consumer
 to act on the same original `c`. This is source-derived conditional
 strengthening, not an exclusion theorem or external novelty claim.
+
+---
+
+## T5 — exact nontrivial word guard for a positive-root raw cycle
+
+Assume a **nonempty** actual `c : Cycles.RawCycle w`, its supplied
+physical integer root satisfies `1 ≤ c.root`, and every exponent letter
+is strictly positive. Then the source-level P2/C1 and T3 proofs imply
+
+\[
+\boxed{\quad 1<c.root\quad\Longleftrightarrow\quad
+w\ne\operatorname{List.replicate}(|w|,2).\quad}
+\]
+
+**Right-to-left:** If `c.root = 1`, T3 proves that the actual closed
+path's entire exponent word is literally `List.replicate w.length 2`.
+Thus `w` not equal to that list and `c.root ≥ 1` force `c.root > 1`.
+
+**Left-to-right:** If `c.root > 1`, P2/C1 applies to the same nonempty
+actual closed path and gives `E(w) < 2*|w|`. For
+`w = List.replicate w.length 2`, elementary sum induction yields
+`E(w) = 2*|w|`, contradicting the strict inequality. This direction
+does not even require the positive-letter premise; it uses the actual
+positive nonunit state, not a divisor-only cycle representation.
+
+All guards are essential: empty `w` permits root 2 but is the length-0
+replicate of 2; `[0,0,3,4]` permits root 1 and a non-all-2 word when
+letter positivity is absent; negative-root cycles are outside the
+positive-root condition. The repeated trivial word `[2,2]` at root 1
+has both sides false, regardless of its displayed word length versus
+least period. No 'nontrivial means length > 1' shortcut appears.
+
+**Endpoint consequence (future, conditional until Lean checks):** After
+LCYCLE1 proves P1/P2/C1 and T2/T3, the same-root physical chosen-cut
+Endpoint consumer needs only the original literal
+`RawCycle w`, `w ≠ []`, `1 ≤ c.root`, positive original letters and
+`w ≠ List.replicate w.length 2` to derive the full strict source strip.
+The lower strip is already compiler-PASS in LARCH1/06; the upper strip
+follows from T5 and P2/C1. The compiler-unchecked
+`chosenCutEndpointViaLegalRotationNoLowerPremise` then supplies its own
+actual maximizing split `s`, original chronological prefix state `y`,
+rotated `c'`, `X = c'.root.toNat`, and the legal height/reduced endpoint.
+Neither the nonunit-root test nor the selected cut creates a second
+independent cycle or changes a source exponent word.
+
+Proposed signature for independent LCYCLE1 formalization (source-only):
+
+```lean
+theorem RawCycle.nonunit_root_iff_not_all_two
+    {w : Words.ExponentWord} (c : RawCycle w)
+    (hw : w ≠ []) (hroot : 1 ≤ c.root)
+    (hletters : ∀ e, e ∈ w → 1 ≤ e) :
+    1 < c.root ↔ w ≠ List.replicate w.length 2
+```
+
+This is a formal interface for an already scoped CC-R7a/trivial-orbit
+fact, not an accepted Lean proof or a new exclusion theorem. LCYCLE1
+retains ownership of the raw Path code; LCHECK1 must independently
+review the eventual implementation because LARCH1 supplied the route.
