@@ -75,3 +75,77 @@ theorem RawCycle.upper_strip_of_nonunit_root {w : Words.ExponentWord}
 The strict physical root must remain the **same path root**; if a nontrivial source has a distinct nonunit physical phase, reroot using \`RawCycle.rotateAt\` with its genuine prefix path and intermediate state. Do not select an unrelated integer or claim that the maximizing walk phase equals the numerical state maximum/minimum.
 
 Once C1 is compiled, the LARCH1 complete endpoint draft \`chosenCutEndpointViaLegalRotationNoLowerPremise\` can use \`c.root>1\` instead of caller \`hhi\`, and the already checked lower-strip theorem supplies \`hlo\`. It still requires positive letters and later source-to-RawCycle/exact itinerary and accepted-root closure/replay. This is a simplification of the existing CC-R7a proof route, not Collatz cycle exclusion or externally novel mathematics.
+
+
+## C3 — nonunit *physical phase* even if the original root is one
+
+C1 requires a nonunit root of the particular cycle representation. Its strict
+upper-strip consequence is actually invariant under the **literal rotation**,
+so a separate, real nonunit phase of the same original cycle suffices.
+
+Define the *typed domain predicate* (proposal, not an installed Lean definition)
+
+\`\`\`lean
+def HasNonunitPhysicalPhase {w : Words.ExponentWord}
+    (c : Cycles.RawCycle w) : Prop :=
+  ∃ (s : Nat) (hs : s < w.length)
+    (y : Int) (c' : Cycles.RawCycle (w.rotate s)),
+      Cycles.Path (w.take s) c.root y ∧ c'.root = y ∧ 1 < y
+\`\`\`
+
+No existential cycle/root is unrelated to \`c\`: the prefix \`Path\` is
+required, the rotated word is **literally** \`w.rotate s\`, and the rotated
+closed cycle's physical root is exactly that original path state \`y\`.
+The predicate is not automatically true of an arbitrary signed cycle.
+
+**C3 theorem.** If \`1≤c.root\` and \`HasNonunitPhysicalPhase c\`, then
+
+\[
+|w|<E(w)<2|w|.
+\]
+
+**Proof.** Unpack the actual \`s<w.length\`, physical \`y\`, rotated
+\`c':RawCycle(w.rotate s)\`, prefix path and root equality. As
+\`1<y=c'.root\` and \`s<w.length\`, the rotated word is nonempty,
+using the already compiled \`rotatedWordLength\`. Apply C1 to **this
+actual c'**: \`E(w.rotate s)<2*|w.rotate s|\`. The independently compiled
+\`rotatedTotalExponent\` and \`rotatedWordLength\` for that same \`s\`
+transport the strict inequality to \`E(w)<2|w|\`.
+The supplied \`c.root≥1\` is nonnegative, and \`s<w.length\` proves
+\`w≠[]\`; use the compiled
+\`rawCycleLowerStripOfNonnegativeRoot c\` to get \`|w|<E(w)\`.
+No duplicate path, state, or root is constructed, and no odd-vertex
+theorem is imported.
+
+**Endpoint interface corollary (conditional on future checked C1/C3).**
+Suppose the same original \`c\` has \`c.root≥1\`, positive exponent
+letters and \`HasNonunitPhysicalPhase c\`. C3 supplies **both original
+strip inequalities**. Call the LARCH1/07 proposed
+\`chosenCutEndpointViaLegalRotationNoLowerPremise\` using C3's
+upper inequality and the original \`c\`. That theorem invokes
+\`Rooting.rawCycle_exists_legal_rotation c\` to obtain a **possibly
+different** maximum-walk index \`s_max\`, actual state \`y_max\`,
+rotated \`c_max\` and \`X=c_max.root.toNat\`. The first witness \`s\`
+proves nontriviality/strip; it is **not falsely identified** with the
+maximum phase \`s_max\`. The endpoint's returned \`s_max,y_max,c_max,X\`
+remain one actual physical witness chain from the supplied \`c\`.
+
+This removes even the externally supplied original upper strip from the
+eventual nontrivial-source endpoint. The missing source-to-raw proof must
+still establish the *actual nonunit phase* predicate and the required
+positive exponent letters/physical state; neither generic RawCycle nor
+a rational or divisor-only certificate supplies those facts.
+
+The zero-exponent example \`1→4→13→5→1\` with
+\`w=[0,0,3,4]\` illustrates the distinction: original root 1 is
+allowed by C3 (there is a genuine rotated phase at state 4), while
+C1 cannot be applied directly at original root 1. The repeated trivial
+positive word \`[2,2]\` at root 1 lacks any nonunit physical phase and
+correctly remains outside C3. Negative raw cycles fail the positive
+initial-root guard.
+
+**LCYCLE1 owner option:** formalize C1 first on the actual \`Cycles.Path\`,
+then either expose C3 as an LCYCLE1 cycle-domain theorem or let LARCH1
+prove the narrow rotation transfer using its already compiled
+word invariances, with ownership handoff recorded if it changes a
+peer component. LCHECK1 must review the resulting actual proof bytes.
