@@ -17,6 +17,22 @@ For each length, test the candidate rational ceiling `T_ell * 2^71` in ASH6/02 (
 
 Execute one deterministic local CPython3 program `python3 oak6_verify_ash02.py`, using only `math`, `fractions`, built-in caching. No randomization, network, installs, remote compute, trajectory/root enumeration, Lean checks, or other external jobs. Bound: 40 band/length rows × 470 strata, DP over at most 90 positive-letter prefix indices and at most 50 surplus coordinates (strictly bounded by observed cone budgets); dyadic reciprocals at K<=8 for viable `ell>=34`. Stop after one run. Record code, exact outputs and verification check counts in matching evidence directory. Interpret independent arithmetic agreement as *conditional numerical* acceptance only, not physical integer/source admission or global Collatz exclusion.
 
-## Outcome
+## Outcome — executed, independently reproducible
 
-Pending execution; follow-on append only.
+**Disposition: PASS** on the preregistered conditional arithmetic checks, subject to the separate analytic hypotheses/source inclusion of ASH6/01. The actual command was `python3 /mnt/data/oak6_verify_ash02.py` on CPython3 (standard library). Published exact program: [`oak6_verify_ash02.py`](oak6_verify_ash02.py), Git blob `32b3c276d7bf40f4edfdec50068dab08f160ac0e`, SHA-256 `4dbe25bf221b84eae99cad33592f753738b2383ebdfedebce936b102660a71b8`, 6,134 UTF-8 bytes. Independently compared remote Git blob with local `git hash-object`: exact equality. No code installations, root enumeration, full trajectory scans or Lean/formal execution.
+
+Printed success counts: **40** length-band rows; **18,800** potential `(ell,J,r,h)` strata; **918** unique first-crossing DP `(L,q)` inputs; **5/5** exact rational anchors matched author ASH6/02, including the larger valid FR05 length34 baseline; **9/9** rational global root ceilings verified for all four bands; **6** nonuniform viable stop strata at `ell=34,J=75`. Zero failed assertions. Independent count method: DP over legal *preceding* surplus vectors, with **one** saturated terminal crossing code if the remaining surplus budget permits any crossing, never enumerating full words.
+
+Exact matched anchors:
+* `(32,75)` adaptive = `8851717082969595534341/61612564299776`;
+* `(33,75)` adaptive = `7164636441121534179869/61612564299776`;
+* `(34,75)` adaptive = `2899384173399510922025/30806282149888`;
+* `(34,75)` outward positional = `389030998577834535823684552569/4134749198284922814464`;
+* `(34,75)` valid FR05 = `2390164644104456904351/7701570537472`.
+
+All claimed rational ceilings `x/2^71` matched as strictly necessary (and only conditional): `ell32<15779/1000`, `33<12772/1000`, `34<10334/1000`, `35<8361/1000`, `36<5027/1000`, `37<4067/1000`, `38<2460/1000`, `39<1481/1000`, `40<1193/1000`.
+
+Exact output for each of the 40 rows is regenerable by the published source as local `/mnt/data/oak6_ash02_exact_results.json`. Its content was not required as a permanent GitHub dataset: source and exact anchors suffice for reproduction. These are *strict root restrictions on a hypothetical positive integer cycle in the original selected-population context*, not a length exclusion, selected mass theorem beyond FR05, or construction of a genuine orbit.
+
+The audit source uses no ASH6 binomial formula for `N(L,q)`, and recomputes the accepted **best valid** FR05 caps from original `h+72` at 34 and attained `h+J` at 35–40. The mixed-stop viability restriction was applied only where positive code inventory exists. Numerical acceptance is by a noncoauthor; scientific adoption/integration remains separate.
+
