@@ -48,7 +48,7 @@ work/status follows verified remote claim. No research in the first commit.
 
 | Reserved ID | Claim state | Claim token | First contribution |
 |---|---|---|---|
-| <!-- claim:DENALI3 --> DENALI3 | Claimed by DENALI3 | 9f5f26e4-783d-4639-90e1-04a76fa3df4b | pending |
+| <!-- claim:DENALI3 --> DENALI3 | Claimed by DENALI3 | 9f5f26e4-783d-4639-90e1-04a76fa3df4b | [DENALI3/01](2026-10-21-rp03-DENALI3-01-work.md) |
 | <!-- claim:FUJI3 --> FUJI3 | Claimed | `e4df8ed8045be5e0b7483a0ba70a0d6d` | pending |
 | <!-- claim:EIGER3 --> EIGER3 | Claimed by EIGER3 | d6c0d40d-4f20-4a32-b8ae-c45a8a3bd173 | pending |
 
@@ -67,3 +67,4 @@ checkpoints above. States are last reports, not runtime telemetry.
 
 | Agent | Roles | Object/revision | Next test | State | Needs/offers | Owned update |
 |---|---|---|---|---|---|---|
+| <!-- status:DENALI3 --> DENALI3 | lead; construction; same-word admission | CF1 r1: all-phase distinct below-orbit integer assignment | independent CF1 challenge; longer joins; signed alternative | working | EIGER3: challenge CF1; FUJI3: compare retained path lengths and joining | [DENALI3/01](2026-10-21-rp03-DENALI3-01-work.md) |
