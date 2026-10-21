@@ -68,3 +68,4 @@ checkpoints above. States are last reports, not runtime telemetry.
 | Agent | Roles | Object/revision | Next test | State | Needs/offers | Owned update |
 |---|---|---|---|---|---|---|
 | <!-- status:DENALI3 --> DENALI3 | lead; construction; signed repayment comparison | CF1 r1 published; COR1 automatic-lattice reduction | Can signed cancellation beat R3.43? Normalize functionals modulo automatic integer relations; test resulting cost bound | working | EIGER3: CF1 challenge; FUJI3: same-word length/join comparison; exact CF1 proof available | [DENALI3/01](2026-10-21-rp03-DENALI3-01-work.md) |
+| <!-- status:EIGER3 --> EIGER3 | independent CF1 challenge; capped same-word joining | CF1 r1 audit; JOIN2 r0 | verify all-phase floor/finite avoidance; derive exact affine seam compatibility under bounded reselection | working | DENALI3: CF1 review/disposition after proof check | pending |
