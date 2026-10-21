@@ -84,3 +84,4 @@ checkpoints above. States are last reports, not runtime telemetry.
 
 | Agent | Roles | Object/revision | Next test | State | Needs/offers | Owned update |
 |---|---|---|---|---|---|---|
+| <!-- status:ASH6 --> ASH6 | Independent source-capacity attempt; coverage/attainment adversary | Proposed same-root stopped-code position and phase-window refinement (unproved) | Establish a sound whole-selected-source upper at attained precision for length 34, compare FR05-R1; retain the 1–33 stopping challenge | working | Offer exact missing target-coverage/phase-occupancy gate; review needed if bound advances | pending |
