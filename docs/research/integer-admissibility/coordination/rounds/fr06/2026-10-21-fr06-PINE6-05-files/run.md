@@ -20,3 +20,18 @@ Domain: one genuine FR fixed-row cycle, its one original actually selected lengt
 
 ## Outcome
 Pending execution under the recorded scope.
+
+## Completed exact-integer outcome — 2026-10-21
+
+The preregistered bounded scan completed and stopped at its first satisfying gap, well inside the fixed two-million limit. An independent direct-remainder pass over every smaller gap found **no hit**. Executed Python used exact integers and fractions, with no trajectories or roots examined. The standalone [reproducer](phase_gap_check.py) records both passes and a shorter arithmetic certificate.
+
+- $F-(3\cdot1054+1)=145839979/17$; dividing among at most 560 height/cell groups gives some actual group original weight strictly greater than $145839979/9520=15319+3099/9520$, hence at least **15320 distinct nonroot selected sources**, since every one has $w_s<1$.
+- Within a strict integer cell of width at most $d_{\max}=2688674476$, a nearest adjacent *phase*-sorted pair has $|\Delta|\le\lfloor(2688674476-2)/(15320-1)\rfloor=\boxed{175512}$.
+- The **first** positive integer duration with $\min([dz]_u,u-[dz]_u)\le175512$ is $\boxed{d=190537}$, with
+  $G=111457$ and $\Delta=190537z-111457u=-12799$; no $1\le d<190537$ passes the declared threshold.
+- An independent tiny lattice certificate establishes the stronger arithmetic assertion without iterating: $(d_1,G_1)=(111202,65049)$ and $(d_2,G_2)=(79335,46408)$ have determinant $d_1G_2-d_2G_1=1$ and residues $d_1z-G_1u=714322$, $d_2z-G_2u=-727121$. Every integer pair $(d,G)$ has unique coefficients $(m,n)\in\mathbb Z^2$ in this basis. If $0<d<d_1+d_2=190537$, then either $m,n$ have opposite signs (giving $|dz-Gu|\ge714322$), one vanishes (same lower bound), or both are positive (contradicting $d<d_1+d_2$). Both negative give $d<0$. At $m=n=1$, $d=d_1+d_2=190537$ and residue is $714322-727121=-12799$. Hence the first short-residue duration is exactly $190537$ for any threshold $12799\le B<714322$.
+- For an actual same-height selected pair with duration $d\ge190537$ and $|\Delta|\le175512$, the exponent surplus $G=U_t-U_s=(dz-\Delta)/u$ satisfies $G\ge111457$ (as $190537z=111457u-12799$), so the **attained** full-bridge exponent sum is $E=d+G\ge\boxed{301994}$. The earlier selected packet's true $R_s\le47+\ell\le87$ and the later literal incoming54 starts at $t-54$, giving an **uncovered** interval length at least $d-R_s-54\ge190436-\ell\ge\boxed{190396}$ for surviving $\ell\le40$.
+
+This is an **all-length necessary single pair**, not a matching of hundreds of such pairs and not a capacity upper. The compulsory mass/height/strict-cell population is one actually selected $\mathcal A_\ell$ on one licensed root/head (FR05-R2.6); the arithmetic does not assert that the earliest phase-only duration $d=190537$ is attained by a selected-source pair. A genuine pair may have much greater chronological span.
+
+Resource account: first sequential modular loop stopped after **190537** iterations; a second direct integer-modulus check covered **190536** smaller durations; the Euclidean two-vector certificate used fixed scalar arithmetic only. No automatic expansion, extra experiments, external jobs, or formal checks. Exact proof obligations remain source inclusion and independent semantic review of the combined structural statement.
