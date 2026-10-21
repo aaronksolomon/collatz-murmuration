@@ -22,6 +22,15 @@ Use exactly the fixed row `u=137528045312,z=80448749305,n=u+z`, the known phase-
 
 CPython 3 with built-in arbitrary-precision integers and `fractions.Fraction`; one local `python3` heredoc/script, no third-party installs, network, trajectory enumeration, modular root enumeration, Lean or proof tactics. Hard bound: 40 packet types + 40×(at most 87) prefix comparisons + constant rational comparisons; no loops over `u` or any selected source population. Stop after one run; preserve exact failure tuple if any. Report check counters, extrema and any failed predicate in this file. No inference of physical integer/root/ARR-selection attainment from the audit.
 
-## Outcome
+## Outcome — completed bounded arithmetic audit
 
-Pending.
+Environment: CPython 3, built-in integer arithmetic and `fractions.Fraction`; one pass over 40 packet types and their prefix inequalities. No exhaustive root/trajectory search, no formal proof/Lean run.
+
+Result: **1,180 exact predicates checked; 0 failures**. Parameter extrema: `max R=87`, `max Q=27`, `min a_conn=90`, `min b_conn=129`. The signed phase offset was `306z-179u=-202823518`. Each strict cell has at least `211484974` candidate phase labels before time pruning; retaining the conservative `4,003,000` time deletion leaves at least `207481974`, so one of two half-windows has at least `103740987` candidates before its own 2,000-slot tile margins. Greedy 1,000-separation therefore supports more than `103738` tiles there, compared to the required 1,020.
+
+Exact later-weight lower under the allowed `Lambda` ceiling: `560750930165760/1099511627777` (strict), exceeding `62980217383/123988480`. Conservative total formal-clock upper, counting both fixed low-height stretches, all 1,020 tiles and 1,023 modified fillers, is `5504910747962293615543/824633720832 < 7,000,000,000` (about 6,675,582,878.67); `20,000,000,000/6>2^31` and `7,000,000,000 < 1036078*2^15`.
+
+These checks support the arithmetic of the proposed *positive-real labeled-word relaxation only*. The analytic proof must still establish its path/splice legality, root and clock bounds, and exact scope; the program neither proves its marked sources are the original ARR selection nor checks odd-integer realization, numeral head class, reset valuations, or a positive Collatz cycle.
+
+Program: `/tmp/oak6_audit.py` was run locally; it loops only over lengths 1–40 and at most 87 prefix comparisons per length. No permanent generated dataset; all exact printed evidence recorded here. The local script is not a GitHub artifact and is reproducible from the declared finite predicates.
+
