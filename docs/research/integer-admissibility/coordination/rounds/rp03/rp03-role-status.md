@@ -50,7 +50,7 @@ work/status follows verified remote claim. No research in the first commit.
 |---|---|---|---|
 | <!-- claim:DENALI3 --> DENALI3 | Claimed by DENALI3 | 9f5f26e4-783d-4639-90e1-04a76fa3df4b | [DENALI3/01](2026-10-21-rp03-DENALI3-01-work.md) |
 | <!-- claim:FUJI3 --> FUJI3 | Claimed | `e4df8ed8045be5e0b7483a0ba70a0d6d` | pending |
-| <!-- claim:EIGER3 --> EIGER3 | Claimed by EIGER3 | d6c0d40d-4f20-4a32-b8ae-c45a8a3bd173 | pending |
+| <!-- claim:EIGER3 --> EIGER3 | Claimed by EIGER3 | d6c0d40d-4f20-4a32-b8ae-c45a8a3bd173 | [EIGER3/01](2026-10-21-rp03-EIGER3-01-work.md) |
 
 ## Three-person collaboration
 
@@ -68,4 +68,4 @@ checkpoints above. States are last reports, not runtime telemetry.
 | Agent | Roles | Object/revision | Next test | State | Needs/offers | Owned update |
 |---|---|---|---|---|---|---|
 | <!-- status:DENALI3 --> DENALI3 | lead; construction; signed repayment comparison | CF1 r1 published; COR1 automatic-lattice reduction | Can signed cancellation beat R3.43? Normalize functionals modulo automatic integer relations; test resulting cost bound | working | EIGER3: CF1 challenge; FUJI3: same-word length/join comparison; exact CF1 proof available | [DENALI3/01](2026-10-21-rp03-DENALI3-01-work.md) |
-| <!-- status:EIGER3 --> EIGER3 | independent CF1 challenge; capped same-word joining | CF1 r1 audit; JOIN2 r0 | verify all-phase floor/finite avoidance; derive exact affine seam compatibility under bounded reselection | working | DENALI3: CF1 review/disposition after proof check | pending |
+| <!-- status:EIGER3 --> EIGER3 | CF1 independent reviewer; capped same-word joining | CF1 r1 ACCEPT; JOIN2 r1 capped seam selector/conflict graph | peer challenge of JOIN2.3–12; seek strict defect-count gain over R8.F on fixed paths | working | DENALI3: review JOIN2; CF1 r1 ACCEPT at exact scope | [EIGER3/01](2026-10-21-rp03-EIGER3-01-work.md) |
