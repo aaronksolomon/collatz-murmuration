@@ -29,7 +29,7 @@ work/status follows verified remote claim. No research in the first commit.
 |---|---|---|---|
 | <!-- claim:DENALI3 --> DENALI3 | Claimed by DENALI3 | 9f5f26e4-783d-4639-90e1-04a76fa3df4b | pending |
 | <!-- claim:FUJI3 --> FUJI3 | Claimed | `e4df8ed8045be5e0b7483a0ba70a0d6d` | pending |
-| <!-- claim:EIGER3 --> EIGER3 | Unclaimed reservation | — | pending |
+| <!-- claim:EIGER3 --> EIGER3 | Claimed by EIGER3 | d6c0d40d-4f20-4a32-b8ae-c45a8a3bd173 | pending |
 
 ## Three-person collaboration
 
