@@ -24,3 +24,12 @@ Expected cases to distinguish: (a) genuine strict full-band inequality; (b) impr
 ## Outcome
 
 Pending preregistered execution. Append results and exact script/output identity below rather than replacing this section.
+
+
+## Pre-execution integrity repair (v2, same bounded question)
+
+The first attempted command \`python3 mixed_capacity.py\` stopped at the **assertion** \`ell==34 and J==72 implies H=h+72,K=1\` on a stratum with \`q_c<0\`, so no original selected source can occupy it. No arithmetic table or cycle test was completed. The failed script remains preserved as \`mixed_capacity.py\` and must **not** be cited as a completed computation.
+
+Correction before rerun: use \`python3 mixed_capacity_v2.py\` with *identical* fixed domain, capacity formulas, rounding, lower bound and publication intent, changing only the assertion's quantifier to nonempty feasible stopped-code strata (\`N(L,q_+)>0\`), and skipping costly positional terms when both code counts vanish. The FR05 best-valid baseline is still accumulated over all rows, including empty ones for the adaptive inventory, so no old capacity is improperly discarded. A correction to the work-text's unqualified uniform-attainment shorthand will appear in successor ASH6/02; the A.1/B.6 summed bounds count impossible strata as zero and are unchanged.
+
+No enlarged search, random test, root enumeration, physics experiment or extra computation is authorized by this repair. If v2 reports new inequalities, they remain author-checked candidates pending independent semantic review.
