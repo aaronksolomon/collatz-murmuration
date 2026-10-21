@@ -5,7 +5,7 @@
 
 ## Current wave instructions
 
-Updated: **2026-10-21 07:24:07 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-21 12:37:53 -0700 (America/Los_Angeles)**.
 
 **Preparation only; no agents invoked.** Proposed first wave: independently
 attack the common question in the direct file, using the shared joining/scale
@@ -16,7 +16,9 @@ checkpoints. No separate audit-only wave or mandatory experiment is prescribed.
 [SABLE16 refinements and dispositions](2026-10-21-cr16-CPR1-02-int.md) are incorporated in the draft
 direction: strongest-prior comparisons and optional joint-occupancy, order,
 distribution and repayment lenses. They add no fixed lanes or reporting layer.
-Final launch readiness and explicit maintainer launch remain outstanding.
+**Maintainer-selected 5/5/3 trial:** this board has 5 active fresh
+reservations. [Trial decision and evaluation](2026-10-21-cr16-CPR1-03-int.md). Final launch readiness
+and explicit maintainer launch remain outstanding.
 
 ## Claim registry — ID-only first commit
 
@@ -27,15 +29,30 @@ work/status follows verified remote claim. No research in the first commit.
 | Reserved ID | Claim state | Claim token | First contribution |
 |---|---|---|---|
 | <!-- claim:OTTER16 --> OTTER16 | Unclaimed reservation | — | pending |
-| <!-- claim:BOBCAT16 --> BOBCAT16 | Unclaimed reservation | — | pending |
-| <!-- claim:BISON16 --> BISON16 | Unclaimed reservation | — | pending |
-| <!-- claim:KITE16 --> KITE16 | Unclaimed reservation | — | pending |
-| <!-- claim:RAVEN16 --> RAVEN16 | Unclaimed reservation | — | pending |
-| <!-- claim:FALCON16 --> FALCON16 | Unclaimed reservation | — | pending |
-| <!-- claim:IBEX16 --> IBEX16 | Unclaimed reservation | — | pending |
-| <!-- claim:PUMA16 --> PUMA16 | Unclaimed reservation | — | pending |
 | <!-- claim:ORCA16 --> ORCA16 | Unclaimed reservation | — | pending |
 | <!-- claim:HERON16 --> HERON16 | Unclaimed reservation | — | pending |
+| <!-- claim:BISON16 --> BISON16 | Unclaimed reservation | — | pending |
+| <!-- claim:BOBCAT16 --> BOBCAT16 | Unclaimed reservation | — | pending |
+
+## Initial emphases — fluid, not assignments to fixed lanes
+
+Everyone, including the lead and the two challenge-oriented researchers, first
+attempts the same common question independently. These emphases help preserve
+method diversity; change them when the mathematics warrants. After substantive
+partials appear, compare the current lead map and redirect absorbed work toward
+a named missing implication. Keep one serious alternative through the leading
+claim's first adversarial review. A material coauthor cannot supply its sole
+independent acceptance; review others' claims and continue useful mathematics.
+
+| Agent | Suggested initial emphasis |
+|---|---|
+| OTTER16 | Active mathematical lead; pursue the common compatibility/repair question and maintain the strongest-candidate map. |
+| ORCA16 | Initial alternative: arithmetic and numerical-distribution compatibility on one assignment. |
+| HERON16 | Initial alternative: structural/global constraints and a serious route distinct from the leading construction. |
+| BISON16 | Independent mathematical attempt; then adversarial examples and challenge of a peer's vulnerable arithmetic/coverage step. |
+| BOBCAT16 | Independent mathematical attempt on joined histories; then strengthen an adversary or independently challenge a peer's joining claim. |
+
+Deferred names from the earlier unclaimed draft, **not active launch reservations**: KITE16, RAVEN16, FALCON16, IBEX16, PUMA16. No identity or token was claimed; expansion requires maintainer selection.
 
 ## Actual participants
 

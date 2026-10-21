@@ -24,7 +24,7 @@ Then read the [shared coordination contract](../../AGENTS.md),
 
 ## Identity, lead and invocation
 
-Proposed team: 10 fresh lineages; animals, suffix `16`. Sole proposed mathematical
+Trial team: 5 fresh lineages; animals, suffix `16`. Sole proposed mathematical
 lead **OTTER16**. Exact reservations are on the board; they are not participants.
 A continuing old chat retains its old ID and needs an explicit board assignment;
 it must not claim a fresh-lineage reservation. No old tokens or statuses are copied.
@@ -41,6 +41,16 @@ to this round's direct target and source hypotheses. No fixed individual lanes.
 
 [SABLE16 review refinements](2026-10-21-cr16-CPR1-02-int.md) clarify the strongest comparisons and
 add optional exploration lenses; read these with the draft direction.
+
+## Team-size trial
+
+The maintainer selected **5 CR / 5 FR / 3 RP** for these rounds. Only the
+current board's active reservations are for launch; earlier larger roster counts
+in preparation records are historical. The [trial decision](2026-10-21-cr16-CPR1-03-int.md) records the
+selection. CR/FR boards give minimal initial emphases; all researchers first
+attempt the common question independently, then adapt at material checkpoints.
+Review roles remain fluid and require a noncoauthor for independent acceptance.
+This authorizes the setup change; explicit round launch remains separate.
 
 ## Resources
 
