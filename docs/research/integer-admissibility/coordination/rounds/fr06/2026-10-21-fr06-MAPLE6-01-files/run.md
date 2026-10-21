@@ -147,3 +147,40 @@ Git blob above, not the local mirror's blob.
 No assertion failed, no unregistered domain was evaluated, and no full test
 suite or formal check ran. Scientific scope and independent semantic review
 are recorded in the appended work receipt; canonical integration remains separate.
+
+## A3: independent ASH6/04 K=1 audit — registered before execution
+
+This is a new noncoauthor verification of the subsequently published ASH6/04
+method-limit claim, not an automatic enlargement of either completed MAPLE6
+panel. Its outcome changes whether the lead should continue refinements that
+alter only multiplicity greater than one. Source ASH6/04 Git blob:
+153d0df98e3fadfdf80a3358d7ae5ba8aff758ed; source ASH6/03 run record:
+815b96b9c929fa12ced076be88c63210fc619223. The analytic implication has already
+been independently checked; its new finite premise remains to be verified.
+
+Exact domain: 28 pairs with 25<=ell<=31, 72<=J<=75, 1<=r<=47 and 0<=h<=9,
+13,160 formal source strata. Using the already independently reviewed
+prefix-composition DP from audit_ash6.py, split the A.4 capacity into K=1
+and K>1 terms. Retain zero strata and the actual stop. Test exact recomposition
+against that independent adaptive routine, the two published (31,75) fractions,
+its 290/47 viable-stratum counts, and
+1+B_K1 > (6/5)*c0*2^J in every declared row. Check that (31,75) is the global
+minimum of the normalized ratio and that its ratio is above 1.2176 by exact
+cross multiplication. This audits the stated narrow method boundary; it does
+not repeat or accept the separate 124-row all-short harmonic computation.
+
+Prediction: all comparisons match. Agreement permits independent acceptance
+of the 28-row premise and the scoped additive-upper limit; disagreement stops
+only that conclusion and preserves the exact first failing row. Either outcome
+leaves real K=1 occupancy and other proof architectures unproved. No outcome
+authorizes a larger panel or source/root/trajectory enumeration.
+
+Command:
+python -u docs/research/integer-admissibility/coordination/rounds/fr06/2026-10-21-fr06-MAPLE6-01-files/audit_k1_partition.py
+
+Limits: 28 rows, 60 seconds, 256 MiB, Python3.12.14 standard library. Output
+k1_audit.jsonl is streamed and flushed per row; k1_audit.json preserves all
+fractions and final assertions. Existing evidence must not be overwritten.
+The script imports only the pinned MAPLE6 independent definitions, without
+calling their main function. No peer code runs, packages are installed, or
+formal checks are performed. This preregistration is published before execution.
