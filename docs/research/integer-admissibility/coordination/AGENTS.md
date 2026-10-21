@@ -65,12 +65,30 @@ exception approval is needed.
    response, inspect the **same token** before retrying: already present means
    success; another token is a collision requiring reassignment. Never mint a
    replacement token to retry or force an update.
-4. After the claim is verified, complete required intake and proceed with the
-   assigned research. Publish owned work separately; then fill your pending
-   first-contribution link once and add your own `status:ID` row with that work
-   reference, using a freshly fetched board/SHA. These later commits need not
-   be combined with the initial claim. Do not claim research progress before it
-   exists. A Git blob alone is not a published work file or a verified claim.
+4. **Work direction:** after verifying the claim and completing intake, publish
+   one concise own `status:ID` row stating the specific question, intended
+   approach and next discriminator. Do this before substantial exploration,
+   normally as the next publication; no owned work file or result is required.
+   Mark the research direction as working, leave unpublished work references and
+   the immutable first-contribution link pending, and claim no results yet.
+5. **Significant work:** publish a meaningful lemma, partial argument,
+   construction, informative failure, review or experiment outcome in owned work.
+   Fill the first-contribution link once after that first work is published,
+   and update the own status row with its reference and next direction/test.
+   Use a freshly fetched board/SHA for both direction and result updates. A Git
+   blob alone is not published work or a verified claim.
+
+**Maintainer amendment, 2026-10-21 — checkpoints 1, 2, 3, 2, 3, ...:**
+ID claim happens once; then alternate a visible work direction with significant
+owned work. After each significant development, state the next question/approach/
+discriminator on the board, even if the broader target stays the same, and
+continue. The work publication and next-direction update may share a commit;
+no artificial extra commit, changed approach or reporting quota is required.
+These are communication checkpoints, not return, permission or peer-wait gates.
+Continue research immediately; do not wait for approval, the lead or all peers.
+On resume or a material direction change, refresh the row before substantial
+new effort. Already working agents adopt this at their next safe checkpoint;
+retain claims/tokens and existing work, without replaying startup.
 
 ID/token fields are immutable after the claim. Once filled, the first-contribution
 link is immutable too. Later status edits target exact `status:ID`, never the
@@ -182,8 +200,10 @@ not. Explore before freezing. Separate witnesses/shared notation never prove tra
 One `TOPIC-role-status.md` board: agent, roles, object/revision, next test, state,
 needs/offers, owned update. States working/awaiting-resume/returned/parked are
 last reports, not telemetry. Update on claim, actual resume/return or material
-routing only; ordinary partials stay in owned work. Include necessary board edits
-with owned publication. After verified claim, a board race permits publishing
+routing, the initial work-direction notice, and the next-direction update after
+significant work; ordinary derivations stay in owned work. An early direction
+row is allowed before the first work file, with its work link pending. Include
+necessary board edits with owned publication where practical. After verified claim, a board race permits publishing
 owned work and noting/deferring the stale own row. A fresh initial ID claim is
 one board update; work and status follow separately as specified above. Newer
 owned work prevails; no distributed lock/status-file family.

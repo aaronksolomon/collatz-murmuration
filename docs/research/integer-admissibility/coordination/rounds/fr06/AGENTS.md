@@ -6,8 +6,9 @@ reserved `claim:ID` row with your ID and one fresh immutable token. The first
 commit contains **no work file, research content or status report**. Use the
 existing-board update action on `main`, then verify the remote ID/token. This
 allows the maintainer to complete authentication before full intake or research.
-Publish owned work afterward and then add its first-contribution link/status row;
-see the [shared claim procedure](../../AGENTS.md#atomic-claim-and-publication).
+After verified claim and intake, post your early work direction in your own
+status row; publish significant owned work afterward and fill its first link.
+Continue the direction/work cycle on the board; see the [shared claim procedure](../../AGENTS.md#atomic-claim-and-publication).
 Existing verified lineages keep their claims/tokens and skip this first step.
 
 **Repository writes:** Do not invoke, request approval for or retry the GitHub

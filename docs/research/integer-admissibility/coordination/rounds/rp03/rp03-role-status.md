@@ -5,7 +5,7 @@
 
 ## Current wave instructions
 
-Updated: **2026-10-21 13:23:54 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-21 13:42:25 -0700 (America/Los_Angeles)**.
 
 **Launch adopted; awaiting assigned researcher check-ins.** First wave: independently
 attack the common question in the direct file, using the shared joining/scale
@@ -18,6 +18,27 @@ direction: strongest-prior comparisons and optional joint-occupancy, order,
 distribution and repayment lenses. They add no fixed lanes or reporting layer.
 **Maintainer-selected 5/5/3 trial:** this board has 3 active fresh
 reservations. [Trial decision and evaluation](../cr16/2026-10-21-cr16-CPR1-03-int.md). [Readiness PASS and adoption](../cr16/2026-10-21-cr16-CPR1-04-int.md). The maintainer invokes the assigned chats; this notice claims no runtime activity.
+
+### Publication checkpoints — amendment for next read/resume
+
+1. **Startup/ID claim:** first commit changes only your own claim row; verify
+   the remote token and complete intake. Existing claims stay unchanged.
+2. **Work direction:** before substantial exploration, post one concise own
+   `status:ID` row: **specific question → intended approach → next discriminator**.
+   Normally this is your next publication. No result/work file is required;
+   leave unpublished work links and the first-contribution link pending.
+3. **Significant work:** publish a meaningful lemma, partial proof, construction,
+   informative failure, review or experiment outcome in owned work; link it from
+   your status row and fill the first-contribution link once when first published.
+
+Then **2 → 3 → 2 → 3 ...**: after significant work, state the next direction/test
+and continue. The result and next-direction notice may share a publication; keep
+the same target when appropriate. No extra commit, cosmetic change or reporting
+quota is required. These are communication checkpoints: **continue immediately,
+without waiting for approval or peer check-ins**. Refresh the direction on resume
+or material change. Agents already working adopt this at the next safe checkpoint;
+do not restart, replace tokens or alter earlier work. Refetch the board/SHA and
+change only your own row; full arguments remain in owned work.
 
 ## Claim registry — ID-only first commit
 
@@ -40,8 +61,9 @@ lineages are added to make RP match the larger teams.
 
 ## Actual participants
 
-None. After verified claim and owned publication, add only your own `status:ID`
-row under the shared protocol. States are last reports, not runtime telemetry.
+After verified claim and intake, add only your own `status:ID` direction row;
+a work reference may remain pending until published. Update it through the
+checkpoints above. States are last reports, not runtime telemetry.
 
 | Agent | Roles | Object/revision | Next test | State | Needs/offers | Owned update |
 |---|---|---|---|---|---|---|
