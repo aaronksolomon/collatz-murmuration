@@ -12,7 +12,7 @@ or a stronger attained relaxation exposing the exact limit of a proposed rule.
 ## Target and starting comparisons
 
 Inherit the genuine target and all domain strata of [CR15](../cr15/cr15-direct.md),
-not its unproved candidate bounds: original positive primitive integer cycles,
+not its unproved candidate bounds: nontrivial positive odd integer cycles of least odd period,
 with exact word/root/physical and indexed-history requirements. Every theorem
 must state the row/gcd/detuning/exponent sector it covers. Prime and untransferred
 strata are not silently discarded. A fully joined positive integer countercycle
@@ -21,7 +21,12 @@ would be a countercycle, not an escape from a relaxation.
 Start with AOP-R62–R67 and IAHS-R10 at their separate exact scopes. First actual
 loss is not an assigned seam, and the zero-reference-defect cycle case remains
 open. Small-support repair is excluded only for R10's selected vectors/word;
-large-support or changed-word repair is not excluded. SLOPE's obstruction is for
+on R10's saturated R2-good/R3 family the minimum support is already $\Theta(u)$
+for unrestricted AND strictly capped positive-real exact-product repair. The
+capped rational reference supplies the upper construction. Ordinary integer
+repair and a limiting support fraction of one remain unproved. A stronger repair
+must pay a named missing native/integer/history/overlap conjunction, or establish
+a further tradeoff. Changed-word repair stays open. SLOPE's obstruction is for
 the entire declared fixed-outside moment fiber, not all variable outsides.
 Ternary lifting, opposite product signs and necessary product-interval admission
 do not supply exact ordinary integer product or globally consistent histories.
@@ -36,6 +41,22 @@ height and free-word repertoire. Failure of one repair architecture is not a
 normal form for every cycle. Keep the original critical relation and genuine
 outside attachments in any claimed exclusion. No universal early-loss theorem
 or finite local-obstruction theorem is presumed.
+
+## Additional optional lenses from SABLE16
+
+Can native successors reproduce the required numerical distribution on one
+assignment, beyond its product and moment projections? Tail counts, transport,
+recurrence geometry or another representation may expose a new restriction.
+AOP-R44/R46 already distinguish scalar balance from successor-multiset closure
+and give a one-sided histogram criterion; simply restating either is absorbed.
+Even successor-multiset closure can decompose into several cycles and does not
+supply the required primitive indexed order.
+
+Where a proved small slack makes it relevant, test whether existing extremal
+bounds demand incompatible equality patterns under the SAME native histories.
+Compare AOP-R47/R48 residue-aware moment packing and AOP-R60's equality selectors.
+A new simultaneous gap or an attained compatible extremizer is useful; proximity
+to an extremum must be proved, not assumed. These are alternatives, not fixed lanes.
 
 ## Working method and outcomes
 

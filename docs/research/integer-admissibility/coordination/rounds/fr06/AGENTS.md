@@ -39,6 +39,9 @@ fluid; the lead maintains one owned candidate/dependency map and does mathematic
 Read the [shared guidance](../cr16/2026-10-19-cr16-CPR1-01-prop.md) as proposed exploration themes, subordinate
 to this round's direct target and source hypotheses. No fixed individual lanes.
 
+[SABLE16 review refinements](../cr16/2026-10-21-cr16-CPR1-02-int.md) clarify the strongest comparisons and
+add optional exploration lenses; read these with the draft direction.
+
 ## Resources
 
 After actual invocation, bounded preregistered experiments may test theory

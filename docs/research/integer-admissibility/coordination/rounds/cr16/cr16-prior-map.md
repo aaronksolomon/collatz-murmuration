@@ -11,3 +11,10 @@ own the completed pass. Follow its exact source maps for held extensions; these
 are available candidates, not adopted premises or mandatory next tasks.
 [Previous wave guidance](../cr15/2026-10-18-cr15-CPR1-08-prop.md) is historical
 selection context. The new direct file owns this proposed round's question.
+
+[SABLE16 refinement receipt](2026-10-21-cr16-CPR1-02-int.md) records precise comparisons and optional
+new lenses. The reviewer's hypotheses are questions, not adopted results.
+
+For distribution/equality approaches, compare AOP-R44–R46 in the
+[AOP results](../../../direct-exclusion/actual-orbit-packing/results/actual-orbit-packing-results.md),
+and AOP-R47/R48/R60 in the linked integrality results before claiming a new gain.

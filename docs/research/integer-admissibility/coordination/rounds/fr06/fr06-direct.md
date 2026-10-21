@@ -21,14 +21,22 @@ ban every packet longer than 40. All remaining root/head strata stay live.
 FR05-R1's achieved conflict is the first explanatory example: actual stopped
 transcript inventory times licensed numerical multiplicity cannot carry the
 compulsory selected weight in classes 41–44. Determine which inequality loses
-strength on the remaining classes. Try a new stopping/attachment structure,
+strength on the remaining classes. First separate two issues: at selected 35–40,
+the finer stop is attained but the allowed-root comparison may not conflict;
+at 34, the $h+72$ stop and its nonfiring upper are valid, while finer precision
+needs separate attainment; at 1–33, R1 gives no uniform guarantee of the $h+72$
+crossing before packet end. No precision inventory transfers without proving
+its stop is reached. Try a new stopping/attachment structure,
 conditional transcript repertoire, or common-root compatibility bound before
 sharpening constants. No computational exhaustion strategy is selected.
 
 FR05-R2 supplies two alternative all-length compensated matchings (508 and 164
 pairs with their respective strict weights and clocks), not additive supplies or
-capacity uppers. Each connector is actual, with opposite drift and close endpoint
-values in the theorem's scope. Can heterogeneous recharges coexist on one root,
+capacity uppers. The matched source values $X_s,X_t$ are close in the theorem's
+scope. Their actual nonempty connectors $[v_s,t)$, with $v_s=s+R_s$ the first
+subsequent reset, have drift opposite to the earlier packets $[s,v_s)$.
+The source closeness bound is not a bound between $X_{v_s}$ and $X_t$.
+Can heterogeneous recharges coexist on one root,
 or must some selected class violate numerical room or an additional shared-state
 condition? Preserve short selected lengths as a serious independent route.
 
@@ -46,6 +54,27 @@ A claimed escape gives one witness in the declared relaxation with its exact
 weights, root licenses, paid attachments and first omitted condition. Violating
 a sufficient upper requires a strict inequality at that upper's own scope.
 A failure outside licensed roots informs a mechanism but is not target admission.
+
+## Additional optional lenses from SABLE16
+
+**Shared numerical occupancy:** can complete heterogeneous packets jointly
+occupy their distinct source integers and distinct first-reset-image integers?
+Source and image roles may overlap numerically; they are not disjoint inventories.
+Try a target-including source/image capacity or an attained heavy configuration.
+AOP-R45 already uses Hall constraints; FR04-R10's source-to-image injection is for
+its repeated-word subclass. The sought delta concerns heterogeneous joint admission.
+
+**Chronological occupancy:** can those packets fit in one actual temporal order,
+with shared numerical clocks, intermediate resets and true endpoints? The clock
+is increasing, and consecutive selected sources satisfy $s<v_s\le t$; a new
+ordered-capacity consequence must preserve the whole actual selected population
+and its original weights on every claimed root/head/length. Existing clock
+conservation and R7/R2 matchings supply no extra independent budget.
+
+Study near-extremal rigidity only when a proved applicable upper has a controlled
+slack above the strict original lower. A compatibility loss must close that slack
+on the same population; R1 supplies no universal near-equality assumption.
+These lenses illustrate questions, with open methods and contrary constructions.
 
 ## Working method and outcomes
 

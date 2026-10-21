@@ -11,3 +11,10 @@ own the completed pass. Follow its exact source maps for held extensions; these
 are available candidates, not adopted premises or mandatory next tasks.
 [Previous wave guidance](../cr15/2026-10-18-cr15-CPR1-08-prop.md) is historical
 selection context. The new direct file owns this proposed round's question.
+
+[SABLE16 refinement receipt](../cr16/2026-10-21-cr16-CPR1-02-int.md) records precise comparisons and optional
+new lenses. The reviewer's hypotheses are questions, not adopted results.
+
+R8.B's maximum-gap gluing criterion and R8.F's four-seam control are the first
+comparisons for joining; distinct local values and correlated repayment tests
+remain proposed extensions with their source domains and quantifiers intact.

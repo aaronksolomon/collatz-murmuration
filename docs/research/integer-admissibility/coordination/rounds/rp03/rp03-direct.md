@@ -32,7 +32,17 @@ What happens when adjacent R8.D pieces must share actual boundary integers and
 retain the same physical caps? Can one join substantially farther on the same
 word, or prove a uniform numerical/cost obstruction on a target-containing class?
 A per-word nonclosure already certified by cap failure is a control; a new
-obstruction must explain more than rechecking that known failed gate.
+obstruction must explain more than rechecking that known failed gate. In the
+existing lead map specify which objects are fixed: original local paths and
+endpoint values, reselected capped representatives on the same word, or a changed
+word in a justified family. State retained caps, adjustable boundary domains and
+the joining length/admitted class/cost consequence that improves.
+
+Compare R8.F's existing control: no four consecutive seams vanish in its packed
+construction. R8.B already supplies a sufficient maximum-gap gluing theorem for
+capped least representatives at cyclic anchors with a common proper split and
+adequate modulus relative to gap and cap. Identify which hypothesis fails or
+remains unpaid; failing this sufficient criterion alone proves no new obstruction.
 
 Can numerical address location constrain the original positive cost, beyond
 factor-label injectivity or automatic scalar floors? Can the FR transcript versus
@@ -41,6 +51,23 @@ new same-bridge coupling or a precise attained counterfamily to more voluntary
 source grammars. Keep coherent recharge and saturation as real alternatives to
 an accumulating-cost hypothesis. Formal independent seam boxes are not attained
 integer capacity; the held C4 interpretation remains held until separately proved.
+
+## Additional optional lenses from SABLE16
+
+Can local integer realizations be selected with different original phases taking
+globally distinct values, while overlapping phase positions agree exactly and
+boundary joins extend under the same root, caps and cost? An unavoidable collision
+or a stronger collision-free same-word R8.D relaxation would be informative.
+The latter word remains certified non-full-D; local distinctness is not closure.
+
+A higher-risk alternative is a signed or correlated functional of the original
+repayment coordinates in IA-R3.43's exact strict-interior nearcritical domain.
+Can legal-value correlations force an integer-free interval or a stronger
+same-bridge cost conflict? These are combinations of the existing quotient
+coordinates, not additional invariants. Signed combinations need their own valid
+optimization; the one-coordinate positive-ratio bound does not transfer through
+cancellation. A built-in identity or attained compatible range is an adverse
+outcome. Methods and choice of functional remain open.
 
 ## Working method and outcomes
 

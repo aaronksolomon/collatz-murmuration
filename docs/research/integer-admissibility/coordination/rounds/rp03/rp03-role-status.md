@@ -5,7 +5,7 @@
 
 ## Current wave instructions
 
-Updated: **2026-10-19 22:15:10 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-21 07:24:07 -0700 (America/Los_Angeles)**.
 
 **Preparation only; no agents invoked.** Proposed first wave: independently
 attack the common question in the direct file, using the shared joining/scale
@@ -13,8 +13,10 @@ themes as optional routes. Seek exclusion, a structural reduction, or an attaine
 limit with a precise next missing attachment. Consolidate strongest statements,
 challenge vulnerable transfers and prune absorbed restrictions at material
 checkpoints. No separate audit-only wave or mandatory experiment is prescribed.
-Scientific and operations draft reviews belong in CPR1/01; final launch readiness
-and explicit maintainer launch remain outstanding.
+[SABLE16 refinements and dispositions](../cr16/2026-10-21-cr16-CPR1-02-int.md) are incorporated in the draft
+direction: strongest-prior comparisons and optional joint-occupancy, order,
+distribution and repayment lenses. They add no fixed lanes or reporting layer.
+Final launch readiness and explicit maintainer launch remain outstanding.
 
 ## Claim registry — ID-only first commit
 
