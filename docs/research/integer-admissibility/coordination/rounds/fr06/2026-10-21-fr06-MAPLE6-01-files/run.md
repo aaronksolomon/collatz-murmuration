@@ -74,3 +74,44 @@ gave `q=62628140668773` in
 This supports independent integer multiplication checking without trusting the
 modular-inverse implementation. The work note records the proof, comparison,
 independent review, and exact unrestricted-history continuation.
+
+## A2: independent ASH6/02 numerical audit — preregistered before execution
+
+This is a distinct bounded peer-verification task, not enlargement of the CRT
+pattern panel. ASH6/02 requests noncoauthor arithmetic and source-coverage review.
+The current lead board records that task under the same standing connected FR06
+allowance. Source object: ASH6/02 blob
+`e7112afcddadba392a043216102946aad48c87e7`; its published v2 calculator blob
+`09abb87788078581c47951edd4b099256a893e9d`; ASH6 run record blob
+`033aa68e3d61cc81ebef0f7959ea4ff048267ce3`. Its generated JSON is expressly
+local-only, so this audit will preserve a new reproducible exact copy in MAPLE6's
+owned artifacts.
+
+Domain: exactly the original forty `(ell,J)` rows, `31<=ell<=40`,
+`72<=J<=75`, with `1<=r<=47`, `0<=h<=9` (18,800 source strata).
+Independently construct stopped-code counts by a dynamic table of exact
+prefix-surplus compositions and explicit first-crossing eligibility, rather
+than the author's closed binomial expression. Independently evaluate the
+adaptive upper, termwise outward-rounded positional upper at ell34--40,
+strongest valid FR05 comparator, and global root ceilings. Replay the already
+inspected author's pure `one_row` function on the same forty inputs and compare
+the exact fractions. No author `main` is invoked and no peer files are written.
+
+Required checks: all forty rows match; five published exact fraction anchors
+match; all nine rational root ceilings32--40 follow across all bands; no entire
+surviving selected length is excluded; the six viable mixed-stop strata at
+ell34,J75 are retained; positional gains are compared with exact FR05 values.
+All decisions use integers/Fraction. Decimal strings are display-only.
+
+Command: `python -u docs/research/integer-admissibility/coordination/rounds/fr06/2026-10-21-fr06-MAPLE6-01-files/audit_ash6.py`.
+Limits: forty rows only, 120 seconds, 256 MiB, Python3.12.14 standard library.
+The connected command process streams each row and persists it immediately in
+`ash6_audit.jsonl`; `ash6_audit.json` records final exact tables/counters.
+No random inputs, roots, trajectories, external models, new packages or formal
+checks. Existing evidence is never overwritten.
+
+Outcomes: agreement plus independent semantic acceptance permits an owned
+ACCEPT receipt, leaving canonical adoption separate; disagreement preserves
+the exact row/candidate and pauses only its dependent ceiling; nonfiring rows
+remain as such. No negative outcome authorizes an enlarged panel. The next
+mathematical question remains whole-population and short-class source admission.
