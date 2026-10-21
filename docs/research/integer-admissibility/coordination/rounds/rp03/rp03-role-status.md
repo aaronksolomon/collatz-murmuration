@@ -27,7 +27,7 @@ work/status follows verified remote claim. No research in the first commit.
 
 | Reserved ID | Claim state | Claim token | First contribution |
 |---|---|---|---|
-| <!-- claim:DENALI3 --> DENALI3 | Unclaimed reservation | — | pending |
+| <!-- claim:DENALI3 --> DENALI3 | Claimed by DENALI3 | 9f5f26e4-783d-4639-90e1-04a76fa3df4b | pending |
 | <!-- claim:FUJI3 --> FUJI3 | Unclaimed reservation | — | pending |
 | <!-- claim:EIGER3 --> EIGER3 | Unclaimed reservation | — | pending |
 
