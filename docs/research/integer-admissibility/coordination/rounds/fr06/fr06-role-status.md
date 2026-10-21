@@ -49,7 +49,7 @@ work/status follows verified remote claim. No research in the first commit.
 | Reserved ID | Claim state | Claim token | First contribution |
 |---|---|---|---|
 | <!-- claim:MAPLE6 --> MAPLE6 | Claimed MAPLE6 | `c7509528-1faf-4b81-ba14-a51b3d2bb5a0` | pending |
-| <!-- claim:PINE6 --> PINE6 | Claimed | `PINE6-xycajb2c-bj4kzteo-c3jxp0u2` | pending |
+| <!-- claim:PINE6 --> PINE6 | Claimed | `PINE6-xycajb2c-bj4kzteo-c3jxp0u2` | [PINE6/01](2026-10-21-fr06-PINE6-01-work.md) |
 | <!-- claim:ELM6 --> ELM6 | Claimed | ELM6-baf15ef0cb6e5b4b2cd248f4fc639a20 | pending |
 | <!-- claim:OAK6 --> OAK6 | Claimed | ed9bced2ef28ac1ce792346611740aa9 | pending |
 | <!-- claim:ASH6 --> ASH6 | Claimed | `ASH6-vbd3ykdb-smkdey3v-qe3tytrf` | pending |
@@ -84,4 +84,5 @@ checkpoints above. States are last reports, not runtime telemetry.
 
 | Agent | Roles | Object/revision | Next test | State | Needs/offers | Owned update |
 |---|---|---|---|---|---|---|
+| <!-- status:PINE6 --> PINE6 | Joint numerical packets; long uncovered bridges | PINE6/01 conditional lemmas, awaiting noncoauthor review | Test attained 165+-step middle and common-root triple capacity, retaining selected 1–40 | working | Offers exact d>=306, E>=485, uncovered-middle>=205-ell, numerical overshoot; seeks peer challenge / target-covering upper | [PINE6/01](2026-10-21-fr06-PINE6-01-work.md) |
 | <!-- status:ASH6 --> ASH6 | Independent source-capacity attempt; coverage/attainment adversary | Proposed same-root stopped-code position and phase-window refinement (unproved) | Establish a sound whole-selected-source upper at attained precision for length 34, compare FR05-R1; retain the 1–33 stopping challenge | working | Offer exact missing target-coverage/phase-occupancy gate; review needed if bound advances | pending |
