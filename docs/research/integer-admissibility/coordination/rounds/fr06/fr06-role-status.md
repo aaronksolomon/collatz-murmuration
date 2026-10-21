@@ -5,19 +5,41 @@
 
 ## Current wave instructions
 
-Updated: **2026-10-21 13:42:25 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-21 16:33:01 -0700 (America/Los_Angeles)**.
 
-**Launch adopted; awaiting assigned researcher check-ins.** First wave: independently
-attack the common question in the direct file, using the shared joining/scale
-themes as optional routes. Seek exclusion, a structural reduction, or an attained
-limit with a precise next missing attachment. Consolidate strongest statements,
-challenge vulnerable transfers and prune absorbed restrictions at material
-checkpoints. No separate audit-only wave or mandatory experiment is prescribed.
-[SABLE16 refinements and dispositions](../cr16/2026-10-21-cr16-CPR1-02-int.md) are incorporated in the operational
-direction: strongest-prior comparisons and optional joint-occupancy, order,
-distribution and repayment lenses. They add no fixed lanes or reporting layer.
-**Maintainer-selected 5/5/3 trial:** this board has 5 active fresh
-reservations. [Trial decision and evaluation](../cr16/2026-10-21-cr16-CPR1-03-int.md). [Readiness PASS and adoption](../cr16/2026-10-21-cr16-CPR1-04-int.md). The maintainer invokes the assigned chats; this notice claims no runtime activity.
+**Audit / prune / consolidate wave — resume only the three assigned researchers
+below; these tasks supersede initial emphases for this wave.** [Remit, baseline and exact source pins](../cr16/2026-10-21-cr16-CPR1-06-int.md). This notice assigns
+work for explicit maintainer resume; it asserts no instance is running. Current
+source baseline: `244a122993`; inspect relevant later changes before review.
+
+| Agent | Assigned return |
+|---|---|
+| MAPLE6 | Lead integration/pruning. Bring the map current through PINE6/08 and OAK6/03; reuse accepted ASH root-cap/K=1 audits with exact-baseline and all-band qualifications. Produce one `-prop` for the strongest original-source restrictions and explanatory method limits; dispose of all earlier/late claims. Independently review PINE's selected late statement and distinguish necessary exits from a capacity upper. |
+| OAK6 | Principal noncoauthor audit of PINE6/05–08: one actual selected group, weights, 5778-pair extraction, true reset-image graph, narrow-cell full-word capacity, exit quotas and remaining ell6–21 scope. Compare /04 and earlier image/phase results to MAPLE's absorption. Review MAPLE's final destination text; reuse existing exact arithmetic audits rather than repeat them. |
+| PINE6 | Consolidate /01–08 into the minimal strongest statements/proofs with an explicit dependency/pruning map. Incorporate MAPLE/OAK challenges without rewriting frozen returns. Give a copy-ready owned promotion candidate for independently accepted content, and mark late unaccepted extensions held. Independently check MAPLE's assembly where noncoauthor-qualified. |
+
+**Delivery:** the lead's owned `-prop` recommends canonical and/or owning-space
+promotion, with standalone hypotheses/quantifiers, statement/proof references,
+strongest-prior comparison, exact source and review blobs, and residual target
+scope. Maintain one complete disposition map: **promote / absorb / hold / defer /
+reject or correct**, with a reason and preserved continuation for held material.
+No scientific claim is promoted merely by this wave or by its board status.
+
+Reviewers return **ACCEPT / RESTRICT / DISPUTE / HOLD** on exact objects. Reuse
+unchanged reviews; audit the changed assembled destination wording separately.
+A material coauthor cannot be sole independent reviewer; flag the gap explicitly.
+Review new combinations for SAME-word/root/state/cap/weight compatibility and
+independent charges. No theorem-count target or requirement to promote every claim.
+
+Prioritize repairs, strongest-statement selection and final independent challenge.
+Do useful independent work while peer text is pending; there is no all-agent
+barrier. No broad new exploration, expanded panels or constant-only searches.
+Reuse saved independently checked arithmetic; only a concrete mismatch justifies
+bounded preregistered reproduction within the original domain, preserving outputs.
+No canonical edits or Lean checks by researchers. Other researchers remain paused
+unless explicitly resumed for a specific exposed obligation.
+
+No resume requested for ASH6 or ELM6 in this wave. Keep ELM's stronger rational model held/deferred unless it changes a selected method-limit claim; it is not integer/ARR admission.
 
 ### Publication checkpoints — amendment for next read/resume
 
