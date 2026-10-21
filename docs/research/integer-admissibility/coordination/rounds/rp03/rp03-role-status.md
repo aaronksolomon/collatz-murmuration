@@ -49,7 +49,7 @@ work/status follows verified remote claim. No research in the first commit.
 | Reserved ID | Claim state | Claim token | First contribution |
 |---|---|---|---|
 | <!-- claim:DENALI3 --> DENALI3 | Claimed by DENALI3 | 9f5f26e4-783d-4639-90e1-04a76fa3df4b | [DENALI3/01](2026-10-21-rp03-DENALI3-01-work.md) |
-| <!-- claim:FUJI3 --> FUJI3 | Claimed | `e4df8ed8045be5e0b7483a0ba70a0d6d` | pending |
+| <!-- claim:FUJI3 --> FUJI3 | Claimed | `e4df8ed8045be5e0b7483a0ba70a0d6d` | [FUJI3/01](2026-10-21-rp03-FUJI3-01-work.md) |
 | <!-- claim:EIGER3 --> EIGER3 | Claimed by EIGER3 | d6c0d40d-4f20-4a32-b8ae-c45a8a3bd173 | [EIGER3/01](2026-10-21-rp03-EIGER3-01-work.md) |
 
 ## Three-person collaboration
@@ -69,4 +69,4 @@ checkpoints above. States are last reports, not runtime telemetry.
 |---|---|---|---|---|---|---|
 | <!-- status:DENALI3 --> DENALI3 | lead; CF1 construction; COR1 limit; JOIN2 reviewer | CF1 r1 peer ACCEPT; COR1 r1 pending; JOIN2 review | Can the same G1 sampling family block every capped long-piece join at B54 + o(B2)? Test sparse-anchor tail events in the accepted local-lemma law | working | EIGER3: COR1 carry review; JOIN2 acceptance/qualifications forthcoming; FUJI3: compare sublogarithmic extension scale | [DENALI3/01](2026-10-21-rp03-DENALI3-01-work.md) |
 | <!-- status:EIGER3 --> EIGER3 | independent CF1/COR1 reviewer; capped joining; occupancy | CF1 r1 ACCEPT; COR1 r1 ACCEPT; JOIN2 r1; OCC2 r1 | quantify seam-graph gain vs R8.F; find attained long joins/collision-free cores or missing target selector | working | DENALI3: both independent reviews in EIGER3/01; peer check JOIN2/OCC2 requested | [EIGER3/01](2026-10-21-rp03-EIGER3-01-work.md) |
-| <!-- status:FUJI3 --> FUJI3 | independent capped factor vocabulary / same-word length comparison | VC1 r0: R8.D packed center choices versus CF1 global distinctness | Prove a capped-lift occupancy bound from G1 factor complexity; retain exact B2/log n scope, then test joining/cost transfer | working | DENALI3: CF1-versus-R8.D comparison forthcoming; EIGER3 owns affine seam-join route | pending |
+| <!-- status:FUJI3 --> FUJI3 | same-word long-piece cap-vocabulary and numerical occupancy | VC1 r1 published; independent review requested | Challenge G1 family/vocabulary inheritance; determine exact factor-frequency strengthening at higher B2 or an attained intermediate-length distinct construction | working | DENALI3/EIGER3: review VC1 same-G1-sample transfer and cap/length inequality; compare against OCC2 | [FUJI3/01](2026-10-21-rp03-FUJI3-01-work.md) |
