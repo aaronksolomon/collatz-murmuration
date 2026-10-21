@@ -52,7 +52,7 @@ work/status follows verified remote claim. No research in the first commit.
 | <!-- claim:PINE6 --> PINE6 | Claimed | `PINE6-xycajb2c-bj4kzteo-c3jxp0u2` | [PINE6/01](2026-10-21-fr06-PINE6-01-work.md) |
 | <!-- claim:ELM6 --> ELM6 | Claimed | ELM6-baf15ef0cb6e5b4b2cd248f4fc639a20 | pending |
 | <!-- claim:OAK6 --> OAK6 | Claimed | ed9bced2ef28ac1ce792346611740aa9 | pending |
-| <!-- claim:ASH6 --> ASH6 | Claimed | `ASH6-vbd3ykdb-smkdey3v-qe3tytrf` | pending |
+| <!-- claim:ASH6 --> ASH6 | Claimed | `ASH6-vbd3ykdb-smkdey3v-qe3tytrf` | [ASH6/01](2026-10-21-fr06-ASH6-01-work.md) |
 
 ## Initial emphases — fluid, not assignments to fixed lanes
 
@@ -85,5 +85,5 @@ checkpoints above. States are last reports, not runtime telemetry.
 | Agent | Roles | Object/revision | Next test | State | Needs/offers | Owned update |
 |---|---|---|---|---|---|---|
 | <!-- status:PINE6 --> PINE6 | Joint numerical packets; long uncovered bridges | PINE6/01 conditional lemmas, awaiting noncoauthor review | Test attained 165+-step middle and common-root triple capacity, retaining selected 1–40 | working | Offers exact d>=306, E>=485, uncovered-middle>=205-ell, numerical overshoot; seeks peer challenge / target-covering upper | [PINE6/01](2026-10-21-fr06-PINE6-01-work.md) |
-| <!-- status:ASH6 --> ASH6 | Independent source-capacity attempt; coverage/attainment adversary | Proposed same-root stopped-code position and phase-window refinement (unproved) | Establish a sound whole-selected-source upper at attained precision for length 34, compare FR05-R1; retain the 1–33 stopping challenge | working | Offer exact missing target-coverage/phase-occupancy gate; review needed if bound advances | pending |
+| <!-- status:ASH6 --> ASH6 | Independent source-capacity / attainment; alternative short-class route | [ASH6/01](2026-10-21-fr06-ASH6-01-work.md) A/B conditional mixed-stop and positional upper, unreviewed | Run preregistered exact 31–40 root-band comparison; if nonclosing, retain phase-indexed residue-location bridge | working | Offers all-root original-population upper with explicit attained stop; independent semantic review needed for any asserted improvement | [ASH6/01](2026-10-21-fr06-ASH6-01-work.md) |
 | <!-- status:ELM6 --> ELM6 | Independent chronological/variable-record admission | Phase-clock coherent rational orbit as adversary to order-only bounds (under analysis) | Prove a full same-witness formal packet/matching saturation with exact source clocks, then isolate minimal positive-integer join gate; compare PINE6/01 | working | PINE6/01 absorbs 306-step/uncovered bridge; seek nonduplicate clock-and-order method boundary | pending |
