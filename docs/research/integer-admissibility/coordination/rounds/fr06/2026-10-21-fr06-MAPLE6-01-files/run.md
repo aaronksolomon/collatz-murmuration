@@ -54,3 +54,23 @@ No independent test suite or formal verification is claimed.
 ## Outcome
 
 Pending execution.
+
+### Completed outcome — 2026-10-21
+
+The declared command completed successfully with Python 3.12.14. All three
+fixed cases passed; no domain expansion, trajectory/root enumeration or
+installation occurred. The controls gave least weak/exact sources `(7,19)`
+and `(7,7)`. For `(m,r)=(29,47)` both least sources equal
+`8596385855517733938129797119`, strictly between `2^92` and `2^93` and
+therefore outside both registered envelopes. The relevant branch is the
+restricted-pattern exclusion across all selected heights, not selected-length
+exclusion. Streamed evidence: `cylinder_check.jsonl`; completed output:
+`cylinder_check.json`.
+
+A direct saved-data certificate extraction, with no new parameters or search,
+gave `q=62628140668773` in
+`2^47*30540497617145 - 3^29*q = 1`. The two products are
+`4298192927758866969064898560` and `4298192927758866969064898559`.
+This supports independent integer multiplication checking without trusting the
+modular-inverse implementation. The work note records the proof, comparison,
+independent review, and exact unrestricted-history continuation.
