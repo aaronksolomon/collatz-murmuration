@@ -116,3 +116,13 @@ The next decision is the aggregate recurring resource envelope and whether
 enforcement should be advisory first or automatic. Until then, the current
 [board checkpoint](../coordination/rounds/lean01/lean01-role-status.md) controls
 changed checks; this evaluation grants none and does not resume a researcher.
+
+## Subsequent decision — 2026-10-20
+
+The maintainer chose a standing Phase II allowance for meaningful in-scope
+candidate iteration, retaining the existing hard per-run limits and review
+gates without an aggregate rolling cap at this stage. The authorized operating
+contract, exact baseline, independent review request and usage-escalation conditions are in
+[LCR1/08](../coordination/rounds/lean01/2026-10-20-lean01-LCR1-08-int.md).
+The earlier rolling-budget recommendation remains the evaluation's historical
+proposal, not the active policy.

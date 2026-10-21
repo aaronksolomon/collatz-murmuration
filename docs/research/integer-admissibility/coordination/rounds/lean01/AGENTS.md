@@ -1,9 +1,11 @@
 # LEAN01 operating contract
 
-Adopted preparation r2, 2026-10-10. Owner/integrator: **LCR1**.
-The maintainer approved initial setup and the integration strategy. This round
-is ready for explicit invocation on the local route recorded in
-[LCR1/03](2026-10-10-lean01-LCR1-03-int.md); reservations do not invoke agents.
+Adopted preparation r2, 2026-10-10; Phase II in-scope iteration authorized
+2026-10-20, with independent operations delta review pending.
+Owner/integrator: **LCR1**. The maintainer approved initial setup and the
+integration strategy. The same LEAN01 round and assigned lineages continue
+under [LCR1/08](2026-10-20-lean01-LCR1-08-int.md); an `awaiting-resume`
+researcher still needs an explicit resume. Setup does not invoke agents.
 
 Read the [shared contract](../../AGENTS.md) once, then this contract,
 [direction](lean01-direct.md), [prior map](lean01-prior-map.md) and
@@ -81,10 +83,11 @@ integrated revision and reconciles remote advances before acceptance/publication
 ### Five-agent cloud compilation
 
 The maintainer authorized extending the successful LWORD1 trial to all five
-continuing agents. [LCR1/05](2026-10-10-lean01-LCR1-05-int.md) records the current
-route, exact bootstrap revisions and readiness evidence; it supersedes the
-one-agent restriction in the historical [LCR1/04](2026-10-10-lean01-LCR1-04-int.md).
-Setup does not resume agents. Retain your existing identity and claim token.
+continuing agents. [LCR1/05](2026-10-10-lean01-LCR1-05-int.md) records the
+unchanged hosted route, exact bootstrap revisions and readiness evidence; it
+supersedes the one-agent restriction in the historical
+[LCR1/04](2026-10-10-lean01-LCR1-04-int.md). Retain your existing identity
+and claim token.
 
 Use the owned branch `lean01/` followed by your lowercase ID. You may update
 only your assigned candidate paths and the branch's `lean/cloud-check.json`:
@@ -94,6 +97,9 @@ Do not edit peer code, toolchain/configuration/workflows, accepted roots or
 canonical mathematical sources. Publish coordination returns and your own board
 cells on main under the shared protocol; keep candidate code on your branch.
 Fetch/inspect before publication and preserve concurrent peer work.
+The trusted owner/peer registry and workflow branch list are fixed to the
+current five lanes. A new module path or owner needs a reviewed LCR1
+infrastructure update; a candidate manifest cannot grant itself ownership.
 
 A changed candidate or manifest automatically triggers a hosted check. Reports
 are immutable ordinary files on main under
@@ -107,15 +113,21 @@ when a peer fails. Its Python-only plan may omit Lean peers while blocked.
 
 One check per agent runs concurrently; each Lean command has one thread and
 the existing 600-second/4-GiB monitor, with a 25-minute hosted job ceiling.
-Allow at most three changed candidate checks per agent in this coordination
-trial before an LCR1 checkpoint; the dated board checkpoint records any explicit
-additional allowance without resetting historical usage; this limits cloud iteration, not independent
-review or useful in-scope work. Read feedback, repair your own component, and
+**Phase II supersedes the pilot's fixed changed-check counts.** An explicitly
+active assigned researcher may run meaningful changed candidate/manifest checks
+within the frozen mission as needed, without a new two- or three-check renewal.
+The earlier counts remain history in LCR1/05 and the board; they are not current
+stopping conditions. Read each exact report, repair your own component and
 publish exact-revision peer requests when dependencies or interfaces block you.
 A refreshed peer pin requires inspecting and naming that exact revision;
 never silently follow a moving branch. Passing Words already exists: LWORD1
 should prioritize requested tool review and interface support, with no cosmetic
-rebuild loop. No all-agent barrier or automatic worker invocation is introduced.
+rebuild loop. Stop new changed checks for missing authenticated feedback,
+repeated setup/resource failure, unexpectedly large usage or a GitHub
+usage/billing restriction, and route the concrete evidence to LCR1. Ordinary
+proof elaboration failures are feedback to repair and retry, not a return gate.
+No all-agent barrier or automatic worker invocation is introduced. LCR1/08
+records the exact Phase II authority, current baseline and escalation route.
 
 The trusted publisher has narrowly delegated authority to create feedback
 files on main. It changes neither proofs nor researcher status rows. This
@@ -158,4 +170,10 @@ in-scope work. A first lemma, completed subtask or pending review is not itself
 a return gate. On actual return record `awaiting-resume`, the real stopping
 reason, exact next obligation, current revisions and outstanding peer requests.
 Do not imply background activity. Explicit resume continues the same identity
-and authorized scope under the shared rules.
+and authorized scope under the shared rules. For a compact Phase II re-entry,
+fetch main and the owned branch, read the current board and latest relevant
+owned work, and compare the branch's exact source/manifest commit with the
+latest immutable feedback report. Read only changed peer revisions and source
+statements needed for the next obligation. Preserve meaningful partial source
+and review work; do not create a return merely because a pilot check count was
+exhausted.

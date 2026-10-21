@@ -78,7 +78,7 @@ successful compilation alone does not establish semantic fidelity.
 
 ## Team work
 
-The bounded five-agent cloud route uses
+The five-agent hosted route uses
 [candidate checks](../.github/workflows/lean-candidate.yml) on each owned
 `lean01/<lowercase-ID>` branch. A strict `lean/cloud-check.json` manifest lists
 owned candidate files, explicit Lean modules or `python-tests`, and peer files
@@ -95,8 +95,13 @@ main code, authenticates revisions and creates files without executing candidate
 code. Read the exact source report; partial tests, fixtures, missing inputs and
 upstream failures do not establish complete candidate success. See
 [LCR1/05](../docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-10-lean01-LCR1-05-int.md)
-for ownership, manifests, bootstrap revisions, limits and resume readiness.
-The historical LWORD1 schema-1 reports remain readable.
+for ownership, manifests and bootstrap evidence, and the
+[Phase II operating receipt](../docs/research/integer-admissibility/coordination/rounds/lean01/2026-10-20-lean01-LCR1-08-int.md)
+for current resource and resume rules. Phase II removes the pilot's fixed
+changed-check counts while retaining the per-run limits and all acceptance
+gates. New candidate modules or owners require a reviewed update to the
+trusted owner registry and workflow branch list before using this route. The
+historical LWORD1 schema-1 reports remain readable.
 
 [LEAN01 coordination](../docs/research/integer-admissibility/coordination/rounds/lean01/lean01-direct.md)
 owns the initial pilot assignments and launch gates. LCR1 owns integration,
