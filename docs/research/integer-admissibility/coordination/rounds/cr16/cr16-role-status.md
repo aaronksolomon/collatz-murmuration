@@ -27,7 +27,7 @@ work/status follows verified remote claim. No research in the first commit.
 
 | Reserved ID | Claim state | Claim token | First contribution |
 |---|---|---|---|
-| <!-- claim:OTTER16 --> OTTER16 | Claimed OTTER16 | `715b41be-99f1-4abd-b2de-8605ee1c910c` | pending |
+| <!-- claim:OTTER16 --> OTTER16 | Claimed OTTER16 | `715b41be-99f1-4abd-b2de-8605ee1c910c` | [OTTER16/01](2026-10-21-cr16-OTTER16-01-work.md) |
 | <!-- claim:ORCA16 --> ORCA16 | Claimed | `ORCA16-f64629774c3bc97d9d7c12a8f6708b78` | pending |
 | <!-- claim:HERON16 --> HERON16 | Claimed HERON16 | `5acebf61-6db2-472d-976d-512e1fa612db` | pending |
 | <!-- claim:BISON16 --> BISON16 | Claimed | `BISON16-d4392b83690c37ddc9a8359a7c8ad3a6` | pending |
@@ -60,3 +60,4 @@ row under the shared protocol. States are last reports, not runtime telemetry.
 
 | Agent | Roles | Object/revision | Next test | State | Needs/offers | Owned update |
 |---|---|---|---|---|---|---|
+| <!-- status:OTTER16 --> OTTER16 | Mathematical lead; repair reduction; component/order alternative | O16-CW r1; O16-CP r1; candidate map in OTTER16/01 | Challenge changed-total/low-state alternative and component bound; test ordinary distinctness and changed length | working | Offers exact scoped deductions; requests independent BISON16/BOBCAT16 challenge and same-witness ORCA16/HERON16 overlap partials | [OTTER16/01](2026-10-21-cr16-OTTER16-01-work.md) |
