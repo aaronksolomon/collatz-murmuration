@@ -35,3 +35,7 @@ Exact 28-row JSON generated locally as /mnt/data/oak6_ash04_pine03_results.json 
 
 **Arithmetic disposition:** PASS in the exact preregistered domains. Mathematical semantic review of ASH6/04's narrow additive-certificate method limit and PINE6/03's common-root phase-alias hypothesis is separately stated in OAK6/03 work; no original selected-length exclusion or physical global attainment is inferred.
 
+
+## Source-link correction (append-only)
+
+The preregistration's short link for the earlier OAK6/02 DP verifier was relative to the wrong evidence directory. The correct unchanged source is [OAK6/02's independent checker](../2026-10-21-fr06-OAK6-02-files/oak6_verify_ash02.py), exact Git blob `32b3c276d7bf40f4edfdec50068dab08f160ac0e`. This fixes source navigation only; no predeclared scope, executed code, arithmetic, or result was changed.
