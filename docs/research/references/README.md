@@ -94,3 +94,30 @@ verification companion:
   `axiom`, or `native_decide` in the Lean files at the inspected commit. A
   local rebuild was not performed because the Lean `lake` executable was not
   installed in the verification environment.
+
+## Exact Certificates for the Eleven-Variable Vasc Inequality
+
+Dakai Guo, Ruichen Qiu, Yichuan Cao, Ruyong Feng, and Xiao-Shan Gao,
+“Exact rational certificates and a Lean formalization of the eleven-variable
+Vasc inequality,” arXiv:2610.13463v1, 9 October 2026.
+
+- [Stable arXiv record](https://arxiv.org/abs/2610.13463v1)
+- [Full text inspected](https://arxiv.org/html/2610.13463v1)
+- [Certificate data and Lean project](https://github.com/EonMath/Vasc-n11-cert),
+  article-associated commit `1aa3b2c61cdddd85e196948e15ff01b7c2b8db31`.
+- Status: comparison-only methodological reference; no theorem is imported
+  into the Collatz results or manuscript.
+- Relevant locators: §2, Lemma 3 (common-translation and boundary reduction);
+  §3.2, Lemma 4 (exact integer congruence and strict diagonal-dominance
+  certificate for matrix positivity); §§4–5 (weighted Gram identities and
+  positive multipliers); §6.1 (rational reconstruction and exact coefficient
+  repair); §7.3 (formal verification trust boundary).
+- Potential relevance: exact certificates for joint incompatibility of
+  state-window, shared-root, or repair constraints. A Collatz application
+  would need a faithful domain encoding and a separate coverage argument;
+  the eleven-variable inequality alone supplies no integer-specific exclusion.
+- Attribution boundary: the cited certificate constructions belong to this
+  paper; no Collatz transfer or new repository result is asserted here.
+- Inspection: v1 HTML read on 2026-10-17. The paper reports use of
+  `native_decide` and generated native-computation axioms. Certificate replay
+  and a local Lean rebuild were not performed.
