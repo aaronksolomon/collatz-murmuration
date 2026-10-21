@@ -28,7 +28,7 @@ work/status follows verified remote claim. No research in the first commit.
 | Reserved ID | Claim state | Claim token | First contribution |
 |---|---|---|---|
 | <!-- claim:OTTER16 --> OTTER16 | Unclaimed reservation | — | pending |
-| <!-- claim:ORCA16 --> ORCA16 | Unclaimed reservation | — | pending |
+| <!-- claim:ORCA16 --> ORCA16 | Claimed | `ORCA16-f64629774c3bc97d9d7c12a8f6708b78` | pending |
 | <!-- claim:HERON16 --> HERON16 | Unclaimed reservation | — | pending |
 | <!-- claim:BISON16 --> BISON16 | Unclaimed reservation | — | pending |
 | <!-- claim:BOBCAT16 --> BOBCAT16 | Unclaimed reservation | — | pending |
