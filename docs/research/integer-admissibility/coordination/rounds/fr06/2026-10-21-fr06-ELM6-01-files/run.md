@@ -43,3 +43,45 @@ print(rows)
 \`\`\`
 
 Outcome is a **negative-control local root-admission test**. If no mismatch is found, preserve nonfiring rather than expanding the panel. A first excluded prefix identifies a precise 2-adic admission gate missing in ELM6/01's rational relaxation, not a fixed-row global cycle exclusion. The prefix test is not evidence of an arbitrary-root upper, and cannot be imported onto other exponent words.
+
+## Executed outcome — exact arithmetic
+
+Completed the single preregistered 64-prefix computation using Python 3 standard-library integers, no external data or search enlargement. The congruence check passed at every \(m\). The first empty prefix is \(m=48\), while \(m=47\) has exactly one odd-integer root candidate in the declared band.
+
+\[
+\begin{array}{c|r|r|r|r}
+m&E_m&r_m&2^{E_m+1}&\text{band solutions}\\\hline
+47&74&23587405242550913489915&37778931862957161709568&1\\
+48&76&99145268968465236909051&151115727451828646838272&0
+\end{array}
+\]
+The word \(e_0\ldots e_{47}\) is exactly
+\`121212212122121212212122121212212122121212212122\` (48 symbols).
+
+The independent direct-forward check starts at
+\[
+x_*=23587405242550913489915.
+\]
+For each \(t=0,\dots,46\), the defined exact exponent \(e_t\) equals \(\nu_2(3X_t+1)\), and the resulting \(X_{t+1}\) is a positive odd integer. In particular,
+\[
+X_{47}=33201634258941481806853.
+\]
+The next mechanical symbol is \(e_{47}=2\), yet
+\[
+3X_{47}+1
+=99604902776824445420560
+=16\cdot6225306423551527838785,
+\]
+so \(\nu_2(3X_{47}+1)=4\), not 2. The 48-symbol 2-adic cylinder therefore contains **no** odd root in \(2^{74}<x<2^{75}\).
+
+For independent inspection of the \(m=47\) one-residue certificate:
+\[
+2^{74}=18889465931478580854784,\quad
+3^{47}\bmod2^{75}=26588814358957503287787,
+\]
+\[
+C_{47}\bmod2^{75}=36906003357770629899671.
+\]
+The displayed \(x_*\) makes \(3^{47}x_*+C_{47}\equiv2^{74}\pmod{2^{75}}\); because \(0<x_*<2^{75}\) and the declared band lies inside \([0,2^{75})\), it is the unique candidate after 47 symbols. Direct valuation at the 48th symbol is an independent, simpler obstruction.
+
+**Scope:** this is a certificate against odd-integer admission for the **single globally mechanical, all-\(L_t=0\) exponent word** in ELM6/01. It cannot be applied to a genuine original-ARR-selected population with other exponent words or heights, and does not exclude any surviving selected length universally. It pinpoints a failed integral attachment in the rational countermodel; it leaves the much harder heterogeneous middle/capacity question open.
