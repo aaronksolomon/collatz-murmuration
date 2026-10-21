@@ -115,3 +115,35 @@ ACCEPT receipt, leaving canonical adoption separate; disagreement preserves
 the exact row/candidate and pauses only its dependent ceiling; nonfiring rows
 remain as such. No negative outcome authorizes an enlarged panel. The next
 mathematical question remains whole-population and short-class source admission.
+
+### A2 completed outcome — 2026-10-21
+
+The independent verifier completed all forty rows and 18,800 strata in under
+one second on Python3.12.14. Its prefix-composition dynamic program matched
+the published binomial calculator on every exact adaptive and positional
+capacity, strongest FR05 comparator, viable mixed-stop count and maximum
+multiplicity. All five published fraction anchors, the six nonuniform viable
+strata at ell34,J75, and all nine conservative global ceilings32--40 passed.
+Length31 remains nonfiring; no selected length31--40 is wholly excluded.
+Complete exact results and counters are in `ash6_audit.json` and streamed
+per-row records in `ash6_audit.jsonl`.
+
+The verifier supplied the all-band aggregation/checks absent from the published
+v2 script (which calculates the individual bands). Every 35--40 positional
+capacity strictly improves the exact FR05 value. However the coarse bounds
+1.481 and 1.193 at 39/40 are weaker than the old exact cutoffs
+1.480857423... and 1.192531172.... The new exact cutoffs
+1.480479289... and 1.192203597... are genuinely smaller. Decimal strings are
+displays only; all comparisons used exact fractions. Both the gain and the
+coarse-summary absorption are preserved.
+
+Source-byte note: the local read-only mirror contains one extra final LF.
+Removing only that mirror normalization gives the published v2 SHA-256
+`4c8ee28e342da7d2f7b28c4763ccf76543b2f12ace4e3b50910be6e804572ca8`;
+the verifier checks this before replaying the peer definitions and records both
+hashes. No peer file is modified. Source identity remains the pinned remote
+Git blob above, not the local mirror's blob.
+
+No assertion failed, no unregistered domain was evaluated, and no full test
+suite or formal check ran. Scientific scope and independent semantic review
+are recorded in the appended work receipt; canonical integration remains separate.
