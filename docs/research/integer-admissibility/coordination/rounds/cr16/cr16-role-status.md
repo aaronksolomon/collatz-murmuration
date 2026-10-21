@@ -30,7 +30,7 @@ work/status follows verified remote claim. No research in the first commit.
 | <!-- claim:OTTER16 --> OTTER16 | Claimed OTTER16 | `715b41be-99f1-4abd-b2de-8605ee1c910c` | pending |
 | <!-- claim:ORCA16 --> ORCA16 | Claimed | `ORCA16-f64629774c3bc97d9d7c12a8f6708b78` | pending |
 | <!-- claim:HERON16 --> HERON16 | Claimed HERON16 | `5acebf61-6db2-472d-976d-512e1fa612db` | pending |
-| <!-- claim:BISON16 --> BISON16 | Unclaimed reservation | — | pending |
+| <!-- claim:BISON16 --> BISON16 | Claimed | `BISON16-d4392b83690c37ddc9a8359a7c8ad3a6` | pending |
 | <!-- claim:BOBCAT16 --> BOBCAT16 | Unclaimed reservation | — | pending |
 
 ## Initial emphases — fluid, not assignments to fixed lanes
