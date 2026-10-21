@@ -34,3 +34,10 @@ These checks support the arithmetic of the proposed *positive-real labeled-word 
 
 Program: `/tmp/oak6_audit.py` was run locally; it loops only over lengths 1–40 and at most 87 prefix comparisons per length. No permanent generated dataset; all exact printed evidence recorded here. The local script is not a GitHub artifact and is reproducible from the declared finite predicates.
 
+
+
+## Audit reconciliation — 2026-10-21
+
+**Correction to the predicate tally:** the outcome above says *1,180* exact predicates, but the reproducible script has **1,153**, with zero failures. The initial 1,180 figure was an erroneous manual tally and is withdrawn. There are 3 fixed preliminary tests, 40×8 per-length scalar tests, 820 intermediate-prefix comparisons, and 10 closing scalar tests: \(3+320+820+10=1153\). The numeric conclusions and printed rational comparisons are unchanged; this is a record-count correction, not a stronger computation.
+
+The complete, executable [audit.py](audit.py) now records the actual bounded check, including exact ratios and failure tuples. It is a 72-line CPython script, with no dependency beyond the standard library; it does not establish physical integer/root/ARR-selection attainment. The script can be re-executed directly as \`python3 audit.py\`. It prints \`checked: 1153 failures: 0\`; both source and the corrected tally supersede the above manual run description for evidence purposes. No roots, trajectories or Lean checks were performed.
