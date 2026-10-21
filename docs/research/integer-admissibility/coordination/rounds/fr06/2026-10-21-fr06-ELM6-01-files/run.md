@@ -85,3 +85,45 @@ C_{47}\bmod2^{75}=36906003357770629899671.
 The displayed \(x_*\) makes \(3^{47}x_*+C_{47}\equiv2^{74}\pmod{2^{75}}\); because \(0<x_*<2^{75}\) and the declared band lies inside \([0,2^{75})\), it is the unique candidate after 47 symbols. Direct valuation at the 48th symbol is an independent, simpler obstruction.
 
 **Scope:** this is a certificate against odd-integer admission for the **single globally mechanical, all-\(L_t=0\) exponent word** in ELM6/01. It cannot be applied to a genuine original-ARR-selected population with other exponent words or heights, and does not exclude any surviving selected length universally. It pinpoints a failed integral attachment in the rational countermodel; it leaves the much harder heterogeneous middle/capacity question open.
+
+## Preregistered follow-up B — single-slot height repair (before execution)
+
+Question: Is Lemma B's flat-height 48-symbol integer failure stable even under a **single** canonical height \(L_{i+1}=1\) and \(L_t=0\) at every other \(0\le t\le48\)? This is a finite-local odd-integer prefix question, not cycle closure or original ARR source selection.
+
+**Frozen model:** same \(u,z\), root band \(2^{74}<x<2^{75}\) and baseline \(e_t^0=1+\lfloor(t+1)z/u\rfloor-\lfloor tz/u\rfloor\), \(0\le t<48\). Try every \(i\in\{0,\ldots,46\}\) **with** \(e_i^0=2\), in increasing order, replacing only
+\[
+e_i=e_i^0-1=1,\qquad
+e_{i+1}=e_{i+1}^0+1;
+\]
+all other \(e_t=e_t^0\). This is exactly the \(L_{i+1}=1\) height spike. It keeps \(e_t\ge1\) and \(E_{48}=76\).
+
+**Exact bounded command:** Python 3 standard-library integers, no network or packages. For at most 47 candidate words, compute \(C_{48}\) by the recurrence above and terminal-odd residue \(r_{48}\pmod{2^{77}}\); test root-band membership by arithmetic progression. For each qualifying \(x\), directly verify every exact \(2\)-adic valuation, oddness and positive states over all 48 edges and all canonical heights. Stop at the first witness, or report null after the 47 possibilities. Record the actual \(i\), root, starting/terminal states and max height. Hard cap: 47 words and 48 steps each. No wider excursion widths or further search automatically authorized by this record.
+
+Use this complete deterministic Python logic:
+\`\`\`python
+u,z=137528045312,80448749305
+e0=[1+((t+1)*z//u)-(t*z//u) for t in range(48)]
+lo,hi=(1<<74)+1,(1<<75)-1
+for i in range(47):
+    if e0[i]!=2: continue
+    e=e0.copy(); e[i]-=1; e[i+1]+=1
+    E=C=0
+    for letter in e:
+        C=3*C+(1<<E); E+=letter
+    M=1<<(E+1)
+    r=((1<<E)-C)*pow(pow(3,48,M),-1,M)%M
+    x=lo+(r-lo)%M
+    if x>hi: continue
+    values=[x]; y=x; valid=True
+    for t,letter in enumerate(e):
+        number=3*y+1
+        v2=(number&-number).bit_length()-1
+        if v2!=letter: valid=False; break
+        y=number//(1<<letter); values.append(y)
+    if valid and all(a>0 and a%2 for a in values):
+        print("WITNESS",i,x,y,min(values),max(values),e)
+        break
+else:
+    print("NULL: no single-slot repair")
+\`\`\`
+Disposition: a witness disproves robustness of the flat-prefix failure under a one-slot height perturbation, *within this finite interval only*. It does not extend to a genuine same-root, period-\(u\) integral history or the selected source mass. A null result does not prohibit longer excursions.
