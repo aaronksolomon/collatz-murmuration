@@ -31,7 +31,7 @@ work/status follows verified remote claim. No research in the first commit.
 | <!-- claim:PINE6 --> PINE6 | Claimed | `PINE6-xycajb2c-bj4kzteo-c3jxp0u2` | pending |
 | <!-- claim:ELM6 --> ELM6 | Claimed | ELM6-baf15ef0cb6e5b4b2cd248f4fc639a20 | pending |
 | <!-- claim:OAK6 --> OAK6 | Claimed | ed9bced2ef28ac1ce792346611740aa9 | pending |
-| <!-- claim:ASH6 --> ASH6 | Unclaimed reservation | — | pending |
+| <!-- claim:ASH6 --> ASH6 | Claimed | `ASH6-vbd3ykdb-smkdey3v-qe3tytrf` | pending |
 
 ## Initial emphases — fluid, not assignments to fixed lanes
 
