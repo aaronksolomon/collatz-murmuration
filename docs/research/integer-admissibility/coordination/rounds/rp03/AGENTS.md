@@ -1,4 +1,4 @@
-# RP03 operating contract — DRAFT, not launched
+# RP03 operating contract — OPERATIONAL, launch adopted 2026-10-21
 
 **First action for a fresh assigned agent: publish only your ID claim.**
 Read the minimum shared claim rules and latest board needed to update only your
@@ -24,23 +24,25 @@ Then read the [shared coordination contract](../../AGENTS.md),
 
 ## Identity, lead and invocation
 
-Trial team: 3 fresh lineages; mountains, suffix `3`. Sole proposed mathematical
+Trial team: 3 fresh lineages; mountains, suffix `3`. Sole mathematical
 lead **DENALI3**. Exact reservations are on the board; they are not participants.
 A continuing old chat retains its old ID and needs an explicit board assignment;
 it must not claim a fresh-lineage reservation. No old tokens or statuses are copied.
 
-This is draft preparation only. Before launch, record independent scientific and
-operations review, resolve their gaps, and record the reviewed direct-file blobs
-in the preparation receipt. Explicit maintainer launch adopts/freezes those bytes
-and authorizes assigned startup; publication alone invokes nobody. After launch,
-follow shared ownership, own-cell-only publication and sustained-work rules.
+The maintainer authorized launch on **2026-10-21**. The [readiness and adoption
+receipt](../cr16/2026-10-21-cr16-CPR1-04-int.md) records the reviewed direction Git blobs frozen for this launch.
+An assigned fresh researcher may now publish its ID-only claim, verify it remotely,
+complete intake and begin work. Publication does not itself run an instance; the
+maintainer invokes the assigned chats using the launch prompt. No further
+agent-side adoption or permission step is required for this authorized version.
+Follow shared ownership, own-cell-only publication and sustained-work rules.
 Every researcher, including the lead, attempts the common question. Roles remain
 fluid; the lead maintains one owned candidate/dependency map and does mathematics.
 Read the [shared guidance](../cr16/2026-10-19-cr16-CPR1-01-prop.md) as proposed exploration themes, subordinate
 to this round's direct target and source hypotheses. No fixed individual lanes.
 
 [SABLE16 review refinements](../cr16/2026-10-21-cr16-CPR1-02-int.md) clarify the strongest comparisons and
-add optional exploration lenses; read these with the draft direction.
+add optional exploration lenses; read these with the operational direction.
 
 ## Team-size trial
 
@@ -50,7 +52,7 @@ in preparation records are historical. The [trial decision](../cr16/2026-10-21-c
 selection. CR/FR boards give minimal initial emphases; all researchers first
 attempt the common question independently, then adapt at material checkpoints.
 Review roles remain fluid and require a noncoauthor for independent acceptance.
-This authorizes the setup change; explicit round launch remains separate.
+The 5/5/3 setup is adopted for this launch; deferred names are not assigned.
 
 ## Resources
 
@@ -67,4 +69,4 @@ this research round; formal checking belongs to the separate integration workflo
 ## Launch format
 
 Use the [one-sentence, full plain URL specification](../../generic-launch-prompt.md)
-only after explicit readiness and launch. No launch is issued by this draft.
+for this reviewed, maintainer-authorized launch; use only an assigned active ID.

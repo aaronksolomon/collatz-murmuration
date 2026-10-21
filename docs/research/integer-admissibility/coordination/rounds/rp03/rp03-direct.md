@@ -1,6 +1,7 @@
 # RP03 — numerical admission, joining and original repayment cost
 
-Status: **draft scientific direction; not launched**.
+Status: **operational scientific direction; launch adopted 2026-10-21**.
+[Exact launch freeze and readiness](../cr16/2026-10-21-cr16-CPR1-04-int.md).
 
 ## Common question
 

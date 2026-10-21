@@ -1,6 +1,7 @@
 # CR16 — compatibility and collective repair
 
-Status: **draft scientific direction; not launched**.
+Status: **operational scientific direction; launch adopted 2026-10-21**.
+[Exact launch freeze and readiness](2026-10-21-cr16-CPR1-04-int.md).
 
 ## Common question
 

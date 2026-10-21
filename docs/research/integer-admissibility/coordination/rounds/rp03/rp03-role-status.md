@@ -1,28 +1,27 @@
-# RP03 role/status board — DRAFT, not launched
+# RP03 role/status board — OPERATIONAL, launch adopted 2026-10-21
 
 [Contract](AGENTS.md) · [direction](rp03-direct.md) · [priors](rp03-prior-map.md)
-· [shared guidance](../cr16/2026-10-19-cr16-CPR1-01-prop.md). Proposed sole mathematical lead: **DENALI3**.
+· [shared guidance](../cr16/2026-10-19-cr16-CPR1-01-prop.md). Sole mathematical lead: **DENALI3**.
 
 ## Current wave instructions
 
-Updated: **2026-10-21 12:37:53 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-21 13:23:54 -0700 (America/Los_Angeles)**.
 
-**Preparation only; no agents invoked.** Proposed first wave: independently
+**Launch adopted; awaiting assigned researcher check-ins.** First wave: independently
 attack the common question in the direct file, using the shared joining/scale
 themes as optional routes. Seek exclusion, a structural reduction, or an attained
 limit with a precise next missing attachment. Consolidate strongest statements,
 challenge vulnerable transfers and prune absorbed restrictions at material
 checkpoints. No separate audit-only wave or mandatory experiment is prescribed.
-[SABLE16 refinements and dispositions](../cr16/2026-10-21-cr16-CPR1-02-int.md) are incorporated in the draft
+[SABLE16 refinements and dispositions](../cr16/2026-10-21-cr16-CPR1-02-int.md) are incorporated in the operational
 direction: strongest-prior comparisons and optional joint-occupancy, order,
 distribution and repayment lenses. They add no fixed lanes or reporting layer.
 **Maintainer-selected 5/5/3 trial:** this board has 3 active fresh
-reservations. [Trial decision and evaluation](../cr16/2026-10-21-cr16-CPR1-03-int.md). Final launch readiness
-and explicit maintainer launch remain outstanding.
+reservations. [Trial decision and evaluation](../cr16/2026-10-21-cr16-CPR1-03-int.md). [Readiness PASS and adoption](../cr16/2026-10-21-cr16-CPR1-04-int.md). The maintainer invokes the assigned chats; this notice claims no runtime activity.
 
 ## Claim registry — ID-only first commit
 
-Proposed fresh identities: mountains, suffix `3`. Only explicitly launched assigned agents
+Assigned fresh identities: mountains, suffix `3`. Only assigned agents
 claim. First commit changes only the exact own `claim:ID` row with a fresh token;
 work/status follows verified remote claim. No research in the first commit.
 

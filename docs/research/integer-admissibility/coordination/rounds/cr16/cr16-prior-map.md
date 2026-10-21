@@ -1,4 +1,4 @@
-# CR16 focused prior map — draft selection
+# CR16 focused prior map — operational source selection
 
 Baseline: `5da2a91ccc084ce5755242f14874ad32a2252893`. This is a source map, not a compact theorem substitute.
 Read owning context and exact statements only for the route actually used.
