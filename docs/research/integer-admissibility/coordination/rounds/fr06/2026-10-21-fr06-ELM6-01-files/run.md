@@ -127,3 +127,50 @@ else:
     print("NULL: no single-slot repair")
 \`\`\`
 Disposition: a witness disproves robustness of the flat-prefix failure under a one-slot height perturbation, *within this finite interval only*. It does not extend to a genuine same-root, period-\(u\) integral history or the selected source mass. A null result does not prohibit longer excursions.
+
+## Executed follow-up B — exact one-slot attained witness
+
+The frozen finite enumeration found a witness at the first accepted index \(i=11\), with changes at zero-based exponents 11 and 12:
+\[
+(e_{11}^0,e_{12}^0)=(2,1)\longmapsto(e_{11},e_{12})=(1,2),\qquad
+L_{12}=1,\quad L_t=0\ (t\ne12,\ 0\le t\le48).
+\]
+The complete 48-symbol exponent word is
+\`121212212121221212212122121212212122121212212122\`; total exponent \(E_{48}=76\).
+
+The *one* exact integer source and terminal state are
+\[
+x=35426307635295000615931,\quad
+X_{48}=37399555943842129161103.
+\]
+The direct word run checked every \(t=0,\ldots,47\):
+\(\nu_2(3X_t+1)=e_t\) exactly, all resulting states are positive odd integers,
+\[
+\min_{0\le t\le48}X_t=35426307635295000615931,\quad
+\max_{0\le t\le48}X_t=71819276260409585656481.
+\]
+In particular \(2^{74}<x<2^{75}\) and all prefix states exceed \(2^{71}\).
+Near the perturbed pair, the exact states are
+\[
+\begin{aligned}
+X_{10}&=63839356675919631694649,\\
+X_{11}&=47879517506939723770987,\\
+X_{12}&=71819276260409585656481,\\
+X_{13}&=53864457195307189242361.
+\end{aligned}
+\]
+Independent terminal odd-cylinder certificate:
+\[
+3^{48}\equiv79766443076872509863361\pmod{2^{77}},\qquad
+C_{48}\equiv3155211057486806233285\pmod{2^{77}},
+\]
+and for the displayed \(x\),
+\[
+3^{48}x+C_{48}\equiv
+75557863725914323419136=2^{76}\pmod{2^{77}}.
+\]
+The standard positive-exponent word-cylinder implication (or direct 48-step verification) ensures that the original word is attained with exact valuations, not just terminal congruence.
+
+**Disposition:** **attained finite-local opposite outcome** for Lemma B's fragile flat-template obstruction. A *single* one-index height increment suffices to admit an odd-integer 48-step prefix in the same root magnitude band. This does not supply an integer closing orbit, root/head license, the required original \(\mathcal A_1\), nor the far-later 250-step matched connector in the one rational countermodel. Without a theorem forcing repeated disjoint height departures in a compulsory population, the 48-edge cylinder rejection cannot be promoted to a growing common-resource cost.
+
+No further search was performed; the experiment stops at the preregistered first witness.
