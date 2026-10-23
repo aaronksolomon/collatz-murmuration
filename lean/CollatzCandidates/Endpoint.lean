@@ -1,6 +1,7 @@
 import CollatzCandidates.Quotient
 import Init.Data.Int.Order
 import CollatzCandidates.Cycles
+import CollatzCandidates.Rooting
 
 /-!
 # IAQH endpoint equivalence and the same-root consumer
@@ -815,3 +816,55 @@ theorem endpointOfExplicitPhysicalLegalCutNoLowerPremise
 end CollatzCandidates.EndpointArithmetic
 
 #print axioms CollatzCandidates.EndpointArithmetic.endpointOfExplicitPhysicalLegalCutNoLowerPremise
+
+/-!
+LARCH1/08 actual canonical-cut application.
+
+This theorem is a thin consumer of compiled
+Rooting.rawCycle_exists_legal_rotation for the identical supplied
+Cycles.RawCycle w. It introduces no independent positive/nonnegative
+state or unrelated cut. The original nontrivial strict upper strip,
+positive letters and nonnegative physical root remain caller hypotheses.
+
+Compile, source review, imported acceptance closure and replay
+are separate evidence gates.
+-/
+
+namespace CollatzCandidates.EndpointArithmetic
+
+open ProfileKernel QuotientArithmetic
+
+/-- The same physical maximizing cut and root, with no independent cut premise.
+Input strip is strictly upper only; the actual nonnegative rooted cycle
+supplies lower strip. All u,a,k,H,D belong to that rotated chronological word. -/
+theorem endpointOfActuallyChosenRawCycleNoLowerPremise
+    {w : Words.ExponentWord}
+    (c : Cycles.RawCycle w)
+    (hw : w ≠ []) (hroot : 0 ≤ c.root)
+    (hpos : ∀ i, i < w.length → 1 ≤ w.getD i 0)
+    (hhi : Words.totalExponent w < 2 * w.length) :
+    ∃ (s : Nat) (y : Int) (c' : Cycles.RawCycle (w.rotate s))
+      (X : Nat),
+      s < w.length ∧ 0 < y ∧
+      Cycles.Path (w.take s) c.root y ∧ c'.root = y ∧
+      (X : Int) = y ∧ X = c'.root.toNat ∧
+      (∀ t : Nat, t ≤ w.length →
+        Words.prefixExponent (w.rotate s) t ≤
+          t * Words.totalExponent w / w.length) ∧
+      (let u := (w.rotate s).length
+       let a := wordGapGcd (w.rotate s)
+       let k := wordQuotientCount (w.rotate s)
+       let H := wordHeight u a k (w.rotate s)
+       let D := 2 ^ Words.totalExponent (w.rotate s) - 3 ^ u
+       0 < a ∧ 0 < k ∧ a * k < u ∧
+         HeightLegal u (floorC u k) H ∧
+         coefficientGcd (coefficientWord u k H) = 1 ∧
+         Nat.Coprime ((2 ^ a - 1) / Nat.gcd D (2 ^ a - 1))
+           (D / Nat.gcd D (2 ^ a - 1)) ∧
+         0 < X ∧ reducedEndpoint u a k D H X) := by
+  exact endpointOfExplicitPhysicalLegalCutNoLowerPremise c hw hroot hpos hhi
+    (Rooting.rawCycle_exists_legal_rotation c hw)
+
+end CollatzCandidates.EndpointArithmetic
+
+#print axioms CollatzCandidates.EndpointArithmetic.endpointOfActuallyChosenRawCycleNoLowerPremise
