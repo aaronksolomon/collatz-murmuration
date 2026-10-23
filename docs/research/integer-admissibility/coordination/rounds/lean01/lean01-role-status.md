@@ -1,6 +1,7 @@
 # LEAN01 roles and status
 
-Continuation routing updated 2026-10-20 for Phase II operations. All five
+Continuation routing updated 2026-10-22 for the maintainer-requested
+consolidation pass before a proposed LEAN02 successor. All five
 researchers retain their claims, owned components and review independence.
 The frozen two-consumer pilot remains active;
 explicit resumes are required. Status rows below are each author's last report,
@@ -16,6 +17,102 @@ needs explicit resume; this board update starts nobody. The frozen direction,
 ownership, review independence and acceptance gates remain in force.
 Independent operations delta review of this resource-policy change is pending;
 new owners/modules still need their own reviewed infrastructure update.
+
+## Current assignment — consolidation before LEAN02, 2026-10-22
+
+The maintainer confirmed that no researchers were resumed after Phase II setup
+and requested this consolidation assignment and resume list. Baseline: main
+`529daf3915c91017c95dd05105bf6b1582b112c8`; candidate heads remain LCYCLE1
+`9d724386cd62c98c81a8fb9c9271152d44f622d2` and LARCH1
+`1f50c0e6f62e6fdbca875c3594bb314d4f1f010a`. Fetch and compare actual revisions
+on re-entry. Historical participant rows below are not evidence of live work.
+
+**Resume LCYCLE1, LARCH1 and LCHECK1 for one consolidation pass.** This is
+the current task selection within the frozen LEAN01 mission and takes precedence
+over the broader continuation priorities below. The maintainer performs the
+actual resumes; this board starts nobody. Retain existing identities/tokens,
+branches and ownership. Phase II's meaningful-check allowance and per-run limits
+apply; exhausted pilot check counts in old work are superseded.
+
+### LCYCLE1 — settle the cycle/rooting delivery
+
+- Check the exact [Rooting /07 repair](2026-10-18-lean01-LCYCLE1-07-work.md)
+  (source blob `d817660754773fdb2800354ab4249b887c3c8c5a`) against its
+  passing pinned dependencies; retain the report and actual axiom outputs.
+- Request LCHECK1's delta review of [Cycles /08](2026-10-19-lean01-LCYCLE1-08-work.md)
+  (blob `91992def244a4179f9cc3a5a23a16d8189ae29b1`), then check the nine
+  all-edge/strict-strip additions under the existing review route. Make focused
+  elaboration or interface repairs where needed; preserve each reviewed revision.
+- Deliver the recommended Cycles/Rooting pair, compatible peer pins and exact
+  conclusions available to Endpoint. Separate passing code from uncompiled or
+  failing successors. For an unresolved obligation, supply the failing target,
+  diagnostics and smallest missing implication. Preserve the actual path/root.
+
+### LARCH1 — settle the endpoint delivery and dependency map
+
+- Reconcile the 42-name PASS with the two /07 successor variants. Check the
+  [44-name physical-cut candidate](2026-10-19-lean01-LARCH1-07-files/EndpointPhysicalCutCandidate.lean)
+  (blob `2f03dbdf18636859205e9cccd832c546445bdb8b`) against its already
+  passing pinned Cycles dependency; it need not wait for repaired Rooting.
+- Identify one recommended endpoint successor and explain the disposition of
+  alternatives without deleting them. State the exact supplied physical-cut and
+  upper-strip premises, which peer theorem discharges each, and whether that
+  composition has actually compiled. If a compatible LCYCLE1 result arrives
+  during this pass, check the minimal owned composition; otherwise pin the
+  missing dependency and leave its application explicitly pending.
+- Update the owned source/dependency map for Profiles, Quotient and Endpoint:
+  authoritative source links, selected files, compatible pins, reusable reviews,
+  actual check coverage and remaining obligations. Capture any essential
+  unpublished reasoning needed by a fresh author. Full endpoint completion is
+  not a prerequisite for this handoff.
+
+### LCHECK1 — independently review the consolidated frontier
+
+- Start with the already published /08 Cycles and /07 physical-cut source
+  deltas while the authors check their code. Reuse unchanged reviews. Check
+  actual domains, nontriviality/strip guards and preservation of the same
+  physical word, cut and root; conditional premises remain explicit.
+- Review delivered repairs at their exact new revisions as available. Reconcile
+  source review with authenticated compiler reports and actual target/axiom
+  coverage. Record ACCEPT, RESTRICT, DISPUTE or pending per affected delta;
+  compilation alone does not establish semantic fidelity or adoption.
+- Publish one concise review disposition for the recommended successor chain,
+  including uncovered revisions and missing dependencies. Disclose material
+  coauthorship and route any affected review to an uninvolved reviewer via LCR1.
+  No new validator/tool implementation is assigned in this pass.
+
+### Delivery, stopping condition and integration
+
+Use one next-sequence owned work/review entry per agent, with matching artifacts
+only as needed; link existing sources rather than copying the research history.
+Each return identifies recommended paths/blobs and branch commits, exact peer
+pins, immutable check reports and coverage, reusable reviews, and the smallest
+remaining obligations. State which alternative drafts are superseded for use,
+while preserving their bytes and evidence. Follow the shared direction/work
+checkpoints in your own status row; do not repeat the ID claim.
+
+This pass is complete for an agent when its assigned artifacts have an explicit,
+reproducible disposition and a fresh successor can continue without that chat.
+Continue focused repairs while they yield new information; export a precise
+blocker if progress would require a new proof route or broader redesign.
+Do not start another mathematical batch or wait indefinitely for peers. Complete
+independent consolidation work, mark unavailable peer evidence pending, then
+return `awaiting-resume` with “consolidation handoff complete” or the concrete
+remaining blocker. This finite handoff is the current requested endpoint for
+these resumes, superseding open-ended continuation after its completion.
+
+LCR1 will reconcile the returned revisions into one successor starting baseline,
+preserve the 27 adopted Words/Incoming declarations, and identify any eligible
+incremental adoption under the existing independent review/replay gates. LEAN01
+is not closed by this assignment; unresolved obligations need explicit transfer
+or disposition before closure. LEAN02 preparation will name fresh owners and
+record ownership/branch changes before any new writer starts. The current trusted
+runner is still LEAN01-specific and needs a reviewed configuration change.
+
+LWORD1 and LREUSE1 need no routine resume; request them only for a concrete
+provider defect or independent-review gap. LOR1's Phase II operations delta
+review remains pending and should be included in the actual LEAN02 transition
+review once its setup files exist; it is not silently discharged by this pass.
 
 ## Standing continuation instructions — 2026-10-18
 
