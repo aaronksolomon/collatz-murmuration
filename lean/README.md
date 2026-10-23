@@ -142,3 +142,10 @@ local-library imports, and replays the root with the pinned checker. Run the sam
 mechanical sequence locally with `tools/run_lean_acceptance.py prepare` and
 `audit`; `--help` shows the exact inputs. Source freshness, promoted-byte review and explicit adoption are recorded
 separately in the crosswalk and LCR1/07 disposition.
+
+
+LEAN02 successor preparation and the exact consolidated candidate baseline are
+on the [LEAN02 board](../docs/research/integer-admissibility/coordination/rounds/lean02/lean02-role-status.md).
+Trusted lane assignments now live in `tools/lean_cloud_registry.py`; new owner
+branches remain gated on independent operations review and LCR1 readiness.
+The original library/toolchain and accepted foundation are reused.

@@ -14,7 +14,7 @@ jobs:
       github.event.workflow_run.head_repository.full_name == github.repository &&
       (github.event.workflow_run.event == 'workflow_dispatch' ||
        (github.event.workflow_run.event == 'push' &&
-        contains(fromJSON('["lean01/lword1","lean01/lcycle1","lean01/larch1","lean01/lreuse1","lean01/lcheck1"]'), github.event.workflow_run.head_branch)))
+        contains(fromJSON('["lean01/lword1","lean01/lcycle1","lean01/larch1","lean01/lreuse1","lean01/lcheck1","lean02/lcycle2","lean02/larch2","lean02/lverify2"]'), github.event.workflow_run.head_branch)))
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:

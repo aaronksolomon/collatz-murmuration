@@ -7,6 +7,7 @@ from typing import Any
 
 import pytest
 
+from tools.lean_cloud_registry import BRANCHES
 from tools.publish_lean_cloud_report import (
     MAX_REPORT_BYTES,
     ApiError,
@@ -377,7 +378,7 @@ def schema2_report(agent="LWORD1", status="passed"):
     report = {
         "schema_version": 2,
         "agent": agent,
-        "source_branch": f"lean01/{agent.lower()}",
+        "source_branch": BRANCHES[agent],
         "source_commit": "a" * 40,
         "workflow_commit": "b" * 40,
         "infrastructure_commit": "c" * 40,
@@ -408,7 +409,7 @@ def snapshot_api(report, manifest):
     return FakeApi([snapshot_response(manifest)] + [snapshot_response(b"hello") for _ in range(count)])
 
 
-@pytest.mark.parametrize("agent", ["LWORD1", "LCYCLE1", "LARCH1", "LREUSE1", "LCHECK1"])
+@pytest.mark.parametrize("agent", list(BRANCHES))
 def test_team_agents_publish_authenticated_owned_snapshots(agent):
     report, manifest = schema2_report(agent)
     path, content = validated(report)
@@ -419,7 +420,7 @@ def test_team_agents_publish_authenticated_owned_snapshots(agent):
     assert api.calls[-1][0] == "PUT"
 
 
-@pytest.mark.parametrize("agent", ["LCYCLE1", "LARCH1", "LREUSE1", "LCHECK1"])
+@pytest.mark.parametrize("agent", [agent for agent in BRANCHES if agent != "LWORD1"])
 def test_push_binds_team_identity_to_trusted_branch(agent):
     report, _ = schema2_report(agent)
     report["source_commit"] = "b" * 40
@@ -428,7 +429,7 @@ def test_push_binds_team_identity_to_trusted_branch(agent):
         validate_report(json.dumps(report).encode(), **kwargs)
     with pytest.raises(PublishError, match="trusted source branch"):
         validate_report(json.dumps(report).encode(), source_branch="lean01/lword1", **kwargs)
-    validate_report(json.dumps(report).encode(), source_branch=f"lean01/{agent.lower()}", **kwargs)
+    validate_report(json.dumps(report).encode(), source_branch=BRANCHES[agent], **kwargs)
 
 
 @pytest.mark.parametrize("field", ["manifest_blob", "manifest_sha256"])
@@ -587,3 +588,11 @@ def test_optional_cycle_dependency_uses_trusted_registry(agent):
     report["manifest_sha256"] = hashlib.sha256(manifest).hexdigest()
     validated(report)
     verify_source(snapshot_api(report, manifest), report)
+
+
+@pytest.mark.parametrize("agent", ["LCYCLE2", "LARCH2", "LVERIFY2"])
+def test_successor_cannot_publish_under_old_round(agent):
+    report, _ = schema2_report(agent)
+    report["source_branch"] = f"lean01/{agent.lower()}"
+    with pytest.raises(PublishError, match="registered Lean teams"):
+        validated(report)

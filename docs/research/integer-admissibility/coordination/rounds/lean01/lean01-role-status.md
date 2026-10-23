@@ -18,6 +18,18 @@ ownership, review independence and acceptance gates remain in force.
 Independent operations delta review of this resource-policy change is pending;
 new owners/modules still need their own reviewed infrastructure update.
 
+## Successor preparation — 2026-10-22
+
+The maintainer confirmed the three consolidation returns and requested LEAN02.
+The final [LCHECK1/32 section 8](2026-10-22-lean01-LCHECK1-32-rev.md#8-final-post-handoff-result-46-name-endpoint-and-26-name-cyclesrooting-genuinely-compile-on-one-pin)
+records the jointly checked 26+46 candidate chain at LCYCLE1 `28f8d439` and
+LARCH1 `0c741da6`, superseding the earlier source-only/pending-joint-build frontier
+below. The finite consolidation assignment is complete. Continue with the
+[LEAN02 setup and review board](../lean02/lean02-role-status.md); no further
+blanket LEAN01 author resume is requested. The successor is in prelaunch review.
+Source-domain transfer and adoption remain pending; this is not closure of the
+whole pilot or adoption of the candidate chain. Preserve author rows/history.
+
 ## Current assignment — consolidation before LEAN02, 2026-10-22
 
 The maintainer confirmed that no researchers were resumed after Phase II setup

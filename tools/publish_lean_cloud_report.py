@@ -19,13 +19,15 @@ from typing import Any
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
+from tools.lean_cloud_registry import BRANCHES
+
 MAX_REPORT_BYTES = 256 * 1024
 MAX_RESPONSE_BYTES = 2 * MAX_REPORT_BYTES + 64 * 1024
 SHA_RE = re.compile(r"[0-9a-f]{40}")
 REPOSITORY_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.-]*/[A-Za-z0-9][A-Za-z0-9_.-]*")
 STATUSES = {"passed", "failed", "setup_failed", "timeout", "not_ready", "dependency_failed"}
 MODES = {"words", "candidate", "smoke-pass", "smoke-fail"}
-AGENTS = {"LWORD1", "LCYCLE1", "LARCH1", "LREUSE1", "LCHECK1"}
+AGENTS = set(BRANCHES)
 
 
 class PublishError(ValueError):
@@ -167,8 +169,8 @@ def validate_report(
     if type(version) is not int or version not in (1, 2):
         raise PublishError("Unsupported report schema")
     agent = report.get("agent")
-    if not isinstance(agent, str) or agent not in AGENTS or report.get("source_branch") != f"lean01/{agent.lower()}":
-        raise PublishError("Report is outside the LEAN01 team")
+    if not isinstance(agent, str) or agent not in AGENTS or report.get("source_branch") != BRANCHES[agent]:
+        raise PublishError("Report is outside the registered Lean teams")
     if version == 1 and agent != "LWORD1":
         raise PublishError("Report is outside the LWORD1 pilot")
     source = report.get("source_commit")
@@ -375,10 +377,12 @@ def verify_dependency_sources(api: GitHubApi, report: dict[str, Any], plan: dict
 def publish_report(api: GitHubApi, path: str, content: bytes) -> str:
     """Create only: reread on bounded conflicts, never send a SHA for overwrite."""
     if not re.fullmatch(
-        r"lean/check-results/(?:LWORD1|LCYCLE1|LARCH1|LREUSE1|LCHECK1)/[0-9a-f]{40}/[1-9][0-9]{0,19}-[1-9][0-9]{0,19}\.json",
+        r"lean/check-results/(?:"
+        + "|".join(re.escape(agent) for agent in sorted(AGENTS))
+        + r")/[0-9a-f]{40}/[1-9][0-9]{0,19}-[1-9][0-9]{0,19}\.json",
         path,
     ):
-        raise PublishError("Publication path is outside the LEAN01 team")
+        raise PublishError("Publication path is outside the registered Lean teams")
     if len(content) > MAX_REPORT_BYTES:
         raise PublishError("Report exceeds the size limit")
     for retry in range(5):
@@ -392,7 +396,7 @@ def publish_report(api: GitHubApi, path: str, content: bytes) -> str:
                 "PUT",
                 path,
                 {
-                    "message": "Record LEAN01 cloud compiler feedback",
+                    "message": "Record Lean cloud compiler feedback",
                     "content": base64.b64encode(content).decode("ascii"),
                     "branch": "main",
                 },

@@ -2,9 +2,11 @@
 
 from __future__ import annotations
 
+import ast
 import hashlib
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -240,6 +242,62 @@ class TeamCloudCheckTests(CloudCheckTests):
     def team_init(self, agent: str = "LCYCLE1") -> dict:
         with patch("tools.lean_cloud_check.fetch_peer", return_value=(self.bytes, blob_sha(self.bytes))):
             return initialize(self.infra, self.source, self.output, self.sha, "12", "1", "candidate", agent)
+
+    def test_workflow_allowlists_match_trusted_registry(self) -> None:
+        from tools.lean_cloud_registry import BRANCHES
+
+        root = Path(__file__).resolve().parents[1]
+        candidate = (root / ".github/workflows/lean-candidate.yml").read_text()
+        publisher = (root / ".github/workflows/lean-candidate-report.yml").read_text()
+        branches = ast.literal_eval(re.search(r"branches: (\[.*\])", candidate).group(1))
+        options = re.search(r"options: \[(.*?)\]", candidate).group(1).split(", ")
+        self.assertEqual(set(branches), set(BRANCHES.values()))
+        self.assertEqual(set(options), {agent.lower() for agent in BRANCHES})
+        guards = [json.loads(value) for value in re.findall(r"fromJSON\('(\[.*?\])'\)", candidate)]
+        ref_guard = next(values for values in guards if values[0].startswith("refs/heads/"))
+        self.assertEqual(set(ref_guard), {"refs/heads/" + branch for branch in BRANCHES.values()})
+        successor = {agent.lower() for agent, branch in BRANCHES.items() if branch.startswith("lean02/")}
+        self.assertTrue(all(set(values) == successor for values in guards if values is not ref_guard))
+        publish_guard = json.loads(re.search(r"fromJSON\('(\[.*?\])'\)", publisher).group(1))
+        self.assertEqual(set(publish_guard), set(BRANCHES.values()))
+
+    def test_successor_initializes_with_registered_branch(self) -> None:
+        self.write_plan("LCYCLE2")
+        report = self.team_init("lean02/lcycle2")
+        self.assertEqual(report["status"], "setup_pending")
+        self.assertEqual(report["agent"], "LCYCLE2")
+        self.assertEqual(report["source_branch"], "lean02/lcycle2")
+        with self.assertRaises(ValueError):
+            self.team_init("lean01/lcycle2")
+        with self.assertRaises(ValueError):
+            self.team_init("lean02/lcycle1")
+
+    def test_successor_rejects_unowned_source_and_overlapping_providers(self) -> None:
+        plan = self.write_plan("LCYCLE2")
+        plan["files"].append("lean/CollatzCandidates/Endpoint.lean")
+        with self.assertRaises(ValueError):
+            validate_plan(plan, "LCYCLE2")
+        plan = self.write_plan("LARCH2")
+        for provider in ("LCYCLE1", "LCYCLE2"):
+            plan["dependencies"].append({"agent": provider, "commit": "d" * 40, "files": list(OWNERS[provider])})
+        with self.assertRaises(ValueError):
+            validate_plan(plan, "LARCH2")
+
+    def test_successor_dependency_order_ignores_manifest_order(self) -> None:
+        from tools.lean_cloud_check import candidate_build_commands
+
+        dependencies = [
+            {"agent": agent, "commit": "d" * 40, "files": list(OWNERS[agent])}
+            for agent in ("LARCH2", "LCYCLE2", "LWORD1")
+        ]
+        plan = self.write_plan("LVERIFY2", dependencies=dependencies)
+        validate_plan(plan, "LVERIFY2")
+        report = self.team_init("LVERIFY2")
+        stages = candidate_build_commands(report)
+        commands = [command for stage, command in stages if stage == "dependency-build"]
+        self.assertEqual(commands[0], ["lake", "build", "+CollatzCandidates.Words"])
+        self.assertIn("+CollatzCandidates.Cycles", commands[1])
+        self.assertIn("+CollatzCandidates.Endpoint", commands[2])
 
     def test_team_builds_pinned_dependencies_first(self) -> None:
         plan = self.write_plan()

@@ -2,7 +2,7 @@ name: Lean candidate cloud check
 
 on:
   push:
-    branches: ['lean01/lword1', 'lean01/lcycle1', 'lean01/larch1', 'lean01/lreuse1', 'lean01/lcheck1']
+    branches: ['lean01/lword1', 'lean01/lcycle1', 'lean01/larch1', 'lean01/lreuse1', 'lean01/lcheck1', 'lean02/lcycle2', 'lean02/larch2', 'lean02/lverify2']
     paths:
       - 'lean/CollatzCandidates/**'
       - 'lean/cloud-check.json'
@@ -14,7 +14,7 @@ on:
       agent:
         description: Assigned candidate owner
         type: choice
-        options: [lword1, lcycle1, larch1, lreuse1, lcheck1]
+        options: [lword1, lcycle1, larch1, lreuse1, lcheck1, lcycle2, larch2, lverify2]
         default: lword1
       mode:
         description: Candidate check or independent workflow fixture
@@ -26,19 +26,19 @@ permissions:
   contents: read
 
 concurrency:
-  group: lean-cloud-${{ github.event_name == 'push' && github.ref_name || format('lean01/{0}', github.event.inputs.agent || 'lword1') }}
+  group: lean-cloud-${{ github.event_name == 'push' && github.ref_name || format('{0}/{1}', contains(fromJSON('["lcycle2","larch2","lverify2"]'), github.event.inputs.agent) && 'lean02' || 'lean01', github.event.inputs.agent || 'lword1') }}
   cancel-in-progress: false
 
 jobs:
   compile:
-    if: github.event_name == 'workflow_dispatch' || contains(fromJSON('["refs/heads/lean01/lword1","refs/heads/lean01/lcycle1","refs/heads/lean01/larch1","refs/heads/lean01/lreuse1","refs/heads/lean01/lcheck1"]'), github.ref)
+    if: github.event_name == 'workflow_dispatch' || contains(fromJSON('["refs/heads/lean01/lword1","refs/heads/lean01/lcycle1","refs/heads/lean01/larch1","refs/heads/lean01/lreuse1","refs/heads/lean01/lcheck1","refs/heads/lean02/lcycle2","refs/heads/lean02/larch2","refs/heads/lean02/lverify2"]'), github.ref)
     runs-on: ubuntu-latest
     timeout-minutes: 25
     env:
       LEAN_NUM_THREADS: '1'
       MATHLIB_NO_CACHE_ON_UPDATE: '1'
       CHECK_MODE: ${{ github.event.inputs.mode || 'candidate' }}
-      CHECK_BRANCH: ${{ github.event_name == 'push' && github.ref_name || format('lean01/{0}', github.event.inputs.agent || 'lword1') }}
+      CHECK_BRANCH: ${{ github.event_name == 'push' && github.ref_name || format('{0}/{1}', contains(fromJSON('["lcycle2","larch2","lverify2"]'), github.event.inputs.agent) && 'lean02' || 'lean01', github.event.inputs.agent || 'lword1') }}
     steps:
       - name: Check out trusted infrastructure
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4

@@ -1,4 +1,4 @@
-"""Produce pinned, file-based compiler feedback for the bounded LEAN01 team."""
+"""Produce pinned, file-based compiler feedback for the registered Lean teams."""
 
 from __future__ import annotations
 
@@ -17,6 +17,8 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
+from tools.lean_cloud_registry import ALLOWED_PEERS, BRANCHES, BUILD_ORDER, OWNERS, REQUIRED_PEERS, resolve_agent
+
 SOURCE = "lean/CollatzCandidates/Words.lean"
 MAX_REPORT_BYTES = 128 * 1024
 STREAM_BYTES = 20 * 1024
@@ -34,30 +36,6 @@ print(f"Discovered {count} candidate Python tests.", flush=True)
 result = unittest.TextTestRunner(verbosity=2).run(suite)
 sys.exit(0 if result.wasSuccessful() else 1)
 """
-OWNERS = {
-    "LWORD1": (SOURCE,),
-    "LCYCLE1": ("lean/CollatzCandidates/Cycles.lean", "lean/CollatzCandidates/Rooting.lean"),
-    "LARCH1": tuple(f"lean/CollatzCandidates/{name}.lean" for name in ("Profiles", "Quotient", "Endpoint")),
-    "LREUSE1": tuple(
-        f"lean/CollatzCandidates/{name}.lean" for name in ("Incoming", "IncomingAudit", "IncomingFixtures")
-    ),
-    "LCHECK1": (
-        "lean/CollatzCandidates/Validation/WordsFixtures.lean",
-        "lean/CollatzCandidates/Validation/ProfileFixtures.lean",
-        "tools/check_acceptance.py",
-        "tests/test_check_acceptance.py",
-    ),
-}
-REQUIRED_PEERS = {
-    "LWORD1": (),
-    "LCYCLE1": ("LWORD1",),
-    "LARCH1": ("LWORD1",),
-    "LREUSE1": ("LWORD1",),
-    "LCHECK1": ("LWORD1", "LARCH1"),
-}
-ALLOWED_PEERS = {agent: required for agent, required in REQUIRED_PEERS.items()}
-ALLOWED_PEERS["LARCH1"] = ("LWORD1", "LCYCLE1")
-ALLOWED_PEERS["LCHECK1"] = ("LWORD1", "LCYCLE1", "LARCH1", "LREUSE1")
 
 
 class NotReadyError(ValueError):
@@ -308,7 +286,7 @@ def initialize(
     mode: str,
     agent: str | None = None,
 ) -> dict:
-    requested_agent = agent.lower().removeprefix("lean01/").upper() if agent else None
+    requested_agent = resolve_agent(agent) if agent else None
     if mode != "candidate" and requested_agent not in {None, "LWORD1"}:
         raise ValueError("legacy words/smoke modes belong to LWORD1")
     if mode == "candidate" or (mode == "words" and (source / MANIFEST).exists()):
@@ -404,13 +382,11 @@ def initialize_candidate(
     run_attempt: str,
     agent: str | None,
 ) -> dict:
-    agent = (agent or git(source, "branch", "--show-current")).lower().removeprefix("lean01/").upper()
-    if agent not in OWNERS:
-        raise ValueError("candidate init requires a known agent or lean01/agent branch")
+    agent = resolve_agent(agent or git(source, "branch", "--show-current"))
     report = {
         "schema_version": 2,
         "agent": agent,
-        "source_branch": f"lean01/{agent.lower()}",
+        "source_branch": BRANCHES[agent],
         "source_commit": full_sha(git(source, "rev-parse", "HEAD")),
         "workflow_commit": full_sha(workflow_commit),
         "infrastructure_commit": full_sha(git(infra, "rev-parse", "HEAD")),
@@ -493,7 +469,7 @@ def candidate_build_commands(report: dict) -> list[tuple[str, list[str]]]:
     stages = [("runtime-version", ["lake", "env", "lean", "--version"])]
     if report["cache_roots"]:
         stages.append(("cache", ["lake", "exe", "cache", "get", *report["cache_roots"]]))
-    for provider in ("LWORD1", "LCYCLE1", "LARCH1", "LREUSE1"):
+    for provider in BUILD_ORDER:
         for dependency in report["dependencies"]:
             if dependency["agent"] == provider:
                 modules = [
@@ -749,7 +725,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--run-id")
     parser.add_argument("--run-attempt")
     parser.add_argument("--mode", choices=MODES, default="words")
-    parser.add_argument("--agent", help="agent ID (case-insensitive) or lean01/agent branch")
+    parser.add_argument("--agent", help="registered agent ID or exact assigned branch")
     args = parser.parse_args(argv)
     if args.stage in ("init", "run") and (args.infra is None or args.source is None):
         parser.error("init/run require --infra and --source")
