@@ -21,7 +21,7 @@
     },
     {
       "agent": "LCYCLE1",
-      "commit": "1be80c5f5a6659214049b49fa06041b952224059",
+      "commit": "28f8d43976a8618d0360ac56d8f227c5ef827ef2",
       "files": [
         "lean/CollatzCandidates/Cycles.lean",
         "lean/CollatzCandidates/Rooting.lean"

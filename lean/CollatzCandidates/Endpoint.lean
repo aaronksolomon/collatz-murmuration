@@ -868,3 +868,56 @@ theorem endpointOfActuallyChosenRawCycleNoLowerPremise
 end CollatzCandidates.EndpointArithmetic
 
 #print axioms CollatzCandidates.EndpointArithmetic.endpointOfActuallyChosenRawCycleNoLowerPremise
+
+/-!
+LARCH1/08 final thin source-to-endpoint corollary.
+
+The input is an actual literal signed integer closed RawCycle whose original
+physical root is strictly above 1 and whose chronological exponent letters
+are positive. Compiled LCYCLE1/08 strict strip supplies the missing upper
+bound for THIS root and THIS word; the earlier chosen-cut consumer supplies
+the same actual phase s, rotated c', physical y, and Nat X.
+No unrelated root, assumed prefix cut or least-period assertion is added.
+This is still candidate code; independent scope review, complete accepted
+origin/axiom audit, leanchecker replay and adoption belong to later gates.
+-/
+
+namespace CollatzCandidates.EndpointArithmetic
+
+open ProfileKernel QuotientArithmetic
+
+/-- Conditional CR13 physical same-root endpoint for a nonempty nonunit
+positive raw integer cycle. Both source strip inequalities and the physical
+maximizing cut are derived from checked real-cycle provider theorems. -/
+theorem endpointOfNontrivialPositiveRawCycle
+    {w : Words.ExponentWord}
+    (c : Cycles.RawCycle w)
+    (hw : w ≠ []) (hroot : 1 < c.root)
+    (hpos : ∀ i, i < w.length → 1 ≤ w.getD i 0) :
+    ∃ (s : Nat) (y : Int) (c' : Cycles.RawCycle (w.rotate s))
+      (X : Nat),
+      s < w.length ∧ 0 < y ∧
+      Cycles.Path (w.take s) c.root y ∧ c'.root = y ∧
+      (X : Int) = y ∧ X = c'.root.toNat ∧
+      (∀ t : Nat, t ≤ w.length →
+        Words.prefixExponent (w.rotate s) t ≤
+          t * Words.totalExponent w / w.length) ∧
+      (let u := (w.rotate s).length
+       let a := wordGapGcd (w.rotate s)
+       let k := wordQuotientCount (w.rotate s)
+       let H := wordHeight u a k (w.rotate s)
+       let D := 2 ^ Words.totalExponent (w.rotate s) - 3 ^ u
+       0 < a ∧ 0 < k ∧ a * k < u ∧
+         HeightLegal u (floorC u k) H ∧
+         coefficientGcd (coefficientWord u k H) = 1 ∧
+         Nat.Coprime ((2 ^ a - 1) / Nat.gcd D (2 ^ a - 1))
+           (D / Nat.gcd D (2 ^ a - 1)) ∧
+         0 < X ∧ reducedEndpoint u a k D H X) := by
+  have hnonneg : (0 : Int) ≤ c.root := by omega
+  have hhi : Words.totalExponent w < 2 * w.length :=
+    (Cycles.RawCycle.strict_strip_of_root_gt_one c hw hroot).2
+  exact endpointOfActuallyChosenRawCycleNoLowerPremise c hw hnonneg hpos hhi
+
+end CollatzCandidates.EndpointArithmetic
+
+#print axioms CollatzCandidates.EndpointArithmetic.endpointOfNontrivialPositiveRawCycle
