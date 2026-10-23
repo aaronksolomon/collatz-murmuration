@@ -680,7 +680,7 @@ theorem RawCycle.two_pow_lt_four_pow {w : ExponentWord}
   | cons e v =>
       have hpath := c.path.upper_power_lt_of_start_gt_one hroot
       have hp : 0 < c.root := by omega
-      exact (mul_lt_mul_right hp).mp hpath
+      exact lt_of_mul_lt_mul_right hpath hp.le
 
 /-- For a genuine nontrivial positive integer cycle, the original strict
 strip follows from the actual signed RawCycle and root>1, NOT from a
