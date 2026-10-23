@@ -215,7 +215,13 @@ theorem rawCycle_exists_positive_legal_rotation {w : ExponentWord}
   obtain ⟨s, hs, y, c', hpath, hroot, hcut⟩ :=
     rawCycle_exists_legal_rotation c hw
   have hwrot : w.rotate s ≠ [] := by
-    simpa only [List.rotate_eq_nil_iff] using hw
+    intro hnil
+    have hlen : (w.rotate s).length = w.length :=
+      List.length_rotate w s
+    rw [hnil] at hlen
+    cases w with
+    | nil => exact hw rfl
+    | cons _ _ => simp at hlen
   have hdrot : 0 < Cycles.determinant (w.rotate s) := by
     rwa [Cycles.determinant_rotate w s (Nat.le_of_lt hs)]
   have hy : 0 < y := by
