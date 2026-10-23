@@ -1,13 +1,13 @@
-# SR01 role/status board — DRAFT, not launched
+# SR01 role/status board — ACTIVE
 
 [Contract](AGENTS.md) · [direction](sr01-direct.md) · [priors](sr01-prior-map.md)
-· [selection](2026-10-22-sr01-CPR1-01-prop.md). Proposed sole lead: **AGATE1**.
+· [selection](2026-10-22-sr01-CPR1-01-prop.md). Assigned sole lead: **AGATE1**.
 
 ## Current wave instructions
 
-Updated: **2026-10-22 22:19:48 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-22 22:31:41 -0700 (America/Los_Angeles)**.
 
-**Preparation only; no research agents invoked.** Proposed first wave: independently
+**Launch authorized; first research wave.** After ID-only claim and intake, independently
 investigate the basic mechanisms of integer realization/non-realization on
 (65,41), using the complete 192-minimum carrier for target coverage and explicitly
 scoped families for other questions. The [refined direction](sr01-direct.md)
@@ -23,10 +23,9 @@ Publish a concise own-row question/approach/discriminator after intake, before
 substantial exploration, with work link pending if necessary. Put results,
 partial proofs, informative failures and code evidence in owned work; update the
 row at material changes. No waiting for peer approval, extra commit or quota.
-Original preparation reviews passed at CPR1/01's pinned revision. The
-[refinement receipt](2026-10-22-sr01-SRDOC1-01-int.md) records the changed selection
-and its review status; old signatures do not cover changed text. Explicit
-maintainer launch remains outstanding.
+The [launch receipt](2026-10-22-sr01-CPR1-02-int.md) records independent delta
+review and the final frozen direction. Maintainer-issued prompts invoke the three
+assigned researchers; no peer or all-agent launch barrier applies.
 
 ## Claim registry — ID-only first commit
 

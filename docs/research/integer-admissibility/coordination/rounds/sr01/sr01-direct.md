@@ -1,6 +1,7 @@
 # SR01 — Basin-free integer-realization laboratory at (65,41)
 
-Status: **DRAFT; not launched**.
+Status: **ACTIVE; final direction frozen at maintainer-authorized launch**.
+[Launch and review receipt](2026-10-22-sr01-CPR1-02-int.md).
 [Selection and CF comparison](2026-10-22-sr01-CPR1-01-prop.md).
 [Maintainer-requested discovery refinement](2026-10-22-sr01-SRDOC1-01-int.md).
 

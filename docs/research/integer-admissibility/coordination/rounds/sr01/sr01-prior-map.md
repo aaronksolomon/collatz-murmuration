@@ -1,4 +1,4 @@
-# SR01 focused prior map — draft
+# SR01 focused prior map — active launch baseline
 
 ## Licensed starting facts
 

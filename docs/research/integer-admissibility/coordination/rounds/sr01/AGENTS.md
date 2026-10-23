@@ -1,4 +1,4 @@
-# SR01 operating contract — DRAFT, not launched
+# SR01 operating contract — FINAL / ACTIVE
 
 A fresh assigned researcher's first commit is ONLY its ID claim in its reserved
 board row, with one fresh immutable token; no work file or status report. Read
@@ -20,29 +20,29 @@ no-basin/no-minimum-length hypothetical restricts theorem dependencies.
 Publish early own-row question→approach→discriminator, then significant owned
 work and next direction. Continue immediately; no approval/all-peer wait.
 
-## Draft team and launch
+## Team and launch
 
-Proposed three fresh mineral/gemstone lineages: **AGATE1** (sole mathematical
-lead), **ONYX1**, **TOPAZ1**. Names are unclaimed reservations, not participants.
+Three assigned fresh mineral/gemstone lineages: **AGATE1** (sole mathematical
+lead), **ONYX1**, **TOPAZ1**. Names remain unclaimed until each assigned researcher verifies its own claim.
 All independently attempt the common question; roles remain fluid, every
 researcher does mathematics and noncoauthor review is required. The lead keeps
 one owned candidate/dependency/disposition map and develops mathematics toward
 the direction's explanatory or exclusion outcomes. A substantive discovery does
 not require an immediate exclusion pathway.
 
-Preparation is authorized; research invocation is not. Record independent
-scientific/operations review and exact direction bytes in the current owned
-preparation receipt before final readiness and explicit maintainer launch.
-Publication invokes nobody. On launch,
-freeze the selected direct; later mission replacement uses a new direction.
-Use the [one-sentence full-URL prompt specification](../../generic-launch-prompt.md)
-only after launch with an assigned active identity.
+The maintainer authorized launch on 2026-10-22. The revised discovery-oriented
+selection and operations delta reviews are recorded in the
+[launch receipt](2026-10-22-sr01-CPR1-02-int.md), including exact final direction
+bytes. The selected direct is now frozen; later mission replacement uses a new
+direction. The maintainer invokes each assigned researcher with the
+[one-sentence full-URL prompt](../../generic-launch-prompt.md). Publication alone
+does not start workers; an assigned launch prompt authorizes in-scope work.
 
 ## Resources and preservation
 
-Before launch: source/document checks only, apart from the explicitly requested
-fixed-parameter arithmetic recorded in CPR1/01-files/run.md, already completed.
-No trajectory/basin/word search has been run in preparation.
+Preparation completed with source/document checks and the explicitly requested
+fixed-parameter arithmetic recorded in CPR1/01-files/run.md. No trajectory, basin
+or word search was run in preparation.
 After actual invocation, standing bounded preregistered code may support this
 row's theory/coverage/certificate under the shared contract; preserve code,
 inputs, partials and compact reproducible evidence in an owned matching pair.
