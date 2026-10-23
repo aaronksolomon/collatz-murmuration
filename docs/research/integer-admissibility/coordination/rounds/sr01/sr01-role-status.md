@@ -5,22 +5,28 @@
 
 ## Current wave instructions
 
-Updated: **2026-10-22 21:21:59 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-22 22:19:48 -0700 (America/Los_Angeles)**.
 
 **Preparation only; no research agents invoked.** Proposed first wave: independently
-attempt full basin-free row closure on (65,41), starting from the complete
-192-minimum carrier. Separate a finite checked exclusion from a parameterized
-structural mechanism; both are useful with exact evidence and scope. Initial
-emphases: AGATE1 mathematical synthesis/closure, ONYX1 actual-prefix coverage
-and certificates, TOPAZ1 an independent structural/adversarial approach and
-premise audit. These are fluid starting suggestions, not fixed lanes.
+investigate the basic mechanisms of integer realization/non-realization on
+(65,41), using the complete 192-minimum carrier for target coverage and explicitly
+scoped families for other questions. The [refined direction](sr01-direct.md)
+values recurring failure mechanisms, surprising survivors, bridge sensitivity,
+number-domain comparisons and explanatory representations alongside full-row
+exclusion. Initial emphases: AGATE1 mathematical synthesis/mechanisms, ONYX1
+actual-prefix coverage and explanations of failure, TOPAZ1 an independent
+structural/adversarial approach and premise audit. These are fluid starting
+suggestions, not fixed lanes. Discovery need not promise immediate exclusion.
 
 Use checkpoints **claim once → direction → significant work → next direction → …**.
 Publish a concise own-row question/approach/discriminator after intake, before
 substantial exploration, with work link pending if necessary. Put results,
 partial proofs, informative failures and code evidence in owned work; update the
 row at material changes. No waiting for peer approval, extra commit or quota.
-Independent preparation reviews passed; explicit maintainer launch remains outstanding.
+Original preparation reviews passed at CPR1/01's pinned revision. The
+[refinement receipt](2026-10-22-sr01-SRDOC1-01-int.md) records the changed selection
+and its review status; old signatures do not cover changed text. Explicit
+maintainer launch remains outstanding.
 
 ## Claim registry — ID-only first commit
 

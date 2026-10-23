@@ -2,6 +2,7 @@
 
 ## Licensed starting facts
 
+- [IA-R2.0](../../../results/ia-canonical-results.md#ia-r20--master-legal-transfer-boundary-and-green-theorem): optional foundational comparison for bridge geometry, exact transfer and the integer obstruction. Read only the used definitions and clauses with their row/gcd/lattice hypotheses; an exact representation does not itself exclude its zero fiber.
 - [AOP-R2](../../../direct-exclusion/actual-orbit-packing/results/actual-orbit-packing-results.md): exact odd product, integer spacing and minimum-state upper bound. Its own proof is basin-free; unrelated imported foundations in that file are excluded.
 - [IATI-R8.B](../../../results/IA-temporal-information-results.md#iati-r8-b): exact finite two-sided cylinders and sufficient gluing. Read its standalone interval/split/modulus/cap hypotheses; no arbitrary G1 or eventual information bound is imported.
 - [AOP integrality statements](../../../direct-exclusion/actual-orbit-packing/results/AOP-integrality-results.md): use exact native/block algebra only after verifying actual finite-row domains. Current CR16 window/repair candidates retain their review status and missing target transfers; they are not universal premises.
@@ -19,4 +20,8 @@ FR giant-row constants, or scope transfer from R10/G1. Reprove an elementary
 finite statement here if needed. The exact parameter table in CPR1/01-files
 selects rows and bounds possible minima only; it contains no trajectory census.
 
-[Proposal and exact table](2026-10-22-sr01-CPR1-01-prop.md) owns the draft selection.
+[Proposal and exact table](2026-10-22-sr01-CPR1-01-prop.md) preserves the row
+selection and original closure framing. The [current direction](sr01-direct.md)
+and [discovery refinement](2026-10-22-sr01-SRDOC1-01-int.md) extend the kinds of
+valuable findings without changing the row or execution authority. The prior
+map is source discovery, not a requirement to exhaust each listed mechanism.

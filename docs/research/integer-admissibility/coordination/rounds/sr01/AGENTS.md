@@ -26,11 +26,14 @@ Proposed three fresh mineral/gemstone lineages: **AGATE1** (sole mathematical
 lead), **ONYX1**, **TOPAZ1**. Names are unclaimed reservations, not participants.
 All independently attempt the common question; roles remain fluid, every
 researcher does mathematics and noncoauthor review is required. The lead keeps
-one owned candidate/dependency/disposition map and pursues a proof.
+one owned candidate/dependency/disposition map and develops mathematics toward
+the direction's explanatory or exclusion outcomes. A substantive discovery does
+not require an immediate exclusion pathway.
 
 Preparation is authorized; research invocation is not. Record independent
-scientific/operations review and exact direction bytes in CPR1/01 before final
-readiness and explicit maintainer launch. Publication invokes nobody. On launch,
+scientific/operations review and exact direction bytes in the current owned
+preparation receipt before final readiness and explicit maintainer launch.
+Publication invokes nobody. On launch,
 freeze the selected direct; later mission replacement uses a new direction.
 Use the [one-sentence full-URL prompt specification](../../generic-launch-prompt.md)
 only after launch with an assigned active identity.
