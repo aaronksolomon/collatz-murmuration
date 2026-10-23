@@ -1,0 +1,22 @@
+# SR01 focused prior map — draft
+
+## Licensed starting facts
+
+- [AOP-R2](../../../direct-exclusion/actual-orbit-packing/results/actual-orbit-packing-results.md): exact odd product, integer spacing and minimum-state upper bound. Its own proof is basin-free; unrelated imported foundations in that file are excluded.
+- [IATI-R8.B](../../../results/IA-temporal-information-results.md#iati-r8-b): exact finite two-sided cylinders and sufficient gluing. Read its standalone interval/split/modulus/cap hypotheses; no arbitrary G1 or eventual information bound is imported.
+- [AOP integrality statements](../../../direct-exclusion/actual-orbit-packing/results/AOP-integrality-results.md): use exact native/block algebra only after verifying actual finite-row domains. Current CR16 window/repair candidates retain their review status and missing target transfers; they are not universal premises.
+
+## Existing 65/41 laboratories — scoped controls
+
+- [Historical repayment-gap records](../../../results/ia-canonical-historical-results.md): CBR-C2 includes negative original/rearranged repayment-gap examples on 65/41. These are adverse tests of specified cost arguments, not integer cycles or full-row exclusions. Search by CBR-C2 or (65,41) before loading broad history.
+- [Resonant-transfer empirical results](../../../shared-research/resonant-transfer/results/resonant-transfer-emp-results.md): RT-E3 transports sampled motifs from 65/41 to 485/306; RT-E4 enumerates specific height-one/two prefix languages (944,784 and 1,534,626 prefixes), not the whole row. RT-E5's complete finite languages are on different rows; do not misattribute that exhaustive scope to 65/41.
+- Older ignored working_data artifacts may be local-only or absent; verify accessibility and exact domain before reusing them. Do not rerun/expand historical searches by default.
+
+## Prohibited shortcuts and current status
+
+No imported basin, minimum period/local-minimum floor, finite onset by assumption,
+FR giant-row constants, or scope transfer from R10/G1. Reprove an elementary
+finite statement here if needed. The exact parameter table in CPR1/01-files
+selects rows and bounds possible minima only; it contains no trajectory census.
+
+[Proposal and exact table](2026-10-22-sr01-CPR1-01-prop.md) owns the draft selection.
