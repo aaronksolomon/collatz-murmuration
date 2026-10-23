@@ -498,6 +498,258 @@ theorem RawCycle.exists_positive_of_one_root (w : ExponentWord)
   obtain ⟨c, hc⟩ := RawCycle.exists_of_one_root w hw hletters hd
   exact ⟨c, c.root_positive hw hD, hc⟩
 
+
+/-!
+## All actual positive odd exact edges and the nontrivial strict strip
+
+LCYCLE1/08 source-only draft. This uses the checked RawCycle/Path and the single
+Words numerator. It is NOT checked by Lean or independently reviewed.
+-/
+
+/-- Literal raw paths transmit positive physical states without casting them
+to Nat or selecting replacement witnesses. -/
+theorem Path.end_positive {w : ExponentWord} {x y : ℤ}
+    (h : Path w x y) : 0 < x → 0 < y := by
+  induction h with
+  | nil _ => exact id
+  | @cons w e x m y hstep htail ih =>
+      intro hx
+      have hp2 : (0 : ℤ) < (2 : ℤ) ^ e := pow_pos (by decide) _
+      have hp : (0 : ℤ) < (2 : ℤ) ^ e * m := by
+        rw [hstep]
+        omega
+      exact ih (pos_of_mul_pos_right hp hp2.le)
+
+/-- For each specific occurrence e in the literal word w=a++(e::b),
+split the SAME actual Path, obtaining its physical source u and successor v.
+The odd terminal together with positive letters forces both vertices odd and
+e to be the exact two-adic exponent. -/
+theorem Path.edge_at_split_odd_exact {w : ExponentWord} {x z : ℤ}
+    (h : Path w x z) (hletters : ∀ f ∈ w, 0 < f)
+    (hzOdd : Odd z)
+    (a b : ExponentWord) (e : ℕ) (hsplit : w = a ++ (e :: b)) :
+    ∃ u v : ℤ,
+      Path a x u ∧ Path (e :: b) u z ∧
+      (2 : ℤ) ^ e * v = 3 * u + 1 ∧
+      Odd u ∧ Odd v ∧
+      (2 : ℤ) ^ e ∣ 3 * u + 1 ∧
+      ¬ (2 : ℤ) ^ (e + 1) ∣ 3 * u + 1 := by
+  have hfull : Path (a ++ (e :: b)) x z := by
+    rw [← hsplit]
+    exact h
+  obtain ⟨u, hbefore, hafter⟩ := Path.split hfull
+  cases hafter with
+  | @cons b e u v z first tail =>
+      have he : 0 < e := hletters e (by rw [hsplit]; simp)
+      have huOdd : Odd u := odd_source_of_positive_exponent he first
+      have hvOdd : Odd v := by
+        cases b with
+        | nil =>
+            cases tail with
+            | nil _ => exact hzOdd
+        | cons f fs =>
+            have hf : 0 < f := hletters f (by rw [hsplit]; simp)
+            exact Path.first_source_odd tail hf
+      obtain ⟨hdiv, hnot⟩ := exact_power_of_odd_successor hvOdd first
+      exact ⟨u, v, hbefore, Path.cons first tail, first,
+        huOdd, hvOdd, hdiv, hnot⟩
+
+/-- Positivity of BOTH physical vertices at every listed edge, based on the
+same literal prefix path. No extra path carrier is constructed. -/
+theorem Path.edge_at_split_positive_odd_exact
+    {w : ExponentWord} {x z : ℤ}
+    (h : Path w x z) (hletters : ∀ f ∈ w, 0 < f)
+    (hx : 0 < x) (hzOdd : Odd z)
+    (a b : ExponentWord) (e : ℕ) (hsplit : w = a ++ (e :: b)) :
+    ∃ u v : ℤ,
+      0 < u ∧ 0 < v ∧
+      Path a x u ∧ Path (e :: b) u z ∧
+      (2 : ℤ) ^ e * v = 3 * u + 1 ∧
+      Odd u ∧ Odd v ∧
+      (2 : ℤ) ^ e ∣ 3 * u + 1 ∧
+      ¬ (2 : ℤ) ^ (e + 1) ∣ 3 * u + 1 := by
+  obtain ⟨u, v, hp, hs, hstep, hOddU, hOddV, hdiv, hnot⟩ :=
+    h.edge_at_split_odd_exact hletters hzOdd a b e hsplit
+  have hu : 0 < u := hp.end_positive hx
+  have hv : 0 < v := by
+    have hp2 : (0 : ℤ) < (2 : ℤ) ^ e := pow_pos (by decide) _
+    have hprod : (0 : ℤ) < (2 : ℤ) ^ e * v := by
+      rw [hstep]
+      omega
+    exact pos_of_mul_pos_right hprod hp2.le
+  exact ⟨u, v, hu, hv, hp, hs, hstep,
+    hOddU, hOddV, hdiv, hnot⟩
+
+/-- Every chronological letter, including repeated occurrences, has its
+correct physical positive odd endpoints and EXACT exponent in a closed cycle.
+The unchanged RawCycle.path is split once at the specified letter. -/
+theorem RawCycle.all_edges_positive_odd_exact {w : ExponentWord}
+    (c : RawCycle w) (hw : w ≠ [])
+    (hletters : ∀ e ∈ w, 0 < e) (hD : 0 < determinant w)
+    (a b : ExponentWord) (e : ℕ) (hsplit : w = a ++ (e :: b)) :
+    ∃ u v : ℤ,
+      0 < u ∧ 0 < v ∧
+      Path a c.root u ∧ Path (e :: b) u c.root ∧
+      (2 : ℤ) ^ e * v = 3 * u + 1 ∧
+      Odd u ∧ Odd v ∧
+      (2 : ℤ) ^ e ∣ 3 * u + 1 ∧
+      ¬ (2 : ℤ) ^ (e + 1) ∣ 3 * u + 1 := by
+  exact c.path.edge_at_split_positive_odd_exact hletters
+    (c.root_positive hw hD)
+    (c.root_odd_of_positive_letters hw hletters)
+    a b e hsplit
+
+/-- Every edge from a positive integer state satisfies 3*x+1 ≤ 4*x.
+Induct on the literal Path; the intermediate state used by the next edge
+comes from this exact path, not a separately constructed quotient. -/
+theorem Path.upper_power_le {w : ExponentWord} {x y : ℤ}
+    (h : Path w x y) : 0 < x →
+    (2 : ℤ) ^ totalExponent w * y ≤ (4 : ℤ) ^ w.length * x := by
+  induction h with
+  | nil _ =>
+      intro hx
+      simp [totalExponent]
+  | @cons w e x m y hstep htail ih =>
+      intro hx
+      have hp2 : (0 : ℤ) < (2 : ℤ) ^ e := pow_pos (by decide) _
+      have hm : 0 < m := by
+        have hp : (0 : ℤ) < (2 : ℤ) ^ e * m := by
+          rw [hstep]
+          omega
+        exact pos_of_mul_pos_right hp hp2.le
+      have htailBound := ih hm
+      have hp4 : (0 : ℤ) < (4 : ℤ) ^ w.length :=
+        pow_pos (by decide) _
+      have hlocal : 3 * x + 1 ≤ 4 * x := by omega
+      calc
+        (2 : ℤ) ^ totalExponent (e :: w) * y =
+            (2 : ℤ) ^ e * ((2 : ℤ) ^ totalExponent w * y) := by
+          simp only [totalExponent_cons, pow_add]
+          ring
+        _ ≤ (2 : ℤ) ^ e * ((4 : ℤ) ^ w.length * m) :=
+          mul_le_mul_of_nonneg_left htailBound hp2.le
+        _ = (4 : ℤ) ^ w.length * ((2 : ℤ) ^ e * m) := by ring
+        _ = (4 : ℤ) ^ w.length * (3 * x + 1) := by rw [hstep]
+        _ ≤ (4 : ℤ) ^ w.length * (4 * x) :=
+          mul_le_mul_of_nonneg_left hlocal hp4.le
+        _ = (4 : ℤ) ^ (e :: w).length * x := by
+          simp only [List.length_cons, pow_succ]
+          ring
+
+/-- The FIRST state x>1 gives a strict local bound. All later states
+require only positivity, so no 'all states >1' lemma is needed. -/
+theorem Path.upper_power_lt_of_start_gt_one
+    {e : ℕ} {w : ExponentWord} {x y : ℤ}
+    (h : Path (e :: w) x y) (hx : 1 < x) :
+    (2 : ℤ) ^ totalExponent (e :: w) * y <
+      (4 : ℤ) ^ (e :: w).length * x := by
+  cases h with
+  | @cons w e x m y hstep htail =>
+      have hp2 : (0 : ℤ) < (2 : ℤ) ^ e := pow_pos (by decide) _
+      have hm : 0 < m := by
+        have hp : (0 : ℤ) < (2 : ℤ) ^ e * m := by
+          rw [hstep]
+          omega
+        exact pos_of_mul_pos_right hp hp2.le
+      have htailBound := htail.upper_power_le hm
+      have hp4 : (0 : ℤ) < (4 : ℤ) ^ w.length :=
+        pow_pos (by decide) _
+      have hlocal : 3 * x + 1 < 4 * x := by omega
+      calc
+        (2 : ℤ) ^ totalExponent (e :: w) * y =
+            (2 : ℤ) ^ e * ((2 : ℤ) ^ totalExponent w * y) := by
+          simp only [totalExponent_cons, pow_add]
+          ring
+        _ ≤ (2 : ℤ) ^ e * ((4 : ℤ) ^ w.length * m) :=
+          mul_le_mul_of_nonneg_left htailBound hp2.le
+        _ = (4 : ℤ) ^ w.length * ((2 : ℤ) ^ e * m) := by ring
+        _ = (4 : ℤ) ^ w.length * (3 * x + 1) := by rw [hstep]
+        _ < (4 : ℤ) ^ w.length * (4 * x) :=
+          mul_lt_mul_of_pos_left hlocal hp4
+        _ = (4 : ℤ) ^ (e :: w).length * x := by
+          simp only [List.length_cons, pow_succ]
+          ring
+
+/-- The nontrivial (>1) PHYSICAL root makes the closed path's upper power
+bound strict; a repeated trivial word [2,2] correctly fails this premise. -/
+theorem RawCycle.two_pow_lt_four_pow {w : ExponentWord}
+    (c : RawCycle w) (hw : w ≠ []) (hroot : 1 < c.root) :
+    (2 : ℤ) ^ totalExponent w < (4 : ℤ) ^ w.length := by
+  cases w with
+  | nil => exact (hw rfl).elim
+  | cons e v =>
+      have hpath := c.path.upper_power_lt_of_start_gt_one hroot
+      have hp : 0 < c.root := by omega
+      exact (mul_lt_mul_right hp).mp hpath
+
+/-- For a genuine nontrivial positive integer cycle, the original strict
+strip follows from the actual signed RawCycle and root>1, NOT from a
+positive rational word or printed word length>1. -/
+theorem RawCycle.strict_strip_of_root_gt_one {w : ExponentWord}
+    (c : RawCycle w) (hw : w ≠ []) (hroot : 1 < c.root) :
+    w.length < totalExponent w ∧ totalExponent w < 2 * w.length := by
+  have hD : 0 < determinant w :=
+    c.det_positive_of_positive_root hw (by omega)
+  have hlowInt :
+      (3 : ℤ) ^ w.length < (2 : ℤ) ^ totalExponent w := by
+    dsimp [determinant] at hD
+    omega
+  have hlowNat :
+      (3 : ℕ) ^ w.length < (2 : ℕ) ^ totalExponent w := by
+    apply Int.ofNat_lt.mp
+    simpa using hlowInt
+  have hhighInt :
+      (2 : ℤ) ^ totalExponent w < (4 : ℤ) ^ w.length :=
+    c.two_pow_lt_four_pow hw hroot
+  have hhighNat :
+      (2 : ℕ) ^ totalExponent w < (4 : ℕ) ^ w.length := by
+    apply Int.ofNat_lt.mp
+    simpa using hhighInt
+  constructor
+  · by_contra hn
+    have hnu : totalExponent w ≤ w.length := Nat.le_of_not_gt hn
+    have hp2 :
+        (2 : ℕ) ^ totalExponent w ≤ (2 : ℕ) ^ w.length :=
+      Nat.pow_le_pow_right (by decide) hnu
+    have hp3 :
+        (2 : ℕ) ^ w.length ≤ (3 : ℕ) ^ w.length :=
+      Nat.pow_le_pow_left (by decide) w.length
+    exact (not_lt_of_ge (hp2.trans hp3)) hlowNat
+  · have hfour :
+        (4 : ℕ) ^ w.length = (2 : ℕ) ^ (2 * w.length) := by
+      rw [show (4 : ℕ) = (2 : ℕ) ^ 2 by decide, pow_mul]
+    have hpowers :
+        (2 : ℕ) ^ totalExponent w < (2 : ℕ) ^ (2 * w.length) := by
+      simpa only [hfour] using hhighNat
+    exact (Nat.pow_lt_pow_iff_right (by decide : (1 : ℕ) < 2)).mp hpowers
+
+/-- A single positive signed D-divisor and the exact nontriviality test
+rho(w) != D(w) construct one ACTUAL positive nontrivial integer cycle
+with the strict strip; least period remains separate. -/
+theorem RawCycle.exists_nontrivial_strip_of_one_root
+    (w : ExponentWord) (hw : w ≠ [])
+    (hletters : ∀ e ∈ w, 0 < e)
+    (hD : 0 < determinant w)
+    (hdiv : determinant w ∣ (numerator w : ℤ))
+    (hnontrivial : (numerator w : ℤ) ≠ determinant w) :
+    ∃ c : RawCycle w,
+      1 < c.root ∧
+      w.length < totalExponent w ∧
+      totalExponent w < 2 * w.length ∧
+      determinant w * c.root = (numerator w : ℤ) := by
+  obtain ⟨c, hpositive, hbalance⟩ :=
+    RawCycle.exists_positive_of_one_root w hw hletters hD hdiv
+  have hnotOne : c.root ≠ 1 := by
+    intro hOne
+    apply hnontrivial
+    calc
+      (numerator w : ℤ) = determinant w * c.root := hbalance.symm
+      _ = determinant w := by rw [hOne]; ring
+  have hgt : 1 < c.root := by omega
+  obtain ⟨hlo, hhi⟩ := c.strict_strip_of_root_gt_one hw hgt
+  exact ⟨c, hgt, hlo, hhi, hbalance⟩
+
+
 end Cycles
 end CollatzCandidates
 
@@ -514,3 +766,14 @@ end CollatzCandidates
 #print axioms CollatzCandidates.Cycles.RawCycle.first_edge_exact
 #print axioms CollatzCandidates.Cycles.RawCycle.root_positive_iff_det_positive
 #print axioms CollatzCandidates.Cycles.RawCycle.exists_positive_of_one_root
+
+/-! New source-only axiom requests; results require Lean compilation. -/
+#print axioms CollatzCandidates.Cycles.Path.end_positive
+#print axioms CollatzCandidates.Cycles.Path.edge_at_split_odd_exact
+#print axioms CollatzCandidates.Cycles.Path.edge_at_split_positive_odd_exact
+#print axioms CollatzCandidates.Cycles.RawCycle.all_edges_positive_odd_exact
+#print axioms CollatzCandidates.Cycles.Path.upper_power_le
+#print axioms CollatzCandidates.Cycles.Path.upper_power_lt_of_start_gt_one
+#print axioms CollatzCandidates.Cycles.RawCycle.two_pow_lt_four_pow
+#print axioms CollatzCandidates.Cycles.RawCycle.strict_strip_of_root_gt_one
+#print axioms CollatzCandidates.Cycles.RawCycle.exists_nontrivial_strip_of_one_root
