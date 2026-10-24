@@ -5,27 +5,71 @@
 
 ## Current wave instructions
 
-Updated: **2026-10-22 22:31:41 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-23 21:02:40 -0700 (America/Los_Angeles)**.
 
-**Launch authorized; first research wave.** After ID-only claim and intake, independently
-investigate the basic mechanisms of integer realization/non-realization on
-(65,41), using the complete 192-minimum carrier for target coverage and explicitly
-scoped families for other questions. The [refined direction](sr01-direct.md)
-values recurring failure mechanisms, surprising survivors, bridge sensitivity,
-number-domain comparisons and explanatory representations alongside full-row
-exclusion. Initial emphases: AGATE1 mathematical synthesis/mechanisms, ONYX1
-actual-prefix coverage and explanations of failure, TOPAZ1 an independent
-structural/adversarial approach and premise audit. These are fluid starting
-suggestions, not fixed lanes. Discovery need not promise immediate exclusion.
+**Consolidate / prune / audit generality — assigned for next explicit maintainer
+resume: AGATE1, ONYX1, TOPAZ1.** This replaces the initial exploration notice;
+no instance is invoked by publication. Source baseline: `91e90f513870592ca8e7c84eda7e985641e1ae01`;
+inspect directly relevant later changes. Keep verified tokens and first links;
+use successor /02 contributions, preserving frozen /01 returns and artifacts.
+The frozen direction and its discovery outcomes remain authoritative.
 
-Use checkpoints **claim once → direction → significant work → next direction → …**.
-Publish a concise own-row question/approach/discriminator after intake, before
-substantial exploration, with work link pending if necessary. Put results,
-partial proofs, informative failures and code evidence in owned work; update the
-row at material changes. No waiting for peer approval, extra commit or quota.
-The [launch receipt](2026-10-22-sr01-CPR1-02-int.md) records independent delta
-review and the final frozen direction. Maintainer-issued prompts invoke the three
-assigned researchers; no peer or all-agent launch barrier applies.
+| Agent | Assigned return |
+|---|---|
+| **AGATE1 — lead** | Produce one owned **`-prop`** with the minimal strongest promotion recommendations, copy-ready statements/proofs and exact source/review blobs. Bring the lead map current through TOPAZ1 Entries 6–8: M3/T7 has eight earlier failures, and T9 gives the 123-start necessary carrier; the earlier separate-test null does not cover these. Select one primary fixed-row certificate and treat alternate proof packages as controls. Maintain complete claim dispositions and independently challenge TOPAZ's new generalization delta where noncoauthor-qualified. |
+| **ONYX1 — certificate and assembled-text reviewer** | Give a noncoauthor-qualified **`-rev`** of the selected coverage/certificate and lead destination text: all original 192 minima, exact least-period/odd-count convention, only 28 transitions needed, guards/endpoint cases and every imported hypothesis. Identify exactly where finite per-start checking remains. Audit proposed analytic-vs-finite absorption and prior overlap; disclose coauthorship and hold any clause lacking independent review. Reuse accepted code/reviews rather than reimplement the census. |
+| **TOPAZ1 — parameterization and transfer audit** | In successor **`-work`**, extract the strongest directly proved parameterized forms of minimum-root locking, canonical prefix extrema and joint incoming/root-residue extrema; state exact hypotheses, attainability and failure of unsupported transfers. Distinguish upper CF/semiconvergent rows, arbitrary canonical words, and actual generic cycle minima. Give a small CR/FR applicability table with exact missing rooting/coverage hypotheses. Independently audit the lead's selected assembled claims where not a material coauthor; seek a qualified delta review for your new parameterized claims. |
+
+**Pruning:** assign every consequential /01 claim **recommend promote / absorb /
+hold / defer / reject-or-correct**, with strongest-prior relationship, reason and
+an exact retained continuation for held content. Preserve evidence; prune by
+disposition, not deletion. Prioritize the short certificate, sharp completion
+hull, joint-correlation result and rational/integer admission controls. Keep
+row counts, measured first-failure times and analytic theorems distinct. Product
+identities, equivalent loss coordinates and finite nulls do not earn independent
+obstruction credit. Descent-rule inventories and alternate certificates need no
+separate promotion unless they add a proved reusable implication.
+
+**Generality discriminator:** inspect the existing proof's neighboring-fraction
+hypothesis `p/q < log_2(3) < n/u`, `qn-pu=1` and exact floor/uniqueness conditions;
+do not assume that being near critical suffices. Assess 149/94 through 485/306
+symbolically as possible later comparisons, without importing 65/41 constants,
+28-step coverage or exclusions. For generic rows identify the missing
+minimum-to-canonical-root theorem or a proved replacement. A conditional theorem
+with its precise missing attachment is an acceptable return. Distinguish real
+hull membership, rational endpoint attainment, prescribed residue attainment and
+exact integer numerator attainment. Do not claim a uniform exclusion, scale law,
+or method impossibility from finite success or from an unresolved proof.
+
+**Strongest-prior and cross-round handoff:** compare AOP-R21–R22, IA-R1.7/R2.0,
+the scoped AOP product/packing statements and IATI-R8.B. Also inspect the newly
+available [BPC-R1–R5](../../../../cycle-bounds/results/block-completion-results.md)
+and its local attribution/import boundary before claiming a new prefix/window
+or completion principle. Propose only a compact source link for the next CR16/FR06
+intake, with reviewed status, new delta and explicit transfer debts. CR's generic
+same-itinerary target is not a record-row hypothesis; FR packet/reset roots need
+not be cycle minima, and edgewise admission is not a whole-population capacity
+upper. Do not alter other boards, priors, frozen directions or canonical files.
+
+**Delivery/review:** the lead owns one disposition map and promotion proposal;
+peer returns link to it without duplicating the evidence. Review exact assembled
+statements with **ACCEPT / RESTRICT / DISPUTE / HOLD**; an author or material
+coauthor cannot be the sole independent reviewer. Reuse unchanged acceptance,
+review changed quantifiers/hypotheses separately, and expose review gaps rather
+than silently signing them off. New statements remain candidates until Codex
+integration. If broader parameterization stalls, preserve the exact failed step
+and strongest scoped result rather than proposing another row census by default.
+
+**Resources and checkpoints:** proof/source/evidence consolidation only; no new
+row, word-family, trajectory or higher-residue search is commissioned. A concrete
+evidence mismatch permits bounded preregistered checking within the original
+scope; preserve failures and old outputs. A proposed later probe must name a
+specific theoretical discriminator and contrary/null outcomes; preparation is
+not execution authority. No external jobs, installations or Lean checks.
+Post own-row question → approach → discriminator before substantial work, then
+alternate direction and significant-work updates; no peer/all-agent wait or
+artificial extra commit is required. Continue useful in-scope work while exact
+peer destination text is pending. Publication assigns this wave, not dispatch.
 
 ## Claim registry — ID-only first commit
 
