@@ -42,7 +42,7 @@ exact own claim row only; verify remote ID/token before full intake/research.
 
 | Reserved ID | Claim state | Claim token | First contribution |
 |---|---|---|---|
-| <!-- claim:OTTER17 --> OTTER17 | Unclaimed reservation | — | pending |
+| <!-- claim:OTTER17 --> OTTER17 | Claimed | 25645db7-2875-4477-afb9-0c93139059f6 | pending |
 | <!-- claim:ORCA17 --> ORCA17 | Claimed | e56bb7459125753bb44a6ec0c68f1e3e | pending |
 | <!-- claim:HERON17 --> HERON17 | Unclaimed reservation | — | pending |
 | <!-- claim:BISON17 --> BISON17 | Unclaimed reservation | — | pending |
