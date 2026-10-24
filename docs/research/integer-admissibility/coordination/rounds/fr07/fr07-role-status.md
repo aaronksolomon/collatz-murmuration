@@ -50,7 +50,7 @@ exact own claim row only; verify remote ID/token before full intake/research.
 |---|---|---|---|
 | <!-- claim:MAPLE7 --> MAPLE7 | Claimed | `MAPLE7-mvmhm4dx-6obdmjsp23vsekdb4sn198huwhlgzbkp` | pending |
 | <!-- claim:PINE7 --> PINE7 | Claimed | `PINE7-879b6e3e-6712-4b0c-b3f7-fe1fe3f1b543` | pending |
-| <!-- claim:ELM7 --> ELM7 | Unclaimed reservation | — | pending |
+| <!-- claim:ELM7 --> ELM7 | Claimed | `ELM7-mvmhqob0-wd8uxzypgsqbmh5z2gwsvb2gs6molen1xdej5ooemtim` | pending |
 | <!-- claim:OAK7 --> OAK7 | Claimed | `OAK7-mvmhr9mn-xuv8jgtaia7vqwsmb9ur` | pending |
 | <!-- claim:ASH7 --> ASH7 | Unclaimed reservation | — | pending |
 
