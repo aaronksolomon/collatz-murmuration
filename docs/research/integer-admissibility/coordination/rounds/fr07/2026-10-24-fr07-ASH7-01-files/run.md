@@ -137,3 +137,42 @@ charge is125545291/256. Exact consequence: heavy-group original exit weight
 same-witness combination, with separate independent semantic/arithmetic
 review requested before acceptance. The optional unreviewed global/minimum
 fields of the PINE producer are not used.
+
+### Independent saved-count and exact-destination receipt
+
+Noncoauthor `/root/independent_review` executed this command exactly once
+from `/workspace/scratch/a8b230c23744`, using Bash and the existing
+`python3` interpreter:
+
+```bash
+python3 ash7/2026-10-24-fr07-ASH7-01-files/joined_independent_check.py /tmp/ash7-joined-review/pine_rows.jsonl /tmp/ash7-joined-review/pine_independent_report.json
+```
+
+The two inputs were exact saved copies of PINE's producer rows at Git blob
+e956247f52da9173b2274ee3d3bdd03eb3f10fd0 and its independent report at
+d0f88a81febabb26bb69062679b0d5c092eaf0a4. The checker verifies those
+full-file hashes before comparing all thirty selected20 main count fields.
+It uses a common integer denominator for the ten height sums and does not
+import or execute the author recombination script. No CF/word/trajectory
+search or additional length was run.
+
+Observed process exit code: 0. Exact reported result:
+
+```json
+{"status":"ACCEPT","matched_count_fields":30,"maximum":"1462","L20":"125545291/256","heavy_floor":6921,"whole_floor":4039983,"minimum_exit_count":6929,"minimum_source_exit_union":22249}
+```
+
+This invocation did not separately print an interpreter version or measure
+a research runtime; the earlier numerical scan recorded Python 3.12.14.
+Its complete independent output is joined_independent_output.json, blob
+5c368965d0b75d27addbe6daa61429c2decaaff3. The checker Git blob is
+e5b603a4d4f6178166e5d113c15999f2a5dc972d and SHA-256 is
+f8648f66d815581d30620b0d261952546ffaf8217f8f0562cad47e4255a16b1a.
+
+The separate review_joined.md, blob
+5563d081d22b8680d6e4515a645988b2434cf3b7, independently ACCEPTS the
+mathematics, source scope, arithmetic and fidelity of Entry5 at published
+work blob a55358a81d8d8513ce5957930c17a8b4947b9452. It was published in
+commit b466021af70d377ae7fc851526d38b9257fd35d9. The initial review.md
+remains unchanged. Every declared ASH execution is complete; this receipt
+authorizes no further numerical work and reports no background run.
