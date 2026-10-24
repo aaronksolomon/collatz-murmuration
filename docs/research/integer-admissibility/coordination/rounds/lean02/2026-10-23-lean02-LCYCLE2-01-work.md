@@ -272,3 +272,53 @@ the chosen `a,b,y` and original `bits` `n,u`.
 A failed endpoint-equality lemma would expose a critical witness
 bridge; a passing result exports the clean restricted signature
 for an independently reviewed source-to-endpoint consumer.
+
+
+## 7. Same physical nontrivial odd cut — formal witness identity PASS
+
+**PASS:** source commit `35db20deabab1019e8e9409c2f3e64a8884399e3`,
+Cycles blob `72c63a058ca07767bf0b562b4d4842c3934489d4`.
+[Authenticated run 40064323690/1](../../../../../../lean/check-results/LCYCLE2/35db20deabab1019e8e9409c2f3e64a8884399e3/40064323690-1.json),
+report blob `4580aaaa712f0a2cc16e2293e82e9f9d2c357c86`,
+compiled both owned modules and dependency, zero command failures,
+untruncated diagnostics, no `sorryAx` in all requested principal
+axiom prints, and allowed sets on both new declarations.
+
+`BinaryPath.endpoint_unique` proves a binary integer path with
+fixed bits and initial integer state has a unique physical endpoint.
+This closes a **witness-identification** gap: an original-source
+statement about a selected prefix endpoint cannot silently be
+equated with an unrelated state obtained by a new split without
+justification.
+
+`BinaryCycle.toNontrivialRaw_at_odd_cut` now accepts an
+original actual binary cycle, an explicit decomposition
+`bits = a ++ (true :: b)`, the **source's actual**
+`BinaryPath a c.root y`, and `1 < y`. It proves a positive-letter,
+nonempty `RawCycle w` with root **exactly** `y`, the co-rotated
+binary bits `true :: (b ++ a)`, original
+`totalExponent w = bits.length`,
+`w.length = bits.count true`, positive determinant,
+and strict `w.length < totalExponent w < 2*w.length`.
+It uses only already verified odd-start/strip lemmas after
+verifying that its chosen rotation obtains that **same** `y`.
+
+This is a *restricted, proved, physically rooted* source-to-strip
+adapter. The source premise `1<y` is not inserted into a cycle
+constructor, derived from arbitrary `c.root>1`, or inferred from
+printed least period. CC-R7a licenses it for a properly
+identified nontrivial positive cycle because an odd vertex at
+one is in the trivial orbit; the formal source nontrivial/least
+period classification remains its own theorem/predicate.
+The existing `d.oneRootNecessary` consequently supplies
+divisibility of the **same shared Words numerator**, and
+`RawCycle.all_edges_positive_odd_exact` supplies the exact
+physical exponent interpretation after `D>0`. No alternate
+`rho` definition is introduced.
+
+**Next improvement:** a nonempty positive closed *binary*
+integer path must have an odd bit (an all-even positive orbit
+cannot return to its start). Prove this as a strict all-even
+descent and remove the separate `true∈bits` guard from the
+general **positive** adapter, leaving only nontriviality
+and least period as source-side distinctions.
