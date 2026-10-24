@@ -1,0 +1,21 @@
+{
+  "status": "PASS_AUTHOR_VERIFICATION",
+  "noncoauthor_review": false,
+  "rational_profiles_rechecked": 5,
+  "duplicate_rational_recurrence_evaluations": 52280,
+  "saved_native_transitions_checked": 64,
+  "new_integer_trajectories": 0,
+  "scalar_count_pairs_rechecked": 6596,
+  "first_departure_cylinders_rechecked": 7,
+  "even_displacement_caps": [
+    26,
+    94,
+    170,
+    254,
+    346
+  ],
+  "tampered_transition_rejected": true,
+  "certificate_sha256": "842f1808c67619ed484ce3f9f9344ec5e9cb555cd690f80ef456bafb4e5f5995",
+  "head_loss_sha256": "22298e20a764cff9d4d79b8d6a015b7aa9ee9e4a0d06cf58088d1d51324fa438",
+  "verifier_sha256": "2234c1ce0964afabbff220f6b120648b5d269a4e0eb1653511bad277edb17522"
+}
