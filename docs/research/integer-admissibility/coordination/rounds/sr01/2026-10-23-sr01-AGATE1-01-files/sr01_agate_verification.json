@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "reviewer": "/root/independent_review",
+  "implementation": "odd-accelerated blocks plus direct Fraction products and closed-form rational states",
+  "carrier_records": 192,
+  "shortcut_steps": 12480,
+  "fixed_controls": 1,
+  "max_first_product_failure": 60,
+  "latest_overshoot_failure": 51,
+  "failure_mechanisms": {
+    "strict_overshoot_before_41_odds": 190,
+    "undershoot_after_41_odds": 2
+  },
+  "no_descent_starts": [
+    703,
+    1055
+  ],
+  "same_row_itinerary_count": 13,
+  "product_strictly_first_count": 18,
+  "control_root": [
+    36472994178147530851,
+    420491770248316829
+  ],
+  "control_reduced_denominator": 420491770248316829,
+  "sha256": {
+    "prefix_compare.py": "f3983bd40ebd75334e5be6a38ab390c7a099a3d07a7d1aa33617ee97646af0ee",
+    "prefixes.jsonl": "17b4fa02c325e3d6ec1612de1d73d5926dce92fcde4c16409dad398c2c96bd69",
+    "summary.json": "1b404a0a59d6b7adcd8f5d25c17574dc46da6c0387a23e354458c1887ff41c10"
+  }
+}
