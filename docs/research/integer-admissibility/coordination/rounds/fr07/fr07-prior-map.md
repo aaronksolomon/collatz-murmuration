@@ -67,6 +67,20 @@ Exact prefix identities, window representatives and conditional block-tail cuts
 are priors, not new capacity theorems. Packet length is not block count; neither
 finer-stop attainment nor whole-population occupancy follows edgewise.
 
+## CR17 first-wave comparison — intake update 2026-10-24
+
+Read the independently reviewed [CR17 first-wave assessment](../cr17/2026-10-24-cr17-CPR1-03-int.md),
+then [OTTER17's final dependency/disposition map](../cr17/2026-10-23-cr17-OTTER17-01-work.md),
+§§17–19, and only the exact underlying source sections needed for the chosen
+route. These remain coordination candidates at their recorded review levels,
+not canonical promotions. The shared [heuristics register](../../../reference/ia-structural-heuristics.md),
+§10, now incorporates CR16/SR01/CR17 lessons and is already required by intake.
+
+Treat this as a cross-round comparison, not automatic transfer to FR07. Keep the
+frozen FR07 target and its root/head/whole-population licenses; any application
+must establish its own compatibility and source hypotheses. No mission or
+resource allowance changes.
+
 The remaining common obligation is a target-covering integer numerical/history
 capacity or a precisely attained limit of that proposed bound, across selected
 1–40. The root/cell choice is existential in the heavy-group necessity; a theorem

@@ -5,7 +5,7 @@
 
 ## Current wave instructions
 
-Updated: **2026-10-23 22:17:35 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-24 07:19:37 -0700 (America/Los_Angeles)**.
 
 **Launch authorized; first research wave.** After verified ID-only claim
 and intake, every researcher independently attempts the direct file's common question, using the
@@ -13,6 +13,12 @@ reviewed predecessor and SR01 sources at their stated scopes. Initial angles
 below are fluid suggestions, not fixed lanes. Compare strongest priors, maintain
 one same-witness target/relaxation boundary, and preserve a serious alternative.
 New combinations require their own compatibility proof and noncoauthor review.
+
+**Prelaunch intake update, 2026-10-24:** the [prior map](fr07-prior-map.md#cr17-first-wave-comparison--intake-update-2026-10-24)
+now points to CR17's completed first wave and the refreshed required heuristics.
+Read the assessment and final lead map, then exact sources as relevant; comparison
+candidates do not automatically transfer to the fixed-row target. The selected
+mission, roster and claim-first startup remain unchanged.
 
 | Reserved ID | Suggested initial emphasis |
 |---|---|
