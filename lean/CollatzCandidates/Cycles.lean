@@ -1144,6 +1144,79 @@ theorem BinaryCycle.toRaw_at_some_odd {bits : List Bool}
 
 
 
+/-- A binary itinerary has a unique physical endpoint from a fixed integer
+initial state; thus a claimed source prefix witness must equal the actual cut
+state found by splitting the original cycle. There is no re-root ambiguity. -/
+theorem BinaryPath.endpoint_unique {bits : List Bool} {x y z : ℤ}
+    (h : BinaryPath bits x y) (k : BinaryPath bits x z) : y = z := by
+  induction h generalizing z with
+  | nil _ =>
+      cases k with
+      | nil _ => rfl
+  | @even bits x m y first rest ih =>
+      cases k with
+      | @even _ _ m' _ first' rest' =>
+          have hsame : m = m' := by omega
+          subst m'
+          exact ih rest'
+  | @odd bits x m y first rest ih =>
+      cases k with
+      | @odd _ _ m' _ first' rest' =>
+          have hsame : m = m' := by omega
+          subst m'
+          exact ih rest'
+
+/-- At an explicitly supplied genuine ODD source cut y>1, transport the
+same original binary cycle into a nontrivial positive-letter RawCycle
+rooted at EXACTLY y, retaining n, u and the strict strip. The choice of
+a,b,y is an actual source witness: endpoint uniqueness proves it agrees
+with the state obtained from the original closed path. No assumption
+about least period or original (possibly even-phase) root is smuggled in.
+
+This restricted theorem exposes the remaining source guard precisely:
+a nontrivial original cycle must justify 1<y at the chosen physical odd
+phase, not merely that some arbitrary original binary root exceeds one. -/
+theorem BinaryCycle.toNontrivialRaw_at_odd_cut {bits : List Bool}
+    (c : BinaryCycle bits) (a b : List Bool) (y : ℤ)
+    (hbits : bits = a ++ (true :: b))
+    (hsource : BinaryPath a c.root y) (hy : 1 < y) :
+    ∃ (w : ExponentWord) (d : RawCycle w),
+      w ≠ [] ∧
+      (∀ e ∈ w, 0 < e) ∧
+      expandBinary w = true :: (b ++ a) ∧
+      totalExponent w = bits.length ∧
+      w.length = bits.count true ∧
+      d.root = y ∧
+      1 < d.root ∧
+      0 < determinant w ∧
+      w.length < totalExponent w ∧
+      totalExponent w < 2 * w.length := by
+  let c0 : BinaryCycle (a ++ (true :: b)) :=
+    ⟨c.root, by rw [← hbits]; exact c.path⟩
+  obtain ⟨y', c1, hprefix, hcut⟩ := c0.rotateToOddSplit
+  have hsameCut : y' = y :=
+    BinaryPath.endpoint_unique hprefix hsource
+  have hc1root : 1 < c1.root := by
+    rw [hcut, hsameCut]
+    exact hy
+  obtain ⟨w, d, hw, hpos, hex, hE, hu, hsame, hdroot, hD, hlo, hhi⟩ :=
+    c1.toNontrivialRaw_of_odd_start hc1root
+  have hlen : (true :: (b ++ a)).length = bits.length := by
+    rw [hbits]
+    simp only [List.length_cons, List.length_append]
+    omega
+  have hcount : (true :: (b ++ a)).count true = bits.count true := by
+    rw [hbits]
+    simp [List.count_append, Nat.add_comm, Nat.add_left_comm, Nat.add_assoc]
+  refine ⟨w, d, hw, hpos, hex, hE.trans hlen, hu.trans hcount,
+    ?_, hdroot, hD, hlo, hhi⟩
+  calc
+    d.root = c1.root := hsame
+    _ = y' := hcut
+    _ = y := hsameCut
+
+
+
 end Cycles
 end CollatzCandidates
 
@@ -1189,3 +1262,7 @@ end CollatzCandidates
 #print axioms CollatzCandidates.Cycles.binary_word_true_split
 #print axioms CollatzCandidates.Cycles.BinaryCycle.rotateToOddSplit
 #print axioms CollatzCandidates.Cycles.BinaryCycle.toRaw_at_some_odd
+
+/-! LCYCLE2 same-source-cut nontriviality axiom requests. -/
+#print axioms CollatzCandidates.Cycles.BinaryPath.endpoint_unique
+#print axioms CollatzCandidates.Cycles.BinaryCycle.toNontrivialRaw_at_odd_cut
