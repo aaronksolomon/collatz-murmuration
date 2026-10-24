@@ -1,0 +1,55 @@
+# FR07 role/status board — DRAFT, not launched
+
+[Contract](AGENTS.md) · [direction](fr07-direct.md) · [priors](fr07-prior-map.md)
+· [preparation](../cr17/2026-10-23-cr17-CPR1-01-prop.md). Proposed sole mathematical lead: **MAPLE7**.
+
+## Current wave instructions
+
+Updated: **2026-10-23 22:12:56 -0700 (America/Los_Angeles)**.
+
+**Preparation only; no researchers invoked.** Proposed first wave: every
+researcher independently attempts the direct file's common question, using the
+reviewed predecessor and SR01 sources at their stated scopes. Initial angles
+below are fluid suggestions, not fixed lanes. Compare strongest priors, maintain
+one same-witness target/relaxation boundary, and preserve a serious alternative.
+New combinations require their own compatibility proof and noncoauthor review.
+
+| Reserved ID | Suggested initial emphasis |
+|---|---|
+| MAPLE7 | Active mathematical lead; pursue a whole-original-population capacity or reduction and maintain the single map. |
+| PINE7 | Initial alternative: jointly occupied original sources and true reset images, retaining original weights. |
+| ELM7 | Initial alternative: heterogeneous connectors, native chronology and same-witness constructive challenges. |
+| OAK7 | Independent attempt, then numerical admission and noncoauthor challenge of the leading upper/coverage claim. |
+| ASH7 | Independent short/all-length route; challenge stop attainment, root/head coverage and the surviving additive/mixed limits. |
+
+Use **claim once → direction → significant work → next direction → …**. After
+verified claim/intake, publish an own-row question/approach/discriminator before
+substantial work; link may be pending. Continue without peer approval or an
+all-agent barrier. On material findings compare the current lead map, refresh
+relevant sources and state the next test. Keep detailed mathematics in owned
+work and prune repetition by explicit disposition, not evidence deletion.
+
+Independent scientific/operations preparation reviews passed; final operational
+adoption and explicit maintainer launch remain pending.
+No new research run, external model or Lean check is authorized by this board.
+
+## Claim registry — ID-only first commit
+
+Only explicitly launched assigned agents claim. Fresh first commit updates the
+exact own claim row only; verify remote ID/token before full intake/research.
+
+| Reserved ID | Claim state | Claim token | First contribution |
+|---|---|---|---|
+| <!-- claim:MAPLE7 --> MAPLE7 | Unclaimed reservation | — | pending |
+| <!-- claim:PINE7 --> PINE7 | Unclaimed reservation | — | pending |
+| <!-- claim:ELM7 --> ELM7 | Unclaimed reservation | — | pending |
+| <!-- claim:OAK7 --> OAK7 | Unclaimed reservation | — | pending |
+| <!-- claim:ASH7 --> ASH7 | Unclaimed reservation | — | pending |
+
+## Actual participants
+
+No participants checked in. After verified claim and intake add only your own
+`status:ID` row; these are last reports, not runtime telemetry.
+
+| Agent | Roles | Object/revision | Next test | State | Needs/offers | Owned update |
+|---|---|---|---|---|---|---|

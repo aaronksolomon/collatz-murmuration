@@ -1,0 +1,55 @@
+# CR17 role/status board — DRAFT, not launched
+
+[Contract](AGENTS.md) · [direction](cr17-direct.md) · [priors](cr17-prior-map.md)
+· [preparation](2026-10-23-cr17-CPR1-01-prop.md). Proposed sole mathematical lead: **OTTER17**.
+
+## Current wave instructions
+
+Updated: **2026-10-23 22:12:56 -0700 (America/Los_Angeles)**.
+
+**Preparation only; no researchers invoked.** Proposed first wave: every
+researcher independently attempts the direct file's common question, using the
+reviewed predecessor and SR01 sources at their stated scopes. Initial angles
+below are fluid suggestions, not fixed lanes. Compare strongest priors, maintain
+one same-witness target/relaxation boundary, and preserve a serious alternative.
+New combinations require their own compatibility proof and noncoauthor review.
+
+| Reserved ID | Suggested initial emphasis |
+|---|---|
+| OTTER17 | Active mathematical lead; pursue exact attachment and maintain the single strongest-candidate/dependency map. |
+| ORCA17 | Initial alternative: numerical distribution, height and detuning compatibility on one native indexed assignment. |
+| HERON17 | Initial alternative: global structure or a different representation; challenge target coverage and rooting hypotheses. |
+| BISON17 | Independent attempt, then attained adversarial constructions paying the proposed joint conjunction. |
+| BOBCAT17 | Independent attempt, then joint word/residue/completion constraints and noncoauthor challenge of a vulnerable step. |
+
+Use **claim once → direction → significant work → next direction → …**. After
+verified claim/intake, publish an own-row question/approach/discriminator before
+substantial work; link may be pending. Continue without peer approval or an
+all-agent barrier. On material findings compare the current lead map, refresh
+relevant sources and state the next test. Keep detailed mathematics in owned
+work and prune repetition by explicit disposition, not evidence deletion.
+
+Independent scientific/operations preparation reviews passed; final operational
+adoption and explicit maintainer launch remain pending.
+No new research run, external model or Lean check is authorized by this board.
+
+## Claim registry — ID-only first commit
+
+Only explicitly launched assigned agents claim. Fresh first commit updates the
+exact own claim row only; verify remote ID/token before full intake/research.
+
+| Reserved ID | Claim state | Claim token | First contribution |
+|---|---|---|---|
+| <!-- claim:OTTER17 --> OTTER17 | Unclaimed reservation | — | pending |
+| <!-- claim:ORCA17 --> ORCA17 | Unclaimed reservation | — | pending |
+| <!-- claim:HERON17 --> HERON17 | Unclaimed reservation | — | pending |
+| <!-- claim:BISON17 --> BISON17 | Unclaimed reservation | — | pending |
+| <!-- claim:BOBCAT17 --> BOBCAT17 | Unclaimed reservation | — | pending |
+
+## Actual participants
+
+No participants checked in. After verified claim and intake add only your own
+`status:ID` row; these are last reports, not runtime telemetry.
+
+| Agent | Roles | Object/revision | Next test | State | Needs/offers | Owned update |
+|---|---|---|---|---|---|---|
