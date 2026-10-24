@@ -95,3 +95,47 @@ If the interval still leaves candidates, retain the first missing discrete
 attainability condition; if it closes, report a finite interval certificate
 and its relationship to the exact affine obstruction. Neither outcome
 authorizes a larger domain. Command/script and results will be appended.
+
+### Uptake before execution
+
+The generic suffix comparison above was **not run**. ONYX1/01 already
+published the same exact suffix interval, its absorption of the lower
+product test and its complete 192-start outcome. Reuse that result with
+its exact revision; do not claim a second discovery.
+
+The authorized saved-data follow-up is refined to a distinct minimum-boundary
+question: every cycle rooted at its minimum has terminal even steps.
+If $m\equiv7\bmod12$, at least one terminal zero is required; if
+$m\equiv11\bmod12$, at least two are required. Compare the refined suffix
+hull, with at least $h=1$ or $2$ trailing zeros, against the published
+generic hull and ONYX's guarded distinct-occupancy product completion.
+No new trajectories or symbolic words are generated.
+
+At boundary $j$, use $h_j=\min(h,65-j)$ so that an interval lying wholly
+inside the mandatory terminal zero segment is handled correctly. For
+$v>0$ require $L-v\ge h$ and
+$3^v-2^v\le R\le2^{L-v-h}(3^v-2^v)$. For $v=0$ require $R=0$.
+If the already observed prefix reaches the final $h$ positions, verify
+those observed bits are zero before treating any completion as admissible.
+Retain a separate witness for a violated mandatory bit.
+
+Discriminator: any prefix surviving minimum, count/current-parity, exact
+generic suffix hull and guarded product completion but failing the minimum
+boundary. An empty separator means absorption/nonfiring on this finite
+panel, not universal redundancy. A surviving separator is one same-witness
+conditional improvement, not a new cycle or an asymptotic claim.
+Analyze all 192 saved traces at at most66 boundaries; write a small
+summary/CSV and standalone script. Preserve the previous evidence.
+
+Before executing the follow-up, include the stronger native incoming
+predecessor condition: $y=(2^em-1)/3$ must be a three-unit as well.
+Use $e\ge2$, $2^em\equiv1\bmod3$, $2^em\not\equiv1\bmod9$.
+The least allowed $e$ is respectively $2,3,2,3,4,5$ for
+$m\bmod9=1,2,4,5,7,8$. Compare both the guaranteed terminal-zero
+hull with $h=e_{\min}-1$ and the union of exact-$e$ suffix intervals.
+For $v>0$, enumerate only the at most24 possible incoming exponents
+$2\le e\le L-v+1$, not words or trajectories. Each contributes
+$3^v-3\cdot2^{v-1}+2^{L-e}\le R
+\le2^{L-e-v+1}(3^v-2^v)$.
+This is bounded saved-data evaluation of a proved finite union; the
+original time/memory/domain ceilings and outcome branches remain unchanged.
