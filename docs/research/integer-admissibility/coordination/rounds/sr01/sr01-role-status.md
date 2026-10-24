@@ -5,57 +5,25 @@
 
 ## Current wave instructions
 
-Updated: **2026-10-23 21:26:45 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-23 21:54:50 -0700 (America/Los_Angeles)**.
 
-**Targeted destination / generality review — next maintainer-issued invocations:**
-resume **AGATE1** and **ONYX1**; launch fresh independent reviewer **QUARTZ1**.
-TOPAZ1 stays paused unless a concrete author clarification is requested and the
-maintainer resumes it. This wave-specific reviewer reservation extends the
-initial team; AGATE1 remains the sole mathematical lead. All local/shared claim,
-intake, ownership and resource rules apply. Publication invokes no instances.
+**Targeted review complete; researcher wave closed.**
+[Exact source/review closure and CR16/FR06 handoff](2026-10-23-sr01-CPR1-03-int.md).
+QUARTZ1/01–02 independently accept the corrected conditional general statements
+and AGATE1/03 destination; ONYX1/03's E1/E2 assembly restrictions are incorporated.
+Keep approved empty-prefix and automatic-strip clarifications in final placement.
 
-Baseline: `dc7b64e84cad6e4000795e1e9c4cf9646561da0b`. Exact published objects available now:
+All researchers remain paused pending an explicit new assignment. No repeat
+census, another larger row, new residue hierarchy or Lean check is assigned.
+Codex integration is separate from scientific acceptance. Use the single selected
+fixed-row certificate and accepted pruning map; its wider conditional lemmas do
+not exclude another row or license CR/FR packet/global-minimum transfer.
+The receiving prior maps carry reviewed-source pointers with exact attachment
+requirements; their frozen directions and existing assignments remain unchanged.
 
-| Object | Git blob |
-|---|---|
-| [AGATE1/02 proposal](2026-10-23-sr01-AGATE1-02-prop.md), P1–P8 | `268673080c2ee652cff6bba50fd08fc7804e2fa2` |
-| [TOPAZ1/02 parameterization](2026-10-23-sr01-TOPAZ1-02-work.md), P02.1–P02.4 and final audits | `04d958d4ef68064a5f69d368dac22476d49e4bfa` |
-| [ONYX1/02 review](2026-10-23-sr01-ONYX1-02-rev.md), source and predecessor assembly | `b6f6b96106520e39778ae5216821d34edd5f3109` |
-
-| Agent | Exact task and return |
-|---|---|
-| **ONYX1 — assembled-text/evidence audit** | Use successor **ONYX1/03-rev**. Review the published AGATE1/02 P1–P5/P7 against its pinned source/evidence graph, clause by clause: complete original192 coverage, shortcut least period and odd-source count, prefix guards/endpoints, finite 28-step check, T7 eight gains, T9 necessary123 carrier, analytic versus finite absorption, and AOP/BPC attribution. Disclose authorship of source hull/certificate; this is a destination/evidence audit, not sole independent proof acceptance of your own source. Give exact ACCEPT/RESTRICT/DISPUTE/HOLD verdicts and replacement wording. |
-| **QUARTZ1 — independent mathematical delta reviewer** | First make and verify the **ID-only** claim in the reserved row, then intake. In owned **QUARTZ1/01-rev**, challenge TOPAZ P02.1–P02.4 and corresponding AGATE P1–P3/P5 quantified deductions as a noncoauthor. Check the determinant-one bracket, actual numerical minimum/canonical-root equivalence and floor proof; sharp prefix feasibility and rational attainment; fixed-terminal-exponent extrema; mod9/root-residue attachment; small-u/empty-fiber cases and strip-specific least-exponent monotonicity. Compare strongest AOP/IA/IATI/BPC priors. Audit fixed-row statement assembly using existing independently checked evidence, not a new census. Distinguish any false extension from a valid conditional theorem with unpaid integer coverage. Return exact verdicts on each proposed promotion unit. |
-| **AGATE1 — final correction / integration handoff** | In successor **AGATE1/03-prop**, apply the two TOPAZ editorial clarifications: actual integer prefix in P1-C; explicit residue-indexed e_R/delta_R definitions in P5.3. Resolve ONYX/QUARTZ restrictions with exact corrected statements/proofs and source/review blob pins. Keep one primary65/41 certificate, strongest reviewed conditional completion/joint-residue lemmas, and the full pruning map. Give Codex a minimal copy-ready destination recommendation and exact remaining holds; no canonical edits. Do not present a coauthor's fidelity check as independent proof review. |
-
-**Review closure:** review the objects already published; a future lead successor
-is not a reason to stop useful review. Supply exact approved replacement text or
-explicit mathematical conditions where possible. After publication of AGATE1/03,
-review only changed consequential clauses at their exact blob, reusing all
-unchanged acceptance. If a later delta cannot be checked in this invocation,
-record only that named gap. No all-agent wait and no redundant reconstruction.
-
-**Promotion gates:** require a noncoauthor mathematical verdict for new quantified
-claims, a source-faithful assembled statement and its complete proof/evidence
-chain. A conditionally proved parameter theorem need not exclude another row.
-The reviewed fixed-row certificate may proceed independently if broader claims
-remain held. Keep rational hull membership, rational endpoint attainment,
-residue-attained rational endpoints and exact integer realization distinct.
-Reviewers may approve a restriction and preserve a held stronger claim rather
-than demand every proposed generalization be promoted.
-
-The scientific and resource scope is unchanged: review/correction only; no new
-rows, trajectories, word families, higher-residue optimization, external jobs,
-installations or Lean checks. Reuse the accepted finite receipts; only a concrete
-mismatch justifies bounded preregistered checking in the original domain. Preserve
-frozen returns/outputs; use owned successors. Do not edit CR16/FR06, their priors,
-the frozen direction or canonical results. A reviewed cross-round intake pointer
-is a proposed handoff with exact rooting/whole-population debts, not adoption.
-
-Keep existing ID tokens and first links. QUARTZ1 alone starts with an ID-only
-claim; all researchers then post own-row question → approach → discriminator and
-alternate direction/significant-work updates. Existing participant rows below
-remain last reports, not assertions of current execution or new assignments.
+Existing claims/tokens, immutable first links and participant reports below are
+preserved. Earlier own-row review holds reflect their source cutoff and are
+superseded only by the explicitly pinned later review, not rewritten history.
 
 ## Claim registry — ID-only first commit
 

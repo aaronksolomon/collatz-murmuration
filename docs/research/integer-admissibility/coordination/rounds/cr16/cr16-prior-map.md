@@ -41,3 +41,23 @@ baseline or record absorption; no universal incompatibility follows from BPC.
 This adds a comparison source, not a new mission or worker invocation. The
 frozen direction, assignments and resource limits remain authoritative.
 The external 92–95-block exclusions are not adopted by this addition.
+
+## 2026-10-23 — SR01 reviewed completion comparison
+
+Maintainer-selected optional intake source; no new mission or invocation.
+[Reviewed destination](../sr01/2026-10-23-sr01-AGATE1-03-prop.md), §§2–5,
+with [independent generalized-proof/destination review](../sr01/2026-10-23-sr01-QUARTZ1-02-rev.md)
+and [review closure/source pins](../sr01/2026-10-23-sr01-CPR1-03-int.md).
+Use QUARTZ's explicit empty-prefix wording and automatic-strip clarification.
+Conditional G1–G5 give minimum-root locking under a strict determinant-one
+bracket, sharp canonical-prefix/incoming completion extrema and attained rational
+mod9 root-residue maxima with exact nonempty-fiber hypotheses. This source is
+reviewed research awaiting canonical placement, not an unqualified target theorem.
+The complete192-start/28-step integer exclusion is only for row65/41.
+
+Compare the joint completion with separately optimized arithmetic/geometric
+admission on ONE actual word/root/history. Prove the bracket and true-minimum
+rooting before importing its canonical bounds; neither follows from CR's generic
+target alone. Passing a rational interval or attaining its residue-conditioned
+endpoint does not imply native integer closure. New global incompatibility needs
+its own target coverage; retain the existing AOP/IATI/BPC prior comparisons.
