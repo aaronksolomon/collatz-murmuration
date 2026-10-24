@@ -234,3 +234,21 @@ compatibility and the resulting assembled text require independent delta review.
 
 
 
+
+
+## Saved-count recombination completed
+
+Command "python joined_bounds.py" completed with exit code 0 in approximately
+0.0042 seconds. Exactly 60 saved source rows were read, with complete and
+unique length/height/pair keys. No new word or CF enumeration was performed.
+The maxima after BA removal are 174 and 185; the whole-trim weighted pair
+charges are 9755815/512 and 2852639/128. The exact heavy lower bounds exceed
+7564 and 7559, and whole-trim lowers exceed 4275415 and 4273801.
+All displayed integers are strict lower comparisons against exact rationals.
+
+The nonauthor /root/global_budget_challenge independently read the PINE
+source certificate and ACCEPTED the compatibility proof and saved arithmetic,
+using only reviewed greedy_upper fields and the separately checked zero-BA
+premise. It verified the cell multiplicities and kept the same-G and
+whole-partition populations distinct. This is a dependent combination,
+already used by ASH7 at selected20, extended with ELM's distinct12/13 premise.
