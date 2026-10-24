@@ -101,7 +101,7 @@ LCR1 are continuing lineages and do not make fresh claims here.
 | Reserved ID | Initial role | Claim token | First contribution |
 |---|---|---|---|
 | <!-- claim:LCYCLE2 --> LCYCLE2 | Cycle/rooting author | claimed: LCYCLE2-6c93a24bdf05e1a788b4d602 | pending |
-| <!-- claim:LARCH2 --> LARCH2 | Endpoint author/lead | unclaimed | pending |
+| <!-- claim:LARCH2 --> LARCH2 | Endpoint author/lead | claimed: LARCH2-fc9d6a25e07c482bb1da7c4e | pending |
 | <!-- claim:LVERIFY2 --> LVERIFY2 | Independent semantic reviewer | claimed: LVERIFY2-a38ffd68f4a59c33162894d9 | [LVERIFY2/01](2026-10-23-lean02-LVERIFY2-01-rev.md) |
 
 ## Actual participants
