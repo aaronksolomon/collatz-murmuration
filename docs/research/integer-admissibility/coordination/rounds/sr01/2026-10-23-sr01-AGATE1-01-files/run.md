@@ -200,3 +200,15 @@ sr01_boundary_verification.json. Code/evidence hashes are recorded there.
 
 Boundary check command:
 python sr01_boundary_verify.py ARTIFACT_DIRECTORY --output NEW_RECEIPT_PATH
+
+## Final synthesis packaging — saved witnesses only
+
+Package the already checked stronger130 carrier into a smaller proof payload:
+129 existing strict-descent witnesses, plus ONYX1.4's minimum-only product
+witness for703 at boundary31. This is evidence assembly from reviewed traces,
+not a new search or test-selection campaign. No trajectory is generated.
+Preserve the proof-critical exact inequality and the source cutoff in the work.
+The assembly/check code may evaluate the130 saved witnesses and one displayed
+integer power comparison only, under the same30-second standard-library limit.
+Write minimal-certificate.csv and a small summary; independent delta-review
+will verify the complete assembled implication before it is selected for handoff.
