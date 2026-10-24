@@ -1,0 +1,12 @@
+{
+  "pid": 6,
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-u",
+    "native_b_probe.py",
+    "--out",
+    "producer"
+  ],
+  "cwd": "/workspace/scratch/6893355da569/elm7/2026-10-24-fr07-ELM7-01-files",
+  "log": "/workspace/scratch/6893355da569/elm7/2026-10-24-fr07-ELM7-01-files/producer/launch.log"
+}
