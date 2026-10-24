@@ -1,0 +1,615 @@
+{
+  "status": "complete",
+  "n": 65,
+  "u": 41,
+  "z": 24,
+  "D": 420491770248316829,
+  "profiles": 25,
+  "singleton_profiles": 23,
+  "minimum_interval": {
+    "lower": [
+      36472994178147530851,
+      420491770248316829
+    ],
+    "upper": [
+      364625035073295549935,
+      420491770248316829
+    ],
+    "integer_lower": 87,
+    "integer_upper": 867
+  },
+  "original_carrier_count": 192,
+  "reduced_carrier_count": 130,
+  "reduced_carrier": [
+    91,
+    95,
+    103,
+    107,
+    115,
+    119,
+    127,
+    131,
+    139,
+    143,
+    151,
+    155,
+    163,
+    167,
+    175,
+    179,
+    187,
+    191,
+    199,
+    203,
+    211,
+    215,
+    223,
+    227,
+    235,
+    239,
+    247,
+    251,
+    259,
+    263,
+    271,
+    275,
+    283,
+    287,
+    295,
+    299,
+    307,
+    311,
+    319,
+    323,
+    331,
+    335,
+    343,
+    347,
+    355,
+    359,
+    367,
+    371,
+    379,
+    383,
+    391,
+    395,
+    403,
+    407,
+    415,
+    419,
+    427,
+    431,
+    439,
+    443,
+    451,
+    455,
+    463,
+    467,
+    475,
+    479,
+    487,
+    491,
+    499,
+    503,
+    511,
+    515,
+    523,
+    527,
+    535,
+    539,
+    547,
+    551,
+    559,
+    563,
+    571,
+    575,
+    583,
+    587,
+    595,
+    599,
+    607,
+    611,
+    619,
+    623,
+    631,
+    635,
+    643,
+    647,
+    655,
+    659,
+    667,
+    671,
+    679,
+    683,
+    691,
+    695,
+    703,
+    707,
+    715,
+    719,
+    727,
+    731,
+    739,
+    743,
+    751,
+    755,
+    763,
+    767,
+    775,
+    779,
+    787,
+    791,
+    799,
+    803,
+    811,
+    815,
+    823,
+    827,
+    835,
+    839,
+    847,
+    851,
+    859,
+    863
+  ],
+  "all_product_identities": true,
+  "spacing_ge_two_count": 25,
+  "denominators": [
+    14499716215459201,
+    22131145802542991,
+    420491770248316829
+  ],
+  "full_prefix_survivors": 0,
+  "controls": [
+    {
+      "name": "mechanical",
+      "rho": 364625035073295549935,
+      "root": [
+        364625035073295549935,
+        420491770248316829
+      ],
+      "root_floor": 867,
+      "denominator": 420491770248316829,
+      "odd_min_spacing": [
+        6232805962420322304,
+        420491770248316829
+      ],
+      "odd_spacing_at_least_two": true,
+      "initial_odd_run": 2,
+      "first_cap_failure": 12,
+      "first_carrier_failure": 12
+    },
+    {
+      "name": "singleton-02",
+      "rho": 359221628202603581579,
+      "root": [
+        359221628202603581579,
+        420491770248316829
+      ],
+      "root_floor": 854,
+      "denominator": 420491770248316829,
+      "odd_min_spacing": [
+        6095940866516448612,
+        420491770248316829
+      ],
+      "odd_spacing_at_least_two": true,
+      "initial_odd_run": 3,
+      "first_cap_failure": 15,
+      "first_carrier_failure": 11
+    },
+    {
+      "name": "singleton-04",
+      "rho": 359822006743791578063,
+      "root": [
+        359822006743791578063,
+        420491770248316829
+      ],
+      "root_floor": 855,
+      "denominator": 420491770248316829,
+      "odd_min_spacing": [
+        6111148099394656800,
+        420491770248316829
+      ],
+      "odd_spacing_at_least_two": true,
+      "initial_odd_run": 2,
+      "first_cap_failure": 14,
+      "first_carrier_failure": 14
+    },
+    {
+      "name": "singleton-06",
+      "rho": 360355676558180908271,
+      "root": [
+        360355676558180908271,
+        420491770248316829
+      ],
+      "root_floor": 856,
+      "denominator": 420491770248316829,
+      "odd_min_spacing": [
+        6124665639730841856,
+        420491770248316829
+      ],
+      "odd_spacing_at_least_two": true,
+      "initial_odd_run": 2,
+      "first_cap_failure": 11,
+      "first_carrier_failure": 11
+    },
+    {
+      "name": "singleton-07",
+      "rho": 358932557053142694383,
+      "root": [
+        358932557053142694383,
+        420491770248316829
+      ],
+      "root_floor": 853,
+      "denominator": 420491770248316829,
+      "odd_min_spacing": [
+        6088618865501015040,
+        420491770248316829
+      ],
+      "odd_spacing_at_least_two": true,
+      "initial_odd_run": 2,
+      "first_cap_failure": 11,
+      "first_carrier_failure": 11
+    },
+    {
+      "name": "singleton-09",
+      "rho": 359565054610937456111,
+      "root": [
+        359565054610937456111,
+        420491770248316829
+      ],
+      "root_floor": 855,
+      "denominator": 420491770248316829,
+      "odd_min_spacing": [
+        6104639654047604736,
+        420491770248316829
+      ],
+      "odd_spacing_at_least_two": true,
+      "initial_odd_run": 2,
+      "first_cap_failure": 12,
+      "first_carrier_failure": 12
+    },
+    {
+      "name": "singleton-11",
+      "rho": 360127274662310577647,
+      "root": [
+        360127274662310577647,
+        420491770248316829
+      ],
+      "root_floor": 856,
+      "denominator": 420491770248316829,
+      "odd_min_spacing": [
+        6118880354977906688,
+        420491770248316829
+      ],
+      "odd_spacing_at_least_two": true,
+      "initial_odd_run": 2,
+      "first_cap_failure": 12,
+      "first_carrier_failure": 12
+    },
+    {
+      "name": "singleton-12",
+      "rho": 358628021191982253551,
+      "root": [
+        358628021191982253551,
+        420491770248316829
+      ],
+      "root_floor": 852,
+      "denominator": 420491770248316829,
+      "odd_min_spacing": [
+        6319001950663462272,
+        420491770248316829
+      ],
+      "odd_spacing_at_least_two": true,
+      "initial_odd_run": 2,
+      "first_cap_failure": 12,
+      "first_carrier_failure": 12
+    },
+    {
+      "name": "singleton-14",
+      "rho": 359294356067683730927,
+      "root": [
+        359294356067683730927,
+        420491770248316829
+      ],
+      "root_floor": 854,
+      "denominator": 420491770248316829,
+      "odd_min_spacing": [
+        6160078097340172956,
+        420491770248316829
+      ],
+      "odd_spacing_at_least_two": true,
+      "initial_odd_run": 2,
+      "first_cap_failure": 12,
+      "first_carrier_failure": 12
+    },
+    {
+      "name": "singleton-16",
+      "rho": 359886653734973933039,
+      "root": [
+        359886653734973933039,
+        420491770248316829
+      ],
+      "root_floor": 855,
+      "denominator": 420491770248316829,
+      "odd_min_spacing": [
+        6168158971237967328,
+        420491770248316829
+      ],
+      "odd_spacing_at_least_two": true,
+      "initial_odd_run": 2,
+      "first_cap_failure": 12,
+      "first_carrier_failure": 12
+    },
+    {
+      "name": "singleton-18",
+      "rho": 360413140550343001583,
+      "root": [
+        360413140550343001583,
+        420491770248316829
+      ],
+      "root_floor": 857,
+      "denominator": 420491770248316829,
+      "odd_min_spacing": [
+        6175341970258228992,
+        420491770248316829
+      ],
+      "odd_spacing_at_least_two": true,
+      "initial_odd_run": 2,
+      "first_cap_failure": 12,
+      "first_carrier_failure": 12
+    },
+    {
+      "name": "singleton-19",
+      "rho": 359009175709358818799,
+      "root": [
+        359009175709358818799,
+        420491770248316829
+      ],
+      "root_floor": 853,
+      "denominator": 420491770248316829,
+      "odd_min_spacing": [
+        6156187306204197888,
+        420491770248316829
+      ],
+      "odd_spacing_at_least_two": true,
+      "initial_odd_run": 2,
+      "first_cap_failure": 12,
+      "first_carrier_failure": 12
+    },
+    {
+      "name": "singleton-21",
+      "rho": 359633160083129566703,
+      "root": [
+        359633160083129566703,
+        420491770248316829
+      ],
+      "root_floor": 855,
+      "denominator": 420491770248316829,
+      "odd_min_spacing": [
+        6164700490228211712,
+        420491770248316829
+      ],
+      "odd_spacing_at_least_two": true,
+      "initial_odd_run": 2,
+      "first_cap_failure": 12,
+      "first_carrier_failure": 12
+    },
+    {
+      "name": "singleton-23",
+      "rho": 360187812859814675951,
+      "root": [
+        360187812859814675951,
+        420491770248316829
+      ],
+      "root_floor": 856,
+      "denominator": 420491770248316829,
+      "odd_min_spacing": [
+        6172267764916224000,
+        420491770248316829
+      ],
+      "odd_spacing_at_least_two": true,
+      "initial_odd_run": 2,
+      "first_cap_failure": 12,
+      "first_carrier_failure": 12
+    },
+    {
+      "name": "singleton-24",
+      "rho": 358708738788654384623,
+      "root": [
+        358708738788654384623,
+        420491770248316829
+      ],
+      "root_floor": 853,
+      "denominator": 420491770248316829,
+      "odd_min_spacing": [
+        6152088365748191232,
+        420491770248316829
+      ],
+      "odd_spacing_at_least_two": true,
+      "initial_odd_run": 2,
+      "first_cap_failure": 12,
+      "first_carrier_failure": 12
+    },
+    {
+      "name": "singleton-26",
+      "rho": 359366105042503402991,
+      "root": [
+        12391934656638048379,
+        14499716215459201
+      ],
+      "root_floor": 854,
+      "denominator": 14499716215459201,
+      "odd_min_spacing": [
+        212450240951746560,
+        14499716215459201
+      ],
+      "odd_spacing_at_least_two": true,
+      "initial_odd_run": 2,
+      "first_cap_failure": 12,
+      "first_carrier_failure": 12
+    },
+    {
+      "name": "singleton-28",
+      "rho": 359950430601480308207,
+      "root": [
+        18944759505341068853,
+        22131145802542991
+      ],
+      "root_floor": 856,
+      "denominator": 22131145802542991,
+      "odd_min_spacing": [
+        324685741890207744,
+        22131145802542991
+      ],
+      "odd_spacing_at_least_two": true,
+      "initial_odd_run": 2,
+      "first_cap_failure": 12,
+      "first_carrier_failure": 12
+    },
+    {
+      "name": "singleton-30",
+      "rho": 360469831098348668399,
+      "root": [
+        360469831098348668399,
+        420491770248316829
+      ],
+      "root_floor": 857,
+      "denominator": 420491770248316829,
+      "odd_min_spacing": [
+        6176115414414655488,
+        420491770248316829
+      ],
+      "odd_spacing_at_least_two": true,
+      "initial_odd_run": 2,
+      "first_cap_failure": 12,
+      "first_carrier_failure": 12
+    },
+    {
+      "name": "singleton-31",
+      "rho": 359084763106699707887,
+      "root": [
+        359084763106699707887,
+        420491770248316829
+      ],
+      "root_floor": 853,
+      "denominator": 420491770248316829,
+      "odd_min_spacing": [
+        6157218565079433216,
+        420491770248316829
+      ],
+      "odd_spacing_at_least_two": true,
+      "initial_odd_run": 2,
+      "first_cap_failure": 12,
+      "first_carrier_failure": 12
+    },
+    {
+      "name": "singleton-33",
+      "rho": 359700348880765912559,
+      "root": [
+        359700348880765912559,
+        420491770248316829
+      ],
+      "root_floor": 855,
+      "denominator": 420491770248316829,
+      "odd_min_spacing": [
+        6165617164783976448,
+        420491770248316829
+      ],
+      "odd_spacing_at_least_two": true,
+      "initial_odd_run": 2,
+      "first_cap_failure": 12,
+      "first_carrier_failure": 12
+    },
+    {
+      "name": "singleton-35",
+      "rho": 360247536235491427823,
+      "root": [
+        360247536235491427823,
+        420491770248316829
+      ],
+      "root_floor": 856,
+      "denominator": 420491770248316829,
+      "odd_min_spacing": [
+        6173082586743570432,
+        420491770248316829
+      ],
+      "odd_spacing_at_least_two": true,
+      "initial_odd_run": 2,
+      "first_cap_failure": 12,
+      "first_carrier_failure": 12
+    },
+    {
+      "name": "singleton-36",
+      "rho": 358788369956223387119,
+      "root": [
+        358788369956223387119,
+        420491770248316829
+      ],
+      "root_floor": 853,
+      "denominator": 420491770248316829,
+      "odd_min_spacing": [
+        6153174794851319808,
+        420491770248316829
+      ],
+      "odd_spacing_at_least_two": true,
+      "initial_odd_run": 2,
+      "first_cap_failure": 12,
+      "first_carrier_failure": 12
+    },
+    {
+      "name": "singleton-38",
+      "rho": 359436888302564738543,
+      "root": [
+        359436888302564738543,
+        420491770248316829
+      ],
+      "root_floor": 854,
+      "denominator": 420491770248316829,
+      "odd_min_spacing": [
+        6162022702358986752,
+        420491770248316829
+      ],
+      "odd_spacing_at_least_two": true,
+      "initial_odd_run": 2,
+      "first_cap_failure": 12,
+      "first_carrier_failure": 12
+    },
+    {
+      "name": "singleton-40",
+      "rho": 360013349054868162031,
+      "root": [
+        360013349054868162031,
+        420491770248316829
+      ],
+      "root_floor": 856,
+      "denominator": 420491770248316829,
+      "odd_min_spacing": [
+        6169887509032468480,
+        420491770248316829
+      ],
+      "odd_spacing_at_least_two": true,
+      "initial_odd_run": 2,
+      "first_cap_failure": 12,
+      "first_carrier_failure": 12
+    },
+    {
+      "name": "grouped",
+      "rho": 36472994178147530851,
+      "root": [
+        36472994178147530851,
+        420491770248316829
+      ],
+      "root_floor": 86,
+      "denominator": 420491770248316829,
+      "odd_min_spacing": [
+        18446742974197923840,
+        420491770248316829
+      ],
+      "odd_spacing_at_least_two": true,
+      "initial_odd_run": 41,
+      "first_cap_failure": 11,
+      "first_carrier_failure": 10
+    }
+  ]
+}
