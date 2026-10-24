@@ -1,6 +1,6 @@
 # IA Structural Principles And Heuristics
 
-Date: 2026-09-06; maintained through 2026-09-11
+Date: 2026-09-06; maintained through 2026-10-24
 
 Status: maintained high-level heuristic register; not a theorem, direction
 epoch, computation authorization, proof-complexity lower bound, or state-packet
@@ -361,10 +361,12 @@ Proper depth-two/three certificates expose thin residual layers, while zero
 and a matched hole survive every tested depth-six tree. This is finite
 structure, not a scale law.
 
-An excluded target has no ideal and cannot supply neutral descent. That route
-still needs a target-preserving legal map or a theorem forcing every zero ideal
-to have a proper zero subideal; multiplicity, translation, and generic holes
-do not provide it.
+An excluded target has no ideal and cannot supply neutral descent. A proposed
+descent proof would need a target-preserving legal map or a theorem forcing every
+zero ideal to have a proper zero subideal; multiplicity, translation, and generic
+holes do not provide it. **Method rule:** this logical description does not
+reactivate neutral-source existence, which remains inactive under the
+[maintainer warning](../directions/ia-directions-17.md#7-neutral-source-existence-warning-and-inactive-selection).
 
 ### 5.2 Severity versus identifiability
 
@@ -491,3 +493,82 @@ Its purpose is narrower: preserve the recurring epistemic boundaries so that
 new routes must explain why they escape them, rather than rediscovering the
 same empty, target-blind, non-firing, redundant, or reconstruction-complete
 endpoint.
+
+
+## 10. Joint Attainment, Scale And The Joined Branch
+
+Update: 2026-10-24. These method rules and working heuristics supplement §§2–8.
+Reviewed coordination candidates below retain their source/review status; citing
+them here is not canonical promotion, a new IA selection or a resource allowance.
+
+**Working heuristic — compare cost with allowance, not length alone.** Keep total
+row detuning, normalized slope error, numerical height/caps, word repertoire,
+observation depth and repair extent separate. Upper CF approximants can approach
+criticality while height allowance grows. CR16's early-departure and large-repair
+phenomena need not share a scale. Neither larger-row obstruction nor greater
+survival is automatic. Conversely, large height need not require equally large
+seam information: CR17 C1 bounds a full-turn integer displacement under its
+canonical cap even as that cap grows. Test the actual joint tradeoff and retain
+both collapse and accommodation outcomes.
+[CR16 proposed refinements](../coordination/rounds/cr16/2026-10-19-cr16-CPR1-01-prop.md),
+[CR17 C1/C2 and scope](../coordination/rounds/cr17/2026-10-23-cr17-OTTER17-01-work.md).
+
+**Method rule — state which attainment has been paid.** A real interval,
+attained rational endpoint, prescribed rational residue, native integer local
+history, one full connected integer turn and exact cyclic return are different
+conditions. Intersect conditions on one word/root before optimizing; separate
+maximizers may be incompatible. SR01's joint canonical/incoming bound improves
+separate relaxations, but even its residue-attained rational maxima do not supply
+an integer return. BISON17 supplies many ordinary integer *local* histories in
+one sharp joint hull, near a rational root cap, with certified later failure.
+A claim that a stronger conjunction survives must name the same witness and all
+missing attachments; witnesses cannot lend each other their paid premises.
+[SR01 reviewed destination](../coordination/rounds/sr01/2026-10-23-sr01-AGATE1-03-prop.md),
+[independent review](../coordination/rounds/sr01/2026-10-23-sr01-QUARTZ1-02-rev.md),
+[BISON17 Entries 10–13](../coordination/rounds/cr17/2026-10-23-cr17-BISON17-01-work.md).
+
+**Method rule — an unchanged convex observation class can already be saturated.**
+BISON17's bound concerns convex sets containing the projections of every rational
+periodic completion in its specified fiber. Those sets necessarily retain its
+explicit false integer local candidates. A stronger valid convex inequality on
+that unchanged projection cannot remove them. Additional coordinates, nonconvex
+or integer-specific restrictions change the class and remain open. Nearness of
+a root to the full rational cap does not imply closeness of its whole profile or
+bounded reference-word bridge height. This is a scoped representation boundary,
+not a proof that local methods, analytic exclusion or short certificates fail.
+[BISON17 exact class and review](../coordination/rounds/cr17/2026-10-23-cr17-BISON17-01-work.md).
+
+**Method rule — joining and rejection are separate achievements.** On an already
+connected path, exact endpoint-inventory, moment or product closure can telescope
+to return; on separately native blocks the scalar does not create the missing
+connections. CR16's endpoint multiset equality also needs its indexed-order
+transfer. CR17's final comparison records coarse proper-window target joining
+already covered by prior height/gluing on the stated $n\ge505$ sector; do not
+rediscover its existence as the missing global theorem. Conditional joining is
+useful, but an already joined hypothetical integer cycle remains live. CR17 C4's
+sharp transport equality on closed coprime ultraclose profiles means a rejecting
+strict inequality needs independently proved integer-specific input, not merely
+another use of the same recurrence. Keep smaller-$n$ and noncoprime scope explicit.
+[CR16 final scope review](../coordination/rounds/cr16/2026-10-21-cr16-BOBCAT16-05-rev.md),
+[CR17 combination and final prior correction](../coordination/rounds/cr17/2026-10-23-cr17-OTTER17-01-work.md).
+
+**Method rule — pay the numerical lattice and the root transfer.** Modulo-unit
+rational denominators can preserve finite residue conditions while making
+numerical spacing finer; a common cleared denominator and membership in a
+localization are different. CR17's rational R1 pays caps, scalars and local
+windows but omits ordinary integer spacing and numerical overlap agreement.
+Do not use it as an ordinary-integer counterexample. Likewise distinguish an
+available canonical cut from an actual numerical minimum, retain noncoprime
+root ties, and prove any packet/reset-root transfer. HERON17's separately scoped
+rational controls do not combine into one native integer survivor.
+[Lead R1 and denominator correction](../coordination/rounds/cr17/2026-10-23-cr17-OTTER17-01-work.md),
+[HERON17 final scope](../coordination/rounds/cr17/2026-10-23-cr17-HERON17-01-work.md).
+
+**Method rule — a useful discovery need not be another restriction.** A proved
+mechanism, exact domain comparison, attained adverse family or identified missing
+correlation can be a principal result without an immediate exclusion theorem.
+Compare the strongest licensed prior and preserve the joined zero-defect branch,
+target coverage and exact held claims. Rejecting a named nonjoining proxy is a
+scoped advance, not generic cycle exclusion. Neither accumulating restrictions
+nor repeatedly completing an audit establishes progress toward a universal
+contradiction; record what information or implication actually changed.
