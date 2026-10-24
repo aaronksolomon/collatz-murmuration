@@ -1,0 +1,65 @@
+{
+  "reviewer": "/root/coverage_review (independent noncoauthor reviewer)",
+  "status": "ACCEPT; one minor checker-description qualification",
+  "reviewed_object": "Draft Entry 2 of 2026-10-23-sr01-ONYX1-01-work.md plus Phase B code and saved-data output",
+  "work_sha256": "3bb388942c0f7aade249d7d3846f39bf767479435154efd8928ae3d9f84dff45",
+  "work_git_blob": "5c18556f387894280e2954ca37c2f370c124f6fd",
+  "entry2_sha256": "4163f62418c6f72a1e9da217886132147943760a39b0bddb7b868996894058ee",
+  "entry2_digest_scope": "Bytes from the heading ## Entry 2 through the current end of the draft file, including trailing newlines",
+  "sha256": {
+    "analyze_mechanisms.py": "d7a002293c962b13c59dc3ffdc2a6f5c5f9733b84f8d0c1bf59fef0e720fe042",
+    "mechanisms.json": "adeb84ff20e7b5ee7c737323ca7da092473d8b78604c6d19d9bbac5553c65d6f",
+    "traces.jsonl": "1b49edac9e47d060be872e53e4ebaa696a97c238f401d011b1892a17e63df578",
+    "run.md": "c4d182f97644c36d3f539b4b8c0091edf6717d63543c1d4d7be05b25fd3efb7f"
+  },
+  "verification_method": "Independent exact-rational multiplication over saved odd sources, followed by the minimum-only factor power; independent comparison of every first cap witness and all aggregate output; direct checks of all stated residue words, affine endpoints and survivor equivalence. No new trajectory was generated.",
+  "dispositions": {
+    "entry1_append_only_correction": "ACCEPT",
+    "minimum_only_cap_proof": "ACCEPT",
+    "integer_rejection_equivalence": "ACCEPT",
+    "monotone_potential": "ACCEPT along minimum-compatible prefixes, as stated",
+    "exceptional_first_cap_witnesses": "ACCEPT: 703 at j=31, c_j=21, x_j=3431; 1055 at j=11, c_j=9, x_j=10151",
+    "exceptional_suffix_membership": "ACCEPT; both remain strictly inside their suffix intervals at the stated cap failures",
+    "all_phase_b_rows_and_aggregates": "ACCEPT; every derived row and aggregate agrees with independent saved-data recomputation",
+    "11_versus_16_comparison": "ACCEPT under the same minimum/distinctness/budget guards",
+    "70_step_aggregate_gain": "ACCEPT as a descriptive fixed-schedule sum, with the written scope restriction",
+    "five_step_arithmetic_rules": "ACCEPT for all stated positive integer residue classes, not only the finite carrier",
+    "five_step_carrier_partition": "ACCEPT: 48+24+24 descents, 96 exact survivors",
+    "rational_domain_extension": "ACCEPT for positive branch-realized periodic profiles with every odd-branch state at least m; no deterministic integer parity or lattice assertion is transferred",
+    "new_scope_or_universal_exclusion": "None claimed; no extension licensed"
+  },
+  "checker_description_qualification": {
+    "text": "The saved-data checker in Phase B confirms every word, endpoint formula and count.",
+    "finding": "The reviewed producer checks the three descending words explicitly, but sets word=None for the four survivor classes and does not explicitly compare their branch strings. This independent review did explicitly check all four survivor words for every saved row.",
+    "resolution_options": [
+      "Attribute the survivor-word validation to this independent review.",
+      "Add the four explicit survivor-word assertions to the producer and record that validation-only delta."
+    ],
+    "impact": "No mathematical or numerical error; provenance wording/check coverage only."
+  },
+  "exceptional_suffix_intervals": [
+    {
+      "minimum": 703,
+      "step": 31,
+      "lower": 3485735825,
+      "requested": 114290756521,
+      "upper": 57110295756800
+    },
+    {
+      "minimum": 1055,
+      "step": 11,
+      "lower": 1853015893884545,
+      "requested": 195182490468455129,
+      "upper": 7772111975783522631680
+    }
+  ],
+  "minimum_cap_hits": 11,
+  "packing_cap_hits": 16,
+  "packing_only_before_guard_failure": [895, 1087, 1103, 1139, 1147],
+  "combination_sums": {
+    "descent+minimum_cap": 1838,
+    "descent+minimum_cap+suffix_envelope": 1489,
+    "descent+product_upper+suffix_envelope": 1419
+  },
+  "work_or_producer_edited_by_reviewer": false
+}
