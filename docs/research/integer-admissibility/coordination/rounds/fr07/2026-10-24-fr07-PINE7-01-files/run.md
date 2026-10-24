@@ -54,3 +54,38 @@ All code and compact evidence needed to reproduce the conclusion will be committ
 ## Execution record
 
 Pending first execution.
+
+
+## Completed execution and independent check
+
+**Main run: complete.** Platform execution session99934, command as registered, Python3.12.14/Linux, elapsed2.417seconds. The producer was already published at commit76edd1003b78a4af7e5c2cf7f5135959566c3100 before execution. No source/domain change or retry was required.
+All480 pair rows,160 height records and16 length summaries were persisted. The controls completed1,219,672 floor-sum,22,234 greedy,1,952 block and12,288 gate comparisons without failure. Every length's main uniformCF margin is positive.
+
+The worst normalized main upper is12650 at ell21,h0, with the three pair bounds390,4863,7397. The margin below15319 is2669. The direct original-weight transfer yields the exact strict lower
+51625968200823124276652539904/38726058781514086692095539 (>1333).
+
+**Independent numerical review: ACCEPT.** /root/certificate_review implemented its own exact-rational checker and computed its480 rows BEFORE inspecting the main producer or output. Runtime0.142seconds;12,288 gate,1,952 block and22,234 greedy controls passed. All480 records/decompositions,160 height summaries and16 length summaries match exactly. The independent check covers the mainCF certificate; it does not reproduce the main producer's supporting global-envelope/minimum fields, which are unused in the theorem.
+
+Reproduction:
+
+~~~bash
+python -u adjacent_runs.py --output .
+python -u independent_check.py
+python -u independent_check.py --compare
+~~~
+
+The last command compares existing independent evidence without rerunning the panel. No larger domain is implied by these commands.
+
+| Artifact | SHA-256 |
+|---|---|
+| adjacent_runs.py | 6e714591b53cb8a127fdd5167abad2f68f31e3253fc188a65893105dd8e46b73 |
+| adjacent-runs.jsonl | 31a7a7b6f55c49d2e3a2d0cb086e66c803dfe95f3a8bc2b4bbdce01625bb4919 |
+| adjacent-summary.json | 000bb6a733dd8dd8dac21c8315eb1b4e91db897fd36a2eba74082a339767ad73 |
+| independent_check.py | c2f960248dec7a0c324c1abb4b600ad129bf977915fa78530492ea6e3966a970 |
+| independent-check.json | 145c0fce1b3d1433b07b7e05f8d870f4e9d0648dc0ed53c425ee4449195a8279 |
+
+The initial independent report hash before producer inspection was d9d74678cd518c23d014986d880571f2b853237ae3df880b070c901805f62646. The final report adds the exact comparison and is compact JSON with the full independently computed records preserved.
+
+Main evidence publication commits: log6e2ef9ecb1442071aaab911a7bf8151fda907082; rowsba391c7306e0f89e9ed8f1992b1a4e9cc84cdfca; summary304a90b5b345bff2cba6a781b75171f3cf00246c. Independent checker/report publication commits:e40c607a5a093711a76f4462bb9a14e499a258dc andd64e660225b573758269199cfa2245a4138d844a.
+
+No actual cycle/source attainment, exited-image capacity upper, selected-length exclusion, installation, external job or formal Lean check was inferred/performed. This completes the registered finite run series; further activity is analytic comparison on the assigned original target, not automatic panel expansion.
