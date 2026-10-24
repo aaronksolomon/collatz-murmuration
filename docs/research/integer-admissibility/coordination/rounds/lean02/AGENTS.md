@@ -1,11 +1,43 @@
 # LEAN02 operating contract
 
 Prepared 2026-10-22 at maintainer request. Owner/integrator: continuing **LCR1**.
-Status: **prelaunch review**, not researcher execution. Read the shared
-[coordination contract](../../AGENTS.md), then this file, [direction](lean02-direct.md),
-[source map](lean02-prior-map.md) and [board](lean02-role-status.md). These four
-local files are the runtime entry. Historical LEAN01 documents are targeted
-references, not mandatory serial onboarding.
+Status: **prelaunch review**. LOR1 and LVERIFY2's review assignments are ready
+for explicit invocation; proof-worker execution remains pending readiness.
+
+## Startup from a single-sentence prompt
+
+Use the adopted [generic launch format](../../generic-launch-prompt.md): identity,
+the full GitHub round-folder URL and instruction to follow this intake. All role,
+claim, resource and return instructions live here and in linked intake; do not
+repeat them in launch prompts. This applies to the two ready review assignments
+now and to author assignments only after their readiness is recorded.
+
+Start with this file and your assigned row in the [board](lean02-role-status.md):
+
+- **LOR1:** resume the existing lineage, retaining your identity. No fresh claim
+  is needed; read relevant changes and publish your own review direction row.
+- **LVERIFY2:** fresh assigned lineage. Before full intake/review, read the shared
+  [ID-only claim procedure](../../AGENTS.md#atomic-claim-and-publication), claim
+  only `claim:LVERIFY2` with a fresh immutable token and first-contribution
+  pending, and verify the remote claim. Then complete intake and publish your
+  own initial work direction before substantial review.
+- **LCYCLE2/LARCH2:** the board's proof-worker readiness gate applies. A generic
+  prompt or reserved identity does not bypass that gate.
+
+After the applicable identity step, read the shared
+[coordination contract](../../AGENTS.md), [direction](lean02-direct.md),
+[source map](lean02-prior-map.md) and current board. These four local files are
+the runtime entry. The board owns complete reviewer assignments and completion
+criteria; linked preparation receipts and LEAN01 records supply targeted evidence,
+not additional startup instructions or mandatory historical onboarding.
+
+On initial intake, scientific authors and LVERIFY2 read the full
+[IA structural heuristics](../../../reference/ia-structural-heuristics.md) after
+the identity step and before scientific work, as in CR16/FR06/RP03; on resume,
+read relevant changes. Heuristics
+are not proved premises or a new exclusion assignment. LOR1's operations intake
+is the operational contract and actual setup evidence; no unrelated theory
+survey is required for that review.
 
 ## Identity, launch and ownership
 
@@ -25,7 +57,12 @@ the authors. No implicit LEAN02 launch is claimed by setup.
 
 **Specific-role exception:** the requested successor has two component authors
 and one independent reviewer. Methods within each component remain open; do not
-have every researcher reconstruct the same foundation. After launch:
+have every researcher reconstruct the same foundation. **LARCH2 is the sole
+mathematical lead and an active proof author; LCR1 is the integrator.** Each
+scientific participant independently examines the common source-to-interface
+question before choosing its next contribution. Methods, alternative arguments,
+peer challenges and support remain flexible; file ownership stays explicit and
+a material coauthor cannot independently clear the affected proof. After launch:
 
 | Owner | Candidate write authority | Branch |
 |---|---|---|
@@ -72,13 +109,48 @@ unexpectedly large usage or a GitHub restriction; report evidence to LCR1.
 Continue unaffected source/review work. Material resource changes go to the
 maintainer. Setup tests and passing compilation are not semantic review/adoption.
 
+## Cooperative work and publication checkpoints
+
+The board's current wave selects the active assignments; original emphases and
+historical receipts do not override it. On actual resume, refresh your own row
+with **specific question → intended approach → next discriminator** before
+substantial effort. After significant proof, review, informative failure or
+compiler uptake, publish owned work, state the next question/test, and continue.
+This is the shared **1 → 2 → 3 → 2 → 3 ...** process: identity once, then work
+direction and significant work. No status-only quota, extra commit, peer check-in
+or coordinator approval is required to continue within the active assignment.
+
+At material milestones inspect the current board, lead map and directly relevant
+peer/source changes. Compare the strongest prior and exact inherited passing
+revision before implementing a supposed gap. If the contribution is absorbed,
+record that disposition and advance the next named missing implication. Preserve
+a serious alternative through the first adversarial challenge when a transfer
+route is uncertain; do not manufacture alternatives to already verified algebra.
+
+LARCH2 maintains one owned candidate/dependency/disposition map alongside actual
+proof work: exact object/revision, source domain, strongest prior, vulnerable
+step, missing implication, review, and **propose promotion / absorb / hold /
+defer / reject or correct**. Each held item has a reason and preserved successor.
+This is selection for integration, not a second adoption registry; LCR1 owns the
+crosswalk and accepted library. No theorem-count or all-claims-promotion target.
+
+Peer requests name an exact object, hypotheses, needed action and why it changes
+the next decision. Recipients accept, decline or defer with reasons in owned
+work at a material checkpoint. Do useful independent work while dependencies or
+reviews are pending; publication never dispatches another agent. Keep claims,
+mathematical domains and the same word/cut/root witnesses together. Reuse saved
+checks and unchanged reviews; repeat only for changed bytes or a concrete defect.
+
 ## Scientific review and completion
 
 LVERIFY2 independently reviews changed statements, proofs, source domain and
 witness identity. Reuse LCHECK1/32 on unchanged exact inherited bytes. A material
 coauthor cannot clear that delta; LCR1 routes a concrete review gap to an
-uninvolved reviewer. Neither author accepts its own proof. The lead maintains
-one owned dependency map, not a second theorem authority.
+uninvolved reviewer. Neither author accepts its own proof. Reviewers give
+ACCEPT / RESTRICT / DISPUTE / HOLD for exact objects. Source-proof acceptance
+does not automatically clear a changed assembled theorem, namespace/import
+mapping or proposed destination wording: independently review that affected
+delta, while reusing unchanged source reviews.
 
 LCR1 promotes eligible reviewed increments without waiting for all source-domain
 work. Adoption requires exact promoted namespace/import review, affected builds,

@@ -5,6 +5,13 @@ launched or frozen.** Maintainer requested a fresh successor after LEAN01
 consolidation. LCR1 integrates; fresh component ownership is on the
 [board](lean02-role-status.md). [Contract](AGENTS.md); [source map](lean02-prior-map.md).
 
+## Common question
+
+Which exact source hypotheses suffice to connect the original cycle statements
+to the existing same-physical-witness Lean endpoint, and what remains to make
+that chain a reusable accepted library? Begin from the strongest checked chain;
+prove or precisely delimit the missing transfer rather than reconstruct it.
+
 ## Starting point and objective
 
 Start from the jointly compiled, independently reviewed LEAN01 Cycles/Rooting
