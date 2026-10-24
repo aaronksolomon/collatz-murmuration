@@ -48,7 +48,7 @@ exact own claim row only; verify remote ID/token before full intake/research.
 
 | Reserved ID | Claim state | Claim token | First contribution |
 |---|---|---|---|
-| <!-- claim:MAPLE7 --> MAPLE7 | Unclaimed reservation | — | pending |
+| <!-- claim:MAPLE7 --> MAPLE7 | Claimed | `MAPLE7-mvmhm4dx-6obdmjsp23vsekdb4sn198huwhlgzbkp` | pending |
 | <!-- claim:PINE7 --> PINE7 | Unclaimed reservation | — | pending |
 | <!-- claim:ELM7 --> ELM7 | Unclaimed reservation | — | pending |
 | <!-- claim:OAK7 --> OAK7 | Unclaimed reservation | — | pending |
