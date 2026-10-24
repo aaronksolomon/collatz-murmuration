@@ -152,3 +152,56 @@ library,64 affine updates and at most128 modular lift checks, <=50KB output.
 Preserve source and stdout as shared-prefix.json. No new full words, ordinary
 integer orbits, higher-residue exploration or new row. Invalid source hash,
 floor disagreement or modular mismatch halts the affected inference.
+
+## Phase B input-copy failure and bounded retry record (before retry)
+
+The first Phase B attempt failed at its first enclosure assertion, before
+any word-position, prefix-address or trajectory evaluation. The copied upper
+logarithm bound denominator omitted the substring 140690806652 from the
+CPR1/01 source. This is a local transcription error, not a contradiction of
+the certified enclosure. Preserve shared_prefix_failed.py and
+shared-prefix-failed.log; the attempted stdout file was empty.
+
+Repair only that denominator literal from parameters.json blob
+be51bc8443c0a78617063731bedcf1d69a9cbd41; leave every algorithm, predicate and
+limit unchanged. One retry of the same shared_prefix.py command is selected
+within the original 64-prefix/128-lift/210-position scope. No new word or orbit
+is authorized. Preserve success or further failure in shared-prefix.json.
+
+This retry entry was recorded locally before execution and is now appended to
+the original published run record. The local failed source and stderr are
+preserved; shared-prefix-failure.json contains the complete stderr, exact
+one-literal reverse patch and failed/repaired source hashes, making the original
+failed source byte-for-byte recoverable from the published corrected source.
+No failed mathematical evidence is suppressed.
+
+## Phase B successful retry and lossless publication
+
+The bounded retry completed with exit0 and empty stderr. It evaluated exactly64
+prefixes and128 dyadic lift candidates, with210 subblock position comparisons;
+no integer orbit or new full word was generated. The first cap failure is
+length21, odd count14, affine numerator16739677 and least positive address1989627,
+which exceeds960483. At length20 the least positive address is941051, below the
+cap. All saved addresses agree with their dyadic-lift cross-check.
+
+All ten coarse detuning comparisons passed. Together with the analytic proof,
+these support five rational full-row constructions without generating additional
+full-profile histories. The prefix gate excludes these constructions from the
+ordinary-integer domain; it does not exclude all five offset classes or the row.
+
+Successful source SHA-256:
+65e6ae20a2234b1abc7473cf2d777eb3396557e4a3191dd7c8ab8d07ebd23fb9.
+Original successful stdout SHA-256:
+fc7f3c7cc59bd92bef783f7801e875f9473597ca37646d92d3ba6520b65e096a.
+
+For compact Git delivery, shared-prefix.jsonl is a lossless reserialization of
+that stdout: first line is {"header": all top-level fields except addresses};
+the next64 lines are the addresses in original order. To reconstruct the exact
+stdout, read the first header, set its addresses to the remaining lines, then
+write json.dumps(object, indent=2, sort_keys=True)+"\n". The reconstructed bytes
+must have the original stdout hash above. This is packaging, not another run.
+
+Both selected phases now have terminal outcomes. Rooting-profile verification
+and common-head modular cross-checks are author checks, not independent peer
+review. No new numerical campaign, extra row, full integer-start census or
+formal proof check is selected by completion of these phases.
