@@ -793,6 +793,48 @@ theorem BinaryPath.split {a b : List Bool} {x z : ℤ}
               obtain ⟨m, hp, hq⟩ := ih rest
               exact ⟨m, BinaryPath.odd first hp, hq⟩
 
+
+/-- Concatenate ACTUAL binary subpaths at their shared physical state. -/
+theorem BinaryPath.append {a b : List Bool} {x y z : ℤ}
+    (h : BinaryPath a x y) (k : BinaryPath b y z) :
+    BinaryPath (a ++ b) x z := by
+  induction h generalizing b z with
+  | nil x => simpa using k
+  | @even bits x m y first rest ih =>
+      exact BinaryPath.even first (ih k)
+  | @odd bits x m y first rest ih =>
+      exact BinaryPath.odd first (ih k)
+
+/-- Positivity is propagated along the actual binary integer itinerary.
+No rational replacement states or positivity fields are postulated. -/
+theorem BinaryPath.end_positive {bits : List Bool} {x z : ℤ}
+    (h : BinaryPath bits x z) : 0 < x → 0 < z := by
+  induction h with
+  | nil _ => exact id
+  | @even bits x m z step rest ih =>
+      intro hx
+      have hm : 0 < m := by omega
+      exact ih hm
+  | @odd bits x m z step rest ih =>
+      intro hx
+      have hm : 0 < m := by omega
+      exact ih hm
+
+/-- Every declared occurrence of an odd bit yields a literal chronological
+source-word decomposition; it does not select a fresh numerical root. -/
+theorem binary_word_true_split {bits : List Bool} (h : true ∈ bits) :
+    ∃ a b : List Bool, bits = a ++ (true :: b) := by
+  induction bits with
+  | nil => cases h
+  | cons bit bits ih =>
+      cases bit with
+      | false =>
+          have ht : true ∈ bits := by simpa using h
+          obtain ⟨a, b, hab⟩ := ih ht
+          exact ⟨false :: a, b, by simp [hab]⟩
+      | true =>
+          exact ⟨[], bits, rfl⟩
+
 /-- The binary word of one odd-to-odd jump: one accelerated odd branch,
 followed by e-1 accelerated even branches. Only e>0 has the stated length. -/
 def binaryBlock (e : ℕ) : List Bool :=
@@ -1043,6 +1085,65 @@ theorem BinaryCycle.toNontrivialRaw_of_odd_start {bs : List Bool}
     hdroot, hD, hlo, hhi⟩
 
 
+/-- Rotate an arbitrary-root original binary closed path to a selected odd
+branch, retaining the actual PREFIX physical state and chronological suffix.
+The rotated source is obtained by suffix/prefix concatenation, not by a
+numerical fixed point or a new unrelated existential orbit. -/
+theorem BinaryCycle.rotateToOddSplit {a b : List Bool}
+    (c : BinaryCycle (a ++ (true :: b))) :
+    ∃ (y : ℤ) (c' : BinaryCycle (true :: (b ++ a))),
+      BinaryPath a c.root y ∧ c'.root = y := by
+  obtain ⟨y, hbefore, hafter⟩ :=
+    BinaryPath.split (a := a) (b := true :: b) c.path
+  have hclosed : BinaryPath (true :: (b ++ a)) y y := by
+    have hcat : BinaryPath ((true :: b) ++ a) y y :=
+      hafter.append hbefore
+    simpa only [List.cons_append] using hcat
+  exact ⟨y, ⟨y, hclosed⟩, hbefore, rfl⟩
+
+/-- Any original binary integer cycle containing a true bit (not necessarily
+rooted at an odd branch) has an ACTUAL rotated odd-to-odd RawCycle.
+The rotation explicitly retains the original prefix Path, physical cut y,
+exact original binary length and odd count. This theorem DOES NOT assert
+least period or infer y>1 from positivity or printed length.
+
+When the original binary root is positive, the same physical cut and derived
+RawCycle are positive and satisfy D>0; signed original paths remain distinct. -/
+theorem BinaryCycle.toRaw_at_some_odd {bits : List Bool}
+    (c : BinaryCycle bits) (hodd : true ∈ bits) :
+    ∃ (a b : List Bool) (y : ℤ) (w : ExponentWord) (d : RawCycle w),
+      bits = a ++ (true :: b) ∧
+      BinaryPath a c.root y ∧
+      d.root = y ∧
+      w ≠ [] ∧
+      (∀ e ∈ w, 0 < e) ∧
+      expandBinary w = true :: (b ++ a) ∧
+      totalExponent w = bits.length ∧
+      w.length = bits.count true ∧
+      (0 < c.root → 0 < d.root ∧ 0 < determinant w) := by
+  obtain ⟨a, b, hbits⟩ := binary_word_true_split hodd
+  let c0 : BinaryCycle (a ++ (true :: b)) :=
+    ⟨c.root, by rw [← hbits]; exact c.path⟩
+  obtain ⟨y, c1, hbefore, hcut⟩ := c0.rotateToOddSplit
+  obtain ⟨w, d, hw, hpos, hex, hE, hu, hsame⟩ :=
+    c1.toRaw_of_odd_start
+  have hlen : (true :: (b ++ a)).length = bits.length := by
+    rw [hbits]
+    simp only [List.length_cons, List.length_append]
+    omega
+  have hcount : (true :: (b ++ a)).count true = bits.count true := by
+    rw [hbits]
+    simp [List.count_append, Nat.add_comm, Nat.add_left_comm, Nat.add_assoc]
+  refine ⟨a, b, y, w, d, hbits, hbefore, hsame.trans hcut,
+    hw, hpos, hex, hE.trans hlen, hu.trans hcount, ?_⟩
+  intro hc
+  have hy : 0 < y := hbefore.end_positive hc
+  have hdroot : 0 < d.root := by
+    simpa only [hsame, hcut] using hy
+  exact ⟨hdroot, d.det_positive_of_positive_root hw hdroot⟩
+
+
+
 end Cycles
 end CollatzCandidates
 
@@ -1081,3 +1182,10 @@ end CollatzCandidates
 #print axioms CollatzCandidates.Cycles.BinaryPath.toRaw
 #print axioms CollatzCandidates.Cycles.BinaryCycle.toRaw_of_odd_start
 #print axioms CollatzCandidates.Cycles.BinaryCycle.toNontrivialRaw_of_odd_start
+
+/-! LCYCLE2 arbitrary-start physical rerooting candidate axiom requests. -/
+#print axioms CollatzCandidates.Cycles.BinaryPath.append
+#print axioms CollatzCandidates.Cycles.BinaryPath.end_positive
+#print axioms CollatzCandidates.Cycles.binary_word_true_split
+#print axioms CollatzCandidates.Cycles.BinaryCycle.rotateToOddSplit
+#print axioms CollatzCandidates.Cycles.BinaryCycle.toRaw_at_some_odd
