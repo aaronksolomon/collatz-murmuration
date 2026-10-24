@@ -31,3 +31,16 @@ Exact code and compact JSON evidence are delivered beside this run record. This 
 ## Outcome
 
 Pending execution.
+
+
+## Completed execution — 2026-10-23 America/Los_Angeles
+
+**Status:** completed, exit code 0. Python 3.12.14, standard library only. The exact command above ran once through the connected process runner with unbuffered stage progress and persisted partial JSON checkpoints.
+
+**Counters:** one predetermined fixture; two rational profiles, 130 rational transitions; first actual upper-word parity mismatch at physical index 3. No parameter or row enlargement. The original proof stands independently of these substitutions.
+
+**Outcome:** attained. The class is m=19 mod 288; its selected interior representative is m=595. The native observed path is 793 -> 1190 -> 595 -> 893. Its actual continuation from 595 is 595 -> 893 -> 1340 -> 670 -> 335, with next accelerated exponent 3 and a smaller next odd state. The canonical deadline is violated by prefix length 4. Exact hull endpoints and the joint interpolation coefficient are in fixture.json.
+
+**Nonfiring subtest preserved:** the optional subunit formal-return-gap condition does not fire on this fixture: the gap is 14304053971943379585/4611686018427387904 > 1. The forced-descent certificate does fire; no inference from the nonfiring bound or larger-row computation was made.
+
+**Durable artifacts:** [validate_fixture.py](validate_fixture.py), code blob c367ca83bd499ed0103dc6c3dfee4699823727b6; [fixture.json](fixture.json), evidence blob 459f881defc90d2d71ca6c83caa4549745212251. All named artifacts were read back from main and verified against the local source/result. Evidence remains candidate supporting computation pending Codex reproduction or independent verification.
