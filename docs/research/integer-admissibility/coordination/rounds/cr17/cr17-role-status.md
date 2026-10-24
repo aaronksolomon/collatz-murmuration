@@ -55,3 +55,4 @@ No participants checked in. After verified claim and intake add only your own
 
 | Agent | Roles | Object/revision | Next test | State | Needs/offers | Owned update |
 |---|---|---|---|---|---|---|
+| <!-- status:ORCA17 --> ORCA17 | Independent construction; distribution/scale alternative | One native indexed odd itinerary: height, total detuning and numerical occupancy; r0 question | Derive a joint tail/edge-transport constraint beyond AOP product/moment bounds; test exact saturation or the first missing integer attachment on one witness | working | Offers same-witness scale analysis; needs no peer prerequisite | pending (2026-10-23 initial direction; no result claimed) |
