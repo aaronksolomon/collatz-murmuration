@@ -134,3 +134,56 @@ is a validation failure requiring correction before interpreting results.
 
 Further analytic consequences may be derived without new computation; separate
 scope, formula equivalence and interval membership from suffix attainment.
+
+## Outcome B — minimum-only cap and five-step classification
+
+Completed saved-data postprocessing only; zero new trajectory transitions.
+Minimum-only cap: 11 guarded failures. Distinct cap: 16, all strictly earlier
+than the simple cap or alone before another guard fails.
+Descent+minimum-cap+suffix covers all 192 by 39; its sum of first times is 1489,
+versus 1419 for descent+distinct-cap+suffix. The five-step residue partition is
+48+24+24 descents and 96 survivors. review_entry2.json independently verifies all
+reported values and all four survivor words. The producer checks those survivor
+endpoint formulas and minimum survival; their explicit word check is in the
+independent review, not its word=None branch.
+
+## Phase C — same-data cylinder compression and canonical suffix envelope
+
+Preregistered before executing either new comparison.
+New source: TOPAZ1/01 Entries 1–2, blob
+f24abdb42fca7d802a8db19aff9706c5b8713e52. Its T1 proof uses the elementary
+lower neighbor 19/12 and determinant 12*65−19*41=1 to identify the actual minimum
+with the canonical maximum-walk root, without integrality or basin assumptions.
+T2 bounds the minimum by grouped and mechanical rational roots, giving
+87<=m<=867 and 130 integer candidates. Independent local review of T1/T2 is
+pending at preregistration; downstream interpretation remains conditional until
+that proof is accepted. The original 192-start certificate is unaffected.
+
+Two fixed saved-data questions:
+1. Group each of the 190 first-descending prefixes by exact word, parity-cylinder
+   residue and affine numerator. Preserve the strict descent threshold and all
+   covered carrier minima; measure how many rules cover multiple starts and
+   how many have only singleton coverage inside the fixed carrier.
+2. On all 192 saved traces, compare the ordinary suffix interval with the
+   canonical restriction on future odd positions b_t=floor(65*t/41).
+   At boundary j with a prior odd sources, require each observed odd position
+   t to be at most b_t and, if a<41, j<=b_a. The upper suffix numerator is then
+   sum_{t=a}^{40} 3^(40−t)*2^(b_t−j), while the lower bound stays
+   3^(41−a)−2^(41−a). Preserve each first geometry/envelope failure, nonfiring
+   cases and strict comparisons. Evaluate the fixed 41-term mechanical sum
+   exactly as a source arithmetic check. No new trajectory or family is generated.
+
+Command: python -u analyze_cylinders.py
+Inputs: traces.jsonl and exact fixed 65/41 parameters.
+Outputs: cylinders.json and cylinders.log.
+Ceilings: 60 seconds, 1 GiB, 2 MiB, one CPU, standard library.
+Outcomes: a small reusable rule cover earns its proved domain; singleton-heavy
+coverage records compression limits without a proof-complexity claim. A tighter
+canonical envelope may advance, coincide with, or fail to improve the previous
+tests; retain all first-witness data and separate numerical improvement from
+new algebra. If the peer theorem or inclusion fails review, mark only the
+canonical comparison unusable and preserve the independent descent rules.
+No symbolic-word enumeration, larger row, longer trajectory, installation,
+external model or Lean execution.
+
+
