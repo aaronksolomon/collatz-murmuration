@@ -1,0 +1,7 @@
+Phase B preregistration: run.md, commit26cad1e3c9577cdf35d92dcc1728789ff1625cca.
+First shell/wrapper execution attempt: container timeout1000 milliseconds, tool reported timeout; no output evidence and no remaining process were observed.
+Second shell/wrapper execution attempt: container timeout20000 milliseconds, tool again reported timeout; no phase stdout or evidence file and no remaining process were observed. Cause not established.
+Initial script retained as head_loss_initial.py in the full execution archive. Repeated integer-power construction was replaced with an exact recurrence in head_loss.py, without changing the seven-prefix/five-expression domain.
+Direct Python execution completed: 0.005522744000018065 seconds, Python3.13.5.
+PASS: 7 fixed heads; admitted 7; loss 256/2187; even caps [26, 94, 170, 254, 346]; zero new transitions
+This is author computation. Neither the successful run nor the same-author verifier is noncoauthor review.
