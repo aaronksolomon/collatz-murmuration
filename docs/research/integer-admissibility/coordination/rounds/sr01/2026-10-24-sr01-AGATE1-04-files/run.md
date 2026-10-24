@@ -77,3 +77,88 @@ rerun. Any actual integral root is kept as an exact potential return and must
 receive noncoauthor verification before interpretation.
 
 These outcomes authorize analytic follow-up in scope, not a row census.
+
+## Phase A outcome — executed once, exact checks passed
+
+Completed locally in 0.295 seconds, standard-library Python, 31,368 rational
+profile transitions, three specified full words, zero ordinary integer starts.
+Summary and reproducible source are published in this directory. The 84,559-byte
+full exact evidence.jsonl and log remain in the preserved local artifact bundle;
+they are reproducible from the deterministic word recipes and the published
+source. Evidence SHA-256:
+7ac119f698e598163ddb846c7f0798b186673751e97d755caf4715870ef6ccf4.
+Executed local script SHA-256:
+c29e24cf4238f348d10141a79ea3a57c6c5f49d8e9bb785d344b8497b58025c0.
+The published copy removes only an inline comment at the least_period field;
+no executable instruction differs. Summary.json explicitly discloses this.
+This is author-authored arithmetic checking, not noncoauthor review.
+
+BG has its unique numerical minimum at phase0 (432291.3783...) and unique
+canonical cut at phase4701 (432638.0667...), a positive gap346.6884.... All
+native rational parities, positivity, three-unit localization and full counts/
+closure passed. There is exactly one minimum-rooted canonical odd-cap violation:
+(t,p_t,b_t)=(2966,4701,4700). This is the ATTAINED branch.
+
+The deadline-maximal word has displayed root960988.0772... but its true minimum
+is960079.8424... at phase485; its displayed endpoint is not a numerical minimum.
+This is the RELAXATION branch. The mechanical canonical word itself is minimized
+at its canonical phase0 with root960483.4582..., certifying attainment of the
+mechanical minimum cap on this fixed row (no general attainment theorem inferred).
+
+Exact floors: ordinary integer minimum at least605; canonical upper floor960483
+bounds it without identifying the roots; AOP-R2 ceiling1324858. Broad canonical/
+minimum gap is less than1585.0169..., so an ordinary integer gap is at most1585
+and 11 common future bits would force equality (agreement is not claimed).
+Five h_t>b_t exceptions are recorded in summary.json; the ten positive proper
+coefficient-boundary count pairs are also retained.
+
+## Phase B preregistration — sharp root-branch displacement, not a census
+
+Question selected from Phase A's analytic consequence: do all five possible
+noncanonical minimum-to-canonical offsets have an attained sharp gap bound,
+and what *integer-specific* restriction follows without assuming root equality?
+Only the same target row is used.
+
+Proof discriminator, before numerical evaluation: the strict lower neighbor
+1054/665 satisfies 665*n-1054*u=2. A positive coefficient prefix at a numerical
+minimum and its returning suffix give two positive integer separations adding
+to2, so each is1. Because 665*485-1054*306=1, the possible proper pairs are
+(j,a)=(485+1054*i,306+665*i), i=0,...,9. Their centered walks are9-2*i.
+Consequently a noncanonical numerical minimum has its canonical phase at one
+of the first five offsets (i=0,...,4), and this is the first positive
+coefficient crossing. This is a proposed covering theorem, not sampling.
+
+For each of those five FIXED pairs, put L=n-j, v=u-a,
+DP=2^j-3^a, DS=2^L-3^v, CPmax=sum_t 3^(a-1-t)2^floor(t log_2 3),
+CSmin=3^v-2^v. Full closure gives the exact gap
+  d=(DS*CP-DP*CS)/D.
+First-hit geometry has CP<=CPmax and the suffix has CS>=CSmin; hence
+  d<=Delta_i=(DS*CPmax-DP*CSmin)/D.
+The extremal word B_i G_i uses first-hit positions for B_i and a grouped G_i.
+If its subblock fixed points are strictly ordered as in R3, it attains Delta_i
+with global minimum at0 and canonical cut atj. Phase B tests this conjunction,
+not a claimed survival of separately chosen witnesses.
+
+For an ordinary integer cycle, minimum m and canonical root c are both3 mod4
+(the latter from b_1=1 on this ratio strip), so d=c-m is a positive multiple
+of4 in a noncanonical branch. Also m<=floor((CPmax-4*2^j)/DP). Compare that
+branch height ceiling with IA-R2.22 as a prior, without claiming all-row novelty.
+Retain the canonical d=0 branch, which no gap bound rejects.
+
+Exact work: evaluate the five prescribed rational Delta_i and height ceilings;
+verify the existing i=4 witness from Phase A's saved evidence; verify just four
+new explicit target-row words (i=0,1,2,3), at most4*10456 profile transitions.
+No new ordinary integer starts, row parameters, free word family, higher residues
+or trajectory census. The script may import root_probe.py as author utility;
+this is expressly not independent implementation review. Save exact numerator
+expressions/hashes, compact five-row summary and four streamed word records in
+new output paths. Same 30-second/256-MiB limit, output ceiling150 KiB, one process,
+progress per fixed word and exclusive output creation. Command:
+python -u branch_probe.py --phase-a PHASE_A_OUTPUT --out NEW_EMPTY_OUTPUT
+
+Outcome branches: ATTAINED if all five formulas and genuine minimum/canonical
+root placements pass; PARTIAL if some fail, preserving the actual earliest failed
+hypothesis and restricting sharpness; INVALID if exact arithmetic or native
+recurrence fails; INTEGRAL if a fixed witness root is an integer, requiring
+external independent verification before any cycle claim. No additional search
+is selected by any outcome. Resource use and results will be appended.
