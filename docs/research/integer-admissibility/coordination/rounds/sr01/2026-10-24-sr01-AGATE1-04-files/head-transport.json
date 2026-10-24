@@ -1,0 +1,39 @@
+{
+  "status": "PASS: strictly smaller integer canonical-root cap",
+  "author_check_not_independent_review": true,
+  "peer_source_blob": "227bd4f7a7bf2aa39ca1e5b9c7e075045d37a544",
+  "n": 10456,
+  "u": 6597,
+  "head_bits": "110110110101101101011",
+  "head_odds": 14,
+  "head_translation": 16739677,
+  "head_address": 1989627,
+  "head_modulus": 2097152,
+  "departure_choices": [
+    {"j": 2, "prior_odds": 2, "normalized_loss": "4/27"},
+    {"j": 5, "prior_odds": 4, "normalized_loss": "32/243"},
+    {"j": 8, "prior_odds": 6, "normalized_loss": "256/2187"},
+    {"j": 10, "prior_odds": 7, "normalized_loss": "1024/6561"},
+    {"j": 13, "prior_odds": 9, "normalized_loss": "8192/59049"},
+    {"j": 16, "prior_odds": 11, "normalized_loss": "65536/531441"},
+    {"j": 18, "prior_odds": 12, "normalized_loss": "262144/1594323"}
+  ],
+  "uniform_normalized_loss": "256/2187",
+  "old_mechanical_cap_floor": 960483,
+  "new_integer_root_cap_exact_recipe": "(C-256*3^6590)/(2^10456-3^6597)",
+  "new_cap_approx": "960412.642531006432552463",
+  "new_cap_floor": 960412,
+  "native_7_or_11_mod12_ceiling": 960407,
+  "same_bound_covers_true_minimum_without_root_identification": true,
+  "work": {
+    "formal_affine_updates": 21,
+    "loss_choices": 7,
+    "new_trajectories": 0,
+    "transitions": 0,
+    "elapsed_seconds": 0.00126
+  },
+  "sha256": {
+    "head_transport.py": "ad83c1f1b960b69fe30bc56cdf1476175df48fbadbe74429b47a3ddc73d35930",
+    "phase_A_evidence.jsonl": "7ac119f698e598163ddb846c7f0798b186673751e97d755caf4715870ef6ccf4"
+  }
+}
