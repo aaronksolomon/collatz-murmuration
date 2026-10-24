@@ -1,0 +1,21 @@
+Interpreter: 3.12.14; fixed domain: 190 rows
+ell=6: complete; first_positive_h=4; uniform_floor=0
+ell=7: complete; first_positive_h=6; uniform_floor=0
+ell=8: complete; first_positive_h=7; uniform_floor=0
+ell=9: complete; first_positive_h=8; uniform_floor=0
+ell=10: complete; first_positive_h=9; uniform_floor=0
+ell=11: complete; first_positive_h=9; uniform_floor=0
+ell=12: complete; first_positive_h=None; uniform_floor=0
+ell=13: complete; first_positive_h=None; uniform_floor=0
+ell=14: complete; first_positive_h=9; uniform_floor=0
+ell=15: complete; first_positive_h=9; uniform_floor=0
+ell=16: complete; first_positive_h=8; uniform_floor=0
+ell=17: complete; first_positive_h=7; uniform_floor=0
+ell=18: complete; first_positive_h=6; uniform_floor=0
+ell=19: complete; first_positive_h=4; uniform_floor=0
+ell=20: complete; first_positive_h=2; uniform_floor=0
+ell=21: complete; first_positive_h=0; uniform_floor=500
+ell=22: complete; first_positive_h=0; uniform_floor=1790
+ell=23: complete; first_positive_h=0; uniform_floor=1985
+ell=24: complete; first_positive_h=0; uniform_floor=2004
+Completed 190 rows; positive=82; nonpositive=108
