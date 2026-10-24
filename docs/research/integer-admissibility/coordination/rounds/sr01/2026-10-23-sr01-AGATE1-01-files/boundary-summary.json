@@ -1,0 +1,546 @@
+{
+  "status": "completed",
+  "domain": "saved 192 traces, no new trajectories",
+  "prefix_positions": 12672,
+  "comparisons": {
+    "original192": {
+      "count": 192,
+      "latest_first_failure": {
+        "minimum": 56,
+        "repeated_source": 64,
+        "count_with_current_parity": 64,
+        "generic_hull": 53,
+        "upper_product": 27,
+        "topaz_prefix": 56,
+        "trailing_mod3": 48,
+        "trailing_mod9": 48,
+        "incoming_union": 48,
+        "baseline_onyx": 39,
+        "baseline_topaz": 39
+      },
+      "improvements_over_generic": {
+        "trailing_mod3": [
+          703,
+          1055
+        ],
+        "trailing_mod9": [
+          703,
+          1055
+        ],
+        "incoming_union": [
+          703,
+          1055
+        ]
+      },
+      "improvements_over_onyx_baseline": {
+        "trailing_mod3": [],
+        "trailing_mod9": [],
+        "incoming_union": []
+      },
+      "improvements_over_topaz_baseline": {
+        "trailing_mod3": [],
+        "trailing_mod9": [],
+        "incoming_union": []
+      }
+    },
+    "target130": {
+      "count": 130,
+      "latest_first_failure": {
+        "minimum": 45,
+        "repeated_source": 64,
+        "count_with_current_parity": 64,
+        "generic_hull": 53,
+        "upper_product": 27,
+        "topaz_prefix": 45,
+        "trailing_mod3": 48,
+        "trailing_mod9": 48,
+        "incoming_union": 48,
+        "baseline_onyx": 39,
+        "baseline_topaz": 39
+      },
+      "improvements_over_generic": {
+        "trailing_mod3": [
+          703
+        ],
+        "trailing_mod9": [
+          703
+        ],
+        "incoming_union": [
+          703
+        ]
+      },
+      "improvements_over_onyx_baseline": {
+        "trailing_mod3": [],
+        "trailing_mod9": [],
+        "incoming_union": []
+      },
+      "improvements_over_topaz_baseline": {
+        "trailing_mod3": [],
+        "trailing_mod9": [],
+        "incoming_union": []
+      }
+    }
+  },
+  "selected": [
+    {
+      "m": 671,
+      "in_carrier130": true,
+      "first": {
+        "minimum": 39,
+        "repeated_source": 64,
+        "count_with_current_parity": 56,
+        "generic_hull": 42,
+        "upper_product": null,
+        "topaz_prefix": 39,
+        "trailing_mod3": 42,
+        "trailing_mod9": 42,
+        "incoming_union": 42,
+        "baseline_onyx": 39,
+        "baseline_topaz": 39
+      },
+      "witnesses": {
+        "trailing_mod3": {
+          "j": 42,
+          "s_j": 25,
+          "x_j": 130,
+          "L": 23,
+          "v": 16,
+          "R": 32682238,
+          "allowed_intervals": [
+            [
+              3,
+              43996993,
+              1375397920
+            ],
+            [
+              5,
+              43210561,
+              343849480
+            ]
+          ],
+          "baseline_at_same_prefix": false,
+          "in_current_carrier130": true,
+          "upper_product": null
+        },
+        "trailing_mod9": {
+          "j": 42,
+          "s_j": 25,
+          "x_j": 130,
+          "L": 23,
+          "v": 16,
+          "R": 32682238,
+          "allowed_intervals": [
+            [
+              3,
+              43996993,
+              1375397920
+            ],
+            [
+              5,
+              43210561,
+              343849480
+            ]
+          ],
+          "baseline_at_same_prefix": false,
+          "in_current_carrier130": true,
+          "upper_product": null
+        },
+        "incoming_union": {
+          "j": 42,
+          "s_j": 25,
+          "x_j": 130,
+          "L": 23,
+          "v": 16,
+          "R": 32682238,
+          "allowed_intervals": [
+            [
+              3,
+              43996993,
+              1375397920
+            ],
+            [
+              5,
+              43210561,
+              343849480
+            ]
+          ],
+          "baseline_at_same_prefix": false,
+          "in_current_carrier130": true,
+          "upper_product": null
+        }
+      }
+    },
+    {
+      "m": 703,
+      "in_carrier130": true,
+      "first": {
+        "minimum": null,
+        "repeated_source": null,
+        "count_with_current_parity": 60,
+        "generic_hull": 53,
+        "upper_product": 27,
+        "topaz_prefix": null,
+        "trailing_mod3": 48,
+        "trailing_mod9": 48,
+        "incoming_union": 48,
+        "baseline_onyx": 27,
+        "baseline_topaz": 27
+      },
+      "witnesses": {
+        "trailing_mod3": {
+          "j": 48,
+          "s_j": 35,
+          "x_j": 125252,
+          "L": 17,
+          "v": 6,
+          "R": 834908,
+          "allowed_intervals": [
+            [
+              2,
+              33401,
+              680960
+            ],
+            [
+              4,
+              8825,
+              170240
+            ],
+            [
+              8,
+              1145,
+              10640
+            ],
+            [
+              10,
+              761,
+              2660
+            ]
+          ],
+          "baseline_at_same_prefix": false,
+          "in_current_carrier130": true,
+          "upper_product": [
+            10673993413188182922521199272525824,
+            10619044055766718569200427434957439
+          ]
+        },
+        "trailing_mod9": {
+          "j": 48,
+          "s_j": 35,
+          "x_j": 125252,
+          "L": 17,
+          "v": 6,
+          "R": 834908,
+          "allowed_intervals": [
+            [
+              2,
+              33401,
+              680960
+            ],
+            [
+              4,
+              8825,
+              170240
+            ],
+            [
+              8,
+              1145,
+              10640
+            ],
+            [
+              10,
+              761,
+              2660
+            ]
+          ],
+          "baseline_at_same_prefix": false,
+          "in_current_carrier130": true,
+          "upper_product": [
+            10673993413188182922521199272525824,
+            10619044055766718569200427434957439
+          ]
+        },
+        "incoming_union": {
+          "j": 48,
+          "s_j": 35,
+          "x_j": 125252,
+          "L": 17,
+          "v": 6,
+          "R": 834908,
+          "allowed_intervals": [
+            [
+              2,
+              33401,
+              680960
+            ],
+            [
+              4,
+              8825,
+              170240
+            ],
+            [
+              8,
+              1145,
+              10640
+            ],
+            [
+              10,
+              761,
+              2660
+            ]
+          ],
+          "baseline_at_same_prefix": false,
+          "in_current_carrier130": true,
+          "upper_product": [
+            10673993413188182922521199272525824,
+            10619044055766718569200427434957439
+          ]
+        }
+      }
+    },
+    {
+      "m": 863,
+      "in_carrier130": true,
+      "first": {
+        "minimum": 8,
+        "repeated_source": 31,
+        "count_with_current_parity": 44,
+        "generic_hull": 13,
+        "upper_product": null,
+        "topaz_prefix": 8,
+        "trailing_mod3": 13,
+        "trailing_mod9": 13,
+        "incoming_union": 13,
+        "baseline_onyx": 8,
+        "baseline_topaz": 8
+      },
+      "witnesses": {
+        "trailing_mod3": {
+          "j": 13,
+          "s_j": 6,
+          "x_j": 77,
+          "L": 52,
+          "v": 35,
+          "R": 34177505797760609,
+          "allowed_intervals": [
+            [
+              5,
+              50172231047747483,
+              409858135976028889088
+            ],
+            [
+              7,
+              50066677931480987,
+              102464533994007222272
+            ],
+            [
+              11,
+              50033692582647707,
+              6404033374625451392
+            ],
+            [
+              13,
+              50032043315206043,
+              1601008343656362848
+            ],
+            [
+              17,
+              50031527919130523,
+              100063021478522678
+            ]
+          ],
+          "baseline_at_same_prefix": false,
+          "in_current_carrier130": true,
+          "upper_product": null
+        },
+        "trailing_mod9": {
+          "j": 13,
+          "s_j": 6,
+          "x_j": 77,
+          "L": 52,
+          "v": 35,
+          "R": 34177505797760609,
+          "allowed_intervals": [
+            [
+              5,
+              50172231047747483,
+              409858135976028889088
+            ],
+            [
+              7,
+              50066677931480987,
+              102464533994007222272
+            ],
+            [
+              11,
+              50033692582647707,
+              6404033374625451392
+            ],
+            [
+              13,
+              50032043315206043,
+              1601008343656362848
+            ],
+            [
+              17,
+              50031527919130523,
+              100063021478522678
+            ]
+          ],
+          "baseline_at_same_prefix": false,
+          "in_current_carrier130": true,
+          "upper_product": null
+        },
+        "incoming_union": {
+          "j": 13,
+          "s_j": 6,
+          "x_j": 77,
+          "L": 52,
+          "v": 35,
+          "R": 34177505797760609,
+          "allowed_intervals": [
+            [
+              5,
+              50172231047747483,
+              409858135976028889088
+            ],
+            [
+              7,
+              50066677931480987,
+              102464533994007222272
+            ],
+            [
+              11,
+              50033692582647707,
+              6404033374625451392
+            ],
+            [
+              13,
+              50032043315206043,
+              1601008343656362848
+            ],
+            [
+              17,
+              50031527919130523,
+              100063021478522678
+            ]
+          ],
+          "baseline_at_same_prefix": false,
+          "in_current_carrier130": true,
+          "upper_product": null
+        }
+      }
+    },
+    {
+      "m": 1055,
+      "in_carrier130": false,
+      "first": {
+        "minimum": null,
+        "repeated_source": null,
+        "count_with_current_parity": 60,
+        "generic_hull": 52,
+        "upper_product": 7,
+        "topaz_prefix": null,
+        "trailing_mod3": 45,
+        "trailing_mod9": 45,
+        "incoming_union": 45,
+        "baseline_onyx": 7,
+        "baseline_topaz": 0
+      },
+      "witnesses": {
+        "trailing_mod3": {
+          "j": 45,
+          "s_j": 32,
+          "x_j": 55667,
+          "L": 20,
+          "v": 9,
+          "R": 10554119,
+          "allowed_intervals": [
+            [
+              3,
+              149987,
+              9815552
+            ],
+            [
+              7,
+              27107,
+              613472
+            ],
+            [
+              9,
+              20963,
+              153368
+            ]
+          ],
+          "baseline_at_same_prefix": false,
+          "in_current_carrier130": false,
+          "upper_product": [
+            4237192886097322686130921093125268658192384,
+            4217402666530835983833629210460536018934735
+          ]
+        },
+        "trailing_mod9": {
+          "j": 45,
+          "s_j": 32,
+          "x_j": 55667,
+          "L": 20,
+          "v": 9,
+          "R": 10554119,
+          "allowed_intervals": [
+            [
+              3,
+              149987,
+              9815552
+            ],
+            [
+              7,
+              27107,
+              613472
+            ],
+            [
+              9,
+              20963,
+              153368
+            ]
+          ],
+          "baseline_at_same_prefix": false,
+          "in_current_carrier130": false,
+          "upper_product": [
+            4237192886097322686130921093125268658192384,
+            4217402666530835983833629210460536018934735
+          ]
+        },
+        "incoming_union": {
+          "j": 45,
+          "s_j": 32,
+          "x_j": 55667,
+          "L": 20,
+          "v": 9,
+          "R": 10554119,
+          "allowed_intervals": [
+            [
+              3,
+              149987,
+              9815552
+            ],
+            [
+              7,
+              27107,
+              613472
+            ],
+            [
+              9,
+              20963,
+              153368
+            ]
+          ],
+          "baseline_at_same_prefix": false,
+          "in_current_carrier130": false,
+          "upper_product": [
+            4237192886097322686130921093125268658192384,
+            4217402666530835983833629210460536018934735
+          ]
+        }
+      }
+    }
+  ]
+}
