@@ -1,0 +1,88 @@
+{
+  "status": "HEIGHT_GAIN_AUTHOR_CHECKED",
+  "row": [
+    10456,
+    6597
+  ],
+  "alpha": [
+    256,
+    2187
+  ],
+  "bounds": [
+    {
+      "h": 0,
+      "N": 485,
+      "K": 306,
+      "old_minimum_ceiling": 68143,
+      "integer_loss_minimum_ceiling": 68028,
+      "ceiling_reduction": 115,
+      "old_multiple_of_four_gap_ceiling": 24,
+      "integer_loss_multiple_of_four_gap_ceiling": 24,
+      "exact_height_floor_checks": "PASS",
+      "height_numerator_sha256": "c1e12aed88af5f16597f916b9567a2e9b0e927935f48737d749342c11d42c22a",
+      "height_denominator_sha256": "46e95284e4760aadcf091977957b572ad0bcc23bd23835ef4e71fb4100b8f909"
+    },
+    {
+      "h": 1,
+      "N": 1539,
+      "K": 971,
+      "old_minimum_ceiling": 234580,
+      "integer_loss_minimum_ceiling": 234461,
+      "ceiling_reduction": 119,
+      "old_multiple_of_four_gap_ceiling": 92,
+      "integer_loss_multiple_of_four_gap_ceiling": 92,
+      "exact_height_floor_checks": "PASS",
+      "height_numerator_sha256": "d78d928d3b1f4d782027a4f00c473ad824a112100a528b2903a52c8e9350a257",
+      "height_denominator_sha256": "971c8c3a2d8110938fbda5a1d58bf91b4bab42318add0d271417d9c8d8eaae14"
+    },
+    {
+      "h": 2,
+      "N": 2593,
+      "K": 1636,
+      "old_minimum_ceiling": 416561,
+      "integer_loss_minimum_ceiling": 416436,
+      "ceiling_reduction": 125,
+      "old_multiple_of_four_gap_ceiling": 168,
+      "integer_loss_multiple_of_four_gap_ceiling": 168,
+      "exact_height_floor_checks": "PASS",
+      "height_numerator_sha256": "f7de16dcc6bb608f49f251c9c7bc977c1ec4b3bd263d38fd97093fe9a0577ed3",
+      "height_denominator_sha256": "c3e6fc2961a8d7d949a42d9ffbdbc1d0f33182ace9945a1d841053ff9fd8acd8"
+    },
+    {
+      "h": 3,
+      "N": 3647,
+      "K": 2301,
+      "old_minimum_ceiling": 616368,
+      "integer_loss_minimum_ceiling": 616237,
+      "ceiling_reduction": 131,
+      "old_multiple_of_four_gap_ceiling": 252,
+      "integer_loss_multiple_of_four_gap_ceiling": 252,
+      "exact_height_floor_checks": "PASS",
+      "height_numerator_sha256": "86285b7c3e9de7cd5f18281355095332a75ef784de72ff2e1b0ade5beb26a619",
+      "height_denominator_sha256": "d04b26d69589add9e30867b8854bd9ffd2bd27e82823bb2325d55f01b3dd0238"
+    },
+    {
+      "h": 4,
+      "N": 4701,
+      "K": 2966,
+      "old_minimum_ceiling": 836756,
+      "integer_loss_minimum_ceiling": 836618,
+      "ceiling_reduction": 138,
+      "old_multiple_of_four_gap_ceiling": 344,
+      "integer_loss_multiple_of_four_gap_ceiling": 344,
+      "exact_height_floor_checks": "PASS",
+      "height_numerator_sha256": "caf46c34fb6dde68c2456a7ea80ed563a4d8c994969244270cfca0a6c031c9ad",
+      "height_denominator_sha256": "4acd5fa9037375d7e472ff18e31ea757c211cb8f7eaa7ec3f5bd84121fca3a00"
+    }
+  ],
+  "noncanonical_minimum_upper": 836618,
+  "maximum_nonzero_root_gap": 344,
+  "new_integer_transitions": 0,
+  "new_rational_transitions": 0,
+  "new_words": 0,
+  "noncoauthor_review": false,
+  "source_evidence_sha256": "30a64ebc0c41b65530268b6003faea8c69da4ad4dceab450f81db0940ea77064",
+  "source_head_loss_sha256": "22298e20a764cff9d4d79b8d6a015b7aa9ee9e4a0d06cf58088d1d51324fa438",
+  "code_sha256": "6fe54333a8c7620212446d44006301baff5e13be01dbf677176699d387c93fc8",
+  "elapsed_seconds": 0.0026148819999889383
+}
