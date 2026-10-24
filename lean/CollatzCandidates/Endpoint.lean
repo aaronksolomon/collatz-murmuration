@@ -978,7 +978,9 @@ theorem endpointOfNontrivialOneRootDivisor
     intro i hi
     have hmem : w[i]'hi ∈ w := List.getElem_mem hi
     have he : 0 < w[i]'hi := hletters _ hmem
-    simpa only [List.getElem_eq_getD (0 : Nat)] using he
+    have he' : 0 < w.getD i 0 := by
+      simpa only [List.getElem_eq_getD (0 : Nat)] using he
+    exact Nat.succ_le_of_lt he'
   exact ⟨c, hroot, hlo, hhi, hbalance,
     endpointOfNontrivialPositiveRawCycle c hw hroot hpos⟩
 
