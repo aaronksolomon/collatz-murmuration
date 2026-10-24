@@ -210,3 +210,54 @@ standard library, one process, 30-second/128-MiB ceiling, output below5KiB. No
 scan for a minimizing t, no logarithmic approximation, no row expansion and
 zero transitions. Command: python -u prior_compare.py --phase-a PHASE_A_OUTPUT
 --out NEW_RECEIPT_PATH. Preserve source/receipt before interpretation.
+
+## Phase C outcome — inherited height criterion does not fire here
+
+The exact predicate is true; C<960484*D also holds. Therefore the exact
+IA-R2.22 threshold exceeds960484, strictly above the canonical cap C/D.
+This is a single scalar comparison, zero transitions, completed in0.001256
+seconds. Source prior_compare.py and receipt prior-comparison.json are preserved.
+Source SHA-256:
+60d900932b3becc111adc883dead5fb00e9e6853ef6749e747b8be1d3b2a78c2.
+This establishes a nonfiring comparison with that particular sufficient prior
+criterion, not a universal novelty/dominance claim. The new integer R5 sector
+836756<m<=960483 therefore covers heights not reached by that criterion.
+
+## Phase D preregistration — transport a peer's integer-head loss to the canonical cap
+
+New source: ONYX1/04 Entries3–5 at blob
+227bd4f7a7bf2aa39ca1e5b9c7e075045d37a544. It proves the shared extremal head's
+21-bit entrance residue1989627 mod2097152 misses the complete AOP minimum
+window, forcing a zero-to-one first departure at j=2,5,8,10,13,16,18 and a
+normalized prefix numerator loss at least alpha=256/2187. Its first-hit gap
+roundings do not improve; do not rerun its trace or seven-cylinder census.
+
+Distinct question: the actual canonical integer state c is itself capped by
+C/D. Does the same absent head force a strict whole-word mechanical loss and
+thus lower c, including the zero canonical-shift branch? At a canonical root
+an initial one-to-zero departure from the mechanical word is impossible by
+its own position caps, without any minimum identification. If the first21
+mechanical bits agree with the peer head and the cylinder is empty below C/D,
+all departures are the same seven zero-to-one choices. Each loses at least
+3^(u-1-t)*2^j in the full mechanical numerator, hence
+  c <= (C-alpha*3^u)/D = (C-256*3^(u-7))/D.
+This is proposed transport of ONYX's integer-head obstruction through the
+canonical-root coverage theorem, not a new identity or rational-hull constraint.
+
+Bounded checks: read the ALREADY SAVED mechanical word and C,D; inspect only
+its first21 bits; compute its affine entrance address by modular inversion;
+verify the seven departure positions, preceding one-counts and minimum alpha;
+evaluate the one scalar refined root ceiling. This is at most21 formal affine
+coefficient updates plus seven small rational comparisons and one large exact
+subtraction/division. Zero new trajectories, words, root scans or prefix family
+census. Python standard library, one process, 30-second/128-MiB ceiling,
+output below5KiB. Command: python -u head_transport.py --phase-a PHASE_A_OUTPUT
+--out NEW_RECEIPT_PATH. Source/receipt kept in the same artifact directory.
+
+POSITIVE: head identity, empty cylinder and seven loss values verified; report
+new ordinary-integer canonical cap and correct number-domain proof, keeping
+rational extremizers outside that integer theorem. NULL: refined cap has the
+same integer floor, or the target head is not excluded; preserve outcome and
+no improvement. INVALID: mismatch with peer head/address stops dependent
+interpretation and is reported rather than silently adopting peer arithmetic.
+No independently authored semantic review is claimed for this new transport.
