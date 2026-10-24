@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/6893355da569/elm7/2026-10-24-fr07-ELM7-01-files/native_b_check.py", line 366, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/workspace/scratch/6893355da569/elm7/2026-10-24-fr07-ELM7-01-files/native_b_check.py", line 231, in main
+    args.out.mkdir(parents=True, exist_ok=False)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1311, in mkdir
+    os.mkdir(self, mode)
+FileExistsError: [Errno 17] File exists: 'checker'
