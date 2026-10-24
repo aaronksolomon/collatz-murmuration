@@ -1,0 +1,78 @@
+{
+  "source_work_blob": "8c127184786852a5bad727102635c1bc41a1b95d",
+  "source_rows_blob": "e956247f52da9173b2274ee3d3bdd03eb3f10fd0",
+  "source_independent_report_blob": "d0f88a81febabb26bb69062679b0d5c092eaf0a4",
+  "scope": "Only independently reviewed main greedy_upper fields; no optional global_count/minimum_valid_upper fields",
+  "rows": [
+    {
+      "h": 0,
+      "AA": 214,
+      "AB": 1248,
+      "BA_prior": 4722,
+      "AA_plus_AB": 1462
+    },
+    {
+      "h": 1,
+      "AA": 390,
+      "AB": 2479,
+      "BA_prior": 5019,
+      "AA_plus_AB": 2869
+    },
+    {
+      "h": 2,
+      "AA": 277,
+      "AB": 4842,
+      "BA_prior": 5849,
+      "AA_plus_AB": 5119
+    },
+    {
+      "h": 3,
+      "AA": 527,
+      "AB": 9583,
+      "BA_prior": 11648,
+      "AA_plus_AB": 10110
+    },
+    {
+      "h": 4,
+      "AA": 525,
+      "AB": 19156,
+      "BA_prior": 22942,
+      "AA_plus_AB": 19681
+    },
+    {
+      "h": 5,
+      "AA": 529,
+      "AB": 38182,
+      "BA_prior": 41690,
+      "AA_plus_AB": 38711
+    },
+    {
+      "h": 6,
+      "AA": 527,
+      "AB": 76312,
+      "BA_prior": 79237,
+      "AA_plus_AB": 76839
+    },
+    {
+      "h": 7,
+      "AA": 537,
+      "AB": 152618,
+      "BA_prior": 154316,
+      "AA_plus_AB": 153155
+    },
+    {
+      "h": 8,
+      "AA": 530,
+      "AB": 305127,
+      "BA_prior": 308342,
+      "AA_plus_AB": 305657
+    },
+    {
+      "h": 9,
+      "AA": 1062,
+      "AB": 610198,
+      "BA_prior": 612453,
+      "AA_plus_AB": 611260
+    }
+  ]
+}
