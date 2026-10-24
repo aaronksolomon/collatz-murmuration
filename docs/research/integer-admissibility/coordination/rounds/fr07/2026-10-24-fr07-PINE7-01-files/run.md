@@ -128,3 +128,35 @@ The preceding accepted results remain unchanged unless an actual shared
 premise error is identified.
 
 
+
+## Completed saved-data recombination
+
+The registered formula evaluation completed with exit0, reading the same
+480 main records. The largest refined charge is L21=984404399/256,
+and the exact mixed-range strict lower exceeds2364275. The imported
+no-BA20 result yields charge125545291/256 and strict lower4039983.
+The unchanged case formulas have strict integer lowers4289411,
+1002623,1072352 and8578822 for lengths1–5,22–24,25–31 and32–40,
+respectively. This yields the all-length strict lower1002623 on the
+same original own-group-exiting source weight.
+
+The independent reviewer separately derived the strict-cell coefficients,
+recomputed all saved-data charges and exact fractions, and cross-matched
+the used fields against its unchanged independent panel. Verdict:
+ACCEPT at the disjoint-source whole-trim scope. No CF panel, gate
+enumeration, source/word/root census or new numerical admission test ran.
+The ASH no-BA20 certificate is imported, not independently re-enumerated
+by this recombination.
+
+| Saved-data artifact | SHA-256 |
+|---|---|
+| recombine_cells.py | c0e25bb6e124625c60970eeff0057a654f1e40fad7fac6dcadd0c82b8ce8e5e3 |
+| cell-recombination.json | 8eca9d8426a47c43638ee903d944468f11ce68c5ae625140ad23cfaf6dc30354 |
+| independent-cell-recombination-review.json | 05eeef94a78c6531ff7849d2aba2a8abc838b25c6f943e1f08fb6f796f249caf |
+
+Producer publication:d88d66b7784dfb88c0c9035baf7d88a5a4cfecef.
+Fixed-formula registration:c39ab30118aae75df1139b07b02c99936e9b55e5.
+Author output:4a14a428fd59d9b86635b61e760a207747462b12.
+Independent saved-data review:2f0b5ff98e138df890f2ed1eab148e8c61dc67d4.
+The owned work records the analytical all-length assembly and its receipt.
+All jobs are complete; no ongoing process or automated continuation is implied.
