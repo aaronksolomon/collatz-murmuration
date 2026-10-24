@@ -1217,6 +1217,78 @@ theorem BinaryCycle.toNontrivialRaw_at_odd_cut {bits : List Bool}
 
 
 
+/-- If an actual binary integer path has NO odd bit, each positive even
+branch strictly decreases its physical state. Thus any nonempty positive
+all-even binary path ends strictly below its original source. The nil
+case intentionally allows equal endpoints. -/
+theorem BinaryPath.no_true_decreases {bits : List Bool} {x z : ℤ}
+    (h : BinaryPath bits x z) :
+    true ∉ bits → 0 < x → z ≤ x ∧ (bits ≠ [] → z < x) := by
+  induction h with
+  | nil x =>
+      intro _ _
+      constructor
+      · exact le_rfl
+      · intro hne
+        exact (hne rfl).elim
+  | @even bits x m z step rest ih =>
+      intro hno hx
+      have htail : true ∉ bits := by
+        intro h
+        apply hno
+        simp [h]
+      have hm : 0 < m := by omega
+      obtain ⟨hle, _⟩ := ih htail hm
+      constructor
+      · omega
+      · intro _
+        omega
+  | @odd bits x m z step rest ih =>
+      intro hno _
+      exact (hno (by simp)).elim
+
+/-- A nonempty positive ORIGINAL binary integer cycle necessarily traverses
+an odd branch. Without this lemma the general binary-to-RawCycle adapter
+requires an extra explicit true-bit occurrence. The only all-even periodic
+integer state is zero; the empty path stays separate. -/
+theorem BinaryCycle.odd_present_of_nonempty_positive {bits : List Bool}
+    (c : BinaryCycle bits) (hne : bits ≠ []) (hroot : 0 < c.root) :
+    true ∈ bits := by
+  by_contra hno
+  have hstrict : c.root < c.root :=
+    (c.path.no_true_decreases hno hroot).2 hne
+  exact (lt_irrefl c.root) hstrict
+
+/-- Source-to-positive odd-step RawCycle without an extraneous odd-bit guard:
+any nonempty positive binary closed integer path supplies an odd physical
+phase. Rotate there, compress every original bit in chronology, and retain
+that exact original binary root via the supplied source prefix Path.
+The claimed n/u are PRINTED source length/one-count; least period is separate.
+An arbitrary original positive binary root >1 still does not imply the
+rotated odd root >1 (counterexample: 2 → 1 → 2). -/
+theorem BinaryCycle.toPositiveRaw_of_nonempty {bits : List Bool}
+    (c : BinaryCycle bits) (hne : bits ≠ []) (hroot : 0 < c.root) :
+    ∃ (a b : List Bool) (y : ℤ) (w : ExponentWord) (d : RawCycle w),
+      bits = a ++ (true :: b) ∧
+      BinaryPath a c.root y ∧
+      d.root = y ∧
+      w ≠ [] ∧
+      (∀ e ∈ w, 0 < e) ∧
+      expandBinary w = true :: (b ++ a) ∧
+      totalExponent w = bits.length ∧
+      w.length = bits.count true ∧
+      0 < d.root ∧ 0 < determinant w := by
+  have hodd : true ∈ bits :=
+    c.odd_present_of_nonempty_positive hne hroot
+  obtain ⟨a, b, y, w, d, hbits, hbefore, hsame,
+      hw, hpos, hex, hE, hu, hpositive⟩ :=
+    c.toRaw_at_some_odd hodd
+  obtain ⟨hdroot, hD⟩ := hpositive hroot
+  exact ⟨a, b, y, w, d, hbits, hbefore, hsame,
+    hw, hpos, hex, hE, hu, hdroot, hD⟩
+
+
+
 end Cycles
 end CollatzCandidates
 
@@ -1266,3 +1338,8 @@ end CollatzCandidates
 /-! LCYCLE2 same-source-cut nontriviality axiom requests. -/
 #print axioms CollatzCandidates.Cycles.BinaryPath.endpoint_unique
 #print axioms CollatzCandidates.Cycles.BinaryCycle.toNontrivialRaw_at_odd_cut
+
+/-! LCYCLE2 source-positive/no all-even cycle axiom queries. -/
+#print axioms CollatzCandidates.Cycles.BinaryPath.no_true_decreases
+#print axioms CollatzCandidates.Cycles.BinaryCycle.odd_present_of_nonempty_positive
+#print axioms CollatzCandidates.Cycles.BinaryCycle.toPositiveRaw_of_nonempty
