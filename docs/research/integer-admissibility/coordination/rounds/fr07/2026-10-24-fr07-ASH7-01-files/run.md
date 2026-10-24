@@ -71,3 +71,27 @@ No source or canonical code is changed by the run.
 ## Outcome (append after execution)
 
 Pending.
+
+### Author execution, 2026-10-24
+
+Completed at source-code commit ac2069aff38329c85de68ab35eeeb8b76666ccf0.
+Actual command added the process ceiling: `timeout 60s python3 ba20_residues.py
+--output ba20_output.json --events ba20_events.jsonl`, from this directory.
+Python 3.12.14; standard library; no environment changes. The platform exec
+process completed in under one second, so no resumable session was needed.
+All checkpoint events were flushed and preserved.
+
+- Status: complete, 8855/8855 words and native prefixes verified.
+- Candidate count below the strict source cap: 0.
+- Exact minimum residue: 150482172876701466701594623.
+- Source cap: 38685626227703317962686464.
+- Gap above cap: 111796546648998148738908159.
+- Explicit local control: passed.
+- Code SHA256: 17773e43d0f405edf17846bf2a618ff0839c3c1d1ed4a00e813eba1b3bce459a.
+- Ordered residue SHA256: bfc60473da74321f89bc9e9f18f2523c44d295534da9a387330a0647a7bd0234.
+- Complete evidence: ba20_output.json and ba20_events.jsonl; no raw numerical
+  evidence is omitted or only held in transient memory.
+
+The preregistered zero-candidate branch fired. ASH7/01 Entry3 states the
+conditional graph consequence; independent same-domain verification is
+requested and not yet recorded here. No other length or row was run.
