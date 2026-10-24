@@ -97,7 +97,7 @@ LCR1 are continuing lineages and do not make fresh claims here.
 |---|---|---|---|
 | <!-- claim:LCYCLE2 --> LCYCLE2 | Cycle/rooting author | unclaimed | pending |
 | <!-- claim:LARCH2 --> LARCH2 | Endpoint author/lead | unclaimed | pending |
-| <!-- claim:LVERIFY2 --> LVERIFY2 | Independent semantic reviewer | unclaimed | pending |
+| <!-- claim:LVERIFY2 --> LVERIFY2 | Independent semantic reviewer | claimed: LVERIFY2-a38ffd68f4a59c33162894d9 | pending |
 
 ## Actual participants
 
