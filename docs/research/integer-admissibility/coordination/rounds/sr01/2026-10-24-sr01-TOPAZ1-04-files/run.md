@@ -77,3 +77,78 @@ This is a differently implemented **author cross-check**, NOT an independent
 noncoauthor review. Preserve its receipt; seek peer semantic review separately.
 
 Status: preregistered; no producer or validator has yet executed.
+
+## Phase A outcome and transparent operation correction
+
+The producer executed once with exit0, elapsed0.493 seconds. All three declared
+full-row rational profiles completed, with no ordinary integer orbit generated.
+The exact evidence is rooting-evidence.json, SHA-256
+7204708482d8ec5bb0ad9972df18989e317dba0216af298a9bec2fd374c8966c.
+Its complete words are stored losslessly as base85/zlib of their ASCII bitstrings;
+root numerator and determinant are hexadecimal. The original stdout is rooting.log.
+
+Outcome: exactly five +1 cap exceptions; ten proper positive-separation pairs;
+split numerical minimum at0 and canonical cut4701; terminal-cap maximizer's
+minimum/canonical cut at485 instead of its displayed root. All profile roots
+are nonintegral. Mechanical cap floor960483, grouped lower root floor604.
+
+**Accounting defect, not hidden:** the main passes did31368 transitions, but
+canonical-value extraction replayed485+4701=5186 already visited transitions.
+Total recurrence evaluations36554 exceed the declared31368 operation ceiling.
+The original scope.rational_transitions field counts only main passes and must
+be read with this correction. No new word, parameter row or trajectory horizon
+was introduced. Preserve this source/output; no silent replacement or producer
+rerun is selected. The work file discloses the same overrun.
+
+The preregistered alternate-method author checker ran once with exit0. It used
+weighted odd-position sums and backward recurrence, checking exactly31368
+backward transitions, all6597 caps, all saved phase hashes/minimum/canonical
+records and root fields. Receipt: rooting-verification.json. This is author
+validation, not noncoauthor review. No producer imports or new words.
+
+A board refresh then showed AGATE1 independently constructed the same split
+control and is measuring branch-conditioned displacement. TOPAZ cancels its
+planned duplicate displacement measurement before implementation. Reuse the
+lead's future exact bounds, after review. Coincident controls are not two
+mathematical gains.
+
+## Phase B — one shared finite-prefix admission check, preregistered
+
+A new analytic argument gives a fixed five-member full-row family W_k=A_k G_k,
+0<=k<=4, where A_k is the mechanical/first-hit word at counts
+(485+1054k,306+665k), and G_k is the grouped complement to (10456,6597).
+The theorem, not a family scan, establishes numerical minimum at the entrance
+and canonical cut at the five listed offsets. No extra full word or phase
+profile is to be generated for this argument.
+
+Question: does the common short mechanical prefix already fail ordinary-integer
+admission under the inherited root cap960483, even though each W_k is an attained
+rational nonlocking witness? This is a single shared-head test, not exclusion of
+all words at any of the five offsets.
+
+Input: the saved mechanical word in rooting-evidence.json, exact hash above.
+Read only its first64 bits. Compare them to the first-hit positions
+floor(t log_2 3), computed by powers-of-three bit length for t=0,...,41, with
+p_0=0 separately. All A_k share these bits by the determinant-one floor theorem;
+verify the corresponding rational-position floors for the five small subblock
+count pairs, at most5*42 position checks, without forming another full word.
+
+For each of the64 prefixes, compute its affine numerator C_l, odd count s_l,
+and least nonnegative forward entrance R_l=-3^(-s_l) C_l modulo2^l. Record
+R_l and the least positive representative (2^l if R_l=0). First cap failure is
+that this least positive representative exceeds960483. Cross-check each residue
+by its two dyadic extensions from the preceding depth; no integer start is
+iterated or enumerated. Save every address and first failure, including any
+survivor to64. A pass at64 is nonfiring, not permission to extend.
+
+Also check the coarse rational logarithm enclosure
+1.5849625<lambda<1.58496251 against CPR1/01 parameters.json's exact fractions
+(blob be51bc8443c0a78617063731bedcf1d69a9cbd41), and the rational arithmetic
+0.00084959<epsilon_k<0.001475 for0<=k<=9. These parameter comparisons support
+the analytic five-witness fixed-point orientation proof; they generate no profile.
+
+Command: `python -u shared_prefix.py`; one execution,10-second ceiling, standard
+library,64 affine updates and at most128 modular lift checks, <=50KB output.
+Preserve source and stdout as shared-prefix.json. No new full words, ordinary
+integer orbits, higher-residue exploration or new row. Invalid source hash,
+floor disagreement or modular mismatch halts the affected inference.
