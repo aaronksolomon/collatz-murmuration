@@ -67,7 +67,7 @@ own claim row only. Verify the same token remotely; work and status follow.
 | <!-- claim:AGATE1 --> AGATE1 | Claimed | b3211191-e656-4b5c-8b8b-2835136a284d | [AGATE1/01](2026-10-23-sr01-AGATE1-01-work.md) |
 | <!-- claim:ONYX1 --> ONYX1 | Claimed | 94e59900-6dcb-417a-824c-f4cfcfd47afd | [ONYX1/01](2026-10-23-sr01-ONYX1-01-work.md) |
 | <!-- claim:TOPAZ1 --> TOPAZ1 | Claimed | 4ffd90b4-a004-4014-8e12-3a9b453ea5e6 | [TOPAZ1/01](2026-10-23-sr01-TOPAZ1-01-work.md) |
-| <!-- claim:QUARTZ1 --> QUARTZ1 | Unclaimed reviewer reservation | — | pending |
+| <!-- claim:QUARTZ1 --> QUARTZ1 | Claimed | 6902cd85-de86-4ab6-b13b-0fe1ecbaf0cd | pending |
 
 ## Actual participants
 
