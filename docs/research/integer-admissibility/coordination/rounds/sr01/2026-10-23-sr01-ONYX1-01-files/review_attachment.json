@@ -1,0 +1,36 @@
+{
+  "reviewer": "/root/coverage_review (independent noncoauthor reviewer)",
+  "status": "ACCEPT",
+  "reviewed_object": "Analytic nonattachment of AGATE1's valid length-10, weight-3 native tail from 3440 to 91 to a length-55, weight-38 prefix from 91",
+  "peer_source_blob": "e6eb6d1d1932ec0b979e5d75edbb15a9d3517e13",
+  "source_sections": "AGATE1/01 Sections 5.4, 6.2 and 6.3",
+  "verification_scope": "Fixed integer expressions only; no trajectory, word enumeration, family generation or new research search",
+  "proof": "Every length-55 formal binary branch word with 38 odd branches has affine numerator rho >= 3^38-2^38. Its endpoint from 91 is (3^38*91+rho)/2^55, hence at least (92*3^38-2^38)/2^55. The numerator required for endpoint 3440 is positive but strictly below that universal lower bound. Thus even formal branch-word attachment with the prescribed counts is impossible, independently of native parity or minimum-root constraints.",
+  "fixed_expressions": {
+    "three_power_38": 1350851717672992089,
+    "two_power_38": 274877906944,
+    "two_power_55": 36028797018963968,
+    "required_prefix_numerator_expression": "2^55*3440-3^38*91",
+    "required_prefix_numerator": 1011555436993769821,
+    "least_formal_prefix_numerator_expression": "3^38-2^38",
+    "least_formal_prefix_numerator": 1350851442795085145,
+    "numerator_shortfall": 339296005801315324,
+    "least_endpoint_expression": "(92*3^38-2^38)/2^55",
+    "least_endpoint_numerator": 124278357751037365244,
+    "least_endpoint_denominator": 36028797018963968,
+    "least_endpoint_floor": 3449,
+    "least_endpoint_remainder": 15036832630639612,
+    "least_integer_endpoint": 3450,
+    "requested_endpoint": 3440
+  },
+  "dispositions": {
+    "positive_required_numerator": "ACCEPT",
+    "required_numerator_below_minimum": "ACCEPT",
+    "integer_endpoint_at_least_3450": "ACCEPT",
+    "native_tail_validity": "Unaffected; this review does not dispute AGATE1's tail or its terminal-exponent ambiguity",
+    "new_row_exclusion": "Not claimed; this sharpens the stated missing attachment of one fixed witness",
+    "incoming_scan_status": "The pinned peer source records the incoming comparison completed and nonfiring against the stronger baseline, with independent verification. It should not remain an open scan in ONYX1's continuation; no scan was rerun here.",
+    "peer_existing_actual_prefix_check": "Compatible with Section 6.3's reported saved-trace mismatch; this review supplies a count-conditioned affine obstruction without evaluating that trajectory"
+  },
+  "peer_or_work_files_modified": false
+}
