@@ -1,0 +1,79 @@
+{
+  "canonical_cap_floor": 960412,
+  "height_bounds": [
+    {
+      "branch": 0,
+      "first_hit_sum_sha256": "5c12a836741c64e4cd65d140b1c67abb3c5523194d1230fcb0e157f5fd3ddf6e",
+      "height_reduction": 115,
+      "length": 485,
+      "new_gap_multiple4": 24,
+      "new_height": 68028,
+      "odd_count": 306,
+      "old_gap_multiple4": 24,
+      "old_height": 68143
+    },
+    {
+      "branch": 1,
+      "first_hit_sum_sha256": "b639e614bee5eb8b1b3a106a8f532df94c7d544add9ef7017c2118040cd599f9",
+      "height_reduction": 119,
+      "length": 1539,
+      "new_gap_multiple4": 92,
+      "new_height": 234461,
+      "odd_count": 971,
+      "old_gap_multiple4": 92,
+      "old_height": 234580
+    },
+    {
+      "branch": 2,
+      "first_hit_sum_sha256": "f4765fcdca84d1bd66d142e24d1dcf804751ed6e1752eefdcc4c600f8c3edfe5",
+      "height_reduction": 125,
+      "length": 2593,
+      "new_gap_multiple4": 168,
+      "new_height": 416436,
+      "odd_count": 1636,
+      "old_gap_multiple4": 168,
+      "old_height": 416561
+    },
+    {
+      "branch": 3,
+      "first_hit_sum_sha256": "f91c943cfa02725823a45510cf126998c466ab824579e4d5d76db60ea376fee0",
+      "height_reduction": 131,
+      "length": 3647,
+      "new_gap_multiple4": 252,
+      "new_height": 616237,
+      "odd_count": 2301,
+      "old_gap_multiple4": 252,
+      "old_height": 616368
+    },
+    {
+      "branch": 4,
+      "first_hit_sum_sha256": "60d8476681e45e757ad1f50bdcc28daff680bd4e803044adf51bfa224b430fb7",
+      "height_reduction": 138,
+      "length": 4701,
+      "new_gap_multiple4": 344,
+      "new_height": 836618,
+      "odd_count": 2966,
+      "old_gap_multiple4": 344,
+      "old_height": 836756
+    }
+  ],
+  "minimum_lower_bound": 605,
+  "native_canonical_cap": 960407,
+  "necessary_minimum_carrier_size": 159968,
+  "new_integer_transitions": 0,
+  "new_rational_transitions": 0,
+  "new_words": 0,
+  "overlapping_mathematical_derivation_disclosed": true,
+  "producer_imports": false,
+  "reviewer": "TOPAZ1",
+  "sha256": {
+    "peer_scalar_review.py": "b0b0e445217ee92cb2837879b6cf2c02ff43326ba7c798f88c5acbb0d7fdef5a",
+    "rooting-evidence.json": "7204708482d8ec5bb0ad9972df18989e317dba0216af298a9bec2fd374c8966c"
+  },
+  "source_blobs": {
+    "AGATE1/04": "74c3d8b19d790a9c3276caa19788b020df55a91c",
+    "ONYX1/04": "112e9d0e5882f5e2f54a428fa33cd8c6ed944f43"
+  },
+  "status": "PASS_PEER_SCALAR_REVIEW",
+  "weighted_terms": 8180
+}
