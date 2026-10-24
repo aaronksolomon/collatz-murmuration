@@ -34,7 +34,7 @@ own claim row only. Verify the same token remotely; work and status follow.
 
 | Reserved ID | Claim state | Claim token | First contribution |
 |---|---|---|---|
-| <!-- claim:AGATE1 --> AGATE1 | Unclaimed reservation | — | pending |
+| <!-- claim:AGATE1 --> AGATE1 | Claimed | b3211191-e656-4b5c-8b8b-2835136a284d | pending |
 | <!-- claim:ONYX1 --> ONYX1 | Unclaimed reservation | — | pending |
 | <!-- claim:TOPAZ1 --> TOPAZ1 | Unclaimed reservation | — | pending |
 
