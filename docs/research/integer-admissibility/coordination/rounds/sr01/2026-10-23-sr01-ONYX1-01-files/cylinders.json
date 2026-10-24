@@ -1,0 +1,4841 @@
+{
+  "descent_rules": [
+    {
+      "covered_minima": [
+        19,
+        35,
+        67,
+        83,
+        115,
+        131,
+        163,
+        179,
+        211,
+        227,
+        259,
+        275,
+        307,
+        323,
+        355,
+        371,
+        403,
+        419,
+        451,
+        467,
+        499,
+        515,
+        547,
+        563,
+        595,
+        611,
+        643,
+        659,
+        691,
+        707,
+        739,
+        755,
+        787,
+        803,
+        835,
+        851,
+        883,
+        899,
+        931,
+        947,
+        979,
+        995,
+        1027,
+        1043,
+        1075,
+        1091,
+        1123,
+        1139
+      ],
+      "first_descent_sources": [
+        19,
+        35,
+        67,
+        83,
+        115,
+        131,
+        163,
+        179,
+        211,
+        227,
+        259,
+        275,
+        307,
+        323,
+        355,
+        371,
+        403,
+        419,
+        451,
+        467,
+        499,
+        515,
+        547,
+        563,
+        595,
+        611,
+        643,
+        659,
+        691,
+        707,
+        739,
+        755,
+        787,
+        803,
+        835,
+        851,
+        883,
+        899,
+        931,
+        947,
+        979,
+        995,
+        1027,
+        1043,
+        1075,
+        1091,
+        1123,
+        1139
+      ],
+      "length": 4,
+      "modulus": 16,
+      "odd_count": 2,
+      "residue": 3,
+      "rho": 5,
+      "strict_descent_minimum": 1,
+      "word": "1100"
+    },
+    {
+      "covered_minima": [
+        11,
+        43,
+        107,
+        139,
+        203,
+        235,
+        299,
+        331,
+        395,
+        427,
+        491,
+        523,
+        587,
+        619,
+        683,
+        715,
+        779,
+        811,
+        875,
+        907,
+        971,
+        1003,
+        1067,
+        1099
+      ],
+      "first_descent_sources": [
+        11,
+        43,
+        107,
+        139,
+        203,
+        235,
+        299,
+        331,
+        395,
+        427,
+        491,
+        523,
+        587,
+        619,
+        683,
+        715,
+        779,
+        811,
+        875,
+        907,
+        971,
+        1003,
+        1067,
+        1099
+      ],
+      "length": 5,
+      "modulus": 32,
+      "odd_count": 3,
+      "residue": 11,
+      "rho": 23,
+      "strict_descent_minimum": 5,
+      "word": "11010"
+    },
+    {
+      "covered_minima": [
+        23,
+        55,
+        119,
+        151,
+        215,
+        247,
+        311,
+        343,
+        407,
+        439,
+        503,
+        535,
+        599,
+        631,
+        695,
+        727,
+        791,
+        823,
+        887,
+        919,
+        983,
+        1015,
+        1079,
+        1111
+      ],
+      "first_descent_sources": [
+        23,
+        55,
+        119,
+        151,
+        215,
+        247,
+        311,
+        343,
+        407,
+        439,
+        503,
+        535,
+        599,
+        631,
+        695,
+        727,
+        791,
+        823,
+        887,
+        919,
+        983,
+        1015,
+        1079,
+        1111
+      ],
+      "length": 5,
+      "modulus": 32,
+      "odd_count": 3,
+      "residue": 23,
+      "rho": 19,
+      "strict_descent_minimum": 4,
+      "word": "11100"
+    },
+    {
+      "covered_minima": [
+        7,
+        263,
+        391,
+        647,
+        775,
+        1031
+      ],
+      "first_descent_sources": [
+        7,
+        263,
+        391,
+        647,
+        775,
+        1031
+      ],
+      "length": 7,
+      "modulus": 128,
+      "odd_count": 4,
+      "residue": 7,
+      "rho": 73,
+      "strict_descent_minimum": 2,
+      "word": "1110100"
+    },
+    {
+      "covered_minima": [
+        143,
+        271,
+        527,
+        655,
+        911,
+        1039
+      ],
+      "first_descent_sources": [
+        143,
+        271,
+        527,
+        655,
+        911,
+        1039
+      ],
+      "length": 7,
+      "modulus": 128,
+      "odd_count": 4,
+      "residue": 15,
+      "rho": 65,
+      "strict_descent_minimum": 2,
+      "word": "1111000"
+    },
+    {
+      "covered_minima": [
+        59,
+        187,
+        443,
+        571,
+        827,
+        955
+      ],
+      "first_descent_sources": [
+        59,
+        187,
+        443,
+        571,
+        827,
+        955
+      ],
+      "length": 7,
+      "modulus": 128,
+      "odd_count": 4,
+      "residue": 59,
+      "rho": 85,
+      "strict_descent_minimum": 2,
+      "word": "1101100"
+    },
+    {
+      "covered_minima": [
+        295,
+        551,
+        1063
+      ],
+      "first_descent_sources": [
+        295,
+        551,
+        1063
+      ],
+      "length": 8,
+      "modulus": 256,
+      "odd_count": 5,
+      "residue": 39,
+      "rho": 251,
+      "strict_descent_minimum": 20,
+      "word": "11101100"
+    },
+    {
+      "covered_minima": [
+        79,
+        335,
+        847,
+        1103
+      ],
+      "first_descent_sources": [
+        79,
+        335,
+        847,
+        1103
+      ],
+      "length": 8,
+      "modulus": 256,
+      "odd_count": 5,
+      "residue": 79,
+      "rho": 259,
+      "strict_descent_minimum": 20,
+      "word": "11110010"
+    },
+    {
+      "covered_minima": [
+        95,
+        607,
+        863
+      ],
+      "first_descent_sources": [
+        95,
+        607,
+        863
+      ],
+      "length": 8,
+      "modulus": 256,
+      "odd_count": 5,
+      "residue": 95,
+      "rho": 211,
+      "strict_descent_minimum": 17,
+      "word": "11111000"
+    },
+    {
+      "covered_minima": [
+        379,
+        635,
+        1147
+      ],
+      "first_descent_sources": [
+        379,
+        635,
+        1147
+      ],
+      "length": 8,
+      "modulus": 256,
+      "odd_count": 5,
+      "residue": 123,
+      "rho": 319,
+      "strict_descent_minimum": 25,
+      "word": "11011010"
+    },
+    {
+      "covered_minima": [
+        175,
+        431,
+        943
+      ],
+      "first_descent_sources": [
+        175,
+        431,
+        943
+      ],
+      "length": 8,
+      "modulus": 256,
+      "odd_count": 5,
+      "residue": 175,
+      "rho": 227,
+      "strict_descent_minimum": 18,
+      "word": "11110100"
+    },
+    {
+      "covered_minima": [
+        199,
+        455,
+        967
+      ],
+      "first_descent_sources": [
+        199,
+        455,
+        967
+      ],
+      "length": 8,
+      "modulus": 256,
+      "odd_count": 5,
+      "residue": 199,
+      "rho": 283,
+      "strict_descent_minimum": 22,
+      "word": "11101010"
+    },
+    {
+      "covered_minima": [
+        475,
+        731
+      ],
+      "first_descent_sources": [
+        475,
+        731
+      ],
+      "length": 8,
+      "modulus": 256,
+      "odd_count": 5,
+      "residue": 219,
+      "rho": 287,
+      "strict_descent_minimum": 23,
+      "word": "11011100"
+    },
+    {
+      "covered_minima": [
+        287
+      ],
+      "first_descent_sources": [
+        287
+      ],
+      "length": 10,
+      "modulus": 1024,
+      "odd_count": 6,
+      "residue": 287,
+      "rho": 697,
+      "strict_descent_minimum": 3,
+      "word": "1111101000"
+    },
+    {
+      "covered_minima": [
+        347
+      ],
+      "first_descent_sources": [
+        347
+      ],
+      "length": 10,
+      "modulus": 1024,
+      "odd_count": 6,
+      "residue": 347,
+      "rho": 989,
+      "strict_descent_minimum": 4,
+      "word": "1101110100"
+    },
+    {
+      "covered_minima": [
+        367
+      ],
+      "first_descent_sources": [
+        367
+      ],
+      "length": 10,
+      "modulus": 1024,
+      "odd_count": 6,
+      "residue": 367,
+      "rho": 745,
+      "strict_descent_minimum": 3,
+      "word": "1111011000"
+    },
+    {
+      "covered_minima": [
+        575
+      ],
+      "first_descent_sources": [
+        575
+      ],
+      "length": 10,
+      "modulus": 1024,
+      "odd_count": 6,
+      "residue": 575,
+      "rho": 665,
+      "strict_descent_minimum": 3,
+      "word": "1111110000"
+    },
+    {
+      "covered_minima": [
+        583
+      ],
+      "first_descent_sources": [
+        583
+      ],
+      "length": 10,
+      "modulus": 1024,
+      "odd_count": 6,
+      "residue": 583,
+      "rho": 977,
+      "strict_descent_minimum": 4,
+      "word": "1110101100"
+    },
+    {
+      "covered_minima": [
+        815
+      ],
+      "first_descent_sources": [
+        815
+      ],
+      "length": 10,
+      "modulus": 1024,
+      "odd_count": 6,
+      "residue": 815,
+      "rho": 809,
+      "strict_descent_minimum": 3,
+      "word": "1111010100"
+    },
+    {
+      "covered_minima": [
+        923
+      ],
+      "first_descent_sources": [
+        923
+      ],
+      "length": 10,
+      "modulus": 1024,
+      "odd_count": 6,
+      "residue": 923,
+      "rho": 925,
+      "strict_descent_minimum": 4,
+      "word": "1101111000"
+    },
+    {
+      "covered_minima": [
+        383
+      ],
+      "first_descent_sources": [
+        383
+      ],
+      "length": 12,
+      "modulus": 4096,
+      "odd_count": 7,
+      "residue": 383,
+      "rho": 2059,
+      "strict_descent_minimum": 2,
+      "word": "111111100000"
+    },
+    {
+      "covered_minima": [
+        463
+      ],
+      "first_descent_sources": [
+        463
+      ],
+      "length": 12,
+      "modulus": 4096,
+      "odd_count": 7,
+      "residue": 463,
+      "rho": 3227,
+      "strict_descent_minimum": 2,
+      "word": "111100110100"
+    },
+    {
+      "covered_minima": [
+        935
+      ],
+      "first_descent_sources": [
+        935
+      ],
+      "length": 12,
+      "modulus": 4096,
+      "odd_count": 7,
+      "residue": 935,
+      "rho": 3155,
+      "strict_descent_minimum": 2,
+      "word": "111011010100"
+    },
+    {
+      "covered_minima": [
+        1019
+      ],
+      "first_descent_sources": [
+        1019
+      ],
+      "length": 12,
+      "modulus": 4096,
+      "odd_count": 7,
+      "residue": 1019,
+      "rho": 3767,
+      "strict_descent_minimum": 2,
+      "word": "110110110100"
+    },
+    {
+      "covered_minima": [
+        1087
+      ],
+      "first_descent_sources": [
+        1087
+      ],
+      "length": 12,
+      "modulus": 4096,
+      "odd_count": 7,
+      "residue": 1087,
+      "rho": 2507,
+      "strict_descent_minimum": 2,
+      "word": "111111000100"
+    },
+    {
+      "covered_minima": [
+        191
+      ],
+      "first_descent_sources": [
+        191
+      ],
+      "length": 13,
+      "modulus": 8192,
+      "odd_count": 8,
+      "residue": 191,
+      "rho": 8417,
+      "strict_descent_minimum": 6,
+      "word": "1111110100010"
+    },
+    {
+      "covered_minima": [
+        539
+      ],
+      "first_descent_sources": [
+        539
+      ],
+      "length": 13,
+      "modulus": 8192,
+      "odd_count": 8,
+      "residue": 539,
+      "rho": 10757,
+      "strict_descent_minimum": 7,
+      "word": "1101111100010"
+    },
+    {
+      "covered_minima": [
+        623
+      ],
+      "first_descent_sources": [
+        623
+      ],
+      "length": 13,
+      "modulus": 8192,
+      "odd_count": 8,
+      "residue": 623,
+      "rho": 8497,
+      "strict_descent_minimum": 6,
+      "word": "1111011010100"
+    },
+    {
+      "covered_minima": [
+        679
+      ],
+      "first_descent_sources": [
+        679
+      ],
+      "length": 13,
+      "modulus": 8192,
+      "odd_count": 8,
+      "residue": 679,
+      "rho": 9721,
+      "strict_descent_minimum": 6,
+      "word": "1110110110100"
+    },
+    {
+      "covered_minima": [
+        719
+      ],
+      "first_descent_sources": [
+        719
+      ],
+      "length": 13,
+      "modulus": 8192,
+      "odd_count": 8,
+      "residue": 719,
+      "rho": 9425,
+      "strict_descent_minimum": 6,
+      "word": "1111001111000"
+    },
+    {
+      "covered_minima": [
+        799
+      ],
+      "first_descent_sources": [
+        799
+      ],
+      "length": 13,
+      "modulus": 8192,
+      "odd_count": 8,
+      "residue": 799,
+      "rho": 8833,
+      "strict_descent_minimum": 6,
+      "word": "1111101001100"
+    },
+    {
+      "covered_minima": [
+        1135
+      ],
+      "first_descent_sources": [
+        1135
+      ],
+      "length": 13,
+      "modulus": 8192,
+      "odd_count": 8,
+      "residue": 1135,
+      "rho": 7985,
+      "strict_descent_minimum": 5,
+      "word": "1111011011000"
+    },
+    {
+      "covered_minima": [
+        127
+      ],
+      "first_descent_sources": [
+        127
+      ],
+      "length": 15,
+      "modulus": 32768,
+      "odd_count": 9,
+      "residue": 127,
+      "rho": 23395,
+      "strict_descent_minimum": 2,
+      "word": "111111101000100"
+    },
+    {
+      "covered_minima": [
+        415
+      ],
+      "first_descent_sources": [
+        415
+      ],
+      "length": 15,
+      "modulus": 32768,
+      "odd_count": 9,
+      "residue": 415,
+      "rho": 23555,
+      "strict_descent_minimum": 2,
+      "word": "111110110101000"
+    },
+    {
+      "covered_minima": [
+        839
+      ],
+      "first_descent_sources": [
+        839
+      ],
+      "length": 15,
+      "modulus": 32768,
+      "odd_count": 9,
+      "residue": 839,
+      "rho": 33803,
+      "strict_descent_minimum": 3,
+      "word": "111010111011000"
+    },
+    {
+      "covered_minima": [
+        1151
+      ],
+      "first_descent_sources": [
+        1151
+      ],
+      "length": 15,
+      "modulus": 32768,
+      "odd_count": 9,
+      "residue": 1151,
+      "rho": 20323,
+      "strict_descent_minimum": 2,
+      "word": "111111101010000"
+    },
+    {
+      "covered_minima": [
+        359
+      ],
+      "first_descent_sources": [
+        359
+      ],
+      "length": 16,
+      "modulus": 65536,
+      "odd_count": 10,
+      "residue": 359,
+      "rho": 100609,
+      "strict_descent_minimum": 16,
+      "word": "1110111110001010"
+    },
+    {
+      "covered_minima": [
+        479
+      ],
+      "first_descent_sources": [
+        479
+      ],
+      "length": 16,
+      "modulus": 65536,
+      "odd_count": 10,
+      "residue": 479,
+      "rho": 92617,
+      "strict_descent_minimum": 15,
+      "word": "1111100111100010"
+    },
+    {
+      "covered_minima": [
+        559
+      ],
+      "first_descent_sources": [
+        559
+      ],
+      "length": 16,
+      "modulus": 65536,
+      "odd_count": 10,
+      "residue": 559,
+      "rho": 87289,
+      "strict_descent_minimum": 14,
+      "word": "1111010111011000"
+    },
+    {
+      "covered_minima": [
+        767
+      ],
+      "first_descent_sources": [
+        767
+      ],
+      "length": 16,
+      "modulus": 65536,
+      "odd_count": 10,
+      "residue": 767,
+      "rho": 60329,
+      "strict_descent_minimum": 10,
+      "word": "1111111101010000"
+    },
+    {
+      "covered_minima": [
+        859
+      ],
+      "first_descent_sources": [
+        859
+      ],
+      "length": 16,
+      "modulus": 65536,
+      "odd_count": 10,
+      "residue": 859,
+      "rho": 132845,
+      "strict_descent_minimum": 21,
+      "word": "1101110101011100"
+    },
+    {
+      "covered_minima": [
+        511
+      ],
+      "first_descent_sources": [
+        511
+      ],
+      "length": 18,
+      "modulus": 262144,
+      "odd_count": 11,
+      "residue": 511,
+      "rho": 179707,
+      "strict_descent_minimum": 3,
+      "word": "111111111010100000"
+    },
+    {
+      "covered_minima": [
+        239
+      ],
+      "first_descent_sources": [
+        239
+      ],
+      "length": 20,
+      "modulus": 1048576,
+      "odd_count": 12,
+      "residue": 239,
+      "rho": 911873,
+      "strict_descent_minimum": 2,
+      "word": "11110111110001010100"
+    },
+    {
+      "covered_minima": [
+        487
+      ],
+      "first_descent_sources": [
+        487
+      ],
+      "length": 20,
+      "modulus": 1048576,
+      "odd_count": 12,
+      "residue": 487,
+      "rho": 1235081,
+      "strict_descent_minimum": 3,
+      "word": "11101110011100110100"
+    },
+    {
+      "covered_minima": [
+        763
+      ],
+      "first_descent_sources": [
+        763
+      ],
+      "length": 20,
+      "modulus": 1048576,
+      "odd_count": 12,
+      "residue": 763,
+      "rho": 1358005,
+      "strict_descent_minimum": 3,
+      "word": "11011011101010111000"
+    },
+    {
+      "covered_minima": [
+        1127
+      ],
+      "first_descent_sources": [
+        1127
+      ],
+      "length": 20,
+      "modulus": 1048576,
+      "odd_count": 12,
+      "residue": 1127,
+      "rho": 851465,
+      "strict_descent_minimum": 2,
+      "word": "11101111011001110000"
+    },
+    {
+      "covered_minima": [
+        319
+      ],
+      "first_descent_sources": [
+        319
+      ],
+      "length": 21,
+      "modulus": 2097152,
+      "odd_count": 13,
+      "residue": 319,
+      "rho": 3116051,
+      "strict_descent_minimum": 7,
+      "word": "111111001111000101010"
+    },
+    {
+      "covered_minima": [
+        751
+      ],
+      "first_descent_sources": [
+        751
+      ],
+      "length": 21,
+      "modulus": 2097152,
+      "odd_count": 13,
+      "residue": 751,
+      "rho": 2234371,
+      "strict_descent_minimum": 5,
+      "word": "111101111011001110000"
+    },
+    {
+      "covered_minima": [
+        959
+      ],
+      "first_descent_sources": [
+        959
+      ],
+      "length": 21,
+      "modulus": 2097152,
+      "odd_count": 13,
+      "residue": 959,
+      "rho": 1965203,
+      "strict_descent_minimum": 4,
+      "word": "111111011011101001000"
+    },
+    {
+      "covered_minima": [
+        1007
+      ],
+      "first_descent_sources": [
+        1007
+      ],
+      "length": 21,
+      "modulus": 2097152,
+      "odd_count": 13,
+      "residue": 1007,
+      "rho": 3032323,
+      "strict_descent_minimum": 7,
+      "word": "111101110010111100100"
+    },
+    {
+      "covered_minima": [
+        1115
+      ],
+      "first_descent_sources": [
+        1115
+      ],
+      "length": 23,
+      "modulus": 8388608,
+      "odd_count": 14,
+      "residue": 1115,
+      "rho": 10532861,
+      "strict_descent_minimum": 3,
+      "word": "11011101110101101101000"
+    },
+    {
+      "covered_minima": [
+        283
+      ],
+      "first_descent_sources": [
+        283
+      ],
+      "length": 24,
+      "modulus": 16777216,
+      "odd_count": 15,
+      "residue": 283,
+      "rho": 32900023,
+      "strict_descent_minimum": 14,
+      "word": "110111111001111000101010"
+    },
+    {
+      "covered_minima": [
+        667
+      ],
+      "first_descent_sources": [
+        667
+      ],
+      "length": 24,
+      "modulus": 16777216,
+      "odd_count": 15,
+      "residue": 667,
+      "rho": 25846583,
+      "strict_descent_minimum": 11,
+      "word": "110111101111011001110000"
+    },
+    {
+      "covered_minima": [
+        743
+      ],
+      "first_descent_sources": [
+        743
+      ],
+      "length": 24,
+      "modulus": 16777216,
+      "odd_count": 15,
+      "residue": 743,
+      "rho": 25848691,
+      "strict_descent_minimum": 11,
+      "word": "111011101110101101101000"
+    },
+    {
+      "covered_minima": [
+        895
+      ],
+      "first_descent_sources": [
+        895
+      ],
+      "length": 24,
+      "modulus": 16777216,
+      "odd_count": 15,
+      "residue": 895,
+      "rho": 25852907,
+      "strict_descent_minimum": 11,
+      "word": "111111100110010111100100"
+    },
+    {
+      "covered_minima": [
+        1051
+      ],
+      "first_descent_sources": [
+        1051
+      ],
+      "length": 24,
+      "modulus": 16777216,
+      "odd_count": 15,
+      "residue": 1051,
+      "rho": 35570359,
+      "strict_descent_minimum": 15,
+      "word": "110111110111100010011010"
+    },
+    {
+      "covered_minima": [
+        991
+      ],
+      "first_descent_sources": [
+        991
+      ],
+      "length": 26,
+      "modulus": 67108864,
+      "odd_count": 16,
+      "residue": 991,
+      "rho": 89045857,
+      "strict_descent_minimum": 4,
+      "word": "11111001101110101101101000"
+    },
+    {
+      "covered_minima": [
+        251
+      ],
+      "first_descent_sources": [
+        251
+      ],
+      "length": 27,
+      "modulus": 134217728,
+      "odd_count": 17,
+      "residue": 251,
+      "rho": 334944719,
+      "strict_descent_minimum": 66,
+      "word": "110110111111001111000101010"
+    },
+    {
+      "covered_minima": [
+        167
+      ],
+      "first_descent_sources": [
+        167
+      ],
+      "length": 29,
+      "modulus": 536870912,
+      "odd_count": 18,
+      "residue": 167,
+      "rho": 799029601,
+      "strict_descent_minimum": 6,
+      "word": "11101101111110011110001010100"
+    },
+    {
+      "covered_minima": [
+        223
+      ],
+      "first_descent_sources": [
+        223
+      ],
+      "length": 31,
+      "modulus": 2147483648,
+      "odd_count": 19,
+      "residue": 223,
+      "rho": 2808697915,
+      "strict_descent_minimum": 3,
+      "word": "1111100101111110011110001010100"
+    },
+    {
+      "covered_minima": [
+        871
+      ],
+      "first_descent_sources": [
+        871
+      ],
+      "length": 35,
+      "modulus": 34359738368,
+      "odd_count": 22,
+      "residue": 871,
+      "rho": 51808559857,
+      "strict_descent_minimum": 18,
+      "word": "11101111110111111010001011011000100"
+    },
+    {
+      "covered_minima": [
+        671
+      ],
+      "first_descent_sources": [
+        671
+      ],
+      "length": 39,
+      "modulus": 549755813888,
+      "odd_count": 24,
+      "residue": 671,
+      "rho": 705292626497,
+      "strict_descent_minimum": 3,
+      "word": "111110111001011110010011111111010100000"
+    },
+    {
+      "covered_minima": [
+        155
+      ],
+      "first_descent_sources": [
+        155
+      ],
+      "length": 40,
+      "modulus": 1099511627776,
+      "odd_count": 25,
+      "residue": 155,
+      "rho": 2810684125007,
+      "strict_descent_minimum": 12,
+      "word": "1101111010011101101111110011110001010100"
+    },
+    {
+      "covered_minima": [
+        103
+      ],
+      "first_descent_sources": [
+        103
+      ],
+      "length": 42,
+      "modulus": 4398046511104,
+      "odd_count": 26,
+      "residue": 103,
+      "rho": 6468656859457,
+      "strict_descent_minimum": 4,
+      "word": "111011110100111011011111100111100010101000"
+    },
+    {
+      "covered_minima": [
+        91
+      ],
+      "first_descent_sources": [
+        91
+      ],
+      "length": 45,
+      "modulus": 35184372088832,
+      "odd_count": 28,
+      "residue": 91,
+      "rho": 64458584017301,
+      "strict_descent_minimum": 6,
+      "word": "110111011110100111011011111100111100010101000"
+    },
+    {
+      "covered_minima": [
+        71
+      ],
+      "first_descent_sources": [
+        71
+      ],
+      "length": 51,
+      "modulus": 2251799813685248,
+      "odd_count": 32,
+      "residue": 71,
+      "rho": 5795355226319417,
+      "strict_descent_minimum": 15,
+      "word": "111010110111011110100111011011111100111100010101000"
+    },
+    {
+      "covered_minima": [
+        47
+      ],
+      "first_descent_sources": [
+        47
+      ],
+      "length": 54,
+      "modulus": 18014398509481984,
+      "odd_count": 34,
+      "residue": 47,
+      "rho": 44834791551842521,
+      "strict_descent_minimum": 34,
+      "word": "111101011011101111010011101101111110011110001010100010"
+    },
+    {
+      "covered_minima": [
+        31
+      ],
+      "first_descent_sources": [
+        31
+      ],
+      "length": 56,
+      "modulus": 72057594037927936,
+      "odd_count": 35,
+      "residue": 31,
+      "rho": 106346764803351611,
+      "strict_descent_minimum": 5,
+      "word": "11111010110111011110100111011011111100111100010101000100"
+    }
+  ],
+  "prefix_results": [
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 2943442391738217803,
+        "side": "below",
+        "state": 7,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 6,
+        "odd_count": 4,
+        "positions_ok": true,
+        "prefix_integer_separation": 8,
+        "state": 5,
+        "step": 7
+      },
+      "in_130_carrier": false,
+      "minimum": 7
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 4625409472731485119,
+        "side": "below",
+        "state": 11,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 10,
+        "step": 5
+      },
+      "in_130_carrier": false,
+      "minimum": 11
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 7989343634718019751,
+        "side": "below",
+        "state": 19,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 11,
+        "step": 4
+      },
+      "in_130_carrier": false,
+      "minimum": 19
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 9671310715711287067,
+        "side": "below",
+        "state": 23,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 20,
+        "step": 5
+      },
+      "in_130_carrier": false,
+      "minimum": 23
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 13035244877697821699,
+        "side": "below",
+        "state": 31,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 55,
+        "odd_count": 35,
+        "positions_ok": true,
+        "prefix_integer_separation": 7,
+        "state": 23,
+        "step": 56
+      },
+      "in_130_carrier": false,
+      "minimum": 31
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 14717211958691089015,
+        "side": "below",
+        "state": 35,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 20,
+        "step": 4
+      },
+      "in_130_carrier": false,
+      "minimum": 35
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 18081146120677623647,
+        "side": "below",
+        "state": 43,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 37,
+        "step": 5
+      },
+      "in_130_carrier": false,
+      "minimum": 43
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 19763113201670890963,
+        "side": "below",
+        "state": 47,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 53,
+        "odd_count": 34,
+        "positions_ok": true,
+        "prefix_integer_separation": 2,
+        "state": 46,
+        "step": 54
+      },
+      "in_130_carrier": false,
+      "minimum": 47
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 23127047363657425595,
+        "side": "below",
+        "state": 55,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 47,
+        "step": 5
+      },
+      "in_130_carrier": false,
+      "minimum": 55
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 24809014444650692911,
+        "side": "below",
+        "state": 59,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 6,
+        "odd_count": 4,
+        "positions_ok": true,
+        "prefix_integer_separation": 8,
+        "state": 38,
+        "step": 7
+      },
+      "in_130_carrier": false,
+      "minimum": 59
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 28172948606637227543,
+        "side": "below",
+        "state": 67,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 38,
+        "step": 4
+      },
+      "in_130_carrier": false,
+      "minimum": 67
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 29854915687630494859,
+        "side": "below",
+        "state": 71,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 50,
+        "odd_count": 32,
+        "positions_ok": true,
+        "prefix_integer_separation": 4,
+        "state": 61,
+        "step": 51
+      },
+      "in_130_carrier": false,
+      "minimum": 71
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 33218849849617029491,
+        "side": "below",
+        "state": 79,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 7,
+        "odd_count": 5,
+        "positions_ok": true,
+        "prefix_integer_separation": 1,
+        "state": 76,
+        "step": 8
+      },
+      "in_130_carrier": false,
+      "minimum": 79
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 34900816930610296807,
+        "side": "below",
+        "state": 83,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 47,
+        "step": 4
+      },
+      "in_130_carrier": false,
+      "minimum": 83
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 4052554603263162379,
+        "missing_odds": 39,
+        "odd_count": 2,
+        "remaining": 62,
+        "requested": 2250246915937743763,
+        "side": "below",
+        "state": 103,
+        "step": 3,
+        "upper": 43045282413525083575
+      },
+      "first_combined": 3,
+      "first_geometry": {
+        "next_odd_deadline": 44,
+        "odd_count": 28,
+        "positions_ok": true,
+        "prefix_integer_separation": 8,
+        "state": 61,
+        "step": 45
+      },
+      "in_130_carrier": true,
+      "minimum": 91
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 150094566577522385,
+        "missing_odds": 36,
+        "odd_count": 5,
+        "remaining": 59,
+        "requested": 129324220717551316,
+        "side": "below",
+        "state": 364,
+        "step": 6,
+        "upper": 4949138225211762974
+      },
+      "first_combined": 6,
+      "first_geometry": {
+        "next_odd_deadline": 7,
+        "odd_count": 5,
+        "positions_ok": true,
+        "prefix_integer_separation": 1,
+        "state": 91,
+        "step": 8
+      },
+      "in_130_carrier": true,
+      "minimum": 95
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 1350851442795085145,
+        "missing_odds": 38,
+        "odd_count": 3,
+        "remaining": 61,
+        "requested": 1102779356236861481,
+        "side": "below",
+        "state": 175,
+        "step": 4,
+        "upper": 20847215347926045743
+      },
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 41,
+        "odd_count": 26,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 61,
+        "step": 42
+      },
+      "in_130_carrier": true,
+      "minimum": 103
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 4052554603263162379,
+        "missing_odds": 39,
+        "odd_count": 2,
+        "remaining": 62,
+        "requested": 3091230456434377421,
+        "side": "below",
+        "state": 121,
+        "step": 3,
+        "upper": 43045282413525083575
+      },
+      "first_combined": 3,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 91,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 107
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 4052554603263162379,
+        "missing_odds": 39,
+        "odd_count": 2,
+        "remaining": 62,
+        "requested": 3511722226682694250,
+        "side": "below",
+        "state": 130,
+        "step": 3,
+        "upper": 43045282413525083575
+      },
+      "first_combined": 3,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 65,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 115
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 101,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 119
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 5559051976620931,
+        "missing_odds": 33,
+        "odd_count": 8,
+        "remaining": 53,
+        "requested": 4306889208223769,
+        "side": "below",
+        "state": 205,
+        "step": 12,
+        "upper": 70902620988853973
+      },
+      "first_combined": 12,
+      "first_geometry": {
+        "next_odd_deadline": 14,
+        "odd_count": 9,
+        "positions_ok": true,
+        "prefix_integer_separation": 9,
+        "state": 77,
+        "step": 15
+      },
+      "in_130_carrier": true,
+      "minimum": 127
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 74,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 131
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 118,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 139
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 7,
+      "first_geometry": {
+        "next_odd_deadline": 6,
+        "odd_count": 4,
+        "positions_ok": true,
+        "prefix_integer_separation": 8,
+        "state": 91,
+        "step": 7
+      },
+      "in_130_carrier": true,
+      "minimum": 143
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 128,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 151
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 16677164519797385,
+        "missing_odds": 34,
+        "odd_count": 7,
+        "remaining": 55,
+        "requested": 14284850250780994,
+        "side": "below",
+        "state": 334,
+        "step": 10,
+        "upper": 294728605088526938
+      },
+      "first_combined": 10,
+      "first_geometry": {
+        "next_odd_deadline": 39,
+        "odd_count": 25,
+        "positions_ok": true,
+        "prefix_integer_separation": 5,
+        "state": 122,
+        "step": 40
+      },
+      "in_130_carrier": true,
+      "minimum": 155
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 92,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 163
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 2541798719465,
+        "missing_odds": 26,
+        "odd_count": 15,
+        "remaining": 43,
+        "requested": 2290951762903,
+        "side": "below",
+        "state": 577,
+        "step": 22,
+        "upper": 53957376058430
+      },
+      "first_combined": 22,
+      "first_geometry": {
+        "next_odd_deadline": 28,
+        "odd_count": 18,
+        "positions_ok": true,
+        "prefix_integer_separation": 6,
+        "state": 122,
+        "step": 29
+      },
+      "in_130_carrier": true,
+      "minimum": 167
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 8,
+      "first_geometry": {
+        "next_odd_deadline": 7,
+        "odd_count": 5,
+        "positions_ok": true,
+        "prefix_integer_separation": 1,
+        "state": 167,
+        "step": 8
+      },
+      "in_130_carrier": true,
+      "minimum": 175
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 101,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 179
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 7,
+      "first_geometry": {
+        "next_odd_deadline": 6,
+        "odd_count": 4,
+        "positions_ok": true,
+        "prefix_integer_separation": 8,
+        "state": 119,
+        "step": 7
+      },
+      "in_130_carrier": true,
+      "minimum": 187
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 13,
+      "first_geometry": {
+        "next_odd_deadline": 12,
+        "odd_count": 8,
+        "positions_ok": true,
+        "prefix_integer_separation": 4,
+        "state": 154,
+        "step": 13
+      },
+      "in_130_carrier": true,
+      "minimum": 191
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 8,
+      "first_geometry": {
+        "next_odd_deadline": 7,
+        "odd_count": 5,
+        "positions_ok": true,
+        "prefix_integer_separation": 1,
+        "state": 190,
+        "step": 8
+      },
+      "in_130_carrier": true,
+      "minimum": 199
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 172,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 203
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 119,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 211
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 182,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 215
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 94134790219,
+        "missing_odds": 23,
+        "odd_count": 18,
+        "remaining": 37,
+        "requested": 52353505481,
+        "side": "below",
+        "state": 325,
+        "step": 28,
+        "upper": 757766745101
+      },
+      "first_combined": 28,
+      "first_geometry": {
+        "next_odd_deadline": 30,
+        "odd_count": 19,
+        "positions_ok": true,
+        "prefix_integer_separation": 11,
+        "state": 122,
+        "step": 31
+      },
+      "in_130_carrier": true,
+      "minimum": 223
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 128,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 227
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 199,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 235
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 20,
+      "first_geometry": {
+        "next_odd_deadline": 19,
+        "odd_count": 12,
+        "positions_ok": true,
+        "prefix_integer_separation": 12,
+        "state": 122,
+        "step": 20
+      },
+      "in_130_carrier": true,
+      "minimum": 239
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 209,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 247
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 847255055011,
+        "missing_odds": 25,
+        "odd_count": 16,
+        "remaining": 40,
+        "requested": 608620502801,
+        "side": "below",
+        "state": 325,
+        "step": 25,
+        "upper": 6532849854943
+      },
+      "first_combined": 25,
+      "first_geometry": {
+        "next_odd_deadline": 26,
+        "odd_count": 17,
+        "positions_ok": true,
+        "prefix_integer_separation": 1,
+        "state": 244,
+        "step": 27
+      },
+      "in_130_carrier": true,
+      "minimum": 251
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 146,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 259
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 7,
+      "first_geometry": {
+        "next_odd_deadline": 6,
+        "odd_count": 4,
+        "positions_ok": true,
+        "prefix_integer_separation": 8,
+        "state": 167,
+        "step": 7
+      },
+      "in_130_carrier": true,
+      "minimum": 263
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 7,
+      "first_geometry": {
+        "next_odd_deadline": 6,
+        "odd_count": 4,
+        "positions_ok": true,
+        "prefix_integer_separation": 8,
+        "state": 172,
+        "step": 7
+      },
+      "in_130_carrier": true,
+      "minimum": 271
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 155,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 275
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 24,
+      "first_geometry": {
+        "next_odd_deadline": 23,
+        "odd_count": 15,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 244,
+        "step": 24
+      },
+      "in_130_carrier": true,
+      "minimum": 283
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 10,
+      "first_geometry": {
+        "next_odd_deadline": 9,
+        "odd_count": 6,
+        "positions_ok": true,
+        "prefix_integer_separation": 6,
+        "state": 205,
+        "step": 10
+      },
+      "in_130_carrier": true,
+      "minimum": 287
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 8,
+      "first_geometry": {
+        "next_odd_deadline": 7,
+        "odd_count": 5,
+        "positions_ok": true,
+        "prefix_integer_separation": 1,
+        "state": 281,
+        "step": 8
+      },
+      "in_130_carrier": true,
+      "minimum": 295
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 253,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 299
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 173,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 307
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 263,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 311
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 21,
+      "first_geometry": {
+        "next_odd_deadline": 20,
+        "odd_count": 13,
+        "positions_ok": true,
+        "prefix_integer_separation": 5,
+        "state": 244,
+        "step": 21
+      },
+      "in_130_carrier": true,
+      "minimum": 319
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 182,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 323
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 280,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 331
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 8,
+      "first_geometry": {
+        "next_odd_deadline": 7,
+        "odd_count": 5,
+        "positions_ok": true,
+        "prefix_integer_separation": 1,
+        "state": 319,
+        "step": 8
+      },
+      "in_130_carrier": true,
+      "minimum": 335
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 290,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 343
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 10,
+      "first_geometry": {
+        "next_odd_deadline": 9,
+        "odd_count": 6,
+        "positions_ok": true,
+        "prefix_integer_separation": 6,
+        "state": 248,
+        "step": 10
+      },
+      "in_130_carrier": true,
+      "minimum": 347
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 200,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 355
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 16,
+      "first_geometry": {
+        "next_odd_deadline": 15,
+        "odd_count": 10,
+        "positions_ok": true,
+        "prefix_integer_separation": 2,
+        "state": 325,
+        "step": 16
+      },
+      "in_130_carrier": true,
+      "minimum": 359
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 10,
+      "first_geometry": {
+        "next_odd_deadline": 9,
+        "odd_count": 6,
+        "positions_ok": true,
+        "prefix_integer_separation": 6,
+        "state": 262,
+        "step": 10
+      },
+      "in_130_carrier": true,
+      "minimum": 367
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 209,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 371
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 8,
+      "first_geometry": {
+        "next_odd_deadline": 7,
+        "odd_count": 5,
+        "positions_ok": true,
+        "prefix_integer_separation": 1,
+        "state": 361,
+        "step": 8
+      },
+      "in_130_carrier": true,
+      "minimum": 379
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 12,
+      "first_geometry": {
+        "next_odd_deadline": 11,
+        "odd_count": 7,
+        "positions_ok": true,
+        "prefix_integer_separation": 11,
+        "state": 205,
+        "step": 12
+      },
+      "in_130_carrier": true,
+      "minimum": 383
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 7,
+      "first_geometry": {
+        "next_odd_deadline": 6,
+        "odd_count": 4,
+        "positions_ok": true,
+        "prefix_integer_separation": 8,
+        "state": 248,
+        "step": 7
+      },
+      "in_130_carrier": true,
+      "minimum": 391
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 334,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 395
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 227,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 403
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 344,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 407
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 15,
+      "first_geometry": {
+        "next_odd_deadline": 14,
+        "odd_count": 9,
+        "positions_ok": true,
+        "prefix_integer_separation": 9,
+        "state": 250,
+        "step": 15
+      },
+      "in_130_carrier": true,
+      "minimum": 415
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 236,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 419
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 361,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 427
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 8,
+      "first_geometry": {
+        "next_odd_deadline": 7,
+        "odd_count": 5,
+        "positions_ok": true,
+        "prefix_integer_separation": 1,
+        "state": 410,
+        "step": 8
+      },
+      "in_130_carrier": true,
+      "minimum": 431
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 371,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 439
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 7,
+      "first_geometry": {
+        "next_odd_deadline": 6,
+        "odd_count": 4,
+        "positions_ok": true,
+        "prefix_integer_separation": 8,
+        "state": 281,
+        "step": 7
+      },
+      "in_130_carrier": true,
+      "minimum": 443
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 254,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 451
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 8,
+      "first_geometry": {
+        "next_odd_deadline": 7,
+        "odd_count": 5,
+        "positions_ok": true,
+        "prefix_integer_separation": 1,
+        "state": 433,
+        "step": 8
+      },
+      "in_130_carrier": true,
+      "minimum": 455
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 12,
+      "first_geometry": {
+        "next_odd_deadline": 11,
+        "odd_count": 7,
+        "positions_ok": true,
+        "prefix_integer_separation": 11,
+        "state": 248,
+        "step": 12
+      },
+      "in_130_carrier": true,
+      "minimum": 463
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 263,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 467
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 8,
+      "first_geometry": {
+        "next_odd_deadline": 7,
+        "odd_count": 5,
+        "positions_ok": true,
+        "prefix_integer_separation": 1,
+        "state": 452,
+        "step": 8
+      },
+      "in_130_carrier": true,
+      "minimum": 475
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 16,
+      "first_geometry": {
+        "next_odd_deadline": 15,
+        "odd_count": 10,
+        "positions_ok": true,
+        "prefix_integer_separation": 2,
+        "state": 433,
+        "step": 16
+      },
+      "in_130_carrier": true,
+      "minimum": 479
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 20,
+      "first_geometry": {
+        "next_odd_deadline": 19,
+        "odd_count": 12,
+        "positions_ok": true,
+        "prefix_integer_separation": 12,
+        "state": 248,
+        "step": 20
+      },
+      "in_130_carrier": true,
+      "minimum": 487
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 415,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 491
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 281,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 499
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 425,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 503
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 18,
+      "first_geometry": {
+        "next_odd_deadline": 17,
+        "odd_count": 11,
+        "positions_ok": true,
+        "prefix_integer_separation": 7,
+        "state": 346,
+        "step": 18
+      },
+      "in_130_carrier": true,
+      "minimum": 511
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 290,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 515
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 442,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 523
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 7,
+      "first_geometry": {
+        "next_odd_deadline": 6,
+        "odd_count": 4,
+        "positions_ok": true,
+        "prefix_integer_separation": 8,
+        "state": 334,
+        "step": 7
+      },
+      "in_130_carrier": true,
+      "minimum": 527
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 452,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 535
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 13,
+      "first_geometry": {
+        "next_odd_deadline": 12,
+        "odd_count": 8,
+        "positions_ok": true,
+        "prefix_integer_separation": 4,
+        "state": 433,
+        "step": 13
+      },
+      "in_130_carrier": true,
+      "minimum": 539
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 308,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 547
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 8,
+      "first_geometry": {
+        "next_odd_deadline": 7,
+        "odd_count": 5,
+        "positions_ok": true,
+        "prefix_integer_separation": 1,
+        "state": 524,
+        "step": 8
+      },
+      "in_130_carrier": true,
+      "minimum": 551
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 16,
+      "first_geometry": {
+        "next_odd_deadline": 15,
+        "odd_count": 10,
+        "positions_ok": true,
+        "prefix_integer_separation": 2,
+        "state": 505,
+        "step": 16
+      },
+      "in_130_carrier": true,
+      "minimum": 559
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 317,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 563
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 7,
+      "first_geometry": {
+        "next_odd_deadline": 6,
+        "odd_count": 4,
+        "positions_ok": true,
+        "prefix_integer_separation": 8,
+        "state": 362,
+        "step": 7
+      },
+      "in_130_carrier": true,
+      "minimum": 571
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 10,
+      "first_geometry": {
+        "next_odd_deadline": 9,
+        "odd_count": 6,
+        "positions_ok": true,
+        "prefix_integer_separation": 6,
+        "state": 410,
+        "step": 10
+      },
+      "in_130_carrier": true,
+      "minimum": 575
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 10,
+      "first_geometry": {
+        "next_odd_deadline": 9,
+        "odd_count": 6,
+        "positions_ok": true,
+        "prefix_integer_separation": 6,
+        "state": 416,
+        "step": 10
+      },
+      "in_130_carrier": true,
+      "minimum": 583
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 496,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 587
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 335,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 595
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 506,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 599
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 8,
+      "first_geometry": {
+        "next_odd_deadline": 7,
+        "odd_count": 5,
+        "positions_ok": true,
+        "prefix_integer_separation": 1,
+        "state": 577,
+        "step": 8
+      },
+      "in_130_carrier": true,
+      "minimum": 607
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 344,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 611
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 523,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 619
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 13,
+      "first_geometry": {
+        "next_odd_deadline": 12,
+        "odd_count": 8,
+        "positions_ok": true,
+        "prefix_integer_separation": 4,
+        "state": 500,
+        "step": 13
+      },
+      "in_130_carrier": true,
+      "minimum": 623
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 533,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 631
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 8,
+      "first_geometry": {
+        "next_odd_deadline": 7,
+        "odd_count": 5,
+        "positions_ok": true,
+        "prefix_integer_separation": 1,
+        "state": 604,
+        "step": 8
+      },
+      "in_130_carrier": true,
+      "minimum": 635
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 362,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 643
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 7,
+      "first_geometry": {
+        "next_odd_deadline": 6,
+        "odd_count": 4,
+        "positions_ok": true,
+        "prefix_integer_separation": 8,
+        "state": 410,
+        "step": 7
+      },
+      "in_130_carrier": true,
+      "minimum": 647
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 7,
+      "first_geometry": {
+        "next_odd_deadline": 6,
+        "odd_count": 4,
+        "positions_ok": true,
+        "prefix_integer_separation": 8,
+        "state": 415,
+        "step": 7
+      },
+      "in_130_carrier": true,
+      "minimum": 655
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 371,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 659
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 24,
+      "first_geometry": {
+        "next_odd_deadline": 23,
+        "odd_count": 15,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 572,
+        "step": 24
+      },
+      "in_130_carrier": true,
+      "minimum": 667
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 31376865305,
+        "missing_odds": 22,
+        "odd_count": 19,
+        "remaining": 38,
+        "requested": 1460116979345,
+        "side": "above",
+        "state": 5831,
+        "step": 27,
+        "upper": 1452771370984
+      },
+      "first_combined": 27,
+      "first_geometry": {
+        "next_odd_deadline": 38,
+        "odd_count": 24,
+        "positions_ok": true,
+        "prefix_integer_separation": 12,
+        "state": 346,
+        "step": 39
+      },
+      "in_130_carrier": true,
+      "minimum": 671
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 13,
+      "first_geometry": {
+        "next_odd_deadline": 12,
+        "odd_count": 8,
+        "positions_ok": true,
+        "prefix_integer_separation": 4,
+        "state": 545,
+        "step": 13
+      },
+      "in_130_carrier": true,
+      "minimum": 679
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 577,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 683
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 389,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 691
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 587,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 695
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 22876524019505,
+        "missing_odds": 28,
+        "odd_count": 13,
+        "remaining": 50,
+        "requested": 7702971418490890,
+        "side": "above",
+        "state": 34262,
+        "step": 15,
+        "upper": 7475922081024736
+      },
+      "first_combined": 15,
+      "first_geometry": null,
+      "in_130_carrier": true,
+      "minimum": 703
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 398,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 707
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 604,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 715
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 13,
+      "first_geometry": {
+        "next_odd_deadline": 12,
+        "odd_count": 8,
+        "positions_ok": true,
+        "prefix_integer_separation": 4,
+        "state": 577,
+        "step": 13
+      },
+      "in_130_carrier": true,
+      "minimum": 719
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 614,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 727
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 8,
+      "first_geometry": {
+        "next_odd_deadline": 7,
+        "odd_count": 5,
+        "positions_ok": true,
+        "prefix_integer_separation": 1,
+        "state": 695,
+        "step": 8
+      },
+      "in_130_carrier": true,
+      "minimum": 731
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 416,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 739
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 22876524019505,
+        "missing_odds": 28,
+        "odd_count": 13,
+        "remaining": 47,
+        "requested": 958960819490335,
+        "side": "above",
+        "state": 4529,
+        "step": 18,
+        "upper": 934490260128092
+      },
+      "first_combined": 18,
+      "first_geometry": {
+        "next_odd_deadline": 23,
+        "odd_count": 15,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 637,
+        "step": 24
+      },
+      "in_130_carrier": true,
+      "minimum": 743
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 205890058352825,
+        "missing_odds": 30,
+        "odd_count": 11,
+        "remaining": 50,
+        "requested": 8191595809873141,
+        "side": "above",
+        "state": 4067,
+        "step": 15,
+        "upper": 8116472269763644
+      },
+      "first_combined": 15,
+      "first_geometry": {
+        "next_odd_deadline": 20,
+        "odd_count": 13,
+        "positions_ok": true,
+        "prefix_integer_separation": 5,
+        "state": 572,
+        "step": 21
+      },
+      "in_130_carrier": true,
+      "minimum": 751
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 425,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 755
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 20,
+      "first_geometry": {
+        "next_odd_deadline": 19,
+        "odd_count": 12,
+        "positions_ok": true,
+        "prefix_integer_separation": 12,
+        "state": 388,
+        "step": 20
+      },
+      "in_130_carrier": true,
+      "minimum": 763
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 1853015893884545,
+        "missing_odds": 32,
+        "odd_count": 9,
+        "remaining": 55,
+        "requested": 279803285714486614,
+        "side": "above",
+        "state": 14762,
+        "step": 10,
+        "upper": 276198403200008528
+      },
+      "first_combined": 10,
+      "first_geometry": {
+        "next_odd_deadline": 15,
+        "odd_count": 10,
+        "positions_ok": true,
+        "prefix_integer_separation": 2,
+        "state": 692,
+        "step": 16
+      },
+      "in_130_carrier": true,
+      "minimum": 767
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 7,
+      "first_geometry": {
+        "next_odd_deadline": 6,
+        "odd_count": 4,
+        "positions_ok": true,
+        "prefix_integer_separation": 8,
+        "state": 491,
+        "step": 7
+      },
+      "in_130_carrier": true,
+      "minimum": 775
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 658,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 779
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 443,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 787
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 668,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 791
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 13,
+      "first_geometry": {
+        "next_odd_deadline": 12,
+        "odd_count": 8,
+        "positions_ok": true,
+        "prefix_integer_separation": 4,
+        "state": 641,
+        "step": 13
+      },
+      "in_130_carrier": true,
+      "minimum": 799
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 452,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 803
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 685,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 811
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 10,
+      "first_geometry": {
+        "next_odd_deadline": 9,
+        "odd_count": 6,
+        "positions_ok": true,
+        "prefix_integer_separation": 6,
+        "state": 581,
+        "step": 10
+      },
+      "in_130_carrier": true,
+      "minimum": 815
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 5,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 695,
+        "step": 5
+      },
+      "in_130_carrier": true,
+      "minimum": 823
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 7,
+      "first_geometry": {
+        "next_odd_deadline": 6,
+        "odd_count": 4,
+        "positions_ok": true,
+        "prefix_integer_separation": 8,
+        "state": 524,
+        "step": 7
+      },
+      "in_130_carrier": true,
+      "minimum": 827
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 470,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 835
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 5559051976620931,
+        "missing_odds": 33,
+        "odd_count": 8,
+        "remaining": 54,
+        "requested": 143530243721361137,
+        "side": "above",
+        "state": 2693,
+        "step": 11,
+        "upper": 141805241977707946
+      },
+      "first_combined": 11,
+      "first_geometry": {
+        "next_odd_deadline": 14,
+        "odd_count": 9,
+        "positions_ok": true,
+        "prefix_integer_separation": 9,
+        "state": 505,
+        "step": 15
+      },
+      "in_130_carrier": true,
+      "minimum": 839
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 450283768452043891,
+        "missing_odds": 37,
+        "odd_count": 4,
+        "remaining": 61,
+        "requested": 20430504719838095348,
+        "side": "above",
+        "state": 4292,
+        "step": 4,
+        "upper": 20396931442035048380
+      },
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 7,
+        "odd_count": 5,
+        "positions_ok": true,
+        "prefix_integer_separation": 1,
+        "state": 805,
+        "step": 8
+      },
+      "in_130_carrier": true,
+      "minimum": 847
+    },
+    {
+      "first_canonical_envelope": null,
+      "first_combined": 4,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 479,
+        "step": 4
+      },
+      "in_130_carrier": true,
+      "minimum": 851
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 150094566577522385,
+        "missing_odds": 36,
+        "odd_count": 5,
+        "remaining": 59,
+        "requested": 4970707348641647006,
+        "side": "above",
+        "state": 3266,
+        "step": 6,
+        "upper": 4949138225211762974
+      },
+      "first_combined": 6,
+      "first_geometry": {
+        "next_odd_deadline": 15,
+        "odd_count": 10,
+        "positions_ok": true,
+        "prefix_integer_separation": 2,
+        "state": 776,
+        "step": 16
+      },
+      "in_130_carrier": true,
+      "minimum": 859
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 1350851442795085145,
+        "missing_odds": 38,
+        "odd_count": 3,
+        "remaining": 62,
+        "requested": 42152276886063821717,
+        "side": "above",
+        "state": 2915,
+        "step": 3,
+        "upper": 41694430695852091486
+      },
+      "first_combined": 3,
+      "first_geometry": {
+        "next_odd_deadline": 7,
+        "odd_count": 5,
+        "positions_ok": true,
+        "prefix_integer_separation": 1,
+        "state": 820,
+        "step": 8
+      },
+      "in_130_carrier": true,
+      "minimum": 863
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 366248331886283958059,
+        "side": "above",
+        "state": 871,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 34,
+        "odd_count": 22,
+        "positions_ok": true,
+        "prefix_integer_separation": 2,
+        "state": 797,
+        "step": 35
+      },
+      "in_130_carrier": false,
+      "minimum": 871
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 367930298967277225375,
+        "side": "above",
+        "state": 875,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 739,
+        "step": 5
+      },
+      "in_130_carrier": false,
+      "minimum": 875
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 371294233129263760007,
+        "side": "above",
+        "state": 883,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 497,
+        "step": 4
+      },
+      "in_130_carrier": false,
+      "minimum": 883
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 372976200210257027323,
+        "side": "above",
+        "state": 887,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 749,
+        "step": 5
+      },
+      "in_130_carrier": false,
+      "minimum": 887
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 376340134372243561955,
+        "side": "above",
+        "state": 895,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 23,
+        "odd_count": 15,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 767,
+        "step": 24
+      },
+      "in_130_carrier": false,
+      "minimum": 895
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 378022101453236829271,
+        "side": "above",
+        "state": 899,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 506,
+        "step": 4
+      },
+      "in_130_carrier": false,
+      "minimum": 899
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 381386035615223363903,
+        "side": "above",
+        "state": 907,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 766,
+        "step": 5
+      },
+      "in_130_carrier": false,
+      "minimum": 907
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 383068002696216631219,
+        "side": "above",
+        "state": 911,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 6,
+        "odd_count": 4,
+        "positions_ok": true,
+        "prefix_integer_separation": 8,
+        "state": 577,
+        "step": 7
+      },
+      "in_130_carrier": false,
+      "minimum": 911
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 386431936858203165851,
+        "side": "above",
+        "state": 919,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 776,
+        "step": 5
+      },
+      "in_130_carrier": false,
+      "minimum": 919
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 388113903939196433167,
+        "side": "above",
+        "state": 923,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 9,
+        "odd_count": 6,
+        "positions_ok": true,
+        "prefix_integer_separation": 6,
+        "state": 658,
+        "step": 10
+      },
+      "in_130_carrier": false,
+      "minimum": 923
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 391477838101182967799,
+        "side": "above",
+        "state": 931,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 524,
+        "step": 4
+      },
+      "in_130_carrier": false,
+      "minimum": 931
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 393159805182176235115,
+        "side": "above",
+        "state": 935,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 11,
+        "odd_count": 7,
+        "positions_ok": true,
+        "prefix_integer_separation": 11,
+        "state": 500,
+        "step": 12
+      },
+      "in_130_carrier": false,
+      "minimum": 935
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 396523739344162769747,
+        "side": "above",
+        "state": 943,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 7,
+        "odd_count": 5,
+        "positions_ok": true,
+        "prefix_integer_separation": 1,
+        "state": 896,
+        "step": 8
+      },
+      "in_130_carrier": false,
+      "minimum": 943
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 398205706425156037063,
+        "side": "above",
+        "state": 947,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 533,
+        "step": 4
+      },
+      "in_130_carrier": false,
+      "minimum": 947
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 401569640587142571695,
+        "side": "above",
+        "state": 955,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 6,
+        "odd_count": 4,
+        "positions_ok": true,
+        "prefix_integer_separation": 8,
+        "state": 605,
+        "step": 7
+      },
+      "in_130_carrier": false,
+      "minimum": 955
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 403251607668135839011,
+        "side": "above",
+        "state": 959,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 20,
+        "odd_count": 13,
+        "positions_ok": true,
+        "prefix_integer_separation": 5,
+        "state": 730,
+        "step": 21
+      },
+      "in_130_carrier": false,
+      "minimum": 959
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 406615541830122373643,
+        "side": "above",
+        "state": 967,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 7,
+        "odd_count": 5,
+        "positions_ok": true,
+        "prefix_integer_separation": 1,
+        "state": 919,
+        "step": 8
+      },
+      "in_130_carrier": false,
+      "minimum": 967
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 408297508911115640959,
+        "side": "above",
+        "state": 971,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 820,
+        "step": 5
+      },
+      "in_130_carrier": false,
+      "minimum": 971
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 411661443073102175591,
+        "side": "above",
+        "state": 979,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 551,
+        "step": 4
+      },
+      "in_130_carrier": false,
+      "minimum": 979
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 413343410154095442907,
+        "side": "above",
+        "state": 983,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 830,
+        "step": 5
+      },
+      "in_130_carrier": false,
+      "minimum": 983
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 416707344316081977539,
+        "side": "above",
+        "state": 991,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 25,
+        "odd_count": 16,
+        "positions_ok": true,
+        "prefix_integer_separation": 8,
+        "state": 637,
+        "step": 26
+      },
+      "in_130_carrier": false,
+      "minimum": 991
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 418389311397075244855,
+        "side": "above",
+        "state": 995,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 560,
+        "step": 4
+      },
+      "in_130_carrier": false,
+      "minimum": 995
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 421753245559061779487,
+        "side": "above",
+        "state": 1003,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 847,
+        "step": 5
+      },
+      "in_130_carrier": false,
+      "minimum": 1003
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 423435212640055046803,
+        "side": "above",
+        "state": 1007,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 20,
+        "odd_count": 13,
+        "positions_ok": true,
+        "prefix_integer_separation": 5,
+        "state": 767,
+        "step": 21
+      },
+      "in_130_carrier": false,
+      "minimum": 1007
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 426799146802041581435,
+        "side": "above",
+        "state": 1015,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 857,
+        "step": 5
+      },
+      "in_130_carrier": false,
+      "minimum": 1015
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 428481113883034848751,
+        "side": "above",
+        "state": 1019,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 11,
+        "odd_count": 7,
+        "positions_ok": true,
+        "prefix_integer_separation": 11,
+        "state": 545,
+        "step": 12
+      },
+      "in_130_carrier": false,
+      "minimum": 1019
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 431845048045021383383,
+        "side": "above",
+        "state": 1027,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 578,
+        "step": 4
+      },
+      "in_130_carrier": false,
+      "minimum": 1027
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 433527015126014650699,
+        "side": "above",
+        "state": 1031,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 6,
+        "odd_count": 4,
+        "positions_ok": true,
+        "prefix_integer_separation": 8,
+        "state": 653,
+        "step": 7
+      },
+      "in_130_carrier": false,
+      "minimum": 1031
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 436890949288001185331,
+        "side": "above",
+        "state": 1039,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 6,
+        "odd_count": 4,
+        "positions_ok": true,
+        "prefix_integer_separation": 8,
+        "state": 658,
+        "step": 7
+      },
+      "in_130_carrier": false,
+      "minimum": 1039
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 438572916368994452647,
+        "side": "above",
+        "state": 1043,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 587,
+        "step": 4
+      },
+      "in_130_carrier": false,
+      "minimum": 1043
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 441936850530980987279,
+        "side": "above",
+        "state": 1051,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 23,
+        "odd_count": 15,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 901,
+        "step": 24
+      },
+      "in_130_carrier": false,
+      "minimum": 1051
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 443618817611974254595,
+        "side": "above",
+        "state": 1055,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": null,
+      "in_130_carrier": false,
+      "minimum": 1055
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 446982751773960789227,
+        "side": "above",
+        "state": 1063,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 7,
+        "odd_count": 5,
+        "positions_ok": true,
+        "prefix_integer_separation": 1,
+        "state": 1010,
+        "step": 8
+      },
+      "in_130_carrier": false,
+      "minimum": 1063
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 448664718854954056543,
+        "side": "above",
+        "state": 1067,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 901,
+        "step": 5
+      },
+      "in_130_carrier": false,
+      "minimum": 1067
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 452028653016940591175,
+        "side": "above",
+        "state": 1075,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 605,
+        "step": 4
+      },
+      "in_130_carrier": false,
+      "minimum": 1075
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 453710620097933858491,
+        "side": "above",
+        "state": 1079,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 911,
+        "step": 5
+      },
+      "in_130_carrier": false,
+      "minimum": 1079
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 457074554259920393123,
+        "side": "above",
+        "state": 1087,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 11,
+        "odd_count": 7,
+        "positions_ok": true,
+        "prefix_integer_separation": 11,
+        "state": 581,
+        "step": 12
+      },
+      "in_130_carrier": false,
+      "minimum": 1087
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 458756521340913660439,
+        "side": "above",
+        "state": 1091,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 614,
+        "step": 4
+      },
+      "in_130_carrier": false,
+      "minimum": 1091
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 462120455502900195071,
+        "side": "above",
+        "state": 1099,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 928,
+        "step": 5
+      },
+      "in_130_carrier": false,
+      "minimum": 1099
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 463802422583893462387,
+        "side": "above",
+        "state": 1103,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 7,
+        "odd_count": 5,
+        "positions_ok": true,
+        "prefix_integer_separation": 1,
+        "state": 1048,
+        "step": 8
+      },
+      "in_130_carrier": false,
+      "minimum": 1103
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 467166356745879997019,
+        "side": "above",
+        "state": 1111,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 4,
+        "odd_count": 3,
+        "positions_ok": true,
+        "prefix_integer_separation": 3,
+        "state": 938,
+        "step": 5
+      },
+      "in_130_carrier": false,
+      "minimum": 1111
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 468848323826873264335,
+        "side": "above",
+        "state": 1115,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 22,
+        "odd_count": 14,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 637,
+        "step": 23
+      },
+      "in_130_carrier": false,
+      "minimum": 1115
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 472212257988859798967,
+        "side": "above",
+        "state": 1123,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 632,
+        "step": 4
+      },
+      "in_130_carrier": false,
+      "minimum": 1123
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 473894225069853066283,
+        "side": "above",
+        "state": 1127,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 19,
+        "odd_count": 12,
+        "positions_ok": true,
+        "prefix_integer_separation": 12,
+        "state": 572,
+        "step": 20
+      },
+      "in_130_carrier": false,
+      "minimum": 1127
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 477258159231839600915,
+        "side": "above",
+        "state": 1135,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 12,
+        "odd_count": 8,
+        "positions_ok": true,
+        "prefix_integer_separation": 4,
+        "state": 910,
+        "step": 13
+      },
+      "in_130_carrier": false,
+      "minimum": 1135
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 478940126312832868231,
+        "side": "above",
+        "state": 1139,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 3,
+        "odd_count": 2,
+        "positions_ok": true,
+        "prefix_integer_separation": 10,
+        "state": 641,
+        "step": 4
+      },
+      "in_130_carrier": false,
+      "minimum": 1139
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 482304060474819402863,
+        "side": "above",
+        "state": 1147,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 7,
+        "odd_count": 5,
+        "positions_ok": true,
+        "prefix_integer_separation": 1,
+        "state": 1090,
+        "step": 8
+      },
+      "in_130_carrier": false,
+      "minimum": 1147
+    },
+    {
+      "first_canonical_envelope": {
+        "lower": 36472994178147530851,
+        "missing_odds": 41,
+        "odd_count": 0,
+        "remaining": 65,
+        "requested": 483986027555812670179,
+        "side": "above",
+        "state": 1151,
+        "step": 0,
+        "upper": 364625035073295549935
+      },
+      "first_combined": 0,
+      "first_geometry": {
+        "next_odd_deadline": 14,
+        "odd_count": 9,
+        "positions_ok": true,
+        "prefix_integer_separation": 9,
+        "state": 692,
+        "step": 15
+      },
+      "in_130_carrier": false,
+      "minimum": 1151
+    }
+  ],
+  "summary": {
+    "canonical_envelope_histogram": {
+      "0": 62,
+      "3": 4,
+      "4": 2,
+      "6": 2,
+      "10": 2,
+      "11": 1,
+      "12": 1,
+      "15": 2,
+      "18": 1,
+      "22": 1,
+      "25": 1,
+      "27": 1,
+      "28": 1
+    },
+    "canonical_envelope_hits": 81,
+    "combined_histogram": {
+      "0": 62,
+      "3": 4,
+      "4": 33,
+      "5": 31,
+      "6": 2,
+      "7": 12,
+      "8": 12,
+      "10": 8,
+      "11": 1,
+      "12": 3,
+      "13": 6,
+      "15": 3,
+      "16": 3,
+      "18": 2,
+      "20": 3,
+      "21": 1,
+      "22": 1,
+      "24": 2,
+      "25": 1,
+      "27": 1,
+      "28": 1
+    },
+    "combined_hits": 192,
+    "combined_latest": 28,
+    "combined_latest_starts": [
+      223
+    ],
+    "combined_nonfiring": [],
+    "descent_rule_count": 68,
+    "descent_rule_coverage": 190,
+    "geometry_hits": 190,
+    "multi_start_coverage": 135,
+    "multi_start_rule_count": 13,
+    "narrow_carrier_size": 130,
+    "peer_source_blob": "f24abdb42fca7d802a8db19aff9706c5b8713e52",
+    "rho_mechanical": 364625035073295549935,
+    "rules_by_length": {
+      "4": 1,
+      "5": 2,
+      "7": 3,
+      "8": 7,
+      "10": 7,
+      "12": 5,
+      "13": 7,
+      "15": 4,
+      "16": 5,
+      "18": 1,
+      "20": 4,
+      "21": 4,
+      "23": 1,
+      "24": 5,
+      "26": 1,
+      "27": 1,
+      "29": 1,
+      "31": 1,
+      "35": 1,
+      "39": 1,
+      "40": 1,
+      "42": 1,
+      "45": 1,
+      "51": 1,
+      "54": 1,
+      "56": 1
+    },
+    "scope": "192 saved traces; no new trajectories",
+    "singleton_rule_count": 55,
+    "status": "complete",
+    "trace_sha256": "1b49edac9e47d060be872e53e4ebaa696a97c238f401d011b1892a17e63df578"
+  }
+}
