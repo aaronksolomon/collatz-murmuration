@@ -1,0 +1,8 @@
+0.016317s exact parameters and 6596 scalar count checks passed; window [605,1324858]
+0.140790s h=0: root 45191.320006951992, sharp gap 27.450205462416, integer even cap 26
+0.269098s h=1: root 141972.671614087656, sharp gap 94.580654509122, integer even cap 94
+0.385472s h=2: root 238749.798409613211, sharp gap 170.163841794478, integer even cap 170
+0.505761s h=3: root 335522.700577955024, sharp gap 254.199767462522, integer even cap 254
+0.619000s h=4: root 432291.378303531412, sharp gap 346.688431673399, integer even cap 346
+0.619575s head shared by [0, 1, 2, 3, 4]: first empty depth 21, native shadows [941051]
+0.619832s PASS: 52280 rational updates; 64 native transitions; no census
