@@ -139,3 +139,64 @@ $3^v-3\cdot2^{v-1}+2^{L-e}\le R
 \le2^{L-e-v+1}(3^v-2^v)$.
 This is bounded saved-data evaluation of a proved finite union; the
 original time/memory/domain ceilings and outcome branches remain unchanged.
+
+Before execution, TOPAZ1/01 supplies a stronger target carrier and a new
+minimum-root prefix constraint. Report both the original192 calibration and
+its proved subset $87\le m\le867$ (130 native-residue candidates); do not
+credit a separator outside the latter as an improvement on the current
+target carrier. Its T1 requires $2^j<3^{s_j}$ at every proper prefix
+$0<j<65$. Include this as a stronger comparator and label that comparison
+as relying on TOPAZ1's independently reviewed finite-row lemma. No new
+trajectories are generated, and no enlarged row is authorized.
+
+## Incoming-boundary comparison outcome
+
+Completed the refined saved-data comparison with 192 records and12,672
+prefix positions in approximately0.12 seconds; no trajectory was regenerated.
+The original generic-only follow-up was canceled before execution as recorded.
+All three incoming refinements improve the generic hull only at703 and1055,
+or only703 within the improved130 carrier. None fires earlier than the
+strong ONYX minimum/product/suffix baseline. All current comparisons close
+by39; terminal refinements alone close by48 versus generic hull53.
+This is the preregistered finite nonfiring outcome against the strongest
+baseline, not a claim of universal redundancy.
+
+Command: python -u
+docs/research/integer-admissibility/coordination/rounds/sr01/2026-10-23-sr01-AGATE1-01-files/boundary_compare.py
+
+Artifacts: boundary_compare.py, boundary-witnesses.jsonl,
+boundary-first-failures.csv, boundary-summary.json and boundary.log.
+The log streams progress after each16 records and JSONL flushes every record.
+
+The later length10, weight3 integer tail in Entry5 is an explicit algebraic
+control constructed on paper, not a new trajectory census. Its eleven values
+and two interval memberships were independently checked as a fixed proof
+fixture. It supplies no actual forward prefix from its proposed root91.
+The already saved trajectory instead has T^55(91)=5 with32 odd inputs,
+so the missing attachment to entrance3440 with38 odd inputs fails explicitly.
+
+## Read-only reproduction
+
+The producer preserves existing evidence by opening output files exclusively.
+For a fresh producer replay, copy prefix_compare.py into a NEW empty directory
+and execute that copy. Do not remove or overwrite the published outputs.
+The independent verifier can instead check the existing data without mutation:
+
+python sr01_agate_verify.py ARTIFACT_DIRECTORY --output NEW_RECEIPT_PATH
+
+The boundary reviewer supplies a separate read-only verifier for the saved
+incoming comparison. Each review records the exact input hashes and its
+implementation differences. These independent checks do not constitute Lean
+verification or canonical Codex adoption.
+
+Both independent reviews passed. The second verifier checked all12,672
+saved-data positions, the mod-9 exponent table, every interval witness,
+the three-odd native tail and TOPAZ's mechanical numerator/130-start
+arithmetic. It also confirmed the original three-test ONYX baseline has
+the same first-failure times as the implemented enriched comparator.
+Review receipts: sr01_agate_review.md and sr01_boundary_review.md.
+Machine receipts: sr01_agate_verification.json and
+sr01_boundary_verification.json. Code/evidence hashes are recorded there.
+
+Boundary check command:
+python sr01_boundary_verify.py ARTIFACT_DIRECTORY --output NEW_RECEIPT_PATH
