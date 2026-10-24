@@ -106,3 +106,25 @@ a new source census, CF panel or root/word search; their mathematical
 scope and independent delta review are recorded in the owned work.
 
 
+## Saved-data cell recombination — fixed formula before execution
+
+Command: `python -u recombine_cells.py`, in this matching artifact directory.
+The input is the existing 480-row certificate, SHA-256
+`31a7a7b6f55c49d2e3a2d0cb086e66c803dfe95f3a8bc2b4bbdce01625bb4919`.
+Only its already reviewed `greedy_upper` fields are read. For each of the
+same sixteen lengths, sum the ten height charges with coefficients
+53 for AA and 38 each for AB/BA, and weights `2**(-h)` represented as exact
+fractions. Remove BA only at selected20 using its existing independent
+certificate. Evaluate the resulting original-weight lower and the four
+unchanged all-length case formulas from Entry5. Output:
+`cell-recombination.json`, containing all exact rational values.
+
+This is a finite saved-data formula evaluation, not a new research panel.
+It has no network, word/source/phase/root enumeration or CF calculation;
+the bound is 480 saved records, 60 seconds and 256 MiB. A positive margin
+will be offered for a separate delta receipt. A nonpositive margin or
+input/hash mismatch will be preserved and will not enlarge the domain.
+The preceding accepted results remain unchanged unless an actual shared
+premise error is identified.
+
+
