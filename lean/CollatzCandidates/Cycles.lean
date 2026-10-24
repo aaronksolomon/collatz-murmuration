@@ -750,6 +750,288 @@ theorem RawCycle.exists_nontrivial_strip_of_one_root
   exact ⟨c, hgt, hlo, hhi, hbalance⟩
 
 
+
+/-!
+## CC binary parity paths to chronological positive odd-step words
+
+A binary source path uses the actual accelerated CC branches
+  T₀(x)=x/2, T₁(x)=(3*x+1)/2.
+There are no pre-assumed parity fields: the integer branch equations force
+the indicated parity. All states and both endpoints belong to the SAME path.
+A selected odd cut is explicitly required; no least-period assertion is hidden
+in the carrier or claimed by the conversion.
+-/
+
+/-- Actual chronological binary CC branch itinerary with signed integer
+vertices, using false for the even branch and true for the odd branch. -/
+inductive BinaryPath : List Bool → ℤ → ℤ → Prop
+  | nil (x : ℤ) : BinaryPath [] x x
+  | even {bits : List Bool} {x y z : ℤ}
+      (step : (2 : ℤ) * y = x) (rest : BinaryPath bits y z) :
+      BinaryPath (false :: bits) x z
+  | odd {bits : List Bool} {x y z : ℤ}
+      (step : (2 : ℤ) * y = 3 * x + 1) (rest : BinaryPath bits y z) :
+      BinaryPath (true :: bits) x z
+
+/-- Literal splitting preserves the physical state at the binary cut. -/
+theorem BinaryPath.split {a b : List Bool} {x z : ℤ}
+    (h : BinaryPath (a ++ b) x z) :
+    ∃ y : ℤ, BinaryPath a x y ∧ BinaryPath b y z := by
+  induction a generalizing x with
+  | nil =>
+      exact ⟨x, BinaryPath.nil x, by simpa using h⟩
+  | cons bit a ih =>
+      cases bit with
+      | false =>
+          cases h with
+          | @even _ _ y _ first rest =>
+              obtain ⟨m, hp, hq⟩ := ih rest
+              exact ⟨m, BinaryPath.even first hp, hq⟩
+      | true =>
+          cases h with
+          | @odd _ _ y _ first rest =>
+              obtain ⟨m, hp, hq⟩ := ih rest
+              exact ⟨m, BinaryPath.odd first hp, hq⟩
+
+/-- The binary word of one odd-to-odd jump: one accelerated odd branch,
+followed by e-1 accelerated even branches. Only e>0 has the stated length. -/
+def binaryBlock (e : ℕ) : List Bool :=
+  true :: List.replicate (e - 1) false
+
+/-- One binary parity itinerary for an entire chronological exponent word. -/
+def expandBinary : ExponentWord → List Bool
+  | [] => []
+  | e :: es => binaryBlock e ++ expandBinary es
+
+/-- After a chosen odd bit, accumulate zeros in the current exponent and
+start a new positive exponent whenever the next odd bit is encountered. -/
+def decodeAfterOdd : List Bool → ℕ → ExponentWord
+  | [], e => [e]
+  | false :: bs, e => decodeAfterOdd bs (e + 1)
+  | true :: bs, e => e :: decodeAfterOdd bs 1
+
+theorem binaryBlock_succ (e : ℕ) (he : 0 < e) :
+    binaryBlock (e + 1) = binaryBlock e ++ [false] := by
+  cases e with
+  | zero => omega
+  | succ k =>
+      change true :: List.replicate (k + 1) false =
+        (true :: List.replicate k false) ++ [false]
+      simp [List.replicate_add]
+
+theorem decodeAfterOdd_nonempty (bs : List Bool) :
+    ∀ e : ℕ, decodeAfterOdd bs e ≠ [] := by
+  induction bs with
+  | nil =>
+      intro e
+      simp [decodeAfterOdd]
+  | cons bit bs ih =>
+      intro e
+      cases bit with
+      | false => exact ih (e + 1)
+      | true => simp [decodeAfterOdd]
+
+theorem decodeAfterOdd_positive (bs : List Bool) :
+    ∀ e : ℕ, 0 < e → ∀ a ∈ decodeAfterOdd bs e, 0 < a := by
+  induction bs with
+  | nil =>
+      intro e he a ha
+      simp only [decodeAfterOdd, List.mem_singleton] at ha
+      subst a
+      exact he
+  | cons bit bs ih =>
+      intro e he a ha
+      cases bit with
+      | false =>
+          exact ih (e + 1) (by omega) a (by simpa [decodeAfterOdd] using ha)
+      | true =>
+          simp only [decodeAfterOdd, List.mem_cons] at ha
+          rcases ha with ha | ha
+          · simpa [ha] using he
+          · exact ih 1 (by decide) a ha
+
+/-- Every arbitrary binary suffix after a selected odd first bit has an
+EXACT positive-letter encoding, without a pre-imposed block-shape guard. -/
+theorem decodeAfterOdd_expand (bs : List Bool) :
+    ∀ e : ℕ, 0 < e →
+      expandBinary (decodeAfterOdd bs e) = binaryBlock e ++ bs := by
+  induction bs with
+  | nil =>
+      intro e he
+      simp [decodeAfterOdd, expandBinary]
+  | cons bit bs ih =>
+      intro e he
+      cases bit with
+      | false =>
+          change expandBinary (decodeAfterOdd bs (e + 1)) =
+            binaryBlock e ++ (false :: bs)
+          rw [ih (e + 1) (by omega), binaryBlock_succ e he]
+          simp [List.append_assoc]
+      | true =>
+          change binaryBlock e ++ expandBinary (decodeAfterOdd bs 1) =
+            binaryBlock e ++ (true :: bs)
+          rw [ih 1 (by decide)]
+          simp [binaryBlock]
+
+theorem binaryBlock_length (e : ℕ) (he : 0 < e) :
+    (binaryBlock e).length = e := by
+  simp only [binaryBlock, List.length_cons, List.length_replicate]
+  omega
+
+/-- Original binary length n equals sum of compressed exponents E(w). -/
+theorem expandBinary_length (w : ExponentWord) :
+    (∀ e ∈ w, 0 < e) →
+      (expandBinary w).length = totalExponent w := by
+  induction w with
+  | nil =>
+      intro _
+      rfl
+  | cons e es ih =>
+      intro hp
+      have he : 0 < e := hp e (by simp)
+      have ht : ∀ a ∈ es, 0 < a := by
+        intro a ha
+        exact hp a (by simp [ha])
+      change (binaryBlock e ++ expandBinary es).length =
+        e + totalExponent es
+      rw [List.length_append, binaryBlock_length e he, ih ht]
+
+theorem binaryBlock_count_ones (e : ℕ) :
+    (binaryBlock e).count true = 1 := by
+  simp [binaryBlock]
+
+/-- Original binary one-count equals number of chronological odd steps. -/
+theorem expandBinary_count_ones (w : ExponentWord) :
+    (expandBinary w).count true = w.length := by
+  induction w with
+  | nil => rfl
+  | cons e es ih =>
+      simp [expandBinary, List.count_append, binaryBlock_count_ones, ih]
+
+/-- A string of k accelerated even branches is EXACTLY multiplication
+by 2^k between its actual endpoints, with no rational re-selection. -/
+theorem BinaryPath.zeros_power (k : ℕ) :
+    ∀ {x z : ℤ}, BinaryPath (List.replicate k false) x z →
+      (2 : ℤ) ^ k * z = x := by
+  induction k with
+  | zero =>
+      intro x z h
+      cases h with
+      | nil _ => simp
+  | succ k ih =>
+      intro x z h
+      change BinaryPath (false :: List.replicate k false) x z at h
+      cases h with
+      | @even _ _ m _ first rest =>
+          have hp := ih rest
+          calc
+            (2 : ℤ) ^ (k + 1) * z =
+                2 * ((2 : ℤ) ^ k * z) := by rw [pow_succ]; ring
+            _ = 2 * m := by rw [hp]
+            _ = x := first
+
+/-- The physical binary block from a chosen odd phase gives precisely
+the corresponding raw recurrence, with the SAME start and end vertices. -/
+theorem BinaryPath.one_block {e : ℕ} {x z : ℤ}
+    (he : 0 < e)
+    (h : BinaryPath (binaryBlock e) x z) :
+    (2 : ℤ) ^ e * z = 3 * x + 1 := by
+  have h' : BinaryPath (true :: List.replicate (e - 1) false) x z := h
+  cases h' with
+  | @odd _ _ m _ first rest =>
+      have hz := BinaryPath.zeros_power (e - 1) rest
+      have hpow : e = (e - 1) + 1 := by omega
+      calc
+        (2 : ℤ) ^ e * z = 2 * ((2 : ℤ) ^ (e - 1) * z) := by
+          rw [hpow, pow_succ]
+          ring
+        _ = 2 * m := by rw [hz]
+        _ = 3 * x + 1 := first
+
+/-- Compression of an ACTUAL binary path into odd-to-odd recurrence preserves
+both physical endpoints, every intervening vertex at the source splitting,
+the literal chronological order and each prescribed positive exponent.
+No integrality is obtained by choosing a different quotient root. -/
+theorem BinaryPath.toRaw {w : ExponentWord} {x z : ℤ}
+    (hpositive : ∀ e ∈ w, 0 < e)
+    (h : BinaryPath (expandBinary w) x z) :
+    Path w x z := by
+  induction w generalizing x with
+  | nil =>
+      cases h with
+      | nil _ => exact Path.nil x
+  | cons e es ih =>
+      have hsplit :
+          BinaryPath (binaryBlock e ++ expandBinary es) x z := h
+      obtain ⟨m, hfirst, hrest⟩ := BinaryPath.split hsplit
+      have he : 0 < e := hpositive e (by simp)
+      have htail : ∀ a ∈ es, 0 < a := by
+        intro a ha
+        exact hpositive a (by simp [ha])
+      exact Path.cons (BinaryPath.one_block he hfirst)
+        (ih htail hrest)
+
+/-- The original CC binary carrier: genuine integer branch itinerary.
+Neither positivity nor least-period is silently inserted as a field. -/
+structure BinaryCycle (bits : List Bool) where
+  root : ℤ
+  path : BinaryPath bits root root
+
+/-- Starting at any chosen ODD bit of an original binary cycle, compress
+ALL of its bits (not a subset) and obtain an actual RawCycle with precisely
+the original root and the original closed physical path. The output certifies
+n=sum exponents and u=one-count. Printed length need not be least period. -/
+theorem BinaryCycle.toRaw_of_odd_start {bs : List Bool}
+    (c : BinaryCycle (true :: bs)) :
+    ∃ (w : ExponentWord) (d : RawCycle w),
+      w ≠ [] ∧
+      (∀ e ∈ w, 0 < e) ∧
+      expandBinary w = true :: bs ∧
+      totalExponent w = (true :: bs).length ∧
+      w.length = (true :: bs).count true ∧
+      d.root = c.root := by
+  let w : ExponentWord := decodeAfterOdd bs 1
+  have hw : w ≠ [] := decodeAfterOdd_nonempty bs 1
+  have hpos : ∀ e ∈ w, 0 < e :=
+    decodeAfterOdd_positive bs 1 (by decide)
+  have hex : expandBinary w = true :: bs := by
+    simpa [binaryBlock] using
+      (decodeAfterOdd_expand bs 1 (by decide))
+  have hb : BinaryPath (expandBinary w) c.root c.root := by
+    rw [hex]
+    exact c.path
+  let d : RawCycle w := ⟨c.root, BinaryPath.toRaw hpos hb⟩
+  refine ⟨w, d, hw, hpos, hex, ?_, ?_, rfl⟩
+  · rw [← hex]
+    exact (expandBinary_length w hpos).symm
+  · rw [← hex]
+    exact (expandBinary_count_ones w).symm
+
+/-- A nontrivial positive source odd root (root>1) is sufficient for the
+EXISTING physical strict strip. Neither a mere long printed word nor a
+repeated trivial orbit counts as a nontrivial positive cycle. -/
+theorem BinaryCycle.toNontrivialRaw_of_odd_start {bs : List Bool}
+    (c : BinaryCycle (true :: bs)) (hroot : 1 < c.root) :
+    ∃ (w : ExponentWord) (d : RawCycle w),
+      w ≠ [] ∧
+      (∀ e ∈ w, 0 < e) ∧
+      expandBinary w = true :: bs ∧
+      totalExponent w = (true :: bs).length ∧
+      w.length = (true :: bs).count true ∧
+      d.root = c.root ∧
+      1 < d.root ∧ 0 < determinant w ∧
+      w.length < totalExponent w ∧
+      totalExponent w < 2 * w.length := by
+  obtain ⟨w, d, hw, hpos, hex, hlen, hcount, hsame⟩ :=
+    c.toRaw_of_odd_start
+  have hdroot : 1 < d.root := by rw [hsame]; exact hroot
+  have hD : 0 < determinant w :=
+    d.det_positive_of_positive_root hw (by omega)
+  obtain ⟨hlo, hhi⟩ := d.strict_strip_of_root_gt_one hw hdroot
+  exact ⟨w, d, hw, hpos, hex, hlen, hcount, hsame,
+    hdroot, hD, hlo, hhi⟩
+
+
 end Cycles
 end CollatzCandidates
 
@@ -777,3 +1059,14 @@ end CollatzCandidates
 #print axioms CollatzCandidates.Cycles.RawCycle.two_pow_lt_four_pow
 #print axioms CollatzCandidates.Cycles.RawCycle.strict_strip_of_root_gt_one
 #print axioms CollatzCandidates.Cycles.RawCycle.exists_nontrivial_strip_of_one_root
+
+/-! LCYCLE2 binary-source adapter candidate principal axiom requests. -/
+#print axioms CollatzCandidates.Cycles.BinaryPath.split
+#print axioms CollatzCandidates.Cycles.decodeAfterOdd_expand
+#print axioms CollatzCandidates.Cycles.expandBinary_length
+#print axioms CollatzCandidates.Cycles.expandBinary_count_ones
+#print axioms CollatzCandidates.Cycles.BinaryPath.zeros_power
+#print axioms CollatzCandidates.Cycles.BinaryPath.one_block
+#print axioms CollatzCandidates.Cycles.BinaryPath.toRaw
+#print axioms CollatzCandidates.Cycles.BinaryCycle.toRaw_of_odd_start
+#print axioms CollatzCandidates.Cycles.BinaryCycle.toNontrivialRaw_of_odd_start
