@@ -1,0 +1,171 @@
+{
+  "status": "complete",
+  "operation": "saved reviewed greedy_upper counts and exact rational substitution",
+  "source_blob": "e956247f52da9173b2274ee3d3bdd03eb3f10fd0",
+  "source_line_range": [
+    181,
+    240
+  ],
+  "source_subset_sha256": "3f05d6fae7a93410ce1aed811e1f2d58eab0a8a414f7666211c3fc500089f08b",
+  "reviewed_pine_work_blob": "8c127184786852a5bad727102635c1bc41a1b95d",
+  "cell_multiplicity_source_blob": "7a71a7c90c2973d10769afacb71fe3ffbb05c642",
+  "saved_rows_read": 60,
+  "new_word_or_cf_enumerations": 0,
+  "alpha_exact": "19383245667680019896796723/19342813113834066795298816",
+  "kappa_exact": "15388135536315050521536547735510157407258011933452085909745850099286249740785090636263407993580528732886867647980204617184837715828350051091626056458475703185492828102890251/1932268761508629172347675945465993672149463664853217499328617625725759571144780212268096883290961288981231808015751088588682539330521493827871454336733540374348490407411712",
+  "lengths": [
+    {
+      "ell": 12,
+      "heights": [
+        {
+          "h": 0,
+          "AA_upper": 88,
+          "AB_upper": 86,
+          "weighted_AA_AB_exact": "174"
+        },
+        {
+          "h": 1,
+          "AA_upper": 144,
+          "AB_upper": 41,
+          "weighted_AA_AB_exact": "185/2"
+        },
+        {
+          "h": 2,
+          "AA_upper": 274,
+          "AB_upper": 54,
+          "weighted_AA_AB_exact": "82"
+        },
+        {
+          "h": 3,
+          "AA_upper": 48,
+          "AB_upper": 104,
+          "weighted_AA_AB_exact": "19"
+        },
+        {
+          "h": 4,
+          "AA_upper": 90,
+          "AB_upper": 108,
+          "weighted_AA_AB_exact": "99/8"
+        },
+        {
+          "h": 5,
+          "AA_upper": 165,
+          "AB_upper": 191,
+          "weighted_AA_AB_exact": "89/8"
+        },
+        {
+          "h": 6,
+          "AA_upper": 306,
+          "AB_upper": 155,
+          "weighted_AA_AB_exact": "461/64"
+        },
+        {
+          "h": 7,
+          "AA_upper": 109,
+          "AB_upper": 80,
+          "weighted_AA_AB_exact": "189/128"
+        },
+        {
+          "h": 8,
+          "AA_upper": 213,
+          "AB_upper": 67,
+          "weighted_AA_AB_exact": "35/32"
+        },
+        {
+          "h": 9,
+          "AA_upper": 387,
+          "AB_upper": 117,
+          "weighted_AA_AB_exact": "63/64"
+        }
+      ],
+      "maximum_weighted_pair_count_exact": "174",
+      "maximizing_heights": [
+        0
+      ],
+      "heavy_original_exit_weight_lower_exact": "174307154703480065996618752589824/23042004975000881581796845705",
+      "heavy_conservative_lower_exact": "292946904609016941614800568320/38726058781514086692095539",
+      "heavy_strict_integer_weight_lower": 7564,
+      "heavy_minimum_exit_count": 7573,
+      "whole_trim_two_edge_weight_charge_exact": "9755815/512",
+      "whole_trim_exit_weight_lower_exact": "2814689865729890448727394928820224/658342999285739473765624163",
+      "whole_trim_strict_integer_weight_lower": 4275415
+    },
+    {
+      "ell": 13,
+      "heights": [
+        {
+          "h": 0,
+          "AA_upper": 144,
+          "AB_upper": 41,
+          "weighted_AA_AB_exact": "185"
+        },
+        {
+          "h": 1,
+          "AA_upper": 274,
+          "AB_upper": 54,
+          "weighted_AA_AB_exact": "164"
+        },
+        {
+          "h": 2,
+          "AA_upper": 48,
+          "AB_upper": 104,
+          "weighted_AA_AB_exact": "38"
+        },
+        {
+          "h": 3,
+          "AA_upper": 90,
+          "AB_upper": 108,
+          "weighted_AA_AB_exact": "99/4"
+        },
+        {
+          "h": 4,
+          "AA_upper": 165,
+          "AB_upper": 191,
+          "weighted_AA_AB_exact": "89/4"
+        },
+        {
+          "h": 5,
+          "AA_upper": 306,
+          "AB_upper": 155,
+          "weighted_AA_AB_exact": "461/32"
+        },
+        {
+          "h": 6,
+          "AA_upper": 109,
+          "AB_upper": 82,
+          "weighted_AA_AB_exact": "191/64"
+        },
+        {
+          "h": 7,
+          "AA_upper": 213,
+          "AB_upper": 71,
+          "weighted_AA_AB_exact": "71/32"
+        },
+        {
+          "h": 8,
+          "AA_upper": 387,
+          "AB_upper": 125,
+          "weighted_AA_AB_exact": "2"
+        },
+        {
+          "h": 9,
+          "AA_upper": 272,
+          "AB_upper": 133,
+          "weighted_AA_AB_exact": "405/512"
+        }
+      ],
+      "maximum_weighted_pair_count_exact": "185",
+      "maximizing_heights": [
+        0
+      ],
+      "heavy_original_exit_weight_lower_exact": "174180555991650022029443521839104/23042004975000881581796845705",
+      "heavy_conservative_lower_exact": "292734133664764766880052281344/38726058781514086692095539",
+      "heavy_strict_integer_weight_lower": 7559,
+      "heavy_minimum_exit_count": 7568,
+      "whole_trim_two_edge_weight_charge_exact": "2852639/128",
+      "whole_trim_exit_weight_lower_exact": "2813627121822563141583079240368128/658342999285739473765624163",
+      "whole_trim_strict_integer_weight_lower": 4273801
+    }
+  ],
+  "elapsed_seconds": 0.0041767029997572536
+}
