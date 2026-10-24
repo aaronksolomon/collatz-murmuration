@@ -218,4 +218,17 @@ The review receipts pin earlier run/work versions by design; appending this
 outcome does not rewrite those reviewed objects. All continued work after the
 recorded return must use a successor owned work/file pair.
 
+## Final source verification
+
+During delivery checks the lead's incoming-comparison branch was observed
+completed/nonfiring at blob e6eb6d1d1932ec0b979e5d75edbb15a9d3517e13.
+The final work Entry 5 updates the continuation instead of reopening that scan.
+
+Independent fixed-expression source verification also checked the impossible
+55-step/38-odd prefix attachment from 91 to the lead's native tail entrance 3440.
+It used the analytic numerator floor, generated no trajectory or word family,
+and saved review_attachment.json:
+e65b8d3f7b795e1789c46757754f70cea7e17ccd93548f42ff6e919a08c11e3d.
+The original resource totals and complete evidence are unchanged.
+
 
