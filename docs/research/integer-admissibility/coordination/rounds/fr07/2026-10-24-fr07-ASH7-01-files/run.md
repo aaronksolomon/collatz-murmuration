@@ -1,0 +1,73 @@
+# ASH7/01 bounded numerical-admission run record
+
+Date: 2026-10-24, America/Los_Angeles. Owner: ASH7.
+Status at preregistration: **not run**.
+Authority: actual maintainer invocation of ASH7 in active FR07 and the standing
+bounded-code allowance in local/shared AGENTS; no installation or external job.
+Scientific object: ASH7/01 §3, exact B-to-A source residue at selected20.
+
+## Preregistered domain and predicate
+
+- Only selected length ell=20. B word is 21 one-exponents followed by 20
+  exponents 2+d_i with d_i>=0 and sum d_i=4; exactly binomial(23,4)=8855 words.
+- B odd duration 41, total exponent 65. Following A's exact maximal one-run
+  is 33. For each B word with affine numerator rho, compute the unique
+  residue gamma=3^(-41)*(2^65*(2^34-1)-rho) modulo 2^100.
+- Necessary numerical admission predicate: 0<gamma<2^85+2^45. The modulus
+  exceeds this all-root/all-head absolute source cap, so a genuine nonterminal
+  B source must equal gamma. Positive candidates are only local relaxations.
+- Retain every admitted word/residue and its exact forward verification;
+  record minimum residue and full enumeration count even if zero candidates.
+- No other ell, row, root enumeration or arbitrary continuation is run.
+
+## Controls and independent checks
+
+The explicit local control g=(1,2), next maximal run 4, has source 27,
+intermediate 41 and image 31. It must recover gamma=27 modulo 2^9 and the
+actual word/run. Verify the affine identity and full exponent history for
+every enumerated residue; preserve diagnostic evidence if a check fails.
+One independent same-domain verification may use a different enumeration
+or algebraic formulation. It must preserve the identical domain and source
+cap and be identified separately from author code.
+
+## Command, limits and preservation
+
+Runtime: Python 3.12.14, standard library only; exact integer arithmetic.
+Planned command, from this artifact directory:
+
+```bash
+python3 ba20_residues.py --output ba20_output.json --events ba20_events.jsonl
+```
+
+The platform exec session is the connected-environment execution equivalent.
+The code flushes JSONL checkpoints every 256 words and a completion record,
+persists each admitted witness as discovered, and records the minimum-so-far.
+The run has 8855 words maximum and a 60-second process budget; no automatic
+extension. Code, final output and complete compact event log will be committed
+in this matching owned artifact directory. A partial/failed process supplies
+only explicitly marked partial evidence. No seed or stochastic sampling.
+
+Source pins: FR03 results d8d37cefd34418db592c8c6b9101618cac0e3e46;
+FR04 results 7a71a7c90c2973d10769afacb71fe3ffbb05c642;
+PINE6/10 ef8f4ca6e112fbe5b7bca10fab401281495e4f55;
+MAPLE7/01 first destination d7d9ce284aa50f19313593a5abb438586aa57af1.
+No source or canonical code is changed by the run.
+
+## Outcome branches fixed before execution
+
+1. Zero numerical candidates: publish the exact no-BA-continuation consequence
+   at selected20, independently check the certificate and derive its true G
+   path/exit consequence. No claim of whole selected20 exclusion.
+2. One or more candidates: preserve them all and replace the B repertoire by
+   the admitted-candidate upper in the existing same-G inequality. State the
+   first missing A-tail/root/incoming/ARR attachment; no claim of attainment.
+3. Nonfiring count: preserve the exact remaining freedom and the comparison
+   with the 8855-word prior; next theory requires additional attachment rather
+   than unannounced larger enumeration.
+4. Control/count/verification failure or interruption: retain diagnostic and
+   checkpoints; HOLD all numerical theorem claims. Correct only the identical
+   declared domain and record the correction before any rerun.
+
+## Outcome (append after execution)
+
+Pending.
