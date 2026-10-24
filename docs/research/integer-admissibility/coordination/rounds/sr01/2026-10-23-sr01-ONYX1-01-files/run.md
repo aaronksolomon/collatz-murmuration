@@ -187,3 +187,35 @@ No symbolic-word enumeration, larger row, longer trajectory, installation,
 external model or Lean execution.
 
 
+## Outcome C and final evidence disposition
+
+Phase C completed on saved data only. Mechanical numerator matched the peer
+source exactly; the derived integer carrier has 130 members. All original 192
+minima are rejected by the canonical-geometry/canonical-envelope union by 28;
+the last first rejection is 223. There are 68 descent rules covering 190 starts,
+with 13 multi-start rules covering 135 and 55 singleton-covered rules.
+The full result and all exact witnesses are in cylinders.json.
+
+Independent verify_cylinders.py passed in default 28-step mode using only 29 states
+and 28 bits per input (5,376 verified transitions), and in full-evidence mode.
+review_cylinders.json records the exact hashes, full witness/rule check and
+scope. review_entry3.json accepts the written theorem at work blob
+b62ea184e851bda89049a07c6a93de527a0ebc34, with explicit proper-prefix and
+remaining-count qualifications supplied in the work's Entry 4.
+
+No new trajectory transitions were generated in Phases B or C.
+All run outputs completed within their fixed domain/ceilings; no interrupted or
+undelivered partial data remains. Original evidence and all receipts are preserved.
+
+Current critical SHA-256 values:
+- analyze_cylinders.py: 2448825c4fec17a1ba9072064d6e183064575ccf611bc114ee7a224c02195bed
+- cylinders.json: b26287d11442c7badb2c851509b01c804ba9c606872369d9803c3e35eb521d92
+- verify_cylinders.py: 133727b7c3b70ac45c6326e3e9117a2c1220ba779130af14b965dac05389974a
+- review_cylinders.json: c7a9166d9ef2c49bfa78321e5d3bae7566a92e35032699f6d24c536ab030a9e6
+- review_entry3.json: 1e9094abc591f70af9ed7da37bc09de96b59a00d3be4278d084f14d086aa49e4
+
+The review receipts pin earlier run/work versions by design; appending this
+outcome does not rewrite those reviewed objects. All continued work after the
+recorded return must use a successor owned work/file pair.
+
+
