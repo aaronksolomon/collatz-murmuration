@@ -112,3 +112,55 @@ independent canonical adoption; Codex integration/reproduction remains separate.
 Actual commands, PIDs, hashes, counters, outcomes and publication receipts
 will be appended below. This preregistration entry remains unchanged.
 
+
+## Launch adjustment — no research evidence from the first launch
+
+The published producer was launched through subprocess.Popen with
+start_new_session=True, reporting PID6. The initial producer/launch.log remains
+empty and no events, checkpoints or data were created. The attempted process
+check was unavailable ("fatal library error, lookup self"). No continued
+execution of that child was verified. This attempt supplies **no mathematical
+evidence**, consumed no recorded enumeration, and its launch.json/empty log
+are preserved.
+
+Use the platform-managed exec session as the connected detachment equivalent:
+launch the unchanged producer with an early tool yield while the process
+continues under its returned session ID. Streamed files and logs remain
+mandatory. The same domain and300-second producer ceiling remain unchanged.
+
+Adjusted producer command:
+
+    python -u native_b_probe.py --out producer_retry
+
+Redirect to producer_retry/launch.log. The independent checker receives
+--producer producer_retry/native_b_summary.json. This is an execution-route
+repair, not a mathematical code or domain change, and remains inside the
+600-second total series ceiling.
+
+
+## Producer completion — independent check pending
+
+Published preregistration blob08c62492c2fe0ef4b999bd15a61b1df4bdd07d1b;
+published producer blobeea7d8eea3b5f8cd0ea22b1ed92dfb02f3ea2784,
+SHA-256ae2b10c4cb19e4097ff39b75ca1108afe22ba06133c67daa4f8dcf1d83ec9efa.
+The platform-managed session57998 completed with exit code0 in4.12seconds.
+It evaluated1,352,078 words at each of12 and13,2,704,156 total.
+Both admitted counts were zero. This is author-computed evidence pending
+the separate checker; the source minima, attaining words, exact native
+controls and complete residue-sequence hashes are in the summary.
+
+The initial producer/launch.json and empty producer/launch.log are retained
+as the unverified first-launch record. The successful output directory is
+producer_retry, with all events, candidates, partial checkpoint, final
+summary and log preserved.
+
+Nonauthor auxiliary /root/connector_source_audit wrote native_b_check.py
+before inspecting the producer or its outputs, using recursive positive
+compositions and direct affine recurrence. Checker SHA-256:
+698180fef7653a27f4dd46159e105178fc3ef9ea62466db9f3fad74a7397a41c.
+The checker has passed syntax inspection only at this entry. Root will publish
+it, then launch the exact registered command with the adjusted producer path.
+Its result will be appended separately. No expansion of the domain occurs.
+
+
+
