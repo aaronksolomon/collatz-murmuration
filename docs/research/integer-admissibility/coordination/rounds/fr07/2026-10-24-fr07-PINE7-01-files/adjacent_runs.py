@@ -256,3 +256,4 @@ if __name__ == "__main__":
     args = parser.parse_args()
     signal.alarm(60)
     run(args.output)
+
