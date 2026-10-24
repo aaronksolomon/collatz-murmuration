@@ -62,3 +62,36 @@ The script resolves its own directory and writes `prefixes.jsonl`,
 `summary.json` and `run.log` there. Code and compact evidence will be
 published in the same owned directory. This is the sole operational record;
 execution and checks will be appended here.
+
+## Execution outcome
+
+Completed 2026-10-23 19:12:16 -0700 with Python 3.12.14 in approximately
+0.12 seconds. All 192 records were streamed and flushed; 12,480 branch
+evaluations, zero accepted targets, 13 observed words of weight 41.
+The fixed rational control passed exact recurrence, parity, period, minimum,
+product, spacing, residue and denominator checks.
+No dependency was installed and no external process/service was used.
+
+P1 rejected all 192 by step 60: 190 product overshoots, two exhausted-odd
+undershoots. Minimum alone rejected 190; parity counts alone rejected 179.
+The complete source/data are `prefix_compare.py`, `prefixes.jsonl`,
+`summary.json` and `run.log`. Independent review is underway using
+the same fixed domain and saved evidence; it does not enlarge the run.
+
+## Saved-data suffix-envelope comparison — preregistered follow-up
+
+Question: on the same saved 192 traces, compare P1 with necessary attainability
+of $R=2^{65-j}m-3^{41-s_j}x_j$ in the exact extrema interval for a binary
+suffix of length $L=65-j$ and weight $v=41-s_j$:
+$3^v-2^v\le R\le2^{L-v}(3^v-2^v)$.
+Only $0\le v\le L$ is admissible. Preserve the first interval miss and the
+prefix information used. No new trajectories or symbolic words are generated.
+
+Limits: 192 saved records by 66 prefix positions, at most 30 seconds, Python
+standard library. Write one compact CSV witness table and summary in this
+directory; retain all prior evidence unchanged. Compare earlier rejection
+against minimum, parity with the observed endpoint parity included, and P1.
+If the interval still leaves candidates, retain the first missing discrete
+attainability condition; if it closes, report a finite interval certificate
+and its relationship to the exact affine obstruction. Neither outcome
+authorizes a larger domain. Command/script and results will be appended.
