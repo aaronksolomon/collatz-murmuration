@@ -212,3 +212,33 @@ The assembly/check code may evaluate the130 saved witnesses and one displayed
 integer power comparison only, under the same30-second standard-library limit.
 Write minimal-certificate.csv and a small summary; independent delta-review
 will verify the complete assembled implication before it is selected for handoff.
+
+## Synthesis outcome and final independent receipt
+
+The assembly produced exactly 130 records: 129 strict descents, latest
+91 -> 61 at boundary 45, and the saved minimum-product witness for 703 at
+boundary 31. The primary certificate changed when ONYX's canonical-prefix
+result arrived: all original 192 starts are rejected by boundary 28 using
+the reviewed TOPAZ minimum-root theorem and exact suffix interval.
+The assembly is retained as the secondary two-mechanism proof package.
+
+The independent synthesis review accepted both complete implications and
+Entry 7's source fidelity. Its checker used only saved data: the first 29
+states per start for the primary result, and through each supplied witness
+for the secondary package. It independently confirmed the canonical
+arithmetic, all 192 first failures, all 130 alternate witnesses, analytic
+minimum-cap absorption and finite nonfiring of incoming refinements.
+No trajectory, new row or word family was generated; no external job,
+installation or formal check was run.
+
+Preserved files: sr01_synthesis_review.md, sr01_synthesis_verify.py,
+sr01_synthesis_verification.json and sr01_synthesis_review-preregister.md.
+The machine receipt is PASS and includes the exact evidence hashes.
+
+Read-only replay from this directory, choosing a new receipt path:
+
+python sr01_synthesis_verify.py . --output /tmp/sr01-synthesis-new-receipt.json
+
+Entry 8 records the exact final peer source cutoff, domain qualifications,
+lead disposition and return. All selected bounded runs and reviews have
+completed; the invocation returns awaiting-resume without an expanded run.
