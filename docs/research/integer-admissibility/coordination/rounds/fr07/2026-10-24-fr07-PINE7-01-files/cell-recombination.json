@@ -1,0 +1,558 @@
+{
+  "scope": "Saved main greedy_upper fields only; no new panel or enumeration",
+  "source_sha256": "31a7a7b6f55c49d2e3a2d0cb086e66c803dfe95f3a8bc2b4bbdce01625bb4919",
+  "source_records": 480,
+  "cell_counts": {
+    "width_a": 3,
+    "width_b": 15,
+    "width_a_plus_b": 38
+  },
+  "pattern_cell_caps": {
+    "AA": 53,
+    "AB": 38,
+    "BA": 38
+  },
+  "no_ba20_source_blob": "eecf8525cef356e16273afd98414cdf54068a1e1",
+  "trim_mass_strict_lower": {
+    "numerator": 145839979,
+    "denominator": 17
+  },
+  "alpha_A": {
+    "numerator": 19383245667680019896796723,
+    "denominator": 19342813113834066795298816
+  },
+  "lengths": [
+    {
+      "ell": 6,
+      "weighted_pair_sums": {
+        "AA": {
+          "numerator": 82801,
+          "denominator": 128
+        },
+        "AB": {
+          "numerator": 2661,
+          "denominator": 64
+        },
+        "BA": {
+          "numerator": 1187715,
+          "denominator": 256
+        }
+      },
+      "charge_before_no_ba": {
+        "numerator": 13578637,
+        "denominator": 64
+      },
+      "no_ba20_applied": false,
+      "charge": {
+        "numerator": 13578637,
+        "denominator": 64
+      },
+      "strict_exit_weight_lower": {
+        "numerator": 2751189307648468160735961455525888,
+        "denominator": 658342999285739473765624163
+      },
+      "strict_integer_lower": 4178960
+    },
+    {
+      "ell": 7,
+      "weighted_pair_sums": {
+        "AA": {
+          "numerator": 209393,
+          "denominator": 256
+        },
+        "AB": {
+          "numerator": 8623,
+          "denominator": 128
+        },
+        "BA": {
+          "numerator": 1941703,
+          "denominator": 512
+        }
+      },
+      "charge_before_no_ba": {
+        "numerator": 24322767,
+        "denominator": 128
+      },
+      "no_ba20_applied": false,
+      "charge": {
+        "numerator": 24322767,
+        "denominator": 128
+      },
+      "strict_exit_weight_lower": {
+        "numerator": 2758471063632097268594442823008256,
+        "denominator": 658342999285739473765624163
+      },
+      "strict_integer_lower": 4190021
+    },
+    {
+      "ell": 8,
+      "weighted_pair_sums": {
+        "AA": {
+          "numerator": 367721,
+          "denominator": 512
+        },
+        "AB": {
+          "numerator": 54839,
+          "denominator": 512
+        },
+        "BA": {
+          "numerator": 2832845,
+          "denominator": 512
+        }
+      },
+      "charge_before_no_ba": {
+        "numerator": 129221205,
+        "denominator": 512
+      },
+      "no_ba20_applied": false,
+      "charge": {
+        "numerator": 129221205,
+        "denominator": 512
+      },
+      "strict_exit_weight_lower": {
+        "numerator": 2737964193640433182819642595344384,
+        "denominator": 658342999285739473765624163
+      },
+      "strict_integer_lower": 4158871
+    },
+    {
+      "ell": 9,
+      "weighted_pair_sums": {
+        "AA": {
+          "numerator": 72577,
+          "denominator": 128
+        },
+        "AB": {
+          "numerator": 8353,
+          "denominator": 64
+        },
+        "BA": {
+          "numerator": 890351,
+          "denominator": 128
+        }
+      },
+      "charge_before_no_ba": {
+        "numerator": 38314747,
+        "denominator": 128
+      },
+      "no_ba20_applied": false,
+      "charge": {
+        "numerator": 38314747,
+        "denominator": 128
+      },
+      "strict_exit_weight_lower": {
+        "numerator": 2722526123616842832964644017012736,
+        "denominator": 658342999285739473765624163
+      },
+      "strict_integer_lower": 4135422
+    },
+    {
+      "ell": 10,
+      "weighted_pair_sums": {
+        "AA": {
+          "numerator": 185461,
+          "denominator": 512
+        },
+        "AB": {
+          "numerator": 38191,
+          "denominator": 256
+        },
+        "BA": {
+          "numerator": 1615175,
+          "denominator": 256
+        }
+      },
+      "charge_before_no_ba": {
+        "numerator": 135485249,
+        "denominator": 512
+      },
+      "no_ba20_applied": false,
+      "charge": {
+        "numerator": 135485249,
+        "denominator": 512
+      },
+      "strict_exit_weight_lower": {
+        "numerator": 2733941162485569567091557159403520,
+        "denominator": 658342999285739473765624163
+      },
+      "strict_integer_lower": 4152761
+    },
+    {
+      "ell": 11,
+      "weighted_pair_sums": {
+        "AA": {
+          "numerator": 89535,
+          "denominator": 512
+        },
+        "AB": {
+          "numerator": 64767,
+          "denominator": 512
+        },
+        "BA": {
+          "numerator": 3159797,
+          "denominator": 512
+        }
+      },
+      "charge_before_no_ba": {
+        "numerator": 127278787,
+        "denominator": 512
+      },
+      "no_ba20_applied": false,
+      "charge": {
+        "numerator": 127278787,
+        "denominator": 512
+      },
+      "strict_exit_weight_lower": {
+        "numerator": 2739211695754046668729913381486592,
+        "denominator": 658342999285739473765624163
+      },
+      "strict_integer_lower": 4160766
+    },
+    {
+      "ell": 12,
+      "weighted_pair_sums": {
+        "AA": {
+          "numerator": 129281,
+          "denominator": 512
+        },
+        "AB": {
+          "numerator": 76419,
+          "denominator": 512
+        },
+        "BA": {
+          "numerator": 2000927,
+          "denominator": 256
+        }
+      },
+      "charge_before_no_ba": {
+        "numerator": 161826267,
+        "denominator": 512
+      },
+      "no_ba20_applied": false,
+      "charge": {
+        "numerator": 161826267,
+        "denominator": 512
+      },
+      "strict_exit_weight_lower": {
+        "numerator": 2717023858573779788884606254579712,
+        "denominator": 658342999285739473765624163
+      },
+      "strict_integer_lower": 4127064
+    },
+    {
+      "ell": 13,
+      "weighted_pair_sums": {
+        "AA": {
+          "numerator": 84361,
+          "denominator": 256
+        },
+        "AB": {
+          "numerator": 64955,
+          "denominator": 512
+        },
+        "BA": {
+          "numerator": 3686599,
+          "denominator": 512
+        }
+      },
+      "charge_before_no_ba": {
+        "numerator": 75750659,
+        "denominator": 256
+      },
+      "no_ba20_applied": false,
+      "charge": {
+        "numerator": 75750659,
+        "denominator": 256
+      },
+      "strict_exit_weight_lower": {
+        "numerator": 2723654972834691419509818975584256,
+        "denominator": 658342999285739473765624163
+      },
+      "strict_integer_lower": 4137136
+    },
+    {
+      "ell": 14,
+      "weighted_pair_sums": {
+        "AA": {
+          "numerator": 23813,
+          "denominator": 64
+        },
+        "AB": {
+          "numerator": 44277,
+          "denominator": 256
+        },
+        "BA": {
+          "numerator": 1653279,
+          "denominator": 256
+        }
+      },
+      "charge_before_no_ba": {
+        "numerator": 17388871,
+        "denominator": 64
+      },
+      "no_ba20_applied": false,
+      "charge": {
+        "numerator": 17388871,
+        "denominator": 64
+      },
+      "strict_exit_weight_lower": {
+        "numerator": 2731612574037630671075817455353856,
+        "denominator": 658342999285739473765624163
+      },
+      "strict_integer_lower": 4149224
+    },
+    {
+      "ell": 15,
+      "weighted_pair_sums": {
+        "AA": {
+          "numerator": 100935,
+          "denominator": 512
+        },
+        "AB": {
+          "numerator": 62105,
+          "denominator": 256
+        },
+        "BA": {
+          "numerator": 345561,
+          "denominator": 64
+        }
+      },
+      "charge_before_no_ba": {
+        "numerator": 115120079,
+        "denominator": 512
+      },
+      "no_ba20_applied": false,
+      "charge": {
+        "numerator": 115120079,
+        "denominator": 512
+      },
+      "strict_exit_weight_lower": {
+        "numerator": 2747020526772297735207415489495040,
+        "denominator": 658342999285739473765624163
+      },
+      "strict_integer_lower": 4172628
+    },
+    {
+      "ell": 16,
+      "weighted_pair_sums": {
+        "AA": {
+          "numerator": 153203,
+          "denominator": 512
+        },
+        "AB": {
+          "numerator": 76041,
+          "denominator": 256
+        },
+        "BA": {
+          "numerator": 1200691,
+          "denominator": 256
+        }
+      },
+      "charge_before_no_ba": {
+        "numerator": 105151391,
+        "denominator": 512
+      },
+      "no_ba20_applied": false,
+      "charge": {
+        "numerator": 105151391,
+        "denominator": 512
+      },
+      "strict_exit_weight_lower": {
+        "numerator": 2753422835312454073149035399610368,
+        "denominator": 658342999285739473765624163
+      },
+      "strict_integer_lower": 4182353
+    },
+    {
+      "ell": 17,
+      "weighted_pair_sums": {
+        "AA": {
+          "numerator": 214693,
+          "denominator": 512
+        },
+        "AB": {
+          "numerator": 119833,
+          "denominator": 256
+        },
+        "BA": {
+          "numerator": 3088001,
+          "denominator": 512
+        }
+      },
+      "charge_before_no_ba": {
+        "numerator": 137830075,
+        "denominator": 512
+      },
+      "no_ba20_applied": false,
+      "charge": {
+        "numerator": 137830075,
+        "denominator": 512
+      },
+      "strict_exit_weight_lower": {
+        "numerator": 2732435217116933230467289567985664,
+        "denominator": 658342999285739473765624163
+      },
+      "strict_integer_lower": 4150473
+    },
+    {
+      "ell": 18,
+      "weighted_pair_sums": {
+        "AA": {
+          "numerator": 16313,
+          "denominator": 32
+        },
+        "AB": {
+          "numerator": 243009,
+          "denominator": 256
+        },
+        "BA": {
+          "numerator": 24657,
+          "denominator": 4
+        }
+      },
+      "charge_before_no_ba": {
+        "numerator": 38058439,
+        "denominator": 128
+      },
+      "no_ba20_applied": false,
+      "charge": {
+        "numerator": 38058439,
+        "denominator": 128
+      },
+      "strict_exit_weight_lower": {
+        "numerator": 2723184570504662129010479021948928,
+        "denominator": 658342999285739473765624163
+      },
+      "strict_integer_lower": 4136422
+    },
+    {
+      "ell": 19,
+      "weighted_pair_sums": {
+        "AA": {
+          "numerator": 209487,
+          "denominator": 512
+        },
+        "AB": {
+          "numerator": 799999,
+          "denominator": 256
+        },
+        "BA": {
+          "numerator": 1243639,
+          "denominator": 128
+        }
+      },
+      "charge_before_no_ba": {
+        "numerator": 260935863,
+        "denominator": 512
+      },
+      "no_ba20_applied": false,
+      "charge": {
+        "numerator": 260935863,
+        "denominator": 512
+      },
+      "strict_exit_weight_lower": {
+        "numerator": 2653371529111543190624793039732736,
+        "denominator": 658342999285739473765624163
+      },
+      "strict_integer_lower": 4030378
+    },
+    {
+      "ell": 20,
+      "weighted_pair_sums": {
+        "AA": {
+          "numerator": 156171,
+          "denominator": 256
+        },
+        "AB": {
+          "numerator": 1543003,
+          "denominator": 128
+        },
+        "BA": {
+          "numerator": 9078153,
+          "denominator": 512
+        }
+      },
+      "charge_before_no_ba": {
+        "numerator": 149015099,
+        "denominator": 128
+      },
+      "no_ba20_applied": true,
+      "charge": {
+        "numerator": 125545291,
+        "denominator": 256
+      },
+      "strict_exit_weight_lower": {
+        "numerator": 2659694580512744525340676374659072,
+        "denominator": 658342999285739473765624163
+      },
+      "strict_integer_lower": 4039983
+    },
+    {
+      "ell": 21,
+      "weighted_pair_sums": {
+        "AA": {
+          "numerator": 104289,
+          "denominator": 128
+        },
+        "AB": {
+          "numerator": 1530775,
+          "denominator": 32
+        },
+        "BA": {
+          "numerator": 26736535,
+          "denominator": 512
+        }
+      },
+      "charge_before_no_ba": {
+        "numerator": 984404399,
+        "denominator": 256
+      },
+      "no_ba20_applied": false,
+      "charge": {
+        "numerator": 984404399,
+        "denominator": 256
+      },
+      "strict_exit_weight_lower": {
+        "numerator": 1556504069998330876305571238117376,
+        "denominator": 658342999285739473765624163
+      },
+      "strict_integer_lower": 2364275
+    }
+  ],
+  "mixed_minimum_length": 21,
+  "mixed_minimum_lower": {
+    "numerator": 1556504069998330876305571238117376,
+    "denominator": 658342999285739473765624163
+  },
+  "all_length_case_strict_lowers": {
+    "1-5": {
+      "numerator": 145839979,
+      "denominator": 34
+    },
+    "6-21": {
+      "numerator": 1556504069998330876305571238117376,
+      "denominator": 658342999285739473765624163
+    },
+    "22-24": {
+      "numerator": 2697345406136354350,
+      "denominator": 2690286234123
+    },
+    "25-31": {
+      "numerator": 145839979,
+      "denominator": 136
+    },
+    "32-40": {
+      "numerator": 145839979,
+      "denominator": 17
+    }
+  },
+  "all_length_case_integer_lowers": {
+    "1-5": 4289411,
+    "6-21": 2364275,
+    "22-24": 1002623,
+    "25-31": 1072352,
+    "32-40": 8578822
+  },
+  "uniform_strict_lower_1000000_verified": true,
+  "review_status": "Author formula evaluation; separate independent receipt required"
+}
