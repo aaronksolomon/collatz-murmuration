@@ -1,0 +1,164 @@
+# LEAN02 LCYCLE2/01 — binary source itinerary to physical raw cycle
+
+**Date:** 2026-10-23, America/Los_Angeles. **Owner:** LCYCLE2,
+immutable claim token \`LCYCLE2-6c93a24bdf05e1a788b4d602\`.
+**Remit:** new original-source-to-positive-letter cycle adapter in the
+owned Cycles module. **Status:** changed candidate Lean source published,
+initial hosted proof check in progress; **not** independently reviewed,
+promoted, replayed, adopted, or a cycle-exclusion theorem.
+**Next discriminator:** exact compiler/report result on new source
+\`19ee1f537b30babc224e278df429a657936ab740\`, followed by a
+source-semantic independent review. Distinct odd-state/least-period
+transport and source rerooting remain separate.
+
+## 1. Actual new contribution and scope
+
+CC Part I uses chronological binary branch symbols with
+\(T_0(x)=x/2\), \(T_1(x)=(3x+1)/2\), total length \(n\), and
+one-count \(u\). The inherited \`Cycles.RawCycle w\` instead stores
+a physical closed signed-integer path of odd-to-odd equations
+\(2^{e_t}X_{t+1}=3X_t+1\), with \(e_t\in\mathbb N\). The inherited
+\`RawCycle.all_edges_positive_odd_exact\` is **raw-to-actual-exponent**
+and does not prove binary-to-raw extraction.
+
+Define the independent **binary physical carrier**
+\`BinaryPath bits x y\`, with constructors carrying only the actual
+integer equations \(2y=x\) for a false bit and \(2y=3x+1\)
+for a true bit; a \`BinaryCycle bits\` is a closed such path.
+Parity is not asserted as a constructor premise: integrality of the
+respective equations forces the proper parity. This is distinct from
+postulating a \`RawCycle\`, a rational fixed point, or a pre-compressed
+odd itinerary.
+
+A source cycle rooted at an odd phase has bits \(\mathtt{true}::bs\).
+For **arbitrary** suffix \(bs\), the recursive
+\`decodeAfterOdd bs 1\` gives a word \(w\), with no up-front block-shape
+hypothesis. Each next false bit increments the current exponent, while
+each next true bit closes it and starts another exponent one.
+The code proves:
+
+\[
+w\ne[],\qquad (\forall e\in w)\ e>0,\qquad
+\operatorname{expandBinary}(w)=\mathtt{true}::bs,\qquad
+\sum_{e\in w}e=n,\quad |w|=u.
+\]
+
+Here \(\operatorname{expandBinary}\) replaces each \(e>0\) by the
+literal chronological block \(\mathtt{true}\) followed by
+\(e-1\) false bits. Induction on \(bs\) proves the inverse
+\`decodeAfterOdd_expand\`; a separate induction establishes the
+sum/length and one-count identities.
+
+At each physical binary block, \`BinaryPath.zeros_power\` derives
+\(2^{e-1}z=y\) from the **actual** \(e-1\) even edges. Combining
+this with the original first odd step \(2y=3x+1\) yields
+\(2^e z=3x+1\). \`BinaryPath.split\` selects precisely the
+physical intermediate state at that block; recursively composing
+these equations builds a \`Path w x z\`, preserving both endpoints
+and chronological source vertices. Consequently
+
+\[
+c : \operatorname{BinaryCycle}(\mathtt{true}::bs)
+\ \Longrightarrow\
+\exists w,d:\operatorname{RawCycle}(w),\
+d.root=c.root,\quad E(w)=n,\ |w|=u,
+\]
+
+with \(w\) positive-letter, nonempty and exactly encoding the supplied
+binary bits. The existential \`d\` uses that physical path; it is
+not reconstructed from an unrelated divisor quotient.
+
+The explicitly restricted positive/nontrivial variant assumes
+\(1<c.root\), derives \(1<d.root\), \(D(w)>0\) from
+\`RawCycle.det_positive_of_positive_root\`, and obtains
+\(u<n<2u\) from the already reviewed
+\`RawCycle.strict_strip_of_root_gt_one\`. It does **not** restate
+or reconstruct the strip/cut proofs.
+
+## 2. Artifact and exact immutable starting evidence
+
+- Existing starting branch: \`lean02/lcycle2\`,
+  \`73b56a2f3a60a3fd9c2b3fe24ae9398009db465a\`.
+- Previously passing inherited \`Cycles.lean\` blob:
+  \`cac00c34fe8a3e3044f95f7c3c7a8fc0b7910bc3\`;
+  \`Rooting.lean\` remains
+  \`d817660754773fdb2800354ab4249b887c3c8c5a\`.
+- New candidate commit:
+  **\`19ee1f537b30babc224e278df429a657936ab740\`** on
+  [\`lean02/lcycle2\`](https://github.com/aaronksolomon/Collatz_Project/tree/lean02/lcycle2).
+  Changed Cycles blob \`7bae02d5f4f0b108a212ae3d9057bff67a643bd4\`.
+  No changes to Rooting, Words, accepted modules, manifests or setup.
+- [Hosted check 40063463483](https://github.com/aaronksolomon/Collatz_Project/actions/runs/40063463483)
+  triggered for these changed bytes. Status at this record:
+  **in progress**. Its run/publisher may not be cited as PASS
+  until the immutable report exists and matches source/targets.
+
+Code is in \`lean/CollatzCandidates/Cycles.lean\`. New declarations:
+\`BinaryPath\`, \`binaryBlock\`, \`expandBinary\`,
+\`decodeAfterOdd\`, source decoding/length/count lemmas,
+\`BinaryPath.zeros_power\`, \`BinaryPath.one_block\`,
+\`BinaryPath.toRaw\`, \`BinaryCycle.toRaw_of_odd_start\`,
+and \`BinaryCycle.toNontrivialRaw_of_odd_start\`.
+Nine new principal axiom queries were appended after the inherited
+ones. The frozen Words provider is unchanged at
+\`7c93334ad2c8ab926b6e430e961df32cfd9ed12e\`.
+
+## 3. Source domain, least-period debt and counterexample guard
+
+**Chosen odd phase.** The theorem takes a binary source already rooted
+at a true branch. A positive nonzero binary cycle with an odd branch
+can choose such a physical cut; a *general* binary source carrier may
+start at an even phase, so source rerooting with its **actual** cut
+state remains an explicit next bridge. The nonempty/one-count
+condition must not be silently omitted (all-zero binary words
+may realize the zero signed orbit).
+
+**Nontrivial root.** The source-to-raw theorem accepts signed physical
+cycles; its positive/nontrivial wrapper explicitly requires
+\`1 < c.root\` at the source's selected odd phase. CC-R7a
+licenses this for a nontrivial positive cycle because an orbit through
+one is the trivial cycle. An arbitrary printed word of length \(n>2\)
+does **not** license it: repeated \(\mathtt{true,false}\) at root 1
+has \(n=4,u=2\) but is the repeated trivial positive cycle.
+The distinct source guard is needed until the root-one and period
+semantics are transported formally.
+
+**Least period.** The adapter preserves **printed** binary length \(n\)
+and total one-count \(u\) exactly. It does not derive pairwise
+distinct odd states or least binary/odd period. For IAQH-C4 and
+CR13-T1, source least-period assumptions must be stated and
+their transfer reviewed; no inference from \(|w|=u\), \(u>1\)
+or mere cyclicity is valid.
+
+**Status boundary.** Original CC-R1–R7a source:
+\`docs/research/cycle-bounds/cycle-bounds-results.md\`, current
+blob \`9556ab2c0b3c2e7ff972e8e32b1b7f227cc4aceb\`.
+IAQH common context/R1/R2:
+\`d1e5fbaded3d67573075620a1aa6aff64649ce6a\`.
+LEAN01 exact independently reviewed candidate source:
+LCYCLE1 \`28f8d43976a8618d0360ac56d8f227c5ef827ef2\`;
+LCHECK1/32 section 8. LEAN02 LVERIFY2/01 accepted the
+scientific selection but restricted binary/period transfer.
+The work here attempts that forward physical source implication;
+its new proof bytes require a new independent delta review.
+No generic positive-cycle exclusion is claimed.
+
+## 4. Next mathematical and acceptance decisions
+
+1. Inspect the immutable hosted check including new target coverage,
+   requested axiom outputs, authenticated source SHA and compiler
+   diagnostics. Repair any actual Lean elaboration errors; do not
+   advertise a draft as compiled.
+2. Supply a physical binary reroot-to-odd lemma (or state the
+   exactly required source chosen-cut premise) while preserving
+   the actual root and source prefix path.
+3. Delimit or prove odd-coordinate least-period correspondence on
+   this particular source path; period hypotheses must be genuinely
+   sourced, not silently bundled as a constructor axiom.
+4. Ask independent LVERIFY2 (on explicit resume) for exact source,
+   witness and period-semantic review; LARCH2 can consume the
+   new adapter once exact source/review identities are available.
+   LCR1 owns accepted-namespace promotion/audit/replay separately.
+
+**Return:** still working within the assigned LCYCLE2 mission. This
+record is an initial source candidate, not a completion claim.
