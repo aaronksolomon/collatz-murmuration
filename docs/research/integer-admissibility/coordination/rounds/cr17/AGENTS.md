@@ -1,4 +1,4 @@
-# CR17 operating contract — DRAFT, not launched
+# CR17 operating contract — OPERATIONAL, launch adopted 2026-10-23
 
 **Fresh assigned researcher's first commit is ID-only.** Read only the minimum
 [shared claim rules](../../AGENTS.md#atomic-claim-and-publication) and current
@@ -43,14 +43,16 @@ Preserve returned work and evidence; corrections use owned successors.
 
 ## Preparation, launch and resources
 
-The maintainer authorized SETUP, not research invocation. The
-[preparation receipt](2026-10-23-cr17-CPR1-01-prop.md) records independent scientific/operations
-reviews and selected bytes. Final operational adoption and individual maintainer
-invocation remain separate; publication invokes nobody. On explicit launch freeze
-the selected direct; later mission replacement uses a new direction. Use the
+The maintainer authorized launch on **2026-10-23**. The
+[preparation receipt](2026-10-23-cr17-CPR1-01-prop.md) records independent scientific/operations acceptance;
+the [launch receipt](2026-10-23-cr17-CPR1-02-int.md) pins the final selected direction bytes.
+An assigned fresh researcher may make the ID-only claim, verify it remotely,
+complete intake and begin in-scope work on actual maintainer invocation. No
+further agent-side adoption step is needed. Publication does not start workers.
+The selected direct is frozen; mission replacement uses a new direction. Use the
 [one-sentence full-URL prompt specification](../../generic-launch-prompt.md).
 
-Before launch: source/document checks only. After actual authorized invocation,
+Preparation used source/document checks only. After actual authorized invocation,
 bounded preregistered code may test theory toward exclusion, pinning, explanatory
 mechanisms or a precise method limit. Use one owned work/matching artifact pair
 and its run record; name domain/predicate, command, limits, contrary/null outcomes

@@ -1,4 +1,4 @@
-# CR17 focused prior map — draft source selection
+# CR17 focused prior map — operational source selection
 
 Source baseline: `58ce6c140890279a083fa259109d7eafbc7f0a45`. Source pointers are not compact theorem substitutes.
 Read owning hypotheses/proofs and the latest named review for your route.

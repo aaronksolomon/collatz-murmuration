@@ -1,6 +1,7 @@
 # FR07 — Joint numerical capacity on the original fixed-row population
 
-Status: **DRAFT; not launched**.
+Status: **OPERATIONAL; launch adopted 2026-10-23**.
+[Launch freeze and readiness](../cr17/2026-10-23-cr17-CPR1-02-int.md).
 [Selection and preparation receipt](../cr17/2026-10-23-cr17-CPR1-01-prop.md).
 
 ## Common question

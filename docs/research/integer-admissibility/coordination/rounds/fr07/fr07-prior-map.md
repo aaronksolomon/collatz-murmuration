@@ -1,4 +1,4 @@
-# FR07 focused prior map — draft source selection
+# FR07 focused prior map — operational source selection
 
 Source baseline: `58ce6c140890279a083fa259109d7eafbc7f0a45`. Read exact source contexts and latest review receipts
 for the chosen route; these pointers do not replace theorem statements.

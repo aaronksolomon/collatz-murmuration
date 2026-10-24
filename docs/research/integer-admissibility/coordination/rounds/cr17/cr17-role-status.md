@@ -1,14 +1,14 @@
-# CR17 role/status board — DRAFT, not launched
+# CR17 role/status board — OPERATIONAL, launch adopted 2026-10-23
 
 [Contract](AGENTS.md) · [direction](cr17-direct.md) · [priors](cr17-prior-map.md)
-· [preparation](2026-10-23-cr17-CPR1-01-prop.md). Proposed sole mathematical lead: **OTTER17**.
+· [preparation](2026-10-23-cr17-CPR1-01-prop.md). Sole mathematical lead: **OTTER17**.
 
 ## Current wave instructions
 
-Updated: **2026-10-23 22:12:56 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-23 22:17:35 -0700 (America/Los_Angeles)**.
 
-**Preparation only; no researchers invoked.** Proposed first wave: every
-researcher independently attempts the direct file's common question, using the
+**Launch authorized; first research wave.** After verified ID-only claim
+and intake, every researcher independently attempts the direct file's common question, using the
 reviewed predecessor and SR01 sources at their stated scopes. Initial angles
 below are fluid suggestions, not fixed lanes. Compare strongest priors, maintain
 one same-witness target/relaxation boundary, and preserve a serious alternative.
@@ -29,9 +29,11 @@ all-agent barrier. On material findings compare the current lead map, refresh
 relevant sources and state the next test. Keep detailed mathematics in owned
 work and prune repetition by explicit disposition, not evidence deletion.
 
-Independent scientific/operations preparation reviews passed; final operational
-adoption and explicit maintainer launch remain pending.
-No new research run, external model or Lean check is authorized by this board.
+Independent scientific/operations preparation reviews passed; operational
+adoption and final direction freeze are recorded in the [launch receipt](2026-10-23-cr17-CPR1-02-int.md).
+Maintainer-issued prompts invoke assigned researchers. Bounded preregistered
+supporting code is allowed after actual invocation under the local contract;
+external jobs and Lean checks receive no new authorization.
 
 ## Claim registry — ID-only first commit
 
