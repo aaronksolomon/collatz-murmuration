@@ -1,0 +1,15 @@
+{
+  "failed_source_name": "shared_prefix_failed.py",
+  "failed_source_reconstruction": "Read shared_prefix.py as UTF-8 and replace the single only_replacement.to string by only_replacement.from; retain all other bytes and the terminal newline. The SHA-256 must equal failed_source_sha256.",
+  "failed_source_sha256": "5187995e12f630de7c3dafbbd1782079dfff12c4cc72ea2034ea4a0546016747",
+  "failed_stdout_bytes": 0,
+  "failure_stderr": "Traceback (most recent call last):\n  File \"/mnt/data/topaz04/shared_prefix.py\", line 71, in <module>\n    main()\n    ~~~~^^\n  File \"/mnt/data/topaz04/shared_prefix.py\", line 27, in main\n    require(lo<CERT_LO<CERT_HI<hi,'coarse rational enclosure from certified source')\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/data/topaz04/shared_prefix.py\", line 20, in require\n    raise ValueError(label)\nValueError: coarse rational enclosure from certified source\n",
+  "only_replacement": {
+    "from": "856806723674075679",
+    "to": "856806723140690806652674075679"
+  },
+  "repaired_source_sha256": "65e6ae20a2234b1abc7473cf2d777eb3396557e4a3191dd7c8ab8d07ebd23fb9",
+  "source": "CPR1/01 parameters.json blob be51bc8443c0a78617063731bedcf1d69a9cbd41",
+  "status": "FAILED_INPUT_COPY_BEFORE_PREFIX_WORK",
+  "subsequent_retry": "same 64-prefix/128-lift/210-position check, success; full result in shared-prefix.jsonl"
+}
