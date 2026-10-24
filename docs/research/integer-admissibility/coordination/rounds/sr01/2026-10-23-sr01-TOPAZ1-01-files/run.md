@@ -88,3 +88,65 @@ The fixed scalar calculation gives the necessary integer minimum interval
 `controls.jsonl`; `summary.json` and `controls.log` give summary/progress.
 These are candidate evidence pending independent review; no new row or family
 has been authorized by the completed run.
+
+## Independent saved-evidence validation — preregistered
+
+Reviewer `/root/independent_review` authored `verify_controls.py` without
+importing the generator. It reconstructs the same 25 controls from zero-gap
+edits, solves the affine fixed points by propagating 0 and 1, checks rational
+states directly, lifts prefix addresses by their two dyadic extensions, and
+checks each saved carrier intersection by actual parity filtering. It verifies
+the fixed summary, integer interval/progression and named table rows. This is
+validation of the exact saved domain, not an expanded search. Bound: 30 seconds,
+standard library, one process, output at most 100KB. It writes flushed JSONL
+to stdout and does not overwrite original data.
+
+Command from the matching artifact directory:
+
+```bash
+python -u verify_controls.py
+```
+
+The parent captures its complete output as `verification.jsonl`; terminal
+acceptance/failure and exact checked hashes will be retained there.
+
+Validation outcome: exit 0; 25 profiles, 1,625 rational phases, 1,625 prefixes,
+all saved carrier intersections and summary/table checks passed. Complete
+flushed output is `verification.jsonl`; its terminal line records exact input
+and checker hashes. Generator inputs were not changed or rerun.
+
+## Canonical-completion comparison on saved actual prefixes — preregistered
+
+Question: does the proved minimum/canonical-root identification sharpen the
+unrestricted formal-suffix envelope on already saved same-row traces?
+
+Exact inputs: the 192 traces in ONYX1/01 `traces.jsonl`, Git blob
+`363a1766658396c859903b03abfc8f4aa42e49b5`, and the matching AGATE1/01
+`prefixes.jsonl`, blob `71cf378ffbe7ac0a984c415c93bc9963ec207868`.
+Read their existing 66 states and 65 bits per start. Do not generate a trajectory
+past any saved endpoint or use additional starts. Verify the two sources agree
+and check each saved transition/parity/count directly before interpreting them.
+
+For prefix length j with s ones, define c_t=floor(65t/41). The formal canonical
+word fiber is empty if an observed odd position exceeds its c_t, or if s<41
+and j>c_s, or the remaining count cannot fit. Otherwise the required full-word
+tail is Dm−3^(41−s)*rho_prefix. Compare it with
+2^j*(3^(41−s)−2^(41−s)) and
+sum_{t=s}^{40}3^(40−t)*2^c_t. Preserve the first shape failure and first interval
+failure separately. Compare the combined rejection with the previously recorded
+unrestricted suffix interval and descent/product witnesses. Report both the
+original192-start and derived130-start scopes without changing either coverage.
+
+Branches: complete rejection gives a fixed-row canonical-completion certificate;
+strict improvements identify which earlier bound changed; equality/absorption
+is retained as a null relationship; surviving prefixes are preserved with the
+exact feasible interval and missing discrete/root attachment. Failure of source
+agreement, recurrence or theorem guard halts interpretation. None authorizes a
+larger row or word family.
+
+Command from this artifact directory: `python -u compare_caps.py`.
+Limits: at most192*66 prefix comparisons,30 seconds,1 CPU,Python standard library,
+2MB output. Stream one exact per-start record to `caps.jsonl`, flush progress
+to `caps.log`, and write `caps-summary.json` only on completion. Existing source
+evidence remains unchanged. This is saved-data postprocessing and independent
+source validation, not another trajectory census.
