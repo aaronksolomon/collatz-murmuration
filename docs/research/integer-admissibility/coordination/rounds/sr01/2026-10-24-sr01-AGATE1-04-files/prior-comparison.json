@@ -1,0 +1,27 @@
+{
+  "status": "CONFIRMED",
+  "author_check_not_independent_review": true,
+  "n": 10456,
+  "u": 6597,
+  "t": 2966,
+  "floor_nt_u_plus_one": 4701,
+  "comparison_height": 960484,
+  "canonical_cap_strictly_below_height": true,
+  "exact_predicate": "(3*960484+1)^2966 > 2^4701 * 960484^2966",
+  "predicate_true": true,
+  "conclusion": "IA-R2.22 exact threshold > 960484 > C/D",
+  "operand_bit_lengths": [63646, 63646],
+  "operand_sha256": [
+    "7c88d0d0fce5f39e3cda42232b2d6bd3d7bc3610c295c92b2d0d6bae3d28c6e8",
+    "76fd2a5534364eb8b73c10807131b10447d96bb694dc84e4cda21f8326a347bb"
+  ],
+  "work": {
+    "integer_comparisons": 1,
+    "transitions": 0,
+    "elapsed_seconds": 0.001256
+  },
+  "sha256": {
+    "prior_compare.py": "60d900932b3becc111adc883dead5fb00e9e6853ef6749e747b8be1d3b2a78c2",
+    "phase_A_evidence.jsonl": "7ac119f698e598163ddb846c7f0798b186673751e97d755caf4715870ef6ccf4"
+  }
+}
