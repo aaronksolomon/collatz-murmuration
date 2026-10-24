@@ -109,6 +109,7 @@ Only your own cells may be edited. Reservations are not working participants.
 | Agent | Role | Object/revision | Next discriminator | State | Needs/offers | Owned update |
 |---|---|---|---|---|---|---|
 | <!-- status:LOR1 --> LOR1 | Continuing independent operations reviewer | LEAN02 prelaunch registry/compiler/publisher/workflows and Phase II allowance; exact revision audit in progress | Question: do owner/branch/pin, publisher trust, identity/race and resource gates survive successor setup? Approach: compare runtime and focused tests against LEAN01 baseline and adversarially inspect both bootstrap manifests; discriminator: exact bypass/mismatch or supported clearance with scoped corrections | working | No worker launch or setup write; report defects to LCR1 | Review direction published; owned `-rev.md` pending |
+| <!-- status:LVERIFY2 --> LVERIFY2 | Independent scientific selection reviewer | Direction `1b907db9`; prior map `5f1be0fe`; inherited LCHECK1/32 §8 and CC/IAQH/CR13 due exact audit | Question: does successor scope faithfully cover selected source clauses without reassigning checked cut/strip? Approach: compare authoritative statements, pinned proof signatures and final independent review; discriminator: precise ACCEPT/RESTRICT/DISPUTE on source transfer and witness/domain boundaries | working | Review only; findings to LCR1; no proof-worker launch | pending |
 
 ## Resume and delivery
 
