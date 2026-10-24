@@ -1,0 +1,80 @@
+{
+  "alpha": "19383245667680019896796723/19342813113834066795298816",
+  "cell_multiplicities": {
+    "AA_eligible": 53,
+    "AB_eligible": 38,
+    "BA_actual": 0
+  },
+  "checks": {
+    "K_is_1462": true,
+    "class_charge_is_125545291_over_256": true,
+    "heavy_gt_6921": true,
+    "whole_gt_4039983": true
+  },
+  "heavy_exit_count_lower": 6929,
+  "heavy_exit_strict_lower": {
+    "display_only": 6921.266190050422,
+    "exact": "268033361318398663582455693312/38726058781514086692095539",
+    "floor": 6921
+  },
+  "limitations": "No exited-image capacity upper or selected-length exclusion",
+  "maximizing_heights": [
+    0
+  ],
+  "maximum_normalized_count": "1462",
+  "normalized_counts": [
+    {
+      "count_exact": "1462",
+      "h": 0
+    },
+    {
+      "count_exact": "2869/2",
+      "h": 1
+    },
+    {
+      "count_exact": "5119/4",
+      "h": 2
+    },
+    {
+      "count_exact": "5055/4",
+      "h": 3
+    },
+    {
+      "count_exact": "19681/16",
+      "h": 4
+    },
+    {
+      "count_exact": "38711/32",
+      "h": 5
+    },
+    {
+      "count_exact": "76839/64",
+      "h": 6
+    },
+    {
+      "count_exact": "153155/128",
+      "h": 7
+    },
+    {
+      "count_exact": "305657/256",
+      "h": 8
+    },
+    {
+      "count_exact": "152815/128",
+      "h": 9
+    }
+  ],
+  "saved_counts_sha256": "84c12f4b46958dc01fa9bda3b0cce91fdbc6a7e92130852feba79b7ade2b2634",
+  "scope": "Exact saved-count recombination only; same selected20 original sources",
+  "script_sha256": "ac24bcee9efcd52e59eccc0545dcf720b3363a1a540eba3266bcd3d6b7f4dfe2",
+  "source_independent_report_blob": "d0f88a81febabb26bb69062679b0d5c092eaf0a4",
+  "source_rows_blob": "e956247f52da9173b2274ee3d3bdd03eb3f10fd0",
+  "source_work_blob": "8c127184786852a5bad727102635c1bc41a1b95d",
+  "status": "complete",
+  "whole_class_two_edge_charge": "125545291/256",
+  "whole_trim_exit_strict_lower": {
+    "display_only": 4039983.083891444,
+    "exact": "2659694580512744525340676374659072/658342999285739473765624163",
+    "floor": 4039983
+  }
+}
