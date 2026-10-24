@@ -1,0 +1,56 @@
+{
+  "reviewer": "/root/coverage_review (independent noncoauthor reviewer)",
+  "status": "ACCEPT WITH ONE WORDING CORRECTION",
+  "reviewed_object": "2026-10-23-sr01-ONYX1-01-work.md, orientation and Entry 1",
+  "published_git_blob": "756750a4a08c871ccdf32ad7848913827b53d609",
+  "published_sha256": "3acd170d016652b026f975870b1729338e0e03a438f90f98fcb792a006980d00",
+  "local_sha256": "29b778d4a5b7dc98c36a68c3fa08d956ca4f615210e5834ec15eccd25c1b3e55",
+  "local_difference": "One additional trailing newline; removing it reproduces the exact published Git blob and SHA-256.",
+  "evidence_sha256": {
+    "traces.jsonl": "1b49edac9e47d060be872e53e4ebaa696a97c238f401d011b1892a17e63df578",
+    "summary.json": "bd2232eba70ae19e28ca836a68f25cdb7c32980247d9258ad14391a64ac3cddb"
+  },
+  "scope": "Semantic review of written proofs and claims, with saved-data aggregation only; no new trajectories or research search.",
+  "dispositions": {
+    "coverage_and_acceptance": "ACCEPT; unchanged certificate review reused",
+    "product_completion_proof_and_guards": "ACCEPT",
+    "suffix_interval_proof": "ACCEPT; sharp extrema do not imply every interior integer is attainable",
+    "lower_product_absorption": "ACCEPT under the stated feasible remaining-count budget",
+    "initial_suffix_lower_bound": "ACCEPT: D=420491770248316829, integer threshold m>=87, 14 carrier members rejected at j=0",
+    "same_prefix_separator_table": "ACCEPT: both numerical rows and all stated surviving tests verified",
+    "test_counts_and_latest_times": "ACCEPT; matches the independently verified summary",
+    "three_test_family_by_step_39": "ACCEPT: unique last first rejection is m=671, j=39, x_j=346",
+    "thirteen_exact_odd_count_starts": "ACCEPT; all 13 values match saved data and none returns",
+    "growing_start_endpoints_and_coalescence": "ACCEPT: T(703)=1055; endpoints 18812/9406 and odd counts 44/43",
+    "odd_budget_exhaustion_wording": "RESTRICT/CORRECT: both first reach c_j=41 at j=60; both first exceed it at j=61 with c_j=42",
+    "scope_prior_and_review_disclosure": "ACCEPT; no external novelty or generic row transfer claimed"
+  },
+  "required_append_only_correction": {
+    "section": "1.7",
+    "published_phrase": "Both exhaust the allowance of 41 odd steps at boundary 61.",
+    "replacement_meaning": "Both reach 41 odd source states at boundary 60 and first violate the odd-count budget at boundary 61, when c_61=42.",
+    "impact": "Timing wording only; the producer witnesses, summary, finite exclusion, and earlier product-envelope rejection times are correct. Preserve the published text and append this correction."
+  },
+  "verified_separator_rows": [
+    {
+      "minimum": 703,
+      "step": 27,
+      "odd_count": 20,
+      "state": 18296,
+      "suffix_lower": 10458256051,
+      "requested": 1856546379544,
+      "suffix_upper": 1370784537116672
+    },
+    {
+      "minimum": 1055,
+      "step": 7,
+      "odd_count": 6,
+      "state": 6014,
+      "suffix_lower": 50031510739261339,
+      "requested": 3193334614671652022,
+      "suffix_upper": 419694731239453582426112
+    }
+  ],
+  "exact_odd_count_41_starts": [235, 415, 463, 619, 623, 811, 815, 823, 835, 859, 871, 1087, 1127],
+  "published_text_edited_by_reviewer": false
+}
