@@ -162,3 +162,48 @@ No generic positive-cycle exclusion is claimed.
 
 **Return:** still working within the assigned LCYCLE2 mission. This
 record is an initial source candidate, not a completion claim.
+
+
+## 5. Hosted proof diagnostics and correction — exact result
+
+The first changed candidate at \`19ee1f537b30babc224e278df429a657936ab740\`
+was **not** successful. Authenticated [run 40063463483/1](../../../../../../lean/check-results/LCYCLE2/19ee1f537b30babc224e278df429a657936ab740/40063463483-1.json)
+reported failed, with four exact elaboration defects in the new source:
+the repeated-false count simplification, commutation of \`1+|es|\`,
+uncontrolled rewriting of \(e\) inside \(e-1\) in the block power
+calculation, and referencing an unavailable variable \`x\` in
+the empty-path induction branch. These are specific broken proof terms,
+not evidence that the source mathematical transfer is false.
+The inherited 26 requested queries still printed allowed axioms.
+
+The corrected source on **\`lean02/lcycle2\` at
+\`281714ab206007f0a48d210ffd137338b5cce0ba\`**,
+\`Cycles.lean\` blob
+\`534066606d64e15192ecbf355b1eb768e6bdf1e6\`,
+uses (1) an explicit induction to count false replicates,
+(2) \`Nat.add_comm\`, (3) a targeted \`congrArg\` for exponent
+replacement before \`pow_succ\`, and (4) \`Path.nil _\`.
+There were no changed statements or additions to RawCycle assumptions.
+
+**PASS:** authenticated [compiler run 40063709653/1](../../../../../../lean/check-results/LCYCLE2/281714ab206007f0a48d210ffd137338b5cce0ba/40063709653-1.json),
+report blob **\`d7d9e63a73ee3f3fe422587decc227c94abf8739\`**.
+The trusted publisher recorded source commit/branch, owned
+\`Cycles.lean\` blob \`53406660...\`, unchanged \`Rooting.lean\`
+blob \`d8176607...\`, exactly two targets, complete untuncated
+diagnostics, and zero exit codes for dependency/toolchain,
+Mathlib cache, Words and both owner module builds.
+The nine new requested principal axiom queries returned no
+\`sorryAx\`; their actual sets are empty or subsets of
+\`{propext, Classical.choice, Quot.sound}\`.
+The previously checked 26 inherited principal queries continue
+to have only permitted axioms. This is actual candidate compilation
+and selected proof-print coverage, **not** independent semantic review,
+accepted-namespace provenance audit or \`leanchecker\` replay.
+
+**Next direction after this significant result:** preserve the proved
+odd-start adapter unchanged, and provide source-carrying physical
+rerooting from an arbitrary binary phase with a demonstrated occurrence
+of a true bit. Prove the equality of original \(n,u\) with the rotated
+binary itinerary and then distinguish nonunit-root and least-period
+guards rather than assume them. If rerooting unexpectedly fails,
+export the smallest exact missing physical-state or list identity.
