@@ -1,0 +1,13 @@
+SAVED-DATA CHECKPOINT 16/192; new transitions=0
+SAVED-DATA CHECKPOINT 32/192; new transitions=0
+SAVED-DATA CHECKPOINT 48/192; new transitions=0
+SAVED-DATA CHECKPOINT 64/192; new transitions=0
+SAVED-DATA CHECKPOINT 80/192; new transitions=0
+SAVED-DATA CHECKPOINT 96/192; new transitions=0
+SAVED-DATA CHECKPOINT 112/192; new transitions=0
+SAVED-DATA CHECKPOINT 128/192; new transitions=0
+SAVED-DATA CHECKPOINT 144/192; new transitions=0
+SAVED-DATA CHECKPOINT 160/192; new transitions=0
+SAVED-DATA CHECKPOINT 176/192; new transitions=0
+SAVED-DATA CHECKPOINT 192/192; new transitions=0
+{"combinations": {"descent+minimum_cap": {"covered": 192, "latest": 56, "latest_starts": [31], "sum_first_times": 1838}, "descent+minimum_cap+suffix_envelope": {"covered": 192, "latest": 39, "latest_starts": [671], "sum_first_times": 1489}, "descent+product_upper+suffix_envelope": {"covered": 192, "latest": 39, "latest_starts": [671], "sum_first_times": 1419}}, "minimum_cap_histogram": {"4": 1, "6": 1, "7": 1, "10": 1, "11": 1, "12": 1, "15": 1, "16": 1, "18": 1, "19": 1, "31": 1}, "minimum_cap_hits": 11, "packing_only_before_guard_failure": [895, 1087, 1103, 1139, 1147], "packing_strictly_earlier": [703, 871, 895, 959, 991, 1007, 1051, 1055, 1087, 1103, 1115, 1127, 1135, 1139, 1147, 1151], "residue_counts": {"11_mod_32": 24, "23_mod_32": 24, "3_mod_16": 48, "five_step_survivor": 96}, "scope": "192 saved traces only; zero new transitions", "status": "complete", "trace_sha256": "1b49edac9e47d060be872e53e4ebaa696a97c238f401d011b1892a17e63df578"}
