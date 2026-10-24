@@ -3,7 +3,7 @@
 Date: 2026-10-24 America/Los_Angeles. Author: AGATE1.
 Authority: explicit maintainer resume under sr01-direct-02.md, blob
 0508c5412d0bda4bd517adfcbdc425a4b1afc900; bounded supporting computation only.
-Status: preregistered before execution. Prior artifacts are preserved.
+Status: all selected phases completed; original preregistrations preserved below.
 
 ## Question and fixed domain
 
@@ -261,3 +261,27 @@ same integer floor, or the target head is not excluded; preserve outcome and
 no improvement. INVALID: mismatch with peer head/address stops dependent
 interpretation and is reported rather than silently adopting peer arithmetic.
 No independently authored semantic review is claimed for this new transport.
+
+## Phase D outcome and complete resource closure
+
+The head, translation16739677,14 odd inputs and address1989627 modulo2097152
+match the peer result. All seven departure loss fractions were checked; their
+minimum is256/2187. The proposed canonical cap has exact floor960412 and,
+after native7/11 mod12 rounding, ceiling960407. The same ceiling covers the
+numerical minimum via m<=c, with no root identification or iteration of minima.
+This is the POSITIVE branch. Source head_transport.py and head-transport.json
+record exact recipes and input hashes; source SHA-256 is
+ad83c1f1b960b69fe30bc56cdf1476175df48fbadbe74429b47a3ddc73d35930.
+The21 formal affine updates, seven small loss choices and one scalar cap
+calculation completed in0.001260 seconds, with zero trajectory transitions.
+
+All four selected phases are complete. A/B used73192 rational transitions on
+seven fixed original-row words; C/D used no new trajectory or full word.
+No ordinary integer starting point was iterated by AGATE1. Independent peer
+proof review is distinct from these author checks; ONYX's stated acceptance
+covers R1/R2 analytically, not the later R4–R6 numerical/source package.
+The full original code, exact JSONL evidence, receipts and logs are retained
+for the conversation's downloadable bundle. Repository compact receipts and
+this record disclose any original-versus-comment-normalized source bytes.
+No run, installation, external job or Lean check remains active. No row census
+or additional experiment is selected by this closure.
