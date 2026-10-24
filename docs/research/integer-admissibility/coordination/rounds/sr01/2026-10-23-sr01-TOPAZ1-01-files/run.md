@@ -197,3 +197,118 @@ rejections. The tampered-transition control was rejected. Later states and bits
 were not used and no trajectory was generated. The complete unchanged checker
 stdout is `onyx-short-replay.json`, with exact source hashes. This is replay of
 ONYX1's independent checker, not a new independent implementation.
+
+## Joint canonical/incoming comparison — preregistered
+
+Question: does T7's common completion stratum strengthen the independently
+relaxed canonical and incoming tests on the same saved actual prefixes?
+
+Inputs: ONYX1 `traces.jsonl`, Git blob
+`363a1766658396c859903b03abfc8f4aa42e49b5`, SHA-256
+`1b49edac9e47d060be872e53e4ebaa696a97c238f401d011b1892a17e63df578`.
+Use only each original candidate and its first29 states/28 bits. The complete
+192-member carrier, distinctness of starts, all saved transitions and bit
+parities through that boundary are checked before interpretation. No new
+state, trajectory, start, parameter row or word family is generated.
+
+First evaluate the four exact T7 upper extrema at empty prefix for least
+incoming exponents e=2,3,4,5. For canonical cap c_t=floor(65t/41), the full
+maximal positions are min(c_t,25-e+t). These decrease coordinatewise with e,
+so the least allowed e gives the largest upper endpoint within each native
+m mod9 class. Save exact numerator, denominator, integer floor and the resulting
+subcarrier; do not assert that its rational extremizer has that native class.
+
+At each j=0,...,28, s ones and y=x_j, set N=65-j, r=41-s and
+E=2^N*m-3^r*y. Reject infeasible canonical prefixes first. Compare (i) the T6
+canonical interval, (ii) its intersection with the union of AGATE's unrestricted
+exact-incoming-exponent intervals, and (iii) the T7 joint interval union.
+Only e with 2<=e<=N-r+1 and 2^e*m mod9 in{4,7} are admitted. Preserve the
+first rejection of each test, required numerator and all endpoint bands at
+each relevant first witness. A pass is interval admission, not exact attainment.
+
+Record original192 and derived130 scopes; retain any newly derived carrier
+only after this complete inclusion argument and exact fixed arithmetic.
+Report earliest-step gains, root-only gains, and maximum rejection depth.
+A gain is finite strengthening, not a complexity bound; no gain terminates
+the tested comparison. Either outcome authorizes no expanded domain.
+
+Command from TOPAZ1 artifact directory: `python -u joint_caps.py`.
+Limits: 30 seconds, one CPU, Python3.12 standard library, at most5,568
+saved-prefix positions and25 exponent classes per position, <=2MB output.
+Write one flushed record per start to `joint-caps.jsonl` and progress to
+`joint-caps.log`; write `joint-summary.json` on success. Preserve partials.
+
+Independent validation is also authorized within the same scope: the
+noncoauthor reviewer may implement a checker using full-word position extrema
+and fixed-root numerators instead of the producer's suffix recurrence.
+Run it once for the same5,568 positions, <=30 seconds and<=100KB stdout,
+captured as `joint-verification.json`. Any discrepancy blocks the affected
+numerical uptake until explained; no new producer run follows automatically.
+
+## Root-residue coupling — six fixed extrema, preregistered
+
+The T7 comparison completed once with exit0: 5,568 saved boundaries,
+eight earlier failures versus both canonical and separate-hull tests,
+three additional boundary-zero exclusions (827,835,863), and maximum
+depth28 still attained uniquely by223. Full progress is `joint-caps.log`;
+exact first-witness bands are `joint-caps.jsonl`. Independent validation
+is pending. No repeated producer run is planned.
+
+A subsequent analytic audit identified a stricter attachment within the same
+canonical/incoming language: the rational root residue r modulo9 fixes the
+parity of q-p_39 because 2^e X=1+3*2^(p_39-q) modulo9. The previous extrema
+were deliberately not claimed to attain a prescribed root residue.
+
+Evaluate exactly six analytically specified maxima, one for each r in
+{1,2,4,5,7,8}, with least allowed e from {1:2,2:3,4:2,5:3,7:4,8:5}.
+Let q=65-e and let a be the largest integer<=min(61,q-1) with q-a even
+when2^e*r mod9=4 and odd when it is7. Use positions
+min(floor(65t/41),a-39+t) for t=0,...,39 and q for t=40.
+The monotonicity proof, not a word search, selects these maxima.
+
+Verify the six full numerators, their rational root residues modulo9,
+the symbolic losses from the mechanical numerator, and their exact integer
+floors. Derive the resulting necessary subcarrier from the original192,
+preserving its comparison with130 and127. This computes six fixed finite
+sums and integer filtering; it generates no orbit or phase history, searches
+no word family and expands no parameter row. The existence/sharpness claims
+are analytic and require separate noncoauthor semantic review.
+
+Command: `python -u residue_caps.py` from this directory.
+Limits: 10 seconds, standard library, one process, six sums of41 terms,
+192 scalar comparisons,<=100KB stdout/file output.
+Save `residue-caps.json` with exact positions/numerators/losses and source hash.
+A discrepancy blocks interpretation; no automatic expansion follows.
+
+Independent validation: the noncoauthor reviewer may write
+`verify_residue_caps.py` using direct polynomial composition on the six
+fixed words and the residue congruence, rather than importing the producer.
+One execution,<=10 seconds, same six words and192 scalar comparisons,
+stdout captured as `residue-verification.json`,<=100KB.
+
+Primary six-extrema calculation outcome: exit0; all six position lists,
+root residues and symbolic losses match, with ceilings867,856,846,835,796,766
+for residues1,2,4,5,7,8 respectively. The necessary carrier has123 starts,
+removing791,799,827,835,851,859,863 from130. This is candidate arithmetic
+pending the preregistered independent validation and semantic review.
+
+Independent T7 validation outcome: the frozen checker
+`verify_joint_caps.py`, SHA-256
+`088fb20c77b100c7091329d4e291d0e3e0b504e6c4c47b22a9eec19dd24eb355`,
+ran once with exit0 and ACCEPT. It independently validated 192 starts,
+5,376 saved transitions,5,568 boundaries and13,494 formal exponent bands,
+every first witness and the full summary. It confirms eight earlier failures,
+the127-start carrier and unchanged maximum28, last223. Complete process output
+(including stderr progress) is `joint-verification.log`; the terminal stdout
+JSON alone is `joint-verification.json`. No producer rerun or new trajectory
+was used. This closes the numerical review for Entry6 at its fixed scope.
+
+Independent residue validation outcome: `verify_residue_caps.py` ran once
+with exit0 and ACCEPT. Its frozen SHA-256 is
+`bf4313c3e3c41ec8f920c65e316e19eec1c76f9b9a116888aaa81aefa9b411b7`.
+It independently composed the six prescribed formal words (390 coefficient
+updates), validated all exact extrema fields and192 scalar comparisons,
+and confirmed the123-start carrier and every listed removed start.
+The complete stdout is `residue-verification.json`. No orbit generation,
+word search, expanded row or producer rerun occurred. All selected runs
+and their validation now have terminal outcomes; none remains pending.
