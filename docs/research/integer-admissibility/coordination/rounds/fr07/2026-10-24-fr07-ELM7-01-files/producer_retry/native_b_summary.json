@@ -1,0 +1,103 @@
+{
+  "cap_exclusive": 38685626227668133590597632,
+  "elapsed_seconds": 4.12,
+  "lengths": [
+    12,
+    13
+  ],
+  "results": [
+    {
+      "admitted": [],
+      "admitted_count": 0,
+      "count": 1352078,
+      "ell": 12,
+      "expected": 1352078,
+      "minimum": 890598361359058544126590975,
+      "minimum_witness": {
+        "after_one_run": 14603106023754333769584705756996809,
+        "cuts": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          12,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "ell": 12,
+        "image": 880447809043383339492311039,
+        "positive_exponents": [
+          2,
+          2,
+          2,
+          3,
+          2,
+          7,
+          5,
+          2,
+          2,
+          2,
+          2,
+          5
+        ],
+        "rho": 40026240704321665123,
+        "source": 890598361359058544126590975
+      },
+      "native_control_count": 10,
+      "residue_sequence_sha256": "2ef94b07997bc53dbf0871ad445eb8fca807097ac76511c35d283d786ff6fd5f"
+    },
+    {
+      "admitted": [],
+      "admitted_count": 0,
+      "count": 1352078,
+      "ell": 13,
+      "expected": 1352078,
+      "minimum": 49222145011978669972783103,
+      "minimum_witness": {
+        "after_one_run": 538062373578176998285606834182497,
+        "cuts": [
+          1,
+          2,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          15,
+          19,
+          20,
+          22
+        ],
+        "ell": 13,
+        "image": 48661137963558550055682047,
+        "positive_exponents": [
+          2,
+          2,
+          4,
+          2,
+          2,
+          2,
+          3,
+          2,
+          5,
+          5,
+          2,
+          3,
+          3
+        ],
+        "rho": 44261573469801527395,
+        "source": 49222145011978669972783103
+      },
+      "native_control_count": 8,
+      "residue_sequence_sha256": "aaea84709326f96c6de186258f8afe79caf3104deefede9b3e9ed93631ef0e0d"
+    }
+  ],
+  "script_sha256": "ae2b10c4cb19e4097ff39b75ca1108afe22ba06133c67daa4f8dcf1d83ec9efa",
+  "status": "complete",
+  "total_count": 2704156
+}
