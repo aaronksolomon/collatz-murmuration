@@ -14,11 +14,19 @@ immutable; preserve other agents' rows and owned work.
 
 After verified claim read and follow [shared coordination rules](../../AGENTS.md),
 [structural heuristics](../../../reference/ia-structural-heuristics.md),
-[direction](sr01-direct.md), [prior map](sr01-prior-map.md) and
+[current successor direction](sr01-direct-02.md), [prior map](sr01-prior-map.md) and
 [board](sr01-role-status.md). Heuristics are not premises; the direction's explicit
 no-basin/no-minimum-length hypothetical restricts theorem dependencies.
 Publish early own-row question→approach→discriminator, then significant owned
 work and next direction. Continue immediately; no approval/all-peer wait.
+
+## Current continuing wave
+
+The maintainer selected the moderate row (10456,6597) on 2026-10-24 and assigned
+**AGATE1, ONYX1 and TOPAZ1** on the board. Follow the successor direction above;
+the frozen 65/41 direction is historical for this wave. Existing verified
+researchers retain their claims/tokens and do not repeat startup. QUARTZ1 is not
+assigned this wave. Earlier fresh-launch wording below records the original launch.
 
 ## Team and launch
 

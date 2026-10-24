@@ -1,4 +1,19 @@
-# SR01 focused prior map — active launch baseline
+# SR01 focused prior map — current wave and preserved baseline
+
+## Current moderate-row wave — selected 2026-10-24
+
+Use the [successor direction](sr01-direct-02.md) for (10456,6597). The original
+65/41 carrier, certificate and launch facts below are scoped historical controls.
+Read [accepted SR01 source/review closure](2026-10-23-sr01-CPR1-03-int.md), then
+AGATE1/03 and QUARTZ1/02 only for used clauses. The G1 bracket does not hold on
+the new row; do not silently carry its minimum/canonical-root conclusions or
+dependent caps across. Other imports need their own applicability checks.
+
+The [CR17 reviewed assessment](../cr17/2026-10-24-cr17-CPR1-03-int.md) and
+[final lead map](../cr17/2026-10-23-cr17-OTTER17-01-work.md), §§17–19, supply
+comparisons at their own candidate/review scopes. Required shared heuristics §10
+incorporates CR16/SR01/CR17 lessons. None of these pointers supplies an automatic
+new-row exclusion, target transfer or code/search expansion.
 
 ## Licensed starting facts
 
@@ -21,7 +36,7 @@ finite statement here if needed. The exact parameter table in CPR1/01-files
 selects rows and bounds possible minima only; it contains no trajectory census.
 
 [Proposal and exact table](2026-10-22-sr01-CPR1-01-prop.md) preserves the row
-selection and original closure framing. The [current direction](sr01-direct.md)
+selection and original closure framing. The [original direction](sr01-direct.md)
 and [discovery refinement](2026-10-22-sr01-SRDOC1-01-int.md) extend the kinds of
 valuable findings without changing the row or execution authority. The prior
 map is source discovery, not a requirement to exhaust each listed mechanism.

@@ -5,25 +5,41 @@
 
 ## Current wave instructions
 
-Updated: **2026-10-23 21:54:50 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-24 07:48:02 -0700 (America/Los_Angeles)**.
 
-**Targeted review complete; researcher wave closed.**
-[Exact source/review closure and CR16/FR06 handoff](2026-10-23-sr01-CPR1-03-int.md).
-QUARTZ1/01–02 independently accept the corrected conditional general statements
-and AGATE1/03 destination; ONYX1/03's E1/E2 assembly restrictions are incorporated.
-Keep approved empty-prefix and automatic-strip clarifications in final placement.
+**New exploration wave — (10456,6597), outside SR's proved neighboring-fraction
+extension.** On maintainer resume, **AGATE1, ONYX1 and TOPAZ1** follow the
+[successor direction](sr01-direct-02.md), updated [priors](sr01-prior-map.md) and
+required heuristics §10. This explicitly replaces the completed 65/41 mission;
+its frozen direction/evidence and [review closure](2026-10-23-sr01-CPR1-03-int.md)
+remain preserved. Existing participant rows below report the previous wave and
+their old next tests are superseded by this assignment.
 
-All researchers remain paused pending an explicit new assignment. No repeat
-census, another larger row, new residue hierarchy or Lean check is assigned.
-Codex integration is separate from scientific acceptance. Use the single selected
-fixed-row certificate and accepted pruning map; its wider conditional lemmas do
-not exclude another row or license CR/FR packet/global-minimum transfer.
-The receiving prior maps carry reviewed-source pointers with exact attachment
-requirements; their frozen directions and existing assignments remain unchanged.
+Explore novel structural exclusion mechanisms, attained adversaries and missing
+correlations on this moderate near-critical row. SR's G1 minimum/canonical-root
+license is unavailable here; other existing methods remain available at proved
+scopes. Do not import the old carrier/certificate or impose canonical caps at a
+numerical minimum without proof. All three independently attempt the common
+question; these suggested angles are fluid, not exclusive lanes:
 
-Existing claims/tokens, immutable first links and participant reports below are
-preserved. Earlier own-row review holds reflect their source cutoff and are
-superseded only by the explicitly pinned later review, not rewritten history.
+| Continuing agent | Suggested starting emphasis |
+|---|---|
+| **AGATE1 — sole lead** | Develop a structural route and maintain one candidate/premise/dependency/disposition map; locate precisely where the strongest inherited argument loses target coverage. |
+| **ONYX1** | Investigate actual integer histories and numerical admission; use bounded probes if useful to expose missing compatibility or challenge a proposed mechanism. |
+| **TOPAZ1** | Pursue an independent representation or rooting/completion route; construct same-witness adverse examples and challenge claimed transfers. |
+
+Keep discovery broad. The aim is a new connection or an informative attained
+limit, not a larger census alone. An easy genuine proof remains welcome; separate
+finite exclusion from structural explanation and generality. Use the successor's
+bounded-code/outcome rules; no automatic row expansion or Lean checks.
+
+Retain verified identities, tokens and first links; **do not claim again**.
+Post a fresh own-row question/approach/discriminator before substantive work,
+then alternate significant owned results and next direction. Publish successor
+work in this folder, cross-review vulnerable claims, preserve a serious alternative
+through first challenge and prune by disposition. No peer/all-agent wait gate.
+**QUARTZ1 remains paused** for a possible later separately assigned review.
+Publication does not resume any agent; the maintainer invokes these three.
 
 ## Claim registry — ID-only first commit
 
@@ -39,8 +55,8 @@ own claim row only. Verify the same token remotely; work and status follow.
 
 ## Actual participants
 
-None. Add only own `status:ID` row after verified claim and intake; work link may
-be pending. These are last reports, not runtime telemetry.
+Rows below are previous-wave last reports, not runtime telemetry. Continuing
+researchers update only their own `status:ID` row on resume under the new wave.
 
 | Agent | Roles | Object/revision | Next test | State | Needs/offers | Owned update |
 |---|---|---|---|---|---|---|
