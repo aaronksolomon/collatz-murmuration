@@ -1,0 +1,43 @@
+{
+  "backward_transitions": 31368,
+  "cap_entries": 6597,
+  "independent_noncoauthor_review": false,
+  "integer_trajectories": 0,
+  "new_words": 0,
+  "producer_accounting_correction": {
+    "duplicate_extractions": 5186,
+    "main_passes": 31368,
+    "total_recurrence_evaluations": 36554
+  },
+  "profiles": [
+    {
+      "canonical_floor": 960483,
+      "canonical_phase": 0,
+      "gap_floor": 0,
+      "min_floor": 960483,
+      "min_phase": 0,
+      "name": "mechanical"
+    },
+    {
+      "canonical_floor": 960079,
+      "canonical_phase": 485,
+      "gap_floor": 0,
+      "min_floor": 960079,
+      "min_phase": 485,
+      "name": "tail_cap"
+    },
+    {
+      "canonical_floor": 432638,
+      "canonical_phase": 4701,
+      "gap_floor": 346,
+      "min_floor": 432291,
+      "min_phase": 0,
+      "name": "split_A_mechanical_B_grouped"
+    }
+  ],
+  "sha256": {
+    "rooting-evidence.json": "7204708482d8ec5bb0ad9972df18989e317dba0216af298a9bec2fd374c8966c",
+    "verify_rooting.py": "616a4db34efd4056bc2bfd6032ae9cad89f334ada006f4e0ac675e7e6c04066a"
+  },
+  "status": "ACCEPT_AUTHOR_CROSSCHECK"
+}
