@@ -1,0 +1,106 @@
+{
+  "status": "PASS",
+  "reviewer": "/root/independent_review",
+  "source_blob": "b62ea184e851bda89049a07c6a93de527a0ebc34",
+  "domain": "saved data only; no trajectory generation",
+  "alternative130": {
+    "records": 130,
+    "mechanisms": {
+      "strict_descent": 129,
+      "minimum_product_deficit": 1
+    },
+    "max_boundary": 45,
+    "last": [
+      91,
+      45,
+      28,
+      61
+    ],
+    "product_witness": [
+      703,
+      31,
+      21,
+      3431
+    ]
+  },
+  "canonical192": {
+    "records": 192,
+    "boundaries_inspected_at_most": 29,
+    "max_boundary": 28,
+    "last": 223,
+    "step_zero_rejections": 62,
+    "first_failure_reason_counts": {
+      "lower": 24,
+      "geometry": 111,
+      "upper": 57
+    },
+    "selected": [
+      {
+        "m": 703,
+        "j": 15,
+        "a": 13,
+        "x_j": 34262,
+        "reason": "upper",
+        "lower": 22876524019505,
+        "residual": 7702971418490890,
+        "upper": 7475922081024736
+      },
+      {
+        "m": 671,
+        "j": 27,
+        "a": 19,
+        "x_j": 5831,
+        "reason": "upper",
+        "lower": 31376865305,
+        "residual": 1460116979345,
+        "upper": 1452771370984
+      },
+      {
+        "m": 223,
+        "j": 28,
+        "a": 18,
+        "x_j": 325,
+        "reason": "lower",
+        "lower": 94134790219,
+        "residual": 52353505481,
+        "upper": 757766745101
+      },
+      {
+        "m": 1055,
+        "j": 0,
+        "a": 0,
+        "x_j": 1055,
+        "reason": "upper",
+        "lower": 36472994178147530851,
+        "residual": 443618817611974254595,
+        "upper": 364625035073295549935
+      }
+    ]
+  },
+  "incoming_gains_over_canonical": {
+    "trailing_mod3": [],
+    "trailing_mod9": [],
+    "incoming_union": []
+  },
+  "incoming_gains_over_generic": {
+    "trailing_mod3": [
+      703,
+      1055
+    ],
+    "trailing_mod9": [
+      703,
+      1055
+    ],
+    "incoming_union": [
+      703,
+      1055
+    ]
+  },
+  "sha256": {
+    "assemble_certificate.py": "f19a15ce3de7ac2821dc08fc754b0ba3171c18f57ecaf0549fc7b021c8cca43c",
+    "minimal-certificate.csv": "e5b537718309742f2d2c89c740396eb8c4c5311e2a92b05e8e0a5e042a9ffe93",
+    "minimal-summary.json": "9dc9fa863b82414b9f9aeab3e37cea3d8471462ccb8563b4db8380488ba641b4",
+    "prefixes.jsonl": "17b4fa02c325e3d6ec1612de1d73d5926dce92fcde4c16409dad398c2c96bd69",
+    "boundary-witnesses.jsonl": "868db61730110461788ca06274f402caf053d95d8a0e444167805b15294d46c6"
+  }
+}
