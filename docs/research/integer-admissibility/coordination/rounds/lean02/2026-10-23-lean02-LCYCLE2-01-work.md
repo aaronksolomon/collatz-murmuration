@@ -207,3 +207,68 @@ of a true bit. Prove the equality of original \(n,u\) with the rotated
 binary itinerary and then distinguish nonunit-root and least-period
 guards rather than assume them. If rerooting unexpectedly fails,
 export the smallest exact missing physical-state or list identity.
+
+
+## 6. Arbitrary original binary phase — physical rotation compiled
+
+**PASS:** second owned candidate at `lean02/lcycle2`,
+commit `0ea4cd6c7d56b2e44dac974070b2168f69004c1c`,
+Cycles blob `e40164e9a5c1cfb6f8f682cd0630c63d057a9720`;
+Rooting remains the inherited
+`d817660754773fdb2800354ab4249b887c3c8c5a`.
+[Run 40064031391/1](../../../../../../lean/check-results/LCYCLE2/0ea4cd6c7d56b2e44dac974070b2168f69004c1c/40064031391-1.json)
+has authenticated passed report at Git blob
+`3a00d2db8ed24d2cc9879858707dfe7b526a5a89`,
+both targets completed exit zero with untruncated diagnostics.
+All five newly requested principal queries have no `sorryAx`,
+using only permitted `propext`, `Classical.choice`,
+`Quot.sound` (two have no axioms at all).
+All inherited and first-nine queries retain their successful coverage
+on this exact source revision. Source/semantic adoption remains pending
+independent review and LCR1 promotion.
+
+**Actual new theorem:**
+`BinaryCycle.toRaw_at_some_odd` accepts an actual arbitrary-root
+`c : BinaryCycle bits` and proof that `true ∈ bits`.
+It constructs a *literal* decomposition
+`bits = a ++ (true :: b)`, physical prefix
+`BinaryPath a c.root y`, and a positive-letter nonempty
+`w` and genuine `d : RawCycle w` with
+
+```text
+d.root = y
+expandBinary w = true :: (b ++ a)
+totalExponent w = bits.length
+w.length = bits.count true
+```
+
+The same actual source binary path is split at `a` and recomposed as
+`(true::b)++a`. It proves the source-positive implication
+`0 < c.root → 0 < d.root ∧ 0 < determinant w`, by propagating
+positivity along **that exact prefix**. The arbitrary binary input
+thus needs only an exhibited odd occurrence, not an odd *initial*
+source phase. The first-nine odd-start theorem is preserved and
+consumed, not reconstructed. This is now a compiled original-binary
+**positive cycle → positive odd-step raw cycle** transfer.
+
+**Exact period/nontriviality obstruction:** The source binary
+cycle with bits `[false,true]` and root 2 follows physical
+states `2 → 1 → 2`; it is positive and has original
+`c.root=2>1`, but the **only odd cut** has physical
+`y=1`, whose `RawCycle` word is `[2]`.
+Therefore `c.root>1` at an arbitrary original binary cut
+does *not* imply `d.root>1` at the odd cut. Repeating this
+trivial itinerary yields arbitrarily long printed words; the
+condition `bits.length>2` does *not* establish nontriviality
+or least period. The next theorem should take an **explicit
+physical odd-cut witness** with `y>1` and preserve that exact
+witness; separately identify how the CC nontrivial/least-period
+source hypothesis licenses such a cut, rather than postulating
+it in `BinaryCycle`.
+
+**Next discriminator:** prove physical binary-prefix endpoint
+uniqueness and the source-supplied nonunit-odd-cut adapter, retaining
+the chosen `a,b,y` and original `bits` `n,u`.
+A failed endpoint-equality lemma would expose a critical witness
+bridge; a passing result exports the clean restricted signature
+for an independently reviewed source-to-endpoint consumer.
