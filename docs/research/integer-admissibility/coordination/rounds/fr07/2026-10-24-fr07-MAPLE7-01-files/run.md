@@ -52,3 +52,16 @@ Status before execution: preregistered, not run.
 
 Pending execution. This section will be appended after completion without
 changing the preregistration above.
+
+
+A1 launch note: the first detached launcher returned before any progress or data was emitted; no summary or checkpoint was present in the next execution cell. Empty launch1.log is preserved. No arithmetic result is attributed to that attempt. Retrying the identical bounded command with a detached child and a parent kept alive until child exit; no domain or formula change.
+
+A1 completed on the unchanged domain: detached child exit code 0; Python 3.12.14; 190/190 exact rows, 82 positive and 108 nonpositive formula maxima. Uniform floors for ell21–24 are 500, 1790, 1985, 2004. No selected length is excluded. Smaller J coverage is the preregistered monotonic comparison, not an executed extra panel. The successful run finished within the first one-second tool yield. The earlier empty-output launch supplies no evidence.
+
+Preserved artifact SHA-256 checksums:
+
+- evaluate_bounds.py: 70110c83f4e508aa60dc9eb526663b0f021a1d7afe74a1f348d080ff125e7711 (4245 bytes)
+- bounds.csv: 4e43a1c4f489e97f66103c4a856cf8766a82493faa24c92399d1637eeae7e542 (37770 bytes)
+- summary.json: b891e8ab5c24fded9cca3726b0e75ac9d785575a2d797f910157349ae7673d9b (5932 bytes)
+- audit.log: ee22ba37a01729bcb608ae9270ed63907d458f3924a5be5fc1dcf1f6aab08d9f (1133 bytes)
+- launch1.log: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 (0 bytes)
