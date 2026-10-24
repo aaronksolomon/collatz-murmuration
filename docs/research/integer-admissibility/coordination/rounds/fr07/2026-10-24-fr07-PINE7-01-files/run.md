@@ -89,3 +89,20 @@ The initial independent report hash before producer inspection was d9d74678cd518
 Main evidence publication commits: log6e2ef9ecb1442071aaab911a7bf8151fda907082; rowsba391c7306e0f89e9ed8f1992b1a4e9cc84cdfca; summary304a90b5b345bff2cba6a781b75171f3cf00246c. Independent checker/report publication commits:e40c607a5a093711a76f4462bb9a14e499a258dc andd64e660225b573758269199cfa2245a4138d844a.
 
 No actual cycle/source attainment, exited-image capacity upper, selected-length exclusion, installation, external job or formal Lean check was inferred/performed. This completes the registered finite run series; further activity is analytic comparison on the assigned original target, not automatic panel expansion.
+
+## Final-byte publication check
+
+The original producer publication omitted one final newline relative to
+the executed local file. The final remote producer blob
+`f76d2f57ee433eb79bb8686b0406c88f0afd9381` now matches the exact executed
+10,770-byte file and its SHA-256 printed above. This is a final-newline
+repair only: no executable statement, domain, output or review changed,
+and no rerun was made. The correction preserves the original publication
+in Git history and makes the delivered bytes match the recorded evidence.
+
+All subsequent height/cell recombinations use the already saved main
+`greedy_upper` rows and exact rational arithmetic only. They do not run
+a new source census, CF panel or root/word search; their mathematical
+scope and independent delta review are recorded in the owned work.
+
+
