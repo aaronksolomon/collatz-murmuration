@@ -1,0 +1,224 @@
+{
+  "alpha": {
+    "denominator": 19342813113834066795298816,
+    "floor": 1,
+    "fraction": "19383245667680019896796723/19342813113834066795298816",
+    "numerator": 19383245667680019896796723
+  },
+  "artifact_pins": {
+    "ba20_peer_counts.json": "ca613ec1fff6416a1cf715f308634df65b78863f",
+    "joined_bounds.json": "d11258939a9c2844f33f4f90d3ff8971a8434b65",
+    "joined_bounds.py": "81d0a6bd24638e7f931fc4f7977fec7df8268330",
+    "joined_independent_check.py": "e5b603a4d4f6178166e5d113c15999f2a5dc972d",
+    "review.md": "3b12b510f941d279e109ed1278697c2896ebbb8b"
+  },
+  "author_arithmetic_exact_match": true,
+  "class_multiplicities": {
+    "AA": 53,
+    "AB": 38,
+    "BA_actual": 0
+  },
+  "counts_by_height": [
+    {
+      "AA": 214,
+      "AA_plus_AB": 1462,
+      "AB": 1248,
+      "BA_prior": 4722,
+      "h": 0
+    },
+    {
+      "AA": 390,
+      "AA_plus_AB": 2869,
+      "AB": 2479,
+      "BA_prior": 5019,
+      "h": 1
+    },
+    {
+      "AA": 277,
+      "AA_plus_AB": 5119,
+      "AB": 4842,
+      "BA_prior": 5849,
+      "h": 2
+    },
+    {
+      "AA": 527,
+      "AA_plus_AB": 10110,
+      "AB": 9583,
+      "BA_prior": 11648,
+      "h": 3
+    },
+    {
+      "AA": 525,
+      "AA_plus_AB": 19681,
+      "AB": 19156,
+      "BA_prior": 22942,
+      "h": 4
+    },
+    {
+      "AA": 529,
+      "AA_plus_AB": 38711,
+      "AB": 38182,
+      "BA_prior": 41690,
+      "h": 5
+    },
+    {
+      "AA": 527,
+      "AA_plus_AB": 76839,
+      "AB": 76312,
+      "BA_prior": 79237,
+      "h": 6
+    },
+    {
+      "AA": 537,
+      "AA_plus_AB": 153155,
+      "AB": 152618,
+      "BA_prior": 154316,
+      "h": 7
+    },
+    {
+      "AA": 530,
+      "AA_plus_AB": 305657,
+      "AB": 305127,
+      "BA_prior": 308342,
+      "h": 8
+    },
+    {
+      "AA": 1062,
+      "AA_plus_AB": 611260,
+      "AB": 610198,
+      "BA_prior": 612453,
+      "h": 9
+    }
+  ],
+  "destination_work_blob": "a55358a81d8d8513ce5957930c17a8b4947b9452",
+  "excluded_peer_fields": [
+    "global_length",
+    "global_count",
+    "minimum_valid_upper",
+    "C_min",
+    "K_min"
+  ],
+  "heavy_6921_margin_numerator": 10308491539669586462467893,
+  "heavy_exit_strict_lower": {
+    "denominator": 38726058781514086692095539,
+    "floor": 6921,
+    "fraction": "268033361318398663582455693312/38726058781514086692095539",
+    "numerator": 268033361318398663582455693312
+  },
+  "height_specific_cardinality_bounds": [
+    {
+      "exit_count_lower": 6929,
+      "h": 0,
+      "source_count_lower": 15320,
+      "source_exit_union_count_lower": 22249
+    },
+    {
+      "exit_count_lower": 13885,
+      "h": 1,
+      "source_count_lower": 30639,
+      "source_exit_union_count_lower": 44524
+    },
+    {
+      "exit_count_lower": 28079,
+      "h": 2,
+      "source_count_lower": 61277,
+      "source_exit_union_count_lower": 89356
+    },
+    {
+      "exit_count_lower": 56222,
+      "h": 3,
+      "source_count_lower": 122553,
+      "source_exit_union_count_lower": 178775
+    },
+    {
+      "exit_count_lower": 112712,
+      "h": 4,
+      "source_count_lower": 245105,
+      "source_exit_union_count_lower": 357817
+    },
+    {
+      "exit_count_lower": 225749,
+      "h": 5,
+      "source_count_lower": 490209,
+      "source_exit_union_count_lower": 715958
+    },
+    {
+      "exit_count_lower": 451789,
+      "h": 6,
+      "source_count_lower": 980417,
+      "source_exit_union_count_lower": 1432206
+    },
+    {
+      "exit_count_lower": 903839,
+      "h": 7,
+      "source_count_lower": 1960833,
+      "source_exit_union_count_lower": 2864672
+    },
+    {
+      "exit_count_lower": 1808004,
+      "h": 8,
+      "source_count_lower": 3921665,
+      "source_exit_union_count_lower": 5729669
+    },
+    {
+      "exit_count_lower": 3616035,
+      "h": 9,
+      "source_count_lower": 7843329,
+      "source_exit_union_count_lower": 11459364
+    }
+  ],
+  "limitations": "Analytic inclusion and cell eligibility are reviewed separately. No attained source, global disjoint image stock, image capacity upper, or selected20 exclusion is certified.",
+  "maximizing_heights": [
+    0
+  ],
+  "maximum_normalized_two_term_count": {
+    "denominator": 1,
+    "floor": 1462,
+    "fraction": "1462",
+    "numerator": 1462
+  },
+  "peer_independent_report_blob": "d0f88a81febabb26bb69062679b0d5c092eaf0a4",
+  "peer_rows_blob": "e956247f52da9173b2274ee3d3bdd03eb3f10fd0",
+  "peer_work_blob": "8c127184786852a5bad727102635c1bc41a1b95d",
+  "reviewer_code_sha256": "f8648f66d815581d30620b0d261952546ffaf8217f8f0562cad47e4255a16b1a",
+  "root_dependent_lower_constant": {
+    "denominator": 38726058781514086692095539,
+    "floor": -246530,
+    "fraction": "-9547115306687315127997074243584/38726058781514086692095539",
+    "numerator": -9547115306687315127997074243584
+  },
+  "root_dependent_lower_slope": {
+    "denominator": 452409864237659848214490507029083234781875,
+    "floor": 0,
+    "fraction": "871362535907255704325455872/452409864237659848214490507029083234781875",
+    "numerator": 871362535907255704325455872
+  },
+  "scope": "Saved peer-count equality and dependent exact arithmetic only; no CF or word rerun",
+  "source_count_fields_compared": 30,
+  "status": "ACCEPT",
+  "weighted_AA_count_sum": {
+    "denominator": 256,
+    "floor": 610,
+    "fraction": "156171/256",
+    "numerator": 156171
+  },
+  "weighted_AB_count_sum": {
+    "denominator": 128,
+    "floor": 12054,
+    "fraction": "1543003/128",
+    "numerator": 1543003
+  },
+  "whole_4039983_margin_numerator": 55229344908898608771749843,
+  "whole_trim_exit_strict_lower": {
+    "denominator": 658342999285739473765624163,
+    "floor": 4039983,
+    "fraction": "2659694580512744525340676374659072/658342999285739473765624163",
+    "numerator": 2659694580512744525340676374659072
+  },
+  "whole_trim_two_edge_start_charge": {
+    "denominator": 256,
+    "floor": 490411,
+    "fraction": "125545291/256",
+    "numerator": 125545291
+  }
+}
