@@ -1,0 +1,1318 @@
+{
+  "combinations": {
+    "descent+minimum_cap": {
+      "covered": 192,
+      "latest": 56,
+      "latest_starts": [
+        31
+      ],
+      "sum_first_times": 1838
+    },
+    "descent+minimum_cap+suffix_envelope": {
+      "covered": 192,
+      "latest": 39,
+      "latest_starts": [
+        671
+      ],
+      "sum_first_times": 1489
+    },
+    "descent+product_upper+suffix_envelope": {
+      "covered": 192,
+      "latest": 39,
+      "latest_starts": [
+        671
+      ],
+      "sum_first_times": 1419
+    }
+  },
+  "minimum_cap_histogram": {
+    "4": 1,
+    "6": 1,
+    "7": 1,
+    "10": 1,
+    "11": 1,
+    "12": 1,
+    "15": 1,
+    "16": 1,
+    "18": 1,
+    "19": 1,
+    "31": 1
+  },
+  "minimum_cap_hits": 11,
+  "packing_only_before_guard_failure": [
+    895,
+    1087,
+    1103,
+    1139,
+    1147
+  ],
+  "packing_strictly_earlier": [
+    703,
+    871,
+    895,
+    959,
+    991,
+    1007,
+    1051,
+    1055,
+    1087,
+    1103,
+    1115,
+    1127,
+    1135,
+    1139,
+    1147,
+    1151
+  ],
+  "residue_counts": {
+    "11_mod_32": 24,
+    "23_mod_32": 24,
+    "3_mod_16": 48,
+    "five_step_survivor": 96
+  },
+  "rows": [
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 7,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 11,
+      "residue_group": "11_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 19,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 23,
+      "residue_group": "23_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 31,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 35,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 43,
+      "residue_group": "11_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 47,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 55,
+      "residue_group": "23_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 59,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 67,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 71,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 79,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 83,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 91,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 95,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 103,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 107,
+      "residue_group": "11_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 115,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 119,
+      "residue_group": "23_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 127,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 131,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 139,
+      "residue_group": "11_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 143,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 151,
+      "residue_group": "23_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 155,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 163,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 167,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 175,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 179,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 187,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 191,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 199,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 203,
+      "residue_group": "11_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 211,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 215,
+      "residue_group": "23_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 223,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 227,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 235,
+      "residue_group": "11_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 239,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 247,
+      "residue_group": "23_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 251,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 259,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 263,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 271,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 275,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 283,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 287,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 295,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 299,
+      "residue_group": "11_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 307,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 311,
+      "residue_group": "23_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 319,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 323,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 331,
+      "residue_group": "11_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 335,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 343,
+      "residue_group": "23_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 347,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 355,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 359,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 367,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 371,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 379,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 383,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 391,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 395,
+      "residue_group": "11_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 403,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 407,
+      "residue_group": "23_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 415,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 419,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 427,
+      "residue_group": "11_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 431,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 439,
+      "residue_group": "23_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 443,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 451,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 455,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 463,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 467,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 475,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 479,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 487,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 491,
+      "residue_group": "11_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 499,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 503,
+      "residue_group": "23_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 511,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 515,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 523,
+      "residue_group": "11_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 527,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 535,
+      "residue_group": "23_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 539,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 547,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 551,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 559,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 563,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 571,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 575,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 583,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 587,
+      "residue_group": "11_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 595,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 599,
+      "residue_group": "23_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 607,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 611,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 619,
+      "residue_group": "11_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 623,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 631,
+      "residue_group": "23_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 635,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 643,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 647,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 655,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 659,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 667,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 671,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 679,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 683,
+      "residue_group": "11_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 691,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 695,
+      "residue_group": "23_mod_32"
+    },
+    {
+      "first_minimum_cap": {
+        "left": 10497111831622595690428565149998545385486977285263100000000000000000000,
+        "missing_odds": 20,
+        "odd_count": 21,
+        "remaining": 34,
+        "right": 10497398352115662691200262978831055943694127588018651052973797148721152,
+        "state": 3431,
+        "step": 31
+      },
+      "first_packing_cap": 27,
+      "minimum": 703,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 707,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 715,
+      "residue_group": "11_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 719,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 727,
+      "residue_group": "23_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 731,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 739,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 743,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 751,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 755,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 763,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 767,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 775,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 779,
+      "residue_group": "11_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 787,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 791,
+      "residue_group": "23_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 799,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 803,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 811,
+      "residue_group": "11_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 815,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 823,
+      "residue_group": "23_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 827,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 835,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 839,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 847,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 851,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 859,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 863,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": {
+        "left": 1939537373664291054845562112986965925861224115841282762834692889449616841887086048104677376,
+        "missing_odds": 25,
+        "odd_count": 16,
+        "remaining": 46,
+        "right": 1940223813992922366087085513584094964143846174513195465611274522423241033809981166105657344,
+        "state": 71624,
+        "step": 19
+      },
+      "first_packing_cap": 16,
+      "minimum": 871,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 875,
+      "residue_group": "11_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 883,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 887,
+      "residue_group": "23_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": 19,
+      "minimum": 895,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 899,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 907,
+      "residue_group": "11_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 911,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 919,
+      "residue_group": "23_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 923,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 931,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 935,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 943,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 947,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 955,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": {
+        "left": 320610169315741374257959672516690604021553285513415707875608117483607429324473979150574673563577877528576,
+        "missing_odds": 29,
+        "odd_count": 12,
+        "remaining": 50,
+        "right": 320669753774849809968010873065551179748004323394957723866457938642203940029757148147410962815096847335424,
+        "state": 15572,
+        "step": 15
+      },
+      "first_packing_cap": 12,
+      "minimum": 959,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 967,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 971,
+      "residue_group": "11_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 979,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 983,
+      "residue_group": "23_mod_32"
+    },
+    {
+      "first_minimum_cap": {
+        "left": 108253041168041572183970129669350665841781386459404305453938779205561680805179931396409652540644261888,
+        "missing_odds": 28,
+        "odd_count": 13,
+        "remaining": 47,
+        "right": 108279383967646391411900289153896394622447547376636679347068409866000105326679101420696385202063147008,
+        "state": 6038,
+        "step": 18
+      },
+      "first_packing_cap": 13,
+      "minimum": 991,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 995,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 1003,
+      "residue_group": "11_mod_32"
+    },
+    {
+      "first_minimum_cap": {
+        "left": 693893219552148095172742151377811262985219889703418779751022590985816369343172038327815810830094104002560,
+        "missing_odds": 29,
+        "odd_count": 12,
+        "remaining": 49,
+        "right": 693991105124741460401394497532880740628002307500403013483634089964596504433770079857505259717324269682688,
+        "state": 8180,
+        "step": 16
+      },
+      "first_packing_cap": 14,
+      "minimum": 1007,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 1015,
+      "residue_group": "23_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 1019,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 1027,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 1031,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 1039,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 1043,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": {
+        "left": 44236811525071807424398677963031839710339267691254351003061319861437955386157190396871669702698974178441368174592,
+        "missing_odds": 31,
+        "odd_count": 10,
+        "remaining": 53,
+        "right": 44246271826696652806097692665935029269405402070323993139735285201517937505083056376162345256418355048880057352192,
+        "state": 15173,
+        "step": 12
+      },
+      "first_packing_cap": 10,
+      "minimum": 1051,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": {
+        "left": 105404211706525725567616839333164880390004616520238921985499379895687816559285842779862224288515877270318447283142656,
+        "missing_odds": 32,
+        "odd_count": 9,
+        "remaining": 54,
+        "right": 105426777935793051505482191329919469425530230516940477228054118643493352206984282112000000000000000000000000000000000,
+        "state": 10151,
+        "step": 11
+      },
+      "first_packing_cap": 7,
+      "minimum": 1055,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 1063,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 1067,
+      "residue_group": "11_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 1075,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 1079,
+      "residue_group": "23_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": 5,
+      "minimum": 1087,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 1091,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 1099,
+      "residue_group": "11_mod_32"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": 4,
+      "minimum": 1103,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 1111,
+      "residue_group": "23_mod_32"
+    },
+    {
+      "first_minimum_cap": {
+        "left": 1458494663724678378609652183513213562270920270032075583453130668195855692623610000816907272492447026080505932008069791744,
+        "missing_odds": 33,
+        "odd_count": 8,
+        "remaining": 55,
+        "right": 1458798313573575344821625640780877567625440411015350495000068741689599691631435637063680000000000000000000000000000000000,
+        "state": 7154,
+        "step": 10
+      },
+      "first_packing_cap": 6,
+      "minimum": 1115,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": null,
+      "minimum": 1123,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": {
+        "left": 21327956493605469277472969669982043291026727198281052230399517818726100175833278129598544714596407366513439943307052548777574400,
+        "missing_odds": 35,
+        "odd_count": 6,
+        "remaining": 58,
+        "right": 21330484797498208425942927674844281358647277535677510111163721036624665901172913576462156067358262820395608611580868276554563584,
+        "state": 6425,
+        "step": 7
+      },
+      "first_packing_cap": 2,
+      "minimum": 1127,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": {
+        "left": 62457792238905693651207810531862750606427207247189812291388462269445963914129267556486009349894423798530672501530988541674392649728,
+        "missing_odds": 36,
+        "odd_count": 5,
+        "remaining": 59,
+        "right": 62462105675992467961257079562771685939100932298170808939292807746734004230884414520087680122880000000000000000000000000000000000000,
+        "state": 4313,
+        "step": 6
+      },
+      "first_packing_cap": 0,
+      "minimum": 1135,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": 0,
+      "minimum": 1139,
+      "residue_group": "3_mod_16"
+    },
+    {
+      "first_minimum_cap": null,
+      "first_packing_cap": 0,
+      "minimum": 1147,
+      "residue_group": "five_step_survivor"
+    },
+    {
+      "first_minimum_cap": {
+        "left": 482691188626884501002345864460307246584308291733234107238092038256956155708815077967447223037315307978882558384985758060568458144251904,
+        "missing_odds": 37,
+        "odd_count": 4,
+        "remaining": 61,
+        "right": 482716377182338300612274895595176421461827431969818214697189193909970023870249121951818977690532038366064306331970804704068698585956352,
+        "state": 5831,
+        "step": 4
+      },
+      "first_packing_cap": 0,
+      "minimum": 1151,
+      "residue_group": "five_step_survivor"
+    }
+  ],
+  "scope": "192 saved traces only; zero new transitions",
+  "status": "complete",
+  "trace_sha256": "1b49edac9e47d060be872e53e4ebaa696a97c238f401d011b1892a17e63df578"
+}
