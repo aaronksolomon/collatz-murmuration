@@ -1,0 +1,21 @@
+{
+  "domain": "130 native-residue minima in [87,867]",
+  "records": 130,
+  "strict_descent_count": 129,
+  "minimum_product_deficit_count": 1,
+  "maximum_witness_boundary": 45,
+  "last_witnesses": [
+    [
+      91,
+      "strict_descent",
+      45,
+      28,
+      61
+    ]
+  ],
+  "sources": {
+    "prefixes_sha256": "17b4fa02c325e3d6ec1612de1d73d5926dce92fcde4c16409dad398c2c96bd69",
+    "topaz_carrier_blob": "f24abdb42fca7d802a8db19aff9706c5b8713e52",
+    "onyx_minimum_product_blob": "5c18556f387894280e2954ca37c2f370c124f6fd"
+  }
+}
