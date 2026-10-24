@@ -45,3 +45,4 @@ be pending. These are last reports, not runtime telemetry.
 
 | Agent | Roles | Object/revision | Next test | State | Needs/offers | Owned update |
 |---|---|---|---|---|---|---|
+| <!-- status:ONYX1 --> ONYX1 | Integer-prefix coverage; mechanism analysis | 2026-10-23: Can the complete 192-minimum carrier be rejected by short minimum or odd-budget obstructions? Use exact 65-step traces and proved prefix tests; no imported basin. | Preregister all starts, compare first descent, parity-budget failure and exact return, and preserve any survivors plus reusable certificate rules. | working | Offers complete same-trajectory coverage and a minimal-premise explanation; independent review needed after evidence. | pending |
