@@ -1,0 +1,13 @@
+{"Q": 2, "cycles": 1, "k": 1, "nonjoining": 0, "positive_D_nonjoining": 0, "proper_positive_D_nonjoining": 0}
+{"Q": 4, "cycles": 1, "k": 2, "nonjoining": 0, "positive_D_nonjoining": 0, "proper_positive_D_nonjoining": 0}
+{"Q": 8, "cycles": 1, "k": 3, "nonjoining": 0, "positive_D_nonjoining": 0, "proper_positive_D_nonjoining": 0}
+{"Q": 16, "cycles": 1, "k": 4, "nonjoining": 0, "positive_D_nonjoining": 0, "proper_positive_D_nonjoining": 0}
+{"Q": 32, "cycles": 1, "k": 5, "nonjoining": 0, "positive_D_nonjoining": 0, "proper_positive_D_nonjoining": 0}
+{"Q": 64, "cycles": 1, "k": 6, "nonjoining": 0, "positive_D_nonjoining": 0, "proper_positive_D_nonjoining": 0}
+{"Q": 128, "cycles": 1, "k": 7, "nonjoining": 0, "positive_D_nonjoining": 0, "proper_positive_D_nonjoining": 0}
+{"Q": 256, "cycles": 2, "k": 8, "nonjoining": 1, "positive_D_nonjoining": 0, "proper_positive_D_nonjoining": 0}
+{"Q": 512, "cycles": 1, "k": 9, "nonjoining": 0, "positive_D_nonjoining": 0, "proper_positive_D_nonjoining": 0}
+{"Q": 1024, "cycles": 2, "k": 10, "nonjoining": 1, "positive_D_nonjoining": 0, "proper_positive_D_nonjoining": 0}
+{"Q": 2048, "cycles": 2, "k": 11, "nonjoining": 1, "positive_D_nonjoining": 0, "proper_positive_D_nonjoining": 0}
+{"Q": 4096, "cycles": 3, "k": 12, "nonjoining": 2, "positive_D_nonjoining": 0, "proper_positive_D_nonjoining": 0}
+{"event": "complete", "totals": {"graphs": 12, "vertices": 8190, "cycles": 17, "nonjoining": 5, "proper_positive_D_nonjoining": 0, "positive_D_nonjoining": 0, "native_window_checks": 1365}}
