@@ -1,0 +1,49 @@
+{
+  "peer_source_blob": "f24abdb42fca7d802a8db19aff9706c5b8713e52",
+  "reviewer": "/root/coverage_review (independent noncoauthor)",
+  "scope": "192 original candidate minima, first 29 states/28 transitions per candidate",
+  "sha256": {
+    "analyze_cylinders.py": "2448825c4fec17a1ba9072064d6e183064575ccf611bc114ee7a224c02195bed",
+    "cylinders.json": "b26287d11442c7badb2c851509b01c804ba9c606872369d9803c3e35eb521d92",
+    "run.md": "3712fab80120b2ed1af629935c6dc0b54d3d5b826e282dcf26831a837f800872",
+    "traces.jsonl": "1b49edac9e47d060be872e53e4ebaa696a97c238f401d011b1892a17e63df578",
+    "verify_cylinders.py": "133727b7c3b70ac45c6326e3e9117a2c1220ba779130af14b965dac05389974a"
+  },
+  "short_certificate": {
+    "first_rejection_histogram": {
+      "0": 62,
+      "10": 8,
+      "11": 1,
+      "12": 3,
+      "13": 6,
+      "15": 3,
+      "16": 3,
+      "18": 2,
+      "20": 3,
+      "21": 1,
+      "22": 1,
+      "24": 2,
+      "25": 1,
+      "27": 1,
+      "28": 1,
+      "3": 4,
+      "4": 33,
+      "5": 31,
+      "6": 2,
+      "7": 12,
+      "8": 12
+    },
+    "largest_first_rejection": 28,
+    "last_candidates": [
+      223
+    ],
+    "late_states_and_late_bits_used": false,
+    "rejected_at_boundary_zero": 62,
+    "starts": 192,
+    "tampered_transition_control_rejected": true,
+    "transitions_per_start": 28,
+    "verified_transitions": 5376
+  },
+  "status": "ACCEPT",
+  "trajectory_search_performed": false
+}
