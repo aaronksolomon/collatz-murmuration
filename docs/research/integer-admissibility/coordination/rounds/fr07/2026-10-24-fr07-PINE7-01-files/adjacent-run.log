@@ -1,0 +1,41 @@
+Python 3.12.14; platform Linux-6.18.55-x86_64-with-glibc2.39
+Domain: ell6..21, h0..9, AA/AB/BA; 480 records; exact integers only.
+toy modulus 4: 120 floor checks, 30 uniform checks
+toy modulus 8: 2136 floor checks, 282 uniform checks
+toy modulus 16: 19544 floor checks, 1370 uniform checks
+toy modulus 32: 154712 floor checks, 5594 uniform checks
+toy modulus 64: 1219672 floor checks, 22234 uniform checks
+Controls passed: {"exact_run_gate_checks": 12288, "floor_sum_checks": 1219672, "uniform_block_checks": 1952, "uniform_greedy_checks": 22234}
+ell=6: 30/480 pair records persisted
+ell=7: 60/480 pair records persisted
+ell=8: 90/480 pair records persisted
+ell=9: 120/480 pair records persisted
+ell=10: 150/480 pair records persisted
+ell=11: 180/480 pair records persisted
+ell=12: 210/480 pair records persisted
+ell=13: 240/480 pair records persisted
+ell=14: 270/480 pair records persisted
+ell=15: 300/480 pair records persisted
+ell=16: 330/480 pair records persisted
+ell=17: 360/480 pair records persisted
+ell=18: 390/480 pair records persisted
+ell=19: 420/480 pair records persisted
+ell=20: 450/480 pair records persisted
+ell=21: 480/480 pair records persisted
+ell=6: K=2991 at h=0; margin=12328; exit lower ~6157.564378; positive=True
+ell=7: K=1502 at h=0; margin=13817; exit lower ~6901.287071; positive=True
+ell=8: K=2534 at h=0; margin=12785; exit lower ~6385.825809; positive=True
+ell=9: K=4247 at h=0; margin=11072; exit lower ~5530.220052; positive=True
+ell=10: K=3588 at h=0; margin=11731; exit lower ~5859.376032; positive=True
+ell=11: K=2367 at h=0; margin=12952; exit lower ~6469.238630; positive=True
+ell=12: K=4391 at h=0; margin=10928; exit lower ~5458.295224; positive=True
+ell=13: K=4159 at h=0; margin=11160; exit lower ~5574.174113; positive=True
+ell=14: K=4093 at h=0; margin=11226; exit lower ~5607.139659; positive=True
+ell=15: K=3220 at h=0; margin=12099; exit lower ~6043.183924; positive=True
+ell=16: K=1921 at h=0; margin=13398; exit lower ~6692.005803; positive=True
+ell=17: K=3503 at h=0; margin=11816; exit lower ~5901.831659; positive=True
+ell=18: K=2641 at h=0; margin=12678; exit lower ~6332.381667; positive=True
+ell=19: K=4620 at h=0; margin=10699; exit lower ~5343.914770; positive=True
+ell=20: K=6184 at h=0; margin=9135; exit lower ~4562.731229; positive=True
+ell=21: K=12650 at h=0; margin=2669; exit lower ~1333.106694; positive=True
+COMPLETE: 480 rows; all positive=True; elapsed=2.417s
