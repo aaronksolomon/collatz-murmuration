@@ -162,3 +162,51 @@ hypothesis and restricting sharpness; INVALID if exact arithmetic or native
 recurrence fails; INTEGRAL if a fixed witness root is an integer, requiring
 external independent verification before any cycle claim. No additional search
 is selected by any outcome. Resource use and results will be appended.
+
+## Phase B outcome — all five sharp gap endpoints attained
+
+Completed once in 0.410108 seconds with 41,824 new rational-profile transitions
+(four specified words) and one reused exact Phase A profile. No ordinary integer
+start, new row or free word family was generated. All minimum/canonical phase
+placements, positive native parities, period/count claims and the five gap
+identities passed. None of these fixed roots is integral.
+
+The five sharp rational gaps have floors27,94,170,254,346. Their ordinary-integer
+four-unit lattice caps are24,92,168,252,344, and their noncanonical minimum
+ceilings are68143,234580,416561,616368,836756. The complete branch/evidence
+records preserve exact expressions as well as descriptive decimals.
+
+Published: branch_probe.py and branch-summary.json. Full 134,208-byte exact
+branch-evidence.jsonl is preserved locally in the downloadable artifact bundle;
+it is deterministic from the source and Phase A input, not an unrecorded search.
+Branch checker SHA-256:
+b7ecd95195b8ef7c78531be569626ae19a90a5cd778379b6431552600d43d1b0.
+Branch evidence SHA-256:
+1a0f62c7860c872681ffa2a19fa85311f2c26c7fcfbfc5ee9bfca7bf9d28ecef.
+The imported executed root_probe.py is the original local bytes named in Phase A;
+the published version differs only by its disclosed comment normalization.
+Author execution does not supply independent semantic acceptance.
+
+## Phase C preregistration — single exact strongest-prior comparison
+
+Question: does the existing IA-R2.22 exact height-locking threshold already cover
+the new R5 locking sector, or is it above this row's entire mechanical cap?
+No trajectory or word generation. Source: IA-R2.22 at canonical-results blob
+28e3bcd7b5849a75f3a027b3abe508dd04a9a74f.
+
+Its mu is the minimum over t of (floor(nt/u)+1-t*log2(3))/t. At the already
+specified t=2966 the candidate is 4701/2966-log2(3). Since the locking threshold
+is decreasing in mu, it suffices to compare this one candidate threshold with
+M0=960484, which exceeds the saved canonical cap C/D. The exact predicate is
+  (3*M0+1)^2966 > 2^4701 * M0^2966.
+If true, IA-R2.22's exact threshold exceeds M0>C/D; that particular sufficient
+height criterion cannot fire anywhere in the covered minimum interval. If false,
+record that this one comparison is inconclusive and make no dominance claim.
+This comparison does not declare the prior theorem false or all priors inactive.
+
+Read existing Phase A exact C,D to verify C<M0*D, evaluate the one displayed
+integer inequality and save its boolean, bit lengths and operand hashes. Python
+standard library, one process, 30-second/128-MiB ceiling, output below5KiB. No
+scan for a minimizing t, no logarithmic approximation, no row expansion and
+zero transitions. Command: python -u prior_compare.py --phase-a PHASE_A_OUTPUT
+--out NEW_RECEIPT_PATH. Preserve source/receipt before interpretation.
