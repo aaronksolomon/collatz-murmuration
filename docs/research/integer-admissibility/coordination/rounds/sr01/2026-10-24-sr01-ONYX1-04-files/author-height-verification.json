@@ -1,0 +1,9 @@
+{
+  "status": "PASS_AUTHOR_HEIGHT_CHECK",
+  "noncoauthor_review": false,
+  "fixed_expressions_checked": 5,
+  "new_trajectories": 0,
+  "noncanonical_minimum_ceiling": 836618,
+  "height_bounds_sha256": "622b1ca0cf36dcc3b2f1716ff9751ad6f9dc0aa49e14968b08f98b8c0071ff7d",
+  "verifier_sha256": "243e52abd4c6dd8cb099924f71d90a1aed70b98016a57ee694681c424c83290c"
+}
