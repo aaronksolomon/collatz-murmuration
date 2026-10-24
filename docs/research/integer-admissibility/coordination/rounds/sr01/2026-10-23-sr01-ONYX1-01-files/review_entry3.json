@@ -1,0 +1,56 @@
+{
+  "reviewer": "/root/coverage_review (independent noncoauthor reviewer)",
+  "status": "ACCEPT WITH EXPLICIT PREFIX-DOMAIN CLARIFICATION",
+  "reviewed_object": "Draft Entry 3 of 2026-10-23-sr01-ONYX1-01-work.md",
+  "work_sha256": "e5f44f3787e029046c288b3e6cff7659fa4944e2ad668051f4a66f1d95200007",
+  "work_git_blob": "b62ea184e851bda89049a07c6a93de527a0ebc34",
+  "entry3_sha256": "db4dfdb89ce4892e9254509284751ce7fe6a9f1db59d93117642382d3604ec0f",
+  "entry3_digest_scope": "Bytes from the heading ## Entry 3 through the reviewed draft EOF, including trailing newlines",
+  "peer_sources_read": {
+    "TOPAZ1_T1_T2": "f24abdb42fca7d802a8db19aff9706c5b8713e52",
+    "AGATE1_P1_P2_and_control": "ddf9f033240265ad0674af0e7f735e93786826fe"
+  },
+  "evidence_sha256": {
+    "traces.jsonl": "1b49edac9e47d060be872e53e4ebaa696a97c238f401d011b1892a17e63df578",
+    "cylinders.json": "b26287d11442c7badb2c851509b01c804ba9c606872369d9803c3e35eb521d92"
+  },
+  "scope": "Exact prose semantic delta, fixed algebraic expressions and necessary saved-data validation; no new trajectory or symbolic-word search",
+  "dispositions": {
+    "peer_minimum_geometry_summary": "ACCEPT for nonempty proper prefixes; explicitly state 0<j<65 wherever strict slope or walk inequalities are concluded",
+    "mechanical_word_factorization": "ACCEPT: W19^3 W8 is exactly the mechanical word; block numerators 1568693 and 319 and the displayed composite numerator are exact",
+    "canonical_prefix_suffix_extrema": "ACCEPT with the stated position, count and next-odd deadline conditions",
+    "rational_endpoint_attainment": "ACCEPT: both extreme completions are canonical words with positive rational profiles; T1 identifies their canonical roots as numerical minima",
+    "interval_hull_scope": "ACCEPT: attained endpoints give the exact hull, not attainment of every interior value or integer attachment",
+    "28_step_certificate": "ACCEPT; unchanged independent Phase C verification reused",
+    "703_671_223_inequalities": "ACCEPT; every displayed index, count, state and integer separator independently checked against saved evidence",
+    "minimum_cap_absorption": "ACCEPT; monotonicity and attained upper-root endpoint give the claimed implication",
+    "geometry_vs_descent_and_old_lower_bound": "ACCEPT on 0<j<65 with a feasible remaining-count budget; terminal and empty cases must not be included in the strict inequalities",
+    "distinct_packing_comparison": "ACCEPT at the stated empirical carrier scope only",
+    "descent_cylinder_law_and_thresholds": "ACCEPT",
+    "13_rule_table": "ACCEPT: all six columns of all 13 rows agree with verified rule evidence and their union covers 135 carrier starts",
+    "55_singleton_interpretation": "ACCEPT; no cover optimality or complexity lower bound claimed",
+    "peer_P1_equality_case_overlap": "ACCEPT with remaining-count feasibility included; v=0 gives exactly the zero suffix-numerator requirement. Saved traces independently reproduce all 192 P1 failures by boundary 60",
+    "peer_P2_overlap": "ACCEPT in its same-word, length-65, weight-41 domain",
+    "rational_control_and_nine_bit_refinement": "ACCEPT; unchanged source argument and conservative scope"
+  },
+  "required_scope_clarifications": [
+    {
+      "sections": "3.1 and 3.4",
+      "instruction": "Use the explicit nonempty proper-prefix domain 0<j<65 for strict slope/walk conclusions; add 0<=v<=r to the geometry-versus-suffix comparison.",
+      "reason": "At j=65,a=41, one has 12j>19a but r=v=0, so 2^r<3^v is false. At j=a=0, the strict expanding-prefix inequality is also false. The implemented geometry checker already handles these boundaries correctly.",
+      "impact": "Scope clarification only; no finite witness, certificate or absorption theorem changes."
+    },
+    {
+      "section": "3.6",
+      "instruction": "Describe full P1 absorption as absorption by the suffix interval together with its remaining-count feasibility condition.",
+      "reason": "P1 includes the count-budget condition; a suffix interval with v outside [0,r] is not defined by the displayed formulas.",
+      "impact": "Makes the comparison's existing domain explicit; exhausted-odd equality treatment is correct."
+    }
+  ],
+  "verified_hard_separators": [
+    {"minimum": 703, "step": 15, "odd_count": 13, "state": 34262, "requested": 7702971418490890, "upper": 7475922081024736},
+    {"minimum": 671, "step": 27, "odd_count": 19, "state": 5831, "requested": 1460116979345, "upper": 1452771370984},
+    {"minimum": 223, "step": 28, "odd_count": 18, "state": 325, "requested": 52353505481, "lower": 94134790219}
+  ],
+  "work_edited_by_reviewer": false
+}
