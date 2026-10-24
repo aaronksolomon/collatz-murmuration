@@ -76,3 +76,61 @@ Independent reviewer may validate saved data without launching another search.
 No Lean/Lake or external-model execution.
 
 This file is the single preregistration/manifest; append outcome and provenance.
+
+## Outcome A — completed fixed trajectories and independent validation
+
+Executed 2026-10-23 America/Los_Angeles with Python 3.12.14.
+The platform process completed in the first short-yield execution; no persistent
+session remained. Progress was streamed and every row flushed to disk.
+Exactly 192 starts and 12,480 transitions completed; no accepted start and no
+65-step return. Maximum observed state: 125252 (an observation, not a cutoff).
+Producer-reported elapsed time: 0.12501320299998042 seconds.
+
+190 starts descend by step 65; only 703 and 1055 do not.
+The suffix interval rejects all 192 by step 53. The union rejects all by step 39.
+The independent noncoauthor checker verified all transitions, acceptance and
+1,344 first-witness/nonfiring records; details are in verification.json.
+Its stored run.md hash identifies the preregistration before this append.
+
+Evidence SHA-256:
+- prefix_certificate.py: c78899230c4ee6ea00f070c5f49da3c0d855f8eac409306c6bb735401fa9a289
+- traces.jsonl: 1b49edac9e47d060be872e53e4ebaa696a97c238f401d011b1892a17e63df578
+- summary.json: bd2232eba70ae19e28ca836a68f25cdb7c32980247d9258ad14391a64ac3cddb
+- verify_certificate.py: b2fc7dffad9b8b6565f09bbd4c5f3b846d00f26e5852ece25a1b4d830b6b81e9
+- verification.json: 9eee40ef3a2eb5a7e90f65972ee3cea6b9872a8c46d0235d291687b14d4c1c38
+
+The first proof/comparison text is ONYX1/01 Entry1, published in commit
+f61ee17cb811d8fff2e547311a407050d0e64ae3, blob
+756750a4a08c871ccdf32ad7848913827b53d609.
+All evidence/checker files are tracked in the same owned directory.
+A clean checkout verifies with python -u verify_certificate.py; it does not
+overwrite the checked receipt or import the producer.
+
+## Phase B — saved-prefix mechanism comparison
+
+Preregistered after Outcome A and before full-carrier postprocessing.
+Analytic collaborator has already evaluated a simpler minimum-only cap on the
+two known no-descent starts: first failures at 31 and 11 for 703 and 1055. Those
+two exploratory evaluations used saved data only and are not prospective tests.
+The remaining all-carrier comparison below has not yet been executed.
+
+Question: which early gain comes specifically from distinct 3-unit occupancy,
+beyond the minimum-only upper bound
+P_pre(j)*(1+1/(3m))^(41-c_j)?
+On the same saved 192 traces, evaluate that bound with the same structural guards.
+Compute earliest failures, compare existing distinct-completion witnesses and
+combinations with descent/suffix; retain nonfiring results. Verify the analytic
+five-step residue partition against saved states and bits, without generating
+any new trajectory. Preserve exact integer sides for first new failures.
+
+Command: python -u analyze_mechanisms.py
+Output: mechanisms.json and mechanisms.log.
+Ceilings: 60 seconds, 1 GiB, 1 MiB output, one CPU, Python standard library.
+Inputs are only traces.jsonl and the known fixed row. No new starts or steps.
+If the simpler cap closes 703/1055, preserve its weaker premises and quantify
+distinctness's improvement. If distinctness adds no new first rejection, record
+absorption rather than an independent mechanism. Any mismatch with saved data
+is a validation failure requiring correction before interpreting results.
+
+Further analytic consequences may be derived without new computation; separate
+scope, formula equivalence and interval membership from suffix attainment.
