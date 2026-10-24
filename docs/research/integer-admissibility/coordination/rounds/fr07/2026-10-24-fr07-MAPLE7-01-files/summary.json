@@ -1,0 +1,291 @@
+{
+  "status": "completed",
+  "rows": 190,
+  "domain": {
+    "ell": [
+      6,
+      24
+    ],
+    "h": [
+      0,
+      9
+    ],
+    "J": 75
+  },
+  "positive_rows": 82,
+  "nonpositive_rows": 108,
+  "source_scope": "Exact rational evaluation of conditional analytic bounds only",
+  "combined_charge_review": "candidate; proof review recorded in owning work",
+  "summary": [
+    {
+      "ell": 6,
+      "first_positive_height": 4,
+      "positive_heights": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "uniform_strict_threshold": "0",
+      "uniform_floor": 0,
+      "worst_height": 0,
+      "uniform_without_combination": "0"
+    },
+    {
+      "ell": 7,
+      "first_positive_height": 6,
+      "positive_heights": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "uniform_strict_threshold": "0",
+      "uniform_floor": 0,
+      "worst_height": 0,
+      "uniform_without_combination": "0"
+    },
+    {
+      "ell": 8,
+      "first_positive_height": 7,
+      "positive_heights": [
+        7,
+        8,
+        9
+      ],
+      "uniform_strict_threshold": "0",
+      "uniform_floor": 0,
+      "worst_height": 0,
+      "uniform_without_combination": "0"
+    },
+    {
+      "ell": 9,
+      "first_positive_height": 8,
+      "positive_heights": [
+        8,
+        9
+      ],
+      "uniform_strict_threshold": "0",
+      "uniform_floor": 0,
+      "worst_height": 0,
+      "uniform_without_combination": "0"
+    },
+    {
+      "ell": 10,
+      "first_positive_height": 9,
+      "positive_heights": [
+        9
+      ],
+      "uniform_strict_threshold": "0",
+      "uniform_floor": 0,
+      "worst_height": 0,
+      "uniform_without_combination": "0"
+    },
+    {
+      "ell": 11,
+      "first_positive_height": 9,
+      "positive_heights": [
+        9
+      ],
+      "uniform_strict_threshold": "0",
+      "uniform_floor": 0,
+      "worst_height": 0,
+      "uniform_without_combination": "0"
+    },
+    {
+      "ell": 12,
+      "first_positive_height": null,
+      "positive_heights": [],
+      "uniform_strict_threshold": "0",
+      "uniform_floor": 0,
+      "worst_height": 0,
+      "uniform_without_combination": "0"
+    },
+    {
+      "ell": 13,
+      "first_positive_height": null,
+      "positive_heights": [],
+      "uniform_strict_threshold": "0",
+      "uniform_floor": 0,
+      "worst_height": 0,
+      "uniform_without_combination": "0"
+    },
+    {
+      "ell": 14,
+      "first_positive_height": 9,
+      "positive_heights": [
+        9
+      ],
+      "uniform_strict_threshold": "0",
+      "uniform_floor": 0,
+      "worst_height": 0,
+      "uniform_without_combination": "0"
+    },
+    {
+      "ell": 15,
+      "first_positive_height": 9,
+      "positive_heights": [
+        9
+      ],
+      "uniform_strict_threshold": "0",
+      "uniform_floor": 0,
+      "worst_height": 0,
+      "uniform_without_combination": "0"
+    },
+    {
+      "ell": 16,
+      "first_positive_height": 8,
+      "positive_heights": [
+        8,
+        9
+      ],
+      "uniform_strict_threshold": "0",
+      "uniform_floor": 0,
+      "worst_height": 0,
+      "uniform_without_combination": "0"
+    },
+    {
+      "ell": 17,
+      "first_positive_height": 7,
+      "positive_heights": [
+        7,
+        8,
+        9
+      ],
+      "uniform_strict_threshold": "0",
+      "uniform_floor": 0,
+      "worst_height": 0,
+      "uniform_without_combination": "0"
+    },
+    {
+      "ell": 18,
+      "first_positive_height": 6,
+      "positive_heights": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "uniform_strict_threshold": "0",
+      "uniform_floor": 0,
+      "worst_height": 0,
+      "uniform_without_combination": "0"
+    },
+    {
+      "ell": 19,
+      "first_positive_height": 4,
+      "positive_heights": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "uniform_strict_threshold": "0",
+      "uniform_floor": 0,
+      "worst_height": 0,
+      "uniform_without_combination": "0"
+    },
+    {
+      "ell": 20,
+      "first_positive_height": 2,
+      "positive_heights": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "uniform_strict_threshold": "0",
+      "uniform_floor": 0,
+      "worst_height": 0,
+      "uniform_without_combination": "0"
+    },
+    {
+      "ell": 21,
+      "first_positive_height": 0,
+      "positive_heights": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "uniform_strict_threshold": "75459526736198635/150656029110888",
+      "uniform_floor": 500,
+      "worst_height": 0,
+      "uniform_without_combination": "75459526736198635/150656029110888"
+    },
+    {
+      "ell": 22,
+      "first_positive_height": 0,
+      "positive_heights": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "uniform_strict_threshold": "269734540613635435/150656029110888",
+      "uniform_floor": 1790,
+      "worst_height": 0,
+      "uniform_without_combination": "269734540613635435/150656029110888"
+    },
+    {
+      "ell": 23,
+      "first_positive_height": 0,
+      "positive_heights": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "uniform_strict_threshold": "299170148776883435/150656029110888",
+      "uniform_floor": 1985,
+      "worst_height": 0,
+      "uniform_without_combination": "299170148776883435/150656029110888"
+    },
+    {
+      "ell": 24,
+      "first_positive_height": 0,
+      "positive_heights": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "uniform_strict_threshold": "301985728688150635/150656029110888",
+      "uniform_floor": 2004,
+      "worst_height": 0,
+      "uniform_without_combination": "301985728688150635/150656029110888"
+    }
+  ]
+}
