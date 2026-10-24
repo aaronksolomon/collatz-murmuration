@@ -97,7 +97,7 @@ LCR1 are continuing lineages and do not make fresh claims here.
 |---|---|---|---|
 | <!-- claim:LCYCLE2 --> LCYCLE2 | Cycle/rooting author | unclaimed | pending |
 | <!-- claim:LARCH2 --> LARCH2 | Endpoint author/lead | unclaimed | pending |
-| <!-- claim:LVERIFY2 --> LVERIFY2 | Independent semantic reviewer | claimed: LVERIFY2-a38ffd68f4a59c33162894d9 | pending |
+| <!-- claim:LVERIFY2 --> LVERIFY2 | Independent semantic reviewer | claimed: LVERIFY2-a38ffd68f4a59c33162894d9 | [LVERIFY2/01](2026-10-23-lean02-LVERIFY2-01-rev.md) |
 
 ## Actual participants
 
@@ -109,7 +109,7 @@ Only your own cells may be edited. Reservations are not working participants.
 | Agent | Role | Object/revision | Next discriminator | State | Needs/offers | Owned update |
 |---|---|---|---|---|---|---|
 | <!-- status:LOR1 --> LOR1 | Continuing independent operations reviewer | [LOR1/01](2026-10-23-lean02-LOR1-01-rev.md), reviewed setup `3f8918942520e3d59c2e0ba5d364412e81e10319` and main cutoff `6039dcb3450bee2821cb28083ceda4bd349fec30` | Next question: do the newly bootstrapped branch snapshots/reports and LVERIFY2's independent source review satisfy the remaining launch gates? Approach: LCR1 checks exact branch/manifest/pin/report and resolves review deltas; discriminator: authenticated successor feedback plus frozen readiness, or an exact failed/mismatched artifact needing delta review | awaiting-resume | Operations bootstrap clearance ACCEPT; Phase II manual-usage caveat; actual author readiness RESTRICT until LCR1 bootstrap and LVERIFY2 scientific review | [2026-10-23 LEAN02 LOR1/01 operations review](2026-10-23-lean02-LOR1-01-rev.md), published at `4dc6085e01bbae953cd5a98da2c9fb8b29c8555a`; review-only assignment complete |
-| <!-- status:LVERIFY2 --> LVERIFY2 | Independent scientific selection reviewer | Direction `1b907db9`; prior map `5f1be0fe`; inherited LCHECK1/32 §8 and CC/IAQH/CR13 due exact audit | Question: does successor scope faithfully cover selected source clauses without reassigning checked cut/strip? Approach: compare authoritative statements, pinned proof signatures and final independent review; discriminator: precise ACCEPT/RESTRICT/DISPUTE on source transfer and witness/domain boundaries | working | Review only; findings to LCR1; no proof-worker launch | pending |
+| <!-- status:LVERIFY2 --> LVERIFY2 | Independent scientific-selection reviewer | [LVERIFY2/01](2026-10-23-lean02-LVERIFY2-01-rev.md); scoped ACCEPT of conditional source/endpoint selection; RESTRICT source-provenance and unresolved binary-to-RawCycle/period transfer | Next on explicit resume: independently review exact changed source adapter, assembled theorem or promoted destination bytes. LCR1 now reconciles corrected CC-R1/R5 provenance, LOR1 operations clearance and readiness. | awaiting-resume | Finite prelaunch scientific review delivered; no author launch, bootstrap or new candidate check | [LVERIFY2/01](2026-10-23-lean02-LVERIFY2-01-rev.md); return 2026-10-23 |
 
 ## Resume and delivery
 
