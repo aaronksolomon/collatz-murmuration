@@ -44,3 +44,27 @@ Fixed input: Phase A's shared head through21 source bits and original AOP interv
 For each prefix use CRT/arithmetic progressions to count native-residue integers in the same window, and compute the exact normalized minimum lost numerator 2^j/3^(t+1), where t is the prior odd count and the mechanical next odd position is j+1. Preserve all nonempty/empty branches and smallest examples, but run no new integer or rational trajectory. Take the least loss among admitted branches and insert it into the same five fixed E_h expressions, comparing exact rational and rounded even bounds. A nonzero real improvement with unchanged integer ceilings is a scoped null for that rounding question, not a cycle exclusion.
 
 Command: python -u head_loss.py. Outputs: head-loss.json and head-loss.log. One CPU; 30 seconds, 256 MiB, 128 KiB outputs. No other heads, target rows, higher residues or longer prefixes. Any failure of the common-head/next-position assumptions is INVALID and must be preserved and repaired before interpretation. Author rechecking of the saved outputs remains distinct from noncoauthor review.
+
+## Outcome B and author verification
+
+The seven first-departure cylinders are all nonempty in the original window; their disjoint progression counts sum126367. The least normalized loss is256/2187, attained as a single-term lower bound by the departure at source position8. All five real gap bounds decrease; even-integer ceilings remain26,94,170,254,346. Zero new integer or rational trajectory transitions in this phase.
+
+Two shell/wrapper execution attempts timed out before producing phase output: the first container call had a1-second limit and the second a20-second limit, both with a shell timeout wrapper. The cause is not established. Initial source is preserved as head_loss_initial.py; logs retain both failures. Repeated power evaluation was replaced by an exact multiplicative recurrence. A subsequent direct invocation of head_loss.py completed successfully in0.005522744000018065 seconds. No failed attempt produced an evidence file or a surviving process. Do not represent this as a single uninterrupted run.
+
+Successful source SHA-256: head_loss.py 0558944ceebc7befbcf1516c3731cc04a9796c886b03381ff1cab60dceb86aa0; head-loss.json 22298e20a764cff9d4d79b8d6a015b7aa9ee9e4a0d06cf58088d1d51324fa438.
+
+A separate same-author verify.py passed without importing the producer: it checked the same five rational profiles (52,280 duplicate recurrence evaluations), all6,596 scalar count candidates, seven first-departure cylinders,64 saved native transitions and a deliberately corrupted transition control. No new integer trajectory was generated. author-verification.json explicitly says noncoauthor_review=false; its PASS is mechanical author validation, not independent semantic review. Frozen verifier SHA-256: 2234c1ce0964afabbff220f6b120648b5d269a4e0eb1653511bad277edb17522.
+
+## Phase C — five fixed integer-height bounds, preregistered before execution
+
+New directly read premise: AGATE1/04 section7.2 at blob4f0ca5775ac94528315f1c38d3c77b1d9affe9df. At a canonical integer root c, its first two source bits are11, hence c=3mod4; the numerical minimum m is also3mod4. Thus nonzero c-m is at least4 and divisible by4. This stronger premise supersedes ONYX's weaker even lattice; the shared sharp rational-gap formula is counted once.
+
+Question: does ONYX's integer-specific loss improve the lead's noncanonical minimum-height ceiling even though the displacement lattice rounding is unchanged?
+
+For exactly h=0,...,4, with previously defined N_h,K_h,R_K and alpha=256/2187, compute
+
+floor((R_K-alpha*3^K-4*2^N)/(2^N-3^K))
+
+and compare the old floor without alpha. Check each floor by exact lower/upper integer products. Recompute the old and loss-refined multiple-of-four gap ceilings from the same fixed formulas; preserve any unchanged result. No new word, prefix family, integer or rational trajectory, minimum population or other row is generated. A smaller maximum height ceiling supplies only a sufficient equality-of-roots sector, not integer-cycle exclusion.
+
+Command: python -u height_bounds.py. Output: height-bounds.json. One CPU,30 seconds,256MiB,64KiB output. Use exact integer arithmetic, exclusive output and bounded signal guard. Outcomes: HEIGHT_GAIN with exact five floors; NULL if floors unchanged; INVALID if source-old-floor comparisons fail. No expansion follows any outcome. Noncoauthor proof review remains required for newly combined claims.
