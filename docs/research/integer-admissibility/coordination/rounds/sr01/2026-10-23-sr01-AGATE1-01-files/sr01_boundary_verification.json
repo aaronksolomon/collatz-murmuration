@@ -1,0 +1,142 @@
+{
+  "status": "PASS",
+  "reviewer": "/root/independent_review",
+  "scope": "saved traces only; no trajectory generation or word enumeration",
+  "record_count": 192,
+  "prefix_positions": 12672,
+  "fixed_native_tail_control": {
+    "states": [
+      3440,
+      1720,
+      860,
+      430,
+      215,
+      323,
+      485,
+      728,
+      364,
+      182,
+      91
+    ],
+    "word": "0000111000",
+    "rho": 304,
+    "actual_terminal_exponent": 4,
+    "ambiguous_hull_exponents": [
+      2,
+      4
+    ],
+    "e2_required_two_one_numerator": 16,
+    "full_cycle_prefix_attachment_claimed": false
+  },
+  "exponent_table_verified": {
+    "1": [
+      2,
+      4
+    ],
+    "2": [
+      1,
+      3
+    ],
+    "4": [
+      0,
+      2
+    ],
+    "5": [
+      3,
+      5
+    ],
+    "7": [
+      0,
+      4
+    ],
+    "8": [
+      1,
+      5
+    ]
+  },
+  "comparisons": {
+    "original192": {
+      "count": 192,
+      "latest_first_failure": {
+        "minimum": 56,
+        "repeated_source": 64,
+        "count_with_current_parity": 64,
+        "generic_hull": 53,
+        "upper_product": 27,
+        "topaz_prefix": 56,
+        "trailing_mod3": 48,
+        "trailing_mod9": 48,
+        "incoming_union": 48,
+        "baseline_onyx": 39,
+        "baseline_topaz": 39
+      },
+      "improvements_over_generic": {
+        "trailing_mod3": [
+          703,
+          1055
+        ],
+        "trailing_mod9": [
+          703,
+          1055
+        ],
+        "incoming_union": [
+          703,
+          1055
+        ]
+      },
+      "improvements_over_onyx_baseline": {
+        "trailing_mod3": [],
+        "trailing_mod9": [],
+        "incoming_union": []
+      },
+      "improvements_over_topaz_baseline": {
+        "trailing_mod3": [],
+        "trailing_mod9": [],
+        "incoming_union": []
+      }
+    },
+    "target130": {
+      "count": 130,
+      "latest_first_failure": {
+        "minimum": 45,
+        "repeated_source": 64,
+        "count_with_current_parity": 64,
+        "generic_hull": 53,
+        "upper_product": 27,
+        "topaz_prefix": 45,
+        "trailing_mod3": 48,
+        "trailing_mod9": 48,
+        "incoming_union": 48,
+        "baseline_onyx": 39,
+        "baseline_topaz": 39
+      },
+      "improvements_over_generic": {
+        "trailing_mod3": [
+          703
+        ],
+        "trailing_mod9": [
+          703
+        ],
+        "incoming_union": [
+          703
+        ]
+      },
+      "improvements_over_onyx_baseline": {
+        "trailing_mod3": [],
+        "trailing_mod9": [],
+        "incoming_union": []
+      },
+      "improvements_over_topaz_baseline": {
+        "trailing_mod3": [],
+        "trailing_mod9": [],
+        "incoming_union": []
+      }
+    }
+  },
+  "sha256": {
+    "boundary_compare.py": "5dbae773c44d363273ed5fc17772dcbb9fd8719084451dbd17aaa9c609213878",
+    "boundary-witnesses.jsonl": "868db61730110461788ca06274f402caf053d95d8a0e444167805b15294d46c6",
+    "boundary-summary.json": "76b292942a3fe71f00b824dc0c5463b04e2e7c33d9188fe076747e188b2de37a",
+    "prefixes.jsonl": "17b4fa02c325e3d6ec1612de1d73d5926dce92fcde4c16409dad398c2c96bd69"
+  }
+}
