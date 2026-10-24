@@ -95,3 +95,26 @@ All checkpoint events were flushed and preserved.
 The preregistered zero-candidate branch fired. ASH7/01 Entry3 states the
 conditional graph consequence; independent same-domain verification is
 requested and not yet recorded here. No other length or row was run.
+
+### Independent same-domain verification and exact path consequence
+
+Noncoauthor `/root/independent_review` used the preregistered independent
+check allowance, executed `timeout 60s python3 ba20_independent_check.py`
+from this directory, and completed all 8855 unique weak compositions in
+under one second. Its recursive enumeration and backward inverse-edge
+cylinder propagation do not import author functions. Every native prefix,
+maximal next run, modulus and explicit control was checked again.
+
+Status: complete; zero admitted residues; exact minimum, tail and target
+agree with the author output. Artifacts: ba20_independent_check.py,
+ba20_independent_output.json and ba20_independent_events.jsonl.
+Checker SHA256: b154b4bef7f2ad46eab6fbc17c75b5402cbcc650daa67bbed4298518f07d1470.
+The checked author-output SHA256 is
+3134ce070a0c6e91b079b172c87328cda5e0e76aa4768f47753282f11f4cf1b6.
+
+The reviewer also independently evaluated the seven-term rational expression
+for the derived no-BA path-weight coefficient; path_weight_check.json
+preserves the exact fractions. This is algebraic verification of the
+preregistered zero-candidate branch's path consequence, with no additional
+word/length/root enumeration. It gives kappa<8 and W_*/kappa>1923.
+Research acceptance, canonical adoption and formal verification are distinct.
