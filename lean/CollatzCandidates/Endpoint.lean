@@ -921,3 +921,67 @@ theorem endpointOfNontrivialPositiveRawCycle
 end CollatzCandidates.EndpointArithmetic
 
 #print axioms CollatzCandidates.EndpointArithmetic.endpointOfNontrivialPositiveRawCycle
+
+/-!
+LEAN02 LARCH2/01: composed one-root divisor -> one physical positive nonunit
+cycle -> canonical physical cut -> reduced quotient endpoint. The actual
+constructed `c` is retained in the statement, as are its actual integer root,
+balance, rotated path and cut root. This proves a compressed positive-exponent
+interface only; translating a source binary cycle and least-period interpretation
+remain separate obligations.
+-/
+
+namespace CollatzCandidates.EndpointArithmetic
+
+open ProfileKernel QuotientArithmetic
+
+/-- A positive integer one-root divisor with numerator different from the
+determinant constructs the *same* nonunit RawCycle passed to the already checked
+endpoint. No raw cycle, upper strip, positive root, or maximizing cut is assumed
+by the caller. The returned root equality is for this physical c, and X is the
+Nat cast of the actual selected rotated root. -/
+theorem endpointOfNontrivialOneRootDivisor
+    (w : Words.ExponentWord)
+    (hw : w ≠ [])
+    (hletters : ∀ e ∈ w, 0 < e)
+    (hD : 0 < Cycles.determinant w)
+    (hdiv : Cycles.determinant w ∣ (Words.numerator w : ℤ))
+    (hnontrivial : (Words.numerator w : ℤ) ≠ Cycles.determinant w) :
+    ∃ c : Cycles.RawCycle w,
+      1 < c.root ∧
+      w.length < Words.totalExponent w ∧
+      Words.totalExponent w < 2 * w.length ∧
+      Cycles.determinant w * c.root = (Words.numerator w : ℤ) ∧
+      ∃ (s : Nat) (y : Int) (c' : Cycles.RawCycle (w.rotate s))
+        (X : Nat),
+        s < w.length ∧ 0 < y ∧
+        Cycles.Path (w.take s) c.root y ∧ c'.root = y ∧
+        (X : Int) = y ∧ X = c'.root.toNat ∧
+        (∀ t : Nat, t ≤ w.length →
+          Words.prefixExponent (w.rotate s) t ≤
+            t * Words.totalExponent w / w.length) ∧
+        (let u := (w.rotate s).length
+         let a := wordGapGcd (w.rotate s)
+         let k := wordQuotientCount (w.rotate s)
+         let H := wordHeight u a k (w.rotate s)
+         let D := 2 ^ Words.totalExponent (w.rotate s) - 3 ^ u
+         0 < a ∧ 0 < k ∧ a * k < u ∧
+           HeightLegal u (floorC u k) H ∧
+           coefficientGcd (coefficientWord u k H) = 1 ∧
+           Nat.Coprime ((2 ^ a - 1) / Nat.gcd D (2 ^ a - 1))
+             (D / Nat.gcd D (2 ^ a - 1)) ∧
+           0 < X ∧ reducedEndpoint u a k D H X) := by
+  obtain ⟨c, hroot, hlo, hhi, hbalance⟩ :=
+    Cycles.RawCycle.exists_nontrivial_strip_of_one_root
+      w hw hletters hD hdiv hnontrivial
+  have hpos : ∀ i, i < w.length → 1 ≤ w.getD i 0 := by
+    intro i hi
+    have hmem : w[i]'hi ∈ w := List.getElem_mem hi
+    have he : 0 < w[i]'hi := hletters _ hmem
+    simpa only [List.getElem_eq_getD (0 : Nat)] using he
+  exact ⟨c, hroot, hlo, hhi, hbalance,
+    endpointOfNontrivialPositiveRawCycle c hw hroot hpos⟩
+
+end CollatzCandidates.EndpointArithmetic
+
+#print axioms CollatzCandidates.EndpointArithmetic.endpointOfNontrivialOneRootDivisor
