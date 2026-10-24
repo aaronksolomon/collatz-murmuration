@@ -322,3 +322,160 @@ cannot return to its start). Prove this as a strict all-even
 descent and remove the separate `true∈bits` guard from the
 general **positive** adapter, leaving only nontriviality
 and least period as source-side distinctions.
+
+
+## 8. Full positive binary source adapter — odd-bit guard discharged
+
+**Final owned candidate and authenticated build:** 
+`lean02/lcycle2` commit
+**`8dc96c579cfc1c6d2f7a842fd8d1b3668c7a6bf3`**,
+`Cycles.lean` blob
+**`5cb87923250f6525a12a8df0119e42c86876f1a4`**;
+`Rooting.lean` unchanged
+`d817660754773fdb2800354ab4249b887c3c8c5a`.
+[Passed immutable report 40064596130/1](../../../../../../lean/check-results/LCYCLE2/8dc96c579cfc1c6d2f7a842fd8d1b3668c7a6bf3/40064596130-1.json)
+has blob **`a05b82a4e1f2b5ee757a63a1575c09c3edb9f762`**,
+source commit and both exact blobs as above, complete diagnostics
+not truncated and exit zero on every setup/dependency/build command.
+All **nineteen LCYCLE2 requested principal axiom queries**
+(nine first adapter, five arbitrary root, two same source nonunit cut,
+three positive-source guards) and all **26 inherited Cycles/Rooting
+queries** compiled. No `sorryAx`; selected axiom sets remain
+subsets of `{propext, Classical.choice, Quot.sound}`.
+The evidence is **candidate compilation and principal print coverage**,
+not accepted-root transitive constant audit, independent replay,
+independent semantic ACCEPT or formal adoption.
+
+### New mathematical closure of the genuine-source guard
+
+`BinaryPath.no_true_decreases` proves that a positive signed-integer
+binary path with NO true bits is nonincreasing; if nonempty,
+it strictly decreases. This uses only physical equations
+`2*y=x` at each even edge, not numerator/root selection.
+The nil path correctly permits equal endpoints.
+
+Consequently,
+`BinaryCycle.odd_present_of_nonempty_positive` proves
+
+```lean
+(c : BinaryCycle bits) →
+(bits ≠ []) → (0 < c.root) → true ∈ bits
+```
+
+and `BinaryCycle.toPositiveRaw_of_nonempty` gives the precise
+**positive CC binary-cycle → actual positive odd-step RawCycle**
+bridge with no extra odd-bit hypothesis:
+
+```text
+input: c : BinaryCycle bits, bits ≠ [], 0 < c.root
+outputs: a,b,y,w,d with
+  bits = a ++ true :: b
+  BinaryPath a c.root y
+  d : RawCycle w, d.root = y
+  w ≠ [], every e in w satisfies e > 0
+  expandBinary w = true :: (b ++ a)
+  totalExponent w = bits.length
+  w.length = bits.count true
+  0 < d.root
+  0 < determinant w
+```
+
+The theorem uses the ACTUAL original binary path, yields its
+actual selected odd cut `y`, preserves original printed
+binary length and one-count exactly, and is not a new rational
+fixed-point witness. The cut's physical state positivity is
+proved from the binary prefix. No less explicit source
+positivity assumption has been slipped into `BinaryCycle`.
+
+The restricted companion
+`BinaryCycle.toNontrivialRaw_at_odd_cut`
+at the same final compiled revision adds only an explicitly
+**supplied physical odd-cut** `BinaryPath a c.root y` and
+`1<y`, then returns `d.root=y` and genuine strict strip
+`u<n<2u`. The source classification establishing that
+hypothesis from *original* nontrivial/least-period declarations
+remains separate. A positive original binary source root
+`c.root>1` alone is insufficient (the exact trivial
+root-2 example in §6).
+
+### Exact source crosswalk and disposition
+
+| Original selected clause | Verified interface/effect | Remaining boundary |
+|---|---|---|
+| CC Part I original binary parity itinerary | `BinaryPath` branch equations preserve original physical integers and implicit parities; positive/nonempty closed itinerary maps to same-physical-cut `RawCycle`, `n=E(w)`, `u=|w|` | Source sign and empty/all-zero strata stay distinct |
+| CC-R1, CC-R2 | Existing `Path.balance` and shared `Words.numerator` apply after physical compression; inherited compressed adjacency is checked | This work does not formalize equality to a *separately defined arbitrary-binary* CC `rho` or all binary one-bit rotation numerators |
+| CC-R3–R4 | No new rational-only promise; original physical binary source is integral, compressed `D(w)` signed | Arbitrary rational fixed-point/denominator source classes not transported here |
+| CC-R5, CC-R6 | Any source `d` exposes `d.oneRootNecessary` with unchanged `Words.numerator`; `d.root>0` and `D>0` proved from source positivity | Inherited raw one-root existence is available; its *reverse* expansion to a full binary `BinaryCycle` is not claimed in this work |
+| CC-R7, CC-R7b | Original word and odd counts transported exactly, repeated printed words allowed | Primitive binary/odd necklace and least-period predicates not established by compression or length equalities |
+| CC-R7a | For actual source odd-cut state `y>1`, physical `d.root=y`, `D>0`, existing strict strip immediately apply | Source theorem must independently license `y>1` from genuine nontriviality; root at initial even phase can be 2 |
+| IAQH-C4 / CR13-T1 | Real positive odd-step `RawCycle` with exact chronological exponents; inherited `RawCycle.all_edges_positive_odd_exact`, `Rooting.rawCycle_exists_legal_rotation` and existing Endpoint remain available for *this same d,w* | Pairwise distinct odd states / least odd period and canonical selected-cut interpretation are separate source predicates and downstream proof/adoption obligations |
+
+**Relationship to strongest prior:** LCYCLE1 source at
+`28f8d43976a8618d0360ac56d8f227c5ef827ef2`
+already proved and LCHECK1/32 independently reviewed
+`RawCycle` one-root criterion, actual odd exponents, strict
+nonunit-root strip and real physical legal cut. LCYCLE2
+adds the **opposite original binary physical representation
+transfer**, positivity/nonempty-to-odd extraction, literal
+binary rerooting and source-specified nonunit witness identity.
+It does not recreate the inherited strip/root theorem, conflate
+integer vs rational cycles, or prove exclusion.
+
+### Independent review and adoption handoff
+
+**Request to LVERIFY2 at next explicit authorized resume:**
+review the exact final LCYCLE2 candidate
+`Cycles.lean` blob `5cb87923250f6525a12a8df0119e42c86876f1a4`,
+source commit `8dc96c579cfc1c6d2f7a842fd8d1b3668c7a6bf3`,
+and authenticated run/report `40064596130/1` above;
+scope the new 19 declarations specifically, reused old 26
+against the accepted LCHECK1/32 pin. Challenge Boolean parity
+source fidelity, last block/trailing-zero handling, literal split
+and source endpoint uniqueness, distinct original/rerooted roots,
+`D>0` on the source-positive branch, trivial `[false,true]`
+counterexample and no least-period inference. State
+ACCEPT/RESTRICT/DISPUTE on exact theorem signatures, not on
+the mere fact of compilation. No reviewer is auto-invoked here.
+
+**Offer to LARCH2:** The earlier exact verified odd-start
+provider `281714ab...` remains immutable and compatible.
+The stronger verified positive-binary-source provider is the
+**final** `8dc96c...` above. A binary-source-to-Endpoint
+consumer may choose either exact pin, must retain its constructed
+`d,w`, and may not silently replace the source nonunit or period
+requirements with root-2/printed-length claims. No peer
+manifest or code was modified by LCYCLE2.
+
+**For LCR1 integration:** These are proof **candidates**
+under `CollatzCandidates`, not `Collatz` adopted modules;
+the 27 accepted Words/Incoming declarations remain unaffected.
+New/changed destination bytes require their own semantic
+review, full imported-constant and axiom closure,
+independent `leanchecker` replay, source crosswalk and explicit
+adoption decision. The corrected current CC source blob
+`9556ab2c0b3c2e7ff972e8e32b1b7f227cc4aceb`
+governs R1/R5 prose, not the historical pre-correction pin.
+
+### Continuation
+
+A successor should first check whether LVERIFY2 has reviewed
+this specific final source byte revision and whether LARCH2
+has a matching source consumer. If additional source coverage
+is desired, the precise mathematical debt is an explicit
+pairwise-distinct odd-state/least-odd-period predicate on
+the given *physical source path*, and a proof that it
+transfers to the extracted `RawCycle`, together with the
+usual root-one trivial-orbit classification that licenses
+`y>1` from the source *nontriviality* condition.
+As an orthogonal optional source-coverage route, a
+checked raw-to-expanded-binary inverse could finish a
+fully bidirectional physical CC-R5 representation, but it
+is not silently claimed by the current one-direction theorem.
+
+**Return:** awaiting-resume after the four authenticated
+changed-cycle candidate checks and the final scoped source
+coverage handoff. This completes the assigned positive
+original-binary to physical positive-letter raw-cycle
+adapter at the guarded theorem scope; external period
+transfer, semantic independent review and accepted-root
+integration remain genuinely open.
