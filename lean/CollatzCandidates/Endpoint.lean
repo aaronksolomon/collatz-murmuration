@@ -987,3 +987,75 @@ theorem endpointOfNontrivialOneRootDivisor
 end CollatzCandidates.EndpointArithmetic
 
 #print axioms CollatzCandidates.EndpointArithmetic.endpointOfNontrivialOneRootDivisor
+
+/-!
+LEAN02 LARCH2/02: original binary positive integer source, already physically
+rooted at its first odd step, transfers to the checked same-witness quotient
+endpoint. The Cycles binary compression constructs d from the actual source
+binary path: no new path or unrelated determinant quotient root is substituted.
+Full arbitrary-phase source rerooting and least-period interpretation remain
+separate source-side obligations.
+-/
+
+namespace CollatzCandidates.EndpointArithmetic
+
+open ProfileKernel QuotientArithmetic
+
+/-- Consume the physical binary source's own compressed raw cycle. The
+returned d is constructed by decomposing c.path, and d.root = c.root is kept
+in the exported witnesses. Binary length equals its exponent sum, and binary
+one-count equals compressed word length, without a least-period conclusion.
+Both the chosen cut and the quotient endpoint belong to this same d. -/
+theorem endpointOfPhysicalBinaryCycleAtOddStart
+    {bs : List Bool}
+    (c : Cycles.BinaryCycle (true :: bs))
+    (hroot : 1 < c.root) :
+    ∃ (w : Words.ExponentWord) (d : Cycles.RawCycle w),
+      w ≠ [] ∧
+      (∀ e ∈ w, 0 < e) ∧
+      Cycles.expandBinary w = true :: bs ∧
+      Words.totalExponent w = (true :: bs).length ∧
+      w.length = (true :: bs).count true ∧
+      d.root = c.root ∧
+      1 < d.root ∧ 0 < Cycles.determinant w ∧
+      w.length < Words.totalExponent w ∧
+      Words.totalExponent w < 2 * w.length ∧
+      Cycles.determinant w * d.root = (Words.numerator w : Int) ∧
+      ∃ (s : Nat) (y : Int) (d' : Cycles.RawCycle (w.rotate s))
+        (X : Nat),
+        s < w.length ∧ 0 < y ∧
+        Cycles.Path (w.take s) d.root y ∧ d'.root = y ∧
+        (X : Int) = y ∧ X = d'.root.toNat ∧
+        (∀ t : Nat, t ≤ w.length →
+          Words.prefixExponent (w.rotate s) t ≤
+            t * Words.totalExponent w / w.length) ∧
+        (let u := (w.rotate s).length
+         let a := wordGapGcd (w.rotate s)
+         let k := wordQuotientCount (w.rotate s)
+         let H := wordHeight u a k (w.rotate s)
+         let D := 2 ^ Words.totalExponent (w.rotate s) - 3 ^ u
+         0 < a ∧ 0 < k ∧ a * k < u ∧
+           HeightLegal u (floorC u k) H ∧
+           coefficientGcd (coefficientWord u k H) = 1 ∧
+           Nat.Coprime ((2 ^ a - 1) / Nat.gcd D (2 ^ a - 1))
+             (D / Nat.gcd D (2 ^ a - 1)) ∧
+           0 < X ∧ reducedEndpoint u a k D H X) := by
+  obtain ⟨w, d, hw, hletters, hbinary, hsum, hcount,
+      hsameroot, hgt, hD, hlo, hhi⟩ :=
+    Cycles.BinaryCycle.toNontrivialRaw_of_odd_start c hroot
+  have hbalance : Cycles.determinant w * d.root =
+      (Words.numerator w : Int) := d.balance
+  have hpos : ∀ i, i < w.length → 1 ≤ w.getD i 0 := by
+    intro i hi
+    have hmem : w[i]'hi ∈ w := List.getElem_mem hi
+    have he : 0 < w[i]'hi := hletters _ hmem
+    have he' : 0 < w.getD i 0 := by
+      simpa only [List.getElem_eq_getD (0 : Nat)] using he
+    exact Nat.succ_le_of_lt he'
+  refine ⟨w, d, hw, hletters, hbinary, hsum, hcount, hsameroot,
+    hgt, hD, hlo, hhi, hbalance, ?_⟩
+  exact endpointOfNontrivialPositiveRawCycle d hw hgt hpos
+
+end CollatzCandidates.EndpointArithmetic
+
+#print axioms CollatzCandidates.EndpointArithmetic.endpointOfPhysicalBinaryCycleAtOddStart
