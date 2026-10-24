@@ -150,3 +150,50 @@ Limits: at most192*66 prefix comparisons,30 seconds,1 CPU,Python standard librar
 to `caps.log`, and write `caps-summary.json` only on completion. Existing source
 evidence remains unchanged. This is saved-data postprocessing and independent
 source validation, not another trajectory census.
+
+Disposition before implementation/execution: **canceled as duplicate**.
+A material-checkpoint board refresh showed ONYX1 already undertaking this
+same canonical-envelope comparison after reviewing TOPAZ1 T1/T2. No
+`compare_caps.py`, `caps.jsonl`, or derived census was created or run by TOPAZ1.
+Retain the analytic extrema/attainment audit and review ONYX1's eventual
+evidence instead. The canceled preregistration is preserved for chronology;
+it is not an executed run or a pending mandatory task.
+
+## Cross-agent short-certificate replay — preregistered
+
+ONYX1 has now published its canonical-interval certificate at work blob
+`b62ea184e851bda89049a07c6a93de527a0ebc34` and an independent checker.
+To validate the new adoption of TOPAZ1 T1/T2, execute that existing checker in
+its default short mode using only the first29 states/28 transitions of the
+same192 saved traces. No `--full-evidence` option, new implementation, producer
+run, trajectory generation or source alteration is planned. This is a replay of
+the peer's independently authored checker, not a claim of a third independent
+implementation.
+
+Exact inputs: `verify_cylinders.py` blob
+`277481055eb37af34fd7abbbdf8200c29a3dfc66`, `cylinders.json` blob
+`5acffd743a84c1e4d16de1f724128f15b68ff7c1`, and the already pinned ONYX1
+`traces.jsonl`. The checker hashes its producer and run record as provenance
+without executing the producer. Read those exact current files before execution.
+
+Command from ONYX1's local artifact mirror: `python -u verify_cylinders.py`.
+Limits:30 seconds,5,376 saved transition checks,standard library,stdout<=100KB.
+Capture stdout in TOPAZ1's `onyx-short-replay.json`; leave all peer files
+unchanged. Any discrepancy blocks uptake of the new28-step claim, not the
+already checked complete65-step exclusion.
+
+First replay attempt: exit 1 during JSONL parsing, before certificate validation.
+The local source mirror had an extra trailing blank line introduced during file
+transfer; this was not present in the published peer evidence. The complete
+failure is preserved in `onyx-short-replay-failed.txt`. Removed only the extra
+newline from each of the five local peer mirror files after confirming that the
+resulting Git blob hash exactly matches its pinned published source. No peer
+repository file or mathematical evidence was changed. Repeat the same default
+short-mode command within the original limits after this input-copy repair.
+
+Second replay outcome: exit 0, status ACCEPT; 192 starts, 5,376 transitions,
+maximum first rejection 28, unique last candidate 223, and 62 boundary-zero
+rejections. The tampered-transition control was rejected. Later states and bits
+were not used and no trajectory was generated. The complete unchanged checker
+stdout is `onyx-short-replay.json`, with exact source hashes. This is replay of
+ONYX1's independent checker, not a new independent implementation.
