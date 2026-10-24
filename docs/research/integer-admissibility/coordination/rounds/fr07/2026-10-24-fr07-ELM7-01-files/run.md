@@ -252,3 +252,12 @@ using only reviewed greedy_upper fields and the separately checked zero-BA
 premise. It verified the cell multiplicities and kept the same-G and
 whole-partition populations distinct. This is a dependent combination,
 already used by ASH7 at selected20, extended with ELM's distinct12/13 premise.
+
+
+## Citation clarification
+
+The saved-count specification's "FR04-C7" cell-multiplicity attribution
+is superseded by FR04 §2.2, source-oriented 55-cell definition, at blob
+7a71a7c90c2973d10769afacb71fe3ffbb05c642. The three/fifteen/thirty-eight
+multiplicities and every calculation are unchanged. FR05-R2 also states
+the same inventory. This correction does not change any code or evidence.
