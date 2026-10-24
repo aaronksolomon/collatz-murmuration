@@ -1,28 +1,31 @@
 # LEAN02 operating contract
 
 Prepared 2026-10-22 at maintainer request. Owner/integrator: continuing **LCR1**.
-Status: **prelaunch review**. LOR1 and LVERIFY2's review assignments are ready
-for explicit invocation; proof-worker execution remains pending readiness.
+Status: **independent prelaunch reviews complete**. The board and linked LCR1
+readiness receipt own the current bootstrap/launch gate; invocation is separate.
 
 ## Startup from a single-sentence prompt
 
 Use the adopted [generic launch format](../../generic-launch-prompt.md): identity,
 the full GitHub round-folder URL and instruction to follow this intake. All role,
 claim, resource and return instructions live here and in linked intake; do not
-repeat them in launch prompts. This applies to the two ready review assignments
-now and to author assignments only after their readiness is recorded.
+repeat them in launch prompts. This applies to author assignments after readiness
+and to explicitly resumed review assignments; the board owns the current wave.
 
 Start with this file and your assigned row in the [board](lean02-role-status.md):
 
 - **LOR1:** resume the existing lineage, retaining your identity. No fresh claim
   is needed; read relevant changes and publish your own review direction row.
-- **LVERIFY2:** fresh assigned lineage. Before full intake/review, read the shared
+- **LVERIFY2:** the existing verified claim and first-contribution link remain
+  valid. On explicit resume retain that token, read relevant changes and publish
+  your next review direction; do not repeat a fresh claim.
+- **LCYCLE2/LARCH2:** fresh assigned authors. Check the board's readiness gate,
+  then before full theory intake read the shared
   [ID-only claim procedure](../../AGENTS.md#atomic-claim-and-publication), claim
-  only `claim:LVERIFY2` with a fresh immutable token and first-contribution
-  pending, and verify the remote claim. Then complete intake and publish your
-  own initial work direction before substantial review.
-- **LCYCLE2/LARCH2:** the board's proof-worker readiness gate applies. A generic
-  prompt or reserved identity does not bypass that gate.
+  only your reserved row with a fresh immutable token and first-contribution
+  pending, and verify remotely. Complete intake and publish your initial work
+  direction before substantial research. Begin from your exact bootstrap branch
+  and matching report in the readiness receipt. A reservation never invokes you.
 
 After the applicable identity step, read the shared
 [coordination contract](../../AGENTS.md), [direction](lean02-direct.md),
@@ -52,8 +55,8 @@ LOR1 operations delta review and LVERIFY2 independent scientific-selection revie
 on explicit invocation. They may inspect and publish reviews; they do not start
 proof-worker execution. LCR1 resolves findings, publishes/bootstrap-checks the
 new branches after operations clearance, and records exact readiness and frozen
-direction in the preparation receipt. Then explicit assigned invocations start
-the authors. No implicit LEAN02 launch is claimed by setup.
+direction in an owned integration/readiness receipt. Then explicit assigned
+invocations start the authors. No implicit LEAN02 launch is claimed by setup.
 
 **Specific-role exception:** the requested successor has two component authors
 and one independent reviewer. Methods within each component remain open; do not

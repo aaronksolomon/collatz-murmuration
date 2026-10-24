@@ -1,7 +1,7 @@
 # LEAN02 — source-linked cycle endpoint and reusable adoption
 
-Prepared 2026-10-22. **Draft for independent selection/operations review; not
-launched or frozen.** Maintainer requested a fresh successor after LEAN01
+Prepared 2026-10-22. **Scientific selection independently reviewed; direction
+frozen for author launch, 2026-10-23. Worker invocation remains separate.** Maintainer requested a fresh successor after LEAN01
 consolidation. LCR1 integrates; fresh component ownership is on the
 [board](lean02-role-status.md). [Contract](AGENTS.md); [source map](lean02-prior-map.md).
 

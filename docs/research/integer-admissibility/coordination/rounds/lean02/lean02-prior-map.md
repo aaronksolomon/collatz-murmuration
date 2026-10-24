@@ -14,6 +14,24 @@ this is not a replacement mathematical export. [Direction](lean02-direct.md).
 | Source statements | [CC R1–R7a](../../../../cycle-bounds/cycle-bounds-results.md), [IAQH common context/R1/R2.2–R2.3](../../../results/IA-quotient-closure-results.md), [CR13](../cr13/cr13-direct.md) | Authoritative domains, hypotheses and endpoint meaning; read only assigned sections |
 | Historical source pins/freshness | [LEAN01 prior map](../lean01/lean01-prior-map.md) | Selected original source blobs and reviewed freshness; compare relevant current sections before coverage claims |
 
+## Reviewed source freshness — 2026-10-23
+
+[LVERIFY2/01](2026-10-23-lean02-LVERIFY2-01-rev.md) independently ACCEPTs the
+selected conditional scope, with source-domain and adoption restrictions intact.
+Use corrected CC blob `9556ab2c0b3c2e7ff972e8e32b1b7f227cc4aceb` for new
+source/declaration crosswalks. Historical `eb79bac106bfe8941d964d0c83a40de95b1a5655`
+contains older R1/R5 proof prose: the corrected append-bit induction and forward
+divisibility argument change no theorem statement/domain. Selected R2/R3/R4/R6/R7/R7a
+sections are unchanged. Both revisions remain provenance; do not copy the old
+proof-text pin as current. LCR1 independently compared the two blobs.
+
+IAQH current blob `d1e5fbaded3d67573075620a1aa6aff64649ce6a` has selected
+common-context/R1/R2 bytes identical to historical
+`85598188154b393be9d1f909d176c4260e6ef9f8`; CR13 remains
+`b5e7c139679f19ae4ed018d53c47738965f58fe2`. Compare relevant changed sections on
+later uptake. This provenance correction neither changes the reviewed scientific
+selection nor proves the pending original-binary/least-period transfer.
+
 ## Immutable candidate baseline
 
 | Provider | Commit | Files and Git blobs |

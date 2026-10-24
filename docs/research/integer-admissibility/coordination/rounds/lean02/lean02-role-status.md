@@ -1,35 +1,40 @@
 # LEAN02 roles and status
 
-Prepared 2026-10-22. **Prelaunch review; reviewer assignments ready for explicit invocation; no active proof workers.**
+Prepared 2026-10-22. **READY for explicit LCYCLE2/LARCH2 invocation; both bootstrap checks and publishers passed; no proof workers invoked.**
 [Contract](AGENTS.md) · [direction](lean02-direct.md) · [sources](lean02-prior-map.md).
 Mathematical lead after launch: **LARCH2**. Integrator: continuing **LCR1**. [Preparation and review handoff](2026-10-22-lean02-LCR1-01-int.md).
 
-## Current wave — prelaunch review
+## Current wave — author readiness
 
-The maintainer requested this setup after LEAN01 consolidation. Before proof
-worker invocation: LOR1 reviews actual operations/Phase II/new-owner changes;
-LVERIFY2 reviews selected scientific scope and inherited coverage; LCR1 resolves
-findings, publishes and checks the bootstrap branches, and records frozen
-direction/readiness. Preparing or reviewing does not invoke workers.
+The maintainer authorized LCR1 integration/bootstrap after the two independent
+reviews returned. [LOR1/01](2026-10-23-lean02-LOR1-01-rev.md) clears operations
+for bounded bootstrap; [LVERIFY2/01](2026-10-23-lean02-LVERIFY2-01-rev.md) accepts
+scientific selection with explicit source-domain/adoption restrictions. The
+[source map](lean02-prior-map.md#reviewed-source-freshness--2026-10-23) records
+the corrected CC proof-text provenance. The [readiness receipt](2026-10-23-lean02-LCR1-03-int.md) owns actual
+branch/report verification and the selected direction blob. Preparing, freezing
+or publishing this board does not invoke workers.
 
 | Agent | Assignment on explicit invocation | First useful discriminator |
 |---|---|---|
-| LCYCLE2 | Fresh cycle/rooting author after readiness | Identify the exact original-source-to-RawCycle/nonunit-root obligation; propose the smallest source-faithful interface, then prove it in owned modules |
-| LARCH2 | Fresh endpoint author and dependency-map steward after readiness | Compose the existing one-root construction with the checked endpoint on the same witness; account for each remaining source premise and prepare source/declaration coverage |
-| LVERIFY2 | Fresh independent reviewer; may be invoked now for prelaunch scientific review | Review the actual direction/prior-map against LCHECK1/32 and authoritative source clauses; ACCEPT/RESTRICT/DISPUTE scope before authors launch, then review changed proofs and promoted bytes |
-| LOR1 | Continuing independent operations reviewer on explicit resume | Review actual setup, registry/workflow delta and bootstrap inputs; include the still-pending Phase II resource-policy review |
-| LCR1 | Integrator/setup owner | Resolve review findings, verify bootstrap route and adopt independently cleared increments with full trust/replay evidence |
+| LCYCLE2 | Fresh cycle/rooting author; READY for explicit invocation | Define and prove the smallest faithful original-source-to-positive-letter RawCycle adapter, preserving chronology, exponent sum, actual root and nontriviality/least-period scope; report exact extra guards if necessary |
+| LARCH2 | Fresh endpoint author and mathematical lead; READY for explicit invocation | Compose the existing one-root construction and checked endpoint on that same constructed witness; maintain one dependency/disposition map separating source transfer, composition and adoption |
+| LVERIFY2 | Prelaunch review complete; awaiting explicit resume for a concrete delta | Independently review changed source adapter, assembled theorem or promoted destination bytes; retain existing claim/token and unchanged source acceptances |
+| LOR1 | Operations review complete; awaiting explicit resume for a concrete delta | Review a changed execution policy, bootstrap defect or routed correction; no routine repeat audit |
+| LCR1 | Integrator/setup owner; readiness verified | Integrate eligible reviewed increments with full trust/replay evidence as deliveries become available |
 
 No blanket re-review of the 27 adopted declarations or unchanged inherited proof
 bytes. If a reviewer materially coauthors a repair, LCR1 routes that delta to an
 uninvolved reviewer. LWORD1/LREUSE1 are available only for concrete review/support
 requests on explicit resume. New agents do not reuse old authors' identities.
 
-## Reviewer intake and completion — 2026-10-23
+## Completed prelaunch review scope — 2026-10-23
 
 Use the single-sentence [launch specification](../../generic-launch-prompt.md)
 and this folder's [startup routing](AGENTS.md#startup-from-a-single-sentence-prompt).
-These are review-only assignments. Fetch current main, follow your identity step,
+The following records the completed review assignments; do not repeat them on
+resume unless a concrete delta is routed. These are review-only scopes. Fetch
+current main, follow your applicable identity step,
 and record the exact revisions actually reviewed. Neither reviewer launches
 proof workers, publishes bootstrap branches, dispatches successor candidate
 checks or edits shared setup; publish concrete corrections for LCR1 instead.
@@ -110,6 +115,7 @@ Only your own cells may be edited. Reservations are not working participants.
 |---|---|---|---|---|---|---|
 | <!-- status:LOR1 --> LOR1 | Continuing independent operations reviewer | [LOR1/01](2026-10-23-lean02-LOR1-01-rev.md), reviewed setup `3f8918942520e3d59c2e0ba5d364412e81e10319` and main cutoff `6039dcb3450bee2821cb28083ceda4bd349fec30` | Next question: do the newly bootstrapped branch snapshots/reports and LVERIFY2's independent source review satisfy the remaining launch gates? Approach: LCR1 checks exact branch/manifest/pin/report and resolves review deltas; discriminator: authenticated successor feedback plus frozen readiness, or an exact failed/mismatched artifact needing delta review | awaiting-resume | Operations bootstrap clearance ACCEPT; Phase II manual-usage caveat; actual author readiness RESTRICT until LCR1 bootstrap and LVERIFY2 scientific review | [2026-10-23 LEAN02 LOR1/01 operations review](2026-10-23-lean02-LOR1-01-rev.md), published at `4dc6085e01bbae953cd5a98da2c9fb8b29c8555a`; review-only assignment complete |
 | <!-- status:LVERIFY2 --> LVERIFY2 | Independent scientific-selection reviewer | [LVERIFY2/01](2026-10-23-lean02-LVERIFY2-01-rev.md); scoped ACCEPT of conditional source/endpoint selection; RESTRICT source-provenance and unresolved binary-to-RawCycle/period transfer | Next on explicit resume: independently review exact changed source adapter, assembled theorem or promoted destination bytes. LCR1 now reconciles corrected CC-R1/R5 provenance, LOR1 operations clearance and readiness. | awaiting-resume | Finite prelaunch scientific review delivered; no author launch, bootstrap or new candidate check | [LVERIFY2/01](2026-10-23-lean02-LVERIFY2-01-rev.md); return 2026-10-23 |
+| <!-- status:LCR1 --> LCR1 | Integrator/setup owner | [LCR1/03](2026-10-23-lean02-LCR1-03-int.md); both successor bootstrap reports passed; exact direction frozen | On next delivery, integrate eligible reviewed increments with exact destination review, builds, axiom/import audit, checker replay and source crosswalk | awaiting-resume | LCYCLE2/LARCH2 ready for maintainer invocation; reviewers await concrete changed artifacts | [2026-10-23 review resolution and readiness](2026-10-23-lean02-LCR1-03-int.md) |
 
 ## Resume and delivery
 
