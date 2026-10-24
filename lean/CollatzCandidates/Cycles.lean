@@ -898,7 +898,14 @@ theorem expandBinary_length (w : ExponentWord) :
 
 theorem binaryBlock_count_ones (e : ℕ) :
     (binaryBlock e).count true = 1 := by
-  simp [binaryBlock]
+  have hnone : ∀ k : ℕ, (List.replicate k false).count true = 0 := by
+    intro k
+    induction k with
+    | zero => rfl
+    | succ k ih =>
+        change List.count true (false :: List.replicate k false) = 0
+        simpa using ih
+  simp [binaryBlock, hnone]
 
 /-- Original binary one-count equals number of chronological odd steps. -/
 theorem expandBinary_count_ones (w : ExponentWord) :
@@ -906,7 +913,8 @@ theorem expandBinary_count_ones (w : ExponentWord) :
   induction w with
   | nil => rfl
   | cons e es ih =>
-      simp [expandBinary, List.count_append, binaryBlock_count_ones, ih]
+      simp [expandBinary, List.count_append, binaryBlock_count_ones, ih,
+        Nat.add_comm]
 
 /-- A string of k accelerated even branches is EXACTLY multiplication
 by 2^k between its actual endpoints, with no rational re-selection. -/
@@ -942,8 +950,11 @@ theorem BinaryPath.one_block {e : ℕ} {x z : ℤ}
       have hz := BinaryPath.zeros_power (e - 1) rest
       have hpow : e = (e - 1) + 1 := by omega
       calc
-        (2 : ℤ) ^ e * z = 2 * ((2 : ℤ) ^ (e - 1) * z) := by
-          rw [hpow, pow_succ]
+        (2 : ℤ) ^ e * z =
+            (2 : ℤ) ^ ((e - 1) + 1) * z :=
+          congrArg (fun n : ℕ => (2 : ℤ) ^ n * z) hpow
+        _ = 2 * ((2 : ℤ) ^ (e - 1) * z) := by
+          rw [pow_succ]
           ring
         _ = 2 * m := by rw [hz]
         _ = 3 * x + 1 := first
@@ -959,7 +970,7 @@ theorem BinaryPath.toRaw {w : ExponentWord} {x z : ℤ}
   induction w generalizing x with
   | nil =>
       cases h with
-      | nil _ => exact Path.nil x
+      | nil _ => exact Path.nil _
   | cons e es ih =>
       have hsplit :
           BinaryPath (binaryBlock e ++ expandBinary es) x z := h
