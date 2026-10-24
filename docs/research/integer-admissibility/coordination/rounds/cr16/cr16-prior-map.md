@@ -18,3 +18,26 @@ new lenses. The reviewer's hypotheses are questions, not adopted results.
 For distribution/equality approaches, compare AOP-R44–R46 in the
 [AOP results](../../../direct-exclusion/actual-orbit-packing/results/actual-orbit-packing-results.md),
 and AOP-R47/R48/R60 in the linked integrality results before claiming a new gain.
+
+## 2026-10-23 — BPC comparison addition
+
+Maintainer-authorized source-map addition. Source baseline:
+`0b6df8901d7392492cf816a466448f8cbaaf7b8d`.
+Read [BPC-R1–R5 and common context](../../../../cycle-bounds/results/block-completion-results.md)
+with its [attribution and import boundary](../../../../cycle-bounds/references/sources.md).
+These independently reviewed symbolic interfaces are relevant comparisons for
+same-itinerary joining: prefix identities and congruence/window compatibility
+(R1–R2), cyclic floor and sorted scales (R3), conditional tail-completion cuts
+(R4), and telescoping/safe endpoints (R5).
+
+Compare any claimed gain with these mechanisms on the SAME actual integer
+word, root and state assignment. Supply the rooting and block-boundary map;
+the prefix root need not be the canonical bridge root. Preserve R4's explicit
+tail-budget and cycle-minimum hypotheses, and its least-period qualification
+for strict non-dip. A separate congruence witness and real-window witness do
+not establish joint admission. State the additional restriction beyond this
+baseline or record absorption; no universal incompatibility follows from BPC.
+
+This adds a comparison source, not a new mission or worker invocation. The
+frozen direction, assignments and resource limits remain authoritative.
+The external 92–95-block exclusions are not adopted by this addition.
