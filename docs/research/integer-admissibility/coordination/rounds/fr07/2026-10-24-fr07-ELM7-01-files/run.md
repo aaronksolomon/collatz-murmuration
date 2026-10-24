@@ -164,3 +164,73 @@ Its result will be appended separately. No expansion of the domain occurs.
 
 
 
+
+
+## Independent checker launch adjustment
+
+The first checker launch pre-created its output directory to hold the shell
+log. Its intentional exist_ok=False safeguard rejected that directory with
+FileExistsError before any enumeration. Preserve checker/launch.log.
+This was a launcher setup error, not a failed arithmetic comparison.
+No checker code changed. Use a fresh output directory and a sibling log:
+
+    python -u native_b_check.py --out checker_retry --producer producer_retry/native_b_summary.json > checker_retry_launch.log 2>&1
+
+The same300-second checker and600-second series ceilings apply. The producer
+completed in4.12seconds; the aborted checker performed zero recorded words.
+
+## Independent checker completion — exact domain reproduced
+
+The unchanged independent checker completed in platform-managed session 85036,
+with exit code 0, in 8.489439654 seconds. It evaluated all 2,704,156 words in
+the same two lengths. Both admitted sets are empty. It independently recovered
+both minima and their native witness words, and its complete ordered residue
+sequence hashes match the producer at each length. The complete comparison
+field is `agreement: true`. No additional length, root or word domain was run.
+
+Exact evidence SHA-256 identities:
+
+| Object | SHA-256 |
+|---|---|
+| Producer summary | c1bb5675ae63219d39769de8d5a69748c4f7cfecdf16f43e288ffcc7b9aa4acf |
+| Checker summary | f91c1ba00c6b4d75f7994f43e19c563acbf4175a40453dc698723da3b003a7e1 |
+| Checker code | 698180fef7653a27f4dd46159e105178fc3ef9ea62466db9f3fad74a7397a41c |
+
+The nonauthor checker author, /root/connector_source_audit, inspected both
+completed outputs and independently ACCEPTED the numerical result and its
+no-nonterminal-B consequence in every original height/cell group at 12 and 13.
+It also ACCEPTED the inherited ASH exact path-weight coefficient at that
+extended scope. The assembled destination receives a separate fidelity check.
+This is independently reproduced candidate evidence, not formal verification
+or canonical adoption. The successful producer/checker elapsed total is below
+13 seconds; all failed launch records remain preserved as described above.
+
+## Saved-count recombination specification
+
+The next calculation reads exactly the 60 already published PINE main
+certificate rows for lengths 12 and 13 and all ten heights, pairs AA/AB/BA.
+Source: adjacent-runs.jsonl, Git blob
+e956247f52da9173b2274ee3d3bdd03eb3f10fd0, lines 181–240; PINE work reviewed
+main-count receipt at 8c127184786852a5bad727102635c1bc41a1b95d.
+Only `greedy_upper` fields are used; optional unreviewed global-envelope
+or minimum-bound fields are not premises. The unchanged source subset is
+saved as pine12_13_saved_rows.jsonl.
+
+Apply the proved zero BA count to this same population. For each length
+compute max_h 2^(-h)(CAA+CAB), the direct-weight heavy-group bound with
+alpha=3^53/2^84, and the whole-trim count
+L=sum_h 2^(-h)(53CAA+38CAB). The cell multiplicities are inherited FR04-C7
+and FR05-R2: 3 cells of width a, 15 of b, 38 of d; AA requires width >2a
+and AB requires width >b. Exact rational substitution is the sole operation.
+
+Command: `python joined_bounds.py`, using Python standard library only,
+at most 60 saved rows and 10 seconds. It writes joined_bounds.json and
+prints its exact summary. It does not regenerate a CF certificate, enumerate
+words, expand the numerical panel, or evaluate optional PINE fields. Assert
+the exact domain and row uniqueness before calculation. A failed source/domain
+assertion supplies no combination result and preserves its output. Analytic
+compatibility and the resulting assembled text require independent delta review.
+
+
+
+
