@@ -205,3 +205,55 @@ Both selected phases now have terminal outcomes. Rooting-profile verification
 and common-head modular cross-checks are author checks, not independent peer
 review. No new numerical campaign, extra row, full integer-start census or
 formal proof check is selected by completion of these phases.
+
+## Phase C — targeted noncoauthor scalar review, preregistered before execution
+
+At final source refresh, AGATE1/04 blob74c3d8b19d790a9c3276caa19788b020df55a91c
+and ONYX1/04 blob112e9d0e5882f5e2f54a428fa33cd8c6ed944f43 supply later exact
+height/canonical-cap claims. Review only their five fixed prefix expressions
+and one whole-word scalar cap, not another profile or integer census.
+
+Use frozen rooting-evidence.json (SHA2567204708482d8ec5bb0ad9972df18989e317dba0216af298a9bec2fd374c8966c)
+and the recorded shared-head coefficient256/2187. Read the full-row C,D already
+saved; reconstruct five first-hit prefix numerators directly by odd-position
+weights, with counts(485+1054i,306+665i),i=0..4. Exactly8180 weighted terms,
+no rational state recurrence or full word construction. Check both inequalities
+for each old/new floor, both four-unit gap roundings, the canonical cap floor,
+native modulo12 rounding and arithmetic carrier cardinality. Import no producer.
+
+Command: python -u peer_scalar_review.py. One process, standard library,
+10-second timeout, output<=20KB; no extra rows, words, integer/rational trajectories,
+installations, external jobs or Lean. Preserve exact code and success/failure
+stdout as peer-scalar-review.json. A mismatch blocks that scalar uptake; no
+automatic second run. Mathematical source overlap is disclosed; this is an
+actual source-based peer scalar audit, not treating coincident derivation as
+independent proof acceptance of TOPAZ's own H1/H2.
+
+This Phase C preregistration was entered in the local matching run record before
+execution, then retained here without changing its scope or predicates.
+
+## Phase C outcome and final validation boundary
+
+One execution returned exit0 and PASS_PEER_SCALAR_REVIEW, with empty stderr.
+All8180 weighted-term comparisons completed. The independently calculated new
+height ceilings are68028,234461,416436,616237,836618; reductions from the old
+four-unit ceilings are115,119,125,131,138. The rounded positive gap maxima remain
+24,92,168,252,344. The whole canonical cap floor is960412; its largest permitted
+native residue is960407. Together with lower605 this gives159968 necessary
+minimum starts. These are scalar and cardinality checks, not orbit iteration.
+
+The new checker imports no producer and generated zero words, zero rational
+transitions and zero integer transitions. Its SHA-256 is
+b0b0e445217ee92cb2837879b6cf2c02ff43326ba7c798f88c5acbb0d7fdef5a.
+The full receipt peer-scalar-review.json pins both peer blobs and our exact
+frozen C,D input. Source and receipt are published in this same directory.
+
+Review scope is explicit in TOPAZ1/05 §7: ACCEPT the peer formula/target and
+these scalar values; disclose overlapping analytic derivations. Do not treat
+this as independent acceptance of TOPAZ's own new altered-head rational family,
+a replay of every peer experiment, or a full-row exclusion.
+
+All selected TOPAZ computations and peer checks have terminal outcomes. The
+original producer accounting overrun, failed input-copy attempt and all old
+outputs remain retained. No background process, new study or automatic census
+is authorized by this final outcome.
