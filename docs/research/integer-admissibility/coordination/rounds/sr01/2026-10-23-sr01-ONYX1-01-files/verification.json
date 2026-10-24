@@ -1,0 +1,45 @@
+{
+  "accepted": [],
+  "aop_bound_strictly_between": [
+    1152,
+    1153
+  ],
+  "carrier_count": 192,
+  "combined_latest_first_witness": 39,
+  "descent_nonfiring": [
+    703,
+    1055
+  ],
+  "final_returns": [],
+  "python": "3.12.14",
+  "reviewer": "/root/coverage_review (independent noncoauthor reviewer)",
+  "scope": "Saved 192-start, 65-transition certificate; no new trajectory search",
+  "semantic_dispositions": {
+    "all_saved_transitions_and_first_witnesses": "ACCEPT",
+    "carrier_and_aop_ceiling": "ACCEPT",
+    "first_witness_as_unique_cause": "RESTRICT: test witnesses overlap; no causal independence asserted",
+    "least_period_and_odd_count_predicate": "ACCEPT",
+    "new_generic_exclusion_theorem": "NOT REVIEWED / NOT IMPLIED",
+    "producer_elapsed_time": "Recorded metadata range checked; runtime not independently measured",
+    "product_completion": "ACCEPT with producer minimum/distinct-source/budget guards",
+    "suffix_envelope": "ACCEPT as necessary outer interval; parity legality discarded safely"
+  },
+  "sha256": {
+    "prefix_certificate.py": "c78899230c4ee6ea00f070c5f49da3c0d855f8eac409306c6bb735401fa9a289",
+    "run.md": "b1513105086ca2ecff0753919cd5d4848d5a3fc4dd994614d15e5efcb2c2bff3",
+    "summary.json": "bd2232eba70ae19e28ca836a68f25cdb7c32980247d9258ad14391a64ac3cddb",
+    "traces.jsonl": "1b49edac9e47d060be872e53e4ebaa696a97c238f401d011b1892a17e63df578",
+    "verify_certificate.py": "b2fc7dffad9b8b6565f09bbd4c5f3b846d00f26e5852ece25a1b4d830b6b81e9"
+  },
+  "status": "ACCEPT",
+  "suffix_envelope_latest_first_witness": 53,
+  "suffix_envelope_nonfiring": [],
+  "tampered_transition_control_rejected": true,
+  "verified_candidate_witness_records": 1344,
+  "verified_transitions": 12480,
+  "prepublication_reporting_revision": {
+    "change": "Default verifier execution now reads, verifies and prints without writing; --report-out optionally creates a new receipt. Mathematical checks are unchanged and the revised verifier passed on the same saved evidence.",
+    "previous_verifier_sha256": "c63f6915399b15b48d0b39d2f91c471d79b5a223f2e70782f07ad5f3f65b22e5",
+    "previous_receipt_sha256": "ca5979ef7672cd6acbe3bad1dba04fec51144bf112a018c2045e4451c8b25a7b"
+  }
+}
