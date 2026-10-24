@@ -68,3 +68,15 @@ floor((R_K-alpha*3^K-4*2^N)/(2^N-3^K))
 and compare the old floor without alpha. Check each floor by exact lower/upper integer products. Recompute the old and loss-refined multiple-of-four gap ceilings from the same fixed formulas; preserve any unchanged result. No new word, prefix family, integer or rational trajectory, minimum population or other row is generated. A smaller maximum height ceiling supplies only a sufficient equality-of-roots sector, not integer-cycle exclusion.
 
 Command: python -u height_bounds.py. Output: height-bounds.json. One CPU,30 seconds,256MiB,64KiB output. Use exact integer arithmetic, exclusive output and bounded signal guard. Outcomes: HEIGHT_GAIN with exact five floors; NULL if floors unchanged; INVALID if source-old-floor comparisons fail. No expansion follows any outcome. Noncoauthor proof review remains required for newly combined claims.
+
+## Outcome C and final delivery
+
+Phase C completed once in0.0026148819999889383 seconds with Python3.13.5 and its25-second alarm. Five fixed exact expressions, zero new words or trajectories. Old height floors68143,234580,416561,616368,836756 become68028,234461,416436,616237,836618. Multiple-of-four gap ceilings remain24,92,168,252,344. Therefore the combined candidate implication is: a noncanonical numerical minimum is at most836618; a target minimum above836618 must equal its canonical state. This is not a cycle exclusion.
+
+A second same-author read-only check verify_height.py uses the compact certificate, reconstructs the five weighted sums without importing the producer or raw evidence, and verifies all floor inequalities and fingerprints. It passed. author-height-verification.json explicitly reports noncoauthor_review=false.
+
+SHA-256: height_bounds.py 6fe54333a8c7620212446d44006301baff5e13be01dbf677176699d387c93fc8; height-bounds.json 622b1ca0cf36dcc3b2f1716ff9751ad6f9dc0aa49e14968b08f98b8c0071ff7d; verify_height.py 243e52abd4c6dd8cb099924f71d90a1aed70b98016a57ee694681c424c83290c.
+
+Final directly read lead source74c3d8b19d790a9c3276caa19788b020df55a91c accepts O4.6's analytic full-target head implication and O4.7's loss substitution, with a fixed-head scalar check; it explicitly does not replay all seven counts or the64-step shadow. Newly combined O4.8/O4.9 height bounds await noncoauthor delta review. Overlapping determinant-two and rational sharpness derivations are counted once, not recast as independent implementations.
+
+Repository deliverables are compact exact certificates, original executed producer sources, read-only author verifiers, their receipts and execution history. The full322661-byte raw evidence, original failed-attempt source and local logs are additionally retained in the downloadable ONYX1_04_evidence.zip bundle; raw evidence.json is not represented as committed to GitHub. The scripts reproduce it in a fresh directory. Default verifiers never overwrite saved output. All selected phases and checks are finished; no process remains running, and no further row/head/census expansion is selected.
