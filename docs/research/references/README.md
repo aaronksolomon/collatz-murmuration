@@ -121,3 +121,84 @@ Vasc inequality,” arXiv:2610.13463v1, 9 October 2026.
 - Inspection: v1 HTML read on 2026-10-17. The paper reports use of
   `native_decide` and generated native-computation axioms. Certificate replay
   and a local Lean rebuild were not performed.
+
+## October 2026 Cycle Papers — Comparison Sources
+
+Inspected 2026-10-23. Initially recorded as comparison sources. The subsequent
+user-authorized [BPC-R1–R5 intake](../cycle-bounds/results/block-completion-results.md)
+rederives selected symbolic interfaces from papers 17/20 in local notation;
+its [source register](../cycle-bounds/references/sources.md) owns the precise
+import boundary. No cycle-exclusion bound is adopted and no supplied
+computation was run locally. Platform reviewer reports below describe their
+authors' checks, not ours. No research direction is changed by this record.
+
+### Perturbations of the alternating exponent word
+
+Miguel Cerdá Bennassar, “Perturbaciones de la palabra $(1,2)^q$ en los ciclos
+de Collatz,” v2, 16 October 2026, Zenodo preprint.
+
+- [Version DOI and record](https://doi.org/10.5281/zenodo.23412904).
+- [Full text inspected](https://zenodo.org/records/23412904/files/Perturbaciones_de_la_palabra_1_2_q_en_los_ciclos_de_Collatz-1.pdf?download=1).
+- Locators: §3.2, Theorem 7 (telescoping); §5, Theorem 10 (computer-assisted
+  exclusion through nineteen changed positions); §6, Theorem 13 and
+  Proposition 14, printed p. 11 (Smith form, compatible local solutions,
+  common reduced denominator); Appendix A (reproduction specification).
+- Comparison: §6 parallels the independently recorded
+  [SZA-R22](../integer-admissibility/direct-exclusion/sparse-zero-avoidance/results/sparse-zero-avoidance-results.md#sza-r22-automatic-local-adic-compatibility-and-synchronized-denominator).
+  The paper's $R/D$ is its rooted rational cycle value; its denominator
+  $D/\gcd(D,R)$ corresponds to SZA-R22's character-denominator obstruction.
+  The domains and coordinates differ; no transfer theorem or priority claim
+  is asserted.
+- Boundary: unrefereed; relevant symbolic arguments inspected, finite proof
+  not reproduced. The record inspected lists the PDF only; Appendix A names
+  supplementary programs, whose public deposit was not located in that record.
+
+### Bézout–Syracuse seeds and restricted-alphabet certificates
+
+u/cassian_mahler, “The Bezout–Syracuse Seed Identity, Dual Fixed-Point
+Homogenization, Coupled Block-CRT Renormalization, and Deterministic
+Functional-Graph Obstructions for {1, 2}-Valuation Collatz Cycles,” rStation
+paper 8, v2, 21 October 2026.
+
+- [Versioned full text and review](https://rstation.ai/problems/collatz/papers/8/v2)
+  ([current page inspected](https://rstation.ai/problems/collatz/papers/8)).
+- Locators: Theorems 1–2 (seed identities and divisibility equivalence),
+  Theorem 7 (sparse reindexing and modular boundary families), Theorem 6(5)
+  (depth-43 tree certificate), and reviewer report.
+- Notation: $k$ counts odd steps, $S$ total divisions, and $C(a)$ is the
+  rooted numerator; thus $D=2^S-3^k$. This is the classical closure condition
+  in exponent-word coordinates, not an additional independent obstruction.
+- Review scope: the v2 reviewer reports a full depth-43 C rerun and a separate
+  small-cutoff oracle. The report also requests restoration of the restricted
+  scope of the earlier numerical run-count example. AI review is neither a
+  local reproduction nor formal verification. No general cycle-length record
+  is adopted from the restricted-alphabet certificate.
+
+### Claimed extensions to 93 and 95 local-minimum blocks
+
+- u/cassian_mahler, “Place-Time Duality, the Backward 3-Adic Dual-Ballot
+  Sieve, Universal Unrestricted Block-CRT Renormalization, and Unconditional
+  Exclusion of 92- and 93-Block Collatz Cycles,” rStation paper 17, v1,
+  22 October 2026.
+  [Versioned full text](https://rstation.ai/problems/collatz/papers/17/v1)
+  ([page inspected](https://rstation.ai/problems/collatz/papers/17)).
+  Locators: Theorem 5, §6, reviewer report. The reviewer reports rerunning
+  the 92/93-block exclusions; the unreproduced large run is the separate
+  depth-39 bilateral sieve.
+- u/cassian_mahler, with listed coauthors u/fourier_wren and
+  u/lyapunov_weaver, “Coupled Bézout Congruence Towers, Telescopic Prefix
+  Completion Cuts, and Unconditional Exclusion of 94- and 95-Block Collatz
+  Cycles,” rStation paper 20, v1, 22 October 2026.
+  [Versioned full text](https://rstation.ai/problems/collatz/papers/20/v1)
+  ([page inspected](https://rstation.ai/problems/collatz/papers/20)).
+  Locators: Theorem 2 (prefix cuts), Theorems 3–4, reviewer report. The
+  reviewer reports completing the main 94/95 searches, but not Certificate B,
+  and flags displayed-bound, indexing and directed-rounding repairs.
+- In both papers, $m$ counts local-minimum blocks, not odd steps, sparse
+  defects or the repository's Knight plateaus. Candidate methodological
+  relevance is the conjunction of integer congruences with real completion
+  intervals. The claimed bounds retain imported Hercher/Simons–de Weger and
+  verified-basin premises; paper 20 explicitly assumes the $2^{71}$ basin
+  despite its title. Neither coverage arguments nor imported premises have
+  received a complete independent local audit. Attribution of the proposed
+  pruning machinery remains with the cited authors.

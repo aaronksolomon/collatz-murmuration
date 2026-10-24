@@ -10438,6 +10438,13 @@ S_{k+1}=S_k+\gamma_k-\frac zu.
 
 ## 7. Imported Integer-Cycle Exclusions
 
+Related symbolic tools, without new numerical exclusions:
+[BPC-R1–R5 — block-prefix arithmetic and completion bounds](cycle-bounds/results/block-completion-results.md).
+These locally derived, externally attributed interfaces cover affine prefix
+identities, congruence/window compatibility, geometric floor and sorted
+scales, conditional tail-completion cuts, and corrected telescopic endpoints.
+Their exact hypotheses and review status are maintained in the source file.
+
 Sources: [`hercher.md`](hercher/hercher.md),
 [`knight-high-cycle-bridge.md`](hercher/knight-high-cycle-bridge.md).
 
