@@ -118,3 +118,22 @@ preserves the exact fractions. This is algebraic verification of the
 preregistered zero-candidate branch's path consequence, with no additional
 word/length/root enumeration. It gives kappa<8 and W_*/kappa>1923.
 Research acceptance, canonical adoption and formal verification are distinct.
+
+### Saved-count recombination with independently checked PINE7 data
+
+No word/root/row/CF search was added. After PINE7 published its independent
+main-CF receipt, ASH7 extracted exactly the ten selected20 height rows of
+the reviewed greedy_upper counts (source row blob
+e956247f52da9173b2274ee3d3bdd03eb3f10fd0; independent report blob
+d0f88a81febabb26bb69062679b0d5c092eaf0a4).
+ba20_peer_counts.json preserves that small input and its source pins.
+
+Command: `python3 joined_bounds.py`, in this directory. This evaluates ten
+saved records with Fraction arithmetic and writes joined_bounds.json.
+The independently reproduced no-BA theorem sets the actual BA count to zero.
+The maximum normalized AA+AB count is1462; the actual cell multiplicity
+charge is125545291/256. Exact consequence: heavy-group original exit weight
+>6921 and whole-trim own-class original exit weight>4039983. This is a new
+same-witness combination, with separate independent semantic/arithmetic
+review requested before acceptance. The optional unreviewed global/minimum
+fields of the PINE producer are not used.
