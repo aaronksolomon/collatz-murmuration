@@ -1,0 +1,14 @@
+START: exactly 192 starts, 65 transitions each; Python 3.12.14
+CHECKPOINT starts=16/192 transitions=1040
+CHECKPOINT starts=32/192 transitions=2080
+CHECKPOINT starts=48/192 transitions=3120
+CHECKPOINT starts=64/192 transitions=4160
+CHECKPOINT starts=80/192 transitions=5200
+CHECKPOINT starts=96/192 transitions=6240
+CHECKPOINT starts=112/192 transitions=7280
+CHECKPOINT starts=128/192 transitions=8320
+CHECKPOINT starts=144/192 transitions=9360
+CHECKPOINT starts=160/192 transitions=10400
+CHECKPOINT starts=176/192 transitions=11440
+CHECKPOINT starts=192/192 transitions=12480
+COMPLETE starts=192 transitions=12480 accepted=[]
