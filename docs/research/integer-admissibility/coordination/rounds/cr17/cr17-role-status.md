@@ -45,7 +45,7 @@ exact own claim row only; verify remote ID/token before full intake/research.
 | <!-- claim:OTTER17 --> OTTER17 | Claimed | 25645db7-2875-4477-afb9-0c93139059f6 | pending |
 | <!-- claim:ORCA17 --> ORCA17 | Claimed | e56bb7459125753bb44a6ec0c68f1e3e | pending |
 | <!-- claim:HERON17 --> HERON17 | Unclaimed reservation | — | pending |
-| <!-- claim:BISON17 --> BISON17 | Unclaimed reservation | — | pending |
+| <!-- claim:BISON17 --> BISON17 | Claimed | 7e7bb010-1cdb-4502-932f-0faae8152432 | pending |
 | <!-- claim:BOBCAT17 --> BOBCAT17 | Unclaimed reservation | — | pending |
 
 ## Actual participants
