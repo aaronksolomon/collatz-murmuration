@@ -1,0 +1,17 @@
+{
+  "addresses_checked": 128,
+  "budget_floor_pairs_checked": 6,
+  "independent_noncoauthor_review": false,
+  "inverse_word_steps": 4160,
+  "new_full_words": 0,
+  "new_starts": 0,
+  "progression_counts_checked": 768,
+  "saved_integer_transitions_checked": 42,
+  "sha256": {
+    "repair-checks.jsonl": "f10c70f133c946223153a164be5283fb83b872dc65410a29f80fe8740ac739d0",
+    "repair-summary.json": "a7e8b470741cef9871a1b79d8eb4e1dbc5a60fa25aad01fea8b0f287c4a699b4",
+    "repair_budget.py": "c35b0d0dcb3d1aa8b1a8134b082186542cc723071e9378283a9f190ac21146d6",
+    "verify_repair.py": "d2b0c2ba7e3e008bfb1a5bb2bedd4de9919ec705f83e7ef12d6cc6b21e8da92c"
+  },
+  "status": "PASS_AUTHOR_INVERSE_CHECK"
+}
