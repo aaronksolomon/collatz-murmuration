@@ -1,0 +1,58 @@
+{
+  "command": "python -u verify_h1.py --output topaz-h1-replay.json --records topaz-h1-records.jsonl",
+  "executed_by": "TOPAZ1",
+  "exit_code": 0,
+  "independently_authored_new_verifier": false,
+  "producer_imported": false,
+  "raw_delivery": "Unchanged peer checker, complete298 records and full process outputs in TOPAZ1_06_evidence.zip; exact records hash matches peer receipt.",
+  "review_scope": "Exact published H1 repair-language certificate replay; separate mathematical delta review in TOPAZ1/07; no whole-row exclusion",
+  "sha256": {
+    "exit-code.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "topaz-h1-records.jsonl": "f5d2b88c5ce4e2deac1f63f65de15c73e6b2f351dfdca0cec30e761bb08b30a1",
+    "topaz-h1-replay.json": "d0bdfae29ded622c32c3e3c2ffa42ad536bddd9d6d54d63c04e7158da1a94625",
+    "topaz-h1-stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "topaz-h1-stdout.log": "d0bdfae29ded622c32c3e3c2ffa42ad536bddd9d6d54d63c04e7158da1a94625",
+    "verify_h1.py": "3d2f05c9afed8e393f31d9d58451a2a9750d147b3ce07c3c3f73f56763140d99"
+  },
+  "sources": {
+    "AGATE1/05_new_sections": "a72e10ef2f80fb49cb43e49150abf904c1785c82",
+    "AGATE1_h1_receipt": "89b4f7c6bd3fe9010acc67f57882b8161d682410",
+    "verify_h1.py_git_blob": "992b2fe654324520a0501e4441cf58349d897737"
+  },
+  "status": "PASS_NONCOAUTHOR_EXECUTION_OF_AUTHOR_CHECKER",
+  "verifier_author": "AGATE1",
+  "verifier_output": {
+    "author": "AGATE1",
+    "compact_records_sha256": "f5d2b88c5ce4e2deac1f63f65de15c73e6b2f351dfdca0cec30e761bb08b30a1",
+    "elapsed_seconds": 0.0983114900000146,
+    "failure_boundary_histogram": {
+      "21": 147,
+      "23": 36,
+      "24": 58,
+      "26": 17,
+      "27": 17,
+      "29": 11,
+      "31": 3,
+      "32": 2,
+      "34": 1,
+      "35": 5,
+      "39": 1
+    },
+    "failures": {
+      "advance_at_least_two": 80,
+      "missed_first_hit_deadline": 218
+    },
+    "independent_noncoauthor_review": false,
+    "integer_interval": [479990, 959978],
+    "last_advance_boundary": 35,
+    "last_boundary": 39,
+    "legal_heads": 972,
+    "native_roots": 298,
+    "native_transitions": 6932,
+    "peak_resident_kib": 96656,
+    "row": [10456, 6597],
+    "scope": "H1 full-period-first-hit only; deeper repairs and other first-hit branches remain",
+    "slot_assignments": 8192,
+    "status": "PASS_SCOPED_H1_CERTIFICATE"
+  }
+}
