@@ -37,3 +37,9 @@ EMPTY-CYLINDER: there are no depth20 admitted roots. Preserve the cylinder-cover
 INVALID/PARTIAL: a boundary convention, source identity, branch recurrence, count or operation ceiling fails. Retain the failure and do not use an incomplete list as coverage. Correct only the specific defect with a new recorded outcome before any rerun in the same domain.
 
 The symbolic 2^3857 rational accommodation family is proved analytically in AGATE1/05 and is NOT enumerated by this run. Full-target exclusion and independent acceptance remain separate obligations.
+
+## First execution failure and recorded repair, before rerun
+
+The first producer visited2481 prefix-tree nodes and wrote/flushed298 complete native-root records (103025 bytes), but failed **after** that loop while computing the records hash with `Path.read_bytes()`, raising MemoryError under its256MiB address-space limit. No summary.json or successful receipt was produced. Preserve original executed source as repair_language_failed.py and all producer-run records/log/failure.json. The run is not claimed successful merely because its records were flushed.
+
+A read-only diagnostic found298 parseable records and no local survivors; those are provisional until the coverage/recurrence checks pass. No new roots or deeper trajectories were selected by the diagnostic. The next same-domain producer will use a streaming8192-byte hash rather than whole-file reading, retain the same30-second/256MiB and node/root/transition ceilings, and write into NEW producer-run-repaired. If that repair does not resolve the resource issue, preserve it and diagnose rather than enlarging the scientific domain. No claim of independent review attaches to either run. Duplicate work across attempts will be disclosed in the final counters.
