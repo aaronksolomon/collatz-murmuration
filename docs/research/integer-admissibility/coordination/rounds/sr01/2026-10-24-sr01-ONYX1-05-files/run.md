@@ -1,0 +1,31 @@
+# ONYX1/05 bounded run record
+
+Author: ONYX1. Date: 2026-10-24 America/Los_Angeles.
+Authority: explicit ONYX1 resume under the current SR01 board and successor direction, row (10456,6597) only.
+Status: PREREGISTERED BEFORE EXECUTION. Proof/direction: ONYX1/05 Entry1, commit da7929861578fc6f8e4ed2c17507b10f152abb13.
+
+## Phase A — coupled native heads and two-segment interval attachment
+
+Question: do dyadically correlated early repairs plus SAME-endpoint prefix/return-suffix intervals eliminate any of the already covered nonzero phase/gap labels, or leave actual admitted integer local pairs? A secondary diagnostic checks whether small actual histories expose a new indexed collision before ordinary minimum/geometry/interval failure. The canonical zero-gap branch is a separate control, never double-charged.
+
+Fixed source data: n=10456,u=6597; branch (N,A,dmax,B) values (485,306,24,68028), (1539,971,92,234461), (2593,1636,168,416436), (3647,2301,252,616237), (4701,2966,344,836618); global cap960407 and minimum floor605. Shared mechanical head F=110110110101101101011. Exactly seven first-departure prefixes U_j=F[:j]+'1' for j=2,5,8,10,13,16,18. No further head language or full-word family is generated.
+
+1. Verify the14 early cap entries and their five transported seam alignments; compute the7 exact head addresses and loss fractions by finite affine composition. Compare the residue-difference compatibility of all49 ordered pairs with O5.1 for the permitted positive d.
+2. For each of the5 branches and each d in {4,8,...,dmax} (220 branch/gap labels total), classify all49 head pairs:10780 scalar cells. Compute a common dyadic entrance progression, retain native m,c=m+d three-unit conditions by modulus3, and count representatives in the proved window using progression arithmetic, not root enumeration.
+3. Strengthen that window with the exact SAME-endpoint two-segment interval equations P=(2^N-3^A)m+2^N*d and S=(2^(n-N)-3^(u-A))m-3^(u-A)*d. For a prescribed head at m, use the sharp formal first-hit-prefix P extrema (mechanical future caps floor(t log2(3))). For the head at c, use formal S extrema with future caps min(floor(n*t/u),L-V-1+t), which retain canonical positions and a terminal even step before the minimum. Past head contributions are fixed. These are interval relaxations, not exact numerator attainment. Include O5.2's properly normalized whole-word loss bound, retaining any redundancy. Record all excluded cells, nonempty counts, and whether each phase/gap label still has any locally native pair. No per-start loop over the carrier.
+4. Representative selection is deterministic and prospective. For each branch and each s>=2 with d=2^s<=dmax, choose a nonempty head-pair cell of smallest exact loss alpha_c+(2^L/3^V)*alpha_m, tie-breaking by (j_m,j_c). Select its smallest and largest admissible m, deduplicated. There are at most27 such branch/valuation categories,54 pairs,108 starting values. Also select smallest/largest admitted m in each of the7 single departure cylinders in [605,960407] for the c=m control, at most14 more starts. Thus at most122 distinct positive integer starts, each exactly64 shortcut transitions (at most7808 generated integer transitions). Cache duplicate starts; preserve complete65-state traces. No start is extended beyond64.
+5. On each paired sample record separately first descent below the proposed minimum, first minimum-side coefficient contraction outside the ten allowed counts, canonical-head cap failure, exact connector and return-suffix interval failure on the shared endpoints, and premature cross-meeting of the two64-step histories inconsistent with phase N modulo n. Compare each predicate only on its sound domain; retain nonfiring cases and structural failures, rather than crediting an after-failure test as an independent gain. Controls at c=m use one actual history and full-row return interval; self-equality is not a collision.
+
+Computational ceilings: standard-library Python3, one CPU,60 seconds,512 MiB memory,2 MiB output. Stream and flush progress. Up to39582 full-cap weighted terms (5*(A+V)+u), plus bounded head arithmetic and10780 cells; at most7808 integer transitions. No rational trajectory recurrence, full word construction or new row. Save source probe.py, cells.json (compact per-gap49-cell records), evidence.json (selection, traces and predicate witnesses), summary.json and progress.log in this matching directory. Outputs are exclusive; preserve exception diagnostics and partial outputs.
+
+Command: python -u probe.py, in a fresh directory. Any necessary source repair preserves failed bytes/logs and remains within the original scope. A same-author read-only validation may inspect these saved objects, recompute the fixed scalar expressions and verify saved transitions without calling itself independent review.
+
+## Outcome branches
+
+- Excluded phase/gap: provide the exact common-endpoint/cylinder contradiction and its full label coverage; do not drop c=m or infer whole-row exclusion.
+- All labels survive: give genuine native integer local head pairs for every label at the declared constraints, with exact counts; state the unobserved connector/return and discrete-attainment obligations. This is not an integer cyclic survivor.
+- Collision or combined interval adds early gain: preserve one SAME pair, the earlier viable gates, exact indexed meeting or residual, and all relative timings.
+- No early gain: retain a scoped null against the declared baseline; do not infer impossibility of all coupled methods.
+- Invalid formula/cap/domain: preserve failure, repair the affected inference before interpretation, and do not expand the panel to seek a positive result.
+
+No automatic new depth, additional starts, higher-residue optimization, full-carrier census, external jobs, installations or Lean/Lake execution follows any result. Fixed numerical gains are not the objective; the discriminator is the relation between simultaneous local admission and indexed integer joining.
