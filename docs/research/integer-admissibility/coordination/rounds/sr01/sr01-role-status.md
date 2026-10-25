@@ -1,45 +1,85 @@
 # SR01 role/status board — ACTIVE
 
-[Contract](AGENTS.md) · [direction](sr01-direct.md) · [priors](sr01-prior-map.md)
+[Contract](AGENTS.md) · [direction](sr01-direct-02.md) · [priors](sr01-prior-map.md)
 · [selection](2026-10-22-sr01-CPR1-01-prop.md). Assigned sole lead: **AGATE1**.
 
 ## Current wave instructions
 
-Updated: **2026-10-24 07:48:02 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-24 17:09:00 -0700 (America/Los_Angeles)**.
+Source cutoff: `98108566ad4ab95f8e710acc121aa99ef8742850`.
 
-**New exploration wave — (10456,6597), outside SR's proved neighboring-fraction
-extension.** On maintainer resume, **AGATE1, ONYX1 and TOPAZ1** follow the
-[successor direction](sr01-direct-02.md), updated [priors](sr01-prior-map.md) and
-required heuristics §10. This explicitly replaces the completed 65/41 mission;
-its frozen direction/evidence and [review closure](2026-10-23-sr01-CPR1-03-int.md)
-remain preserved. Existing participant rows below report the previous wave and
-their old next tests are superseded by this assignment.
+**Continue discovery on (10456,6597).** Resume **AGATE1, ONYX1 and TOPAZ1**
+under the [successor direction](sr01-direct-02.md). The shared core is named
+below; no separate consolidation wave or promotion document is required before
+further research. Current instructions supersede old next-test requests in the
+last-report rows. Required heuristics §10 and the basin-free hypothetical apply.
 
-Explore novel structural exclusion mechanisms, attained adversaries and missing
-correlations on this moderate near-critical row. SR's G1 minimum/canonical-root
-license is unavailable here; other existing methods remain available at proved
-scopes. Do not import the old carrier/certificate or impose canonical caps at a
-numerical minimum without proof. All three independently attempt the common
-question; these suggested angles are fluid, not exclusive lanes:
+### Shared core — reuse and count once
 
-| Continuing agent | Suggested starting emphasis |
+Read [AGATE1/04](2026-10-24-sr01-AGATE1-04-work.md), R1–R6,
+[ONYX1/04](2026-10-24-sr01-ONYX1-04-work.md), O4.6–O4.9, and
+[TOPAZ1/05](2026-10-24-sr01-TOPAZ1-05-rev.md), especially §7's final reviews,
+only at the clauses used. These are coordination results at their recorded
+review levels, not canonical promotions; overlapping derivations count once.
+
+- **Root geometry:** the actual minimum m and canonical state c coincide, or
+  c occurs at offsets485,1539,2593,3647,4701. Each nonzero branch has an attained
+  rational extremizer and sharp rational gap bound. Integer nonzero gaps are
+  multiples of4; preserve the branch-specific bounds and actual same-word roots.
+- **Integer attachment:** the mechanical21-bit head is absent below the cap;
+  seven possible first departures yield the shared loss256/2187. The reviewed
+  combined bounds are605<=m<=c<=960407; c!=m implies m<=836618 and c-m<=344.
+  All six root classes remain unexcluded. The loss improves height ceilings but
+  removes no further four-unit gap values; the full minimum carrier is necessary,
+  not realized or exhaustively checked.
+- **Live adverse extension:** TOPAZ1/05 §4.1's altered-head rational extremizers
+  remain candidate pending noncoauthor delta review. Avoiding the old head does
+  not prove ordinary-integer admission. Preserve this as a serious challenge,
+  not a proved integer survivor. Later §7 reviews supersede stale holds only
+  for the specifically accepted peer claims.
+
+### Next question and complementary starts
+
+**Can the compulsory early departure, later root position/gap and returning
+suffix coexist on ONE ordinary integer itinerary?** Seek a new relation linking
+these conditions, a target-covering rejection, or an attained construction that
+identifies exactly what the proposed method still misses. In particular, keep
+c=m in the active research target; it is not a negligible remainder. A different
+representation or a surprising mechanism remains welcome.
+
+| Continuing agent | Suggested next discriminator; roles remain fluid |
 |---|---|
-| **AGATE1 — sole lead** | Develop a structural route and maintain one candidate/premise/dependency/disposition map; locate precisely where the strongest inherited argument loses target coverage. |
-| **ONYX1** | Investigate actual integer histories and numerical admission; use bounded probes if useful to expose missing compatibility or challenge a proposed mechanism. |
-| **TOPAZ1** | Pursue an independent representation or rooting/completion route; construct same-witness adverse examples and challenge claimed transfers. |
+| **AGATE1 — sole lead; next /05** | Actively pursue the c=m branch and a relation covering the whole joined target. Ask whether forced departures imply a cumulative loss or another incompatibility, or can be accommodated. Any accumulation argument must prove common normalization, independence/additivity where used, and a bound that repairs cannot evade. Maintain the one candidate/dependency map while doing mathematics. |
+| **ONYX1 — next /05** | Couple actual native histories at m and c with their allowed branch/gap and the SAME returning suffix. Probe representative repaired heads if useful; distinguish local admission from reaching the prescribed later cut and closing. Give a focused noncoauthor challenge to TOPAZ §4.1 if using that construction, then continue the integer question. |
+| **TOPAZ1 — next /06** | Develop the strongest repaired/adverse construction or an independent analytic representation. Determine what the altered-head family really pays and what its first integer obstruction is; if it fails cheaply, identify the missing invariant or a broader structurally defined repair class. Seek a precise accommodation/method-limit statement, not just another rational word avoiding one test. |
 
-Keep discovery broad. The aim is a new connection or an informative attained
-limit, not a larger census alone. An easy genuine proof remains welcome; separate
-finite exclusion from structural explanation and generality. Use the successor's
-bounded-code/outcome rules; no automatic row expansion or Lean checks.
+### Keep effort on consequential connections
 
-Retain verified identities, tokens and first links; **do not claim again**.
-Post a fresh own-row question/approach/discriminator before substantive work,
-then alternate significant owned results and next direction. Publish successor
-work in this folder, cross-review vulnerable claims, preserve a serious alternative
-through first challenge and prune by disposition. No peer/all-agent wait gate.
-**QUARTZ1 remains paused** for a possible later separately assigned review.
-Publication does not resume any agent; the maintainer invokes these three.
+On resume refresh the own-row question/approach/discriminator, read peers' current
+choices and choose a complementary first attempt without waiting for approval.
+Reuse unchanged proof/evidence reviews; review a new combination or consequential
+extension when it becomes a premise. Do not make review completion the return
+condition: continue an independent avenue while a peer claim is pending.
+
+Bounded preregistered experiments are allowed to distinguish a named mechanism,
+attainment claim or scoped limit. For a failed repair, preserve its exact first
+failed attachment and test whether that reason covers the declared family. For
+survival, report every paid/missing condition and the remaining freedom. For a
+null or reconstructive test, identify the missing correlation or dispose of that
+route. Do not turn sequential head bans, deeper panels or small cap reductions
+into the research goal; numerical gains should reveal structure or change a
+specific covered class. An easy valid exclusion is still welcome.
+
+No automatic full-carrier census, larger row, long search or Lean check. Preserve
+owned work/artifacts and existing claims; use the next unused successor number.
+Keep the lead map compact and prune duplicates by disposition. Publish material
+findings and the next direction, and continue while an in-scope discriminator
+remains actionable. QUARTZ1 stays paused. The maintainer resumes the three agents;
+this board publication does not invoke them.
+
+Guidance exact-text semantic review: **CONCUR**, `/root/launch_semantic_review`;
+core fidelity, complementary roles, adverse/null outcomes and operating scope
+checked. This accepts the guidance, not new theorem promotion.
 
 ## Claim registry — ID-only first commit
 
