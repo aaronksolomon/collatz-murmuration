@@ -53,3 +53,30 @@ PASS only after complete coverage and the unchanged leaf digest agree. On a
 second failure, preserve it and retain the numeric acceptance gap rather than
 automatically increasing time or breadth. Analytic O6.4 correctness remains
 separate from execution success.
+
+## Second timeout and diagnosed environment-only correction
+
+The independent program also timed out at30.00s (exit124, peak resident46844KiB)
+without creating its output directory or emitting stdout/stderr. Both unsuccessful
+runs and exact sources are preserved. No completed numerical result is inferred.
+
+A separate environment-only diagnostic under the SAME256MiB address-space limit
+ran `python -c "print('entered main', flush=True)"` with a3-second guard: timeout124,
+no output. The identical print with `python -S -c` immediately printed and exited0.
+Thus ordinary interpreter/site startup under the memory limit blocks even a
+print-only program; this was not evidence that the certificate itself exceeded
+its computational budget. The diagnostic imports no research code and runs no
+math experiment. It does not identify which particular site hook is responsible.
+
+**Specific final repair, recorded before execution:** run the already saved
+independent AGATE source unchanged using `python -S -u` to disable site-package
+startup. All its dependencies are Python standard library. Retain30-second wall,
+256MiB address-space,60000-node,64-depth,2100-leaf limits and exactly the same
+published target digest. Do not use optimization flags. Write to a new output
+directory and preserve earlier logs. No time, height, family or horizon increase.
+This is a diagnosed environment correction, not a third automatic deeper search.
+
+Command:`python -S -u verify_gap_independent.py --out isolated-run`.
+If it completes, distinguish independent noncoauthor implementation/semantic
+review from the unsuccessful unchanged-ONYX-checker replay. If it fails, retain
+the specific unresolved numerical gate without another selected attempt.
