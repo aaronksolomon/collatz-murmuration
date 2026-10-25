@@ -1,0 +1,1 @@
+{"pid_in_namespace": 6, "command": ["timeout", "30s", "python3", "-S", "-u", "validate_pair.py"], "detached_child": true, "supervisor_retained": true, "exit_code": 0}
