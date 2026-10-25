@@ -1,0 +1,17 @@
+{
+  "status": "PASS_AUTHOR_SUFFIX_RESIDUAL_AUDIT",
+  "independent_noncoauthor_review": false,
+  "new_trajectories": 0,
+  "samples_checked": 67,
+  "paired_gains_over_full_hulls": 29,
+  "equal_paired_first_failures": 24,
+  "exact_product_comparisons": 4,
+  "method": "required suffix residual from saved endpoint versus future-position sums; no producer import",
+  "sha256": {
+    "baseline_compare.py": "4038e812f3a8f8ff8425abf6bbf44ed5dfdc908845b76b7de1b83bbb2f335c9a",
+    "verify_baseline.py": "090ccbed40c08fc85e435c35f2daea8597ed6605b3e78236d4cbd87d1c8c412c",
+    "baseline-comparison.json": "76bf878ecb2a14d709025ee2f55094cb2ba019c9cc19a6f7c67f5a9d4ca90246",
+    "baseline-summary.json": "38988f980ce63c7d2337dbdee02f460470f357d54d850d03b63899cc4c9ab8fa",
+    "evidence.json": "03565a33a5971a16c63439b92e573a8a1447da99a6a6106343eb131d0428cd69"
+  }
+}
