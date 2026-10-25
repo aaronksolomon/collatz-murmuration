@@ -1,0 +1,4 @@
+{"counters": {"native_edges": 0, "positions": 0, "words": 0}, "horizon": 3, "past": 1, "python": "3.12.14", "row": [485, 306], "stage": "start"}
+{"counters": {"native_edges": 0, "positions": 1530, "words": 5}, "root_cap_floor": 72058, "stage": "fibers", "words": 5}
+{"c": 70487, "counters": {"native_edges": 13, "positions": 1530, "words": 5}, "m": 70483, "period": 1152, "stage": "pair", "translation": 70488}
+{"c": 70487, "counters": {"native_edges": 19, "positions": 1530, "words": 5}, "descend_to": 29737, "elapsed_seconds": 0.0024777769999673183, "exact_height": 1127792, "first_failure": 5, "m": 70483, "result_bytes": 5998, "stage": "complete", "status": "PASS"}
