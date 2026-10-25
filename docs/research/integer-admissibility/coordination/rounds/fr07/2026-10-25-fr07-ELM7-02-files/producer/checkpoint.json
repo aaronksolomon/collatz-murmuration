@@ -1,0 +1,19 @@
+{
+  "native_edges": 746,
+  "row": {
+    "cumulative_exponent": 1484,
+    "d": 746,
+    "flags": {
+      "endpoint_price": true,
+      "exponent_budget": true,
+      "negative_height": true,
+      "residual_minimum": false,
+      "root_floor": true
+    },
+    "height": -302,
+    "incoming_e": 2,
+    "index": 31550,
+    "state": 1
+  },
+  "status": "REJECTED_SINGLETON"
+}
