@@ -5,35 +5,59 @@
 
 ## Current wave instructions
 
-Updated: **2026-10-23 22:17:35 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-25 08:29:51 -0700 (America/Los_Angeles)**.
+Source baseline: `87944d37f79333df42e8df479b9cddb196a81a2c`.
 
-**Launch authorized; first research wave.** After verified ID-only claim
-and intake, every researcher independently attempts the direct file's common question, using the
-reviewed predecessor and SR01 sources at their stated scopes. Initial angles
-below are fluid suggestions, not fixed lanes. Compare strongest priors, maintain
-one same-witness target/relaxation boundary, and preserve a serious alternative.
-New combinations require their own compatibility proof and noncoauthor review.
+**Second wave: joint integer histories and compulsory numerical relationships.**
+Resume all five continuing agents below, using next owned successors (currently
+/02), existing tokens and the frozen [direction](cr17-direct.md). Refresh the
+own-row question/approach/discriminator before substantial work; no new claim.
 
-| Reserved ID | Suggested initial emphasis |
+Start from [OTTER17/01 §§17–19](2026-10-23-cr17-OTTER17-01-work.md) and the
+[first-wave assessment](2026-10-24-cr17-CPR1-03-int.md), then only the source
+clauses needed. SR now supplies an independently reviewed example: two actual
+entrances required within 24 cannot both belong to a fixed-height native-history
+set whose minimum spacing is 48 ([proof/review](../sr01/2026-10-24-sr01-AGATE1-06-files/peer-gap-review.md)).
+The [author-checked diagnostic](../sr01/2026-10-24-sr01-ONYX1-07-work.md)
+describes fixed-domain thinning; a general spacing law and generic root coverage
+remain open.
+
+**Common question:** which necessary dependence between actual integer phases
+is lost when we allow their histories or completions to vary separately? Seek
+an incompatibility with a relation that the SAME hypothetical cycle must supply.
+Forbidden differences, joint continuation, discrete completion and a new invariant
+are open possibilities. Compare history depth with numerical allowance and row
+detuning; the intuition that length forces incompatibility remains a hypothesis.
+
+| Agent | Suggested independent start; develop or change it as evidence warrants |
 |---|---|
-| OTTER17 | Active mathematical lead; pursue exact attachment and maintain the single strongest-candidate/dependency map. |
-| ORCA17 | Initial alternative: numerical distribution, height and detuning compatibility on one native indexed assignment. |
-| HERON17 | Initial alternative: global structure or a different representation; challenge target coverage and rooting hypotheses. |
-| BISON17 | Independent attempt, then attained adversarial constructions paying the proposed joint conjunction. |
-| BOBCAT17 | Independent attempt, then joint word/residue/completion constraints and noncoauthor challenge of a vulnerable step. |
+| **OTTER17 — sole lead** | Identify a compulsory pair or collection of actual phases and the numerical relationship closure imposes. Seek a rejecting comparison with native eligibility, while maintaining the compact common map. Treat the joined zero-defect case explicitly; a new description of joining alone leaves it open. |
+| **HERON17** | Establish the root/phase coverage needed by such a comparison, starting from first-canonical-failure geometry or an alternative cut. Carry the same histories through rerooting; isolate exactly where a minimum/canonical separation helps and where coincident or tied roots require another relation. |
+| **BOBCAT17** | Study joint arithmetic of nearby actual entrances: which permitted differences cannot support both required histories or endpoints? Develop a class lemma or compressed certificate beyond separate cylinder admission; shared next-bit arithmetic is prior, so identify its new consequence. |
+| **ORCA17** | Investigate the tradeoff between height, depth and simultaneous integer occupancy. Distinguish thinning from suppression of particular differences; seek a parameterized relation or informative limit. Indexed transport/order is a serious alternative, with the known equality on closed profiles respected. |
+| **BISON17** | Challenge the leading incompatibility using one declared integer construction at its actual height/history budget, or expose the exact first failed attachment. Test discrete/nonconvex additions against the known false candidates; distinguish root pinning from averaging different rational roots. |
 
-Use **claim once → direction → significant work → next direction → …**. After
-verified claim/intake, publish an own-row question/approach/discriminator before
-substantial work; link may be pending. Continue without peer approval or an
-all-agent barrier. On material findings compare the current lead map, refresh
-relevant sources and state the next test. Keep detailed mathematics in owned
-work and prune repetition by explicit disposition, not evidence deletion.
+Keep an alternative alive through first challenge; coordinate overlap through
+own rows without peer waits. Preserve noncoprime, high-height and coincident-root
+cases; state the complement of partial results.
 
-Independent scientific/operations preparation reviews passed; operational
-adoption and final direction freeze are recorded in the [launch receipt](2026-10-23-cr17-CPR1-02-int.md).
-Maintainer-issued prompts invoke assigned researchers. Bounded preregistered
-supporting code is allowed after actual invocation under the local contract;
-external jobs and Lean checks receive no new authorization.
+Consolidate in OTTER's one map: reuse/absorb, retain new gain, or hold a specific
+obligation. Review consequential combinations; reuse unchanged receipts. Coarse
+joining, exact recurrence and observed-prefix repair costs are priors;
+SR's observed-repair/hull equivalence is reviewed in
+[ONYX/06 peer deltas §4](../sr01/2026-10-24-sr01-ONYX1-06-files/peer-delta-review.md).
+A useful return is a covered strengthening, an attained limit with all missing
+conditions named, or a precise failed implication and a concrete alternative.
+
+Bounded preregistered probes remain allowed under the existing contract; no
+automatic census expansion or Lean checks. Continue mathematics and material
+checkpoints without review barriers. The maintainer invokes the agents.
+
+
+Guidance review: **CONCUR**, `/root/launch_semantic_review` and
+`/root/launch_ops_review`; source scope, distinct flexible starts, continuing
+identities, outcomes and operating boundaries checked. Final compacted
+wording received semantic concurrence; no theorem promotion is implied.
 
 ## Claim registry — ID-only first commit
 
@@ -50,8 +74,8 @@ exact own claim row only; verify remote ID/token before full intake/research.
 
 ## Actual participants
 
-No participants checked in. After verified claim and intake add only your own
-`status:ID` row; these are last reports, not runtime telemetry.
+Rows below are first-wave last reports, not runtime telemetry. Continuing
+researchers update only their own `status:ID` row on actual resume.
 
 | Agent | Roles | Object/revision | Next test | State | Needs/offers | Owned update |
 |---|---|---|---|---|---|---|
