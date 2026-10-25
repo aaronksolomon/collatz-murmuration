@@ -1,0 +1,14 @@
+{
+  "author": "TOPAZ1",
+  "checker_sha256": "347d1cf146c252be20d07bba424230b390b4872c4d668454e27d18637a867cf2",
+  "elapsed_seconds": 0.015607262000003175,
+  "evidence_sha256": "1252a067eac7bf82aa8ffa1640c2bac600d1060af7fe970139cf984bcd764470",
+  "independent_noncoauthor_review": false,
+  "new_native_transitions": 0,
+  "new_rational_profiles": 0,
+  "new_words": 0,
+  "polynomial_updates": 13194,
+  "producer_imported": false,
+  "reverse_saved_transition_checks": 21,
+  "status": "PASS_AUTHOR_ALTERNATE_SLICE_CHECK"
+}

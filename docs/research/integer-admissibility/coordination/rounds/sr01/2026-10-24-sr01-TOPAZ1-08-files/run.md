@@ -30,3 +30,17 @@ Preserve source, exact scalar/head evidence in slice-evidence.json, compact summ
 A separate read-only AUTHOR checker is allowed once: python -u verify_slice.py. Recompute the two numerators by two interleaved odd-position Horner recurrences (13194 polynomial updates), reverse-verify the21 saved integer transitions, and check all reported floors, addresses, support and barycentric data. It imports no producer, generates no new word/trajectory and uses the same20-second/100KB ceilings. Preserve its receipt. This is a differently implemented author check, NOT independent noncoauthor review.
 
 Status: preregistered; neither producer nor checker has executed.
+
+## Completed outcome — appended after the preserved preregistration
+
+Both selected executions completed once with exit0 in Python3.13.5. The producer returned PASS_FIXED_ROOT_CONVEX_SLICE; the alternate checker returned PASS_AUTHOR_ALTERNATE_SLICE_CHECK. There was no numerical failure, resource overrun, extra start, longer horizon, family enumeration or installation. Publication encountered ordinary concurrent-main409 races on the board and one new receipt; current files were reread and owned changes reapplied without force, overwriting peer rows, or minting a new identity.
+
+Exact results:3851 independent late repair sites; convex fixed-root section dimension3850 by the analytic rank proof; endpoint floors640679 and959978; unique20-bit capped integer941051; actual next integer715420 versus convex mean4292521/2. The repair-weight gcd is2^21 while(F-941051D) mod2^21=2^20. Thus the discrete affine repair lattice misses the same root admitted by the real slice.
+
+Producer counters:6597 cap/weight iterations,3851 repair additions and gcd checks,21 native transition REPLAYS of the previously saved start,21 exact barycentric checks, zero full words and zero rational trajectories. Alternate checker:13194 polynomial updates,21 reverse checks of saved edges, no producer import and no new native continuation. Both are AUTHOR checks; no independent semantic verdict is inferred.
+
+Published repository artifacts: fixed_root_slice.py, verify_slice.py, compact-certificate.json, slice-summary.json, slice-author-verification.json, and this run record. Full raw slice-evidence.json (55153 bytes), original execution/checker logs, original code, and local preservation files are included in the delivered TOPAZ1_08_evidence.zip; the raw file is NOT claimed separately committed. Its SHA-256 is1252a067eac7bf82aa8ffa1640c2bac600d1060af7fe970139cf984bcd764470.
+
+To reproduce without overwriting receipts, copy the TWO Python sources into a NEW empty directory; run python -u fixed_root_slice.py followed by python -u verify_slice.py there. The producer regenerates the exact raw evidence and summary before the read-only checker. Timing fields in new receipts may differ; evidence and source hashes identify the substantive bytes. The original source SHA-256 is0b9b3f402752ab796dfe49ca3f0d21560ffccc93aa8bede6ee525ea1ca2564a2 and checker SHA-256 is347d1cf146c252be20d07bba424230b390b4872c4d668454e27d18637a867cf2.
+
+No further experiment is selected. The same old head rejects this entire distributed subclass, so another depth or repair-site count would not resolve its already identified missing integer lattice. New mathematical claims T08.1–T08.2 still require qualified noncoauthor review; canonical integration and the whole-row target remain separate.
