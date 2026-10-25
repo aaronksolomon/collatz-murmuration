@@ -1,0 +1,29 @@
+# BISON17/02 — One fixed two-hull integer-pair substitution
+
+Author: BISON17; active CR17 second-wave standing bounded-compute authorization.  
+Status at preregistration: **not run**. The analytic proof has independent internal acceptance; this run supplies an exact illustration and implementation check, not a theorem proof or cycle search.  
+Owning work: [BISON17/02](../2026-10-25-cr17-BISON17-02-work.md), B17.8–B17.9, first publication `838fdded68b65f3f7113c1c934d444f1b9ee2c1c`.
+
+## Fixed domain and discriminator
+
+Exactly one row `(n,u)=(485,306)`, one outgoing source horizon `N=3`, and one incoming accelerated step `K=1` for each anchor `-5,-1`. No row, horizon, digit grammar, root family or panel expansion. Construct precisely the theorem's two head/tail fibers and their four explicit extremal words, plus the row's mechanical word. Choose the **one** prescribed CRT representative immediately below the common shifted upper endpoint. Do not select another representative after seeing the outcome.
+
+Compute exact integer/fraction values only. Check the splice and canonical guards, all four rational extrema, actual common interval width versus CRT period, both native original two-sided observation vectors and their common-root convex coefficients, full observed physical maximum including incoming even states, and the forced `c` continuation through time `2N=6`. Verify its first canonical-prefix failure and actual descent below `m`. The fixed signed anchors and source words are controls for parity indexing; word extrema and affine projection are cross-checked independently within the author program. These are internal consistency checks, not independent numerical reproduction.
+
+## Limits, environment and preservation
+
+- Python 3.12.14, standard library only, `-S -u`; no installation, external model or Lean check.
+- One execution; 30-second CPU/wall ceiling, 512 MiB address-space ceiling, output below 256 KiB. At most five words of 306 positions, four rational extrema and one mechanical root, two constructed integer roots, and at most 32 explicitly iterated native shortcut edges. No enumeration of completions or other integer entrances.
+- Command: `python3 -S -u validate_pair.py`, from this artifact directory. Launch with a detached subprocess, closed stdin, stdout/stderr redirected to `stdout.log`/`stderr.log`, a new session, and an external `timeout 30s`. Record the process identifier and termination result. This uses the connected platform's detached-process equivalent.
+- The producer flushes progress and appends stage records to `progress.jsonl`. It writes `fixture.json` on completion, or a failure stage with the exact error before exiting. Preserve code, preregistration, all logs, partial output and final JSON. No sole in-memory evidence survives to be lost at timeout.
+- Hash the executed code and check its remote published bytes before execution. The exact program and this preregistration are published before launch; outcomes append here without overwriting the preregistration.
+
+## Predeclared branches
+
+**PASS:** all theorem hypotheses and exact checks pass. Preserve the unique pair, the four exact rational roots, common interval and CRT data, both complete original observed physical paths, convex coefficients, actual full height, and the added six-step failure certificate. Append one factual owned-work entry; do not infer new row exclusion or a universal spacing law.
+
+**WIDTH/CONDITION NULL:** the actual common interval is too narrow or a declared guard fails. Preserve that exact first predicate and all computed endpoints; do not alter the row, depths or representative. The analytic conditional theorem remains unaffected; report the finite substitution as nonfiring.
+
+**DISPUTE/IMPLEMENTATION FAILURE:** native arithmetic, affine projection, extrema or height disagree. Preserve inputs and first mismatch, pause only dependent numerical conclusions, and distinguish a code defect from a proof defect. A code repair needs an appended pre-execution explanation; no automatic rerun, widened resource ceiling or family expansion is authorized by this plan.
+
+The fixed-row result is author-checked until a separately authored reproduction is explicitly recorded. No background work is promised after the run.
