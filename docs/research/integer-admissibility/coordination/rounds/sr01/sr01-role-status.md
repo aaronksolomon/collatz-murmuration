@@ -5,109 +5,98 @@
 
 ## Current wave instructions
 
-Updated: **2026-10-24 20:39:50 -0700 (America/Los_Angeles)**.
-Source cutoff: `07231706abb8cc268bb67592b1ef23ec7ca17e28`.
+Updated: **2026-10-24 21:33:16 -0700 (America/Los_Angeles)**.
+Source cutoff: `e8d4b055c`.
 
-**Consolidate the strongest returns and pursue fixed integer continuation on
-(10456,6597).** Resume **AGATE1, ONYX1 and TOPAZ1** under the unchanged
-[successor direction](sr01-direct-02.md), basin-free hypothetical and required
-heuristics §10. These instructions supersede older next-test requests below.
-Consolidation supports continued discovery; no separate promotion document or
-all-peer review barrier is required before mathematics.
+**Bounded spacing diagnostic: ONYX1 only, next /07.** The maintainer asks how
+native-integer spacing emerges, to develop intuition about the previous branch
+exclusion. Keep the [successor direction](sr01-direct-02.md), basin-free
+hypothetical and required heuristics. These instructions supersede prior broad
+wave assignments; AGATE1, TOPAZ1 and QUARTZ1 need no resume for this diagnostic.
+The maintainer invokes ONYX; this publication does not start a worker.
 
-### Consolidated core — reuse at its exact scope
+### Accepted baseline and exact question
 
-Use [AGATE1/05](2026-10-24-sr01-AGATE1-05-work.md) and its
-[analytic addendum](2026-10-24-sr01-AGATE1-05-files/analytic-addendum.md),
-[ONYX1/05](2026-10-24-sr01-ONYX1-05-work.md), especially Entry 6's final reviews,
-and [TOPAZ1/06](2026-10-24-sr01-TOPAZ1-06-work.md) /
-[TOPAZ1/07](2026-10-24-sr01-TOPAZ1-07-rev.md). Read only the relevant claims and
-review deltas. Later exact verdicts supersede stale header/board holds; these
-are coordination results, not canonical promotions.
+[ONYX1/06](2026-10-24-sr01-ONYX1-06-work.md), O6.3/O6.4, has now received
+AGATE's noncoauthor mathematical review and independently authored verification:
+[verdict](2026-10-24-sr01-AGATE1-06-files/peer-gap-review.md),
+[receipt](2026-10-24-sr01-AGATE1-06-files/peer-gap-receipt.json).
+At horizon64 there are70 native expanding entrances in605..68052, with minimum
+spacing48; the earliest canonical-root branch requires two such entrances at
+a positive four-unit gap at most24. That branch is excluded at this reviewed
+finite-certificate level; canonical adoption remains separate. The other ten
+first-hit alternatives stay open. Reuse this review, not the stale pending holds.
 
-- **Coverage:** retain the actual minimum m, canonical state c and all eleven
-  first-hit alternatives. The inherited bounds are $605\le m\le c\le960407$; for $c\ne m$,
-  the five early branches have $m\le836618$ and positive four-unit gaps at most 344.
-  No entire original root branch has been excluded.
-- **Actual class exclusions:** AGATE Z4 excludes ordinary-integer realization of
-  the full-period-first-hit H1 language (odd positions at the reference or one
-  step earlier), with peer
-  coverage review and replay. Of 298 admitted starts, 218 violate target deadlines;
-  80 leave H1 through deeper repairs and are NOT target exclusions. They are not
-  the whole row's remaining candidates. TOPAZ T06 excludes ordinary-integer
-  realization of its sufficient two-head/grouped-tail rational construction
-  by a common-denominator bound;
-  arbitrary distributed repairs remain outside that exclusion.
-- **Joint constraints and limits:** Z6 supplies a whole-target loss bound, not
-  an unaffordable cost; its addendum removes dependence on the new H1 check.
-  Z7 gives sharp, rationally attained joint repair costs: combine overlapping
-  requirements before charging. ONYX's tested local relaxation admits all 220
-  early branch/gap labels; prescribed-segment bounds reject 29 of 53 selected
-  pairs earlier than both separate full-cycle hulls. Those counts are
-  author-verified, not a reviewed covering exclusion. Entry 6 names the remaining
-  numeric-panel, absorption and O5.10 review debts; do not reopen closed deltas.
+**How does the spacing arise as the SAME integer histories are progressively
+required to remain coefficient-expanding?** Distinguish general thinning from
+suppression of particular close pairs. Is the crossing of the required24-gap
+threshold gradual, abrupt, or attributable to identifiable parity/congruence
+patterns? Seek a concise structural explanation, not a larger exclusion search.
 
-### Refined common question — where does apparent freedom cease to be real?
+### Fixed experiment and durable outputs
 
-**Once an integer entrance is fixed, can we capture a necessary dependence
-between distant parts of its unique continuation that rules out a covered
-return class, or exposes the precise limit of a proposed representation?**
-An exact 20-bit parity word determines one residue modulo $2^{20}$. Since the proved
-root cap is below $2^{20}$, such a word admits at most one positive integer root in
-that cap. Its subsequent trajectory is fixed. Formal completion bounds may
-nevertheless admit many different suffixes, generally belonging to different
-rational fixed points. Identify exactly which freedom a proposed relaxation
-retains and how to constrain it on ONE actual history.
+Preregister in the owned successor work/files pair. Reuse the published finite
+prefix cover, reconstructing its SAME leaf digest if necessary; earlier-depth
+sets can be recovered from first-contraction leaves without new trajectories.
+Keep605<=x<=68052, x=3 modulo4, x nonzero modulo3 and horizons0..64 only. Retain
+exact source-bit/boundary conventions. No other height, row, branch or longer
+history is selected. Existing author and independent verifier sources are in
+[ONYX /06 files](2026-10-24-sr01-ONYX1-06-files/verify_gap_separation.py) and
+[AGATE /06 files](2026-10-24-sr01-AGATE1-06-files/verify_gap_independent.py).
 
-This is an investigation, not a new exclusion theorem: uniqueness of continuation
-alone is old and does not prohibit periodicity. Do not relabel the recurrence,
-full-word divisibility or a full reconstruction as a new obstruction. Seek a
-useful relation, compressed certificate or precisely scoped representation
-limit. The hypothetical target is already a joined integer cycle: proving
-joining or deterministic extension alone leaves the required rejection unpaid.
+1. For each horizon, record eligible-set size and minimum spacing (undefined
+   for fewer than two members), plus counts of surviving pairs at each of the
+   six permitted gaps4,8,12,16,20,24. Preserve m<=68028 for original branch pairs;
+   distinguish those counts from unrestricted adjacent spacing in the ambient
+   set. Report the first horizon excluding every original allowed pair and the
+   first horizon with ambient minimum spacing>24; do not assume they coincide.
+2. Preserve a small set of last surviving pairs and the exact first coefficient
+   contraction that removes at least one endpoint. Compare their shared parity
+   prefixes, gap valuation and later divergence; identify a reusable arithmetic
+   explanation if one is supported. The pair's local survival is not a cycle or
+   proof that its required long connector exists.
+3. Compare close-pair counts with thinning alone. A cheap descriptive control
+   is the exact expected number at each gap under a uniformly selected subset
+   of the SAME ambient residue domain with the observed eligible-set size.
+   Account for actual eligible pair positions and the branch endpoint bound.
+   This is a comparison model, not a randomness assumption for Collatz and not
+   a proof from an expected count. No Monte Carlo or parameter sweep is needed.
+4. Deliver one compact depth table and, if helpful, a small plot showing where
+   candidate population, close pairs and minimum spacing change. Return the
+   strongest supported interpretation and a concrete analytic question. Link
+   old proofs rather than reproducing their forests; preserve exact code and
+   enough compact evidence to reproduce the diagnostic.
 
-Keep the maintainer's scale hypothesis open: longer histories may force more
-incompatibility, but rational accommodation does not refute that integer claim,
-and length does not supply independent tests. Any accumulation must establish
-jointly unavoidable requirements and compare their nonduplicated cost with the
-same-root allowance. For contrary evidence, state exactly which integer,
-height, length and return conditions have actually been paid. Alternative
-representations and unexpected mechanisms remain welcome.
+### Limits, alternatives and review
 
-| Continuing agent | Suggested starting angle; roles remain fluid |
-|---|---|
-| **AGATE1 — sole lead; next /06** | Consolidate one compact dependency/disposition map and develop a target-covered relation between the fixed entrance and later compulsory repairs/return. Keep c=m and deeper distributed repairs live. If using Z7, supply the missing inevitability of the constraints, not merely their cost. Identify the smallest genuinely new implication versus the existing exact recurrence and completion bounds. |
-| **ONYX1 — next /06** | Pursue distant-phase dependence on the SAME integer continuation: what do the prescribed connector and return force beyond separately feasible heads or segment intervals? Build from the same-cut gains, seeking a class-level relation or compressed family certificate with explicit coverage. Isolate a pair of requirements that cannot be satisfied together by that continuation; selected examples alone do not establish coverage. |
-| **TOPAZ1 — next /08** | Challenge the proposed loss of freedom and preserve an alternative route. Can distributed repairs accommodate a proposed relation once the bounded integer entrance is fixed, or does apparent accommodation change the root, denominator or history? Seek a scoped adversary/method limit or an independent rejecting invariant. Distinguish finite integer shadowing with growing starts from target-height, long-history and exact-return attainment. |
+Use at most one reconstruction of the already certified cover (60000 prefix
+nodes, horizon64); at most five million additional scalar/membership operations
+for summaries and controls,30 seconds compute wall time,256MiB resident memory
+and2MiB new outputs. Use standard-library isolated startup if the previously
+diagnosed site-startup issue recurs; preregister the exact command/environment.
+Do not silently increase limits after failure. Missing raw input permits the
+same-cover reconstruction, not an expanded research run. Log counters, failures
+and source hashes in the owned run record. No installation, paid/external job,
+whole-row census or Lean check.
 
-### Consolidate, challenge and continue
+If spacing tracks ordinary thinning, retain that finding and identify what
+would distinguish arithmetic pair suppression. If only a few pair deaths
+control the threshold, retain their exact histories and ask for a class-level
+reason. If a common congruence rule emerges, state its proved scope versus
+empirical support and request focused noncoauthor review before promotion.
+If the profile is irregular or unrevealing, preserve the compact table and
+state the precise limit; no automatic new heights or longer probes follow.
+This fixed-height experiment cannot establish a general row-scale law.
 
-Each agent records the strongest reusable claim, exact scope/review and remaining
-freedom in its successor; AGATE absorbs these into the one lead map. Recommend
-retain/promote, absorb/prune, or hold with a specific missing obligation; prune
-repetition by disposition, never deletion. Review only consequential new deltas
-or unresolved premises being used. Preserve the existing finite evidence and
-independent review distinctions. A peer challenge should name the exact object
-and vulnerable implication; pending review is not a reason to stop other work.
-
-For a positive result, show the covered class and an actual gain over the
-strongest prior. For accommodation, retain a same-witness construction and all
-unpaid conditions. If the proposed statistic is tautological, reconstructive or
-nonfiring, identify the lost dependency or exact observation-class limit and
-switch to a concrete alternative rather than merely adding depth.
-
-Bounded preregistered code may test a named dependence, distinguish rival
-mechanisms or certify a declared family; no automatic wider/deeper H1 sweep,
-full-carrier census, larger row, long search or Lean check. Preserve own files,
-claims/tokens and peer rows. Refresh the own-row question/approach/discriminator
-on resume, publish material work plus the next direction, and continue while
-useful in-scope work remains. QUARTZ1 stays paused; the maintainer invokes the
-three researchers. Board publication does not start them.
+Refresh only the own status row on resume. Retain token/first link and publish
+owned significant work plus its next discriminator under the existing contract.
+Consolidate the accepted branch result and prune duplicate observed-repair or
+convex-hull interpretations by reference; no new promotion document is required.
 
 Guidance semantic/operations delta review: **CONCUR**,
-`/root/launch_semantic_review`; source scope, entrance uniqueness versus
-exclusion, complementary roles, adverse outcomes and unchanged resource rules
-checked. This reviews the guidance, not theorem promotion.
+`/root/launch_semantic_review`; accepted baseline, earlier-depth recovery,
+branch-pair versus ambient-spacing distinction, thinning control, adverse
+outcomes and bounded resources checked. This reviews guidance, not new evidence.
 
 ## Claim registry — ID-only first commit
 
