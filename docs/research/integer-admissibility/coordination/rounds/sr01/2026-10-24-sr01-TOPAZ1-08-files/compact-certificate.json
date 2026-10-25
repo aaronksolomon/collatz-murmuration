@@ -1,0 +1,68 @@
+{
+  "addresses": {
+    "20": 941051,
+    "21": 1989627
+  },
+  "all_repair_sites": 3858,
+  "barycentric_coordinate_checks": 21,
+  "cap_stream_sha256": "0223dba0d48779115b50a02af11892ea902cd42d743229f5c27004a0ea38ba33",
+  "endpoint_recipes": {
+    "A": "sum_{t>=14, f_t-f_(t-1)=2} 3^(6596-t) 2^(f_t-1)",
+    "D": "2^10456-3^6597",
+    "F": "sum_{t=0}^{6596} 3^(6596-t) 2^floor(t log_2(3))",
+    "theta": "(F-941051D)/A"
+  },
+  "fake_next_rational": [
+    4292521,
+    2
+  ],
+  "fixed_head_repair_sites": 3851,
+  "fixed_integer_root": 941051,
+  "fractional_slice_dimension": 3850,
+  "full_evidence_location": "Included in TOPAZ1_08_evidence.zip; regenerate in a fresh directory using the two published scripts. Full raw evidence is not claimed separately committed.",
+  "full_evidence_sha256": "1252a067eac7bf82aa8ffa1640c2bac600d1060af7fe970139cf984bcd764470",
+  "head_21": "110110110101101101011",
+  "native_source_bits_21": "110110110101101101010",
+  "native_states": [
+    941051,
+    1411577,
+    2117366,
+    1058683,
+    1588025,
+    2382038,
+    1191019,
+    1786529,
+    2679794,
+    1339897,
+    2009846,
+    1004923,
+    1507385,
+    2261078,
+    1130539,
+    1695809,
+    2543714,
+    1271857,
+    1907786,
+    953893,
+    1430840,
+    715420
+  ],
+  "repair_weight_gcd_hex": "0x200000",
+  "root_cap": 960407,
+  "root_endpoint_floors": [
+    640679,
+    959978
+  ],
+  "row": [
+    10456,
+    6597
+  ],
+  "scalar_sha256_hex_text": {
+    "A": "e9bb5e923d35c96217d0030904823b4955d5288574d68a4c94f5e2e45bdda153",
+    "D": "07f945fcea5e7abf38bbb79da3c255035c8c2deea53ee515db4d7a8526d8a6ca",
+    "F": "e50e1ac0a0980a9a2eb8482fdbf5663b47f61fb962c8b9c5822c652a769ac1b9"
+  },
+  "scope": "One fixed-root convex/discrete distinction; no family enumeration or row exclusion",
+  "source_sha256": "0b9b3f402752ab796dfe49ca3f0d21560ffccc93aa8bede6ee525ea1ca2564a2",
+  "target_loss_mod_2_21": 1048576
+}
