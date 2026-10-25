@@ -1,0 +1,120 @@
+PINE7/02 -- independent noncoauthor review of the Section 13 weighted local/mean control
+Review date: 2026-10-25 UTC
+
+REVIEWED DESTINATION AND FIDELITY
+
+Work: docs/research/integer-admissibility/coordination/rounds/fr07/2026-10-25-fr07-PINE7-02-work.md
+Published commit: 3adc4a63bde440241f9e72361ef7b5cb86f8a6e2
+Published Git blob: 3a3c60cf63a1b733cd26d4faa81f27b62088c5d8
+Verified local SHA-256: 14b68a625ee0b922a8f2423a6cbd1e2984994b346cddcaebe78ec031f71506df
+Verified UTF-8 byte count: 56996
+
+The committed destination was independently fetched and matches the local review copy. Its calculated Git blob and SHA-256 are those above. This receipt covers Section 13 and P702.50--59 only. It does not review a subsequent experiment or any claim about the complete native future of the rebuilt marked cohort.
+
+Primary source independently fetched: OAK7/01, exact blob 23440d48fc04ccd7023c146854998cd761ad87e5. Sections 5, 7, 9, 11 and the independent receipts and final restrictions in Sections 8, 10, 12--13 were inspected. The incoming-profile/selection comparison was checked against ASH7/02 blob 22366592b82f6ab4bd30409d85403524f2cc6ead.
+
+This is a noncoauthor review. The reviewer did not develop the phase specialization or its construction. The review used analytic arguments and exact integer/rational verification of the displayed constants and twelve named phases; no source list, root scan, native cohort, parity tree, research enumeration or formal verification was executed. The earlier PINE7/02 receipts are unchanged.
+
+VERDICT: ACCEPT, AT THE EXPRESSLY STATED LOCAL/MEAN SCOPE
+
+No mathematical correction to Section 13 is required. On its lower numerical root strip and conditional supplied-head domain, one rebuilt indexed observed assignment simultaneously retains the original source-weight formula and full marked mass, native incoming54 outside the small profile, actual early mechanical-template departure and height one at physical time four, all three formal gap-price hulls, and one complete formal mean weight/deficit budget.
+
+Two interpretation boundaries are essential to this acceptance. Numerical distinctness is for observed nonterminal indices in one turn; the prescribed terminal root is intentionally the initial root again. The statements about failing P2 or C65 refer to the corresponding local predicates on the marked observations, not to membership of this surrogate marked set in the actual original selected G. Section 13 explicitly retains that original-selection omission.
+
+1. THE ROOT AND HEAD DOMAIN HAS NOT BEEN ENLARGED
+
+The input is an ordinary odd three-unit root x, x=3 modulo 4, with 2^71+3<=x<2^73, T=delta*x>B*=21218888209/10 and T<2^33. A licensed head, when supplied, is retained through its first cumulative-exponent crossing of 34 and through the required next native edge with OAK's nonnegative-height/floor guard. Hence k<=34 and P_k<12. Existence of that licensed head at a numerical root is an input, not an output of the construction. With no longer supplied head, the root and its actual first exponent-one edge follow OAK's convention.
+
+This is the accepted OAK lower-strip domain. The new control does not establish an example licensed head at an arbitrary numerical root, cover all root bands, or remove any genuine target root/head alternative.
+
+2. THE OPEN PHASE INTERVAL AND WAIT BOUND ARE VALID
+
+The exact constants are
+
+  c=u-z=57079296007,
+  gamma=2z-u=23369453298,
+  3c-u=33709842709,
+  A=7z-4u=13029063887,
+  B=3u-5z=10340389411.
+
+The twelve specified indices 0,7,2,9,4,11,6,1,8,3,10,5 have increasing phase representatives
+
+  0, 13029063887, 23369453298, 36398517185,
+  46738906596, 59767970483, 70108359894, 80448749305,
+  93477813192, 103818202603, 116847266490, 127187655901.
+
+The twelve cyclic gaps are five A's and seven B's. Their sum is u; 0<B<A<A+B=gamma. Thus the largest possible empty arc of a translate of this set is shorter than I=(3c-u,c). Every translate meets the OPEN interval, including the case where one point lies at a boundary. The strict margin gamma-max_gap is B=10340389411.
+
+Therefore the least scheduled phase occurs within the first twelve candidates, giving source spacings 800..811. Since N<T/100, s_N+3<30003+9T. The exact row margin
+
+  u-15*2^33-30322 = 8678996110 > 0
+
+proves the required interior-turn and tail comparisons. Incoming windows begin no earlier than 30746. The source indices avoid 0..54 and u-1, so no marked source is an original strict-cell cut. This is an analytic schedule; no list of its N sources was generated.
+
+3. THE ONE SOURCE RECURSION RETAINS THE FULL ORIGINAL-FORMAT MASS
+
+For each interior zero-height source, 1<A_s<2 still holds. The allowed ordinary-integer residues are 59 and 91 modulo 96, with gaps 32 and 64. Choosing the least such integer strictly above A_s(x+p_previous+4) gives
+
+  4 < p_i-p_previous < 68.
+
+The upper inequality remains strict because A_s>1, even if the next allowed integer is exactly 64 above the threshold. All clocks remain below T-1 with ample margin from N=floor(T/100)-20 and T>B*. In particular the stronger estimate p_N<2736+(17/25)T leaves more than two units before T, so the later asserted terminal remaining price greater than one is justified even after the outgoing packet price is included.
+
+The unmodified canonical weight is w_s=1/(Lambda*A_s)>1/(2Lambda). The exact scalar comparisons are
+
+  1/200 - 23343/5440000 = 3857/5440000,
+  (3857*20000/5440000)-21/2 = 1001/272 > 0,
+  (16/17)*(2000000000/200-21/2) = 159999832/17,
+  (159999832-145893750)/17 = 14106082/17 > 0.
+
+They prove P702.55 and its comparison with the original selected-mass scalar F. All marks are beyond the head and clock trims. Since all have height zero and avoid phase cuts, their partition among 56 strict cells supplies a heavy marked group at least as strong as the stated numerical/combinatorial threshold. This is one common-root, indexed, weighted marked set. It is not an assertion that the marked set equals the full original preselection or an actual ARR-selected fiber.
+
+4. BOTH SIGNATURES HOLD ON EVERY OBSERVED MARK
+
+For q in I, the first three mechanical increments are exactly 0,1,1. The residue X=27 modulo 32 makes the actual first three accelerated exponents 1,2,1, with exact native odd states
+
+  Z=(3X+1)/2,
+  Y=(9X+5)/8,
+  F=(27X+23)/16.
+
+The complete true reset packet is (1,2), its image Y is 3 modulo 4, and the following edge is an actual exponent-one edge. The height update gives heights 0,0,0,1 at indices s,s+1,s+2,s+3. The latter odd state occurs at cumulative physical time four. The actual first five physical input parities are 11011; the mechanical template has odd inputs at times 0,1,3,5 and therefore begins 11010. Mechanical65 agreement is already impossible at the fifth bit, independently of the unknown later native history.
+
+The exact total clock increment to F is
+
+  (1/3 + 2/9 + 8/27)/A_s = 23/(27*A_s) < 1.
+
+The inherited least-choice reverse construction has 2<=e<=5 at each of 54 native edges. It gives nonnegative backward heights, reverse clock loss below 1/A_s, and odd ancestors and intermediate physical states above x. Since ceil(54z/u)=32 and floor(54z/u)=31, the oldest height is at least 22 and at most 216-31=185. At least 22 zero mechanical increments give at least 22 actual height-change edges. Thus every native incoming54 observation fails P2. The true reset, low-height, incoming-change, maximal-run and exact-scale local selector predicates all hold, with h=0, r=ell=1, Q=0 and scale 9/8.
+
+All retained native records, including F, have clocks in (p_i-1,p_i+1). These intervals are disjoint and increasing; the retained head comes before them. Within the one-turn observed indices, distinct phases ensure that the first two terms of the displayed log-ratio identity form a nonzero integer multiple of 1/u. The remaining two terms have opposite signs and sum in (-lambda,lambda), with u*lambda<1/4. Hence the indexed odd integers are jointly distinct, not independently selected from numerical boxes. Even intermediate states cannot collide if their succeeding odd endpoints are distinct. The intentional repeated terminal root is excluded from this nonterminal distinctness assertion.
+
+5. RETAINING F DOES NOT BREAK ANY OF THE THREE GAP HULLS
+
+The component boundary stays at a=s_i+2, the true packet image. The first edge in BOTH candidate formal gap words is fixed to the actual exponent one. It therefore retains F at a+1 with its already fixed height and price increment. There is no duplicated edge or assumption that an arbitrarily selected formal connector is native.
+
+Internal gaps have g=b-a in 744..755. Their prescribed price is between 2 and 68: source clock differences exceed four, while the incoming loss and outgoing packet price are each below one. The low word uses exponent one until its final surplus adjustment; its price is (1-(2/3)^g)/A_a<1. The mechanical ascent over the shortest such interval is at least floor(744z/u)=435, greater than the endpoint height allowance, so the final adjustment has positive exponent.
+
+For the high word, the retained first edge reaches height one; the second can drop to zero with a positive exponent. The final 318 edges can reach any required oldest incoming height at most 185, since floor(318z/u)=186. The plateau contains at least g-320>=424 height-zero departure indices, each priced above 1/6. Its price is greater than 424/6=212/3>70>68. All intermediate heights and exponents remain legal.
+
+The initial gap has length at least 30712, retains the actual next head edge, and has prescribed clock increment in (4083,4164). The low-price upper is at most 4/3, and the high-price lower is (30712-320)/6=15196/3>5000. The necessary next-head-edge guard is used here, not silently discarded.
+
+The terminal gap has g_tail>u-9T-30002. Its prescribed remaining clock is in (1,T), its low price is below one, and its high price exceeds (u-9T-30322)/6>T by the same exact row margin above. The endpoint root height is zero. Thus all three prescribed clocks lie strictly inside their relevant FORMAL price intervals on this one rebuilt assignment.
+
+6. THE FULL MEAN AND THE NEW STATE'S WEIGHT ARE CONSISTENT
+
+The finite product of the two-word gap mixtures uses a single full edge partition. Every component fixes the boundary heights, gap duration, total exponent and first native edge. Splicing with the fixed native windows and head yields complete formal words with positive exponents, nonnegative heights, total exponent n and terminal height zero. The latter exponent identity is the telescoping height equation, not a numerical return claim.
+
+Expected gap prices equal the prescribed clocks. Fixed partial prices extend those equalities to every observed interior index, including F because its preceding edge is fixed in both words. Thus the same OAK mean argument gives
+
+  E sum w_t = 3T/Lambda,
+  E sum w_t*(2^{L_t}-1) = (3delta/Lambda)*(x_mech-x).
+
+The added state has exact weight w_F=(16/27)w_s. At height one its deficit equals its own weight, so the total added-state debit is 16*W_mark/27. It is already included in the one full mean budget. Source weights have not been relabeled or counted again as future-state weights, and the disjoint indexed windows prevent duplicate F indices.
+
+Individual formal samples generally have different intermediate clocks and miss the prescribed integer centers after free gaps. Their expected clocks and coordinates match the observed assignment; they are not individual native integer cycles or individually closing trajectories. That distinction is explicit and essential.
+
+7. STRONGEST-PRIOR DELTA AND LIMIT OF THE ACCEPTANCE
+
+OAK already supplied the common-root native local assignment, the full mass, flat (1,2) class, all formal price hulls and complete mean budget. Its deep incoming histories already fail ASH's P2 predicate. Section 13 adds the narrower phase interval and its bounded wait, forcing the third accelerated edge to height one and the fifth-bit mechanical departure while preserving those same resources on one rebuilt assignment. It does not provide a new independent mass source, decoder or mean identity.
+
+The accepted conclusion is that these two endpoint signatures do not reject this declared local/mean relaxation at the full marked source mass. The complete native65 floor/cone is NOT proved for this indexed assignment. Neither are longer-history agreement with other records, individual native connectors, cyclic return, original complete preselection, or a fully shared native trajectory.
+
+Section 12 is a different construction with a different root band and different packet run lengths. Its full native65 condition cannot be transferred to this weighted control. Conversely this control's indexed original-format weights cannot be transferred to Section 12. No common realization of their combined paid hypotheses follows from these two receipts.
