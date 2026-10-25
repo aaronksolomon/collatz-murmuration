@@ -1,0 +1,108 @@
+PINE7/02 -- independent noncoauthor review of Sections 11--12
+Review date: 2026-10-25 UTC
+
+REVIEWED DESTINATION AND FIDELITY
+
+Work: docs/research/integer-admissibility/coordination/rounds/fr07/2026-10-25-fr07-PINE7-02-work.md
+Published commit: 3adc4a63bde440241f9e72361ef7b5cb86f8a6e2
+Published Git blob: 3a3c60cf63a1b733cd26d4faa81f27b62088c5d8
+Verified local SHA-256: 14b68a625ee0b922a8f2423a6cbd1e2984994b346cddcaebe78ec031f71506df
+Verified UTF-8 byte count: 56996
+
+The committed destination was independently fetched and compared with the local review copy. The content matches, and the independently calculated Git blob and SHA-256 are those above. This receipt covers Sections 11--12, P702.42--49. Section 13 has a distinct receipt. It does not cover later additions or experiments.
+
+The reviewer remained a noncoauthor and did not develop either construction. The author collaborators' judgments were not used as independent acceptance. This was an analytic review with exact integer/rational checks of the displayed scalar comparisons, not a profile, source, word, root or parity-tree census. The original panel and the two prior PINE7/02 receipts were not rerun or rewritten.
+
+Source inspected: ASH7/02, exact blob 22366592b82f6ab4bd30409d85403524f2cc6ead, particularly Sections 1 and 10 and its destination-review and scope updates in Sections 13--17. The accepted Section 10 PINE7/02 matching is reused at the scope recorded in independent-alpha-review.txt, SHA-256 67e0a0ad944f383fde8daa91a353aca4cc95079a4b476edc4ecd48e71a1eb19e.
+
+VERDICT
+
+Section 11: ACCEPT.
+
+Section 12: ACCEPT the mathematical construction and its expressly UNINDEXED local scope, with one required wording correction in Section 12.4. Replace the claim that the NUMERATORS cycle through 1,4,7 modulo 9 with the claim that the PRODUCTS 2^e y do so. The numerators 2^e y-1 cycle through 0,3,6 modulo 9. Exactly one of the three integral predecessors is divisible by three, as the proof needs. This correction changes no bound or conclusion.
+
+The two conclusions are separate. Section 11 is a necessity on ONE actual original weighted matching. Section 12 is a family of unindexed local numerical examples. Neither supplies an upper on the Section 11 matching or an original selected population satisfying all target conditions.
+
+1. THE 595 PROFILE INVENTORY IS A VALID UPPER
+
+ASH's P2 counts elevated predecessor HEIGHT SITES, not change edges. For b_0,...,b_53 in {0,1}, b_54=0, positivity at a transition 0 to 1 requires the preceding mechanical increment to be one. Thus a run can start at index 0 or after a one among the 53 intervening mechanical increments. Their number is at most ceil(53z/u)=32, giving at most 33 possible starts.
+
+If there are r runs and at most two ones, choosing r starts and r positive lengths with sum at most two gives the upper
+
+  sum(r=0..2) binom(33,r) binom(2,r)
+    = 1 + 66 + 528 = 595.
+
+This may count overlapping, touching or overlong proposed runs. Such overcounting is harmless for an upper. It does not omit a binary list satisfying the stipulated profile and positive surplus. A fixed incoming mechanical factor then determines the complete literal incoming word from the list. The absolute source height cancels from that formula.
+
+The inherited incoming54 affine decoder fixes its endpoint modulo 3^54. The numerical source bound is strictly below that modulus; the exact difference is
+
+  3^54 - (2^85+2^45) = 19464110775336741727703705 > 0.
+
+Hence one word can encode at most one actual low source integer, and least period allows it at most once in the actual source population. One strict source cell fixes the incoming mechanical factor, so |G intersect P2|<=595. Across all at-most-55 incoming factors, 55*595=32725 is valid. There is no extra factor for the ten source heights, and wrapped native windows create no extra factor.
+
+This is a sharper positivity specialization of ASH's existing 1486/81730 inventory and its inherited FR03/MAPLE6 injection. It is not a new decoder or independent weight resource. The bound need not be attained or optimal.
+
+2. THE BOTH-ENDPOINT DELETION PRESERVES ONE ACTUAL SMALL-GAP MATCHING
+
+The accepted phase-aware Section 10 gives one matching with at least 5835 pairs and original later-source weight greater than 5669, with EVERY gap below x/180000 and both endpoints outside the actual mechanical65 subset. No new extraction or independent weight population is inserted in Section 11.
+
+Deleting pairs incident to G intersect P2 removes at most 595 pairs, since endpoints do not repeat. The chronological-later endpoint of each removed pair remains in the same height-h group and weighs less than 2^(-h), even when the bad-profile endpoint is the earlier one. Therefore the SAME surviving matching satisfies
+
+  count >= 5835-595 = 5240,
+  later weight > 5669-595*2^(-h) >= 5074.
+
+The conclusion remains strict if there are no removed pairs; there is no strict comparison of an empty sum with zero. It preserves the original sources, weights, root, head, selected length, clock, native histories, endpoint-disjointness, numerical interval disjointness and inherited bridge conditions. Every remaining pair simultaneously has both incoming54 profiles outside P2, both actual futures outside C65, and numerical gap below x/180000. For h=0 the previously proved actual height-one visit before step 65 remains valid at every endpoint.
+
+The result covers every licensed root/head and the one selected length in 1--40 that actually arises. It does not assert that any arbitrary earlier matching, or an arbitrary truncation to a fixed number of pairs, has these combined bounds. A target-covering later-weight upper at most 5074 would contradict this necessity; no such upper is supplied here.
+
+3. THE EXPLICIT LOCAL PAIR COUNT AND NUMERICAL WINDOW ARE VALID
+
+For d*=2^43, X_t=d*(48t+45)-1 and Y_t=X_t+d*, the interval in which X_t may lie while both endpoints are inside I_x has length d*(2^19-1). Its ratio to the progression step 48d is
+
+  524287/48 = 10922 + 31/48.
+
+An open interval of this noninteger length in progression units contains at least 10922 points. The positive target location excludes negative t. Adjacent pair intervals are separated by 47d, so all pair intervals and endpoints are disjoint.
+
+At x>=2^73, d<x/180000 follows from
+
+  2^30-180000 = 1073561824 > 0.
+
+The inclusion I_x subset (x,(2001/2000)x) follows already at the smallest x from
+
+  2^25-2000*(2^14+1) = 784432 > 0.
+
+The stated width is therefore a genuine numerical comparison, but it identifies no actual indexed phase cell. The root band in this example is [2^73,2^74); existence of a licensed head at a particular numerical floor is not asserted.
+
+4. THE COMPLETE NATIVE PACKETS AND FORWARD65 CLAIM ARE VALID
+
+The source residues are X_t=2 modulo 3, Y_t=1 modulo 3, both 3 modulo 4. With m_t=48t+45 and n_t=24t+23, m_t is odd and 5 modulo 8, while n_t is odd and 7 modulo 8. Thus nu_2(X_t+1)=43 and nu_2(Y_t+1)=44. The maximal initial exponent-one runs have lengths 42 and 43.
+
+At the next odd input, the calculations 3^43*m_t=7 modulo 8 and 3^44*n_t=7 modulo 8 give an exponent exactly two and a resulting odd image 3 modulo 4. The complete true packets are (1^42,2) and (1^43,2). The following exponent is one, so the positive runs have not been truncated. Both have ell=1, Q=0, r<=47 and exact scale greater than 1/64.
+
+The off-by-one in the physical count is handled correctly: after 42 exponent-one edges, the odd input of the next exponent-two edge is the 43rd odd physical input. Hence X has its first 43 physical inputs odd; Y has its first 44 odd. For either source, the first 43-step odd count is exact, and subsequent odd counts through step 65 are at least 43. The exact comparisons
+
+  3^12-2^19 = 7153,
+  3^7-2^11 = 139,
+  3^43-2^68 = 33109062215184251771
+
+are positive. Therefore 3^{a_Z(k)}>2^k throughout 1<=k<=65, irrespective of later parity bits. The actual affine iterate has nonnegative additive term, giving T^k(Z)>Z>x. The inequality n/u>log_2(3) also gives positive shifted walk uh+q+n*a_Z(k)-u*k for every local h>=0 and 0<=q<u.
+
+The third mechanical odd input occurs at floor((q+2n)/u)>=3, because 2n-3u=23369453298>0. The constructed actual first three physical inputs are odd, so both words fail every mechanical template before time 3. No later parity bit is assumed.
+
+5. THE INCOMING54 HISTORIES ARE NATIVE AND OUTSIDE THE PROFILE
+
+For the appropriate parity of e, the three products 2^e*y run through 1,4,7 modulo 9. Subtracting one gives numerator residues 0,3,6; exactly one predecessor is divisible by three. The least remaining choice exists, is an exact odd native predecessor, and has 2<=e<=5 (the text only needs e>=2). For y>1 it is larger than y. Repeating 54 times independently at each endpoint therefore supplies genuine incoming odd ancestors and intervening physical states above x, with the last incoming exponent at least two and the source's outgoing exponent one.
+
+For any chosen local phase, the reverse height increments e-1-sigma are nonnegative. Since ceil(54z/u)=32, at least 22 of the 54 mechanical increments are zero. Each such place forces a height change at least one, and the oldest height is at least 22 above the source. The exact margin 32u-54z=56664987514 is positive. Thus the actual constructed incoming history is outside P2 and has at least 22 change edges. Its physical length is at least 108, providing more than the stated backward65 observation.
+
+At an assigned low source height, the individual local reset, complete-packet, scale and incoming-change tests hold. This does not identify the independently built histories as the actual predecessor records of one common indexed trajectory.
+
+6. ACCEPTED METHOD LIMIT AND RETAINED RESTRICTIONS
+
+Section 12 attains at least 10922 numerically disjoint small pairs in its declared UNINDEXED local class. Both endpoints have native incoming54 outside the small profile and a genuine future65 satisfying the local floor and shifted cone, with complete selected-length-one packet labels. Consequently those predicates alone do not imply an unindexed pair-count upper below 10922.
+
+The construction does not pay a common actual index/phase assignment, one genuine height/cell group, phase-neighbor extraction, common indexed root clock with a licensed head, shared-state/least-period consistency, native long connectors, original full preselection or ARR selection, or ORIGINAL source weights. Numerical proximity to x does not justify weights near one. The exact weighted identity requires the missing indexed clock attachment.
+
+Accordingly Section 12 is not a weighted counterexample to Section 11, not an attained full FR population, and not a proof that all richer short-history or matching capacities fail. Its paid native futures cannot be combined with the weights from the different Section 13 local/mean assignment. That conjunction would require its own proof on a single realization.
+
+The only required correction from this receipt is the products/numerators wording identified above. No arithmetic bound or mathematical conclusion changes.
