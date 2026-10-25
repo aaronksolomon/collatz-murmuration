@@ -1,0 +1,13 @@
+{"verified_ordinal": 1, "index": 30802, "fourth_exponent": 1, "bad": false}
+{"verified_ordinal": 2, "index": 31604, "fourth_exponent": 1, "bad": false}
+{"verified_ordinal": 3, "index": 32404, "fourth_exponent": 2, "bad": false}
+{"verified_ordinal": 4, "index": 33204, "fourth_exponent": 2, "bad": false}
+{"verified_ordinal": 5, "index": 34004, "fourth_exponent": 1, "bad": false}
+{"verified_ordinal": 6, "index": 34804, "fourth_exponent": 1, "bad": false}
+{"verified_ordinal": 7, "index": 35604, "fourth_exponent": 2, "bad": false}
+{"verified_ordinal": 8, "index": 36406, "fourth_exponent": 1, "bad": false}
+{"verified_ordinal": 9, "index": 37206, "fourth_exponent": 2, "bad": false}
+{"verified_ordinal": 10, "index": 38006, "fourth_exponent": 2, "bad": false}
+{"verified_ordinal": 11, "index": 38806, "fourth_exponent": 2, "bad": false}
+{"verified_ordinal": 12, "index": 39606, "fourth_exponent": 1, "bad": false}
+{"status": "PASS_INDEPENDENT_SAVED_DOMAIN_VERIFICATION", "counts": {"phase_tests": 18, "native_edge_evaluations": 83, "saved_edge_comparisons": 84, "corruption_controls_rejected": 2}, "elapsed_seconds": 0.379638211999918}
