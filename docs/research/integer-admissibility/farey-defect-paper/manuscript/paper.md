@@ -95,6 +95,10 @@ must attain every integer height from zero to $H$. Reordering preserves
 these $H+1$ distinct values. A profile with $K$ constant intervals can have
 at most $K$ distinct values. Apply Lemma 1. $\square$
 
+The geometry is prior: [1, §5.2] proves the stronger $H\le K(L)-2$
+for nonzero canonical bridges. Lemma 2 retains the weaker bound sufficient
+for the present proof; its role here is the identification with Farey defects.
+
 The width is root-dependent: for $(k,S)=(3,5)$, $(1,2,2)$ has discrepancy
 $(0,0,0)$, whereas $(2,2,1)$ has $(0,-1,-1)$. We always apply the following
 obstruction after canonical rotation. No rotation invariance of $W$ is
@@ -171,14 +175,15 @@ $m\ge(16S)^{1/3}(1-o(1))$ for binary valuations and ineffective fixed-defect
 finiteness for unrestricted valuations. Theorem 3 strengthens the
 asymptotic restriction on the coprime domain using its own numerator
 inequality. Its noncoprime conclusions and more precise width/arc tests
-retain separate scope. The newer paper 22/v2 [4, Theorem 5 and
+retain separate scope. The later paper 22/v2 [4, Theorem 5 and
 Corollary 6] already supplies effective growth for unrestricted valuations
 and gcds: on ordinary coprime Farey windows its stated exponent is
 $1/(3B+3)$, where $B\ge1$ is a fixed effective logarithmic-form exponent.
 Our square-root rate is stronger on that common domain; v2 also handles
 other upper windows, noncoprime counts and separate ordered-state
 statistics. Its equation (10) is unchanged. Thus the v1 comparison must
-not be read as a claim that the current paper has only ineffective results.
+not be read as a claim that paper 22/v2 has only ineffective results. These comparisons are pinned to
+v1 and v2, not to subsequent revisions of paper 22.
 Paper 4/v1 [5] supplies related mechanical-word
 and Farey-parent context; it is not a proof premise here.
 
@@ -187,12 +192,23 @@ Appendix A] uses a polynomial-boundary quotient and ternary gap growth to
 obtain $K(L)\ge\sqrt{\log_2 3}\sqrt k-C(1+\log k)^2$ for coprime positive
 cycles. Lemma 1 identifies that statistic with the one in [2]. Theorem 3
 uses the new combination of [2], [3] and canonical bridge geometry;
-it does not claim authorship of either imported inequality. Since
-$S>k\log_2 3$, its leading parameter is at least as strong. Combining the finite V5
-inequality with Luca's estimate also gives a logarithmic error in the
-$\sqrt{(\log_2 3)k}$ bound. Thus logarithmic error alone is not the novelty
-claim: the contribution is the exact correspondence and the short
-paper-22 combination with leading $\sqrt S$ and its explicit quadratic.
+it does not claim authorship of either imported inequality. For actual coprime integer cycles, the $k$ odd states are distinct: a
+shorter period repeated $r>1$ times would make $r$ divide both $k$ and $S$.
+The product identity therefore gives
+
+$$
+0<S-k\log_2 3
+=\sum_{i=0}^{k-1}\log_2\left(1+\frac1{3x_i}\right)
+=O(\log k),
+$$
+
+since the reciprocals of $k$ distinct positive integers have harmonic sum
+$O(\log k)$. Hence $\sqrt S-\sqrt{(\log_2 3)k}
+=O(\log k/\sqrt k)$; there is no new asymptotic leading constant for
+these cycles. Combining the finite V5 inequality with Luca's estimate
+already gives a logarithmic error. The contribution is the exact
+correspondence, the shorter combined proof and its particular explicit
+quadratic inequality.
 
 A related discussion estimate [6] gives square-root-shaped bounds that
 also depend on rotation discrepancy and a valuation-alphabet bound.
@@ -217,7 +233,7 @@ external peer review or formal verification.
 ## References
 
 [1] Aaron Kyle Solomon. Polynomial Boundary Coordinates for Collatz Cycles.
-Version 0.11.2 (2026), Theorems 1.2 and 5.5, Appendix A. https://doi.org/10.5281/zenodo.22220730
+Version 0.11.2 (2026), §5.2, Theorems 1.2 and 5.5, Appendix A. https://doi.org/10.5281/zenodo.22220730
 
 [2] u/lyapunov_weaver. Sparse block-sum complexity in positive Collatz
 cycles. rStation paper 22, v1 (2026), Theorem 1, equations (10)–(11),

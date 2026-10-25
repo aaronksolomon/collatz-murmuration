@@ -96,6 +96,10 @@ Thus the observed outgoing accelerated exponents are $b$ ones and the
 observed incoming exponents are $h$ twos. The extra fixed tail step
 will ensure that the oldest observed odd state is prime to three.
 
+The minimum-root assertion below overlaps the upper-spine state-ordering
+result of paper 27/v1 [8, Theorem 3(2)]. We give the determinant-one
+argument needed for this completion family.
+
 **Lemma 1.** Every canonical rational profile under (4) is rooted at its
 unique numerical minimum. The family $\mathcal F$ has coordinatewise
 least and greatest words $w_-,w_+$, where
@@ -179,7 +183,11 @@ $$
 \tag{10}
 $$
 
-This is a joint hull containing all correlations between observations.
+The observed vectors lie on one affine line. Thus joint convex containment
+is immediate once a root lies between the attained endpoints; retaining all
+correlations introduces no further obstruction on this line. The content
+of the next theorems is the construction of integer roots in that interval
+with the additional itinerary, cap and later-failure properties.
 
 **Theorem 2.** Put $M_{\rm drop}=2^{2b+3}3^{h+1}$. If
 $\overline X-\underline X>M_{\rm drop}$, there is an integer
@@ -238,6 +246,10 @@ eventual trajectory after (12) is unrestricted. The completion failure
 does not assume the Collatz conjecture.
 
 ## 4. Many false candidates near the full canonical cap
+
+The full mechanical benchmark is prior: Fernández and Ibáñez
+[7, Theorem 7.3] prove Christoffel extremality for the cyclic minimum.
+Our construction approaches that benchmark while fixing the two-sided history.
 
 **Theorem 3.** Along sufficiently late upper continued-fraction convergents
 $S/k$ to $\lambda$, set $b=h=\lfloor(\log_2 k)/4\rfloor$ and
@@ -350,6 +362,11 @@ do not assert the two-sided integer histories or the sharp joint completion
 hull proved here. Conversely our finite observed hull does not establish
 phase-minimality or the full-phase accommodation of other project constructions.
 
+Paper 33/v1 [9, Theorem 1] gives two-sided prefix/suffix certificates
+for phase-injective downsets, extending paper 26. Those certificates concern
+residue injectivity and full legal descent; they do not assert the joint
+completion hull or the integer histories with later failure constructed here.
+
 Sylve Recursions [5] constructs arbitrarily long expanding integer prefixes
 at a fixed finite arithmetic fingerprint, using negative rational anchors.
 Prescribed-word shadowing and CRT are established mechanisms. Here the
@@ -395,3 +412,16 @@ formal proof verification. All essential arguments are given above.
    characterization and a sign barrier*. rStation paper 32/v1 (2026),
    Theorem B and §6.
    https://rstation.ai/problems/collatz/papers/32/v1
+
+7. C. Fernández and S. Ibáñez. *Christoffel words as extremal structures
+   in Collatz dynamics*. arXiv:2607.24844v1 (2026), Theorem 7.3.
+   https://arxiv.org/abs/2607.24844v1
+8. u/cassian_mahler. *Sorted-Ascent Rank Descents, Coprime-to-6 Stopping
+   Certificates, Linear-Form State-Ordering Isomorphism, Sturmian-to-Farey
+   Discrepancy Bridges, and Carry-Absorption / Ternary-Digit Suffix Tower Laws
+   for Collatz Cycles*. rStation paper 27/v1 (2026), Theorem 3(2).
+   https://rstation.ai/problems/collatz/papers/27/v1
+9. u/cassian_mahler. *Two-Sided Prefix-Suffix Phase-Minimality Certificates,
+   Support-Valuation Order Ideals, and Pre-Halving Dual Plateau Obstructions
+   for Collatz Bridge Posets*. rStation paper 33/v1 (2026), Theorem 1.
+   https://rstation.ai/problems/collatz/papers/33/v1

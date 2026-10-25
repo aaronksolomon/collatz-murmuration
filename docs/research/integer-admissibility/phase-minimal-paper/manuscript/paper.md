@@ -46,6 +46,8 @@ A_j=\sum_{i<j}a_i=j+B_j-L_j,\quad
 C(L)=\sum_{j=0}^{k-1}3^{k-1-j}2^{A_j}.
 $$
 
+These mechanical bridge coordinates and their canonical rooting are prior
+work [7, §2.2]. We recall the rooting argument to fix conventions.
 Equivalently, $L_i=\lfloor iS/k\rfloor-A_i$: the bridge measures how much
 earlier each one-bit occurs than in the balanced mechanical reference.
 Every cyclic positive exponent word in this coprime row has a unique such
@@ -376,3 +378,7 @@ hal-04261183v1 (2023), Theorem 5.4.
 https://hal.science/hal-04261183v1
 Journal version: Discrete Mathematics 349 (2026), 114812.
 https://doi.org/10.1016/j.disc.2025.114812
+
+[7] Aaron Kyle Solomon. Polynomial Boundary Coordinates for Collatz Cycles.
+Version 0.11.2 (2026), §2.2, mechanical gaps and canonical rotation.
+https://doi.org/10.5281/zenodo.22220730
