@@ -1,0 +1,149 @@
+PINE7/02 -- independent noncoauthor review of the phase-aware Section 10 delta
+Review date: 2026-10-25 UTC
+
+REVIEWED DESTINATION AND FIDELITY
+
+Work: docs/research/integer-admissibility/coordination/rounds/fr07/2026-10-25-fr07-PINE7-02-work.md
+Published commit: ca258c57a957629f096e71428ea1939049939668
+Published Git blob: 799ffd94fd73f588de72fec63262860f96d5b778
+Verified local SHA-256: 4e1c6f96eaff55de17f53af24c1b373aeb48108b55df7d6df327561c51d296d9
+
+The exact committed destination was independently fetched. Its complete 37,291-character content equals the local review copy. Its Sections 1--8 equal the previously reviewed published Sections 1--8, ignoring only the blank space separating the new append. Section 9 faithfully records the required P702.30 non-strict empty-set comparison and the sufficient-not-optimal interpretation of H_J. The initial receipt remains independent-review.txt, SHA-256 8242c6fb1c46728bd81966b5d3397032c7317828dd00ce993b715bb8f93b5949.
+
+This is a separate noncoauthor delta review. The reviewer did not develop Section 10 or its construction. Earlier material collaborators were not used as the independent acceptance. The review covers Sections 9--10 and P702.34--41. Later proposed analytic control families are not reviewed or presumed proved here.
+
+VERDICT: ACCEPT
+
+No mathematical correction to Section 10 is required. The phase-aware extraction proves that ONE actual matching on the SAME heavy G simultaneously has:
+
+  * at least 5835 endpoint-disjoint pairs;
+  * original chronological-later source weight strictly greater than
+      727839/128 - 37248/2205 = 533372417/94080 > 5669;
+  * 0 < X_+ - X_- < x/180000 for EVERY pair;
+  * disjoint numerical pair intervals;
+  * both endpoints outside the already defined mechanical65 subset C65;
+  * a common shifted forward/backward 65-step budget schedule within each pair;
+  * the inherited long-bridge bounds and the genuine cyclic disjoint 65-step forward windows at its sources.
+
+At h=0, the accepted earlier first-discrepancy result applies to every endpoint: it reaches an actual height-one odd state strictly before its 65-step boundary. Original source weights are not reassigned as the weights of those new states.
+
+All licensed roots, all 16 alternative heads, and whichever one selected length in 1--40 occurs remain covered. The matching is a new existential extraction from G, not a claimed subset of an arbitrary earlier matching. No corresponding capacity upper or selected-length exclusion is proved.
+
+1. THE ONE PHASE AMPLITUDE IS A VALID COMMON PARAMETER
+
+Let alpha=2^(h+q_min/u) for the least actual phase in G. Then 2^h<=alpha<1024 because 0<=h<=9 and 0<=q_min<u. The actual original weight formula is
+
+  w_s = Lambda^(s/u-1) * 2^(-h-q_s/u).
+
+Every source is nonroot and q_s>=q_min, giving w_s<1/alpha and N>alpha*W. This is a stronger use of the existing common group labels; it does not change the source population or its weights.
+
+The common-clock source formula gives
+
+  X_s < x*Lambda*2^(h+q_s/u)
+      < alpha*x*Lambda*2^(d/u)
+      < (64/63)*alpha*x.
+
+The same alpha therefore controls both the counting weight scale and the numerical envelope. No source receives an independently optimized box.
+
+2. THE ADAPTIVE PHASE THRESHOLD PRESERVES THE MATCHING SUPPLY
+
+Set B=min(714321, floor(1000000/alpha)). This is a positive integer throughout alpha<1024. In both branches alpha*B<=1000000.
+
+For capped B=714321, the inherited phase-span estimate gives L<3764<=3764*alpha. In the uncapped branch B+1>1000000/alpha, so
+
+  L <= (d-2)/(B+1)
+    < ((d-2)/1000000)*alpha
+    < 2689*alpha.
+
+Both strict inequalities are valid even when 1000000/alpha is an integer, since B+1 is still strictly larger. Thus the uniform allowance L<3764*alpha is justified without sampling alpha values.
+
+There are N-1 phase-adjacent edges. Removing L large edges and at most one edge across the additional forward cut leaves at least N-L-2. The greater-cardinality original ordinal parity gives m>=(N-L-2)/2. This is exactly the same type of endpoint/numerical-disjoint extraction already reviewed.
+
+The group ratio w_max/w_min<64/63 and N>alpha*W imply
+
+  W_later(Mdagger)
+    > (63/128)*(W-(L+2)*W/N)
+    > (63/128)*(W-3764-2/alpha)
+    > (63/128)*(15319-3764-2)
+    = 727839/128.
+
+The required matching is nonempty with ample positive cardinality under the stated N and L bounds, so there is no empty-matching strictness issue in this step. All weights are the original chronological-later weights, independent of numerical orientation. Choosing the greater-cardinality parity suffices for this weight argument; a separate maximum-weight parity is not needed.
+
+Since B<=714321, the earlier long-bridge and uncovered-middle lower bounds remain valid. Deleting the same possible forward-cut edge still gives common forward, backward, and mechanical-template schedules at each pair.
+
+3. EVERY PAIR IS SMALL-GAP, IN BOTH THRESHOLD BRANCHES
+
+The accepted common-clock formula gives the positive logarithmic numerical difference below (B+1/4)/u. The accepted exponential estimate and the new common envelope therefore yield
+
+  Delta X < (64/63)*(71/100) * alpha*(B+1/4)*x/u.
+
+The crucial bound is uniform:
+
+  alpha*B <= 1000000,
+  alpha/4 < 256,
+  alpha*(B+1/4) < 1000256.
+
+It does not depend on selecting one of the branches after optimizing another parameter. The exact positive cross-product
+
+  6300*u - 64*71*1000256*180000 = 48297297945600
+
+proves Delta X < x/180000 for every extracted pair.
+
+Because 180000>2^17 and x<2^J, this gap remains below 2^(J-17); the previously accepted sufficient 55--58-bit difference precision remains valid. The actual 65-bit histories and cyclic short-window disjointness continue to apply to the unchanged source group.
+
+4. BOTH-ENDPOINT DELETION PRESERVES WEIGHT AND COUNT ON ONE MATCHING
+
+The already reviewed mechanical subset C65 is unchanged. Its source-weight bound W(C65)<582/35 and the corrected incident-pair charge give bad later weight <37248/2205 for ANY endpoint-disjoint matching in this same G, including Mdagger. Therefore
+
+  W_later(Mddagger) > 727839/128 - 37248/2205
+                   = 533372417/94080
+                   > 5669.
+
+If C65 is empty, the corrected non-strict first comparison remains valid and the positive uniform bad-weight upper is strict. No new empty-set problem is introduced.
+
+The separate cardinality argument correctly covers both threshold branches.
+
+Capped branch:
+
+  B=714321 implies alpha<=1000000/714321<2.
+  Since alpha>=2^h, h=0.
+
+The threshold and parity construction are then exactly those of the earlier h=0 extraction. The independently accepted c<=b and c=d cases apply without any new source restriction and leave at least 5835 pairs after deletion.
+
+Uncapped branch:
+
+  N>15319*alpha, L<2689*alpha,
+  m>6315*alpha-1,
+  |C65|<=32*2^h+1<=32*alpha+1.
+
+Consequently the surviving number is strictly greater than 6283*alpha-2>=6281. It is an integer, so it is at least 6282. This lower is stronger than the uniform 5835 claimed across the two branches.
+
+The deletion is performed on the actual matching just bounded in weight. Both cardinality and weight therefore hold simultaneously, rather than being supplied by different favorable parity choices. Numerical disjointness, the every-pair small-gap condition, and all endpoint eligibility predicates survive taking this submatching.
+
+5. DESTINATION CORRECTION AND NEW CAPACITY TARGET
+
+Section 9 explicitly and correctly supersedes the first strict sign in P702.30 with <=, keeping the old published text as historical evidence. It also makes H_J a sufficient precision, without an unsupported claim of optimal precision for actually attained gaps. These satisfy the two items in the initial independent receipt.
+
+Section 10 is a strict strengthening of the useful matching demand: all surviving >=5835 pairs, carrying original later weight >5669, satisfy the small numerical gap. The earlier >44 submatching remains true but is superseded as the next capacity target.
+
+A uniform target-containing small-gap NumEndCap upper <=5669 would contradict this actual supply. This is only a conditional reduction: the review does not supply that upper, show that the shifted budgets themselves reject enough histories, or infer that separate endpoint histories can be jointly realized. All original ARR, root/head, numerical-state, overlap and history attachments remain necessary in the intended native capacity.
+
+The new extraction does not make the long chronological bridges disjoint, add partition-exit mass, create a second clock resource, or assign original source weights to future height-one states. Its gain comes from using the same actual group amplitude in the phase threshold, count scale and numerical envelope.
+
+6. SCALAR VERIFICATION AND EXECUTION SCOPE
+
+Exact integer/Fraction evaluation confirmed the following displayed comparisons:
+
+  d-2 < 2689*1000000, with positive remainder 325526.
+  1000000/714321 < 2.
+  1000000/1024 > 976, ensuring a positive threshold.
+  (63/128)*(15319-3764-2) = 727839/128.
+  6300*u-64*71*1000256*180000 = 48297297945600.
+  2^17 < 180000.
+  (727839/128-37248/2205-5669)*(128*2205) = 98691.
+  (15319-2689)/2 = 6315; 6315-32 = 6283; 6283-2 = 6281.
+  727839/128-37248/2205 = 533372417/94080.
+
+The branch inequalities were reviewed analytically for the full allowed alpha range. No phase, source, word, root or history census, numerical panel, external research job, or Lean/formal check was run. No remote file was edited by this reviewer.
+
+ACCEPT applies to the exact destination and delta pinned above. Separate unindexed native-history controls, weighted local/mean controls, and any subsequent combined claims require their own scoped review and are not presumed established by this receipt.
