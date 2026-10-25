@@ -1,0 +1,38 @@
+{
+  "return_suffix": {
+    "branch": 0,
+    "m": 14303,
+    "c": 14311,
+    "gap": 8,
+    "cut": 485,
+    "k": 4,
+    "source_word": "1110",
+    "endpoint": 24151,
+    "required_expression": "2^9971*14303-3^6291*14311",
+    "lower_expression": "35*3^6288-2^6292",
+    "required_over_3v_floor_millionths": 1004456,
+    "lower_over_3v_floor_millionths": 1296296,
+    "strict_lower_failure": true,
+    "local_first_failure": 10
+  },
+  "connector": {
+    "branch": 2,
+    "m": 352027,
+    "c": 352091,
+    "gap": 64,
+    "cut": 2593,
+    "weight": 1636,
+    "k": 8,
+    "source_word": "11011111",
+    "endpoint": 3007367,
+    "head_rho": 2903,
+    "normalized_prefix_loss": [
+      32,
+      81
+    ],
+    "strict_upper_failure_boundary": 8,
+    "local_first_failure": 21,
+    "m_below_minimum_within64": false
+  },
+  "source_evidence_sha256": "03565a33a5971a16c63439b92e573a8a1447da99a6a6106343eb131d0428cd69"
+}
