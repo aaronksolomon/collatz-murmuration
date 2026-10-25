@@ -1,0 +1,14 @@
+{"event": "head_complete", "native_edges": 35}
+{"event": "source_complete", "ordinal": 1, "index": 30802, "mod128": 27, "bad": false}
+{"event": "source_complete", "ordinal": 2, "index": 31604, "mod128": 91, "bad": false}
+{"event": "source_complete", "ordinal": 3, "index": 32404, "mod128": 123, "bad": false}
+{"event": "source_complete", "ordinal": 4, "index": 33204, "mod128": 123, "bad": false}
+{"event": "source_complete", "ordinal": 5, "index": 34004, "mod128": 27, "bad": false}
+{"event": "source_complete", "ordinal": 6, "index": 34804, "mod128": 27, "bad": false}
+{"event": "source_complete", "ordinal": 7, "index": 35604, "mod128": 123, "bad": false}
+{"event": "source_complete", "ordinal": 8, "index": 36406, "mod128": 91, "bad": false}
+{"event": "source_complete", "ordinal": 9, "index": 37206, "mod128": 123, "bad": false}
+{"event": "source_complete", "ordinal": 10, "index": 38006, "mod128": 123, "bad": false}
+{"event": "source_complete", "ordinal": 11, "index": 38806, "mod128": 123, "bad": false}
+{"event": "source_complete", "ordinal": 12, "index": 39606, "mod128": 27, "bad": false}
+{"bad_count": 0, "bad_ordinals": [], "elapsed_seconds": 0.2116842830000678, "head_edges": 35, "max_source_index": 39606, "native_edges": 83, "no_full_population_frequency_claim": true, "no_global_root_ARR_or_cycle_admission_claim": true, "phase_tests": 18, "platform": "Linux-6.18.55-x86_64-with-glibc2.39", "producer_sha256": "27350f22ef02b2bc1e7a9e333d1adfa8f96789df8c1c6272ae1e19eae2e59a4a", "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]", "root": 9444732965739290427391, "source_count": 12, "source_edges": 48, "status": "COMPLETE_AUTHOR_CHECKED_FIXED_DOMAIN"}
