@@ -84,3 +84,73 @@ as author-verification.json; it is explicitly author validation, not independent
 noncoauthor semantic review. Peer review of new quantified claims remains required.
 
 Status: preregistered; neither producer nor checker has run.
+
+## Completed producer and author-validation outcomes
+
+The preceding status is the preserved preregistration checkpoint. Both selected
+runs subsequently completed once with exit0 under their20-second limits on
+Python3.13.5 standard library. No research run failed and no producer rerun was
+selected. Commands:
+
+```bash
+python -u repair_budget.py
+python -u verify_repair.py
+```
+
+Producer status: **PASS_FIXED_REPAIR_CHECKS**. Exact operation counts:
+128 affine-prefix updates,256 dyadic-extension tests,210 fixed position
+comparisons,42 ordinary integer transitions on the two declared starts, and87
+scalar power comparisons. No full row word, new rational history, carrier census,
+new parameter row or longer integer history was generated. Producer source,
+records and summary total53486 bytes; all preserved output is below200KB.
+
+The altered head first fails the required native cycle-minimum population at
+length20: only address884475 fits below960407 and it is divisible by3.
+The first pure-height failure is at21, address1933051. Under the five sharper
+branch caps the first native failures are17,18,20,20,20. The local head1^18 0
+is realized by the two specified integer starts, but their prescribed residual
+odd continuations first fail at20 and21 respectively. Both exact scalar
+54-step budget inequalities and all six adjacent threshold inequalities pass.
+
+Different-method read-only author checker status: **PASS_AUTHOR_INVERSE_CHECK**.
+It reconstructs128 addresses by4160 reversed-word steps, checks768 progression
+counts and42 saved transitions, and verifies six budget threshold pairs. It
+imports no producer and introduces no new start or full word. Its successful
+receipt is `author-verification.json`. This remains **author validation**, not
+independent noncoauthor acceptance of the new quantified construction.
+
+## Evidence delivery and exact identities
+
+The repository contains the executed producer and author checker, a compact
+certificate preserving all128 addresses, both complete64-bit heads, both22-state
+histories, native first failures and the six thresholds, plus the author receipt.
+The full original streamed records, full summary with operation hashes/timing,
+execution log and empty checker stderr are preserved in **TOPAZ1_06_evidence.zip**
+provided with the conversation return. They are not represented as separately
+committed repository files. In a fresh directory, the published producer
+recreates the raw files needed by the checker; its exclusive-create mode prevents
+accidental overwriting of the original evidence. Timing-dependent summary bytes
+will differ on a later reproduction; the frozen original hashes below remain
+provenance, not a demand to reproduce elapsed time.
+
+| Frozen original file | SHA-256 |
+|---|---|
+| repair_budget.py | c35b0d0dcb3d1aa8b1a8134b082186542cc723071e9378283a9f190ac21146d6 |
+| verify_repair.py | d2b0c2ba7e3e008bfb1a5bb2bedd4de9919ec705f83e7ef12d6cc6b21e8da92c |
+| repair-checks.jsonl | f10c70f133c946223153a164be5283fb83b872dc65410a29f80fe8740ac739d0 |
+| repair-summary.json | a7e8b470741cef9871a1b79d8eb4e1dbc5a60fa25aad01fea8b0f287c4a699b4 |
+| repair-execution.log | 752c073eb445d76c08b17950abf059e3fc5125dd934b963bae7f9de2d00a3f58 |
+| author-verification.json | 720a25637ce723e76fe224c8d3dee13278717f134ebbed7315a3c60c231eefbb |
+
+Publication byte checks compared locally calculated Git blob hashes with the
+GitHub readback: producer b323f7bfa7153cde0281e5affb732be6c6d06546,
+checker27ad8b6b299a60fbef7c6207e72969164f95efc3, receipt
+a80fee14625a45a03bfeb3b9a957e85f64c15bde. All three match exactly.
+The compact certificate's blob is a570a9edb4e8b579e09bb2deab4c129e195c8f88.
+Archive integrity checking found no corrupt member. A direct network download
+attempt for document checking was unavailable in the execution container; the
+connector readback plus local Git-hash comparison supplies the byte verification.
+That was not a failed scientific run or a reason to regenerate evidence.
+
+All selected executions are complete. Later distributed-repair bounds and peer
+semantic reviews are analytic/source work only and do not add a hidden run.
