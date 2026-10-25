@@ -1,0 +1,75 @@
+{
+  "all_saved_heights_nonnegative": true,
+  "all_twelve_fourth_states_above_root": true,
+  "bad_count": 0,
+  "bad_ordinals": [],
+  "code_sha256": "0489f46575c77261972368ef1d7e7cf540202b99fa4ecfc3f4890456268b2e7c",
+  "counts": {
+    "corruption_controls_rejected": 2,
+    "native_edge_evaluations": 83,
+    "phase_tests": 18,
+    "saved_edge_comparisons": 84
+  },
+  "elapsed_seconds": 0.379638211999918,
+  "exit_code": 0,
+  "finite_head_only": true,
+  "fourth_exponent_counts": {
+    "1": 6,
+    "2": 6
+  },
+  "full_population_bad_set_emptiness_claimed": false,
+  "global_root_ARR_or_cycle_admission_verified": false,
+  "input_sha256": {
+    "head.json": "fbae0b84f62e153e73d7861c15ab49be295aa7a2689ab52eb7de8bb3a6228c41",
+    "sources.jsonl": "85fda6f72076fd30415063846e17b5ce0dfa874be3f84beef8772c4cacd165bf",
+    "summary.json": "ee15546bcae6d6e36a17cdd69e86e46ccda3e5ae7ffdd1dfa6db07bd95a3912c"
+  },
+  "limits": {
+    "address_space_bytes": 268435456,
+    "cpu_seconds_soft": 20,
+    "edge_work_cap": 400,
+    "native_edges": 83,
+    "wall_seconds_external": 30
+  },
+  "negative_controls": [
+    {
+      "control": "changed source",
+      "new_native_edges": 0,
+      "reason": "mismatch: changed source: least source",
+      "rejected": true
+    },
+    {
+      "control": "changed successor",
+      "new_native_edges": 0,
+      "reason": "mismatch: changed successor: successor 0",
+      "rejected": true
+    }
+  ],
+  "peak_resident_kib": 11776,
+  "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+  "producer_imported_or_executed": false,
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "reviewer": "/root/prior_scope",
+  "root": 9444732965739290427391,
+  "source_count": 12,
+  "source_indices": [
+    30802,
+    31604,
+    32404,
+    33204,
+    34004,
+    34804,
+    35604,
+    36406,
+    37206,
+    38006,
+    38806,
+    39606
+  ],
+  "source_mod128_counts": {
+    "27": 4,
+    "91": 2,
+    "123": 6
+  },
+  "status": "PASS_INDEPENDENT_SAVED_DOMAIN_VERIFICATION"
+}
