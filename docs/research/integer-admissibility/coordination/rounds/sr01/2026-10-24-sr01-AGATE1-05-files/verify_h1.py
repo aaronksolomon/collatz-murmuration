@@ -14,6 +14,7 @@ from math import gcd
 from pathlib import Path
 import resource
 import signal
+import sys
 import time
 
 
@@ -22,10 +23,16 @@ def check(value: bool, message: str) -> None:
         raise AssertionError(message)
 
 
+def memory_check() -> None:
+    peak = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+    peak_bytes = peak if sys.platform == 'darwin' else peak * 1024
+    check(peak_bytes <= 256 * 1024 * 1024, 'resident-memory ceiling')
+
+
 def replay() -> tuple[dict, list[dict]]:
     started = time.monotonic()
     signal.alarm(30)
-    resource.setrlimit(resource.RLIMIT_AS, (256 * 1024 * 1024,) * 2)
+    memory_check()
     n, u, depth, horizon = 10456, 6597, 20, 64
     D = (1 << n) - 3**u
     power3, caps = 1, []
@@ -48,7 +55,9 @@ def replay() -> tuple[dict, list[dict]]:
     # This is 8192 displacement assignments, not the exponential full words.
     words = set()
     legal = 0
-    for offsets in itertools.product((0,1), repeat=13):
+    for number, offsets in enumerate(itertools.product((0,1), repeat=13)):
+        if number % 256 == 0:
+            memory_check()
         positions = [0] + [caps[t]-offsets[t-1] for t in range(1,14)]
         if any(a >= b for a,b in zip(positions,positions[1:])):
             continue
@@ -75,6 +84,7 @@ def replay() -> tuple[dict, list[dict]]:
     mechanisms, boundaries = Counter(), Counter()
     native_steps = 0
     for m in sorted(admitted):
+        memory_check()
         x, odds, multiplier, prefix = m, 0, 1, ''
         for j in range(depth):
             bit = x & 1
@@ -121,6 +131,8 @@ def replay() -> tuple[dict, list[dict]]:
         compact_records_sha256=hashlib.sha256(raw.encode()).hexdigest(),
         scope='H1 full-period-first-hit only; deeper repairs and other first-hit branches remain',
         elapsed_seconds=time.monotonic()-started)
+    memory_check()
+    result['peak_resident_kib'] = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
     signal.alarm(0)
     return result, records
 
