@@ -1,0 +1,110 @@
+{
+  "status": "PASS_AUTHOR_DIAGNOSTIC",
+  "scope": {
+    "row": [
+      10456,
+      6597
+    ],
+    "entrance_low": 605,
+    "entrance_high": 68052,
+    "branch_minimum_high": 68028,
+    "gaps": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      24
+    ],
+    "horizons": [
+      0,
+      64
+    ],
+    "no_new_native_trajectories": true
+  },
+  "imported_review": {
+    "certificate_sha256": "5c0a9b9097c5db2f8e7541593c9f7c8a99c90a2ed5197b0900913360881bcae8",
+    "independent_review": "AGATE1/06 peer-gap-review; O6.3/O6.4 ACCEPT"
+  },
+  "reproduction": {
+    "executed_source_sha256": "f3e2d1aa66c812796b9b87e267978fe8efa9b8fc6b5baa2b0d180e433ddaf68d",
+    "full_diagnostic_json_sha256": "0b6f51e81bc46c2732512a2ae542499b5a5d31934996a53184813a94910e0769",
+    "full_depth_table_sha256": "6f3bda52322890342869d4c7ef009babec85093e9d8f3392d12a49204076368f",
+    "one_reconstruction_nodes": 47327,
+    "leaves": 2077,
+    "extra_membership_scalar_operations": 543116,
+    "python_version": "3.13.5",
+    "command": "python3 -S -u spacing_diagnostic.py",
+    "self_check": true,
+    "noncoauthor_review_of_new_diagnostic": false
+  },
+  "population": {
+    "initial": 11242,
+    "h60": 88,
+    "h61": 83,
+    "h64": 70
+  },
+  "branch_pairs": {
+    "initial": 44952,
+    "h60": 2,
+    "h61": 0,
+    "h64": 0,
+    "thinning_expected_h60": 2.72334,
+    "thinning_expected_h61": 2.42099,
+    "first_h_without_pairs": 61
+  },
+  "ambient_spacing": {
+    "h44": 4,
+    "h45": 12,
+    "h57": 12,
+    "h58": 24,
+    "h60": 24,
+    "h61": 48,
+    "h64": 48,
+    "first_h_above24": 61
+  },
+  "first_zero_by_gap": {
+    "4": 45,
+    "8": 40,
+    "12": 58,
+    "16": 51,
+    "20": 31,
+    "24": 61
+  },
+  "last_pair_examples": [
+    {
+      "m": 34279,
+      "c": 34303,
+      "gap": 24,
+      "v2_gap": 3,
+      "common_prefix": "111",
+      "next_bits": [
+        "0",
+        "1"
+      ],
+      "k_first_lost": 61,
+      "losing_root": 34303,
+      "losing_root_odd_sources_at61": 38,
+      "losing_root_state_at61": 20098,
+      "losing_word": "1111111110001001011011111101101011011111110001000101100111000"
+    },
+    {
+      "m": 64231,
+      "c": 64255,
+      "gap": 24,
+      "v2_gap": 3,
+      "common_prefix": "111",
+      "next_bits": [
+        "0",
+        "1"
+      ],
+      "k_first_lost": 61,
+      "losing_root": 64231,
+      "losing_root_odd_sources_at61": 38,
+      "losing_root_state_at61": 37630,
+      "losing_word": "1110111011111110110010110111111110000111101101111100010000000"
+    }
+  ],
+  "thinning_model": "P_g*(S_h*(S_h-1))/(11242*11241), where P_g counts possible starting pairs in the same original native domain and branch cap. Descriptive comparison only.",
+  "result_limit": "The h=61 loss is a finite exact relation in the previously reviewed 605..68052 panel; no universal row-scale spacing or additional cycle exclusions."
+}
