@@ -27,3 +27,11 @@ Compute exact integer/fraction values only. Check the splice and canonical guard
 **DISPUTE/IMPLEMENTATION FAILURE:** native arithmetic, affine projection, extrema or height disagree. Preserve inputs and first mismatch, pause only dependent numerical conclusions, and distinguish a code defect from a proof defect. A code repair needs an appended pre-execution explanation; no automatic rerun, widened resource ceiling or family expansion is authorized by this plan.
 
 The fixed-row result is author-checked until a separately authored reproduction is explicitly recorded. No background work is promised after the run.
+
+## Attempt 1 and pre-execution launcher correction
+
+The preregistration was published at `95ef6789f0b9d76c5c5667294edcc14ad8398d6b`; exact code at `d146f7517bc1ccb304e3e2fb9a5a685fc40c91bc`, code Git blob `f6c2d5f63afe205a26832c66fbed5a72dad508d0`, SHA-256 `1f4e732a4939f0d0d6bd6a2a465c478eb7764ef936ac7314555a16ffa28d6d21`. Both remote files were read back byte-for-byte before launch.
+
+Attempt 1 returned a detached child identifier, but the launcher exited immediately. No producer start event, progress file or fixture was emitted, both redirected logs are empty, and no producer remained. The environment's process wrapper uses a private PID namespace with a parent-lifetime boundary; the returned child identifier is local to that namespace. This is a failed launch, not PASS or evidence that any mathematical check ran. `launch.json`, `stdout.log` and `stderr.log` are preserved unchanged.
+
+Before attempt 2: keep the supervising launcher alive inside the connected tool's persistent execution session until its detached child exits, recording the actual child exit code. The child still has closed stdin, its own session, persistent stdout/stderr, and the same external 30-second limit. Use new `launch2.json`, `stdout2.log` and `stderr2.log`; do not replace attempt-1 evidence. The exact producer, row, depths, class representative, predicates and all resource ceilings are unchanged. This is one specifically justified launch repair, with no new mathematical domain or automatic expansion. Preserve and stop on a second failure.
