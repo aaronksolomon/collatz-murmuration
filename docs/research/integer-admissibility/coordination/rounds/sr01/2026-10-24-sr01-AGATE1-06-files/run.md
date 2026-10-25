@@ -2,7 +2,7 @@
 
 Author: AGATE1. Date:2026-10-24 America/Los_Angeles.
 Authority: explicit maintainer resume under SR01 board20:39:50; successor direction0508c5412d0bda4bd517adfcbdc425a4b1afc900.
-Status: **Phase A preregistered before execution**. Prior evidence immutable.
+Status: **Both preregistered phases completed; outcomes below.** Prior evidence immutable.
 
 ## Phase A — Do already recorded coalescences reject deeper-repair escapes?
 
@@ -140,3 +140,35 @@ if the f-root interval strictly contains m at21, preserve that explicit bounded
 integer observation vector, rational endpoint attainment and certified failure
 at27, while crediting the existing BISON/IA convex-projection mechanism.
 No result permits another larger/deeper prefix study by default.
+
+## Phase B outcome and complete execution accounting
+
+One run, exit0, PASS_FIXED_SAVED_HULL_COMPARISON; no retry/failure.
+Source SHA-2565cfad44474cef1193600c04b868732b7853439f20d1aad2bfbe68e3e4b009b4e.
+It formed19791 fixed reference terms and evaluated168 guarded prefix/hull pairs.
+Native transitions/new roots:0. Elapsed0.089s; resident guard passed.
+
+All three hulls pass both actual paths through boundary26 and first fail the
+next-odd deadline at27. The two full-first-hit rational root intervals at21
+strictly contain their fixed integer entrances; their endpoint floors are
+[1627,959223] and[1779,959375]. Both first20-bit addresses equal the original
+m below2^20. Both known27-bit words have every proper coefficient prefix
+expanding and the recorded27th endpoint strictly below the root. Exact values,
+all boundaries, formulas/fingerprints and first failures are preserved.
+
+Full output SHA-256:f741a7adecf46f619f64255d10a95339bcbb05866efee143c40281075025144d.
+The compact repository file reserializes selected values and identifies this
+full-output hash; it is not falsely asserted byte-identical to the full output.
+
+Thus Phase B records an information gain by native-edge transfer, no stronger
+scalar rejection on the same prefix, and two fixed-entrance convex-hull controls.
+Parent N3's equivalence and delivery's projection boundary/TOPAZ review are
+analytic deductions using these existing exact comparisons, not additional runs.
+
+Totals:13864 replays of already certified source transitions across producer
+and author checker;13914 existing-graph traversals;19791 cap terms;168 hull
+comparisons. **No unknown native edge, newly selected root, full rational profile,
+new full word family, broader row, installation, external job or Lean check.**
+All selected scopes have terminal outcomes. New source/composition/projection
+claims remain candidates pending noncoauthor delta review. The input H1 review
+is reused only for its own coverage and old records.
