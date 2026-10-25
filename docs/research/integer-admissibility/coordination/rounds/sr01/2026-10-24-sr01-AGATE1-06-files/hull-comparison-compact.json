@@ -1,0 +1,60 @@
+{
+  "author": "AGATE1",
+  "cap_terms": 19791,
+  "denominator": {
+    "bits": 10447,
+    "sha256_ascii_hex": "2d68d7bb672a23942c00ec51497118f22e306eccc80fb64340abafe193a6d7f8"
+  },
+  "elapsed_seconds": 0.08919244699995943,
+  "full_output_sha256": "f741a7adecf46f619f64255d10a95339bcbb05866efee143c40281075025144d",
+  "hull_evaluations": 168,
+  "independent_noncoauthor_review": false,
+  "native_transitions": 0,
+  "new_roots": 0,
+  "records": [
+    {
+      "affine_descent_threshold_floor": 72,
+      "affine_translation27": 370505455,
+      "descent_boundary": 27,
+      "endpoint27": 600176,
+      "first_hull_failures": {
+        "canonical": {"boundary": 27, "reason": "next_odd_deadline"},
+        "full_first_hit": {"boundary": 27, "reason": "next_odd_deadline"},
+        "minimum_deadline": {"boundary": 27, "reason": "next_odd_deadline"}
+      },
+      "m": 623771,
+      "old_stop": 21,
+      "proper27bit_prefixes_expand": true,
+      "root_hulls_at21": {
+        "canonical": {"a": 15, "endpoint": 4267916, "lower_root_floor": 1627, "prefix_numerator": 36506935, "strictly_contains_original_integer": true, "upper_root_floor": 959728},
+        "full_first_hit": {"a": 15, "endpoint": 4267916, "lower_root_floor": 1627, "prefix_numerator": 36506935, "strictly_contains_original_integer": true, "upper_root_floor": 959223},
+        "minimum_deadline": {"a": 15, "endpoint": 4267916, "lower_root_floor": 1627, "prefix_numerator": 36506935, "strictly_contains_original_integer": true, "upper_root_floor": 960233}
+      },
+      "unique20bit_address": 623771
+    },
+    {
+      "affine_descent_threshold_floor": 80,
+      "affine_translation27": 407024591,
+      "descent_boundary": 27,
+      "endpoint27": 686479,
+      "first_hull_failures": {
+        "canonical": {"boundary": 27, "reason": "next_odd_deadline"},
+        "full_first_hit": {"boundary": 27, "reason": "next_odd_deadline"},
+        "minimum_deadline": {"boundary": 27, "reason": "next_odd_deadline"}
+      },
+      "m": 713467,
+      "old_stop": 21,
+      "proper27bit_prefixes_expand": true,
+      "root_hulls_at21": {
+        "canonical": {"a": 15, "endpoint": 4881626, "lower_root_floor": 1779, "prefix_numerator": 40098583, "strictly_contains_original_integer": true, "upper_root_floor": 959879},
+        "full_first_hit": {"a": 15, "endpoint": 4881626, "lower_root_floor": 1779, "prefix_numerator": 40098583, "strictly_contains_original_integer": true, "upper_root_floor": 959375},
+        "minimum_deadline": {"a": 15, "endpoint": 4881626, "lower_root_floor": 1779, "prefix_numerator": 40098583, "strictly_contains_original_integer": true, "upper_root_floor": 960384}
+      },
+      "unique20bit_address": 713467
+    }
+  ],
+  "row": [10456, 6597],
+  "script_sha256": "5cfad44474cef1193600c04b868732b7853439f20d1aad2bfbe68e3e4b009b4e",
+  "source_sha256": "691d992cc6c8ccd03bdbb5af83b45fc4899123e8ad38a3411dfb24f7650fc355",
+  "status": "PASS_FIXED_SAVED_HULL_COMPARISON"
+}
