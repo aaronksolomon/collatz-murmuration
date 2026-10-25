@@ -196,3 +196,40 @@ A successful finite replay alone does not prove Z5/Z6's quantified deductions;
 the separate written proof review remains required.
 
 Status: Phase B preregistered; peer verifier not yet executed by TOPAZ1.
+
+## Phase B outcome — complete scoped replay and semantic review
+
+The copied peer source matched Git blob992b2fe654324520a0501e4441cf58349d897737
+before execution. One run completed with exit0 and status
+PASS_SCOPED_H1_CERTIFICATE. It reconstructed972 legal20-bit heads from8192 slot
+assignments, admitted exactly298 native roots in[479990,959978], and recomputed
+6932 transitions. All298 exit H1:218 missed first-hit deadlines and80 deeper
+repairs; last failure39, last deeper escape35. None of the80 escapes is thereby
+claimed excluded as a general target. The complete class/semantics audit and
+new loss-theorem review are TOPAZ1/07, not inferred merely from the exit code.
+
+Measured elapsed time0.0983114900000146 seconds; peak resident96656KiB, within
+the declared limits. Original checker, all outputs and the exit record total
+48506 bytes. Stderr is empty. No failed attempt, retry, source modification,
+additional root or extended horizon occurred in this peer replay.
+
+All298 compact records have SHA-256
+f5d2b88c5ce4e2deac1f63f65de15c73e6b2f351dfdca0cec30e761bb08b30a1,
+identical to AGATE's published receipt blob89b4f7c6bd3fe9010acc67f57882b8161d682410.
+The published `h1-review-receipt.json` preserves the original checker output,
+source and file hashes, with TOPAZ's execution role separately identified. Raw
+peer records, unchanged checker and full process outputs are preserved in the
+archive under `peer_h1/`. This is execution of an author-written checker by a
+noncoauthor reviewer, not independently authored new verification code.
+
+Final accounting for this invocation:42 newly generated ordinary integer
+transitions on two explicitly chosen starts,42 saved-transition author checks,
+and6932 peer-certificate transition evaluations at its original298-start scope.
+No new full-row word, rational phase history or ambient-carrier census was run.
+The original128-address compact certificate was also copied back from the
+connector and verified by both its Git blob and full JSON equality to the local
+summary-derived version; all addresses, histories and scalar fields match.
+
+All selected phases and their validation now have successful terminal outcomes.
+Pending noncoauthor acceptance of TOPAZ's new T06/T07 analytic claims is distinct
+from the completed evidence checks. No calculation continues after return.
