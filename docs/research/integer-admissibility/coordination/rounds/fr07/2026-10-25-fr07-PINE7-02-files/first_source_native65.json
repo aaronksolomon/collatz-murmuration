@@ -1,0 +1,1384 @@
+{
+  "counters": {
+    "canonical_floor_states_checked": 66,
+    "completed_odd_to_odd_edges": 31,
+    "even_inputs": 33,
+    "marked_sources": 1,
+    "numerical_floor_states_checked": 66,
+    "odd_inputs": 32,
+    "phase_candidates": 7,
+    "physical_states": 66,
+    "physical_transitions": 65,
+    "roots": 1,
+    "source_congruence_candidates": 1
+  },
+  "domain": {
+    "h": 0,
+    "maximum_phase_candidates": 12,
+    "n": 217976794617,
+    "open_phase_interval": [
+      33709842709,
+      57079296007
+    ],
+    "p0": 4096,
+    "phase_search_start": 30800,
+    "physical_horizon": 65,
+    "s0": 30000,
+    "u": 137528045312,
+    "x0": "9444732965739290427391",
+    "x0_definition": "2^73-1",
+    "z": 80448749305
+  },
+  "native65": {
+    "H_formula": "q+n*a-u*k",
+    "actual_odd_height_outcome": "FAIL",
+    "canonical_outcome": "FAIL",
+    "complete_packet": {
+      "E": 3,
+      "Q": 0,
+      "R": 2,
+      "derived_from_registered_trace_only": true,
+      "ell": 1,
+      "following_native_exponent": 1,
+      "image": "13587726928194205416679",
+      "image_mod4": 3,
+      "r": 1,
+      "word": [
+        1,
+        2
+      ]
+    },
+    "completed_all65_transitions_even_after_failure": true,
+    "first_H_lt0": {
+      "H": -109414256544,
+      "integer": "5441227806145152694021",
+      "odd_address": {
+        "height": -1,
+        "index": 30816,
+        "offset": 10,
+        "phase": 28113788768
+      },
+      "odd_count": 10,
+      "parity": 1,
+      "physical_time": 17
+    },
+    "first_five_bits": "11011",
+    "first_integer_lt_x0": {
+      "H": -109414256544,
+      "integer": "5441227806145152694021",
+      "odd_address": {
+        "height": -1,
+        "index": 30816,
+        "offset": 10,
+        "phase": 28113788768
+      },
+      "odd_count": 10,
+      "parity": 1,
+      "physical_time": 17
+    },
+    "first_negative_actual_odd_state_height": {
+      "H": -109414256544,
+      "integer": "5441227806145152694021",
+      "odd_address": {
+        "height": -1,
+        "index": 30816,
+        "offset": 10,
+        "phase": 28113788768
+      },
+      "odd_count": 10,
+      "parity": 1,
+      "physical_time": 17
+    },
+    "first_three_native_exponents": [
+      1,
+      2,
+      1
+    ],
+    "initial": {
+      "H": 48794567590,
+      "integer": "12077979491728182592603",
+      "odd_address": {
+        "height": 0,
+        "index": 30806,
+        "offset": 0,
+        "phase": 48794567590
+      },
+      "odd_count": 0,
+      "physical_time": 0
+    },
+    "input_parity_word": "11011101110101000100010100111011100010010010100100010001011100111",
+    "integer_encoding": "Numerical states and large residues are decimal strings",
+    "map": "odd:(3*v+1)/2; even:v/2",
+    "numerical_outcome": "FAIL",
+    "transitions": [
+      {
+        "H_after": 129243316895,
+        "H_before": 48794567590,
+        "input": "12077979491728182592603",
+        "input_odd_address": {
+          "height": 0,
+          "index": 30806,
+          "offset": 0,
+          "phase": 48794567590
+        },
+        "input_parity": 1,
+        "odd_count_after": 1,
+        "odd_count_before": 0,
+        "output": "18116969237592273888905",
+        "output_odd_address": {
+          "height": 0,
+          "index": 30807,
+          "offset": 1,
+          "phase": 129243316895
+        },
+        "output_parity": 1,
+        "step": 1
+      },
+      {
+        "H_after": 209692066200,
+        "H_before": 129243316895,
+        "input": "18116969237592273888905",
+        "input_odd_address": {
+          "height": 0,
+          "index": 30807,
+          "offset": 1,
+          "phase": 129243316895
+        },
+        "input_parity": 1,
+        "odd_count_after": 2,
+        "odd_count_before": 1,
+        "output": "27175453856388410833358",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 2
+      },
+      {
+        "H_after": 72164020888,
+        "H_before": 209692066200,
+        "input": "27175453856388410833358",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 2,
+        "odd_count_before": 2,
+        "output": "13587726928194205416679",
+        "output_odd_address": {
+          "height": 0,
+          "index": 30808,
+          "offset": 2,
+          "phase": 72164020888
+        },
+        "output_parity": 1,
+        "step": 3
+      },
+      {
+        "H_after": 152612770193,
+        "H_before": 72164020888,
+        "input": "13587726928194205416679",
+        "input_odd_address": {
+          "height": 0,
+          "index": 30808,
+          "offset": 2,
+          "phase": 72164020888
+        },
+        "input_parity": 1,
+        "odd_count_after": 3,
+        "odd_count_before": 2,
+        "output": "20381590392291308125019",
+        "output_odd_address": {
+          "height": 1,
+          "index": 30809,
+          "offset": 3,
+          "phase": 15084724881
+        },
+        "output_parity": 1,
+        "step": 4
+      },
+      {
+        "H_after": 233061519498,
+        "H_before": 152612770193,
+        "input": "20381590392291308125019",
+        "input_odd_address": {
+          "height": 1,
+          "index": 30809,
+          "offset": 3,
+          "phase": 15084724881
+        },
+        "input_parity": 1,
+        "odd_count_after": 4,
+        "odd_count_before": 3,
+        "output": "30572385588436962187529",
+        "output_odd_address": {
+          "height": 1,
+          "index": 30810,
+          "offset": 4,
+          "phase": 95533474186
+        },
+        "output_parity": 1,
+        "step": 5
+      },
+      {
+        "H_after": 313510268803,
+        "H_before": 233061519498,
+        "input": "30572385588436962187529",
+        "input_odd_address": {
+          "height": 1,
+          "index": 30810,
+          "offset": 4,
+          "phase": 95533474186
+        },
+        "input_parity": 1,
+        "odd_count_after": 5,
+        "odd_count_before": 4,
+        "output": "45858578382655443281294",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 6
+      },
+      {
+        "H_after": 175982223491,
+        "H_before": 313510268803,
+        "input": "45858578382655443281294",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 5,
+        "odd_count_before": 5,
+        "output": "22929289191327721640647",
+        "output_odd_address": {
+          "height": 1,
+          "index": 30811,
+          "offset": 5,
+          "phase": 38454178179
+        },
+        "output_parity": 1,
+        "step": 7
+      },
+      {
+        "H_after": 256430972796,
+        "H_before": 175982223491,
+        "input": "22929289191327721640647",
+        "input_odd_address": {
+          "height": 1,
+          "index": 30811,
+          "offset": 5,
+          "phase": 38454178179
+        },
+        "input_parity": 1,
+        "odd_count_after": 6,
+        "odd_count_before": 5,
+        "output": "34393933786991582460971",
+        "output_odd_address": {
+          "height": 1,
+          "index": 30812,
+          "offset": 6,
+          "phase": 118902927484
+        },
+        "output_parity": 1,
+        "step": 8
+      },
+      {
+        "H_after": 336879722101,
+        "H_before": 256430972796,
+        "input": "34393933786991582460971",
+        "input_odd_address": {
+          "height": 1,
+          "index": 30812,
+          "offset": 6,
+          "phase": 118902927484
+        },
+        "input_parity": 1,
+        "odd_count_after": 7,
+        "odd_count_before": 6,
+        "output": "51590900680487373691457",
+        "output_odd_address": {
+          "height": 2,
+          "index": 30813,
+          "offset": 7,
+          "phase": 61823631477
+        },
+        "output_parity": 1,
+        "step": 9
+      },
+      {
+        "H_after": 417328471406,
+        "H_before": 336879722101,
+        "input": "51590900680487373691457",
+        "input_odd_address": {
+          "height": 2,
+          "index": 30813,
+          "offset": 7,
+          "phase": 61823631477
+        },
+        "input_parity": 1,
+        "odd_count_after": 8,
+        "odd_count_before": 7,
+        "output": "77386351020731060537186",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 10
+      },
+      {
+        "H_after": 279800426094,
+        "H_before": 417328471406,
+        "input": "77386351020731060537186",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 8,
+        "odd_count_before": 8,
+        "output": "38693175510365530268593",
+        "output_odd_address": {
+          "height": 2,
+          "index": 30814,
+          "offset": 8,
+          "phase": 4744335470
+        },
+        "output_parity": 1,
+        "step": 11
+      },
+      {
+        "H_after": 360249175399,
+        "H_before": 279800426094,
+        "input": "38693175510365530268593",
+        "input_odd_address": {
+          "height": 2,
+          "index": 30814,
+          "offset": 8,
+          "phase": 4744335470
+        },
+        "input_parity": 1,
+        "odd_count_after": 9,
+        "odd_count_before": 8,
+        "output": "58039763265548295402890",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 12
+      },
+      {
+        "H_after": 222721130087,
+        "H_before": 360249175399,
+        "input": "58039763265548295402890",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 9,
+        "odd_count_before": 9,
+        "output": "29019881632774147701445",
+        "output_odd_address": {
+          "height": 1,
+          "index": 30815,
+          "offset": 9,
+          "phase": 85193084775
+        },
+        "output_parity": 1,
+        "step": 13
+      },
+      {
+        "H_after": 303169879392,
+        "H_before": 222721130087,
+        "input": "29019881632774147701445",
+        "input_odd_address": {
+          "height": 1,
+          "index": 30815,
+          "offset": 9,
+          "phase": 85193084775
+        },
+        "input_parity": 1,
+        "odd_count_after": 10,
+        "odd_count_before": 9,
+        "output": "43529822449161221552168",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 14
+      },
+      {
+        "H_after": 165641834080,
+        "H_before": 303169879392,
+        "input": "43529822449161221552168",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 10,
+        "odd_count_before": 10,
+        "output": "21764911224580610776084",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 15
+      },
+      {
+        "H_after": 28113788768,
+        "H_before": 165641834080,
+        "input": "21764911224580610776084",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 10,
+        "odd_count_before": 10,
+        "output": "10882455612290305388042",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 16
+      },
+      {
+        "H_after": -109414256544,
+        "H_before": 28113788768,
+        "input": "10882455612290305388042",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 10,
+        "odd_count_before": 10,
+        "output": "5441227806145152694021",
+        "output_odd_address": {
+          "height": -1,
+          "index": 30816,
+          "offset": 10,
+          "phase": 28113788768
+        },
+        "output_parity": 1,
+        "step": 17
+      },
+      {
+        "H_after": -28965507239,
+        "H_before": -109414256544,
+        "input": "5441227806145152694021",
+        "input_odd_address": {
+          "height": -1,
+          "index": 30816,
+          "offset": 10,
+          "phase": 28113788768
+        },
+        "input_parity": 1,
+        "odd_count_after": 11,
+        "odd_count_before": 10,
+        "output": "8161841709217729041032",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 18
+      },
+      {
+        "H_after": -166493552551,
+        "H_before": -28965507239,
+        "input": "8161841709217729041032",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 11,
+        "odd_count_before": 11,
+        "output": "4080920854608864520516",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 19
+      },
+      {
+        "H_after": -304021597863,
+        "H_before": -166493552551,
+        "input": "4080920854608864520516",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 11,
+        "odd_count_before": 11,
+        "output": "2040460427304432260258",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 20
+      },
+      {
+        "H_after": -441549643175,
+        "H_before": -304021597863,
+        "input": "2040460427304432260258",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 11,
+        "odd_count_before": 11,
+        "output": "1020230213652216130129",
+        "output_odd_address": {
+          "height": -4,
+          "index": 30817,
+          "offset": 11,
+          "phase": 108562538073
+        },
+        "output_parity": 1,
+        "step": 21
+      },
+      {
+        "H_after": -361100893870,
+        "H_before": -441549643175,
+        "input": "1020230213652216130129",
+        "input_odd_address": {
+          "height": -4,
+          "index": 30817,
+          "offset": 11,
+          "phase": 108562538073
+        },
+        "input_parity": 1,
+        "odd_count_after": 12,
+        "odd_count_before": 11,
+        "output": "1530345320478324195194",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 22
+      },
+      {
+        "H_after": -498628939182,
+        "H_before": -361100893870,
+        "input": "1530345320478324195194",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 12,
+        "odd_count_before": 12,
+        "output": "765172660239162097597",
+        "output_odd_address": {
+          "height": -4,
+          "index": 30818,
+          "offset": 12,
+          "phase": 51483242066
+        },
+        "output_parity": 1,
+        "step": 23
+      },
+      {
+        "H_after": -418180189877,
+        "H_before": -498628939182,
+        "input": "765172660239162097597",
+        "input_odd_address": {
+          "height": -4,
+          "index": 30818,
+          "offset": 12,
+          "phase": 51483242066
+        },
+        "input_parity": 1,
+        "odd_count_after": 13,
+        "odd_count_before": 12,
+        "output": "1147758990358743146396",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 24
+      },
+      {
+        "H_after": -555708235189,
+        "H_before": -418180189877,
+        "input": "1147758990358743146396",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 13,
+        "odd_count_before": 13,
+        "output": "573879495179371573198",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 25
+      },
+      {
+        "H_after": -693236280501,
+        "H_before": -555708235189,
+        "input": "573879495179371573198",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 13,
+        "odd_count_before": 13,
+        "output": "286939747589685786599",
+        "output_odd_address": {
+          "height": -6,
+          "index": 30819,
+          "offset": 13,
+          "phase": 131931991371
+        },
+        "output_parity": 1,
+        "step": 26
+      },
+      {
+        "H_after": -612787531196,
+        "H_before": -693236280501,
+        "input": "286939747589685786599",
+        "input_odd_address": {
+          "height": -6,
+          "index": 30819,
+          "offset": 13,
+          "phase": 131931991371
+        },
+        "input_parity": 1,
+        "odd_count_after": 14,
+        "odd_count_before": 13,
+        "output": "430409621384528679899",
+        "output_odd_address": {
+          "height": -5,
+          "index": 30820,
+          "offset": 14,
+          "phase": 74852695364
+        },
+        "output_parity": 1,
+        "step": 27
+      },
+      {
+        "H_after": -532338781891,
+        "H_before": -612787531196,
+        "input": "430409621384528679899",
+        "input_odd_address": {
+          "height": -5,
+          "index": 30820,
+          "offset": 14,
+          "phase": 74852695364
+        },
+        "input_parity": 1,
+        "odd_count_after": 15,
+        "odd_count_before": 14,
+        "output": "645614432076793019849",
+        "output_odd_address": {
+          "height": -4,
+          "index": 30821,
+          "offset": 15,
+          "phase": 17773399357
+        },
+        "output_parity": 1,
+        "step": 28
+      },
+      {
+        "H_after": -451890032586,
+        "H_before": -532338781891,
+        "input": "645614432076793019849",
+        "input_odd_address": {
+          "height": -4,
+          "index": 30821,
+          "offset": 15,
+          "phase": 17773399357
+        },
+        "input_parity": 1,
+        "odd_count_after": 16,
+        "odd_count_before": 15,
+        "output": "968421648115189529774",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 29
+      },
+      {
+        "H_after": -589418077898,
+        "H_before": -451890032586,
+        "input": "968421648115189529774",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 16,
+        "odd_count_before": 16,
+        "output": "484210824057594764887",
+        "output_odd_address": {
+          "height": -5,
+          "index": 30822,
+          "offset": 16,
+          "phase": 98222148662
+        },
+        "output_parity": 1,
+        "step": 30
+      },
+      {
+        "H_after": -508969328593,
+        "H_before": -589418077898,
+        "input": "484210824057594764887",
+        "input_odd_address": {
+          "height": -5,
+          "index": 30822,
+          "offset": 16,
+          "phase": 98222148662
+        },
+        "input_parity": 1,
+        "odd_count_after": 17,
+        "odd_count_before": 16,
+        "output": "726316236086392147331",
+        "output_odd_address": {
+          "height": -4,
+          "index": 30823,
+          "offset": 17,
+          "phase": 41142852655
+        },
+        "output_parity": 1,
+        "step": 31
+      },
+      {
+        "H_after": -428520579288,
+        "H_before": -508969328593,
+        "input": "726316236086392147331",
+        "input_odd_address": {
+          "height": -4,
+          "index": 30823,
+          "offset": 17,
+          "phase": 41142852655
+        },
+        "input_parity": 1,
+        "odd_count_after": 18,
+        "odd_count_before": 17,
+        "output": "1089474354129588220997",
+        "output_odd_address": {
+          "height": -4,
+          "index": 30824,
+          "offset": 18,
+          "phase": 121591601960
+        },
+        "output_parity": 1,
+        "step": 32
+      },
+      {
+        "H_after": -348071829983,
+        "H_before": -428520579288,
+        "input": "1089474354129588220997",
+        "input_odd_address": {
+          "height": -4,
+          "index": 30824,
+          "offset": 18,
+          "phase": 121591601960
+        },
+        "input_parity": 1,
+        "odd_count_after": 19,
+        "odd_count_before": 18,
+        "output": "1634211531194382331496",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 33
+      },
+      {
+        "H_after": -485599875295,
+        "H_before": -348071829983,
+        "input": "1634211531194382331496",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 19,
+        "odd_count_before": 19,
+        "output": "817105765597191165748",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 34
+      },
+      {
+        "H_after": -623127920607,
+        "H_before": -485599875295,
+        "input": "817105765597191165748",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 19,
+        "odd_count_before": 19,
+        "output": "408552882798595582874",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 35
+      },
+      {
+        "H_after": -760655965919,
+        "H_before": -623127920607,
+        "input": "408552882798595582874",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 19,
+        "odd_count_before": 19,
+        "output": "204276441399297791437",
+        "output_odd_address": {
+          "height": -6,
+          "index": 30825,
+          "offset": 19,
+          "phase": 64512305953
+        },
+        "output_parity": 1,
+        "step": 36
+      },
+      {
+        "H_after": -680207216614,
+        "H_before": -760655965919,
+        "input": "204276441399297791437",
+        "input_odd_address": {
+          "height": -6,
+          "index": 30825,
+          "offset": 19,
+          "phase": 64512305953
+        },
+        "input_parity": 1,
+        "odd_count_after": 20,
+        "odd_count_before": 19,
+        "output": "306414662098946687156",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 37
+      },
+      {
+        "H_after": -817735261926,
+        "H_before": -680207216614,
+        "input": "306414662098946687156",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 20,
+        "odd_count_before": 20,
+        "output": "153207331049473343578",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 38
+      },
+      {
+        "H_after": -955263307238,
+        "H_before": -817735261926,
+        "input": "153207331049473343578",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 20,
+        "odd_count_before": 20,
+        "output": "76603665524736671789",
+        "output_odd_address": {
+          "height": -7,
+          "index": 30826,
+          "offset": 20,
+          "phase": 7433009946
+        },
+        "output_parity": 1,
+        "step": 39
+      },
+      {
+        "H_after": -874814557933,
+        "H_before": -955263307238,
+        "input": "76603665524736671789",
+        "input_odd_address": {
+          "height": -7,
+          "index": 30826,
+          "offset": 20,
+          "phase": 7433009946
+        },
+        "input_parity": 1,
+        "odd_count_after": 21,
+        "odd_count_before": 20,
+        "output": "114905498287105007684",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 40
+      },
+      {
+        "H_after": -1012342603245,
+        "H_before": -874814557933,
+        "input": "114905498287105007684",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 21,
+        "odd_count_before": 21,
+        "output": "57452749143552503842",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 41
+      },
+      {
+        "H_after": -1149870648557,
+        "H_before": -1012342603245,
+        "input": "57452749143552503842",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 21,
+        "odd_count_before": 21,
+        "output": "28726374571776251921",
+        "output_odd_address": {
+          "height": -9,
+          "index": 30827,
+          "offset": 21,
+          "phase": 87881759251
+        },
+        "output_parity": 1,
+        "step": 42
+      },
+      {
+        "H_after": -1069421899252,
+        "H_before": -1149870648557,
+        "input": "28726374571776251921",
+        "input_odd_address": {
+          "height": -9,
+          "index": 30827,
+          "offset": 21,
+          "phase": 87881759251
+        },
+        "input_parity": 1,
+        "odd_count_after": 22,
+        "odd_count_before": 21,
+        "output": "43089561857664377882",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 43
+      },
+      {
+        "H_after": -1206949944564,
+        "H_before": -1069421899252,
+        "input": "43089561857664377882",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 22,
+        "odd_count_before": 22,
+        "output": "21544780928832188941",
+        "output_odd_address": {
+          "height": -9,
+          "index": 30828,
+          "offset": 22,
+          "phase": 30802463244
+        },
+        "output_parity": 1,
+        "step": 44
+      },
+      {
+        "H_after": -1126501195259,
+        "H_before": -1206949944564,
+        "input": "21544780928832188941",
+        "input_odd_address": {
+          "height": -9,
+          "index": 30828,
+          "offset": 22,
+          "phase": 30802463244
+        },
+        "input_parity": 1,
+        "odd_count_after": 23,
+        "odd_count_before": 22,
+        "output": "32317171393248283412",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 45
+      },
+      {
+        "H_after": -1264029240571,
+        "H_before": -1126501195259,
+        "input": "32317171393248283412",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 23,
+        "odd_count_before": 23,
+        "output": "16158585696624141706",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 46
+      },
+      {
+        "H_after": -1401557285883,
+        "H_before": -1264029240571,
+        "input": "16158585696624141706",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 23,
+        "odd_count_before": 23,
+        "output": "8079292848312070853",
+        "output_odd_address": {
+          "height": -11,
+          "index": 30829,
+          "offset": 23,
+          "phase": 111251212549
+        },
+        "output_parity": 1,
+        "step": 47
+      },
+      {
+        "H_after": -1321108536578,
+        "H_before": -1401557285883,
+        "input": "8079292848312070853",
+        "input_odd_address": {
+          "height": -11,
+          "index": 30829,
+          "offset": 23,
+          "phase": 111251212549
+        },
+        "input_parity": 1,
+        "odd_count_after": 24,
+        "odd_count_before": 23,
+        "output": "12118939272468106280",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 48
+      },
+      {
+        "H_after": -1458636581890,
+        "H_before": -1321108536578,
+        "input": "12118939272468106280",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 24,
+        "odd_count_before": 24,
+        "output": "6059469636234053140",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 49
+      },
+      {
+        "H_after": -1596164627202,
+        "H_before": -1458636581890,
+        "input": "6059469636234053140",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 24,
+        "odd_count_before": 24,
+        "output": "3029734818117026570",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 50
+      },
+      {
+        "H_after": -1733692672514,
+        "H_before": -1596164627202,
+        "input": "3029734818117026570",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 24,
+        "odd_count_before": 24,
+        "output": "1514867409058513285",
+        "output_odd_address": {
+          "height": -13,
+          "index": 30830,
+          "offset": 24,
+          "phase": 54171916542
+        },
+        "output_parity": 1,
+        "step": 51
+      },
+      {
+        "H_after": -1653243923209,
+        "H_before": -1733692672514,
+        "input": "1514867409058513285",
+        "input_odd_address": {
+          "height": -13,
+          "index": 30830,
+          "offset": 24,
+          "phase": 54171916542
+        },
+        "input_parity": 1,
+        "odd_count_after": 25,
+        "odd_count_before": 24,
+        "output": "2272301113587769928",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 52
+      },
+      {
+        "H_after": -1790771968521,
+        "H_before": -1653243923209,
+        "input": "2272301113587769928",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 25,
+        "odd_count_before": 25,
+        "output": "1136150556793884964",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 53
+      },
+      {
+        "H_after": -1928300013833,
+        "H_before": -1790771968521,
+        "input": "1136150556793884964",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 25,
+        "odd_count_before": 25,
+        "output": "568075278396942482",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 54
+      },
+      {
+        "H_after": -2065828059145,
+        "H_before": -1928300013833,
+        "input": "568075278396942482",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 25,
+        "odd_count_before": 25,
+        "output": "284037639198471241",
+        "output_odd_address": {
+          "height": -16,
+          "index": 30831,
+          "offset": 25,
+          "phase": 134620665847
+        },
+        "output_parity": 1,
+        "step": 55
+      },
+      {
+        "H_after": -1985379309840,
+        "H_before": -2065828059145,
+        "input": "284037639198471241",
+        "input_odd_address": {
+          "height": -16,
+          "index": 30831,
+          "offset": 25,
+          "phase": 134620665847
+        },
+        "input_parity": 1,
+        "odd_count_after": 26,
+        "odd_count_before": 25,
+        "output": "426056458797706862",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 56
+      },
+      {
+        "H_after": -2122907355152,
+        "H_before": -1985379309840,
+        "input": "426056458797706862",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 26,
+        "odd_count_before": 26,
+        "output": "213028229398853431",
+        "output_odd_address": {
+          "height": -16,
+          "index": 30832,
+          "offset": 26,
+          "phase": 77541369840
+        },
+        "output_parity": 1,
+        "step": 57
+      },
+      {
+        "H_after": -2042458605847,
+        "H_before": -2122907355152,
+        "input": "213028229398853431",
+        "input_odd_address": {
+          "height": -16,
+          "index": 30832,
+          "offset": 26,
+          "phase": 77541369840
+        },
+        "input_parity": 1,
+        "odd_count_after": 27,
+        "odd_count_before": 26,
+        "output": "319542344098280147",
+        "output_odd_address": {
+          "height": -15,
+          "index": 30833,
+          "offset": 27,
+          "phase": 20462073833
+        },
+        "output_parity": 1,
+        "step": 58
+      },
+      {
+        "H_after": -1962009856542,
+        "H_before": -2042458605847,
+        "input": "319542344098280147",
+        "input_odd_address": {
+          "height": -15,
+          "index": 30833,
+          "offset": 27,
+          "phase": 20462073833
+        },
+        "input_parity": 1,
+        "odd_count_after": 28,
+        "odd_count_before": 27,
+        "output": "479313516147420221",
+        "output_odd_address": {
+          "height": -15,
+          "index": 30834,
+          "offset": 28,
+          "phase": 100910823138
+        },
+        "output_parity": 1,
+        "step": 59
+      },
+      {
+        "H_after": -1881561107237,
+        "H_before": -1962009856542,
+        "input": "479313516147420221",
+        "input_odd_address": {
+          "height": -15,
+          "index": 30834,
+          "offset": 28,
+          "phase": 100910823138
+        },
+        "input_parity": 1,
+        "odd_count_after": 29,
+        "odd_count_before": 28,
+        "output": "718970274221130332",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 60
+      },
+      {
+        "H_after": -2019089152549,
+        "H_before": -1881561107237,
+        "input": "718970274221130332",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 29,
+        "odd_count_before": 29,
+        "output": "359485137110565166",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 61
+      },
+      {
+        "H_after": -2156617197861,
+        "H_before": -2019089152549,
+        "input": "359485137110565166",
+        "input_odd_address": null,
+        "input_parity": 0,
+        "odd_count_after": 29,
+        "odd_count_before": 29,
+        "output": "179742568555282583",
+        "output_odd_address": {
+          "height": -16,
+          "index": 30835,
+          "offset": 29,
+          "phase": 43831527131
+        },
+        "output_parity": 1,
+        "step": 62
+      },
+      {
+        "H_after": -2076168448556,
+        "H_before": -2156617197861,
+        "input": "179742568555282583",
+        "input_odd_address": {
+          "height": -16,
+          "index": 30835,
+          "offset": 29,
+          "phase": 43831527131
+        },
+        "input_parity": 1,
+        "odd_count_after": 30,
+        "odd_count_before": 29,
+        "output": "269613852832923875",
+        "output_odd_address": {
+          "height": -16,
+          "index": 30836,
+          "offset": 30,
+          "phase": 124280276436
+        },
+        "output_parity": 1,
+        "step": 63
+      },
+      {
+        "H_after": -1995719699251,
+        "H_before": -2076168448556,
+        "input": "269613852832923875",
+        "input_odd_address": {
+          "height": -16,
+          "index": 30836,
+          "offset": 30,
+          "phase": 124280276436
+        },
+        "input_parity": 1,
+        "odd_count_after": 31,
+        "odd_count_before": 30,
+        "output": "404420779249385813",
+        "output_odd_address": {
+          "height": -15,
+          "index": 30837,
+          "offset": 31,
+          "phase": 67200980429
+        },
+        "output_parity": 1,
+        "step": 64
+      },
+      {
+        "H_after": -1915270949946,
+        "H_before": -1995719699251,
+        "input": "404420779249385813",
+        "input_odd_address": {
+          "height": -15,
+          "index": 30837,
+          "offset": 31,
+          "phase": 67200980429
+        },
+        "input_parity": 1,
+        "odd_count_after": 32,
+        "odd_count_before": 31,
+        "output": "606631168874078720",
+        "output_odd_address": null,
+        "output_parity": 0,
+        "step": 65
+      }
+    ]
+  },
+  "outcome": "FAIL",
+  "phase_selection": {
+    "A_denominator_binary_exponent": 48826,
+    "least_index_verified": true,
+    "mechanical_U": 18020,
+    "q": 48794567590,
+    "s1": 30806,
+    "trials": [
+      {
+        "in_open_I": false,
+        "index": 30800,
+        "phase": 116214253008
+      },
+      {
+        "in_open_I": false,
+        "index": 30801,
+        "phase": 59134957001
+      },
+      {
+        "in_open_I": false,
+        "index": 30802,
+        "phase": 2055660994
+      },
+      {
+        "in_open_I": false,
+        "index": 30803,
+        "phase": 82504410299
+      },
+      {
+        "in_open_I": false,
+        "index": 30804,
+        "phase": 25425114292
+      },
+      {
+        "in_open_I": false,
+        "index": 30805,
+        "phase": 105873863597
+      },
+      {
+        "in_open_I": true,
+        "index": 30806,
+        "phase": 48794567590
+      }
+    ]
+  },
+  "provenance": {
+    "Lambda_constructed": false,
+    "RLIMIT_AS_soft_hard_bytes": [
+      268435456,
+      268435456
+    ],
+    "end_timestamp_scope": "After arithmetic, before JSON serialization/write",
+    "evidence_byte_limit": 204800,
+    "floating_point_arithmetic": false,
+    "network_access": false,
+    "peak_RSS": {
+      "raw": 11136,
+      "unit": "KiB"
+    },
+    "platform": "linux",
+    "python_version": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "script_filename": "first_source_native65.py",
+    "script_sha256": "012aba4cf71af2457b449fed317960f79cc7c4c5e70abb5767298bd84b0488c0",
+    "section13_sha256": "4c893b48c69b92f886ee9540f09ab42f17a312c0c11815b8114389fb5960bbfa",
+    "third_party_dependencies": [],
+    "utc_end": "2026-10-25T23:57:32.845994+00:00",
+    "utc_start": "2026-10-25T23:57:32.838931+00:00",
+    "work_filename": "2026-10-25-fr07-PINE7-02-work.md",
+    "work_sha256": "a9af09d086c20e29618b09f00be6de6755d8841040773361f76541da4455b6fa"
+  },
+  "schema": "fr07.pine7.first_source_native65.v1",
+  "scope": "One fixed first marked source; no original matching capacity conclusion",
+  "source_selection": {
+    "A": {
+      "closed_interval": true,
+      "decimal_places": 18,
+      "denominator": "1000000000000000000",
+      "lower": "1.278805820719439862",
+      "reduced_denominator_bits": 48827,
+      "reduced_numerator_bits": 48827,
+      "scaled_lower_numerator": "1278805820719439862",
+      "scaled_upper_numerator": "1278805820719439863",
+      "upper": "1.278805820719439863"
+    },
+    "A_definition": "3^s1/2^(s1+floor(s1*z/u))",
+    "P": {
+      "closed_interval": true,
+      "decimal_places": 18,
+      "denominator": "1000000000000000000",
+      "lower": "4119.542326518976287104",
+      "reduced_denominator_bits": 48827,
+      "reduced_numerator_bits": 48839,
+      "scaled_lower_numerator": "4119542326518976287104",
+      "scaled_upper_numerator": "4119542326518976287105",
+      "upper": "4119.542326518976287105"
+    },
+    "P_definition": "X/A-x0",
+    "X": "12077979491728182592603",
+    "X_mod2_to65": "13808867522135835739",
+    "X_mod3": 1,
+    "X_mod32": 27,
+    "X_mod524288": 377947,
+    "old_Q11_356891_mod524288": false,
+    "previous_admissible_X": "12077979491728182592571",
+    "previous_at_or_below_threshold_and_X_strictly_above_verified": true,
+    "strict4100_lt_P_lt4164_verified": true,
+    "threshold_floor": "12077979491728182592578"
+  }
+}
