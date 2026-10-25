@@ -2,7 +2,8 @@
 
 Owner: ELM7; date2026-10-25 America/Los_Angeles.
 Parent: [ELM7/02](../2026-10-25-fr07-ELM7-02-work.md).
-Status: **preregistered, not yet executed**.
+Status: **completed; independently reproduced singleton rejection.**
+R1 is retained below as the preregistration; final outcome is in R2.1–2.
 Standing authority: FR07 AGENTS and the explicit2026-10-25 resume. This is
 one bounded local diagnostic, not a root/word/row census, paid/external job,
 installation, Lean/Lake check or automatic panel expansion.
@@ -136,3 +137,80 @@ published result. Author rereads are not independent review.
 ## R2 — outcome
 
 Pending execution after verified publication of R1.
+
+
+### R2.1 — completed exact runs and independent reconciliation
+
+**Final scientific outcome: REJECTED_SINGLETON, independently reproduced.**
+R1 was published at commitdeadb57cd1794a867f52040c625f72d86d4867b3,
+Git blob2faf812cd8f0f2dff947aaf261d9b2b9b42de2c3, and read back before
+either scientific execution. Producer source was published in
+commit010dcdafc0f9514de7f15b5244cfe59c88ba6314 before its run.
+The independent checker was authored from the preregistration before reading
+producer source or evidence. Its publication followed execution.
+
+Each program ran ONCE on the declared singleton, with exit0 and no model
+control failure, numerical retry, interrupted scientific run or domain change.
+Both reconstructed:
+    x=9444732965739290427391
+    (s1,X1)=(30802,9543094907044489949723)
+    (s2,X2)=(31604,10515042665378095910491)
+    a=30804, b=31550, g=746, E=1111, Lb=71
+    Y=10735981770425051193439
+    Z=33034870113107658775974138434773892252409409
+
+First failures, counted from Y: canonical height/root floor9; residual
+minimum16; accumulated endpoint price19; remaining exponent budget374.
+At depth9 the state is6448862585060921711441<x and height is-1.
+Both source centers pass the Q4 residues (27 and91 modulo128). At depth746
+the native state is1 and cumulative exponent1484, not the prescribed Z/E.
+All747 state boundaries are retained in each implementation.
+
+Producer elapsed0.380seconds; checker elapsed3.514seconds, peak resident
+12,288KiB and844,766 scientific output bytes. Each stayed within30seconds,
+256MiB and2MiB. The largest FORWARD CONNECTOR state is76bits. Over all
+native input controls the maximum is145bits (incoming ancestor); the head
+maximum is94bits and packet maximum74bits. All are below4096bits.
+Each run performed35 head,4 packet,54 backward and746 connector edges.
+
+No scientific execution was repeated for the comparison. Reconciliation of
+saved artifacts confirmed all747 rows on six scalar fields, four unconditional
+flags and all374 valid-budget residual flags, plus all54 incoming records,
+sources, endpoints, first failures and displayed price inequalities.
+After exponent-budget failure, producer false and checker null encode that the
+residual test was not evaluated; these373 sentinel differences are documented.
+A first saved-summary comparison used a wrong field name and raised KeyError.
+Its log is preserved; fixing that schema mapping did not replay an orbit.
+
+The independent mathematical/result receipt is
+[independent_review.md](independent_review.md), Git blob
+02d24a27683215b4ffa5493cefd5eae425454edb, SHA-256
+1c310bc7e694f94e3bc79a06edd5750967d3f56be2fe9d7c64f851e86221e6a7.
+It records ACCEPT at the singleton scope, the precise state-size clarification,
+all checker artifacts and their hashes. The parent work separately records
+the nonauthor Q11 and short-run/preselection reviews.
+
+### R2.2 — producer evidence hashes
+
+| Artifact | Bytes | SHA-256 |
+| --- | ---: | --- |
+| connector_probe.py | 8584 | 5dcdde20c6c355f0d683b4ebeb14903cdd1d5a583ce916710641b0b80f528bb3 |
+| producer/inputs.json | 10749 | 0453903bdf5dd9e1cfeb3171600e4d6cda30c131b35846019034f79d4769f9eb |
+| producer/native_rows.jsonl | 175554 | 582e9a1c688a6b3d42c7899a56fa56cd452c1bd92324136b63054e70c6ab6c13 |
+| producer/summary.json | 2459 | 3d3f9295cddd25d0ab0ecf8e05381b71aeba7e833fc3eee9afad98784a4700c5 |
+| producer/checkpoint.json | 371 | cefc9fd64c1c3e87a2df6129b81d32b34757e7ce1cfef11d40e01def3c20fb55 |
+| producer_launch.log | 155 | 36e62858d6c49fed57fbfa6d6b4ea4bd1bb54e2fc67e9ced686efed011db0531 |
+
+The checker source has SHA-256
+624b7ca9ed0ac31d813f717b5eadbcbe355d2c3c4e5d4a05cb56e7bf335b9fd5;
+its summary has SHA-256
+ed7222c92143feee01f25c72bb704e83193e9c95430bbee81fa8e6a6b7039163.
+Its complete13-artifact inventory, including the comparison log and
+reconciliation JSON, totals873009bytes before the9847-byte review receipt.
+All are preserved alongside the producer. Draft mathematical source notes
+are superseded by the complete parent proof entries; they are not numerical
+evidence files.
+
+R1 is closed. No numerical process remains active. Its isolated failure
+does not authorize an automatic root/source/depth/word expansion; a different
+useful experiment requires its own precise question and preregistration.
