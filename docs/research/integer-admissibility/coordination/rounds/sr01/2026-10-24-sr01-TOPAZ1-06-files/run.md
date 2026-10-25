@@ -154,3 +154,45 @@ That was not a failed scientific run or a reason to regenerate evidence.
 
 All selected executions are complete. Later distributed-repair bounds and peer
 semantic reviews are analytic/source work only and do not add a hidden run.
+
+## Phase B — Explicit peer H1 certificate replay, preregistered
+
+A material checkpoint revealed the lead's completed Z4 certificate and dependent
+new Z5/Z6 theorem in AGATE1/05, blob a72e10ef2f80fb49cb43e49150abf904c1785c82.
+Unlike the earlier source-only review, its finite premise needs an explicit
+bounded validation disposition. Reuse the lead's self-contained verifier rather
+than reimplement a root census. This is a newly declared validation run, not
+covered by the earlier terminal outcomes.
+
+Read-only input: AGATE1/05-files/verify_h1.py, Git blob
+992b2fe654324520a0501e4441cf58349d897737. Copy those exact bytes locally, verify
+the Git blob before execution, and make no changes to the peer source. The
+verifier author remains AGATE1. Execution by TOPAZ1 is a noncoauthor replay,
+not a third independently authored implementation or acceptance of TOPAZ's own
+new two-head theorem.
+
+Command from a fresh local evidence subdirectory:
+
+```bash
+python -u verify_h1.py --output topaz-h1-replay.json --records topaz-h1-records.jsonl
+```
+
+Limits: one execution;30-second process limit,256MiB peak resident memory,
+standard library, no installation. Exact original domain:6597 first-hit caps
+and weighted numerator terms,8192 first14-slot assignments,972 legal20-bit
+words,298 admitted native roots in[479990,959978]. Recompute only their original
+failure predicates through at most64 steps, expected6932 total transitions.
+No ambient minimum-carrier loop, additional root, full10456-bit word or new row.
+Preserve complete stdout/stderr, all298 first-failure records and the receipt;
+<=200KB total. The known source uses exclusive output creation.
+
+ACCEPT branch: exact replay confirms the declared class coverage counts,
+218 missed deadlines and80 deeper repairs, maximum failure39 and maximum deeper
+escape35. Semantically audit which exits exclude the target and which only
+leave H1 before accepting dependent Z5/Z6.
+INVALID/MISMATCH: preserve output and stop only the affected certificate uptake;
+no producer rerun, input change or family/horizon expansion follows automatically.
+A successful finite replay alone does not prove Z5/Z6's quantified deductions;
+the separate written proof review remains required.
+
+Status: Phase B preregistered; peer verifier not yet executed by TOPAZ1.
