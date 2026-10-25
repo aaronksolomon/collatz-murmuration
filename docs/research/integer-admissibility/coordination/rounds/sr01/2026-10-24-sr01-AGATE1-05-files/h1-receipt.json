@@ -1,0 +1,61 @@
+{
+  "status": "PASS_SCOPED_H1_CERTIFICATE",
+  "author": "AGATE1",
+  "independent_noncoauthor_review": false,
+  "scope": "Height-one full-period-first-hit language only; not all c=m words or all target cycles",
+  "row": {"n": 10456, "u": 6597},
+  "integer_interval": [479990, 959978],
+  "native_residues_mod12": [7, 11],
+  "seed_depth": 20,
+  "preregistered_maximum_boundary": 64,
+  "producer_prefix_nodes": 2481,
+  "alternate_slot_assignments": 8192,
+  "legal_depth20_heads": 972,
+  "admitted_native_roots": 298,
+  "producer_transitions_after_seed": 972,
+  "validation_transitions_including_seed": 6932,
+  "first_failure_counts": {
+    "missed_first_hit_deadline": 218,
+    "advance_at_least_two": 80
+  },
+  "first_failure_boundary_histogram": {
+    "21": 147, "23": 36, "24": 58, "26": 17, "27": 17,
+    "29": 11, "31": 3, "32": 2, "34": 1, "35": 5, "39": 1
+  },
+  "maximum_first_failure_boundary": 39,
+  "maximum_deeper_advance_boundary": 35,
+  "last_witness": {
+    "m": 730343, "source_position": 38, "boundary": 39,
+    "odds_before": 24, "source": 750412, "endpoint": 375206,
+    "bit": 0, "reason": "missed_first_hit_deadline"
+  },
+  "local_H1_survivors": [],
+  "interpretation": "80 roots escape H1 through deeper repairs; they are not thereby excluded as target minima. The 218 deadline failures occur before any permitted target first crossing. No blanket boundary35 depth claim is made below the tested root interval.",
+  "exact_root_formula": "F_u=sum(3^(u-1-t)*2^floor(t*log2(3))); D=2^n-3^u; ceil(F_u/(2D))=479990; floor(F_u/D)=959978",
+  "rational_family": {
+    "independent_exchange_indices": 3858,
+    "forced_index6_subcube_dimension": 3857,
+    "enumerated_full_words": 0,
+    "new_rational_trajectories": 0
+  },
+  "replay_script": "verify_h1.py",
+  "replay_script_git_blob": "992b2fe654324520a0501e4441cf58349d897737",
+  "compact_witness_records_sha256": "f5d2b88c5ce4e2deac1f63f65de15c73e6b2f351dfdca0cec30e761bb08b30a1",
+  "full_producer_records_sha256": "c435c81de8b111142e5198ccea0b429e85c777c558a37391e758699a543b4864",
+  "producer_source_sha256": "a0d9789c03da77a9272496cdfbee2e01288330deeaadf03d5a23d2851a4b1dc9",
+  "alternate_validator_sha256": "41097f7f1b12f25afeac77b1d44c46efbb25d88133ab36c3691f8faa0ffa1cfa",
+  "resource_failures_preserved": [
+    "First producer flushed all298 records but failed whole-file hash allocation under an overly restrictive virtual-address-space limit; repaired streaming-hash run reproduced identical record bytes.",
+    "Initial self-contained packaging replay failed before numerical results because runtime reserved virtual space exceeded256MiB while resident use was about94MiB. Repaired replay measures peak resident memory, retains256MiB resident ceiling and30-second limit, and passed."
+  ],
+  "successful_public_replay_peak_resident_kib": 96692,
+  "actual_native_transition_accounting": {
+    "first_failed_producer": 972,
+    "repaired_producer": 972,
+    "alternate_author_validator": 6932,
+    "failed_public_packaging_replay": 0,
+    "repaired_public_packaging_replay": 6932,
+    "total_all_attempts": 15808,
+    "distinct_admitted_starts": 298
+  }
+}
