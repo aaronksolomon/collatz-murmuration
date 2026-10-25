@@ -1,0 +1,14 @@
+First saved-artifact reconciliation attempt (no native trajectory execution):
+All 747 shared row fields, four unconditional flags, gated residual flags,
+54 incoming records, two source centers, prescribed gap and terminal values
+had passed their comparisons. The subsequent first-failure summary mapping
+used the row key canonical_height, while that summary uses height.
+
+Preserved terminal error:
+Traceback (most recent call last):
+  File "<stdin>", line 46, in <module>
+KeyError: 'canonical_height'
+
+This is a document-schema mapping error, not a numerical disagreement.
+The correction uses height for first-failure summaries. Neither producer nor
+checker is rerun; only the saved-artifact comparison is completed.
