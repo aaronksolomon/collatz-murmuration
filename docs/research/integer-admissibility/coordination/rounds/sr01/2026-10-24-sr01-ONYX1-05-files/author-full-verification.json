@@ -1,0 +1,26 @@
+{
+  "status": "PASS_AUTHOR_VERIFICATION",
+  "scope": "220 attained local head-pair witnesses and10780 scalar cells; not cyclic realization",
+  "independent_noncoauthor_review": false,
+  "new_trajectories": 0,
+  "witnesses": 220,
+  "scalar_cells": 10780,
+  "verified_saved_transitions": 7296,
+  "full_evidence": true,
+  "tampered_transition_control_rejected": true,
+  "selected_exact_attachment_witnesses": 2,
+  "totals": {
+    "compatible_cells": 1590,
+    "coarse_nonempty_cells": 1520,
+    "joint_nonempty_cells": 1340,
+    "coarse_labeled_population": 4818602,
+    "joint_labeled_population": 2376417,
+    "additional_whole_loss_active_cells": 0
+  },
+  "sha256": {
+    "probe.py": "c67fe3ad7b8944596ea7c07a58c2061e8149ad06b5f94ecfad7f7af19245f733",
+    "verify.py": "d69b69e46618c290e2263c5f87ee7ddb87aedacc1dbc52a06f95b5abef968bfc",
+    "local-witnesses.json": "4081a6e1c8c41566df1eea9844cf51399f863b9fc8496e24a38d84abde2818b5",
+    "examples.json": "9047ef3079498564e2d6d1cbbd47de943810d28d4dddc3a17d6d0d7edefcba4e"
+  }
+}
