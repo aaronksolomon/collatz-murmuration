@@ -1,0 +1,2 @@
+{"event": "start", "code_sha256": "624b7ca9ed0ac31d813f717b5eadbcbe355d2c3c4e5d4a05cb56e7bf335b9fd5", "prereg_blob": "2faf812cd8f0f2dff947aaf261d9b2b9b42de2c3", "root": 9444732965739290427391}
+{"event": "finish", "status": "complete", "outcome": "REJECTED_SINGLETON", "exit_code": 0, "elapsed_seconds": 3.5133146469997882, "evidence_bytes": 844766}
