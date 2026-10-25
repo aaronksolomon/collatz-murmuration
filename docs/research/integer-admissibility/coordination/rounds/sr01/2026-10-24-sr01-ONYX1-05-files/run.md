@@ -29,3 +29,40 @@ Command: python -u probe.py, in a fresh directory. Any necessary source repair p
 - Invalid formula/cap/domain: preserve failure, repair the affected inference before interpretation, and do not expand the panel to seek a positive result.
 
 No automatic new depth, additional starts, higher-residue optimization, full-carrier census, external jobs, installations or Lean/Lake execution follows any result. Fixed numerical gains are not the objective; the discriminator is the relation between simultaneous local admission and indexed integer joining.
+
+## Outcome A — complete declared comparison, author validation only
+
+The producer completed once with Python3.13.5 and reported0.089103837 seconds. Exact operation scope:39582 cap-weight terms,10780 scalar head-pair cells,7296 integer transitions on114 distinct starts (64 each), zero rational trajectories. The selected panel has53 paired cases and14 c=m controls. It is not a random sample or complete minimum carrier.
+
+There are1590 dyadically compatible cells,1520 nonempty cells after the original finite window, and1340 after the same-endpoint two-segment interval constraints. The corresponding labeled integer-pair counts are4818602 and2376417, respectively; these are not counts of distinct roots or cycles. All220 branch/gap labels retain a native local-head pair and attain their exact least two-head charge. The scalar whole-word loss adds zero further cell rejection. An analytic absorption explanation is recorded in the work successor entry, not merely inferred from this count.
+
+All53 sampled pairs fail the declared tests by20; all14 zero-root controls fail by42. The segment intervals give29 first failures earlier than the basic local minimum/coefficient/canonical-geometry tests. Premature indexed meeting gives zero additional early failure. These comparisons do not yet establish gains over the strongest full-cycle hulls; Phase B below addresses that exact missing comparison without new trajectories.
+
+The same-author alternate verifier imports no producer and uses alternative affine/CRT arithmetic. Its full-evidence mode passed all10780 scalar cells, all220 compact local witnesses, selection, all7296 saved transitions and first-failure predicates; a deliberately corrupted transition was rejected. It is not noncoauthor review. Default verification needs only the published source/compact certificate/examples and does not need the raw archive.
+
+Executed/saved SHA-256:
+- probe.py: c67fe3ad7b8944596ea7c07a58c2061e8149ad06b5f94ecfad7f7af19245f733
+- cells.json: 85e9367eeeb5033e0409653377017f76d7643aa380f6741c2cb0a1c39ccab0b4
+- evidence.json: 03565a33a5971a16c63439b92e573a8a1447da99a6a6106343eb131d0428cd69
+- summary.json: 34442d53111a288bc269333e26f75a2d647acde90ed451a43cb24d01f1b43152
+- local-witnesses.json: 4081a6e1c8c41566df1eea9844cf51399f863b9fc8496e24a38d84abde2818b5
+- verify.py: d69b69e46618c290e2263c5f87ee7ddb87aedacc1dbc52a06f95b5abef968bfc
+- examples.json: 9047ef3079498564e2d6d1cbbd47de943810d28d4dddc3a17d6d0d7edefcba4e
+
+The first published compact witness file had one transcription error in the head labels of the branch4/gap48 row: [8,2] instead of the checked [2,2]. The original Git blob2b6c96e5511a5017d3e7989d8b037e3c7b65f39a remains in history. Commit88a53c268075c46974752cfa0e8655c4806aac32 restored the exact originally validated local bytes, Git blob86254b8ed1b092965f8255d82e7a6a511e73126f. No executed code, raw evidence, count or mathematical assertion changed. Compact output formatting introduced no additional research run.
+
+Raw cells/evidence/summary and stdout are preserved in the downloadable execution bundle; the repository compact certificate and default verifier are sufficient for the220-label local-admission conclusion. The complete native sample/rejection review requires full-evidence mode with the raw files, or a fresh producer replay.
+
+## Phase B — stronger full-cycle baseline, preregistered before execution
+
+Question: which of the29 observed segment-interval timing gains survive comparison with the strongest available full-cycle hulls at BOTH actual saved roots? The selected two exact witnesses also test whether the minimum-only product cap already rejects them.
+
+Inputs are only the immutable Phase A evidence.json and parameters. No new integer start or transition, rational profile, head family, branch/gap label, horizon or row. For each existing53 paired cases and14 zero controls inspect saved boundaries0,...,64. Compare:
+1. canonical full-cycle formal hull at c, caps b_t=floor(n*t/u), required full numerator D*c;
+2. minimum-root complementary-suffix deadline hull at m, caps h_t=n-bit_length(3^(u-t)), with actual p_0=0, required full numerator D*m; retain its formal-only endpoint-attainment scope;
+3. the already recorded basic local tests and segment P/S intervals, using exactly the same observed states.
+Count earlier, equal and later first failures and preserve every sample's comparison. At c=m the canonical hull and one actual history suffice; never double-charge that root. This is saved-data interpretation, not expanded coverage.
+
+Compute at most13194 additional full-cap terms and8710 full-hull boundary checks. For the two fixed illustrative samples (14303,14311,branch0,k4) and (352027,352091,branch2,k8), perform at most8 exact minimum-only completion-product comparisons on their saved m/c prefixes. At m use x_k*(3m+1)^(u-a) >= 2^(n-k)*m^(u-a+1); at c use x_k*(3m+1)^(u-a) >= 2^(n-k)*c*m^(u-a). Both use the SAME hypothesized global minimum m. Record strict sides via bit lengths/hash or sign, no enormous decimal expansion. No other product/packing scan is selected.
+
+Command: python -u baseline_compare.py. Output: baseline-comparison.json and baseline.log, exclusive creation. Standard-library Python3, one CPU,30 seconds,512 MiB,128 KiB output; source may reuse the already checked read-only Fiber algebra, with the dependency pinned. Any surviving earlier rejection is a scoped stronger-baseline gain; complete absorption is a valuable null. Either outcome is retained without selecting deeper heads or additional roots. New analytic implications/absorption proofs need noncoauthor semantic review even if all saved arithmetic agrees.
