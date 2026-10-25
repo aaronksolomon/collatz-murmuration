@@ -1,0 +1,149 @@
+PINE7/02 -- independent noncoauthor review of Sections 1--8
+Review date: 2026-10-25 UTC
+
+REVIEWED DESTINATION
+
+Published work: docs/research/integer-admissibility/coordination/rounds/fr07/2026-10-25-fr07-PINE7-02-work.md
+Commit: 1e557257e0ed84d5f1710f1190ea5284a236f642
+Git blob: 85905d79216c5eea7d1a349a7be868c7268103ff
+Published/local SHA-256 supplied and read: 6f704935231155cd82f003937344e295f9088ebbb9bd93fdad7d8b8f9442fbfd
+Initial review copy SHA-256: 10651ba4789681d113bbc16ebfe7c72a8fb98e24010b0701740694beed3fdb6d
+The change between these review copies is confined to active header/orientation wording; Sections 1--8 have the same substantive claims.
+The published destination was independently fetched at the exact commit.
+
+The reviewer did not materially develop the candidate. PINE7, prior_comparison and run_gate_analysis are identified in the work as its material authors/collaborators; their agreement was not used as the independent verdict. This receipt concerns Sections 1--8 only. A subsequently proposed phase-amplitude/alpha refinement is not reviewed by this receipt.
+
+VERDICT
+
+ACCEPT the substantive conditional conclusions of Sections 1--8, with the one mandatory empty-set correction below. RESTRICT the first strict inequality in the printed P702.30 as currently published. The correction changes no numerical bound, matching cardinality, source population, or conclusion.
+
+Required correction to P702.30:
+
+  W_later(bad) <= (64/63) W(C65) < 37248/2205 < 17.
+
+The first comparison is non-strict in the uniform statement. If C65 is empty, the bad matching is empty and both sides of that first comparison are zero. If the charged set is nonempty, the source-weight argument can give the stricter comparison. The subsequent strict uniform constant already follows from W(C65) < 582/35 in every case.
+
+After this explicit correction, the reviewed assembly establishes, on the same actual heavy group G and for every permitted root/head and selected length 1--40:
+
+  * the shifted necessary forward/backward canonical budgets through 65 physical steps;
+  * at most one additional forward cut inside an original strict source cell;
+  * a height-adjusted parent matching of at least 5778 endpoint-disjoint pairs with original later weight > 363951/64 > 5686;
+  * disjoint numerical pair intervals and simultaneously disjoint cyclic half-open 65-step forward windows at all G sources;
+  * exact binary difference capture at sufficient precision H_J = J-17, and the stated optional incoming-suffix difference capture;
+  * W(C65) < 582/35 < 17 and W(G\C65) > 15302;
+  * after deleting incident mechanical-code pairs, one matching with BOTH endpoints outside C65, at least 5835 pairs, and original later weight > 266709361/47040 > 5669;
+  * within that matching, a small-gap submatching with 0 < Delta X < x/180000 and original later weight > 2109361/47040 = 6328083/141120 > 44.
+
+These are necessary source/history and matching statements. No upper on the resulting compatible small-gap capacity is proved, and no selected length or genuine cycle is excluded.
+
+1. SOURCE, POPULATION AND WEIGHTS
+
+The assembly retains the single actual original ARR-selected population, the one P_s>1054/head-interior trim, the same heavy G, its actual common height and strict cell, one licensed root/head, and all alternative selected lengths. It does not turn the 16 head classes into independent roots or supplies.
+
+The inherited PINE6/10 destination is independently accepted at blob ef8f4ca6e112fbe5b7bca10fab401281495e4f55 by MAPLE6/03 Section 5 and OAK6/08. Its old pending header is historical. FR04-R9.1 applies to 2<=R<=91 and arbitrary integer G, so the return lemma is valid for the source and template index differences used here; it is not restricted to already selected packet aggregates.
+
+The new matching is re-extracted from the same actual G. The text correctly does not assert that an arbitrary previously chosen 5778-pair subfamily inherits the new conditions. All matching sizes remain allowed. Numerical orientation and chronological orientation are distinguished; the charged endpoint is always the original chronological-later source.
+
+2. SHIFTED CANONICAL ELIGIBILITY AND SEAMS
+
+For the physical shortcut walk H(tau)=n*a(tau)-u*tau, the odd-source identity H(sigma_s)=u*h+q_s follows from the canonical exponent sum. Between successive odd states, the walk first rises by z and subsequently falls by u at each even input. Its minimum on such a segment occurs at an odd endpoint, so nonnegative canonical odd heights imply nonnegativity at all physical states.
+
+The two inequalities in P702.4, and their ceiling/floor forms P702.5, are consequently necessary for actual forward and backward histories. The periodic lift preserves them across the root seam. Coprimality permits equality only at a canonical root seam modulo n. The conditions are outer necessary predicates; they do not certify ARR selection, numerical state attachment or a new global-minimum property at a packet source.
+
+The (1,3) example is correctly scoped as a native local counterexample to expansion from the public packet predicates. At the sample source 19, the actual odd states are 19,29,11; the complete reset congruence is 19 modulo 64. Source height one makes the indicated canonical endpoint legal. No FR/ARR cycle attainment is asserted.
+
+3. CUTS, COMMON SCHEDULES AND MATCHING EXTRACTION
+
+The forward ceiling changes through step 65 have cut indices j<=41, by 41*n=65*u-b<65*u<42*n. The j=1 cut is already an original boundary. Any two other forward cuts within one strict original cell would give a positive index difference at most 39 and ordinary residue distance strictly below d. FR04-R9.1 excludes this, including the D=12 return whose distance equals d; the separate D=1 comparison is also valid. Thus there is at most one additional cut.
+
+At equality with a forward cut, the ceiling takes the value on the q-at-or-above side. The stated half-open split uses the correct side. The backward cut indices are at most 47 because 75*u<48*n, and all lie in the original positive cutset. This also controls the h=0 schedule and hence the mechanical template, not merely the schedule at the actual source height.
+
+The last 54 actual odd transitions have physical length at least 54+floor(54*z/u)-h=85-h>=76. They therefore contain the preceding 65 physical parity bits and are already interior after the actual head trim.
+
+For b_h=floor(714321/2^h), the integer large-gap estimate is L<=3764*2^h-1. There are therefore at least N-3764*2^h short phase edges before deleting the possible cut-crossing edge. Selecting a parity of maximum cardinality gives the printed ceiling bound. The original-source weight comparison w_max/w_min<64/63 then proves the strict parent lower 363951/64. The same maximum-cardinality parity choice supports the later count refinements.
+
+The sharper single-pair threshold 175512 is not incorrectly assigned to this family. All its phase gaps remain <=714321, so the inherited long-bridge and uncovered-middle bounds continue to apply. Those long chronological intervals may overlap.
+
+4. NUMERICAL ORDER, GAP CAPTURE AND DISJOINT WINDOWS
+
+The numerical-order proof uses the sum of the two opposite-signed clock corrections, whose absolute value is <lambda. Since distinct integer phase values differ by at least one and u*lambda<1/4, numerical and phase order coincide inside this common height group. Adjacent phase edges with disjoint endpoints consequently give disjoint numerical pair intervals.
+
+The exact source bound X_s<2^(h+1)*x follows from q_s<=u-1 and (u-s)*lambda<u*lambda<1/4. The displayed exponential estimate yields P702.15 with the stated strict root-band upper. A positive numerical gap is then smaller than 2^H_J and 2^65, so its least nonnegative binary residue difference is the actual positive ordinary gap. Both endpoints being reset sources makes the gap divisible by four. The incoming suffix lengths in the table suffice for the corresponding normalized difference modulo 3^k.
+
+For cyclic consecutive G sources, the same-height lifted exponent relation and strict-cell span exclude odd-index gaps D<=40. D=41 gives E=65. For D>=42, E>=D+floor(D*z/u)>=66. Thus consecutive physical starts are at least 65 apart even on the last-to-first arc. The half-open forward windows are disjoint modulo n. The optional first complete odd endpoint crossing exponent 65 cannot pass the next G source, so the stopped-window alternative is also valid without a bounded-overshoot assumption.
+
+This disjointness does not extend to incoming54 records, the head, or the long matched connectors. The work explicitly preserves their actual overlap agreement.
+
+5. MECHANICAL65 SOURCE CAPACITY AND FIRST DISCREPANCY
+
+The mechanical odd positions floor((q+j*n)/u) give the stated cumulative odd-input count and are controlled by the forward cuts already audited. There are at most two 65-bit templates within one original cell. The standard native parity cylinder fixes one source residue modulo M=2^65 per template.
+
+The two template classes are ordered phase blocks and hence ordered numerical blocks. Their occupied spans do not overlap. The inequality (N_C-2)*M < x*2^h/32 therefore gives N_C <= ceil(x*2^h/(32*M))+1, including the case where the ceiling argument is integral. One occupied block needs no extra one. Empty classes are covered by the positive final bound. The root-uniform consequence N_C<=32*2^h+1 is valid.
+
+For the harmonic refinement, w_s*X_s<x is exact. Within each residue block, the intervals [y_i-M,y_i] for i>=2 have disjoint interiors and lie within the occupied span. Integrating 1/t gives P702.27; summing at most two ordered logarithmic spans spends the group logarithmic span only once. The bound log(X_max/X_min)<1/70 yields W(C65)<2^(1-h)+x/(70*2^65)<582/35.
+
+At h=0, before the first discrepancy the physical canonical walk equals the mechanical walk. A mechanical odd input occurs at walk height in [0,u), so replacing it by an even input would violate the floor. The first actual discrepancy must instead be odd at a mechanical even position, whose walk height lies in [u,n), with n<2*u. It is therefore an actual odd state of canonical height exactly one at an input time strictly before 65. The disjoint windows and least period make the assigned odd states distinct. No weights of these new states are identified with the original source weights. At positive h no universal positive-loss conclusion is claimed.
+
+6. BOTH-ENDPOINT DELETION AND THE 5835 COUNT
+
+Each bad pair is assigned to an endpoint in C65; disjoint source endpoints make this assignment injective. The original later weight is bounded by (64/63) times the assigned source weight. The required non-strict empty-set correction to P702.30 is sufficient for the uniform bad-weight bound and all subsequent strict comparisons.
+
+The count proof is independent of the weight proof, as required.
+
+If c<=b, the stronger large-gap estimate is L<3184*2^h. The maximum-cardinality parity has at least ceil(12135*2^h/2) edges. Removing at most 32*2^h+1 incident pairs leaves at least 6035, minimized at h=0.
+
+For c=d, the first three ordinary cut points really are 0,a,d. In the original cutset, a is supplied by j=53 and d by j=12. FR04-R9.1 excludes any other positive [j*z]_u below d for 2<=j<=54; the j=41 signed return is -b and has ordinary residue u-b, not a positive cut below d. The separate j=1 and [-z]_u cuts exceed d. The first two cells are consequently width a and width b, so every width-d cell starts at or above d.
+
+The resulting q_s>d gives w_s<(78/79)*2^-h. The stated comparisons 52*d>u and ln(2)>2/3 justify 2^(d/u)>79/78. Hence N>15500*2^h. The parent parity count is at least 5868*2^h, and removing at most 32*2^h+1 bad pairs leaves at least 5836*2^h-1>=5835. This is the same parity construction used for the weight bound, not a replacement matching with an unproved weight property.
+
+Thus both the >=5835 cardinality and the >5669 original later-weight lower survive on one actual matching whose two endpoints are nonmechanical65 sources.
+
+7. SMALL-GAP TRANSFER
+
+The large-gap numerical intervals are disjoint inside the one group strip. If each such gap is at least x/180000, their number is less than 5625*2^h and their original later weight is <5625. Subtracting this bound from the both-endpoint matching lower gives
+
+  W_later(small gaps) > 2109361/47040 > 44.
+
+This is a legitimate additive numerical-length charge, with no additive long-connector drift assertion. The small-gap family is a submatching of the same family, not a second supply. A target-covering upper <=44 for the stated restricted NumEndCap would be contradictory, but no such upper has been established.
+
+8. EXACT SCALAR VERIFICATION
+
+Only scalar evaluation of the displayed identities/comparisons was executed. There was no source, word, phase-cut, root or history enumeration, no CF panel, and no formal checker. Exact Python integer/Fraction arithmetic confirmed:
+
+  41*n = 65*u-b; 65*u<42*n; 75*u<48*n.
+  floor(54*z/u)=31; floor(42*z/u)=24; min(z,u-z)>d.
+  a=53*z-31*u; d=12*z-7*u; -b=41*z-24*u.
+  64*504832-63*512500 = 21748.
+  350/493 < 71/100.
+  3764*714321-(d-2) = 29770.
+  3184*714321-(b-2) = 32083.
+  1550*u-71*714449*2^22 = 408713040384.
+  52*d-u = 2283027440.
+  79*15319-78*15500 = 1201.
+  1/50+1/(4*u) < 1/49.
+  (63/128)*(15319-3764-1) = 363951/64.
+  2+1024/70 = 582/35.
+  (64/63)*(582/35) = 37248/2205 < 17.
+  (363951/64-37248/2205-5669)*(64*2205) = 118803.
+  363951/64-5625 = 3951/64.
+  363951/64-37248/2205 = 266709361/47040.
+  363951/64-37248/2205-5625 = 2109361/47040 = 6328083/141120 > 44.
+  ceil(12135/2)-33 = 6035; 5868-33 = 5835.
+  3^(k-1) <= 2^(H-2) < 3^k for (H,k)=(55,34),(56,35),(57,35),(58,36).
+  The selected ell=27 cone gives minimum displayed E=63; the bound is increasing thereafter.
+
+9. STRONGEST PRIOR, NOVELTY AND LIMITS
+
+Canonical shifted budgets and the residue difference identities are direct consequences of the inherited canonical walk and native cylinders. They are not independent numerical resources once actual histories meet at prescribed source integers. The work correctly treats them as an interface rather than an extra charge.
+
+The substantive specialization reviewed here is the one-cut schedule/template control, the height-adjusted matching extraction, genuinely disjoint cyclic short windows, the ordered mechanical-code capacity, the harmonic source-weight refinement, and their both-endpoint/count-preserving transfer to one compulsory numerical matching.
+
+MAPLE7 Section 12.2 already classifies the only flat complete selected packets as (1,2) and (1,2,2). For lengths at least three, short departure from a constant odd-height packet is inherited; the main new early-future application is selected lengths one and two. A flat selected packet may still be followed by a nonflat continuation, so this does not force weight outside the old zero-loss selected-packet class.
+
+The observation that E_s+2>=65 for every selected ell>=27 is valid: the cone gives E_s>=ceil((2*ell-29)/3)+2*ell>=63. Below that range, actual code coverage must be checked dynamically as the text states.
+
+The OAK local/mean control is not rejected by a scalar excursion charge or by the existence of the new parity predicates alone. Its actual full 65-bit, ARR and shared-connector attachments remain separate questions. The small-gap capacity bound, ordinary integer connector attainment, and selected-length exclusion remain unresolved.
+
+Terminology clarification: the table's H_J is a sufficient root-band precision justified by the displayed bound. No optimality of that precision for all actually attained gaps was reviewed; calling it 'sufficient difference precision' would avoid suggesting a separate minimality theorem.
+
+This receipt does not approve any future alpha-adapted extraction or later append. An exact final-destination check should confirm the P702.30 correction and identify any further mathematical delta separately.
