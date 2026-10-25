@@ -29,14 +29,16 @@
   "reproduction": {
     "executed_source_sha256": "f3e2d1aa66c812796b9b87e267978fe8efa9b8fc6b5baa2b0d180e433ddaf68d",
     "full_diagnostic_json_sha256": "0b6f51e81bc46c2732512a2ae542499b5a5d31934996a53184813a94910e0769",
-    "full_depth_table_sha256": "6f3bda52322890342869d4c7ef009babec85093e9d8f3392d12a49204076368f",
     "one_reconstruction_nodes": 47327,
     "leaves": 2077,
     "extra_membership_scalar_operations": 543116,
     "python_version": "3.13.5",
     "command": "python3 -S -u spacing_diagnostic.py",
     "self_check": true,
-    "noncoauthor_review_of_new_diagnostic": false
+    "noncoauthor_review_of_new_diagnostic": false,
+    "executed_original_depth_table_sha256": "6f3bda52322890342869d4c7ef009babec85093e9d8f3392d12a49204076368f",
+    "repository_presentation_table_identical_bytes": false,
+    "exact_raw_outputs_available_in": "ONYX1_07_evidence.zip"
   },
   "population": {
     "initial": 11242,
