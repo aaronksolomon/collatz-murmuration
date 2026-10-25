@@ -1,0 +1,18 @@
+{
+  "status": "COMPLETE_AUTHOR_CHECKED_FIXED_DOMAIN",
+  "root": 9444732965739290427391,
+  "source_count": 12,
+  "bad_count": 0,
+  "bad_ordinals": [],
+  "max_source_index": 39606,
+  "native_edges": 83,
+  "head_edges": 35,
+  "source_edges": 48,
+  "phase_tests": 18,
+  "elapsed_seconds": 0.2116842830000678,
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+  "producer_sha256": "27350f22ef02b2bc1e7a9e333d1adfa8f96789df8c1c6272ae1e19eae2e59a4a",
+  "no_full_population_frequency_claim": true,
+  "no_global_root_ARR_or_cycle_admission_claim": true
+}
