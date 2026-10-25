@@ -1,0 +1,69 @@
+{
+  "bit_maxima": {
+    "all_checker_native_states": 145,
+    "forward_connector": 76,
+    "head": 94,
+    "incoming54": 145,
+    "packets": 74
+  },
+  "five_first_failures_match": true,
+  "hashes": {
+    "checker/connector_check_summary.json": {
+      "bytes": 3887,
+      "sha256": "ed7222c92143feee01f25c72bb704e83193e9c95430bbee81fa8e6a6b7039163"
+    },
+    "checker/connector_rows.jsonl": {
+      "bytes": 815477,
+      "sha256": "3afd7fadc3145d3f9c150e28b0d79de2c49967d8a8de11172f81ddd27f76c00b"
+    },
+    "checker_launch.log": {
+      "bytes": 349,
+      "sha256": "e8499e47fb3c06fa848a0b3075f9827686f931fb36241e190bc0143ef9642b5f"
+    },
+    "connector_check.py": {
+      "bytes": 24466,
+      "sha256": "624b7ca9ed0ac31d813f717b5eadbcbe355d2c3c4e5d4a05cb56e7bf335b9fd5"
+    },
+    "connector_probe.py": {
+      "bytes": 8584,
+      "sha256": "5dcdde20c6c355f0d683b4ebeb14903cdd1d5a583ce916710641b0b80f528bb3"
+    },
+    "producer/inputs.json": {
+      "bytes": 10749,
+      "sha256": "0453903bdf5dd9e1cfeb3171600e4d6cda30c131b35846019034f79d4769f9eb"
+    },
+    "producer/native_rows.jsonl": {
+      "bytes": 175554,
+      "sha256": "582e9a1c688a6b3d42c7899a56fa56cd452c1bd92324136b63054e70c6ab6c13"
+    },
+    "producer/summary.json": {
+      "bytes": 2459,
+      "sha256": "3d3f9295cddd25d0ab0ecf8e05381b71aeba7e833fc3eee9afad98784a4700c5"
+    },
+    "producer_launch.log": {
+      "bytes": 155,
+      "sha256": "36e62858d6c49fed57fbfa6d6b4ea4bd1bb54e2fc67e9ced686efed011db0531"
+    }
+  },
+  "incoming54_common_fields_match": true,
+  "method": "Saved-artifact comparison and exact rational comparisons only; no native trajectory rerun.",
+  "prereg_blob": "2faf812cd8f0f2dff947aaf261d9b2b9b42de2c3",
+  "published_price_claims": {
+    "26<Cstar<27": true,
+    "33<M16<34": true,
+    "8<C16<9": true,
+    "C18<23": true,
+    "C19>30": true,
+    "M15<11": true
+  },
+  "published_work_reviewed": "c77ffb725bb7c676e9fea550811f98bb6b10e60e",
+  "residual_flag_comparisons_under_valid_budget": 374,
+  "residual_not_evaluated_after_budget_failure": 373,
+  "residual_sentinel_difference": "At depths374..746 producer uses false and checker uses null; both suppress the residual test after exponent-budget failure. This is an encoding difference, not a contradictory Boolean result.",
+  "rows": 747,
+  "saved_artifact_comparison_correction": "First attempt used canonical_height instead of height for checker first-failure summaries. KeyError preserved in reconciliation_attempt1.log; no native computation was repeated.",
+  "scalar_shared_field_comparisons": 4482,
+  "source_centers_packets_gap_and_final_match": true,
+  "status": "ACCEPT_RECONCILED_SINGLETON",
+  "unconditionally_compared_flag_values": 2988
+}
