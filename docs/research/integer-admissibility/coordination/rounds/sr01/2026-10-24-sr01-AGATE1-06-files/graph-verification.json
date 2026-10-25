@@ -1,0 +1,45 @@
+{
+  "author": "AGATE1",
+  "checker_sha256": "15b2adffbf095697349eecbaa14c15e9587aa14f6a5747a08e6af732e91c50bb",
+  "descent_cylinder_rules": [
+    {
+      "denominator_minus_multiplier": 5077565,
+      "endpoint_at_least_residue": 600176,
+      "length": 27,
+      "modulus": 134217728,
+      "odd_count": 17,
+      "residue": 623771,
+      "threshold_floor": 72,
+      "translation": 370505455,
+      "word": "110111101010110110111001100"
+    },
+    {
+      "denominator_minus_multiplier": 5077565,
+      "endpoint_at_least_residue": 686479,
+      "length": 27,
+      "modulus": 134217728,
+      "odd_count": 17,
+      "residue": 713467,
+      "threshold_floor": 80,
+      "translation": 407024591,
+      "word": "110110111010111001111010010"
+    }
+  ],
+  "elapsed_seconds": 0.07964630199990097,
+  "graph_traversals": 6957,
+  "independent_noncoauthor_review": false,
+  "new_rejected_escapes": [
+    623771,
+    713467
+  ],
+  "old80_statuses": {
+    "OPEN_FRONTIER": 78,
+    "REJECT_MINIMUM": 2
+  },
+  "producer_summary_sha256": "f40823aeff0dbe009f71acd721f7cc2bce041acc91dbcc5c80ae61e819ea986f",
+  "root_count": 298,
+  "source_edge_replays": 6932,
+  "source_sha256": "c435c81de8b111142e5198ccea0b429e85c777c558a37391e758699a543b4864",
+  "status": "PASS_AUTHOR_SOURCE_PROVENANCE_CHECK",
+  "unknown_native_edges": 0
+}
