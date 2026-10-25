@@ -1,0 +1,1 @@
+{"pid": 6, "command": ["timeout", "30s", "python3", "-S", "-u", "validate_pair.py"], "detached": true}
