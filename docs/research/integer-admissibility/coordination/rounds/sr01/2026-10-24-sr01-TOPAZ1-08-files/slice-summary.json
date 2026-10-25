@@ -1,0 +1,34 @@
+{
+  "actual_next_integer": 715420,
+  "author": "TOPAZ1",
+  "convex_next_coordinate": "4292521/2",
+  "counters": {
+    "barycentric_checks": 21,
+    "cap_weight_iterations": 6597,
+    "full_words": 0,
+    "gcd_comparisons": 3851,
+    "native_transition_replays": 21,
+    "new_seed_or_horizon": 0,
+    "rational_transitions": 0,
+    "repair_additions": 3851
+  },
+  "elapsed_seconds": 0.2528786190000005,
+  "endpoint_floors": [
+    640679,
+    959978
+  ],
+  "evidence_sha256": "1252a067eac7bf82aa8ffa1640c2bac600d1060af7fe970139cf984bcd764470",
+  "family_size": "2^3851 (analytic, not enumerated)",
+  "first_incompatible_transition": 21,
+  "fixed_root": 941051,
+  "fractional_slice_dimension": 3850,
+  "independent_noncoauthor_review": false,
+  "row": [
+    10456,
+    6597
+  ],
+  "source_sha256": "0b9b3f402752ab796dfe49ca3f0d21560ffccc93aa8bede6ee525ea1ca2564a2",
+  "status": "PASS_FIXED_ROOT_CONVEX_SLICE",
+  "target_loss_mod_2_21": 1048576,
+  "unique_capped_20_bit_root": 941051
+}
