@@ -3,7 +3,8 @@
 Owner: OAK7. Date:2026-10-25 America/Los_Angeles.
 Authority: explicit FR07 second-wave resume and standing bounded connected-GPT
 permission; [work §§2,4](../2026-10-25-fr07-OAK7-02-work.md).
-Status: **PREREGISTERED; not executed when this entry was written.**
+Current status: **COMPLETE; one producer execution and one independent saved-domain verifier PASS.**
+Original status: **PREREGISTERED; not executed when the entry below was written.**
 
 ## Structural question and exact domain
 
@@ -109,3 +110,72 @@ frequency claim, Lean check, installation or external-model job is selected.
 ## Execution and delivery receipts
 
 Pending; append after execution. The preregistration above is preserved.
+
+
+### Producer execution — completed once
+
+The exact source and run preregistration were published and read back before
+execution: producer commit b01d56f73c570513814d7f94d9f994f5a3ca4f37,
+blob1af12a881e0823ebff8c4484e61fb254809332aa; run commit
+d13f33a64ffb5c231e79d78e20d52c4afb5303cc,
+blob2b67c807520da423e85a13b381bd5244d35dc70e.
+The command above was executed once and exited0. The script measured
+0.211684283 seconds, under the declared30-second wall/20-second CPU/256MiB
+limits. Python3.12.14 and platform details are in the saved summary.
+There was no retry, root switch, source expansion or increased horizon.
+
+Exactly12 sources and83 native edges were evaluated:35 head/guard and48
+source edges. The flat-phase rule made18 tests and ended at index39606.
+All twelve actual fourth states lie above x0 and have nonnegative heights.
+There are zero bad residues among these twelve; the fourth exponents are
+six1 and six2. This is the predeclared null outcome. The full S_bad
+question is left open and no population frequency is estimated.
+
+| Evidence | Bytes | SHA-256 |
+|---|---:|---|
+| [head.json](fixed-forward/head.json) | 1633 | fbae0b84f62e153e73d7861c15ab49be295aa7a2689ab52eb7de8bb3a6228c41 |
+| [sources.jsonl](fixed-forward/sources.jsonl) | 6211 | 85fda6f72076fd30415063846e17b5ce0dfa874be3f84beef8772c4cacd165bf |
+| [summary.json](fixed-forward/summary.json) | 618 | ee15546bcae6d6e36a17cdd69e86e46ccda3e5ae7ffdd1dfa6db07bd95a3912c |
+| [producer.stdout.log](producer.stdout.log) | 1684 | 34f350eb524c68bffd2376d28ac80b87f8823edbe3462f5584f341ea9150e1d8 |
+| [producer.stderr.log](producer.stderr.log) | 0 | e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 |
+
+All five evidence files were published and exactly read back from main.
+The head, rows and summary Git blobs are respectively
+234ef3b2b2c669734dcabd3d48a4ec6f009c83b9,
+d59506b7e23e650a0829468ca2d1b56d5d8bcd3c,
+and6b4a179c7e14570f426a37296239523dbf07b770.
+
+### Independent saved-domain verification — completed once
+
+The separately authored [checker](independent_check.py), SHA-256
+0489f46575c77261972368ef1d7e7cf540202b99fa4ecfc3f4890456268b2e7c,
+was published before execution in commit
+6d72b3da64060cda80161c36bf38f49327a22e85,
+Git blob bafbc69ed64edd2614efece8be74161823339a89.
+Its pre-execution plan was published in
+bf37a6742b582a12c459ffa261171dcaee1a7e57.
+The owner verified exact source readback before authorizing the single
+check under the existing scope.
+
+The command in the [independent review](independent_review.md) exited0.
+It independently reconstructed all12 original source choices,83 native
+edges,18 phase tests and84 saved-edge comparisons, for167 total edge-work
+checks below400. Both corrupted-record controls failed the intended semantic
+predicate with zero additional native trajectories.
+Its internal elapsed time was0.379638212seconds; peak RSS11776KiB.
+No source or input changed and no rerun occurred.
+
+The nonproducer reviewer returned **ACCEPT at the exact saved-domain scope**.
+The [machine receipt](independent_receipt.json), SHA-256
+1fbd0eec1f927facf5b32b3f373bc46f34969e8e8960c255bbda5b19fb515202,
+was published in48471c0932af691d13af4c636cba06d182bb7099.
+The [stdout](independent.stdout.log) SHA-256 is
+2a0a1da4b18db59129f56ec976049860b118580c1a42d9f70dbf357fdefe65d7;
+[stderr](independent.stderr.log) is empty.
+The final independent review was published in
+f309bb553c5837c08f44035ed3e8adb803b18177,
+Git blob6350985f33091b85c58421a01b1fd848348ea698.
+
+General Q4/N75 proof review, the finite certificate and later peer connector
+evidence remain separate. No full-population result or native connector
+is claimed by either execution recorded here.
