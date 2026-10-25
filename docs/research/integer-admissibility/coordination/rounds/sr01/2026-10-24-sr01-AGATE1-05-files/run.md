@@ -1,7 +1,7 @@
 # AGATE1/05 — Bounded repair-language run record
 
 Date: 2026-10-24 America/Los_Angeles. Author: AGATE1.
-Authority: explicit maintainer resume, SR01 17:09 discovery board and sr01-direct-02.md. Status: **preregistered before execution**. This is one test of a structurally specified repair class, not a full minimum census or sequential head-ban campaign.
+Authority: explicit maintainer resume, SR01 17:09 discovery board and sr01-direct-02.md. Status: **completed scoped test; original preregistration retained below**. This is one test of a structurally specified repair class, not a full minimum census or sequential head-ban campaign.
 
 ## Exact mathematical question
 
@@ -43,3 +43,54 @@ The symbolic 2^3857 rational accommodation family is proved analytically in AGAT
 The first producer visited2481 prefix-tree nodes and wrote/flushed298 complete native-root records (103025 bytes), but failed **after** that loop while computing the records hash with `Path.read_bytes()`, raising MemoryError under its256MiB address-space limit. No summary.json or successful receipt was produced. Preserve original executed source as repair_language_failed.py and all producer-run records/log/failure.json. The run is not claimed successful merely because its records were flushed.
 
 A read-only diagnostic found298 parseable records and no local survivors; those are provisional until the coverage/recurrence checks pass. No new roots or deeper trajectories were selected by the diagnostic. The next same-domain producer will use a streaming8192-byte hash rather than whole-file reading, retain the same30-second/256MiB and node/root/transition ceilings, and write into NEW producer-run-repaired. If that repair does not resolve the resource issue, preserve it and diagnose rather than enlarging the scientific domain. No claim of independent review attaches to either run. Duplicate work across attempts will be disclosed in the final counters.
+
+## Successful result and different-implementation author validation
+
+The repaired producer completed with status EXCLUDED_H1 in approximately0.012 seconds. Its298 root-record bytes exactly match the flushed first-attempt records. The bound arithmetic gives479990<=m<=959978; the tree visits2481 nodes and admits298 native roots at depth20. The producer executes972 further native transitions, stopping every root at its first H1 failure. All first failures occur by boundary39.
+
+The separate author validator used8192 odd-slot assignments, obtaining972 legal distinct20-bit words, the identical298 native roots, and the identical complete first-failure list. Its status is PASS_ALTERNATE_AUTHOR_VALIDATION; it replayed6932 transitions including the first20 per root. It does not import the producer's grammar/tree implementation. This is a different implementation by the same author, not independent noncoauthor review.
+
+Counts:218 missed first-hit deadlines and80 advances of at least two positions. The80 leave H1 but are not thereby excluded from the full target. Their last escape is at boundary35. The final deadline failure is m=730343 at source38/boundary39, with24 prior odds, source750412 and endpoint375206. The full first-failure histogram is in h1-receipt.json and the reproducible compact records.
+
+## Self-contained public replay and second resource failure
+
+For durable repository-only reproduction, verify_h1.py reconstructs the entire declared class and certificate without local-only input files. Its first published version, blob e5f793ac923fa594d08e769ed0943e05ff2ea848, failed before native trajectory work while building the cap array under RLIMIT_AS=256MiB. The runtime reserved approximately417024KiB of virtual address space while resident usage was only about95760KiB. A virtual-address-space limit below inherited reservations is not a valid implementation of the intended256MiB resident-memory ceiling.
+
+Before retrying, the local execution continuation recorded replacement by peak-resident-memory checks at phase boundaries and bounded loops, retaining256MiB RSS and the30-second alarm. The exact scientific domain, height interval, slot assignments, seeds and horizon did not change. The failed source is preserved as verify_h1_failed.py and in Git history. No additional producer rerun was selected.
+
+The corrected self-contained replay, Git blob992b2fe654324520a0501e4441cf58349d897737, passed with6932 native transitions in approximately0.065 seconds and peak resident usage96692KiB. It writes a fresh receipt and optionally every compact witness. The printed receipt explicitly says independent_noncoauthor_review=false. The local source bytes were checked against that exact Git blob.
+
+## Total work, scope, and evidence identities
+
+| Execution | Actual native transitions |
+|---|---:|
+| First producer, later hash failure |972|
+| Repaired producer |972|
+| Alternate author validator |6932|
+| Initial public replay, allocation failure |0|
+| Corrected public replay |6932|
+| **Total across all attempts** |**15808**|
+
+There are298 distinct admitted integer starts across these attempts; no other actual integer roots were iterated. No full rational profiles or exponential repair family were generated. The original source-byte arithmetic, grammar lifts,8192 slot assignments and logging/hash work are not misreported as native trajectory transitions. All attempts were within the same preregistered class/horizon; the memory-limit implementation change and duplicate work remain explicit.
+
+| Artifact | SHA-256 |
+|---|---|
+| repaired producer repair_language.py |a0d9789c03da77a9272496cdfbee2e01288330deeaadf03d5a23d2851a4b1dc9|
+| alternate author checker verify_repair_language.py |41097f7f1b12f25afeac77b1d44c46efbb25d88133ab36c3691f8faa0ffa1cfa|
+| public self-contained verify_h1.py |3d2f05c9afed8e393f31d9d58451a2a9750d147b3ce07c3c3f73f56763140d99|
+| full producer roots.jsonl |c435c81de8b111142e5198ccea0b429e85c777c558a37391e758699a543b4864|
+| compact public h1-witnesses.jsonl |f5d2b88c5ce4e2deac1f63f65de15c73e6b2f351dfdca0cec30e761bb08b30a1|
+
+Repository artifacts include this run record, h1-receipt.json and the complete self-contained verifier. The full producer outputs, both failed source versions, alternate checker, successful receipts and exact record files are preserved in the downloadable execution bundle, not falsely asserted to be separate GitHub files. verify_h1.py regenerates the complete compact proof from the fixed definitions without that bundle.
+
+Reproduction, selecting new paths:
+
+```text
+python -u verify_h1.py --output NEW_RECEIPT.json --records NEW_WITNESSES.jsonl
+```
+
+Later analytic deductions Z5–Z7 and the exact five-term reference comparison require no extra execution and authorize no automatic wider/deeper run. Z6's final analytic proof uses the five-term comparison rather than this finite H1 certificate; Z4 and the stronger full-first-hit depth bound retain this explicit finite evidence dependency.
+
+## Publication/accountability note
+
+One board checkpoint accidentally shortened part of QUARTZ1's unchanged historical status text while replacing the whole board. Commit124480f71379348e30eb477176a29e91746fd5e9 restored that unrelated row exactly; no identity/token, peer proof or scientific status was changed. Future board updates use a fresh SHA and preserve all other rows. This is a publication correction, not research evidence or an independent review.
