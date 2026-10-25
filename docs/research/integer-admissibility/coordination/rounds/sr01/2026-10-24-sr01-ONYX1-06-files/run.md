@@ -30,3 +30,23 @@ Prospective outcomes:
 5. Invalid cap, count or interval: retain failure and correct affected formulas before interpretation, with no family enlargement.
 
 No larger row, rational-word family, full-carrier census, installation, external job or Lean/Lake check. This is a declared class-level certificate experiment with coverage, not an automatic continuation of the /05 endpoint sample.
+
+## Phase A outcome — complete, author-verified
+
+Executed once under Python3.11.8 (the producer summary records the exact environment). Both predicates reject every member of the original44952 labeled pairs across all6 gaps. BASE uses12174 nodes and reaches boundary61; JOINT uses6316 nodes and reaches58. The shared cut is not necessary to close this class: it reduces nodes and some witness depths. JOINT rejects44415 labels while the current cylinder still contains multiple native candidates, and537 at singleton cylinders. No other target branch is certified here.
+
+The complete JSONL proof forest is3794075 bytes, SHA-256 `3c2fdc2878e07ce9dd090e3dd0f46d9083ff2c2fc859b8b56c6cd90b513714d9`. Exact executed producer SHA-256 `62d550854e0cc37c0beeec71e154f2cfa5139e6abe701564ba657355f5e5cb3d`. Total19791 cap terms,18490 nodes and36956 symbolic one-step affine updates; producer elapsed0.482335 seconds reported by its timer, peak process RSS132868KiB in the shell receipt. Python is single-threaded research code; the shell timing includes environment overhead and is not an efficiency theorem.
+
+A separately written same-author checker, importing no producer, verified all18490 nodes by inverse finite-word addresses, direct extremal sums, exact interval deletions and complete parent/child count conservation;36980 native-address checks. It rejected both deliberate wrong-residue and wrong-population controls. Checker SHA-256 `f90b529edf13f96bbfd1196d23797d85527f2628fb6afc23dad03329f632226b`. Status PASS_COMPLETE_FOREST is author validation, not noncoauthor review. Raw forest, source, summary and execution output are preserved; compact certificate and source suffice to regenerate the raw record.
+
+Publication-only failed attempt: a draft run-record update accidentally supplied a commit SHA where a current file-blob SHA was required, with an empty placeholder payload. GitHub rejected it with409; a subsequent fetch verified the entire preregistration unchanged at blob6ba8fbeffab60e491e128f57d3b8ae1f0421f195. No source, proof or output was lost. This appended update uses the fetched file SHA.
+
+## Phase B — explain the same-family closure, preregistered before execution
+
+Question: is the earliest-branch exclusion already a short **difference-set exclusion** in native coefficient-expanding histories, or do the full/segment completion intervals supply essential information?
+
+No new phase/gap or horizon. Consider the union of possible roots already occurring in Phase A:605<=x<=68052 (68028+24), x=3 mod4 and3 not dividing x. Construct the binary native-prefix cylinder tree only until its first coefficient contraction2^k>3^a, or k64, using exact small integer powers. This is a weaker observation on the SAME entrance universe, not an increased height/depth or new original branch. At k64 all retained cylinders have at most one integer; preserve those few representatives and their complete64-bit words, without extending their trajectories. Use arithmetic progressions to count every deleted cylinder, not an ambient-root loop.
+
+From the resulting finite set E64, test only the original six differences d=4,8,12,16,20,24 with x=m<=68028 and x+d=c. If a paired survivor exists, preserve it as evidence that geometry alone is weaker; it is not a cycle or a reason to deepen. If no pair survives, the native expansion difference-set condition already proves the class exclusion and can replace the larger completion proof. Compare one-root nonempty survival with two-root rejection and state the exact fixed-height/fixed-depth scope.
+
+Command: python -u expansion_kernel.py. Outputs: expansion-tree.jsonl, expansion-kernel.json, expansion.log. At most60000 nodes,120000 one-step symbolic updates, depth64,4MiB outputs,30 seconds and256MiB resident memory. No new trajectories beyond existing family/horizon, no new rational words, no full-row carrier. A read-only same-author checker may validate the saved tree, survivor list, and difference pairs. Both outcomes terminate this ablation without extra gaps, larger root caps, or deeper prefixes.
