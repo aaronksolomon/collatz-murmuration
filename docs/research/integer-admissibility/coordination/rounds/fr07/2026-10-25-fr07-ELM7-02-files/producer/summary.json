@@ -1,0 +1,98 @@
+{
+  "E": 1111,
+  "OAK_Q4_bad_source": false,
+  "Y": 10735981770425051193439,
+  "Z": 33034870113107658775974138434773892252409409,
+  "a": 30804,
+  "b": 31550,
+  "domain": "R1: first O7-F interior gap at x=2^73-1, incoming54",
+  "elapsed_seconds": 0.37982462999934796,
+  "endpoint_equal": false,
+  "exponent_equal": false,
+  "final_cumulative_exponent": 1484,
+  "final_state": 1,
+  "first_failures": {
+    "endpoint_price": {
+      "cumulative_exponent": 34,
+      "d": 19,
+      "flags": {
+        "endpoint_price": true,
+        "exponent_budget": false,
+        "negative_height": true,
+        "residual_minimum": true,
+        "root_floor": true
+      },
+      "height": -4,
+      "incoming_e": 1,
+      "index": 30823,
+      "state": 726316236086392147331
+    },
+    "exponent_budget": {
+      "cumulative_exponent": 740,
+      "d": 374,
+      "flags": {
+        "endpoint_price": true,
+        "exponent_budget": true,
+        "negative_height": true,
+        "residual_minimum": false,
+        "root_floor": true
+      },
+      "height": -148,
+      "incoming_e": 2,
+      "index": 31178,
+      "state": 1
+    },
+    "negative_height": {
+      "cumulative_exponent": 15,
+      "d": 9,
+      "flags": {
+        "endpoint_price": false,
+        "exponent_budget": false,
+        "negative_height": true,
+        "residual_minimum": false,
+        "root_floor": true
+      },
+      "height": -1,
+      "incoming_e": 3,
+      "index": 30813,
+      "state": 6448862585060921711441
+    },
+    "residual_minimum": {
+      "cumulative_exponent": 30,
+      "d": 16,
+      "flags": {
+        "endpoint_price": false,
+        "exponent_budget": false,
+        "negative_height": true,
+        "residual_minimum": true,
+        "root_floor": true
+      },
+      "height": -5,
+      "incoming_e": 5,
+      "index": 30820,
+      "state": 430409621384528679899
+    },
+    "root_floor": {
+      "cumulative_exponent": 15,
+      "d": 9,
+      "flags": {
+        "endpoint_price": false,
+        "exponent_budget": false,
+        "negative_height": true,
+        "residual_minimum": false,
+        "root_floor": true
+      },
+      "height": -1,
+      "incoming_e": 3,
+      "index": 30813,
+      "state": 6448862585060921711441
+    }
+  },
+  "first_source_mod128": 27,
+  "g": 746,
+  "max_state_bits": 76,
+  "native_edges": 746,
+  "row_count": 747,
+  "scope": "one prescribed surrogate connector only; no frequency or target exclusion",
+  "status": "REJECTED_SINGLETON"
+}
