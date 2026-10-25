@@ -1,0 +1,2 @@
+{"U":18018,"amplitude_binary_exponent":48820,"clock_definition":"source*2^(index+U)/3^index-root","clock_integer_floor":4131,"height":0,"index":30802,"minimal_rounding_pass":true,"mod128":27,"mod96":59,"number":1,"q":2055660994,"source":9543094907044489949723}
+{"U":18487,"amplitude_binary_exponent":50091,"clock_definition":"source*2^(index+U)/3^index-root","clock_integer_floor":4155,"height":0,"index":31604,"minimal_rounding_pass":true,"mod128":91,"mod96":91,"number":2,"q":21299352276,"source":10515042665378095910491}
