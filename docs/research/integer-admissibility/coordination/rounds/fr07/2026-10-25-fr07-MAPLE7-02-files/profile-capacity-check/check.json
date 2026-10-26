@@ -1,0 +1,73 @@
+{
+  "description_count_checked": 83216,
+  "eta_le_5": true,
+  "eta_units512": 512,
+  "global_count": 2897,
+  "global_hmin_counts": [
+    5,
+    3,
+    10,
+    22,
+    55,
+    102,
+    206,
+    369,
+    756,
+    1369
+  ],
+  "global_weight_units512": 15413,
+  "independent_methods": {
+    "comparison": "exact distinct cell/source sets, saved witnesses, all tables and counters",
+    "mechanical_factor": "backward phase walk from left cut, right-continuous",
+    "negative_controls": "in-memory mutations, single cached census, no extra native orbit",
+    "source_decoder": "reverse ternary digit lifting"
+  },
+  "input_files": {
+    "candidates.jsonl": {
+      "bytes": 195531,
+      "sha256": "d7253303474c14151b8a12951874dab66171251aad3dad5e39af6db6d9a617b7"
+    },
+    "cells.json": {
+      "bytes": 49625,
+      "sha256": "a98b448855e43103b6268c9a702b98b87249344d78154fd045a373b92544154f"
+    },
+    "manifest.json": {
+      "bytes": 651,
+      "sha256": "84abed75dd1505ae0dd487d095bd466efca1d6ae2b09c62f8402089e50102363"
+    },
+    "summary.json": {
+      "bytes": 20926,
+      "sha256": "046c8542cfe24862f07ce15b75f75fbd8a5e4e073b5a2093044d0718ea93bc04"
+    }
+  },
+  "limits": {
+    "address_space_bytes": 268435456,
+    "output_bytes": 8388608,
+    "wall_seconds": 45
+  },
+  "negative_controls": {
+    "changed_count": {
+      "operation": "increased one cell/height count by one",
+      "reason": "cells[0].counts[0] does not match the independent result",
+      "status": "REJECTED"
+    },
+    "changed_source": {
+      "operation": "changed one saved X by four",
+      "reason": "candidate[0] witness/source binding disagrees",
+      "status": "REJECTED"
+    }
+  },
+  "producer_exit_status_is_external_gate": true,
+  "producer_source_hash_verified": false,
+  "producer_source_read": false,
+  "reported_producer_source": {
+    "bytes": 16127,
+    "name": "profile_capacity.py",
+    "sha256": "ff74640ce60052010928ae13c8102c36867d53ccc8f32b8b9bd4fa3602768254"
+  },
+  "saved_candidate_pairs_checked": 3162,
+  "schema_version": "maple7-p2-capacity-independent-check-v1",
+  "status": "ACCEPT",
+  "table_sha256": "f720e7dbfe114a0b597b33b39ffdf233a5fa7fe2da35ef8b40b558a956ad064b",
+  "wall_seconds": 0.648782
+}
