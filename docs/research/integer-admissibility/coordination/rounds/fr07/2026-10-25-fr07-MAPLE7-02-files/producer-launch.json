@@ -1,0 +1,52 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-S",
+    "profile_capacity.py",
+    "profile-capacity"
+  ],
+  "cpu_system_seconds": 0.017839999999999998,
+  "cpu_user_seconds": 0.6779499999999999,
+  "cwd": "/workspace/scratch/8c26ce0aa8bd/maple7_work/2026-10-25-fr07-MAPLE7-02-files",
+  "exit_code": 0,
+  "limits": {
+    "address_space_bytes": 268435456,
+    "cpu_seconds": 40,
+    "output_bytes": 8388608,
+    "wall_seconds": 45
+  },
+  "max_rss_kib": 12160,
+  "mode": "producer",
+  "output_bytes_before_report": 266931,
+  "output_files": {
+    "producer-launch.stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "producer-launch.stdout.txt": {
+      "bytes": 198,
+      "sha256": "bebe5958421dff08180e54d5bf16b30e2c29c489e0ea989b0857f89b9dcd459b"
+    },
+    "profile-capacity/candidates.jsonl": {
+      "bytes": 195531,
+      "sha256": "d7253303474c14151b8a12951874dab66171251aad3dad5e39af6db6d9a617b7"
+    },
+    "profile-capacity/cells.json": {
+      "bytes": 49625,
+      "sha256": "a98b448855e43103b6268c9a702b98b87249344d78154fd045a373b92544154f"
+    },
+    "profile-capacity/manifest.json": {
+      "bytes": 651,
+      "sha256": "84abed75dd1505ae0dd487d095bd466efca1d6ae2b09c62f8402089e50102363"
+    },
+    "profile-capacity/summary.json": {
+      "bytes": 20926,
+      "sha256": "046c8542cfe24862f07ce15b75f75fbd8a5e4e073b5a2093044d0718ea93bc04"
+    }
+  },
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "source_sha256": "ff74640ce60052010928ae13c8102c36867d53ccc8f32b8b9bd4fa3602768254",
+  "started_utc": "2026-10-26T00:01:21.799005+00:00",
+  "status": "SUCCESS",
+  "wall_seconds": 0.716923
+}
