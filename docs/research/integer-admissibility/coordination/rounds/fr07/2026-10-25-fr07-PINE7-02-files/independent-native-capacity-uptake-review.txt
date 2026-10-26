@@ -1,0 +1,132 @@
+PINE7/02 -- independent review of Section 19's certificate uptake and publication fidelity
+Review date: 2026-10-26 UTC
+
+REVIEWED DESTINATIONS
+
+Work: docs/research/integer-admissibility/coordination/rounds/fr07/2026-10-25-fr07-PINE7-02-work.md
+Published commit: c4d11a4bc4675ed532b5e4d31b12859fa6ac7154
+Published Git blob: 41e2bf6c7f88beae684d7c0d0d81935e7e85c794
+Verified SHA-256: 0a5f28294aade8a1b30e861d3d2e5675f13756c550454126d7a339e0e5ba7c7b
+Verified UTF-8 byte count: 91644
+
+Run record: docs/research/integer-admissibility/coordination/rounds/fr07/2026-10-25-fr07-PINE7-02-files/run.md
+Published commit: 70cb9c6573bc37410c75cf1058f6d9137feb13de
+Calculated Git blob: e1d403ed20d9d9928e310ebfbdf84323f6c724b7
+Verified SHA-256: fc84c24057c0cc75c29a9c2103041ca64d42a467fe6a5139a1aaeba55a2c9d61
+Verified UTF-8 byte count: 7644
+
+Both exact committed files were independently fetched and matched byte for byte with the reviewed local copies. This receipt covers Sections 19.1--19.4, P702.78--80, the stated governing mesh correction, and the run-record fidelity/chronology. The accepted Section 18 proof is unchanged apart from the appended section separator. Its distinct receipt remains independent-guard-repair-review.txt, SHA-256 33f38b1ac4ff30e7f124f2832e7e311d8b3c2bb2c07eb93c6fdc7812bbd7449d.
+
+VERDICT: ACCEPT AT THE STATED DEPENDENCY AND SCOPE
+
+The external certified occupancy bound transfers correctly to the SAME actual Section 10 matching. The surviving matching has
+
+  count >= 5835*2^h-1 >= 5834,
+  original chronological-later weight > 533278337/94080
+                                    = 5668+32897/94080,
+
+with every numerical gap below x/180000 and both actual endpoint restrictions preserved. No mathematical correction to Section 19 is required.
+
+This is independent analytic validation of the uptake and its published destination. It reuses an independently accepted EXTERNAL numerical certificate; it is not a third reconstruction of that census, a new audit of its scientific programs, or acceptance of the entire MAPLE assembled mathematical destination. No census, native source run, producer execution or checker execution was performed for this review.
+
+1. THE EXTERNAL DEPENDENCY WAS INSPECTED AT ITS ACTUAL REVIEW SCOPE
+
+The source mathematical assembly inspected is MAPLE7/02, commit ae4a1e26da8aa5269a55063faae2832264cb9e19, work blob 3efeff415c318c6a838a0d62deb70ec3947b7280, Sections 11--13. The primary independent numerical receipt was separately fetched at blob 822858d121a0937107291e637f31d781241b5863.
+
+That receipt accepts the exact finite-domain certificate, including eta=1, 3162 cell/source pairs, 2897 globally distinct integers, and B_nat=15413/512. It describes an independently authored checker that reconstructs incoming factors by backward phase rotation from the left cut and source residues by reverse ternary lifting. It compares the entire registered 83216-description domain, all saved cell/source witnesses, all 560 band counts, global deduplication and dyadic summaries. This receipt relies on that accepted finite reconstruction rather than repeating it.
+
+The certified domain is the EXISTING P2 family: 56 original cells, 54 binary relative-height sites with at most two ones, terminal relative height zero, positive incoming exponents, final incoming exponent at least two, source congruent to 3 modulo 4, strict global source band 2^71<X<2^85, and strict per-height bands 2^(h+71)<X<2^(h+76) for h=0..9. The quantity eta is max K[c,h]*2^(-h), not a claim that every count K is at most one.
+
+The separate predicate/coverage and analytic-transfer acceptances are explicitly recorded in MAPLE's source. Its new assembled Sections 12--13 exact-destination readback was still pending at the pinned cutoff. PINE Section 19 preserves that status distinction. The present review accepts PINE's own published uptake; it does not convert the external source's pending destination status into an additional completed external receipt.
+
+2. THE CERTIFIED OUTER DICTIONARY COVERS THE ACTUAL G PROFILE VERTICES
+
+For an actual G source in P2, the fixed source cell determines its incoming54 mechanical factor. Its binary relative-height list determines every incoming exponent; the absolute height cancels. The source's native reset marker gives the last incoming exponent at least two, and the outgoing exponent one gives X=3 modulo 4. Hence every such source passes the necessary dictionary gates.
+
+The incoming54 affine decoder fixes X modulo 3^54. The accepted sharp nonroot source bound X<2^(h+1)x<2^85<3^54 fixes the actual ordinary integer absolutely, rather than allowing multiple lifts. The lower nonroot bound A_s>2^h and positive clock give X>2^h*x>2^(h+71); the upper gives X<2^(h+76). Thus the certified per-height band contains every relevant actual source for every licensed root/head.
+
+The original G phases are strictly inside one original cell. The additional forward-budget cut used during matching extraction does not create another incoming-factor allowance: K[c,h] already bounds the whole original cell. Distinct actual source indices have distinct source integers by least period. Therefore
+
+  |G intersect P2| <= K[c,h] <= 2^h.
+
+There is no extra multiplicity for the two forward-template blocks, profile descriptions, possible roots, sixteen heads or ten height alternatives. The actual matching uses ONE height and ONE original cell on ONE actual trajectory.
+
+The dictionary drops stronger root/head, complete selection, outgoing and shared-history requirements. This makes it an outer upper bound. No claim that each retained integer can occur in an actual original population is needed or accepted.
+
+3. THE REQUIRED HEIGHT-AWARE PARENT COUNT FOLLOWS FROM THE ACCEPTED EXTRACTION
+
+The exact accepted parent later-weight lower is
+
+  L_ddagger = 727839/128-37248/2205 = 533372417/94080.
+
+For cardinality, Section 10 has two cases. If the phase threshold is capped at 714321, alpha<2 implies h=0. The same original count proof in Section 8.3 gives at least 5835 pairs, exactly 5836*2^0-1.
+
+In the uncapped case, the surviving count after mechanical65 deletion is strictly greater than 6283*alpha-2. Since alpha>=2^h, it is strictly greater than the integer 6283*2^h-2 and is therefore at least 6283*2^h-1. This is stronger than 5836*2^h-1, with coefficient margin 447*2^h. The asserted parent bound is consequently valid in both cases:
+
+  |M_ddagger| >= 5836*2^h-1.
+
+This is a consequence of the already accepted extraction on G. It does not replace the matching by a separately optimized count or weight population.
+
+4. THE DELETION CHARGES COUNTS AND ORIGINAL LATER WEIGHTS CORRECTLY
+
+Delete only pairs incident to actual G intersect P2. Since no endpoint occurs in two pairs, each deleted pair can be assigned a distinct bad-profile vertex. At most K[c,h] pairs are removed.
+
+Every deleted pair's chronological-later source remains in the same height-h group and has original weight below 2^(-h), including when its EARLIER endpoint is the one in P2. Thus the total lost later weight is at most K[c,h]*2^(-h)<=1. The weak formulation includes an empty bad set and avoids a false strict zero comparison.
+
+The count calculation is
+
+  5836*2^h-1-K[c,h] >= 5835*2^h-1 >= 5834.
+
+The weight calculation is
+
+  W_later(survivors) > L_ddagger-1
+                    = 533278337/94080
+                    = 5668+32897/94080.
+
+At positive height more than one pair may be removed; eta=1 limits their combined original later weight, not their number. The global B_nat is not substituted for those later weights. Its certified purpose is the own-weight envelope of globally deduplicated P2 vertices; unrelated preimage/source weights require their own argument.
+
+The count and weight statements concern the SAME entire surviving matching. There is no arbitrary truncation to exactly 5834 pairs. Numerical orientation need not agree with chronological orientation, and the objective remains the original chronological-later weight.
+
+5. EVERY OTHER PAIR PREDICATE IS PRESERVED BY SUBSETTING
+
+The retained endpoints keep their actual incoming54 outside P2 and actual native65 futures outside C65. Each pair retains its shared shifted budgets, complete original source labels, actual root/head, phase/height data, indexed clocks and original weights. Every numerical gap remains below x/180000, and numerical pair intervals remain disjoint. The genuine per-source physical65 windows retain their earlier disjointness. The h=0 actual early-rise consequence remains valid.
+
+Deleting pairs does not turn their long chronological connectors into disjoint intervals. It also does not permit independently chosen ancestry labels or independent scalar clock budgets to replace one shared indexed realization.
+
+The conclusion applies for every licensed root/head and whichever ONE selected length in 1--40 occurs, using the dictionary's necessary outer coverage. It strengthens the earlier positivity-only at-least-5240/greater-than-5074 bound on this same source problem. It supplies no additional matching to add to that earlier stock.
+
+6. THE CAPACITY TARGET AND STRONGEST COMPARISON ARE STATED AT THE RIGHT DOMAIN
+
+A target-covering weighted matching relation must include the actual surviving pairs and their original later weights. A uniform upper at most 533278337/94080 would contradict the strict lower above; an integer upper 5668 would suffice. Section 19 does not claim that either upper has been proved.
+
+The inspected MAPLE source reports its different filtered exit union above 1076944, with stronger length-specific formulas and its own review boundaries. The numerical value and its separate-population treatment in PINE Section 19 match the source. This receipt does not independently re-review that full exit-union theorem, and no part of its weight is added to the matching lower.
+
+B_nat=15413/512 may strengthen the global own-profile weight coordinate used against Section 18's specific pulsed support. The older 32725 coordinate already rejected that support, so this substitution is not a new local/mean obstruction or a bound on the rich-history complement. The unindexed native65 family and the indexed finite-guard/mean repair remain different relaxations; their paid hypotheses cannot be pooled.
+
+7. THE GOVERNING MESH CORRECTION IS FAITHFUL
+
+Section 19.1 states the sufficient weak intermediate inequality
+
+  4 < Delta p <= 4+160/A_s < 4+135Lambda < 140.
+
+It explicitly governs the earlier published display, and the Section 18 proof itself remains preserved. This is the correction recorded in the independent Section 18 receipt. The strict downstream clock, mass and price margins are unchanged; no auxiliary threshold-nonintegrality claim is required.
+
+8. THE RUN RECORD IS TRANSPARENT ABOUT ITS RETROSPECTIVE CREATION
+
+The newly published run.md and Section 19.4 both explicitly say that the matching files/run.md path was FIRST CREATED AFTER the two executions. They identify the actual substantive PRE-EXECUTION registration as work Section 14 at commit 782e5537bd13a7492f9defeed0e08b9d66973c4d, blob 289e032fd4231c58d1024cca9fd3e85d6416fe01. They acknowledge the required separate path was omitted; they do not describe the new file as having existed earlier or as authorizing a new run.
+
+The program and evidence pins, fixed domain, commands, limits, source/result numbers and resource observations agree with the previously inspected preserved evidence. The report distinguishes producer arithmetic timing from checker measured elapsed time, and diagnostic FAIL from reproduction ACCEPT. The shared whole-work SHA-256 binds both programs despite their differently delimited section-only hashes.
+
+The reproduction instructions are technically correct: the independent checker pins the old execution work SHA-256 a9af09d086c20e29618b09f00be6de6755d8841040773361f76541da4455b6fa. A separately authorized future reproduction would need that exact work snapshot from commit 354f2d5ebd49a9c9c8cdfdfa2dc90e67075fdd67 and the pinned scripts in their original relative layout. Running against the current appended work would fail the intentional source gate. Fresh output paths and preservation of existing evidence are required. Timing/provenance need not reproduce byte for byte; the mathematical fields do.
+
+The transparent later record does not erase the historical placement deviation. It faithfully records it and supplies usable reproduction instructions without backdating or conducting another execution. This document review is not a new scientific run or a blanket audit of unrelated host activity.
+
+9. PUBLISHED FIDELITY OF THE EARLIER CYLINDER REVIEW
+
+The exact work publication at commit 4b7b8348522ba0dc5acabb1fc18d71f81787b1c7, work blob ed21ae78bc5a6a5389a6354206f2e31a0da486a1, was also independently fetched. Its complete Sections 16--17 are byte-for-byte identical to the section text preserved for the earlier cylinder review: 8062 bytes, SHA-256 1431cd9e473da985b46646c3fb776f1f7d37a7ce201c265c9686916823f720a0.
+
+Accordingly the earlier ACCEPT in independent-native65-cylinder-review.txt is reaffirmed at that published mathematical destination. The earlier receipt is not rewritten, and no trace is rerun.
+
+FINAL DISPOSITION
+
+ACCEPT the Section 19 analytic transfer, governing correction, published destination fidelity and honest run-record chronology, with the external certificate retained as an explicit computational dependency. The actual weighted-capacity question remains open. No new research execution or larger domain is selected by this review.
