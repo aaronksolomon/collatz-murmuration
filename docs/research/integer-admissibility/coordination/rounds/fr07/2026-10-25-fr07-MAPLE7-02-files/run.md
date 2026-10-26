@@ -284,3 +284,30 @@ original P2 source-weight deletion; target-P2 deletion still requires the
 separate injective packet-factor argument. Both assembled transfers receive
 their own noncoauthor review in the continuing work. No additional scientific
 execution is selected or authorized automatically by this success.
+
+### 6.4 Completed scientific and analytic review chain
+
+The numerical certificate is independently ACCEPTED in
+[native_capacity_certificate_review.md](native_capacity_certificate_review.md),
+blob822858d121a0937107291e637f31d781241b5863. The separate
+[post-probe transfer review](postprobe_transfer_review.md),
+blobea07f5462393dbe14f00b4f65b88306318907d11, accepts the analytic
+same-population transfers and their exact work destination at
+ae4a1e26da8aa5269a55063faae2832264cb9e19.
+
+The later [common-witness audit](common_witness_audit.md) records the
+connected-history alternative, conditional address specialization and
+independent exact destination review. Its final reviewed mathematical
+work is commitdba5865f14684c563c093b0ac1706eb6e956f040,
+workblob5b4ec5caa7d67c8b9437f4dc6589076936c444d0. The appended
+root/source editorial clarification changes no mathematical result.
+The original rich exit union now has the independently accepted lower
+>1076944, with its stronger length-specific alternatives; the same
+matching lower remains≥5834 and>533278337/94080. These are separate
+populations, not additive supplies or upper bounds on their complements.
+
+No further scientific execution occurred after the two recorded runs.
+All saved data, scripts, logs and reports remain unchanged. Later work
+used analytic proofs, source comparison, receipt review and document
+checks only. The fixed domain is exhausted and preserved; no automatic
+retry, source/root/depth extension or larger profile inventory is selected.
