@@ -286,3 +286,38 @@ Consequently that expression is greater than
 There is no CQ exceptional deletion on22–24. The other selected-length branches remain stronger:25–31 retain more than1100000−31−29=1099940, using B<31 and the largest CQ exception below29; the short and mixed branches are much larger after their stated profile charges, and32–40 retain F−B. All comparisons concern the same U_ell, the same original weights and whichever one length is selected.
 
 This is solely a better rounded corollary of the exact parent formula already retained. It introduces no new resource, matching supply, root/word family or numerical execution. A later assembled-destination fidelity check remains separate.
+
+## 8. Exact assembled-destination fidelity — §§12–13 and active orientation
+
+Date: 2026-10-26 UTC. I independently fetched the exact published MAPLE7/02 destination:
+
+- Repository: aaronksolomon/Collatz_Project.
+- Path: docs/research/integer-admissibility/coordination/rounds/fr07/2026-10-25-fr07-MAPLE7-02-work.md.
+- Commit: ae4a1e26da8aa5269a55063faae2832264cb9e19.
+- Returned work blob: 3efeff415c318c6a838a0d62deb70ec3947b7280.
+- Reviewed scope: active header/orientation and lead map, plus all of §§12–13.
+- This review artifact's pre-append blob: fcda6c787a84b774afdc2164604ccd3992af975d, matching the published analytic source receipt.
+
+**Verdict: ACCEPT exact destination fidelity. No correction is required.**
+
+The published text faithfully assembles the previously accepted source proofs and arithmetic:
+
+1. Section12.1 retains the exact fixed-family output, all ten height maxima, η=1,2897 distinct global integers and B_nat=15413/512. These describe the necessary outer dictionary, not actual occupancy of every candidate.
+2. Section12.3 retains the same accepted PINE matching and deletes at most K[c,h] pairs, with original later-weight charge at most K[c,h]2^{-h}≤1. Its height-aware count at least5835·2^h−1≥5834 and exact weight lower533278337/94080=5668+32897/94080 are correct. Every retained pair remains small-gap with both native endpoint predicates. Numerical and short-future disjointness are not promoted to disjoint long chronological bridges.
+3. Section13.1 correctly proves the target-side dyadic charge from the actual shared incoming window and next-reset injectivity. It does not equate image and source weights. Outside images of O remain unrestricted.
+4. Section13.4 reproduces the accepted r=3 boundary argument, aggregate inventory and one-charge-per-P2-vertex accounting. The coefficients17/9,499/256,499/256 and1 are unchanged, and the entire original U_ell is preserved.
+5. The high-length branch remains exactly F−B_nat=74669807227/8704. The29/30 CQ exceptions are retained only on their appropriate C fibers; the stronger parent formulas are preserved before subtracting.
+6. Section13.5 retains the positive numerator before enlarging the denominator. Its exact1076945 decomposition, the two fraction comparisons and the conclusion W(U_ell)>1076944 agree with §7 of this receipt. Other length branches remain stronger. The earlier1076917 and995217 checkpoints are valid weaker statements and are not presented as additional resources.
+7. The active orientation accurately reports both current demands, their distinct original populations and the still-missing compatible capacity uppers. It does not add matching weight to partition-exit weight or claim a selected-length exclusion.
+
+### Evidence, authorship and review boundaries
+
+I also read the exact numerical-certificate receipt at the same work commit, blob822858d121a0937107291e637f31d781241b5863. Section12 accurately reports its accepted counts, controls, launch/resource figures and external main-run source/exit gates.
+
+The producer author, independent checker author, mathematical coverage reviewer and analytic contributors are distinguished correctly. Independent reconstruction of the producer is expressly not a separate noncoauthor audit of the checker's own code, a separate runtime/hardware check or a formal proof. The shared runtime and host are disclosed. This destination review performs no new implementation audit or scientific execution.
+
+For the strongest-prior status in §12.3, I directly read PINE's independent-profile-native-review.txt, blob2d0d42d935a07d91584bdfee96e1232529e5dc71. It accepts PINE §11 at work blob3a3c60cf63a1b733cd26d4faa81f27b62088c5d8 / commit3adc4a63bde440241f9e72361ef7b5cb86f8a6e2. Thus the stated comparison with the accepted positivity-only5240/>5074 consequence is accurate.
+
+The existing source proofs are reused. I am not a material author of the new incidence refinement or its stronger rounding, and this receipt does not independently re-review my own earlier CQ premise. It also does not certify a rich-complement upper, original ARR realization of an adverse control, or a complete integer cycle.
+
+This completes the requested exact published-destination check for §§12–13 and the active orientation. No GitHub write, scientific rerun, expanded family or new theorem has been introduced by the review.
