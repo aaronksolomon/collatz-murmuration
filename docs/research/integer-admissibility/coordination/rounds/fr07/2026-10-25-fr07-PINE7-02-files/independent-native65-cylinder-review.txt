@@ -1,0 +1,183 @@
+PINE7/02 -- independent noncoauthor review of the fixed native65 evidence and derived cylinder
+Review date: 2026-10-26 UTC
+
+REVIEWED MATHEMATICAL OBJECT
+
+Work: docs/research/integer-admissibility/coordination/rounds/fr07/2026-10-25-fr07-PINE7-02-work.md
+Reviewed local assembly through Section 17: 72030 UTF-8 bytes
+SHA-256: c31845f9fc7859b7954f51c92becccf50b452ec5bc7d85884119380738ea326d
+Calculated Git blob: ed21ae78bc5a6a5389a6354206f2e31a0da486a1
+Scope of this receipt: Sections 16--17, P702.60--66.
+
+This receipt separately reviews the saved fixed-case evidence and the new analytic cylinder. The reviewer wrote the independent verifier, but did not develop the research construction or the new cylinder claim. Writing a checker was verification work, not material authorship of those claims. The verifier was preserved before its single execution and completed its independent arithmetic before reading the producer's numerical results.
+
+No producer or checker was rerun for this review. No additional root, source, native trajectory, parity word family or observation horizon was tested. The present checks were reads of preserved evidence and exact coefficient/modular arithmetic for the one displayed ten-edge word. Earlier review receipts remain unchanged.
+
+VERDICT: ACCEPT
+
+Section 16 faithfully records a successful independent reproduction of a FAILING fixed diagnostic. Section 17 proves the complete odd-terminal native cylinder and its uniform height-zero exclusion. No mathematical correction is required.
+
+The accepted fixed conclusion is that the particular Section 13 assignment at x0=2^73-1 cannot retain its first prescribed center while adding the native65 floor/cone requirement. The accepted symbolic conclusion is that an actual nonroot height-zero FR source cannot lie in X=115803 modulo 262144. Neither conclusion gives a source frequency, a bound on the complementary original weight, a matching-capacity upper or a selected-length exclusion.
+
+1. PRESERVED CODE AND EVIDENCE WERE CHECKED AT THEIR PUBLISHED DESTINATIONS
+
+The following committed artifacts were independently fetched and compared byte for byte with the local copies. Their SHA-256 values and Git blobs were recalculated from those copies.
+
+Independent checker:
+  Published commit f13d4e4ea536a3ce7b7864144b4e6709b8102f31
+  Git blob 418ba0af3da5d577996a65ddfa79770ab9a9cb4b
+  SHA-256 c3d012e9abb977235bd5742bda546b7ac3ff0974980217d8ca1748036c34fa75
+  23632 bytes
+
+Producer evidence:
+  Published commit ffb3ccb70b0ddc82078d24429528734dcd863f4a
+  Git blob 9b331e9702a4ab16c3ac13f030c4f4c71e6959e0
+  SHA-256 2648d39d53a7c07730a84ddfb1439f09f7fc1750b30bdab0b66062013cbe8889
+  37741 bytes
+
+Independent evidence:
+  Published commit 586a675f04afac953bae448a4848d2218db635bc
+  Git blob d9ae49d3a3feb91fbb9f7e697132d78c10b6164d
+  SHA-256 9ec8f6bd227b83122d428e77a0311e11531cf3ddc15dd512d8ff4d62452e983e
+  22714 bytes
+
+The evidence pins producer-script SHA-256 012aba4cf71af2457b449fed317960f79cc7c4c5e70abb5767298bd84b0488c0 and the unchanged execution work SHA-256 a9af09d086c20e29618b09f00be6de6755d8841040773361f76541da4455b6fa, Git blob c421b45b226def923454fde0c555fc58f5780117, commit 354f2d5ebd49a9c9c8cdfdfa2dc90e67075fdd67. The earlier preregistration is commit 782e5537bd13a7492f9defeed0e08b9d66973c4d, blob 289e032fd4231c58d1024cca9fd3e85d6416fe01.
+
+The independent algorithm used the two allowed residue classes modulo 96 to select the least source, then reconstructed accelerated odd edges and expanded them into physical transitions. It did not import the producer. It verified the exact clock using integer cross-products and rational enclosures. All independently computed values existed before the producer JSON was opened.
+
+The saved checker result is ACCEPT reproduction, diagnostic FAIL, with 760 checked fields and zero mismatches. Its counters are one root, one source, seven allowed phase candidates, 65 transitions and 66 boundary states; 32 accelerated blocks were expanded, with no boundary beyond 65. It recorded 11725225 ns elapsed time, 11722128 ns CPU time and 12160 KiB peak RSS. The address-space cap was 268435456 bytes. The producer records 11136 KiB peak RSS and the same registered source/domain. Both evidence files are below the 200 KiB bound. The complete trace was retained after the first failure.
+
+These are records of the registered fixed case. ACCEPT of their agreement does not mean that the tested native65 predicate passed.
+
+2. THE SOURCE IS THE NEW SCHEDULE'S ACTUAL FIRST MARKED CENTER
+
+The saved and independently reproduced source data are
+
+  x0 = 9444732965739290427391 = 2^73-1,
+  s1 = 30806,
+  U_s1 = 18020,
+  q_s1 = 48794567590,
+  A_s1 = 3^30806 / 2^48826,
+  X = 12077979491728182592603.
+
+All six earlier candidates 30800..30805 fail the open phase interval; 30806 satisfies it. The preceding admissible integer is 12077979491728182592571, the exact threshold floor is 12077979491728182592578, and the chosen X is the next allowed integer. Thus strict-threshold minimality is certified, rather than inferred from a decimal approximation.
+
+The exact rational source clock lies in the closed outward interval
+
+  [4119.542326518976287104, 4119.542326518976287105],
+
+strictly inside (4100,4164). The evidence records the exact defining formula, rational bit lengths and, in the independent report, hashes of the reduced rational encodings. The displayed decimals are enclosures, not admission arithmetic.
+
+This is the rebuilt Section 13 source at its NEW phase index. It is not ELM's older first center or a substitution into the earlier schedule. The initial five bits are 11011, the first three accelerated exponents are (1,2,1), and the actual odd state at physical time four has height one. The initial native packet is the complete true packet (1,2), with the following exponent one.
+
+3. ALL THREE FIRST FAILURES OCCUR AT THE SAME RECORDED BOUNDARY
+
+At physical time 17, after ten completed odd edges, the evidence gives
+
+  Y = 5441227806145152694021,
+  H = -109414256544,
+  absolute odd index = 30816,
+  odd-index offset = 10,
+  canonical odd height = -1,
+  phase = 28113788768.
+
+The identity H = -u + 28113788768 holds exactly. The numerical deficit is
+
+  x0 - Y = 4003505159594137733370 > 0.
+
+This is separately the first boundary with negative canonical walk, the first actual odd boundary with negative canonical height, and the first numerical state below x0. These first-failure fields are equal in both saved records, and the full trace comparison covers every earlier boundary as well as the later boundaries through 65.
+
+No unspecified connector can change this native future while retaining X: the shortcut map is deterministic. A different center or recursion would be a different assignment. The diagnostic therefore rejects the stronger native65 extension of this one fixed local/mean assignment. It does not invalidate Section 13 at its accepted shorter local/mean scope, nor reject x0 as a possible root independent of the prescribed center.
+
+4. THE COMPLETE NATIVE CYLINDER HAS MODULUS 2^18, NOT MERELY 2^17
+
+The saved first ten exponents are
+
+  (1,2,1,1,2,1,1,2,2,4).
+
+Their cumulative exponents, including the initial zero, are
+
+  (0,1,3,4,5,7,8,9,11,13,17).
+
+For X_j=(3^j X+C_j)/2^{E_j}, the exact recurrence
+
+  C_0=0,  C_j=3 C_(j-1)+2^{E_(j-1)}
+
+gives the additive constants
+
+  (0,1,5,23,85,287,989,3223,10181,32591,105965).
+
+Thus Y=(59049X+105965)/131072. Requiring its terminal state to be ODD imposes
+
+  59049X+105965 = 131072 modulo 262144.
+
+The odd coefficient is invertible modulo 262144, and the unique solution is X=115803 modulo 262144. The saved source has exactly this residue. The extra terminal parity bit is essential: reducing the modulus to 131072 would not certify the exact final exponent four.
+
+Both directions are valid. Necessity follows from the exact affine composition and terminal oddness. For sufficiency, compare any X in this class with the already verified source X*. At odd boundary j, their formal endpoint difference is
+
+  3^j * 2^(18-E_j) * ((X-X*)/2^18).
+
+Because E_j<=17, this difference is an even integer. Every intermediate endpoint therefore has the same odd parity as the verified prefix, and its preceding valuation is exact. The positive affine constants show that all intermediate endpoints are positive whenever X>0, including when X<X*. Induction gives precisely the stated ten native exponents throughout the entire positive cylinder. No additional representative trajectory or residue scan is required.
+
+This is a ten-edge native PREFIX. It is not promoted to a single complete selected packet. Its initial complete selected-length-one packet is still (1,2).
+
+5. HEIGHT-ZERO REJECTION IS UNIFORM IN THE PHASE, ROOT AND HEAD
+
+At the terminal physical boundary there have been exactly ten odd inputs, so for a height-zero source
+
+  H(17) = q + 10n - 17u = q - 158208824134.
+
+The exact constants satisfy
+
+  17u-10n = 158208824134,
+  (17u-10n)-u = 20680778822 > 0.
+
+For integer phases 0<=q<=u-1, even the largest possible H(17) is -20680778823. Thus every actual nonroot height-zero FR source in this cylinder contradicts the canonical floor. This is independent of which licensed root/head occurs.
+
+No additional interior-window hypothesis is needed for this uniform statement: the actual canonical physical walk is continued periodically across the root seam, as already defined in PINE7/02. The relative formula q+n*a(k)-u*k remains valid there. Equivalently, the numerical minimum-root contradiction below also applies to an actual cyclic continuation. No rerooting at the packet source is used.
+
+The numerical contradiction is consistent and uses the inherited exact source envelope X<2x at height zero:
+
+  Y < (118098x+105965)/131072 < x.
+
+The last comparison is 12974x>105965, which already holds for every integer x>=9, since 12974*9-105965=10801. It therefore holds throughout the licensed root range. Canonical-floor and numerical-floor failure describe the same obstruction; they do not supply two independent weight charges.
+
+The height-zero qualification is essential. Adding a positive source height adds u*h to the walk; this proof does not exclude the entire cylinder at all heights.
+
+6. ON I THE FIRST CANONICAL FAILURE IS EXACTLY TIME 17
+
+The physical odd counts of the fixed word through boundaries 0..17 are
+
+  (0,1,2,2,3,4,5,5,6,7,8,8,9,9,10,10,10,10).
+
+The smallest correction n*a(k)-u*k through k=16 is -20680778822, attained at k=16. Every q in I=(33709842709,57079296007) therefore has
+
+  H(k) > 33709842709-20680778822
+       = 13029063887 > 0      for 0<=k<=16.
+
+At k=17 the walk is negative. Hence the first canonical failure is uniformly at 17 on this phase interval. For the particular saved source, the first numerical failure and first negative odd height occur there too, as independently reproduced. The uniform symbolic claim about earlier times is a canonical-walk claim; the receipt does not silently turn the fixed source's first numerical-failure timing into an unstated theorem for every abstract numerical assignment.
+
+7. THE OLDER GUARDS AND THEIR FINAL REVIEW STATUS WERE CHECKED
+
+Primary comparison sources independently fetched:
+
+  OAK7/02 exact final blob 033764c7b82e8255f0161845dc410bdc33338576,
+    Section 2 O72-Q4 and the later independent receipts/final disposition.
+  ELM7/02 exact final blob 9425aec9ac85e1e6f3d6718f430eabb29d54b833,
+    Section 8 E72-Q11 and Section 11's final independent acceptance.
+
+Their historical pending headers are superseded by those final receipts. O72-Q4 applies on the flat-source stratum X=27 modulo 32, height zero and 0<q<u-z, with the stated actual clock/floor conditions. Its four residues modulo 128 have fourth exponents 1, at least 3, 1, 2 respectively for 27,59,91,123; only 59 fails its four-edge guard. E72-Q11 excludes 356891 modulo 524288 on its explicitly interior eleven-edge flat-source window.
+
+The new cylinder is 91 modulo 128 and begins with (1,2,1,1). On the Section 13 control, I is strictly inside the old flat phase interval, so the old four-edge comparison is within its proper domain. The new cylinder passes that guard.
+
+Its two possible residues modulo 524288 are 115803 and 377947. Neither is 356891. Equivalently, the old Q11 cylinder reduces to 94747 modulo 262144, while the new cylinder is 115803. They are disjoint. The saved NEW source has residue 377947 modulo 524288, so it avoids the old Q11 obstruction while exhibiting the new one.
+
+This is an additional explicit literal obstruction under the existing native-cylinder/canonical-floor machinery. It is not a new counting resource or a proof of universal novelty beyond the inspected repository sources.
+
+8. FINAL SCOPE
+
+The fixed source is conclusively inadmissible under the added full native65 predicate, despite satisfying the retained early-rise signature and avoiding the old Q11 cylinder. The resulting cylinder is conclusively forbidden for actual height-zero sources in the fixed FR row.
+
+The review accepts no density-to-occupancy inference. It gives no original-weight lower inside this cylinder, no upper on sources outside it, no rejection of the unindexed Section 12 family, no all-mark or all-root rejection of the Section 13 scheme, no selected-length exclusion, and no upper matching the actual joint demand of at least 5240 pairs and later weight greater than 5074. Those are separate claims requiring additional argument.
+
+No further diagnostic execution, deeper observation or source scan is selected by this receipt.
