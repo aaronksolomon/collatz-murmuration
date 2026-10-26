@@ -188,3 +188,99 @@ a larger census and is not itself a return gate.
 ## 6. Execution receipts — append after the corresponding event
 
 No research execution has occurred at initial preregistration publication.
+
+### 6.1 Publication gate and the one producer
+
+The initial preregistration was published at commit
+`02f56314514db797fa75c357712f604f294f41a1`, blob
+`7dd72b000844c778efd5db9cc9fd11e754e4301c`. The producer source was
+published at `2ac9e2f9f0a90b60d63da44d7e26b874628733bc`, blob
+`309370ceb343d7994fdcd1fff345985acf605282`; the checker source at
+`e64acf6cb8583b4006b0486aee8280edd6c942a4`, blob
+`ec2b233d4da5e37411e55519e7067d379a34321d`; the wrapper at
+`0a0715377cb9b16c50ff84000d5b5449ab203c6f`, blob
+`7a12d498ccd42ea8d2d3e11bf27f59958fe133ba`. All four remote contents
+were read back and compared exactly with their unexecuted local sources.
+The work checkpoint was `642580b9201a7be53ed0d0322b441bba44d85ab5`,
+blob `b2d8897a580ee69ecab4caed38f00aaca9573c0c`; the next-direction
+board update was `52de32bd4375a0da2e8bf7ae7e390bc9311ada53`.
+The continuing claim token and immutable first link were retained.
+
+The single producer started at2026-10-26T00:01:21.799005Z
+(2026-10-25 America/Los_Angeles) and exited0. The synchronous wrapper
+reported0.716923 seconds wall,0.695790 seconds child CPU and12160 KiB
+maximum resident memory. Its combined data/log output before the small
+launch report was266931 bytes; total output was below8MiB. The manifest
+producer hash agrees with both the preregistered source and the wrapper's
+independent source-byte hash. The output is COMPLETE, with no failure file.
+
+Producer evidence:
+[candidates](profile-capacity/candidates.jsonl),
+[all56 cell tables](profile-capacity/cells.json),
+[exact summary](profile-capacity/summary.json),
+[data manifest](profile-capacity/manifest.json),
+[launch/resources](producer-launch.json),
+[stdout](producer-launch.stdout.txt), [stderr](producer-launch.stderr.txt).
+The stderr file is intentionally empty and is preserved as such.
+
+### 6.2 Independent reconstruction and preserved controls
+
+Only after producer exit0 and its source hash were inspected, the single
+checker started at2026-10-26T00:01:40.936582Z. It exited0 with **ACCEPT**.
+Its wrapper reported0.717643 seconds wall,0.691309 seconds child CPU and
+15360 KiB maximum resident memory. Report/log output before the launch
+report was2389 bytes; total output was below8MiB. The checker source hash
+still equals the preregistered independent source. Neither implementation
+was rerun, and no profile, source, root, orbit or horizon was added.
+
+The checker reconstructed all83216 descriptions without reading or importing
+the producer. It matched all3162 saved cell/source pairs, their witnesses,
+all560 band counts, global deduplication, counters and dyadic quantities.
+Changing one saved source by4 was rejected at witness binding; changing one
+cell/height count by1 was rejected at the table comparison. Both in-memory
+controls reused the one independently computed census.
+
+Checker evidence:
+[full independent verdict](profile-capacity-check/check.json),
+[launch/resources](checker-launch.json),
+[stdout](checker-launch.stdout.txt), [stderr](checker-launch.stderr.txt).
+The checker correctly records that producer exit status and producer-source
+hash verification are external main-run gates; it does not claim to have
+read that source. The checker stderr is also intentionally empty.
+
+### 6.3 Exact outcome and next analytic question
+
+The completed partition of83216 descriptions is:
+
+| Stage | Count |
+|---|---:|
+| Nonpositive incoming exponent |52328|
+| Failed incoming reset marker |11968|
+| Decoded source not3 modulo4 |14174|
+| Outside strict global source band |1584|
+| Retained cell/source descriptions |3162|
+
+There are2897 distinct retained absolute integers globally. The exact
+per-height maxima of K[c,h], for h=0,...,9, are
+`[1,2,2,5,9,12,20,33,59,107]`. Consequently
+
+    eta_units512 = 512
+    eta = 1
+    global_weight_units512 = 15413
+    B_nat = 15413/512.
+
+The global h_min counts are
+`[5,3,10,22,55,102,206,369,756,1369]`. The normalized table SHA256 is
+`f720e7dbfe114a0b597b33b39ffdf233a5fa7fe2da35ef8b40b558a956ad064b`.
+The full data remain necessary for reproducibility; these summaries do not
+replace the native decoding certificate.
+
+The planned eta<=5 discriminator therefore succeeds at the stronger eta=1.
+The analytic same-G consequence is at least5834 pairs and original later
+weight greater than533278337/94080>5668, with EVERY retained pair still
+small-gap and both endpoints outside C65 and P2. This numerical outcome
+does not provide an upper on the rich complement. B_nat may replace the
+original P2 source-weight deletion; target-P2 deletion still requires the
+separate injective packet-factor argument. Both assembled transfers receive
+their own noncoauthor review in the continuing work. No additional scientific
+execution is selected or authorized automatically by this success.
