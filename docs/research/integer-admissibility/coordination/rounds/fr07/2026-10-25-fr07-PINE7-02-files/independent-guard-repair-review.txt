@@ -1,0 +1,185 @@
+PINE7/02 -- independent noncoauthor review of Section 18's finite-guard repair
+Review date: 2026-10-26 UTC
+
+REVIEWED DESTINATION AND FIDELITY
+
+Work: docs/research/integer-admissibility/coordination/rounds/fr07/2026-10-25-fr07-PINE7-02-work.md
+Published commit: 512e39992a313adcedf8f1c00eb74ea7b87809ce
+Published Git blob: 39eab553f5792879cba52bfebd31b216576b29bd
+Verified SHA-256: 252d4375b63ca225d760aea391d8d74a13b230a2a3d49b4836ad50c455aff8c5
+Verified UTF-8 byte count: 84457
+
+The committed work was independently fetched and compared byte for byte with the local copy. Its calculated blob and SHA-256 match the identities above. This receipt covers Section 18, P702.67--77. It does not review a later Section 19 certificate uptake or designate the Section 18 construction as a native65 or original-population accommodation.
+
+The reviewer did not develop this construction or the changed parameters. Material author/coauthor checking was not used as independent acceptance. Review consisted of analytic checking and exact arithmetic for the displayed residue, price and mass comparisons. No marked source integer was calculated, no native trajectory or future was run, and no root, residue-period, source, word or phase census was executed. All earlier receipts and fixed diagnostic evidence remain unchanged.
+
+Principal sources inspected:
+  PINE7/02 Sections 13 and 16--17 at their previously reviewed scopes.
+  OAK7/02 final blob 033764c7b82e8255f0161845dc410bdc33338576,
+    Sections 7, 12--15, including its final independent receipts.
+  ASH7/02 blob 22366592b82f6ab4bd30409d85403524f2cc6ead,
+    the corrected pulse/profile arguments and their final receipt scope.
+
+VERDICT: ACCEPT THE STATED LOCAL/MEAN REPAIR AND THE SPECIFIED SUPPORT'S SUBSEQUENT PROFILE REJECTION, WITH ONE PRECISION CORRECTION
+
+The mesh-only intermediate comparison in P702.70 should read
+
+  4 < p_i-p_(i-1) <= 4+160/A_(s_i) < 4+135*Lambda < 140.
+
+A strict-upper placement rule can move by exactly a whole mesh gap when its threshold is an allowed integer. The weak intermediate bound is sufficient, and all subsequent displayed bounds, counts and mass conclusions remain strict as stated. This correction is to govern the already published display; no parameter or research conclusion changes. No further correction was found.
+
+The repaired construction changes its schedule, number of marks, centers and incoming records. It attains the finite guards only on its retained marked observations and the full preselection coordinate in formal mean. Its fifth native edge, full native65 history, individual connectors and original complete native population remain unpaid. The subsequent profile contradiction concerns the SPECIFIED pulsed support on those same rebuilt observations.
+
+1. THE EXACT MESH AFTER BOTH DELETIONS IS 160
+
+The six classes 91,155,251,283,347,379 modulo 384 are precisely OAK's ordinary three-unit, X=27 modulo 32, four-edge-admitted source classes. Their cyclic gaps are 64,96,32,64,32,96.
+
+The old forbidden class cycles through 155,283,27 modulo 384; removing its admitted points merges gaps to 160 or 96. The new forbidden class cycles through 219,91,347; 219 was already absent, while removal at 91 or 347 merges gaps to 160 or 96. Their cross-differences are 241088 modulo 262144, with minimum absolute magnitude 21056. Deletions within one class are still farther apart. This separation greatly exceeds the adjacent old gaps, so no two removals can concatenate these local merged gaps.
+
+Thus every remaining gap is at most 160. The two allowed endpoints 356827 and 356987 demonstrate equality: their residues modulo 384 are 91 and 251; the old middle point 356891 is removed. Their residues modulo 262144 are 94683 and 94843, so neither endpoint is removed by the new class. This proves the exact global arithmetic mesh without enumerating a joint residue period or assuming a source density.
+
+2. THE PHASE AND SCHEDULE BOUNDS PAY THE CLOCK AND MASS COST
+
+The root/head domain is the previously accepted lower-strip numerical domain, with an ordinary odd three-unit root, x=3 modulo 4, 2^71+3<=x<2^73, T=delta*x>B*, and T<2^33. A supplied licensed head remains conditional input, with its necessary next-edge guard. The construction does not certify a licensed head at an arbitrary numerical input.
+
+The same twelve-phase argument applies after each new 1200-index delay, giving spacings 1200..1211. Since N=floor(T/160)-20<T/160, the final retained index satisfies s_N+4<30004+9T<u. All source and native-window indices are interior; the first incoming window starts no earlier than 31146.
+
+The exact detuning identity beta=z/u=log_2(3/2)+lambda/u gives
+
+  2^(2-3beta) = (32/27)*Lambda^(-3/u),
+  2^(1-beta) = (4/3)*Lambda^(-1/u).
+
+With q in (2u-3z,u-z) and s+3<u, these yield
+
+  32/(27Lambda) < A_s < 4/3.
+
+Consequently the corrected mesh inequality above gives a clock increment below 4+135Lambda. Even the coarse Lambda<1001/1000 gives 4+135Lambda<27827/200<140. The resulting final source-clock bound is
+
+  p_N < 4096+140N <= 7T/8+1296 < T-2.
+
+The unmodified source weight is greater than 3/(4Lambda). Because N>T/160-21,
+
+  W_mark > (3T/640-63/4)/Lambda.
+
+The coefficient gain over the original marked-mass scalar is exactly
+
+  3/640-23343/5440000 = 2157/5440000 > 0.
+
+At the already weaker input bound T>2000000000 this gain exceeds the 63/4 subtraction by 53923929/68. Also Lambda<17/16 gives
+
+  W_mark > 149999748/17 > F=145893750/17,
+
+with margin 4105998/17. Thus the smaller cohort still pays the full original-format marked-mass comparator. No source weight is rescaled and no old matching or old marked set is silently retained.
+
+3. ALL HELD NATIVE OBSERVATIONS ARE PAID, INCLUDING THE FOURTH EDGE
+
+Each allowed source is a three-unit and 27 modulo 32. The first three exact exponents are 1,2,1. Its residue modulo 128 is one of 27,91,123, giving fourth exponent e4=1 or 2. On the narrower phase interval the first mechanical increments are 0,1,1,0, so the heights at s,s+1,s+2,s+3,s+4 are 0,0,0,1,2-e4. All held odd heights are nonnegative.
+
+The complete marked packet remains (1,2), ending at a true reset whose following exponent is one. The height-one state still occurs at physical time four; the first five native bits remain 11011 while the mechanical template begins 11010. Thus each mark fails the mechanical65 signature, without claiming the rest of its native65 history is admitted. Both specified input cylinders are absent by the source rule.
+
+The exact four-edge clock price is 85/(81A_s). The regenerated least-choice incoming54 is an actual native history with exponents 2..5, oldest height 22..185, at least 22 height-change edges, and reverse clock loss below 1/A_s<1. It is outside P2. The individual local selector predicates continue to hold at the source.
+
+The held observation ends at a=s+4. The formal connector's next exponent is NOT asserted to be the actual fifth exponent. This is essential: knowing the first four exponents and excluding two cylinders does not certify all other later native prefixes.
+
+The observed clocks fit in disjoint ordered intervals (p_i-1,p_i+85/81), since successive p_i differ by more than four. They stay between the head and T. The common indexed log-ratio argument then proves distinctness of all observed nonterminal odd integers; the terminal root is intentionally repeated. Actual intermediate even states also remain above the root. These simultaneous observed facts do not attach the missing connectors natively.
+
+4. THE UNPULSED PRICE HULLS ALL HAVE STRICT MARGINS
+
+Internal gaps have g=(s_(i+1)-54)-(s_i+4) in 1142..1153. Subtracting the reverse incoming price and held four-edge price from the source-clock increment yields
+
+  158/81 = 4-1-85/81 < D < 140.
+
+The low word uses ones until its final surplus adjustment. It has price (1-(2/3)^g)/A_a<1. The smallest mechanical ascent is floor(1142z/u)=668, comfortably above the endpoint height allowance 185, so its final exponent is positive and intermediate heights are legal.
+
+The high word can drop its initial height 0 or 1 to zero on its FIRST free edge. It reserves the final 318 edges for ascent, with floor(318z/u)=186. The consecutive zero-height departure block has conservative length L=g-319>=823. The separately counted ascent-start departure is not needed for this lower bound.
+
+OAK's exact triple bounds apply to mechanical pairs 01,10,11. Their prices are greater than 23/36,29/48,37/54 respectively. Therefore every triple costs more than 29/48, and the shortest plateau gives
+
+  Pi_high > (29/48)*floor(823/3) = 3973/24,
+  3973/24-140 = 613/24 > 0.
+
+The first head gap is at least 31112 edges long. Its target lies in (4083,4236). The low word retains the actual guarded first head edge and costs at most 4/3. The high word retains that edge, drops after the second, and has price greater than (31112-320)/6=5132>5000. It therefore brackets the larger head target too.
+
+For the terminal gap, g_tail>u-9T-30004. The published explicit remaining-clock bound T/8-1296-85/81>1 is valid, using the full p_N estimate rather than only its coarser T-2 consequence. Its low price is below one. The high plateau length is greater than u-9T-30323, and
+
+  u-15*2^33-30323 = 8678996109 > 0
+
+implies L/6>T. Its high price therefore exceeds the remaining target. All three formal hulls hold on this ONE rebuilt assignment. The first free source-gap edge remains unobserved/native-unpaid; the head gap still preserves its actual guard.
+
+Taking the product of the gap mixtures gives complete positive-exponent, nonnegative-height formal words of total exponent n. Their expected boundary and observed clocks match the prescribed assignment. The total original-weight and mechanical-deficit mean identities follow exactly as in the accepted OAK/PINE construction. Individual formal samples generally miss later numerical centers and are not native integer trajectories.
+
+5. THE PULSE REPLACEMENT PRESERVES THESE SAME OBSERVATIONS AND HULLS
+
+The corrected pulse rule changes only plateau pairs (2,1) to (1,2), at starts with mechanical pair 11 preceding them, with start separation 40..51 and strict guard p+2<B. Only the intermediate height rises to one. The guard preserves the required plateau departure after the two changed exponents. Fixed native observations, all gap endpoints and any retained head first edge are untouched.
+
+OAK's improved triple-price estimate, minus less than 1/6 per pulse and with at most L/40+1 pulses, gives
+
+  Pi_high' > 71L/360-41/72.
+
+At L=823 this is 14557/90, exceeding 140 by 1957/90. The head plateau exceeds 30000; the same estimate is already 425959/72 there, above 4236 by 120967/72. For the terminal plateau,
+
+  u-16*2^33-30323 = 89061517 > 0
+
+gives L>7T. Thus its pulse-adjusted high price exceeds (497/360)T-41/72>T. Every low price is unchanged. Rechoosing the convex coefficients therefore preserves the same observations and full mean identities, not a different source assignment.
+
+6. THE FULL FORMAL PRESELECTION MEAN IS RESTORED
+
+The prior coverage argument applies on [A+54,B-2): every tested surviving mechanical reset has a completed pulse's two change edges in its incoming54. The start-spacing and right guard include the final fringe correctly. More than 3L/8-25 such resets remain. They have height zero, maximal initial one-run one, following positive-run length at most three, Q=0 and exact next-reset scale at least 81/128. Their source weights exceed 8/17.
+
+Hence eligible weight within a high gap exceeds (3L-200)/17. The entire high gap weighs less than L+5. For L>=823,
+
+  (3L-200)/17 > (L+5)/7,
+
+with margin at L=823 equal to 1807/119. The shorter first-drop portion is covered by the same conservative L+5 upper, and the head's two initial departures are covered as before.
+
+Half-open accounting is consistent with the longer held native window. The incoming54 departures weigh less than 3w_s. The FOUR outgoing departures, ending just before the held fourth endpoint, weigh
+
+  (1+2/3+8/9+16/27)w_s = (85/27)w_s.
+
+Together this is less than (166/27)w_s<7. The fourth endpoint itself is the first departure of the following gap, so it is not counted twice. The head contributes less than 34; all low gaps contribute less than 3N+4. The part outside the high gaps therefore weighs less than 10N+38.
+
+The unchanged pulse argument yields
+
+  E W(M_tilde_plus) > (3T/Lambda-10N-38)/7 > 3T/8
+                   > 23343T/(64000Lambda).
+
+Using N<T/160 and Lambda<17/16, the middle strict comparison has coefficient margin
+
+  48/17-1/16-21/8 = 37/272 > 0,
+
+whose T multiple easily exceeds 38. Empty high choices in some mixture samples do not invalidate this expected strict bound. Every gap has a positive high mixing coefficient, and the uniform outside-weight allowance and the high-gap inequalities suffice for the expected comparison.
+
+All marked sources stay in the complete FORMAL length-one fiber: their incoming changes, reset markers and entire initial (1,2) packet remain fixed. The finite input-cylinder guards apply to these marked ordinary integers, not to every unobserved formal reset. Full preselection in mean has been restored, while samplewise ordinary-integer attachment remains absent.
+
+7. THE NATIVE-PROFILE CONDITION REJECTS THIS SPECIFIED PULSED SUPPORT
+
+Every eligible plateau-interior reset has height zero. Three height-one pulse sites would span at least 80 positions, so its incoming54 can contain at most two elevated sites. Its entire incoming profile is therefore in the formal P2 class.
+
+The upper on eligible sources outside those interiors survives the changed endpoints:
+
+  * A fixed native window contributes at most two resets: the marked source and its true packet image. Incoming edges have exponents at least two. The held fourth endpoint belongs to the next gap's accounting.
+  * A high-gap initial fringe spans at most 55 positions for the first-edge drop, or 56 for the guarded head gap. Resets cannot be adjacent, giving at most 28.
+  * There are at most N+1 high gaps and at most 34 head indices.
+  * Low gaps and the final ascents have maximal one-runs longer than 47, so they contribute no additional eligible short-run reset. The corrected pulse guard also protects the final plateau boundary.
+
+Thus at most 2N+28(N+1)+34=30N+62 eligible sources lie outside the plateau-interior profile class. Their individual weights are below one, yielding the strict weight upper in Section 18.6.
+
+Imposing the accepted target-necessary global profile mean bound at most 32725 then gives
+
+  E W(M_tilde_plus) < 30N+32787 < 3T/16+32787 < T/3.
+
+The last comparison follows from 7T/48>32787. The older allowance 81730 also gives a contradiction at the actual T; the refinement is not essential to this rejection. The genuine preselection necessity itself is strictly above T/3, since its coefficient is at least 23343/68000 and
+
+  23343/68000-1/3 = 2029/204000 > 0.
+
+This contradiction does not assert that the formal support already satisfied native injectivity. Adding that missing necessary coordinate is what rejects it. It also does not bound all alternative supports or the actual rich-profile complement.
+
+8. GAIN, PRIOR RELATIONSHIP AND REMAINING SCOPE
+
+OAK already supplied the four-edge admitted set, the 160-mesh cost of removing the old cylinder, the stronger triple-price estimate, and the pulse/profile sequence. Section 18 adds the second cylinder deletion without increasing the mesh, then pays that mesh with a narrower phase interval, count floor(T/160)-20, schedule 1200..1211, larger gaps and explicit strict price/mass margins. The result is a valid constructive repair of this finite-guard local/mean class.
+
+The rebuilt assignment is distinct from the fixed source rejected in Section 16. It has not been executed numerically. Its fifth native edge, complete native65 floor/cone, longer-history consistency, individual native connectors, actual return and original complete native population remain unproved. The pulse modification supplies the preselection mean and then fails the already known collective native-profile condition on the SAME new observations.
+
+The newer MAPLE7/02 certificate and matching uptake were announced during this review. They are not independently reconstructed or accepted by this Section 18 receipt. Their numerical, predicate-coverage, analytic-transfer and destination-fidelity scopes must be handled separately. They are not needed for the valid, already sufficient profile allowance used above.
+
+The only governing correction required by this receipt is the weak mesh intermediate inequality specified at the beginning. The finite-guard repair, all mass/price conclusions and the subsequent scoped profile rejection are accepted with that correction.
