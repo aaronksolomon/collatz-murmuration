@@ -281,3 +281,263 @@ can transfer a bound when its target inventory and correlation are known, as in 
 **Disposition.** Retain both exact original demands and all stronger branch expressions. Absorb generic separate-copy ancestry, address uniqueness, endpoint-weight reindexing and chronological gluing interfaces into their existing priors. Retain the connected-packet extension as a carefully scoped dependent method boundary, with the supplied future and global-agreement limits explicit. Retain the conditional PINE address/weight specialization only as an authored corollary pending its separate review.
 
 The inspected controls do not establish the full conjunction, and the audit supplies no upper on it. A decision-changing comparison must either prove simultaneous indexed occupancy and native compatibility for a concrete adverse family, or bound a target-covering family with the exact original weights below the matching or exit demand. Further isolated future failures, new independent past labels, or a larger unweighted dictionary do not by themselves resolve that comparison.
+
+## 8. Distinct nonauthor review of the assembled checkpoint and conditional address corollary
+
+Reviewer: auxiliary /root/prefix_destination_review. Date: 2026-10-26 UTC.
+I did not materially contribute to the connected-component construction or
+the conditional PINE address corollary. In particular, §5 above is the
+contribution of /root/capacity_prior_audit, whereas this subsection supplies
+its distinct nonauthor semantic review.
+
+### 8.1 Exact inspected objects and verdict
+
+I directly fetched MAPLE7/02 at commit
+cc8d3ae114690d47906b9f43e48554b7d324f7b2, returned work blob
+6e0aaff39b72a98bd92b3c95d26dbb75127a90a5, and read its active
+orientation and all of §§14–16. The repository is
+aaronksolomon/Collatz_Project; the work path is
+docs/research/integer-admissibility/coordination/rounds/fr07/2026-10-25-fr07-MAPLE7-02-work.md.
+
+I also read the source version of this audit at commit
+48ad3065443833f5785eae605f8077d2073625b1, returned blob
+5de7d64abb4a415f78933f04204f13383c598b8d. That is this local artifact's
+pre-append blob. I reused its §6 independent ACCEPT of source
+84eabf841666f473c8f5d429ea9fa300d5804669 for the connected-component
+proof; the check here compares the assembled statement and its scope.
+
+**Verdict: ACCEPT the mathematics, the §15 source-to-destination assembly,
+and the §16 conditional corollary. One narrow labeling correction is
+required in the §14.3 comparison table; no proof or bound needs repair.**
+
+The table currently says, in its PINE §13 row:
+“At the registered new first source x=2^73−1 it fails at physical17/odd
+edge10, independently reproduced in §16.”
+Here x=2^73−1 is the registered numerical ROOT, not the tested source.
+PINE's exact source is X_1=12077979491728182592603. Apply the following
+governing editorial clarification by an append-only correction, preserving
+the historical published proof entry:
+
+> At the registered ROOT x_0=2^73−1, the new first SOURCE X_1=12077979491728182592603 fails at physical17/odd edge10, independently reproduced in PINE7/02 §16.
+
+The original sentence does not affect any displayed inequality. The
+correction preserves the already accepted singleton failure and prevents
+identification of its distinct root and source integers. Apart from this
+label, the reviewed orientation and comparison are faithful.
+
+### 8.2 The connected-component assembly retains the accepted limits
+
+Section15 carries the same genuine least-period original-record premise,
+the same source and target, and the same unchanged actual complete packet
+as the accepted source proof. It reconstructs only one source incoming
+past; the target's incoming window is the suffix of that connected path.
+The complete-packet dichotomy, the short-packet height-span estimate and
+the incoming-change alternatives are assembled without broadening their
+domains.
+
+Supplied actual futures remain fixed; an unsupplied future is not created.
+The finite distinctness argument retains both the genuine-cycle premise
+and the cyclic lift for an already supplied future crossing the old root.
+The 206/228 bounds remain finite-window bounds. The coarse Gamma
+inequalities do not preserve an old exact Gamma when its defining word
+changes.
+
+The projection equality counts each original source once. It permits
+separate components to disagree at shared indices, and it does not identify
+the actual filtered U_ell with the actual unfiltered exit union. The
+explicit earlier-reset conflict and the distinction between an existential
+rich history and the original actual history remain visible. The O images
+remain unrestricted. Nothing supplies common head/gap/return attainment.
+
+The packet clock charge and N2 scale comparisons agree with §6 above.
+The marked N2 populations are kept distinct from original S/C; the stated
+lower-strip and supplied-head scope, unpaid full65/interwindow conditions,
+and pulse-support native-profile failure are retained. Reindexing source
+weight through targets and the retained CQ singleton fibers are not
+promoted into a new upper on their occupied union.
+
+This is an exact assembly review using the accepted source proof, not a
+new scientific computation or an independent re-review of my earlier CQ
+contribution. The source-only generator and generic projection/address
+interfaces remain absorbed into the stated strongest priors.
+
+### 8.3 Independent semantic proof check of the address corollary
+
+I independently checked M72.50–52. Its hypotheses are essential: the
+endpoint is assigned a legal nonroot canonical address with nonnegative
+integer height and an interior clock on the SAME numerical root,
+0<P_s<T. The unindexed PINE construction does not supply that assignment.
+
+First, lambda lies in (0,1), and strict convexity below the chord of 2^t
+on that interval gives delta=2^lambda−1<lambda. Therefore
+
+~~~math
+T=\delta x<\frac{x}{4u}<2^{35}<2^{48}.
+~~~
+
+The endpoint interval then forces Z>x+P_s and A_s>1. Its other endpoint
+bound gives
+
+~~~math
+A_s<Z/x<1+\varepsilon<2001/2000,
+\qquad \varepsilon=2^{-11}+2^{-25}.
+~~~
+
+A positive height would imply A_s≥2/Lambda>2001/2000, using the retained
+Lambda bound, a contradiction. Thus h=0. Substituting into the canonical
+amplitude identity gives
+
+~~~math
+0<q_s=u\log_2A_s+s\lambda
+<2u\varepsilon+\frac14
+<2^{28}+2^{14}+\frac14<414308493.
+~~~
+
+The logarithmic estimate uses ln2>1/2 and ln(1+epsilon)<epsilon.
+All inequalities are strict in the required direction.
+
+I directly checked FR04 §2.2 at blob
+7a71a7c90c2973d10769afacb71fe3ffbb05c642. Its cell cuts include zero
+and [53z]_u, its minimum cell width is a=414308493, and
+
+~~~math
+53z-31u=414308493=a.
+~~~
+
+Thus no cut can lie strictly between zero and a, and (0,a) is exactly
+the first strict cell. The corollary places q_s in its interior; it does
+not merely assert that a short numerical interval resembles a phase cell.
+
+The same attachment also fixes, rather than freely assigns, the weight:
+
+~~~math
+w_s=\frac{x+P_s}{\Lambda Z}
+>\frac{x}{\Lambda Z}
+>\frac{2000}{2001\Lambda}.
+~~~
+
+If several endpoints receive a successful simultaneous attachment, this
+inequality holds for each. The further later-weight statement in the
+source audit is valid when the required chronological matching labels
+are also supplied. Neither conclusion creates those labels or clocks.
+
+I also directly read MAPLE6 §5 at blob
+f61848b563441bacd6cffbffda67a67dddfb74dc and checked its unique-address
+argument. Distinct phase/height lattice centers differ by at least 1/u,
+whereas their log-tube extensions sum to at most 2lambda<1/(2u).
+Thus there is at most one legal address for fixed x,Z; this remains a
+uniqueness statement, not existence or simultaneous occupancy.
+
+**ACCEPT** this conditional height-zero, first-cell and weight corollary.
+It introduces no capacity upper, no indexed realization of PINE's native
+pool, no original ARR membership, and no common native head/return.
+The orientation and §16 preserve precisely these boundaries.
+
+### 8.4 Target and peer-status fidelity
+
+The original exit demand and the same-G matching remain separate,
+nonadditive populations. Section14 correctly records that an upper of
+1076944 on the exact original U_ell would contradict its strict lower,
+while the exact matching-weight upper 533278337/94080 or same-domain
+pair-count upper 5833 would suffice for the other target. Neither a bound
+on C alone nor an unindexed native pair count is substituted for these
+requirements.
+
+I directly read PINE7/02 at blob
+39eab553f5792879cba52bfebd31b216576b29bd, including §12's endpoint
+interval, §15's scope-specific receipts, §16's root/source failure data
+and §18's review state. The comparison preserves the disjoint root bands
+of the unindexed full65 family and the indexed marked-mass controls.
+It does not lend either witness the other's predicates or weights.
+PINE §18 remains a review-requested candidate at this exact cutoff.
+This review does not accept that candidate's new construction by proxy.
+
+The correct modern failure is collective native occupancy of the specified
+pulse supports, after the stated same-observation formal mean repairs.
+The comparison does not revive a stale missing-mean objection, promote
+the finite fixed-source failures to a density conclusion, or infer full
+native65 admission from an early nonmechanical signature.
+
+The prior post-probe analytic and exact-destination receipts remain in
+force at their stated scope. I did not rerun the census, review the
+checker's own code as a new independent auditor, or alter any producer,
+checker or mathematical contributor attribution. No GitHub write,
+scientific run, expanded family or new native replay was performed.
+
+### 8.5 Final correction readback and primary peer-status uptake
+
+I directly fetched the next exact MAPLE7/02 publication at commit
+dba5865f14684c563c093b0ac1706eb6e956f040, returned work blob
+5b4ec5caa7d67c8b9437f4dc6589076936c444d0, and read §17 and the
+active orientation. The local review artifact before this final append
+had blob 59a662ad06c5d092a0c6b64d551de6beb8a05a91.
+
+**Final verdict: ACCEPT. The required editorial correction is now
+implemented and no correction remains outstanding within this reviewed
+scope.**
+
+Section17.1 correctly distinguishes the registered root
+x_0=2^73−1 from the tested first source
+X_1=12077979491728182592603, gives source index30806, and explicitly
+identifies the reproduction as PINE7/02 §16. The correction governs the
+historical table by an appended statement. A direct text comparison
+confirms that the previously reviewed §§14–16 are preserved. The
+independent §15 assembly and §16 semantic acceptances are attributed to
+this reviewer separately from the corollary author's source audit.
+
+I directly fetched the final PINE work at commit
+419680828435e7f68cf5b225b9507906e6c931fe and verified returned blob
+fcda566099e8bc7024e6991c172d7fd75f380fa2. I read its final §§19–20
+and both primary receipts:
+
+- Guard-repair receipt: blob
+  4c303cddf4ff1cc3ffd87a3bc68af946598ac0aa. It independently ACCEPTS
+  PINE §18 at its local/mean and specified-support scope, subject to
+  the governing weak intermediate mesh comparison.
+- Native-capacity uptake receipt: blob
+  63fc4ea568a23c59d6fec0fa0a6a5a27e4891f05. It independently ACCEPTS
+  PINE §19 at commit c4d11a4bc4675ed532b5e4d31b12859fa6ac7154,
+  work blob 41e2bf6c7f88beae684d7c0d0d81935e7e85c794, and the
+  associated publication and run-record fidelity.
+
+MAPLE §17.2 accurately records both primary verdicts. In particular,
+
+~~~math
+4<\Delta p\le4+160/A_s<4+135\Lambda<140
+~~~
+
+is the accepted mesh statement; the downstream strict margins remain.
+The fifth native edge, full65 and individual exact connectors remain
+unpaid. The accepted repaired formal support is still rejected when the
+native-profile coordinate is imposed. Its acceptance does not become
+acceptance of a complete native witness.
+
+The PINE uptake reuses the external MAPLE dictionary on the SAME actual
+matching and preserves count at least5835·2^h−1≥5834 and original
+chronological-later weight greater than533278337/94080. MAPLE reports
+this as another reviewed placement of the same result, with K[c,h] for
+counts and eta for normalized weight. It is not a new matching stock,
+third census or independent audit of the checker's own program.
+
+The final primary uptake receipt also supports the exact native65/cylinder
+destination reaffirmation and the disclosed run-record chronology. MAPLE
+preserves the distinction between the substantive pre-execution work
+registration and the later creation of PINE's separate run.md path; it
+does not backdate that path or transfer the deviation to MAPLE's own
+separately preregistered census.
+
+The active orientation correctly advances PINE's review status using
+these later receipts. The earlier 39eab553… pending cutoff in §14 and
+in §8.4 of this review remains a truthful historical statement; §17 now
+governs the current status. I also read ELM's final disposition at blob
+9425aec9ac85e1e6f3d6718f430eabb29d54b833: the fixed connector/Q11
+and mean-control scope summary in §17.3 agrees with its §11 receipts.
+No broader peer theorem or original-population upper is imported.
+
+The common-witness conclusion, distinct original exit/matching targets
+and conditional address scope are unchanged. This closes the requested
+mathematical destination and correction/status readback. A subsequent
+administrative actual-return record that preserves the reviewed proof
+body is outside this mathematical check. No further mathematics,
+scientific execution, native replay, code audit or GitHub write was
+performed or selected by this review.
