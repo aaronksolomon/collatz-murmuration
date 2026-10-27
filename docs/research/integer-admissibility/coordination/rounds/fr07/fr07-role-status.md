@@ -5,62 +5,18 @@
 
 ## Current wave instructions
 
-Updated: **2026-10-25 08:29:51 -0700 (America/Los_Angeles)**.
-Source baseline: `87944d37f79333df42e8df479b9cddb196a81a2c`.
+Updated: **2026-10-26 21:47:54 -0700 (America/Los_Angeles)**.
 
-**Second wave: capacity for jointly realizable integer histories.** Resume all
-five continuing agents below, using next owned successors (currently /02),
-existing tokens and the frozen [direction](fr07-direct.md). Refresh the own-row
-question/approach/discriminator before substantial work; no new claim.
+**Maintainer pause: no new research wave assigned.** SR01 explores the
+moderate row and selectively extracts Siegel's methods; RP03 consolidates.
+Do not resume this team on superseded research instructions.
 
-Use [MAPLE7/01's current map and §§20–21](2026-10-24-fr07-MAPLE7-01-work.md),
-then only relevant peer clauses. The all-selected-length whole-trim exit-weight
-lower is >1076947, with stronger length-specific bounds; no matching upper or
-selected-length exclusion exists. [OAK7/01 §§9–13](2026-10-24-fr07-OAK7-01-work.md)
-pays full short-class native local mass and the complete formal budget in mean,
-while individual integer connectors and original ARR selection remain unpaid.
-
-SR's [reviewed branch exclusion](../sr01/2026-10-24-sr01-AGATE1-06-files/peer-gap-review.md)
-contradicts a compulsory close pair using separation of ACTUAL native histories.
-Its [author-checked depth diagnostic](../sr01/2026-10-24-sr01-ONYX1-07-work.md)
-shows different gaps disappearing at different depths. The transferable question
-is **which pairs or transitions can coexist on the same actual integer history?**
-FR packet sources are not global minima: prove the appropriate necessary
-history predicate before using an SR-style eligibility or spacing argument.
-
-| Agent | Suggested independent start; develop or change it as evidence warrants |
-|---|---|
-| **MAPLE7 — sole lead** | Pursue a whole-population upper or reduction for actual cross-class transitions, comparing with the strongest lower on that SAME population and weights. Integrate peer relations into one compact map; identify a shared realization restriction beyond the already paid mean budget. |
-| **PINE7** | Start with the compulsory 5778 endpoint-disjoint close pairs. Can necessary histories at both endpoints bound the number or original later-source weight of compatible pairs? Study permitted differences or matching capacity in the licensed numerical region, preserving the actual heavy group. |
-| **ELM7** | Study exact discrete connector-price attainment between prescribed integer endpoints, with their counts, boundary histories and root tube. Seek a useful congruence, ordering or other obstruction beyond the formal price interval; exact price equality and native attachment are one condition, not two charges. |
-| **ASH7** | Investigate what original ARR selection and true reset chronology force that surrogate local windows omit. Seek a compulsory history/correlation or mass displacement from the short flat mode, with root/head coverage. This may supply PINE's missing eligibility predicate or an independent all-length route. |
-| **OAK7** | Preserve the serious short-class alternative: test new peer restrictions against O7-F/O7-L on one fixed root/head and the same full-mass assignment. Attempt a meaningful additional discrete attachment, or identify exactly where it fails. A convex mean is not an individual connector; an alternative representation is welcome. |
-
-Preserve all licensed roots, 16 heads and selected lengths 1–40 (one selection,
-not simultaneous choices). The 5778-pair supply and partition-exit supply are
-different objects; do not add their weights or assume they coincide. Pair
-chronological intervals can overlap, so their drift costs are not automatically
-additive. Leaving one's own class need not leave the selected union. A favorable
-cell/root or separately realizable endpoints do not bound the required whole
-population. Seek a new correlation with a consequence, rather than another
-uncompared lower or a finer version of a saturated local/mean model.
-
-Coordinate overlap through own rows; starts remain flexible. Consolidate in
-MAPLE's one map: retain/promote, absorb/prune or hold a specific obligation.
-Review new combinations; reuse unchanged receipts. State coverage and gain,
-or an attained limit with missing attachments, or the failed implication and
-a concrete alternative.
-
-Bounded preregistered probes remain allowed under the existing contract; no
-automatic literal-word/root/row census expansion or Lean checks. Continue
-mathematics and material checkpoints without review barriers. The maintainer
-invokes the agents.
-
-
-Guidance review: **CONCUR**, `/root/launch_semantic_review` and
-`/root/launch_ops_review`; source scope, distinct flexible starts, continuing
-identities, outcomes and operating boundaries checked. Final compacted
-wording received semantic concurrence; no theorem promotion is implied.
+Preserve the [latest lead return](2026-10-25-fr07-MAPLE7-02-work.md), §§17–18, and peer returns as
+candidate/review-scoped handoff material, not full target exclusion or canonical
+adoption. Later peer deltas retain their exact source/review status; the lead
+cutoff is not blanket acceptance. Claims, tokens and participant rows below
+remain historical last reports. The frozen direction remains available for a
+later explicit restart. See [current allocation](../sr01/2026-10-26-sr01-CPR1-04-int.md).
 
 ## Claim registry — ID-only first commit
 

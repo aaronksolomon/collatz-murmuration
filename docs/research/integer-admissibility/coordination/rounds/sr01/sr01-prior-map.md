@@ -1,5 +1,14 @@
 # SR01 focused prior map — current wave and preserved baseline
 
+## Research/consolidation intake — 2026-10-26
+
+Use the [current board](sr01-role-status.md) and [focused source selection](2026-10-26-sr01-CPR1-04-int.md).
+The late [AGATE review/disposition receipt](2026-10-24-sr01-AGATE1-06-files/peer-gap-review.md)
+records accepted earliest-branch exclusion and T08 analytic acceptance;
+earlier pending status rows do not override it. ONYX/07's diagnostic and
+O6.5/O6.6 retain separate review obligations. Siegel is selected for extraction,
+not imported as a theorem here; the fixed-row hypothetical is unchanged.
+
 ## Current moderate-row wave — selected 2026-10-24
 
 Use the [successor direction](sr01-direct-02.md) for (10456,6597). The original

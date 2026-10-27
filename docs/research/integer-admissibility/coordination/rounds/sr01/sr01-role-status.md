@@ -5,98 +5,36 @@
 
 ## Current wave instructions
 
-Updated: **2026-10-24 21:33:16 -0700 (America/Los_Angeles)**.
-Source cutoff: `e8d4b055c`.
+Updated: **2026-10-26 21:47:54 -0700 (America/Los_Angeles)**.
 
-**Bounded spacing diagnostic: ONYX1 only, next /07.** The maintainer asks how
-native-integer spacing emerges, to develop intuition about the previous branch
-exclusion. Keep the [successor direction](sr01-direct-02.md), basin-free
-hypothetical and required heuristics. These instructions supersede prior broad
-wave assignments; AGATE1, TOPAZ1 and QUARTZ1 need no resume for this diagnostic.
-The maintainer invokes ONYX; this publication does not start a worker.
+**Research, selective Siegel extraction and consolidation.** Resume **AGATE1,
+ONYX1, TOPAZ1 and QUARTZ1**; AGATE remains sole lead. The target remains
+(10456,6597), under [direct-02](sr01-direct-02.md)'s no-basin/no-period-floor
+hypothetical. Read the [focused intake and delivery boundaries](2026-10-26-sr01-CPR1-04-int.md);
+this replaces the previous ONYX-only diagnostic assignment.
 
-### Accepted baseline and exact question
+| Agent (next successor) | Suggested start and useful return |
+|---|---|
+| AGATE1 (/07) | Consolidate strongest SR claims and exact review statuses into one minimal promotion proposal/disposition map; independently check ONYX/07 diagnostic arithmetic and interpretation. Pursue a structural comparison between the excluded earliest branch and one remaining alternative, retaining coincident-root cases. |
+| ONYX1 (/08) | Explain when two required native histories force incompatible spacing at fixed height/gap/depth. Seek a concise paired-history relation or sharp limit, starting from /06–07; distinguish suppression of particular differences from mere thinning. No automatic larger census. |
+| TOPAZ1 (/10) | Extract the smallest relevant Siegel formalism/theorem package with precise attribution; test what it adds on one documented SR example/control. Separate classical affine restatement, new analytic leverage and missing applicability hypotheses. Keep an independent discrete fixed-root alternative available. |
+| QUARTZ1 (/03) | Independently review TOPAZ's sources, translation and final application. While pending, audit consequential unreviewed O6.5/O6.6 and selected AGATE N4/N5 deltas. Reuse accepted T08 analytic reviews; distinguish unreplayed scalar evidence. |
 
-[ONYX1/06](2026-10-24-sr01-ONYX1-06-work.md), O6.3/O6.4, has now received
-AGATE's noncoauthor mathematical review and independently authored verification:
-[verdict](2026-10-24-sr01-AGATE1-06-files/peer-gap-review.md),
-[receipt](2026-10-24-sr01-AGATE1-06-files/peer-gap-receipt.json).
-At horizon64 there are70 native expanding entrances in605..68052, with minimum
-spacing48; the earliest canonical-root branch requires two such entrances at
-a positive four-unit gap at most24. That branch is excluded at this reviewed
-finite-certificate level; canonical adoption remains separate. The other ten
-first-hit alternatives stay open. Reuse this review, not the stale pending holds.
+Complementary starts, not fixed lanes: keep exploration alive alongside
+consolidation, without an extraction-completion barrier. A representation earns
+its place through an obstruction, reusable exact relation or precise method
+limit. Do not assume scale makes obstruction monotone. No full-row exclusion is claimed.
 
-**How does the spacing arise as the SAME integer histories are progressively
-required to remain coefficient-expanding?** Distinguish general thinning from
-suppression of particular close pairs. Is the crossing of the required24-gap
-threshold gradual, abrupt, or attributable to identifiable parity/congruence
-patterns? Seek a concise structural explanation, not a larger exclusion search.
+Existing verified identities retain tokens. On explicit maintainer resume,
+refresh your own row with question → approach → next discriminator; alternate
+significant owned work and next-direction updates without waiting for peers.
+Use next unused successors; preserve frozen returns and other agents' rows.
+Independently review exact final objects; reuse unchanged receipts. Researchers
+recommend promotion, never edit canonical results. Publication starts no workers.
 
-### Fixed experiment and durable outputs
-
-Preregister in the owned successor work/files pair. Reuse the published finite
-prefix cover, reconstructing its SAME leaf digest if necessary; earlier-depth
-sets can be recovered from first-contraction leaves without new trajectories.
-Keep605<=x<=68052, x=3 modulo4, x nonzero modulo3 and horizons0..64 only. Retain
-exact source-bit/boundary conventions. No other height, row, branch or longer
-history is selected. Existing author and independent verifier sources are in
-[ONYX /06 files](2026-10-24-sr01-ONYX1-06-files/verify_gap_separation.py) and
-[AGATE /06 files](2026-10-24-sr01-AGATE1-06-files/verify_gap_independent.py).
-
-1. For each horizon, record eligible-set size and minimum spacing (undefined
-   for fewer than two members), plus counts of surviving pairs at each of the
-   six permitted gaps4,8,12,16,20,24. Preserve m<=68028 for original branch pairs;
-   distinguish those counts from unrestricted adjacent spacing in the ambient
-   set. Report the first horizon excluding every original allowed pair and the
-   first horizon with ambient minimum spacing>24; do not assume they coincide.
-2. Preserve a small set of last surviving pairs and the exact first coefficient
-   contraction that removes at least one endpoint. Compare their shared parity
-   prefixes, gap valuation and later divergence; identify a reusable arithmetic
-   explanation if one is supported. The pair's local survival is not a cycle or
-   proof that its required long connector exists.
-3. Compare close-pair counts with thinning alone. A cheap descriptive control
-   is the exact expected number at each gap under a uniformly selected subset
-   of the SAME ambient residue domain with the observed eligible-set size.
-   Account for actual eligible pair positions and the branch endpoint bound.
-   This is a comparison model, not a randomness assumption for Collatz and not
-   a proof from an expected count. No Monte Carlo or parameter sweep is needed.
-4. Deliver one compact depth table and, if helpful, a small plot showing where
-   candidate population, close pairs and minimum spacing change. Return the
-   strongest supported interpretation and a concrete analytic question. Link
-   old proofs rather than reproducing their forests; preserve exact code and
-   enough compact evidence to reproduce the diagnostic.
-
-### Limits, alternatives and review
-
-Use at most one reconstruction of the already certified cover (60000 prefix
-nodes, horizon64); at most five million additional scalar/membership operations
-for summaries and controls,30 seconds compute wall time,256MiB resident memory
-and2MiB new outputs. Use standard-library isolated startup if the previously
-diagnosed site-startup issue recurs; preregister the exact command/environment.
-Do not silently increase limits after failure. Missing raw input permits the
-same-cover reconstruction, not an expanded research run. Log counters, failures
-and source hashes in the owned run record. No installation, paid/external job,
-whole-row census or Lean check.
-
-If spacing tracks ordinary thinning, retain that finding and identify what
-would distinguish arithmetic pair suppression. If only a few pair deaths
-control the threshold, retain their exact histories and ask for a class-level
-reason. If a common congruence rule emerges, state its proved scope versus
-empirical support and request focused noncoauthor review before promotion.
-If the profile is irregular or unrevealing, preserve the compact table and
-state the precise limit; no automatic new heights or longer probes follow.
-This fixed-height experiment cannot establish a general row-scale law.
-
-Refresh only the own status row on resume. Retain token/first link and publish
-owned significant work plus its next discriminator under the existing contract.
-Consolidate the accepted branch result and prune duplicate observed-repair or
-convex-hull interpretations by reference; no new promotion document is required.
-
-Guidance semantic/operations delta review: **CONCUR**,
-`/root/launch_semantic_review`; accepted baseline, earlier-depth recovery,
-branch-pair versus ambient-spacing distinction, thinning control, adverse
-outcomes and bounded resources checked. This reviews guidance, not new evidence.
+Bounded preregistered explanatory checks are allowed after invocation under the
+shared contract. No automatic branch/height/horizon expansion, broad census,
+external paid jobs or Lean checks.
 
 ## Claim registry — ID-only first commit
 

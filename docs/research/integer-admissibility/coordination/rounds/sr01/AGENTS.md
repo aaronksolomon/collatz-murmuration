@@ -22,11 +22,12 @@ work and next direction. Continue immediately; no approval/all-peer wait.
 
 ## Current continuing wave
 
-The maintainer selected the moderate row (10456,6597) on 2026-10-24 and assigned
-**AGATE1, ONYX1 and TOPAZ1** on the board. Follow the successor direction above;
-the frozen 65/41 direction is historical for this wave. Existing verified
-researchers retain their claims/tokens and do not repeat startup. QUARTZ1 is not
-assigned this wave. Earlier fresh-launch wording below records the original launch.
+The maintainer confirmed on 2026-10-26: **SR01 research, CR17/FR07 paused,
+RP03 consolidation**. The board assigns continuing **AGATE1, ONYX1, TOPAZ1 and
+QUARTZ1**; AGATE remains sole lead. Follow the successor direction for
+(10456,6597), the current board and its linked selective literature intake.
+Existing verified researchers retain claims/tokens; no repeat startup. The
+frozen 65/41 direction and fresh-launch wording below are historical.
 
 ## Team and launch
 

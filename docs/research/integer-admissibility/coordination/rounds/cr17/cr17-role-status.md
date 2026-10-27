@@ -5,59 +5,18 @@
 
 ## Current wave instructions
 
-Updated: **2026-10-25 08:29:51 -0700 (America/Los_Angeles)**.
-Source baseline: `87944d37f79333df42e8df479b9cddb196a81a2c`.
+Updated: **2026-10-26 21:47:54 -0700 (America/Los_Angeles)**.
 
-**Second wave: joint integer histories and compulsory numerical relationships.**
-Resume all five continuing agents below, using next owned successors (currently
-/02), existing tokens and the frozen [direction](cr17-direct.md). Refresh the
-own-row question/approach/discriminator before substantial work; no new claim.
+**Maintainer pause: no new research wave assigned.** SR01 explores the
+moderate row and selectively extracts Siegel's methods; RP03 consolidates.
+Do not resume this team on superseded research instructions.
 
-Start from [OTTER17/01 §§17–19](2026-10-23-cr17-OTTER17-01-work.md) and the
-[first-wave assessment](2026-10-24-cr17-CPR1-03-int.md), then only the source
-clauses needed. SR now supplies an independently reviewed example: two actual
-entrances required within 24 cannot both belong to a fixed-height native-history
-set whose minimum spacing is 48 ([proof/review](../sr01/2026-10-24-sr01-AGATE1-06-files/peer-gap-review.md)).
-The [author-checked diagnostic](../sr01/2026-10-24-sr01-ONYX1-07-work.md)
-describes fixed-domain thinning; a general spacing law and generic root coverage
-remain open.
-
-**Common question:** which necessary dependence between actual integer phases
-is lost when we allow their histories or completions to vary separately? Seek
-an incompatibility with a relation that the SAME hypothetical cycle must supply.
-Forbidden differences, joint continuation, discrete completion and a new invariant
-are open possibilities. Compare history depth with numerical allowance and row
-detuning; the intuition that length forces incompatibility remains a hypothesis.
-
-| Agent | Suggested independent start; develop or change it as evidence warrants |
-|---|---|
-| **OTTER17 — sole lead** | Identify a compulsory pair or collection of actual phases and the numerical relationship closure imposes. Seek a rejecting comparison with native eligibility, while maintaining the compact common map. Treat the joined zero-defect case explicitly; a new description of joining alone leaves it open. |
-| **HERON17** | Establish the root/phase coverage needed by such a comparison, starting from first-canonical-failure geometry or an alternative cut. Carry the same histories through rerooting; isolate exactly where a minimum/canonical separation helps and where coincident or tied roots require another relation. |
-| **BOBCAT17** | Study joint arithmetic of nearby actual entrances: which permitted differences cannot support both required histories or endpoints? Develop a class lemma or compressed certificate beyond separate cylinder admission; shared next-bit arithmetic is prior, so identify its new consequence. |
-| **ORCA17** | Investigate the tradeoff between height, depth and simultaneous integer occupancy. Distinguish thinning from suppression of particular differences; seek a parameterized relation or informative limit. Indexed transport/order is a serious alternative, with the known equality on closed profiles respected. |
-| **BISON17** | Challenge the leading incompatibility using one declared integer construction at its actual height/history budget, or expose the exact first failed attachment. Test discrete/nonconvex additions against the known false candidates; distinguish root pinning from averaging different rational roots. |
-
-Keep an alternative alive through first challenge; coordinate overlap through
-own rows without peer waits. Preserve noncoprime, high-height and coincident-root
-cases; state the complement of partial results.
-
-Consolidate in OTTER's one map: reuse/absorb, retain new gain, or hold a specific
-obligation. Review consequential combinations; reuse unchanged receipts. Coarse
-joining, exact recurrence and observed-prefix repair costs are priors;
-SR's observed-repair/hull equivalence is reviewed in
-[ONYX/06 peer deltas §4](../sr01/2026-10-24-sr01-ONYX1-06-files/peer-delta-review.md).
-A useful return is a covered strengthening, an attained limit with all missing
-conditions named, or a precise failed implication and a concrete alternative.
-
-Bounded preregistered probes remain allowed under the existing contract; no
-automatic census expansion or Lean checks. Continue mathematics and material
-checkpoints without review barriers. The maintainer invokes the agents.
-
-
-Guidance review: **CONCUR**, `/root/launch_semantic_review` and
-`/root/launch_ops_review`; source scope, distinct flexible starts, continuing
-identities, outcomes and operating boundaries checked. Final compacted
-wording received semantic concurrence; no theorem promotion is implied.
+Preserve the [latest lead return](2026-10-25-cr17-OTTER17-02-work.md), §§11–12, and peer returns as
+candidate/review-scoped handoff material, not full target exclusion or canonical
+adoption. Later peer deltas retain their exact source/review status; the lead
+cutoff is not blanket acceptance. Claims, tokens and participant rows below
+remain historical last reports. The frozen direction remains available for a
+later explicit restart. See [current allocation](../sr01/2026-10-26-sr01-CPR1-04-int.md).
 
 ## Claim registry — ID-only first commit
 
