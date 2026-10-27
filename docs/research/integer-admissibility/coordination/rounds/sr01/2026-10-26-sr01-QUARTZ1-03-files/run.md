@@ -22,3 +22,19 @@ FAIL/PARTIAL: preserve stdout/stderr and first failure, retain unaffected analyt
 ## Outcome
 
 Pending execution at publication. Append measured outcome after the bounded check; never substitute a source author's PASS for an independent execution.
+
+### Executed outcome — appended 2026-10-26
+
+The original preregistration was published at commit e446e874ddd5d8a61317f4df0b62d072dd5c5dbb before the run. One bounded run completed successfully:
+
+```bash
+(ulimit -v 262144; timeout 30s python -S verify_n4_n5.py > scalar-receipt.json 2> scalar-stderr.txt)
+```
+
+Exit code 0; stderr empty; Python 3.13.5. Measured internal wall time 0.030721 seconds, peak resident set 44672 KiB. No retry or limit change. The independently written code is [verify_n4_n5.py](verify_n4_n5.py), exact Git blob fa35f56e3690fa82f84a2625c13ef2608a298464; SHA-256 9740f2168e31ec63398724df2a1ab4f51558b7bab5d97552719f7580d0bd91e4. Published code readback matches the executed blob.
+
+[Machine receipt](scalar-receipt.json): PASS_NONCOAUTHOR_N4_N5_SCALARS. Exactly 54 printed transitions, 52 proper-prefix coefficient checks, 19791 fixed cap terms, and 168 guarded hull evaluations were checked. Both words have 17 odd inputs, the stated exact numerator/address and first strict descent at boundary 27. All three hulls pass both prefixes at boundaries 0..26 and reject at 27; the displayed boundary-21 floors and strict rational endpoint inclusions are exact. No new roots or unknown native edges, P20 provenance/coverage replay, E64 reconstruction, or source-author implementation import.
+
+Original pretty-printed stdout has SHA-256 9eafc03533c615d93f8ae703c28c1f2c4986e64d2a04fad8b81bb470448b5496. The repository receipt is the same JSON object serialized compactly, so its byte digest is different; do not conflate the two serialization hashes. The input object hash recorded by the program is d09b89f8256a38acbb67bd57ca6ea5ff51ccadf940ea5c77f1bdf081679d09fb. Reproduction regenerates the same mathematical fields; elapsed time, Python version and memory naturally depend on the runtime.
+
+This closes only the named N4/N5 scalar check. The independent analytic review and retained source/target boundaries are in the parent QUARTZ1/03 review. The older 220/298 saved-graph count and source-edge provenance remain outside this receipt.
