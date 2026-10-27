@@ -1,0 +1,29 @@
+{
+  "status": "PASS_STATIC_SUMMARY_ALIAS_AUTHOR_CHECK",
+  "old_summary": {
+    "size": 70,
+    "minimum": 703,
+    "maximum": 67583,
+    "minimum_spacing": 48,
+    "native_residue_condition": true,
+    "old_gap_counts": {"4":0,"8":0,"12":0,"16":0,"20":0,"24":0}
+  },
+  "alias_summary": {
+    "size": 70,
+    "minimum": 703,
+    "maximum": 67583,
+    "minimum_spacing": 48,
+    "native_residue_condition": true,
+    "old_gap_counts": {"4":0,"8":0,"12":0,"16":0,"20":0,"24":0}
+  },
+  "alias_rule": "(E64 minus {1055}) union {67535}",
+  "alias_pair": [67535,67583],
+  "alias_ratio": {"numerator":67583,"denominator":67535},
+  "ratio_below_Q": true,
+  "missing_native_history": {"word":"1111001100","length":10,"odd_count":6,"action":"contract"},
+  "existing_leaf_tests": 2077,
+  "new_native_edges": 0,
+  "interpretation": "Static residue/size/extrema/min-gap summaries do not imply the ratio obstruction. The alias is NOT E64 and NOT a target survivor.",
+  "source_sha256": "072e0c1229cbe5aad87b8c3e9b5301d56218f05bf2cd1723843effc5ac98a407",
+  "leaf_sha256": "5c0a9b9097c5db2f8e7541593c9f7c8a99c90a2ed5197b0900913360881bcae8"
+}
