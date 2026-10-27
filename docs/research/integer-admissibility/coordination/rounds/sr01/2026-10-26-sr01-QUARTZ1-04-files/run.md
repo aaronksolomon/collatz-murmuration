@@ -32,3 +32,17 @@ PASS closes only R07's new static-set ratio/top guard arithmetic in combination 
 ## Execution outcome
 
 Pending at initial publication. Measured result and artifact hashes will be appended after the single bounded execution.
+
+### Appended measured outcome
+
+Preregistration commit: 86d371198bfb5e6d7ffb5674f339e33cdd5183ae. One run completed, no retry or changed limit:
+
+```bash
+(ulimit -v 131072; timeout 10s python -S verify_ratio.py > ratio-receipt.json 2> ratio-stderr.txt)
+```
+
+Exit0; stderr empty; Python3.13.5; internal elapsed0.002799seconds; peak resident11264KiB. [Machine receipt](ratio-receipt.json): PASS_NONCOAUTHOR_R07_STATIC_RATIO. All2415 unordered ratios on the existing70 values were checked, along with the exact strict ratio/top inequalities and native minimum residue refinement. Zero new roots, native edges, reconstructed cover nodes or other-horizon checks.
+
+Executed and remote-verified [source](verify_ratio.py): Git blob47a299684d4090c7d7551bf0d334c5cacebecc54; SHA-25624a9633a30496078276376ecad77fbef3d8b4a6b7918dea47ea493be4100c92c. Input-array SHA-256d62a57503628bb4ee67fa5ab7bae3d5fe3cd50a27c660c15df638dee85766054. Original pretty stdout SHA-2568dad095ea86612737643aa456dc5acb6854218034b5a492a89586b3d994dd93b. The published receipt retains the same JSON object serialized compactly; it does not have the same byte hash as pretty stdout. Reproduction timing and memory fields are runtime-dependent.
+
+The conclusion and exact source/coverage independence boundary are in [QUARTZ1/04](../2026-10-26-sr01-QUARTZ1-04-rev.md). Completeness of E64 and the larger ONYX/07 diagnostic retain their earlier independent receipts; this execution did not re-prove them.
