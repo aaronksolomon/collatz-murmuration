@@ -1,0 +1,49 @@
+{
+  "status": "PASS_NONCOAUTHOR_ONYX07_DIAGNOSTIC_AUDIT",
+  "reviewer": "AGATE1",
+  "independently_authored_program": true,
+  "imports_peer_producer_or_checker": false,
+  "reconstructed_cover_nodes": 0,
+  "new_roots_or_unknown_native_edges": 0,
+  "leaf_sha256": "5c0a9b9097c5db2f8e7541593c9f7c8a99c90a2ed5197b0900913360881bcae8",
+  "leaves": 2077,
+  "original_entrances": 11242,
+  "checked_table_rows": 65,
+  "membership_checks": 663486,
+  "recorded_affine_updates": 378,
+  "last_pairs": [[34279,34303],[64231,64255]],
+  "first_zero_by_gap": {"4":45,"8":40,"12":58,"16":51,"20":31,"24":61},
+  "expectation_h61": {
+    "numerator": 50990552,
+    "denominator": 21061887,
+    "approximate_only": 2.420986875487462
+  },
+  "negative_controls": {"wrong_count_rejected":true,"wrong_expectation_rejected":true},
+  "scope": "Exact arithmetic/interpretation of published h0..64 old-domain diagnostic; no stochastic or all-row conclusion.",
+  "ratio_application": {
+    "status": "PASS_RATIO_COMPARISON_AUTHOR_CHECK",
+    "E64_size": 70,
+    "E64_max": 67583,
+    "minimum_ratio": {"numerator":40703,"denominator":40655,"approximate_only":1.0011806665846759},
+    "attaining_pair": [40655,40703],
+    "Q": {
+      "numerator": 99895953610111751404211111353381321783955140565279076827493022708011895642232499843849795298031743077114461795885011932654335221737225129801285632,
+      "denominator": 99793888233710926097676673961542382339552034110870991187709058567130998942396826836880350287497238272034603157195937657211050782186192219658614729,
+      "approximate_only": 1.0010227617964118
+    },
+    "Q_times_max": {
+      "numerator": 6751268232832182495150799538595569870125040264823255849232460953675567943188999036946900715626879292380626671551296761444577937290666885947360286867456,
+      "denominator": 99793888233710926097676673961542382339552034110870991187709058567130998942396826836880350287497238272034603157195937657211050782186192219658614729,
+      "approximate_only": 67652.1213104869
+    },
+    "exact_guards": {"Q_less_than_R":true,"Q_times_max_below_old_upper":true,"lower_neighbor":true,"positive_row":true},
+    "first_existing_horizon_ratio_above_Q": 61,
+    "first_existing_horizon_ratio_and_top_guards": 61,
+    "theorem_status": "New same-row proper-first-hit low-height application requires noncoauthor proof review; not full-row exclusion."
+  },
+  "source_sha256": "93b8d4416c7f3b1db3e754fcffbcee8fe3bc56ac78c6900cf537a17ff95a81a0",
+  "expected_transcription_sha256": "75c413fd2c5dbbd9e1cdfc82be89e0fc5c95c13fb5652e1888dff5d97d803728",
+  "elapsed_seconds": 0.3257489769999893,
+  "peak_resident_kib": 20992,
+  "python_version": "3.13.5"
+}
