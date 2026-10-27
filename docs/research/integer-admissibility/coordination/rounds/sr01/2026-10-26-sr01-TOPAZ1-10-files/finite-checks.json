@@ -1,0 +1,151 @@
+{
+  "author": "TOPAZ1",
+  "counts": {
+    "cylinders": 511,
+    "finite_differences": 18,
+    "finite_word_bit_updates": 45,
+    "generated_inverse_trajectories": 0,
+    "generated_native_transitions": 0,
+    "inverse_scalar_examples": 12,
+    "parent_additivity": 255
+  },
+  "cycle_conventions": [
+    {
+      "finite_address": 2,
+      "finite_numen": "1/4",
+      "periodic_address": "-2/3",
+      "periodic_value": "1",
+      "width": 2,
+      "word": "10"
+    },
+    {
+      "finite_address": 1,
+      "finite_numen": "1/2",
+      "periodic_address": "-1/3",
+      "periodic_value": "2",
+      "width": 2,
+      "word": "01"
+    }
+  ],
+  "elapsed_seconds": 0.00651892799999132,
+  "fixed_SR_control": {
+    "actual_step21": 715420,
+    "heads": [
+      {
+        "address": 898485,
+        "finite_numen": "5230367/1048576",
+        "formal_endpoint": "1430840",
+        "least_entrance": 941051,
+        "length": 20,
+        "numerator": 5230367,
+        "odd_count": 13,
+        "word": "11011011010110110101"
+      },
+      {
+        "address": 1796971,
+        "finite_numen": "16739677/2097152",
+        "formal_endpoint": "4292521/2",
+        "least_entrance": 1989627,
+        "length": 21,
+        "numerator": 16739677,
+        "odd_count": 14,
+        "word": "110110110101101101011"
+      }
+    ],
+    "new_trajectory": false,
+    "root": 941051
+  },
+  "independent_review": false,
+  "inverse_selector_scalar_checks": [
+    {
+      "exponent": 4,
+      "inverse_value": 5,
+      "residue_mod9": 1,
+      "x": 1
+    },
+    {
+      "exponent": 2,
+      "inverse_value": 13,
+      "residue_mod9": 1,
+      "x": 10
+    },
+    {
+      "exponent": 3,
+      "inverse_value": 5,
+      "residue_mod9": 2,
+      "x": 2
+    },
+    {
+      "exponent": 3,
+      "inverse_value": 29,
+      "residue_mod9": 2,
+      "x": 11
+    },
+    {
+      "exponent": 2,
+      "inverse_value": 5,
+      "residue_mod9": 4,
+      "x": 4
+    },
+    {
+      "exponent": 2,
+      "inverse_value": 17,
+      "residue_mod9": 4,
+      "x": 13
+    },
+    {
+      "exponent": 3,
+      "inverse_value": 13,
+      "residue_mod9": 5,
+      "x": 5
+    },
+    {
+      "exponent": 3,
+      "inverse_value": 37,
+      "residue_mod9": 5,
+      "x": 14
+    },
+    {
+      "exponent": 4,
+      "inverse_value": 37,
+      "residue_mod9": 7,
+      "x": 7
+    },
+    {
+      "exponent": 4,
+      "inverse_value": 85,
+      "residue_mod9": 7,
+      "x": 16
+    },
+    {
+      "exponent": 5,
+      "inverse_value": 85,
+      "residue_mod9": 8,
+      "x": 8
+    },
+    {
+      "exponent": 5,
+      "inverse_value": 181,
+      "residue_mod9": 8,
+      "x": 17
+    }
+  ],
+  "measure_identity_checks": {
+    "exact_rationals": true,
+    "infinite_claim_proved_by_samples": false,
+    "levels": [
+      0,
+      8
+    ],
+    "parent_levels": [
+      0,
+      7
+    ],
+    "total_mass": "0"
+  },
+  "scope": "Only conventions, the existing fixed SR head, and finite identities; no verification by sampling of infinite claims.",
+  "source_sha256": "0e2ff917aaedc06f457c2ab092b6c3d88eec4fc1488c32b951cff724fdf4298f",
+  "source_work_blob": "8f15b5c831eb0e7bf80a6a6d43966ca9b1f99ab2",
+  "status": "PASS_FINITE_SIEGEL_IDENTITY_CHECKS",
+  "wrong_trimmed_width_value": "-1"
+}
