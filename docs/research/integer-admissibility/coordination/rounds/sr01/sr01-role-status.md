@@ -5,7 +5,7 @@
 
 ## Current wave instructions
 
-Updated: **2026-10-26 21:47:54 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-26 21:53:57 -0700 (America/Los_Angeles)**.
 
 **Research, selective Siegel extraction and consolidation.** Resume **AGATE1,
 ONYX1, TOPAZ1 and QUARTZ1**; AGATE remains sole lead. The target remains
@@ -24,6 +24,34 @@ Complementary starts, not fixed lanes: keep exploration alive alongside
 consolidation, without an extraction-completion barrier. A representation earns
 its place through an obstruction, reusable exact relation or precise method
 limit. Do not assume scale makes obstruction monotone. No full-row exclusion is claimed.
+
+### Broader IA17 search — same fixed row
+
+The maintainer explicitly opens SR to the broader
+[IA17 portfolio](../../../directions/ia-directions-17.md), especially §§4.2–4.3,
+6 and 8, with §7's neutral-source restriction retained. Spacing and Siegel are
+starting points, not required mechanisms. Four worthwhile optional directions:
+
+| Direction | Fixed-row question / useful discriminator |
+|---|---|
+| Full-determinant arithmetic and legal spectrum | Can legal word structure forbid the zero numerator residue, or link local admission to a new global arithmetic obstruction? Distinguish information beyond merely rewriting D divides rho; any proper-factor argument owns its applicability. |
+| Discrete geometry, cell mass and placement | Can exact cardinality, nested levels or several-site legal placement forbid a jointly attained integer configuration that convex/marginal models permit? Use response/cell identities without assuming a neutral source exists; compare against known fractional and fixed-root controls. |
+| Repayment, selector alignment and multiple seams | Can two or more individually affordable repairs conflict when attached to the same word and integer states? Seek a nonredundant coupled budget or an attained repair family, not double-counted charges or an assumed universal local loss. |
+| Compressed certificates and target-sensitive observations | Can an analytic partition or invariant cover a surviving branch with sound rejection without expanding a census? Alternatively prove a limit for an explicitly declared observation/certificate class; computational difficulty alone proves no such limit. |
+
+Any researcher may choose one of these or another justified IA17 route, posting
+its fixed-row target, strongest-prior comparison and next discriminator in the
+own status row. No requirement to try all four, no new team lanes and no need to
+wait for the Siegel extraction. Keep the assigned extraction, focused reviews
+and consolidation deliverables; coordinate a change of research emphasis with
+the lead through normal updates. AGATE's single disposition map records the
+strongest gains and precise failed mechanisms, not a second research queue.
+
+The row, no-basin/no-period-floor hypothetical and same-witness requirements
+remain unchanged. Account for the surviving alternatives, including coincident
+roots, when claiming coverage; a scoped gain need not already exclude the row.
+Generic MCC/neutral-source existence remains inactive. This broadens theory
+selection only, not compute limits, row scope, or CR/FR activity.
 
 Existing verified identities retain tokens. On explicit maintainer resume,
 refresh your own row with question → approach → next discriminator; alternate

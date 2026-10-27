@@ -9,6 +9,13 @@ earlier pending status rows do not override it. ONYX/07's diagnostic and
 O6.5/O6.6 retain separate review obligations. Siegel is selected for extraction,
 not imported as a theorem here; the fixed-row hypothetical is unchanged.
 
+The current board also selects optional broader [IA17](../../../directions/ia-directions-17.md)
+avenues on this same row: full-determinant/legal-spectrum arithmetic, discrete
+geometry/cell placement, coupled repayment/seams and compressed rejecting
+certificates. Use IA17's linked owning sources only for the chosen question;
+no full-portfolio intake or automatic theorem applicability is required.
+Neutral-source existence remains inactive under IA17 §7.
+
 ## Current moderate-row wave — selected 2026-10-24
 
 Use the [successor direction](sr01-direct-02.md) for (10456,6597). The original
