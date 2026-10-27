@@ -1,0 +1,63 @@
+{
+  "author": "ONYX1",
+  "row": [10456, 6597],
+  "scope": "Same saved 605..68052 domain, original branch m<=68028, selected horizons<=64; no new native transitions or prefix-tree reconstruction.",
+  "phase_A": {
+    "status": "PASS_AUTHOR_CHECK",
+    "old_leaves": 2077,
+    "recovered_entrances": 11242,
+    "additional_counted_operations": 936956,
+    "new_native_edges": 0,
+    "new_prefix_nodes": 0,
+    "elapsed_seconds": 0.09832751399994777,
+    "peak_resident_kib": 18848,
+    "source_sha256": "4119d195fbc5f64628529b2b7ca48a118e679d17f465b54ba8d79f4091ab684f",
+    "full_results_sha256": "f54fb497d94ef8e5624f6ad0de283a2b1a1dbefe6ba583fed62f6dcdfae62796",
+    "independent_noncoauthor_review": false
+  },
+  "five_bit_residues": [7, 15, 27, 31],
+  "five_bit_pair_counts": {"4": 702, "8": 1404, "12": 2810, "16": 1405, "20": 1405, "24": 2809},
+  "observation_alias": {
+    "actual_set": "E61",
+    "alternate_set": "(E61 minus {703}) union {34303}",
+    "both_subsets_of": "E60",
+    "same_size": 83,
+    "same_histogram_mod96": {"7": 5, "31": 20, "47": 9, "59": 8, "71": 7, "79": 8, "91": 9, "95": 17},
+    "actual_pairs": [],
+    "alternate_pairs": [[34279, 34303, 24]],
+    "inserted_first_contraction": [61, 38],
+    "alternate_is_actual_E61": false,
+    "claim_scope": "Size, mod96 populations and inclusion in E60 do not determine the short-gap property; no countercycle or native-history-method lower bound."
+  },
+  "phase_B": {
+    "status": "PASS_SMALL_EXACT_CHECKS",
+    "author_verification_of_own_O8_3": true,
+    "counted_actions": 2653,
+    "combined_actions": 939609,
+    "new_native_edges": 0,
+    "new_prefix_nodes": 0,
+    "elapsed_seconds": 0.006448434000049019,
+    "peak_resident_kib": 14336,
+    "source_sha256": "62a170e0fd0ab0a355ac7d4e151965b5ba8571b8e08b4060df63e79b498cdc5f",
+    "full_receipt_sha256": "862d7b70c632a3e53b3d6ba88eda5a9fc80130a2383b905abd2e1a90f099784a",
+    "peer_R07": {
+      "status": "PASS_NONCOAUTHOR_R07_SCALARS",
+      "reviewed_author": "AGATE1",
+      "verifier_author": "ONYX1",
+      "reviewed_blob": "555b0ff9686462d088623411232f59f6f14200ac",
+      "survivors": 70,
+      "adjacent_ratios_checked": 69,
+      "minimum_ratio": [40703, 40655],
+      "maximum": 67583,
+      "Q": "2^485/3^306",
+      "Q_less_than_minimum_ratio": true,
+      "Q_times_maximum_less_than_68052": true,
+      "wrong_ratio_rejected": true,
+      "wrong_top_guard_rejected": true,
+      "source_role": "ONYX authored the old set/decomposition; their independent AGATE/QUARTZ reviews are reused. This is independent verification of AGATE's new ratio application only."
+    }
+  },
+  "raw_preservation": "This is a compact transcription, not byte-identical to the original receipts. Full exact inputs, executed code, results, receipts and logs are in ONYX1_08_evidence.zip.",
+  "independent_review_of_new_ONYX_claims": "Pending unless a later exact peer verdict explicitly supersedes this record.",
+  "full_row_exclusion_claimed": false
+}
