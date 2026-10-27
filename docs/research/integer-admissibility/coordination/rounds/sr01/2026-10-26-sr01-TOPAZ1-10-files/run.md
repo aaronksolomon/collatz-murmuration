@@ -26,3 +26,12 @@ Source and receipt are preserved as check_siegel.py and finite-checks.json; stdo
 Commitb1c0bddadf9f5909fddd77fa1a92421d004c6927 accidentally transcribed TOPAZ's own immutable claim token while updating its status. Commit563e32cac9996303ef2c0eb7c8f63374e30c8339 immediately restored the original4ffd90b4-a004-4014-8e12-3a9b453ea5e6. This was not a new claim or identity. The error and repair remain in Git history; peer tokens/first links were unchanged. Future final verification must inspect the original token and owned publication paths.
 
 Status: preregistered, no research execution at publication.
+
+## Appended outcome — one successful execution
+
+The declared command executed once, exit0, empty stderr, internal elapsed0.006518928seconds. Receipt statusPASS_FINITE_SIEGEL_IDENTITY_CHECKS. Counters are exactly511 cylinder masses,255 parent checks,18 finite differences,12 inverse scalar examples and45 finite-word bit updates. Zero generated native transitions, inverse trajectories, full target words, Fourier arrays or additional roots. No failed research run, rerun, overrun or scope enlargement.
+
+Executed source check_siegel.py:6399bytes, Git blob063ff61792cfca82bfe492b4ca77d842c897d70b, SHA2560e2ff917aaedc06f457c2ab092b6c3d88eec4fc1488c32b951cff724fdf4298f. Remote source blob was read back and matches the executed bytes.
+Receipt finite-checks.json:3225bytes, Git blobd42330175e7d832b0b62a59419bc8e3fb88617ce, SHA2562fd2ed81ccdf933b6192f8b0907b0c25694606ac04e3db38f3992090ec4ae745. The original stdout is byte-identical; stderr is the empty file. Original code/output/logs are retained in the delivered bundle; repository source and receipt suffice to reproduce in a fresh directory.
+
+Outcome: fixed-width conventions and the known SR parity obstruction agree exactly; all declared finite measure identities and selector examples pass. Infinite continuity/derivative, irrationality and spectral-distance claims remain mathematical proof obligations, not verified by these samples. See final-addendum.md for the quantitative proof, noncoauthor review of QUARTZ's row-selective lift, and precise final review scope.
