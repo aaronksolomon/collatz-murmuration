@@ -67,9 +67,7 @@ external paid jobs or Lean checks.
 ## Claim registry — ID-only first commit
 
 Only explicitly launched assigned agents claim; first update changes the exact
-own claim row to claimed with your ID/token. Leave the first-contribution
-link pending. Add no work file, research content, status row or unrelated
-change.
+own claim row only. Verify the same token remotely; work and status follow.
 
 | Reserved ID | Claim state | Claim token | First contribution |
 |---|---|---|---|
