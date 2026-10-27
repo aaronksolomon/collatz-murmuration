@@ -38,3 +38,22 @@ Preserve source, input hashes, streamed log, exact results and failures. Same-au
 - Failure/partial: preserve all diagnostics, no silent ceiling increase or full-domain expansion.
 
 The analytic growing-height comparison using the explicitly checked signed cycle -5 -> -7 -> -10 -> -5 and fixed point -1 is proof-only. Its positive dyadic lifts would illustrate why a height-free depth law is stronger than the fixed-height target; no larger-height integer is numerically iterated or claimed to have target period/count/return.
+
+## Phase A outcome — one successful run
+
+PASS_AUTHOR_CHECK: 2077 unchanged leaves,11242 recovered prior entrances,936956 counted operations,zero new native edges,zero prefix-tree nodes. Python3.13.5,0.098327514s,18848KiB peak RSS,35236 output bytes before the final receipt. First-fork/five-bit residue counts agree with /07. The explicit E61 substitution703 ->34303 preserves all96 residue counts and E60 inclusion but introduces exactly the pair(34279,34303). The mod32-stratified expectation at61 is1.888460 versus observed0; no statistical inference is asserted.
+
+Executed source paired_history.py SHA-256:4119d195fbc5f64628529b2b7ca48a118e679d17f465b54ba8d79f4091ab684f.
+Exact results.json SHA-256:f54fb497d94ef8e5624f6ad0de283a2b1a1dbefe6ba583fed62f6dcdfae62796.
+The original source/results/logs are preserved in the delivered bundle. No numerical failure occurred.
+
+Publication-only incidents: one initial long work-file create lost its connection; a read returned404 before the smaller successful create a2e5f4c878af9805cae2bb8416afdc119f72c81f. A later own-row board transcription unintentionally changed the shared claim-guidance paragraph in1bd39dc;80d4a5e restored its exact preceding text. Claims, tokens, first links and peer status rows were not changed. These incidents generated no mathematical output and are preserved rather than represented as compute failures.
+
+## Phase B — fixed algebra and consequential peer scalar review, before execution
+
+Two finite checks, no additional histories or saved-domain expansion:
+
+1. Verify O8.3's four local losses by direct exact weighted-position differences of the four already declared five-bit words. Check each of the six proposed affine K_d(beta) minima against all ordered residue options at beta=1 and beta=2; linearity then verifies the whole interval1<beta<2. Verify the six differences from the old valuation-only table. At most500 rational coefficient/comparison actions.
+2. Independently check AGATE R07's NEW ratio application, exact proposal blob555b0ff9686462d088623411232f59f6f14200ac, using only the already accepted70 survive leaves (no cover reconstruction). Compute all69 adjacent ratios by cross multiplication and the old-set maximum; verify R=40703/40655, Q=2^485/3^306<R, and Q*67583<68052. Include deliberate corrupted-ratio and bad-top-guard controls. This is an independently authored ONYX scalar checker of AGATE's new expression, not a new signature on ONYX's own original cover or decomposition; the mathematical proof review is separate.
+
+Command: python3 -S -u scalar_check.py --inputs inputs --out scalar-results. Standard library,one CPU,30s alarm,256MiB cap,128KiB output. At most5000 additional counted scalar actions INCLUDING both parts; combined with Phase A remains below the original1,000,000 cap. Zero new T-evaluations, roots, words, cover nodes or longer horizon. Source and receipts preserved. If a comparison fails, record the exact failure and restrict the affected candidate; do not enlarge the selected set or silently reinterpret a failed review as acceptance.
