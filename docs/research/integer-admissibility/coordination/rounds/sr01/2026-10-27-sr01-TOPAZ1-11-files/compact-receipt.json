@@ -1,0 +1,133 @@
+{
+  "status": "PASS_FIXED_RETURN_SCALARS",
+  "author": "TOPAZ1",
+  "independent_review": false,
+  "row": [
+    10456,
+    6597
+  ],
+  "small_gcds": [
+    {
+      "h": 1,
+      "two_minus_one": 1,
+      "three_minus_one": 2,
+      "gcd": 1
+    },
+    {
+      "h": 3,
+      "two_minus_one": 7,
+      "three_minus_one": 26,
+      "gcd": 1
+    },
+    {
+      "h": 5,
+      "two_minus_one": 31,
+      "three_minus_one": 242,
+      "gcd": 1
+    },
+    {
+      "h": 7,
+      "two_minus_one": 127,
+      "three_minus_one": 2186,
+      "gcd": 1
+    },
+    {
+      "h": 9,
+      "two_minus_one": 511,
+      "three_minus_one": 19682,
+      "gcd": 1
+    }
+  ],
+  "proper_cut_count": 10,
+  "proper_cut_gcds_all_one": true,
+  "construction": {
+    "counts": [
+      1539,
+      971,
+      8917,
+      5626
+    ],
+    "heads": [
+      "1111",
+      "1110"
+    ],
+    "gap_endpoint_floors": [
+      94,
+      -707
+    ],
+    "m_at_gap8_floor": 230239,
+    "prefix_fixed_point_floor": 238418,
+    "selected_m_band": [
+      230239,
+      230410
+    ],
+    "selected_y_upper": 230418,
+    "selected_gap_interval": [
+      "47/6",
+      "8"
+    ],
+    "exact_gap8_unattainable_for_fixed_P": true,
+    "AOP_R28_absorbs_integer_exclusion": true
+  },
+  "same_row_scope_control": {
+    "counts": [
+      5186,
+      3272,
+      5270,
+      3325
+    ],
+    "centered_height": 10,
+    "gcd_full_prefix": 11,
+    "rho_mod11": 1,
+    "root_to_gap_denominator_ratio": 11
+  },
+  "old_reference": {
+    "root_floor": 432291,
+    "gap_floor": 346,
+    "root_and_gap_denominator_equal": true
+  },
+  "counts": {
+    "weighted_terms": 9563,
+    "explicit_large_gcds": 25,
+    "native_edge_replays": 8,
+    "full_words_generated": 0,
+    "rational_recurrence_updates": 0
+  },
+  "separate_author_check": {
+    "status": "PASS_SEPARATE_AUTHOR_CHECK",
+    "author": "TOPAZ1",
+    "independent_review": false,
+    "row": [
+      10456,
+      6597
+    ],
+    "horner_updates": 9563,
+    "verified_Euclidean_identities": 26,
+    "generated_native_edges": 0,
+    "generated_rational_phases": 0,
+    "generated_full_words": 0,
+    "proper_cut_gcds_all_one": true,
+    "same_row_exception_gcd": 11,
+    "construction_endpoint_gap_floors": [
+      94,
+      -707
+    ],
+    "m_at_gap8_floor": 230239,
+    "prefix_fixed_point_floor": 238418,
+    "selected_rational_band_within_native_branch_height": true,
+    "band_upper_floor": 230409,
+    "AOP_R28_already_excludes_fixed_P": true,
+    "elapsed_seconds": 0.10293726799997671,
+    "source_sha256": "51aeae85073e7c30b6c9b3c7275bf738b06e3ffd1229c7981834acb94be9605f"
+  },
+  "sha256": {
+    "check_return.py": "e7d98d392afd14f4b9b16344d54a290bb557f69c35bb2d15e031d8c39320a33d",
+    "verify_return.py": "51aeae85073e7c30b6c9b3c7275bf738b06e3ffd1229c7981834acb94be9605f",
+    "scalar-receipt.json": "eafb80b6a4bfda33ec6eea67230606dbf26a890d166f67e2de4d69d92120175e",
+    "producer-stdout.json": "eb77d66d02f6bcdd82fef4b2226653cec7b66e1f5ee02763a1cdf12806d6ac21",
+    "producer-stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "author-verification.json": "b0f11fa953dae56f1096c1d64c333cf2cc0697f3184d6cf3c19c664705c2b378",
+    "verifier-stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "raw_evidence_location": "Full exact scalar receipt and original producer are in TOPAZ1_11_evidence.zip; standalone verifier is also committed."
+}
