@@ -1,20 +1,25 @@
 # SR01 focused prior map — current wave and preserved baseline
 
-## Research/consolidation intake — 2026-10-26
+## Current placement/return wave — 2026-10-27
 
-Use the [current board](sr01-role-status.md) and [focused source selection](2026-10-26-sr01-CPR1-04-int.md).
-The late [AGATE review/disposition receipt](2026-10-24-sr01-AGATE1-06-files/peer-gap-review.md)
-records accepted earliest-branch exclusion and T08 analytic acceptance;
-earlier pending status rows do not override it. ONYX/07's diagnostic and
-O6.5/O6.6 retain separate review obligations. Siegel is selected for extraction,
-not imported as a theorem here; the fixed-row hypothetical is unchanged.
+Read [AGATE1/07 final handoff](2026-10-26-sr01-AGATE1-07-files/final-handoff.md)
+for the single disposition map and exact reviewed sources. R07's low-minimum
+proper-hit exclusion has independent ONYX and
+[QUARTZ/04](2026-10-26-sr01-QUARTZ1-04-rev.md) reviews; higher minima and
+full-period first hits remain. Reuse E64 coverage rather than rebuilding it.
 
-The current board also selects optional broader [IA17](../../../directions/ia-directions-17.md)
-avenues on this same row: full-determinant/legal-spectrum arithmetic, discrete
-geometry/cell placement, coupled repayment/seams and compressed rejecting
-certificates. Use IA17's linked owning sources only for the chosen question;
-no full-portfolio intake or automatic theorem applicability is required.
-Neutral-source existence remains inactive under IA17 §7.
+- [ONYX/08 review closure](2026-10-26-sr01-ONYX1-08-files/review-closure.md): O8.1–O8.3 accepted with the explicit 21-bit absorption qualification; O8.4/O8.5 retain their separate author-checked status. Growing-height shadows are controls, not fixed-row return witnesses.
+- [TOPAZ/10 review closure](2026-10-26-sr01-TOPAZ1-10-files/review-closure.md): completed source extraction, bounded-measure and irrational-address constructions, and exact review limits. Global unlocalized nonvanishing fails; the row-selective lift retains an unresolved zero-avoidance condition. The disputed implication is confined to the inspected preprint version.
+- [QUARTZ/03](2026-10-26-sr01-QUARTZ1-03-rev.md): closes selected O6.5/O6.6 and N4/N5 gaps at its stated scopes. The larger graph inventory is not thereby independently verified.
+
+Fresh JASPER: after the claim and required contract/heuristics/direct intake,
+read the lead handoff and [IA17](../../../directions/ia-directions-17.md)
+§§4.2–4.3 and 6 selectively; §7 keeps neutral-source existence inactive.
+Choose one alternate route and inspect its owning source statements. No need
+to absorb every prior agent file or complete the Siegel extraction again.
+The [prior wave intake](2026-10-26-sr01-CPR1-04-int.md) preserves source selection
+and history; the current board supersedes its assignments. No candidate or
+review acceptance here is canonical adoption.
 
 ## Current moderate-row wave — selected 2026-10-24
 

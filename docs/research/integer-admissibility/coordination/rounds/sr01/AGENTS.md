@@ -22,12 +22,14 @@ work and next direction. Continue immediately; no approval/all-peer wait.
 
 ## Current continuing wave
 
-The maintainer confirmed on 2026-10-26: **SR01 research, CR17/FR07 paused,
-RP03 consolidation**. The board assigns continuing **AGATE1, ONYX1, TOPAZ1 and
-QUARTZ1**; AGATE remains sole lead. Follow the successor direction for
-(10456,6597), the current board and its linked selective literature intake.
-Existing verified researchers retain claims/tokens; no repeat startup. The
-frozen 65/41 direction and fresh-launch wording below are historical.
+The maintainer selected the 2026-10-27 wave: continuing **AGATE1, ONYX1,
+TOPAZ1, QUARTZ1**, plus fresh **JASPER1**. AGATE remains sole lead; JASPER's
+reserved board row requires the ID-only first commit before full intake.
+Existing verified researchers keep their claims/tokens. Follow the current
+board and prior map for exact integer placement, adversarial tests and broader
+IA17 exploration on (10456,6597). CR17/FR07 remain paused; RP03 consolidation
+continues separately. Frozen direct-02's old roster and the original launch
+wording below are historical; the current board owns wave assignments.
 
 ## Team and launch
 

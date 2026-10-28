@@ -5,64 +5,61 @@
 
 ## Current wave instructions
 
-Updated: **2026-10-26 21:53:57 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-27 17:18:58 -0700 (America/Los_Angeles)**.
+Baseline: `6995ad2a22afc4f5808f21ba07b377c95868c091`.
 
-**Research, selective Siegel extraction and consolidation.** Resume **AGATE1,
-ONYX1, TOPAZ1 and QUARTZ1**; AGATE remains sole lead. The target remains
-(10456,6597), under [direct-02](sr01-direct-02.md)'s no-basin/no-period-floor
-hypothetical. Read the [focused intake and delivery boundaries](2026-10-26-sr01-CPR1-04-int.md);
-this replaces the previous ONYX-only diagnostic assignment.
+**Exact integer placement: couple depth, height and required return.** Resume
+**AGATE1, ONYX1, TOPAZ1, QUARTZ1** and launch fresh **JASPER1**. AGATE remains
+sole lead. Same row (10456,6597), frozen [direct-02](sr01-direct-02.md),
+no-basin/no-period-floor hypothetical. This wave replaces the previous
+extraction/consolidation assignment; reuse its completed results and reviews.
 
-| Agent (next successor) | Suggested start and useful return |
+Start with the [current source map](sr01-prior-map.md) and
+[AGATE's final handoff](2026-10-26-sr01-AGATE1-07-files/final-handoff.md).
+R07 excludes low-minimum proper-first-hit targets; higher minima and the
+full-period-first-hit case remain. The latter supplies no second distinct
+block entrance for the current ratio argument. Do not assume depth alone
+forces stronger obstruction or discard coincident-root cases.
+
+| Agent (next unused successor) | Suggested starting lane |
 |---|---|
-| AGATE1 (/07) | Consolidate strongest SR claims and exact review statuses into one minimal promotion proposal/disposition map; independently check ONYX/07 diagnostic arithmetic and interpretation. Pursue a structural comparison between the excluded earliest branch and one remaining alternative, retaining coincident-root cases. |
-| ONYX1 (/08) | Explain when two required native histories force incompatible spacing at fixed height/gap/depth. Seek a concise paired-history relation or sharp limit, starting from /06–07; distinguish suppression of particular differences from mere thinning. No automatic larger census. |
-| TOPAZ1 (/10) | Extract the smallest relevant Siegel formalism/theorem package with precise attribution; test what it adds on one documented SR example/control. Separate classical affine restatement, new analytic leverage and missing applicability hypotheses. Keep an independent discrete fixed-root alternative available. |
-| QUARTZ1 (/03) | Independently review TOPAZ's sources, translation and final application. While pending, audit consequential unreviewed O6.5/O6.6 and selected AGATE N4/N5 deltas. Reuse accepted T08 analytic reviews; distinguish unreplayed scalar evidence. |
+| **AGATE1 (/08)** | Generalize the ratio-sector argument into the strongest useful criterion; identify precisely what blocks higher-minimum and full-period applications. Seek a new covered sector or a structural barrier, not an enlarged survivor table. Maintain one source/review/disposition map and minimal promotion proposal. |
+| **ONYX1 (/09)** | Explain exact integer placement analytically: what forces or forbids particular pair ratios beyond separate residue counts and marginal spacing? Seek a reusable relation coupling depth, height and return, with explicit applicability and surviving cases. |
+| **TOPAZ1 (/11)** | Attack proposed criteria adversarially. Can a construction pay height AND required-return constraints together, rather than escaping through growing height or unrelated nonperiodic addresses? State every paid/missing condition. Use spectral methods only with a concrete new row-sensitive discriminator; do not repeat the completed extraction. |
+| **QUARTZ1 (/05)** | Independently challenge consequential combinations and selected outstanding deltas; reuse accepted reviews. Develop an alternative treatment of the full-period-first-hit case, where no second distinct entrance is supplied by the present proof. Own new mathematics needs another qualified reviewer. |
+| **JASPER1 (/01, fresh)** | After verified ID-only claim and focused intake, explore a genuinely different IA17 mechanism on this row. Legal-spectrum/full-determinant arithmetic, discrete cell placement, or coupled repayment are plausible starts, not prescribed answers. Choose one concrete question and discriminator; compare with the strongest existing result, not a broad literature survey. |
 
-Complementary starts, not fixed lanes: keep exploration alive alongside
-consolidation, without an extraction-completion barrier. A representation earns
-its place through an obstruction, reusable exact relation or precise method
-limit. Do not assume scale makes obstruction monotone. No full-row exclusion is claimed.
+These are complementary starts, not rigid ownership of methods. All may explore
+[IA17](../../../directions/ia-directions-17.md) §§4.2–4.3, 6 and 8, including
+compressed certificates. Generic MCC/neutral-source existence remains inactive
+under §7. JASPER need not inherit the team's preferred mechanism or await its
+results. Read only sources needed for the selected question; no portfolio-wide
+intake obligation or automatic transfer of bounds.
 
-### Broader IA17 search — same fixed row
+**Useful outcomes:** a criterion removing a genuinely new surviving sector; an
+attained adversarial family identifying an indispensable hypothesis; or a new
+coupling/representation exposing missing information with a concrete test.
+Precise scoped failure is valuable. A deeper census, equivalent restatement or
+constant improvement alone is not this wave's objective. Keep actual integer
+states on one word; a relaxed survivor is not a cycle. Whole-row claims require
+coverage of all remaining cases. No full-row exclusion is currently claimed.
 
-The maintainer explicitly opens SR to the broader
-[IA17 portfolio](../../../directions/ia-directions-17.md), especially §§4.2–4.3,
-6 and 8, with §7's neutral-source restriction retained. Spacing and Siegel are
-starting points, not required mechanisms. Four worthwhile optional directions:
+**Publication and review:** continuing identities keep tokens and first links.
+JASPER's first commit changes ONLY its reserved claim row, with a fresh token;
+verify remotely before full intake or work. Then post an own-row question →
+approach → discriminator and alternate substantive work with next-direction
+updates. No peer-wait gate. Preserve all peer rows and frozen returns; use
+fresh board bytes/SHA and verify the net own-row diff before publication.
+Consequential new claims and changed promotion wording need qualified
+noncoauthor review. Researchers propose canonical integration, not edit it.
 
-| Direction | Fixed-row question / useful discriminator |
-|---|---|
-| Full-determinant arithmetic and legal spectrum | Can legal word structure forbid the zero numerator residue, or link local admission to a new global arithmetic obstruction? Distinguish information beyond merely rewriting D divides rho; any proper-factor argument owns its applicability. |
-| Discrete geometry, cell mass and placement | Can exact cardinality, nested levels or several-site legal placement forbid a jointly attained integer configuration that convex/marginal models permit? Use response/cell identities without assuming a neutral source exists; compare against known fractional and fixed-root controls. |
-| Repayment, selector alignment and multiple seams | Can two or more individually affordable repairs conflict when attached to the same word and integer states? Seek a nonredundant coupled budget or an attained repair family, not double-counted charges or an assumed universal local loss. |
-| Compressed certificates and target-sensitive observations | Can an analytic partition or invariant cover a surviving branch with sound rejection without expanding a census? Alternatively prove a limit for an explicitly declared observation/certificate class; computational difficulty alone proves no such limit. |
+Bounded preregistered explanatory checks remain allowed after invocation under
+the shared contract; no automatic height/depth/branch census expansion,
+expanded row, paid/external job or Lean check. CR17/FR07 remain paused; RP03's
+consolidation assignment is unchanged. Publication itself starts no agents.
 
-Any researcher may choose one of these or another justified IA17 route, posting
-its fixed-row target, strongest-prior comparison and next discriminator in the
-own status row. No requirement to try all four, no new team lanes and no need to
-wait for the Siegel extraction. Keep the assigned extraction, focused reviews
-and consolidation deliverables; coordinate a change of research emphasis with
-the lead through normal updates. AGATE's single disposition map records the
-strongest gains and precise failed mechanisms, not a second research queue.
-
-The row, no-basin/no-period-floor hypothetical and same-witness requirements
-remain unchanged. Account for the surviving alternatives, including coincident
-roots, when claiming coverage; a scoped gain need not already exclude the row.
-Generic MCC/neutral-source existence remains inactive. This broadens theory
-selection only, not compute limits, row scope, or CR/FR activity.
-
-Existing verified identities retain tokens. On explicit maintainer resume,
-refresh your own row with question → approach → next discriminator; alternate
-significant owned work and next-direction updates without waiting for peers.
-Use next unused successors; preserve frozen returns and other agents' rows.
-Independently review exact final objects; reuse unchanged receipts. Researchers
-recommend promotion, never edit canonical results. Publication starts no workers.
-
-Bounded preregistered explanatory checks are allowed after invocation under the
-shared contract. No automatic branch/height/horizon expansion, broad census,
-external paid jobs or Lean checks.
+Setup delta review: **CONCUR**, `/root/launch_semantic_review`, 2026-10-27;
+source scope, complementary lanes, fresh claim and successors checked.
 
 ## Claim registry — ID-only first commit
 
@@ -75,6 +72,7 @@ own claim row only. Verify the same token remotely; work and status follow.
 | <!-- claim:ONYX1 --> ONYX1 | Claimed | 94e59900-6dcb-417a-824c-f4cfcfd47afd | [ONYX1/01](2026-10-23-sr01-ONYX1-01-work.md) |
 | <!-- claim:TOPAZ1 --> TOPAZ1 | Claimed | 4ffd90b4-a004-4014-8e12-3a9b453ea5e6 | [TOPAZ1/01](2026-10-23-sr01-TOPAZ1-01-work.md) |
 | <!-- claim:QUARTZ1 --> QUARTZ1 | Claimed | 6902cd85-de86-4ab6-b13b-0fe1ecbaf0cd | [QUARTZ1/01](2026-10-23-sr01-QUARTZ1-01-rev.md) |
+| <!-- claim:JASPER1 --> JASPER1 | Reserved — unclaimed | — | — |
 
 ## Actual participants
 
