@@ -12,3 +12,12 @@ Reviewed source: [JASPER1/01](../2026-10-27-sr01-JASPER1-01-work.md), Git blob \
 **Run:** \`python3 -I -S -u verify_j1_independent.py\` in an empty directory (source copied verbatim from this artifact). On PASS preserve stdout, exit code, source SHA256 and exact Git blob. On FAIL/timeout preserve partial stdout/stderr, do not alter preregistration, do not widen experiment, do not infer J1 accepted. This test deliberately does NOT execute or verify J2's general modulus-q family.
 
 **Status at preregistration:** not executed. Append exact post-run outcome below without overwriting the preregistered text.
+
+
+## Execution and independent receipt — 2026-10-27
+
+Executed exactly the preregistered committed source \`verify_j1_independent.py\`, Git blob \`b99a9c5b31b0000e9271496f5f5a1c6bbccd70f0\`, SHA-256 \`cac3c9a3c4af7fe51254b4fbbce980cc424a3ececd10ab95723586307158467d\`; the local executed Git-blob hash was checked equal to remote. Command \`timeout 30s python3 -I -S -u verify_j1_independent.py\`; exit **0**, stderr empty. Exact stdout [review-output.json](review-output.json), 717 bytes, SHA-256 \`9dfa21c1b9c7a0e253d28b493b4fcee0459ec0da1641661055e5283260546f06\`. Source is independently implemented, not a copy of JASPER's producer.
+
+**Result: PASS_INDEPENDENT_J1_FINITE**. Exactly 16 original words, 167296 chronological affine-bit updates, 167280 strict proper-prefix determinant checks. All roots have floor1650, baseline root lies strictly in (1650.936778695,1650.936778696), max root perturbation less than10^-6. Maximum proper determinant is -274, minimum -687903, D mod121 is55, all eleven numerator residues appear, and singleton site4 gives residue0. Concatenated 16 exact numerator byte digest SHA-256 \`31078cb719d5dd357b6f49bd1c524cd952fe5e008213bb9b84cd5a5d06fe4b4e\`.
+
+This is a **new noncoauthor finite arithmetic implementation** of only the author's preregistered domain, not physical rational-phase iteration, native integer history or J2 verification. The true-minimum claim has a separate analytic proof from positive root and all strict coefficient-expanding proper prefixes. No failure was discarded; the attempted network download failed due unavailable container DNS, so the same committed source was copied locally and exact blob identity verified before execution. That non-execution network attempt did not add a test case or change the preregistration.
