@@ -24,3 +24,15 @@ Preserve source, scalar receipt with integer cross-multiplication predicates, op
 A single separate author check may use odd-slot Horner sums (9563 updates), verify the fixed determinant Bezout gcd identities independently, and compare all rational endpoint/gap values using Fraction. It must not import the producer, change the three fixed sum counts, generate new words, or replay additional native trajectories. Same30-second bound; label it author validation, not noncoauthor review.
 
 Status: preregistered; no execution yet.
+
+## Completed outcome — appended after execution
+
+The preceding status records the preregistration, not the final execution state. It was successfully published at commit c8fe53df0e6d11e9727e9bccf39b10aa4f18ba98 before either run. An earlier create returned409 because main moved; readback confirmed the path absent and identical contents were retried. No computation ran during that race.
+
+Producer: one execution, exit0, empty stderr, internal elapsed0.013263504999997622 seconds. PASS_FIXED_RETURN_SCALARS;9563 weighted terms,25 explicitly counted large gcd calls,8 old native-edge replays, no full words/path enumeration/rational recurrence. Its full24720-byte scalar receipt is preserved in the archive with SHA-256 eafb80b6a4bfda33ec6eea67230606dbf26a890d166f67e2de4d69d92120175e. Producer source SHA-256 e7d98d392afd14f4b9b16344d54a290bb557f69c35bb2d15e031d8c39320a33d.
+
+Separate author verifier: one execution, exit0, empty stderr, internal elapsed0.10293726799997671 seconds. PASS_SEPARATE_AUTHOR_CHECK;9563 Horner updates,26 checked Euclidean identities, no native transitions. It also bounds the selected rational root interval by evaluating the SAME gap-bracket formula at47/6; this adds no sum, word, parameter row or trajectory. Published source verify_return.py has SHA-256 51aeae85073e7c30b6c9b3c7275bf738b06e3ffd1229c7981834acb94be9605f and Git blob ad22264e83e26c7432f280d3fe5b01b16a15c324, matched to local executed bytes on readback.
+
+All ten determinant pairs are coprime. Construction gap endpoint floors are94 and-707; the exact-gap8 minimum has floor230239 and is nonintegral; the selected open rational band has upper floor230409. The existing AOP-R28 lift already exceeds the whole positive gap range for that fixed P: record ABSORB, not a new integer exclusion. The same-row non-first-hit scope control cancels exactly a factor11 from the root denominator in its phase difference. The old branch4 scalar root/gap denominators agree.
+
+The original producer and full exact receipt, both stdout/stderr pairs, author receipt, standalone checker and compact presentation receipt are bundled in TOPAZ1_11_evidence.zip. Compact receipt Git blob df9665234b3f60b743494a4af9d3d24703e6df4d was separately matched to local bytes. No numerical failure or discarded attempt occurred. The two successful runs are author arithmetic, NOT independent semantic review. All selected execution is complete.
