@@ -1,6 +1,7 @@
 # SR02 — Integer placement, avoidance and repair
 
-Status: prepared scientific direction; not launched. Same moderate row as SR01;
+Status: OPERATIONAL; selected direction frozen at launch adoption 2026-10-28.
+Same moderate row as SR01;
 new researchers and a fresh question selection. [Preparation](2026-10-28-sr02-CPR1-01-prop.md).
 Required heuristics intake and operating rules are in [AGENTS.md](AGENTS.md).
 

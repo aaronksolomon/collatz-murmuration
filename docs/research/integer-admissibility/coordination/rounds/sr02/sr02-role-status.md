@@ -1,4 +1,4 @@
-# SR02 role/status board — PREPARED / NOT LAUNCHED
+# SR02 role/status board — OPERATIONAL — launch adopted 2026-10-28
 
 [Contract/intake](AGENTS.md) · [direction](sr02-direct.md) ·
 [priors](sr02-prior-map.md) · [preparation](2026-10-28-sr02-CPR1-01-prop.md).
@@ -7,8 +7,8 @@ claim or author lineage is inherited.
 
 ## Current wave instructions
 
-Updated: **2026-10-28 08:10:00 -0700 (America/Los_Angeles)**.
-Prepared first wave; starts only after maintainer operational adoption/invocation.
+Updated: **2026-10-28 12:32:14 -0700 (America/Los_Angeles)**.
+First wave adopted; assigned agents begin on actual maintainer invocation.
 
 Study where actual integer placement loses freedom under avoidance and repair
 on (10456,6597). Seek a reusable mechanism, an attained escape from a specified

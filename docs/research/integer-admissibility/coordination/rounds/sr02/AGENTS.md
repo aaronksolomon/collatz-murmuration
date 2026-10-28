@@ -1,4 +1,4 @@
-# SR02 operating contract — PREPARED / NOT LAUNCHED
+# SR02 operating contract — OPERATIONAL — launch adopted 2026-10-28
 
 A fresh assigned researcher's first commit is ONLY the reserved ID claim on
 [sr02-role-status.md](sr02-role-status.md), with one fresh immutable token and
@@ -58,13 +58,14 @@ continuation; no implied background work. Codex owns canonical integration.
 
 ## Launch and resources
 
-The maintainer requested preparation, not launch. The
-[preparation/review receipt](2026-10-28-sr02-CPR1-01-prop.md) owns readiness.
-No researcher or research computation is invoked by publication. Operational
-adoption and actual invocation remain separate; at adoption pin/freeze the
-selected direct bytes in that receipt. The [single-sentence full-URL prompt
-specification](../../generic-launch-prompt.md) governs eventual prompts; all
-scientific/coordination instructions remain local to this intake.
+The maintainer authorized launch on 2026-10-28 by requesting the start prompts.
+The [preparation/adoption receipt](2026-10-28-sr02-CPR1-01-prop.md) records the
+independent reviews and frozen selected direction. On actual maintainer invocation,
+an assigned researcher claims its ID, verifies it, completes required intake and
+begins in-scope work without another adoption or approval step. Publication alone
+does not invoke workers. The [single-sentence full-URL prompt specification](../../generic-launch-prompt.md)
+governs prompts; all scientific/coordination instructions remain in local intake.
+The direct is frozen; a later mission change uses a successor direction.
 
 After actual authorized invocation, bounded preregistered code may test theory
 toward exclusion, pinning, explanatory mechanisms or a precise method limit.
