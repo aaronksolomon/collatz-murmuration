@@ -1,0 +1,79 @@
+{
+  "status": "PASS_FIXED_PLACEMENT_AND_ALTERNATE_AUTHOR_VALIDATION",
+  "author": "ONYX1",
+  "independent_noncoauthor_review": false,
+  "row": [10456, 6597],
+  "selected_late_cut": [6809, 4296],
+  "return_counts": [3647, 2301],
+  "universal_proper_hit_gap": {
+    "expression": "(2^485/3^306-1)*960407 - (1-(2/3)^306)",
+    "strict_floor_brackets": [981, 982],
+    "positive_multiple_four_cap": 980,
+    "ten_bit_modulus": 1024,
+    "nine_bit_plus_exact_mod3_modulus": 1536
+  },
+  "fixed_root": 614395,
+  "cases": [
+    {
+      "endpoint": 614399,
+      "gap": 4,
+      "nine_bit_residues": [507, 511],
+      "ten_bit_residues": [1019, 1023],
+      "endpoint_mod3": 2,
+      "both_same_endpoint_nine_bit_first_hit_hulls_strictly_pass": true,
+      "required_P_over_3A": 471.3140793726311,
+      "required_S_over_3V": 543.8401119493338
+    },
+    {
+      "endpoint": 614911,
+      "gap": 516,
+      "nine_bit_residues": [507, 511],
+      "ten_bit_residues": [1019, 511],
+      "endpoint_mod3": 1,
+      "both_same_endpoint_nine_bit_first_hit_hulls_strictly_pass": true,
+      "required_P_over_3A": 983.7035084059446,
+      "required_S_over_3V": 31.84011194933386
+    }
+  ],
+  "prescribed_word_checks": [
+    {"root": 614395, "word": "1101101101", "states": [614395, 921593, 1382390, 691195, 1036793, 1555190, 777595, 1166393, 1749590, 874795, 1312193]},
+    {"root": 614399, "word": "1111111111", "states": [614399, 921599, 1382399, 2073599, 3110399, 4665599, 6998399, 10497599, 15746399, 23619599, 35429399]},
+    {"root": 614911, "word": "1111111110", "states": [614911, 922367, 1383551, 2075327, 3112991, 4669487, 7004231, 10506347, 15759521, 23639282, 11819641]}
+  ],
+  "execution": {
+    "producer_reference_terms": 6597,
+    "producer_prescribed_native_word_transitions": 30,
+    "producer_counted_actions_at_result_snapshot": 6753,
+    "additional_producer_metadata_guards": 2,
+    "producer_seconds": 0.08783346400002756,
+    "producer_peak_resident_kib": 12928,
+    "validator_reference_terms_recomputed": 6597,
+    "validator_saved_transitions_rechecked": 30,
+    "validator_scalar_checks": 133,
+    "validator_seconds": 0.004435930999989068,
+    "validator_peak_resident_kib": 12928,
+    "fixed_entrances": 3,
+    "new_tree_nodes": 0,
+    "census_roots": 0,
+    "extended_histories_past_ten_bits": 0,
+    "stderr_empty_both_runs": true,
+    "wrong_bit_and_wrong_gap_lift_rejected": true
+  },
+  "source_and_evidence": {
+    "placement_check_py_sha256": "197c6440ad914f78604cc6d8cddbc3bc618f87657a86ba0fe0f0d313edc752ea",
+    "placement_check_py_git_blob": "c489b42006bb2607a225bbff697c8479e0f05c21",
+    "verify_placement_py_sha256": "9ded976e57219c1884728b956493658b77eaa4dd7553df74fb9feb60ef559d40",
+    "verify_placement_py_git_blob": "9f1439963c7726c1705bec7a1ac630b099ec5865",
+    "full_results_sha256": "ed81caa8dd203ff738f7b3971256b62d060be10337eeb37494e74c35fb81579d",
+    "full_results_bytes": 65451,
+    "alternate_validation_receipt_sha256": "b674a1678ea172f085463fc62dc95e27e3e583c6c235cfd1519708dd3a543c47",
+    "full_output_location": "ONYX1_09_evidence.zip; reproducible from repository scripts"
+  },
+  "unpaid_conditions": [
+    "Neither candidate is asserted equal to T^6809(614395).",
+    "Interval membership does not supply discrete first-hit numerators.",
+    "No complete connected integer return or cycle is supplied.",
+    "Full-period-first-hit m=y is outside the distinct-pair assertions.",
+    "Ten-bit sharpness is only for the declared parity/local/interval observation class; exact mod3 labels change it."
+  ]
+}
