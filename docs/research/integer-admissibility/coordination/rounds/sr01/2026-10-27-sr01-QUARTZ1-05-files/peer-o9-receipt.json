@@ -1,0 +1,32 @@
+{
+  "status": "PASS_NONCOAUTHOR_O9_FIXED_REVIEW",
+  "source_blob": "144d39952c6021effd4bdd8bbc62c7efa88a3ece",
+  "code_sha256": "e48ce0b1e87532e83c2a7a504d332f93fd64c18796cdce868b9fa3b1282afb04",
+  "input_sha256": "1a7b0d6ce6a45916abf4a7adab7fc150b59f5a2da89aea1895e3f6bd87719d5c",
+  "raw_output_sha256": "cf004d34a9dbf65d388c2bb859172bd6ad6d54765a7ecde2ebf9dbc7b3941b31",
+  "serialization": "compact presentation; complete raw stdout, traces and all margin hashes are preserved in the delivery bundle",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "exit_code": 0,
+  "stderr_empty": true,
+  "process_wall_seconds": 0.08,
+  "elapsed_seconds": 0.04369837000001553,
+  "maxrss_kib": 20992,
+  "inputs": {"m":614395,"endpoints":[614399,614911],"N":6809,"A":4296,"L":3647,"V":2301},
+  "native_transition_evaluations": 30,
+  "reference_terms": 6597,
+  "nine_bit_addresses": [507,511,511],
+  "ten_bit_addresses": [1019,1023,511],
+  "width_floor": 981,
+  "strict_width_bounds": [981,982],
+  "integer_multiple_four_gap_cap": 980,
+  "exact_mod3_values": [1,2,1],
+  "nine_bits_plus_exact_mod3_recovers": [4,516],
+  "hull_tests": [
+    {"root":614395,"end":614399,"length":6809,"weight":4296,"head":"110110110","prefix_odds":6,"prefix_numerator":1085,"pass":true,"lower_margin_positive":true,"upper_margin_positive":true,"lower_margin_sha256":"3ccb78bb5ba1afc94850ae881516e832dac4abd2d7249c5ccad65d48b6cfab2d","upper_margin_sha256":"af369760ca10d761a5b196c4a4d45d12ea634f743576c6172bb0c6d481b5b2a3"},
+    {"root":614399,"end":614395,"length":3647,"weight":2301,"head":"111111111","prefix_odds":9,"prefix_numerator":19171,"pass":true,"lower_margin_positive":true,"upper_margin_positive":true,"lower_margin_sha256":"8eccd75cbc44e932b3e007afd4f5decdab7c70e8bd49b0bce47f45e3684288b5","upper_margin_sha256":"952694e9286d9cec954d48346ce473e0ec5ae45ca5bed824bfba1664ffdc0d13"},
+    {"root":614395,"end":614911,"length":6809,"weight":4296,"head":"110110110","prefix_odds":6,"prefix_numerator":1085,"pass":true,"lower_margin_positive":true,"upper_margin_positive":true,"lower_margin_sha256":"c30994ae28a106039ce88070446dea211bdb2616dfcf18c5f6f1f2fe4699c064","upper_margin_sha256":"931244359e341c2a9c1e8b408f7a5514745f1b04333088789a4b81d0fff3c2fa"},
+    {"root":614911,"end":614395,"length":3647,"weight":2301,"head":"111111111","prefix_odds":9,"prefix_numerator":19171,"pass":true,"lower_margin_positive":true,"upper_margin_positive":true,"lower_margin_sha256":"ad6915a504f34efc3c0c548306ba580b1e019703a5c3e08ad470e430a40fc00c","upper_margin_sha256":"32fda2225459863e4475fbd97e584b4e0d5e697040ebe19e0c97a31ccbc0b581"}
+  ],
+  "negative_controls": {"corrupt_tenth_bit_rejected":true,"out_of_width_gap_rejected":true},
+  "review_scope": "Independent noncoauthor verification of this width and four local/interval tests only. No actual long connector, full return, additional root or cover reconstruction."
+}
