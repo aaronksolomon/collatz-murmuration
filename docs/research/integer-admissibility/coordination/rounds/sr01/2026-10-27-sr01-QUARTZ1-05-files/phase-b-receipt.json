@@ -1,0 +1,35 @@
+{
+  "status":"PASS_FIXED_INPUT_RETURN_BUDGET_CHECK",
+  "serialization":"compact presentation; all 68 exact sign/fingerprint records retained in raw evidence bundle",
+  "code_sha256":"dc3f19542ff2dcedefdc1dda476fc28742fafb1dc0d9b21ad4b2e11afb0d89e6",
+  "input_sha256":"4f9e6e4900017b43c87d8374b92f00004d1feed3699b478f63038464f392b186",
+  "raw_output_sha256":"2e4cd1e64d0da9d8acaad78dd16a02a414d3c40b32d96613be84cdc48fc09b02",
+  "python":"3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "exit_code":0,"stderr_empty":true,"process_wall_seconds":0.06,
+  "elapsed_seconds":0.029456623000044146,"maxrss_kib":21120,
+  "reference_odd_indices":6597,"stored_powers":6598,
+  "attachments_checked":34,"segment_tests":68,
+  "attachments_retained":28,"attachments_rejected":6,
+  "all_connector_tests":"PASS_HULL",
+  "all_return_upper_tests":"PASS",
+  "rejections":"RETURN_LOWER_MISS only",
+  "complete_pair_summary":[
+    {"m":31847,"y":31903,"k_tested":[3,4,5,6,7,8,9],"k_rejected":[3,4],"k_retained":[5,6,7,8,9]},
+    {"m":40655,"y":40703,"k_tested":[1,2,3,4,5,6,7,8,9],"k_rejected":[],"k_retained":[1,2,3,4,5,6,7,8,9]},
+    {"m":45055,"y":45127,"k_tested":[1,2,3,4,5,6,7,8,9],"k_rejected":[],"k_retained":[1,2,3,4,5,6,7,8,9]},
+    {"m":47771,"y":47855,"k_tested":[3,4,5,6,7,8,9],"k_rejected":[3,4],"k_retained":[5,6,7,8,9]},
+    {"m":50971,"y":51071,"k_tested":[8,9],"k_rejected":[8,9],"k_retained":[]}
+  ],
+  "lower_miss_witness_formula":"2^r*m - 3^v*x64 < 3^v - 2^v, after 64 inputs from y",
+  "lower_miss_witnesses":[
+    {"m":31847,"y":31903,"k":3,"r":7230,"v":4560,"x64":189256,"head_odds":42,"negative_margin_bits":7232,"sha256_decimal":"e6b1332fdbef1128ea435f186a26afc4f7746509567bfded89f385583ebb80ce"},
+    {"m":31847,"y":31903,"k":4,"r":6176,"v":3895,"x64":189256,"head_odds":42,"negative_margin_bits":6177,"sha256_decimal":"dd2b66e97bb4fd2d4d6ce80635e6e150b4b7928442d10859efbb5b0ba3c14276"},
+    {"m":47771,"y":47855,"k":3,"r":7230,"v":4561,"x64":94628,"head_odds":41,"negative_margin_bits":7232,"sha256_decimal":"92a64a790e9ad79e49c4014c553acaddd5893074b60c276df964a80eae382759"},
+    {"m":47771,"y":47855,"k":4,"r":6176,"v":3896,"x64":94628,"head_odds":41,"negative_margin_bits":6177,"sha256_decimal":"e4d4078cc0c24720bafac252bf211e0916933969d2895c9f73bdbc45f6182191"},
+    {"m":50971,"y":51071,"k":8,"r":1960,"v":1235,"x64":302960,"head_odds":42,"negative_margin_bits":1962,"sha256_decimal":"43d2580f9862f38642455e511ba04e7d6a53f1be72112c9de5c108f8969e6c4e"},
+    {"m":50971,"y":51071,"k":9,"r":906,"v":570,"x64":302960,"head_odds":42,"negative_margin_bits":905,"sha256_decimal":"6825a88bf56d9196b8ebe903f987296974adff27fe3dd6fccb4a7a27eede8c2b"}
+  ],
+  "native_transitions":0,"new_roots":0,"prefix_cover_nodes":0,
+  "review_status":"author-only computation; new theorem application requires qualified noncoauthor review",
+  "remaining_debt":"No passing hull is an attained long connector, a joined full word, or an integer cycle. Seam-free and higher-minimum targets remain."
+}
