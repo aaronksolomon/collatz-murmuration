@@ -1,0 +1,21 @@
+{
+  "python": "3.9.6 (default, Apr 30 2025, 02:07:17) \n[Clang 17.0.0 (clang-1700.0.13.5)]",
+  "platform": "darwin",
+  "checks": [
+    {
+      "check": "gap",
+      "exit_code": 0,
+      "source_sha256": "caa85cccd3fc6ecd530e094a96486dbab0e3fa0398aacddf9250165a9d024ff3"
+    },
+    {
+      "check": "h1",
+      "exit_code": 0,
+      "source_sha256": "3d2f05c9afed8e393f31d9d58451a2a9750d147b3ce07c3c3f73f56763140d99"
+    },
+    {
+      "check": "ratio",
+      "exit_code": 0,
+      "source_sha256": "24a9633a30496078276376ecad77fbef3d8b4a6b7918dea47ea493be4100c92c"
+    }
+  ]
+}

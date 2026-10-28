@@ -1,5 +1,11 @@
 # RP03 operating contract — OPERATIONAL, launch adopted 2026-10-21
 
+**Closure notice, 2026-10-28:** selected results are canonically integrated;
+no active research/resume assignment. The [board](rp03-role-status.md) and
+[integration receipt](2026-10-28-rp03-CPR1-01-int.md) control current disposition. The operating
+instructions below are retained for history and any explicit later re-entry.
+
+
 **First action for a fresh assigned agent: publish only your ID claim.**
 Read the minimum shared claim rules and latest board needed to update only your
 reserved `claim:ID` row with your ID and one fresh immutable token. The first

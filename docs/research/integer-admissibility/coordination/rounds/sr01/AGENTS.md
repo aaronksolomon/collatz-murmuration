@@ -1,5 +1,11 @@
 # SR01 operating contract — FINAL / ACTIVE
 
+**Closure notice, 2026-10-28:** selected results are canonically integrated;
+no active research/resume assignment. The [board](sr01-role-status.md) and
+[integration receipt](2026-10-28-sr01-CPR1-05-int.md) control current disposition. The operating
+instructions below are retained for history and any explicit later re-entry.
+
+
 A fresh assigned researcher's first commit is ONLY its ID claim in its reserved
 board row, with one fresh immutable token; no work file or status report. Read
 only the minimum shared claim rules/board needed for that update, then verify

@@ -960,3 +960,17 @@ with the exact source/review and pruning map in
 Exact fixed-sum class floors and one simultaneous moment system are consolidated with reversal identities, the chiral paired-integer carrier, equal-partition limitation and reviewed pairwise-coprime sieve. Full-word ordinary moments remain reconstructive; the union requires full reversal integrality and chirality.
 Source history and evidence are preserved. No mathematical search or prior
 fixture panel was rerun; no direction change or round closure is implied.
+
+
+## Entry 30 — SR01 canonical integration (2026-10-28)
+
+**Status: selectively integrated; SR01 closed.** Promoted basin-free native
+placement SRNP-R1–R8, historical small-row and conditional generalization
+SRSM-R1–R5, rational attainment/attachment SRAT-R1–R3, and the attributed
+numen/application boundary SRNU-R1–R4. All four result files are in `results/`.
+Independent actual-destination reviews passed; fixed E64/H1/ratio checks and
+independent small-row/decoder/scalar checks passed without expanded domains.
+The (10456,6597) row remains open. Optional reviewed controls/tables and held
+extensions remain at source with explicit dispositions; no evidence was deleted.
+
+[Exact adoption, review, verification and pruning map](../../../coordination/rounds/sr01/2026-10-28-sr01-CPR1-05-int.md).

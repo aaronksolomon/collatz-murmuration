@@ -1,57 +1,21 @@
-# RP03 role/status board — OPERATIONAL, launch adopted 2026-10-21
+# RP03 role/status board — CLOSED / SELECTIVELY INTEGRATED
 
 [Contract](AGENTS.md) · [direction](rp03-direct.md) · [priors](rp03-prior-map.md)
 · [shared guidance](../cr16/2026-10-19-cr16-CPR1-01-prop.md). Sole mathematical lead: **DENALI3**.
 
 ## Current wave instructions
 
-Updated: **2026-10-27 22:01:24 -0700 (America/Los_Angeles)**.
-Baseline: `68d3143c20fc775a9be3d4936d39fa1b8c9befc6`.
+Updated: **2026-10-28 04:40:00 -0700 (America/Los_Angeles)**.
+Source baseline: `aa12966572fac8f10b16fcd8617ed0926da12cba`.
 
-**Final assembled-proposal delta only — resume FUJI3 (/05) and EIGER3
-(/05).** DENALI3 has finished consolidation and remains paused as lead. This
-supersedes the previous three-agent assignment. Both peer /04 reviews covered
-DENALI/03; they do not yet approve the new /04 plus /05 corrections.
-
-Review these TWO objects together, with /05 controlling its named corrections:
-
-| Final object | Exact Git blob |
-|---|---|
-| [DENALI3/04 proposal](2026-10-27-rp03-DENALI3-04-prop.md) | `ee8183b848112710f6ec14be2d59a1df0db9605b` |
-| [DENALI3/05 corrections and ledger](2026-10-27-rp03-DENALI3-05-prop.md) | `b87683bb42077a574f3801d346c9038f518e4ea9` |
-
-| Reviewer | Required final coverage |
-|---|---|
-| **FUJI3 /05** | T1.b NC1 counting and its combination with T1.a/c; T3 ECK1 and /05's word/root-location versus numerical-root correction. Check the final selected-word quantifiers, actual vector compatibility, original/relaxed caps and effective dispositions. Independently review T2's EIGER-authored core only where qualified; explicitly separate your own TRIE special cases and inherited source receipts. |
-| **EIGER3 /05** | T1.a OS2 and T1.c ORD2, including the geometric same-vector conjunction with already independently reviewed NC1. Check /05's D2 assigned-phase endpoint/complement correction and D3 strict-interior/nonautomatic functional scope; companions remain deferred. Reconcile VM2's restricted absorption; do not independently sign your own NC1/ECK1/PIN-HET1 source mathematics. |
-
-**T2 coverage decision:** provide a precise independence/coverage account for
-the final heterogeneous capped matching statement. FUJI may sign the qualified
-core while clearly excluding own TRIE additions; unchanged source proofs keep
-their existing independent receipts. If the full selected assembly still lacks
-qualified review, leave T2 destination HOLD and identify a smaller already
-covered clause if useful. This must not block clean T1/T3 selection or trigger
-a new researcher/lead invocation. Do not label mere author fidelity as
-independent acceptance. No requirement to promote all three primary units.
-
-**Finish:** return a compact clause-level ACCEPT / RESTRICT / DISPUTE / HOLD
-verdict with exact reviewed blobs and independent coverage. For a restriction,
-supply exact approved replacement text and its scope so Codex can integrate
-without another lead rewrite/review cycle. An unresolved substantive issue stays
-HOLD with the smallest missing obligation; do not broaden the assignment to
-rescue it. Reuse unchanged proof and evidence reviews. Distinguish source
-acceptance, final-text fidelity and a new independent mathematical review;
-material coauthors cannot be the sole independent reviewer of their own claims.
-
-Post a concise own-row direction, publish the owned review, then return
-**awaiting-resume**. Keep existing tokens/first links and all peer rows; use
-fresh board bytes/SHA. No new research, canonical edits, numerical expansion or
-Lean checks. Only a named evidence mismatch permits bounded preregistered
-verification inside the original domain. Publication invokes no workers.
-Codex owns final integration and closure verification after these returns.
-
-Setup delta review: **CONCUR**, `/root/launch_semantic_review`; exact source
-pins, reviewer independence, bounded corrections and HOLD fallback checked.
+**Closing work complete; no resumes requested.** Final review returns have
+been incorporated into actual canonical results: **IAIJ-R1–R4**.
+The [integration receipt](2026-10-28-rp03-CPR1-01-int.md) records exact source/review pins,
+independent destination review, verification and every selected/held/deferred
+disposition. Use its result links for future imports. This replaces the previous
+closing-review assignment; source work and participant reports remain preserved.
+All researchers remain paused. Further research needs a new maintainer selection.
+No full target-row cycle exclusion or generic integer-cycle theorem is claimed.
 
 ## Claim registry — ID-only first commit
 

@@ -109,3 +109,32 @@ Determinants II,” *Acta Arithmetica* **133** (2008), no. 4, 325--348.
   [`manuscript/low-rank-extensions/source-verification.md`](../../../archive/manuscripts/manuscript/low-rank-extensions/source-verification.md),
   verified against the primary source on 2026-07-24 and reused without
   alteration here.
+
+## SR-S1 — Siegel's numen and spectral framework
+
+Maxwell C. Siegel, *The Collatz Conjecture & Non-Archimedean Spectral Theory*,
+Part I, *p-Adic Numbers, Ultrametric Analysis and Applications* **16** (2024),
+143–199, [DOI 10.1134/S2070046624020055](https://doi.org/10.1134/S2070046624020055);
+Part II, same journal **17** (2025), 187–232,
+[DOI 10.1134/S2070046625020062](https://doi.org/10.1134/S2070046625020062).
+
+- Inspected full-text versions: [Part I arXiv:2007.15936v3](https://arxiv.org/html/2007.15936v3)
+  and [Part II arXiv:2208.11082v2](https://arxiv.org/html/2208.11082v2).
+  TOPAZ/QUARTZ primary-source checks: 2026-10-26; integration HTML access: 2026-10-28.
+  Full journal theorem text was not inspected; preprint numbering is not
+  transferred to the journal versions.
+- Part I Definition 14/Proposition 12 supplies the numen notation; Theorem 2
+  and Example 4 supply periodic-address comparison. SRNU-R1 independently
+  derives the chronological reversal and retained-width affine dictionary.
+- Part II Definitions 1–3/14 and Theorems 2/3 (restated 15/16) supply the
+  continuous-function and bounded-functional framework. No Tauberian converse
+  is a logical import of SRNU-R1–R4.
+- Part I v3 Theorem 3, printed p. 40, is **not imported**: SRNU-R4 gives the
+  reviewed $m=1$ counterexample to its unrestricted irrational-address
+  divergence conclusion. This concerns that exact preprint statement only.
+- Attribution: Siegel's numen and spectral viewpoint; classical affine cycle
+  criterion already acknowledged in Part I. SRNU-R3's explicit measure and
+  SRNU-R4's inverse-address domain test are TOPAZ1's local constructions,
+  independently reviewed by QUARTZ1. No claim of external novelty.
+- Canonical local use: [SR01-numen-results](../results/SR01-numen-results.md).
+  Proof/source inspection: [QUARTZ1/03](../../../coordination/rounds/sr01/2026-10-26-sr01-QUARTZ1-03-files/topaz10-review.md).

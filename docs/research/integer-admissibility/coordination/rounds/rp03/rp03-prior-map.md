@@ -1,5 +1,13 @@
 # RP03 focused prior map — operational source selection
 
+## Canonical adoption — 2026-10-28
+
+The round is closed. Start from the [integration receipt](2026-10-28-rp03-CPR1-01-int.md)
+for canonical result objects (IAIJ-R1–R4), exact review scope and retained source-only
+extensions. The older wave selections below are historical discovery context,
+not active assignments or current acceptance statuses.
+
+
 Baseline: `5da2a91ccc084ce5755242f14874ad32a2252893`. This is a source map, not a compact theorem substitute.
 Read owning context and exact statements only for the route actually used.
 

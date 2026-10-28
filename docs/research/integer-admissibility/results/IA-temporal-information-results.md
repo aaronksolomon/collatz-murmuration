@@ -1,4 +1,5 @@
 # IA temporal information and distinguished integer attainment
+2026-10-28 supplement: [IAIJ-R1–R4](IA-integer-joining-results.md) integrate RP03 ordered integer pieces, restricted genuine joining and selected-word nonjoining; [adoption](../coordination/rounds/rp03/2026-10-28-rp03-CPR1-01-int.md). Earlier statements remain unchanged.
 2026-10-14 closure supplement: IATI-R7; [adoption and exact review boundaries](../coordination/rounds/cr14/2026-10-14-cr14-CPR1-17-int.md). Earlier result identities and domains remain.
 2026-10-19 supplement: [reviewed CR15/FR05/RP02 adoption](../coordination/rounds/cr15/2026-10-19-cr15-CPR1-11-int.md). Earlier statements and source domains are preserved.
 

@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "exact_power_inequalities": 5,
+  "small_row_roots": 192,
+  "small_row_native_transitions": 5376,
+  "small_row_last_failure": [
+    223,
+    28
+  ],
+  "native_transitions": 30,
+  "hull_comparisons": 4,
+  "return_ratio_comparisons": 2,
+  "width_interval": [
+    981,
+    982
+  ],
+  "scope": "SRAT-R3 coarse powers, SRNP-R8 fixed control, and complete SRSM-R5 certificate"
+}

@@ -1,59 +1,21 @@
-# SR01 role/status board — ACTIVE
+# SR01 role/status board — CLOSED / SELECTIVELY INTEGRATED
 
 [Contract](AGENTS.md) · [direction](sr01-direct-02.md) · [priors](sr01-prior-map.md)
 · [selection](2026-10-22-sr01-CPR1-01-prop.md). Assigned sole lead: **AGATE1**.
 
 ## Current wave instructions
 
-Updated: **2026-10-27 22:01:24 -0700 (America/Los_Angeles)**.
-Baseline: `68d3143c20fc775a9be3d4936d39fa1b8c9befc6`.
+Updated: **2026-10-28 04:40:00 -0700 (America/Los_Angeles)**.
+Source baseline: `aa12966572fac8f10b16fcd8617ed0926da12cba`.
 
-**Final assembled-proposal delta only — resume QUARTZ1 (/07).** AGATE1,
-ONYX1, TOPAZ1 and JASPER1 have completed their selected closing tasks and remain
-paused. AGATE remains lead; no new lead proposal is requested. This supersedes
-the previous five-agent wrap-up roster. The source audits have returned; the
-remaining gap is that QUARTZ/06 reviewed AGATE/08 before /09 existed.
-
-Review these TWO objects together, with later corrections controlling:
-
-| Final object | Exact Git blob |
-|---|---|
-| [AGATE1/09 proposal](2026-10-27-sr01-AGATE1-09-prop.md), including §10 | `ee1f114e747ae2dd49484c5fecf36e3803bd2a87` |
-| [AGATE1/09 closing delta](2026-10-27-sr01-AGATE1-09-files/closing-delta.md), §10.6 | `2c55edeb0ae388149befe7f3ad1dc10fdffd1664` |
-
-Check the final selected P09-A–G clauses and effective disposition map against
-accepted source/review pins, concentrating on §10.2 root interval AND covered
-predicate, coarse E.3 bounds, E.1's known common odd denominator and qW<2^h,
-D.1's specified split/observation class, and the corrected CRT-versus-extremum
-statuses. Reuse ONYX's P09-D/E, TOPAZ's P09-G and JASPER's C.5 reviews at their
-actual checked revisions. Reconcile their incorporation; do not repeat their
-source audits. Own Q05 premises retain AGATE/ONYX's independent reviews rather
-than receiving a new self-signature. Flag any genuinely new uncovered claim.
-
-Preserve the final pruning: J2 and the reviewed detailed 28-triple table are
-DEFERRED from minimal canonical integration; held optional precision and
-extrema are not blockers. Reuse earlier E64/R07/H1/Siegel review scopes with
-proper attribution and version limits. Return the exact selected integration
-set and remaining HOLD/DEFER items. No full-row exclusion is asserted.
-
-**Finish:** return a compact clause-level ACCEPT / RESTRICT / DISPUTE / HOLD
-verdict with exact reviewed blobs and independent coverage. For a restriction,
-supply exact approved replacement text and its scope so Codex can integrate
-without another lead rewrite/review cycle. An unresolved substantive issue stays
-HOLD with the smallest missing obligation; do not broaden the assignment to
-rescue it. Reuse unchanged proof and evidence reviews. Distinguish source
-acceptance, final-text fidelity and a new independent mathematical review;
-material coauthors cannot be the sole independent reviewer of their own claims.
-
-Post a concise own-row direction, publish the owned review, then return
-**awaiting-resume**. Keep existing tokens/first links and all peer rows; use
-fresh board bytes/SHA. No new research, canonical edits, numerical expansion or
-Lean checks. Only a named evidence mismatch permits bounded preregistered
-verification inside the original domain. Publication invokes no workers.
-Codex owns final integration and closure verification after these returns.
-
-Setup delta review: **CONCUR**, `/root/launch_semantic_review`; exact source
-pins, reviewer independence, bounded corrections and HOLD fallback checked.
+**Closing work complete; no resumes requested.** Final review returns have
+been incorporated into actual canonical results: **SRNP-R1–R8, SRSM-R1–R5, SRAT-R1–R3 and SRNU-R1–R4**.
+The [integration receipt](2026-10-28-sr01-CPR1-05-int.md) records exact source/review pins,
+independent destination review, verification and every selected/held/deferred
+disposition. Use its result links for future imports. This replaces the previous
+closing-review assignment; source work and participant reports remain preserved.
+All researchers remain paused. Further research needs a new maintainer selection.
+No full target-row cycle exclusion or generic integer-cycle theorem is claimed.
 
 ## Claim registry — ID-only first commit
 

@@ -1,5 +1,13 @@
 # SR01 focused prior map — current wave and preserved baseline
 
+## Canonical adoption — 2026-10-28
+
+The round is closed. Start from the [integration receipt](2026-10-28-sr01-CPR1-05-int.md)
+for canonical result objects (SRNP-R1–R8, SRSM-R1–R5, SRAT-R1–R3 and SRNU-R1–R4), exact review scope and retained source-only
+extensions. The older wave selections below are historical discovery context,
+not active assignments or current acceptance statuses.
+
+
 ## Final consolidation/audit intake — selected 2026-10-27
 
 The [current board](sr01-role-status.md) owns closing assignments. Start with
