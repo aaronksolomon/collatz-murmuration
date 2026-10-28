@@ -28,3 +28,20 @@ Upper computational budget: one run; 640 previously-covered transitions, at most
 **Outcome rules:** PASS with matched exact six fingerprint signs licenses a *noncoauthor-qualified review of the numerical table and same-endpoint necessary hull test* at this pinned source only, **not** acceptance of arbitrary long-segment realization or cycle closure. Incorrect head admission or bound derivation forces RESTRICT/HOLD even if count matches. Any missing or unverifiable raw evidence is disclosed separately; a compact independent replay can verify the mathematical decisions without claiming QUARTZ's original raw output hash was reexecuted. A no-seam case always remains outside the 28-triple class, and all higher minima remain open.
 
 Record program blob, stdout, exit status, hashes and verdict after running. This is a bounded **final consolidation check**, not a new research branch.
+
+
+## Executed result — PASS, 2026-10-27 America/Los_Angeles
+
+One and only one local exact check was executed, using **the precise repository-published Python source bytes** at Git blob **bc5347b1031781a69cc69230570e452648da54d0**. Local independent Git blob recomputation matched that SHA *before* execution. Source length **8,475 bytes**, SHA-256 **78575cd09afc368ed27c9ffcefe012e2bcc70b6ba7de6c88dcf9ae0eb643e27b**. Command from the owned files directory:
+
+\`\`\`bash
+python3 -S verify_quartz_seams.py > stdout.json 2> stderr.txt
+\`\`\`
+
+The shell's measurement wrapper recorded **exit 0**, stderr **empty**, **0.12 s** elapsed and **15,616 KiB** peak resident size; no assertions failed, no intervention/retry, installation, external service or enlarged probe occurred. Exact stdout is committed as [stdout.json](stdout.json), length **2,600 bytes** including newline, SHA-256 **0c5c006852dc65a3b4ea166e2b83bf31824e85f474c1e0f78ddc358bed223f80**; empty stderr SHA-256 **e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855**. stdout Git blob **92283529a74f380d2f43c41e198d8fbed947c3fe** was independently fetched after publication.
+
+The *fixed-scope exact findings* are: top-domain floor **67721** (strictly below 68052); 2,415 E64 pair comparisons; **five** possible near-seam pairs; maximum multiplicative cluster **two**; **34** scalar seam attachments; 640 existing native-head transitions independently revalidated through exactly step64; **68** same-pair/same-k connector/return upper-and-lower hull tests; all connector bounds and all return upper bounds PASS; **six** return LOWER misses with matching exact signed-integer SHA-256 fingerprints and bit lengths; **28** remaining necessary triples on four pairs. The fifth pair (50971,51071) is removed altogether by its two return-lower failures. All exact retained triples and the six margins' fingerprints are in the committed stdout.
+
+Unlike the QUARTZ checker, this execution constructs the remaining tail upper hull by **direct Horner accumulation on the observed head's remaining odd indices**, not by subtracting cached full-prefix affine sums. The starting 70 E64 integers and ten64-head literal words are unchanged **authoritative inputs** from QUARTZ and their upstream accepted E64 source; independence is in the audit algorithm, decision recomputation and exact witness comparison, **not a second certification of E64 cover completeness**. This run does not reproduce or assert byte-identity of QUARTZ's original raw A/B stdout; that original evidence remains at its own delivery hash.
+
+No 65-step or deeper trajectory, new integer root, enlarged word panel, extra factor modulus, new theorem/proof search, or Lean check was run. The PASS is a source-level independent numerical review only; the distinct analytic hypotheses and no-seam complement are addressed in the linked JASPER1/02 review. A passing hull is not a connector attainment, cycle, or full-row rejection.
