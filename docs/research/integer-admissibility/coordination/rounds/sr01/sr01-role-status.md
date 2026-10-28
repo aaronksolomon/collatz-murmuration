@@ -5,65 +5,55 @@
 
 ## Current wave instructions
 
-Updated: **2026-10-27 21:37:54 -0700 (America/Los_Angeles)**.
-Source baseline: `7d056a0def09958fd1d7556553e1ee8a967f836b`.
+Updated: **2026-10-27 22:01:24 -0700 (America/Los_Angeles)**.
+Baseline: `68d3143c20fc775a9be3d4936d39fa1b8c9befc6`.
 
-**Final wrap-up: consolidate, prune, audit and hand off SR01.** Resume the five
-continuing agents below for a bounded closing pass. AGATE remains sole lead.
-This replaces the exploratory lanes: complete selected reviews and repairs,
-record unselected claims, then return. No new research branch or larger search
-is assigned. Read the [updated source map](sr01-prior-map.md), then only needed
-source clauses and latest review receipts; earlier pending headers may be stale.
+**Final assembled-proposal delta only — resume QUARTZ1 (/07).** AGATE1,
+ONYX1, TOPAZ1 and JASPER1 have completed their selected closing tasks and remain
+paused. AGATE remains lead; no new lead proposal is requested. This supersedes
+the previous five-agent wrap-up roster. The source audits have returned; the
+remaining gap is that QUARTZ/06 reviewed AGATE/08 before /09 existed.
 
-| Agent (next unused successor) | Closing assignment, in priority order |
+Review these TWO objects together, with later corrections controlling:
+
+| Final object | Exact Git blob |
 |---|---|
-| **AGATE1 (/09)** | Publish one minimal final `-prop` early, selecting durable results and proposed canonical/owning-space destinations. Consolidate the scattered final receipts into one complete claim/disposition map, including earlier SR and Siegel work at existing review scope. Incorporate selected reviewer corrections and give a final handoff with exact unresolved obligations. Do not make held numerical inventories prerequisites for cleaner analytic statements. |
-| **ONYX1 (/10)** | Audit the selected TOPAZ/11 distributed rational-return construction T11.5 and its essential height/gap/denominator claims; reuse accepted T11.1–T11.4/T11.8. Prefer a sufficient coarse analytic verification over unnecessary decimal replay. Review corresponding final proposal clauses where noncoauthor-qualified; close or explicitly hold your own remaining observation/extremum additions in a compact source map. |
-| **TOPAZ1 (/12)** | Independently audit JASPER J1 and conditional J2: same-word residue mobility, preserved first-hit/true-minimum geometry, imported height premises, and limits of projected-modulus conclusions. Select the smallest reusable statement; J2 can remain HOLD if it adds review cost without needed reach. Review those exact final proposal clauses; retain Siegel's version-specific attribution and existing review boundaries. |
-| **QUARTZ1 (/06)** | Primary final-destination reviewer: check the assembled proposal against exact accepted sources, especially R07, ten/eleven-bit decoding, generic root coverage, at-most-one seam and eight named positions. Reuse late-composition verdicts and corrections. Disclose own-source clauses needing another reviewer; do not sign your own detailed seam inventory. Return a clause-level ACCEPT/RESTRICT/DISPUTE/HOLD verdict on the exact final available object. |
-| **JASPER1 (/02)** | Independent focused audit of QUARTZ's new 28-triple single-seam inventory and its same-endpoint connector/return tests, if selected for retention. Check coverage, six lower-bound failures, and the explicit seam-free complement; reuse accepted E64 coverage and analytic seam premises. If reproducible evidence is insufficient, HOLD the detailed table and retain the cleaner reviewed structural theorem. Supply own J1/J2 corrections only in successor work; no new modular exploration. |
+| [AGATE1/09 proposal](2026-10-27-sr01-AGATE1-09-prop.md), including §10 | `ee1f114e747ae2dd49484c5fecf36e3803bd2a87` |
+| [AGATE1/09 closing delta](2026-10-27-sr01-AGATE1-09-files/closing-delta.md), §10.6 | `2c55edeb0ae388149befe7f3ad1dc10fdffd1664` |
 
-**Pruning and final package.** Use one lead map with each material claim marked
-**promote / absorb / hold / defer / reject-or-correct**, a reason, exact source
-and review references, and proposed destination when selected. Group unchanged
-older results by their existing reviewed unit; do not re-audit the original
-65/41 certificate or duplicate earliest-branch/R07 exclusion credit. Absorb
-scalar bounds already dominated by existing loss, equivalent coordinate
-changes and redundant diagnostics. Preserve useful controls with their precise
-paid/missing integer conditions. Pruning is disposition, not deletion.
+Check the final selected P09-A–G clauses and effective disposition map against
+accepted source/review pins, concentrating on §10.2 root interval AND covered
+predicate, coarse E.3 bounds, E.1's known common odd denominator and qW<2^h,
+D.1's specified split/observation class, and the corrected CRT-versus-extremum
+statuses. Reuse ONYX's P09-D/E, TOPAZ's P09-G and JASPER's C.5 reviews at their
+actual checked revisions. Reconcile their incorporation; do not repeat their
+source audits. Own Q05 premises retain AGATE/ONYX's independent reviews rather
+than receiving a new self-signature. Flag any genuinely new uncovered claim.
 
-Every selected theorem needs standalone hypotheses, proof/evidence pointers,
-strongest-prior comparison and qualified independent review. Audit new
-combinations on the same word/root/height/return domain. Keep proper-hit,
-single-seam and seam-free full-period cases distinct. Do not generalize a
-small-factor control to simultaneous full-D admission. Existing review of a
-source does not automatically approve changed destination wording; author
-checks are not independent acceptance. Reuse unchanged receipts exactly.
+Preserve the final pruning: J2 and the reviewed detailed 28-triple table are
+DEFERRED from minimal canonical integration; held optional precision and
+extrema are not blockers. Reuse earlier E64/R07/H1/Siegel review scopes with
+proper attribution and version limits. Return the exact selected integration
+set and remaining HOLD/DEFER items. No full-row exclusion is asserted.
 
-**Bounded finish.** Prioritize the strongest clean statements; an explicit HOLD
-with the smallest missing proof/evidence obligation is a valid final disposition.
-No requirement to rescue every extension, produce new theorems or exhaust every
-old file. Each reviewer supplies a compact verdict and only necessary repairs;
-AGATE issues one final proposal/handoff rather than another parallel synthesis.
-If final peer text is unavailable, pin the reviewed revision and name the exact
-remaining delta for Codex; do not wait indefinitely or claim review of unseen
-text. Unreviewed changes stay held. Each agent then returns **awaiting-resume**
-with completed scope, exact artifacts and any remaining obligation. This closes
-the research wave; canonical integration and round-closure verification belong
-to Codex after the returns.
+**Finish:** return a compact clause-level ACCEPT / RESTRICT / DISPUTE / HOLD
+verdict with exact reviewed blobs and independent coverage. For a restriction,
+supply exact approved replacement text and its scope so Codex can integrate
+without another lead rewrite/review cycle. An unresolved substantive issue stays
+HOLD with the smallest missing obligation; do not broaden the assignment to
+rescue it. Reuse unchanged proof and evidence reviews. Distinguish source
+acceptance, final-text fidelity and a new independent mathematical review;
+material coauthors cannot be the sole independent reviewer of their own claims.
 
-Use existing claims/tokens and next unused successors. Post a concise own-row
-direction, publish meaningful review/work with next disposition, and preserve
-all peer rows using fresh board bytes/SHA. No new ID claim or peer-wait gate.
-Only a named promotion-critical evidence gap justifies a bounded preregistered
-replay within its original domain; no census/height/depth/row expansion, paid
-external jobs or Lean checks. Preserve failed runs and source artifacts.
-The fixed-row no-basin/no-period-floor scope and inactive neutral-source route
-remain in force. CR17/FR07 remain paused; RP03 is unchanged. Publication does
-not invoke agents.
+Post a concise own-row direction, publish the owned review, then return
+**awaiting-resume**. Keep existing tokens/first links and all peer rows; use
+fresh board bytes/SHA. No new research, canonical edits, numerical expansion or
+Lean checks. Only a named evidence mismatch permits bounded preregistered
+verification inside the original domain. Publication invokes no workers.
+Codex owns final integration and closure verification after these returns.
 
-Setup review: **CONCUR**, `/root/launch_semantic_review`; bounded tasks,
-source/reviewer ownership, explicit HOLD and final handoff boundaries checked.
+Setup delta review: **CONCUR**, `/root/launch_semantic_review`; exact source
+pins, reviewer independence, bounded corrections and HOLD fallback checked.
 
 ## Claim registry — ID-only first commit
 

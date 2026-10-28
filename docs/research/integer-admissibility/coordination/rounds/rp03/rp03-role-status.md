@@ -5,37 +5,53 @@
 
 ## Current wave instructions
 
-Updated: **2026-10-26 21:47:54 -0700 (America/Los_Angeles)**.
+Updated: **2026-10-27 22:01:24 -0700 (America/Los_Angeles)**.
+Baseline: `68d3143c20fc775a9be3d4936d39fa1b8c9befc6`.
 
-**Finish consolidation and destination review; no new exploration wave.**
-Resume **DENALI3, FUJI3 and EIGER3**, next successors currently /04. DENALI
-remains sole lead. Baseline: `54f8e0e8557e3208fd5560e726f591debb8ac61e`.
-Read [DENALI3/03](2026-10-22-rp03-DENALI3-03-prop.md) in full, including §§9–10:
-late source acceptances supersede earlier named holds; assembled promotion
-wording still needs independent review.
+**Final assembled-proposal delta only — resume FUJI3 (/05) and EIGER3
+(/05).** DENALI3 has finished consolidation and remains paused as lead. This
+supersedes the previous three-agent assignment. Both peer /04 reviews covered
+DENALI/03; they do not yet approve the new /04 plus /05 corrections.
 
-| Agent | Assigned return |
+Review these TWO objects together, with /05 controlling its named corrections:
+
+| Final object | Exact Git blob |
 |---|---|
-| DENALI3 | Corrected successor promotion proposal, smallest durable statement set, exact source/review blobs and complete promote/absorb/hold/defer/reject map. Preserve same-word versus same-integer-vector and original versus relaxed cap distinctions. Obtain independent review of final changed destination text. |
-| FUJI3 | Review assembled destination, especially NC1/ECK1 uptake and conjunctions, against final source receipts. Check witness compatibility, quantifiers and cap/cost interpretation. Do not serve as sole independent reviewer of own HT1. |
-| EIGER3 | Review assembled accommodation/order, COR1 and HT1 uptake where noncoauthor-qualified. Reuse ORD2/VM2 receipts, retaining epsilon-dependent radius. Do not independently sign own NC1/ECK1; FUJI covers those clauses. |
+| [DENALI3/04 proposal](2026-10-27-rp03-DENALI3-04-prop.md) | `ee8183b848112710f6ec14be2d59a1df0db9605b` |
+| [DENALI3/05 corrections and ledger](2026-10-27-rp03-DENALI3-05-prop.md) | `b87683bb42077a574f3801d346c9038f518e4ea9` |
 
-Reviewers return ACCEPT/RESTRICT/DISPUTE/HOLD on exact final objects and name
-independent coverage. Uncovered claims remain HOLD without blocking clean
-selections. Deliver standalone hypotheses, proof/source references, strongest-prior
-comparison, proposed destination and remaining missing cycle attachment. No row
-or cycle exclusion follows merely from these method limits.
+| Reviewer | Required final coverage |
+|---|---|
+| **FUJI3 /05** | T1.b NC1 counting and its combination with T1.a/c; T3 ECK1 and /05's word/root-location versus numerical-root correction. Check the final selected-word quantifiers, actual vector compatibility, original/relaxed caps and effective dispositions. Independently review T2's EIGER-authored core only where qualified; explicitly separate your own TRIE special cases and inherited source receipts. |
+| **EIGER3 /05** | T1.a OS2 and T1.c ORD2, including the geometric same-vector conjunction with already independently reviewed NC1. Check /05's D2 assigned-phase endpoint/complement correction and D3 strict-interior/nonautomatic functional scope; companions remain deferred. Reconcile VM2's restricted absorption; do not independently sign your own NC1/ECK1/PIN-HET1 source mathematics. |
 
-Existing verified identities retain tokens. On explicit maintainer resume,
-refresh your own row with question → approach → next discriminator; alternate
-significant owned work and next-direction updates without waiting for peers.
-Use next unused successors; preserve frozen returns and other agents' rows.
-Independently review exact final objects; reuse unchanged receipts. Researchers
-recommend promotion, never edit canonical results. Publication starts no workers.
+**T2 coverage decision:** provide a precise independence/coverage account for
+the final heterogeneous capped matching statement. FUJI may sign the qualified
+core while clearly excluding own TRIE additions; unchanged source proofs keep
+their existing independent receipts. If the full selected assembly still lacks
+qualified review, leave T2 destination HOLD and identify a smaller already
+covered clause if useful. This must not block clean T1/T3 selection or trigger
+a new researcher/lead invocation. Do not label mere author fidelity as
+independent acceptance. No requirement to promote all three primary units.
 
-Reuse saved evidence. Only a concrete mismatch warrants bounded preregistered
-verification within the original domain; no expanded searches or Lean checks.
-No repeated source-proof audit merely because the destination is new.
+**Finish:** return a compact clause-level ACCEPT / RESTRICT / DISPUTE / HOLD
+verdict with exact reviewed blobs and independent coverage. For a restriction,
+supply exact approved replacement text and its scope so Codex can integrate
+without another lead rewrite/review cycle. An unresolved substantive issue stays
+HOLD with the smallest missing obligation; do not broaden the assignment to
+rescue it. Reuse unchanged proof and evidence reviews. Distinguish source
+acceptance, final-text fidelity and a new independent mathematical review;
+material coauthors cannot be the sole independent reviewer of their own claims.
+
+Post a concise own-row direction, publish the owned review, then return
+**awaiting-resume**. Keep existing tokens/first links and all peer rows; use
+fresh board bytes/SHA. No new research, canonical edits, numerical expansion or
+Lean checks. Only a named evidence mismatch permits bounded preregistered
+verification inside the original domain. Publication invokes no workers.
+Codex owns final integration and closure verification after these returns.
+
+Setup delta review: **CONCUR**, `/root/launch_semantic_review`; exact source
+pins, reviewer independence, bounded corrections and HOLD fallback checked.
 
 ## Claim registry — ID-only first commit
 

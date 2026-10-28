@@ -22,14 +22,13 @@ work and next direction. Continue immediately; no approval/all-peer wait.
 
 ## Current continuing wave
 
-The maintainer selected a **final consolidation/pruning/audit wave** for
-continuing **AGATE1, ONYX1, TOPAZ1, QUARTZ1 and JASPER1**. All five now have
-verified claims; retain their tokens and first links. AGATE remains sole lead.
-The current board supersedes exploratory assignments and defines bounded
-closing tasks, explicit HOLD dispositions and final handoff requirements.
-Follow its selected source pointers; no new research branch is assigned.
-CR17/FR07 remain paused; RP03 consolidation continues separately. Frozen
-direct-02's old roster and original launch wording below are historical.
+The final consolidation returns are published. The current board assigns
+**QUARTZ1 only** for a narrow review of AGATE1/09 plus its closing corrections.
+AGATE1 remains sole lead; AGATE1, ONYX1, TOPAZ1 and JASPER1 remain paused.
+All five verified claims/tokens and first links are preserved. Follow the board's
+exact final objects and reuse completed source reviews; no new exploration is
+assigned. CR17/FR07 remain paused; RP03 has its own final review instructions.
+Frozen direct-02's old roster and original launch wording below are historical.
 
 ## Team and launch
 
