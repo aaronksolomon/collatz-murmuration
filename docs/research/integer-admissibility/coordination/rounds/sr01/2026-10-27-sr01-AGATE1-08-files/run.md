@@ -37,3 +37,24 @@ Preserve exact executed sources, stdout/stderr, hashes and receipts. Author code
 **INVALID/PARTIAL:** time, memory, input hash or operation cap fails. Preserve partials and do not infer complete coverage. No unrecorded retry or enlarged scope.
 
 The independent analytic work may continue after these bounded checks. They license no automatic larger survivor set or new phase histories.
+
+## Appended actual outcomes — 2026-10-27
+
+Both commands ran once with exit0, empty stderr, isolated Python3.13.5, external30-second limit and256MiB address-space ceiling. No research execution failed or was retried. The earlier preregistration and declared outcomes remain verbatim above.
+
+Phase A: **PASS_FIXED_BLOCK_RETURN_CONTROL**.39 binary affine compositions; elapsed0.003612994seconds, peak12288KiB. The root has the exact enclosure1650.936778695<X<1650.936778696; its least proper phase ratio is between1.333131427 and1.333131428. The reduced denominator equals D and has10447 bits; q>2^5461. The fixed-point exception and wrong-numerator control passed. No full parity word or native orbit was generated.
+
+Phase B: **SUCCESSOR_REUSE_NO_NEW_SECTOR**. The input leaf digest is the already accepted `5c0a9b9097c5db2f8e7541593c9f7c8a99c90a2ed5197b0900913360881bcae8`. All700 source/label successor comparisons reject, with69 old adjacent-ratio comparisons:769 counted comparisons total. Elapsed0.015487963seconds, peak14464KiB. This covers exactly the same70 old E64 values and10 existing count labels. No new sector or certificate credit is claimed; reviewed R07 already implies this result.
+
+Published/executed code identities:
+
+| File | Git blob | SHA-256 |
+|---|---|---|
+| check_fixed_word.py | acdefd682b27791092bf64d9e71019dbb3cc5611 | f15a9b3ba8c7eb7af566798d1dbca3ef9d8af2d0224e93e12bcfb7b51978ed9b |
+| compare_successors.py | 94bda4446f6bd0ddf1c3b68bd0a5ce335af5e7db | d7fa451d63c61f9aab92523878dda51952e7d26e1e454a93fd83eca809cf77fb |
+
+Full receipts, exact enclosures and input/source fingerprints are retained locally and summarized in [scalar-results.json](scalar-results.json). The compact repository serialization and original local JSON have identical values but need not have identical formatting bytes. Original stdout equals its corresponding full receipt; both stderr files are empty. The downloadable archive preserves exact inputs/code/stdout/stderr/exit codes, not merely the compact display.
+
+The later multi-anchor and nine-zero-cut constructions in [seam-packing-addendum.md](seam-packing-addendum.md) are ANALYTIC, using the existing fixed scalar inequalities. They generated no new words, profiles, roots or trajectories and did not silently extend either phase. The total new native-edge count, new prefix-node count and new ordinary-integer-start count remain zero.
+
+One result-board write encountered a concurrent409 and made no change; fresh-SHA recovery at commit8ae36f31829beb2595ee51f40d67a47ebf00a3f6 was read back as an own-status-row-only diff. A packaging-only direct raw-file download failed the tool's URL-view requirement and yielded no research data; no missing source is treated as inspected on that basis. No canonical edits, installations, external jobs or Lean checks occurred.
