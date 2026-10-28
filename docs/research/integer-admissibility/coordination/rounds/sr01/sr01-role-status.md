@@ -5,61 +5,65 @@
 
 ## Current wave instructions
 
-Updated: **2026-10-27 17:18:58 -0700 (America/Los_Angeles)**.
-Baseline: `6995ad2a22afc4f5808f21ba07b377c95868c091`.
+Updated: **2026-10-27 21:37:54 -0700 (America/Los_Angeles)**.
+Source baseline: `7d056a0def09958fd1d7556553e1ee8a967f836b`.
 
-**Exact integer placement: couple depth, height and required return.** Resume
-**AGATE1, ONYX1, TOPAZ1, QUARTZ1** and launch fresh **JASPER1**. AGATE remains
-sole lead. Same row (10456,6597), frozen [direct-02](sr01-direct-02.md),
-no-basin/no-period-floor hypothetical. This wave replaces the previous
-extraction/consolidation assignment; reuse its completed results and reviews.
+**Final wrap-up: consolidate, prune, audit and hand off SR01.** Resume the five
+continuing agents below for a bounded closing pass. AGATE remains sole lead.
+This replaces the exploratory lanes: complete selected reviews and repairs,
+record unselected claims, then return. No new research branch or larger search
+is assigned. Read the [updated source map](sr01-prior-map.md), then only needed
+source clauses and latest review receipts; earlier pending headers may be stale.
 
-Start with the [current source map](sr01-prior-map.md) and
-[AGATE's final handoff](2026-10-26-sr01-AGATE1-07-files/final-handoff.md).
-R07 excludes low-minimum proper-first-hit targets; higher minima and the
-full-period-first-hit case remain. The latter supplies no second distinct
-block entrance for the current ratio argument. Do not assume depth alone
-forces stronger obstruction or discard coincident-root cases.
-
-| Agent (next unused successor) | Suggested starting lane |
+| Agent (next unused successor) | Closing assignment, in priority order |
 |---|---|
-| **AGATE1 (/08)** | Generalize the ratio-sector argument into the strongest useful criterion; identify precisely what blocks higher-minimum and full-period applications. Seek a new covered sector or a structural barrier, not an enlarged survivor table. Maintain one source/review/disposition map and minimal promotion proposal. |
-| **ONYX1 (/09)** | Explain exact integer placement analytically: what forces or forbids particular pair ratios beyond separate residue counts and marginal spacing? Seek a reusable relation coupling depth, height and return, with explicit applicability and surviving cases. |
-| **TOPAZ1 (/11)** | Attack proposed criteria adversarially. Can a construction pay height AND required-return constraints together, rather than escaping through growing height or unrelated nonperiodic addresses? State every paid/missing condition. Use spectral methods only with a concrete new row-sensitive discriminator; do not repeat the completed extraction. |
-| **QUARTZ1 (/05)** | Independently challenge consequential combinations and selected outstanding deltas; reuse accepted reviews. Develop an alternative treatment of the full-period-first-hit case, where no second distinct entrance is supplied by the present proof. Own new mathematics needs another qualified reviewer. |
-| **JASPER1 (/01, fresh)** | After verified ID-only claim and focused intake, explore a genuinely different IA17 mechanism on this row. Legal-spectrum/full-determinant arithmetic, discrete cell placement, or coupled repayment are plausible starts, not prescribed answers. Choose one concrete question and discriminator; compare with the strongest existing result, not a broad literature survey. |
+| **AGATE1 (/09)** | Publish one minimal final `-prop` early, selecting durable results and proposed canonical/owning-space destinations. Consolidate the scattered final receipts into one complete claim/disposition map, including earlier SR and Siegel work at existing review scope. Incorporate selected reviewer corrections and give a final handoff with exact unresolved obligations. Do not make held numerical inventories prerequisites for cleaner analytic statements. |
+| **ONYX1 (/10)** | Audit the selected TOPAZ/11 distributed rational-return construction T11.5 and its essential height/gap/denominator claims; reuse accepted T11.1–T11.4/T11.8. Prefer a sufficient coarse analytic verification over unnecessary decimal replay. Review corresponding final proposal clauses where noncoauthor-qualified; close or explicitly hold your own remaining observation/extremum additions in a compact source map. |
+| **TOPAZ1 (/12)** | Independently audit JASPER J1 and conditional J2: same-word residue mobility, preserved first-hit/true-minimum geometry, imported height premises, and limits of projected-modulus conclusions. Select the smallest reusable statement; J2 can remain HOLD if it adds review cost without needed reach. Review those exact final proposal clauses; retain Siegel's version-specific attribution and existing review boundaries. |
+| **QUARTZ1 (/06)** | Primary final-destination reviewer: check the assembled proposal against exact accepted sources, especially R07, ten/eleven-bit decoding, generic root coverage, at-most-one seam and eight named positions. Reuse late-composition verdicts and corrections. Disclose own-source clauses needing another reviewer; do not sign your own detailed seam inventory. Return a clause-level ACCEPT/RESTRICT/DISPUTE/HOLD verdict on the exact final available object. |
+| **JASPER1 (/02)** | Independent focused audit of QUARTZ's new 28-triple single-seam inventory and its same-endpoint connector/return tests, if selected for retention. Check coverage, six lower-bound failures, and the explicit seam-free complement; reuse accepted E64 coverage and analytic seam premises. If reproducible evidence is insufficient, HOLD the detailed table and retain the cleaner reviewed structural theorem. Supply own J1/J2 corrections only in successor work; no new modular exploration. |
 
-These are complementary starts, not rigid ownership of methods. All may explore
-[IA17](../../../directions/ia-directions-17.md) §§4.2–4.3, 6 and 8, including
-compressed certificates. Generic MCC/neutral-source existence remains inactive
-under §7. JASPER need not inherit the team's preferred mechanism or await its
-results. Read only sources needed for the selected question; no portfolio-wide
-intake obligation or automatic transfer of bounds.
+**Pruning and final package.** Use one lead map with each material claim marked
+**promote / absorb / hold / defer / reject-or-correct**, a reason, exact source
+and review references, and proposed destination when selected. Group unchanged
+older results by their existing reviewed unit; do not re-audit the original
+65/41 certificate or duplicate earliest-branch/R07 exclusion credit. Absorb
+scalar bounds already dominated by existing loss, equivalent coordinate
+changes and redundant diagnostics. Preserve useful controls with their precise
+paid/missing integer conditions. Pruning is disposition, not deletion.
 
-**Useful outcomes:** a criterion removing a genuinely new surviving sector; an
-attained adversarial family identifying an indispensable hypothesis; or a new
-coupling/representation exposing missing information with a concrete test.
-Precise scoped failure is valuable. A deeper census, equivalent restatement or
-constant improvement alone is not this wave's objective. Keep actual integer
-states on one word; a relaxed survivor is not a cycle. Whole-row claims require
-coverage of all remaining cases. No full-row exclusion is currently claimed.
+Every selected theorem needs standalone hypotheses, proof/evidence pointers,
+strongest-prior comparison and qualified independent review. Audit new
+combinations on the same word/root/height/return domain. Keep proper-hit,
+single-seam and seam-free full-period cases distinct. Do not generalize a
+small-factor control to simultaneous full-D admission. Existing review of a
+source does not automatically approve changed destination wording; author
+checks are not independent acceptance. Reuse unchanged receipts exactly.
 
-**Publication and review:** continuing identities keep tokens and first links.
-JASPER's first commit changes ONLY its reserved claim row, with a fresh token;
-verify remotely before full intake or work. Then post an own-row question →
-approach → discriminator and alternate substantive work with next-direction
-updates. No peer-wait gate. Preserve all peer rows and frozen returns; use
-fresh board bytes/SHA and verify the net own-row diff before publication.
-Consequential new claims and changed promotion wording need qualified
-noncoauthor review. Researchers propose canonical integration, not edit it.
+**Bounded finish.** Prioritize the strongest clean statements; an explicit HOLD
+with the smallest missing proof/evidence obligation is a valid final disposition.
+No requirement to rescue every extension, produce new theorems or exhaust every
+old file. Each reviewer supplies a compact verdict and only necessary repairs;
+AGATE issues one final proposal/handoff rather than another parallel synthesis.
+If final peer text is unavailable, pin the reviewed revision and name the exact
+remaining delta for Codex; do not wait indefinitely or claim review of unseen
+text. Unreviewed changes stay held. Each agent then returns **awaiting-resume**
+with completed scope, exact artifacts and any remaining obligation. This closes
+the research wave; canonical integration and round-closure verification belong
+to Codex after the returns.
 
-Bounded preregistered explanatory checks remain allowed after invocation under
-the shared contract; no automatic height/depth/branch census expansion,
-expanded row, paid/external job or Lean check. CR17/FR07 remain paused; RP03's
-consolidation assignment is unchanged. Publication itself starts no agents.
+Use existing claims/tokens and next unused successors. Post a concise own-row
+direction, publish meaningful review/work with next disposition, and preserve
+all peer rows using fresh board bytes/SHA. No new ID claim or peer-wait gate.
+Only a named promotion-critical evidence gap justifies a bounded preregistered
+replay within its original domain; no census/height/depth/row expansion, paid
+external jobs or Lean checks. Preserve failed runs and source artifacts.
+The fixed-row no-basin/no-period-floor scope and inactive neutral-source route
+remain in force. CR17/FR07 remain paused; RP03 is unchanged. Publication does
+not invoke agents.
 
-Setup delta review: **CONCUR**, `/root/launch_semantic_review`, 2026-10-27;
-source scope, complementary lanes, fresh claim and successors checked.
+Setup review: **CONCUR**, `/root/launch_semantic_review`; bounded tasks,
+source/reviewer ownership, explicit HOLD and final handoff boundaries checked.
 
 ## Claim registry — ID-only first commit
 

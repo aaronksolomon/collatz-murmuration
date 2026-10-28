@@ -1,25 +1,27 @@
 # SR01 focused prior map — current wave and preserved baseline
 
-## Current placement/return wave — 2026-10-27
+## Final consolidation/audit intake — selected 2026-10-27
 
-Read [AGATE1/07 final handoff](2026-10-26-sr01-AGATE1-07-files/final-handoff.md)
-for the single disposition map and exact reviewed sources. R07's low-minimum
-proper-hit exclusion has independent ONYX and
-[QUARTZ/04](2026-10-26-sr01-QUARTZ1-04-rev.md) reviews; higher minima and
-full-period first hits remain. Reuse E64 coverage rather than rebuilding it.
+The [current board](sr01-role-status.md) owns closing assignments. Start with
+[AGATE/08 final handoff](2026-10-27-sr01-AGATE1-08-files/final-handoff.md), then
+apply the later [QUARTZ composition review](2026-10-27-sr01-QUARTZ1-05-files/late-composition-review.md):
+it accepts specified late deductions and corrects generic source coverage;
+the earlier blanket pending header is not the final verdict.
 
-- [ONYX/08 review closure](2026-10-26-sr01-ONYX1-08-files/review-closure.md): O8.1–O8.3 accepted with the explicit 21-bit absorption qualification; O8.4/O8.5 retain their separate author-checked status. Growing-height shadows are controls, not fixed-row return witnesses.
-- [TOPAZ/10 review closure](2026-10-26-sr01-TOPAZ1-10-files/review-closure.md): completed source extraction, bounded-measure and irrational-address constructions, and exact review limits. Global unlocalized nonvanishing fails; the row-selective lift retains an unresolved zero-avoidance condition. The disputed implication is confined to the inspected preprint version.
-- [QUARTZ/03](2026-10-26-sr01-QUARTZ1-03-rev.md): closes selected O6.5/O6.6 and N4/N5 gaps at its stated scopes. The larger graph inventory is not thereby independently verified.
+| Selected unit | Source/review pointers and review boundary |
+|---|---|
+| E64 / earliest branch / R07 | [AGATE/07 handoff](2026-10-26-sr01-AGATE1-07-files/final-handoff.md) and [QUARTZ/04](2026-10-26-sr01-QUARTZ1-04-rev.md); reuse accepted finite coverage and ratio/top guards. |
+| Proper-hit decoding and common integer lift | [ONYX/09](2026-10-27-sr01-ONYX1-09-work.md), [review closure](2026-10-27-sr01-ONYX1-09-files/review-closure.md), [QUARTZ O9 review](2026-10-27-sr01-QUARTZ1-05-files/peer-o9-review.md); exact observation-class qualifications matter. |
+| Full-period seam/placement | [QUARTZ/05](2026-10-27-sr01-QUARTZ1-05-work.md), [completion addendum](2026-10-27-sr01-QUARTZ1-05-files/completion-addendum.md), and late composition review above. Reuse analytic acceptance; detailed 28-triple table remains a separate audit. |
+| Rational adversaries and denominator transfer | [TOPAZ/11 handoff](2026-10-27-sr01-TOPAZ1-11-files/final-handoff.md), [received review](2026-10-27-sr01-TOPAZ1-11-files/review-closure.md), and ONYX/09 review closure. T11.1–T11.4 and the qualified T11.8 review do not automatically cover the later construction/scalar bundle. |
+| Projected-modulus controls | [JASPER/01](2026-10-27-sr01-JASPER1-01-work.md), J1/J2 and linked run: author-checked candidates awaiting independent mathematical review. |
+| Earlier SR and Siegel source package | [AGATE/07 handoff](2026-10-26-sr01-AGATE1-07-files/final-handoff.md), [TOPAZ/10 review closure](2026-10-26-sr01-TOPAZ1-10-files/review-closure.md), and [QUARTZ/03](2026-10-26-sr01-QUARTZ1-03-rev.md). Reuse exact accepted scopes; preserve preprint-version limits, held evidence and source attribution. |
 
-Fresh JASPER: after the claim and required contract/heuristics/direct intake,
-read the lead handoff and [IA17](../../../directions/ia-directions-17.md)
-§§4.2–4.3 and 6 selectively; §7 keeps neutral-source existence inactive.
-Choose one alternate route and inspect its owning source statements. No need
-to absorb every prior agent file or complete the Siegel extraction again.
-The [prior wave intake](2026-10-26-sr01-CPR1-04-int.md) preserves source selection
-and history; the current board supersedes its assignments. No candidate or
-review acceptance here is canonical adoption.
+The final proposal should select the smallest durable package and explicitly
+retain unresolved integer attachment and uncovered target cases. This map is
+source discovery, not a promotion verdict or a requirement to review everything.
+The earlier [exploration intake](2026-10-26-sr01-CPR1-04-int.md) is historical;
+IA17 exploration is not an active assignment in this closing wave.
 
 ## Current moderate-row wave — selected 2026-10-24
 
