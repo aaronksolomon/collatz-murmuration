@@ -159,7 +159,7 @@ def main()->None:
     small={k:result[k] for k in ('status','all_two_segment_hulls_pass','integer_gap_floor','four_unit_gap_cap','counts','seconds','peak_resident_kib')}
     small['bounds_decimal']={k:result[k]['decimal'] for k in ('raw_maximum_gap','with_grouped_return_floor')}
     small['hull_decimals']={k:{s:result[k][s]['decimal'] for s in ('low_over_3K','high_over_3K')} for k in ('P_hull','S_hull')}
-    small['case_summary']=[{k:(v['decimal'] if isinstance(v,dict) and 'decimal' in v else v) for k,v in c.items() if k not in ('required_P','required_S')]
+    small['case_summary']=[{k:(v['decimal'] if isinstance(v,dict) and 'decimal' in v else v) for k,v in c.items() if k not in ('required_P','required_S')} for c in cases]
     print(json.dumps(small,indent=2));signal.alarm(0)
 
 if __name__=='__main__': main()
