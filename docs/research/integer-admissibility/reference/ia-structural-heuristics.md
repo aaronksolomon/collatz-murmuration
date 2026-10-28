@@ -1,6 +1,6 @@
 # IA Structural Principles And Heuristics
 
-Date: 2026-09-06; maintained through 2026-10-24
+Date: 2026-09-06; maintained through 2026-10-28
 
 Status: maintained high-level heuristic register; not a theorem, direction
 epoch, computation authorization, proof-complexity lower bound, or state-packet
@@ -572,3 +572,70 @@ target coverage and exact held claims. Rejecting a named nonjoining proxy is a
 scoped advance, not generic cycle exclusion. Neither accumulating restrictions
 nor repeatedly completing an audit establishes progress toward a universal
 contradiction; record what information or implication actually changed.
+
+
+## 11. Native Placement, Avoidance And Repair
+
+Update: 2026-10-28, from the adopted SR01/RP03 results. This supplements the
+existing scale/repair and joined-branch guidance; it does not change IA17's
+portfolio, activate a round or assert a universal obstruction law.
+
+**Exact boundary — return proximity can conflict with native integer spacing.**
+SRNP-R3/R4 exclude a proper-hit sector by putting TWO actual entrances in one
+certified native-history set and comparing its multiplicative separation with
+the return allowance. The source must satisfy the covered predicate AND lie
+in its interval before the top guard bounds the other entrances. The useful
+abstraction is conditional packing of actual states, not independent integer
+marginals. A sparse list or a ratio bound without the transfer/anchor hypotheses
+supplies no rejection. Source: [SRNP-R3–R7](../direct-exclusion/actual-orbit-packing/results/SR01-native-placement-results.md).
+
+**Working heuristic — investigate the consequences of avoiding a mechanism.**
+A trajectory may evade an obstruction by never supplying the required second
+entrance, seam or repeated block. SRNP's seam-free/single-seam full-period
+alternatives retain that freedom. SRAT-R3 gives exact rational controls both
+without zero seams and with all nine seams, each failing a specific integer
+gate. Rational height and return alone therefore cannot supply the integer
+placement conclusion. Ask what an ACTUAL integer trajectory must do to avoid
+or repair the gate; do not assume avoiding it has a growing price. A family
+that keeps the price bounded would be a useful adverse outcome.
+[SRAT-R3](../direct-exclusion/actual-orbit-packing/results/SR01-attainment-results.md#srat-r3).
+
+**Exact distinction — arithmetic row structure is not length alone.**
+SRSM-R1's determinant-one bracket locks numerical minimum to canonical cut.
+SRNP-R1's determinant budget instead permits one or two first-hit blocks on
+the moderate row, with different canonical locations. Both are scoped algebraic
+facts. They motivate tracking fraction geometry, total detuning, numerical
+height and native-history depth separately, not a universal monotonic rule for
+larger rows. A first coefficient contraction is not necessarily numerical
+descent. [SRSM-R1](../direct-exclusion/actual-orbit-packing/results/SR01-small-row-results.md#srsm-r1),
+[SRNP-R1](../direct-exclusion/actual-orbit-packing/results/SR01-native-placement-results.md#srnp-r1).
+
+**Method rule — retain location information when the scalar is absorbed.**
+Eight forced advances at named positions can add structural information even
+when their aggregate charge is weaker than an existing loss bound. Conversely,
+extra precision can recover a displacement without producing the connector.
+At SR's ten proper cuts, an integral rational displacement is equivalent to
+whole-profile integrality; it is not a second independent arithmetic budget.
+The rational decoder requires a known common odd denominator q and qW<2^h.
+[SRNP-R7/R8](../direct-exclusion/actual-orbit-packing/results/SR01-native-placement-results.md#srnp-r7),
+[SRAT-R1/R2](../direct-exclusion/actual-orbit-packing/results/SR01-attainment-results.md#srat-r1).
+
+**Exact examples; no target-wide conclusion — rich integer pieces can coexist
+with severe nonjoining.** IAIJ-R1/R2 give many ordered, distinct, positive integer
+partial vectors with genuine internal edges and false designated cuts. R4
+selects words with a near-quadratic forbidden left-start joining threshold.
+These are supplied-family statements, not every word or a target cover. Their
+long/short constructions share a word and rational profile, not an asserted
+common numerical root or full integer vector. Many correct edges and robust
+numerical ordering do not measure closeness of an actual full return.
+[IAIJ-R1–R4](../results/IA-integer-joining-results.md).
+
+**Method rule — a representation must retain the target restriction.**
+The numen's periodic fixed-width dictionary is the affine cycle equation;
+its unlocalized integer-value fibers also contain irrational backward addresses
+for every positive three-unit. Thus global nonvanishing is the wrong condition
+for fixed-row exclusion, even after the displayed measure repairs regularity.
+A row-selective spectral estimate remains possible; re-encoding alone supplies
+none. The counterexample to Part I arXiv v3 Theorem 3 is version-specific,
+not a verdict on uninspected journal text or all spectral methods.
+[SRNU-R1–R4](../direct-exclusion/actual-orbit-packing/results/SR01-numen-results.md).

@@ -1,0 +1,65 @@
+# SR02 role/status board — PREPARED / NOT LAUNCHED
+
+[Contract/intake](AGENTS.md) · [direction](sr02-direct.md) ·
+[priors](sr02-prior-map.md) · [preparation](2026-10-28-sr02-CPR1-01-prop.md).
+Sole mathematical lead: **AGATE2**. Fresh gemstone/mineral identities; no SR01
+claim or author lineage is inherited.
+
+## Current wave instructions
+
+Updated: **2026-10-28 08:10:00 -0700 (America/Los_Angeles)**.
+Prepared first wave; starts only after maintainer operational adoption/invocation.
+
+Study where actual integer placement loses freedom under avoidance and repair
+on (10456,6597). Seek a reusable mechanism, an attained escape from a specified
+obstruction, or a precise method limit. Start with your suggested angle below,
+then follow the mathematics and coordinate changes through your own status row.
+No all-agent barrier, exclusive lanes or wait for lead assignments. All agents
+read the required heuristics after the ID-only claim; each does substantive
+mathematics and contributes independent challenge/review where qualified.
+
+| Agent | Suggested first question | Useful first discriminator |
+|---|---|---|
+| AGATE2 — lead | What does low-minimum full-period avoidance of useful second entrances force? Keep seam-free/single-seam deeper repairs central. | New target-valid dichotomy, or a family preserving avoidance with its exact missing integer attachment. Maintain one owned coverage/prior/disposition map while doing mathematics. |
+| ONYX2 | Why are native expanding entrances separated, and can the separation be explained across height/depth? | Symbolic separation or a sharp family defeating a proposed law; retain interval membership/top guards before applying any packing conclusion. |
+| TOPAZ2 | How can a word repair the short integer failure of the rational controls while retaining its other constraints? | A genuine trade-off on one repaired word, or an attained compensating family in a declared repair class. Avoid merely rechecking the original repeated-block failure. |
+| QUARTZ2 | What survives in higher-minimum proper-hit branches beyond the decoder and interval hulls? | A new exact-attainment restriction or paid adversary; distinguish one shared high lift from existence of the distant connector/return. Keep this complement visible to the lead. |
+| JASPER2 | Explore a materially different IA17 approach on this row: full-D phase arithmetic, cross-root alignment, or a global depth-height-return relation. | Identify new retained information, a structural invariant, a counterexample to a proposed law, or a precise reason for absorption. This lane need not assume useful first-hit seams. |
+
+Keep the strongest prior and common witness explicit. A more restrictive
+subclass or selected RP word is not the full target. Avoidance, repaired
+survivors and continued nonresolution are legitimate; accumulating dependent
+restrictions is not a closure argument. Preserve useful algebraic failures and
+constructions, then prune duplicates by disposition. Bounded preregistered code
+may test a named theoretical question after invocation; no default census,
+expanded row campaign or Lean checks. Review material new claims with a
+noncoauthor; do not stop at the first lemma or wait idly for a review.
+
+## Claim registry — ID-only first commit
+
+Assigned fresh instances claim only their own row, with a fresh immutable token;
+leave first contribution pending until actual work is published. Existing
+claimed identities cannot be reused by a replacement thread.
+
+| Reserved ID | Claim state | Claim token | First contribution |
+|---|---|---|---|
+| <!-- claim:AGATE2 --> AGATE2 | unclaimed | — | pending |
+| <!-- claim:ONYX2 --> ONYX2 | unclaimed | — | pending |
+| <!-- claim:TOPAZ2 --> TOPAZ2 | unclaimed | — | pending |
+| <!-- claim:QUARTZ2 --> QUARTZ2 | unclaimed | — | pending |
+| <!-- claim:JASPER2 --> JASPER2 | unclaimed | — | pending |
+
+## Role/status — direction, significant work, next direction
+
+After verified claim and intake, publish your own question/approach/discriminator
+before substantial exploration; no work file is required for that checkpoint.
+Then alternate substantive work and visible next direction, without artificial
+extra commits. These are reported states, not private execution telemetry.
+
+| Agent | Current role | Object / direction | Next discriminator | State | Needs / offers | Owned update |
+|---|---|---|---|---|---|---|
+| <!-- status:AGATE2 --> AGATE2 | Lead; suggested avoidance start | Not started | Post own direction after verified claim/intake | not launched | — | pending |
+| <!-- status:ONYX2 --> ONYX2 | Suggested native-separation start | Not started | Post own direction after verified claim/intake | not launched | — | pending |
+| <!-- status:TOPAZ2 --> TOPAZ2 | Suggested repair start | Not started | Post own direction after verified claim/intake | not launched | — | pending |
+| <!-- status:QUARTZ2 --> QUARTZ2 | Suggested higher-minimum complement | Not started | Post own direction after verified claim/intake | not launched | — | pending |
+| <!-- status:JASPER2 --> JASPER2 | Suggested independent IA17 approach | Not started | Post own direction after verified claim/intake | not launched | — | pending |
