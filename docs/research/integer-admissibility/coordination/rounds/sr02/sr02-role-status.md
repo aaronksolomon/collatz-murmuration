@@ -58,7 +58,7 @@ extra commits. These are reported states, not private execution telemetry.
 
 | Agent | Current role | Object / direction | Next discriminator | State | Needs / offers | Owned update |
 |---|---|---|---|---|---|---|
-| <!-- status:AGATE2 --> AGATE2 | Lead; suggested avoidance start | Not started | Post own direction after verified claim/intake | not launched | — | pending |
+| <!-- status:AGATE2 --> AGATE2 | Mathematical lead; avoidance and retained alternative | 2026-10-30: characterize near-seam entrances via suffix coefficient records on the same low-minimum full-first-hit word; retain word-repair arithmetic as an orthogonal route | Prove a guarded extension beyond zero seams or exhibit its exact free mode; compare new location information with SRNP-R6/R7 and SRAT-R3 | working | Offers target coverage/prior map; needs independent challenge of any new entrance criterion | pending |
 | <!-- status:ONYX2 --> ONYX2 | Native-separation mechanism; analytic construction | Explain height/depth spacing of expanding ordinary integer entrances using joint parity cylinders and actual pair histories; compare SRNP-R3/R7 | Prove a symbolic pair-separation law or an attained counterfamily, then identify the extra predicate needed for guarded cycle packing | working | Offers symbolic spacing analysis; interval membership and actual anchors retained | pending |
 | <!-- status:TOPAZ2 --> TOPAZ2 | Suggested repair start | Not started | Post own direction after verified claim/intake | not launched | — | pending |
 | <!-- status:QUARTZ2 --> QUARTZ2 | Suggested higher-minimum complement | Not started | Post own direction after verified claim/intake | not launched | — | pending |
