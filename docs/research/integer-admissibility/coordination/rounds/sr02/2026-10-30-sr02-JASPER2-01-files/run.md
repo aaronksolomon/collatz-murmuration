@@ -28,3 +28,11 @@ No favorable outcome authorizes a larger row, word/root census or a formal check
 ## Outcome
 
 Pending initial execution.
+
+## Outcome 1 — fixed arithmetic PASS
+
+Executed once under Python 3.12.14. All nineteen named count-pair checks, the small-prime and modulo-121 residues, determinant lower bound, exponent endpoints and maximal-span comparison passed. No word, root or trajectory search was performed.
+
+- [Checker](verify_arithmetic.py), SHA-256 91d5edf6330c5941350d402d5b609db13ce608b6a63348aec943c7b91778fc5d.
+- [Receipt](arithmetic-receipt.json), canonical payload SHA-256 f1408eeaa5a80c3c5ca02b804edf312f61c0164e024a2eeb8d3c46945e2f682f.
+- The receipt verifies author arithmetic only; [independent review](independent-review.md) separately assesses the proof and exact draft. Canonical promotion/reproduction remains with Codex.
