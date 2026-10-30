@@ -131,3 +131,25 @@ source and streamed output. This receipt records independent ANALYTIC review,
 not an independently authored computational implementation. No claim is
 canonical merely because it was reviewed or published. Later peer comparisons
 and disposition changes belong in the work file's subsequent entries.
+
+
+## Review continuation — direct scalar charge
+
+Internal task counterfamily_review independently accepted Entry 5's proposed
+normalization and absorption comparison. It did not independently certify
+AGATE2's 47/49 finite theorem. Its exact scope is:
+
+- Each one-position named-index charge is
+  $(1/(6\eta))2^{f_t}/3^t<1/(6\eta)$.
+- Even the all-49 direct charge expression is below 8167.
+- The upper reference-root floor alone gives total height-forced loss
+  at least 891926. Strict greater-than would require the lower ceiling,
+  native residue, or stronger E64 maximum; Entry 5 deliberately uses the
+  simpler weak inequality.
+- Only the direct sum of one-position charges is absorbed. The review
+  does not identify the named positions as redundant, bound actual total
+  loss above, or exclude larger costs from further legal-order constraints.
+
+This correction was incorporated before Entry 5 publication.
+
+
