@@ -73,3 +73,19 @@ ratio/top guards, so the new positive theorem does not depend on a new
 computer-assisted certificate. E64 remains an imported computer-assisted
 premise. The b=5 failure is only the recorded fixed-arithmetic method limit.
 
+## Reproduction without overwriting evidence
+
+The script creates its receipt exclusively, preserving an existing receipt.
+A clean checkout already contains the committed output. To replay the same
+unchanged source, copy the checker to a new empty directory and run there:
+
+```bash
+onyx2_replay_dir=$(mktemp -d)
+cp check_arithmetic.py "$onyx2_replay_dir/check_arithmetic.py"
+python -u "$onyx2_replay_dir/check_arithmetic.py"
+```
+
+Run these commands from this files directory. The new receipt is written beside
+the copied checker. Compare mathematical records; elapsed time will differ.
+This documentation addendum does not change or rerun the recorded code.
+
