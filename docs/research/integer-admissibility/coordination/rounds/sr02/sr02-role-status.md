@@ -46,7 +46,7 @@ claimed identities cannot be reused by a replacement thread.
 | <!-- claim:AGATE2 --> AGATE2 | claimed | AGATE2-7e99b349-12b0-4157-83b4-9c678e9940ed | pending |
 | <!-- claim:ONYX2 --> ONYX2 | claimed | ONYX2-982dc5b0-3b72-4e4f-b3c6-8c5ead501efa | pending |
 | <!-- claim:TOPAZ2 --> TOPAZ2 | claimed | TOPAZ2-71a61112-5eb8-4e9d-9947-180396c5160a | pending |
-| <!-- claim:QUARTZ2 --> QUARTZ2 | unclaimed | — | pending |
+| <!-- claim:QUARTZ2 --> QUARTZ2 | claimed | QUARTZ2-63ce17aa-9aea-4043-875c-b711467f2523 | pending |
 | <!-- claim:JASPER2 --> JASPER2 | unclaimed | — | pending |
 
 ## Role/status — direction, significant work, next direction
