@@ -1,0 +1,10 @@
+local root=614395 head=1101101101 native tail entrance=9652691210240
+local root=614399 head=1111111111 native tail entrance=9652756578304
+local root=614911 head=1111111110 native tail entrance=9660800804864
+block 614395->614399 counts=(6809, 4296) hull_survives=True normalized_floors={'lower': 2, 'required': 471, 'upper': 1023} first_wrong_source=11
+block 614399->614395 counts=(3647, 2301) hull_survives=False normalized_floors={'lower': 1, 'required': 543, 'upper': 541} first_wrong_source=13
+pair m=614395 y=614399 d=4 both_hulls_survive=False unique_crt_root=614395
+block 614395->614911 counts=(6809, 4296) hull_survives=True normalized_floors={'lower': 2, 'required': 983, 'upper': 1023} first_wrong_source=11
+block 614911->614395 counts=(3647, 2301) hull_survives=True normalized_floors={'lower': 1, 'required': 31, 'upper': 542} first_wrong_source=11
+pair m=614395 y=614911 d=516 both_hulls_survive=True unique_crt_root=614395
+status=completed elapsed=0.037s
