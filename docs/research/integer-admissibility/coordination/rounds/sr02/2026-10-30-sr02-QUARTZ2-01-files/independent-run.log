@@ -1,0 +1,11 @@
+ACCEPT local control 614395: ten-bit head and native 35-bit tail
+ACCEPT local control 614399: ten-bit head and native 35-bit tail
+ACCEPT local control 614911: ten-bit head and native 35-bit tail
+ACCEPT block 614395->614399: strict hull=True floors={'lower': 2, 'required': 471, 'upper': 1023} wrong lower-word source=11
+ACCEPT block 614399->614395: strict hull=False floors={'lower': 1, 'required': 543, 'upper': 541} wrong lower-word source=13
+ACCEPT pair d=4: joint hull=False; unique root=614395
+ACCEPT block 614395->614911: strict hull=True floors={'lower': 2, 'required': 983, 'upper': 1023} wrong lower-word source=11
+ACCEPT block 614911->614395: strict hull=True floors={'lower': 1, 'required': 31, 'upper': 542} wrong lower-word source=11
+ACCEPT pair d=516: joint hull=True; unique root=614395
+ACCEPT supplied first-hit/descent witness at boundary 16
+status=completed elapsed=0.281s
