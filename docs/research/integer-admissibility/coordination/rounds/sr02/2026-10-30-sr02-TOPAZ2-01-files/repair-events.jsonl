@@ -1,0 +1,20 @@
+{"event": "start", "payload": {"operation": "fixed repair study", "source": "TOPAZ2/01"}}
+{"event": "extent_threshold", "payload": {"cap": 960407, "first_possible_r": 1147, "first_possible_s": 1964, "head_possible_is_final_interval": true, "head_predecessor_fails": true, "tail_possible_is_final_interval": true, "tail_predecessor_fails": true, "total_editable_window_bits_lower_bound": 8516}}
+{"event": "extent_threshold", "payload": {"cap": 68052, "first_possible_r": 1148, "first_possible_s": 1966, "head_possible_is_final_interval": true, "head_predecessor_fails": true, "tail_possible_is_final_interval": true, "tail_predecessor_fails": true, "total_editable_window_bits_lower_bound": 8524}}
+{"event": "distributed_cost", "payload": {"cap": 960407, "direction": "forward-A", "minimum_modified_blocks_in_envelope": 21, "total_blocks": 1369}}
+{"event": "distributed_cost", "payload": {"cap": 960407, "direction": "backward-B", "minimum_modified_blocks_in_envelope": 16, "total_blocks": 2490}}
+{"event": "distributed_cost", "payload": {"cap": 68052, "direction": "forward-A", "minimum_modified_blocks_in_envelope": 22, "total_blocks": 1369}}
+{"event": "distributed_cost", "payload": {"cap": 68052, "direction": "backward-B", "minimum_modified_blocks_in_envelope": 17, "total_blocks": 2490}}
+{"event": "distributed_cost", "payload": {"cap": 4092, "direction": "forward-A", "minimum_modified_blocks_in_envelope": 23, "total_blocks": 1369}}
+{"event": "distributed_cost", "payload": {"cap": 4092, "direction": "backward-B", "minimum_modified_blocks_in_envelope": 18, "total_blocks": 2490}}
+{"event": "head_grammar_depth", "payload": {"admitted_roots": 291, "admitted_words": 2, "blocks": 1, "roots": null, "words_checked": 2}}
+{"event": "head_grammar_depth", "payload": {"admitted_roots": 38, "admitted_words": 4, "blocks": 2, "roots": null, "words_checked": 4}}
+{"event": "head_grammar_depth", "payload": {"admitted_roots": 5, "admitted_words": 5, "blocks": 3, "roots": [743, 1115, 2215, 3239, 3739], "words_checked": 8}}
+{"event": "head_grammar_depth", "payload": {"admitted_roots": 2, "admitted_words": 2, "blocks": 4, "roots": [2215, 3739], "words_checked": 16}}
+{"event": "head_grammar_depth", "payload": {"admitted_roots": 1, "admitted_words": 1, "blocks": 5, "roots": [2215], "words_checked": 32}}
+{"event": "head_grammar_depth", "payload": {"admitted_roots": 0, "admitted_words": 0, "blocks": 6, "roots": [], "words_checked": 64}}
+{"event": "head_grammar_depth", "payload": {"admitted_roots": 0, "admitted_words": 0, "blocks": 7, "roots": [], "words_checked": 128}}
+{"event": "head_grammar_depth", "payload": {"admitted_roots": 0, "admitted_words": 0, "blocks": 8, "roots": [], "words_checked": 256}}
+{"event": "head_grammar_depth", "payload": {"admitted_roots": 0, "admitted_words": 0, "blocks": 9, "roots": [], "words_checked": 512}}
+{"event": "head_grammar_depth", "payload": {"admitted_roots": 0, "admitted_words": 0, "blocks": 10, "roots": [], "words_checked": 1024}}
+{"event": "complete", "payload": {"elapsed_seconds": 0.0987, "receipt_sha256": "9f34f739bb4a7066e1f141b047ab74e4ef5990454423ed641ca0a1f882039488"}}
