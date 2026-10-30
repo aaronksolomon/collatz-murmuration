@@ -99,3 +99,82 @@ Save independent_checker.py, independent-receipt.json and review.md in this
 same owned directory. This supplements the evidence route, not the domain.
 
 
+## Second discriminator — static run-parity intersection (preregistered)
+
+After the fixed-region class was excluded by E64 composition, the next class
+allows arbitrary ordering of A=1110 and B=10. Its analytic native lattice is
+m=1351 mod1440 at the minimum. A broader conditional grammar permits every
+maximal odd run to have odd length, with exactly one even input separating
+runs. Modulo5, every such run-block acts as x -> 2x-1. On this row z=3859
+forces block entrances1mod5; native cyclic block entrances are also odd and
+1mod3, hence1mod30. At the minimum their native odd-run length is
+nu_2(m+1), required odd by the grammar.
+
+Exact static domain: the SAME70 integers in the already accepted E64 receipt
+blob9472ec3c754365fe9c0eee1031b03d1dbf0d1868. No new integer trajectory,
+root interval, horizon, row, or orbit certificate.
+Predicates: m=1351mod1440; and m=1mod30 AND nu_2(m+1) odd.
+Preserve all1mod30 members with their exact valuations, both intersections,
+source hash, and the six-member prefix through5456 used in Entry4.
+Also verify the eight fixed terminal B-run endpoint bounds from the analytic
+A/B lemma and the r=4 initial-run arithmetic at the existing globalcap.
+
+Command: python -u verify_run_parity.py.
+Limits:30s,128MiB,<20KiB output; standard library; single pass over70 entries,
+eight endpoint scalars, no automatic expansion. Sourcecopy e64-input.json is
+exactly the retrieved accepted receipt. Outputs run-parity-receipt.json and
+flushed stdout. If either intersection is nonempty, preserve it as a counter
+to emptiness; do not infer cycle attainment or extend the list. If empty,
+the conclusion requires the analytic same-cycle grammar/lattice transfer,
+which receives independent noncoauthor review. This is a new scoped
+composition of prior data, not a new E64 coverage proof.
+
+An independent noncoauthor checker may evaluate these same finite predicates
+on the pinned source, using divisibility rather than floating logarithms.
+No broader computation is authorized.
+
+## Final outcomes and provenance qualification
+
+The first producer and its separately implemented checker both completed
+with exit 0 inside the preregistered limits. The independent review accepts
+the exact adjacent endpoint thresholds, monotone distributed schedules,
+and complete three-block cylinder coverage followed through the first
+failing block of each admitted root. Its receipt and review are preserved
+as independent-receipt.json and review.md. No wider grammar or root interval
+was searched.
+
+The second producer completed with exit 0 and receipt status
+`complete_static_composition`. Its single pass over the same 70 accepted
+E64 roots found both preregistered intersections empty and preserved all
+six roots congruent to 1 modulo 30, their exact valuations, the eight
+terminal endpoint scalars, and the initial-four-A arithmetic. The number
+of new trajectory updates was zero.
+
+The second independent checker also completed with exit 0, approximately
+0.00074 s, and status `PASS_INDEPENDENT_STATIC_PREDICATES`. It used repeated
+division and odd-part reconstruction for the valuations and a separate
+finite residue check for the endpoint scalars. Evidence is preserved in
+independent_run_parity.py, independent-run-parity.json and run-parity-review.md.
+The analytic transfer from the same cyclic grammar to the static predicates,
+and the subsequent two-bit rational escape, received a separate noncoauthor
+review in ab-lattice-review.md. These reviews reuse accepted E64 coverage;
+they do not reconstruct or enlarge that orbit certificate.
+
+**Correction to the preregistered source-copy wording:** e64-input.json is
+JSON-identical, but not byte-identical, to the retrieved immutable receipt.
+The local copy has one additional final newline. The immutable source blob
+`9472ec3c754365fe9c0eee1031b03d1dbf0d1868` contains 1921 bytes with SHA-256
+`7806679411c5342266346260079a8f4f8d40169911f3107cf512773e865ffacd`;
+the executed local input contains 1922 bytes with SHA-256
+`ad6a071f90536fbf7fc69f91bf1e522190ab5dafc49ab374f995e33772341c01`.
+The independent checker verifies this precise one-byte difference and both
+original hashes after removing only that added newline. Scientific input
+values are unchanged; executed inputs and receipts remain unmodified.
+
+Final execution disposition: both bounded discriminators completed, all
+dependent arithmetic checks passed, and no background job remains. The
+full SR02 target is unresolved. Research continuation requires the next
+owned successor and a fresh record for any new computational discriminator.
+
+
+
