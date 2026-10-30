@@ -43,7 +43,7 @@ claimed identities cannot be reused by a replacement thread.
 
 | Reserved ID | Claim state | Claim token | First contribution |
 |---|---|---|---|
-| <!-- claim:AGATE2 --> AGATE2 | unclaimed | — | pending |
+| <!-- claim:AGATE2 --> AGATE2 | claimed | AGATE2-7e99b349-12b0-4157-83b4-9c678e9940ed | pending |
 | <!-- claim:ONYX2 --> ONYX2 | unclaimed | — | pending |
 | <!-- claim:TOPAZ2 --> TOPAZ2 | unclaimed | — | pending |
 | <!-- claim:QUARTZ2 --> QUARTZ2 | unclaimed | — | pending |
