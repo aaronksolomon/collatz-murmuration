@@ -153,3 +153,57 @@ AGATE2's 47/49 finite theorem. Its exact scope is:
 This correction was incorporated before Entry 5 publication.
 
 
+## Review continuation — common integer finite ends and rational avoidance
+
+Internal noncoauthor tasks strip_review and counterfamily_review independently
+accepted Entry 6's full proposed construction. Neither contributed to its
+derivation or ran numerical checks. The first reviewer read Q2-T at the later
+QUARTZ2 blob 7a8781762c0e3b44d66a31778038dcdf21bb3383 and A3 at AGATE2 blob
+b1e6b08f2bdb992e8af2f8cb3d7cf3ad83f7b2b9; the parent used the previously
+pinned unchanged Q2-T statement. No E64 reconstruction was performed.
+
+Their independently checked proof obligations were:
+
+1. For even 2<=k<=258 and 41<=a<=64, the counts K,L are integral, K>0,
+   L>=1057, and the complete word has counts (10456,6597).
+2. The head-band proof follows directly from expanding E64 prefixes, not
+   an imported cycle hypothesis for the arbitrary candidate m. The A
+   region lowers determinant, the B region ends at 2-2271k, and every
+   nonempty J suffix has determinant at least276. Thus full-band avoidance
+   holds on ONE whole word.
+3. The affine composition gives exactly (O2-C.6), with
+   1/32<T_J(1)<=1. Evaluation at1 is a prescribed branch evaluation,
+   not an assertion that J is native at1.
+4. Both height bounds hold. The lower bound uses the underlying exact
+   minimum-ceiling arithmetic to infer1/eta>604, and does not apply an
+   integer ceiling directly to a rational root.
+5. At the rational B exit Y, the positive integer q(Y-1) is divisible
+   by3^L. The upper Y<3^(4k+11) yields the first denominator bound.
+6. The shared U and J imply that the nonzero integer q(X-m) is divisible
+   by2^64*3^k. Absolute value is necessary; no ordering of X and m
+   is assumed.
+7. Hence the fixed root X is nonintegral and differs from the ordinary
+   local root m. Full integer closure at m through this chosen word is
+   proved false, not just unverified.
+
+Both reviewers separately accepted the exact backward failure:
+r0=nu_3(Y_int-1)+1<=4k+11<=1043<L. This is the first failed INTEGRAL
+backward B-block extension at the true J entrance. Three-unit admission
+may fail earlier; it is not called the first failure of every predicate
+or of forward execution.
+
+Counterfamily_review independently accepted the uniform consolidation
+q>3^261. The log-free check is to combine q>3^(2465-19k/2)
+with q>3^(k+29), raise them to powers2 and19, and obtain
+q^21>3^5481. This uses nonzero mixed difference and does NOT extend
+the already proved k range.
+
+The accepted scientific scope is a feasible countermodel to the specified
+test conjunction: common integer finite ends, one complete combinatorial word,
+and a low rational return at a possibly different root. It is not a lower bound
+for methods retaining that word. Exact closure at m is available from W and
+rejects this family. The same ordinary root at both finite ends is genuinely
+paid; identifying that root with the rational fixed root is explicitly false.
+
+
+
