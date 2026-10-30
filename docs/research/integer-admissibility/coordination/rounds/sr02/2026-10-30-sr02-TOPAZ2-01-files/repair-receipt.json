@@ -1,0 +1,908 @@
+{
+  "distributed_schedules": [
+    {
+      "cap": 960407,
+      "direction": "forward-A",
+      "minimum_modified_blocks_in_envelope": 21,
+      "schedule": [
+        {
+          "end_reach": 5,
+          "maximum_unchanged_next_run": 5,
+          "processed_blocks": 0,
+          "repairs_used": 0
+        },
+        {
+          "end_reach": 12,
+          "maximum_unchanged_next_run": 6,
+          "processed_blocks": 6,
+          "repairs_used": 1
+        },
+        {
+          "end_reach": 21,
+          "maximum_unchanged_next_run": 8,
+          "processed_blocks": 13,
+          "repairs_used": 2
+        },
+        {
+          "end_reach": 31,
+          "maximum_unchanged_next_run": 9,
+          "processed_blocks": 22,
+          "repairs_used": 3
+        },
+        {
+          "end_reach": 43,
+          "maximum_unchanged_next_run": 11,
+          "processed_blocks": 32,
+          "repairs_used": 4
+        },
+        {
+          "end_reach": 58,
+          "maximum_unchanged_next_run": 14,
+          "processed_blocks": 44,
+          "repairs_used": 5
+        },
+        {
+          "end_reach": 75,
+          "maximum_unchanged_next_run": 16,
+          "processed_blocks": 59,
+          "repairs_used": 6
+        },
+        {
+          "end_reach": 96,
+          "maximum_unchanged_next_run": 20,
+          "processed_blocks": 76,
+          "repairs_used": 7
+        },
+        {
+          "end_reach": 121,
+          "maximum_unchanged_next_run": 24,
+          "processed_blocks": 97,
+          "repairs_used": 8
+        },
+        {
+          "end_reach": 150,
+          "maximum_unchanged_next_run": 28,
+          "processed_blocks": 122,
+          "repairs_used": 9
+        },
+        {
+          "end_reach": 185,
+          "maximum_unchanged_next_run": 34,
+          "processed_blocks": 151,
+          "repairs_used": 10
+        },
+        {
+          "end_reach": 226,
+          "maximum_unchanged_next_run": 40,
+          "processed_blocks": 186,
+          "repairs_used": 11
+        },
+        {
+          "end_reach": 275,
+          "maximum_unchanged_next_run": 48,
+          "processed_blocks": 227,
+          "repairs_used": 12
+        },
+        {
+          "end_reach": 333,
+          "maximum_unchanged_next_run": 57,
+          "processed_blocks": 276,
+          "repairs_used": 13
+        },
+        {
+          "end_reach": 402,
+          "maximum_unchanged_next_run": 68,
+          "processed_blocks": 334,
+          "repairs_used": 14
+        },
+        {
+          "end_reach": 484,
+          "maximum_unchanged_next_run": 81,
+          "processed_blocks": 403,
+          "repairs_used": 15
+        },
+        {
+          "end_reach": 582,
+          "maximum_unchanged_next_run": 97,
+          "processed_blocks": 485,
+          "repairs_used": 16
+        },
+        {
+          "end_reach": 698,
+          "maximum_unchanged_next_run": 115,
+          "processed_blocks": 583,
+          "repairs_used": 17
+        },
+        {
+          "end_reach": 836,
+          "maximum_unchanged_next_run": 137,
+          "processed_blocks": 699,
+          "repairs_used": 18
+        },
+        {
+          "end_reach": 1000,
+          "maximum_unchanged_next_run": 163,
+          "processed_blocks": 837,
+          "repairs_used": 19
+        },
+        {
+          "end_reach": 1195,
+          "maximum_unchanged_next_run": 194,
+          "processed_blocks": 1001,
+          "repairs_used": 20
+        },
+        {
+          "end_reach": 1427,
+          "maximum_unchanged_next_run": 231,
+          "processed_blocks": 1196,
+          "repairs_used": 21
+        }
+      ],
+      "total_blocks": 1369
+    },
+    {
+      "cap": 960407,
+      "direction": "backward-B",
+      "minimum_modified_blocks_in_envelope": 16,
+      "schedule": [
+        {
+          "end_reach": 12,
+          "maximum_unchanged_next_run": 12,
+          "processed_blocks": 0,
+          "repairs_used": 0
+        },
+        {
+          "end_reach": 28,
+          "maximum_unchanged_next_run": 15,
+          "processed_blocks": 13,
+          "repairs_used": 1
+        },
+        {
+          "end_reach": 49,
+          "maximum_unchanged_next_run": 20,
+          "processed_blocks": 29,
+          "repairs_used": 2
+        },
+        {
+          "end_reach": 75,
+          "maximum_unchanged_next_run": 25,
+          "processed_blocks": 50,
+          "repairs_used": 3
+        },
+        {
+          "end_reach": 108,
+          "maximum_unchanged_next_run": 32,
+          "processed_blocks": 76,
+          "repairs_used": 4
+        },
+        {
+          "end_reach": 150,
+          "maximum_unchanged_next_run": 41,
+          "processed_blocks": 109,
+          "repairs_used": 5
+        },
+        {
+          "end_reach": 203,
+          "maximum_unchanged_next_run": 52,
+          "processed_blocks": 151,
+          "repairs_used": 6
+        },
+        {
+          "end_reach": 269,
+          "maximum_unchanged_next_run": 65,
+          "processed_blocks": 204,
+          "repairs_used": 7
+        },
+        {
+          "end_reach": 353,
+          "maximum_unchanged_next_run": 83,
+          "processed_blocks": 270,
+          "repairs_used": 8
+        },
+        {
+          "end_reach": 459,
+          "maximum_unchanged_next_run": 105,
+          "processed_blocks": 354,
+          "repairs_used": 9
+        },
+        {
+          "end_reach": 592,
+          "maximum_unchanged_next_run": 132,
+          "processed_blocks": 460,
+          "repairs_used": 10
+        },
+        {
+          "end_reach": 760,
+          "maximum_unchanged_next_run": 167,
+          "processed_blocks": 593,
+          "repairs_used": 11
+        },
+        {
+          "end_reach": 972,
+          "maximum_unchanged_next_run": 211,
+          "processed_blocks": 761,
+          "repairs_used": 12
+        },
+        {
+          "end_reach": 1240,
+          "maximum_unchanged_next_run": 267,
+          "processed_blocks": 973,
+          "repairs_used": 13
+        },
+        {
+          "end_reach": 1578,
+          "maximum_unchanged_next_run": 337,
+          "processed_blocks": 1241,
+          "repairs_used": 14
+        },
+        {
+          "end_reach": 2005,
+          "maximum_unchanged_next_run": 426,
+          "processed_blocks": 1579,
+          "repairs_used": 15
+        },
+        {
+          "end_reach": 2543,
+          "maximum_unchanged_next_run": 537,
+          "processed_blocks": 2006,
+          "repairs_used": 16
+        }
+      ],
+      "total_blocks": 2490
+    },
+    {
+      "cap": 68052,
+      "direction": "forward-A",
+      "minimum_modified_blocks_in_envelope": 22,
+      "schedule": [
+        {
+          "end_reach": 4,
+          "maximum_unchanged_next_run": 4,
+          "processed_blocks": 0,
+          "repairs_used": 0
+        },
+        {
+          "end_reach": 10,
+          "maximum_unchanged_next_run": 5,
+          "processed_blocks": 5,
+          "repairs_used": 1
+        },
+        {
+          "end_reach": 17,
+          "maximum_unchanged_next_run": 6,
+          "processed_blocks": 11,
+          "repairs_used": 2
+        },
+        {
+          "end_reach": 26,
+          "maximum_unchanged_next_run": 8,
+          "processed_blocks": 18,
+          "repairs_used": 3
+        },
+        {
+          "end_reach": 36,
+          "maximum_unchanged_next_run": 9,
+          "processed_blocks": 27,
+          "repairs_used": 4
+        },
+        {
+          "end_reach": 48,
+          "maximum_unchanged_next_run": 11,
+          "processed_blocks": 37,
+          "repairs_used": 5
+        },
+        {
+          "end_reach": 63,
+          "maximum_unchanged_next_run": 14,
+          "processed_blocks": 49,
+          "repairs_used": 6
+        },
+        {
+          "end_reach": 80,
+          "maximum_unchanged_next_run": 16,
+          "processed_blocks": 64,
+          "repairs_used": 7
+        },
+        {
+          "end_reach": 101,
+          "maximum_unchanged_next_run": 20,
+          "processed_blocks": 81,
+          "repairs_used": 8
+        },
+        {
+          "end_reach": 126,
+          "maximum_unchanged_next_run": 24,
+          "processed_blocks": 102,
+          "repairs_used": 9
+        },
+        {
+          "end_reach": 155,
+          "maximum_unchanged_next_run": 28,
+          "processed_blocks": 127,
+          "repairs_used": 10
+        },
+        {
+          "end_reach": 190,
+          "maximum_unchanged_next_run": 34,
+          "processed_blocks": 156,
+          "repairs_used": 11
+        },
+        {
+          "end_reach": 231,
+          "maximum_unchanged_next_run": 40,
+          "processed_blocks": 191,
+          "repairs_used": 12
+        },
+        {
+          "end_reach": 280,
+          "maximum_unchanged_next_run": 48,
+          "processed_blocks": 232,
+          "repairs_used": 13
+        },
+        {
+          "end_reach": 338,
+          "maximum_unchanged_next_run": 57,
+          "processed_blocks": 281,
+          "repairs_used": 14
+        },
+        {
+          "end_reach": 407,
+          "maximum_unchanged_next_run": 68,
+          "processed_blocks": 339,
+          "repairs_used": 15
+        },
+        {
+          "end_reach": 489,
+          "maximum_unchanged_next_run": 81,
+          "processed_blocks": 408,
+          "repairs_used": 16
+        },
+        {
+          "end_reach": 587,
+          "maximum_unchanged_next_run": 97,
+          "processed_blocks": 490,
+          "repairs_used": 17
+        },
+        {
+          "end_reach": 703,
+          "maximum_unchanged_next_run": 115,
+          "processed_blocks": 588,
+          "repairs_used": 18
+        },
+        {
+          "end_reach": 841,
+          "maximum_unchanged_next_run": 137,
+          "processed_blocks": 704,
+          "repairs_used": 19
+        },
+        {
+          "end_reach": 1005,
+          "maximum_unchanged_next_run": 163,
+          "processed_blocks": 842,
+          "repairs_used": 20
+        },
+        {
+          "end_reach": 1200,
+          "maximum_unchanged_next_run": 194,
+          "processed_blocks": 1006,
+          "repairs_used": 21
+        },
+        {
+          "end_reach": 1432,
+          "maximum_unchanged_next_run": 231,
+          "processed_blocks": 1201,
+          "repairs_used": 22
+        }
+      ],
+      "total_blocks": 1369
+    },
+    {
+      "cap": 68052,
+      "direction": "backward-B",
+      "minimum_modified_blocks_in_envelope": 17,
+      "schedule": [
+        {
+          "end_reach": 10,
+          "maximum_unchanged_next_run": 10,
+          "processed_blocks": 0,
+          "repairs_used": 0
+        },
+        {
+          "end_reach": 24,
+          "maximum_unchanged_next_run": 13,
+          "processed_blocks": 11,
+          "repairs_used": 1
+        },
+        {
+          "end_reach": 41,
+          "maximum_unchanged_next_run": 16,
+          "processed_blocks": 25,
+          "repairs_used": 2
+        },
+        {
+          "end_reach": 63,
+          "maximum_unchanged_next_run": 21,
+          "processed_blocks": 42,
+          "repairs_used": 3
+        },
+        {
+          "end_reach": 90,
+          "maximum_unchanged_next_run": 26,
+          "processed_blocks": 64,
+          "repairs_used": 4
+        },
+        {
+          "end_reach": 124,
+          "maximum_unchanged_next_run": 33,
+          "processed_blocks": 91,
+          "repairs_used": 5
+        },
+        {
+          "end_reach": 167,
+          "maximum_unchanged_next_run": 42,
+          "processed_blocks": 125,
+          "repairs_used": 6
+        },
+        {
+          "end_reach": 222,
+          "maximum_unchanged_next_run": 54,
+          "processed_blocks": 168,
+          "repairs_used": 7
+        },
+        {
+          "end_reach": 291,
+          "maximum_unchanged_next_run": 68,
+          "processed_blocks": 223,
+          "repairs_used": 8
+        },
+        {
+          "end_reach": 378,
+          "maximum_unchanged_next_run": 86,
+          "processed_blocks": 292,
+          "repairs_used": 9
+        },
+        {
+          "end_reach": 488,
+          "maximum_unchanged_next_run": 109,
+          "processed_blocks": 379,
+          "repairs_used": 10
+        },
+        {
+          "end_reach": 627,
+          "maximum_unchanged_next_run": 138,
+          "processed_blocks": 489,
+          "repairs_used": 11
+        },
+        {
+          "end_reach": 802,
+          "maximum_unchanged_next_run": 174,
+          "processed_blocks": 628,
+          "repairs_used": 12
+        },
+        {
+          "end_reach": 1023,
+          "maximum_unchanged_next_run": 220,
+          "processed_blocks": 803,
+          "repairs_used": 13
+        },
+        {
+          "end_reach": 1302,
+          "maximum_unchanged_next_run": 278,
+          "processed_blocks": 1024,
+          "repairs_used": 14
+        },
+        {
+          "end_reach": 1654,
+          "maximum_unchanged_next_run": 351,
+          "processed_blocks": 1303,
+          "repairs_used": 15
+        },
+        {
+          "end_reach": 2098,
+          "maximum_unchanged_next_run": 443,
+          "processed_blocks": 1655,
+          "repairs_used": 16
+        },
+        {
+          "end_reach": 2658,
+          "maximum_unchanged_next_run": 559,
+          "processed_blocks": 2099,
+          "repairs_used": 17
+        }
+      ],
+      "total_blocks": 2490
+    },
+    {
+      "cap": 4092,
+      "direction": "forward-A",
+      "minimum_modified_blocks_in_envelope": 23,
+      "schedule": [
+        {
+          "end_reach": 3,
+          "maximum_unchanged_next_run": 3,
+          "processed_blocks": 0,
+          "repairs_used": 0
+        },
+        {
+          "end_reach": 8,
+          "maximum_unchanged_next_run": 4,
+          "processed_blocks": 4,
+          "repairs_used": 1
+        },
+        {
+          "end_reach": 14,
+          "maximum_unchanged_next_run": 5,
+          "processed_blocks": 9,
+          "repairs_used": 2
+        },
+        {
+          "end_reach": 21,
+          "maximum_unchanged_next_run": 6,
+          "processed_blocks": 15,
+          "repairs_used": 3
+        },
+        {
+          "end_reach": 30,
+          "maximum_unchanged_next_run": 8,
+          "processed_blocks": 22,
+          "repairs_used": 4
+        },
+        {
+          "end_reach": 40,
+          "maximum_unchanged_next_run": 9,
+          "processed_blocks": 31,
+          "repairs_used": 5
+        },
+        {
+          "end_reach": 52,
+          "maximum_unchanged_next_run": 11,
+          "processed_blocks": 41,
+          "repairs_used": 6
+        },
+        {
+          "end_reach": 66,
+          "maximum_unchanged_next_run": 13,
+          "processed_blocks": 53,
+          "repairs_used": 7
+        },
+        {
+          "end_reach": 83,
+          "maximum_unchanged_next_run": 16,
+          "processed_blocks": 67,
+          "repairs_used": 8
+        },
+        {
+          "end_reach": 103,
+          "maximum_unchanged_next_run": 19,
+          "processed_blocks": 84,
+          "repairs_used": 9
+        },
+        {
+          "end_reach": 127,
+          "maximum_unchanged_next_run": 23,
+          "processed_blocks": 104,
+          "repairs_used": 10
+        },
+        {
+          "end_reach": 156,
+          "maximum_unchanged_next_run": 28,
+          "processed_blocks": 128,
+          "repairs_used": 11
+        },
+        {
+          "end_reach": 190,
+          "maximum_unchanged_next_run": 33,
+          "processed_blocks": 157,
+          "repairs_used": 12
+        },
+        {
+          "end_reach": 230,
+          "maximum_unchanged_next_run": 39,
+          "processed_blocks": 191,
+          "repairs_used": 13
+        },
+        {
+          "end_reach": 278,
+          "maximum_unchanged_next_run": 47,
+          "processed_blocks": 231,
+          "repairs_used": 14
+        },
+        {
+          "end_reach": 335,
+          "maximum_unchanged_next_run": 56,
+          "processed_blocks": 279,
+          "repairs_used": 15
+        },
+        {
+          "end_reach": 403,
+          "maximum_unchanged_next_run": 67,
+          "processed_blocks": 336,
+          "repairs_used": 16
+        },
+        {
+          "end_reach": 484,
+          "maximum_unchanged_next_run": 80,
+          "processed_blocks": 404,
+          "repairs_used": 17
+        },
+        {
+          "end_reach": 580,
+          "maximum_unchanged_next_run": 95,
+          "processed_blocks": 485,
+          "repairs_used": 18
+        },
+        {
+          "end_reach": 694,
+          "maximum_unchanged_next_run": 113,
+          "processed_blocks": 581,
+          "repairs_used": 19
+        },
+        {
+          "end_reach": 830,
+          "maximum_unchanged_next_run": 135,
+          "processed_blocks": 695,
+          "repairs_used": 20
+        },
+        {
+          "end_reach": 991,
+          "maximum_unchanged_next_run": 160,
+          "processed_blocks": 831,
+          "repairs_used": 21
+        },
+        {
+          "end_reach": 1183,
+          "maximum_unchanged_next_run": 191,
+          "processed_blocks": 992,
+          "repairs_used": 22
+        },
+        {
+          "end_reach": 1411,
+          "maximum_unchanged_next_run": 227,
+          "processed_blocks": 1184,
+          "repairs_used": 23
+        }
+      ],
+      "total_blocks": 1369
+    },
+    {
+      "cap": 4092,
+      "direction": "backward-B",
+      "minimum_modified_blocks_in_envelope": 18,
+      "schedule": [
+        {
+          "end_reach": 7,
+          "maximum_unchanged_next_run": 7,
+          "processed_blocks": 0,
+          "repairs_used": 0
+        },
+        {
+          "end_reach": 17,
+          "maximum_unchanged_next_run": 9,
+          "processed_blocks": 8,
+          "repairs_used": 1
+        },
+        {
+          "end_reach": 30,
+          "maximum_unchanged_next_run": 12,
+          "processed_blocks": 18,
+          "repairs_used": 2
+        },
+        {
+          "end_reach": 46,
+          "maximum_unchanged_next_run": 15,
+          "processed_blocks": 31,
+          "repairs_used": 3
+        },
+        {
+          "end_reach": 66,
+          "maximum_unchanged_next_run": 19,
+          "processed_blocks": 47,
+          "repairs_used": 4
+        },
+        {
+          "end_reach": 92,
+          "maximum_unchanged_next_run": 25,
+          "processed_blocks": 67,
+          "repairs_used": 5
+        },
+        {
+          "end_reach": 124,
+          "maximum_unchanged_next_run": 31,
+          "processed_blocks": 93,
+          "repairs_used": 6
+        },
+        {
+          "end_reach": 165,
+          "maximum_unchanged_next_run": 40,
+          "processed_blocks": 125,
+          "repairs_used": 7
+        },
+        {
+          "end_reach": 217,
+          "maximum_unchanged_next_run": 51,
+          "processed_blocks": 166,
+          "repairs_used": 8
+        },
+        {
+          "end_reach": 282,
+          "maximum_unchanged_next_run": 64,
+          "processed_blocks": 218,
+          "repairs_used": 9
+        },
+        {
+          "end_reach": 364,
+          "maximum_unchanged_next_run": 81,
+          "processed_blocks": 283,
+          "repairs_used": 10
+        },
+        {
+          "end_reach": 468,
+          "maximum_unchanged_next_run": 103,
+          "processed_blocks": 365,
+          "repairs_used": 11
+        },
+        {
+          "end_reach": 599,
+          "maximum_unchanged_next_run": 130,
+          "processed_blocks": 469,
+          "repairs_used": 12
+        },
+        {
+          "end_reach": 764,
+          "maximum_unchanged_next_run": 164,
+          "processed_blocks": 600,
+          "repairs_used": 13
+        },
+        {
+          "end_reach": 972,
+          "maximum_unchanged_next_run": 207,
+          "processed_blocks": 765,
+          "repairs_used": 14
+        },
+        {
+          "end_reach": 1235,
+          "maximum_unchanged_next_run": 262,
+          "processed_blocks": 973,
+          "repairs_used": 15
+        },
+        {
+          "end_reach": 1567,
+          "maximum_unchanged_next_run": 331,
+          "processed_blocks": 1236,
+          "repairs_used": 16
+        },
+        {
+          "end_reach": 1986,
+          "maximum_unchanged_next_run": 418,
+          "processed_blocks": 1568,
+          "repairs_used": 17
+        },
+        {
+          "end_reach": 2514,
+          "maximum_unchanged_next_run": 527,
+          "processed_blocks": 1987,
+          "repairs_used": 18
+        }
+      ],
+      "total_blocks": 2490
+    }
+  ],
+  "endpoint_extents": [
+    {
+      "cap": 960407,
+      "first_possible_r": 1147,
+      "first_possible_s": 1964,
+      "head_possible_is_final_interval": true,
+      "head_predecessor_fails": true,
+      "tail_possible_is_final_interval": true,
+      "tail_predecessor_fails": true,
+      "total_editable_window_bits_lower_bound": 8516
+    },
+    {
+      "cap": 68052,
+      "first_possible_r": 1148,
+      "first_possible_s": 1966,
+      "head_possible_is_final_interval": true,
+      "head_predecessor_fails": true,
+      "tail_possible_is_final_interval": true,
+      "tail_predecessor_fails": true,
+      "total_editable_window_bits_lower_bound": 8524
+    }
+  ],
+  "head_grammar": {
+    "alphabet": [
+      "1110",
+      "1101"
+    ],
+    "csv_sha256": "feb18026d8698886fba8ece0f0f19c95fe0caf029c44a75688862d0009a59d66",
+    "depths": [
+      {
+        "admitted_roots": 291,
+        "admitted_words": 2,
+        "blocks": 1,
+        "roots": null,
+        "words_checked": 2
+      },
+      {
+        "admitted_roots": 38,
+        "admitted_words": 4,
+        "blocks": 2,
+        "roots": null,
+        "words_checked": 4
+      },
+      {
+        "admitted_roots": 5,
+        "admitted_words": 5,
+        "blocks": 3,
+        "roots": [
+          743,
+          1115,
+          2215,
+          3239,
+          3739
+        ],
+        "words_checked": 8
+      },
+      {
+        "admitted_roots": 2,
+        "admitted_words": 2,
+        "blocks": 4,
+        "roots": [
+          2215,
+          3739
+        ],
+        "words_checked": 16
+      },
+      {
+        "admitted_roots": 1,
+        "admitted_words": 1,
+        "blocks": 5,
+        "roots": [
+          2215
+        ],
+        "words_checked": 32
+      },
+      {
+        "admitted_roots": 0,
+        "admitted_words": 0,
+        "blocks": 6,
+        "roots": [],
+        "words_checked": 64
+      },
+      {
+        "admitted_roots": 0,
+        "admitted_words": 0,
+        "blocks": 7,
+        "roots": [],
+        "words_checked": 128
+      },
+      {
+        "admitted_roots": 0,
+        "admitted_words": 0,
+        "blocks": 8,
+        "roots": [],
+        "words_checked": 256
+      },
+      {
+        "admitted_roots": 0,
+        "admitted_words": 0,
+        "blocks": 9,
+        "roots": [],
+        "words_checked": 512
+      },
+      {
+        "admitted_roots": 0,
+        "admitted_words": 0,
+        "blocks": 10,
+        "roots": [],
+        "words_checked": 1024
+      }
+    ],
+    "first_empty_depth": 6,
+    "lower_root": 605,
+    "max_blocks": 10,
+    "upper_root": 4092
+  },
+  "script_sha256": "fb210a822d59a564401eba4687818efe51b6f4f1c2670fcec78e609d90992a59",
+  "status": "complete"
+}
