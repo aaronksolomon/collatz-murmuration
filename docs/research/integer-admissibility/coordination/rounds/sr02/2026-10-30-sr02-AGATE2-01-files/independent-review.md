@@ -318,3 +318,106 @@ At $k=0$, the direct run law gives $\alpha<L$, matching the same expression. Pad
 - Repository novelty beyond the named SRNP/SRAT comparison, including possible CR16 absorption: **not assessed by this reviewer**.
 
 These are independent reviews of material authored by AGATE2 and the two other internal helpers. This reviewer made no changes to their proof files, invoked no reserved researcher, and performed no new trajectory computation. The only reviewer execution in this continuation was read-only source-array and file-hash validation.
+
+
+# Independent destination review — AGATE2/01 Entries 1–3
+
+Date: 2026-10-30 (America/Los_Angeles).
+Reviewer: internal noncoauthor `/root/strip_review`, within AGATE2's invocation; no reserved researcher identity claimed.
+Object: `docs/research/integer-admissibility/coordination/rounds/sr02/2026-10-30-sr02-AGATE2-01-work.md`, complete assembled Entries 1–3, including the orientation/map, A1–A4.7, and peer-comparison/disposition text.
+Exact inspected destination SHA-256: `5efafa9ae248eda5b6f3ad2ed69936a571d05d56adfc6fc523ca3a20f39b2a3c` (30,324 bytes; 721 lines).
+Status: **ACCEPT at the destination's stated candidate scopes. No blocking mathematical or semantic-fidelity defect found.**
+
+## Review independence and evidence boundary
+
+The reviewer did not materially author A1–A4, did not edit their destination, and did not review this review as an independent authority. Earlier independent source-claim reviews are retained in `strip-review.md`; the present task checked the actual assembled destination rather than treating that prior review as an automatic destination signature.
+
+No numerical research checker was rerun. The new destination's computational statements rely on the same inspected author-run exact certificate and the previously adopted E64 cover. The prior review independently validated the copied E64 array against its exact remote source blob and checked code/input receipt hashes. This review read the complete destination and independently fetched the exact peer blobs identified below.
+
+## 1. A1/A2: transfer, admission, capacity and locations
+
+The destination preserves the guards needed for the transfer:
+
+- One actual positive least-period integer cycle, rooted at the same global minimum.
+- The proper-boundary determinant ceiling and the actual contracting suffix.
+- Proof that the remaining suffix exceeds the observation horizon before using the ceiling at later boundaries.
+- Native expansion without asserting that the whole returning suffix is first-hit.
+- Positivity of the suffix odd count and the strict multiplicative window.
+- Source membership in E64 before applying its maximum and the top guard to other states.
+- Same-cycle three-freeness, native $11$ residues, and least-period distinctness.
+
+The static capacities count the minimum itself and are correctly converted to at most one proper anchor in $[-2,0]$ and at most two in $[-4,0]$. The 29/49 deadline sets, their distinctness and the equality-to-boundary translation are retained. The 28/29 and 47/49 statements are described as nested location restrictions, not independent scalar charges or compulsory visits. Ambient capacity maximizers are explicitly not represented as attained target cycles.
+
+The source/checker roles remain correct: new fixed arithmetic and unchanged-set composition are separate from the imported E64 completeness theorem.
+
+## 2. A3: same completed word, separately typed numerical roots
+
+The exact arbitrary-head word, counts, all-boundary determinant avoidance, fixed-root identity, direct rational height bounds and common-denominator proof survive assembly faithfully.
+
+Most importantly, the destination retains the distinction among:
+
+1. an actual integer entrance $x_0\in E64$ supplying the finite word $U$;
+2. the rational fixed root $X$ of the completed word, with the same dyadic head;
+3. numerical equality of those entrances, which is expressly false in this family.
+
+The denominator bound $q(X-1)\ge2\cdot3^L$ is proved on the one rational profile, using its actual terminal repeated block and the same reduced denominator at both endpoints. The table labels the integer-root condition unpaid and the terminal attachment failed. No real-distance or ordinary-integer spacing conclusion is inferred from the dyadic congruence.
+
+The resulting false implication is correctly restricted to the relaxation that omits numerical-root equality. This family is not described as a counterexample to the target-facing integer transfer theorem.
+
+## 3. A4: correction incorporated; complete aligned substitution classes retained
+
+The mandatory earlier scope correction is explicit at the start of A4: the combined theorem assumes an actual integer cycle returning to its displayed global numerical minimum. The statement does not retain the weaker, insufficient generic-itinerary wording from the helper's original note.
+
+The destination keeps the actual fixed root and orientation; all source pieces and transported states belong to the same word. Arbitrary binary substitutions are permitted at changed aligned blocks. It does not secretly require separate preservation of either region's odd count, limit changes to swaps, or optimize rotations separately.
+
+The forward height transport, padded-exception recurrence, twenty-block consequence, backward suffix bound and fifteen-block consequence are faithfully retained. The two regions are disjoint and the final Hamming parity uses the total common weight, giving the stated lower bound 36. The first-16 and last-20 location conditions are correctly presented without counting them again as independent costs.
+
+### A4.7 and its asymptotic sentence
+
+The general forward formula matches the previously reviewed expression, with the initial height cap and relevant native-prefix expansion hypotheses retained. The equality envelope is correct, including the $k=0$ case and padding fewer actual changes.
+
+The added asymptotic consequence is valid within this class. From A4.7 one can discard the negative terms and obtain
+
+```math
+\alpha<(6L+18)(6/5)^k.
+```
+
+A polynomial root cap permits $L=O(\log\alpha)$, and taking logarithms gives
+
+```math
+k>\log_{6/5}\alpha-O(\log\log\alpha).
+```
+
+The destination expressly limits this to the declared repetition/substitution class and claims neither sharpness, attainability, nor an unrestricted complexity theorem. This qualification is essential and present.
+
+## 4. Exact peer/source comparison checked
+
+The reviewer independently retrieved these Git blobs and compared the destination's descriptions with their actual content:
+
+| Source | Blob | Destination comparison |
+|---|---|---|
+| ONYX2/01 | `b8344c99b0d08be2636073eeb6e6d3e67edc648b` | Accurate at the $h=64$ specialization: same sharp determinant barrier and history transfer, with history reaching level $-21$ but uniform E64 packing only through $-4$. |
+| TOPAZ2/01 | `cb2fadb80803f6e2e67a673eac446ae0d49500b9` | Accurate: endpoint windows preserve their lengths and odd counts separately, and bound editable extent rather than the number of changed bits. A4 allows distributed arbitrary aligned substitutions and counts them. |
+| BOBCAT16/05 | `cea4925bfb8bebcae48bc6aa2a901b5408f8a46c` | Accurate limited comparison: the cited JG bounds concern a supplied old ordinary-integer inventory with small-surplus/shared-inventory premises; the source supplies no automatic target-inclusion or parity-edit transfer. |
+
+ONYX2's adopted elementary determinant-basis proof is correct. Contraction gives $s=12k-19a\ge1$, and the determinant-one basis gives $k=46s+19t$. If $t\ge1$, then $k\ge65$, so $t\le0$ in the stated horizon. Consequently $665k-1054a=24s-13t\ge24$. The fixed pair $(46,29)$ attains equality.
+
+The destination correctly treats the common transfer mechanism as equivalent/shared discovery and identifies the static E64 occupancies as A2's distinct refinement. For maximal wording precision, the equivalence to A1 is its $h=64$ specialization; A1 itself is stated with a general horizon parameter. This is a nonblocking clarification, not an error in the fixed-row application.
+
+No strict dominance between window extent and edit count is asserted. The CR16 paragraph does not pretend to establish comprehensive repository or external novelty. These limited dispositions are supported by the inspected sources.
+
+## 5. Textual checks and final verdict
+
+A stray `+not` in the initial read of the A4d sentence was corrected before the exact hash above was recorded. The corrected destination says that the location conditions are not additional independent charges. No remaining textual mathematical error was found in the reviewed destination.
+
+**ACCEPT Entries 1–3 at the exact inspected hash**, including the general forward-law corollary and carefully scoped peer comparison. The source claims are faithfully delivered with their hypotheses, root and denominator distinctions, target omissions and evidence status intact.
+
+This signature does not promote the results canonically, certify a full-row exclusion, establish a forced strip visit, validate an ordinary-integer realization of the rational completion, or claim a comprehensive novelty audit. Later mathematical additions require their own delta review; purely editorial/status changes do not alter this mathematical verdict.
+
+## Final editorial read-back
+
+Before publication, AGATE2 applied the suggested precision to the ONYX comparison: it now explicitly says **A1's $h=64$ specialization**. The reviewer read that exact changed passage and recorded the resulting destination SHA-256:
+
+`34866016775e2c0de7f276db39f8352cfd67061e9b82668cd42815425463a2f6`
+
+The revised destination contains 30,348 bytes and 722 lines. This change resolves the nonblocking clarification above and does not change any mathematical statement or proof. **Final destination verdict: ACCEPT Entries 1–3 at this final hash.** The earlier hash remains as the preceding reviewed snapshot, not the publication target.
