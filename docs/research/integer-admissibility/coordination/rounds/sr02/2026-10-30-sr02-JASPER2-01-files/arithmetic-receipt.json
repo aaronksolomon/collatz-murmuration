@@ -1,0 +1,186 @@
+{
+  "determinant_bit_length": 10447,
+  "maximal_span": {
+    "full_gcd": 1,
+    "length": 10454,
+    "residual_length": 2,
+    "residual_ones": 1,
+    "whole_region_diameter_exceeds_D": true
+  },
+  "mod_121": {
+    "D": 55,
+    "exceptional_D_j": 66
+  },
+  "payload_sha256": "f1408eeaa5a80c3c5ca02b804edf312f61c0164e024a2eeb8d3c46945e2f682f",
+  "proper_cut_controls": [
+    {
+      "area": 9,
+      "full_gcd": 1,
+      "i": 0,
+      "length": 485,
+      "ones": 306
+    },
+    {
+      "area": 7,
+      "full_gcd": 1,
+      "i": 1,
+      "length": 1539,
+      "ones": 971
+    },
+    {
+      "area": 5,
+      "full_gcd": 1,
+      "i": 2,
+      "length": 2593,
+      "ones": 1636
+    },
+    {
+      "area": 3,
+      "full_gcd": 1,
+      "i": 3,
+      "length": 3647,
+      "ones": 2301
+    },
+    {
+      "area": 1,
+      "full_gcd": 1,
+      "i": 4,
+      "length": 4701,
+      "ones": 2966
+    },
+    {
+      "area": -1,
+      "full_gcd": 1,
+      "i": 5,
+      "length": 5755,
+      "ones": 3631
+    },
+    {
+      "area": -3,
+      "full_gcd": 1,
+      "i": 6,
+      "length": 6809,
+      "ones": 4296
+    },
+    {
+      "area": -5,
+      "full_gcd": 1,
+      "i": 7,
+      "length": 7863,
+      "ones": 4961
+    },
+    {
+      "area": -7,
+      "full_gcd": 1,
+      "i": 8,
+      "length": 8917,
+      "ones": 5626
+    },
+    {
+      "area": -9,
+      "full_gcd": 1,
+      "i": 9,
+      "length": 9971,
+      "ones": 6291
+    }
+  ],
+  "python": "3.12.14",
+  "row": {
+    "n": 10456,
+    "u": 6597,
+    "z": 3859
+  },
+  "scope": "Fixed scalar and nineteen count-pair checks only; no word or trajectory search",
+  "script_sha256": "91d5edf6330c5941350d402d5b609db13ce608b6a63348aec943c7b91778fc5d",
+  "seams": [
+    {
+      "area": -2,
+      "full_gcd": 1,
+      "k": 1,
+      "length": 1054,
+      "ones": 665,
+      "small_gcd": 1
+    },
+    {
+      "area": -4,
+      "full_gcd": 1,
+      "k": 2,
+      "length": 2108,
+      "ones": 1330,
+      "small_gcd": 5
+    },
+    {
+      "area": -6,
+      "full_gcd": 1,
+      "k": 3,
+      "length": 3162,
+      "ones": 1995,
+      "small_gcd": 7
+    },
+    {
+      "area": -8,
+      "full_gcd": 1,
+      "k": 4,
+      "length": 4216,
+      "ones": 2660,
+      "small_gcd": 5
+    },
+    {
+      "area": -10,
+      "full_gcd": 11,
+      "k": 5,
+      "length": 5270,
+      "ones": 3325,
+      "small_gcd": 11
+    },
+    {
+      "area": -12,
+      "full_gcd": 1,
+      "k": 6,
+      "length": 6324,
+      "ones": 3990,
+      "small_gcd": 455
+    },
+    {
+      "area": -14,
+      "full_gcd": 1,
+      "k": 7,
+      "length": 7378,
+      "ones": 4655,
+      "small_gcd": 1
+    },
+    {
+      "area": -16,
+      "full_gcd": 1,
+      "k": 8,
+      "length": 8432,
+      "ones": 5320,
+      "small_gcd": 85
+    },
+    {
+      "area": -18,
+      "full_gcd": 1,
+      "k": 9,
+      "length": 9486,
+      "ones": 5985,
+      "small_gcd": 133
+    }
+  ],
+  "small_prime_residues": {
+    "5": 3,
+    "7": 3,
+    "11": 0,
+    "13": 2,
+    "17": 13,
+    "19": 6
+  },
+  "status": "PASS",
+  "uniform_bound_exponents": {
+    "D_lower": 10446,
+    "high_first_exact": "47878/5",
+    "high_second_exact": "44813/5",
+    "low_H": 5449,
+    "low_g": 4129,
+    "low_product": 9578
+  }
+}
