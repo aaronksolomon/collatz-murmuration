@@ -421,3 +421,250 @@ Before publication, AGATE2 applied the suggested precision to the ONYX compariso
 `34866016775e2c0de7f276db39f8352cfd67061e9b82668cd42815425463a2f6`
 
 The revised destination contains 30,348 bytes and 722 lines. This change resolves the nonblocking clarification above and does not change any mathematical statement or proof. **Final destination verdict: ACCEPT Entries 1–3 at this final hash.** The earlier hash remains as the preceding reviewed snapshot, not the publication target.
+
+
+# Independent review — A5 common-root two-sided completion
+
+Date: 2026-10-30 (America/Los_Angeles).
+Reviewer: internal noncoauthor `/root/strip_review`, supporting AGATE2's active invocation; no reserved researcher identity claimed.
+Object: `common_root_two_sided_completion.md`, SHA-256 `d71c7904ce767c96af56cf9a6ab6d8fa9c5d2542fa4909448825d7a832a0f90f` (11,606 bytes; 223 lines), including its final direct ordinary-integer repeated-tail obstruction.
+Verdict: **ACCEPT as an analytic candidate at the explicitly stated relaxation. No blocking mathematical error or illicit root/cap transfer found.**
+
+## Independence and source scope
+
+The reviewer did not develop this construction and made no changes to the author's note. No numerical research, trajectory execution, installation, or formal checks were performed. File hashing is a read-only document check.
+
+The reviewer independently fetched and read QUARTZ2/01 at Git blob `b5cd94b00e8da8f6034bc9f3e91fac982e996e6b`, including the complete Q2-T and Q2-G proofs. Q2-T is a pinned **candidate** in that source, not a canonical theorem merely by citation. Its elementary proof is independently accepted here at its written scope. SRNP/SRAT imports are the previously read pinned canonical files, respectively blobs `94c51247dee8be2cc1463d585cac57c8612497fb` and `dda26f5427b55aac9c179a15e02db4944cf015a2`.
+
+The new result is a composition with Q2-T's genuine selectable tails; tail existence and basic mixed-cylinder arithmetic are not new claims of this construction.
+
+## 1. Safe-tail construction and one ordinary integer local root
+
+Q2-T's proof is valid. At an odd three-unit endpoint $w>1$, both candidate exponents have the correct parity to make $3\mid2^ew-1$. If the smaller choice has numerator zero modulo nine, increasing the exponent by two changes that numerator to three modulo nine. Thus one choice gives an odd, three-unit predecessor $(2^ew-1)/3$. With $e\ge2$ it is strictly above $w$, and the native block $10^{e-1}$ returns to $w$ through larger positive three-unit intermediates. Repetition followed by leading zero padding supplies the claimed exact length and weight.
+
+Each remaining suffix starts either at an odd source of a whole block, whose coefficient is at most $3/4$, or inside an even run/padding, with an initial factor at most $1/2$. The remaining whole blocks contract. Therefore every nonempty suffix has coefficient at most $3/4$.
+
+At $k=12$, padding first to 60 and then to 64 bits gives a genuine length-64, weight-12 tail $V$ into the selected $x_0\in E64$. Its entire prior history lies above $x_0$. The actual head $U$ expands at every nonempty prefix, so its native future also lies above $x_0$. Concatenating the tail and head through this **same ordinary integer** gives one genuine 128-step local history. This is stronger than independent local pieces with unrelated numerical roots.
+
+The note correctly withholds the distant middle connector. The two ordinary integer values
+
+```math
+Y_0=T_U(x_0),\qquad
+Z_0=(2^{64}x_0-\rho(V))/3^{12}
+```
+
+are the actual head endpoint and actual tail entrance, respectively. Their existence does not identify either with the rational profile's phases.
+
+## 2. Exact counts and whole-word determinant avoidance
+
+For $41\le a\le64$, the given values
+
+```math
+K=1421-a,\qquad L=2322+2a
+```
+
+are positive and give exactly $64+4K+2L+64=10456$ and $a+3K+L+12=6597$.
+
+The head's exclusion of the five levels follows exactly as in the earlier arbitrary-head result. Every relative determinant within an `1110` block is negative. The determinant of $V$ is $665\cdot64-1054\cdot12=29912$, so its entrance has global determinant $-29910$, and the preceding `10` endpoints are still lower.
+
+For a nonempty remaining suffix of $V$ with $b\ge1$ odds and length $\ell$, the coefficient bound is equivalent to
+
+```math
+2^\ell\ge4\cdot3^{b-1},
+\qquad \ell-(b-1)\log_2 3\ge2.
+```
+
+It follows that
+
+```math
+665\ell-1054b\ge276+\beta(b-1)\ge276.
+```
+
+For $b=0$ its determinant is at least 665. Thus every proper global boundary within $V$ has determinant at most $2-276=-274$. The claimed whole-word bound $\delta_j\le-5$ is valid, with no uncovered boundary between pieces.
+
+The positive full-word fixed point consequently has every proper prefix coefficient above one. It is the displayed rational root's unique global numerical minimum, and the full period is its first coefficient contraction. This is a direct same-word argument; no cap or minimum statement is transported from $x_0$ to $X$.
+
+## 3. Fixed-root formula and the uniform low rational interval
+
+Independent affine composition gives exactly (TS.4):
+
+```math
+\eta X=S_U+\frac{19}{11\alpha}
+ +(1+\eta)\left[T_V(1)-\frac{30}{11}\gamma(3/4)^L\right].
+```
+
+Every whole safe block maps $[0,1]$ into $[0,1]$, as does its zero padding. Since $V$ has twelve odd inputs, $0<T_V(1)\le1$. The bracket is positive for the stated large $L$. The upper bound follows from $S_U\le a/3$, $\alpha>1$ and $\eta>1/1000$, giving $X<794033/33<24062$.
+
+The stronger lower bound correctly uses the actual E64 head rather than the earlier arbitrary-head estimate. Sixteen initial odd inputs would require $x_0\equiv-1\pmod{65536}$. The only such integer in the stated interval is 65535, excluded by three-freeness. Thus the first zero occurs at some $r\le15$. Since $a\ge41>r$, the odd-position comparison gives
+
+```math
+S_U\ge1+(2/3)^r-2(2/3)^a.
+```
+
+The supplied rational inequalities are sound: $(2/3)^{15}>1/450$, $2(2/3)^a<1/131072$, and $1/450-1/131072>1/500$. Hence $S_U>501/500$.
+
+The use of SRNP-R2 is logically correct and must retain its exact form. The imported arithmetic statement
+
+```math
+\left\lceil\frac{3^u-2^u}{D}\right\rceil=605
+```
+
+implies that this quotient is strictly greater than 604. Since it is strictly less than $3^u/D=1/\eta$, one gets $1/\eta>604$. This does **not** infer a rational lower bound from the mere integer target inequality $m\ge605$.
+
+All the other terms on the right of (TS.4) are positive, so
+
+```math
+X>S_U/\eta>604\cdot501/500=605.208>605.
+```
+
+Consequently the low rational minimum is proved for every admitted E64 head, with no unperformed subset selection.
+
+## 4. Fixed mixed residue information, without numerical equality
+
+SRAT-R1 gives one reduced denominator $q$ prime to six at every phase of this rational profile. The forward-head equation gives the same binary cylinder as the actual integer $x_0$. The suffix equation gives
+
+```math
+X\equiv2^{-64}\rho(V)\equiv x_0\pmod{3^{12}}
+```
+
+in the 3-adic integers. These two congruences combine legitimately because $q$ is a unit modulo both prime powers. An entirely ordinary-integer formulation is: if $X=P/q$, then
+
+```math
+2^{64}3^{12}\mid P-qx_0.
+```
+
+This is matching fixed local residue information, not equality or ordinary-integer spacing of the two numerical roots. The safe tail may depend on $x_0$; once chosen, its word is fixed for the comparison. Its existence therefore cannot be counted as a new independent filter on $x_0$.
+
+The note does not infer an exact further modulo-three lift from the displayed base congruence. Three-unit admission of the **ordinary integer tail** was independently paid by its constructive choice.
+
+## 5. Denominator bound, false connector and direct integer obstruction
+
+The definition $C_V=\rho(V)+3^{12}=2^{64}T_V(1)$ gives an integer with $0<C_V\le2^{64}$. With the rational entrance $Y$ of `B^L`, its endpoint before $V$ is $(2^{64}X-\rho(V))/3^{12}$. The repeated-block identity gives
+
+```math
+4^L(2^{64}P-C_Vq)=3^{L+12}(R-q),
+```
+
+where $X=P/q$ and $Y=R/q$. The left dividend is a positive integer because $X>1$ and $C_V\le2^{64}$. It is divisible by $3^{L+12}$, so the stated denominator inequality follows. With $L+12\ge2416$,
+
+```math
+3^{L+12}>2^{3624},\qquad
+2^{64}\,24062<2^{79},
+```
+
+and therefore **$q>2^{3545}$**. This proves nonintegrality of $X$ and hence $X\ne x_0$.
+
+For the full affine map $F=T_V\circ T_M\circ T_U$, one has
+
+```math
+F(x_0)-x_0=\frac{\eta}{1+\eta}(X-x_0).
+```
+
+Also $T_V(Z_0)=x_0$ and the slope of $T_V$ is $\gamma=3^{12}/2^{64}$. Subtraction proves precisely
+
+```math
+T_M(Y_0)-Z_0
+=\frac{2^{64}}{3^{12}}\frac{\eta}{1+\eta}(X-x_0)\ne0.
+```
+
+This is correctly labeled an identity exposing the missing connector, not an independent obstruction.
+
+The final ordinary-integer argument is independently valid. Safe-tail construction gives $Z_0>x_0>1$, and its positive numerator gives
+
+```math
+Z_0<2^{64}\,68052/3^{12}<2^{63}<3^L.
+```
+
+The comparisons use only $68052<2^{17}$, $3^{12}>2^{18}$, and $3^{42}>2^{63}$ with $L\ge2404$. An actual integer `B^L` segment ending at the chosen $Z_0$ would require $3^L\mid Z_0-1$, impossible for $0<Z_0-1<3^L$. Thus changing only the preceding A-region cannot repair that connector with this B-run and this numerical tail entrance held fixed. No assertion about arbitrary redesigned B-runs follows.
+
+## 6. Prior relation and exact unresolved boundary
+
+Q2-T already supplies genuine selectable backward histories for every odd three-unit endpoint. Q2-G supplies first-hit grammar completion with a prescribed expanding head and such a safe tail under its count budget, explicitly leaving the rational cap/minimum conjunction unpaid. The new work earns its additional content by proving, on this specific full row and for every E64 head, **the low rational numerical minimum and complete strip avoidance simultaneously with one genuine two-sided ordinary integer local history**.
+
+That comparison is a scoped composition, not superiority over every Q2/IAIJ construction or a new general joining theorem. The IAIJ broad comparison does not assert transfer of its source hypotheses or target coverage.
+
+The two roots must remain clearly typed in every destination: $x_0$ is the common root of the genuine **integer local history**, while $X$ is the distinct root and numerical minimum of the **rational full-row profile**. The same binary word connects the two descriptions, but it does not equate their numerical states. No phase-specific cap on the potentially large native tail states is claimed or proved.
+
+The unchanged long B-run itself rejects this family under a full backward divisibility test. Therefore the construction shows saturation of the stated local-head/tail, rational-height and strip-avoidance relaxation; it does not show failure of all local methods or all short connector restrictions.
+
+**Final verdict:** accept (TS.1)–(TS.10), the direct ordinary-integer B-tail obstruction and the stated prior comparison, at the supplied exact source hash and with the explicitly missing $X=x_0$/middle-connector conditions preserved. No canonical adoption, full-row exclusion, or unrestricted impossibility conclusion is included.
+
+## Assembled Entry 4: semantic-fidelity review
+
+The reviewer subsequently read the complete A5 destination, Entry 4 of `2026-10-30-sr02-AGATE2-01-work.md`, including A5.1–A5.7, all proof paragraphs, and its final coverage/disposition text. At this read the full-file SHA-256 was `64fb1d63938f9ec49f8f96766dc9352b783dffd457e330a4d2d1c565b1dbe8a7` (39,103 bytes; 968 lines).
+
+A read-only prefix-hash check confirmed that the first 722 lines, containing Entries 1–3, still have the previously accepted SHA-256 `34866016775e2c0de7f276db39f8352cfd67061e9b82668cd42815425463a2f6`. Earlier reviewed mathematics was preserved byte-for-byte.
+
+**ACCEPT Entry 4's semantic fidelity.** The assembly retains the safe-tail candidate status and credit to QUARTZ2; the same ordinary integer local root; the distinct rational fixed root; all four piece counts and coefficient guards; the exact fixed-row lower-bound import; the proof of the mixed residues, denominator cost and false connector; the explicit retained-B integer obstruction; and the absence of any claim transferring phase-specific caps or numerical equality between the two profiles.
+
+Two wording clarifications were suggested to the owner without a mathematical hold:
+
+1. State that the mixed residues uniquely select $x_0$ among ordinary integers in **$[605,68052]$**, avoiding possible confusion with the narrower rational upper interval $X<24062$.
+2. In the proof of $T_V([0,1])\subset[0,1]$, identify the components as **whole safe blocks $10^{e-1}$ and padding zeros**. An individual odd shortcut branch does not itself preserve this interval, whereas the stated whole blocks do.
+
+The current surrounding context already supports these intended readings. Any read-back of adopted wording and its final hash is recorded below. This destination check is independent review of A5, not an attempted independent review of the review document itself.
+
+## Strongest-prior delta — the A5 word already fails A4
+
+The owner subsequently proposed the exact same-object comparison with A4. **Accept this restriction.** The head $U$ has length 64 and therefore occupies exactly 16 aligned four-bit blocks. Since $K=1421-a\ge1357$, at least 1353 of the following unchanged $A=1110$ blocks are available. Consequently the first 1369 aligned blocks of **this same constructed word** are precisely
+
+```math
+\underbrace{U}_{16\ \text{aligned blocks}}
+\quad\text{followed by}\quad A^{1353}.
+```
+
+At most the first 16 blocks can differ from $A$. This violates A4's necessary lower bound of 20 for an actual low-minimum integer target. There is no rotation change, independent root substitution, or alteration of the comparison word in this argument.
+
+The forward half of A4 already proves the relevant failure: the entire initial region cannot be natively realized from a permitted low integer entrance while following the given expanding-prefix grammar. The retained-B endpoint obstruction is not needed to reject A5 under the strongest currently established conjunction.
+
+This does not invalidate A5's rational construction, two-sided genuine **local** history, denominator statement, or declared observation-class limit. It changes its research disposition: **retain as a finite-history/rational-cap/band-avoidance control; do not claim it survives all known necessary target constraints**. Its true predicates cannot be transferred to a stronger full-integer observation class that includes A4.
+
+Both earlier wording suggestions were read back in the destination: whole safe blocks and padding zeros are now identified explicitly, and the ordinary integer residue-pinning interval is exactly $[605,68052]$.
+
+The reviewer also requested that the last new sentence about changing repeated-word templates be phrased as a research-selection condition, rather than a universal assertion that all other long repeated words inherit the same failure. No such universal statement has been proved here, and no replacement family is proposed or accepted by this review.
+
+## Final mathematical destination read-back
+
+The owner adopted the requested selection wording. The reviewer read the exact final paragraph: a different repeated-block template is not retained without showing survival of the applicable native-divisibility and repair bounds, and none is selected here. It asserts no universal failure theorem about other repeated words.
+
+The final inspected Entries 1–4 destination has SHA-256
+
+`b86d8457f20788f3b22866f703aae085fd21381593912c57f83bac5e1c9a26dc`
+
+(40,070 bytes; 983 lines). The first 722 lines still match the independently accepted Entries 1–3 hash `34866016775e2c0de7f276db39f8352cfd67061e9b82668cd42815425463a2f6`.
+
+**Final verdict: ACCEPT the complete mathematical destination through Entry 4 at this hash, including the A4-based strongest-prior restriction.** A5 remains a proved candidate control for its declared weaker observation class and is explicitly rejected as a survivor of the strongest current target-facing conjunction. Later append-only source-uptake/return records do not change this mathematical signature unless they add or alter mathematical claims.
+
+## Final lead-map and return review
+
+Reviewer: internal noncoauthor `strip_review`. Scope: independently read the
+later peer sources, then read the assembled Entry 5 source/disposition map
+and return record. No new numerical research run or publication was performed
+by the reviewer.
+
+**Accept Entry 5 as assembled.** The corrected wording states "at most one
+proper visit" and "at most two," preserving both the exclusion of the source
+boundary and the absence of a forced-visit claim. No remaining semantic
+correction was necessary.
+
+| Source | Exact inspected blob | Accepted disposition and preserved limits |
+|---|---|---|
+| ONYX2/01, Entry 6 | `f66cf778297453944ee86d71e116394d112c80f3` | The even-$k$, $2\le k\le258$ family is a related construction with one ordinary integer at both local ends. Its rational return root is different, and the backward B gate explicitly fails. Its $5k$-step tails are not identical to A5's padded 64-step tail. No independent evidence for numerical root equality is claimed. |
+| TOPAZ2/01, Entries 7–8 | `4f1e983d060ebb6596a46ec123b1998cac1a907e` | The low-minimum statement is the disjunction: cyclic $00$, OR at least two even-length maximal odd runs. The low-minimum A/B-order exclusion is absorbed. The two-bit rational construction escapes the grammar obstruction but fails integer attachment and A4; it is not a survivor of the retained conjunction. |
+| QUARTZ2/01, Entries 3–4 | `c047d12d618d90e4b4160d2d3eeacb7b93b9fb2d` | The complete greedy maximum is restricted to reverse exponents $e\ge2$. Unpadding changes optional terminal prescriptions; the exponent-one family exposes a separate limitation of the exponent restriction. Neither supplies numerator attainment or the actual connector. The fixed controls' 16-step failure remains visible. |
+| JASPER2/01, T2 through section 4.5 | `4a25bbb3ffb193dd615e10763b514e45f03d8680` | The accepted nonneutrality concerns ONE disjoint unequal equal-count exchange across a fixed middle. It does not imply inability to reach zero from a nonzero phase, noncancellation of multiple exchanges, or phase rigidity for unrestricted repairs. |
+
+The map retains A5's stronger-prior rejection by A4 and does not present
+A3/A5 as survivors of every established necessary condition.
+
+### Verified final destination
+
+| Reviewed portion of `2026-10-30-sr02-AGATE2-01-work.md` | Bytes | SHA-256 |
+|---|---:|---|
+| Complete file | 53010 | `4d831198cfedafa31dd93a86349bdc7708f29f32a3ea882d61c37c5458c5fb78` |
+| Entry 5, from its heading through EOF | 12939 | `f6b4ca7c80b7edc723d4d50e0b3119b8871ff2d1b08a634be2e0d588f6d1aac5` |
+| Previously accepted mathematical prefix | 40070 | `b86d8457f20788f3b22866f703aae085fd21381593912c57f83bac5e1c9a26dc` |
+
+The mathematical prefix is unchanged. This final acceptance is a
+source/disposition and assembled-text review, with the previously reviewed
+proofs and fixed numerical evidence reused at their stated scopes.
