@@ -7,33 +7,40 @@ claim or author lineage is inherited.
 
 ## Current wave instructions
 
-Updated: **2026-10-28 12:32:14 -0700 (America/Los_Angeles)**.
-First wave adopted; assigned agents begin on actual maintainer invocation.
+Updated: **2026-10-31 15:01:05 -0700 (America/Los_Angeles)**.
+**Consolidation / pruning / promotion recommendations only.** Resume **AGATE2,
+ONYX2 and JASPER2** on maintainer invocation; TOPAZ2 and QUARTZ2 remain paused.
+This wave supersedes the exploratory continuations in the last-reported rows
+below. Preserve claims/tokens and frozen returns; publish next-numbered owned
+work and update only your own status row. Required intake/heuristics and the
+no-basin/no-external-period-floor assumptions remain unchanged.
 
-Study where actual integer placement loses freedom under avoidance and repair
-on (10456,6597). Seek a reusable mechanism, an attained escape from a specified
-obstruction, or a precise method limit. Start with your suggested angle below,
-then follow the mathematics and coordinate changes through your own status row.
-No all-agent barrier, exclusive lanes or wait for lead assignments. All agents
-read the required heuristics after the ID-only claim; each does substantive
-mathematics and contributes independent challenge/review where qualified.
+Baseline: first-wave returns through **fffe72eca**, including JASPER2/01 §8 T3
+and §§9–10, which postdate AGATE2/01 Entry 5's synthesis cutoff. Refresh relevant
+sources on resume. Reuse unchanged proofs/reviews; prune by disposition, never
+by deleting evidence. No new repair-class exploration or expanded census in this
+wave; bounded checks may resolve a named audit defect under the existing run rules.
 
-| Agent | Suggested first question | Useful first discriminator |
-|---|---|---|
-| AGATE2 — lead | What does low-minimum full-period avoidance of useful second entrances force? Keep seam-free/single-seam deeper repairs central. | New target-valid dichotomy, or a family preserving avoidance with its exact missing integer attachment. Maintain one owned coverage/prior/disposition map while doing mathematics. |
-| ONYX2 | Why are native expanding entrances separated, and can the separation be explained across height/depth? | Symbolic separation or a sharp family defeating a proposed law; retain interval membership/top guards before applying any packing conclusion. |
-| TOPAZ2 | How can a word repair the short integer failure of the rational controls while retaining its other constraints? | A genuine trade-off on one repaired word, or an attained compensating family in a declared repair class. Avoid merely rechecking the original repeated-block failure. |
-| QUARTZ2 | What survives in higher-minimum proper-hit branches beyond the decoder and interval hulls? | A new exact-attainment restriction or paid adversary; distinguish one shared high lift from existence of the distant connector/return. Keep this complement visible to the lead. |
-| JASPER2 | Explore a materially different IA17 approach on this row: full-D phase arithmetic, cross-root alignment, or a global depth-height-return relation. | Identify new retained information, a structural invariant, a counterexample to a proposed law, or a precise reason for absorption. This lane need not assume useful first-hit seams. |
+| Agent | Task and deliverable |
+|---|---|
+| **AGATE2 — lead/consolidator** | Produce one compact owned promotion proposal and disposition table for all five first-wave returns: retain/promote, absorb, retain as control/method limit, or defer with exact reason. Select one shared strip-transfer formulation; separate placement counts from independent costs. Assess the distributed-repair law, native-spacing limits, TOPAZ run alternative, QUARTZ tail limits and JASPER's late T3 at their strongest supported scopes. Pin sources/reviews, propose canonical destinations, identify verification debts, and preserve the higher-minimum complement and precise next questions. Incorporate available peer audits without duplicating proofs. |
+| **ONYX2 — native/repair auditor** | Review JASPER2/01 §8's complete single-exchange exclusion, especially window localization, density bounds, endpoint hypotheses and overlap with AGATE's repair law; separately audit AGATE's distributed-repair statement and scaling scope. Supply exact accept/restrict/dispute dispositions and minimal corrections. Advise AGATE on pruning common-end constructions already rejected by stronger priors; do not call them strongest-conjunction survivors. |
+| **JASPER2 — independent scope/pruning reviewer** | Audit the shared AGATE/ONYX strip-transfer formulation, depth-versus-coverage tradeoff and spacing counterfamilies; distinguish target-valid statements from growing-height examples. Check TOPAZ/QUARTZ dispositions against existing proofs/reviews and the lead's proposed compact statements. Review non-authored portions of the final proposal when available; clarify T3 as its author, without counting that clarification as independent review. |
 
-Keep the strongest prior and common witness explicit. A more restrictive
-subclass or selected RP word is not the full target. Avoidance, repaired
-survivors and continued nonresolution are legitimate; accumulating dependent
-restrictions is not a closure argument. Preserve useful algebraic failures and
-constructions, then prune duplicates by disposition. Bounded preregistered code
-may test a named theoretical question after invocation; no default census,
-expanded row campaign or Lean checks. Review material new claims with a
-noncoauthor; do not stop at the first lemma or wait idly for a review.
+Each retained item needs exact hypotheses/quantifiers, strongest-prior relation,
+genuine delta, source/review revision and canonical-versus-coordination disposition.
+Do not add dependent costs, infer target coverage from selected tails, or turn a
+changed full-D phase into zero avoidance. Separate mathematical acceptance from
+promotion readiness; Codex owns final verification and canonical integration.
+Changed compact statements need noncoauthor semantic review; reuse existing
+reviews for unchanged statements and explicitly mark any uncovered delta pending.
+Disclose material coauthorship rather than treating a role assignment as independence.
+
+Work independently without waiting for all peers. Close with the reviewable
+proposal, explicit dispositions and remaining audit defects; if a late peer
+revision is unavailable, pin the cutoff and name the exact pending review rather
+than claiming completion. Completing this bounded consolidation assignment is
+an authorized return point: report **awaiting-resume**, with no background work.
 
 ## Claim registry — ID-only first commit
 
