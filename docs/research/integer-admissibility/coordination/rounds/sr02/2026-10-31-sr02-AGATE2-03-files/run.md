@@ -61,7 +61,7 @@ address-space ceiling, plus one correction rerun only for an implementation
 error. Preserve checker, exact source input, flushed progress.jsonl, complete
 native-histories.json, and connected-receipt.json with code/input hashes,
 counts, witnesses, maxima, elapsed time and outcome. Failure output is retained.
-Document hashing and repository read-back are not additional research runs.
+Document hashing and repository read-back are not research execution.
 
 Independent semantic/computational review is **pending**; author execution
 and self-checking will not be labeled independent review. Codex adoption and
@@ -70,3 +70,24 @@ promotion-critical reproduction remain separate.
 ## Execution outcome
 
 Pending. Append actual result without changing this preregistered domain.
+
+### Completed outcome — appended after execution
+
+**Null improvement:** connected capacities remained (2,2,2,3,3); none of the
+old narrow windows contained an intersecting pair of 64-step histories.
+The fixed50 source/strip positions had minimum circular separation84.
+There were89 intersecting pairs in the full70-set, outside the tested windows.
+The initial ordinary-Python launch aborted at serialization after4480 native
+transitions because its inherited virtual address space exceeded256 MiB.
+The unchanged checker succeeded under `python -I -S -u`, retaining the same
+limits and inputs, in0.023563887 seconds. That used the one allowed correction
+rerun; total native transitions across both attempts were8960. No longer
+horizon or changed root population was executed.
+
+The [evidence receipt](evidence-receipt.md) records the exact failure/correction,
+complete flushed log, code/input/output hashes, repository-versus-archive
+availability and reproduction commands. The original raw outputs and failed
+attempt files are preserved in AGATE2-03-complete-evidence.zip attached to the
+conversation. All window conflict lists are empty; full histories suffice to
+reconstruct any of the globally observed intersections. This result supplies
+no stronger strip theorem or independent E64 coverage proof.
