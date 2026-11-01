@@ -127,3 +127,121 @@ operations. No peer, canonical, frozen /01 or unrelated file may be changed.
 
 Not executed at registration. Append the actual receipt and disposition here
 after execution; do not rewrite the registered domain or adverse outcomes.
+
+### Stage 1 executed and independently reproduced
+
+Both registered commands completed once with exit status 0, without a failed
+version, rerun, domain change or installation. The primary implementation used
+the incremental F recurrence; the independent implementation used the direct
+odd-position sum with exact powers. The independent author did not read the
+primary implementation before its execution. Both ran only the registered
+eleven count pairs and bounded algebraic cap propagation, with their internal
+30-second and 512-MiB limits. There were zero native trajectory transitions or
+enumerated roots/words.
+
+Both implementations give m<=c<=937687 in every target branch, full-first-hit
+m=c<=937063, and other proper endpoint y<=938171. No previously surviving
+branch is excluded. The earliest i=0 control remains previously excluded by
+SRNP-R4. The full-first-hit baseline has unpenalized integer cap 959978 and
+permitted-residue cap 959975, so its new cap is compared with that stronger
+existing envelope as well as the adopted global 960407 cap.
+
+| Preserved evidence | SHA-256 |
+|---|---|
+| check_root_caps.py | 287c6cbe4f747e219ff6edf88360577ee027ea5df1e9c8b6043d5a006f735143 |
+| receipt.json | 2e69d16d88108ce08d9bc526d4bf21e34de3b86b4be81bac1f32034538f423ab |
+| run.log | 5edce21d9fc4c5aa7583bc4a8eb1e2bbb2ba423efe711f8f6ca815a13e2eaaa6 |
+| verify_root_caps_independent.py | 2b4c87e9d1625cd1a3b214031518c924a1cbb8cf2c2ac1c9fab56fd9728be5fb |
+| independent-receipt.json | f6a34d1ebd6972f5a88e5e14bfe1a3bdd757e0d99de0d1a4ded98389fc407c98 |
+| independent-run.log | 92a4777a302dbcbf4fd85dbc4fbb13d4c00d48509012fe90879329692b485747 |
+
+The original registration before the "Stage 1 executed and independently
+reproduced" heading remains byte-for-byte unchanged. Its SHA-256 at execution was
+25489dba84b40f50375e3b57e4ef98db92092d9f3c199ecaf99a03adc5cde3d5.
+The original input file remains byte-for-byte unchanged.
+
+## Stage 2 preregistration — complete conservative resolution-depth comparison
+
+**Registered before any stage-2 execution.** This is a new theoretically
+specified discriminator, not an automatic expansion of the stage-1 run.
+`multiplicity-source.md` (SHA-256
+17d6886307c9c10a38e81180819fa7bf6ae05531defd9f7d6bab96d0400abb6a) proves an
+arbitrary-depth local component bound; `multiplicity-review.md` (SHA-256
+28a698f8291708aa645902ff05b9cd154b93593f306b4f9c697ea4dfa9c38f87) independently
+accepts its exact source. The uniform width uses the OLD adopted cap, so
+stage-1 cap values are comparisons, not feedback premises.
+
+### Domain, predicates and exact formulas
+
+Keep exactly the eleven count pairs and all endpoint/gap/residue equations
+of stage 1. Add exactly depths b=1,...,21 to compare their analytically proved
+capacity bounds. There are 231 count-depth evaluations. No new count row,
+root, parity word, native path, observation horizon search or cap feedback
+is included. For b>=21 the reviewed formulas are nonincreasing, so the
+finite depth set covers the maximum over every positive integer b within
+this conservative common-interval model.
+
+Read the unchanged `inputs.json` and the new `capacity-inputs.json`. Put
+
+    W = 1929371,
+    K_b = ceil(W/2^b),
+    T_b = K_b - floor(K_b/3).
+
+For each proper count pair evaluate the exact integer lower bound
+
+    R_b = max(0, ceil((N-b-1-(b+1)*T_b)/(b+2))),
+    R = max_{b=1,...,21} R_b,
+    L = R/12.
+
+For the full-first-hit pair use only its separately licensed stronger premise:
+
+    R_b_full = max(2, ceil((N-1-(b+1)*T_b)/(b+2))),
+    R_full = max_{b=1,...,21} R_b_full,
+    L_full = R_full/12 + 1/24.
+
+Record every exact score, its ceiling/clipping, all maximizing depths, and
+the depth-21 equality with the corresponding stage-1 slot bound. Inserting
+R in L prices the SAME defect once: no sums across depths or with stage-1
+defects are allowed. For both proper and full branches use exactly the
+same strict numerator bounds, four-unit lower gap, old caps, canonical
+orientation, residue rounding and at-most-four algebraic propagation rounds
+as in stage 1. Retain the original independent first-hit power checks.
+
+The primary may reuse unchanged, hash-pinned stage-1 helper definitions and
+generate the stage-1 and stage-2 scalar caps from one shared F recurrence.
+It must not call the stage-1 script's main function or overwrite its receipt.
+The independently authored stage-2 program may reuse its own stage-1 exact
+arithmetic helpers, while preserving independent implementation of the new
+depth formula and its final caps. It may not read/copy the primary stage-2
+implementation before execution. Record both the new program hash and any
+helper-program hash used. No source code may be changed during execution.
+
+### Commands, limits, adverse outcomes and preservation
+
+Run once per implementation from this same owned evidence directory:
+
+```sh
+timeout 30s python -u check_capacity_depths.py > capacity-run.log 2>&1
+timeout 30s python -u verify_capacity_depths_independent.py > capacity-independent-run.log 2>&1
+```
+
+Each program enforces 512 MiB address space and a 30-second alarm internally.
+Only exact standard-library integer/Fraction arithmetic is used. Primary
+output is `capacity-receipt.json`; independent output is
+`capacity-independent-receipt.json`. Both logs print compact count-depth
+winners and complete final branch caps, and receipts retain all 231 scores.
+The saved stage-1 evidence remains unchanged. No automatic retry or widening
+is authorized; a fault requires preserved failing evidence and an appended
+unchanged-domain correction before any rerun.
+
+Adverse/null outcomes are explicit: any failed count, dominance, bracket,
+resource or independent-agreement check stops the affected calculation;
+no improvement means a recorded null; unchanged live branches remain live;
+a purported exclusion requires a separate scope review. The deeper issue
+of actual compatible representatives is not decided by a capacity ceiling.
+Completing this finite depth comparison does not license an address/root
+census or an inference that the ceiling is attained.
+
+Preserve both programs, any imported helper source, both unchanged/new input
+files, all receipts/logs, mathematical source/review hashes and actual
+execution disposition. Stage 2 is unexecuted at this registration.
