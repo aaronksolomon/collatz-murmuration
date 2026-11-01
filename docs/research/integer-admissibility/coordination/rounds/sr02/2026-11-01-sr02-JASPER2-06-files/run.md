@@ -30,3 +30,11 @@ PASS means the producer's declared checks agree with those twelve observed paths
 ## Outcome
 
 Pending initial execution.
+
+## Outcome 1 — twelve fixed controls PASS
+
+Executed exactly once after preregistration, under Python3.13.5. Generated1432 native transitions across the twelve stated starts. All12 reached a first repeated state within the declared limits; zero censored, zero exact returns to their starts. The three near-cycle controls have all-time error1; the three dyadic lifts have exact all-time errorX/2 at time1. The six Mersenne outcomes are recorded without extrapolation. Elapsed0.004434 seconds, no change to inputs or limits and no retry on alternative starts.
+
+The [executed source](verify_closest.py) has SHA256 **02d1e32732dbb5b38ebd11d1ad0b4f67e115d7e421aad28e4cd295d4b3da81bf** and verified Git blob **0a40ac5babf538ce50364693006fa39bb7ad55e2**. The [encoded original receipt](fixed-controls.json.gz.b64) has verified Git blob **bc386fe2bef1fc96b35716e3cc4e678ef76a278f** and decodes exactly to the executed closest-receipt.json, SHA256 **97e45076bf76aee0da2abb2235c3849aa529f638ecff424d73583ce488b7e64f**. Canonical payload SHA256 **b81091fedbf257acc72ba81d772ade4c0a97ff6f5e75a0c0ba936dbf4ddaf52a**.
+
+[Evidence and exact outcome table](evidence.md) documents decoding, byte hashes and two superseded unverified publication serializations; those were transfer errors, not scientific reruns. Full original paths.jsonl and stdout run.log remain unchanged and are supplied with code/receipt in the conversation attachment **JASPER2_06_complete_evidence.zip** (SHA256 **9d682e6d786bbba94b0416bfbab037ee79946d9297d127c536ec02c5c7bb7e6f**), rather than being duplicated as raw GitHub files. The repository receipt pins every trace; the checker regenerates the prescribed paths. No independent numerical replay or additional research execution is claimed.
