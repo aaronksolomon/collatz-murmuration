@@ -1,0 +1,148 @@
+{
+  "case_label_mapping": [
+    {
+      "independent": "balanced_A5_least",
+      "primary": "balanced-A5-least"
+    },
+    {
+      "independent": "balanced_A5_base",
+      "primary": "balanced-A5-base"
+    },
+    {
+      "independent": "balanced_A5_tall",
+      "primary": "balanced-A5-tall"
+    },
+    {
+      "independent": "balanced_A41_least",
+      "primary": "balanced-A41-least"
+    },
+    {
+      "independent": "balanced_A41_base",
+      "primary": "balanced-A41-base"
+    },
+    {
+      "independent": "balanced_A41_tall",
+      "primary": "balanced-A41-tall"
+    },
+    {
+      "independent": "balanced_A306_least",
+      "primary": "balanced-A306-least"
+    },
+    {
+      "independent": "balanced_A306_base",
+      "primary": "balanced-A306-base"
+    },
+    {
+      "independent": "balanced_A306_tall",
+      "primary": "balanced-A306-tall"
+    },
+    {
+      "independent": "balanced_A665_least",
+      "primary": "balanced-A665-least"
+    },
+    {
+      "independent": "balanced_A665_base",
+      "primary": "balanced-A665-base"
+    },
+    {
+      "independent": "balanced_A665_tall",
+      "primary": "balanced-A665-tall"
+    },
+    {
+      "independent": "calibration_X7",
+      "primary": "calibration-X7"
+    },
+    {
+      "independent": "calibration_X4614",
+      "primary": "calibration-X4614"
+    },
+    {
+      "independent": "power_a2",
+      "primary": "power-target-a2"
+    },
+    {
+      "independent": "power_a5",
+      "primary": "power-target-a5"
+    }
+  ],
+  "comparison_source_sha256": "990eca2da3b07f0cf041c248ceb89ac8119e84a20e00078763460481fe83d2e5",
+  "counts": {
+    "balanced_check_fields": 56,
+    "balanced_construction": 96,
+    "case_counts": 2,
+    "case_exact_fields": 272,
+    "case_repeat_presence": 16,
+    "display_Q_tolerance_only": 60,
+    "frozen_full_array_file_hashes": 16,
+    "frozen_independent_file_hashes": 4,
+    "global_scalar": 3,
+    "lossless_trace_fields": 64,
+    "nonnull_named_points": 60,
+    "point_exact_fields": 1260,
+    "point_presence": 64,
+    "power_check_fields": 2,
+    "power_construction": 12,
+    "repeat_exact_fields": 60,
+    "trace_report_consistency": 48
+  },
+  "display_tolerance_is_not_a_proof_input": true,
+  "extra_independent_terminal_points_have_no_primary_counterpart": true,
+  "frozen_manifest_sha256": "f736d3e9c9b4cf5e0d2215e313c1449f098aa97e59dc62c59ddcf4a6e2d2f352",
+  "independent_files_frozen_before_primary_inspection": {
+    "independent-report.json": "7169157642c42213ef0402a807fc01be85d4c64d2369b4e2d9a746ca3e4834d6",
+    "independent-run.log": "6a12f9519f2bcecd5624a9ef05336d37b30394e2103a26b29010018ff3b0e7e6",
+    "independent-traces.json": "e4ae081a5270b31c971c59d0e98973c492c6273662866ecc25c0add388b9af74",
+    "verify_closest.py": "f73633d30679f3bddf4ed1c116dddc0c5191b3ec3f4bfbd87cb16354713d9558"
+  },
+  "maximum_display_Q_difference": 0.0,
+  "mismatches": [
+    {
+      "category": "balanced_check_fields",
+      "field": "balanced-A5-base.Delta_source_present",
+      "independent": false,
+      "primary": true
+    },
+    {
+      "category": "balanced_check_fields",
+      "field": "balanced-A5-tall.Delta_source_present",
+      "independent": false,
+      "primary": true
+    },
+    {
+      "category": "balanced_check_fields",
+      "field": "balanced-A41-base.Delta_source_present",
+      "independent": false,
+      "primary": true
+    },
+    {
+      "category": "balanced_check_fields",
+      "field": "balanced-A41-tall.Delta_source_present",
+      "independent": false,
+      "primary": true
+    },
+    {
+      "category": "balanced_check_fields",
+      "field": "balanced-A306-base.Delta_source_present",
+      "independent": false,
+      "primary": true
+    },
+    {
+      "category": "balanced_check_fields",
+      "field": "balanced-A306-tall.Delta_source_present",
+      "independent": false,
+      "primary": true
+    }
+  ],
+  "native_updates_executed_by_comparison": 0,
+  "nonshared_thresholds_not_compared": {
+    "independent_only": "Q>=2/3",
+    "primary_only": "Q>=1/4"
+  },
+  "primary_files": {
+    "probe-report.json": "c9b2e6f2767ba5ed0a9ad433ce0b0a1976bbc0944388f33922bdfb70322b3125",
+    "probe-run.log": "87a67e3f7ad4656c35f4b830f7fea38bda39dea679f27e21cc954632021fbae3",
+    "probe-traces.json": "d1887656afa0379b9a8b1d27cbed3fc21e9cf61d0be0c1ecd45356e2fdfc0c32"
+  },
+  "scope": "Saved evidence only; no trajectory generator imported, called, or replayed",
+  "status": "DISPUTE"
+}
