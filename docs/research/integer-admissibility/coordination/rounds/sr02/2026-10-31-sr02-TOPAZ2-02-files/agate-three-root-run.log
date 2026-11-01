@@ -1,0 +1,5 @@
+{"status": "STARTED", "native_transitions": 0}
+{"checks": {"affine_endpoint": true, "native_bits": true, "native_endpoint": true, "numerator": true, "positive_remaining_weight": true, "power": true, "reported_margin": true, "strict_positive_margin": true, "weight": true}, "m": 703, "native_transitions": 64}
+{"checks": {"affine_endpoint": true, "native_bits": true, "native_endpoint": true, "numerator": true, "positive_remaining_weight": true, "power": true, "reported_margin": true, "strict_positive_margin": true, "weight": true}, "m": 1055, "native_transitions": 128}
+{"checks": {"affine_endpoint": true, "native_bits": true, "native_endpoint": true, "numerator": true, "positive_remaining_weight": true, "power": true, "reported_margin": true, "strict_positive_margin": true, "weight": true}, "m": 1583, "native_transitions": 192}
+{"elapsed_seconds": 0.0013348570000744076, "failures": [], "native_transitions": 192, "status": "PASS"}
