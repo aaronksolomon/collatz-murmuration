@@ -1,0 +1,80 @@
+{
+  "controls": [
+    {
+      "end_bit_length": 10472,
+      "endpoint_strictly_less_than_start": true,
+      "exponential_correction_fraction_sha256": "fe99428cdf0016c1fde02eb3acd2deb5c1a68e85bab42f20f84fe5433473b29a",
+      "exponential_correction_strictly_between_zero_and_2^-10456": true,
+      "first_disagreement_index": 10465,
+      "height_exceeds_target_cap": true,
+      "kind": "connected_periodic_residue_shadow",
+      "maximum_state_bit_length": 11507,
+      "native_updates": 10466,
+      "observation_modulus": 34560,
+      "odd_count_in_prescribed_steps": 6597,
+      "periodic_residue_checks": 10457,
+      "prescribed_steps": 10456,
+      "start_bit_length": 10472,
+      "start_end_sha256": "81adeaa9e3e5672f5ab8182df878852901a9f967d1d9fa5d12e82c7e9a60cdb2",
+      "state_stream_sha256": "00376fdc2750317d46fd7d0b2acdc42aca5ff8141a6ddf064a63cf22faf5566f",
+      "turns": 1,
+      "v2_first_return_delta": 9
+    },
+    {
+      "end_bit_length": 20928,
+      "endpoint_strictly_less_than_start": true,
+      "exponential_correction_fraction_sha256": "9e24dacd8eb46438904d6236f9013da4868ee0f2a3af68b089a54a9ff8319e32",
+      "exponential_correction_strictly_between_zero_and_2^-10456": true,
+      "first_disagreement_index": 20920,
+      "height_exceeds_target_cap": true,
+      "kind": "connected_periodic_residue_shadow",
+      "maximum_state_bit_length": 21963,
+      "native_updates": 20921,
+      "observation_modulus": 34560,
+      "odd_count_in_prescribed_steps": 13194,
+      "periodic_residue_checks": 20913,
+      "prescribed_steps": 20912,
+      "start_bit_length": 20928,
+      "start_end_sha256": "a19a2aa1d3a907ac1ed9bde99338eb8f17563891c0724cefeb43d292b3aef15b",
+      "state_stream_sha256": "91159f35daa3b0723c951acb819d85a5bf7aa4318b0117332974a8009e2085f7",
+      "turns": 2,
+      "v2_first_return_delta": 10464
+    },
+    {
+      "all_proper_states_above_start": true,
+      "crt_parameter_sha256": "61264fca35b7422306b039fb0e0cdb0e0bae3588ef89c059284b256ed90b8ed9",
+      "end_bit_length": 10461,
+      "endpoint_residue_mod_12": 7,
+      "even_count": 3859,
+      "height_exceeds_target_cap": true,
+      "kind": "one_exact_odd_run_followed_by_one_exact_even_run",
+      "maximum_state_bit_length": 14320,
+      "native_updates": 10456,
+      "odd_count": 6597,
+      "relative_return_strictly_between_604/605_and_1": true,
+      "start_bit_length": 10461,
+      "start_end_sha256": "73ba77f76f424fa0d7ec4ca25344c8cbd175531eb868aa8f9e106df8c7fcbdc3",
+      "state_stream_sha256": "b93afb1e44df1ee62003fdc60a965566ec15f9d31bd82d34da6d7169956bba4a"
+    }
+  ],
+  "elapsed_seconds": 0.543429,
+  "payload_sha256": "d33a456c5a1d1e914a9c5c34e712602757e64de651acabc475d59f8e7c09c3ef",
+  "python": "3.13.5",
+  "reference": {
+    "determinant_bit_length": 10447,
+    "p_q_D_sha256": "606efcb00cd92dec44909c52e3318bcadae33a6e355f9cef4a8090dbf8bb55a1",
+    "phase_numerators_sha256": "0d4df5bad790241835b7aca534b06e968b77cf6eacc35c8e19d66c43b05d0d4e",
+    "reduced_denominator_bit_length": 10447,
+    "scalar_checks": "PASS",
+    "word_sha256": "77fe182c692b1ac2335230977da7bbaa6c3f5add027a474eb0168c47548e6837"
+  },
+  "row": {
+    "n": 10456,
+    "u": 6597,
+    "z": 3859
+  },
+  "scope": "three preregistered fixed native paths; no census",
+  "script_sha256": "d14a4212f04a141845064987a830895777cbbd215f1f069daf506859c668e6e5",
+  "status": "PASS_AUTHOR_FIXED_CONTROLS",
+  "total_native_updates": 41843
+}
