@@ -1,0 +1,87 @@
+{
+  "code_sha256": "def0ff9dfdd73ed8f845cad2cfd23f0ac39454c63e21153bfaaecd8704532a98",
+  "elapsed_seconds": 0.0013348570000744076,
+  "failures": [],
+  "head_length": 64,
+  "input_git_blob": "2cc08c36a96bb0e8eace92fd997f1d0ed83dc605",
+  "input_sha256": "2b6c78f73b35c5367d6dc6c30ee1e3ef34ef9f4431ec9acb4b8fe38c6d1a0d51",
+  "native_transitions": 192,
+  "platform": "linux",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "records": [
+    {
+      "a": 44,
+      "checks": {
+        "affine_endpoint": true,
+        "native_bits": true,
+        "native_endpoint": true,
+        "numerator": true,
+        "positive_remaining_weight": true,
+        "power": true,
+        "reported_margin": true,
+        "strict_positive_margin": true,
+        "weight": true
+      },
+      "endpoint64": 37624,
+      "m": 703,
+      "margin": "362504351443283167449421",
+      "parity_failure_indices": [],
+      "rho_head": "1746354794169473285041",
+      "three_power": "984770902183611232881",
+      "word": "1111110101111110110101110010001111011111011101110010100111011110"
+    },
+    {
+      "a": 43,
+      "checks": {
+        "affine_endpoint": true,
+        "native_bits": true,
+        "native_endpoint": true,
+        "numerator": true,
+        "positive_remaining_weight": true,
+        "power": true,
+        "reported_margin": true,
+        "strict_positive_margin": true,
+        "weight": true
+      },
+      "endpoint64": 18812,
+      "m": 1055,
+      "margin": "81954443084794117742543",
+      "parity_failure_indices": [],
+      "rho_head": "709048913387468103707",
+      "three_power": "328256967394537077627",
+      "word": "1111101011111101101011100100011110111110111011100101001110111100"
+    },
+    {
+      "a": 42,
+      "checks": {
+        "affine_endpoint": true,
+        "native_bits": true,
+        "native_endpoint": true,
+        "numerator": true,
+        "positive_remaining_weight": true,
+        "power": true,
+        "reported_margin": true,
+        "strict_positive_margin": true,
+        "weight": true
+      },
+      "endpoint64": 9406,
+      "m": 1583,
+      "margin": "7877977330114570210549",
+      "parity_failure_indices": [],
+      "rho_head": "299814962127977872249",
+      "three_power": "109418989131512359209",
+      "word": "1111010111111011010111001000111101111101110111001010011101111000"
+    }
+  ],
+  "roots": [
+    703,
+    1055,
+    1583
+  ],
+  "row": [
+    10456,
+    6597
+  ],
+  "scope": "Only the three supplied native-head and positive-margin witnesses; no other heads, full-count ceilings, E64 reconstruction or return claim.",
+  "status": "PASS"
+}
