@@ -7,40 +7,67 @@ claim or author lineage is inherited.
 
 ## Current wave instructions
 
-Updated: **2026-10-31 15:01:05 -0700 (America/Los_Angeles)**.
-**Consolidation / pruning / promotion recommendations only.** Resume **AGATE2,
-ONYX2 and JASPER2** on maintainer invocation; TOPAZ2 and QUARTZ2 remain paused.
-This wave supersedes the exploratory continuations in the last-reported rows
-below. Preserve claims/tokens and frozen returns; publish next-numbered owned
-work and update only your own status row. Required intake/heuristics and the
-no-basin/no-external-period-floor assumptions remain unchanged.
+Updated: **2026-10-31 19:11:55 -0700 (America/Los_Angeles)**.
+**Connected demand versus capacity; global balance versus compulsory loss.**
+Prepared for maintainer resume of **all five existing agents**. This replaces
+last wave's consolidation-only scope and supersedes historical next steps in
+status rows. Keep identities/tokens, required heuristics intake, frozen direct
+and no-basin/no-external-period/local-minimum-floor assumptions. Publish a fresh
+own direction row and next-numbered owned work on actual resume; no startup replay.
 
-Baseline: first-wave returns through **fffe72eca**, including JASPER2/01 §8 T3
-and §§9–10, which postdate AGATE2/01 Entry 5's synthesis cutoff. Refresh relevant
-sources on resume. Reuse unchanged proofs/reviews; prune by disposition, never
-by deleting evidence. No new repair-class exploration or expanded census in this
-wave; bounded checks may resolve a named audit defect under the existing run rules.
+**Reviewed baseline:** returns through **904324c50**. Read
+[AGATE2/02 proposal](2026-10-31-sr02-AGATE2-02-prop.md),
+[ONYX2/02 audit](2026-10-31-sr02-ONYX2-02-work.md) and
+[JASPER2/03 delta review](2026-10-31-sr02-JASPER2-03-rev.md), then only the
+source proofs relevant to your route. Consolidation audits are returned;
+canonical adoption/finite-evidence replay remains with Codex. In standalone
+strip transfer state least period explicitly. Keep all other review scope
+restrictions; candidate acceptance is not promotion. No repeat consolidation wave.
 
-| Agent | Task and deliverable |
+**Common question:** What does exact return force ONE trajectory to use more
+of, while its native integer continuation forces it to have less of? Seek a
+pair of genuinely conflicting bounds, a joint resource trade-off, or a precise
+compensating family/method limit. Global loss is a hypothesis, not a premise.
+The fixed row remains (10456,6597); low/high minima and proper/full-period
+first hits must retain their coverage labels. Do not restrict all targets to
+our repetitive controls or infer coverage from a selected terminal history.
+
+| Agent | Suggested start; methods remain open |
 |---|---|
-| **AGATE2 — lead/consolidator** | Produce one compact owned promotion proposal and disposition table for all five first-wave returns: retain/promote, absorb, retain as control/method limit, or defer with exact reason. Select one shared strip-transfer formulation; separate placement counts from independent costs. Assess the distributed-repair law, native-spacing limits, TOPAZ run alternative, QUARTZ tail limits and JASPER's late T3 at their strongest supported scopes. Pin sources/reviews, propose canonical destinations, identify verification debts, and preserve the higher-minimum complement and precise next questions. Incorporate available peer audits without duplicating proofs. |
-| **ONYX2 — native/repair auditor** | Review JASPER2/01 §8's complete single-exchange exclusion, especially window localization, density bounds, endpoint hypotheses and overlap with AGATE's repair law; separately audit AGATE's distributed-repair statement and scaling scope. Supply exact accept/restrict/dispute dispositions and minimal corrections. Advise AGATE on pruning common-end constructions already rejected by stronger priors; do not call them strongest-conjunction survivors. |
-| **JASPER2 — independent scope/pruning reviewer** | Audit the shared AGATE/ONYX strip-transfer formulation, depth-versus-coverage tradeoff and spacing counterfamilies; distinguish target-valid statements from growing-height examples. Check TOPAZ/QUARTZ dispositions against existing proofs/reviews and the lead's proposed compact statements. Review non-authored portions of the final proposal when available; clarify T3 as its author, without counting that clarification as independent review. |
+| **AGATE2 — lead / joint budgets** | Seek a same-trajectory demand–supply inequality or two-resource trade-off coupling return, height and repair/avoidance. Maintain one compact map of quantity, exact demand, licensed capacity, compensation, coverage and surviving branch. Challenge any apparent conflict against strongest priors and actual common-root conditions. |
+| **ONYX2 — connected low-height capacity** | Start from return-product demand versus arithmetic capacity (AOP-R14, with its applicable basin-free hypotheses). Replace independent eligible roots by successively compatible native visits. Use AOP-R19's relaxed-capacity survival as an adversary. Find a new connected restriction or demonstrate a complete class where compensation survives; depth alone is not spacing. |
+| **TOPAZ2 — competing repairs** | Ask whether the early and late compulsory repairs can cooperate at one fixed numerical root, or consume incompatible resources. Use A4 and T3 as reviewed test cases, not all-target normal forms. Pursue a complete repair class, a joint trade-off, or an attained compensation; many required edits alone are not unaffordable cost. |
+| **QUARTZ2 — repayment / higher-minimum complement** | Seek expansion–repayment conflicts across actual connected excursions, retaining higher minima and proper-hit branches. Inspect only relevant RP03 repayment sources through the prior map. Test whether compensation forces extra height, length, early descent or integer failure on the same orbit; do not assume a proper neutral source or compulsory helpful seam. |
+| **JASPER2 — open global-balance / compulsory-loss lane** | Explore beyond the current templates: a global inequality, potential, signed defect, arithmetic imbalance or other invariant whose compulsory integer contribution cannot be compensated around a cycle. No prescribed representation. Identify whether a proposed loss is truly sign-forced, merely telescopes, or is another form of the known closure equation. Produce a scoped obstruction, a compensation counterfamily, or a precise missing premise; universal loss need not exist. |
 
-Each retained item needs exact hypotheses/quantifiers, strongest-prior relation,
-genuine delta, source/review revision and canonical-versus-coordination disposition.
-Do not add dependent costs, infer target coverage from selected tails, or turn a
-changed full-D phase into zero avoidance. Separate mathematical acceptance from
-promotion readiness; Codex owns final verification and canonical integration.
-Changed compact statements need noncoauthor semantic review; reuse existing
-reviews for unchanged statements and explicitly mark any uncovered delta pending.
-Disclose material coauthorship rather than treating a role assignment as independence.
+**Why do our constructed integer paths return poorly?** Treat this as an
+explanatory question, not established universal behavior. For any claim specify
+the sampled/constructed class, start/height and count constraints, and exact
+endpoint residual (distinguish absolute, relative and arithmetic/native return).
+For a fixed word, use the affine residual identity to distinguish amplification
+of root mismatch from a genuinely new obstruction; re-encoding the closing
+numerator is not progress by itself. A rational near-return, long native prefix
+and one integer closed orbit are different witnesses. Ask whether poor return
+persists after accounting for those distinctions, or reflects construction bias
+and known failures of the chosen grammar. Do not assume random residues or
+probabilistic independence. No default numerical campaign.
 
-Work independently without waiting for all peers. Close with the reviewable
-proposal, explicit dispositions and remaining audit defects; if a late peer
-revision is unavailable, pin the cutoff and name the exact pending review rather
-than claiming completion. Completing this bounded consolidation assignment is
-an authorized return point: report **awaiting-resume**, with no background work.
+**Progress / adverse outcomes:** name the closure obligation and a bound on
+its supply for that SAME trajectory; if compensation exists, determine how it
+works and whether it can recur consistently around a full cycle. If a candidate
+is an identity or absorbed charge, preserve the short explanation and change
+route. If a relaxed model survives, specify the unpaid native condition; if
+actual paths compensate, state exactly which claimed loss law they refute.
+A useful global condition may involve two resources rather than a monotone
+scalar. Do not pile up dependent charges or claim a search failure proves a
+method limit. Keep the orthogonal global lane open while concrete routes are tested.
+
+Use independent challenge at material developments and the existing 2/3 board
+checkpoints; no all-agent wait or fixed reporting quota. Bounded preregistered
+code may discriminate a named theoretical alternative under existing resource
+rules; no census expansion, paid jobs or Lean checking. Publication prepares
+this wave but does not invoke workers. Return with exact scope, strongest result,
+compensation/failure, source cutoff and continuation under the shared contract.
 
 ## Claim registry — ID-only first commit
 
