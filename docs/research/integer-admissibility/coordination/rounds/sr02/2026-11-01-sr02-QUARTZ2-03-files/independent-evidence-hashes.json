@@ -1,0 +1,28 @@
+{
+  "files": {
+    "independent-report.json": "7169157642c42213ef0402a807fc01be85d4c64d2369b4e2d9a746ca3e4834d6",
+    "independent-run.log": "6a12f9519f2bcecd5624a9ef05336d37b30394e2103a26b29010018ff3b0e7e6",
+    "independent-traces.json": "e4ae081a5270b31c971c59d0e98973c492c6273662866ecc25c0add388b9af74",
+    "verify_closest.py": "f73633d30679f3bddf4ed1c116dddc0c5191b3ec3f4bfbd87cb16354713d9558"
+  },
+  "frozen_before_primary_inspection": true,
+  "full_state_arrays": {
+    "independent-full-states/balanced_A306_base.json": "961be77b7bf3efdc4139a7e472ee3669442200dba46635001d2c9bbf66f4c744",
+    "independent-full-states/balanced_A306_least.json": "fee075a4013cf2d4f64380b12e428b2fc13015784dedeb42f3bafe81e098a4e4",
+    "independent-full-states/balanced_A306_tall.json": "280354ba937386a0b9c0af23884d4e1825c252045142c07d84123e1f3f3cfd66",
+    "independent-full-states/balanced_A41_base.json": "3ccf91527dc2e1dec12134226d55658943201fbf5c406e109c6730dd83530244",
+    "independent-full-states/balanced_A41_least.json": "cd51aeea71535df87f18cf232a71d59cf777d45c37157a9ea7448271480011c4",
+    "independent-full-states/balanced_A41_tall.json": "a3554e8dd1089fb8d16ef581bcc7cdc41810aea81c94b0c4f0ec63c951b33209",
+    "independent-full-states/balanced_A5_base.json": "24bb0f0965d467752c59ba1b81e486b3e7a998bc88a6261b17fb34f97ad6d868",
+    "independent-full-states/balanced_A5_least.json": "08a535a7c3853bdfc22e78be9f3f32b097ad7731f2ee8c0fc01396d5de7efdb7",
+    "independent-full-states/balanced_A5_tall.json": "237c367511a9fe9c05f54d5bed98499bbc9fbf4ed94ac8b509472a4fb3627630",
+    "independent-full-states/balanced_A665_base.json": "70bd994011ebcfd1615631ba50b03336469ecc171a8487adf4d80cd785c4448e",
+    "independent-full-states/balanced_A665_least.json": "522643a63ebc9bbee87033455f6fc826de508630831f7029ff9bce1a2493cf7b",
+    "independent-full-states/balanced_A665_tall.json": "de51978f11c9c679e674fb19afee45a20d308dc59a8009ff90b2eacb13877d5a",
+    "independent-full-states/calibration_X4614.json": "cf6471a2d1b1e2b85c0a1cd52f3fc7ac66f1876e5e32c877df9de004ed6ed1cf",
+    "independent-full-states/calibration_X7.json": "6e0cbfd7b70089b4c0d3d9336f02e24157166b66f08e8f0f002373c03a4a2bf1",
+    "independent-full-states/power_a2.json": "50ca9bd836015e645a02a44ba2216456c72b1af917a25a5510c5285c71742a57",
+    "independent-full-states/power_a5.json": "9769e5c24ba0807a7f083bf342ebdd1d5c30926ca11507bf97ffbb0f7f1a1f21"
+  },
+  "hash_algorithm": "SHA256 of complete file bytes"
+}
