@@ -1,0 +1,172 @@
+{
+  "A_long_base_le_B_long_base": true,
+  "censoring": "None if PASS is reached; timeout or memory failure is a failed fixed run, not authority to enlarge the domain.",
+  "code_sha256": "801e6b0f1fb8d4abdd94416ae5b2f92054a75867f76fb988e030afad8144ff89",
+  "cutoff": 32,
+  "demand_E_strict_interval": {
+    "denominator": 1000000000000000000000000,
+    "lower_integer": 1651591268521132146233,
+    "upper_integer": 1651591268521132146234
+  },
+  "elapsed_seconds": 0.3923379029984062,
+  "input_sha256": "f8ea9f3903a16cbfca81b493943e4dbe738e8e9199add1dfb3b4a044d232d590",
+  "long_capacity_base": {
+    "denominator": 43046721,
+    "numerator": 43046723
+  },
+  "native_transitions_executed": 0,
+  "results": [
+    {
+      "excluded_comparison": {
+        "bits": 18714,
+        "sha256_magnitude_big_endian": "34dc54c46d53e300c95e7a559f7fce8e714caba5610bb5ad0c85d825cb1ce808",
+        "sign": "-"
+      },
+      "first_unexcluded_comparison": {
+        "bits": 18728,
+        "sha256_magnitude_big_endian": "6a04c246cf8942b0cd8dcd211f5d8587a89a038ea19db86def06000d8cd2ff8e",
+        "sign": "+"
+      },
+      "interpretation": "Necessary bound only; the first unexcluded count is not an attained native cycle or jointly feasible length allocation.",
+      "largest_excluded_short_count": 0,
+      "long_slots_at_excluded_count": 326,
+      "long_slots_at_first_unexcluded_count": 326,
+      "minimum_height": 605,
+      "necessary_short_fragments": 1
+    },
+    {
+      "excluded_comparison": {
+        "bits": 18719,
+        "sha256_magnitude_big_endian": "6113a611c6792c5fbe8057ba1bdecdf3aee61a7cd1f279e164a25ee534b09b5c",
+        "sign": "-"
+      },
+      "first_unexcluded_comparison": {
+        "bits": 18743,
+        "sha256_magnitude_big_endian": "4124b38eb4f6e4734e8416a34d48d0f735b1a28b3e7720877acab82fb75763be",
+        "sign": "+"
+      },
+      "interpretation": "Necessary bound only; the first unexcluded count is not an attained native cycle or jointly feasible length allocation.",
+      "largest_excluded_short_count": 1,
+      "long_slots_at_excluded_count": 326,
+      "long_slots_at_first_unexcluded_count": 326,
+      "minimum_height": 2111,
+      "necessary_short_fragments": 2
+    },
+    {
+      "excluded_comparison": {
+        "bits": 19306,
+        "sha256_magnitude_big_endian": "dbda2581ab83fe4bd51f9c51b53f7f41ebe8f28299787f6783eca0a2fbe75fe8",
+        "sign": "-"
+      },
+      "first_unexcluded_comparison": {
+        "bits": 19328,
+        "sha256_magnitude_big_endian": "d46998be519422510112f963c98b9b6335b9b815fee4c502890c578f9c55ac8f",
+        "sign": "+"
+      },
+      "interpretation": "Necessary bound only; the first unexcluded count is not an attained native cycle or jointly feasible length allocation.",
+      "largest_excluded_short_count": 32,
+      "long_slots_at_excluded_count": 325,
+      "long_slots_at_first_unexcluded_count": 325,
+      "minimum_height": 68059,
+      "necessary_short_fragments": 33
+    },
+    {
+      "excluded_comparison": {
+        "bits": 19625,
+        "sha256_magnitude_big_endian": "2ea32e8ae654ef01a60c5601129c1bca5f6caa89ba190c81f2eb105e14304b4f",
+        "sign": "-"
+      },
+      "first_unexcluded_comparison": {
+        "bits": 19646,
+        "sha256_magnitude_big_endian": "6c1f5a9043c7d656964293c1567ed665410f92e7415f4dec634fec923519715d",
+        "sign": "+"
+      },
+      "interpretation": "Necessary bound only; the first unexcluded count is not an attained native cycle or jointly feasible length allocation.",
+      "largest_excluded_short_count": 47,
+      "long_slots_at_excluded_count": 325,
+      "long_slots_at_first_unexcluded_count": 325,
+      "minimum_height": 100000,
+      "necessary_short_fragments": 48
+    },
+    {
+      "excluded_comparison": {
+        "bits": 23813,
+        "sha256_magnitude_big_endian": "664f98deb531053085b6cfd263b22f8a8a60f498f872c362596b7d47dadab2e9",
+        "sign": "-"
+      },
+      "first_unexcluded_comparison": {
+        "bits": 23832,
+        "sha256_magnitude_big_endian": "ae3a5e1f3d93f4770d5f9dbf71a8a911f1b6b1eac16669f974fe6d264d74fd8a",
+        "sign": "+"
+      },
+      "interpretation": "Necessary bound only; the first unexcluded count is not an attained native cycle or jointly feasible length allocation.",
+      "largest_excluded_short_count": 236,
+      "long_slots_at_excluded_count": 319,
+      "long_slots_at_first_unexcluded_count": 319,
+      "minimum_height": 500000,
+      "necessary_short_fragments": 237
+    },
+    {
+      "excluded_comparison": {
+        "bits": 28616,
+        "sha256_magnitude_big_endian": "7d436ef0896733a8b8de88f258876564c256e2a5dda95c915846d67dc77dcaeb",
+        "sign": "-"
+      },
+      "first_unexcluded_comparison": {
+        "bits": 28644,
+        "sha256_magnitude_big_endian": "54008d61b384ef7b4bd6c888804512d21c942954d174e734011eb4804b704401",
+        "sign": "+"
+      },
+      "interpretation": "Necessary bound only; the first unexcluded count is not an attained native cycle or jointly feasible length allocation.",
+      "largest_excluded_short_count": 441,
+      "long_slots_at_excluded_count": 312,
+      "long_slots_at_first_unexcluded_count": 312,
+      "minimum_height": 930707,
+      "necessary_short_fragments": 442
+    },
+    {
+      "excluded_comparison": {
+        "bits": 28643,
+        "sha256_magnitude_big_endian": "7a2068c066b28ab6383ffa7b55d125773d85679b928e0f352f9e96151c89bd11",
+        "sign": "-"
+      },
+      "first_unexcluded_comparison": {
+        "bits": 28668,
+        "sha256_magnitude_big_endian": "3456e3fe6fd32ee7f31f0bd09de4934d81940f98f3e8dc11025a8743726bafe7",
+        "sign": "+"
+      },
+      "interpretation": "Necessary bound only; the first unexcluded count is not an attained native cycle or jointly feasible length allocation.",
+      "largest_excluded_short_count": 442,
+      "long_slots_at_excluded_count": 312,
+      "long_slots_at_first_unexcluded_count": 312,
+      "minimum_height": 933143,
+      "necessary_short_fragments": 443
+    },
+    {
+      "excluded_comparison": {
+        "bits": 28964,
+        "sha256_magnitude_big_endian": "d34848760054a237a466df9231ac9d9331f46dd11abe74dd7296ddc9305961a4",
+        "sign": "-"
+      },
+      "first_unexcluded_comparison": {
+        "bits": 28990,
+        "sha256_magnitude_big_endian": "63352895c9b87ac3246d7376290ce6db0d413cb13d23825981263bf0cf1586fb",
+        "sign": "+"
+      },
+      "interpretation": "Necessary bound only; the first unexcluded count is not an attained native cycle or jointly feasible length allocation.",
+      "largest_excluded_short_count": 455,
+      "long_slots_at_excluded_count": 312,
+      "long_slots_at_first_unexcluded_count": 312,
+      "minimum_height": 960407,
+      "necessary_short_fragments": 456
+    }
+  ],
+  "row": {
+    "n": 10456,
+    "u": 6597,
+    "z": 3859
+  },
+  "scope": "Exact necessary count of A/B fragments of length less than 32 containing at least one odd source, under the stated same-cycle native correction envelope; no trajectory or word enumeration.",
+  "status": "PASS",
+  "words_enumerated": 0
+}
