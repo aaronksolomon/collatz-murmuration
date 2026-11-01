@@ -1,0 +1,2334 @@
+{
+  "all_registered_assertions_passed": true,
+  "blocks": [
+    {
+      "A": 306,
+      "F_A": {
+        "bit_length": 492,
+        "sha256": "3de84627faf6b7cbd519f08974c68b57802f891a33840cf79c2f65a322bbe875"
+      },
+      "N": 485,
+      "U_A": {
+        "denominator": {
+          "bit_length": 1,
+          "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+        },
+        "lowest_terms": true,
+        "numerator": {
+          "bit_length": 492,
+          "sha256": "4cd34a8aecf63bf692a1214894f41e4de44c044a5ea626579ae00f946283039d"
+        },
+        "positive_denominator": true
+      },
+      "block_determinant": {
+        "bit_length": 476,
+        "sha256": "46e95284e4760aadcf091977957b572ad0bcc23bd23835ef4e71fb4100b8f909"
+      },
+      "direct_sum_term_count": 306,
+      "first_hit_power_predicate_verified": true,
+      "generic_advanced_slot_lower_bound": 20,
+      "generic_full_count_is_comparison_only": false,
+      "i": 0,
+      "role": "proper",
+      "selected_defect_floor": {
+        "denominator": 3,
+        "numerator": 5,
+        "strict": true
+      },
+      "selected_full_slot_lower_bound": null,
+      "three_power": {
+        "bit_length": 485,
+        "sha256": "c21571d9885d71a023c6012a8b39fe15c9e85f09e84ac6710180bd0c17bc6e16"
+      },
+      "two_power": {
+        "bit_length": 486,
+        "sha256": "8ee66689416353558d800b734d60627881d89d181de23516f53919da199e1afb"
+      }
+    },
+    {
+      "A": 971,
+      "F_A": {
+        "bit_length": 1547,
+        "sha256": "e2f25bbc02c19a25cd4fcd548d924d68c60eb8842e5228a6bd8eaa53f4307ed3"
+      },
+      "N": 1539,
+      "U_A": {
+        "denominator": {
+          "bit_length": 3,
+          "sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+        },
+        "lowest_terms": true,
+        "numerator": {
+          "bit_length": 1549,
+          "sha256": "0f3462970e2661bdce9a13e18d33ad374200da26c9564b41ac80e70c7469458e"
+        },
+        "positive_denominator": true
+      },
+      "block_determinant": {
+        "bit_length": 1530,
+        "sha256": "971c8c3a2d8110938fbda5a1d58bf91b4bab42318add0d271417d9c8d8eaae14"
+      },
+      "direct_sum_term_count": 971,
+      "first_hit_power_predicate_verified": true,
+      "generic_advanced_slot_lower_bound": 65,
+      "generic_full_count_is_comparison_only": false,
+      "i": 1,
+      "role": "proper",
+      "selected_defect_floor": {
+        "denominator": 12,
+        "numerator": 65,
+        "strict": true
+      },
+      "selected_full_slot_lower_bound": null,
+      "three_power": {
+        "bit_length": 1539,
+        "sha256": "1ef747ca0705ad278119bfc2dddcb9e59567f8a0b846bf3509be7c1ff35199b1"
+      },
+      "two_power": {
+        "bit_length": 1540,
+        "sha256": "885c426494aeb3901dc1f61c0794cdbe0f746515faa260de0af5f2a1d00dafe9"
+      }
+    },
+    {
+      "A": 1636,
+      "F_A": {
+        "bit_length": 2602,
+        "sha256": "12f1172edbd62b8f3c506cfeed78dbe94a504102012b57c1489e5b810ec2ebb9"
+      },
+      "N": 2593,
+      "U_A": {
+        "denominator": {
+          "bit_length": 3,
+          "sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+        },
+        "lowest_terms": true,
+        "numerator": {
+          "bit_length": 2604,
+          "sha256": "8622b48445f1767ea33cf40176a01030231a3b945bc6c7d988a3ab80d4322330"
+        },
+        "positive_denominator": true
+      },
+      "block_determinant": {
+        "bit_length": 2583,
+        "sha256": "c3e6fc2961a8d7d949a42d9ffbdbc1d0f33182ace9945a1d841053ff9fd8acd8"
+      },
+      "direct_sum_term_count": 1636,
+      "first_hit_power_predicate_verified": true,
+      "generic_advanced_slot_lower_bound": 111,
+      "generic_full_count_is_comparison_only": false,
+      "i": 2,
+      "role": "proper",
+      "selected_defect_floor": {
+        "denominator": 4,
+        "numerator": 37,
+        "strict": true
+      },
+      "selected_full_slot_lower_bound": null,
+      "three_power": {
+        "bit_length": 2593,
+        "sha256": "ceb25db5c970e7fa1a2dc7d891589dfca5b104b15f158ec7b5ce57a91d321261"
+      },
+      "two_power": {
+        "bit_length": 2594,
+        "sha256": "2d729ef6e69b3b97a12a4ac53191c9367e34b9f796f0f6a4e259fb89657136a2"
+      }
+    },
+    {
+      "A": 2301,
+      "F_A": {
+        "bit_length": 3657,
+        "sha256": "1de47b5caec25e3f279e5ff6354acb546fddabf913781811e248cb7e4cdc6cad"
+      },
+      "N": 3647,
+      "U_A": {
+        "denominator": {
+          "bit_length": 3,
+          "sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+        },
+        "lowest_terms": true,
+        "numerator": {
+          "bit_length": 3659,
+          "sha256": "0676557b2e255fd99bf3befc1461d7a99649706f775088fbbb20aa65bc8221ba"
+        },
+        "positive_denominator": true
+      },
+      "block_determinant": {
+        "bit_length": 3637,
+        "sha256": "d04b26d69589add9e30867b8854bd9ffd2bd27e82823bb2325d55f01b3dd0238"
+      },
+      "direct_sum_term_count": 2301,
+      "first_hit_power_predicate_verified": true,
+      "generic_advanced_slot_lower_bound": 157,
+      "generic_full_count_is_comparison_only": false,
+      "i": 3,
+      "role": "proper",
+      "selected_defect_floor": {
+        "denominator": 12,
+        "numerator": 157,
+        "strict": true
+      },
+      "selected_full_slot_lower_bound": null,
+      "three_power": {
+        "bit_length": 3647,
+        "sha256": "dd8b4cb32455e18c5e60360d9b61074d54bebc584f184ff022bdd331db440ceb"
+      },
+      "two_power": {
+        "bit_length": 3648,
+        "sha256": "b63ac41afd829d934c74f116928da2673f80def520ced7d8d9754f0ddf82036e"
+      }
+    },
+    {
+      "A": 2966,
+      "F_A": {
+        "bit_length": 4711,
+        "sha256": "8e71e5e8b9f3cf6ce046c169875c980ba66df565d5b7a3d85287c7ebd1d0526e"
+      },
+      "N": 4701,
+      "U_A": {
+        "denominator": {
+          "bit_length": 3,
+          "sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+        },
+        "lowest_terms": true,
+        "numerator": {
+          "bit_length": 4713,
+          "sha256": "55cfcc8a932da9146633e93d8af990c35ad3394ce076425028e2414ae499d758"
+        },
+        "positive_denominator": true
+      },
+      "block_determinant": {
+        "bit_length": 4691,
+        "sha256": "4acd5fa9037375d7e472ff18e31ea757c211cb8f7eaa7ec3f5bd84121fca3a00"
+      },
+      "direct_sum_term_count": 2966,
+      "first_hit_power_predicate_verified": true,
+      "generic_advanced_slot_lower_bound": 203,
+      "generic_full_count_is_comparison_only": false,
+      "i": 4,
+      "role": "proper",
+      "selected_defect_floor": {
+        "denominator": 12,
+        "numerator": 203,
+        "strict": true
+      },
+      "selected_full_slot_lower_bound": null,
+      "three_power": {
+        "bit_length": 4701,
+        "sha256": "900dc8b58328240f6d58e6d1740ff778d8bc7b48d6016521cafc498573c6ae98"
+      },
+      "two_power": {
+        "bit_length": 4702,
+        "sha256": "04f26a874d1881618d8c848aebc53f2d9559abdf68b2c5b096df023b24cca8fd"
+      }
+    },
+    {
+      "A": 3631,
+      "F_A": {
+        "bit_length": 5765,
+        "sha256": "718096d881cf0003d60b4776bdf3cae38871ec3cb47bf2b7d917c85d3b2318ca"
+      },
+      "N": 5755,
+      "U_A": {
+        "denominator": {
+          "bit_length": 3,
+          "sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+        },
+        "lowest_terms": true,
+        "numerator": {
+          "bit_length": 5767,
+          "sha256": "611ba2a683329376f598763fafc3b17524595285da770e04e9e4a64889e26eec"
+        },
+        "positive_denominator": true
+      },
+      "block_determinant": {
+        "bit_length": 5745,
+        "sha256": "632457f6a6ed2f01387ed83f8d77a8583b0461fa811b1a5821987671ec594388"
+      },
+      "direct_sum_term_count": 3631,
+      "first_hit_power_predicate_verified": true,
+      "generic_advanced_slot_lower_bound": 249,
+      "generic_full_count_is_comparison_only": false,
+      "i": 5,
+      "role": "proper",
+      "selected_defect_floor": {
+        "denominator": 4,
+        "numerator": 83,
+        "strict": true
+      },
+      "selected_full_slot_lower_bound": null,
+      "three_power": {
+        "bit_length": 5755,
+        "sha256": "2c92dbe54e7658b748ee72e61aa66646a2dc16acc21703f910e2c76d1133b224"
+      },
+      "two_power": {
+        "bit_length": 5756,
+        "sha256": "9070f3339309c06ed01ab8ed6e2f131e3a26d57a040dcbffff09851377e1318e"
+      }
+    },
+    {
+      "A": 4296,
+      "F_A": {
+        "bit_length": 6820,
+        "sha256": "98875d64f79d525cdbd9e38b89a68259f4af32f1fc269ce7322acc7c8e4daf92"
+      },
+      "N": 6809,
+      "U_A": {
+        "denominator": {
+          "bit_length": 3,
+          "sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+        },
+        "lowest_terms": true,
+        "numerator": {
+          "bit_length": 6821,
+          "sha256": "5bdb3b270088f1aa2e0a8959d93df91a2bd5c40fd70eeedcb74b5264c3a6f51c"
+        },
+        "positive_denominator": true
+      },
+      "block_determinant": {
+        "bit_length": 6799,
+        "sha256": "652bb5788d777b919ee7cb2ce6b4d88a53646c82b4620d80cd6554c4799a3bd3"
+      },
+      "direct_sum_term_count": 4296,
+      "first_hit_power_predicate_verified": true,
+      "generic_advanced_slot_lower_bound": 295,
+      "generic_full_count_is_comparison_only": false,
+      "i": 6,
+      "role": "proper",
+      "selected_defect_floor": {
+        "denominator": 12,
+        "numerator": 295,
+        "strict": true
+      },
+      "selected_full_slot_lower_bound": null,
+      "three_power": {
+        "bit_length": 6809,
+        "sha256": "fd7fe735ee5c91b4ebeaa0fcdb9ecc5c89feaea7fde69a0a1bae5e845ac1cb7c"
+      },
+      "two_power": {
+        "bit_length": 6810,
+        "sha256": "1bd184d4d73aeff59c12ef64933d714924816c64c215eed96705240a57798de8"
+      }
+    },
+    {
+      "A": 4961,
+      "F_A": {
+        "bit_length": 7874,
+        "sha256": "aef02ac225155a29dcd20a493a24ea25eedfb141ca99580ca06b11dc36fb48df"
+      },
+      "N": 7863,
+      "U_A": {
+        "denominator": {
+          "bit_length": 1,
+          "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+        },
+        "lowest_terms": true,
+        "numerator": {
+          "bit_length": 7874,
+          "sha256": "445336904829d6ec18323eb8b701dfa73f66d6e85718fb0ca3941c9e30345d8c"
+        },
+        "positive_denominator": true
+      },
+      "block_determinant": {
+        "bit_length": 7853,
+        "sha256": "7525993243f9d1c2ddd52af765042fd65b24bf5b699740e337085a3773779b0a"
+      },
+      "direct_sum_term_count": 4961,
+      "first_hit_power_predicate_verified": true,
+      "generic_advanced_slot_lower_bound": 340,
+      "generic_full_count_is_comparison_only": false,
+      "i": 7,
+      "role": "proper",
+      "selected_defect_floor": {
+        "denominator": 3,
+        "numerator": 85,
+        "strict": true
+      },
+      "selected_full_slot_lower_bound": null,
+      "three_power": {
+        "bit_length": 7863,
+        "sha256": "96a9be437028c8e0c8ba9e84789473917cdaa8a93b3926e5512b412a25060c2c"
+      },
+      "two_power": {
+        "bit_length": 7864,
+        "sha256": "c966bc1cc6b2f611380b00888760ec2a462a1f483387e4ce259486fbb4384d22"
+      }
+    },
+    {
+      "A": 5626,
+      "F_A": {
+        "bit_length": 8928,
+        "sha256": "bed81f6c44b6098dc6af4a53c1494d34ecbea05dd97d8a8e67821b5375e2c5a1"
+      },
+      "N": 8917,
+      "U_A": {
+        "denominator": {
+          "bit_length": 2,
+          "sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+        },
+        "lowest_terms": true,
+        "numerator": {
+          "bit_length": 8929,
+          "sha256": "c414861355f3080f85453f82a6ff0307afd23443593427a5c09540014ad46773"
+        },
+        "positive_denominator": true
+      },
+      "block_determinant": {
+        "bit_length": 8907,
+        "sha256": "8388dd5d27a032514fa950071744045406ed478b56933fdb409c16e668694364"
+      },
+      "direct_sum_term_count": 5626,
+      "first_hit_power_predicate_verified": true,
+      "generic_advanced_slot_lower_bound": 386,
+      "generic_full_count_is_comparison_only": false,
+      "i": 8,
+      "role": "proper",
+      "selected_defect_floor": {
+        "denominator": 6,
+        "numerator": 193,
+        "strict": true
+      },
+      "selected_full_slot_lower_bound": null,
+      "three_power": {
+        "bit_length": 8917,
+        "sha256": "4b3a7542829e7dd5211d9b27e18461106bdd57b8ea842e33c84c81309262545a"
+      },
+      "two_power": {
+        "bit_length": 8918,
+        "sha256": "83a6fb67fd82f2d3c2cd94e505aa8dc054dc0a84fc824252e28b71449eabf633"
+      }
+    },
+    {
+      "A": 6291,
+      "F_A": {
+        "bit_length": 9982,
+        "sha256": "b02902bf32712349bc8c1e4c1a338042026352cf500c25e50d718902159618e8"
+      },
+      "N": 9971,
+      "U_A": {
+        "denominator": {
+          "bit_length": 1,
+          "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+        },
+        "lowest_terms": true,
+        "numerator": {
+          "bit_length": 9982,
+          "sha256": "c08b5c9a2edcab662b69d3d237430b5b9913241a80bb5627892797a192ce45ad"
+        },
+        "positive_denominator": true
+      },
+      "block_determinant": {
+        "bit_length": 9961,
+        "sha256": "1d989f30f7b83b2dd97c4d43dec04292bd60087b55fcb21af1593d31241b31b1"
+      },
+      "direct_sum_term_count": 6291,
+      "first_hit_power_predicate_verified": true,
+      "generic_advanced_slot_lower_bound": 432,
+      "generic_full_count_is_comparison_only": false,
+      "i": 9,
+      "role": "proper",
+      "selected_defect_floor": {
+        "denominator": 1,
+        "numerator": 36,
+        "strict": true
+      },
+      "selected_full_slot_lower_bound": null,
+      "three_power": {
+        "bit_length": 9971,
+        "sha256": "7750bce690cc373147cbccd6015cbccc7ba570f9907789ae130e79a17eb5b640"
+      },
+      "two_power": {
+        "bit_length": 9972,
+        "sha256": "288d01a47047e85e6085360504f1b3ba8eda7cf6875f29a5f061834016b8ebd8"
+      }
+    },
+    {
+      "A": 6597,
+      "F_A": {
+        "bit_length": 10467,
+        "sha256": "a853aa0ab6a7b6b8daae81c08f662ea0c2164fb0e3618321915a58698960581c"
+      },
+      "N": 10456,
+      "U_A": {
+        "denominator": {
+          "bit_length": 4,
+          "sha256": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3"
+        },
+        "lowest_terms": true,
+        "numerator": {
+          "bit_length": 10470,
+          "sha256": "3d88df7af50280122b46a5dae991d24b878051c7738584a927407cd9b72e4787"
+        },
+        "positive_denominator": true
+      },
+      "block_determinant": {
+        "bit_length": 10447,
+        "sha256": "ba0c08aedf7ae3baa078f4e222c5f3bb141ce98663e48563eacb30077e316ebb"
+      },
+      "direct_sum_term_count": 6597,
+      "first_hit_power_predicate_verified": true,
+      "generic_advanced_slot_lower_bound": 453,
+      "generic_full_count_is_comparison_only": true,
+      "i": null,
+      "role": "full_first_hit",
+      "selected_defect_floor": {
+        "denominator": 8,
+        "numerator": 303,
+        "strict": true
+      },
+      "selected_full_slot_lower_bound": 454,
+      "three_power": {
+        "bit_length": 10456,
+        "sha256": "b69eb690e0f54518cce01fd863f56efb1078ae0ae6b94ba4cccd55392ecee5c8"
+      },
+      "two_power": {
+        "bit_length": 10457,
+        "sha256": "f8e8f4b1dc1558b27c335dcc77887635ed76140fe5664ecc98b21bb0faa340c8"
+      }
+    }
+  ],
+  "comparison_envelopes_are_nonstrict": true,
+  "elapsed_cpu_seconds": 0.072801,
+  "elapsed_wall_seconds": 0.075851,
+  "full_first_hit": {
+    "A": 6597,
+    "N": 10456,
+    "final_caps": {
+      "c": 937063,
+      "m": 937063
+    },
+    "improvement_vs_old_global_cap": 23344,
+    "improvement_vs_own_unpenalized_residue_cap": 22912,
+    "new_component": {
+      "bound_is_integer": false,
+      "exact_rational": {
+        "denominator": {
+          "bit_length": 10450,
+          "sha256": "2eab100d066c5175e6a3f879d43782ef2fee78b77ccde9e10b10fc0d8ae8f375"
+        },
+        "lowest_terms": true,
+        "numerator": {
+          "bit_length": 10470,
+          "sha256": "3d88df7af50280122b46a5dae991d24b878051c7738584a927407cd9b72e4787"
+        },
+        "positive_denominator": true
+      },
+      "expression": "U_full / D_full",
+      "integer_bracket_verified": true,
+      "integer_cap": 937065,
+      "relation": "<",
+      "residue_cap": 937063,
+      "residue_maximality_verified": true
+    },
+    "unpenalized_comparison": {
+      "bound_is_integer": false,
+      "exact_rational": {
+        "denominator": {
+          "bit_length": 10447,
+          "sha256": "ba0c08aedf7ae3baa078f4e222c5f3bb141ce98663e48563eacb30077e316ebb"
+        },
+        "lowest_terms": true,
+        "numerator": {
+          "bit_length": 10467,
+          "sha256": "a853aa0ab6a7b6b8daae81c08f662ea0c2164fb0e3618321915a58698960581c"
+        },
+        "positive_denominator": true
+      },
+      "expression": "F_full / D_full",
+      "integer_bracket_verified": true,
+      "integer_cap": 959978,
+      "relation": "<=",
+      "residue_cap": 959975,
+      "residue_maximality_verified": true
+    }
+  },
+  "global_cover": {
+    "attainment_or_cycle_exclusion_claimed": false,
+    "canonical_cap": 937687,
+    "canonical_improvement": 22720,
+    "covered_cases": [
+      "full_first_hit",
+      "proper_i=1",
+      "proper_i=2",
+      "proper_i=3",
+      "proper_i=4",
+      "proper_i=5",
+      "proper_i=6",
+      "proper_i=7",
+      "proper_i=8",
+      "proper_i=9"
+    ],
+    "excluded_control_omitted": "proper_i=0, already excluded by SRNP-R4",
+    "minimum_cap": 937687,
+    "old_global_cap": 960407,
+    "other_proper_endpoint_cap": 938171
+  },
+  "input_sha256": "274cab4c36a238dc75ab2a0cd096b8bf57381fa82932a003b68c63f5dbfe2c4d",
+  "inputs": {
+    "alarm_seconds": 30,
+    "allowed_residues_mod_12": [
+      7,
+      11
+    ],
+    "claim_token": "QUARTZ2-63ce17aa-9aea-4043-875c-b711467f2523",
+    "defect_count_divisor": 23,
+    "defect_count_offset": 44,
+    "defect_slot_denominator": 12,
+    "full": {
+      "A": 6597,
+      "N": 10456,
+      "defect_denominator": 8,
+      "defect_numerator": 303
+    },
+    "maximum_gap": 980,
+    "maximum_propagation_rounds": 4,
+    "memory_limit_bytes": 536870912,
+    "minimum_gap": 4,
+    "old_canonical_cap": 960407,
+    "old_minimum_cap": 960407,
+    "old_other_endpoint_cap": 961387,
+    "owner": "QUARTZ2",
+    "proper": [
+      {
+        "A": 306,
+        "N": 485,
+        "i": 0
+      },
+      {
+        "A": 971,
+        "N": 1539,
+        "i": 1
+      },
+      {
+        "A": 1636,
+        "N": 2593,
+        "i": 2
+      },
+      {
+        "A": 2301,
+        "N": 3647,
+        "i": 3
+      },
+      {
+        "A": 2966,
+        "N": 4701,
+        "i": 4
+      },
+      {
+        "A": 3631,
+        "N": 5755,
+        "i": 5
+      },
+      {
+        "A": 4296,
+        "N": 6809,
+        "i": 6
+      },
+      {
+        "A": 4961,
+        "N": 7863,
+        "i": 7
+      },
+      {
+        "A": 5626,
+        "N": 8917,
+        "i": 8
+      },
+      {
+        "A": 6291,
+        "N": 9971,
+        "i": 9
+      }
+    ],
+    "schema": "quartz2-first-hit-root-caps-v1"
+  },
+  "integer_hash_encoding": "SHA256 of exact signed ASCII base-10 integer",
+  "maximum_resident_set_kib": 17536,
+  "method": "direct weighted sum for each of exactly eleven fixed F_A values",
+  "native_iterations": 0,
+  "nonstrict_comparison_brackets_checked": 21,
+  "parity_word_enumerations": 0,
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.39",
+  "primary_implementation_read_or_imported": false,
+  "propagation_method": "simultaneous monotone m/y updates with residue rounding, stop at equality, at most four rounds",
+  "proper_branches": [
+    {
+      "A": 306,
+      "N": 485,
+      "canonical_variable": "y",
+      "comparisons": {
+        "unpenalized_paired_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10447,
+              "sha256": "ba0c08aedf7ae3baa078f4e222c5f3bb141ce98663e48563eacb30077e316ebb"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10467,
+              "sha256": "54e2dd4428818912abfcbd8d8f634887880615e2f91348cb6c23cfcdea35c200"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^B F_A + 2^N F_B) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 960988,
+          "relation": "<=",
+          "residue_cap": 960983,
+          "residue_maximality_verified": true
+        },
+        "unpenalized_paired_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10447,
+              "sha256": "ba0c08aedf7ae3baa078f4e222c5f3bb141ce98663e48563eacb30077e316ebb"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10467,
+              "sha256": "45d69c8dab78de2c115e7a8f9dad52baab24fc6608d0f0b9ec3603556848b6b9"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^A F_B + 2^M F_A) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 960079,
+          "relation": "<=",
+          "residue_cap": 960079,
+          "residue_maximality_verified": true
+        }
+      },
+      "complement": 9,
+      "complement_A": 6291,
+      "complement_N": 9971,
+      "components": {
+        "gap_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 476,
+              "sha256": "46e95284e4760aadcf091977957b572ad0bcc23bd23835ef4e71fb4100b8f909"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 492,
+              "sha256": "7c69988241ed084d959e53dcf71b4bc698f200e7ca19a2ea80186d0e1f2c69a7"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(U_P - 4*2^N) / D_P",
+          "integer_bracket_verified": true,
+          "integer_cap": 66513,
+          "relation": "<",
+          "residue_cap": 66511,
+          "residue_maximality_verified": true
+        },
+        "gap_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 476,
+              "sha256": "46e95284e4760aadcf091977957b572ad0bcc23bd23835ef4e71fb4100b8f909"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 492,
+              "sha256": "8d7153126d87e5441caabefea31acf91430617322fb467d7899215aacc5365d7"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(U_P - 4*3^A) / D_P",
+          "integer_bracket_verified": true,
+          "integer_cap": 66517,
+          "relation": "<",
+          "residue_cap": 66515,
+          "residue_maximality_verified": true
+        },
+        "paired_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10447,
+              "sha256": "ba0c08aedf7ae3baa078f4e222c5f3bb141ce98663e48563eacb30077e316ebb"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10467,
+              "sha256": "57be829e6f688dfef10ed86458f727889a7d028e28617f9b9ab3ff0d922679d8"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^B U_P + 2^N U_S) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 938178,
+          "relation": "<",
+          "residue_cap": 938171,
+          "residue_maximality_verified": true
+        },
+        "paired_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10447,
+              "sha256": "ba0c08aedf7ae3baa078f4e222c5f3bb141ce98663e48563eacb30077e316ebb"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10467,
+              "sha256": "fa8b93ba9eba3e7094d01f30542d9eb94397e0f91e302f64f40ed3c95916eaef"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^A U_S + 2^M U_P) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 937291,
+          "relation": "<",
+          "residue_cap": 937291,
+          "residue_maximality_verified": true
+        }
+      },
+      "control_status": "already_excluded_by_SRNP_R4_comparison_only",
+      "final_caps": {
+        "c": 66515,
+        "m": 66511,
+        "y": 66515
+      },
+      "generic_advanced_slot_lower_bound": 20,
+      "i": 0,
+      "propagation": {
+        "converged": true,
+        "history": [
+          {
+            "m": 66511,
+            "round": 0,
+            "y": 66515
+          },
+          {
+            "m": 66511,
+            "round": 1,
+            "y": 66515
+          }
+        ],
+        "rounds_applied": 1
+      },
+      "selected_defect_floor": [
+        5,
+        3
+      ]
+    },
+    {
+      "A": 971,
+      "N": 1539,
+      "canonical_variable": "y",
+      "comparisons": {
+        "unpenalized_paired_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10447,
+              "sha256": "ba0c08aedf7ae3baa078f4e222c5f3bb141ce98663e48563eacb30077e316ebb"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10467,
+              "sha256": "dbd91008bc7a6396a29c057e4fbcd83e6d0e27ab5d400cee88c2d4ddf803215a"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^B F_A + 2^N F_B) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 960887,
+          "relation": "<=",
+          "residue_cap": 960887,
+          "residue_maximality_verified": true
+        },
+        "unpenalized_paired_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10447,
+              "sha256": "ba0c08aedf7ae3baa078f4e222c5f3bb141ce98663e48563eacb30077e316ebb"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10467,
+              "sha256": "95614e9f685a24b1066a492421b50728e6ed31d6c15d0db3d68baba746025e56"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^A F_B + 2^M F_A) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 960180,
+          "relation": "<=",
+          "residue_cap": 960179,
+          "residue_maximality_verified": true
+        }
+      },
+      "complement": 8,
+      "complement_A": 5626,
+      "complement_N": 8917,
+      "components": {
+        "gap_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 1532,
+              "sha256": "8974e5b2ef261428cc00a969a4b272b69e496176fb47360d1aadded7b78623cb"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 1549,
+              "sha256": "6be31d18067a759447b321ff7ae296b5832f7100ec15ac8c979afe8c78d2da8a"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(U_P - 4*2^N) / D_P",
+          "integer_bracket_verified": true,
+          "integer_cap": 229048,
+          "relation": "<",
+          "residue_cap": 229043,
+          "residue_maximality_verified": true
+        },
+        "gap_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 1532,
+              "sha256": "8974e5b2ef261428cc00a969a4b272b69e496176fb47360d1aadded7b78623cb"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 1549,
+              "sha256": "2766ca698c67e5e9ea16ccfea049950b8665ba1a64df02745c6ebf07ea6c787c"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(U_P - 4*3^A) / D_P",
+          "integer_bracket_verified": true,
+          "integer_cap": 229052,
+          "relation": "<",
+          "residue_cap": 229051,
+          "residue_maximality_verified": true
+        },
+        "paired_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10449,
+              "sha256": "329788ecf447d67f052dceeaa1c7ce8b1c2d829343c14fd495b860ba962d80ed"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10469,
+              "sha256": "d4a00dcd510deb87b0f66f3f852242a627e82fd568a8cf3d07fefecfe2f2299d"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^B U_P + 2^N U_S) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 938131,
+          "relation": "<",
+          "residue_cap": 938131,
+          "residue_maximality_verified": true
+        },
+        "paired_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10448,
+              "sha256": "ea5cf4f847309c6991b4ce51d9ccfb56fd2360e13ac16a260ba5c2698253c8e6"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10468,
+              "sha256": "9fcf70f2e2ca81a1119baa5cb6a197c8f35fe72dafddc867eff73de8fbdd34f2"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^A U_S + 2^M U_P) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 937441,
+          "relation": "<",
+          "residue_cap": 937439,
+          "residue_maximality_verified": true
+        }
+      },
+      "control_status": "surviving_branch_not_excluded_here",
+      "final_caps": {
+        "c": 229051,
+        "m": 229043,
+        "y": 229051
+      },
+      "generic_advanced_slot_lower_bound": 65,
+      "i": 1,
+      "propagation": {
+        "converged": true,
+        "history": [
+          {
+            "m": 229043,
+            "round": 0,
+            "y": 229051
+          },
+          {
+            "m": 229043,
+            "round": 1,
+            "y": 229051
+          }
+        ],
+        "rounds_applied": 1
+      },
+      "selected_defect_floor": [
+        65,
+        12
+      ]
+    },
+    {
+      "A": 1636,
+      "N": 2593,
+      "canonical_variable": "y",
+      "comparisons": {
+        "unpenalized_paired_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10444,
+              "sha256": "8f85d4e55ba6142e004f2259c95cc782aa7ff116794c558e94fd423fcbad0ede"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10464,
+              "sha256": "a601938d17fa25e500120032a425bfbd2bcb6785c32af3d8b75fd6f63f8590fb"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^B F_A + 2^N F_B) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 960786,
+          "relation": "<=",
+          "residue_cap": 960779,
+          "residue_maximality_verified": true
+        },
+        "unpenalized_paired_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10444,
+              "sha256": "8f85d4e55ba6142e004f2259c95cc782aa7ff116794c558e94fd423fcbad0ede"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10464,
+              "sha256": "19610d84aa047158953f18d81d2b8c80709b4a0f5278459d80a0a0c7414dd8c0"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^A F_B + 2^M F_A) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 960281,
+          "relation": "<=",
+          "residue_cap": 960275,
+          "residue_maximality_verified": true
+        }
+      },
+      "complement": 7,
+      "complement_A": 4961,
+      "complement_N": 7863,
+      "components": {
+        "gap_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 2585,
+              "sha256": "91d6a8cc6fec7f5d44d4ca1294e26a902a3d1c0cb635f88434818c62a0ccaea4"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 2604,
+              "sha256": "3fc09a080cab14e22199839a5476f361db1f0c3875c43fc90c290fbdc002e75d"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(U_P - 4*2^N) / D_P",
+          "integer_bracket_verified": true,
+          "integer_cap": 406672,
+          "relation": "<",
+          "residue_cap": 406667,
+          "residue_maximality_verified": true
+        },
+        "gap_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 2585,
+              "sha256": "91d6a8cc6fec7f5d44d4ca1294e26a902a3d1c0cb635f88434818c62a0ccaea4"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 2604,
+              "sha256": "7664633299b8606ea017cd01c613cfed046ee68075beb4c0136e03fba6cc7da7"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(U_P - 4*3^A) / D_P",
+          "integer_bracket_verified": true,
+          "integer_cap": 406676,
+          "relation": "<",
+          "residue_cap": 406675,
+          "residue_maximality_verified": true
+        },
+        "paired_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10449,
+              "sha256": "329788ecf447d67f052dceeaa1c7ce8b1c2d829343c14fd495b860ba962d80ed"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10469,
+              "sha256": "509d3bbf7502c8838986407d1b5fc013a4a07b014f830f82dbb191aa7b679a03"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^B U_P + 2^N U_S) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 938033,
+          "relation": "<",
+          "residue_cap": 938027,
+          "residue_maximality_verified": true
+        },
+        "paired_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10447,
+              "sha256": "ba0c08aedf7ae3baa078f4e222c5f3bb141ce98663e48563eacb30077e316ebb"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10467,
+              "sha256": "a9f5ec73de07e2613fcbd5d6a4e23964b87269797a45b129f40780aaf6d703f1"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^A U_S + 2^M U_P) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 937540,
+          "relation": "<",
+          "residue_cap": 937535,
+          "residue_maximality_verified": true
+        }
+      },
+      "control_status": "surviving_branch_not_excluded_here",
+      "final_caps": {
+        "c": 406675,
+        "m": 406667,
+        "y": 406675
+      },
+      "generic_advanced_slot_lower_bound": 111,
+      "i": 2,
+      "propagation": {
+        "converged": true,
+        "history": [
+          {
+            "m": 406667,
+            "round": 0,
+            "y": 406675
+          },
+          {
+            "m": 406667,
+            "round": 1,
+            "y": 406675
+          }
+        ],
+        "rounds_applied": 1
+      },
+      "selected_defect_floor": [
+        37,
+        4
+      ]
+    },
+    {
+      "A": 2301,
+      "N": 3647,
+      "canonical_variable": "y",
+      "comparisons": {
+        "unpenalized_paired_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10447,
+              "sha256": "ba0c08aedf7ae3baa078f4e222c5f3bb141ce98663e48563eacb30077e316ebb"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10467,
+              "sha256": "a95abcce70b0a0e6c259878b27b7c5f283f2daab6eafa8b59bb207fdfed8ab4d"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^B F_A + 2^N F_B) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 960685,
+          "relation": "<=",
+          "residue_cap": 960683,
+          "residue_maximality_verified": true
+        },
+        "unpenalized_paired_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10447,
+              "sha256": "ba0c08aedf7ae3baa078f4e222c5f3bb141ce98663e48563eacb30077e316ebb"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10467,
+              "sha256": "ca894a62b6ce64377d95f1219623a30f92ea1527563d697a5fad75d88f9cde94"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^A F_B + 2^M F_A) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 960382,
+          "relation": "<=",
+          "residue_cap": 960379,
+          "residue_maximality_verified": true
+        }
+      },
+      "complement": 6,
+      "complement_A": 4296,
+      "complement_N": 6809,
+      "components": {
+        "gap_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 3639,
+              "sha256": "44430842c0526ebb8a10efcb37c88bb77fb2ce11d23fcc19eedd8a3877f51605"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 3659,
+              "sha256": "2951703bf130926f9b102555f4027830b81e7680a0b50c32c4fa60ae77223416"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(U_P - 4*2^N) / D_P",
+          "integer_bracket_verified": true,
+          "integer_cap": 601695,
+          "relation": "<",
+          "residue_cap": 601691,
+          "residue_maximality_verified": true
+        },
+        "gap_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 3639,
+              "sha256": "44430842c0526ebb8a10efcb37c88bb77fb2ce11d23fcc19eedd8a3877f51605"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 3659,
+              "sha256": "b9171490409799777640c0466b35032ea25ed4d3c5579aa42e3d319711dd6632"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(U_P - 4*3^A) / D_P",
+          "integer_bracket_verified": true,
+          "integer_cap": 601699,
+          "relation": "<",
+          "residue_cap": 601699,
+          "residue_maximality_verified": true
+        },
+        "paired_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10446,
+              "sha256": "91084f71d4b83d2607b5fa402732168a4b99156a5d146b4ac58310d3ffdd74a9"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10466,
+              "sha256": "d76c70dedf73cc9180fa84dda938a8604cb9f444fdd3beb31eb90c8e5321f203"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^B U_P + 2^N U_S) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 937884,
+          "relation": "<",
+          "residue_cap": 937883,
+          "residue_maximality_verified": true
+        },
+        "paired_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10446,
+              "sha256": "91084f71d4b83d2607b5fa402732168a4b99156a5d146b4ac58310d3ffdd74a9"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10466,
+              "sha256": "90472ed038b8baa40efd22ce4a71cc4218810b87d835c783e0561d5b3361bcb5"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^A U_S + 2^M U_P) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 937589,
+          "relation": "<",
+          "residue_cap": 937583,
+          "residue_maximality_verified": true
+        }
+      },
+      "control_status": "surviving_branch_not_excluded_here",
+      "final_caps": {
+        "c": 601699,
+        "m": 601691,
+        "y": 601699
+      },
+      "generic_advanced_slot_lower_bound": 157,
+      "i": 3,
+      "propagation": {
+        "converged": true,
+        "history": [
+          {
+            "m": 601691,
+            "round": 0,
+            "y": 601699
+          },
+          {
+            "m": 601691,
+            "round": 1,
+            "y": 601699
+          }
+        ],
+        "rounds_applied": 1
+      },
+      "selected_defect_floor": [
+        157,
+        12
+      ]
+    },
+    {
+      "A": 2966,
+      "N": 4701,
+      "canonical_variable": "y",
+      "comparisons": {
+        "unpenalized_paired_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10447,
+              "sha256": "ba0c08aedf7ae3baa078f4e222c5f3bb141ce98663e48563eacb30077e316ebb"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10467,
+              "sha256": "ea29c53dc62f2821b183297449fe226e5b6f46d34b508e5575076056fecb1e42"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^B F_A + 2^N F_B) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 960584,
+          "relation": "<=",
+          "residue_cap": 960583,
+          "residue_maximality_verified": true
+        },
+        "unpenalized_paired_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10447,
+              "sha256": "ba0c08aedf7ae3baa078f4e222c5f3bb141ce98663e48563eacb30077e316ebb"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10467,
+              "sha256": "2f7bb0303591e1aafaee0ce7bdda0a2dc10a6d5dddcb8f766af60c9289ceab74"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^A F_B + 2^M F_A) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 960483,
+          "relation": "<=",
+          "residue_cap": 960479,
+          "residue_maximality_verified": true
+        }
+      },
+      "complement": 5,
+      "complement_A": 3631,
+      "complement_N": 5755,
+      "components": {
+        "gap_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 4693,
+              "sha256": "412a6ad3579bef7a7627a3209c26846b550556ed745b8e27e6879c7e864645c0"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 4713,
+              "sha256": "90a33a44e50a855a0cf8656e0e4f7dab33a5de79d4a477376dfe9bd59eeff65b"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(U_P - 4*2^N) / D_P",
+          "integer_bracket_verified": true,
+          "integer_cap": 816807,
+          "relation": "<",
+          "residue_cap": 816803,
+          "residue_maximality_verified": true
+        },
+        "gap_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 4693,
+              "sha256": "412a6ad3579bef7a7627a3209c26846b550556ed745b8e27e6879c7e864645c0"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 4713,
+              "sha256": "1412710ce613f07efae4e87d1dcabe50c62f4b31498843d224c2baac1017cc49"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(U_P - 4*3^A) / D_P",
+          "integer_bracket_verified": true,
+          "integer_cap": 816811,
+          "relation": "<",
+          "residue_cap": 816811,
+          "residue_maximality_verified": true
+        },
+        "paired_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10449,
+              "sha256": "329788ecf447d67f052dceeaa1c7ce8b1c2d829343c14fd495b860ba962d80ed"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10469,
+              "sha256": "5d7487e4b95e72d653af91a5797206d1c1f0406e5710252df9ed0dcdd78bab8a"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^B U_P + 2^N U_S) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 937786,
+          "relation": "<",
+          "residue_cap": 937783,
+          "residue_maximality_verified": true
+        },
+        "paired_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10449,
+              "sha256": "329788ecf447d67f052dceeaa1c7ce8b1c2d829343c14fd495b860ba962d80ed"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10469,
+              "sha256": "bb260d3a2c02423f0c88c6deb695befcd894d9928a984eb0696b5c3edf112e64"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^A U_S + 2^M U_P) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 937687,
+          "relation": "<",
+          "residue_cap": 937687,
+          "residue_maximality_verified": true
+        }
+      },
+      "control_status": "surviving_branch_not_excluded_here",
+      "final_caps": {
+        "c": 816811,
+        "m": 816803,
+        "y": 816811
+      },
+      "generic_advanced_slot_lower_bound": 203,
+      "i": 4,
+      "propagation": {
+        "converged": true,
+        "history": [
+          {
+            "m": 816803,
+            "round": 0,
+            "y": 816811
+          },
+          {
+            "m": 816803,
+            "round": 1,
+            "y": 816811
+          }
+        ],
+        "rounds_applied": 1
+      },
+      "selected_defect_floor": [
+        203,
+        12
+      ]
+    },
+    {
+      "A": 3631,
+      "N": 5755,
+      "canonical_variable": "m",
+      "comparisons": {
+        "unpenalized_paired_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10447,
+              "sha256": "ba0c08aedf7ae3baa078f4e222c5f3bb141ce98663e48563eacb30077e316ebb"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10467,
+              "sha256": "2f7bb0303591e1aafaee0ce7bdda0a2dc10a6d5dddcb8f766af60c9289ceab74"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^B F_A + 2^N F_B) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 960483,
+          "relation": "<=",
+          "residue_cap": 960479,
+          "residue_maximality_verified": true
+        },
+        "unpenalized_paired_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10447,
+              "sha256": "ba0c08aedf7ae3baa078f4e222c5f3bb141ce98663e48563eacb30077e316ebb"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10467,
+              "sha256": "ea29c53dc62f2821b183297449fe226e5b6f46d34b508e5575076056fecb1e42"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^A F_B + 2^M F_A) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 960584,
+          "relation": "<=",
+          "residue_cap": 960583,
+          "residue_maximality_verified": true
+        }
+      },
+      "complement": 4,
+      "complement_A": 2966,
+      "complement_N": 4701,
+      "components": {
+        "gap_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 5747,
+              "sha256": "23a649e24a036311d361e1d51cb6c49165c8e1f1ecde843be9cde197be40800b"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 5767,
+              "sha256": "e74ead45aa27a0bd4ceb94f1269811bddf8a9c41001a85ecf473693529ab203c"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(U_P - 4*2^N) / D_P",
+          "integer_bracket_verified": true,
+          "integer_cap": 1055278,
+          "relation": "<",
+          "residue_cap": 1055275,
+          "residue_maximality_verified": true
+        },
+        "gap_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 5747,
+              "sha256": "23a649e24a036311d361e1d51cb6c49165c8e1f1ecde843be9cde197be40800b"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 5767,
+              "sha256": "038fcc93a38ecca2f9965d37d65047f8b00d6b93beadf2a7918ca862b782e95b"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(U_P - 4*3^A) / D_P",
+          "integer_bracket_verified": true,
+          "integer_cap": 1055282,
+          "relation": "<",
+          "residue_cap": 1055279,
+          "residue_maximality_verified": true
+        },
+        "paired_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10449,
+              "sha256": "329788ecf447d67f052dceeaa1c7ce8b1c2d829343c14fd495b860ba962d80ed"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10469,
+              "sha256": "bb260d3a2c02423f0c88c6deb695befcd894d9928a984eb0696b5c3edf112e64"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^B U_P + 2^N U_S) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 937687,
+          "relation": "<",
+          "residue_cap": 937687,
+          "residue_maximality_verified": true
+        },
+        "paired_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10449,
+              "sha256": "329788ecf447d67f052dceeaa1c7ce8b1c2d829343c14fd495b860ba962d80ed"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10469,
+              "sha256": "5d7487e4b95e72d653af91a5797206d1c1f0406e5710252df9ed0dcdd78bab8a"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^A U_S + 2^M U_P) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 937786,
+          "relation": "<",
+          "residue_cap": 937783,
+          "residue_maximality_verified": true
+        }
+      },
+      "control_status": "surviving_branch_not_excluded_here",
+      "final_caps": {
+        "c": 937687,
+        "m": 937687,
+        "y": 937783
+      },
+      "generic_advanced_slot_lower_bound": 249,
+      "i": 5,
+      "propagation": {
+        "converged": true,
+        "history": [
+          {
+            "m": 937687,
+            "round": 0,
+            "y": 937783
+          },
+          {
+            "m": 937687,
+            "round": 1,
+            "y": 937783
+          }
+        ],
+        "rounds_applied": 1
+      },
+      "selected_defect_floor": [
+        83,
+        4
+      ]
+    },
+    {
+      "A": 4296,
+      "N": 6809,
+      "canonical_variable": "m",
+      "comparisons": {
+        "unpenalized_paired_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10447,
+              "sha256": "ba0c08aedf7ae3baa078f4e222c5f3bb141ce98663e48563eacb30077e316ebb"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10467,
+              "sha256": "ca894a62b6ce64377d95f1219623a30f92ea1527563d697a5fad75d88f9cde94"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^B F_A + 2^N F_B) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 960382,
+          "relation": "<=",
+          "residue_cap": 960379,
+          "residue_maximality_verified": true
+        },
+        "unpenalized_paired_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10447,
+              "sha256": "ba0c08aedf7ae3baa078f4e222c5f3bb141ce98663e48563eacb30077e316ebb"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10467,
+              "sha256": "a95abcce70b0a0e6c259878b27b7c5f283f2daab6eafa8b59bb207fdfed8ab4d"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^A F_B + 2^M F_A) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 960685,
+          "relation": "<=",
+          "residue_cap": 960683,
+          "residue_maximality_verified": true
+        }
+      },
+      "complement": 3,
+      "complement_A": 2301,
+      "complement_N": 3647,
+      "components": {
+        "gap_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 6801,
+              "sha256": "27f5352f61f9079aba8efb2e4550d460d5266e58a3f129220ca00859eda0e391"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 6821,
+              "sha256": "82484653f3676a3993f9bb133e4ed88dfe078f83524bd5dc0bd3c9ac4a908dcb"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(U_P - 4*2^N) / D_P",
+          "integer_bracket_verified": true,
+          "integer_cap": 1321133,
+          "relation": "<",
+          "residue_cap": 1321127,
+          "residue_maximality_verified": true
+        },
+        "gap_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 6801,
+              "sha256": "27f5352f61f9079aba8efb2e4550d460d5266e58a3f129220ca00859eda0e391"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 6821,
+              "sha256": "8c1363303c56f1d21f3382fe52199b543438afc8fccf2172a8473a72a3b08f7d"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(U_P - 4*3^A) / D_P",
+          "integer_bracket_verified": true,
+          "integer_cap": 1321137,
+          "relation": "<",
+          "residue_cap": 1321135,
+          "residue_maximality_verified": true
+        },
+        "paired_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10446,
+              "sha256": "91084f71d4b83d2607b5fa402732168a4b99156a5d146b4ac58310d3ffdd74a9"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10466,
+              "sha256": "90472ed038b8baa40efd22ce4a71cc4218810b87d835c783e0561d5b3361bcb5"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^B U_P + 2^N U_S) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 937589,
+          "relation": "<",
+          "residue_cap": 937583,
+          "residue_maximality_verified": true
+        },
+        "paired_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10446,
+              "sha256": "91084f71d4b83d2607b5fa402732168a4b99156a5d146b4ac58310d3ffdd74a9"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10466,
+              "sha256": "d76c70dedf73cc9180fa84dda938a8604cb9f444fdd3beb31eb90c8e5321f203"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^A U_S + 2^M U_P) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 937884,
+          "relation": "<",
+          "residue_cap": 937883,
+          "residue_maximality_verified": true
+        }
+      },
+      "control_status": "surviving_branch_not_excluded_here",
+      "final_caps": {
+        "c": 937583,
+        "m": 937583,
+        "y": 937883
+      },
+      "generic_advanced_slot_lower_bound": 295,
+      "i": 6,
+      "propagation": {
+        "converged": true,
+        "history": [
+          {
+            "m": 937583,
+            "round": 0,
+            "y": 937883
+          },
+          {
+            "m": 937583,
+            "round": 1,
+            "y": 937883
+          }
+        ],
+        "rounds_applied": 1
+      },
+      "selected_defect_floor": [
+        295,
+        12
+      ]
+    },
+    {
+      "A": 4961,
+      "N": 7863,
+      "canonical_variable": "m",
+      "comparisons": {
+        "unpenalized_paired_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10444,
+              "sha256": "8f85d4e55ba6142e004f2259c95cc782aa7ff116794c558e94fd423fcbad0ede"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10464,
+              "sha256": "19610d84aa047158953f18d81d2b8c80709b4a0f5278459d80a0a0c7414dd8c0"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^B F_A + 2^N F_B) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 960281,
+          "relation": "<=",
+          "residue_cap": 960275,
+          "residue_maximality_verified": true
+        },
+        "unpenalized_paired_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10444,
+              "sha256": "8f85d4e55ba6142e004f2259c95cc782aa7ff116794c558e94fd423fcbad0ede"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10464,
+              "sha256": "a601938d17fa25e500120032a425bfbd2bcb6785c32af3d8b75fd6f63f8590fb"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^A F_B + 2^M F_A) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 960786,
+          "relation": "<=",
+          "residue_cap": 960779,
+          "residue_maximality_verified": true
+        }
+      },
+      "complement": 2,
+      "complement_A": 1636,
+      "complement_N": 2593,
+      "components": {
+        "gap_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 7853,
+              "sha256": "7525993243f9d1c2ddd52af765042fd65b24bf5b699740e337085a3773779b0a"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 7874,
+              "sha256": "f311726056f12e024e70fa33cf7e9fe34845e7fb80d3992bb0c2d530c5d59b52"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(U_P - 4*2^N) / D_P",
+          "integer_bracket_verified": true,
+          "integer_cap": 1619493,
+          "relation": "<",
+          "residue_cap": 1619491,
+          "residue_maximality_verified": true
+        },
+        "gap_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 7853,
+              "sha256": "7525993243f9d1c2ddd52af765042fd65b24bf5b699740e337085a3773779b0a"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 7874,
+              "sha256": "df95f91a3751ac691b7fabf895a0ca99bb355fdacd61e347aa33101a99ef7fdb"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(U_P - 4*3^A) / D_P",
+          "integer_bracket_verified": true,
+          "integer_cap": 1619497,
+          "relation": "<",
+          "residue_cap": 1619495,
+          "residue_maximality_verified": true
+        },
+        "paired_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10447,
+              "sha256": "ba0c08aedf7ae3baa078f4e222c5f3bb141ce98663e48563eacb30077e316ebb"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10467,
+              "sha256": "a9f5ec73de07e2613fcbd5d6a4e23964b87269797a45b129f40780aaf6d703f1"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^B U_P + 2^N U_S) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 937540,
+          "relation": "<",
+          "residue_cap": 937535,
+          "residue_maximality_verified": true
+        },
+        "paired_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10449,
+              "sha256": "329788ecf447d67f052dceeaa1c7ce8b1c2d829343c14fd495b860ba962d80ed"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10469,
+              "sha256": "509d3bbf7502c8838986407d1b5fc013a4a07b014f830f82dbb191aa7b679a03"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^A U_S + 2^M U_P) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 938033,
+          "relation": "<",
+          "residue_cap": 938027,
+          "residue_maximality_verified": true
+        }
+      },
+      "control_status": "surviving_branch_not_excluded_here",
+      "final_caps": {
+        "c": 937535,
+        "m": 937535,
+        "y": 938027
+      },
+      "generic_advanced_slot_lower_bound": 340,
+      "i": 7,
+      "propagation": {
+        "converged": true,
+        "history": [
+          {
+            "m": 937535,
+            "round": 0,
+            "y": 938027
+          },
+          {
+            "m": 937535,
+            "round": 1,
+            "y": 938027
+          }
+        ],
+        "rounds_applied": 1
+      },
+      "selected_defect_floor": [
+        85,
+        3
+      ]
+    },
+    {
+      "A": 5626,
+      "N": 8917,
+      "canonical_variable": "m",
+      "comparisons": {
+        "unpenalized_paired_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10447,
+              "sha256": "ba0c08aedf7ae3baa078f4e222c5f3bb141ce98663e48563eacb30077e316ebb"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10467,
+              "sha256": "95614e9f685a24b1066a492421b50728e6ed31d6c15d0db3d68baba746025e56"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^B F_A + 2^N F_B) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 960180,
+          "relation": "<=",
+          "residue_cap": 960179,
+          "residue_maximality_verified": true
+        },
+        "unpenalized_paired_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10447,
+              "sha256": "ba0c08aedf7ae3baa078f4e222c5f3bb141ce98663e48563eacb30077e316ebb"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10467,
+              "sha256": "dbd91008bc7a6396a29c057e4fbcd83e6d0e27ab5d400cee88c2d4ddf803215a"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^A F_B + 2^M F_A) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 960887,
+          "relation": "<=",
+          "residue_cap": 960887,
+          "residue_maximality_verified": true
+        }
+      },
+      "complement": 1,
+      "complement_A": 971,
+      "complement_N": 1539,
+      "components": {
+        "gap_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 8908,
+              "sha256": "48030d9b054406ab7a00dae0145192a8f226b630b719a691e214192b03cd9602"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 8929,
+              "sha256": "72e16f320198171c0505d35fe297020e2dd1eceafc7eb969bc10b0964cfcc13c"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(U_P - 4*2^N) / D_P",
+          "integer_bracket_verified": true,
+          "integer_cap": 1956435,
+          "relation": "<",
+          "residue_cap": 1956431,
+          "residue_maximality_verified": true
+        },
+        "gap_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 8908,
+              "sha256": "48030d9b054406ab7a00dae0145192a8f226b630b719a691e214192b03cd9602"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 8929,
+              "sha256": "5d7104a787b9c6d42aa4609183a5099f09b7918e834aee0677e3cefa89ad4a22"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(U_P - 4*3^A) / D_P",
+          "integer_bracket_verified": true,
+          "integer_cap": 1956439,
+          "relation": "<",
+          "residue_cap": 1956439,
+          "residue_maximality_verified": true
+        },
+        "paired_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10448,
+              "sha256": "ea5cf4f847309c6991b4ce51d9ccfb56fd2360e13ac16a260ba5c2698253c8e6"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10468,
+              "sha256": "9fcf70f2e2ca81a1119baa5cb6a197c8f35fe72dafddc867eff73de8fbdd34f2"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^B U_P + 2^N U_S) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 937441,
+          "relation": "<",
+          "residue_cap": 937439,
+          "residue_maximality_verified": true
+        },
+        "paired_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10449,
+              "sha256": "329788ecf447d67f052dceeaa1c7ce8b1c2d829343c14fd495b860ba962d80ed"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10469,
+              "sha256": "d4a00dcd510deb87b0f66f3f852242a627e82fd568a8cf3d07fefecfe2f2299d"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^A U_S + 2^M U_P) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 938131,
+          "relation": "<",
+          "residue_cap": 938131,
+          "residue_maximality_verified": true
+        }
+      },
+      "control_status": "surviving_branch_not_excluded_here",
+      "final_caps": {
+        "c": 937439,
+        "m": 937439,
+        "y": 938131
+      },
+      "generic_advanced_slot_lower_bound": 386,
+      "i": 8,
+      "propagation": {
+        "converged": true,
+        "history": [
+          {
+            "m": 937439,
+            "round": 0,
+            "y": 938131
+          },
+          {
+            "m": 937439,
+            "round": 1,
+            "y": 938131
+          }
+        ],
+        "rounds_applied": 1
+      },
+      "selected_defect_floor": [
+        193,
+        6
+      ]
+    },
+    {
+      "A": 6291,
+      "N": 9971,
+      "canonical_variable": "m",
+      "comparisons": {
+        "unpenalized_paired_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10447,
+              "sha256": "ba0c08aedf7ae3baa078f4e222c5f3bb141ce98663e48563eacb30077e316ebb"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10467,
+              "sha256": "45d69c8dab78de2c115e7a8f9dad52baab24fc6608d0f0b9ec3603556848b6b9"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^B F_A + 2^N F_B) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 960079,
+          "relation": "<=",
+          "residue_cap": 960079,
+          "residue_maximality_verified": true
+        },
+        "unpenalized_paired_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10447,
+              "sha256": "ba0c08aedf7ae3baa078f4e222c5f3bb141ce98663e48563eacb30077e316ebb"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10467,
+              "sha256": "54e2dd4428818912abfcbd8d8f634887880615e2f91348cb6c23cfcdea35c200"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^A F_B + 2^M F_A) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 960988,
+          "relation": "<=",
+          "residue_cap": 960983,
+          "residue_maximality_verified": true
+        }
+      },
+      "complement": 0,
+      "complement_A": 306,
+      "complement_N": 485,
+      "components": {
+        "gap_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 9961,
+              "sha256": "1d989f30f7b83b2dd97c4d43dec04292bd60087b55fcb21af1593d31241b31b1"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 9982,
+              "sha256": "c457eb54da59667ea11ec1067655748b24f8eb6887bd4e4fa5f76aea09fac8a9"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(U_P - 4*2^N) / D_P",
+          "integer_bracket_verified": true,
+          "integer_cap": 2340119,
+          "relation": "<",
+          "residue_cap": 2340119,
+          "residue_maximality_verified": true
+        },
+        "gap_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 9961,
+              "sha256": "1d989f30f7b83b2dd97c4d43dec04292bd60087b55fcb21af1593d31241b31b1"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 9982,
+              "sha256": "d102977975ee99925038912e3e5d916fbcc5a229024b6a3f529190f05fca4f0e"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(U_P - 4*3^A) / D_P",
+          "integer_bracket_verified": true,
+          "integer_cap": 2340123,
+          "relation": "<",
+          "residue_cap": 2340119,
+          "residue_maximality_verified": true
+        },
+        "paired_m": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10447,
+              "sha256": "ba0c08aedf7ae3baa078f4e222c5f3bb141ce98663e48563eacb30077e316ebb"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10467,
+              "sha256": "fa8b93ba9eba3e7094d01f30542d9eb94397e0f91e302f64f40ed3c95916eaef"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^B U_P + 2^N U_S) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 937291,
+          "relation": "<",
+          "residue_cap": 937291,
+          "residue_maximality_verified": true
+        },
+        "paired_y": {
+          "bound_is_integer": false,
+          "exact_rational": {
+            "denominator": {
+              "bit_length": 10447,
+              "sha256": "ba0c08aedf7ae3baa078f4e222c5f3bb141ce98663e48563eacb30077e316ebb"
+            },
+            "lowest_terms": true,
+            "numerator": {
+              "bit_length": 10467,
+              "sha256": "57be829e6f688dfef10ed86458f727889a7d028e28617f9b9ab3ff0d922679d8"
+            },
+            "positive_denominator": true
+          },
+          "expression": "(3^A U_S + 2^M U_P) / D_full",
+          "integer_bracket_verified": true,
+          "integer_cap": 938178,
+          "relation": "<",
+          "residue_cap": 938171,
+          "residue_maximality_verified": true
+        }
+      },
+      "control_status": "surviving_branch_not_excluded_here",
+      "final_caps": {
+        "c": 937291,
+        "m": 937291,
+        "y": 938171
+      },
+      "generic_advanced_slot_lower_bound": 432,
+      "i": 9,
+      "propagation": {
+        "converged": true,
+        "history": [
+          {
+            "m": 937291,
+            "round": 0,
+            "y": 938171
+          },
+          {
+            "m": 937291,
+            "round": 1,
+            "y": 938171
+          }
+        ],
+        "rounds_applied": 1
+      },
+      "selected_defect_floor": [
+        36,
+        1
+      ]
+    }
+  ],
+  "publication_pins_supplied_by_owner": {
+    "inputs_commit": "917e54ef0dc7dffcaa7920bd1ade23d4b6e6b9d1",
+    "registration_commit": "bbdae235d923597a47a2f6dfd3fb45f2ab8cf6c3",
+    "work_entries_3_4_commit": "d9c207ccd45c9605eeb8162a5e4cb30c048a562b"
+  },
+  "python_version": "3.12.14",
+  "registration_sha256": "25489dba84b40f50375e3b57e4ef98db92092d9f3c199ecaf99a03adc5cde3d5",
+  "residue_maximality_checks": 103,
+  "resource_limits": {
+    "address_space_bytes": 536870912,
+    "internal_alarm_seconds": 30,
+    "outer_timeout_seconds": 30
+  },
+  "reviewer": "QZNUM2",
+  "root_enumerations": 0,
+  "schema": "quartz2-root-caps-independent-v1",
+  "source_sha256": "2b4c87e9d1625cd1a3b214031518c924a1cbb8cf2c2ac1c9fab56fd9728be5fb",
+  "status": "completed",
+  "strict_brackets_checked": 41
+}
