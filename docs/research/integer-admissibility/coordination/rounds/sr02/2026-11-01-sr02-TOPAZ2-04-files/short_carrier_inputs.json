@@ -1,0 +1,8 @@
+{
+  "row": {"n": 10456, "u": 6597, "z": 3859},
+  "cutoff": 32,
+  "minimum_heights": [605, 2111, 68059, 100000, 500000, 930707, 933143, 960407],
+  "log_series_terms": 4,
+  "display_decimal_places": 24,
+  "purpose": "Exact necessary count of A/B fragments of length less than 32 containing at least one odd source, under the stated same-cycle native correction envelope; no trajectory or word enumeration."
+}
