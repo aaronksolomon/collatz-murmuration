@@ -48,3 +48,22 @@ the untested middle numerator as the compensating freedom. Adverse: a stored
 history/hash/affine identity fails; retain the witness and suspend this test.
 No result authorizes another horizon or new trajectory run. Independent review
 and canonical reproduction remain separate from author execution.
+
+## Actual execution — appended after the registered run
+
+Executed once as specified, in0.006533142 seconds; zero new native transitions.
+Exactly703,1055,1583 had negative required-minus-lower margin; all other67
+roots had strict positive margin. The prefix-only check rejected the same
+three. No correction rerun was needed. The first four fixed-head lower-root
+ceilings were1085,1341,1760,2043. Passage does not attain a middle or a cycle.
+
+The [three-root certificate](three-root-certificate.json) replaces huge
+row-length margins for the exclusions with the exact positive witnesses
+604rho(U)-m3^a, the64-bit words and endpoints. The
+[all-root summary](head-summary.csv) preserves all70 head numerators, counts,
+endpoints, signs and ceilings, with the full-margin reconstruction formula in
+[evidence-receipt.md](evidence-receipt.md). The original203046-byte receipt and
+native histories are preserved in the attached AGATE2-03-complete-evidence.zip;
+they are not misrepresented as separate remote files. The author-run outcome
+and candidate minimum bound m>=2111 still require noncoauthor review and any
+promotion-critical Codex reproduction.
