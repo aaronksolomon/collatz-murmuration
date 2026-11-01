@@ -1,0 +1,20 @@
+{
+  "schema": "quartz2-capacity-depths-v1",
+  "owner": "QUARTZ2",
+  "base_inputs_sha256": "274cab4c36a238dc75ab2a0cd096b8bf57381fa82932a003b68c63f5dbfe2c4d",
+  "base_primary_script_sha256": "287c6cbe4f747e219ff6edf88360577ee027ea5df1e9c8b6043d5a006f735143",
+  "base_primary_receipt_sha256": "2e69d16d88108ce08d9bc526d4bf21e34de3b86b4be81bac1f32034538f423ab",
+  "multiplicity_source_sha256": "17d6886307c9c10a38e81180819fa7bf6ae05531defd9f7d6bab96d0400abb6a",
+  "multiplicity_review_sha256": "28a698f8291708aa645902ff05b9cd154b93593f306b4f9c697ea4dfa9c38f87",
+  "uniform_interval_width": 1929371,
+  "depth_minimum": 1,
+  "depth_maximum": 21,
+  "three_unit_modulus": 3,
+  "full_minimum_advanced_slots": 2,
+  "slot_cost_denominator": 12,
+  "full_extra_cost_numerator": 1,
+  "full_extra_cost_denominator": 24,
+  "cap_feedback_rounds": 0,
+  "memory_limit_bytes": 536870912,
+  "alarm_seconds": 30
+}
