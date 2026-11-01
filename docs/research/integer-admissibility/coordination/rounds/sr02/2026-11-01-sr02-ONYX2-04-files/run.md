@@ -29,3 +29,11 @@ Python standard library post-verifier: python -u verify_returns.py; 30-second ce
 ## Outcomes and preservation
 
 PASS inverse enumeration means only the declared finite fibers were completely solved and independently author-replayed; it is not independent semantic review. A native mismatch or overflow halts the affected claim, records the exact witness, and keeps prior output. Timeout preserves partial rows and counters, and no completeness is claimed for that row. No follow-on search, longer horizon, larger height, replacement family or extra solver run is authorized by a null outcome. High finite Q does not disprove Q->0; a true asymptotic claim needs its own analytic family. Source, raw matches, event log and replay receipt are the deliverables beside the owned work file.
+
+## Execution checkpoint and environment-only correction
+
+The single C++ inverse execution completed all three registered signatures in 5.48 seconds under g++14.2.0. It visited exactly 17,195,008 half-word leaves and 34,390,010 recursion nodes and returned respectively 7, 0, 8 positive unit-miss candidates. These are not yet all-time claims at this checkpoint.
+
+The first post-verifier launch (`python -u`, virtual-memory ceiling 256 MiB) timed out at the external 35-second tool boundary before creating native-events.jsonl or emitting its start record. No native updates or output from that launch are evidenced; no live verifier process remained. A five-second diagnostic using `python -S` successfully imported all required standard-library modules under the SAME memory limit. The cause of the original pre-main startup stall is not established.
+
+The correction is solely to disable optional Python site initialization: execute `python -S -u verify_returns.py` with the original 30-second internal, 35-second external, 256 MiB, 2,000,000-update, per-orbit and bit-size limits unchanged. The same inverse matches and same verification code/domain are retained. No inverse search is rerun, no new root or row is added, and no resource ceiling is increased. The C++ evidence is already preserved; the replay result will be appended after actual execution.
