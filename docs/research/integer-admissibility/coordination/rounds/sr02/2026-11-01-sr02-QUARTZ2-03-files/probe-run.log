@@ -1,0 +1,17 @@
+{"label":"balanced-A5-least","updates":32,"stop":"first_repeated_state","closest_time":8,"Q":0.6655494067600939}
+{"label":"balanced-A5-base","updates":83,"stop":"first_repeated_state","closest_time":54,"Q":0.505473790615748}
+{"label":"balanced-A5-tall","updates":83,"stop":"first_repeated_state","closest_time":8,"Q":0.23466641735446236}
+{"label":"balanced-A41-least","updates":261,"stop":"first_repeated_state","closest_time":65,"Q":0.0997012857863876}
+{"label":"balanced-A41-base","updates":666,"stop":"first_repeated_state","closest_time":65,"Q":0.09170967366955318}
+{"label":"balanced-A41-tall","updates":498,"stop":"first_repeated_state","closest_time":65,"Q":0.04768958012757696}
+{"label":"balanced-A306-least","updates":2398,"stop":"first_repeated_state","closest_time":485,"Q":0.02053552664442604}
+{"label":"balanced-A306-base","updates":3005,"stop":"first_repeated_state","closest_time":485,"Q":0.02014110329014862}
+{"label":"balanced-A306-tall","updates":5018,"stop":"first_repeated_state","closest_time":485,"Q":0.010155598117897902}
+{"label":"balanced-A665-least","updates":5761,"stop":"first_repeated_state","closest_time":1054,"Q":0.013762932756196111}
+{"label":"balanced-A665-base","updates":6239,"stop":"first_repeated_state","closest_time":1054,"Q":0.013607447737683298}
+{"label":"balanced-A665-tall","updates":10000,"stop":"per_case_update_limit","closest_time":1054,"Q":0.006833843170659937}
+{"label":"calibration-X7","updates":12,"stop":"first_repeated_state","closest_time":8,"Q":1.0}
+{"label":"calibration-X4614","updates":99,"stop":"first_repeated_state","closest_time":73,"Q":0.9178428981770618}
+{"label":"power-target-a2","updates":8,"stop":"first_repeated_state","closest_time":4,"Q":0.44211410869774026}
+{"label":"power-target-a5","updates":90,"stop":"first_repeated_state","closest_time":8,"Q":0.05303176489169559}
+{"status":"PASS","counters":{"native_updates":34253,"affine_word_positions":1613,"exact_affine_checks":34333,"balanced_envelope_checks":8},"elapsed_seconds":0.7184474850000697}
