@@ -148,3 +148,44 @@ sampling. No parameter or horizon is expanded on the basis of the output.
 
 Pending. Append counters, artifacts, actual limits/stops and comparisons after
 execution; keep the registered domain and limits above unchanged.
+
+### Actual outcome — registration above preserved
+
+Both registered commands completed once, without a source correction or native
+rerun. Each executed 34,253 native updates. Primary measured wall time was
+0.718447 seconds; independent time was 0.784679 seconds. All sixteen starts
+were executed. Fifteen exhausted their future by a repeated 2 with period two.
+Only A=665 tall was censored, at the registered 10,000-update limit. It had a
+355-bit final state; no conclusion about its unseen tail follows from that
+lower observed height. No state/certificate cap, global cap, runtime cap or
+mathematical assertion failed, and no trace returned exactly to its own start.
+
+The primary source was published before execution at commit
+9296964d91352384b34045708a9c979df2c6bd26, blob
+77ccf894c983666ebeb2af8ed59a2eb3aab661a8. The independent source was published
+before execution at commit 2429ab50db6c28c904975b2831c2b7cbb4224337, blob
+4797f62a3024ec26e59199030678a05cd1a0e104. The independent outputs were frozen
+before opening primary evidence.
+
+The [independent disposition](closest-review-qznum2.md) accepts the sixteen
+exact finite comparisons and restricts the censored case to its observed
+horizon. All sixteen complete branch strings and canonical full-state hashes,
+and 1,260 shared exact fields across sixty named points, agree. Saved-report
+comparison executed zero native updates. The initial comparison's six
+terminal-versus-endpoint label differences are preserved and explicitly
+normalized in [the resolution](independent-comparison-resolution.json);
+there is no numerical or unresolved difference.
+
+Complete reproducible evidence is [primary report](probe-report.json),
+[primary lossless traces](probe-traces.json), [primary log](probe-run.log),
+[independent report](independent-report.json),
+[independent lossless traces](independent-traces.json),
+[independent log](independent-run.log), both preserved programs, and the
+comparison/review files linked above. Redundant full-state arrays remain local;
+every exact integer state is already retained losslessly in the published trace
+encoding, with its canonical full-state hash.
+
+There was no seed replacement, population expansion, horizon escalation,
+installation, external job or formal check. The registration's adverse/censoring
+interpretations remain unchanged. Results are reported in the parent work's
+Entry 5; this finite evidence supplies no all-start asymptotic conclusion.
