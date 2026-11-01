@@ -38,3 +38,29 @@ Python standard library only; no installation/network/external model in the run.
 - Timeout/error: retain partial events and code, report incomplete; no automatic increase in domain/resources.
 
 The construction, its whole-row counts and local equations are the declared input. Preserve code and its hash, all index maxima/counts, distinctness and product results, exact comparison flags, native-step count, Python/platform and elapsed time. No independent numerical replay or reviewer acceptance is claimed by an author-run PASS.
+
+## Completed outcome and preservation verification
+
+The single author-run execution completed successfully under Python 3.13.5, elapsed 0.065551788 seconds. It checked the declared 3368 and 2880 index candidates, 1930 supplied bundles with both possible incoming types, 3860 genuine local histories and 30562 native shortcut steps. The 3859 assigned centers are distinct. The minimum state in the checked local histories is 39619, above the threshold 39582. The exact product and all stated native/height/residue guards passed; the distinguished singleton join is false. No earlier failed run, new search for replacement states, enlarged horizon or additional research execution preceded this receipt.
+
+The output's scope remains a capacity witness, not exact product equality, a common connected orbit or an independent review. Entry 3's later fixed-depth extension is analytic and was not numerically tested by this run.
+
+| Preserved file | Git blob verified by remote read-back | SHA-256 of original local bytes |
+|---|---|---|
+| [check_control.py](check_control.py) | `3350d585fe650ec96d4d113075094ce21dc93357` | `889252e8aeb14cd21d60aa74ac2fcfc7c7ccb724c64960d3294d968ee2fdba56` |
+| [control-receipt.json](control-receipt.json) | `fa5f935760264cb5d9805798d50ce5dcb0b31cff` | `83598b496962e2f6f3048bd81394aca5d901533dfd00800ac72229ba651ca29c` |
+| [control-events.jsonl](control-events.jsonl) | `1f78e219403e9fed41a0fe3c1910b98b3be3b65a` | `cbbb282c0ff3db8c3d3d959f054f1ad88d60d46ba6cd159849d57f846c8ad5d3` |
+
+The registration itself was published at commit `3aa6c45a276cdd02112a9bebf249192bfb2ab1b0` before execution. The expected Git blobs were computed from the local file bytes and matched the remote returned SHAs. These are document/evidence integrity checks, not a second research replay.
+
+## Replay without overwriting evidence
+
+The script refuses to overwrite an existing receipt or event stream. Run an unchanged copy in an empty temporary directory:
+
+```bash
+replay_dir=$(mktemp -d)
+cp check_control.py "$replay_dir/check_control.py"
+python -u "$replay_dir/check_control.py"
+```
+
+Invoke from this files directory. Mathematical fields and exact integer hashes should match; timing, Python and platform strings may differ. The original evidence stays unchanged. A future replay is not claimed to have occurred here.
