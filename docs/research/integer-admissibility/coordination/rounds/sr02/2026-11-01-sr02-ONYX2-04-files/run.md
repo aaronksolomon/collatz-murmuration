@@ -37,3 +37,18 @@ The single C++ inverse execution completed all three registered signatures in 5.
 The first post-verifier launch (`python -u`, virtual-memory ceiling 256 MiB) timed out at the external 35-second tool boundary before creating native-events.jsonl or emitting its start record. No native updates or output from that launch are evidenced; no live verifier process remained. A five-second diagnostic using `python -S` successfully imported all required standard-library modules under the SAME memory limit. The cause of the original pre-main startup stall is not established.
 
 The correction is solely to disable optional Python site initialization: execute `python -S -u verify_returns.py` with the original 30-second internal, 35-second external, 256 MiB, 2,000,000-update, per-orbit and bit-size limits unchanged. The same inverse matches and same verification code/domain are retained. No inverse search is rerun, no new root or row is added, and no resource ceiling is increased. The C++ evidence is already preserved; the replay result will be appended after actual execution.
+
+## Completed outcome and publication
+
+The corrected launch completed under Python3.13.5 in0.005581 seconds. It used557 native updates for selected-word verification and1091 for complete future exhaustion, **1648 total**. All15 roots have status ALL_TIME_CERTIFIED, E_*=1 and earliest unit-miss time equal to their registered N. Every recorded orbit ends at its first repetition of2 after visiting1. There are **zero censored or exact-return cases** among these15; the inverse-completeness statement is restricted to the three registered (N,u) fibers and d=+/-1.
+
+Published reproducible evidence: [enumerator](inverse_unit.cpp), [replay](verify_returns.py), [search events](inverse-events.jsonl), [all matches](inverse-matches.jsonl), [compact replay receipt](compact-receipt.json), [complete paths](native-paths.json). The compact receipt is a mechanical projection of the original full receipt; plain paths are a JSON reserialization of the saved gzip, not a new orbit run. The complete original receipt, replay event stream and original gzip are additionally retained in the conversation's evidence ZIP. The full raw receipt SHA-256 is `91125a7e79cfb04579a19c1f1133a4866cddaa4f4e2f36985df0f588a9f9e63d`.
+
+Code SHA-256 values:
+
+- inverse_unit.cpp: `1ae774a648dc178cbf7e69c39b8c7f39c49ff3670fd5d76ae91339a9911a13d6`.
+- verify_returns.py: `8d2fb6fc62fc04d1149edeeb20fd28ce48d5aafa3cdb9bdaf493f1ecc490a7c4`.
+
+Remote directory Git blob identities were compared with hashes computed from the six local delivered files, including their exact byte lengths; all matched. Those document/hash checks are not additional research runs. A replay must use a new empty directory because the code deliberately refuses to overwrite evidence. Copy the two sources there, compile, run the enumerator, then run `python -S -u verify_returns.py`; retain the registered ceilings. Compare exact mathematical records and decompressed paths; timestamps, gzip headers and durations can differ.
+
+Late source comparison: the nine positive unit misses are already listed in Rozier–Terracol, *Paradoxical behavior in Collatz sequences*, arXiv2502.00948v4, AppendixB. They are reproduced calibration, not new discovered pairs. No external computational basin, conjectural completeness or novelty of the six negative cases is imported. Independent noncoauthor review of this implementation/completeness assembly remains pending; author-native replay is not such review. The experiment is complete and no further search is running.
