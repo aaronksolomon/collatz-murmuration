@@ -1,0 +1,70 @@
+{
+  "all_history_states_at_least_threshold": true,
+  "all_predecessor_types_native_and_three_free": true,
+  "analytic_log_G_lower": "13/7500",
+  "analytic_log_Lambda_upper": "1/604",
+  "assigned_typed_states_sha256": "48a691bac172a6189b58e342bc69b5a8a84b7e29d4d375da18d21aed4e111a11",
+  "bundle_counts": {
+    "A": 1,
+    "AA": 560,
+    "BB": 1369
+  },
+  "central_count": 3859,
+  "central_distinct": 3859,
+  "central_min_max": [
+    44923,
+    3698779
+  ],
+  "code_sha256": "889252e8aeb14cd21d60aa74ac2fcfc7c7ccb724c64960d3294d968ee2fdba56",
+  "elapsed_seconds": 0.0655517880000005,
+  "exact_604D_lt_3u": true,
+  "exact_G_gt_row_Lambda": true,
+  "excursion_counts": {
+    "A": 1121,
+    "B": 2738
+  },
+  "false_join": {
+    "singleton_end": 39619,
+    "singleton_start": 52825,
+    "smallest_other_bundle_start": 44923
+  },
+  "histories_checked": 3860,
+  "minimum_checked_history_state": 39619,
+  "native_shortcut_steps": 30562,
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "product_denominator_bits": 85830,
+  "product_denominator_sha256": "45e35475d9287b07a3266b9f416f47fc5ea7552078764a31f4dffc84427070b1",
+  "product_numerator_bits": 85830,
+  "product_numerator_sha256": "01436487445499365af8d00f81899c50d7dd461dcf37bdb8c725b2bfe5bbc40a",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "quarter_caps": [
+    1600,
+    2500,
+    3300,
+    4100
+  ],
+  "review": "Author execution; no independent replay or semantic review implied.",
+  "row": [
+    10456,
+    6597
+  ],
+  "s_candidates": 3368,
+  "s_min_max": [
+    734,
+    4085
+  ],
+  "s_quarter_maxima": [
+    1565,
+    2402,
+    3245,
+    4085
+  ],
+  "scope": "All cyclic bundle orderings, not glued trajectories or exact product equality.",
+  "status": "PASS_SUPPLIED_CONNECTED_PAIR_CAPACITY_CONTROL",
+  "t_candidates": 2880,
+  "t_min_max": [
+    39,
+    2854
+  ],
+  "threshold": 39582
+}
