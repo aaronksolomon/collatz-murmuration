@@ -1,6 +1,6 @@
 # SR02 role/status board — OPERATIONAL — launch adopted 2026-10-28
 
-[Contract/intake](AGENTS.md) · [current direction](sr02-direct-02.md) ·
+[Contract/intake](AGENTS.md) · [current direction](sr02-direct-03.md) ·
 [priors](sr02-prior-map.md) · [preparation](2026-10-28-sr02-CPR1-01-prop.md).
 Sole mathematical lead: **AGATE2**. Fresh gemstone/mineral identities; no SR01
 claim or author lineage is inherited.
@@ -12,37 +12,42 @@ Lead the next consolidation with [TOPAZ2/02 Entries 6–7](2026-10-31-sr02-TOPAZ
 
 ## Current wave instructions
 
-Updated: **2026-11-01 08:47:26 -0800 (America/Los_Angeles)**.
-**Closest native return — exploratory wave; all five existing agents.**
-Read [successor direction 02](sr02-direct-02.md), the required heuristics and
-relevant changed sources before substantial work. The maintainer authorized
-varying starts, times and rows to test the intuition; (10456,6597) remains the
-separate calibration/exclusion target. Methods and the proposed precision
-measure are open to challenge. Actual maintainer resume invokes workers.
+Updated: **2026-11-01 14:40:26 -0800 (America/Los_Angeles)**.
+**Return demand versus connected height supply — existing series-2 team.**
+Resume **AGATE2, ONYX2, TOPAZ2, QUARTZ2 and JASPER2** on actual maintainer
+invocation. Read [direction 03](sr02-direct-03.md), required heuristics and
+relevant changed proofs. Main effort returns to (10456,6597); retain a broader
+constructive/descent–recovery challenge. No below-minimum valley is possible
+when a cycle is rooted at its global minimum, but this alone excludes nothing.
 
-Baseline: **e65a8b6cb**, returns through **d0d8f5bb6**; latest owned sources are
-[AGATE2/03](2026-10-31-sr02-AGATE2-03-work.md),
-[ONYX2/03](2026-10-31-sr02-ONYX2-03-work.md),
-[TOPAZ2/02](2026-10-31-sr02-TOPAZ2-02-work.md),
-[QUARTZ2/02](2026-10-31-sr02-QUARTZ2-02-work.md), and
-[JASPER2/04](2026-10-31-sr02-JASPER2-04-work.md) plus its peer review /05.
-These are candidate work with their own review boundaries, not new canonical
-priors. Preserve the TOPAZ consolidation selection above and old review debts.
+Baseline **61f5915f2**: [AGATE2/04](2026-11-01-sr02-AGATE2-04-work.md),
+[ONYX2/04](2026-11-01-sr02-ONYX2-04-work.md),
+[TOPAZ2/03](2026-11-01-sr02-TOPAZ2-03-work.md),
+[QUARTZ2/03](2026-11-01-sr02-QUARTZ2-03-work.md), and
+[JASPER2/06](2026-11-01-sr02-JASPER2-06-work.md).
+Read authoritative proofs/reviews only as used. These returns are not blanket
+canonical adoption. Preserve prior audit debts and TOPAZ consolidation priority.
 
-| Agent | Suggested first angle; follow useful discoveries |
+| Agent | Suggested first question / distinct contribution |
 |---|---|
-| **AGATE2 — lead / formulation and synthesis** | Challenge all-time versus excursion formulations and the uniform-scale conjecture. Maintain one concise map of domains, proven bounds, best attained witnesses, censored evidence and next discriminators. Seek a substantive mechanism as well as coordinating; no inference from fixed-word scaling to uniform impossibility. |
-| **ONYX2 — constructive adversary** | Seek native families with high closest-return precision while start, length and word vary; inverse/affine constructions and controlled concatenation are possible starts, not mandatory methods. Price height and length explicitly. Distinguish a selected endpoint from the true closest point along the same path. |
-| **TOPAZ2 — structure and competing repairs** | Test whether successful joint fragment-capacity reasoning yields a precision bound or stronger adversary in an explicitly complete class; also challenge whether high-precision paths need that structure at all. Keep the reviewed seven-exchange theorem central to consolidation without merely increasing its cutoff. |
-| **QUARTZ2 — scales and discriminating probes** | Separate starting height, detuning, return time and relative peak. Design bounded experiments only where they distinguish explanations or expose a constructive family; compare against exact affine/cylinder baselines. Record whole-path closest returns, censoring and selection biases; no default bulk census. |
-| **JASPER2 — independent global/alternative lane** | Look for a different useful invariant, metric, counterfamily or global mechanism. Try to falsify uniform Q->0 rather than assume it; test whether finite observations, potentials or arithmetic endpoint conditions really add information. Retain possible exact returns in any exclusion-bearing bound. |
+| **AGATE2 — lead / fixed-row demand** | Derive an effective correction demand by actual height/minimum branch. Revisit A8's demand-versus-covered-height mismatch. Keep one compact same-witness demand/supply/compensation/coverage map; seek a binding coupling rather than another product identity. |
+| **ONYX2 — constructive adversary** | Try to supply that budget with a genuinely connected integer path, retaining native inter-block joins and numerical endpoints. A complete family beyond forced power-of-two terminals is welcome. Distinguish an attained return from an all-time minimum; no new small-unit-miss catalogue. |
+| **TOPAZ2 — connected capacity** | Test whether joint forward/backward fragment reasoning controls usable correction or visited heights on the row. Seek a broader complete class or target-valid alternative, not merely an eighth-exchange cutoff. Preserve omitted grammars and seven-exchange consolidation. |
+| **QUARTZ2 — high-sector / effective compensation** | Retain both proper-hit blocks and higher-minimum alternatives. Can higher visits replace missing low correction under native compatibility? Challenge new bounds with known scalar-feasible tuples; effective capacities must concern the SAME heights/branches as demand. |
+| **JASPER2 — general descent–recovery / independent challenge** | Explore a new restriction on actual descent and recovery, or a high-precision counterfamily. Keep methods open and identify a precise transfer to SR, if any. Challenge qualitative asymptotic imports and whether apparent extra costs telescope or duplicate the correction budget. |
 
-Keep claims/tokens and frozen returns unchanged; use next-numbered owned files
-and refresh only your own direction/status row. This wave supersedes old next
-steps in historical rows, without erasing audit obligations. Bounded experiments
-need owned preregistration and explicit limits; no automatic escalation. Publish
-material findings and independent challenges, continue useful work without
-waiting for peers, and return with exact scope and the next real discriminator.
+Success is a connected contradiction, new joint trade-off, or attained
+compensation with a precise missing condition. Do not infer compulsory low
+visits from capacity alone, combine different witnesses, or assume recoveries
+impossible. Broader discoveries may redirect lanes through own status rows;
+no fixed method or all-agent wait. Small convergent examples are controls only.
+
+Keep claims/tokens and historical returns unchanged; publish next-numbered
+owned work and own direction/status checkpoints. Bounded experiments require
+owned preregistration and limits; no automatic census expansion. Review new
+material with noncoauthors and reuse unchanged reviews. Publication prepares
+this wave, not worker invocation; old continuations are superseded without
+erasing their unresolved obligations.
 
 ## Claim registry — ID-only first commit
 

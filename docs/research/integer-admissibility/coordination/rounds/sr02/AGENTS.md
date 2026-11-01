@@ -16,7 +16,7 @@ Read and follow, in this order:
 1. [Shared coordination rules](../../AGENTS.md).
 2. [IA structural heuristics](../../../reference/ia-structural-heuristics.md),
    including the SR01/RP03 update in §11. Heuristics are not proved premises.
-3. [current SR02 direction](sr02-direct-02.md), [prior map](sr02-prior-map.md), then the
+3. [current SR02 direction](sr02-direct-03.md), [prior map](sr02-prior-map.md), then the
    [current board](sr02-role-status.md), which identifies your suggested start.
 4. Authoritative common context and proofs for the particular priors you use;
    no full theory-index, old blackboard or historical packet intake is required.
