@@ -1,0 +1,40 @@
+Beginning registered stage-2 scalar calculation.
+# SR02 stage 2: arbitrary-depth conservative capacity
+
+Fixed old width 1929371; strongest single bound across depths 1..21. No cap feedback or native enumeration. All 231 exact depth scores and all maximizing depths are preserved in capacity-receipt.json.
+
+| Block | N | A | Stage-1 R | New R | All maximizing b | Stage-1 L | New L |
+|:---|---:|---:|---:|---:|:---|---:|---:|
+| proper_0 | 485 | 306 | 20 | 20 | 19,20,21 | 5/3 | 5/3 |
+| proper_1 | 1539 | 971 | 65 | 71 | 17,18 | 65/12 | 71/12 |
+| proper_2 | 2593 | 1636 | 111 | 127 | 17 | 37/4 | 127/12 |
+| proper_3 | 3647 | 2301 | 157 | 183 | 16 | 157/12 | 61/4 |
+| proper_4 | 4701 | 2966 | 203 | 242 | 16 | 203/12 | 121/6 |
+| proper_5 | 5755 | 3631 | 249 | 300 | 15,16 | 83/4 | 25 |
+| proper_6 | 6809 | 4296 | 295 | 362 | 15 | 295/12 | 181/6 |
+| proper_7 | 7863 | 4961 | 340 | 424 | 15 | 85/3 | 106/3 |
+| proper_8 | 8917 | 5626 | 386 | 486 | 15 | 193/6 | 81/2 |
+| proper_9 | 9971 | 6291 | 432 | 549 | 14 | 36 | 183/4 |
+| full | 10456 | 6597 | 454 | 580 | 14 | 303/8 | 387/8 |
+
+| i | Canonical cut | Stage-1 m | Stage-1 y | Stage-1 c | Stage-2 m | Stage-2 y | Stage-2 c |
+|---:|:---:|---:|---:|---:|---:|---:|---:|
+| 0 | c=y | 66511 | 66515 | 66515 | 66511 | 66515 | 66515 |
+| 1 | c=y | 229043 | 229051 | 229051 | 228535 | 228539 | 228539 |
+| 2 | c=y | 406667 | 406675 | 406675 | 405239 | 405247 | 405247 |
+| 3 | c=y | 601691 | 601699 | 601699 | 599263 | 599267 | 599267 |
+| 4 | c=y | 816803 | 816811 | 816811 | 812971 | 812975 | 812975 |
+| 5 | c=m | 937687 | 937783 | 937687 | 933143 | 933239 | 933143 |
+| 6 | c=m | 937583 | 937883 | 937583 | 932899 | 933191 | 932899 |
+| 7 | c=m | 937535 | 938027 | 937535 | 932495 | 932987 | 932495 |
+| 8 | c=m | 937439 | 938131 | 937439 | 932095 | 932779 | 932095 |
+| 9 | c=m | 937291 | 938171 | 937291 | 931391 | 932267 | 931391 |
+
+Full c=m: reference native cap 959975; stage 1 937063; stage 2 930707.
+
+The i=0 row remains an already excluded SRNP-R4 comparison control. All other rows remain scalar upper envelopes; no joint attainment or branch exclusion is certified by the calculation.
+
+inputs_sha256: 274cab4c36a238dc75ab2a0cd096b8bf57381fa82932a003b68c63f5dbfe2c4d
+capacity_inputs_sha256: 4cc5b2499b8bd22181743cb22a5b9b023a87ee8a5d0bd8ccf163d165923b1352
+stage1_helper_sha256: 287c6cbe4f747e219ff6edf88360577ee027ea5df1e9c8b6043d5a006f735143
+stage2_code_sha256: 77b5dc1bf649beb8ef62c1f64f1246bc52ca9da31062723c5a4eeeecac48ce28
