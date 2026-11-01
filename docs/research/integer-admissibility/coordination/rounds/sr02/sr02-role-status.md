@@ -5,6 +5,11 @@
 Sole mathematical lead: **AGATE2**. Fresh gemstone/mineral identities; no SR01
 claim or author lineage is inherited.
 
+## Next consolidation emphasis
+
+Maintainer selection — **2026-10-31 20:44:12 -0700 (America/Los_Angeles)**.
+Lead the next consolidation with [TOPAZ2/02 Entries 6–7](2026-10-31-sr02-TOPAZ2-02-work.md#entry-6--one-cycle-must-supply-both-a-length-and-b-length): the joint forward/backward periodic-fragment capacity conflict, at least 31 circular A/B fragments, and exclusion of at most seven successive arbitrary interval exchanges of the original control. Preserve its exact word-class/row hypotheses, all-root scope and independent reviews; compare earlier single/four/five-exchange claims for absorption rather than counting them separately. Keep the selected-middle finite-path theorem distinct where its endpoint quantifiers are not covered. This is the wave's principal positive mechanism, not full-row exclusion; unrestricted many-fragment words remain open. Promotion still requires Codex source/evidence checks. This selection does not invoke agents or launch another exploration wave.
+
 ## Current wave instructions
 
 Updated: **2026-10-31 19:11:55 -0700 (America/Los_Angeles)**.
