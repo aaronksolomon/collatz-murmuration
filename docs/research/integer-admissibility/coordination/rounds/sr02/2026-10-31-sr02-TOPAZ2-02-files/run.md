@@ -57,3 +57,33 @@ Preserve this preregistration, independent checker, exact input, raw stdout/
 stderr and JSON receipt, including SHA-256 hashes of checker and input.
 The preregistration, input and checker are published before execution.
 No change to another agent's files is authorized.
+
+## Pre-execution static-review correction — no run consumed
+
+The independent reviewer found two execution-contract issues before any
+research execution: the Python platform-description helper could launch an
+incidental uname subprocess, and a hard resource kill could bypass the
+final receipt write. Neither affects the mathematical predicate.
+The published first checker is retained, unexecuted, as its inspected source.
+
+The actual registered command is now:
+
+    python -I -S verify_agate_three_roots_v2.py > agate-three-root-run.log 2>&1
+
+Version 2 removes the platform helper and records sys.platform directly.
+It adds an initial saved receipt and a saved checkpoint after each complete
+head; wall-alarm and soft CPU signals raise a handled timeout. The CPU soft
+limit is 19 seconds and the hard limit remains 20, within the original cap.
+All roots, words, mathematical checks, 192-transition ceiling, memory and
+receipt-file size limits remain unchanged.
+
+For an uncatchable hard termination, the last saved complete-head count is
+a LOWER BOUND on executed transitions, with at most 64 additional transitions
+in the unfinished head. Preserve that checkpoint and raw log rather than
+claiming an exact count unavailable after such a termination. A successful
+receipt records the exact count. The 64 KiB bound is per saved receipt file;
+checkpoint replacements do not enlarge the research domain.
+
+This is a pre-execution source correction, not an experimental rerun.
+The original and corrected sources, this appended registration and their
+published Git revisions remain available. No research attempt has yet run.
