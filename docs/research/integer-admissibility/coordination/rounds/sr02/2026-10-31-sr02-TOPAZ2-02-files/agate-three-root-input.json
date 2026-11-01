@@ -1,0 +1,46 @@
+{
+  "status": "AUTHOR_CHECKED_EXACT_WITNESSES_INDEPENDENT_REVIEW_PENDING",
+  "row": [10456, 6597],
+  "head_length": 64,
+  "import": "SRNP-R2: ceil((3^6597-2^6597)/(2^10456-3^6597))=605 implies eta=(2^10456-3^6597)/3^6597 < 1/604",
+  "criterion": "For a full return at m, eta*m > rho(U)/3^a because the remaining odd count is positive. A positive 604*rho(U)-m*3^a rejects the SAME integer root.",
+  "native_validation": "For each listed chronological word U, compute its numerator from odd positions. Verify its weight a and 3^a*m+rho(U)=2^64*endpoint64. An integral endpoint from an integer start forces every prescribed branch native; wrong parity introduces an uncancellable dyadic denominator.",
+  "witnesses": [
+    {
+      "m": 703,
+      "word": "1111110101111110110101110010001111011111011101110010100111011110",
+      "a": 44,
+      "endpoint64": 37624,
+      "rho_head": "1746354794169473285041",
+      "three_power": "984770902183611232881",
+      "positive_margin_604rho_minus_m3a": "362504351443283167449421",
+      "full_count_lower_root_ceiling": 1085
+    },
+    {
+      "m": 1055,
+      "word": "1111101011111101101011100100011110111110111011100101001110111100",
+      "a": 43,
+      "endpoint64": 18812,
+      "rho_head": "709048913387468103707",
+      "three_power": "328256967394537077627",
+      "positive_margin_604rho_minus_m3a": "81954443084794117742543",
+      "full_count_lower_root_ceiling": 1341
+    },
+    {
+      "m": 1583,
+      "word": "1111010111111011010111001000111101111101110111001010011101111000",
+      "a": 42,
+      "endpoint64": 9406,
+      "rho_head": "299814962127977872249",
+      "three_power": "109418989131512359209",
+      "positive_margin_604rho_minus_m3a": "7877977330114570210549",
+      "full_count_lower_root_ceiling": 1760
+    }
+  ],
+  "old_E64_initial_entries": [703, 1055, 1583, 2111],
+  "consequence": "Conditional on the adopted E64 completeness and SRNP-R4 low-minimum first-hit transfer, every target cycle on this row has m>=2111. Higher-minimum proper-hit targets already have m>=68059.",
+  "input_git_blob": "1ad48fd8f215bde3d521776d5ebf199e9cf26394",
+  "native_history_sha256": "8efc54d29581e773fb9b2093f4e7dc99b62ef712bd6a3e17149cc235af5cc9af",
+  "head_checker_sha256": "591ad0e2b5da5c657c3e2c0e1990e55169ccb4ab6d8b08d6210b85c01eb20486",
+  "full_head_receipt_sha256": "e1f78914aec1bd949b4222769ad36e3e077d083efac729ea789c2b96c2780b39"
+}
