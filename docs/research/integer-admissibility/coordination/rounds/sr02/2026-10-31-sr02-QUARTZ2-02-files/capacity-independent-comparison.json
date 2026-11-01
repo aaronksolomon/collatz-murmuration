@@ -1,0 +1,23 @@
+{
+  "all_maximizing_depth_sets_compared": 11,
+  "all_primary_depth_score_fields_compared": 1617,
+  "defect_numerator_denominator_fields_compared": 22,
+  "depth21_counts_compared": 11,
+  "depth_score_rows_compared": 231,
+  "full_cap_fields_compared": 4,
+  "incompatible_integer_hash_strings_compared": false,
+  "independent_hash_encoding": "SHA256 of exact signed ASCII base-10 integer, no LF",
+  "independent_receipt_sha256": "6047f7fc1cb319dca96988826a2673f2aa02c4e3105497cb037153be3aa44cee",
+  "mismatches": 0,
+  "occupancy_fields_compared": 63,
+  "primary_hash_encoding": {
+    "fraction": "SHA256 of ASCII reduced numerator/denominator followed by LF",
+    "integer": "SHA256 of ASCII decimal integer followed by LF"
+  },
+  "primary_receipt_sha256": "8016679459e30d691c97476526f2c38e585be4c130937c882b16da58b38acb17",
+  "proper_component_cap_fields_compared": 80,
+  "proper_final_cap_fields_compared": 30,
+  "scope": "Saved-evidence comparison only; no formula or research program rerun",
+  "selected_counts_compared": 11,
+  "status": "PASS"
+}
