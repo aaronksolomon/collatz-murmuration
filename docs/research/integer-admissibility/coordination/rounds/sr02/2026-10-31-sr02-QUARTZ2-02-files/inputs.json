@@ -1,0 +1,30 @@
+{
+  "schema": "quartz2-first-hit-root-caps-v1",
+  "owner": "QUARTZ2",
+  "claim_token": "QUARTZ2-63ce17aa-9aea-4043-875c-b711467f2523",
+  "full": {"N": 10456, "A": 6597, "defect_numerator": 303, "defect_denominator": 8},
+  "proper": [
+    {"i": 0, "N": 485, "A": 306},
+    {"i": 1, "N": 1539, "A": 971},
+    {"i": 2, "N": 2593, "A": 1636},
+    {"i": 3, "N": 3647, "A": 2301},
+    {"i": 4, "N": 4701, "A": 2966},
+    {"i": 5, "N": 5755, "A": 3631},
+    {"i": 6, "N": 6809, "A": 4296},
+    {"i": 7, "N": 7863, "A": 4961},
+    {"i": 8, "N": 8917, "A": 5626},
+    {"i": 9, "N": 9971, "A": 6291}
+  ],
+  "defect_count_offset": 44,
+  "defect_count_divisor": 23,
+  "defect_slot_denominator": 12,
+  "old_minimum_cap": 960407,
+  "old_canonical_cap": 960407,
+  "old_other_endpoint_cap": 961387,
+  "minimum_gap": 4,
+  "maximum_gap": 980,
+  "allowed_residues_mod_12": [7, 11],
+  "maximum_propagation_rounds": 4,
+  "memory_limit_bytes": 536870912,
+  "alarm_seconds": 30
+}
