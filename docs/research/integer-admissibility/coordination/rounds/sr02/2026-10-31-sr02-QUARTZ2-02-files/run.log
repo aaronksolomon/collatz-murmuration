@@ -1,0 +1,66 @@
+Beginning fixed eleven-pair scalar calculation; inputs SHA256 274cab4c36a238dc75ab2a0cd096b8bf57381fa82932a003b68c63f5dbfe2c4d
+# SR02 fixed scalar root caps
+
+Exact integer/Fraction arithmetic on the eleven registered count pairs. All displayed caps are inclusive integer upper bounds. The component bounds themselves are strict rational inequalities.
+
+These are necessary upper envelopes, not jointly attained roots or native cycles. The i=0 row is already excluded by SRNP-R4.
+
+## Full first hit: c=m, (N,A)=(10456,6597)
+
+| Old global cap | Reference F_u/D integer cap | Reference native cap | Strict defect floor | New strict integer cap | New native cap |
+|---:|---:|---:|---:|---:|---:|
+| 960407 | 959978 | 959975 | 303/8 | 937065 | 937063 |
+
+The reference baseline is nonstrict; the new defect bound is strict. The full-period 303/8 premise is not applied to proper blocks.
+
+## Proper-block inputs
+
+| i | N | A | Complement j | Required advanced slots | Strict defect floor L_i |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 485 | 306 | 9 | 20 | 5/3 |
+| 1 | 1539 | 971 | 8 | 65 | 65/12 |
+| 2 | 2593 | 1636 | 7 | 111 | 37/4 |
+| 3 | 3647 | 2301 | 6 | 157 | 157/12 |
+| 4 | 4701 | 2966 | 5 | 203 | 203/12 |
+| 5 | 5755 | 3631 | 4 | 249 | 83/4 |
+| 6 | 6809 | 4296 | 3 | 295 | 295/12 |
+| 7 | 7863 | 4961 | 2 | 340 | 85/3 |
+| 8 | 8917 | 5626 | 1 | 386 | 193/6 |
+| 9 | 9971 | 6291 | 0 | 432 | 36 |
+
+## Proper component caps before residue and cross-endpoint propagation
+
+| i | Unpenalized pair m | Unpenalized pair y | New same-cycle m | New same-cycle y | First-block d>=4 m | First-block d>=4 y |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 960988 | 960079 | 938178 | 937291 | 66513 | 66517 |
+| 1 | 960887 | 960180 | 938131 | 937441 | 229048 | 229052 |
+| 2 | 960786 | 960281 | 938033 | 937540 | 406672 | 406676 |
+| 3 | 960685 | 960382 | 937884 | 937589 | 601695 | 601699 |
+| 4 | 960584 | 960483 | 937786 | 937687 | 816807 | 816811 |
+| 5 | 960483 | 960584 | 937687 | 937786 | 1055278 | 1055282 |
+| 6 | 960382 | 960685 | 937589 | 937884 | 1321133 | 1321137 |
+| 7 | 960281 | 960786 | 937540 | 938033 | 1619493 | 1619497 |
+| 8 | 960180 | 960887 | 937441 | 938131 | 1956435 | 1956439 |
+| 9 | 960079 | 960988 | 937291 | 938178 | 2340119 | 2340123 |
+
+## Combined native caps
+
+The baseline uses the old caps, canonical orientation, native residues, and 4<=y-m<=980. New caps intersect the same premises with both component bounds and close those upper inequalities in at most four rounds. All m,y,c caps are 7 or 11 modulo 12, and m<=c is retained.
+
+| i | Canonical cut | Old closed m | Old closed y | Unpenalized pair c | New m | New y | New c | Scalar/prior status |
+|---:|:---:|---:|---:|---:|---:|---:|---:|:---|
+| 0 | c=y | 960403 | 960407 | 960079 | 66511 | 66515 | 66515 | Already excluded (SRNP-R4) |
+| 1 | c=y | 960403 | 960407 | 960179 | 229043 | 229051 | 229051 | Upper envelope only |
+| 2 | c=y | 960403 | 960407 | 960275 | 406667 | 406675 | 406675 | Upper envelope only |
+| 3 | c=y | 960403 | 960407 | 960379 | 601691 | 601699 | 601699 | Upper envelope only |
+| 4 | c=y | 960403 | 960407 | 960407 | 816803 | 816811 | 816811 | Upper envelope only |
+| 5 | c=m | 960407 | 961387 | 960407 | 937687 | 937783 | 937687 | Upper envelope only |
+| 6 | c=m | 960407 | 961387 | 960379 | 937583 | 937883 | 937583 | Upper envelope only |
+| 7 | c=m | 960407 | 961387 | 960275 | 937535 | 938027 | 937535 | Upper envelope only |
+| 8 | c=m | 960407 | 961387 | 960179 | 937439 | 938131 | 937439 | Upper envelope only |
+| 9 | c=m | 960407 | 961387 | 960079 | 937291 | 938171 | 937291 | Upper envelope only |
+
+The JSON receipt records exact rational bracket checks, residue-rounded component caps, closure rounds, and deterministic SHA256 certificates for every underlying bound and F/D input. Large fractions regenerate from the preserved fixed inputs and code; they are never converted to floats.
+
+Script SHA256: `287c6cbe4f747e219ff6edf88360577ee027ea5df1e9c8b6043d5a006f735143`.
+Inputs SHA256: `274cab4c36a238dc75ab2a0cd096b8bf57381fa82932a003b68c63f5dbfe2c4d`.
