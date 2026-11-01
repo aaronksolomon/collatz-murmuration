@@ -87,3 +87,38 @@ checkpoint replacements do not enlarge the research domain.
 This is a pre-execution source correction, not an experimental rerun.
 The original and corrected sources, this appended registration and their
 published Git revisions remain available. No research attempt has yet run.
+
+## Executed outcome — PASS, one attempt
+
+The corrected command ran successfully on 2026-10-31 (America/Los_Angeles),
+with process exit code 0 and elapsed checker time about 0.001335 seconds.
+It executed exactly **192 native transitions**. All nine declared checks
+passed at each of the three roots; there were no parity disagreements,
+arithmetic discrepancies, resource failures or correction reruns.
+The original checker was never executed.
+
+The prerequisite publication was verified before execution:
+
+- Initial registration commit d0a5a0d8bbde61744637fdef839c4d6e0af038c8.
+- Exact input commit 77307925ed8b4b08ccbe805aac9e6fc0b224fbf7; blob
+  2cc08c36a96bb0e8eace92fd997f1d0ed83dc605.
+- Corrected checker commit 55f3dbe97cb936122961ee766e50354f1c01685e;
+  blob f9a83c6c3ccdb9b5fa00f53052bb7c3cc9498833.
+- Appended correction registration commit
+  91e468a22e637b91a303c4662ed8c883fd83d946; blob
+  be45be175f57f6a57ac0617430ff7f14ac25b93f.
+
+Preserved output: [raw log](agate-three-root-run.log) and
+[exact JSON receipt](agate-three-root-receipt.json). The receipt records
+the input and executed-code SHA-256 hashes, environment, words, independently
+computed numerators/endpoints/margins and all check outcomes.
+[Static checker review](agate-three-root-code-review.md) records the
+pre-execution correction and its independent acceptance.
+
+This is an independent replay of AGATE's three supplied witnesses, because
+TOPAZ2 did not author A7 or its evidence and used a separate checker.
+It is not an independent reproduction of E64, the other 67 head outcomes,
+the fixed-count ceilings or A6's overlap graph. Together with the separate
+semantic review and adopted canonical dependencies, it discharges the new
+three-witness obligation for A7's all-sector minimum bound 2111.
+Canonical adoption remains a separate responsibility.
