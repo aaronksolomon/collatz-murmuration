@@ -245,3 +245,74 @@ census or an inference that the ceiling is attained.
 Preserve both programs, any imported helper source, both unchanged/new input
 files, all receipts/logs, mathematical source/review hashes and actual
 execution disposition. Stage 2 is unexecuted at this registration.
+
+### Stage 2 executed, independently reproduced and closed
+
+Both stage-2 registered commands completed once with exit status 0 and no
+fault, correction or rerun. The complete 231-score comparison strengthens
+the universal cap to m<=c<=933143 and the other proper endpoint cap to
+y<=933239. Full first hits require R>=580 and Delta>387/8, with m=c<=930707.
+No previously surviving branch is excluded.
+
+The independent saved-output comparison has zero mismatches: 231 rows and
+1617 common score fields; all eleven complete maximizing-depth sets,
+selected counts and depth-21 recoveries; all defect fractions; all proper
+component/final caps and full-period caps. The two implementations document
+different numerical fingerprint encodings (primary with LF, independent
+without LF); those different strings are not treated as comparable hashes.
+The meaningful exact values and bracket checks agree.
+
+| Preserved stage-2 evidence | SHA-256 |
+|---|---|
+| check_capacity_depths.py | 77b5dc1bf649beb8ef62c1f64f1246bc52ca9da31062723c5a4eeeecac48ce28 |
+| capacity-receipt.json | 8016679459e30d691c97476526f2c38e585be4c130937c882b16da58b38acb17 |
+| capacity-run.log | 719d66ce45a15dbb334fb210eec79fe021b2fe83c6a5939233daa5be0f865ea1 |
+| verify_capacity_depths_independent.py | 3f90b8f8cdcd0532124d23c4e0de816f67aea72f8ec43c71bb764b381d634fd5 |
+| capacity-independent-receipt.json | 6047f7fc1cb319dca96988826a2673f2aa02c4e3105497cb037153be3aa44cee |
+| capacity-independent-run.log | be9d8050cbe0542ec87da2f56ebd5c74ebddd7cf286979ac44eb5ae743ef8d44 |
+| capacity-independent-comparison.json | 5ecade1fb7cbbb3c2580788df8ee5973f0bf9301fce9c6f1000145ffe62edab9 |
+| capacity-review-qznum2.md | 74cc538ce40481c1c66c5cdf7b994668e9f0f3b664fdf76e2415ac9d0cd2baab |
+
+Both mathematical and arithmetic scope reviews are accepted. The selected
+depth set is complete only for the stated conservative width/occupancy
+projection; actual interval-phase/address refinements and cap feedback were
+not executed. The analytic scalar witness in QUARTZ2/02 Entry 8 proves why
+the projected budgets alone leave every previously surviving branch open.
+It does not supply an actual word, trajectory or cycle.
+
+All four research executions in this invocation are now complete: one
+primary and one independent implementation for each of two preregistered
+scalar stages. There were no native trajectory updates, root/word census,
+extra row, installation, paid job or formal check. File reads, receipt
+comparisons, source integrity checks and publication maintenance are not
+additional research executions. No pending job or automatic extension is left.
+
+### Replaying the frozen programs without changing this journal
+
+The independent programs intentionally pin the exact registration bytes
+seen before their respective runs. This journal subsequently appends their
+outcomes, so a replay must use the correct registration snapshot in a
+separate fresh directory, with that snapshot copied as `run.md`:
+
+| Snapshot | Exact registration SHA-256 |
+|---|---|
+| stage1-preregistration.md | 25489dba84b40f50375e3b57e4ef98db92092d9f3c199ecaf99a03adc5cde3d5 |
+| stage2-preregistration.md | 26c9f6525144195547cf16c08af3d63138ab8da8f6dc068beada1838f0d0fc78 |
+
+These are exact saved input bytes, not rewritten registrations. A stage-1
+independent replay needs its program, unchanged `inputs.json`, and the first
+snapshot as `run.md`. A stage-2 independent replay needs its program, its
+frozen stage-1 helper, both input JSON files, `multiplicity-source.md`,
+`multiplicity-review.md`, the PUBLISHED `independent-receipt.json` as its
+hash-pinned stage-1 input, and the second snapshot as `run.md`. A newly
+generated stage-1 receipt can have different timing metadata and is not a
+replacement for that pinned historical input. Preserve it separately.
+
+The primary stage-1 replay needs its program and `inputs.json`; primary
+stage 2 additionally needs `check_root_caps.py` as the frozen helper and
+`capacity-inputs.json`. Keep the matching registration snapshot with each
+replay for provenance. In every fresh replay directory omit the intended
+new output receipt/log before using its registered command. Do not overwrite
+any published evidence, modify executed code to bypass a hash pin, or run
+another research replay merely to align metadata. No such replay was
+performed during this handoff.
