@@ -1,0 +1,73 @@
+CHECKPOINT: registered bytes and exact eleven-pair domain verified
+CHECKPOINT: direct scalar sum complete for N=485 A=306
+CHECKPOINT: direct scalar sum complete for N=1539 A=971
+CHECKPOINT: direct scalar sum complete for N=2593 A=1636
+CHECKPOINT: direct scalar sum complete for N=3647 A=2301
+CHECKPOINT: direct scalar sum complete for N=4701 A=2966
+CHECKPOINT: direct scalar sum complete for N=5755 A=3631
+CHECKPOINT: direct scalar sum complete for N=6809 A=4296
+CHECKPOINT: direct scalar sum complete for N=7863 A=4961
+CHECKPOINT: direct scalar sum complete for N=8917 A=5626
+CHECKPOINT: direct scalar sum complete for N=9971 A=6291
+CHECKPOINT: direct scalar sum complete for N=10456 A=6597
+CHECKPOINT: full-first-hit strict cap and own baseline evaluated
+CHECKPOINT: proper orientation i=0 and complement verified
+CHECKPOINT: proper orientation i=1 and complement verified
+CHECKPOINT: proper orientation i=2 and complement verified
+CHECKPOINT: proper orientation i=3 and complement verified
+CHECKPOINT: proper orientation i=4 and complement verified
+CHECKPOINT: proper orientation i=5 and complement verified
+CHECKPOINT: proper orientation i=6 and complement verified
+CHECKPOINT: proper orientation i=7 and complement verified
+CHECKPOINT: proper orientation i=8 and complement verified
+CHECKPOINT: proper orientation i=9 and complement verified
+
+FULL FIRST HIT
+generic comparison count = 453
+selected defect floor = 303/8; selected slot count = 454
+strict integer cap = 937065; residue/final m=c cap = 937063
+own unpenalized integer/residue caps = 959978 / 959975
+
+PROPER COMPONENT CAPS: each cell is integer_cap/residue_cap
+i | paired_m | paired_y | gap_m | gap_y
+0 | 938178/938171 | 937291/937291 | 66513/66511 | 66517/66515
+1 | 938131/938131 | 937441/937439 | 229048/229043 | 229052/229051
+2 | 938033/938027 | 937540/937535 | 406672/406667 | 406676/406675
+3 | 937884/937883 | 937589/937583 | 601695/601691 | 601699/601699
+4 | 937786/937783 | 937687/937687 | 816807/816803 | 816811/816811
+5 | 937687/937687 | 937786/937783 | 1055278/1055275 | 1055282/1055279
+6 | 937589/937583 | 937884/937883 | 1321133/1321127 | 1321137/1321135
+7 | 937540/937535 | 938033/938027 | 1619493/1619491 | 1619497/1619495
+8 | 937441/937439 | 938131/938131 | 1956435/1956431 | 1956439/1956439
+9 | 937291/937291 | 938178/938171 | 2340119/2340119 | 2340123/2340119
+
+UNPENALIZED PAIRED COMPARISONS: integer_cap/residue_cap
+i | m | y
+0 | 960988/960983 | 960079/960079
+1 | 960887/960887 | 960180/960179
+2 | 960786/960779 | 960281/960275
+3 | 960685/960683 | 960382/960379
+4 | 960584/960583 | 960483/960479
+5 | 960483/960479 | 960584/960583
+6 | 960382/960379 | 960685/960683
+7 | 960281/960275 | 960786/960779
+8 | 960180/960179 | 960887/960887
+9 | 960079/960079 | 960988/960983
+
+FINAL BRANCH CAPS (i=0 is an already excluded comparison)
+i | N | A | r | complement | m | y | c | c_variable
+0 | 485 | 306 | 20 | 9 | 66511 | 66515 | 66515 | y
+1 | 1539 | 971 | 65 | 8 | 229043 | 229051 | 229051 | y
+2 | 2593 | 1636 | 111 | 7 | 406667 | 406675 | 406675 | y
+3 | 3647 | 2301 | 157 | 6 | 601691 | 601699 | 601699 | y
+4 | 4701 | 2966 | 203 | 5 | 816803 | 816811 | 816811 | y
+5 | 5755 | 3631 | 249 | 4 | 937687 | 937783 | 937687 | m
+6 | 6809 | 4296 | 295 | 3 | 937583 | 937883 | 937583 | m
+7 | 7863 | 4961 | 340 | 2 | 937535 | 938027 | 937535 | m
+8 | 8917 | 5626 | 386 | 1 | 937439 | 938131 | 937439 | m
+9 | 9971 | 6291 | 432 | 0 | 937291 | 938171 | 937291 | m
+
+GLOBAL COVER {"attainment_or_cycle_exclusion_claimed": false, "canonical_cap": 937687, "canonical_improvement": 22720, "covered_cases": ["full_first_hit", "proper_i=1", "proper_i=2", "proper_i=3", "proper_i=4", "proper_i=5", "proper_i=6", "proper_i=7", "proper_i=8", "proper_i=9"], "excluded_control_omitted": "proper_i=0, already excluded by SRNP-R4", "minimum_cap": 937687, "old_global_cap": 960407, "other_proper_endpoint_cap": 938171}
+BRACKET CHECKS: 41 strict, 21 non-strict comparison envelopes; PASS
+RECEIPT_SHA256 f6a34d1ebd6972f5a88e5e14bfe1a3bdd757e0d99de0d1a4ded98389fc407c98
+COMPLETED in 0.075851 wall seconds and 0.072801 CPU seconds
