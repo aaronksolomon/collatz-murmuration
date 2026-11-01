@@ -1,0 +1,71 @@
+CHECKPOINT: registered stage-two bytes, old width, and own helper verified
+CHECKPOINT: 21 scores and direct F sum complete for N=485 A=306
+CHECKPOINT: 21 scores and direct F sum complete for N=1539 A=971
+CHECKPOINT: 21 scores and direct F sum complete for N=2593 A=1636
+CHECKPOINT: 21 scores and direct F sum complete for N=3647 A=2301
+CHECKPOINT: 21 scores and direct F sum complete for N=4701 A=2966
+CHECKPOINT: 21 scores and direct F sum complete for N=5755 A=3631
+CHECKPOINT: 21 scores and direct F sum complete for N=6809 A=4296
+CHECKPOINT: 21 scores and direct F sum complete for N=7863 A=4961
+CHECKPOINT: 21 scores and direct F sum complete for N=8917 A=5626
+CHECKPOINT: 21 scores and direct F sum complete for N=9971 A=6291
+CHECKPOINT: 21 scores and direct F sum complete for N=10456 A=6597
+CHECKPOINT: full-first-hit new strict cap evaluated
+CHECKPOINT: new cap intersection complete for proper i=0
+CHECKPOINT: new cap intersection complete for proper i=1
+CHECKPOINT: new cap intersection complete for proper i=2
+CHECKPOINT: new cap intersection complete for proper i=3
+CHECKPOINT: new cap intersection complete for proper i=4
+CHECKPOINT: new cap intersection complete for proper i=5
+CHECKPOINT: new cap intersection complete for proper i=6
+CHECKPOINT: new cap intersection complete for proper i=7
+CHECKPOINT: new cap intersection complete for proper i=8
+CHECKPOINT: new cap intersection complete for proper i=9
+
+EXACT CAPACITY DEPTH WINNERS; all 231 scores saved in receipt
+case | N | A | depth21 | selected R | all maximizing b | strict L
+0 | 485 | 306 | 20 | 20 | 19,20,21 | 5/3
+1 | 1539 | 971 | 65 | 71 | 17,18 | 71/12
+2 | 2593 | 1636 | 111 | 127 | 17 | 127/12
+3 | 3647 | 2301 | 157 | 183 | 16 | 61/4
+4 | 4701 | 2966 | 203 | 242 | 16 | 121/6
+5 | 5755 | 3631 | 249 | 300 | 15,16 | 25
+6 | 6809 | 4296 | 295 | 362 | 15 | 181/6
+7 | 7863 | 4961 | 340 | 424 | 15 | 106/3
+8 | 8917 | 5626 | 386 | 486 | 15 | 81/2
+9 | 9971 | 6291 | 432 | 549 | 14 | 183/4
+full | 10456 | 6597 | 454 | 580 | 14 | 387/8
+
+PROPER COMPONENT CAPS: integer_cap/residue_cap
+i | paired_m | paired_y | gap_m | gap_y
+0 | 932273/932267 | 931393/931391 | 66513/66511 | 66517/66515
+1 | 932782/932779 | 932097/932095 | 228537/228535 | 228541/228539
+2 | 932987/932987 | 932498/932495 | 405246/405239 | 405250/405247
+3 | 933192/933191 | 932899/932899 | 599265/599263 | 599269/599267
+4 | 933246/933239 | 933148/933143 | 812974/812971 | 812978/812975
+5 | 933148/933143 | 933246/933239 | 1049994/1049987 | 1049998/1049995
+6 | 932899/932899 | 933192/933191 | 1313793/1313791 | 1313797/1313795
+7 | 932498/932495 | 932987/932987 | 1609729/1609727 | 1609733/1609727
+8 | 932097/932095 | 932782/932779 | 1944056/1944055 | 1944060/1944059
+9 | 931393/931391 | 932273/932267 | 2324631/2324627 | 2324635/2324635
+
+FULL FIRST HIT
+strict integer cap = 930713; final m=c cap = 930707; stage1 cap = 937063
+
+FINAL BRANCH CAPS; i=0 remains an already excluded comparison
+i | m | y | c | canonical variable
+0 | 66511 | 66515 | 66515 | y
+1 | 228535 | 228539 | 228539 | y
+2 | 405239 | 405247 | 405247 | y
+3 | 599263 | 599267 | 599267 | y
+4 | 812971 | 812975 | 812975 | y
+5 | 933143 | 933239 | 933143 | m
+6 | 932899 | 933191 | 932899 | m
+7 | 932495 | 932987 | 932495 | m
+8 | 932095 | 932779 | 932095 | m
+9 | 931391 | 932267 | 931391 | m
+
+GLOBAL COVER {"attainment_or_new_branch_exclusion_claimed": false, "canonical_cap": 933143, "covered_cases": ["full_first_hit", "proper_i=1", "proper_i=2", "proper_i=3", "proper_i=4", "proper_i=5", "proper_i=6", "proper_i=7", "proper_i=8", "proper_i=9"], "excluded_control_omitted": "proper_i=0, already excluded by SRNP-R4", "improvement_vs_old_adopted_cap": 27264, "improvement_vs_stage1": 4544, "minimum_cap": 933143, "old_adopted_cap": 960407, "other_proper_endpoint_cap": 933239, "stage1_comparison_cap": 937687}
+PASS: 231 score ceilings, 11 depth21 recoveries, 11 first-hit power predicates, 41 strict rational caps, and stage1 dominance.
+RECEIPT_SHA256 6047f7fc1cb319dca96988826a2673f2aa02c4e3105497cb037153be3aa44cee
+COMPLETED in 0.109621 wall seconds and 0.108380 CPU seconds
