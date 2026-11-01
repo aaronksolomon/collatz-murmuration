@@ -1,0 +1,71 @@
+{
+  "initial_comparison_preserved": true,
+  "initial_comparison_sha256": "726b3ed499a7da30d047baa64c3a63877a8fc0d29d46efcc9260593ab9e0ff60",
+  "lossless_trace_mismatches": 0,
+  "native_updates_executed": 0,
+  "normalization": {
+    "primary_proper": "independent_proper",
+    "primary_terminal": "independent_endpoint"
+  },
+  "numerical_mismatches": 0,
+  "resolved_checks": [
+    {
+      "independent_equivalent": "endpoint",
+      "match": true,
+      "primary_label": "balanced-A5-base",
+      "primary_side": "terminal",
+      "time": 8
+    },
+    {
+      "independent_equivalent": "endpoint",
+      "match": true,
+      "primary_label": "balanced-A5-tall",
+      "primary_side": "terminal",
+      "time": 8
+    },
+    {
+      "independent_equivalent": "endpoint",
+      "match": true,
+      "primary_label": "balanced-A41-base",
+      "primary_side": "terminal",
+      "time": 65
+    },
+    {
+      "independent_equivalent": "endpoint",
+      "match": true,
+      "primary_label": "balanced-A41-tall",
+      "primary_side": "terminal",
+      "time": 65
+    },
+    {
+      "independent_equivalent": "endpoint",
+      "match": true,
+      "primary_label": "balanced-A306-base",
+      "primary_side": "terminal",
+      "time": 485
+    },
+    {
+      "independent_equivalent": "endpoint",
+      "match": true,
+      "primary_label": "balanced-A306-tall",
+      "primary_side": "terminal",
+      "time": 485
+    },
+    {
+      "independent_equivalent": "proper",
+      "match": true,
+      "primary_label": "balanced-A665-base",
+      "primary_side": "proper",
+      "time": 1054
+    },
+    {
+      "independent_equivalent": "proper",
+      "match": true,
+      "primary_label": "balanced-A665-tall",
+      "primary_side": "proper",
+      "time": 1054
+    }
+  ],
+  "status": "MATCH_AFTER_EXPLICIT_LABEL_NORMALIZATION",
+  "unresolved_mismatches": []
+}
