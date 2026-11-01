@@ -1,0 +1,46 @@
+m=   607 width64    H=     670 demand>=    0 cap<=   10 raw=       10 clock=[5] NONBINDING
+m=   607 width1024  H=    1630 demand>=    0 cap<=  256 raw=      256 clock=[8, 10] NONBINDING
+m=   607 width65536 H=   66142 demand>=    0 cap<= 6597 raw=    24162 clock=[16] NONBINDING
+m=   607 H0         H= 1332544 demand>=    1 cap<= 6597 raw=   527881 clock=[17] NONBINDING
+m=   607 2H0        H= 2665088 demand>=    2 cap<= 6597 raw=  1007703 clock=[20] NONBINDING
+m=   607 4H0        H= 5330176 demand>=    3 cap<= 6597 raw=  1966693 clock=[21] NONBINDING
+m=  2111 width64    H=    2174 demand>=    0 cap<=   10 raw=       10 clock=[5] NONBINDING
+m=  2111 width1024  H=    3134 demand>=    0 cap<=  176 raw=      176 clock=[7] NONBINDING
+m=  2111 width65536 H=   67646 demand>=    0 cap<= 6597 raw=    21219 clock=[16] NONBINDING
+m=  2111 H0         H= 1332544 demand>=    1 cap<= 6597 raw=   521646 clock=[17] NONBINDING
+m=  2111 2H0        H= 2665088 demand>=    6 cap<= 6597 raw=  1000419 clock=[20] NONBINDING
+m=  2111 4H0        H= 5330176 demand>=    8 cap<= 6597 raw=  1957905 clock=[21] NONBINDING
+m= 68059 width64    H=   68122 demand>=    0 cap<=   10 raw=       10 clock=[5] NONBINDING
+m= 68059 width1024  H=   69082 demand>=    0 cap<=  116 raw=      116 clock=[8] NONBINDING
+m= 68059 width65536 H=  133594 demand>=    0 cap<= 6597 raw=     9520 clock=[14] NONBINDING
+m= 68059 H0         H= 1332544 demand>=    1 cap<= 6597 raw=   359700 clock=[18] NONBINDING
+m= 68059 2H0        H= 2665088 demand>=  173 cap<= 6597 raw=   787433 clock=[18] NONBINDING
+m= 68059 4H0        H= 5330176 demand>=  256 cap<= 6597 raw=  1760029 clock=[21] NONBINDING
+m=933143 width64    H=  933206 demand>=    0 cap<=   10 raw=       10 clock=[5] NONBINDING
+m=933143 width1024  H=  934166 demand>=    0 cap<=  116 raw=      116 clock=[8] NONBINDING
+m=933143 width65536 H=  998678 demand>=    0 cap<= 4944 raw=     4944 clock=[16] NONBINDING
+m=933143 H0         H= 1332544 demand>=    1 cap<= 6597 raw=    43556 clock=[18] NONBINDING
+m=933143 2H0        H= 2665088 demand>= 3555 cap<= 6597 raw=   252016 clock=[19] NONBINDING
+m=933143 4H0        H= 5330176 demand>= 4201 cap<= 6597 raw=   848830 clock=[20] NONBINDING
+m=960407 width64    H=  960470 demand>=    0 cap<=   10 raw=       10 clock=[5] NONBINDING
+m=960407 width1024  H=  961430 demand>=    0 cap<=  116 raw=      116 clock=[8] NONBINDING
+m=960407 width65536 H= 1025942 demand>=    0 cap<= 4944 raw=     4944 clock=[16] NONBINDING
+m=960407 H0         H= 1332544 demand>=    1 cap<= 6597 raw=    41676 clock=[15] NONBINDING
+m=960407 2H0        H= 2665088 demand>= 3717 cap<= 6597 raw=   252016 clock=[19] NONBINDING
+m=960407 4H0        H= 5330176 demand>= 4350 cap<= 6597 raw=   848830 clock=[20] NONBINDING
+{
+  "status": "PASS_AUTHOR_FINITE_ENVELOPE_PANEL",
+  "scope": "30 declared symbolic envelope cases; no orbit/root census",
+  "python": "3.13.5",
+  "source_sha256": "259c37be8c014e83494258d7bcf4e2af3eb97ed7013ca6eb6b8f18409fc48de7",
+  "n": 10456,
+  "u": 6597,
+  "D_sha256": "ba0c08aedf7ae3baa078f4e222c5f3bb141ce98663e48563eacb30077e316ebb",
+  "two_n_sha256": "f8e8f4b1dc1558b27c335dcc77887635ed76140fe5664ecc98b21bb0faa340c8",
+  "H0": 1332544,
+  "symbolic_words": 255,
+  "envelope_group_evaluations": 62400,
+  "native_trajectory_updates": 0,
+  "binding_cases": 0,
+  "elapsed_seconds": 0.327529
+}
