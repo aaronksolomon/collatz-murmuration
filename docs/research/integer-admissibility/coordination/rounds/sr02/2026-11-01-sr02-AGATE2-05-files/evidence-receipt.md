@@ -15,7 +15,7 @@ The small2111 word and its elementary sufficient margin were formatted from the 
 
 ## 2. Exact inputs and imported evidence
 
-Input [AGATE2/03 head-summary.csv](../../2026-10-31-sr02-AGATE2-03-files/head-summary.csv) has3531 bytes, Git blob `2e6fa6dcaa0c720aaa8062e1c0f1515f0006ea98`, SHA-256
+Input [AGATE2/03 head-summary.csv](../2026-10-31-sr02-AGATE2-03-files/head-summary.csv) has3531 bytes, Git blob `2e6fa6dcaa0c720aaa8062e1c0f1515f0006ea98`, SHA-256
 `4230856ae9959ee5f9af5d3b2d840dc3e95364e80a007d1823907087df213d61`.
 The executed budget checker rejects any other input Git blob. It verifies each saved affine endpoint equation and reproduces every old lower-root ceiling before adding the new valuation condition.
 
@@ -56,6 +56,14 @@ Compare the exact mathematical fields, not whole output bytes. Elapsed time, Pyt
 
 The supplied2111 history's historical hash is SHA-256 of json.dumps(history) without a final newline. The packaged saved-2111-history.json adds one final newline, so its file hash is different and recorded in the manifest; the scientific list is identical.
 
-## 5. Scientific review status
+## 5. Initial scientific review status
 
-A9/A10/A11 and the A12 short-fragment composition remain author-proved candidates at this receipt's cutoff. Named requests seek noncoauthor semantic challenge and, for promotion-critical finite results, an independent replay. The separate [peer review](peer-review.md) is AGATE's review of TOPAZ/ONYX deductions, not a review of AGATE's own work. Neither a saved PASS, agreement, publication, nor a file hash substitutes for independent review or Codex adoption.
+At the initial receipt/packaging cutoff, A9/A10/A11 and the A12 short-fragment composition remained author-proved candidates awaiting their new noncoauthor challenge. The separate [peer review](peer-review.md) is AGATE's review of TOPAZ/ONYX deductions, not a review of AGATE's own work. Neither a saved PASS, agreement, publication, nor a file hash substitutes for independent review or Codex adoption. This historical initial status, also retained in the computational archive, is updated by the actual later source inspection below; no executed evidence was changed.
+
+## 6. Late source-pinned review uptake
+
+TOPAZ's [A9/A10 review](../2026-11-01-sr02-TOPAZ2-04-files/late-agate-review.md), blob `5849158df5a1a05b30e3725ad26150515e870682`, independently ACCEPTS A9.1–A9.3, including the2111 native affine certificate, its small positive integer margin, and the all-sector bound m>=4255 under the unchanged canonical imports. It checks the certificate as exact proof arithmetic, not by executing a native trajectory. It also ACCEPTS A10's analytic source/anchor and proper-time guards, conditionally on the finite maxima.
+
+The same review explicitly does NOT reproduce the70-head scan,48-source list,38/39 finite strengthening, unique depth-four window or the full-count ceiling2281. The executed scripts and compact outputs were not yet published at that review's original cutoff; they are now available at the verified paths above. Raw full outputs are delivered in the archive, not misreported as individually uploaded files.
+
+TOPAZ's [A11 analytic review](../2026-11-01-sr02-TOPAZ2-04-files/late-agate-a11-review.md), blob `bdb59f5ab07603b360aa0854070625f2a2eb7e3c`, independently ACCEPTS A11.1–A11.6, including the rational activation bound, explicitly restricted word10 envelope and distinct-integer surplus inventory. It does not reproduce the long decimal/series enclosures. A12's new composition remains author-only. Codex promotion and adoption-critical replay remain separate.
