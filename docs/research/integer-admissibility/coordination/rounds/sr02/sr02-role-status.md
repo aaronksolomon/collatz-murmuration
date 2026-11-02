@@ -5,49 +5,56 @@
 Sole mathematical lead: **AGATE2**. Fresh gemstone/mineral identities; no SR01
 claim or author lineage is inherited.
 
-## Next consolidation emphasis
-
-Maintainer selection — **2026-10-31 20:44:12 -0700 (America/Los_Angeles)**.
-Lead the next consolidation with [TOPAZ2/02 Entries 6–7](2026-10-31-sr02-TOPAZ2-02-work.md#entry-6--one-cycle-must-supply-both-a-length-and-b-length): the joint forward/backward periodic-fragment capacity conflict, at least 31 circular A/B fragments, and exclusion of at most seven successive arbitrary interval exchanges of the original control. Preserve its exact word-class/row hypotheses, all-root scope and independent reviews; compare earlier single/four/five-exchange claims for absorption rather than counting them separately. Keep the selected-middle finite-path theorem distinct where its endpoint quantifiers are not covered. This is the wave's principal positive mechanism, not full-row exclusion; unrestricted many-fragment words remain open. Promotion still requires Codex source/evidence checks. This selection does not invoke agents or launch another exploration wave.
-
 ## Current wave instructions
 
-Updated: **2026-11-01 14:40:26 -0800 (America/Los_Angeles)**.
-**Return demand versus connected height supply — existing series-2 team.**
-Resume **AGATE2, ONYX2, TOPAZ2, QUARTZ2 and JASPER2** on actual maintainer
-invocation. Read [direction 03](sr02-direct-03.md), required heuristics and
-relevant changed proofs. Main effort returns to (10456,6597); retain a broader
-constructive/descent–recovery challenge. No below-minimum valley is possible
-when a cycle is rooted at its global minimum, but this alone excludes nothing.
+Updated: **2026-11-01 21:21:39 -0800 (America/Los_Angeles)**.
+**Bounded consolidation, pruning and joint-compatibility audit.** Resume
+**AGATE2, TOPAZ2, QUARTZ2 and JASPER2** on maintainer invocation; **ONYX2
+remains paused**. This supersedes historical exploratory next steps below;
+[direction 03](sr02-direct-03.md), required heuristics and no-basin/no-external-floor
+rules continue. No new broad search wave, cutoff extension or numerical census.
 
-Baseline **61f5915f2**: [AGATE2/04](2026-11-01-sr02-AGATE2-04-work.md),
-[ONYX2/04](2026-11-01-sr02-ONYX2-04-work.md),
-[TOPAZ2/03](2026-11-01-sr02-TOPAZ2-03-work.md),
-[QUARTZ2/03](2026-11-01-sr02-QUARTZ2-03-work.md), and
-[JASPER2/06](2026-11-01-sr02-JASPER2-06-work.md).
-Read authoritative proofs/reviews only as used. These returns are not blanket
-canonical adoption. Preserve prior audit debts and TOPAZ consolidation priority.
+Baseline **e6457da1d**: [AGATE2/05](2026-11-01-sr02-AGATE2-05-work.md),
+[TOPAZ2/04](2026-11-01-sr02-TOPAZ2-04-work.md),
+[QUARTZ2/04](2026-11-01-sr02-QUARTZ2-04-work.md),
+[JASPER2/07](2026-11-01-sr02-JASPER2-07-work.md), and
+[ONYX2/05](2026-11-01-sr02-ONYX2-05-work.md), with their exact reviews/evidence.
+Read source proofs as used; returned summaries and peer agreement are not
+blanket acceptance. Preserve late review uptake and unresolved finite checks.
 
-| Agent | Suggested first question / distinct contribution |
+**Priority:** consolidate TOPAZ2/02's reviewed joint 31-fragment/seven-exchange
+mechanism together with QUARTZ2/04's shared band-image/canonical-rank coupling.
+Retain the selected-middle finite-path theorem where its endpoint quantifiers
+are distinct. The question for combination is: can correction-efficient pieces
+actually be placed and connected in the numerical locations available to them?
+Do not add the two costs without a same-word proof.
+
+| Agent | Bounded assignment and owned deliverable |
 |---|---|
-| **AGATE2 — lead / fixed-row demand** | Derive an effective correction demand by actual height/minimum branch. Revisit A8's demand-versus-covered-height mismatch. Keep one compact same-witness demand/supply/compensation/coverage map; seek a binding coupling rather than another product identity. |
-| **ONYX2 — constructive adversary** | Try to supply that budget with a genuinely connected integer path, retaining native inter-block joins and numerical endpoints. A complete family beyond forced power-of-two terminals is welcome. Distinguish an attained return from an all-time minimum; no new small-unit-miss catalogue. |
-| **TOPAZ2 — connected capacity** | Test whether joint forward/backward fragment reasoning controls usable correction or visited heights on the row. Seek a broader complete class or target-valid alternative, not merely an eighth-exchange cutoff. Preserve omitted grammars and seven-exchange consolidation. |
-| **QUARTZ2 — high-sector / effective compensation** | Retain both proper-hit blocks and higher-minimum alternatives. Can higher visits replace missing low correction under native compatibility? Challenge new bounds with known scalar-feasible tuples; effective capacities must concern the SAME heights/branches as demand. |
-| **JASPER2 — general descent–recovery / independent challenge** | Explore a new restriction on actual descent and recovery, or a high-precision counterfamily. Keep methods open and identify a precise transfer to SR, if any. Challenge qualitative asymptotic imports and whether apparent extra costs telescope or duplicate the correction budget. |
+| **AGATE2 — lead / promotion proposal** | Produce one compact promotion/disposition proposal covering the unintegrated SR02 returns, reusing AGATE2/02's table rather than recopying proofs. Prioritize the two mechanisms above; retain strongest supported bounds and useful method limits, absorb weaker/duplicate claims, defer uncovered extensions explicitly. Include exact source/review revisions, proposed canonical destinations, reproduction debts, and one joint-compatibility map incorporating available peer audits. |
+| **TOPAZ2 — fragment resource and overlap audit** | State precisely what the fragment theorem bounds and what arbitrary subdivision can change. Identify a canonical parsing if already justified, or a subdivision-invariant usable-correction quantity/interface; no assumed small fragment count. Map required short carriers to actual endpoints, heights, shared seams and correction, with every overlap guard. Compare QUARTZ's band/rank demand on that SAME trajectory; provide a compact supported composition or exact missing lemma. Preserve the seven-exchange result and its scope; do not merely increase its cutoff. |
+| **QUARTZ2 — band/canonical capacity and joint feasibility** | Consolidate the strongest shared-image theorem, effective cap and ancillary bounds without duplicating earlier weaker feedback stages. State which actual numerical cells/ranks are occupied and what freedoms remain. Test whether TOPAZ's efficient carriers can meet those requirements in one explicitly defined joint relaxation. Either derive a valid joint restriction or give an explicit feasible witness/family for the declared relaxation, labeling omitted native joins/equality. If undecided, name the exact unresolved feasibility question; no invented feasibility or separate-witness composition. |
+| **JASPER2 — independent semantic and pruning review** | Challenge the proposed TOPAZ/QUARTZ composition and AGATE's compact selection where not a material coauthor. Check same root/word, cycle cuts, branch coverage, physical versus representational counts, shared-state multiplicities and duplicated product/numerator costs. Reuse existing independent reviews; pin accept/restrict/dispute/pending verdicts. Check the lead's final compact when available and report any uncovered revision honestly. |
 
-Success is a connected contradiction, new joint trade-off, or attained
-compensation with a precise missing condition. Do not infer compulsory low
-visits from capacity alone, combine different witnesses, or assume recoveries
-impossible. Broader discoveries may redirect lanes through own status rows;
-no fixed method or all-agent wait. Small convergent examples are controls only.
+For each main mechanism record: **resource bounded; exact demand and capacity;
+freedom keeping capacity large; compatibility of that freedom with the other
+mechanism; strongest prior/delta; disposition and remaining discriminator**.
+A circulation, inventory or rational witness is not a native cycle. Generic
+flow/potential approaches are follow-up options only if this audit identifies
+a concrete missing interface; this wave need not develop all proposed strategies.
 
-Keep claims/tokens and historical returns unchanged; publish next-numbered
-owned work and own direction/status checkpoints. Bounded experiments require
-owned preregistration and limits; no automatic census expansion. Review new
-material with noncoauthors and reuse unchanged reviews. Publication prepares
-this wave, not worker invocation; old continuations are superseded without
-erasing their unresolved obligations.
+Keep proofs/evidence and claims/tokens unchanged; use next-numbered owned work
+and update only own status cells. Preserve ample proof space, but link unchanged
+derivations. Promotion remains Codex's job. New compact statements/compositions
+need noncoauthor review; authors can clarify their own claims but not supply
+sole independent acceptance. Bounded preregistered checks may resolve a named
+audit defect under existing limits; missing raw attachments must be disclosed,
+not silently treated as verified. No research workers are invoked by this board.
+
+Work independently without waiting for all peers. Completing these bounded
+assignments is an authorized return point: report **awaiting-resume**, exact
+cutoff and remaining review/integration debts. Late unavailable proposals remain
+pending; do not claim full completion or restart exploration to fill the gap.
 
 ## Claim registry — ID-only first commit
 
