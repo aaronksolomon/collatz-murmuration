@@ -1,0 +1,103 @@
+{
+  "all_core_candidate_rules": true,
+  "all_core_products": true,
+  "all_guarded_global_rules": true,
+  "all_guarded_time_bounds": true,
+  "case_count": 72,
+  "censored_cases": [],
+  "code_sha256": "6f973ad8d379ec99ec48873bc9e439a56d872a760094a43477060e6bda0d96e3",
+  "common_terminal_peak": 26,
+  "elapsed_seconds": 0.020862936000071386,
+  "exact_returns": [],
+  "fixed_row_scalar_flags": [
+    true,
+    true
+  ],
+  "guarded_cases": 59,
+  "maximum_core_length": 75,
+  "maximum_state_bits": 73,
+  "maximum_trace_updates": 86,
+  "modular_exponent_trials": 74,
+  "native_updates": 2140,
+  "paths_sha256": "b6f1b918c1d2bdd10dd0204b020211d55ad2f49fa1027c3a34c9c30d8f109b7d",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "review": "Author execution only; not independent semantic review.",
+  "status": "PASS_FIXED_TERMINAL_CLASS_CHECK",
+  "terminal_peaks": {
+    "5": 8,
+    "7": 26,
+    "11": 26
+  },
+  "unguarded_cases": 13,
+  "unguarded_global_differences": [
+    {
+      "X": 9,
+      "all_time": [
+        1,
+        8
+      ],
+      "core": [
+        2,
+        2
+      ],
+      "parameters": [
+        0,
+        1,
+        1,
+        7
+      ]
+    },
+    {
+      "X": 18,
+      "all_time": [
+        1,
+        5
+      ],
+      "core": [
+        4,
+        2
+      ],
+      "parameters": [
+        1,
+        1,
+        1,
+        7
+      ]
+    },
+    {
+      "X": 29,
+      "all_time": [
+        3,
+        5
+      ],
+      "core": [
+        7,
+        2
+      ],
+      "parameters": [
+        0,
+        1,
+        2,
+        11
+      ]
+    },
+    {
+      "X": 19,
+      "all_time": [
+        1,
+        8
+      ],
+      "core": [
+        3,
+        3
+      ],
+      "parameters": [
+        0,
+        2,
+        2,
+        11
+      ]
+    }
+  ]
+}
