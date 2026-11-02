@@ -1,0 +1,205 @@
+{
+  "checks": {
+    "R400_case_negative": true,
+    "R400_case_zero": true,
+    "adopted_Q_width": true,
+    "anchor_determinant": true,
+    "anchor_equality_counts": true,
+    "canonical_ceiling_641": true,
+    "canonical_ceiling_853": true,
+    "canonical_ceiling_857": true,
+    "canonical_envelope": true,
+    "companion_coefficients": true,
+    "companion_nonfiring": true,
+    "eta_upper": true,
+    "final_gap_below940": true,
+    "final_gap_lattice": true,
+    "image_b5_915263": true,
+    "image_b5_915479": true,
+    "image_b5_933143": true,
+    "lower_envelope_ceiling": true,
+    "lower_short_approximant": true,
+    "old_gap_below956": true,
+    "old_gap_lattice": true,
+    "positive_determinant": true,
+    "price_excess_641": true,
+    "price_excess_853": true,
+    "price_excess_857": true,
+    "price_positive_641": true,
+    "price_positive_853": true,
+    "price_positive_857": true,
+    "proper_endpoint_cap": true,
+    "row_content": true,
+    "row_coprime": true,
+    "short_contraction_bound": true,
+    "short_expansion_bound": true,
+    "short_odd_count_bound": true,
+    "source_cell_display": true,
+    "source_cell_fixed_b6": true,
+    "v2_capacity_and_tail": true,
+    "v2_exceptional_ranks": true,
+    "v2_rounded_modulus": true,
+    "v3_exceptional_ranks": true
+  },
+  "counters": {
+    "canonical_summands": 6597,
+    "max_integer_bits": 10467,
+    "native_updates": 0,
+    "root_candidates": 0,
+    "word_candidates": 0
+  },
+  "elapsed_seconds": 0.010189013999479357,
+  "error": null,
+  "implementation": "primary-horner",
+  "python": "3.12.14",
+  "source_sha256": "b31ecd88f9c1323e4472e778e98fa24424000ef6ea2f6936f45f89bb5963861b",
+  "status": "PASS",
+  "values": {
+    "canonical_prices": [
+      {
+        "advanced_high_count": 641,
+        "excess": {
+          "denominator": "1603071",
+          "numerator": "366428"
+        },
+        "native_c_cap": 927023,
+        "price": {
+          "denominator": "6412284",
+          "numerator": "355194125"
+        },
+        "rank_endpoint_sum": 706,
+        "strict_c_upper": {
+          "denominator": "1603071",
+          "numerator": "1486089733489"
+        }
+      },
+      {
+        "advanced_high_count": 853,
+        "excess": {
+          "denominator": "59373",
+          "numerator": "35002"
+        },
+        "native_c_cap": 915479,
+        "price": {
+          "denominator": "237492",
+          "numerator": "17693779"
+        },
+        "rank_endpoint_sum": 918,
+        "strict_c_upper": {
+          "denominator": "59373",
+          "numerator": "54355055903"
+        }
+      },
+      {
+        "advanced_high_count": 857,
+        "excess": {
+          "denominator": "1603071",
+          "numerator": "1039862"
+        },
+        "native_c_cap": 915263,
+        "price": {
+          "denominator": "6412284",
+          "numerator": "480068261"
+        },
+        "rank_endpoint_sum": 922,
+        "strict_c_upper": {
+          "denominator": "1603071",
+          "numerator": "1467233738953"
+        }
+      }
+    ],
+    "compression": {
+      "R": 400,
+      "anchor_floor": 14,
+      "equality_short_blocks": 227,
+      "short_counts": [
+        46,
+        29
+      ]
+    },
+    "gaps": {
+      "final_gap": 936,
+      "final_upper": {
+        "denominator": "960407",
+        "numerator": "899703529"
+      },
+      "old_gap": 952,
+      "old_upper": {
+        "denominator": "960407",
+        "numerator": "917279569"
+      },
+      "proper_endpoint_cap": 916199
+    },
+    "image_b5": [
+      {
+        "L_max": 1288,
+        "cap": 933143,
+        "high_min": 885,
+        "upper": {
+          "denominator": "729",
+          "numerator": "938975"
+        }
+      },
+      {
+        "L_max": 1263,
+        "cap": 915479,
+        "high_min": 889,
+        "upper": {
+          "denominator": "729",
+          "numerator": "921311"
+        }
+      },
+      {
+        "L_max": 1263,
+        "cap": 915263,
+        "high_min": 889,
+        "upper": {
+          "denominator": "729",
+          "numerator": "921095"
+        }
+      }
+    ],
+    "nonfiring_companion": {
+      "comparison_left": 9226100,
+      "h": 889,
+      "lower_denominator": 9000009,
+      "lower_numerator": 15275,
+      "middle_count": 1849
+    },
+    "row": {
+      "C_bits": 10467,
+      "C_sha256": "add426b1d114570c959dd1a2c9711389f120f3ac7fed9c01abc933664d466d66",
+      "D_bits": 10447,
+      "D_sha256": "3dac38d46bdd7b8e2eeafc86f44c8622582c65fda55f8c13f7017af15c4ba171",
+      "lower_envelope_ceiling": 605,
+      "n": 10456,
+      "power3_bits": 10456,
+      "power3_sha256": "d1ee4fa4d9a5862497c9a84f83f3ce9df1a2cdb8f302906324a2481364b90005",
+      "u": 6597,
+      "z": 3859
+    },
+    "source_cell_b6": {
+      "L_max": 616,
+      "high_min": 855,
+      "upper": {
+        "denominator": "1536",
+        "numerator": "947479"
+      }
+    },
+    "v2_band": {
+      "K": 228,
+      "T": 152,
+      "b": 7,
+      "high_min": 673,
+      "modulus": 4096,
+      "rank_threshold_upper": {
+        "denominator": "51745120",
+        "numerator": "1700858331"
+      }
+    },
+    "v3_rank_threshold_upper": {
+      "denominator": "51130688",
+      "numerator": "1685896335"
+    }
+  }
+}
