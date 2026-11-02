@@ -1,0 +1,9 @@
+CHECKPOINT source_pins summands 0 checks 0
+CHECKPOINT canonical summands 6597 checks 8
+CHECKPOINT compression_and_old_gap summands 6597 checks 20
+CHECKPOINT revision2 summands 6597 checks 30
+CHECKPOINT revision3 summands 6597 checks 43
+CHECKPOINT feedback_and_final_bounds summands 6597 checks 60
+CHECKPOINT complete summands 6597 checks 60
+PASS canonical_summands=6597 scalar_checks=60 maximum_integer_bits=10467 wall_seconds=0.062976962
+FINAL {"high_count_floor": "889", "minimum_and_canonical_cap": "915263", "proper_gap_cap": "936", "uniform_proper_y_cap": "916199"}
