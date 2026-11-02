@@ -28,3 +28,11 @@ PASS means the declared finite arithmetic and symbolic sanity checks completed w
 ## Outcome
 
 Pending initial execution. Append the outcome without deleting these declared choices.
+
+### Executed outcome — 2026-11-01
+
+Exactly ONE run completed: `PASS_AUTHOR_FINITE_ENVELOPE_PANEL`, Python3.13.5, elapsed0.327529 seconds, 30 prescribed cases, 62400 weight-group evaluations, 255 symbolic words, **zero native trajectory updates**. All30 cases were nonbinding; no domain, horizon, clock list or source selection was expanded. H0=1332544.
+
+The [original stdout](run.log) and [executed checker](verify_capacity.py) are preserved remotely. Source Git blob `c4b97004772c8475d8f81eec35c324ce414d7fc1` matches the exact original local executable; SHA256 `259c37be8c014e83494258d7bcf4e2af3eb97ed7013ca6eb6b8f18409fc48de7`. Full original capacity-receipt.json (55087 bytes, SHA256 `40becf13fff22556a47122f064586a518db47de39565bb6b550990652121d32f`) and summary.json are included with code/stdout/manifest in the supplied conversation attachment **JASPER2_07_complete_evidence.zip**, 18860 bytes, SHA256 `3099984d28a1f549498153202c00883d4ba025f4dd8fdcbb266bb57315975dbf`. These full JSON files are not claimed separately uploaded to GitHub.
+
+The [outcome and analytic refinement](outcome-and-refinement.md) records the exact interpretation and all original file hashes. H0 is a sufficient demand-positive threshold, not asserted minimal. C6's seven-state prefix-floor restriction and the finite-row applicability audit were analytic developments after this run; no second research execution underlies them. Packaging and byte verification are document operations, not a new experiment. All new mathematical claims retain noncoauthor review debt.
