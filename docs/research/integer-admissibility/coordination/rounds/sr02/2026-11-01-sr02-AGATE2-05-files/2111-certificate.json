@@ -1,0 +1,17 @@
+{
+  "m": 2111,
+  "saved_head_length": 64,
+  "saved_native_word": "1111110001111110110101110010001111011111011101110010100111011110",
+  "saved_head_odd_count": 43,
+  "saved_endpoint": 37624,
+  "rho_head_decimal": "1089840859380399129787",
+  "forced_even_valuation": 3,
+  "endpoint_odd_core": 4703,
+  "remaining_odd_count": 6554,
+  "small_sufficient_margin": "9880754577975580225007",
+  "small_inequality": "604*(rho_head+2^66) > 2111*3^43",
+  "reason": "6554>=2 implies 1-(2/3)^6554>1/2; eta<1/604. No native states beyond the saved endpoint were generated.",
+  "new_lower_root_ceiling": 2281,
+  "original_native_history_sha256": "129d0032edd37c929ebaf23dd82b1e7f4fd72bf55c144a0367c1c18a403dfdf6",
+  "source": "AGATE2-03 archive ab812da59a774eb8d38e32071f701bc28429c06a9da71b502131a29a536058c0"
+}
