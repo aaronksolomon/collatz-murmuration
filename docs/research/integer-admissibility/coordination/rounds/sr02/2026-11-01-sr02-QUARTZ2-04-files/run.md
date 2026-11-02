@@ -46,3 +46,43 @@ Predicted result: all specified predicates pass, both implementations agree on e
 Adverse outcomes: any false predicate, disagreement, timeout, bit-limit breach or malformed output suspends ONLY its dependent scalar conclusion pending diagnosis. Preserve partial outputs and logs. No automatic changed depth, cap, numerical population or rerun is authorized by a failure. A corrected program requires an explicit appended correction and bounded new registration before further execution.
 
 Preserve both source files, stdout/stderr logs, full compact exact receipts, source hashes, counters, exit statuses and a saved-output comparison. Integer fingerprints are reproducible from the fixed formulas and encoding above. Append actual outcomes here after the two executions; do not overwrite this registration.
+
+## Outcome — both registered executions complete
+
+The registration was published and read back before either execution: commit `4bf1dc9f1cb8b0ca65da82df4cc9b449fc2c914c`, blob `ac389f89e344f0051782b7343cb61ca8ab7ed17f`, initial registration SHA-256 `15e381a1c6e92c34b4af464fa794a25f88329da959541d4086c995aca8429fda`. The exact commands above each ran once after both sources were published. There was no failed, censored, corrected or repeated research execution and no change of domain.
+
+| Recorded quantity | Primary Horner implementation | Independent direct-term implementation |
+|---|---:|---:|
+| Exit status / result | 0 / PASS | 0 / PASS |
+| Canonical summands | 6597 | 6597 |
+| Scalar Boolean checks | 40 | 60 |
+| Maximum integer magnitude | 10467 bits | 10467 bits |
+| Native updates / roots / words enumerated | 0 / 0 / 0 | 0 / 0 / 0 |
+| Measured wall time | 0.010189013999479357 seconds | 0.06297696199908387 seconds |
+
+The combined executions used13194 canonical summands and remained within every registered limit. The independent source was frozen without access to the primary source or results; its receipt and log were saved before the primary saved receipt was inspected. The different check counts reflect different predicate grouping and extra implementation safeguards, not disagreement.
+
+The saved-data-only comparison passed: all70 common exact fields and all40 primary predicate groups agree. It imported neither research checker and evaluated no new canonical summands, native path, capacity domain or cap iteration. The exact final bounds are h>=889, m<=c<=915263, proper d<=936 and y<=916199. The one registered plateau check retains L_5<=1263 and h>=889; no further pricing pass was performed. The source-cell depth6 bound is an intermediate comparison and is never added to the selected depth5 deficit.
+
+The complete independent reproduction and comparison disposition is [scalar-review-qznum2.md](scalar-review-qznum2.md). These checks verify arithmetic; the separate band, compression and gap/feedback reviews establish the semantic scope. No result is claimed to supply a native cycle or exclude the full row.
+
+### Preserved sources and raw evidence
+
+| Artifact | SHA-256 |
+|---|---|
+| [check_band_scalars.py](check_band_scalars.py) | `b31ecd88f9c1323e4472e778e98fa24424000ef6ea2f6936f45f89bb5963861b` |
+| [verify_band_scalars_independent.py](verify_band_scalars_independent.py) | `09403cc9b1afbb08f6420e082fc16bb29abb8ad17a92245fed4d33d579e10f13` |
+| [scalar-primary.json](scalar-primary.json) | `f8b58c481e2ab4b0ddff0e6ac5603afdeedec29536db44e465336263dcf87018` |
+| [scalar-primary.log](scalar-primary.log) | `d4a838ba4e54ba48668ee9bedc5bdd34b015c81b5441a9a3ea4b74b64f276bb0` |
+| [scalar-independent.json](scalar-independent.json) | `6bdbd2b760515efc7a9d7d89b4c98b865d6155f9672b5d51a537f9addd0fc8ea` |
+| [scalar-independent.log](scalar-independent.log) | `83d6001e068dae083409d8b0ace1d57acdb2796b44ee88ff0523c65c7fd0bca0` |
+| [compare_band_scalar_receipts.py](compare_band_scalar_receipts.py) | `34bff5f806557b9e2d46a39493723406abda411e42af92fe37feb6022553e028` |
+| [scalar-comparison.json](scalar-comparison.json) | `323d14816a6874ff02dfa20843c32b6a26fb60a0a67b499f675748045b663c50` |
+| [scalar-comparison.log](scalar-comparison.log) | `2e4cf1d919cf58bbbb993d34f84f0b094bc024f779aa1e3e04acf7b686a0fec7` |
+| [scalar-review-qznum2.md](scalar-review-qznum2.md) | `4c549e54c5418f048eed4e3913db3bc3ce7dad3f6e0448f85db2d32fc3aee7f2` |
+
+The primary source publication is commit `3c1a89f0133b270ad9aaf4cc908683102e0bc6bd`, blob `7992786c416fed2fd7caed2e328bcd8a2870e86f`. The independent source publication is commit `b8394e8a1ea0f9d8b12395e0e3be81e7985b9a93`, blob `ef46f946eb34a1eb79b164a8c01c62e50eb2d2b9`. Both were read back exactly before release.
+
+Canonical integers use decimal ASCII plus one LF. Both outputs agree on C SHA-256 `add426b1d114570c959dd1a2c9711389f120f3ac7fed9c01abc933664d466d66`, D SHA-256 `3dac38d46bdd7b8e2eeafc86f44c8622582c65fda55f8c13f7017af15c4ba171`, and 3^u SHA-256 `d1ee4fa4d9a5862497c9a84f83f3ce9df1a2cdb8f302906324a2481364b90005`.
+
+This closes the registered numerical work. Subsequent source, hash, document, link and publication checks are not research re-execution. No further numerical run or automatic domain extension is planned.
