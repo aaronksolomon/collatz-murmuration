@@ -974,3 +974,28 @@ The (10456,6597) row remains open. Optional reviewed controls/tables and held
 extensions remain at source with explicit dispositions; no evidence was deleted.
 
 [Exact adoption, review, verification and pruning map](../../../coordination/rounds/sr01/2026-10-28-sr01-CPR1-05-int.md).
+
+
+## Entry 31 — SR02 core integration and retirement (2026-11-04)
+
+**Status: selectively integrated; SR02 and its research lineages retired.**
+[SRPF-R1–R3](../results/SR02-periodic-repair-results.md) preserve the joint
+31-circular-fragment/seven-exchange exclusion and the distinct selected-end
+finite-path obstruction. [SRBC-R1–R3](../results/SR02-band-capacity-results.md)
+preserve shared band images, same-cycle canonical-rank pricing and its pointwise
+interface. [SRNA-R1–R2](../results/SR02-native-avoidance-results.md) preserve the
+forced even-boundary envelope and minimum4255. Thus4255<=m<=c<=915263,
+with at least889 odd states >=2m; proper endpoints satisfy d<=936,y<=916199.
+These caps do not bound the peak or exclude the row.
+
+Independent actual-destination reviews passed. Forty-six fixed arithmetic and
+four saved-head certificate checks passed; no new trajectory/search was run.
+An analytic bootstrap removes the old finite933143-cap dependency. The exact
+rational Q5-R relaxation has independent acceptance as a method-limit control,
+with same-value integer membership still omitted. The count-only combination
+is nonbinding; numerical cells, ranks and carrier endpoints must still be joined
+on one ordinary integer trajectory. Reviewed auxiliary mechanisms and general
+return families remain at source; optional extractions/finite claims have
+explicit deferred dispositions, not presumed acceptance or another agent wave.
+
+[Adoption, source/review pins, pruning and retained boundaries](../../../coordination/rounds/sr02/2026-11-04-sr02-CPR1-06-int.md).

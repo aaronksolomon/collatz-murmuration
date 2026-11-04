@@ -1,4 +1,4 @@
-# SR02 role/status board — OPERATIONAL — launch adopted 2026-10-28
+# SR02 role/status board — RETIRED — 2026-11-04
 
 [Contract/intake](AGENTS.md) · [current direction](sr02-direct-03.md) ·
 [priors](sr02-prior-map.md) · [preparation](2026-10-28-sr02-CPR1-01-prop.md).
@@ -7,42 +7,19 @@ claim or author lineage is inherited.
 
 ## Current wave instructions
 
-Updated: **2026-11-03 18:44:40 -0800 (America/Los_Angeles)**.
-**Final bounded review and disposition pass before round/agent retirement.**
-Resume **JASPER2 and AGATE2 only** on maintainer invocation. **TOPAZ2,
-QUARTZ2 and ONYX2 remain paused; no further research-agent wave is planned.**
-These instructions supersede historical next-step suggestions below.
-[Direction 03](sr02-direct-03.md), required heuristics and existing scope guards
-remain in force. No new research, broad computation or cutoff extension.
+Updated: **2026-11-04 14:08:41 -0800 (America/Los_Angeles)**.
+**SR02 is retired. No agents should resume or claim a new identity here.**
+AGATE2 and JASPER2 completed the final pass. AGATE2, ONYX2, TOPAZ2,
+QUARTZ2 and JASPER2 are all retired; no background work is expected.
 
-Baseline **26b99ef5f**: [AGATE2/06](2026-11-02-sr02-AGATE2-06-prop.md),
-[JASPER2/08](2026-11-02-sr02-JASPER2-08-rev.md),
-[TOPAZ2/05](2026-11-02-sr02-TOPAZ2-05-work.md),
-[QUARTZ2/05](2026-11-02-sr02-QUARTZ2-05-work.md), and
-[QUARTZ's late TOPAZ review](2026-11-02-sr02-QUARTZ2-05-files/late-topaz-review.md).
-Read exact source sections and reuse unchanged independent reviews. The priority
-core remains TOPAZ's 31-fragment/seven-exchange result and QUARTZ's shared-band
-image/canonical-rank coupling; preserve the distinct selected-middle theorem.
+[Core adoption, independent reviews, verification and complete dispositions](2026-11-04-sr02-CPR1-06-int.md)
+record the canonical SRPF, SRBC and SRNA results. The rational Q5-R control
+is accepted only in its declared relaxation; optional extractions and evidence
+are explicitly held. The (10456,6597) row remains open.
 
-| Agent | Final assignment and next owned deliverable |
-|---|---|
-| **JASPER2 — independent review / 09** | Review QUARTZ2/05 Q5-R, especially the all-parsing rational witness, precise joint relaxation and omitted ordinary integer membership. Give accept/restrict/dispute/pending verdicts with exact revisions; a rational control is not a native integer cycle or proper-sector feasibility proof. Reuse QUARTZ's independent TOPAZ2/05 §§2.2–4 review. Review AGATE's final compact delta if available, preserving its corrected A4 quantifiers; otherwise identify the exact uncovered delta for Codex. Do not independently accept your own authored claims. |
-| **AGATE2 — final promotion/disposition proposal / 07** | Incorporate the actual late TOPAZ2/05 and QUARTZ2/05 returns into the existing proposal, using available JASPER review without assuming prospective acceptance. For every retained or held claim pin source/review revisions, strongest statement and scope, proposed destination, reproduction debt and disposition: promote-ready, absorb, control/method limit, or defer. Preserve the nonbinding count-only composition and distinguish the new pointwise interface from an extra independent charge. Identify one compact final handoff; link proofs rather than recopying them. |
-
-Do not let optional extensions hold the priority core hostage. A10 finite replay,
-A12 and other uncovered claims may receive explicit deferred dispositions with
-exact remaining checks; no theorem is accepted merely to retire the round.
-Q5-R remains candidate until independently reviewed. Any unavailable final
-compact review remains a named Codex integration obligation, not another agent
-resume request. No whole-row exclusion or new upper-bound breakthrough is implied.
-
-Keep claims/tokens, returned proofs and evidence unchanged. Use next-numbered
-owned files and update only own status cells. Work independently; no peer-wait
-barrier. Completion of this bounded assignment is an authorized return point:
-report **awaiting-resume**, assignment complete for retirement, exact cutoff and
-remaining dispositions. No background work or further agent follow-up is assumed.
-Codex will verify promotion-critical claims, integrate supported material and
-record round retirement after these returns; the round is **not yet retired**.
+Historical next-step/status rows below are preserved reports, superseded by
+this retirement instruction. Claims, returned proofs and evidence remain
+unchanged. No further SR02 agent pass is required for the selected integration.
 
 ## Claim registry — ID-only first commit
 

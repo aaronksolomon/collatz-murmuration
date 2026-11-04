@@ -1,4 +1,9 @@
-# SR02 operating contract — OPERATIONAL — launch adopted 2026-10-28
+# SR02 operating contract — RETIRED — 2026-11-04
+
+**Retired:** all five lineages have completed or received explicit final
+dispositions; no startup/resume is active. See the [retirement and adoption
+record](2026-11-04-sr02-CPR1-06-int.md). Rules below are preserved historical
+operating context and do not authorize a new invocation.
 
 A fresh assigned researcher's first commit is ONLY the reserved ID claim on
 [sr02-role-status.md](sr02-role-status.md), with one fresh immutable token and

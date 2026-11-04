@@ -11512,3 +11512,17 @@ These are increments to the existing AOP-R44 product/inventory and AOP-R46 momen
 - **[IAIJ-R4 — A selected-word near-quadratic forbidden joining range](integer-admissibility/results/IA-integer-joining-results.md#iaij-r4).** Exact hypotheses, proof status and open boundary are stated in the owning result.
 
 [SR01 adoption and pruning](integer-admissibility/coordination/rounds/sr01/2026-10-28-sr01-CPR1-05-int.md); [RP03 adoption and pruning](integer-admissibility/coordination/rounds/rp03/2026-10-28-rp03-CPR1-01-int.md).
+
+
+### 2026-11-04 reviewed SR02 core integration
+
+- **[SRPF-R1 — Thirty circular fragments cannot close](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR02-periodic-repair-results.md#srpf-r1).** Exact hypotheses, proof status and open boundary are stated in the owning result.
+- **[SRPF-R2 — Seven arbitrary interval exchanges fail at every root](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR02-periodic-repair-results.md#srpf-r2).** Exact hypotheses, proof status and open boundary are stated in the owning result.
+- **[SRPF-R3 — Selected-end finite-path fragment capacity](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR02-periodic-repair-results.md#srpf-r3).** Exact hypotheses, proof status and open boundary are stated in the owning result.
+- **[SRBC-R1 — Shared source and image capacity](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR02-band-capacity-results.md#srbc-r1).** Exact hypotheses, proof status and open boundary are stated in the owning result.
+- **[SRBC-R2 — High visits charge the same canonical numerator](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR02-band-capacity-results.md#srbc-r2).** Exact hypotheses, proof status and open boundary are stated in the owning result.
+- **[SRBC-R3 — Pointwise canonical and correction interface](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR02-band-capacity-results.md#srbc-r3).** Exact hypotheses, proof status and open boundary are stated in the owning result.
+- **[SRNA-R1 — Forced even boundary in the same-root lower envelope](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR02-native-avoidance-results.md#srna-r1).** Exact hypotheses, proof status and open boundary are stated in the owning result.
+- **[SRNA-R2 — All-sector minimum floor](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR02-native-avoidance-results.md#srna-r2).** Exact hypotheses, proof status and open boundary are stated in the owning result.
+
+[SR02 adoption, verification, retained controls and deferred material](integer-admissibility/coordination/rounds/sr02/2026-11-04-sr02-CPR1-06-int.md).
