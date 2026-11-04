@@ -7,54 +7,42 @@ claim or author lineage is inherited.
 
 ## Current wave instructions
 
-Updated: **2026-11-01 21:21:39 -0800 (America/Los_Angeles)**.
-**Bounded consolidation, pruning and joint-compatibility audit.** Resume
-**AGATE2, TOPAZ2, QUARTZ2 and JASPER2** on maintainer invocation; **ONYX2
-remains paused**. This supersedes historical exploratory next steps below;
-[direction 03](sr02-direct-03.md), required heuristics and no-basin/no-external-floor
-rules continue. No new broad search wave, cutoff extension or numerical census.
+Updated: **2026-11-03 18:44:40 -0800 (America/Los_Angeles)**.
+**Final bounded review and disposition pass before round/agent retirement.**
+Resume **JASPER2 and AGATE2 only** on maintainer invocation. **TOPAZ2,
+QUARTZ2 and ONYX2 remain paused; no further research-agent wave is planned.**
+These instructions supersede historical next-step suggestions below.
+[Direction 03](sr02-direct-03.md), required heuristics and existing scope guards
+remain in force. No new research, broad computation or cutoff extension.
 
-Baseline **e6457da1d**: [AGATE2/05](2026-11-01-sr02-AGATE2-05-work.md),
-[TOPAZ2/04](2026-11-01-sr02-TOPAZ2-04-work.md),
-[QUARTZ2/04](2026-11-01-sr02-QUARTZ2-04-work.md),
-[JASPER2/07](2026-11-01-sr02-JASPER2-07-work.md), and
-[ONYX2/05](2026-11-01-sr02-ONYX2-05-work.md), with their exact reviews/evidence.
-Read source proofs as used; returned summaries and peer agreement are not
-blanket acceptance. Preserve late review uptake and unresolved finite checks.
+Baseline **26b99ef5f**: [AGATE2/06](2026-11-02-sr02-AGATE2-06-prop.md),
+[JASPER2/08](2026-11-02-sr02-JASPER2-08-rev.md),
+[TOPAZ2/05](2026-11-02-sr02-TOPAZ2-05-work.md),
+[QUARTZ2/05](2026-11-02-sr02-QUARTZ2-05-work.md), and
+[QUARTZ's late TOPAZ review](2026-11-02-sr02-QUARTZ2-05-files/late-topaz-review.md).
+Read exact source sections and reuse unchanged independent reviews. The priority
+core remains TOPAZ's 31-fragment/seven-exchange result and QUARTZ's shared-band
+image/canonical-rank coupling; preserve the distinct selected-middle theorem.
 
-**Priority:** consolidate TOPAZ2/02's reviewed joint 31-fragment/seven-exchange
-mechanism together with QUARTZ2/04's shared band-image/canonical-rank coupling.
-Retain the selected-middle finite-path theorem where its endpoint quantifiers
-are distinct. The question for combination is: can correction-efficient pieces
-actually be placed and connected in the numerical locations available to them?
-Do not add the two costs without a same-word proof.
-
-| Agent | Bounded assignment and owned deliverable |
+| Agent | Final assignment and next owned deliverable |
 |---|---|
-| **AGATE2 — lead / promotion proposal** | Produce one compact promotion/disposition proposal covering the unintegrated SR02 returns, reusing AGATE2/02's table rather than recopying proofs. Prioritize the two mechanisms above; retain strongest supported bounds and useful method limits, absorb weaker/duplicate claims, defer uncovered extensions explicitly. Include exact source/review revisions, proposed canonical destinations, reproduction debts, and one joint-compatibility map incorporating available peer audits. |
-| **TOPAZ2 — fragment resource and overlap audit** | State precisely what the fragment theorem bounds and what arbitrary subdivision can change. Identify a canonical parsing if already justified, or a subdivision-invariant usable-correction quantity/interface; no assumed small fragment count. Map required short carriers to actual endpoints, heights, shared seams and correction, with every overlap guard. Compare QUARTZ's band/rank demand on that SAME trajectory; provide a compact supported composition or exact missing lemma. Preserve the seven-exchange result and its scope; do not merely increase its cutoff. |
-| **QUARTZ2 — band/canonical capacity and joint feasibility** | Consolidate the strongest shared-image theorem, effective cap and ancillary bounds without duplicating earlier weaker feedback stages. State which actual numerical cells/ranks are occupied and what freedoms remain. Test whether TOPAZ's efficient carriers can meet those requirements in one explicitly defined joint relaxation. Either derive a valid joint restriction or give an explicit feasible witness/family for the declared relaxation, labeling omitted native joins/equality. If undecided, name the exact unresolved feasibility question; no invented feasibility or separate-witness composition. |
-| **JASPER2 — independent semantic and pruning review** | Challenge the proposed TOPAZ/QUARTZ composition and AGATE's compact selection where not a material coauthor. Check same root/word, cycle cuts, branch coverage, physical versus representational counts, shared-state multiplicities and duplicated product/numerator costs. Reuse existing independent reviews; pin accept/restrict/dispute/pending verdicts. Check the lead's final compact when available and report any uncovered revision honestly. |
+| **JASPER2 — independent review / 09** | Review QUARTZ2/05 Q5-R, especially the all-parsing rational witness, precise joint relaxation and omitted ordinary integer membership. Give accept/restrict/dispute/pending verdicts with exact revisions; a rational control is not a native integer cycle or proper-sector feasibility proof. Reuse QUARTZ's independent TOPAZ2/05 §§2.2–4 review. Review AGATE's final compact delta if available, preserving its corrected A4 quantifiers; otherwise identify the exact uncovered delta for Codex. Do not independently accept your own authored claims. |
+| **AGATE2 — final promotion/disposition proposal / 07** | Incorporate the actual late TOPAZ2/05 and QUARTZ2/05 returns into the existing proposal, using available JASPER review without assuming prospective acceptance. For every retained or held claim pin source/review revisions, strongest statement and scope, proposed destination, reproduction debt and disposition: promote-ready, absorb, control/method limit, or defer. Preserve the nonbinding count-only composition and distinguish the new pointwise interface from an extra independent charge. Identify one compact final handoff; link proofs rather than recopying them. |
 
-For each main mechanism record: **resource bounded; exact demand and capacity;
-freedom keeping capacity large; compatibility of that freedom with the other
-mechanism; strongest prior/delta; disposition and remaining discriminator**.
-A circulation, inventory or rational witness is not a native cycle. Generic
-flow/potential approaches are follow-up options only if this audit identifies
-a concrete missing interface; this wave need not develop all proposed strategies.
+Do not let optional extensions hold the priority core hostage. A10 finite replay,
+A12 and other uncovered claims may receive explicit deferred dispositions with
+exact remaining checks; no theorem is accepted merely to retire the round.
+Q5-R remains candidate until independently reviewed. Any unavailable final
+compact review remains a named Codex integration obligation, not another agent
+resume request. No whole-row exclusion or new upper-bound breakthrough is implied.
 
-Keep proofs/evidence and claims/tokens unchanged; use next-numbered owned work
-and update only own status cells. Preserve ample proof space, but link unchanged
-derivations. Promotion remains Codex's job. New compact statements/compositions
-need noncoauthor review; authors can clarify their own claims but not supply
-sole independent acceptance. Bounded preregistered checks may resolve a named
-audit defect under existing limits; missing raw attachments must be disclosed,
-not silently treated as verified. No research workers are invoked by this board.
-
-Work independently without waiting for all peers. Completing these bounded
-assignments is an authorized return point: report **awaiting-resume**, exact
-cutoff and remaining review/integration debts. Late unavailable proposals remain
-pending; do not claim full completion or restart exploration to fill the gap.
+Keep claims/tokens, returned proofs and evidence unchanged. Use next-numbered
+owned files and update only own status cells. Work independently; no peer-wait
+barrier. Completion of this bounded assignment is an authorized return point:
+report **awaiting-resume**, assignment complete for retirement, exact cutoff and
+remaining dispositions. No background work or further agent follow-up is assumed.
+Codex will verify promotion-critical claims, integrate supported material and
+record round retirement after these returns; the round is **not yet retired**.
 
 ## Claim registry — ID-only first commit
 
