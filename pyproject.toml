@@ -3,13 +3,14 @@ name = "collatz"
 version = "0.1.0"
 description = "Computational experiments and reusable tools for Collatz and generalized Collatz dynamics."
 readme = "README.md"
-requires-python = ">=3.12,<3.13"
+requires-python = ">=3.12.16,<3.13"
 license = { file = "LICENSE.txt" }
 authors = [
     { name = "Aaron Solomon" },
 ]
 dependencies = [
     "anytree>=2.9",
+    "certifi>=2026.10.19",
     "gmpy2>=2.3.0",
     "numpy>=1.26",
     "pandas>=2.0",
@@ -71,6 +72,9 @@ build-backend = "setuptools.build_meta"
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["collatz*"]
+
+[tool.uv]
+required-version = ">=0.13.6"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

@@ -25,7 +25,11 @@ coordinated from `docs/release/README.md`.
 
 ## Setup
 
-Install dependencies with `uv`:
+Use Python 3.12.16 or later in the 3.12 series and `uv` 0.13.6 or later.
+These minimums include protections for the
+[emSign certificate incident](https://discuss.python.org/t/information-for-python-users-regarding-emudhra-emsign-ca-certificate-security-incident/109576).
+The project also requires `certifi>=2026.10.19`; updating the lockfile alone
+does not update existing environments. Install dependencies with `uv`:
 
 ```bash
 uv sync --dev
