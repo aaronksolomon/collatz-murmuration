@@ -49,8 +49,8 @@ positive-specific descent argument. Do not revive that route through a caption.
 
 Working title: **Seeing integer closure: height, address, seams and recovery**.
 Proposed artifact: `notebooks/nb explainers/ia-closure-geometry.ipynb`.
-Companion HTML should preserve linked selections without a live Python kernel
-where practical. A short opening gives the current status; six core scenes
+The notebook is the sole requested deliverable: no web page, standalone HTML
+version or separate explanatory export. A short opening gives the current status; six core scenes
 carry the main narrative; optional scenes provide depth without an oversized
 Run All notebook.
 
@@ -212,6 +212,49 @@ remain separate. Illustrate harmonic odd-state height and the conditional
 necessity of low visits for accurate return; display the still-unbounded
 recovery leg as unknown, not as a forbidden region.
 
+### Required focus within Scene F — actual integer paths and the scale conjecture
+
+Maintainer refinement, 2026-11-05: make the actual integer evidence central,
+not an optional aside to rational controls. Ask explicitly why normalized
+all-time precision **might** tend to zero as the integer start grows. Distinguish
+a uniform asymptotic conjecture from a typical-start claim; no sampling measure
+or universal limit has been established. Keep exact returns visible and outside
+the positive-error formula. An asymptotic statement alone would not exclude
+isolated bounded-size cycles.
+
+Build three linked views from source-licensed examples:
+
+- **The actual path and its best return.** Plot phase against log height, with
+  the horizontal start level, first descent, every improvement in closest error,
+  and the certified all-time minimizer when known. A windowed observation retains
+  its unobserved future. Use native integer trajectories, not a rational profile
+  relabeled as an integer adversary.
+- **Precision bought versus start size.** Link the same examples to P versus
+  B=log2(X), with constant-Q rays. Include the changing-word CNR5 family: its
+  relative error tends to zero and its unnormalized precision increases, yet
+  Q* tends to zero because the required start size grows faster. Its one-odd-run
+  terminal grammar forces the height price; the picture must state that this
+  explanation is proved for that class, not all trajectories. Use analytic
+  expressions for enormous heights rather than constructing unbounded integers.
+- **Why the remaining route is descent and recovery.** On the same path overlay
+  accumulated positive correction and detuning. Explain how a low visited odd
+  state supplies correction and how a near return must subsequently regain
+  height. Show conditional time/depth restrictions only with their licensed
+  separation bounds and horizons. No established bound rules out all later
+  rebounds or all much-longer attaining times.
+
+The evidence supports plausibility in a limited sense: there are analytically
+controlled unbounded integer families with Q* tending to zero, and particular
+finite observations are consistent with that behavior. The family examples are
+stronger than a finite plot, but their special grammar is a selection bias,
+not evidence of a uniform law across all integers. Finite basin examples remain
+useful illustrations, not a test of the unresolved high-start population.
+The strongest visual question is **what forces precision to grow more slowly
+than start size, and can a different native family evade that cost?** Preserve
+any countervailing evidence rather than designing the display to confirm the
+conjecture. Reuse source-reviewed formulas and saved data; this addition does
+not commission a new trajectory census.
+
 **Question answered:** Why are spectacularly large integer lifts often poor
 normalized-return adversaries, and why is that not a universal theorem?
 **Limit:** changing-word, long-time recovery is not controlled by fixed-word or
@@ -280,10 +323,11 @@ individual formulas can be rewritten once again.
    and focused model tests; inspect every rendered Bokeh scene, linked selection,
    legends, small screens and exact hover strings. Check edge cases: exact return,
    repeated phases, rational nonintegrality and a future not yet exhausted.
-6. **Delivery.** Commit the notebook, reusable logic, plot builders, fixture
-   provenance and one concise explanatory export. Keep existing notebooks and
-   outputs untouched. Optional PNG exports use a companion `tools/generate_*.py`
-   entry point with fresh Chrome per figure. Do not turn the notebook into a
+6. **Delivery.** Commit the notebook, reusable logic, plot builders and fixture
+   provenance. The reader-facing deliverable is the notebook alone. Keep existing notebooks and
+   outputs untouched. If static images are needed for notebook QA, use a companion
+   `tools/generate_*.py` entry point with fresh Chrome per figure; a separate
+   image or web publication is not required. Do not turn the notebook into a
    second theorem registry or a replacement IA strategic direction.
 
 Reference notebooks to reuse for presentation:
@@ -324,3 +368,7 @@ prescribed branch labels for rational correction sums with the signed identity
 S_k-delta_k. No exclusion, canonical-adoption or research-activation inference
 is licensed by this planning review. Actual notebook formulas/captions and
 implemented witnesses still require their own source-to-destination check.
+
+The 2026-11-05 actual-integer/scale-conjecture refinement and notebook-only
+delivery received independent semantic **PASS**, no required fixes, from the
+same reviewer at blob `a891f9b213acd8a13660896fa376a96b4470ef48`.
