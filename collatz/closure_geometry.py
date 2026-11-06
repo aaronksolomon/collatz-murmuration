@@ -26,6 +26,28 @@ def address(word: str) -> tuple[int, int]:
     return (-affine.offset * pow(affine.coefficient, -1, affine.denominator)) % affine.denominator, affine.denominator
 
 
+def mechanical_word(length: int = 100, ones: int = 63) -> str:
+    """One explicit evenly spaced word, not a search for a good return."""
+    if not 1 <= ones < length <= 256:
+        raise ValueError("Use 1<=ones<length<=256.")
+    ceilings = [(ones * j + length - 1) // length for j in range(length + 1)]
+    return "".join(str(b - a) for a, b in zip(ceilings, ceilings[1:]))
+
+
+def nearest_native_lift(word: str, target: Fraction) -> int:
+    """Closest positive entrance in this word's exact cylinder; ties choose lower."""
+    residue, modulus = address(word)
+    first = residue or modulus
+    k = max(0, (target - first) // modulus)
+    return min((first + k * modulus, first + (k + 1) * modulus), key=lambda x: (abs(x - target), x))
+
+
+def prefix_lifts(word: str) -> tuple[int, ...]:
+    """Nearest admitted positive starts to the FULL word's fixed rational root."""
+    root = rational_cycle(word)[0]
+    return tuple(nearest_native_lift(word[:k], root) for k in range(1, len(word) + 1))
+
+
 def branch_path(word: str, start: int | Fraction) -> tuple[Fraction, ...]:
     """Prescribed branches, which need not be native at an integer entrance."""
     values = [Fraction(start)]

@@ -118,3 +118,32 @@ The full SR Q5-R profile, continued-fraction lattice scene and detailed
 conditional recovery-bound geometry remain possible extensions in the original
 storyboard. The current draft has complete narrative coverage and explicit
 questions at each boundary, rather than one polished section and missing rest.
+
+## 2026-11-06 — 100-bit comparison
+
+The maintainer requested a longer word alongside the small opening example.
+Scope fixed before illustration: one length-100 upper mechanical word with
+63 ones, defined by differences of consecutive ceilings of `63*j/100`.
+No word search or trajectory census. Compute its exact rational closed profile,
+the nearest positive native entrance at each prefix depth 1–100, and the single
+100-step native path from its nearest full-word entrance. Plot large-scale
+address geometry and rational versus integer state heights. Retain the eight-bit
+example, existing user outputs/metadata and appended cell.
+
+Delivered two additional figure groups immediately after the opening example:
+modulus-scale affine geometry with a unit-scale root zoom, then nested-prefix
+distance and the full native/rational histories. The fixed example has root
+about 148.978, nearest admitted positive start
+`171791690913508149977472195579`, and step-100 relative error about 0.09710.
+The caption explicitly separates length from criticality and endpoint error
+from all-time precision. This is an illustrative identity, not a new exclusion.
+
+Independent semantic PASS from `/root/recovery_wave_review`: model blob
+`c73077db66b63906756a691e1735978065124963`, plots
+`ab6ec05aea4cea9abdfb4434dcc978866dafc799`, notebook source projection
+`caeac1d15cccaf486eaa73c2a206c7cde499f2ceecc6a4bfd80407a68863cd56`.
+Only the figure-count sentence changed afterward. Both new figure cells execute
+and were visually inspected; seven focused model tests and scoped Ruff pass.
+Existing notebook output content and local metadata are preserved. User-only
+rerun output, kernel-display-name and empty-cell changes are kept locally rather
+than included in the integration commit.

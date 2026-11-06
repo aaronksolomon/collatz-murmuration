@@ -12,8 +12,11 @@ from collatz.closure_geometry import (
     cnr5_scale,
     cnr5_start,
     fragment_envelopes,
+    mechanical_word,
     native_path,
+    nearest_native_lift,
     precision,
+    prefix_lifts,
     rational_cycle,
     split_integer_pieces,
 )
@@ -99,3 +102,30 @@ def test_huge_family_uses_short_scale_arithmetic():
     with pytest.raises(ValueError):
         band_cells(127, 1000)
     assert branch_path("10", Fraction(1))[-1] == 1
+
+
+def test_long_word_native_history_and_prefix_nesting():
+    word = mechanical_word()
+    assert len(word) == 100 and word.count("1") == 63
+    root = rational_cycle(word)[0]
+    starts = prefix_lifts(word)
+    errors = [abs(x - root) for x in starts]
+    assert all(a <= b for a, b in zip(errors, errors[1:]))
+    assert 148 < root < 149
+    assert starts[-1] == 171791690913508149977472195579
+    x = starts[-1]
+    for bit in word:
+        assert x % 2 == int(bit)
+        x = (3 * x + 1) // 2 if x % 2 else x // 2
+    assert x == branch_path(word, starts[-1])[-1]
+    assert Fraction(97, 1000) < Fraction(abs(x - starts[-1]), starts[-1]) < Fraction(98, 1000)
+
+
+def test_nearest_lift_against_small_complete_neighborhood():
+    target = Fraction(149, 3)
+    word = "11101010"
+    for k in range(1, len(word) + 1):
+        native = [x for x in range(1, 1024) if native_path(x, k).word.startswith(word[:k])]
+        # Direct branch-parity iteration, independent of the address formula.
+        expected = min(native, key=lambda x: (abs(x - target), x))
+        assert nearest_native_lift(word[:k], target) == expected

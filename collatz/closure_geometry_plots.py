@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from fractions import Fraction
 from math import log, log1p, log2
 
 import numpy as np
@@ -20,6 +21,7 @@ from collatz.closure_geometry import (
     exact_label,
     fragment_envelopes,
     precision,
+    prefix_lifts,
     rational_cycle,
     split_integer_pieces,
 )
@@ -61,6 +63,8 @@ def note(p, x: float, y: float, text: str, color: str = FG) -> None:
 
 
 def affine_address_view(word: str):
+    if len(word) > 32:
+        return scaled_address_view(word)
     aff = affine_for_parity_vector(bits(word))
     profile = rational_cycle(word)
     root = profile[0]
@@ -101,6 +105,142 @@ def affine_address_view(word: str):
     zoom.scatter(eligible, [(slope - 1) * i + offset for i in eligible], marker="square", color=ORANGE, size=10)
     legend(zoom, [(f"native condition: X = {residue} mod {modulus}", zline)])
     return column(p, zoom)
+
+
+def scaled_address_view(word: str):
+    """Separate modulus-scale addresses from unit-scale root geometry."""
+    aff = affine_for_parity_vector(bits(word))
+    root = rational_cycle(word)[0]
+    residue, modulus = address(word)
+    first = residue or modulus
+    starts = [first + j * modulus for j in range(3)]
+    ends = [branch_path(word, x)[-1] for x in starts]
+    slope = Fraction(aff.coefficient, aff.denominator)
+    p = panel(
+        f"{len(word)} bits · Native addresses on the modulus scale",
+        "entrance X / 2ⁿ",
+        "endpoint Y / 2ⁿ",
+        width=440,
+    )
+    xx = np.linspace(0, float(Fraction(starts[-1], modulus)) * 1.08, 100)
+    diag = p.line(xx, xx, color=FG, line_dash="dashed")
+    line = p.line(xx, float(slope) * xx + float(Fraction(aff.offset, modulus**2)), color=BLUE, line_width=2)
+    source = ColumnDataSource(
+        dict(
+            x=[float(Fraction(x, modulus)) for x in starts],
+            y=[float(y / modulus) for y in ends],
+            start=list(map(str, starts)),
+            end=list(map(str, ends)),
+        )
+    )
+    dots = p.scatter("x", "y", source=source, marker="square", size=10, color=ORANGE)
+    p.scatter([float(root / modulus)], [float(root / modulus)], marker="diamond", color=PURPLE, size=12)
+    p.add_tools(HoverTool(renderers=[dots], tooltips=[("native start, exact", "@start"), ("endpoint, exact", "@end")]))
+    legend(p, [("Y=X", diag), ("endpoint line", line), ("native lifts", dots)])
+    note(
+        p,
+        0.08,
+        float(slope) * float(Fraction(starts[-1], modulus)) * 0.85,
+        "Rational root is near the origin at this scale",
+    )
+
+    base = root.numerator // root.denominator
+    root_offset = root - base
+    q = panel("Unit-scale zoom around the SAME rational root", "X − floor(X*)", "endpoint error Y−X", width=440)
+    offsets = list(range(-3, 6))
+    residuals = [(slope - 1) * (Fraction(t) - root_offset) for t in offsets]
+    line = q.line(offsets, list(map(float, residuals)), color=BLUE, line_width=2)
+    nearby = ColumnDataSource(
+        dict(
+            x=offsets,
+            y=list(map(float, residuals)),
+            start=[str(base + t) for t in offsets],
+            error=list(map(str, residuals)),
+        )
+    )
+    ints = q.scatter("x", "y", source=nearby, size=8, line_color=FG, fill_alpha=0)
+    q.add_tools(
+        HoverTool(renderers=[ints], tooltips=[("integer start", "@start"), ("prescribed error, exact", "@error")])
+    )
+    root_dot = q.scatter([float(root_offset)], [0], marker="diamond", color=PURPLE, size=12)
+    q.add_layout(Span(location=0, dimension="width", line_color=FG, line_dash="dashed"))
+    eligible = [i for i in offsets if base + i > 0 and (base + i) % modulus == residue]
+    q.scatter(
+        eligible, [float((slope - 1) * (i - root_offset)) for i in eligible], marker="square", color=ORANGE, size=10
+    )
+    legend(q, [("ordinary integer starts", ints), ("rational root", root_dot)])
+    return row(p, q)
+
+
+def prefix_address_view(word: str):
+    """Nested prefix admission beside a full native path and its rational control."""
+    reference = rational_cycle(word)
+    root = reference[0]
+    starts = prefix_lifts(word)
+    errors = [abs(x - root) for x in starts]
+    if any(e == 0 for e in errors):
+        raise ValueError("Use a nonintegral rational root for the admission-distance illustration.")
+    source = ColumnDataSource(
+        dict(
+            k=list(range(1, len(word) + 1)),
+            distance=[log2(e.numerator) - log2(e.denominator) for e in errors],
+            start=list(map(str, starts)),
+            error=list(map(str, errors)),
+        )
+    )
+    p = panel(
+        "Requiring longer prefixes pushes admitted starts away",
+        "number of prescribed bits k",
+        "log₂ distance to the full-word root",
+        width=440,
+        height=320,
+    )
+    line = p.step("k", "distance", source=source, mode="after", color=ORANGE, line_width=2)
+    dots = p.scatter("k", "distance", source=source, color=ORANGE, size=4)
+    p.add_tools(
+        HoverTool(
+            renderers=[dots],
+            tooltips=[("depth", "@k"), ("closest admitted start", "@start"), ("distance, exact", "@error")],
+        )
+    )
+    legend(p, [("one fixed rational target; nested native classes", line)])
+
+    native = branch_path(word, starts[-1])
+    phases = list(range(len(word) + 1))
+    q = panel(
+        "The same 100-step grammar at very different heights"
+        if len(word) == 100
+        else "Same grammar, different heights",
+        "physical phase j",
+        "numerical height log₂(state)",
+        width=440,
+        height=320,
+    )
+    source = ColumnDataSource(
+        dict(
+            j=phases,
+            native=[log2(x.numerator) - log2(x.denominator) for x in native],
+            rational=[log2(x.numerator) - log2(x.denominator) for x in reference],
+            n_exact=list(map(str, native)),
+            r_exact=list(map(str, reference)),
+        )
+    )
+    a = q.line("j", "native", source=source, color=ORANGE, line_width=2)
+    b = q.line("j", "rational", source=source, color=PURPLE, line_dash="dashed", line_width=2)
+    q.scatter(
+        [0, len(word)],
+        [float(source.data["native"][0]), float(source.data["native"][-1])],
+        color=ORANGE,
+        marker="square",
+        size=8,
+    )
+    q.add_tools(
+        HoverTool(
+            renderers=[a, b], tooltips=[("phase", "@j"), ("native state", "@n_exact"), ("rational state", "@r_exact")]
+        )
+    )
+    legend(q, [("native integer path", a), ("rational closed profile", b)])
+    return row(p, q)
 
 
 def path_view(path: NativePath, label: str = "native integer path", view_steps: int = 80):
