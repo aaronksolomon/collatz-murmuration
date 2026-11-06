@@ -147,3 +147,25 @@ and were visually inspected; seven focused model tests and scoped Ruff pass.
 Existing notebook output content and local metadata are preserved. User-only
 rerun output, kernel-display-name and empty-cell changes are kept locally rather
 than included in the integration commit.
+
+## 2026-11-06 — endpoint-normalized precision
+
+Maintainer clarification: use the same logarithmic normalization as Q*, but at
+the chosen endpoint. Add Q_end and bit-precision comparisons for the same three
+native lifts already displayed for each word. Reuse these exact fixed endpoints;
+no full-future trajectory run or additional search. Keep Q* reserved for the
+all-time closest return, and exact zero error separate from finite Q.
+
+Delivered §1.2 with the definition, its relation to Q_L/Q*, a common-axis
+Q_end comparison, and a P_end-versus-start-bit-scale plot with constant-Q rays.
+Native points in both opening endpoint plots now also carry Q_end hover values.
+For the first eight-bit lift, Q_end is about 0.584905; for the first 100-bit
+lift, about 0.0346427 (3.36438 precision bits / 97.11658 starting bits).
+
+Independent semantic PASS from `/root/recovery_wave_review` on plots blob
+`1aa7e3704999bee6058672775ad414c80a63b194` and local notebook code/Markdown
+projection `d972516a508f790891fe7955fce5e82c860de92fe965f1437fa447e54a957ea2`.
+Seven existing focused model tests pass; affected figure cells execute, scoped
+Ruff passes, and the new comparison was visually inspected. Only the three
+affected figure outputs were refreshed; other user output and metadata remain
+local and preserved, with unrelated notebook rerun changes excluded from staging.

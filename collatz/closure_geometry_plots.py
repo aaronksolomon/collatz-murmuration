@@ -83,12 +83,16 @@ def affine_address_view(word: str):
             y=list(map(float, y)),
             entrance=list(map(str, starts)),
             exact=[str(v) for v in y],
+            q_end=[_endpoint_q_label(x, int(v)) for x, v in zip(starts, y)],
         )
     )
     dots = p.scatter("x", "y", source=source, color=ORANGE, marker="square", size=10)
     star = p.scatter([float(root)], [float(root)], marker="diamond", color=PURPLE, size=13)
     p.add_tools(
-        HoverTool(renderers=[dots], tooltips=[("native X (exact)", "@entrance"), ("integer endpoint", "@exact")])
+        HoverTool(
+            renderers=[dots],
+            tooltips=[("native X (exact)", "@entrance"), ("integer endpoint", "@exact"), ("Q_end", "@q_end")],
+        )
     )
     legend(p, [("Y=X", diag), ("prescribed endpoint", curve), ("native lifts", dots), (f"rational root {root}", star)])
     zoom = panel(
@@ -131,11 +135,17 @@ def scaled_address_view(word: str):
             y=[float(y / modulus) for y in ends],
             start=list(map(str, starts)),
             end=list(map(str, ends)),
+            q_end=[_endpoint_q_label(x, int(y)) for x, y in zip(starts, ends)],
         )
     )
     dots = p.scatter("x", "y", source=source, marker="square", size=10, color=ORANGE)
     p.scatter([float(root / modulus)], [float(root / modulus)], marker="diamond", color=PURPLE, size=12)
-    p.add_tools(HoverTool(renderers=[dots], tooltips=[("native start, exact", "@start"), ("endpoint, exact", "@end")]))
+    p.add_tools(
+        HoverTool(
+            renderers=[dots],
+            tooltips=[("native start, exact", "@start"), ("endpoint, exact", "@end"), ("Q_end", "@q_end")],
+        )
+    )
     legend(p, [("Y=X", diag), ("endpoint line", line), ("native lifts", dots)])
     note(
         p,
@@ -170,6 +180,93 @@ def scaled_address_view(word: str):
     )
     legend(q, [("ordinary integer starts", ints), ("rational root", root_dot)])
     return row(p, q)
+
+
+def _endpoint_q_label(start: int, endpoint: int) -> str:
+    if start == endpoint:
+        return "EXACT RETURN (outside finite Q)"
+    if start <= 1:
+        return "Q requires X>1"
+    return f"{precision(start, abs(endpoint - start))[1]:.6f}"
+
+
+def endpoint_precision_view(words: tuple[str, ...]):
+    """Q at the chosen word endpoint, for the same three native lifts per word."""
+    p = panel(
+        "Endpoint precision · The same normalization as Q*, at one chosen time",
+        "starting scale B = log₂ X",
+        "normalized endpoint precision Q_end",
+        width=880,
+        height=310,
+    )
+    q = panel(
+        "Precision in bits · Q_end is the slope P_end / B",
+        "starting scale B = log₂ X",
+        "endpoint precision P_end, bits",
+        width=880,
+        height=310,
+    )
+    entries, bit_entries, all_b, all_p, all_q = [], [], [], [], []
+    exact, outside = 0, 0
+    for i, word in enumerate(words):
+        residue, modulus = address(word)
+        first = residue or modulus
+        records = []
+        for j in range(3):
+            x = first + j * modulus
+            y = branch_path(word, x)[-1]
+            error = abs(int(y) - x)
+            if error == 0:
+                exact += 1
+                continue
+            if x <= 1:
+                outside += 1
+                continue
+            bits_kept, quality = precision(x, error)
+            records.append((log2(x), bits_kept, quality, str(x), str(y), str(error)))
+        if not records:
+            continue
+        source = ColumnDataSource(dict(zip(("B", "P", "Q", "start", "end", "error"), map(list, zip(*records)))))
+        color = PALETTE[i % len(PALETTE)]
+        marker = ("circle", "diamond", "square")[i % 3]
+        dots = p.scatter("B", "Q", source=source, color=color, marker=marker, size=11)
+        bit_dots = q.scatter("B", "P", source=source, color=color, marker=marker, size=11)
+        for plot, glyph in ((p, dots), (q, bit_dots)):
+            plot.add_tools(
+                HoverTool(
+                    renderers=[glyph],
+                    tooltips=[
+                        ("exact start", "@start"),
+                        ("exact endpoint", "@end"),
+                        ("exact error", "@error"),
+                        ("start scale, bits", "@B{0.000}"),
+                        ("precision, bits", "@P{0.000}"),
+                        ("Q_end", "@Q{0.000000}"),
+                    ],
+                )
+            )
+        label = f"{len(word)} bits / {word.count('1')} odd steps: 3 native lifts"
+        entries.append((label, dots))
+        bit_entries.append((label, bit_dots))
+        all_b.extend(source.data["B"])
+        all_p.extend(source.data["P"])
+        all_q.extend(source.data["Q"])
+    xmax = max(all_b, default=1) * 1.08
+    p.x_range = q.x_range = Range1d(0, xmax)
+    p.y_range = Range1d(min([0, *all_q]) - 0.05, max([1, *all_q]) + 0.08)
+    p.add_layout(Span(location=1, dimension="width", line_color=FG, line_dash="dashed"))
+    note(p, xmax * 0.03, 1.015, "Q_end = 1: error of one integer unit; exact return is a separate case")
+    legend(p, entries)
+    ymax = max([5, *all_p]) * 1.25
+    q.y_range = Range1d(min([0, *all_p]) - 0.1, ymax)
+    for slope, dash, color in ((1.0, "dashed", FG), (0.1, "dotted", PURPLE), (0.01, "dotdash", GREEN)):
+        end = min(xmax, ymax / slope)
+        q.line([0, end], [0, slope * end], color=color, line_dash=dash)
+        note(q, end * 0.77, slope * end * 0.82, f"Q_end={slope:g}", color=color)
+    legend(q, bit_entries)
+    if exact or outside:
+        note(p, xmax * 0.03, 0.86, f"Not assigned finite Q: {exact} exact returns; {outside} starts ≤1")
+    return column(p, q)
 
 
 def prefix_address_view(word: str):
