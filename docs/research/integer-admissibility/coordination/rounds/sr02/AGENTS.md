@@ -1,9 +1,14 @@
-# SR02 operating contract — RETIRED — 2026-11-04
+# SR02 operating contract — bounded integration review — 2026-11-12
 
-**Retired:** all five lineages have completed or received explicit final
-dispositions; no startup/resume is active. See the [retirement and adoption
-record](2026-11-04-sr02-CPR1-06-int.md). Rules below are preserved historical
-operating context and do not authorize a new invocation.
+**Exploratory round retired; limited review re-entry prepared.** The maintainer
+authorized extraction of the deferred general precision results and review by
+existing SR02 agents on 2026-11-12. On actual maintainer resume, **ONYX2 and
+JASPER2 only** follow the [current board](sr02-role-status.md) and
+[bounded review assignment](2026-11-12-sr02-CPR1-07-int.md#bounded-existing-agent-review).
+Retain existing identities/tokens; do not repeat the ID claim. No research
+restart, new compute, fresh reservations or automatic invocation is authorized.
+AGATE2, TOPAZ2 and QUARTZ2 remain retired. The [2026-11-04 adoption](2026-11-04-sr02-CPR1-06-int.md)
+and its frozen source/evidence dispositions remain valid.
 
 A fresh assigned researcher's first commit is ONLY the reserved ID claim on
 [sr02-role-status.md](sr02-role-status.md), with one fresh immutable token and
@@ -21,8 +26,11 @@ Read and follow, in this order:
 1. [Shared coordination rules](../../AGENTS.md).
 2. [IA structural heuristics](../../../reference/ia-structural-heuristics.md),
    including the SR01/RP03 update in §11. Heuristics are not proved premises.
-3. [current SR02 direction](sr02-direct-03.md), [prior map](sr02-prior-map.md), then the
-   [current board](sr02-role-status.md), which identifies your suggested start.
+3. For the 2026-11-12 bounded review, read the [current board](sr02-role-status.md)
+   and [exact assignment/source map](2026-11-12-sr02-CPR1-07-int.md), then the
+   assigned destination and its cited source clauses. The old
+   [direction](sr02-direct-03.md) and [prior map](sr02-prior-map.md) are historical
+   context, not instructions to restart the retired search.
 4. Authoritative common context and proofs for the particular priors you use;
    no full theory-index, old blackboard or historical packet intake is required.
 

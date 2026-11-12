@@ -138,3 +138,26 @@ Part II, same journal **17** (2025), 187–232,
   independently reviewed by QUARTZ1. No claim of external novelty.
 - Canonical local use: [SR01-numen-results](../results/SR01-numen-results.md).
   Proof/source inspection: [QUARTZ1/03](../../../coordination/rounds/sr01/2026-10-26-sr01-QUARTZ1-03-files/topaz10-review.md).
+
+## AOP-S7 — Absolute logarithmic separation
+
+Qiang Wu and Lihong Wang, “On the irrationality measure of log 3,”
+*Journal of Number Theory* **142** (2014), 264–273.
+
+- DOI and publisher full-text route:
+  [10.1016/j.jnt.2014.03.007](https://doi.org/10.1016/j.jnt.2014.03.007).
+- Exact locator: Theorem 1, §1. For every positive epsilon it bounds the
+  absolute form with integer coefficients $p,q_1,q_2$ by
+  $H^{-4.1163051-\epsilon}$ when
+  $H=\max(|q_1|,|q_2|)$ exceeds its effectively computable onset.
+- Logical use: the proposed [SRRP.LG](../results/SR02-return-precision-results.md#imported-logarithmic-separation)
+  sets $p=0,q_1=n,q_2=-u$, $0\le u\le n$, and adjusts a positive constant
+  over finitely many smaller nonzero forms. Both signs of detuning are covered.
+  This reuses the theorem already imported by IATI-R3; it is not a new
+  external theorem or a new audit of the published proof.
+- Verification: the publisher's rendered Theorem 1 text and bibliographic
+  record were inspected on 2026-11-12, agreeing with TOPAZ2/03's source audit.
+  Neither the numerical onset nor the global small-form constant is evaluated.
+- Attribution: Wu–Wang own the logarithmic-form estimate. The native
+  time/depth/dictionary transfers and explicit families are repository
+  deductions with their separate source and destination review records.

@@ -999,3 +999,32 @@ return families remain at source; optional extractions/finite claims have
 explicit deferred dispositions, not presumed acceptance or another agent wave.
 
 [Adoption, source/review pins, pruning and retained boundaries](../../../coordination/rounds/sr02/2026-11-04-sr02-CPR1-06-int.md).
+
+## Entry 32 — SR02 general precision extraction prepared (2026-11-12)
+
+**Status: source-reviewed mathematics assembled into destination review drafts;
+canonical promotion pending the assigned independent reviews.** At the
+maintainer's request, the deferred general D4 package has been selected into
+[SRRP-R1–R9](../results/SR02-return-precision-results.md) and
+[SRRF-R1–R4](../results/SR02-return-family-results.md). These cover harmonic
+correction, universal short-horizon and first-descent precision, same-path
+deep recovery, signed periodic-fragment bounds, the distinct unlimited
+complete-contracting-block language, and explicit all-time families.
+
+The assembly consolidates duplicate derivations and consistently separates
+elementary conclusions from the absolute Wu–Wang rate license. It makes the
+necessary attaining-time/least-representative corollary explicit and proposes
+the stronger reviewed short-horizon rate for ONYX's guarded terminal class.
+These destination deltas still require review; no new finite-row exclusion,
+numerical onset, all-time universal limit or theoretical result-index adoption
+is asserted. No trajectory computation or evidence replay ran.
+
+[CPR1/07](../../../coordination/rounds/sr02/2026-11-12-sr02-CPR1-07-int.md)
+records exact source/review pins, pruning, preserved auxiliary controls and
+the two bounded assignments: ONYX2 reviews the general precision destination;
+JASPER2 reviews explicit families and their all-time transfer. Only these
+lineages are requested for maintainer resume; the research round and other
+agents remain retired. The earlier fixed-row core and unrelated evidence
+holds are unchanged. After actual verdicts, Codex will resolve deltas and
+promote the accepted clauses; the next-round intake should use that accepted
+scope rather than rediscovering covered time/fragment regimes.
