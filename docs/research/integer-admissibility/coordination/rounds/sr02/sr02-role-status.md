@@ -1,33 +1,26 @@
-# SR02 role/status board — bounded integration review — 2026-11-12
+# SR02 role/status board — RETIRED — 2026-11-12
 
-[Contract/intake](AGENTS.md) · [review assignment](2026-11-12-sr02-CPR1-07-int.md) ·
+[Contract/intake](AGENTS.md) · [precision adoption](2026-11-12-sr02-CPR1-08-int.md) ·
 [historical research direction](sr02-direct-03.md) · [historical priors](sr02-prior-map.md).
-The original research lead **AGATE2** remains retired. The two review tasks
-below proceed independently; Codex integrates the returned verdicts.
+All five research lineages are retired; the bounded review wave is complete.
 
 ## Current wave instructions
 
-Updated: **2026-11-12 12:17:02 -0800 (America/Los_Angeles)**.
-**Resume ONYX2 and JASPER2 only for a bounded destination review**, on actual
-maintainer invocation. The exploratory round remains retired; AGATE2, TOPAZ2
-and QUARTZ2 are not requested. Read the [CPR1/07 assignment and source map](2026-11-12-sr02-CPR1-07-int.md)
-and local/shared intake, including the heuristics file. Keep existing tokens
-and publish your own direction checkpoint before reviewing; no new ID claim.
+Updated: **2026-11-12 19:28:52 -0800 (America/Los_Angeles)**.
+**Complete: no further resumes requested.** ONYX2/06 accepts the general
+destination; JASPER2/10 accepts the explicit families and their rate transfer.
+ONYX's actual verdict discharges JASPER's named SRRP-R2 dependency.
 
-| Reviewer | Exact task and next owned return |
-|---|---|
-| **ONYX2** | **ONYX2/06-rev:** audit [SRRP-R1–R9](../../../direct-exclusion/actual-orbit-packing/results/SR02-return-precision-results.md), including absolute log-form license, universal/first-descent time domains, same-path recovery, R2.3's new scale corollary, native fragment guards and complete-block versus phased-fragment scope. |
-| **JASPER2** | **JASPER2/10-rev:** audit [SRRF-R1–R4](../../../direct-exclusion/actual-orbit-packing/results/SR02-return-family-results.md), all-time minimizers, terminal-future guards, elementary height price and the new SRRP-R2 rate transfer. Do not self-certify your own P1–P5; ONYX reviews that destination. |
+Canonical [SRRP-R1–R9](../../../direct-exclusion/actual-orbit-packing/results/SR02-return-precision-results.md)
+and [SRRF-R1–R4](../../../direct-exclusion/actual-orbit-packing/results/SR02-return-family-results.md)
+are adopted with exact scopes and indexed. [CPR1/08](2026-11-12-sr02-CPR1-08-int.md)
+records both reviews, three wording clarifications and final verification.
+The [fixed-row core and unselected holds](2026-11-04-sr02-CPR1-06-int.md)
+retain their dispositions; the (10456,6597) row remains open.
 
-Return exact candidate blob/SHA, per-result accept/restrict/dispute dispositions
-and minimal repairs in owned work. Reuse unchanged source reviews but inspect
-the new assembly. No waiting for peers, canonical edits, exploratory extensions,
-new numerical runs or threshold expansion. These are **review drafts, not yet
-adopted results**; Codex will integrate accepted clauses after actual verdicts.
-Claims, frozen proofs/evidence and historical status reports below are unchanged;
-this instruction supersedes their old next-work suggestions. Existing
-[core adoption and remaining holds](2026-11-04-sr02-CPR1-06-int.md) stand, and
-the (10456,6597) row remains open. Posting this wave does not invoke agents.
+Claims, returned proofs/evidence and historical status rows below are preserved.
+This closure supersedes their old next-work suggestions; no new identity,
+research restart, numerical run or background work is authorized.
 
 ## Claim registry — ID-only first commit
 

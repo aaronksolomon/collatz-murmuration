@@ -150,7 +150,7 @@ Qiang Wu and Lihong Wang, “On the irrationality measure of log 3,”
   absolute form with integer coefficients $p,q_1,q_2$ by
   $H^{-4.1163051-\epsilon}$ when
   $H=\max(|q_1|,|q_2|)$ exceeds its effectively computable onset.
-- Logical use: the proposed [SRRP.LG](../results/SR02-return-precision-results.md#imported-logarithmic-separation)
+- Logical use: adopted [SRRP.LG](../results/SR02-return-precision-results.md#imported-logarithmic-separation)
   sets $p=0,q_1=n,q_2=-u$, $0\le u\le n$, and adjusts a positive constant
   over finitely many smaller nonzero forms. Both signs of detuning are covered.
   This reuses the theorem already imported by IATI-R3; it is not a new

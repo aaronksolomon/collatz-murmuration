@@ -1,14 +1,12 @@
-# SR02 operating contract — bounded integration review — 2026-11-12
+# SR02 operating contract — RETIRED — 2026-11-12
 
-**Exploratory round retired; limited review re-entry prepared.** The maintainer
-authorized extraction of the deferred general precision results and review by
-existing SR02 agents on 2026-11-12. On actual maintainer resume, **ONYX2 and
-JASPER2 only** follow the [current board](sr02-role-status.md) and
-[bounded review assignment](2026-11-12-sr02-CPR1-07-int.md#bounded-existing-agent-review).
-Retain existing identities/tokens; do not repeat the ID claim. No research
-restart, new compute, fresh reservations or automatic invocation is authorized.
-AGATE2, TOPAZ2 and QUARTZ2 remain retired. The [2026-11-04 adoption](2026-11-04-sr02-CPR1-06-int.md)
-and its frozen source/evidence dispositions remain valid.
+**Retired:** ONYX2 and JASPER2 completed the bounded destination reviews, and
+the selected general precision package is now [adopted](2026-11-12-sr02-CPR1-08-int.md).
+No startup or resume is active. All five lineages are retired; no background
+work is expected. The [2026-11-04 core adoption](2026-11-04-sr02-CPR1-06-int.md)
+and unselected source/evidence dispositions remain valid. Rules below preserve
+the operating context; they do not authorize a new invocation. The current
+[board](sr02-role-status.md) records closure and the accepted result pointers.
 
 A fresh assigned researcher's first commit is ONLY the reserved ID claim on
 [sr02-role-status.md](sr02-role-status.md), with one fresh immutable token and
@@ -26,9 +24,9 @@ Read and follow, in this order:
 1. [Shared coordination rules](../../AGENTS.md).
 2. [IA structural heuristics](../../../reference/ia-structural-heuristics.md),
    including the SR01/RP03 update in §11. Heuristics are not proved premises.
-3. For the 2026-11-12 bounded review, read the [current board](sr02-role-status.md)
-   and [exact assignment/source map](2026-11-12-sr02-CPR1-07-int.md), then the
-   assigned destination and its cited source clauses. The old
+3. For reuse, read the [current board](sr02-role-status.md) and
+   [completed adoption/source map](2026-11-12-sr02-CPR1-08-int.md), then the
+   relevant canonical result and its cited source clauses. The old
    [direction](sr02-direct-03.md) and [prior map](sr02-prior-map.md) are historical
    context, not instructions to restart the retired search.
 4. Authoritative common context and proofs for the particular priors you use;

@@ -1,11 +1,11 @@
 # Native return precision: time, depth and periodic fragments
 
-Date: 2026-11-12. **Document status: destination review draft; not adopted.**
+Date: 2026-11-12. **Document status: adopted after independent destination review.**
 This file follows the [results standard](../../../../results-file-standard.md).
-SRRP-R1–R9 are reserved identifiers for the proposed extraction. The mathematical
-status labels below describe the source-supported proofs, not completed review
-of this new assembly. [Integration and review assignment](../../../coordination/rounds/sr02/2026-11-12-sr02-CPR1-07-int.md)
-records exact sources, scope changes and the outstanding destination review.
+Canonical identifiers: **SRRP-R1–R9**. [ONYX2/06](../../../coordination/rounds/sr02/2026-11-12-sr02-ONYX2-06-rev.md)
+independently accepts all nine statements and the absolute logarithmic
+specialization. The [adoption record](../../../coordination/rounds/sr02/2026-11-12-sr02-CPR1-08-int.md)
+pins the reviewed version and the three reviewer-supplied wording clarifications.
 
 This extracts the reviewed general precision strand of SR02. It does not import
 a convergence basin, a nontrivial-cycle period floor, or a bound on future peaks.
@@ -180,7 +180,7 @@ greater than $1$ proves the second. Consequently such starts are already the
 least positive representatives of their length-$n_i$ native parity cylinders
 (whose modulus is $2^{n_i}$). This is a necessary scale relation, not a sampling
 distribution or a claim that typical least representatives have high quality.
-It is an explicit extraction corollary assigned for destination review.
+This extraction corollary is included in ONYX2/06's independent acceptance.
 
 ## SRRP-R3 — First-descent precision and compulsory attaining time
 
@@ -215,8 +215,9 @@ n\ge(3c_{\mathrm W}/2^\nu)^{1/(\nu+1)}x^{1/(\nu+1)}.
 \tag{SRRP-R3.3}
 ```
 
-**Proof.** All source states before or at the first-descent endpoint are at
-least $x$, so $\mathcal C\le n/(3x)$. For $E_n<x/2$, R1 and LG give
+**Proof.** For $n\le\tau(x)$, every source $x_j$ with $0\le j<n$ is at
+least $x$; the endpoint $x_n$ may be below $x$ when $n=\tau(x)$.
+Thus $\mathcal C\le n/(3x)$. For $E_n<x/2$, R1 and LG give
 $c_{\mathrm W}(n+1)^{-\nu}\le2E_n/x+n/(3x)$.
 The hypothesis in (R3.1) controls the second term uniformly for $n\le L$;
 far endpoints already satisfy the claimed bound. For (R3.2), at least one
@@ -254,8 +255,9 @@ Then $E_{n_i}/x_i\le x_i^{-\varepsilon}<d_i/4$ eventually. Apply R1.3.
 Since $y_i\ge x_i/2$ eventually, for fixed $A$,
 $\ln(y_i/m_i^A)\ge\ln x_i-\ln2-A\ln m_i\to\infty$. $\square$
 
-**Scope.** Exact return is included. The low state and its remaining rising
-tail belong to the same orbit. This does not forbid the rise or assume a
+**Scope.** Exact return is included. The low state and its remaining tail to
+$y_i$, which realizes this net recovery, belong to the same orbit. This does
+not forbid the recovery or assume a
 uniform polynomial future-peak bound. Longer attaining times remain outside
 this conclusion. It strengthens AGATE CNR6's licensed time range, not the
 underlying correction resource.
@@ -408,8 +410,11 @@ $M\ge c_{\mathscr P}\exp((\ln x)^\delta)$; the same comparison proves
 (R6.3). Far endpoints have $E_n\ge x/2$. If (R6.4) failed, a subsequence
 would contradict (R6.3) for a fixed $\delta>0$. $\square$
 
-**Scope.** For a nonempty allowed time set, prefix closure includes time one;
-its restricted closest quality tends to zero in these regimes. For arbitrary
+**Scope.** The restricted time set is the full set of positive times whose
+native prefixes satisfy the specified fixed-dictionary fragment cap. When
+nonempty it is prefix closed and contains time one; its restricted closest
+quality tends to zero in these regimes. This lower sign is not asserted for
+an arbitrarily selected subset of those times. For arbitrary
 selected endpoints only an upper quality bound is asserted. The dictionary
 $\{1110,10\}$ has $R=3\lambda_3/4$; these unevaluated asymptotic bounds
 do not replace the explicit fixed-row [SRPF](SR02-periodic-repair-results.md) bounds.
@@ -594,4 +599,5 @@ $E_*$; knowing the whole future is necessary only to identify its exact minimum.
   [first descent](../../../coordination/rounds/sr02/2026-11-01-sr02-TOPAZ2-03-files/first-descent-review.md),
   [signed drift](../../../coordination/rounds/sr02/2026-11-01-sr02-TOPAZ2-03-files/dictionary-drift-review-certificate.md),
   [globalization and late recovery](../../../coordination/rounds/sr02/2026-11-01-sr02-TOPAZ2-03-files/final-scope-review.md).
-  These receipts cover their pinned sources, not this destination revision.
+  These receipts cover their pinned sources. ONYX2/06 separately reviews the
+  assembled destination; the adoption record maps that review to this file.

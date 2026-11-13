@@ -1028,3 +1028,30 @@ agents remain retired. The earlier fixed-row core and unrelated evidence
 holds are unchanged. After actual verdicts, Codex will resolve deltas and
 promote the accepted clauses; the next-round intake should use that accepted
 scope rather than rediscovering covered time/fragment regimes.
+
+## Entry 33 — SR02 general precision adopted (2026-11-12)
+
+**Status: adopted; bounded review wave complete, all SR02 lineages retired.**
+[ONYX2/06](../../../coordination/rounds/sr02/2026-11-12-sr02-ONYX2-06-rev.md)
+accepts the exact SRRP-R1–R9 destination, including its logarithmic license
+and new attaining-time/least-representative corollary, with no mandatory repair.
+[JASPER2/10](../../../coordination/rounds/sr02/2026-11-12-sr02-JASPER2-10-rev.md)
+accepts SRRF-R1–R4, with the stronger R3.3 rate conditional only on independent
+acceptance of the exact SRRP-R2.2 input. ONYX's actual verdict discharges that
+dependency. It is no longer a pending review condition.
+
+The two result objects and their thirteen discovery entries are now canonical.
+Three reviewer-supplied wording clarifications distinguish the first-descent
+endpoint from its sources, net recovery from monotone ascent, and the full
+prefix-closed admitted time set from arbitrary selected subsets. Statements,
+rates and displayed equations are unchanged. Source histories, review receipts
+and numerical evidence were preserved; no new research computation was needed.
+
+The accepted package separates universal short-time control, restricted
+first-descent/dictionary domains, actual deep recovery obligations, complete
+contracting-block limits, and genuine all-time family constructions. These
+are available to the next SR intake as SRRP/SRRF, with their exact scopes.
+The unrestricted all-time question and the row (10456,6597) remain open;
+unselected fixed-row ancillary/evidence holds keep their prior dispositions.
+[CPR1/08 adoption and verification](../../../coordination/rounds/sr02/2026-11-12-sr02-CPR1-08-int.md)
+closes this selected D4 extraction. No further researcher resume is needed.

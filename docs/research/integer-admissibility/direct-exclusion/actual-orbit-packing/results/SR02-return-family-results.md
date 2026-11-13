@@ -1,10 +1,12 @@
 # Explicit all-time return families and their height price
 
-Date: 2026-11-12. **Document status: destination review draft; not adopted.**
+Date: 2026-11-12. **Document status: adopted after independent destination review.**
 This file follows the [results standard](../../../../results-file-standard.md).
-SRRF-R1–R4 are reserved identifiers. Mathematical status labels describe
-source-supported proofs; the [integration record](../../../coordination/rounds/sr02/2026-11-12-sr02-CPR1-07-int.md)
-assigns independent review of this new destination and its precision transfer.
+Canonical identifiers: **SRRF-R1–R4**. [JASPER2/10](../../../coordination/rounds/sr02/2026-11-12-sr02-JASPER2-10-rev.md)
+independently accepts the elementary statements and the deduction of R3.3 from
+SRRP-R2.2. [ONYX2/06](../../../coordination/rounds/sr02/2026-11-12-sr02-ONYX2-06-rev.md)
+independently accepts that exact dependency. The [adoption record](../../../coordination/rounds/sr02/2026-11-12-sr02-CPR1-08-int.md)
+records the completed dependency check; the reviewed mathematical body is unchanged.
 
 ## Common Result Context
 
@@ -226,8 +228,9 @@ proved first; no inequality between them is reversed. $\square$
 
 **Scope.** The bounded-future certificates and $x>2M_0$ guard are essential.
 This retains ONYX's complete native class and time statement while using
-TOPAZ's stronger reviewed polynomial-gap rate in the final transfer;
-that rate replacement is a destination-review delta. The total core length
+TOPAZ's stronger reviewed polynomial-gap rate in the final transfer.
+That rate replacement is independently accepted with its adopted SRRP-R2
+dependency. The total core length
 $a+b+c$ can greatly exceed the closest time. The power-terminal height
 lower bound from R1 does not transfer: $t=5,b=3,c=4$ gives $v=23$ with
 $c<3^{b-1}$. No general upper bound on future peaks is assumed.
