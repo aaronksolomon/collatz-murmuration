@@ -1,0 +1,10 @@
+{"entrance": 941051, "extra_odd_steps": 1, "final_odd_state": 178855, "lowest_band_parameter": 893265, "rejected": true, "strict_margin": 714410}
+{"entrance": 322667, "extra_odd_steps": 2, "final_odd_state": 183979, "lowest_band_parameter": 242001, "rejected": true, "strict_margin": 58022}
+{"entrance": 905209, "extra_odd_steps": 4, "final_odd_state": 290323, "lowest_band_parameter": 644433, "rejected": true, "strict_margin": 354110}
+{"entrance": 1018361, "extra_odd_steps": 2, "final_odd_state": 290323, "lowest_band_parameter": 688173, "rejected": true, "strict_margin": 397850}
+{"entrance": 490297, "extra_odd_steps": 5, "final_odd_state": 235877, "lowest_band_parameter": 294513, "rejected": true, "strict_margin": 58636}
+{"entrance": 1129273, "extra_odd_steps": 1, "final_odd_state": 429257, "lowest_band_parameter": 635217, "rejected": true, "strict_margin": 205960}
+{"entrance": 158369, "extra_odd_steps": 3, "final_odd_state": 33863, "lowest_band_parameter": 84561, "rejected": true, "strict_margin": 50698}
+{"entrance": 1008289, "extra_odd_steps": 2, "final_odd_state": 71863, "lowest_band_parameter": 511026, "rejected": true, "strict_margin": 439163}
+{"entrance": 484001, "extra_odd_steps": 1, "final_odd_state": 183979, "lowest_band_parameter": 242001, "rejected": true, "strict_margin": 58022}
+{"catalogue_sha256": "e21c84c126d63254a727fa900a4730818ec72bb1447b3c41a656f9863868700c", "extra_odd_steps_total": 21, "largest_extra_steps": 5, "per_witness_horizon": 64, "preregistration_commit": "2b35d4ee7caf78bd0c8adbef99856da0c712a3e4", "rejected_count": 9, "status": "PASS", "survivors": [], "witness_count": 9}
