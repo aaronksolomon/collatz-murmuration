@@ -60,7 +60,7 @@ first contribution stays pending until substantive owned work is published.
 
 | Reserved ID | Claim state | Claim token | First contribution |
 |---|---|---|---|
-| <!-- claim:AGATE3 --> AGATE3 | reserved | — | pending |
+| <!-- claim:AGATE3 --> AGATE3 | claimed | `AGATE3-20261113203732199-c99f31a70223e8` | pending |
 | <!-- claim:ONYX3 --> ONYX3 | reserved | — | pending |
 | <!-- claim:TOPAZ3 --> TOPAZ3 | reserved | — | pending |
 | <!-- claim:QUARTZ3 --> QUARTZ3 | reserved | — | pending |
