@@ -1,0 +1,27 @@
+{"b_max": 24, "m0": 4255, "m1": 915263, "status": "started"}
+{"guards": 24, "status": "guards_and_controls_pass"}
+{"b": 1, "native_entrances": 532131, "surviving_words": 2, "three_unit_entrances": 354754, "word_count": 2}
+{"b": 2, "native_entrances": 234315, "surviving_words": 3, "three_unit_entrances": 156210, "word_count": 3}
+{"b": 3, "native_entrances": 106574, "surviving_words": 4, "three_unit_entrances": 71050, "word_count": 4}
+{"b": 4, "native_entrances": 42641, "surviving_words": 5, "three_unit_entrances": 28428, "word_count": 5}
+{"b": 5, "native_entrances": 17771, "surviving_words": 6, "three_unit_entrances": 11849, "word_count": 6}
+{"b": 6, "native_entrances": 6814, "surviving_words": 7, "three_unit_entrances": 4543, "word_count": 7}
+{"b": 7, "native_entrances": 2494, "surviving_words": 8, "three_unit_entrances": 1662, "word_count": 8}
+{"b": 8, "native_entrances": 943, "surviving_words": 9, "three_unit_entrances": 628, "word_count": 9}
+{"b": 9, "native_entrances": 342, "surviving_words": 10, "three_unit_entrances": 228, "word_count": 10}
+{"b": 10, "native_entrances": 126, "surviving_words": 11, "three_unit_entrances": 83, "word_count": 11}
+{"b": 11, "native_entrances": 44, "surviving_words": 12, "three_unit_entrances": 30, "word_count": 12}
+{"b": 12, "native_entrances": 14, "surviving_words": 12, "three_unit_entrances": 9, "word_count": 13}
+{"b": 13, "native_entrances": 3, "surviving_words": 3, "three_unit_entrances": 1, "word_count": 14}
+{"b": 14, "native_entrances": 0, "surviving_words": 0, "three_unit_entrances": 0, "word_count": 15}
+{"b": 15, "native_entrances": 0, "surviving_words": 0, "three_unit_entrances": 0, "word_count": 16}
+{"b": 16, "native_entrances": 0, "surviving_words": 0, "three_unit_entrances": 0, "word_count": 17}
+{"b": 17, "native_entrances": 0, "surviving_words": 0, "three_unit_entrances": 0, "word_count": 18}
+{"b": 18, "native_entrances": 0, "surviving_words": 0, "three_unit_entrances": 0, "word_count": 19}
+{"b": 19, "native_entrances": 0, "surviving_words": 0, "three_unit_entrances": 0, "word_count": 20}
+{"b": 20, "native_entrances": 0, "surviving_words": 0, "three_unit_entrances": 0, "word_count": 21}
+{"b": 21, "native_entrances": 0, "surviving_words": 0, "three_unit_entrances": 0, "word_count": 22}
+{"b": 22, "native_entrances": 0, "surviving_words": 0, "three_unit_entrances": 0, "word_count": 23}
+{"b": 23, "native_entrances": 0, "surviving_words": 0, "three_unit_entrances": 0, "word_count": 24}
+{"b": 24, "native_entrances": 0, "surviving_words": 0, "three_unit_entrances": 0, "word_count": 25}
+{"completed_words": 324, "first_empty_length": 14, "status": "complete"}
