@@ -1,0 +1,125 @@
+{
+  "b13_three_unit_witnesses": [
+    {
+      "band_interval": [
+        242001,
+        245305
+      ],
+      "distinct": true,
+      "entrance": 322667,
+      "states": [
+        322667,
+        484001,
+        363001,
+        272251,
+        408377,
+        306283,
+        459425,
+        344569,
+        258427,
+        387641,
+        290731,
+        436097,
+        327073,
+        245305
+      ]
+    }
+  ],
+  "b13_witnesses": [
+    {
+      "band_interval": [
+        84561,
+        89083
+      ],
+      "distinct": true,
+      "entrance": 105579,
+      "states": [
+        105579,
+        158369,
+        118777,
+        89083,
+        133625,
+        100219,
+        150329,
+        112747,
+        169121,
+        126841,
+        95131,
+        142697,
+        107023,
+        160535
+      ]
+    },
+    {
+      "band_interval": [
+        242001,
+        245305
+      ],
+      "distinct": true,
+      "entrance": 322667,
+      "states": [
+        322667,
+        484001,
+        363001,
+        272251,
+        408377,
+        306283,
+        459425,
+        344569,
+        258427,
+        387641,
+        290731,
+        436097,
+        327073,
+        245305
+      ]
+    },
+    {
+      "band_interval": [
+        644433,
+        678907
+      ],
+      "distinct": true,
+      "entrance": 1206945,
+      "states": [
+        1206945,
+        905209,
+        678907,
+        1018361,
+        763771,
+        1145657,
+        859243,
+        1288865,
+        966649,
+        724987,
+        1087481,
+        815611,
+        1223417,
+        917563
+      ]
+    }
+  ],
+  "checked_words": 324,
+  "checker_sha256": "d01f4718940b525ba59cbee5170c29f943162982acf578cf4e1fc7ff0df582b0",
+  "domain": {
+    "lengths": [
+      1,
+      24
+    ],
+    "maximum_band": 915263,
+    "minimum_band": 4255
+  },
+  "first_empty_length": 14,
+  "first_empty_three_unit_length": 14,
+  "limits": "Only the registered saved domain; no start census, parameter expansion, cycle completion, external theorem audit, or Lean check.",
+  "method": "Rational-intercept interiors plus true irrational discrepancy inclusion; backward modular peeling; Fourier-Motzkin band elimination; index progression counts; direct state replay.",
+  "reviewer": "/root/certificate_review (independent helper to JASPER3)",
+  "source_sha256": {
+    "band_catalogue.py": "9d095b68f462dcce1ad4fe116a1fc42e71379009643341e9ef9d442cd9901ea2",
+    "catalogue.jsonl": "e21c84c126d63254a727fa900a4730818ec72bb1447b3c41a656f9863868700c",
+    "run.log": "12c26a970028cc355033b6f3a4a8bfd34371095b0c46d5bef8b1483c3167a6d6",
+    "run.md": "ca3c33368bb1473ef4a7c0de1b36a6942e43fcde623fc834a06614797f14c8ac",
+    "summary.json": "36885f027c2dabe633c4b2d326bf7e6d5968b478310d791aed7a93447d7c1220"
+  },
+  "status": "PASS"
+}
