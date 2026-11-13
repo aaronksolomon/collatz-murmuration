@@ -1,0 +1,12 @@
+BEGIN: 9 fixed catalogue witnesses; 64 extra odd steps maximum each
+entrance=941051 lower=893265 steps=1 final=178855 status=first_below_band_lower
+entrance=322667 lower=242001 steps=2 final=183979 status=first_below_band_lower
+entrance=905209 lower=644433 steps=4 final=290323 status=first_below_band_lower
+entrance=1018361 lower=688173 steps=2 final=290323 status=first_below_band_lower
+entrance=490297 lower=294513 steps=5 final=235877 status=first_below_band_lower
+entrance=1129273 lower=635217 steps=1 final=429257 status=first_below_band_lower
+entrance=158369 lower=84561 steps=3 final=33863 status=first_below_band_lower
+entrance=1008289 lower=511026 steps=2 final=71863 status=first_below_band_lower
+entrance=484001 lower=242001 steps=1 final=183979 status=first_below_band_lower
+SUMMARY: {"catalogue_sha256": "e21c84c126d63254a727fa900a4730818ec72bb1447b3c41a656f9863868700c", "extra_odd_steps_total": 21, "largest_extra_steps": 5, "per_witness_horizon": 64, "preregistration_commit": "2b35d4ee7caf78bd0c8adbef99856da0c712a3e4", "rejected_count": 9, "survivors": [], "witness_count": 9}
+COMPLETE: elapsed_seconds=0.007940
