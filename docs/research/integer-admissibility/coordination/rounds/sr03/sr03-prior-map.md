@@ -1,0 +1,57 @@
+# SR03 focused prior map
+
+Baseline: `789c2f2bf9b3e5b0a4557908840b36c9acbd433b`, fetched 2026-11-12.
+Connected source pointers, **not a self-contained theorem export**. Retrieve the
+authoritative common context, exact statement and proof for each import.
+Read the [SR02 precision adoption](../sr02/2026-11-12-sr02-CPR1-08-int.md)
+and, when using the moderate row, the [fixed-row adoption](../sr02/2026-11-04-sr02-CPR1-06-int.md).
+Selected SRRP/SRRF results are adopted; other source-only holds stay held.
+
+## Common starting sources
+
+| Proposed question | Strongest repository prior | Relationship and genuine delta required | Initial owner |
+|---|---|---|---|
+| Precise return through descent and recovery | [SRRP-R1–R4](../../../direct-exclusion/actual-orbit-packing/results/SR02-return-precision-results.md): one correction resource, universal short horizon, first-descent bound, necessary actual recovery | Unresolved mechanism. Control or construct the connected recovery; an additional copy of the product budget is not a new resource. Keep long-time alternatives. | AGATE3 |
+| Small entrance addresses and word ordering | SRRP-R2.3; [SRNP common context](../../../direct-exclusion/actual-orbit-packing/results/SR01-native-placement-results.md); [LYRA16 §§2–3](../cr14/2026-10-16-cr14-LYRA16-01-rev.md) | Unresolved cross-word relation. Least-native status is already necessary for asymptotically fixed positive normalized precision. Fixed-word nearest-lattice optimization and cut rescaling are controls, not the target discovery. LYRA uses odd-terminal cylinders: keep its extra terminal bit. | ONYX3 |
+| Variable grammars and actual native constructions | [SRRP-R5–R9](../../../direct-exclusion/actual-orbit-packing/results/SR02-return-precision-results.md); [SRRF-R1–R4](../../../direct-exclusion/actual-orbit-packing/results/SR02-return-family-results.md) | Extension or orthogonal construction. Preserve dictionary dependence/guards, complete blocks versus phased fragments, and supplied future control. New behavior or mechanism required, not merely a larger family list. | TOPAZ3 |
+| Shared-value integer placement versus rational controls | [SRBC-R1–R3](../../../direct-exclusion/actual-orbit-packing/results/SR02-band-capacity-results.md), [SRPF-R1–R3](../../../direct-exclusion/actual-orbit-packing/results/SR02-periodic-repair-results.md), [SRNA-R1–R2](../../../direct-exclusion/actual-orbit-packing/results/SR02-native-avoidance-results.md); source-reviewed [QUARTZ2/05 Q5-R](../sr02/2026-11-02-sr02-QUARTZ2-05-work.md) under the adoption disposition | Unresolved native coupling. Q5-R pays its declared rational numerical/all-parsing relaxation, not ordinary integer membership at the same values. Root caps are not global peak caps; a failed rational-to-integer template does not exclude all native paths. | QUARTZ3 |
+| An independent structural question | [IA17 §§4–6](../../../directions/ia-directions-17.md), [heuristics §§3.2,10–11](../../../reference/ia-structural-heuristics.md) | Orthogonal selection, with an explicit nearest prior once a concrete question is chosen. No mandatory precision reduction or generic neutral-source revival. | JASPER3 |
+
+Only the SRRP common context, selected R1–R4 and the shared current direction
+are common mathematical intake. Each lane then reads its relevant rows. The
+lead need not preload every source; follow actual dependencies and peer results.
+
+## Important comparison boundaries
+
+- **One correction, several views:** [AOP-R44–R46](../../../direct-exclusion/actual-orbit-packing/results/actual-orbit-packing-results.md#aop-r46-product-absorption-and-successor-histogram-closure)
+  distinguish same-state assignments, product/moment absorption and successor
+  histogram closure. Retain R46's precise factor-incidence, residue and height
+  hypotheses; no unconditional absorption or attainment claim. On a genuinely
+  connected path product and first moment already telescope to endpoint return.
+- **Joining is not independent selection:** [IAIJ-R1–R4](../../../results/IA-integer-joining-results.md)
+  supply rich integer partial pieces and scoped nonjoining families, not a
+  target-containing classification of cycles. LYRA's proper-subset join
+  realizability lacks additional physical gates; a new restricted claim needs
+  those gates, not a general assertion that seams have already been exhausted.
+- **Fixed grammar coverage is specific:** SRRP-R6 allows its stated growing
+  fragment range; R7 distinguishes contracting dictionaries; R8 explains why
+  changing the entire period defeats globalization. R9 allows unlimited COMPLETE
+  contracting blocks and proper terminal prefixes, not arbitrary phased pieces.
+- **True all-time controls:** SRRF-R2 has relative error tending to zero with
+  divergent bit precision and vanishing normalized precision. R3 needs its
+  supplied terminal future bound and start guard; R4 separates first descent
+  from the all-time minimizer. Neither implies universal closest-return decay.
+- **Rational representation is not integer realization:** optional [SRNU-R1–R4](../../../direct-exclusion/actual-orbit-packing/results/SR01-numen-results.md)
+  identify the periodic affine dictionary and limits of unlocalized numen
+  nonvanishing. A new row-selective estimate could be useful; re-encoding alone
+  is not new. Preserve version-specific external-source scope.
+
+No previous numerical panel is required intake or representative evidence for
+a new population. If reused, read its exact selection, censoring, artifacts and
+review status. The notebook is an explanation, not a new research premise.
+For a new literature claim follow the [reference rules](../../../../references/README.md);
+repository comparison is not an external novelty certificate.
+
+Record claim-specific prior comparisons and optional dependencies in owned work;
+the lead maintains the evolving candidate map. This file is not another queue
+and does not promote deferred material.
