@@ -1,0 +1,26 @@
+{
+  "source_commit": "7998628f073d1307131892aa7be0f018838509fe",
+  "source_sha256": {
+    "docs/research/integer-admissibility/coordination/rounds/sr03/AGENTS.md": "3d7f68b31a7dff5aff6d20d3e75d084d8fdf55d5b319c2fb2f57518f987189a8",
+    "docs/research/integer-admissibility/coordination/rounds/sr03/sr03-direct.md": "350c2d7fdc0f3802f665e65a2db3ba18eae9e0d9ed3dff23f7a58aa1be37afb2",
+    "docs/research/integer-admissibility/coordination/rounds/sr03/sr03-prior-map.md": "87aa06eee069e89203afd342fb24d05202c2e447bb642134eb302fcd3172a5d4",
+    "docs/research/integer-admissibility/coordination/rounds/sr03/2026-11-12-sr03-GSRD1-01-rev.md": "7f8c68f738348aa3a328f4f0372fdd2e3bea00525a2a356ac07b6944c02eeea0",
+    "docs/research/integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR02-return-precision-results.md": "32019936779e7292b0ebd3d62437e4ff3540f5ed84cdfaa190045fcb89b0a251",
+    "docs/research/integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR02-return-family-results.md": "585bf9c00a8788ce5f73abdc5c863fc01ab301efebf9a1e573cf6fbfb114d6c0"
+  },
+  "local_run": "working_data/ia-closure-notebook/trend-adversaries",
+  "raw_sha256": {
+    "rows.csv": "7e15922d70745effbe23053e7490ad9a6258a2f08a296ef45def8870eeb5a42e",
+    "rows-corrected.csv": "4595f5e6c58ad819d1be5bc2b979a53f05fa1bd794cbf02aebfa01469a9e3315",
+    "summary-corrected.json": "583a49e5966a4a5be724adb5af91b64db86d285c338be4ce9613740617493b44",
+    "validation.json": "ab290a506ebfa2c8e017850ff6ab2f34d07500f0caf835c4584de32931878dd2",
+    "quality-correction.log": "875aed166bf6fb93fa1d4e318637721dd76cbe764ba360907201de3970619962"
+  },
+  "validation": {
+    "status": "passed",
+    "rows": 215,
+    "seconds": 21.526938916009385
+  },
+  "collection_seconds": 18.36814554198645,
+  "prepared": "2026-11-12T21:31:49.758677-08:00"
+}
