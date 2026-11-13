@@ -1,4 +1,4 @@
-# SR03 — Integer trajectories: placement, recovery and return
+# SR03 — Coupled arithmetic and integer trajectory behavior
 
 Status: **PRELAUNCH scientific selection**, 2026-11-12; not research authorization.
 [Operating contract and required heuristics intake](AGENTS.md).
@@ -10,6 +10,14 @@ What organizes an actual integer trajectory's ability to leave its starting
 scale, recover it, and return close to its starting value? Which freedoms of
 rational profiles survive realization at ordinary integers, and how do word
 structure, native address, depth and elapsed time interact?
+
+The broad aspiration is to understand behavior: how symbolic itineraries,
+arithmetic admission and numerical growth couple; which structures emerge from
+that coupling; what constrains them; and what our available information can or
+cannot determine. The detailed laboratory remains SR's native placement,
+descent/recovery and return, with the moderate row as its reference case.
+General families and connections to broader mathematics should illuminate a
+specific SR mechanism or limitation; no unrelated program is opened here.
 
 **The immediate objective is new understanding.** An explanatory theorem,
 unexpected construction, useful representation or sharp counterexample can be
@@ -80,12 +88,19 @@ the moderate row. Canonical root/minimum caps do not cap every state or peak.
    values. Investigate a coupling, compensation law or retained free parameter
    beyond known CRT, product and seam identities. The moderate row supplies a
    strong rational control and a native-placement test case, not a census task.
-5. **An independent question from the wider IA portfolio.** Explore an
-   intuitively promising alternative: for example inverse-history geometry,
-   phase-sensitive arithmetic, repayment/selector structure or a genuinely
-   row-selective spectral idea. Choose one concrete question with a strongest
-   prior and a useful adverse outcome. Do not force it into the precision metric
-   or the leading mechanism; generic neutral-source existence stays inactive.
+5. **An independent mathematical connection applied to SR.** Choose one SR
+   question that could benefit from Diophantine approximation, prime/valuation
+   structure, congruence correlations, inverse-history geometry, or another
+   relevant branch of mathematics. Identify the exact objects and hypotheses
+   to translate, the prospective information gained, and the first obstruction
+   to applying the proposed tool. SRRP's logarithmic separation is an existing
+   Diophantine input to build on or compare with. A precise failed transfer or
+   useful replacement question is valuable; a thematic analogy or literature
+   catalogue alone is not. Keep this lane independent of the leading mechanism
+   and precision metric, but grounded in SR. Follow the reference rules linked
+   in the prior map for external claims; generic neutral-source existence stays
+   inactive. Whether deeper external tools are essential remains an open
+   research judgment, not an imported premise.
 
 Board starting angles are fluid. Generalize, simplify, change coordinates or
 construct an adversary when that exposes more structure. A new effect within a
@@ -129,9 +144,12 @@ that reconstruct the endpoint is not a new explanation.
 | A native construction defeats the proposed law | Connected word/path or scalable family, all paid conditions and failure mechanism | Derive the compensating relation or classify the retained freedom; a stronger law must address this witness. |
 | An effect is absorbed by an identity or known theorem | Exact equivalence and first lost distinction | End that novelty claim; investigate a named extra condition or change representation. |
 | A model keeps rational or disconnected controls but cannot realize them natively | One common witness and exact first unmet condition | Study that realization step; failure of one template is not impossibility of all realization. |
+| An external mathematical connection applies, or fails at a specific hypothesis | Exact theorem/source, SR translation and applicable conclusion or unmet premise | Derive the SR consequence, or ask for the restricted missing statement; end a connection that supplies no relevant information. |
 | A measure/probe cannot distinguish the alternatives | Selection/censoring record and analytic null | End the tested inference; propose one concrete changed observable or use a symbolic family, without automatic search expansion. |
 | A route stalls without a new result | Smallest unresolved implication and strongest surviving example | Change to another in-scope direction; do not rename absence of progress a method theorem. |
 
 Return the strongest development, its serious challenge, what changed in our
-picture, and at most three precise next questions. Separate proof, conjecture,
+understanding of SR behavior and coupling, and at most three precise next
+questions. Distinguish an established limitation of a specified information or
+method class from a question we simply cannot yet answer. Separate proof, conjecture,
 finite evidence, review and adoption. Closure relevance may be unknown: say so.

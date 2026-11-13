@@ -6,15 +6,19 @@ Reservations only: no agents invoked or claims made. Only the maintainer launche
 
 ## Current wave instructions
 
-**2026-11-12 19:40:09 -0800 (America/Los_Angeles) — proposed opening wave.**
+**2026-11-12 19:46:57 -0800 (America/Los_Angeles) — proposed opening wave.**
 
-Discover structure in actual integer placement, recovery and return; a new law,
+Understand how arithmetic admission, word structure and numerical growth couple
+to produce SR behavior: actual integer placement, recovery and return; a new law,
 construction or precise method boundary is a successful primary result even
 without exclusion or improved $Q^*$. Use adopted SRRP/SRRF to avoid repeating
 known horizon/grammar bounds, keep one same-path witness, and test the strongest
 candidate against a serious alternative. Begin from the suggested angle below,
 then adapt at material checkpoints; AGATE3 leads mathematically and keeps one
-owned synthesis map, while JASPER3 protects an independent question.
+owned synthesis map, while JASPER3 explores an independent mathematical connection
+for a concrete SR question. Broader theory should supply an exact translation,
+useful constraint/construction or informative failed hypothesis; the detailed
+focus stays in SR, with the moderate row as the reference case.
 
 After actual invocation: ID-only claim and remote verification, full intake
 including heuristics, then own question/approach/discriminator row BEFORE
@@ -31,7 +35,7 @@ became explainable and what remains free; do not manufacture an exclusion claim.
 | ONYX3 | Small native addresses in long words; controlled changes of word order | Which change in address/root placement is explained beyond fixed signature and start scale, and which is just an exact decoder? |
 | TOPAZ3 | Constructive changing-word or changing-grammar families | Can a new connected family expose a compensation mechanism beyond existing terminal/dictionary controls, even if normalized quality stays low? |
 | QUARTZ3 | Integer placement and lawful repair; moderate-row calibration | What is the first extra condition needed to make a strong rational or disconnected control native at the SAME values, and can it be paid or proved incompatible in a declared class? |
-| JASPER3 | Independent wider-IA question, with freedom to leave the leading representation | Choose one concrete question and nearest prior; does its observable distinguish something the established path/affine summaries do not? |
+| JASPER3 | Independent SR question connected to broader mathematics, with freedom to leave the leading representation | Which precise Diophantine, prime/valuation or other mathematical tool applies to that SR question, what does it add, and where does its hypothesis or transfer fail? |
 
 ## Claim registry — ID-only first commit
 
