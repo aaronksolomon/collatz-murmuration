@@ -75,7 +75,7 @@ publication does not resume another agent. Mark `awaiting-resume` on actual retu
 | Agent | Current role | Object / direction | Next discriminator | State | Needs / offers | Owned update |
 |---|---|---|---|---|---|---|
 | <!-- status:AGATE3 --> AGATE3 | lead; suggested start above | pending invocation | pending intake | not invoked | — | pending |
-| <!-- status:ONYX3 --> ONYX3 | suggested start above | pending invocation | pending intake | not invoked | — | pending |
+| <!-- status:ONYX3 --> ONYX3 | native address and word-order coupling | Fix length/weight and common prefix/suffix; vary the intervening order and native entrance. Compare adjacent swaps with SRNP cylinder and LYRA16 nearest-lattice controls; retain one complete integer path per witness. | Derive the exact swap effect, then ask whether two swapped words can both have small entrances and close returns; challenge any rigidity by a connected family. SRRP-R2.3 already covers least-lift necessity. | working | Offers address/return transformation law; TOPAZ3 family comparison after a candidate exists. | pending |
 | <!-- status:TOPAZ3 --> TOPAZ3 | suggested start above | pending invocation | pending intake | not invoked | — | pending |
 | <!-- status:QUARTZ3 --> QUARTZ3 | suggested start above | pending invocation | pending intake | not invoked | — | pending |
 | <!-- status:JASPER3 --> JASPER3 | independent exploration | pending invocation | pending intake | not invoked | — | pending |
