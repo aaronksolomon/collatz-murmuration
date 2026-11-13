@@ -87,3 +87,64 @@ below every allowed band minimum; the existing length14 row at residue1025915
 has a15-state path first fitting integer band parameter924369. The review
 addendum and fixed-fixture receipt distinguish these consequences from the
 registered catalogue run. Neither establishes cycle completion.
+
+## Second preregistration — fixed-witness minimum attachment
+
+Recorded before executing this second phase, 2026-11-13. This is a newly
+declared, bounded continuation of an explanatory test, not an automatic
+expansion of the original catalogue. The population is fixed by the completed,
+independently replayed certificate; no new entrance or word is admitted.
+
+**Question and exact population.** Can any of the nine three-unit native
+13-state windows in the saved b=12 catalogue respect a cycle whose actual
+minimum lies in that window's compatible band interval? Input is the exact
+catalogue.jsonl with SHA256
+`e21c84c126d63254a727fa900a4730818ec72bb1447b3c41a656f9863868700c`.
+Select `first_three_unit_witness` in each b=12 row with positive
+`native_three_unit_count`; all nine such counts must equal one. The entrances
+are exactly:
+
+| Entrance | Compatible integer band interval |
+|---:|---:|
+| 941051 | [893265,915263] |
+| 322667 | [242001,258427] |
+| 905209 | [644433,678907] |
+| 1018361 | [688173,724987] |
+| 490297 | [294513,310267] |
+| 1129273 | [635217,678331] |
+| 158369 | [84561,89083] |
+| 1008289 | [511026,538363] |
+| 484001 | [242001,245305] |
+
+**Predicate and horizon.** Starting after the last odd state of each saved
+13-state vector, calculate at most 64 further odd-to-odd transitions using
+the actual valuation of 3x+1. Stop that witness at its first odd value
+strictly below the LOWER endpoint of its compatible band interval. Leaving
+the band upward does not stop or reject the path. A value below only the
+upper endpoint does not reject the whole interval. These are attached native
+paths, with no independently chosen later residue or correction allowance.
+
+**Command, ceilings and evidence.** Python standard library only:
+
+    python -u fixed_witness_continuations.py
+
+Exactly nine witnesses; at most 576 new odd transitions total; 60 seconds
+wall time and 256 MiB memory. One primary execution and one independently
+implemented exact replay are authorized within this fixed domain. Preserve
+the exact script, all initial states/intervals, every further state and its
+valuation in continuations.jsonl, the aggregate in continuation_summary.json,
+and a flushed continuation_run.log. Flush a complete JSONL row at each
+finished witness. Do not overwrite completed evidence on an error: preserve
+it and record any corrected successor separately. No package installation,
+external job, ambient start census, longer horizon, or shorter-word expansion.
+
+**Outcome routing.** If all nine descend below their interval's lower endpoint,
+propose only the resulting exclusion of 13-state low-band windows on a cycle
+in the declared moderate range. If any survives 64 steps, preserve the full
+survivor and residual possible minimum interval; make no convergence or
+eventual-descent assertion and do not extend the horizon. If scope or arithmetic
+checks fail, stop and retain the completed prefix. Independent review must
+check coverage of the nine witnesses, their original intervals, the exact
+native transitions, and the strict comparison with each lower endpoint.
+
+**Preregistration status.** Not executed at publication of this section.
