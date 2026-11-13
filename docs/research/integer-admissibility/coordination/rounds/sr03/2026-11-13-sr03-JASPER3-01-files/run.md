@@ -148,3 +148,18 @@ check coverage of the nine witnesses, their original intervals, the exact
 native transitions, and the strict comparison with each lower endpoint.
 
 **Preregistration status.** Not executed at publication of this section.
+
+### Second-phase completion and review
+
+All nine witnesses reached a first odd state strictly below their entire
+compatible minimum interval. The run used 21 additional odd transitions in
+total, at most five for one witness, and had no survivors. Every fixed input,
+original path/interval, attached exponent and state is saved in
+continuations.jsonl. The independently written verify_continuations.py
+replays primitive shortcut steps, checks exhaustive coverage of the saved
+nine inputs, recomputes the original band intervals, and verifies the local
+and aggregate affine identities plus the first-crossing condition. Its
+continuation_review.json/log and review.md §9 accept J3-C4: every three-unit
+13-state window in the registered band range forces a below-band odd value
+within five further odd transitions; consequently L12=0 on the target cycle.
+This preserves the distinct sharp local result of 14 states.
