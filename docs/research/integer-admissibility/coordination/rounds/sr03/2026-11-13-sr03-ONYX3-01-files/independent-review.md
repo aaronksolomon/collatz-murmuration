@@ -13,6 +13,8 @@ noncoauthor proof review, not a prospective verdict or canonical adoption.
 |---|---|---|
 | ONYX3/01 r1, Entries 1–4 | `eb05fd809474689ead04351508f5982b67dd773e` | **ACCEPT**, no mathematical repair required. |
 | Assembled ONYX3/01 r2, Entries 1–8 | `758848c132285d0c82929a56322626c6351b8fda` | **ACCEPT**, no required mathematical or scope repair. |
+| Assembled ONYX3/01 r3, Entries 1–11 | `fa9a7cac08f867b0456d32f56e0830dda2f716d1` | **ACCEPT**, final assembly includes the two requested limiting-scope clarifications. |
+| Assembled ONYX3/01 r4, Entries 1–12 | `8468b6419ec7d8ecdeadda0d96716d30030b654a` | **ACCEPT**, no mathematical or scope repair required. |
 
 The second review read the actual assembled document, not merely a list of
 prospective statements. The reviewer had separately checked the coalescence,
@@ -79,3 +81,64 @@ separate round-peer assessment and canonical integration.
 The final assembled review identified only one procedural completion: save
 this actual receipt before delivery. Later return/publication metadata does
 not change the mathematics reviewed at the pinned r2 blob.
+
+## Actual r3 delta and assembled review
+
+The reviewer first independently checked the proposed calibration and general
+changed-span theorem, then read the assembled work. It requested that the
+limiting saturation transfer explicitly assume $H_0\to\infty$, and that the
+width-gap liminf explicitly retain the declared sublogarithmic-span class.
+Both clarifications are in the accepted r3 blob above. This was a completed
+review and correction, not a prospective acceptance.
+
+Accepted additions include:
+
+- **O3-F:** uniform separation for arbitrary-prefix bare least sources;
+  impossibility of simultaneous fixed-positive-precision returns at one common
+  future endpoint; exact source/terminal formulas for $P=1^k$; and the
+  necessary superpolynomial recovery scale. Different-time returns remain open.
+- **Exact TOPAZ attachment:** the $4x,4x+1$ paths, unchanged original witness
+  on the left, right-side run-boundary shift, cofactor transformation, retained
+  peak and arithmetic resource. Borrowed boundary asymptotics remain explicitly
+  conditional; this is not a separate review of TOPAZ's Evertse import.
+- **O3-G:** the trimmed-block integer transport, width and ordinary-height
+  bounds, exact finite classifier with native sufficiency, linear changed-span
+  cost, uniform merger alternative, polynomial source gap, and vanishing upper
+  bound on the nonmerging neighbor's selected quality.
+- **Surviving early merger:** if the entire edited prefix is sublogarithmic,
+  a supplied precise return transfers with every smaller fixed exponent.
+  No growing precise-source family is thereby constructed.
+- **Prior baseline:** for dictionary $\{0,1\}$ the fragment count is exactly
+  maximal constant-parity run count, $g=\lambda-1$ and $R=\lambda$.
+  The specialization of adopted SRRP-R6.4 is correct and receives no new credit.
+
+The reviewer directly retrieved TOPAZ3/01 blob
+`00de088094d24882c0816cd9cc95dbc9a8b50e7e` and read Entries 8–9. It confirmed
+the alternate modulo-three cofactor lift, direct merger attachment, declared
+far-endpoint limit and reported independent-review scope. The comparison does
+not claim that ONYX3 audited the entire new peer theorem.
+
+## Actual r4 calibration and assembled review
+
+The reviewer checked the proposed formulas and then read the actual appended
+Entry 12, header and current summary at the r4 blob above. It accepted:
+
+- The unique terminal $b=(a_k3^{k+2}+7)/8$ and exact least-source formulas.
+- The logarithmic terminal height, $x/\log x$ entrance separation, and
+  logarithmic changed span, with the displayed parity-dependent constants.
+- The finite inequality
+  $\min\{Q_A(z),Q_B(z)\}\le\log_2(22h)/h$ for **every real $z$**,
+  including zero-error and negative-quality cases. This controls one common
+  endpoint, not two independently chosen return times.
+- The actual $101$ path from an explicit power of nine into $b$. That power
+  is an alternative incoming source, not a claimed earlier state on either
+  large-source path.
+- The exponential scale needed to recover from $b$ to a value comparable to
+  either source, with no assertion of attainment or bound on future growth.
+
+The reviewer made no repository edits or publications and performed no
+research-code, numerical asymptotic, or Lean reruns. All later changes to
+the work file are confined to review/return/publication metadata; the accepted
+proof and source-comparison bodies are preserved. Canonical integration,
+external priority, effective onset and the individual all-time-return
+questions remain outside these review verdicts.
