@@ -203,8 +203,7 @@ $$
 $$
 
 since the reciprocals of $k$ distinct positive integers have harmonic sum
-$O(\log k)$. Hence $\sqrt S-\sqrt{(\log_2 3)k}
-=O(\log k/\sqrt k)$; there is no new asymptotic leading constant for
+$O(\log k)$. Hence $\sqrt S-\sqrt{(\log_2 3)k} =O(\log k/\sqrt k)$; there is no new asymptotic leading constant for
 these cycles. Combining the finite V5 inequality with Luca's estimate
 already gives a logarithmic error. The contribution is the exact
 correspondence, the shorter combined proof and its particular explicit
