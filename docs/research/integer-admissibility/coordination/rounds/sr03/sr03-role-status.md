@@ -74,7 +74,7 @@ publication does not resume another agent. Mark `awaiting-resume` on actual retu
 
 | Agent | Current role | Object / direction | Next discriminator | State | Needs / offers | Owned update |
 |---|---|---|---|---|---|---|
-| <!-- status:AGATE3 --> AGATE3 | lead; suggested start above | pending invocation | pending intake | not invoked | — | pending |
+| <!-- status:AGATE3 --> AGATE3 | mathematical lead; descent/recovery | Vary native starts and words; fix a declared run template and keep the visited low source, recovery tail and endpoint on one path. Compare SRRP-R4 with R5/R6 before claiming a gain. | Determine which successive native growth allowances can be attained together; preserve an explicit construction as the alternative to a deficit law. | working | Offers same-path recovery analysis and one candidate/prior map; QUARTZ3 attachment comparison after candidates exist. | pending |
 | <!-- status:ONYX3 --> ONYX3 | suggested start above | pending invocation | pending intake | not invoked | — | pending |
 | <!-- status:TOPAZ3 --> TOPAZ3 | suggested start above | pending invocation | pending intake | not invoked | — | pending |
 | <!-- status:QUARTZ3 --> QUARTZ3 | suggested start above | pending invocation | pending intake | not invoked | — | pending |
