@@ -63,7 +63,7 @@ first contribution stays pending until substantive owned work is published.
 | <!-- claim:AGATE3 --> AGATE3 | claimed | `AGATE3-20261113203732199-c99f31a70223e8` | pending |
 | <!-- claim:ONYX3 --> ONYX3 | claimed | `ONYX3-20261113203746552-40438f956f01a` | pending |
 | <!-- claim:TOPAZ3 --> TOPAZ3 | claimed | `TOPAZ3-20261113-20069bb3-2a2b-4a47-86f7-283027108f33` | pending |
-| <!-- claim:QUARTZ3 --> QUARTZ3 | reserved | — | pending |
+| <!-- claim:QUARTZ3 --> QUARTZ3 | claimed | `QUARTZ3-20261113-d635167636ebcf34c0c3b996f5c1dfb5` | pending |
 | <!-- claim:JASPER3 --> JASPER3 | reserved | — | pending |
 
 ## Role/status — direction, significant work, next direction
