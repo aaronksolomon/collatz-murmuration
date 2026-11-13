@@ -2,7 +2,8 @@
 
 Preregistered 2026-11-13, America/Los_Angeles, before implementation execution.
 Authority: actual ONYX3 invocation under operational SR03 and the connected-GPT
-bounded-computation allowance. Owner: ONYX3. Status: **not run**.
+bounded-computation allowance. Owner: ONYX3. Initial status: not run.
+Current status: **completed once; all checks passed**. Outcome appended below.
 
 ## Question and fixed domain
 
@@ -74,3 +75,42 @@ under this directory before the actual return.
 
 No raw external data or third-party PDFs are required. No canonical code, ledger,
 index or result file is modified; the local SR03 ownership rule governs this run.
+
+## Completed outcome — original domain, one run
+
+Preregistration published in commit `682935b174627664e8ec6e88a8304c349624530d`;
+exact checker published before execution in
+`0b460845f13a395efe48cde3ffaa3227527ad50c`. A concurrent-main race during the
+first checker publication was refetched and retried; it did not execute code
+or change the domain. No research rerun was needed.
+
+The command above exited zero. Python: **3.12.14**, Clang 22.1.3 build.
+Elapsed checker time: **0.198559738 seconds**. No dependencies installed and
+no parallel workers. All analytic claim checks passed.
+
+| Counter | Final value |
+|---|---:|
+| swap_lift_pairs | 16,388 |
+| middle_pairs | 3,713 |
+| prefix_pair_checks | 55,695 |
+| merged_paths | 5,772 |
+| family_paths | 60 |
+| transport_lengths | 242 |
+| representative middle classes | 14 |
+
+The 74 CSV rows retain the fourteen middle-class representatives and all sixty
+fixed family instances, with words and complete ordinary-integer paths.
+The finite test supports the claimed interfaces; it does not prove the
+asymptotic precision consequence or any untested-domain statement. Outcome
+routing: expected branch, with radius-two and radius-three positive controls;
+no failure, automatic expansion, or new census.
+
+| Artifact | SHA-256 |
+|---|---|
+| [verify_edit_laws.py](verify_edit_laws.py) | `ce994428e38081140a4934ab76693df14e51603f29ecd19578d18d55e3caa2ab` |
+| [checks.jsonl](checks.jsonl) | `cf2781420957a912fe71f205ae599efedd3ccd0a84ba879ccc67fee279765198` |
+| [witnesses.csv](witnesses.csv) | `7879bdf10b9331418af563cb11161e782f3637daad7da06db5b4e66b005eddfb` |
+| [run.log](run.log) | `cf2781420957a912fe71f205ae599efedd3ccd0a84ba879ccc67fee279765198` |
+
+The log duplicates the flushed JSONL progress transcript intentionally; no
+separate raw dataset or unrecorded search is needed to reproduce this run.
