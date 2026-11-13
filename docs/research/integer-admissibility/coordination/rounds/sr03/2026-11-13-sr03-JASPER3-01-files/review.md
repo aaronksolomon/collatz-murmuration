@@ -411,3 +411,48 @@ No mathematical correction was required in the inspected continuation
 certificate. This acceptance covers J3-C4 as stated above; a later assembled
 parent-work revision is not implicitly reviewed merely by this verdict.
 
+## 10. Actual assembly review: opening and parent work §9
+
+The assembled parent work opening and §9 have now been inspected at whole-file
+SHA-256
+`d72d2ac1fce612b93cd53bb384b19839be055de4d54882060d0498ec819fe0db`.
+**ACCEPT their mathematical assembly of J3-C4.** This records an actual review
+of those sections; it does not replace the historical source hashes above.
+
+The stronger local path statement is valid: for any integer
+$4255\le m\le915263$ and actual positive odd path with $x_0$ prime to three
+and $x_0,\ldots,x_{12}\in[m,2m)$,
+
+```math
+\min_{13\le j\le17}x_j<m.
+```
+
+The complete catalogue supplies exactly the nine eligible entrances, and the
+verified continuations reach a value below the lower endpoint of the
+corresponding compatible band interval after one to five additional odd
+transitions. Thus one of $x_{13},\ldots,x_{17}$ is below every compatible
+$m$. No cycle, least-period distinctness, or restriction on the intervening
+upward states is needed for this path statement. Only the later corollary uses
+that $m$ is an actual cycle minimum. Positive cycle states are prime to three,
+so that corollary applies at every possible placement of a low window and
+gives $L_{12}=0$ and the episode cap of 12.
+
+All nine rows of the assembled table agree with the already checked source
+certificates, including the original endpoints, compatible intervals, attached
+exponents, and final odd values. The reported total of 21 additional odd
+transitions and maximum of five are also correct. The opening retains the
+distinction between the sharp local 14-state result and the 12-state cycle
+episode upper bound; it does not assert attainment of the latter. Its sharp
+band-parameter threshold remains the previously accepted local-path result.
+
+The numerical comparison in the structural-test paragraph is consistent:
+an episode cap of 12 alone gives the stated weaker bound
+$h\ge\lceil6597/13\rceil=508$. This review attributes no $h\ge890$
+conclusion to J3-C4. Any equality-case consequence obtained from the older
+same-rank charge has a separate source and separate review.
+
+No new arithmetic experiment or continuation was run for this assembly
+review. The external-priority and targeted-literature-search statements in
+the work remain outside this certificate review's acceptance, as stated in
+§6; their presence does not strengthen the proved mathematical claim.
+
