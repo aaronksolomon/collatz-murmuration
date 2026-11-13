@@ -66,3 +66,24 @@ from the author's check. Outputs are candidate evidence until reviewed.
 ## Outcome
 
 Not yet executed at publication of this preregistration.
+
+### Primary completion and independent replay
+
+The primary run completed all 324 cases in under one second; all 24 exact
+guards and the fixed real/native control passed. The first empty transition
+length is 14. At length13 there are exactly three native entrances, one prime
+to3; at length12 there are fourteen entrances, nine prime to3. Full evidence is
+catalogue.jsonl, summary.json and run.log. No cases or states were sampled.
+
+The independent helper certificate_review inspected the actual proofs/code and
+ran verify_certificate.py against the same saved domain. It imports no primary
+code and reconstructs language, native residues and intervals by separate routes.
+All324 rows pass; independent_review.json and independent_review.log preserve
+the replay. The exact source hashes and semantic verdict are in review.md.
+
+Two additional hand-derived fixtures were then checked as fixed arithmetic,
+not a new search: the sole three-unit 14-state path's next odd state is183979,
+below every allowed band minimum; the existing length14 row at residue1025915
+has a15-state path first fitting integer band parameter924369. The review
+addendum and fixed-fixture receipt distinguish these consequences from the
+registered catalogue run. Neither establishes cycle completion.
