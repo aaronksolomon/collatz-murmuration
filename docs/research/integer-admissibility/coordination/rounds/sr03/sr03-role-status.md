@@ -6,7 +6,7 @@ Reservations only: no agents invoked or claims made. Only the maintainer launche
 
 ## Current wave instructions
 
-**2026-11-12 20:33:22 -0800 (America/Los_Angeles) — proposed opening wave.**
+**2026-11-12 21:34:58 -0800 (America/Los_Angeles) — proposed opening wave.**
 
 Understand how arithmetic admission, word structure and numerical growth couple
 to produce SR behavior: actual integer placement, recovery and return; a new law,
@@ -39,13 +39,15 @@ Continue independently while waiting. Every principal claimant owns its targeted
 external comparison; JASPER3 keeps an independent question. In the lead's existing
 map distinguish proved method limitations from unanswered questions; a useful
 invertible representation need not be pruned merely for retaining full information.
+For prefix-trend claims, the prior map links IACN1's optional plateau/jump controls;
+high regression fit alone does not establish uniform growth or return precision.
 
 ## Suggested starts — fluid, not exclusive assignments
 
 | Agent | Start | First useful discriminator |
 |---|---|---|
 | AGATE3 — sole lead | Actual descent/recovery on one path; connect emerging ideas | Start with a conditional law, native challenge or simultaneous-attainment class; can coarse depth/time allowances distinguish it? No unrestricted future-peak theorem is a prerequisite. |
-| ONYX3 | Small native addresses in long words; controlled changes of word order | Beyond the exact unrestricted address count, which conditioned correlation is new? Declare what varies: a fixed integer entrance and length already determine its word. |
+| ONYX3 | Small native addresses in long words; controlled changes of word order | Beyond the exact unrestricted address count, which conditioned entrance-height/return correlation is new? Declare what varies: a fixed integer entrance and length already determine its word. |
 | TOPAZ3 | Constructive changing-word or changing-grammar families | Can a new connected family expose a compensation mechanism beyond existing terminal/dictionary controls, even if normalized quality stays low? |
 | QUARTZ3 | Integer placement and lawful repair; moderate-row calibration | Use Q5-R's known H1/repeated-factor failures as controls. What new relation holds on a declared variable class, or makes a known gate apply more broadly? Keep attachments at the SAME values within each witness. |
 | JASPER3 | Independent SR question connected to broader mathematics, with freedom to leave the leading representation | Which precise Diophantine, prime/valuation or other mathematical tool applies to that SR question, what does it add, and where does its hypothesis or transfer fail? |

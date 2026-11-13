@@ -69,6 +69,9 @@ A construction explaining compensation and a proved deficit are equally useful.
 Composing admission congruences into one cylinder is already available; the
 new relation must concern attainable height, placement or a scalable family.
 This is a concrete opportunity, not a compulsory architecture for every lane.
+One useful formulation varies a middle between prescribed head/tail structures:
+finite-word native compatibility is already available, so ask which entrance
+scales, intermediate low states and endpoint return qualities can coexist.
 
 ## Open directions, with room to discover
 
@@ -151,6 +154,10 @@ $n/\log_2x$ near one is already inside R2's asymptotic horizon; broad low-qualit
 scatter there is not independent support for an unrestricted conjecture.
 Finite small starts calibrate definitions and mechanisms, not growing-scale
 claims. Do not filter away inconvenient exceptions or exact returns.
+Prefix-admission plots compare possible entrances as constraints accumulate;
+they are not successive states of one trajectory. The optional IACN1 controls
+in the prior map show why plateaus, root scale and selection matter: a strong
+linear fit alone supplies neither a uniform growth law nor a return-quality bound.
 
 Bounded code after invocation may discriminate a named theory question under
 local AGENTS. No default numerical study is required. Compare against exact

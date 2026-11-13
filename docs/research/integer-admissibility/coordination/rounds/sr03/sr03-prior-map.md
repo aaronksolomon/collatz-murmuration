@@ -86,7 +86,18 @@ The review's §8 supplies comparison-only primary-source pointers; read the exac
 source/version and hypotheses before any new import. It adds no external theorem
 to SR03's premises.
 
-No previous numerical panel is required intake or representative evidence for
+Optional [IACN1 §4](2026-11-12-sr03-IACN1-01-rev.md#4-new-local-probe-the-cropped-trend-is-typical-in-one-sample-not-universal)
+supplies fixed near-critical plateau/jump controls for prefix-admission plots.
+Nested cylinders give nondecreasing distances and a dyadic upper scale, not a
+matching lower bound or linear-fit law; cropping the final plateau does not
+remove internal ones. Its [portable checker](2026-11-12-sr03-IACN1-01-files/README.md)
+replays 15 fixed witnesses, separately from author-reported sample aggregates.
+For ONYX/TOPAZ, the useful question is conditioned entrance-height/return
+correlation, or a conditional gap-below-ceiling law with declared root scale,
+plateau structure and population. This is an optional control, not a new metric,
+required experiment or premise of universal precision decay.
+
+No numerical panel is required intake or representative evidence for
 a new population. If reused, read its exact selection, censoring, artifacts and
 review status. The notebook is an explanation, not a new research premise.
 For a new literature claim follow the [reference rules](../../../../references/README.md);
