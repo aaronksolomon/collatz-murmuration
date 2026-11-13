@@ -61,6 +61,15 @@ Three boundaries sharpen the opportunity:
 These are asymptotic or class-specific theorems, not evaluated onset bounds for
 the moderate row. Canonical root/minimum caps do not cap every state or peak.
 
+An early shared challenge is **simultaneous native attainment**: can a declared
+family approach several successive fragment length/height allowances while
+each forced exit is the next native entrance? Compare the attainable region
+with the SRRP-R5/R6 envelope, stating the class and what "approach" means.
+A construction explaining compensation and a proved deficit are equally useful.
+Composing admission congruences into one cylinder is already available; the
+new relation must concern attainable height, placement or a scalable family.
+This is a concrete opportunity, not a compulsory architecture for every lane.
+
 ## Open directions, with room to discover
 
 1. **Recovery on the same path.** Study the actual descent and recovery portions
@@ -106,6 +115,18 @@ Board starting angles are fluid. Generalize, simplify, change coordinates or
 construct an adversary when that exposes more structure. A new effect within a
 known low-precision class can be valuable; a reproof of low precision alone is
 not new. The lead compares information gained, not the number of constraints.
+
+For a word comparison or repair, declare what stays fixed, what may vary, and
+what must hold together within each witness. A fixed integer start and forward
+length already determine the unique parity word. Useful comparisons may fix a
+signature, scale interval or selected boundary data while letting entrances or
+other quantities vary; same-value consistency within one witness does not demand
+identical starts across all compared witnesses.
+
+An invertible representation can be valuable when it exposes a composition law,
+uniform estimate, order relation or constructive parameter. Identify that gain;
+the fact that it retains full information is not grounds for pruning it. Only
+recomputing the endpoint predicate supplies no new conclusion.
 
 ## Precision and evidence discipline
 
@@ -153,3 +174,7 @@ understanding of SR behavior and coupling, and at most three precise next
 questions. Distinguish an established limitation of a specified information or
 method class from a question we simply cannot yet answer. Separate proof, conjecture,
 finite evidence, review and adoption. Closure relevance may be unknown: say so.
+For each principal claim, its author and reviewer identify the closest external
+predecessor through a targeted source comparison, or record the unresolved
+comparison explicitly. This belongs to every lane; JASPER retains an independent
+research question rather than becoming the team's literature service.

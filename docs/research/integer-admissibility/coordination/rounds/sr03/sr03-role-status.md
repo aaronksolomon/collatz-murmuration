@@ -6,7 +6,7 @@ Reservations only: no agents invoked or claims made. Only the maintainer launche
 
 ## Current wave instructions
 
-**2026-11-12 19:46:57 -0800 (America/Los_Angeles) — proposed opening wave.**
+**2026-11-12 20:33:22 -0800 (America/Los_Angeles) — proposed opening wave.**
 
 Understand how arithmetic admission, word structure and numerical growth couple
 to produce SR behavior: actual integer placement, recovery and return; a new law,
@@ -18,23 +18,36 @@ then adapt at material checkpoints; AGATE3 leads mathematically and keeps one
 owned synthesis map, while JASPER3 explores an independent mathematical connection
 for a concrete SR question. Broader theory should supply an exact translation,
 useful constraint/construction or informative failed hypothesis; the detailed
-focus stays in SR, with the moderate row as the reference case.
+focus stays in SR, with the moderate row as the reference case. An early shared
+challenge is which separate arithmetic admissions and fragment height/length
+allowances can be attained successively on ONE native path; constructions and
+deficits are equally welcome, with no presumed incompatibility.
 
 After actual invocation: ID-only claim and remote verification, full intake
 including heuristics, then own question/approach/discriminator row BEFORE
-substantial work. Alternate direction and significant work without approval or
-peer-wait gates; review and consolidate promising developments as they arise.
+substantial work. At that existing checkpoint state the fixed/varying quantities,
+within-witness conditions and strongest prior covering the simplest version;
+details can live in owned work, without an extra startup gate. Alternate direction
+and significant work without approval or peer-wait gates; review and consolidate
+promising developments as they arise.
 Bounded code is available under AGENTS, not a required first task. Report what
 became explainable and what remains free; do not manufacture an exclusion claim.
+
+Once candidates exist, exchange **ONYX3 ↔ TOPAZ3** address laws/native families
+and **AGATE3 ↔ QUARTZ3** recovery laws/attached placement controls asynchronously.
+Continue independently while waiting. Every principal claimant owns its targeted
+external comparison; JASPER3 keeps an independent question. In the lead's existing
+map distinguish proved method limitations from unanswered questions; a useful
+invertible representation need not be pruned merely for retaining full information.
 
 ## Suggested starts — fluid, not exclusive assignments
 
 | Agent | Start | First useful discriminator |
 |---|---|---|
-| AGATE3 — sole lead | Actual descent/recovery on one path; connect emerging ideas | Can a conditional recovery law or native family distinguish histories with the same coarse depth/time allowances? Keep long-time alternatives visible. |
-| ONYX3 | Small native addresses in long words; controlled changes of word order | Which change in address/root placement is explained beyond fixed signature and start scale, and which is just an exact decoder? |
+| AGATE3 — sole lead | Actual descent/recovery on one path; connect emerging ideas | Start with a conditional law, native challenge or simultaneous-attainment class; can coarse depth/time allowances distinguish it? No unrestricted future-peak theorem is a prerequisite. |
+| ONYX3 | Small native addresses in long words; controlled changes of word order | Beyond the exact unrestricted address count, which conditioned correlation is new? Declare what varies: a fixed integer entrance and length already determine its word. |
 | TOPAZ3 | Constructive changing-word or changing-grammar families | Can a new connected family expose a compensation mechanism beyond existing terminal/dictionary controls, even if normalized quality stays low? |
-| QUARTZ3 | Integer placement and lawful repair; moderate-row calibration | What is the first extra condition needed to make a strong rational or disconnected control native at the SAME values, and can it be paid or proved incompatible in a declared class? |
+| QUARTZ3 | Integer placement and lawful repair; moderate-row calibration | Use Q5-R's known H1/repeated-factor failures as controls. What new relation holds on a declared variable class, or makes a known gate apply more broadly? Keep attachments at the SAME values within each witness. |
 | JASPER3 | Independent SR question connected to broader mathematics, with freedom to leave the leading representation | Which precise Diophantine, prime/valuation or other mathematical tool applies to that SR question, what does it add, and where does its hypothesis or transfer fail? |
 
 ## Claim registry — ID-only first commit
