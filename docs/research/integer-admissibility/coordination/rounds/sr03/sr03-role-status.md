@@ -1,12 +1,13 @@
-# SR03 role/status board — PRELAUNCH
+# SR03 role/status board — OPERATIONAL
 
 [Contract / required intake](AGENTS.md) · [Direction](sr03-direct.md) ·
 [Prior map](sr03-prior-map.md) · [Preparation](2026-11-12-sr03-CPR1-01-prop.md).
-Reservations only: no agents invoked or claims made. Only the maintainer launches.
+Launch authorized by the maintainer, 2026-11-13; opening wave ready for individual
+invocation. Each researcher records its own claim and status on actual startup.
 
 ## Current wave instructions
 
-**2026-11-12 21:34:58 -0800 (America/Los_Angeles) — proposed opening wave.**
+**2026-11-13 12:30:55 -0800 (America/Los_Angeles) — active opening wave.**
 
 Understand how arithmetic admission, word structure and numerical growth couple
 to produce SR behavior: actual integer placement, recovery and return; a new law,

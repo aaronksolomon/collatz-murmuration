@@ -1,10 +1,10 @@
-# SR03 operating contract — PRELAUNCH
+# SR03 operating contract — OPERATIONAL
 
-Prepared 2026-11-12. **Not launched:** reservations are not invocations.
-The [preparation record](2026-11-12-sr03-CPR1-01-prop.md) owns review/readiness;
-the maintainer selects launch. Do not claim a research identity or begin research
-merely because these files exist. After explicit launch and actual invocation,
-follow the startup below without seeking another adoption or approval.
+Prepared 2026-11-12; **launched by the maintainer 2026-11-13**.
+The [preparation record](2026-11-12-sr03-CPR1-01-prop.md#operational-launch-2026-11-13)
+owns the accepted reviews and launch freeze. The five assigned researchers may
+begin when individually invoked; reservations alone are not invocations.
+On invocation follow the startup below without seeking another adoption or approval.
 
 A fresh assigned researcher's first commit is ONLY its reserved ID/token claim
 on [the board](sr03-role-status.md), with no work file, direction or result.
@@ -75,7 +75,7 @@ authorization. Optional Lean propositions/outlines remain uncompiled and
 unchecked: no elaboration, tactic/editor diagnostics or local/cloud formal checks.
 
 The [single-sentence full-URL prompt specification](../../generic-launch-prompt.md)
-governs eventual launch prompts; all substantive instructions stay here.
-Before launch, complete independent scientific-selection and actual-file
-operations review in the preparation record. Launch freezes the selected direct
-with its commit/blob; later mission changes use a successor direction.
+governs launch prompts; all substantive instructions stay here.
+Independent scientific-selection and actual-file operations reviews are accepted
+in the preparation record. The launch receipt freezes the selected direct with
+its commit/blob; later mission changes use a successor direction.

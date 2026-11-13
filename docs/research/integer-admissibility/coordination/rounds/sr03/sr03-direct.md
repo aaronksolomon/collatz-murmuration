@@ -1,6 +1,6 @@
 # SR03 — Coupled arithmetic and integer trajectory behavior
 
-Status: **PRELAUNCH scientific selection**, 2026-11-12; not research authorization.
+Status: **OPERATIONAL — adopted and frozen at launch**, 2026-11-13.
 [Operating contract and required heuristics intake](AGENTS.md).
 [Preparation and review](2026-11-12-sr03-CPR1-01-prop.md).
 
