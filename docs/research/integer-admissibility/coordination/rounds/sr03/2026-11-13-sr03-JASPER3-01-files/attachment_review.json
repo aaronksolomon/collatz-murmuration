@@ -1,0 +1,58 @@
+{
+  "authorization": "Parent requested exact verification of these two fixtures after fixed-domain replay; no parameter sweep.",
+  "catalogue_sha256": "e21c84c126d63254a727fa900a4730818ec72bb1447b3c41a656f9863868700c",
+  "checker_sha256": "b624cd3442786d9552ab4f9e9b5f9a02bd07279d1974e692d5673f44eae067f6",
+  "cycle_attachment": {
+    "admitted_band_interval": [
+      242001,
+      245305
+    ],
+    "conclusion": "The sole cycle-eligible14-state band window exits below every compatible actual minimum; L13=0 for the moderate target, hence episode length<=13 odd states.",
+    "entrance": 322667,
+    "last_state": 245305,
+    "next_odd_state": 183979
+  },
+  "reviewer": "/root/certificate_review",
+  "sharp_guarded_band_fixture": {
+    "band_interval": [
+      924369,
+      973819
+    ],
+    "least_other_residue": 1935865,
+    "scope": "Sharp minimum freely chosen INTEGER band parameter for15-state native dyadic episodes with m>=4255, using the fixed-slope guard. No cycle completion or sharp cycle-minimum assertion.",
+    "states": [
+      1025915,
+      1538873,
+      1154155,
+      1731233,
+      1298425,
+      973819,
+      1460729,
+      1095547,
+      1643321,
+      1232491,
+      1848737,
+      1386553,
+      1039915,
+      1559873,
+      1169905
+    ],
+    "word": [
+      1,
+      2,
+      1,
+      2,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      2,
+      1,
+      2
+    ]
+  },
+  "status": "PASS"
+}
