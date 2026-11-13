@@ -331,7 +331,7 @@ whenever the count-only factor inequality is used. Exact contamination can
 again permit a larger chosen depth. The earlier $s\ge62$ conclusion and
 fifteen-exchange consequence are valid but absorbed by (TB.18); their
 coarse-envelope stopping statement remains explicitly limited to (TB.1).
-The separate direct discrepancy argument, if accepted, can absorb this
+The subsequently accepted direct discrepancy argument absorbs this
 twenty-exchange checkpoint as well. None of these successive numerical
 specializations is counted as an independent conservation law or separate
 main contribution.
