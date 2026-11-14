@@ -118,6 +118,14 @@ fenced math, links and artifacts. Report verified commit/paths.
 
 ## Cooperative scientific work
 
+Apply the [research relevance standard](../../../workflow/research.md#research-relevance-and-counterexamples)
+at direction checkpoints and return: identify the strongest applicable prior,
+the remaining implication and what the proposed work would change. Give easy
+falsifications a concise disposition before sustained development. Distinguish
+a scoped counterexample from a survivor of the strongest target conditions;
+lead/reviewer synthesis assesses scientific consequence separately from proof
+correctness. Use existing work/map/board fields, with no new approval gate.
+
 On a common task every researcher, including the lead, first attempts the same
 missing implication independently. Methods remain open; initial angles are not
 fixed assignments. No all-agent barrier or coordinator approval is needed.

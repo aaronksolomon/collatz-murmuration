@@ -50,6 +50,47 @@ or strategy changes. Paths in code spans are repository-relative.
   occurs, preserve it, pause downstream phases, and reconcile the strategy
   before further compute rather than silently extending a linear plan.
 
+## Research relevance and counterexamples
+
+Maintainer refinement, 2026-11-13: direct sustained effort toward the strongest
+unresolved implication in the assigned scope. Before substantial development,
+state briefly in existing work/direction checkpoints: the question, strongest
+applicable prior, what remains undecided after that prior, and what success or
+failure would change. A structural or behavioral discovery can qualify without
+an immediate exclusion gain; identify its new mechanism or reusable consequence.
+Difficulty, proof length, sharpness and review acceptance alone do not establish
+research value. Simple lemmas and constructions can have decisive consequences.
+
+Test a proposed lemma first against elementary constructions, exact identities
+and already controlled families. When one defeats it, preserve the minimal
+counterexample and prune or repair the inference. Further study needs a distinct
+unresolved question; do not expand an easy falsification into a major survivor
+claim merely by increasing scale or completing a redundant parameter region.
+
+For a counterexample or claimed surviving family, name the exact implication
+challenged, its satisfied hypotheses, the omitted target conditions, and whether
+a stronger applicable prior already rejects the object. Keep these uses distinct:
+
+- **Quick falsification:** disposes of a proposed inference.
+- **Structural counterexample:** exposes a previously unresolved missing
+  dependency, transfer failure or scoped method limitation, with its consequence.
+- **Target-relevant adversary:** survives the strongest applicable tested
+  conjunction on one object; list untested, unresolved and omitted conditions.
+  This is not attainment of the target itself or evidence that it exists.
+
+Already-excluded objects may establish a new scoped method limit or sharpness
+result, but state that purpose and the known exclusion beside the construction.
+Open paths cannot refute a lemma requiring cyclic closure. Relative return,
+prescribed positive normalized precision and exact closure are different
+predicates. Hypothetical hard witnesses may be analyzed conditionally; producing
+an actual cycle or an unknown precise-return family is not an admission gate.
+
+Review and integration must assess **correctness** and **scientific consequence**
+separately in the existing disposition record. Say what became newly understood
+or decidable after the strongest prior, what remains open, and whether to pursue,
+retain compactly, absorb or prune. Lead summaries and promotion selection must
+reflect that assessment. No new form, reporting quota or approval/wait gate.
+
 ## Return and promotion
 
 [Coordination](../research/integer-admissibility/coordination/README.md) owns

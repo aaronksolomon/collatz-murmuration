@@ -67,6 +67,11 @@ repository context to resume without the previous chat, including after task com
 - **Imports / mode:** connected source IDs + paths; or reviewed disconnected input
   identity. State material unpublished deltas and unavailable evidence.
 - **Obstruction / novelty:** strongest known limit; what would add information.
+- **Remaining implication:** what the strongest applicable prior leaves
+  unresolved; the elementary counterexample test; and what success or failure
+  would newly explain or decide. Apply the
+  [research relevance standard](../../../workflow/research.md#research-relevance-and-counterexamples)
+  when writing suggested starts, rather than assigning another controlled case.
 - **Authority / limits:** existing instruction reference, exact allowed work;
   compute/API domains, calls/model/cost/time ceilings only if explicitly authorized.
 - **Branches:** discriminator → preserved payload → successor node or terminal
@@ -122,6 +127,10 @@ the mathematical revision.
   does not restart a session.
 - **Established / refuted / conditional:** exact claims and authoritative sources.
 - **Changed picture / debt:** only the new information and narrowest remaining gap.
+- **Scientific consequence:** separately from correctness, state the gain beyond
+  the strongest prior; for a counterexample, identify the implication defeated,
+  stronger known exclusions and missing target conditions. Recommend pursuit,
+  compact retention, absorption or pruning in the existing disposition.
 - **Evidence:** source receipt (baseline, direction/round, used IDs/paths, named
   deltas, unavailable local evidence); links to preserved returns/compute manifest.
 - **Next:** action, owner, condition; at most three alternatives if a decision is needed.

@@ -1,6 +1,6 @@
 # IA Structural Principles And Heuristics
 
-Date: 2026-09-06; maintained through 2026-10-28
+Date: 2026-09-06; maintained through 2026-11-13
 
 Status: maintained high-level heuristic register; not a theorem, direction
 epoch, computation authorization, proof-complexity lower bound, or state-packet
@@ -437,6 +437,26 @@ proper rejection, non-firing, and transcript reconstruction; and preserve the
 first prime/window transport failure or counterexample as an exact method
 boundary. Falsifying a reduction identifies missing information; it does not
 make its survivor an integer cycle.
+
+**Method refinement, 2026-11-13 — distinguish falsification from resistance.**
+A basic native path can decisively refute a local inference while already lying
+in a regime controlled by a stronger theorem. Its simplicity does not invalidate
+the counterexample, and its native status does not make it a serious cycle
+adversary. Always name the implication defeated and the stronger conditions
+still missing. Large starts, many steps, sharp coarse profiles and relative
+return are not substitutes for the required normalized precision or cyclic
+attachment. Passing a projection does not certify that attachment.
+
+**Working heuristic — lost dependence is often more informative than another
+extremizer.** Once an easy family saturates a coarse description, ask which
+omitted dependence could change the strongest comparison. Retaining actual
+endpoints, common minima, native phases or correlations may create a gain;
+their composition is not presumed either to succeed or to fail. A new complete
+classification can be valuable, but must explain what unresolved question it
+settles. Focus effort by the missing implication, not by how complicated a word
+looks. The [operating standard](../../../workflow/research.md#research-relevance-and-counterexamples)
+keeps quick falsification, structural counterexamples and target-relevant
+adversaries distinct while allowing conditional and exploratory work.
 
 ## 7. Row-Scale Transition Hypothesis
 
