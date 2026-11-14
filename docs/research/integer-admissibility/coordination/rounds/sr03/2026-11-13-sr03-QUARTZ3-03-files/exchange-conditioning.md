@@ -3,8 +3,8 @@
 Date: **2026-11-13, America/Los_Angeles**. Material contribution by
 QUARTZ3 and internal collaborator `placement_alternative`.
 Part of [QUARTZ3/03](../2026-11-13-sr03-QUARTZ3-03-work.md).
-Status: **analytical candidate; independent nonauthor review pending; no
-external novelty claim**.
+Status: **independently reviewed coordination candidate; exact acceptance
+scopes in §7; no canonical adoption or external novelty claim**.
 No research computation, census, trajectory search, or formal checking was used.
 
 ## 1. Question, outcome, and source pins
@@ -738,3 +738,24 @@ The deterministic source/endpoint and source/root span laws in the
 companion remain the principal wave-3 consequence at the small-source
 scale. Replacing the generic boundary estimate, rather than assuming
 new decorrelation, is the conditional-law continuation.
+
+## 7. Independent proof and assembly review
+
+Independent noncoauthor `rewrite_review` accepted EC.1–EC.30 at
+SHA256 `2e0426a84926c219a9571c43ebe5164f3a08f73759a28f2f1f6879296b2c0899`,
+including the repaired restriction to the specified Erdős–Turán
+certificate. The [full signed receipt](review-conditioning.md) separately
+records correctness, prior attribution and scientific consequence.
+
+The added explicit Erdős citation in §4.1 was subsequently checked at
+SHA256 `390e460f986fd8e41679c688a75d078a1b809e173e008d51f9967b5699813e5d`.
+The [assembly receipt](review-conditioning-assembly.md) verifies that
+removing only this attribution paragraph recovers the previously accepted
+bytes. It also accepts the corresponding work /03 §10 compression with
+its exact event-endpoint and method-limit wording.
+
+Only the active status header and this review record were added after
+that accepted companion revision. The finite theorem, counterexample,
+native realization and scientific boundaries above are unchanged.
+Acceptance here is coordination proof review; canonical adoption and
+exact external priority remain separate.
