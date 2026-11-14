@@ -121,3 +121,58 @@ limitations; do not create a competing manifest.
 
 Not started. No research computation has been performed in this resumed wave
 at the time of this preregistration.
+
+## Completed registered run
+
+The preregistration was published before implementation/execution in commit
+592e04d3fbab10f7b4311727e8a6cb8b2727db26. The code was published in
+8532148de6f9a99e27482a0cfaabf15391fd1bb2 and
+5e0cd70e048c9b51b0763bc7f0c9bcd7bbff8c6d. Both required analytical
+reviews accepted the component lemmas/calibration before execution; their
+published receipts are joint_capacity_review.md and connector_capacity_review.md.
+
+Executed once in the matching local directory:
+
+```bash
+OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python -u profile_capacity_probe.py
+python profile_certificate_check.py
+```
+
+The platform process completed during the initial short-yield call, so no
+ongoing session ID was needed. Execution output chunk3c47ca reported exit0;
+the exact checker output chunk32e57e also reported exit0. Its returned JSON
+is preserved, with whitespace compacted only, in profile_capacity_check.json;
+the checker was not rerun to make that file.
+
+Terminal counters: exactly two LP solves, six MILP solves, six verified
+integer cyclic profiles, two valid rational duals, zero repair solves,
+no timeout or failed phase. All 35 model rows passed for all six witnesses.
+The program's recorded elapsed time is 0.6760075229976792 seconds; the
+platform observed 0.680676539 seconds. No domain expansion occurred.
+The exact integer projection optima are 1265 at 915263 and 1273 at 895675.
+Individual singleton/nonsingleton case optimality is not claimed from the
+solver's floating-point status.
+
+Environment: Python 3.12.14, numpy 2.3.5, scipy 1.17.0.
+The launcher requested one OMP/OPENBLAS thread. The documented SciPy
+interfaces used here expose no explicit solver-thread option; the actual
+HiGHS worker count was not measured and is not asserted to have been one.
+This is an operational evidence limitation, not a mathematical certificate
+qualification. The fixed solve count and wall budget were respected.
+
+The result JSON preserves the exact execution code hashes:
+
+| File | SHA256 at execution |
+|---|---|
+| profile_capacity_probe.py | 389b6b719aa95e1ddc4355fd79d6914b6d7f74b7e705cb14742a25c18d2c1483 |
+| profile_certificate_check.py | 2403de881f59248508fc3f90ec9cb1749fd0647d03945d2e2d0db1c2cf9407c5 |
+| preregistered run.md before this outcome appendix | de4514e08ccc763dd6712d7abf0d31826382bf0d1482b3305da8903343c77f84 |
+
+All evidence is compact and included in the matching directory: code,
+result JSON, append-only progress JSONL and exact-check receipt. No missing
+ignored data or external solver service is needed. A separate analytical
+successor under independent review in profile_capacity_certificate.md proves
+the sparse identity for all lengths, derives the cap 893735 and constructs one
+profile there by hand. Those symbolic deductions are not additional solver
+runs. Its independent review status is recorded with that statement, not
+inferred from this computational outcome.
