@@ -418,3 +418,42 @@ For later illustration, each declared family supplies a full word, native
 source, selected endpoint, exact counts and changed-slot locations; the
 conditional precise members have no constructed witness or numerical panel.
 No plot or hypothetical sample is presented as their realization.
+
+## 9. Later review and closer-prior correction
+
+The full mathematical text through §8, SHA256
+`89d1aa774712f40a589101b6af03f20f164bea022bbd13cf8627eef74f27926b`,
+was independently accepted by noncoauthor `attachment_review`.
+The historical pending status above records the publication checkpoint;
+this later receipt accepts MS3.1–MS3.20, the finite native-lift scope,
+the asymptotic quantifiers and the separately limited scientific consequence.
+It does not establish external priority or canonical adoption.
+
+A closer predecessor was then read in the actual canonical sources:
+RWZ-R6–R7, at blob `697a98dcd882bb78991d0fd5e1029f5b414854f8`,
+already use first/last boundary divisibility and a neutral multiplier
+budget to force a long affected span. Its generator count is less
+than $n$; combined with the same existing SRRP.LG, its edge budget is
+$O(\log n)$. In a height-two overlap the old conclusion already has
+the same $n-O(\log n)$ physical-span shape. The method and that
+asymptotic phenomenon are therefore **absorbed as prior**.
+
+The retained contribution is an adaptation to signed disjoint B1 changes
+between two actual native paths, with arbitrary ordinary native lifts,
+separate entrance/endpoint boxes and a retained root difference, without
+assuming full-$D$ neutrality. Its unique last changed term gives an
+exact ternary endpoint valuation and noncoalescence, whereas RWZ-R6
+asserts a terminal ternary divisor. This is not a theorem subsuming
+all neutral upper filters.
+
+RWZ-R31 and XRS-R25, the latter at blob
+`00abffb8376c2c05519a6572628f63df29a11d6a`, instead impose
+mechanical-reference cyclic edit-span restrictions under closure and
+factor-complexity hypotheses. Their cyclic statistic cannot be compared
+to the present ordinary first/last-slot distance while keeping the
+same actual source/endpoint boxes for free. Their scope and the
+remaining signed compatibility equation are recorded in
+[work /03 §§9–11](../2026-11-13-sr03-QUARTZ3-03-work.md#9-closer-prior-found-absorb-the-mechanism-retain-its-native-pair-scope).
+This appendix supersedes any reading of §8's earlier source selection
+as a claim that the mechanism or the general long-span phenomenon
+was first obtained here.
