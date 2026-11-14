@@ -127,6 +127,28 @@ reopen its adoption. It must not imply selection of a new program architecture.
 Do not require a new strategy reconciliation merely to repair a broken pointer;
 ordinary theory pushes still do not authorize changes to directions or summaries.
 
+## IA wave trajectory illustrations
+
+Maintainer instruction, 2026-11-13: when a wave constructs native integer
+paths that defeat a proposed constraint, extrapolation or composition claim,
+include representative **actual trajectory maps** in standard post-processing
+and integration. For SR, append them to
+[`ia-closure-geometry.ipynb`](../../notebooks/nb%20explainers/ia-closure-geometry.ipynb).
+Preserve its existing cells and outputs, and reuse package helpers and plotting
+conventions. Researchers preserve the exact construction parameters; Codex owns
+the notebook integration. This is not a new researcher publication/wait gate.
+
+Show the specific claim challenged, source/version, exact reproducible entrance
+and word, native-parity verification, observed horizon, log-height trajectory
+and relevant seams/merger/minimum. Pair visual near-return with endpoint
+$P_{\mathrm{end}}$ and $Q_{\mathrm{end}}$ on the original entrance scale;
+distinguish bounded-window best precision from all-time $Q_*$. Show a few
+meaningful parameter scales when that illuminates the construction, without
+turning illustration into an unrequested search. Rational or count-profile
+survivors must retain those labels and must not be drawn as native integer
+paths. If a full member is impractically large, preserve a faithful bounded
+member or clearly labeled analytic scale view and disclose the limitation.
+
 ## Work ledgers
 
 - **Work files** are collaborative, append-only ledgers.  Begin with a seed

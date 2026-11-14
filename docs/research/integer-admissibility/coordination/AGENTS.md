@@ -215,6 +215,13 @@ freedom, source/dependency cutoff, genuine reason and exact continuation.
 Mark `awaiting-resume` on every actual return even when the contribution completed;
 completion/parked route belongs in owned work. Do not imply background activity.
 
+For a constructed native integer path defeating a proposed constraint, preserve
+exact entrance/word or generating parameters, the tested condition and the
+observed horizon. Standard wave integration includes trajectory maps under the
+[research illustration rule](../../../workflow/research.md#ia-wave-trajectory-illustrations);
+Codex owns the notebook update. Distinguish native paths from rational or
+count-profile controls; this adds no researcher approval or return gate.
+
 Explicit re-entry authorizes the existing scope without reconfirmation. Keep ID/
 token, inspect relevant deltas and mark working with a dated owned link. Continue
 unfinished work; after returned work use the next NN, preserving predecessor text.
