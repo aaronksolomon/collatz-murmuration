@@ -3,7 +3,8 @@
 Author: **QUARTZ3**, with the polynomial-root baseline and single-exchange
 comparison developed jointly with internal contributor `placement_prior`.
 Date: **2026-11-13, America/Los_Angeles**.
-Status: **analytical candidate; independent nonauthor review pending**.
+Status: **independently reviewed coordination candidate; current prior
+classification and review receipts are in §9; no canonical adoption**.
 Part of [QUARTZ3/03](../2026-11-13-sr03-QUARTZ3-03-work.md).
 No research computation, word enumeration or formal checking was performed.
 
@@ -457,3 +458,10 @@ remaining signed compatibility equation are recorded in
 This appendix supersedes any reading of §8's earlier source selection
 as a claim that the mechanism or the general long-span phenomenon
 was first obtained here.
+
+The actual comparison appendix was independently accepted at SHA256
+`4e4aebaef67154b399966102bec50e7932c3a0a6ae8189f83bf7f85cef146eaf`.
+See the unchanged [full proof review](review-span.md) and
+[final prior/assembly review](review-final-assembly.md).
+Only this receipt pointer and the active status header were added after
+that accepted revision. No proof statement or scientific disposition changed.
