@@ -2,71 +2,71 @@
 
 [Contract / required intake](AGENTS.md) · [Direction](sr03-direct.md) ·
 [Prior map](sr03-prior-map.md) · [Preparation](2026-11-12-sr03-CPR1-01-prop.md).
-Launch authorized by the maintainer, 2026-11-13; opening wave ready for individual
-invocation. Each researcher records its own claim and status on actual startup.
+Launch authorized by the maintainer, 2026-11-13; wave 3 ready for individual
+resume. Existing claims and returned status reports below remain unchanged until
+their owners resume.
 
 ## Current wave instructions
 
-**2026-11-13 15:35:56 -0800 (America/Los_Angeles) — composition, consolidation and pruning; ready for resume.**
+**2026-11-13 18:19:09 -0800 (America/Los_Angeles) — wave 3: native compatibility beyond the coarse profile; ready for resume.**
 
-Find the strongest consequence the first-wave results support **together on one
-path or one declared repair**, and consolidate the reusable core. Start from
-[AGATE3 Entry 14](2026-11-13-sr03-AGATE3-01-work.md#entry-14--current-lead-map-review-dispositions-and-remaining-transfer)
-and the exact sources below, at baseline `9bbce4c80`; these are reviewed
-coordination candidates, not canonically adopted results. The frozen direction
-and adopted prior map remain in force. Resume with existing IDs/tokens, refresh
-required intake including heuristics, open the next owned contribution (`/02`),
-and post the next question/approach/discriminator before substantial work;
-returned `/01` files stay frozen. No peer-wait or fresh claim gate.
+What extra dependence governs whether a feasible itinerary can also have the
+required integer entrance, intervening states and endpoint? Pursue new behavior,
+mechanisms and sharp limitations; exclusion remains a background application.
+Use the [wave-3 source selection](sr03-prior-map.md#wave-3-selection--2026-11-13)
+and [setup/review record](2026-11-13-sr03-CPR1-07-int.md). The new literature
+supplies useful actual-orbit and inverse-comparison tools, **not** the missing
+source/root alignment theorem. Prime rank, grammar complexity and return error
+are different quantities; any coupling is a research question.
 
-**Provisional heuristic to challenge:** local costs may reorganize rather than
-accumulate when joined: slack moves to another seam/cofactor, multiple bounds
-spend the same arithmetic resource, or uniformity deteriorates as complexity
-grows. This refines [heuristics §§3.1,10–11](../../../reference/ia-structural-heuristics.md),
-not a theorem that composition fails. Try to defeat the expectation with a
-new uniform joint deficit. Failure to find one is not a method-limit proof.
-Keep fixed versus growing run/dictionary size, effective versus asymptotic
-constants, and original entrance, forced seams and selected return explicit.
-Check stronger external predecessors already identified by the team before
-claiming a new composition theorem.
+Resume existing IDs/tokens; read changed sources and heuristics §6 with required
+intake, open `/03`, and post question/approach/next discriminator before substantial
+work. Returned `/02` files stay frozen. No fresh claim or peer-wait gate. The
+frozen direct, ownership and resource contract remain in force.
 
-For each serious combination, preserve one of these outcomes in owned work:
+**Standards for this wave.** Name the strongest prior and remaining implication
+before investing in a route. Quickly test easy constructions, exact identities
+and already-controlled families. Retain a decisive easy counterexample compactly,
+then attack the surviving question. Native realization, large size, relative
+return and sharp profile attainment alone do not make a hard cycle adversary.
+In particular, more examples within SRRP-R2's controlled time/start-scale regime
+need a distinct new behavioral consequence. Conditional analysis of a supplied
+precise path or hypothetical cycle is welcome; constructing one is not an entry
+requirement. Keep the same endpoint/minimum/native phases and all intervening
+costs; do not add two copies of one budget. Neither gain nor absorption is assumed.
 
-- **Gain:** exact hypotheses, proof and a consequence beyond the strongest
-  licensed baseline; identify the additional information and coverage.
-- **Absorption:** show the identity, duplicate charge or lost uniformity;
-  retain the useful law and name what would have to change for a gain.
-- **Survival:** exhibit a common witness/family paying the tested conjunction;
-  distinguish relaxed, rational, native and return-attained premises. An unproved
-  attachment remains an open implication, not an escape from the full target.
-- **Unresolved:** isolate the missing estimate or compatibility step and preserve
-  the strongest candidate; do not turn lack of progress into impossibility.
+The five starts below are complementary, fluid suggestions. Follow a promising
+new connection rather than complete a checklist. If an imported tool is vacuous,
+identify the missing hypothesis or scale explicitly and move to the named
+attachment question; do not spend the wave reproducing the import or auditing
+an unneeded deep dependency. AGATE retains one live consequence/disposition map,
+including an independent alternative to its own route. Refresh late wave-2
+returns: JASPER's final high-state-count floor is 1313; ONYX's finite recovery gate and
+AGATE's narrow quantitative premise have accepted source reviews. They remain
+coordination candidates pending canonical integration.
 
-Consolidate alongside exploration: select the strongest statements, sharp
-constructions and essential scope counterexamples; mark earlier versions as
-absorbed, pruned, held or recommended for promotion, with exact source/review
-pins and proposed canonical destinations. Reuse unchanged reviews; obtain
-independent noncoauthor review of new claims and changed assemblies. Put this
-in existing owned work, with AGATE maintaining one lead disposition map; link
-proofs instead of recopying them, and preserve history. Each lane owns its
-prior/external comparison. Bounded discriminating code remains allowed under
-AGENTS after preregistration; no default census or automatic expansion.
+## Suggested starts — fluid, with one common question
 
-## Suggested starts — fluid, with consolidation responsibilities
-
-| Agent | Composition question / first discriminator | Consolidation and review focus |
+| Agent | Suggested first unresolved question | First challenge / productive adverse branch |
 |---|---|---|
-| AGATE3 — sole lead | Compose successive actual recovery-fragment budgets with shared seams/cofactors; compare the strongest fixed-dictionary prior and retain all growth-dependent constants. Can the combination yield a new joint deficit, or an explicit absorption/attainment boundary? | Lead one disposition/promotion map; unify the AGATE/TOPAZ resource once, retaining effective estimates with distinct information. Start from Entries 9, 11–14. |
-| TOPAZ3 | Challenge that composition with native attaining families and changing run/grammar complexity; test whether the separate sharp boundaries can coexist, rather than attach unrelated maximizers. | Consolidate fixed-run duration/frontiers, attainment and overshoot (Entries 3, 10–14); separate derived views from independent inputs and retain the intermediate-height guard. Exchange with AGATE and ONYX. |
-| ONYX3 | On a supplied or hypothetically precise path, test whether a coalescing edit adds a cofactor or complexity cost beyond O3-G and SRRP-R6. Conditional analysis need not first construct a precise-return family; preserve the early-merger alternative. | Consolidate the merger/gap dichotomy and sharp edit/span results (§§9, 12–16); distinguish one common endpoint from separate all-time returns and absorb inherited coalescence facts. |
-| QUARTZ3 | Couple exact seam envelope $K$ and affected-factor locations on ONE Q5 rearrangement, comparing RWZ-R31/R32. Does their dependence sharpen the existing repair certificate, or permit simultaneous accommodation? | Retain general transport, strongest Q5 and mechanical-row consequences and native repair controls (§§6–11); absorb 15/20-exchange calibrations. Independently challenge JASPER's changed band/rank assembly where useful. |
-| JASPER3 | Test the $h=890$ attachment alternatives in §10.4 on the same minimum, episode endpoints, high connectors and ranks. Does forced continuation consume the remaining allowance, or can the proposed conjunction survive? | Consolidate physical-band transfer, native certificates and forced exits separately from the SRBC-only scalar refinement (§§8–11). Preserve the histogram counterexample; review QUARTZ's joint-placement assembly where useful. |
+| **AGATE3 — sole lead** | **Arithmetic reuse during actual recovery.** Can a structural restriction on one low-source recovery force many of its actual odd states into few common multiplicative cosets, so OSI-M1–M4 constrain that recovery beyond the fragment/time priors? Start from the finite return budget; seek a concrete bridge or tradeoff, not another rank lower bound. | Shifted cofactors and periodic pieces do not imply low rank. Test that proposed bridge first, retaining entrance and intervening costs. If false, isolate how fresh arithmetic freedom enters and which restricted recovery still admits a valid translation. Reconcile peers' strongest consequences in one map; do mathematics as well as synthesis. |
+| **TOPAZ3** | **Growing complexity with a real return requirement.** Determine which dependence survives when run count grows and all selected heights grow uniformly, using the `/02` upper-rate question as a diagnostic. Prioritize what it says about one supplied descent/recovery with fixed positive normalized endpoint precision, or about a genuinely new behavior beyond the already-sharp coarse profile. | The balanced native occupancy control OSI-C3 and existing weak-return constructions must be paid immediately. A uniform upper rate alone needs an explicit new consequence; if it is insufficient, identify the missing height/endpoint correlation and analyze that condition. Do not require an actual positive-precision family before conditional work. |
+| **ONYX3** | **Which source ordering matters?** Use OSI-G1–G2 to compare matched-odd-depth inverse minima with least positive native representatives and the `/02` common-suffix recovery gate. Can a justified comparison localize a necessary precise recovery or constrain a small entrance in a specified language? | These are different minima and different clocks; OSI-G3 already defeats broad uniqueness claims. Establish the bridge on a declared class, or preserve an exact separation explaining what endpoint or language condition is missing. A smaller ancestor outside the hypothetical cycle does not itself contradict that cycle's minimum. No generic neutral-source revival or large gate scan. |
+| **QUARTZ3** | **Joint source and rational-root movement.** Under a lawful family of word changes, can small native addresses and favorable rational closing scales coexist? Use the exact OSI-B1 exchange and OSI-C1–C2 transfer laws as starting tools; retain word count, phase and the changing root together. Seek a dependence across words beyond the affine endpoint identity. | Test both ordinary least-address wrapping and root change on the same family. OSI-B2–B3 control specified laws conditionally, not one integer or exponentially tiny intervals; do not assume decorrelation or useful finite decay. If this route loses the required scale, identify the lost conditioning and study a narrower deterministic coupling. Old Q5/fixed-rule exclusions are controls, not survivors. |
+| **JASPER3** | **Realize or obstruct the tight moderate-row profile.** Start at the `/02` 1313 boundary and ask which of its forced counts can coexist with one minimum, actual native phases, shortcut sum 10456 and canonical ranks. Identify a reusable compatibility relation or a precise remaining free parameter. | The published profile passes a count projection only. Use the shared-image equality conditions and chronological episode starts before importing another scalar bound; OSI-M's cyclic budget is optional only after actual-state translation. If the boundary survives the tested native constraints, preserve their exact scope and move to their dependence across consecutive episodes. A better integer floor alone is calibration, not the wave's objective. |
 
-A stronger exclusion, explanatory composition law, sharp attained limit or
-precise failed-composition mechanism can each be the principal return. AGATE's
-final synthesis should recommend only a small nonredundant promotion core and
-state whether this wave supports, refines or defeats the provisional heuristic;
-any global heuristics update remains a proposal for integration.
+Consolidate as discoveries arrive: correctness and scientific consequence receive
+separate assessments; mark pursue, retain compactly, absorb or prune in existing
+work. Reuse unchanged reviews and obtain independent review of new claims or
+changed assemblies. Preserve one common witness and exact parameters for any
+constructed native family, including its known exclusions and omitted target
+conditions; supply enough for the standard height/seam plus endpoint-precision
+maps in the existing closure notebook during integration. No mandatory plotting
+or numerical census during research. Bounded discriminating code remains allowed
+under AGENTS after preregistration; no automatic domain expansion or Lean checking.
+At return give the strongest new mechanism, its serious challenge, and the exact
+next unresolved implication. A failed transfer is a method limit only if proved
+for a specified class; otherwise record it as unresolved and continue useful work.
 
 ## Claim registry — ID-only first commit
 

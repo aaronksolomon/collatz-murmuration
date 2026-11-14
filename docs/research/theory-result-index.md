@@ -11545,3 +11545,41 @@ These are increments to the existing AOP-R44 product/inventory and AOP-R46 momen
 
 [SR02 precision adoption and completed independent dependency review](integer-admissibility/coordination/rounds/sr02/2026-11-12-sr02-CPR1-08-int.md).
 No unrestricted all-time precision law or fixed-row exclusion is asserted.
+
+### 2026-11-13 attributed orbit/source literature interfaces
+
+Sources and translation boundaries:
+[132/v2, 138/v1, 139/v1 intake register](integer-admissibility/shared-research/orbit-source-interfaces/references/sources.md).
+These are externally attributed mechanisms, not repository novelty claims.
+
+- **[OSI-B1 — Phase-preserving height-two exchange](integer-admissibility/shared-research/orbit-source-interfaces/results/band-source-results.md#osi-b1--a-phase-preserving-parity-exchange).** *Proved.* Exact feasible interval, affine maps and two-adic source displacement; no pointwise interval preservation.
+- **[OSI-B2 — Complete record fibers and phase-union transfer](integer-admissibility/shared-research/orbit-source-interfaces/results/band-source-results.md#osi-b2--record-fibers-and-phase-union-transfer).** *Proved conditional.* Requires complete uniform orientation fibers and full-law conditional mark probabilities; retains unrecorded source lifts.
+- **[OSI-B3 — Conditional source character/count/record law](integer-admissibility/shared-research/orbit-source-interfaces/results/band-source-results.md#osi-b3--conditional-character-decay-and-integer-interval-counts).** *Proved conditional.* Explicit schedule/cone and valuation premises; reduced-denominator phase-cover guard, effective unevaluated onset and relative-interval error retained.
+- **[OSI-M1 — Prime-power returns and boundary deletion](integer-admissibility/shared-research/orbit-source-interfaces/results/prime-return-results.md#osi-m1--actual-return-divisibility-and-the-boundary-occurrence).** *Proved.* Shared prime powers divide an actual return numerator; all intervening edges are charged.
+- **[OSI-M2 — Multiplicative-coset visit bounds](integer-admissibility/shared-research/orbit-source-interfaces/results/prime-return-results.md#osi-m2--visits-to-rational-multiplicative-cosets).** *Proved.* Uniform finite prefix/cycle bounds for a post-selected group and cosets; distinct odd states only.
+- **[OSI-M3 — Joint-return entropy and dense-sample rank](integer-admissibility/shared-research/orbit-source-interfaces/results/prime-return-results.md#osi-m3--joint-returns-and-dense-sample-rank).** *Imported proved.* Finite entropy interface, fixed-source superlogarithmic rank growth and rank-dependent cycle period; no numerical onset or upper rank bound.
+- **[OSI-M4 — Cofactor escape and sparsity transfer](integer-admissibility/shared-research/orbit-source-interfaces/results/prime-return-results.md#osi-m4--cofactor-escape-and-a-parameterized-sparsity-transfer).** *Proved.* One prime pool per finite count; stronger scale requires a supplied odd-orbit counting bound; no shifted-cofactor substitution.
+- **[OSI-G1 — Forced comparison and language gate criterion](integer-admissibility/shared-research/orbit-source-interfaces/results/inverse-gate-results.md#osi-g1--forced-gates-characterize-language-wide-minimality).** *Proved.* Factor-closed binary-exponent reference languages; arbitrary positive rival exponents at matched odd depth.
+- **[OSI-G2 — Gate potential and closure obligation](integer-admissibility/shared-research/orbit-source-interfaces/results/inverse-gate-results.md#osi-g2--gate-potential-and-finite-closure-certificates).** *Proved.* Necessary gate/length bounds and a finite continuation-preserving closure certificate lemma; no large scan assumed.
+- **[OSI-G3 — Explicit inverse-minimum controls](integer-admissibility/shared-research/orbit-source-interfaces/results/inverse-gate-results.md#osi-g3--explicit-failure-and-equal-budget-controls).** *Proved.* Published 23-step smaller-source family witness and 21-step equal-budget tie; existence, not exhaustive classification.
+
+[Intake, current-use assessment and verification](integer-admissibility/shared-research/orbit-source-interfaces/work/intake-work.md).
+Paper 139's billion-gate reach is not promoted. No new cycle exclusion,
+full local certification of paper 132's dependencies, or research-direction
+change is asserted.
+
+### 2026-11-13 attributed Merle and classical interfaces
+
+[Pinned source map](integer-admissibility/shared-research/orbit-source-interfaces/references/sources.md#verified-merle-intake--2026-11-13).
+These selected interfaces have locally rederived proofs and independent
+semantic review; no local Lean build or novelty claim is asserted.
+
+- **[OSI-C1 — Adjacent block transfers](integer-admissibility/shared-research/orbit-source-interfaces/results/merle-comparison-results.md#osi-c1--adjacent-block-transfers-in-the-closure-numerator).** *Proved.* Exact chronological numerator bridge and T1/T2 differences, including degenerate blocks.
+- **[OSI-C2 — Transfer common divisors](integer-admissibility/shared-research/orbit-source-interfaces/results/merle-comparison-results.md#osi-c2--common-divisor-restriction-for-a-transfer-pair).** *Proved.* Exact gcd and simultaneous-integrality condition; no blanket isolation or cycle exclusion.
+- **[OSI-C3 — Balanced occupancy and native prefixes](integer-admissibility/shared-research/orbit-source-interfaces/results/merle-comparison-results.md#osi-c3--balanced-homogeneous-occupancy-and-native-prefix-limits).** *Proved.* Linear homogeneous occupancy and fixed-depth large-entrance native limit; excludes a uniform sublinear bound over unrestricted distinct odd open prefixes.
+- **[OSI-C4 — Residue suffix majorization](integer-admissibility/shared-research/orbit-source-interfaces/results/merle-comparison-results.md#osi-c4--residue-injection-and-suffix-majorization).** *Proved.* Noncoprime residue permutation, suffix bounds and nonnegative nondecreasing-weight transfer.
+- **[OSI-C5 — Mechanical numerator and half-bound](integer-admissibility/shared-research/orbit-source-interfaces/results/merle-comparison-results.md#osi-c5--mechanical-numerator-estimate-and-the-half-bound).** *Proved.* General mechanical estimate and classical HH half-bound on its declared rows; rational-cycle minimum interpretation, no integer exclusion.
+
+Brox's selected finiteness theorem is reused through existing
+[NDC-R10](integer-admissibility/shared-research/negative-determinant-cycles/results/negative-determinant-cycles-results.md#ndc-r10-descent-compressed-exact-closure),
+without importing the companion's separate explicit bound.

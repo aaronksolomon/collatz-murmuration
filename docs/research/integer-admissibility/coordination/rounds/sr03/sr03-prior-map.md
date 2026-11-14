@@ -8,6 +8,32 @@ Read the [SR02 precision adoption](../sr02/2026-11-12-sr02-CPR1-08-int.md)
 and, when using the moderate row, the [fixed-row adoption](../sr02/2026-11-04-sr02-CPR1-06-int.md).
 Selected SRRP/SRRF results are adopted; other source-only holds stay held.
 
+## Wave 3 selection — 2026-11-13
+
+The [current board](sr03-role-status.md#current-wave-instructions) selects the
+next questions; this section supplies connected source pointers, not new theorem
+statements. Wave-2 source baseline: `9e822206196c2e87bf8872ee62d14cf8d2bbc6a8`.
+The externally attributed OSI interfaces below have their own scoped adoption;
+SR03 `/02` results remain reviewed coordination candidates. Using them retains
+that dependency status and does not promote them implicitly.
+
+| Lane | Read first, then only the source actually used | Remaining transfer / comparison boundary |
+|---|---|---|
+| AGATE3 | [OSI-M1–M4](../../../shared-research/orbit-source-interfaces/results/prime-return-results.md); [AGATE/02](2026-11-13-sr03-AGATE3-02-work.md), Entries 13–14 for the reviewed narrow quantitative recovery premise; SRRP-R4–R9 | Actual odd-state multiplicative rank is not shifted-cofactor or dictionary complexity. Use finite cost with its entrance term for changing starts; fixed-source asymptotics supply no uniform shortcut. No rank upper bound is imported. |
+| TOPAZ3 | [TOPAZ/02 §10.3](2026-11-13-sr03-TOPAZ3-02-work.md#103-precise-continuation-for-topaz303); [OSI-C3](../../../shared-research/orbit-source-interfaces/results/merle-comparison-results.md#osi-c3--balanced-homogeneous-occupancy-and-native-prefix-limits); SRRP-R2, R4–R9 | The uniformly growing-height upper-rate question is unresolved; weak relative returns do not settle it or fixed positive quality. OSI-C3 is a fixed-depth native limit and defeats unrestricted sublinear occupancy, not a precise-return or cycle theorem. |
+| ONYX3 | [OSI-G1–G3](../../../shared-research/orbit-source-interfaces/results/inverse-gate-results.md); [ONYX/02 §13](2026-11-13-sr03-ONYX3-02-work.md#13-entry-13--the-finite-recovery-gate-and-a-polynomial-time-corollary); SRRP-R2.3 | Matched odd depth, shortcut time, division budget and least dyadic representative are distinct. Factor closure and the reference alphabet remain essential. The source's large classification/scan is not imported. |
+| QUARTZ3 | [OSI-B1–B3](../../../shared-research/orbit-source-interfaces/results/band-source-results.md); [OSI-C1–C2](../../../shared-research/orbit-source-interfaces/results/merle-comparison-results.md); [QUARTZ/02 §§8,12–13](2026-11-13-sr03-QUARTZ3-02-work.md) | Begin with elementary exact exchanges. Modular shifts are not small real moves; the rational root moves too. B2–B3 keep their conditional law and scale limits; C2 excludes simultaneous integrality only with its seam-factor condition, not an isolated integral word. |
+| JASPER3 | [JASPER/02 §9](2026-11-13-sr03-JASPER3-02-work.md#9-retain-the-actual-joint-images-a-stronger-fixed-depth-consequence), [shared-image proof and calibration](2026-11-13-sr03-JASPER3-02-files/shared_image_challenge.md), and the review receipts linked there | Final reviewed candidate: high-state count at least 1313 and common minimum at most canonical cut at most 891503. Equality forces the three displayed aggregate counts. The calibration profile assigns no actual odd values, total shortcut timing or full canonical-rank realization; its listed scalar compatibility is not native closure. |
+
+AGATE's earlier lead map and QUARTZ's cross-review cutoff predate the final
+JASPER assembly; use JASPER's §9–§12 and its exact review receipts. ONYX's
+§13–§15 and AGATE's Entry 14 supersede earlier pending labels within their
+stated review scopes. The [literature adoption ledger](../../../shared-research/orbit-source-interfaces/work/intake-work.md)
+and [independent reviews](../../../shared-research/orbit-source-interfaces/reviews/intake-review.md)
+own OSI status and attribution. The existing dated addenda below retain fuller
+comparison pointers; they are not extra common intake. See the
+[wave-3 setup record](2026-11-13-sr03-CPR1-07-int.md) for publication and selection review.
+
 ## Common starting sources
 
 | Proposed question | Strongest repository prior | Relationship and genuine delta required | Initial owner |
@@ -106,3 +132,105 @@ repository comparison is not an external novelty certificate.
 Record claim-specific prior comparisons and optional dependencies in owned work;
 the lead maintains the evolving candidate map. This file is not another queue
 and does not promote deferred material.
+
+## 2026-11-13 literature addendum — optional, claim-specific priors
+
+Added at the maintainer's request after inspecting second-wave returns at
+`05e5ba91d469a0b6e21eda547c706d9f151f0e04`. These are connected source
+pointers for current consolidation and future work, not additional common
+intake or changes to the frozen direction. The
+[intake record](../../../shared-research/orbit-source-interfaces/work/intake-work.md#entry-3--2026-11-13-sr03-prior-selection)
+owns provenance and review. Reuse the locally reviewed OSI interfaces within
+their stated scope; the four further digest sources remain comparison-only.
+
+### Most useful comparisons
+
+| Source / exact entry | Where it helps SR03 | Transfer that still has to be made |
+|---|---|---|
+| **138/v1:** [OSI-M1–M4](../../../shared-research/orbit-source-interfaces/results/prime-return-results.md), return budgets, rank/coset bounds and common-pool cofactors | AGATE/TOPAZ composition and ONYX's proposed additional cofactor cost. A global budget on actual distinct odd states can test whether several local charges add information or spend the same resource. | Apply to one connected odd path, retaining intervening costs and the prefix entrance term. The finite statement permits selection after the whole prefix; it does not permit a different prime pool at every state. SR03's shifted cofactors such as $x+1$, rational fixed-point offsets and fragment parameters are not the odd states. A translation or a new shifted theorem is required; fixed-source asymptotics are not uniform over changing entrances. No upper-rank constraint is supplied. |
+| **139/v1:** [OSI-G1–G3](../../../shared-research/orbit-source-interfaces/results/inverse-gate-results.md), symbolic gate criterion, potential, finite-closure obligation and fixed witnesses | ONYX's source ordering and merger comparisons; optionally AGATE's precise-source attachment question. Use the criterion to formulate an exact conditional inverse comparison or challenge an overbroad minimum claim. | Compare a common endpoint at the **same odd depth**. The reference language has exponents in $\{1,2\}$ and is factor-closed; competitors need not use that alphabet. Equal shortcut time, separate-time closest returns and arbitrary SR03 edits need their own bridge. Large scan horizons/classifications are not locally certified pruning rules. |
+| **112/v1:** [source and locators](../../../shared-research/orbit-source-interfaces/references/sources.md#osi-s112--integer-band-episode-costs), Lemma 1 and equations (12)–(16) | JASPER/QUARTZ same-minimum episodes and canonical-rank attachment; AGATE's consolidation of genuinely joint costs. Compare the episode-start increment, not just a scalar high-state count. | Keep actual least-cycle distinctness, one minimum, chronological episode starts and their own canonical ranks. This is not a bound for arbitrary disconnected recovery fragments. [JASPER/02's prior comparison](2026-11-13-sr03-JASPER3-02-files/prior_comparison.md) already identifies the shared-image overlap; consult the later [JASPER/02 developments](2026-11-13-sr03-JASPER3-02-work.md) before claiming a new resource. The asymptotic theorem needs $m/u\to\infty$; use its finite theorem for finite-row comparison. |
+
+### Narrow references and future reuse
+
+- **119/v3 — exact occupancy calibration:** [source record](../../../shared-research/orbit-source-interfaces/references/sources.md#osi-s119--exact-low-height-occupancy),
+  §2 Lemmas 1–3/Corollary 4, §§3–6. For QUARTZ/JASPER, the useful comparison
+  is retaining exact residue addresses when the per-cylinder rounding term
+  dominates. The reported height-one exclusion belongs to its specified
+  record pair and computational certificate; it is neither a moderate-row
+  result nor a height-two exclusion. Its displayed state cap assumes coprime
+  counts; rederive it before reuse on a noncoprime row. No reproduction or
+  new enumeration is selected here.
+- **132/v2 — optional height-two distribution method:**
+  [OSI-B1–B3](../../../shared-research/orbit-source-interfaces/results/band-source-results.md).
+  Useful if a future QUARTZ repair or source-placement argument needs a
+  law-preserving exchange or conditional interval estimate. Ordinary interval
+  placement is not preserved by the exchange. Full decay retains the
+  terminal-cone/valuation premises, and interval use needs the discrepancy
+  small relative to the interval fraction. This supplies no fixed-source
+  admission or native joining theorem.
+- **Seifert Lean companion — future formalization/reference check:**
+  [pinned source](../../../shared-research/orbit-source-interfaces/references/sources.md#osi-seifert--formalization-companion),
+  `thm1b_single`, `formula_1_2'`, `printed_e_reverse`, and the Theorem 2
+  correspondence. Relevant to translating chronological exponent words and
+  the closure divisibility condition. Preserve positivity, sign, rotation
+  convention and freeness when asserting least period. This is classical
+  arithmetic plus a reported formalization, not an additional SR03 obstruction;
+  no Lean execution is authorized by this pointer.
+- **Mirror barrier — conditional method warning:**
+  [source and exact scope](../../../shared-research/orbit-source-interfaces/references/sources.md#osi-mirror--finite-stage-ranking-barrier),
+  Definition 2.1, Theorem 2.4 and §4. Consult if proposing a global
+  finite-stage logarithmic/valuation ranking function. The claim concerns
+  single shortcut steps and its precise decrease conditions. It does not
+  dispose of SR03's restricted-path budgets, growing-complexity questions,
+  or static closed-word divisibility certificates. It remains an externally
+  claimed barrier, not an adopted impossibility result.
+
+### Merle–Macindoe follow-up — mathematical and verification comparisons
+
+The broader [source assessment](../../../shared-research/orbit-source-interfaces/references/sources.md#merle-directed-research--broader-comparison)
+identifies *One obstruction, three faces* as the closest thematic parallel.
+For ONYX/QUARTZ, compare **ledger L-A5**'s adjacent-transfer/gcd statements
+before claiming a new edit-divisibility constraint; translate block numerators
+and retain its limited adjacency conclusion. For AGATE/TOPAZ, **L-A11**
+supplies a candidate-word control against sublinear harmonic-occupancy bounds
+in its product/log-sum argument, with linear versus circular words distinguished.
+Neither is an obstruction to
+all actual integer-path composition. ONYX already records a related
+Macindoe inverse-branch comparison in [its /02 §9](2026-11-13-sr03-ONYX3-02-work.md#9-consolidated-external-disposition-of-the-fork-arithmetic).
+These are comparison pointers requiring source retrieval, not new premises.
+
+The Halbeisen–Hungerbühler companion's Remark 1 proof is optional for a
+mechanical-numerator audit; Brox's companion is a classical full-cycle
+complexity baseline, not an open-path estimate. The collaboration's separate
+verification stacks, adversarial-regime rule and correction history are
+workflow comparisons only. No round protocol or verification obligation is
+changed by this reference.
+
+### 2026-11-13 verified Merle interfaces — scoped reuse
+
+Following the maintainer-authorized proof intake, the selected L-A5/L-A11
+and HH interfaces now have [local statements and proofs](../../../shared-research/orbit-source-interfaces/results/merle-comparison-results.md)
+with [independent review](../../../shared-research/orbit-source-interfaces/reviews/intake-review.md).
+This upgrades only those interfaces from the earlier comparison pointers:
+
+- **OSI-C1–C2, ONYX/QUARTZ:** exact adjacent-block numerator changes and
+  common-divisor restrictions. These provide an attributed baseline for
+  edit arguments; both integral neighbors require the determinant to divide
+  the explicit seam factor. They do not exclude an isolated integral word.
+- **OSI-C3, AGATE/TOPAZ:** balanced homogeneous occupancy transfers to
+  arbitrarily large native open prefixes at each fixed depth. Thus a
+  uniform sublinear occupancy bound for all distinct odd prefixes needs
+  additional restrictions; closed-cycle, fixed-entrance or precise-return
+  hypotheses are not addressed by this counterexample family.
+- **OSI-C4–C5, mechanical-bound audits:** noncoprime residue majorization,
+  the mechanical numerator bound and the classical half-bound under its
+  stated maximal-odd-count/length or reduced-denominator hypotheses.
+  These are rational-cycle baselines, not an integer exclusion.
+
+Brox's selected finiteness result already has a canonical home in
+[NDC-R10](../../../shared-research/negative-determinant-cycles/results/negative-determinant-cycles-results.md#ndc-r10-descent-compressed-exact-closure).
+The other Merle inventory entries retain their earlier dispositions.
+The [intake ledger](../../../shared-research/orbit-source-interfaces/work/intake-work.md#entry-5--2026-11-13-authorized-merle-theorem-intake)
+records this local adoption; it does not activate another round or alter
+the frozen direction.
