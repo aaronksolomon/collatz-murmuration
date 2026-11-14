@@ -1,0 +1,23 @@
+{
+  "cases": {
+    "895675": {
+      "certified_projection_optimum": 1273,
+      "integer_lower_bound": 1273,
+      "witnesses": {
+        "mixed": {"R": 0, "episode_types": 8, "h": 1273, "q": 1051, "verified_capacities": 35},
+        "nonsingleton": {"R": 0, "episode_types": 3, "h": 1648, "q": 824, "verified_capacities": 35},
+        "singleton": {"R": 0, "episode_types": 8, "h": 1314, "q": 1314, "verified_capacities": 35}
+      }
+    },
+    "915263": {
+      "certified_projection_optimum": 1265,
+      "integer_lower_bound": 1265,
+      "witnesses": {
+        "mixed": {"R": 0, "episode_types": 8, "h": 1265, "q": 1056, "verified_capacities": 35},
+        "nonsingleton": {"R": 1, "episode_types": 3, "h": 1643, "q": 821, "verified_capacities": 35},
+        "singleton": {"R": 0, "episode_types": 8, "h": 1307, "q": 1307, "verified_capacities": 35}
+      }
+    }
+  },
+  "status": "exact_checks_passed"
+}
