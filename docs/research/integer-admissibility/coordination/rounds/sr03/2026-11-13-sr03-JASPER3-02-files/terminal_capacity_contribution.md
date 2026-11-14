@@ -301,3 +301,13 @@ admission, image disjointness and the total correction resource are prior
 mathematics. No additional canonical numerator charge is added to the capacity;
 any later feedback must apply the existing charge once to the improved
 same-cycle high count.
+
+## Append-only review qualification, 2026-11-13 America/Los_Angeles
+
+The comparison in the opening is qualified as follows. The height-sensitive
+bound has a smaller leading coefficient than TC.1, but a larger remainder.
+Its full right side is smaller exactly when $m>1+12\,3^b$, because coarse
+minus height-sensitive equals $(m-1-12\,3^b)/(36\,3^b)$. Retain both bounds.
+The moderate-row calibration uses the height-sensitive bound in its improving
+range. The independent receipt is [terminal_capacity_review.md](terminal_capacity_review.md).
+This qualification changes neither proof nor numerical consequence.
