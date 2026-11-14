@@ -4,7 +4,7 @@ Date: 2026-11-13, America/Los_Angeles.
 Authority: active maintainer-resumed SR03 wave 3 and the standing connected-GPT
 bounded-code allowance. This record is published before research execution.
 Owning work: [JASPER3/03](../2026-11-13-sr03-JASPER3-03-work.md).
-Status: **preregistered; not executed**.
+Status: **completed once, on the original preregistered domain**.
 
 ## Question and exact domain
 
@@ -74,5 +74,29 @@ semantic review; computation is not an independent proof review.
 
 ## Execution receipt
 
-Pending. This same record will receive the actual command, source SHA-256,
-runtime, status and terminal counters after the fixed run.
+Preregistration publication: commit
+`a0e8473297beb928d44635b5f2a3954141fe6c15`, read back byte-for-byte before
+execution. Checker publication: commit
+`441a24265668c31b070d82302deb5572083e2639`.
+Checker SHA-256:
+`4ebbc1153bd869537b2d2f3edbd581c3ff24f5a890138744a87f7cab828d24a9`.
+
+The exact command above completed once with exit code zero. No corrective
+execution or domain expansion occurred. Python 3.12.14, standard library,
+Linux x86_64; the result stores the full interpreter/platform strings.
+The script recorded 0.008204 seconds through its final result assembly.
+Peak memory was not measured; no verified memory claim is made.
+
+Terminal counters: 2 connector fixtures, 3 fixed paths, 78 clock comparisons,
+and 85 streamed JSONL events including start/completion. Passing pairs were
+exactly `(3,8),(5,11),(8,16),(10,19)` as necessary clock conditions.
+All fixed native valuations and both implementations of each path's endpoint
+agreed. The declared paths are explanatory controls with the already stated
+omitted cyclic/minimum conditions.
+
+Preserved output sizes: `phase_clock_results.json` 31090 bytes;
+`phase_clock_progress.jsonl` and `phase_clock_run.log` 21831 bytes each.
+All source and evidence remain in the owned files directory for publication.
+Reading saved results and administrative document/hash checks are not new
+research executions. Independent semantic review is recorded separately in
+the owning work; it is not inferred from this successful run.
