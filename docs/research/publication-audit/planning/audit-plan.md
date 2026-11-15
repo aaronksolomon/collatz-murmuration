@@ -2,8 +2,9 @@
 
 Status: four scoped comparison rounds recorded; comprehensive audit unfinished, 2026-11-15.
 
-The deliverable is an evidence-backed list of reusable local results not located
-on rStation, ordered by estimated value to other researchers. Record separately:
+The deliverable is an evidence-backed, ranked delivery plan for every verified
+distinct local contribution not already available on rStation or in externally
+referenced publications, including distinct formulations of known conclusions. Record separately:
 local proof/adoption status, external coverage, scientific value, and publication
 readiness. An absent title or keyword is not an absent theorem. Check strongest
 available versions and whether a claim follows readily from a published theorem.
@@ -68,3 +69,20 @@ representation, proof mechanism and examples. Revisit earlier “supporting only
 and “already public” dispositions for formulation differences before closing
 them. Stronger bounds or new downstream consequences are not required for a
 formulation note; the difference itself should be explicit and usable.
+
+## Delivery-oriented completion criterion — 2026-11-15
+
+The maintainer requested strategic delivery of all unique material, preferring
+fewer coherent papers and appropriate discussion posts. The
+[delivery plan](delivery-plan.md) owns package selection and channel criteria;
+the [contribution register](../comparisons/delivery-register.md) owns primary
+destinations and eventual delivery receipts. Keep this audit plan focused on
+coverage and comparison rather than duplicating the delivery roster.
+
+Compare referenced external publications as well as the venue. A result already
+external can merit an attributed source discussion but is not a unique local
+contribution. A distinct formulation of an externally known conclusion can still
+qualify; assess the precise delta. Every verified unique unit must eventually be
+delivered in a paper/revision or a complete discussion post, regardless of rank.
+Unassessed or unresolved units remain explicit. This criterion does not claim
+that current inventory coverage or publication readiness is complete.

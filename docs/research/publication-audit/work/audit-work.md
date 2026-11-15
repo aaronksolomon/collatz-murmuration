@@ -85,3 +85,28 @@ reviews for unchanged mathematical descriptions. Coverage remains the dated
 149-entry/142-text snapshot, with selected sections of 16 local inventory files
 inspected. This is an assessment change, not a completed novelty audit or a
 submission decision.
+
+## Entry 4 — 2026-11-15 — consolidated delivery planning
+
+Maintainer objective: strategically deliver all unique results/formulations not
+already available on rStation or externally referenced publications; retain
+importance ranking, distinguish discussions from papers, and combine connected
+material to reduce paper count.
+
+Created delivery-plan.md and a 17-unit candidate delivery register. The current
+proposal uses substantial revisions of papers 52 and 147 plus two new papers
+on endpoint charge/certificates and local ascent. Exact examples and compact
+method observations have discussion routes. Each candidate has one primary
+destination; revisions, appendices and cross-citations avoid duplicate papers.
+Paper 147's existing editorial v2 and deferred wave-three scope remain unchanged.
+
+Made the external-publication comparison explicit and separated mathematical
+novelty, formulation delta and venue availability. Already externally published
+material can be disseminated with attribution but is not counted as a new local
+result. “All” is a coverage obligation: unlisted/unread sections remain in scope,
+not a claim that the current shortlist exhausts the repository.
+
+This pass changes delivery assessment only. It reuses unchanged reviewed source
+statements, makes no new mathematical transfer claims, performs no fresh corpus
+search, and neither posts discussions nor submits papers. Candidate routing is
+not a readiness or acceptance verdict.

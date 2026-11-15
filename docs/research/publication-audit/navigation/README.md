@@ -4,6 +4,8 @@ Started 2026-11-15 at the maintainer's request. This workspace compares reposito
 results with rStation and ranks possible publication contributions by usefulness
 to other researchers. It does not select IA research strategy or authorize a submission.
 
+- [Delivery strategy and consolidated packages](../planning/delivery-plan.md)
+- [Contribution delivery register](../comparisons/delivery-register.md)
 - [Current provisional portfolio: formulations included](../comparisons/portfolio-03.md)
 - [Rounds 2–4 coverage](coverage-02.md)
 - [First-batch candidate ranking, preserved](../comparisons/result-candidates.md)
@@ -29,3 +31,9 @@ ranking as the working audit view; original records remain preserved.
 The maintainer's formulation-value clarification is recorded in portfolio 03.
 Known conclusions do not disqualify a distinct formulation from publication;
 portfolio 02 and earlier round dispositions remain historical assessments.
+
+The current delivery plan targets all verified unique contributions, with checks
+against both rStation and externally referenced publications. It proposes two
+substantial revisions, two new papers, and focused discussions for the inspected
+shortlist. The final package count and coverage remain open until the audit is
+complete. No posting has been authorized or performed by this planning pass.
