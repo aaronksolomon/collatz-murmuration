@@ -1,6 +1,6 @@
 # Audit scope and sequence
 
-Status: first batch completed; broader review pending, 2026-11-15.
+Status: four scoped comparison rounds recorded; comprehensive audit unfinished, 2026-11-15.
 
 The deliverable is an evidence-backed list of reusable local results not located
 on rStation, ordered by estimated value to other researchers. Record separately:
@@ -39,3 +39,18 @@ of unread or unpublished mathematics. Existing reviews may be reused within thei
 scope. New compact mathematical summaries require independent semantic review.
 No new numerical search, external-model run, manuscript submission or research
 promotion is part of this audit authorization.
+
+## Progress after the older-material pass
+
+Rounds 2–4 were organized by topic: older extrema/cycle algebra; open paths and
+charge; certificate limits/information. The original numbered sequence above is
+a coverage plan, not a claim that every item in its batches is finished. Papers
+108/127 have now been compared for the exact-return observable. The 15/143
+first-descent implication map, most UT charged support results, and broad
+direct-exclusion/descent/shared-row coverage remain open. See coverage-02.md in
+navigation for measured inspection depth.
+
+Next useful pass: individual UT-R13–R30 and signed/relative-response descent
+results, then shared-row/noncoprime families and formalization artifacts. Resolve
+the seven rate-limited manuscript downloads when the public API allows them.
+Do not retry aggressively or treat their abstract coverage as full-text coverage.

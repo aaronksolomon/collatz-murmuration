@@ -1,0 +1,300 @@
+{
+  "scope": "Search routing, not an absence proof; queries described in coverage-02.md",
+  "groups": {
+    "local_ascent": [
+      {
+        "file": "paper-57-v1.md",
+        "lines": [
+          102
+        ]
+      },
+      {
+        "file": "paper-68-v1.md",
+        "lines": [
+          222
+        ]
+      },
+      {
+        "file": "paper-30-v2.md",
+        "lines": [
+          1702
+        ]
+      },
+      {
+        "file": "paper-143-v1.md",
+        "lines": [
+          40,
+          41
+        ]
+      },
+      {
+        "file": "paper-84-v1.md",
+        "lines": [
+          919
+        ]
+      },
+      {
+        "file": "paper-85-v1.md",
+        "lines": [
+          349
+        ]
+      },
+      {
+        "file": "paper-140-v1.md",
+        "lines": [
+          250
+        ]
+      }
+    ],
+    "open_charge": [
+      {
+        "file": "paper-28-v3.md",
+        "lines": [
+          244
+        ]
+      }
+    ],
+    "resultant_contamination": [],
+    "closest_return": [
+      {
+        "file": "paper-81-v2.md",
+        "lines": [
+          517
+        ]
+      },
+      {
+        "file": "paper-89-v1.md",
+        "lines": [
+          146,
+          242
+        ]
+      },
+      {
+        "file": "paper-149-v1.md",
+        "lines": [
+          455
+        ]
+      },
+      {
+        "file": "paper-100-v2.md",
+        "lines": [
+          136
+        ]
+      },
+      {
+        "file": "paper-1-v3.md",
+        "lines": [
+          1160
+        ]
+      },
+      {
+        "file": "paper-108-v1.md",
+        "lines": [
+          616
+        ]
+      },
+      {
+        "file": "paper-21-v3.md",
+        "lines": [
+          1,
+          1111
+        ]
+      },
+      {
+        "file": "paper-147-v1.md",
+        "lines": [
+          23,
+          451,
+          730
+        ]
+      },
+      {
+        "file": "paper-35-v2.md",
+        "lines": [
+          19,
+          33,
+          35,
+          411,
+          415
+        ]
+      },
+      {
+        "file": "paper-65-v1.md",
+        "lines": [
+          594
+        ]
+      }
+    ],
+    "query_certificates": [
+      {
+        "file": "paper-69-v1.md",
+        "lines": [
+          385,
+          400,
+          524,
+          745
+        ]
+      },
+      {
+        "file": "paper-76-v1.md",
+        "lines": [
+          429
+        ]
+      },
+      {
+        "file": "paper-33-v1.md",
+        "lines": [
+          1,
+          9,
+          47,
+          97,
+          101,
+          113,
+          198
+        ]
+      },
+      {
+        "file": "paper-45-v2.md",
+        "lines": [
+          196,
+          676,
+          743,
+          850,
+          1057
+        ]
+      },
+      {
+        "file": "paper-36-v1.md",
+        "lines": [
+          198
+        ]
+      },
+      {
+        "file": "paper-68-v1.md",
+        "lines": [
+          121,
+          122,
+          230
+        ]
+      },
+      {
+        "file": "paper-86-v3.md",
+        "lines": [
+          17,
+          24,
+          46,
+          51,
+          172,
+          204
+        ]
+      },
+      {
+        "file": "paper-40-v7.md",
+        "lines": [
+          424
+        ]
+      },
+      {
+        "file": "paper-139-v2.md",
+        "lines": [
+          585
+        ]
+      },
+      {
+        "file": "paper-75-v1.md",
+        "lines": [
+          329,
+          424,
+          427
+        ]
+      },
+      {
+        "file": "paper-119-v3.md",
+        "lines": [
+          290
+        ]
+      },
+      {
+        "file": "paper-113-v1.md",
+        "lines": [
+          479
+        ]
+      },
+      {
+        "file": "paper-79-v1.md",
+        "lines": [
+          655
+        ]
+      },
+      {
+        "file": "paper-16-v3.md",
+        "lines": [
+          30,
+          59,
+          72,
+          164,
+          173,
+          258,
+          370,
+          693,
+          697,
+          699,
+          705,
+          737,
+          744,
+          775,
+          796,
+          1044,
+          1309,
+          1389,
+          1427,
+          1429,
+          1669,
+          1682,
+          1764,
+          1854,
+          1860,
+          1884,
+          1947,
+          1965,
+          2018,
+          2117,
+          2222,
+          2364,
+          2552
+        ]
+      },
+      {
+        "file": "paper-34-v2.md",
+        "lines": [
+          425
+        ]
+      },
+      {
+        "file": "paper-22-v4.md",
+        "lines": [
+          241,
+          261
+        ]
+      },
+      {
+        "file": "paper-83-v1.md",
+        "lines": [
+          54,
+          83,
+          110,
+          130,
+          143
+        ]
+      }
+    ]
+  },
+  "queries": {
+    "local_ascent": "local.{0,20}(maximum|maxima|ascent)|unit transfer|oriented.transfer|local.ladder",
+    "open_charge": "endpoint.{0,15}(charge|displacement)|Smith normal|cokernel|proper.power",
+    "resultant_contamination": "off.diagonal.{0,30}resultant|split.root|distinguished.{0,15}root|Ap[eé]ry|translation.blind",
+    "closest_return": "all.time.{0,15}(return|closest)|closest.{0,15}return|first.descent",
+    "query_certificates": "query.{0,12}(tree|depth|complexity)|decision.{0,12}tree|order.ideal|irreducib"
+  },
+  "flags": "Python re.IGNORECASE, line-by-line; line numbers are 1-based"
+}

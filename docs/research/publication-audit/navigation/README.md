@@ -4,7 +4,9 @@ Started 2026-11-15 at the maintainer's request. This workspace compares reposito
 results with rStation and ranks possible publication contributions by usefulness
 to other researchers. It does not select IA research strategy or authorize a submission.
 
-- [First-batch candidate ranking](../comparisons/result-candidates.md)
+- [Current provisional portfolio](../comparisons/portfolio-02.md)
+- [Rounds 2–4 coverage](coverage-02.md)
+- [First-batch candidate ranking, preserved](../comparisons/result-candidates.md)
 - [Already public and imported material](../comparisons/published-coverage.md)
 - [Coverage and next rounds](../planning/audit-plan.md)
 - [Local source inventory](source-inventory.md)
@@ -17,3 +19,9 @@ results. Selected statement comparisons are recorded; the comprehensive audit is
 unfinished. Candidate rankings are provisional, not claims of worldwide novelty.
 
 [Independent first-batch semantic review](../reviews/round-01-review.md).
+
+Rounds 2–4 added older extrema, open-path charge, and certificate-method
+comparisons. The current portfolio and coverage record supersede the initial
+ranking as the working audit view; original records remain preserved.
+
+[Independent review of rounds 2–4](../reviews/round-02-04-review.md).

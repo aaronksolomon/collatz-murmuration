@@ -1,0 +1,1030 @@
+{
+  "date": "2026-11-15",
+  "scope": "Current accepted manuscript texts, search coverage only",
+  "items": [
+    {
+      "number": 1,
+      "version": 3,
+      "file": "paper-1-v3.md",
+      "bytes": 56121,
+      "sha256": "e6239ebb2dbe6d9c107c72ac569ca3adb7494fa2b7ffa93ad12a0ba1d99b1b0a"
+    },
+    {
+      "number": 2,
+      "version": 6,
+      "file": "paper-2-v6.md",
+      "bytes": 70172,
+      "sha256": "c4e87c9dc4f8108b2556e26feb5dba121b669421ef17994af314ddf42c6d1bc7"
+    },
+    {
+      "number": 4,
+      "version": 1,
+      "file": "paper-4-v1.md",
+      "bytes": 74399,
+      "sha256": "9613d809053fb971d368acbb88edd3f293b2c26f59f0deaaa6d3d02b38a07354"
+    },
+    {
+      "number": 6,
+      "version": 3,
+      "file": "paper-6-v3.md",
+      "bytes": 29828,
+      "sha256": "d2c1373fa97951cea5d9be9df7bc21947ff918b706cbb5435a13f8f48c3670b9"
+    },
+    {
+      "number": 7,
+      "version": 3,
+      "file": "paper-7-v3.md",
+      "bytes": 48618,
+      "sha256": "ff8c929ff2439fd6efc2a4b7c2babc76ddd88764494f6024cabd70ae9c4f79a2"
+    },
+    {
+      "number": 8,
+      "version": 2,
+      "file": "paper-8-v2.md",
+      "bytes": 88735,
+      "sha256": "7b354aae8c809eb2ae3d6c13482a28010814811b630dbfbc814132cc04da6c51"
+    },
+    {
+      "number": 9,
+      "version": 2,
+      "file": "paper-9-v2.md",
+      "bytes": 78742,
+      "sha256": "59948fa93f22538557eb36c7e5d6107eaeebfd1cf8f9e9d2b1bc5e9c4a1449b3"
+    },
+    {
+      "number": 10,
+      "version": 3,
+      "file": "paper-10-v3.md",
+      "bytes": 62185,
+      "sha256": "9fea83d6e406ff6b50ead98a9151ef520dcaafebcadd233d621ac2e81fc94e89"
+    },
+    {
+      "number": 11,
+      "version": 2,
+      "file": "paper-11-v2.md",
+      "bytes": 96011,
+      "sha256": "86020bcc4d3e5d21ef3ce9b6d0a267e62581617f0d01fe44f976d7789cc860c6"
+    },
+    {
+      "number": 15,
+      "version": 2,
+      "file": "paper-15-v2.md",
+      "bytes": 68258,
+      "sha256": "d85875a5befe1e669cd017d65b9d5be48826122f894677e3f78009caf2a58952"
+    },
+    {
+      "number": 16,
+      "version": 3,
+      "file": "paper-16-v3.md",
+      "bytes": 128649,
+      "sha256": "e541e2a7be94a20a9880ecefdca4459a5c346579203b9222f4556f62cce561d9"
+    },
+    {
+      "number": 19,
+      "version": 2,
+      "file": "paper-19-v2.md",
+      "bytes": 73372,
+      "sha256": "f68a3a5877d49862c1981478488ee2838ff555265161a879bfd7d8b9db73dbbf"
+    },
+    {
+      "number": 20,
+      "version": 1,
+      "file": "paper-20-v1.md",
+      "bytes": 27448,
+      "sha256": "f3f1a5e344c12740cfab33ea42a8c18b57138a2b2336dce1452330f8454f8fe0"
+    },
+    {
+      "number": 21,
+      "version": 3,
+      "file": "paper-21-v3.md",
+      "bytes": 56922,
+      "sha256": "2d2339263ce9ef7d33cbeb58ec5d92adc36cf3cb5483abb4d151c57c123bea93"
+    },
+    {
+      "number": 22,
+      "version": 4,
+      "file": "paper-22-v4.md",
+      "bytes": 90561,
+      "sha256": "22b07c917fb6c25249822d97990169e86a3dadb9a1a9594a05f13d122ae91617"
+    },
+    {
+      "number": 23,
+      "version": 1,
+      "file": "paper-23-v1.md",
+      "bytes": 64887,
+      "sha256": "6d52800ccf6081d99d93bae6b73105d61dabd905b15ed52ea46881387a3ed07a"
+    },
+    {
+      "number": 24,
+      "version": 3,
+      "file": "paper-24-v3.md",
+      "bytes": 11272,
+      "sha256": "ff267d6cd9735c63af02cb25a109e7f888715854e69eaae19f96fdf2d0b9f84a"
+    },
+    {
+      "number": 25,
+      "version": 1,
+      "file": "paper-25-v1.md",
+      "bytes": 62814,
+      "sha256": "d9e8d0cbe5c3ea3e3430676b12c275405cb23db5c203e61440931f7c1764f64d"
+    },
+    {
+      "number": 26,
+      "version": 2,
+      "file": "paper-26-v2.md",
+      "bytes": 17172,
+      "sha256": "9ace921af0e230eab008a5b253bd31ca5e8c4c0820a7479245a77bbfc79ab0df"
+    },
+    {
+      "number": 27,
+      "version": 1,
+      "file": "paper-27-v1.md",
+      "bytes": 80172,
+      "sha256": "5c52b58fcbd75f433bffa75f6931d930e24b89e8ccf089304bf24b7113a2c45f"
+    },
+    {
+      "number": 28,
+      "version": 3,
+      "file": "paper-28-v3.md",
+      "bytes": 114112,
+      "sha256": "50ba9edaec167fb2c7973c1cdd8ae6beda2bd31eab2aa55183cb900ea2732503"
+    },
+    {
+      "number": 29,
+      "version": 1,
+      "file": "paper-29-v1.md",
+      "bytes": 80257,
+      "sha256": "4221e1f6d837cad801328501b832b069562d847089fb57619d4f43c80b047d79"
+    },
+    {
+      "number": 30,
+      "version": 2,
+      "file": "paper-30-v2.md",
+      "bytes": 125770,
+      "sha256": "1c4a62ea24219f84450c8479aad548ebcadf7e9f2a1c1c51646948574cd42412"
+    },
+    {
+      "number": 31,
+      "version": 2,
+      "file": "paper-31-v2.md",
+      "bytes": 61353,
+      "sha256": "013f3ba8407f569dd3ee22fc7185b1c06ca20e2c715efbb79e13f0b659327886"
+    },
+    {
+      "number": 32,
+      "version": 3,
+      "file": "paper-32-v3.md",
+      "bytes": 31685,
+      "sha256": "660a7e8d64e086f8ed9e8dbd2f1377273e16ec490c45a9049cc8fed8ba7497d5"
+    },
+    {
+      "number": 33,
+      "version": 1,
+      "file": "paper-33-v1.md",
+      "bytes": 51170,
+      "sha256": "e58da160beb9f4c8481b96d7a33ffb511f745e8e1f236dd7c21ffdfea91f03cf"
+    },
+    {
+      "number": 34,
+      "version": 2,
+      "file": "paper-34-v2.md",
+      "bytes": 17359,
+      "sha256": "675db3cdf7d20249701e5f043ba9322e40fbab762a50aa8148cbedc58034dbdd"
+    },
+    {
+      "number": 35,
+      "version": 2,
+      "file": "paper-35-v2.md",
+      "bytes": 53826,
+      "sha256": "b6042ebd7d090906de0a02ff7898473f30a048ba21af3c2a0b97a800d983f8cf"
+    },
+    {
+      "number": 36,
+      "version": 1,
+      "file": "paper-36-v1.md",
+      "bytes": 35290,
+      "sha256": "39677244c7debf3ebe52d7c9522b93a4bf30c5f846f9a264be40323a21ca4a89"
+    },
+    {
+      "number": 37,
+      "version": 4,
+      "file": "paper-37-v4.md",
+      "bytes": 105285,
+      "sha256": "0060989dc24737418cbe28804b6e5cb33021e1150a4a526b86bafb532359eb96"
+    },
+    {
+      "number": 38,
+      "version": 1,
+      "file": "paper-38-v1.md",
+      "bytes": 53420,
+      "sha256": "033e29d5f4021d7d6e28019272ce1ccab1187781a84658f6c9567a14d7549d47"
+    },
+    {
+      "number": 39,
+      "version": 2,
+      "file": "paper-39-v2.md",
+      "bytes": 90669,
+      "sha256": "c0a6179960a3d72b284dc98722cef71c525fac954e34dddcf6219863a71e7fc5"
+    },
+    {
+      "number": 40,
+      "version": 7,
+      "file": "paper-40-v7.md",
+      "bytes": 92900,
+      "sha256": "60bb4a510daeda0824efb6fdb12ef3dd8649a891889223542a7ec481b76fd596"
+    },
+    {
+      "number": 41,
+      "version": 1,
+      "file": "paper-41-v1.md",
+      "bytes": 74125,
+      "sha256": "33ed74cd0c5b58836b427d11d3cc0d4edcfd7dcd448cef7ccfad7cbdc3203caa"
+    },
+    {
+      "number": 42,
+      "version": 1,
+      "file": "paper-42-v1.md",
+      "bytes": 33137,
+      "sha256": "f814b17dbe0402f71bbafe8329f5f33ec25fca5489461cd0b6da1d7aa0a6bb73"
+    },
+    {
+      "number": 43,
+      "version": 1,
+      "file": "paper-43-v1.md",
+      "bytes": 62357,
+      "sha256": "161eff8f0660a6a4208a7622f0da879e49c29b42ae1b482c46cc1b2c5a29fcbb"
+    },
+    {
+      "number": 44,
+      "version": 1,
+      "file": "paper-44-v1.md",
+      "bytes": 55517,
+      "sha256": "2ad2c56d8813aa9ad37e644143b45e375a366f6bb6289e1a22f466c3f1223d55"
+    },
+    {
+      "number": 45,
+      "version": 2,
+      "file": "paper-45-v2.md",
+      "bytes": 57230,
+      "sha256": "917f5f752c4055795e33d44e6dad3a2977975a615aeea160be6d984a3e538795"
+    },
+    {
+      "number": 46,
+      "version": 1,
+      "file": "paper-46-v1.md",
+      "bytes": 38519,
+      "sha256": "79cf5925494b9571f090babcb9186e170816957bb1b53adc42eb7261ff512942"
+    },
+    {
+      "number": 47,
+      "version": 1,
+      "file": "paper-47-v1.md",
+      "bytes": 108289,
+      "sha256": "20231f4c7f28656db766b6385ede56cbac1d3a17919e9aa8551302b87627c69e"
+    },
+    {
+      "number": 48,
+      "version": 2,
+      "file": "paper-48-v2.md",
+      "bytes": 54363,
+      "sha256": "1eb8470e4b24bd1977d1f483d451f42c83d5923b513ae5a6e4157d80c4f5e83c"
+    },
+    {
+      "number": 49,
+      "version": 1,
+      "file": "paper-49-v1.md",
+      "bytes": 53775,
+      "sha256": "6a93a7ec09af642040a081966f053e1d15e99f560173a225aa2955ced280b812"
+    },
+    {
+      "number": 50,
+      "version": 1,
+      "file": "paper-50-v1.md",
+      "bytes": 38355,
+      "sha256": "9f0e5616783d2d93b34285d0d4205f315f4276501a19a1daaab82b803ed17852"
+    },
+    {
+      "number": 51,
+      "version": 1,
+      "file": "paper-51-v1.md",
+      "bytes": 22351,
+      "sha256": "c74fdf494b14a3f8d9a492d3706e5dbf3438221ae2d4ed4980ae3b64caa2665b"
+    },
+    {
+      "number": 52,
+      "version": 1,
+      "file": "paper-52-v1.md",
+      "bytes": 24198,
+      "sha256": "a1a9ad5dc4793b934fb79e270cc99d6b292861afd69da504f1f7b1b1f52a4bec"
+    },
+    {
+      "number": 53,
+      "version": 1,
+      "file": "paper-53-v1.md",
+      "bytes": 25636,
+      "sha256": "e9f2a2e9ab5179664bc12efc0b2d3b8f8558ba8e9e2c38f4790ffcd24e802d4d"
+    },
+    {
+      "number": 54,
+      "version": 1,
+      "file": "paper-54-v1.md",
+      "bytes": 68304,
+      "sha256": "dd0a73a4aaf2edbe0aae4587e686da4582c38f2685187332e4405f867d5fb457"
+    },
+    {
+      "number": 55,
+      "version": 1,
+      "file": "paper-55-v1.md",
+      "bytes": 22594,
+      "sha256": "f3a226483a639f1013d004d47f2d420d363bb195cad89b81f8ced52dc6f78941"
+    },
+    {
+      "number": 56,
+      "version": 1,
+      "file": "paper-56-v1.md",
+      "bytes": 24954,
+      "sha256": "1e32c0afe79eaa9da7916622232ecf8c15cfc88a835a8704f57a87ee345b73e2"
+    },
+    {
+      "number": 57,
+      "version": 1,
+      "file": "paper-57-v1.md",
+      "bytes": 43341,
+      "sha256": "5a372c19e7ac47c579a45f7274948536d77a51b6d7f9985bd87fd11089c19cda"
+    },
+    {
+      "number": 58,
+      "version": 2,
+      "file": "paper-58-v2.md",
+      "bytes": 50032,
+      "sha256": "5b73f8f4de9210470462ee44cf9210c755fe6ac88314c0e84cf463f637d2ac3d"
+    },
+    {
+      "number": 59,
+      "version": 1,
+      "file": "paper-59-v1.md",
+      "bytes": 60675,
+      "sha256": "39789a0d92f21b747e68e0bd284c0c84e848fe2652c318b6c85bc51d66988d6b"
+    },
+    {
+      "number": 60,
+      "version": 2,
+      "file": "paper-60-v2.md",
+      "bytes": 63940,
+      "sha256": "d0e6912e80ddda47a7e9423dcc2fb805551246c85e07f1798831e2ffadc5e201"
+    },
+    {
+      "number": 61,
+      "version": 1,
+      "file": "paper-61-v1.md",
+      "bytes": 35319,
+      "sha256": "2284a739dee5fa611d00887dfcf96a517c96f8f6d4913545844148a79af670f7"
+    },
+    {
+      "number": 62,
+      "version": 1,
+      "file": "paper-62-v1.md",
+      "bytes": 21850,
+      "sha256": "f910ea3aa45e5e00628467b306df04531209212ac7ad18780d97eb3b95eb82d9"
+    },
+    {
+      "number": 63,
+      "version": 1,
+      "file": "paper-63-v1.md",
+      "bytes": 22751,
+      "sha256": "61c1c53fd30f8dc117869cce09127ff4cf54eb7277ae522246241bd483522cc6"
+    },
+    {
+      "number": 64,
+      "version": 3,
+      "file": "paper-64-v3.md",
+      "bytes": 79107,
+      "sha256": "3557dc3c85b941510a9210bb57539b7a8b1c04cc0c1c10f62a7e79bedd7c2d25"
+    },
+    {
+      "number": 65,
+      "version": 1,
+      "file": "paper-65-v1.md",
+      "bytes": 24787,
+      "sha256": "08468be71f261bff8da6bda257b20abab25d717fb97d11dab71ec12f530465e5"
+    },
+    {
+      "number": 66,
+      "version": 3,
+      "file": "paper-66-v3.md",
+      "bytes": 39254,
+      "sha256": "7234cffb9fbea0e6dce5f586c6aa00aede39fc21ce6f5c7e2ba2d1801c32a5be"
+    },
+    {
+      "number": 67,
+      "version": 1,
+      "file": "paper-67-v1.md",
+      "bytes": 20416,
+      "sha256": "899b1bf6af565eb50fdf81197bbfe83c5f744c457b20e0c96919a71e5d2d2edd"
+    },
+    {
+      "number": 68,
+      "version": 1,
+      "file": "paper-68-v1.md",
+      "bytes": 18350,
+      "sha256": "99f02d5542bab0fb462eaa0ecaee02b995996ea995f57dbf072c0c87ceefb11e"
+    },
+    {
+      "number": 69,
+      "version": 1,
+      "file": "paper-69-v1.md",
+      "bytes": 39483,
+      "sha256": "cbfe2920a9c745de134b034f6bff3b4d6699b54cf7fb7f81c7374c82524b6737"
+    },
+    {
+      "number": 70,
+      "version": 1,
+      "file": "paper-70-v1.md",
+      "bytes": 34052,
+      "sha256": "143104c3f2bf46167a6d12b2801a7d87433994632f44f2cd19db7108faddad25"
+    },
+    {
+      "number": 71,
+      "version": 2,
+      "file": "paper-71-v2.md",
+      "bytes": 37422,
+      "sha256": "6a914df2396696694a2589fc19e2c874d2ee7632261c02dbfd41c6a99c11cbaa"
+    },
+    {
+      "number": 72,
+      "version": 1,
+      "file": "paper-72-v1.md",
+      "bytes": 25784,
+      "sha256": "774bf8c667e0a59b3b1918c712fa70ca62c17141359d5d277dd866b4753b81c1"
+    },
+    {
+      "number": 73,
+      "version": 2,
+      "file": "paper-73-v2.md",
+      "bytes": 39389,
+      "sha256": "f21c0bf28550c92ba709f3eef85b344f4af5cc8403fb7a285d719d0f2bf5ce38"
+    },
+    {
+      "number": 74,
+      "version": 2,
+      "file": "paper-74-v2.md",
+      "bytes": 29547,
+      "sha256": "cc8bd14a8fa7884b177381ed86e59607e20784f7b92e3357e73e587fc5194484"
+    },
+    {
+      "number": 75,
+      "version": 1,
+      "file": "paper-75-v1.md",
+      "bytes": 39989,
+      "sha256": "529e9168dbde9e771aa3714e676ce6188554549b92fbddbc4779319cfec26d4d"
+    },
+    {
+      "number": 76,
+      "version": 1,
+      "file": "paper-76-v1.md",
+      "bytes": 77126,
+      "sha256": "7db45b0cedc30b0c090443cc8c097db72f7aa5dbf54ba8afc865ac5cd3af2a22"
+    },
+    {
+      "number": 77,
+      "version": 2,
+      "file": "paper-77-v2.md",
+      "bytes": 32675,
+      "sha256": "0f208641b83f70039f3d9d4e556f8993f30654ecd80343eb852d036882b8a9ee"
+    },
+    {
+      "number": 78,
+      "version": 1,
+      "file": "paper-78-v1.md",
+      "bytes": 29878,
+      "sha256": "8b404d3b2b91c92fbc26b05684766e0752366b22defd068c4c75fa47fa04ca42"
+    },
+    {
+      "number": 79,
+      "version": 1,
+      "file": "paper-79-v1.md",
+      "bytes": 57019,
+      "sha256": "d4ef678fc86ee6c1df9009dc35fe13883c64175747c0570a09b96a2c482896ca"
+    },
+    {
+      "number": 80,
+      "version": 2,
+      "file": "paper-80-v2.md",
+      "bytes": 39111,
+      "sha256": "fec654bf0f5515e725d18e6a14e8d4ebf8e51e6a63fea8fc51a7e312e61b6bdb"
+    },
+    {
+      "number": 81,
+      "version": 2,
+      "file": "paper-81-v2.md",
+      "bytes": 20610,
+      "sha256": "29918ed8038cdc15223d57362d2f1b84c639c7af731b76e5a070d44abe7d54c4"
+    },
+    {
+      "number": 82,
+      "version": 1,
+      "file": "paper-82-v1.md",
+      "bytes": 58921,
+      "sha256": "dc8e0cbfa560ef4843748a288146a771b62e329b303603d00187a7316bda6c5e"
+    },
+    {
+      "number": 83,
+      "version": 1,
+      "file": "paper-83-v1.md",
+      "bytes": 24860,
+      "sha256": "6856c41b134c598ebfb0ad612d16e030aa81bc7602cd419959e6c5ab8c6a87c1"
+    },
+    {
+      "number": 84,
+      "version": 1,
+      "file": "paper-84-v1.md",
+      "bytes": 57256,
+      "sha256": "8838fcfeff58dee0a48c8e64dec665ef846ed3bac6359b744ce589fac5dd5026"
+    },
+    {
+      "number": 85,
+      "version": 1,
+      "file": "paper-85-v1.md",
+      "bytes": 27392,
+      "sha256": "897cd942673f0e743de8680ea584e7541161c976cc608cf3da94feb7b3a2291d"
+    },
+    {
+      "number": 86,
+      "version": 3,
+      "file": "paper-86-v3.md",
+      "bytes": 42396,
+      "sha256": "ea684d3b447f440db4df2d39d2ed86272503935f2236ea1a3c02d47bdc4a6860"
+    },
+    {
+      "number": 87,
+      "version": 1,
+      "file": "paper-87-v1.md",
+      "bytes": 82241,
+      "sha256": "9bf3bbd3186a2fa2b7aa6b5d4e683617d81396a92faf65c428cf1dd0286942f4"
+    },
+    {
+      "number": 88,
+      "version": 1,
+      "file": "paper-88-v1.md",
+      "bytes": 26942,
+      "sha256": "02c588332fd9953e7ef4cba9a92f0aa7b741e9d4f48003595c4a4a0ff8ae2704"
+    },
+    {
+      "number": 89,
+      "version": 1,
+      "file": "paper-89-v1.md",
+      "bytes": 60645,
+      "sha256": "72f407bfaf639f2180027cd1bd8a63050579f857e059a2d7aa43c21d39fede6c"
+    },
+    {
+      "number": 90,
+      "version": 1,
+      "file": "paper-90-v1.md",
+      "bytes": 41522,
+      "sha256": "5a567ec15856bcbe33c766eccd719326d9fcf1c323a0600d5617ffd195fc4b19"
+    },
+    {
+      "number": 91,
+      "version": 1,
+      "file": "paper-91-v1.md",
+      "bytes": 36689,
+      "sha256": "8e3a1737997412d42cce9b8f5363216722dfddcf703f65df03acc96515a59b19"
+    },
+    {
+      "number": 92,
+      "version": 1,
+      "file": "paper-92-v1.md",
+      "bytes": 24287,
+      "sha256": "5dbf62388fe14ec9c7bfa7080a55870502626a2a8c1416ed85635b366a6c9915"
+    },
+    {
+      "number": 93,
+      "version": 1,
+      "file": "paper-93-v1.md",
+      "bytes": 33776,
+      "sha256": "1ee83a2bfb6ae9bb7e910c5e1c82cba277216fff330532c624d026285bfa9264"
+    },
+    {
+      "number": 94,
+      "version": 1,
+      "file": "paper-94-v1.md",
+      "bytes": 24268,
+      "sha256": "f6dae25d1608252ca77b3ae6220fec6ac4158d6a15d14756789b58f1bb2487da"
+    },
+    {
+      "number": 95,
+      "version": 2,
+      "file": "paper-95-v2.md",
+      "bytes": 44191,
+      "sha256": "0f8121dd9c009ceafd17eda5c950b3175c5d5761f27b36c819ed71232632dc6a"
+    },
+    {
+      "number": 96,
+      "version": 2,
+      "file": "paper-96-v2.md",
+      "bytes": 26236,
+      "sha256": "426de5a2a8ba3703736eec9b3a621094319917bca382bdbb1525f2589c352b59"
+    },
+    {
+      "number": 97,
+      "version": 2,
+      "file": "paper-97-v2.md",
+      "bytes": 19980,
+      "sha256": "184ad547473dcc81eebd4797b96044b2b0792e765de41421b6a0c5a23400a72f"
+    },
+    {
+      "number": 98,
+      "version": 1,
+      "file": "paper-98-v1.md",
+      "bytes": 20991,
+      "sha256": "ca6527871415ad9cbae6d96b109c02a1917001b28a5584fe3b9774cbd79bc4c8"
+    },
+    {
+      "number": 99,
+      "version": 1,
+      "file": "paper-99-v1.md",
+      "bytes": 18794,
+      "sha256": "138c2f0be37776abd796e81a17c4310e0f8f880f694e0f28c07a28c3a74762d0"
+    },
+    {
+      "number": 100,
+      "version": 2,
+      "file": "paper-100-v2.md",
+      "bytes": 22788,
+      "sha256": "db4dc50158ab8ef0d387dc9298ea687817cc3e7b7762283fec035f89f63d0ca1"
+    },
+    {
+      "number": 101,
+      "version": 2,
+      "file": "paper-101-v2.md",
+      "bytes": 49965,
+      "sha256": "a7fb7a96f7ecd25b6f0fd753e71c1f622094276864ef7fafa003b09b6767b8ef"
+    },
+    {
+      "number": 102,
+      "version": 1,
+      "file": "paper-102-v1.md",
+      "bytes": 27946,
+      "sha256": "7e60184e8fc742980540d6e61e50c62d5fe08b2f5df99f153322928ec0560996"
+    },
+    {
+      "number": 103,
+      "version": 1,
+      "file": "paper-103-v1.md",
+      "bytes": 16198,
+      "sha256": "f54c7a21612c68c0800fac4f2f88579c7b99bc26699d8a92cf69d841452c49a3"
+    },
+    {
+      "number": 104,
+      "version": 1,
+      "file": "paper-104-v1.md",
+      "bytes": 27714,
+      "sha256": "d78d6ad4a659427ae228b0fd4b2e8a889926b22d7b1fccda3fd9ef7cda011576"
+    },
+    {
+      "number": 105,
+      "version": 3,
+      "file": "paper-105-v3.md",
+      "bytes": 35125,
+      "sha256": "84d7696829566e686a3eacf7b910de6e1b8748bed542b01b86ed4a86614af28d"
+    },
+    {
+      "number": 106,
+      "version": 1,
+      "file": "paper-106-v1.md",
+      "bytes": 34410,
+      "sha256": "809747865dd2620bd7b0b43c9ab8e8c8b559ce199295f725bd2fa9e143503851"
+    },
+    {
+      "number": 107,
+      "version": 1,
+      "file": "paper-107-v1.md",
+      "bytes": 33357,
+      "sha256": "779556390dbe6c8b13d99fbdd598235e0360ad9eb8cfaa829c4c6f3f78c11273"
+    },
+    {
+      "number": 108,
+      "version": 1,
+      "file": "paper-108-v1.md",
+      "bytes": 22702,
+      "sha256": "d564595cb2c31438257902da0c0099206c5a959bdd3000e9aed2aba69dab5cbe"
+    },
+    {
+      "number": 109,
+      "version": 1,
+      "file": "paper-109-v1.md",
+      "bytes": 13003,
+      "sha256": "8f648168dbced3e44b6feab4871d9b2e037e1ac8b865169d324e56c2a2cd9241"
+    },
+    {
+      "number": 110,
+      "version": 1,
+      "file": "paper-110-v1.md",
+      "bytes": 22341,
+      "sha256": "5131358b6bc0f077d18c1826cc044f132bcd60acc581813632e1897992a2eeb9"
+    },
+    {
+      "number": 111,
+      "version": 1,
+      "file": "paper-111-v1.md",
+      "bytes": 44932,
+      "sha256": "b98eb869929749eaa3b0b684b8fd37f6f17d4c1f93b7af05b2e79683a5eab645"
+    },
+    {
+      "number": 112,
+      "version": 1,
+      "file": "paper-112-v1.md",
+      "bytes": 15854,
+      "sha256": "95bb9330f42cc87df95493f0bd93c8c742e89c8e2f970abfb05d9e0caf5cba00"
+    },
+    {
+      "number": 113,
+      "version": 1,
+      "file": "paper-113-v1.md",
+      "bytes": 18061,
+      "sha256": "9f51c71a278a8cb0ff986c87dda5bc00c5f9a3bcab513607cba7af7925a6b098"
+    },
+    {
+      "number": 114,
+      "version": 1,
+      "file": "paper-114-v1.md",
+      "bytes": 26190,
+      "sha256": "08dc2663945cdef7a93b7b0285d4f00473bfe4f451ebe4ddefdddf9349711639"
+    },
+    {
+      "number": 115,
+      "version": 1,
+      "file": "paper-115-v1.md",
+      "bytes": 30908,
+      "sha256": "5edaf72e44ff12360ff3896310d2ea61915588ca397d41f3202647f550a69387"
+    },
+    {
+      "number": 116,
+      "version": 1,
+      "file": "paper-116-v1.md",
+      "bytes": 22569,
+      "sha256": "cf913d45c30596b1b281c02be2578b4607a0745d0a68cd0954e91c6708d59b01"
+    },
+    {
+      "number": 117,
+      "version": 1,
+      "file": "paper-117-v1.md",
+      "bytes": 23178,
+      "sha256": "4417fe7319babcaf185bbe3729bbc33209229bd04a32e674a867910266feee65"
+    },
+    {
+      "number": 118,
+      "version": 1,
+      "file": "paper-118-v1.md",
+      "bytes": 28333,
+      "sha256": "ffc7632c7e140a0b154e9c1ab592c50c87b5d6bbe47c2f653ef9a7e12ed61663"
+    },
+    {
+      "number": 119,
+      "version": 3,
+      "file": "paper-119-v3.md",
+      "bytes": 36622,
+      "sha256": "179fcb53befd742541fdb9defde764c7bba15d05271c81636f7e671eb3274f3e"
+    },
+    {
+      "number": 120,
+      "version": 1,
+      "file": "paper-120-v1.md",
+      "bytes": 18907,
+      "sha256": "05cf61de9bd792ee1dd758eccc5431a5b348847928d411c8521f1da065269f8e"
+    },
+    {
+      "number": 121,
+      "version": 1,
+      "file": "paper-121-v1.md",
+      "bytes": 23117,
+      "sha256": "ed3fd95bcb9640a3647f3b5c705dcdd5cf1a5831131d002e2e447909e515cb29"
+    },
+    {
+      "number": 122,
+      "version": 1,
+      "file": "paper-122-v1.md",
+      "bytes": 23794,
+      "sha256": "4e3427ef55dea90b8d75de91f07e139aaf6afc8a72209196285e0cdbc87d8628"
+    },
+    {
+      "number": 123,
+      "version": 1,
+      "file": "paper-123-v1.md",
+      "bytes": 49886,
+      "sha256": "36b39077651849b20dd9dced52115e37ed424ab9d00af5788a334c87df090884"
+    },
+    {
+      "number": 124,
+      "version": 1,
+      "file": "paper-124-v1.md",
+      "bytes": 28255,
+      "sha256": "55451d79d592c3a4e4bd66d0a1844123d99714325d330684dca6b1285337f2c1"
+    },
+    {
+      "number": 125,
+      "version": 1,
+      "file": "paper-125-v1.md",
+      "bytes": 69633,
+      "sha256": "f0fe8b4450b952930fb2474c7aba485aaa46b36792f3822ec5a291d391c470b7"
+    },
+    {
+      "number": 126,
+      "version": 1,
+      "file": "paper-126-v1.md",
+      "bytes": 22686,
+      "sha256": "dc7e0cda7baa338a12cc9de7d777249f21f86da7dbc6d72869f79428e123bf96"
+    },
+    {
+      "number": 127,
+      "version": 1,
+      "file": "paper-127-v1.md",
+      "bytes": 62987,
+      "sha256": "73cacc9f4393d133df87e50f0cb9579f5156f056a401f8aa1b98aa638cc8ce6b"
+    },
+    {
+      "number": 128,
+      "version": 1,
+      "file": "paper-128-v1.md",
+      "bytes": 24788,
+      "sha256": "2bf09014aa609219d3769bd06fa479cc3245d5161bc0c015a3509f44920d6339"
+    },
+    {
+      "number": 129,
+      "version": 1,
+      "file": "paper-129-v1.md",
+      "bytes": 22907,
+      "sha256": "0edadeeac74466154ec1094e869ff5fbf109bbf50170f953bd6d4e5dd70432b8"
+    },
+    {
+      "number": 130,
+      "version": 1,
+      "file": "paper-130-v1.md",
+      "bytes": 25329,
+      "sha256": "f53d5d1707094dd11591c5e9459c97ee4038f4972566eb82817b3f653f299fd2"
+    },
+    {
+      "number": 131,
+      "version": 1,
+      "file": "paper-131-v1.md",
+      "bytes": 27077,
+      "sha256": "ee7649ea53cdfae18ccd063ad326eedbf7fd7e4fcdd0185591d737bf0b88d080"
+    },
+    {
+      "number": 132,
+      "version": 2,
+      "file": "paper-132-v2.md",
+      "bytes": 22821,
+      "sha256": "9fd8d8c17e73f192cc94dd6912f90c52f10bdf557d6d6aa1922524cc26b3973d"
+    },
+    {
+      "number": 133,
+      "version": 1,
+      "file": "paper-133-v1.md",
+      "bytes": 30969,
+      "sha256": "263b38fd86cfa4f0a008eab8f0289641614d9304ebd7190847517af39007de25"
+    },
+    {
+      "number": 134,
+      "version": 1,
+      "file": "paper-134-v1.md",
+      "bytes": 35758,
+      "sha256": "3fbc9c0047c1088f147863d3cae49f306bfdf25b7ef82b8662c2632cf20bd938"
+    },
+    {
+      "number": 135,
+      "version": 1,
+      "file": "paper-135-v1.md",
+      "bytes": 20729,
+      "sha256": "0190e2e065ddd0ee98c2fd873e769ef162af2ada71b9090a61eb373dcb000a5e"
+    },
+    {
+      "number": 136,
+      "version": 1,
+      "file": "paper-136-v1.md",
+      "bytes": 17391,
+      "sha256": "be54b2270befcbc2ce8674a581c6deb4005233f377c582787344ec60326317f0"
+    },
+    {
+      "number": 137,
+      "version": 1,
+      "file": "paper-137-v1.md",
+      "bytes": 24756,
+      "sha256": "f27870f384cb2df5415dcae3a7fd4b6683098d99e7444f7cae0f9383d38fda1e"
+    },
+    {
+      "number": 138,
+      "version": 1,
+      "file": "paper-138-v1.md",
+      "bytes": 35869,
+      "sha256": "806a3204478306c1a1b9c2ee40776fb266cbc0b6720f3846684fefe07bb33a12"
+    },
+    {
+      "number": 139,
+      "version": 2,
+      "file": "paper-139-v2.md",
+      "bytes": 68597,
+      "sha256": "19dd61d7e1c9c82bbaf34c8c57b974b43ba7a0e21bee39db5c2a20dab6c2c853"
+    },
+    {
+      "number": 140,
+      "version": 1,
+      "file": "paper-140-v1.md",
+      "bytes": 20648,
+      "sha256": "b40f517a60ede45966fd0c1f27000e877e1725107e3b5914bba1e974602921ba"
+    },
+    {
+      "number": 141,
+      "version": 1,
+      "file": "paper-141-v1.md",
+      "bytes": 21012,
+      "sha256": "c2094c06a2ea21358d79dddaa80fe024ae989ccc3a5491b68c2a94cf160b52bd"
+    },
+    {
+      "number": 142,
+      "version": 1,
+      "file": "paper-142-v1.md",
+      "bytes": 63174,
+      "sha256": "b3603b02dd5adf9bd0a569d8cf48940dad30fe16c1d59de1b0ff4b7be3768644"
+    },
+    {
+      "number": 143,
+      "version": 1,
+      "file": "paper-143-v1.md",
+      "bytes": 23149,
+      "sha256": "c123a7d613c92d53476dd9daf72fef189a0663fd9ba4b7682d49c6f2c5332e20"
+    },
+    {
+      "number": 144,
+      "version": 1,
+      "file": "paper-144-v1.md",
+      "bytes": 33326,
+      "sha256": "3c714de24c76d4755a65aec9a156bb9f9c47dd35013d4320ee209d1be7647304"
+    },
+    {
+      "number": 145,
+      "version": 1,
+      "file": "paper-145-v1.md",
+      "bytes": 80280,
+      "sha256": "ea896ab680356a143c5d6d51e092b1c35ba48ccb9f91f3aeb529362e2e32ab5c"
+    },
+    {
+      "number": 146,
+      "version": 1,
+      "file": "paper-146-v1.md",
+      "bytes": 27097,
+      "sha256": "ff3c011022cd87f7f068c30759b732e7b92bb24f9269856dba4e851491c3e150"
+    },
+    {
+      "number": 147,
+      "version": 1,
+      "file": "paper-147-v1.md",
+      "bytes": 37312,
+      "sha256": "84f885032fc926e1ebdc232aa0b6438ea837153a7b5cc887ef1d0e9d8043b00b"
+    },
+    {
+      "number": 148,
+      "version": 1,
+      "file": "paper-148-v1.md",
+      "bytes": 92904,
+      "sha256": "f9e74b095c349f4e8b52943fe78e5653babe32952d71ea1916a07698747946e2"
+    },
+    {
+      "number": 149,
+      "version": 1,
+      "file": "paper-149-v1.md",
+      "bytes": 81671,
+      "sha256": "35cd13bb51700f1c4bbe9b346ca7bf27997a4c5aa1bd8ce8280d576432e3765a"
+    }
+  ],
+  "errors": [
+    {
+      "number": 3,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "number": 5,
+      "error": "Deferred after repeated rate limit"
+    },
+    {
+      "number": 12,
+      "error": "Deferred after repeated rate limit"
+    },
+    {
+      "number": 13,
+      "error": "Deferred after repeated rate limit"
+    },
+    {
+      "number": 14,
+      "error": "Deferred after repeated rate limit"
+    },
+    {
+      "number": 17,
+      "error": "Deferred after repeated rate limit"
+    },
+    {
+      "number": 18,
+      "error": "Deferred after repeated rate limit"
+    }
+  ]
+}

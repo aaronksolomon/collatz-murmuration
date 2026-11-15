@@ -29,3 +29,38 @@ computation, theorem promotion, strategy change or external submission performed
 Independent semantic review accepted the comparison after four scope repairs;
 see reviews/round-01-review.md. Local links, JSON snapshots and whitespace checks
 passed. This review does not certify a comprehensive novelty search.
+
+## Entry 2 — 2026-11-15 — three older-material rounds
+
+Authorization: maintainer requested another few rounds, explicitly including
+older repository material and more comprehensive comparison. Recorded Rounds
+2–4 and a revised provisional portfolio. Local coverage snapshot records its
+exact Git baseline; concurrent geometry/word-alignment work was not edited.
+
+Refreshed all 149 current catalog records; no version changes. Downloaded or
+reused 142 current manuscript texts (approximately 6.3 MB) and ran documented
+thematic searches. Seven downloads were rate-limited; a later sequential retry
+also returned 429 and stopped. Their identities remain explicit in the manifest.
+The corpus is search coverage, not 142 independently reviewed papers.
+
+All 127 initial inventory files now have source hashes and machine-indexed
+headings. Sixteen have explicit selected-section inspection across rounds 1–4.
+Added discovery of 41 proof-named paths outside that inventory, including frozen
+packet duplicates. Read the two selected proof/audit additions directly; did not
+promote finite certificates or rerun searches.
+
+Findings: the coprime local-ascent theorem merits closer publication review;
+mechanical minimax is already public. Open/closed charge makes a useful synthesis
+but contains elementary/classical components. Split-root legal examples are
+reusable supporting counterexamples. Paper 113 already covers qualitative
+positive defect density, leaving explicit finite interfaces/constants as the
+possible local difference. Papers 108/127 do not settle the same closest-return
+observable as SRRF. The repaired same-vector barrier remains the leading
+previously inspected prospect. No theorem, research strategy, manuscript or
+external submission changed.
+
+Independent semantic review accepted the four new comparison/portfolio files
+after three scope wording repairs, recorded in reviews/round-02-04-review.md.
+All workspace-relative links resolve, JSON records parse, and git whitespace
+checks pass. Validation involved documentation and indexed evidence only; no
+research computation or full test suite was run.
