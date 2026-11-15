@@ -1055,3 +1055,16 @@ The unrestricted all-time question and the row (10456,6597) remain open;
 unselected fixed-row ancillary/evidence holds keep their prior dispositions.
 [CPR1/08 adoption and verification](../../../coordination/rounds/sr02/2026-11-12-sr02-CPR1-08-int.md)
 closes this selected D4 extraction. No further researcher resume is needed.
+
+
+## 2026-11-14 — Bounded hard-gated moderate-row candidate attempt
+
+Maintainer-authorized exact-row search with relative error <=10^-6 and
+Q_end>=1/10:256 low-anchor draws,64 selected recovery endpoints,1774 sampled
+source starts; all reached1 within311 steps, no target-row success.512 separate
+forced-rise controls produced2 exact-row paths, both failing the hard gates.
+Best control: x=55829*2^2687-1, Q_end=0.0034198704. Exact replay and independent
+finite-filter review completed; no exclusion or new general precision claim.
+[Scoped return and portable control](../../../coordination/rounds/sr03/2026-11-14-sr03-CPR1-08-work.md).
+Operational manifest: working_data/sr03-row-search/run-01/manifest.md; completed
+local-only evidence in run-02. An earlier checkpoint failure is preserved.
