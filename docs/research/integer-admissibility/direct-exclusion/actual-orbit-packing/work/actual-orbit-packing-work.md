@@ -1097,3 +1097,49 @@ executed for verification. Full2347-word evidence remains local-only.
 [Preregistration](../preregistrations/word-alignment-prereg.md).
 Operational manifest: working_data/sr-word-alignment/manifest.md; condensed
 local return: working_data/sr-word-alignment/compute-returns/word-edits.md.
+
+## 2026-11-15 — Two minimum-locked control rows closed
+
+Maintainer-authorized paired analysis of(485,306) and(1539,971) used complete
+basin-free minimum carriers from SRSM's existing spacing and locking results.
+The carriers contain16579 and54963original minima. Empty-prefix completion
+rejects4732 and15355; every remaining native prefix fails by129transitions.
+The same unique last witness is m45127,j129,s81,x29405 on both rows.
+All geometry failures coincide with actual descent below the proposed minimum;
+200 and209additional nonzero-prefix interval rejections occur while still
+above that minimum. Complete replay checked505973transitions, without using
+convergence to1 or any imported basin. No full-row open near-return is excluded.
+
+Adopted [SRSM-R6](../results/SR01-small-row-results.md#srsm-r6) records the two
+exact finite exclusions. These are applications of the existing analytic
+mechanism, not a new generic bound. Portable compressed per-minimum certificates
+and receipt are in data/sr-locked-rows/; tools/verify_locked_rows.py imports no
+producer code and independently checks coverage, every edge, prior passes and
+first rejections. Fixed tests reproduce the old65/41certificate and brute-force
+small suffix extrema. New notebook section11 displays actual paths, necessary
+completion corridors and normalized required-correction positions.
+
+Independent semantic review by /root/sr03_scientific_review: ACCEPT exact draft,
+coverage, producer and independent checker, subject to completed replay (PASS).
+Reviewed producer blobs: locked_rows c677b98559ed3dd1e005da62d9ae5e7b6f34ea0e;
+probe a0d07c5c3171d2498a687c84a8141571ad0da07f; prereg
+c0e9dd6523b19bd44bea55c31f53a5388dc6ca21. Exact draft reviewed at
+7f85ca234e22c171b54b803c864e2340229fa8b2; checker at
+7a1a3c63dbbde6d5110fbc7afdee5676b891894b. Review-approved presentation refinements
+label the product ceiling and add explicit empty-prefix endpoints to the
+receipt; final adoption adds status/provenance only. Certificate blobs
+63230d08b838aa363ebc33e82f63d2aba333e6ee and
+ae8944cfc75df54f7742be19808f50f0bebd0da4 are unchanged.
+
+Conditional full-SR branch not activated. The existing determinant-two envelope
+at10456/6597 permits665j-1054s<=1, where the locked controls force<=0.
+Therefore their canonical-at-minimum rejection tests do not transfer wholesale.
+Finite success here supplies no new coverage relation for the full SR row;
+stronger upper/attachment control remains unresolved. No new direction epoch
+or researcher wave is implied.
+
+[Preregistration](../preregistrations/locked-rows-prereg.md).
+One operational manifest: working_data/sr-locked-rows/manifest.md. Run-01's
+summary-serialization failure and complete first-row evidence are preserved;
+repaired run-02 completed in0.723seconds with unchanged mathematics. Full
+logs are local-only; theorem certificates/checker are portable through Git.

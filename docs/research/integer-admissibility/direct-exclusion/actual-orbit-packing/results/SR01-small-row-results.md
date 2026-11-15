@@ -361,3 +361,88 @@ this file claims no new run. Additional incoming-exponent and fixed-row
 residue refinements are explanatory source companions, not new exclusions
 needed for R5. The current (10456,6597) row fails R1's neighboring-fraction
 hypothesis; none of R1–R4 is automatically transferred to it.
+
+<a id="srsm-r6"></a>
+## SRSM-R6 — Complete basin-free exclusions of (485,306) and (1539,971)
+
+**Status:** Computer-assisted proved; adopted 2026-11-15 after independent
+semantic review and producer-free complete certificate verification.
+
+**Result Statement.** There is no nontrivial positive integer cycle with
+shortcut return/count pair $(n,u)=(485,306)$ or $(1539,971)$.
+This excludes these two count pairs, not all periods up to 1539 or all nearby
+rows. No external basin, period floor or local-minimum-count bound is used.
+
+**Proof.** Both pairs are coprime. Their strict lower neighbors are $84/53$
+and $1054/665$, respectively. Exact powers check
+$2^{84}<3^{53}$, $3^{306}<2^{485}$,
+$2^{1054}<3^{665}$ and $3^{971}<2^{1539}$; the two neighboring determinants
+are one. R1 therefore identifies an actual cycle minimum with its unique
+canonical cut. The odd-product/integer-spacing argument in R5 gives
+
+```math
+m<1+\frac{2u\,3^{6u}}{2^{6n}-3^{6u}}.
+```
+
+Hence every hypothetical target minimum lies in the following complete carrier:
+
+| $(n,u)$ | Product-bound ceiling $M$ | Carrier $\{m:3\le m\le M,\ m\equiv7,11\pmod{12}\}$ | Rejected at empty prefix | Remaining |
+|---|---:|---:|---:|---:|
+| $(485,306)$ | 99476 | 16579 | 4732 | 11847 |
+| $(1539,971)$ | 329780 | 54963 | 15355 | 39608 |
+
+The residue restriction is the same minimum/three-unit argument as R5.
+The exact empty-prefix R2 interval implies $978\le m\le72058$ and
+$1022\le m\le238670$, respectively; its rejected carrier rows are explicitly
+included in the certificates, not silently omitted.
+
+For each original minimum, replay its actual shortcut prefix. At each boundary
+$j$ with odd count $s$ and state $x_j$, check R2's count feasibility,
+observed odd-position caps and next canonical deadline. If feasible, require
+
+```math
+3^{u-s}-2^{u-s}
+\le 2^{n-j}m-3^{u-s}x_j
+\le \sum_{t=s}^{u-1}3^{u-1-t}2^{\lfloor nt/u\rfloor-j}.
+```
+
+Every original minimum first fails by boundary129. Both carriers have the same
+unique last first-failure witness:
+
+```math
+m=45127,\qquad j=129,\qquad s=81,\qquad x_{129}=29405<m.
+```
+
+There is no canonical completion at this boundary: $ns<uj$ on both rows.
+The entire certificate counts, including step-zero failures, are
+
+| $(n,u)$ | Geometry/count rejection | Required numerator below lower bound | Required numerator above upper bound |
+|---|---:|---:|---:|
+| $(485,306)$ | 11647 | 282 | 4650 |
+| $(1539,971)$ | 39399 | 294 | 15270 |
+
+The CSVs supply each original minimum, first failing boundary, actual odd count,
+endpoint, exact observed word and rejection type. The independent checker
+reconstructs the full carrier, replays every saved parity, checks every prior
+boundary passed, and independently constructs the suffix extrema by direct
+sums. It imports no producer code and checks all 505973 recorded transitions.
+Thus no target minimum remains. A shorter repeated period would require its
+repetition count to divide both $n$ and $u$, impossible for these coprime rows. ∎
+
+**Compute Support.** Portable exact certificates:
+[485/306](../../../../../../data/sr-locked-rows/certificate-485.csv.gz),
+[1539/971](../../../../../../data/sr-locked-rows/certificate-1539.csv.gz),
+[independent checker](../../../../../../tools/verify_locked_rows.py) and
+[verification receipt](../../../../../../data/sr-locked-rows/verification.json).
+Reproduce with `.venv/bin/python tools/verify_locked_rows.py data/sr-locked-rows --output /tmp/locked-verification.json`.
+[Preregistration](../preregistrations/locked-rows-prereg.md) fixes the carriers,
+512-step horizon and budgets; collection terminated with complete rejection at129.
+
+**Novelty and transfer boundary.** This is a new finite application/certificate
+of R1/R2 and the existing spacing bound, not a new analytic exclusion mechanism.
+It gives no near-return impossibility for open paths. On $(10456,6597)$ the
+neighbor $1054/665$ gives determinant two, so the minimum-lock and these canonical
+prefix deadlines cannot be imported unchanged. Independent semantic review by `/root/sr03_scientific_review`: **ACCEPT**
+on 2026-11-15, including complete coverage, checker and exact draft statement;
+reviewed source identities and adoption are recorded in the
+[work ledger](../work/actual-orbit-packing-work.md).
