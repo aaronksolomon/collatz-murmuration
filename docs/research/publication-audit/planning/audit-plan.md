@@ -10,11 +10,19 @@ available versions and whether a claim follows readily from a published theorem.
 Imports, rediscoveries, special cases and already published contributions must
 remain visible rather than being counted as new local results.
 
-Rank by breadth of application, strength of the useful conclusion, clarity of the
-reusable interface, evidence quality and remaining publication effort. Novelty
-uncertainty is a separate qualification; numerical bounds on an already excluded
-row have low standalone value even if locally new. Rankings concern publication
-value, not a change to active research priorities.
+Rank by the value of a distinct research lens as well as theorem strength:
+new formulations, coordinates, proof mechanisms, interfaces and examples absent
+from rStation can merit publication even when their conclusions are known.
+Elementary derivability is not a reason by itself to demote a useful formulation.
+Track mathematical novelty, formulation novelty and rStation availability
+separately, alongside proof status, evidence quality and publication readiness.
+An already excluded row can still supply a valuable example or method distinction;
+its exclusion status must remain explicit. Rankings concern publication value,
+not a change to active research priorities.
+
+Maintainer clarification, 2026-11-15: formulation novelty has independent value.
+[Portfolio 03](../comparisons/portfolio-03.md) applies this criterion and supersedes
+earlier publication-priority assessments, without changing their source facts.
 
 ## Rounds
 
@@ -54,3 +62,9 @@ Next useful pass: individual UT-R13–R30 and signed/relative-response descent
 results, then shared-row/noncoprime families and formalization artifacts. Resolve
 the seven rate-limited manuscript downloads when the public API allows them.
 Do not retry aggressively or treat their abstract coverage as full-text coverage.
+
+At each subsequent comparison, record overlap separately for conclusion,
+representation, proof mechanism and examples. Revisit earlier “supporting only”
+and “already public” dispositions for formulation differences before closing
+them. Stronger bounds or new downstream consequences are not required for a
+formulation note; the difference itself should be explicit and usable.

@@ -64,3 +64,24 @@ after three scope wording repairs, recorded in reviews/round-02-04-review.md.
 All workspace-relative links resolve, JSON records parse, and git whitespace
 checks pass. Validation involved documentation and indexed evidence only; no
 research computation or full test suite was run.
+
+## Entry 3 — 2026-11-15 — formulation novelty as independent value
+
+Maintainer clarification: novel formulations absent from rStation are valuable
+in their own right as new research lenses. The earlier ranking leaned too heavily
+on stronger conclusions and standalone theorem novelty. Updated the audit
+criterion and created portfolio 03, preserving the reviewed round records and
+prior portfolio as history.
+
+Open/closed charge rises to a leading formulation package; absolute-phase and
+cell-query interfaces become explicit note candidates. Alternative AB proofs
+and matrix/order-ideal presentations return to the shortlist for formulation
+comparison. The repair-support result remains the leading substantial theorem
+package. Future comparisons separate conclusion, representation, proof mechanism
+and examples; public overlap in one does not settle the others.
+
+No new theorem claims, source imports or corpus refresh. Reused existing semantic
+reviews for unchanged mathematical descriptions. Coverage remains the dated
+149-entry/142-text snapshot, with selected sections of 16 local inventory files
+inspected. This is an assessment change, not a completed novelty audit or a
+submission decision.

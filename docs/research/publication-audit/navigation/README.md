@@ -4,7 +4,7 @@ Started 2026-11-15 at the maintainer's request. This workspace compares reposito
 results with rStation and ranks possible publication contributions by usefulness
 to other researchers. It does not select IA research strategy or authorize a submission.
 
-- [Current provisional portfolio](../comparisons/portfolio-02.md)
+- [Current provisional portfolio: formulations included](../comparisons/portfolio-03.md)
 - [Rounds 2–4 coverage](coverage-02.md)
 - [First-batch candidate ranking, preserved](../comparisons/result-candidates.md)
 - [Already public and imported material](../comparisons/published-coverage.md)
@@ -25,3 +25,7 @@ comparisons. The current portfolio and coverage record supersede the initial
 ranking as the working audit view; original records remain preserved.
 
 [Independent review of rounds 2–4](../reviews/round-02-04-review.md).
+
+The maintainer's formulation-value clarification is recorded in portfolio 03.
+Known conclusions do not disqualify a distinct formulation from publication;
+portfolio 02 and earlier round dispositions remain historical assessments.
