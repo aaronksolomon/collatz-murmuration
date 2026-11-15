@@ -1,0 +1,19 @@
+# Publication audit
+
+Started 2026-11-15 at the maintainer's request. This workspace compares repository
+results with rStation and ranks possible publication contributions by usefulness
+to other researchers. It does not select IA research strategy or authorize a submission.
+
+- [First-batch candidate ranking](../comparisons/result-candidates.md)
+- [Already public and imported material](../comparisons/published-coverage.md)
+- [Coverage and next rounds](../planning/audit-plan.md)
+- [Local source inventory](source-inventory.md)
+- [Versioned comparison sources](../references/sources.md)
+- [Work record](../work/audit-work.md)
+
+Round 1 indexed 149 current rStation papers and discovered 127 local result-bearing
+files. These are catalog/file counts, not counts of reviewed proofs or distinct
+results. Selected statement comparisons are recorded; the comprehensive audit is
+unfinished. Candidate rankings are provisional, not claims of worldwide novelty.
+
+[Independent first-batch semantic review](../reviews/round-01-review.md).

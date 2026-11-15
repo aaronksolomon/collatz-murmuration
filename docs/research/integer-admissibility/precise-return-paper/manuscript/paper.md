@@ -1,3 +1,6 @@
+> **Unsubmitted draft · Precise Return v2 · 0.2.1-draft**  
+> Historical research copy. No venue acceptance is claimed for this version. Manuscript rights reserved.
+
 # Time, Depth, and Description Complexity of Precise Collatz Returns
 
 ## 1. Introduction
@@ -147,7 +150,7 @@ $q_{\mathcal D}(w)$ be the minimum number of fragments concatenating to
 $w$, or $+\infty$ if no such decomposition exists. The dictionary is chosen
 before $x,n$ and $w$ vary. It need not give a unique parsing.
 
-**Logarithmic separation [2, Theorem 1].** Fix $\nu>4.1163051$.
+**Logarithmic separation [2, §1, Theorem 1].** Fix $\nu>4.1163051$.
 There is a constant $c_{\mathrm W}\in(0,1]$ such that
 
 $$
@@ -159,7 +162,10 @@ $$
 Indeed, specialize the absolute linear-form estimate to the integer
 coefficients $(p,q_1,q_2)=(0,n,-u)$. Unique factorization makes every form
 nonzero; a minimum over the finite initial range supplies the global positive
-constant. We do not evaluate that constant or the onset numerically.
+constant. The theorem statement appears in the publisher's HTML introduction
+linked in [2], immediately before Corollary 1; it is the absolute linear-form
+statement, not the corollary about approximating $\log3$ alone.
+We do not evaluate that constant or the onset numerically.
 
 The second input uses the odd-to-odd map
 $U(z)=(3z+1)/2^{v_2(3z+1)}$. For a fixed finite exponent dictionary $W$, each
@@ -231,6 +237,8 @@ m=x^{o(1)},\qquad
 $$
 
 The last conclusion describes the actual tail from $m$ to $y$.
+
+![Compulsory descent and recovery under the hypotheses of Theorem 1(b), for fixed $\varepsilon>0$. The odd source $m$ lies on the same trajectory; it need not be the global minimum. Arrows denote portions of that trajectory, not monotone motion or computed data.](paper/descent-recovery.png)
 
 The proof combines an endpoint interpolation with the usual product identity.
 We give both explicitly to retain the intermediate state on the trajectory.
@@ -858,14 +866,10 @@ developed the selected arguments and manuscript under that direction;
 separate AI review sessions checked source interfaces and mathematical scope.
 Such review is not a formal proof-assistant verification or human peer review.
 
-The time/depth results were developed in the project's SR02 work. The SR03
-AGATE and TOPAZ work developed and compared the fragment-budget and native
-profile arguments in wave two. The PCOL1 manuscript review combined the
-recovery and original-entrance duration estimates to obtain the unrestricted-time
-complexity conclusion. These deductions use the explicitly credited estimate
-of [1]; no wave-three result is used here. Internal coordination labels
-are provenance, not additional mathematical premises. The finite examples
-use exact arithmetic; no large search supports a theorem in this paper.
+The return and profile arguments arose from earlier project research.
+Independent manuscript review led to the unrestricted-time formulation of
+Theorem 2. All imported arithmetic estimates are credited above. The finite
+examples use exact arithmetic; no large search supports a theorem here.
 
 ## References
 
@@ -875,8 +879,10 @@ Theorem 1, equation (1), and the optimization after (15)–(16);
 Theorems 2 and 9, Corollary 4, Proposition 8. https://rstation.ai/problems/collatz/papers/15/v2
 
 [2] Qiang Wu and Lihong Wang. *On the irrationality measure of log 3*.
-Journal of Number Theory **142** (2014), 264–273, Theorem 1.
+Journal of Number Theory **142** (2014), 264–273, §1, Theorem 1 (before Corollary 1).
 https://doi.org/10.1016/j.jnt.2014.03.007
+Publisher HTML, including the theorem statement in the introduction:
+https://www.sciencedirect.com/science/article/pii/S0022314X14001218
 
 [3] Jan-Hendrik Evertse. *On sums of S-units and linear recurrences*.
 Compositio Mathematica **53** (1984), 225–244, Theorem 2, equation (14), p. 228.

@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-15",
+  "scope": "public catalog and selected comparator downloads; not proof validation",
+  "sha256": {
+    "paper-112-v1.json": "cb0a94790954cb213684a89709544ca5922dd70a5699a82cb53a7719b7feeaa1",
+    "paper-112-v1.md": "95bb9330f42cc87df95493f0bd93c8c742e89c8e2f970abfb05d9e0caf5cba00",
+    "paper-132-v2.json": "92ec452ef598dbc2b28dd22812d45e0cf188534bd584f28a9ecae7dd3b871357",
+    "paper-132-v2.md": "9fd8d8c17e73f192cc94dd6912f90c52f10bdf557d6d6aa1922524cc26b3973d",
+    "paper-143-v1.json": "eb8ef48c200cb8944fb3cc31961821e35b148807b5272783796e1e942ea6caef",
+    "paper-143-v1.md": "c123a7d613c92d53476dd9daf72fef189a0663fd9ba4b7682d49c6f2c5332e20",
+    "paper-145-v1.json": "21c0c731ace77be0eb23f1f3ef847353ae8e74a5d186524d9f676fa6492a0120",
+    "paper-145-v1.md": "ea896ab680356a143c5d6d51e092b1c35ba48ccb9f91f3aeb529362e2e32ab5c",
+    "paper-147-v1.json": "48abd0d577bbe35d7082b6d1ac829b01e3d7c055cf2d081239eb4244d3078c9b",
+    "paper-147-v1.md": "84f885032fc926e1ebdc232aa0b6438ea837153a7b5cc887ef1d0e9d8043b00b",
+    "paper-15-v2.json": "8cdcb73672083bfdd6b7323b4f432496ac54d3c0866926d27d1f13f76daf2a21",
+    "paper-15-v2.md": "d85875a5befe1e669cd017d65b9d5be48826122f894677e3f78009caf2a58952",
+    "paper-21-v3.json": "29688819f62aeaefc1f39332cde8297b42994d7e03d8017303a2e3e9f709c498",
+    "paper-21-v3.md": "2d2339263ce9ef7d33cbeb58ec5d92adc36cf3cb5483abb4d151c57c123bea93",
+    "paper-22-v4.json": "2afbd932e646e78d5af721f94a139f1c4c16dcc322f331eed0bedc7d1490c3f3",
+    "paper-22-v4.md": "22b07c917fb6c25249822d97990169e86a3dadb9a1a9594a05f13d122ae91617",
+    "paper-24-v3.json": "cbcc7295468d52d6f4d8e6c7678f7481b39369419cfb18b0b9b30013d3d8b0ad",
+    "paper-24-v3.md": "ff267d6cd9735c63af02cb25a109e7f888715854e69eaae19f96fdf2d0b9f84a",
+    "paper-26-v2.json": "d8e9a8b66efb1e85bafc8e13398ee44feec59443947a5705f47653d378f8dd4d",
+    "paper-26-v2.md": "9ace921af0e230eab008a5b253bd31ca5e8c4c0820a7479245a77bbfc79ab0df",
+    "paper-34-v2.json": "041eb08003bcd5fd1b6555ab04241fe7d9809a651858e3f8d25ef76a7297f510",
+    "paper-34-v2.md": "675db3cdf7d20249701e5f043ba9322e40fbab762a50aa8148cbedc58034dbdd",
+    "paper-52-v1.json": "d988fe83aae61c59af07ac3f1de7c782ea73ae34fb8e78aa45cf137757c5fc73",
+    "paper-52-v1.md": "a1a9ad5dc4793b934fb79e270cc99d6b292861afd69da504f1f7b1b1f52a4bec",
+    "papers-page-0.json": "6c061f9d68fabe4e701ac6cc1eabde6de36823d100bc97eb67088bd878fafb71",
+    "papers-page-1.json": "a3a521d0ac9f6b0750ecd49473b4fc8c7bbd55d4462f98acb9dfc9606c70f822",
+    "papers.json": "2ad65e983470982429e94ea21daa992c6045baec78bae6af061e20d504ec382c"
+  }
+}
