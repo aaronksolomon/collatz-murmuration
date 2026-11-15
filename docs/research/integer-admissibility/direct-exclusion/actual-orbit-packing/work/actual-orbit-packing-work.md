@@ -1068,3 +1068,32 @@ finite-filter review completed; no exclusion or new general precision claim.
 [Scoped return and portable control](../../../coordination/rounds/sr03/2026-11-14-sr03-CPR1-08-work.md).
 Operational manifest: working_data/sr03-row-search/run-01/manifest.md; completed
 local-only evidence in run-02. An earlier checkpoint failure is preserved.
+
+## 2026-11-15 — Controlled word edits and native placement
+
+Maintainer-authorized row(10456,6597) experiment:2501evaluations,2347distinct
+words,21seed lineages,eight adaptive generations; no hard near-return under
+relative error<=1e-6 and Q_end>=0.1. Exact rational ranking avoids floating
+underflow. Twenty lineages improve their own initial root/entrance gap, but
+none beats the earlier forced-rise control. All proposed new entrances fail
+the earlier necessary start-height cap; the two passing records are the same
+old control, including a duplicate. No exclusion gain or hard adversary.
+
+Selected genuine reorder #15->#275 raises root1117.167bits and entrance2.116bits,
+leaving6998.348bits separation; a separate rotation raises root2673.279bits
+without comparable entrance change. Adjacent exchange #20->#353 first differs
+at4242 and raises entrance7753.172bits while root height changes below displayed
+precision. Known parity-cylinder valuation explains why a late edit cannot
+preserve this control's small entrance; it does not forbid coordinated changes.
+Of111nontrivial control edits,49first differ at/after3880; none of111improves it.
+
+44selected witnesses independently checked by prefix lifting, native replay and
+rational closed-profile replay; all fail the low-state gate. Six affected tests
+and scoped lint pass. Seven portable exact witnesses and three paired trajectory
+maps are available in [notebook section10](../../../../../../notebooks/nb%20explainers/ia-closure-geometry.ipynb),
+using [saved data](../../../../../../data/sr-word-alignment/witnesses.json).
+The notebook's prior cells/outputs are preserved; only the appended cells were
+executed for verification. Full2347-word evidence remains local-only.
+[Preregistration](../preregistrations/word-alignment-prereg.md).
+Operational manifest: working_data/sr-word-alignment/manifest.md; condensed
+local return: working_data/sr-word-alignment/compute-returns/word-edits.md.
