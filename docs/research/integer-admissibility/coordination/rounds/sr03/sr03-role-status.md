@@ -2,71 +2,49 @@
 
 [Contract / required intake](AGENTS.md) · [Direction](sr03-direct.md) ·
 [Prior map](sr03-prior-map.md) · [Preparation](2026-11-12-sr03-CPR1-01-prop.md).
-Launch authorized by the maintainer, 2026-11-13; wave 3 ready for individual
-resume. Existing claims and returned status reports below remain unchanged until
+Launch authorized by the maintainer, 2026-11-13; final integration wave ready
+for the selected resumes below. Existing claims and returned status reports below remain unchanged until
 their owners resume.
 
 ## Current wave instructions
 
-**2026-11-13 18:19:09 -0800 (America/Los_Angeles) — wave 3: native compatibility beyond the coarse profile; ready for resume.**
+**2026-11-16 17:45:41 -0800 (America/Los_Angeles) — integration, pruning and final handoff; ready for selected resumes.**
 
-What extra dependence governs whether a feasible itinerary can also have the
-required integer entrance, intervening states and endpoint? Pursue new behavior,
-mechanisms and sharp limitations; exclusion remains a background application.
-Use the [wave-3 source selection](sr03-prior-map.md#wave-3-selection--2026-11-13)
-and [setup/review record](2026-11-13-sr03-CPR1-07-int.md). The new literature
-supplies useful actual-orbit and inverse-comparison tools, **not** the missing
-source/root alignment theorem. Prime rank, grammar complexity and return error
-are different quantities; any coupling is a research question.
+Resume **AGATE3, TOPAZ3 and QUARTZ3** with existing IDs/tokens; open the next
+owned contribution, preserving returned `/03` files. ONYX3 and JASPER3 need
+no routine resume: use their final source/review receipts. This wave prepares
+canonical integration of all five wave-3 returns, including indispensable
+held `/01`–`/02` dependencies. Do not reopen broad research or optimize another
+scalar bound. The frozen discovery direction and ownership contract continue.
+The [setup/disposition record](2026-11-16-sr03-CPR1-09-int.md) owns the baseline.
 
-Resume existing IDs/tokens; read changed sources and heuristics §6 with required
-intake, open `/03`, and post question/approach/next discriminator before substantial
-work. Returned `/02` files stay frozen. No fresh claim or peer-wait gate. The
-frozen direct, ownership and resource contract remain in force.
-
-**Standards for this wave.** Name the strongest prior and remaining implication
-before investing in a route. Quickly test easy constructions, exact identities
-and already-controlled families. Retain a decisive easy counterexample compactly,
-then attack the surviving question. Native realization, large size, relative
-return and sharp profile attainment alone do not make a hard cycle adversary.
-In particular, more examples within SRRP-R2's controlled time/start-scale regime
-need a distinct new behavioral consequence. Conditional analysis of a supplied
-precise path or hypothetical cycle is welcome; constructing one is not an entry
-requirement. Keep the same endpoint/minimum/native phases and all intervening
-costs; do not add two copies of one budget. Neither gain nor absorption is assumed.
-
-The five starts below are complementary, fluid suggestions. Follow a promising
-new connection rather than complete a checklist. If an imported tool is vacuous,
-identify the missing hypothesis or scale explicitly and move to the named
-attachment question; do not spend the wave reproducing the import or auditing
-an unneeded deep dependency. AGATE retains one live consequence/disposition map,
-including an independent alternative to its own route. Refresh late wave-2
-returns: JASPER's final high-state-count floor is 1313; ONYX's finite recovery gate and
-AGATE's narrow quantitative premise have accepted source reviews. They remain
-coordination candidates pending canonical integration.
-
-## Suggested starts — fluid, with one common question
-
-| Agent | Suggested first unresolved question | First challenge / productive adverse branch |
+| Agent | Concrete integration task | Independent challenge / return |
 |---|---|---|
-| **AGATE3 — sole lead** | **Arithmetic reuse during actual recovery.** Can a structural restriction on one low-source recovery force many of its actual odd states into few common multiplicative cosets, so OSI-M1–M4 constrain that recovery beyond the fragment/time priors? Start from the finite return budget; seek a concrete bridge or tradeoff, not another rank lower bound. | Shifted cofactors and periodic pieces do not imply low rank. Test that proposed bridge first, retaining entrance and intervening costs. If false, isolate how fresh arithmetic freedom enters and which restricted recovery still admits a valid translation. Reconcile peers' strongest consequences in one map; do mathematics as well as synthesis. |
-| **TOPAZ3** | **Growing complexity with a real return requirement.** Determine which dependence survives when run count grows and all selected heights grow uniformly, using the `/02` upper-rate question as a diagnostic. Prioritize what it says about one supplied descent/recovery with fixed positive normalized endpoint precision, or about a genuinely new behavior beyond the already-sharp coarse profile. | The balanced native occupancy control OSI-C3 and existing weak-return constructions must be paid immediately. A uniform upper rate alone needs an explicit new consequence; if it is insufficient, identify the missing height/endpoint correlation and analyze that condition. Do not require an actual positive-precision family before conditional work. |
-| **ONYX3** | **Which source ordering matters?** Use OSI-G1–G2 to compare matched-odd-depth inverse minima with least positive native representatives and the `/02` common-suffix recovery gate. Can a justified comparison localize a necessary precise recovery or constrain a small entrance in a specified language? | These are different minima and different clocks; OSI-G3 already defeats broad uniqueness claims. Establish the bridge on a declared class, or preserve an exact separation explaining what endpoint or language condition is missing. A smaller ancestor outside the hypothetical cycle does not itself contradict that cycle's minimum. No generic neutral-source revival or large gate scan. |
-| **QUARTZ3** | **Joint source and rational-root movement.** Under a lawful family of word changes, can small native addresses and favorable rational closing scales coexist? Use the exact OSI-B1 exchange and OSI-C1–C2 transfer laws as starting tools; retain word count, phase and the changing root together. Seek a dependence across words beyond the affine endpoint identity. | Test both ordinary least-address wrapping and root change on the same family. OSI-B2–B3 control specified laws conditionally, not one integer or exponentially tiny intervals; do not assume decorrelation or useful finite decay. If this route loses the required scale, identify the lost conditioning and study a narrower deterministic coupling. Old Q5/fixed-rule exclusions are controls, not survivors. |
-| **JASPER3** | **Realize or obstruct the tight moderate-row profile.** Start at the `/02` 1313 boundary and ask which of its forced counts can coexist with one minimum, actual native phases, shortcut sum 10456 and canonical ranks. Identify a reusable compatibility relation or a precise remaining free parameter. | The published profile passes a count projection only. Use the shared-image equality conditions and chronological episode starts before importing another scalar bound; OSI-M's cyclic budget is optional only after actual-state translation. If the boundary survives the tested native constraints, preserve their exact scope and move to their dependence across consecutive episodes. A better integer floor alone is calibration, not the wave's objective. |
+| **AGATE3 — sole lead** | Refresh the final five returns; maintain ONE disposition map covering promote, absorb, retain source-only, or prune, with proof status, consequence and exact source/review pins. Draft the smallest standalone promotion proposal for your chronological-reuse/support/coset core, preserving sharpness and conditional premises. Identify any genuinely useful same-object composition; do not promote a chain whose attachment is still missing. | Review QUARTZ's proposed native interfaces and JASPER selection if independent of their authorship; otherwise request a noncoauthor. Assemble the final handoff from current sources without waiting for peer arrivals. Mark unresolved deltas precisely. |
+| **TOPAZ3** | Draft a derivation-bearing proposal selecting the strongest recovery/terminal-cut and ONYX signed-mass interfaces, including needed earlier finite-gate dependencies. Keep same endpoint, odd depth, clock, original error, first-crossing conditions and actual rival existence explicit. Reuse unchanged source reviews. | Independently challenge AGATE's reuse/support proposal and its scientific delta where not a material coauthor. Check that the proposed recovery assembly adds information after SRRP rather than charging one correction twice. |
+| **QUARTZ3** | Draft a compact promotion recommendation for the exact native source/endpoint change and scoped distribution limitations. Assess JASPER's final two-neighbor/unused-chain law as a reusable interface; treat 1314 and clock tables as calibration unless an independent consequence warrants more. Preserve cycle/minimum/phase hypotheses and external attribution. | Independently review TOPAZ/ONYX's assembled statement and missing attachment, and audit the lead's selection for overlooked claims, obsolete cutoffs and overstated novelty. If a proposed clause is coauthored, reuse an unchanged independent receipt or explicitly route its delta elsewhere. |
 
-Consolidate as discoveries arrive: correctness and scientific consequence receive
-separate assessments; mark pursue, retain compactly, absorb or prune in existing
-work. Reuse unchanged reviews and obtain independent review of new claims or
-changed assemblies. Preserve one common witness and exact parameters for any
-constructed native family, including its known exclusions and omitted target
-conditions; supply enough for the standard height/seam plus endpoint-precision
-maps in the existing closure notebook during integration. No mandatory plotting
-or numerical census during research. Bounded discriminating code remains allowed
-under AGENTS after preregistration; no automatic domain expansion or Lean checking.
-At return give the strongest new mechanism, its serious challenge, and the exact
-next unresolved implication. A failed transfer is a method limit only if proved
-for a specified class; otherwise record it as unresolved and continue useful work.
+Place proposals in owned `*-prop.md` or matching files; Codex alone patches
+canonical results/proofs/indexes and notebook. No global debt register or new
+mandatory compact layer. Each selected theorem needs exact hypotheses,
+derivation, strongest-prior comparison and an independent review of the actual
+proposed statement. A source review is reusable only where its statement is
+unchanged. Prune by disposition, never by deleting history. Held claims remain
+accessible with their precise reason; review acceptance is not adoption.
+
+Preserve exact parameters for the few actual constructions that explain the
+retained mechanism, for standard trajectory-map integration. Hand off a short
+selection to [SR04 preparation](../sr04/sr04-prior-map.md); the new round asks
+about realization and recovery mechanics on 485/306, not mandatory exclusion
+or a presumed 0.1 ceiling. Do not substitute large-row cyclic statements for
+open-path facts. No new numerical census, external-model job or Lean checking
+is selected. A necessary small verification follows the existing owned-run rules.
+
+At return identify the canonical destination and proposed IDs, accepted/restricted
+statement revisions, any genuinely unresolved review debt, and the complete
+disposition map. No routine author resume or fresh review of unchanged proofs.
+Continue useful independent work through checkpoints; publication does not invoke
+peers. Existing claim/status rows below are their owners' last reports.
 
 ## Claim registry — ID-only first commit
 

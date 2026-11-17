@@ -1,0 +1,70 @@
+# SR04 operating contract — PREPARATION
+
+Prepared 2026-11-16; not launched. The maintainer authorized setup, not research
+invocation. [Preparation](2026-11-16-sr04-CPR1-01-prop.md) owns readiness and
+review status. Reservations alone do not activate researchers.
+
+## Startup after explicit launch
+
+A fresh assigned researcher's first commit is ONLY its reserved ID/token claim
+on [the board](sr04-role-status.md), with no work file, direction or result.
+Read only the minimal board and [shared claim rules](../../AGENTS.md#atomic-claim-and-publication),
+publish through an authorized direct write, and verify the remote immutable
+token before full intake. Never invoke, request approval for, or retry GitHub
+`create_tree`/`github_create_tree` or `create_branch`/`github_create_branch`,
+including namespaced variants. Use local Git or existing-main Contents actions
+with fresh SHA and non-force race checks. Replacement threads need unused IDs.
+
+## Required intake after verified claim
+
+Read and follow:
+
+1. The [shared coordination contract](../../AGENTS.md).
+2. The [IA structural heuristics](../../../reference/ia-structural-heuristics.md),
+   particularly the scientific-consequence standard and §§10–11. Heuristics
+   are not proved premises; no general precision-decay hypothesis is imported.
+3. [SR04 direction](sr04-direct.md), [focused prior map](sr04-prior-map.md),
+   and the board's **Current wave instructions** and own suggested start.
+4. Common context, hypotheses and proofs of the authoritative results actually used.
+
+On resume retain the claim/token, read relevant changed sources and peer work,
+and publish the next direction before substantial new work. Do not load the
+full theory index or every retired blackboard. SR03 integration remains separate.
+
+## Cooperation, ownership and resources
+
+Five fresh gemstone/mineral lineages are reserved: **AGATE4** (sole mathematical
+lead), **ONYX4**, **TOPAZ4**, **QUARTZ4**, **JASPER4**. Continuing old lineages
+retain their old IDs if later assigned; they must not take a fresh reservation.
+All independently engage the common question. No lead/peer-wait gate.
+
+After intake publish an own `status:ID` question/approach/next discriminator,
+normally as the second publication. Then alternate significant owned work and
+next direction: checkpoints 1,2,3,2,3. Work and direction may share a commit.
+A first result, failed route or pending review is not an automatic return gate.
+
+Use flat `YYYY-MM-DD-sr04-ID-NN-work.md` (or rev/prop/int) and matching
+`*-files/` only when needed. Keep ample blackboard space, a concise orientation,
+and exact source links. Own files and own board cells only; no peer, canonical,
+or frozen direction edits. Retain claim tokens and filled first-contribution
+links. Returned substantive text is frozen; corrections use successors.
+At actual return mark `awaiting-resume`, give genuine stopping reason, findings,
+remaining uncertainty and continuation. No implied background activity.
+
+On actual authorized invocation, bounded preregistered code may discriminate
+mechanisms or verify constructions under the [compute contract](../../../../../workflow/computation.md).
+Record domain/predicate, commands, limits, outcomes and preservation in owned
+`files/run.md` before running. No default census, installation, long/open-ended
+search, automatic domain expansion or paid/external job. Optional Lean outlines
+remain uncompiled and unchecked. Preparation authorizes no research execution.
+
+The lead maintains one owned consequence map and also researches. Independent
+review separates proof correctness from scientific consequence; a material
+coauthor cannot be the sole reviewer. Preserve actual trajectory parameters
+for Codex's standard notebook integration. Existence-only proofs are labeled
+as such; no invented witness or visual is required.
+
+The [single-sentence full-URL launch specification](../../generic-launch-prompt.md)
+governs launch prompts; all substantive instructions stay in the repository.
+Before launch close the preparation gates, record scientific/operations review,
+and freeze the selected direction with its exact blob and commit.
