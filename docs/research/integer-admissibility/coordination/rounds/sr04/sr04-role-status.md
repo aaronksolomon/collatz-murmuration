@@ -19,11 +19,11 @@ precision conventions. No work begins from this draft; launch will activate it.
 
 | Agent | Initial question | Useful discriminator |
 |---|---|---|
-| **AGATE4 — sole mathematical lead** | What explanatory dependence survives across the competing admission and recovery accounts? Develop an independent mathematical route as well as the consequence map. | Identify a prediction not already encoded in the endpoint identity; challenge it on a joined actual object. Retain a serious alternative. |
-| **ONYX4** | Can comparatively small entrances realize the complete near-critical row, constructively or by a rigorous existence argument? | Challenge the suspected entrance-scale barrier; preserve all 485 steps, 306 odd inputs, survival and exact quality. A valid counterexample is a success. |
-| **TOPAZ4** | How do lawful changes in mountain/valley structure change native admission and root proximity together? | Compare controlled families with one declared change; separate known fixed-grammar behavior from a new dependence. Shapes need not be mountains. |
-| **QUARTZ4** | Which information in modular admission actually controls ordinary entrance magnitude under the return condition? | Prove a deterministic transfer, an exact separation, or a valid mapping/counting existence theorem. Do not assume address/root independence or uniformity. |
-| **JASPER4** | What makes low-state descent capable or incapable of the required recovery? | Keep the same low state, prefix attachment, remaining counts and endpoint; explain a family or a new relation, rather than extend a recovery census. Broader mathematical approaches are welcome. |
+| **AGATE4 — sole mathematical lead** | What explanatory dependence survives across ordinary-scale native existence and low-state correction/recovery? Develop an independent mathematical route as well as the consequence map. | Identify a prediction not already encoded in the endpoint identity; challenge it on a joined actual object. Keep the automatic-quality existence branch and a serious alternative visible. |
+| **ONYX4** | Can comparatively small entrances realize the complete near-critical row, especially where descending-endpoint quality is automatic? | Distinguish the unconditional descending criterion from the certificate-dependent automatic-quality interval. Construct or prove existence for the same native 485/306 path; apply the exact quality test where it is not automatic. A valid counterexample is a success. |
+| **TOPAZ4** | How do lawful changes in mountain/valley structure change native admission and root proximity together? | Declare the fixed signature, cut, endpoint or phase before comparing shapes, and track the changed actual entrance. A fixed entrance determines its word. Separate known fixed-grammar behavior from a new dependence; shapes need not be mountains. |
+| **QUARTZ4** | Which information in modular admission controls ordinary entrance magnitude at the required return-conditioned interval scale? | Identify a deterministic transfer, arithmetic bias, exact separation or positive counting bound at that resolution. Pay the actual return conditioning and attachment; the finite canonical-cut representation is available, not compulsory. Do not assume address/root independence or uniformity. |
+| **JASPER4** | What makes low-state descent capable or incapable of the required recovery on an open 485/306 path? | Keep the same low state, prefix attachment, remaining counts and endpoint. Use finite recovery guards; cycle-minimum and phase-specific inventory laws need a proved transfer. Explain a family or a new relation. Broader mathematical approaches are welcome. |
 
 The starts avoid immediate overlap, not restrict methods. All researchers may
 pursue construction, existence, explanation and adverse outcomes. After eventual
@@ -49,3 +49,4 @@ substantial work; alternate significant work and next direction throughout.
 | <!-- status:TOPAZ4 --> TOPAZ4 | reserved | pending | pending | not invoked | — | pending |
 | <!-- status:QUARTZ4 --> QUARTZ4 | reserved | pending | pending | not invoked | — | pending |
 | <!-- status:JASPER4 --> JASPER4 | reserved | pending | pending | not invoked | — | pending |
+
