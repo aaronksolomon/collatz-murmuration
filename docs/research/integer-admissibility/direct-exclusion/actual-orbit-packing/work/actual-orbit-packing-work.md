@@ -1143,3 +1143,38 @@ One operational manifest: working_data/sr-locked-rows/manifest.md. Run-01's
 summary-serialization failure and complete first-row evidence are preserved;
 repaired run-02 completed in0.723seconds with unchanged mathematics. Full
 logs are local-only; theorem certificates/checker are portable through Git.
+
+## Entry 38 — SR03 selected mechanics integrated; SR04 handoff (2026-11-18)
+
+The maintainer authorized integration after the five wave-3 returns and selected
+AGATE/TOPAZ/QUARTZ consolidation pass. The [adoption and full disposition](../../../coordination/rounds/sr03/2026-11-18-sr03-CPR1-10-int.md)
+records exact proposals, independent actual-text reviews and canonical selections.
+Actual result objects now preserve SR03-RU1/RU2 chronological divisor reuse,
+SR03-REC1–REC3 recovery/canonical-cut interfaces, SR03-EDIT1 signed native merger
+mass, SRNC-R1/R2 signed exchange/conditional law, and cycle-only SRNC-R3/R4
+neighbor/unused-start capacity. Their proofs, limits and theory-index links are
+integrated; unselected earlier families remain accessible under explicit
+source-only dispositions. No generic rival, actual coset cover, forced reuse
+frequency, new row exclusion or precise-return existence is inferred.
+
+Independent integration review restored the fixed length-L partition (only final
+block truncated) required for the global harmonic reused-support bound. It also
+made REC3's detuning premises and positive-time context explicit. Frozen source
+proposals/reviews are preserved with append-only corrections. The two B1 blocks
+each have five odd inputs; the earlier review's four-input wording was a typo.
+
+Two fixed native sharpness controls were reproduced with exact checks and added
+to the closure notebook through existing Bokeh height/precision helpers. Their
+paid descents explain why they do not settle first-crossing or precise-return
+questions. Existing outputs and unrelated draft work were preserved.
+The [SR04 evidence handoff](../../../coordination/rounds/sr04/2026-11-18-sr04-CPR1-02-int.md)
+publishes selected previously verified 485 controls and the finite recovery
+checker/receipt. Eight saved controls were freshly replayed; the large finite
+certificate was not rerun and is not newly promoted as a theorem-level result.
+
+SR03 is closed at this selection, with no further researcher resume required.
+SR04 remains preparation: discovery of integer realization/recovery mechanics,
+with Q_end>0.1 only a concrete adversary admitting either an explicit witness
+or a rigorous existence proof. GSRD1's finite-scale refinements were independently
+accepted and its prior map now uses adopted objects. No new research execution,
+external-model dispatch or SR04 launch occurred.

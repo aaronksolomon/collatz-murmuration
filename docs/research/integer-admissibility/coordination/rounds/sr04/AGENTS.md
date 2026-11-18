@@ -1,8 +1,9 @@
 # SR04 operating contract — PREPARATION
 
 Prepared 2026-11-16; not launched. The maintainer authorized setup, not research
-invocation. [Preparation](2026-11-16-sr04-CPR1-01-prop.md) owns readiness and
-review status. Reservations alone do not activate researchers.
+invocation. [Preparation](2026-11-16-sr04-CPR1-01-prop.md) and the
+[2026-11-18 source/evidence handoff](2026-11-18-sr04-CPR1-02-int.md) own
+readiness and review status. Reservations alone do not activate researchers.
 
 ## Startup after explicit launch
 

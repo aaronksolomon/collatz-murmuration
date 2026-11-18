@@ -3,6 +3,8 @@
 [Contract / intake](AGENTS.md) · [Direction](sr04-direct.md) ·
 [Source map](sr04-prior-map.md) · [Preparation](2026-11-16-sr04-CPR1-01-prop.md).
 Reservations only; not launched or invoked. Five new lineages are proposed.
+[2026-11-18 source/evidence readiness](2026-11-18-sr04-CPR1-02-int.md):
+SR03 core integrated and portable evidence published; explicit launch remains pending.
 
 ## Current wave instructions
 

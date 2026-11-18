@@ -1,7 +1,7 @@
 # SR04 — Mechanics of integer realization and return
 
 Status: **PREPARATION — not launched**, 2026-11-16.
-[Operating contract and required intake](AGENTS.md) · [Source selection](sr04-prior-map.md).
+[2026-11-18 evidence handoff](2026-11-18-sr04-CPR1-02-int.md) · [Operating contract and required intake](AGENTS.md) · [Source selection](sr04-prior-map.md).
 
 ## Discovery question
 
@@ -118,13 +118,14 @@ In this branch the missing implication is native fixed-signature realization
 with a descending endpoint at the stated scale. Exceptional root alignment is
 not an additional requirement.
 
-### Conditional refinement from the reported recovery certificate
+### Finite refinement from the published recovery certificate
 
 The [preparation record](2026-11-16-sr04-CPR1-01-prop.md) reports a finite
 certificate giving, for target paths with
 $B=78533882356<x$, the bound $y<(1023/1024)x$.
-Its portable evidence is still subject to the source map's publication/review
-gate. **The following refinement remains conditional on that certificate.**
+Its prior independent replay receipt, checker and exact scope are now published
+in [the evidence handoff](2026-11-18-sr04-CPR1-02-int.md). **The following
+refinement uses that finite computer-assisted fact, not a general recovery law.**
 Combining it with affine positivity gives
 
 ```math

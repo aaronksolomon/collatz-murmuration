@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "scope": "485/306, all486states>2; finite verified recovery envelope",
+  "source_sha256": {
+    "phase-A.csv": "61d21bbc1c227819a66fff2980764ab94ae55e02e9875aa9a9717caf312483b7",
+    "phase-B.csv": "e1a9a9cf5e592f643509624248157ef8746f9930bec71b343ee4ba6590f729c3"
+  },
+  "phases": [
+    {
+      "phase": "A",
+      "cap_exclusive": 191069,
+      "relative_denominator": 2048,
+      "height_threshold": 110,
+      "seeds": 95533,
+      "transitions": 7556115,
+      "maximum": {
+        "seed": 159487,
+        "steps": 118,
+        "end": 2,
+        "peak": 8601188876,
+        "peak_step": 35,
+        "peak_odds": 32,
+        "odds": 64,
+        "alive_last": 117
+      },
+      "longest": {
+        "seed": 156159,
+        "steps": 240,
+        "end": 2,
+        "peak": 20581856,
+        "peak_step": 115,
+        "peak_odds": 77,
+        "odds": 141,
+        "alive_last": 239
+      },
+      "start_cap": 8605390726,
+      "start_cap_bits": 33.00259355301119,
+      "large_start_class_excluded": true,
+      "earliest_possible_low_visit": 246
+    },
+    {
+      "phase": "B",
+      "cap_exclusive": 2256663,
+      "relative_denominator": 1024,
+      "height_threshold": 100,
+      "seeds": 1128330,
+      "transitions": 108543485,
+      "maximum": {
+        "seed": 1988859,
+        "steps": 269,
+        "end": 2,
+        "peak": 78457189112,
+        "peak_step": 83,
+        "peak_odds": 62,
+        "odds": 157,
+        "alive_last": 268
+      },
+      "longest": {
+        "seed": 1723519,
+        "steps": 348,
+        "end": 2,
+        "peak": 23285935970,
+        "peak_step": 121,
+        "peak_odds": 85,
+        "odds": 207,
+        "alive_last": 347
+      },
+      "start_cap": 78533882356,
+      "start_cap_bits": 36.19259616798295,
+      "large_start_class_excluded": true,
+      "earliest_possible_low_visit": 138
+    }
+  ]
+}

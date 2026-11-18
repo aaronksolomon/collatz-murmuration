@@ -1,50 +1,24 @@
-# SR03 role/status board — OPERATIONAL
+# SR03 role/status board — CLOSED
 
 [Contract / required intake](AGENTS.md) · [Direction](sr03-direct.md) ·
 [Prior map](sr03-prior-map.md) · [Preparation](2026-11-12-sr03-CPR1-01-prop.md).
-Launch authorized by the maintainer, 2026-11-13; final integration wave ready
-for the selected resumes below. Existing claims and returned status reports below remain unchanged until
-their owners resume.
+Launched 2026-11-13; selected integration completed 2026-11-18.
 
 ## Current wave instructions
 
-**2026-11-16 17:45:41 -0800 (America/Los_Angeles) — integration, pruning and final handoff; ready for selected resumes.**
+**2026-11-18 12:37:33 -0800 (America/Los_Angeles) — integration complete; no resumes requested.**
 
-Resume **AGATE3, TOPAZ3 and QUARTZ3** with existing IDs/tokens; open the next
-owned contribution, preserving returned `/03` files. ONYX3 and JASPER3 need
-no routine resume: use their final source/review receipts. This wave prepares
-canonical integration of all five wave-3 returns, including indispensable
-held `/01`–`/02` dependencies. Do not reopen broad research or optimize another
-scalar bound. The frozen discovery direction and ownership contract continue.
-The [setup/disposition record](2026-11-16-sr03-CPR1-09-int.md) owns the baseline.
+The [canonical adoption and full disposition](2026-11-18-sr03-CPR1-10-int.md)
+closes this round at its selected core. Actual result files and the theory index
+now contain RU1/RU2, REC1–REC3, EDIT1 and SRNC-R1–R4. Independent checks of all
+three promotion assemblies are complete, including the corrected fixed length-L
+partition in AGATE's harmonic support bound. Earlier dictionary/QH, optional
+coset, reversal and repair extensions retain explicit source-only dispositions.
 
-| Agent | Concrete integration task | Independent challenge / return |
-|---|---|---|
-| **AGATE3 — sole lead** | Refresh the final five returns; maintain ONE disposition map covering promote, absorb, retain source-only, or prune, with proof status, consequence and exact source/review pins. Draft the smallest standalone promotion proposal for your chronological-reuse/support/coset core, preserving sharpness and conditional premises. Identify any genuinely useful same-object composition; do not promote a chain whose attachment is still missing. | Review QUARTZ's proposed native interfaces and JASPER selection if independent of their authorship; otherwise request a noncoauthor. Assemble the final handoff from current sources without waiting for peer arrivals. Mark unresolved deltas precisely. |
-| **TOPAZ3** | Draft a derivation-bearing proposal selecting the strongest recovery/terminal-cut and ONYX signed-mass interfaces, including needed earlier finite-gate dependencies. Keep same endpoint, odd depth, clock, original error, first-crossing conditions and actual rival existence explicit. Reuse unchanged source reviews. | Independently challenge AGATE's reuse/support proposal and its scientific delta where not a material coauthor. Check that the proposed recovery assembly adds information after SRRP rather than charging one correction twice. |
-| **QUARTZ3** | Draft a compact promotion recommendation for the exact native source/endpoint change and scoped distribution limitations. Assess JASPER's final two-neighbor/unused-chain law as a reusable interface; treat 1314 and clock tables as calibration unless an independent consequence warrants more. Preserve cycle/minimum/phase hypotheses and external attribution. | Independently review TOPAZ/ONYX's assembled statement and missing attachment, and audit the lead's selection for overlooked claims, obsolete cutoffs and overstated novelty. If a proposed clause is coauthored, reuse an unchanged independent receipt or explicitly route its delta elsewhere. |
-
-Place proposals in owned `*-prop.md` or matching files; Codex alone patches
-canonical results/proofs/indexes and notebook. No global debt register or new
-mandatory compact layer. Each selected theorem needs exact hypotheses,
-derivation, strongest-prior comparison and an independent review of the actual
-proposed statement. A source review is reusable only where its statement is
-unchanged. Prune by disposition, never by deleting history. Held claims remain
-accessible with their precise reason; review acceptance is not adoption.
-
-Preserve exact parameters for the few actual constructions that explain the
-retained mechanism, for standard trajectory-map integration. Hand off a short
-selection to [SR04 preparation](../sr04/sr04-prior-map.md); the new round asks
-about realization and recovery mechanics on 485/306, not mandatory exclusion
-or a presumed 0.1 ceiling. Do not substitute large-row cyclic statements for
-open-path facts. No new numerical census, external-model job or Lean checking
-is selected. A necessary small verification follows the existing owned-run rules.
-
-At return identify the canonical destination and proposed IDs, accepted/restricted
-statement revisions, any genuinely unresolved review debt, and the complete
-disposition map. No routine author resume or fresh review of unchanged proofs.
-Continue useful independent work through checkpoints; publication does not invoke
-peers. Existing claim/status rows below are their owners' last reports.
+No further researcher work or review is requested. Preserve returned work and
+claims. Rows below are historical owner reports, not active assignments.
+[SR04](../sr04/AGENTS.md) remains preparation, not launched; its own intake
+contains the adopted source selection and portable experiment evidence.
 
 ## Claim registry — ID-only first commit
 

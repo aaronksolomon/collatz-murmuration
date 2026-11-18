@@ -11584,3 +11584,21 @@ semantic review; no local Lean build or novelty claim is asserted.
 Brox's selected finiteness theorem is reused through existing
 [NDC-R10](integer-admissibility/shared-research/negative-determinant-cycles/results/negative-determinant-cycles-results.md#ndc-r10-descent-compressed-exact-closure),
 without importing the companion's separate explicit bound.
+
+### 2026-11-18 SR03 native mechanics integration
+
+Selected reviewed wave-3 interfaces; no new cycle exclusion or generic
+precise-return existence claim. Conditional attachments retain their hypotheses.
+
+- **[SR03-RU1](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR03-native-reuse-results.md#sr03-ru1)** — *Proved.* Finite chronological valuation reuse, actual first-crossing innovation and a separate cycle consumer.
+- **[SR03-RU2](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR03-native-reuse-results.md#sr03-ru2)** — *Proved.* Sharp unrestricted excess-division cost and harmonic refinement under bounded reused prime support; fixed length-L blocks.
+- **[SR03-REC1](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR03-native-recovery-results.md#sr03-rec1)** — *Proved.* Finite chronological endpoint/product correction envelope and measured-minimum refinement.
+- **[SR03-REC2](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR03-native-recovery-results.md#sr03-rec2)** — *Proved.* Canonical high terminal cut, lift 1–5, actual prefix address and guarded localization; no finite suffix enumeration.
+- **[SR03-REC3](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR03-native-recovery-results.md#sr03-rec3)** — *Proved conditional.* One shared middle for an actual odd-root rival, controlled signed mass and extra terminal-height gate.
+- **[SR03-EDIT1](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR03-native-edit-results.md#sr03-edit1)** — *Proved.* Native signed-pair factor-four floor, initial-clock extension and finite same-suffix recovery gate.
+- **[SRNC-R1](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR03-native-compatibility-results.md#srnc-r1)** — *Proved.* Signed B1 native input/output valuations and same-cut noncoalescence; common-phase span corollary.
+- **[SRNC-R2](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR03-native-compatibility-results.md#srnc-r2)** — *Proved conditional.* Record-fixed root-interval character bound with explicit resampling boundary payment.
+- **[SRNC-R3](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR03-native-episode-results.md#srnc-r3)** — *Proved.* Two-neighbor capacity and predecessor-defect identity on one least positive cycle.
+- **[SRNC-R4](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR03-native-episode-results.md#srnc-r4)** — *Proved conditional.* Selected upper-113 returns force two off-cycle starts into the same low-band capacity pool.
+
+[Adoption and complete disposition](integer-admissibility/coordination/rounds/sr03/2026-11-18-sr03-CPR1-10-int.md).
