@@ -65,3 +65,45 @@ numerator independently. Receipt: independent-verification.json;
 semantic disposition: independent-review.md. No recovery-envelope census
 was rerun or needed by this witness.
 
+## R2: fixed arithmetic and supplied-path mechanism checks
+
+Preregistered after R1 and before execution. This is saved-evidence validation
+and finite theorem-hypothesis arithmetic, not a new seed search.
+Question: check the determinant-one endpoint-gap / closest-window corollary,
+the exact coefficient-gap inequality, and two missing-hypothesis controls.
+Also independently replay the supplied AGATE4 first-descent witness; this
+replaces the contemplated first-descent search.
+
+Inputs fixed: ONYX4 start 23*2^94-1 at485; AGATE4
+start 417*2^63-1 at485 (work blob 9dfbee1472904c646717dc2d819354d2dfcf63d2);
+smaller controls x75,n5,u3,p3,q2 and x13,n4,u2,p1,q1.
+At most 979 native steps plus exact integer powers and comparisons; 10seconds;
+Python standard library. No seed enumeration, randomness, installation or
+resource expansion. Output: mechanism-verification.json.
+Command from repository root:
+
+    python -u docs/research/integer-admissibility/coordination/rounds/sr04/2026-11-18-sr04-ONYX4-01-files/mechanism_verify.py
+
+Favored: exact row inequality positive, both supplied targets obey gap and
+unique-window minimum, controls demonstrate necessity of stated guards.
+Adverse/invalid: preserve failure and pause only the affected lemma.
+The general theorem is analytic and independently reviewed; these fixture
+checks do not prove it over the full population.
+
+### R2 outcome
+
+PASS. The coefficient-gap integer margin is positive; both target paths obey
+the endpoint dichotomy, coincide in first numerical/coefficient descent, and
+have unique closest return at485. The two adverse controls fail exactly the
+omitted hypothesis. AGATE4's endpoint and first-descent claim were reproduced.
+
+Implementation accounting deviation: the script replayed the ONYX4 fixture
+once more to compute the minimum odd source, so it executed 1,464 native steps
+rather than the preregistered 979. This added no entrance, parameter or search;
+the original code and receipt are preserved, and no repeat run was launched.
+Actual runtime was below one second. Artifact: mechanism-verification.json,
+with code SHA-256 and all exact predicates. The analytic result remains
+independently reviewed; finite fixture success is not used as its proof.
+
+
+
