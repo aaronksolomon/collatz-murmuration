@@ -9,7 +9,7 @@ SR03 core integrated and portable evidence published; explicit launch remains pe
 
 ## Current wave instructions
 
-**2026-11-18 18:59:29 -0800 (America/Los_Angeles) — proposed wave 1; inactive.**
+**2026-11-18 19:04:41 -0800 (America/Los_Angeles) — proposed wave 1; inactive.**
 
 Discover how integer admission, shape and recovery jointly determine realized
 return on 485/306. Treat the 0.1 hypothesis as an adversary, never an assumption
@@ -26,6 +26,12 @@ claim, return-conditioned occupancy from raw address counts, and a correct bound
 from one with force at 485. Preserve a serious alternative through the leading
 account's first actual challenge. Use existing work/map/board fields; this adds
 no reporting layer, approval gate or wait for the lead.
+
+Include relevant [recent rStation developments](2026-11-18-sr04-CPR1-04-work.md)
+in discovery; the linked note offers initial coverage angles for all five agents.
+Use existing direction checkpoints and the lead map to avoid duplicate surveys.
+Read selected full texts and verify their finite transfer before theorem uptake;
+metadata, venue acceptance and asymptotic analogies are not imported premises.
 
 ## Suggested starts — fluid, one common discovery question
 

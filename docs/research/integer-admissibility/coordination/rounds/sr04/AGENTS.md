@@ -26,7 +26,10 @@ Read and follow:
    are not proved premises; no general precision-decay hypothesis is imported.
 3. [SR04 direction](sr04-direct.md), [focused prior map](sr04-prior-map.md),
    and the board's **Current wave instructions** and own suggested start.
-4. Common context, hypotheses and proofs of the authoritative results actually used.
+4. The [recent rStation discovery leads](2026-11-18-sr04-CPR1-04-work.md):
+   check recent papers/revisions and select relevant full texts within your approach;
+   no all-paper intake requirement. Follow its source/verification rules.
+5. Common context, hypotheses and proofs of the authoritative results actually used.
 
 On resume retain the claim/token, read relevant changed sources and peer work,
 and publish the next direction before substantial new work. Do not load the

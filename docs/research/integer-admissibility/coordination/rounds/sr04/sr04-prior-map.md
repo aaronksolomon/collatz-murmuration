@@ -91,3 +91,11 @@ The direction separates the unconditional descending-endpoint implication
 from the certificate-dependent scale partition. The certificate implies $x>B=78533882356\Rightarrow y<(1023/1024)x$; its analytic use
 must keep that precise population and strict inequality, rather than a
 universal peak bound or a cycle-minimum restriction.
+
+## Live literature discovery
+
+[Recent rStation leads and access](2026-11-18-sr04-CPR1-04-work.md) identify
+papers 163–172/v1 and suggested coverage angles. Refresh relevant versions at
+intake. These are unreviewed discovery leads, not additions to the adopted prior
+set; exact theorem/proof, finite applicability and independent uptake review are
+required before relying on them. Record coverage in existing owned work/lead map.
