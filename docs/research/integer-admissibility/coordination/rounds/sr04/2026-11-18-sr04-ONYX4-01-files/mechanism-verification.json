@@ -1,0 +1,99 @@
+{
+  "status": "PASS",
+  "scope": "Fixed integer arithmetic and four supplied paths; no search; general proof separate",
+  "script_sha256": "0c207b5f95da3f0421991ee0260e7869d9e0cec88707265d8b21dbd6a30db123",
+  "row_checks": {
+    "lower_neighbor": true,
+    "upper_row": true,
+    "determinant_one": true,
+    "q_le_u": true,
+    "strict_coefficient_gap": true
+  },
+  "row_gap_integer_margin": "106748538078084220200824133475675826556043930684944649825631520618514087713767983280461728414965752017887701770780496325476638622644980178057161",
+  "correction_bound_checks": {
+    "m_gt_2p96": true,
+    "D_gt_2p475": true,
+    "3m_minus_u_gt_2p97": true
+  },
+  "targets": [
+    {
+      "label": "ONYX4",
+      "start": "455561934457019941162877714431",
+      "end": "455096479164449038872094717496",
+      "error": "465455292570902290782996935",
+      "checks": {
+        "full_signature": true,
+        "survival": true,
+        "descending": true,
+        "strict_quality": true,
+        "endpoint_gap_classification": true,
+        "expanding_state_gap": true,
+        "unique_window_minimum": true,
+        "first_descent_equals_coefficient_hit": true
+      },
+      "first_descent": 479,
+      "proper_states_below_endpoint": [
+        479,
+        480,
+        481,
+        482,
+        483,
+        484
+      ],
+      "closest_in_window": 485,
+      "odd_sources": 306,
+      "word_sha256": "a32ca6b20810466aa7dc65993cb0493268aadf8bc0ae87a515f48b5f8e287e8c"
+    },
+    {
+      "label": "AGATE4 W1",
+      "start": "3846146139368441511935",
+      "end": "3842216467152293957969",
+      "error": "3929672216147553966",
+      "checks": {
+        "full_signature": true,
+        "survival": true,
+        "descending": true,
+        "strict_quality": true,
+        "endpoint_gap_classification": true,
+        "expanding_state_gap": true,
+        "unique_window_minimum": true,
+        "first_descent_equals_coefficient_hit": true
+      },
+      "first_descent": 485,
+      "proper_states_below_endpoint": [],
+      "closest_in_window": 485,
+      "odd_sources": 306,
+      "word_sha256": "dbe8d60af37e882d8aaa80f1fa445dfa7ea4bdeb484bc1f70629d509dcf3683f"
+    }
+  ],
+  "controls": {
+    "gap_guard_is_needed": {
+      "states": [
+        75,
+        113,
+        170,
+        85,
+        128,
+        64
+      ],
+      "odd_sources": 3,
+      "unit_determinant": 1,
+      "error_at3": 10,
+      "error_at5": 11,
+      "earlier_is_closer": true,
+      "gap_condition_fails": true
+    },
+    "unit_determinant_is_needed": {
+      "states": [
+        13,
+        20,
+        10,
+        5,
+        8
+      ],
+      "odd_sources": 2,
+      "determinant": 2,
+      "intermediate_state_between_endpoints": true
+    }
+  }
+}
