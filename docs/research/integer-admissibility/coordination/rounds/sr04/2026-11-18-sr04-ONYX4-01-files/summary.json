@@ -1,0 +1,26 @@
+{
+  "status": "target_found",
+  "attempts": 1054,
+  "transitions": 511190,
+  "minimum_odds": 239,
+  "maximum_odds": 306,
+  "closest": {
+    "a": 94,
+    "q": 23,
+    "x": "455561934457019941162877714431",
+    "odds": 306
+  },
+  "elapsed_seconds": 0.10731607100024121,
+  "domain": {
+    "odd_q": [
+      1,
+      1023
+    ],
+    "a_descending": [
+      99,
+      1
+    ],
+    "scale": "D^10*x<=2^4850"
+  },
+  "exhaustive": false
+}
