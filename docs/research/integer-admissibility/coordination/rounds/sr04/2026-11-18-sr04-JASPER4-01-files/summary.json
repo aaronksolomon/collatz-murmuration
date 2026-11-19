@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "scope": "fixed saved controls and prescribed boundary family only",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "input_sha256": {
+    "data/sr-sawtooth-returns/witnesses.json": "60c0ddda27f63ab360c27fa465d0ac8e3ad464fd923a005f0c9de1026caa5636",
+    "data/sr-return-controls/witnesses.json": "455173fdc99423a76f0c166c61be8ab74ceea4080bbcc5541bd006cde8b6b45e"
+  },
+  "cases": 14,
+  "native_transitions": 2314,
+  "quotient_checks": 2328,
+  "elapsed_seconds": 0.00411425000129384,
+  "integer_63_odd_bound": true,
+  "script_sha256": "f299985183bd9b69d732a8cb163494e743102f76d0e9b7d2ab85a9e6ee349443"
+}
