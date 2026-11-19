@@ -30,7 +30,8 @@ Read and follow:
 
 On resume retain the claim/token, read relevant changed sources and peer work,
 and publish the next direction before substantial new work. Do not load the
-full theory index or every retired blackboard. SR03 integration remains separate.
+full theory index or every retired blackboard. The selected SR03 core is integrated;
+use the prior map for adopted objects and explicit source-only holds.
 
 ## Cooperation, ownership and resources
 
@@ -59,8 +60,9 @@ Record domain/predicate, commands, limits, outcomes and preservation in owned
 search, automatic domain expansion or paid/external job. Optional Lean outlines
 remain uncompiled and unchecked. Preparation authorizes no research execution.
 
-The lead maintains one owned consequence map and also researches. Independent
-review separates proof correctness from scientific consequence; a material
+The lead maintains one owned consequence map and also researches; apply the
+board's uptake distinctions there, without a separate registry or peer-wait gate.
+Independent review separates proof correctness from scientific consequence; a material
 coauthor cannot be the sole reviewer. Preserve actual trajectory parameters
 for Codex's standard notebook integration. Existence-only proofs are labeled
 as such; no invented witness or visual is required.

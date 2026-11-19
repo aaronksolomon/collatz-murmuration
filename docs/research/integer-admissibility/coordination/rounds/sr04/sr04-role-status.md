@@ -5,10 +5,11 @@
 Reservations only; not launched or invoked. Five new lineages are proposed.
 [2026-11-18 source/evidence readiness](2026-11-18-sr04-CPR1-02-int.md):
 SR03 core integrated and portable evidence published; explicit launch remains pending.
+[GSRD1 coordination disposition](2026-11-18-sr04-CPR1-03-int.md).
 
 ## Current wave instructions
 
-**2026-11-16 17:45:41 -0800 (America/Los_Angeles) — proposed wave 1; inactive.**
+**2026-11-18 18:59:29 -0800 (America/Los_Angeles) — proposed wave 1; inactive.**
 
 Discover how integer admission, shape and recovery jointly determine realized
 return on 485/306. Treat the 0.1 hypothesis as an adversary, never an assumption
@@ -16,6 +17,15 @@ or a proof quota. Both an explicit verified integer witness and a rigorous
 existence theorem for the exact target would refute it; rational controls and
 failures of proposed methods do not. Follow the direction's population and
 precision conventions. No work begins from this draft; launch will activate it.
+
+At first substantive uptake, use the lead's existing consequence map to identify
+the strongest applicable prior, the missing implication, and the new prediction
+or explanation. In particular, distinguish native existence from extra alignment,
+an actual endpoint rival from a formal edit, finite attachment from an asymptotic
+claim, return-conditioned occupancy from raw address counts, and a correct bound
+from one with force at 485. Preserve a serious alternative through the leading
+account's first actual challenge. Use existing work/map/board fields; this adds
+no reporting layer, approval gate or wait for the lead.
 
 ## Suggested starts — fluid, one common discovery question
 
