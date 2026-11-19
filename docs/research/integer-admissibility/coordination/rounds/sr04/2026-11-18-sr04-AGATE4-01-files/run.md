@@ -76,3 +76,23 @@ checks all 484 proper-prefix coefficient inequalities and the full contraction.
 verify_plateau.py`. The analytic statements and complete appended assembly
 were independently accepted in `plateau-review.md`; exact reviewed hashes are
 recorded there. The original discovery result and initial receipt are unchanged.
+
+## Fixed phase/merger validation
+
+The separately authored `verify_merger.py` replays exactly the two prescribed
+entrances (8*x-1)/3 and (8*x-1)/3-1 from the saved W1. This is fixed-object
+verification under the original validation scope, with no discovery panel,
+domain expansion, producer imports, or external computation. Command:
+`python verify_merger.py`. The `merger-verification.json` receipt reports PASS
+on 35 exact checks, including first synchronized merger at step three, both
+485/306 signatures, survival, strict quality inequalities, common endpoint,
+and common canonical-cut data. The edited entrance is also four times the
+original saved seed, giving the even-prefix completion identified in §10.
+
+`merger-review.md` independently accepts the unconditional construction and
+keeps fixed-cut isolation conditional on TOPAZ4 T4-A. The final mathematical
+assembly through §§10–11 was independently accepted at SHA-256
+`6d0b9e69b2413bb143ea7d5011182bdabd2d8c3b3aa2ed82a63da6c29ea1ecbb`;
+the appended disposition is in `plateau-review.md`. The original `result.json`
+remains byte-for-byte unchanged at SHA-256
+`377f36e33cfbb473a88e587198ca19b8f124b4ec64542198d13dc01e33949505`.
