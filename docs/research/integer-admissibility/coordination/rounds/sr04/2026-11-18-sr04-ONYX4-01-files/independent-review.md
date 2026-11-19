@@ -1,0 +1,298 @@
+# Independent review of ONYX4's native 485/306 witness
+
+Date: 2026-11-18, America/Los_Angeles.
+Reviewer: `/root/onyx4_witness_audit`, independent noncoauthor of the
+construction and producer code.
+Object: [witness.json](witness.json), SHA-256
+`262f641ec4656df39f7a30a6504af036f2aaf65cd352a46edbdf371a909dbf88`.
+Scope: the full target population in [the frozen SR04 direction](../sr04-direct.md),
+selected direction Git blob `e03941ba0186c4723d7916858ddfb6dde5c5a51a`.
+Status: **ACCEPT — exact saved-witness verification and semantic consequence.**
+Next discriminator: study general construction/occupancy mechanisms; neither
+minimum entrance nor prevalence is established by this one witness.
+
+## 1. Verified result
+
+The entrance and selected endpoint are
+
+```math
+x=23\cdot2^{94}-1
+=455561934457019941162877714431,
+```
+
+```math
+T^{485}(x)=y
+=455096479164449038872094717496,
+\qquad
+E=x-y=465455292570902290782996935>0.
+```
+
+An independent implementation of the shortcut recurrence verifies all 485
+transitions and all 486 saved states, exactly 306 odd **sources** among
+indices 0 through 484, and every state strictly above two. It reproduces the
+entire saved chronological parity word. The endpoint is even, which the
+target permits. The exact integer comparison gives
+
+```math
+465455292570902290782996935^{10}
+<
+455561934457019941162877714431^9.
+```
+
+The complete two integers and their strictly positive difference are retained
+in [independent-verification.json](independent-verification.json). Thus there
+is no rounding threshold or approximate logarithmic decision in this result.
+
+For descriptive purposes only, 100-digit Decimal arithmetic gives
+
+| Quantity | Approximate value |
+|---|---:|
+| $\log_2x$ | 98.5235619560570129 |
+| $P_{\rm end}$ | 9.93478888679498246 |
+| $Q_{\rm end}$ | 0.100836679973325035 |
+| $x^9/E^{10}$ | 1.77070872285826502 |
+| First state below the entrance | time 479 |
+| Minimum state | 89895600822607217554981672591 |
+| Minimum time | 481 |
+| Maximum state | 41158621447348127131384048557671143306071086828 |
+| Maximum time | 99 |
+
+In particular the survivor check is far from a $1,2$ boundary. The trajectory
+is eligible even though its first descent occurs before step 485. It does
+**not** supply a first-descent-at-485 counterexample.
+
+## 2. Independent arithmetic route
+
+[The verifier](independent_verify.py) imports no producer code and reads no
+producer summaries. It starts from $23\cdot2^{94}-1$ and implements an odd
+transition from the quotient/remainder decomposition $v=2q+1$ as $3q+2$;
+an even transition is $v/2$.
+
+Separately, from the regenerated odd-source positions
+$p_0<\cdots<p_{305}$, it evaluates the direct sum
+
+```math
+\rho=\sum_{t=0}^{305}3^{305-t}2^{p_t}.
+```
+
+This gives
+
+```math
+\rho=
+609617568167658327137860870463996984351207708792772810073773450725990816421534314271233195425393476748847865105188412656817321452485276717531363273.
+```
+
+The following independent identities and inequalities hold exactly:
+
+```math
+2^{485}y=3^{306}x+\rho,
+\qquad
+[-(3^{306})^{-1}\rho]_{2^{485}}=x,
+\qquad
+0<x<2^{485},
+```
+
+```math
+D=2^{485}-3^{306}>0,
+\qquad
+D^{10}x<2^{4850},
+\qquad
+0<\rho<Dx,
+\qquad
+2^{485}E<Dx.
+```
+
+The modular inverse is computed modulo $2^{485}$; it exists because
+$3^{306}$ is odd. These checks establish that the actual entrance is the
+least positive representative of the regenerated native cylinder. The
+forward replay already proves native realization; this algebraic computation
+is an additional independent consistency check, not a second obstruction.
+
+Reproduction command from the repository root:
+
+```bash
+python docs/research/integer-admissibility/coordination/rounds/sr04/2026-11-18-sr04-ONYX4-01-files/independent_verify.py
+```
+
+The receipt records 22 exact checks, all passing, and both the reviewed
+witness hash and the verifier hash. The verification is one saved trajectory,
+not a fresh search or census.
+
+## 3. Mechanism and strongest-prior comparison
+
+The native initial run has exactly 94 odd sources. For every
+$0\le j\le94$, independently checked in the replay,
+
+```math
+T^j(x)=23\cdot3^j2^{94-j}-1.
+```
+
+The state at time 94 is even. The remaining 391 native steps contain exactly
+212 odd sources. Those tail counts are established by the actual replay;
+the prefix formula alone does not imply them.
+
+The fixed root of the full word is
+
+```math
+\xi_W=\rho/D\approx5972.81457889895,
+\qquad
+\xi_W/x\approx1.3110872808\cdot10^{-26}.
+```
+
+Consequently the root-alignment contribution is only
+
+```math
+P_{\rm end}-P_0\approx1.8914991182\cdot10^{-26}
+\quad\text{bits}.
+```
+
+The attained quality comes from realizing the exact near-critical signature
+at entrance height about 98.524 bits, below the unconditional descending
+criterion's 99.348-bit scale. Its tiny root ratio does not exhibit exceptional
+root alignment. Its minimum is still approximately $0.1973290436x$, so
+the witness likewise does not require a numerically small visited state of
+the type used to obtain the published recovery envelope.
+
+The prior direction already proved that a descending native target below
+$X_0$ has the required quality. The new ingredient here is an explicit native
+target in that regime, with its actual tail attached. This is more than
+a failure of a proposed generator, a symbolic profile, or an independently
+feasible prefix/suffix pair.
+
+## 4. Correctness and scientific consequence
+
+**Proof correctness: ACCEPT.** Every hypothesis of the full SR04 target is
+verified on one actual connected integer trajectory. The exact quality
+inequality follows directly from integer arithmetic.
+
+**Scientific consequence: ACCEPT.** This single witness refutes the SR04
+hypothesis that the full native 485/306 population has no
+$Q_{\rm end}>1/10$ member. The conclusion uses no recovery certificate,
+verified convergence basin, probabilistic address assumption, asymptotic
+onset, or external theorem. It is compatible with $P_{\rm end}<10$ and the
+existing exclusion of exact cycles, because its endpoint miss is nonzero.
+
+**Limits.** The witness does not establish a smallest entrance, prevalence,
+an infinite family, the best endpoint quality, an all-time closest return,
+a first-descent-at-485 example, a counterexample on the larger 10456/6597
+row, or any failure of cycle exclusion. The construction's general tail
+count mechanism remains a research question. No surviving defect in the
+claimed single-witness refutation was found.
+
+
+## 5. Separate review of the proposed Entry 2 consequences
+
+Reviewed object: the exact two statements sent by ONYX4 to this independent
+reviewer after the witness replay. This subsection does not yet pin an assembled
+work-file revision. Both statements are **ACCEPTED as supplied**, with the
+prior/result distinction below. No numerical search was performed.
+
+### 5.1 All positive lifts of this one native cylinder
+
+Write $A=2^{485}$, $C=3^{306}$, $D=A-C$, $r=x$, $s=y$ and
+$e=r-s>0$. For each integer $k\ge0$, the same native source word sends
+
+```math
+r+kA\longmapsto s+kC,
+\qquad
+E(k)=e+kD.
+```
+
+At each proper source time $j<485$, the lifted state differs from the base
+state by $k3^{u_j}2^{485-j}$, an even integer. Thus the entire source parity
+word is unchanged; every lifted state is at least the base state, and survival
+also holds. Since $0<r<A$, these are all positive integer entrances in this
+native cylinder.
+
+The relative miss increases strictly because
+
+```math
+Dr-Ae=As-Cr=\rho>0.
+```
+
+Equivalently, for any $k_2>k_1\ge0$, the difference of relative misses
+has positive numerator $(k_2-k_1)\rho$. The endpoint remains positive and
+strictly below its entrance, so the precision is positive and decreases
+strictly to $P_0$. Meanwhile $\log_2(r+kA)$ increases strictly. Hence the
+normalized quality decreases strictly to zero.
+
+The saved witness satisfies the exact inequality
+
+```math
+1024e-r=21064285135584004598911147009>0,
+```
+
+so $P(r)<10$. For every integer $k\ge1$,
+
+```math
+Q(r+kA)<\frac{P(r)}{485}
+<\frac{10}{485}<0.021.
+```
+
+Thus **exactly the least entrance $k=0$ in this positive native cylinder
+exceeds quality $1/10$**. This is an elementary same-word lift consequence
+of the existing cylinder/affine identities, not a new general occupancy
+theorem. It explains precisely why large lifts of the very same word lose
+the quality threshold. The earlier limitation concerning an infinite family
+refers to an infinite family of high-quality counterexamples; this lift family
+is infinite, but only its first member qualifies.
+
+### 5.2 Explicit correction bound from the minimum odd source
+
+For any actual path with these counts, let $m$ be the minimum of its 306
+odd source states and put $c=306/(3m)$. Assume $c<1$. The product identity gives
+
+```math
+\frac yx=(1-g)
+\prod_{j<485,\ x_j\ \mathrm{odd}}
+\left(1+\frac1{3x_j}\right).
+```
+
+Every factor is greater than one, and
+
+```math
+\log\prod_j\left(1+\frac1{3x_j}\right)
+<\sum_j\frac1{3x_j}
+\le c
+<-\log(1-c).
+```
+
+Therefore
+
+```math
+\frac yx<\frac{1-g}{1-c}.
+```
+
+If $c<g$, this is strictly less than one, proving descent. Combining this
+bound with the exact affine identity gives
+
+```math
+\frac{\xi_W}{x}
+=\frac{y/x-(1-g)}{g}
+<
+\frac{(1-g)c}{g(1-c)}
+=
+\frac{(1-g)306}{g(3m-306)}.
+```
+
+For the actual witness,
+
+```math
+m=89895600822607217554981672591,
+\qquad
+c\approx1.1346495164\cdot10^{-27}<g,
+```
+
+and the upper bound on $\xi_W/x$ is approximately
+$1.1093976333\cdot10^{-24}$. The inequality $c<g$ was checked without
+logs by $306A<3mD$; the actual root bound was also checked in integers as
+$\rho(3m-306)<306Cr$.
+
+This is an explicit elementary corollary of SRRP-R1's product correction
+identity, appropriately labeled as such. It confirms that the observed
+quality is compatible with a negligible additive correction and does not
+depend on low-state recovery. It does not constrain trajectories whose odd
+source minimum fails the stated inequality, and it supplies no independent
+probabilistic model for the tail.
+
+
