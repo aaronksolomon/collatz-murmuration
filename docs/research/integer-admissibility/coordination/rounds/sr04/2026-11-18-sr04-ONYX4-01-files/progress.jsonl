@@ -1,0 +1,22 @@
+{"event": "control_pass", "id": 275}
+{"event": "closest_count", "attempts": 1, "a": 99, "q": 1, "x": "633825300114114700748351602687", "odds": 298}
+{"event": "closest_count", "attempts": 2, "a": 98, "q": 1, "x": "316912650057057350374175801343", "odds": 299}
+{"event": "closest_count", "attempts": 5, "a": 95, "q": 1, "x": "39614081257132168796771975167", "odds": 300}
+{"event": "closest_count", "attempts": 7, "a": 93, "q": 1, "x": "9903520314283042199192993791", "odds": 301}
+{"event": "closest_count", "attempts": 10, "a": 90, "q": 1, "x": "1237940039285380274899124223", "odds": 302}
+{"event": "closest_count", "attempts": 11, "a": 89, "q": 1, "x": "618970019642690137449562111", "odds": 303}
+{"event": "checkpoint", "q": 1, "attempts": 98, "elapsed": 0.008755773000302725}
+{"event": "checkpoint", "q": 3, "attempts": 195, "elapsed": 0.017431366002711002}
+{"event": "checkpoint", "q": 5, "attempts": 292, "elapsed": 0.026087909001944354}
+{"event": "checkpoint", "q": 7, "attempts": 388, "elapsed": 0.035311224000906805}
+{"event": "checkpoint", "q": 9, "attempts": 484, "elapsed": 0.044538867001392646}
+{"event": "checkpoint", "q": 11, "attempts": 579, "elapsed": 0.053460840001207544}
+{"event": "checkpoint", "q": 13, "attempts": 674, "elapsed": 0.0628814310002781}
+{"event": "checkpoint", "q": 15, "attempts": 769, "elapsed": 0.07180642900129897}
+{"event": "checkpoint", "q": 17, "attempts": 864, "elapsed": 0.07952792700234568}
+{"event": "checkpoint", "q": 19, "attempts": 959, "elapsed": 0.0912201310020464}
+{"event": "checkpoint", "q": 21, "attempts": 1053, "elapsed": 0.1051616050026496}
+{"event": "closest_count", "attempts": 1054, "a": 94, "q": 23, "x": "455561934457019941162877714431", "odds": 306}
+{"event": "target_found", "a": 94, "q": 23, "start": "455561934457019941162877714431", "end": "455096479164449038872094717496", "attempts": 1054}
+{"event": "checkpoint", "q": 23, "attempts": 1054, "elapsed": 0.10728272100095637}
+{"event": "terminal", "status": "target_found", "attempts": 1054, "transitions": 511190, "minimum_odds": 239, "maximum_odds": 306, "closest": {"a": 94, "q": 23, "x": "455561934457019941162877714431", "odds": 306}, "elapsed_seconds": 0.10731607100024121, "domain": {"odd_q": [1, 1023], "a_descending": [99, 1], "scale": "D^10*x<=2^4850"}, "exhaustive": false}
