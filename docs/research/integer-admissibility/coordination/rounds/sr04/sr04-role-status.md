@@ -58,7 +58,7 @@ substantial work; alternate significant work and next direction throughout.
 | <!-- claim:ONYX4 --> ONYX4 | claimed | c76e615b90c6b07997fd1e46c038e9bb | pending |
 | <!-- claim:TOPAZ4 --> TOPAZ4 | claimed | cc5259cc52be923d6fbcaf20289b6339 | pending |
 | <!-- claim:QUARTZ4 --> QUARTZ4 | claimed | 415c625c-ee0a-41bc-bba1-90dcc5e60806 | pending |
-| <!-- claim:JASPER4 --> JASPER4 | reserved | — | pending |
+| <!-- claim:JASPER4 --> JASPER4 | claimed | 10c309a2-71bd-4517-a1c4-a6b7c51fbdf8 | pending |
 
 ## Role/status — direction, significant work, next direction
 
