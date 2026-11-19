@@ -230,3 +230,112 @@ explanation. It refutes the finite 0.1 hypothesis and explains a concrete
 separation of prime-adic count persistence from center quality, while leaving
 prevalence, minimum entrance, and general shape/recovery interactions open.
 No material mathematical overclaim remains in this reviewed assembly.
+
+## Third-checkpoint assembly delta — 2026-11-18
+
+Reviewer: `/root/witness_verifier`. **Final mathematical disposition: ACCEPT**
+AGATE4/01 sections 10–11 and their assembly with the unchanged earlier work,
+at exact SHA-256
+`6d0b9e69b2413bb143ea7d5011182bdabd2d8c3b3aa2ed82a63da6c29ea1ecbb`.
+The earlier reviewed assembly at
+`9f5a333438c864c165dd83f97895df7570ea434f450adec9053eadf016695bba`
+remains an unchanged byte prefix. This review inspected proof scope and source
+uptake; it did not run a new computation or search.
+
+### Merger, phase transport and even-prefix completion
+
+I inspected and reuse the separate independent review by
+`/root/finite_height_literature`:
+`merger-review.md`, SHA-256
+`169fd62a2bde0f4e90550f83fc5dc22db3807b997f35ba96dddd13a18fd94e04`,
+and its 35-check passing receipt `merger-verification.json`, SHA-256
+`a288237a8c61a5db11dbace805429991271f48100cfb1faa350d98535af19469`.
+The receipt pins the unchanged W1 source and independently authored checker.
+Its exact values and scope agree with the assembled section 10.
+
+The new joining argument is valid directly. W1's actual suffix is $100$,
+and its prefix $U$ has length 482 and 305 odd inputs. The existing admitted
+reverse-three entrance $p=(8x-1)/3$ therefore realizes $100U$. With
+$z=(2x-1)/3$ and $p'=p-1=4z$, the second actual path realizes $001U$ and
+reaches $x$ at the same step three. The common continuation is the actual
+prefix $U$, not a freely selected suffix. Their common endpoint is the
+actual $m=T^{482}(x)$.
+
+The added identification with even-prefix completion is exact: the seed
+$z$ first takes one odd step to $x$ and then follows the 482-step $U$.
+This is an actual 483-step segment with 306 odd sources and endpoint $m$;
+the two leading even steps from $4z$ complete it to 485 steps. Thus both
+earlier completion routes meet on the same preserved native object.
+
+For the unit-gap edit, $e=p-m>1$ and $0<m<p-1<p$ justify the strict
+relative-miss improvement and the strict normalized-quality improvement.
+The comparison is only between $p$ and $p-1$, as stated. No improved W1
+quality, optimum, or first-descent-at-485 property is attributed to this pair.
+The independent receipt gives first descents two and one respectively.
+
+The fixed-cut isolation claim remains explicitly conditional on T4-A.
+With at least five initial ones, none of the first four odd inputs adjoins
+a nonempty zero block within that fixed linear cut; T4-A permits no later
+odd relocation in the source interval. W1 is therefore isolated in that
+declared graph. Its actual reverse-three phase changes the cut and selected
+endpoint, after which the initial $100$ permits the unit-gap edit. This
+does not violate the fixed-cut endpoint invariant or prove a global normal
+form, confluence, or universal rival availability.
+
+### Shared canonical cut
+
+The first four states of both paths are far below their REC2 thresholds.
+They merge at step three, before either cut, and all later states and
+clocks coincide. The identical cut data in the assembly agree with the
+independent receipt: $k=409$, remaining length 76, remaining odd count 45,
+cut state $262043727992937387432935$, and lift three. The displayed suffix
+residue and endpoint quotient/rank checks also agree.
+
+The two paths thus provide an actual qualifying nonuniqueness example for
+the prefix under a shared endpoint, canonical cut state, cut time, remaining
+counts and lift. The argument does not assume that JASPER4's general
+interface has already been canonically adopted, nor infer a general
+multiplicity law from the pair.
+
+### QUARTZ4 uptake and sharpness correction
+
+Inspected the supplied source corresponding to Git blob
+`25b14acb98ebbeefb9ddc8b10dd9d4d7adb3df8a`.
+The assembled finite-fiber formulas retain the uniform-fiber hypothesis;
+the final version explicitly requires $p>0$ for the posterior law. The
+total-variation conclusion is not asserted for conditioning on a null event.
+W1 and ONYX4 are least native addresses in the stated interval $(B,X_0]$,
+so they supply the nonemptiness premise for the conditional fixed-row
+consumer. This does not create an integer-uniform law from a word-uniform
+one or certify the peer's broader unfinished claims.
+
+The sharpness repair is now exact. In the stated example,
+```math
+\ell-\mathcal D_I=\ell(2N\ell-1),\qquad \ell=M/q.
+```
+It is negative when $M<q/(2N)$, zero at equality, and positive for larger
+$M$ within the original $M<q/N$ domain. The assembly distinguishes entry
+to the stated strict theorem regime from the also non-certifying boundary.
+It neither repeats the overbroad initial claim nor invents a corrected
+published successor. Source correctness, the scope repair, and independent
+review status remain distinct.
+
+### JASPER4 uptake and final scope
+
+Inspected the supplied source corresponding to Git blob
+`5300e0a8c32af18b4ad76a192653d55cfe6d48e2`.
+Its quotient identity concerns one actual suffix and follows from the
+nonnegative/negative-neighbor native cylinder argument. The assembled
+summary correctly retains the exceptional endpoint boundary for odd-rank
+selection, the attained boundary family, and absorption of the numerical
+$q\le62$ consequence into the earlier TOPAZ3 bound. Its source-reported
+core check and 14 fixed-control passes are not relabeled as a completed
+durable review or as a finished recovery consumer.
+
+The final map keeps later board reports separate from unread proof artifacts.
+The constructive refutation, joined merger, local phase dependence, candidate
+peer mechanisms, and unresolved population questions are correctly separated.
+No universal quality bound over shifted lifts, compulsory low-state recovery,
+large-row transfer, cycle exclusion, or record claim has been introduced.
+No material mathematical overclaim remains in the final reviewed mathematical
+assembly.
