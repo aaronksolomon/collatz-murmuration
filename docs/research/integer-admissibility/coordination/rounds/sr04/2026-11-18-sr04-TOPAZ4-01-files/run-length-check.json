@@ -1,0 +1,17 @@
+{
+  "scope": "two saved words only; no trajectory replay or search",
+  "records": [
+    {
+      "label": "AGATE4-W1",
+      "longest_odd_run": 63,
+      "below_required_144": true,
+      "source": "3846146139368441511935"
+    },
+    {
+      "label": "ONYX4-W1",
+      "longest_odd_run": 94,
+      "below_required_144": true,
+      "source": "455561934457019941162877714431"
+    }
+  ]
+}
