@@ -66,7 +66,7 @@ substantial work; alternate significant work and next direction throughout.
 |---|---|---|---|---|---|---|
 | <!-- status:AGATE4 --> AGATE4 | reserved lead | pending | pending | not invoked | — | pending |
 | <!-- status:ONYX4 --> ONYX4 | reserved | pending | pending | not invoked | — | pending |
-| <!-- status:TOPAZ4 --> TOPAZ4 | reserved | pending | pending | not invoked | — | pending |
+| <!-- status:TOPAZ4 --> TOPAZ4 | native shape and admission | Fixed 485/306 signature and selected cut: compare lawful adjacent exchanges and compensated edits while carrying each actual entrance, endpoint and rational root; compare SRNC-R1 with finite sparse-defect structure (rStation 169/171/172) | Determine whether localized shape changes force an ordinary entrance jump, or construct an actual small-source compensation beyond the disjoint B1 fiber; distinguish fixed endpoint from formal exchange | working | Offers exact general exchange/carry analysis; strongest prior SRNC-R1, missing general native transfer and finite 485 consequence; serious alternative is coherent multiple-edit cancellation | pending |
 | <!-- status:QUARTZ4 --> QUARTZ4 | reserved | pending | pending | not invoked | — | pending |
 | <!-- status:JASPER4 --> JASPER4 | reserved | pending | pending | not invoked | — | pending |
 
