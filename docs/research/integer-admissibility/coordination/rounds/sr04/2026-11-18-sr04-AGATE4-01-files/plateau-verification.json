@@ -1,0 +1,121 @@
+{
+  "reviewer": "/root/witness_verifier",
+  "status": "PASS",
+  "scope": "Five prescribed windows, immediate left/right controls, and q=1 same-word lift of W1; no search",
+  "checker_sha256": "0b71f851d397f9884eaab0d2f7deca6e7b90bbb8e07ec9895f5f2e96189dc793",
+  "checks": {
+    "v2_miss_equals_one": true,
+    "v3_miss_equals_one": true,
+    "word_suffix_is_1100": true,
+    "five_connected_consecutive_entrances": true,
+    "five_same_count_306": true,
+    "five_survive": true,
+    "five_descend": true,
+    "five_quality_gt_one_tenth": true,
+    "first_descent_485_only_for_original": true,
+    "left_boundary_is_only_predecessor": true,
+    "left_boundary_count_305": true,
+    "right_boundary_count_305": true,
+    "misses_match_exact_transport": true,
+    "same_word_lift_q1": true,
+    "same_word_lift_endpoint_q1": true,
+    "same_word_lift_miss_q1": true,
+    "base_relative_miss_gt_1_over_1024": true,
+    "lift_relative_miss_increases": true,
+    "q1_precision_less_than_10": true,
+    "q1_entrance_more_than_485_bits": true,
+    "determinant_is_two_and_three_unit": true,
+    "all_484_proper_prefix_coefficients_expand": true,
+    "full_prefix_coefficient_contracts": true,
+    "q1_first_descent_485": true,
+    "odd_step_quality_guard_integer_inequality": true
+  },
+  "plateau": [
+    {
+      "entrance": 10256389704982510698493,
+      "endpoint": 10245910579072783887917,
+      "odd_sources": 306,
+      "positive_miss": 10479125909726810576,
+      "survival": true,
+      "first_descent": 2,
+      "quality_gt_one_tenth_exact": true,
+      "quality_description": "0.135871618776780722053030058513590059986514942688453691285367",
+      "word_sha256": "4fbfd1cab10d8d5c33f187905a51e4457c58263e47b25cb9f8c9c3caf3719674"
+    },
+    {
+      "entrance": 15384584557473766047740,
+      "endpoint": 15368865868609175831876,
+      "odd_sources": 306,
+      "positive_miss": 15718688864590215864,
+      "survival": true,
+      "first_descent": 1,
+      "quality_gt_one_tenth_exact": true,
+      "quality_description": "0.134793252529632129650240084759889083693992198917489648012646",
+      "word_sha256": "35976653b76e2d86ffff29b2fee49ff337112e733c835154681caa69dd880cae"
+    },
+    {
+      "entrance": 7692292278736883023870,
+      "endpoint": 7684432934304587915938,
+      "odd_sources": 306,
+      "positive_miss": 7859344432295107932,
+      "survival": true,
+      "first_descent": 1,
+      "quality_gt_one_tenth_exact": true,
+      "quality_description": "0.136647255491020103898619017923962791522626840844118305660099",
+      "word_sha256": "f5d917961c0ed93565842274ad2470d9b12b38653dab0a96db0ad153922029d8"
+    },
+    {
+      "entrance": 3846146139368441511935,
+      "endpoint": 3842216467152293957969,
+      "odd_sources": 306,
+      "positive_miss": 3929672216147553966,
+      "survival": true,
+      "first_descent": 485,
+      "quality_gt_one_tenth_exact": true,
+      "quality_description": "0.138552971200779970105266434295649495392367068088174689345160",
+      "word_sha256": "dbe8d60af37e882d8aaa80f1fa445dfa7ea4bdeb484bc1f70629d509dcf3683f"
+    },
+    {
+      "entrance": 5769219209052662267903,
+      "endpoint": 5763324700728440936954,
+      "odd_sources": 306,
+      "positive_miss": 5894508324221330949,
+      "survival": true,
+      "first_descent": 484,
+      "quality_gt_one_tenth_exact": true,
+      "quality_description": "0.137431798647972157303314182280528251712722451752049902354806",
+      "word_sha256": "02d308ae3cbbc1230e2f65fb60ccc945aa38bdc5d6fcdcd35429ad4a6d024e7f"
+    }
+  ],
+  "left_boundary": {
+    "entrance": 20512779409965021396986,
+    "endpoint": 6830607052715189258611,
+    "odd_sources": 305,
+    "positive_miss": 13682172357249832138375,
+    "survival": true,
+    "first_descent": 1,
+    "quality_gt_one_tenth_exact": false,
+    "quality_description": "0.00788227229853765388238253370380077168293441680791607664390463"
+  },
+  "right_boundary": {
+    "entrance": 8653828813578993401855,
+    "endpoint": 2881662350364220468477,
+    "odd_sources": 305,
+    "positive_miss": 5772166463214772933378,
+    "survival": true,
+    "first_descent": 354,
+    "quality_gt_one_tenth_exact": false,
+    "quality_description": "0.00801694774982363207287544924355460031477158178698270843609903"
+  },
+  "same_word_lift_q1": {
+    "entrance": 99895953610111751404211111353381321783955140565279076827493022708011895642232499843849795298031743077114461795885011932654339067883364498242797567,
+    "endpoint": 99793888233710926097676673961542382339552034110870991187709058567130998942396826836880350287497238272034603157195937657211054624402659371952572698,
+    "odd_sources": 306,
+    "positive_miss": 102065376400825306534437391838939444403106454408085639783964140880896699835673006969445010534504805079858638689074275443284443480705126290224869,
+    "survival": true,
+    "first_descent": 485,
+    "quality_gt_one_tenth_exact": false,
+    "quality_description": "0.0204841007975154277564166876987703770344537999582465406692052"
+  },
+  "nonexpanding_proper_prefixes": []
+}
