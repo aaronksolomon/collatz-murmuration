@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "cases": 5,
+  "native_transitions": 988,
+  "applicable": 4,
+  "attained_equalities": 1,
+  "forced_three_even_cases": 3,
+  "arithmetic": {
+    "3^64>2^101": true,
+    "3^105>2^165": true,
+    "3^131>2^207": true
+  },
+  "case_summaries": [
+    {
+      "label": "AGATE4_W1",
+      "h": 1,
+      "j": 1,
+      "k": 0,
+      "applicable": true,
+      "evens_after_first_odd": 89
+    },
+    {
+      "label": "ONYX4_W1",
+      "h": 4,
+      "j": 1,
+      "k": 0,
+      "applicable": true,
+      "evens_after_first_odd": 106
+    },
+    {
+      "label": "native_equality_43",
+      "h": 1,
+      "j": 1,
+      "k": 2,
+      "applicable": true,
+      "evens_after_first_odd": 2
+    },
+    {
+      "label": "native_three_evens_57",
+      "h": 1,
+      "j": 1,
+      "k": 2,
+      "applicable": true,
+      "evens_after_first_odd": 3
+    },
+    {
+      "label": "native_nonfiring_11",
+      "h": 1,
+      "j": 3,
+      "k": 1,
+      "applicable": false,
+      "evens_after_first_odd": 1
+    }
+  ],
+  "elapsed_seconds": 0.0026002529994002543,
+  "python": "3.12.14",
+  "script_sha256": "24e6f26907daeb0141c7d2e56663a21e29dfa7bc4e6a869a201c610d29327b37",
+  "scope": "five fixed controls; no source/word search or cutoff optimization"
+}
