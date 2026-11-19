@@ -491,5 +491,107 @@ No missing hypothesis, clock error, incorrect state-domain transfer or
 unproved all-time extrapolation was found in this exact assembly.
 
 
+## 8. Exact assembled Entry 5 and final mathematical frontier
+
+Reviewer: `/root/onyx4_witness_audit`, independent audit role.
+Reviewed file:
+[2026-11-18-sr04-ONYX4-01-work.md](../2026-11-18-sr04-ONYX4-01-work.md).
+SHA-256 of the exact full-file bytes:
+`fcf0308ce4e82691a080e210a1035440c029d1cfacd49b329e08f49e228de016`.
+
+**Disposition: ACCEPT — correctness and stated finite scientific
+consequence.** This is a semantic review of the assembled G4–G6 and
+frontier definition. No numerical check, trajectory replay or search was
+performed for it. Entries 1–4 retain their preceding dispositions.
+
+### 8.1 G4: endpoint order is unnecessary for the state bounds
+
+The same positive length-$n$ branch path with $u$ odd branches is retained
+from G1; only the endpoint-order assumption is removed. The two endpoints
+are not independent free values. Under the neighboring, unit-determinant
+and $q\le u$ hypotheses, whichever proper segment has nonpositive
+determinant has coefficient at least $c$, contains an odd branch and
+therefore has strictly positive offset. This proves exactly
+
+```math
+\delta_j\le0\Longrightarrow x_j>cx,
+\qquad
+\delta_j\ge1\Longrightarrow x_j<y/c.
+```
+
+The determinant alternatives still exhaust every proper boundary.
+The claimed excluded closed band is valid when $y/c\le cx$, including
+the equal-endpoint case in which it is a singleton. When those band
+endpoints reverse, the text correctly makes no nonempty excluded-band
+claim. No descending endpoint was used.
+
+### 8.2 G5: sufficient closest-return interval
+
+The descending and ascending cases in the assembled proof are correct.
+For $r\le1$, the lower guard $r\ge2-c$ supplies
+$(c-1)x\ge(1-r)x$, while $x_j<y/c<y$ handles the other band.
+For $r\ge1$, the upper guard implies
+$r\le2c/(c+1)<c$ and
+
+```math
+1-r/c\ge r-1.
+```
+
+Hence above-band states exceed $y$, and below-band states have misses
+strictly larger than $y-x$. Equality in either ratio guard is harmless
+because the state bounds are strict.
+
+At $r=1$, the endpoint error is zero and all proper-state errors are
+strictly positive. The file correctly states unique exact return in the
+bounded window without evaluating a zero-error precision quotient.
+No necessity or optimality of this sufficient interval is claimed.
+
+### 8.3 G6 and descending recovery
+
+The ascending 485/306 threshold is the exact specialization
+
+```math
+\frac{c-1}{c+1}
+=
+\frac{3^{53}-2^{84}}{3^{53}+2^{84}}.
+```
+
+The guard is retained explicitly, with no ascending-attainment assertion,
+no proof that a normalized-quality threshold implies it, and no coverage
+claim over all ascending endpoints. For descending 485/306 paths,
+$E/x<g<c-1$ indeed implies $r>2-c$, recovering G3 automatically.
+
+**Scientific consequence: ACCEPT.** The same reviewed determinant/affine
+mechanism now describes either endpoint direction and gives a precise
+conditional ascending consequence while preserving the stronger
+unconditional descending specialization. It does not establish a new
+integer-admission obstruction, all-time bound or prevalence statement.
+
+### 8.4 Frontier definition and retained attachment
+
+The frontier explicitly returns to the original forced-rise family; its
+$q$ is newly declared as the positive odd multiplier, rather than the
+lower-neighbor denominator used in G1–G6. For the displayed
+$x=2^aq-1$, the initial $a$ sources are native and odd and the actual
+state at the cut is $3^aq-1$. The sum indexed by
+$j=0,\ldots,484-a$ includes exactly $485-a$ sources and requires
+$306-a$ additional odds. Thus it states the remaining count obligation
+on the same actual suffix, with no off-by-one error or separately chosen
+tail.
+
+The interval $2<2^aq-1\le X_0$ retains the ordinary entrance restriction.
+The frontier does not claim that the earlier truncated parameter check
+completed this domain, does not estimate occupancy from the one witness,
+and does not presume the sufficient ascending ratio guard. The requested
+future count or structural description remains unresolved and is not
+presented as an authorized larger computation.
+
+No remaining mathematical or domain-transfer restriction is required
+for this exact assembly. Subsequent factual return/delivery additions
+or active-header/status changes do not expand this acceptance beyond
+the reviewed proof text.
+
+
+
 
 
