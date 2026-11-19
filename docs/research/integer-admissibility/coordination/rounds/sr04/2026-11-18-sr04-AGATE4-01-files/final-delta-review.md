@@ -150,3 +150,140 @@ claim about the particular finite representations already reviewed.
 No material mathematical overclaim remains in section 12 at the pinned
 assembly hash. **ACCEPT.** This disposition does not extend to later peer
 appendices or to subsequent substantive edits of the assembled work.
+
+## Append-only review of section 13
+
+Date: 2026-11-19 UTC. Same independent assembly reviewer.
+Disposition: **ACCEPT section 13 with its printed domains and guards.**
+No mathematical correction is required.
+
+The complete reviewed AGATE4 mathematical assembly through section 13 is
+57,568 bytes, SHA-256:
+
+```text
+41d5890d6788136dbff7e948fcd2b65637fd0640c5c1490ad0d8246bace4bb26
+```
+
+Its first 52,406 bytes reproduce the accepted through-section-12 file
+exactly, with SHA-256
+`e321485481f422525f76e2a4a60fe0e79bfb327c501a73a5469cb5d733fde29e`.
+This appended disposition preserves the preceding review text. No new orbit
+computation, phase study, source search, or external write was performed.
+
+### Source and review cutoff
+
+The TOPAZ4 source is Git blob
+`e91ec8a5fe6f276d3c17d97456531d83d77cabd1`; the JASPER4 source is Git blob
+`4f4913ec12c7f957cc35c07a18d1d87080376a02`. Each supplied local copy
+reproduces its pin after removing exactly one transport-added terminal LF.
+
+The source reviews inspected for this delta are:
+
+| Review | SHA-256 |
+|---|---|
+| [topaz-components-review.md](topaz-components-review.md) | `7237517fe3a89fe1a2096a4f4b23d72faf70b1a2b4b09b78560285007fd2de48` |
+| [jasper-endpoint-review.md](jasper-endpoint-review.md) | `36cf1278f36bcb00e2d86d99564ba6eb346663aa8149a136f8bc90f2bd9f09d8` |
+
+ONYX4's exact independent review was supplied from commit
+`538092bfee236fe5544ba64fc467096abe14d459`. Removing its one transport-added
+terminal LF reproduces review blob
+`db153e88d76be2ba9b5d13fe29ef1878ece43e76` and SHA-256
+`0755089cd01798c47d5d5b363c5f55bc082b984a4e2bf077e33c09da010d41dd`.
+Its section 8 independently accepts G4–G6 in the exact mathematical source
+assembly with SHA-256
+`fcf0308ce4e82691a080e210a1035440c029d1cfacd49b329e08f49e228de016`,
+work blob `d07042ecf1a9382af320669e8d9283441f5140d3`.
+The supplied Entry 5 proof and this exact review agree on every hypothesis
+and conclusion imported by AGATE4 section 13.3.
+
+### TOPAZ4: declared components, isolation and changed-window scope
+
+Section 13.1 accurately distinguishes two move classes. The residue-vector
+normal form and complete components concern the fixed-cut, source-capped
+isolated-odd-slide graph. Original-cut isolation of W1 and ONYX4 additionally
+holds in the larger graph allowing a single symbol to move through a run
+of the other symbol. The text does not transfer the component classification
+to that entire larger graph.
+
+Within the declared odd-slide graph, right reductions preserve the actual
+endpoint, attain a positive least native source without wrapping, and stay
+inside the source cap. This supports the stated unique normal word and
+least source. The assembly retains both essential exclusions: restricting
+to a quality subgraph need not preserve connectivity, and arbitrary
+coordinated mergers need not preserve these residue classes. Consequently
+source minimization is not relabeled as quality maximization or a
+classification of full endpoint fibers.
+
+The original-cut isolation upgrade is supported by the independent proof
+review and the inspected receipts for the two actual target words. It
+removes the earlier unreviewed dependency in section 10.2, while leaving
+the original cut and move alphabet fixed. Section 10's phase change still
+changes the selected endpoint before the admitted unit-gap edit. No
+contradiction with that merger, or phase-invariant isolation, is inferred.
+
+The phrase "two already native small returning paths" retains T4.18:
+the common 485/306 signature, $2<x,x'<2^{100}$, and
+$0<E<x$, $0<E'<x'$. Under these ranges, a common suffix containing
+64 odd inputs gives equal endpoints and equal actual suffix entrances at
+the same shortcut clock. It does not supply a second native path.
+The 144-odd lower bound applies to the entire changed window of an
+endpoint-changing pair in these ranges. It bounds neither changed bits
+nor individually moved symbols and permits sparse distant changes.
+The owner's announced five-phase study is correctly kept separate from
+the completed proof and fixed original-cut evidence.
+
+### JASPER4: native endpoint refinement of the same resource
+
+Section 13.2 retains ordinary integer states and the hypothesis
+$R>h=v_3(y+1)$. Terminal integrality bounds the final odd run by $h$;
+the last actual even step after an earlier odd input then yields precisely
+
+```math
+b\le\frac{(3/2)^R+(3/2)^h}{2}-1.
+```
+
+The refinement replaces the weaker suffix relaxation in the same-path
+affine envelope. The assembly does not add it as a second independent
+loss or select a favorable suffix from another path.
+
+The qualifying-scale bound $h\le63$ and its $R=134$ consequence retain
+their finite entrance-scale dependency. Two even inputs after the first
+odd input do not require two separated valleys. The native equality family
+establishes sharpness in its stated unrestricted class; the rational
+control identifies the integrality boundary. Neither is presented as an
+attainment statement at W1's endpoint or inside every qualifying fiber.
+The strict, loose W1 comparison is accurately reported from the independent
+review. No improved numerical entrance cap is asserted, and $h\le63$
+is explicitly withheld from arbitrary larger sources.
+
+### ONYX4: conditional endpoint-direction extension
+
+Section 13.3 matches G4–G6 and the exact independent review. On the same
+actual positive row path, the determinant alternatives give strict proper
+state bounds $x_j>cx$ or $x_j<y/c$, where $c=3^{53}/2^{84}$.
+The sufficient ratio interval
+
+```math
+2-c\le y/x\le\frac{2c}{c+1}
+```
+
+then places every proper miss strictly above the endpoint miss. Equality
+at either guard is allowed because those state bounds are strict. The
+existing descending theorem pays its lower guard automatically; the
+ascending specialization retains the additional upper guard.
+
+The assembly claims neither necessity nor optimality, supplies no ascending
+attainment or coverage of all quality-above-0.1 targets, and evaluates no
+logarithmic quality at zero miss. The conclusion remains unique closest
+return through time 485, with no later-time consequence.
+
+### Updated disposition
+
+The final paragraph properly updates the former open fixed-graph question:
+the declared local normal form is now accepted. It does not assert a normal
+form invariant under phase changes or arbitrary coordinated mergers.
+Population prevalence, a quality-sensitive description beyond the
+declared graph, and useful quantitative endpoint-dependent recovery
+estimates remain unresolved. **ACCEPT the mathematical assembly through
+section 13 at the pinned hash.** Later substantive edits require their own
+review; factual lifecycle text cannot expand this mathematical disposition.
