@@ -282,3 +282,195 @@ outside this delta review and is not accepted by this receipt.** Its separate
 literature/finite-transfer review must supply its own disposition. No checker
 was rerun, no new calculation or mathematics was introduced, and all earlier
 pinned review text remains preserved above.
+
+## 9. Entry 5 independent analytic review
+
+**Scope and source pin.** J4LIT independently reviewed Entry 5, including
+J4.28–J4.33 and §§5.1–5.6, in the full work file with SHA-256
+`e3b63a432f429f2f0bdca5c2b87767817bbb8aa829144a7c714ca8d0d143e6a8`.
+This disposition is confined to Entry 5. It does not reopen the earlier
+pinned reviews or accept Entry 4. The reviewer did not coauthor the new
+development, import the author's checker, or execute another numerical run.
+The proof, short controls, and displayed substitutions were checked by hand.
+
+**Correctness disposition: ACCEPTED.** No blocking mathematical issue was
+found in the pinned text. The explicit fixed-length condition and the
+endpoint-varying scope of the CRT family are necessary qualifications and
+are present.
+
+### Native bounds and equality conditions
+
+For the actual terminal odd run, native integrality gives r≤h. Reversing
+its preceding even step gives the shifted integer E_r. Its valuation is
+zero when r<h and is j when r=h, so the preceding run has t=0 in the
+first case and t≤j in the second. Because R>h+j, there is still at least
+one odd input before the preceding two even steps. Thus the decomposition
+P 0 1^t 0 1^r has q=R−r−t>0. The affine composition displayed in §5.1
+is exact, and substituting b_P≤c^q−1 proves J4.29. Empty runs r=0 and
+t=0 cause no exception.
+
+The comparison with the two-even count relaxation is also correct. Its
+difference from J4.29 is c^R/6−c^(h+j)/4, nonnegative for the integer
+p=R−h−j≥1, zero at p=1, and positive for p≥2. The second valuation
+therefore supplies information beyond simply requiring two even steps.
+J4.30 correctly uses the actual prefix floor and replaces the suffix
+offset in the existing affine decomposition; it introduces no second
+correction budget.
+
+Equality requires r=h, t=j, and b_P=c^p−1. Since p>0, the latter
+equality holds exactly when every even step of P precedes its first odd
+step. The remaining native run exists precisely when 3^p divides the
+positive odd integer D_2, equivalent to p≤k. The explicit reconstruction
+in J4.31 has the required parity word: after its initial p odd inputs,
+the state is D_2−1; following the two indicated even steps gives the
+shifted quantities 2^j D_1/3^j and 2^h Y/3^h in the required order.
+The fixed-N version correctly requires N≥R+2 and takes e=N−R−2.
+For y>2, avoidance of the closed pair {1,2} establishes the stated
+above-two property, without supplying an earlier-prefix attachment.
+
+The stronger nonattainment assertion follows as stated. In an exactly
+two-even word, r<h forces t=0. The shifted integer before both even
+steps has valuation 1 if r≤h−2 and 1+j if r=h−1; either case gives
+R≤h+j. If r=h but t<j, the preceding shifted integer has valuation
+zero and cannot end the required nonempty odd run. The remaining case
+r=h,t=j needs p≤k. Thus p>k really forces at least three even steps
+after the first odd input, rather than only forbidding equality.
+
+For that case, P contains an even step after an odd input. Deleting other
+even steps and placing the retained one immediately after the first odd
+input increases or preserves the scalar offset, giving
+b_P≤(5/6)c^q−1. This is a comparison of affine constants and does not
+claim that the rearranged word is native. Substitution proves J4.32
+with the stated guard R>h+j+k. It is quantitatively stronger than J4.29.
+
+### Exact controls, scale, and the CRT family
+
+The two native examples end at 56 with Y=57, (h,j,k)=(1,1,2).
+For 43, the six-step word 110101 has slope 81/64 and offset 101/64,
+attaining J4.29; the count-only bound is 119/64. For 57, the eight-step
+word 10110101 has slope 243/256 and offset 485/256, attaining J4.32;
+J4.29 gives 283/128. These values follow directly from y−az and the
+displayed formulas.
+
+The rational control from 382/9 is parity legal over the localization
+with odd denominators, has n=6,R=4,y=56, and offset 73/32. It attains
+the first-valuation bound while exceeding J4.29. Its preceding odd run
+starts at 191/9, whose shifted value 200/9 has 3-adic valuation −2;
+three odd inputs can consequently end at shifted value 75 with valuation
+1. This identifies exactly why the second native run-length argument
+fails. The example is correctly excluded from the ordinary-integer class.
+
+The scale inequalities are valid. From Y<2^101 and h≤63, the displayed
+strict comparison gives 3^(h+j)<2^165 and hence h+j≤104. Similarly,
+3^(h+j+k)<2^207 gives h+j+k≤130. The supplied proof of
+3^131>2^207 is sound: 3^12>2^19 implies 3^132>2^209, and division
+by 3<4 leaves a number greater than 2^207. Therefore R=134 satisfies
+both guards, and monotonicity in h and h+j proves J4.33. This uses the
+already bounded candidate scale and does not constitute another cutoff
+calculation or remove the earlier finite-certificate dependency.
+
+The §5.6 family is valid in its declared range h≥0,j≥1,p≥1.
+Both congruence coefficients are invertible for their respective moduli,
+and the moduli 3^p and 2^(h+1) are coprime. Their common residue class
+has arbitrarily large positive representatives v. These are odd and
+prime to three; m=(2^(j+1)v−1)/3^p is a positive odd integer. The
+resulting Y is an integer with exact valuation h because j≥1 makes
+3^j v+1 prime to three. Its reconstructed D_1 has exact valuation j,
+while D_2=3^p m has valuation k≥p. J4.31 therefore proves native
+attainment of J4.29 for every such prescribed triple (R,h,j).
+Taking large representatives keeps all states above two. The family
+varies Y and is correctly not claimed to fit the bounded target scale;
+the proof does not extend its exact-j assertion to an unqualified j=0
+family.
+
+### Scientific-consequence disposition
+
+Entry 5 retains a finite native endpoint/order restriction beyond Entry 3:
+the transformed endpoint valuation j bounds the preceding odd run, while
+k decides whether the selected endpoint admits the exact two-even
+extremizer. Failure of that attachment forces a third even step and
+improves the affine-offset coefficient from 1/4 to 5/24. The matched
+rational control isolates the second valuation's integer premise, and
+the native controls establish sharpness of the stated bounds in their
+respective classes.
+
+The CRT family rules out a positive uniform improvement to J4.29 over
+the declared endpoint-varying class. It does not rule out stronger bounds
+after restricting the endpoint scale, imposing an earlier prefix, or
+specifying a recovery family. At the bounded target scale the equality
+branch is already excluded for R=134. Three required even steps remain
+compatible with the full target's available even inventory and with both
+known qualifying witnesses. No frequency, minimum-entrance, low-state
+necessity, global exclusion, or restoration of the refuted 0.1 statement
+follows. The bounds use the same affine/correction resource as the earlier
+entries; they are refinements, not additive independent charges.
+
+The five-case, 988-transition run and the listed peer suffix counts are
+author-supplied validation, not a new independent replay by this reviewer.
+The distinction in §5.5 between that run's predicates and the later
+analytical J4.32/rational-control checks is appropriate. The portable
+independent numerical receipt remains scoped to Entries 1–2. No external
+novelty certification or canonical promotion is made by this review.
+
+## 10. Entry 6 merger-consumer delta review
+
+**Scope and source pin.** J4LIT reviewed the new merger lemma, its two
+attained consumers, and their scientific consequence in Entry 6 at full
+work SHA-256
+`1f6767b2e03d15d81b322f44ad4c74165e1f828b93f0957efed821208ab66d60`.
+The specific TOPAZ4 source was read in its materialized form, and its
+Git blob hash was independently confirmed as
+`375bb12cb0c73aac7666970f51df83b8812fd6d8`. The relevant locators are
+TOPAZ4/01 §§7.1–7.3: the phase table and target verification, the two
+explicit unit-gap pairs and their merger states, and the owner's bounded
+replay receipt. This delta does not independently review TOPAZ4's entire
+component-classification theorem, the lead's later source map, or the
+separate Entry 4 literature disposition.
+
+**Correctness disposition: ACCEPTED.** The lemma follows from deterministic
+continuation, using Entry 2's established convention of splitting immediately
+after the prescribed odd input. Equal states at the same time d give an
+identical future state sequence. Equal earlier odd count a makes the split
+after u−R>a inputs occur at the same future odd ordinal u−R−a, hence at
+the same time and state. The remaining length, word, endpoint, odd count,
+and affine offset then coincide. The same-time and same-prefix-count
+hypotheses are material; neither is silently dropped.
+
+TOPAZ4 §§7.1–7.2 supply exactly the pairs reproduced in Entry 6. The
+three-step mergers can also be checked directly. For p=(8x−1)/3,
+the source p follows 100 to x, while p−1 follows 001 to x. The
+sources 4x and 4x+1 follow 001 and 100 respectively to T(x).
+Each prefix has exactly one odd input. The source records both
+fixed endpoints, actual 485/306 signatures, above-two survival, and
+strict quality inequalities. These full-row verification facts are
+imported from the pinned owner receipt, not independently replayed here.
+
+The count split u−R=172 therefore lies after either merger and selects
+the identical R=134 suffix within each pair. Its endpoint valuations,
+actual affine offset, and tail-offset bounds agree. The explicit repaired
+wording correctly excludes the full-path right sides from this invariance:
+their entrance x and prefix correction terms still differ or may differ.
+For the Entry 1 cut, the previously established pre-cut odd inventory
+of at least 244 prevents a cut before the merger. Thereafter both paths
+have the same state at each common time and the same remaining length,
+so the same cut rule selects the same state, rank, and lift. This is an
+application of the existing count bound, not a new attribution for it.
+
+**Scientific-consequence disposition.** The attained pairs give a concrete
+failure of entrance uniqueness even when the selected endpoint, full row,
+and the complete tested suffix agree. Their different earlier prefixes
+and sources retain information relevant to normalized quality. This is
+a valid adverse control for interpreting the new endpoint valuations as
+an entrance selector. The argument applies within each fixed pair; it
+does not assert invariance when a phase change alters the endpoint.
+
+The primitive 100/001 merger and the qualifying pairs belong to the
+cited prior work. The retained delta is their application to the actual
+count split and valuation bounds, and the resulting limit on what those
+suffix data identify. No multiplicity bound, prevalence estimate, global
+attachment theorem, or uniqueness theorem follows. The proposed next
+step involving a jointly specified native prefix and suffix is a scoped
+continuation of this route, not a theorem excluding all other approaches.
+The certificate-dependent cutoff and the separate literature review
+retain their previous dependencies and scope. No numerical experiment,
+new source replay, or research-domain expansion was performed in this delta.
