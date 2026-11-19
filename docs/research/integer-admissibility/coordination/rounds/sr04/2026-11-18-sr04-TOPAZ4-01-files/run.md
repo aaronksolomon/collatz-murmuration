@@ -136,3 +136,46 @@ small-source single-zero relocation. No path replay, new integer source,
 new word generation or neighbor search occurs. One standard-library command,
 under one second, writes `run-length-check.json`; a maximum at least 144
 would leave that edge class unresolved, not trigger a broader search.
+
+## Phase 3 preregistration — five supplied phases and two forced neighbors
+
+Added before implementing or executing this phase. Source: AGATE4/01
+section 6.4, work blob `62f48cece05ee65e5bff161dc5c6dc8f1866dc4f`,
+plus the already accepted T4-A/C/D formulas. This closes one new fixed-cut
+discriminator identified by that material peer checkpoint.
+
+Let $x=3846146139368441511935$, $y=3842216467152293957969$.
+Replay exactly these seven selected length-485 paths:
+
+1. $(8x-1)/3$, expected endpoint $(8y-1)/3$ (phase -3).
+2. $4x$, expected endpoint $4y$ (phase -2).
+3. $2x$, expected endpoint $2y$ (phase -1).
+4. $x$, expected endpoint $y$ (phase 0).
+5. $(3x+1)/2$, expected endpoint $(3y+1)/2$ (phase +1).
+6. $(8x-1)/3-1$, the forced $100\to001$ neighbor of case 1.
+7. $4x+1$, the forced $001\to100$ neighbor of case 2.
+
+Cases 6 and 7 must share the respective selected endpoint of cases 1 and 2,
+and merge at shortcut time 3. Record exact sources, endpoints, words,
+odd positions, affine numerators and rational roots; test 306 odd inputs,
+all states above two, source below $2^{100}$, nonzero miss and $E^{10}<x^9$.
+Compare words against the prescribed phase rotations of the saved W1 word.
+Calculate gap residues and the zero budget left after their sum; the
+predicted component sizes are 2, 2, 1, 1, 1. Check the maximum odd run in
+all seven words is below 144. No other words or neighbors are generated.
+Do not infer preservation of first descent from the phase designation;
+record actual first-descent clocks and minima separately.
+
+Command from repository root:
+
+```bash
+python -u docs/research/integer-admissibility/coordination/rounds/sr04/2026-11-18-sr04-TOPAZ4-01-files/verify_phase_components.py
+```
+
+Ceilings: seven path replays, 3,395 transitions, 15 seconds internally,
+one process, Python standard library, less than 3 MiB outputs. Each case
+is flushed to `phase-verification.jsonl`; the full receipt is
+`phase-verification.json`. Any failed parity, endpoint, target or component
+prediction is retained and stops dependent uptake. A null or adverse
+outcome never triggers an expanded search. Status at this preregistration:
+**not run**.
