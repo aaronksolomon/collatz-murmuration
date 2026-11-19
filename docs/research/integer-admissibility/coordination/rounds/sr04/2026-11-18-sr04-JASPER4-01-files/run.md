@@ -82,3 +82,11 @@ Command: `python -u docs/research/integer-admissibility/coordination/rounds/sr04
 ### Second-valuation outcome
 
 **PASS**: five fixed controls,988 native transitions; four applicable cases, one non-firing case, one attained equality, and three cases requiring at least three post-first-odd evens. The endpoint profiles are AGATE4(1,1,0), ONYX4(4,1,0), native43/native57(1,1,2), and native11(1,3,1). All three named integer comparisons passed. Script SHA-256: `24e6f26907daeb0141c7d2e56663a21e29dfa7bc4e6a869a201c610d29327b37`. Elapsed time0.0026002529994002543seconds in the receipt. No threshold optimization or domain expansion occurred. The subsequent analytical three-even offset corollary and rational382/9 control are not claimed as additional code checks in this run.
+
+## Final evidence and publication checks
+
+Independent semantic reviews cover Entries1–3 and5–6 (J4LIT) and the Entry4 finite-transfer comparison (J4ATT), with separate proof and consequence dispositions. Entry6 consumes the two already supplied TOPAZ4 native pairs and uses an analytical same-time merger argument; it introduces no new research execution. The copied source used for that review was byte-verified against Git blob `375bb12cb0c73aac7666970f51df83b8812fd6d8`.
+
+Documentation checks parsed every retained Python file with the standard AST parser, every JSON/JSONL artifact, and the Markdown fence pairs; no control characters were found. The main work's relative artifact targets exist. The TOPAZ4 source link is not locally materialized in the repository tree, but its remote file and exact source blob were fetched and checked. Git blob comparisons against the remote artifact directory verified all published scripts and machine receipts, including the portable independent checker; the later review append is published separately with the final handoff. These are document/publication checks, not additional mathematical test runs.
+
+All bounded research processes have completed. No source census, automatic domain expansion, installation, external job, further numerical cutoff optimization, or million-seed recovery replay was performed. Reproduction commands and their fixed domains remain in the sections above. Further mathematical work uses a successor contribution and a new preregistration where computation is needed.
