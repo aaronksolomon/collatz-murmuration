@@ -111,3 +111,18 @@ finite checker/receipt without rerunning the 1,128,330-seed verification.
 new numerical execution. The three reviews pin the exact peer source blobs
 and retain their native, conditional and finite-horizon scopes. No producer
 output, saved native trajectory or earlier receipt was altered.
+
+
+## Final native-scope checks and return
+
+`topaz-components-review.md` audits the declared normal-form/component and
+coordinated-edit proofs and inspects the owner's fixed-target receipts; it
+runs no duplicate phase experiment. `jasper-endpoint-review.md` independently
+checks J4.22–J4.25 and contains tested reproduction code for 23 fixed checks
+on W1 and the two supplied short native/rational controls, with no search.
+The existing ONYX4 assembled G4–G6 review was read at its pinned commit;
+no new computation was needed for that uptake. `final-delta-review.md`
+accepts the assembled mathematical scope through §13. These are fixed-source
+validation and semantic review; the discovery domain was never expanded.
+The invocation returns with no running experiment and no selected further
+source panel. Exact continuation and source cutoffs are in work §14.
