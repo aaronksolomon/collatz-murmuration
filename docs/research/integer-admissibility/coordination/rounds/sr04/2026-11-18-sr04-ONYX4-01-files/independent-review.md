@@ -296,3 +296,63 @@ source minimum fails the stated inequality, and it supplies no independent
 probabilistic model for the tail.
 
 
+## 6. Exact assembled Entries 1–2 review
+
+Reviewed file:
+[2026-11-18-sr04-ONYX4-01-work.md](../2026-11-18-sr04-ONYX4-01-work.md).
+SHA-256 of the exact full-file bytes read:
+`77c29cb85927308e8eb7379b290a8d2b95292d441204e25f44f06b4eeaf8a96c`.
+Review scope is the orientation and Entries 1–2. Entry 3 is a separately
+attributed literature comparison and is not a premise of the accepted
+mathematics; this review does not independently endorse its external-source
+claims. The unchanged 22-check witness receipt was reused rather than rerun.
+
+### 6.1 Dispositions
+
+- **Entry 1 and orientation: ACCEPT.** The definitions, exact witness, error,
+  native parity count, extrema, first-descent time, integer quality criterion
+  and scientific consequence match the independently verified object.
+  The stated limitation to the full population, rather than the
+  first-descent-at-485 subclass, is explicit. The last four source states
+  at times 481 through 484 were additionally checked to be odd.
+- **Entry 2.1, correction proof and numerical bounds: ACCEPT.** The general
+  product argument agrees with §5.2 above. Exact integer evaluation on the
+  saved witness confirms $m>2^{96}$, $D>2^{475}$ and
+  $3m-306>2^{97}$. Therefore
+  ```math
+  \frac{\xi_W}{x}
+  <\frac{2^{10}\cdot306}{3m-306}
+  <306\cdot2^{-87}
+  <2^{-78},
+  ```
+  where the last step is $306<2^9$. With
+  $t=\xi_W/x\in(0,1/2)$, the two elementary logarithmic bounds in the
+  work file imply $-\log_2(1-t)<4t<2^{-76}$ exactly. The strict saved
+  scale inequality gives $P_0/\log_2x>1/10$, so the quality does not rely
+  on the correction.
+- **Entry 2.1, scientific wording: RESTRICT to its demonstrated quantitative
+  meaning.** The prose phrase “a numerically small visited state” has no
+  universal numerical definition. The exact supported conclusion is that
+  quality above $1/10$ on this finite row does not force any visited state
+  to be at most $2^{96}$, nor does it force
+  $\xi_W/x\ge2^{-78}$. In that explicit sense the claimed mechanism
+  separation is accepted. No arbitrary alternative definition of “small”
+  is excluded.
+- **Entry 2.2, complete positive-cylinder lift classification: ACCEPT.**
+  The common source parities, full target survival, affine endpoints,
+  positive error, strict monotonicities, limit statements and finite
+  $10/485$ bound are valid as written. The conclusion that exactly $k=0$
+  exceeds quality $1/10$ applies to this one entire native cylinder and
+  is not generalized to all words.
+- **Entry 2.3: ACCEPT as an unresolved next question, not a result.**
+  No first-descent-at-485 conclusion or negative family-wide conclusion
+  is asserted there.
+
+No mathematical defect or omitted target predicate was found in the assembled
+proof. The only restriction is the quantitative interpretation of the
+descriptive “numerically small” sentence. No producer rerun, larger search,
+new external theorem or recovery-envelope dependency was needed for this
+assembly review.
+
+
+
