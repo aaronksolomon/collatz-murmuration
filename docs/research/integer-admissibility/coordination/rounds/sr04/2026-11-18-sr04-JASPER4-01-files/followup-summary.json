@@ -1,0 +1,29 @@
+{
+  "status": "COMPLETE",
+  "path_checks": "PASS",
+  "cases": 4,
+  "native_transitions": 3880,
+  "quotient_checks": 1944,
+  "envelope_checks": 24,
+  "arithmetic": {
+    "6_times_3pow60_lt_2pow98": true,
+    "1015pow10_gt_2pow99": true,
+    "canonical_ratio_lt_1014_over_1015": true,
+    "1005pow10_gt_2pow99": true,
+    "1005pow10_lt_2pow100": true,
+    "theta_times_X_gt_F": true,
+    "split_R134_ratio_lt_1004_over_1005": true
+  },
+  "descriptive_ratios": {
+    "canonical": 0.9990144359812008,
+    "split_R134": 0.9990040392480133
+  },
+  "M": 2256663,
+  "F": 78457189112,
+  "R": 134,
+  "quality_cap_base": 1005,
+  "quality_cap": "1051140132040790642597666015625",
+  "elapsed_seconds": 0.019083651000983082,
+  "script_sha256": "5772a8eeb3f2514f388a6ed8327c3ad7068089ad6ded979ae0c24db4dcc3d221",
+  "initial_checker_sha256": "f299985183bd9b69d732a8cb163494e743102f76d0e9b7d2ab85a9e6ee349443"
+}
