@@ -54,7 +54,7 @@ substantial work; alternate significant work and next direction throughout.
 
 | Reserved ID | Claim state | Claim token | First contribution |
 |---|---|---|---|
-| <!-- claim:AGATE4 --> AGATE4 | reserved | — | pending |
+| <!-- claim:AGATE4 --> AGATE4 | claimed | abad8f01-2b83-4072-b24c-3f83bec0c0ff | pending |
 | <!-- claim:ONYX4 --> ONYX4 | reserved | — | pending |
 | <!-- claim:TOPAZ4 --> TOPAZ4 | reserved | — | pending |
 | <!-- claim:QUARTZ4 --> QUARTZ4 | reserved | — | pending |
