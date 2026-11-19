@@ -355,4 +355,141 @@ new external theorem or recovery-envelope dependency was needed for this
 assembly review.
 
 
+## 7. Exact assembled Entry 4 review and earlier wording delta
+
+Reviewer remains `/root/onyx4_witness_audit`, acting only as an independent
+proof auditor, not a coauthor of G1–G3.
+Reviewed file:
+[2026-11-18-sr04-ONYX4-01-work.md](../2026-11-18-sr04-ONYX4-01-work.md).
+SHA-256 of the exact full-file bytes:
+`e2e8af27f159f4ec5ab6c30c5ee72b222b62d54a68f782ea5818f9a718b59905`.
+
+**Overall disposition: ACCEPT — correctness and stated finite scientific
+consequence.** This review covers the assembled Entry 4 and the described
+wording/uptake changes to Entry 2. It does not promote a canonical theorem
+or establish external novelty.
+
+### 7.1 G1: interval exclusion and descent time
+
+**ACCEPT without an assumption $q\le u$.** The proof correctly obtains
+$0<\eta<1/u$, classifies prefix coefficients by the sign of the integer
+$\delta_j$, and applies the complementary suffix to the same actual state.
+
+The zero-odd suffix case is handled: at a proper boundary its determinant
+would be $q(n-j)>0$, contradicting $1-\delta_j\le0$. Hence every suffix
+used as expanding has a positive odd count and a strictly expanding
+coefficient. Likewise a nonempty prefix with $\delta_j\le0$ cannot have
+zero odd count. All necessary strict inequalities survive.
+
+Both displayed implications are equivalences because the determinant cases
+exhaust the integer possibilities and the state regions $x_j>x$ and
+$x_j<y<x$ are disjoint. Boundary $n$ has determinant one and is descending
+by hypothesis, so the first-descent and first-coefficient-crossing minima
+exist and agree. No exact return, cyclic minimum or first-descent-at-$n$
+assumption is concealed in this step.
+
+The stated extension to positive prescribed affine branch paths is also
+valid. The proof uses positive states, the two prescribed branch maps,
+their nonnegative offsets and integer branch counts; it does not use an
+ordinary integer lattice inequality. In that extension “odd count” means
+the number of prescribed odd branches, not parity of a real state.
+
+### 7.2 G2: the quantitative gap and unique window minimizer
+
+**ACCEPT with the added $q\le u$ and $c-1\ge g$ hypotheses.**
+Coprimality of $p,q$ follows from $qn-pu=1$. The determinant-zero case
+therefore has $(j,a_j)=(kp,kq)$ with $k\ge1$. In the negative-determinant
+case the estimate
+$1/q\ge1/u>\eta$ is valid precisely under the stated additional size guard.
+Thus the coefficient lower bound by $c$ is proved for every expanding
+proper prefix.
+
+The full positive offset gives $E<gx$ strictly. This pays uniqueness even
+when $c-1=g$: every proper state above $x$ misses by at least $gx>E$,
+and every proper state below $y$ misses by more than $E$. G1 supplies full
+coverage of the proper times. The excluded initial time zero is not
+accidentally included in the closest-return window.
+
+### 7.3 G3 and the fixed controls
+
+**ACCEPT.** The exact row arithmetic was independently checked during the
+preceding message-level review and is reused here. In particular,
+
+```math
+53\cdot485-84\cdot306=1,\qquad
+2^{84}<3^{53},\qquad
+3^{306}<2^{485},
+```
+
+and
+
+```math
+2^{401}3^{53}+3^{306}-2^{486}
+=
+106748538078084220200824133475675826556043930684944649825631520618514087713767983280461728414965752017887701770780496325476638622644980178057161
+>0.
+```
+
+Therefore every descending path with this row has a unique closest return
+through time 485 at its endpoint. For $x>2$, maximizing the stated quality
+over that window is equivalent to minimizing the positive miss, so the
+quality interpretation follows. This proves no all-time claim.
+
+The $x=75$ control was independently replayed in the earlier review. Its
+misses $38,95,10,53,11$ and failure of the coefficient-gap guard are correct.
+The determinant-two control is also exact: the native branches send
+$13\to20\to10\to5\to8$, with two odd sources, total determinant two,
+and proper state $10\in(8,13)$. Each two-step half has coefficient $3/4$.
+It demonstrates that replacing the unit determinant by two invalidates G1.
+
+The fixed-check implementation and saved receipt were inspected at these
+SHA-256 values:
+
+- `mechanism_verify.py`:
+  `0c207b5f95da3f0421991ee0260e7869d9e0cec88707265d8b21dbd6a30db123`.
+- `mechanism-verification.json`:
+  `4764f821d0e2b6754ca3c6b9d79bc1da23dc55a45a0d86c9452fa1006e5aae07`.
+
+The implementation correctly encodes the native step, odd-source count,
+determinants, exact row inequality, state classification and unique-window
+minimum. The saved results instantiate the proof on the two supplied
+target paths. The ONYX4 full trajectory already has the independent
+22-check review above; no unchanged full trajectory was rerun for this
+assembly review. The AGATE4 fixture replay is the separately attributed
+ONYX4 check shown in the inspected code/receipt, not a claimed additional
+replay by this reviewer.
+
+The run record transparently reports 1,464 actual fixture transitions
+against the declared 979, caused by replaying the unchanged ONYX4 fixture
+once more for its minimum. This accounting deviation adds no seed, parameter
+or coverage claim and does not affect the mathematical proof. It was not
+hidden or used as evidence of a broader computation.
+
+### 7.4 Prior comparison, consequence and resolved wording restriction
+
+**Scientific consequence: ACCEPT.** The same integer determinant resource
+is present in the inspected SRSM-R1 and SRNP-R1 antecedents. The new
+application explicitly joins an open path by $y<x$ and derives the
+endpoint interval exclusion; its added quantitative gap then identifies a
+universal bounded-window minimizer on 485/306. This is a substantive finite
+prediction shared by different attained shapes. It supplies neither native
+existence nor an ordinary-entrance occupancy law.
+
+The work correctly labels this as a newly stated finite corollary/application
+of existing determinant geometry, preserves candidate status, and makes no
+external novelty claim. The author's broader targeted duplicate search is
+reported as such; this audit independently checked the two identified
+strongest structural antecedents, not an exhaustive external literature.
+
+The Entry 2.1 wording now states the exact thresholds $2^{96}$ and
+$2^{-78}$. **The descriptive restriction recorded in §6.1 is resolved.**
+Replacing Entry 2.3's contemplated first-descent search with the already
+supplied AGATE4 attainment introduces no new theorem premise into G1–G3,
+and the file explicitly says no such ONYX4 search was run.
+
+No missing hypothesis, clock error, incorrect state-domain transfer or
+unproved all-time extrapolation was found in this exact assembly.
+
+
+
 
