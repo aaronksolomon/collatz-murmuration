@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "cases": 6,
+  "native_transitions": 1944,
+  "rational_branch_transitions": 4,
+  "scope": "fixed supplied controls; no search or new cutoff calculation",
+  "native_applicable": 3,
+  "native_nonfiring": 2,
+  "native_equalities": 1,
+  "two_even_firing_cases": 2,
+  "elapsed_seconds": 0.0021023859990236815,
+  "script_sha256": "8809bf8e8d72aad208a34ce31ffecd310f9b8813e43f98d33e4c0f83e328a37d"
+}
