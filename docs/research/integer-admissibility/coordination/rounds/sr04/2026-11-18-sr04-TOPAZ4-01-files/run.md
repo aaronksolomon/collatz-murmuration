@@ -179,3 +179,20 @@ is flushed to `phase-verification.jsonl`; the full receipt is
 prediction is retained and stops dependent uptake. A null or adverse
 outcome never triggers an expanded search. Status at this preregistration:
 **not run**.
+
+### Phase 3 outcome
+
+Completed: **PASS**, seven fixed path replays, 3,395 transitions, seven
+exact target predicates and two actual mergers first occurring at time 3.
+The five supplied phase component sizes are exactly `2, 2, 1, 1, 1`;
+the two additional vertices have maximum odd runs 64 and 62. No domain
+expansion or candidate search occurred. Python 3.12.14, standard library.
+Script SHA-256:
+`aef885b0b410ac9730100ec4f593f198eb7c85ccc8f1413ff9a26bffd137ced9`.
+Saved-input SHA-256:
+`3c7697a2dd6a0c29a8fd242fe7ddea87944264f4d5f46aba1abf6aa14d607520`.
+Elapsed script time approximately 0.007 seconds. Exact entrances, endpoints,
+parity words, odd positions, rational roots, quality margins, minima and
+first-descent clocks are retained in
+[phase-verification.json](phase-verification.json) and the streamed
+[phase-verification.jsonl](phase-verification.jsonl).
