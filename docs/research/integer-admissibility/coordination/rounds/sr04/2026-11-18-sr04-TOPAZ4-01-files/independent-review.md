@@ -146,3 +146,67 @@ the earlier specified B1 fiber, with a coalescing alternative. It is neither
 a frequency law nor a classification of all endpoint fibers. Here
 “nonmerging” means no synchronized merger by the selected endpoint; it does
 not exclude eventual or asynchronous convergence.
+
+### Phase-component acceptance — Entry 7
+
+The independent reviewer returned **ACCEPT**, with no blocking correction,
+for Entry 7 at complete work SHA-256
+`d9cffb581ac3bfb254af057a84bb5e3562e384baf6aabee089cb027b2f358140`.
+Inspected phase receipt SHA-256:
+`8872cac1f9449f1371c75f025d4a66347c735bdb58f80f493eccf6ee867ffc45`.
+The reviewer read the entry, checker and receipt without executing a
+trajectory or editing the mathematics. The existing 3,395-step replay is
+the author's separate fixed verification, not a reviewer execution.
+
+The complete component sizes $2,2,1,1,1$ were accepted for both declared
+move types: the invariant free-zero budgets $2,2,1,0,0$ permit exactly the
+listed allocations, and every resulting vertex has maximum odd run below
+T4-D's 144 requirement. Both unit-gap pairs are actual, merge first at
+time three, and pay the general-clock EDIT1 interface with $M=1,N=0$.
+The selected roots follow the stated affine conjugacies and source-gap
+signs; the checker does not separately assert all five conjugacy identities,
+which were accepted analytically. Exact quality margins and the distinction
+between each source's first-descent time and its minimum clock were checked.
+
+Scientific disposition: **ACCEPT** the complete five-phase classification
+and its root/descent comparison, **RESTRICT** it to the supplied phases and
+declared graph. AGATE4 retains attribution for W1 and the first qualifying
+same-endpoint pair. There is no universal phase law, prevalence estimate,
+or classification of all endpoint rivals. No further computation was
+requested. Entries 8–9 were added later and require a separate final delta.
+
+### Closing delta acceptance — Entries 8–9
+
+The independent reviewer returned **ACCEPT** for mathematics and the scoped
+scientific consequence, with no blocking corrections, at complete work
+SHA-256:
+`557c7592b75327cf812f6193c35821a49bc930d77c8943b8d3485598e4a09f45`.
+This review reuses the previously accepted T4-A–F and Entry 7 and covers
+the added T4-G/H and conditional continuation only. The reviewer separately
+fetched and read REC2 blob `e384b067e73bc9c9c881f4a3944d92380c008fb5`
+and AGATE4/01 section 10.3 at blob
+`27c9337dae95439e0789e397d5d5fb1bc14dd859`.
+No research computation, replay, edit or publication was performed.
+
+| Addition | Disposition |
+|---|---|
+| T4-G component bound | Accept: higher gap quotients would create a forbidden cap edge; the four remaining nonnegative quotients determine a word and at most one admitted source. The explicit sum $5445+2016+450+18=7929$ is correct. |
+| T4-G distances | Accept: ranks 3,2,1,0 each need at most one whole-gap reduction. Source decrease and native survival are supplied by T4-C, giving radius at most four and diameter at most eight. |
+| T4-H early merger | Accept: $2^{j+d}/108\le g<2^{100}$ gives $j+d\le106$, hence first merger by time 107. State equality is transitive along component paths. |
+| T4-H canonical data | Accept with the explicit $y>5$ guard: both finite REC2 guards hold, $k\lambda\ge386$ and $243\lambda<386$ imply $k\ge244$. The common states from 107 onward therefore determine the same first cut and suffix tuple. |
+| Prefix representative | Accept: $x<2^{100}<2^k$ gives $x=r_U$ at this finite row. The common suffix tuple omits the differing $U$ and does not make the full representation noninjective. |
+| Conditional prefix-fiber continuation | Accept as a research target: AGATE4's source confirms the canonical tuple, and the affine inverse source formula is exact. All native, survival, quality and cut obligations remain explicit; no third source is claimed. |
+
+The reviewer requires the existing scopes to remain: 7,929 bounds one
+isolated-odd component, not all classes in a canonical-suffix fiber;
+the distance guarantee concerns the full source interval, not a
+quality-filtered graph. The exact clock separation explains shared
+canonical data without a REC3 low-state, signed-mass or correction-budget
+conclusion. No probability law, optimality assertion or new rival follows.
+
+This closes independent analytic review of Entries 1–4 and 6–9. Entry 5's
+literature comparison remains outside this reviewer's independent remit.
+The factual source/return appendix and active header updates are not new
+mathematical claims. Before those header updates, a byte comparison of the
+complete mathematical assembly recovered the exact reviewed SHA-256 above;
+its proof text was unchanged by the appended handoff.
