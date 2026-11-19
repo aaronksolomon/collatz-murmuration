@@ -96,3 +96,18 @@ assembly through §§10–11 was independently accepted at SHA-256
 the appended disposition is in `plateau-review.md`. The original `result.json`
 remains byte-for-byte unchanged at SHA-256
 `377f36e33cfbb473a88e587198ca19b8f124b4ec64542198d13dc01e33949505`.
+
+
+## Pinned peer-proof verification
+
+The later lead uptake checks three already supplied finite arguments rather
+than running a new source panel. `onyx-geometry-review.md` independently
+checks G1–G3, their exact row-power comparison and both displayed short
+guard counterexamples. `jasper-envelope-review.md` independently checks
+J4.14–J4.21, with eight fixed rational/integer comparisons reproduced by
+the standard-library fragment printed in that review. It inspects the prior
+finite checker/receipt without rerunning the 1,128,330-seed verification.
+`quartz-transfer-review.md` is a semantic probability/Fourier review with no
+new numerical execution. The three reviews pin the exact peer source blobs
+and retain their native, conditional and finite-horizon scopes. No producer
+output, saved native trajectory or earlier receipt was altered.
