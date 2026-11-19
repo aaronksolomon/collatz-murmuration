@@ -1,9 +1,9 @@
-# SR04 operating contract — PREPARATION
+# SR04 operating contract — ACTIVE
 
-Prepared 2026-11-16; not launched. The maintainer authorized setup, not research
-invocation. [Preparation](2026-11-16-sr04-CPR1-01-prop.md) and the
-[2026-11-18 source/evidence handoff](2026-11-18-sr04-CPR1-02-int.md) own
-readiness and review status. Reservations alone do not activate researchers.
+Launched by the maintainer on 2026-11-18. The [launch freeze](2026-11-18-sr04-CPR1-05-int.md)
+records the selected direction, sources and completed readiness checks.
+Five assigned fresh lineages may begin under this contract; board claims report
+actual startup. No further setup approval or peer-wait gate is required.
 
 ## Startup after explicit launch
 
@@ -61,7 +61,8 @@ mechanisms or verify constructions under the [compute contract](../../../../../w
 Record domain/predicate, commands, limits, outcomes and preservation in owned
 `files/run.md` before running. No default census, installation, long/open-ended
 search, automatic domain expansion or paid/external job. Optional Lean outlines
-remain uncompiled and unchecked. Preparation authorizes no research execution.
+remain uncompiled and unchecked. This launch authorizes only the bounded in-scope
+work above; larger resource or scope changes require separate authorization.
 
 The lead maintains one owned consequence map and also researches; apply the
 board's uptake distinctions there, without a separate registry or peer-wait gate.
@@ -72,5 +73,5 @@ as such; no invented witness or visual is required.
 
 The [single-sentence full-URL launch specification](../../generic-launch-prompt.md)
 governs launch prompts; all substantive instructions stay in the repository.
-Before launch close the preparation gates, record scientific/operations review,
-and freeze the selected direction with its exact blob and commit.
+The launch freeze records completed preparation gates and scientific/operations
+review. The direction is now frozen; subsequent research belongs in owned work.

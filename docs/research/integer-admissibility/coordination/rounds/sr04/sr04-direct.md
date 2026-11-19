@@ -1,6 +1,7 @@
 # SR04 — Mechanics of integer realization and return
 
-Status: **PREPARATION — not launched**, 2026-11-16.
+Status: **ACTIVE — direction frozen at launch**, 2026-11-18.
+[Launch freeze](2026-11-18-sr04-CPR1-05-int.md).
 [2026-11-18 evidence handoff](2026-11-18-sr04-CPR1-02-int.md) · [Operating contract and required intake](AGENTS.md) · [Source selection](sr04-prior-map.md).
 
 ## Discovery question
@@ -190,7 +191,7 @@ Keep conditional attachment, proved method limits and unresolved existence disti
 Research remains open beyond the initial suggested lanes on the board.
 
 Bounded discriminating code is allowed only on actual invocation under AGENTS;
-no census, expanded search or paid model dispatch is implied by preparation.
+no census, expanded search or paid model dispatch is authorized by launch.
 Preserve exact parameters for actual trajectories and lawful comparisons so
 Codex can add height, seam, correction and endpoint-precision maps to the existing
 closure notebook. Do not fabricate a trajectory visualization for an abstract

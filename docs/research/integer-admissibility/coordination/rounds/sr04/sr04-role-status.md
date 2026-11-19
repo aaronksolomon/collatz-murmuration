@@ -1,22 +1,24 @@
-# SR04 role/status board — PREPARATION
+# SR04 role/status board — ACTIVE
 
 [Contract / intake](AGENTS.md) · [Direction](sr04-direct.md) ·
 [Source map](sr04-prior-map.md) · [Preparation](2026-11-16-sr04-CPR1-01-prop.md).
-Reservations only; not launched or invoked. Five new lineages are proposed.
+Launched 2026-11-18; five fresh lineages assigned, awaiting their actual ID claims.
+[Launch freeze](2026-11-18-sr04-CPR1-05-int.md).
 [2026-11-18 source/evidence readiness](2026-11-18-sr04-CPR1-02-int.md):
-SR03 core integrated and portable evidence published; explicit launch remains pending.
+SR03 core integrated and portable evidence published; preparation gates closed.
 [GSRD1 coordination disposition](2026-11-18-sr04-CPR1-03-int.md).
 
 ## Current wave instructions
 
-**2026-11-18 19:04:41 -0800 (America/Los_Angeles) — proposed wave 1; inactive.**
+**2026-11-18 19:07:25 -0800 (America/Los_Angeles) — wave 1; active.**
 
 Discover how integer admission, shape and recovery jointly determine realized
 return on 485/306. Treat the 0.1 hypothesis as an adversary, never an assumption
 or a proof quota. Both an explicit verified integer witness and a rigorous
 existence theorem for the exact target would refute it; rational controls and
 failures of proposed methods do not. Follow the direction's population and
-precision conventions. No work begins from this draft; launch will activate it.
+precision conventions. Begin under the operating contract after the ID-only claim
+and required intake; no lead or peer wait is required.
 
 At first substantive uptake, use the lead's existing consequence map to identify
 the strongest applicable prior, the missing implication, and the new prediction
@@ -44,8 +46,8 @@ metadata, venue acceptance and asymptotic analogies are not imported premises.
 | **JASPER4** | What makes low-state descent capable or incapable of the required recovery on an open 485/306 path? | Keep the same low state, prefix attachment, remaining counts and endpoint. Use finite recovery guards; cycle-minimum and phase-specific inventory laws need a proved transfer. Explain a family or a new relation. Broader mathematical approaches are welcome. |
 
 The starts avoid immediate overlap, not restrict methods. All researchers may
-pursue construction, existence, explanation and adverse outcomes. After eventual
-launch, complete the ID-only claim, full intake, then publish direction before
+pursue construction, existence, explanation and adverse outcomes. Complete the
+ID-only claim, full intake, then publish direction before
 substantial work; alternate significant work and next direction throughout.
 
 ## Claim registry — ID-only first commit after launch

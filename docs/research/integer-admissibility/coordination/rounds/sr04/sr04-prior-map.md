@@ -1,9 +1,10 @@
-# SR04 focused source map — preparation
+# SR04 focused source map — launch selection
 
 Updated 2026-11-18. Connected source pointers, not a self-contained theorem export.
 [SR03 adoption and dispositions](../sr03/2026-11-18-sr03-CPR1-10-int.md) and
 [portable evidence/review handoff](2026-11-18-sr04-CPR1-02-int.md) govern status.
-Unselected source statements remain explicitly source-only. SR04 is unlaunched.
+Unselected source statements remain explicitly source-only.
+[Launch freeze and selected versions](2026-11-18-sr04-CPR1-05-int.md).
 
 ## Common intake
 
