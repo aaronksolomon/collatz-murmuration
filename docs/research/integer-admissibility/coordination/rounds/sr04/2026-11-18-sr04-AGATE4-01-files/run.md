@@ -65,3 +65,14 @@ PASS on 27 checks. The checker imports no producer code. It verifies exact quali
 survival, first descent485, native least residue and seed parameters. No new search
 was performed by validation. The ordinary-scale existence branch is attained;
 next work is analytic mechanism analysis, with no domain expansion.
+
+## Fixed-witness follow-on validation
+
+The independently authored `verify_plateau.py` replays five algebraically
+prescribed windows through W1, both immediate outer boundaries, and the q=1
+native lift. This is saved-control verification, with no seed search. It also
+checks all 484 proper-prefix coefficient inequalities and the full contraction.
+`plateau-verification.json` reports PASS on 25 checks. Command: `python
+verify_plateau.py`. The analytic statements and complete appended assembly
+were independently accepted in `plateau-review.md`; exact reviewed hashes are
+recorded there. The original discovery result and initial receipt are unchanged.
