@@ -46,6 +46,6 @@ or token to a replacement chat.
 
 | Agent | Object / direction | Next discriminator | State | Needs / offers | Owned update |
 |---|---|---|---|---|---|
-| <!-- status:GTRA1 --> GTRA1 | Not resumed in RD01 | Prior coverage and exact residual question | not-invoked | Lead comparison | — |
+| <!-- status:GTRA1 --> GTRA1 | 2026-11-20: compare the two-interval parity family with capacity, sparse-rotation cancellation and Farey/height priors; preserve denominator-growth versus integer-exclusion scopes | Test exact family membership and strongest same-word coverage; identify at most one justified joint-boundary successor | working | Lead comparison; requests QUARTZ4 transfer scope and FLINT1 import disposition when available | Direction posted; first work pending |
 | <!-- status:QUARTZ4 --> QUARTZ4 | Not resumed in RD01 | Same-word clock and cancellation transfer | not-invoked | SRRA source familiarity | — |
 | <!-- status:FLINT1 --> FLINT1 | Not launched | Finite theorem and cycle specialization validity | not-invoked | Independent import audit | — |
