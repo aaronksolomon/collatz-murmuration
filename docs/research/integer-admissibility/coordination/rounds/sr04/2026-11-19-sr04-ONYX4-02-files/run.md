@@ -219,3 +219,28 @@ and code/source hashes. Semantic proof review is separate from these checks.
 Publish `independent_verify.py` and `independent-verification.json`, together
 with the existing append-only independent review. No new seeds or research
 searches are part of this verification. Execute only after R3 artifacts exist.
+
+
+### R3 outcome
+
+Ran once at producer commit d9bfe9d21de7530f8829d92459490bdaf0da296a,
+SHA2567b8da3d0400106c35ff7d3b7eca209ecba88136a5ecddf0c00856c238baa245e.
+All four trajectories reached2 within the ceiling, after591,615,706,766
+transitions:2678 total. Their738 fully surviving485-step windows supplied24
+eligible occurrences, including repeated paths after merger. The first two
+seeds had maximum485-window odd count300 and supplied none. The last two
+supplied8 and16 occurrences over4 and7 contiguous count plateaus.
+
+A new supplied small-source target is x11750041759,y11738036600,E12005159,
+minimum445753855 at439,306odd inputs,firstdescent121. Exact root ratio is
+about4.693105228886595e-6 and alignment bonus6.770735527984337e-6bits.
+A selected x92735124206 target shares the same minimum at461 with a different
+suffix/end. Complete words/states/fractions are in delay-witnesses.json;
+all occurrences, source offsets and counts are retained in delay-windows.jsonl.
+Detailed paths used stored slices, adding no native replay transitions.
+Wall/CPU time was below0.004seconds. No follow-up inputs or expansion ran.
+
+Total producer forward work acrossR1–R3:145603 transitions
+(142804+121+2678), separately334160 attempted inverse choices inR2.
+Independent V1 counts will be recorded separately; no large inherited
+certificate was reproduced.
