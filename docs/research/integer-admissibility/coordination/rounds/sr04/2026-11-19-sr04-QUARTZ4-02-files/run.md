@@ -1,9 +1,9 @@
 # QUARTZ4/02 bounded saved-certificate analysis
 
 2026-11-19, America/Los_Angeles. Owner QUARTZ4, continuing SR04 wave 2.
-Run series: **Q4B-CERT1**. Status: **primary complete; independent verification
-preregistered and prepared, not yet executed**. Earlier entries retain their
-historical execution state.
+Run series: **Q4B-CERT1; Q4B-FIXED2**. Status: **saved-data analysis and
+independent verification PASS; fixed-two continuation test preregistered,
+not yet executed**. Earlier entries retain their historical execution state.
 Authority: explicit user resume and the connected-researcher bounded-compute
 provision in SR04/AGENTS.md and the shared coordination/computation contracts.
 Scientific work: [QUARTZ4/02 §§4–5](../2026-11-19-sr04-QUARTZ4-02-work.md).
@@ -159,3 +159,87 @@ resource/checkpoint limits remain exactly the preregistered verification.
 The checker reconstructs completion numerators from saved word positions;
 it neither imports the analyzer nor replays trajectories. Its verification
 will be recorded in the next appended outcome.
+
+### Independent saved-data verification outcome
+
+The exact independent command completed with status `pass`, reconstructing
+all 16,579 saved rows, the two exact minima and their complete singleton
+tie sets. Its progress and partial receipts were persisted. No trajectory
+was replayed or generated, and no process remains active. The full outcome
+is `analysis/verification.json`; the mathematical use still requires the
+actual carrier, endpoint direction and row-specific native history.
+
+## Q4B-FIXED2 — preregistered adverse test of the two minimizing states
+
+Status at this entry: **not yet executed**. This is a separately declared
+fixed-object continuation check, under the standing bounded-research
+authorization. It does not change Q4B-CERT1's saved-data-only domain.
+
+### Exact question, inputs and outcome routes
+
+Check only the two unique minimizing saved states from completed Q4B-CERT1:
+`1411` and `71527`. For each, follow the shortcut map until its first state
+at most two or a maximum of 240 transitions, whichever comes first.
+Maximum total transitions: 480. No other seed, phase, perturbation or
+automatic expansion is allowed. These are partial future controls for
+prospective canonical states, not claimed full-row target paths.
+
+The scientific predicate is whether the complete preterminal peak is less
+than $\theta M_B$, where $M_B=2256663$ and $\theta=3^{306}/2^{485}$.
+Also record the simpler strict comparison with 2250000. Every eligible
+full-row entrance is at least $M_B$ and has selected endpoint above
+$\theta M_B$. A terminated future whose peak is lower cannot attach to
+that endpoint. Preserve exact states, parities, peak and its first clock,
+counts, termination and both integer comparison results.
+
+If a candidate cannot recover high enough, dispose of it as an unattainable
+minimizer of the necessary interval bound. If it can, retain its exact
+available times/counts without inferring the missing incoming prefix. If
+termination or verification fails, retain partial evidence and make no
+complete-future exclusion. Neither favorable nor adverse output authorizes
+processing a third state or improving the scalar minimum by repeated search.
+
+### Execution, independence and resource limits
+
+Author `fixed_tails.py` and an independently authored
+`verify_fixed_tails.py` in this matching directory before running them.
+Producer command from the repository root:
+
+```bash
+python -u docs/research/integer-admissibility/coordination/rounds/sr04/2026-11-19-sr04-QUARTZ4-02-files/fixed_tails.py --output docs/research/integer-admissibility/coordination/rounds/sr04/2026-11-19-sr04-QUARTZ4-02-files/analysis/fixed-tails.json
+```
+
+Independent checker command:
+
+```bash
+python -u docs/research/integer-admissibility/coordination/rounds/sr04/2026-11-19-sr04-QUARTZ4-02-files/verify_fixed_tails.py --input docs/research/integer-admissibility/coordination/rounds/sr04/2026-11-19-sr04-QUARTZ4-02-files/analysis/fixed-tails.json --output docs/research/integer-admissibility/coordination/rounds/sr04/2026-11-19-sr04-QUARTZ4-02-files/analysis/fixed-verification.json
+```
+
+The checker reads supplied states and checks every edge, exact seed set,
+first termination, counts, peak and threshold comparisons without importing
+the producer or starting another seed search. Each process has at most
+60 seconds, 512 MiB and 10 MiB output; use platform-managed exec with early
+yield, stdout progress and durable partial output after each completed seed.
+Code hashes and publication commits will be recorded before launch. Output
+and independent receipt are preserved here; append actual outcomes below.
+
+### Fixed-two pre-execution identity and saved-data preservation
+
+The completed Q4B-CERT1 summary, minimizing rows and independent receipt
+are now published, respectively at commits
+`689657a0ceb4a3cce605384430e810273c852887`,
+`bae5e241400c5dbbfee9985857d4b7841eb8d8c1`, and
+`054a9a7f23113858de65b52f54f2253efde8df64`.
+The independent receipt SHA256 is
+`660cfc1975ce40eeb4928d71fdb1886e2fcb410d27055331e0b61a685716de3b`.
+
+The fixed-two producer is published at commit
+`0d662e72f3563be3b6db65f068688a916d1f7578`, SHA256
+`483bf805db6a054b31441758cacbc2ff007e57d90f0a0f079911e76d8c617b65`.
+The separately authored checker is published at commit
+`029267b1e63038858007fb8d762ef2f6f7e70ec9`, SHA256
+`f8cf73cbc1394596103f9955345d9654a4e62030929ab750ba49fb20337df5c8`.
+Both have been source-inspected and syntax-parsed only; neither has been
+executed. The fixed-two preregistration and these pins are published before
+either exact command above. The input states, stopping rule, two strict
+peak predicates, maximum 480 transitions and resource limits are unchanged.
