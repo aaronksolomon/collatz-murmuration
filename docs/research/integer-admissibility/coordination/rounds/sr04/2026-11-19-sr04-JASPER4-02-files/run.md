@@ -214,3 +214,24 @@ expected stdout hash. No retry, adaptive expansion, extra parameter, source
 search, installation or background process occurred. The later paired bound
 is an analytical strict improvement over the checked87-based quantity; it
 was not added to this fixed computational domain after invocation.
+
+## Independent semantic review and closure
+
+The retained independent-review.md accepts proof correctness and the scoped
+scientific consequences through Entry8, with the explicit ordinal-block and
+integer-dyadic-index clarifications. Review SHA-256:
+`54655a02a80022572547abd4b521f77d7e4e214427fe614cd9ef5d26b1cf7932`.
+Accepted pre-return work SHA-256:
+`28b095ec0dcfec3286033a303572a7091359a51d543bb477640fb66af409f77c`;
+accepted substantive-body SHA-256:
+`2332a60ad1eb1defcbbc5abb0f12158b97a5f46335b13322d0dc4c5ddefde8a9`.
+The final header/return entry does not change that accepted body.
+
+All three declared runs are complete. Author/interface checking, the bounded
+constructive beam, independent fixed validation, and semantic proof review are
+kept separate. No research process remains. Source-format/JSON/link/hash checks
+and remote publication readbacks are document/evidence checks, not new research
+runs. No installation or metered external research job was used; separate token
+or monetary usage telemetry is unavailable. Mathematical preparation used two
+coauthor helpers and one independent reviewer, with their roles disclosed in
+the work and review rather than treated as independent duplicated charges.
