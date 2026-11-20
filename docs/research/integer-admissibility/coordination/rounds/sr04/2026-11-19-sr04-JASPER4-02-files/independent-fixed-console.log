@@ -1,0 +1,8 @@
+START independent fixed C; no producer imports; one invocation
+CASE saved_80_60_tail PASS; cumulative_transitions=80
+CASE full_family_A PASS; cumulative_transitions=565
+CASE full_family_B PASS; cumulative_transitions=1050
+CASE local_second_reset_t0 PASS; cumulative_transitions=1060
+CASE local_second_reset_t2 PASS; cumulative_transitions=1070
+CASE fixed_exact_comparisons PASS; cumulative_transitions=1070
+RESULT {"checks": 88, "kappa76_decimal": "0.302070413287018904260892733079", "kappa87_decimal": "0.284890740599191971316608890547", "native_cases": 5, "native_transitions": 1070, "records": 6, "status": "PASS"}
