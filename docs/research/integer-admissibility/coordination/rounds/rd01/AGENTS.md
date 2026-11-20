@@ -1,11 +1,12 @@
-# RD01 operating contract — PREPARED, NOT LAUNCHED
+# RD01 operating contract — READY FOR MAINTAINER LAUNCH
 
-This three-person rational-denominator comparison pilot is prepared locally;
-publication and maintainer launch remain pending. Saving this setup does not
-invoke workers or reopen SR04. Read the [preparation record](2026-11-20-rd01-CPR1-01-prop.md).
-After publication, explicit maintainer invocation with this round's launch prompt
-activates the assigned pilot; no additional worker confirmation is required.
-Codex records the launch freeze separately. Until then do not begin research.
+This three-person rational-denominator comparison pilot is ready for maintainer
+launch. Publication is authorized; the earlier local-only hold is superseded by
+the [preparation record's publication addendum](2026-11-20-rd01-CPR1-01-prop.md#publication-addendum).
+Explicit maintainer invocation with this round's launch prompt activates the
+assigned pilot; no additional worker confirmation is required. Codex records
+the launch freeze separately; that receipt is not a worker wait gate. Saving or
+publishing this setup does not itself invoke workers or reopen SR04.
 
 ## Startup and intake
 

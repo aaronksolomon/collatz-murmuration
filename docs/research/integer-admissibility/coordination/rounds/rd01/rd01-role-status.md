@@ -1,12 +1,13 @@
-# RD01 role/status board — PREPARED
+# RD01 role/status board — READY FOR MAINTAINER LAUNCH
 
 [Contract / intake](AGENTS.md) · [Direction](rd01-direct.md) ·
 [Prior map](rd01-prior-map.md) · [Preparation record](2026-11-20-rd01-CPR1-01-prop.md).
-Local setup only; no worker invocation or publication authorized by preparation.
+Publication authorized; workers begin on explicit maintainer invocation, with no
+additional confirmation or receipt wait. No workers have been invoked by setup.
 
 ## Current wave instructions
 
-**2026-11-20 14:20:39 -0800 (America/Los_Angeles) — comparison/audit pilot prepared; awaiting publication and maintainer launch.**
+**2026-11-20 14:38:16 -0800 (America/Los_Angeles) — comparison/audit pilot ready for publication and maintainer launch; prior local-only hold lifted.**
 
 After explicit launch, determine whether simple finite rotation codings leave a
 new denominator-cancellation problem after the strongest existing results.
