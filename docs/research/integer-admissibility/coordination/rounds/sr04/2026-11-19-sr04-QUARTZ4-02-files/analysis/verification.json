@@ -1,0 +1,114 @@
+{
+  "analysis_elapsed_seconds": 0.186595,
+  "certificate_path": "data/sr-locked-rows/certificate-485.csv.gz",
+  "checker": "quartz4-wave2-independent-numerator-checker-v2",
+  "comparison": {
+    "claimed_witnesses_are_minimizers": true,
+    "complete_tie_sets_agree": true,
+    "complete_tie_sets_checked": true,
+    "counts_agree": true,
+    "exact_minima_agree": true,
+    "summary_bytes": 6116,
+    "summary_sha256": "6f6f8614ccf2b23c95d1ec9b9120e2b85c73d6cefcd776e9fce2898abdbdade4"
+  },
+  "expected_certificate_sha256": "882654bd950fb558248b582fd7cec50ba8070880620a405355feb75468d76b7f",
+  "independent": {
+    "certificate_bytes": 123099,
+    "certificate_sha256": "882654bd950fb558248b582fd7cec50ba8070880620a405355feb75468d76b7f",
+    "constants": {
+      "D": "102065376400825306534437391838939444403106454408085639783964140880896699835673006969445010534504805079858638689074275443284439551032910142670903",
+      "n": 485,
+      "u": 306
+    },
+    "counts": {
+      "reasons": {
+        "geometry": 11647,
+        "lower": 282,
+        "upper": 4650
+      },
+      "total": 16579
+    },
+    "min_bounds": {
+      "ascending": {
+        "denominator": "144014246101564507520091159884743556052783207169808837735173402782945243468134612833886909864186279967680539190283802650474344206507436211308644133",
+        "j": 3,
+        "m": 1411,
+        "numerator": "132481347129052398775146948595440659903064323671482608554632398763091517410866702984302603166220924907380844239907559247478331387743047834490792",
+        "reason": "lower",
+        "s": 2,
+        "word": "110",
+        "z": 1588
+      },
+      "descending": {
+        "denominator": "7300430177821831700488703326063821639820995364447141556827603104787898249146183169503493268501525192947048849513415699631806107766730963774821678881",
+        "j": 8,
+        "m": 71527,
+        "numerator": "5665507742243506385487650955909897558289542438755728013049357171967646635732487073806630338955495448802516087144592674575823093206747340020480",
+        "reason": "upper",
+        "s": 7,
+        "word": "11101111",
+        "z": 611063
+      }
+    },
+    "min_ties": {
+      "ascending": [
+        {
+          "denominator": "144014246101564507520091159884743556052783207169808837735173402782945243468134612833886909864186279967680539190283802650474344206507436211308644133",
+          "j": 3,
+          "m": 1411,
+          "numerator": "132481347129052398775146948595440659903064323671482608554632398763091517410866702984302603166220924907380844239907559247478331387743047834490792",
+          "reason": "lower",
+          "s": 2,
+          "word": "110",
+          "z": 1588
+        }
+      ],
+      "descending": [
+        {
+          "denominator": "7300430177821831700488703326063821639820995364447141556827603104787898249146183169503493268501525192947048849513415699631806107766730963774821678881",
+          "j": 8,
+          "m": 71527,
+          "numerator": "5665507742243506385487650955909897558289542438755728013049357171967646635732487073806630338955495448802516087144592674575823093206747340020480",
+          "reason": "upper",
+          "s": 7,
+          "word": "11101111",
+          "z": 611063
+        }
+      ]
+    },
+    "tie_counts": {
+      "ascending": 1,
+      "descending": 1
+    }
+  },
+  "limits": {
+    "analysis_seconds": 60.0,
+    "certificate_input_bytes": 16777216,
+    "memory_bytes": 536870912,
+    "output_bytes": 10485760,
+    "progress_record_interval": 512,
+    "records": 16579,
+    "summary_input_bytes": 4194304
+  },
+  "partial_checkpoint_path": "docs/research/integer-admissibility/coordination/rounds/sr04/2026-11-19-sr04-QUARTZ4-02-files/analysis/verification.partial.json",
+  "progress_log_path": "docs/research/integer-admissibility/coordination/rounds/sr04/2026-11-19-sr04-QUARTZ4-02-files/analysis/verification.progress.jsonl",
+  "resource_limits": {
+    "RLIMIT_AS": {
+      "applied": true,
+      "hard": 536870912,
+      "soft": 536870912
+    },
+    "RLIMIT_FSIZE": {
+      "applied": true,
+      "hard": 10485760,
+      "soft": 10485760
+    },
+    "artifact_bytes": 10485760,
+    "logical_guards": "fixed 16579-row domain, capped inputs, aggregate artifact-byte checks",
+    "memory_bytes": 536870912
+  },
+  "scope": "saved-certificate gap-summary verification; no trajectory replay or carrier search",
+  "status": "pass",
+  "summary_path": "docs/research/integer-admissibility/coordination/rounds/sr04/2026-11-19-sr04-QUARTZ4-02-files/analysis/summary.json",
+  "verification_boundary": "independent implementation check, not sole mathematical acceptance"
+}
