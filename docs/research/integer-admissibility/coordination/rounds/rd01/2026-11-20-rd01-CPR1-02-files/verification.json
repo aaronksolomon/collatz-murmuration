@@ -1,0 +1,30 @@
+{
+  "source_commit": "d05f3eaa31fe871a5de859842b07b51ef892c84c",
+  "scope": "unchanged five-fixture replay and named exact coefficient checks only",
+  "command": [
+    "/Library/Developer/CommandLineTools/usr/bin/python3",
+    "/private/tmp/collatz-sr04-publish-20261116/docs/research/integer-admissibility/coordination/rounds/rd01/2026-11-20-rd01-QUARTZ4-01-files/verify_controls.py",
+    "--output",
+    "/private/tmp/collatz-sr04-publish-20261116/working_data/rd01-integration/20261120-153537/controls.json",
+    "--events",
+    "/private/tmp/collatz-sr04-publish-20261116/working_data/rd01-integration/20261120-153537/events.jsonl"
+  ],
+  "timeout_seconds": 15,
+  "python": "3.9.6 (default, Apr 30 2025, 02:07:17) \n[Clang 17.0.0 (clang-1700.0.13.5)]",
+  "returncode": 0,
+  "matches_source_receipt": true,
+  "presentations": 5,
+  "arrows": 49,
+  "checks": {
+    "exponent_coefficient": true,
+    "log_coefficient": true,
+    "constant_coefficient": true,
+    "n_2pow19_base": true,
+    "geometric_sum": true,
+    "geometric_scaled_plus_one": true
+  },
+  "checker_sha256": "215914550972574a670115d7d24a0368358d9141954b7bbffeb886dc8538155d",
+  "output_sha256": "8e1f83eedcc9cc155c6ff25ebf5376248500bb01854636453f7909620837ea4a",
+  "source_paper173_sha256": "1c6b24689501b879337606c115ec71cc7e56e4e380d8d1856752e0fa5c1aacf1",
+  "local_outputs": "/private/tmp/collatz-sr04-publish-20261116/working_data/rd01-integration/20261120-153537"
+}

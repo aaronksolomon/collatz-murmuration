@@ -1,33 +1,25 @@
-# RD01 role/status board — READY FOR MAINTAINER LAUNCH
+# RD01 role/status board — PILOT CLOSED; INTEGRATION DRAFT
 
-[Contract / intake](AGENTS.md) · [Direction](rd01-direct.md) ·
-[Prior map](rd01-prior-map.md) · [Preparation record](2026-11-20-rd01-CPR1-01-prop.md).
-Publication authorized; workers begin on explicit maintainer invocation, with no
-additional confirmation or receipt wait. No workers have been invoked by setup.
+[Contract](AGENTS.md) · [Frozen direction](rd01-direct.md) ·
+[Source map](rd01-prior-map.md) · [Disposition receipt](2026-11-20-rd01-CPR1-02-int.md).
+Local closure preparation only; no new worker invocation or publication.
 
 ## Current wave instructions
 
-**2026-11-20 14:38:16 -0800 (America/Los_Angeles) — comparison/audit pilot ready for publication and maintainer launch; prior local-only hold lifted.**
+**2026-11-20 15:35:37 -0800 (America/Los_Angeles) — bounded pilot complete; no new wave or resume assigned.**
 
-After explicit launch, determine whether simple finite rotation codings leave a
-new denominator-cancellation problem after the strongest existing results.
-Start independently in the lanes below, preserve the same rational orbit across
-clock translations, and separate external theorem validity from novelty and
-usefulness. Consolidate into GTRA1's one owned comparison/disposition table;
-prune covered statements, hold unsupported imports, and recommend at most one
-precise residual mechanism target. No broad search or canonical promotion in
-this wave. Read heuristics and discovery-alignment guidance on intake.
+All three returns are complete. GTRA1 C11/C6 covers effective denominator growth
+for the full primitive at-most-two-interval shortcut family; QUARTZ4 independently
+accepts the same-word transfer and bound. FLINT1's qualitative 173/minimum import
+has its own scoped acceptance and is not a premise of that effective theorem.
+The proposed high-complexity residual search is pruned for this entry family.
 
-| Worker | Suggested start and distinct output | Cross-review / stopping boundary |
-|---|---|---|
-| **GTRA1 — lead, resume existing scout** | Compare fixed two-interval parity family against elementary capacity/two-mismatch, strongest applicable Armstrong and Farey results; produce a covered/residual/unresolved map and one justified successor | Independently check QUARTZ4's clock/coverage transfer; do not self-certify the 173 import or call a proposed bound established |
-| **QUARTZ4 — resume existing SR04 lineage** | Prove the same-word parity/odd-only dictionary and numerator/gcd interface; place the denominator-295 and one-interval controls, explicitly testing family membership | Challenge GTRA1's proposed residual family using stronger prior coverage; finish with exact transfer scope even if no new family survives |
-| **FLINT1 — fresh independent auditor** | Audit 173/v1 finite theorem §§1,4–8 and cycle-minimum specialization; identify exact imported arithmetic hypotheses, denominator dependence and quantifier order | Audit GTRA1's conditional consequence independently; report accepted scope or first proof gap, not a paper-wide endorsement based on examples |
-
-Workers are free to improve their route inside this question. These are starting
-lanes, not compulsory proof architectures. Missing peer outputs are conditional
-debts, not a reason to wait indefinitely. Return once the bounded comparison or
-audit has an evidence-backed disposition; further research requires a new wave.
+The [local integration candidate](2026-11-20-rd01-CPR1-02-files/rotation-denominator-results.md)
+is not yet canonical: one independent final-assembly review is recommended in
+the disposition receipt. That recommendation does not dispatch an agent. No
+agent should continue the old research lanes automatically. Preserve the
+source proofs, attribution, separate imports and small-period/general-family
+limits. Status rows below are retained historical returns, not live assignments.
 
 ## Claim registry
 

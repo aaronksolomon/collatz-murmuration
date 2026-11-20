@@ -1,5 +1,12 @@
 # RD01 focused prior map
 
+**Post-return status:** the pilot is complete; use the
+[disposition receipt](2026-11-20-rd01-CPR1-02-int.md) for current acceptance and
+pruning. The intake map below is preserved as its original selection baseline:
+173's “pending” wording is superseded by FLINT1's scoped source audit, and the
+full two-interval effective-growth question is now covered by GTRA1/QUARTZ4.
+No current research assignment follows from the historical intake.
+
 Setup baseline: `846a40667c24a9f435c9d7cf9796c6e9f6a8df31`.
 Read source sections directly; this map selects inputs, not substitute theorems.
 External versions and authority are in the [source register](references/sources.md).

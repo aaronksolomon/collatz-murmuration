@@ -1,12 +1,11 @@
-# RD01 operating contract — READY FOR MAINTAINER LAUNCH
+# RD01 operating contract — PILOT CLOSED
 
-This three-person rational-denominator comparison pilot is ready for maintainer
-launch. Publication is authorized; the earlier local-only hold is superseded by
-the [preparation record's publication addendum](2026-11-20-rd01-CPR1-01-prop.md#publication-addendum).
-Explicit maintainer invocation with this round's launch prompt activates the
-assigned pilot; no additional worker confirmation is required. Codex records
-the launch freeze separately; that receipt is not a worker wait gate. Saving or
-publishing this setup does not itself invoke workers or reopen SR04.
+The three-lane comparison/audit pilot is complete; see the
+[disposition and local integration receipt](2026-11-20-rd01-CPR1-02-int.md).
+No new wave or worker resume is assigned. The canonical assembly is a draft
+pending the independent review recommended there; no review is dispatched by
+this record. The frozen direction and all source returns remain unchanged.
+Rules below are retained for a future explicitly authorized review/continuation.
 
 ## Startup and intake
 

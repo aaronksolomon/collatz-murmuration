@@ -15,3 +15,21 @@ Versions below are fixed; any later version requires an explicit delta assessmen
 The scout supplies fuller source provenance and optional leads. Consult only
 what supports a live claim. No full third-party text is vendored here. This
 coordination register does not create a new canonical research workspace.
+
+## Post-return verification and scope
+
+At local source cutoff `d05f3eaa31fe871a5de859842b07b51ef892c84c`, FLINT1's
+[scoped import audit](../2026-11-20-rd01-FLINT1-01-work.md) accepts 173/v1's
+finite theorem and minimum consumer relative to its named standard imports;
+this supersedes the intake's pending-audit status without certifying the whole
+paper. GTRA1 C11/C6 uses neither 173 nor EXT-1. Additional primary sources
+inspected by Codex on 20 November 2026:
+
+- [Armstrong project's DK height proof §§1–2](https://github.com/stgoa/collatz/blob/84e24fc77d8e2a58c9603b390c0e6e71eaa9c0be/areas/cycles/results/denjoy-koksma-height-bound/README.md): generic finite mean-zero variation/Ostrowski import only.
+- [Armstrong project's inverse-CF proof §§7–10](https://github.com/stgoa/collatz/blob/84e24fc77d8e2a58c9603b390c0e6e71eaa9c0be/areas/cycles/results/four-mismatch-inverse-continued-fraction-bound/README.md): source architecture for independently proved shortcut transfer, with the actual positive addend; earlier EXT-1 exclusions unused.
+- [Armstrong project's Fibonacci four-arc theorem, template (T)](https://github.com/stgoa/collatz/blob/84e24fc77d8e2a58c9603b390c0e6e71eaa9c0be/areas/cycles/results/fibonacci-four-arc-spike-denominator-growth/README.md): comparison-only prior architecture, no imported finite certificates or exclusion.
+- Jeffrey C. Lagarias, *Ternary Expansions of Powers of 2*, arXiv:math/0512006v4, 11 July 2008, Lemma 2.2(1), printed p.10, equation (2.4); [version record](https://arxiv.org/abs/math/0512006v4), [primary full text](https://arxiv.org/pdf/math/0512006v4), [DOI record](https://doi.org/10.48550/arXiv.math/0512006): classical power-separation import for C6 only; C11 is independent of it.
+
+The [disposition receipt](../2026-11-20-rd01-CPR1-02-int.md) records source blobs,
+verification and the final-assembly review still needed. These source inspections
+and reviewed consequences do not establish external priority for the machinery.
