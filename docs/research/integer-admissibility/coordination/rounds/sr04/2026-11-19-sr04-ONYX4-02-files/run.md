@@ -143,3 +143,79 @@ rules out this fixed-tail diagnostic under its inherited floor. A grammar/beam
 failure only identifies that construction's limit and retains the missing
 full incoming attachment. No census or automatic parameter expansion.
 **Status before execution:** not run; code not yet written.
+
+
+### R2 outcome
+
+Ran once at producer commit ee2b0fb04fa83d316b4323c53808a95e25f3e4f4,
+SHA256 aa0e7986ad1df30216bb445e7250f8547404fd4715301cb60de745e7dea56696.
+The fixed121-step tail matched85 odds and the selected endpoint. Initial
+rational intervals overlapped. The retained grammar emptied at depth164,
+after334160 attempted choices, with64314 beam discards and no full attachment.
+Only121 forward verification transitions occurred; no candidate replay was
+possible. Wall/CPU time were below0.76seconds. This is a nonexhaustive
+construction failure; the full fixed-tail inverse problem remains open.
+
+## R3 — Four supplied long-delay ordinary trajectories (preregistered)
+
+**Why this distinct control matters.** R1's simple forced-rise family did not
+supply the row; R2's inverse grammar did not pay the incoming attachment.
+Four supplied long-delay ordinary sources instead already pay a long actual
+trajectory. Long delay does not guarantee the306-odd count in485 steps.
+Inspect whether actual count-changing excursions and re-entry supply root
+alignment; do not optimize a record or enlarge either preceding panel.
+
+**Source of inputs.** OEIS A284668, entries8 through11 as read2026-11-19:
+63728127,670617279,9780657630,75128138247.
+https://oeis.org/A284668 (and its internal record) is used only to select
+these four integers. No record/minimality theorem, published stopping count,
+or statistical representativeness is imported. All trajectories and row
+counts will be computed directly. The primary linked Roosendaal page timed
+out; that unavailable page is not evidence for a claim. These four sources
+all lie below the inherited B; their later window sources need not do so.
+
+**Domain and predicate.** Exactly these four trajectories, stopped at first
+1/2 or2048 shortcut steps. Keep every fully surviving485-step window and its
+odd count; report every306-count window with exact x,y,rho and alignment.
+No Q, height, direction or first-descent filter. Record the initial and maximum
+window counts and group consecutive306-count offsets into actual plateaus.
+Report best alignment only within this fixed panel, with all exact hits retained;
+no follow-up source selection or scale expansion is authorized by a hit or null.
+
+**Resources.** At most8192 native transitions,10CPU/30wall seconds,4096-bit
+integers,16MiB output. Detailed selected evidence uses already stored state
+slices, not additional trajectory replays. Flush a checkpoint per trajectory
+and each attained window; preserve partial evidence on resource stopping.
+Standard library only; reuse the exact arithmetic diagnostic routine from
+family_probe.py at its recorded SHA, without importing or running its main.
+
+**Command.**
+
+```bash
+python -u docs/research/integer-admissibility/coordination/rounds/sr04/2026-11-19-sr04-ONYX4-02-files/delay_probe.py
+```
+
+**Outputs.** `delay-progress.jsonl`, `delay-windows.jsonl`,
+`delay-summary.json`, `delay-witnesses.json`. Actual full-row hits would
+support only their supplied paths. Null count hits show that long delay alone
+did not pay this row for these four trajectories. No new record claim.
+**Status before execution:** not run.
+
+## V1 — Independent evidence and fixed arithmetic verification (preregistered)
+
+A nonauthor checker may independently replay precisely the396 R1 inputs and
+four R3 inputs, each through first1/2 or2048 steps, plus the one121-step R2
+tail: at most819321 forward transitions. Recompute all eligible windows,
+compare producer counts and recorded exact native paths, and check detailed
+numerators, root diagnostics and canonical locations without importing either
+producer. Check R2 saved representative reverse routes and count arithmetic,
+at most48841 inverse operations; do not repeat or enlarge its search.
+
+Fixed integer/rational comparisons: the inherited row gap; R_minus and R_plus
+canonical bounds; R_plus<72059;2*R_plus<191069;
+F_A/theta<2^34 and F/theta<2^37;3^221>2^349; exact selected alignment fractions;
+and code/source hashes. Semantic proof review is separate from these checks.
+30CPU/60wall seconds, no installed packages, no full suite,16MiB output.
+Publish `independent_verify.py` and `independent-verification.json`, together
+with the existing append-only independent review. No new seeds or research
+searches are part of this verification. Execute only after R3 artifacts exist.
