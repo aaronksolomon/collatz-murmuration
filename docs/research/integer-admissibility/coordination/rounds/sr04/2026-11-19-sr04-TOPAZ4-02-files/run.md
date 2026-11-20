@@ -80,3 +80,32 @@ record immediately to `verification.jsonl`; preserve final
 `verification.json`. Partial evidence remains after failure or interruption.
 No generator, existing-census recomputation, installation or external job
 is invoked. Status at preregistration: **not run**.
+
+## Completed invocation — 2026-11-19
+
+The registered command ran once after publication of this manifest and
+the verifier. **PASS**: all thirteen records, exactly eight full-row replays
+plus the single ten-step control, **3,890** transitions. Internal elapsed
+time was **0.021622724 seconds**; Python **3.12.14**. Both saved-input hashes
+matched. No adverse input, automatic retry or domain expansion occurred.
+
+The fixed scalar tests at q=66,138,306 all passed. The saved phase gain
+remained tiny (about 1.71921503529e-22 bits), so this is limited calibration,
+not fixed-row sharpness or evidence of absent small-source targets.
+Continuation is analytic: test count re-entry and the late native prefix
+attachment, including a common-prehistory obstruction for an existing
+coordinated-merger family. No further computation is scheduled by this run.
+
+Preserved files:
+
+| File | SHA-256 | Bytes |
+|---|---|---:|
+| `verify_alignment_budgets.py` | `6a22a612a643817c2bfc6763404c1b71b0f71dbb81e4585eea07866fb23ad024` | 15756 |
+| `verification.json` | `e6ed9b49b7adf7ae5973b5bb6c036f1da5cecfbbe4b7b4882c8f3251ecfb8b32` | 88354 |
+| `verification.jsonl` | `bb3224cc9faca5e47ad128d587dde67d7274f3ec225d4f245bf93ac215f00ac3` | 62531 |
+
+The output files total 150,885 bytes, below the 4-MiB ceiling. The verifier
+was published at commit `00306854fe645e008873557b72d4d966d3e03fb0` before
+execution; the final JSON receipt was published at
+`58425987f8d2c6222102d499386b68e5f11755c0`. General proofs are independently
+reviewed separately; this run establishes only the registered finite checks.
