@@ -271,3 +271,12 @@ Total original producer forward work and independent replay are each145603
 transitions (291206 combined), plus334160 original inverse choices and13366
 independent saved-route inverse operations, tracked separately. All runs are
 finished; no background computation remains.
+
+
+V1 receipt clarification:376107 assertions passed. Native eligibility,
+affine identities and rational ranking decisions use exact arithmetic;
+some assertions check decimal tolerance, metadata or resource accounting.
+The earlier adjective“exact” does not apply to every assertion. There is
+no changed data, failed assertion or additional run. Entry6's two-step
+count-return controls use only already independently verified R3 rows and
+explicit algebra; the peer-tail trimming uses the inherited fixed receipt.
