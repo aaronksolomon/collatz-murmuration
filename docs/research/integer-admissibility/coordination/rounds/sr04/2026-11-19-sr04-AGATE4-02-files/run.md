@@ -174,3 +174,53 @@ The independent assembly review accepts work sections6–7 at the stated
 source pins. See recovery-independent-verification.json,
 forced-pairs-independent-verification.json, and recovery-assembly-review.md.
 No ceiling was reached, catalogue replayed, source added or domain expanded.
+
+## Fourth discriminator — one newly supplied small-source path
+
+Preregistered 2026-11-19 before execution, after checkpoint2 and board direction
+commit b212284bb58e54a10dcc73daeadfde25fc75fd11. A material peer result changes
+the occupancy question: ONYX4/02 Entry4, blob
+c3946c4553710b8b76c487bc0889d7931935a508, supplies one exact native window.
+The fixed input is x=11750041759, exactly485 shortcut transitions, predicted
+endpoint11738036600 and306 odd inputs. Compare only its saved record under key
+11750041759 in ONYX4/02-files/delay-witnesses.json, blob
+80b0225940949a2a9568ae34bbfbc42c981048dd. Do not replay its generating seed,
+the other saved witness, the four-trajectory panel or any adjacent window.
+
+Independent checker verify_small_source_uptake.py, without reading or importing
+ONYX producer code, shall regenerate all486 states and485 parity bits; verify
+endpoint, count, survival, first descent121, unique minimum445753855 at439,
+canonical argmax of306*j-485*a_j over0<=j<485, and274 prior odd inputs.
+Check exact affine numerator, own rational root, root/source ratio, signed
+miss, relative root gap, correction product and the saved exact fractions.
+Report descriptive alignment precision separately from row precision.
+Use exact integers/Fractions for all decisions and Decimal precision120 for
+descriptive logarithms. Check x<B, allstates>M=2256663, 0<delta<1, and the
+saved word's initial111. No native transition outside this one window.
+
+The separate analytic consequence uses accepted A2.4: a component touching
+x<=B has only carry coordinates k0,k1 available. Initialgap0,z0=z1=0 from
+111 force r0=r1=k0=k1=s=0, so this attained fixed-cut component is a singleton.
+Record this as a conditional application of the accepted theorem, not as
+component enumeration, sharpness of the1/3000 bound, or attainment of a
+nontrivial local merger. Do not perform the redundant delta-minus1/3000
+calculation proposed before inspection of the supplied word.
+
+Command from this directory: python verify_small_source_uptake.py --source
+<pinned-local-copy-of-ONYX4-02-files/delay-witnesses.json>. The published script
+may default to the same repository-relative peer path. In this partial checkout
+the read-only source is the exact wave2_current cached copy, whose Git blob
+must match the pin above. Standard library only; one supplied entrance,
+485 transitions,30wall seconds,128MiB. Flush start/final records, save a partial
+receipt immediately, and preserve full regenerated states, exact diagnostics,
+source pins and check outcomes in small-source-uptake.json, with progress in
+small-source-uptake-progress.jsonl. Preserve errors or partial results.
+
+Favored result: independently adopt small-source occupancy and its tiny genuine
+alignment, while recording the singleton local class. Adverse result: retain
+the exact mismatch without adopting peer attainment; fix only implementation
+errors with failed evidence preserved. No neighboring source, word, clock or
+cutoff is selected after either result. This is peer-data verification and
+scientific uptake, not a new source search or another claimed discovery of the
+witness. A symbolic independent review of its local-class consequence is
+permitted; no second numerical replay is needed.
