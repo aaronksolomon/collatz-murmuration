@@ -1,42 +1,58 @@
 # SR04 role/status board — ACTIVE
 
 [Contract / intake](AGENTS.md) · [Direction](sr04-direct.md) ·
-[Source map](sr04-prior-map.md) · [Preparation](2026-11-16-sr04-CPR1-01-prop.md).
-Launched 2026-11-18; all five wave-1 agents returned. Wave 2 is prepared for
-maintainer resume with the same IDs/tokens; no agent is claimed to be running.
-[Launch freeze](2026-11-18-sr04-CPR1-05-int.md).
-[2026-11-18 source/evidence readiness](2026-11-18-sr04-CPR1-02-int.md):
-SR03 core integrated and portable evidence published; preparation gates closed.
-[GSRD1 coordination disposition](2026-11-18-sr04-CPR1-03-int.md).
+[Source map](sr04-prior-map.md) · [Launch freeze](2026-11-18-sr04-CPR1-05-int.md).
+All five wave-2 agents have returned. The consolidation pass below is prepared
+for maintainer resume of **AGATE4, QUARTZ4 and TOPAZ4**; no agent is running
+by virtue of this board update. Existing IDs/tokens persist.
 
 ## Current wave instructions
 
-**2026-11-19 17:13:35 -0800 (America/Los_Angeles) — wave 2; prepared for resume.**
+**2026-11-20 08:33:07 -0800 (America/Los_Angeles) — wave 3: consolidate, prune, review and prepare integration.**
 
-Read the [root-alignment supplement](2026-11-19-sr04-CPR1-06-int.md) and
-heuristics §12: understand how small the relative entrance/root gap can be on
-one native 485/306 path, and why; smaller gap means larger alignment bonus.
-Separate row precision, root alignment and entrance normalization. The 0.1
-adversary is refuted and is no longer the target or a population filter. Start
-from the existing finite alignment guard, including its unresolved small-source
-regime; no census or attainable-result quota. Preserve competing mechanisms.
-Use owned02 successors and existing direction/work checkpoints; briefly retain,
-absorb or prune your wave-1 core while pursuing explanatory novelty. Existing
-resource and review rules apply; no peer-wait gate or repeat literature survey.
+Read the [source-pinned handoff](2026-11-20-sr04-CPR1-07-int.md), the
+[root-alignment framing](2026-11-19-sr04-CPR1-06-int.md), heuristics §12 and
+relevant final peer returns. Preserve the discovery question: what now explains
+native entrance/root alignment, and what joint dependence remains unknown?
+This is a bounded consolidation pass, not a continuation of the research
+extensions listed in the old status rows. No new search, census or literature
+survey is selected; small checks needed to repair or validate the selected
+assembly remain subject to the existing owned run-record rules.
 
-## Suggested starts — fluid, one common discovery question
+Produce the smallest useful promotion proposal, with exact statements/proofs,
+source and review pins, dependencies, and proposed canonical destinations.
+Separate analytic claims, finite-certificate consumers and illustrative native
+witnesses. Give each substantive wave-2 contribution a disposition in the lead's
+single map: recommend promotion, absorb into a stronger statement, retain as
+source-only evidence/open continuation, or prune from active pursuit (with reason).
+Pruning preserves source files. Reuse accepted unchanged reviews; independently
+review changed statements and combinations. Do not count one correction product
+several times, turn a necessary carrier into attainment, or a truncated search
+into exclusion. Preserve both uncovered native history and covered-row
+attainment/sharpness as open where the sources leave them open.
 
-| Agent | Suggested starting question |
+## Selected consolidation roles
+
+| Agent | Bounded task and deliverable |
 |---|---|
-| **AGATE4 — sole mathematical lead** | Keep the explanatory map centered on native root alignment: which coupling makes the existing recovery separation work, where is it loose, and what would distinguish the strongest competing account? Consolidate only the wave-1 core that supports this question. |
-| **ONYX4** | Seek actual full-row families with a meaningful alignment bonus, rather than a smaller denominator in Q; investigate the small-source regime left open by the existing guard or how attained alignment approaches that guard, with a mechanism-driven bounded probe if useful. |
-| **TOPAZ4** | Which lawful shape/phase changes raise the root relative to the native entrance? Use matched actual paths and explain changed correction and attachment; test beyond the already classified local edit components where justified. |
-| **QUARTZ4** | What arithmetic or Diophantine information survives conditioning on root proximity itself? Develop a useful joint statement or representation, keeping the actual source/root dependence; the old Q-event and unconditioned mixing are not substitutes. |
-| **JASPER4** | Couple correction-producing low states to attainable recovery on the same prefix/suffix: why can or cannot the needed correction balance coexist with the endpoint? Seek an explanatory or sharp native family, not just another scalar cutoff. |
+| **AGATE4 — lead / integration selection** | Own a `03-prop` with the minimal combined adoption proposal and disposition map for all five returns. Reconcile late peer acceptances with earlier source-held notes. Incorporate ONYX's actual witness/re-entry evidence and JASPER's selected-tail correction result with attribution and exact scope; absorb superseded first-odd-count and local-component bounds. Propose exact destination edits, not canonical writes. Explain what the selected core newly explains and what it does not. |
+| **QUARTZ4 — structural assembly / cross-review** | Own a `03-prop` for the source-order, root-transport and exact native-history chain, retaining the two remaining branches and finite-evidence dependencies. Mark numerical carrier refinements as corollaries unless independently reusable. Separately review TOPAZ-derived phase/count-return statements selected by AGATE, where you are not a material coauthor; reuse earlier review for unchanged claims. |
+| **TOPAZ4 — independent consequence / integration audit** | Own a `03-rev` auditing QUARTZ's proposed core and AGATE's combined selection against final sources. Check hypotheses, shared correction accounting, review coverage, overlap, destination choice and unproved attachment. Review only portions where you are not a material coauthor; QUARTZ covers your changed contributions. Give exact accept/restrict/hold dispositions and the smallest remaining integration issue. |
+| **ONYX4, JASPER4 — remain paused** | Their final `02` work, reviews and evidence are inputs. No resume needed unless a specific source repair cannot be settled by the three assigned agents. |
 
-All five pursue the shared question independently; starts reduce overlap, not
-restrict methods. Existing source links and review receipts remain in the prior
-map. The role/status rows below are last wave-1 reports until each agent resumes.
+All three can begin from existing sources independently; no polling or peer-wait
+gate. Publish direction before work, then significant work and updated direction.
+For an assembly unavailable during your pass, identify its exact pending delta
+rather than pre-accept it or stall. At return, pin reviewed versions and name any
+remaining review obligation. A material coauthor cannot supply sole independent
+acceptance. Codex will perform canonical integration after the selected package
+and reviews are ready; agents edit only owned files and their own status rows.
+Preserve exact native trajectory parameters and artifact pointers for subsequent
+notebook integration; no notebook edits are assigned here. Return
+`awaiting-resume` with dispositions, open questions and evidence locations.
+
+The rows below preserve each agent's last report until that agent resumes;
+their research continuations are held during this consolidation pass.
 
 ## Claim registry — ID-only first commit after launch
 
