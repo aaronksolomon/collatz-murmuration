@@ -1,0 +1,1193 @@
+{
+  "status": "PASS",
+  "scope": "Independent replay of exactly three preregistered suffix records",
+  "producer_imported_or_implementation_consulted": false,
+  "native_transitions": 239,
+  "source_candidates_enumerated": 0,
+  "inherited_recovery_catalogue_replayed": false,
+  "limitations": [
+    "The inherited receipt's exhaustive coverage is cited, not rerun.",
+    "Only the stated first-low cut and signature are tested.",
+    "A nonempty real or integer corridor does not supply a native prefix.",
+    "No global endpoint nonattainment, uniqueness, or optimum is established."
+  ],
+  "preregistration_commit_recorded_by_producer": "db56e6d49f7629150f80000f6acc11ac0dba37be",
+  "input_sha256": {
+    "run.md": "a906c86670b67030d8bb793638ebe1e4740f8048b1e25b2dee46b8eb5771fdc7",
+    "recovery-records.json": "3ab127798bc9fad1ee438a36abd9c53f78009341d8bb6534afe325aef2019c06",
+    "recovery-progress.jsonl": "c6d9a169626ab466b5ac60e3615bb56a339a0e5248bb785b7f006af256288edf",
+    "data/sr-recovery-envelope/verification.json": "80850f7941c14a271b06fa6d6fe5d3a893ee5b7c62b06f476247206d9c953ca6",
+    "verify_recovery_records_independent.py": "6b94fd9bc9e832c5922d45c3cf78daf3c64203f7158848b0118e077a5fc71c92"
+  },
+  "summary": {
+    "verified_selected_suffixes": 3,
+    "excluded_at_specified_first_low_cut": 2,
+    "unresolved_relaxed_passes": 1
+  },
+  "checks_total": 217,
+  "checks_passed": 217,
+  "failed_checks": [],
+  "checks": [
+    {
+      "name": "domain.exactly_three_saved_cases",
+      "pass": true
+    },
+    {
+      "name": "domain.exactly_three_progress_records",
+      "pass": true
+    },
+    {
+      "name": "domain.saved_ids_equal_preregistered_order",
+      "pass": true
+    },
+    {
+      "name": "domain.no_full_row_claim",
+      "pass": true
+    },
+    {
+      "name": "source.receipt_digest_matches_evidence",
+      "pass": true
+    },
+    {
+      "name": "source.receipt_path_matches",
+      "pass": true
+    },
+    {
+      "name": "source.inherited_receipt_status",
+      "pass": true
+    },
+    {
+      "name": "constants.M_matches_inherited_cap",
+      "pass": true
+    },
+    {
+      "name": "constants.B_matches_inherited_cap",
+      "pass": true
+    },
+    {
+      "name": "constants.B_is_floor_of_recovery_bound",
+      "pass": true
+    },
+    {
+      "name": "constants.earliest_low_clock_from_lifetime",
+      "pass": true
+    },
+    {
+      "name": "constants.no_low_source_correction_deficit",
+      "pass": true
+    },
+    {
+      "name": "constants.g_positive_and_g_alpha_exact",
+      "pass": true
+    },
+    {
+      "name": "constants.saved_M_B",
+      "pass": true
+    },
+    {
+      "name": "constants.theta.exact",
+      "pass": true
+    },
+    {
+      "name": "constants.theta.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "constants.g.exact",
+      "pass": true
+    },
+    {
+      "name": "constants.g.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "constants.A.exact",
+      "pass": true
+    },
+    {
+      "name": "constants.A.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "constants.alpha.exact",
+      "pass": true
+    },
+    {
+      "name": "constants.alpha.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "constants.near_alignment_endpoint_ratio.lower.exact",
+      "pass": true
+    },
+    {
+      "name": "constants.near_alignment_endpoint_ratio.lower.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "constants.near_alignment_endpoint_ratio.upper.exact",
+      "pass": true
+    },
+    {
+      "name": "constants.near_alignment_endpoint_ratio.upper.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "constants.near_alignment_endpoint_ratio.lower_closed",
+      "pass": true
+    },
+    {
+      "name": "constants.near_alignment_endpoint_ratio.upper_closed",
+      "pass": true
+    },
+    {
+      "name": "constants.near_alignment_endpoint_ratio.empty",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.input_matches_preregistration",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.inherited_record_matches_preregistration",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.native_state_list",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.native_word",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.odd_source_clocks",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.odd_source_values",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.selected_endpoint_and_odd_count",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.selected_segment_survives",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.selected_endpoint_is_segment_peak",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.affine_numerator_from_odd_clocks",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.tail_product_equals_endpoint_ratio",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.clock_and_count_partition",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.first_low_cut_basic_gates",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.positive_prefix_count_forced_by_small_source",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.C_tail.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.C_tail.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.C_tail_from_actual_odd_sources.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.C_tail_from_actual_odd_sources.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.prefix_correction_upper.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.prefix_correction_upper.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.tail_selector_equivalent_to_real_overlap",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.interval_reciprocity",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.endpoint_ratio_corridor.lower.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.endpoint_ratio_corridor.lower.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.endpoint_ratio_corridor.upper.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.endpoint_ratio_corridor.upper.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.endpoint_ratio_corridor.lower_closed",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.endpoint_ratio_corridor.upper_closed",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.endpoint_ratio_corridor.empty",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.first_M_source_corridor.lower.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.first_M_source_corridor.lower.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.first_M_source_corridor.upper.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.first_M_source_corridor.upper.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.first_M_source_corridor.lower_closed",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.first_M_source_corridor.upper_closed",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.first_M_source_corridor.empty",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.near_alignment_source_interval.lower.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.near_alignment_source_interval.lower.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.near_alignment_source_interval.upper.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.near_alignment_source_interval.upper.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.near_alignment_source_interval.lower_closed",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.near_alignment_source_interval.upper_closed",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.near_alignment_source_interval.empty",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.source_interval_intersection.lower.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.source_interval_intersection.lower.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.source_interval_intersection.upper.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.source_interval_intersection.upper.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.source_interval_intersection.lower_closed",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.source_interval_intersection.upper_closed",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.source_interval_intersection.empty",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.producer_predicates",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.producer_disposition",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.producer_exclusion_reasons",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.producer_checks",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.producer_case_status",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.no_native_prefix_attainment_claim",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.progress_identity_status_counts",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.progress_C_tail.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.progress_C_tail.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.progress_ratio_upper_display",
+      "pass": true
+    },
+    {
+      "name": "phase_a_maximum.progress_predicates_and_disposition",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.input_matches_preregistration",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.inherited_record_matches_preregistration",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.native_state_list",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.native_word",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.odd_source_clocks",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.odd_source_values",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.selected_endpoint_and_odd_count",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.selected_segment_survives",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.selected_endpoint_is_segment_peak",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.affine_numerator_from_odd_clocks",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.tail_product_equals_endpoint_ratio",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.clock_and_count_partition",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.first_low_cut_basic_gates",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.positive_prefix_count_forced_by_small_source",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.C_tail.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.C_tail.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.C_tail_from_actual_odd_sources.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.C_tail_from_actual_odd_sources.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.prefix_correction_upper.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.prefix_correction_upper.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.tail_selector_equivalent_to_real_overlap",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.interval_reciprocity",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.endpoint_ratio_corridor.lower.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.endpoint_ratio_corridor.lower.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.endpoint_ratio_corridor.upper.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.endpoint_ratio_corridor.upper.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.endpoint_ratio_corridor.lower_closed",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.endpoint_ratio_corridor.upper_closed",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.endpoint_ratio_corridor.empty",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.first_M_source_corridor.lower.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.first_M_source_corridor.lower.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.first_M_source_corridor.upper.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.first_M_source_corridor.upper.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.first_M_source_corridor.lower_closed",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.first_M_source_corridor.upper_closed",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.first_M_source_corridor.empty",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.near_alignment_source_interval.lower.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.near_alignment_source_interval.lower.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.near_alignment_source_interval.upper.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.near_alignment_source_interval.upper.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.near_alignment_source_interval.lower_closed",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.near_alignment_source_interval.upper_closed",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.near_alignment_source_interval.empty",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.source_interval_intersection.lower.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.source_interval_intersection.lower.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.source_interval_intersection.upper.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.source_interval_intersection.upper.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.source_interval_intersection.lower_closed",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.source_interval_intersection.upper_closed",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.source_interval_intersection.empty",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.producer_predicates",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.producer_disposition",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.producer_exclusion_reasons",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.producer_checks",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.producer_case_status",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.no_native_prefix_attainment_claim",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.progress_identity_status_counts",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.progress_C_tail.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.progress_C_tail.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.progress_ratio_upper_display",
+      "pass": true
+    },
+    {
+      "name": "phase_b_maximum.progress_predicates_and_disposition",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.input_matches_preregistration",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.inherited_record_matches_preregistration",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.native_state_list",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.native_word",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.odd_source_clocks",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.odd_source_values",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.selected_endpoint_and_odd_count",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.selected_segment_survives",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.selected_endpoint_is_segment_peak",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.affine_numerator_from_odd_clocks",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.tail_product_equals_endpoint_ratio",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.clock_and_count_partition",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.first_low_cut_basic_gates",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.positive_prefix_count_forced_by_small_source",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.C_tail.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.C_tail.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.C_tail_from_actual_odd_sources.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.C_tail_from_actual_odd_sources.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.prefix_correction_upper.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.prefix_correction_upper.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.tail_selector_equivalent_to_real_overlap",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.interval_reciprocity",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.endpoint_ratio_corridor.lower.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.endpoint_ratio_corridor.lower.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.endpoint_ratio_corridor.upper.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.endpoint_ratio_corridor.upper.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.endpoint_ratio_corridor.lower_closed",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.endpoint_ratio_corridor.upper_closed",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.endpoint_ratio_corridor.empty",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.first_M_source_corridor.lower.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.first_M_source_corridor.lower.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.first_M_source_corridor.upper.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.first_M_source_corridor.upper.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.first_M_source_corridor.lower_closed",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.first_M_source_corridor.upper_closed",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.first_M_source_corridor.empty",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.near_alignment_source_interval.lower.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.near_alignment_source_interval.lower.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.near_alignment_source_interval.upper.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.near_alignment_source_interval.upper.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.near_alignment_source_interval.lower_closed",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.near_alignment_source_interval.upper_closed",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.near_alignment_source_interval.empty",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.source_interval_intersection.lower.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.source_interval_intersection.lower.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.source_interval_intersection.upper.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.source_interval_intersection.upper.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.source_interval_intersection.lower_closed",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.source_interval_intersection.upper_closed",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.source_interval_intersection.empty",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.producer_predicates",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.producer_disposition",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.producer_exclusion_reasons",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.producer_checks",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.producer_case_status",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.no_native_prefix_attainment_claim",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.progress_identity_status_counts",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.progress_C_tail.exact",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.progress_C_tail.descriptive_40_digit_rounding",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.progress_ratio_upper_display",
+      "pass": true
+    },
+    {
+      "name": "phase_b_longest_at_peak.progress_predicates_and_disposition",
+      "pass": true
+    },
+    {
+      "name": "domain.exact_native_transition_budget",
+      "pass": true
+    },
+    {
+      "name": "domain.preregistered_limits",
+      "pass": true
+    },
+    {
+      "name": "summary.producer_summary_matches",
+      "pass": true
+    },
+    {
+      "name": "summary.producer_status",
+      "pass": true
+    },
+    {
+      "name": "summary.completed_within_wall_limit",
+      "pass": true
+    }
+  ],
+  "cases": [
+    {
+      "id": "phase_a_maximum",
+      "m": 159487,
+      "L": 35,
+      "q": 32,
+      "y": 8601188876,
+      "j": 450,
+      "p": 274,
+      "native_transitions": 35,
+      "word": "11111111011101111111111111011111111",
+      "states_sha256_of_compact_json": "7830c5f9a429c4e1b97af529694a67bba5b9e613da9f0641c2ddf55362aa37fa",
+      "minimum_selected_state": 159487,
+      "affine_numerator": "1968573698428801",
+      "C_tail": {
+        "numerator": "295534599433111994368",
+        "denominator": "295532630859413565567",
+        "decimal_50_digits_descriptive_only": "1.0000066611043684217121612621142754719188728624225"
+      },
+      "endpoint_ratio_corridor": {
+        "lower": {
+          "numerator": "115803660226231232353403607484884355340786000393293363654212321743707863731080941463127040471325701846267103623299018674708382845810895352411",
+          "denominator": "115921327621733456153040006148634179170459199691938295480114027396722618143341494597524232105186009780589332283418573920085633009942865641472",
+          "decimal_50_digits_descriptive_only": "0.99898493747512806277798788481565999692736419024430"
+        },
+        "upper": {
+          "numerator": "27002198796735922096703113226040208985510983110273269669160722823725032573521442089437307290651755353026972861402914471536060401018631189398747584298934466824953536715341320670733148389611622184083412503640312085573635900302864662576120982281030892064590588282468658094717866187742895735304034342322672972490903460989647897174604194151251336310868388779946319159661343873329456145334431165656511263096930980985992028292468343163141514321449359324078903682230216690958379786785931763394380440021238957867120557741954598216183697722315840974066694533446268249417240493494242427687901502506770475127787520767438131188188591672247214917740240079529489798886782377903689697805381154437697273093974023140477130244647053440848072532941108165066080719448179486926989059656951801544184414014564561683336674777849105530379996324440429560170822748143224666561818057328740894886574660515086063194581641725425394841013512104888332132707978281288224321753909764604994958278398589783500903463807324597478157475041948040527667556545495877388000962119769471175983027678575091709984522338791801724720558961046000609172483735672387735180477906095136108197603984786204835009110226694844776512955285567015722800868273619203572753574070499997350947776370475842679006886624152580474746950436830511203863519039773170192980522938810423160509358573487752794758758372016968039038673255312865750717241673289957104109445847732586878054778264472390094009344009855256306616880205050423381734505117227660764973956362380157166982202066247289150805416888322139900062698665525629500571335351582959973527662525806600564465430899019870263629692511162518468088327618490752098310548572938493435381271177167858340861197575230339257345797606291129740165376154900479929564941556128356604532160607150086117922427320081624202430248260498046875",
+          "denominator": "27028541625684901835081758722330395361716921012296917462228546780791329591826741892881047645370703613177919944672718309826672113280407434150033326057418690920214867502563902199662655220329405342183919541478352264513681843804926972404477094244426962161230798544203243289382986513015039813861320061360667189509369649686947268594680947370974102149146453204685188008076393414544378708007728845245575047839470196321411440407530669870081997220207590746715803737110017884824028098795664376760912514720288636685441734507463665987697072857596823502839566462441887994426584307406150429612717778725061865457386988230165033725200142716984491625054283983932398616982702079638387220144931635832138519648477282871867075068056808432985488370589672222793891755115131328443170093423244626819811862767874834127722732986703459826575760432390240810464559908437095460113346698393908103244255288239355673108676831945325865857676740198115852706510712336294910357744920763143518466648824849248315579154453879801817544610146886734494352833166742846876666393174444426756664799366661265172118470661894587011539993413990493404785583549197697508161911072620267973216687467417174579276024004753051150823731205666995461961925423338077378201311514593176417747129230834693672511084282714039578052907048862083462802956649391782990316224914672365980210825795241948681981253874636482311637717786054481308041790403957567104935479243866238662422315538032798786812537431767893757265670765175204841427151488292968722930014001360834760469569887334924000699540377586474100573155178906097138630464878713309956742267358941994054332084664329185634745202827621589582076869413986861284234263502963995221390177201186234700624126264591900240439244317443825366670266237104473155131381347139333678543599417648558543339880549623104798309368793988595712",
+          "decimal_50_digits_descriptive_only": "0.99902536994730243006712623180847379713816955176720"
+        },
+        "lower_closed": false,
+        "upper_closed": true,
+        "empty": false
+      },
+      "first_M_source_corridor": {
+        "lower": {
+          "numerator": "108114166502739607340327034889321581446867684049187669848914187123165318367306967571524190581482814452711679778690873239306688453121629736600133304229674763680859470010255608798650620881317621368735678165913409058054727375219707889617908376977707848644923194176812973157531946052060159255445280245442668758037478598747789074378723789483896408596585812818740752032305573658177514832030915380982300191357880785285645761630122679480327988880830362986863214948440071539296112395182657507043650058881154546741766938029854663950788291430387294011358265849767551977706337229624601718450871114900247461829547952920660134900800570867937966500217135935729594467930808318553548880579726543328554078593909131487468300272227233731941953482358688891175567020460525313772680373692978507279247451071499336510890931946813839306303041729560963241858239633748381840453386793575632412977021152957422692434707327781303463430706960792463410826042849345179641430979683052574073866595299396993262316617815519207270178440587546937977411332666971387506665572697777707026659197466645060688473882647578348046159973655961973619142334196790790032647644290481071892866749869668698317104096019012204603294924822667981847847701693352309512805246058372705670988516923338774690044337130856158312211628195448333851211826597567131961264899658689463920843303180967794727925015498545929246550871144217925232167161615830268419741916975464954649689262152131195147250149727071575029062683060700819365708605953171874891720056005443339041878279549339696002798161510345896402292620715624388554521859514853239826969069435767976217328338657316742538980811310486358328307477655947445136937054011855980885560708804744938802496505058367600961756977269775301466681064948417892620525525388557334714174397670594234173359522198492419193237475175954382848",
+          "denominator": "12557426274909730093783427446287465521533087705803924805783196626886877154781569798159752580069609136683245118126581398669455471689670259206500691799915529177342779568251546285766343815194983137855889355377672599581981741056636999992381510065577075028803535964796621956993688595633576799647079087034187794525024431513087445970697781082537565385219608926977047427256773043024363482346312407920437934164919264114991178943838992689103930948928674275553208387528597129696785319976704003445200214445907702151532456472918220435174035223600333816953466716754502880384016575103165972000404425257627827089603616683763255700973211216457056171145166736845177400978995721755472213074271363989378471634424795831202314476251505323110438591392285182072814055687145213634296691920221379193526461987469352572016080339751909212872397954973325741054601042174916502350653906197857987782932002441047691832866404188669229191340693495492230431382043414756527349512379090606541382630323064089634998250819634528615440429047938065778462766335138843607461765554080582743842086361631987819626400371953325641500798946550653846691546009794838382842403660335634795888002301688418281402758130384227956587872648672674362418392856424562753784398616431451261132741282904408890000469569575618966908476681999797165651042512822582129275647330319326967659236215329799389355373747528884303058140752454214912286152044402545034454349004918927385756330769115127658084621282233661441858973173443156176883147946454959706188391978932358544329309327096929641150885424793985142601209244983741710625044226308400380034934382625270262448044815622239924233326421449703073856008934591265961317577545980397529120029605157508386686518602259485718725564517549203852718825543391301725701083909613872129800750399031272763750166632235050201416015625",
+          "decimal_50_digits_descriptive_only": "8609580031.4397460655072949289618778582890012913662"
+        },
+        "upper": {
+          "numerator": "463685310486933824612160024594536716681836798767753181920456109586890472573365978390096928420744039122357329133674295680342532039771462565888",
+          "denominator": "53854722595086624791567294253606322196887890033258404011456018975443721545863628568050080555550261280539331629623903947721369789769",
+          "decimal_50_digits_descriptive_only": "8609928491.7538064490916452176759451698629186411635"
+        },
+        "lower_closed": true,
+        "upper_closed": false,
+        "empty": false
+      },
+      "near_alignment_source_interval": {
+        "lower": {
+          "numerator": "8807617409024",
+          "denominator": "1025",
+          "decimal_50_digits_descriptive_only": "8592797472.2185365853658536585365853658536585365854"
+        },
+        "upper": {
+          "numerator": "8807617409024",
+          "denominator": "1023",
+          "decimal_50_digits_descriptive_only": "8609596685.2629521016617790811339198435972629521017"
+        },
+        "lower_closed": true,
+        "upper_closed": true,
+        "empty": false
+      },
+      "source_interval_intersection": {
+        "lower": {
+          "numerator": "108114166502739607340327034889321581446867684049187669848914187123165318367306967571524190581482814452711679778690873239306688453121629736600133304229674763680859470010255608798650620881317621368735678165913409058054727375219707889617908376977707848644923194176812973157531946052060159255445280245442668758037478598747789074378723789483896408596585812818740752032305573658177514832030915380982300191357880785285645761630122679480327988880830362986863214948440071539296112395182657507043650058881154546741766938029854663950788291430387294011358265849767551977706337229624601718450871114900247461829547952920660134900800570867937966500217135935729594467930808318553548880579726543328554078593909131487468300272227233731941953482358688891175567020460525313772680373692978507279247451071499336510890931946813839306303041729560963241858239633748381840453386793575632412977021152957422692434707327781303463430706960792463410826042849345179641430979683052574073866595299396993262316617815519207270178440587546937977411332666971387506665572697777707026659197466645060688473882647578348046159973655961973619142334196790790032647644290481071892866749869668698317104096019012204603294924822667981847847701693352309512805246058372705670988516923338774690044337130856158312211628195448333851211826597567131961264899658689463920843303180967794727925015498545929246550871144217925232167161615830268419741916975464954649689262152131195147250149727071575029062683060700819365708605953171874891720056005443339041878279549339696002798161510345896402292620715624388554521859514853239826969069435767976217328338657316742538980811310486358328307477655947445136937054011855980885560708804744938802496505058367600961756977269775301466681064948417892620525525388557334714174397670594234173359522198492419193237475175954382848",
+          "denominator": "12557426274909730093783427446287465521533087705803924805783196626886877154781569798159752580069609136683245118126581398669455471689670259206500691799915529177342779568251546285766343815194983137855889355377672599581981741056636999992381510065577075028803535964796621956993688595633576799647079087034187794525024431513087445970697781082537565385219608926977047427256773043024363482346312407920437934164919264114991178943838992689103930948928674275553208387528597129696785319976704003445200214445907702151532456472918220435174035223600333816953466716754502880384016575103165972000404425257627827089603616683763255700973211216457056171145166736845177400978995721755472213074271363989378471634424795831202314476251505323110438591392285182072814055687145213634296691920221379193526461987469352572016080339751909212872397954973325741054601042174916502350653906197857987782932002441047691832866404188669229191340693495492230431382043414756527349512379090606541382630323064089634998250819634528615440429047938065778462766335138843607461765554080582743842086361631987819626400371953325641500798946550653846691546009794838382842403660335634795888002301688418281402758130384227956587872648672674362418392856424562753784398616431451261132741282904408890000469569575618966908476681999797165651042512822582129275647330319326967659236215329799389355373747528884303058140752454214912286152044402545034454349004918927385756330769115127658084621282233661441858973173443156176883147946454959706188391978932358544329309327096929641150885424793985142601209244983741710625044226308400380034934382625270262448044815622239924233326421449703073856008934591265961317577545980397529120029605157508386686518602259485718725564517549203852718825543391301725701083909613872129800750399031272763750166632235050201416015625",
+          "decimal_50_digits_descriptive_only": "8609580031.4397460655072949289618778582890012913662"
+        },
+        "upper": {
+          "numerator": "8807617409024",
+          "denominator": "1023",
+          "decimal_50_digits_descriptive_only": "8609596685.2629521016617790811339198435972629521017"
+        },
+        "lower_closed": true,
+        "upper_closed": true,
+        "empty": false
+      },
+      "bounded_integer_source_interval": {
+        "lower": 8609580032,
+        "upper": 8609596685,
+        "empty": false,
+        "count_by_endpoint_subtraction_only": 16654
+      },
+      "necessary_mod_3_attachment_passes": true,
+      "tail_selector_passes": true,
+      "kappa_upper_minus_threshold": {
+        "numerator": "52231232353173569676533712089400514488778652423415391383608149319514499218499186026293372234067596296979176165613183828397223849153133626400161493723845090441544322891031812351231020819776803969446089184774443268198923528439168132635198952003108595366689968738285109667747494472171260938226334428309533789055101223038021910239892944201058351961408468831530499087561728968432158741118111371347140116517278175716244710652462854519051652127552701689597207220307975000152930497527626398503928606853053441949928345877214802735287431514369179119835127858661235213397325793316854102393487494802898386262017966618003735714719634778460288548169800150164928477468264949340180122303406176076218590956365164612867086394234847921553338339919052261124250152778921751749528065812055251273768923980323316796022577973301291126283097444844247732136491712307483738299069983092524393840330651635860425001998796136274213409348372201938605967812509226962405224275644233833882160483552029382492121466162654575310803407875109969364817392427822737563469909462804822783780045331679635698620902971145809022571873857295602511107909453603491381199756723865423510938723929840283160464133935277203700379905554436094765043077354785741912274182790832046103320530636012035363947183378825969485680008332119442205902734308865740778712531291912701082412811470078287251815617435417158414178033828272077835830273754810799880157815436339326234518957201462262053196673073383098539196481834951285309831559978144312428702817526346708403243255465661825309655635652590603384458473932847427814286227768483540026287332323301202029911120693599230920545677278094587705147290987358299170092926611490574482820904657072561899558943704544485107238376058109204748849668179111499118198585838681534013923307824995035027122557760717400478459472330651",
+        "denominator": "27028541625684901835081758722330395361716921012296917462228546780791329591826741892881047645370703613177919944672718309826672113280407434150033326057418690920214867502563902199662655220329405342183919541478352264513681843804926972404477094244426962161230798544203243289382986513015039813861320061360667189509369649686947268594680947370974102149146453204685188008076393414544378708007728845245575047839470196321411440407530669870081997220207590746715803737110017884824028098795664376760912514720288636685441734507463665987697072857596823502839566462441887994426584307406150429612717778725061865457386988230165033725200142716984491625054283983932398616982702079638387220144931635832138519648477282871867075068056808432985488370589672222793891755115131328443170093423244626819811862767874834127722732986703459826575760432390240810464559908437095460113346698393908103244255288239355673108676831945325865857676740198115852706510712336294910357744920763143518466648824849248315579154453879801817544610146886734494352833166742846876666393174444426756664799366661265172118470661894587011539993413990493404785583549197697508161911072620267973216687467417174579276024004753051150823731205666995461961925423338077378201311514593176417747129230834693672511084282714039578052907048862083462802956649391782990316224914672365980210825795241948681981253874636482311637717786054481308041790403957567104935479243866238662422315538032798786812537431767893757265670765175204841427151488292968722930014001360834760469569887334924000699540377586474100573155178906097138630464878713309956742267358941994054332084664329185634745202827621589582076869413986861284234263502963995221390177201186234700624126264591900240439244317443825366670266237104473155131381347139333678543599417648558543339880549623104798309368793988595712",
+        "decimal_50_digits_descriptive_only": "0.0000019324473024300671262318084737971381695517672036099"
+      },
+      "disposition": "UNRESOLVED_RELAXED_PASS",
+      "exclusion_reasons": [],
+      "full_row_native_attachment_established": false
+    },
+    {
+      "id": "phase_b_maximum",
+      "m": 1988859,
+      "L": 83,
+      "q": 62,
+      "y": 78457189112,
+      "j": 402,
+      "p": 244,
+      "native_transitions": 83,
+      "word": "11011011111011111100110001100111101111011111101011101110111000111111111111101011111",
+      "states_sha256_of_compact_json": "e9b3a1e9cd1b1e1efc39bdef258ba73fc6f56fc7d8257507aa0d313889bee977",
+      "minimum_selected_state": 1988859,
+      "affine_numerator": "1043310282471226274490635476765",
+      "C_tail": {
+        "numerator": "758791373215076480973399499730845696",
+        "denominator": "758790329904794009747125009095368931",
+        "decimal_50_digits_descriptive_only": "1.0000013749651799096216684879911761694182421915898"
+      },
+      "endpoint_ratio_corridor": {
+        "lower": {
+          "numerator": "855081783641088587846815191734157399791370923115962440011346789411469457827503619484054476198560917880916675303760491702131653",
+          "denominator": "855955151713675155119080291418456365561250722236756107750812056198345981479465460251653637946563607881963157784424434488049664",
+          "decimal_50_digits_descriptive_only": "0.99897965673687689083644406248243174230360283590322"
+        },
+        "upper": {
+          "numerator": "15984624884232394980826950693987013841028624252322188949745379478759083216541460515776814781077126763698034810906195342111183741768108901498652936658647928412010761940936551327563349045948994537361603777346560072652376855173479492087755054279529726616309938474335392391650162796520735457871611579335667279957761925396812003624700745395054161961679633260453714974285943851274789158994105791851702139560162508229301333059369611333290544383799048136354142610980039722470832604453788804811937129279189525991201975438690815958598008112528086427675961395102937328815262055313170088436689928025128164154526248725179632795910470978706340512421319805121393521860313612132916404977838901721015869348860608299959705002493432249640314102119814080844969584586551371490679745855972227050522451440610018676373215147954838328389116850264680991963546513990854643933095036432630715691639040877117004876778181827308784560968175277975318295021691203239253897937225467772484639100285600310877443864917822555730216758809987116581837803064523089541096951252432239263470602825989000431514141413179798120744555139485338083732699338204509392417975034054634528040692155333738062867686684677061000134940871416308795108058460587180093150079174515893514312259623743907489392470508800770741170552424674620898130775482292126421084592116135902389442330238730605720070804993898096245193643420190387990260828444065569234096495929310681365160454331628952792489433774144104740690231590395013238361305286815691614011389166705912635752447066710045808080403191221332270319194019955486998614670461461655624757494109644540003500878810882568359375",
+          "denominator": "16000374660610113160001063787947788304667353982183706933588477304231458273816147689591117060596528630855487634306211610103758460446245196000728659657566986503805110622784813817680793684654527066668812226937244133788052274092447832813365864241130412359188531734676685243274949357395510388910955847036357053090059069494732874312639159542187391418026273135552047419847815000361055052907512821017513161871948679262390694390352264415011384208062660942261759371797192133336656294095813799587786311088930431687456550816502786150200081212708514156145616235337918858406806388910798832926341605140698198656925782485395324729479598172152370166838322493385759462976285931737062316866018871496449888317011198812406398826833553976962836614060805066178505678710840234664055746933306606073203658223876192943656216199444920483635383588109030707244214418227659999137542923958203654020197013558617355686133423584288561519446035235821928450685481308482107485521620367640714839559031341282589404197173516674473287591592019324861174232628181391627599102925666022271198288670909016266404550676353018785408608287827202993486745787433037530794550957106035988214452621485429471421502985301248793839930730647455114425535840868388073376628970865775803996816530917914592120732582182644849483558074191730589618710998276726269569768502407258383168936824853522452340279820616968392583763319824243901976602496726295241324351921503150161943110883912297015623341742226805862186550396283877725253639440166691199893721947465283468665480432954246483146647525447363821846246677885187461059310425429356346176796378861053353966825121050454392832",
+          "decimal_50_digits_descriptive_only": "0.99901566202593423386610580878672187704802566085205"
+        },
+        "lower_closed": false,
+        "upper_closed": true,
+        "empty": false
+      },
+      "first_M_source_corridor": {
+        "lower": {
+          "numerator": "128002997284880905280008510303582306437338831857469655468707818433851666190529181516728936484772229046843901074449692880830067683569961568005829277260535892030440884982278510541446349477236216533350497815497953070304418192739582662506926913929043298873508253877413481946199594859164083111287646776290856424720472555957862994501113276337499131344210185084416379358782520002888440423260102568140105294975589434099125555122818115320091073664501287538094074974377537066693250352766510396702290488711443453499652406532022289201600649701668113249164929882703350867254451111286390663410732841125585589255406259883162597835836785377218961334706579947086075703810287453896498534928150971971599106536089590499251190614668431815702692912486440529428045429686721877312445975466452848585629265791009543549249729595559363869083068704872245657953715345821279993100343391665629232161576108468938845489067388674308492155568281886575427605483850467856859884172962941125718716472250730260715233577388133395786300732736154598889393861025451133020792823405328178169586309367272130131236405410824150283268866302617623947893966299464300246356407656848287905715620971883435771372023882409990350719445845179640915404286726947104587013031766926206431974532247343316736965860657461158795868464593533844716949687986213810156558148019258067065351494598828179618722238564935747140670106558593951215812819973810361930594815372025201295544887071298376124986733937814446897492403170271021802029115521333529599149775579722267749323843463633971865173180203578910574769973423081499688474483403434850769414371030888426831734600968403635142656",
+          "denominator": "1629895239954504270752182151563596163929684297744249672908967876280505838526983552918169937515630098700499038179836782844052063292900286335575844091032740022082861177376772430048548899733770471036255676490166437320617921468976268473966080599089992707136121389659238791888995126763953134561195425492894610135189766587651288031497810909752049283861132805703539105326487939985100205331363877154722722415562902148984277575745389019517902749286458340621275721951463707439259971478626307053765979867207917209502995016112431530833863209741455457069264614732320600735544949999729486962932318214365361384885832637901719967590109957413315035656952665579089885950724562290680338589068151444891735707775745918309590433698476368085187956344159380171189998886133061645613317379228132554310972898124749088589113526125158418575195090429451886271502294703912730605560370811122027258553008750530165679971619916967058885928666230952933178544607475408250911688586008772991397005406965802476550377581956679032466814721639003454879501705951771038625628732293576004754443981869071009959038657248172061761748438356195498846736643021987075281033173912990443056411409544023131315740903871199193327015798624963493337348046345561265959933532778170174352576122278134821016703314676943048336167103612981234650049794385718234150299403465164752811118297840107378846754419411435642786900705420254413078935740199457706424234805493364702449724371066397660263853351202797523000837184557636155387050546651319252428778159024078051984794340661164910083545761503302557451856524263646066536860047835322262699264683760702610015869140625",
+          "decimal_50_digits_descriptive_only": "78534493596.320883382223516305295380370033660615478"
+        },
+        "upper": {
+          "numerator": "6847641213709401240952642331347650924490005777894048862006496449586767851835723682013229103572508863055705262275395475904397312",
+          "denominator": "87189642485960958202911070585860771696964072404731750085525219437990967093723439943475549906831683116791055225665627",
+          "decimal_50_digits_descriptive_only": "78537324141.591588900114690483379109321079229304600"
+        },
+        "lower_closed": true,
+        "upper_closed": false,
+        "empty": false
+      },
+      "near_alignment_source_interval": {
+        "lower": {
+          "numerator": "80340161650688",
+          "denominator": "1025",
+          "decimal_50_digits_descriptive_only": "78380645512.866341463414634146341463414634146341463"
+        },
+        "upper": {
+          "numerator": "80340161650688",
+          "denominator": "1023",
+          "decimal_50_digits_descriptive_only": "78533882356.488758553274682306940371456500488758553"
+        },
+        "lower_closed": true,
+        "upper_closed": true,
+        "empty": false
+      },
+      "source_interval_intersection": {
+        "lower": {
+          "numerator": "128002997284880905280008510303582306437338831857469655468707818433851666190529181516728936484772229046843901074449692880830067683569961568005829277260535892030440884982278510541446349477236216533350497815497953070304418192739582662506926913929043298873508253877413481946199594859164083111287646776290856424720472555957862994501113276337499131344210185084416379358782520002888440423260102568140105294975589434099125555122818115320091073664501287538094074974377537066693250352766510396702290488711443453499652406532022289201600649701668113249164929882703350867254451111286390663410732841125585589255406259883162597835836785377218961334706579947086075703810287453896498534928150971971599106536089590499251190614668431815702692912486440529428045429686721877312445975466452848585629265791009543549249729595559363869083068704872245657953715345821279993100343391665629232161576108468938845489067388674308492155568281886575427605483850467856859884172962941125718716472250730260715233577388133395786300732736154598889393861025451133020792823405328178169586309367272130131236405410824150283268866302617623947893966299464300246356407656848287905715620971883435771372023882409990350719445845179640915404286726947104587013031766926206431974532247343316736965860657461158795868464593533844716949687986213810156558148019258067065351494598828179618722238564935747140670106558593951215812819973810361930594815372025201295544887071298376124986733937814446897492403170271021802029115521333529599149775579722267749323843463633971865173180203578910574769973423081499688474483403434850769414371030888426831734600968403635142656",
+          "denominator": "1629895239954504270752182151563596163929684297744249672908967876280505838526983552918169937515630098700499038179836782844052063292900286335575844091032740022082861177376772430048548899733770471036255676490166437320617921468976268473966080599089992707136121389659238791888995126763953134561195425492894610135189766587651288031497810909752049283861132805703539105326487939985100205331363877154722722415562902148984277575745389019517902749286458340621275721951463707439259971478626307053765979867207917209502995016112431530833863209741455457069264614732320600735544949999729486962932318214365361384885832637901719967590109957413315035656952665579089885950724562290680338589068151444891735707775745918309590433698476368085187956344159380171189998886133061645613317379228132554310972898124749088589113526125158418575195090429451886271502294703912730605560370811122027258553008750530165679971619916967058885928666230952933178544607475408250911688586008772991397005406965802476550377581956679032466814721639003454879501705951771038625628732293576004754443981869071009959038657248172061761748438356195498846736643021987075281033173912990443056411409544023131315740903871199193327015798624963493337348046345561265959933532778170174352576122278134821016703314676943048336167103612981234650049794385718234150299403465164752811118297840107378846754419411435642786900705420254413078935740199457706424234805493364702449724371066397660263853351202797523000837184557636155387050546651319252428778159024078051984794340661164910083545761503302557451856524263646066536860047835322262699264683760702610015869140625",
+          "decimal_50_digits_descriptive_only": "78534493596.320883382223516305295380370033660615478"
+        },
+        "upper": {
+          "numerator": "80340161650688",
+          "denominator": "1023",
+          "decimal_50_digits_descriptive_only": "78533882356.488758553274682306940371456500488758553"
+        },
+        "lower_closed": true,
+        "upper_closed": true,
+        "empty": true
+      },
+      "bounded_integer_source_interval": {
+        "lower": 78534493597,
+        "upper": 78533882356,
+        "empty": true,
+        "count_by_endpoint_subtraction_only": 0
+      },
+      "necessary_mod_3_attachment_passes": false,
+      "tail_selector_passes": false,
+      "kappa_upper_minus_threshold": {
+        "numerator": "-124410498216115541299555105356701622453016988291707540765328104961523804163592086185954264913069666383011257139108217082767056606758177856261417222215331536726503505699195373615738622862092718664687650315658661273024120049934638879007359802706824559073209819147651191900868142943377925173412381318330697638883287867420615367477467892812081914973592739394899253426017249975801088302036176536107114645596150997182918492074698503055269372926613581189261430631715423112111229822051612189234240318122071559793589905229189502268333371142070114043886880159343206381436733458042504372046641799821417773629675757298061762994773356037105425949638954418910390409540373933936969365498221238267124091009263606453200485792084766894741810072230386096147172422808256711884136969821790187843835781920172611461777857811725086466558559086989980624726094004905986540130763895005072678874035447013547943002085510745160119025939061627803661167564902539029493065192477956064873238874427490681617219391856365655512868368126907401689102107343696240824424282937282853468766139831248692748569153344669756427554310783656830719549045488062662909369382352596904019789763522043835631239115104542929755551876998413932296192936609944998642932120521180500966266030532576759394170469586369202181862335281829584010993525345232987549659218223905461793171254895714249611272206550889194237318266840048530250026785016734531250179769125876702633983060773620579588298412557756396527252767493512551266146085211801507436567920049267025664733008893793735046436251961860294780932658328209064699231130367365612488991502781853049963082510610199089",
+        "denominator": "16000374660610113160001063787947788304667353982183706933588477304231458273816147689591117060596528630855487634306211610103758460446245196000728659657566986503805110622784813817680793684654527066668812226937244133788052274092447832813365864241130412359188531734676685243274949357395510388910955847036357053090059069494732874312639159542187391418026273135552047419847815000361055052907512821017513161871948679262390694390352264415011384208062660942261759371797192133336656294095813799587786311088930431687456550816502786150200081212708514156145616235337918858406806388910798832926341605140698198656925782485395324729479598172152370166838322493385759462976285931737062316866018871496449888317011198812406398826833553976962836614060805066178505678710840234664055746933306606073203658223876192943656216199444920483635383588109030707244214418227659999137542923958203654020197013558617355686133423584288561519446035235821928450685481308482107485521620367640714839559031341282589404197173516674473287591592019324861174232628181391627599102925666022271198288670909016266404550676353018785408608287827202993486745787433037530794550957106035988214452621485429471421502985301248793839930730647455114425535840868388073376628970865775803996816530917914592120732582182644849483558074191730589618710998276726269569768502407258383168936824853522452340279820616968392583763319824243901976602496726295241324351921503150161943110883912297015623341742226805862186550396283877725253639440166691199893721947465283468665480432954246483146647525447363821846246677885187461059310425429356346176796378861053353966825121050454392832",
+        "decimal_50_digits_descriptive_only": "-0.0000077754740657661338941912132781229519743391479509611"
+      },
+      "disposition": "EXCLUDED_AT_SPECIFIED_FIRST_LOW_CUT",
+      "exclusion_reasons": [
+        "empty_first_low_and_near_alignment_source_intersection",
+        "divisible_by_three_state_after_positive_prefix_odd_count"
+      ],
+      "full_row_native_attachment_established": false
+    },
+    {
+      "id": "phase_b_longest_at_peak",
+      "m": 1723519,
+      "L": 121,
+      "q": 85,
+      "y": 23285935970,
+      "j": 364,
+      "p": 221,
+      "native_transitions": 121,
+      "word": "1111111010111011011111100010011110101011101100101111110111001111101111111111000001011110010111101011001011111110101111111",
+      "states_sha256_of_compact_json": "59a099e12c9a7a19ef89556b2a431ab4fdbb26ea7e5365ab762a6dd68262ebca",
+      "minimum_selected_state": 1723519,
+      "affine_numerator": "63813955632464451000685522053160936963123",
+      "C_tail": {
+        "numerator": "61904635998757961816549418349844068092545597440",
+        "denominator": "61904572184802329352098417664322014931608634317",
+        "decimal_50_digits_descriptive_only": "1.0000010308439809899999327213388085623917643759873"
+      },
+      "endpoint_ratio_corridor": {
+        "lower": {
+          "numerator": "32349010158869783889852740142164527078482272567914605268700349889024313684748608123583518642030154760427269928225955",
+          "denominator": "32382062109758194168790797669582090912684072088095348441932475423713770934052038638960888271976945362247180303204352",
+          "decimal_50_digits_descriptive_only": "0.99897931296727238946629237128638237555282109028408"
+        },
+        "upper": {
+          "numerator": "12542631693541625760479465052192271710204050717276070209203572045676463159460529676985619161898391888958319176227088632094270561283745932326491579316151551964283049612386083586029165574048242101191391816300974122154877918922178129235794452699965550455644862818365365198827336424644446754827698212186542464032037230996466557813124146662391138930900177009080382003730420789921002623966362095792284982075308768875477878528322779823739790915785031278639969639162150266517736540572732090552005628157785069092347491012313808462710308948461175969063824122774367846153040446605104383516335771983788424691730726145512469070740670065678514784117050198960195535451372476817773228385952731500528786637429185625494234869682505450492747060306972586025882658458604095630461750741418731617865880833998925622213859851675014375246673132337494875803187774074950496266629603075841878103201473606558132451222822110278845305639532284453276579912760208647515668448848453404174598761518335375212813534626980139298811485440764371653357700030171065957423321257957254943627686511622323558038333367500718330269120673603259533055969141965619974206043196376586001243898354092210458293150777400606485991763671892119574875280079424670667970162483958210934432306631666224102289938987031768182139709885659493480762896246175665131427751542880650263952848552718266712177494032816763872651332196200759624615523510156289066737316805445268192175623206234547080129004825721494853496551513671875",
+          "denominator": "12555037021181068161733279901861384571012482367524400266860938818179186545534138275092208976003729575496921380542718967502411119906091028991935223656920098669996184108834949993484567501557306559569535375678378708343392135276824837052077970717236055573995716542215925170495322932573628337175311210273765457913908249588956578134160427269761775169514142848539284000348489258742769505583333013761222367636428841972790391768382716101148522223869998092327804520035345493184973583887529518125275516936932419376662881116137072070326644301305439262373415313386160447954295082026308206266110503535585883640809103491010970384017557692127597413785788089059210935965870564476715365208997922947824842794407956326765043515153782669604678124622719873955889041731451015853702494081573892847585583921259258037557602605197481411848097332245723338119877205318221501919218130211180122793204966569507661051628504472391370028063768767908813699980158383407962675513177169025826306167271299369677522085052571361394418468710159680709485566379960353907805823406392030716423833114229105041542451408477023954684814112723909862925335012859490830493777864009786541920286310591868705820967792762211137556431313029535892060876726101614321224353893457156299546413379830560241654941075123714103661919516197059597180881507829214950429240315066202831479002022497748456168332261326191269710121265023177599367603457823434902802905301540491652470515541697713864759737582943258674926599419199488",
+          "decimal_50_digits_descriptive_only": "0.99901192424852958207825559609235569471002679429556"
+        },
+        "lower_closed": false,
+        "upper_closed": true,
+        "empty": false
+      },
+      "first_M_source_corridor": {
+        "lower": {
+          "numerator": "25110074042362136323466559803722769142024964735048800533721877636358373091068276550184417952007459150993842761085437935004822239812182057983870447313840197339992368217669899986969135003114613119139070751356757416686784270553649674104155941434472111147991433084431850340990645865147256674350622420547530915827816499177913156268320854539523550339028285697078568000696978517485539011166666027522444735272857683945580783536765432202297044447739996184655609040070690986369947167775059036250551033873864838753325762232274144140653288602610878524746830626772320895908590164052616412532221007071171767281618206982021940768035115384255194827571576178118421871931741128953430730417995845895649685588815912653530087030307565339209356249245439747911778083462902031707404988163147785695171167842518516075115205210394962823696194664491446676239754410636443003838436260422360245586409933139015322103257008944782740056127537535817627399960316766815925351026354338051652612334542598739355044170105142722788836937420319361418971132759920707815611646812784061432847666228458210083084902816954047909369628225447819725850670025718981660987555728019573083840572621183737411641935585524422275112862626059071784121753452203228642448707786914312599092826759661120483309882150247428207323839032394119194361763015658429900858480630132405662958004044995496912336664522652382539420242530046355198735206915646869805605810603080983304941031083395427729519475165886517349853198838398976",
+          "denominator": "1077270993933908490471509705194149574929373192575696171099930413978241576300317352198372394811527250708859453780168462096331235534505846391064484174663952918554989019184018960954753975822105818595651821359961776288855604795530847561271075048821887699766346374469169786936190430883886584424692825622893994759364377913512450306125628899287155338759627879289438929409752284045381459834561427404997281891547584537610310926945555783364098197834650429869748511479923155222670359388842044518600093716377686070941084960160509147248188447927023649637204093263197944467511171860798033751214147307799921318063362015292226114520289137914220141533529278957318676802268341616312812388614734432813849795828429019380682843102613362592076822609846984477977387349021736198689869603847298702150118540757880957293885391687351133367105374921933608306077273309186248377941374462676741449719057490525095904162861280106736057957092483103076795062814922671756850016696876917863877366104286799274645049591019736820036569519156362401812247191382366921231667481730798123776485374542780172218976806496880385458615574266157318911151256761410735271900105321520043778072653876855134055678740011635142015875230622488014586366663398900574059266597215350063030539771055311727054443067510656577841625825415296242503830628387291329602307718007578998247399935001905505297796628169356241053971445426143171226415041126327469390298834996347212937528592391345227952115237712860107421875",
+          "decimal_50_digits_descriptive_only": "23308966995.079662506647916961224095539139941930689"
+        },
+        "upper": {
+          "numerator": "64764124219516388337581595339164181825368144176190696883864950847427541868104077277921776543953890724494360606408704",
+          "denominator": "2778416139299363012879807394073541900105316880497683964790215807591118587512684646756204117659106898285203",
+          "decimal_50_digits_descriptive_only": "23309727907.011095130242556878959120561981914394191"
+        },
+        "lower_closed": true,
+        "upper_closed": false,
+        "empty": false
+      },
+      "near_alignment_source_interval": {
+        "lower": {
+          "numerator": "4768959686656",
+          "denominator": "205",
+          "decimal_50_digits_descriptive_only": "23263217983.687804878048780487804878048780487804878"
+        },
+        "upper": {
+          "numerator": "2167708948480",
+          "denominator": "93",
+          "decimal_50_digits_descriptive_only": "23308698370.752688172043010752688172043010752688172"
+        },
+        "lower_closed": true,
+        "upper_closed": true,
+        "empty": false
+      },
+      "source_interval_intersection": {
+        "lower": {
+          "numerator": "25110074042362136323466559803722769142024964735048800533721877636358373091068276550184417952007459150993842761085437935004822239812182057983870447313840197339992368217669899986969135003114613119139070751356757416686784270553649674104155941434472111147991433084431850340990645865147256674350622420547530915827816499177913156268320854539523550339028285697078568000696978517485539011166666027522444735272857683945580783536765432202297044447739996184655609040070690986369947167775059036250551033873864838753325762232274144140653288602610878524746830626772320895908590164052616412532221007071171767281618206982021940768035115384255194827571576178118421871931741128953430730417995845895649685588815912653530087030307565339209356249245439747911778083462902031707404988163147785695171167842518516075115205210394962823696194664491446676239754410636443003838436260422360245586409933139015322103257008944782740056127537535817627399960316766815925351026354338051652612334542598739355044170105142722788836937420319361418971132759920707815611646812784061432847666228458210083084902816954047909369628225447819725850670025718981660987555728019573083840572621183737411641935585524422275112862626059071784121753452203228642448707786914312599092826759661120483309882150247428207323839032394119194361763015658429900858480630132405662958004044995496912336664522652382539420242530046355198735206915646869805605810603080983304941031083395427729519475165886517349853198838398976",
+          "denominator": "1077270993933908490471509705194149574929373192575696171099930413978241576300317352198372394811527250708859453780168462096331235534505846391064484174663952918554989019184018960954753975822105818595651821359961776288855604795530847561271075048821887699766346374469169786936190430883886584424692825622893994759364377913512450306125628899287155338759627879289438929409752284045381459834561427404997281891547584537610310926945555783364098197834650429869748511479923155222670359388842044518600093716377686070941084960160509147248188447927023649637204093263197944467511171860798033751214147307799921318063362015292226114520289137914220141533529278957318676802268341616312812388614734432813849795828429019380682843102613362592076822609846984477977387349021736198689869603847298702150118540757880957293885391687351133367105374921933608306077273309186248377941374462676741449719057490525095904162861280106736057957092483103076795062814922671756850016696876917863877366104286799274645049591019736820036569519156362401812247191382366921231667481730798123776485374542780172218976806496880385458615574266157318911151256761410735271900105321520043778072653876855134055678740011635142015875230622488014586366663398900574059266597215350063030539771055311727054443067510656577841625825415296242503830628387291329602307718007578998247399935001905505297796628169356241053971445426143171226415041126327469390298834996347212937528592391345227952115237712860107421875",
+          "decimal_50_digits_descriptive_only": "23308966995.079662506647916961224095539139941930689"
+        },
+        "upper": {
+          "numerator": "2167708948480",
+          "denominator": "93",
+          "decimal_50_digits_descriptive_only": "23308698370.752688172043010752688172043010752688172"
+        },
+        "lower_closed": true,
+        "upper_closed": true,
+        "empty": true
+      },
+      "bounded_integer_source_interval": {
+        "lower": 23308966996,
+        "upper": 23308698370,
+        "empty": true,
+        "count_by_endpoint_subtraction_only": 0
+      },
+      "necessary_mod_3_attachment_passes": true,
+      "tail_selector_passes": false,
+      "kappa_upper_minus_threshold": {
+        "numerator": "-144549298445264377122193514951352438302272936294510521760386938095274212735416197320078777209044375030992029944086416438985263061804644943707598916085671855716347905082276602389654558324901191063934987093669481147622472540433561349848123991954282829373531914802232243674669127840148424590233233440019801876967567500804912702139565115009505049987184333375352086478147280025895771674694322686191842725123056323460123098625031216203454350718768675796009271598209584048592549282262028225674407138627218517867758983285998172656989268769700279929652219813929488799269130162506142092983013188488359585399705370560912511245480265364272819337706418293514834843917185820344474208279413167320958937356681420452157663509853223645245834670413053096335380531050090571111998278624224985732790462227671166440407228328871160166292357207248119306738659952429967120540680053889101338253737783993775159951400713705025131205459268126169188511301339150168514022878542524923903636488116174007845264407070375495246483545543742935009351371357917269410524014471055299638953081167123111986740772714780709946550338693386643852848420375259773580587687878483506543926899470875744788726501485304750647688683285911041005946749110045518620751399866110915330953848095357879010934698270419467852287260029925405113307056060351276460217190370728823537256866886286514111341535476038396962778524543777877697522415365137918320033886687823915526597629477610934678325988420795380314898282301",
+        "denominator": "12555037021181068161733279901861384571012482367524400266860938818179186545534138275092208976003729575496921380542718967502411119906091028991935223656920098669996184108834949993484567501557306559569535375678378708343392135276824837052077970717236055573995716542215925170495322932573628337175311210273765457913908249588956578134160427269761775169514142848539284000348489258742769505583333013761222367636428841972790391768382716101148522223869998092327804520035345493184973583887529518125275516936932419376662881116137072070326644301305439262373415313386160447954295082026308206266110503535585883640809103491010970384017557692127597413785788089059210935965870564476715365208997922947824842794407956326765043515153782669604678124622719873955889041731451015853702494081573892847585583921259258037557602605197481411848097332245723338119877205318221501919218130211180122793204966569507661051628504472391370028063768767908813699980158383407962675513177169025826306167271299369677522085052571361394418468710159680709485566379960353907805823406392030716423833114229105041542451408477023954684814112723909862925335012859490830493777864009786541920286310591868705820967792762211137556431313029535892060876726101614321224353893457156299546413379830560241654941075123714103661919516197059597180881507829214950429240315066202831479002022497748456168332261326191269710121265023177599367603457823434902802905301540491652470515541697713864759737582943258674926599419199488",
+        "decimal_50_digits_descriptive_only": "-0.000011513251470417921744403907644305289973205704437906"
+      },
+      "disposition": "EXCLUDED_AT_SPECIFIED_FIRST_LOW_CUT",
+      "exclusion_reasons": [
+        "empty_first_low_and_near_alignment_source_intersection"
+      ],
+      "full_row_native_attachment_established": false
+    }
+  ],
+  "elapsed_seconds": 0.009114413000133936
+}
