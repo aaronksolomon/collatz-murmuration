@@ -65,3 +65,81 @@ merely to find a better number. Independent replay and semantic review follow
 any result used in the mathematical return.
 
 **Status before execution:** not run; code to be written to this fixed design.
+
+
+### R1 outcome
+
+Completed the declared panel once. Producer commit
+`ef7750363fe58fb3012f3bf244872e0e317a37a7`, SHA256
+`edee4874af871c211b74d93c45606b8d813cf5c5a000f9e5b888f97f9f4735e5`.
+There were396 completed trajectories,142804 actual transitions,5732 fully
+surviving485-step windows inspected, and3 eligible occurrences at3 distinct
+starts. Every trajectory reached1/2 before2048 steps. No selected-path
+replay was added to these transition counts: detailed paths are slices of
+already recorded trajectories. Wall/CPU time was below0.05seconds each.
+
+The392 family seeds and two low-seed controls supplied no target window.
+The only hits were AGATE4 W1 at offsets0 and1, and ONYX4 W1 at offset0.
+All have x>B and descend. The offset1 phase has slightly larger root ratio,
+about1.140048126e-18, than AGATE4 W1; this is the known phase mechanism and
+still negligible alignment. There was no new attained alignment gain and no
+small-source example. No scope expansion or rerun followed this null result.
+
+## R2 — Fixed-tail native inverse attachment (preregistered)
+
+**Changed discriminator, not an extension of R1.** Attempt to join an actual
+prefix with364 steps and221 odds to the certificate's fixed three-unit seed
+m=1723519, followed by its actual121-step/85-odd segment ending at
+y=23285935970. These counts give exactly485/306. The selected endpoint exceeds
+the phase-A envelope F_A=8601188876, so every odd source on any eligible full
+attachment must be at least M_A=191069. The inherited certificate is not rerun.
+
+**Finite branch and exact predicate.** Seek delta_align<=9/10, equivalently
+10*A*abs(y-x)<=9*D*x, for this single actual endpoint and full row. Both endpoint
+directions and initial even padding are retained. This diagnostic is not a
+population filter for SR04 or a claimed attainable threshold.
+At an inverse odd state z with K remaining shortcut steps and P remaining
+odd inputs, put H=3*M_A and L=1+1/H. The unknown prefix obeys
+2^K*z/(3^P*L^P)<=x<=2^K*z/3^P. Intersect this exact interval with
+[y/(1+(9/10)g),y/(1-(9/10)g)]; if disjoint, reject without search.
+
+For an unfinished branch allow inverse exponents e in1..8 only:
+a=(2^e*z-1)/3 must be a positive odd integer at least M_A;
+consume(e,1), preserve K-e>=P-1, and require3∤a when P-1>0.
+This deliberately limited grammar is not all inverse paths. At each odd-depth
+layer retain at most4 distinct states per remaining K, ordered by increasing
+state a; at fixed K this favors larger accumulated correction. Duplicate
+states at the same K/P have the same future inverse problem and may be merged.
+Discarded states are counted; beam failure is not an exclusion theorem.
+When P=0, complete by initial even padding x=2^K*z and check the exact predicate.
+
+**Prerequisite check and controls.** Replay the one fixed tail121 steps and
+verify its stated counts/endpoint, and compute the initial rational interval
+intersection before starting inverse extensions. If it is empty, stop with
+that analytic rejection. Otherwise use the fixed grammar and retention rule.
+All accepted complete attachments are preserved with exponents and source;
+retain at most8 detailed485-step replays for verification (additional fixed
+replays are counted separately). Never widen the grammar, beam or predicate
+automatically after failure.
+
+**Limits.** At most221 layers,576 retained nodes per layer (144 possible
+remaining-even budgets times4), and1018368 attempted inverse choices
+(221*576*8). At most121+8*485=4001 forward verification transitions;
+30CPU seconds,60wall seconds,4096-bit state integers,16MiB output.
+Stream/flush per-layer counts and representative paths; resource stopping
+is partial. Standard library only, connected process tool as in R1.
+
+**Command.**
+
+```bash
+python -u docs/research/integer-admissibility/coordination/rounds/sr04/2026-11-19-sr04-ONYX4-02-files/attachment_probe.py
+```
+
+**Outputs.** `attachment-progress.jsonl`, `attachment-summary.json`,
+`attachment-witnesses.json`; exact code and compact outputs are preserved.
+**Routing.** A successful full native attachment is an attained alignment
+mechanism, subject to independent replay/review. An initial interval rejection
+rules out this fixed-tail diagnostic under its inherited floor. A grammar/beam
+failure only identifies that construction's limit and retains the missing
+full incoming attachment. No census or automatic parameter expansion.
+**Status before execution:** not run; code not yet written.
