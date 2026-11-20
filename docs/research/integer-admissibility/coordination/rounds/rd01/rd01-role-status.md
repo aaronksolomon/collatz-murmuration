@@ -33,7 +33,7 @@ audit has an evidence-backed disposition; further research requires a new wave.
 
 | Reserved ID | Claim state | Claim token | First contribution |
 |---|---|---|---|
-| <!-- claim:GTRA1 --> GTRA1 | reserved for continuing scout; first board claim pending | — | — |
+| <!-- claim:GTRA1 --> GTRA1 | claimed; continuing scout, first cooperative claim | b38a7e98-cd78-44ec-8fca-bdbd4d352252 | — |
 | <!-- claim:QUARTZ4 --> QUARTZ4 | carried verified claim; same lineage only | 415c625c-ee0a-41bc-bba1-90dcc5e60806 | [QUARTZ4/01](../sr04/2026-11-18-sr04-QUARTZ4-01-work.md) |
 | <!-- claim:FLINT1 --> FLINT1 | reserved, unclaimed | — | — |
 
