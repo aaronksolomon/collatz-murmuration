@@ -169,3 +169,30 @@ is stronger alignment through an actual deeper excursion or a new native
 changed-prefix attachment, not more enumeration of this panel.
 
 Status at this second preregistration: **not implemented or run**.
+
+### Completed second invocation
+
+The registered command ran once after publication of the verifier at commit
+`7c0d97cabca82a31d0cc40c20fc25230108e2fd5`. **PASS**: seven records,
+exactly four 485-step replays and **1,940** native transitions. Internal
+elapsed time was **0.013161914 seconds**. The two actual count sequences
+were 306→307→306 and 306→305→306. Their exact gap-ratio predicates
+passed, with descriptive alignment changes −1.89728824145e-8 and
++1.12777220200e-8 bits respectively. The input hash matched.
+
+The gains are small, so the registered null/tiny-gain disposition applies:
+preserve target-row attainment of both directions and do not expand the
+panel. All four sources lie below B. No recovery census, seed-to-offset
+prehistory, additional gap or source was replayed.
+
+| File | SHA-256 | Bytes |
+|---|---|---:|
+| `verify_peer_reentry.py` | `ebbdbdd0f22d7f3eb9a53d2d79a19cd3b8a43ff54608a8a0cb1cddd7d5dbf0d7` | 17396 |
+| `peer-reentry-inputs.json` | `9fb28c10a12879211987179527386fb47de61b23fb93a026ec83fe086aa593b1` | 1891 |
+| `peer-reentry-verification.json` | `2539fd76748fce2b3b5be7ec5166b01534d731ffdcb520e87db77786fd5a0648` | 56629 |
+| `peer-reentry-verification.jsonl` | `c3b79a4efe20377e9fa10dd89baecc261e7668ba218a484be0f17b1023c884d4` | 54512 |
+
+The second receipts total 111,141 bytes. Across the two separately
+preregistered invocations, native transitions total **5,830**. The
+completed-tail 3^221>2^349 scalar passed; the first-87 theorem itself
+uses the inherited certificate and analytic proof, separately reviewed.
