@@ -1,0 +1,4 @@
+{"seed":"63728127","transitions":591,"total_odds":357,"terminated":true,"first_window_count":300,"maximum_window_count":300,"minimum_window_count":286,"eligible_offsets":[],"eligible_plateaus":[]}
+{"seed":"670617279","transitions":615,"total_odds":370,"terminated":true,"first_window_count":300,"maximum_window_count":300,"minimum_window_count":286,"eligible_offsets":[],"eligible_plateaus":[]}
+{"seed":"9780657630","transitions":706,"total_odds":425,"terminated":true,"first_window_count":307,"maximum_window_count":307,"minimum_window_count":282,"eligible_offsets":[4,5,7,8,9,11,12,14],"eligible_plateaus":[[4,5],[7,9],[11,12],[14,14]]}
+{"seed":"75128138247","transitions":766,"total_odds":461,"terminated":true,"first_window_count":308,"maximum_window_count":308,"minimum_window_count":282,"eligible_offsets":[16,52,55,56,59,60,61,62,63,66,67,68,69,71,72,74],"eligible_plateaus":[[16,16],[52,52],[55,56],[59,63],[66,69],[71,72],[74,74]]}
