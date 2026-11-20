@@ -100,3 +100,32 @@ execution counters, results, hashes and publication verification below.
 ## Actual outcomes
 
 Not yet executed.
+
+### Pre-execution fixed-diagnostic amendment
+
+Before either command has run, peer/source uptake identified the stronger
+relevant phase-A recovery data already present in the same adopted receipt:
+odd source cap 191069, maximum state $F_A=8601188876$, and last surviving
+clock 239. The located canonical state at $\delta\le1/4$ is below this cap.
+Add ONLY these fixed integer diagnostics to Q4B-CERT1:
+$3^{172}>2^{239}F_A$, $gF_A/(4\theta)<2^{22}$ and
+$F_A/\theta<2^{34}$. Also report the largest possible integer miss under
+the strict bound $|E|<gF_A/(4\theta)$, its maximum possible two-adic
+valuation, and the resulting largest canonical cut compatible with
+$h\ge129$. These are scalar consequences of the existing receipt, not
+new source trajectories, recovery rows, or carrier expansion.
+
+The amendment does not alter the saved-certificate domain, interval-gap
+predicate, selected minima, resource limits or verification requirements.
+
+### Primary launch identity
+
+The preregistration was published before execution at commit
+`83381c3547161705a625c7aca6fa73cfca041870`. The analyzer is published at
+commit `78c06bf31ed4aa4c3393c619be46329f9c49423c`, SHA256
+`38b58c7a9a9399f2540b3823fde58006f544a46e616c252e12735799118042e9`.
+Source syntax was parsed without execution. The compressed input hash was
+checked while fetching the source and matches the adopted receipt. The
+pre-execution amendment above and this identity are published before launch.
+The analyzer remains unexecuted at this entry. Independent checker authoring
+is separate and does not block this already reviewed scalar transfer.
