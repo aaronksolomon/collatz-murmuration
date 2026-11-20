@@ -35,7 +35,7 @@ audit has an evidence-backed disposition; further research requires a new wave.
 |---|---|---|---|
 | <!-- claim:GTRA1 --> GTRA1 | claimed; continuing scout, first cooperative claim | b38a7e98-cd78-44ec-8fca-bdbd4d352252 | — |
 | <!-- claim:QUARTZ4 --> QUARTZ4 | carried verified claim; same lineage only | 415c625c-ee0a-41bc-bba1-90dcc5e60806 | [QUARTZ4/01](../sr04/2026-11-18-sr04-QUARTZ4-01-work.md) |
-| <!-- claim:FLINT1 --> FLINT1 | reserved, unclaimed | — | — |
+| <!-- claim:FLINT1 --> FLINT1 | claimed; fresh independent auditor | a19e2b56-d1ec-430c-ba29-94be5fc0526b | — |
 
 GTRA1's prior independent scout is [here](../sr04/2026-11-20-sr04-GTRA1-01-rev.md);
 its first cooperative publication fills the pending link after the ID-only claim.
