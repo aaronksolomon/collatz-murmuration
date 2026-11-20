@@ -1,0 +1,31 @@
+{
+  "status": "exhausted_retained_grammar",
+  "tail": {
+    "start": 1723519,
+    "n": 121,
+    "u": 85,
+    "end": 23285935970
+  },
+  "initial_interval_intersects": true,
+  "counts": {
+    "layers": 164,
+    "attempted_choices": 334160,
+    "noninteger": 159154,
+    "clock_rejected": 15776,
+    "floor_rejected": 0,
+    "nonunit_rejected": 53053,
+    "interval_rejected": 94,
+    "duplicate_states": 0,
+    "beam_discarded": 64314,
+    "admitted_children": 106083,
+    "tail_replay_transitions": 121,
+    "attachment_replay_transitions": 0
+  },
+  "hits": [],
+  "selected_replays": 0,
+  "grammar_max_exponent": 8,
+  "beam_per_remaining_clock": 4,
+  "elapsed_wall_seconds": 0.7519895260002158,
+  "elapsed_cpu_seconds": 0.751953562,
+  "producer_sha256": "aa0e7986ad1df30216bb445e7250f8547404fd4715301cb60de745e7dea56696"
+}
