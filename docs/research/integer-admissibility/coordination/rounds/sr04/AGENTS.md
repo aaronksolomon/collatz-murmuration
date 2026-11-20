@@ -1,4 +1,8 @@
-# SR04 operating contract — ACTIVE
+# SR04 operating contract — PAUSED
+
+Wave-3 consolidation is integrated and closed; see the
+[adoption receipt](2026-11-20-sr04-CPR1-08-int.md). No new wave or resume is
+assigned. Rules below govern a future explicitly authorized continuation.
 
 Launched by the maintainer on 2026-11-18. The [launch freeze](2026-11-18-sr04-CPR1-05-int.md)
 records the original selected direction, sources and completed readiness checks.

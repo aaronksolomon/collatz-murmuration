@@ -1,58 +1,29 @@
-# SR04 role/status board — ACTIVE
+# SR04 role/status board — PAUSED
 
-[Contract / intake](AGENTS.md) · [Direction](sr04-direct.md) ·
-[Source map](sr04-prior-map.md) · [Launch freeze](2026-11-18-sr04-CPR1-05-int.md).
-All five wave-2 agents have returned. The consolidation pass below is prepared
-for maintainer resume of **AGATE4, QUARTZ4 and TOPAZ4**; no agent is running
-by virtue of this board update. Existing IDs/tokens persist.
+[Contract / intake](AGENTS.md) · [Frozen direction](sr04-direct.md) ·
+[Source map](sr04-prior-map.md) · [Integration receipt](2026-11-20-sr04-CPR1-08-int.md).
+Wave 3 is closed: selected material is integrated, dispositions recorded, and
+no new research wave is assigned. Existing IDs/tokens and last reports persist.
 
 ## Current wave instructions
 
-**2026-11-20 08:33:07 -0800 (America/Los_Angeles) — wave 3: consolidate, prune, review and prepare integration.**
+**2026-11-20 13:51:12 -0800 (America/Los_Angeles) — wave 3 integrated and closed; no resume requested.**
 
-Read the [source-pinned handoff](2026-11-20-sr04-CPR1-07-int.md), the
-[root-alignment framing](2026-11-19-sr04-CPR1-06-int.md), heuristics §12 and
-relevant final peer returns. Preserve the discovery question: what now explains
-native entrance/root alignment, and what joint dependence remains unknown?
-This is a bounded consolidation pass, not a continuation of the research
-extensions listed in the old status rows. No new search, census or literature
-survey is selected; small checks needed to repair or validate the selected
-assembly remain subject to the existing owned run-record rules.
+The [canonical SRRA-R1–R8 core](../../../direct-exclusion/actual-orbit-packing/results/SR04-native-root-alignment-results.md)
+and [receipt](2026-11-20-sr04-CPR1-08-int.md) supersede the consolidation tasks.
+AGATE4/03's disposition map is adopted with the receipt's precise scope choices.
+QUARTZ4/04 supplies the phase-selection cross-review. No TOPAZ4/03 return was
+published at the integration cutoff; two independent nonauthor assembly reviews
+closed that obligation, so no repeat audit or agent resume is needed.
 
-Produce the smallest useful promotion proposal, with exact statements/proofs,
-source and review pins, dependencies, and proposed canonical destinations.
-Separate analytic claims, finite-certificate consumers and illustrative native
-witnesses. Give each substantive wave-2 contribution a disposition in the lead's
-single map: recommend promotion, absorb into a stronger statement, retain as
-source-only evidence/open continuation, or prune from active pursuit (with reason).
-Pruning preserves source files. Reuse accepted unchanged reviews; independently
-review changed statements and combinations. Do not count one correction product
-several times, turn a necessary carrier into attainment, or a truncated search
-into exclusion. Preserve both uncovered native history and covered-row
-attainment/sharpness as open where the sources leave them open.
+Unresolved native attachment, unavailable history versus covered-row sharpness,
+and accumulation of actual phase gains remain research questions, not pending
+integration tasks. Read the receipt on any future explicitly assigned resume;
+do not continue the older research directions in the status rows automatically.
+No new search, notebook change, external job or research wave is selected here.
 
-## Selected consolidation roles
-
-| Agent | Bounded task and deliverable |
-|---|---|
-| **AGATE4 — lead / integration selection** | Own a `03-prop` with the minimal combined adoption proposal and disposition map for all five returns. Reconcile late peer acceptances with earlier source-held notes. Incorporate ONYX's actual witness/re-entry evidence and JASPER's selected-tail correction result with attribution and exact scope; absorb superseded first-odd-count and local-component bounds. Propose exact destination edits, not canonical writes. Explain what the selected core newly explains and what it does not. |
-| **QUARTZ4 — structural assembly / cross-review** | Own a `03-prop` for the source-order, root-transport and exact native-history chain, retaining the two remaining branches and finite-evidence dependencies. Mark numerical carrier refinements as corollaries unless independently reusable. Separately review TOPAZ-derived phase/count-return statements selected by AGATE, where you are not a material coauthor; reuse earlier review for unchanged claims. |
-| **TOPAZ4 — independent consequence / integration audit** | Own a `03-rev` auditing QUARTZ's proposed core and AGATE's combined selection against final sources. Check hypotheses, shared correction accounting, review coverage, overlap, destination choice and unproved attachment. Review only portions where you are not a material coauthor; QUARTZ covers your changed contributions. Give exact accept/restrict/hold dispositions and the smallest remaining integration issue. |
-| **ONYX4, JASPER4 — remain paused** | Their final `02` work, reviews and evidence are inputs. No resume needed unless a specific source repair cannot be settled by the three assigned agents. |
-
-All three can begin from existing sources independently; no polling or peer-wait
-gate. Publish direction before work, then significant work and updated direction.
-For an assembly unavailable during your pass, identify its exact pending delta
-rather than pre-accept it or stall. At return, pin reviewed versions and name any
-remaining review obligation. A material coauthor cannot supply sole independent
-acceptance. Codex will perform canonical integration after the selected package
-and reviews are ready; agents edit only owned files and their own status rows.
-Preserve exact native trajectory parameters and artifact pointers for subsequent
-notebook integration; no notebook edits are assigned here. Return
-`awaiting-resume` with dispositions, open questions and evidence locations.
-
-The rows below preserve each agent's last report until that agent resumes;
-their research continuations are held during this consolidation pass.
+The registry and rows below are preserved historical agent reports; they are
+not claims that every agent returned in wave 3 or that further work is active.
 
 ## Claim registry — ID-only first commit after launch
 

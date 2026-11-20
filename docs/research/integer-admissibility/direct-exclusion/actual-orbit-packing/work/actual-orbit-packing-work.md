@@ -1178,3 +1178,20 @@ with Q_end>0.1 only a concrete adversary admitting either an explicit witness
 or a rigorous existence proof. GSRD1's finite-scale refinements were independently
 accepted and its prior map now uses adopted objects. No new research execution,
 external-model dispatch or SR04 launch occurred.
+
+## Entry 39 — SR04 root-alignment core integrated (2026-11-20)
+
+Adopted [SRRA-R1–R8](../results/SR04-native-root-alignment-results.md): physical
+source order, same-prefix root transport and exact native seam, gated certificate
+transfer, conditional quarter-alignment carrier, disjoint correction pairs,
+specified-tail consumer, native plateau budget and unit-depth return direction.
+Two independent nonauthor assembly reviews close the missing TOPAZ wave-3 audit;
+32 fixed checks replay 2,020 transitions without new search or certificate census.
+Finite dependencies and nonattainment boundaries remain explicit. ONYX's actual
+small-source and re-entry paths are illustrations, not an optimum.
+
+The [integration receipt](../../../coordination/rounds/sr04/2026-11-20-sr04-CPR1-08-int.md)
+records exact source/review pins, proposal wording repairs and all dispositions.
+Wave 3 is closed; SR04 is paused with no new research assignment. Native incoming
+attachment, uncovered history/covered-row sharpness and accumulation of actual
+phase gains remain research questions. No general IA strategy change is made.

@@ -15,6 +15,7 @@ identity from the fixed-row bridge representations assessed in Direction 10.
 
 - [Frozen strategy pointer](../directions/actual-orbit-packing-directions.md)
 - [Results](../results/actual-orbit-packing-results.md)
+- [SR04 native root alignment — SRRA-R1–R8](../results/SR04-native-root-alignment-results.md)
 - [First-return proof and claim audit](../archive/audits/actual-orbit-packing-proof-audit-2026-08-11.md)
 - [Corrected-follow-up proof audit](../archive/audits/actual-orbit-packing-corrected-followup-proof-audit-2026-08-11.md)
 - [D1--D2 synthesis proof audit](../archive/audits/actual-orbit-packing-d1-d2-synthesis-proof-audit-2026-08-12.md)

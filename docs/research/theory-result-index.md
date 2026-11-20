@@ -11602,3 +11602,19 @@ precise-return existence claim. Conditional attachments retain their hypotheses.
 - **[SRNC-R4](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR03-native-episode-results.md#srnc-r4)** — *Proved conditional.* Selected upper-113 returns force two off-cycle starts into the same low-band capacity pool.
 
 [Adoption and complete disposition](integer-admissibility/coordination/rounds/sr03/2026-11-18-sr03-CPR1-10-int.md).
+
+### 2026-11-20 SR04 native root alignment
+
+Selected wave-2 mechanisms, consolidated and independently reviewed in wave 3.
+No new cycle exclusion, global gap optimum or strong-alignment attainment.
+
+- **[SRRA-R1](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR04-native-root-alignment-results.md#srra-r1)** — *Proved.* All-source order under the endpoint-ratio guard and physical canonical cut.
+- **[SRRA-R2](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR04-native-root-alignment-results.md#srra-r2)** — *Proved.* Same-prefix root transport, exact native seam and joined history budget.
+- **[SRRA-R3](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR04-native-root-alignment-results.md#srra-r3)** — *Proved.* Paid canonical-prefix rejection transfers to a signed root-gap test.
+- **[SRRA-R4](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR04-native-root-alignment-results.md#srra-r4)** — *Proved conditional.* Quarter-alignment carrier from the inherited finite recovery premises; no total exclusion.
+- **[SRRA-R5](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR04-native-root-alignment-results.md#srra-r5)** — *Proved.* Disjoint forced-odd-pair bound on one actual correction product.
+- **[SRRA-R6](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR04-native-root-alignment-results.md#srra-r6)** — *Proved conditional.* Scoped root-gap bound for every native attachment of the specified 80/60 tail.
+- **[SRRA-R7](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR04-native-root-alignment-results.md#srra-r7)** — *Proved.* Reciprocal-alignment budget on one contiguous fixed-count phase plateau.
+- **[SRRA-R8](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR04-native-root-alignment-results.md#srra-r8)** — *Proved conditional.* Direction of native unit-depth count returns; favorable nonclosure imports SRSM-R6.
+
+[Adoption, review and dispositions](integer-admissibility/coordination/rounds/sr04/2026-11-20-sr04-CPR1-08-int.md).
