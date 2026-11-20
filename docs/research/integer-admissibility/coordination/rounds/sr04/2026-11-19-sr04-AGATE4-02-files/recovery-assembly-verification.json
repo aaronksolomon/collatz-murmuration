@@ -1,0 +1,55 @@
+{
+  "status": "ACCEPT",
+  "proof_status": "ACCEPT",
+  "scientific_consequence_status": "ACCEPT_WITH_STATED_FIRST_LOW_SCOPE",
+  "scope": "AGATE4/02 assembled sections 6 and 7 only",
+  "snapshots": {
+    "whole": {
+      "bytes": 37892,
+      "sha256": "6d3343a14625bd4ded5cb91da0f7984e1aaf56a86b573d8ff807687b525203e9"
+    },
+    "before_section_8": {
+      "bytes": 34664,
+      "sha256": "05ed5d2ada4e60aacbfd9be2d807e5c104ed37ef433350b50929434d25d11637"
+    },
+    "sections_6_7": {
+      "bytes": 18308,
+      "sha256": "468a73814a774f72d3df89a367ee1d010968e9a716df1e6a6c0695f775fdeeeb"
+    }
+  },
+  "independent_receipts": [
+    {
+      "file": "recovery-independent-verification.json",
+      "checks_passed": 217,
+      "checks_total": 217,
+      "native_transitions": 239
+    },
+    {
+      "file": "forced-pairs-independent-verification.json",
+      "checks_passed": 66,
+      "checks_total": 66,
+      "native_transitions": 0
+    }
+  ],
+  "assembly_additional_native_transitions": 0,
+  "assembly_source_candidates_enumerated": 0,
+  "producer_implementation_read_or_imported": false,
+  "source_blobs": {
+    "REC1": "e384b067e73bc9c9c881f4a3944d92380c008fb5",
+    "JASPER4_01": "812ac8aa597cf08d7986135458eed2d417dfd5f4",
+    "ONYX4_02": "ee73e878dff9cd98b85c3e235fce13b570395cf6"
+  },
+  "corrected_issue": "ONYX low-visit cap has broader hypotheses, not a numerically tighter cap than B in the aligned sector.",
+  "retained_original_result": "Phase A passes the original floor-only necessary corridor; its 16654 integer entrances were never enumerated.",
+  "added_result": "Forced 49 disjoint odd pairs exclude that Phase A suffix at its specified first-M cut for delta<=1/(1024*g).",
+  "unresolved_adverse_case": "A native completion with an earlier odd source below 2256663; ONYX weaker-floor truncated inverse failure is not exhaustive.",
+  "excluded_from_this_review": [
+    "Sections 1-5 already assigned elsewhere",
+    "Section 8",
+    "Global cutoff improvement",
+    "Full-row occupancy",
+    "Global endpoint nonattainment",
+    "Unrestricted fixed-tail exclusion"
+  ]
+}
+
