@@ -1,0 +1,8 @@
+{"case": "saved_phase_B_peak", "pass": true, "transitions": 83}
+{"case": "trimmed_native_tail", "pass": true, "transitions": 163}
+{"case": "forced_reset_t_0", "pass": true, "transitions": 169}
+{"case": "forced_reset_t_1", "pass": true, "transitions": 175}
+{"case": "forced_reset_t_2", "pass": true, "transitions": 181}
+{"case": "forced_reset_t_10", "pass": true, "transitions": 187}
+{"case": "selected_exact_comparisons", "pass": true, "transitions": 187}
+{"status": "pass", "transitions": 187, "checks": 60, "summary": "interfaces-summary.json"}
