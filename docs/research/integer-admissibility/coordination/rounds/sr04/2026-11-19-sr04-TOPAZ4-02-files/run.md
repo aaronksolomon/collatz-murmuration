@@ -109,3 +109,63 @@ was published at commit `00306854fe645e008873557b72d4d966d3e03fb0` before
 execution; the final JSON receipt was published at
 `58425987f8d2c6222102d499386b68e5f11755c0`. General proofs are independently
 reviewed separately; this run establishes only the registered finite checks.
+
+## Second fixed consumer — peer full-row re-entry, preregistered before implementation
+
+This separate discriminator became available after Entry 7's analytic
+unit-depth theorem and the completed first run. ONYX4 published new actual
+full-row count re-entries. The purpose is to pay Entry 7's target-row
+attainment, not to expand the earlier null control or search a new family.
+
+Source: ONYX4/02 Entry 4, inspected blob
+`c3946c4553710b8b76c487bc0889d7931935a508`; exact occurrence list
+`2026-11-19-sr04-ONYX4-02-files/delay-windows.jsonl`, blob
+`bcbaccc1923fca5abc1ed1d18ae9fdb1d4bb1a36`.
+Select exactly its first two inter-plateau gaps for seed 9780657630:
+
+| Offset | Source | Endpoint |
+|---:|---:|---:|
+| 5 | 24757289630 | 24731994809 |
+| 7 | 18567967223 | 18548996107 |
+| 9 | 41777926253 | 41735241242 |
+| 11 | 31333444690 | 31301430932 |
+
+Save these four source records with their provenance as
+`peer-reentry-inputs.json`. Independently replay exactly 485 steps from
+each source, check its supplied endpoint/numerator, 306 odd inputs and
+all 486 states above two. Preserve the complete word/states, own root,
+root/source ratio, correction product, exact alignment gap and descriptive
+bonus. Check the first 87 odd inputs against M, using the incoming
+peer completed-tail proof discussed below.
+
+For pairs 5→7 and 9→11 check the actual two-step overlap, including both
+endpoints' intermediate states; derive the interior count directly from
+outgoing/incoming parities. Check the prescribed words 01/10 and 10/01,
+the exact recurrences (3E+1)/4 and (3E−1)/4, and the exact alignment-ratio
+identities of Entry 7. This fixes respectively an adverse307 return and a
+favorable305 return. Decimal logs are descriptive; all decisions are rational.
+Also check only the scalar 3^221>2^349 for ONYX4's completed-tail consumer;
+its analytic proof uses the already checked 3^12>2^19 and 3^5>2^7.
+
+Command from repository root:
+
+```bash
+python -u docs/research/integer-admissibility/coordination/rounds/sr04/2026-11-19-sr04-TOPAZ4-02-files/verify_peer_reentry.py
+```
+
+Limits: one Python standard-library process, exactly four supplied sources,
+at most **1940 native transitions**, 20 seconds internally and 4 MiB outputs.
+Flush each record to `peer-reentry-verification.jsonl` and retain final
+`peer-reentry-verification.json`. No additional source, offset, gap or
+trajectory extension is admitted by this registration.
+
+Favored outcome: preserve actual full-row examples of both theorem directions,
+with exact tiny or large gains as attained. Adverse: save the first full
+failed input, stop the dependent uptake and correct the issue. Null or tiny
+gain: retain that calibration; do not enlarge the panel, infer strong
+alignment, or treat these paths as new TOPAZ constructions. No claim of
+peer-independent source discovery is intended. The unresolved discriminator
+is stronger alignment through an actual deeper excursion or a new native
+changed-prefix attachment, not more enumeration of this panel.
+
+Status at this second preregistration: **not implemented or run**.
