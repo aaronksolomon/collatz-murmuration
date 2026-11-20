@@ -179,3 +179,38 @@ source hashes, parameters, counters, status and output hash; preserve stdout
 as independent-fixed-console.log through the platform process output. Stop
 at the first failed predicate or limit. This independent fixed validation is
 separate from the symbolic review and from any full-tree exclusion.
+
+## Execution outcome C — independent fixed validation
+
+PASS on the single declared invocation: five native cases plus one fixed
+comparison record, 88 exact checks, 1070 native transitions, no failed predicate.
+Elapsed time was0.013139266 seconds. The checker did not read/import producer
+implementations and did not replay the beam or either finite seed catalogue.
+The fixed output set totals273176 bytes, inside the1MiB ceiling.
+
+The exact arithmetic independently gives
+`kappa76=0.302070413287018904260892733079...` and
+`kappa87=0.284890740599191971316608890547...`; displayed decimals are only
+orientation. Exact Fractions determine every sign. The87-based source interval
+is approximately[78514554920.52986546024,78537346079.72131319362), with the
+same strict upper endpoint as before. Both full-row CRT controls were natively
+replayed for485 steps and their complete state lists and words preserved.
+The two local second-reset controls independently retain the two-unit gain
+beyond parity-conditioned rounding. No incoming475/298 prefix is asserted.
+
+Artifacts: independent_fixed_checks.py; independent-fixed.jsonl;
+independent-fixed-summary.json; independent-fixed-console.log.
+
+| Evidence | SHA-256 |
+|---|---|
+| Independent checker | c4bb569e00fa4d81b434a65bf3c93cc8bf07815a1bebde4d317adf80e3c470e6 |
+| Streamed case evidence | 6ffd31b2aca587f0427dfe8e88bedf179f2ea23003ca7e48307a1857f52e6c2b |
+| Captured platform stdout | fb532512c4b687df5a2d7db93ce5b2e60ae5fb5a4e97f8483de1394c7e0acf7b |
+| Pre-run manifest | 3d23607200117fbd26eedf0d1e89007e14b13eb9a22c26caaa39052a7b54898c |
+| Work assembly at invocation | be7b8a30206135608d9143ccf290255566792a9342637de51d7ed0e5f9023e5e |
+
+The post-run console file's hash matches the checker's independently recorded
+expected stdout hash. No retry, adaptive expansion, extra parameter, source
+search, installation or background process occurred. The later paired bound
+is an analytical strict improvement over the checked87-based quantity; it
+was not added to this fixed computational domain after invocation.
