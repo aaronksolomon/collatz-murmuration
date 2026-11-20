@@ -224,3 +224,31 @@ cutoff is selected after either result. This is peer-data verification and
 scientific uptake, not a new source search or another claimed discovery of the
 witness. A symbolic independent review of its local-class consequence is
 permitted; no second numerical replay is needed.
+
+## Fourth-discriminator outcome and final finite scope
+
+Completed:35/35 named checks PASS, exactly485 native transitions, elapsed
+0.004945873seconds. Every saved state and parity bit matches; the peer source
+matches Git blob80b0225940949a2a9568ae34bbfbc42c981048dd. The observed native
+window has306 odd inputs, source11750041759<B, endpoint11738036600, first
+descent121, and unique minimum445753855 at439. The parity/profile canonical
+cut has274 prior odd inputs. Exact roots/gaps/corrections and all named
+diagnostics match. All states exceedM and the word begins111.
+
+The separately reviewed A2.4 consequence makes its declared local component
+a singleton; this supplies no nontrivial merger or sharpness experiment.
+The inherited floor-product bound, applied to this path's actual state floor,
+puts it outside delta<=1/(1024g). Small-source occupancy is adopted; that
+stronger alignment sector and the attainable optimum remain unresolved.
+No ONYX producer code was read or imported and no other source or window
+was followed. Evidence and review are small-source-uptake.json,
+small-source-uptake-progress.jsonl and small-source-uptake-review.md.
+
+The four independent stages report159,217,66 and35 passing checks respectively.
+Their native transitions are2910,239,0 and485, with485 rational transitions
+only in the first stage. The first two producer runs used the same2910 and239
+native transitions, plus the first stage's485 rational transitions; the third
+producer used no native transitions. The fourth stage is independent uptake
+of the peer's supplied path. These are separate run counts, not new population
+coverage. Every registered computation has completed; no source scan, inherited
+catalogue replay, automatic expansion, or outstanding execution remains.
