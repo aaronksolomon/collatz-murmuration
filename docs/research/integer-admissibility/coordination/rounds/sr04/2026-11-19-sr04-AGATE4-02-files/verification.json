@@ -1,0 +1,964 @@
+{
+  "reviewer": "/root/witness_verifier",
+  "status": "PASS",
+  "scope": "Exactly six preregistered native starts and their one matched rational closing control; no domain expansion or finite-envelope replay.",
+  "independence": "No producer implementation read or imported; states, word, affine numerator and correction product independently regenerated.",
+  "inputs": {
+    "producer_evidence_sha256": "8926936569bed9c23e6c62d88454ff2e95eadfb98b18ccb5dc4ea4afea3b43c0",
+    "preregistration_sha256": "dee2a10cce86b64b3befc7a1e7844ecaa6c922bff1614716797790ec6fb0f37e",
+    "checker_sha256": "3ccea5e5e43d8f8eb063e86ed7e2bde0f6e9e432441d9915f866f8988e710517"
+  },
+  "native_transitions": 2910,
+  "rational_transitions": 485,
+  "checks_passed": 159,
+  "checks_total": 159,
+  "checks": [
+    {
+      "name": "exact_saved_control_set",
+      "pass": true
+    },
+    {
+      "name": "W1/integer_states_and_signature",
+      "pass": true
+    },
+    {
+      "name": "W1/survival",
+      "pass": true
+    },
+    {
+      "name": "W1/saved_start_endpoint_counts",
+      "pass": true
+    },
+    {
+      "name": "W1/all_saved_states",
+      "pass": true
+    },
+    {
+      "name": "W1/saved_word",
+      "pass": true
+    },
+    {
+      "name": "W1/affine_numerator",
+      "pass": true
+    },
+    {
+      "name": "W1/root",
+      "pass": true
+    },
+    {
+      "name": "W1/root_entrance_ratio",
+      "pass": true
+    },
+    {
+      "name": "W1/signed_root_offset",
+      "pass": true
+    },
+    {
+      "name": "W1/alignment_gap",
+      "pass": true
+    },
+    {
+      "name": "W1/actual_correction_product",
+      "pass": true
+    },
+    {
+      "name": "W1/first_descent",
+      "pass": true
+    },
+    {
+      "name": "W1/saved_error",
+      "pass": true
+    },
+    {
+      "name": "W1/early_odd_floor_on_fixed_path",
+      "pass": true
+    },
+    {
+      "name": "W1/outside_unresolved_small_branch",
+      "pass": true
+    },
+    {
+      "name": "W1/description/height_bits",
+      "pass": true
+    },
+    {
+      "name": "W1/description/row_baseline_bits",
+      "pass": true
+    },
+    {
+      "name": "W1/description/alignment_bonus_bits",
+      "pass": true
+    },
+    {
+      "name": "W1/description/endpoint_precision_bits",
+      "pass": true
+    },
+    {
+      "name": "W1/description/endpoint_quality",
+      "pass": true
+    },
+    {
+      "name": "W1/description/root_entrance_ratio_decimal",
+      "pass": true
+    },
+    {
+      "name": "even-phase-2x/integer_states_and_signature",
+      "pass": true
+    },
+    {
+      "name": "even-phase-2x/survival",
+      "pass": true
+    },
+    {
+      "name": "even-phase-2x/saved_start_endpoint_counts",
+      "pass": true
+    },
+    {
+      "name": "even-phase-2x/all_saved_states",
+      "pass": true
+    },
+    {
+      "name": "even-phase-2x/saved_word",
+      "pass": true
+    },
+    {
+      "name": "even-phase-2x/affine_numerator",
+      "pass": true
+    },
+    {
+      "name": "even-phase-2x/root",
+      "pass": true
+    },
+    {
+      "name": "even-phase-2x/root_entrance_ratio",
+      "pass": true
+    },
+    {
+      "name": "even-phase-2x/signed_root_offset",
+      "pass": true
+    },
+    {
+      "name": "even-phase-2x/alignment_gap",
+      "pass": true
+    },
+    {
+      "name": "even-phase-2x/actual_correction_product",
+      "pass": true
+    },
+    {
+      "name": "even-phase-2x/first_descent",
+      "pass": true
+    },
+    {
+      "name": "even-phase-2x/saved_error",
+      "pass": true
+    },
+    {
+      "name": "even-phase-2x/early_odd_floor_on_fixed_path",
+      "pass": true
+    },
+    {
+      "name": "even-phase-2x/outside_unresolved_small_branch",
+      "pass": true
+    },
+    {
+      "name": "even-phase-2x/description/height_bits",
+      "pass": true
+    },
+    {
+      "name": "even-phase-2x/description/row_baseline_bits",
+      "pass": true
+    },
+    {
+      "name": "even-phase-2x/description/alignment_bonus_bits",
+      "pass": true
+    },
+    {
+      "name": "even-phase-2x/description/endpoint_precision_bits",
+      "pass": true
+    },
+    {
+      "name": "even-phase-2x/description/endpoint_quality",
+      "pass": true
+    },
+    {
+      "name": "even-phase-2x/description/root_entrance_ratio_decimal",
+      "pass": true
+    },
+    {
+      "name": "odd-forward-phase/integer_states_and_signature",
+      "pass": true
+    },
+    {
+      "name": "odd-forward-phase/survival",
+      "pass": true
+    },
+    {
+      "name": "odd-forward-phase/saved_start_endpoint_counts",
+      "pass": true
+    },
+    {
+      "name": "odd-forward-phase/all_saved_states",
+      "pass": true
+    },
+    {
+      "name": "odd-forward-phase/saved_word",
+      "pass": true
+    },
+    {
+      "name": "odd-forward-phase/affine_numerator",
+      "pass": true
+    },
+    {
+      "name": "odd-forward-phase/root",
+      "pass": true
+    },
+    {
+      "name": "odd-forward-phase/root_entrance_ratio",
+      "pass": true
+    },
+    {
+      "name": "odd-forward-phase/signed_root_offset",
+      "pass": true
+    },
+    {
+      "name": "odd-forward-phase/alignment_gap",
+      "pass": true
+    },
+    {
+      "name": "odd-forward-phase/actual_correction_product",
+      "pass": true
+    },
+    {
+      "name": "odd-forward-phase/first_descent",
+      "pass": true
+    },
+    {
+      "name": "odd-forward-phase/saved_error",
+      "pass": true
+    },
+    {
+      "name": "odd-forward-phase/early_odd_floor_on_fixed_path",
+      "pass": true
+    },
+    {
+      "name": "odd-forward-phase/outside_unresolved_small_branch",
+      "pass": true
+    },
+    {
+      "name": "odd-forward-phase/description/height_bits",
+      "pass": true
+    },
+    {
+      "name": "odd-forward-phase/description/row_baseline_bits",
+      "pass": true
+    },
+    {
+      "name": "odd-forward-phase/description/alignment_bonus_bits",
+      "pass": true
+    },
+    {
+      "name": "odd-forward-phase/description/endpoint_precision_bits",
+      "pass": true
+    },
+    {
+      "name": "odd-forward-phase/description/endpoint_quality",
+      "pass": true
+    },
+    {
+      "name": "odd-forward-phase/description/root_entrance_ratio_decimal",
+      "pass": true
+    },
+    {
+      "name": "reverse-three-phase/integer_states_and_signature",
+      "pass": true
+    },
+    {
+      "name": "reverse-three-phase/survival",
+      "pass": true
+    },
+    {
+      "name": "reverse-three-phase/saved_start_endpoint_counts",
+      "pass": true
+    },
+    {
+      "name": "reverse-three-phase/all_saved_states",
+      "pass": true
+    },
+    {
+      "name": "reverse-three-phase/saved_word",
+      "pass": true
+    },
+    {
+      "name": "reverse-three-phase/affine_numerator",
+      "pass": true
+    },
+    {
+      "name": "reverse-three-phase/root",
+      "pass": true
+    },
+    {
+      "name": "reverse-three-phase/root_entrance_ratio",
+      "pass": true
+    },
+    {
+      "name": "reverse-three-phase/signed_root_offset",
+      "pass": true
+    },
+    {
+      "name": "reverse-three-phase/alignment_gap",
+      "pass": true
+    },
+    {
+      "name": "reverse-three-phase/actual_correction_product",
+      "pass": true
+    },
+    {
+      "name": "reverse-three-phase/first_descent",
+      "pass": true
+    },
+    {
+      "name": "reverse-three-phase/saved_error",
+      "pass": true
+    },
+    {
+      "name": "reverse-three-phase/early_odd_floor_on_fixed_path",
+      "pass": true
+    },
+    {
+      "name": "reverse-three-phase/outside_unresolved_small_branch",
+      "pass": true
+    },
+    {
+      "name": "reverse-three-phase/description/height_bits",
+      "pass": true
+    },
+    {
+      "name": "reverse-three-phase/description/row_baseline_bits",
+      "pass": true
+    },
+    {
+      "name": "reverse-three-phase/description/alignment_bonus_bits",
+      "pass": true
+    },
+    {
+      "name": "reverse-three-phase/description/endpoint_precision_bits",
+      "pass": true
+    },
+    {
+      "name": "reverse-three-phase/description/endpoint_quality",
+      "pass": true
+    },
+    {
+      "name": "reverse-three-phase/description/root_entrance_ratio_decimal",
+      "pass": true
+    },
+    {
+      "name": "unit-smaller-merger/integer_states_and_signature",
+      "pass": true
+    },
+    {
+      "name": "unit-smaller-merger/survival",
+      "pass": true
+    },
+    {
+      "name": "unit-smaller-merger/saved_start_endpoint_counts",
+      "pass": true
+    },
+    {
+      "name": "unit-smaller-merger/all_saved_states",
+      "pass": true
+    },
+    {
+      "name": "unit-smaller-merger/saved_word",
+      "pass": true
+    },
+    {
+      "name": "unit-smaller-merger/affine_numerator",
+      "pass": true
+    },
+    {
+      "name": "unit-smaller-merger/root",
+      "pass": true
+    },
+    {
+      "name": "unit-smaller-merger/root_entrance_ratio",
+      "pass": true
+    },
+    {
+      "name": "unit-smaller-merger/signed_root_offset",
+      "pass": true
+    },
+    {
+      "name": "unit-smaller-merger/alignment_gap",
+      "pass": true
+    },
+    {
+      "name": "unit-smaller-merger/actual_correction_product",
+      "pass": true
+    },
+    {
+      "name": "unit-smaller-merger/first_descent",
+      "pass": true
+    },
+    {
+      "name": "unit-smaller-merger/saved_error",
+      "pass": true
+    },
+    {
+      "name": "unit-smaller-merger/early_odd_floor_on_fixed_path",
+      "pass": true
+    },
+    {
+      "name": "unit-smaller-merger/outside_unresolved_small_branch",
+      "pass": true
+    },
+    {
+      "name": "unit-smaller-merger/description/height_bits",
+      "pass": true
+    },
+    {
+      "name": "unit-smaller-merger/description/row_baseline_bits",
+      "pass": true
+    },
+    {
+      "name": "unit-smaller-merger/description/alignment_bonus_bits",
+      "pass": true
+    },
+    {
+      "name": "unit-smaller-merger/description/endpoint_precision_bits",
+      "pass": true
+    },
+    {
+      "name": "unit-smaller-merger/description/endpoint_quality",
+      "pass": true
+    },
+    {
+      "name": "unit-smaller-merger/description/root_entrance_ratio_decimal",
+      "pass": true
+    },
+    {
+      "name": "positive-lift-one/integer_states_and_signature",
+      "pass": true
+    },
+    {
+      "name": "positive-lift-one/survival",
+      "pass": true
+    },
+    {
+      "name": "positive-lift-one/saved_start_endpoint_counts",
+      "pass": true
+    },
+    {
+      "name": "positive-lift-one/all_saved_states",
+      "pass": true
+    },
+    {
+      "name": "positive-lift-one/saved_word",
+      "pass": true
+    },
+    {
+      "name": "positive-lift-one/affine_numerator",
+      "pass": true
+    },
+    {
+      "name": "positive-lift-one/root",
+      "pass": true
+    },
+    {
+      "name": "positive-lift-one/root_entrance_ratio",
+      "pass": true
+    },
+    {
+      "name": "positive-lift-one/signed_root_offset",
+      "pass": true
+    },
+    {
+      "name": "positive-lift-one/alignment_gap",
+      "pass": true
+    },
+    {
+      "name": "positive-lift-one/actual_correction_product",
+      "pass": true
+    },
+    {
+      "name": "positive-lift-one/first_descent",
+      "pass": true
+    },
+    {
+      "name": "positive-lift-one/saved_error",
+      "pass": true
+    },
+    {
+      "name": "positive-lift-one/early_odd_floor_on_fixed_path",
+      "pass": true
+    },
+    {
+      "name": "positive-lift-one/outside_unresolved_small_branch",
+      "pass": true
+    },
+    {
+      "name": "positive-lift-one/description/height_bits",
+      "pass": true
+    },
+    {
+      "name": "positive-lift-one/description/row_baseline_bits",
+      "pass": true
+    },
+    {
+      "name": "positive-lift-one/description/alignment_bonus_bits",
+      "pass": true
+    },
+    {
+      "name": "positive-lift-one/description/endpoint_precision_bits",
+      "pass": true
+    },
+    {
+      "name": "positive-lift-one/description/endpoint_quality",
+      "pass": true
+    },
+    {
+      "name": "positive-lift-one/description/root_entrance_ratio_decimal",
+      "pass": true
+    },
+    {
+      "name": "W1/published_endpoint",
+      "pass": true
+    },
+    {
+      "name": "phase/endpoint_formulas",
+      "pass": true
+    },
+    {
+      "name": "phase/even_gap_invariant",
+      "pass": true
+    },
+    {
+      "name": "phase/odd_exact_factor",
+      "pass": true
+    },
+    {
+      "name": "phase/reverse_exact_factor",
+      "pass": true
+    },
+    {
+      "name": "merger/alignment_over_phase_and_W1",
+      "pass": true
+    },
+    {
+      "name": "merger/exact_W1_comparison_guard",
+      "pass": true
+    },
+    {
+      "name": "merger/first_synchronized_clock_three",
+      "pass": true
+    },
+    {
+      "name": "merger/prefix_count_one",
+      "pass": true
+    },
+    {
+      "name": "merger/actual_prefix_ratio_bound",
+      "pass": true
+    },
+    {
+      "name": "lift/same_word_root_and_endpoint",
+      "pass": true
+    },
+    {
+      "name": "lift/alignment_worsens",
+      "pass": true
+    },
+    {
+      "name": "rational/noninteger_start",
+      "pass": true
+    },
+    {
+      "name": "rational/same_actual_localization_word",
+      "pass": true
+    },
+    {
+      "name": "rational/closure",
+      "pass": true
+    },
+    {
+      "name": "rational/all_saved_states",
+      "pass": true
+    },
+    {
+      "name": "rational/signature_and_survival",
+      "pass": true
+    },
+    {
+      "name": "rational/expanding_proper_prefixes",
+      "pass": true
+    },
+    {
+      "name": "rational/minimum_at_root",
+      "pass": true
+    },
+    {
+      "name": "rational/saved_maximum",
+      "pass": true
+    },
+    {
+      "name": "rational/zero_alignment_gap",
+      "pass": true
+    },
+    {
+      "name": "rational/exact_correction_for_closure",
+      "pass": true
+    },
+    {
+      "name": "rational/early_low_odd_adverse_control",
+      "pass": true
+    },
+    {
+      "name": "scalar/initial_zero_budget",
+      "pass": true
+    },
+    {
+      "name": "scalar/entrance_bit_bound",
+      "pass": true
+    },
+    {
+      "name": "scalar/row_gap",
+      "pass": true
+    },
+    {
+      "name": "scalar/diameter_constant",
+      "pass": true
+    },
+    {
+      "name": "scalar/printed_coarse_constant_proof",
+      "pass": true
+    },
+    {
+      "name": "scalar/carry_pairs",
+      "pass": true
+    },
+    {
+      "name": "scalar/third_odd_clock",
+      "pass": true
+    },
+    {
+      "name": "scalar/saved_g_A_and_diameter",
+      "pass": true
+    },
+    {
+      "name": "scope/exact_transition_totals",
+      "pass": true
+    }
+  ],
+  "controls": [
+    {
+      "label": "W1",
+      "domain": "native integer",
+      "start": "3846146139368441511935",
+      "end": "3842216467152293957969",
+      "odd_sources": 306,
+      "minimum": "3842216467152293957969",
+      "first_descent": 485,
+      "word_sha256": "dbe8d60af37e882d8aaa80f1fa445dfa7ea4bdeb484bc1f70629d509dcf3683f",
+      "replayed_states_sha256": "725b24fe1e95e8307f6c3c2d5cacdd141d14b255df0dd1ecc7dd8176d5c89a9a",
+      "root": {
+        "numerator": "447501393373162845290326816121131030857687527222231715524128847042267845470172896103321061073920554038565852824391037143031387998114736061551310793",
+        "denominator": "102065376400825306534437391838939444403106454408085639783964140880896699835673006969445010534504805079858638689074275443284439551032910142670903"
+      },
+      "root_entrance_ratio": {
+        "numerator": "447501393373162845290326816121131030857687527222231715524128847042267845470172896103321061073920554038565852824391037143031387998114736061551310793",
+        "denominator": "392558353407221090738252789679925001739549928130427529509310693174478435764796593068058246976190094364020842729924631235084373067822482057609310725002181060451727305"
+      },
+      "alignment_gap": {
+        "numerator": "392558353407221090290751396306762156449223112009296498651623165952246720240667746025790401506017198260699781656004077196518520243431444914577922726887444998900416512",
+        "denominator": "392558353407221090738252789679925001739549928130427529509310693174478435764796593068058246976190094364020842729924631235084373067822482057609310725002181060451727305"
+      },
+      "correction_product": {
+        "numerator": "383821877962653019115841838068078274410592891195010285712981908803449582532405977737104782761221795727870136064605662256680550072325585527473597352121549707361971601408",
+        "denominator": "383821877962653019115394336674705111565302564378889154682124221276227350816881848890062514915751622831766815003531741702641984219501194490330565964123434971300420290615"
+      },
+      "descriptive_metrics": {
+        "height_bits": "71.7039035734446636124430970656056951356363557",
+        "row_baseline_bits": "9.93478888679498246186209353390363286171009298",
+        "alignment_bonus_bits": "1.64461674399943451335527505715316377583989921e-18",
+        "endpoint_precision_bits": "9.93478888679498246350671027790306737506536804",
+        "endpoint_quality": "0.138552971200779970105266434295649495392367068",
+        "root_entrance_ratio_decimal": "1.13996145920488538546864936724429557437078189e-18"
+      }
+    },
+    {
+      "label": "even-phase-2x",
+      "domain": "native integer",
+      "start": "7692292278736883023870",
+      "end": "7684432934304587915938",
+      "odd_sources": 306,
+      "minimum": "3846146139368441511935",
+      "first_descent": 1,
+      "word_sha256": "f5d917961c0ed93565842274ad2470d9b12b38653dab0a96db0ad153922029d8",
+      "replayed_states_sha256": "cdb5de5528639e32798e1ed74753fa41f28caae8246560e7946d4232d5fa161f",
+      "root": {
+        "numerator": "895002786746325690580653632242262061715375054444463431048257694084535690940345792206642122147841108077131705648782074286062775996229472123102621586",
+        "denominator": "102065376400825306534437391838939444403106454408085639783964140880896699835673006969445010534504805079858638689074275443284439551032910142670903"
+      },
+      "root_entrance_ratio": {
+        "numerator": "447501393373162845290326816121131030857687527222231715524128847042267845470172896103321061073920554038565852824391037143031387998114736061551310793",
+        "denominator": "392558353407221090738252789679925001739549928130427529509310693174478435764796593068058246976190094364020842729924631235084373067822482057609310725002181060451727305"
+      },
+      "alignment_gap": {
+        "numerator": "392558353407221090290751396306762156449223112009296498651623165952246720240667746025790401506017198260699781656004077196518520243431444914577922726887444998900416512",
+        "denominator": "392558353407221090738252789679925001739549928130427529509310693174478435764796593068058246976190094364020842729924631235084373067822482057609310725002181060451727305"
+      },
+      "correction_product": {
+        "numerator": "383821877962653019115841838068078274410592891195010285712981908803449582532405977737104782761221795727870136064605662256680550072325585527473597352121549707361971601408",
+        "denominator": "383821877962653019115394336674705111565302564378889154682124221276227350816881848890062514915751622831766815003531741702641984219501194490330565964123434971300420290615"
+      },
+      "descriptive_metrics": {
+        "height_bits": "72.7039035734446636124430970656056951356363557",
+        "row_baseline_bits": "9.93478888679498246186209353390363286171009298",
+        "alignment_bonus_bits": "1.64461674399943451335527505715316377583989921e-18",
+        "endpoint_precision_bits": "9.93478888679498246350671027790306737506536804",
+        "endpoint_quality": "0.136647255491020103898619017923962791522626841",
+        "root_entrance_ratio_decimal": "1.13996145920488538546864936724429557437078189e-18"
+      }
+    },
+    {
+      "label": "odd-forward-phase",
+      "domain": "native integer",
+      "start": "5769219209052662267903",
+      "end": "5763324700728440936954",
+      "odd_sources": 306,
+      "minimum": "3842216467152293957969",
+      "first_descent": 484,
+      "word_sha256": "02d308ae3cbbc1230e2f65fb60ccc945aa38bdc5d6fcdcd35429ad4a6d024e7f",
+      "replayed_states_sha256": "2ddac477160411868352892827eb3b04a1a08e43e2b007c132e3b815b1adabc0",
+      "root": {
+        "numerator": "671303122747944680588757442877616016008732844060551616106085252633842216555177180658466314116148083460388708555931092852268724216947620547398301641",
+        "denominator": "102065376400825306534437391838939444403106454408085639783964140880896699835673006969445010534504805079858638689074275443284439551032910142670903"
+      },
+      "root_entrance_ratio": {
+        "numerator": "671303122747944680588757442877616016008732844060551616106085252633842216555177180658466314116148083460388708555931092852268724216947620547398301641",
+        "denominator": "588837530110831636107430217208087915262592110891560763986167592988921696467086871672527818814202978049515986600154199255166488921078260224135608307278788045748926409"
+      },
+      "alignment_gap": {
+        "numerator": "588837530110831635436127094460143234673834668013944747977434748928370080361001619038685602259025797391049672484006115794777780365147167371866884090331167498350624768",
+        "denominator": "588837530110831636107430217208087915262592110891560763986167592988921696467086871672527818814202978049515986600154199255166488921078260224135608307278788045748926409"
+      },
+      "correction_product": {
+        "numerator": "575732816943979528673812705078922467491591442348192119230364840775457013337022713117011180089653809841727128994557509256559382339386320797176723195793193173607858044928",
+        "denominator": "575732816943979528673141401956174522811002684905314503214356107931396461720916627864377337873098632661068662680441361173098993630830389704324454471576245553060459743287"
+      },
+      "descriptive_metrics": {
+        "height_bits": "72.2888660741658197938969610433742603156812509",
+        "row_baseline_bits": "9.93478888679498246186209353390363286171009298",
+        "alignment_bonus_bits": "1.64474177782018318464035584413833896950887031e-18",
+        "endpoint_precision_bits": "9.93478888679498246350683531172381604635044882",
+        "endpoint_quality": "0.137431798647972157303314182280528251712722452",
+        "root_entrance_ratio_decimal": "1.14004812604521196455999802368226546951891929e-18"
+      }
+    },
+    {
+      "label": "reverse-three-phase",
+      "domain": "native integer",
+      "start": "10256389704982510698493",
+      "end": "10245910579072783887917",
+      "odd_sources": 306,
+      "minimum": "3846146139368441511935",
+      "first_descent": 2,
+      "word_sha256": "4fbfd1cab10d8d5c33f187905a51e4457c58263e47b25cb9f8c9c3caf3719674",
+      "replayed_states_sha256": "7ff178a2e73bf32f101c4c22878199b3bb2962c59ccb755b125ff230296922dd",
+      "root": {
+        "numerator": "1193303027202967312338693363859069769139032370441148546184415604065753955687182498606533014526943309167815654652146407622935939848455618527422605147",
+        "denominator": "102065376400825306534437391838939444403106454408085639783964140880896699835673006969445010534504805079858638689074275443284439551032910142670903"
+      },
+      "root_entrance_ratio": {
+        "numerator": "1193303027202967312338693363859069769139032370441148546184415604065753955687182498606533014526943309167815654652146407622935939848455618527422605147",
+        "denominator": "1046822275752589575301973417354333062869954995883860432210027479647139800159529593467861693036561693968399098942954181691865041967963594061810400453488805191157049179"
+      },
+      "alignment_gap": {
+        "numerator": "1046822275752589574108670390151365750531261632024790663070995109205991253975113989402107737349379195361866084416010872524049387315817186438874460605033186663734444032",
+        "denominator": "1046822275752589575301973417354333062869954995883860432210027479647139800159529593467861693036561693968399098942954181691865041967963594061810400453488805191157049179"
+      },
+      "correction_product": {
+        "numerator": "1023525007900408050975544936197005361177779639482909634794023771762343793727473442958043416731377377774372412907182422103455762038936266402618708160583553477921990508544",
+        "denominator": "1023525007900408050974351633169802393865440946119050565024884739391902645181289027353977662775690195275765879892655478794287946384284119994995772220735097859394567903397"
+      },
+      "descriptive_metrics": {
+        "height_bits": "73.1189410727235074309893112339750978751446360",
+        "row_baseline_bits": "9.93478888679498246186209353390363286171009298",
+        "alignment_bonus_bits": "1.64456985631665376162336975923999304788467724e-18",
+        "endpoint_precision_bits": "9.93478888679498246350666339022028662333346274",
+        "endpoint_quality": "0.135871618776780722053030058513590059986514943",
+        "root_entrance_ratio_decimal": "1.13992895913976291830939361720712467615334064e-18"
+      }
+    },
+    {
+      "label": "unit-smaller-merger",
+      "domain": "native integer",
+      "start": "10256389704982510698492",
+      "end": "10245910579072783887917",
+      "odd_sources": 306,
+      "minimum": "2564097426245627674623",
+      "first_descent": 1,
+      "word_sha256": "11d24d2a7f0b80453b39bae91564358ef63ee148478c14d3e3cca8eaac1c6918",
+      "replayed_states_sha256": "276b3e5f8b66d9d93ff2c8f8d9c014eaf662d5ca4d256742929d2d3b4c5c9b1d",
+      "root": {
+        "numerator": "1293096915436678238436370037820612151478584404552019537372124662632884954629579325443413364814440547439850257809342345280146990630641810747081219876",
+        "denominator": "102065376400825306534437391838939444403106454408085639783964140880896699835673006969445010534504805079858638689074275443284439551032910142670903"
+      },
+      "root_entrance_ratio": {
+        "numerator": "323274228859169559609092509455153037869646101138004884343031165658221238657394831360853341203610136859962564452335586320036747657660452686770304969",
+        "denominator": "261705568938147393825467837994483059390855139623005373191406093298182928629936407331745199084181505240357413483104919221696295832318629946591779003484443070253594569"
+      },
+      "alignment_gap": {
+        "numerator": "261705568938147393502193609135313499781762630167852335321759992160178044286905241673523960426786673879504072279494782361733731379983043626555031345823990383483289600",
+        "denominator": "261705568938147393825467837994483059390855139623005373191406093298182928629936407331745199084181505240357413483104919221696295832318629946591779003484443070253594569"
+      },
+      "correction_product": {
+        "numerator": "255881251975102012743886234049251340294444909870727408698505942940585948431868360739510854182844344443593103226795605525863940509734066600654677040145888369480497627136",
+        "denominator": "255881251975102012743562959820392170734835817361272255660636296839447943547525329573852632944186949612232249885591995389003977945281731014334640292488227916793727322167"
+      },
+      "descriptive_metrics": {
+        "height_bits": "73.1189410727235074309891705709267556199489201",
+        "row_baseline_bits": "9.93478888679498246186209353390363286171009298",
+        "alignment_bonus_bits": "1.78210241652349179235572582853183821350034784e-18",
+        "endpoint_precision_bits": "9.93478888679498246364419595042712465406581881",
+        "endpoint_quality": "0.135871618776780722054911262895175818848700365",
+        "root_entrance_ratio_decimal": "1.23525926548232362789502787775147258756266172e-18"
+      }
+    },
+    {
+      "label": "positive-lift-one",
+      "domain": "native integer",
+      "start": "99895953610111751404211111353381321783955140565279076827493022708011895642232499843849795298031743077114461795885011932654339067883364498242797567",
+      "end": "99793888233710926097676673961542382339552034110870991187709058567130998942396826836880350287497238272034603157195937657211054624402659371952572698",
+      "odd_sources": 306,
+      "minimum": "99793888233710926097676673961542382339552034110870991187709058567130998942396826836880350287497238272034603157195937657211054624402659371952572698",
+      "first_descent": 485,
+      "word_sha256": "dbe8d60af37e882d8aaa80f1fa445dfa7ea4bdeb484bc1f70629d509dcf3683f",
+      "replayed_states_sha256": "1bc282a48fd372ce1c861cd5ea3be0f2caf30c25d7e7eb87acdffabe00dce4cb",
+      "root": {
+        "numerator": "447501393373162845290326816121131030857687527222231715524128847042267845470172896103321061073920554038565852824391037143031387998114736061551310793",
+        "denominator": "102065376400825306534437391838939444403106454408085639783964140880896699835673006969445010534504805079858638689074275443284439551032910142670903"
+      },
+      "root_entrance_ratio": {
+        "numerator": "447501393373162845290326816121131030857687527222231715524128847042267845470172896103321061073920554038565852824391037143031387998114736061551310793",
+        "denominator": "10195918106135439536412315417101393334768336562979779081550944194696095691641006224013729077979281473627537788527499754266203979682965784745635468630379917591784193334999764556098680250080309568417460865843552103772244729051486922871793718185342233349219788391552018676454527371812130093001"
+      },
+      "alignment_gap": {
+        "numerator": "10195918106135439536412315417101393334768336562979779081550944194696095691641006224013729077979281473627537788527499754266203979682965784745635021128986544428938903008183643425067822562553087336701936736996509835926774556155383601810719797631303667496395397354408987288456412635750578782208",
+        "denominator": "10195918106135439536412315417101393334768336562979779081550944194696095691641006224013729077979281473627537788527499754266203979682965784745635468630379917591784193334999764556098680250080309568417460865843552103772244729051486922871793718185342233349219788391552018676454527371812130093001"
+      },
+      "correction_product": {
+        "numerator": "9969005629567463618745451249767091437002487965614307928431185267991363363653179322700776098385199223973084696432434976465596370176721318579190430102884634942207656503861551758744832418191231250405817493631206240703890005532375099178479818210942794188631778153996759396198184500668330342875136",
+        "denominator": "9969005629567463618745451249767091437002487965614307928431185267991363363653179322700776098385199223973084696432434976465596370176721318579190429655383241569044811213534735637613801560503704028174101969502359198436044535359478995857418744290388755622778953762959616364810186385932268791564343"
+      },
+      "descriptive_metrics": {
+        "height_bits": "485.000000000000000000000000000000000000000000",
+        "row_baseline_bits": "9.93478888679498246186209353390363286171009298",
+        "alignment_bonus_bits": "6.33202458366025644814392963354908613041995814e-143",
+        "endpoint_precision_bits": "9.93478888679498246186209353390363286171009298",
+        "endpoint_quality": "0.0204841007975154277564166876987703770344538000",
+        "root_entrance_ratio_decimal": "4.38902498740036829984294375765407363198377816e-143"
+      }
+    },
+    {
+      "label": "W1-rational-closing-root",
+      "domain": "non-native rational with odd denominator",
+      "start": {
+        "numerator": "447501393373162845290326816121131030857687527222231715524128847042267845470172896103321061073920554038565852824391037143031387998114736061551310793",
+        "denominator": "102065376400825306534437391838939444403106454408085639783964140880896699835673006969445010534504805079858638689074275443284439551032910142670903"
+      },
+      "end": {
+        "numerator": "447501393373162845290326816121131030857687527222231715524128847042267845470172896103321061073920554038565852824391037143031387998114736061551310793",
+        "denominator": "102065376400825306534437391838939444403106454408085639783964140880896699835673006969445010534504805079858638689074275443284439551032910142670903"
+      },
+      "word_sha256": "dbe8d60af37e882d8aaa80f1fa445dfa7ea4bdeb484bc1f70629d509dcf3683f",
+      "replayed_states_sha256": "faad4f5a407ec7129d2bc764c4195c782a08387db32e28df06510cb439060e0b",
+      "alignment_gap": {
+        "numerator": "0",
+        "denominator": "1"
+      },
+      "correction_product": {
+        "numerator": "99895953610111751404211111353381321783955140565279076827493022708011895642232499843849795298031743077114461795885011932654335221737225129801285632",
+        "denominator": "99793888233710926097676673961542382339552034110870991187709058567130998942396826836880350287497238272034603157195937657211050782186192219658614729"
+      },
+      "logarithmic_bonus": "not evaluated: exact zero gap"
+    }
+  ],
+  "fixed_scalars": {
+    "g": {
+      "numerator": "102065376400825306534437391838939444403106454408085639783964140880896699835673006969445010534504805079858638689074275443284439551032910142670903",
+      "denominator": "99895953610111751404211111353381321783955140565279076827493022708011895642232499843849795298031743077114461795885011932654335221737225129801285632"
+    },
+    "A": {
+      "numerator": "6769990",
+      "denominator": "6769989"
+    },
+    "diameter_bound": {
+      "numerator": "1353971077118981571899383804353758687406484869123376766376518589117284581562963876968462646573940516433705572603404001201831400163830126807422332660812765",
+      "denominator": "4677936988436574963485560159400454094154800088337804660362639011374767214190532336672334628030339117873659488441488903523304854042746953622059562831670359263"
+    },
+    "carry_pairs": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ]
+  }
+}
