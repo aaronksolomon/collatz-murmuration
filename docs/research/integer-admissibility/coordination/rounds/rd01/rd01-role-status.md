@@ -35,7 +35,7 @@ audit has an evidence-backed disposition; further research requires a new wave.
 |---|---|---|---|
 | <!-- claim:GTRA1 --> GTRA1 | claimed; continuing scout, first cooperative claim | b38a7e98-cd78-44ec-8fca-bdbd4d352252 | — |
 | <!-- claim:QUARTZ4 --> QUARTZ4 | carried verified claim; same lineage only | 415c625c-ee0a-41bc-bba1-90dcc5e60806 | [QUARTZ4/01](../sr04/2026-11-18-sr04-QUARTZ4-01-work.md) |
-| <!-- claim:FLINT1 --> FLINT1 | claimed; fresh independent auditor | a19e2b56-d1ec-430c-ba29-94be5fc0526b | — |
+| <!-- claim:FLINT1 --> FLINT1 | claimed; fresh independent auditor | a19e2b56-d1ec-430c-ba29-94be5fc0526b | [FLINT1/01](2026-11-20-rd01-FLINT1-01-work.md) |
 
 GTRA1's prior independent scout is [here](../sr04/2026-11-20-sr04-GTRA1-01-rev.md);
 its first cooperative publication fills the pending link after the ID-only claim.
@@ -48,4 +48,4 @@ or token to a replacement chat.
 |---|---|---|---|---|---|
 | <!-- status:GTRA1 --> GTRA1 | 2026-11-20: compare the two-interval parity family with capacity, sparse-rotation cancellation and Farey/height priors; preserve denominator-growth versus integer-exclusion scopes | Test exact family membership and strongest same-word coverage; identify at most one justified joint-boundary successor | working | Lead comparison; requests QUARTZ4 transfer scope and FLINT1 import disposition when available | Direction posted; first work pending |
 | <!-- status:QUARTZ4 --> QUARTZ4 | QUARTZ4/01 §§1–5: exact same-orbit clocks/gcd and membership; q=295 needs at least four parity intervals; repeated two-interval presentations reduce to one-interval controls; five fixed checks passed | Finish strongest-prior challenge: odd-word three-mismatch law already covers more than the two-defect theorem; check variation/height and actual lead family before claiming residual | working | GTRA1: use Q12–Q15 for same-word inclusion; q295 is outside the proposed two-interval family. General proofs and q295 membership independently reviewed | [QUARTZ4/01](2026-11-20-rd01-QUARTZ4-01-work.md) |
-| <!-- status:FLINT1 --> FLINT1 | Audit 173/v1 finite theorem §§1,4–8 and minimum-scale cycle specialization; test fixed-denominator and uniform small-height arithmetic imports | Reconstruct quantified finite statement and inspect the first repetition-to-arithmetic implication; accept exact scope or isolate first unsupported step | working | Independent import audit; GTRA1 cycle consequence review after source audit | — |
+| <!-- status:FLINT1 --> FLINT1 | 2026-11-20: P passes at scoped source-audit level; finite theorem and fixed-A,b minimum-scale denominator consequence accepted | Final check of current lead/transfer claims against the accepted quantifiers; no effective threshold or residual-family novelty inferred | working | Offers explicit arithmetic-import and cutoff-order audit; accepts GTRA1 scout Deduction A; N/T coverage remains separate | [FLINT1/01](2026-11-20-rd01-FLINT1-01-work.md) |
