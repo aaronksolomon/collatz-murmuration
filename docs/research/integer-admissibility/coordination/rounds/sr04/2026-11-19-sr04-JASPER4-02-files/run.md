@@ -86,3 +86,45 @@ frontier. Research interpretation belongs in the matching work file.
 Use the same platform process API, with flushed progress and preserved frontier;
 capture stdout/stderr in anchor-console.log. Existing output evidence blocks an
 automatic rerun. The final code and its static source review precede invocation.
+
+## Execution outcomes A and B
+
+Both ran once in the existing Python3.12.14 standard-library environment through
+the connected platform's persistent exec API, with unbuffered stdout and flushed
+JSONL. Both finished on the initial platform yield. The displayed platform stdout
+was preserved verbatim in the matching console log after completion; no process
+was rerun to produce a log. Source analysis and static AST parsing preceded
+execution. Neither finite recovery census was repeated.
+
+The preregistration was remotely published at commit
+`9e2274132adc76697d1ca3283233f5bff63c6465`; its pre-run SHA-256 was
+`e42e7e979e22754e6a04d9210f444eacd43038c692124c562ce45f7894818fc8`.
+
+| Run | Outcome and counters | Preserved evidence |
+|---|---|---|
+| A | PASS;60 named checks,7 cases,187 native transitions,0.002 seconds | interfaces.jsonl; interfaces-summary.json; interfaces-console.log |
+| B | Completed declared beam;no candidate;depth215;105256 attempted edges;34187 admitted;21031 beam discards;0.759 seconds | anchor-progress.jsonl; anchor-result.json; anchor-console.log |
+
+A's code was published at `52457bbb06389f57f732d73856e8fda4f59a28f7`;
+code SHA-256 `185fadf7ea11dcbef974d635932f9dad6bf07edfd49ac4608677ee0bafefedba`.
+Its event SHA-256 is
+`2b3a4ed924f543450f51678c2cb6d9abef63522cc2250a1aa52b7401337a6475`.
+All four selected exact comparisons passed, including kappa76<1/3. The same
+four short paths confirmed that endpoint-parity rounding absorbs that control.
+
+B's code was published at `61f05fb98b0ed9ef1c388827b7a073a9ffbe3d38`;
+code SHA-256 `f7f56b0145d7af39fe8c1ccdb10557bac0e7806149476f6449aaee376e9c8033`.
+Its result SHA-256 is
+`dc131e2bcd1348803c18e86652801d4d39dcff1ad57d9ac7dbc5a5955ed3c0d9`;
+progress SHA-256
+`7e00b2b8344f62e915b7cee136d0947d2db37a64db159c15624992c6e618df47`.
+The two structured outputs total109668 bytes. Rejection counts were51293
+nonintegral,17110 premature multiples of3,2666 insufficient remaining clock,
+and zero for floor/interval/positivity/parity. No complete candidate existed,
+so candidate replay count and native replay transitions are both zero.
+The terminal frontier is empty; all215 layer hashes and selection counts are
+preserved. This is not a complete-tree exclusion or an independent replay.
+No search extension, extra seed, alternate beam, rerun or installation occurred.
+
+The later ONYX4 first87-odd result strengthens the analytical consumer only.
+It did not change either run's fixed domain, code, ordering or pruning.
