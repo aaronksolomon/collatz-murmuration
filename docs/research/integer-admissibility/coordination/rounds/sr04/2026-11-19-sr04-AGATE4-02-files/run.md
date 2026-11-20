@@ -108,3 +108,50 @@ one record at a time; preserve full input paths and exact fractions.
 An independent fixed-data replay/review may use these same three records.
 No larger source scan, seed selection or external job is authorized by this
 entry.
+
+## Second fixed-discriminator outcome
+
+The producer completed all three selected suffixes and239 native transitions
+in0.010158718seconds. All printed record parameters, native words, survival
+and exact product identities passed. The Phase B maximum and longest-record
+peak fail the first-M correction/near-alignment intersection; the maximum
+also fails the necessary modulo-three gate. The Phase A maximum passes the
+floor-only relaxed intersection and modulo-three gate and is retained as
+unresolved by those tests. None of these outcomes constructs a full-row
+prefix or excludes the selected endpoint at every possible low cut.
+Evidence: recovery-records.json and recovery-progress.jsonl; producer:
+check_recovery_records.py. Independent replay of exactly these records is
+underway; its eventual receipt is distinct from the producer's PASS label.
+
+## Third discriminator — forced adjacent odd pairs in the retained prefix
+
+Preregistered 2026-11-19 before execution, following checkpoint1 and its
+next direction on the board. This is one fixed exact arithmetic check of
+the already selected Phase A record; no additional trajectory is selected.
+Retain m=159487,L=35,q=32,y=8601188876 and the implied j=450,p=274.
+Any binary prefix of length j and weight p has at least
+h=max(0,p-ceil(j/2))=49 disjoint adjacent odd pairs. If every prefix odd
+source is at least M=2256663, an actual pair starting at v contributes
+exactly1+5/(9v), at most P2=1+5/(9M). Thus the analytic candidate bound is
+C_prefix<=A^(p-2*h)*P2^h=A^176*P2^49, where A=1+1/(3M).
+
+Command: python check_forced_pairs.py from this directory. Use only the
+saved Phase A input and tail correction, cross-check their exact closed
+formula, and compute theta*C_tail*A^176*P2^49 with exact fractions.
+Record the comparison to1023/1024, its difference from the earlier floor-only
+upper bound, and the exact positive/negative margin. Verify the fixed pair
+factor identity at M and h=49. No binary-word enumeration or new native
+transition is run. Descriptive decimals are not decision predicates.
+
+Favored result: the previously passing floor-only relaxation is rejected
+by forced native growth. Adverse/null result: preserve the pass or equality
+and actual-prefix uncertainty; do not adjust h, M, the source or threshold.
+The result would concern this specified FIRST-M cut only; it cannot exclude
+other cuts or all completions whose prefix contains an earlier low odd state.
+This refines the same correction product and is not an independent charge.
+
+Python standard library; one fixed record, zero native transitions,10wall
+seconds,128MiB. Flush a start record and final outcome, persist exact evidence
+in forced-pairs.json and progress in forced-pairs-progress.jsonl, retaining
+errors or partial evidence. A separate independent arithmetic replay of this
+same record is allowed. No domain expansion, source scan or installation.
