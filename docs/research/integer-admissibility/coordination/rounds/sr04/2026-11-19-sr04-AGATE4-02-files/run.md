@@ -57,3 +57,54 @@ integrality from a prescribed finite branch path.
 Publish the script, compact JSONL trace and complete JSON evidence with the
 owned work. Independently check native arithmetic and semantic scope before
 adopting a new claim. This validation is not a license for a wider source panel.
+
+## First fixed-control outcome
+
+Completed:19 named comparisons PASS; six native paths,2910 transitions,
+one rational closing path,485 transitions; elapsed0.029830996seconds.
+No source search or resource ceiling reached. Evidence: alignment-controls.json
+and alignment-progress.jsonl; producer: validate_alignment_controls.py.
+The independent verify_alignment_controls.py, importing no producer code,
+replayed the same saved objects and reports159/159 checks PASS in
+verification.json. Its separate native/rational counts are2910/485.
+It uses240-digit direct logarithms as an independent numerical cross-check;
+all substantive decisions remain exact.
+
+## Second fixed discriminator — recovery records versus correction
+
+Preregistered 2026-11-19 before execution; same active wave-2 authorization.
+This is a fixed check of three records already printed in the inherited
+recovery receipt, not a new seed panel or replay of the catalogue:
+
+| Record | Odd source m | Selected length L | Selected odd count q | Selected endpoint y |
+|---|---:|---:|---:|---:|
+| Phase A maximum | 159487 | 35 | 32 | 8601188876 |
+| Phase B maximum | 1988859 | 83 | 62 | 78457189112 |
+| Phase B longest record, at its recorded peak | 1723519 | 121 | 85 | 23285935970 |
+
+Replay only these specified prefixes to confirm the printed native records
+and to locate their actual correction. For each set j=485-L,p=306-q and
+C_tail=2^L*y/(3^q*m). Evaluate exactly the necessary first-M prefix bounds
+theta*C_tail < y/x <= theta*A^p*C_tail, with
+M=2256663,A=1+1/(3M),theta=3^306/2^485.
+Test whether the upper bound is below1023/1024, preserve the exact source
+corridor [2^j*m/(3^p*A^p),2^j*m/3^p), and independently test the necessary
+native condition m mod3 !=0 for a prefix containing p>0 odd inputs.
+Also retain the near-alignment source interval
+[1024*y/1025,1024*y/1023] and its exact intersection with the correction
+corridor. Nonempty relaxed overlap is not actual prefix attachment.
+
+Favored outcome: a height-maximizing record fails correction or native
+attachment. Adverse outcome: retain a record passing these necessary tests
+as unresolved; do not claim it has an actual full-row prefix. Null/failure
+outcome: report the unchanged finite question with no automatic extension.
+Do not infer uniqueness of the maximizing record or that its endpoint is
+globally unattainable. There is no optimization over a new m or cutoff.
+
+Command: python check_recovery_records.py from this directory.
+Python standard library; at most239 native transitions, three exact rational
+comparisons/interval constructions,30wall seconds,256MiB. Stream and save
+one record at a time; preserve full input paths and exact fractions.
+An independent fixed-data replay/review may use these same three records.
+No larger source scan, seed selection or external job is authorized by this
+entry.
