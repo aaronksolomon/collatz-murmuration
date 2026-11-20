@@ -155,3 +155,22 @@ seconds,128MiB. Flush a start record and final outcome, persist exact evidence
 in forced-pairs.json and progress in forced-pairs-progress.jsonl, retaining
 errors or partial evidence. A separate independent arithmetic replay of this
 same record is allowed. No domain expansion, source scan or installation.
+
+## Second and third independent outcomes
+
+The separate original-record verifier reports217/217 checks PASS and exactly
+239 native transitions, reproducing all saved values and strict endpoints.
+It retains the Phase A floor-only pass with16,654 untested integer entrances.
+The forced-pair producer reports11 consistency checks PASS, zero native
+transitions, and elapsed0.004573865seconds. Its exact refined upper ratio is
+below1023/1024 by a positive margin approximately4.77807352934e-7.
+The independent scalar verifier reports66/66 checks PASS with zero native
+transitions, without reading or importing either producer implementation.
+
+The refinement excludes the selected Phase A suffix only at its specified
+first-2256663 cut; an earlier low odd input invalidates that prefix floor
+and remains a live possibility. The original weaker evidence is unchanged.
+The independent assembly review accepts work sections6–7 at the stated
+source pins. See recovery-independent-verification.json,
+forced-pairs-independent-verification.json, and recovery-assembly-review.md.
+No ceiling was reached, catalogue replayed, source added or domain expanded.
