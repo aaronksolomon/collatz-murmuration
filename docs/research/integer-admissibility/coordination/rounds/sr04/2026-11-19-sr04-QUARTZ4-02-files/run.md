@@ -1,9 +1,9 @@
 # QUARTZ4/02 bounded saved-certificate analysis
 
 2026-11-19, America/Los_Angeles. Owner QUARTZ4, continuing SR04 wave 2.
-Run series: **Q4B-CERT1; Q4B-FIXED2**. Status: **saved-data analysis and
-independent verification PASS; fixed-two continuation test preregistered,
-not yet executed**. Earlier entries retain their historical execution state.
+Run series: **Q4B-CERT1; Q4B-FIXED2**. Status: **both bounded runs and their
+independently authored checkers complete, PASS**. Earlier entries retain
+their historical execution state.
 Authority: explicit user resume and the connected-researcher bounded-compute
 provision in SR04/AGENTS.md and the shared coordination/computation contracts.
 Scientific work: [QUARTZ4/02 §§4–5](../2026-11-19-sr04-QUARTZ4-02-work.md).
@@ -243,3 +243,48 @@ Both have been source-inspected and syntax-parsed only; neither has been
 executed. The fixed-two preregistration and these pins are published before
 either exact command above. The input states, stopping rule, two strict
 peak predicates, maximum 480 transitions and resource limits are unchanged.
+
+### Fixed-two execution and independent outcome
+
+The fixed-two preregistration and code pins were published at commit
+`4a36ffcb133e79700d90792781c8a1f5ecd3c55d`; its remote blob
+`c3cc1652b86d5c641fa9f9fe1ab56e113ed8c85e` was fetched and matched before
+execution. Both local script hashes also matched the pre-execution pins.
+The exact producer command and then the exact independent command above
+each ran once, completed before the 250 ms early yield, and returned PASS.
+There is no running session. Exactly 182 transitions were generated, below
+the preregistered maximum of 480; the checker checked those supplied edges
+and generated no additional trajectory.
+
+| Fixed state | Steps to first state at most two | Odd inputs | Peak | First peak time | Terminal state |
+|---|---:|---:|---:|---:|---:|
+| 1411 | 24 | 9 | 3176 | 2 | 2 |
+| 71527 | 158 | 90 | 2062340 | 11 | 2 |
+
+Both strict peak comparisons passed with exact integers. The complete
+states and words are in [fixed-tails.json](analysis/fixed-tails.json),
+SHA256 `d180f38589b904de305a14bc22b89c837520c6b93117eb1d8957844e24d1883e`.
+The separately authored [independent receipt](analysis/fixed-verification.json),
+SHA256 `7b465adb070b2b3f918a2764a0c7ba80a7e1bdd08174a902f455f984a7eea7a5`,
+verifies the seed set, all 182 edges, parity, first termination, counts,
+peak positions and exact inequalities. Durable partial and progress outputs
+were written. The producer reports about 0.0037 seconds and the checker
+about 0.0072 seconds of analysis.
+
+The mathematical consequence, using the separately proved global endpoint
+floor, is stronger than the initial canonical-only wording: neither state
+can occur at ANY position of an eligible full-row path. These are verified
+nonattainment controls for the two numerical minimizing states. They neither
+rule out the other carrier states nor pay a missing native-history gate.
+No third seed, further minimum, or new carrier has been processed.
+
+### Final evidence preservation
+
+The fixed-two complete paths are published at commit
+`84c7fac9b9c9b8cebdde8c0090228460740fe775`; the independent supplied-edge
+receipt is published at `52561072dbba09acf902cbfc289f2cc94bcacc6f`.
+All four research executions are complete: one saved-data producer, one
+independent saved-data checker, one two-state producer and one independent
+supplied-edge checker. The declared domains did not expand. The §7.2
+completed-future refinements are analytical deductions from the adopted
+phase-A receipt and elementary exact inequalities, not additional executions.
