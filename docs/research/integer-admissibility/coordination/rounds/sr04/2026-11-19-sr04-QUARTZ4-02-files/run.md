@@ -1,7 +1,9 @@
 # QUARTZ4/02 bounded saved-certificate analysis
 
 2026-11-19, America/Los_Angeles. Owner QUARTZ4, continuing SR04 wave 2.
-Run series: **Q4B-CERT1**. Status: **preregistered; not yet executed**.
+Run series: **Q4B-CERT1**. Status: **primary complete; independent verification
+preregistered and prepared, not yet executed**. Earlier entries retain their
+historical execution state.
 Authority: explicit user resume and the connected-researcher bounded-compute
 provision in SR04/AGENTS.md and the shared coordination/computation contracts.
 Scientific work: [QUARTZ4/02 §§4–5](../2026-11-19-sr04-QUARTZ4-02-work.md).
@@ -129,3 +131,31 @@ checked while fetching the source and matches the adopted receipt. The
 pre-execution amendment above and this identity are published before launch.
 The analyzer remains unexecuted at this entry. Independent checker authoring
 is separate and does not block this already reviewed scalar transfer.
+
+### Primary outcome and independent launch identity
+
+The exact primary command above completed successfully with 16,579/16,579
+saved records, all inherited reason counts reproduced, and every fixed
+diagnostic true. Its summary reports approximately 0.2074 seconds of analysis.
+The platform call finished before its 250 ms early yield; no process remains.
+It generated no native trajectories. Partial checkpoints and progress were
+written throughout. Final summary SHA256:
+`6f6f8614ccf2b23c95d1ec9b9120e2b85c73d6cefcd776e9fce2898abdbdade4`.
+Final minima CSV SHA256:
+`8bf8fd0ca0aed530a2d3ac76f3fcddb4f134a59d2c69a4f978ea669433ed59c9`.
+
+Each direction has a unique minimizing saved row: upper/descending
+$m=71527,j=8$, descriptive gap $7.7605121948\cdot10^{-7}$; lower/ascending
+$m=1411,j=3$, descriptive gap $0.00091991834638$. These are candidate
+derived certificate constants until the independent check, not attained
+full-row alignment examples. Exact fractions are in `analysis/summary.json`.
+
+The independently authored word-numerator checker is published at commit
+`64de7652b6793b3aff712df10a0834986df8c48e`, SHA256
+`944ee55699a9e2333c4a61f8eb0d8c0fe6d2e8a245b9c87d11dd94d5aacc1b04`.
+It has only been source-inspected and syntax-parsed at this entry. Its
+independent command above, same pinned input, fixed 16,579-row domain and
+resource/checkpoint limits remain exactly the preregistered verification.
+The checker reconstructs completion numerators from saved word positions;
+it neither imports the analyzer nor replays trajectories. Its verification
+will be recorded in the next appended outcome.
