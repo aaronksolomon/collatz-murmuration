@@ -244,3 +244,30 @@ Total producer forward work acrossR1–R3:145603 transitions
 (142804+121+2678), separately334160 attempted inverse choices inR2.
 Independent V1 counts will be recorded separately; no large inherited
 certificate was reproduced.
+
+
+### V1 outcome
+
+Independent nonauthor/root/onyx4_witness_audit executed V1 once; PASS.
+Checker SHA2564fd3e8c64681e374c7664b4655c543f5847a42c6346d01cbe3b71f1bfddd401b.
+Exactly145603 forward transitions and13366 inverse operations;376107 exact
+assertions passed. CPU/wall were below0.283seconds. R3 has24 occurrences at18
+distinct starts across11 origin-labelled plateaus. All selected paths, exact
+fractions, canonical locations and displays passed. R2's121-step tail minimum
+is1723519; saved-route/counter consistency passed, with no beam rerun or
+certification of discarded branches. No inherited finite-envelope replay.
+
+The receipt pins all producer/data inputs and the work throughEntry4
+SHA2568007902dc0fab11b5e412a309bf09775ea27909592e037e6f0e720e29a82fca2.
+Later work entries report these fixed diagnostics and analytic consequences;
+they do not modify the input data. Final semantic review pins the assembled
+proof separately. Explicit interpreter command:
+
+```bash
+python -u docs/research/integer-admissibility/coordination/rounds/sr04/2026-11-19-sr04-ONYX4-02-files/independent_verify.py
+```
+
+Total original producer forward work and independent replay are each145603
+transitions (291206 combined), plus334160 original inverse choices and13366
+independent saved-route inverse operations, tracked separately. All runs are
+finished; no background computation remains.
