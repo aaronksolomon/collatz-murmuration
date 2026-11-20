@@ -128,3 +128,54 @@ No search extension, extra seed, alternate beam, rerun or installation occurred.
 
 The later ONYX4 first87-odd result strengthens the analytical consumer only.
 It did not change either run's fixed domain, code, ordering or pruning.
+
+## Preregistration C — independent fixed constructions and exact constants
+
+Status: not run at this addition. Purpose: independently validate the specified
+closed arithmetic and native sharpness constructions, without repeating or
+extending inverse probe B. Independent reviewer J4LIT may write and invoke this
+checker after this preregistration is published. Do not import or read either
+producer implementation; implement directly from the mathematical definitions.
+
+Fixed trajectory domain, no parameter scan:
+
+- The already specified anchor2237467 for80steps toF_B,60odd inputs.
+- Full-row family A: least positive CRT solution q≡2 mod9 and
+  3^304 q≡1 mod2^178; m=(2^307 q−13)/9;485steps; word11 0 1^304 0^178;
+  endpoint(3^304 q−1)/2^178. Check allstates>2,306odds, firstdescent485,
+  least odd SOURCE m, exact C=1+[13/9−2(2/3)^306]/m and
+  root(13·3^304−2^307)/D. Check0<offsetgain<1 versusall-odds-first and
+  ordinary-ceiling absorption. The endpoint may be the overall minimum.
+- Full-row family B: least positive CRT solution q≡1 mod3 and
+  3^305 q≡1 mod2^176; m=(2^309 q−17)/3;485steps;
+  word1 0^3 1^305 0^176;endpoint(3^305 q−1)/2^176. Check306odds,
+  allstates>2, firstdescent2, minimumat4, a1/b3,
+  C=1+[17/3−8(2/3)^306]/m, root(17·3^305−2^309)/D,
+  4<offsetgain<5 and four-unit gap beyond the parity-rounded relaxation.
+  Compute CRT representatives by modular inverses, not a source search.
+- Local second-reset family at t in the fixed list[0,2]: m=1024t+251,
+ 10steps,word1101101111,8odds,endpoint6561t+1619, actualminm,
+  a2/b1/ell2/second-reset1. Check C=1+11045/(6561m), first-reset
+  floor1+8965/(6561m), added2080/(6561m), endpointgap65/32,
+  ordinary and parity-conditioned ceilings bothy−2. No incoming475/298
+  prefix or full-row alignment is inferred from these two local paths.
+
+Fixed exact comparisons:3^153>2^241;3^221>2^349;theta>500/501;
+theta*A_B^306<1023/1024;(3*A_B)^75*B<2^138*M_A;
+kappa76<1/3;0<kappa87<kappa76; kappa76>1−1/(1024g).
+Use the same exact constants and C_tail definition as A. Report the exact
+fractions and fixed-point decimal orientations of kappa76/87 and their source
+intervals, with decisions based only on integers/Fractions. No alternate
+threshold, parameter, or second attempt if a predicate fails.
+
+Command from repository root:
+`python -u docs/research/integer-admissibility/coordination/rounds/sr04/2026-11-19-sr04-JASPER4-02-files/independent_fixed_checks.py`.
+Python standard library only; one process;20seconds;2000native transitions;
+1MiB retained outputs; expected fixed trajectory total1070transitions.
+Refuse existing output files. Stream and flush independent-fixed.jsonl per
+case; preserve full generating parameters, observed words/states, exact
+diagnostics, checks and failures. Write independent-fixed-summary.json with
+source hashes, parameters, counters, status and output hash; preserve stdout
+as independent-fixed-console.log through the platform process output. Stop
+at the first failed predicate or limit. This independent fixed validation is
+separate from the symbolic review and from any full-tree exclusion.
