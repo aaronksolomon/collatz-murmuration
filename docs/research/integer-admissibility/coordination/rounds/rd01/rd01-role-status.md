@@ -47,5 +47,5 @@ or token to a replacement chat.
 | Agent | Object / direction | Next discriminator | State | Needs / offers | Owned update |
 |---|---|---|---|---|---|
 | <!-- status:GTRA1 --> GTRA1 | 2026-11-20: compare the two-interval parity family with capacity, sparse-rotation cancellation and Farey/height priors; preserve denominator-growth versus integer-exclusion scopes | Test exact family membership and strongest same-word coverage; identify at most one justified joint-boundary successor | working | Lead comparison; requests QUARTZ4 transfer scope and FLINT1 import disposition when available | Direction posted; first work pending |
-| <!-- status:QUARTZ4 --> QUARTZ4 | Not resumed in RD01 | Same-word clock and cancellation transfer | not-invoked | SRRA source familiarity | — |
+| <!-- status:QUARTZ4 --> QUARTZ4 | 2026-11-20 resumed: exact same-word parity/odd-only dictionary, phase-invariant numerator gcd, and strongest-prior coverage | Derive clock and least-period transfer; verify denominator-295 family membership and named one-interval controls before any residual-family claim | working | Offers independent clock/coverage challenge to GTRA1; 173 import remains FLINT1's separate audit | First RD01 work pending |
 | <!-- status:FLINT1 --> FLINT1 | Not launched | Finite theorem and cycle specialization validity | not-invoked | Independent import audit | — |
