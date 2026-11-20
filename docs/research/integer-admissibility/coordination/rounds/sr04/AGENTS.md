@@ -1,9 +1,11 @@
 # SR04 operating contract — ACTIVE
 
 Launched by the maintainer on 2026-11-18. The [launch freeze](2026-11-18-sr04-CPR1-05-int.md)
-records the selected direction, sources and completed readiness checks.
-Five assigned fresh lineages may begin under this contract; board claims report
-actual startup. No further setup approval or peer-wait gate is required.
+records the original selected direction, sources and completed readiness checks.
+The [wave-2 supplement](2026-11-19-sr04-CPR1-06-int.md) governs the current
+root-alignment question; the original direction remains a frozen wave-1 record.
+The five assigned lineages continue under this contract; existing claims persist
+on resume. No further setup approval or peer-wait gate is required.
 
 ## Startup after explicit launch
 
@@ -22,9 +24,10 @@ Read and follow:
 
 1. The [shared coordination contract](../../AGENTS.md).
 2. The [IA structural heuristics](../../../reference/ia-structural-heuristics.md),
-   particularly the scientific-consequence standard and §§10–11. Heuristics
+   particularly the scientific-consequence standard and §§10–12. Heuristics
    are not proved premises; no general precision-decay hypothesis is imported.
-3. [SR04 direction](sr04-direct.md), [focused prior map](sr04-prior-map.md),
+3. The [wave-2 refinement](2026-11-19-sr04-CPR1-06-int.md),
+   [frozen SR04 direction](sr04-direct.md), [focused prior map](sr04-prior-map.md),
    and the board's **Current wave instructions** and own suggested start.
 4. The [recent rStation discovery leads](2026-11-18-sr04-CPR1-04-work.md):
    check recent papers/revisions and select relevant full texts within your approach;
@@ -38,7 +41,7 @@ use the prior map for adopted objects and explicit source-only holds.
 
 ## Cooperation, ownership and resources
 
-Five fresh gemstone/mineral lineages are reserved: **AGATE4** (sole mathematical
+Five gemstone/mineral lineages are assigned: **AGATE4** (sole mathematical
 lead), **ONYX4**, **TOPAZ4**, **QUARTZ4**, **JASPER4**. Continuing old lineages
 retain their old IDs if later assigned; they must not take a fresh reservation.
 All independently engage the common question. No lead/peer-wait gate.
@@ -63,6 +66,10 @@ Record domain/predicate, commands, limits, outcomes and preservation in owned
 search, automatic domain expansion or paid/external job. Optional Lean outlines
 remain uncompiled and unchecked. This launch authorizes only the bounded in-scope
 work above; larger resource or scope changes require separate authorization.
+
+Preserve the discovery question behind the numerical adversary: explain which
+part of a composite metric improves and which coupling remains unresolved.
+The refuted wave-1 Q threshold is not the wave-2 objective or population gate.
 
 The lead maintains one owned consequence map and also researches; apply the
 board's uptake distinctions there, without a separate registry or peer-wait gate.

@@ -91,6 +91,32 @@ or decidable after the strongest prior, what remains open, and whether to pursue
 retain compactly, absorb or prune. Lead summaries and promotion selection must
 reflect that assessment. No new form, reporting quota or approval/wait gate.
 
+## Discovery alignment
+
+Maintainer refinement, 2026-11-19. Keep the phenomenon, guiding intuition and
+concrete test distinct. The intuition suggests questions; it is not a premise.
+A numerical threshold or easy-to-state conjecture is a diagnostic, not the whole
+research objective. At existing direction/uptake checkpoints state which
+unresolved dependence the next step investigates and what would distinguish
+competing explanations. When a proxy falls, preserve the counterexample, explain
+how it succeeds, and identify which underlying question it actually answers.
+
+Favor discovery and understanding of the difficult joint dependencies over a
+stream of attainable results. Explore novel representations, constructive and
+adverse families, and broader mathematics where they can expose a mechanism.
+A convenient class, sharper constant or metric improvement needs an explanatory
+connection to the assigned question; feasibility and review acceptance do not
+supply it. Difficulty is not itself merit: a simple construction or proof can be
+the decisive insight. No requirement to invoke advanced theory, force exclusion,
+match an intuition, obtain a record or add a reporting layer follows.
+
+Decompose composite observables before optimizing them: show which contribution
+changed, what was held fixed, and whether the mathematical population changed.
+Distinguish exact laws, bounded evidence and open explanations. If a framing
+change materially changes the question, record the maintainer's choice rather
+than silently following the easiest surrogate. Preserve a serious alternative
+through the leading explanation's first challenge.
+
 ## Return and promotion
 
 [Coordination](../research/integer-admissibility/coordination/README.md) owns

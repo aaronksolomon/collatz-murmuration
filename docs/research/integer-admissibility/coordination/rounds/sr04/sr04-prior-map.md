@@ -6,6 +6,25 @@ Updated 2026-11-18. Connected source pointers, not a self-contained theorem expo
 Unselected source statements remain explicitly source-only.
 [Launch freeze and selected versions](2026-11-18-sr04-CPR1-05-int.md).
 
+## Current wave — root alignment
+
+The [wave-2 supplement](2026-11-19-sr04-CPR1-06-int.md) supersedes the open
+0.1 adversary as research target and separates root alignment from entrance
+normalization. Its population has no Q threshold or inherited height cap.
+Wave-1 source statements below retain their original hypotheses.
+
+- [AGATE4/01 §§1, 6, 10](2026-11-18-sr04-AGATE4-01-work.md): actual witness, valuation/phase laws and joined mergers; alignment remains negligible in the main witness.
+- [ONYX4/01 Entries 4–5](2026-11-18-sr04-ONYX4-01-work.md): endpoint gaps and closest-return geometry, with descending/general-direction guards retained.
+- [TOPAZ4/01 Entries 1, 7–9](2026-11-18-sr04-TOPAZ4-01-work.md): native edit components and canonical-suffix invariance; small-source and specified-move hypotheses do not cover every word change.
+- [QUARTZ4/01 §§6–8](2026-11-18-sr04-QUARTZ4-01-work.md): scoped record selection and signed fixed-count transfer; no root-alignment distribution is yet established.
+- [JASPER4/01 Entries 2–6](2026-11-18-sr04-JASPER4-01-work.md): same-path recovery and endpoint-profile refinements; suffix data do not select the earlier entrance.
+
+These are reviewed candidate returns, not newly promoted canonical results. Read
+only applicable statements and their exact review scope. The portable recovery
+certificate already bounds alignment above B as derived in the supplement;
+rederiving that corollary alone is not a new wave result. Literature discovery
+remains available; no full repeat of wave-1 paper surveys is required.
+
 ## Common intake
 
 - [SRRP common context and R1–R4](../../../direct-exclusion/actual-orbit-packing/results/SR02-return-precision-results.md): exact correction, short-horizon/first-descent boundaries and necessary recovery. Fixed-word and asymptotic statements do not establish a finite onset at 485 steps.

@@ -1,6 +1,6 @@
 # IA Structural Principles And Heuristics
 
-Date: 2026-09-06; maintained through 2026-11-13
+Date: 2026-09-06; maintained through 2026-11-19
 
 Status: maintained high-level heuristic register; not a theorem, direction
 epoch, computation authorization, proof-complexity lower bound, or state-packet
@@ -659,3 +659,54 @@ A row-selective spectral estimate remains possible; re-encoding alone supplies
 none. The counterexample to Part I arXiv v3 Theorem 3 is version-specific,
 not a verdict on uninspected journal text or all spectral methods.
 [SRNU-R1–R4](../direct-exclusion/actual-orbit-packing/results/SR01-numen-results.md).
+
+
+## 12. Explanatory Targets And Composite Precision
+
+**Method rule, 2026-11-19 — preserve the phenomenon behind the proxy.**
+A concrete threshold makes an intuition testable; resolving that threshold need
+not resolve the motivating mechanism. Record both what was learned and what was
+untouched. Achievable classifications, sharper constants and readily refuted
+lemmas deserve sustained work when they expose an unresolved dependence, not
+merely because they can be completed. Simple decisive findings remain valuable.
+The [discovery alignment standard](../../../workflow/research.md#discovery-alignment)
+applies to behavioral research as well as exclusion-facing work; exclusion-specific
+coverage tests elsewhere in this register do not require every exploratory result
+to reject a cycle.
+
+**Working heuristic — investigate coupled arithmetic and numerical balance.**
+Repeated local successes leave the interaction of actual integer admission,
+ordinary magnitude and final numerical balance unresolved. Preserve those
+interactions when simplifying, and return to them after a useful control or
+counterexample. This motivates difficult, novel channels, including appropriate
+Diophantine or dynamical connections; it is not a theorem that only deep machinery
+can work or that no simple explanation exists. An intuition about increasing
+obstruction with scale remains open to adverse constructions.
+
+**Exact decomposition; explanatory caution.** For an actual positive shortcut
+word with $0<\lambda=3^u/2^n<1$, entrance $x>1$, root $\xi_W>0$, and nonzero
+endpoint miss, put $g=1-\lambda$. Then
+
+```math
+\delta_{\rm align}=\left|1-\frac{\xi_W}{x}\right|,
+\qquad P_{\rm align}=-\log_2\delta_{\rm align},
+\qquad P_{\rm end}=-\log_2g+P_{\rm align},
+\qquad Q_{\rm end}=\frac{P_{\rm end}}{\log_2x}.
+```
+
+Smaller relative root gap means larger alignment precision. An increase in
+$Q_{\rm end}$ can instead come from a smaller entrance or a different row.
+Negative alignment precision means the relative root gap exceeds one, not a
+negative distance. These are decompositions of the existing affine identity,
+not independent constraints or new exclusion theorems. No generic sign or
+precision-decay law is inferred.
+
+**Finite lesson, not a generic claim.** The reviewed SR04 wave-1 AGATE4 example
+has $Q_{\rm end}\approx0.13855$ on 485/306 while its root/entrance ratio is
+about $1.14\times10^{-18}$: its normalized improvement comes from the smaller
+entrance, not meaningful root alignment. Native realization is genuine progress,
+but it does not settle how close a native entrance can approach its word's root.
+Source: [AGATE4/01 §§1–2](../coordination/rounds/sr04/2026-11-18-sr04-AGATE4-01-work.md#1-the-exact-joined-object),
+with its independent witness receipt; canonical promotion remains separate.
+The [next-wave framing](../coordination/rounds/sr04/2026-11-19-sr04-CPR1-06-int.md)
+keeps this distinction explicit and starts from the strongest existing guards.

@@ -118,6 +118,14 @@ fenced math, links and artifacts. Report verified commit/paths.
 
 ## Cooperative scientific work
 
+Keep the assigned phenomenon and guiding intuition visible; challenge the
+intuition rather than assume it. A threshold, counterexample or tractable lemma
+is a means of discovery, not an automatic replacement for the explanatory
+question. After a proxy succeeds or fails, say which mechanism it reveals and
+which hard dependence remains untouched. Apply the
+[discovery alignment standard](../../../workflow/research.md#discovery-alignment)
+in existing work and lead maps; no extra gate or report is required.
+
 Apply the [research relevance standard](../../../workflow/research.md#research-relevance-and-counterexamples)
 at direction checkpoints and return: identify the strongest applicable prior,
 the remaining implication and what the proposed work would change. Give easy

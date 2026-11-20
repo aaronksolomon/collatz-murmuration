@@ -80,6 +80,12 @@ and existing task authorization take precedence. Paths are repository-relative.
 
 ## Evidence and preservation
 
+- Research should serve the assigned explanatory question and guiding intuition,
+  challenged rather than assumed. Do not substitute a convenient threshold,
+  classification or publishable lemma for the unresolved phenomenon. At direction
+  checkpoints distinguish what a result explains from which proxy it improves;
+  simple decisive discoveries are welcome. Follow the
+  [discovery alignment standard](docs/workflow/research.md#discovery-alignment).
 - Results/proofs own mathematics; work ledgers own chronology; directions own
   research selection; indexes provide discovery. A commit or model agreement is
   not proof. Keep claim status, novelty, review, delivery and adoption distinct.

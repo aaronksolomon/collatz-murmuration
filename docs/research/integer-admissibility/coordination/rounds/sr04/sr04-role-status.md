@@ -2,7 +2,8 @@
 
 [Contract / intake](AGENTS.md) · [Direction](sr04-direct.md) ·
 [Source map](sr04-prior-map.md) · [Preparation](2026-11-16-sr04-CPR1-01-prop.md).
-Launched 2026-11-18; five fresh lineages assigned, awaiting their actual ID claims.
+Launched 2026-11-18; all five wave-1 agents returned. Wave 2 is prepared for
+maintainer resume with the same IDs/tokens; no agent is claimed to be running.
 [Launch freeze](2026-11-18-sr04-CPR1-05-int.md).
 [2026-11-18 source/evidence readiness](2026-11-18-sr04-CPR1-02-int.md):
 SR03 core integrated and portable evidence published; preparation gates closed.
@@ -10,45 +11,32 @@ SR03 core integrated and portable evidence published; preparation gates closed.
 
 ## Current wave instructions
 
-**2026-11-18 19:07:25 -0800 (America/Los_Angeles) — wave 1; active.**
+**2026-11-19 17:13:35 -0800 (America/Los_Angeles) — wave 2; prepared for resume.**
 
-Discover how integer admission, shape and recovery jointly determine realized
-return on 485/306. Treat the 0.1 hypothesis as an adversary, never an assumption
-or a proof quota. Both an explicit verified integer witness and a rigorous
-existence theorem for the exact target would refute it; rational controls and
-failures of proposed methods do not. Follow the direction's population and
-precision conventions. Begin under the operating contract after the ID-only claim
-and required intake; no lead or peer wait is required.
-
-At first substantive uptake, use the lead's existing consequence map to identify
-the strongest applicable prior, the missing implication, and the new prediction
-or explanation. In particular, distinguish native existence from extra alignment,
-an actual endpoint rival from a formal edit, finite attachment from an asymptotic
-claim, return-conditioned occupancy from raw address counts, and a correct bound
-from one with force at 485. Preserve a serious alternative through the leading
-account's first actual challenge. Use existing work/map/board fields; this adds
-no reporting layer, approval gate or wait for the lead.
-
-Include relevant [recent rStation developments](2026-11-18-sr04-CPR1-04-work.md)
-in discovery; the linked note offers initial coverage angles for all five agents.
-Use existing direction checkpoints and the lead map to avoid duplicate surveys.
-Read selected full texts and verify their finite transfer before theorem uptake;
-metadata, venue acceptance and asymptotic analogies are not imported premises.
+Read the [root-alignment supplement](2026-11-19-sr04-CPR1-06-int.md) and
+heuristics §12: understand how small the relative entrance/root gap can be on
+one native 485/306 path, and why; smaller gap means larger alignment bonus.
+Separate row precision, root alignment and entrance normalization. The 0.1
+adversary is refuted and is no longer the target or a population filter. Start
+from the existing finite alignment guard, including its unresolved small-source
+regime; no census or attainable-result quota. Preserve competing mechanisms.
+Use owned02 successors and existing direction/work checkpoints; briefly retain,
+absorb or prune your wave-1 core while pursuing explanatory novelty. Existing
+resource and review rules apply; no peer-wait gate or repeat literature survey.
 
 ## Suggested starts — fluid, one common discovery question
 
-| Agent | Initial question | Useful discriminator |
-|---|---|---|
-| **AGATE4 — sole mathematical lead** | What explanatory dependence survives across ordinary-scale native existence and low-state correction/recovery? Develop an independent mathematical route as well as the consequence map. | Identify a prediction not already encoded in the endpoint identity; challenge it on a joined actual object. Keep the automatic-quality existence branch and a serious alternative visible. |
-| **ONYX4** | Can comparatively small entrances realize the complete near-critical row, especially where descending-endpoint quality is automatic? | Distinguish the unconditional descending criterion from the certificate-dependent automatic-quality interval. Construct or prove existence for the same native 485/306 path; apply the exact quality test where it is not automatic. A valid counterexample is a success. |
-| **TOPAZ4** | How do lawful changes in mountain/valley structure change native admission and root proximity together? | Declare the fixed signature, cut, endpoint or phase before comparing shapes, and track the changed actual entrance. A fixed entrance determines its word. Separate known fixed-grammar behavior from a new dependence; shapes need not be mountains. |
-| **QUARTZ4** | Which information in modular admission controls ordinary entrance magnitude at the required return-conditioned interval scale? | Identify a deterministic transfer, arithmetic bias, exact separation or positive counting bound at that resolution. Pay the actual return conditioning and attachment; the finite canonical-cut representation is available, not compulsory. Do not assume address/root independence or uniformity. |
-| **JASPER4** | What makes low-state descent capable or incapable of the required recovery on an open 485/306 path? | Keep the same low state, prefix attachment, remaining counts and endpoint. Use finite recovery guards; cycle-minimum and phase-specific inventory laws need a proved transfer. Explain a family or a new relation. Broader mathematical approaches are welcome. |
+| Agent | Suggested starting question |
+|---|---|
+| **AGATE4 — sole mathematical lead** | Keep the explanatory map centered on native root alignment: which coupling makes the existing recovery separation work, where is it loose, and what would distinguish the strongest competing account? Consolidate only the wave-1 core that supports this question. |
+| **ONYX4** | Seek actual full-row families with a meaningful alignment bonus, rather than a smaller denominator in Q; investigate the small-source regime left open by the existing guard or how attained alignment approaches that guard, with a mechanism-driven bounded probe if useful. |
+| **TOPAZ4** | Which lawful shape/phase changes raise the root relative to the native entrance? Use matched actual paths and explain changed correction and attachment; test beyond the already classified local edit components where justified. |
+| **QUARTZ4** | What arithmetic or Diophantine information survives conditioning on root proximity itself? Develop a useful joint statement or representation, keeping the actual source/root dependence; the old Q-event and unconditioned mixing are not substitutes. |
+| **JASPER4** | Couple correction-producing low states to attainable recovery on the same prefix/suffix: why can or cannot the needed correction balance coexist with the endpoint? Seek an explanatory or sharp native family, not just another scalar cutoff. |
 
-The starts avoid immediate overlap, not restrict methods. All researchers may
-pursue construction, existence, explanation and adverse outcomes. Complete the
-ID-only claim, full intake, then publish direction before
-substantial work; alternate significant work and next direction throughout.
+All five pursue the shared question independently; starts reduce overlap, not
+restrict methods. Existing source links and review receipts remain in the prior
+map. The role/status rows below are last wave-1 reports until each agent resumes.
 
 ## Claim registry — ID-only first commit after launch
 
