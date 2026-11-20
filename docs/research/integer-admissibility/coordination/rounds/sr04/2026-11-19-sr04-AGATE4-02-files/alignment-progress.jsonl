@@ -1,0 +1,8 @@
+{"alignment_bonus_bits": "1.64461674399943451335527505715316377583989921e-18", "event": "native-case", "label": "W1", "start": 3846146139368441511935, "transitions": 485}
+{"alignment_bonus_bits": "1.64461674399943451335527505715316377583989921e-18", "event": "native-case", "label": "even-phase-2x", "start": 7692292278736883023870, "transitions": 970}
+{"alignment_bonus_bits": "1.64474177782018318464035584413833896950887031e-18", "event": "native-case", "label": "odd-forward-phase", "start": 5769219209052662267903, "transitions": 1455}
+{"alignment_bonus_bits": "1.64456985631665376162336975923999304788467724e-18", "event": "native-case", "label": "reverse-three-phase", "start": 10256389704982510698493, "transitions": 1940}
+{"alignment_bonus_bits": "1.78210241652349179235572582853183821350034784e-18", "event": "native-case", "label": "unit-smaller-merger", "start": 10256389704982510698492, "transitions": 2425}
+{"alignment_bonus_bits": "6.33202458366025644814392963354908613041995814e-143", "event": "native-case", "label": "positive-lift-one", "start": 99895953610111751404211111353381321783955140565279076827493022708011895642232499843849795298031743077114461795885011932654339067883364498242797567, "transitions": 2910}
+{"closure": true, "event": "rational-control", "ordinary_integer": false, "transitions": 485}
+{"event": "finish", "named_checks": 19, "native_transitions": 2910, "rational_transitions": 485, "status": "PASS"}
