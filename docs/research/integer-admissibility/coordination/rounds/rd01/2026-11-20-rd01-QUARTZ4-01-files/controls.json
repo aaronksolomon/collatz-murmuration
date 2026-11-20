@@ -1,0 +1,508 @@
+{
+  "all_checks_passed": true,
+  "code_sha256": "215914550972574a670115d7d24a0368358d9141954b7bbffeb886dc8538155d",
+  "completed_presentations": 5,
+  "records": [
+    {
+      "D": 517135,
+      "all_checks_passed": true,
+      "denominator": 295,
+      "factor_counts": {
+        "1": 2,
+        "10": 20,
+        "11": 20,
+        "12": 20,
+        "13": 20,
+        "14": 20,
+        "15": 20,
+        "16": 20,
+        "17": 20,
+        "18": 20,
+        "19": 20,
+        "2": 4,
+        "20": 20,
+        "3": 7,
+        "4": 12,
+        "5": 19,
+        "6": 20,
+        "7": 20,
+        "8": 20,
+        "9": 20
+      },
+      "gcd": 1753,
+      "least_odd_period": 12,
+      "least_shortcut_period": 20,
+      "maximum": "11792/295",
+      "minimum": "737/295",
+      "minimum_cyclic_intervals_over_units": 4,
+      "n": 20,
+      "name": "denominator_295",
+      "odd_exponents": [
+        1,
+        1,
+        3,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        5
+      ],
+      "odd_mismatches": {
+        "1": 8,
+        "10": 6,
+        "11": 8,
+        "2": 6,
+        "3": 7,
+        "4": 8,
+        "5": 4,
+        "6": 8,
+        "7": 4,
+        "8": 8,
+        "9": 7
+      },
+      "odd_numerators_over_denominator": [
+        737,
+        1253,
+        2027,
+        797,
+        1343,
+        1081,
+        1769,
+        2801,
+        4349,
+        6671,
+        5077,
+        7763
+      ],
+      "odd_positions": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15
+      ],
+      "phase_numerators_over_D": [
+        1291961,
+        2196509,
+        3553331,
+        5588564,
+        2794282,
+        1397141,
+        2354279,
+        3789986,
+        1894993,
+        3101057,
+        4910153,
+        7623797,
+        11694263,
+        17799962,
+        8899981,
+        13608539,
+        20671376,
+        10335688,
+        5167844,
+        2583922
+      ],
+      "rho": 1291961,
+      "root": "737/295",
+      "shortcut_mismatches": {
+        "1": 8,
+        "10": 8,
+        "11": 10,
+        "12": 12,
+        "13": 12,
+        "14": 8,
+        "15": 10,
+        "16": 10,
+        "17": 10,
+        "18": 12,
+        "19": 8,
+        "2": 12,
+        "3": 10,
+        "4": 10,
+        "5": 10,
+        "6": 8,
+        "7": 12,
+        "8": 12,
+        "9": 10
+      },
+      "shortcut_numerators_over_denominator": [
+        737,
+        1253,
+        2027,
+        3188,
+        1594,
+        797,
+        1343,
+        2162,
+        1081,
+        1769,
+        2801,
+        4349,
+        6671,
+        10154,
+        5077,
+        7763,
+        11792,
+        5896,
+        2948,
+        1474
+      ],
+      "u": 12,
+      "unit_shift_interval_counts": {
+        "1": 4,
+        "11": 5,
+        "13": 6,
+        "17": 5,
+        "19": 4,
+        "3": 5,
+        "7": 6,
+        "9": 5
+      },
+      "word": "11100110111110110000"
+    },
+    {
+      "D": 5,
+      "all_checks_passed": true,
+      "denominator": 5,
+      "factor_counts": {
+        "1": 2,
+        "2": 3,
+        "3": 4,
+        "4": 5,
+        "5": 5
+      },
+      "gcd": 1,
+      "least_odd_period": 3,
+      "least_shortcut_period": 5,
+      "maximum": "58/5",
+      "minimum": "23/5",
+      "minimum_cyclic_intervals_over_units": 1,
+      "n": 5,
+      "name": "I5",
+      "odd_exponents": [
+        1,
+        2,
+        2
+      ],
+      "odd_mismatches": {
+        "1": 2,
+        "2": 2
+      },
+      "odd_numerators_over_denominator": [
+        23,
+        37,
+        29
+      ],
+      "odd_positions": [
+        0,
+        1,
+        3
+      ],
+      "phase_numerators_over_D": [
+        23,
+        37,
+        58,
+        29,
+        46
+      ],
+      "rho": 23,
+      "root": "23/5",
+      "shortcut_mismatches": {
+        "1": 4,
+        "2": 2,
+        "3": 2,
+        "4": 4
+      },
+      "shortcut_numerators_over_denominator": [
+        23,
+        37,
+        58,
+        29,
+        46
+      ],
+      "u": 3,
+      "unit_shift_interval_counts": {
+        "1": 2,
+        "2": 1,
+        "3": 1,
+        "4": 2
+      },
+      "word": "11010"
+    },
+    {
+      "D": 13,
+      "all_checks_passed": true,
+      "denominator": 13,
+      "factor_counts": {
+        "1": 2,
+        "2": 3,
+        "3": 4,
+        "4": 5,
+        "5": 6,
+        "6": 7,
+        "7": 8,
+        "8": 8
+      },
+      "gcd": 1,
+      "least_odd_period": 5,
+      "least_shortcut_period": 8,
+      "maximum": "842/13",
+      "minimum": "319/13",
+      "minimum_cyclic_intervals_over_units": 1,
+      "n": 8,
+      "name": "I8",
+      "odd_exponents": [
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "odd_mismatches": {
+        "1": 4,
+        "2": 2,
+        "3": 2,
+        "4": 4
+      },
+      "odd_numerators_over_denominator": [
+        319,
+        485,
+        367,
+        557,
+        421
+      ],
+      "odd_positions": [
+        0,
+        1,
+        3,
+        4,
+        6
+      ],
+      "phase_numerators_over_D": [
+        319,
+        485,
+        734,
+        367,
+        557,
+        842,
+        421,
+        638
+      ],
+      "rho": 319,
+      "root": "319/13",
+      "shortcut_mismatches": {
+        "1": 6,
+        "2": 4,
+        "3": 2,
+        "4": 6,
+        "5": 2,
+        "6": 4,
+        "7": 6
+      },
+      "shortcut_numerators_over_denominator": [
+        319,
+        485,
+        734,
+        367,
+        557,
+        842,
+        421,
+        638
+      ],
+      "u": 5,
+      "unit_shift_interval_counts": {
+        "1": 3,
+        "3": 1,
+        "5": 1,
+        "7": 3
+      },
+      "word": "11011010"
+    },
+    {
+      "D": 37,
+      "all_checks_passed": true,
+      "denominator": 37,
+      "factor_counts": {
+        "1": 2,
+        "2": 4,
+        "3": 6,
+        "4": 6,
+        "5": 6,
+        "6": 6
+      },
+      "gcd": 1,
+      "least_odd_period": 3,
+      "least_shortcut_period": 6,
+      "maximum": "152/37",
+      "minimum": "19/37",
+      "minimum_cyclic_intervals_over_units": 1,
+      "n": 6,
+      "name": "I6",
+      "odd_exponents": [
+        1,
+        1,
+        4
+      ],
+      "odd_mismatches": {
+        "1": 2,
+        "2": 2
+      },
+      "odd_numerators_over_denominator": [
+        19,
+        47,
+        89
+      ],
+      "odd_positions": [
+        0,
+        1,
+        2
+      ],
+      "phase_numerators_over_D": [
+        19,
+        47,
+        89,
+        152,
+        76,
+        38
+      ],
+      "rho": 19,
+      "root": "19/37",
+      "shortcut_mismatches": {
+        "1": 2,
+        "2": 4,
+        "3": 6,
+        "4": 4,
+        "5": 2
+      },
+      "shortcut_numerators_over_denominator": [
+        19,
+        47,
+        89,
+        152,
+        76,
+        38
+      ],
+      "u": 3,
+      "unit_shift_interval_counts": {
+        "1": 1,
+        "5": 1
+      },
+      "word": "111000"
+    },
+    {
+      "D": 295,
+      "all_checks_passed": true,
+      "denominator": 5,
+      "factor_counts": {
+        "1": 2,
+        "10": 5,
+        "2": 3,
+        "3": 4,
+        "4": 5,
+        "5": 5,
+        "6": 5,
+        "7": 5,
+        "8": 5,
+        "9": 5
+      },
+      "gcd": 59,
+      "least_odd_period": 3,
+      "least_shortcut_period": 5,
+      "maximum": "58/5",
+      "minimum": "23/5",
+      "minimum_cyclic_intervals_over_units": 2,
+      "n": 10,
+      "name": "I5_twice",
+      "odd_exponents": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "odd_mismatches": {
+        "1": 4,
+        "2": 4,
+        "3": 0,
+        "4": 4,
+        "5": 4
+      },
+      "odd_numerators_over_denominator": [
+        23,
+        37,
+        29,
+        23,
+        37,
+        29
+      ],
+      "odd_positions": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        8
+      ],
+      "phase_numerators_over_D": [
+        1357,
+        2183,
+        3422,
+        1711,
+        2714,
+        1357,
+        2183,
+        3422,
+        1711,
+        2714
+      ],
+      "rho": 1357,
+      "root": "23/5",
+      "shortcut_mismatches": {
+        "1": 8,
+        "2": 4,
+        "3": 4,
+        "4": 8,
+        "5": 0,
+        "6": 8,
+        "7": 4,
+        "8": 4,
+        "9": 8
+      },
+      "shortcut_numerators_over_denominator": [
+        23,
+        37,
+        58,
+        29,
+        46,
+        23,
+        37,
+        58,
+        29,
+        46
+      ],
+      "u": 6,
+      "unit_shift_interval_counts": {
+        "1": 4,
+        "3": 2,
+        "7": 2,
+        "9": 4
+      },
+      "word": "1101011010"
+    }
+  ],
+  "scope": "Five fixed presentations, no parameter search",
+  "shortcut_arrows_checked": 49
+}
