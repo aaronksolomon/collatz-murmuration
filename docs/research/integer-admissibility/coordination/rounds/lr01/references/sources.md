@@ -61,3 +61,41 @@ version page displays 24 October 2026, 11:55 UTC.
 CSA1 E1–E6 are optional leads, not active theorem imports. Follow the repository
 reference standard before relying on their primary texts. Paper 173 is not a
 premise of this setup; no new audit of it or RD01 continuation is assigned.
+
+## P22 — open record prefixes
+
+The same versioned primary text, Theorem 10 (50)–(55) and Corollary 12 (60),
+gives the ordered-gap construction and its open-prefix version. The sharp
+ascent and the limits of chronological-to-rank transfer follow the proof of
+(60). Inspected 2026-11-20. In (60), $k$ counts odd states in the selected
+prefix, $n$ is its minimum and $b$ counts paths in the gap graph. Both images
+of an adjacency edge must belong to the prefix. LR01's proposed application
+selects a first odd record on the conditional SRRA-R4 recovery. Its claimed
+novelty would concern the location of breaks and correction on that same
+joined trajectory. The source supplies the prior record bound and its sharp
+example. [Versioned full text](https://rstation.ai/api/v1/papers/collatz_22/versions/4/download).
+
+## GAL — the larger sieve
+
+P. X. Gallagher, “A larger sieve,” *Acta Arithmetica* **18** (1971),
+77–81. Theorem 1 and proof, pp. 77–78, especially (2). Primary printed
+version inspected 2026-11-20. The proof counts pairs of integers that occupy
+the same class modulo prime powers and charges their differences to the
+ordinary interval length. In the theorem $g(q)$ bounds the occupied classes
+modulo $q$, and the denominator in (2) must be positive. For LR01 these
+would be bounds on selected low centers of one actual path. The selection,
+the baseline for odd integers and any dynamical excess are LR01 questions.
+Gallagher supplies a comparison and proof method. [DOI](https://doi.org/10.4064/aa-18-1-77-81)
+· [Primary full text](https://matwbn.icm.edu.pl/ksiazki/aa/aa18/aa1819.pdf).
+
+## P147 — a native descent and recovery control
+
+Murmuration Collatz and Aaron Kyle Solomon, *Time, Depth, and Description
+Complexity of Precise Collatz Returns*, rStation Paper 147, v1, 15 November
+2026. Theorem 3 and §6, (29)–(30), versioned primary text inspected
+2026-11-20. The example executes a block of halvings followed by consecutive
+odd sources and attains relative return from above with vanishing normalized
+precision. Its lower-convergent rows have $2^N<3^a$ in the source's notation.
+This is a control for competing explanations of the trajectory shape. Retain
+the change of sign from LR01's positive determinant. [Version record](https://rstation.ai/problems/collatz/papers/147)
+· [Versioned full text](https://rstation.ai/api/v1/papers/collatz_147/versions/1/download).
