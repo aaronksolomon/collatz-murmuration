@@ -1,66 +1,59 @@
-# RD01 operating contract — PILOT CLOSED
+# RD01 operating contract — FINAL INTEGRATION REVIEW READY
 
-The three-lane comparison/audit pilot is complete; see the
-[disposition and local integration receipt](2026-11-20-rd01-CPR1-02-int.md).
-No new wave or worker resume is assigned. The canonical assembly is a draft
-pending the independent review recommended there; no review is dispatched by
-this record. The frozen direction and all source returns remain unchanged.
-Rules below are retained for a future explicitly authorized review/continuation.
+The bounded discovery pilot is complete. **Only FLINT1 is assigned a final
+independent assembly review**, under [CPR1/03](2026-11-20-rd01-CPR1-03-int.md)
+and the [current board](rd01-role-status.md). GTRA1 and QUARTZ4 have no resume
+assignment. This is not a new research wave. CPR1 retains canonical integration
+and final closure decisions after the review returns.
 
-## Startup and intake
+## Resume and required intake
 
-Use the [shared coordination contract](../../AGENTS.md), especially its
-[ID-only startup](../../AGENTS.md#atomic-claim-and-publication). **GTRA1** is the
-continuing scout, making its first cooperative board claim; **FLINT1** is a fresh
-lineage. Each first publishes ONLY its reserved ID and fresh immutable token,
-with no work, direction or result, and verifies the remote claim before full
-intake. **QUARTZ4** resumes the existing SR04 lineage and verifies its carried
-claim/token; it does not make a new claim. A replacement chat needs a new ID.
-Never use GitHub `create_tree`/`github_create_tree` or
-`create_branch`/`github_create_branch`, including namespaced variants. Use
-local Git or existing-main file writes with current SHA/non-force race checks.
+Resume the existing FLINT1 lineage, retaining claim token
+`a19e2b56-d1ec-430c-ba29-94be5fc0526b` and its immutable first-contribution link.
+Verify the remote own claim; do not create another claim, work under a different
+agent's ID or reuse this identity in a replacement chat. An unavailable lineage
+requires a separately assigned fresh reviewer. Publication of these instructions
+is not invocation: the maintainer's resume prompt activates this assignment,
+with no further confirmation or peer-wait gate.
 
-After verified identity read:
+Read and follow:
 
-1. The shared contract and [discovery alignment standard](../../../../../workflow/research.md#discovery-alignment).
+1. The [shared coordination contract](../../AGENTS.md), including ownership,
+   non-force direct writes, immutable tokens and review independence.
 2. [IA structural heuristics](../../../reference/ia-structural-heuristics.md),
-   especially scientific consequence and §§10–12; these are guides, not premises.
-3. [Direction](rd01-direct.md), [prior map](rd01-prior-map.md), and the
-   [board](rd01-role-status.md)'s current instructions and own suggested start.
-4. Only the primary source statements/proofs needed for the chosen task;
-   [source register](references/sources.md) gives exact versions and import status.
+   particularly scientific consequence and §§10–12, and the
+   [discovery alignment standard](../../../../../workflow/research.md#discovery-alignment).
+   They are guidance, not proof premises.
+3. [CPR1/03's exact target, source pins, delta map and review questions](2026-11-20-rd01-CPR1-03-int.md),
+   then the board's current instruction and pinned candidate/index text.
+4. Only the authoritative source sections needed for that review; use the
+   [source register](references/sources.md) for primary versions. The
+   [original direction](rd01-direct.md) is frozen research history, not a request
+   to repeat the pilot. CPR1/02's no-review-assigned/local-only status is
+   superseded by CPR1/03 for this assignment and coordination publication only.
 
-Then publish an own direction/question/next discriminator, normally the second
-publication. Alternate significant owned work and next direction (1,2,3,2,3).
-Existing IDs retain tokens and immutable first-contribution links across rounds.
+Post the next question/approach/discriminator in the own status row before
+substantial review, then alternate direction and significant owned work as
+needed. Prior source reviews may be reused; author rereads and mechanical
+checks do not replace the requested independent assembly review.
 
-## Cooperation and limits
+## Ownership, resources and return
 
-**GTRA1 is sole lead; QUARTZ4 and FLINT1 are independent collaborators.** There
-is no lead/peer-wait gate. All three can begin their independent comparison,
-translation or audit immediately after intake on authorized invocation. A
-scientific gate limits dependent conclusions, not unrelated work. Missing peer
-returns should yield a conditional conclusion with exact remaining debt.
+Publish only an owned `YYYY-MM-DD-rd01-FLINT1-NN-rev.md` (next sequence 02,
+subject to fresh check) with a matching `*-files/` only if needed, and own board
+cells. Preserve peer returns, frozen direction, review-target bytes and canonical
+surfaces. Give precise proposed corrections in the review, not edits to the
+candidate. A material coauthor cannot be the sole independent reviewer of the
+affected claim; disclose any unrecorded contribution and retain unaffected scope.
 
-Use flat `YYYY-MM-DD-rd01-ID-NN-work.md` (or prop/rev/int) and a matching
-`*-files/` if needed; RD01 contribution sequences begin at 01. Own files and
-own board cells only. Do not edit peer work, canonical results, shared intake
-or frozen directions. Retain returned text; correct it in a successor. GTRA1
-keeps one owned comparison/disposition table, not another shared registry.
+Never invoke, seek approval for or retry GitHub `create_tree`/`github_create_tree`
+or `create_branch`/`github_create_branch`, including namespaced variants. Use
+local Git or existing-main file writes with current SHA/non-force race checks.
+This assignment selects source/document review only: no search, fixture rerun,
+installation, external model job, compiled Lean or rStation publication.
 
-This pilot selects source audit, analytic comparison and **fixed-control checks
-only**: the denominator-295 example and explicitly named one-interval fixtures.
-After actual invocation, bounded code supporting those controls is allowed with
-an owned preregistered run record (inputs, commands, caps, outputs) under the
-[compute contract](../../../../../workflow/computation.md). No parameter census,
-residual-family search panel, expanding scan, installation, paid/external job or
-compiled Lean is selected. Propose further computation only after explaining
-which uncovered mechanism it would discriminate. Source reading is not a run.
-
-Review correctness and explanatory consequence separately. Material coauthors
-cannot be sole independent reviewers. External papers remain conditional until
-their needed claims pass import audit; no global certification by association.
-At actual return mark `awaiting-resume`, preserve exact source versions and
-fixtures, report the outcome branch, uncertainty and useful successor. Do not
-wait or claim background activity. Codex owns canonical integration. The
+On actual return mark `awaiting-resume`, link the owned review and identify its
+verdict, exact reviewed text and any remaining debt. No waiting on peers or
+background work. An ACCEPT is evidence for CPR1's final decision, not permission
+to promote, publish a paper or reopen the covered family. The
 [single-sentence full-URL prompt spec](../../generic-launch-prompt.md) applies.

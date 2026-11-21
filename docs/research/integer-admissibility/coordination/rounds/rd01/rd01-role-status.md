@@ -1,25 +1,26 @@
-# RD01 role/status board — PILOT CLOSED; INTEGRATION DRAFT
+# RD01 role/status board — FINAL INTEGRATION REVIEW READY
 
-[Contract](AGENTS.md) · [Frozen direction](rd01-direct.md) ·
-[Source map](rd01-prior-map.md) · [Disposition receipt](2026-11-20-rd01-CPR1-02-int.md).
-Local closure preparation only; no new worker invocation or publication.
+[Contract / intake](AGENTS.md) · [Exact review assignment](2026-11-20-rd01-CPR1-03-int.md) ·
+[Disposition](2026-11-20-rd01-CPR1-02-int.md) · [Frozen direction](rd01-direct.md).
+The research pilot is complete; final canonical integration and closure remain
+CPR1's decision after independent review. No new research wave is selected.
 
 ## Current wave instructions
 
-**2026-11-20 15:35:37 -0800 (America/Los_Angeles) — bounded pilot complete; no new wave or resume assigned.**
+**2026-11-20 16:42:39 -0800 (America/Los_Angeles) — final integration review ready for FLINT1's maintainer-issued resume.**
 
-All three returns are complete. GTRA1 C11/C6 covers effective denominator growth
-for the full primitive at-most-two-interval shortcut family; QUARTZ4 independently
-accepts the same-word transfer and bound. FLINT1's qualitative 173/minimum import
-has its own scoped acceptance and is not a premise of that effective theorem.
-The proposed high-complexity residual search is pruned for this entry family.
+**FLINT1 only:** review the unchanged CPR1/02 candidate RDN-R1–R4 and proposed
+index text at commit `e95f823c47fadf2a62fe95af11a7d5b7dc7547a5`, following
+[CPR1/03's pins, delta map and checklist](2026-11-20-rd01-CPR1-03-int.md).
+Check provenance, same-orbit parity/odd clocks, denominator versus least-period
+scope, both bound dependencies and separation from 173. Return one owned
+independent review; propose corrections without changing the candidate.
 
-The [local integration candidate](2026-11-20-rd01-CPR1-02-files/rotation-denominator-results.md)
-is not yet canonical: one independent final-assembly review is recommended in
-the disposition receipt. That recommendation does not dispatch an agent. No
-agent should continue the old research lanes automatically. Preserve the
-source proofs, attribution, separate imports and small-period/general-family
-limits. Status rows below are retained historical returns, not live assignments.
+Retain the verified ID/token and read heuristics plus discovery-alignment intake
+before review. No new claim, control run, covered-family research or peer wait.
+GTRA1 and QUARTZ4 remain paused. Publication does not invoke FLINT1; the
+maintainer will send its resume prompt. Original returns below remain historical
+status reports until the assigned reviewer posts an actual resume/update.
 
 ## Claim registry
 
