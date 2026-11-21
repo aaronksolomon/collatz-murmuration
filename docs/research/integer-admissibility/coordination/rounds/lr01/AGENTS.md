@@ -1,22 +1,23 @@
-# LR01 operating contract — LOCAL PREPARATION, REVIEW PENDING
+# LR01 operating contract — published setup, preparation review pending
 
-This is a separate low-state/arrival–recovery discovery pilot; RD01 stays closed
-and SR04 stays paused. The maintainer requested setup, not publication or worker
-invocation. No agent is active. [CPR1/01](2026-11-20-lr01-CPR1-01-prop.md)
-records readiness, exact baseline and the source comparison. This file and
-[the board](lr01-role-status.md) govern operational state; [direct](lr01-direct.md)
-is the sole scientific specification. No candidate mathematics is adopted.
+LR01 studies what governs integer entrance and return. The [scientific
+direction](lr01-direct.md) sets the common challenge and the
+[board](lr01-role-status.md) records the current stage, reservations and claims.
+The maintainer requested a five-person collaboration. [CPR1/01](2026-11-20-lr01-CPR1-01-prop.md)
+and its verification record document the original three-person snapshot at
+`474224c0f`. Use the current direct, board and sources for the revised setup.
 
 ## Staged entry
 
-After authorized publication, **SLATE1 alone** is assigned preparation review:
-independently review these actual files for scientific scope and operating
-correctness, including the Paper 22 comparison. This is a review invocation,
-not activation of the research wave. CHERT1 and MICA1 remain reserved until
-review findings are resolved and the maintainer explicitly launches research.
-There is no permission to launch peers, publish externally or promote results.
-The preparer must record the reviewed direct commit/blob before activation;
-freeze direct at that point and use the board for subsequent wave guidance.
+SLATE1 is the preparation reviewer. On invocation, audit the current published
+revision, its primary sources, scientific scope and operating contract. On
+research activation, CHERT1, MICA1, RUTILE1 and ZIRCON1 work as four
+collaborating constructors. SLATE1 is the fifth member and independently
+challenges claims, exports counterexamples and reviews specified assemblies
+on resume. The board governs any invocation or resume under the shared
+contract. The preparer records the reviewed direct commit/blob before research
+activation and freezes direct at that point. The existing preparation review
+and maintainer activation stages apply.
 
 Fresh assigned agents make the simple ID-only first commit under the
 [shared coordination contract](../../AGENTS.md): read only the rules and
@@ -50,12 +51,16 @@ text is frozen; corrections go in successors. Never edit peers, direct after
 freeze, canonical results, indexes, notebooks or another round. The lead keeps
 one owned candidate/dependency map, not a second command hierarchy or board.
 
-CHERT1 leads and constructs; MICA1 explores an independent/adverse route.
-They begin from the same missing implication with different suggested starts;
-methods can change openly. SLATE1 independently checks premises, scope,
-novelty and exact assemblies. A material coauthor cannot be the sole independent
-reviewer of the affected proof; disclose involvement and request a different
-reviewer for that portion. Review acceptance is not integration permission.
+CHERT1 leads synthesis and develops mathematics. MICA1 has an open remit to
+find a competing explanation. RUTILE1 starts with the larger sieve and ZIRCON1
+with ordered recovery and rank dynamics. Each is free to find a stronger
+connection, develop a new structure or adopt a peer's idea. At material
+checkpoints, share the specific object and premise another researcher can use
+or challenge via owned work and the existing status rows. Peer exchanges and
+synthesis follow the [direct](lr01-direct.md#working-together-on-one-object).
+SLATE1 checks source hypotheses, counterexamples, explanatory consequence and
+proof status independently. Disclose proof coauthorship and obtain a different
+independent reviewer for any affected claim.
 
 SLATE1's first return gives separate operations and semantic ACCEPT/RESTRICT/
 REPAIR verdicts, exact reviewed files/commit/blob identities, and concrete
