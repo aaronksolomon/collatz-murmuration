@@ -1,0 +1,43 @@
+{
+  "baseline": "3b69e865cdaf051de3e7298bb9d4c3e507836b25",
+  "scout_commit": "6e5d8170add6e414091a691e0334d4e5bf80dc1a",
+  "scout_blob": "18bdcd5515ef05868809baeed3cf3ecc7c421be5",
+  "paper22_version": "https://rstation.ai/problems/collatz/papers/22/v4",
+  "paper22_download_sha256": "22b07c917fb6c25249822d97990169e86a3dadb9a1a9594a05f13d122ae91617",
+  "fixed_integer_checks": {
+    "ordinary_upper_parent_253_401": true,
+    "upper_determinant_one": true,
+    "positive_row_determinant": true,
+    "upper_block_contracting": true,
+    "pP_strictly_less_than_one": true,
+    "minimum_exceeds_three_to_six": true,
+    "odd_budget_comparison": true,
+    "endpoint_exceeds_two_to_21": true,
+    "source_cap_below_two_to_34": true,
+    "closed_window_exceeds_observed_suffix": true,
+    "arrival_count_complements": true,
+    "generic_zero_run_bound_at_most_four": true,
+    "optional_twelve_twelve_spacing_exceeds_band": true
+  },
+  "setup_markdown_sha256": {
+    "docs/research/integer-admissibility/coordination/rounds/lr01/2026-11-20-lr01-CPR1-01-prop.md": "9cddb9a2f3b7aa61cf1b933f77520d4e78ce03fe4eb4c2c0adbf04a085f7d465",
+    "docs/research/integer-admissibility/coordination/rounds/lr01/AGENTS.md": "905476a4597ddf20c32588d2afd42f1c43cc9ed30ac181f128b9841a83ed8d9b",
+    "docs/research/integer-admissibility/coordination/rounds/lr01/lr01-direct.md": "b4e783f866826fa970e3c246f78863ac223fcf1ee0d666c5181fd70622bf8ecf",
+    "docs/research/integer-admissibility/coordination/rounds/lr01/lr01-prior-map.md": "767612ae892c21a487a0980e5c6ec828157880c7c7cb3839d8fd6a1ddc3eb506",
+    "docs/research/integer-admissibility/coordination/rounds/lr01/lr01-role-status.md": "902f6541231232277ef4306cc0af38d47f0d1060914e7f787f75bb795b209632",
+    "docs/research/integer-admissibility/coordination/rounds/lr01/references/sources.md": "5f4aa8688194402724c3beebeb42701f9a17d5ead6ea99edf025ddebb7465940"
+  },
+  "rd01_frozen_files_preserved": 21,
+  "fresh_reserved_id_checks": [
+    "CHERT1",
+    "MICA1",
+    "SLATE1"
+  ],
+  "independent_operations_review": "pending",
+  "independent_semantic_review": "pending",
+  "scientific_scope": "source comparison and fixed arithmetic checks; finite recovery premises reused, not rerun",
+  "workers_launched": 0,
+  "research_experiments_run": 0,
+  "canonical_promotions": 0,
+  "publication": "local preparation only; no push authorized"
+}
