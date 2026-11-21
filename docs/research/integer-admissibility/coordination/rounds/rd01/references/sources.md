@@ -33,3 +33,14 @@ inspected by Codex on 20 November 2026:
 The [disposition receipt](../2026-11-20-rd01-CPR1-02-int.md) records source blobs,
 verification and the final-assembly review still needed. These source inspections
 and reviewed consequences do not establish external priority for the machinery.
+
+## Canonical adoption — 2026-11-20
+
+The reviewed RDN scope is now adopted in
+[rotation-denominator-results](../../../../direct-exclusion/actual-orbit-packing/results/rotation-denominator-results.md),
+with canonical import/attribution entries RDN-S1–S4 in the
+[AOP source register](../../../../direct-exclusion/actual-orbit-packing/references/sources.md).
+[FLINT1/03](../2026-11-20-rd01-FLINT1-03-rev.md) accepts the exact assembly;
+[CPR1/04](../2026-11-20-rd01-CPR1-04-int.md) records adoption and closure.
+Paper 173 remains the separate source-level qualitative import described above;
+its theorem is not a dependency of the adopted effective bound.

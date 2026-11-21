@@ -1,5 +1,10 @@
 # RD01 focused prior map
 
+**Final adoption:** [RDN-R1–R4](../../../direct-exclusion/actual-orbit-packing/results/rotation-denominator-results.md)
+are integrated after FLINT1/03's exact-text acceptance; see
+[CPR1/04](2026-11-20-rd01-CPR1-04-int.md). The final-assembly debt in earlier
+preparation records is discharged. RD01 has no active assignment.
+
 **Post-return status:** the pilot is complete; use the
 [disposition receipt](2026-11-20-rd01-CPR1-02-int.md) for current acceptance and
 pruning. The intake map below is preserved as its original selection baseline:

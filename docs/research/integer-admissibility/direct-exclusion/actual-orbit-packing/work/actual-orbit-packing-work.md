@@ -1195,3 +1195,35 @@ records exact source/review pins, proposal wording repairs and all dispositions.
 Wave 3 is closed; SR04 is paused with no new research assignment. Native incoming
 attachment, uncovered history/covered-row sharpness and accumulation of actual
 phase gains remain research questions. No general IA strategy change is made.
+
+
+## Entry 40 — RD01 common-denominator mechanism integrated (2026-11-20)
+
+Adopted [RDN-R1–R4](../results/rotation-denominator-results.md) from the exact
+CPR1/02 assembly independently accepted by FLINT1/03. The canonical mathematical
+body is unchanged; only draft/adoption metadata and the source-map column label
+change. Native common denominators, discrepancy-sensitive packing, exact
+integer-block repetition and the same-parameter inverse-CF estimate give the
+reviewed determinant-dependent bound and, with the stated Lagarias/Rhin import,
+the full primitive at-most-two-interval family's explicit denominator rate.
+The theory index contains the independently accepted single entry.
+
+The [adoption and closure receipt](../../../coordination/rounds/rd01/2026-11-20-rd01-CPR1-04-int.md)
+records candidate commit e95f823c47fadf2a62fe95af11a7d5b7dc7547a5/blob
+6796892d5cb26fd4a823a9058cdd76c94039a4fe and independent FLINT1/03 receipt at
+184efa298350496c67a2a1f6ef2d5c741a013792/blob
+93323a9a1f3a8241e09b3ede65c5c230c54dd0ea. FLINT1/03 only corrects the display
+syntax of the frozen /02 review; its acceptance and mathematics are identical.
+The prior five-fixture/49-arrow replay is reused; no new numerical search or
+proof-assistant run is needed for this analytic adoption.
+
+The bound is an attributed shortcut transfer and combination of established
+DK/Ostrowski, repetition and Diophantine machinery, not a global novelty claim.
+It does not classify arbitrary cycles or exclude every smaller denominator-one
+word. Paper 173's qualitative minimum consumer remains a separate scoped source
+import, absent from RDN's effective-bound dependencies. The proposed uncovered
+high-CF sector is pruned for this entry family; other algebra/dictionaries and
+method limits retain CPR1/02's explicit source-level dispositions.
+
+RD01's integration review and bounded pilot are closed. No worker resume, new
+research wave, IA strategy change, external publication or CSA1 work follows.

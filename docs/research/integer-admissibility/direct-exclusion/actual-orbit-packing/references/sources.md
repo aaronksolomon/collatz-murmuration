@@ -161,3 +161,79 @@ Qiang Wu and Lihong Wang, “On the irrationality measure of log 3,”
 - Attribution: Wu–Wang own the logarithmic-form estimate. The native
   time/depth/dictionary transfers and explicit families are repository
   deductions with their separate source and destination review records.
+
+
+## RDN-S1 — Finite Denjoy–Koksma/Ostrowski input
+
+Santiago Armstrong's `stgoa/collatz` project, Claude side lane (Opus),
+“A Denjoy–Koksma height bound: B ≤ (K(h/m) − 1)·(V_h + 2δ) for every rotation
+coprime to the period,” created 2026-10-19. Inspected primary version:
+[commit 84e24fc, DK height proof](https://github.com/stgoa/collatz/blob/84e24fc77d8e2a58c9603b390c0e6e71eaa9c0be/areas/cycles/results/denjoy-koksma-height-bound/README.md).
+
+- Relied locator: proof §§1–2, generic finite mean-zero bound, proper-convergent
+  block control and the Ostrowski digit sum at most $K-1$; either orientation.
+- Logical import: RDN-I1 and [RDN-R2](../results/rotation-denominator-results.md#rdn-r2),
+  with $f=\mathbf1_B-u/n$, cyclic variation at most four, and rotation step $a$
+  on the shortcut phase circle of size $n$. The source's odd-cycle-specific
+  profile/variation formula is not imported as a formula for this $f$.
+- Verified 2026-11-20 by primary-source inspection and source/assembly reviews
+  recorded in RD01 GTRA1, QUARTZ4 and FLINT1/03. Lean source status is not a
+  local build or whole-file certification. DK/Ostrowski is classical machinery;
+  no priority claim for it is assigned to the local transfer.
+
+## RDN-S2 — Classical power separation for the explicit denominator rate
+
+Jeffrey C. Lagarias, “Ternary Expansions of Powers of 2,”
+arXiv:math/0512006v4, 11 July 2008 (the inspected primary text).
+
+- Stable version record: [arXiv v4](https://arxiv.org/abs/math/0512006v4);
+  [lawful primary PDF](https://arxiv.org/pdf/math/0512006v4);
+  [arXiv DOI](https://doi.org/10.48550/arXiv.math/0512006).
+- Exact relied locator: **preprint** Lemma 2.2(1), printed p.10, equation (2.4).
+  No journal-numbering equivalence is needed or asserted.
+- Logical import: RDN-I2/I3 and the simplified [RDN-R4.2](../results/rotation-denominator-results.md#rdn-r4),
+  taking the approximation denominator to be the least shortcut period $n$
+  and numerator to be its odd count $u$. The proof gives the stated
+  determinant separation by concavity. The determinant-sensitive RDN-R4.1
+  does not use this estimate.
+- Source attribution: the logarithmic-form estimate is attributed by Lagarias
+  to Rhin through Simons–de Weger. Primary statement directly checked
+  2026-11-20; scope reused and accepted in FLINT1/03. No new theorem or
+  improved constant is attributed to RD01.
+
+## RDN-S3 — Repetition and inverse continued-fraction architecture
+
+Santiago Armstrong's `stgoa/collatz` project,
+“Inverse continued fractions force rotation mismatch growth,”
+[primary pinned source](https://github.com/stgoa/collatz/blob/84e24fc77d8e2a58c9603b390c0e6e71eaa9c0be/areas/cycles/results/four-mismatch-inverse-continued-fraction-bound/README.md),
+including the 2026-11-08 repetition and positive-addend extensions.
+
+- Exact relied architecture: proof §§7–10, integer proper-block repetition,
+  four-boundary phase prefix, proper-convergent summation and positive-$q$
+  extension. The source node is marked `written`, not automatically promoted
+  by its repository presence.
+- Local use: [RDN-R3](../results/rotation-denominator-results.md#rdn-r3)
+  proves the shortcut-clock transfer with its actual positive integer states
+  after denominator clearing; RDN-R4 combines it with the **same** $K(a/n)$
+  in RDN-R2. Source §§1–6's EXT-1-dependent exclusions and finite certificates
+  are not premises. No odd-clock mismatch count is silently identified with
+  its parity-clock counterpart.
+- Primary proof inspected 2026-11-20. GTRA1's local transfer, QUARTZ4's independent
+  challenge and FLINT1/03's final assembly acceptance are preserved at their
+  pinned source scopes. No external-priority claim for this architecture.
+
+## RDN-S4 — Fibonacci four-arc comparison
+
+Santiago Armstrong's `stgoa/collatz` project,
+“A Fibonacci four-arc family far from mechanical words has growing denominators,”
+[primary pinned source](https://github.com/stgoa/collatz/blob/84e24fc77d8e2a58c9603b390c0e6e71eaa9c0be/areas/cycles/results/fibonacci-four-arc-spike-denominator-growth/README.md).
+
+- Locator: Statement, reusable template (T), inspected 2026-11-20.
+- Role: comparison-only prior for combining factor complexity, discrepancy and
+  denominator growth. Its particular family, EXT-1 strengthening and finite
+  exclusion checks are not logical imports of RDN-R1–R4.
+- The RDN statement and source map preserve this priority boundary. The
+  separate Paper 173 minimum-scale consumer remains at its RD01 audit source
+  and is not an import of the effective RDN bound or a new canonical export.
+
+[RD01 integration/review receipt](../../../coordination/rounds/rd01/2026-11-20-rd01-CPR1-04-int.md).

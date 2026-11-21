@@ -1,26 +1,25 @@
-# RD01 role/status board — FINAL INTEGRATION REVIEW READY
+# RD01 role/status board — INTEGRATED AND CLOSED
 
-[Contract / intake](AGENTS.md) · [Exact review assignment](2026-11-20-rd01-CPR1-03-int.md) ·
-[Disposition](2026-11-20-rd01-CPR1-02-int.md) · [Frozen direction](rd01-direct.md).
-The research pilot is complete; final canonical integration and closure remain
-CPR1's decision after independent review. No new research wave is selected.
+[Canonical RDN-R1–R4](../../../direct-exclusion/actual-orbit-packing/results/rotation-denominator-results.md) ·
+[Adoption and closure](2026-11-20-rd01-CPR1-04-int.md) ·
+[Independent final review](2026-11-20-rd01-FLINT1-03-rev.md) · [Contract](AGENTS.md).
 
 ## Current wave instructions
 
-**2026-11-20 16:42:39 -0800 (America/Los_Angeles) — final integration review ready for FLINT1's maintainer-issued resume.**
+**2026-11-20 17:33:40 -0800 (America/Los_Angeles) — final review accepted; RDN-R1–R4 integrated; RD01 closed.**
 
-**FLINT1 only:** review the unchanged CPR1/02 candidate RDN-R1–R4 and proposed
-index text at commit `e95f823c47fadf2a62fe95af11a7d5b7dc7547a5`, following
-[CPR1/03's pins, delta map and checklist](2026-11-20-rd01-CPR1-03-int.md).
-Check provenance, same-orbit parity/odd clocks, denominator versus least-period
-scope, both bound dependencies and separation from 173. Return one owned
-independent review; propose corrections without changing the candidate.
+No new wave, review or researcher resume is assigned. FLINT1/03 accepts the exact
+CPR1/02 assembly and single index entry without semantic repairs; CPR1 adopts
+that scope and closes the pilot. The full primitive at-most-two-interval family's
+effective denominator-growth target is covered; the former high-CF residual
+search remains pruned. Canonical results, source register, index and ledger
+are synchronized in the closure receipt.
 
-Retain the verified ID/token and read heuristics plus discovery-alignment intake
-before review. No new claim, control run, covered-family research or peer wait.
-GTRA1 and QUARTZ4 remain paused. Publication does not invoke FLINT1; the
-maintainer will send its resume prompt. Original returns below remain historical
-status reports until the assigned reviewer posts an actual resume/update.
+Paper 173 stays a separate qualitative source import, not a premise of the
+adopted effective bound. Generic cycle classification, smaller denominator-one
+cases and stronger rates remain outside this completed assignment. Do not
+continue the old lanes automatically. The claim registry and agent-written
+rows below are preserved historical returns, not active instructions.
 
 ## Claim registry
 

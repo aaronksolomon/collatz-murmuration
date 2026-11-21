@@ -11618,3 +11618,16 @@ No new cycle exclusion, global gap optimum or strong-alignment attainment.
 - **[SRRA-R8](integer-admissibility/direct-exclusion/actual-orbit-packing/results/SR04-native-root-alignment-results.md#srra-r8)** — *Proved conditional.* Direction of native unit-depth count returns; favorable nonclosure imports SRSM-R6.
 
 [Adoption, review and dispositions](integer-admissibility/coordination/rounds/sr04/2026-11-20-sr04-CPR1-08-int.md).
+
+
+### 2026-11-20 RD01 rotation-denominator integration
+
+**[RDN-R1–R4 — Rotation codings and common rational denominators](integer-admissibility/direct-exclusion/actual-orbit-packing/results/rotation-denominator-results.md).** Positive
+rational shortcut cycles with a primitive at-most-two-interval unit-rotation
+parity coding have the determinant-sensitive bound RDN-R4.1 and, with the
+stated classical power-separation import, reduced denominator greater than
+$2^{n/1643-11}/n^{16}$ at least period $n$. The proof couples discrepancy-based
+factor packing with integer repeated-block divisibility. Source-attributed
+shortcut transfer; no Paper 173 premise or generic cycle classification.
+
+[Adoption, independent review and closure](integer-admissibility/coordination/rounds/rd01/2026-11-20-rd01-CPR1-04-int.md).
