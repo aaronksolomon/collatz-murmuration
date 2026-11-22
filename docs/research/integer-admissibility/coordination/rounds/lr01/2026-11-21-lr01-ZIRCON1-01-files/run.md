@@ -52,3 +52,51 @@ before the next. Final status and full exact evidence are in fixed_checks.json;
 checks.jsonl retains the sequential checkpoints. Independent semantic review
 of the theorem and control statements is recorded in the paired work file.
 
+
+## Phase 2 — one-break structure and exact exclusion comparisons
+
+Registered 2026-11-21, America/Los_Angeles, before execution.
+Question: do the finitely displayed rational bounds in the analytic
+one-downward-break proof lie below the same complete correction requirement,
+and does the already saved attached path provide the stated one-break
+control on its first 20 steps at the changed threshold B'=90000?
+
+Population is fixed: six correction-bound cases (q=4, q=5, q=6 in
+three explicit minimum intervals, and q>=7); four linear minimum-ascent
+inequalities; the single cutoff comparison at 27000; two integer
+source/time comparisons; the twelve-gap lower bound; the required
+logarithmic-floor comparison; the twelve-past spacing comparison; and
+one already saved 20-step prefix. Total: 17 named fixed checks.
+No path enumeration, parameter scan, inverse-tree search, optimization,
+or new basin computation. The control changes the row and numerical band.
+
+Command from this directory: python -u verify_one_break.py
+Standard-library Python; one process, 30 seconds and 128 MiB.
+Each named check is flushed and saved in one_break_checks.jsonl.
+Final exact fractions, rank graph, components, source/time allocation,
+entrance, word, horizon and omitted conditions go to one_break_checks.json.
+A failed comparison suspends the affected proof case; a failed control
+suspends that illustration. A pass is not a semantic proof or coverage.
+
+Inputs are the existing fixed_checks.json saved path and the new analytic
+proof in the paired work. Source cutoff: CHERT1/01 blob
+6b7401533fcb313276265503d6698a4a5cce307f (CH1-D's exact-object
+descent consequence and the stronger-prior packet comparison);
+SRRA blob 722ecd72d2ac3cc1b94b38eaa68e1e476faf1af5.
+The exact direct and inherited finite recovery premises are unchanged.
+
+### Phase 2 outcome
+
+All 17 named fixed checks passed with exit code 0 under Python 3.12.14.
+The 30-second command completed within its initial one-second yield.
+The arithmetic uses exact integers and Fraction values. The only native
+path inspected is the preregistered prefix of the previously saved path.
+Every completed check was flushed and preserved sequentially; no failed
+or partial check was discarded and no population was expanded.
+The control is exactly 20 shortcut steps with nine odd sources, one
+downward low break at B'=90000, and ten paid suffix steps after its
+first low root. Its target omissions are explicit in the evidence.
+Semantic review of the proof remains separate and is recorded in the
+paired work file.
+
+
