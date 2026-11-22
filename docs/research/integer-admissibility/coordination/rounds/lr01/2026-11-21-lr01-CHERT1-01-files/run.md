@@ -117,4 +117,65 @@ the non-firing algebraic packing bound, not a new native search.
   ascent relaxation and exact remaining joining freedom; do not claim a
   target survivor or launch an unrestricted follow-up search.
 
-Outcome: pending execution.
+Outcome: completed, 325 eligible starts below T and 9 profitable exit groups.
+The exact optimum uses 95 slots, leaving 124 baseline slots. Its logarithmic
+capacity is approximately 0.000718486763, strictly below the required
+0.000766777298. Runtime was 0.027 seconds with standard Python 3.12.
+The 220-state program is not needed in the final proof: dropping its cost
+restriction and taking each profitable exit group's best option gives the
+same bound. The full 325-option exploration is in `channels.json`; the
+following compact analytic certificate supersedes the DP as the proof route.
+
+## Fixed certificate reduction and independent validation
+
+This is reproduction/simplification of the preceding fixed-domain evidence,
+not an expanded research search. For a first exit after r low sources, write
+v+1=2**(r+1)*s. First-exit inequalities give 6<=r<=12 for v<T. A profitable
+score, via Bernoulli's inequality, requires
+v < (1-(2/3)**r)*(3*H+1)/(8*r+7). Retain the 15 possible options and their
+9 exits. In each exit group the earliest start maximizes the score. Their
+costs sum to95. The resulting upper bound has124 A_T fillers and9 A_H exits.
+
+The compact certificate checks the exact small rational sum
+87/(3*M_B)+124/(3*T)+9/(3*H)+sum(1/v for the nine starts) < 1/1333,
+and the exact row comparison theta<999/1000. Standard logarithm inequalities
+then prove the capacity is below target without floating point or a DP.
+
+Independent read-only reviewer validation is authorized on this same fixed
+domain: directly inspect odd v<T (at most65536 candidates), derive ascent
+eligibility from v2(v+1), and compute prescribed affine ascents only for the
+325 eligible starts, stopping atH. No general continuation beyondH.
+Compare per-exit maxima and the exact capacity with a separately written
+checker, retaining `independent_check.py` and `independent_check.json`.
+Limit10seconds, standard library only; no install or external job. This is
+independent numerical evidence validation, not proof co-development.
+
+Validation outcome: passed. The separate direct odd-start checker inspected
+65536 odd candidates, independently found325 eligible starts,15 positive
+options and9 exits, and reproduced the capacity and simple rational bound.
+It also checked the exact fixed comparison
+`U-1 < (47/50)*(L-1)/L` for the general discounted bad-source mass consumer.
+The reviewer accepted packet coverage without the no-low-descent assumption;
+mass is located at the small bad sources, not necessarily at their reset
+peaks or rank-descent endpoints. See independent_check.py/.json.
+
+## Fixed refinement — reuse the inherited smaller recovery threshold
+
+Recorded before its arithmetic check, 2026-11-21. The mathematical premise
+is the existing M_A=191069/240-step recovery bound, together with m>3**6.
+It implies any actual source below M_A has at most146 odd sources in its
+complete future to two. Therefore the first160 original odd sources are at
+least M_A; the first87 retain the stronger M_B floor. This changes no ascent
+population, exit groups, or candidate generation.
+
+Recompute only the fixed rational capacity
+`U_star=U*(A_MA/A_T)**73`, replacing73 of the124 T-fillers by M_A-fillers.
+Check the single preregistered inequality
+`U_star-1 < (87/100)*(L-1)/L`, which would prove more than13percent of total
+log correction at B_W after baseline discount. Retain the exact product and
+comparison in independent_check.json; the independent reviewer may append
+the same arithmetic to its existing checker. Standard library only, under
+10seconds; no additional population, parameter sweep, or orbit continuation.
+The final assembled proof should also be reviewed at its exact local hash.
+
+Outcome: pending.
