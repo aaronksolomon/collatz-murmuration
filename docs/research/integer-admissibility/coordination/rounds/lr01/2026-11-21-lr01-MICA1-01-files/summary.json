@@ -1,0 +1,406 @@
+{
+  "binary_macrostrings_checked": 90,
+  "checkpoint_sha256": "2a1de273579c64acf4a8d5d60e8a86f11fc3853c14234668d345d37cceca7499",
+  "fixture_count": 19,
+  "fixtures": [
+    {
+      "correction": {
+        "decimal": 1.1102145934484728,
+        "denominator": 166154761273778026947,
+        "numerator": 184467440737095516160
+      },
+      "delta": {
+        "decimal": 0.20116962548428066,
+        "denominator": 22924365481744877117,
+        "numerator": 4611686018427387904
+      },
+      "determinant": 559130865408411637,
+      "endpoint": 40,
+      "entrance": 41,
+      "fixture": "fixed_41_to_40",
+      "length": 62,
+      "minimum": 23,
+      "minimum_time": 58,
+      "odd_sources": 39,
+      "root_share": {
+        "decimal": 0.7988303745157194,
+        "denominator": 22924365481744877117,
+        "numerator": 18312679463317489213
+      },
+      "word": "10111110101101110111101001110110111111001111000101010001001110"
+    },
+    {
+      "correction": {
+        "decimal": 1.0534979423868314,
+        "denominator": 243,
+        "numerator": 256
+      },
+      "delta": {
+        "decimal": 0.9936923823386705,
+        "denominator": 2061,
+        "numerator": 2048
+      },
+      "determinant": 229,
+      "endpoint": 5,
+      "entrance": 45,
+      "fixture": "fixed_repair_45",
+      "length": 8,
+      "minimum": 5,
+      "minimum_time": 8,
+      "odd_sources": 3,
+      "root_share": {
+        "decimal": 0.006307617661329452,
+        "denominator": 2061,
+        "numerator": 13
+      },
+      "word": "10010100"
+    },
+    {
+      "correction": {
+        "decimal": 1.0305958132045088,
+        "denominator": 621,
+        "numerator": 640
+      },
+      "delta": {
+        "decimal": 0.9963926333776343,
+        "denominator": 5267,
+        "numerator": 5248
+      },
+      "determinant": 229,
+      "endpoint": 5,
+      "entrance": 46,
+      "fixture": "fixed_repair_46",
+      "length": 8,
+      "minimum": 5,
+      "minimum_time": 8,
+      "odd_sources": 3,
+      "root_share": {
+        "decimal": 0.003607366622365673,
+        "denominator": 5267,
+        "numerator": 19
+      },
+      "word": "01110000"
+    },
+    {
+      "depth": 1,
+      "displacement": 1,
+      "expected_count": 2,
+      "fixture": "csa1_pair",
+      "macro_length": 6,
+      "macro_odd_count": 2,
+      "observed_count": 2,
+      "v3_displacement": 0,
+      "valley": 5
+    },
+    {
+      "depth": 2,
+      "displacement": 1,
+      "expected_count": 2,
+      "fixture": "csa1_pair",
+      "macro_length": 6,
+      "macro_odd_count": 2,
+      "observed_count": 2,
+      "v3_displacement": 0,
+      "valley": 68
+    },
+    {
+      "depth": 3,
+      "displacement": 1,
+      "expected_count": 2,
+      "fixture": "csa1_pair",
+      "macro_length": 6,
+      "macro_odd_count": 2,
+      "observed_count": 2,
+      "v3_displacement": 0,
+      "valley": 716
+    },
+    {
+      "depth": 4,
+      "displacement": 1,
+      "expected_count": 2,
+      "fixture": "csa1_pair",
+      "macro_length": 6,
+      "macro_odd_count": 2,
+      "observed_count": 2,
+      "v3_displacement": 0,
+      "valley": 716
+    },
+    {
+      "depth": 1,
+      "displacement": 1,
+      "expected_count": 2,
+      "fixture": "repair_h2",
+      "macro_length": 8,
+      "macro_odd_count": 3,
+      "observed_count": 2,
+      "v3_displacement": 0,
+      "valley": 5
+    },
+    {
+      "depth": 2,
+      "displacement": 1,
+      "expected_count": 2,
+      "fixture": "repair_h2",
+      "macro_length": 8,
+      "macro_odd_count": 3,
+      "observed_count": 2,
+      "v3_displacement": 0,
+      "valley": 707
+    },
+    {
+      "depth": 3,
+      "displacement": 1,
+      "expected_count": 2,
+      "fixture": "repair_h2",
+      "macro_length": 8,
+      "macro_odd_count": 3,
+      "observed_count": 2,
+      "v3_displacement": 0,
+      "valley": 9455
+    },
+    {
+      "depth": 4,
+      "displacement": 1,
+      "expected_count": 2,
+      "fixture": "repair_h2",
+      "macro_length": 8,
+      "macro_odd_count": 3,
+      "observed_count": 2,
+      "v3_displacement": 0,
+      "valley": 88187
+    },
+    {
+      "depth": 1,
+      "displacement": 6004799503160661,
+      "expected_count": 2,
+      "fixture": "repair_h54",
+      "macro_length": 60,
+      "macro_odd_count": 3,
+      "observed_count": 2,
+      "v3_displacement": 3,
+      "valley": 5
+    },
+    {
+      "depth": 2,
+      "displacement": 6004799503160661,
+      "expected_count": 4,
+      "fixture": "repair_h54",
+      "macro_length": 60,
+      "macro_odd_count": 3,
+      "observed_count": 4,
+      "v3_displacement": 3,
+      "valley": 572
+    },
+    {
+      "depth": 3,
+      "displacement": 6004799503160661,
+      "expected_count": 4,
+      "fixture": "repair_h54",
+      "macro_length": 60,
+      "macro_odd_count": 3,
+      "observed_count": 4,
+      "v3_displacement": 3,
+      "valley": 9320
+    },
+    {
+      "depth": 4,
+      "displacement": 6004799503160661,
+      "expected_count": 4,
+      "fixture": "repair_h54",
+      "macro_length": 60,
+      "macro_odd_count": 3,
+      "observed_count": 4,
+      "v3_displacement": 3,
+      "valley": 9320
+    },
+    {
+      "correction_upper": {
+        "decimal": 1.000260480259859,
+        "denominator": 78612483,
+        "numerator": 78632960
+      },
+      "depth": 1,
+      "diameter": 21,
+      "diameter_upper": {
+        "decimal": 21.0,
+        "denominator": 1,
+        "numerator": 21
+      },
+      "endpoint": 295244,
+      "fixture": "four_letter_joined",
+      "gap": {
+        "decimal": 0.3242378234863281,
+        "denominator": 262144,
+        "numerator": 84997
+      },
+      "guaranteed_ancestor_count": 4,
+      "macrostrings_checked": 4,
+      "observed_ancestor_count": 4,
+      "occupied_classes": 1,
+      "recovery_length": 10,
+      "residue_counts": {
+        "1": 4
+      },
+      "selected_residue": 1,
+      "theta": {
+        "decimal": 0.6757621765136719,
+        "denominator": 262144,
+        "numerator": 177147
+      },
+      "valley": 5119,
+      "valley_modulus": 6144
+    },
+    {
+      "correction_upper": {
+        "decimal": 1.0000001135326682,
+        "denominator": 28472543659155555090423,
+        "numerator": 28472546891719403110400
+      },
+      "depth": 2,
+      "diameter": 1813,
+      "diameter_upper": {
+        "decimal": 1813.0,
+        "denominator": 1,
+        "numerator": 1813
+      },
+      "endpoint": 73222472420,
+      "fixture": "four_letter_joined",
+      "gap": {
+        "decimal": 0.31501822119025746,
+        "denominator": 137438953472,
+        "numerator": 43295774645
+      },
+      "guaranteed_ancestor_count": 6,
+      "macrostrings_checked": 16,
+      "observed_ancestor_count": 8,
+      "occupied_classes": 3,
+      "recovery_length": 21,
+      "residue_counts": {
+        "1": 8,
+        "4": 4,
+        "7": 4
+      },
+      "selected_residue": 1,
+      "theta": {
+        "decimal": 0.6849817788097425,
+        "denominator": 137438953472,
+        "numerator": 94143178827
+      },
+      "valley": 14680063,
+      "valley_modulus": 37748736
+    },
+    {
+      "correction_upper": {
+        "decimal": 1.0000000000931322,
+        "denominator": 5742264940721256377076587256394449640488987,
+        "numerator": 5742264941256046473989764291320833701314560
+      },
+      "depth": 3,
+      "diameter": 154645,
+      "diameter_upper": {
+        "decimal": 154730.33333333334,
+        "denominator": 3,
+        "numerator": 464191
+      },
+      "endpoint": 9265100944259204,
+      "fixture": "four_letter_joined",
+      "gap": {
+        "decimal": 0.3056728334189827,
+        "denominator": 72057594037927936,
+        "numerator": 22026048938928229
+      },
+      "guaranteed_ancestor_count": 8,
+      "macrostrings_checked": 64,
+      "observed_ancestor_count": 12,
+      "occupied_classes": 9,
+      "recovery_length": 32,
+      "residue_counts": {
+        "1": 12,
+        "10": 8,
+        "13": 8,
+        "16": 8,
+        "19": 12,
+        "22": 4,
+        "25": 4,
+        "4": 4,
+        "7": 4
+      },
+      "selected_residue": 1,
+      "theta": {
+        "decimal": 0.6943271665810172,
+        "denominator": 72057594037927936,
+        "numerator": 50031545098999707
+      },
+      "valley": 21474836479,
+      "valley_modulus": 231928233984
+    },
+    {
+      "correction_upper": {
+        "decimal": 1.000000000000014,
+        "denominator": 10560928233572706690224868273214169789710584053658459964685346924933414831,
+        "numerator": 10560928233572854137062411409823651224524478830629779795490813514363174912
+      },
+      "depth": 4,
+      "diameter": 13195029,
+      "diameter_upper": {
+        "decimal": 13203676.111111112,
+        "denominator": 9,
+        "numerator": 118833085
+      },
+      "endpoint": 6236882380496204474912,
+      "fixture": "four_letter_joined",
+      "gap": {
+        "decimal": 0.2961999440479614,
+        "denominator": 37778931862957161709568,
+        "numerator": 11190117503999658421781
+      },
+      "guaranteed_ancestor_count": 10,
+      "macrostrings_checked": 256,
+      "observed_ancestor_count": 20,
+      "occupied_classes": 27,
+      "recovery_length": 43,
+      "residue_counts": {
+        "1": 12,
+        "10": 12,
+        "13": 12,
+        "16": 8,
+        "19": 16,
+        "22": 8,
+        "25": 4,
+        "28": 20,
+        "31": 4,
+        "34": 4,
+        "37": 8,
+        "4": 8,
+        "40": 8,
+        "43": 12,
+        "46": 16,
+        "49": 4,
+        "52": 4,
+        "55": 16,
+        "58": 4,
+        "61": 8,
+        "64": 12,
+        "67": 12,
+        "7": 4,
+        "70": 12,
+        "73": 16,
+        "76": 4,
+        "79": 8
+      },
+      "selected_residue": 28,
+      "theta": {
+        "decimal": 0.7038000559520385,
+        "denominator": 37778931862957161709568,
+        "numerator": 26588814358957503287787
+      },
+      "valley": 167125767421951,
+      "valley_modulus": 1424967069597696
+    }
+  ],
+  "four_letter_macrostrings_checked": 340,
+  "python": "3.12.14",
+  "scope": "Fixed constructive verification only; no carrier coverage or asymptotic inference from the sample.",
+  "script_sha256": "172749843a484c3ab9b3bc40d63a59f68d8d18aff9a3cc2f1e32ed555255d4e5",
+  "status": "completed"
+}
