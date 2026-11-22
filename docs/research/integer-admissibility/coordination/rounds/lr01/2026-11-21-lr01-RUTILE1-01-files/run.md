@@ -116,3 +116,36 @@ throughout the positive-K firing region by monotonicity; no parameter scan
 or native trajectory was evaluated. All three earlier diagnostic strata
 are excluded by the stronger inherited source-floor allocation. Earlier
 raw files remain unchanged and their scientific interpretation is superseded.
+
+## Preregistered fixed consumer of CHERT1's marked mass
+
+Source: CHERT1/01 section7, blob c19219c9ce6275f2b4c0ea295e7e692f59dfa68d,
+particularly CH1.18's nine explicit (start,low-source-count) pairs. This
+is direct uptake of the lead's packet proof and the finite source-floor
+corollary, not a new enumeration of packet options or an independent proof
+of the nine-group certificate.
+
+Question: all marked bad sources and every complete eligible packet start
+below T=2^17<M_A, hence after the first160 odd sources. Does replacing the
+next73 baseline A_T factors by A_M_A in CH1.18 certify a thirteen-percent
+discounted bad-source mass? Formula:
+Ustar=A_MB^87 A_MA^73 A_T^51 A_H^9 product of the nine run factors, H=2^20.
+
+One fixed case only. Verify exactly Ustar=U(A_MA/A_T)^73 and
+Ustar-1 < (87/100)(R-1)/R for R=(3+theta)/(4theta); verify the nine source
+costs sum to95. If these comparisons fail, retain only the symbolic
+consumer and the already proved six-percent CHERT bound. No threshold
+sweep, packet optimization, path search or basin computation is authorized.
+
+Limits: three exact comparisons, standard-library Fraction, under30seconds.
+Preserve the formulas and exact fractions in reset-mass-consumer.json;
+decimal logs are display only. Command: python -u reset_mass_consumer.py
+
+## Completed fixed reset-mass consumer
+
+All three exact comparisons passed in under one second, Python3.12.14,
+Linuxx86_64, standard library only. The thirteen-percent certificate agrees
+with CHERT1's subsequently read CH1-D+ (final work blob
+ d14940886645ec48505cdcd2fd88ea43220a3bc2). This is a reproduction and
+consumer, not a second packet-population proof. No parameter panel,
+channel enumeration, target trajectory or external process was run.
