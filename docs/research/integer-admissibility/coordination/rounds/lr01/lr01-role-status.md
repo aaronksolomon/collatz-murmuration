@@ -24,7 +24,7 @@ between roles. Researchers can follow a better connection as it emerges.
 | Reserved ID | Claim state | Claim token | First contribution |
 |---|---|---|---|
 | <!-- claim:CHERT1 --> CHERT1 | claimed | 98104b5d-8ae2-4664-b9ef-89043f7ed66c | pending |
-| <!-- claim:MICA1 --> MICA1 | reserved; not launched | pending | pending |
+| <!-- claim:MICA1 --> MICA1 | claimed | c918e06b406ee7d4fa4bd76dc1c3e03c | pending |
 | <!-- claim:RUTILE1 --> RUTILE1 | reserved; not launched | pending | pending |
 | <!-- claim:ZIRCON1 --> ZIRCON1 | reserved; not launched | pending | pending |
 | <!-- claim:SLATE1 --> SLATE1 | reserved for later result review | pending | pending |
