@@ -178,4 +178,42 @@ the same arithmetic to its existing checker. Standard library only, under
 10seconds; no additional population, parameter sweep, or orbit continuation.
 The final assembled proof should also be reviewed at its exact local hash.
 
+Outcome: passed. The independent fixed comparison gives
+log(U_star) approximately0.0006601919311782063, below log(L) approximately
+0.000766777298444345, and proves the preregistered13percent mass bound.
+The same325/15/9 population is retained. Independent checker SHA-256:
+f82f86730af101927199d34787343756afef2305dcb92087390bc097e3afbfb1.
+
+## Preregistration — one low reset attached to a fixed good entrance
+
+The complete reset-packet formula gives the next concrete discriminator:
+can ONE native low-reset packet restore the strengthened scalar capacity
+when its destination is an actually specified good packet entrance?
+
+- Population: only the nine good-start representatives in CH1.18. For each
+  destination w, consider d=2,...,8 and p=(2**d*w-1)/3. Retain only integral
+  odd3-unit p<H with exact valuation d. Larger d cannot give p<H because
+  w>=8191 and2**9*8191>3*H+1.
+- Reverse only the affine valuation-one map u=(2*v-1)/3 while u is a
+  positive odd3-unit satisfying5*u>3908 (the imported minimum floor).
+  This is a single deterministic ascent-chain calculation, at most20
+  iterations per(p,w), not a branching inverse-tree or basin search.
+  Among allowed starts b<T choose the earliest; each additional such source
+  increases the packet's baseline-adjusted score. Retain the full list of
+  odd sources b,...,p, exact reset destination w, valuation d, parity word,
+  and source/shortcut counts. The destination w is excluded from the bad
+  packet and counted once as the selected good packet's first source.
+- Compare each exact reset score R=C_reset/A_T**(r+1) using
+  C_reset=(b+1)*(3*p+1)/(3*b*(p+1)) against L/U_star. Keep the existing nine
+  good packets, replace the extra bad-source slots from the51 T-fillers,
+  and do not claim the other eight high joins or the target word exist.
+- A score restoring scalar capacity gives a separately native attached
+  control for the next missing global joining premise. Failure only excludes
+  these nine destinations within the fixed relaxation, not all one-reset
+  trajectories. Neither outcome licenses an enlarged search.
+- Limits:63 candidate(p,w) pairs,20 deterministic reverse steps each,
+  standard library, under10seconds. Command:python -u check_reset_attachment.py
+  in this directory, with a watcher at most10seconds; retain
+  reset_attachment.json. No general post-exit continuation or new census.
+
 Outcome: pending.
