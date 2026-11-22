@@ -1,0 +1,820 @@
+{
+  "checks": [
+    {
+      "name": "gap_free_middle_comparison",
+      "passed": true,
+      "required_log_floor": {
+        "decimal_for_orientation": 0.0007494379215588309,
+        "denominator": 4003,
+        "numerator": 3
+      },
+      "uniform_cap": {
+        "decimal_for_orientation": 0.00074,
+        "denominator": 50000,
+        "numerator": 37
+      },
+      "upper": {
+        "decimal_for_orientation": 0.0007269044099030671,
+        "denominator": 1769472000,
+        "numerator": 1286237
+      }
+    },
+    {
+      "name": "repaired_26_15_control",
+      "passed": true,
+      "witness": {
+        "additional_root_interval": {
+          "actual_low_sources_inside": [],
+          "lower_exclusive": 103679,
+          "upper_exclusive": 155519
+        },
+        "all_states": [
+          8284501,
+          12426752,
+          6213376,
+          3106688,
+          1553344,
+          776672,
+          388336,
+          194168,
+          97084,
+          48542,
+          24271,
+          36407,
+          54611,
+          81917,
+          122876,
+          61438,
+          30719,
+          46079,
+          69119,
+          103679,
+          155519,
+          233279,
+          349919,
+          524879,
+          787319,
+          1180979,
+          1771469
+        ],
+        "chronological_odd_sources": [
+          8284501,
+          24271,
+          36407,
+          54611,
+          81917,
+          30719,
+          46079,
+          69119,
+          103679,
+          155519,
+          233279,
+          349919,
+          524879,
+          787319,
+          1180979
+        ],
+        "endpoint": 1771469,
+        "entrance": 8284501,
+        "external_low_entry_roots": [
+          24271
+        ],
+        "first_and_last_odd_sources_high": true,
+        "low_ascent_roots": [
+          24271,
+          30719
+        ],
+        "low_internal_breaks": [
+          {
+            "direction": "down",
+            "image_rank_difference": -6,
+            "lower_rank": 5
+          },
+          {
+            "direction": "up",
+            "image_rank_difference": 7,
+            "lower_rank": 6
+          }
+        ],
+        "low_sources": [
+          24271,
+          30719,
+          36407,
+          46079,
+          54611,
+          69119,
+          81917,
+          103679,
+          155519,
+          233279,
+          349919,
+          524879,
+          787319
+        ],
+        "low_valuations": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "minimum": 24271,
+        "odd_sources": 15,
+        "omitted_target_conditions": [
+          "Row is 26/15, not 485/306.",
+          "Long 160-odd arrival is omitted.",
+          "Quarter alignment fails.",
+          "Endpoint is below the target's inherited 2^21 floor.",
+          "Inherited complete future is not recomputed."
+        ],
+        "rank_map": {
+          "0": 2,
+          "1": 3,
+          "10": 11,
+          "11": 12,
+          "12": 13,
+          "14": 0,
+          "2": 4,
+          "3": 5,
+          "4": 6,
+          "5": 7,
+          "6": 1,
+          "7": 8,
+          "8": 9,
+          "9": 10
+        },
+        "row_alignment_delta": {
+          "decimal_for_orientation": 0.9999822969816589,
+          "denominator": 437089916526457,
+          "numerator": 437082178715648
+        },
+        "shortcut_steps": 26,
+        "shortcut_word": "10000000001111001111111111",
+        "sorted_odd_sources": [
+          24271,
+          30719,
+          36407,
+          46079,
+          54611,
+          69119,
+          81917,
+          103679,
+          155519,
+          233279,
+          349919,
+          524879,
+          787319,
+          1180979,
+          8284501
+        ],
+        "threshold": 1048576
+      }
+    },
+    {
+      "name": "two_packets_and_minimum_failure",
+      "passed": true,
+      "witness": {
+        "all_states": [
+          13007,
+          19511,
+          29267,
+          43901,
+          65852,
+          32926,
+          16463,
+          24695,
+          37043,
+          55565,
+          83348,
+          41674,
+          20837,
+          31256,
+          15628,
+          7814,
+          3907
+        ],
+        "chronological_odd_sources": [
+          13007,
+          19511,
+          29267,
+          43901,
+          16463,
+          24695,
+          37043,
+          55565,
+          20837
+        ],
+        "endpoint": 3907,
+        "entrance": 13007,
+        "external_low_entry_roots": [],
+        "first_and_last_odd_sources_high": false,
+        "low_ascent_roots": [
+          16463,
+          20837
+        ],
+        "low_internal_breaks": [
+          {
+            "direction": "up",
+            "image_rank_difference": 2,
+            "lower_rank": 0
+          },
+          {
+            "direction": "down",
+            "image_rank_difference": -7,
+            "lower_rank": 6
+          },
+          {
+            "direction": "up",
+            "image_rank_difference": 2,
+            "lower_rank": 7
+          }
+        ],
+        "low_sources": [
+          13007,
+          16463,
+          19511,
+          20837,
+          24695,
+          29267,
+          37043,
+          43901,
+          55565
+        ],
+        "low_valuations": [
+          1,
+          1,
+          1,
+          4,
+          1,
+          1,
+          1,
+          3,
+          3
+        ],
+        "minimum": 3907,
+        "odd_sources": 9,
+        "omitted_target_conditions": [
+          "Only the fixed two-packet comparison, not a high-ending carrier.",
+          "Row of two packets is 12/8.",
+          "The observed four-step continuation falls below the proposed minimum.",
+          "No original high arrival or 485/306 alignment is supplied."
+        ],
+        "rank_map": {
+          "0": 2,
+          "1": 4,
+          "2": 5,
+          "4": 6,
+          "5": 7,
+          "6": 8,
+          "7": 1,
+          "8": 3
+        },
+        "row_alignment_delta": {
+          "decimal_for_orientation": 0.9999457235767777,
+          "denominator": 596409971,
+          "numerator": 596377600
+        },
+        "shortcut_steps": 16,
+        "shortcut_word": "1111001111001000",
+        "sorted_odd_sources": [
+          13007,
+          16463,
+          19511,
+          20837,
+          24695,
+          29267,
+          37043,
+          43901,
+          55565
+        ],
+        "threshold": 1048576,
+        "twelve_step_prefix": {
+          "all_states": [
+            13007,
+            19511,
+            29267,
+            43901,
+            65852,
+            32926,
+            16463,
+            24695,
+            37043,
+            55565,
+            83348,
+            41674,
+            20837
+          ],
+          "chronological_odd_sources": [
+            13007,
+            19511,
+            29267,
+            43901,
+            16463,
+            24695,
+            37043,
+            55565
+          ],
+          "endpoint": 20837,
+          "entrance": 13007,
+          "external_low_entry_roots": [],
+          "first_and_last_odd_sources_high": false,
+          "low_ascent_roots": [
+            16463
+          ],
+          "low_internal_breaks": [
+            {
+              "direction": "down",
+              "image_rank_difference": -6,
+              "lower_rank": 5
+            }
+          ],
+          "low_sources": [
+            13007,
+            16463,
+            19511,
+            24695,
+            29267,
+            37043,
+            43901,
+            55565
+          ],
+          "low_valuations": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            3
+          ],
+          "minimum": 13007,
+          "odd_sources": 8,
+          "rank_map": {
+            "0": 2,
+            "1": 3,
+            "2": 4,
+            "3": 5,
+            "4": 6,
+            "5": 7,
+            "6": 1
+          },
+          "row_alignment_delta": {
+            "decimal_for_orientation": 1.000293959361249,
+            "denominator": 221119,
+            "numerator": 221184
+          },
+          "shortcut_steps": 12,
+          "shortcut_word": "111100111100",
+          "sorted_odd_sources": [
+            13007,
+            16463,
+            19511,
+            24695,
+            29267,
+            37043,
+            43901,
+            55565
+          ],
+          "threshold": 1048576
+        }
+      }
+    },
+    {
+      "excluded_first_positive_start": 4815,
+      "first_two_three_unit_starts": [
+        13007,
+        21199
+      ],
+      "modulus": 8192,
+      "name": "two_copy_admission",
+      "passed": true,
+      "residue": 4815
+    },
+    {
+      "inherited_minimum_cap": 96079,
+      "minimum_positive_start": 185039,
+      "modulus": 524288,
+      "name": "three_copy_minimum",
+      "passed": true,
+      "quotient_residue_mod_17": 6
+    },
+    {
+      "discounted_score": {
+        "decimal_for_orientation": 1.0000900949130151,
+        "denominator": 7434220257801058989734997769509727765241061716687,
+        "numerator": 7434890043228521510402876186354782539201822851072
+      },
+      "log_score_upper": {
+        "decimal_for_orientation": 9.11111111111111e-05,
+        "denominator": 450000,
+        "numerator": 41
+      },
+      "name": "two_packet_score",
+      "passed": true,
+      "required_thirteen_percent_log_floor": {
+        "decimal_for_orientation": 9.752438109527382e-05,
+        "denominator": 133300,
+        "numerator": 13
+      },
+      "total_correction": {
+        "decimal_for_orientation": 1.000110441979192,
+        "denominator": 85338927,
+        "numerator": 85348352
+      }
+    },
+    {
+      "J": 2,
+      "already_rejected_lower_start": 13007,
+      "count_weight": {
+        "decimal_for_orientation": 9.434407283362423e-05,
+        "denominator": 21199,
+        "numerator": 2
+      },
+      "name": "stronger_prior_reset_count",
+      "next_admissible_minimum": 21199,
+      "passed": true,
+      "rejection": "Observed next odd state 3907 is below the proposed minimum.",
+      "required_count_weight": {
+        "decimal_for_orientation": 9.752438109527382e-05,
+        "denominator": 133300,
+        "numerator": 13
+      }
+    }
+  ],
+  "control_26_15": {
+    "additional_root_interval": {
+      "actual_low_sources_inside": [],
+      "lower_exclusive": 103679,
+      "upper_exclusive": 155519
+    },
+    "all_states": [
+      8284501,
+      12426752,
+      6213376,
+      3106688,
+      1553344,
+      776672,
+      388336,
+      194168,
+      97084,
+      48542,
+      24271,
+      36407,
+      54611,
+      81917,
+      122876,
+      61438,
+      30719,
+      46079,
+      69119,
+      103679,
+      155519,
+      233279,
+      349919,
+      524879,
+      787319,
+      1180979,
+      1771469
+    ],
+    "chronological_odd_sources": [
+      8284501,
+      24271,
+      36407,
+      54611,
+      81917,
+      30719,
+      46079,
+      69119,
+      103679,
+      155519,
+      233279,
+      349919,
+      524879,
+      787319,
+      1180979
+    ],
+    "endpoint": 1771469,
+    "entrance": 8284501,
+    "external_low_entry_roots": [
+      24271
+    ],
+    "first_and_last_odd_sources_high": true,
+    "low_ascent_roots": [
+      24271,
+      30719
+    ],
+    "low_internal_breaks": [
+      {
+        "direction": "down",
+        "image_rank_difference": -6,
+        "lower_rank": 5
+      },
+      {
+        "direction": "up",
+        "image_rank_difference": 7,
+        "lower_rank": 6
+      }
+    ],
+    "low_sources": [
+      24271,
+      30719,
+      36407,
+      46079,
+      54611,
+      69119,
+      81917,
+      103679,
+      155519,
+      233279,
+      349919,
+      524879,
+      787319
+    ],
+    "low_valuations": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "minimum": 24271,
+    "odd_sources": 15,
+    "omitted_target_conditions": [
+      "Row is 26/15, not 485/306.",
+      "Long 160-odd arrival is omitted.",
+      "Quarter alignment fails.",
+      "Endpoint is below the target's inherited 2^21 floor.",
+      "Inherited complete future is not recomputed."
+    ],
+    "rank_map": {
+      "0": 2,
+      "1": 3,
+      "10": 11,
+      "11": 12,
+      "12": 13,
+      "14": 0,
+      "2": 4,
+      "3": 5,
+      "4": 6,
+      "5": 7,
+      "6": 1,
+      "7": 8,
+      "8": 9,
+      "9": 10
+    },
+    "row_alignment_delta": {
+      "decimal_for_orientation": 0.9999822969816589,
+      "denominator": 437089916526457,
+      "numerator": 437082178715648
+    },
+    "shortcut_steps": 26,
+    "shortcut_word": "10000000001111001111111111",
+    "sorted_odd_sources": [
+      24271,
+      30719,
+      36407,
+      46079,
+      54611,
+      69119,
+      81917,
+      103679,
+      155519,
+      233279,
+      349919,
+      524879,
+      787319,
+      1180979,
+      8284501
+    ],
+    "threshold": 1048576
+  },
+  "input_file": "fixed_checks.json",
+  "input_sha256": "4b1715bc56c26a87a9f361de641187b113f66189165521bcf8b2b2a98c6ed277",
+  "named_checks": 7,
+  "python": "3.12.14",
+  "scope": "fixed comparisons and explicitly named trajectories, no enumeration",
+  "status": "passed",
+  "two_packet_control": {
+    "all_states": [
+      13007,
+      19511,
+      29267,
+      43901,
+      65852,
+      32926,
+      16463,
+      24695,
+      37043,
+      55565,
+      83348,
+      41674,
+      20837,
+      31256,
+      15628,
+      7814,
+      3907
+    ],
+    "chronological_odd_sources": [
+      13007,
+      19511,
+      29267,
+      43901,
+      16463,
+      24695,
+      37043,
+      55565,
+      20837
+    ],
+    "endpoint": 3907,
+    "entrance": 13007,
+    "external_low_entry_roots": [],
+    "first_and_last_odd_sources_high": false,
+    "low_ascent_roots": [
+      16463,
+      20837
+    ],
+    "low_internal_breaks": [
+      {
+        "direction": "up",
+        "image_rank_difference": 2,
+        "lower_rank": 0
+      },
+      {
+        "direction": "down",
+        "image_rank_difference": -7,
+        "lower_rank": 6
+      },
+      {
+        "direction": "up",
+        "image_rank_difference": 2,
+        "lower_rank": 7
+      }
+    ],
+    "low_sources": [
+      13007,
+      16463,
+      19511,
+      20837,
+      24695,
+      29267,
+      37043,
+      43901,
+      55565
+    ],
+    "low_valuations": [
+      1,
+      1,
+      1,
+      4,
+      1,
+      1,
+      1,
+      3,
+      3
+    ],
+    "minimum": 3907,
+    "odd_sources": 9,
+    "omitted_target_conditions": [
+      "Only the fixed two-packet comparison, not a high-ending carrier.",
+      "Row of two packets is 12/8.",
+      "The observed four-step continuation falls below the proposed minimum.",
+      "No original high arrival or 485/306 alignment is supplied."
+    ],
+    "rank_map": {
+      "0": 2,
+      "1": 4,
+      "2": 5,
+      "4": 6,
+      "5": 7,
+      "6": 8,
+      "7": 1,
+      "8": 3
+    },
+    "row_alignment_delta": {
+      "decimal_for_orientation": 0.9999457235767777,
+      "denominator": 596409971,
+      "numerator": 596377600
+    },
+    "shortcut_steps": 16,
+    "shortcut_word": "1111001111001000",
+    "sorted_odd_sources": [
+      13007,
+      16463,
+      19511,
+      20837,
+      24695,
+      29267,
+      37043,
+      43901,
+      55565
+    ],
+    "threshold": 1048576,
+    "twelve_step_prefix": {
+      "all_states": [
+        13007,
+        19511,
+        29267,
+        43901,
+        65852,
+        32926,
+        16463,
+        24695,
+        37043,
+        55565,
+        83348,
+        41674,
+        20837
+      ],
+      "chronological_odd_sources": [
+        13007,
+        19511,
+        29267,
+        43901,
+        16463,
+        24695,
+        37043,
+        55565
+      ],
+      "endpoint": 20837,
+      "entrance": 13007,
+      "external_low_entry_roots": [],
+      "first_and_last_odd_sources_high": false,
+      "low_ascent_roots": [
+        16463
+      ],
+      "low_internal_breaks": [
+        {
+          "direction": "down",
+          "image_rank_difference": -6,
+          "lower_rank": 5
+        }
+      ],
+      "low_sources": [
+        13007,
+        16463,
+        19511,
+        24695,
+        29267,
+        37043,
+        43901,
+        55565
+      ],
+      "low_valuations": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        3
+      ],
+      "minimum": 13007,
+      "odd_sources": 8,
+      "rank_map": {
+        "0": 2,
+        "1": 3,
+        "2": 4,
+        "3": 5,
+        "4": 6,
+        "5": 7,
+        "6": 1
+      },
+      "row_alignment_delta": {
+        "decimal_for_orientation": 1.000293959361249,
+        "denominator": 221119,
+        "numerator": 221184
+      },
+      "shortcut_steps": 12,
+      "shortcut_word": "111100111100",
+      "sorted_odd_sources": [
+        13007,
+        16463,
+        19511,
+        24695,
+        29267,
+        37043,
+        43901,
+        55565
+      ],
+      "threshold": 1048576
+    }
+  }
+}
