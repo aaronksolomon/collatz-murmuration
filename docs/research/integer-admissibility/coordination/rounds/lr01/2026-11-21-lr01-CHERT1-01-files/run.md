@@ -216,4 +216,21 @@ when its destination is an actually specified good packet entrance?
   in this directory, with a watcher at most10seconds; retain
   reset_attachment.json. No general post-exit continuation or new census.
 
-Outcome: pending.
+Outcome: completed in0.015seconds. All63fixedpairs were checked;10 supplied
+native attachments and none restored the refined scalarcapacity. Strongest:
+12943,19415,29123,43685,65528,32764,16382,8191, followed by the prescribed
+12-step ascent to1062881. The19-step joinedfragment has16odd sources before
+the exit and minimum8191. Its reset logscore is approximately0.000051825807236,
+below the required0.000106585367266. Every comparison is exact rational.
+All candidate dispositions, words, horizons and omitted target conditions
+are retained in reset_attachment.json. This closes only the prescribed
+nine-destination one-reset repair class, not arbitrary one-reset paths.
+No expansion followed the negative outcome. Author/coauthor check; main
+packet proofs have separate independent semantic review as recorded in work.
+
+## Completion receipt
+
+All preregistered computations for this research push completed. No partial
+or lost run remains. The work file records the independent proof revisions,
+the source-floor prior uptake, and the exact next scientific question.
+The published return is frozen; further work belongs in a successor file.
