@@ -79,4 +79,42 @@ next-odd valuation one, and must ascend beyond H before that valuation changes.
   A non-firing upper bound is not an attained path. Any failed coverage or
   arithmetic assertion invalidates only that comparison and is preserved.
 
+Outcome: completed in under one second, Python 3.12, 20 progression heads,
+219 selected values (minimum 8191, maximum 110719). The packing upper bound
+does not exclude: logarithm approximately 0.0010784264 exceeds the target
+0.0007667773. The independent one-record-path/six-outside-source capacity
+does exclude that scoped assumption: logarithm approximately 0.0007402198.
+All comparisons are exact rational comparisons in `capacity.json`; decimals
+are explanatory only. No native target witness was generated.
+
+## Preregistration — complete ascent visits with a fixed truncation
+
+Recorded before execution, 2026-11-21. This is the predeclared refinement of
+the non-firing algebraic packing bound, not a new native search.
+
+- Keep H=2**20, T=2**17, first87 source floor M_B, and 219 remaining slots.
+  Generate every CH1.6-eligible start v<T from its explicit arithmetic
+  progressions. For each, follow only its prescribed affine ascent until its
+  first odd exit w>=H. No general Collatz step after that exit is run.
+- Group options by their exact first exit w. At most one visit from each
+  group can occur on a distinct path. An option with r low sources costs
+  r+1 slots including w, and has upper product
+  ((1+1/v)/(1+1/w))*(1+1/(3*H)). Charge the last factor to its actual exit.
+- Every source outside all selected visits with start below T is >=T.
+  Use A_T for all remaining slots. Thus a rational multiple-choice dynamic
+  program maximizes the product over options/group, total cost<=219,
+  including the untouched floor A_MB**87. Preserve all options, DP optima,
+  and the selected relaxation choices. No joining or attainment is claimed.
+- Fixed constants only. Expected fewer than 1000 starts, 20 affine steps per
+  start, 220 DP states, under 30 seconds and 256 MiB. No parameter sweep,
+  dependency installation, basin/inverse-tree enumeration, or external job.
+- Command: `python -u check_channels.py` in this directory, detached child
+  with a watcher of at most 30 seconds; output `channels.json` and streaming
+  `check_channels.log`. Write generation and DP checkpoints to preserve a
+  failure or partial result. Stop if fixed limits fail.
+- Strict upper product below target yields a candidate conditional descent
+  theorem, pending independent reproduction. Otherwise preserve the complete
+  ascent relaxation and exact remaining joining freedom; do not claim a
+  target survivor or launch an unrestricted follow-up search.
+
 Outcome: pending execution.
