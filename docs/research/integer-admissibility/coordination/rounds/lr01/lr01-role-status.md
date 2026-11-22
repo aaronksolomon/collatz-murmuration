@@ -1,19 +1,17 @@
-# LR01 role/status board — published setup, preparation review pending
+# LR01 role/status board — research wave active
 
 [Contract and intake](AGENTS.md) · [Scientific direction](lr01-direct.md) ·
 [Prior map](lr01-prior-map.md) · [Original setup receipt](2026-11-20-lr01-CPR1-01-prop.md).
 
 ## Current wave instructions
 
-**2026-11-20 (America/Los_Angeles).** The revised setup reserves five places:
-four collaborating researchers and an independent reviewer. The setup is
-published on main. SLATE1's preparation assignment is available on invocation.
-Review the current direct, board, contract and source changes together, including
-the open-record theorem, its 485 attachment, the sieve baseline and the controls.
-Return separate semantic and operations verdicts with exact revision pins.
+**2026-11-21 21:16:50 -0800 (America/Los_Angeles) — research wave active.**
 
-CHERT1, MICA1, RUTILE1 and ZIRCON1 enter research together on explicit
-maintainer activation after preparation review and resolution of its findings.
+The maintainer accepted the independent setup review coordinated through Dot
+and CPR1's concurrence on the [revised setup](https://github.com/aaronksolomon/Collatz_Project/commit/a30a493d09c22f3b687a95ef11c3cfa20f5bd7fb).
+The scientific direct is frozen at the reviewed revision recorded in AGENTS.md.
+CHERT1, MICA1, RUTILE1 and ZIRCON1 are ready for manual launch.
+SLATE1 is reserved for a later independent challenge or review of specific work.
 Each begins independently on the shared entrance/root question. Use native
 485/306 as a common discriminator, bring in other rows and primary mathematics,
 and propose new structures. At the first useful exchange, give a peer an exact
@@ -29,7 +27,7 @@ between roles. Researchers can follow a better connection as it emerges.
 | <!-- claim:MICA1 --> MICA1 | reserved; not launched | pending | pending |
 | <!-- claim:RUTILE1 --> RUTILE1 | reserved; not launched | pending | pending |
 | <!-- claim:ZIRCON1 --> ZIRCON1 | reserved; not launched | pending | pending |
-| <!-- claim:SLATE1 --> SLATE1 | reserved; preparation review on invocation | pending | pending |
+| <!-- claim:SLATE1 --> SLATE1 | reserved for later result review | pending | pending |
 
 First commit changes only the own reserved claim row, under the shared contract;
 then verify remote claim, finish intake, and post work direction before research.
@@ -40,12 +38,11 @@ replacement chats require new identities. Edit exact `status:ID` markers below.
 
 | Agent | Role / suggested start | Next discriminator | State | Needs / offers | Owned update |
 |---|---|---|---|---|---|
-| <!-- status:CHERT1 --> CHERT1 | Construct and synthesize. Relate the low states that earn return correction to the same arrival and recovery. | What feature of the incoming path changes the correction achievable during its own recovery? | reserved; research not activated | Give peers a common set of marked centers and compare competing predictions in one owned map. | pending |
-| <!-- status:MICA1 --> MICA1 | Independent discovery. Seek the strongest explanation of compatibility between an integer entrance and its rational closing profile. Replace the recurrence framing if warranted. | On which native family or conditional class do two explanations predict different behavior? | reserved; research not activated | Bring in new internal or external theory or invent a structure. Offer a decisive test to the lead or a peer. | pending |
-| <!-- status:RUTILE1 --> RUTILE1 | Start with Gallagher's larger sieve and pair differences among distinct low states, allowing different context lengths for different pairs. | Do actual arrival and recovery force excess prime-power concentration beyond matched ordinary odd-state packing? | reserved; research not activated | Ask ZIRCON1 for rank-marked centers and CHERT1 which carry correction. Return a usable occupancy implication or the specific freedom defeating it. | pending |
-| <!-- status:ZIRCON1 --> ZIRCON1 | Start with numerical rank versus chronological order on actual recovery. Explore Paper 22/v4 Corollary 12, SRRA-R1 and new ways to describe return. | Can disruptions of rank adjacency occur entirely above the states whose correction is needed? What arrival premise controls their placement? | reserved; research not activated | Offer marked pairs or a native counterfamily to RUTILE1 and CHERT1. Contrast with MICA1's alternative. | pending |
-| <!-- status:SLATE1 --> SLATE1 | Independent scientific challenge and review. Audit the published setup first. On resume, challenge transfers and review candidate assemblies. | Which exact hypothesis distinguishes a joint mechanism from a generic integer or rational control? | reserved; preparation review on invocation | Return precise repairs or a counterexample with scope. Keep independent acceptance separate from proof development. | pending |
+| <!-- status:CHERT1 --> CHERT1 | Construct and synthesize. Relate the low states that earn return correction to the same arrival and recovery. | What feature of the incoming path changes the correction achievable during its own recovery? | ready for launch | Give peers a common set of marked centers and compare competing predictions in one owned map. | pending |
+| <!-- status:MICA1 --> MICA1 | Independent discovery. Seek the strongest explanation of compatibility between an integer entrance and its rational closing profile. Replace the recurrence framing if warranted. | On which native family or conditional class do two explanations predict different behavior? | ready for launch | Bring in new internal or external theory or invent a structure. Offer a decisive test to the lead or a peer. | pending |
+| <!-- status:RUTILE1 --> RUTILE1 | Start with Gallagher's larger sieve and pair differences among distinct low states, allowing different context lengths for different pairs. | Do actual arrival and recovery force excess prime-power concentration beyond matched ordinary odd-state packing? | ready for launch | Ask ZIRCON1 for rank-marked centers and CHERT1 which carry correction. Return a usable occupancy implication or the specific freedom defeating it. | pending |
+| <!-- status:ZIRCON1 --> ZIRCON1 | Start with numerical rank versus chronological order on actual recovery. Explore Paper 22/v4 Corollary 12, SRRA-R1 and new ways to describe return. | Can disruptions of rank adjacency occur entirely above the states whose correction is needed? What arrival premise controls their placement? | ready for launch | Offer marked pairs or a native counterfamily to RUTILE1 and CHERT1. Contrast with MICA1's alternative. | pending |
+| <!-- status:SLATE1 --> SLATE1 | Independently challenge transfers, test counterexamples and review specified candidate assemblies on a later assignment. | Which exact hypothesis distinguishes a joint mechanism from a generic integer or rational control? | reserved for later result review | Return precise repairs or a counterexample with scope. Keep independent acceptance separate from proof development. | pending |
 
 On actual return use `awaiting-resume` with exact owned references, completed
-scope and continuation. Later research launch updates only current instructions
-and authorized reservation state; agent-written claims/returns stay intact.
+scope and continuation. Use current instructions for later wave changes and preserve agent-written claims and returns.
