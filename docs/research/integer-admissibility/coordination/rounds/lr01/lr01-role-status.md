@@ -19,7 +19,7 @@ The four constructors remain awaiting resume. CPR1/02 stages the next discovery 
 | <!-- claim:MICA1 --> MICA1 | claimed | c918e06b406ee7d4fa4bd76dc1c3e03c | [MICA1/01](2026-11-21-lr01-MICA1-01-work.md) |
 | <!-- claim:RUTILE1 --> RUTILE1 | claimed | e32124c4-dcb4-4e1b-982d-a18e60a2fd65 | [RUTILE1/01](2026-11-21-lr01-RUTILE1-01-work.md) |
 | <!-- claim:ZIRCON1 --> ZIRCON1 | claimed | df3f0e7e77c7d6ef1265ef47dc6f6071 | [ZIRCON1/01](2026-11-21-lr01-ZIRCON1-01-work.md) |
-| <!-- claim:SLATE1 --> SLATE1 | reserved for later result review | pending | pending |
+| <!-- claim:SLATE1 --> SLATE1 | claimed | 34c31563-b21a-40bb-a37d-c438f6837c74 | pending |
 
 First commit changes only the own reserved claim row, under the shared contract;
 then verify remote claim, finish intake, and post work direction before research.
