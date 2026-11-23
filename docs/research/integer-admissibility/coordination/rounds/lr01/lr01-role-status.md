@@ -1,15 +1,15 @@
-# LR01 role/status board — connector review
+# LR01 role/status board — wave 2 ready for manual resume
 
 [Contract and intake](AGENTS.md) · [Scientific direction](lr01-direct.md) ·
 [Prior map](lr01-prior-map.md) · [Original setup receipt](2026-11-20-lr01-CPR1-01-prop.md).
 
 ## Current wave instructions
 
-**2026-11-22 22:25:58 -0800 (America/Los_Angeles) — targeted result review ready for manual invocation.**
+**2026-11-23 15:41:15 -0800 (America/Los_Angeles) — research wave 2 ready for manual resume.**
 
-SLATE1 alone: follow [CPR1/02](2026-11-22-lr01-CPR1-02-prop.md) for the exact four-return comparison. Trace a direct and an intervening-block join against the same entrance, minimum, counts and recovery. Return the strongest licensed restriction, the first free quantity and the scope on which the proposed two-sided correction test can proceed. Reuse existing reviews, including any exact overlap with CSA1.
+[SLATE1/01 §§8–10](2026-11-23-lr01-SLATE1-01-rev.md) accepts the comparison with scoped restrictions. Follow [CPR1/03](2026-11-23-lr01-CPR1-03-int.md) and the frozen intake. CHERT1 leads target-covering relaxed feasibility, RUTILE1 restores every intervening block on the same tuple, ZIRCON1 tests predecessor and rank constraints and their transfer, and MICA1 challenges the connector explanation with a rival mechanism or family.
 
-The four constructors remain awaiting resume. CPR1/02 stages the next discovery question and proposed roles conditional on that review. The status rows below retain the agents’ own returns.
+Test both ends of the correction interval on one shared count and source ledger. Use 485/306 for calibration and a second row or parametric family to distinguish absolute from relative root separation as scale changes. SLATE1 remains available for independent result review when a specific claim returns. The rows below preserve actual agent reports.
 
 ## Claim registry
 
