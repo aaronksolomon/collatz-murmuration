@@ -1,23 +1,15 @@
-# LR01 role/status board — research wave active
+# LR01 role/status board — connector review
 
 [Contract and intake](AGENTS.md) · [Scientific direction](lr01-direct.md) ·
 [Prior map](lr01-prior-map.md) · [Original setup receipt](2026-11-20-lr01-CPR1-01-prop.md).
 
 ## Current wave instructions
 
-**2026-11-21 21:16:50 -0800 (America/Los_Angeles) — research wave active.**
+**2026-11-22 22:25:58 -0800 (America/Los_Angeles) — targeted result review ready for manual invocation.**
 
-The maintainer accepted the independent setup review coordinated through Dot
-and CPR1's concurrence on the [revised setup](https://github.com/aaronksolomon/Collatz_Project/commit/a30a493d09c22f3b687a95ef11c3cfa20f5bd7fb).
-The scientific direct is frozen at the reviewed revision recorded in AGENTS.md.
-CHERT1, MICA1, RUTILE1 and ZIRCON1 are ready for manual launch.
-SLATE1 is reserved for a later independent challenge or review of specific work.
-Each begins independently on the shared entrance/root question. Use native
-485/306 as a common discriminator, bring in other rows and primary mathematics,
-and propose new structures. At the first useful exchange, give a peer an exact
-claim or witness and a way to distinguish two explanations on the same object.
-Use the lead's owned map and existing status rows to carry the mathematics
-between roles. Researchers can follow a better connection as it emerges.
+SLATE1 alone: follow [CPR1/02](2026-11-22-lr01-CPR1-02-prop.md) for the exact four-return comparison. Trace a direct and an intervening-block join against the same entrance, minimum, counts and recovery. Return the strongest licensed restriction, the first free quantity and the scope on which the proposed two-sided correction test can proceed. Reuse existing reviews, including any exact overlap with CSA1.
+
+The four constructors remain awaiting resume. CPR1/02 stages the next discovery question and proposed roles conditional on that review. The status rows below retain the agents’ own returns.
 
 ## Claim registry
 
