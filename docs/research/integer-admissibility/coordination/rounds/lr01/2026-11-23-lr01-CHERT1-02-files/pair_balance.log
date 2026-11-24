@@ -1,0 +1,17 @@
+roots=4096, pairs=81, collisions=0
+roots=8192, pairs=748, collisions=0
+roots=12288, pairs=2260, collisions=0
+roots=16384, pairs=4928, collisions=0
+roots=20480, pairs=8499, collisions=0
+roots=24576, pairs=13080, collisions=0
+roots=28672, pairs=18880, collisions=0
+roots=32768, pairs=25623, collisions=0
+roots=36864, pairs=33004, collisions=0
+roots=40960, pairs=42165, collisions=0
+roots=45056, pairs=52117, collisions=0
+roots=49152, pairs=62920, collisions=1
+roots=53248, pairs=75025, collisions=1
+roots=57344, pairs=88063, collisions=1
+roots=61440, pairs=102260, collisions=1
+roots=65536, pairs=117347, collisions=1
+status=completed, pairs=117347, collisions=1
