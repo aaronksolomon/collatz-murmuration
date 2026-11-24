@@ -104,3 +104,25 @@ analytically in the work; finite fixtures are checks of that statement.
 
 
 
+## 3. Final artifact identities
+
+No further research population was executed for the analytic Z5/Z6
+arguments. Final retained code/evidence SHA-256 values:
+
+- `verify_uniform_reset.py`:
+  `296e61e5f63534dce8ea51457ba798c672250d81d29ff130d0491935a7761c86`.
+- `uniform_reset_capacity.json`:
+  `54865beb531ab923a0cb13176b29c178596f43d55e94a7d242930ced6160e1a1`.
+- `verify_extensions.py`:
+  `7e089ae8391fe4699167a98c8e079b3be0525a71cfefeb96991b75997138380c`.
+- `extensions.json`:
+  `8709dda13ca9c1750c61568511dae19ad47bb8e4f5b96bd2592a1bdebe728876`.
+
+The extension checker was rerun within its original fixed domain after
+replacing one height comparison by its exact integer cross-product.
+All outcomes were unchanged; the hashes above identify the final
+strictly exact comparison implementation and its output.
+
+
+
+
