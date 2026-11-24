@@ -1,0 +1,24 @@
+a=1, d=1, roots=10923, pairs=71022
+a=1, d=2, roots=5462, pairs=16523
+a=1, d=3, roots=2731, pairs=3513
+a=1, d=4, roots=1365, pairs=585
+a=1, d=5, roots=682, pairs=81
+a=2, d=1, roots=5461, pairs=16516
+a=2, d=2, roots=2731, pairs=3513
+a=2, d=3, roots=1365, pairs=585
+a=2, d=4, roots=683, pairs=82
+a=3, d=1, roots=2731, pairs=3513
+a=3, d=2, roots=1366, pairs=586
+a=3, d=3, roots=682, pairs=81
+a=4, d=1, roots=1365, pairs=585
+a=4, d=2, roots=683, pairs=81
+a=5, d=1, roots=683, pairs=81
+placement 19145->92555: 0 retained
+placement 92555->19145: 1 retained
+placement 19153->92443: 1 retained
+placement 92443->19153: 0 retained
+future 19145: steps=80, first2=True, partner_hits=0
+future 19153: steps=99, first2=True, partner_hits=0
+future 92443: steps=133, first2=True, partner_hits=0
+future 92555: steps=87, first2=True, partner_hits=0
+completed: pairs=117347, losses=117346, collisions=1, native_steps=399
