@@ -1,0 +1,169 @@
+{
+  "gap_checks": {
+    "upper_below_c": true,
+    "exact_determinant_identity": true,
+    "whole_row_breaks_count_uniqueness": true,
+    "first_contracting_coefficient": true,
+    "second_contracting_coefficient": true,
+    "mixed_shared_clock_contradiction": true
+  },
+  "theta": {
+    "numerator": "99793888233710926097676673961542382339552034110870991187709058567130998942396826836880350287497238272034603157195937657211050782186192219658614729",
+    "denominator": "99895953610111751404211111353381321783955140565279076827493022708011895642232499843849795298031743077114461795885011932654335221737225129801285632"
+  },
+  "c": {
+    "numerator": "19383245667680019896796723",
+    "denominator": "19342813113834066795298816"
+  },
+  "lower": {
+    "numerator": "133160583021348726770103336007228782563805818602236073890062708897055561956364775456143245393864155834459329514950324485058018815799289203020823875",
+    "denominator": "133058517644947901463568898615389843119402712147827988250278744756174665256529102449173800383329651029379470876261250209614734376248256292878152972"
+  },
+  "upper": {
+    "numerator": "399685879816847830923378882805364226580223668715524392949756054972928479268765672382368626202661477113537705822229122006060625326499933429347813431",
+    "denominator": "399175552934843704390706695846169529358208136443483964750836234268523995769587307347521401149988953088138412628783750628844203128744768878634458916"
+  },
+  "second_row_native_fixtures": [
+    {
+      "k": 0,
+      "states": [
+        108,
+        54,
+        27,
+        41,
+        62,
+        31,
+        47,
+        71,
+        107
+      ],
+      "word": "00110111",
+      "steps": 8,
+      "odd_sources": 5,
+      "correction": {
+        "numerator": "6848",
+        "denominator": "6561"
+      },
+      "relative_gap": {
+        "numerator": "64",
+        "denominator": "351"
+      },
+      "absolute_gap": {
+        "numerator": "256",
+        "denominator": "13"
+      },
+      "quarter_aligned": true
+    },
+    {
+      "k": 1,
+      "states": [
+        364,
+        182,
+        91,
+        137,
+        206,
+        103,
+        155,
+        233,
+        350
+      ],
+      "word": "00110111",
+      "steps": 8,
+      "odd_sources": 5,
+      "correction": {
+        "numerator": "3200",
+        "denominator": "3159"
+      },
+      "relative_gap": {
+        "numerator": "128",
+        "denominator": "169"
+      },
+      "absolute_gap": {
+        "numerator": "3584",
+        "denominator": "13"
+      },
+      "quarter_aligned": false
+    },
+    {
+      "k": 2,
+      "states": [
+        620,
+        310,
+        155,
+        233,
+        350,
+        175,
+        263,
+        395,
+        593
+      ],
+      "word": "00110111",
+      "steps": 8,
+      "odd_sources": 5,
+      "correction": {
+        "numerator": "37952",
+        "denominator": "37665"
+      },
+      "relative_gap": {
+        "numerator": "1728",
+        "denominator": "2015"
+      },
+      "absolute_gap": {
+        "numerator": "6912",
+        "denominator": "13"
+      },
+      "quarter_aligned": false
+    }
+  ],
+  "small_control_counts": {
+    "incoming": [
+      {
+        "steps": 2,
+        "odd_sources": 0,
+        "correction": {
+          "numerator": "1",
+          "denominator": "1"
+        }
+      }
+    ],
+    "outgoing": [
+      {
+        "steps": 3,
+        "odd_sources": 3,
+        "correction": {
+          "numerator": "856",
+          "denominator": "837"
+        }
+      }
+    ]
+  },
+  "unmarked_thirteen_source_block": [
+    {
+      "steps": 14,
+      "odd_sources": 13,
+      "correction": {
+        "numerator": "13060685824",
+        "denominator": "13059099693"
+      }
+    }
+  ],
+  "formal_strip_sharpness_not_a_native_cycle": [
+    {
+      "steps": 0,
+      "odd_sources": 0,
+      "correction": {
+        "numerator": "1",
+        "denominator": "1"
+      }
+    },
+    {
+      "steps": 485,
+      "odd_sources": 306,
+      "correction": {
+        "numerator": "99895953610111751404211111353381321783955140565279076827493022708011895642232499843849795298031743077114461795885011932654335221737225129801285632",
+        "denominator": "99793888233710926097676673961542382339552034110870991187709058567130998942396826836880350287497238272034603157195937657211050782186192219658614729"
+      }
+    }
+  ],
+  "scope": "Fixed certificates only; no native witnesses claimed for I4 or I5."
+}
