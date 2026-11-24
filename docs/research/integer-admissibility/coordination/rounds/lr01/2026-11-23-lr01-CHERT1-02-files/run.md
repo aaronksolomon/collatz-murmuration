@@ -65,3 +65,114 @@ domain, with `U < 3**53/2**84` certified by a positive exact integer
 difference in `arithmetic.json`. No parameter or candidate was added.
 The final script and JSON supersede the initial local checkpoint only by
 adding this comparison; the streaming log preserves both completed passes.
+
+## Preregistration — two displaced marked packets
+
+Recorded before execution. New bounded arithmetic discriminator: can two
+different short-packet entrance replacements have reciprocal correction
+effects, when every other native piece and the final endpoint agree with
+the admitted full word? This is a specified finite algebraic population,
+not an orbit census or an incoming-path search.
+
+- Premises: CH2.27–34's clock comparison and full-word admission. Both true
+  and assigned source values lie in `[B,B*(1+beta))`, with
+  `beta=782/781**2`. Nonzero marked displacements have length `N=a+d<=6`
+  and are multiples of `2**(N+1)`. Different original source positions
+  have disjoint expanded clock intervals because `1+beta<751/750<c`.
+- Population: enumerate positive odd `low<T=2**17`, `low%3 != 0`;
+  set `a=v2(low+1)`, odd `q=(low+1)//2**a`,
+  `p=2*3**(a-1)*q-1<H=2**20`,
+  `d=v2(3**a*q-1)>=1`, `N=a+d<=6`.
+  For every positive multiple `delta` of `2**(N+1)` with
+  `delta*781**2 < 782*low`, take `high=low+delta` and require
+  `high%3 != 0`. Do not impose `high<T` or the peak cap on high:
+  only one member need be the assigned marked root. Both must have the
+  same exact a,d, verified directly from the formulas.
+- Exact discriminator: let `D_a=3**a-2**a`. Reduce the rational loss
+  `1-C(P;high)/C(P;low) = D_a*delta /
+  (high*(3**a*low+D_a))` to a coprime integer numerator/denominator.
+  Group equal losses. Report every distinct colliding pair, whether their
+  closed entrance intervals are disjoint, and all native packet data.
+  Identical pairs are generated once. Never replace exact ratios by logs.
+- Coverage: any two displaced marked packets with all other pieces and
+  the final suffix anchored must have opposite signs and equal canonical
+  losses. Their intervals must be disjoint. Absence of such collisions
+  would exclude only that two-packet compensation class; it would not
+  exclude displaced connectors, three or more packet changes, or targets.
+- Limits: at most65536 odd roots,1500000 replacement pairs, and10000
+  collision records; Python standard library, under20 seconds and256MiB.
+  Abort and preserve partial data if a ceiling is reached. No parameter
+  expansion, general orbit step, sampling, installation or external job.
+- Command: `python -u check_pair_balance.py` in this directory, detached
+  child with parent watcher20seconds. Persist `pair_balance.json` and
+  progress to `pair_balance.log` at each4096-root chunk. Record candidate
+  counts, per-(a,d) counts, a deterministic stream digest, every collision
+  witness, elapsed time and complete/partial status. Exact code and output
+  will be published; no theorem relies on an unavailable raw list.
+- Routing: no disjoint collision yields a candidate finite exclusion for
+  independent review. A disjoint collision preserves the exact two packet
+  replacements for a same-word/time/connector compatibility check; it is
+  not a full relaxed tuple. Failure or a resource ceiling leaves this
+  finite obligation unresolved and does not authorize a larger search.
+
+### Outcome and the single surviving collision
+
+Completed in0.815seconds under Python3.12.14, about50MiB maximum RSS:
+65536 odd roots inspected,117347 replacement pairs,117346 distinct losses.
+There is exactly one distinct collision, with disjoint entrance intervals:
+`19145 -> 19153` for packet10 and `92443 -> 92555` for packet110.
+Both losses equal `2/275017927`. All four exact native packet records are
+in `pair_balance.json`. Thus scalar pair-ratio injectivity is FALSE. These
+independent packets do not yet share a feasible word or original clock.
+
+### Preregistered witness placement check
+
+Before execution, check only that collision on the inherited count/clock
+interface. The actual root pairs for opposite replacements are exactly
+`(19145,92555)` and `(19153,92443)`, in either chronological order.
+For each of those four ordered pairs (v,z), inspect exact integers
+`1<=N<=240`, `1<=R<=min(N,146)` satisfying
+`1 <= 2**N*z/(3**R*v) <= U` with the original485/306 U.
+These are necessary segment coefficients on the same original target;
+240 is the deliberately weaker complete future cap and does not charge
+another future. Preserve every retained pair and the exact ratios.
+
+If no pair survives, stop at coefficient admission: do not execute any
+trajectory. If at least one survives, follow only the four named roots to
+their first2, capped at240shortcutsteps each, preserving full words/states
+and whether a partnered root appears with its required counts. This is at
+most960steps on the single collision witness, not a basin expansion.
+Every root is below M_A and above3^6, so the inherited finite premise covers
+that stopping horizon. A trajectory failing to reach2 within the cap is a
+failed premise check, not permission to extend it.
+
+Command: `python -u check_pair_placement.py`, detached child with watcher
+10seconds; standard library,128MiB, at most4*240*146 coefficient cases and
+960conditional native steps. Stream progress to `pair_placement.log` and
+persist `pair_placement.json` after each ordered pair / completed future.
+If the witness is removed, attribute the first failure to the retained
+count/clock or deterministic connector prior; it proves no extra scalar
+penalty. If it survives, retain the exact missing original entrance,
+outside pieces, minimum and full ledger rather than declaring attainment.
+
+The witness placement check completed in under0.1seconds. Two ordered
+pairs have no coefficient admission. The other two require(221,138) or
+(180,115), while their deterministic starting-root futures reach2 after
+87 or99steps. All four full futures were retained (80,99,133,87steps;
+399steps total), and none contains its partner. Thus the unique scalar
+collision cannot be placed in one native target word. The221-step case
+already fails the sharper219-step observed clock; its full future confirms
+the same disposition on the deliberately weaker240-step test.
+
+### Independent reproduction allowance
+
+For independent evidence review, rerun this same finite population once
+using the15 native residue classes for(a,d), a+d<=6, rather than the
+author's direct odd-root generator. Use the identical strict bound
+`delta*609961<782*low`, exact rational loss, three-unit tests and collision
+coverage. Reproduce the four fixed futures independently. No new values,
+rows, seeds or horizons are included. Limits remain20seconds,256MiB and
+960native steps. Preserve the independent code and compact output as
+`verify_pairs.py` and `verify_pairs.json`, with a streaming log if useful.
+Agreement checks the finite obligation; it does not promote the result or
+replace semantic review of its reduction from the relaxation.
