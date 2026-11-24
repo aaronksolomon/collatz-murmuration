@@ -1,15 +1,13 @@
-# LR01 role/status board — wave 2 ready for manual resume
+# LR01 role/status board — wave 2 returned, independent review ready
 
 [Contract and intake](AGENTS.md) · [Scientific direction](lr01-direct.md) ·
 [Prior map](lr01-prior-map.md) · [Original setup receipt](2026-11-20-lr01-CPR1-01-prop.md).
 
 ## Current wave instructions
 
-**2026-11-23 15:41:15 -0800 (America/Los_Angeles) — research wave 2 ready for manual resume.**
+**2026-11-23 17:37:19 -0800 (America/Los_Angeles) — manual resume of SLATE1 only.**
 
-[SLATE1/01 §§8–10](2026-11-23-lr01-SLATE1-01-rev.md) accepts the comparison with scoped restrictions. Follow [CPR1/03](2026-11-23-lr01-CPR1-03-int.md) and the frozen intake. CHERT1 leads target-covering relaxed feasibility, RUTILE1 restores every intervening block on the same tuple, ZIRCON1 tests predecessor and rank constraints and their transfer, and MICA1 challenges the connector explanation with a rival mechanism or family.
-
-Test both ends of the correction interval on one shared count and source ledger. Use 485/306 for calibration and a second row or parametric family to distinguish absolute from relative root separation as scale changes. SLATE1 remains available for independent result review when a specific claim returns. The rows below preserve actual agent reports.
+All four wave-2 research returns are in. SLATE1 should use the [pinned review assignment](2026-11-23-lr01-CPR1-04-prop.md) and the round intake, retaining the existing claim. Check which endpoint and internal-placement conclusions survive joint use of the four returns. Publish claim-level verdicts and the strongest supported joint statement in an owned SLATE1/02 review. The four researchers remain paused pending that review.
 
 ## Claim registry
 
