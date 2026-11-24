@@ -91,3 +91,50 @@ A noncoauthor analytic auditor read the source and exact saved evidence and
 confirmed the first-marked-root coverage and exit-group exclusion logic.
 Its assembled-text review and any further scope clarifications belong in the
 owning work note; no independent numerical rerun is represented here.
+
+## Preregistration 2 — high continuations of the existing nine exit groups
+
+Recorded2026-11-23, America/Los_Angeles, after the first fixed-root check and
+before this second code run. This is a different articulated mechanism on
+CHERT1's already complete nine-group profitable certificate, not an enlarged
+first-marked-root panel or a carrier/basin census.
+
+**Question.** CH1.23 maximizes nine distinct exit groups independently. Does
+their deterministic continuation above T make some groups mutually exclusive
+on one actual original path? Analytic prototype: exits1062881 and1417175
+merge at597871 through odd states above T. Every good packet begins below T,
+so two visits whose exits share the same next odd return below T cannot both
+occur on one eventually-to-two trajectory. If no odd return below T occurs
+before first2, use a terminal class; two terminal visits likewise cannot
+coexist. This uses the completed future for distinctness, not for additional
+original correction factors.
+
+**Fixed population.** Exactly the nine existing representatives
+(8191,12),(20479,10),(24575,10),(26623,10),(29695,9),(32767,9),
+(33791,9),(35839,9),(41983,8), where the second coordinate is the number
+of low-source ascent steps to the existing first high exit. Start at each
+representative, verify that exit, then stop at the first subsequent odd
+state<T or first2. Maximum240 native steps from each representative,
+maximum2160 steps total; no new roots, inverse tree or parameter search.
+The later starts of each exit group share this same continuation, so the
+old within-group maximum remains the relevant upper score.
+
+**Discriminator.** Group the nine positive S_g maxima by that first return
+or terminal class. Replace the old product of nine S_g by the product over
+classes of max(1,max S_g in the class). Retain the same first87/next73
+source floors, A_T baseline, ALL signed marked-packet scores and original
+correction interval. Check the resulting envelope and exact required packet
+deficit. Prove disjoint-visit coverage before calling this a global bound.
+
+If there is a merger, preserve the complete integer trajectories and exact
+strict reduction; it is an upper relaxation, not an attained joined path or
+a target exclusion. If all returns differ, preserve that failure of this
+particular relation rather than expanding the population. Either branch
+retains the first actual discarded transition as a test for the lead's tuple.
+
+**Limits/evidence.** Standard-library Python, exact Fraction products,
+30seconds maximum, flushed per-exit JSON checkpoints. No external jobs or
+installations. Command from this directory: `timeout 30s python -u
+check_escape_returns.py`. Outputs: check_escape_returns.py and
+escape-returns.json. No extra high-successor factor is charged globally:
+the last escape's next odd source may lie after the original endpoint.
