@@ -1,0 +1,401 @@
+{
+  "status": "complete",
+  "counts": {
+    "repairs": 582,
+    "phases": 9924,
+    "entrances": 19848,
+    "steps": 345958,
+    "coalescent": 0,
+    "local_bound_below_one": 18282,
+    "quarter_aligned": 4
+  },
+  "by_k": [
+    {
+      "k": 2,
+      "repairs": 0,
+      "phases": 0,
+      "entrances": 0,
+      "steps": 0,
+      "coalescent": 0,
+      "local_bound_below_one": 0,
+      "quarter_aligned": 0
+    },
+    {
+      "k": 3,
+      "repairs": 6,
+      "phases": 36,
+      "entrances": 72,
+      "steps": 432,
+      "coalescent": 0,
+      "local_bound_below_one": 54,
+      "quarter_aligned": 0
+    },
+    {
+      "k": 4,
+      "repairs": 12,
+      "phases": 96,
+      "entrances": 192,
+      "steps": 1536,
+      "coalescent": 0,
+      "local_bound_below_one": 0,
+      "quarter_aligned": 4
+    },
+    {
+      "k": 5,
+      "repairs": 0,
+      "phases": 0,
+      "entrances": 0,
+      "steps": 0,
+      "coalescent": 0,
+      "local_bound_below_one": 0,
+      "quarter_aligned": 0
+    },
+    {
+      "k": 6,
+      "repairs": 60,
+      "phases": 720,
+      "entrances": 1440,
+      "steps": 17280,
+      "coalescent": 0,
+      "local_bound_below_one": 1200,
+      "quarter_aligned": 0
+    },
+    {
+      "k": 7,
+      "repairs": 0,
+      "phases": 0,
+      "entrances": 0,
+      "steps": 0,
+      "coalescent": 0,
+      "local_bound_below_one": 0,
+      "quarter_aligned": 0
+    },
+    {
+      "k": 8,
+      "repairs": 0,
+      "phases": 0,
+      "entrances": 0,
+      "steps": 0,
+      "coalescent": 0,
+      "local_bound_below_one": 0,
+      "quarter_aligned": 0
+    },
+    {
+      "k": 9,
+      "repairs": 504,
+      "phases": 9072,
+      "entrances": 18144,
+      "steps": 326592,
+      "coalescent": 0,
+      "local_bound_below_one": 17028,
+      "quarter_aligned": 0
+    }
+  ],
+  "controls": [
+    {
+      "label": "reviewed one-bit aligned repair",
+      "word": "00110111",
+      "x": 108,
+      "y": 107,
+      "states": [
+        108,
+        54,
+        27,
+        41,
+        62,
+        31,
+        47,
+        71,
+        107
+      ],
+      "n": 8,
+      "u": 5,
+      "theta": [
+        243,
+        256
+      ],
+      "root": [
+        1148,
+        13
+      ],
+      "gap": [
+        64,
+        351
+      ],
+      "above_two": true,
+      "distinct": true,
+      "half_hamming": 1
+    },
+    {
+      "label": "unmodified square",
+      "word": "00110011",
+      "x": 76,
+      "y": 26,
+      "states": [
+        76,
+        38,
+        19,
+        29,
+        44,
+        22,
+        11,
+        17,
+        26
+      ],
+      "n": 8,
+      "u": 4,
+      "theta": [
+        81,
+        256
+      ],
+      "root": [
+        20,
+        7
+      ],
+      "gap": [
+        128,
+        133
+      ],
+      "above_two": true,
+      "distinct": true,
+      "half_hamming": 0
+    },
+    {
+      "label": "reviewed containing-word control",
+      "word": "10111110101101110111101001110110111111001111000101010001001110",
+      "x": 41,
+      "y": 40,
+      "states": [
+        41,
+        62,
+        31,
+        47,
+        71,
+        107,
+        161,
+        242,
+        121,
+        182,
+        91,
+        137,
+        206,
+        103,
+        155,
+        233,
+        350,
+        175,
+        263,
+        395,
+        593,
+        890,
+        445,
+        668,
+        334,
+        167,
+        251,
+        377,
+        566,
+        283,
+        425,
+        638,
+        319,
+        479,
+        719,
+        1079,
+        1619,
+        2429,
+        3644,
+        1822,
+        911,
+        1367,
+        2051,
+        3077,
+        4616,
+        2308,
+        1154,
+        577,
+        866,
+        433,
+        650,
+        325,
+        488,
+        244,
+        122,
+        61,
+        92,
+        46,
+        23,
+        35,
+        53,
+        80,
+        40
+      ],
+      "n": 62,
+      "u": 39,
+      "theta": [
+        4052555153018976267,
+        4611686018427387904
+      ],
+      "root": [
+        18312679463317489213,
+        559130865408411637
+      ],
+      "gap": [
+        4611686018427387904,
+        22924365481744877117
+      ],
+      "above_two": true,
+      "distinct": true,
+      "half_hamming": 17
+    },
+    {
+      "label": "periodic detuning-sector control r=2",
+      "word": "00010101",
+      "x": 8,
+      "y": 2,
+      "states": [
+        8,
+        4,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "n": 8,
+      "u": 3,
+      "theta": [
+        27,
+        256
+      ],
+      "root": [
+        296,
+        229
+      ],
+      "gap": [
+        192,
+        229
+      ],
+      "above_two": false,
+      "distinct": false,
+      "half_hamming": 1
+    },
+    {
+      "label": "periodic detuning-sector control r=3",
+      "word": "000101010101",
+      "x": 8,
+      "y": 2,
+      "states": [
+        8,
+        4,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "n": 12,
+      "u": 5,
+      "theta": [
+        243,
+        4096
+      ],
+      "root": [
+        6248,
+        3853
+      ],
+      "gap": [
+        3072,
+        3853
+      ],
+      "above_two": false,
+      "distinct": false,
+      "half_hamming": 1
+    },
+    {
+      "label": "periodic detuning-sector control r=5",
+      "word": "00010101010101010101",
+      "x": 8,
+      "y": 2,
+      "states": [
+        8,
+        4,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "n": 20,
+      "u": 9,
+      "theta": [
+        19683,
+        1048576
+      ],
+      "root": [
+        1939688,
+        1028893
+      ],
+      "gap": [
+        786432,
+        1028893
+      ],
+      "above_two": false,
+      "distinct": false,
+      "half_hamming": 1
+    }
+  ],
+  "smallest_gap": {
+    "word": "00110111",
+    "x": 108,
+    "y": 107,
+    "states": [
+      108,
+      54,
+      27,
+      41,
+      62,
+      31,
+      47,
+      71,
+      107
+    ],
+    "phase": 0,
+    "n": 8,
+    "u": 5,
+    "root": [
+      1148,
+      13
+    ],
+    "gap": [
+      64,
+      351
+    ]
+  },
+  "elapsed_seconds": 0.8312270999995235,
+  "maximum_rss_kib": 10368,
+  "stream_sha256": "f83579f59be90e15f5b6a2dc49aa22ff1f72e1fb17fbbf32c1a6eb482b0369ae",
+  "python": "3.12.14"
+}
