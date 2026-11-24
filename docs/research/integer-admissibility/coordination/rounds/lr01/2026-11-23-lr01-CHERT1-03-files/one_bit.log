@@ -1,0 +1,9 @@
+{"k": 2, "counts": {"repairs": 0, "phases": 0, "entrances": 0, "steps": 0, "coalescent": 0, "local_bound_below_one": 0, "quarter_aligned": 0}, "elapsed": 0.0010047510004369542}
+{"k": 3, "counts": {"repairs": 6, "phases": 36, "entrances": 72, "steps": 432, "coalescent": 0, "local_bound_below_one": 54, "quarter_aligned": 0}, "elapsed": 0.003515635000439943}
+{"k": 4, "counts": {"repairs": 18, "phases": 132, "entrances": 264, "steps": 1968, "coalescent": 0, "local_bound_below_one": 54, "quarter_aligned": 4}, "elapsed": 0.014869558999635046}
+{"k": 5, "counts": {"repairs": 18, "phases": 132, "entrances": 264, "steps": 1968, "coalescent": 0, "local_bound_below_one": 54, "quarter_aligned": 4}, "elapsed": 0.015485030999116134}
+{"k": 6, "counts": {"repairs": 78, "phases": 852, "entrances": 1704, "steps": 19248, "coalescent": 0, "local_bound_below_one": 1254, "quarter_aligned": 4}, "elapsed": 0.07112695799878566}
+{"k": 7, "counts": {"repairs": 78, "phases": 852, "entrances": 1704, "steps": 19248, "coalescent": 0, "local_bound_below_one": 1254, "quarter_aligned": 4}, "elapsed": 0.07152703300016583}
+{"k": 8, "counts": {"repairs": 78, "phases": 852, "entrances": 1704, "steps": 19248, "coalescent": 0, "local_bound_below_one": 1254, "quarter_aligned": 4}, "elapsed": 0.0719434700004058}
+{"k": 9, "counts": {"repairs": 582, "phases": 9924, "entrances": 19848, "steps": 345840, "coalescent": 0, "local_bound_below_one": 18282, "quarter_aligned": 4}, "elapsed": 0.8310223480002605}
+{"status": "complete", "counts": {"repairs": 582, "phases": 9924, "entrances": 19848, "steps": 345958, "coalescent": 0, "local_bound_below_one": 18282, "quarter_aligned": 4}, "elapsed": 0.8312270999995235, "rss_kib": 10368}
