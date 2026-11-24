@@ -138,3 +138,61 @@ installations. Command from this directory: `timeout 30s python -u
 check_escape_returns.py`. Outputs: check_escape_returns.py and
 escape-returns.json. No extra high-successor factor is charged globally:
 the last escape's next odd source may lie after the original endpoint.
+
+## Completed run2 — 2026-11-23, America/Los_Angeles
+
+Preregistration was read back from main at commit
+`c77184b4300320f3230d1928adbc71ced8f87b84` before execution. The stated
+command completed once, exit0, approximately0.016seconds. Exactly279 native
+steps were taken across the nine fixed representatives. All returns were
+ordinary low odd returns; eight classes remain. Only the groups with roots
+8191 and24575 share a return, namely37877, and8191 has the larger score.
+Thus Uret=Ustar/S24575. The exact rational certificate proves the signed
+marked-score consumer greater than77/500 of logC. This is a stricter upper
+envelope, with no assertion that either envelope is attained.
+
+SHA-256 receipts:
+
+- check_escape_returns.py: `d4b69de1fec12418a9c36243fda23114e6bbb6540853161e5ed8fc0016d0bdc9`.
+- escape-returns.json: `e7cdad980b982ae96ab9822a7e8d1c75c90116f98d0a67df4f79b9cae6e61e6f`.
+
+Independent analytic and code/evidence readers accepted the return-class
+coverage and exact mass certificate. Neither performed or claimed a numerical
+rerun. The general terminal convention and destination/source distinction
+are recorded in work§8.
+
+## Preregistration3 — mandatory return resets and existing high-reset capacity
+
+The same eight verified low-return values have complete marked reset peaks
+at most499121, below H0=(2H−1)/3. If a profitable escape has any later
+original source<T, its first return occurs before that source and its
+complete marked reset must be observed before the final high source.
+Therefore, under the contrary hypothesis that ALL marked resets exceedH0,
+at most ONE profitable escape packet can occur. This argument allows
+arbitrary unprofitable escapes and mixed high reset valuations.
+
+**One fixed discriminator.** Compare
+`B * max_g(S_g) * product_q(P_q)` with the exact target lower boundL,
+where B=A_MB^87 A_MA^73 A_T^146, the nineS_g are the existing maxima,
+and P_q are ZIRCON1/02's existing per-valuation high-reset capacities.
+If belowL, the no-low-marked-reset class is excluded; otherwise retain
+the failed necessary bound and the unpaid constraints. No whole-target
+exclusion or positive low-score theorem follows automatically.
+
+**Fixed input.** ZIRCON1/02 work blob
+`fbb7f36b285ea93c6cbd04b762cf179c1a34e740`, its34-pair profitable cover
+and exact capacity evidence blob`ff75b94c25782ac23c4c6da9d77d775a5c020533`.
+The owned high-reset-input.json records the34pairs, per-valuation factors,
+representatives and source receipt. Recalculate those existing34scores and
+their distinct-reset products; do not regenerate its483-pair population or
+65,536-start check. Coverage remains the explicitly imported Z4.7–9 proof.
+Also calculate the eight already-known return packets' a,p,d,w directly;
+no new native trajectory is selected or followed.
+
+**Limits.** Exact standard-library Fraction arithmetic, at most34 existing
+high-reset options, eight known return roots, one combined product test,
+30seconds maximum, no new root search or model job. Command:
+`timeout 30s python -u check_low_reset_forcing.py`.
+Artifacts: check_low_reset_forcing.py, high-reset-input.json,
+low-reset-forcing.json. Retain exact comparisons and input hashes, and obtain
+independent analytic assembly review before promoting the conditional result.
