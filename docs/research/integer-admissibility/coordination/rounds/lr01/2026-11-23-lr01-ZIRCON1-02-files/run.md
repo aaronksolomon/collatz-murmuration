@@ -38,3 +38,56 @@ population rather than trajectories or an inverse tree.
   reduction, per-valuation representatives and exact comparison values.
 - Status at preregistration: not run. No numerical result claimed.
 
+### Outcome of §1
+
+Executed the registered command under Python 3.12.14; exit 0. Both arithmetic
+generators agreed on 483 pairs; 30 positive pairs were covered by the stated
+34-pair table. Every fixed-valuation product was below $L/\mathcal U_*$.
+The coarser per-valuation rational sums were all below $1/10000$, and the
+exact bridge to $\log L$ passed. The output retains exact rationals and
+all candidates. Source code and output hashes are recorded at publication.
+This proves a finite upper-capacity comparison, not target enumeration or
+native attainment of the dominating pieces.
+
+## 2. Two product complements and changing-row controls — preregistration
+
+**Recorded before execution, 2026-11-23 America/Los_Angeles.**
+
+The command is `python verify_extensions.py` in this matching directory.
+Use standard-library exact integers and fractions, no installations or
+network. The output is `extensions.json`.
+
+1. Read the already generated `uniform_reset_capacity.json`, retain its
+   SHA-256, and compare $\mathcal U_*\prod_{q\ne2}P_q$ and
+   $\mathcal U_*\prod_{q\ne3}P_q$ to $L$. Also retain the corresponding
+   exact signed deficit ratios and the per-$q$ low-reset deficits from
+   Z4.12. This adds two fixed products, with no expanded packet population.
+2. Test the explicitly constructed family with even $h\ge2$, even $e$,
+   $2^{e+h+4}>3^{h+4}$, and $c=13+24t$:
+   $m=c2^{h+1}-1$, $X=(2^e m-1)/3$,
+   $p=2c3^h-1$, $r=(c3^{h+1}-1)/2$,
+   $s=(c3^{h+2}-1)/4$, $y=(c3^{h+3}+1)/8$,
+   $B_h=2c3^h$, word $10^{e-1}1^{h+1}011$.
+   Fixed cases: $h=2,4,6,12$; for each, $e=h+4$ and the least even
+   $e\in\{2,4,\ldots,h+4\}$ with positive detuning; $t=0,1,7$.
+   Add $(h,e,t)=(78,48,0),(608,358,0)$, corresponding to rows
+   130/82 and 970/612. At most 26 cases, each at most 970 shortcut steps.
+3. Verify each actual parity word, original odd-source count, minimum,
+   high first/last source, full low next-rank map, exactly two breaks,
+   and that $G=(c3^{h-1}4-1,p)$ contains precisely the low-reset
+   destination $r$. Exclude the endpoint from the source list.
+4. Verify $n=e+h+4$, $u=h+4$, determinant sign,
+   $\rho=2^{e+h+1}+(2^e+1)3^{h+3}$, exact closing root, complete
+   correction, absolute/relative gaps, and $\delta>76/103>1/4$.
+   Compare the actual correction with both quarter-interval endpoints.
+   These fixed cases check a separately stated analytic family theorem;
+   they do not establish its universal quantifiers by enumeration.
+5. Preserve each entrance, word, generating parameters and observed horizon.
+   Retain full shortcut paths for $h\le12$; for larger fixtures the exact
+   entrance and word reproduce the path without a large duplicate listing.
+   Stop on any discrepancy and record it before changing the family.
+
+Status at preregistration: neither the two complement products nor these
+new fixed family controls has been executed.
+
+
