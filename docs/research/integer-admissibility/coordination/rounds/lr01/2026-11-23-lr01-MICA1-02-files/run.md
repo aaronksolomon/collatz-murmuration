@@ -66,3 +66,31 @@ assertion; do not silently change the population or broaden the run.
 This is a fixed mechanism check, not a coverage proof or an ESS
 enumeration. Append the actual environment, hashes, outcome and any
 necessary revision after execution.
+
+## Executed outcome
+
+The preregistration was published at commit
+8c54f948ddacb81bbeb5994a0e9ed8c26c5bf6f7 and verified remotely before the
+first execution. The declared command completed successfully on Python
+3.12.14, Linux x86_64, using only the standard library.
+
+All 22 fixtures passed on the first run. Exactly 2,344 observed transitions
+were generated; the maximum fixture length was 485. No input was added,
+searched for, or replaced. No factorization residual exceeded the fixed
+limit. The output evidence is 312,611 bytes, below the 2 MB cap.
+
+Script SHA-256:
+1a684c93ea2a4de7166d72ffd99e6c38e78067c55a23c84e028608d66d996d3b.
+Exact checks.jsonl SHA-256:
+048840695041672e6e058dccb5e5a5d46ce3ceb966dd7f50fc9e16f028b43ec6.
+
+Published and read back:
+
+- check_wave2.py at 4196881eab7bfe4172be0b44a9d3deb97e61aed7.
+- checks.jsonl at 86e571f7fc9a74a9bcea11a3e93f141e19db614e.
+- summary.json at 35ae729500595db84e18accd35d59ceba00d45c7.
+
+The complete fractions/states and exact ranks are evidence for these
+fixed inputs only. The 100-digit logarithmic evaluations are diagnostics,
+not certified interval proofs. The unit-equation theorem and all-family
+claims remain analytic and require their separate source/proof review.
