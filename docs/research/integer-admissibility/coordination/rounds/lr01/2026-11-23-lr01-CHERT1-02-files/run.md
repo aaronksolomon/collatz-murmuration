@@ -176,3 +176,12 @@ rows, seeds or horizons are included. Limits remain20seconds,256MiB and
 `verify_pairs.py` and `verify_pairs.json`, with a streaming log if useful.
 Agreement checks the finite obligation; it does not promote the result or
 replace semantic review of its reduction from the relaxation.
+
+Independent reproduction completed under Python3.12.14 in1.171seconds,
+maximum RSS40540KiB. It agrees on all117347 pairs,117346 distinct losses,
+the unique collision,97820 coefficient cases, and399 native steps with
+no partner hits. Code/output/log are `verify_pairs.py`, `verify_pairs.json`,
+`verify_pairs.log`. The distinct residue generator provides independent
+evidence reproduction; the reviewer also accepted the population reduction
+and conditional two-displaced-packet exclusion after the statement-scope
+repairs recorded in work section13. No run remains partial or active.
