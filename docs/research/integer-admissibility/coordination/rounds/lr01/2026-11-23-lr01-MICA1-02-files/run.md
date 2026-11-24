@@ -94,3 +94,13 @@ The complete fractions/states and exact ranks are evidence for these
 fixed inputs only. The 100-digit logarithmic evaluations are diagnostics,
 not certified interval proofs. The unit-equation theorem and all-family
 claims remain analytic and require their separate source/proof review.
+
+## Independent-review description correction
+
+The unchanged fixture x=5 for four steps is 5,8,4,2,1. Its endpoint 1 is
+odd. The earlier phrase “trailing even endpoint” and the descriptive ID
+terminal_even_below_odd_minimum should be read as “a trailing halving
+string ending below the least observed odd source.” The values 4 and 2
+are even intermediate states below that source as well. The fixed input,
+script, exact output and successful assertions remain unchanged; this
+wording repair requires no new run.
