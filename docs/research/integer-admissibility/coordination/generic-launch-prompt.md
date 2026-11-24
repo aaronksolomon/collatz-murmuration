@@ -1,10 +1,18 @@
-# Generic launch prompt
+# Generic launch and resume prompts
 
 Adopted format, 2026-10-10. Replace `ID` with the assigned agent identity and
 `ROUND_URL` with the round's GitHub folder URL.
 
+For a fresh launch:
+
 ```text
 You are agent ID; begin work in ROUND_URL, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+For a resume, use the agent’s existing ID and start the sentence with “Resume work as”:
+
+```text
+Resume work as ID in ROUND_URL, and read and follow that folder’s AGENTS.md and linked intake files.
 ```
 
 Keep the prompt short: identity, destination and instruction to follow the
@@ -16,7 +24,7 @@ CR13/FR03 example: animal identities use `cr13`, tree identities use `fr03`.
 **Copyability requirement:** write every URL as its complete plain text,
 including `https://`, repository and full path; never hide it behind Markdown
 link text or a shortened label. Deliver copy-ready prompts in plain-text code
-blocks. Use one sentence per launch prompt; filename/URL dots are not sentence
+blocks. Use one sentence per launch or resume prompt; filename/URL dots are not sentence
 boundaries. All scientific and coordination instructions remain in local intake.
 
 Use the template only for an explicitly authorized, ready round and assigned
