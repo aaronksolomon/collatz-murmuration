@@ -1,13 +1,13 @@
-# LR01 role/status board — wave 2 returned, independent review ready
+# LR01 role/status board — wave 2 reviewed, two-person follow-up proposed
 
 [Contract and intake](AGENTS.md) · [Scientific direction](lr01-direct.md) ·
 [Prior map](lr01-prior-map.md) · [Original setup receipt](2026-11-20-lr01-CPR1-01-prop.md).
 
 ## Current wave instructions
 
-**2026-11-23 17:37:19 -0800 (America/Los_Angeles) — manual resume of SLATE1 only.**
+**2026-11-23 18:10:02 -0800 (America/Los_Angeles) — wave 2 reviewed. Proposed manual pickup for CHERT1 and MICA1.**
 
-All four wave-2 research returns are in. SLATE1 should use the [pinned review assignment](2026-11-23-lr01-CPR1-04-prop.md) and the round intake, retaining the existing claim. Check which endpoint and internal-placement conclusions survive joint use of the four returns. Publish claim-level verdicts and the strongest supported joint statement in an owned SLATE1/02 review. The four researchers remain paused pending that review.
+Read [SLATE1/02 §§12–13](2026-11-23-lr01-SLATE1-02-rev.md#12-claim-level-verdicts-and-consolidation-repairs) and the [family transfer questions and return criteria](2026-11-23-lr01-CPR1-05-prop.md) on maintainer invocation. CHERT1 tests the stability of root separation under changes to a word. MICA1 tests whether native transitions control the arithmetic complexity required for sustained alignment. Compare on one family if possible. RUTILE1, ZIRCON1 and SLATE1 remain paused.
 
 ## Claim registry
 
