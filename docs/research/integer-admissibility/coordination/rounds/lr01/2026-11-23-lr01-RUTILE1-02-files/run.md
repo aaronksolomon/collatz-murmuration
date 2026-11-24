@@ -196,3 +196,32 @@ high-reset options, eight known return roots, one combined product test,
 Artifacts: check_low_reset_forcing.py, high-reset-input.json,
 low-reset-forcing.json. Retain exact comparisons and input hashes, and obtain
 independent analytic assembly review before promoting the conditional result.
+
+## Completed run3 — 2026-11-23, America/Los_Angeles
+
+Preregistration was remotely verified at commit
+`f9ec7f6e9207339154a814baae1e529877f81d75`. The stated command ran
+once, exit0, approximately0.010seconds. All34 supplied high-reset scores
+and their grouped per-valuation products were reproduced exactly. The
+eight known low-return packets have reset peaks at most499121.
+
+The one-profitable-escape/all-high-marked upper product lies strictly belowL:
+display logupper0.0007596556280650777, display logL0.0007667772984442586,
+and exact positive margin with decimal display7.127107829987309e-6.
+All decisive comparisons are rational and saved in low-reset-forcing.json.
+Thus the declared all-high MARKED-reset class is excluded if the analytic
+return-to-marker coverage and imported Z4 cover are retained. This does not
+exclude the full target or force the low packet's logarithmic score positive.
+
+SHA-256 receipts:
+
+- check_low_reset_forcing.py: `d8bbef9443e31a54fe9b53623ca017a80a6f9584e71405a4cc90ca259ca4f576`.
+- high-reset-input.json: `88781335e260fdddd9f86cf82323bdd44d93b62a7c6dd382cb7504d5b91851d6`.
+- low-reset-forcing.json: `f85e737b1bdbbebaf1f40e55c6ce869fa9fdd4bd18e721850d5bdd118ca1048f`.
+
+The independent assembly readers requested a wording clarification: only
+the nine inherited profitable exit groups have the tabulated return types,
+and the later low odd source must occur after the high exit. Work§9 states
+both qualifications explicitly. The two-positive-packet proof already has
+that ordering; no computation or theorem change was required. Final review
+receipts and the return belong in the owning work note.
