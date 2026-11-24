@@ -1,0 +1,213 @@
+{
+  "checks_sha256": "048840695041672e6e058dccb5e5a5d46ce3ceb966dd7f50fc9e16f028b43ec6",
+  "diagnostics_only": "100-digit Decimal logarithmic inequalities",
+  "exact_arithmetic": "integers and fractions; rank by rational row reduction",
+  "fixture_count": 22,
+  "max_observed_steps": 485,
+  "observed_steps": 2344,
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "results": [
+    {
+      "distinct_odd_sources": true,
+      "id": "repeat_r2_t1",
+      "n": 4,
+      "s": 2,
+      "shifted_rank": 3,
+      "status": "PASS",
+      "u": 2
+    },
+    {
+      "distinct_odd_sources": true,
+      "id": "repeat_r2_t2",
+      "n": 4,
+      "s": 2,
+      "shifted_rank": 3,
+      "status": "PASS",
+      "u": 2
+    },
+    {
+      "distinct_odd_sources": true,
+      "id": "repeat_r3_t1",
+      "n": 6,
+      "s": 3,
+      "shifted_rank": 5,
+      "status": "PASS",
+      "u": 3
+    },
+    {
+      "distinct_odd_sources": true,
+      "id": "repeat_r3_t2",
+      "n": 6,
+      "s": 3,
+      "shifted_rank": 5,
+      "status": "PASS",
+      "u": 3
+    },
+    {
+      "distinct_odd_sources": true,
+      "id": "repeat_r5_t1",
+      "n": 10,
+      "s": 5,
+      "shifted_rank": 7,
+      "status": "PASS",
+      "u": 5
+    },
+    {
+      "distinct_odd_sources": true,
+      "id": "repeat_r5_t2",
+      "n": 10,
+      "s": 5,
+      "shifted_rank": 7,
+      "status": "PASS",
+      "u": 5
+    },
+    {
+      "distinct_odd_sources": true,
+      "id": "single_n8_a5_q1",
+      "n": 8,
+      "s": 1,
+      "shifted_rank": 2,
+      "status": "PASS",
+      "u": 5
+    },
+    {
+      "distinct_odd_sources": true,
+      "id": "single_n8_a5_q2",
+      "n": 8,
+      "s": 1,
+      "shifted_rank": 2,
+      "status": "PASS",
+      "u": 5
+    },
+    {
+      "distinct_odd_sources": true,
+      "id": "single_n8_a5_q3",
+      "n": 8,
+      "s": 1,
+      "shifted_rank": 2,
+      "status": "PASS",
+      "u": 5
+    },
+    {
+      "distinct_odd_sources": true,
+      "id": "single_n8_a5_q5",
+      "n": 8,
+      "s": 1,
+      "shifted_rank": 3,
+      "status": "PASS",
+      "u": 5
+    },
+    {
+      "distinct_odd_sources": true,
+      "id": "single_n65_a41_q1",
+      "n": 65,
+      "s": 1,
+      "shifted_rank": 2,
+      "status": "PASS",
+      "u": 41
+    },
+    {
+      "distinct_odd_sources": true,
+      "id": "single_n65_a41_q2",
+      "n": 65,
+      "s": 1,
+      "shifted_rank": 2,
+      "status": "PASS",
+      "u": 41
+    },
+    {
+      "distinct_odd_sources": true,
+      "id": "single_n65_a41_q3",
+      "n": 65,
+      "s": 1,
+      "shifted_rank": 2,
+      "status": "PASS",
+      "u": 41
+    },
+    {
+      "distinct_odd_sources": true,
+      "id": "single_n65_a41_q5",
+      "n": 65,
+      "s": 1,
+      "shifted_rank": 3,
+      "status": "PASS",
+      "u": 41
+    },
+    {
+      "distinct_odd_sources": true,
+      "id": "single_n485_a306_q1",
+      "n": 485,
+      "s": 1,
+      "shifted_rank": 2,
+      "status": "PASS",
+      "u": 306
+    },
+    {
+      "distinct_odd_sources": true,
+      "id": "single_n485_a306_q2",
+      "n": 485,
+      "s": 1,
+      "shifted_rank": 2,
+      "status": "PASS",
+      "u": 306
+    },
+    {
+      "distinct_odd_sources": true,
+      "id": "single_n485_a306_q3",
+      "n": 485,
+      "s": 1,
+      "shifted_rank": 2,
+      "status": "PASS",
+      "u": 306
+    },
+    {
+      "distinct_odd_sources": true,
+      "id": "single_n485_a306_q5",
+      "n": 485,
+      "s": 1,
+      "shifted_rank": 3,
+      "status": "PASS",
+      "u": 306
+    },
+    {
+      "distinct_odd_sources": true,
+      "id": "aligned_41_40",
+      "n": 62,
+      "s": 16,
+      "shifted_rank": 14,
+      "status": "PASS",
+      "u": 39
+    },
+    {
+      "distinct_odd_sources": false,
+      "id": "fixed_point_exception",
+      "n": 4,
+      "s": 2,
+      "shifted_rank": 2,
+      "status": "PASS",
+      "u": 2
+    },
+    {
+      "distinct_odd_sources": true,
+      "id": "partial_final_odd_run",
+      "n": 2,
+      "s": 1,
+      "shifted_rank": 2,
+      "status": "PASS",
+      "u": 2
+    },
+    {
+      "distinct_odd_sources": true,
+      "id": "terminal_even_below_odd_minimum",
+      "n": 4,
+      "s": 1,
+      "shifted_rank": 2,
+      "status": "PASS",
+      "u": 1
+    }
+  ],
+  "scope": "22 preregistered fixtures, no search and no theorem coverage",
+  "script_sha256": "1a684c93ea2a4de7166d72ffd99e6c38e78067c55a23c84e028608d66d996d3b",
+  "status": "PASS"
+}
