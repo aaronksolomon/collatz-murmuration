@@ -91,3 +91,16 @@ Status at preregistration: neither the two complement products nor these
 new fixed family controls has been executed.
 
 
+### Outcome of §2
+
+Executed under Python 3.12.14; exit 0. Both complement products are strictly
+below $L$: margins approximately 0.00001442117165 when valuation two is
+absent and 0.00000635191085 when valuation three is absent. All 26 fixed
+native family controls passed, including the 970-step 612-odd row.
+Their actual correction is below the lower quarter-interval endpoint.
+Exact rationals, generator parameters, entrances, words and horizons are
+retained in `extensions.json`. The universal family statement is proved
+analytically in the work; finite fixtures are checks of that statement.
+
+
+
