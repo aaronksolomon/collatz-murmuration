@@ -42,3 +42,22 @@ Recorded before execution, 2026-11-23 America/Los_Angeles.
   exclusion and adds no new correction charge.
 
 No research computation has run at this initial preregistration.
+
+## Outcome
+
+The registered run completed without a failed assertion or ceiling:
+582 repairs,9924 phase observations,19848 native entrances and345958
+shortcut steps including the six named controls. The phase observations
+retain duplicate presentations rather than silently deduplicating words.
+The rational local bound was below one in18282 observations; four
+observations were quarter-aligned. The smallest retained gap was the
+already reviewed108-to107 witness,64/351. There was no coalescent member
+in the retained finite sector; the named periodic controls retain that
+branch outside the sector.
+
+Python3.12.14; elapsed0.832seconds; maximum RSS10368KiB. Files:
+check_one_bit.py, one_bit.json, one_bit.log. Every named control includes
+its complete parity word, states, exact root/gap and survival/distinctness
+disposition. The41-to40 word has half-Hamming distance17. The work's
+universal theorem is analytic; these finite outcomes establish no onset
+or wider coverage. No run remains partial or active.
