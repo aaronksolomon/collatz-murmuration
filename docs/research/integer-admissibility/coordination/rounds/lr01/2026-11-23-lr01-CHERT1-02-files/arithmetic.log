@@ -1,0 +1,28 @@
+a=1, count=21846, maximum_gcd=1
+a=2, count=10922, maximum_gcd=5
+a=3, count=5462, maximum_gcd=19
+a=4, count=2730, maximum_gcd=65
+a=5, count=1366, maximum_gcd=211
+a=6, count=682, maximum_gcd=665
+a=7, count=240, maximum_gcd=71
+a=8, count=80, maximum_gcd=65
+a=9, count=27, maximum_gcd=19
+a=10, count=8, maximum_gcd=11
+a=11, count=3, maximum_gcd=23
+a=12, count=0, maximum_gcd=0
+status=completed, candidates=43366
+
+Fixed row order extension
+a=1, count=21846, maximum_gcd=1
+a=2, count=10922, maximum_gcd=5
+a=3, count=5462, maximum_gcd=19
+a=4, count=2730, maximum_gcd=65
+a=5, count=1366, maximum_gcd=211
+a=6, count=682, maximum_gcd=665
+a=7, count=240, maximum_gcd=71
+a=8, count=80, maximum_gcd=65
+a=9, count=27, maximum_gcd=19
+a=10, count=8, maximum_gcd=11
+a=11, count=3, maximum_gcd=23
+a=12, count=0, maximum_gcd=0
+status=completed, candidates=43366
