@@ -1,0 +1,9 @@
+19145->92555: 0 coefficient candidates
+92555->19145: 1 coefficient candidates
+19153->92443: 1 coefficient candidates
+92443->19153: 0 coefficient candidates
+source=19145, steps=80, reached_two=True
+source=19153, steps=99, reached_two=True
+source=92443, steps=133, reached_two=True
+source=92555, steps=87, reached_two=True
+status=completed, native_steps=399
