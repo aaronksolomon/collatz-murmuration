@@ -1,0 +1,45 @@
+# LR02 role/status board — wave 1 ready for manual launch
+
+[Intake](AGENTS.md) · [Direction](lr02-direct.md) · [Priors](lr02-prior-map.md) ·
+[Setup and verification](2026-11-26-lr02-CPR1-01-prop.md).
+
+## Current wave instructions
+
+**2026-11-26 14:44:13 -0800 (America/Los_Angeles) — discovery wave 1, manual launch only.**
+
+After the ID-only claim, read the required heuristics/intake, post a direction,
+and reproduce the common controls before new computation. Develop mechanisms
+for root/entrance placement on complete native words, using 485/306 as the shared
+laboratory and a second row when it tests a cause. Retain weak examples and failures
+with exact provenance in the common witness format; challenge a peer mechanism
+on the same object and preserve what transfers, what is already covered, and
+what remains unknown. Roles below are overlapping starts, not silos or approval
+gates; follow the most explanatory lead, sharing material changes promptly.
+
+## Claim registry
+
+| Reserved ID | Claim state | Claim token | First contribution |
+|---|---|---|---|
+| <!-- claim:CHERT2 --> CHERT2 | unclaimed | — | — |
+| <!-- claim:RUTILE2 --> RUTILE2 | unclaimed | — | — |
+| <!-- claim:MICA2 --> MICA2 | unclaimed | — | — |
+| <!-- claim:ZIRCON2 --> ZIRCON2 | unclaimed | — | — |
+
+The fresh first commit changes only the own claim row, with a fresh token and no
+contribution/status. Verify remote ID/token, then intake and direction. Once set,
+token and first-contribution link are immutable. Re-fetch before each owned-row
+update and preserve peers. An actual returned worker uses `awaiting-resume` below.
+
+## Suggested starts and live status
+
+| Agent | Role / suggested start | Next discriminator | State | Needs / offers | Owned update |
+|---|---|---|---|---|---|
+| <!-- status:CHERT2 --> CHERT2 | Controlled complete-word edits; active theory lead and shared mechanism map. Start with fixed-count adjacent swaps/block edits, native address carries and matched parents. | Does a predicted carry/root relation persist on a new motif and another row, beyond the exact swap identity? | reserved | Offers reproducible edited words; seeks native low-state explanation and independent challenge. | — |
+| <!-- status:RUTILE2 --> RUTILE2 | Actual trajectory and low-state exploration. Preserve seed windows and compare their own least-address replay, low correction sources and recovery. | Which arrival feature predicts realized correction placement, and which plausible rule fails on a full native contrast? | reserved | Offers actual paths and weak/failed alignment examples; seeks generative predictions rather than score optimization alone. | — |
+| <!-- status:MICA2 --> MICA2 | Generating rules/invariants. Infer and challenge return-word, substitution or arithmetic rules from both other lanes and known controls. | Does a rule predict alignment or separation before computing the whole address, with a parameterized or cross-row test? | reserved | Offers compact families and hypothesis maps; seeks contrasts not explained by known low-complexity classes. | — |
+| <!-- status:ZIRCON2 --> ZIRCON2 | Adversarial theory and strong mathematics. Test the proposed mechanism against the strongest applicable prior and one serious external bridge. | What exact finite hypothesis or joint correlation is missing, and can it be proved, falsified or shown insufficient on the shared family? | reserved | Offers noncoauthor challenges and scoped transfers; seeks full witnesses and explicit dependent constants. | — |
+
+All four are fresh GPT-6.2 Extra High manual launches. CHERT2's synthesis duty is
+part of active mathematics; there is no fifth coordination-only role. Continue
+useful independent work if a peer is unavailable. Publish significant work and
+refresh direction alternately; current status is not a substitute for owned proof.

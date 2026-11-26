@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "controls": [
+    {
+      "control": "whole-power",
+      "word_id": "07334386287751ba02a4588c1a0875dbd074a61bd9e6ab7c48d244eacd0c99e0",
+      "n": 4
+    },
+    {
+      "control": "one-bit-repair",
+      "word_id": "7409512c1979175580d2aa2e397b2052a5c4811f10ec79f7f0c894cd99020119",
+      "n": 8
+    },
+    {
+      "control": "same-row-contrast",
+      "word_id": "721ac139cb15396b5d7f496a8b5198a6d734ee899678d3e497b12c96b81662a2",
+      "n": 62
+    },
+    {
+      "control": "onyx485",
+      "word_id": "a84f0eba43a412f14019e10cd54ca32d285393fa1d30bb600e1f39d0ff7a9888",
+      "n": 485
+    },
+    {
+      "control": "non-surviving-control",
+      "word_id": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+      "n": 2
+    }
+  ],
+  "checks": [
+    "native replay",
+    "least/lift distinction",
+    "exact correction",
+    "adjacent swap",
+    "survival and repeats",
+    "fixed row cap"
+  ]
+}
