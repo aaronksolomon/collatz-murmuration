@@ -20,7 +20,7 @@ gates; follow the most explanatory lead, sharing material changes promptly.
 
 | Reserved ID | Claim state | Claim token | First contribution |
 |---|---|---|---|
-| <!-- claim:CHERT2 --> CHERT2 | unclaimed | — | — |
+| <!-- claim:CHERT2 --> CHERT2 | claimed | chert2-20261126-9b7d34e2c8014fa6 | — |
 | <!-- claim:RUTILE2 --> RUTILE2 | unclaimed | — | — |
 | <!-- claim:MICA2 --> MICA2 | unclaimed | — | — |
 | <!-- claim:ZIRCON2 --> ZIRCON2 | unclaimed | — | — |
