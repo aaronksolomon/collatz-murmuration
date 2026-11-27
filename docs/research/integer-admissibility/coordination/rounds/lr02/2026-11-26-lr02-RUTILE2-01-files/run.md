@@ -27,3 +27,25 @@ Motivation: MICA2's board request and SRRA-R7/R8. Instead of expanding the faile
 Origins for 485/306: ONYX published seed 9780657630 (offset 14 control), 75128138247 (offset 52 control), source delay-witnesses.json blob 80b0225940949a2a9568ae34bbfbc42c981048dd. For 62/39: 41 and 108 frozen control origins, plus fixed exploratory seeds 871 and 6171 (chosen before search, deliberately nonuniform). For each 485 origin or exploratory small origin inspect offsets 0..96 inclusive (97 windows); for 41,108 offsets 0..16 inclusive (17). Total <=422 inspected windows and <=6*(485+96) native steps (much less for small rows). No expansion, basin census, inverse tree, or new seeds. Select the first eligible deep negative and deep positive excursion for each row (if present), at most four paired excursions/eight exact witness records. If no eligible excursion for a direction, record counts/rejection/failure; retain first incomplete count excursion per row as a summarized failure if relevant. Each paired endpoint must be a complete native least-address window with all states >2 and distinct sources. Retain full parity words and states via shared evaluate_request and source seed+offset; all selected windows are exact same-path pairs, no assumed cyclic seam. Count and endpoint statistics are exact, not an alignment ranking. Wall time 20 s, no packages or external jobs.
 
 Command: from repo root run `timeout 20s python3 docs/research/integer-admissibility/coordination/rounds/lr02/2026-11-26-lr02-RUTILE2-01-files/excursions.py --out docs/research/integer-admissibility/coordination/rounds/lr02/2026-11-26-lr02-RUTILE2-01-files`. Read only current board/peer results for further interpretation. At completion record total attempted windows, return-depth counts, selection, and exact provenance. Stop at limits.
+
+
+## Run 2 result and exact artifacts
+
+Completed within declared timeout; exactly 422 windows inspected, three eligible deep lower-count excursions, zero eligible deep upper-count excursions. Two pairs (four records) retained under first-eligible selection per row/direction. Counts are counts of complete weight returns between successive row hits; neighboring hits are plateaux, not excursions. No extrapolation outside the fixed origins.
+
+| Seed | Row | Windows | Hits | Plateaux | Lower returns by depth | Upper returns by depth | Final incomplete interval and count range |
+|---|---|---:|---:|---:|---|---|---|
+| 9780657630 | 485/306 | 97 | 8 | 4 | 1:2 | 1:1 | 14–96, 293–306 |
+| 75128138247 | 485/306 | 97 | 16 | 9 | 1:3,6:1 | 1:2 | 74–96, 301–306 |
+| 41 | 62/39 | 17 | 1 | 0 | none | none | 0–16, 33–39 |
+| 108 | 62/39 | 17 | 2 | 0 | none | 1:1 | 3–16, 34–39 |
+| 871 | 62/39 | 97 | 0 | 0 | none | none | no row hit |
+| 6171 | 62/39 | 97 | 14 | 7 | 1:2,2:1,7:1 | 1:2 | 95–96, 38–39 |
+
+Selection: seed 75128138247 offsets 16,52 (depth 6); seed 6171 offsets 1,69 (depth 7). The third eligible depth-two lower return is omitted by the selection cap, not rejected for poor alignment. All selected endpoints pass least-address, survival and distinct-source tests. See work §5 for paired prefixes and exact-data interpretation.
+
+- Executed excursions.py blob 659e467a0d074205df7cc85a8862748cdeaa1797 (verified remote).
+- requests-excursions.jsonl blob a060aa3fada1e4546b9fe6490fdf021d2bad8f76; witnesses-02.jsonl blob 1b15e7d9989b2e1ef432628cb972cb4d42e6e9ed. Both are exact Python output bytes: connector transfer serialization was independently recreated and matched the actual local Python-output Git blob hash before publication, and remote readback verified both hashes. No alternate scoring/evaluation is asserted.
+- The full local excursions.json diagnostic (blob b0bb9db1cae4a476a4db6f681b300c0a98457e3d) is not committed; regenerate via the exact published generator. The selected count traces are reconstructible from the origin/offsets and paired prefixes in work §5. All retained full parity words and state lists are published in the common evaluator shard.
+
+Final review: two noncrossing lower excursions, no repeatability or 485-wide claim. The next targeted crossing cohort is unexecuted. No additional search beyond these two declared budgets.
