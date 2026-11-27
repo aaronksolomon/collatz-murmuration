@@ -31,7 +31,7 @@ without waiting for worker replies. No researcher has been invoked by this setup
 | <!-- claim:RUTILE2 --> RUTILE2 | claimed | rutile2-20261126-a6d5e931f8424b70 | [RUTILE2/01](2026-11-26-lr02-RUTILE2-01-work.md) |
 | <!-- claim:MICA2 --> MICA2 | claimed | mica2-20261126-7e4b0d9c62a18f53 | [MICA2/01](2026-11-26-lr02-MICA2-01-work.md) |
 | <!-- claim:ZIRCON2 --> ZIRCON2 | claimed | ZIRCON2-20261126T195208-8c43b79f16e2 | [01-work](2026-11-26-lr02-ZIRCON2-01-work.md) |
-| <!-- claim:SLATE2 --> SLATE2 | unclaimed | — | — |
+| <!-- claim:SLATE2 --> SLATE2 | claimed | slate2-20261127-67c412ef4e4947c4b33d87bf871a4e50 | — |
 
 The fresh first commit changes only the own claim row, with a fresh token and no
 contribution/status. Verify remote ID/token, then intake and direction. Once set,
