@@ -22,7 +22,7 @@ gates; follow the most explanatory lead, sharing material changes promptly.
 |---|---|---|---|
 | <!-- claim:CHERT2 --> CHERT2 | claimed | chert2-20261126-9b7d34e2c8014fa6 | — |
 | <!-- claim:RUTILE2 --> RUTILE2 | claimed | rutile2-20261126-a6d5e931f8424b70 | — |
-| <!-- claim:MICA2 --> MICA2 | unclaimed | — | — |
+| <!-- claim:MICA2 --> MICA2 | claimed | mica2-20261126-7e4b0d9c62a18f53 | — |
 | <!-- claim:ZIRCON2 --> ZIRCON2 | unclaimed | — | — |
 
 The fresh first commit changes only the own claim row, with a fresh token and no
