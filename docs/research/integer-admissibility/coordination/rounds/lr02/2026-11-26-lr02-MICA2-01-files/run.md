@@ -14,3 +14,56 @@ For one actual trajectory with two length-n windows at offsets i and i+k, test d
 
 Command from root: `python3 OWN_FILES/excursions.py --evaluator SHARED/evaluate.py --output OWN_FILES/pilot.jsonl --requests OWN_FILES/requests.jsonl`, then `python3 SHARED/evaluate.py OWN_FILES/requests.jsonl --output OWN_FILES/witnesses-01.jsonl`. Platform equivalent bounded attached execution with output flushed and checkpoints per batch. Control replay validated before this preregistration. Outcome and actual bounds appended below after execution; nothing inferred from a missing witness.
 
+
+
+## Outcome — 2026-11-26
+
+Completed within preregistered bounds, using Python 3.13.5 in a minimal
+connector-derived package (not a full checkout; GitHub network/DNS unavailable
+from the shell). No evaluator changes. All assertions and five frozen controls
+passed; reconstructed control file matched Git blob
+`867546150f315ad42b8e3f5dafe0f6d9bd7fcb15` byte-for-byte. No independent
+review of new claims yet.
+
+| Batch | Row | Offset checks | Count matches | Excursions examined | Eligible returns | Least eligible returns |
+|---|---:|---:|---:|---:|---:|---:|
+| measured | 485/306 | 97 | 1 | 1 | 0 | 0 |
+| measured | 62/39 | 7 | 1 | 1 | 0 | 0 |
+| measured | 8/5 | 64 | 15 | 7 | 6 | 2 |
+| bounded | 485/306 | 97 | 1 | 1 | 0 | 0 |
+| bounded | 62/39 | 467 | 85 | 40 | 26 | 26 |
+| bounded | 8/5 | 2496 | 526 | 220 | 189 | 32 |
+
+Total 3,228 offset checks; repeated observations across batches are not unique
+witnesses. Bounded 485 sample: 16 of 17 attempted seed trajectories too short;
+the sole matching window is the ONYX control, repeated from measured batch.
+Neither excursion completes within the horizon. This sample is underpowered
+for 485/306; absence of a returned crossing is not an exclusion.
+
+Bounded 62/39: 13 crossings, none with eligible return; 26 complete eligible
+returns include eight depth-two lower and one depth-two upper. Bounded 8/5:
+32 crossings, 14 lower flips, six lower flips eligible and least, with 31
+incomplete excursions. Six contrast records selected, ten evaluated window
+records, including exact least and lifted alternatives where applicable.
+Maximum recorded row-batch elapsed time <0.006 seconds (search only).
+The upper-excursion trace stores original x-y at offset zero and the normalized
+swapped-role gap from offset one; the recurrence assertion explicitly accounts
+for the initial swap. Do not infer a crossing from that reporting convention.
+
+Remote artifact blobs verified equal to local outputs:
+
+| File | Git blob SHA-1 | SHA-256 |
+|---|---|---|
+| [excursions.py](excursions.py) | a774ffc94fb7e551cf13a3cb9d3b8165155e8e4f | 0ffe4ff2fc3f7db48867c95017d638ec7deeaaf95f53d208c93917990e768a70 |
+| [pilot.jsonl](pilot.jsonl) | c28ba79e290ddc95a51927a5999c68264d0b6418 | 0332ddfb8a241f06c6c25b3dcbef33e857495f31c826fc12248cb32895cabf5a |
+| [requests.jsonl](requests.jsonl) | 197d1d75619f6658aa249fe06f837c4fcba3f2f8 | e8d0e5fc022d39230a60b274673131284b0bb5624429b995f71d900f63ba9645 |
+| [witnesses-01.jsonl](witnesses-01.jsonl) | 3030ecdf62e954dce1336c94d8743ce633eb8402 | 3dac289bb7a2ad532eab766c0e7945c95ce34bf59140a168971786c90dab7136 |
+
+The witness shard is the unmodified shared evaluator output, not a bespoke
+score table. Concurrent main write conflict during transfer was retried without
+touching peer files. All four artifacts are available on main.
+See [MICA2/01](../2026-11-26-lr02-MICA2-01-work.md) for proof candidates,
+scope, peer challenge and next discriminating test. Clarification to its §5:
+the 8/5 witness does not satisfy/test CH2-B's 485 quarter-alignment hypotheses,
+and therefore does not contradict that result.
+
