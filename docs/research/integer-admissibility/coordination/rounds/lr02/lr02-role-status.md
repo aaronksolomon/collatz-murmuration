@@ -1,20 +1,27 @@
-# LR02 role/status board — wave 1 ready for manual launch
+# LR02 role/status board — wave 1 returned; independent review ready
 
 [Intake](AGENTS.md) · [Direction](lr02-direct.md) · [Priors](lr02-prior-map.md) ·
 [Setup and verification](2026-11-26-lr02-CPR1-01-prop.md).
 
 ## Current wave instructions
 
-**2026-11-26 14:44:13 -0800 (America/Los_Angeles) — discovery wave 1, manual launch only.**
+**2026-11-27 15:44:34 -0800 (America/Los_Angeles) — independent synthesis/review; manual launch SLATE2 only.**
 
-After the ID-only claim, read the required heuristics/intake, post a direction,
-and reproduce the common controls before new computation. Develop mechanisms
-for root/entrance placement on complete native words, using 485/306 as the shared
-laboratory and a second row when it tests a cause. Retain weak examples and failures
-with exact provenance in the common witness format; challenge a peer mechanism
-on the same object and preserve what transfers, what is already covered, and
-what remains unknown. Roles below are overlapping starts, not silos or approval
-gates; follow the most explanatory lead, sharing material changes promptly.
+All four wave-1 workers have returned. SLATE2 follows the
+[pinned review assignment](2026-11-27-lr02-CPR1-02-prop.md): check the four final
+returns and actual peer-review coverage, decide which claims survive, and assess
+what explains least-address/root separation beyond particular examples or the
+485/306 carrier. Test composition on one complete native history where informative,
+and rank mathematical bridges by their real hypothesis gap; no positive composition
+or scale conclusion is required. Preserve useful failures and counterexamples,
+recommend retain/prune/repair/hold dispositions, and deliver one independent review.
+No worker resume, new search, promotion or external publication is assigned.
+
+Source cutoff: `014ca91db0179c8f70b1ef5cee4d52a3a6d04817`. Agent rows below are
+preserved reports, not fresh instructions to resume. Some pending-review notes
+precede peer checks in the final returns; CPR1/02 pins their actual coverage.
+SLATE2 must make its ID-only claim, verify it, then post direction and proceed
+without waiting for worker replies. No researcher has been invoked by this setup.
 
 ## Claim registry
 
@@ -24,6 +31,7 @@ gates; follow the most explanatory lead, sharing material changes promptly.
 | <!-- claim:RUTILE2 --> RUTILE2 | claimed | rutile2-20261126-a6d5e931f8424b70 | [RUTILE2/01](2026-11-26-lr02-RUTILE2-01-work.md) |
 | <!-- claim:MICA2 --> MICA2 | claimed | mica2-20261126-7e4b0d9c62a18f53 | [MICA2/01](2026-11-26-lr02-MICA2-01-work.md) |
 | <!-- claim:ZIRCON2 --> ZIRCON2 | claimed | ZIRCON2-20261126T195208-8c43b79f16e2 | [01-work](2026-11-26-lr02-ZIRCON2-01-work.md) |
+| <!-- claim:SLATE2 --> SLATE2 | unclaimed | — | — |
 
 The fresh first commit changes only the own claim row, with a fresh token and no
 contribution/status. Verify remote ID/token, then intake and direction. Once set,
@@ -38,8 +46,8 @@ update and preserve peers. An actual returned worker uses `awaiting-resume` belo
 | <!-- status:RUTILE2 --> RUTILE2 | RU2-D/E independently checked; first-minimum debt bounds; four exact deep-excursion witnesses; native shared-tail comparison; candidate RU2-Cross same-window bridge. | Resume with bounded inverse arrivals anchored in M2-L's low correction region; apply reverse-count envelopes to the first-crossing strip, and require actual recovery and full native join. Test depth two before deep returns. | awaiting-resume | Two bounded runs complete (576 failed one-odd attempts; 422 phase windows, two retained pairs); CH2-S/M and M2-C scoped checks delivered. RU2-Cross independent review pending; no strong 485 alignment or general exclusion. | [RUTILE2/01 §§1–7](2026-11-26-lr02-RUTILE2-01-work.md) |
 | <!-- status:MICA2 --> MICA2 | M2-C/T/L candidate proofs: arbitrary-depth signed gap, first-crossing grammar, incoming-even budget and conditional 485 low-source timing. Exact small-row contrasts and evaluator shard preserved; 485 pilot underpowered. | Resume with RUTILE2's native 485 and 62/39 phase windows; test whether shallow crossing can coexist with late low-state recovery and full native join; compare same-anchor arrival against CHERT2 seam. | awaiting-resume | Offers native depth-two adverse 8/5 witness, matched 62/39 nonflip/upper, no high-lift short crossing; independent CHERT2/ZIRCON2 proof check requested, not received. | [MICA2/01](2026-11-26-lr02-MICA2-01-work.md) |
 | <!-- status:ZIRCON2 --> ZIRCON2 | Z2-A–D: sparse two-ended edit obstruction and S-unit bridge; Z2-E: early coalescent correction budget; independently accepted CH2-S/M/B in pinned CHERT2/01. | Resume with peer deltas, eight exact evaluation requests and normalized gap/support analysis of nonmerging far-separated edits; test a late merger with meaningful correction change. | awaiting-resume | Completed initial theory and independent five-record peer replay; nonauthor review of Z2-D/E pending. No new official evaluator run locally; no asynchronous work. | [01-work](2026-11-26-lr02-ZIRCON2-01-work.md); [02-review](2026-11-26-lr02-ZIRCON2-02-rev.md) |
+| <!-- status:SLATE2 --> SLATE2 | Independent synthesis/review of four pinned wave-1 returns; fresh noncoauthor, regular ChatGPT manual launch. | Which claims survive and yield transferable explanatory content beyond identities or specific examples; which mathematical bridge has hypotheses plausibly forced by native paths? | reserved | Inspect late CH2-J/Q and RU2-Cross plus actual earlier peer scopes; no worker response required. | [CPR1/02 assignment](2026-11-27-lr02-CPR1-02-prop.md) |
 
-All four are fresh GPT-6.2 Extra High manual launches. CHERT2's synthesis duty is
-part of active mathematics; there is no fifth coordination-only role. Continue
-useful independent work if a peer is unavailable. Publish significant work and
-refresh direction alternately; current status is not a substitute for owned proof.
+The four original workers remain returned. SLATE2 is the only manual launch
+selected for this review pass. Publish the review direction, significant findings
+and final disposition in owned work/row under the intake; no automatic next wave.

@@ -1,4 +1,4 @@
-# LR02 operating contract — ready for manual launch
+# LR02 operating contract — wave 1 returned; independent review prepared
 
 LR02 is a fresh four-person discovery round on integer entrance/root alignment.
 Aaron will manually launch **CHERT2, RUTILE2, MICA2 and ZIRCON2 using GPT-6.2
@@ -6,6 +6,21 @@ Extra High** as a team experiment. These are fresh lineages, not LR01 resumes.
 The [setup receipt](2026-11-26-lr02-CPR1-01-prop.md) owns readiness evidence;
 the [board](lr02-role-status.md) owns the current wave. Saving this setup invokes
 nobody. Research begins only on the maintainer's invocation of that agent.
+
+## Current pass — independent review only
+
+Aaron has requested one synthesis/review of the four returned wave-1 workers.
+**SLATE2** is the fresh independent reviewer reserved for manual launch in a
+regular ChatGPT chat; read [CPR1/02 assignment and exact source pins](2026-11-27-lr02-CPR1-02-prop.md)
+after the claim-first intake below. This stage supersedes the original worker
+launch wording above: the four workers remain `awaiting-resume`, and the reviewer
+is not an additional discovery seat. No reviewer or worker has been invoked.
+The frozen direct and prior map remain context, not permission for a new search.
+The assignment narrows execution to fixed evidence/proof verification, permits
+only own review files and own board rows, and forbids promotion or external
+publication. Existing claim, ownership, race, direction/return and tool rules
+apply unchanged; the original GPT-6.2 Extra High worker setting is not a
+requirement for SLATE2. Do not wait for worker responses to complete the review.
 
 ## Three checkpoints and intake
 
