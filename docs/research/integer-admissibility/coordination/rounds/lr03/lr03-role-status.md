@@ -26,7 +26,7 @@ has been invoked; all four seats were unclaimed at baseline `c2301e5dbe3b61693cd
 | <!-- claim:CHERT3 --> CHERT3 | claimed | 76c382d4b3c1dd5cdcc8949fdb154524 | pending |
 | <!-- claim:MICA3 --> MICA3 | claimed | ac8f9e90b2e6490eb617c0819c67e34d | pending |
 | <!-- claim:RUTILE3 --> RUTILE3 | claimed | 04c285c0a453e6444e01ace6512278fc | pending |
-| <!-- claim:ZIRCON3 --> ZIRCON3 | reserved | pending | pending |
+| <!-- claim:ZIRCON3 --> ZIRCON3 | claimed | 6199fa40384647d695cf81b8e5ed1fb2 | pending |
 
 | Agent | Opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
