@@ -210,3 +210,25 @@ python3 -B OWN_FILES/peer_replay.py. No source peer file or evaluator is edited.
 A complete match except hash validates canonical routing of these fixed
 records; it does not certify original panel counts or any asymptotic theorem.
 Unexpected discrepancies remain evidence and do not trigger a larger search.
+
+## RU3-3 completed: exact semantics preserved
+
+All four fixed source requests reproduced with the frozen evaluator in about
+0.0251 seconds. Every recursively compared field was exactly equal except
+the evaluator_sha256 field, whose sole difference is explained by one extra
+terminal newline in the peer's evaluator byte sequence. This includes complete
+least and observed/lifted states, exact rational scores, guards and provenance.
+No scoring/schema change was inferred, and no peer artifact was changed.
+
+The four actual paths were 3643->3644 (73/46), 6->5 (2/1),
+5673->17 (121/71), and 4103->731 (12/6). Both actual-lift guards reproduce.
+peer-replay-receipt.json lists all four exact semantic matches and source blobs.
+The new official shard is witnesses-03.jsonl; mica-witnesses-source.jsonl is an
+unchanged provenance snapshot, not an additional independently collected cohort.
+The actual new outputs are four cross-replayed records, not four discoveries.
+
+The three owned official shards now contain 30 records. RU3-1 and RU3-2 had
+26 records and 23 distinct (word,start) objects; RU3-3 is an explicitly separate
+peer replay cohort. No new aggregate maximum or all-LR03 count is claimed.
+No original MICA panel was rerun or its cohort counts recertified.
+All three declared executions are complete; no background computation remains.
