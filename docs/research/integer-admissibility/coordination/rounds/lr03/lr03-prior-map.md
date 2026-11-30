@@ -1,9 +1,58 @@
 # LR03 selective intake
 
-Scientific baseline f199a0007e907fb2ea5f318e6ca83ba9874cc40c plus the fixed 485 local evidence packaged here. Follow the relevant sections for the claim at hand.
+Operative source baseline `c2301e5dbe3b61693cd8c2bc6e0e35d6d03886b4`;
+VSLC1's original baseline/evidence remain preserved. Read original statements
+for relied claims; this is selection and status, not a canonical theorem export.
 
-- [SRSM-R1/R2/R5/R6](../../../direct-exclusion/actual-orbit-packing/results/SR01-small-row-results.md#srsm-r6). The 485 and 1539 exclusions use minimum locking and exhaustive prefix-completion certificates without basin imports. Check which 2593 conclusions already follow, and which require a new certificate or structural argument. For orientation, (10456,6597) has neighboring determinant two and is a possible later stress test.
+## Required revised objective
+
+- [PRC1/02](2026-11-30-lr03-PRC1-02-rev.md), commit
+  `c2301e5dbe3b61693cd8c2bc6e0e35d6d03886b4`, especially §§2–6:
+  uniform raw tail envelope, cycle/padding scope, ordered sum, correction-bearing
+  visits, proposed exhaustive alternative and integrated theory/search loop.
+  Its inverse/coverage bridges are **unproved research proposals**. Elementary
+  identities and the scope observation have its reported independent checks;
+  no canonical promotion is made here.
+- [PRC1/01](2026-11-29-lr03-PRC1-01-rev.md), commit
+  `ae296adb1f2a1aea848f9ddd82264a343452c8ae`, §§2, 4–7:
+  candidate reviewed later-row bounds (<0.23 / <0.44 raw bits) retain external
+  ordinary-delay input D and repository recovery/peak input R. Its finite-bound
+  priorities and recommended direction are superseded by PRC1/02, not its
+  finite deductions or implementation cautions. Do not present them as attained
+  optima, an unbounded family or an unconditional-on-basin result.
+- [CPR1 integration receipt](2026-11-30-lr03-CPR1-01-prop.md): actual setup pins,
+  reservation check, semantic/operations delta review and launch readiness.
+
+## Local priors and laboratories
+
+- [SRSM-R1/R2/R5/R6](../../../direct-exclusion/actual-orbit-packing/results/SR01-small-row-results.md#srsm-r6). The 485 and 1539 exclusions use minimum locking and exhaustive prefix-completion certificates without basin imports. Use cheap 2593 transfers as calibration for the open-path/cycle interface; a new certificate is not the organizing deliverable. For orientation, (10456,6597) has neighboring determinant two and is a possible later stress test.
 - [SRRA common context and R4](../../../direct-exclusion/actual-orbit-packing/results/SR04-native-root-alignment-results.md#srra-r4) and [485 two-bit evidence](2026-11-29-lr03-VSLC1-01-files/README.md). The latter is a locally verified coverage result with inherited finite recovery premises. It is separate from the unconditional-on-basin exact-cycle proof.
 - [MICA1 §§3–5,13](../lr01/2026-11-23-lr01-MICA1-02-work.md), [changing-row adverse family](../lr01/2026-11-23-lr01-MICA1-03-work.md), [CHERT1 least-address reduction](../lr01/2026-11-23-lr01-CHERT1-03-work.md). Global shifted rank is a necessary cost on the stated aligned families. Rank growth alone does not force quality.
 - [SLATE2 independent review §§5–8](../lr02/2026-11-27-lr02-SLATE2-01-rev.md). Sparse edits with fixed prime support give conditional pairwise rigidity. Review also records absorption by stronger elementary correction packing. [PRC1 §§3–7,10](../lr01/2026-11-25-lr01-PRC1-01-rev.md) gives low-complexity priors and primary source locators. For a completed ascending reversal, compare [Rozier–Terracol, Definition 1.1 and Theorem 5.3](https://arxiv.org/html/2502.00948v5#S5), retaining their computational premises.
 - [LR02 exact evaluator and controls](../lr02/2026-11-26-lr02-CPR1-01-files/README.md). Reuse its native semantics and exact rationals. Compact scores suffice for a panel; retain full words or generators and replay for material witnesses. Sampling arbitrary parity words and sampling seed windows have different selection biases.
+
+## Discovery, deep connections and scope
+
+- [LR01 PRC1 discovery proposal §§3–7](../lr01/2026-11-25-lr01-PRC1-02-prop.md)
+  explains contrasting generators, weak examples, failures and full native joins.
+  LR03 now uses that loop to test a stated universal necessity or its escaping
+  branch; finite exclusion does not erase explanatory value.
+- [PRC1/02 §§4, 7](2026-11-30-lr03-PRC1-02-rev.md#7-sources-and-review-receipt)
+  gives primary locators for ESS, Evertse–Ferretti's quantitative Subspace work,
+  rStation Paper 236/v1 and Tao v7. These are possible bridges/comparisons, not
+  newly adopted Collatz results. Paper 236's initial-height scale is not word
+  length; its low-complexity reductions and open survivor/deficit premises do not
+  establish all-word coverage. Tao's almost-all conclusion leaves exceptions.
+  Inspect the primary hypotheses before relying on a theorem, with version,
+  dictionary, rank/height/coefficients and missing extraction stated in owned work.
+- Existing GTRA/G25 finite-complexity and rotation transfers keep their conditional
+  scopes; PRC1's candidate analytic strengthenings remain distinct. A consumer
+  covering irregular/transient contexts or growing arithmetic parameters is still
+  required. No literature route is prescribed or exempt from native counterexamples.
+- The deterministic (1054,665) ladder has only 24 nonnegative contracting members
+  (PRC1/01 §6); comparisons at 485/1539/2593 test mechanisms, not an asymptotic
+  limit. Check the elementary numerator/address cap before attributing family
+  decay to a new mechanism; explaining why the large address is forced may still
+  be the useful discovery.
+- Shared evidence routing is in [intake](AGENTS.md#operative-revision-and-evidence-routing).
+  The LR02 collector has no LR03 input discovery; explicitly list LR03 shard paths.

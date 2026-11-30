@@ -1,6 +1,25 @@
 # LR03 reservations and work directions
 
-First discovery wave prepared for manual invocation. Four overlapping opening roles; lead synthesizes while doing mathematics. No model is prescribed. A later independent consolidation review can be assigned once there are claims to challenge. [Direction](lr03-direct.md) · [Setup](2026-11-29-lr03-VSLC1-01-prop.md).
+Four fresh, overlapping seats prepared for manual launch; no model is prescribed.
+[Direction](lr03-direct.md) · [Intake](AGENTS.md) · [Priors](lr03-prior-map.md) ·
+[Current integration receipt](2026-11-30-lr03-CPR1-01-prop.md) ·
+[Original setup](2026-11-29-lr03-VSLC1-01-prop.md).
+
+## Current wave instructions
+
+**2026-11-30 08:04:31 -0800 (America/Los_Angeles) — revised discovery wave, manual launch only.**
+
+After claim-first intake, start from hypothetical retained **raw** alignment and
+share one candidate structural necessity with its quantified population and
+uncovered branches. Use complete native paths, the same ordered sum/carries and
+actual correction-bearing visits to prove the implication or challenge it with
+adversarial constructions; pursue a uniform bound, a covered hard-case reduction
+or a scalable counterfamily. The fixed 485/1539/2593 laboratories calibrate and
+falsify mechanisms, not replace all-word coverage; preserve explanatory weak
+examples and failures. Read PRC1/02 §§2–6 and the revised direct before setting
+direction, distinguish normalized alignment and rowwise monotonicity from a
+vanishing raw tail envelope, and retain the hypothetical closing branch. No worker
+has been invoked; all four seats were unclaimed at baseline `c2301e5dbe3b61693cd8c2bc6e0e35d6d03886b4`.
 
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
@@ -11,7 +30,14 @@ First discovery wave prepared for manual invocation. Four overlapping opening ro
 
 | Agent | Opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
-| <!-- status:CHERT3 --> CHERT3 | Transfer basin-free exclusion and lead collective triage | Which 2593 step is genuinely new, and which step survives on an open word? | reserved | Coordinate one shared family | pending |
-| <!-- status:MICA3 --> MICA3 | Seek a high-quality exception or a competing arithmetic explanation | Predict the word contribution on a changed row before inspecting it | reserved | Challenge the decline hypothesis | pending |
-| <!-- status:RUTILE3 --> RUTILE3 | Test achievable correction and coverage on native histories | Pair a certified ceiling with an attained score where feasible | reserved | Check scope of 485 evidence and transfer limits | pending |
-| <!-- status:ZIRCON3 --> ZIRCON3 | Compare word edits, ordinary address carries and structural controls | Offer one matched construction across 485, 1539 and 2593 | reserved | Share generator and prospective contrast | pending |
+| <!-- status:CHERT3 --> CHERT3 | Active synthesis and cycle interface: formulate the current all-word necessity and its coverage. | Does the implication cover both directions, all relevant rows/lifts and the hypothetical closing/repeated-source branch; where is the exact unproved transfer? | reserved | Keep one shared implication/branch map while developing mathematics; finite exclusions are ingredients. | pending |
+| <!-- status:MICA3 --> MICA3 | Adversarial native construction and competing explanation, including few-heavy-visit and growing-complexity histories. | Can a full native family retain a fixed raw-alignment band while escaping the proposed necessity; if not, what exact joint relation blocks it? | reserved | Challenge the same bridge the team is trying to prove; retain weak falsifiers, failed joins and unbounded-parameter prospects. | pending |
+| <!-- status:RUTILE3 --> RUTILE3 | Localize required correction to actual visits and derive restrictions on their own arrival/recovery. | What must those same histories satisfy when one/few visits carry the mass, or when no reusable return loop exists, with detuning and connectors fully paid? | reserved | Offer same-path necessities and a test of coverage, not independent choices of low sources or recovery. | pending |
+| <!-- status:ZIRCON3 --> ZIRCON3 | Word/carry construction and arithmetic structure linking the ordered sum's ordinary address and real root. | Which relations persist as edit dimension, coefficients and prime support grow, and can their rank/height feed a quantitative theorem or a counterfamily? | reserved | Share exact generators and arithmetic hypothesis maps; test exceptional/transient branches as well as regular return structures. | pending |
+
+These are starts, not silos. All four engage with strong applicable mathematics
+and native adverse examples; no fifth seat or deferred relevance handoff.
+Alternate own direction and significant-work updates; continue through peer delays.
+First commit changes only the own claim row with a fresh token and no work/status;
+verify it before full intake. Preserve tokens, peer rows and first contribution
+links. On actual return mark `awaiting-resume` with evidence and continuation.
