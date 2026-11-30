@@ -1,0 +1,17 @@
+{"completed_seeds": 0, "elapsed_seconds": 0.03192602099989017, "one_bit_retained_prefixes": 0, "prefixes_diagnosed": 0, "status": "running"}
+{"completed_seeds": 64, "elapsed_seconds": 0.03652457099997264, "one_bit_retained_prefixes": 11, "prefixes_diagnosed": 1015, "status": "running"}
+{"completed_seeds": 128, "elapsed_seconds": 0.04618683700027759, "one_bit_retained_prefixes": 27, "prefixes_diagnosed": 2839, "status": "running"}
+{"completed_seeds": 192, "elapsed_seconds": 0.05583552300049632, "one_bit_retained_prefixes": 33, "prefixes_diagnosed": 4868, "status": "running"}
+{"completed_seeds": 256, "elapsed_seconds": 0.06840703200032294, "one_bit_retained_prefixes": 51, "prefixes_diagnosed": 7134, "status": "running"}
+{"completed_seeds": 320, "elapsed_seconds": 0.079401830000279, "one_bit_retained_prefixes": 65, "prefixes_diagnosed": 9233, "status": "running"}
+{"completed_seeds": 384, "elapsed_seconds": 0.09306640900013008, "one_bit_retained_prefixes": 98, "prefixes_diagnosed": 11633, "status": "running"}
+{"completed_seeds": 448, "elapsed_seconds": 0.1066869129999759, "one_bit_retained_prefixes": 131, "prefixes_diagnosed": 14197, "status": "running"}
+{"completed_seeds": 512, "elapsed_seconds": 0.11977487200056203, "one_bit_retained_prefixes": 155, "prefixes_diagnosed": 16627, "status": "running"}
+{"completed_seeds": 576, "elapsed_seconds": 0.1303497819999393, "one_bit_retained_prefixes": 166, "prefixes_diagnosed": 18945, "status": "running"}
+{"completed_seeds": 640, "elapsed_seconds": 0.1418931070002145, "one_bit_retained_prefixes": 197, "prefixes_diagnosed": 21503, "status": "running"}
+{"completed_seeds": 704, "elapsed_seconds": 0.15633325799990416, "one_bit_retained_prefixes": 246, "prefixes_diagnosed": 24555, "status": "running"}
+{"completed_seeds": 768, "elapsed_seconds": 0.16803872200034675, "one_bit_retained_prefixes": 252, "prefixes_diagnosed": 26848, "status": "running"}
+{"completed_seeds": 832, "elapsed_seconds": 0.18140758500067022, "one_bit_retained_prefixes": 252, "prefixes_diagnosed": 29796, "status": "running"}
+{"completed_seeds": 896, "elapsed_seconds": 0.19514338899989525, "one_bit_retained_prefixes": 277, "prefixes_diagnosed": 32586, "status": "running"}
+{"completed_seeds": 960, "elapsed_seconds": 0.209307181999975, "one_bit_retained_prefixes": 311, "prefixes_diagnosed": 35298, "status": "running"}
+{"completed_seeds": 1023, "elapsed_seconds": 0.23264662500059785, "one_bit_retained_prefixes": 312, "prefixes_diagnosed": 38151, "status": "completed"}
