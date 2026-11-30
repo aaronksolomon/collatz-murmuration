@@ -1,0 +1,9 @@
+{"actual_cut_checks": 9, "completed": 1, "fixture": "native-108-quarter-aligned", "status": "verified"}
+{"actual_cut_checks": 72, "completed": 2, "fixture": "native-41-quarter-aligned", "status": "verified"}
+{"actual_cut_checks": 558, "completed": 3, "fixture": "native-onyx-485-weak-alignment", "status": "verified"}
+{"actual_cut_checks": 567, "completed": 4, "fixture": "native-19-ascending-negative-bits", "status": "verified"}
+{"actual_cut_checks": 570, "completed": 5, "fixture": "closure-one-nonsurviving", "status": "verified"}
+{"actual_cut_checks": 573, "completed": 6, "fixture": "closure-two-nonsurviving", "status": "verified"}
+{"actual_cut_checks": 578, "completed": 7, "fixture": "alternating-r2-lift-one", "status": "verified"}
+{"actual_cut_checks": 595, "completed": 8, "fixture": "alternating-r8-lift-one", "status": "verified"}
+{"actual_cut_checks": 660, "completed": 9, "fixture": "alternating-r32-lift-one", "status": "verified"}
