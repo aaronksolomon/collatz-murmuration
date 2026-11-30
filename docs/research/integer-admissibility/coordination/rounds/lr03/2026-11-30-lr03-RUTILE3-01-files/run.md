@@ -179,3 +179,34 @@ selection are preserved; no background process remains.
 
 
 
+
+## Preregistered fixed source replay — RU3-3, before execution
+
+The MICA3 analytic source is now used in RU3-U(tau). This fixed replay tests
+whether its four stored native witness records reproduce with the exact frozen
+LR02 evaluator bytes. It does not test or rerun the original MICA seed panel.
+
+Inputs are exactly MICA3 requests.jsonl, Git blob
+61ee3c7984a946a97c4e2ec89374f80bdc29012f, and witnesses-01.jsonl, blob
+e3ba32edb70b2a84df3510a55e132aa863f89496. The four (seed,offset,length)
+tuples are (3643,0,73), (6,0,2), (5673,0,121), (4103,0,12), in that order.
+Source record evaluator SHA256 is 0e2cac2905400a8abf641ad1ce64f914e6e4d7ffa75715f009370f6591ddfa5e.
+The already pinned exact frozen evaluator has SHA256 944deb66f85f934c7971078c83d565894c86ad144fb3be6d585a58d7862c19ae.
+The former equals the latter byte sequence with one appended newline; this
+does not by itself establish equality of all computed fields.
+
+Preserve source snapshots under mica-requests-source.jsonl and
+mica-witnesses-source.jsonl in this owned directory. Run exactly four
+evaluate_request calls with unchanged request objects and byte-exact evaluator.
+Save unchanged-schema outputs as witnesses-03.jsonl, reproducible requests
+as requests-03.jsonl, verifier peer_replay.py and peer-replay-receipt.json.
+Compare every recursively parsed field, permitting only the exact anticipated
+evaluator_sha256 metadata difference; preserve any other difference and stop
+the equivalence claim. Verify frozen dependency bytes before execution.
+
+Limits: four fixed requests, no seed/phase search, expected under one second,
+hard ten-second execution ceiling, under one MB new output. Command:
+python3 -B OWN_FILES/peer_replay.py. No source peer file or evaluator is edited.
+A complete match except hash validates canonical routing of these fixed
+records; it does not certify original panel counts or any asymptotic theorem.
+Unexpected discrepancies remain evidence and do not trigger a larger search.
