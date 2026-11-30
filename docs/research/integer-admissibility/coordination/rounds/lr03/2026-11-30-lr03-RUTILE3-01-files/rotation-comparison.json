@@ -1,0 +1,68 @@
+{
+  "actual_minimum": "31",
+  "actual_source_first_mismatch": {
+    "actual_bit": 0,
+    "index": 48,
+    "prescribed_bit": 1,
+    "state": "650"
+  },
+  "coarse_rotated_share_bound": {
+    "denominator": "106280688298487213846694426653841857569",
+    "numerator": "11997917230358032562953249"
+  },
+  "cut": 25,
+  "elapsed_seconds": 0.024567450999711582,
+  "evaluator_sha256": "944deb66f85f934c7971078c83d565894c86ad144fb3be6d585a58d7862c19ae",
+  "expected_rotated_address": "5484795781960962146335",
+  "heavy_pair": [
+    "31",
+    "47"
+  ],
+  "heavy_pair_correction": {
+    "denominator": "279",
+    "numerator": "284"
+  },
+  "original_end": "650",
+  "original_error": {
+    "denominator": "377584855110326276119487",
+    "numerator": "9444732965739290427392"
+  },
+  "original_root_share": {
+    "denominator": "377584855110326276119487",
+    "numerator": "387029588076065566546879"
+  },
+  "original_row": [
+    73,
+    46
+  ],
+  "original_start": "649",
+  "original_word_id": "77ad768cd2938b55c78a0a2cb723388287878e959089ef2f0eb0efcc88d62a63",
+  "pair_supplies_half_threshold_exact": true,
+  "prefix_odd_count": 13,
+  "required_threshold_product": {
+    "denominator": "17725876239305002191858",
+    "numerator": "18307671085391791523321"
+  },
+  "rotated_error": {
+    "denominator": "3191025917783449309066275009254664225638105",
+    "numerator": "3191025917783449309047790606996679493156864"
+  },
+  "rotated_root_share": {
+    "denominator": "3191025917783449309066275009254664225638105",
+    "numerator": "18484402257984732481241"
+  },
+  "rotated_survives": true,
+  "rotated_word_id": "06acb22b803c130164d012f553fba2ae05d5000f31905168b1fe352ec3b530b0",
+  "seam_lift_t": "19485909",
+  "signed_displacement": "1",
+  "source_record": "witnesses-01.jsonl:selected-early-b1",
+  "source_work": "CHERT3/01 blob 20484a4ca7bfb99e908b0810db905e502c87601a; RUTILE3/01",
+  "status": "completed",
+  "suffix_length": 48,
+  "suffix_modulus": "281474976710656",
+  "suffix_odd_count": 33,
+  "transported_root": {
+    "denominator": "581794846086789331463",
+    "numerator": "18484402257984732481241"
+  }
+}
