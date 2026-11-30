@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "bytes": 23149,
+      "path": "docs/research/integer-admissibility/coordination/rounds/lr03/2026-11-30-lr03-CHERT3-01-files/check_phase.py",
+      "sha256": "88061519cc2208bb48df973618ad30df4334b74c7bed7cfc33a7f8a0312130f1"
+    },
+    {
+      "bytes": 10377,
+      "path": "docs/research/integer-admissibility/coordination/rounds/lr03/2026-11-30-lr03-CHERT3-01-files/requests.jsonl",
+      "sha256": "25f65441a3a370146f53586ce4581cceb48accbf3443c9da852da4d4155590fa"
+    },
+    {
+      "bytes": 30060,
+      "path": "docs/research/integer-admissibility/coordination/rounds/lr03/2026-11-30-lr03-CHERT3-01-files/witnesses-01.jsonl",
+      "sha256": "0780f68360ab4d48073f56b39b688c0c0275e916a3599e42af39377d4daebe4f"
+    },
+    {
+      "bytes": 275937,
+      "path": "docs/research/integer-admissibility/coordination/rounds/lr03/2026-11-30-lr03-CHERT3-01-files/phase-checks.jsonl",
+      "sha256": "87710289cc680a4157ada941f6cac9cc56f78b3afdb0678ac1ea7a4d33bbf00f"
+    }
+  ],
+  "baseline_commit": "c6668b193b504d5a14bdbd0b7912527ab82abdc4",
+  "counts": {
+    "ascending_objects": 2,
+    "closure_objects": 2,
+    "cut_records": 219,
+    "evaluated_objects": 21,
+    "exact_checks": 4387,
+    "failed_actual_rotation_joins": 185,
+    "ordinary_address_bound_cases": 59,
+    "padded_family_survival_mismatches": 4,
+    "paid_actual_rotations": 34,
+    "requests": 16,
+    "retained_band_nonclosure_objects": 17,
+    "survival_guard_cases": 22
+  },
+  "elapsed_seconds": 0.04626118099986343,
+  "failure": null,
+  "frozen_sources": [
+    {
+      "git_blob": "56e62dadf9e3809afb478493cf2896d322008c88",
+      "path": "docs/research/integer-admissibility/coordination/rounds/lr02/2026-11-26-lr02-CPR1-01-files/evaluate.py",
+      "sha256": "944deb66f85f934c7971078c83d565894c86ad144fb3be6d585a58d7862c19ae"
+    },
+    {
+      "git_blob": "8295b66ac1773c2700456e985a1833ed8fe13f25",
+      "path": "collatz/cycles.py",
+      "sha256": "eee56de0f116a31dab1457b43d40c0d0fde038be6de13ec33212e9674ac7e4dd"
+    },
+    {
+      "git_blob": "ff5af6a797d56c6e8182ecc01c69b54d6bae902f",
+      "path": "collatz/word_alignment.py",
+      "sha256": "e8e7e17be9ed6597c16218e1ef2898db6bbb2d9d39ba660dc17e8b1a4b850412"
+    }
+  ],
+  "limits": {
+    "bytes": 5000000,
+    "cut_records": 1000,
+    "length": 34,
+    "requests": 24,
+    "seconds": 30
+  },
+  "python": "3.12.14",
+  "schema": "chert3-fixed-phase-checks-v1",
+  "scientific_scope": "Predetermined fixtures check exact C5/C6 arithmetic and counterexample joins. Passing is not uniform coverage, a new search, or proof of raw-tail decay.",
+  "status": "passed",
+  "streamed_evidence_bytes": 316374
+}
