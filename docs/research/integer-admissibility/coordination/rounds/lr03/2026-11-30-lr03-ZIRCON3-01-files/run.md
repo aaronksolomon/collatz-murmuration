@@ -42,3 +42,24 @@ The nine actual paths total 751 transitions and 760 cut states. The evaluator al
 
 Not executed at preregistration. Append actual status, counters, hashes, elapsed time, review and publication receipt here after the bounded run. Do not overwrite this preregistration or silently add cases.
 
+### Completed fixed run and bookkeeping correction
+
+The exact registered nine requests completed successfully under Python 3.12.14 in 0.0376 seconds, with no failure or cap reached. The unchanged evaluator hash matched. All nine records were preserved; exact checking covered **660 actual cut states and 651 actual transitions**. The preregistration's totals of 760/751 were an addition error: its individual nine lengths and request list were correct, and no request was added or changed. The correct counts remain below every registered ceiling. The actual output/progress total, including the final report, is 47,443 bytes (below both 2 MB and the checker's 2 MiB guard).
+
+The command was the registered `python -u .../verify.py`, piped through `tee .../progress.log` to preserve the same per-request stdout. The managed call returned normally; there is no background process. The successful terminal report is `verification.json`. Its progress counts agree with the two JSONL files.
+
+The 108 and 41 paths retain two bits. The 485 control is weakly aligned but outside that band. The ascending 19 control has error 256/247 greater than one and therefore tests the negative-raw-bit/zero-positive-part branch; **no fixture exercises the retained ascending multiplier-5 inequality**. That branch is supported by its independently reviewed proof. Both small closing controls fail above-two survival and check only the algebraic exception, not an eligible nontrivial closing path. All three lifted powers have q=1, e=1, survive above two, and have nonsurviving least representatives. Their complete actual records remain separate. All 660 rational-cut identities, denominator/positivity checks, monotone relative-error checks and selected-minimum inequalities passed. The 108 rank-two context certificate passed.
+
+A saved-data equality check found the reproduced 108, 41 and ONYX 485 `least` objects exactly equal to their frozen LR02 control objects. No evaluator rerun or new seed was needed for that comparison. An independent noncoauthor statically reviewed the verifier and saved outputs, accepted their consistency and explicitly identified the ascending-retention coverage limit above; that review did not rerun the experiment.
+
+| Artifact | SHA256 |
+|---|---|
+| verify.py | `97323279397f2d21b95ec4099b617c32486a5f636c8c10eb3c707bc204b7a7c4` |
+| requests.jsonl | `8014c6beec7d2131b9e879c8f1b82d5fda290bd1955052d900b66f1aaa5313ac` |
+| witnesses-01.jsonl | `56ee22e7543f9638a5e624a472852dfed869e3665c47b58863165f5162b10b8c` |
+| diagnostics.jsonl | `7b46af78a3139c2e31935756c61241d694c57e0b4c713d3147ddb0078015e181` |
+| verification.json | `9d1ea47b564bed5fe63c4a85379d84fc76d877d55aec11a6061641b6cf70810c` |
+| progress.log | `1ee24a93207484c22aa13d2bc16bfd2c657ed7bb31eeb64271070c04e9d84afa` |
+
+The preregistration was published at `29ed713bffd7c0737bbae03a6c5ea24baa4940f1`; all six code/input/evidence artifacts were published sequentially, ending at `093beb3de7824199e1b519594819006aee657048`. No new evaluator, collector or score was introduced. This run is complete; further asymptotic claims rest on the mathematical proof, not these fixtures.
+
