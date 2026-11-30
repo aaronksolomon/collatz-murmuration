@@ -1,0 +1,80 @@
+{
+  "counts": {
+    "eligible_prefixes": 363214,
+    "failures": 0,
+    "half_dominant_ascending": 0,
+    "half_dominant_closing": 0,
+    "half_dominant_positive_raw": 51320,
+    "half_dominant_prefixes": 51320,
+    "seeds_completed": 8190,
+    "shortcut_transitions": 443854
+  },
+  "domain": {
+    "max_steps": 512,
+    "seed_first": 3,
+    "seed_last": 8192,
+    "termination": "before endpoint at or below two"
+  },
+  "elapsed_seconds": 2.282259755999803,
+  "failures": [],
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "selected": {
+    "best_alignment_contrast": {
+      "beta": "2128923357259912824947101/9444732965739290427392",
+      "end": "3644",
+      "length": 73,
+      "minimum_odd": "31",
+      "raw_error": "9444732965739290427392/2119478624294173534519709",
+      "remaining_odds_from_first_minimum": 27,
+      "root_share": "2128923357259912824947101/2119478624294173534519709",
+      "row": [
+        73,
+        46
+      ],
+      "seed": "3643"
+    },
+    "best_half_dominant_alignment": {
+      "beta": "1/2",
+      "end": "5",
+      "length": 2,
+      "minimum_odd": "3",
+      "raw_error": "2/3",
+      "remaining_odds_from_first_minimum": 1,
+      "root_share": "1/3",
+      "row": [
+        2,
+        1
+      ],
+      "seed": "6"
+    },
+    "longest_half_dominant": {
+      "beta": "2592548317207160865939720418336651453/2658455991569831745807614120560689152",
+      "end": "17",
+      "length": 121,
+      "minimum_odd": "11",
+      "raw_error": "15036227088318968354287865465891257843712/15038819636636175515153805186309594495165",
+      "remaining_odds_from_first_minimum": 1,
+      "root_share": "2592548317207160865939720418336651453/15038819636636175515153805186309594495165",
+      "row": [
+        121,
+        71
+      ],
+      "seed": "5673"
+    },
+    "observed_lift_half_dominant": {
+      "beta": "3089/4096",
+      "end": "731",
+      "length": 12,
+      "minimum_odd": "487",
+      "raw_error": "13811712/13814801",
+      "remaining_odds_from_first_minimum": 1,
+      "root_share": "3089/13814801",
+      "row": [
+        12,
+        6
+      ],
+      "seed": "4103"
+    }
+  },
+  "status": "completed"
+}
