@@ -144,3 +144,38 @@ transferring it to the actual visited state. Do not expand beyond this fixed
 comparison.
 
 
+## RU3-2 completed and independently replayed
+
+The one derived rotation and preserved original were independently replayed;
+all exact checks passed. Original 649->650 has row 73/46, first minimum 31
+at index 25, 13 prefix odds and 33 suffix odds. The actual rotated continuation
+at state 31 fails at index 48, state 650 (prescribed odd, actual even).
+
+The separate least native rotation has address
+5484795781960962146335 = 31 + 2^48 * 19485909,
+with 3^33 * 19485909 = -1 modulo 2^25. Its exact root share is about
+5.79262053466e-21. It survives and has distinct sources, but it is a separate
+arithmetic witness. The tiny rotated share does not erase original alignment.
+
+The actual pair 31,47 has correction product 284/279. Squaring this product
+exceeds exp(L_kappa) exactly, so it supplies more than half the required
+one-bit threshold correction. It supplies about 55.0012% of L_kappa,
+not 55% of the full observed correction.
+
+Elapsed fixed check: approximately 0.0246 seconds; one new request and one
+new full witness record. Total delivered evidence is 26 records across the
+two enumerated shards, with 23 distinct (word,start) objects.
+
+Independent evidence_and_delta_audit accepted the original replay, derived
+record, literal first seam mismatch, exact address/root formulas and rational
+half-threshold comparison. No new candidate search was performed in this check.
+
+Fixed artifact SHA-256:
+- rotation_check.py: eaf004fd7c274b41fe6e43fbd7a1d9175d8f8a7150bfe3e05eb3073cf2a8b28e
+- rotation-comparison.json: 4202206ddc8bcadb75b1614d001fee7b6493fbdc9a1f618362e608ff07fa0182
+
+All declared experiments are complete. Raw evidence and preregistered
+selection are preserved; no background process remains.
+
+
+
