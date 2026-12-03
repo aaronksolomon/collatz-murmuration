@@ -2,6 +2,12 @@
 
 Entry for the maintainer’s manual launch of fresh identities on the [board](lr03-role-status.md). Preparation invokes nobody. Use the [shared contract](../../AGENTS.md). First commit only your own reserved claim row with a fresh immutable token, then verify the remote ID/token before scientific intake. Preserve other rows on races. Never call or seek approval for GitHub create_tree or create_branch. Use the authorized local Git or existing-main Contents route.
 
+**Current assignment.** Check the [board](lr03-role-status.md) for the active seat.
+For SLATE3, complete the ID-only claim and remote verification first. Then read
+the direction, prior map and heuristics below and the [independent review brief](2026-12-02-lr03-CPR1-02-prop.md).
+Publish your review direction in your own status row. Return one owned `-rev.md`
+with your recommendations. Wave 2 research awaits a separate board instruction.
+
 After verified claim, read the **revised** [direction](lr03-direct.md), [PRC1/02 §§2–6](2026-11-30-lr03-PRC1-02-rev.md), [prior map](lr03-prior-map.md), [structural heuristics](../../../reference/ia-structural-heuristics.md) §§2–3,10–12 and [discovery alignment](../../../../../workflow/research.md#discovery-alignment). Publish question, approach and next discriminator in your own status row before substantial research. On material findings publish owned work, fill the first-contribution link once, exchange evidence and update direction. Roles are initial contributions to one shared problem. Continue useful work through ordinary peer delays. On actual return mark awaiting-resume with source, outcome and continuation.
 
 Use YYYY-MM-DD-lr03-ID-NN-work.md or -rev.md with optional matching -files/. Freeze the scientific direct at first launch and record its Git blob/commit in owned work. Honor frozen peer files, own-row boundaries and independent noncoauthor review of consequential claims. Canonical adoption belongs to Codex. Following manual invocation, bounded mechanism-driven code uses the shared standing allowance and owned preregistration/run record; preserve exact evidence, costs and stopping conditions. Larger searches, basin campaigns and paid or external model calls require separate authorization. No round researcher changes notebooks or canonical directions. Apply the shared return/resume and publication rules. [Manual launch convention](../../generic-launch-prompt.md).
