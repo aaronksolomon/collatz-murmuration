@@ -85,3 +85,68 @@ and nonvanishing together, with its different map explicit.
 ## Outcome
 
 Pending; no numerical execution at preregistration.
+
+## Fixed execution and corrective saved-data replay
+
+All six declared requests were evaluated once through the pinned unchanged
+evaluator and saved before derived diagnostics. The first diagnostic pass
+stopped at an overly strong assertion: for seed 65, the second odd source
+49 has 7-adic valuation two. Its private-prime matrix is diag(1,2), with
+determinant two, rather than the identity. The CRT proof requires only
+positive diagonal entries and zero off-diagonal entries; exact rank two is
+unchanged. Preserve the original script as check_fixed-initial.py and the
+incident in failed-run-receipt.json.
+
+The repaired check_fixed.py consumes the preserved six records with
+--from-saved. It makes zero further official evaluations and changes no raw
+witness. The repair explicitly records the actual nonzero minor determinant.
+The original failed pass completed 272 check groups before its assertion;
+the corrective pass completed all 277. Thus there are 277 distinct groups
+and 549 completed executions including corrective repetitions, plus the
+additional failed assertion. This corrective saved-data replay exceeds the
+original 300-group single-pass plan if executions are counted cumulatively.
+Each individual pass stayed below 300 groups and 30 seconds. No input domain
+or search was enlarged, and no earlier preregistration is rewritten.
+
+The completed diagnostic pass took about 0.0189 seconds and wrote 26,682 bytes
+across requests, official witnesses and exact-checks.json. The four selected
+commutators are 817, -237, 35 and 35 as predicted. The rank-two and rank-three
+valuation minors have determinants two and one, respectively. Independent
+replay and evidence audit subsequently passed, as recorded below.
+
+Reproduce from preserved official data without another evaluation:
+
+```bash
+python3 -u OWN_FILES/check_fixed.py --from-saved
+```
+
+That command requires exact-checks.json not to exist. For a fresh full
+reproduction, use --output-dir with a new empty directory; it retains the
+same six hardcoded inputs. Do not overwrite the delivered evidence.
+
+## Independent completion and source checks
+
+The noncoauthor evidence_and_delta_audit made exactly six independent calls
+to the pinned unchanged evaluator and matched all six complete saved records.
+It also checked 23 selected existing-fixture diagnostic groups; these are
+reported separately from the primary 277 distinct groups. It performed no
+candidate search, no new-input evaluation and no full diagnostic rerun.
+Elapsed independent run time: 0.0277 seconds.
+
+The initial failed code is preserved, SHA-256
+a740d027b90b6abaf551aaef1a69b9435d0796a0d34760133134eff4e0d251a0.
+The corrected checker is SHA-256
+da1288388c6db13746fe5d0dcc505f72339558bf4defa003ab07fff125d963cf.
+The immutable independent-replay-receipt.json has SHA-256
+064e3d548f897373834b769612e335027f4bbae2181fbef9ce9a7533424b8d20.
+Its run-document hash refers to the earlier version it actually read; this
+completion entry is a later append. A later static check also matched the
+preserved initial code to its reported hash, without rerunning it or changing
+the receipt. Only the saved-data option, valid private-prime assertion,
+actual determinant and receipt flag differ in the corrected checker.
+
+All declared computations are closed. No background process remains.
+The owned manifest records final delivered file sizes and SHA-256 values;
+the official collection consists only of this directory's witnesses-01.jsonl
+and its six enumerated requests, never the diagnostic or separate-map files.
+
