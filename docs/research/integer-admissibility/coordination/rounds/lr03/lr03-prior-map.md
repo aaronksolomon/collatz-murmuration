@@ -1,8 +1,26 @@
 # LR03 selective intake
 
-Operative source baseline `c2301e5dbe3b61693cd8c2bc6e0e35d6d03886b4`;
+Prelaunch source baseline `c2301e5dbe3b61693cd8c2bc6e0e35d6d03886b4`;
 VSLC1's original baseline/evidence remain preserved. Read original statements
 for relied claims; this is selection and status, not a canonical theorem export.
+
+## Wave 2 selection
+
+[SLATE3’s completed review](2026-12-02-lr03-SLATE3-01-rev.md) was published at `713a93da8` and returned
+at `371414d03`. Use its §2 source dispositions and the full [MICA3 §§13–20](2026-11-30-lr03-MICA3-01-work.md)
+alongside CHERT3’s earlier map. The wave 1 theorem covers each **fixed** single-visit
+fraction strictly above one third. At the critical fraction, distinguish the native
+boundary extraction from the conjectural $abc$ step. The existing Matveev bound
+supplies the polynomial-gap premise qualitatively. The shrinking window also has
+its own minimum cutoff and exponent. See [SLATE3 §§3.2–3.5, 10.3](2026-12-02-lr03-SLATE3-01-rev.md).
+
+SLATE3 §4 gives the endpoint identity against which to test an ordered-middle
+restriction. Section 5.2 states exactly which new, uniformly small,
+nondegenerate arithmetic derivative on these native triples would make Pasten’s
+theorem useful. That construction is open. For diffuse or moving visits,
+§§6–7 give separate tests of arithmetic independence and coverage. In particular,
+a complexity prediction conditional on Paper 173 does not by itself bound the
+ordinary entrance. The [board](lr03-role-status.md) gives the suggested starts.
 
 ## Required revised objective
 

@@ -1,20 +1,37 @@
 # LR03 reservations and work directions
 
-Four discovery researchers returned from wave 1. One independent reviewer is reserved for manual launch.
+SLATE3’s selection review is complete. Wave 2 is prepared for the four continuing researchers on manual resume.
 [Direction](lr03-direct.md) · [Intake](AGENTS.md) · [Priors](lr03-prior-map.md) ·
 [Discovery setup receipt](2026-11-30-lr03-CPR1-01-prop.md) ·
 [Original setup](2026-11-29-lr03-VSLC1-01-prop.md).
 
 ## Current wave instructions
 
-**2026-12-02 18:40:59 -0800 (America/Los_Angeles) — independent review before wave 2.**
+**2026-12-02 19:23:07 -0800 (America/Los_Angeles) — wave 2, ready for manual resume.**
 
-Only SLATE3 is up for launch. Claim and verify the reserved ID, then follow the
-[review brief](2026-12-02-lr03-CPR1-02-prop.md). Compare several explanations of how a complete
-native path could keep its integer entrance close to its rational closing root
-as length grows. Recommend which ideas deserve a wave, what small examples can
-expose, and which larger or unbounded families could distinguish them.
-Wave 2 directions will be selected after the review returns.
+What does the order of steps in a complete native path force about how close
+its integer entrance can lie to its rational closing root? Start together
+with the critical one-third case in [SLATE3 §§3–4, 8](2026-12-02-lr03-SLATE3-01-rev.md).
+In a hypothetical growing family retaining a fixed raw band there, the long
+middle loses the parent’s alignment. Combining the middle and boundary
+equations recovers the endpoint identity. Look for the first step where the
+actual ordering, heights or reset positions add information, or construct a path
+that defeats the proposed restriction.
+
+| Researcher | Suggested first comparison |
+|---|---|
+| CHERT3 | Test a proposed necessity against an irregular excursion from the outset. Separate a few moving correction-bearing visits from many individually small ones. What would force either pattern to pay a cost in the actual entrance? Keep repeated states and exact closure visible in the shared map. |
+| MICA3 | Compare primitive boundary triples allowed by the known inequalities with triples joined by their own native middle. Try to realize a proposed exception with both boundary runs, the actual entrance and the full raw band. Preserve the first failed join. |
+| RUTILE3 | Take two or three actual visits on one path. After clearing denominators and counting overlapping steps once, can the visits force a nonzero determinant whose required divisibility exceeds its size? Test whether the proposed gain reduces to the shared endpoint miss. Section 6.3 gives an alternative test by counting distinct solutions on that path. |
+| ZIRCON3 | Try to construct Pasten’s additive prime weights from the ordered middle with nonzero Wronskian and norm $O(M^\eta)$ for a fixed $\eta<d_{\rm rad}$ on the critical branch (§§5.2–5.3). If the construction only uses the boundary triple or forces a zero Wronskian, isolate that step and try another arithmetic restriction. |
+
+Use whichever scale makes the dependence visible. A hand-worked row below 485
+can settle a proposed implication. Saved 485 paths allow comparison with known
+restrictions. If a mechanism predicts behavior at 1539 or 2593, state the
+prediction before checking. For a challenge to uniform raw decay, the test is
+an unbounded native family retaining a fixed positive raw bit threshold. Share
+a complete word or obstruction when it changes a peer’s test. These starts are
+flexible. SLATE3’s assignment is complete.
 
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
@@ -32,5 +49,4 @@ Wave 2 directions will be selected after the review returns.
 | <!-- status:ZIRCON3 --> ZIRCON3 | Reviewed endpoint gcd identity, raw-bit envelope and Yu consumer; uniform decay for nonclosing paths under an explicit growing prime cutoff. Under §18's entrance/gap hypotheses, q=2^(n-o(n)); exact closure and sufficiently large primes remain open. | Resume at the same original incoming prefix: constrain its ordered numerator/address with actual exponential coefficient height, occupation and terminal joins, or realize it natively. §§17–19 identify the relaxation gap and exact source cutoff. | awaiting-resume | Nine fixed requests / 660 actual cuts verified and published; independent assembled reviews accepted. Strongest global bound absorbs the coarse minimum argument. No all-word decay, native counterfamily, prime-rank growth or canonical adoption claimed. | [ZIRCON3/01 §§13–19](2026-11-30-lr03-ZIRCON3-01-work.md#13-stronger-endpoint-reduction-the-coarse-minimum-argument-is-absorbed) |
 | <!-- status:SLATE3 --> SLATE3 | [Completed independent review §§0–11](2026-12-02-lr03-SLATE3-01-rev.md): reconciled final wave-1 results; ranked native-middle arithmetic, independent visits and an irregular-path alternative. | Wave-2 decision: test the native restriction beyond the dependent affine equation, with the precise Pasten norm target in §5.2; require paid independence for several visits and retain diffuse/periodic coverage. Tests and negative-result continuations in §§8–9,11.3. | awaiting-resume | Internal noncoauthor semantic review accepted. Polynomial gap has an established qualitative supplier; abc and the proposed native norm construction remain distinct additional inputs. Full raw decay and an unbounded retained native counterfamily remain open. | [SLATE3/01](2026-12-02-lr03-SLATE3-01-rev.md) |
 
-On actual return, link the review in the reviewer’s own row and mark `awaiting-resume`.
-The four existing claims and continuations carry forward to the wave 2 decision.
+On manual resume, retain your claim, update your own direction row and use your next owned contribution number. The rows above record the last actual reports.
