@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-02",
+  "files": [
+    {
+      "bytes": 12581,
+      "path": "check_fixed-initial.py",
+      "sha256": "a740d027b90b6abaf551aaef1a69b9435d0796a0d34760133134eff4e0d251a0"
+    },
+    {
+      "bytes": 13366,
+      "path": "check_fixed.py",
+      "sha256": "da1288388c6db13746fe5d0dcc505f72339558bf4defa003ab07fff125d963cf"
+    },
+    {
+      "bytes": 11300,
+      "path": "exact-checks.json",
+      "sha256": "e26564fe6a0d54068d7bb8fef9df82df9add5c50a9aeaa524e9e74fbd5eb8889"
+    },
+    {
+      "bytes": 668,
+      "path": "failed-run-receipt.json",
+      "sha256": "49c0ddc3b7b15c0630369ca8eec11542e753e84d60306fddd35e9e7affbf5695"
+    },
+    {
+      "bytes": 10463,
+      "path": "independent-replay-receipt.json",
+      "sha256": "064e3d548f897373834b769612e335027f4bbae2181fbef9ce9a7533424b8d20"
+    },
+    {
+      "bytes": 17135,
+      "path": "independent_replay.py",
+      "sha256": "36c44bbb3b361b1cc141d3ae31ddd315aee70e3ac88cc99ebe6224d880801d4b"
+    },
+    {
+      "bytes": 2553,
+      "path": "references/sources.md",
+      "sha256": "a6d6db1e7ef264d810c8ebdb01b39e154548617638cb46e55b5bb4eff14a11fc"
+    },
+    {
+      "bytes": 3317,
+      "path": "requests-01.jsonl",
+      "sha256": "a6bbcb162a913da32b2b614f154495eeb21e07df550e5873ab2290fc1421d053"
+    },
+    {
+      "bytes": 8506,
+      "path": "run.md",
+      "sha256": "b895ea9794e788f53315f12252c3bc4d0ddfa3e2a73d3e86c5351f332bf0b45c"
+    },
+    {
+      "bytes": 12065,
+      "path": "witnesses-01.jsonl",
+      "sha256": "f786bacaab3224ee400b85287b8e0463b5e16fb71a1cc762f476deaeeaae0363"
+    }
+  ],
+  "historical_failed_script": "check_fixed-initial.py",
+  "official_requests": [
+    "requests-01.jsonl"
+  ],
+  "official_witness_shards": [
+    "witnesses-01.jsonl"
+  ],
+  "owner": "RUTILE3",
+  "preregistration_commit": "061eaacc715a9172b658e39cf25d98b0dc6199ba",
+  "primary_corrected_script": "check_fixed.py",
+  "schema": "rutile3-02-owned-artifact-manifest-v1",
+  "separate_map_is_not_an_official_witness": true,
+  "source_register": "references/sources.md",
+  "total_listed_bytes": 91954,
+  "total_official_records": 6
+}
