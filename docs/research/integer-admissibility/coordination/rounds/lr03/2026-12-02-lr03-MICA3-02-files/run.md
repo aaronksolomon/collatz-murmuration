@@ -144,3 +144,26 @@ minimum-cost repairs among arbitrary middles, or substitutes for the long
 critical middle.
 
 
+## Fixed-control outcome
+
+Completed in 0.116240613 seconds under Python 3.12.16, exit 0, with zero
+verification failures. Three exact official requests cover 5261 supplied
+native steps. All actual entrances equal their least addresses (lift zero),
+all states remain above two, and all three source lists are distinct.
+
+The observed endpoints/rows are 255 -> 29 on (19,10), the pure-even repair
+to 242 on (4286,13), and the one-odd repair to 242 on (956,14).
+Both repairs pass the exact critical correction bound, theta<1/4, beta<7
+and R<14/x. Least positive congruence exponents are exactly 4273 and 937.
+The evaluator reports exactly the preregistered frozen source hash.
+
+The single 255 boundary tuple has no coupled scalar-feasible closest
+contracting row with n<=512. It remains a boundary-slack/first-reset control;
+it is not labeled a survivor of that complete finite row test.
+
+New output totals 2,969,385 bytes, including 2,964,728 bytes in the unchanged
+official witness schema. The exact three-request list and all output fields
+are retained. No extra requests or enlarged row range were run.
+
+
+
