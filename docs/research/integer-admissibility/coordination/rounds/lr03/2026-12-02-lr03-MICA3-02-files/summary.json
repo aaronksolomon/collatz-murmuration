@@ -1,0 +1,22 @@
+{
+  "status": "complete",
+  "python": "3.12.16",
+  "source_sha256": "362a2bbc682f77a9b5eac1d55940a74ad023f4420aff3107b60213f0170b7ae3",
+  "elapsed_seconds": 0.2016487490000145,
+  "counts": {
+    "boundary_candidates": 26071,
+    "positive_boundary": 25957,
+    "three_unit_minimum": 17347,
+    "static_source_bounds": 1601,
+    "positive_correction_slack": 1599,
+    "coupled_row_trials": 327,
+    "raw_band_rows": 175,
+    "scalar_passing_boundary_tuples": 46,
+    "scalar_passing_rows": 175,
+    "selected_continuations": 16,
+    "native_target_successes": 0
+  },
+  "selection_limit": 16,
+  "boundaries_with_radical_gate": 0,
+  "scope": "Finite fixed-cofactor/count-row probe. No asymptotic exclusion or native counterfamily."
+}
