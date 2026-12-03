@@ -1,0 +1,382 @@
+{
+  "all_six_records_match_exactly": true,
+  "authorization": "Exactly six preregistered independent replays; selected saved-fixture evidence audit",
+  "candidate_searches": 0,
+  "elapsed_seconds": 0.027707916000053956,
+  "evaluator_calls": 6,
+  "failure_and_repair_accounting": {
+    "additional_failed_rank_minor_assertion_not_in_completed_count": 1,
+    "completed_groups_across_initial_and_corrective_passes": 549,
+    "corrected_completed_groups_in_saved_diagnostics": 277,
+    "distinct_groups_in_final_diagnostics": 277,
+    "executed_group_count_exceeds_original_300_if_read_as_cumulative": true,
+    "extra_official_evaluations_during_repair": 0,
+    "initial_completed_groups_reported_and_consistent_with_failure_stage": 272,
+    "initial_script_bytes_not_rerun_or_independently_recovered": true,
+    "repair_consumed_same_six_records": true,
+    "repair_fixed_assertion_not_CRT_mathematics": "Positive diagonal, zero off-diagonal; rank-two determinant is 2, not 1",
+    "reported_initial_script_sha256": "a740d027b90b6abaf551aaef1a69b9435d0796a0d34760133134eff4e0d251a0",
+    "single_pass_plan_departure": true,
+    "this_independent_audit_adds_selected_existing_group_checks": 23
+  },
+  "failures": [],
+  "frozen_source_sha256": {
+    "collatz/cycles.py": "eee56de0f116a31dab1457b43d40c0d0fde038be6de13ec33212e9674ac7e4dd",
+    "collatz/word_alignment.py": "e8e7e17be9ed6597c16218e1ef2898db6bbb2d9d39ba660dc17e8b1a4b850412",
+    "docs/research/integer-admissibility/coordination/rounds/lr02/2026-11-26-lr02-CPR1-01-files/evaluate.py": "944deb66f85f934c7971078c83d565894c86ad144fb3be6d585a58d7862c19ae"
+  },
+  "full_diagnostic_reruns": 0,
+  "independent_script_sha256": "36c44bbb3b361b1cc141d3ae31ddd315aee70e3ac88cc99ebe6224d880801d4b",
+  "input_sha256": {
+    "check_fixed.py": "da1288388c6db13746fe5d0dcc505f72339558bf4defa003ab07fff125d963cf",
+    "exact-checks.json": "e26564fe6a0d54068d7bb8fef9df82df9add5c50a9aeaa524e9e74fbd5eb8889",
+    "failed-run-receipt.json": "49c0ddc3b7b15c0630369ca8eec11542e753e84d60306fddd35e9e7affbf5695",
+    "requests-01.jsonl": "a6bbcb162a913da32b2b614f154495eeb21e07df550e5873ab2290fc1421d053",
+    "witnesses-01.jsonl": "f786bacaab3224ee400b85287b8e0463b5e16fb71a1cc762f476deaeeaae0363"
+  },
+  "new_fixture_inputs": 0,
+  "preregistration_commit": "061eaacc715a9172b658e39cf25d98b0dc6199ba",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "records": [
+    {
+      "actual_end": "107",
+      "actual_endpoint_inclusively_distinct": true,
+      "actual_lift": "0",
+      "actual_start": "108",
+      "actual_survives_above_two": true,
+      "all_structured_fields_equal": true,
+      "fresh_record_canonical_sha256": "1a642f678bdd7e839c4ff4d2eecc26685386198a2f2151fc854618468bc37de6",
+      "index": 1,
+      "label": "retained-108",
+      "least_address": "108",
+      "least_survives_above_two": true,
+      "odd_source_distinct": true,
+      "request_equal": true,
+      "root_share": {
+        "denominator": "351",
+        "numerator": "287"
+      },
+      "row": [
+        8,
+        5
+      ]
+    },
+    {
+      "actual_end": "8",
+      "actual_endpoint_inclusively_distinct": true,
+      "actual_lift": "0",
+      "actual_start": "9",
+      "actual_survives_above_two": true,
+      "all_structured_fields_equal": true,
+      "fresh_record_canonical_sha256": "948c0f963888468875d261818c994124a2e5971203a0d5c48662762da308b8f3",
+      "index": 2,
+      "label": "parent-9",
+      "least_address": "9",
+      "least_survives_above_two": true,
+      "odd_source_distinct": true,
+      "request_equal": true,
+      "root_share": {
+        "denominator": "2655",
+        "numerator": "1631"
+      },
+      "row": [
+        10,
+        6
+      ]
+    },
+    {
+      "actual_end": "5",
+      "actual_endpoint_inclusively_distinct": true,
+      "actual_lift": "0",
+      "actual_start": "14",
+      "actual_survives_above_two": true,
+      "all_structured_fields_equal": true,
+      "fresh_record_canonical_sha256": "ee24fa05204efb35191695fc5b9c5022480a14c2335d8d9614d999b63c3e36b5",
+      "index": 3,
+      "label": "middle-14",
+      "least_address": "14",
+      "least_survives_above_two": true,
+      "odd_source_distinct": true,
+      "request_equal": true,
+      "root_share": {
+        "denominator": "1225",
+        "numerator": "73"
+      },
+      "row": [
+        8,
+        4
+      ]
+    },
+    {
+      "actual_end": "37",
+      "actual_endpoint_inclusively_distinct": true,
+      "actual_lift": "4",
+      "actual_start": "65",
+      "actual_survives_above_two": true,
+      "all_structured_fields_equal": true,
+      "fresh_record_canonical_sha256": "8b0c2b49cd824af568283fd92765f6c9b744d6680c1e90886084ec3d7de8c4dc",
+      "index": 4,
+      "label": "rank-two",
+      "least_address": "1",
+      "least_survives_above_two": false,
+      "odd_source_distinct": true,
+      "request_equal": true,
+      "root_share": {
+        "denominator": "65",
+        "numerator": "1"
+      },
+      "row": [
+        4,
+        2
+      ]
+    },
+    {
+      "actual_end": "2863",
+      "actual_endpoint_inclusively_distinct": true,
+      "actual_lift": "106",
+      "actual_start": "6785",
+      "actual_survives_above_two": true,
+      "all_structured_fields_equal": true,
+      "fresh_record_canonical_sha256": "094db9bbcecbecf1cf11812eb42260deda7447e414897333eb8aa5ed479d2bcc",
+      "index": 5,
+      "label": "rank-three",
+      "least_address": "1",
+      "least_survives_above_two": false,
+      "odd_source_distinct": true,
+      "request_equal": true,
+      "root_share": {
+        "denominator": "6785",
+        "numerator": "1"
+      },
+      "row": [
+        6,
+        3
+      ]
+    },
+    {
+      "actual_end": "19",
+      "actual_endpoint_inclusively_distinct": true,
+      "actual_lift": "2",
+      "actual_start": "2154",
+      "actual_survives_above_two": true,
+      "all_structured_fields_equal": true,
+      "fresh_record_canonical_sha256": "03ec66992379018b0514c908cbc2c5e153f2c8078cded23e974dc89c56f4efd5",
+      "index": 6,
+      "label": "cubic-power",
+      "least_address": "106",
+      "least_survives_above_two": false,
+      "odd_source_distinct": true,
+      "request_equal": true,
+      "root_share": {
+        "denominator": "31233",
+        "numerator": "1"
+      },
+      "row": [
+        10,
+        2
+      ]
+    }
+  ],
+  "reviewer": "evidence_and_delta_audit",
+  "run_document_sha256_at_audit": "d6d7913b53bb105f4ba4a3cf00ff120dc6f64c7133249d2ca765da085dbcaee2",
+  "schema": "rutile3-02-independent-saved-evidence-audit-v1",
+  "scope": "Six fixed controls; selected exact evidence audit, not a search, critical survivor, asymptotic family, or proof of universal formulas",
+  "selected_check_groups": 23,
+  "selected_checks": [
+    {
+      "K": "817",
+      "cut": 5,
+      "denominator": 256,
+      "kind": "selected_commutator",
+      "label": "retained-108"
+    },
+    {
+      "K": "-237",
+      "cut": 3,
+      "denominator": 256,
+      "kind": "selected_commutator",
+      "label": "middle-14"
+    },
+    {
+      "K": "35",
+      "cut": 1,
+      "denominator": 1024,
+      "kind": "selected_commutator",
+      "label": "cubic-power"
+    },
+    {
+      "K": "35",
+      "cut": 6,
+      "denominator": 1024,
+      "kind": "selected_commutator",
+      "label": "cubic-power"
+    },
+    {
+      "gcd": "1",
+      "kind": "full_cut_gcd",
+      "label": "retained-108"
+    },
+    {
+      "gcd": "1",
+      "kind": "full_cut_gcd",
+      "label": "parent-9"
+    },
+    {
+      "gcd": "1",
+      "kind": "full_cut_gcd",
+      "label": "middle-14"
+    },
+    {
+      "gcd": "7",
+      "kind": "full_cut_gcd",
+      "label": "rank-two"
+    },
+    {
+      "gcd": "37",
+      "kind": "full_cut_gcd",
+      "label": "rank-three"
+    },
+    {
+      "gcd": "35",
+      "kind": "full_cut_gcd",
+      "label": "cubic-power"
+    },
+    {
+      "cuts": [
+        0,
+        1
+      ],
+      "infinite_when_null": true,
+      "kind": "selected_cyclic_prefix",
+      "label": "retained-108",
+      "valuation": 1
+    },
+    {
+      "cuts": [
+        1,
+        4
+      ],
+      "infinite_when_null": true,
+      "kind": "selected_cyclic_prefix",
+      "label": "retained-108",
+      "valuation": 3
+    },
+    {
+      "cuts": [
+        1,
+        3
+      ],
+      "infinite_when_null": true,
+      "kind": "selected_cyclic_prefix",
+      "label": "middle-14",
+      "valuation": 1
+    },
+    {
+      "cuts": [
+        0,
+        2
+      ],
+      "infinite_when_null": true,
+      "kind": "selected_cyclic_prefix",
+      "label": "rank-two",
+      "valuation": null
+    },
+    {
+      "cuts": [
+        1,
+        6
+      ],
+      "infinite_when_null": true,
+      "kind": "selected_cyclic_prefix",
+      "label": "cubic-power",
+      "valuation": null
+    },
+    {
+      "kind": "selected_nested_prefix",
+      "label": "retained-108",
+      "minor": "20",
+      "overlap_factor": "2"
+    },
+    {
+      "kind": "selected_nested_prefix",
+      "label": "middle-14",
+      "minor": "38",
+      "overlap_factor": "2"
+    },
+    {
+      "kind": "selected_nested_prefix",
+      "label": "cubic-power",
+      "minor": "2",
+      "overlap_factor": "2"
+    },
+    {
+      "determinant": 2,
+      "exact_tuple_rank": 2,
+      "identity_matrix_required": false,
+      "kind": "tuple_rank_minor",
+      "label": "rank-two",
+      "matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "determinant": 1,
+      "exact_tuple_rank": 3,
+      "identity_matrix_required": false,
+      "kind": "tuple_rank_minor",
+      "label": "rank-three",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "A": 5,
+      "B": 3,
+      "critical_dominance_not_claimed": true,
+      "e": 1,
+      "kind": "boundary_support_control",
+      "private_commutator_prime": 79
+    },
+    {
+      "actual_odd_sources": [
+        1077,
+        101
+      ],
+      "kind": "proper_power_control",
+      "least_address": 106,
+      "observed_lift": 2,
+      "repeated_rational_odd_cut": "1/29"
+    },
+    {
+      "D": 3,
+      "K": 525,
+      "excluded_from_all_six_evaluator_calls": true,
+      "extra_dynamic_replay": false,
+      "kind": "separate_map_affine_identity_only",
+      "map": "5x+1"
+    }
+  ],
+  "source_bytes_unchanged_after_audit": true,
+  "status": "pass"
+}
