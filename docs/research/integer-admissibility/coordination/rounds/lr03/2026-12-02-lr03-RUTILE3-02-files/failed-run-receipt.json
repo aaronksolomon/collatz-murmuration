@@ -1,0 +1,8 @@
+{
+  "stage": "first diagnostic execution after six official evaluations",
+  "failure": "Private-prime minor was incorrectly asserted to be the identity matrix. At seed65, source49 has v_7=2, so the valid minor is diag(1,2), determinant2. Privacy and exactrank2 remain valid.",
+  "initial_script_sha256": "a740d027b90b6abaf551aaef1a69b9435d0796a0d34760133134eff4e0d251a0",
+  "official_requests_and_witnesses_preserved": true,
+  "new_official_evaluations_for_repair": 0,
+  "repair_plan": "Read the same six saved official records; require positive diagonal entries and zero off-diagonal entries; record actual nonzero determinant. Do not re-evaluate or add fixtures."
+}
