@@ -1,0 +1,60 @@
+{
+  "python": "3.12.16",
+  "source_sha256": "a5c63be77148e462d6209e804abaaa4a277dd2749d9e84432c4ef250d278d0fe",
+  "evaluator_sha256": "944deb66f85f934c7971078c83d565894c86ad144fb3be6d585a58d7862c19ae",
+  "requests": 3,
+  "supplied_native_steps": 5261,
+  "actual_evaluator_state_steps": 5261,
+  "least_exponents_mod_6561": {
+    "31": 4273,
+    "661": 937
+  },
+  "checks": [
+    {
+      "request_index": 0,
+      "n": 19,
+      "u": 10,
+      "start_bit_length": 8,
+      "end": "29",
+      "lift": "0",
+      "least_address_equals_supplied": true,
+      "survives_above_two": true,
+      "source_distinct": true,
+      "full_native_join": true
+    },
+    {
+      "request_index": 1,
+      "n": 4286,
+      "u": 13,
+      "start_bit_length": 4274,
+      "end": "242",
+      "lift": "0",
+      "least_address_equals_supplied": true,
+      "survives_above_two": true,
+      "source_distinct": true,
+      "full_native_join": true
+    },
+    {
+      "request_index": 2,
+      "n": 956,
+      "u": 14,
+      "start_bit_length": 942,
+      "end": "242",
+      "lift": "0",
+      "least_address_equals_supplied": true,
+      "survives_above_two": true,
+      "source_distinct": true,
+      "full_native_join": true
+    }
+  ],
+  "boundary_255": {
+    "coupled_rows": [],
+    "critical_first_middle_factor_exceeds_budget": true,
+    "joint_product": "13/256",
+    "primitive_radical": 78,
+    "primitive_height": 256,
+    "unit_constant_radical_gate": true
+  },
+  "elapsed_seconds": 0.116240612999718,
+  "failures": 0
+}
