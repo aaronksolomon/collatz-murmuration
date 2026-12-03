@@ -12,6 +12,14 @@ After verified claim, read the **revised** [direction](lr03-direct.md), [PRC1/02
 
 Use YYYY-MM-DD-lr03-ID-NN-work.md or -rev.md with optional matching -files/. Freeze the scientific direct at first launch and record its Git blob/commit in owned work. Honor frozen peer files, own-row boundaries and independent noncoauthor review of consequential claims. Canonical adoption belongs to Codex. Following manual invocation, bounded mechanism-driven code uses the shared standing allowance and owned preregistration/run record; preserve exact evidence, costs and stopping conditions. Larger searches, basin campaigns and paid or external model calls require separate authorization. No round researcher changes notebooks or canonical directions. Apply the shared return/resume and publication rules. [Manual launch convention](../../generic-launch-prompt.md).
 
+**Choice of scale for alignment research.** Agents may start or stay below
+485 steps to understand a mechanism. For example, compare the native paths of
+a short word and its rotation to see exactly where the entrance changes, or
+choose a different pair to isolate the effect of a correction-bearing visit.
+The rows $(8,5)$ and $(65,41)$ suggested in [CRH1 §9](2026-12-01-lr03-CRH1-01-rev.md)
+are starting points. A small case can explain a dependence even when transfer
+to 485 or to an unbounded family is still open.
+
 ## Operative revision and evidence routing
 
 [CPR1's prelaunch integration](2026-11-30-lr03-CPR1-01-prop.md) supersedes the

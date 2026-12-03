@@ -71,7 +71,9 @@ repository context to resume without the previous chat, including after task com
   unresolved; the elementary counterexample test; and what success or failure
   would newly explain or decide. Apply the
   [research relevance standard](../../../workflow/research.md#research-relevance-and-counterexamples)
-  when writing suggested starts, rather than assigning another controlled case.
+  when writing suggested starts. In row-based discovery rounds, name any anchor
+  row and leave researchers free to choose smaller rows or toy dynamics that
+  make a difficult step visible.
 - **Authority / limits:** existing instruction reference, exact allowed work;
   compute/API domains, calls/model/cost/time ceilings only if explicitly authorized.
 - **Branches:** discriminator → preserved payload → successor node or terminal

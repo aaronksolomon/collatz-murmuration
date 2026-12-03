@@ -126,6 +126,14 @@ which hard dependence remains untouched. Apply the
 [discovery alignment standard](../../../workflow/research.md#discovery-alignment)
 in existing work and lead maps; no extra gate or report is required.
 
+Agents may choose shorter rows and toy examples to understand the assigned
+dynamics. In alignment work this includes any useful length below 485, even
+when cycles on that row have already been excluded. A hand-worked path or a pair
+of examples differing at one join can be a worthwhile finding in its own right.
+Record the step that explains the behavior and the assumptions it uses. If a
+larger-row implication emerges, say what would have to persist as length grows;
+the transfer can remain open.
+
 Apply the [research relevance standard](../../../workflow/research.md#research-relevance-and-counterexamples)
 at direction checkpoints and return: identify the strongest applicable prior,
 the remaining implication and what the proposed work would change. Give easy
