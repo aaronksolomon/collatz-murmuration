@@ -109,3 +109,38 @@ Pre-execution correction: the first hand draft used an incorrect coefficient
 for the prime two in d(24). The correct value is 36, since 24=2^3*3. The
 correct primitive full kernel is (82,235,500,4832), with W=-1410. Earlier
 unexecuted figures (82,139,212,2096) are withdrawn. No run output exists.
+
+## Executed outcome — appended after the registered run
+
+**Completed on 2026-12-02 (America/Los_Angeles).** The exact registration was
+published at commit `6d77c269445d2bd8d8d5e4c9cfc76037e12987ae`, blob
+`0e6036e7ae28e1fc7bd4b35aa60bbb75305d7394`, and read back before execution.
+The verifier was published at `17c3d733bd18b8c7f764907b25b15bf4d3cb2727`,
+blob `ceb23296ebd034fe16d8c1015e6a216739f45d33`. The command above ran once.
+
+All three fixed cases passed. There were two unchanged-evaluator requests,
+15 indexed native transitions and 17 indexed cuts. Both observed entrances
+equal their least addresses, with lift zero; the complete records retain that
+fact and the survival/repetition fields. No input was replaced or generated.
+
+The corrected first kernel, projected norm 500, full norm 4832, Wronskian
+-1410 and normalized defect 281/69 passed. The second reset kernel,
+boundary residue 50, rank-five minor -41076 and combined determinant -1050
+passed. The scalar norm-one degeneracy and least nondegenerate norm 108
+also passed. The two exact critical-dominance inequalities passed.
+
+Python 3.12.16; measured verifier time 0.023482947000047716 seconds;
+9,586 total output bytes, below both registered caps. The frozen evaluator
+hash and probe hash matched the registration. No follow-up execution or
+expanded search was performed.
+
+| Artifact | Bytes | SHA256 |
+|---|---:|---|
+| [witnesses-01.jsonl](witnesses-01.jsonl) | 3443 | `3302ff1be599e76fdaebe36438cfd5bfa56382d92b35760c5b524ac8d127d404` |
+| [lattice-certificates.json](lattice-certificates.json) | 5295 | `00906fdcd5f819b691f455f2ea8882e0b4b135e31789d56ee9876aa6509d21a4` |
+| [verification.json](verification.json) | 848 | `a01e9f5da759ed1324a41d08556c1a411328858cba6f9994f6517cc4dc8b5ff1` |
+
+The evidence is a bounded verification of the specified algebraic failures.
+It is not an asymptotic sample, a census, a proof of raw decay or an
+unbounded native counterfamily. The analytic statements have independent
+noncoauthor reviews in the matching work file; this run does not replace them.
