@@ -1,0 +1,81 @@
+# MICA3/02 bounded native-join probe
+
+## Preregistration — 2026-12-02, America/Los_Angeles
+
+**Proposed implication tested.** Do the explicit critical endpoint, correction,
+boundary-run and height inequalities below, on the same integer boundary
+data and coupled count row, already imply an admitted ordered middle?
+A surviving relaxed candidate whose deterministic native continuation fails
+a required join is an informative adverse result. It is not a native retained
+counterfamily. An empty finite selection does not prove asymptotic exclusion.
+
+**Sources.** Frozen MICA3/01 Git blob
+`14a011cbf96509bff19daa749e5b78a996463bae`, especially §§13,16;
+SLATE3/01 blob `6d03c5dd6c59b3a0b34b194767f6200132655295` §§3–4,8–9.
+The scientific direct remains blob
+`b4da32d3bca1218bb1758b18e05190ccb2255cfc`.
+The existing LR02 evaluator is unchanged and will be used only for any
+selected complete native request, not to score an unadmitted boundary proxy.
+
+**Fixed finite domain.** Set kappa=1/4. Enumerate B in {1,3,5}, k=2,...,20,
+r=1,...,k and J=1,...,2k+8, retaining L=J-k+r>0.
+For each tuple take the positive odd integer immediately below and immediately
+above 3^r B/2^L. These are the only candidate values A.
+Set h=k-r,
+x=2^J A-1, z=3^J A-1, m=2^k B-1, y=3^r 2^h B-1,
+e=2^L A-3^r B. Keep distinct tuples with x>m>2 and e nonzero.
+The elementary native gate 3 not dividing m is applied before continuation:
+after the initial odd step all later states are three-units. The small
+80+1=81 boundary proxy (x,m)=(79,15) already fails this gate and is retained
+only as a hand-worked first failure, not as a strongest-baseline survivor.
+
+**Coupled count rows.** For n=3,...,512 take the largest u with 3^u<2^n.
+Require ell=n-J-r>0 and b=u-J-r>0 with b<ell.
+These closest contracting rows are a deliberate selection bias; this is not
+all contracting rows, all boundary cofactors or all words. No 1539 or 2593
+held-back observation is checked.
+
+**Exact scalar gates.** Compute the full correction implied by endpoints
+C=2^n y/(3^u x), root share R=(2^n y-3^u x)/((2^n-3^u)x),
+prefix correction Cpre=2^(n-r)m/(3^(u-r)x), and middle correction
+CV=2^ell m/(3^b z). Require:
+- 1/4<=R<=7/4 and C<=(1+1/(3m))^3;
+- CV>1; the two native boundary-run corrections have product at most C;
+- Cpre-1-1/x<=8/m^2 and CV-1<=80/m^2;
+- z>=m^2/72-1 and (2/3)^(J+r)<=384/m;
+- AB|e|/N<=4x/2^(J+k), N=max(2^L A,3^r B).
+All comparisons are exact rational/integer comparisons. Record the complete gcd
+G, primitive height M=N/G and radical when affordable within the limit.
+The unit-constant test rad^24<=M^23 is a labeled finite diagnostic, not a
+substitution for the theorem's uniform constant or its full asymptotic scope.
+
+**Native continuation and evidence selection.** For the first at most 16
+distinct boundary tuples passing all scalar gates, ordered lexicographically
+by (m,x,J,r,B), select their shortest passing n. Trace the deterministic
+shortcut orbit from the actual x for at most n steps (n<=512), stopping at
+a state<=2. Preserve complete observed words and states, the first failed
+required boundary/minimum/join, the actual full correction, actual first
+odd minimum and root share if the intended row is attained. Do not replace
+the actual entrance with its least representative. If a selected observation
+is a complete eligible native word, construct a request and replay it with
+the frozen evaluator in a separately recorded fixed-list step; otherwise
+retain the failed join as boundary evidence without a false native record.
+
+**Budgets.** At most 50,000 boundary tuple candidates, 512 count rows,
+16 selected continuations of at most 512 steps, 60 seconds wall time and
+5 MiB total output. Abort the bounded probe on a limit; do not expand it
+silently. No seed census, basin campaign, optimization over all parity words,
+external model call, Lean work or canonical change.
+
+**Command/environment.** Python standard library, exact integers and Fraction;
+`python .../2026-12-02-lr03-MICA3-02-files/probe.py`.
+Record Python version, source hash, counts, elapsed time and outcome after run.
+The code and compact outputs live in this owned artifact directory.
+
+**Useful null and adverse outcomes.** No scalar survivors means only that this
+fixed cofactor/row selection is empty. Scalar survivors failing the first
+native gate identify its exact missing dependence; they are compared with
+the strongest already applied filters before any claim of new information.
+A native survivor is finite calibration and must still retain every stated
+predicate before it can challenge a proposed restriction. No numerical
+outcome alone proves an unbounded family or uniform raw decay.
