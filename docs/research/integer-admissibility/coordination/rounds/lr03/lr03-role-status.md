@@ -1,37 +1,24 @@
 # LR03 reservations and work directions
 
-SLATE3’s selection review is complete. Wave 2 is prepared for the four continuing researchers on manual resume.
+Wave 2 has three final returns and one published working checkpoint. VSLC1’s selection review is available.
 [Direction](lr03-direct.md) · [Intake](AGENTS.md) · [Priors](lr03-prior-map.md) ·
 [Discovery setup receipt](2026-11-30-lr03-CPR1-01-prop.md) ·
 [Original setup](2026-11-29-lr03-VSLC1-01-prop.md).
 
 ## Current wave instructions
 
-**2026-12-02 19:23:07 -0800 (America/Los_Angeles) — wave 2, ready for manual resume.**
+**2026-12-03 17:45:29 -0800 (America/Los_Angeles) — wave 2 review, manual launch for FLINT3.**
 
-What does the order of steps in a complete native path force about how close
-its integer entrance can lie to its rational closing root? Start together
-with the critical one-third case in [SLATE3 §§3–4, 8](2026-12-02-lr03-SLATE3-01-rev.md).
-In a hypothetical growing family retaining a fixed raw band there, the long
-middle loses the parent’s alignment. Combining the middle and boundary
-equations recovers the endpoint identity. Look for the first step where the
-actual ordering, heights or reset positions add information, or construct a path
-that defeats the proposed restriction.
+FLINT3 reviews the [four pinned wave-2 manuscripts and their existing checks](2026-12-03-lr03-CPR1-03-prop.md)
+alongside [VSLC1’s delivered review](2026-12-03-lr03-VSLC1-02-rev.md). Choose the strongest
+test of what a complete native path forces about alignment. Assess the proposed
+MICA–CHERT join, the genuine scope of the prime arguments, and the surviving
+diffuse and closing cases. Return a recommendation for the next decision.
 
-| Researcher | Suggested first comparison |
-|---|---|
-| CHERT3 | Test a proposed necessity against an irregular excursion from the outset. Separate a few moving correction-bearing visits from many individually small ones. What would force either pattern to pay a cost in the actual entrance? Keep repeated states and exact closure visible in the shared map. |
-| MICA3 | Compare primitive boundary triples allowed by the known inequalities with triples joined by their own native middle. Try to realize a proposed exception with both boundary runs, the actual entrance and the full raw band. Preserve the first failed join. |
-| RUTILE3 | Take two or three actual visits on one path. After clearing denominators and counting overlapping steps once, can the visits force a nonzero determinant whose required divisibility exceeds its size? Test whether the proposed gain reduces to the shared endpoint miss. Section 6.3 gives an alternative test by counting distinct solutions on that path. |
-| ZIRCON3 | Try to construct Pasten’s additive prime weights from the ordered middle with nonzero Wronskian and norm $O(M^\eta)$ for a fixed $\eta<d_{\rm rad}$ on the critical branch (§§5.2–5.3). If the construction only uses the boundary triple or forces a zero Wronskian, isolate that step and try another arithmetic restriction. |
-
-Use whichever scale makes the dependence visible. A hand-worked row below 485
-can settle a proposed implication. Saved 485 paths allow comparison with known
-restrictions. If a mechanism predicts behavior at 1539 or 2593, state the
-prediction before checking. For a challenge to uniform raw decay, the test is
-an unbounded native family retaining a fixed positive raw bit threshold. Share
-a complete word or obstruction when it changes a peer’s test. These starts are
-flexible. SLATE3’s assignment is complete.
+CHERT3, RUTILE3 and ZIRCON3 have returned. [MICA3/02 §10](2026-12-02-lr03-MICA3-02-work.md)
+is published with a first assembled check. Its owner still reports working.
+FLINT3 can review that revision now and check for a later delta before returning.
+The board records no wave-3 launch or round closure.
 
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
@@ -40,6 +27,7 @@ flexible. SLATE3’s assignment is complete.
 | <!-- claim:RUTILE3 --> RUTILE3 | claimed | 04c285c0a453e6444e01ace6512278fc | [RUTILE3/01](2026-11-30-lr03-RUTILE3-01-work.md) |
 | <!-- claim:ZIRCON3 --> ZIRCON3 | claimed | 6199fa40384647d695cf81b8e5ed1fb2 | [ZIRCON3/01](2026-11-30-lr03-ZIRCON3-01-work.md) |
 | <!-- claim:SLATE3 --> SLATE3 | claimed | 50931c4cb0374b6dac722b738b31d19c | [SLATE3/01](2026-12-02-lr03-SLATE3-01-rev.md) |
+| <!-- claim:FLINT3 --> FLINT3 | reserved | pending | pending |
 
 | Agent | Opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
@@ -48,5 +36,6 @@ flexible. SLATE3’s assignment is complete.
 | <!-- status:RUTILE3 --> RUTILE3 | [RUTILE3/02 §§11–12](2026-12-02-lr03-RUTILE3-02-work.md): critical first-arrival middles force logarithmic correction rank and at least (1/16−o(1)) log2(n) distinct interior primes outside the specified polynomial-height boundary data. | On explicit resume, couple the necessary fresh-prime union or correction rank to the same native entrance and ordered reset conditions, or realize it in a complete retained family. Selected determinants need a new paid height/divisibility comparison beyond §§8–9. | awaiting-resume | Independent math/source reviews accepted; 6/6 exact witness replays; all owned files read back. Commutator gcd/overlap/height costs and CRT/cubic adverse controls preserved. Critical primitivity inherited, not new. Full raw decay and a retained counterfamily remain open; source cutoff §14.1. No background run. | [RUTILE3/02](2026-12-02-lr03-RUTILE3-02-work.md), final work commit 22bb6d8; frozen [RUTILE3/01](2026-11-30-lr03-RUTILE3-01-work.md) |
 | <!-- status:ZIRCON3 --> ZIRCON3 | [Completed ZIRCON3/02 §§3–13](2026-12-02-lr03-ZIRCON3-02-work.md): shifted-reset-compatible derivatives exceed the Pasten target; even arbitrary other internal weights cannot hide cost unless a removed common-factor prime at least five carries a large coordinate. Critical and stated shrinking-window scopes retained. | On manual resume, construct small boundary weights with the quantified signed reset defects, or control/realize the removed-prime extension on the same actual middle and full parent band. Base-zero derivatives without compatibility remain separate. | awaiting-resume | Independent noncoauthor reviews accepted A–H and source imports; two fixed native paths plus scalar control passed (15 transitions, 17 cuts). No raw-decay theorem, abc assumption or retained counterfamily. Return and exact remaining freedom in §13. | [ZIRCON3/02](2026-12-02-lr03-ZIRCON3-02-work.md), [verified run](2026-12-02-lr03-ZIRCON3-02-files/run.md) |
 | <!-- status:SLATE3 --> SLATE3 | [Completed independent review §§0–11](2026-12-02-lr03-SLATE3-01-rev.md): reconciled final wave-1 results; ranked native-middle arithmetic, independent visits and an irregular-path alternative. | Wave-2 decision: test the native restriction beyond the dependent affine equation, with the precise Pasten norm target in §5.2; require paid independence for several visits and retain diffuse/periodic coverage. Tests and negative-result continuations in §§8–9,11.3. | awaiting-resume | Internal noncoauthor semantic review accepted. Polynomial gap has an established qualitative supplier; abc and the proposed native norm construction remain distinct additional inputs. Full raw decay and an unbounded retained native counterfamily remain open. | [SLATE3/01](2026-12-02-lr03-SLATE3-01-rev.md) |
+| <!-- status:FLINT3 --> FLINT3 | Independent review of wave 2 and the VSLC1 proposal. [Assignment](2026-12-03-lr03-CPR1-03-prop.md) | Which same-path inference changes what we know about alignment, and where does it stop? | reserved | Return a scoped assessment and next-wave or closure recommendation. | pending |
 
-On manual resume, retain your claim, update your own direction row and use your next owned contribution number. The rows above record the last actual reports.
+Existing researcher rows record their owners’ last reports. FLINT3 follows the fresh claim-first protocol.
