@@ -27,7 +27,7 @@ The board records no wave-3 launch or round closure.
 | <!-- claim:RUTILE3 --> RUTILE3 | claimed | 04c285c0a453e6444e01ace6512278fc | [RUTILE3/01](2026-11-30-lr03-RUTILE3-01-work.md) |
 | <!-- claim:ZIRCON3 --> ZIRCON3 | claimed | 6199fa40384647d695cf81b8e5ed1fb2 | [ZIRCON3/01](2026-11-30-lr03-ZIRCON3-01-work.md) |
 | <!-- claim:SLATE3 --> SLATE3 | claimed | 50931c4cb0374b6dac722b738b31d19c | [SLATE3/01](2026-12-02-lr03-SLATE3-01-rev.md) |
-| <!-- claim:FLINT3 --> FLINT3 | reserved | pending | pending |
+| <!-- claim:FLINT3 --> FLINT3 | claimed | 5f8d3825b5304d90b024df152590ec51 | pending |
 
 | Agent | Opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
