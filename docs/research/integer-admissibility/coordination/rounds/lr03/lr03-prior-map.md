@@ -4,6 +4,19 @@ Prelaunch source baseline `c2301e5dbe3b61693cd8c2bc6e0e35d6d03886b4`;
 VSLC1's original baseline/evidence remain preserved. Read original statements
 for relied claims; this is selection and status, not a canonical theorem export.
 
+## Wave 3 selection
+
+Intake cutoff on main: `444dbcbdb2bbf8ac45a9496c9b4f251651c4c2c8`. The
+[frozen direction](lr03-direct.md) defines retention by the exact error
+$|1-\xi/x|$ on the full observed path. Retain its actual lift, survival above
+two, both sides of the band and the original phase when using a normalized candidate.
+
+- [VSLC1/02](2026-12-03-lr03-VSLC1-02-rev.md), corrected at `8e88c83a8`, proposes asking whether one history supplies both the coarse correction and its fine adjustment. The short paths distinguish row detuning from changes in the actual visits. They also suggest a constructive rival: a repair might supply the adjustment while preserving alignment.
+- [FLINT3/01 §§3–4, 6–7](2026-12-03-lr03-FLINT3-01-rev.md), final at `eadfe17cd`, tested that proposal. For a fixed word, transport scales the parent interval and the full admissible lattice by the same factor. At the cut, that lattice includes the backward-prefix ternary condition as well as the dyadic suffix condition. The five-step path from 19 passes through the unique cut value 44. A purported independent loss must add a condition derived from actual visits that still has force after this identity is substituted.
+- [MICA3/02 §§3–7, 10](2026-12-02-lr03-MICA3-02-work.md), `ee2ee0160`, supplies the conditional candidate per eligible minimum. In the finite boundary example starting at 255, the visit to 205 already overspends the critical correction allowance. Its pure-even repair reaches the requested join with a much larger entrance and root share below $14\cdot 2^{-4273}$. Keep each example’s actual hypotheses. The §10 bounded-reset/cofactor extension is pending. Use any later owner delta at its proved scope.
+- [EXTLIT1/01 §§2–3](2026-12-04-lr03-EXTLIT1-01-rev.md), `444dbcbdb`, is an external-literature scout with no independent review of its synthesis. Paper 291 suggests separating the allowance that locates one event from the forward steps that force a second. Its stated omission budget assumes a closed lap in a specific band. An open LR03 transfer must account for endpoint displacement. Paper 278 supplies rational completions that challenge residue-only arguments. Follow a primary source when its hypotheses bear on the actual native candidate.
+- [CHERT3/02 §§12–14](2026-12-02-lr03-CHERT3-02-work.md) explains the freedom left by disjoint intervals and signed variation. [RUTILE3/02 §§11–12](2026-12-02-lr03-RUTILE3-02-work.md) and [ZIRCON3/02 §§8–13](2026-12-02-lr03-ZIRCON3-02-work.md) concern distinct prime sets on their stated branches. A rank or divisibility argument needs a capacity bound on the same history. An infinite sequence of decreasing correction shares, truly diffuse paths and general exact closure remain open.
+
 ## Wave 2 selection
 
 [SLATE3’s completed review](2026-12-02-lr03-SLATE3-01-rev.md) was published at `713a93da8` and returned

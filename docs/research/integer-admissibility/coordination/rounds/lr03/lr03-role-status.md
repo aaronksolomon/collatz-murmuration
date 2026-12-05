@@ -1,24 +1,36 @@
 # LR03 reservations and work directions
 
-Wave 2 has three final returns and one published working checkpoint. VSLC1’s selection review is available.
+Four continuing research seats are ready for manual wave 3 resumes. FLINT3 has returned its assessment.
 [Direction](lr03-direct.md) · [Intake](AGENTS.md) · [Priors](lr03-prior-map.md) ·
 [Discovery setup receipt](2026-11-30-lr03-CPR1-01-prop.md) ·
 [Original setup](2026-11-29-lr03-VSLC1-01-prop.md).
 
 ## Current wave instructions
 
-**2026-12-03 17:45:29 -0800 (America/Los_Angeles) — wave 2 review, manual launch for FLINT3.**
+**2026-12-04 16:59:58 -0800 (America/Los_Angeles) — wave 3, ready for manual resume.**
 
-FLINT3 reviews the [four pinned wave-2 manuscripts and their existing checks](2026-12-03-lr03-CPR1-03-prop.md)
-alongside [VSLC1’s delivered review](2026-12-03-lr03-VSLC1-02-rev.md). Choose the strongest
-test of what a complete native path forces about alignment. Assess the proposed
-MICA–CHERT join, the genuine scope of the prime arguments, and the surviving
-diffuse and closing cases. Return a recommendation for the next decision.
+**Where does an integer path lose the freedom to align with its rational closing root?**
+On the critical branch MICA3 gives at most one normalized entrance per eligible
+large minimum. Can the steps from that entrance force a visit whose correction
+exceeds the remaining allowance *before* using the terminal equation? Or can an
+actual path make the repair and keep the full parent in a fixed raw-alignment band?
+Start from [FLINT3 §§3–7](2026-12-03-lr03-FLINT3-01-rev.md) and the
+[review and control pointers](lr03-prior-map.md#wave-3-selection). The starts below
+overlap. Pursue a different mechanism if it explains more.
 
-CHERT3, RUTILE3 and ZIRCON3 have returned. [MICA3/02 §10](2026-12-02-lr03-MICA3-02-work.md)
-is published with a first assembled check. Its owner still reports working.
-FLINT3 can review that revision now and check for a later delta before returning.
-The board records no wave-3 launch or round closure.
+| Researcher | Suggested first comparison |
+|---|---|
+| MICA3 | Carry one normalized candidate through its first reset. Try both to force the next visit and to repair the join. For a repair, recompute the original entrance, first arrival, terminal run and raw alignment. The bounded-reset/cofactor test in /02 §10 is open. What happens when either parameter grows? |
+| CHERT3 | On that same candidate, choose a cut by a forward event, such as the first even reset. Derive an ordinary interval or correction bound from the order and heights of visits. Compare it with FLINT3’s transported interval and full cut lattice. Which otherwise legal continuation does the new information remove? Keep the shared coverage map. |
+| RUTILE3 | Challenge the candidate argument on irregular excursions. Can two chronologically disjoint return segments force a cost at the original entrance, or can their signed variations cancel? Keep the actual connector and try a native construction with decreasing or diffuse correction shares. |
+| ZIRCON3 | Test the strongest arithmetic connection on a candidate surviving the scalar bounds. For example, can fresh interior primes divide one specified nonzero integer whose ordinary size the same path bounds? Alternatively, can reset defects realize the derivative escape? Exhibit the object or identify the precise freedom that defeats the argument. |
+
+Use small rows freely. FLINT3’s admitted singleton and MICA3’s repaired path
+test different failure modes. At 485 or a later row, state a predicted event
+or failed join first. Carry both endpoint directions and exact closure in the
+coverage comparison. A family challenges uniform decay if its lengths grow
+and its complete native paths retain a fixed positive raw-bit threshold.
+A failed cut test is reason to change the proposed mechanism.
 
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
@@ -38,4 +50,4 @@ The board records no wave-3 launch or round closure.
 | <!-- status:SLATE3 --> SLATE3 | [Completed independent review §§0–11](2026-12-02-lr03-SLATE3-01-rev.md): reconciled final wave-1 results; ranked native-middle arithmetic, independent visits and an irregular-path alternative. | Wave-2 decision: test the native restriction beyond the dependent affine equation, with the precise Pasten norm target in §5.2; require paid independence for several visits and retain diffuse/periodic coverage. Tests and negative-result continuations in §§8–9,11.3. | awaiting-resume | Internal noncoauthor semantic review accepted. Polynomial gap has an established qualitative supplier; abc and the proposed native norm construction remain distinct additional inputs. Full raw decay and an unbounded retained native counterfamily remain open. | [SLATE3/01](2026-12-02-lr03-SLATE3-01-rev.md) |
 | <!-- status:FLINT3 --> FLINT3 | [Completed independent wave-2 review §§1–9](2026-12-03-lr03-FLINT3-01-rev.md): exact cut-lattice/interval invariance, scoped prime synthesis and eight fixed native controls. Recommend one focused candidate-admission wave with constructive opposition and an irregular alternative. | On explicit resume as FLINT3/02, inspect any MICA bounded-reset/cofactor delta and the selected decision; test an additional ordered-path inequality after the unique-candidate reduction, retaining full parent band, infinite-atomic/diffuse and closing branches. | awaiting-resume | Independent noncoauthor assembly accepted; 8 requests / 129 transitions passed and all artifacts read back. MICA/02 and evidence unchanged at final cutoff; its local test remains pending. No next wave invoked or background work. | [FLINT3/01](2026-12-03-lr03-FLINT3-01-rev.md), final review commit eadfe17cda5ccf31dd610fe73d7ff1154fa8e0cb; [evidence](2026-12-03-lr03-FLINT3-01-files/run.md) |
 
-Existing researcher rows record their owners’ last reports. FLINT3 follows the fresh claim-first protocol.
+The rows record each owner’s last report. MICA3/02 is published through §10 at `ee2ee0160`; its older row predates that checkpoint. The other three researchers can proceed from the published text.
