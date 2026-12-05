@@ -1,0 +1,9 @@
+# MICA3/03 finite control
+
+## Preregistration, 2026-12-04, America/Los_Angeles
+
+The boundary-exponent construction predicts the two shifted boundaries 392 and 243 at k=5, j=3, A=49. Its forward steps appear to join at m=31 through the same 661 → 992 connector used in MICA3/02 §7.2, with a changed original entrance. Test the finite claim that one complete critical parent survives a small positive band at these parameters. The analytic Subspace Theorem argument does not use this example. This is a hand-selected positive control discovered before execution. It supplies no frequency or asymptotic estimate.
+
+Use the unchanged LR02 evaluator (SHA256 `944deb66f85f934c7971078c83d565894c86ad144fb3be6d585a58d7862c19ae`) and pinned package dependencies from main at `6dfa19f9e1ace20065fac69a08861e64e054181d`. One request only: seed 391, length 15, expected row (15,9), original phase, zero offset. Expect 391,587,881,1322,661,992,496,248,124,62,31,47,71,107,161,242. Check all states, first arrival, source and endpoint distinctness, survival, actual lift, root share, contraction, indexed minimum correction ≥ one third, and band [1/32,63/32], with exact rational arithmetic. An arithmetic mismatch or unsuccessful join retracts the example only. Stop after this request, record failures, do not select another seed. No search or external model call.
+
+Local standard-library Python 3.12, 15 supplied transitions, at most one separate least-address replay, 30 seconds per invocation, 100 KiB output limit. Use the evaluator CLI from the repo root with this directory's requests.jsonl and --output witnesses-01.jsonl. Verification can replay the same request once. The only input is this directory's requests.jsonl; collection includes its explicitly named witnesses-01.jsonl. No collector or prior-cohort rerun.
