@@ -29,3 +29,9 @@ The exclusive output paths are siblings of the script. The registered limits are
 | `verification.json` | Status, failure message if any, counters, limits, code and evaluator hashes, runtime and elapsed time. |
 
 Existing output files stop execution. On failure, preserve the partial results and record the necessary correction before authorizing any replacement run. A passing run checks the finite examples and leaves the asymptotic occurrence and raw-alignment questions open.
+
+## Observed outcome
+
+Both registered cases passed on their first execution. The runner used Python 3.12.16, two evaluator requests, 32 observed transitions and 34 observed cuts in 0.021 seconds. The three evidence files total 7,439 bytes. The full witnesses retain the parity words and exact raw shares, including the separate least-address replay for the nonzero lift. All nine signed defects at entrance 255 and both prime-return numerators at entrance 15395 matched registration. No domain changes or retries were needed.
+
+Registration commit `c8c66651749d990fcb853b2f8423d956f298a364` and executable commit `420dcc0053313271f15899fedcb3bd32bff559b8` were read back before execution. [Full witnesses](witnesses-01.jsonl) · [Exact certificates](certificates.json) · [Execution record](verification.json).
