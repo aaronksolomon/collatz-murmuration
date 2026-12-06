@@ -23,7 +23,7 @@ The four researchers have completed this wave and remain awaiting resume.
 | <!-- claim:ZIRCON3 --> ZIRCON3 | claimed | 6199fa40384647d695cf81b8e5ed1fb2 | [ZIRCON3/01](2026-11-30-lr03-ZIRCON3-01-work.md) |
 | <!-- claim:SLATE3 --> SLATE3 | claimed | 50931c4cb0374b6dac722b738b31d19c | [SLATE3/01](2026-12-02-lr03-SLATE3-01-rev.md) |
 | <!-- claim:FLINT3 --> FLINT3 | claimed | 5f8d3825b5304d90b024df152590ec51 | [FLINT3/01](2026-12-03-lr03-FLINT3-01-rev.md) |
-| <!-- claim:GARNET3 --> GARNET3 | reserved | pending | pending |
+| <!-- claim:GARNET3 --> GARNET3 | claimed | 1e0ce4343b14fd6ae9e5ac0bfceae67d | pending |
 
 | Agent | Opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
