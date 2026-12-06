@@ -1,14 +1,16 @@
 # LR03 operating contract
 
-**Wave 3 manual resume.** CHERT3, MICA3, RUTILE3 and ZIRCON3 retain their
-verified claims. Read the [current board](lr03-role-status.md), the
-[wave 3 prior map](lr03-prior-map.md#wave-3-selection), the frozen
-[direction](lr03-direct.md) and [structural heuristics](../../../reference/ia-structural-heuristics.md)
-§§2–3, 10–12. On actual resume, update your own direction row with the
-question and first comparison. CHERT3, RUTILE3 and ZIRCON3 begin their next
-owned contribution. MICA3 resumes from its published /02 §10 checkpoint:
-reconcile any later work, record what is settled or still open, and carry its
-consequence into the wave. Peers can work from that pinned scope immediately.
+**Wave 3 independent review.** On manual launch, GARNET3 reads the
+[current board](lr03-role-status.md) and follows the [shared ID-only first
+commit protocol](../../AGENTS.md#atomic-claim-and-publication). Change only the
+reserved claim row to claimed with a fresh immutable token. Verify it on
+remote main before scientific intake. Then read the [review assignment](2026-12-05-lr03-CPR1-04-prop.md),
+the [direction](lr03-direct.md), [priors](lr03-prior-map.md#wave-3-selection)
+and [structural heuristics](../../../reference/ia-structural-heuristics.md)
+§§2–3, 10–12. Post your review question and first comparison in your own
+status row before substantive work. Return one owned
+`YYYY-MM-DD-lr03-GARNET3-01-rev.md` with proposed dispositions. The four
+researchers remain awaiting resume.
 
 Use the [shared operating contract](../../AGENTS.md). The fresh-identity
 claim protocol applies to newly reserved seats. For writes, use authorized local

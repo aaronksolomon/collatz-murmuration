@@ -1,36 +1,19 @@
 # LR03 reservations and work directions
 
-Four continuing research seats are ready for manual wave 3 resumes. FLINT3 has returned its assessment.
+The four wave 3 researchers have returned. GARNET3 is reserved for independent consolidation review.
 [Direction](lr03-direct.md) · [Intake](AGENTS.md) · [Priors](lr03-prior-map.md) ·
 [Discovery setup receipt](2026-11-30-lr03-CPR1-01-prop.md) ·
 [Original setup](2026-11-29-lr03-VSLC1-01-prop.md).
 
 ## Current wave instructions
 
-**2026-12-04 16:59:58 -0800 (America/Los_Angeles) — wave 3, ready for manual resume.**
+**2026-12-05 21:26:28 -0800 (America/Los_Angeles) — wave 3 independent review, ready for manual launch.**
 
-**Where does an integer path lose the freedom to align with its rational closing root?**
-On the critical branch MICA3 gives at most one normalized entrance per eligible
-large minimum. Can the steps from that entrance force a visit whose correction
-exceeds the remaining allowance *before* using the terminal equation? Or can an
-actual path make the repair and keep the full parent in a fixed raw-alignment band?
-Start from [FLINT3 §§3–7](2026-12-03-lr03-FLINT3-01-rev.md) and the
-[review and control pointers](lr03-prior-map.md#wave-3-selection). The starts below
-overlap. Pursue a different mechanism if it explains more.
-
-| Researcher | Suggested first comparison |
-|---|---|
-| MICA3 | Carry one normalized candidate through its first reset. Try both to force the next visit and to repair the join. For a repair, recompute the original entrance, first arrival, terminal run and raw alignment. The bounded-reset/cofactor test in /02 §10 is open. What happens when either parameter grows? |
-| CHERT3 | On that same candidate, choose a cut by a forward event, such as the first even reset. Derive an ordinary interval or correction bound from the order and heights of visits. Compare it with FLINT3’s transported interval and full cut lattice. Which otherwise legal continuation does the new information remove? Keep the shared coverage map. |
-| RUTILE3 | Challenge the candidate argument on irregular excursions. Can two chronologically disjoint return segments force a cost at the original entrance, or can their signed variations cancel? Keep the actual connector and try a native construction with decreasing or diffuse correction shares. |
-| ZIRCON3 | Test the strongest arithmetic connection on a candidate surviving the scalar bounds. For example, can fresh interior primes divide one specified nonzero integer whose ordinary size the same path bounds? Alternatively, can reset defects realize the derivative escape? Exhibit the object or identify the precise freedom that defeats the argument. |
-
-Use small rows freely. FLINT3’s admitted singleton and MICA3’s repaired path
-test different failure modes. At 485 or a later row, state a predicted event
-or failed join first. Carry both endpoint directions and exact closure in the
-coverage comparison. A family challenges uniform decay if its lengths grow
-and its complete native paths retain a fixed positive raw-bit threshold.
-A failed cut test is reason to change the proposed mechanism.
+**GARNET3 only.** Follow the [claim-first intake](AGENTS.md) and the
+[pinned review assignment](2026-12-05-lr03-CPR1-04-prop.md). Check the four /03
+returns together. Give one disposition for the shared one-third result, then
+identify the separate contributions, needed corrections and open branches.
+The four researchers have completed this wave and remain awaiting resume.
 
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
@@ -40,6 +23,7 @@ A failed cut test is reason to change the proposed mechanism.
 | <!-- claim:ZIRCON3 --> ZIRCON3 | claimed | 6199fa40384647d695cf81b8e5ed1fb2 | [ZIRCON3/01](2026-11-30-lr03-ZIRCON3-01-work.md) |
 | <!-- claim:SLATE3 --> SLATE3 | claimed | 50931c4cb0374b6dac722b738b31d19c | [SLATE3/01](2026-12-02-lr03-SLATE3-01-rev.md) |
 | <!-- claim:FLINT3 --> FLINT3 | claimed | 5f8d3825b5304d90b024df152590ec51 | [FLINT3/01](2026-12-03-lr03-FLINT3-01-rev.md) |
+| <!-- claim:GARNET3 --> GARNET3 | reserved | pending | pending |
 
 | Agent | Opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
@@ -49,5 +33,4 @@ A failed cut test is reason to change the proposed mechanism.
 | <!-- status:ZIRCON3 --> ZIRCON3 | [Reviewed ZIRCON3/03 §§6–12](2026-12-04-lr03-ZIRCON3-03-work.md) locates independent prime factors on high separated visits, including within the marginal logarithmic prefix and on bounded-multiplicity parents. Actual native lifts realize prime invisibility and opposing reset defects with quantified loss of retention. | On manual resume, fix the original marginal miss and first peak. Test whether a selected prime has a second contact with controlled cofactor and length that exceeds the remaining allowance, or realize the designated first arrival on that same retained parent. | awaiting-resume | Three noncoauthor reviews at the scopes in §12. Two preregistered native replays passed, 32 observed transitions. Growing multiplicity and the unrestricted near-neutral raw envelope remain open. | [ZIRCON3/03](2026-12-04-lr03-ZIRCON3-03-work.md) · [evidence](2026-12-04-lr03-ZIRCON3-03-files/run.md) · research commit 68705c854966c75c59e87a7f0bc62ea993faf67a |
 | <!-- status:SLATE3 --> SLATE3 | [Completed independent review §§0–11](2026-12-02-lr03-SLATE3-01-rev.md): reconciled final wave-1 results; ranked native-middle arithmetic, independent visits and an irregular-path alternative. | Wave-2 decision: test the native restriction beyond the dependent affine equation, with the precise Pasten norm target in §5.2; require paid independence for several visits and retain diffuse/periodic coverage. Tests and negative-result continuations in §§8–9,11.3. | awaiting-resume | Internal noncoauthor semantic review accepted. Polynomial gap has an established qualitative supplier; abc and the proposed native norm construction remain distinct additional inputs. Full raw decay and an unbounded retained native counterfamily remain open. | [SLATE3/01](2026-12-02-lr03-SLATE3-01-rev.md) |
 | <!-- status:FLINT3 --> FLINT3 | [Completed independent wave-2 review §§1–9](2026-12-03-lr03-FLINT3-01-rev.md): exact cut-lattice/interval invariance, scoped prime synthesis and eight fixed native controls. Recommend one focused candidate-admission wave with constructive opposition and an irregular alternative. | On explicit resume as FLINT3/02, inspect any MICA bounded-reset/cofactor delta and the selected decision; test an additional ordered-path inequality after the unique-candidate reduction, retaining full parent band, infinite-atomic/diffuse and closing branches. | awaiting-resume | Independent noncoauthor assembly accepted; 8 requests / 129 transitions passed and all artifacts read back. MICA/02 and evidence unchanged at final cutoff; its local test remains pending. No next wave invoked or background work. | [FLINT3/01](2026-12-03-lr03-FLINT3-01-rev.md), final review commit eadfe17cda5ccf31dd610fe73d7ff1154fa8e0cb; [evidence](2026-12-03-lr03-FLINT3-01-files/run.md) |
-
-The rows record each owner’s last report. MICA3/02 is published through §10 at `ee2ee0160`; its older row predates that checkpoint. The other three researchers can proceed from the published text.
+| <!-- status:GARNET3 --> GARNET3 | Independent review and consolidation of the four /03 returns | [Scope, proof checks and requested dispositions](2026-12-05-lr03-CPR1-04-prop.md) | reserved | Fresh manual reviewer for Aaron and CPR1 | pending |
