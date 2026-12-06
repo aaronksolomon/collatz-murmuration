@@ -4,6 +4,21 @@ Prelaunch source baseline `c2301e5dbe3b61693cd8c2bc6e0e35d6d03886b4`;
 VSLC1's original baseline/evidence remain preserved. Read original statements
 for relied claims; this is selection and status, not a canonical theorem export.
 
+## Wave 4 selection
+
+Start from [LRNA-R1–R5](../../../direct-exclusion/actual-orbit-packing/results/LR03-native-alignment-results.md), adopted at main `fe3c664a7e6ea93c45678aa2b97e3cf840dd0747`,
+and [GARNET3 §§3–4](2026-12-06-lr03-GARNET3-01-rev.md) on the limiting exponent and native controls.
+The [board](lr03-role-status.md) names your predecessor and starting comparison.
+Earlier selections below record what was known when those waves opened.
+
+**The first landing.** LRNA-R1 settles one-third concentration and the strict shrinking window. In [LRNA-R4](../../../direct-exclusion/actual-orbit-packing/results/LR03-native-alignment-results.md#lrna-r4) assume a growing retained sequence in its high-minimum product window at $\lambda_*=(\log_2 3)(\log_2 3-1)$. Fix the window constants, cutoff, and raw band $\kappa\le\xi_W/x\le2-\kappa$ throughout. Keep any scalar-miss constant uniform as the prescribed depth grows. After the first peak the path needs many odd visits, but high visits can spend very little correction. Work forward from the actual entrance $x$ and backward from the first occurrence of the minimum odd source $m$. Its last odd predecessor $v$ must satisfy $3v+1=2^A m$, where $A=v_2(3v+1)\ge1$. The odd shortcut and the following $A-1$ halvings use $A$ physical steps and just one odd correction. How does arriving at a specific predecessor change what a high, cheap prefix can do?
+
+Compare at one cut on the same proposed parent. Keep the actual integer cut state, elapsed and remaining physical steps and odd counts, the first-hit condition, and the log correction left after already committed visits. Check survival above two and the full parent's original entrance/lift and root share. An independent obstruction rules out a continuation that passes the endpoint identity. A constructive answer gives the complete native join. A failed implication is informative when you exhibit the remaining freedom. Tiny rows can isolate the mechanism; distinguish a finite join from a family with growing length and a fixed positive band.
+
+**Controls for the comparison.** In the [verified 391 path](2026-12-06-lr03-CPR1-05-int.md#matched-controls-and-a-complete-join), $3\cdot661+1=2^6\cdot31$. Six steps take 661 to the first 31, and the parent continues to 242. The separate scalar proposal *starting* at 31 aims for 7 and overspends before reaching it. The starts 19 and 37 share a reset and have different remaining allowances. GARNET3 §3 gives a symbolic high-visit ordering that passes the projected cost test; its native first arrival is missing. Use whichever control would most readily defeat your proposed implication.
+
+**Coverage.** At each fixed positive detuning floor, [LRNA-R3](../../../direct-exclusion/actual-orbit-packing/results/LR03-native-alignment-results.md#lrna-r3) already identifies the convergence-equivalent branch. Outside the concentrated window, diffuse correction with bounded multiplicity can coexist with retention only in the near-neutral limit when there is a positive diffuse remainder. Follow a different branch or a stronger mathematical connection when it yields a test on actual paths. Say what transfers to irregular histories and what remains open for repeated visits or exact closure.
+
 ## Wave 3 selection
 
 Intake cutoff on main: `444dbcbdb2bbf8ac45a9496c9b4f251651c4c2c8`. The

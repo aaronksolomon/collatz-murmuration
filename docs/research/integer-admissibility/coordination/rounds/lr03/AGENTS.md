@@ -1,9 +1,12 @@
 # LR03 operating contract
 
-**Wave 3 review and adoption are complete.** Read the [current board](lr03-role-status.md),
-[GARNET3’s review](2026-12-06-lr03-GARNET3-01-rev.md) and the
-[adoption receipt](2026-12-06-lr03-CPR1-05-int.md) for the returned scope and remaining
-questions. All seats are paused pending a new assignment.
+**Wave 4 manual launch.** BASALT3, BERYL3, OPAL3 and SPINEL3 are new
+researchers taking over the four roles. First read your reservation on the
+[current board](lr03-role-status.md). Generate a fresh immutable token, then follow the [ID-only first commit protocol](../../AGENTS.md#atomic-claim-and-publication).
+Claim only your own row, leave the contribution pending, and verify your ID
+and token on remote main before full intake.
+Use your new ID and start your owned LR03 work at /01. Each predecessor's
+manuscript and board entries remain attributed to that author.
 
 Use the [shared operating contract](../../AGENTS.md). The fresh-identity
 claim protocol applies to newly reserved seats. For writes, use authorized local
@@ -11,7 +14,7 @@ Git or the existing-main Contents route. Never invoke or seek approval for
 GitHub create_tree or create_branch. Use ordinary mathematics and
 exact examples in this wave. Lean is outside its scope.
 
-After verified claim, read the **revised** [direction](lr03-direct.md), [PRC1/02 §§2–6](2026-11-30-lr03-PRC1-02-rev.md), [prior map](lr03-prior-map.md), [structural heuristics](../../../reference/ia-structural-heuristics.md) §§2–3,10–12 and [discovery alignment](../../../../../workflow/research.md#discovery-alignment). Publish question, approach and next discriminator in your own status row before substantial research. On material findings publish owned work, fill the first-contribution link once, exchange evidence and update direction. Roles are initial contributions to one shared problem. Continue useful work through ordinary peer delays. On actual return mark awaiting-resume with source, outcome and continuation.
+After verified claim, read the **revised** [direction](lr03-direct.md), [PRC1/02 §§2–6](2026-11-30-lr03-PRC1-02-rev.md), [wave 4 selection](lr03-prior-map.md#wave-4-selection), [structural heuristics](../../../reference/ia-structural-heuristics.md) §§2–3,10–12 and [discovery alignment](../../../../../workflow/research.md#discovery-alignment). Publish question, approach and next discriminator in your own status row before substantial research. On material findings publish owned work, fill the first-contribution link once, exchange evidence and update direction. Roles are initial contributions to one shared problem. Continue useful work through ordinary peer delays. On actual return mark awaiting-resume with source, outcome and continuation.
 
 Use YYYY-MM-DD-lr03-ID-NN-work.md or -rev.md with optional matching -files/. Freeze the scientific direct at first launch and record its Git blob/commit in owned work. Honor frozen peer files, own-row boundaries and independent noncoauthor review of consequential claims. Canonical adoption belongs to Codex. Following manual invocation, bounded mechanism-driven code uses the shared standing allowance and owned preregistration/run record; preserve exact evidence, costs and stopping conditions. Larger searches, basin campaigns and paid or external model calls require separate authorization. No round researcher changes notebooks or canonical directions. Apply the shared return/resume and publication rules. [Manual launch convention](../../generic-launch-prompt.md).
 

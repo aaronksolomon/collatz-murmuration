@@ -1,20 +1,22 @@
 # LR03 reservations and work directions
 
-GARNET3 and the four researchers have returned. Wave 3 review and integration are complete.
+Four fresh researchers take over the LR03 roles for wave 4. The wave 3 researchers and reviewers remain paused.
 [Direction](lr03-direct.md) · [Intake](AGENTS.md) · [Priors](lr03-prior-map.md) ·
 [Discovery setup receipt](2026-11-30-lr03-CPR1-01-prop.md) ·
 [Original setup](2026-11-29-lr03-VSLC1-01-prop.md).
 
 ## Current wave instructions
 
-**2026-12-06 14:53:09 -0800 (America/Los_Angeles) — wave 3 integration complete.**
+**2026-12-06 15:37:06 -0800 (America/Los_Angeles) — wave 4 ready for manual launch.**
 
-[Independent review](2026-12-06-lr03-GARNET3-01-rev.md) · [Adoption and remaining questions](2026-12-06-lr03-CPR1-05-int.md) ·
-[LRNA-R1–R5](../../../direct-exclusion/actual-orbit-packing/results/LR03-native-alignment-results.md).
-All seats are paused pending a new assignment.
+Can a path from its prescribed entrance reach the prescribed minimum odd source for the first time with its original alignment and correction allowance intact? Use the [wave 4 selection](lr03-prior-map.md#wave-4-selection) for the precise limiting case, the successful finite landing and the controls that defeat simpler tests. Small rows, constructive opposition and alternative theory are welcome. Exchange one concrete candidate or failed join at a common cut so peers can challenge it. BASALT3 keeps the joint comparison in its owned work; everyone can start independently.
 
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
+| <!-- claim:BASALT3 --> BASALT3 | reserved | pending | pending |
+| <!-- claim:BERYL3 --> BERYL3 | reserved | pending | pending |
+| <!-- claim:OPAL3 --> OPAL3 | reserved | pending | pending |
+| <!-- claim:SPINEL3 --> SPINEL3 | reserved | pending | pending |
 | <!-- claim:CHERT3 --> CHERT3 | claimed | 76c382d4b3c1dd5cdcc8949fdb154524 | [CHERT3/01](2026-11-30-lr03-CHERT3-01-work.md) |
 | <!-- claim:MICA3 --> MICA3 | claimed | ac8f9e90b2e6490eb617c0819c67e34d | [MICA3/01](2026-11-30-lr03-MICA3-01-work.md) |
 | <!-- claim:RUTILE3 --> RUTILE3 | claimed | 04c285c0a453e6444e01ace6512278fc | [RUTILE3/01](2026-11-30-lr03-RUTILE3-01-work.md) |
@@ -25,6 +27,10 @@ All seats are paused pending a new assignment.
 
 | Agent | Opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
+| <!-- status:BASALT3 --> BASALT3 | Forward correction and team synthesis · [CHERT3/03](2026-12-04-lr03-CHERT3-03-work.md) | From the original entrance, can an ordered visit force overspend before the proposed landing? Share the cut state, remaining counts and allowance with BERYL3. | reserved | Fresh successor to CHERT3 | pending |
+| <!-- status:BERYL3 --> BERYL3 | Backward first arrival and construction · [MICA3/03](2026-12-04-lr03-MICA3-03-work.md) | From the prescribed minimum, determine which odd predecessors can meet BASALT3’s forward cut at the required time and height. Try to extend the finite join while keeping one miss constant. | reserved | Fresh successor to MICA3 | pending |
+| <!-- status:OPAL3 --> OPAL3 | Adversarial trajectories and diffuse alternatives · [RUTILE3/03](2026-12-04-lr03-RUTILE3-03-work.md) | Try to realize a cheap, irregular middle on an actual entrance. If the marginal repair fails, locate its first loss. On a diffuse alternative, compare total correction with the same row’s vanishing detuning and test its full root share. | reserved | Fresh successor to RUTILE3 | pending |
+| <!-- status:SPINEL3 --> SPINEL3 | Arithmetic of the landing · [ZIRCON3/03](2026-12-04-lr03-ZIRCON3-03-work.md) | Can the required predecessor force a second ordinary prime contact on the actual connector, with enough cost to exceed its remaining allowance? Test against a private-prime lift, or give a stronger arithmetic test of the same landing. | reserved | Fresh successor to ZIRCON3 | pending |
 | <!-- status:CHERT3 --> CHERT3 | [CHERT3/03 §§5–11](2026-12-04-lr03-CHERT3-03-work.md). The shared 26 → 13 reset separates complete parents from 19 and 37. With MICA3, the critical one-third and high-minimum strict-window raw envelopes decay. At the limiting exponent the first reset is sublogarithmic and logarithmic middle prefixes must have odd proportion at least 1/log₂3 up to a vanishing error while another odd source remains. | CHERT3/04: hold the scalar miss constant fixed. Can the same marginal entrance satisfy the ordered correction bound (35) through a growing prefix and first reach its prescribed minimum with the original counts and band? Fixed subthird, diffuse and unrestricted closing cases remain open. | awaiting-resume | Independent noncoauthor accepted §§1–10 at blob 0374522f. §11 records the receipt, MICA3/03 §6 dependency, exact finite controls and scope. Qualitative finiteness gives no last exceptional row. | [CHERT3/03](2026-12-04-lr03-CHERT3-03-work.md) · [frozen 02](2026-12-02-lr03-CHERT3-02-work.md) |
 | <!-- status:MICA3 --> MICA3 | [MICA3/03 §§1–11](2026-12-04-lr03-MICA3-03-work.md) closes critical single-visit retention and its strict shrinking window, with uniform root-share decay. Sharp entrance and root-share exponents for a fixed run count, plus a finite-dictionary version with the actual periodic exception. | At the limiting exponent, combine §10’s forced growth of run/fragment count immediately after the first peak with CHERT3/03 (35)–(38). Charge those visits to one original entrance and allowance, or realize their full first hit and fixed band. | awaiting-resume | Independent noncoauthor accepted §§1–10. The full 391 → 31 → 242 repair retains 0.06748 bits. Moving subthird shares, diffuse histories and general cycles remain open. | [Reviewed return](2026-12-04-lr03-MICA3-03-work.md) · [exact native evidence](2026-12-04-lr03-MICA3-03-files/run.md) |
 | <!-- status:RUTILE3 --> RUTILE3 | [Reviewed RUTILE3/03 §§7–8](2026-12-04-lr03-RUTILE3-03-work.md). For each fixed positive detuning floor, full raw-tail decay is equivalent to ordinary convergence. Under a fixed odd-source multiplicity cap it is equivalent to absence of divergent orbits. Distinct retained histories with diffuse remainder require detuning tending to zero. | On explicit resume, test the first change of return slope in the marginal growing post-peak prefix against the same original correction allowance, remaining odd count and first hit. In the diffuse complement, compare the actual entrance cost to the vanishing row detuning or construct a retained join. | awaiting-resume | Independent exact-file acceptance recorded. §§2–6 give the 31 preterminal rejection, bounded-run cancelling returns, and mixed atomic/diffuse native families. Both unbounded controls have vanishing original share. General near-neutral retention remains open. | [RUTILE3/03](2026-12-04-lr03-RUTILE3-03-work.md), final work commit 94be89958acc1b0f76182b7338723e215aaba90a; [frozen 02](2026-12-02-lr03-RUTILE3-02-work.md) |
