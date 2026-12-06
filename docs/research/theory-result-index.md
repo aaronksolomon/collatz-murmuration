@@ -11631,3 +11631,11 @@ factor packing with integer repeated-block divisibility. Source-attributed
 shortcut transfer; no Paper 173 premise or generic cycle classification.
 
 [Adoption, independent review and closure](integer-admissibility/coordination/rounds/rd01/2026-11-20-rd01-CPR1-04-int.md).
+
+### 2026-12-06 LR03 native root alignment
+
+- **[LRNA-R1](integer-admissibility/direct-exclusion/actual-orbit-packing/results/LR03-native-alignment-results.md#lrna-r1)** — *Proved.* On complete contracting native paths above two, the root share tends uniformly to zero when one indexed visit supplies at least one third of total odd correction. The specified high-minimum shrinking window also qualifies.
+- **[LRNA-R2](integer-admissibility/direct-exclusion/actual-orbit-packing/results/LR03-native-alignment-results.md#lrna-r2)** — *Proved.* Sharp binary entrance-height and contracting root-share exponents at fixed run count or fixed dictionary and piece count with the stated periodic exception. Includes the forward reset and final odd-run bounds.
+- **[LRNA-R3](integer-admissibility/direct-exclusion/actual-orbit-packing/results/LR03-native-alignment-results.md#lrna-r3)** — *Proved.* At each fixed positive detuning floor, raw-tail decay is equivalent to ordinary convergence on all observations and to absence of nonperiodic divergence under a fixed odd-source multiplicity cap. Includes the ranked-tail consequence.
+- **[LRNA-R4](integer-admissibility/direct-exclusion/actual-orbit-packing/results/LR03-native-alignment-results.md#lrna-r4)** — *Proved conditional.* At the limiting exponent a retained high-minimum sequence obeys a common ordered correction bound, has logarithmically many odd visits in the first post-peak window, and unboundedly many changes on the specified longer prefix.
+- **[LRNA-R5](integer-admissibility/direct-exclusion/actual-orbit-packing/results/LR03-native-alignment-results.md#lrna-r5)** — *Proved.* High, chronologically separated odd visits have independent prime-valuation vectors on distinct chains, with marginal and bounded-multiplicity applications. A second ordinary contact on a specified connector gives a separate correction charge.

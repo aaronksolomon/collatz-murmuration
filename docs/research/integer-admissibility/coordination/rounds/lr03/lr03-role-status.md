@@ -1,19 +1,17 @@
 # LR03 reservations and work directions
 
-The four wave 3 researchers have returned. GARNET3 is reserved for independent consolidation review.
+GARNET3 and the four researchers have returned. Wave 3 review and integration are complete.
 [Direction](lr03-direct.md) · [Intake](AGENTS.md) · [Priors](lr03-prior-map.md) ·
 [Discovery setup receipt](2026-11-30-lr03-CPR1-01-prop.md) ·
 [Original setup](2026-11-29-lr03-VSLC1-01-prop.md).
 
 ## Current wave instructions
 
-**2026-12-05 21:26:28 -0800 (America/Los_Angeles) — wave 3 independent review, ready for manual launch.**
+**2026-12-06 14:53:09 -0800 (America/Los_Angeles) — wave 3 integration complete.**
 
-**GARNET3 only.** Follow the [claim-first intake](AGENTS.md) and the
-[pinned review assignment](2026-12-05-lr03-CPR1-04-prop.md). Check the four /03
-returns together. Give one disposition for the shared one-third result, then
-identify the separate contributions, needed corrections and open branches.
-The four researchers have completed this wave and remain awaiting resume.
+[Independent review](2026-12-06-lr03-GARNET3-01-rev.md) · [Adoption and remaining questions](2026-12-06-lr03-CPR1-05-int.md) ·
+[LRNA-R1–R5](../../../direct-exclusion/actual-orbit-packing/results/LR03-native-alignment-results.md).
+All seats are paused pending a new assignment.
 
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|

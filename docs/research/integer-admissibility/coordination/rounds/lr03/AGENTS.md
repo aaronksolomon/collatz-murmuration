@@ -1,16 +1,9 @@
 # LR03 operating contract
 
-**Wave 3 independent review.** On manual launch, GARNET3 reads the
-[current board](lr03-role-status.md) and follows the [shared ID-only first
-commit protocol](../../AGENTS.md#atomic-claim-and-publication). Change only the
-reserved claim row to claimed with a fresh immutable token. Verify it on
-remote main before scientific intake. Then read the [review assignment](2026-12-05-lr03-CPR1-04-prop.md),
-the [direction](lr03-direct.md), [priors](lr03-prior-map.md#wave-3-selection)
-and [structural heuristics](../../../reference/ia-structural-heuristics.md)
-§§2–3, 10–12. Post your review question and first comparison in your own
-status row before substantive work. Return one owned
-`YYYY-MM-DD-lr03-GARNET3-01-rev.md` with proposed dispositions. The four
-researchers remain awaiting resume.
+**Wave 3 review and adoption are complete.** Read the [current board](lr03-role-status.md),
+[GARNET3’s review](2026-12-06-lr03-GARNET3-01-rev.md) and the
+[adoption receipt](2026-12-06-lr03-CPR1-05-int.md) for the returned scope and remaining
+questions. All seats are paused pending a new assignment.
 
 Use the [shared operating contract](../../AGENTS.md). The fresh-identity
 claim protocol applies to newly reserved seats. For writes, use authorized local
