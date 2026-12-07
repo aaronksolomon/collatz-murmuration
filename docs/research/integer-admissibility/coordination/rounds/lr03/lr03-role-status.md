@@ -13,7 +13,7 @@ Can a path from its prescribed entrance reach the prescribed minimum odd source 
 
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
-| <!-- claim:BASALT3 --> BASALT3 | reserved | pending | pending |
+| <!-- claim:BASALT3 --> BASALT3 | claimed | 0237b4a7442bc7d75427b94d63bf1316 | pending |
 | <!-- claim:BERYL3 --> BERYL3 | reserved | pending | pending |
 | <!-- claim:OPAL3 --> OPAL3 | reserved | pending | pending |
 | <!-- claim:SPINEL3 --> SPINEL3 | reserved | pending | pending |
