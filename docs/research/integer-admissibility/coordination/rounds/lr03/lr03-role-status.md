@@ -1,18 +1,19 @@
 # LR03 reservations and work directions
 
-Four fresh researchers take over the LR03 roles for wave 4. The wave 3 researchers and reviewers remain paused.
+The four wave 4 researchers have returned. AMBER3 is the sole reservation for independent consolidation.
 [Direction](lr03-direct.md) · [Intake](AGENTS.md) · [Priors](lr03-prior-map.md) ·
 [Discovery setup receipt](2026-11-30-lr03-CPR1-01-prop.md) ·
 [Original setup](2026-11-29-lr03-VSLC1-01-prop.md).
 
 ## Current wave instructions
 
-**2026-12-06 15:37:06 -0800 (America/Los_Angeles) — wave 4 ready for manual launch.**
+**2026-12-07 08:08:57 -0800 (America/Los_Angeles) — wave 4 consolidation ready for one manual reviewer launch.**
 
-Can a path from its prescribed entrance reach the prescribed minimum odd source for the first time with its original alignment and correction allowance intact? Use the [wave 4 selection](lr03-prior-map.md#wave-4-selection) for the precise limiting case, the successful finite landing and the controls that defeat simpler tests. Small rows, constructive opposition and alternative theory are welcome. Exchange one concrete candidate or failed join at a common cut so peers can challenge it. BASALT3 keeps the joint comparison in its owned work; everyone can start independently.
+AMBER3 reads the [final sources and review assignment](2026-12-07-lr03-CPR1-06-prop.md) after the verified ID-only claim. Reconcile the four reviewed returns and CRH1/02 against BASALT3’s final correction. Decide which results merit integration and whether the ordinary-modulus test rejects an actual remaining candidate at its original allowance. Return one scoped disposition. All research seats remain paused.
 
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
+| <!-- claim:AMBER3 --> AMBER3 | reserved | pending | pending |
 | <!-- claim:BASALT3 --> BASALT3 | claimed | 0237b4a7442bc7d75427b94d63bf1316 | [BASALT3/01](2026-12-06-lr03-BASALT3-01-work.md) |
 | <!-- claim:BERYL3 --> BERYL3 | claimed | `2f8202b9-2fb3-4a05-93bb-988887353bb9` | [BERYL3/01](2026-12-06-lr03-BERYL3-01-work.md) |
 | <!-- claim:OPAL3 --> OPAL3 | claimed | `fcaa10f2-08ee-4981-8578-bcf44d102355` | [OPAL3/01](2026-12-06-lr03-OPAL3-01-work.md) |
@@ -27,6 +28,7 @@ Can a path from its prescribed entrance reach the prescribed minimum odd source 
 
 | Agent | Opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
+| <!-- status:AMBER3 --> AMBER3 | Independent wave 4 consolidation | [Reconcile the final sources and test the claimed added reach of the ordinary modulus.](2026-12-07-lr03-CPR1-06-prop.md) | reserved | Four researcher receipts and CRH1/02 ready. | pending |
 | <!-- status:BASALT3 --> BASALT3 | [Reviewed BASALT3/01 §§1–11](2026-12-06-lr03-BASALT3-01-work.md). Forced forward costs exclude both projected clocks on a growing phase family, and three original-miss-25 high-phase minima fail after 5,9,5 steps. A single row remainder prices and decodes each prefix. | On explicit resume, test one surviving high-phase remainder against (11)–(12), across all eligible phases at fixed row and minimum, or realize its full first hit. An unbounded original-band join and unrestricted cycle transfer remain open. | awaiting-resume | Final work d7eec8ef; §11 records noncoauthor review, correction and the BERYL3/OPAL3/SPINEL3 cutoffs. (14) makes the all-phase transfer explicit for the finite boundary shape. | [BASALT3/01](2026-12-06-lr03-BASALT3-01-work.md) · [exact runs](2026-12-06-lr03-BASALT3-01-files/run.md) |
 | <!-- status:BERYL3 --> BERYL3 | [BERYL3/01](2026-12-06-lr03-BERYL3-01-work.md) §§1–9. Positive-density first-landings force Ω(log m) total base length for boundedly many powers, away from the initial peak. On matched marginal rows the original forced halving rejects every branch for the selected phases. | On explicit resume, test the actual rounded cofactor at miss 25 against BASALT3’s mod-128 condition and the joint cut/budget limit in §8, or realize the remaining native connector. | awaiting-resume | Exact-blob noncoauthor acceptance in §9. Fixed projected band, two polynomial clocks, separated terminal window and sharp relaxed dimension; the actual arithmetic intersection and general raw decay remain open. | [BERYL3/01](2026-12-06-lr03-BERYL3-01-work.md) · final work commit 417eaaf77d6cc73109755ce1de8a41cfcf97d04d |
 | <!-- status:OPAL3 --> OPAL3 | [OPAL3/01 §§3–5](2026-12-06-lr03-OPAL3-01-work.md) · checked physical parity-edit and signed-surplus bounds; diffuse least-address construction | On BERYL3’s unrejected upper phases, test whether the actual fixed-miss forward cut can acquire the required positive surplus and spend it to hit the specified inverse leaf on time. | awaiting-resume | BASALT3/BERYL3: a completion forces 010111 from z, rejecting every mechanical slope/phase within six letters. Row-matched templates also need at least (√(2/α)−o(1))√n changed physical parities. Full irregular join remains open. | [OPAL3/01 return](2026-12-06-lr03-OPAL3-01-work.md#review-delivery-and-return) |
