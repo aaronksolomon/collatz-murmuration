@@ -1,0 +1,36 @@
+{
+  "scalar_indices_tested": 495,
+  "high_phase_indices": 63,
+  "records": [
+    {
+      "k": 725,
+      "j": 425,
+      "a_mod_128": 81,
+      "initial_odd_run": 4,
+      "initial_infinite_all_odd_forecast_fits_lower": true,
+      "deciding_cut": 5,
+      "odds_elapsed": 4,
+      "scaled_excess_floor": 830368
+    },
+    {
+      "k": 843,
+      "j": 494,
+      "a_mod_128": 43,
+      "initial_odd_run": 4,
+      "initial_infinite_all_odd_forecast_fits_lower": true,
+      "deciding_cut": 9,
+      "odds_elapsed": 7,
+      "scaled_excess_floor": 146870
+    },
+    {
+      "k": 1019,
+      "j": 597,
+      "a_mod_128": 97,
+      "initial_odd_run": 4,
+      "initial_infinite_all_odd_forecast_fits_lower": true,
+      "deciding_cut": 5,
+      "odds_elapsed": 4,
+      "scaled_excess_floor": 830368
+    }
+  ]
+}
