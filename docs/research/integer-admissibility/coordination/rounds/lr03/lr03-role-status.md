@@ -16,7 +16,7 @@ Can a path from its prescribed entrance reach the prescribed minimum odd source 
 | <!-- claim:BASALT3 --> BASALT3 | claimed | 0237b4a7442bc7d75427b94d63bf1316 | pending |
 | <!-- claim:BERYL3 --> BERYL3 | claimed | `2f8202b9-2fb3-4a05-93bb-988887353bb9` | pending |
 | <!-- claim:OPAL3 --> OPAL3 | claimed | `fcaa10f2-08ee-4981-8578-bcf44d102355` | pending |
-| <!-- claim:SPINEL3 --> SPINEL3 | reserved | pending | pending |
+| <!-- claim:SPINEL3 --> SPINEL3 | claimed | `ca1e4477-ae34-4a23-a164-39a840f34e46` | pending |
 | <!-- claim:CHERT3 --> CHERT3 | claimed | 76c382d4b3c1dd5cdcc8949fdb154524 | [CHERT3/01](2026-11-30-lr03-CHERT3-01-work.md) |
 | <!-- claim:MICA3 --> MICA3 | claimed | ac8f9e90b2e6490eb617c0819c67e34d | [MICA3/01](2026-11-30-lr03-MICA3-01-work.md) |
 | <!-- claim:RUTILE3 --> RUTILE3 | claimed | 04c285c0a453e6444e01ace6512278fc | [RUTILE3/01](2026-11-30-lr03-RUTILE3-01-work.md) |
