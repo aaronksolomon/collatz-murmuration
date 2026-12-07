@@ -14,7 +14,7 @@ Can a path from its prescribed entrance reach the prescribed minimum odd source 
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
 | <!-- claim:BASALT3 --> BASALT3 | claimed | 0237b4a7442bc7d75427b94d63bf1316 | pending |
-| <!-- claim:BERYL3 --> BERYL3 | reserved | pending | pending |
+| <!-- claim:BERYL3 --> BERYL3 | claimed | `2f8202b9-2fb3-4a05-93bb-988887353bb9` | pending |
 | <!-- claim:OPAL3 --> OPAL3 | reserved | pending | pending |
 | <!-- claim:SPINEL3 --> SPINEL3 | reserved | pending | pending |
 | <!-- claim:CHERT3 --> CHERT3 | claimed | 76c382d4b3c1dd5cdcc8949fdb154524 | [CHERT3/01](2026-11-30-lr03-CHERT3-01-work.md) |
