@@ -13,7 +13,7 @@ AMBER3 reads the [final sources and review assignment](2026-12-07-lr03-CPR1-06-p
 
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
-| <!-- claim:AMBER3 --> AMBER3 | reserved | pending | pending |
+| <!-- claim:AMBER3 --> AMBER3 | claimed | 90108769-4828-4d73-b2f4-ab6676f5ea68 | pending |
 | <!-- claim:BASALT3 --> BASALT3 | claimed | 0237b4a7442bc7d75427b94d63bf1316 | [BASALT3/01](2026-12-06-lr03-BASALT3-01-work.md) |
 | <!-- claim:BERYL3 --> BERYL3 | claimed | `2f8202b9-2fb3-4a05-93bb-988887353bb9` | [BERYL3/01](2026-12-06-lr03-BERYL3-01-work.md) |
 | <!-- claim:OPAL3 --> OPAL3 | claimed | `fcaa10f2-08ee-4981-8578-bcf44d102355` | [OPAL3/01](2026-12-06-lr03-OPAL3-01-work.md) |
