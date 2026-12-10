@@ -1,0 +1,42 @@
+{
+  "scope": "one saved cut; 18 recorded steps replayed; no new selection or future steps",
+  "k": 2843,
+  "j": 1664,
+  "t_bits": 5482,
+  "v2_t_plus_1": 1,
+  "Q_lower": 5479,
+  "B_coarse": {
+    "lower_numerator": 1341618099212,
+    "upper_numerator": 1341618099213,
+    "denominator": 1000000000000,
+    "strict": true
+  },
+  "B_sharp": {
+    "lower_numerator": 1861617094039,
+    "upper_numerator": 1861617094040,
+    "denominator": 1000000000000,
+    "strict": true
+  },
+  "B_upper": {
+    "lower_numerator": 2897053689002,
+    "upper_numerator": 2897053689003,
+    "denominator": 1000000000000,
+    "strict": true
+  },
+  "sharp_margin_above_5_over_3": {
+    "lower_numerator": 194950427373,
+    "upper_numerator": 194950427374,
+    "denominator": 1000000000000,
+    "strict": true
+  },
+  "scalar_miss": {
+    "lower_numerator": 17908533458236,
+    "upper_numerator": 17908533458237,
+    "denominator": 1000000000000,
+    "strict": true
+  },
+  "singleton_odd_height_outer_set": "{t}",
+  "actual_valuation_reset_test": "passes uniformly over the original c interval",
+  "first_hit_suffix_constructed": false,
+  "cpu_seconds": 0.015383150999999998
+}
