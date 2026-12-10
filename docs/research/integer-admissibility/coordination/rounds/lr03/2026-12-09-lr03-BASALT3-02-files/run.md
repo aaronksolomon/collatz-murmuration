@@ -15,3 +15,11 @@ Command from this artifact directory is `python3 select_cut.py > cut.json`, with
 ## Intended comparison
 
 The row family is defined exactly by n=ceil(alpha u) and y/(x(3^u/2^n))=1+1/m+c m^(-1-lambda*) for c in [1.9,2], u sufficiently large for the recorded finite cut and first-hit suffix inventory. The pair (D,Q) and remainder cap use each such row's own exact multiplier. Forward t is a single known integer. The comparison must cover every native first-hit continuation to m at that same (D,Q) within its allowance. The 881→661→31 control must pass. Moduli 7 and455 are fixed before this comparison and must keep common exponents. Height tests retain the actual cap and prescribed endpoint. Published controls are reused at source; no rerun is required for intake.
+
+## Execution receipt
+
+The preregistered selector stopped at k=2843, j=1664 after 912 scalar indices. Of these, 115 passed the high-phase screen and 17 passed the residue/native-prefix screen; 16 then failed the final allowance. No observed-survival failure occurred. The selected word from f is 011111111110110100, ending at an odd t after 18 physical steps and 13 odd steps. The exact trace, products and residues appear in cut.json (69,505 bytes). The successful execution used approximately 0.095 CPU seconds.
+
+The first execution selected the same record but hit Python's decimal-integer serialization limit. The sole execution repair was sys.set_int_max_str_digits(0); the identical domain, selection order, bounds and stopping rule were rerun. No second range or alternate miss was searched. Independent review subsequently replayed this one selected record exactly, including x to f and the terminal run m to y.
+
+The row rule is made concrete in ../2026-12-09-lr03-BASALT3-02-work.md §2: the least u at least 10000 in the stated coefficient interval, with n=ceil(alpha u). Its digits remain unevaluated. All reported inequalities are uniform over that interval and retain each row's own remaining clock. The comparison is analytic; no complete long suffix is enumerated and no full-word native witness is claimed.
