@@ -1,0 +1,38 @@
+{
+  "scope": "same k2843 record; exact residue and universal suffix-cost inequality",
+  "t_mod_16": 13,
+  "v2_3t_plus_1": 3,
+  "forced_physical_prefix": "100",
+  "forced_prefix_counts": [
+    3,
+    1
+  ],
+  "Q_threshold": 10,
+  "row_Q_lower": 5479,
+  "lower_cost_at_Q_threshold": {
+    "numerator": 173051,
+    "denominator": 59049
+  },
+  "uniform_upper_cost_bracket": {
+    "lower_numerator": 2897053689002,
+    "upper_numerator": 2897053689003,
+    "denominator": 1000000000000,
+    "strict": true
+  },
+  "strict_gap_at_Q_threshold": {
+    "lower_numerator": 33580191333,
+    "upper_numerator": 33580191334,
+    "denominator": 1000000000000,
+    "strict": true
+  },
+  "positive_control_actual_product": {
+    "numerator": 7936,
+    "denominator": 7929
+  },
+  "positive_control_cost": {
+    "numerator": 7,
+    "denominator": 9
+  },
+  "complete_affordable_odd_start_set": "empty, using the published singleton bound",
+  "cpu_seconds": 0.004448939000000013
+}
