@@ -1231,3 +1231,7 @@ research wave, IA strategy change, external publication or CSA1 work follows.
 ## Entry 41 — LR03 wave 3 native alignment (2026-12-06)
 
 Adopted [LRNA-R1–R5](../results/LR03-native-alignment-results.md) after [GARNET3/01](../../../coordination/rounds/lr03/2026-12-06-lr03-GARNET3-01-rev.md) and CPR1's source checks. The shared CHERT3/MICA3 theorem gives uniform root-share decay under one-third indexed concentration and in the stated strict shrinking window. A separate fixed-complexity bound, RUTILE3's fixed-detuning equivalences and the marginal prefix/prime necessary conditions keep their own domains. The [integration receipt](../../../coordination/rounds/lr03/2026-12-06-lr03-CPR1-05-int.md) records the finite trajectory maps, retained source-level controls, overlaps and open cases. The unresolved first-hit comparison concerns an actual original entrance and a fixed allowance as length grows.
+
+## Entry 42 — LR03 wave 4 first-landing comparison (2026-12-09)
+
+Adopted [LRNA-R6–R9](../results/LR03-native-alignment-results.md#lrna-r6) after the independent [AMBER3 review](../../../coordination/rounds/lr03/2026-12-07-lr03-AMBER3-01-rev.md). The [receipt](../../../coordination/rounds/lr03/2026-12-09-lr03-CPR1-07-int.md) records the selected-phase and finite guard distinctions, the native trajectory controls and PLIT1’s fixed-denominator comparison. One two-seat follow-up asks whether a still-eligible entrance can be rejected at a common cut before the full path is known. General separation and exact closure remain open.

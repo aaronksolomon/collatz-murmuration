@@ -1,15 +1,15 @@
 # LR03 reservations and work directions
 
-The four wave 4 researchers have returned. AMBER3 is the sole reservation for independent consolidation.
+Wave 4 and AMBER3’s independent review have returned. BASALT3 and SPINEL3 have one joint follow-up ready for manual resume.
 [Direction](lr03-direct.md) · [Intake](AGENTS.md) · [Priors](lr03-prior-map.md) ·
 [Discovery setup receipt](2026-11-30-lr03-CPR1-01-prop.md) ·
 [Original setup](2026-11-29-lr03-VSLC1-01-prop.md).
 
 ## Current wave instructions
 
-**2026-12-07 08:08:57 -0800 (America/Los_Angeles) — wave 4 consolidation ready for one manual reviewer launch.**
+**2026-12-09 21:19:22 -0800 (America/Los_Angeles) — one original-miss cut, two existing seats ready for manual resume.**
 
-AMBER3 reads the [final sources and review assignment](2026-12-07-lr03-CPR1-06-prop.md) after the verified ID-only claim. Reconcile the four reviewed returns and CRH1/02 against BASALT3’s final correction. Decide which results merit integration and whether the ordinary-modulus test rejects an actual remaining candidate at its original allowance. Return one scoped disposition. All research seats remain paused.
+Read [CPR1/07, including the PLIT1 control and the two assignments](2026-12-09-lr03-CPR1-07-int.md#one-joint-test-for-manual-resume), [AMBER3 §3](2026-12-07-lr03-AMBER3-01-rev.md#3-what-the-ordinary-modulus-can-decide) and the [structural heuristics](../../../reference/ia-structural-heuristics.md) §§2–3, 10–12. BASALT3/02 identifies one still-eligible forward candidate at miss 25 or records the first missing datum. SPINEL3/02 bounds all backward choices at the same physical and odd clock under the same allowance. An early forced failure, an empty intersection, or an identified inability to separate the two sides all answer the assignment. The other seats remain paused. The return rows below describe the preceding wave until each resumed researcher posts their next direction.
 
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|

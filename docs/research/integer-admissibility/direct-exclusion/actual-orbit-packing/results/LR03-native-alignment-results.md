@@ -1,6 +1,8 @@
 # LR03 native root alignment
 
-2026-12-06 · Adopted analytic results of LR03 wave 3. The five statements below use the four manuscripts and the [independent consolidation](../../../coordination/rounds/lr03/2026-12-06-lr03-GARNET3-01-rev.md). Credits specify contributions within this project.
+2026-12-06 · Adopted analytic results of LR03 wave 3. R1–R5 use the four manuscripts and the [independent consolidation](../../../coordination/rounds/lr03/2026-12-06-lr03-GARNET3-01-rev.md). Credits specify contributions within this project.
+
+2026-12-09 · R6–R9 adopt the scoped wave 4 statements checked in [AMBER3/01][w4review].
 
 ## Common Result Context
 
@@ -127,6 +129,62 @@ For the first window from $z$, R4 gives $\Theta_d(L)$ odd sources and the budget
 
 For a second **ordinary** contact $p\mid v_i,v_j$ at the ends of a connector of length $\ell$ with $q$ odds, $p\mid\rho(U)=2^\ell v_j-3^q v_i$. Its log correction is at least $1-e^{-\Omega_U}=\rho(U)/(2^\ell v_j)\ge 2^{-\ell}/(v_j/p)$. A mixed contact yields divisibility of a shifted numerator and requires a separate cost estimate. The independent minor implies distinct prime representatives. It does not force a second contact or a cost exceeding the remaining allowance.
 
+## LRNA-R6
+
+**Proved conditional. Row selector and prefix cost.** In the growing retained population of R4, fix the count row and prescribe its first minimum odd source $m$. Move the $h=k-r<J$ initial odd steps of R4 to the terminal run. Write $X=(3/2)^h(x+1)$ for the normalized entrance plus one. For all sufficiently large members,
+
+$$
+T=\frac{m2^{n-k}}{3^{u-k}},\quad 0<T-X<1,\quad
+j=\nu_2(X),\quad z=(3/2)^jX-1,\quad N=n-k-j,\quad b=u-k-j .
+$$
+
+Thus every eligible original phase at this triple has the same peak $z$, middle clock $N$, and odd count $b$. For its first $d\le N$ steps, let $q_i$ count odds before step $i$, starting at $z$. The positive integer $H=m2^N-3^b(z+1)$ both determines $z\bmod 2^d$ and bounds each count-compatible prefix:
+
+$$
+z\equiv-1-3^{-b}H\pmod{2^d},\qquad
+H\ \ge\ \sum_{i<d:\,\mathrm{even}}2^i3^{b-q_i}-2^{d+b-q_d}.
+$$
+
+**Derivation.** Normalizing the two native odd runs leaves their middle unchanged. Its product $C_V$ satisfies $T-X=(2/3)^j[z(C_V-1)-1]$. The mandatory initial halving gives $z(C_V-1)\ge2[1-(2/3)^b]>1$ when $b\ge2$. R4 bounds the other side by $X(C_V-1)\ll B^{-\mu}m^{-\mu^2}=o(1)$. Hence $X=\lfloor T\rfloor$ and the stated congruence follows directly from $H$. In the middle, an odd step multiplies the state plus one by $3/2$, and an even step halves it and adds $1/2$. Transport these increments to the endpoint, multiply by $2^N$, and subtract $2^N$ to pass from $m+1$ to $m$. This gives the full-clock equality. The unobserved suffix with $b-q_d$ remaining odds has affine numerator at least $3^{b-q_d}-2^{b-q_d}$, attained when all its odds come first. Substitution gives the prefix inequality.
+
+For the descending miss-25 construction, $m=2^k-1$ with odd $k$, $j=\lceil\mu k\rceil$, $x=2^ja-1$, $y=3^k-1$, where $a\equiv1\bmod3$, $3^ja\equiv3\bmod8$ and $1\le a-3^k/2^j\le25$. For its projected rows put $y/(x\theta)=1+1/m+c m^{-1-\lambda_*}$, $1\le c\le2$, and $\gamma=(3/2)^{j-\mu k}$. On these rows the endpoint substitution gives $T-(x+1)=x/y-1+c x(1+1/y)m^{-\lambda_*}/(m+1)\in(0,1)$ eventually. Every qualifying original phase therefore normalizes to this prescribed $x$. After its forced prefix ending at $f=(3z+2)/4$ and reservation of the terminal run, the remaining log product in units of $z$ is $1/3+c\gamma+o(1)$. The even step from $f$ and the remaining $b'\to\infty$ odds alone require product at least $1+(2/f)[1-(2/3)^{b'}]$, with $f/z\to3/4$. Thus $\limsup c\gamma<7/3$ excludes every qualifying first landing on those triples. The two projected clocks and finite-depth versions have the phase, finite shape and odd-inventory guards in [AMBER3 §2][w4review]. This condition uses a supplied minimum. [SPINEL3 §§7–9][w4spi] · [BASALT3 §§7–11 including its correction][w4bas] · [BERYL3 §§6–9][w4ber]
+
+## LRNA-R7
+
+**Proved. Full-parent decay and distance from mechanical words.** Let $p_W(s)$ count different contiguous length-$s$ factors in the observed word. If $p_W(s)\le Ks+D$ for $1\le s\le n$, with fixed $0\le K<1/\mu$ and $D\ge0$, then $R\le\operatorname{poly}(n+1)2^{-bn}$ when all source states are distinct or each odd source is visited at most a fixed $M$ times. Set $d=1$ when all source states are distinct, otherwise $d=M+1$, $a=(1-\mu K)/(d(K+1))$, $b=a^2/(a+\mu)$. The polynomial may depend on the fixed parameters. Separately, on any above-two sequence with $n\to\infty$ and $R\ge\kappa>0$, the Hamming distance $h$ from any length-$n$ mechanical parity word obeys $\liminf h/\sqrt n\ge1/\sqrt{2\alpha}$. At reference slope $u/n$ and arbitrary phase the bound is $\sqrt{2/\alpha}$. The edit statements allow repeated states.
+
+**Derivation.** At any state $v$ with $t$ steps left, the first $\lfloor t/d\rfloor$ starts are distinct. In the multiplicity case an earlier repeat would leave at least $M+1$ laps of a period containing an odd source. Choose $s=t/[d(K+1)]+O(1)$ so that $\lfloor Ks+D\rfloor+s\le\lfloor t/d\rfloor$. Two distinct starts in the first $\lfloor Ks+D\rfloor+1$ positions share $s$ parities. Their nonzero difference is divisible by $2^s$, while their heights plus one are at most $(3/2)^{Ks+D}(v+1)$. Thus $\log_2(v+1)\ge at-O(1)$. Apply this at $x$ and at $m$. With $t$ now the time left from $m$, $\ell=-\log_2\theta$, use $y\ge2^{-\ell}x$ and $y+1\le(3/2)^t(m+1)$. This gives $\log_2(m+1)\ge\max(at,an-\ell-\mu t)-O(1)\ge bn-a\ell/(a+\mu)-O(1)$. The multiplicity bound gives $\Omega=O_M(\log(n+1))$ and $\Omega\le n/(3m)$. Divide $e^\Omega-1\le\operatorname{poly}(n+1)/(m+1)$ by $2^\ell g$, using the polynomial inverse-gap bound of R1.
+
+For the edit statements a mechanical word has prefix counts $\lfloor qi+\phi\rfloor-\lfloor\phi\rfloor$. An unchanged stretch of length $w$ requires a state of height at least $2^{w/2-O(1)}$: the same parity-spacing argument gives this with $s=w/2-O(1)$ because there are at most $s+1$ factors. Repeats can occupy only a bounded tail: one full least-period lap in the stretch has bounded period by the preceding distinct-source estimate with $R=1$, and two full laps would give a cyclically balanced above-two cycle, excluded by Knight's balanced-cycle argument. If $E$ is the maximum excess $\alpha\,\#1-|I|$ over circular intervals of the observed word, expanding the affine intercepts on the actual path gives $\max x_i\le(n/2)(1+1/(gR))2^E$. Mechanical counts and $h$ edits give $E\le\alpha(h+2)$ and some clean stretch has $w\ge(n-h)/(h+1)$. These imply the first coefficient. At slope $u/n$ the cumulative signed edit count returns to zero. At a clean stretch at level $D_i$ its endpoint-specific excess is at most $\alpha(1+D_i-\min D)$, so its length is at most $2\alpha(D_i-\min D)+O_\kappa(\log(n+1))$. The sum of levels above the minimum in a closed walk of $h$ unit changes is at most $h^2/4+O(h)$, giving $n\le(\alpha/2)h^2+O_\kappa((h+1)\log(n+1))$. [OPAL3 §§2–5, with Dubickas and Knight prior credit][w4opa]
+
+## LRNA-R8
+
+**Proved. Complexity of a terminal segment.** Let a native segment of length $t$ with $q$ odd steps end at a growing odd $m=2^k B-1$ ($B$ odd), with all its boundary states at least $m$. If it is a product of boundedly many powers from a fixed finite dictionary, then $q\log3\le\log B+o(t+\log m)$. On R4, for each fixed $\epsilon>0$ and fixed maximum number of pieces, a suffix with $q\ge\epsilon(t+\log_2m)$ requires total base-word length $\Omega(\log m)$ even when the bases vary.
+
+**Derivation.** For a piece with affine fixed point $f_i$, write $M_i$ for the suffix multiplier from its opening boundary to $m$, with $M_{\rm end}=1$. Every $M_i$ is a positive $\{2,3\}$-unit at most one, by positivity and the lower bound on boundary states. With $X=m+1$ and entrance $v$, the join has $X-1-\sum f_i(M_{i+1}-M_i)=3^qv/2^t$. In the fixed-dictionary case take coordinates $X,1,M_i$ (combine the constant term). Use coordinate forms at infinity and 2 and replace the $X$ form at 3 by this last expression. The unnormalized form product is at most $B3^{-q}$ and $X\le H\le X2^t$ for the projective height. A deficit of a fixed positive multiple of $t+\log m$ in the asserted bound gives a fixed power saving in the rational Subspace Theorem. On each exceptional subspace the coefficient of $X$ must vanish since other coordinates stay bounded. Eliminate one multiplier and repeat. A fixed relation on $(X,1)$ is impossible.
+
+For varying bases of total length $D=o(\log m)$ use $f_i M_i,f_i M_{i+1}$ as coordinates so the forms stay fixed. Each $f_i$ has rational height at most $3^{|P_i|}$ from its affine numerator and denominator. The extra factors, including those outside the three places, cost $\exp(O(D))$ at fixed dimension. The other coordinates are $m^{o(1)}$, the height is at most $X2^t\exp(O(D))$, and $B=m^{o(1)}$ on R4. Positive odd density gives the same strict saving and elimination. Complexity alone contributes no correction charge. [BERYL3 §§2–4][w4ber]
+
+## LRNA-R9
+
+**Proved. Ternary height at a first landing.** Define $H_3(w,s)$ as the least $\max(|a|,b)$ with $b>0$, $3\nmid b$ and $3^s\mid bw-a$. For $m=2^kB-1\to\infty$, $B$ odd and $\log B=o(L)$, $L=\log_2m$, uniformly in integer depths $s\ge1$,
+$$
+\log_2 H_3(m,s)=\min(L,\alpha s/2)+o(L).
+$$
+On R4 at the last odd predecessor $3v+1=2^A m$, the separate bound is $\log_2 H_3(v,s)\ge\min\{\log_2 v,(\alpha s-\log_2 B)/3\}-o(A+L)$.
+
+**Derivation.** At $m$, a saving $\epsilon L$ in the first lower bound gives $X=b(m+1)$, $Y=b+a$ with $3^s\mid X-Y$. Here $Y=0$ would force $3^s\mid B$ with $s$ of order at least $L$, impossible. Otherwise $Y/X\to0$. Coordinate forms at infinity and 2, and $X,X-Y$ at 3, have raw product at most $2B H_3^2 3^{-s}$. Primitive normalization only decreases it. A fixed saving at height $2^{O(L)}$ contradicts the Subspace Theorem since no fixed rational line contains such pairs infinitely often. For the upper bound use $(m,1)$ for $\alpha s\ge2L$. Otherwise the lattice $a\equiv mb\bmod3^s$ has determinant $3^s$. A vector with $3^s\mid b$ has length at least $3^s$ unless zero. For every other vector, divide out $3^{\nu_3(b)}$ and apply the lower bound at the reduced depth. The shortest length is at least $2^{\alpha s/2-o(L)}$. Reducing a second basis vector along a shortest one of length $l$ gives a basis of lengths $O(3^s/l)$ by the determinant bound. At least one denominator is a 3-unit since $(m,1)$ belongs to the lattice.
+
+At $v$, put $X=b2^A(m+1),Y=b2^A,Z=b+3a$. Then $3^{s+1}\mid X-Y-Z$ and $Z\ne0$. A saving $\epsilon(A+L)$ below $\min(A,(\alpha s-\log_2 B)/3)$ gives $X/Y\to\infty$ and $Z/Y\to0$ and a raw product at most $4BH_3^3 3^{-s-1}$ at the same places, using $X,Y,X-Y-Z$ at 3. No fixed rational plane can persist. For the sharper cap suppose instead $H_3$ saves a fixed power against the stated minimum with $\log_2 v$. The same product estimate confines the vectors to exceptional planes. A fixed integral plane $uX+rY+cZ=0$ gives $3^{s+1}\mid(u+c)(m+1)+r-c$ since $Y$ is a 3-unit. If the expression vanishes along a growing subsequence the plane forces $X-Y-Z=0$, so $a=bv$, impossible at the assumed height. Otherwise $\alpha s\le L+O(1)$. Then $\log_2H_3\le L/3-\epsilon(A+L)+O(1)$ and $A\ge\lambda_* L-O(1)$ by the R4 middle correction bound. The original two ratio limits again exclude the plane. These bounds price descriptions of a residue shared by every inverse branch of the specified depth. [SPINEL3 §§2,6][w4spi]
+
 ## Open boundary
 
 At $\lambda_*$ the two-end estimate loses its strict power saving. GARNET3 §3 gives a symbolic parity sequence with positive drift, many odd visits and changes of run, yet a bounded ordered correction sum. Realizing the first hit of the prescribed $m$ from the original integer entrance with one fixed miss constant, the original counts and band is open at growing length. The general case includes slow approach to one third from below, several substantial visits, fully diffuse correction near zero detuning, and growing repetitions of a possible cycle. R3 is an equivalence to open dynamical assertions. None of these results supplies a numerical cutoff on the 485/306 row. [Review and evidence dispositions](../../../coordination/rounds/lr03/2026-12-06-lr03-GARNET3-01-rev.md).
+
+R6 fixes a candidate once the row and minimum are supplied. The same-clock, same-budget intersection with all eligible inverse continuations remains open. The ordinary-modulus condition has no documented incremental rejection there. [Wave 4 dispositions][w4review]
+
+[w4review]: ../../../coordination/rounds/lr03/2026-12-07-lr03-AMBER3-01-rev.md
+[w4bas]: ../../../coordination/rounds/lr03/2026-12-06-lr03-BASALT3-01-work.md
+[w4ber]: ../../../coordination/rounds/lr03/2026-12-06-lr03-BERYL3-01-work.md
+[w4spi]: ../../../coordination/rounds/lr03/2026-12-06-lr03-SPINEL3-01-work.md
+[w4opa]: ../../../coordination/rounds/lr03/2026-12-06-lr03-OPAL3-01-work.md

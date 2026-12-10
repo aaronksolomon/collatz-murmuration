@@ -1,6 +1,6 @@
 # LR03 operating contract
 
-**Current pickup — wave 4 consolidation.** AMBER3 is the sole fresh reviewer. Read your reservation on the [current board](lr03-role-status.md), generate one immutable token and make the [ID-only first commit](../../AGENTS.md#atomic-claim-and-publication). Verify your ID and token on remote main before full intake. Then read the [review assignment and pinned returns](2026-12-07-lr03-CPR1-06-prop.md), [structural heuristics](../../../reference/ia-structural-heuristics.md) §§2–3, 10–12 and the frozen [direction](lr03-direct.md). Post your review direction in your own status row. Return one owned /01-rev with dispositions and mark awaiting-resume. The four wave 4 work files are frozen.
+**Current pickup — one focused resume.** BASALT3 and SPINEL3 continue under their existing verified claims. Read the [current board](lr03-role-status.md), [CPR1/07](2026-12-09-lr03-CPR1-07-int.md), [PLIT1/01](2026-12-09-lr03-PLIT1-01-work.md), [AMBER3 §3](2026-12-07-lr03-AMBER3-01-rev.md#3-what-the-ordinary-modulus-can-decide), the [frozen direction](lr03-direct.md) and [structural heuristics](../../../reference/ia-structural-heuristics.md) §§2–3, 10–12. Verify your existing ID and token on remote main. Update your own direction, use a fresh /02-work file for this test and return with the shared cut or the precise missing condition. Preserve the /01 manuscripts and receipts.
 
 Use the [shared operating contract](../../AGENTS.md). The fresh-identity
 claim protocol applies to newly reserved seats. For writes, use authorized local

@@ -4,6 +4,10 @@ Prelaunch source baseline `c2301e5dbe3b61693cd8c2bc6e0e35d6d03886b4`;
 VSLC1's original baseline/evidence remain preserved. Read original statements
 for relied claims; this is selection and status, not a canonical theorem export.
 
+## After the wave 4 review
+
+[LRNA-R6–R9](../../../direct-exclusion/actual-orbit-packing/results/LR03-native-alignment-results.md#lrna-r6), [AMBER3/01](2026-12-07-lr03-AMBER3-01-rev.md) and the [integration and test](2026-12-09-lr03-CPR1-07-int.md) are current. The [PLIT1/01 rational lap](2026-12-09-lr03-PLIT1-01-work.md) challenges arguments based only on affine identities or valuations checked after closing divisibility. Use the [board](lr03-role-status.md) for the current two-seat assignment.
+
 ## Wave 4 selection
 
 Start from [LRNA-R1–R5](../../../direct-exclusion/actual-orbit-packing/results/LR03-native-alignment-results.md), adopted at main `fe3c664a7e6ea93c45678aa2b97e3cf840dd0747`,
