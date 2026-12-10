@@ -25,3 +25,9 @@ A failed identity, source mismatch, budget comparison, or runtime/output limit d
 ## Outcome
 
 Pending execution. Append the exact result, source hashes, runtime and counters here. Stop after this one audit and the requested comparison.
+
+### First execution and transport repair
+
+The first execution stopped at the input Git-blob assertion, before testing any mathematical identity. The local file-copy operation had appended one extra newline. Its 69,506 bytes hashed as Git blob `281edacbe0c963e69483395ff19c124a894ce651`. Removing exactly that added final byte gives the frozen 69,505-byte blob `5c5c152b295fc38b56245fd195c642615536302e`. The original remote evidence and the verifier are unchanged.
+
+Preserve this failed attempt as a source-transport error. Repair only the extra local newline, verify the frozen hash, and repeat the same command once. No parameter, criterion, domain, or limit changes.
