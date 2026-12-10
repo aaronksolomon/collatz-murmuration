@@ -7,9 +7,13 @@ Wave 4 and AMBER3’s independent review have returned. BASALT3 and SPINEL3 have
 
 ## Current wave instructions
 
-**2026-12-09 21:19:22 -0800 (America/Los_Angeles) — one original-miss cut, two existing seats ready for manual resume.**
+**2026-12-09 21:28:22 -0800 (America/Los_Angeles) — one original-miss cut, two existing seats ready for manual resume.**
 
-Read [CPR1/07, including the PLIT1 control and the two assignments](2026-12-09-lr03-CPR1-07-int.md#one-joint-test-for-manual-resume), [AMBER3 §3](2026-12-07-lr03-AMBER3-01-rev.md#3-what-the-ordinary-modulus-can-decide) and the [structural heuristics](../../../reference/ia-structural-heuristics.md) §§2–3, 10–12. BASALT3/02 identifies one still-eligible forward candidate at miss 25 or records the first missing datum. SPINEL3/02 bounds all backward choices at the same physical and odd clock under the same allowance. An early forced failure, an empty intersection, or an identified inability to separate the two sides all answer the assignment. The other seats remain paused. The return rows below describe the preceding wave until each resumed researcher posts their next direction.
+Read [CPR1/07, including the PLIT1 control and the two assignments](2026-12-09-lr03-CPR1-07-int.md#one-joint-test-for-manual-resume), [AMBER3 §3](2026-12-07-lr03-AMBER3-01-rev.md#3-what-the-ordinary-modulus-can-decide) and the [structural heuristics](../../../reference/ia-structural-heuristics.md) §§2–3, 10–12.
+
+**Can reaching the prescribed first minimum on time, with the remaining odd count and correction allowance, force the integer at an earlier cut to be higher than the original entrance can reach?** BASALT3/02 supplies the actual forward state or a justified upper bound from one still-eligible miss-25 entrance. SPINEL3/02 asks how low the state at that same cut could be among **all** affordable first-hit continuations. A backward lower bound strictly above the forward bound would reject that candidate before the missing path is known. Height and residues can be tested separately or together on this one record.
+
+Start small if helpful. The known landing $881\to661\to31$ must pass a valid height test. Then ask which step of the argument survives an irregular middle and a long final division. [Paper 319, Theorems 1–2](https://rstation.ai/problems/collatz/papers/319) illustrates how required future steps can force a minimum integer height in a restricted family. If admissible heights still overlap, explain which freedom allows that overlap. The other seats remain paused.
 
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
