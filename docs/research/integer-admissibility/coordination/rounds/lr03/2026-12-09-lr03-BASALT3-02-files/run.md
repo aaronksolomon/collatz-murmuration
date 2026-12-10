@@ -1,0 +1,17 @@
+# BASALT3/02 one-cut preregistration
+
+2026-12-09, America/Los_Angeles. Current assignment [CPR1/07](../2026-12-09-lr03-CPR1-07-int.md) permits one still-eligible original-miss-25 forward cut, then the joint comparison or its precise failure.
+
+## Selection before execution
+
+Test whether an original high-phase rounded entrance can pass the finite prior forward gates to one actual odd cut. Scalar indices are the odd integers k=1021,...,8191, increasing. They are new after the three reported /01 controls. Let m=2^k-1, j=ceil(k log2(3/2)), and choose the original odd a in its mod24 class with a=1 mod3, 3^j a=3 mod8, 1≤a−3^k/2^j≤25. Keep only the exact high-phase inequality 2^(8(j+k)−7)≥3^(8k) and 3^(j+1)a=121 mod128. Let x=2^j a−1, y=3^k−1, z=3^j a−1, f=(3z+2)/4. Follow 16 actual shortcut steps from f, then at most 32 free halvings to the next odd cut. Stop the selection at the first candidate for which all observed states before the cut exceed m, and its exact spent product P times 1+1/t at that odd cut fits the conservative original remaining allowance
+(1+1/m+2.66/z)/(C_F C_t),
+where C_F=(1+1/x)(1−1/[3(z+1)]) and C_t=(1+1/m)/(1+1/y). At our high phase, z/m^(1+lambda*)>1.4, so this lower allowance is valid for every coefficient c in [1.9,2]. No inverse branch is reserved. Every intervening finite forward forecast is then also below this lower budget. The all-odd infinite forecast is only a necessary-condition screen.
+
+Record the one cut's k,j,a,x,y,z,f,t, complete observed short trace, elapsed and remaining count formulas, exact products, residue moduli 7 and 455, and selection/failed-screen counts. Each candidate has at most 48 observed physical steps. At most 3586 scalar indices, 20 seconds CPU, 192 KiB output. Python 3.12, standard library. Stop after first eligible cut or exhaustion. A null result returns the missing forward record without selecting a new range. This is a fixed bounded selector for one record, with strong phase and prefix selection bias, and supplies no census or frequency claim. No complete parent witness is asserted.
+
+Command from this artifact directory is `python3 select_cut.py > cut.json`, with a fresh output path. Script and result are owned evidence. No canonical evaluator change. A future replay of a completed full word must use the existing LR02 evaluator. The new calculation stops before the missing middle.
+
+## Intended comparison
+
+The row family is defined exactly by n=ceil(alpha u) and y/(x(3^u/2^n))=1+1/m+c m^(-1-lambda*) for c in [1.9,2], u sufficiently large for the recorded finite cut and first-hit suffix inventory. The pair (D,Q) and remainder cap use each such row's own exact multiplier. Forward t is a single known integer. The comparison must cover every native first-hit continuation to m at that same (D,Q) within its allowance. The 881→661→31 control must pass. Moduli 7 and455 are fixed before this comparison and must keep common exponents. Height tests retain the actual cap and prescribed endpoint. Published controls are reused at source; no rerun is required for intake.
