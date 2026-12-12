@@ -1,0 +1,7 @@
+rational lap: 19/5 -> 31/5 -> 49/5 -> 76/5 -> 38/5 -> 19/5
+5x+1 control: numerator 39, determinant 3, root 13
+negative lap: [-17, -25, -37, -55, -82, -41, -61, -91, -136, -68, -34, -17]
+composition, order determinant, swap and miss identities: passed
+Smith-form diagnostic (gcd of maximal proper minors = 1): passed on 4 examples
+CRH1/02 residue table at t=31: {3,4,6}; counts 3, 18, 84
+1 - H_2(1/alpha) = 0.0500444728; lambda_* = 0.9271; 1/mu = 1.7095

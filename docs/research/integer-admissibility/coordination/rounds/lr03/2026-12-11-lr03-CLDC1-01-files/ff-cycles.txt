@@ -1,0 +1,33 @@
+  cycle: min=0x1 length=1 odd_steps=1
+m=0x3 maxdeg=22 cap=100000: cycles=1 longest=1 step_capped=0 overflowed=0
+  cycles by odd-step count u (u:count): 1:1
+  cycle: min=0x1 length=4 odd_steps=2
+  cycle: min=0x5 length=8 odd_steps=4
+  cycle: min=0x27 length=32 odd_steps=16
+  cycle: min=0x29 length=16 odd_steps=8
+  cycle: min=0x45 length=16 odd_steps=8
+  cycle: min=0x4d length=16 odd_steps=8
+  cycle: min=0x55 length=16 odd_steps=8
+  cycle: min=0x6d length=16 odd_steps=8
+m=0x7 maxdeg=22 cap=20000: cycles=37833 longest=960 step_capped=510422 overflowed=18254
+  cycles by odd-step count u (u:count): 2:1 4:1 8:5 16:587 32:35831 48:7 64:1019 80:2 96:239 128:99 160:22 192:11 224:6 256:1 352:1 480:1
+  cycle: min=0x3 length=6 odd_steps=2
+  cycle: min=0xd length=12 odd_steps=4
+  cycle: min=0x1b length=12 odd_steps=4
+  cycle: min=0x23 length=12 odd_steps=4
+  cycle: min=0x25 length=12 odd_steps=4
+  cycle: min=0x2d length=12 odd_steps=4
+  cycle: min=0x33 length=12 odd_steps=4
+  cycle: min=0x3b length=12 odd_steps=4
+m=0xb maxdeg=20 cap=20000: cycles=1772 longest=48 step_capped=12242 overflowed=706109
+  cycles by odd-step count u (u:count): 2:1 4:7 8:257 16:1507
+  cycle: min=0x3 length=12 odd_steps=4
+  cycle: min=0x19 length=48 odd_steps=16
+  cycle: min=0x33 length=24 odd_steps=8
+  cycle: min=0x39b length=48 odd_steps=16
+  cycle: min=0x4f5 length=48 odd_steps=16
+  cycle: min=0x84b length=48 odd_steps=16
+  cycle: min=0x881 length=48 odd_steps=16
+  cycle: min=0x9a5 length=96 odd_steps=32
+m=0xd maxdeg=20 cap=20000: cycles=70 longest=144 step_capped=249 overflowed=718392
+  cycles by odd-step count u (u:count): 4:1 8:1 16:27 32:40 48:1

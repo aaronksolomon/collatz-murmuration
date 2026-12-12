@@ -1,0 +1,8 @@
+continued fraction of log_2 3: [1, 1, 1, 2, 2, 3, 1, 5, 2, 23, 2, 2, 1, 1, 55, 1, 4, 3, 1, 1, 15, 1, 9, 2, 5, 7, 1, 1, 4, 8, 1, 11, 1, 20, 2, 1, 10, 1, 4, 1]
+first record row with u/(3 Lambda) > 2^71: (n,u)=(114208327604,72057431991), Lambda=5.511e-12
+  largest single-visit share there, at most (1/(3*2^71))/Lambda = 2.56e-11
+first record row with 1/Lambda > 2^71: (n,u)=(325919355854421968365,205632218873398596256), Lambda=8.901e-23
+laboratory row (485,306): Lambda=1.022e-3, 1/Lambda=9.782e+2, u/(3 Lambda)=9.978e+4
+laboratory row (1539,971): Lambda=9.786e-4, 1/Lambda=1.022e+3, u/(3 Lambda)=3.307e+5
+laboratory row (2593,1636): Lambda=9.349e-4, 1/Lambda=1.070e+3, u/(3 Lambda)=5.833e+5
+laboratory row (10456,6597): Lambda=1.652e-3, 1/Lambda=6.055e+2, u/(3 Lambda)=1.331e+6
