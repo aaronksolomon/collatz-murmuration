@@ -1,0 +1,5 @@
+k=0 K=1: first-K parity words equal carry-free words in 2000/2000; mean log2 drift per step over 20 orbits of 3000 steps = -0.0196 (min -0.0203, max -0.0184); odd fraction 0.498; fair-parity prediction -0.2075
+k=1 K=2: first-K parity words equal carry-free words in 2000/2000; mean log2 drift per step over 20 orbits of 3000 steps = +0.1389 (min +0.1214, max +0.1557); odd fraction 0.502; fair-parity prediction +0.1358
+k=2 K=4: first-K parity words equal carry-free words in 2000/2000; mean log2 drift per step over 20 orbits of 3000 steps = +0.3132 (min +0.2986, max +0.3352); odd fraction 0.498; fair-parity prediction +0.3152
+k=3 K=8: first-K parity words equal carry-free words in 2000/2000; mean log2 drift per step over 20 orbits of 3000 steps = +0.4071 (min +0.3931, max +0.4250); odd fraction 0.500; fair-parity prediction +0.4069
+k=4 K=16: first-K parity words equal carry-free words in 2000/2000; mean log2 drift per step over 20 orbits of 3000 steps = +0.4555 (min +0.4385, max +0.4829); odd fraction 0.502; fair-parity prediction +0.4533

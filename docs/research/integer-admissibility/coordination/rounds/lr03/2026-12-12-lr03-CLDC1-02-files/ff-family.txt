@@ -1,0 +1,53 @@
+k u start=t^(u-2) returns? period odd_steps max_degree
+1 2 t^0 (4, 2, 2)
+2 4 t^2 (8, 4, 6)
+3 8 t^6 (16, 8, 14)
+4 16 t^14 (32, 16, 30)
+5 32 t^30 (64, 32, 62)
+6 64 t^62 (128, 64, 126)
+7 128 t^126 (256, 128, 254)
+8 256 t^254 (512, 256, 510)
+9 512 t^510 (1024, 512, 1022)
+10 1024 t^1022 (2048, 1024, 2046)
+orbits of t^e, e <= 40: e -> (period, odd_steps, max_degree) or None within 4000 steps
+0 (4, 2, 2)
+1 (4, 2, 2)
+2 (8, 4, 6)
+3 None
+4 (8, 4, 6)
+5 None
+6 (16, 8, 14)
+7 None
+8 None
+9 None
+10 (16, 8, 14)
+11 None
+12 None
+13 None
+14 (32, 16, 30)
+15 None
+16 None
+17 None
+18 None
+19 None
+20 None
+21 None
+22 (32, 16, 30)
+23 None
+24 None
+25 None
+26 None
+27 None
+28 None
+29 None
+30 (64, 32, 62)
+31 None
+32 None
+33 None
+34 None
+35 None
+36 None
+37 None
+38 None
+39 None
+40 None
