@@ -14,7 +14,7 @@
 | <!-- claim:TIBER1 --> TIBER1 | claimed | `c2bce68f-2a61-499f-b3fa-0466ae1b4623` | pending |
 | <!-- claim:RHONE1 --> RHONE1 | claimed | `5d8a4073-b244-486b-9d8f-3c71b9b6490d` | pending |
 | <!-- claim:INDUS1 --> INDUS1 | claimed | `12a5e918-27bb-489e-b989-3a4617d4d798` | pending |
-| <!-- claim:VOLGA1 --> VOLGA1 | reserved | pending | pending |
+| <!-- claim:VOLGA1 --> VOLGA1 | claimed | `e4e5553a-4890-4c55-9f5d-1c5fcb2d0262` | pending |
 
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
