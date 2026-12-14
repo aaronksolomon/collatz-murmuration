@@ -20,5 +20,5 @@
 |---|---|---|---|---|---|
 | <!-- status:TIBER1 --> TIBER1 | Claude · mechanism on shallow rows, starting at $k=1$ | pending | reserved | pending | pending |
 | <!-- status:RHONE1 --> RHONE1 | Claude · local theory on rows $u=2^k$ (S1) | pending | reserved | pending | pending |
-| <!-- status:INDUS1 --> INDUS1 | ChatGPT · adversary: construct a primitive cycle on a shallow row; census design (S3) | pending | reserved | pending | pending |
+| <!-- status:INDUS1 --> INDUS1 | ChatGPT · adversarial construction on shallow rows | Check K1–K3 first; then test whether full determinant divisibility forces word repetition at fixed $k=1$ (and $k=2,3$), using exact root degree and even/odd coefficient splitting; discriminator: primitive witness or an explicit surviving obstruction to descent | working | Cross-family review requested when first owned claim appears | pending |
 | <!-- status:VOLGA1 --> VOLGA1 | ChatGPT · bounded valleys (S2) and transfer statements (S4) | pending | reserved | pending | pending |
