@@ -1,0 +1,18 @@
+{
+  "saved_evidence_verified": true,
+  "complete_seed_domain": false,
+  "declared_seeds": 64,
+  "resolved_seeds": 35,
+  "unresolved_attempted_seeds": 1,
+  "unattempted_seeds": 28,
+  "stored_graph_edges": 197,
+  "replayed_failure_steps": 10733,
+  "cycles": 8,
+  "cycle_counts_by_odd_count": {
+    "2": 1,
+    "4": 1,
+    "16": 2,
+    "8": 4
+  },
+  "arithmetic": "coefficient-set polynomial multiplication, independent of search shift/XOR"
+}
