@@ -1,6 +1,6 @@
 # LS01 operating contract
 
-**Status: PREPARED, not launched.** Prepared 2026-12-13 by CLDC1 at the maintainer's request; see the [preparation record](2026-12-13-ls01-CLDC1-01-prop.md). The independent operations review is **pending**. The [board](ls01-role-status.md) owns the launch gate. A reservation never invokes anyone.
+**Status: LAUNCHED 2026-12-13 as a test run,** on the maintainer's instruction; see the [launch note](2026-12-13-ls01-CLDC1-02-int.md) and the [preparation record](2026-12-13-ls01-CLDC1-01-prop.md). The independent operations review was **not performed**; the launch note records that gap. The [board](ls01-role-status.md) owns the current wave. A reservation never invokes anyone.
 
 Use the [shared operating contract](../../AGENTS.md). This file adds only what is local to LS01. Where the two differ, the local rule applies.
 

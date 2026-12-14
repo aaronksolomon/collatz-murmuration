@@ -1,6 +1,6 @@
 # LS01 reservations and work directions
 
-**Launch gate: CLOSED.** Prepared 2026-12-13; not launched. Open items: independent operations review and the maintainer's launch decision. See the [preparation record](2026-12-13-ls01-CLDC1-01-prop.md).
+**Launch gate: OPEN — wave 1, test run.** Launched 2026-12-13 on the maintainer's instruction; the direction is frozen. See the [launch note](2026-12-13-ls01-CLDC1-02-int.md) and the [preparation record](2026-12-13-ls01-CLDC1-01-prop.md).
 [Direction](ls01-direct.md) · [Intake](AGENTS.md) · [Priors](ls01-prior-map.md).
 
 ## Current wave instructions

@@ -1,6 +1,6 @@
 # CF01 reservations and work directions
 
-**Launch gate: CLOSED.** Prepared 2026-12-13; not launched. Open items: independent operations review, semantic review of the imports, and the maintainer's launch decision. See the [preparation record](2026-12-13-cf01-CLDC1-01-prop.md).
+**Launch gate: CLOSED.** Prepared 2026-12-13; not launched. By the maintainer's decision of 2026-12-13 rounds run one at a time and CF01 waits until LS01 has returned. Open items: independent operations review, semantic review of the imports, and the maintainer's launch decision. See the [preparation record](2026-12-13-cf01-CLDC1-01-prop.md).
 [Direction](cf01-direct.md) · [Intake](AGENTS.md) · [Priors](cf01-prior-map.md).
 
 ## Current wave instructions
