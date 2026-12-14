@@ -1,0 +1,22 @@
+# LS01 reservations and work directions
+
+**Launch gate: CLOSED.** Prepared 2026-12-13; not launched. Open items: independent operations review and the maintainer's launch decision. See the [preparation record](2026-12-13-ls01-CLDC1-01-prop.md).
+[Direction](ls01-direct.md) · [Intake](AGENTS.md) · [Priors](ls01-prior-map.md).
+
+## Current wave instructions
+
+**Single wave, on launch.** Claim, verify, complete intake. Start on the idea in your row and try to overturn its screen. Each idea begins with one seat from each family. Idea 3 is taken up by whichever seats finish first. Every disposition needs a review from the other family.
+
+| Agent | Claim | Immutable token | First contribution |
+|---|---|---|---|
+| <!-- claim:ZEPHYR1 --> ZEPHYR1 | reserved | pending | pending |
+| <!-- claim:MISTRAL1 --> MISTRAL1 | reserved | pending | pending |
+| <!-- claim:BOREAS1 --> BOREAS1 | reserved | pending | pending |
+| <!-- claim:SIROCCO1 --> SIROCCO1 | reserved | pending | pending |
+
+| Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
+|---|---|---|---|---|---|
+| <!-- status:ZEPHYR1 --> ZEPHYR1 | Claude · Idea 1, positive commutator: overturn or confirm | pending | reserved | pending | pending |
+| <!-- status:BOREAS1 --> BOREAS1 | ChatGPT · Idea 1, positive commutator: overturn or confirm | pending | reserved | pending | pending |
+| <!-- status:MISTRAL1 --> MISTRAL1 | Claude · Idea 2, tilting and common cover: overturn or confirm | pending | reserved | pending | pending |
+| <!-- status:SIROCCO1 --> SIROCCO1 | ChatGPT · Idea 2, tilting and common cover: overturn or confirm | pending | reserved | pending | pending |
