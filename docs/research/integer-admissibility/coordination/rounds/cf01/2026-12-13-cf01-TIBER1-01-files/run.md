@@ -72,7 +72,8 @@ Run 2 as first registered was not executed on its full domain. It is replaced by
 - **Command.** `USER_HOME/tiber1/census long 0x75 10000000 1500 > out-run7.txt`
 - **Domain and predicate.** As run 5, from the start $b$: $10^7$ odd steps or 1500 s.
 - **Limits.** 1500 s wall, one core, under 1 GB.
+- **Outcome (2026-12-13).** Reached the full $10^7$ odd steps in 288 s. Output in [`out-run7.txt`](out-run7.txt). After $c=10^7$ odd steps and $n=16673161$ steps of $T$ the degree is $3326845$. The orbit of $b$ did not descend below degree 6, did not return to $b$ and repeated no state. The largest $v$ is 6; the least degree after the first 100 odd steps is 39. The counts differ from run 5 by one accelerated step, as they must, since $b$ is the accelerated image of $f_\ast$.
 
 ## Files
 
-`check_imports.py` (run 1), `least.c` (pilot of run 2, superseded), `census.c` (runs 2 and 5), `long_orbits.py` (run 3), `probe_orbit.py` (run 4), `verify_cycles.py` (run 6), and `out-run1.txt` to `out-run6.txt`. No large local-only evidence is held back.
+`check_imports.py` (run 1), `least.c` (pilot of run 2, superseded), `census.c` (runs 2 and 5), `long_orbits.py` (run 3), `probe_orbit.py` (run 4), `verify_cycles.py` (run 6), and `out-run1.txt` to `out-run7.txt`. No large local-only evidence is held back.
