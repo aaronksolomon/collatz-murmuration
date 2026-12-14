@@ -12,7 +12,7 @@
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
 | <!-- claim:TIBER1 --> TIBER1 | claimed | `c2bce68f-2a61-499f-b3fa-0466ae1b4623` | pending |
-| <!-- claim:RHONE1 --> RHONE1 | reserved | pending | pending |
+| <!-- claim:RHONE1 --> RHONE1 | claimed | `5d8a4073-b244-486b-9d8f-3c71b9b6490d` | pending |
 | <!-- claim:INDUS1 --> INDUS1 | reserved | pending | pending |
 | <!-- claim:VOLGA1 --> VOLGA1 | reserved | pending | pending |
 
