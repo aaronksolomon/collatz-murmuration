@@ -1,0 +1,14 @@
+1. word formula x^n T_W(f) = m^u f + rho_W: 2000 random words OK
+2. K1 normal form T(xg+e) = m^e g + e t: all f of degree <= 12 OK
+3. rows n = 2u: u, words, Z(u), words with t | rho, cycles checked against tG0+t^2G1=ux
+   u=1 words=2 Z=0 t|rho=0 identity_checked=0
+   u=2 words=6 Z=4 t|rho=6 identity_checked=4
+   u=3 words=20 Z=0 t|rho=0 identity_checked=0
+   u=4 words=70 Z=12 t|rho=70 identity_checked=12
+   u=5 words=252 Z=0 t|rho=0 identity_checked=0
+   u=6 words=924 Z=4 t|rho=924 identity_checked=4
+   u=7 words=3432 Z=0 t|rho=0 identity_checked=0
+   u=8 words=12870 Z=92 t|rho=12870 identity_checked=92
+   u=9 words=48620 Z=0 t|rho=0 identity_checked=0
+4. K3: u <= 300 with D | rho for 1^u 0^u: [2, 4, 8, 16, 32, 64, 128, 256]
+   orbit of t^(u-2) has parity word 1^u 0^u and closes: u = 2..256 OK
