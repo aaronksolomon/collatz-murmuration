@@ -11,7 +11,7 @@
 |---|---|---|---|
 | <!-- claim:ZEPHYR1 --> ZEPHYR1 | claimed | `8830059f-7daf-4213-8250-af2c1e654fd3` | pending |
 | <!-- claim:MISTRAL1 --> MISTRAL1 | claimed | `f28d741a-09c7-45c5-9ba0-deaa294177dd` | pending |
-| <!-- claim:BOREAS1 --> BOREAS1 | reserved | pending | pending |
+| <!-- claim:BOREAS1 --> BOREAS1 | claimed | `8c9bb996-cb1a-4d48-a30c-5361c5c4930c` | pending |
 | <!-- claim:SIROCCO1 --> SIROCCO1 | reserved | pending | pending |
 
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
