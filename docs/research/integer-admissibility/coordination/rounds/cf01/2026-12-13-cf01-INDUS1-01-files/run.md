@@ -20,3 +20,29 @@
 ## Outcome
 
 Pending execution.
+
+
+## Run 1 outcome — recorded after exact partial-evidence validation
+
+**Disposition: incomplete candidate-domain search; saved partial evidence independently checked.**
+
+- Search elapsed time was about 0.166 seconds; the resource stop was degree, not time or memory.
+- The first 35 seeds, masks 1 through 69 odd, entered certified cycles. Seed 71 was unresolved after 10,733 newly traced transitions; its next state had degree 2,049. The remaining 28 declared seeds were not attempted.
+- Eight distinct cycles were found: one with primitive odd count 2, one with count 4, four with count 8, and two with count 16. These are reached cycles, not a complete row census.
+- The full run stored 10,930 graph edges. The compact published evidence stores the 197 edges belonging to resolved basins, all eight cycles in full, every seed outcome, and the complete 10,733-bit native word plus exact endpoint of the unresolved segment.
+- The initially written verifier required complete seed coverage and refused the incomplete run as designed. It was then revised to verify partial evidence explicitly. No search cutoff or domain was changed, and no new research run was performed.
+- The revised verifier checked every stored compact edge by coefficient-set polynomial multiplication, all eight cycles, every resolved seed, and independently replayed all 10,733 failed-path transitions. The endpoint, degree cutoff, absence of repetitions and absence of a join to the resolved graph all matched. It reports `complete_seed_domain: false`.
+- The raw `certificate.json` (7,351,264 bytes) and `edges.jsonl` (7,091,641 bytes) remain local-only. They are reproducible by the search program. Promotion-critical analytic claims do not depend on them; the complete mathematical content of the reported partial trace is available through the published compact evidence and checker.
+- No divergence, $k=3$ exclusion or complete $Z(8j)$ count is claimed. The analytic $k=1,2$ proofs in the owning note are independent of this experiment.
+
+### Published reproduction files
+
+- [Search program](shallow_certificate.py): repeats exactly the declared finite-domain attempt and failure cutoff.
+- [Partial-evidence verifier](verify_certificate.py): verifies the published evidence directly; no raw local file is required when `evidence.json` is present.
+- [Compact exact evidence](evidence.json): all resolved graph edges, complete cycles, seed outcomes and unresolved native word/endpoint.
+- [Verification result](verification.json): explicit incomplete-domain status and counters.
+- [Progress log](progress.jsonl): original per-seed outcomes.
+
+To check the delivered artifact alone, run `python -u verify_certificate.py` from this directory. To reproduce the search as well, first run `python -u shallow_certificate.py`. No additional packages are required.
+
+**Review/adoption:** independent arithmetic implementation within INDUS1 is a verification check, not a cross-family review or Codex adoption. Cross-family review of the theorem and finite-search boundary was requested from TIBER1 in INDUS1/01 §3.1.
