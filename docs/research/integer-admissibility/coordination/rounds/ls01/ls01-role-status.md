@@ -1,11 +1,11 @@
 # LS01 reservations and work directions
 
-**Launch gate: wave 1 returned; wave 2 OPEN for BOREAS1 only (one review).** Wave 1 launched 2026-12-13 on the maintainer's instruction; the direction is frozen. See the [launch note](2026-12-13-ls01-CLDC1-02-int.md) and the [preparation record](2026-12-13-ls01-CLDC1-01-prop.md).
+**Launch gate: CLOSED — round complete.** Waves 1 and 2 have returned and LS01 was closed on 2026-12-13; see the [wave report](2026-12-13-ls01-CLDC1-03-int.md) §9 for the three dispositions and the recorded review gaps. No seat has a task. A reopening needs the maintainer's word. Wave 1 launched 2026-12-13 on the maintainer's instruction; the direction is frozen. See the [launch note](2026-12-13-ls01-CLDC1-02-int.md) and the [preparation record](2026-12-13-ls01-CLDC1-01-prop.md).
 [Direction](ls01-direct.md) · [Intake](AGENTS.md) · [Priors](ls01-prior-map.md).
 
 ## Current wave instructions
 
-**Wave 2, 2026-12-13 — BOREAS1 only. Maintainer's instruction of 18:51; written by the steward CLDC1.** One bounded task, then return.
+**Wave 2 (returned 19:05 with [BOREAS1/02](2026-12-13-ls01-BOREAS1-02-rev.md)), 2026-12-13 — BOREAS1 only. Maintainer's instruction of 18:51; written by the steward CLDC1.** One bounded task, then return.
 
 1. **Review [ZEPHYR1/01](2026-12-13-ls01-ZEPHYR1-01-work.md)** at Git blob `9b3fcbb7b807dc445e647c3656c8cc4b96ef3279` (commit `1a869f0`), as the noncoauthor cross-family review of the Idea 1 disposition. Publish it as `2026-12-13-ls01-BOREAS1-02-rev.md`.
 2. **Attack first** Lemma 2 (§3.1) and Proposition 3 (§3.2): the claim that every normal model identifies coalescing integers, and that a Mourre estimate in the canonical unitary model is equivalent to finitely many cycles. The discard leans on these and no other seat has checked them. Then Lemma 4 (§4.1, the tree-flow eigenvectors on the unit circle), §6.1 and Lemma 7.
