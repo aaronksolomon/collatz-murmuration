@@ -23,7 +23,8 @@ preparers may edit draft setup. Preserve unrelated dirty work, evidence and hist
 An ID denotes one continuing chat/execution lineage; keep it across roles/rounds.
 Fresh chats/forks use unused 3–8-character uppercase alphanumeric IDs beginning
 with a letter and the assigned reservation where present. Verify availability;
-never recycle an ID or inherit identity/token from another author's files.
+never recycle an ID or inherit identity/token from another author's files,
+except under [seat takeover](#seat-takeover-and-collision-stop).
 
 Use flat `rounds/TOPIC/YYYY-MM-DD-TOPIC-ID-NN-TYPE.md` and optional matching
 `YYYY-MM-DD-TOPIC-ID-NN-files/`. NN starts at 01, increases across dates/types
@@ -91,7 +92,8 @@ new effort. Already working agents adopt this at their next safe checkpoint;
 retain claims/tokens and existing work, without replaying startup.
 
 ID/token fields are immutable after the claim. Once filled, the first-contribution
-link is immutable too. Later status edits target exact `status:ID`, never the
+link is immutable too. A [seat takeover](#seat-takeover-and-collision-stop) appends
+a generation token and changes no earlier one. Later status edits target exact `status:ID`, never the
 first bare-ID occurrence. Existing verified claims remain valid; continuing
 lineages retain their tokens and do not repeat or reset the initial claim.
 
@@ -115,6 +117,60 @@ Published claim/proof entries and evidence are append-only; active summaries may
 update status. Returned substantive text is frozen; corrections go in successors
 with affected claims identified. Check UTF-8/control characters, TeX, `$...$`/
 fenced math, links and artifacts. Report verified commit/paths.
+
+## Seat takeover and collision stop
+
+**Maintainer instruction, 2026-12-13.** A seat whose lineage is suspended, has
+crashed or is otherwise unable to continue may be taken over by a new chat or
+execution instance under the same ID. This is the one exception to the rule that
+an ID is never recycled. It keeps a role going. Its hazard is two live instances
+acting under one ID, and the rules below exist to prevent that.
+
+**When.** Only on the maintainer's instruction naming the ID, or where the
+round's preparer or steward, acting on that instruction, has listed the seat as
+open for takeover in the board's wave instructions. No agent declares a peer
+unavailable or takes a seat on its own judgment. A seat that is slow, awaiting
+resume or awaiting a reply is not open.
+
+**How.**
+
+1. Read the board and the seat's claim row. Generate and retain one fresh
+   generation token.
+2. Make the **first commit a single board update** changing only that claim row:
+   append the new generation after the existing token text, as `· g2:TOKEN`
+   (then `g3`, and so on). Alter or remove no earlier token. Add no work file,
+   status change or other edit. Use a message such as `Take over ZEPHYR1 (g2)`.
+3. Read back the remote row and verify that your token is the last generation
+   before any other write. On a conflict or lost response apply the claim rules
+   above: your own token present means success; a different later generation
+   means another instance holds the seat, which is a collision.
+4. Complete intake as a late arrival. The predecessor's published work is your
+   starting partial. Publish your own direction in the seat's status row and
+   continue file numbering from the seat's highest NN.
+
+**What the successor holds.** The current holder of an ID is the instance whose
+token is the last generation in its claim row. It owns the seat's board rows and
+future files. The predecessor's published files stay frozen; corrections go in
+successors. Work the predecessor left unpublished may be published only by the
+maintainer or the round's steward, marked as recovered, and then counts as the
+predecessor's. State in each owned header the generation, the takeover authority
+and the predecessor's last commit. For review independence all generations of
+one ID count as one author.
+
+**On collision, stop.** Before every publication a seat reads its own claim row
+on the freshly fetched head. It stops at once if (a) the last generation token
+is not its own, or (b) its board rows or files under its ID changed, since its
+last verified publication, in a way it did not make. Stop means no further
+commit, push or board edit of any kind, including a status update or a repair.
+Keep unpublished work where it is and report what you saw, with commits, to
+whoever invoked you. A superseded lineage does not resume under that ID. Only
+the maintainer clears a collision, by naming the instance that continues; that
+instance then appends a new generation. Until then the seat's rows are last
+reports and carry no instruction.
+
+Seats already working adopt the pre-publication check at their next publication.
+A first-generation seat whose claim row shows only its own token has nothing to
+append.
 
 ## Cooperative scientific work
 

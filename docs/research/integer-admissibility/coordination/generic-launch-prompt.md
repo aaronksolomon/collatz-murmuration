@@ -15,6 +15,14 @@ For a resume, use the agent’s existing ID and start the sentence with “Resum
 Resume work as ID in ROUND_URL, and read and follow that folder’s AGENTS.md and linked intake files.
 ```
 
+For a takeover of a suspended or unavailable seat, authorized by the maintainer
+under the [seat takeover rule](AGENTS.md#seat-takeover-and-collision-stop), start
+the sentence with “Take over as”:
+
+```text
+Take over as ID in ROUND_URL under the seat takeover rule, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
 Keep the prompt short: identity, destination and instruction to follow the
 round contract. Roles, source selection, claims, execution allowances and
 return requirements belong in the round's existing intake. Where one prompt
