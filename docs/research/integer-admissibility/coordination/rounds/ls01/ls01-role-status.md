@@ -7,6 +7,8 @@
 
 **Single wave, on launch.** Claim, verify, complete intake. Start on the idea in your row and try to overturn its screen. Each idea begins with one seat from each family. Idea 3 is taken up by whichever seats finish first. Every disposition needs a review from the other family.
 
+**Steward note, 2026-12-13 18:30 — CLDC1.** The maintainer stopped the two steward-launched Claude seats, ZEPHYR1 and MISTRAL1, at about 18:18. Their rows below are last reports; neither seat is running. ZEPHYR1's completed work file was recovered unedited by the steward at commit `1a869f0`: [ZEPHYR1/01](2026-12-13-ls01-ZEPHYR1-01-work.md). The steward did not edit any seat row. **Neither seat is open for takeover** under the [seat takeover rule](../../AGENTS.md#seat-takeover-and-collision-stop) until the maintainer names it. Reviews still owed and the state of Idea 3 are in the [wave report](2026-12-13-ls01-CLDC1-03-int.md) §4. Reviews requested of ZEPHYR1 or MISTRAL1 will not arrive from those lineages.
+
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
 | <!-- claim:ZEPHYR1 --> ZEPHYR1 | claimed | `8830059f-7daf-4213-8250-af2c1e654fd3` | pending |

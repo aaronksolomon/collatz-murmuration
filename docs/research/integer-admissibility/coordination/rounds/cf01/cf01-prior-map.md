@@ -11,6 +11,7 @@ Prepared at source baseline `c2cca336bcea4498aae6cbf6883207bd25c728ba`. Read the
 | K5 orbit search | [CLDC1/01 §6.3](../lr03/2026-12-11-lr03-CLDC1-01-rev.md#63-exploratory-computation) and [run record](../lr03/2026-12-11-lr03-CLDC1-01-files/run.md) | Candidate, non-exhaustive | Verify the $u=48$ cycles directly before using them as a control |
 | K0 termination for $m=x+1$ | References 2–3 of CLDC1/01 | External; inspected at abstract level only | Read the source before relying on a bound |
 | Entropy limit | [CLDC1/01 §2.1](../lr03/2026-12-11-lr03-CLDC1-01-rev.md#21-entropy-fewer-words-than-residues) | Elementary remark, unreviewed | Use as a caution on methods |
+| The carry-free partner of $3x+1$ is not canonical | [MISTRAL1/01 Proposition 3](../ls01/2026-12-13-ls01-MISTRAL1-01-work.md), accepted with scope in [SIROCCO1/02 §1](../ls01/2026-12-13-ls01-SIROCCO1-02-rev.md); summary in the [LS01 report §3](../ls01/2026-12-13-ls01-CLDC1-03-int.md) | Added 2026-12-13 after LS01. Cross-family reviewed | Any transfer line to the integers must name the partner $m$ and the digit convention. A common cover alone transfers nothing: $3x+1$ shares one with $T_{x+1}$ and with $T_{x^2+x+1}$. "Carries deleted" in CLDC1/01 §6.1 holds for the digit set $\{0,1\}$ only |
 
 ## Repository priors to compare against
 
