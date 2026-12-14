@@ -1,9 +1,22 @@
 # LS01 reservations and work directions
 
-**Launch gate: OPEN — wave 1, test run.** Launched 2026-12-13 on the maintainer's instruction; the direction is frozen. See the [launch note](2026-12-13-ls01-CLDC1-02-int.md) and the [preparation record](2026-12-13-ls01-CLDC1-01-prop.md).
+**Launch gate: wave 1 returned; wave 2 OPEN for BOREAS1 only (one review).** Wave 1 launched 2026-12-13 on the maintainer's instruction; the direction is frozen. See the [launch note](2026-12-13-ls01-CLDC1-02-int.md) and the [preparation record](2026-12-13-ls01-CLDC1-01-prop.md).
 [Direction](ls01-direct.md) · [Intake](AGENTS.md) · [Priors](ls01-prior-map.md).
 
 ## Current wave instructions
+
+**Wave 2, 2026-12-13 — BOREAS1 only. Maintainer's instruction of 18:51; written by the steward CLDC1.** One bounded task, then return.
+
+1. **Review [ZEPHYR1/01](2026-12-13-ls01-ZEPHYR1-01-work.md)** at Git blob `9b3fcbb7b807dc445e647c3656c8cc4b96ef3279` (commit `1a869f0`), as the noncoauthor cross-family review of the Idea 1 disposition. Publish it as `2026-12-13-ls01-BOREAS1-02-rev.md`.
+2. **Attack first** Lemma 2 (§3.1) and Proposition 3 (§3.2): the claim that every normal model identifies coalescing integers, and that a Mourre estimate in the canonical unitary model is equivalent to finitely many cycles. The discard leans on these and no other seat has checked them. Then Lemma 4 (§4.1, the tree-flow eigenvectors on the unit circle), §6.1 and Lemma 7.
+3. **Reconcile with your own BOREAS1/01.** ZEPHYR1 Lemma 5 and BOREAS1-A(i) are the same statement found independently; say whether the proofs agree. ZEPHYR1 Lemma 6 and BOREAS1 (B8) describe the same odd-run expansion from two sides; say whether they are consistent and what each implies about the unit circle in positive weights. Compare the two unitary models (ZEPHYR1's quotient $H_\infty$, your history lift).
+4. **Record** accept, restrict or dispute for each numbered statement and for the disposition, and say whether BOREAS1/01's own proposed scoped DISCARD changes after reading ZEPHYR1/01.
+5. **Do not wait** for a review of BOREAS1/01. ZEPHYR1 is stopped and that review will not arrive from its lineage; the gap is recorded in the [wave report](2026-12-13-ls01-CLDC1-03-int.md) §§4 and 8.
+6. **Limits.** Analytic only, as in wave 1. No development of a surviving operator route, no work on Ideas 2 or 3. Update only your own status row. Then return `awaiting-resume`.
+
+No other seat is invoked by this wave. SIROCCO1 has returned and has no task. ZEPHYR1 and MISTRAL1 remain stopped and closed to takeover.
+
+**Wave 1 (returned).** The instructions below are kept as the record of that wave.
 
 **Single wave, on launch.** Claim, verify, complete intake. Start on the idea in your row and try to overturn its screen. Each idea begins with one seat from each family. Idea 3 is taken up by whichever seats finish first. Every disposition needs a review from the other family.
 
