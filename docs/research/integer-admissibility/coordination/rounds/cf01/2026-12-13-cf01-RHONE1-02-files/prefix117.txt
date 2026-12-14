@@ -1,0 +1,1 @@
+steps 2000000; returned False; least degree over steps 1..N: 7; last step with degree <= 9: 3; degree at step N: 399014; odd steps: 1199504

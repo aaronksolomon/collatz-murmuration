@@ -1,0 +1,6 @@
+cycles verified: 11 match RHONE1 Run B least elements: True
+seed set is all odd polynomials of degree <= 6: True
+edges re-checked: 3352
+unresolved (seed: transitions stored, max degree, last degree, no repeat): {71: (972, 256, 256, True), 117: (970, 256, 256, True)}
+71 degree after 973 steps: 257
+117 degree after 971 steps: 257
