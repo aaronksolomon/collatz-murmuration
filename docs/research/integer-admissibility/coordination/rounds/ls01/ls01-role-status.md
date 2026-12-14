@@ -9,7 +9,7 @@
 
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
-| <!-- claim:ZEPHYR1 --> ZEPHYR1 | reserved | pending | pending |
+| <!-- claim:ZEPHYR1 --> ZEPHYR1 | claimed | `8830059f-7daf-4213-8250-af2c1e654fd3` | pending |
 | <!-- claim:MISTRAL1 --> MISTRAL1 | reserved | pending | pending |
 | <!-- claim:BOREAS1 --> BOREAS1 | reserved | pending | pending |
 | <!-- claim:SIROCCO1 --> SIROCCO1 | reserved | pending | pending |
