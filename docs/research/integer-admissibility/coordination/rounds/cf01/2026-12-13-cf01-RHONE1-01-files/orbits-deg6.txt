@@ -1,0 +1,20 @@
+starts: 127; unresolved: 1; seconds: 456.3
+unresolved starts (first 40): [71]
+cycles reached: 11 ; violations of deg f_min <= 2^k - 2: 0
+u : cycles | n==2u | min-degree histogram {dmin: count} | bound 2^k-2 | equality iff odd visits
+     2 :      1 | True | {0: 1} | 0
+     4 :      1 | True | {2: 1} | 2
+     8 :      5 | True | {5: 1, 6: 4} | 6
+    16 :      4 | True | {5: 1, 7: 1, 9: 1, 12: 1} | 14
+periodic polynomials of degree <= 6 : 33
+cycle least= 0b1 u,n,dmin,visits,dmax= (2, 4, 0, 1, 2) small members: [1, 2, 3, 4]
+cycle least= 0b101 u,n,dmin,visits,dmax= (4, 8, 2, 1, 6) small members: [5, 10, 13, 17, 20, 40, 59, 80]
+cycle least= 0b101001 u,n,dmin,visits,dmax= (8, 16, 5, 2, 8) small members: [41, 57, 67, 82, 87, 105, 111, 114]
+cycle least= 0b1000101 u,n,dmin,visits,dmax= (8, 16, 6, 1, 12) small members: [69]
+cycle least= 0b1001101 u,n,dmin,visits,dmax= (8, 16, 6, 5, 9) small members: [77, 95, 97, 103, 127]
+cycle least= 0b1010101 u,n,dmin,visits,dmax= (8, 16, 6, 1, 14) small members: [85]
+cycle least= 0b1101101 u,n,dmin,visits,dmax= (8, 16, 6, 1, 9) small members: [109]
+cycle least= 0b100111 u,n,dmin,visits,dmax= (16, 32, 5, 2, 13) small members: [39, 61, 78, 89, 122]
+cycle least= 0b11000001 u,n,dmin,visits,dmax= (16, 32, 7, 2, 14) small members: []
+cycle least= 0b1011001001 u,n,dmin,visits,dmax= (16, 32, 9, 4, 13) small members: []
+cycle least= 0b1001011000111 u,n,dmin,visits,dmax= (16, 32, 12, 2, 18) small members: []

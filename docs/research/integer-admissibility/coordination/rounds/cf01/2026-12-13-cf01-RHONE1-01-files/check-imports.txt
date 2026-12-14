@@ -1,0 +1,5 @@
+K1 step identity: ok on degree <= 12
+deg D = 2u - 2^v2(u): ok for u <= 400
+t | D: ok for u <= 400
+u <= 200 with D | rho(1^u 0^u): [2, 4, 8, 16, 32, 64, 128]
+valley orbit from t^(u-2) has word 1^u 0^u and closes: ok for k <= 10
