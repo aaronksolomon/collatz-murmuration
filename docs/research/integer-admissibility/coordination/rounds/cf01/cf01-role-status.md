@@ -1,11 +1,13 @@
 # CF01 reservations and work directions
 
-**Launch gate: CLOSED.** Prepared 2026-12-13; not launched. By the maintainer's decision of 2026-12-13 rounds run one at a time and CF01 waits until LS01 has returned. Open items: independent operations review, semantic review of the imports, and the maintainer's launch decision. See the [preparation record](2026-12-13-cf01-CLDC1-01-prop.md).
+**Launch gate: READY — opens when the maintainer launches the seats.** LS01 has returned and is closed. No further steward step is needed: a seat invoked by the maintainer with the launch sentence may claim and proceed. The direction is frozen from the first claim. No independent operations review was performed; see the [pre-launch note](2026-12-13-cf01-CLDC1-02-int.md) and the [preparation record](2026-12-13-cf01-CLDC1-01-prop.md).
 [Direction](cf01-direct.md) · [Intake](AGENTS.md) · [Priors](cf01-prior-map.md).
 
 ## Current wave instructions
 
-**Wave 1, on launch.** Claim, verify, complete intake. Check imports K1–K3 independently. Then attempt the common question of the [direction](cf01-direct.md#the-common-question): a primitive cycle on a row $u=2^kj$, $j>1$ odd, or a proof that none exists for an infinite family. Starting angles below are suggestions.
+**Wave 1, on launch.** Claim, verify, complete intake. Check imports K1–K3 independently and publish that check first. Then attempt the common question of the [direction](cf01-direct.md#the-common-question): a primitive cycle on a row $u=2^kj$, $j>1$ odd, or a proof that none exists for an infinite family. Starting angles below are suggestions.
+
+**Return for wave 1** when you have published (1) your import check, (2) one material result or informative failure on the common question, and (3) a cross-family review of another seat's consequential claim if one was posted and asked of you, or a request for review of your own. Then mark `awaiting-resume`. Do not return on the import check alone, and do not start a second line of work after (2) without the maintainer's resume. The steward posts a digest after the wave.
 
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|

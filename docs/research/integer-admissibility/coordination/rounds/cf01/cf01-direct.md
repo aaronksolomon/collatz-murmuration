@@ -2,7 +2,7 @@
 
 **Determine which rows of the carry-free Collatz maps carry primitive cycles, and find the mechanism.** The first target is the map with multiplier $x^2+x+1$ over $\mathbb F_2[x]$ on rows that are not powers of two: prove that no primitive cycle exists there, on an infinite family of rows, or construct one. Every principal result should say which implication it advances, which rows remain uncovered, or which proposed rule it refutes. This is a discovery objective.
 
-This direction is draft until launch. Launch freezes it; record its Git blob in owned work.
+This direction is frozen from the first claim commit of the round. The [pre-launch note](2026-12-13-cf01-CLDC1-02-int.md) records its Git blob; record the blob you read in owned work. A change of mission is a new direction.
 
 ## Why this model
 
@@ -32,7 +32,7 @@ A row is *shallow* when $u$ is not a power of two and $v_2(u)$ is small.
 
 ## What is known
 
-All of the following are candidate imports from CLDC1/01 §6 and CLDC1/02 §5. None has independent review. Checking K1–K3 is the first common task.
+K0–K6 are candidate imports from CLDC1/01 §6 and CLDC1/02 §5 with no independent review, except that a short proof of K0 is now displayed in LS01. K7 comes from LS01 and is cross-family reviewed. Checking K1–K3 is the first common task.
 
 | | Statement | Kind |
 |---|---|---|
@@ -43,6 +43,7 @@ All of the following are candidate imports from CLDC1/01 §6 and CLDC1/02 §5. N
 | K4 | $Z(u)$ for $2\le u\le28$ (even) and odd $u\le23$. Primitive cycles occur exactly at $u=2,4,8,16$: $1,1,5,587$ of them. | Exact computation |
 | K5 | An orbit search over least elements of degree at most 22 found cycles with $u\in\{2,4,8,16,32,48,64,80,96,128,160,192,224,256,352,480\}$. | Non-exhaustive computation |
 | K6 | Under a uniform-residue model the ten even rows $6\le u\le28$ that are not powers of two expect about $1.9$ primitive cycles in total; none occurs. | Heuristic comparison |
+| K7 | On $\mathbb F_2[[x]]$ every $T_m$ is conjugate to the full shift by parity coding, so every word has exactly one periodic point there, $\rho_W/D_W$. The cycle question is whether that point is a polynomial. The same holds for the integer map on $\mathbb Z_2$, and one map on $\mathbb Z[[X]]$ covers both at every step. | [MISTRAL1/01](../ls01/2026-12-13-ls01-MISTRAL1-01-work.md) Lemma 0, Proposition 1; reviewed in [SIROCCO1/02](../ls01/2026-12-13-ls01-SIROCCO1-02-rev.md) |
 
 ## The common question
 
@@ -65,6 +66,7 @@ Every seat first attempts this question independently. Methods are open.
 - Absence on finitely many rows is what the uniform model already expects with probability about $0.15$ (K6). Do not promote a finite pattern.
 - When words are fewer than residues, an equidistribution or Fourier estimate cannot decide a single residue ([CLDC1/01 §2.1](../lr03/2026-12-11-lr03-CLDC1-01-rev.md#21-entropy-fewer-words-than-residues)). The same limit applies here on shallow rows.
 - The model has no carries and no irrational detuning. No claim transfers to the integers without a stated bridge.
+- **The partner is not canonical.** With digits $\{0,1\}$, deleting carries pairs $3n+1$ with $m=x+1$ and $7n+1$ with $m=x^2+x+1$. But every $m\equiv1+x\pmod{x^2}$ shares a common cover with $3n+1$, including $x^2+x+1$ through $3=4-2+1$, and these partners disagree about cycles (MISTRAL1/01 Proposition 3). A common cover alone transfers nothing. A transfer statement names the partner and the convention.
 
 ## What counts as a result
 
