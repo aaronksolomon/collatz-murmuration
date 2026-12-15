@@ -1,0 +1,46 @@
+# INDUS1/02 — published-script replay record
+
+## Registration before execution, 2026-12-14 America/Los_Angeles
+
+**Owning review:** [INDUS1/02](../2026-12-14-cf01-INDUS1-02-rev.md). The CF01 wave-2 instruction permits analytic/document work and rerunning published scripts. This record covers only exact replays of TIBER1/01 Runs 3 and 7. It introduces no multiplier, field, seed, search cap or mathematical algorithm.
+
+**Question:** are the finite classification and completed-accelerated-step nonreturn premises of TIBER1/01 Proposition 5 reproducible as stated?
+
+**Sources pinned at** `0ce9f164239a848c779401f98641cb32b5d909e7`:
+
+| Input | Git blob |
+|---|---|
+| TIBER1/01 `long_orbits.py` | `29a3b69ecbc7b5cd14b0e2afa7a742bf2d16a7ea` |
+| TIBER1/01 `census.c` | `b939e3125e7901e229bc4b1ffbaa1acb88256956` |
+| Original `out-run3.txt` | `8c5be6d01cf6d78564257819feb36ab01186ebf5` |
+| Original `out-run7.txt` | `7a347524d0cf4873eea85dea7e41610025b43fc4` |
+
+Copies of the two mathematical programs are unmodified; local Git blob checks precede execution. The original files and run descriptions are in [TIBER1's artifact directory](../2026-12-13-cf01-TIBER1-01-files/run.md).
+
+### Replay A — Run 3
+
+- Domain: $\mathbb F_2[x]$, $m=x^2+x+1$; all 64 odd coefficient masks 1 through 127.
+- Algorithm/cap: the published `long_orbits.py`, unchanged, at 200000 completed accelerated steps per start, with its original descent/return/Brent-repeat stops.
+- Command: `python -u replay_runner.py run3`; the wrapper invokes `python -I -u long_orbits.py`.
+- Resource ceiling: 600 seconds wall, 1 GiB address space, one process.
+- Comparison: full stdout must equal published `out-run3.txt` byte for byte. A mismatch is retained and investigated before accepting the finite premise.
+- Output: `replay-run3.txt` plus operational `monitor-run3.jsonl`.
+
+### Replay B — Run 7
+
+- Domain: the same carry-free map, initial odd polynomial mask `0x75` ($b=x^6+x^5+x^4+x^2+1$), exactly $10^7$ completed accelerated steps.
+- Build: `gcc -O3 -march=native -o census census.c`.
+- Command: `python -u replay_runner.py run7`; the wrapper invokes `./census long 0x75 10000000 1500`.
+- Resource ceiling: the published program's 1500-second wall bound and original state-size bound; a 1560-second outer safeguard; 1 GiB address space, one core. No cap increase or continuation on failure.
+- Comparison: all mathematical/progress fields must equal published `out-run7.txt`; elapsed wall time is expected to differ. The direct return-to-start test occurs after each completed accelerated step, including the final endpoint.
+- Output: `replay-run7.txt` plus `monitor-run7.jsonl`.
+
+**Environment:** Python 3.12.16 and GCC 14.2.0 (Debian), standard libraries only. No installation, external model or paid/distributed computation.
+
+**Operation:** the platform's persistent execution session supervises the unchanged programs. The wrapper streams and flushes all program lines to the output file and emits separate five-second heartbeat events. Partial output remains interpretable if execution stops. The wrapper adds process supervision only, with no mathematical state or predicate change.
+
+**Disposition rules:** matching output verifies reproduction, not divergence or unboundedness. A return, descent, repeat, timeout, overflow or mismatch changes only the affected computational acceptance. The analytic identity and valuation proofs do not depend on these replays. No other published census or literature claim is within this record.
+
+## Outcomes
+
+Pending execution. Append results here without altering the preregistration.
