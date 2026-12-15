@@ -1,6 +1,6 @@
 # OO01 reservations and work directions
 
-**Launch gate: PREPARED, not open.** No seat has been invoked. The maintainer opens wave 1 by launching the seats with the sentences in the [steward's review](2026-12-14-oo01-CLDC1-02-int.md) §6; a seat so invoked may claim and proceed. The direction is frozen from the first claim. No independent operations review was performed.
+**Launch gate: wave 1 returned (2026-12-14 22:17); no wave is open.** Both seats are `awaiting-resume`; see the [wave-1 digest](2026-12-15-oo01-CLDC1-03-int.md). A resume needs the maintainer's word and a wave-2 instruction here. The text that opened wave 1 follows. The maintainer opens wave 1 by launching the seats with the sentences in the [steward's review](2026-12-14-oo01-CLDC1-02-int.md) §6; a seat so invoked may claim and proceed. The direction is frozen from the first claim. No independent operations review was performed.
 [Direction](oo01-direct.md) · [Intake](AGENTS.md) · [Priors](oo01-prior-map.md).
 
 ## Current wave instructions

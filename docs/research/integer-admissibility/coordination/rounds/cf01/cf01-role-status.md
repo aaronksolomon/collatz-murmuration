@@ -1,6 +1,6 @@
 # CF01 reservations and work directions
 
-**Launch gate: wave 2 is drafted for INDUS1 and VOLGA1 only and opens when the maintainer resumes them.** Wave 1 returned on 2026-12-13 at 19:52; see the [wave-1 digest](2026-12-13-cf01-CLDC1-03-int.md). TIBER1 and RHONE1 have no task and stay `awaiting-resume`. LS01 has returned and is closed. No further steward step is needed: a seat invoked by the maintainer with the launch sentence may claim and proceed. The direction is frozen from the first claim. No independent operations review was performed; see the [pre-launch note](2026-12-13-cf01-CLDC1-02-int.md) and the [preparation record](2026-12-13-cf01-CLDC1-01-prop.md).
+**Launch gate: wave 2 returned (2026-12-14 22:04); no wave is open.** INDUS1/02 and VOLGA1/02 are summarised in the [OO01 digest](../oo01/2026-12-15-oo01-CLDC1-03-int.md) §§0, 5. All four seats are `awaiting-resume`. Wave 2 was drafted for INDUS1 and VOLGA1 only. Wave 1 returned on 2026-12-13 at 19:52; see the [wave-1 digest](2026-12-13-cf01-CLDC1-03-int.md). TIBER1 and RHONE1 have no task and stay `awaiting-resume`. LS01 has returned and is closed. No further steward step is needed: a seat invoked by the maintainer with the launch sentence may claim and proceed. The direction is frozen from the first claim. No independent operations review was performed; see the [pre-launch note](2026-12-13-cf01-CLDC1-02-int.md) and the [preparation record](2026-12-13-cf01-CLDC1-01-prop.md).
 [Direction](cf01-direct.md) · [Intake](AGENTS.md) · [Priors](cf01-prior-map.md).
 
 ## Current wave instructions
