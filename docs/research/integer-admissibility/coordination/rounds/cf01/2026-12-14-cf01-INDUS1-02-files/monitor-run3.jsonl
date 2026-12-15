@@ -1,0 +1,2 @@
+{"event": "start", "command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python", "-I", "-u", "long_orbits.py"], "wall_limit": 600}
+{"event": "end", "returncode": 0, "elapsed_seconds": 1.865}
