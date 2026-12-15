@@ -1,0 +1,79 @@
+{
+  "scope": "Saved-data verification only; unchanged published TIBER1 Runs 3, 6 and 7.",
+  "source_commit": "0ce9f164239a848c779401f98641cb32b5d909e7",
+  "source_files": {
+    "long_orbits.py": {
+      "git_blob": "29a3b69ecbc7b5cd14b0e2afa7a742bf2d16a7ea",
+      "matches_published": true
+    },
+    "census.c": {
+      "git_blob": "b939e3125e7901e229bc4b1ffbaa1acb88256956",
+      "matches_published": true
+    },
+    "verify_cycles.py": {
+      "git_blob": "eb1b7e43054961743760ac40cb5d9c955bf7a4ea",
+      "matches_published": true
+    },
+    "out-run2.txt": {
+      "git_blob": "2edc7408fa685ac889e0b2e2358fe43a3e13d7db",
+      "matches_published": true
+    },
+    "original-run3.txt": {
+      "git_blob": "8c5be6d01cf6d78564257819feb36ab01186ebf5",
+      "matches_published": true
+    },
+    "original-run6.txt": {
+      "git_blob": "5ac2a2ffe885896b86e5f099e96cd3aa8dd3fe26",
+      "matches_published": true
+    },
+    "original-run7.txt": {
+      "git_blob": "7a347524d0cf4873eea85dea7e41610025b43fc4",
+      "matches_published": true
+    }
+  },
+  "comparisons": {
+    "run3": {
+      "byte_equal": true,
+      "equal_under_declared_comparison": true,
+      "ignored_field": null,
+      "output_git_blob": "8c5be6d01cf6d78564257819feb36ab01186ebf5",
+      "output_sha256": "3abb0f05f6f9ba700664e180dd2b571b78125d4099c86c58a5fa61009224211f",
+      "output_bytes": 3437,
+      "returncode": 0,
+      "elapsed_seconds": 1.865
+    },
+    "run6": {
+      "byte_equal": true,
+      "equal_under_declared_comparison": true,
+      "ignored_field": null,
+      "output_git_blob": "5ac2a2ffe885896b86e5f099e96cd3aa8dd3fe26",
+      "output_sha256": "61a831fb48e51f33c3a71e8daa50e2d0accd7f05edcbe69dd61a9f4b2b62c6ea",
+      "output_bytes": 2030,
+      "returncode": 0,
+      "elapsed_seconds": 0.821
+    },
+    "run7": {
+      "byte_equal": false,
+      "equal_under_declared_comparison": true,
+      "ignored_field": "elapsed wall time only",
+      "output_git_blob": "16cd1f02738513e7ce03c6ff2effa14254de8698",
+      "output_sha256": "b19ecd32b51aa84b7dc1bd58ca7a896a6821176a12a489db7da1af4873e7eb87",
+      "output_bytes": 1224,
+      "returncode": 0,
+      "elapsed_seconds": 381.756
+    }
+  },
+  "run3_outcomes": {
+    "cap": 2,
+    "cycle": 14,
+    "descend": 34,
+    "preperiodic": 14
+  },
+  "run7_final_line": "END start=0x75 outcome=4 (1 descend, 2 cycle, 3 repeat, 4 cap, 5 overflow, 6 timeout) c=10000000 n=16673161 degree=3326845 maxdeg=3326845 maxv=6 minlate=39 elapsed=382s",
+  "limitations": [
+    "No new census or mathematical algorithm.",
+    "Run 6 verifies listed cycles, not census exhaustiveness or statistical claims.",
+    "A nonreturn prefix is a finite period bound, not a divergence proof.",
+    "Carry-free polynomial model only; no integer-cycle exclusion."
+  ]
+}
