@@ -21,3 +21,15 @@ Scope: carry-free model over $\mathbb F_2[x]$, $m=x^2+x+1$. CF01 wave 2 permits 
 - **Outputs:** `out-verify.txt`; byte comparison with TIBER1's published `out-run6.txt`, recorded in `reproduction.txt`.
 
 Outcomes will be appended after execution. The referenced published source files are the complete runnable inputs; no third-party PDF is part of this artifact set.
+
+## Outcomes (2026-12-14)
+
+The optional `/usr/bin/time` wrapper was unavailable on an initial launch attempt; neither research program executed in that attempt. The unchanged commands were then run through a standard-library subprocess timer with the registered external timeouts. This changed only resource logging.
+
+- Both local source files matched their published Git blob IDs exactly before execution.
+- Run 1 completed in 1.349 s: all 16384 starts covered, 11864 descent outcomes, 1297 returning starts, 3176 preperiodic starts and 47 unresolved starts. No overflow or timeout. All three landmarks give seven classes. The entire output matches the published run 2 after excluding its elapsed-seconds field only.
+- Run 2 completed in 0.843 s with assertions enabled. Its output is byte-identical to the published run 6: all 681 listed cycles pass, and the original uniform-expectation table is reproduced.
+- Peak child RSS reported by the wrapper: 11008 KiB. Exact environment, commands, comparisons and SHA-256 digests are in [reproduction.txt](reproduction.txt).
+- [out-census.txt](out-census.txt) records the complete census; [out-verify.txt](out-verify.txt) records the separate cycle verification. Full passage-state vectors are compared in the C program's memory, not serialized in either output. The Python verifier does not process the unresolved-start records.
+
+No additional domain was searched, no published research program was modified, and no new research computation was performed.
