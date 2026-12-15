@@ -44,3 +44,18 @@ Copies of the two mathematical programs are unmodified; local Git blob checks pr
 ## Outcomes
 
 Pending execution. Append results here without altering the preregistration.
+
+
+## Additional replay registered before execution — published Run 6
+
+The Run-3 replay completed and matches its original output byte for byte. One finite premise still needs a separate check: the 14 returning minimum-state candidates must group into the stated cycles, particularly the five distinct primitive row-8 cycles used in $Z(8j)=92$.
+
+Replay the existing `verify_cycles.py out-run2.txt` command unchanged. It verifies all 681 already listed cycle entries by single-step polynomial arithmetic, primitive words, exact affine closure, minima and their counts. This larger input is the published verifier's existing domain, not a new census or search. This review uses it to validate the cycle entries relevant to Proposition 5; it does not review Proposition 6's exhaustiveness or §7's probabilistic interpretation.
+
+- Script blob: `eb1b7e43054961743760ac40cb5d9c955bf7a4ea`.
+- Input `out-run2.txt` blob: `2edc7408fa685ac889e0b2e2358fe43a3e13d7db`.
+- Expected `out-run6.txt` blob: `5ac2a2ffe885896b86e5f099e96cd3aa8dd3fe26`.
+- Command: `python -u replay_runner.py run6`, invoking `python -I -u verify_cycles.py out-run2.txt`.
+- Limits: 300 seconds wall, 1 GiB address space, standard Python only.
+- Output: `replay-run6.txt` and `monitor-run6.jsonl`; compare complete output byte for byte.
+- No mathematical source changes. The process wrapper receives one additional command key only.
