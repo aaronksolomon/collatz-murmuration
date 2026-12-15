@@ -59,3 +59,42 @@ Replay the existing `verify_cycles.py out-run2.txt` command unchanged. It verifi
 - Limits: 300 seconds wall, 1 GiB address space, standard Python only.
 - Output: `replay-run6.txt` and `monitor-run6.jsonl`; compare complete output byte for byte.
 - No mathematical source changes. The process wrapper receives one additional command key only.
+
+
+## Completed outcomes — 2026-12-14
+
+All three registered replays completed with exit code zero. The program and input Git blobs above were checked again after execution and match the pinned published sources exactly. No mathematical source was changed, no cap was enlarged, and no new census was run.
+
+| Replay | Result | Comparison | Wrapper wall time |
+|---|---|---|---|
+| A: published Run 3 | 64 starts: 34 descend, 14 return, 14 strictly preperiodic, 2 capped | Complete stdout byte-identical | 1.865 s |
+| C: published Run 6 | All 681 listed cycles verified; in particular, five distinct primitive row-8 cycles | Complete stdout byte-identical | 0.821 s |
+| B: published Run 7 | Cap reached at exactly 10000000 completed accelerated steps from mask 0x75 | Every mathematical/progress field identical; only elapsed wall time differs | 381.756 s |
+
+The final Run-7 line is:
+
+~~~text
+END start=0x75 outcome=4 (1 descend, 2 cycle, 3 repeat, 4 cap, 5 overflow, 6 timeout) c=10000000 n=16673161 degree=3326845 maxdeg=3326845 maxv=6 minlate=39 elapsed=382s
+~~~
+
+The original elapsed field was 288 s. Only that operational field is normalized in the comparison. The nonreturn premise checked at every completed odd-to-odd endpoint supports the strict primitive odd-period bound $u>10^7$ for any further valuation-three cycle. It does not establish divergence, unboundedness or absence of a later return. The reported intermediate and final degrees are trajectory observations, not extrapolations.
+
+The Run-6 program also prints uniform-model calculations because they are part of the unchanged published script. This receipt reproduces those bytes without adjudicating the model, its interpretation or census exhaustiveness; those are outside INDUS1's assigned Proposition-5 review.
+
+### Delivered evidence and reproduction
+
+- Mathematical sources: [long_orbits.py](long_orbits.py), [census.c](census.c), [verify_cycles.py](verify_cycles.py).
+- Frozen verifier input: [out-run2.txt](out-run2.txt).
+- Published comparison targets: [original-run3.txt](original-run3.txt), [original-run6.txt](original-run6.txt), [original-run7.txt](original-run7.txt).
+- Reproduced stdout: [replay-run3.txt](replay-run3.txt), [replay-run6.txt](replay-run6.txt), [replay-run7.txt](replay-run7.txt).
+- Operational records: [monitor-run3.jsonl](monitor-run3.jsonl), [monitor-run6.jsonl](monitor-run6.jsonl), [monitor-run7.jsonl](monitor-run7.jsonl).
+- Supervision wrapper: [replay_runner.py](replay_runner.py). No compiled binary is committed.
+- Saved-data comparison: [compare_replays.py](compare_replays.py), with machine-readable [replay-comparison.json](replay-comparison.json).
+
+The three declared replay commands and build command above reproduce the mathematical runs. Separately, **python compare_replays.py** checks the saved source blobs and output files; it performs no trajectory computation. It rejects any mismatch, nonzero exit or incomplete operational record.
+
+The source/input copies share their exact Git blobs with TIBER1's originals. The comparison receipt was published and read back at commit **32b088e4ba443505416ba0380795fba601c072b8**. The two byte-identical replay outputs have the same Git blobs as their originals; Run 7 has blob **16cd1f02738513e7ce03c6ff2effa14254de8698**.
+
+**Resource disposition:** no timeout, overflow, cap extension or failed run occurred. Address space was bounded by the wrapper, rather than reported as a measured peak. All processes have finished; nothing continues in the background.
+
+**Evidence status:** reproduced carry-free computational premises, independently reviewed analytically in INDUS1/02. This is a noncoauthor research review, not canonical adoption. Codex integration and promotion remain separate. There is no integer-cycle conclusion.
