@@ -17,7 +17,7 @@
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
 | <!-- claim:BAIKAL1 --> BAIKAL1 | reserved | pending | pending |
-| <!-- claim:TAHOE1 --> TAHOE1 | reserved | pending | pending |
+| <!-- claim:TAHOE1 --> TAHOE1 | claimed | `5492d083-552c-4535-88e7-8b58ac4820ba` | pending |
 
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
