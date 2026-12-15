@@ -1,0 +1,25 @@
+c=1 n=1 degree=7 maxv=1 minlate=-1
+c=2 n=2 degree=8 maxv=1 minlate=-1
+c=4 n=4 degree=10 maxv=1 minlate=-1
+c=8 n=10 degree=12 maxv=2 minlate=-1
+c=16 n=28 degree=10 maxv=6 minlate=-1
+c=32 n=48 degree=22 maxv=6 minlate=-1
+c=64 n=108 degree=26 maxv=6 minlate=-1
+c=128 n=204 degree=58 maxv=6 minlate=39
+c=256 n=410 degree=108 maxv=6 minlate=39
+c=512 n=829 degree=201 maxv=6 minlate=39
+c=1024 n=1652 degree=402 maxv=6 minlate=39
+c=2048 n=3385 degree=717 maxv=6 minlate=39
+c=4096 n=6828 degree=1370 maxv=6 minlate=39
+c=8192 n=13632 degree=2758 maxv=6 minlate=39
+c=16384 n=27333 degree=5441 maxv=6 minlate=39
+c=32768 n=54540 degree=11002 maxv=6 minlate=39
+c=65536 n=109276 degree=21802 maxv=6 minlate=39
+c=131072 n=218702 degree=43448 maxv=6 minlate=39
+c=262144 n=437172 degree=87122 maxv=6 minlate=39
+c=524288 n=874904 degree=173678 maxv=6 minlate=39
+c=1048576 n=1748400 degree=348758 maxv=6 minlate=39
+c=2097152 n=3497788 degree=696522 maxv=6 minlate=39
+c=4194304 n=6993481 degree=1395133 maxv=6 minlate=39
+c=8388608 n=13986836 degree=2790386 maxv=6 minlate=39
+END start=0x75 outcome=4 (1 descend, 2 cycle, 3 repeat, 4 cap, 5 overflow, 6 timeout) c=10000000 n=16673161 degree=3326845 maxdeg=3326845 maxv=6 minlate=39 elapsed=382s
