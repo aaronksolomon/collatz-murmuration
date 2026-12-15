@@ -28,3 +28,39 @@ Times are America/Los_Angeles, taken from the sandbox clock and file timestamps.
 - **Command:** `python3 runC.py`
 - **Limits:** 10 minutes, 2 GB.
 - **Outcome (2026-12-14 21:52):** completed in about 4 minutes. (1) No transition failure for all six states and all $A$ with $\deg A\le13$. (2) No failure of the potential identity for $\deg A\ge1$. (3) Periodic pairs found with $\deg A\le10$ as seeds: the fixed point $h=0$; cycles of $H$-period 4 (row 2), 8 (row 4), 16 (row 8, two), 32, 64 (five), 128 (four); their values of $\Psi$ are $-1,0,0,1,3,6,6,7,7,7,10,11,11,11$. Of the 12288 pairs with $\deg A\le10$, 12044 reached degree 40 without closing. (4) The twelve transitions are printed with their intermediate polynomials and are copied into the work file. (5) $\deg h_1=9$; the least degree of $h_{1+4k}$ for $1\le k\le50000$ is 13; after 50000 blocks $\deg A=9951$.
+
+## Run D — is there a second level? Families in the parameter sequence of the orbit of $b$
+
+- **Recorded before run:** 2026-12-14 22:00.
+- **Domain:** the sequence $(S_k,A_k)$ of the orbit of $b$, $1\le k\le3000$ blocks (12000 steps).
+- **Predicate:** for each block, each $q\in\{2,4\}$ and each $\gamma$ with $\gamma(0)=1$, $\deg\gamma\le7$: the normal form of $A_k$ modulo $\gamma\,\mathbb F_2[x]^q$. Count the triples (state, $k\bmod q$, $q$, $\gamma$, residue) whose residue has degree at most 6 and that occur at least 20 times. A random polynomial of degree $D$ has such a residue with probability about $2^{-(1-1/q)D}$, so any repeated hit at large degree is structure.
+- **Command:** `python3 runD.py 3000`
+- **Limits:** 15 minutes, 2 GB.
+- **Outcome (2026-12-14 22:01):** completed in about 1 minute. **No hit at all**: for no block with $\deg A_k\ge40$ does $A_k$ have a residue of degree at most 6 modulo $\gamma\,\mathbb F_2[x]^q$, for any $q\in\{2,4\}$ and any of the 128 polynomials $\gamma$. Within these shapes there is no second level along the orbit of $b$.
+
+## Run E — trapped points by level, and entry points
+
+- **Recorded before run:** 2026-12-14 22:01.
+- **Domain:** all pairs $(S,A)$ with $1\le\deg A\le15$.
+- **Predicate:** a pair is *trapped* if its forward orbit under the induced map never takes the loop at $S_0$ (then it is preperiodic at constant $\Psi$). For each level $\Psi=c$: number of pairs, number trapped, number of trapped pairs of the form $(S_0,mC)$ (the form every pair has just after a loop), and the cycles. Decided exactly by following each orbit until it takes the loop or repeats.
+- **Command:** `python3 runE.py 15`
+- **Limits:** 20 minutes, 4 GB.
+- **Outcome (2026-12-14 22:04):** completed in about 2 minutes. Levels $\Psi=0..14$: pairs $4,14,30,60,120,240,480,960,1920,3840,7680,15360,30720,61440,122880$; trapped $4,7,0,17,0,0,62,95,0,0,64,192,310,712,1212$; cycles of the induced map have periods $2,4$ (level 0), $4$ (1), $8$ (3), $16,16$ (6), $16,16,16$ (7), $32$ (10), $32\times3$ (11), $32\times5$ (12), $32\times11$ (13), $32\times19$ (14): all on rows $u=2^k$, and a cycle of period $2^r$ sits at a level $\Psi\le2^{r-1}-1$. **Among the 8191 pairs of entry form $(S_0,mC)$ at levels 2 to 14, none is trapped**; if trapping were independent of the form, about 80 would be.
+
+## Run F — shape of the trapped set: tails of cycles
+
+- **Recorded before run:** 2026-12-14 22:04.
+- **Domain:** all pairs $(S,A)$ with $1\le\deg A\le15$, levels $\Psi\le14$.
+- **Predicate:** for each level, for the trapped pairs that are not on a cycle: the distribution of the distance to the cycle, the longest chain of trapped non-cycle pairs (tail length), and the residues of $A$ modulo $m$ at the start of each maximal tail, by state.
+- **Command:** `python3 runF.py 15`
+- **Limits:** 20 minutes, 4 GB.
+- **Outcome (2026-12-14 22:07):** first attempt stopped at once on a range error for the level-0 states with negative degree (nothing was computed); one line changed and rerun, about 3 minutes. For every level $\Psi\le14$ that has trapped pairs, about half of them are on cycles and half on tails (level 14: 1212 trapped, 608 on cycles, 604 on tails; longest distance to a cycle 25). **Every maximal tail starts at a pair $(S_1,A)$ or $(S_3,A)$ with $A\equiv x+1\pmod m$**, never at one of the other two kinds of pair without a preimage, $(S_1,A)$ with $m\mid A$ and $(S_3,A)$ with $A\equiv1$, which are the ones that lead to $(S_0,mC)$. Entry-form trapped pairs: 0 at every level.
+
+## Run G — distinct cycles of $H$ among the cycles of the induced map
+
+- **Recorded before run:** 2026-12-14 22:09.
+- **Domain:** the cycles of the induced map at levels $\Psi\le14$ (as in Run E), parameters of degree 1 to 15.
+- **Predicate:** an $H$-cycle of period $4N$ can meet the six cosets at more than one phase and then appears as several induced cycles. For each induced cycle compute the least polynomial on its full $H$-cycle and count distinct $H$-cycles by row $u$; also record the least degree of $f$ on each.
+- **Command:** `python3 runG.py 15`
+- **Limits:** 20 minutes, 4 GB.
+- **Outcome (2026-12-14 22:09):** completed in about 3 minutes. At levels $\Psi\le14$ there are 48 induced cycles and they are 48 distinct cycles of $H$: no $H$-cycle meets the cosets at two phases there. By row $u=4,8,16,32,64$: $1,2,1,5,39$ cycles (row 64 is complete only up to level 14). Least degree of $f$ on them: 2; 3 and 6; 14; 26 to 30; 42 to 58, against the least-element bounds 2, 6, 14, 30, 62.
