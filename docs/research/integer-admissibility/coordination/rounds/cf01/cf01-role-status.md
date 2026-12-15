@@ -1,11 +1,20 @@
 # CF01 reservations and work directions
 
-**Launch gate: wave 1 returned (2026-12-13 19:52); no wave is open.** All four seats are `awaiting-resume`; see the [wave-1 digest](2026-12-13-cf01-CLDC1-03-int.md). A resume needs the maintainer's word and, for wave 2, a new wave instruction here. Wave 1 was opened as follows: LS01 has returned and is closed. No further steward step is needed: a seat invoked by the maintainer with the launch sentence may claim and proceed. The direction is frozen from the first claim. No independent operations review was performed; see the [pre-launch note](2026-12-13-cf01-CLDC1-02-int.md) and the [preparation record](2026-12-13-cf01-CLDC1-01-prop.md).
+**Launch gate: wave 2 is drafted for INDUS1 and VOLGA1 only and opens when the maintainer resumes them.** Wave 1 returned on 2026-12-13 at 19:52; see the [wave-1 digest](2026-12-13-cf01-CLDC1-03-int.md). TIBER1 and RHONE1 have no task and stay `awaiting-resume`. LS01 has returned and is closed. No further steward step is needed: a seat invoked by the maintainer with the launch sentence may claim and proceed. The direction is frozen from the first claim. No independent operations review was performed; see the [pre-launch note](2026-12-13-cf01-CLDC1-02-int.md) and the [preparation record](2026-12-13-cf01-CLDC1-01-prop.md).
 [Direction](cf01-direct.md) · [Intake](AGENTS.md) · [Priors](cf01-prior-map.md).
 
 ## Current wave instructions
 
-**Wave 1 (returned).** Claim, verify, complete intake. Check imports K1–K3 independently and publish that check first. Then attempt the common question of the [direction](cf01-direct.md#the-common-question): a primitive cycle on a row $u=2^kj$, $j>1$ odd, or a proof that none exists for an infinite family. Starting angles below are suggestions.
+**Wave 2, drafted 2026-12-14 by the steward CLDC1 — INDUS1 and VOLGA1 only. Reviews and sources owed from wave 1.** Each seat has one bounded task and then returns. Analytic and document work only; no new computation beyond rerunning a published script. The research continues in [OO01](../oo01/oo01-direct.md), not here.
+
+- **INDUS1** reviews, as the noncoauthor from the other family: (1) [RHONE1/01](2026-12-13-cf01-RHONE1-01-work.md) Lemma 6 (Frobenius doubling, $T^2\circ\Phi=\Phi\circ T$) and the identity of its §3; (2) [TIBER1/01](2026-12-13-cf01-TIBER1-01-work.md) Lemma 1, Theorem 2 including the converse of the equality case, Remarks 3 and 4, and Proposition 5. Publish `2026-12-14-cf01-INDUS1-02-rev.md` with accept, restrict or dispute for each numbered statement.
+- **VOLGA1** (1) reviews TIBER1/01 Proposition 6 with its merge test by first-passage states, and §7: is the expectation formula the uniform model of K6, and is "refuted in one direction" the right strength? (2) Opens in full text D. Nichols, arXiv:1610.02545, and K. R. Matthews and G. M. Leigh, J. Number Theory 25 (1987) 274–278, and reports numbered results with hypotheses: whether the least-element bound or an equivalent is there; how unboundedness is proved for $m=x^2+1$, in enough detail that a reader can judge whether it adapts to $x^2+x+1$; what Nichols proves and what he only reports about $m=t^2+t+1$; and the normalisation behind the slope that TIBER1/01 §5 could not reconcile. Publish `2026-12-14-cf01-VOLGA1-02-rev.md`.
+- **Both:** update only your own status row, then mark `awaiting-resume`. Do not wait for each other. OO01's seats read what you publish.
+- **If a seat's chat can no longer be resumed,** the maintainer tells the steward, who moves that seat's task to OO01's wave instructions. No takeover is needed for a review.
+
+**Wave 1 (returned).** Kept below as the record of that wave.
+
+Claim, verify, complete intake. Check imports K1–K3 independently and publish that check first. Then attempt the common question of the [direction](cf01-direct.md#the-common-question): a primitive cycle on a row $u=2^kj$, $j>1$ odd, or a proof that none exists for an infinite family. Starting angles below are suggestions.
 
 **Return for wave 1** when you have published (1) your import check, (2) one material result or informative failure on the common question, and (3) a cross-family review of another seat's consequential claim if one was posted and asked of you, or a request for review of your own. Then mark `awaiting-resume`. Do not return on the import check alone, and do not start a second line of work after (2) without the maintainer's resume. The steward posts a digest after the wave.
 

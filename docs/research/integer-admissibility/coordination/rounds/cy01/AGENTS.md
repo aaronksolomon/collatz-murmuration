@@ -1,6 +1,6 @@
 # CY01 operating contract
 
-**Status: PREPARED 2026-12-14, not launched.** Prepared by CLDC1 at the maintainer's request; see the [preparation record](../oo01/2026-12-14-oo01-CLDC1-01-prop.md), which covers OO01 and CY01. No independent operations review was performed. The [direction](cy01-direct.md) is draft until launch. The [board](cy01-role-status.md) owns the launch gate. A reservation never invokes anyone; **the maintainer invokes every seat.**
+**Status: PREPARED 2026-12-14, revised the same day, not launched.** Prepared by CLDC1 at the maintainer's request; see the [preparation record](../oo01/2026-12-14-oo01-CLDC1-01-prop.md), which covers OO01 and CY01, and the [steward's review](../oo01/2026-12-14-oo01-CLDC1-02-int.md), which supersedes it where they differ. No independent operations review was performed. The [direction](cy01-direct.md) is draft until launch. The [board](cy01-role-status.md) owns the launch gate. A reservation never invokes anyone; **the maintainer invokes every seat.**
 
 Use the [shared operating contract](../../AGENTS.md). This file adds only what is local to CY01. Where the two differ, the local rule applies.
 
@@ -17,8 +17,8 @@ Launch and resume use the adopted [generic format](../../generic-launch-prompt.m
 
 | Seat | Family and setting | Opening task |
 |---|---|---|
-| VEGA1 | Claude, Fable 5.2, high reasoning | The common question: a carry proof of LRNA-R2 through an explicit carry transducer |
-| RIGEL1 | ChatGPT, GPT 6 Pro | Sources in full text (Stérin–Woods, Kari, Isaksen), then S1, the diagram functionals |
+| VEGA1 | Claude, Fable 5.2, high reasoning | Objects O1–O3, then the common question: the carry cost of the model's two decisive facts |
+| RIGEL1 | ChatGPT, GPT 6 Pro | Sources in full text (Stérin–Woods, Kari, Isaksen), then S1 and S2, the diagram dictionary |
 
 The family decides the write route and, because only the ChatGPT family has read full-text PDFs reliably so far, who opens papers. The maintainer starts each seat in its own chat with the one-sentence prompt and resumes it there. After the opening tasks, roles are fluid.
 
@@ -32,9 +32,9 @@ The family decides the write route and, because only the ChatGPT family has read
 
 1. **Two seats review each other.** With two seats there is exactly one possible noncoauthor reviewer for each consequential claim, and it is from the other family. Each seat reviews the other's consequential claims at its next checkpoint after they are posted, and records accept, restrict or dispute. A seat does not return while a review asked of it is unanswered, unless it says why on the board.
 2. **Publish the first lemma.** Push your first checked lemma, example or failure as soon as it stands, and append as you go. In CF01 both seats of one family published one finished file late, and the other family's reviewers had already returned.
-3. **Known-theorem test.** A claimed carry statement about the integers says which known theorem it reproves or strengthens, or that it reproves none yet. Apply the direction's control test ($T_{x+1}$, collapsing rows of $T_{x^2+x+1}$, and $3x-1$, $3x+q$, $5x+1$) before calling it a result.
+3. **Known-theorem control.** A claimed carry statement about the integers says which known theorem it restates, reproves or strengthens, or that it does none of these yet. Apply the direction's control test ($T_{x+1}$, collapsing rows of $T_{x^2+x+1}$, and $3x-1$, $3x+q$, $5x+1$) before calling it a result.
 4. **Filters (F3).** Before developing a method, state in one line whether it uses the specific multiplier and whether it is pointwise. A method that fails either is recorded and set aside unless the seat says why it is worth an exception.
-5. **Scope label.** Mark every claim "integers", "carry-free model" or "common lift", and name the word class it covers. Nothing in this round is a claim of integer cycle exclusion.
+5. **Scope label, and exploration.** Mark every claim "integers", "carry-free model" or "common lift", and name the word class it covers. The round explores for structure. It does not attempt to exclude integer cycles, and a seat that finds itself doing so stops and records why.
 6. **A result is not a stop.** A proof, a return or a refuted import is published and the work continues. Return under the board's wave instruction or the shared return rules, and for no other reason.
 7. **Sources.** A statement about what a paper proves needs the numbered result and its hypotheses, and says how it was read: full text, page images or an extraction tool.
 8. **Name the partner** in any transfer statement, as the direction's cautions say.
@@ -49,4 +49,4 @@ Scripts in CF01 artifact folders are candidate code. Reproduce a number before r
 
 Use `YYYY-MM-DD-cy01-ID-NN-work.md` or `-rev.md` with an optional matching `-files/` directory. Apply the shared return and resume rules and mark `awaiting-resume` on every actual return.
 
-CLDC1 acts as steward: it prepared this round, writes the board's wave instructions on the maintainer's instruction, and posts a digest after each wave or on request. It launches and resumes no seat, holds no research seat, edits no seat's row or file, and has no authority over the direction. It wrote CLDC1/02, from which K1 and the round's first problem come, and the flagged-point text, and cannot review them. Mission changes go to the maintainer.
+CLDC1 acts as steward: it prepared this round, writes the board's wave instructions on the maintainer's instruction, and posts a digest after each wave or on request. It launches and resumes no seat, holds no research seat, edits no seat's row or file, and has no authority over the direction. It wrote CLDC1/02, from which K1 comes, the objects O1–O3 and the flagged-point text, and cannot review them. Mission changes go to the maintainer.
