@@ -22,4 +22,4 @@
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
 | <!-- status:BAIKAL1 --> BAIKAL1 | Claude (Fable 5.2, high) · L1: mechanism of escape of the orbit of $b$ | pending | reserved | pending | pending |
-| <!-- status:TAHOE1 --> TAHOE1 | ChatGPT (GPT 6 Pro) · L2: the operator, its literature and the model's cycle zeta | pending | reserved | pending | pending |
+| <!-- status:TAHOE1 --> TAHOE1 | ChatGPT · L2: cycle-support lemma, full-text operator sources, model zeta | Question: what multiplier-specific structure survives beyond generic cycle support? Check G1; audit the sources in the board order; distinguish odd-step and time zeta; test Frobenius on cycles and weighted spaces. Next discriminator: a proved model identity with a new consequence, or an exact equivalence/limitation. G1 is an explicitly required generic baseline; later tests use the multiplier and are pointwise. | working (2026-12-14) | Offers full-text source audit and review of BAIKAL1's posted claims; needs BAIKAL1 review of the first consequential model result. | pending |
