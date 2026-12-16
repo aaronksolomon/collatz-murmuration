@@ -1,0 +1,312 @@
+RLIMIT_AS unsupported current limit exceeds maximum limit
+seed 7 0x47 {1: (3, 0, 2)} {2: (1, 835), 4: (1, 835), 8: (1, 835), 16: (1, 835)}
+seed 7 0x75 {1: (1, 0, 2)} {2: (1, 35), 4: (1, 35), 8: (5, 8467), 16: (5, 8467)}
+seed 7 0x129 {} {2: (0, 355), 4: (2, 4831), 8: (2, 4831), 16: (2, 4831)}
+seed 7 0x155 {} {2: (0, 1), 4: (2, 21), 8: (2, 21), 16: (10, 1381653)}
+seed 7 0x1041 {} {2: (0, 5201), 4: (2, 65541), 8: (2, 65541), 16: (2, 65541)}
+seed 7 0x4155 {2: (2, 0, 2)} {2: (0, 81), 4: (2, 1029), 8: (2, 1029), 16: (10, 67174661)}
+seed 7 0x4f65 {} {2: (0, 5935), 4: (0, 5935), 8: (4, 1460959), 16: (4, 1460959)}
+seed 7 0x5785 {1: (3, 1, 16)} {2: (0, 4249), 4: (0, 4249), 8: (4, 1146889), 16: (4, 1146889)}
+base 7 2 1 1 1 negative * {'nrise': 32, 'arise': 32} {}
+table 7 2 1 [(0, 0)] [(0, 1, 0, 2), (0, 0, 1, 0)]
+base 7 2 3 3 3 negative * {'arise': 59, 'aroot': 4, 'acap': 1} {'aroot': (9, 0, 8, 2, 4)}
+table 7 2 3 [(0, 0), (1, 0), (1, 3)] [(0, 1, 0, 2), (1, 0, 0, 1), (1, 1, 0, 2), (2, 0, 0, 0), (0, 1, 0, 1), (0, 1, 2, 1)]
+base 7 2 5 5 1 negative - {'arise': 64} {}
+base 7 2 7 7 3 negative - {'arise': 64} {}
+base 7 2 9 9 3 negative - {'arise': 64} {}
+base 7 2 11 11 4 negative - {'nrise': 30, 'arise': 28, 'aaway': 4, 'nroot': 2} {'aaway': (27, 5, 4, -1, 4), 'nroot': (121, 11, 2, -1, 6)}
+base 7 2 13 13 512 open - {} {}
+base 7 2 15 15 3 negative - {'aroot': 2, 'arise': 62} {'aroot': (7, 0, 8, 1, 3)}
+base 7 2 17 17 2 negative - {'arise': 60, 'aroot': 4} {'aroot': (93, 3, 8, 2, 6)}
+base 7 2 19 19 512 open - {} {}
+base 7 2 21 1 1 negative - {'nrise': 32, 'arise': 32} {}
+base 7 2 23 23 512 open - {} {}
+base 7 2 25 25 512 open - {} {}
+base 7 2 27 27 3 negative - {'arise': 64} {}
+base 7 2 29 29 512 open - {} {}
+base 7 2 31 31 512 open - {} {}
+base 7 2 33 33 512 open - {} {}
+base 7 2 35 35 512 open * {} {}
+base 7 2 37 37 512 open - {} {}
+base 7 2 39 39 4 negative - {'arise': 58, 'aaway': 6} {'aaway': (9, 5, 4, -1, 3)}
+base 7 2 41 41 512 open - {} {}
+base 7 2 43 43 512 open - {} {}
+base 7 2 45 45 3 negative - {'arise': 64} {}
+base 7 2 47 47 512 open - {} {}
+base 7 2 49 49 512 open - {} {}
+base 7 2 51 51 6 negative - {'aroot': 3, 'arise': 59, 'acap': 2} {'aroot': (7, 0, 8, 0, 2)}
+base 7 2 53 53 512 open - {} {}
+base 7 2 55 55 512 open - {} {}
+base 7 2 57 57 512 open - {} {}
+base 7 2 59 59 512 open - {} {}
+base 7 2 61 61 512 open - {} {}
+base 7 2 63 3 3 negative - {'arise': 59, 'aroot': 4, 'acap': 1} {'aroot': (9, 0, 8, 2, 4)}
+base 7 2 65 5 1 negative - {'arise': 64} {}
+base 7 2 67 67 512 open - {} {}
+base 7 2 69 69 8 negative - {'naway': 4, 'arise': 21, 'aaway': 10, 'nrise': 19, 'nroot': 9, 'aroot': 1} {'naway': (7, 3, 2, -1, 2), 'aaway': (27, 3, 16, 2, 8), 'nroot': (35, 11, 4, -1, 5), 'aroot': (353, 0, 16, 5, 11)}
+base 7 2 71 71 512 open - {} {}
+base 7 2 73 73 512 open - {} {}
+base 7 2 75 75 512 open - {} {}
+base 7 2 77 77 512 open - {} {}
+base 7 2 79 79 512 open - {} {}
+base 7 2 81 81 8 negative * {'nroot': 6, 'arise': 20, 'aroot': 9, 'nrise': 17, 'naway': 8, 'aaway': 3, 'ncap': 1} {'nroot': (7, 0, 8, 1, 5), 'aroot': (27, 5, 8, 0, 4), 'naway': (49, 11, 4, -1, 5), 'aaway': (83, 9, 16, 4, 8)}
+table 7 2 81 [(0, 0), (0, 21), (0, 4), (0, 1), (0, 20), (0, 17), (0, 16), (0, 5)] [(0, 1, 0, 2), (1, 0, 0, 0), (2, 0, 0, 0), (3, 1, 2, 2), (1, 1, 0, 2), (4, 0, 0, 0), (3, 0, 0, 0), (5, 1, 3, 2), (6, 1, 1, 2), (6, 0, 0, 0), (7, 0, 0, 0), (4, 1, 2, 2), (7, 1, 1, 2), (5, 0, 0, 0), (0, 0, 0, 0), (2, 1, 3, 2)]
+base 7 2 83 83 512 open - {} {}
+base 7 2 85 85 4 negative - {'arise': 57, 'aroot': 7} {'aroot': (83, 3, 8, 1, 6)}
+base 7 2 87 87 512 open - {} {}
+base 7 2 89 89 512 open - {} {}
+base 7 2 91 91 512 open - {} {}
+base 7 2 93 93 512 open - {} {}
+base 7 2 95 95 512 open - {} {}
+base 7 2 97 97 512 open - {} {}
+base 7 2 99 99 512 open - {} {}
+base 7 2 101 101 512 open - {} {}
+base 7 2 103 103 512 open - {} {}
+base 7 2 105 105 512 open - {} {}
+base 7 2 107 7 3 negative - {'arise': 64} {}
+base 7 2 109 109 512 open - {} {}
+base 7 2 111 111 512 open - {} {}
+base 7 2 113 113 512 open - {} {}
+base 7 2 115 115 512 open - {} {}
+base 7 2 117 117 512 open - {} {}
+base 7 2 119 119 6 negative - {'arise': 63, 'acap': 1} {}
+base 7 2 121 121 512 open - {} {}
+base 7 2 123 123 512 open - {} {}
+base 7 2 125 125 512 open - {} {}
+base 7 2 127 127 512 open - {} {}
+base 7 2 355 355 512 open * {} {}
+base 7 2 835 835 512 open * {} {}
+base 7 2 4249 4249 512 open * {} {}
+base 7 2 5201 5201 64 negative * {'ncap': 2, 'aaway': 19, 'naway': 21, 'arise': 6, 'nroot': 1, 'aroot': 4, 'nrise': 8, 'acap': 3} {'aaway': (9, 3, 16, 1, 7), 'naway': (21, 4, 16, 1, 8), 'nroot': (223, 33, 64, 6, 24), 'aroot': (195, 0, 32, 6, 13)}
+base 7 2 5935 5935 512 open * {} {}
+base 7 4 1 1 1 negative - {'nrise': 32, 'arise': 32} {}
+base 7 4 3 3 2 mixed - {'arise': 64} {}
+base 7 4 5 5 3 negative - {'arise': 59, 'aroot': 4, 'acap': 1} {'aroot': (9, 0, 8, 2, 4)}
+base 7 4 7 7 4 neutral - {'arise': 64} {}
+table 7 4 7 [(1, 0), (3, 7), (2, 7), (0, 6)] [(0, 1, 0, 4), (1, 0, 0, 2), (0, 1, 1, 2), (2, 1, 2, 3), (3, 1, 1, 2), (3, 1, 3, 2), (0, 0, 0, 1), (2, 0, 0, 2)]
+base 7 4 9 9 3 negative - {'arise': 62, 'acap': 2} {}
+base 7 4 11 11 8 negative - {'naway': 1, 'arise': 28, 'nrise': 28, 'nroot': 3, 'aroot': 4} {'naway': (7, 1, 8, 1, 3), 'nroot': (121, 1, 16, 5, 7), 'aroot': (297, 1, 32, 7, 9)}
+base 7 4 13 13 512 open - {} {}
+base 7 4 15 15 3 negative - {'arise': 64} {}
+base 7 4 17 17 1 negative - {'arise': 64} {}
+base 7 4 19 19 512 open - {} {}
+base 7 4 21 21 3 negative * {'nrise': 32, 'arise': 32} {}
+table 7 4 21 [(2, 0), (0, 4), (2, 4)] [(0, 1, 0, 4), (1, 1, 3, 2), (2, 0, 0, 2), (0, 0, 0, 2), (1, 1, 0, 2), (0, 0, 0, 0)]
+base 7 4 23 23 4 negative - {'arise': 63, 'acap': 1} {}
+base 7 4 25 25 512 open - {} {}
+base 7 4 27 27 4 negative - {'arise': 64} {}
+base 7 4 29 29 5 negative - {'arise': 62, 'aroot': 2} {'aroot': (27, 4, 8, 2, 5)}
+base 7 4 31 31 512 open - {} {}
+base 7 4 33 33 512 open - {} {}
+base 7 4 35 35 6 neutral * {'nrise': 32, 'arise': 32} {}
+table 7 4 35 [(1, 0), (0, 6), (2, 11), (0, 4), (2, 4), (3, 40)] [(0, 1, 0, 4), (1, 1, 2, 3), (0, 0, 0, 1), (2, 0, 0, 2), (1, 1, 1, 2), (3, 1, 2, 2), (4, 0, 0, 2), (0, 0, 0, 1), (3, 1, 0, 2), (5, 0, 0, 1), (2, 1, 1, 3), (0, 1, 2, 2)]
+base 7 4 37 37 512 open - {} {}
+base 7 4 39 39 512 open - {} {}
+base 7 4 41 41 512 open - {} {}
+base 7 4 43 43 7 negative - {'aaway': 26, 'arise': 38} {'aaway': (7, 9, 1, -1, 2)}
+base 7 4 45 45 3 negative - {'arise': 64} {}
+base 7 4 47 47 512 open - {} {}
+base 7 4 49 49 4 negative - {'arise': 63, 'aaway': 1} {'aaway': (9, 9, 2, 0, 3)}
+base 7 4 51 51 2 mixed - {'arise': 64} {}
+base 7 4 53 53 512 open - {} {}
+base 7 4 55 55 512 open - {} {}
+base 7 4 57 57 6 negative - {'arise': 61, 'aaway': 3} {'aaway': (27, 4, 8, 1, 4)}
+base 7 4 59 59 512 open - {} {}
+base 7 4 61 61 512 open - {} {}
+base 7 4 63 63 3 negative - {'arise': 64} {}
+base 7 4 65 65 3 negative - {'arise': 64} {}
+base 7 4 67 67 512 open - {} {}
+base 7 4 69 69 4 negative - {'nrise': 30, 'arise': 28, 'aaway': 4, 'nroot': 2} {'aaway': (27, 5, 4, -1, 4), 'nroot': (121, 11, 2, -1, 6)}
+base 7 4 71 71 512 open - {} {}
+base 7 4 73 73 512 open - {} {}
+base 7 4 75 75 512 open - {} {}
+base 7 4 77 77 512 open - {} {}
+base 7 4 79 79 512 open - {} {}
+base 7 4 81 81 512 open - {} {}
+base 7 4 83 83 512 open - {} {}
+base 7 4 85 85 3 negative - {'aroot': 2, 'arise': 62} {'aroot': (7, 0, 8, 1, 3)}
+base 7 4 87 87 512 open - {} {}
+base 7 4 89 89 512 open - {} {}
+base 7 4 91 91 512 open - {} {}
+base 7 4 93 93 9 negative - {'aaway': 5, 'aroot': 7, 'arise': 52} {'aaway': (7, 1, 8, 1, 3), 'aroot': (9, 7, 4, 0, 3)}
+base 7 4 95 95 512 open - {} {}
+base 7 4 97 97 7 negative - {'aaway': 5, 'arise': 59} {'aaway': (7, 5, 2, -1, 2)}
+base 7 4 99 99 512 open - {} {}
+base 7 4 101 101 4 negative - {'aaway': 4, 'arise': 56, 'acap': 3, 'aroot': 1} {'aaway': (7, 1, 8, 1, 3), 'aroot': (161, 1, 32, 6, 10)}
+base 7 4 103 103 512 open - {} {}
+base 7 4 105 105 7 negative - {'aaway': 13, 'arise': 51} {'aaway': (7, 5, 2, -1, 2)}
+base 7 4 107 107 5 neutral - {'arise': 64} {}
+table 7 4 107 [(3, 0), (1, 2), (3, 2), (0, 2), (2, 2)] [(0, 1, 0, 4), (1, 1, 3, 2), (2, 0, 0, 2), (0, 0, 0, 2), (1, 1, 0, 2), (3, 1, 2, 1), (4, 0, 0, 2), (0, 0, 0, 3), (3, 1, 0, 2), (3, 1, 2, 2)]
+base 7 4 109 109 512 open - {} {}
+base 7 4 111 111 8 negative - {'aaway': 13, 'arise': 47, 'aroot': 4} {'aaway': (7, 10, 1, -1, 2), 'aroot': (121, 17, 16, 4, 9)}
+base 7 4 113 113 512 open - {} {}
+base 7 4 115 115 512 open - {} {}
+base 7 4 117 117 512 open - {} {}
+base 7 4 119 119 4 neutral - {'arise': 64} {}
+table 7 4 119 [(1, 0), (3, 108), (2, 18), (0, 6)] [(0, 1, 0, 4), (1, 0, 0, 2), (2, 1, 1, 3), (0, 1, 2, 2), (3, 1, 1, 2), (3, 1, 2, 2), (0, 0, 0, 1), (2, 0, 0, 2)]
+base 7 4 121 121 512 open - {} {}
+base 7 4 123 123 512 open - {} {}
+base 7 4 125 125 512 open - {} {}
+base 7 4 127 127 512 open - {} {}
+base 7 4 835 835 512 open * {} {}
+base 7 4 1029 1029 512 open * {} {}
+base 7 4 4249 4249 512 open * {} {}
+base 7 4 4831 4831 512 open * {} {}
+base 7 4 5935 5935 512 open * {} {}
+base 7 4 65541 65541 512 open * {} {}
+base 7 8 21 21 4 neutral * {'nrise': 32, 'arise': 32} {}
+table 7 8 21 [(2, 0), (6, 21), (4, 21), (0, 20)] [(0, 1, 0, 8), (1, 0, 0, 4), (0, 1, 1, 4), (2, 1, 2, 6), (3, 1, 1, 4), (3, 1, 3, 4), (0, 0, 0, 2), (2, 0, 0, 4)]
+base 7 8 835 835 512 open * {} {}
+base 7 8 1029 1029 6 neutral * {'nrise': 32, 'arise': 32} {}
+table 7 8 1029 [(2, 0), (0, 20), (4, 69), (0, 16), (4, 16), (6, 1088)] [(0, 1, 0, 8), (1, 1, 2, 6), (0, 0, 0, 2), (2, 0, 0, 4), (1, 1, 1, 4), (3, 1, 2, 4), (4, 0, 0, 4), (0, 0, 0, 2), (3, 1, 0, 4), (5, 0, 0, 2), (2, 1, 1, 6), (0, 1, 2, 4)]
+base 7 8 4831 4831 512 open * {} {}
+base 7 8 8467 8467 512 open * {} {}
+base 7 8 65541 65541 512 open * {} {}
+base 7 8 1146889 1146889 512 open * {} {}
+base 7 8 1460959 1460959 512 open * {} {}
+base 7 16 835 835 512 open * {} {}
+base 7 16 4831 4831 512 open * {} {}
+base 7 16 8467 8467 512 open * {} {}
+base 7 16 65541 65541 384 open * {} {}
+base 7 16 1146889 1146889 512 open * {} {}
+base 7 16 1381653 1381653 128 open * {} {}
+base 7 16 1460959 1460959 512 open * {} {}
+base 7 16 67174661 67174661 105 open * {} {}
+totals 7 {'negative': 44, 'open': 103, 'mixed': 2, 'neutral': 6}
+seed 5 0xb {} {2: (0, 3), 4: (0, 3), 8: (4, 771), 16: (4, 771)}
+base 5 2 1 1 1 negative - {'arise': 48, 'nrise': 16} {}
+base 5 2 3 3 2 mixed * {'acap': 6, 'arise': 42, 'ncap': 2, 'nrise': 14} {}
+table 5 2 3 [(0, 0), (1, 0)] [(0, 1, 0, 2), (1, 0, 0, 1), (1, 1, 0, 2), (0, 1, 3, 1)]
+base 5 2 5 5 1 negative - {'nrise': 16, 'arise': 48} {}
+base 5 2 7 7 512 open - {} {}
+base 5 2 9 9 6 negative - {'aaway': 1, 'arise': 63} {'aaway': (5, 6, 1, -1, 2)}
+base 5 2 11 11 512 open - {} {}
+base 5 2 13 13 512 open - {} {}
+base 5 2 15 15 2 mixed - {'arise': 45, 'ncap': 1, 'nrise': 15, 'acap': 3} {}
+base 5 2 17 1 1 negative - {'arise': 48, 'nrise': 16} {}
+base 5 2 19 19 512 open - {} {}
+base 5 2 21 21 3 negative - {'arise': 63, 'acap': 1} {}
+base 5 2 23 23 9 negative - {'nrise': 14, 'arise': 36, 'aaway': 7, 'naway': 2, 'aroot': 2, 'acap': 3} {'aaway': (45, 20, 1, -1, 5), 'naway': (105, 12, 4, 0, 6), 'aroot': (153, 8, 24, 3, 10)}
+base 5 2 25 25 512 open - {} {}
+base 5 2 27 27 512 open - {} {}
+base 5 2 29 29 512 open - {} {}
+base 5 2 31 31 512 open - {} {}
+base 5 2 33 33 512 open - {} {}
+base 5 2 35 35 512 open - {} {}
+base 5 2 37 37 512 open - {} {}
+base 5 2 39 39 512 open - {} {}
+base 5 2 41 41 512 open - {} {}
+base 5 2 43 43 15 negative - {'arise': 41, 'nrise': 15, 'aaway': 2, 'acap': 4, 'aroot': 1, 'naway': 1} {'aaway': (27, 15, 1, -1, 4), 'aroot': (75, 20, 24, 4, 9), 'naway': (467, 17, 8, 4, 8)}
+base 5 2 45 45 6 negative - {'arise': 63, 'aaway': 1} {'aaway': (105, 19, 1, -1, 6)}
+base 5 2 47 47 512 open - {} {}
+base 5 2 49 49 512 open - {} {}
+base 5 2 51 3 2 mixed - {'acap': 6, 'arise': 42, 'ncap': 2, 'nrise': 14} {}
+base 5 2 53 53 512 open - {} {}
+base 5 2 55 55 512 open - {} {}
+base 5 2 57 57 512 open - {} {}
+base 5 2 59 59 512 open - {} {}
+base 5 2 61 61 512 open - {} {}
+base 5 2 63 63 6 mixed - {'arise': 49, 'acap': 15} {}
+base 5 2 65 65 3 negative - {'arise': 64} {}
+base 5 2 67 67 512 open - {} {}
+base 5 2 69 69 8 negative - {'arise': 42, 'nrise': 9, 'naway': 6, 'nroot': 1, 'aroot': 3, 'acap': 3} {'naway': (39, 2, 4, 1, 5), 'nroot': (75, 3, 8, 4, 9), 'aroot': (175, 2, 24, 4, 10)}
+base 5 2 71 71 512 open - {} {}
+base 5 2 73 73 512 open - {} {}
+base 5 2 75 75 9 negative - {'arise': 37, 'nrise': 9, 'aaway': 10, 'naway': 4, 'nroot': 3, 'acap': 1} {'aaway': (27, 20, 1, -1, 5), 'naway': (39, 12, 4, 0, 6), 'nroot': (125, 11, 4, 0, 7)}
+base 5 2 77 77 512 open - {} {}
+base 5 2 79 79 512 open - {} {}
+base 5 2 81 81 8 negative - {'naway': 4, 'arise': 46, 'nrise': 10, 'nroot': 2, 'acap': 2} {'naway': (5, 2, 2, -1, 2), 'nroot': (95, 0, 8, 5, 8)}
+base 5 2 83 83 512 open - {} {}
+base 5 2 85 5 1 negative - {'nrise': 16, 'arise': 48} {}
+base 5 2 87 87 512 open - {} {}
+base 5 2 89 89 512 open - {} {}
+base 5 2 91 91 512 open - {} {}
+base 5 2 93 93 512 open - {} {}
+base 5 2 95 95 512 open - {} {}
+base 5 2 97 97 512 open - {} {}
+base 5 2 99 99 512 open - {} {}
+base 5 2 101 101 512 open - {} {}
+base 5 2 103 103 512 open - {} {}
+base 5 2 105 105 512 open - {} {}
+base 5 2 107 107 512 open - {} {}
+base 5 2 109 109 512 open - {} {}
+base 5 2 111 111 512 open - {} {}
+base 5 2 113 113 512 open - {} {}
+base 5 2 115 115 512 open - {} {}
+base 5 2 117 117 512 open - {} {}
+base 5 2 119 7 512 open - {} {}
+base 5 2 121 121 512 open - {} {}
+base 5 2 123 123 512 open - {} {}
+base 5 2 125 125 512 open - {} {}
+base 5 2 127 127 512 open - {} {}
+base 5 4 1 1 1 negative - {'arise': 48, 'nrise': 16} {}
+base 5 4 3 3 4 mixed * {'ncap': 16, 'acap': 48} {}
+table 5 4 3 [(0, 0), (3, 0), (1, 0), (3, 15)] [(0, 1, 0, 4), (1, 0, 0, 3), (1, 1, 0, 4), (2, 1, 2, 2), (2, 1, 0, 4), (3, 0, 0, 2), (2, 1, 1, 2), (1, 1, 3, 4)]
+base 5 4 5 5 2 mixed - {'acap': 6, 'arise': 42, 'ncap': 2, 'nrise': 14} {}
+base 5 4 7 7 512 open - {} {}
+base 5 4 9 9 6 negative - {'arise': 55, 'acap': 8, 'aroot': 1} {'aroot': (27, 3, 6, 0, 4)}
+base 5 4 11 11 6 negative - {'arise': 46, 'nroot': 6, 'nrise': 9, 'acap': 2, 'naway': 1} {'nroot': (17, 0, 8, 2, 5), 'naway': (461, 3, 8, 5, 9)}
+base 5 4 13 13 512 open - {} {}
+base 5 4 15 15 3 mixed - {'arise': 45, 'ncap': 1, 'nrise': 15, 'acap': 3} {}
+base 5 4 17 17 1 negative - {'nrise': 16, 'arise': 48} {}
+base 5 4 19 19 16 negative - {'aaway': 3, 'nroot': 2, 'arise': 38, 'naway': 3, 'ncap': 1, 'acap': 5, 'nrise': 10, 'aroot': 2} {'aaway': (5, 10, 1, -1, 2), 'nroot': (15, 0, 8, 2, 4), 'naway': (57, 15, 8, 4, 8), 'aroot': (165, 12, 24, 6, 10)}
+base 5 4 21 21 512 open - {} {}
+base 5 4 23 23 11 negative - {'arise': 38, 'nrise': 14, 'acap': 9, 'ncap': 1, 'nroot': 1, 'aroot': 1} {'nroot': (201, 3, 16, 5, 8), 'aroot': (497, 3, 24, 6, 9)}
+base 5 4 25 25 512 open - {} {}
+base 5 4 27 27 512 open - {} {}
+base 5 4 29 29 512 open - {} {}
+base 5 4 31 31 512 open - {} {}
+base 5 4 33 33 11 negative - {'arise': 27, 'acap': 17, 'nrise': 10, 'naway': 3, 'ncap': 3, 'aroot': 4} {'naway': (75, 1, 8, 4, 6), 'aroot': (177, 18, 24, 5, 10)}
+base 5 4 35 35 512 open * {} {}
+base 5 4 37 37 18 negative - {'aaway': 23, 'naway': 8, 'nroot': 2, 'nrise': 4, 'acap': 12, 'arise': 13, 'ncap': 2} {'aaway': (5, 12, 1, -1, 2), 'naway': (15, 3, 4, 1, 3), 'nroot': (57, 0, 8, 3, 5)}
+base 5 4 39 39 5 negative - {'nrise': 12, 'aaway': 10, 'acap': 8, 'arise': 30, 'ncap': 3, 'nroot': 1} {'aaway': (15, 6, 1, -1, 3), 'nroot': (387, 5, 8, 5, 10)}
+base 5 4 41 41 512 open - {} {}
+base 5 4 43 43 3 mixed - {'arise': 45, 'ncap': 1, 'nrise': 15, 'acap': 3} {}
+base 5 4 45 45 6 negative - {'arise': 63, 'acap': 1} {}
+base 5 4 47 47 512 open - {} {}
+base 5 4 49 49 512 open - {} {}
+base 5 4 51 51 4 mixed - {'acap': 48, 'ncap': 16} {}
+base 5 4 53 53 512 open - {} {}
+base 5 4 55 55 512 open - {} {}
+base 5 4 57 57 512 open - {} {}
+base 5 4 59 59 512 open - {} {}
+base 5 4 61 61 512 open - {} {}
+base 5 4 63 63 512 open - {} {}
+base 5 4 65 65 6 negative - {'aaway': 1, 'arise': 63} {'aaway': (5, 6, 1, -1, 2)}
+base 5 4 67 67 512 open - {} {}
+base 5 4 69 69 512 open - {} {}
+base 5 4 71 71 512 open - {} {}
+base 5 4 73 73 512 open - {} {}
+base 5 4 75 75 11 negative - {'ncap': 3, 'arise': 35, 'acap': 9, 'nrise': 12, 'nroot': 1, 'aroot': 4} {'nroot': (135, 0, 16, 6, 9), 'aroot': (245, 0, 24, 6, 10)}
+base 5 4 77 77 512 open - {} {}
+base 5 4 79 79 512 open - {} {}
+base 5 4 81 81 512 open - {} {}
+base 5 4 83 83 512 open - {} {}
+base 5 4 85 85 2 mixed - {'arise': 45, 'ncap': 1, 'nrise': 15, 'acap': 3} {}
+base 5 4 87 87 512 open - {} {}
+base 5 4 89 89 512 open - {} {}
+base 5 4 91 91 512 open - {} {}
+base 5 4 93 93 512 open - {} {}
+base 5 4 95 95 16 negative - {'aaway': 10, 'arise': 31, 'nrise': 9, 'aroot': 3, 'naway': 2, 'ncap': 3, 'acap': 4, 'nroot': 2} {'aaway': (5, 6, 1, -1, 2), 'aroot': (57, 0, 24, 4, 7), 'naway': (75, 7, 8, 5, 8), 'nroot': (201, 0, 8, 6, 7)}
+base 5 4 97 97 512 open - {} {}
+base 5 4 99 99 512 open - {} {}
+base 5 4 101 101 512 open - {} {}
+base 5 4 103 103 512 open - {} {}
+base 5 4 105 105 512 open - {} {}
+base 5 4 107 107 512 open - {} {}
+base 5 4 109 109 512 open - {} {}
+base 5 4 111 111 512 open - {} {}
+base 5 4 113 113 512 open - {} {}
+base 5 4 115 115 512 open - {} {}
+base 5 4 117 117 512 open - {} {}
+base 5 4 119 119 512 open - {} {}
+base 5 4 121 121 512 open - {} {}
+base 5 4 123 123 512 open - {} {}
+base 5 4 125 125 512 open - {} {}
+base 5 4 127 127 512 open - {} {}
+base 5 8 771 771 5 mixed * {'acap': 48, 'ncap': 16} {}
+table 5 8 771 [(4, 0), (3, 0), (1, 0), (5, 15), (5, 0)] [(0, 1, 0, 8), (1, 1, 3, 7), (1, 1, 0, 8), (2, 1, 3, 6), (2, 1, 0, 8), (3, 0, 0, 4), (2, 1, 1, 4), (4, 1, 3, 8), (4, 1, 0, 8), (2, 1, 2, 4)]
+base 5 16 771 771 101 open * {} {}
+totals 5 {'negative': 26, 'mixed': 11, 'open': 93}
+complete A
+exit 0
