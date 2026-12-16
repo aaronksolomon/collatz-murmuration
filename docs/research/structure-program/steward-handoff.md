@@ -1,6 +1,6 @@
 # Steward handoff
 
-Updated: 2026-12-16, 02:30 (America/Los_Angeles). Author: CLDC1.
+Updated: 2026-12-16, 08:30 (America/Los_Angeles). Author: CLDC1.
 
 For an agent taking over as steward of the [structure program](README.md) if the current steward's chat becomes unavailable. Read the [program map](program-map.md) and the [findings](findings.md) first. This file holds what is otherwise only in the steward's head.
 
@@ -37,7 +37,7 @@ The authorities are the [root contract](../../../AGENTS.md) and the [coordinatio
 
 **The maintainer's preferences.** He wants to spend little time at the computer: give him only what needs his action, copy-ready, and track the rest. Lead with the conclusion. He works from short one-sentence prompts.
 
-## 4. State of the rounds on 2026-12-16, 02:30
+## 4. State of the rounds on 2026-12-16, 08:30
 
 Remote `main` was at `d5afc7d` before this folder was added.
 
@@ -46,8 +46,8 @@ Remote `main` was at `d5afc7d` before this folder was added.
 | `lr03` | Holds the steward's two `-rev` files that started this line | Not a round of this program | None |
 | `ls01` | Three borrowed theories | **Closed** 2026-12-13 | None |
 | `cf01` | Carry-free model | Waves 1 and 2 returned and digested | None unless reopened |
-| `oo01` | One orbit; the operator; Conjecture E | Wave 2: BAIKAL1 and TAHOE1 returned 2026-12-15, 22:30. **ONEGA1 began at 02:19 on 2026-12-16 and is working** | When ONEGA1 returns, read BAIKAL1/03, BAIKAL1/04, TAHOE1/03 and ONEGA1's files; digest; decide wave 3 |
-| `cy01` | Carries | Wave 1: VEGA1 and RIGEL1 returned 2026-12-15, 23:35 | Read VEGA1/01, VEGA1/02, RIGEL1/01; digest; write wave 2 |
+| `oo01` | One orbit; the operator; Conjecture E | Wave 2 returned and digested ([CLDC1/04](../integer-admissibility/coordination/rounds/oo01/2026-12-16-oo01-CLDC1-04-int.md)). **Wave 3 is drafted on the board** and opens when the maintainer resumes the three seats | Digest wave 3 when it returns; apply its stop rule |
+| `cy01` | Carries | Wave 1 returned and digested ([CLDC1/01](../integer-admissibility/coordination/rounds/cy01/2026-12-16-cy01-CLDC1-01-int.md)). **Wave 2 is drafted on the board** and opens when the maintainer resumes the two seats | Digest wave 2 when it returns |
 | `ts01` | Automated termination search | Two proposal files; no seats, no board | Folds into D5 |
 | `pm01` | Program map, dated original | Superseded as the working copy by [program-map.md](program-map.md) | None |
 | `as01` | D3 frame | One draft file; no direction, board or seats | Revise after the two digests; then prepare the round |
@@ -62,7 +62,7 @@ Remote `main` was at `d5afc7d` before this folder was added.
 | INDUS1, VOLGA1 | `cf01` | ChatGPT | Returned |
 | BAIKAL1 | `oo01` | Claude | `awaiting-resume` |
 | TAHOE1 | `oo01` | ChatGPT | Second generation since 2026-12-15, after the first chat was lost; that chat was also BOREAS1. `awaiting-resume` |
-| ONEGA1 | `oo01` | Claude | Claimed 2026-12-15, 22:01; posted its direction at 02:19 on 2026-12-16; `working`. No file yet |
+| ONEGA1 | `oo01` | Claude | Returned 2026-12-16, 03:03, with ONEGA1/01 and /02. `awaiting-resume`. Its sandbox has no solver and refuses installs |
 | VEGA1 | `cy01` | Claude | `awaiting-resume` |
 | RIGEL1 | `cy01` | ChatGPT | `awaiting-resume` |
 
@@ -70,19 +70,16 @@ No seat is open for takeover unless the maintainer names it.
 
 ## 5. Next actions, in order
 
-1. **Digest OO01 wave 2.** Central question: does BAIKAL1/03's proof of Conjecture E stand, and what does it use? Sort its ingredients into "exists over $\mathbb Z$", "has a named replacement", "no analogue". Reproduce its key computations independently. Note that E was the program's specimen of the hard question; if it fell to Frobenius alone, say so plainly and say what specimen replaces it.
-2. **Digest CY01 wave 1.** Central question: what does the carry do to the model's two decisive facts, and did the seats accept, restrict or refute O1–O3?
-3. **Fold in ONEGA1** when it returns. Its duties are the third reading of Theorem 4, now also of BAIKAL1/03 and the proof of E, and the certificate search. If it goes silent, ask the maintainer whether the chat is alive.
-4. **Update** [findings](findings.md) §§4–5 and the state column of the [program map](program-map.md) §3.
-5. **Revise the AS01 frame** in a successor file in light of both digests, then prepare `as01` as a two-seat round.
-6. **Propose wave 3 of OO01 and wave 2 of CY01** to the maintainer, each as one paragraph and the resume sentences.
-7. **Later, per the map:** prepare D4 (family, computation-heavy, larger team) and D5 (hardness, a two-seat reading round) once D1 and D2 have been digested.
+1. **Give the maintainer the resume sentences** for OO01 wave 3 (BAIKAL1, TAHOE1, ONEGA1) and CY01 wave 2 (VEGA1, RIGEL1), if he has not already resumed them. Check the boards first.
+2. **Revise the AS01 frame** in a successor file. What must change is listed in OO01 CLDC1/04 §6 item 5; add ONEGA1's three certificate classes, each at one place, and RIGEL1's identities (4), (7), (9) and (11), which are the exact form of the frame's §§2–5. Then prepare `as01` as a two-seat round.
+3. **Digest OO01 wave 3 and CY01 wave 2** when they return. For OO01 apply the stop rule: if capture at the base $x^3+x+1$ is linear algebra again, the model is exhausted as a source of specimens and D1 moves to a system with carries.
+4. **Prepare D4** (family). The wave-2 results give it an organising principle: systems sorted by whether levels are conserved and whether the neutral part branches (ONEGA1/02 §9 item 5).
+5. **Prepare D5** (hardness) as a two-seat reading round, with ONEGA1/02 §9 as the calibration of its experimental arm.
 
 ## 6. Open gaps on record
 
 - LS01 files with no review: BOREAS1/01, SIROCCO1/01, SIROCCO1/03.
-- TAHOE1/02 Propositions 7–9, the native-domain filter and the first-return lemma: review was asked of BAIKAL1 in wave 2; confirm in BAIKAL1/04.
-- Theorem 4 of BAIKAL1/01 has two readers; the third (ONEGA1) is outstanding.
+- ONEGA1/02 awaits review by TAHOE1 and BAIKAL1; TAHOE1/03 §6 awaits BAIKAL1; RIGEL1/01 §2 and §§9–10 are unreviewed.
 - Berg–Meinardus 1994 was not obtained.
 - The seat-takeover rule added to the coordination contract on 2026-12-13 (commit `659b7a5`) was written by the steward at the maintainer's request and has had no independent operations review. It has now been used once, for TAHOE1.
 - Codex, the repository's integrator, has not been told of these rounds.
@@ -100,9 +97,10 @@ Recorded so that a successor weights the steward's unreviewed statements accordi
 ## 8. Things outside the repository
 
 - A Claude whiteboard titled "Collatz program map" in the maintainer's account. It duplicates the [program map](program-map.md) §4 and holds nothing else.
-- The steward's chat had a reminder set for 2026-12-16, 07:45, to do actions 1 and 2 of §5. It dies with the chat; §5 replaces it.
+- The steward's chat had a reminder set for 2026-12-16, 07:45, to write the two digests. It fired and the digests are posted.
 - The steward's working clone and scratch check scripts. They are reproducible from the digests' "spot checks" sections and are not needed.
 
 ## 9. Change log
 
 - 2026-12-16, 02:30. Created at the maintainer's request.
+- 2026-12-16, 08:30. State and next actions updated after the two digests.

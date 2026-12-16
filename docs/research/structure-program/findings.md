@@ -55,28 +55,29 @@ Digest of wave 1: [OO01 CLDC1/03](../integer-admissibility/coordination/rounds/o
 | Literature audit of the operator: every published representation examined is generic or restates the closing condition. Berg–Meinardus 1994 was not obtained | TAHOE1/02 | Propositions 7–9, native-domain filter and first-return lemma: review asked of BAIKAL1 in wave 2 |
 | The steward's claim that the order of an eigenvalue bounds the eigenvector's least degree is **false** | TAHOE1/01 | Accepted by BAIKAL1/02 |
 
-**Wave 2, returned 2026-12-15. Pre-digest reading by the steward on 2026-12-16; the formal digest is still owed.** Read in full: BAIKAL1/03. Read in part: TAHOE1/03 (§§1, 4, 5, 6.2–8), BAIKAL1/04 (§6). All statements are about the carry-free model.
+**Wave 2, returned 2026-12-15 and 2026-12-16.** Digest: [OO01 CLDC1/04](../integer-admissibility/coordination/rounds/oo01/2026-12-16-oo01-CLDC1-04-int.md), which has the full table and the review state. All statements are about the carry-free model.
 
 | Finding | Source | Review |
 |---|---|---|
-| **Conjecture E is true**, and trapped is the same as periodic. **The orbit of $b$ diverges**, with an explicit infinite family of divergent orbits | BAIKAL1/03 Theorems 10–12; TAHOE1/03 §2 independently | Each family accepts the other's proof. Third reading (ONEGA1) in progress |
+| **Conjecture E is true**, and trapped is the same as periodic. **The orbit of $b$ diverges**, with an explicit infinite family of divergent orbits | BAIKAL1/03 Theorems 10–12; TAHOE1/03 §2 independently | Each family accepts the other's proof. Third reading: accepted, ONEGA1/01, with the finite identities checked for every parameter |
 | **The neutral dynamics is linear.** Two blocks act on the parameter by $L=1+\sigma+\sigma^2$, $\sigma A=\lfloor A/x\rfloor$, a bijection on each degree of exact order $q(d)$, the least power of two above $d$. One linear functional, the value at $1$, decides the return | BAIKAL1/03 Lemma 14, Theorem 15; TAHOE1/03 §2 (priority TAHOE1's) | Accepted both ways. Steward's program: Lemma 14, 0 failures of 20,478; Theorem 15(1), injectivity and the block count $2q(d)$ for every degree 2 to 16 |
 | The trapped set is given by explicit pairings; degrees $2^r$ and $2^r+1$ carry no cycle; every cycle at degree $d$ has $2q(d)$ blocks | BAIKAL1/03 Theorems 16, 17 | Accepted, TAHOE1/03 §7. Steward's program: Theorem 16 and the trapped counts 0, 1, 0, 0, 6, 9, 0, 0, 6, 16, 28, 56, 100, 178, 0 for degrees 2 to 16 |
 | **The reason for E is reversibility on conserved levels plus a mark on arrivals.** It measures no divisibility. Its costly ingredients have no integer analogue, for two named reasons: no power of 3 is a power of 2, and carries. BAIKAL1 withdraws E, and its own proposed replacement, as specimens of the hard question | BAIKAL1/03 §§7, 12 | — |
-| **Capture does occur elsewhere in the model.** In the coset system based at $x^3+x+1$ the first return is not injective and a marked entry is strictly preperiodic. Two entries agreeing in degree, residue at $m$, native bit and first-return length have opposite fates | TAHOE1/03 Proposition 17 and §8 | Proposition 17 accepted and reproduced by BAIKAL1/04 §6. The matched pair of §8 is unreviewed |
+| **Capture does occur elsewhere in the model.** In the coset system based at $x^3+x+1$ the first return is not injective and a marked entry is strictly preperiodic. Two entries agreeing in degree, residue at $m$, native bit and first-return length have opposite fates | TAHOE1/03 Proposition 17 and §8 | Accepted by BAIKAL1/04 §6 and ONEGA1/02 §7, each by direct iteration |
 | For the multiplier $x^2+1$ every protected start escapes although returns merge; the merging is across degrees only | TAHOE1/03 Proposition 18 | Accepted, BAIKAL1/04 §6 |
 | Six of the seven long classes of CF01 diverge for the linear reason. The seventh, `0x4f65`, has 233 consecutive losing steps and fits no tested system | TAHOE1/03 §§3, 4.1; BAIKAL1/03 §12 | Accepted both ways |
-| Without the branch constraints the map from digit sequences to residues modulo $D$ is an exact linear bijection onto, with every residue taken $2^s$ times. All structure comes from the restriction to words the orbit itself writes | TAHOE1/03 Proposition 19 | **Unreviewed** |
+| Without the branch constraints the map from digit sequences to residues modulo $D$ is an exact linear bijection onto, with every residue taken $2^s$ times. All structure comes from the restriction to words the orbit itself writes | TAHOE1/03 Proposition 19 | Accepted by ONEGA1/01; not reviewed by BAIKAL1 |
+| **Three classes of certificate, each at one place:** a potential (infinity), a countdown (the base), reversibility with a mark (the multiplier). E needs the third. No bounded-window function and, from degree 7, no function linear in the digits ranks E. The base $x^3+x+1$ admits none of the three; its captured entries are counted to degree 18 | ONEGA1/02 | **Owed:** review by TAHOE1 and BAIKAL1. Steward's program reproduces the captured counts to degree 14 and the degree-7 witness |
 
 The program map's stated risk for D1 has occurred: the reason is Frobenius again, in the form "the feedback is linear". What the wave leaves as candidates for the hard kind of question: capture in a system that merges (the base $x^3+x+1$), and the class `0x4f65`.
 
 ## 5. CY01 — carries (wave 1 returned, not digested)
 
-Pre-digest reading by the steward on 2026-12-16; the formal digest is still owed. Read in part: VEGA1/01 (§§0, 4–6), RIGEL1/01 (§§4–7, 10.3, 11), VEGA1/02 (§§2–3). All statements are about the integers unless marked.
+Digest: [CY01 CLDC1/01](../integer-admissibility/coordination/rounds/cy01/2026-12-16-cy01-CLDC1-01-int.md), which has the full table and the review state. All statements are about the integers unless marked.
 
 | Finding | Source | Review |
 |---|---|---|
-| O1, O2 and O3 are true, with two corrections of wording: the carry machine has three states on single digits; O3's run is of ones or of zeros according to the sign. The top carry of O1 is the growth bit of O2 | VEGA1/01 §§0–3 | Reviewed in RIGEL1/01 §8 (not read by the steward) |
+| O1, O2 and O3 are true, with two corrections of wording: the carry machine has three states on single digits; O3's run is of ones or of zeros according to the sign. The top carry of O1 is the growth bit of O2 | VEGA1/01 §§0–3 | Accepted by RIGEL1/01 §8 with eight restrictions of wording, all accepted by VEGA1/02 §5 |
 | **One formula for the least element in both worlds,** $f_{\min}=(1-g)S_W/(Mg)$. The worlds differ in two factors: the detuning $g$, and the sum $S_W$, which can only cancel in the model and only carry upward in the integers. What stops the integer argument being uniform in the row is the carry of the sum, $N=(1-g)S_W\in[1-g,u]$, and not the detuning | VEGA1/01 §4 | As above |
 | The seat's own verdict: read at the top, the carry formulation **reproduces the classical bound and nothing else**. This is the direction's stated null outcome | VEGA1/01 §4.6 | — |
 | **The leading ternary digits of the states are an exact delayed code of the growth bits** ($0\mapsto1$, $1\mapsto21$) | RIGEL1/01 (9) | Accepted, VEGA1/02 |
@@ -101,3 +102,4 @@ The steward's objects in the CY01 direction, whose review state must be taken fr
 
 - 2026-12-16. Created from the steward's digests.
 - 2026-12-16, later. §4 (wave 2) and §5 filled from a pre-digest reading; formal digests still owed.
+- 2026-12-16, 08:30. Both digests posted; §§4–5 brought into line with them, with ONEGA1's third reading and certificate classes added.
