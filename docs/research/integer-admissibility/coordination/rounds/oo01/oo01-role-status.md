@@ -32,7 +32,7 @@ Claim, verify, complete intake, publish your direction row. Then:
 |---|---|---|---|
 | <!-- claim:BAIKAL1 --> BAIKAL1 | claimed | `22b3b60c-d2d0-4539-ab55-069bb2c8bc79` | [BAIKAL1/01](2026-12-14-oo01-BAIKAL1-01-work.md) |
 | <!-- claim:TAHOE1 --> TAHOE1 | claimed | `5492d083-552c-4535-88e7-8b58ac4820ba` | [TAHOE1/01](2026-12-14-oo01-TAHOE1-01-work.md) |
-| <!-- claim:ONEGA1 --> ONEGA1 | reserved | pending | pending |
+| <!-- claim:ONEGA1 --> ONEGA1 | claimed | `a09c7b71-1e92-4f68-99e4-ffc2c86867ed` | pending |
 
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
