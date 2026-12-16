@@ -1,0 +1,14 @@
+d=2: weights checked on 3 transitions, least decrease 1: ok
+d=3: weights checked on 3 transitions, least decrease 1: ok
+d=4: weights checked on 8 transitions, least decrease 1: ok
+d=5: weights checked on 14 transitions, least decrease 1: ok
+d=6: weights checked on 26 transitions, least decrease 1: ok
+d=7: witness of 8 transitions, total multiplicity 8: feature differences sum to zero: ok
+d=8: witness of 17 transitions, total multiplicity 4996: feature differences sum to zero: ok
+d=9: witness of 19 transitions, total multiplicity 218568: feature differences sum to zero: ok
+d=10: witness of 32 transitions, total multiplicity 28352128: feature differences sum to zero: ok
+d=11: witness of 35 transitions, total multiplicity 6230030612: feature differences sum to zero: ok
+d=12: witness of 38 transitions, total multiplicity 139566488068: feature differences sum to zero: ok
+d=13: witness of 41 transitions, total multiplicity 54160817190192: feature differences sum to zero: ok
+d=14: witness of 44 transitions, total multiplicity 210828994146596: feature differences sum to zero: ok
+ALL OK

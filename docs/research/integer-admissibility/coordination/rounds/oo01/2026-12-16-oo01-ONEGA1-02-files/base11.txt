@@ -1,0 +1,24 @@
+(1) Proposition 17: all identities hold, by the table and by direct iteration of H; non-loop arrivals: [((1, 0), (0, 1, 1)), ((6, 0), (0, 1, 1))]
+    R(121) = 91, odd
+    R(93) = 100, even
+(2) section 8: the matched pair 121, 93 is as stated
+(3) degree, entries, captured, captured and native, undecided, distinct cycles reached, longest capture time in blocks
+    2 1 1 1 0 1 9
+    3 2 0 0 0 0 0
+    4 4 0 0 0 0 0
+    5 8 0 0 0 0 0
+    6 16 1 1 0 1 17
+    7 32 0 0 0 0 0
+    8 64 6 2 0 5 33
+    9 128 3 3 0 2 34
+    10 256 4 4 0 3 33
+    11 512 12 6 0 12 60
+    12 1024 22 14 0 19 33
+    13 2048 40 20 0 34 68
+    14 4096 107 57 0 88 64
+    15 8192 205 106 0 179 78
+    16 16384 183 95 0 130 89
+    17 32768 108 59 0 77 104
+    18 65536 119 98 0 73 129
+(4) the entry m: Y*m^4 is eventually periodic under H, preperiod 2, period 32, largest degree met 15; it is H^4 of Y*x^4, that is of f = 37 (remainder 0), degree 5
+ALL OK

@@ -1,0 +1,13 @@
+d=2: 3 transitions: FEASIBLE, margin 0.6667 with |w| <= 1
+d=3: 3 transitions: FEASIBLE, margin 0.6667 with |w| <= 1
+d=4: 8 transitions: FEASIBLE, margin 0.1667 with |w| <= 1
+d=5: 14 transitions: FEASIBLE, margin 0.1 with |w| <= 1
+d=6: 26 transitions: FEASIBLE, margin 0.04167 with |w| <= 1
+d=7: 54 transitions: INFEASIBLE; witness of 8 transitions, total multiplicity 8
+d=8: 133 transitions: INFEASIBLE; witness of 17 transitions, total multiplicity 4996
+d=9: 253 transitions: INFEASIBLE; witness of 19 transitions, total multiplicity 218568
+d=10: 505 transitions: INFEASIBLE; witness of 32 transitions, total multiplicity 28352128
+d=11: 1018 transitions: INFEASIBLE; witness of 35 transitions, total multiplicity 6230030612
+d=12: 2032 transitions: INFEASIBLE; witness of 38 transitions, total multiplicity 139566488068
+d=13: 4048 transitions: INFEASIBLE; witness of 41 transitions, total multiplicity 54160817190192
+d=14: 8120 transitions: INFEASIBLE; witness of 44 transitions, total multiplicity 210828994146596

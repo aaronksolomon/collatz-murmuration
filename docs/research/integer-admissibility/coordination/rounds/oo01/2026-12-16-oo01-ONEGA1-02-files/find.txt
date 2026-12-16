@@ -1,0 +1,60 @@
+== xp1: M=3, 1 states
+   P: no lower potential; cycle of negative gain [(0, 1)], gains [-1]
+   P: upper potential phi = [0]: deg A - phi(state) never increases
+   neutral part N (edges on cycles of gain zero): 1 edges; the other edges: [(0, 1)]
+   N: spectral radius 1.000000 per block; states with two neutral digits inside one component: []
+   V: single cycle [(0, 0)]: periodic point c = rho/D with rho=0, D=1, the polynomial 0
+   RM: k=1: fails C5 (mark): class 0 on word 0 arrives at the root with residue 0
+   RM: k=2: fails C5 (mark): class 0 on word 00 arrives at the root with residue 0
+   RM: k=3: fails C5 (mark): class 0 on word 000 arrives at the root with residue 0
+   RM: k=4: fails C5 (mark): class 0 on word 0000 arrives at the root with residue 0
+== x2p1: M=5, 2 states
+   P: lower potential phi = [0, -1]: deg A - phi(state) never decreases
+   P: no upper potential; cycle of positive gain [(1, 0)], gains [1]
+   neutral part N (edges on cycles of gain zero): 2 edges; the other edges: [(0, 0), (1, 0)]
+   N: spectral radius 1.000000 per block; states with two neutral digits inside one component: []
+   V: single cycle [(0, 1), (1, 1)]: periodic point c = rho/D with rho=3, D=1, the polynomial 3
+   RM: k=1: fails C1 (one affine map): word 1: from state 0 the map is c=0, E=0; from state 1 it is c=3, E=1
+   RM: k=2: certificate found; section [0], 1 classes, E=1
+== m35: M=7, 6 states
+   P: lower potential phi = [-1, 0, -1, 0, -1, -2]: deg A - phi(state) never decreases
+   P: no upper potential; cycle of positive gain [(0, 0)], gains [1]
+   neutral part N (edges on cycles of gain zero): 11 edges; the other edges: [(0, 0)]
+   N: spectral radius 1.732051 per block; states with two neutral digits inside one component: [1, 2, 3, 4, 5]
+   V: not applicable, N branches; two neutral cycles through one state exist
+   RM: k=1: fails C1 (one affine map): word 0: from state 1 the map is c=0, E=0; from state 5 it is c=1, E=1
+   RM: k=2: certificate found; section [0, 2, 4], 2 classes, E=1
+== m7: M=7, 4 states
+   P: lower potential phi = [-1, -2, -1, 0]: deg A - phi(state) never decreases
+   P: no upper potential; cycle of positive gain [(0, 0)], gains [1]
+   neutral part N (edges on cycles of gain zero): 7 edges; the other edges: [(0, 0)]
+   N: spectral radius 1.732051 per block; states with two neutral digits inside one component: [1, 2, 3]
+   V: not applicable, N branches; two neutral cycles through one state exist
+   RM: k=1: fails C1 (one affine map): word 0: from state 1 the map is c=1, E=1; from state 3 it is c=0, E=0
+   RM: k=2: certificate found; section [0, 2], 2 classes, E=1
+== m107: M=7, 5 states
+   P: lower potential phi = [-1, 0, -1, 0, -1]: deg A - phi(state) never decreases
+   P: no upper potential; cycle of positive gain [(0, 0)], gains [1]
+   neutral part N (edges on cycles of gain zero): 9 edges; the other edges: [(0, 0)]
+   N: spectral radius 1.732051 per block; states with two neutral digits inside one component: [1, 2, 3, 4]
+   V: not applicable, N branches; two neutral cycles through one state exist
+   RM: k=1: fails C1 (one affine map): word 1: from state 0 the map is c=3, E=1; from state 4 it is c=2, E=1
+   RM: k=2: certificate found; section [0, 2, 4], 2 classes, E=1
+== m403: M=7, 5 states
+   P: lower potential phi = [0, -1, 0, -1, -1]: deg A - phi(state) never decreases
+   P: no upper potential; cycle of positive gain [(0, 0)], gains [1]
+   neutral part N (edges on cycles of gain zero): 9 edges; the other edges: [(0, 0)]
+   N: spectral radius 1.732051 per block; states with two neutral digits inside one component: [1, 2, 3, 4]
+   V: not applicable, N branches; two neutral cycles through one state exist
+   RM: k=1: fails C1 (one affine map): word 1: from state 0 the map is c=0, E=0; from state 4 it is c=2, E=1
+   RM: k=2: certificate found; section [0, 2], 2 classes, E=1
+== m11: M=7, 8 states
+   P: no lower potential; cycle of negative gain [(2, 1), (4, 1), (6, 0), (0, 1), (1, 1)], gains [-1, -1, 1, -1, 1]
+   P: no upper potential; cycle of positive gain [(0, 0)], gains [1]
+   no potential of either kind; the neutral part is taken to be every edge but the root loop
+   N: spectral radius 1.882326 per block; states with two neutral digits inside one component: [1, 2, 3, 4, 5, 6, 7]
+   V: not applicable, N branches; two neutral cycles through one state exist
+   RM: k=1: fails C1 (one affine map): word 0: from state 1 the map is c=1, E=1; from state 7 it is c=0, E=0
+   RM: k=2: fails C1 (one affine map): word 11: from state 0 the map is c=2, E=1; from state 7 it is c=0, E=0
+   RM: k=3: fails C1 (one affine map): word 011: from state 2 the map is c=15, E=2; from state 7 it is c=0, E=0
+   RM: k=4: fails C1 (one affine map): word 0111: from state 2 the map is c=13, E=2; from state 7 it is c=2, E=1
