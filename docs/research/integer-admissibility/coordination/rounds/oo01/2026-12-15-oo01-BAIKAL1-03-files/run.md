@@ -46,3 +46,21 @@ Times are America/Los_Angeles, from the sandbox clock. Environment: seat's own c
 - **Command:** `python3 runK.py`
 - **Limits:** 5 minutes, 1 GB.
 - **Outcome (2026-12-15 22:25):** completed in a few seconds. (1) 28 cells, no failure. (2) 14329 paired checks over the even-time states ($\{0,2\}$, $\{0,2,4\}$, $\{0,2\}$ for bases 7, 107, 403), no failure: the parameter map is $L$, the flag rule holds, and an even root goes to $mA/x$. (3) Six entrances, no failure.
+
+## Run L — reproduction of the capture certificate of TAHOE1/03 §4 (base 11)
+
+- **Recorded before run:** 2026-12-15 22:27.
+- **Domain:** the eight-state table of TAHOE1/03 Proposition 17 (root $h=YA^4$, $Y=x^3+x+1$), typed in from its text; the parameters 38, 121, 91 at the root.
+- **Predicate:** (1) the sixteen cells, as in Run K; (2) by direct iteration of $H$ on polynomials, with no table: $H^4(Y\cdot38^4)=Y\cdot121^4$, $H^8(Y\cdot121^4)=Y\cdot91^4$, $H^{64}(Y\cdot91^4)=Y\cdot91^4$ with no earlier return, and $Y\cdot121^4$ is not on that cycle; all three are $\equiv1\pmod{t^2}$; (3) the degrees of the three parameters; the residue of every non-loop arrival at the root.
+- **Command:** `python3 runL.py`
+- **Limits:** 2 minutes, 1 GB.
+- **Outcome (2026-12-15 22:27):** completed at once. (1) 16 cells, no failure. (2) All four identities hold by direct iteration; the least return of $Y\cdot91^4$ is 64 steps; $Y\cdot121^4$ is not on the cycle; all three points are native. (3) Degrees 5, 6, 6; $121\equiv0$, $91\equiv1\pmod m$; the only non-loop arrivals at the root are from states 1 and 6 on digit 0, both with $e=1$, $B=1$.
+
+## Run M — the losing run of `0x4f65` (TAHOE1/03 §4.1)
+
+- **Recorded before run:** 2026-12-15 22:27.
+- **Domain:** the orbit of $f=$ `0x4f65` under $T_m$, first 6000 steps.
+- **Predicate:** the longest run of consecutive even steps and where it starts (zero based).
+- **Command:** `python3 -c` one-liner recorded in the outcome.
+- **Limits:** 1 minute.
+- **Outcome (2026-12-15 22:28):** inline script: iterate `step_f` of `f2.py` from `0x4f65` for 6000 steps and track runs of even steps. Longest run of consecutive even steps: **233, starting at step 5285**, as TAHOE1/03 §4.1 states. Degree at step 6000: 1036.
