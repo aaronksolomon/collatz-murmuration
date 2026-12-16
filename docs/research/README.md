@@ -8,6 +8,7 @@ For current work, choose the authority you need and read only its relevant scope
 | Current IA research selection | [Stable direction pointer](integer-admissibility/directions/integer-admissibility-directions.md) |
 | IA workspace/source discovery | [Program navigation](integer-admissibility/navigation/README.md), then the owning workspace |
 | Cross-agent decisions and rounds | [Coordination](integer-admissibility/coordination/README.md) |
+| Exploratory structure program (adopted 2026-12-15): map, findings, steward handoff | [Structure program](structure-program/README.md) |
 | Exact theorem or empirical claim | Search [theory index](theory-result-index.md) or [empirical index](empirical-result-index.md) by ID; follow source |
 | Export/selection rules | [Compact standard](compact-theory-standard.md): direct source use; task/reuse-triggered companions |
 | Statement/promotion rules | [Results standard](results-file-standard.md) |

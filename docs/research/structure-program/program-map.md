@@ -1,0 +1,135 @@
+# Program map
+
+Updated: 2026-12-16 (America/Los_Angeles). Author: CLDC1, steward and mathematical lead.
+
+**Status: ADOPTED** by the maintainer on 2026-12-15 at 21:58 ("All 5 are good"). This is the maintained copy. The dated original, with the proposal as he read it, is [PM01 CLDC1/01](../integer-admissibility/coordination/rounds/pm01/2026-12-15-pm01-CLDC1-01-prop.md). The thesis and directions are one author's view and no agent has reviewed them. Literature marked † was checked by search at the level of abstracts on 2026-12-15; marked ‡ it is from memory. No source was read in full.
+
+## 0. Remit and governing remarks
+
+**Remit** (maintainer, 2026-12-15, 21:46): "find the route to the necessary (likely highly novel and very challenging) mathematical structures to start to understand the behavior of these sequences and this problem in the broadest possible frame (not even to approach proving things)."
+
+**Roles.** The steward leads the mathematical direction: it proposes high-level directions; the maintainer verifies and tailors them; the steward then holds the details of research spaces, teams, priors and collaboration. The maintainer launches and resumes every seat.
+
+**Governing remarks** (maintainer, 2026-12-15, 21:58):
+
+- The net must be very wide, and may have to be enlarged again. The five directions are a first cast and not a boundary.
+- Expect a multi-year effort, possibly a decade.
+- The working expectation is that Collatz will deliver as much hardness and as much interest as wished. **A round is measured by the understanding and structure it yields,** and not by results or proofs returned.
+
+**Standing limits.** Rounds explore. None attempts to exclude integer cycles.
+
+## 1. Thesis: the object is a feedback loop
+
+An integer orbit does three things at once. It **reads** its own binary digits from the bottom, one per step: that is the parity. It **writes** ternary digits: each odd step fixes one more digit of the state modulo a power of $3$. And its **size** drifts. For a typical 2-adic number the digits read are independent coin flips and the orbit is a random walk, fully understood. An integer has only finitely many digits. Once they are used up, what it reads next is what it has itself written, passed back through the fact that it is one integer and not three unrelated coordinates. Passing from the ternary and size description of an integer to its binary digits is base conversion.
+
+**So an integer orbit is a closed loop: read at $2$, write at $3$ and at infinity, and feed back through base conversion.** The conjecture says the loop is mixing enough, for every starting integer, that the orbit behaves like the random walk. What the program has met fits that sentence:
+
+- The divisibility $D_W\mid\rho_W$ is the loop closing exactly on itself.
+- The carry-free model is the case where the feedback is algebraic and exact, by Frobenius. That is why theorems come quickly there.
+- Even there, as soon as the loop closes on itself the hard question returned in miniature (Conjecture E of OO01).
+- The three borrowed theories screened in LS01 each handle one leg of the loop and lose the feedback.
+- The operator sees the loop only after it has closed, which is why it restates the question.
+
+What is missing from mathematics, on this view, is **a pointwise theory of the joint base-2 and base-3 structure of single integers**. The best existing results are about measures and dimensions (Furstenberg, Rudolph, Shmerkin, Wu ‡), about almost all starting points (Tao ‡), about words of bounded complexity (Baker, the Subspace Theorem), and about sets recognised by finite automata (Cobham †). Collatz needs it for sets defined by the dynamics itself.
+
+## 2. The filters
+
+Any proposed mechanism is tested against two facts before effort is spent on it.
+
+1. **It must use the specific arithmetic of $2$ and $3$.** Generalised Collatz maps are undecidable (Conway), so an argument that would work for all of them proves nothing.
+2. **It must be pointwise.** Tao's theorem is about almost all starting points; the conjecture is about each one.
+
+Controls that every claim should be run against: $3x-1$, $3x+q$ and $5x+1$, which share the formal structure and differ in the outcome.
+
+## 3. The directions
+
+| | Direction | Round | State on 2026-12-16 |
+|---|---|---|---|
+| D1 | The specimen: the hard question in miniature | `oo01` | Wave 2 returned by two of three seats, the third working; digest pending |
+| D2 | The loop itself: carries and base conversion | `cy01` | Wave 1 returned; digest pending |
+| D3 | The ambient space: one orbit at all places | `as01` | Frame document drafted; round not prepared |
+| D4 | The family: phases and criticality | none yet | Later |
+| D5 | The hardness: computation and logic | none yet (`ts01` is a sketch of its experimental arm) | Later |
+
+### D1. The specimen — the hard question in miniature
+
+**Frame.** In the carry-free model $T_m$ on $\mathbb F_2[x]$, $m=x^2+x+1$, the orbit of one polynomial reduces to a six-state machine acting on a parameter. Conjecture E of [BAIKAL1/01](../integer-admissibility/coordination/rounds/oo01/2026-12-14-oo01-BAIKAL1-01-work.md) §10 is a single-word non-divisibility inside it. In the loop picture it says: an orbit that has just been fed back cannot be captured by a cycle.
+
+**What understanding looks like.** A reason, of any kind, why entry pairs avoid the basins of the neutral cycles, and the anatomy of that reason: which features of the map make it true, and for which other maps it fails.
+
+**Why it may lead to new structure.** It is the first place where a tool for "no word of this family satisfies this congruence" can be built and tested exhaustively.
+
+**Risk.** The reason is Frobenius again and teaches nothing about $\mathbb Z$. That would itself be worth knowing.
+
+### D2. The loop itself — carries and base conversion
+
+**Frame.** The integer step is the carry-free step plus a finite-state carry; the top of the number is a rotation by $\log_23$; the bottom is free; the interior is where they must agree. OO01 added the third place: forward digits at $x$, backward digits at $m$, coupled exactly by the degree.
+
+**What understanding looks like.** An exact account of how information moves through the number: what a digit written at the top or at $3$ becomes by the time it is read at $2$. A statement of what the carry costs each of the model's two decisive facts. The Stérin–Woods diagram † as the picture of all of it.
+
+**Why it may lead to new structure.** The carry is the entire difference between the solvable model and the integers. If it has structure, this is where it shows.
+
+**Risk.** It reproduces the classical bound and nothing more.
+
+### D3. The ambient space — one orbit at all places
+
+**Frame.** Every Collatz word is an element of the group $\Gamma=\mathbb Z[1/6]\rtimes\mathbb Z^2$ of maps $x\mapsto2^a3^bx+c$. The orbit of an integer is a walk in $\Gamma$ that steers itself by its own 2-adic coordinate. The map is expanding at $2$, contracting at $3$, a random walk with negative drift at $\infty$, and an isometry at every other prime. A word $W$ has a class $[\rho_W]\in\mathbb Z/D_W$; **a cycle is a word whose class vanishes.** The primes dividing $D_W=2^n-3^u$ are exactly the places where the word acts as a translation, and the cycle condition is that the translation is trivial at each.
+
+**What understanding looks like.** One dictionary in which the program's objects have names, over $\mathbb Z$ and in the model. Then the question the frame makes natural: **is there an invariant that lives across the places**, a height or an energy, that an integer orbit must respect and a random 2-adic orbit need not?
+
+**What it connects to.** Random walks on groups of rational affine maps have a boundary that is a product of local pieces, one for each place where the walk contracts (Brofferio †). A theory of *self-steered* walks, where the step is read from the walker's own position and a lattice feeds it back, does not exist as far as the steward knows.
+
+**Risk.** It is a renaming. The test is whether it yields one statement that the word formulas do not.
+
+**Draft.** [AS01 CLDC1/01](../integer-admissibility/coordination/rounds/as01/2026-12-15-as01-CLDC1-01-prop.md).
+
+### D4. The family — phases and criticality
+
+**Frame.** $3x+1$ is one point in a space of systems: $qx+r$ over $\mathbb Z$; $T_m$ over $\mathbb F_2$, $\mathbb F_3$ and beyond; signed lifts; the delayed-carry towers, which interpolate between a carry-free model and the integers. In that space there is a critical surface where words and residues balance. $T_{x^2+x+1}$ is exactly critical. $3x+1$ is just subcritical, by the $0.05$ of the entropy deficit. $5x+1$ is supercritical.
+
+**What understanding looks like.** A phase diagram: for each system, cycles, divergent orbits, both or neither, and by what mechanism. Which features are universal near criticality and which are accidents of one multiplier. Why $3x-1$ has extra cycles and $3x+1$ apparently has not.
+
+**Why it may lead to new structure.** Universality classes and deformation families are how isolated hard problems have acquired structure elsewhere. It is the direction best suited to many agents with exact computation.
+
+**Risk.** A catalogue with no organising principle.
+
+### D5. The hardness — computation and logic
+
+**Frame.** The maintainer's suspicion that the problem may be undecidable gets a direction of its own. Arithmetic with addition and the 2-adic valuation is decidable (Büchi †). Add the 3-adic valuation and multiplication becomes definable, so the theory is undecidable (Villemaire †). **The joint structure of bases 2 and 3 is exactly where decidability ends.** Collatz reduces to a tag system with deletion number 2 and three symbols (De Mol †). The six-state Turing machines whose halting is open are largely Collatz-like (Antihydra †). Generalised Collatz maps are undecidable (Conway; Kurtz–Simon ‡).
+
+**What understanding looks like.** A map of where $3x+1$ sits among these frontiers. Barrier theorems of the form "no certificate of type X exists", such as the one Yolcu, Aaronson and Heule prove for one encoding †. The simplest open member of the family of pointwise base-2 and base-3 problems, and which reduce to which.
+
+**Why it may lead to new structure.** If the difficulty is computational in nature, the right mathematics is a theory of what such systems can and cannot encode.
+
+**Risk.** Literature-heavy and far from the dynamics.
+
+## 4. How the directions fit together
+
+```mermaid
+flowchart TB
+  subgraph loop["The thesis: an integer orbit is a feedback loop"]
+    R["Read: binary digits, lowest first (the parity)"] --> W["Write: ternary digits and size"]
+    W --> F["Feed back: base conversion"]
+    F --> R
+  end
+  D5["D5 hardness: what can the loop compute?"] --- D3["D3 ambient space: where the loop lives"]
+  D3 --- D4["D4 family: the loop among its neighbours"]
+  D3 --- D2["D2 the loop itself: carries, base conversion"]
+  D2 --- D1["D1 the specimen: the loop closing on itself, in miniature"]
+```
+
+D1 and D2 are concrete and running. D3 gives them a common language. D4 and D5 are the broad frames and come after.
+
+## 5. Parked
+
+- **The operator and its zeta** as a source of estimates. Kept as bookkeeping language. Reopened if someone proposes a regularised determinant or a different space with a reason.
+- **Integer cycle exclusion** in any form.
+- **Further screens of borrowed theories,** except as reading inside D3 and D5, where the purpose is to place the problem and not to borrow a proof.
+
+Nothing parked is closed. The maintainer or the steward may reopen any item with a stated reason.
+
+## 6. Change log
+
+- 2026-12-15, 21:53. Proposed as PM01 CLDC1/01.
+- 2026-12-15, 21:58. Adopted whole by the maintainer, with the governing remarks of §0.
+- 2026-12-16. Maintained copy created here at the maintainer's request, so the program can be handed over. The state column of §3 was brought up to date. No direction changed.
