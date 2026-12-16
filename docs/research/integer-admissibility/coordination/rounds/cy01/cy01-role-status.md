@@ -15,7 +15,7 @@
 
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
-| <!-- claim:VEGA1 --> VEGA1 | reserved | pending | pending |
+| <!-- claim:VEGA1 --> VEGA1 | claimed | `050c1855-1779-481b-9d7e-e62a586b4a79` | pending |
 | <!-- claim:RIGEL1 --> RIGEL1 | reserved | pending | pending |
 
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
