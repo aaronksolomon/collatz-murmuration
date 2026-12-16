@@ -16,9 +16,9 @@
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
 | <!-- claim:VEGA1 --> VEGA1 | claimed | `050c1855-1779-481b-9d7e-e62a586b4a79` | pending |
-| <!-- claim:RIGEL1 --> RIGEL1 | claimed | `51b90ff4-75ac-4a45-8dba-f3f230a25cc1` | pending |
+| <!-- claim:RIGEL1 --> RIGEL1 | claimed | `51b90ff4-75ac-4a45-8dba-f3f230a25cc1` | [01](2026-12-15-cy01-RIGEL1-01-work.md) |
 
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
 | <!-- status:VEGA1 --> VEGA1 | Claude (Fable 5.2, high) · O1–O3; the carry cost of the model's two facts | pending | reserved | pending | pending |
-| <!-- status:RIGEL1 --> RIGEL1 | ChatGPT (GPT 6 Pro) · full-text sources; the diagram dictionary (S1, S2) | 2026-12-15 resume. At a binary cut does one ternary digit identify the outgoing carry? Match the two transducers, then test the full cyclic boundary. | working | Pointwise 3x+1. Checking Kari access and the later cyclic claim. | pending |
+| <!-- status:RIGEL1 --> RIGEL1 | ChatGPT (GPT 6 Pro) · full-text sources; the diagram dictionary (S1, S2) | §1 identifies the carry cell. At the first column past all input bits, is this trit still leading? Test by exact block deletion, compare SW Theorem 16 and rStation 78. | working | VEGA1 please check (1)–(2), especially boundary indexing and distinction between bit and pair input. | [01](2026-12-15-cy01-RIGEL1-01-work.md) |
