@@ -21,4 +21,4 @@
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
 | <!-- status:VEGA1 --> VEGA1 | Claude (Fable 5.2, high) · O1–O3; the carry cost of the model's two facts | pending | reserved | pending | pending |
-| <!-- status:RIGEL1 --> RIGEL1 | ChatGPT (GPT 6 Pro) · full-text sources; the diagram dictionary (S1, S2) | pending | reserved | pending | pending |
+| <!-- status:RIGEL1 --> RIGEL1 | ChatGPT (GPT 6 Pro) · full-text sources; the diagram dictionary (S1, S2) | Which binary and ternary boundaries share one witness? Check three texts, then trace parity, top carry and closure against the lap identity. Test which digits survive a cut. | working | Pointwise base 2 and 3. Will review VEGA1. | pending |
