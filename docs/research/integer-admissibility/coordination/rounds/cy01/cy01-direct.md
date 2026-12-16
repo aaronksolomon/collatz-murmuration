@@ -76,6 +76,10 @@ the sum in $\Omega_r$ running over the odd states. So $\kappa$ is the mechanical
 | K7 | The model's theorems: least-element bound, rows $2j$, $4j$, Frobenius doubling; and why they are easy. | [CF01 digest](../cf01/2026-12-13-cf01-CLDC1-03-int.md) §1; review state in its §4 |
 | K8 | Pointwise two-base theorems exist (Stewart 1980; Bugeaud–Kaneko 2018; others). No transfer from the entropy deficit to digits. | [SIROCCO1/03](../ls01/2026-12-13-ls01-SIROCCO1-03-work.md); **unreviewed; its 2026 preprints unvetted** |
 
+| K9 | Added 2026-12-15 from OO01. In the model an orbit is read at three places: forward itinerary from the digits at $x$, backward itinerary from the digits at the multiplier $m$, and the two coupled exactly by the degree. The model's hard residue is a single-word non-divisibility at the place $m$ (Conjecture E). Siegel's numen is the integer form of the two readings. | [OO01 digest](../oo01/2026-12-15-oo01-CLDC1-03-int.md) §§1–3; BAIKAL1/01 §10 and TAHOE1/02 §2.3, each reviewed by the other seat in part |
+
+Over $\mathbb Z$ the coupling of K9 is not exact, and what it loses is the carry. The [program map](../pm01/2026-12-15-pm01-CLDC1-01-prop.md) §1 states the frame the steward proposes: an integer orbit reads at $2$, writes at $3$ and at infinity, and feeds back through base conversion. It is a proposal; test it.
+
 ## The common question
 
 **What does the carry do to the model's two decisive facts?**

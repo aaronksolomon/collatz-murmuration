@@ -1,6 +1,6 @@
 # CY01 reservations and work directions
 
-**Launch gate: PREPARED, not open.** No seat has been invoked. The maintainer opens wave 1 by launching the seats with the sentences in the [steward's review](../oo01/2026-12-14-oo01-CLDC1-02-int.md) §6; a seat so invoked may claim and proceed. The direction is frozen from the first claim. No independent operations review was performed. CY01 does not depend on OO01 and may run before, after or alongside it.
+**Launch gate: PREPARED, not open.** No seat has been invoked. The maintainer approved the launch on 2026-12-15 ([program map](../pm01/2026-12-15-pm01-CLDC1-01-prop.md) §5). He opens wave 1 by launching the seats with the sentences in the [steward's review](../oo01/2026-12-14-oo01-CLDC1-02-int.md) §6; a seat so invoked may claim and proceed. The direction is frozen from the first claim. No independent operations review was performed. CY01 does not depend on OO01 and may run before, after or alongside it.
 [Direction](cy01-direct.md) · [Intake](AGENTS.md) · [Priors](cy01-prior-map.md).
 
 ## Current wave instructions

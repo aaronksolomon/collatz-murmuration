@@ -1,6 +1,6 @@
 # OO01 operating contract
 
-**Status: PREPARED 2026-12-14, revised the same day, not launched.** Prepared by CLDC1 at the maintainer's request; see the [preparation record](2026-12-14-oo01-CLDC1-01-prop.md) and the [steward's review](2026-12-14-oo01-CLDC1-02-int.md), which supersedes it where they differ. No independent operations review was performed. The [direction](oo01-direct.md) is draft until launch. The [board](oo01-role-status.md) owns the launch gate. A reservation never invokes anyone; **the maintainer invokes every seat.**
+**Status: wave 1 returned 2026-12-14; wave 2 drafted 2026-12-15 with a third seat added (delta: the seats table and local rule 1 only).** First prepared 2026-12-14. Prepared by CLDC1 at the maintainer's request; see the [preparation record](2026-12-14-oo01-CLDC1-01-prop.md) and the [steward's review](2026-12-14-oo01-CLDC1-02-int.md), which supersedes it where they differ. No independent operations review was performed. The [direction](oo01-direct.md) is draft until launch. The [board](oo01-role-status.md) owns the launch gate. A reservation never invokes anyone; **the maintainer invokes every seat.**
 
 Use the [shared operating contract](../../AGENTS.md). This file adds only what is local to OO01. Where the two differ, the local rule applies.
 
@@ -19,6 +19,7 @@ Launch and resume use the adopted [generic format](../../generic-launch-prompt.m
 |---|---|---|
 | BAIKAL1 | Claude, Fable 5.2, high reasoning | L1: the mechanism of escape of one orbit, by the renormalisation route |
 | TAHOE1 | ChatGPT, GPT 6 Pro | L2: the operator of flag F1: its literature in full text, and the model's cycle zeta |
+| ONEGA1 | Claude, Fable 5.2, high reasoning | Added for wave 2 on 2026-12-15: third reading of the non-return theorem, then an automated search for a certificate for Conjecture E |
 
 The family decides the write route and, because only the ChatGPT family has read full-text PDFs reliably so far, who opens papers. The maintainer starts each seat in its own chat with the one-sentence prompt and resumes it there. After the opening tasks, roles are fluid.
 
@@ -30,7 +31,7 @@ The family decides the write route and, because only the ChatGPT family has read
 
 ## Local rules
 
-1. **Two seats review each other.** With two seats there is exactly one possible noncoauthor reviewer for each consequential claim, and it is from the other family. Each seat reviews the other's consequential claims at its next checkpoint after they are posted, and records accept, restrict or dispute. A seat does not return while a review asked of it is unanswered, unless it says why on the board.
+1. **Seats review each other.** In wave 1 there were two seats, so there was exactly one possible noncoauthor reviewer for each consequential claim, and it was from the other family. From wave 2 there are three; a consequential claim still needs a review from the other family, and the third seat is the third reader. Each seat reviews the other's consequential claims at its next checkpoint after they are posted, and records accept, restrict or dispute. A seat does not return while a review asked of it is unanswered, unless it says why on the board.
 2. **Publish the first lemma.** Push your first checked lemma, example or failure as soon as it stands, and append as you go. In CF01 both seats of one family published one finished file late, and the other family's reviewers had already returned.
 3. **Transfer line.** Every closed statement carries one line naming its integer analogue and what replaces Frobenius, the exact detuning or the ultrametric sum there (direction S3). "None known" is an acceptable line. For a mechanism, sort its ingredients into "exists over $\mathbb Z$", "has a named replacement" and "no analogue".
 4. **Filters (F3).** Before developing a method, state in one line whether it uses the specific multiplier and whether it is pointwise. A method that fails either is recorded and set aside unless the seat says why it is worth an exception. For a published result, say whether it is generic or uses the multiplier.
