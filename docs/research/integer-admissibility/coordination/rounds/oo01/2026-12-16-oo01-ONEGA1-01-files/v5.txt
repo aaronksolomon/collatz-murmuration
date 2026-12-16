@@ -1,0 +1,4 @@
+(1) BAIKAL1/03 section 5: the four first returns at degree 3 are as printed
+(2) BAIKAL1/01 section 5: stationary law (16,11,6,4,2,1)/40, gain 1/5 per block, odd steps 12/5 per block
+(3) TAHOE1/02 section 5.4: the eight-block return is as printed and native; control cycles native: {'row 8, first': False, 'row 8, second': False, 'row 16': True, 'row 32': True, 'row 64': False}
+ALL OK

@@ -1,0 +1,12 @@
+[1] h=t^2 f+1 conjugates T_m to H: 32768 polynomials f of degree <= 14
+[2] Lemma 1: H^n(c + x^n G) = H^n(c) + m^u G with G symbolic: 8192 pairs (c, n)
+[3] Proposition 2: twelve rows hold for every parameter (symbolic remainder A1^4)
+[3b] every polynomial printed in the table of section 2: 48 steps of H, 12 rows
+[3c] direct four steps of H against the table: 98304 pairs, deg A <= 13
+[4] Lemma 3 and invariance of U_2: edge table, and 98292 pairs with 1 <= deg A <= 13
+[4b] phi is determined up to a constant by the eleven neutral edges, and they are consistent
+[5] the map (S, A) -> [S, A] on all A of degree <= 11: coincidences [((1, 1), (2, 0)), ((3, 0), (4, 0))]
+[6] [S,A] = 1 mod t^2 iff A(1) = eps_S: 24576 pairs; preserved on all twelve edges
+[7] Theorem 4: h_b = kappa x^5, H(h_b) = [S_0,x]; least sampled degree over 200000 blocks after the start is 13; loops taken 39678; final deg A = 39679
+[8] every (S_0, A), 0 <= deg A <= 14, returns to S_0: 32767 parameters, longest first return 30 blocks
+FAILURES: 0

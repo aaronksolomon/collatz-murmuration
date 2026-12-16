@@ -1,0 +1,7 @@
+[1] Proposition 10 for k = 1..6; minimality of the degree by exhaustion for k = 1, 2
+[2] Proposition 12: five rows, both second digits, for every parameter; F = L; x^2 F(A) = mA + ta + xb
+[3] Proposition 13: N lowers each positive degree by one (x^j, j < 300); explicit inverse of F from Q mod m
+[4] Proposition 19 for E = 1..7: 2^s sequences pass, every residue occurs 2^s times
+[5] section 6.1: 20440 (path, parameter) cases with r <= 8 and deg A <= 8; the formal endpoint is a polynomial exactly on the 350 legal ones
+[6] section 6.3: D = (x^2j + m^j)^s with a squarefree inner factor prime to m, odd j < 40
+FAILURES: 0

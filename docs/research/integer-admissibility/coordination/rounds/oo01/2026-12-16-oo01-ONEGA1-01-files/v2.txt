@@ -1,0 +1,11 @@
+[1] the twelve inversions of section 1 agree with the transition table
+[2] Lemma 9(1): sources by target state and residue, for every parameter
+[3] Lemma 9(2): the four rows of the twins table, for every parameter
+[4] Theorem 10: the four residue cases at the root, for every parameter; the twins carry the common parameters (2, 4) (3, 4)
+[5] R is injective on odd parameters of degrees 2..16 (65534 parameters); no image is a multiple of m; every Q = 1 mod m is an image, by the stated formula
+[6] Lemma 14: 10 two-block paths, each for every parameter: the parameter becomes L(A) and the state rule holds
+[7] Theorem 15: L has order exactly q(d) on x^d for 1 <= d < 600; L^k = floor(m^k A/x^2k); R(Q) = L^k Q at the first return of the value at 1, 2k blocks: 65534 parameters
+[8] trapped odd parameters by degree 2..16: [0, 1, 0, 0, 6, 9, 0, 0, 6, 16, 28, 56, 100, 178, 0]
+    Theorem 16 agrees with the table at every odd parameter; every trapped one is periodic with 2q(d) blocks; 16384 odd multiples of m, none trapped, longest release 62 blocks
+[9] Theorem 17: the lag identities and the two sums hold for q = 4, ..., 1024
+FAILURES: 0
