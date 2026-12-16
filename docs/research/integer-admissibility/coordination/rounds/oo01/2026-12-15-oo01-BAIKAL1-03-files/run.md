@@ -28,3 +28,21 @@ Times are America/Los_Angeles, from the sandbox clock. Environment: seat's own c
 - **Command:** `./rd inj 28`
 - **Limits:** 10 minutes, 2 GB.
 - **Outcome (2026-12-15 22:11):** completed in under 1 minute; table in `i_inj.txt`. **No collision at any degree $2\le d\le28$**: $R$ is injective there. The degree is preserved in every case. The image contains no multiple of $m$, contains all $2^{d-2}$ parameters $\equiv1\pmod m$, and about half of each of the classes $x$ and $x+1$. About half of the images are even.
+
+## Run J — the linear form of the neutral dynamics
+
+- **Recorded before run:** 2026-12-15 22:22.
+- **Domain:** (1) all pairs $(S,A)$ with $S\in\{S_0,S_2,S_4\}$, $\deg A\le12$, except $(S_0,\text{even})$; (2) all odd parameters of degree 2 to 12; (3) all odd parameters of degree 2 to 20.
+- **Predicate:** with $L(A)=A+\lfloor A/x\rfloor+\lfloor A/x^2\rfloor$: (1) two blocks send $(S,A)$ to $(S'',L(A))$, and $S''=S_0$ exactly when $L(A)(1)+A(1)=\epsilon_S+1$ with $\epsilon=(1,0,0)$ on $S_0,S_2,S_4$; (2) the first return is $R(Q)=L^{k}Q$ with $k$ the least positive integer for which $L^kQ$ and $Q$ have the same value at 1, compared with `h0_c.txt` (parameter and $2k$ blocks); (3) the number of $Q$ of each degree with "$\langle Q,(m^k+1)/t\rangle=0\Rightarrow\langle Q,m^k\rangle=1$ for all $1\le k<q$", $q$ the least power of two above the degree, compared with the trapped counts of Run H.
+- **Command:** `python3 runJ.py`
+- **Limits:** 10 minutes, 1 GB.
+- **Outcome (2026-12-15 22:23):** completed in about 1 minute. (1) 20478 pairs, no failure: two blocks act on the parameter as $L$, and the state rule holds. (2) 4094 first returns, no failure. (3) The criterion gives $0,1,0,0,6,9,0,0,6,16,28,56,100,178,0,0,10,6,46$ for degrees 2 to 20, equal to the trapped counts of Run H in every degree.
+
+## Run K — reproduction of the certificates of TAHOE1/03 §3 (for the review in BAIKAL1/04)
+
+- **Recorded before run:** 2026-12-15 22:25.
+- **Domain:** the three transition tables of TAHOE1/03 Proposition 15 (bases 7, 107, 403), typed in from its text; the six entrances of its Corollary 16.
+- **Predicate:** (1) every cell $(s,e,B,u)$: starting from $c=\beta+aKm^j$, $q$ steps of $H$ have $u$ multiplying steps and end at $\beta_s+Km^{j_s}B^q$, and $j+u=j_s+qe$; (2) pairing two blocks from the even-time states gives the parameter map $L$ and the flag rule, for all parameters of degree at most 10, and an even root goes to $mA/x$ in one block; (3) each entrance: $H^i(t^2f+1)$ equals the stated value, which is $\alpha A^q$ or its square for the stated base and parameter.
+- **Command:** `python3 runK.py`
+- **Limits:** 5 minutes, 1 GB.
+- **Outcome (2026-12-15 22:25):** completed in a few seconds. (1) 28 cells, no failure. (2) 14329 paired checks over the even-time states ($\{0,2\}$, $\{0,2,4\}$, $\{0,2\}$ for bases 7, 107, 403), no failure: the parameter map is $L$, the flag rule holds, and an even root goes to $mA/x$. (3) Six entrances, no failure.
