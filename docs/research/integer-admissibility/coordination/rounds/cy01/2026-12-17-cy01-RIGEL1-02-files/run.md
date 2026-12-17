@@ -178,3 +178,19 @@ budget()
 ### A1 outcome and A2 preregistration
 
 A1 stopped by keyboard interrupt before completing the first adder check. In `add`, the loop failed to advance its index, growing a list until interrupted. No evidence produced and no peak-memory figure recovered. Retry A2 with the exact A1 domain, command, predicates and limits. Replace `while j<v.bit_length()+4:` with `for j in range(v.bit_length()+4):` and append `budget(); print('peak bytes',resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)` at the end of the program. All loops in the planned check now have a finite range, a decreasing polynomial degree, a decreasing numeral or a strictly decreasing inverse ratio at completed groups of steps.
+
+### A2 outcome
+
+Exit 0. All assertions passed. The scan identities were checked algebraically on the visited sources, with actual carry interpretation restricted to written positions. The signed normalization was checked separately from ordinary digit addition. The prefix counters count observations, including different horizons of the same start. The constructive test uses exact integer arithmetic and the same scan, so it is a consistency check, not independent evidence of the semantic identification in (20). The encoded source check considers degree, oddness and validity $A(1)=1$. Its outside counter counts images of even encoded degree above five. Reaching that count is sufficient to leave the six classes. The other images need not lie in those classes.
+
+```text
+adder,valid odd levels,even degree h above five,nonlinear 32767 4095 2047 ([49, 55, 59, 61], [1209602, 10889072, 10926737, 1214327])
+prescriptions 1364
+opposite 8 (3921, 1326, 3920, 8)
+opposite 16 (14028, 4691, 14027, 16)
+opposite 32 (52857, 17565, 52856, 32)
+parents 1467789 Counter({100: 71162, 10: 6710, (100, 'zero'): 1783, 2: 1313, (10, 'zero'): 133, (2, 'zero'): 12})
+best H {10: (4, 16, 14, 4, 1405, 27, 17, 1367, 2033705161, 7133978825), 100: (5, 13, 14, 6, 393, 22, 13, 152, 10965269, 1021792533), 2: (1, 9, 6, 2, 108, 16, 10, 103, 372916, 700596)} best duration {10: (16, 4, 14, 4, 1405, 27, 17, 1367, 2033705161, 7133978825), 100: (17, 4, 14, 4, 2810, 29, 18, 2051, 12470666422, 419955688630), 2: (9, 1, 6, 2, 108, 16, 10, 103, 372916, 700596)}
+cache CacheInfo(hits=2024913, misses=52177, maxsize=120000, currsize=52177) elapsed 10.99
+peak bytes 25493504
+```
