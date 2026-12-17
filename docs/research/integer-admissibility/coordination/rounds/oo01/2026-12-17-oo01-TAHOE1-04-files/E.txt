@@ -1,0 +1,12 @@
+RLIMIT_AS unsupported current limit exceeds maximum limit
+W {(233, 2): (2, 221, 4, 132), (233, 3): (4, 132, 4, 231), (233, 4): (4, 231, 0, 173), (139, 0): (0, 139, 2, 236), (175, 0): (0, 175, 2, 211), (161, 0): (0, 161, 0, 217), (161, 1): (0, 217, 0, 131), (161, 3): (2, 226, 0, 171)}
+W state, count and columns 0 [4, 4, 1, 2, 1, 3, 1, 2, 4]
+W state, count and columns 2 [2, 2, 2, 1, 1, 1, 1, 1, 1]
+W state, count and columns 4 [2, 2, 1, 1, 0, 0, 2, 1, 1]
+4096 odd inputs, max blocks and captured entries by degree 98 [(2, 1), (6, 1), (8, 6), (9, 3), (10, 4), (11, 12), (12, 22)]
+target, sources with block lengths 91 [(91, 16), (121, 2)]
+target, sources with block lengths 1243 [(1243, 32), (1657, 2), (1663, 18), (1927, 14), (2047, 22), (2495, 17), (2891, 13), (3071, 21)]
+4096 targets: fibre size histogram [(0, 3072), (1, 313), (2, 298), (3, 221), (4, 109), (5, 57), (6, 14), (7, 10), (8, 2)]
+matched pairs by degree [(6, 1), (8, 1), (10, 2), (12, 4), (14, 8), (16, 16), (18, 32), (20, 64)]
+maxrss 18464768
+exit 0
