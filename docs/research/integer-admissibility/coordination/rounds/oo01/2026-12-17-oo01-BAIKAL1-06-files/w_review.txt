@@ -1,0 +1,14 @@
+1. 14336 cases; two blocks differ from L(A) in these classes (state, a, b, first block is loop, second block is loop): count
+    ('MISMATCH', 0, 0) 1
+    ('MISMATCH', 0, 2) 512
+    (0, 0, 0, True, True) 511
+    (1, 0, 1, False, True) 512
+   example (1, x): (0, 6) (0, 9) L(x) = 3
+   base kappa*m: states 6 root loop cell (0, 1, 0, 4)
+2. item 1 (base kappa*m): 16382 odd roots of degree 2..14; disagreements 0
+3. item 3 (Y A^8): disagreements 0
+4. degrees 6..14: trapped at kappa*m [6, 9, 0, 0, 6, 16, 28, 56, 100] ; no exit at Y A^4 [8, 17, 22, 10, 40, 77, 182, 284, 651] ; captured at Y A^8 [14, 30, 39, 78, 131, 277, 603, 1126, 2266]
+   equal to the printed rows: True True True
+5. Proposition C: 2000 random parameters of degree 2..120, failures 0
+   all 1024 parameters of degree <= 9 in V_9: failures 0; distinct sequences 1024; nu unitriangular True
+total 1 s
