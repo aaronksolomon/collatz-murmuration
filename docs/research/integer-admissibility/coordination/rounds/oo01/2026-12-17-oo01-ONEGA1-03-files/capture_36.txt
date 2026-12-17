@@ -1,0 +1,2 @@
+# d entries captured native_captured  by_drops[0..7+]  by_capture_level_gap[0..7+]  released_after_drop  max_drops  paired_steps
+36 17179869184 339418 178795  274909 34861 4061 558 0 19965 4239 825  274909 34861 4061 558 0 19965 4239 825  3221229250 15 63476643969

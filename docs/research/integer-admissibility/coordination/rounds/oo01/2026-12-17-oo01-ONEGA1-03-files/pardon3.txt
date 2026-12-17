@@ -1,0 +1,15 @@
+d | odd roots | no kill time (trapped at kappa*m*A^4) | none after an odd parameter (no exit at Y*A^4) | none after digits 1,0 (captured at Y*A^8)
+2 | 2 | 0 | 1 | 1
+3 | 4 | 1 | 1 | 3
+4 | 8 | 0 | 3 | 4
+5 | 16 | 0 | 2 | 9
+6 | 32 | 6 | 8 | 14
+7 | 64 | 9 | 17 | 30
+8 | 128 | 0 | 22 | 39
+9 | 256 | 0 | 10 | 78
+10 | 512 | 6 | 40 | 131
+11 | 1024 | 16 | 77 | 277
+12 | 2048 | 28 | 182 | 603
+13 | 4096 | 56 | 284 | 1126
+14 | 8192 | 100 | 651 | 2266
+ALL OK

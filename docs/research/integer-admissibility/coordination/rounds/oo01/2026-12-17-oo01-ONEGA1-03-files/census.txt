@@ -1,0 +1,207 @@
+K(mask) j0 | states | type | drops | section | F on section | flag merges | captured entries, degree 2..12 | same table as
+1 0 | 1 | levels with losing edges | [((0, 1), -1)] | [0] | True | False | [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] |
+1 1 | 4 | levels conserved off the loop | [] | [0, 2] | True | False | [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] |
+1 2 | 3 | levels with losing edges | [((2, 1), -1)] | [0, 2] | True | False | [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] |
+1 3 | 5 | levels conserved off the loop | [] | [0, 2, 4] | True | True | [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] |
+3 0 | 2 | gains off the loop |  |  |  |  | [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] |
+3 1 | 3 | gains off the loop |  |  |  |  | [0, 0, 0, '0+1?', 0, 0, '0+1?', 0, '0+1?', 0, '0+1?'] |
+3 2 | 3 | gains off the loop |  |  |  |  | [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] |
+3 3 | 2 | gains off the loop |  |  |  |  | [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] |
+5 0 | 3 | gains off the loop |  |  |  |  | [0, 1, 1, 0, 0, 1, '1+1?', 1, 1, 0, '2+1?'] |
+5 1 | 4 | gains off the loop |  |  |  |  | [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] |
+5 2 | 3 | gains off the loop |  |  |  |  | [0, 0, 0, 0, 0, 0, 0, 0, '0+1?', 0, 0] |
+5 3 | 4 | gains off the loop |  |  |  |  | [0, 0, 0, 0, '0+1?', 0, '0+1?', 0, '0+1?', 0, '0+2?'] |
+11 0 | 8 | levels with losing edges | [((6, 0), -1)] | [0, 2, 5] | True | True | [1, 0, 0, 0, 1, 0, 6, 3, 4, 12, 22] |
+11 1 | 4 | levels with losing edges | [((2, 1), -1), ((3, 0), -1)] | [0, 3] | False | True | [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0] |
+11 2 | 3 | gains off the loop |  |  |  |  | [0, 0, 1, 1, 1, 2, 4, 5, 8, 11, 21] |
+11 3 | closure exceeds 64 states
+13 0 | closure exceeds 64 states
+13 1 | 6 | levels conserved off the loop | [] | [0, 2, 4] | True | True | [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] |
+13 2 | closure exceeds 64 states
+13 3 | 6 | levels with losing edges | [((1, 0), -1)] | [0, 2, 4] | True | False | [1, 0, 2, 1, 3, 5, 11, 22, 33, 49, 90] |
+15 0 | 3 | levels with losing edges | [((2, 1), -1)] | [0] | False | False | [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] |
+15 1 | 3 | levels with losing edges | [((2, 0), -1), ((2, 1), -1)] | [0] | True | False | [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] |
+15 2 | 3 | levels conserved off the loop | [] | [0, 2] | True | False | [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] |
+15 3 | closure exceeds 64 states
+17 0 | 1 | levels with losing edges | [((0, 1), -1)] | [0] | True | False | [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] |
+17 1 | 4 | levels conserved off the loop | [] | [0, 2] | True | False | [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] |
+17 2 | 3 | levels with losing edges | [((2, 0), -1)] | [0, 2] | True | False | [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] |
+17 3 | 5 | levels conserved off the loop | [] | [0, 2, 4] | True | True | [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] |
+19 0 | closure exceeds 64 states
+19 1 | closure exceeds 64 states
+19 2 | closure exceeds 64 states
+19 3 | closure exceeds 64 states
+23 0 | 4 | gains off the loop |  |  |  |  | [0, 0, 0, 0, 0, 0, '0+1?', 0, '1+1?', 1, 0] |
+23 1 | 4 | gains off the loop |  |  |  |  | [1, 0, 0, 0, '0+1?', 2, '2+1?', 1, '0+4?', 1, '2+8?'] |
+23 2 | closure exceeds 64 states
+23 3 | closure exceeds 64 states
+25 0 | closure exceeds 64 states
+25 1 | closure exceeds 64 states
+25 2 | 10 | levels with losing edges | [((3, 1), -1), ((6, 1), -1), ((8, 1), -1), ((9, 0), -1)] | [0, 2, 3, 7, 8] | True | False | [0, 0, 1, 0, 1, 2, 2, 5, 5, 4, 5] |
+25 3 | closure exceeds 64 states
+29 0 | 5 | gains off the loop |  |  |  |  | [0, 0, 1, 0, 0, 0, 1, 1, 1, 0, 0] |
+29 1 | closure exceeds 64 states
+29 2 | closure exceeds 64 states
+29 3 | 5 | gains off the loop |  |  |  |  | [0, 1, 0, 0, 0, 0, 0, 2, 2, 1, 3] |
+31 0 | closure exceeds 64 states
+31 1 | 9 | levels with losing edges | [((1, 0), -1)] | [0, 3, 5, 6] | True | True | [1, 1, 0, 1, 3, 1, 5, 7, 10, 6, 22] |
+31 2 | closure exceeds 64 states
+31 3 | 9 | levels with losing edges | [((3, 0), -1), ((4, 1), -1)] | [0, 2, 3, 6, 7] | True | True | [0, 0, 0, 0, 0, 0, 1, 3, 3, 1, 3] |
+33 0 | closure exceeds 64 states
+33 1 | closure exceeds 64 states
+33 2 | closure exceeds 64 states
+33 3 | closure exceeds 64 states
+37 0 | closure exceeds 64 states
+37 1 | closure exceeds 64 states
+37 2 | 11 | levels with losing edges | [((2, 0), -1), ((2, 1), -1), ((6, 0), -1), ((9, 1), -1), ((10, 1), -1)] | [0, 3, 6] | True | True | [1, 1, 1, 1, 4, 2, 6, 4, 9, 9, 15] |
+37 3 | closure exceeds 64 states
+39 0 | closure exceeds 64 states
+39 1 | closure exceeds 64 states
+39 2 | closure exceeds 64 states
+39 3 | closure exceeds 64 states
+41 0 | closure exceeds 64 states
+41 1 | closure exceeds 64 states
+41 2 | closure exceeds 64 states
+41 3 | closure exceeds 64 states
+43 0 | 7 | gains off the loop |  |  |  |  | [1, 1, 1, 2, 4, 5, 12, 25, '48+1?', '72+2?', '150+7?'] |
+43 1 | 7 | gains off the loop |  |  |  |  | [1, 0, 1, 1, 2, 2, 8, 7, 16, 15, 26] |
+43 2 | closure exceeds 64 states
+43 3 | closure exceeds 64 states
+47 0 | closure exceeds 64 states
+47 1 | closure exceeds 64 states
+47 2 | closure exceeds 64 states
+47 3 | closure exceeds 64 states
+51 0 | 2 | gains off the loop |  |  |  |  | [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] |
+51 1 | 3 | gains off the loop |  |  |  |  | [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] |
+51 2 | 3 | gains off the loop |  |  |  |  | [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] |
+51 3 | 2 | gains off the loop |  |  |  |  | [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] |
+53 0 | closure exceeds 64 states
+53 1 | closure exceeds 64 states
+53 2 | 6 | gains off the loop |  |  |  |  | [1, 0, 0, 0, 0, 0, 2, 0, 1, 2, 9] |
+53 3 | 6 | gains off the loop |  |  |  |  | [1, 0, 1, 0, '1+1?', '0+1?', '2+2?', '3+2?', '8+7?', '11+4?', '30+15?'] |
+55 0 | closure exceeds 64 states
+55 1 | closure exceeds 64 states
+55 2 | 8 | levels with losing edges | [((1, 0), -1), ((2, 0), -1), ((6, 0), -1)] | [0, 2, 4, 7] | True | True | [1, 0, 0, 1, 0, 2, 4, 2, 9, 9, 19] |
+55 3 | closure exceeds 64 states
+57 0 | 6 | gains off the loop |  |  |  |  | [0, 0, 1, 0, 1, 0, 1, 1, 1, 1, 1] |
+57 1 | closure exceeds 64 states
+57 2 | 6 | gains off the loop |  |  |  |  | [1, 1, 0, 1, 2, 1, 3, 4, 6, 10, 9] |
+57 3 | closure exceeds 64 states
+59 0 | closure exceeds 64 states
+59 1 | 5 | gains off the loop |  |  |  |  | [0, 0, 1, 0, 1, 0, 3, 2, 4, 3, 6] |
+59 2 | closure exceeds 64 states
+59 3 | closure exceeds 64 states
+61 0 | closure exceeds 64 states
+61 1 | closure exceeds 64 states
+61 2 | closure exceeds 64 states
+61 3 | 8 | levels with losing edges | [((3, 1), -1), ((5, 0), -1)] | [0, 2, 3, 5, 7] | True | True | [0, 1, 1, 1, 2, 2, 11, 13, 32, 40, 75] |
+67 0 | closure exceeds 64 states
+67 1 | 8 | levels with losing edges | [((2, 0), -1), ((3, 0), -1), ((5, 1), -1), ((6, 0), -1)] | [0, 2, 3] | True | True | [1, 0, 1, 2, 4, 5, 11, 17, 32, 37, 87] |
+67 2 | closure exceeds 64 states
+67 3 | closure exceeds 64 states
+69 0 | 4 | gains off the loop |  |  |  |  | [0, 0, 1, 0, 3, 2, 0, 4, 5, 6, 14] |
+69 1 | closure exceeds 64 states
+69 2 | closure exceeds 64 states
+69 3 | closure exceeds 64 states
+71 0 | closure exceeds 64 states
+71 1 | closure exceeds 64 states
+71 2 | closure exceeds 64 states
+71 3 | closure exceeds 64 states
+73 0 | closure exceeds 64 states
+73 1 | closure exceeds 64 states
+73 2 | closure exceeds 64 states
+73 3 | closure exceeds 64 states
+75 0 | closure exceeds 64 states
+75 1 | 5 | levels with losing edges | [((2, 1), -1), ((3, 0), -1), ((4, 0), -2), ((4, 1), -1)] | [0] | True | False | [1, 1, 0, 1, 1, 3, 5, 9, 8, 7, 16] |
+75 2 | 8 | levels with losing edges | [((4, 1), -1)] | [0, 2, 7] | True | True | [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2] |
+75 3 | 6 | levels conserved off the loop | [] | [0, 2, 5] | True | False | [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] |
+77 0 | closure exceeds 64 states
+77 1 | closure exceeds 64 states
+77 2 | closure exceeds 64 states
+77 3 | closure exceeds 64 states
+81 0 | closure exceeds 64 states
+81 1 | closure exceeds 64 states
+81 2 | closure exceeds 64 states
+81 3 | closure exceeds 64 states
+85 0 | 3 | gains off the loop |  |  |  |  | [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 3] |
+85 1 | 4 | gains off the loop |  |  |  |  | [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] |
+85 2 | 3 | gains off the loop |  |  |  |  | [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] |
+85 3 | 4 | gains off the loop |  |  |  |  | [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] |
+87 0 | closure exceeds 64 states
+87 1 | closure exceeds 64 states
+87 2 | closure exceeds 64 states
+87 3 | closure exceeds 64 states
+89 0 | closure exceeds 64 states
+89 1 | 7 | gains off the loop |  |  |  |  | [1, 1, 0, 1, 1, 0, 3, 2, 4, 8, 13] |
+89 2 | 7 | gains off the loop |  |  |  |  | [1, 0, 0, 0, '0+1?', '1+1?', '0+3?', '2+4?', '7+7?', '8+6?', '22+19?'] |
+89 3 | closure exceeds 64 states
+91 0 | closure exceeds 64 states
+91 1 | closure exceeds 64 states
+91 2 | closure exceeds 64 states
+91 3 | closure exceeds 64 states
+95 0 | closure exceeds 64 states
+95 1 | closure exceeds 64 states
+95 2 | closure exceeds 64 states
+95 3 | closure exceeds 64 states
+97 0 | 7 | levels with losing edges | [((2, 1), -1), ((5, 0), -2), ((6, 0), -1), ((6, 1), -1)] | [0] | True | False | [1, 1, 0, 0, 1, 1, 1, 1, 3, 2, 4] |
+97 1 | closure exceeds 64 states
+97 2 | closure exceeds 64 states
+97 3 | closure exceeds 64 states
+99 0 | closure exceeds 64 states
+99 1 | closure exceeds 64 states
+99 2 | closure exceeds 64 states
+99 3 | closure exceeds 64 states
+103 0 | closure exceeds 64 states
+103 1 | closure exceeds 64 states
+103 2 | closure exceeds 64 states
+103 3 | closure exceeds 64 states
+105 0 | 7 | levels with losing edges | [((3, 0), -1), ((5, 0), -2), ((5, 1), -1)] | [0, 6] | True | True | [1, 1, 0, 1, 3, 3, 4, 1, 5, 2, 6] |
+105 1 | 5 | levels with losing edges | [((2, 0), -1), ((3, 0), -1), ((3, 1), -1), ((4, 0), -2)] | [0, 2] | True | False | [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] |
+105 2 | 8 | levels with losing edges | [((2, 0), -1), ((4, 0), -1)] | [0, 2, 4, 5] | True | True | [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0] |
+105 3 | 6 | levels conserved off the loop | [] | [0] | True | False | [0, 1, 1, 2, 2, 5, 8, 20, 33, 63, 121] |
+109 0 | closure exceeds 64 states
+109 1 | closure exceeds 64 states
+109 2 | closure exceeds 64 states
+109 3 | closure exceeds 64 states
+111 0 | 8 | gains off the loop |  |  |  |  | [1, 1, 1, 1, 2, 2, 9, 12, '20+3?', '36+1?', '81+8?'] |
+111 1 | 8 | gains off the loop |  |  |  |  | [1, 0, 0, 1, 1, 0, 3, 1, 5, 9, 10] |
+111 2 | closure exceeds 64 states
+111 3 | closure exceeds 64 states
+113 0 | closure exceeds 64 states
+113 1 | closure exceeds 64 states
+113 2 | closure exceeds 64 states
+113 3 | closure exceeds 64 states
+115 0 | closure exceeds 64 states
+115 1 | 6 | levels with losing edges | [((2, 0), -1), ((3, 1), -1), ((5, 1), -1)] | [0, 2, 3] | True | True | [1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0] |
+115 2 | closure exceeds 64 states
+115 3 | closure exceeds 64 states
+117 0 | closure exceeds 64 states
+117 1 | closure exceeds 64 states
+117 2 | closure exceeds 64 states
+117 3 | closure exceeds 64 states
+123 0 | closure exceeds 64 states
+123 1 | 7 | gains off the loop |  |  |  |  | [1, 1, 0, 0, 2, 1, 2, 1, 7, 5, 11] |
+123 2 | 7 | gains off the loop |  |  |  |  | [1, 1, 0, 3, 2, 4, 13, 16, '33+1?', 56, '108+1?'] |
+123 3 | closure exceeds 64 states
+125 0 | closure exceeds 64 states
+125 1 | closure exceeds 64 states
+125 2 | closure exceeds 64 states
+125 3 | closure exceeds 64 states
+127 0 | closure exceeds 64 states
+127 1 | closure exceeds 64 states
+127 2 | 14 | levels with losing edges | [((12, 0), -1), ((12, 1), -1)] | [0, 3, 7, 8, 9, 13] | True | True | [0, 0, 0, 0, 0, 0, 0, 3, 2, 6, 5] |
+127 3 | closure exceeds 64 states
+
+tally by (type, F on section, flag merges, some entry captured at degree <= 12):
+   ('gains off the loop', None, None, False) 11
+   ('gains off the loop', None, None, True) 24
+   ('levels conserved off the loop', True, False, False) 4
+   ('levels conserved off the loop', True, False, True) 1
+   ('levels conserved off the loop', True, True, False) 3
+   ('levels with losing edges', False, False, False) 1
+   ('levels with losing edges', False, True, True) 1
+   ('levels with losing edges', True, False, False) 6
+   ('levels with losing edges', True, False, True) 4
+   ('levels with losing edges', True, True, True) 12
+   closure exceeds 64 states 125
+distinct tables: 67

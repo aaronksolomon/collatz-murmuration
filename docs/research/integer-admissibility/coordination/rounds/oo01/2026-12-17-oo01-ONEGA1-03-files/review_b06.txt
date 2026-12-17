@@ -1,0 +1,11 @@
+[Q1] Proposition 20: the closure of Y A^8 has seven states and equals the printed table; the potential (0,-1,0,-1,-1,0,-1) is tight on every edge but the root loop
+[Q2] Proposition 20: two blocks send A to L(A), for every parameter (symbolic), from every state and digit pair whose two blocks avoid the root loop. One case does not avoid it: state 1 on the digits 0,1 goes to the root with an even parameter, and after the loop the parameter is m(1+x) + m^2 D, not L(A).
+[Q3] Proposition 21: the reader table on the states 0, 2, 5 is as printed
+[Q4] Theorem 22: clock and reader against the seven-state table, 8191 odd parameters of degree 1..13; captured odd entries for d = 8..18: [9, 20, 29, 46, 123, 240, 436, 906, 545, 1727, 2324]
+[Q5] finder: lower potential [0, -1, 0, -1, -1, 0, -1] ; upper potential: None ; neutral edges: 13
+     RM: k=1: fails C1 (one affine map): word 1: from state 0 the map is c=0, E=0; from state 6 it is c=3, E=1
+     RM: k=2: fails C4 (classes injective): word 11 sends two classes to one
+     RM: k=3: fails C1 (one affine map): word 111: from state 0 the map is c=2, E=1; from state 6 it is c=13, E=2
+     RM: k=4: fails C4 (classes injective): word 1111 sends two classes to one
+     certificate: None
+FAILURES: 0
