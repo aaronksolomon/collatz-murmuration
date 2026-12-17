@@ -174,3 +174,7 @@ def budget():
     assert resource.getrusage(resource.RUSAGE_SELF).ru_maxrss < 2**30
 budget()
 ```
+
+### A1 outcome and A2 preregistration
+
+A1 stopped by keyboard interrupt before completing the first adder check. In `add`, the loop failed to advance its index, growing a list until interrupted. No evidence produced and no peak-memory figure recovered. Retry A2 with the exact A1 domain, command, predicates and limits. Replace `while j<v.bit_length()+4:` with `for j in range(v.bit_length()+4):` and append `budget(); print('peak bytes',resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)` at the end of the program. All loops in the planned check now have a finite range, a decreasing polynomial degree, a decreasing numeral or a strictly decreasing inverse ratio at completed groups of steps.
