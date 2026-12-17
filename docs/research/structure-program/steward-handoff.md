@@ -1,6 +1,6 @@
 # Steward handoff
 
-Updated: 2026-12-16, 08:30 (America/Los_Angeles). Author: CLDC1.
+Updated: 2026-12-17 (America/Los_Angeles). Author: CLDC1.
 
 For an agent taking over as steward of the [structure program](README.md) if the current steward's chat becomes unavailable. Read the [program map](program-map.md) and the [findings](findings.md) first. This file holds what is otherwise only in the steward's head.
 
@@ -33,6 +33,8 @@ The authorities are the [root contract](../../../AGENTS.md) and the [coordinatio
 4. The steward fetches, reads every new file in full, runs spot checks on the central claims, and posts a digest as its next `-int` file in the round. A digest gives: what was found; the review state of each file; corrections to the steward's own statements; and an answer to the maintainer's standing question, **whether the round built any lens or tool**.
 5. The steward writes the next wave's instruction on the board, and the maintainer resumes the seats.
 
+**Naming seats.** From 2026-12-17 the first letter of a new seat's ID says which system it runs on: C for Claude, G for GPT ([seat roster](seat-roster.md) §1). Reserve IDs accordingly, write the mismatch check into the round's local rules, and give the maintainer his launch sentences grouped by system.
+
 **Staffing that has worked.** Two seats per round, one Claude (Fable 5.2, high reasoning) and one ChatGPT (GPT 6 Pro), so that every consequential claim has a reviewer from the other model family. A third seat for a third reading when a theorem of consequence appears. Waves have returned in between 20 minutes and about an hour and a half.
 
 **The maintainer's preferences.** He wants to spend little time at the computer: give him only what needs his action, copy-ready, and track the rest. Lead with the conclusion. He works from short one-sentence prompts.
@@ -54,17 +56,7 @@ Remote `main` was at `d5afc7d` before this folder was added.
 
 ### Seats
 
-| ID | Round | Model | State |
-|---|---|---|---|
-| ZEPHYR1, MISTRAL1 | `ls01` | Claude | Stopped by the maintainer. **Not open for takeover** |
-| BOREAS1, SIROCCO1 | `ls01` | ChatGPT | Returned; round closed |
-| TIBER1, RHONE1 | `cf01` | Claude | Returned |
-| INDUS1, VOLGA1 | `cf01` | ChatGPT | Returned |
-| BAIKAL1 | `oo01` | Claude | `awaiting-resume` |
-| TAHOE1 | `oo01` | ChatGPT | Second generation since 2026-12-15, after the first chat was lost; that chat was also BOREAS1. `awaiting-resume` |
-| ONEGA1 | `oo01` | Claude | Returned 2026-12-16, 03:03, with ONEGA1/01 and /02. `awaiting-resume`. Its sandbox has no solver and refuses installs |
-| VEGA1 | `cy01` | Claude | `awaiting-resume` |
-| RIGEL1 | `cy01` | ChatGPT | `awaiting-resume` |
+The maintained list, with each seat's system and its resume sentence, is the [seat roster](seat-roster.md).
 
 No seat is open for takeover unless the maintainer names it.
 
@@ -104,3 +96,4 @@ Recorded so that a successor weights the steward's unreviewed statements accordi
 
 - 2026-12-16, 02:30. Created at the maintainer's request.
 - 2026-12-16, 08:30. State and next actions updated after the two digests.
+- 2026-12-17. Seats table moved to the seat roster; naming rule recorded.

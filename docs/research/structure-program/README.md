@@ -12,6 +12,7 @@ It exists so that the program can be handed to another agent. Everything a succe
 |---|---|
 | [Program map](program-map.md) | The thesis, the five directions, what is parked, the filters, and the maintainer's governing remarks. **The authority for what the program is pursuing.** |
 | [Findings](findings.md) | What the rounds have established so far, each with its source and review state |
+| [Seat roster and launch sheet](seat-roster.md) | Which system each seat runs on (Claude or GPT), the naming rule that shows it, and the sentences that launch and resume seats |
 | [Steward handoff](steward-handoff.md) | The steward's role, the working rules, the state of every round and seat, the next actions in order, and the open gaps |
 
 ## Where everything else lives
@@ -26,4 +27,4 @@ This program does not replace the integer-admissibility strategy selected by the
 
 ## Keeping this folder current
 
-The steward updates these three documents whenever a wave is digested, a direction is opened, changed or parked, or the maintainer gives a governing instruction. Each carries an `Updated:` line and a change log. Dated originals in the round folders are never rewritten; these documents summarise and point to them.
+The steward updates these documents whenever a wave is digested, a direction is opened, changed or parked, or the maintainer gives a governing instruction. Each carries an `Updated:` line and a change log. Dated originals in the round folders are never rewritten; these documents summarise and point to them.
