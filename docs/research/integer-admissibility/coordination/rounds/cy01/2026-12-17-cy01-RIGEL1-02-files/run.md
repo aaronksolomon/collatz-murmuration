@@ -299,3 +299,24 @@ for m in (5,6,11,17,32,48):
         print(m,z,solve(m,p,[z]*m),flush=True)
 print('elapsed,peak',round(time.monotonic()-start,2),resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
 ```
+
+### B outcome
+
+Exit 0, all checks passed. The first two columns in the longer cases are $m$ and target parity. At $m=48$, the same prescribed branch word and leading word gave 5,626 actual carry ones entirely paired on one path, and 5,852 carry ones with odd counts in every column on the other. In both cases the binary-row trace has 48 disagreements. The initial states differ and retention is lost in this construction.
+
+```text
+all pairs 84
+5 0 (947, 317, 82, 0, 5, 5)
+5 1 (956, 317, 87, 5, 0, 5)
+6 0 (1089, 362, 90, 0, 6, 6)
+6 1 (1107, 362, 130, 6, 0, 6)
+11 0 (1756, 587, 360, 0, 11, 11)
+11 1 (1742, 587, 293, 11, 0, 11)
+17 0 (2532, 857, 800, 0, 17, 17)
+17 1 (2546, 857, 803, 17, 0, 17)
+32 0 (4572, 1532, 2690, 0, 32, 32)
+32 1 (4538, 1532, 2630, 32, 0, 32)
+48 0 (6744, 2252, 5626, 0, 48, 48)
+48 1 (6789, 2252, 5852, 48, 0, 48)
+elapsed,peak 0.83 13942784
+```
