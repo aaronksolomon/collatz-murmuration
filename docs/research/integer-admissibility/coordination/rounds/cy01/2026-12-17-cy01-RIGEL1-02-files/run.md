@@ -194,3 +194,108 @@ best H {10: (4, 16, 14, 4, 1405, 27, 17, 1367, 2033705161, 7133978825), 100: (5,
 cache CacheInfo(hits=2024913, misses=52177, maxsize=120000, currsize=52177) elapsed 10.99
 peak bytes 25493504
 ```
+
+## Run B · preregistration
+
+Test §7.1 on native positive shortcuts of $3x+1$ with the ordinary split. All $2^{2m}$ joint assignments for $1\le m\le3$, then $m=5,6,11,17,32,48$ with opposite-to-leading branches and each constant carry parity. Use $h=11(4m+8)+m+4$ and $2h+m\le n\le5h+m$. Check every requested bit by returning to the binary adder on each earlier odd row. Ignore $k\ge L_i$ because those trits are leading or absent by 01 (4), (9). Record $(l,h,\sum C,\sum c,\sum d,h_{\rm tail})$. Local macOS Python 3.9.6, 600 s alarm, 1 GiB RSS budget with checkpoints, standard library only. Same command wrapper as Run A with the following body.
+
+```python
+import signal,resource,time
+signal.alarm(600)
+start=time.monotonic()
+def T(x): return (3*x+1)//2 if x&1 else x//2
+def trits(x):
+    a=[]
+    while x:
+        x,d=divmod(x,3)
+        a.append(d)
+    return a
+def F(x):
+    a=0; w=False
+    for d in trits(x):
+        if d==1: a+=not w
+        else: w=(d==2)
+    return a%2
+def solve(m,p,c):
+    assert resource.getrusage(resource.RUSAGE_SELF).ru_maxrss < 2**30
+    b=4*m+8; Q=3**(m+2); K=m+4
+    P=(2*3**(K-1)+(1<<m)-1)>>m
+    v=0
+    for s,bit in enumerate(p):
+        a=v
+        for _ in range(s): a=T(a)
+        if a%2!=bit: v+=1<<s
+    if v%3==0: v+=1<<m
+    x=v+(P<<(m))*3**(11*b)
+    base=[]
+    for s in range(m):
+        base.append(F(x%3**(len(trits(x))-1)))
+        x=T(x)
+    H={r:pow(2**r,-1,9) for r in range(1,6)}
+    stream={r:[0]*r for r in H}
+    for j in range(1,m+1):
+        active=(j-1)%5+1
+        for trial in (0,1):
+            d=base[-j]; stream[active]=stream[active][:j]+[trial]
+            for r in H:
+                assert len(stream[r])>=j+1
+                z=0
+                for bit in stream[r][:j+1]: z=2*z+bit
+                low=(Q*z+(1<<(j+1))-1)>>(j+1)
+                d^=F(((H[r]*Q+low)<<j))^F(low<<j)
+            if d==c[-j]: break
+        else: raise AssertionError(('no toggle',j))
+        a=stream[active]
+        q=0
+        for bit in a: q=2*q+bit
+        delta=(H[active]<<(j+5))%9
+        goal=(1-delta)%9 if delta%3==1 else 1
+        w=(goal-16*q)%9
+        a.extend([(w>>i)&1 for i in (3,2,1,0)])
+    X=v+(P<<m)*3**(11*b)
+    for r in H:
+        z=0
+        for bit in stream[r][:m+1]: z=2*z+bit
+        z=(z*Q+(1<<(m+1))-1)>>(m+1)
+        X+=(H[r]*Q+z)*3**((2*r-1)*b)*(1<<m)+z*3**(2*r*b)*(1<<m)
+    h=11*b+K; l=0; y=X
+    for _ in range(h):
+        a=next(u for u in range(1,5) if (y<<(u+1))%9 in (4,7))
+        y=((y<<(a+1))-1)//3; l+=a+1
+    assert y.bit_length()==l and 3**(h+sum(p))<2**(l+m)
+    rows=[]; C=[]; D=[]; e=[]
+    for t in range(l+m):
+        assert y>2
+        if t>=l:
+            s=t-l
+            if s==0: assert y==X
+            assert y%2==p[s]
+            head=trits(y)[-1]
+            assert head==trits(P<<(m-s))[-1]
+            A=B=0
+            for i,w in rows:
+                k=t-i
+                if k>=w.bit_length(): continue
+                mask=(1<<k)-1
+                ca=((w&mask)+((2*w+1)&mask))>>k
+                bi=(w>>(k-1))&1
+                A+=ca and not bi
+                B+=bi and not ca
+            assert A%2==c[s] and (A+B+head)%2==p[s]
+            C.append(A); D.append(B); e.append((A+B)%2)
+        if y&1: rows.append((t,y))
+        y=T(y)
+    return (l,h,sum(C),sum(a%2 for a in C),sum(d%2 for d in D),sum(e))
+ct=0
+for m in range(1,4):
+    for q in range(1<<(2*m)):
+        solve(m,[(q>>j)&1 for j in range(m)],[(q>>(j+m))&1 for j in range(m)])
+        ct+=1
+print('all pairs',ct,flush=True)
+for m in (5,6,11,17,32,48):
+    P=(2*3**(m+3)+(1<<m)-1)>>m
+    p=[int(trits(P<<j)[-1]==2) for j in range(m,0,-1)]
+    for z in (0,1):
+        print(m,z,solve(m,p,[z]*m),flush=True)
+print('elapsed,peak',round(time.monotonic()-start,2),resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
+```
