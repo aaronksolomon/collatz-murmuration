@@ -52,7 +52,8 @@ Remote `main` was at `d5afc7d` before this folder was added.
 | `cy01` | Carries | Wave 1 returned and digested ([CLDC1/01](../integer-admissibility/coordination/rounds/cy01/2026-12-16-cy01-CLDC1-01-int.md)). **Wave 2 is drafted on the board** and opens when the maintainer resumes the two seats | Digest wave 2 when it returns |
 | `ts01` | Automated termination search | Two proposal files; no seats, no board | Folds into D5 |
 | `pm01` | Program map, dated original | Superseded as the working copy by [program-map.md](program-map.md) | None |
-| `as01` | D3 frame | One draft file; no direction, board or seats | Revise after the two digests; then prepare the round |
+| `as01` | D3: one orbit at all places | **Prepared 2026-12-17**: direction (draft), prior map, local rules, board; seats CORAL1 and GLACIER1 reserved. Not launched | Revise the direction after the digests of OO01 wave 3 and CY01 wave 2; then give the maintainer the launch sentences |
+| `fm01` | D4: the family, a phase diagram | **Prepared 2026-12-17**: the same four files; seats COBALT1, CANYON1 and GROVE1 reserved. Not launched; its board says not to launch before revision | Revise after the digest of OO01 wave 3, which is building part of its census and bears on its question 5; then launch sentences |
 
 ### Seats
 
@@ -62,11 +63,10 @@ No seat is open for takeover unless the maintainer names it.
 
 ## 5. Next actions, in order
 
-1. **Give the maintainer the resume sentences** for OO01 wave 3 (BAIKAL1, TAHOE1, ONEGA1) and CY01 wave 2 (VEGA1, RIGEL1), if he has not already resumed them. Check the boards first.
-2. **Revise the AS01 frame** in a successor file. What must change is listed in OO01 CLDC1/04 §6 item 5; add ONEGA1's three certificate classes, each at one place, and RIGEL1's identities (4), (7), (9) and (11), which are the exact form of the frame's §§2–5. Then prepare `as01` as a two-seat round.
-3. **Digest OO01 wave 3 and CY01 wave 2** when they return. For OO01 apply the stop rule: if capture at the base $x^3+x+1$ is linear algebra again, the model is exhausted as a source of specimens and D1 moves to a system with carries.
-4. **Prepare D4** (family). The wave-2 results give it an organising principle: systems sorted by whether levels are conserved and whether the neutral part branches (ONEGA1/02 §9 item 5).
-5. **Prepare D5** (hardness) as a two-seat reading round, with ONEGA1/02 §9 as the calibration of its experimental arm.
+1. **Watch the running waves.** The maintainer resumed all five seats on 2026-12-17 at about 15:20. TAHOE1 and RIGEL1 had returned by 16:10; BAIKAL1, ONEGA1 and VEGA1 were working.
+2. **Digest OO01 wave 3 and CY01 wave 2** when all seats have returned. For OO01 apply the stop rule: TAHOE1/04 reports that capture at the base $x^3+x+1$ is decided by a linear system. If the reviews confirm it, the model is exhausted as a source of specimens and D1 moves to a system with carries, which FM01's question 5 is to propose.
+3. **Revise the directions of `as01` and `fm01`** in the light of those digests, while they are still unfrozen, and complete the FM01 prior map. Then give the maintainer the launch sentences, grouped by system.
+4. **Prepare D5** (hardness) as a two-seat reading round, with ONEGA1/02 §9 as the calibration of its experimental arm.
 
 ## 6. Open gaps on record
 
@@ -97,3 +97,4 @@ Recorded so that a successor weights the steward's unreviewed statements accordi
 - 2026-12-16, 02:30. Created at the maintainer's request.
 - 2026-12-16, 08:30. State and next actions updated after the two digests.
 - 2026-12-17. Seats table moved to the seat roster; naming rule recorded.
+- 2026-12-17, later. `as01` and `fm01` prepared; next actions reordered.

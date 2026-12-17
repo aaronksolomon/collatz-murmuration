@@ -47,8 +47,8 @@ Controls that every claim should be run against: $3x-1$, $3x+q$ and $5x+1$, whic
 |---|---|---|---|
 | D1 | The specimen: the hard question in miniature | `oo01` | Wave 2 returned and digested. Conjecture E proved; its reason is linear, with no integer analogue. Wave 3 drafted: capture in a system without conserved levels |
 | D2 | The loop itself: carries and base conversion | `cy01` | Wave 1 returned and digested. The top of the number is classical; the conversion diagram is exact. Wave 2 drafted: the interior |
-| D3 | The ambient space: one orbit at all places | `as01` | Frame document drafted; round not prepared |
-| D4 | The family: phases and criticality | none yet | Later |
+| D3 | The ambient space: one orbit at all places | `as01` | **Prepared 2026-12-17**, two seats reserved; not launched |
+| D4 | The family: phases and criticality | `fm01` | **Prepared 2026-12-17**, three seats reserved; direction to be revised after OO01 wave 3; not launched |
 | D5 | The hardness: computation and logic | none yet (`ts01` is a sketch of its experimental arm) | Later |
 
 ### D1. The specimen — the hard question in miniature
@@ -132,5 +132,6 @@ Nothing parked is closed. The maintainer or the steward may reopen any item with
 
 - 2026-12-15, 21:53. Proposed as PM01 CLDC1/01.
 - 2026-12-15, 21:58. Adopted whole by the maintainer, with the governing remarks of §0.
+- 2026-12-17. D3 and D4 prepared as rounds `as01` and `fm01`.
 - 2026-12-16, 08:30. State column of §3 updated after the digests of OO01 wave 2 and CY01 wave 1. D1's stated risk occurred: the specimen Conjecture E was not of the hard kind. The direction stands, with a new specimen.
 - 2026-12-16. Maintained copy created here at the maintainer's request, so the program can be handed over. The state column of §3 was brought up to date. No direction changed.
