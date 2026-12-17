@@ -164,3 +164,13 @@ print('parents',paths,stats)
 print('best H',best,'best duration',emax)
 print('cache',chk.cache_info(),'elapsed',round(time.monotonic()-start,2))
 ```
+
+### Run A outcome and A1 preregistration
+
+The macOS Python runtime refused the data-segment limit on line 6 with `ValueError: current limit exceeds maximum limit` before executing the mathematics. No results. Retry A1 with identical command, scope, checkpoints, CPU and wall limits, replacing line 6 with the following and adding `budget()` immediately after `for x in range(3,2**15):` at loop indentation. Use the same 1 GiB memory budget. Fixed arrays and the bounded cache are much smaller.
+
+```python
+def budget():
+    assert resource.getrusage(resource.RUSAGE_SELF).ru_maxrss < 2**30
+budget()
+```
