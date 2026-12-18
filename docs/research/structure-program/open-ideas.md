@@ -1,0 +1,50 @@
+# Open ideas
+
+Updated: 2026-12-18 (America/Los_Angeles). Author: CLDC1, steward and mathematical lead.
+
+The lead's running list of conjectures, reframings and leads that are not yet in any round's direction or are only pointed to from one. **Everything here is unreviewed and one author's.** Literature marked † was checked by search at the level of abstracts or excerpts on the date given; marked ‡ it is from memory. Nothing concerns the exclusion of integer cycles as a task; statements about cycles are framings.
+
+## 2026-12-18. The integer side: what the family shows, and what property is being asked of the integers
+
+Written in answer to the maintainer's question of 03:15: is there a property of integers, of powers, divisibility or primes, more general than Collatz, that would support what is observed?
+
+### 1. Cycles across the family sit where near-coincidences of powers put them
+
+*Steward's computation, exhaustive over all parity words of length $n\le24$ for $q=3$, $n\le22$ for $q=5$, $n\le21$ for $q=7$.* For $qx\pm1$ a word of length $n$ with $u$ odd steps is a cycle exactly when $D=2^n-q^u$ divides $\rho_W$. If $\rho_W$ were uniform modulo $D$ a row would carry about (number of necklaces)$/|D|$ cycles.
+
+| Map | Row $(n,u)$ | $\lvert D\rvert$ | Expected | Found |
+|---|---|---|---|---|
+| $3x+1$ | $(2,1)$ | 1 | 1.00 | 1, the trivial cycle |
+| $3x+1$ | $(8,5)$ | 13 | 0.54 | 0 |
+| $3x+1$ | $(5,3)$ | 5 | 0.40 | 0 |
+| $3x-1$ | $(1,1)$ and $(3,2)$ | 1 and 1 | 1.00 each | 1 each |
+| $3x-1$ | $(11,7)$ | 139 | 0.22 | 1, the cycle of 17 |
+| $3x-1$ | $(19,12)$ | 7153 | 0.37 | 0 |
+| $5x+1$ | $(7,3)$ | 3 | 1.67 | 2, the cycles of 13 and 17 |
+| $5x+1$ | $(5,2)$ | 7 | 0.29 | 1 |
+| $5x-1$ | $(2,1)$ | 1 | 1.00 | 1 |
+| $7x+1$ | $(3,1)$ | 1 | 1.00 | 1 |
+| $7x-1$ | every row to $n=21$ | at least 3 | 1.37 in total | 0 |
+
+Every cycle found sits on a row where $|D|$ is very small: $2^2-3$, $3^2-2^3$, $2^7-5^3$, $2^5-5^2$, $2^3-7$, $5-2^2$, and once $3^7-2^{11}=139$. When $|D|=1$ every word of the row is a cycle. **So within this family the cycles are accounted for by the near-coincidences of powers of 2 and powers of $q$,** and the difference between $3x+1$ and $3x-1$ is that the coincidence $3^2-2^3=1$ falls on the negative side. Baker's theorem is what stops such coincidences in long rows. The small rows are deterministic and the uniform guess is not meaningful there; the table is a description, and no test of significance is claimed.
+
+### 2. The cycle half is a return question for an affine random walk, asked before the walk can mix
+
+On $\mathbb Z/D$ both branches $x/2$ and $(3x+1)/2$ are bijections, and a word of the row acts as the translation by $\rho_W/2^n$. **A cycle is a word whose product of branch maps is the identity of the affine group of $\mathbb Z/D$.** This is the class $c(W)$ of the AS01 frame read as a walk. Walks $x\mapsto ax+b$ modulo $q$ have a literature: Chung–Diaconis–Graham; Eberhard–Varjú, arXiv:2003.08117 †; Breuillard–Varjú, arXiv:1909.09053 †. For $x\mapsto2x+b$ the mixing time is about $1.011\log_2q$ for almost all $q$ †. The Collatz walk is looked at after $n\approx\log_2D$ steps with $0.95\,n$ bits of entropy: it occupies about $D^{0.95}$ of $D$ residues. The claim "no cycle" is that this thin set misses one point. No averaging argument can show that, because the expected number of hits is below one while any equidistribution error is far above one. This is the entropy deficit said as an obstruction to method.
+
+### 3. The divergence half is a rigidity statement: finite or generic
+
+A divergent orbit of $3x+1$ needs odd steps at frequency at least $\log2/\log3\approx0.63$ for ever; a parity sequence generic for the 2-adic measure has frequency $1/2$. So "every integer orbit is eventually periodic or generic" implies there is no divergent orbit. Matthews and Watts conjectured equidistribution of divergent trajectories for generalised maps ‡, and proved the $d$-adic extensions ergodic †. The statement has the shape of Furstenberg's theorem for $\times2,\times3$ on the circle (every orbit finite or dense), which is pointwise and uses the multiplicative independence of 2 and 3. Conway's theorem forbids any such dichotomy for all generalised Collatz maps, so the class must be restricted. Whether the undecidable constructions can be made with multipliers coprime to the modulus, the class in which the map preserves Haar measure, is not known to the steward. **Question for D5.**
+
+### 4. A family more general than Collatz: multiply by $3/2$, read with a finite reader
+
+Mahler's problem: is there $\xi>0$ with the fractional parts of $\xi(3/2)^n$ all below $1/2$? It is equivalent to an orbit of $n\mapsto\lceil3n/2\rceil$ never meeting $3\bmod4$ †. Antihydra asks whether a parity count along $\lfloor3n/2\rfloor$ stays balanced. Erdős asked whether $2^n$ always has a digit 2 in base 3 for $n>8$ ‡. Collatz asks about the same multiplication with a halving that depends on the parity read. Each is **the orbit of a multiplication by a rational, read through digits in a coprime base by a finite reader, and the claim is that the reader cannot be kept in a proper set of states for ever.** This is BAIKAL1's "merging with no clock" and RIGEL1's avoidance time of $Q$, and the level map's lower branch is Mahler's map (VEGA1/03 §1.7). The numeration system in base $3/2$ of Akiyama, Frougny and Sakarovitch was built for Mahler's problem and its digits are produced by the inverse Collatz step (Eliahou and Verger-Gaugry, arXiv:2504.13716 †).
+
+### 5. The one gap
+
+Pointwise results on the joint behaviour of bases 2 and 3 exist and are weak by one or two logarithms: Stewart's bound on digits in two bases ‡; the effective form of Furstenberg's theorem by Bourgain, Lindenstrauss, Michel and Venkatesh †, with rates in iterated logarithms. Each problem of §4, and both halves of Collatz, needs a saving that is a power. **The missing mathematics, in one line: a pointwise $\times2,\times3$ independence with power savings for sets defined by a finite reader.**
+
+### 6. Leads
+
+- VEGA1's locked pair $(15601,9126)$, sum $24727$, occurs in a table of "nodes" for $3x+1$ in R. Tremblay, arXiv:1907.13302 †. The rule for $q_\ell$ may be in that paper.
+- A model of §2 exists in the carry-free world, where the walk is linear and the thin set is described exactly (BAIKAL1/03 Theorem 16). It is the one case where "a thin set misses a point" is proved, and it is proved by structure and not by averaging.

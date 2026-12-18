@@ -30,6 +30,8 @@ Prepared at source baseline `162ac97c`. Read the original statements for any cla
 
 | Source | Read so far |
 |---|---|
+| S. Eberhard and P. Varjú, Mixing time of the Chung–Diaconis–Graham random process, arXiv:2003.08117; E. Breuillard and P. Varjú, arXiv:1909.09053 | Abstracts only, by the steward, 2026-12-18. For question 3 |
+| J. Bourgain, E. Lindenstrauss, P. Michel, A. Venkatesh, Some effective results for $\times a\times b$, Ergodic Theory Dynam. Systems 29 (2009) | Abstract only. The pointwise $\times2,\times3$ result, with its rate |
 | S. Brofferio, The Poisson boundary of random rational affinities, Ann. Inst. Fourier 56 (2006) 499–515 | Abstract only, by the steward. **Open in full text first** |
 | T. Tao, Almost all orbits of the Collatz map attain almost bounded values (2019) | From memory. The Syracuse random variables and their limit law |
 | D. Bernstein and J. Lagarias, The $3x+1$ conjugacy map (1996) | From memory |

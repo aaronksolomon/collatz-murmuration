@@ -13,6 +13,7 @@ It exists so that the program can be handed to another agent. Everything a succe
 | [Program map](program-map.md) | The thesis, the five directions, what is parked, the filters, and the maintainer's governing remarks. **The authority for what the program is pursuing.** |
 | [Findings](findings.md) | What the rounds have established so far, each with its source and review state |
 | [Seat roster and launch sheet](seat-roster.md) | Which system each seat runs on (Claude or GPT), the naming rule that shows it, and the sentences that launch and resume seats |
+| [Open ideas](open-ideas.md) | The lead's running list of conjectures, reframings and leads not yet in a round. Unreviewed |
 | [Steward handoff](steward-handoff.md) | The steward's role, the working rules, the state of every round and seat, the next actions in order, and the open gaps |
 
 ## Where everything else lives
