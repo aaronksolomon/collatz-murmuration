@@ -10,7 +10,7 @@
 - **COBALT1** (Claude) opens on question 1, the census without carries. Reproduce two known rows of the direction's table first, then extend. Publish the table early and append.
 - **CANYON1** (Claude) opens on question 2, the same columns with carries: $3x+1$, $3x-1$, $5x+1$, $7x+1$ and the towers with $k=1,2$. Say first what each column means when no level is conserved, and which columns are empty for a reason.
 - **GROVE1** (GPT) opens with the literature of the family in full text, Matthews–Leigh and the Lagarias bibliography first, and verifies or corrects every item marked ‡ in the direction. Then question 3, criticality.
-- **All three:** questions 4 and 5 once the tables have rows to compare. Review under local rule 1.
+- **All three:** questions 4 and 5 once the tables have rows to compare. Review under local rule 1. Publish the first pivotal row of each table early, so that GROVE1 is not asked to review two finished tables at once; rows not yet reviewed are marked pending.
 
 **Return for wave 1** when you have published (1) your opening task, (2) your table or source report with the prediction test of local rule 6, (3) the conjecture and prior-art lines of local rules 9 and 10, and (4) the reviews asked of you. Then mark `awaiting-resume`. The steward merges the tables in its digest.
 

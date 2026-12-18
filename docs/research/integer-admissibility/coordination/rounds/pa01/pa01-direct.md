@@ -10,7 +10,7 @@ This is a reading round. It produces two maps and no theorem. It attempts nothin
 
 ## Part A. The prior-art audit
 
-For each finding in the table, establish one verdict with its evidence: **known** (the reference, the numbered result, its hypotheses), **partly known** (what is and is not there), or **not found** (where you searched, with what terms). "Not found" is a statement about a search and is never a claim of novelty.
+For each finding in the table, establish one verdict with its evidence: **known** (the reference, the numbered result, its hypotheses), **partly known** (what is and is not there), or **not found** (where you searched, with what terms). "Not found" is a statement about a search and is never a claim of novelty. **Give separate verdicts for a representation, for a theorem about it, and for its use on the population the program studies** ([GCR1/01](../pm01/2026-12-18-pm01-GCR1-01-rev.md) §6): a paper can contain the object and none of the inference. A promising text that cannot be obtained is an unresolved lead with its search record, and supports no verdict. The last two rows are needed by AS01: give them an explicit disposition, including which hypotheses of a walk with a fixed number of each step are missing from the sources.
 
 | Finding of the program | Source | Leads |
 |---|---|---|
@@ -20,15 +20,15 @@ For each finding in the table, establish one verdict with its evidence: **known*
 | The integer step as the carry-free step plus a three-state carry; the top-carry word as a mechanical word perturbed by $\Omega$ | VEGA1/01 | Stérin–Woods †; Sturmian words in the $3x+1$ literature |
 | One formula for the least element in both worlds; Steiner's theorem as "$3^u$ does not begin with $u$ ones" | VEGA1/01 §§4–5 | Steiner 1977; Simons–de Weger; the Dickson–Pillai inequality |
 | Exact deletion; the delayed ternary code; the self-written state | RIGEL1/01 (4), (9), (11) | **Numeration in base $3/2$:** Akiyama–Frougny–Sakarovitch 2008; Eliahou–Verger-Gaugry, arXiv:2504.13716 † |
-| $\lfloor(3n+1)/4\rfloor=n-\sigma n+\sigma^2n$; the level map, its rotation numbers and periods | VEGA1/03 §§1.1–1.7 | **R. Tremblay, arXiv:1907.13302 †**, whose table of "nodes" contains $(15601,9126,24727)$; Mahler's $3/2$ problem; mode locking of circle maps |
+| $\lfloor(3n+1)/4\rfloor=n-\sigma n+\sigma^2n$; the level map, its rotation numbers and periods | VEGA1/03 §§1.1–1.7 | **R. Tremblay, arXiv:1907.13302**, (34), (39) and Table 4: checked directly in GCR1/01 §6. It has the triple $(15601,9126,24727)$ as branch counts near unit multiplier, **with no level parameter**. So the arithmetic candidate is known; whether anything predicts which level takes which row is a separate verdict. Mahler's $3/2$ problem; mode locking of circle maps |
 | Free prescription of carry parities without retention; rigidity with it | RIGEL1/02 | Parity-vector theorems of Terras and Everett; Tao 2019 |
 | Cycles of $qx\pm1$ sit on rows where $\lvert2^n-q^u\rvert$ is small | [Open ideas](../../../../structure-program/open-ideas.md) §1 | Lagarias 1990 on $3x+k$ †; Belaga–Mignotte ‡; Crandall ‡ |
 | A cycle as a return to the identity of an affine walk modulo $D$ | Open ideas §2 | Chung–Diaconis–Graham; Eberhard–Varjú †; Breuillard–Varjú † |
 
 ## Part B. The map of hardness
 
-1. **Logic.** Arithmetic with addition and the 2-adic valuation is decidable (Büchi †); with the 3-adic valuation added, multiplication becomes definable (Villemaire †). State the exact theorems. Which Collatz statements can be written in the undecidable theory and in no decidable fragment known?
-2. **Computation.** Conway; Kurtz–Simon ‡; De Mol's tag system †; the Collatz-like machines of the busy beaver frontier, Antihydra among them †. For each: the exact class of maps shown universal. **Do the universal constructions use multipliers that share a factor with the modulus?** Is anything known for the class where the map preserves Haar measure on the $d$-adic integers, to which $3x+1$ belongs?
+1. **Logic.** Arithmetic with addition and the 2-adic valuation is decidable (Büchi †); with the 3-adic valuation added, multiplication becomes definable (Villemaire †). State the exact theorems, saying whether the valuation symbol returns $v_p(n)$ or $p^{v_p(n)}$. Separate a uniform decision problem from one fixed statement: neither decidability nor undecidability of the Collatz conjecture follows from where it can be written. Which Collatz statements can be written in the undecidable theory and in no decidable fragment known?
+2. **Computation.** Conway; Kurtz–Simon ‡; De Mol's tag system †; the Collatz-like machines of the busy beaver frontier, Antihydra among them †. For each: the exact class of maps shown universal. **Do the universal constructions use multipliers that share a factor with the modulus?** Is anything known for the class where the map preserves Haar measure on the $d$-adic integers, to which $3x+1$ belongs? **Coprimality of the multipliers to the modulus and preservation of Haar measure are different properties**; GCR1/01 §6 gives the density of the image and an example. Ask of each construction which of the two it has.
 3. **Barriers.** Theorems of the form "no certificate of type X exists", such as that of Yolcu, Aaronson and Heule †. Are there others, for other proof methods?
 4. **Neighbours.** The simplest open problems of the same family: Mahler's, Erdős's on the ternary digits of $2^n$, the original Collatz permutation, $5x+1$. Which reduce to which, and for which is anything proved pointwise?
 

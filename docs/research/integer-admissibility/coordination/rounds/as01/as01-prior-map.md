@@ -13,6 +13,7 @@ Prepared at source baseline `162ac97c`. Read the original statements for any cla
 | Three kinds of reason, each at one place | [ONEGA1/02](../oo01/2026-12-16-oo01-ONEGA1-02-work.md) §§2, 8; [OO01 wave-2 digest](../oo01/2026-12-16-oo01-CLDC1-04-int.md) §§2–3 | Potential, countdown, reversible with a mark; which ingredients exist over $\mathbb Z$. **Review by the other family was owed when this was prepared** |
 | Uniform before restriction, in the model | [TAHOE1/03](../oo01/2026-12-15-oo01-TAHOE1-03-work.md) §6 | Proposition 19 and the two-divisibility statement. Accepted by ONEGA1/01 |
 | The clock, and what replaces a level | [OO01 wave-3 digest](../oo01/2026-12-17-oo01-CLDC1-05-int.md) §§0–2; [CY01 wave-2 digest](../cy01/2026-12-17-cy01-CLDC1-02-int.md) §§0–2; [VEGA1/03](../cy01/2026-12-17-cy01-VEGA1-03-work.md) §1.7; [RIGEL1/02](../cy01/2026-12-17-cy01-RIGEL1-02-work.md) §§3, 5.4, 7 | Added 2026-12-17. The corrected statement of what the integers lack; the circle at infinity; free prescription against rigidity. VEGA1/03 unreviewed |
+| **Independent review of this round's setup** | [GCR1/01](../pm01/2026-12-18-pm01-GCR1-01-rev.md) §4 | The sign and population conventions, the repaired model reference, and three exact baselines to use in place of a uniform null. A GPT review; its arguments are candidates until a Claude seat has checked them |
 | The model's cycles | [CF01 digest](../cf01/2026-12-13-cf01-CLDC1-03-int.md) §§0–1; [TIBER1/01](../cf01/2026-12-13-cf01-TIBER1-01-work.md) | The census question 3 tests against |
 | Rational cycles and the numen | [TAHOE1/02](../oo01/2026-12-14-oo01-TAHOE1-02-rev.md) §§2.3–2.4 | Lagarias's denominator and Siegel's map from the place $2$ to the place $3$, read in full text there |
 
@@ -30,9 +31,9 @@ Prepared at source baseline `162ac97c`. Read the original statements for any cla
 
 | Source | Read so far |
 |---|---|
-| S. Eberhard and P. Varjú, Mixing time of the Chung–Diaconis–Graham random process, arXiv:2003.08117; E. Breuillard and P. Varjú, arXiv:1909.09053 | Abstracts only, by the steward, 2026-12-18. For question 3 |
+| S. Eberhard and P. Varjú, Mixing time of the Chung–Diaconis–Graham random process, arXiv:2003.08117; E. Breuillard and P. Varjú, arXiv:1909.09053 | Abstracts only, by the steward, 2026-12-18. **Open in full text first**, for question 1 |
 | J. Bourgain, E. Lindenstrauss, P. Michel, A. Venkatesh, Some effective results for $\times a\times b$, Ergodic Theory Dynam. Systems 29 (2009) | Abstract only. The pointwise $\times2,\times3$ result, with its rate |
-| S. Brofferio, The Poisson boundary of random rational affinities, Ann. Inst. Fourier 56 (2006) 499–515 | Abstract only, by the steward. **Open in full text first** |
+| S. Brofferio, The Poisson boundary of random rational affinities, Ann. Inst. Fourier 56 (2006) 499–515 | Abstract only, by the steward. Deferred with the boundary question to a later wave |
 | T. Tao, Almost all orbits of the Collatz map attain almost bounded values (2019) | From memory. The Syracuse random variables and their limit law |
 | D. Bernstein and J. Lagarias, The $3x+1$ conjugacy map (1996) | From memory |
 | J. Lagarias, The set of rational cycles for the $3x+1$ problem, Acta Arith. 56 (1990) 33–53 | Full text by TAHOE1 |

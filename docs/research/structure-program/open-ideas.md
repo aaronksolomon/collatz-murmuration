@@ -62,3 +62,15 @@ Asked by the maintainer to formalise the phrase. Three statements of one shape; 
 **The clock is the failure of J.** In the carry-free model $m^{2^k}=1+x^{2^k}+x^{2^{k+1}}$: one nonzero digit in base $m$ and three in base $x$, for every $k$. The joint-digit statement is false there, and that identity is the clock of OO01 (BAIKAL1/06 §9). Over the integers the corresponding statement is that $3^k$ never has few binary digits: Stewart gives about $\log k/(2\log\log k)$; in fact about half the digits are ones (for $50\le k\le5000$ the share never falls below 0.41). **So "the integers have no clock" is the conjecture $J$ for powers of 3, and it is a theorem only at logarithmic strength.**
 
 **What this does not cover.** Cycles. Every statement above allows the periodic alternative. Excluding cycles is an integrality statement about periodic points, for which the archimedean input, Baker's theorem, already has power strength; what is missing there is the thin-set statement of the earlier entry, §2.
+
+## 2026-12-18, 05:30. Corrections to the two entries above, after the independent review GCR1/01
+
+The entries are kept as written. These corrections apply; the [conjecture ledger](conjectures.md) and the round directions carry the corrected forms.
+
+1. **"The clock is the failure of J" claimed too much.** A clock has three meanings: a power of the multiplier with boundedly many digits; one linear evolution commuting with every change of level; a finite reader that decides capture. The digit statement is the failure of the first only. Stewart's theorem already excludes a bounded number of binary ones in $3^k$. No implication from any digit statement to the absence of a common evolution is proved.
+2. **Mahler.** Avoiding $3\bmod4$ along $\lceil3n/2\rceil$ is necessary for a $Z$-number and not sufficient. The exact condition is $\tfrac13\sum_{j\ge0}e_{i+j}(2/3)^j<\tfrac12$ at every suffix.
+3. **§1 of the first entry.** Nine positive cycles were found, not eight. A small determinant and a small expected count are different: the row $(7,3)$ of $5x+1$ has determinant 3 and expected count $5/3$.
+4. **§2 of the first entry.** Changing $+1$ to $-1$ reflects the residues of a row and changes no count; $3x-1$ is a check and not a control for that statement. The model statements cited there are about unrestricted digit pairs and about trapped parameters, not about the constrained row.
+5. **Form F.** The conjecture is Conjecture 1.1 of H. Yu, arXiv:1811.11073v3.
+6. **Form O for the Collatz map** is the classical statement that every orbit is eventually periodic, and no weaker.
+7. **Digit counts are the wrong measure for runs.** A long run of odd steps pays any bound on the number of nonzero digits by itself. Adjacent digit changes are the measure that sees through a run (GCR1/01 §3.2).

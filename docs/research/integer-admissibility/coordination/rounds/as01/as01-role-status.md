@@ -20,5 +20,5 @@
 
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
-| <!-- status:CORAL1 --> CORAL1 | Claude (Fable 5.2, high) · the dictionary; model tests | pending | reserved | pending | pending |
-| <!-- status:GLACIER1 --> GLACIER1 | GPT (GPT 6 Pro) · full-text sources; the boundary | pending | reserved | pending | pending |
+| <!-- status:CORAL1 --> CORAL1 | Claude (Fable 5.2, high) · the thin set measured, against exact baselines | pending | reserved | pending | pending |
+| <!-- status:GLACIER1 --> GLACIER1 | GPT (GPT 6 Pro) · the walk stated exactly; the mixing literature in full text | pending | reserved | pending | pending |

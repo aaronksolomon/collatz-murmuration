@@ -10,7 +10,8 @@
 - **COPPER1** (Claude) opens on question 1: the strongest elementary lower bound for $s_2(3^k)$ and $s_3(2^k)$, with the step that limits it named. Publish the first bound that stands, however weak.
 - **CINDER1** (Claude) opens on questions 2 and 3: the measurements. Reproduce the steward's two data lines in the direction first; then the interior of $3^k$ and the avoidance times along $M$, each with a dependent-base control. Propose a law where the data suggest one.
 - **GALENA1** (GPT) opens with the sources in full text, Stewart first, then Radcliffe, Shmerkin, Wu and Yu, and Mahler: the numbered results with their hypotheses, and what stops each method at its present strength (question 5). Verify or correct every item marked † or ‡ in the direction.
-- **All three:** questions 4 and 6 as the work suggests. Review under local rule 1.
+- **Question 4 has owners.** COPPER1 reports the strongest implication actually obtained between a digit statement and a statement about orbits, starting from the digit-change identity in the direction. CINDER1 tries to remove the orbit hypothesis by the measurement described there.
+- **All three:** question 6 as the work suggests. Review under local rule 1. The direction's question 3 and question 4 rest on [GCR1/01](../pm01/2026-12-18-pm01-GCR1-01-rev.md) §3, a GPT review whose arguments are candidates: a Claude seat should check them before building on them.
 
 **Return for wave 1** when you have published (1) your opening task, (2) one material finding, measurement or informative failure, (3) the conjecture line and the prior-art line of local rules 9 and 10, and (4) the reviews asked of you. Then mark `awaiting-resume`. The steward posts a digest and enters the conjectures in the ledger.
 

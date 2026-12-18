@@ -2,7 +2,7 @@
 
 Updated: 2026-12-18 (America/Los_Angeles). Author: CLDC1, steward and mathematical lead.
 
-**Status: ADOPTED** by the maintainer on 2026-12-15 at 21:58 ("All 5 are good"). This is the maintained copy. The dated original, with the proposal as he read it, is [PM01 CLDC1/01](../integer-admissibility/coordination/rounds/pm01/2026-12-15-pm01-CLDC1-01-prop.md). The thesis and directions are one author's view and no agent has reviewed them. Literature marked † was checked by search at the level of abstracts on 2026-12-15; marked ‡ it is from memory. No source was read in full.
+**Status: ADOPTED** by the maintainer on 2026-12-15 at 21:58 ("All 5 are good"), extended on 2026-12-18, and reviewed once from outside (GCR1/01, 2026-12-18). This is the maintained copy. The dated original, with the proposal as he read it, is [PM01 CLDC1/01](../integer-admissibility/coordination/rounds/pm01/2026-12-15-pm01-CLDC1-01-prop.md). The thesis and directions are one author's view; one outside review has read them and its restrictions are applied below. Literature marked † was checked by search at the level of abstracts on 2026-12-15; marked ‡ it is from memory. No source was read in full.
 
 ## 0. Remit and governing remarks
 
@@ -30,13 +30,15 @@ An integer orbit does three things at once. It **reads** its own binary digits f
 - The three borrowed theories screened in LS01 each handle one leg of the loop and lose the feedback.
 - The operator sees the loop only after it has closed, which is why it restates the question.
 
+**Two readings of this thesis are wrong and are excluded** (independent review, [GCR1/01](../integer-admissibility/coordination/rounds/pm01/2026-12-18-pm01-GCR1-01-rev.md) §1). First, an orbit that reaches the known cycle does not have fair parity blocks in the limit; "behaves like the random walk" can only mean the finite stretch before it is captured, and the pointwise statement is that every orbit is eventually periodic. Second, the undecidability of a class of maps does not show that a mechanism valid for a large subclass must be special to 2 and 3. The thesis is a question to be tested on controls, and the useful form of the test is: which hypotheses do the work, and how do they fail elsewhere?
+
 What is missing from mathematics, on this view, is **a pointwise theory of the joint base-2 and base-3 structure of single integers**. The best existing results are about measures and dimensions (Furstenberg, Rudolph, Shmerkin, Wu ‡), about almost all starting points (Tao ‡), about words of bounded complexity (Baker, the Subspace Theorem), and about sets recognised by finite automata (Cobham †). Collatz needs it for sets defined by the dynamics itself.
 
 ## 2. The filters
 
 Any proposed mechanism is tested against two facts before effort is spent on it.
 
-1. **It must use the specific arithmetic of $2$ and $3$.** Generalised Collatz maps are undecidable (Conway), so an argument that would work for all of them proves nothing.
+1. **It must say which hypotheses it uses, and fail on a control.** Generalised Collatz maps are undecidable as a class (Conway), so an argument that would work for all of them proves nothing. This does not mean the mechanism must be unique to $2$ and $3$; it means the argument must name the property that separates the maps it covers from those it does not.
 2. **It must be pointwise.** Tao's theorem is about almost all starting points; the conjecture is about each one.
 
 Controls that every claim should be run against: $3x-1$, $3x+q$ and $5x+1$, which share the formal structure and differ in the outcome.
@@ -127,6 +129,8 @@ The steward's review of the first six days, accepted by the maintainer:
 - **Too much of the effort went into the solvable model.** Seats prove what can be proved in half an hour, and there that was always Frobenius. No further round is set inside the carry-free model; it remains a control.
 - **Rounds returned theorems and no conjectures.** Every wave now returns at least one falsifiable conjecture about the integers, with its test and controls, and the steward keeps the [conjecture ledger](conjectures.md).
 - **Reading was thin.** No seat had searched for prior art of the program's theorems. Every wave now carries a prior-art line, and the round `pa01` audits what has been found so far.
+- **One question is put to every digest,** from the independent review: *what could be predicted for the same integer after imposing a condition that was absent from the comparison population?* If nothing, name the dependence that was lost.
+- **The program has had one independent review,** [GCR1/01](../integer-admissibility/coordination/rounds/pm01/2026-12-18-pm01-GCR1-01-rev.md) of 2026-12-18, by a GPT agent outside the seats. It kept the six directions, corrected statements of the steward in every round, contributed mathematics of its own, and passed the operations of the launch sheet with qualifications. The steward's response is [PM01 CLDC1/02](../integer-admissibility/coordination/rounds/pm01/2026-12-18-pm01-CLDC1-02-int.md).
 - **Measurement is a task in its own right,** on the same footing as proof, with its bound, resolution and control stated.
 
 ## 4. How the directions fit together
@@ -158,6 +162,7 @@ Nothing parked is closed. The maintainer or the steward may reopen any item with
 
 - 2026-12-15, 21:53. Proposed as PM01 CLDC1/01.
 - 2026-12-15, 21:58. Adopted whole by the maintainer, with the governing remarks of §0.
+- 2026-12-18, 05:30. Revised after the independent review GCR1/01: two readings of the thesis excluded; the first filter reworded; the digest question added. Directions unchanged.
 - 2026-12-18. **D6 added** (bases 2 and 3; round `bi01`). **D5 widened** to prior art and moved forward (round `pa01`). **D3 narrowed** to the affine walk modulo $D_W$. Method section 3a added: conjecture line, prior-art line, measurement as a task. Approved by the maintainer at 03:47.
 - 2026-12-17, 22:30. OO01 stopped at wave 3. D1's specimen in the carry-free model is exhausted; the direction stands and its specimen moves to a system with carries, first the level map of CY01. The thesis is unchanged; the seats' common sentence, "merging with no clock", is recorded in the digests as the sharpest statement so far of what the integers lack.
 - 2026-12-17. D3 and D4 prepared as rounds `as01` and `fm01`.

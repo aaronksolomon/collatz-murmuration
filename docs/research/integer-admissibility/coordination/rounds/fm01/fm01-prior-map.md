@@ -16,6 +16,7 @@ Prepared at source baseline `162ac97c`. Read the original statements for any cla
 | **Clock and reader** | [TAHOE1/04](../oo01/2026-12-17-oo01-TAHOE1-04-work.md) §§1, 6; [BAIKAL1/06](../oo01/2026-12-17-oo01-BAIKAL1-06-work.md) §§1–3, 5, 9, 11; [ONEGA1/03](../oo01/2026-12-17-oo01-ONEGA1-03-work.md) §§3, 4, 9 | The census of closed systems; capture decided by a linear clock and a finite reader; what the integers lack. TAHOE1/04 accepted by both other seats; BAIKAL1/06 and ONEGA1/03 not yet reviewed by the other family |
 | **The level map** | [VEGA1/03](../cy01/2026-12-17-cy01-VEGA1-03-work.md) §§1.4–1.7; [RIGEL1/02](../cy01/2026-12-17-cy01-RIGEL1-02-work.md) §§5.3–5.4 | The system with carries that keeps a level; what replaces a level. VEGA1/03 unreviewed |
 | The integer side of capture | [BAIKAL1/06](../oo01/2026-12-17-oo01-BAIKAL1-06-work.md) §6 | What is known for $5x+1$ and $7x+1$, from search excerpts and not full texts |
+| **Independent review of this round's setup** | [GCR1/01](../pm01/2026-12-18-pm01-GCR1-01-rev.md) §5 | Drift against balance; a candidate system with carries at exact mean criticality. A GPT review; candidates until checked |
 | The digests | [OO01 wave 2](../oo01/2026-12-16-oo01-CLDC1-04-int.md), [wave 3](../oo01/2026-12-17-oo01-CLDC1-05-int.md); [CY01 wave 1](../cy01/2026-12-16-cy01-CLDC1-01-int.md), [wave 2](../cy01/2026-12-17-cy01-CLDC1-02-int.md) | Review state of everything above |
 
 ## Sources, with how far each has been read

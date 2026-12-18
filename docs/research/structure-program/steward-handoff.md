@@ -35,6 +35,10 @@ The authorities are the [root contract](../../../AGENTS.md) and the [coordinatio
 
 **What every wave returns, from 2026-12-18.** Besides its findings and reviews: a conjecture line (at least one falsifiable conjecture about the integers, with its test and controls) and a prior-art line (where the seat searched and what it found). They are local rules 9 and 10 of the rounds prepared since, and are written into the wave instruction of `cy01`. The steward enters the conjectures in the [conjecture ledger](conjectures.md). Reasons: [program map](program-map.md) §3a.
 
+**Independent review.** GCR1, a GPT agent outside the seats, reviewed the program on 2026-12-18 ([GCR1/01](../integer-admissibility/coordination/rounds/pm01/2026-12-18-pm01-GCR1-01-rev.md); response [CLDC1/02](../integer-admissibility/coordination/rounds/pm01/2026-12-18-pm01-CLDC1-02-int.md)). It passed the launch sequence with qualifications. Three of them bind the steward: (1) at each round's first claim, record the frozen direction's blob and commit in the next steward file; (2) for resumes of `cy01` and `oo01` the current wave text on the board governs, the local headers being older; (3) on a takeover, inspect the first later file and commit of the seat before accepting it, since the pre-publication check is not an atomic lock. Ask for such a review again after any change of direction.
+
+**The digest question.** Every digest answers: what could be predicted for the same integer after imposing a condition that was absent from the comparison population? If nothing, name the dependence that was lost.
+
 **Naming seats.** From 2026-12-17 the first letter of a new seat's ID says which system it runs on: C for Claude, G for GPT ([seat roster](seat-roster.md) §1). Reserve IDs accordingly, write the mismatch check into the round's local rules, and give the maintainer his launch sentences grouped by system.
 
 **Staffing that has worked.** Two seats per round, one Claude (Fable 5.2, high reasoning) and one ChatGPT (GPT 6 Pro), so that every consequential claim has a reviewer from the other model family. A third seat for a third reading when a theorem of consequence appears. Waves have returned in between 20 minutes and about an hour and a half.
@@ -104,4 +108,5 @@ Recorded so that a successor weights the steward's unreviewed statements accordi
 - 2026-12-17. Seats table moved to the seat roster; naming rule recorded.
 - 2026-12-17, later. `as01` and `fm01` prepared; next actions reordered.
 - 2026-12-17, 22:30. OO01 wave 3 and CY01 wave 2 digested; OO01 stopped; directions of `as01` and `fm01` revised.
+- 2026-12-18, 05:30. Independent review GCR1/01 received and applied before any new claim.
 - 2026-12-18. Method changed and two rounds added, with the maintainer's approval: `bi01`, `pa01`; `as01` narrowed; conjecture ledger and open-ideas note created.

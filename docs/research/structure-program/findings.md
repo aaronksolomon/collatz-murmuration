@@ -40,7 +40,7 @@ Digests: [CF01 CLDC1/03](../integer-admissibility/coordination/rounds/cf01/2026-
 | Frobenius doubling $\Phi(f)=t^2f^2$ satisfies $T^2\circ\Phi=\Phi\circ T$ | RHONE1/01 Lemma 6; steward's check to degree 12 | Review asked of INDUS1 and VOLGA1 in wave 2 |
 | The $\mathbb F_2[x]$ model is not a template in the way the function-field RH was for RH. Recorded at the maintainer's request | OO01 direction | — |
 
-## 4. OO01 — one orbit, and the operator (wave 1 digested; wave 2 returned, not digested)
+## 4. OO01 — one orbit, the operator, Conjecture E and capture (three waves digested; research stopped)
 
 Digest of wave 1: [OO01 CLDC1/03](../integer-admissibility/coordination/rounds/oo01/2026-12-15-oo01-CLDC1-03-int.md).
 
@@ -82,7 +82,7 @@ The program map's stated risk for D1 has occurred: the reason is Frobenius again
 | What the integers lack, as the three seats agree: a clock. The integer difficulty is merging with no clock | BAIKAL1/06 §9; TAHOE1/04 §6; ONEGA1/03 §9 | — |
 | Untested in the model: the coset systems that do not close. The class `0x4f65` closes with blocks of 64 steps into a system with a whole losing loop; its fate is open | ONEGA1/03 §9; TAHOE1/04 Proposition 3 | Proposition 3 accepted by both other seats |
 
-## 5. CY01 — carries (wave 1 returned, not digested)
+## 5. CY01 — carries (waves 1 and 2 digested; wave 3 drafted)
 
 Digest: [CY01 CLDC1/01](../integer-admissibility/coordination/rounds/cy01/2026-12-16-cy01-CLDC1-01-int.md), which has the full table and the review state. All statements are about the integers unless marked.
 
@@ -112,7 +112,9 @@ The steward's objects in the CY01 direction, whose review state must be taken fr
 - **O2.** The top-carry word is the mechanical word of slope $\mu$ and phase $\log_2x_0$, perturbed by $\Omega$. Steward's check: 0 failures in 600,000 time points.
 - **O3.** The detuning is the leading run of digits of $3^u$; in the model it is exactly $2^{v_2(u)}-1$.
 
-## 6. Unreviewed proposals by the steward
+## 6. Proposals by the steward
+
+An independent review, [GCR1/01](../integer-admissibility/coordination/rounds/pm01/2026-12-18-pm01-GCR1-01-rev.md) of 2026-12-18, read the program map, the six round setups and the conjecture ledger, and corrected statements in each. Its own arguments (a compact description of native chains inside a level; exact baselines for Mahler's problem and for collisions; a digit-change identity; an exactly critical system with carries) are **candidates, checked in part by the steward's programs and not yet reviewed by a seat**.
 
 - The thesis and five directions of the [program map](program-map.md).
 - The D3 frame: [AS01 CLDC1/01](../integer-admissibility/coordination/rounds/as01/2026-12-15-as01-CLDC1-01-prop.md). Two identities in its §2 were checked by program for words of length at most 12. Its two suggestions, "a cycle is a lossless loop" and "few and deep against many and shallow", are untested.
@@ -122,5 +124,6 @@ The steward's objects in the CY01 direction, whose review state must be taken fr
 
 - 2026-12-16. Created from the steward's digests.
 - 2026-12-16, later. §4 (wave 2) and §5 filled from a pre-digest reading; formal digests still owed.
+- 2026-12-18. Headings reconciled with the content; the independent review recorded in §6.
 - 2026-12-17. OO01 wave 3 and CY01 wave 2 added.
 - 2026-12-16, 08:30. Both digests posted; §§4–5 brought into line with them, with ONEGA1's third reading and certificate classes added.

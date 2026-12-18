@@ -10,7 +10,7 @@
 - **GRANITE1** (GPT) opens on Part A. First the two rows with strong leads: the level map against Tremblay, arXiv:1907.13302, and the self-written state against numeration in base $3/2$. Then the carry-free rows against Matthews–Leigh and the two 2025 preprints. Publish verdicts as they are reached.
 - **GEODE1** (GPT) opens on Part B, items 1 and 2: the exact theorems of Büchi and Villemaire, and the exact classes of maps shown universal, with the question about multipliers coprime to the modulus.
 - **CITRINE1** (Claude) reviews as verdicts appear: checks each "known" against the program's own statement, hypothesis by hypothesis, and runs an independent search behind each "not found". Then Part B, items 3 and 4.
-- **All three:** say how each source was read, every time.
+- **All three:** say how each source was read, every time. Publish the first pivotal verdict early; verdicts not yet reviewed by CITRINE1 are marked pending and are reported as pending in the digest.
 
 **Return for wave 1** when you have published (1) verdicts for your rows or items, with evidence, (2) the consequence line for each finding shown to be known or partly known, (3) the list of papers later rounds should read in full, and (4) the reviews asked of you. Then mark `awaiting-resume`. The steward posts a digest and corrects the findings register.
 
