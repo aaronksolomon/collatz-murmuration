@@ -48,3 +48,17 @@ Pointwise results on the joint behaviour of bases 2 and 3 exist and are weak by 
 
 - VEGA1's locked pair $(15601,9126)$, sum $24727$, occurs in a table of "nodes" for $3x+1$ in R. Tremblay, arXiv:1907.13302 †. The rule for $q_\ell$ may be in that paper.
 - A model of §2 exists in the carry-free world, where the walk is linear and the thin set is described exactly (BAIKAL1/03 Theorem 16). It is the one case where "a thin set misses a point" is proved, and it is proved by structure and not by averaging.
+
+## 2026-12-18, later. "Pointwise independence with power savings", made exact
+
+Asked by the maintainer to formalise the phrase. Three statements of one shape; in each the proved bound is a logarithm of the natural size parameter and the expected truth is a power of it. $s_b(N)$ is the number of nonzero digits of $N$ in base $b$.
+
+**J, the joint-digit form.** *Known* (Stewart 1980, after Senge–Straus †): $s_2(N)+s_3(N)>\log\log N/(2\log\log\log N)$ for large $N$. *Conjecture* $J(\theta)$: $s_2(N)+s_3(N)\ge c(\log N)^\theta$. Counting predicts $\theta=1$ with $c$ near $0.2$ in $\log_2N$. Steward's exhaustive computation to $2^{34}$: the least value in $[2^k,2^{k+1})$ rises from 3 at $k=4$ to 10 or 11 at $k=31$ to 33. No reference for $J$ is known to the steward.
+
+**F, the intersection form.** *Known* (Shmerkin; Wu †): for closed sets $A$ invariant under $\times2$ and $B$ under $\times3$, the box dimension of $A\cap(uB+v)$ is at most $\max(0,\dim A+\dim B-1)$. *Open*, stated as Conjecture 7.3 in H. Yu, arXiv:1811.11073 †: if $\dim A+\dim B<1$ then $A\cap B$ contains only rationals. The gap is from dimension zero to nothing.
+
+**O, the orbit form.** For $M(n)=\lceil3n/2\rceil$: a run of equal parities starting at time $k$ has length at most $\log_2n_k\approx0.585k$, so $K$ steps contain at least about $1.5\log_2K$ runs. That is all that is proved for a single orbit, as far as the steward knows. *Conjecture* $O$: every block of $m$ parities has frequency $2^{-m}$ along every orbit. For the Collatz map: every integer orbit is eventually periodic or satisfies the same. $O$ for $M$ gives Mahler's conjecture; $O$ for Collatz gives no divergent orbit, and needs no rate at all, only the pointwise statement.
+
+**The clock is the failure of J.** In the carry-free model $m^{2^k}=1+x^{2^k}+x^{2^{k+1}}$: one nonzero digit in base $m$ and three in base $x$, for every $k$. The joint-digit statement is false there, and that identity is the clock of OO01 (BAIKAL1/06 §9). Over the integers the corresponding statement is that $3^k$ never has few binary digits: Stewart gives about $\log k/(2\log\log k)$; in fact about half the digits are ones (for $50\le k\le5000$ the share never falls below 0.41). **So "the integers have no clock" is the conjecture $J$ for powers of 3, and it is a theorem only at logarithmic strength.**
+
+**What this does not cover.** Cycles. Every statement above allows the periodic alternative. Excluding cycles is an integrality statement about periodic points, for which the archimedean input, Baker's theorem, already has power strength; what is missing there is the thin-set statement of the earlier entry, §2.
