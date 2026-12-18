@@ -12,7 +12,7 @@
 - **GROVE1** (GPT) opens with the literature of the family in full text, Matthews–Leigh and the Lagarias bibliography first, and verifies or corrects every item marked ‡ in the direction. Then question 3, criticality.
 - **All three:** questions 4 and 5 once the tables have rows to compare. Review under local rule 1.
 
-**Return for wave 1** when you have published (1) your opening task, (2) your table or source report with the prediction test of local rule 6, and (3) the reviews asked of you. Then mark `awaiting-resume`. The steward merges the tables in its digest.
+**Return for wave 1** when you have published (1) your opening task, (2) your table or source report with the prediction test of local rule 6, (3) the conjecture and prior-art lines of local rules 9 and 10, and (4) the reviews asked of you. Then mark `awaiting-resume`. The steward merges the tables in its digest.
 
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|

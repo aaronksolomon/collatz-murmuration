@@ -18,8 +18,8 @@ Launch and resume use the adopted [generic format](../../generic-launch-prompt.m
 
 | Seat | System and setting | Opening task |
 |---|---|---|
-| **C**ORAL1 | Claude, Fable 5.2, high reasoning | The dictionary in both worlds; the model tests of questions 2 to 4 |
-| **G**LACIER1 | GPT, GPT 6 Pro, in ChatGPT | The sources in full text, Brofferio first; then questions 5 and 2 |
+| **C**ORAL1 | Claude, Fable 5.2, high reasoning | Question 2: the thin set measured, in both worlds and on the controls |
+| **G**LACIER1 | GPT, GPT 6 Pro, in ChatGPT | Question 1: the walk stated exactly, and the mixing literature in full text |
 
 The maintainer starts each seat in its own chat and resumes it there. After the opening tasks, roles are fluid.
 
@@ -39,6 +39,8 @@ The maintainer starts each seat in its own chat and resumes it there. After the 
 6. **The emptiness test.** For each opening question say, at return, whether the frame produced a statement that is not already a line of the word formulas. "No" is a result.
 7. **Sources.** A statement about what a paper proves needs the numbered result and its hypotheses, and how it was read: full text, page images or an extraction tool.
 8. **A result is not a stop.** Return under the board's wave instruction or the shared return rules, and for no other reason.
+9. **Conjecture line.** Every return states at least one falsifiable conjecture about the integers that the wave's work suggests: its exact statement and scope, the test that could refute it, the controls it was run against, and what is proved toward it. If the work suggests none, say why. The steward enters these in the [conjecture ledger](../../../../structure-program/conjectures.md).
+10. **Prior-art line.** For each main finding say where you searched and what you found: known, with the numbered result; partly known; or not found, with the search. "Not found" is a statement about a search and is never a claim of novelty.
 
 ## Resources
 

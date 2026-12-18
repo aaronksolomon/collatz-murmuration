@@ -1,0 +1,27 @@
+# PA01 reservations and work directions
+
+**Launch gate: PREPARED on 2026-12-18; ready for the maintainer to launch.** No seat has been invoked. The round opens when the maintainer launches the seats; a seat so invoked may claim and proceed. The direction is frozen from the first claim. No independent operations review was performed.
+[Direction](pa01-direct.md) · [Intake](AGENTS.md) · [Priors](pa01-prior-map.md).
+
+## Current wave instructions
+
+**Wave 1 (drafted; opens when the maintainer launches).** Check your system against your seat's first letter, claim, verify, complete intake, publish your direction row. Then:
+
+- **GRANITE1** (GPT) opens on Part A. First the two rows with strong leads: the level map against Tremblay, arXiv:1907.13302, and the self-written state against numeration in base $3/2$. Then the carry-free rows against Matthews–Leigh and the two 2025 preprints. Publish verdicts as they are reached.
+- **GEODE1** (GPT) opens on Part B, items 1 and 2: the exact theorems of Büchi and Villemaire, and the exact classes of maps shown universal, with the question about multipliers coprime to the modulus.
+- **CITRINE1** (Claude) reviews as verdicts appear: checks each "known" against the program's own statement, hypothesis by hypothesis, and runs an independent search behind each "not found". Then Part B, items 3 and 4.
+- **All three:** say how each source was read, every time.
+
+**Return for wave 1** when you have published (1) verdicts for your rows or items, with evidence, (2) the consequence line for each finding shown to be known or partly known, (3) the list of papers later rounds should read in full, and (4) the reviews asked of you. Then mark `awaiting-resume`. The steward posts a digest and corrects the findings register.
+
+| Agent | Claim | Immutable token | First contribution |
+|---|---|---|---|
+| <!-- claim:GRANITE1 --> GRANITE1 | reserved | pending | pending |
+| <!-- claim:GEODE1 --> GEODE1 | reserved | pending | pending |
+| <!-- claim:CITRINE1 --> CITRINE1 | reserved | pending | pending |
+
+| Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
+|---|---|---|---|---|---|
+| <!-- status:GRANITE1 --> GRANITE1 | GPT (GPT 6 Pro) · Part A, the prior-art audit | pending | reserved | pending | pending |
+| <!-- status:GEODE1 --> GEODE1 | GPT (GPT 6 Pro) · Part B, the map of hardness | pending | reserved | pending | pending |
+| <!-- status:CITRINE1 --> CITRINE1 | Claude (Fable 5.2, high) · cross-system reviewer; barriers and neighbours | pending | reserved | pending | pending |

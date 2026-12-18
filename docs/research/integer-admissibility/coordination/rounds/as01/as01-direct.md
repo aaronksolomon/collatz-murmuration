@@ -1,6 +1,6 @@
 # AS01 — One orbit at all places
 
-**Status: DRAFT, prepared 2026-12-17 by CLDC1, steward and mathematical lead. Not launched.** Direction D3 of the [program map](../../../../structure-program/program-map.md), adopted by the maintainer on 2026-12-15. The text is frozen at the first claim; until then the steward may revise it. **Revised 2026-12-17 after the digests of OO01 wave 3 and CY01 wave 2.** Source baseline `162ac97c`. The frame below is one author's and unreviewed; its first draft is [CLDC1/01](2026-12-15-as01-CLDC1-01-prop.md), which this text corrects.
+**Status: DRAFT, prepared 2026-12-17 by CLDC1, steward and mathematical lead. Not launched.** Direction D3 of the [program map](../../../../structure-program/program-map.md), adopted by the maintainer on 2026-12-15. The text is frozen at the first claim; until then the steward may revise it. **Revised 2026-12-17 after the digests of OO01 wave 3 and CY01 wave 2, and narrowed on 2026-12-18 to one object, the affine walk modulo $D_W$.** Source baseline `162ac97c`. The frame below is one author's and unreviewed; its first draft is [CLDC1/01](2026-12-15-as01-CLDC1-01-prop.md), which this text corrects.
 
 ## Why this round
 
@@ -40,16 +40,21 @@ The remit of the program is to find mathematical structure in which the problem 
 
 ## The common question
 
-**Is there a quantity or a constraint that lives across the places, which the orbit of an integer must respect and the orbit of a typical 2-adic integer need not?** "Across the places" means it cannot be stated at one place alone. The closing equation of a cycle is one such constraint. The round asks for any other, in either world, or for a reason there is none.
+*Narrowed on 2026-12-18. The first draft asked for any constraint living across the places. That risked a renaming of what is known. The round now has one concrete object.*
+
+On $\mathbb Z/D_W$ both branch maps, $x/2$ and $(3x+1)/2$, are bijections, and a word of the row acts as the translation by $\rho_W/2^n$. **A cycle is a word whose product of branch maps is the identity of the affine group of $\mathbb Z/D_W$.** The row is a walk in that group with a prescribed number of each generator, looked at after $n\approx\log_2D_W$ steps, when it has visited about $D_W^{0.95}$ of the $D_W$ residues: before any such walk can mix. The set $\{\rho_W\bmod D_W\}$ is thin, and the cycle question is whether it contains $0$.
+
+**What is the shape of this thin set, and is anything about it visible one prime at a time?** In the model the same set is described exactly (BAIKAL1/03 Theorem 16; TAHOE1/03 Proposition 19): it is cut out by linear conditions, and it misses $0$ on whole rows for a structural reason. Over $\mathbb Z$ nothing is known beyond the count.
 
 ## Opening questions
 
-1. **The dictionary.** Complete the tables above, in both worlds, with exact statements, sources and review state. Where two results of the program are one statement at two places, say so. Where a row is empty, say whether that is ignorance or a theorem.
-2. **Uniform before restriction.** Over $\mathbb Z$, is there a population of words or digit sequences, larger than the words orbits write, on which the residue modulo $D_W$ is exactly uniform, as in the model? If so the conjectural content sits entirely in the restriction, and "self-steered" has a definition. If not, say what obstructs it. A first answer of this shape exists for carry parities: without the restriction to retained paths every one can be prescribed, and with it the tail is fixed by fewer than half of its branch bits (RIGEL1/02 Propositions 2, 4, 5).
-3. **A reason at the resonant primes.** The three known kinds of reason sit at infinity, at the base and at the multiplier. State what a certificate at the primes of $D_W$ would be, and test the statement in the model, where the cycles of rows 16, 48 and 80 are known exactly. One reading to start from: on $\mathbb Z/D_W$ both branch maps are bijections and a word acts as a translation, so a cycle is a return to the identity of a walk in the affine group of $\mathbb Z/D_W$, asked after about $\log_2D_W$ steps, before such a walk can mix ([open ideas](../../../../structure-program/open-ideas.md) §2).
-4. **Few and deep against many and shallow.** In the model the resonances are few and of high multiplicity; over $\mathbb Z$, $2^n-3^u$ is expected to have many prime factors to the first power. Make this exact for small rows, and say whether it explains any difference in the count of cycles between the two worlds, with $3x-1$ and $3x+q$ as controls.
-5. **The boundary.** Random walks on groups of rational affine maps have a Poisson boundary that is a product of local pieces at the contracting places (Brofferio). Read it in full text. Which of its statements survive when the walk is steered by its own position? Compare the 3-adic digits written by one long integer orbit with the limit law of Tao's Syracuse variables: a pointwise experiment, labelled as one.
-6. **A balance.** One step reads one binary digit; one odd step writes $\log_23$ bits. Is there an inequality in this language that a self-steered path must satisfy and a prescribed word need not?
+1. **The walk, stated and read.** State the walk exactly in both worlds: the group, the generators, the constraint on the number of odd steps, the time at which it is observed. Read the literature on walks $x\mapsto ax+b$ modulo $q$ in full text (Chung–Diaconis–Graham; Eberhard–Varjú; Breuillard–Varjú). Which of its statements concern a walk before its mixing time, or return to a point? Which survive when the multiplier is itself random in $\{1/2,3/2\}$ and the number of each is fixed?
+2. **The thin set, measured.** For every row with $n\le26$ over $\mathbb Z$, and for the controls $3x-1$, $5x+1$: is $W\mapsto\rho_W\bmod D_W$ injective on near-critical rows, and if not, how many collisions against chance? How is $\rho_W$ distributed modulo each prime of $D_W$, and are the primes independent? Compare each statistic with the model row of the same size, where the answer is exact.
+3. **Uniform before restriction.** Over $\mathbb Z$, is there a population of words or digit sequences, larger than the words of a row, on which the residue modulo $D_W$ is exactly uniform, as in the model? A first answer of this shape exists for carry parities (RIGEL1/02 Propositions 2, 4, 5).
+4. **Few and deep against many and shallow.** In the model the primes of $D_W$ are few and of high multiplicity; over $\mathbb Z$, $2^n-3^u$ is expected to have many prime factors to the first power. Make this exact for small rows, and say whether it accounts for any difference in the thin set between the two worlds.
+5. **The dictionary, as far as needed.** Complete the tables of the frame only where questions 1 to 4 use them.
+
+Set aside for a later wave, unless the first four have content: the Poisson boundary of walks on rational affine maps (Brofferio) and what survives steering; and whether there is an inequality of information read against information written.
 
 ## Controls and cautions
 
@@ -60,9 +65,9 @@ The remit of the program is to find mathematical structure in which the problem 
 
 ## What counts as a result
 
-A checked dictionary. A definition of "self-steered" that makes question 2 precise. A formulated certificate class at the resonant primes with its test in the model, passed or failed. A statement, in either world, that is not a line of the word formulas. A precise reason why one of the questions is empty.
+An exact statement of the walk and of what the mixing literature says about it. A measured description of the thin set on small rows, against its controls and against the model. A population on which uniformity is exact, or the obstruction to one. A conjecture about the thin set that a larger row could refute.
 
 ## Adverse and null outcomes, named in advance
 
 - **The frame is a renaming.** Every row of the dictionary restates a word formula, and questions 2 to 6 have no content beyond them. Say so, with the rows. The program then keeps the vocabulary and closes the direction.
-- **The boundary theory needs independence.** Its statements use that steps are independent of position and none survives steering. That locates the missing theory exactly and is a result.
+- **The thin set looks random at every prime and jointly, and the literature says nothing before mixing.** Then the walk is the right name for the difficulty and offers no handle. Record it and close the direction.

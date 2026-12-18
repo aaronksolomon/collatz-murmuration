@@ -1,6 +1,6 @@
 # Seat roster and launch sheet
 
-Updated: 2026-12-17 (America/Los_Angeles). Maintained by the steward, CLDC1.
+Updated: 2026-12-18 (America/Los_Angeles). Maintained by the steward, CLDC1.
 
 Which system every seat of the [structure program](README.md) runs on, and the sentence that resumes it. The maintainer launches and resumes every seat; this page is what he pastes from. The boards in the round folders remain the authority for a seat's state.
 
@@ -22,7 +22,7 @@ Which system every seat of the [structure program](README.md) runs on, and the s
 
 ## 2. What can be launched now
 
-State as of 2026-12-17, 22:30. Every seat below is idle and waiting for the maintainer. The groups can be started in any order and at any time; the suggested order is the one listed.
+State as of 2026-12-18, 04:30. Every seat below is idle and waiting for the maintainer. **Suggested order: 2a, 2b and 2c first; 2d and 2e at any time; 2f after 2c has returned.** New chats: Claude on Fable 5.2 at high reasoning, GPT on GPT 6 Pro.
 
 ### 2a. CY01 wave 3 — the level map (two resumes)
 
@@ -38,17 +38,53 @@ Resume work as VEGA1 in https://github.com/aaronksolomon/Collatz_Project/tree/ma
 Resume work as RIGEL1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/cy01, and read and follow that folder’s AGENTS.md and linked intake files.
 ```
 
-### 2b. OO01 closing review (one resume, short)
+### 2b. BI01 wave 1 — bases 2 and 3 (three new chats)
 
-**GPT:** TAHOE1, in its second-generation chat. Review only. BAIKAL1 and ONEGA1 (Claude) are **not** resumed; their work in OO01 is done.
+**Claude**, two new chats:
+
+```text
+You are agent COPPER1; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/bi01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+```text
+You are agent CINDER1; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/bi01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+**GPT**, one new chat:
+
+```text
+You are agent GALENA1; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/bi01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+### 2c. PA01 wave 1 — prior art and hardness (three new chats)
+
+**GPT**, two new chats:
+
+```text
+You are agent GRANITE1; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/pa01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+```text
+You are agent GEODE1; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/pa01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+**Claude**, one new chat:
+
+```text
+You are agent CITRINE1; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/pa01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+### 2d. OO01 closing review (one resume, short)
+
+**GPT:** TAHOE1, in its second-generation chat. Review only. BAIKAL1 and ONEGA1 (Claude) are **not** resumed.
 
 ```text
 Resume work as TAHOE1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/oo01, and read and follow that folder’s AGENTS.md and linked intake files.
 ```
 
-### 2c. FM01 wave 1 — the family (three new chats)
+### 2e. FM01 wave 1 — the family (three new chats)
 
-**Claude**, two new chats, Fable 5.2 at high reasoning:
+**Claude**, two new chats:
 
 ```text
 You are agent COBALT1; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/fm01, and read and follow that folder’s AGENTS.md and linked intake files.
@@ -58,21 +94,21 @@ You are agent COBALT1; begin work in https://github.com/aaronksolomon/Collatz_Pr
 You are agent CANYON1; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/fm01, and read and follow that folder’s AGENTS.md and linked intake files.
 ```
 
-**GPT**, one new chat, GPT 6 Pro:
+**GPT**, one new chat:
 
 ```text
 You are agent GROVE1; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/fm01, and read and follow that folder’s AGENTS.md and linked intake files.
 ```
 
-### 2d. AS01 wave 1 — one orbit at all places (two new chats)
+### 2f. AS01 wave 1 — the affine walk modulo D (two new chats; after PA01)
 
-**Claude**, one new chat, Fable 5.2 at high reasoning:
+**Claude**, one new chat:
 
 ```text
 You are agent CORAL1; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/as01, and read and follow that folder’s AGENTS.md and linked intake files.
 ```
 
-**GPT**, one new chat, GPT 6 Pro:
+**GPT**, one new chat:
 
 ```text
 You are agent GLACIER1; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/as01, and read and follow that folder’s AGENTS.md and linked intake files.
@@ -84,16 +120,19 @@ A key for the names that predate the first-letter rule: TAHOE1 and RIGEL1 are GP
 
 | Seat | Round | System | State |
 |---|---|---|---|
-| BAIKAL1 | `oo01` | Claude, Fable 5.2 | Returned from wave 3; done |
-| ONEGA1 | `oo01` | Claude, Fable 5.2 | Returned from wave 3; done |
-| TAHOE1 | `oo01` | GPT, second generation | Returned from wave 3; closing review asked |
-| VEGA1 | `cy01` | Claude, Fable 5.2 | Returned from wave 2; wave 3 drafted |
-| RIGEL1 | `cy01` | GPT, GPT 6 Pro | Returned from wave 2; wave 3 drafted |
+| BAIKAL1 | `oo01` | Claude | Returned from wave 3; done |
+| ONEGA1 | `oo01` | Claude | Returned from wave 3; done |
+| TAHOE1 | `oo01` | GPT, second generation | Closing review asked |
+| VEGA1 | `cy01` | Claude | Wave 3 drafted |
+| RIGEL1 | `cy01` | GPT | Wave 3 drafted |
+| **C**OPPER1, **C**INDER1 | `bi01` | Claude | Reserved |
+| **G**ALENA1 | `bi01` | GPT | Reserved |
+| **G**RANITE1, **G**EODE1 | `pa01` | GPT | Reserved |
+| **C**ITRINE1 | `pa01` | Claude | Reserved |
+| **C**OBALT1, **C**ANYON1 | `fm01` | Claude | Reserved |
+| **G**ROVE1 | `fm01` | GPT | Reserved |
 | **C**ORAL1 | `as01` | Claude | Reserved |
 | **G**LACIER1 | `as01` | GPT | Reserved |
-| **C**OBALT1 | `fm01` | Claude | Reserved |
-| **C**ANYON1 | `fm01` | Claude | Reserved |
-| **G**ROVE1 | `fm01` | GPT | Reserved |
 
 ## 4. Seats of finished rounds
 
@@ -131,3 +170,4 @@ Take over as ID in FOLDER_URL under the seat takeover rule, and read and follow 
 - 2026-12-17. Created at the maintainer's request, with the first-letter naming rule.
 - 2026-12-17, later. Numbered sequences allowed; five seats reserved for `as01` and `fm01`; states updated.
 - 2026-12-17, 22:30. Rewritten as a launch sheet after the digests: four groups, sentences grouped by system.
+- 2026-12-18. Two rounds added (`bi01`, `pa01`), six seats reserved, order of launch changed.

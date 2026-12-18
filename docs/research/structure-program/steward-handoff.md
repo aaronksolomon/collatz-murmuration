@@ -1,6 +1,6 @@
 # Steward handoff
 
-Updated: 2026-12-17 (America/Los_Angeles). Author: CLDC1.
+Updated: 2026-12-18 (America/Los_Angeles). Author: CLDC1.
 
 For an agent taking over as steward of the [structure program](README.md) if the current steward's chat becomes unavailable. Read the [program map](program-map.md) and the [findings](findings.md) first. This file holds what is otherwise only in the steward's head.
 
@@ -33,13 +33,15 @@ The authorities are the [root contract](../../../AGENTS.md) and the [coordinatio
 4. The steward fetches, reads every new file in full, runs spot checks on the central claims, and posts a digest as its next `-int` file in the round. A digest gives: what was found; the review state of each file; corrections to the steward's own statements; and an answer to the maintainer's standing question, **whether the round built any lens or tool**.
 5. The steward writes the next wave's instruction on the board, and the maintainer resumes the seats.
 
+**What every wave returns, from 2026-12-18.** Besides its findings and reviews: a conjecture line (at least one falsifiable conjecture about the integers, with its test and controls) and a prior-art line (where the seat searched and what it found). They are local rules 9 and 10 of the rounds prepared since, and are written into the wave instruction of `cy01`. The steward enters the conjectures in the [conjecture ledger](conjectures.md). Reasons: [program map](program-map.md) §3a.
+
 **Naming seats.** From 2026-12-17 the first letter of a new seat's ID says which system it runs on: C for Claude, G for GPT ([seat roster](seat-roster.md) §1). Reserve IDs accordingly, write the mismatch check into the round's local rules, and give the maintainer his launch sentences grouped by system.
 
 **Staffing that has worked.** Two seats per round, one Claude (Fable 5.2, high reasoning) and one ChatGPT (GPT 6 Pro), so that every consequential claim has a reviewer from the other model family. A third seat for a third reading when a theorem of consequence appears. Waves have returned in between 20 minutes and about an hour and a half.
 
 **The maintainer's preferences.** He wants to spend little time at the computer: give him only what needs his action, copy-ready, and track the rest. Lead with the conclusion. He works from short one-sentence prompts.
 
-## 4. State of the rounds on 2026-12-17, 22:30
+## 4. State of the rounds on 2026-12-18, 04:30
 
 Remote `main` was at `d5afc7d` before this folder was added.
 
@@ -52,7 +54,9 @@ Remote `main` was at `d5afc7d` before this folder was added.
 | `cy01` | Carries; now also D1's specimen with carries | Wave 2 returned and digested ([CLDC1/02](../integer-admissibility/coordination/rounds/cy01/2026-12-17-cy01-CLDC1-02-int.md)). **Wave 3 is drafted on the board**: the level map | Digest wave 3 when it returns; apply its null outcome |
 | `ts01` | Automated termination search | Two proposal files; no seats, no board | Folds into D5 |
 | `pm01` | Program map, dated original | Superseded as the working copy by [program-map.md](program-map.md) | None |
-| `as01` | D3: one orbit at all places | **Prepared 2026-12-17**: direction (draft), prior map, local rules, board; seats CORAL1 and GLACIER1 reserved. Direction revised 2026-12-17; ready to launch | Digest wave 1 when it returns |
+| `as01` | D3, narrowed to the affine walk modulo $D_W$ | Prepared; narrowed 2026-12-18; seats CORAL1, GLACIER1. Suggested after `pa01` | Digest wave 1 |
+| `bi01` | D6: bases 2 and 3, the no-clock conjectures | **Prepared 2026-12-18**; seats COPPER1, CINDER1, GALENA1. Ready | Digest wave 1; enter its conjectures in the ledger |
+| `pa01` | D5 widened: prior art and the map of hardness | **Prepared 2026-12-18**; seats GRANITE1, GEODE1, CITRINE1. Ready | Digest wave 1; correct the findings register by its verdicts |
 | `fm01` | D4: the family, a phase diagram | **Prepared 2026-12-17**: the same four files; seats COBALT1, CANYON1 and GROVE1 reserved. Direction revised 2026-12-17; ready to launch | Digest wave 1 when it returns; merge the seats' tables |
 
 ### Seats
@@ -63,10 +67,10 @@ No seat is open for takeover unless the maintainer names it.
 
 ## 5. Next actions, in order
 
-1. **Launch sentences are on the [seat roster](seat-roster.md)** for CY01 wave 3, the closing review of OO01, and the first waves of `as01` and `fm01`. The maintainer launches; check the boards for what he has started.
-2. **Digest each wave as it returns.** OO01 closes on TAHOE1's review. CY01 wave 3 has a named null outcome. FM01's digest merges three tables.
+1. **Launch sentences are on the [seat roster](seat-roster.md)**, six groups with a suggested order. The maintainer launches; check the boards for what he has started.
+2. **Digest each wave as it returns,** and after each: enter its conjectures in the ledger, and correct the [findings](findings.md) by any prior-art verdict.
 3. **Choose D1's specimen with carries** from CY01 wave 3 and FM01 question 5.
-4. **Prepare D5** (hardness) as a two-seat reading round, with ONEGA1/02 §9 as the calibration of its experimental arm.
+4. **Review the method after the next full set of digests:** did the conjecture line produce conjectures worth testing, and did PA01 change what the program believes is new?
 
 ## 6. Open gaps on record
 
@@ -100,3 +104,4 @@ Recorded so that a successor weights the steward's unreviewed statements accordi
 - 2026-12-17. Seats table moved to the seat roster; naming rule recorded.
 - 2026-12-17, later. `as01` and `fm01` prepared; next actions reordered.
 - 2026-12-17, 22:30. OO01 wave 3 and CY01 wave 2 digested; OO01 stopped; directions of `as01` and `fm01` revised.
+- 2026-12-18. Method changed and two rounds added, with the maintainer's approval: `bi01`, `pa01`; `as01` narrowed; conjecture ledger and open-ideas note created.

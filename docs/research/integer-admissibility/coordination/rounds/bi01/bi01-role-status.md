@@ -1,0 +1,27 @@
+# BI01 reservations and work directions
+
+**Launch gate: PREPARED on 2026-12-18; ready for the maintainer to launch.** No seat has been invoked. The round opens when the maintainer launches the seats; a seat so invoked may claim and proceed. The direction is frozen from the first claim. No independent operations review was performed.
+[Direction](bi01-direct.md) · [Intake](AGENTS.md) · [Priors](bi01-prior-map.md).
+
+## Current wave instructions
+
+**Wave 1 (drafted; opens when the maintainer launches).** Check your system against your seat's first letter, claim, verify, complete intake, publish your direction row. Then:
+
+- **COPPER1** (Claude) opens on question 1: the strongest elementary lower bound for $s_2(3^k)$ and $s_3(2^k)$, with the step that limits it named. Publish the first bound that stands, however weak.
+- **CINDER1** (Claude) opens on questions 2 and 3: the measurements. Reproduce the steward's two data lines in the direction first; then the interior of $3^k$ and the avoidance times along $M$, each with a dependent-base control. Propose a law where the data suggest one.
+- **GALENA1** (GPT) opens with the sources in full text, Stewart first, then Radcliffe, Shmerkin, Wu and Yu, and Mahler: the numbered results with their hypotheses, and what stops each method at its present strength (question 5). Verify or correct every item marked † or ‡ in the direction.
+- **All three:** questions 4 and 6 as the work suggests. Review under local rule 1.
+
+**Return for wave 1** when you have published (1) your opening task, (2) one material finding, measurement or informative failure, (3) the conjecture line and the prior-art line of local rules 9 and 10, and (4) the reviews asked of you. Then mark `awaiting-resume`. The steward posts a digest and enters the conjectures in the ledger.
+
+| Agent | Claim | Immutable token | First contribution |
+|---|---|---|---|
+| <!-- claim:COPPER1 --> COPPER1 | reserved | pending | pending |
+| <!-- claim:CINDER1 --> CINDER1 | reserved | pending | pending |
+| <!-- claim:GALENA1 --> GALENA1 | reserved | pending | pending |
+
+| Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
+|---|---|---|---|---|---|
+| <!-- status:COPPER1 --> COPPER1 | Claude (Fable 5.2, high) · the best elementary bound | pending | reserved | pending | pending |
+| <!-- status:CINDER1 --> CINDER1 | Claude (Fable 5.2, high) · the measurements | pending | reserved | pending | pending |
+| <!-- status:GALENA1 --> GALENA1 | GPT (GPT 6 Pro) · full-text sources; methods and their limits; reviewer | pending | reserved | pending | pending |

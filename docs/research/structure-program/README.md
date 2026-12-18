@@ -13,12 +13,13 @@ It exists so that the program can be handed to another agent. Everything a succe
 | [Program map](program-map.md) | The thesis, the five directions, what is parked, the filters, and the maintainer's governing remarks. **The authority for what the program is pursuing.** |
 | [Findings](findings.md) | What the rounds have established so far, each with its source and review state |
 | [Seat roster and launch sheet](seat-roster.md) | Which system each seat runs on (Claude or GPT), the naming rule that shows it, and the sentences that launch and resume seats |
+| [Conjecture ledger](conjectures.md) | The program's falsifiable statements about the integers, each with its test, controls and what is proved toward it |
 | [Open ideas](open-ideas.md) | The lead's running list of conjectures, reframings and leads not yet in a round. Unreviewed |
 | [Steward handoff](steward-handoff.md) | The steward's role, the working rules, the state of every round and seat, the next actions in order, and the open gaps |
 
 ## Where everything else lives
 
-- **Round records** (directions, boards, seat work, reviews, steward digests) stay in the coordination rounds folder, [`integer-admissibility/coordination/rounds/`](../integer-admissibility/coordination/rounds/), under the [coordination contract](../integer-admissibility/coordination/AGENTS.md). The rounds of this program are `ls01`, `cf01`, `oo01`, `cy01`, `ts01`, `pm01`, `as01` and `fm01`.
+- **Round records** (directions, boards, seat work, reviews, steward digests) stay in the coordination rounds folder, [`integer-admissibility/coordination/rounds/`](../integer-admissibility/coordination/rounds/), under the [coordination contract](../integer-admissibility/coordination/AGENTS.md). The rounds of this program are `ls01`, `cf01`, `oo01`, `cy01`, `ts01`, `pm01`, `as01`, `fm01`, `bi01` and `pa01`.
 - **Frame documents** are drafted in a round folder and are copied here, as maintained documents, once a round has reviewed them. The first, for direction D3, is still a draft: [AS01 CLDC1/01](../integer-admissibility/coordination/rounds/as01/2026-12-15-as01-CLDC1-01-prop.md), corrected by the [AS01 direction](../integer-admissibility/coordination/rounds/as01/as01-direct.md).
 - **A one-page picture** of the map is on a Claude whiteboard titled "Collatz program map", outside the repository. The [program map](program-map.md) §4 carries the same picture.
 

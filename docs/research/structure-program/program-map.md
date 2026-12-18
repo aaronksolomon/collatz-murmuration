@@ -1,6 +1,6 @@
 # Program map
 
-Updated: 2026-12-16 (America/Los_Angeles). Author: CLDC1, steward and mathematical lead.
+Updated: 2026-12-18 (America/Los_Angeles). Author: CLDC1, steward and mathematical lead.
 
 **Status: ADOPTED** by the maintainer on 2026-12-15 at 21:58 ("All 5 are good"). This is the maintained copy. The dated original, with the proposal as he read it, is [PM01 CLDC1/01](../integer-admissibility/coordination/rounds/pm01/2026-12-15-pm01-CLDC1-01-prop.md). The thesis and directions are one author's view and no agent has reviewed them. Literature marked † was checked by search at the level of abstracts on 2026-12-15; marked ‡ it is from memory. No source was read in full.
 
@@ -43,13 +43,16 @@ Controls that every claim should be run against: $3x-1$, $3x+q$ and $5x+1$, whic
 
 ## 3. The directions
 
-| | Direction | Round | State on 2026-12-16 |
+| | Direction | Round | State on 2026-12-18 |
 |---|---|---|---|
-| D1 | The specimen: the hard question in miniature | `oo01` | **Stopped at wave 3** (2026-12-17) under its stop rule: every capture question in the carry-free model is decided by a linear clock the integers lack. One closing review owed. **D1 continues in `cy01` with a specimen that has carries** |
-| D2 | The loop itself: carries and base conversion | `cy01` | Wave 2 returned and digested. The integer map in the model's coordinates; a level can be kept or mapped injectively, not both. Wave 3 drafted: the level map as the specimen with carries |
-| D3 | The ambient space: one orbit at all places | `as01` | **Prepared and revised 2026-12-17**, two seats reserved; ready to launch |
-| D4 | The family: phases and criticality | `fm01` | **Prepared and revised 2026-12-17**, three seats reserved; ready to launch |
-| D5 | The hardness: computation and logic | none yet (`ts01` is a sketch of its experimental arm) | Later |
+| D1 | The specimen: the hard question in miniature | `oo01`, then `cy01` | The carry-free specimens are exhausted; `oo01` stopped at wave 3. The specimen with carries is the level map, in `cy01` wave 3 |
+| D2 | The loop itself: carries and base conversion | `cy01` | Wave 2 digested; wave 3 drafted |
+| D3 | The ambient space, **narrowed to the affine walk modulo $D_W$** | `as01` | Prepared; suggested after `pa01` |
+| D4 | The family: phases and criticality | `fm01` | Prepared; ready |
+| D5 | **Prior art and the map of hardness** (widened and moved forward) | `pa01` | Prepared; ready |
+| **D6** | **Bases 2 and 3: the integers have no clock** (added 2026-12-18) | `bi01` | Prepared; ready |
+
+**Order of launch suggested on 2026-12-18:** `cy01` wave 3, `bi01` and `pa01` first; `fm01` at any time; `as01` after `pa01` returns.
 
 ### D1. The specimen — the hard question in miniature
 
@@ -103,6 +106,29 @@ Controls that every claim should be run against: $3x-1$, $3x+q$ and $5x+1$, whic
 
 **Risk.** Literature-heavy and far from the dynamics.
 
+### D6. Bases 2 and 3 — the integers have no clock
+
+*Added on 2026-12-18 with the maintainer's approval.*
+
+**Frame.** Everything the program solved in the carry-free model rests on one identity, $m^{2^k}=1+x^{2^k}+x^{2^{k+1}}$: a power of the multiplier with three nonzero digits in the base. The integers have no such identity, and that statement is a conjecture about digits: $3^k$ never has few binary digits. It is one case of a principle independent of Collatz, that expansions in bases 2 and 3 have no common structure. The principle is proved at the level of dimension (Shmerkin; Wu) and for single integers only at the strength of a double logarithm (Stewart).
+
+**What understanding looks like.** The strongest bound that elementary methods give and the step that limits it. Measured laws for the interior digits of $3^k$ and for avoidance times along orbits of multiplication by $3/2$. Exact implications between digit statements and orbit statements. A setting in which independence at power strength is a theorem.
+
+**Why it may lead to new structure.** It is the property the integers are being asked for, stated without Collatz, with partial results to stand on and neighbours (Mahler's problem, Erdős's question) that would move with it.
+
+**Risk.** Nothing elementary passes a logarithm and every measurement looks random.
+
+**Statements.** The [conjecture ledger](conjectures.md), C1 to C4; [open ideas](open-ideas.md).
+
+## 3a. Method, changed on 2026-12-18
+
+The steward's review of the first six days, accepted by the maintainer:
+
+- **Too much of the effort went into the solvable model.** Seats prove what can be proved in half an hour, and there that was always Frobenius. No further round is set inside the carry-free model; it remains a control.
+- **Rounds returned theorems and no conjectures.** Every wave now returns at least one falsifiable conjecture about the integers, with its test and controls, and the steward keeps the [conjecture ledger](conjectures.md).
+- **Reading was thin.** No seat had searched for prior art of the program's theorems. Every wave now carries a prior-art line, and the round `pa01` audits what has been found so far.
+- **Measurement is a task in its own right,** on the same footing as proof, with its bound, resolution and control stated.
+
 ## 4. How the directions fit together
 
 ```mermaid
@@ -118,7 +144,7 @@ flowchart TB
   D2 --- D1["D1 the specimen: the loop closing on itself, in miniature"]
 ```
 
-D1 and D2 are concrete and running. D3 gives them a common language. D4 and D5 are the broad frames and come after.
+D1 and D2 are concrete and running. D6 studies the property the integers lack, on its own terms. D5 says which of the program's findings are new. D4 lays the systems side by side, and D3 examines one object, the walk modulo $D_W$. The diagram above predates D6.
 
 ## 5. Parked
 
@@ -132,6 +158,7 @@ Nothing parked is closed. The maintainer or the steward may reopen any item with
 
 - 2026-12-15, 21:53. Proposed as PM01 CLDC1/01.
 - 2026-12-15, 21:58. Adopted whole by the maintainer, with the governing remarks of §0.
+- 2026-12-18. **D6 added** (bases 2 and 3; round `bi01`). **D5 widened** to prior art and moved forward (round `pa01`). **D3 narrowed** to the affine walk modulo $D_W$. Method section 3a added: conjecture line, prior-art line, measurement as a task. Approved by the maintainer at 03:47.
 - 2026-12-17, 22:30. OO01 stopped at wave 3. D1's specimen in the carry-free model is exhausted; the direction stands and its specimen moves to a system with carries, first the level map of CY01. The thesis is unchanged; the seats' common sentence, "merging with no clock", is recorded in the digests as the sharpest statement so far of what the integers lack.
 - 2026-12-17. D3 and D4 prepared as rounds `as01` and `fm01`.
 - 2026-12-16, 08:30. State column of §3 updated after the digests of OO01 wave 2 and CY01 wave 1. D1's stated risk occurred: the specimen Conjecture E was not of the hard kind. The direction stands, with a new specimen.
