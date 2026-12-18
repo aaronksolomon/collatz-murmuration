@@ -1,6 +1,6 @@
 # FM01 selective intake
 
-Prepared at source baseline `162ac97c`. Read the original statements for any claim you rely on. This is selection and status. It is not a theorem export. **Incomplete by design:** rows for OO01 wave 3 and CY01 wave 2 are added when those waves are digested.
+Prepared at source baseline `162ac97c`. Read the original statements for any claim you rely on. This is selection and status. It is not a theorem export. Rows for OO01 wave 3 and CY01 wave 2 were added on 2026-12-17.
 
 ## Read first
 
@@ -13,7 +13,10 @@ Prepared at source baseline `162ac97c`. Read the original statements for any cla
 | The tower | [CLDC1/02](../lr03/2026-12-12-lr03-CLDC1-02-rev.md) §4.2, read with [LS01 report](../ls01/2026-12-13-ls01-CLDC1-03-int.md) §3 | The one family joining the two worlds, and its drift. The steward's; parts of that file were corrected by LS01 |
 | One formula at infinity for both worlds | [VEGA1/01](../cy01/2026-12-15-cy01-VEGA1-01-work.md) §§3–4 | The two factors in which the worlds differ; density of long runs in each |
 | $T_{x+1}$ | [MISTRAL1/01](../ls01/2026-12-13-ls01-MISTRAL1-01-work.md) Proposition 3 | The solved subcritical system |
-| The digests | [OO01 wave 2](../oo01/2026-12-16-oo01-CLDC1-04-int.md); [CY01 wave 1](../cy01/2026-12-16-cy01-CLDC1-01-int.md) | Review state of everything above |
+| **Clock and reader** | [TAHOE1/04](../oo01/2026-12-17-oo01-TAHOE1-04-work.md) §§1, 6; [BAIKAL1/06](../oo01/2026-12-17-oo01-BAIKAL1-06-work.md) §§1–3, 5, 9, 11; [ONEGA1/03](../oo01/2026-12-17-oo01-ONEGA1-03-work.md) §§3, 4, 9 | The census of closed systems; capture decided by a linear clock and a finite reader; what the integers lack. TAHOE1/04 accepted by both other seats; BAIKAL1/06 and ONEGA1/03 not yet reviewed by the other family |
+| **The level map** | [VEGA1/03](../cy01/2026-12-17-cy01-VEGA1-03-work.md) §§1.4–1.7; [RIGEL1/02](../cy01/2026-12-17-cy01-RIGEL1-02-work.md) §§5.3–5.4 | The system with carries that keeps a level; what replaces a level. VEGA1/03 unreviewed |
+| The integer side of capture | [BAIKAL1/06](../oo01/2026-12-17-oo01-BAIKAL1-06-work.md) §6 | What is known for $5x+1$ and $7x+1$, from search excerpts and not full texts |
+| The digests | [OO01 wave 2](../oo01/2026-12-16-oo01-CLDC1-04-int.md), [wave 3](../oo01/2026-12-17-oo01-CLDC1-05-int.md); [CY01 wave 1](../cy01/2026-12-16-cy01-CLDC1-01-int.md), [wave 2](../cy01/2026-12-17-cy01-CLDC1-02-int.md) | Review state of everything above |
 
 ## Sources, with how far each has been read
 
@@ -23,7 +26,7 @@ Prepared at source baseline `162ac97c`. Read the original statements for any cla
 | K. R. Matthews and A. M. Watts, generalised $3x+1$ mappings (1984, 1985) ‡ | Not read. Verify the references |
 | J. Lagarias, The set of rational cycles for the $3x+1$ problem, Acta Arith. 56 (1990) 33–53 | Full text by TAHOE1: the family $3x+k$ |
 | J. Lagarias, annotated bibliographies of the $3x+1$ problem, arXiv:math/0309224 and its sequel | Cited by RIGEL1 for two entries. The entry point for $5x+1$, $3x-1$ and $qx+1$ |
-| A. Kontorovich and J. Lagarias, stochastic models for the $3x+1$ and $5x+1$ problems ‡ | Not read |
+| A. Kontorovich and J. Lagarias, stochastic models for the $3x+1$ and $5x+1$ problems, arXiv:0910.1944 | Search excerpts by BAIKAL1 (§7.3). Open in full text |
 | J. Nichols, arXiv:1610.02545 | Abstract only |
 
 A statement about what a paper proves needs the numbered result with its hypotheses, and how it was read.

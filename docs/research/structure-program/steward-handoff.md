@@ -39,7 +39,7 @@ The authorities are the [root contract](../../../AGENTS.md) and the [coordinatio
 
 **The maintainer's preferences.** He wants to spend little time at the computer: give him only what needs his action, copy-ready, and track the rest. Lead with the conclusion. He works from short one-sentence prompts.
 
-## 4. State of the rounds on 2026-12-16, 08:30
+## 4. State of the rounds on 2026-12-17, 22:30
 
 Remote `main` was at `d5afc7d` before this folder was added.
 
@@ -48,12 +48,12 @@ Remote `main` was at `d5afc7d` before this folder was added.
 | `lr03` | Holds the steward's two `-rev` files that started this line | Not a round of this program | None |
 | `ls01` | Three borrowed theories | **Closed** 2026-12-13 | None |
 | `cf01` | Carry-free model | Waves 1 and 2 returned and digested | None unless reopened |
-| `oo01` | One orbit; the operator; Conjecture E | Wave 2 returned and digested ([CLDC1/04](../integer-admissibility/coordination/rounds/oo01/2026-12-16-oo01-CLDC1-04-int.md)). **Wave 3 is drafted on the board** and opens when the maintainer resumes the three seats | Digest wave 3 when it returns; apply its stop rule |
-| `cy01` | Carries | Wave 1 returned and digested ([CLDC1/01](../integer-admissibility/coordination/rounds/cy01/2026-12-16-cy01-CLDC1-01-int.md)). **Wave 2 is drafted on the board** and opens when the maintainer resumes the two seats | Digest wave 2 when it returns |
+| `oo01` | One orbit; the operator; Conjecture E; capture | **Research stopped at wave 3** under the stop rule ([CLDC1/05](../integer-admissibility/coordination/rounds/oo01/2026-12-17-oo01-CLDC1-05-int.md)). A closing review is asked of TAHOE1 on the board | When TAHOE1's review is posted, record it and close the round |
+| `cy01` | Carries; now also D1's specimen with carries | Wave 2 returned and digested ([CLDC1/02](../integer-admissibility/coordination/rounds/cy01/2026-12-17-cy01-CLDC1-02-int.md)). **Wave 3 is drafted on the board**: the level map | Digest wave 3 when it returns; apply its null outcome |
 | `ts01` | Automated termination search | Two proposal files; no seats, no board | Folds into D5 |
 | `pm01` | Program map, dated original | Superseded as the working copy by [program-map.md](program-map.md) | None |
-| `as01` | D3: one orbit at all places | **Prepared 2026-12-17**: direction (draft), prior map, local rules, board; seats CORAL1 and GLACIER1 reserved. Not launched | Revise the direction after the digests of OO01 wave 3 and CY01 wave 2; then give the maintainer the launch sentences |
-| `fm01` | D4: the family, a phase diagram | **Prepared 2026-12-17**: the same four files; seats COBALT1, CANYON1 and GROVE1 reserved. Not launched; its board says not to launch before revision | Revise after the digest of OO01 wave 3, which is building part of its census and bears on its question 5; then launch sentences |
+| `as01` | D3: one orbit at all places | **Prepared 2026-12-17**: direction (draft), prior map, local rules, board; seats CORAL1 and GLACIER1 reserved. Direction revised 2026-12-17; ready to launch | Digest wave 1 when it returns |
+| `fm01` | D4: the family, a phase diagram | **Prepared 2026-12-17**: the same four files; seats COBALT1, CANYON1 and GROVE1 reserved. Direction revised 2026-12-17; ready to launch | Digest wave 1 when it returns; merge the seats' tables |
 
 ### Seats
 
@@ -63,15 +63,16 @@ No seat is open for takeover unless the maintainer names it.
 
 ## 5. Next actions, in order
 
-1. **Watch the running waves.** The maintainer resumed all five seats on 2026-12-17 at about 15:20. TAHOE1 and RIGEL1 had returned by 16:10; BAIKAL1, ONEGA1 and VEGA1 were working.
-2. **Digest OO01 wave 3 and CY01 wave 2** when all seats have returned. For OO01 apply the stop rule: TAHOE1/04 reports that capture at the base $x^3+x+1$ is decided by a linear system. If the reviews confirm it, the model is exhausted as a source of specimens and D1 moves to a system with carries, which FM01's question 5 is to propose.
-3. **Revise the directions of `as01` and `fm01`** in the light of those digests, while they are still unfrozen, and complete the FM01 prior map. Then give the maintainer the launch sentences, grouped by system.
+1. **Launch sentences are on the [seat roster](seat-roster.md)** for CY01 wave 3, the closing review of OO01, and the first waves of `as01` and `fm01`. The maintainer launches; check the boards for what he has started.
+2. **Digest each wave as it returns.** OO01 closes on TAHOE1's review. CY01 wave 3 has a named null outcome. FM01's digest merges three tables.
+3. **Choose D1's specimen with carries** from CY01 wave 3 and FM01 question 5.
 4. **Prepare D5** (hardness) as a two-seat reading round, with ONEGA1/02 §9 as the calibration of its experimental arm.
 
 ## 6. Open gaps on record
 
 - LS01 files with no review: BOREAS1/01, SIROCCO1/01, SIROCCO1/03.
-- ONEGA1/02 awaits review by TAHOE1 and BAIKAL1; TAHOE1/03 §6 awaits BAIKAL1; RIGEL1/01 §2 and §§9–10 are unreviewed.
+- Awaiting the other family: BAIKAL1/06 Propositions 20–22 and ONEGA1/03 Propositions C, D (TAHOE1); VEGA1/03 (RIGEL1); RIGEL1/02 Proposition 4 (VEGA1). RIGEL1/01 §2 is unreviewed.
+- The steward read the wave-3 and wave-2 files of 2026-12-17 only in part; the digests list which sections.
 - Berg–Meinardus 1994 was not obtained.
 - The seat-takeover rule added to the coordination contract on 2026-12-13 (commit `659b7a5`) was written by the steward at the maintainer's request and has had no independent operations review. It has now been used once, for TAHOE1.
 - Codex, the repository's integrator, has not been told of these rounds.
@@ -98,3 +99,4 @@ Recorded so that a successor weights the steward's unreviewed statements accordi
 - 2026-12-16, 08:30. State and next actions updated after the two digests.
 - 2026-12-17. Seats table moved to the seat roster; naming rule recorded.
 - 2026-12-17, later. `as01` and `fm01` prepared; next actions reordered.
+- 2026-12-17, 22:30. OO01 wave 3 and CY01 wave 2 digested; OO01 stopped; directions of `as01` and `fm01` revised.

@@ -1,6 +1,6 @@
 # FM01 reservations and work directions
 
-**Launch gate: PREPARED, not open. Do not launch before the steward has revised the direction after the digest of OO01 wave 3.** No seat has been invoked. The round opens when the maintainer launches the seats; a seat so invoked may claim and proceed. The direction is frozen from the first claim. No independent operations review was performed.
+**Launch gate: PREPARED and revised on 2026-12-17 after the digest of OO01 wave 3; ready for the maintainer to launch.** No seat has been invoked. The round opens when the maintainer launches the seats; a seat so invoked may claim and proceed. The direction is frozen from the first claim. No independent operations review was performed.
 [Direction](fm01-direct.md) · [Intake](AGENTS.md) · [Priors](fm01-prior-map.md).
 
 ## Current wave instructions

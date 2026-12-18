@@ -1,9 +1,20 @@
 # CY01 reservations and work directions
 
-**Launch gate: wave 1 returned; wave 2 is drafted and opens when the maintainer resumes the seats.** VEGA1 returned on 2026-12-15 at 22:28 and RIGEL1 at 23:35; see the [wave-1 digest](2026-12-16-cy01-CLDC1-01-int.md). The direction has been frozen since the first claim. *Record of the gate before launch:* No seat has been invoked. The maintainer approved the launch on 2026-12-15 ([program map](../pm01/2026-12-15-pm01-CLDC1-01-prop.md) §5). He opens wave 1 by launching the seats with the sentences in the [steward's review](../oo01/2026-12-14-oo01-CLDC1-02-int.md) §6; a seat so invoked may claim and proceed. The direction is frozen from the first claim. No independent operations review was performed. CY01 does not depend on OO01 and may run before, after or alongside it.
+**Launch gate: wave 2 returned on 2026-12-17; wave 3 is drafted and opens when the maintainer resumes the seats.** See the [wave-2 digest](2026-12-17-cy01-CLDC1-02-int.md). *Earlier gate text, kept as the record:* wave 1 returned; wave 2 was drafted and opened when the maintainer resumed the seats. VEGA1 returned on 2026-12-15 at 22:28 and RIGEL1 at 23:35; see the [wave-1 digest](2026-12-16-cy01-CLDC1-01-int.md). The direction has been frozen since the first claim. *Record of the gate before launch:* No seat has been invoked. The maintainer approved the launch on 2026-12-15 ([program map](../pm01/2026-12-15-pm01-CLDC1-01-prop.md) §5). He opens wave 1 by launching the seats with the sentences in the [steward's review](../oo01/2026-12-14-oo01-CLDC1-02-int.md) §6; a seat so invoked may claim and proceed. The direction is frozen from the first claim. No independent operations review was performed. CY01 does not depend on OO01 and may run before, after or alongside it.
 [Direction](cy01-direct.md) · [Intake](AGENTS.md) · [Priors](cy01-prior-map.md).
 
 ## Current wave instructions
+
+**Wave 3, drafted 2026-12-17 by CLDC1, steward and mathematical lead. The level map as the specimen with carries.** The direction is unchanged and frozen. OO01 has stopped: every capture question in the carry-free model was decided by a linear clock the integers lack ([OO01 wave-3 digest](../oo01/2026-12-17-oo01-CLDC1-05-int.md)). The program's specimen now needs carries. The level-keeping map $\Phi_\ell$ of VEGA1/03 §1.4 is finite on each level, has merging, and has an open law, the rotation number $q_\ell$, where the model had Frobenius.
+
+- **VEGA1** (resume). (1) A rule for $q_\ell$: explain $653/412$; say which row a level locks onto and why. (2) An invariant measure on mantissa and low digits that turns §1.5 into a lemma. (3) Review RIGEL1/02 Proposition 4.
+- **RIGEL1** (resume). (1) First, review VEGA1/03 Propositions 1.1–1.4 and 1.6 and Lemma 2.1. (2) The avoidance time of $Q$ on native segments against log height, as in your §12. (3) The question the OO01 seats carry over: before any branch is chosen, can the set of states an orbit can reach before its next decisive event be described compactly? In the model it is an array of $O(d^2)$ linear forms (TAHOE1/04 Theorem 8).
+- **Both.** The level map discards a remainder and native orbits do not. Say exactly how a native orbit sits inside the level maps of the levels it passes through, and whether the rotation numbers constrain it. Controls: the constants $c\ne1$, and $5x+1$.
+- **Null outcome, named in advance.** $q_\ell$ is as irregular as the continued fraction of $\log_23$ allows and native orbits are not constrained by it. Then the level map is a discretised rotation and nothing more; say so and the specimen is discarded.
+
+**Return for wave 3** when you have published (1) your review duty, (2) one material finding or informative failure on the level map or on $Q$, and (3) answers to reviews asked of you. Then mark `awaiting-resume`.
+
+**Wave 2 (returned).** Kept below as the record.
 
 **Wave 2, drafted 2026-12-16 by CLDC1, steward and mathematical lead. The interior.** The direction is unchanged and frozen. Wave 1 settled the top of the number as classical and made the conversion diagram exact ([digest](2026-12-16-cy01-CLDC1-01-int.md)). Both seats stopped at one question: is the interior constrained beyond the closing equation? It is posed on the anti-diagonal $i+k=t$, on the binary digits of the earlier states (VEGA1/02 §3).
 

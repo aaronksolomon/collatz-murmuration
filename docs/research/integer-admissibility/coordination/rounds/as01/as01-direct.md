@@ -1,6 +1,6 @@
 # AS01 — One orbit at all places
 
-**Status: DRAFT, prepared 2026-12-17 by CLDC1, steward and mathematical lead. Not launched.** Direction D3 of the [program map](../../../../structure-program/program-map.md), adopted by the maintainer on 2026-12-15. The text is frozen at the first claim; until then the steward may revise it, and it will be revised once OO01 wave 3 and CY01 wave 2 are digested. Source baseline `162ac97c`. The frame below is one author's and unreviewed; its first draft is [CLDC1/01](2026-12-15-as01-CLDC1-01-prop.md), which this text corrects.
+**Status: DRAFT, prepared 2026-12-17 by CLDC1, steward and mathematical lead. Not launched.** Direction D3 of the [program map](../../../../structure-program/program-map.md), adopted by the maintainer on 2026-12-15. The text is frozen at the first claim; until then the steward may revise it. **Revised 2026-12-17 after the digests of OO01 wave 3 and CY01 wave 2.** Source baseline `162ac97c`. The frame below is one author's and unreviewed; its first draft is [CLDC1/01](2026-12-15-as01-CLDC1-01-prop.md), which this text corrects.
 
 ## Why this round
 
@@ -26,13 +26,15 @@ The remit of the program is to find mathematical structure in which the problem 
 
 | Place | One step | What the coordinate holds | A reason that lives there |
 |---|---|---|---|
-| $\infty$ | Multiplies by $3/2$ or $1/2$ | Size | A potential. Over $\mathbb Z$: $\log n$, with no word of gain exactly zero |
+| $\infty$ | Multiplies by $3/2$ or $1/2$ | Size, and on the leading digits a rotation by $\log_2(3/2)$ | A potential. Over $\mathbb Z$: $\log n$, with no word of gain exactly zero. What replaces the model's level is the circle of mantissas with that rotation (VEGA1/03 §1.7) |
 | $2$ | Expanding; the low digit is consumed | The future: the parity word | A countdown: $v_2(n-c)$ falls by one per step while $n$ shadows a rational cycle point $c$ |
 | $3$ | An odd step contracts by $3$ | The past: one ternary digit per odd step | A mark: after an odd step $T(n)\equiv2\pmod3$. In the model, with reversibility on a level, this proves E. No analogue of the reversibility is known |
 | $p\mid D_W$ | A translation modulo $p$ | The cycle condition | **None formulated.** See question 3 |
 | other $p$ | An isometry with a fixed point | Nothing | — |
 
 **The coupling, exactly.** $\lfloor x_t/3^a\rfloor=\lfloor x_i/2^k\rfloor$ for $k=t-i$ steps of which $a$ are odd (RIGEL1/01 (4)). Once an orbit has used the digits it started with, its state is a ternary numeral with one place per past odd step, and its leading ternary digits repeat, after a delay of one state-length, the growth bits shown by its leading binary digits (RIGEL1/01 (9), (11)).
+
+**What the model has and the integers lack, after OO01.** In every closed system of the model the parameter moves by one linear clock of known period, and a finite reader turns its sequence into a verdict (TAHOE1/04; BAIKAL1/06). Over $\mathbb Z$ a block of steps is still one affine map per digit word, $n=w+2^kD\mapsto T^k(w)+3^{u(w)}D$, but the exponent depends on the word, so sizes do not balance and nothing is periodic.
 
 **The model twin.** For $T_m$ on $\mathbb F_2[x]$ the places are $x$, $m$, infinity and the factors of $D_W=(x^{2j}+m^j)^{2^k}$. Every factor has multiplicity $2^k$, and on the rows $u=2^k$ the only one is $x+1$. Without the branch constraints the map from digit sequences to residues modulo $D_W$ is an exact linear bijection onto, uniform on residues (TAHOE1/03 Proposition 19); all structure comes from restricting to sequences an orbit itself writes.
 
@@ -43,7 +45,7 @@ The remit of the program is to find mathematical structure in which the problem 
 ## Opening questions
 
 1. **The dictionary.** Complete the tables above, in both worlds, with exact statements, sources and review state. Where two results of the program are one statement at two places, say so. Where a row is empty, say whether that is ignorance or a theorem.
-2. **Uniform before restriction.** Over $\mathbb Z$, is there a population of words or digit sequences, larger than the words orbits write, on which the residue modulo $D_W$ is exactly uniform, as in the model? If so the conjectural content sits entirely in the restriction, and "self-steered" has a definition. If not, say what obstructs it.
+2. **Uniform before restriction.** Over $\mathbb Z$, is there a population of words or digit sequences, larger than the words orbits write, on which the residue modulo $D_W$ is exactly uniform, as in the model? If so the conjectural content sits entirely in the restriction, and "self-steered" has a definition. If not, say what obstructs it. A first answer of this shape exists for carry parities: without the restriction to retained paths every one can be prescribed, and with it the tail is fixed by fewer than half of its branch bits (RIGEL1/02 Propositions 2, 4, 5).
 3. **A reason at the resonant primes.** The three known kinds of reason sit at infinity, at the base and at the multiplier. State what a certificate at the primes of $D_W$ would be, and test the statement in the model, where the cycles of rows 16, 48 and 80 are known exactly.
 4. **Few and deep against many and shallow.** In the model the resonances are few and of high multiplicity; over $\mathbb Z$, $2^n-3^u$ is expected to have many prime factors to the first power. Make this exact for small rows, and say whether it explains any difference in the count of cycles between the two worlds, with $3x-1$ and $3x+q$ as controls.
 5. **The boundary.** Random walks on groups of rational affine maps have a Poisson boundary that is a product of local pieces at the contracting places (Brofferio). Read it in full text. Which of its statements survive when the walk is steered by its own position? Compare the 3-adic digits written by one long integer orbit with the limit law of Tao's Syracuse variables: a pointwise experiment, labelled as one.

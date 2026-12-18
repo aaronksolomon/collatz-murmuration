@@ -6,7 +6,7 @@ What the program's rounds have established, with source and review state. This i
 
 ## 0. The one-paragraph state
 
-The integer question is the divisibility $D_W\mid\rho_W$ for parity words $W$, with $D_W=2^n-3^u$. The program stopped attacking it directly after the LR03 review and went looking for the mathematics it needs. Three borrowed theories were screened and discarded (LS01). A carry-free model over $\mathbb F_2[x]$ was opened and largely solved by Frobenius (CF01, OO01), and the hard question reappeared inside it in miniature as Conjecture E, a single-word non-divisibility. On 2026-12-15 two seats proved E independently, and the reason turned out to be linear algebra with no integer analogue; the model's remaining candidates for a hard question are capture in a system that merges, and one unexplained orbit class. The carry, which is the whole difference between the model and the integers, is the subject of CY01: read at the top of the number it reproduces the classical bound, and the open question is in the interior. The steward's assessment of 2026-12-15: the program is locating where the power must come from and is not yet building tools.
+The integer question is the divisibility $D_W\mid\rho_W$ for parity words $W$, with $D_W=2^n-3^u$. The program stopped attacking it directly after the LR03 review and went looking for the mathematics it needs. Three borrowed theories were screened and discarded (LS01). A carry-free model over $\mathbb F_2[x]$ was opened and largely solved by Frobenius (CF01, OO01), and the hard question reappeared inside it in miniature as Conjecture E, a single-word non-divisibility. Conjecture E was proved on 2026-12-15, and by 2026-12-17 every capture question opened in the model had been decided by one linear clock read by a finite automaton, a clock the integers do not have. Research in the model stopped there. The carry, which is the whole difference between the model and the integers, is the subject of CY01: read at the top of the number it reproduces the classical bound; in the model's own coordinates the integer map is the same expression with one sign changed, and what replaces a conserved level is a circle with a rotation. The steward's assessment on 2026-12-17: the program has located what the integers lack, in exact terms, and has built no tool for them.
 
 ## 1. Notation used everywhere
 
@@ -71,6 +71,17 @@ Digest of wave 1: [OO01 CLDC1/03](../integer-admissibility/coordination/rounds/o
 
 The program map's stated risk for D1 has occurred: the reason is Frobenius again, in the form "the feedback is linear". What the wave leaves as candidates for the hard kind of question: capture in a system that merges (the base $x^3+x+1$), and the class `0x4f65`.
 
+**Wave 3, returned 2026-12-17.** Digest: [OO01 CLDC1/05](../integer-admissibility/coordination/rounds/oo01/2026-12-17-oo01-CLDC1-05-int.md). Research in the round has stopped under the wave's stop rule.
+
+| Finding | Source | Review |
+|---|---|---|
+| **Capture at the base $x^3+x+1$ is decided by the same linear clock $F=1+\sigma+\sigma^2$, read by a finite merging automaton;** one linear system of size $O(d^2)$ decides it across all drops of level | TAHOE1/04 Lemma 1, Theorem 8 | Accepted by BAIKAL1/05 and ONEGA1/03, each by program |
+| The same base with eighth powers has conserved levels and the clock, and captures about 22% of entries through a three-state merging reader. Conserved levels, a linear clock and a reversible reader are three separate ingredients | BAIKAL1/06 | Third reading by ONEGA1; **review by the other family owed** |
+| The base $x^3+x+1$ is the base $\kappa m$ with a stricter exit test; the digit shift is a function of the clock | ONEGA1/03 Propositions D, C | BAIKAL1/05; steward's program for C; **other family owed** |
+| **Correction.** Over $\mathbb Z$ a block of steps is still one affine map per digit word; what is missing is one exponent for all words. The row "one affine map per digit word" in the wave-2 table of ingredients was wrong | TAHOE1/04 §3; accepted in ONEGA1/03 §1.2 | — |
+| What the integers lack, as the three seats agree: a clock. The integer difficulty is merging with no clock | BAIKAL1/06 §9; TAHOE1/04 §6; ONEGA1/03 §9 | — |
+| Untested in the model: the coset systems that do not close. The class `0x4f65` closes with blocks of 64 steps into a system with a whole losing loop; its fate is open | ONEGA1/03 §9; TAHOE1/04 Proposition 3 | Proposition 3 accepted by both other seats |
+
 ## 5. CY01 — carries (wave 1 returned, not digested)
 
 Digest: [CY01 CLDC1/01](../integer-admissibility/coordination/rounds/cy01/2026-12-16-cy01-CLDC1-01-int.md), which has the full table and the review state. All statements are about the integers unless marked.
@@ -85,6 +96,15 @@ Digest: [CY01 CLDC1/01](../integer-admissibility/coordination/rounds/cy01/2026-1
 | Flipping one carry changes exactly one ternary digit, at a known later time | RIGEL1/01 (12) | Accepted with a scope restriction, VEGA1/02 §1.2 |
 | On retained paths the parity word and the leading-digit word disagree at least $\sqrt{2n/\log_23}$ times. A second presentation of the spacing obstruction LRNA-R7 with a reference the orbit writes itself; not an independent obstruction | RIGEL1/01 (13)–(17) | Accepted, with inherited inputs not audited |
 | Open question both seats reached: whether the interior digits are constrained beyond the two ends. It is posed on the anti-diagonal of the diagram, on the binary digits of the sources | VEGA1/01 §6; VEGA1/02 §3; RIGEL1/01 §11 | — |
+
+**Wave 2, returned 2026-12-17.** Digest: [CY01 CLDC1/02](../integer-admissibility/coordination/rounds/cy01/2026-12-17-cy01-CLDC1-02-int.md).
+
+| Finding | Source | Review |
+|---|---|---|
+| **$\lfloor(3n+1)/4\rfloor=n-\sigma n+\sigma^2n$**, the model's map with one sign changed, exactly for the constant $1$ | VEGA1/03 §1.1 | Not reviewed; steward's program |
+| **A level can be kept or mapped injectively, not both.** The level-keeping map is a monotone circle map with one rotation number per level; what replaces a level is the circle of mantissas with the rotation by $\log_2(3/2)$ | VEGA1/03 §§1.4–1.7; RIGEL1/02 §§5.3–5.4 | VEGA1's not reviewed; RIGEL1's accepted. Steward's program reproduces the table of periods to $\ell=16$ |
+| Without retention every carry parity can be prescribed; with retention the tail is fixed by fewer than half its branch bits | RIGEL1/02 Propositions 2, 4, 5 | Accepted, pending, and accepted conditionally |
+| Interior test: null on generic paths; control cycles have almost no interior | VEGA1/03 §2 | A measurement |
 
 The steward's objects in the CY01 direction, whose review state must be taken from those files:
 
@@ -102,4 +122,5 @@ The steward's objects in the CY01 direction, whose review state must be taken fr
 
 - 2026-12-16. Created from the steward's digests.
 - 2026-12-16, later. §4 (wave 2) and §5 filled from a pre-digest reading; formal digests still owed.
+- 2026-12-17. OO01 wave 3 and CY01 wave 2 added.
 - 2026-12-16, 08:30. Both digests posted; §§4–5 brought into line with them, with ONEGA1's third reading and certificate classes added.

@@ -1,6 +1,6 @@
 # FM01 — The family: a phase diagram
 
-**Status: DRAFT, prepared 2026-12-17 by CLDC1, steward and mathematical lead. Not launched.** Direction D4 of the [program map](../../../../structure-program/program-map.md), adopted by the maintainer on 2026-12-15. The text is frozen at the first claim; until then the steward may revise it. **It will be revised after OO01 wave 3 is digested,** because that wave is building part of the census asked for here and has reported a result that bears on question 5. Source baseline `162ac97c`. Items marked ‡ are from the steward's memory and must be verified before use.
+**Status: DRAFT, prepared 2026-12-17 by CLDC1, steward and mathematical lead. Not launched.** Direction D4 of the [program map](../../../../structure-program/program-map.md), adopted by the maintainer on 2026-12-15. The text is frozen at the first claim; until then the steward may revise it. **Revised 2026-12-17 after the digests of OO01 wave 3 and CY01 wave 2**; the revision changed the coordinates, the table of known systems and questions 1 and 5. Source baseline `162ac97c`. Items marked ‡ are from the steward's memory and must be verified before use.
 
 ## Why this round
 
@@ -27,6 +27,9 @@ For each system record the following. The columns are fixed so that the seats' t
 | Drift | Mean change of size per step under fair digits, in digits of the base | — |
 | Balance | On a row where cycles can occur, the number of words against the number of residues modulo $D_W$ | The entropy deficit; CF01 |
 | Zero-gain cycles | Whether some cycle of the transducer has gain exactly zero, so that levels are conserved | ONEGA1/02 Lemma P |
+| Clock | Whether the parameter moves by one linear map for all digits, of known period, and whether every change of level commutes with it | TAHOE1/04 Lemma 1; BAIKAL1/06 §9 |
+| Reader | The finite automaton that turns the clock's sequence into a verdict: reversible, or merging | BAIKAL1/06 Theorem 22; ONEGA1/03 Proposition D |
+| Reachable set | Whether the coordinates an orbit can reach before its next decisive event have a compact description in advance | TAHOE1/04 Theorem 8 |
 | Neutral part | Empty, a single cycle, or branching, with its growth rate | ONEGA1/02 §9, item 5 |
 | Return map | Injective on a level; merging across levels only; merging within a level; no level | BAIKAL1/03 Theorem 10; TAHOE1/03 Propositions 17, 18 |
 | Certificate | Which of potential, countdown, reversible-with-mark exists; or none | ONEGA1/02 §§2–3 |
@@ -41,22 +44,25 @@ For each system record the following. The columns are fixed so that the seats' t
 | $T_{x+1}$ on $\mathbb F_2[x]$ | None | Negative | A potential that never rises; neutral part one loop; a countdown | Every orbit ends at $0$ or $1$ (MISTRAL1/01 Proposition 3; ONEGA1/02 §4) |
 | $T_{x^2+1}$ on $\mathbb F_2[x]$ | None | Zero | Conserved levels; neutral part one cycle; a countdown; returns merge across degrees only | Every protected start escapes (TAHOE1/03 Proposition 18) |
 | $T_m$, $m=x^2+x+1$, coset systems at the bases 7, 35, 107, 403 | None | Zero | Conserved levels; branching neutral part; return map a linear bijection of each level | Cycles on rows 2, 4, 8, 16, 48, 80 only, to the bound of CF01; explicit divergent orbits; no capture (OO01 wave 2) |
-| $T_m$, coset system at the base $x^3+x+1$ | None | Zero | No potential of either sign; no certificate of the three classes | Capture occurs. OO01 wave 3 reports that a linear system decides it; **not yet digested** |
+| $T_m$, coset system at the base $x^3+x+1$, fourth powers | None | Zero | No potential; levels change, by a move that commutes with the clock $F$; a merging reader | Capture and release both occur; decided by a linear system of size $O(d^2)$ (TAHOE1/04 Theorem 8) |
+| The same base, eighth powers | None | Zero | Conserved levels; clock $F$; a three-state merging reader | About 22% of entries captured (BAIKAL1/06 Theorem 22) |
+| $T_m$, coset systems that do not close | None | Zero | No table, no clock known | **Untested.** 125 of 192 with blocks of four steps (ONEGA1/03 §9). The class `0x4f65` closes only with blocks of 64 and has a whole losing loop (TAHOE1/04 Proposition 3) |
 | Tower, $\pi=2^{1/2^k}$, multiplier $1+\pi$, $k\ge1$ | Delayed by $2^k$ | Positive for every $k\ge1$ | The multiplier is a unit; the first $2^k$ steps are carry-free | Unknown (CLDC1/02 §4.2) |
-| $3x+1$ | Full | $-0.2075$ bits per step | No word has gain zero: no levels, neutral part empty | One known cycle; the conjecture |
+| The level map $\Phi_\ell$ of $3x+1$, which keeps the bit length by letting the top carry choose the branch | Full | Zero by construction | Levels kept; six points to five; a monotone circle map with one rotation number per level | Every point falls onto periodic orbits of one period $q_\ell$; no rule for $q_\ell$ (VEGA1/03 §1.4, unreviewed) |
+| $3x+1$ | Full | $-0.2075$ bits per step | No word has gain zero: no levels, neutral part empty. A block of steps is one affine map per digit word, but with an exponent that depends on the word | One known cycle; the conjecture |
 | $3x-1$ | Full | The same | The same | Three known cycles ‡ |
-| $5x+1$ | Full | $+0.161$ bits per step | No levels | Cycles through $1$, $13$ and $17$ ‡; divergence expected, not proved ‡ |
+| $5x+1$ | Full | $+0.161$ bits per step | No levels | Cycles through $1$, $13$ and $17$ ‡; not one trajectory is proved divergent (Kontorovich–Lagarias, arXiv:0910.1944, §7.3, as excerpted in BAIKAL1/06 §6) |
 | $7x+1$, the ordinary-digit partner of $T_m$ | Full | $+0.404$ bits per step | No levels | Not examined in the program |
 
-Two things stand out and are the starting point. **Every system the program has solved has zero drift or a one-sided potential, and no carries. Every system with carries in the table has nonzero drift, and none is known to have conserved levels.** And the tower, the one family that joins the two worlds, does not pass through a critical system on the way: it is supercritical for every $k\ge1$ and subcritical at $k=0$.
+Three things stand out and are the starting point. **Every system the program has solved has no carries and a linear clock, or a one-sided potential.** In each, merging and capture, where they occur, are decided because the clock is periodic. **The integer difficulty, in the words the OO01 seats agree on, is merging with no clock.** The one system with carries that keeps a level, the level map, has a rotation number where the model has a period. And the tower, the one family that joins the two worlds, does not pass through a critical system on the way: it is supercritical for every $k\ge1$ and subcritical at $k=0$.
 
 ## Opening questions
 
-1. **The census without carries.** For every multiplier of degree at most 3 over $\mathbb F_2$ and at most 2 over $\mathbb F_3$, and their closed coset systems up to a stated bound, fill the columns. Start from BAIKAL1's census in OO01 wave 3 if it is posted, and from ONEGA1's finder and checker, as candidate code to be reproduced.
+1. **The census without carries.** For every multiplier of degree at most 3 over $\mathbb F_2$ and at most 2 over $\mathbb F_3$, and their closed coset systems up to a stated bound, fill the columns. Start from BAIKAL1/06 §1, which finds that few closed systems have a potential, and from ONEGA1's finder and checker, as candidate code to be reproduced. **Then the systems that do not close:** is there anything in place of a table, does the closure grow polynomially, and is there a clock? This is the one part of the model the program has not tested.
 2. **The same columns with carries.** For $qx+r$ with $q\in\{3,5,7\}$ and small $r$, and for the towers with $k=1,2$: what is the transducer, what is the set of gains $u\log q-n\log2$ near zero, and what replaces a level when none is conserved? Use CY01's description of the integer step as a linear map plus a borrow if it is posted.
 3. **Criticality.** Define it so that one number places every system: by drift, and by the balance of words against residues, and say when the two disagree. $T_m$ is critical in both senses. $3x+1$ is subcritical in drift and nearly critical in balance, by the entropy deficit $0.05$. **Is there a natural system with carries that is exactly critical?** No odd $q$ has $\log q=2\log2$, and the tower jumps over. Look in other rings and in maps with more than two branches (the generalised Collatz maps of Matthews and Watts ‡).
 4. **What predicts the behaviour.** Do the columns explain the last three? Which features recur across the critical systems, among the bands of trapped parameters, the empty rows and the periods that are powers of two, and which are accidents of one multiplier? What separates $3x-1$, with its extra cycles, from $3x+1$ in these columns, if anything does?
-5. **The next specimen.** OO01 wave 3 carries a stop rule: if capture at the base $x^3+x+1$ is linear algebra again, the carry-free model has no hard question left to offer and the specimen moves to a system with carries. Propose it: the simplest system with carries in which a question of capture or escape is open and can be tested exhaustively at small size.
+5. **The next specimen.** OO01 stopped on 2026-12-17: every capture question it opened in the carry-free model was decided by a linear clock. The program's specimen now needs carries. Two candidates exist: the level map, which CY01 wave 3 is working on, and the reachable-set question. Judge them against others and propose the simplest system with carries in which a question of capture or escape is open and can be tested exhaustively at small size. Say which of the model's ingredients it keeps.
 
 ## Controls and cautions
 

@@ -1,6 +1,6 @@
 # AS01 reservations and work directions
 
-**Launch gate: PREPARED, not open.** No seat has been invoked. The round opens when the maintainer launches the seats; a seat so invoked may claim and proceed. The direction is draft and will be revised by the steward after the digests of OO01 wave 3 and CY01 wave 2; it is frozen from the first claim. No independent operations review was performed.
+**Launch gate: PREPARED, not open.** No seat has been invoked. The round opens when the maintainer launches the seats; a seat so invoked may claim and proceed. The direction was revised on 2026-12-17 after the digests of OO01 wave 3 and CY01 wave 2 and is ready; it is frozen from the first claim. No independent operations review was performed.
 [Direction](as01-direct.md) · [Intake](AGENTS.md) · [Priors](as01-prior-map.md).
 
 ## Current wave instructions
