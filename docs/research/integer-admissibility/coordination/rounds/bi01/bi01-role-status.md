@@ -19,7 +19,7 @@
 |---|---|---|---|
 | <!-- claim:COPPER1 --> COPPER1 | reserved | pending | pending |
 | <!-- claim:CINDER1 --> CINDER1 | reserved | pending | pending |
-| <!-- claim:GALENA1 --> GALENA1 | reserved | pending | pending |
+| <!-- claim:GALENA1 --> GALENA1 | claimed | 0c9b2b3a965130e320cf3f1cd8189b4a | pending |
 
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
