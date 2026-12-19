@@ -254,3 +254,152 @@ bits, max, start, endpoint, count>=bits 21 22 1184275 50021 7
 bits, max, start, endpoint, count>=bits 22 25 3257473 1393001 7
 retained [((2, 'tested'), 1313), ((2, 'zero'), 12), ((10, 'tested'), 6710), ((10, 'zero'), 133)] {10: (16, -514, 26, 41, 12, 31, 350, 1362087806, 12367941502), 2: (9, -108, 16, 71, 7, 71, 103, 372916, 700596)}
 ```
+
+## C · Two visits, preregistration
+
+Same command and limits. Positive shortcut $gx+c$ for $(g,c)=(3,1),(3,5),(5,1)$. Levels 8 through 100 for the first, 8 through 48 for both controls. Use all $m,j\ge1$ with $m+j=s$, $m$ native blocks, one even failure, $j$ more native blocks in the next lower level, pairwise distinct within each visit. Start at $s=h=\lceil\log_g N\rceil$, find the last nonempty total by monotonicity, abort above $6\ell$ on the upward search. Reconstruct each candidate by exact division. Direct comparison through level 15. Check RSS each level.
+
+Each list element $(a,b,p,d)$ denotes a real image $[a/p,b/p)$ with $p y=g^m x+d$. Intersect the two lists at the common entry $z$ where the old endpoint is $2z$. Count admissible final integers $y$ in the resulting intervals by their single residue modulo $g^{m+j}$. At $h$ compare with the expectation from shifting that residue independently uniformly in each final interval. This baseline counts interval membership only, without enforcing distinctness on the fictitious shift. No random numbers. The actual paths must pass the distinctness test. Record selected levels as $g,c,\ell,h,W$, one maximizing $(m,x,z,y)$, actual count at $h$, exact shifted expectation. Summaries include extrema of $W-h$ with witnesses, sum of counts at $h$, sum of exact expectations and its floor in thousandths.
+
+```python
+import signal,resource
+from fractions import Fraction
+signal.alarm(600)
+def budget():
+    assert resource.getrusage(resource.RUSAGE_SELF).ru_maxrss < 2**30
+def ceil(a,b):
+    return -(-a//b)
+def run(g,c,l):
+    N=2**(l-1)
+    low=g.bit_length()-1
+    h=0
+    while g**h<N:
+        h+=1
+    levels={N:[[(N,2*N,1,0)]],N//2:[[(N//2,N,1,0)]]}
+    def pieces(B,m):
+        rows=levels[B]
+        while len(rows)<=m:
+            new=[]
+            for a,b,p,d in rows[-1]:
+                A,E,D=g*a+c*p,g*b+c*p,g*d+c*p
+                R=p<<low
+                cut=2*B*R
+                if A<cut:
+                    new.append((A,min(E,cut),R,D))
+                if E>cut:
+                    new.append((max(A,cut),E,2*R,D))
+            assert len(new)<=len(rows)+1
+            rows.append(new)
+        return rows[m]
+    def step(x,B):
+        t=g*x+c
+        k=low+(t>=(B<<(low+1)))
+        z,r=divmod(t,1<<k)
+        if r: return None
+        assert x%2==1 and B<=z<2*B
+        return z
+    def distinct(x,B,s):
+        seen={x}
+        for _ in range(s):
+            x=step(x,B)
+            assert x is not None
+            if x in seen: return None
+            seen.add(x)
+        return x
+    def tally(s):
+        mod=g**s
+        hits=0
+        units=0
+        witness=None
+        cells=0
+        for m in range(1,s):
+            t=g**m
+            u=g**(s-m)
+            # Intersect the real entry intervals using the old and new charts.
+            A=sorted(pieces(N,m),key=lambda v:Fraction(v[0],v[2]))
+            C=sorted(pieces(N//2,s-m),key=lambda v:Fraction(v[0]-v[3],u))
+            i=j=0
+            while i<len(A) and j<len(C):
+                a,b,p,d=A[i]
+                f,k,r,e=C[j]
+                left=max(u*a+2*p*e,2*p*f)
+                right=min(u*b+2*p*e,2*p*k)
+                if left<right:
+                    cells+=1
+                    lowy=ceil(left,2*p*r)
+                    highy=ceil(right,2*p*r)
+                    units+=highy-lowy
+                    z0=d*pow(2*p,-1,t)%t
+                    res=(u*z0+e)*pow(r,-1,mod)%mod
+                    y=lowy+(res-lowy)%mod
+                    while y<highy:
+                        z,rem=divmod(r*y-e,u)
+                        assert rem==0
+                        x,rem=divmod(2*p*z-d,t)
+                        assert rem==0 and N<=x<2*N
+                        old=distinct(x,N,m)
+                        nxt=distinct(z,N//2,s-m)
+                        if old is not None and nxt is not None:
+                            assert old==2*z and nxt==y and step(old,N) is None
+                            hits+=1
+                            if witness is None: witness=(m,x,z,y)
+                        y+=mod
+                if u*b<=2*p*(k-e): i+=1
+                if u*b>=2*p*(k-e): j+=1
+        return hits,Fraction(units,mod),witness,cells
+    s=h
+    base=tally(h)
+    ans=base
+    while not ans[0] and s>2:
+        s-=1
+        ans=tally(s)
+    if ans[0]:
+        while True:
+            last=tally(s+1)
+            if not last[0]: break
+            ans=last
+            s+=1
+            assert s<=6*l
+    else: s=0
+    if l<=15:
+        mx=0
+        ct=0
+        for x in range(N,2*N):
+            y=x
+            seen={x}
+            while True:
+                t=step(y,N)
+                if t is None or t in seen: break
+                seen.add(t)
+                y=t
+            m=len(seen)-1
+            if not m or y%2: continue
+            z=y//2
+            seen={z}
+            while True:
+                t=step(z,N//2)
+                if t is None or t in seen: break
+                seen.add(t)
+                z=t
+            j=len(seen)-1
+            if j:
+                mx=max(mx,m+j)
+                ct+=m<h and j>=h-m
+        assert mx==s and ct==base[0],(g,c,l,mx,s,ct,base)
+    return h,s,ans[2],base[0],base[1]
+for g,c,end in [(3,1,100),(3,5,48),(5,1,48)]:
+    total=0
+    expected=0
+    best=(-100,)
+    worst=(100,)
+    for l in range(8,end+1):
+        budget()
+        h,s,w,n,e=run(g,c,l)
+        total+=n
+        expected+=e
+        best=max(best,(s-h,l,h,s,w))
+        worst=min(worst,(s-h,l,h,s,w))
+        if l in (8,16,21,22,32,48,64,80,100):
+            print(g,c,l,h,s,w,n,e)
+    print('summary',g,c,end,worst,best,total,expected,1000*expected.numerator//expected.denominator)
+```
