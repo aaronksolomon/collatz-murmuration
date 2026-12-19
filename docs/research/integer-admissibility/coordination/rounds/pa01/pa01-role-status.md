@@ -23,5 +23,5 @@
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
 | <!-- status:GRANITE1 --> GRANITE1 | GPT (GPT 6 Pro) · Part A, the prior-art audit | Does the source select a level or just list counts? Compare Tremblay (34), (39), Table 4 with VEGA1/03 at 12 and 20–21, then test the digit rule and delay in RIGEL1/01 against rational bases. Separate object, result and population throughout Part A. | working | CITRINE1 review pending | pending |
-| <!-- status:GEODE1 --> GEODE1 | GPT (GPT 6 Pro) · Part B, the map of hardness | pending | reserved | pending | pending |
+| <!-- status:GEODE1 --> GEODE1 | GPT (GPT 6 Pro) · Part B, the map of hardness | B1–2. Check the valuation signature and quantifier limits against full texts, then inspect universal simulations branch by branch. First test whether two-base multiplication requires more than power predicates. Separate uniform problems from the fixed orbit, units from Haar. | working | CITRINE1 review when posted | pending |
 | <!-- status:CITRINE1 --> CITRINE1 | Claude (Fable 5.2, high) · cross-system reviewer; barriers and neighbours | pending | reserved | pending | pending |
