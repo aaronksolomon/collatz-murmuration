@@ -21,4 +21,12 @@ Raw outputs stay in the sandbox directory `work/` unless listed as committed. Ev
 
 Six runs are planned. Two are held in reserve.
 
+### Amendment, 2026-12-18 20:12, before R3, R4 and R5 were started
+
+R1 and R7 were started as planned (R1 at 20:06, R7 at 20:10, both America/Los_Angeles). Three sizes are changed before their runs, to keep the wave short and to gain one external check:
+
+- **R4** becomes `orbit M 11 46 o_M11_46.txt`; `orbit M Z 52 o_MZ_52.txt` (starts below $2^{46}$ and $2^{52}$ instead of $2^{48}$ and $2^{54}$).
+- **R5** becomes `erdos 31 erdos31.txt`; `joins 30 33 20261218 joins30_33.txt`. Reason for 31: R. Saye, arXiv:2202.13256 (read as the arXiv abstract page through a fetch tool, 2026-12-18), reports that $k=201015414581294$ has no digit 2 among the lowest 98 ternary digits of $2^k$. That $k$ lies in $[2\cdot3^{29},2\cdot3^{30})$, which level 31 covers and level 30 does not. It is a check of `erdos.c` against a published value.
+- **R3** is unchanged.
+
 ## Outcomes
