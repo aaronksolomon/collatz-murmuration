@@ -521,3 +521,14 @@ for z in (130,43):
     print('join',z,c(z),Q(4*65))
 print('empty visit',8//2,(4*4-1)//3)
 ```
+
+### D · Outcome
+
+Exit 0. All path and time assertions passed. The displayed maximum includes the stream in reverse traversal order. At 65 the two predecessor bits are different. The last row shows why an initial failure can deceive the parser, with 4 admitting 5 as an in-level predecessor.
+
+```text
+[('several_failures', 19992), ('tested', 131069), ('with_bit', 21315), ('with_failure', 43681)] (11, -16647, (16647, 14455, 43, 15, (0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 1)))
+join 130 0 0
+join 43 1 0
+empty visit 4 5
+```
