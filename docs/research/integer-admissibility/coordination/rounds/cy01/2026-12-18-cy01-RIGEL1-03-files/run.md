@@ -434,3 +434,90 @@ summary 3 5 48 (-2, 8, 5, 3, (1, 209, 79, 92)) (5, 38, 24, 29, (9, 253653849381,
 5 1 48 21 21 (5, 244839998544587, 93399047296367, 103693772786484) 4 1407374883553233/476837158203125
 summary 5 1 48 (-2, 15, 7, 5, (1, 16971, 10607, 12949)) (3, 10, 4, 7, (3, 751, 367, 449)) 116 53168480315813843/476837158203125 111502
 ```
+
+## D · Blind reversal of whole visits, preregistration
+
+Same command and limits. Standard positive $3x+1$, every start $3\le x<2^{17}$. Follow the maximal prefix of complete actions in 64 shortcuts above two with every failure immediately preceded by success. Stop before a disallowed action. Build the ambiguous-entry stream by directly evaluating the ternary suffix definition, then use the endpoint and length to reverse without the forward schedule. Assert the entire path, including event times, on the way back. Count tests, exits, multiple exits and streams used, recording a longest stream with smallest start. Check both arrivals at 65 and the empty-visit boundary. RSS checkpoint each 4096 starts. A zero-action prefix is a trivial check and is included in the total.
+
+```python
+import signal,resource
+from collections import Counter
+signal.alarm(600)
+def budget():
+    assert resource.getrusage(resource.RUSAGE_SELF).ru_maxrss < 2**30
+def base(x):
+    return 1<<(x.bit_length()-1)
+def c(x):
+    t=1
+    e=0
+    while x//t>=3:
+        e^=(x//t%3==1 and 2*(x%t)<t)
+        t*=3
+    return e
+def Q(x):
+    e=0
+    while x>=3:
+        e^=x%6==2
+        x//=3
+    return e
+def trial(x):
+    p=[x]
+    times=[0]
+    ok=False
+    supplied=[]
+    failures=0
+    while times[-1]<64:
+        y=p[-1]
+        t=3*y+1
+        k=1+(t>=4*base(y))
+        good=t%(2**k)==0
+        if not good and not ok: break
+        if good:
+            z=t>>k
+        else:
+            z=t//2 if y%2 else y//2
+            k=1
+        if z<=2 or times[-1]+k>64: break
+        if not good:
+            failures+=1
+            if z%2 and 2*z<3*base(z) and z%3==2:
+                supplied.append(c(y))
+        ok=good
+        p.append(z)
+        times.append(times[-1]+k)
+    stream=tuple(reversed(supplied))
+    z=p[-1]
+    n=times[-1]
+    start=(x,z,n,failures,stream)
+    while n:
+        B=base(z)
+        k=1+(2*z<3*B)
+        y,r=divmod((z<<k)-1,3)
+        if r:
+            k=1
+            y=2*z
+            if z%2 and 2*z<3*B and z%3==2:
+                if Q(4*z)^supplied.pop():
+                    y=(2*z-1)//3
+        z=y
+        n-=k
+        p.pop()
+        times.pop()
+        assert n==times[-1] and z==p[-1]
+    assert not supplied and len(p)==1 and z==x
+    return start
+hist=Counter()
+best=(-1,)
+for x in range(3,2**17):
+    if x%4096==0: budget()
+    a=trial(x)
+    hist['tested']+=1
+    hist['with_failure']+=a[3]>0
+    hist['several_failures']+=a[3]>=2
+    hist['with_bit']+=len(a[4])>0
+    best=max(best,(len(a[4]),-x,a))
+print(sorted(hist.items()),best)
+for z in (130,43):
+    print('join',z,c(z),Q(4*65))
+print('empty visit',8//2,(4*4-1)//3)
+```
