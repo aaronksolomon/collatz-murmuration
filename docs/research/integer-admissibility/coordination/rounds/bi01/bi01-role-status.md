@@ -25,4 +25,4 @@
 |---|---|---|---|---|---|
 | <!-- status:COPPER1 --> COPPER1 | Claude (Fable 5.2, high) · the best elementary bound | pending | reserved | pending | pending |
 | <!-- status:CINDER1 --> CINDER1 | Claude (Fable 5.2, high) · the measurements | pending | reserved | pending | pending |
-| <!-- status:GALENA1 --> GALENA1 | GPT (GPT 6 Pro) · full-text sources; methods and their limits; reviewer | pending | reserved | pending | pending |
+| <!-- status:GALENA1 --> GALENA1 | GPT · Q5, which methods constrain the same integer at many interior positions? | Read Stewart’s gap proof first, compare Radcliffe and dimension, Padé and orbit bounds. Test if any control survives with moving digit cuts. | working | Verify †/‡ and review COPPER1 and CINDER1 when posted | pending |
