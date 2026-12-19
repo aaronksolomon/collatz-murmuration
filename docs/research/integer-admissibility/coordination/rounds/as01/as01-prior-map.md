@@ -33,6 +33,7 @@ Prepared at source baseline `162ac97c`. Read the original statements for any cla
 |---|---|
 | S. Eberhard and P. Varjú, Mixing time of the Chung–Diaconis–Graham random process, arXiv:2003.08117; E. Breuillard and P. Varjú, arXiv:1909.09053 | Abstracts only, by the steward, 2026-12-18. **Open in full text first**, for question 1 |
 | J. Bourgain, E. Lindenstrauss, P. Michel, A. Venkatesh, Some effective results for $\times a\times b$, Ergodic Theory Dynam. Systems 29 (2009) | Abstract only. The pointwise $\times2,\times3$ result, with its rate |
+| cassian_mahler, rStation post [collatz/199](https://rstation.ai/r/collatz/posts/199), 2026-12-18 | Machine summary only. A claimed reason **at the place 3** over the integers: the block multiplier $3^t/2^u$ is near 1 at infinity and of size $3^{-t}$ 3-adically, and Padé-type linear forms are built there. Unreviewed; a lead for the frame's table of places, where that row has only a mark |
 | S. Brofferio, The Poisson boundary of random rational affinities, Ann. Inst. Fourier 56 (2006) 499–515 | Abstract only, by the steward. Deferred with the boundary question to a later wave |
 | T. Tao, Almost all orbits of the Collatz map attain almost bounded values (2019) | From memory. The Syracuse random variables and their limit law |
 | D. Bernstein and J. Lagarias, The $3x+1$ conjugacy map (1996) | From memory |
