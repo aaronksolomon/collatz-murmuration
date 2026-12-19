@@ -35,4 +35,9 @@ R1 and R7 were started as planned (R1 at 20:06, R7 at 20:10, both America/Los_An
 - **Clock correction.** The first amendment was written at about 20:07, not 20:12; the log has R1 starting at 20:06:00 and R7 at 20:07:23.
 - `analyze.py` only reads the outputs of R1 to R5 and prints tables. Its exact counting formulas (digit dynamic programming, word counts of the 3/2-shift) are not runs.
 
+### Third amendment, 2026-12-18 20:40 (from the system clock), before R8 was started
+
+- **R8, added** (the last of the eight): `python3 -I polydigits.py polydigits.txt 6 7 10 11 19`. Domain: the bases $x^2+x$, $x^2+x+1$, $x^3+x$, $x^3+x+1$, $x^4+x+1$ in $\mathbb F_2[x]$, multiplier $x$, every $1\le n<2^{14}$. Predicate: the number of nonzero base-$h$ digits of $x^n$; least value per range $[2^k,2^{k+1})$ and value at $n=2^k$. Purpose: the independent rerun COPPER1/01 §9 asks of CINDER1 for run 1, part B. Written from the definition without reading `run1.py`. Limit expected: under one minute.
+- The times given in the first two amendments were typed from memory and are a few minutes off; the commit times and `out/runs.log` are the record.
+
 ## Outcomes
