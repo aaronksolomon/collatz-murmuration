@@ -74,3 +74,11 @@ The entries are kept as written. These corrections apply; the [conjecture ledger
 5. **Form F.** The conjecture is Conjecture 1.1 of H. Yu, arXiv:1811.11073v3.
 6. **Form O for the Collatz map** is the classical statement that every orbit is eventually periodic, and no weaker.
 7. **Digit counts are the wrong measure for runs.** A long run of odd steps pays any bound on the number of nonzero digits by itself. Adjacent digit changes are the measure that sees through a run (GCR1/01 §3.2).
+
+## 2026-12-18, 20:00. Two leads from the maintainer's literature agent
+
+Neither was read in full by the steward: the first through a machine summary of the page, the second through [EXTLIT1/01](../integer-admissibility/coordination/rounds/cy01/2026-12-18-cy01-EXTLIT1-01-rev.md).
+
+- **Padé approximation was missing from the steward's list of methods,** and it is the one that has reached power strength at a single point for bases 2 and 3 (the bound $0.5803^k$ for the distance from $(3/2)^k$ to an integer). A forum thread of 2026-12-18, rStation post [collatz/199](https://rstation.ai/r/collatz/posts/199), claims a 3-adic version for Collatz cycles built from repeated blocks, with a 2-adic dual. If its mechanism is sound it is a reason at the place 3 that exists over the integers, which the program's table of places lacks. Entered in the prior maps of BI01 and AS01 and in PA01's direction as a lead.
+- **A claimed power saving for one orbit:** additive energy $O(N^{3-c})$ for $N$ consecutive states, uniformly in the start (rStation paper 357). This has the shape "pointwise, power strength" for a statistic of a single orbit. Entered in BI01's prior map and PA01's direction for a verdict.
+- **A measure worth borrowing from the thread:** it scores a family of excluded words by its entropy in bits per step against the row's $0.94995$. That turns "how much of a row has a structural reason" into a number.
