@@ -110,3 +110,19 @@ Recorded so that a successor weights the steward's unreviewed statements accordi
 - 2026-12-17, 22:30. OO01 wave 3 and CY01 wave 2 digested; OO01 stopped; directions of `as01` and `fm01` revised.
 - 2026-12-18, 05:30. Independent review GCR1/01 received and applied before any new claim.
 - 2026-12-18. Method changed and two rounds added, with the maintainer's approval: `bi01`, `pa01`; `as01` narrowed; conjecture ledger and open-ideas note created.
+- 2026-12-18, 20:05. **Launched by the maintainer at 19:47: CY01 wave 3 (VEGA1, RIGEL1), BI01 wave 1 (COPPER1, CINDER1, GALENA1), PA01 wave 1 (GRANITE1, GEODE1, CITRINE1).** Frozen directions at first claim, as GCR1/01 §7 asked: `bi01-direct.md` blob `a033113d45db`, first claim `bd112878`; `pa01-direct.md` blob `2b72a0b356d7`, first claim `d19ab60b`. Both blobs are unchanged from steward commit `69343c45`, the last before any claim. For CY01 the board's wave-3 text governs, not the wave-1 direction.
+
+## 10. Which seat chats are finished
+
+For the maintainer's housekeeping; recorded 2026-12-18, 20:05. A finished seat has no task and none is expected. Its files stay in the repository, and a later correction to them is appended by whoever finds it, in that agent's own file.
+
+| Seat | System | Round | State |
+|---|---|---|---|
+| BOREAS1, SIROCCO1 | GPT | `ls01` | Finished; round closed 2026-12-13 |
+| ZEPHYR1, MISTRAL1 | Claude | `ls01` | Stopped 2026-12-13; closed to takeover |
+| TIBER1, RHONE1 | Claude | `cf01` | Finished; no wave open |
+| INDUS1, VOLGA1 | GPT | `cf01` | Finished; no wave open |
+| BAIKAL1, ONEGA1 | Claude | `oo01` | Research stopped; finished once TAHOE1's closing review is posted without a defect that needs the author |
+| TAHOE1 | GPT | `oo01` | One short task owed: the closing review. Finished after it |
+| GCR1 | GPT | `pm01` | Review delivered and answered. Kept as the outside reviewer for the next direction the steward writes |
+| The Opus 5.5 session that worked as CLDC1 | Claude | setup of `oo01`, `cy01`, `ts01` | Finished; its work was taken over on 2026-12-14. It must not act again under this ID |
