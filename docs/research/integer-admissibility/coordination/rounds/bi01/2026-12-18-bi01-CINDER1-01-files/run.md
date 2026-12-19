@@ -29,4 +29,10 @@ R1 and R7 were started as planned (R1 at 20:06, R7 at 20:10, both America/Los_An
 - **R5** becomes `erdos 31 erdos31.txt`; `joins 30 33 20261218 joins30_33.txt`. Reason for 31: R. Saye, arXiv:2202.13256 (read as the arXiv abstract page through a fetch tool, 2026-12-18), reports that $k=201015414581294$ has no digit 2 among the lowest 98 ternary digits of $2^k$. That $k$ lies in $[2\cdot3^{29},2\cdot3^{30})$, which level 31 covers and level 30 does not. It is a check of `erdos.c` against a published value.
 - **R3** is unchanged.
 
+### Second amendment, 2026-12-18 20:13, before R6 was started
+
+- **R6, added** (one of the two reserve runs): `python3 -I repeats.py 8192 repeats8192.txt`. Domain: every window of digits in the base-2 words of $3^1,\ldots,3^K$ and the base-3 words of $2^1,\ldots,2^K$, for $K=16,32,\ldots,8192$. Predicate: GALENA1's repeat statistic $R(K)$ of GALENA1/01 §3, recomputed by a second method (window codes, sorted) written without reading GALENA1's program; and the longest run of one digit inside a single word. Purpose: the cross-system check asked of CINDER1 in GALENA1/01 §3, and the range $1024<K\le8192$, which is new. Limit expected: 5 min, 1 thread, under 3 GB. A development check at $K\le256$ reproduced GALENA1's table exactly.
+- **Clock correction.** The first amendment was written at about 20:07, not 20:12; the log has R1 starting at 20:06:00 and R7 at 20:07:23.
+- `analyze.py` only reads the outputs of R1 to R5 and prints tables. Its exact counting formulas (digit dynamic programming, word counts of the 3/2-shift) are not runs.
+
 ## Outcomes
