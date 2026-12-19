@@ -1,0 +1,16 @@
+R1 start 2026-12-19T04:06:00Z : ./joint 35 joint35.txt
+R7 start 2026-12-19T04:07:23Z : python3 -I USER_HOME/collatz_project/docs/research/integer-admissibility/coordination/rounds/bi01/2026-12-18-bi01-CINDER1-01-files/interior.py 40 100000 1009 200 1000000 interior.txt
+R1 end 2026-12-19T04:13:52Z wall 472 s peak_rss_kb 2156 exit 0
+R2 start 2026-12-19T04:13:52Z : ./powers 100000 powers100000.txt
+R2 end 2026-12-19T04:22:17Z wall 505 s peak_rss_kb 1964 exit 143
+R3 start 2026-12-19T04:22:18Z : ./r3.sh
+R3 end 2026-12-19T04:26:34Z wall 256 s peak_rss_kb 3388 exit 0
+R4 start 2026-12-19T04:26:34Z : ./r4.sh
+R7 end 2026-12-19T04:27:37Z wall 1214 s peak_rss_kb 407260 exit 0
+R6 start 2026-12-19T04:27:38Z : python3 -I USER_HOME/collatz_project/docs/research/integer-admissibility/coordination/rounds/bi01/2026-12-18-bi01-CINDER1-01-files/repeats.py 8192 repeats8192.txt
+R6 end 2026-12-19T04:28:16Z wall 38 s peak_rss_kb 2016380 exit 0
+R4 end 2026-12-19T04:32:57Z wall 383 s peak_rss_kb 3360 exit 0
+R5 start 2026-12-19T04:32:57Z : ./r5.sh
+R5 end 2026-12-19T04:37:03Z wall 246 s peak_rss_kb 3380 exit 0
+R8 start 2026-12-19T04:40:30Z : python3 -I USER_HOME/collatz_project/docs/research/integer-admissibility/coordination/rounds/bi01/2026-12-18-bi01-CINDER1-01-files/polydigits.py polydigits.txt 6 7 10 11 19
+R8 stopped by the seat at about 2026-12-19T04:45:44Z after about 314 s; no output (the wrapper was stopped with it and logged no end line)

@@ -1,0 +1,17 @@
+steward line 2: least share of ones of 3^k for 50<=k<=5000 is 0.4118 at k=53; below 0.41: 0
+A 3^k base 2: z mean -0.0063 sd 1.0065 min -3.93 max 4.78 (iid normal extreme 4.68) KS p 0.017 lag1-3 autocorr +0.3395 +0.1118 +0.0397
+    longest run of ones minus log2(len): mean -0.678; of zeros: -0.670; record run1 29 at k=20171, record run0 30 at k=43809; log2(total bits) 31.3
+    adjacent changes: z mean -0.0059 sd 0.9964 min -3.86
+C 5^k base 2: z mean +0.0020 sd 1.0077 min -4.52 max 4.52 (iid normal extreme 4.68) KS p 0.343 lag1-3 autocorr +0.1954 +0.0391 +0.0034
+    longest run of ones minus log2(len): mean -0.668; of zeros: -0.659; record run1 30 at k=34297, record run0 33 at k=10669; log2(total bits) 31.9
+    adjacent changes: z mean -0.0021 sd 0.9990 min -4.26
+R N0*3^k base 2: z mean -0.0050 sd 0.9966 min -3.94 max 4.06 (iid normal extreme 4.68) KS p 0.542 lag1-3 autocorr +0.3258 +0.1072 +0.0407
+    longest run of ones minus log2(len): mean -0.649; of zeros: -0.641; record run1 31 at k=20454, record run0 28 at k=31742; log2(total bits) 31.3
+    adjacent changes: z mean +0.0011 sd 1.0016 min -3.95
+X m^k base x: share of ones: median 0.0237, min 0.000046 (3 ones at powers of two), max 0.6754; sum of ones over k<=1e5 / sum of lengths 0.0375
+B 2^k base 3: nonzero share min 0.5429; z mean +0.0070 sd 1.0006 min -4.28 max 3.90 KS p 0.006 lag1-3 +0.2457 +0.2497 +0.0606
+    digit 2: z mean +0.0036 sd 0.9972 min -3.99; least count of 2s for k>=50: 9
+    k<=1e5 with no digit 2: [2, 8] ; max lowest-2 position 27 at k = 25458
+    longest run0 minus log3(len): mean -0.341 record 19 at k=41045
+    longest run1 minus log3(len): mean -0.345 record 20 at k=54953
+    longest run2 minus log3(len): mean -0.345 record 20 at k=54954

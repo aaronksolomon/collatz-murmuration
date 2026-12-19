@@ -1,0 +1,59 @@
+K 4 min 3 count 1 argmin 18 s2 2 s3 1 a 5 b 1 sec 0.0 next 4 count 3 next 5 count 5 next 6 count 5 next 7 count 1
+K 5 min 4 count 3 argmin 32 s2 1 s3 3 a 5 b 1 sec 0.0 next 5 count 4 next 6 count 8 next 7 count 10
+K 6 min 4 count 3 argmin 64 s2 1 s3 3 a 5 b 1 sec 0.0 next 5 count 5 next 6 count 11 next 7 count 18
+K 7 min 4 count 1 argmin 162 s2 3 s3 1 a 4 b 2 sec 0.0 next 5 count 6 next 6 count 9 next 7 count 25
+K 8 min 5 count 7 argmin 256 s2 1 s3 4 a 4 b 2 sec 0.0 next 6 count 8 next 7 count 28
+K 9 min 4 count 1 argmin 513 s2 2 s3 2 a 4 b 2 sec 0.0 next 5 count 5 next 6 count 9 next 7 count 39
+K 10 min 5 count 1 argmin 1026 s2 2 s3 3 a 4 b 2 sec 0.0 next 6 count 9 next 7 count 18
+K 11 min 6 count 12 argmin 2052 s2 2 s3 4 a 4 b 2 sec 0.0 next 7 count 21
+K 12 min 6 count 8 argmin 4374 s2 5 s3 1 a 4 b 2 sec 0.0 next 7 count 28
+K 13 min 6 count 2 argmin 8192 s2 1 s3 5 a 4 b 2 sec 0.0 next 7 count 13
+K 14 min 7 count 8 argmin 16768 s2 3 s3 4 a 4 b 2 sec 0.0
+K 15 min 5 count 1 argmin 32832 s2 2 s3 3 a 4 b 2 sec 0.0 next 6 count 2 next 7 count 12
+K 16 min 5 count 1 argmin 65664 s2 2 s3 3 a 4 b 2 sec 0.0 next 6 count 2 next 7 count 9
+K 17 min 6 count 2 argmin 131220 s2 4 s3 2 a 4 b 2 sec 0.0 next 7 count 4
+K 18 min 7 count 1 argmin 295488 s2 4 s3 3 a 4 b 2 sec 0.0
+K 19 min 7 count 2 argmin 531456 s2 4 s3 3 a 4 b 2 sec 0.0
+K 20 min 7 count 3 argmin 1062912 s2 4 s3 3 a 4 b 2 sec 0.0
+K 21 min 8 count 3 argmin 2125824 s2 4 s3 4 a 4 b 3 sec 0.0
+K 22 min 7 count 1 argmin 4785156 s2 5 s3 2 a 4 b 2 sec 0.0
+K 23 min 7 count 1 argmin 9570312 s2 5 s3 2 a 4 b 2 sec 0.0
+K 24 min 9 count 6 argmin 16842816 s2 3 s3 6 a 5 b 3 sec 0.0
+K 25 min 8 count 1 argmin 33554432 s2 1 s3 7 a 4 b 3 sec 0.0
+K 26 min 9 count 4 argmin 67141632 s2 2 s3 7 a 5 b 3 sec 0.0
+K 27 min 8 count 1 argmin 134283264 s2 2 s3 6 a 4 b 3 sec 0.0
+K 28 min 7 count 1 argmin 272630016 s2 3 s3 4 a 4 b 2 sec 0.0
+K 29 min 9 count 2 argmin 545259520 s2 2 s3 7 a 5 b 3 sec 0.0
+K 30 min 9 count 1 argmin 1077940224 s2 3 s3 6 a 5 b 3 sec 0.0
+K 31 min 10 count 3 argmin 2155880448 s2 3 s3 7 a 5 b 4 sec 0.0
+K 32 min 11 count 10 argmin 4294968384 s2 3 s3 8 a 6 b 4 sec 0.0
+K 33 min 10 count 1 argmin 10737942552 s2 5 s3 5 a 5 b 4 sec 0.0
+K 34 min 11 count 14 argmin 17448305184 s2 4 s3 7 a 6 b 4 sec 0.0
+K 35 min 11 count 3 argmin 34896609792 s2 3 s3 8 a 6 b 4 sec 0.0
+K 36 min 12 count 10 argmin 69793615872 s2 5 s3 7 a 6 b 5 sec 0.0
+K 37 min 12 count 1 argmin 198776471553 s2 8 s3 4 a 6 b 5 sec 0.2
+K 38 min 12 count 17 argmin 282561871872 s2 6 s3 6 a 6 b 5 sec 0.2
+K 39 min 12 count 2 argmin 567212654592 s2 6 s3 6 a 6 b 5 sec 0.2
+K 40 min 11 count 1 argmin 1099528404993 s2 3 s3 8 a 6 b 4 sec 0.1
+K 41 min 12 count 1 argmin 2543056846848 s2 6 s3 6 a 6 b 5 sec 0.2
+K 42 min 12 count 1 argmin 4432477814784 s2 5 s3 7 a 6 b 5 sec 0.2
+K 43 min 13 count 2 argmin 9414576701568 s2 5 s3 8 a 7 b 5 sec 0.3
+K 44 min 12 count 1 argmin 20342038921218 s2 6 s3 6 a 6 b 5 sec 0.2
+K 45 min 14 count 1 argmin 53379196784640 s2 9 s3 5 a 7 b 6 sec 0.4
+K 46 min 13 count 1 argmin 70368744259584 s2 3 s3 10 a 7 b 5 sec 0.3
+K 47 min 13 count 1 argmin 142532801462304 s2 7 s3 6 a 7 b 5 sec 0.3
+K 48 min 14 count 2 argmin 457542866075652 s2 7 s3 7 a 7 b 6 sec 0.5
+K 49 min 13 count 1 argmin 846629607309312 s2 7 s3 6 a 7 b 5 sec 0.3
+K 50 min 13 count 1 argmin 1306236993684480 s2 7 s3 6 a 7 b 5 sec 0.3
+K 51 min 15 count 5 argmin 2264994226537488 s2 10 s3 5 a 8 b 6 sec 1.2
+K 52 min 15 count 4 argmin 5629500609003522 s2 5 s3 10 a 8 b 6 sec 1.4
+K 53 min 15 count 10 argmin 9341451062288388 s2 9 s3 6 a 8 b 6 sec 1.6
+K 54 min 15 count 7 argmin 18014398643699712 s2 2 s3 13 a 8 b 6 sec 1.5
+K 55 min 16 count 10 argmin 36031000471474176 s2 6 s3 10 a 8 b 7 sec 4.2
+K 56 min 16 count 1 argmin 72062011411808256 s2 5 s3 11 a 8 b 7 sec 4.3
+K 57 min 16 count 2 argmin 150308187320107008 s2 8 s3 8 a 8 b 7 sec 4.8
+K 58 min 15 count 1 argmin 306244843448303616 s2 5 s3 10 a 8 b 6 sec 2.7
+K 59 min 16 count 1 argmin 900733196939821056 s2 8 s3 8 a 8 b 7 sec 5.9
+K 60 min 16 count 3 argmin 1765974004021067778 s2 7 s3 9 a 8 b 7 sec 7.1
+K 61 min 16 count 2 argmin 2305843422201709056 s2 7 s3 9 a 8 b 7 sec 7.9
+K 62 min 18 count 10 argmin 4611686844403418112 s2 7 s3 11 a 9 b 8 sec 60.1
