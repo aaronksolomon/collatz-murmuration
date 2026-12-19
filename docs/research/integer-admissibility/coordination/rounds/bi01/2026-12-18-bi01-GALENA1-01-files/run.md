@@ -141,3 +141,57 @@ scan(2, 3, 1024)
 scan(4, 2, 32)
 print("peak bytes on Darwin", resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
 ```
+
+**Outcome 2.** Exit 0. Raw stdout follows. Lines give multiplier, base, horizon, digit count, then first absent length with unique-window count, powers-of-two records, one witness and onsets (the first exponent with a collision for each length from 1 onward). Treat results as provisional until reproduction.
+
+```text
+3 2 1024 832301
+no repeat 42 790814
+records {2: 1, 4: 3, 8: 6, 16: 9, 32: 15, 64: 19, 128: 24, 256: 30, 512: 32, 1024: 41}
+longest (41, (346, 65), (894, 1292)) first violation None
+onsets [1, 3, 4, 5, 6, 7, 10, 10, 10, 18, 18, 18, 25, 25, 25, 39, 39, 49, 49, 66, 67, 89, 89, 89, 150, 150, 150, 150, 150, 150, 485, 485, 614, 757, 757, 894, 894, 894, 894, 894, 894]
+2 3 1024 331624
+no repeat 22 310443
+records {2: 1, 4: 1, 8: 3, 16: 5, 32: 9, 64: 11, 128: 14, 256: 16, 512: 17, 1024: 21}
+longest (21, (628, 336), (730, 37)) first violation None
+onsets [2, 5, 6, 10, 16, 25, 26, 26, 26, 42, 63, 66, 93, 93, 146, 146, 318, 596, 611, 730, 730]
+4 2 32 1088
+no repeat 64 2
+records {2: 3, 4: 7, 8: 15, 16: 31, 32: 63}
+longest (63, (32, 0), (32, 1)) first violation (21, (11, 0), (11, 1))
+onsets [1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13, 13, 14, 14, 15, 15, 16, 16, 17, 17, 18, 18, 19, 19, 20, 20, 21, 21, 22, 22, 23, 23, 24, 24, 25, 25, 26, 26, 27, 27, 28, 28, 29, 29, 30, 30, 31, 31, 32, 32]
+peak bytes on Darwin 243351552
+```
+
+## Run 3 · preregistration
+
+Independent exact reproduction of Run 2 using the sandbox V8 JavaScript cell, with native BigInt conversion to strings, scanning from the leading end and comparing exact string keys. Same domains, resolution, hypothesis and controls. Command is the following cell, 90-second deadline, 1.1 million key cap in each table, below the 8 GB allowance. For $r\ge3$, a violation is equivalent to $b^{r-3}\ge K^5$. Output the entire onset vector, final no-match count, cumulative unique insertions and final witness digits. On any difference retain the raw outputs and resolve before using them.
+
+```js
+const start=Date.now();
+for(const [a,b,L] of [[3,2,1024],[2,3,1024],[4,2,32]]){
+  let w=[],x=1n;
+  for(let k=1;k<=L;k++){x*=BigInt(a);w.push(x.toString(b))}
+  let count=0,level=[],last='',fail=null,distinct=0;
+  for(let r=1;r<=w[L-1].length+1;r++){
+    let keys=new Map(),hit=false;
+    outer: for(let k=1;k<=L;k++){
+      if(Date.now()-start>90000)throw Error('wall');
+      for(let i=0;i+r<=w[k-1].length;i++){
+        const d=w[k-1].slice(i,i+r),j=w[k-1].length-i-r;
+        if(keys.has(d)){
+          last=[r,keys.get(d),[k,j],d];level.push(k);hit=true;
+          const z=Math.max(k,2);
+          if(r>=3&&BigInt(b)**BigInt(r-3)>=BigInt(z)**5n&&fail===null)fail=last;
+          break outer
+        }
+        keys.set(d,[k,j]);
+        if(keys.size>1100000)throw Error('key limit')
+      }
+    }
+    count+=keys.size;
+    if(!hit){distinct=keys.size;break}
+  }
+  text({a,b,digits:w.reduce((s,z)=>s+z.length,0),level,last,fail,distinct,count})
+}
+```
