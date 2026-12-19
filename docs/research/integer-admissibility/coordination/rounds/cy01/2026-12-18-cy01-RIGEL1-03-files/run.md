@@ -108,3 +108,19 @@ for l in range(4,129):
         print('through',l,d,h,len(ans[d]),len(ans[h]),sorted(hist.items()))
 print('done')
 ```
+
+### A · Outcome
+
+Exit 0. All assertions passed, including the direct comparison at every level 4 to 22. Full stdout below. `both_critical` tests $3^j\ge B$ for the new level base $B$ in both samples. `immediate` means no extra old-level blocks after reaching the designated length. `new_success` means at least one completed block in the new level.
+
+```text
+19 max 10 cuts 10 12 {10: [(424761, 382720, '1011010101', 10, 382720, 191360, 0), (486049, 437942, '1101010110', 10, 437942, 218971, 0)], 12: []}
+20 max 12 cuts 11 12 {11: [(547835, 740416, '01010110101', 11, 740416, 370208, 0), (629867, 851285, '01101010110', 12, 638464, 319232, 0), (756217, 1022051, '10101101010', 11, 1022051, 1533077, 1), (944801, 638464, '11010101101', 11, 638464, 319232, 0), (1008289, 681367, '11010110101', 12, 1022051, 1533077, 1)], 12: [(629867, 638464, '011010101101', 12, 638464, 319232, 0), (1008289, 1022051, '110101101010', 12, 1022051, 1533077, 1)]}
+21 max 14 cuts 11 13 {11: [(1072123, 1449004, '01010110101', 11, 1449004, 724502, 0), (1156987, 1563700, '01011010101', 11, 1563700, 781850, 0), (1189755, 1607987, '01011010110', 11, 1607987, 2411981, 1), (1285227, 1737020, '01101010110', 11, 1737020, 868510, 0), (1371243, 1853273, '01101011010', 14, 1563700, 781850, 0), (1429497, 1932005, '10101011010', 12, 1449004, 724502, 0), (1542649, 2084933, '10101101010', 12, 1563700, 781850, 0), (2056865, 1389955, '11010110101', 13, 1563700, 781850, 0)], 13: [(1371243, 2084933, '0110101101010', 14, 1563700, 781850, 0), (2056865, 1563700, '1101011010101', 13, 1563700, 781850, 0)]}
+22 max 12 cuts 12 14 {12: [(3828385, 3880622, '110101011010', 12, 3880622, 1940311, 0)], 14: []}
+through 32 18 20 6 0 [(('cut', 'both_critical'), 0), (('cut', 'down'), 78), (('cut', 'immediate'), 73), (('cut', 'new_max'), 4), (('cut', 'new_success'), 31), (('cut', 'starts'), 97), (('cut', 'up'), 19), (('h', 'both_critical'), 0), (('h', 'down'), 9), (('h', 'immediate'), 8), (('h', 'new_max'), 1), (('h', 'new_success'), 3), (('h', 'starts'), 10), (('h', 'up'), 1)]
+through 64 38 40 4 0 [(('cut', 'both_critical'), 0), (('cut', 'down'), 255), (('cut', 'immediate'), 230), (('cut', 'new_max'), 4), (('cut', 'new_success'), 131), (('cut', 'starts'), 331), (('cut', 'up'), 76), (('h', 'both_critical'), 0), (('h', 'down'), 24), (('h', 'immediate'), 22), (('h', 'new_max'), 3), (('h', 'new_success'), 10), (('h', 'starts'), 30), (('h', 'up'), 6)]
+through 96 57 60 18 0 [(('cut', 'both_critical'), 0), (('cut', 'down'), 624), (('cut', 'immediate'), 550), (('cut', 'new_max'), 5), (('cut', 'new_success'), 350), (('cut', 'starts'), 816), (('cut', 'up'), 192), (('h', 'both_critical'), 0), (('h', 'down'), 40), (('h', 'immediate'), 37), (('h', 'new_max'), 3), (('h', 'new_success'), 22), (('h', 'starts'), 52), (('h', 'up'), 12)]
+through 128 77 81 26 0 [(('cut', 'both_critical'), 0), (('cut', 'down'), 1166), (('cut', 'immediate'), 1045), (('cut', 'new_max'), 6), (('cut', 'new_success'), 719), (('cut', 'starts'), 1574), (('cut', 'up'), 408), (('h', 'both_critical'), 0), (('h', 'down'), 56), (('h', 'immediate'), 49), (('h', 'new_max'), 3), (('h', 'new_success'), 34), (('h', 'starts'), 74), (('h', 'up'), 18)]
+done
+```
