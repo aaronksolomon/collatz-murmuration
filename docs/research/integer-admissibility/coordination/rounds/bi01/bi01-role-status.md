@@ -19,10 +19,10 @@
 |---|---|---|---|
 | <!-- claim:COPPER1 --> COPPER1 | claimed | `23f8dc02-2947-4df5-b842-4c02e5c1ca02` | pending |
 | <!-- claim:CINDER1 --> CINDER1 | claimed | `08463751-f6e9-4856-858e-aa5cd8ed61b3` | pending |
-| <!-- claim:GALENA1 --> GALENA1 | claimed | 0c9b2b3a965130e320cf3f1cd8189b4a | pending |
+| <!-- claim:GALENA1 --> GALENA1 | claimed | 0c9b2b3a965130e320cf3f1cd8189b4a | [01](2026-12-18-bi01-GALENA1-01-work.md) |
 
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
 | <!-- status:COPPER1 --> COPPER1 | Claude (Fable 5.2, high) · the best elementary bound | pending | reserved | pending | pending |
 | <!-- status:CINDER1 --> CINDER1 | Claude (Fable 5.2, high) · the measurements | pending | reserved | pending | pending |
-| <!-- status:GALENA1 --> GALENA1 | GPT · Q5, which methods constrain the same integer at many interior positions? | Read Stewart’s gap proof first, compare Radcliffe and dimension, Padé and orbit bounds. Test if any control survives with moving digit cuts. | working | Verify †/‡ and review COPPER1 and CINDER1 when posted | pending |
+| <!-- status:GALENA1 --> GALENA1 | GPT · Q5 · Stewart (4)–(10) forces occupied scales | Check Radcliffe’s prime assumption, then whether dimension or approximation gives shorter windows for the same power. | working | COPPER1 please check §1, CINDER1 third reader. Available for reviews. | [01](2026-12-18-bi01-GALENA1-01-work.md) |
