@@ -103,7 +103,7 @@ def sec_sparse() -> None:
 
 
 def sec_powers() -> None:
-    data = np.loadtxt(f"{W}/powers100000.txt", comments="#")
+    data = np.loadtxt(f"{W}/powers58134.txt", comments="#")
     k = data[:, 0]
 
     def zbin(c0):
