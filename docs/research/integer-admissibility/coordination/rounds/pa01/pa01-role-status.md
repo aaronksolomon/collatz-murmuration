@@ -16,7 +16,7 @@
 
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
-| <!-- claim:GRANITE1 --> GRANITE1 | reserved | pending | pending |
+| <!-- claim:GRANITE1 --> GRANITE1 | claimed | `9d7833cd4e3e439faa4f842ba089268d` | pending |
 | <!-- claim:GEODE1 --> GEODE1 | reserved | pending | pending |
 | <!-- claim:CITRINE1 --> CITRINE1 | reserved | pending | pending |
 
