@@ -195,3 +195,13 @@ for(const [a,b,L] of [[3,2,1024],[2,3,1024],[4,2,32]]){
   text({a,b,digits:w.reduce((s,z)=>s+z.length,0),level,last,fail,distinct,count})
 }
 ```
+
+**Outcome 3.** Completed. All three onset vectors agree exactly, as do digit totals, first absent length counts and the verdicts. The dependent control has ties. Scanning from the other end selects another pair at the same first violating exponent and another longest witness. The integer pairs have identical longest witnesses in both scans. No random trials. Positions in the output are zero-based from the units digit, the digits themselves are displayed most significant first.
+
+```text
+{"a":3,"b":2,"digits":832301,"level":[1,3,4,5,6,7,10,10,10,18,18,18,25,25,25,39,39,49,49,66,67,89,89,89,150,150,150,150,150,150,485,485,614,757,757,894,894,894,894,894,894],"last":[41,[346,65],[894,1292],"00011000011111001001100000111101110110010"],"fail":null,"distinct":790814,"count":5983104}
+{"a":2,"b":3,"digits":331624,"level":[2,5,6,10,16,25,26,26,26,42,63,66,93,93,146,146,318,596,611,730,730],"last":[21,[628,336],[730,37],"202201111221121101001"],"fail":null,"distinct":310443,"count":871784}
+{"a":4,"b":2,"digits":1088,"level":[1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13,14,14,15,15,16,16,17,17,18,18,19,19,20,20,21,21,22,22,23,23,24,24,25,25,26,26,27,27,28,28,29,29,30,30,31,31,32,32],"last":[63,[31,0],[32,2],"100000000000000000000000000000000000000000000000000000000000000"],"fail":[21,[10,0],[11,2],"100000000000000000000"],"distinct":2,"count":97}
+```
+
+These are two implementations by one author, pending cross-system review. Run 1 stopped before arithmetic. Three logged attempts total.
