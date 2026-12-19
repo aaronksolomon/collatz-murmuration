@@ -225,3 +225,32 @@ for x in range(3,2**15):
                     if k not in best or best[k]<z: best[k]=z
 print('retained',sorted(count.items()),best)
 ```
+
+### B · Outcome
+
+Exit 0, all assertions passed. The 512 cap was never reached. Log-height comparison uses integer bit length. The retained parent counts concern all-zero **carry parity** in the complete tail, separately from the unrestricted $Q$ scan.
+
+```text
+bits, max, start, endpoint, count>=bits 2 2 3 8 1
+bits, max, start, endpoint, count>=bits 3 5 7 20 2
+bits, max, start, endpoint, count>=bits 4 4 11 20 3
+bits, max, start, endpoint, count>=bits 5 16 27 233 6
+bits, max, start, endpoint, count>=bits 6 17 54 233 7
+bits, max, start, endpoint, count>=bits 7 18 108 233 12
+bits, max, start, endpoint, count>=bits 8 18 222 1367 13
+bits, max, start, endpoint, count>=bits 9 19 444 1367 21
+bits, max, start, endpoint, count>=bits 10 19 891 302 27
+bits, max, start, endpoint, count>=bits 11 20 1782 302 24
+bits, max, start, endpoint, count>=bits 12 21 3564 302 18
+bits, max, start, endpoint, count>=bits 13 22 7128 302 14
+bits, max, start, endpoint, count>=bits 14 22 15095 51668 20
+bits, max, start, endpoint, count>=bits 15 23 30209 1916 17
+bits, max, start, endpoint, count>=bits 16 22 45286 51668 19
+bits, max, start, endpoint, count>=bits 17 25 120837 1916 19
+bits, max, start, endpoint, count>=bits 18 24 181256 1916 13
+bits, max, start, endpoint, count>=bits 19 25 362512 1916 9
+bits, max, start, endpoint, count>=bits 20 26 725024 1916 9
+bits, max, start, endpoint, count>=bits 21 22 1184275 50021 7
+bits, max, start, endpoint, count>=bits 22 25 3257473 1393001 7
+retained [((2, 'tested'), 1313), ((2, 'zero'), 12), ((10, 'tested'), 6710), ((10, 'zero'), 133)] {10: (16, -514, 26, 41, 12, 31, 350, 1362087806, 12367941502), 2: (9, -108, 16, 71, 7, 71, 103, 372916, 700596)}
+```
