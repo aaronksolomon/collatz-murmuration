@@ -1,0 +1,103 @@
+# GEODE1 / 02 · B2 search record, scalar universality and Haar preservation
+
+18 December 2026 Pacific. [Source report](../2026-12-18-pa01-GEODE1-02-work.md). Web and paper searches, direct opens, within-document searches for the statements and rules, and page images for Conway. Search terms are grouped by lead. Tag and Busy Beaver searches accompany 03. This is a record of coverage, with no claim to an exhaustive index.
+
+## Sources tried
+
+- Conway reprint, pp. 219–221, including images for the interpreter and prime coding. Cross-checks included [Lagarias on Conway](https://par.nsf.gov/servlets/purl/10276329) and [Lagarias, overview](https://arxiv.org/pdf/2111.02635), PDF extractions.
+- Kurtz–Simon, Springer record and Chicago draft. The Chicago copy ends §3 before the proof. Mirror and alternate title searches yielded no more complete usable text of the published chapter. Ben-Amram, open STACS paper, plus [journal record](https://doi.org/10.3233/COM-150032) sought for more detail without usable full text. Kristiansen–Murwanashyaka §4.3 provided a readable related translation. Schroeder's 2026 author PDF gives a fixed table. See the report for all links and theorem locations.
+- Belaga–Mignotte, Kionke, Kingsbery et al. and Carelli checked in full-text extractions. [Laarhoven–de Weger](https://arxiv.org/pdf/1209.3495), PDF extraction, §5.2 (17), Theorem 5.2, says “appropriately chosen” before the display. Use Kionke for explicit coefficient conditions. [Lagarias annotated bibliography](https://arxiv.org/pdf/math/0309224), PDF extraction, entries 123–124, useful leads only for the precise assumptions.
+- [Matthews–Watts 1984](https://doi.org/10.4064/aa-43-2-167-175), publisher record and [EuDML](https://eudml.org/doc/205897), original full text unavailable here. Also searched for the 1985 Markov paper and Matthews's AMS 2010 chapter. For the ledger, use the explicit conjecture in Kionke rather than inferring hypotheses from index abstracts.
+- Terms included variants for reversible encodings, permutations, FRACTRAN, RCWA, prime type and measure preservation. A permutation on the ordinary integers alone would still need checking on the stated compact domain. The negative scope is precisely the last paragraph of 02.
+
+## Query strings
+
+- `"Collatz" "relatively prime" universality undecidability Haar measure 2026`
+- `generalized Collatz maps universality undecidability relatively prime type open problems undecidable universal d-adic ergodic Conway`
+- `"the undecidability of the generalized Collatz problem" kurtz simon counter machine Theorem 2007 filetype:pdf`
+- `"Kurtz" "Simon" generalized Collatz proof error correction undecidability corrected counter machine`
+- `"measure-preserving" "Collatz" undecidable mapping generalization Conway universal Haar  d-adic`
+- `"generalized Collatz" "undecidable" coprime multipliers undecidable  permutation one-to-one Kari Moore Fractran`
+- `Collatz undecidability relatively prime type multiplier coprime universality FRACTRAN computational universality Collatz permutations`
+- `"Kurtz" Simon Collatz "Theorem 3" register machines proof "Collatz function"  542 553 2007 Springer`
+- `"The Undecidability of the Generalized Collatz Problem" "halting configuration" Collatz simulation Theorem 3.1 pdf 553 chapter`
+- `Conway map "relatively prime" Collatz problem undecidable Matthews Haar preservation simple type Keith ergodic conjecture`
+- `generalized Syracuse algorithm relatively prime type Haar measure pdf Watts Matthews Bernoulli shift prime type theorem conjecture`
+- `"The Undecidability of the Generalized Collatz Problem" Kurtz Simon Springer PDF lecture notes 4484 DOI 2007 542`
+- `"The Undecidability of the Generalized Collatz Problem" "Collatz" full proof register machine prime exponents János Simon 553 2007 section`
+- `Matthews Watts 'generalization of Hasse' 1984 Syracuse algorithm pdf Matthews ergodic 1985 Markov Ka`
+- `site:numbertheory.org Matthews generalized 3x+1 mappings relatively prime type ergodic conjectures d-adic`
+- `"Kurtz" "Simon" correction proof Collatz generalized proof gap wrong section 3  incomplete Collatz missing pages error universal halting FRACTRAN uniform termination Endrullis`
+- `undecidability generalized Collatz "Kurtz" Simon constructed "prime" register integer total problem all positive integers computational complexity pi 2 counter`
+- `"The Undecidability of the Generalized Collatz Problem" "FRACTRAN" all inputs Chicago kurtz 2007 proof full publication state halt John 1`
+- `"Kurtz and Simon" "FRACTRAN" uniform termination generalised Collatz target reaches 1 paper proof partial all integers translation`
+- `site:numbertheory.org "Generalized" "Conjecture" 3x+1 Keith Matthews generalized maps`
+- `Keith Matthews generalized 3x+1 mappings conjectures pdf site:numbertheory.org 3x+1 mappings ergodic`
+- `"A generalization of Hasse's generalization of the Syracuse algorithm" Matthews download pdf Warsaw`
+- `"generalized Collatz" undecidability Lean "Kurtz" proof all inputs 2026 github`
+- `"Kurtz" "Collatz" "Simon" Lean Π₂ complete counter machine map Lean verification halting`
+- `"Kurtz and Simon" undecidable Collatz "all" Π2 complete problem all numbers theorem 1 Conway formalized counter machines ubiquitous undecidability proof pdf`
+- `"generalized Collatz problem" "Theorem" Π2-complete Ben-Amram termination undecidable FRACTRAN theorem Kurtz all inputs`
+- `"Matthews" generalized Collatz mapping conjecture prime type normal orbits measure preserving Bernoulli shift Keith ergodicity polynomials d-adic extension Bernoulli shift Matthews Watts`
+- `site:arxiv.org generalized Collatz relatively prime type 2026 ergodicity Haar measure conjectures generalized Collatz maps`
+- `"Mortality of iterated" Ben-Amram full version Collatz functions fixed modulus full paper pdf Ben Amram`
+- `Amir Ben Amram mortality generalized Collatz proof Kurtz Simon site:arxiv.org OR site:tau.ac.il OR site:researchgate.net OR site:sciencedirect.com`
+- `Keith Matthews "generalized 3x+1 mappings" download filetype:pdf`
+- `"Generalized 3x+1 mappings" site:numbertheory.org`
+- `Keith Matthews Watts 1985 Markov approach trajectories maps generalized prime type pdf site:archive.org OR site:cambridge.org OR site:numbertheory.org`
+- `site:arxiv.org "generalized Collatz" "prime type" Haar Lebesgue Bernoulli conjugacy maps`
+- `"relatively prime type" "ergodic" Collatz theorem d-adic measure invariant Keith Matthews map pdf`
+- `"The Undecidability of the Generalized Collatz Problem" site:cs.uchicago.edu kurtz 2007 presentation`
+- `"Generalized Collatz" site:people.cs.uchicago.edu/~stuart/`
+- `"Kurtz and Simon" "generalized Collatz" "FRACTRAN" sink register gcd all powers of two fixed initial state`
+- `site:amirben.bitbucket.io Mortality of Iterated Piecewise affine functions pdf journal collatz`
+- `"Mortality" "COM-150032" downloadable Amir Ben Amram Jansen Kurtz filetype:pdf`
+- `"relatively prime type" "Haar" Generalized Collatz Matthews theorem pdf conjugacy pdf relatively prime Haar D-adic ergodic mappings other maps`
+- `site:arxiv.org "Collatz" "relatively prime type" Matthews Watts maps ergodic trajectory strongly mixing conjectures`
+- `"one-state linear operator algorithm" 2026 minimal universal collatz 144 396 universality modulus`
+- `Universal computation Collatz map smallest known modulus single state affine linear operator algorithm 144 coprime Matthews`
+- `"Kurtz" "Simon" theory 2007 counter "Collatz" Turing complete concatenation new proof arxiv simple GCP universal FRACTRAN site:hal.science OR site:researchgate.net OR site:arxiv.org`
+- `site:amirben.bitbucket.io publications ben amram mortality 2015 journal PDF functions`
+- `"De Bruijn" generalized collatz maps relatively prime conjugacy Theorem 4 k-ary shift Laarhoven arxiv`
+- `"Collatz" p-adic shift locally scaling maps Haar measure theorem locally scaling map p-adic dynamics generalized collatz Bernoulli theorem`
+- `"Universal Computation With 144" more recent 2026 single state Schroeder lower modulus universal OLOA Zenodo arxiv 2026`
+- `"FRACTRAN" "Haar" measure preserving Conway generalized Collatz measure-preserving universal Haar map permutation 2026 ergodic`
+- `"Matthews" "Conjecture 3.1" "mappings" 3x+1 coprime Kionke generalised Collatz Matthews conjecture counterexample 2026`
+- `"Matthews-Watts" conjecture Collatz counterexamples coprime 2026 prime type 3x+1 expanding contracting nonergodic`
+- `"Generalized 3x + 1 Mappings: Markov Chains" 2010 Matthews pdf multiplication conjecture integer trajectory 3.1 book Keith "Markov chains" conjecture`
+- `"Conway's work on iteration" Lagarias relatively prime pdf arxiv`
+- `Conway relatively prime type Collatz maps undecidable universal problem Matthews Watts  prime type restriction Kohl new 2026`
+- `"relatively prime type" Collatz universality undecidability`
+- `"Collatz" undecidable universe computational universality piecewise affine Haar injective surjective residue class-wise affine permutation universal RCWA undecidable coprime Fractran reversible tag system`
+- `generalized Collatz Conway universal reversible computation bijective generalized Collatz functions permutation undecidability generalized Syracuse problems p-adic`
+- `"congruent" or "congruential" functions Peter Hines reversible computation undecidability permutations Collatz`
+- `"Collatz" generalised functions "permutations" undecidability reversible universal Conway generalized bijective RCWA 2026`
+- `"Collatz" Turing-complete coprime class undecidable piecewise affine p-adic maps d-adic Haar-preserving "relatively prime"`
+- `"universality" "relatively prime type" collatz fractran universal maps Matthews conjectures p-adic universality`
+- `"generalization of Hasse's" Keith Matthews 1984 site:matwbn.icm.edu.pl`
+- `"generalization of Hasse’s generalization" watts ACTA 1984 pdf site:impan.pl`
+- `"Syracuse algorithm" "ergodic" mappings site:numbertheory.org Watts`
+- `"The Undecidability of the Generalized Collatz Problem" site:link.springer.com chapter 542 553`
+- `"generalized collatz" "Kurtz" Pi complete generalized maps undecidable Conway Kurtz halting Lagarias 542 Tamc 2007 4484 pdf 3 Generalized functions`
+- `site:impan.pl "Syracuse algorithm" Watts Matthews "generalization" 43`
+- `site:eudml.org Watts Matthews 1984 Hasse Syracuse`
+- `site:matwbn.icm.edu.pl "Watts" "Syracuse" 1984 MR`
+- `"generalized collatz" "relatively prime" "undecidable" tag system Lagarias michel Margenstern 3x+1 map 2010`
+- `"generalized Collatz" universal "relatively prime" 3x+1 marginal computation Collatz relatively prime theorem conjecture Aaronson Michel`
+- `"relatively prime" undecidability generalised Collatz functions multipliers "Conway" 3x+1 problems maps 2026 rstation`
+- `site:rstation.ai Collatz undecidability universal machine prime type coprime Haar Conway`
+- `generalized collatz conjugacy shift d-adic Haar measure theorem isometry proof p-adic systems shift collatz p-adic dynamics pdf Syracuse measure`
+- `"generalized Collatz" "Bernoulli" measure ergodic d-adic isometric shift theorem 3n+1 arxiv`
+- `"Haar" generalized Collatz measure preserving d-adic maps not relatively prime gcd T(x) Matthews 2026 Haar measure theorem Bernoulli rational coefficients ergodicity affine d-adics`
+- `site:arxiv.org d-adic generalized collatz Bernoulli digits measure-preserving shift autoconjugacy Collatz maps modulo p-adic ergodic theorem 2026`
+- `site:arxiv.org p-adic shifts locally scaling maps Bernoulli Kingsbery Levin Preygel topological conjugacy measure isometric`
+- `site:arxiv.org Collatz conjugacy p-adic measure-preserving theorem De Bruijn generalized Collatz functions additional restrictions maps invertibility`
+- `K.R. Matthews "Generalized 3x+1 mappings" http www.numbertheory.org pdf Matthews ergodic theory generalised conjecture Los`
+- `site:numbertheory.org pdf conjectures generalized 3x+1 algorithm d-adic mapping Syracuse generalizations 3n+1 Matthews alternates`
+- `"Matthews" "Syracuse" almost all generalized Collatz gcd Matthews Watts ergodicity d-adic conjectures divergent sequences uniform distribution theory proof 2026`
+- `Kaščák universal Collatz-like one-state 396 universal g Collatz like function Michel Margenstern Kascak modulus 396 universal machines Collatz coefficients 10`
+- `"Collatz-like" "universal" small modulus machines tag systems 396 2026 universality restricted generalized problem`
+- `"generalised Collatz" simulation all configurations fixed modulus mortality Ben-Amram collatz register 1 construction counter machines "universal"`
+- `"Kurtz" "Generalized Collatz" "mortality" GCP simulation counter prime all inputs $1$ global termination construction positive prime Fractran`
+- `"generalized Collatz problem" "Kurtz" "Simon" function exponent halting n mod program construction counter machine new Lean proof site:github.com OR site:rstation.ai OR site:arxiv.org`
+- `"Collatz problem" "Kurtz" "Simon" proof paper universal all inputs recursive multiplier power 1 2007 register machine site:mathoverflow.net OR site:math.stackexchange.com OR site:cs.stackexchange.com`
