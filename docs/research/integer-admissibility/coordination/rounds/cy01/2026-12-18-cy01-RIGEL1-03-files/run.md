@@ -124,3 +124,104 @@ through 96 57 60 18 0 [(('cut', 'both_critical'), 0), (('cut', 'down'), 624), ((
 through 128 77 81 26 0 [(('cut', 'both_critical'), 0), (('cut', 'down'), 1166), (('cut', 'immediate'), 1045), (('cut', 'new_max'), 6), (('cut', 'new_success'), 719), (('cut', 'starts'), 1574), (('cut', 'up'), 408), (('h', 'both_critical'), 0), (('h', 'down'), 56), (('h', 'immediate'), 49), (('h', 'new_max'), 3), (('h', 'new_success'), 34), (('h', 'starts'), 74), (('h', 'up'), 18)]
 done
 ```
+
+## B · Inverse and silence checks, preregistration
+
+Same command and limits as A. Ordinary shortcut $3x+1$. Every positive start $3\le v<2^{22}$ until the first $Q=1$ or exit below three, requiring even the last endpoint above two. Abort at 512 silent steps. Verify silent reversal to $T(v)$ for each nonempty segment. Print maximum by bit length, smallest maximizing start, endpoint and count reaching the bit length. Through 17 bits also check direct ternary counts, (9) and single-step reversal using the carry count from suffix comparisons. This is a test against initial height. Repeated starts at different offsets along one trajectory are separate observations.
+
+Every $3\le x<2^{15}$ and $1\le n\le192$ as in 02 Run A2, all states above two, $0<u$, $3^u<2^n$, $L_0<n$ and $R\ge1/10$. Reconstruct the tail start from its smallest state and the observed support of odd carry columns. Include $R\ge1/2$ as a separate stratum. Print (tail length, minus start, length, tail start, anchor index, anchor value, endpoint, unreduced retention numerator and denominator) maximizing the displayed tuple among all-zero tails for each threshold. Memory checks per bit length and each 4096 starts in the parent test.
+
+```python
+import signal, resource
+from functools import lru_cache
+from collections import Counter
+signal.alarm(600)
+def budget():
+    assert resource.getrusage(resource.RUSAGE_SELF).ru_maxrss < 2**30
+def T(x):
+    return (3*x+1)//2 if x%2 else x//2
+def qscan(x):
+    c=0
+    while x>=3:
+        c^=x%6==2
+        x//=3
+    return c
+def carry(x):
+    a=0
+    t=1
+    while x//t>=3:
+        a+=x//t%3==1 and 2*(x%t)<t
+        t*=3
+    return a%2
+q=bytearray(2**23)
+for v in range(3,len(q)):
+    q[v]=q[v//3]^(v%6==2)
+def Q(v):
+    return q[v] if v<len(q) else qscan(v)
+def inv(v,e):
+    if not (Q(4*v)^e):
+        return 2*v
+    assert v%3==2
+    return (2*v-1)//3
+def silent(v):
+    y=v
+    r=0
+    while not Q(y) and T(y)>2:
+        y=T(y)
+        r+=1
+        assert r<512
+    if r:
+        assert not Q(2*y)
+        a=y
+        for _ in range(r-1):
+            a=inv(a,0)
+        assert a==T(v)
+    return r,y
+for L in range(2,23):
+    budget()
+    mx=(-1,0,0)
+    byL=0
+    for v in range(max(3,2**(L-1)),2**L):
+        if L<=17:
+            assert qscan(v)==Q(v)
+            assert Q(2*v)==carry(v)
+            assert inv(T(v),carry(v))==v
+            assert Q(v)==Q(2*T(v))
+        r,y=silent(v)
+        byL+=r>=L
+        mx=max(mx,(r,-v,y))
+    print('bits, max, start, endpoint, count>=bits',L,mx[0],-mx[1],mx[2],byL)
+best={}
+count=Counter()
+for x in range(3,2**15):
+    if not x%4096: budget()
+    p=[x]
+    u=0
+    L=x.bit_length()
+    c=[]
+    for n in range(1,193):
+        v=p[-1]
+        if T(v)<=2: break
+        u+=v%2
+        p.append(T(v))
+        if n<=L: continue
+        c.append(carry(v))
+        assert c[-1]==Q(p[-3])
+        if not u or 3**u>=2**n: continue
+        b=2**n*p[n]-3**u*x
+        den=(2**n-3**u)*x
+        if 10*b<den: continue
+        a=min(range(L,n+1),key=p.__getitem__)
+        y=p[a]
+        for i in range(a-1,L-1,-1):
+            y=inv(y,c[i-L])
+        assert y==p[L]
+        for k in (2,10):
+            if k*b>=den:
+                count[k,'tested']+=1
+                if sum(c)==0:
+                    count[k,'zero']+=1
+                    z=(n-L,-x,n,p[L],a,p[a],p[n],b,den)
+                    if k not in best or best[k]<z: best[k]=z
+print('retained',sorted(count.items()),best)
+```
