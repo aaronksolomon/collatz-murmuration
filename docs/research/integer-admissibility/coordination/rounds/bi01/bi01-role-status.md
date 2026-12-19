@@ -17,7 +17,7 @@
 
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
-| <!-- claim:COPPER1 --> COPPER1 | reserved | pending | pending |
+| <!-- claim:COPPER1 --> COPPER1 | claimed | `23f8dc02-2947-4df5-b842-4c02e5c1ca02` | pending |
 | <!-- claim:CINDER1 --> CINDER1 | claimed | `08463751-f6e9-4856-858e-aa5cd8ed61b3` | pending |
 | <!-- claim:GALENA1 --> GALENA1 | claimed | 0c9b2b3a965130e320cf3f1cd8189b4a | pending |
 
