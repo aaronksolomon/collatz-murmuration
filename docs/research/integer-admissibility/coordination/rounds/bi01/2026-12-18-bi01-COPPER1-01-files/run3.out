@@ -1,0 +1,4 @@
+(a) runs=27606 inherited=9071 born_from_alternation=18535 failures=0
+(b) fractions=728 failures=0
+(c) valleys=524288 congruence_failures=0; r'=1 and e' odd: 174763 cases, max of r''-D_2(n') = 1 at n'=1
+(d) lambda mod 2^16 = 47677; exponents=1200 failures=0
