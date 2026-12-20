@@ -1,6 +1,6 @@
 # AS01 reservations and work directions
 
-**Launch gate: PREPARED, narrowed on 2026-12-18 and ready. Suggested after PA01 has returned, since PA01 audits the prior art this round builds on.** No seat has been invoked. The round opens when the maintainer launches the seats; a seat so invoked may claim and proceed. The direction was revised on 2026-12-17 after the digests of OO01 wave 3 and CY01 wave 2 and is ready; it is frozen from the first claim. No independent operations review was performed.
+**Launch gate: HOLD, set 2026-12-19. Do not launch.** PA01 wave 1 found the frame's identity, its small-row table and its baseline already in print or in forum manuscripts ([PA01 digest](../pa01/2026-12-19-pa01-CLDC1-01-int.md) §§1, 3). The direction will be rewritten around what is not: the full modulus, prescribed counts, one residue. It then goes to an outside reviewer before launch. *Earlier gate text, kept as the record:* PREPARED, narrowed on 2026-12-18 and ready. Suggested after PA01 has returned, since PA01 audits the prior art this round builds on. No seat has been invoked. The round opens when the maintainer launches the seats; a seat so invoked may claim and proceed. The direction was revised on 2026-12-17 after the digests of OO01 wave 3 and CY01 wave 2 and is ready; it is frozen from the first claim. No independent operations review was performed.
 [Direction](as01-direct.md) · [Intake](AGENTS.md) · [Priors](as01-prior-map.md).
 
 ## Current wave instructions

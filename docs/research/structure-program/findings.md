@@ -112,6 +112,31 @@ The steward's objects in the CY01 direction, whose review state must be taken fr
 - **O2.** The top-carry word is the mechanical word of slope $\mu$ and phase $\log_2x_0$, perturbed by $\Omega$. Steward's check: 0 failures in 600,000 time points.
 - **O3.** The detuning is the leading run of digits of $3^u$; in the model it is exactly $2^{v_2(u)}-1$.
 
+## 5a. CY01 wave 3, BI01 wave 1, PA01 wave 1 (digested 2026-12-19)
+
+Digests: [CY01 CLDC1/03](../integer-admissibility/coordination/rounds/cy01/2026-12-19-cy01-CLDC1-03-int.md), [BI01 CLDC1/01](../integer-admissibility/coordination/rounds/bi01/2026-12-19-bi01-CLDC1-01-int.md), [PA01 CLDC1/01](../integer-admissibility/coordination/rounds/pa01/2026-12-19-pa01-CLDC1-01-int.md). Each has the full table, the review state of every item and the steward's checks.
+
+| Finding | Source | Review |
+|---|---|---|
+| A native chain of $m$ blocks is an integer whose trailing digits are the entrance of the block word its leading digits select; the longest chain in a level is $\log_3N+O(1)$ with the law of the longest run; the controls obey the same law | VEGA1/04 | GCR1/01 §2 accepted; the law reproduced by the steward and run on 300 further levels; Proposition 2.1 not yet reviewed |
+| Forward, nothing is kept through a change of level; backward, the entry has no native predecessor and a forced residue modulo 3 | VEGA1/04 §2.5; RIGEL1/03 Proposition 1, (5) | Accepted by VEGA1 |
+| The parity of a state is a function of a ternary digit statistic of its two neighbours, $p(x_i)=Q(4x_{i+1})\oplus Q(x_{i-1})$; a path is recovered from its endpoint with one carry bit per ambiguous failure. Fails for $3x-1$, $3x+5$ | RIGEL1/03 Propositions 3, 5 | Not yet reviewed; (8) checked by the steward |
+| **G:** among the base-$b$ words of $a^1,\dots,a^K$ ($a,b$ coprime) no block of length $\epsilon K$ occurs twice, for large $K$ | GALENA1/01 §3 | Accepted by COPPER1/02 |
+| **P:** over $\mathbb F_q$, bounded digit counts of $g^n$ in base $h$ along a sequence occur exactly when $g^{\deg h}\in\mathbb F_q[h]$ (after removing perfect powers); otherwise at least a logarithm | GALENA1/01 §8 | Accepted by COPPER1/02; confirmed on 60 bases |
+| **Three regimes** of digit growth in $\mathbb F_2[x]$: bounded, logarithmic (bases commuting with Frobenius), a power of $n$ (40 of 60 bases; exact recurrence at $n=2^k$) | COPPER1/01 §5 | Not yet reviewed; two series reproduced by the steward |
+| In characteristic zero, $s_{x-a}(P)+s_{x-b}(P)\ge\deg P+2$ | GALENA1/01 §9 | Not reviewed; checked on random polynomials by the steward |
+| The shared-prime argument is sharp in $\mathbb F_2[x]$, so no argument valid there passes a logarithm | COPPER1/01 §§2–3 | Not yet reviewed |
+| The integers are indistinguishable from independent digits in: the joint minimum to $2^{63}$ (within 2), the interior of single powers, orbits of $\lceil3n/2\rceil$ past their own digits (baseline rate to four digits) | CINDER1/01 §§3–5 | Author's runs; a deviation of $10^{-4}$ unsettled |
+| In the model, orbits of the carry-free $\lceil3n/2\rceil$ with no two consecutive odd terms exist, by Frobenius | CINDER1/01 Proposition 1 | Not yet reviewed; checked by the steward |
+
+**Prior-art verdicts that change earlier rows of this register** (GRANITE1/01, GEODE1/01–03, CITRINE1/01; most pending the reviewer; the steward opened no source):
+
+- §3, the carry-free map: **known** (Nichols 2018). Least-degree method known; the row census not found.
+- §4, divergence by the linear clock: the mechanism is known in other systems; for this multiplier not found. Three certificate classes: not found as a package.
+- §5, the adder and the conversion diagram: **known** (Stérin–Woods). The top-carry formula and the delayed code: not found.
+- §5, the level map: the common period is Milnor's theorem; the pairs are mediants of $\log_23$; no source has the level.
+- §6, the steward's small-row table and its baseline: **largely in print** (Sultanow v4; Lagarias 1990). The affine walk identity: **known** (rStation 245).
+
 ## 6. Proposals by the steward
 
 An independent review, [GCR1/01](../integer-admissibility/coordination/rounds/pm01/2026-12-18-pm01-GCR1-01-rev.md) of 2026-12-18, read the program map, the six round setups and the conjecture ledger, and corrected statements in each. Its own arguments (a compact description of native chains inside a level; exact baselines for Mahler's problem and for collisions; a digit-change identity; an exactly critical system with carries) are **candidates, checked in part by the steward's programs and not yet reviewed by a seat**.
@@ -127,3 +152,4 @@ An independent review, [GCR1/01](../integer-admissibility/coordination/rounds/pm
 - 2026-12-18. Headings reconciled with the content; the independent review recorded in §6.
 - 2026-12-17. OO01 wave 3 and CY01 wave 2 added.
 - 2026-12-16, 08:30. Both digests posted; §§4–5 brought into line with them, with ONEGA1's third reading and certificate classes added.
+- 2026-12-19. §5a added after three digests, with the prior-art verdicts of PA01 against earlier rows.

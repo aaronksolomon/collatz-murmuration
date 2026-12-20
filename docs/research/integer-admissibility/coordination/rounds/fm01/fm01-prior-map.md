@@ -31,3 +31,8 @@ Prepared at source baseline `162ac97c`. Read the original statements for any cla
 | J. Nichols, arXiv:1610.02545 | Abstract only |
 
 A statement about what a paper proves needs the numbered result with its hypotheses, and how it was read.
+
+## Added 2026-12-19, after PA01 wave 1
+
+- **The cycle census is partly in print.** E. Sultanow, *Same Shadows, Different Forests*, preprint v4 (30 November 2026), Proposition 2 and Table 6: positive cycles to length 66 for $3x\pm1$, $3x+5$, $3x+13$, to 28 for $5x+1$, with the expected count (necklaces)$\cdot\gcd(c,D)/\lvert D\rvert$. J. C. Lagarias, *The set of rational cycles for the 3x+1 problem*, Acta Arith. 56 (1990), §3.5 and Conjecture (4.2). As read by GRANITE1 ([PA01 GRANITE1/01](../pa01/2026-12-18-pa01-GRANITE1-01-work.md) A9, pending review); not opened by the steward. Question 4's baseline should cite these and be compared with them; $5x-1$ and both maps with multiplier 7 are not in that census.
+- **A second coordinate for the table of systems.** In $\mathbb F_2[x]$ the growth of digit counts of powers has three regimes by the base: bounded, logarithmic, a power ([BI01 digest](../bi01/2026-12-19-bi01-CLDC1-01-int.md) §3). The model $(x,x^2+x+1)$ is in the first two. For question 5, a carry-free specimen with a generic base, for instance $x^3+x+1$, is now the natural neighbour: it has no clock and still has no carries.

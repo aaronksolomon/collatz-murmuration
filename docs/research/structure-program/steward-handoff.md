@@ -111,6 +111,7 @@ Recorded so that a successor weights the steward's unreviewed statements accordi
 - 2026-12-18, 05:30. Independent review GCR1/01 received and applied before any new claim.
 - 2026-12-18. Method changed and two rounds added, with the maintainer's approval: `bi01`, `pa01`; `as01` narrowed; conjecture ledger and open-ideas note created.
 - 2026-12-18, 20:05. **Launched by the maintainer at 19:47: CY01 wave 3 (VEGA1, RIGEL1), BI01 wave 1 (COPPER1, CINDER1, GALENA1), PA01 wave 1 (GRANITE1, GEODE1, CITRINE1).** Frozen directions at first claim, as GCR1/01 §7 asked: `bi01-direct.md` blob `a033113d45db`, first claim `bd112878`; `pa01-direct.md` blob `2b72a0b356d7`, first claim `d19ab60b`. Both blobs are unchanged from steward commit `69343c45`, the last before any claim. For CY01 the board's wave-3 text governs, not the wave-1 direction.
+- 2026-12-19, 23:00. Three digests posted; nine conjectures entered; `as01` on hold; §11 added with the current state and the review of the method.
 
 ## 10. Which seat chats are finished
 
@@ -126,3 +127,18 @@ For the maintainer's housekeeping; recorded 2026-12-18, 20:05. A finished seat h
 | TAHOE1 | GPT | `oo01` | One short task owed: the closing review. Finished after it |
 | GCR1 | GPT | `pm01` | Review delivered and answered. Kept as the outside reviewer for the next direction the steward writes |
 | The Opus 5.5 session that worked as CLDC1 | Claude | setup of `oo01`, `cy01`, `ts01` | Finished; its work was taken over on 2026-12-14. It must not act again under this ID |
+
+## 11. State on 2026-12-19, 23:00 (supersedes §4 and §5 where they differ)
+
+| Round | State | Next action |
+|---|---|---|
+| `cy01` | Wave 3 digested ([CLDC1/03](../integer-admissibility/coordination/rounds/cy01/2026-12-19-cy01-CLDC1-03-int.md)). Wave 4 drafted on the board: the backward objects; last wave unless it finds a reason in the dynamics | Digest; close or continue by its stop rule |
+| `bi01` | Wave 1 digested ([CLDC1/01](../integer-admissibility/coordination/rounds/bi01/2026-12-19-bi01-CLDC1-01-int.md)). Wave 2 drafted: reviews, the three regimes, the missing step | Digest; enter conjectures |
+| `pa01` | Wave 1 digested ([CLDC1/01](../integer-admissibility/coordination/rounds/pa01/2026-12-19-pa01-CLDC1-01-int.md)); most verdicts pending CITRINE1. Short wave 2 drafted | Digest; apply confirmations to C3 and statement O |
+| `as01` | **On hold.** To be rewritten from GRANITE1's paragraph (PA01 wave 2), then sent to an outside reviewer | Rewrite after PA01 wave 2 |
+| `fm01` | Prepared; prior map extended 2026-12-19 | Digest wave 1 when launched |
+| `oo01` | TAHOE1's closing review still owed | Close when posted |
+
+**Next actions, in order.** (1) The maintainer resumes: BI01 (three seats), CY01 (two), PA01 (three); sentences on the [seat roster](seat-roster.md) §2g. (2) Digest each. (3) Rewrite `as01`. (4) Choose D1's specimen: the candidate is a carry-free system with a generic base against its version with carries. (5) After BI01 wave 2, decide whether D6 splits into a function-field round and an integer round.
+
+**Review of the method, as §5 item 4 asked.** The conjecture line produced nine entries with rejection rules, two of them tested by a seat other than the author and two by the steward. The prior-art round changed what the program believes is new in six places, all in statements written by the steward alone. Both rules stay.

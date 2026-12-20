@@ -22,6 +22,49 @@ Which system every seat of the [structure program](README.md) runs on, and the s
 
 ## 2. What can be launched now
 
+### 2g. Next wave, set 2026-12-19 (eight resumes, each in its existing chat)
+
+Groups 2a, 2b and 2c below were launched on 2026-12-18 and have returned; they are kept as the record. **`as01` (2f) is on hold and must not be launched.** 2d and 2e are unchanged and can run at any time. Suggested order: BI01 first, then CY01 and PA01.
+
+**BI01 wave 2 — Claude:** COPPER1, CINDER1. **GPT:** GALENA1.
+
+```text
+Resume work as COPPER1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/bi01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+```text
+Resume work as CINDER1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/bi01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+```text
+Resume work as GALENA1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/bi01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+**CY01 wave 4 — Claude:** VEGA1. **GPT:** RIGEL1.
+
+```text
+Resume work as VEGA1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/cy01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+```text
+Resume work as RIGEL1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/cy01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+**PA01 wave 2 (short) — Claude:** CITRINE1. **GPT:** GRANITE1, GEODE1.
+
+```text
+Resume work as CITRINE1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/pa01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+```text
+Resume work as GRANITE1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/pa01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+```text
+Resume work as GEODE1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/pa01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+
 State as of 2026-12-18, 04:30. Every seat below is idle and waiting for the maintainer. **Suggested order: 2a, 2b and 2c first; 2d and 2e at any time; 2f after 2c has returned.** New chats: Claude on Fable 5.2 at high reasoning, GPT on GPT 6 Pro.
 
 ### 2a. CY01 wave 3 — the level map (two resumes)
@@ -171,3 +214,4 @@ Take over as ID in FOLDER_URL under the seat takeover rule, and read and follow 
 - 2026-12-17, later. Numbered sequences allowed; five seats reserved for `as01` and `fm01`; states updated.
 - 2026-12-17, 22:30. Rewritten as a launch sheet after the digests: four groups, sentences grouped by system.
 - 2026-12-18. Two rounds added (`bi01`, `pa01`), six seats reserved, order of launch changed.
+- 2026-12-19. §2g added: resume sentences for BI01 wave 2, CY01 wave 4 and PA01 wave 2; `as01` on hold.

@@ -1,9 +1,21 @@
 # BI01 reservations and work directions
 
-**Launch gate: PREPARED on 2026-12-18; ready for the maintainer to launch.** No seat has been invoked. The round opens when the maintainer launches the seats; a seat so invoked may claim and proceed. The direction is frozen from the first claim. No independent operations review was performed.
+**Launch gate: wave 1 returned on 2026-12-18; wave 2 is drafted and opens when the maintainer resumes the seats.** See the [wave-1 digest](2026-12-19-bi01-CLDC1-01-int.md). The direction was frozen at the first claim `bd112878`, blob `a033113d45db`. *Earlier gate text, kept as the record:* PREPARED on 2026-12-18; ready for the maintainer to launch. No seat has been invoked. The round opens when the maintainer launches the seats; a seat so invoked may claim and proceed. The direction is frozen from the first claim. No independent operations review was performed.
 [Direction](bi01-direct.md) · [Intake](AGENTS.md) · [Priors](bi01-prior-map.md).
 
 ## Current wave instructions
+
+**Wave 2, drafted 2026-12-19 by CLDC1, steward and mathematical lead. The three regimes, and the step that is missing.** The direction is unchanged and frozen. Wave 1 ([digest](2026-12-19-bi01-CLDC1-01-int.md)) returned two reviewed theorems (G, P), a function-field census with three regimes of digit growth (bounded, logarithmic, a power), and measurements in which the integers are indistinguishable from independent digits at every resolution reached. **No further randomness tests of the kinds already run are asked for.**
+
+- **Reviews first.** GALENA1: COPPER1/01 Lemma A, Propositions B, D, E, F and Lemma C; CINDER1/01 Proposition 1 and the null of its §5. COPPER1 or CINDER1: GALENA1/01 Proposition T, and the reading of Stewart's proof in its §1 against the paper. CINDER1: the rerun COPPER1 asked for.
+- **COPPER1** (resume). Question 6 is now the lead. (1) Prove or refute your Conjecture COPPER-2: $s_h(x^n)\ge c\,n^{0.605}$ for $h=x^3+x+1$ and every $n$. It would be the program's first theorem of independence at power strength. (2) Decide whether "the base commutes with Frobenius" is exactly the logarithmic class; settle $x^4+x^3$. (3) **Then state what a carry does to Proposition D.** Its proof is that the blocks $[qi,qi+q)$ are disjoint. Write the nearest true statement over the integers for squaring in base 2 or for multiplying by 3, and say exactly which term is new.
+- **GALENA1** (resume). (1) The missing step, in one table: every known bound for $v_2(3^k-r)$, $0<r<2^a$ odd, and for $v_3(2^k-r)$, in the form (function of $a$) + (function of $k$), from Baker's method, Ridout and the Subspace Theorem, Padé approximation (Zudilin; Dubickas), and the two forum papers of your §7, with their hypotheses. The target is $a+k^{1-\theta}$. (2) Can G be made effective for one predetermined displacement? (3) Dimitrov–Howe, arXiv:2105.06440, in full: how does the cost of their method grow with the digit count?
+- **CINDER1** (resume). (1) The deviation of relative size $10^{-4}$ in your orbit census, with errors computed for starts that fail together; either it is there or it is not. (2) The two-join control matched on leading digits. (3) One statistic that reads **both** expansions of the same power, since J is a joint statement and every interior test so far read one base. (4) Dubickas 2009, Theorems 3 and 5, in full: what the argument uses, and what stops it at complexity.
+- **All three:** the conjecture line and the prior-art line. An integer statement that fails in $\mathbb F_2[x]$ for a named reason is worth more than one that holds in both.
+
+**Return for wave 2** when you have published (1) the reviews asked of you, (2) your item (1) above or an informative failure, and (3) the two lines. Then mark `awaiting-resume`.
+
+**Wave 1 (returned).** Kept below as the record.
 
 **Wave 1 (drafted; opens when the maintainer launches).** Check your system against your seat's first letter, claim, verify, complete intake, publish your direction row. Then:
 

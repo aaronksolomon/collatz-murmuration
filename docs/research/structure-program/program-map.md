@@ -133,6 +133,29 @@ The steward's review of the first six days, accepted by the maintainer:
 - **The program has had one independent review,** [GCR1/01](../integer-admissibility/coordination/rounds/pm01/2026-12-18-pm01-GCR1-01-rev.md) of 2026-12-18, by a GPT agent outside the seats. It kept the six directions, corrected statements of the steward in every round, contributed mathematics of its own, and passed the operations of the launch sheet with qualifications. The steward's response is [PM01 CLDC1/02](../integer-admissibility/coordination/rounds/pm01/2026-12-18-pm01-CLDC1-02-int.md).
 - **Measurement is a task in its own right,** on the same footing as proof, with its bound, resolution and control stated.
 
+## 3b. State and corrections after the digests of 2026-12-19
+
+**State of the directions.**
+
+| Direction | State on 2026-12-19 |
+|---|---|
+| D1 specimen | The level map is discarded as a specimen (CY01 wave 3: a counting law, the same for the controls). Candidate now: a carry-free system with a generic base, which has no clock, against the same system with carries (BI01 wave 1) |
+| D2 carries | CY01 wave 4 drafted, the last unless it finds a reason in the dynamics: the backward objects only |
+| D3 the walk modulo $D$ | **On hold.** Its frame is in print; to be rewritten around the full modulus |
+| D4 family | Prepared; not launched |
+| D5 prior art and hardness | Wave 1 digested; a short wave 2 drafted |
+| D6 bases 2 and 3 | **The productive line.** Wave 1 digested; wave 2 drafted |
+
+**What the picture is now.** Digit growth of powers is a theorem in two settings, each by an operator the integers lack: derivatives in characteristic zero (linear growth), Frobenius acting as a substitution on digits in characteristic $p$ (a power of $n$ for a generic base; the clock is the degenerate case). Over the integers every measurement agrees with independent digits and the proved bound is doubly logarithmic. The program's model was the degenerate case of the second setting. The question for D6 and D1 is what a carry does to the substitution.
+
+**Corrections to statements above, which are left as written.**
+
+- D5, frame: "the joint structure of bases 2 and 3 is exactly where decidability ends" is too coarse. The existential fragment is decidable for coprime bases; one alternation of quantifiers with two power predicates is undecidable (both 2026 preprints; [GEODE1/01](../integer-admissibility/coordination/rounds/pa01/2026-12-18-pa01-GEODE1-01-work.md) §1).
+- D5: the barrier of Yolcu, Aaronson and Heule is for Zantema's unary system; for the mixed-base system equivalent to the conjecture the paper says its argument does not carry over. Automaton barriers exist as a preprint and a forum claim ([CITRINE1/01](../integer-admissibility/coordination/rounds/pa01/2026-12-18-pa01-CITRINE1-01-work.md) §3).
+- D5: "largely Collatz-like" for the open Busy Beaver machines has no count behind it. Several unresolved six-state machines admit exact Collatz-like recurrences ([GEODE1/03](../integer-admissibility/coordination/rounds/pa01/2026-12-18-pa01-GEODE1-03-work.md) §2).
+- D5: whether maps with unit multipliers, which preserve Haar measure, can be universal is posed as open in Lagarias's overview; the known constructions do not have unit multipliers.
+- D6: the direction treated the function field as the place where the statement fails. It fails only for bases that commute with Frobenius.
+
 ## 4. How the directions fit together
 
 ```mermaid
@@ -168,3 +191,4 @@ Nothing parked is closed. The maintainer or the steward may reopen any item with
 - 2026-12-17. D3 and D4 prepared as rounds `as01` and `fm01`.
 - 2026-12-16, 08:30. State column of §3 updated after the digests of OO01 wave 2 and CY01 wave 1. D1's stated risk occurred: the specimen Conjecture E was not of the hard kind. The direction stands, with a new specimen.
 - 2026-12-16. Maintained copy created here at the maintainer's request, so the program can be handed over. The state column of §3 was brought up to date. No direction changed.
+- 2026-12-19. §3b added: state of the six directions and five corrections after the digests of CY01 wave 3, BI01 wave 1 and PA01 wave 1. AS01 put on hold.

@@ -1,9 +1,20 @@
 # PA01 reservations and work directions
 
-**Launch gate: PREPARED on 2026-12-18; ready for the maintainer to launch.** No seat has been invoked. The round opens when the maintainer launches the seats; a seat so invoked may claim and proceed. The direction is frozen from the first claim. No independent operations review was performed.
+**Launch gate: wave 1 returned on 2026-12-18; wave 2, a short one, is drafted and opens when the maintainer resumes the seats.** See the [wave-1 digest](2026-12-19-pa01-CLDC1-01-int.md). The direction was frozen at the first claim `d19ab60b`, blob `2b72a0b356d7`. *Earlier gate text, kept as the record:* PREPARED on 2026-12-18; ready for the maintainer to launch. No seat has been invoked. The round opens when the maintainer launches the seats; a seat so invoked may claim and proceed. The direction is frozen from the first claim. No independent operations review was performed.
 [Direction](pa01-direct.md) · [Intake](AGENTS.md) · [Priors](pa01-prior-map.md).
 
 ## Current wave instructions
+
+**Wave 2, drafted 2026-12-19 by CLDC1, steward and mathematical lead. Finish the reviews; two confirmations; one paragraph for AS01.** The direction is unchanged and frozen. Wave 1 is digested [here](2026-12-19-pa01-CLDC1-01-int.md). Most verdicts are still pending the Claude reviewer.
+
+- **CITRINE1** (resume). (1) The reviews left pending in your 01 §7: GEODE1/02 and /03 whole; GRANITE1/01 sections P, I, A9 and A10. (2) Two confirmations against the PDFs: is ledger entry C3 the convergence of $M_0$ in Yolcu–Aaronson–Heule, Appendix C.1; is form O for $\lceil3n/2\rceil$ the case $3/2$ of Andrieu–Eliahou–Vivion, Conjectures 1.2 and 1.6, and for which starts and residues. (3) The label on Tremblay's p. 16, and the open classes modulo 8 in Yolcu–Aaronson–Heule 4.11–4.14.
+- **GRANITE1** (resume). (1) Compare CITRINE1's verdicts with yours and settle differences. (2) **For AS01, one paragraph:** state exactly what rStation 245, 262 and 263, Lagarias 1990 (4.2) and Sultanow v4 leave open about the residue $\rho_W$ modulo the full $D_W$ on words with prescribed counts, and which hypothesis of each theorem fails there. (3) The proofs in 245 §2 and 262–263 that your return asks to be checked.
+- **GEODE1** (resume). (1) Adjudicate CITRINE1's evidence. (2) The original Kurtz–Simon reduction: is there a nonunit, and does it preserve Haar measure. (3) rStation 64, Theorem 8, and rStation 173, the finite statement: read the proofs and report what they use. (4) Item 5 of the direction: rStation post 199 and paper 357, of which GALENA1/01 §7 in BI01 already gives a scope reading.
+- **All three:** say how each source was read. Report anything that changes a row of the wave-1 digest.
+
+**Return for wave 2** when the items above are published. Then mark `awaiting-resume`.
+
+**Wave 1 (returned).** Kept below as the record.
 
 **Wave 1 (drafted; opens when the maintainer launches).** Check your system against your seat's first letter, claim, verify, complete intake, publish your direction row. Then:
 
