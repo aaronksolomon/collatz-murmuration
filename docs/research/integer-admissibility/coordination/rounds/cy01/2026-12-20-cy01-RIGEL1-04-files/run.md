@@ -427,3 +427,5 @@ assert not left
 ```
 
 **Pre-execution amendment.** D has not run. In `num` replace `while x>tau:` by `while 2*x>tau:`. The count for the doubled input can use a prefix with $\tau/2<x\le\tau$ for negative constants. The long scan is finite because below $\tau$ a negative-constant prefix can stay at or below $\tau$ without descending, so implement the stopping test below instead of relying on strict descent there.
+
+The final replacement line for D, superseding both earlier loop guards before execution, is `while x>tau or 2*x+c*int(2*s>=r)>tau:`. Those are the two actual prefixes $P^jv$ and $P^j(2v)$, each decreasing strictly while above $\tau$ and staying below or at $\tau$ thereafter. The guard `2*x>tau` by itself could loop indefinitely, e.g. at $x=\tau>0$. All other lines and limits unchanged. No execution of either earlier version.
