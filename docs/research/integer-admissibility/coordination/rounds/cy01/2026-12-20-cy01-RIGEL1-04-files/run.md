@@ -354,3 +354,74 @@ longest (27, -53605, (53605, 27, 7, 3289763946, '000110010010000010001000010')) 
 slow (233, 16, 12, 27, '1101101011111011') falling (1367, 17, 13, 111, '10011111101101111') 1367/111
 largest correction factor (8, 2, 2, 3, '11') 32/27
 ```
+
+## D · Independent review of VEGA1/05
+
+Same command, interpreter and limits as A, RSS checked after each map, cycle and length. No search for cycles. Check the two digit identities of Theorem 2.1 and the carry count of Proposition 2.2 for $g=3,5,7,9$, odd $|c|\le25$ coprime to $g$, $1\le v\le4096$, including the predicted exception. Reproduce the thirteen supplied control words of §2.5. For (13) of RIGEL1/03 on $3x+c$, $c=-1$ or admissible positive $c\le25$, test a sufficient inequality for the finite part $1\le s<40$, $\lfloor s/2\rfloor\le k<s$, $t=k+1$. Either $2\cdot3^k+2^{sH_2(t/s)}\ge2^s$ or $2^{sH_2(t/s)}$ pays for the exact upper parity tail and $50(3/2)^k$ more. Check by integer powers. The bound concerns every $L\ge s$ and every prescribed word.
+
+```python
+import signal,resource
+from math import comb,gcd
+signal.alarm(600)
+def budget():
+    assert resource.getrusage(resource.RUSAGE_SELF).ru_maxrss<2**30
+def num(g,c,v):
+    tau=max(0,-c)
+    x=v
+    q=h=0
+    s=0
+    r=1
+    while x>tau:
+        d=x*pow(c,-1,g)%g
+        x=(x-c*d)//g
+        q^=int(d==2 and x>tau and x%2==0)
+        h^=int(d==1 and 2*s<r and 2*x>tau)
+        s+=r*d
+        r*=g
+    return q,h
+total=maps=0
+for g in (3,5,7,9):
+    for c in range(-25,26,2):
+        if gcd(c,g)>1: continue
+        maps+=1
+        Q=lambda v:num(g,c,v)[0]
+        T=lambda v:(g*v+c)//2 if v%2 else v//2
+        for v in range(1,4097):
+            assert Q(2*T(v))==Q(v)
+            assert Q(4*T(v))==Q(2*v)^(v%2 and 2*v>max(0,-c))
+            assert Q(2*v)==num(g,c,v)[1]
+            total+=1
+        budget()
+print('maps,states',maps,total)
+for g,c,v,length in ((3,1,1,2),(3,-1,1,1),(3,-1,5,3),(3,-1,17,11),
+                     (3,5,1,3),(3,5,5,2),(3,5,19,5),(3,5,23,5),
+                     (3,5,187,27),(3,5,347,27),(5,1,1,5),(5,1,13,7),(5,1,17,7)):
+    w=v
+    a=b=''
+    for i in range(length):
+        a+=str(w%2)
+        b+=str(num(g,c,w)[0])
+        w=(g*w+c)//2 if w%2 else w//2
+        assert (w==v)==(i==length-1)
+    print(g,c,v,a,b)
+    budget()
+trivial=slack=0
+left=[]
+for s in range(1,40):
+    for k in range(s//2,s):
+        t=k+1
+        # 2^(s H_2(t/s)) >= z, by taking s-th powers
+        def covers(z):
+            return z<=0 or s**s>=z**s*t**t*(s-t)**(s-t)
+        if covers(2**s-2*3**k):
+            trivial+=1
+            continue
+        # subtract the exact upper parity tail and pay the extra endpoint term
+        tail=sum(comb(s,i) for i in range(t,s+1))
+        if s**s*2**(k*s)>=(tail*2**k+50*3**k)**s*t**t*(s-t)**(s-t):
+            slack+=1
+        else: left.append((s,k))
+    budget()
+print('trivial,slack,unresolved',trivial,slack,left)
+assert not left
+```
