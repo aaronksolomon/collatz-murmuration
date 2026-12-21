@@ -425,3 +425,5 @@ for s in range(1,40):
 print('trivial,slack,unresolved',trivial,slack,left)
 assert not left
 ```
+
+**Pre-execution amendment.** D has not run. In `num` replace `while x>tau:` by `while 2*x>tau:`. The count for the doubled input can use a prefix with $\tau/2<x\le\tau$ for negative constants. The long scan is finite because below $\tau$ a negative-constant prefix can stay at or below $\tau$ without descending, so implement the stopping test below instead of relying on strict descent there.
