@@ -15,4 +15,4 @@
 
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
-| <!-- status:GABBRO1 --> GABBRO1 | GPT (GPT 6 Pro) · premises, then the ladder | pending | reserved | pending | pending |
+| <!-- status:GABBRO1 --> GABBRO1 | GPT · premises, then the ladder | Where does a uniform saving first fail? Check cut endpoints, coprimality and refined abc against BI01 G and GALENA1/02, then reproduce normalized G4 maxima before comparing mixed sums. | working | First test the exact run threshold and the four published heights. No result yet. | pending |
