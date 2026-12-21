@@ -259,3 +259,87 @@ small 5 1 16 15350 137031 95 691 0
 small 5 1 24 15298 202007 7 80 0
 lift 5 1 17 8008 62720 88 0
 ```
+
+## C · Silent partial inverse
+
+Same wrapper and limits. Every $z$ with $3\le z<2^{18}$ and $Q(2z)=0$ for the $3x+1$ inverse, at most 256 reverse steps. Stop on the first illegal odd decision, a state below three or a repeat. No interpolation across a failure. For every defined distinct prefix check the forward edge, silence, (2) as an exact product, and (5). Print checkpoints at lengths 8, 16, 24, 32, 64, 128, 256 if reached. Record the longest prefix and longest string of odd inverses, the largest correction factor $2^{\mathcal E}$ and, over prefixes with at least 16 steps, least $\log_2(w)/r$ by exact powering and greatest $z/w$. Records give $(z,r,u,w,\text{reverse word})$ with one for the odd inverse. Memory check every 4096 starts. This is a terminal-height-selected population and may not be pooled with the forward scan of 03.
+
+```python
+import signal,resource
+from collections import Counter
+from fractions import Fraction
+signal.alarm(600)
+def budget():
+    assert resource.getrusage(resource.RUSAGE_SELF).ru_maxrss<2**30
+def Q(x):
+    q=0
+    while x>=3:
+        q^=x%6==2
+        x//=3
+    return q
+def T(v):
+    return (3*v+1)//2 if v%2 else v//2
+stats=Counter()
+slow=None
+drop=Fraction(0)
+err=Fraction(1)
+longest=(0,)
+oddmax=(0,)
+for z in range(3,2**18):
+    if z%4096==0: budget()
+    if Q(2*z): continue
+    stats['admitted']+=1
+    seen={z}
+    v=z
+    a=b=1
+    u=streak=0
+    word=''
+    for r in range(1,257):
+        p=Q(4*v)
+        if p and v%3!=2:
+            stats['bad residue']+=1
+            break
+        if p:
+            x=(2*v-1)//3
+            if x<=2:
+                stats['small']+=1
+                break
+            a*=2*v-1
+            b*=2*v
+        else: x=2*v
+        if x in seen:
+            stats['repeat']+=1
+            break
+        seen.add(x)
+        assert T(x)==v and not Q(2*x) and not Q(x)
+        v=x
+        word+=str(p)
+        streak=streak+1 if p else 0
+        u+=p
+        assert v*3**u*b==(z<<r)*a
+        assert v>>r==z//3**u
+        stats['prefixes']+=1
+        stats['doublings']+=1-p
+        stats['odd']+=p
+        if r in (8,16,24,32,64,128,256):
+            stats['r'+str(r)]+=1
+            stats['zero'+str(r)]+=z<3**u
+        record=(z,r,u,v,word)
+        if r>=16:
+            stats['long']+=1
+            stats['longzero']+=z<3**u
+            if slow is None or v**slow[1]<slow[3]**r: slow=record
+            if z*drop.denominator>v*drop.numerator:
+                drop=Fraction(z,v)
+                falling=record
+        if b*err.denominator>a*err.numerator:
+            err=Fraction(b,a)
+            errorrecord=record
+        longest=max(longest,(r,-z,record))
+        oddmax=max(oddmax,(streak,-r,-z,record))
+    else: stats['capped']+=1
+print(sorted(stats.items()))
+print('longest',longest,'oddmax',oddmax)
+print('slow',slow,'falling',falling,drop)
+print('largest correction factor',errorrecord,err)
+```
