@@ -232,3 +232,30 @@ for g,a in [(3,1),(3,-1),(3,5),(3,7),(5,1)]:
             H+=q[1]
     print('lift',g,a,n,count,M,admit,H)
 ```
+
+### B outcome
+
+Exit 0. Every direct check passed. Each small row includes only the specified whole observation, without truncating to a shorter visit. In the lift panel all four multiplier-three checks have 462 paths, 36 admissible and 84 total tie bits.
+
+```text
+small 3 1 8 15360 85320 2378 13118 3517
+small 3 1 16 15260 166379 382 4231 1173
+small 3 1 24 14539 237213 68 1129 340
+lift 3 1 12 462 3871 36 84
+small 3 -1 8 15360 85320 2389 13191 3552
+small 3 -1 16 15302 166672 394 4383 1245
+small 3 -1 24 14623 238541 86 1416 374
+lift 3 -1 12 462 3871 36 84
+small 3 5 8 15360 85320 2387 13184 3545
+small 3 5 16 15321 166937 357 3945 1110
+small 3 5 24 14633 238628 64 1069 303
+lift 3 5 12 462 3871 36 84
+small 3 7 8 15360 85320 2387 13166 3533
+small 3 7 16 15336 167168 381 4246 1200
+small 3 7 24 14652 238947 59 981 278
+lift 3 7 12 462 3871 36 84
+small 5 1 8 15360 71520 897 3309 0
+small 5 1 16 15350 137031 95 691 0
+small 5 1 24 15298 202007 7 80 0
+lift 5 1 17 8008 62720 88 0
+```
