@@ -429,3 +429,59 @@ assert not left
 **Pre-execution amendment.** D has not run. In `num` replace `while x>tau:` by `while 2*x>tau:`. The count for the doubled input can use a prefix with $\tau/2<x\le\tau$ for negative constants. The long scan is finite because below $\tau$ a negative-constant prefix can stay at or below $\tau$ without descending, so implement the stopping test below instead of relying on strict descent there.
 
 The final replacement line for D, superseding both earlier loop guards before execution, is `while x>tau or 2*x+c*int(2*s>=r)>tau:`. Those are the two actual prefixes $P^jv$ and $P^j(2v)$, each decreasing strictly while above $\tau$ and staying below or at $\tau$ thereafter. The guard `2*x>tau` by itself could loop indefinitely, e.g. at $x=\tau>0$. All other lines and limits unchanged. No execution of either earlier version.
+
+### D outcome
+
+Exit 1, final assertion failed. The 319488 state checks passed, and all supplied control words were reproduced. I raised the right sides of both counting comparisons to an extra power $s$ in the code. The unresolved list below is from that error, so it does not test the intended inequalities.
+
+```text
+maps,states 78 319488
+3 1 1 10 00
+3 -1 1 1 0
+3 -1 5 110 000
+3 -1 17 11110111000 00000001100
+3 5 1 100 000
+3 5 5 10 00
+3 5 19 11100 00000
+3 5 23 11010 00001
+3 5 187 111111011101101001011110000 000000100111000001000100100
+3 5 347 111110011111010100011011010 000001001000001001110000001
+5 1 1 11000 00000
+5 1 13 1110000 0000010
+5 1 17 1100100 0000000
+trivial,slack,unresolved 294 0 [(3, 1), (5, 2), (6, 3), (7, 3), (8, 4), (9, 4), (9, 5), (10, 5), (11, 5), (11, 6), (12, 6), (13, 6), (13, 7), (14, 7), (14, 8), (15, 7), (15, 8), (16, 8), (16, 9), (17, 8), (17, 9), (17, 10), (18, 9), (18, 10), (19, 9), (19, 10), (19, 11), (20, 10), (20, 11), (21, 10), (21, 11), (21, 12), (22, 11), (22, 12), (22, 13), (23, 11), (23, 12), (23, 13), (24, 12), (24, 13), (24, 14), (25, 12), (25, 13), (25, 14), (25, 15), (26, 13), (26, 14), (26, 15), (27, 13), (27, 14), (27, 15), (27, 16), (28, 14), (28, 15), (28, 16), (28, 17), (29, 14), (29, 15), (29, 16), (29, 17), (30, 15), (30, 16), (30, 17), (30, 18), (31, 15), (31, 16), (31, 17), (31, 18), (32, 16), (32, 17), (32, 18), (32, 19), (33, 16), (33, 17), (33, 18), (33, 19), (33, 20), (34, 17), (34, 18), (34, 19), (34, 20), (35, 17), (35, 18), (35, 19), (35, 20), (35, 21), (36, 18), (36, 19), (36, 20), (36, 21), (36, 22), (37, 18), (37, 19), (37, 20), (37, 21), (37, 22), (38, 19), (38, 20), (38, 21), (38, 22), (38, 23), (39, 19), (39, 20), (39, 21), (39, 22), (39, 23)]
+Traceback (most recent call last):
+  File "<stdin>", line 64, in <module>
+AssertionError
+```
+
+## E · Correct only the finite comparisons of D
+
+Same command, interpreter, limits, every $1\le s<40$ and $\lfloor s/2\rfloor\le k<s$, all the constants and both tests of D. With $t=k+1$, the exponential $2^{sH_2(t/s)}$ already equals $s^s/(t^t(s-t)^{s-t})$ exactly, taking $0^0=1$. Compare by clearing denominators once. RSS check after each length. No repeat of the digit and control tests.
+
+```python
+import signal,resource
+from math import comb,gcd
+signal.alarm(600)
+def budget():
+    assert resource.getrusage(resource.RUSAGE_SELF).ru_maxrss<2**30
+trivial=slack=0
+left=[]
+for s in range(1,40):
+    for k in range(s//2,s):
+        t=k+1
+        # 2^(s H_2(t/s)) >= z, after clearing the denominator
+        def covers(z):
+            return z<=0 or s**s>=z*t**t*(s-t)**(s-t)
+        if covers(2**s-2*3**k):
+            trivial+=1
+            continue
+        # subtract the exact upper parity tail and pay the extra endpoint term
+        tail=sum(comb(s,i) for i in range(t,s+1))
+        if s**s*2**k>=(tail*2**k+50*3**k)*t**t*(s-t)**(s-t):
+            slack+=1
+        else: left.append((s,k))
+    budget()
+print('trivial,slack,unresolved',trivial,slack,left)
+assert not left
+```
