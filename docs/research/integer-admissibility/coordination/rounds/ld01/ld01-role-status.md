@@ -11,8 +11,8 @@
 
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
-| <!-- claim:GABBRO1 --> GABBRO1 | claimed | f3a8069a-79b6-43ea-8b57-f212bc46fbd8 | pending |
+| <!-- claim:GABBRO1 --> GABBRO1 | claimed | f3a8069a-79b6-43ea-8b57-f212bc46fbd8 | [01](2026-12-20-ld01-GABBRO1-01-work.md) |
 
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
-| <!-- status:GABBRO1 --> GABBRO1 | GPT · premises, then the ladder | Where does a uniform saving first fail? Check cut endpoints, coprimality and refined abc against BI01 G and GALENA1/02, then reproduce normalized G4 maxima before comparing mixed sums. | working | First test the exact run threshold and the four published heights. No result yet. | pending |
+| <!-- status:GABBRO1 --> GABBRO1 | GPT · premises, then the ladder | Can the reported effective Subspace Theorem control a sum and a moving cut? Bound each exceptional relation in terms of t, then test growth of t and the staircase baseline. | working | Part A posted. Corrected both cut endpoints, separated recent inputs and replicated G4. | [01](2026-12-20-ld01-GABBRO1-01-work.md) · [runs](2026-12-20-ld01-GABBRO1-01-files/run.md) |
