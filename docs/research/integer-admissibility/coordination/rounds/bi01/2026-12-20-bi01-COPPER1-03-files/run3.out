@@ -1,0 +1,34 @@
+rows (digits 1, x, x+1, x^2, x^2+1, x^2+x, x^2+x+1), as floats:
+  -      [0.0, 1.0, 1.0, 1.52138, 1.52138, 1.314596, 1.314596]
+  1      [0.657298, 0.657298, 0.0, 1.864082, 2.0, 2.0, 1.864082]
+  10     [0.432041, 1.225257, 1.314596, 1.746637, 1.657298, 0.864082, 0.432041]
+  11     [0.432041, 0.432041, 0.864082, 2.539854, 2.629192, 2.450515, 2.539854]
+  100    [0.28398, 1.148061, 1.089339, 1.373319, 1.089339, 1.610719, 1.669441]
+  101    [0.805359, 1.148061, 0.567959, 1.373319, 2.178678, 2.296122, 1.71602]
+  110    [0.28398, 1.669441, 1.728163, 1.894698, 1.953421, 0.567959, 0.851939]
+  1001   [0.754618, 0.90268, 0.373319, 1.813341, 1.432041, 1.805359, 1.961402]
+  1010   [0.529361, 0.90268, 1.432041, 2.263855, 1.882555, 1.509237, 1.127937]
+  10100  [0.347948, 1.488028, 1.2374, 1.585348, 1.33472, 1.186659, 1.534607]
+-      b=0: image is the node -
+-      b=1: image is the node 1
+1      b=0: image is the node 10
+1      b=1: image is the node 11
+10     b=0: image is the node 100
+10     b=1: image is the node 101
+11     b=0: image is the node 110
+11     b=1: weights {'-': '567959/1000000', '1': '432041/1000000'}; least exact margin -0.000000; verified=False
+100    b=0: weights {'-': '35801/50000', '1': '14199/50000'}; least exact margin -0.000000; verified=False
+100    b=1: image is the node 1001
+101    b=0: image is the node 1010
+101    b=1: weights {'-': '81857/125000', '11': '43143/125000'}; least exact margin 0.098707; verified=True
+110    b=0: weights {'-': '90103/200000', '100': '109897/200000'}; least exact margin 0.030617; verified=True
+110    b=1: weights {'1': '10911/15625', '10': '6197/31250', '101': '3231/31250'}; least exact margin 0.053906; verified=True
+1001   b=0: weights {'1': '14199/50000', '10': '35801/50000'}; least exact margin -0.000001; verified=False
+1001   b=1: weights {'-': '16369/125000', '1': '94187/125000', '1001': '3611/31250'}; least exact margin 0.010860; verified=True
+1010   b=0: image is the node 10100
+1010   b=1: weights {'-': '7164/15625', '1': '8461/15625'}; least exact margin 0.237400; verified=True
+10100  b=0: weights {'-': '78797/100000', '1': '21203/100000'}; least exact margin 0.089339; verified=True
+10100  b=1: weights {'1': '204519/500000', '10': '55017/500000', '100': '63989/1000000', '1001': '416939/1000000'}; least exact margin 0.087404; verified=True
+least coordinate on the digit x: 11 (1/4)+(1/2)L+(-1/4)L^2 equals lambda^-2: True
+all coordinates of every node on x at least lambda^-2: True
+ALL TWENTY INCLUSIONS VERIFIED EXACTLY: False

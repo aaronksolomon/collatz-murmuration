@@ -1,0 +1,50 @@
+x^2+x: least k=12..16 [13, 14, 15, 16, 17] argmin 10000000000000000 | SLOW: degree 1 along n = 1 then (0)^j, period 1
+x^2+x+1: least k=12..16 [13, 14, 15, 16, 17] argmin 10000000000000000 | SLOW: degree 1 along n = 1 then (0)^j, period 1
+x^3+x: least k=12..16 [58, 81, 114, 166, 233] argmin 10111101101101110 | POWER: rate 6/5, 6 nodes, c=0.8333, verified exactly
+x^3+x+1: least k=12..16 [56, 85, 126, 193, 292] argmin 11100000000000000 | POWER: rate 6/5, 13 nodes, c=0.8333, verified exactly
+x^3+x^2: least k=12..16 [81, 114, 166, 233, 329] argmin 10010001000100100 | UNDECIDED: no certificate, no polynomial family
+x^3+x^2+1: least k=12..16 [91, 142, 205, 283, 455] argmin 10001000000100100 | UNDECIDED: no certificate, no polynomial family
+x^3+x^2+x: least k=12..16 [64, 64, 128, 128, 256] argmin 10000000000000000 | UNDECIDED: no certificate, no polynomial family
+x^4+x: least k=12..16 [7, 7, 8, 8, 9] argmin 10000000000000000 | SLOW: degree 1 along n = 1 then (0)^j, period 2
+x^4+x+1: least k=12..16 [7, 7, 8, 8, 9] argmin 10000000000000000 | SLOW: degree 1 along n = 1 then (0)^j, period 2
+x^4+x^2: least k=12..16 [12, 13, 14, 15, 16] argmin 10000000000000000 | SLOW: degree 1 along n = 1 then (0)^j, period 1
+x^4+x^2+1: least k=12..16 [12, 13, 14, 15, 16] argmin 10000000000000000 | SLOW: degree 1 along n = 1 then (0)^j, period 1
+x^4+x^2+x: least k=12..16 [9, 9, 10, 11, 11] argmin 10000000000000000 | SLOW: degree 1 along n = 1 then (0)^j, period 3
+x^4+x^2+x+1: least k=12..16 [9, 9, 10, 11, 11] argmin 10000000000000000 | SLOW: degree 1 along n = 1 then (0)^j, period 3
+x^4+x^3: least k=12..16 [37, 43, 50, 57, 65] argmin 10000000000000010 | SLOW: degree 2 along n = 1 then (0)^j, period 2
+x^4+x^3+1: least k=12..16 [93, 125, 188, 252, 380] argmin 10000000000000010 | UNDECIDED: no certificate, no polynomial family
+x^4+x^3+x: least k=12..16 [90, 141, 204, 315, 481] argmin 10000000000000011 | POWER: rate 6/5, 24 nodes, c=0.8333, verified exactly
+x^4+x^3+x+1: least k=12..16 [145, 234, 365, 570, 899] argmin 11000001000000000 | UNDECIDED: no certificate, no polynomial family
+x^4+x^3+x^2: least k=12..16 [127, 191, 297, 461, 710] argmin 10000111111111010 | POWER: rate 6/5, 24 nodes, c=0.8333, verified exactly
+x^4+x^3+x^2+1: least k=12..16 [90, 137, 200, 315, 462] argmin 10000100000000010 | POWER: rate 6/5, 26 nodes, c=0.8333, verified exactly
+x^4+x^3+x^2+x: least k=12..16 [7, 7, 8, 8, 9] argmin 10101010101010101 | SLOW: degree 1 along n = 1 then (01)^j, period 1
+x^4+x^3+x^2+x+1: least k=12..16 [43, 43, 86, 86, 171] argmin 10101010101010100 | UNDECIDED: no certificate, no polynomial family
+x^5+x: least k=12..16 [13, 21, 21, 34, 34] argmin 10101010101010011 | POWER: rate 6/5, 9 nodes, c=0.6944, verified exactly
+x^5+x+1: least k=12..16 [10, 15, 15, 24, 24] argmin 10101010101010100 | POWER: rate 6/5, 33 nodes, c=0.6944, verified exactly
+x^5+x^2: least k=12..16 [51, 76, 112, 165, 244] argmin 10100100110111010 | POWER: rate 6/5, 9 nodes, c=0.6944, verified exactly
+x^5+x^2+1: least k=12..16 [81, 129, 214, 343, 523] argmin 10100000100000000 | POWER: rate 6/5, 37 nodes, c=0.6944, verified exactly
+x^5+x^2+x: least k=12..16 [74, 118, 185, 284, 451] argmin 10100000000000000 | POWER: rate 6/5, 20 nodes, c=0.6944, verified exactly
+x^5+x^2+x+1: least k=12..16 [109, 175, 275, 440, 713] argmin 10100000000000000 | POWER: rate 6/5, 31 nodes, c=0.6944, verified exactly
+x^5+x^3: least k=12..16 [74, 108, 160, 238, 349] argmin 10001001001000101 | POWER: rate 6/5, 10 nodes, c=0.6944, verified exactly
+x^5+x^3+1: least k=12..16 [178, 293, 465, 753, 1245] argmin 10110000000000000 | POWER: rate 6/5, 39 nodes, c=0.6944, verified exactly
+x^5+x^3+x: least k=12..16 [62, 101, 144, 241, 342] argmin 10011111111111100 | POWER: rate 6/5, 16 nodes, c=0.6944, verified exactly
+x^5+x^3+x+1: least k=12..16 [107, 167, 265, 409, 657] argmin 10000010000100000 | POWER: rate 6/5, 23 nodes, c=0.6944, verified exactly
+x^5+x^3+x^2: least k=12..16 [77, 128, 192, 319, 491] argmin 10010101010101010 | POWER: rate 6/5, 22 nodes, c=0.6944, verified exactly
+x^5+x^3+x^2+1: least k=12..16 [124, 200, 323, 522, 842] argmin 11000000000100000 | POWER: rate 6/5, 27 nodes, c=0.6944, verified exactly
+x^5+x^3+x^2+x: least k=12..16 [104, 167, 263, 415, 662] argmin 10100000000000000 | POWER: rate 6/5, 20 nodes, c=0.6944, verified exactly
+x^5+x^3+x^2+x+1: least k=12..16 [127, 200, 321, 513, 812] argmin 10100000000000000 | POWER: rate 6/5, 26 nodes, c=0.6944, verified exactly
+x^5+x^4: least k=12..16 [73, 91, 135, 166, 245] argmin 10000101010110000 | UNDECIDED: no certificate, no polynomial family
+x^5+x^4+1: least k=12..16 [94, 138, 214, 360, 576] argmin 10000000000000000 | UNDECIDED: no certificate, no polynomial family
+x^5+x^4+x: least k=12..16 [64, 64, 64, 128, 256] argmin 10000000000000000 | UNDECIDED: no certificate, no polynomial family
+x^5+x^4+x^2: least k=12..16 [156, 251, 406, 646, 1027] argmin 10011000000000000 | POWER: rate 6/5, 26 nodes, c=0.6944, verified exactly
+x^5+x^4+x^2+1: least k=12..16 [118, 185, 284, 451, 720] argmin 10100000000000000 | UNDECIDED: no certificate, no polynomial family
+x^5+x^4+x^2+x: least k=12..16 [85, 130, 195, 297, 447] argmin 10000000000000000 | UNDECIDED: no certificate, no polynomial family
+x^5+x^4+x^2+x+1: least k=12..16 [128, 213, 345, 533, 822] argmin 10000000000000000 | POWER: rate 6/5, 63 nodes, c=0.6944, verified exactly
+x^5+x^4+x^3: least k=12..16 [149, 234, 379, 601, 950] argmin 10100001000100000 | UNDECIDED: no certificate, no polynomial family
+x^5+x^4+x^3+1: least k=12..16 [209, 350, 586, 982, 1645] argmin 10100000000000000 | POWER: rate 6/5, 71 nodes, c=0.6944, verified exactly
+x^5+x^4+x^3+x: least k=12..16 [117, 189, 300, 474, 755] argmin 10000000000000000 | POWER: rate 6/5, 24 nodes, c=0.6944, verified exactly
+x^5+x^4+x^3+x+1: least k=12..16 [142, 226, 359, 572, 912] argmin 10100000000000000 | POWER: rate 6/5, 87 nodes, c=0.6944, verified exactly
+x^5+x^4+x^3+x^2: least k=12..16 [68, 99, 146, 211, 317] argmin 11010101111010010 | UNDECIDED: no certificate, no polynomial family
+x^5+x^4+x^3+x^2+1: least k=12..16 [140, 235, 386, 619, 986] argmin 11010000000000000 | UNDECIDED: no certificate, no polynomial family
+x^5+x^4+x^3+x^2+x: least k=12..16 [98, 156, 254, 402, 662] argmin 11000000000000000 | UNDECIDED: no certificate, no polynomial family
+x^5+x^4+x^3+x^2+x+1: least k=12..16 [42, 71, 100, 170, 240] argmin 11000000000000000 | UNDECIDED: no certificate, no polynomial family

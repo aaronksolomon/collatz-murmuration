@@ -1,0 +1,16 @@
+x^3+x^2: POWER: rate 6/5, threshold 1/20, 46 nodes, c=0.8333, verified exactly
+x^3+x^2+1: POWER: rate 6/5, threshold 1/20, 37 nodes, c=0.8333, verified exactly
+x^3+x^2+x: POWER: rate 6/5, threshold 1/20, 43 nodes, c=0.8333, verified exactly
+x^4+x^3+1: POWER: rate 6/5, threshold 1/20, 68 nodes, c=0.8333, verified exactly
+x^4+x^3+x+1: POWER: rate 6/5, threshold 1/20, 30 nodes, c=0.8333, verified exactly
+x^4+x^3+x^2+x+1: POWER: rate 6/5, threshold 1/20, 144 nodes, c=0.8333, verified exactly
+x^5+x^4: POWER: rate 6/5, threshold 1/20, 105 nodes, c=0.6944, verified exactly
+x^5+x^4+1: POWER: rate 6/5, threshold 1/20, 262 nodes, c=0.6944, verified exactly
+x^5+x^4+x: POWER: rate 6/5, threshold 1/20, 220 nodes, c=0.6944, verified exactly
+x^5+x^4+x^2+1: POWER: rate 6/5, threshold 1/20, 173 nodes, c=0.6944, verified exactly
+x^5+x^4+x^2+x: POWER: rate 6/5, threshold 1/20, 154 nodes, c=0.6944, verified exactly
+x^5+x^4+x^3: POWER: rate 6/5, threshold 1/20, 79 nodes, c=0.6944, verified exactly
+x^5+x^4+x^3+x^2: POWER: rate 6/5, threshold 1/20, 174 nodes, c=0.6944, verified exactly
+x^5+x^4+x^3+x^2+1: POWER: rate 6/5, threshold 1/20, 279 nodes, c=0.6944, verified exactly
+x^5+x^4+x^3+x^2+x: POWER: rate 6/5, threshold 1/20, 210 nodes, c=0.6944, verified exactly
+x^5+x^4+x^3+x^2+x+1: POWER: rate 6/5, threshold 1/20, 179 nodes, c=0.6944, verified exactly

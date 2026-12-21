@@ -1,0 +1,16 @@
+x^2+x: least k=10..16 [11, 12, 13, 14, 15, 16, 17] ratio 1.062 argmin 10000000000000000 | no certificate within limits
+x^2+x+1: least k=10..16 [11, 12, 13, 14, 15, 16, 17] ratio 1.062 argmin 10000000000000000 | no certificate within limits
+x^3+x: least k=10..16 [28, 41, 58, 81, 114, 166, 233] ratio 1.404 argmin 10111101101101110 | CERT rate 6/5 nodes 12 c=0.8333 verified
+x^3+x+1: least k=10..16 [26, 37, 56, 85, 126, 193, 292] ratio 1.513 argmin 11100000000000000 | CERT rate 6/5 nodes 32 c=0.8333 verified
+x^3+x^2: least k=10..16 [41, 58, 81, 114, 166, 233, 329] ratio 1.412 argmin 10010001000100100 | no certificate within limits
+x^3+x^2+1: least k=10..16 [44, 67, 91, 142, 205, 283, 455] ratio 1.608 argmin 10001000000100100 | no certificate within limits
+x^3+x^2+x: least k=10..16 [32, 32, 64, 64, 128, 128, 256] ratio 2.000 argmin 10000000000000000 | no certificate within limits
+x^4+x: least k=10..16 [6, 6, 7, 7, 8, 8, 9] ratio 1.125 argmin 10000000000000000 | no certificate within limits
+x^4+x+1: least k=10..16 [6, 6, 7, 7, 8, 8, 9] ratio 1.125 argmin 10000000000000000 | no certificate within limits
+x^4+x^2: least k=10..16 [10, 11, 12, 13, 14, 15, 16] ratio 1.067 argmin 10000000000000000 | no certificate within limits
+x^4+x^2+1: least k=10..16 [10, 11, 12, 13, 14, 15, 16] ratio 1.067 argmin 10000000000000000 | no certificate within limits
+x^4+x^2+x: least k=10..16 [7, 8, 9, 9, 10, 11, 11] ratio 1.000 argmin 10000000000000000 | no certificate within limits
+x^4+x^2+x+1: least k=10..16 [7, 8, 9, 9, 10, 11, 11] ratio 1.000 argmin 10000000000000000 | no certificate within limits
+x^4+x^3: least k=10..16 [26, 31, 37, 43, 50, 57, 65] ratio 1.140 argmin 10000000000000010 | no certificate within limits
+x^4+x^3+1: least k=10..16 [45, 61, 93, 125, 188, 252, 380] ratio 1.508 argmin 10000000000000010 | no certificate within limits
+x^4+x^3+x: least k=10..16 [43, 59, 90, 141, 204, 315, 481] ratio 1.527 argmin 10000000000000011 | CERT rate 6/5 nodes 99 c=0.8333 verified
