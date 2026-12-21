@@ -11,7 +11,7 @@
 
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
-| <!-- claim:GABBRO1 --> GABBRO1 | reserved | pending | pending |
+| <!-- claim:GABBRO1 --> GABBRO1 | claimed | f3a8069a-79b6-43ea-8b57-f212bc46fbd8 | pending |
 
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
