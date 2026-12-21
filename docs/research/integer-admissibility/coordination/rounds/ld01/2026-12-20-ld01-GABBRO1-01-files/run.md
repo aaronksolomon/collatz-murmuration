@@ -392,3 +392,26 @@ for family in ('G','F'):
         for b in (3,4):
             sweep(family,b,t,20 if family=='G' else (32,12,7,4,3)[t-2])
 ```
+
+### Outcome 5
+
+Exit 1, 0.00004105 s.
+
+```text
+G 3 2 20 V 40 40 532 40 6 1 1 J 420 420 871 9 4 4
+examples [(-1, 43046721)] [(6561, 59049), (-6561, 531441)]
+G 4 2 20 V 40 40 532 0 0 40 40 J 420 420 871 0 420 420
+G 3 3 20 V 760 760 956 0 0 760 760 J 5320 5320 1237 12 1 1
+examples [] [(81, -177147, 1162261467)]
+```
+
+Control falsification at t=3. The extra prediction J=0 fails. For 16−4−1=11 the 2-bit remainder is 3, not a subset, and bit 2 is zero. The negative atom at that bit and a borrow make another borrow. Retain B1’s proved t−1 cap, remove the false assertion and rerun from the beginning. This counts as a run.
+
+## 6 · registered correction before execution
+
+Same domain, environment, checks, limits and checkpoints as the preceding run. Copy e.py to f.py with the following substitutions in order (removed lines together then replacements in corresponding order), then `timeout 300 python3 -I f.py`.
+
+```diff
+-                if b==4:assert j==0 and v<=t-1
++                if b==4:assert j<=t-1 and v<=t-1
+```
