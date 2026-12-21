@@ -274,3 +274,26 @@ Same domain, environment, checks, limits and checkpoints as the preceding run. C
 +    assert len(ans)<=h+4*h+((k+b)//w)+2
 +    a=encode(2**(M-1)-1,k-1,h,k)
 ```
+
+### Outcome 4
+
+Exit 0, 0.940850821 s.
+
+```text
+splits 10998
+matches 2 Counter({'Y': 5123, 'exact': 5})
+matches 3 Counter({'Y': 1015, 'exact': 2, 'no Y': 2})
+box 3 2 216 7 7 4 3
+box 4 2 1296 9 10 6 6
+box 5 2 7776 11 12 9 7
+box 6 2 46656 12 15 10 11
+box 32 2 5 50 82 40 40
+box 128 2 5 180 330 134 142
+box 512 6 5 395 1323 347 348
+box 2048 16 5 1568 5294 1350 1362
+stair 8 5 35 11
+stair 12 7 462 16
+stair 16 10 5005 22
+```
+
+All assertions passed. Box columns are k, h, count tested, largest weight tested, M, weights for the valuation and interior examples respectively. Stair columns are n, u, number of values and largest bit length. These are checks on the reductions, not tests of the underlying Diophantine approximation theorems.
