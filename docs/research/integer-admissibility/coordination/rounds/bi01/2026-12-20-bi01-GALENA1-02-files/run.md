@@ -106,3 +106,64 @@ for triple in [(2,4,32),(2,3,2048),(3,2,2048)]:
     scan(*triple)
 print("peak bytes",resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
 ```
+
+**Outcome 2.** Exit 0. Terminal output as returned, pending independent verification.
+
+```text
+2 4 32 1085 23405 31 (2, 0, 1) (2, 0, 1) 0
+2 3 32 851 14364 0 None (2, 0, 3) 32000000
+2 3 512 208404 56359250 0 None (2, 0, 3) 32000000
+2 3 1024 832299 450217739 0 None (2, 0, 3) 32000000
+2 3 2048 3326554 3599108344 0 None (2, 0, 3) 32000000
+3 2 32 348 2275 0 None (2, 0, 1) 1152000000
+3 2 512 83114 8931036 0 None (66, 30, 36) 216612786
+3 2 1024 331623 71342486 0 None (66, 30, 36) 216612786
+3 2 2048 1324824 570319951 0 None (66, 30, 36) 216612786
+peak bytes 13352960
+```
+
+## Run 3 · preregistration
+
+Independent implementation in the local V8 isolate with built-in BigInt. Command is the following function invoked once as `(fn)()` via functions.exec. Same predicate, checkpoints, domains and counters as run 2. Construct fractional residues from low digits upward by dividing the previous scaled fraction by the base and inserting the next digit. Verify winning residuals and check all pairs through 48 by direct modular differences. Tie-breaking for witnesses is lexicographic here. Check a 210 s wall budget every exponent. One word at a time, at most 3,248 pairs of a position and a nonnegative integer of at most 3,247 bits. Live arrays well below 100 MB, no files or network. The last output field is a decimal string. Cross-check counts and minima before drawing inferences.
+
+```javascript
+()=>{
+ const time0=Date.now(), out=[];
+ for(const [p,q,K] of [[2n,4n,32],[2n,3n,2048],[3n,2n,2048]]){
+  let N=q, points=0, pairs=0, bad=0, first=null, win=null, a=0n,b=1n;
+  for(let k=2;k<=K;k++){
+   if(Date.now()-time0>210000)throw Error("time");
+   N*=q;
+   const W=N.toString(Number(p)), B=W.length-1, D=p**BigInt(B), high=D/p;
+   let z=0n,V=[[z,0]];
+   for(let j=1;j<=B;j++){
+    z=z/p+BigInt(W[B-j+1])*high;
+    V.push([z,j]);
+   }
+   points+=B+1; pairs+=B*(B+1)/2;
+   V.sort((x,y)=>x[0]<y[0]?-1:x[0]>y[0]?1:0);
+   let gap=D-V[B][0], s=0,t=V[B][1];
+   for(let j=1;j<=B;j++){
+    const g=V[j][0]-V[j-1][0];
+    if(g<=gap){
+     const i=Math.min(V[j][1],V[j-1][1]),h=Math.max(V[j][1],V[j-1][1]);
+     if(g<gap||i<s||(i===s&&h<t)){gap=g;s=i;t=h}
+    }
+   }
+   const T=p**BigInt(t), r=((p**BigInt(t-s)-1n)*N)%T;
+   if(gap*T!==(r<=T-r?r:T-r)*D)throw Error('witness');
+   if(k<=48){
+    for(let i=0;i<B;i++)for(let j=i+1;j<=B;j++){
+     const U=p**BigInt(j), u=(p**BigInt(j-i)-1n)*N%U;
+     if((u<U-u?u:U-u)*D<gap*U)throw Error('pair');
+    }
+   }
+   const num=p**4n*BigInt(k)**7n*gap*gap, den=D*D;
+   if(num<den){bad++;if(!first)first=[k,s,t]}
+   if(!win||num*b<den*a){win=[k,s,t];a=num;b=den}
+   if([32,512,1024,K].includes(k))out.push([Number(p),Number(q),k,points,pairs,bad,first,win,String(1000000n*a/b)]);
+  }
+ }
+ return out
+}
+```
