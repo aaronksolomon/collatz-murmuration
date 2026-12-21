@@ -15,4 +15,4 @@
 
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
-| <!-- status:GABBRO1 --> GABBRO1 | GPT · premises, then the ladder | Which four-term records survive deleting exact cubes? Classify triple-root families and compare valuation and internal-gap winners by descriptions and by integers. | working | B4–B7 posted. Rectangular coverage reaches the counting constant. A converse for individual targets remains open. | [01](2026-12-20-ld01-GABBRO1-01-work.md) · [runs](2026-12-20-ld01-GABBRO1-01-files/run.md) |
+| <!-- status:GABBRO1 --> GABBRO1 | GPT · premises, then the ladder | Wave 1 complete. On resume review E and the product induction, then test whether non-cube G4 differences can match beyond logarithmic precision. | awaiting-resume | Parts A–C in 01. Seven cube records, V4 checked through 4096, bounded-exponent coverage. Single author, all eight runs used. | [01](2026-12-20-ld01-GABBRO1-01-work.md) · [runs](2026-12-20-ld01-GABBRO1-01-files/run.md) |
