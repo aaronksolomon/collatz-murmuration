@@ -76,3 +76,28 @@ for k in range(1,97):
                 tests[3]+=1
 print('cuts,thresholds,reductions,radicals',tests)
 ```
+
+### Outcome 1
+
+Exit 1, 0.842615219 s.
+
+```text
+3 20 9120 1315 13 2 [(1, -2, -13, 19), (1, -7, 16, 18)]
+3 30 32480 1498 15 2 [(-1, -1, 3, 26), (-1, 9, -17, 24)]
+3 40 79040 1627 16 2 [(1, 22, -25, 34), (-1, -27, 35, 40)]
+3 60 273760 1806 20 1 [(1, -46, -49, 59)]
+4 20 9120 1315 0 9120 []
+4 30 32480 1498 0 32480 []
+4 40 79040 1627 0 79040 []
+4 60 273760 1806 0 273760 []
+```
+
+All enumeration rows printed. The subsequent equality test failed at line 47. At full width the distance can equal one unit on either side. For example 9 modulo 4 is 1, with no two equal low digits. The two directed tests stand, but the auxiliary symmetric assertion omitted that side.
+
+## 2 · Part A · corrected equality check, registered before execution
+
+Same environment, predicates, bounds and checkpoints. Run `timeout 300 python3 -I b.py` with b.py identical to a.py except that line 47 is now
+
+```python
+            assert (min(z,t-z)==2**a)==(l==m and z in (1,t-1))
+```
