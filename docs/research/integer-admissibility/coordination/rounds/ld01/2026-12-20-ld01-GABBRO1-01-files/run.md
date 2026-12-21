@@ -242,3 +242,35 @@ for n in range(2,17):
     assert max(r)==3**(u-1)+2**(n-u+1)*(3**(u-1)-2**(u-1))
     if n in (8,12,16):print("stair",n,u,len(r),max(r).bit_length())
 ```
+
+### Outcome 3
+
+Exit 1, 0.36083968 s.
+
+```text
+splits 10998
+matches 2 Counter({'Y': 5123, 'exact': 5})
+matches 3 Counter({'Y': 1015, 'exact': 2, 'no Y': 2})
+```
+
+The first interior example failed the sum assertion in encode. Multiplication by 2 reserves one binary exponent. The test also removed a ternary exponent, leaving insufficient capacity already at k=3. Keep the full ternary cap b=k in this call, with binary cap k-1.
+
+## 4 · registered correction before execution
+
+Same domain, environment, checks, limits and checkpoints as the preceding run. Copy c.py to d.py with the following substitutions in order (removed lines together then replacements in corresponding order), then `timeout 300 python3 -I d.py`.
+
+```diff
+-def encode(n,k,h):
+-    C,D=divmod(n//Q,3**k)
+-    ans=[(i+k-h,k) for i in range(h) if (C>>i)&1]
+-    assert all(0<=i<=k and 0<=j<=k for i,j in ans)
+-    assert len(ans)<=h+4*h+(2*k//w)+2
+-    a=encode(2**(M-1)-1,k-1,h)
++def encode(n,k,h,b=None):
++    if b is None:b=k
++    C,D=divmod(n//Q,3**b)
++    ans=[(i+k-h,b) for i in range(h) if (C>>i)&1]
++    assert all(0<=i<=k and 0<=j<=b for i,j in ans)
++    assert len(ans)<=h+4*h+((k+b)//w)+2
++    a=encode(2**(M-1)-1,k-1,h,k)
+```
