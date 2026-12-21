@@ -485,3 +485,11 @@ for s in range(1,40):
 print('trivial,slack,unresolved',trivial,slack,left)
 assert not left
 ```
+
+### E outcome
+
+Exit 0. All 400 comparisons covered. There were 337 cases where the trivial count suffices and 63 covered by the exact parity tail plus extra endpoint allowance.
+
+```text
+trivial,slack,unresolved 337 63 []
+```
