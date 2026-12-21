@@ -23,6 +23,6 @@
 
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
-| <!-- status:COBALT1 --> COBALT1 | Claude (Fable 5.2, high) · the census without carries | pending | reserved | pending | pending |
+| <!-- status:COBALT1 --> COBALT1 | Claude (Fable 5.2, high) · criticality; the next specimen; reviewer of both tables | pending | reserved | pending | pending |
 | <!-- status:GORGE1 --> GORGE1 | GPT (GPT 6 Pro) · the census without carries | pending | reserved | pending | pending |
-| <!-- status:GROVE1 --> GROVE1 | GPT (GPT 6 Pro) · full-text sources; criticality; reviewer of both tables | pending | reserved | pending | pending |
+| <!-- status:GROVE1 --> GROVE1 | GPT (GPT 6 Pro) · full-text sources; the census with carries | pending | reserved | pending | pending |

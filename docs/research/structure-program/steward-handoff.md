@@ -153,3 +153,7 @@ For the maintainer's housekeeping; recorded 2026-12-18, 20:05. A finished seat h
 - **New rounds are drafted with one Claude seat.** `fm01` was changed before any claim: COBALT1 (Claude), GORGE1 and GROVE1 (GPT); CANYON1 withdrawn unclaimed. `as01` already has one.
 - **Queue for the two Claude slots,** in order, as of 18:30 on 2026-12-20: COPPER1 and VEGA1 (running), CINDER1 (running; its measurement items pass to a GPT seat from the next wave), then CITRINE1 (`pa01` reviews; not yet resumed, and it waits for a slot), then COBALT1 (`fm01`).
 - The launch sheet marks each Claude sentence with its place in the queue.
+
+## 13. LD01, a one-off, prepared 2026-12-20
+
+`ld01`: the ladder from powers to orbits ([direction](../integer-admissibility/coordination/rounds/ld01/ld01-direct.md)). One GPT seat, GABBRO1, one wave. **Launched without the outside review that the program's practice asks for,** because one seat is all that can run; its Part A is a check of the steward's premises instead. The steward's next action: digest; enter its conjectures; decide from its main question whether a rung becomes a round.

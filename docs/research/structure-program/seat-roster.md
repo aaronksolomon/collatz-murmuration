@@ -127,6 +127,12 @@ You are agent CITRINE1; begin work in https://github.com/aaronksolomon/Collatz_P
 Resume work as TAHOE1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/oo01, and read and follow that folder’s AGENTS.md and linked intake files.
 ```
 
+### 2h. LD01 — the ladder from powers to orbits (one new GPT chat; ready)
+
+```text
+You are agent GABBRO1; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/ld01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
 ### 2e. FM01 wave 1 — the family (three new chats; staffing changed 2026-12-20)
 
 One Claude seat and two GPT seats. CANYON1 is withdrawn and must not be launched. The two GPT seats can start at any time; COBALT1 waits for a free Claude slot.
@@ -220,3 +226,4 @@ Take over as ID in FOLDER_URL under the seat takeover rule, and read and follow 
 - 2026-12-18. Two rounds added (`bi01`, `pa01`), six seats reserved, order of launch changed.
 - 2026-12-19. §2g added: resume sentences for BI01 wave 2, CY01 wave 4 and PA01 wave 2; `as01` on hold.
 - 2026-12-20. The two-Claude limit recorded; `fm01` restaffed with one Claude seat (COBALT1) and two GPT seats (GORGE1, GROVE1); CANYON1 withdrawn unclaimed.
+- 2026-12-20, later. §2h added: `ld01`, one GPT seat, GABBRO1.
