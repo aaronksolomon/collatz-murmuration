@@ -119,3 +119,126 @@ cuts,thresholds,reductions,radicals [383670, 7230, 14760, 334]
 ```
 
 All corrected assertions passed. No claim about the validity of the conjectures follows.
+
+## 3 · ladder identity and construction checks · registered before execution
+
+Integers. Check the product inequality for splitting minimal zero-sum vectors (four nonzero coordinates of magnitude at most 5, fifth forced, prefix lengths 2 to 4, coefficient check on pairs). For corresponding blocks at bases 2 and 3, test each occurrence against the last stored one through exponent 30, testing the projective product and exact branch only. Test the rectangular positive representation on [0,6^k) through k=6 starting at 3, then five boundary inputs per k at 32,128,512,2048, and both prescribed long-gap witnesses. Check staircase count, oddness and extreme height on the lower critical rows 2 to 16. No residue or orbit test. Output by section, no stored evidence beyond counters, small arrays and dictionary below 100000 keys.
+
+Same Darwin / Python environment and 8 GB ceiling as run 1. Save as c.py and use `timeout 300 python3 -I c.py` (300 s wall). No installations or external jobs.
+
+```python
+from itertools import product, combinations
+from fractions import Fraction
+from math import prod, comb
+from collections import Counter
+
+def U(n):
+    n=abs(n)
+    assert n
+    for p in (2,3):
+        while n%p==0: n//=p
+    return n
+def P(z):
+    h=max(map(abs,z))
+    for p in (2,3):
+        y=z
+        while all(a%p==0 for a in y):
+            y=[a//p for a in y]
+            h=Fraction(h,p)
+    return Fraction(prod(U(i) for i in z),h)
+
+def minimal(z):
+    return not any(sum(j)==0 for n in range(1,len(z))
+                   for j in combinations(z,n))
+count=0
+for z in product((*range(-5,0),*range(1,6)),repeat=4):
+    z=z+(-sum(z),)
+    if not minimal(z):continue
+    for i in (2,3,4):
+        A=z[:i]
+        B=(sum(A),)+z[i:]
+        assert minimal(B) and P(B)*P(A)<=i*P(z)
+        if i==2:
+            w=(A[0]*A[1],-A[0]*A[1])
+            assert P(w)<=5**(i+2)*P(A)
+        count+=1
+print("splits",count)
+
+for p,q in ((2,3),(3,2)):
+    data={}
+    checks=Counter()
+    for k in range(1,31):
+        n=q**k
+        j=0
+        while p**j<=n:
+            l=1
+            while p**(j+l-1)<=n:
+                key=(l,(n//p**j)%p**l)
+                if key in data:
+                    z,t=data[key]
+                    X,Z=n*p**t,z*p**j
+                    E=(n%p**j)*p**t-(z%p**t)*p**j
+                    Y=X-Z-E
+                    assert Y%p**(j+t+l)==0
+                    if E:
+                        v=(X,-Z,-E)+((-Y,) if Y else ())
+                        assert minimal(v) and P(v)*p**l <= p*2
+                        checks['Y' if Y else 'no Y']+=1
+                    else:
+                        assert j==t and p**l<=4*k
+                        checks['exact']+=1
+                data[key]=n,j
+                l+=1
+            j+=1
+    print("matches",p,checks)
+
+def encode(n,k,h):
+    Q=1<<(k-h)
+    C,D=divmod(n//Q,3**k)
+    B=n%Q
+    ans=[(i+k-h,k) for i in range(h) if (C>>i)&1]
+    mod=3
+    while 2*mod<=h: mod*=3
+    w=0
+    while 3**w<mod:w+=1
+    digits={pow(2,a,mod):a for a in range(2*mod//3)}
+    assert len(digits)==2*mod//3
+    for y,offset in ((D,k-h),(B,0)):
+        j=0
+        while y>=2**h:
+            if y%3==0:y//=3;j+=1;continue
+            a=digits[y%mod]
+            ans.append((offset+a,j))
+            assert (y-2**a)%mod==0
+            y=(y-2**a)//mod
+            j+=w
+        while y:
+            ans.extend([(offset,j)]*(y%3))
+            j+=1
+            y//=3
+    assert all(0<=i<=k and 0<=j<=k for i,j in ans)
+    assert sum(2**i*3**j for i,j in ans)==n
+    assert len(ans)<=h+4*h+(2*k//w)+2
+    return ans
+
+for k in (3,4,5,6,32,128,512,2048):
+    h=max(2,k//max(2,(k.bit_length()-1)**2))
+    M=(6**k).bit_length()-1
+    hi=6**k
+    tests=range(hi) if k<=6 else (0,1,hi-1,hi//2,2**M-1)
+    longest=max(len(encode(n,k,h)) for n in tests)
+    v=encode(2**M-1,k,h)
+    a=encode(2**(M-1)-1,k-1,h)
+    assert min(i for i,j in v)==0
+    assert 3+2*sum(2**i*3**j for i,j in a)==2**M+1
+    print("box",k,h,len(tests),longest,M,len(v)+1,len(a)+1)
+
+for n in range(2,17):
+    u=0
+    while 3**(u+1)<2**n:u+=1
+    r=[sum(3**(u-i-1)*2**a for i,a in enumerate((0,)+p))
+       for p in combinations(range(1,n),u-1)]
+    assert len(set(r))==comb(n-1,u-1) and all(i%2 for i in r)
+    assert max(r)==3**(u-1)+2**(n-u+1)*(3**(u-1)-2**(u-1))
+    if n in (8,12,16):print("stair",n,u,len(r),max(r).bit_length())
+```
