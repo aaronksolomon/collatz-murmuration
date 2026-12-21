@@ -33,3 +33,13 @@ Seat CINDER1, round BI01, wave 2. Same rule as wave 1: each run is one command o
 - **W4.** The cross-base term of wave 1 is *the top* if, in every stratum $(e,r')$ with at least $10^6$ joins, the correlation of $D_2(U)$ with $D_3(U_2^*)$ is within $0.005$ of that with $D_3(U_2)$, and the correlation of $D_2^{\rm int}(U)$ with $D_3^{\rm int}(U_2)$ is below $0.01$ in absolute value. An interior dependence between the bases *is there* if that last correlation is $0.02$ or more in some such stratum. Between the two: undecided.
 - **W5.** With $K$ exponents the standard error of a correlation is about $K^{-1/2}=0.0032$. *No dependence at this resolution* if all 16 correlations between a binary quarter and a ternary quarter, and the correlation of the two interior totals at lags $-3$ to $3$, are below $0.012$ in absolute value for each $a$. *Dependence* if one exceeds $0.017$. The controls must fail: binary against base 4, and the two weights in $\mathbb F_2[x]$.
 - **W6.** No threshold; a table. It is set beside Dubickas's bound $r(m)\ge1.7095\,(m-\beta_0)$ and beside $2^{m/2}$.
+
+## Third batch, recorded 18:31 before W7
+
+W5 has finished (79 s). By its predicate $a=5$ and $a=11$ show no dependence (largest correlations $0.0057$ and $0.0063$), and **$a=7$ is undecided**: the correlation of the two interior totals at lag 0 is $+0.0130$, between the two thresholds. One run is added to decide it on exponents that W5 did not use.
+
+| Run | Command | Domain and predicate | Limit expected |
+|---|---|---|---|
+| W7 | `jointpow 7 300000 jp_7_long.txt` | $7^k$ for $k\le300000$, as W5. Only the exponents $100001\le k\le300000$ are used for the decision | about 6 min, 1 thread |
+
+**Predicate fixed in advance.** On $100001\le k\le300000$ the standard error is $200000^{-1/2}=0.0022$. The dependence seen for $a=7$ **is there** if the lag-0 correlation of the interior totals is $+0.0088$ or more on those exponents; it **is not there** if it is below $0.0066$ in absolute value. Between: undecided, and reported so.
