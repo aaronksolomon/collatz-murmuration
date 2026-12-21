@@ -102,3 +102,133 @@ allcnt allM cnt M H 139058310831554553003949311446308071098153514014999524065511
 g u n, sizes in bits, M/all, M/admit, H/admit 5 512 1189 1166 670 4810966 4306139 0
 scaled enclosing endpoints, add one to upper 2076548 2076667 2041016 2041276
 ```
+
+## B · Direct shortcut comparison
+
+Same limits and wrapper. For $g,a=(3,1),(3,-1),(3,5),(3,7),(5,1)$, odd starts $4097\le x<65536$, $n=8,16,24$ actual shortcuts, keep odd endpoints and all states at least 16. Check (6) and, when the gap rules permit decoding, reconstruct every whole action in reverse. Supply the numerical carry statistic $Q(2v)$ at a tie for $3x+1$, an explicit branch label in the changed-constant controls, no label for five. Compare (7) against actual reads. Print $g,a,n$, population, sum of $M$, admitted count, admitted sum of $M$, sum of $H$. Also lift every matched word of (8) for seven odds, endpoints odd, and repeat the direct check there. Print the same except for admitted sum of $M$. Memory check every 2048 starts or 1024 lifted words. No asymptotic inference from the low-height panel.
+
+```python
+import signal,resource
+from collections import Counter
+from itertools import combinations
+signal.alarm(600)
+def budget():
+    assert resource.getrusage(resource.RUSAGE_SELF).ru_maxrss<2**30
+def base(z):
+    return 1<<(z.bit_length()-1)
+def Q(x):
+    q=0
+    while x>=3:
+        q^=x%6==2
+        x//=3
+    return q
+def T(x,g,a):
+    return (g*x+a)//2 if x%2 else x//2
+def examine(x,n,g,a):
+    v=x
+    gaps=[]
+    M=0
+    for _ in range(n):
+        if v%2:
+            z=T(v,g,a)
+            gaps.append([z.bit_length()-v.bit_length(),0])
+        else:
+            z=v//2
+            gaps[-1][1]+=1
+        if z<16: return
+        M+=(2*z-a)%g==0
+        v=z
+    if not v%2: return
+    b=2 if g==3 else 4
+    assert M==sum(1+s//b for h,s in gaps)
+    ok=True
+    prev=False
+    H=0
+    for h,s in gaps:
+        if s>h+1 or s<h and not prev: ok=False
+        prev=(s==h)
+        H+=int(g==3 and h==1 and s!=1)
+    if not ok: return M,None
+    # Reverse using only endpoint, duration and the supplied bit on a tie.
+    route=[x]
+    t=0
+    while t<n:
+        y=route[-1]
+        if not y%2:
+            y//=2
+            t+=1
+        else:
+            p=g*y+a
+            k=(p.bit_length()-y.bit_length())
+            r=min((p&-p).bit_length()-1,k)
+            y=p>>r
+            t+=r
+        route.append(y)
+    assert route[-1]==v and n==t
+    reads=0
+    while t:
+        B=base(v)
+        P=[]
+        for k in ((1,2) if g==3 else (2,3)):
+            y,r=divmod((v<<k)-a,g)
+            if not r and B<=y<2*B: P.append((y,k))
+        assert len(P)<=1
+        if P: y,k=P[0]
+        elif g==3:
+            k=1
+            y=2*v
+            alt,r=divmod(2*v-a,3)
+            if v%2 and not r and B//2<=alt<B:
+                reads+=1
+                if a==1:
+                    bit=Q(2*route[-2])
+                    take=Q(4*v)^bit
+                else:
+                    take=route[-2]%2
+                if take: y=alt
+        else:
+            k=next(j for j in range(1,5) if ((v<<j)-1)%5==0)
+            if k<=2: y=((v<<k)-1)//5
+            else: y,k=2*v,1
+        t-=k
+        route.pop()
+        assert route[-1]==y
+        v=y
+    assert v==x and t==0 and reads==H
+    return M,H
+for g,a in [(3,1),(3,-1),(3,5),(3,7),(5,1)]:
+    for n in (8,16,24):
+        pop=S=N=m=h=0
+        for x in range(4097,65536,2):
+            if x%4096==1: budget()
+            q=examine(x,n,g,a)
+            if q is None: continue
+            M,H=q
+            pop+=1
+            S+=M
+            if H is not None:
+                N+=1
+                m+=M
+                h+=H
+        print('small',g,a,n,pop,S,N,m,h)
+    u=7
+    n=(g**u).bit_length()
+    L=2*n+10
+    count=admit=M=H=0
+    for odds in combinations(range(1,n),u-1):
+        if count%1024==0: budget()
+        x=0
+        for i in range(n+1):
+            v=x
+            for _ in range(i): v=T(v,g,a)
+            if v%2!=int(i==0 or i==n or i in odds): x+=2**i
+        x+=2**L-2**(n+1)
+        q=examine(x,n,g,a)
+        assert q is not None
+        count+=1
+        M+=q[0]
+        if q[1] is not None:
+            admit+=1
+            H+=q[1]
+    print('lift',g,a,n,count,M,admit,H)
+```
