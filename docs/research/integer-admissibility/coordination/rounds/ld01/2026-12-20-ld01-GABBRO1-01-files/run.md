@@ -454,3 +454,61 @@ F 4 6 3 V 18680 1322 1418 3412 5 1 1 J 18680 1322 1418 4 10 10
 ```
 
 All enumerations completed, including repeated binary atoms. Columns after family, base, t and k are V descriptions, V integers, floor log label in hundredths, eligible, V maximum, V winning descriptions and integers, then J descriptions, J integers, floor log label, J maximum, J winning descriptions and integers. Zero maxima count the full population as formal ties. Examples use signed term values.
+
+## 7 · V4 discriminator and control identities · registered before execution
+
+Integers. Freeze test before extending A3. Conjecture V4: all normalized G4 with height k at least 3 satisfy v2 at most ceil(4 log2 k)+1. Test all caps through 4096. Brute to 32, then hash the low pair mod 2^14 and inspect every match with i<j<h, since the running maximum is already at least 14. Count record changes, ties, first record witness, represented cases, matches and failing caps. Base 4 valuation zero by oddness, function-field failure by the Frobenius family in the return. Check the arithmetic of the sharp dependent borrow example through m=24,t=7 and of balanced ternary powers and powers plus 1 through exponent 100. Less than 20000 low pairs, 4097 exact powers, no large output.
+
+Same Darwin / Python environment and 8 GB ceiling as run 1. Save as g.py and use `timeout 300 python3 -I g.py` (300 s wall). No installations or external jobs.
+
+```python
+from itertools import product
+from math import comb
+def v(n):
+    return (n&-n).bit_length()-1
+
+K=4096
+mask=2**14-1
+x=[3**i for i in range(K+1)]
+tab={}
+for i in range(1,K-1):
+    for a,b in product((1,-1),repeat=2):
+        tab.setdefault((a+b*x[i])&mask,[]).append((i,a,b))
+best=0
+cases,hits,failures=0,0,0
+for h in range(3,K+1):
+    old=best
+    for j in range(2,h):
+        for c in (1,-1):
+            candidates=tab.get((-x[h]-c*x[j])&mask,())
+            if h<=32:
+                candidates=[(i,a,b) for i in range(1,j) for a,b in product((1,-1),repeat=2)]
+            for i,a,b in candidates:
+                if i>=j:continue
+                u=v(x[h]+c*x[j]+b*x[i]+a)
+                if h>32:assert u>=14
+                hits+=u>=14
+                if u>best:best,winner,ties=u,(a,b*i,c*j,h),0
+                if u==best:ties+=1
+    cases+=8*comb(h-1,2)
+    assert cases==8*comb(h,3)
+    if h>=32:assert best>=14
+    if h in (20,30,40,60,128,256,512,1024,2048,4096) or old!=best:
+        print(h,best,ties,winner)
+    failures+=best>((h**4-1).bit_length()+1)
+print('represented,>=14,failures',cases,hits,failures)
+for m in range(1,25):
+    for t in range(2,8):
+        y=2**(m+t-1)-sum(2**i for i in range(m,m+t-2))-1
+        assert y==2**(m+t-2)+(2**m-1)
+for m in range(2,101):
+    for n in (2**m,2**m+1):
+        a=n;terms=[];j=0
+        while a:
+            d=(a+1)%3-1
+            a=(a-d)//3
+            if d:terms.append(d*3**j)
+            j+=1
+        assert sum(terms)==n and (n%2==0 or 1 not in terms)
+print('borrow, balanced',24*6,99*2)
+```
