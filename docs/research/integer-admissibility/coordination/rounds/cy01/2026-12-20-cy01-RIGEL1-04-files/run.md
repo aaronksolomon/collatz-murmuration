@@ -343,3 +343,14 @@ print('longest',longest,'oddmax',oddmax)
 print('slow',slow,'falling',falling,drop)
 print('largest correction factor',errorrecord,err)
 ```
+
+### C outcome
+
+Exit 0. All exact checks passed. Every tested inverse stopped at a one of the decision test with incompatible modulo-three class. There was no length cap or repeated-state stop.
+
+```text
+[('admitted', 138058), ('bad residue', 138058), ('doublings', 207875), ('long', 1106), ('longzero', 156), ('odd', 97931), ('prefixes', 305806), ('r16', 378), ('r24', 9), ('r8', 6924), ('zero16', 37), ('zero24', 3), ('zero8', 18)]
+longest (27, -53605, (53605, 27, 7, 3289763946, '000110010010000010001000010')) oddmax (8, -8, -32804, (32804, 8, 8, 1279, '11111111'))
+slow (233, 16, 12, 27, '1101101011111011') falling (1367, 17, 13, 111, '10011111101101111') 1367/111
+largest correction factor (8, 2, 2, 3, '11') 32/27
+```
