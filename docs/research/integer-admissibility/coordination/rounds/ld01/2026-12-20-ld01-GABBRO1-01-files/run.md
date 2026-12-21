@@ -557,3 +557,85 @@ borrow, balanced 144 198
 ```
 
 The first tuple is retained if a tie subsequently appears. Counts include all heights through the cap. All caps passed the V4 test. Rows h=12,24,48,384,768,3072 suggest an exact cube family.
+
+## 8 · structural record test · registered before execution
+
+Integers. Follow-up to run 7. Test the signed dilation families X^r−1−r X^((r−1)/2)(X−1), r=3^e, X=3^d, exponents distinct with ordering 0<i<j<h=rd through 4096. Check predicted valuation for v2(X−1)>v2(e), classify alternating moment solutions after matching the two ternary pairs for slopes up to 32 and coefficients 1..81 powers of 3. Rerun G4 records to 4096 after deleting cubes, and then this complete ordered family. Enumerate all signs to 64 then match mod 2^17, since all running maxima must be at least 17 there. Use low 64 bits, with exact fallback if zero. Same controls as run 7. Small tables and counters at selected heights.
+
+Same Darwin / Python environment and 8 GB ceiling as run 1. Save as h.py and use `timeout 300 python3 -I h.py` (300 s wall). No installations or external jobs.
+
+```python
+from itertools import product
+from math import comb
+def v(n):
+    return (n&-n).bit_length()-1
+K=4096
+family={}
+r=3
+e=1
+while r<=K:
+    for d in range(1,K//r+1):
+        i=(r-1)*d//2+e
+        j=i+d
+        h=r*d
+        if j>=h:continue
+        y=3**d
+        w=y**r-1-r*y**((r-1)//2)*(y-1)
+        assert w==3**h-3**j+3**i-1
+        if v(y-1)>v(e):assert v(w)==3*v(y-1)+v(e)
+        family[(-1,i,-j,h)]=(e,d,v(w))
+    e+=1
+    r*=3
+print("family",len(family))
+# Check the coefficient classification for slopes 0,a,b,c up to 32.
+weights=[3**j for j in range(5)]
+matches=[]
+for c in range(3,33):
+    for a in range(1,c-1):
+        for b in range(a+1,c):
+            for A,B in product(weights,repeat=2):
+                for C,D in {(A,B),(B,A)}:
+                    if min(A,B,C,D)>1:continue
+                    if B*a-C*b+D*c or B*a*a-C*b*b+D*c*c:continue
+                    assert c==a+b and A==D==1 and B==C and B*(b-a)==c
+                    matches.append((a,b,c,B))
+print("slope checks",len(matches))
+mask=2**17-1
+x=[pow(3,i,2**64) for i in range(K+1)]
+tab={}
+for i in range(1,K-1):
+    for a,b in product((1,-1),repeat=2):
+        tab.setdefault((a+b*x[i])&mask,[]).append((i,a,b))
+best=[0,0,0]
+ties=[0,0,0]
+rec=[[],[],[]]
+counts=[0,0,0]
+for h in range(3,K+1):
+    prev=best[:]
+    for j in range(2,h):
+        for c in (1,-1):
+            target=(-x[h]-c*x[j])&mask
+            opts=tab.get(target,())
+            if h<=64:
+                opts=[(i,a,b) for i in range(1,j) for a,b in product((1,-1),repeat=2)]
+            for i,a,b in opts:
+                if i>=j:continue
+                u0=(x[h]+c*x[j]+b*x[i]+a)%(2**64)
+                u=v(u0 or (3**h+c*3**j+b*3**i+a))
+                sig=(a,b*i,c*j,h)
+                z=family.get(sig)
+                idx=0 if z is None else (1 if z[0]==1 else 2)
+                counts[idx]+=u>=17
+                for l in ([0,1,2] if idx==0 else [0] if idx==1 else [0,1]):
+                    if u>best[l]:
+                        best[l],ties[l]=u,0
+                    if u==best[l]:ties[l]+=1
+    for l in range(3):
+        if best[l]>prev[l]:rec[l].append((h,best[l]))
+    if h>=64:assert min(best)>=17
+    if h in (12,24,48,96,192,384,768,1536,3072,4096):
+        print(h,best,ties)
+print('threshold counts, all records',counts,rec[0])
+print('records excluding cubes',rec[1])
+print('records excluding classified families',rec[2])
+```
