@@ -297,3 +297,98 @@ stair 16 10 5005 22
 ```
 
 All assertions passed. Box columns are k, h, count tested, largest weight tested, M, weights for the valuation and interior examples respectively. Stair columns are n, u, number of values and largest bit length. These are checks on the reductions, not tests of the underlying Diophantine approximation theorems.
+
+## 5 · Part C enumeration · registered before execution
+
+Part C, integers. Exhaust G at k=20 and F at k=(32,12,7,4,3) respectively for t=2..6 at bases 3 and 4. Allow repeats in F, quotient permutations and sign. F4 here means replace 3 by 4, identify identical binary atoms, require actual odd term. G at base 4 keeps all translated descriptions for the interior test and strips the forced common binary power for valuation. V uses min b=0 at base 3 (and translated G control), all F control multisets already have min effective exponent 0. Eligible means v>0, eliminating parity-forced zeroes. J uses all descriptions, positive total and positive low remainder, internal zeros only, excluding every exact subset remainder per B1. Counts by description and distinct integer, floor 100 log2(description count), maxima and ties by description and integer, first two examples when positive at base 3. Check dependent control upper bounds and stronger zero J prediction. Checkpoint per row. Sequential sweeps, at most a few million integers per set and at most four such sets at once, far below 8 GB.
+
+Same Darwin / Python environment and 8 GB ceiling as run 1. Save as e.py and use `timeout 300 python3 -I e.py` (300 s wall). No installations or external jobs.
+
+```python
+from itertools import combinations, combinations_with_replacement, product
+
+def val(n):
+    return (n&-n).bit_length()-1
+
+def gap(n,sums):
+    # After each 1, inspect the whole next internal zero block.
+    low=n&-n
+    rest=n-low
+    best=0
+    while rest:
+        bit=rest&-rest
+        if bit>2*low and n-rest not in sums:
+            best=max(best,bit.bit_length()-low.bit_length()-1)
+        low=bit
+        rest-=bit
+    return best
+
+def sweep(f,b,t,k):
+    if f=='G':
+        atoms=[(b**j,0 if b==3 else 2*j,j) for j in range(k+1)]
+        lists=combinations(atoms,t)
+    elif b==3:
+        atoms=sorted((2**i*3**j,i,j) for i in range(k+1) for j in range(k+1))
+        lists=combinations_with_replacement(atoms,t)
+    else:
+        # 0 <= a+2b <= 3k. Collapse equal effective binary atoms.
+        atoms=[(2**i,i,0) for i in range(3*k+1)]
+        lists=((atoms[0],)+w for w in combinations_with_replacement(atoms,t-1))
+    signs=[s+(1,) for s in product((1,-1),repeat=t-1)]
+    size,canonical,eligible=0,0,0
+    totals=set()
+    norm=set()
+    high=[-1,-1]
+    ties=[0,0]
+    winners=[set(),set()]
+    first=[[],[]]
+    for w in lists:
+        if f=='F' and not any(u[1]==0 for u in w):continue
+        bot=min(u[1] for u in w)
+        normal=(w[0][2]==0 if f=='G' else min(u[2] for u in w)==0)
+        eq=[j for j in range(t-1) if w[j]==w[j+1]]
+        for sig in signs:
+            if any(sig[j]!=sig[j+1] for j in eq):continue
+            xs=tuple(s*u[0] for s,u in zip(sig,w))
+            n=sum(xs)
+            if not n:continue
+            if n<0:
+                n=-n
+                xs=tuple(-i for i in xs)
+            sums={0}
+            for x in xs:
+                if -x in sums:break
+                sums.update([x+y for y in sums])
+            else:
+                size+=1
+                totals.add(n)
+                j=gap(n,sums)
+                v=val(n)-bot
+                if b==4:assert j==0 and v<=t-1
+                if normal:
+                    canonical+=1
+                    norm.add(n)
+                    eligible+=v>0
+                for idx,m in enumerate((v,j)):
+                    if idx==0 and not normal:continue
+                    if m>high[idx]:
+                        high[idx]=m
+                        ties[idx]=0
+                        winners[idx].clear()
+                        first[idx].clear()
+                    if m==high[idx]:
+                        ties[idx]+=1
+                        winners[idx].add(n)
+                        if len(first[idx])<2:first[idx].append(xs)
+    def bits(x):return (x**100).bit_length()-1
+    print(f,b,t,k,'V',canonical,len(norm),bits(canonical),eligible,
+          high[0],ties[0],len(winners[0]),'J',size,len(totals),bits(size),
+          high[1],ties[1],len(winners[1]),flush=True)
+    if b==3:
+        print("examples",first[0] if high[0] else [],first[1] if high[1] else [],flush=True)
+
+for family in ('G','F'):
+    for t in range(2,7):
+        for b in (3,4):
+            sweep(family,b,t,20 if family=='G' else (32,12,7,4,3)[t-2])
+```
