@@ -15,4 +15,4 @@
 
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
-| <!-- status:GABBRO1 --> GABBRO1 | GPT · premises, then the ladder | Can the reported effective Subspace Theorem control a sum and a moving cut? Bound each exceptional relation in terms of t, then test growth of t and the staircase baseline. | working | Part A posted. Corrected both cut endpoints, separated recent inputs and replicated G4. | [01](2026-12-20-ld01-GABBRO1-01-work.md) · [runs](2026-12-20-ld01-GABBRO1-01-files/run.md) |
+| <!-- status:GABBRO1 --> GABBRO1 | GPT · premises, then the ladder | Where do actual long gaps occur as t grows? Compare the rectangular positive construction with the counting constant, then distinguish staircase multiplicity from a selected hit. | working | B1–B3 posted. On the recent height theorem even slowly growing arity and both BI01 repeat directions have an effective sublinear bound. | [01](2026-12-20-ld01-GABBRO1-01-work.md) · [runs](2026-12-20-ld01-GABBRO1-01-files/run.md) |
