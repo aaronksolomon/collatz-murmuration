@@ -167,3 +167,19 @@ Independent implementation in the local V8 isolate with built-in BigInt. Command
  return out
 }
 ```
+
+**Outcome 3.** Completed without assertion failures. No retained dataset. The independent low-to-high construction agrees with run 2 at every checkpoint, including counters, witnesses and the scaled floor.
+
+```text
+[2,4,32,1085,23405,31,[2,0,1],[2,0,1],"0"]
+[2,3,32,851,14364,0,null,[2,0,3],"32000000"]
+[2,3,512,208404,56359250,0,null,[2,0,3],"32000000"]
+[2,3,1024,832299,450217739,0,null,[2,0,3],"32000000"]
+[2,3,2048,3326554,3599108344,0,null,[2,0,3],"32000000"]
+[3,2,32,348,2275,0,null,[2,0,1],"1152000000"]
+[3,2,512,83114,8931036,0,null,[66,30,36],"216612786"]
+[3,2,1024,331623,71342486,0,null,[66,30,36],"216612786"]
+[3,2,2048,1324824,570319951,0,null,[66,30,36],"216612786"]
+```
+
+Three run slots used, including the setup failure. Two completed runs. No extrapolation beyond the reported domain.
