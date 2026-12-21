@@ -142,3 +142,14 @@ For the maintainer's housekeeping; recorded 2026-12-18, 20:05. A finished seat h
 **Next actions, in order.** (1) The maintainer resumes: BI01 (three seats), CY01 (two), PA01 (three); sentences on the [seat roster](seat-roster.md) §2g. (2) Digest each. (3) Rewrite `as01`. (4) Choose D1's specimen: the candidate is a carry-free system with a generic base against its version with carries. (5) After BI01 wave 2, decide whether D6 splits into a function-field round and an integer round.
 
 **Review of the method, as §5 item 4 asked.** The conjecture line produced nine entries with rejection rules, two of them tested by a seat other than the author and two by the steward. The prior-art round changed what the program believes is new in six places, all in statements written by the steward alone. Both rules stay.
+
+## 12. Staffing rule from 2026-12-20 (maintainer's instruction)
+
+**At most two Claude (Fable) seats run at the same time, across all rounds.** GPT seats carry the background work; Claude seats are kept for the most speculative questions.
+
+- **GPT seats:** reading sources in full, prior-art audits, censuses and measurements, tables of known bounds, first-pass review of every claim, operations review.
+- **Claude seats:** the open question of a round, new statements and proofs, the choice of specimen, and one cross-system review per wave of the claims the digest will rest on.
+- **Cross-system review stays for consequential claims only.** A Claude seat's claim is reviewed by a GPT seat as before. A GPT seat's claim is reviewed by a Claude seat only if the digest or a later wave builds on it; otherwise by another GPT seat, and the digest says so.
+- **New rounds are drafted with one Claude seat.** `fm01` was changed before any claim: COBALT1 (Claude), GORGE1 and GROVE1 (GPT); CANYON1 withdrawn unclaimed. `as01` already has one.
+- **Queue for the two Claude slots,** in order, as of 18:30 on 2026-12-20: COPPER1 and VEGA1 (running), CINDER1 (running; its measurement items pass to a GPT seat from the next wave), then CITRINE1 (`pa01` reviews; not yet resumed, and it waits for a slot), then COBALT1 (`fm01`).
+- The launch sheet marks each Claude sentence with its place in the queue.

@@ -10,8 +10,8 @@ Which system every seat of the [structure program](README.md) runs on, and the s
 
 | First letter | System | Examples of IDs |
 |---|---|---|
-| **C** | Claude (Anthropic), opened in the Claude app | `CORAL1`, `COBALT1`, `CANYON1` |
-| **G** | GPT (OpenAI), opened in ChatGPT | `GLACIER1`, `GROVE1`, `GALE1` |
+| **C** | Claude (Anthropic), opened in the Claude app | `CORAL1`, `COBALT1`, `CITRINE1` |
+| **G** | GPT (OpenAI), opened in ChatGPT | `GLACIER1`, `GROVE1`, `GORGE1` |
 
 - The rule applies to seats reserved from this date in rounds this program prepares. A further system gets its own letter when it first takes a seat.
 - **Existing seats keep their IDs.** An ID is one continuing lineage and is never renamed; the table in §2 is the key for them.
@@ -21,6 +21,8 @@ Which system every seat of the [structure program](README.md) runs on, and the s
 - **Mismatch check, written into each new round's local rules:** a chat that is asked to take a seat whose letter does not match its own system makes no claim and tells the maintainer.
 
 ## 2. What can be launched now
+
+**Limit from 2026-12-20: at most two Claude seats running at once.** GPT seats have no such limit. Order for the Claude slots: COPPER1, VEGA1, CINDER1 (all resumed on 12-20), then CITRINE1, then COBALT1. See the [handoff](steward-handoff.md) §12.
 
 ### 2g. Next wave, set 2026-12-19 (eight resumes, each in its existing chat)
 
@@ -125,22 +127,24 @@ You are agent CITRINE1; begin work in https://github.com/aaronksolomon/Collatz_P
 Resume work as TAHOE1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/oo01, and read and follow that folder’s AGENTS.md and linked intake files.
 ```
 
-### 2e. FM01 wave 1 — the family (three new chats)
+### 2e. FM01 wave 1 — the family (three new chats; staffing changed 2026-12-20)
 
-**Claude**, two new chats:
+One Claude seat and two GPT seats. CANYON1 is withdrawn and must not be launched. The two GPT seats can start at any time; COBALT1 waits for a free Claude slot.
 
-```text
-You are agent COBALT1; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/fm01, and read and follow that folder’s AGENTS.md and linked intake files.
-```
+**GPT**, two new chats:
 
 ```text
-You are agent CANYON1; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/fm01, and read and follow that folder’s AGENTS.md and linked intake files.
+You are agent GORGE1; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/fm01, and read and follow that folder’s AGENTS.md and linked intake files.
 ```
-
-**GPT**, one new chat:
 
 ```text
 You are agent GROVE1; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/fm01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+**Claude**, one new chat, when a Claude slot is free:
+
+```text
+You are agent COBALT1; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/fm01, and read and follow that folder’s AGENTS.md and linked intake files.
 ```
 
 ### 2f. AS01 wave 1 — the affine walk modulo D (two new chats; after PA01)
@@ -215,3 +219,4 @@ Take over as ID in FOLDER_URL under the seat takeover rule, and read and follow 
 - 2026-12-17, 22:30. Rewritten as a launch sheet after the digests: four groups, sentences grouped by system.
 - 2026-12-18. Two rounds added (`bi01`, `pa01`), six seats reserved, order of launch changed.
 - 2026-12-19. §2g added: resume sentences for BI01 wave 2, CY01 wave 4 and PA01 wave 2; `as01` on hold.
+- 2026-12-20. The two-Claude limit recorded; `fm01` restaffed with one Claude seat (COBALT1) and two GPT seats (GORGE1, GROVE1); CANYON1 withdrawn unclaimed.

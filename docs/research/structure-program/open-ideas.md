@@ -92,3 +92,28 @@ Neither was read in full by the steward: the first through a machine summary of 
 **A ladder that did not work as hoped (steward's check, recorded as a failure).** The rings $R_j=\mathbb Z[x]/(x^j+2)$ have unique expansions in base $x$ with digits 0, 1 ($j$ interleaved expansions in base $-2$), and $R_j/2=\mathbb F_2[x]/x^j$: a carry arrives $j$ places up. $R_1$ is the integers in base $-2$, where $x^2+x+1$ is 3. I expected the clock of the model to die slowly as $j$ falls. It does not show in digit counts at all: the weight of $m^{2^i}$ is $3,9,18,54,261,\dots$ for $j=32$ and about half the length from $i=5$ on, for every $j$ tried. The model's sparse powers survive only in the lowest $j$ places, which is the reduction modulo 2 and nothing more. So delayed carries do not give a family between the model and the integers in this statistic. The identity $R_j/2=\mathbb F_2[x]/x^j$ is still the exact sense in which the model sees $j$ digits and the integers see one.
 
 **Where measurement stops being useful.** Four independent measurements now agree with independent digits to the resolution reached. The carry-free control fails each at once. Further tests of the same kind can only move the decimal place. What is missing is a method of proof for one orbit, and the nearest places where one exists are: the generic function-field base (substitution), Dubickas's argument (elementary, pointwise), the Subspace Theorem (ineffective), Padé approximation (one moving cut).
+
+## 2026-12-20. What C12 and C13 are, and where Collatz sits in them
+
+Asked by the maintainer: would these two conjectures lead to theory that touches Collatz? Steward's reading, unreviewed; items marked ‡ are from memory.
+
+**C13 is one statement about every cut of one number.** A run of $L$ equal binary digits of $3^k$ ending just below place $m$ says that $3^k/2^m$ is within $2^{-L}$ of an integer. So C13 reads: $\lVert3^k/2^m\rVert\ge k^{-3}$ for every $m$ with $2^m<3^k$. Its three regions are three existing theories.
+
+| Cut $m$ | What the statement is there | State |
+|---|---|---|
+| Near 0 | $v_2(3^k-1)\le2+v_2(k)$ | Elementary (lifting the exponent) |
+| $m=k$ | $\lVert(3/2)^k\rVert\ge k^{-3}$ | Open. Proved: $0.5803^k$ (Zudilin, Padé approximation). Waring's problem needs only $(3/4)^k$ ‡ |
+| Near the top | $\lvert2^K-3^k\rvert\ge2^Kk^{-3}$ | Baker's method gives this with a larger exponent (Rhin, about 13.3 ‡) |
+| Every $m$ with an $a$-bit remainder $r$ below the run | $v_2(3^k-r)\le a+3\log_2k$ | **The missing step of BI01.** Baker's method in its 2-adic form gives $Ca\log k$: a product where a sum is needed |
+
+So the bits of $3^k$ from bottom to top run from the 2-adic place to the real place, and C13 asks for one bound uniform along the way. Each existing method holds one end.
+
+**The missing step is an $abc$ statement.** Write $3^k=r+2^vs$ with $r<2^a$. The radical of the product is at most $6rs$. The ordinary conjecture gives $2^v\ll r^{1+\epsilon}3^{\epsilon k}$, that is $v\le(1+\epsilon)a+\epsilon k\log_23+C_\epsilon$: runs of length $\epsilon k$, which is what Proposition G has unconditionally from the Subspace Theorem. A refined conjecture with error factor $\exp(C\sqrt{\log\mathrm{rad}/\log\log\mathrm{rad}})$ (Robert, Stewart and Tenenbaum ‡) gives $v\le a+C\sqrt{k/\log k}$, hence no run longer than $C\sqrt{k/\log k}$ and $s_2(3^k)\gg\sqrt{k\log k}$. **That would be power strength with exponent one half, conditionally.** Whether this implication is in print I do not know; sent to BI01 for a check. It matches yesterday's remark: for polynomials $abc$ is a theorem because there is a derivative, and Proposition T is of that kind.
+
+**Where Collatz sits.**
+
+1. *Cycles sit at the top.* The cycle equation makes $2^K-3^u$ small compared with $3^u$, a long run of ones at the leading end of $3^u$. This is the classical use of Baker's theorem; C13 would improve an exponent there and nothing else.
+2. *Orbits sit on a diagonal.* The parity of the $j$-th iterate is the bit at place $j$ of $3^{u_j}n+\rho_j$. So an orbit reads a number of the same kind as $3^k$, at a cut that moves with time. But $\rho_j$ is a sum of $u_j$ terms $3^i2^{p}$, so the number is a sum of **a growing number** of products of powers of 2 and 3. The Subspace Theorem and $abc$ are statements about a fixed number of terms. **That is the gap between C12, C13 and Collatz, stated exactly: two terms against a number of terms that grows with the orbit.**
+3. *The orbit form of C12 is positive entropy.* "No block of the parity word of length $C\log K$ repeats in the first $K$ steps" says the word has at least $2^{L/C}$ distinct blocks of length $L$. Dubickas proves a linear count for $\lceil3n/2\rceil$ and conjectures all $2^L$. So C12 for powers and Dubickas's conjecture for orbits are the two-term and the many-term case of one statement.
+
+**What this suggests for theory.** Not a route to the conjecture. A scale: (a) two terms, bits of $3^k$ (C12, C13; conditional on refined $abc$); (b) boundedly many terms, where the Subspace Theorem still applies and nothing has been tried; (c) a number of terms growing like a power of the logarithm; (d) orbits. The first rung where every method fails is the one worth locating. Sums of $t$ terms $\pm2^{a_i}3^{b_i}$ with $t$ fixed are a concrete object between powers and orbits.
