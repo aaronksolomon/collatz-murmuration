@@ -639,3 +639,27 @@ print('threshold counts, all records',counts,rec[0])
 print('records excluding cubes',rec[1])
 print('records excluding classified families',rec[2])
 ```
+
+### Outcome 8
+
+Exit 0, within 300 s wall (poll times omitted).
+
+```text
+family 2042
+slope checks 14
+12 [12, 11, 11] [1, 1, 1]
+24 [15, 13, 13] [1, 2, 2]
+48 [18, 17, 17] [1, 1, 1]
+96 [21, 21, 21] [2, 1, 1]
+192 [24, 24, 24] [2, 1, 1]
+384 [27, 25, 25] [1, 2, 2]
+768 [30, 28, 28] [1, 7, 7]
+1536 [33, 33, 33] [2, 1, 1]
+3072 [36, 34, 34] [1, 2, 2]
+4096 [41, 41, 41] [1, 1, 1]
+threshold counts, all records [1396391, 85, 44] [(3, 5), (4, 6), (5, 8), (6, 9), (11, 10), (12, 12), (18, 13), (24, 15), (34, 16), (41, 17), (48, 18), (59, 20), (73, 21), (113, 22), (178, 24), (253, 25), (384, 27), (421, 28), (768, 30), (1082, 33), (3004, 34), (3072, 36), (3589, 37), (3727, 41)]
+records excluding cubes [(3, 5), (4, 6), (5, 8), (9, 9), (11, 10), (12, 11), (18, 13), (26, 15), (34, 16), (41, 17), (59, 20), (73, 21), (113, 22), (178, 24), (253, 25), (421, 28), (1004, 29), (1060, 30), (1082, 33), (3004, 34), (3589, 37), (3727, 41)]
+records excluding classified families [(3, 5), (4, 6), (5, 8), (9, 9), (11, 10), (12, 11), (18, 13), (26, 15), (34, 16), (41, 17), (59, 20), (73, 21), (113, 22), (178, 24), (253, 25), (421, 28), (1004, 29), (1060, 30), (1082, 33), (3004, 34), (3589, 37), (3727, 41)]
+```
+
+Passed. Each cap prints maxima and tie counts in order all, cubes deleted, ordered family deleted. Threshold counts are disjoint strata outside, cubes, other ordered family. All eight run slots used including the three failed checks.
