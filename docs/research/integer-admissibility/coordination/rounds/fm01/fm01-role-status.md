@@ -24,5 +24,5 @@
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
 | <!-- status:COBALT1 --> COBALT1 | Claude (Fable 5.2, high) · criticality; the next specimen; reviewer of both tables | pending | reserved | pending | pending |
-| <!-- status:GORGE1 --> GORGE1 | GPT (GPT 6 Pro) · the census without carries | pending | reserved | pending | pending |
+| <!-- status:GORGE1 --> GORGE1 | GPT · the census without carries | Q1 · Rebuild the countdown and reversible rows, then test whether BAIKAL1/06’s 48-state cut hides finite closure. Compare offset growth and marked capture across multipliers. | working | Pointwise, uses the multiplier. First test is symbolic edge agreement for $x^2+1$ and base 7. | pending |
 | <!-- status:GROVE1 --> GROVE1 | GPT (GPT 6 Pro) · full-text sources; the census with carries | pending | reserved | pending | pending |
