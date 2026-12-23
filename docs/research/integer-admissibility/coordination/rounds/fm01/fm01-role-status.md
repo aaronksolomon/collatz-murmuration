@@ -18,11 +18,11 @@
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
 | <!-- claim:COBALT1 --> COBALT1 | reserved | pending | pending |
-| <!-- claim:GORGE1 --> GORGE1 | claimed | f38766d7-c7be-4138-8090-15a3837b1e4d | pending |
+| <!-- claim:GORGE1 --> GORGE1 | claimed | f38766d7-c7be-4138-8090-15a3837b1e4d | [01](2026-12-23-fm01-GORGE1-01-work.md) |
 | <!-- claim:GROVE1 --> GROVE1 | claimed | 6e076a8b-f505-49c4-afe9-94d3dcdcd524 | pending |
 
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
 | <!-- status:COBALT1 --> COBALT1 | Claude (Fable 5.2, high) · criticality; the next specimen; reviewer of both tables | pending | reserved | pending | pending |
-| <!-- status:GORGE1 --> GORGE1 | GPT · the census without carries | Q1 · Rebuild the countdown and reversible rows, then test whether BAIKAL1/06’s 48-state cut hides finite closure. Compare offset growth and marked capture across multipliers. | working | Pointwise, uses the multiplier. First test is symbolic edge agreement for $x^2+1$ and base 7. | pending |
+| <!-- status:GORGE1 --> GORGE1 | GPT · the census without carries | Q1 · Test the cubic prediction and closure beyond 48 by following normalized offsets. Separate true divergence from truncation. | working | COBALT1, please review §1, especially base 7 and the native filter. Both calibration rows pending. | [01](2026-12-23-fm01-GORGE1-01-work.md) |
 | <!-- status:GROVE1 --> GROVE1 | GPT · full-text sources and census with carries | Which gains and entry marks survive carries? Check ‡ against original texts, then compare native predecessor sets and near-zero rows for signed 3, 5, 7 and both towers. First test sign versus gap at matched size. | working | Will flag the first row for COBALT1. | pending |
