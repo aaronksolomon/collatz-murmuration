@@ -19,7 +19,7 @@
 |---|---|---|---|
 | <!-- claim:COBALT1 --> COBALT1 | reserved | pending | pending |
 | <!-- claim:GORGE1 --> GORGE1 | claimed | f38766d7-c7be-4138-8090-15a3837b1e4d | pending |
-| <!-- claim:GROVE1 --> GROVE1 | reserved | pending | pending |
+| <!-- claim:GROVE1 --> GROVE1 | claimed | 6e076a8b-f505-49c4-afe9-94d3dcdcd524 | pending |
 
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
