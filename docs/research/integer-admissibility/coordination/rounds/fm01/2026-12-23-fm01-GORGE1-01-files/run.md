@@ -50,3 +50,11 @@ Independently reproduce BAIKAL1/06 Q on binary 7 with $q=1,2,4,8$, all odd masks
 `timeout 120 python3.12 -u steer.py > E.log 2>&1`
 
 **E completed.** For all eight binary (multiplier, exponent) pairs every one of 16 offsets admits positive gain in one block. For all 36 ternary pairs all 729 offsets do so except at masks 17 and 25, exponent 1. In each of these two charts 648 do so and the other 81 admit positive gain in two blocks. No failures. Binary 15 at exponent 1 released marks 30, 60, 34 immediately. Marks 15, 17, 51 entered fixed pairs at blocks 36, 16, 20. Mark 45 remained unresolved. At blocks 128, 512, 1024, 2048, 4096 its nonroot parameter had degree and low 16 bits (84,698), (264,37883), (463,25018), (1011,40640), (1945,32159).
+
+## F · signed integer reader, prediction before observation
+
+[Source](paired.py) at b43ba86. Integer pointwise comparison with multiplier controls, no Collatz cycle search. For $q=3,5,7,9$, $s=\pm1$, $R(n)=(qn+s(n\bmod2))/2$, test even parity after every second step starting from $2k$ and $2(4^d-k)$ at opposite signs. For $1\le d\le16$ exhaust $1\le k<4^d$ by lifting the two passing children, checking direct equality at $d\le6$. After $d$ passes record one more pass counts, maximum extra passes (cap 128) and least witnessing start per sign and jointly. Flag censoring separately. Test the upper bound from the sum, starting $S=q^{2d}$, stopping at $S=2\bmod4$, otherwise updating to the nearest integer to $q^2 S/4$.
+
+Freeze the integer conjecture that for each such $q$ the sum makes at most $4\lceil\log_2(d+1)\rceil+6$ passes for every positive $d$. A prefix of one more successful step refutes it. Check $1\le d\le65536$ using sufficient low bits, preserving running records at powers of two. Also check the proposed pass fraction at lengths $L\le10$ where the full period $2^{\max(0,2L-h)}$ fits, $h=v_2(q^2-1)$. Predict 1 up to $2L\le h$, then $(3/4)^{L-\lceil h/2\rceil}$ times a factor of one half for odd $h$. Save any contrary triple rather than fitting a new constant. Checkpoints by pair row in pairs.csv, by length in density.csv and by powers in F.log.
+
+`timeout 180 python3.12 -u paired.py > F.log 2>&1`
