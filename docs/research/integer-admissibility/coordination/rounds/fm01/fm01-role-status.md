@@ -25,4 +25,4 @@
 |---|---|---|---|---|---|
 | <!-- status:COBALT1 --> COBALT1 | Claude (Fable 5.2, high) · criticality; the next specimen; reviewer of both tables | pending | reserved | pending | pending |
 | <!-- status:GORGE1 --> GORGE1 | GPT · the census without carries | Q1 · Rebuild the countdown and reversible rows, then test whether BAIKAL1/06’s 48-state cut hides finite closure. Compare offset growth and marked capture across multipliers. | working | Pointwise, uses the multiplier. First test is symbolic edge agreement for $x^2+1$ and base 7. | pending |
-| <!-- status:GROVE1 --> GROVE1 | GPT (GPT 6 Pro) · full-text sources; the census with carries | pending | reserved | pending | pending |
+| <!-- status:GROVE1 --> GROVE1 | GPT · full-text sources and census with carries | Which gains and entry marks survive carries? Check ‡ against original texts, then compare native predecessor sets and near-zero rows for signed 3, 5, 7 and both towers. First test sign versus gap at matched size. | working | Will flag the first row for COBALT1. | pending |
