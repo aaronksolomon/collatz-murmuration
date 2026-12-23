@@ -74,3 +74,82 @@ let digits=[2];for(let j=0;j<2;j++)digits=digits.flatMap(c=>sub(c,1));
 return {identical,rational,tight,stats,minimizers,digits}
 }
 ```
+
+**Outcome 1.** Passed. The seven rational and three algebraic tests have the following sign patterns. All other images are exact rows, including the fixed starting row.
+
+```text
+{"identical":10,"rational":7,"tight":3,"stats":[["111","0001111"],["1000","0001100"],["1011","1111111"],["1100","1111111"],["1101","1111111"],["10010","0100100"],["10011","1111111"],["10101","1111111"],["101000","1111111"],["101001","1111111"]],"minimizers":["11"],"digits":[1,1,2]}
+```
+
+## Run 2 · registered before execution
+
+Function field. Classify all 60 monic $h$ over $\mathbb F_2$ of degrees 2–5, encoded by coefficient bits. Different representation from the submitted primal certificates. For the proposed 40 power bases try a finite collection of integer **rows**, starting at scaled total weight and pushing backward under each substitution. Keep a rounded-down and capped row unless an earlier one lies below it coordinatewise. Check every transition again without rounding and require the $x$ coordinate at least $25/36$ of the scale. A failure to close is undecided. Also test $6/5>2^{263/1000}$ exactly.
+
+For controls test growth along $2^j$ or, for 30, the initial 1 followed by $j$ copies of 01. For each return the first degree, period and onset found by a recurrence test against at least $2^{\deg h}-1$ successive vanishing differences, plus twelve initial counts. Check boundedness of the clocks separately by identities when the sampled family differs. Code forms monomial images by successive multiplication by $x$ and XOR. All entries in the first 45 steps are bounded by $2^{44}$ for single steps. For 30 the 01 iteration is evaluated on all digits, so check separately that no entry exceeds the exact integer range. Any overflow invalidates that test.
+
+One V8 isolate, exact integer arithmetic, no external dependencies. Invoke `(fn)()` on the source below. Time guards 135/165 s, max 4,002 rows per attempt of length at most 32, working storage under 200 MB. A run ending on a guard or failed check counts as incomplete. Single output with controls, accepted [base, scale, cap multiplier, row count, minimum] and undecided bases.
+
+```javascript
+()=>{
+const start=Date.now(), guard=b=>{if(!b)throw Error('failed')};
+function maps(h){
+ const D=h.toString(2).length-1,m=1<<D;
+ const rem=[],quo=[];
+ for(let i=0;i<2*D;i++){
+   let r=i?2*rem[i-1]:1,a=i?2*quo[i-1]:0;
+   if(r>=m){r^=h;a^=1}
+   rem.push(r);quo.push(a);
+ }
+ return [0,1].map(b=>Array.from({length:m},(_,c)=>{
+   let r=0,a=0;
+   for(let i=0;i<D;i++)if(c>>i&1){r^=rem[2*i+b];a^=quo[2*i+b]}
+   return [r,a]
+ }))
+}
+const clock=[4,5,8,9,15,16,17,32,33,51],slow=[6,7,18,19,20,21,22,23,24,30];
+let controls=[],power=[],left=[];
+for(let h=4;h<=63;h++){
+ const A=maps(h),m=A[0].length;
+ const act=(v,b)=>A[b].map(([r,a])=>v[r]+v[a]);
+ const one=Array(m).fill(1);one[0]=0;
+ if(clock.includes(h)||slow.includes(h)){
+  let w=h===30?[1,0]:[0],v=one,seq=[];
+  for(let j=0;j<45;j++){seq.push(v[2]);for(let b of w){v=act(v,b);guard(v.every(Number.isSafeInteger))}}
+  let fit=null;
+  outer:for(let d=0;d<=2;d++)for(let p=1;p<=3;p++)for(let i=0;i<=6;i++){
+   let z=seq.slice(i);
+   for(let j=0;j<=d;j++)z=z.slice(p).map((t,k)=>t-z[k]);
+   if(z.length>=m-1&&z.slice(0,m-1).every(t=>t===0)){fit=[d,p,i];break outer}
+  }
+  controls.push([h,fit,seq.slice(0,12)]);continue
+ }
+ let ok=false;
+ for(let [scale,cap] of [[36,2],[360,3],[3600,5]]){
+  let Q=[one.map(t=>scale*t)],min=scale,fail=false;
+  for(let i=0;i<Q.length&&!fail;i++){
+   if(Q.length>4000||Date.now()-start>135000){fail=true;break}
+   for(let b of [0,1]){
+    const f=act(Q[i],b).map(t=>Math.min(scale*cap,Math.floor(5*t/6)));
+    if(f[2]*36<25*scale){fail=true;break}
+    let closed=false;
+    rows:for(let v of Q){
+     for(let j=1;j<m;j++)if(v[j]>f[j])continue rows;
+     closed=true;break
+    }
+    if(!closed){Q.push(f);min=Math.min(min,f[2])}
+   }
+  }
+  if(!fail){
+   for(let v of Q)for(let b of [0,1]){
+    let a=act(v,b);guard(Q.some(y=>y.every((u,j)=>6*u<=5*a[j])))
+   }
+   power.push([h,scale,cap,Q.length,min]);ok=true;break
+  }
+ }
+ if(!ok)left.push(h);
+ guard(Date.now()-start<165000)
+}
+guard(6n**1000n>5n**1000n*2n**263n);
+return {controls,power,left}
+}
+```
