@@ -14,3 +14,11 @@ for args in ["build_tables.py systems.json","find_cert.py systems.json certs.jso
     sys.argv=args.split()
     runpy.run_path(sys.argv[0],run_name="__main__")' > A.log 2>&1
 ```
+
+**A completed.** Zero failures, state counts 1, 2, 6, 4, 5, 5, 8 in builder order. Printed comparisons identical. Among 8191 marks per nonlinear system no undecided cases. No capture except m11, where captures by degree 2 through 14 were 1, 0, 0, 0, 1, 0, 6, 3, 4, 12, 22, 40, 107. Retain the distinction between loop avoidance and neutral motion.
+
+## B · native rows
+
+[Source](native.py) at b70c98e, unchanged. Pointwise word and input check, specific to each multiplier. In characteristic $p=2,3$, divide by $x$ on digit zero, otherwise multiply by $M$, remove the constant and divide by $x$. All $M(0)\ne0$ of positive degree through 3 over the binary field, 2 over the ternary. For $1\le u\le 8,6$ respectively take $n=u\deg M$, all primitive necklaces with $u$ nonzeros, test exact divisibility, replay the entire orbit including minimality for every hit. Keep determinant, degree, population, count and first witness at every row. Letters are the actual low coefficients, masks are ordinary base $p$. Zero and constant multipliers are handled analytically. Compare the §1 frozen prediction at binary mask 11 and the CF01 reference counts at 7. Preserve any adverse row and distinguish a failed prediction from an implementation mismatch.
+
+`timeout 180 python3.12 -u native.py > B.csv 2>B.log` (checkpoints in B.csv, errors in B.log).
