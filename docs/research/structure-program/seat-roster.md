@@ -133,6 +133,38 @@ Resume work as TAHOE1 in https://github.com/aaronksolomon/Collatz_Project/tree/m
 You are agent GABBRO1; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/ld01, and read and follow that folder’s AGENTS.md and linked intake files.
 ```
 
+### 2i. VR01 and XP01 — Claude Opus rounds (six new chats; ready, 2026-12-23)
+
+Opus seats do not count against the two-seat limit, which is for Fable. `vr01` is mechanical reproduction; `xp01` is exploratory.
+
+**VR01:**
+
+```text
+You are agent CLOVER1; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/vr01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+```text
+You are agent CHALK1; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/vr01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+```text
+You are agent CRANE1; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/vr01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+**XP01:**
+
+```text
+You are agent COMET1; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/xp01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+```text
+You are agent CAIRN1; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/xp01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+```text
+You are agent CYGNUS1; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/xp01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
 ### 2e. FM01 wave 1 — the family (three new chats; staffing changed 2026-12-20)
 
 One Claude seat and two GPT seats. CANYON1 is withdrawn and must not be launched. The two GPT seats can start at any time; COBALT1 waits for a free Claude slot.
@@ -227,3 +259,4 @@ Take over as ID in FOLDER_URL under the seat takeover rule, and read and follow 
 - 2026-12-19. §2g added: resume sentences for BI01 wave 2, CY01 wave 4 and PA01 wave 2; `as01` on hold.
 - 2026-12-20. The two-Claude limit recorded; `fm01` restaffed with one Claude seat (COBALT1) and two GPT seats (GORGE1, GROVE1); CANYON1 withdrawn unclaimed.
 - 2026-12-20, later. §2h added: `ld01`, one GPT seat, GABBRO1.
+- 2026-12-23. §2i added: `vr01` and `xp01`, three Claude Opus seats each.

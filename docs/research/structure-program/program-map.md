@@ -193,3 +193,4 @@ Nothing parked is closed. The maintainer or the steward may reopen any item with
 - 2026-12-16. Maintained copy created here at the maintainer's request, so the program can be handed over. The state column of §3 was brought up to date. No direction changed.
 - 2026-12-19. §3b added: state of the six directions and five corrections after the digests of CY01 wave 3, BI01 wave 1 and PA01 wave 1. AS01 put on hold.
 - 2026-12-20. A one-off round `ld01` prepared at the maintainer's request: the ladder from one term $2^a3^b$ to the many-term sums an orbit reads, one GPT seat. It belongs to D6 and feeds D3. The two-Claude staffing limit is in the handoff, §12.
+- 2026-12-23. Two rounds for Claude Opus seats prepared: `vr01` (reproduction and audit) and `xp01` (a specimen without a clock; this is the D1 candidate of §3b).

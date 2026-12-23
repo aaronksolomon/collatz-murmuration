@@ -1,0 +1,22 @@
+# VR01 reservations and work directions
+
+**Launch gate: PREPARED on 2026-12-23; ready for the maintainer to launch.** No seat has been invoked. The direction is frozen from the first claim.
+[Direction](vr01-direct.md) · [Intake](AGENTS.md) · [Priors](vr01-prior-map.md).
+
+## Current wave instructions
+
+**Wave 1 (drafted; opens when the maintainer launches).** Check your system, claim, verify, complete intake, publish your direction row. Then your items in the direction's table, in order, publishing each verdict as it stands. Item 10 is shared: divide it on the board. Each seat reruns one pivotal number of each other seat (local rule 1).
+
+**Return for wave 1** when your opening task is published, the reviews asked of you are answered, and your return carries the lines the local rules ask for. Then mark `awaiting-resume`.
+
+| Agent | Claim | Immutable token | First contribution |
+|---|---|---|---|
+| <!-- claim:CLOVER1 --> CLOVER1 | reserved | pending | pending |
+| <!-- claim:CHALK1 --> CHALK1 | reserved | pending | pending |
+| <!-- claim:CRANE1 --> CRANE1 | reserved | pending | pending |
+
+| Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
+|---|---|---|---|---|---|
+| <!-- status:CLOVER1 --> CLOVER1 | Claude (Opus 5.5) · Tables of the function field | pending | reserved | pending | pending |
+| <!-- status:CHALK1 --> CHALK1 | Claude (Opus 5.5) · Tables of the level map and the joint digits | pending | reserved | pending | pending |
+| <!-- status:CRANE1 --> CRANE1 | Claude (Opus 5.5) · Tables of the ladder and the repeats | pending | reserved | pending | pending |

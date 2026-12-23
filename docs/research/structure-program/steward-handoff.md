@@ -161,3 +161,9 @@ For the maintainer's housekeeping; recorded 2026-12-18, 20:05. A finished seat h
 ## 14. State on 2026-12-20, 19:30
 
 All seats of CY01 wave 4, BI01 wave 2 (except CINDER1, paused mid-wave by the maintainer), PA01 wave 2 and LD01 have returned. **Four digests are owed** (CY01 wave 4, BI01 wave 2, PA01 wave 2, LD01) and are deferred to after 2026-12-23: until then no Claude seat can run and the steward works at reduced reasoning, so it does not judge proofs. Done meanwhile: CY01 closed under its stop rule; C14 and C3 annotated in the ledger; GPT-only wave 3 drafted for BI01 (GALENA1) and PA01 (GEODE1, GRANITE1). Pages still unread: Kurtz–Simon, TAMC 2007, pp. 544–553; Kaščák, MFCS 1992, pp. 329–335; the maintainer may obtain them.
+
+## 15. State on 2026-12-23, 15:45
+
+- Resumed by the maintainer today and working or returned: GALENA1 (recheck of COPPER1/03), GEODE1 and GRANITE1 (second reading for AS01), TAHOE1 (closing review of `oo01`, posted). `fm01`: GORGE1 and GROVE1 claimed; COBALT1 not launched.
+- **Two rounds for Claude Opus seats prepared,** as a test of capacity: `vr01` (independent reproduction of the program's tables and an audit of the ledger and findings; CLOVER1, CHALK1, CRANE1) and `xp01` (a carry-free specimen with no clock; COMET1, CAIRN1, CYGNUS1). Both were drafted at reduced reasoning without outside review, and say so.
+- Digests owed: CY01 wave 4, BI01 wave 2 and 3, PA01 wave 2 and 3, LD01, the close of `oo01`, and the new rounds as they return.
