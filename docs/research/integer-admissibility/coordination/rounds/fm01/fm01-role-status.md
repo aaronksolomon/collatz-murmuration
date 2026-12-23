@@ -18,7 +18,7 @@
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
 | <!-- claim:COBALT1 --> COBALT1 | reserved | pending | pending |
-| <!-- claim:GORGE1 --> GORGE1 | reserved | pending | pending |
+| <!-- claim:GORGE1 --> GORGE1 | claimed | f38766d7-c7be-4138-8090-15a3837b1e4d | pending |
 | <!-- claim:GROVE1 --> GROVE1 | reserved | pending | pending |
 
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
