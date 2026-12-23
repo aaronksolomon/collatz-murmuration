@@ -58,3 +58,11 @@ Independently reproduce BAIKAL1/06 Q on binary 7 with $q=1,2,4,8$, all odd masks
 Freeze the integer conjecture that for each such $q$ the sum makes at most $4\lceil\log_2(d+1)\rceil+6$ passes for every positive $d$. A prefix of one more successful step refutes it. Check $1\le d\le65536$ using sufficient low bits, preserving running records at powers of two. Also check the proposed pass fraction at lengths $L\le10$ where the full period $2^{\max(0,2L-h)}$ fits, $h=v_2(q^2-1)$. Predict 1 up to $2L\le h$, then $(3/4)^{L-\lceil h/2\rceil}$ times a factor of one half for odd $h$. Save any contrary triple rather than fitting a new constant. Checkpoints by pair row in pairs.csv, by length in density.csv and by powers in F.log.
 
 `timeout 180 python3.12 -u paired.py > F.log 2>&1`
+
+**F stopped on a counterexample.** The sum bound fails at $q=7,d=3$. It passes 15 times, exceeding 14. The actual joint maximum is 7. Signed tables complete for 3, 5 and 7, scans complete only for 3 and 5. Scratch F.log and F-pairs.csv, F-density.csv preserved. This is an adverse result, not a reason to change the constant.
+
+## G · finish the panel, keep the failure
+
+[Source](complete.py) at 7b27633 imports paired.py unchanged. Same domain, commands and ceilings as F except the sum is followed for up to 128 passes throughout, reporting **every** violation with its residue trace from the exact power. Keep F's bound unchanged. Stop only for censoring, code or density failure. Also flag any physical single-sign start passing more than $3d+6$ pairs total. This separate question about one orbit was chosen after seeing F for 3, 5 and 7. The q=9 panel is prospective. Preserve all individual and joint records per depth. Checkpoints G.csv, G-density.csv, G.log.
+
+`timeout 180 python3.12 -u complete.py > G.log 2>&1`
