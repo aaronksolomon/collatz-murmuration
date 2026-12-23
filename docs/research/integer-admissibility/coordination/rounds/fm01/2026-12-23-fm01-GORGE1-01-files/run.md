@@ -42,3 +42,9 @@ Independently reproduce BAIKAL1/06 Q on binary 7 with $q=1,2,4,8$, all odd masks
 `timeout 120 python3.12 -u growth.py > D.log 2>&1`
 
 **D completed.** Quadratic samples at blocks 0, 1, 4, 16, 64, 256, 512, 1024 gave 1, 2, 5, 17, 65, 257, 513, 1025 distinct states and offset degrees (zero polynomial), 0, 4, 16, 54, 256, 474, 880. Maximum degree gap after block zero was 11. Cubic generations 1–16 gave 2, 3, 4, 6, 9, 14, 22, 37, 61, 103, 173, 289, 476, 788, 1310, 2190 distinct outputs. No failure. At generation 16 maximum depth 31 and maximum trailing unary count 3.
+
+## E · low digits and the remaining mark
+
+[Source](steer.py) at d3736e6, imports B and C. Pointwise chart test. For each positive constant-term binary cubic and ternary quadratic, $q=p$, $K=1$, every $0\le j<p$, exhaust every offset modulo $x^{2p}$ including redundant representatives. Check that choosing the next one or two parameter digits permits total physical degree gain $r u-pL>0$ in $L=1$ or 2 blocks. Save counts requiring the second block by chart and the first counterexample. A counterexample suspends the affected inference to nonclosure. Also follow the seven C marks at binary 15, $j=1$, through 4096 blocks or release or repetition. Preserve the graph, mark and transient/period or low 16 bits and degree on the unresolved trace. No extrapolation.
+
+`timeout 120 python3.12 -u steer.py > E.log 2>&1`
