@@ -32,3 +32,11 @@ for args in ["build_tables.py systems.json","find_cert.py systems.json certs.jso
 Independently reproduce BAIKAL1/06 Q on binary 7 with $q=1,2,4,8$, all odd masks $K<256$ not divisible by 7 as polynomials and all $j$, extending the cutoff to 512 states. Compare 48 and 512, and the ONEGA1/03 degree-six slice. Preserve per-system size, potential or first overflow, depth, maximum excess offset degree. Overflow is inconclusive. Keep missed calibrators separate from genuine growth. Checkpoints by chart in C.csv and extended.csv and by block size in C.log.
 
 `timeout 300 python3.12 -u charts.py > C.csv 2>C.log`
+
+**C completed.** [C.csv](C.csv) has 62 charts, 35 complete and 27 cut. One undecided mark at mask 15. [extended.csv](extended.csv) has 1440 charts, with 96, 27, 90, 224 complete at cap 512 in increasing block size, versus 36, 27, 90, 224 at cap 48. The degree-six block-four subpanel has 67 completions. The 15 and 51 lower potentials at 4 and 8 agree with the reference.
+
+## D · unbounded charts
+
+[Source](growth.py) at 0076f3e imports B and C, same sandbox. Specific pointwise tests in characteristic two. Check mask 7, q=4, K=173, j=1, root A=1, native f=234, through 1024 blocks. Check entrance to 560 after two steps, record distinct charts, offset and physical degree, maximum degree gap after time zero. For mask 9, q=2, K=1, j=1, check the two- or one-child construction of §4 from zero through 16 generations (at most 65536 leaves, 48 blocks). Compare the proposed derivative coordinate against both actual short steps of every block and check no duplicate outputs, unary streak at most three, population at least two to the floor of generation divided by four. Print checkpoints by generation, first mismatching transition or full layer counts. A failure suspends the corresponding construction. Neither finite check establishes the infinite claim.
+
+`timeout 120 python3.12 -u growth.py > D.log 2>&1`
