@@ -24,3 +24,11 @@ for args in ["build_tables.py systems.json","find_cert.py systems.json certs.jso
 `timeout 180 python3.12 -u native.py > B.csv 2>B.log` (checkpoints in B.csv, errors in B.log).
 
 **B completed.** All 152 rows, no replay failure. [B.csv](B.csv) is the full row report. Binary 7 matches 1, 1, 5 at 2, 4, 8. Binary 11 has 0, 1, 0, 7, 0, 0, 0, 257 at 1 through 8. The held-out clauses passed. Ternary 13 and 26 give different primitive counts at identical determinant on row 6.
+
+## C · charts
+
+[Source](charts.py) at 88cb3fc, imports B. Same sandbox. Multiplier-specific, pointwise for simulated pairs, graph statistics separate. $h=(M-x)f-M_0$, $H(h)=h(0)+M^{[h(0)\ne-M_0]}\lfloor h/x\rfloor$. Root $K M^j A^q$, $0\le j<q$. Exhaust the positive-degree unit-at-$x$ multipliers of B with $q=p,K=1$, limit 128 states. For each closed graph compute both potentials, adjacency of the union of zero-gain walks, marked capture before next zero-digit root loop for $A=MC\ne0$ of degree at most 5 by 128 blocks (including endpoint), root cycles intersecting a nonzero parameter of degree at most 4 with least period at most 32 blocks, first-return merger witnesses from nonzero digits in this same input box up to 128 blocks. Split native counts. Witness format source/source/image or first captured mark. Preserve misses.
+
+Independently reproduce BAIKAL1/06 Q on binary 7 with $q=1,2,4,8$, all odd masks $K<256$ not divisible by 7 as polynomials and all $j$, extending the cutoff to 512 states. Compare 48 and 512, and the ONEGA1/03 degree-six slice. Preserve per-system size, potential or first overflow, depth, maximum excess offset degree. Overflow is inconclusive. Keep missed calibrators separate from genuine growth. Checkpoints by chart in C.csv and extended.csv and by block size in C.log.
+
+`timeout 300 python3.12 -u charts.py > C.csv 2>C.log`
