@@ -6,8 +6,9 @@
      mode 9: fails when a suffix has sum_j e_{i+j}(2/3)^j >= 3/2. By Proposition H of GALENA1/01 this is: some suffix
              exceeds, lexicographically, the greedy expansion w of 1 in base 3/2. State = length of the longest suffix
              that is a prefix of w; next digit e against w[state]: larger -> fail, equal -> state+1, smaller -> 0.
-   alive[beta][t] = starts of bit length beta that pass parities 0..beta+t.  v is kept mod 2^128: exact while v<2^128,
-   afterwards one top bit is lost per step, which leaves the parities right for 128 more steps (asserted below).
+   alive[beta][t] = starts of bit length beta that pass parities 0..beta+t.  v is kept mod 2^128. It is exact at depth B
+   (v < 2^128 there for B <= 60), and parity B+s of a start depends only on M^B(n0) mod 2^(s+1), so the tail is exact
+   for 127 steps past depth B. The longest tail in the runs below is under 100 steps.
    gcc -O3 -march=native -fopenmp orbit.c -o orbit ; ./orbit mode B */
 #include <stdio.h>
 #include <stdlib.h>
@@ -23,6 +24,7 @@ static inline int step(int st,int e){ /* returns new state or -1 */
 static void tail(Acc*r,u64 n0,int beta,int d,W v,int st){ /* parities 0..d-1 passed, d=B, all higher bits zero */
   for(int t=d-beta;;t++){ st=step(st,(int)(v&1)); if(st<0)return;
     if(t>=TM){fprintf(stderr,"TM\n");exit(1);}
+    if(beta+t-B>=127){fprintf(stderr,"precision\n");exit(2);}
     r->al[beta][t]++; if(beta+t>r->rec[beta]){r->rec[beta]=beta+t;r->who[beta]=n0;}
     v+=(v>>1)+(v&1); } }
 static void rec(Acc*r,u64 n0,int beta,int d,W v,int st){

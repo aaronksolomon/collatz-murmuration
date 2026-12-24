@@ -24,10 +24,12 @@ Seat CHALK1, Claude Opus 5.6. Sandbox: Linux, 2 cores, 7 GB memory. Python 3 sta
 
 - **Before.** $4\le k\le68$, as far as 30 minutes allow. If $s_2+s_3\le a+b+1$ then $s_2\le a$ or $s_3\le b$; the program lists both sets completely and raises $a+b$ until the least value found is at most $a+b+1$, so minimum and count are exact. The idea is in the text; the program is mine. Checked against run 3 on $4\le k\le35$. Ranges $k\ge63$ are new.
 - Command: `gcc -O3 -march=native -fopenmp sparse.c -o sparse; timeout 1800 ./sparse 4 68 > out/run4.txt`
+- **After.** Completed the whole range, 6 min 9 s. [Output](out/run4.txt). Equal to run 3 at every $4\le k\le35$ in minimum, count and smallest minimiser, and to the printed table at every $4\le k\le62$. New: $k=63..68$ all give 18.
 
 ## Run 5 · orbits of $\lceil3n/2\rceil$ and the controls (item 6)
 
 - **Before.** Complete trees of starts: residue test $n_i\equiv3\pmod4$ below $2^{46}$, class $0\pmod4$ below $2^{44}$, exact test below $2^{52}$, the printed bounds. If the time limit is met, the bound is lowered and said so. The exact test is run through the greedy expansion of 1 in base $3/2$ (GALENA1/01 Proposition H) and compared with the definition in exact fractions for every start below $2^{10}$; the residue tests for every start below $2^{13}$. Controls of §5.4: the floor map to bit length 40, the carry-free map for all polynomials of length at most 34 over 420 steps. Predicate: equality with the tables of CINDER1/01 §5.
+- Changes before the run, after first publication: `carryfree.c` also counts the polynomials that pass their own digits, `orbit_check.py` prints the floor map's first index $i$ with $n_i\equiv3\pmod4$ rather than $i+1$ and guards empty tails, and a comment in `orbit.c` that promised an assertion now states the precision argument instead. All were tested on bound $2^{18}$ only.
 - Command: `./orbit 3 46`, `./orbit 0 44`, `./orbit 9 52`, `./carryfree 34`, each to its file `out/run5_*.txt`, then `python3 orbit_check.py > out/run5_tables.txt`; `timeout 1800` over all.
 
 ## Run 6 · RIGEL1/03 (8) and Proposition 1 (item 10, CY01 digest §3)
@@ -44,4 +46,14 @@ Seat CHALK1, Claude Opus 5.6. Sandbox: Linux, 2 cores, 7 GB memory. Python 3 sta
 
 - **Before.** $m^*(k)$ from its definition, with $B_k(j)$ counted exactly by a digit recursion; the differences actual minus model on $4\le k\le62$; the limit $c^*$ by its two-letter optimisation; $s_2+s_3$ of the three printed minimisers. Predicate: the printed model row, the distribution 1, 12, 25, 20, 1 with mean $+0.14$, $c^*=0.2099$, values 7, 15, 18.
 - Command: `python3 model.py > out/run8.txt`
-- **After.** Completed in under a second. [Output](out/run8.txt). Every predicate held.
+- **After.** Completed in under a second. [Output](out/run8.txt). Every predicate held. Rerun once after run 4 finished, to add $k=66..68$; the earlier lines are unchanged.
+- **After.** Completed, 3 min 2 s for all five steps. Outputs: [3 mod 4](out/run5_res3.txt), [0 mod 4](out/run5_res0.txt), [exact](out/run5_exact.txt), [carry-free](out/run5_carryfree.txt), [tables](out/run5_tables.txt). Every count in the census table is equal to the printed one. One sentence differs (work file §4).
+
+## Run 7, outcome
+
+- **After.** 14 s. [Output](out/run7.txt): maximum 41, one description, $3^{3727}-3^{3213}-3^{2358}+1$. **Agrees with CRANE1.**
+
+## Run 9 · extension of the census (item 6, new rows)
+
+- **Before.** Exact test below $2^{56}$, then residue test $3\bmod4$ below $2^{49}$, each stopped by its own 30-minute limit (whichever finishes is reported). Added to `orbit.c` first: the run stops with an error if a tail would pass 127 steps beyond the tree, where the parity would no longer be exact. Predicate: the per-test rate and the ratio to the baseline on the new bit lengths; a start that survives the whole run would be a new $Z$-number candidate below the bound.
+- Command: `timeout 1800 ./orbit 9 56 > out/run9_exact.txt; timeout 1800 ./orbit 3 49 > out/run9_res3.txt`

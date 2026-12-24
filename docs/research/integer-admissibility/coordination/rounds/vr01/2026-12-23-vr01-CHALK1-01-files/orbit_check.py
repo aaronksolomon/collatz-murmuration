@@ -29,11 +29,13 @@ def fail_index(n: int, mode: int) -> int:
         elif prev is not None and prev == b == (1 if mode == 3 else 0): return i
         prev, n, i = b, n + (n + 1) // 2, i + 1
 
+OWN = {}
+
 def load(path):
     al, last = {}, {}
     for ln in open(path):
-        m = re.match(r"beta (\d+) (?:last (\d+)|never_fail_420 (\d+)).*? alive ?(.*)", ln)
-        if m: al[int(m[1])] = [int(x) for x in m[4].split()]; last[int(m[1])] = int(m[2] or m[3])
+        m = re.match(r"beta (\d+) (?:last (\d+)|never_fail_420 (\d+)).*?(?:own_digits_passed (\d+))? alive ?(.*)", ln)
+        if m: al[int(m[1])] = [int(x) for x in m[5].split()]; last[int(m[1])] = int(m[2] or m[3]); OWN[int(m[1])] = int(m[4] or 0)
     return al, last
 
 def table(path, w, name, ts, lo=12):
@@ -42,9 +44,9 @@ def table(path, w, name, ts, lo=12):
     def null(t): return sum(Fraction(w(b + t + 1)) * Fraction(2) ** (-t - 2) for b in range(lo, B + 1))
     print(name, "B", B);
     for t in ts: print("  t", t, "alive", cnt(t), "ratio %.5f" % float(cnt(t) / null(t)))
-    xs = [t for t in range(31)]; ys = [log(cnt(t)) for t in xs]; mx, my = sum(xs) / 31, sum(ys) / 31
+    xs = [t for t in range(31) if cnt(t)]; ys = [log(cnt(t)) for t in xs]; mx, my = sum(xs) / len(xs), sum(ys) / len(xs)
     slope = sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / sum((x - mx) ** 2 for x in xs)
-    print("  fitted rate t=0..30, least squares on log: %.6f; end to end: %.6f; max |ratio-1|, t<=30: %.2e" % (2.718281828459045 ** slope, (cnt(30) / cnt(0)) ** (1 / 30), max(abs(float(cnt(t) / null(t)) - 1) for t in xs)))
+    print("  fitted rate t=0..30, least squares on log: %.6f; end to end: %.6f; max |ratio-1|, t<=30: %.2e" % (2.718281828459045 ** slope, (cnt(xs[-1]) / cnt(0)) ** (1 / xs[-1]), max(abs(float(cnt(t) / null(t)) - 1) for t in xs)))
     return al, last
 
 if __name__ == "__main__":
@@ -60,7 +62,7 @@ if __name__ == "__main__":
     a0, r0 = table("out/run5_res0.txt", lambda d: F[d + 2], "class 0 mod 4", T)
     a9, r9 = table("out/run5_exact.txt", lambda d: C[d], "exact test", T)
     for nm, r, bs in (("3 mod 4", r3, (16, 24, 32, 40, 44, 46)), ("0 mod 4", r0, (16, 24, 32, 40, 44)), ("exact", r9, (16, 24, 32, 40, 44, 46, 52))):
-        print("records (failing index)", nm, [(b, r[b] + 1) for b in bs if b in r], "mean ratio beta>=30: %.3f" % (sum((r[b] + 1) / b for b in r if b >= 30) / sum(b >= 30 for b in r)), "overall", max(r.values()) + 1)
+        print("records (failing index)", nm, [(b, r[b] + 1) for b in bs if b in r], "mean ratio beta>=30: %.3f" % (sum((r[b] + 1) / b for b in r if b >= 30) / max(1, sum(b >= 30 for b in r))), "overall", max(r.values()) + 1)
     # floor map: fails at n_i = 3 mod 4, i.e. parity pair 1,0
     alive, d, best = [(0, 0)], 0, {}
     counts = []
@@ -81,11 +83,11 @@ if __name__ == "__main__":
             if m > 1 and m.bit_length() == d + 1:
                 n, i = m, 0
                 while n % 4 != 3: n, i = 3 * n // 2, i + 1
-                best[d + 1] = max(best.get(d + 1, 0), i + 1)
+                best[d + 1] = max(best.get(d + 1, 0), i)
         alive, d = keep, d + 1
         counts.append(len(alive))
-    print("floor map residues alive", counts[:12], "... ==d+1:", counts == [i + 2 for i in range(40)], "records", [(b, best.get(b)) for b in (16, 24, 32, 40)])
+    print("floor map residues alive", counts[:12], "... ==d+1:", counts == [i + 2 for i in range(40)], "records: largest first index i with n_i = 3 mod 4 (failure completes at i+1)", [(b, best.get(b)) for b in (16, 24, 32, 40)])
     al, nv = load("out/run5_carryfree.txt")
     B = max(al)
     for t in (0, 2, 5, 10, 20): print("carry-free t", t, "ratio %.4f" % float(sum(al[b][t] for b in range(12, B + 1)) / sum(Fraction(F[b + t + 3]) * Fraction(2) ** (-t - 2) for b in range(12, B + 1))))
-    print("carry-free never fail within 420:", [(b, nv[b], "share of t=0 alive %.4f" % (nv[b] / al[b][0])) for b in (12, 24, 34) if b in nv])
+    print("carry-free never fail within 420:", [(b, nv[b], "share of those passing own digits %.4f" % (nv[b] / OWN[b]), "of those alive at t=0 %.4f" % (nv[b] / al[b][0])) for b in (12, 24, 34) if b in nv])
