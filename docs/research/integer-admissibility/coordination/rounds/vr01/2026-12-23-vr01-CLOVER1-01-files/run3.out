@@ -1,0 +1,37 @@
+sigma_b, b=0,1, as (r, q):
+  1        s0=('1', '0') s1=('x', '0')
+  x        s0=('x^2', '0') s1=('x+1', '1')
+  x+1      s0=('x^2+1', '0') s1=('1', '1')
+  x^2      s0=('x^2+x', 'x') s1=('x^2+x+1', 'x^2+1')
+  x^2+1    s0=('x^2+x+1', 'x') s1=('x^2+1', 'x^2+1')
+  x^2+x    s0=('x', 'x') s1=('x^2', 'x^2')
+  x^2+x+1  s0=('x+1', 'x') s1=('x^2+x', 'x^2')
+u M_0 == lambda u: True
+printed words: ['empty', '1', '10', '11', '100', '101', '110', '1001', '1010', '10100']
+rows == u N_w, convention 'first letter applied first': True
+rows == u N_w, convention 'last letter applied first': False
+least x-coordinate over Y at 11 equals lambda^-2: True unique: True
+  empty·0  image is row empty
+  empty·1  image is row 1
+  1·0      image is row 10
+  1·1      image is row 11
+  10·0     image is row 100
+  10·1     image is row 101
+  11·0     image is row 110
+  11·1     LP margin -0.000e+00 (tight); printed weights available: True
+    exact check of printed weights: True; coordinates with equality: ['1', 'x', 'x+1']
+  100·0    LP margin -0.000e+00 (tight); printed weights available: True
+    exact check of printed weights: True; coordinates with equality: ['1', 'x', 'x+1', 'x^2+x', 'x^2+x+1']
+  100·1    image is row 1001
+  101·0    image is row 1010
+  101·1    LP margin 9.871e-02; rational weights {'empty': '81857/125000', '11': '43143/125000'}; exact strict check: True
+  110·0    LP margin 3.062e-02; rational weights {'empty': '90103/200000', '100': '109897/200000'}; exact strict check: True
+  110·1    LP margin 5.391e-02; rational weights {'1': '10911/15625', '10': '6197/31250', '101': '3231/31250'}; exact strict check: True
+  1001·0   LP margin -0.000e+00 (tight); printed weights available: True
+    exact check of printed weights: True; coordinates with equality: ['1', 'x+1', 'x^2', 'x^2+x', 'x^2+x+1']
+  1001·1   LP margin 1.086e-02; rational weights {'empty': '9643/200000', '1': '836233/1000000', '100': '3611/31250'}; exact strict check: True
+  1010·0   image is row 10100
+  1010·1   LP margin 2.374e-01; rational weights {'empty': '7164/15625', '1': '8461/15625'}; exact strict check: True
+  10100·0  LP margin 8.934e-02; rational weights {'empty': '78797/100000', '1': '21203/100000'}; exact strict check: True
+  10100·1  LP margin 8.740e-02; rational weights {'1': '409038/1000001', '10': '110034/1000001', '100': '63989/1000001', '1001': '416940/1000001'}; exact strict check: True
+images in Y: 10; strict rational: 7; tight with printed weights: 3; total verified 20 of 20

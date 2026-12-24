@@ -1,0 +1,34 @@
+direct (run1a, k<=15) vs substitution (run2a): 960 levels x 4 fields, mismatches 0 []
+P's test holds for 10 bases: ['x^2', 'x^2+1', 'x^3', 'x^3+1', 'x^3+x^2+x+1', 'x^4', 'x^4+1', 'x^5', 'x^5+1', 'x^5+x^4+x+1']
+  data: least count <= 2 on every level k<=23 exactly for these; every other base has least count >=  12 at k=23
+  non-clocks: min over bases of least count at k=23: 12
+  slow x^2+x          s(x^(2^k)), k=4..23: degree-1 quasipoly period 1; degree-2 period 1; least counts k=20..23 [21, 22, 23, 24]
+  slow x^2+x+1        s(x^(2^k)), k=4..23: degree-1 quasipoly period 1; degree-2 period 1; least counts k=20..23 [21, 22, 23, 24]
+  slow x^4+x          s(x^(2^k)), k=4..23: degree-1 quasipoly period 2; degree-2 period 2; least counts k=20..23 [11, 11, 12, 12]
+  slow x^4+x+1        s(x^(2^k)), k=4..23: degree-1 quasipoly period 2; degree-2 period 2; least counts k=20..23 [11, 11, 12, 12]
+  slow x^4+x^2        s(x^(2^k)), k=4..23: degree-1 quasipoly period 1; degree-2 period 1; least counts k=20..23 [20, 21, 22, 23]
+  slow x^4+x^2+1      s(x^(2^k)), k=4..23: degree-1 quasipoly period 1; degree-2 period 1; least counts k=20..23 [20, 21, 22, 23]
+  slow x^4+x^2+x      s(x^(2^k)), k=4..23: degree-1 quasipoly period 3; degree-2 period 3; least counts k=20..23 [14, 15, 15, 16]
+  slow x^4+x^2+x+1    s(x^(2^k)), k=4..23: degree-1 quasipoly period 3; degree-2 period 3; least counts k=20..23 [14, 15, 15, 16]
+  slow x^4+x^3+x^2+x  s(x^(2^k)), k=4..23: degree-1 quasipoly period -; degree-2 period 2; least counts k=20..23 [11, 11, 12, 12]
+  slow x^4+x^3        s(x^(2^k)), k=4..23: degree-1 quasipoly period -; degree-2 period 2; least counts k=20..23 [101, 111, 122, 133]
+  Proposition E' (h=x^4+x^3+x^2+x), direct division:
+    j=0 n=1: s=1 (claim 1); digits as stated: True
+    j=1 n=5: s=2 (claim 2); digits as stated: True
+    j=2 n=21: s=3 (claim 3); digits as stated: True
+    j=3 n=85: s=4 (claim 4); digits as stated: True
+    j=4 n=341: s=5 (claim 5); digits as stated: True
+    j=5 n=1365: s=6 (claim 6); digits as stated: True
+    j=6 n=5461: s=7 (claim 7); digits as stated: True
+    j=7 n=21845: s=8 (claim 8); digits as stated: True
+x^4+x^3: at2k = floor((k+2)^2/4)-4 for 4<=k<=29: True; least = floor(k^2/4)+1 for k<=29: True; attained exactly at 2^k+2, 2^k+3 for 5<=k<=29: True; direct run1b agrees k<=19: True
+power class: 40 bases
+  least ratio (least count)/(c (6/5)^k) over k<=23, five smallest: [(1.0, 'x^3+x'), (1.0, 'x^3+x+1'), (1.0, 'x^3+x^2'), (1.0, 'x^3+x^2+1'), (1.0, 'x^3+x^2+x')]
+x^3+x+1: W_k = s(x^(2^k)) obeys W(j+3)=W(j+1)+2W(j) for k<32: True
+  Theorem 1 by brute force, s >= lambda^(L-3) for every n < 2^32: True; least ratio min/lambda^(k-3): 1.2375
+  COPPER-3: least = W(k-2)+2, attained only at 7*2^(k-2), for 6<=k<=31: True; ratio least/lambda^k at k=31: 0.35151
+  Phi(n) >= lambda^(L-2), min attained once per level at 7*2^(k-2), 2<=k<=31 (double precision, tie tolerance 1e-12): True
+    k=0: phimin_ratio 2.314596 count 1 first 1
+    k=1: phimin_ratio 1.521380 count 1 first 3
+    k=2: phimin_ratio 1.000000 count 1 first 7
+  direct run1b agrees with substitution for k<=19: True
