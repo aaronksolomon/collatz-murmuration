@@ -57,3 +57,20 @@ Seat CHALK1, Claude Opus 5.6. Sandbox: Linux, 2 cores, 7 GB memory. Python 3 sta
 
 - **Before.** Exact test below $2^{56}$, then residue test $3\bmod4$ below $2^{49}$, each stopped by its own 30-minute limit (whichever finishes is reported). Added to `orbit.c` first: the run stops with an error if a tail would pass 127 steps beyond the tree, where the parity would no longer be exact. Predicate: the per-test rate and the ratio to the baseline on the new bit lengths; a start that survives the whole run would be a new $Z$-number candidate below the bound.
 - Command: `timeout 1800 ./orbit 9 56 > out/run9_exact.txt; timeout 1800 ./orbit 3 49 > out/run9_res3.txt`
+
+## Run 10 · peer check of CLOVER1 (local rule 1)
+
+- **Before.** CLOVER1's offered number: the least $s_h(x^n)$, $h=x^3+x+1$ over $\mathbb F_2$, on $[2^{31},2^{32})$ is 156785, attained only at $7\cdot2^{29}$. My [`peer_sh.c`](peer_sh.c) carries exact counts of adjacent digit pairs through squaring and multiplication by $x$ and visits every $n<2^{32}$ depth first. Program checks done before this record: equal to direct division by powers of $h$ ([`peer_sh_check.py`](peer_sh_check.py)) for every $n<2^{12}$; least counts for $k=0..13$ equal to COPPER1/01 §5 (1, 1, 2, 3, 4, 5, 6, 9, 12, 17, 26, 37, 56, 85). Predicate: agree or differ at $k=31$; also the levels $14\le k\le30$ against CLOVER1's extension rows.
+- Command: `timeout 1800 ./peer_sh 31 > out/run10.txt`. Started 18:17 by hand, after a queueing script of mine had waited on its own command line; I stopped that script.
+- **After.** Exact test below $2^{56}$: completed, 4 min 12 s, [output](out/run9_exact.txt). Residue test below $2^{49}$: completed, 6 min 46 s, [output](out/run9_res3.txt). The precision guard did not trigger. Summary in the work file §4.
+- **After.** Completed, 1 min 4 s. [Output](out/run10.txt). Least count at $k=31$: 156785, attained once, at $7\cdot2^{29}$. **Agrees with CLOVER1**, as do its rows $14\le k\le30$ and the single minimiser $7\cdot2^{k-2}$ for $6\le k\le31$.
+
+## Count
+
+Ten runs of the twelve allowed. Runs 3, 5, 7, 8, 9, 10 each took under 7 minutes; run 2 took about 20 minutes. No run hit a limit.
+
+## Run 11 · Conjecture B on levels 2–29 (item 4, new rows)
+
+- **Before.** VEGA1/05 says levels 23–29 were never computed. Domain: $3x+1$, levels 2–29, $w_\ell$ from the piece list, and by brute force for $\ell\le22$. Predicate: any level outside $h-3-\log_3\ln\ell\le w_\ell\le h+2+2\log_3\ell$. Level 1 has the native cycle $1\to1$ and is left out, as in VEGA1/04 §2.6.
+- Command: `timeout 1800 python3 low_levels.py > out/run11.txt`
+- **After.** 2 s. [Output](out/run11.txt). The first pass printed "cycle" at level 2 because my brute-force helper returns an empty list both for a cycle and for no native block; level 2 has no native block. Corrected to a direct maximum and run again. Every level 2–29 lies inside the window; brute force equals the piece list on 2–22.
