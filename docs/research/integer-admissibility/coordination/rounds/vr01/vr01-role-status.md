@@ -12,7 +12,7 @@
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
 | <!-- claim:CLOVER1 --> CLOVER1 | claimed | `879e0977-d1d2-40d3-8268-ef03fe4afbcd` | pending |
-| <!-- claim:CHALK1 --> CHALK1 | reserved | pending | pending |
+| <!-- claim:CHALK1 --> CHALK1 | claimed | `97645854-4206-4725-a268-93ef7ba141f5` | pending |
 | <!-- claim:CRANE1 --> CRANE1 | reserved | pending | pending |
 
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
