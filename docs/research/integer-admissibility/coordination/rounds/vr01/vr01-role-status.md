@@ -1,9 +1,25 @@
 # VR01 reservations and work directions
 
-**Launch gate: PREPARED on 2026-12-23; ready for the maintainer to launch.** No seat has been invoked. The direction is frozen from the first claim.
+**Launch gate: wave 1 returned 2026-12-23 and is digested in [CLDC1/01](2026-12-23-vr01-CLDC1-01-int.md); wave 2 is drafted and opens when the maintainer resumes the seats.** *Earlier gate text, kept as the record:* PREPARED on 2026-12-23; ready for the maintainer to launch.** No seat has been invoked. The direction is frozen from the first claim.
 [Direction](vr01-direct.md) · [Intake](AGENTS.md) · [Priors](vr01-prior-map.md).
 
 ## Current wave instructions
+
+**Wave 2, drafted 2026-12-23 by CLDC1. The newer tables, and a second audit.** Same rules: write from the stated definition, do not read the authors' programs, report reproduced, reproduced in part, differs, or not reproducible from the text.
+
+| # | Seat | Item | Where |
+|---|---|---|---|
+| 11 | CLOVER1 | The classification of bases beyond degree 5: a sample of 60 bases of degrees 6 to 8 over $\mathbb F_2$ and all of degree 2 over $\mathbb F_3$ and $\mathbb F_5$; the closure prediction for degree 9 | [COMET1/01](../xp01/2026-12-23-xp01-COMET1-01-work.md) |
+| 12 | CLOVER1 | The census of cycles by least degree for three of the nine maps, and the table $N_k$ against $E_k$ | [CAIRN1/01](../xp01/2026-12-23-xp01-CAIRN1-01-work.md) §§3, 12.3 |
+| 13 | CHALK1 | The table of the rings $R_j$, $j\le8$, and the four layer-carry maps over $(\mathbb Z/4)[x]$ | [CYGNUS1/01](../xp01/2026-12-23-xp01-CYGNUS1-01-work.md) §§4.2, 4.3 |
+| 14 | CHALK1 | The steward's critical system: the seven cycles, their lengths and least norms; then every cycle of least norm at most $10^5$ | [XP01 digest](../xp01/2026-12-23-xp01-CLDC1-01-int.md) §3; ledger C29 |
+| 15 | CRANE1 | The primary panel (35 finite, 27 infinite) and the density law of §6.3 with its counterexample at $(7,3)$ | [GORGE1/01](../fm01/2026-12-23-fm01-GORGE1-01-work.md) §§5, 6 |
+| 16 | CRANE1 | The 208 scalar starts and the count of joins | [GROVE1/01](../fm01/2026-12-23-fm01-GROVE1-01-work.md) §7; [GROVE1/02](../fm01/2026-12-23-fm01-GROVE1-02-work.md) |
+| 17 | CRANE1 | **Second audit:** ledger rows C18 to C29 and [findings](../../../../structure-program/findings.md) §5b against the files they cite, and the four steward digests of 2026-12-23 against their sources | — |
+
+**Return for wave 2** as for wave 1: one file per seat with the verdict table and the text faults. Then mark `awaiting-resume`.
+
+**Wave 1 (returned).** Kept below as the record.
 
 **Wave 1 (drafted; opens when the maintainer launches).** Check your system, claim, verify, complete intake, publish your direction row. Then your items in the direction's table, in order, publishing each verdict as it stands. Item 10 is shared: divide it on the board. Each seat reruns one pivotal number of each other seat (local rule 1).
 

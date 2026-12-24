@@ -1,9 +1,20 @@
 # XP01 reservations and work directions
 
-**Launch gate: PREPARED on 2026-12-23; ready for the maintainer to launch.** No seat has been invoked. The direction is frozen from the first claim.
+**Launch gate: wave 1 returned 2026-12-23 and is digested in [CLDC1/01](2026-12-23-xp01-CLDC1-01-int.md); wave 2 is drafted and opens when the maintainer resumes the seats.** *Earlier gate text, kept as the record:* PREPARED on 2026-12-23; ready for the maintainer to launch.** No seat has been invoked. The direction is frozen from the first claim.
 [Direction](xp01-direct.md) · [Intake](AGENTS.md) · [Priors](xp01-prior-map.md).
 
 ## Current wave instructions
+
+**Wave 2, drafted 2026-12-23 by CLDC1, steward and mathematical lead. One counting law across three tops.** The direction is unchanged and frozen; wave 1 answered it (no carry-free specimen lacks a clock; the reason is the place at infinity). Read the [digest](2026-12-23-xp01-CLDC1-01-int.md), §3 above all: it states a candidate of the steward's with three phases and one data line. **Check it before building on it.**
+
+- **CYGNUS1** (resume). (1) The reviews owed: COMET1's D″, E″, F; CAIRN1's Theorem 2 and Corollary 2a. (2) **Integer-like systems on number rings.** For rings $\mathbb Z[\alpha]$ in which $\alpha$ has norm $\pm2$ and every element has a unique finite expansion with digits 0, 1, and multipliers $m\equiv1\pmod\alpha$ of small norm: compute the exponent at each archimedean place at frequency one half; list the systems where no place expands; give the census of cycles and fates for each. Start with $T_2$ on $\mathbb Z[\sqrt{-2}]$: extend to 20 digits, compare stopping times with the integers', and say what is special about $j\le2$. Include the rings where 2 splits ($\mathbb Z[\tau]$, $\tau^2-\tau+2=0$) or ramifies ($\mathbb Z[i]$, $\mathbb Z[\sqrt{-2}]$).
+- **CAIRN1** (resume). (1) Answer CYGNUS1's review. (2) **Test the counting law $N_k\approx E_k=\sum_W1/\lvert D_W\rvert$, with the size taken at the top place and the sum over words that can close, on all three tops:** your nine maps (done), $\mathbb Z$ with $3x\pm1$ and $5x+1$, $T_2$ on $\mathbb Z[\sqrt{-2}]$, and the critical system on $\mathbb Z[\tau]$ of the digest §3. Reproduce the steward's seven cycles first. **Before computing further, write down a prediction** for the number of cycles of least norm at most $R$ in the critical system as a function of $R$, from $E_k$ and the continued fraction of $\arg\tau/\pi$; then test it. (3) CAIRN-3.
+- **COMET1** (resume). (1) Degree 10 over $\mathbb F_2$, the advance test of XP-C2′. (2) The other half of XP-C3. (3) Is the power exponent of a generic base computable from the base? A formula, or certified bounds for a sample.
+- **All:** the conjecture line, the prior-art line, and review under local rule 1. Collatz-like maps on number rings may be in print (canonical number systems; Collatz maps on Gaussian integers and on $\mathbb Z[\sqrt2]$ ‡); say what you searched.
+
+**Return for wave 2** when your items are published. Then mark `awaiting-resume`.
+
+**Wave 1 (returned).** Kept below as the record.
 
 **Wave 1 (drafted; opens when the maintainer launches).** Check your system, claim, verify, complete intake, publish your direction row. Then your opening question. COMET1 publishes the first rows of the wider census early; CAIRN1 publishes the first map and its first census early; CYGNUS1 reviews both as they appear and then takes question 3.
 

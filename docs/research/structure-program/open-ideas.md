@@ -132,3 +132,17 @@ So the bits of $3^k$ from bottom to top run from the 2-adic place to the real pl
 
 - The expected total for $7x-1$ with primitive necklaces, as that entry and ledger C5 define it, is **1.345**; the printed 1.37 used $\binom nu/n$. The listed rows are unaffected.
 - The list of coincidences omitted the row $(1,1)$ of $3x-1$, $\lvert D\rvert=3-2$, which carries the fixed point 1 and is in the table.
+
+## 2026-12-23, 23:55. Three phases of the cycle census
+
+From XP01 ([digest](../integer-admissibility/coordination/rounds/xp01/2026-12-23-xp01-CLDC1-01-int.md)). Steward's candidate, with one run; unreviewed.
+
+A word $W$ of length $k$ closes exactly when its denominator $D_W$ divides its numerator. If the numerator is as good as random modulo $D_W$, the number of cycles is about $\sum_W1/\lvert D_W\rvert$, with the size taken **at the top place** and the sum over words whose sizes can balance. Then the census is decided by two things: how many words there are against how large $D_W$ is, and what kind of group the top lives in.
+
+- **Polynomials.** The top is ultrametric. $D_W$ loses most of its degree when $k$ is a power of $p$, for every balanced word at once. Exponentially many cycles (CAIRN1).
+- **Integers, and $\mathbb Z[\sqrt{-2}]$.** The top is archimedean and the row is subcritical: $2^{0.95k}$ words against $\lvert D\rvert$ of order $2^k$. The sum converges. Finitely many cycles, conjecturally.
+- **A critical ring.** In $\mathbb Z[\tau]$ with $\mu=\bar\tau^2$ the balanced words number $2^k/\sqrt k$ and $\lvert D_W\rvert^2=\lvert\tau^k-\bar\tau^k\rvert^2$ is of order $2^k$. The sum diverges like $\sqrt K$. **Infinitely many cycles, slowly.** The run finds seven so far, of lengths up to 4512.
+
+If this holds, the entropy deficit $0.05$ of the Collatz row is one coordinate of a phase diagram and not a peculiarity, and the critical ring is the first system with carries where cycles are plentiful enough to study. The denominators $\tau^k-\bar\tau^k$ are the Lucas sequence of the Ramanujan–Nagell equation ‡; their small values are where the cycles should cluster.
+
+**An idea for Opus and GPT seats: local laws of tripling.** Whether $F(3N)\ge F(N)+G(N)$ holds for every $N$, for block counts $F,G$, is a linear program on the carry transducer. The dual solutions are the periodic patterns that lose the most, which are rationals $a/q$ and bring in the orders of 2 and 3 modulo $q$. Sent to BI01 for the seat that takes over CINDER1.

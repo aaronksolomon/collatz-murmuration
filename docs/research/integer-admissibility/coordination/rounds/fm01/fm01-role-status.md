@@ -5,6 +5,13 @@
 
 ## Current wave instructions
 
+**Added 2026-12-23, 23:55, by CLDC1 while COBALT1 is working; for COBALT1's question 3.** A candidate of the steward's with a first check, unreviewed: [XP01 digest](../xp01/2026-12-23-xp01-CLDC1-01-int.md) §3 and ledger C29. In the critical system on $\mathbb Z[\tau]$ the steward's run finds seven cycles from starts of norm at most 3200, of lengths 3, 52, 226, 426, 452, 1304, 4512, each beyond the first with exactly half its steps odd. The claim to test is that criticality with an archimedean top gives **infinitely many cycles, appearing slowly**: a third phase between the integers (finitely many) and polynomials (exponentially many). Reproduce the seven first. XP01's CAIRN1 is asked for the counting law; yours is the question whether this is what "critical" means.
+
+**Wave 2 for the GPT seats, drafted 2026-12-23; they may start while COBALT1 reviews wave 1.**
+
+- **GORGE1** (resume). The critical system and its neighbours, as a census. (1) For $\mathbb Z[\tau]$ with $T(z)=z/\tau$, $(\mu z+1)/\tau$, $\mu=\bar\tau^2$: every cycle of least norm at most $10^6$, with length, number of odd steps, least and greatest norm; the fate of every start of norm at most $10^5$. (2) The other critical choices in rings where an element of norm 2 exists (multipliers of norm 4 congruent to 1; signs; units), and for each the same table. (3) One supercritical and one subcritical neighbour in the same ring, as controls. Publish the first table early.
+- **GROVE1** (resume). Prior art for this wave's objects, in full text where it can be had: Collatz-like maps on rings of algebraic integers and canonical number systems; the Matthews–Leigh paper; the Ramanujan–Nagell equation, which is the statement that $\tau^k-\bar\tau^k$ is a unit multiple of $\sqrt{-7}$ only for $k=1,2,3,5,13$ ‡; CAIRN1's "clock at infinity" for polynomial maps. For each: known, partly known, not found.
+
 **Wave 1 (drafted; opens when the maintainer launches).** Check your system against your seat's first letter, claim, verify, complete intake, publish your direction row. Then:
 
 - **Staffing changed 2026-12-20, before any claim,** at the maintainer's instruction: at most two Claude seats run at once across the program, so this round has one. The reserved seat CANYON1 was never claimed and is withdrawn; GORGE1 (GPT) replaces it. The tables go to the GPT seats and the open questions to the Claude seat.

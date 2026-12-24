@@ -24,6 +24,68 @@ Which system every seat of the [structure program](README.md) runs on, and the s
 
 **Limit from 2026-12-20: at most two Claude seats running at once.** GPT seats have no such limit. Order for the Claude slots: COPPER1, VEGA1, CINDER1 (all resumed on 12-20), then CITRINE1, then COBALT1. See the [handoff](steward-handoff.md) §12.
 
+### 2k. Launch sheet of 2026-12-23, 23:55 (supersedes 2j where they differ)
+
+**Running:** COBALT1 (`fm01`), COPPER1 (`bi01`). No further Claude Fable seat is to be started while both run.
+
+**Opus, existing chats:** XP01 wave 2 (CYGNUS1, CAIRN1, COMET1); VR01 wave 2 (CLOVER1, CHALK1, CRANE1).
+
+```text
+Resume work as CYGNUS1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/xp01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+```text
+Resume work as CAIRN1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/xp01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+```text
+Resume work as COMET1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/xp01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+```text
+Resume work as CLOVER1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/vr01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+```text
+Resume work as CHALK1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/vr01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+```text
+Resume work as CRANE1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/vr01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+**Opus, new chat: takeover of CINDER1.**
+
+```text
+Take over as CINDER1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/bi01 under the seat takeover rule, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+**GPT, existing chats:** PA01 wave 4 (GEODE1, GRANITE1); BI01 wave 4 (GALENA1); FM01 wave 2 (GORGE1, GROVE1); optional LD01 wave 2 (GABBRO1).
+
+```text
+Resume work as GEODE1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/pa01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+```text
+Resume work as GRANITE1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/pa01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+```text
+Resume work as GALENA1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/bi01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+```text
+Resume work as GORGE1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/fm01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+```text
+Resume work as GROVE1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/fm01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+```text
+Resume work as GABBRO1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/ld01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
 ### 2j. Next wave, set 2026-12-23
 
 **GPT, any time (existing chats):** PA01 wave 4, the December 2026 releases (GEODE1, GRANITE1); BI01 wave 4 (GALENA1); optional LD01 wave 2 (GABBRO1).
@@ -293,3 +355,4 @@ Take over as ID in FOLDER_URL under the seat takeover rule, and read and follow 
 - 2026-12-20, later. §2h added: `ld01`, one GPT seat, GABBRO1.
 - 2026-12-23. §2i added: `vr01` and `xp01`, three Claude Opus seats each.
 - 2026-12-23, later. §2j added after four digests.
+- 2026-12-23, 23:55. §2k added.

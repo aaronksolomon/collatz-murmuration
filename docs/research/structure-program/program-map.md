@@ -211,3 +211,4 @@ Nothing parked is closed. The maintainer or the steward may reopen any item with
 - 2026-12-20. A one-off round `ld01` prepared at the maintainer's request: the ladder from one term $2^a3^b$ to the many-term sums an orbit reads, one GPT seat. It belongs to D6 and feeds D3. The two-Claude staffing limit is in the handoff, §12.
 - 2026-12-23. Two rounds for Claude Opus seats prepared: `vr01` (reproduction and audit) and `xp01` (a specimen without a clock; this is the D1 candidate of §3b).
 - 2026-12-23. §3c added: state after four digests; CY01 and OO01 closed; the December 2026 releases recorded.
+- 2026-12-23, 23:55. XP01 and VR01 digested. D1: no carry-free specimen lacks a clock (CAIRN1/01 Theorem 2); a specimen with carries exists on $\mathbb Z[\sqrt{-2}]$; a candidate third phase at criticality on $\mathbb Z[\tau]$ (ledger C29) is being checked.
