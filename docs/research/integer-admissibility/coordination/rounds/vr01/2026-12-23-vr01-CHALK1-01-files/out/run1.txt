@@ -1,0 +1,25 @@
+BRUTE
+(3, 1) [True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+(3, -1) [True, True, True, True, True, True, True, True, True, True, True]
+(3, 5) [True, True, True, True, True, True, True, True, True, True, True]
+(3, 7) [True, True, True, True, True, True, True, True, True, True, True]
+(5, 1) [True, True, True, True, True, True, True, True, True, True, True]
+MODEL p_-3..4 [0.9997, 0.9558, 0.6819, 0.3274, 0.1254, 0.0439, 0.0149, 0.005] mean -0.8437
+3x+1 30-400 corrected: levels 371 min -3 max 3 mean -0.7439 obs [109, 131, 72, 37, 22] model [118.0, 131.5, 75.0, 30.2, 16.3] chi2 4.336 tail 0.3625 hist [(-3, 11), (-2, 98), (-1, 131), (0, 72), (1, 37), (2, 19), (3, 3)]
+3x+1 30-400 first model: levels 371 min -3 max 3 mean -0.7439 obs [109, 131, 72, 37, 22] model [69.7, 136.1, 97.8, 43.2, 24.1] chi2 30.288 tail 0.0000 hist [(-3, 11), (-2, 98), (-1, 131), (0, 72), (1, 37), (2, 19), (3, 3)]
+starts h-3..h+3 [6116, 2094, 712, 244, 88, 25, 3, 0] sum N/3^m [6087.96, 2029.32, 676.44, 225.48, 75.16, 25.05, 8.35]
+position: points 360 KS distance 0.0863 sqrt(n)D 1.637
+actual 2943 [0.703, 0.2311, 0.0829] mean 1.054 max 10
+fresh 58860 [0.7045, 0.2316, 0.0774] mean 1.0524 max 10
+even end 0.7492
+3x+1 30-200: levels 171 min -3 max 3 mean -0.8129 obs [53, 62, 31, 15, 10] model [54.4, 60.6, 34.5, 13.9, 7.5] chi2 1.346 tail 0.8534 hist [(-3, 7), (-2, 46), (-1, 62), (0, 31), (1, 15), (2, 9), (3, 1)]
+3x-1 30-200: levels 171 min -3 max 4 mean -0.6140 obs [40, 58, 48, 18, 7] model [54.4, 60.6, 34.5, 13.9, 7.5] chi2 10.379 tail 0.0345 hist [(-3, 2), (-2, 38), (-1, 58), (0, 48), (1, 18), (2, 5), (3, 1), (4, 1)]
+3x+5 30-200: levels 171 min -3 max 3 mean -0.6959 obs [54, 59, 29, 13, 16] model [54.4, 60.6, 34.5, 13.9, 7.5] chi2 10.633 tail 0.0310 hist [(-3, 2), (-2, 52), (-1, 59), (0, 29), (1, 13), (2, 11), (3, 5)]
+3x+7 30-200: levels 171 min -3 max 4 mean -0.7895 obs [52, 63, 32, 18, 6] model [54.4, 60.6, 34.5, 13.9, 7.5] chi2 1.871 tail 0.7594 hist [(-3, 3), (-2, 49), (-1, 63), (0, 32), (1, 18), (2, 2), (3, 3), (4, 1)]
+5x+1 30-200: levels 171 min -2 max 2 mean -0.8012 obs [32, 89, 37, 10, 3] model [32.6, 84.1, 41.3, 10.3, 2.7] chi2 0.785 tail 0.9405 hist [(-2, 32), (-1, 89), (0, 37), (1, 10), (2, 3)]
+3x+1 401-700: levels 300 min -3 max 4 mean -0.8200 obs [93, 107, 63, 23, 14] model [95.4, 106.3, 60.6, 24.5, 13.2] chi2 0.301 tail 0.9897 hist [(-3, 11), (-2, 82), (-1, 107), (0, 63), (1, 23), (2, 8), (3, 5), (4, 1)]
+outside window of Conjecture B: []
+3x+1 701-1000: levels 300 min -3 max 4 mean -0.9400 obs [109, 102, 58, 19, 12] model [95.4, 106.3, 60.6, 24.5, 13.2] chi2 3.534 tail 0.4727 hist [(-3, 11), (-2, 98), (-1, 102), (0, 58), (1, 19), (2, 7), (3, 4), (4, 1)]
+outside window of Conjecture B: []
+3x+1 1001-1200: levels 200 min -3 max 4 mean -0.6400 obs [50, 70, 44, 28, 8] model [63.6, 70.9, 40.4, 16.3, 8.8] chi2 11.710 tail 0.0196 hist [(-3, 7), (-2, 43), (-1, 70), (0, 44), (1, 28), (2, 5), (3, 1), (4, 2)]
+outside window of Conjecture B: []
