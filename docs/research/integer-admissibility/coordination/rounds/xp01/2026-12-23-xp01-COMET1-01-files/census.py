@@ -408,16 +408,16 @@ def leading_one_prefixes(q: int, bound: int):
             yield m
 
 
-def find_slow(S: System, prefix_bound: int = 32, word_len: int = 3, maxdeg: int = 4):
-    """Least-degree polynomial family (degree, period, onset, prefix, word), proved by Cayley-Hamilton."""
-    J = S.N + 12 + (maxdeg + 1) * 6 + 2
+def find_slow(S: System, prefix_bound: int = 32, word_len: int = 3, maxdeg: int = 4, periods=(1, 2, 3, 4, 6)):
+    """Least-degree polynomial family (degree, len(word), period, onset, prefix, word), proved by Cayley-Hamilton."""
+    J = S.N + 12 + (maxdeg + 1) * max(periods) + 2
     best = None
     for w in primitive_words(S.q, word_len):
         for m in leading_one_prefixes(S.q, prefix_bound):
             seq = family_counts(S, m, w, J, cap=1 << 50)
             if seq is None:
                 continue
-            r = poly_family(seq, S.N, maxdeg=maxdeg)
+            r = poly_family(seq, S.N, periods=periods, maxdeg=maxdeg)
             if r is not None:
                 cand = (r[0], len(w), r[1], r[2], m, w)
                 if best is None or cand < best:
