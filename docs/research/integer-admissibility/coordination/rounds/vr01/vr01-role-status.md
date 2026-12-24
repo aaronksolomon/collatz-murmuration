@@ -11,7 +11,7 @@
 
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
-| <!-- claim:CLOVER1 --> CLOVER1 | reserved | pending | pending |
+| <!-- claim:CLOVER1 --> CLOVER1 | claimed | `879e0977-d1d2-40d3-8268-ef03fe4afbcd` | pending |
 | <!-- claim:CHALK1 --> CHALK1 | reserved | pending | pending |
 | <!-- claim:CRANE1 --> CRANE1 | reserved | pending | pending |
 
