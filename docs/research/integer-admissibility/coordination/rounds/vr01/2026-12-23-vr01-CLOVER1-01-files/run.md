@@ -68,3 +68,18 @@ Runs used: 4 of 12.
 - **Run 7.** 17:51:49, 37 s. Output [run7.out](run7.out). Max $v_2=41$ at cap 4096, one test, $3^{3727}-3^{3213}-3^{2358}+1$: **agrees** with CRANE1's offered number; caps 20–60 agree with GABBRO1/01 A3 (max and ties). No residue 0 modulo $2^{64}$. Complete.
 
 Runs used: 7 of 12.
+
+## Run 8 · an independent certificate for the power class (prerecorded 2026-12-23)
+
+- **Domain.** Function field. The 40 power bases of COPPER1/03 Theorem 2, rate $\rho=6/5$, multiplier $x$. Construction and exact rational verification of my own ([power_cert.py](power_cert.py)); inclusions by LP (scipy HiGHS, floats) rounded to rationals and checked exactly; truncation of coordinates below $1/20$ of the total, sound because the set is closed upward. Node limit 1500 per base. Controls: $x^4+x^3$, $x^2+x+1$ (slow) and $x^3+1$ (clock), node limit 400; no certificate can exist there.
+- **Command.** `timeout 1800 python3 -I power_cert.py 1500 > run8.out`
+- **Limits.** 30 minutes; memory below 2 GB.
+- **Development note.** Before the run, three bases were tried by hand while writing the program; the first version required slack in coordinates where the image vanishes and closed for none, the second did not close for $x^4+x^3+1$; both defects were in my program and are fixed as described in the docstring. No base's outcome was used to choose $\tau$ beyond this.
+- **Outcome (appended).** 18:09:30, 8.8 s. Output [run8.out](run8.out). **All 40 bases certified exactly at rate $6/5$ with the claimed constants** ($5/6$ in degrees 3, 4; $25/36$ in degree 5), 6 to 209 nodes. The three controls do not close within 400 nodes. Complete.
+
+## Run 9 · slow families to all exponents (prerecorded 2026-12-23)
+
+- **Domain.** Function field. The ten slow bases, $s_h(x^{2^k})$ for $k\le29$ by `subst`. Then for each: the least $p\le3$ and $d$ with $(E^p-1)^d$ annihilating the terms $k\ge4$, and whether the annihilated stretch has at least $2^D-1$ consecutive terms. If so, it vanishes for every $k$ by the recurrence of $M_0$ of order $2^D-1$, which $(E^p-1)^d$ commutes with.
+- **Command.** `for h in 6 7 18 19 20 21 22 23 30 24: timeout 1800 ./subst 30 h >> run9.out; timeout 1800 python3 -I slow_all.py >> run9.out`
+- **Limits.** 30 minutes; memory below 10 MB.
+- **Outcome (appended).** 18:10:04, under 2 s. Output [run9.out](run9.out). All ten slow families annihilated on at least ^D-1$ consecutive terms, hence for every $. Complete. Runs used: 9 of 12.
