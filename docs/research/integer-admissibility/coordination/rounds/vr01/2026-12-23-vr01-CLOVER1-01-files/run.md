@@ -40,3 +40,31 @@ Programs: [census.c](census.c) (direct: repeated multiplication of the digit wor
 - **Run 4.** 17:46:12, 0.8 s. Output [run4.out](run4.out). No disagreement found. Complete.
 
 Runs used: 4 of 12.
+
+## Run 5 · item 10, the BI01 digest §4 checks (prerecorded 2026-12-23)
+
+- **Domain.** (T) every integer polynomial of degree at most 5 with coefficients in $[-2,2]$ at $(a,b)=(0,1)$, and 20,000 random sparse polynomials of degree at most 9 with $a\ne b$ in $[-5,5]$; equality at $(x-a)^d$, $d\le9$. (H) all binary words of length $n\le18$, exact integer form of the suffix test, against the recurrence. (CINDER Proposition 1) 2,000 random nonzero polynomials with odd exponents below 128, 1,000 steps; $x^j$, $j<40$, 4,100 steps. (Proposition F) every odd $n'<2^{20}$. (Repeats) $K\le128$, both orientations. (Runs) $16\le k\le4000$. (Minimisers) the three products printed in CINDER1/01 §3.
+- **Command.** `timeout 1800 python3 -I item10.py > run5.out`
+- **Limits.** 30 minutes; memory below 1 GB. Seeded, seed 20261223.
+
+## Run 6 · peer check of CHALK1: native chains (prerecorded 2026-12-23)
+
+- **Domain.** Integers, the shortcut map of $3x+1$. $w_\ell$ for every level $30\le\ell\le1000$ by the piece list of GCR1/01 §2.2 (integer form, [peer_chalk.py](peer_chalk.py)); brute force for $4\le\ell\le18$ as the control.
+- **Command.** `timeout 1800 python3 -I peer_chalk.py 401 700 18 > run6.out; timeout 1800 python3 -I peer_chalk.py 30 400 >> run6.out; timeout 1800 python3 -I peer_chalk.py 701 1000 >> run6.out`
+- **Pivotal number.** CHALK1's offered classes 93, 107, 63, 23, 14 ($\le-2,-1,0,1,\ge2$) of $w_\ell-h$ on levels 401–700.
+- **Limits.** 30 minutes in all; memory below 1 GB.
+
+## Run 7 · peer check of CRANE1: signed sums of four powers of 3 (prerecorded 2026-12-23)
+
+- **Domain.** Integers. $\max v_2(3^a\pm3^b\pm3^c\pm1)$ over $a>b>c\ge1$, $a\le4096$, all 8 sign patterns; arithmetic modulo $2^{64}$, residue 0 flagged ([peer_crane.c](peer_crane.c)). Checkpoints at caps 20, 30, 40, 60 against GABBRO1/01 A3.
+- **Command.** `timeout 1800 ./peer_crane 4096 > run7.out`
+- **Pivotal number.** CRANE1's offered max $v_2=41$ at cap 4096, sole winner $3^{3727}-3^{3213}-3^{2358}+1$.
+- **Limits.** 30 minutes; memory below 1 MB. Expected about one minute.
+
+## Outcomes of runs 5–7 (appended 2026-12-23)
+
+- **Run 5.** 17:49:56, 3.8 s. Output [run5.out](run5.out). No failure in any check. Complete.
+- **Run 6.** Started 17:52 after run 7, finished 18:05:43 (about 14 minutes wall). Output [run6.out](run6.out). Brute force equals the piece list for $4\le\ell\le18$. Levels 401–700 classes 93, 107, 63, 23, 14: **agree** with CHALK1's offered number. Complete, within limits.
+- **Run 7.** 17:51:49, 37 s. Output [run7.out](run7.out). Max $v_2=41$ at cap 4096, one test, $3^{3727}-3^{3213}-3^{2358}+1$: **agrees** with CRANE1's offered number; caps 20–60 agree with GABBRO1/01 A3 (max and ties). No residue 0 modulo $2^{64}$. Complete.
+
+Runs used: 7 of 12.

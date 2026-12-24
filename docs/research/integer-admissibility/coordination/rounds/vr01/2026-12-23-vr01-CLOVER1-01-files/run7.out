@@ -1,0 +1,10 @@
+cap=20 tests=9120 max_v2=13 ties=2 first=3^18 + 3^16 - 3^7 + 1 zero_residues=0
+cap=30 tests=32480 max_v2=15 ties=2 first=3^24 - 3^17 + 3^9 - 1 zero_residues=0
+cap=40 tests=79040 max_v2=16 ties=2 first=3^34 - 3^25 + 3^22 + 1 zero_residues=0
+cap=60 tests=273760 max_v2=20 ties=1 first=3^59 - 3^49 - 3^46 + 1 zero_residues=0
+cap=128 tests=2731008 max_v2=22 ties=1 first=3^113 - 3^67 - 3^42 + 1 zero_residues=0
+cap=256 tests=22108160 max_v2=25 ties=1 first=3^253 + 3^201 + 3^39 - 1 zero_residues=0
+cap=512 tests=177909760 max_v2=28 ties=1 first=3^421 + 3^420 + 3^219 + 1 zero_residues=0
+cap=1024 tests=1427464192 max_v2=30 ties=1 first=3^768 - 3^513 + 3^257 - 1 zero_residues=0
+cap=2048 tests=11436474368 max_v2=33 ties=2 first=3^1082 - 3^741 + 3^615 - 1 zero_residues=0
+cap=4096 tests=91558871040 max_v2=41 ties=1 first=3^3727 - 3^3213 - 3^2358 + 1 zero_residues=0

@@ -1,0 +1,4 @@
+piece method equals brute force for 4<=l<=18: True
+levels 401..700: w-h min -3 max 4 mean -0.820; histogram {-3: 11, -2: 82, -1: 107, 0: 63, 1: 23, 2: 8, 3: 5, 4: 1}; classes <=-2,-1,0,1,>=2: [93, 107, 63, 23, 14]
+levels 30..400: w-h min -3 max 3 mean -0.744; histogram {-3: 11, -2: 98, -1: 131, 0: 72, 1: 37, 2: 19, 3: 3}; classes <=-2,-1,0,1,>=2: [109, 131, 72, 37, 22]
+levels 701..1000: w-h min -3 max 4 mean -0.940; histogram {-3: 11, -2: 98, -1: 102, 0: 58, 1: 19, 2: 7, 3: 4, 4: 1}; classes <=-2,-1,0,1,>=2: [109, 102, 58, 19, 12]
