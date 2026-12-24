@@ -1,0 +1,43 @@
+a: eps=+1 first pass 2 s, open at cap 20000: 197
+a: eps=+1 total 36 s; distinct walks left open at 5000000 steps: 30 ; not run for time: 0
+   cycle least point (-1, 0): length 3, odd steps 1, least norm 1, greatest norm 3 bits, basin in box 22977
+   cycle least point (5, 0): length 52, odd steps 26, least norm 25, greatest norm 17 bits, basin in box 7882
+   cycle least point (1, 12): length 226, odd steps 113, least norm 301, greatest norm 21 bits, basin in box 3547
+   cycle least point (21, 0): length 452, odd steps 226, least norm 441, greatest norm 41 bits, basin in box 746
+   cycle least point (21, 8): length 1304, odd steps 652, least norm 737, greatest norm 49 bits, basin in box 319
+   cycle least point (-11, -24): length 426, odd steps 213, least norm 1537, greatest norm 27 bits, basin in box 504
+   cycle least point (-127, -22): length 4512, odd steps 2256, least norm 19891, greatest norm 112 bits, basin in box 8816
+   cycle least point (29, -144): length 14614, odd steps 7307, least norm 38137, greatest norm 147 bits, basin in box 1
+   cycle least point (133, 224): length 10102, odd steps 5051, least norm 147833, greatest norm 178 bits, basin in box 1
+   cycle least point (-395, 192): length 3008, odd steps 1504, least norm 153913, greatest norm 84 bits, basin in box 8
+   cycle least point (-7, -286): length 1504, odd steps 752, least norm 165643, greatest norm 74 bits, basin in box 1
+   cycle least point (-151, -262): length 1504, odd steps 752, least norm 199651, greatest norm 53 bits, basin in box 1
+   starts in the box with fate open: 2697, unrun: 0
+a: eps=-1 first pass 3 s, open at cap 20000: 333
+a: eps=-1 total 57 s; distinct walks left open at 5000000 steps: 31 ; not run for time: 0
+   cycle least point (-1, 0): length 1, odd steps 1, least norm 1, greatest norm 1 bits, basin in box 36878
+   cycle least point (11, -26): length 126, odd steps 63, least norm 1187, greatest norm 26 bits, basin in box 603
+   cycle least point (7, 24): length 126, odd steps 63, least norm 1369, greatest norm 19 bits, basin in box 1128
+   cycle least point (-17, 32): length 12358, odd steps 6179, least norm 1793, greatest norm 173 bits, basin in box 3401
+   cycle least point (65, -22): length 3334, odd steps 1667, least norm 3763, greatest norm 115 bits, basin in box 251
+   cycle least point (135, -32): length 1504, odd steps 752, least norm 15953, greatest norm 58 bits, basin in box 104
+   cycle least point (43, 102): length 1178, odd steps 589, least norm 27043, greatest norm 55 bits, basin in box 19
+   cycle least point (-109, -66): length 326, odd steps 163, least norm 27787, greatest norm 45 bits, basin in box 21
+   cycle least point (-117, -114): length 10854, odd steps 5427, least norm 53019, greatest norm 145 bits, basin in box 11
+   cycle least point (247, 0): length 1307244, odd steps 653622, least norm 61009, greatest norm 1265 bits, basin in box 1
+   cycle least point (229, 40): length 13862, odd steps 6931, least norm 64801, greatest norm 111 bits, basin in box 10
+   cycle least point (379, -188): length 13862, odd steps 6931, least norm 143077, greatest norm 134 bits, basin in box 1
+   starts in the box with fate open: 5072, unrun: 0
+b: eps=+1 rows u with E(u)>=0.2: [(13, 1.744), (100, 0.25), (113, 0.379), (213, 1.196), (539, 0.405), (752, 8.745), (1504, 0.773), (3547, 0.221), (4299, 0.688), (5051, 397.388), (5803, 0.38), (9350, 0.231), (10102, 35.125), (15153, 8.498)]
+   running sum of E over critical rows: {10: 0.434, 30: 2.396, 100: 2.836, 300: 4.569, 1000: 14.316, 3000: 15.953, 10000: 415.445, 20000: 459.771}
+b: eps=-1 rows u with E(u)>=0.2: [(11, 0.208), (37, 0.221), (63, 0.324), (100, 0.25), (163, 2.073), (589, 0.226), (752, 8.745), (915, 0.218), (1504, 0.773), (3923, 0.342), (4675, 2.616), (5427, 1.573), (9350, 0.231), (10102, 35.125), (14777, 0.649), (15529, 0.253)]
+   running sum of E over critical rows: {10: 0.38, 30: 0.846, 100: 1.744, 300: 4.088, 1000: 13.755, 3000: 15.28, 10000: 20.892, 20000: 57.475}
+b: |U_n| = 1 for n in [1, 2, 3, 5, 13] ; |V_n| = 1 for n in [1, 4]
+c: Z[tau] eps=+1 sources 38915, reached n=131072 in 13 s
+   n, survivors, S/F: [(16, 7634, 0.999), (32, 5423, 0.996), (64, 3838, 0.993), (128, 2623, 0.958), (256, 1825, 0.941), (512, 1273, 0.928), (1024, 967, 0.997), (2048, 685, 0.999), (4096, 478, 0.985), (8192, 327, 0.953), (16384, 227, 0.936), (32768, 161, 0.939), (65536, 117, 0.965), (131072, 95, 1.108)]
+c: Z[tau] eps=-1 sources 38915, reached n=131072 in 20 s
+   n, survivors, S/F: [(16, 7697, 1.007), (32, 5424, 0.996), (64, 3789, 0.98), (128, 2617, 0.955), (256, 1807, 0.932), (512, 1321, 0.963), (1024, 958, 0.988), (2048, 713, 1.039), (4096, 538, 1.109), (8192, 391, 1.14), (16384, 291, 1.2), (32768, 242, 1.411), (65536, 180, 1.484), (131072, 138, 1.609)]
+c: F_2[x] mask 5 sources 4096, reached n=65536 in 13 s
+   n, survivors, S/F: [(16, 849, 1.055), (32, 811, 1.415), (64, 811, 1.993), (128, 811, 2.813), (256, 811, 3.974), (512, 811, 5.618), (1024, 811, 7.943), (2048, 811, 11.232), (4096, 811, 15.883), (8192, 811, 22.461), (16384, 811, 31.764), (32768, 811, 44.921), (65536, 811, 63.528)]
+c: F_2[x] mask 7 sources 4096, reached n=65536 in 5 s
+   n, survivors, S/F: [(16, 793, 0.986), (32, 563, 0.982), (64, 530, 1.302), (128, 523, 1.814), (256, 523, 2.563), (512, 523, 3.623), (1024, 523, 5.122), (2048, 523, 7.243), (4096, 523, 10.243), (8192, 523, 14.485), (16384, 523, 20.484), (32768, 523, 28.969), (65536, 523, 40.968)]

@@ -1,0 +1,14 @@
+a: 3x+1, 3x-1                         drift -0.20752 bits/step; deficit 0.050044 bits/step; theta_0 -1.0
+a: 5x+1                               drift  0.16096 bits/step; deficit 0.013911 bits/step; theta_0 0.349081
+a: 7x+1                               drift  0.40368 bits/step; deficit 0.06051 bits/step; theta_0 0.626499
+a: tower k=1, real place              drift  0.13578 bits/step; deficit 0.033154 bits/step; theta_0 1.0
+a: tower k=1, conjugate place         drift  -1.1358 bits/step; deficit n/a bits/step; theta_0 none (one-sided)
+a: tower k=2, real place              drift   0.3152 bits/step; deficit 0.23772 bits/step; theta_0 3.68772
+a: Z[tau], mu or -mu (norm)           drift      0.0 bits/step; deficit 0.0 bits/step; theta_0 0
+a: F_2[x], deg M = 1 (size 2^deg)     drift     -0.5 bits/step; deficit n/a bits/step; theta_0 none (one-sided)
+a: F_2[x], deg M = 2                  drift      0.0 bits/step; deficit 0.0 bits/step; theta_0 0
+a: F_2[x], deg M = 3                  drift      0.5 bits/step; deficit 0.081704 bits/step; theta_0 0.694242
+a: F_3[x], deg M = 1 (size 3^deg)     drift -0.52832 bits/step; deficit n/a bits/step; theta_0 none (one-sided)
+a: F_3[x], deg M = 2                  drift  0.52832 bits/step; deficit 0.084963 bits/step; theta_0 0.63093
+b: eps=+1 off-critical rows: sum for n<=22: 3.067 ; for 22<n<=600: 1.996 ; rows above 0.02 beyond n=22: [(23, 12, 0.024), (29, 14, 0.046), (37, 18, 0.022), (55, 27, 0.02)]
+b: eps=-1 off-critical rows: sum for n<=22: 3.260 ; for 22<n<=600: 1.990 ; rows above 0.02 beyond n=22: [(23, 12, 0.024), (29, 14, 0.046), (37, 18, 0.022)]
