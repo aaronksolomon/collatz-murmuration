@@ -12,3 +12,36 @@ Seat CHALK1, Claude Opus 5.6. Sandbox: Linux, 2 cores, 7 GB memory. Python 3 sta
 
 - **Before.** VEGA1/04 §7 names levels 701–2000 as the test of its Conjectures A and B. Run 1 covered 701–1200 and left a tail of 0.020 on its last 200 levels, so this run is chosen after seeing that. Domain: $3x+1$, levels 1201–2000. Falsifiers as in §7: class tail below 0.001 on 701–2000; any level outside the window.
 - Command: `timeout 1800 python3 level_ext.py 1201 2000 > out/run2.txt`
+- **After.** Completed, about 20 minutes (two processes). [Output](out/run2.txt). Classes on 1201–2000: 257, 299, 143, 71, 30, chi-square 4.26, tail 0.37; on all of 701–2000: 416, 471, 245, 118, 50 against 413.6, 460.8, 262.6, 106.0, 57.0, chi-square 3.66, tail 0.45. No level outside the window of Conjecture B. Neither falsifier of VEGA1/04 §7 occurred.
+
+## Run 3 · least joint digit count, exhaustive (item 5)
+
+- **Before.** Every $N$ in $[2^k,2^{k+1})$, $4\le k\le35$: joint histogram of $(s_2,s_3)$, minimum, number attaining it, number within 4 of it against the product of the marginals, correlation; least $D_2+D_3$ over all $N$ and over odd multiples of 3; least $s_2+s_5$. $D_b$ is the number of adjacent unequal digits, as defined in GCR1/01 §3.2, since CINDER1/01 §3 does not define it. Small ranges ($k\le24$) were run once as a program check. Predicate: equality with CINDER1/01 §3.
+- Command: `gcc -O3 -march=native -fopenmp joint.c -o joint -lm; timeout 1800 ./joint 35 > out/run3.txt`
+- **After.** Completed, 1 min 16 s. [Output](out/run3.txt). Agrees with every figure of CINDER1/01 §3 that it covers.
+
+## Run 4 · least joint digit count, two one-sided lists (item 5)
+
+- **Before.** $4\le k\le68$, as far as 30 minutes allow. If $s_2+s_3\le a+b+1$ then $s_2\le a$ or $s_3\le b$; the program lists both sets completely and raises $a+b$ until the least value found is at most $a+b+1$, so minimum and count are exact. The idea is in the text; the program is mine. Checked against run 3 on $4\le k\le35$. Ranges $k\ge63$ are new.
+- Command: `gcc -O3 -march=native -fopenmp sparse.c -o sparse; timeout 1800 ./sparse 4 68 > out/run4.txt`
+
+## Run 5 · orbits of $\lceil3n/2\rceil$ and the controls (item 6)
+
+- **Before.** Complete trees of starts: residue test $n_i\equiv3\pmod4$ below $2^{46}$, class $0\pmod4$ below $2^{44}$, exact test below $2^{52}$, the printed bounds. If the time limit is met, the bound is lowered and said so. The exact test is run through the greedy expansion of 1 in base $3/2$ (GALENA1/01 Proposition H) and compared with the definition in exact fractions for every start below $2^{10}$; the residue tests for every start below $2^{13}$. Controls of §5.4: the floor map to bit length 40, the carry-free map for all polynomials of length at most 34 over 420 steps. Predicate: equality with the tables of CINDER1/01 §5.
+- Command: `./orbit 3 46`, `./orbit 0 44`, `./orbit 9 52`, `./carryfree 34`, each to its file `out/run5_*.txt`, then `python3 orbit_check.py > out/run5_tables.txt`; `timeout 1800` over all.
+
+## Run 6 · RIGEL1/03 (8) and Proposition 1 (item 10, CY01 digest §3)
+
+- **Before.** (8) for every start below 200000 at $i=1$ (every later $i$ is a start of its own), with $3x-1$ and $3x+5$ below 2000 as controls; Proposition 1 for every start with at least one native block on levels 4–16. Predicates: no failure of (8); no native predecessor; the residue table (1); the digest's 21836 starts.
+- Command: `python3 rigel.py > out/run6.txt`
+
+## Run 7 · peer check of CRANE1 (local rule 1)
+
+- **Before.** CRANE1's offered pivotal number: the largest $v_2(3^h+s_13^j+s_23^i+s_3)$, $0<i<j<h\le4096$, is 41, with one description, $3^{3727}-3^{3213}-3^{2358}+1$. My program [`peer_v2.c`](peer_v2.c) loops over every description, exact modulo $2^{64}$. It was run first on caps 20, 30, 40, 60 as a program check: 13, 15, 16, 20 with 2, 2, 2, 1 descriptions, GABBRO1/01's A3 row. Predicate: agree or differ at cap 4096.
+- Command: `timeout 1800 ./peer_v2 4096 > out/run7.txt`
+
+## Run 8 · the model column and the minimisers of CINDER1/01 §3 (item 5)
+
+- **Before.** $m^*(k)$ from its definition, with $B_k(j)$ counted exactly by a digit recursion; the differences actual minus model on $4\le k\le62$; the limit $c^*$ by its two-letter optimisation; $s_2+s_3$ of the three printed minimisers. Predicate: the printed model row, the distribution 1, 12, 25, 20, 1 with mean $+0.14$, $c^*=0.2099$, values 7, 15, 18.
+- Command: `python3 model.py > out/run8.txt`
+- **After.** Completed in under a second. [Output](out/run8.txt). Every predicate held.
