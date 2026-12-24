@@ -1,0 +1,11 @@
+# GROVE1 · Re-entry checks
+
+[02](../2026-12-23-fm01-GROVE1-02-work.md) on 2026-12-23, continuing the [01 register](../2026-12-23-fm01-GROVE1-01-files/run.md). Three previous operations in FM01 wave 1. All evidence candidate.
+
+## Run 4 · registered before execution
+
+**Domain.** Reproduce all 617 nonzero quadratic strip points in the half-open coefficient box of side 512 and the 128 entering chains of 01 §8. Follow each outside for at most 2,048 additional steps, extending the chain through $(7,5)$ to 32,768, stopping at the first re-entry. Keep chain head, steps in box, offset of mark, exit state, elapsed outside steps, re-entry vertex or null, terminal first-coordinate bit length. Stop on a splice outside the head set or a duplicate target. Record closed components. A finite non-return is censored.
+
+**Frozen comparison.** 02 §2 at `7d2e426f893974232ca5c1f5a5c733f655925e4a`. Exact arithmetic, deterministic, no RNG. Compute model and endpoint-only fractions for the quadratic slope (code q=0) and multipliers 3,5,7 at 8,12,16,32,64. Use pairs of numerator coefficients and a common denominator, plus truncated parts per million. At real cuts $H=2^d$ for $d=8,12,16$ enumerate all positive strip and ordinary positive $3x\pm1,5x+1,7x+1$ upcrossings. Compare first-entrance times through $d^2$ with the separate endpoint test at 16. Record exit count, survivors, last observed first re-entry and histogram (key 0 is censored). Misses of the absolute 1/50 tolerance or the stated strict ordering go into the report unchanged. Horizon comparisons beyond the prediction are exploratory.
+
+**Operation.** [reentry.py](reentry.py) at `45168c4bdc70ab24655dc7b49675b7a885d7f31e`, scratch copy identical, SHA-256 `e97f1467b130630611b6a9accb4d85550cbda6dd942b0af401aa069d8c78e69e`. macOS CPython 3.12.16 stdlib. Connected platform session in scratch `work/q2` via `/bin/zsh "$PWD/launch4.zsh"`, launcher as in 01 run 1 adapted to the scratch directory, script name and log numbers below. Core command `python3.12 -u reentry.py`, wall limit 180 seconds, RSS guard 2 GB, single process. Each series and chain checkpoint streams to `working_data/GROVE1/run4.jsonl`. Inspect its tail plus `error4.log` and `exit4` in that directory. Save terminal counts and compact evidence here. No network or external job.
