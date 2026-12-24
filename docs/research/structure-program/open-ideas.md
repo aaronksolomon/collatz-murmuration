@@ -127,3 +127,8 @@ So the bits of $3^k$ from bottom to top run from the 2-adic place to the real pl
 **What CY01 and LD01 agree on.** Both end by pointing at the leading end of the numeral: the one theorem that survives growing support orders leading places (Stewart), and the one place where $3x+1$ differs from $3x+c$ is whether the expansion of $x/c$ ends. The trailing end is 2-adic and well understood; the leading end is where the real place and the 3-adic place meet. A round on "the top of the numeral" is a candidate for the next new direction.
 
 **Multiplication makes structured members.** $(3^d-1)^3$ is a four-term sum because binomial coefficients of a cube are powers of 3. More generally a product of short sums is a short sum only by accident of coefficients; such accidents are the exceptions to counting. This is the ladder's analogue of the clock.
+
+## 2026-12-23, 23:45. Corrections to the entry of 2026-12-18 (from CRANE1/01 §§9–10)
+
+- The expected total for $7x-1$ with primitive necklaces, as that entry and ledger C5 define it, is **1.345**; the printed 1.37 used $\binom nu/n$. The listed rows are unaffected.
+- The list of coincidences omitted the row $(1,1)$ of $3x-1$, $\lvert D\rvert=3-2$, which carries the fixed point 1 and is in the table.

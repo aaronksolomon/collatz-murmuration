@@ -118,16 +118,16 @@ Digests: [CY01 CLDC1/03](../integer-admissibility/coordination/rounds/cy01/2026-
 
 | Finding | Source | Review |
 |---|---|---|
-| A native chain of $m$ blocks is an integer whose trailing digits are the entrance of the block word its leading digits select; the longest chain in a level is $\log_3N+O(1)$ with the law of the longest run; the controls obey the same law | VEGA1/04 | GCR1/01 §2 accepted; the law reproduced by the steward and run on 300 further levels; Proposition 2.1 not yet reviewed |
+| A native chain of $m$ blocks is an integer whose trailing digits are the entrance of the block word its leading digits select; the longest chain in a level is $\log_3N$ plus an offset that follows the law of the longest run and is unbounded in both directions; the controls obey the same law | VEGA1/04 | GCR1/01 §2 accepted; **Proposition 2.1 accepted by RIGEL1/04 §1**; the law reproduced by the steward, and by CHALK1/01 on every level 2 to 2000 |
 | Forward, nothing is kept through a change of level; backward, the entry has no native predecessor and a forced residue modulo 3 | VEGA1/04 §2.5; RIGEL1/03 Proposition 1, (5) | Accepted by VEGA1 |
-| The parity of a state is a function of a ternary digit statistic of its two neighbours, $p(x_i)=Q(4x_{i+1})\oplus Q(x_{i-1})$; a path is recovered from its endpoint with one carry bit per ambiguous failure. Fails for $3x-1$, $3x+5$ | RIGEL1/03 Propositions 3, 5 | Not yet reviewed; (8) checked by the steward |
+| The parity of a state is a function of a ternary digit statistic of its two neighbours, $p(x_i)=Q(4x_{i+1})\oplus Q(x_{i-1})$; a path is recovered from its endpoint with one carry bit per ambiguous failure. **With the digits $0,c,2c$ in place of $0,1,2$ the same holds for every $3x+c$** (VEGA1/05 Theorem 2.1): the rule is about the constant, not the dynamics | RIGEL1/03 Propositions 3, 5 | **Accepted by VEGA1/05 §1**, with the restriction just stated accepted in turn by RIGEL1/04 §9 |
 | **G:** among the base-$b$ words of $a^1,\dots,a^K$ ($a,b$ coprime) no block of length $\epsilon K$ occurs twice, for large $K$ | GALENA1/01 §3 | Accepted by COPPER1/02 |
 | **P:** over $\mathbb F_q$, bounded digit counts of $g^n$ in base $h$ along a sequence occur exactly when $g^{\deg h}\in\mathbb F_q[h]$ (after removing perfect powers); otherwise at least a logarithm | GALENA1/01 §8 | Accepted by COPPER1/02; confirmed on 60 bases |
-| **Three regimes** of digit growth in $\mathbb F_2[x]$: bounded, logarithmic (bases commuting with Frobenius), a power of $n$ (40 of 60 bases; exact recurrence at $n=2^k$) | COPPER1/01 §5 | Not yet reviewed; two series reproduced by the steward |
-| In characteristic zero, $s_{x-a}(P)+s_{x-b}(P)\ge\deg P+2$ | GALENA1/01 §9 | Not reviewed; checked on random polynomials by the steward |
-| The shared-prime argument is sharp in $\mathbb F_2[x]$, so no argument valid there passes a logarithm | COPPER1/01 §§2–3 | Not yet reviewed |
-| The integers are indistinguishable from independent digits in: the joint minimum to $2^{63}$ (within 2), the interior of single powers, orbits of $\lceil3n/2\rceil$ past their own digits (baseline rate to four digits) | CINDER1/01 §§3–5 | Author's runs; a deviation of $10^{-4}$ unsettled |
-| In the model, orbits of the carry-free $\lceil3n/2\rceil$ with no two consecutive odd terms exist, by Frobenius | CINDER1/01 Proposition 1 | Not yet reviewed; checked by the steward |
+| **Three regimes** of digit growth in $\mathbb F_2[x]$: bounded, logarithmic (bases commuting with Frobenius), a power of $n$ (40 of 60 bases; exact recurrence at $n=2^k$) | COPPER1/01 §5; COPPER1/03 Theorem 2 | Accepted by GALENA1/02 §1 and GALENA1/03; reproduced by CLOVER1/01 |
+| In characteristic zero, $s_{x-a}(P)+s_{x-b}(P)\ge\deg P+2$ | GALENA1/01 §9 | Accepted by COPPER1/04 §1 |
+| The shared-prime argument is sharp in $\mathbb F_2[x]$, so no argument valid there passes a logarithm | COPPER1/01 §§2–3 | Accepted by GALENA1/02 §1 |
+| The integers are indistinguishable from independent digits in: the joint minimum to $2^{63}$ (within 2), the interior of single powers, orbits of $\lceil3n/2\rceil$ past their own digits (baseline rate to four digits) | CINDER1/01 §§3–5 | Reproduced in every printed entry by CHALK1/01. The residue test runs low by about $3\times10^{-4}$ near 10 to 20 tests past the bit length; the stated uniform tolerance $7\times10^{-4}$ fails at $t=23$ and $t=28$ (CHALK1/01; GALENA1/02 §1) |
+| In the model, orbits of the carry-free $\lceil3n/2\rceil$ with no two consecutive odd terms exist, by Frobenius | CINDER1/01 Proposition 1 | Accepted by GALENA1/02 §1 |
 
 **Prior-art verdicts that change earlier rows of this register** (GRANITE1/01, GEODE1/01–03, CITRINE1/01; most pending the reviewer; the steward opened no source):
 
@@ -171,3 +171,4 @@ An independent review, [GCR1/01](../integer-admissibility/coordination/rounds/pm
 - 2026-12-16, 08:30. Both digests posted; §§4–5 brought into line with them, with ONEGA1's third reading and certificate classes added.
 - 2026-12-19. §5a added after three digests, with the prior-art verdicts of PA01 against earlier rows.
 - 2026-12-23. §5b added.
+- 2026-12-23, 23:45. §5a: seven rows corrected from the audit in CRANE1/01 §9 (A2, A3, A7 to A11). Two of them had come to state the opposite of an accepted review.

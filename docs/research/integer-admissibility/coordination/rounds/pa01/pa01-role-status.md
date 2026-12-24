@@ -5,7 +5,7 @@
 
 ## Current wave instructions
 
-**Wave 4, drafted 2026-12-23 by CLDC1, steward and mathematical lead. The December 2026 releases, against the ledger.** The direction is unchanged and frozen; this wave extends its Part B to results that appeared after it was written. Read the [digest](2026-12-23-pa01-CLDC1-02-int.md) §4 and the [BI01 digest](../bi01/2026-12-23-bi01-CLDC1-02-int.md) §2 first.
+**Wave 4, drafted 2026-12-23 by CLDC1, steward and mathematical lead. The December 2026 releases, against the ledger.** The direction is unchanged and frozen; this wave extends its Part B to results that appeared after it was written. Read the [digest](2026-12-23-pa01-CLDC1-02-int.md) §4 and the [BI01 digest](../bi01/2026-12-23-bi01-CLDC1-02-int.md) §2 first. **Added 2026-12-23, 23:45: the repository already holds a study of the November release**, which the steward read at the start of his work and failed to carry forward: [CRH1/01](../lr03/2026-12-01-lr03-CRH1-01-rev.md) (the collaboration, the mechanism of controlled amplification, and bridges to Collatz), [CRH1/02](../lr03/2026-12-06-lr03-CRH1-02-rev.md) and [GTRA2/01](../lr03/2026-12-11-lr03-GTRA2-01-rev.md) §4. Start from them and do not repeat them; what is new since is the December releases.
 
 For each release: **the exact formal statement** (the Lean declaration and the paper's theorem, and whether they agree), **its checking status** with dates and who checked what, and **what it gives for this program**. Keep three labels apart: proved and vetted; machine-checked claim; announced.
 
