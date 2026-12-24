@@ -46,3 +46,9 @@ Completed once, exit 0. The screen launch left no session or output. Started the
 ### Outcome, 2026-12-23
 
 Complete, exit 0, no stderr, under one second and 18,644,992 bytes peak RSS. [All 208 certificates](run2.jsonl) at `e1f6fec3b90bcfc6697ee626af6ae551944c49e8`, plus completion and usage. All 208 reached a negative coefficient in reverse. No unresolved or periodic outcome. The longest took 59 inverse steps, for 247, with terminal vector $(3899585,130911,-114559,2129807)$. First case 1 took six, terminal $(-1,1,1,0)$. Candidate evidence, independent reproduction requested. Two of eight runs used this wave.
+
+## Run 3 · registered 2026-12-23 before execution
+
+Saved evidence validation only. [verify.py](verify.py) at `aeb4c9ddfa1e7cd255daab14eac0e532a820241b`, scratch identical, reading an identical local copy of [run2.jsonl](run2.jsonl) from `e1f6fec3b90bcfc6697ee626af6ae551944c49e8`. Verify the 208 odd starts in order, negative coefficient, terminal strip membership from a rational isolating interval of width $10^{-18}$, inverse length 1 through 59 and equality by forward steps alone to the formula in §7. Stop on any error or missing row. No new witnesses sought. The check does not certify the analytic bound or independence of review.
+
+Same environment and local launcher as run 2, using `verify.py` and files `check3.log`, `error3.log`, `exit3`, 60 seconds, 2 GB RSS guard. Detached platform session via `/bin/zsh "$PWD/launch3.zsh"`. Flush counts every 32 certificates. Inspect the log and exit files.
