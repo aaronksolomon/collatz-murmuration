@@ -1,0 +1,8 @@
+3^k             tilt: squaring +0.0130 quarters [0.0494, -0.0035, -0.0054, 0.0104] tripling +0.3461 | sd of tilt 1.0117 | mean place (unstandardised) squaring +0.0683
+5^k             tilt: squaring -0.0164 quarters [0.0309, -0.0583, -0.0087, -0.0314] tripling +0.3152 | sd of tilt 0.9922 | mean place (unstandardised) squaring +0.0052
+7^k             tilt: squaring -0.0078 quarters [-0.0152, 0.0159, -0.0211, -0.0109] tripling +0.3354 | sd of tilt 0.9998 | mean place (unstandardised) squaring -0.0205
+control seed 1  tilt: squaring +0.0082 quarters [0.0058, 0.0221, 0.0002, 0.0066] tripling +0.3307 | sd of tilt 0.9957 | mean place (unstandardised) squaring +0.0133
+control seed 2  tilt: squaring -0.0061 quarters [0.0051, -0.0227, -0.0306, 0.0226] tripling +0.3248 | sd of tilt 1.0081 | mean place (unstandardised) squaring -0.0025
+control seed 3  tilt: squaring +0.0090 quarters [0.0161, 0.0129, -0.0117, 0.0192] tripling +0.3395 | sd of tilt 1.0018 | mean place (unstandardised) squaring +0.0228
+control seed 4  tilt: squaring +0.0008 quarters [-0.0091, 0.0134, 0.0161, -0.0172] tripling +0.3334 | sd of tilt 1.0078 | mean place (unstandardised) squaring +0.0031
+control seed 5  tilt: squaring +0.0043 quarters [0.0355, -0.0124, 0.0107, -0.0145] tripling +0.3306 | sd of tilt 0.9840 | mean place (unstandardised) squaring +0.0008

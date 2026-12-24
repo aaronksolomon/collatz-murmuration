@@ -1,0 +1,12 @@
+== powers of 3 ==
+(a) low half: corr -0.0018   (b) top half: corr +0.0048   (c) mean place: corr +0.0683
+(d) agreement at places 2i, standardised by sqrt(n/4): mean +0.0195 sd 1.0079 least -3.667 greatest 3.971; mean agreement/n 0.50025
+(e) (e-n)/sqrt(n): mean -0.0293 sd 0.7009 least -2.996 [k=8960] greatest 2.562 [k=4001]
+    (kappa2-n/2)/sqrt(n): mean -0.0137 sd 1.0357 least -3.694 [k=5488] greatest 4.594 [k=2294]
+    corr(e, kappa2) residuals: +0.5523
+== pseudorandom control ==
+(a) low half: corr +0.0016   (b) top half: corr +0.0228   (c) mean place: corr +0.0073
+(d) agreement at places 2i, standardised by sqrt(n/4): mean +0.0437 sd 1.0019 least -3.988 greatest 4.179; mean agreement/n 0.50044
+(e) (e-n)/sqrt(n): mean -0.0460 sd 0.7059 least -2.858 [k=1879] greatest 2.298 [k=1607]
+    (kappa2-n/2)/sqrt(n): mean -0.0203 sd 1.0456 least -3.622 [k=1913] greatest 3.802 [k=9238]
+    corr(e, kappa2) residuals: +0.5629
