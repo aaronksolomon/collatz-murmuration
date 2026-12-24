@@ -89,3 +89,71 @@ Completed; wall 4.0 s for `longest`, under 10 s in all. No run longer than $3\lo
 Completed; wall 42.9 s. Rows $k\le30000$ byte-identical to run 6. **No run longer than $3\log_2k$ for $16\le k\le100000$.** Range maxima $i=15$: zeros 30, ones 28; $i=16$ (to $10^5$): zeros 30, ones 28. Largest ratio beyond 30000: 1.946 at $k=43809$ (30 zeros).
 
 Seven of twelve runs used.
+
+## Item 10 (CRANE1's share) · the family cycle table of 2026-12-18
+
+Definitions used, from [open ideas](../../../../../structure-program/open-ideas.md) 2026-12-18 §1 and ledger C5: shortcut map $T(x)=x/2$ or $(qx+r)/2$, $r=\pm1$; a word of length $n$ with $u$ odd steps is a cycle exactly when $D=2^n-q^u$ divides $\rho_W$ and $x=\rho_W/D>0$; cycles are counted once per primitive necklace; "expected" is (number of primitive necklaces of the row)$/\lvert D\rvert$. Program [`cyc.c`](cyc.c) enumerates every word, simulates every solution to confirm parity word and least period, and reports each cycle once by its least element; `cycles_expected.py` computes the expected column.
+
+**Disclosure.** Before this entry was written, `cyc` was compiled and smoke-tested once on $q=3$ to $n\le12$ and $q=5$ to $n\le8$ (under one second), without a prerecord. That output is superseded by run 8 and is not used.
+
+### Run 8 · the steward's domain (prerecorded)
+
+- Commands: `./cyc Q R NMAX` for $(q,N)=(3,24),(5,22),(7,21)$ and $r=\pm1$; `python3 cycles_expected.py`.
+- Checks: the eleven rows of the table, nine positive cycles $1+3+3+1+1+0$, the elements 17, 13 and 17, the expected values, and "$7x-1$: every row to $n=21$, $\lvert D\rvert$ at least 3, 1.37 in total".
+- Limits: 30 minutes, under 10 MB.
+
+### Run 9 · extension (prerecorded; mine)
+
+- Commands: `./cyc Q R NMAX` for $(q,N)=(3,30),(5,27),(7,25)$, $r=\pm1$, two processes at a time.
+- Check: C5 (no positive cycle on a row with $n>24$ for $q\in\{3,5,7\}$) on the new rows.
+- Limits: 30 minutes wall in total; whatever is unfinished at 30 minutes is stopped and reported with the last complete $n$.
+
+### Run 8 · outcome (2026-12-23)
+
+The first attempt failed to start (`/usr/bin/time` absent; no `cyc` process ran, no output). Rerun at once with shell timing: all six complete, wall under 0.4 s each. **Nine positive cycles:** $3x+1$ row $(2,1)$ least element 1; $3x-1$ rows $(1,1)$, $(3,2)$, $(11,7)$, least elements 1, 5, 17; $5x+1$ rows $(5,2)$ and $(7,3)$, least elements 1, and 13 and 17; $5x-1$ row $(2,1)$, 1; $7x+1$ row $(3,1)$, 1; $7x-1$ none. Expected column: all ten listed rows agree to two decimals. **$7x-1$ total: 1.345** with primitive necklaces (159 rows, least $\lvert D\rvert=3$); the printed 1.37 is obtained with $\binom nu/n$ in place of the necklace count (1.375).
+
+### Run 9 · outcome (2026-12-23)
+
+Completed; wall 29 s for all six. **No positive cycle beyond the nine of run 8**: $q=3$ to $n\le30$, $q=5$ to $n\le27$, $q=7$ to $n\le25$, both signs. Nine of twelve runs used.
+
+## Item 9 · document check
+
+No program run; one arithmetic check (continued fraction of $\log_23$ and its intermediate fractions with denominator below 2000, inline Python) for ledger C7.
+
+## Item 8, continued · GALENA1/02 §5, conjecture V (ledger C21)
+
+The seat table names GALENA1/01–02 for CRANE1; this is the measurement of GALENA1/02. Definition used: $B=\lfloor\log_pq^k\rfloor$, $\Delta_k=\min_{0\le s<t\le B}\lVert(p^{t-s}-1)q^k/p^t\rVert$, the least circular distance among $\{q^k/p^s\}$; V says $\Delta_k\ge1/(p^2k^{7/2})$. Program [`cutgap.py`](cutgap.py), exact integers over the common denominator $p^B$, adjacent gaps after sorting plus the circular boundary.
+
+### Run 10 · the published domain (prerecorded)
+
+- Commands: `python3 cutgap.py 3 2 2048`; `python3 cutgap.py 2 3 2048`; `python3 cutgap.py 4 2 32`.
+- Checks against GALENA1/02 §5: cut points 3,326,554 and 1,324,824 and 1,085; pairs 3,599,108,344, 570,319,951 and 23,405; violating exponents 0, 0, 31; earliest minimum $(2,0,3)$, $(66,30,36)$, $(2,0,1)$; minimum of $p^4k^7\Delta_k^2$ rounded down: 32.000000, 216.612786, 0.
+- Limits: 30 minutes, under 1 GB.
+
+### Run 11 · extension to $k=4096$ (prerecorded; mine)
+
+- Commands: `python3 cutgap.py 3 2 4096`; `python3 cutgap.py 2 3 4096`, the two in parallel.
+- Check: V at every $2\le k\le4096$.
+- Limits: 30 minutes; stop and report the last complete $k$ if exceeded.
+
+### Run 10 · outcome (2026-12-23)
+
+Completed; wall 2 s. Every checked figure agrees: $3^k$ in base 2, 3326554 points, 3599108344 pairs, 0 violating exponents, minimum 32.000000 at $(2,0,3)$; $2^k$ in base 3, 1324824, 570319951, 0, 216.612786 at $(66,30,36)$; $4^k$ in base 2, 1085, 23405, 31, 0 at $(2,0,1)$.
+
+### Run 11 · outcome (2026-12-23)
+
+Completed; wall 16 s. **V holds at every $2\le k\le4096$ in both orientations**; the minima of $p^4k^7\Delta_k^2$ are unchanged (32.000000 at $(2,0,3)$; 216.612786 at $(66,30,36)$). Points 13300924 and 5295960.
+
+## Local rule 1 · one pivotal number of each other seat
+
+### Run 12 · reruns of CLOVER1 and CHALK1, and a check of ledger C8's evidence (prerecorded; the last run of this wave)
+
+- CLOVER1 (function field): [`shdigits.c`](shdigits.c), written from the prior map's definition of base-$h$ digits; digits of $x^{n+1}$ from those of $x^n$ by an exact carry rule. Commands `./shdigits 0xb 16` and `./shdigits 0x18 16`. Compare: least $s_h(x^n)$ on $[2^k,2^{k+1})$, its count and first minimiser, against CLOVER1's published census output `run1a.out` (data file, not code) for $h=x^3+x+1$ and $x^4+x^3$; and COPPER-3 ($W_{k-2}+2$ at $7\cdot2^{k-2}$ only) and COPPER-4 ($\lfloor k^2/4\rfloor+1$) for $k\le16$.
+- CHALK1 (integers): [`chains.py`](chains.py), written from VEGA1/04 §2.1 and GCR1/01 §2.2. Commands `python3 chains.py brute 22` (direct iteration with distinct states against the piece list, levels 4–22, compared with the steward's list in pm01 CLDC1/02 §2.2) and `python3 chains.py interval 30 400`. Compare: CHALK1's reproduction of VEGA1/04 §2.3, levels 30–400: classes 109, 131, 72, 37, 22; min $-3$, max 3, mean $-0.744$; histogram 11, 98, 131, 72, 37, 19, 3.
+- Limits: 30 minutes wall for the whole run (the three parts in sequence, the C program first); under 2 GB.
+
+### Run 12 · outcome (2026-12-23)
+
+Completed; wall 4 s (C), under 2 s (brute), 69 s (levels 30–400). **CLOVER1:** least $s_h(x^n)$, its count and first minimiser for $k=0..15$ are line-for-line identical to CLOVER1's `run1a.out` for $h=x^3+x+1$ and $x^4+x^3$; at $k=16$ they are 292 (only at $114688=7\cdot2^{14}$) and 65 (at $2^{16}+2$, $2^{16}+3$). COPPER-3 and COPPER-4 hold for every $k\le16$ (and $6\le k$ for COPPER-3). **CHALK1:** levels 30–400 give 371 levels, min $-3$, max 3, mean $-0.7439$, classes 109, 131, 72, 37, 22, histogram 11, 98, 131, 72, 37, 19, 3: identical. **Ledger C8 evidence:** brute force with distinct states equals the piece list on levels 4–22, $w_\ell=1,3,2,3,4,4,7,6,6,8,7,8,10,11,10,10,12,14,12$, the steward's list exactly.
+
+**Twelve of twelve runs used.** No further run this wave.
