@@ -1,0 +1,63 @@
+M0 k= 1  N_k=       0  E_k=      0.75  ratio=  0.00
+M0 k= 2  N_k=       0  E_k=      1.31  ratio=  0.00
+M0 k= 3  N_k=       0  E_k=      0.70  ratio=  0.00
+M0 k= 4  N_k=       4  E_k=      1.88  ratio=  2.13
+M0 k= 5  N_k=       0  E_k=      0.68  ratio=  0.00
+M0 k= 6  N_k=       0  E_k=      1.03  ratio=  0.00
+M0 k= 7  N_k=       0  E_k=      0.66  ratio=  0.00
+M0 k= 8  N_k=      12  E_k=      4.80  ratio=  2.50
+M0 k= 9  N_k=       0  E_k=      0.65  ratio=  0.00
+M0 k=10  N_k=       0  E_k=      0.93  ratio=  0.00
+M0 k=11  N_k=       0  E_k=      0.64  ratio=  0.00
+M0 k=12  N_k=       4  E_k=      1.35  ratio=  2.97
+M0 k=13  N_k=       0  E_k=      0.63  ratio=  0.00
+M0 k=14  N_k=       0  E_k=      0.87  ratio=  0.00
+M0 k=15  N_k=       0  E_k=      0.62  ratio=  0.00
+M0 k=16  N_k=      92  E_k=     50.73  ratio=  1.81
+M0 k=17  N_k=       0  E_k=      0.61  ratio=  0.00
+M0 k=18  N_k=       0  E_k=      0.83  ratio=  0.00
+M5 k= 1  N_k=       0  E_k=      1.00  ratio=  0.00
+M5 k= 2  N_k=       0  E_k=      0.88  ratio=  0.00
+M5 k= 3  N_k=       0  E_k=      0.91  ratio=  0.00
+M5 k= 4  N_k=       0  E_k=      3.55  ratio=  0.00
+M5 k= 5  N_k=       0  E_k=      0.78  ratio=  0.00
+M5 k= 6  N_k=       0  E_k=      1.00  ratio=  0.00
+M5 k= 7  N_k=       0  E_k=      0.77  ratio=  0.00
+M5 k= 8  N_k=      72  E_k=     29.40  ratio=  2.45
+M5 k= 9  N_k=       0  E_k=      0.73  ratio=  0.00
+M6 k= 1  N_k=       0  E_k=      1.38  ratio=  0.00
+M6 k= 2  N_k=       2  E_k=      1.58  ratio=  1.27
+M6 k= 3  N_k=       0  E_k=      0.99  ratio=  0.00
+M6 k= 4  N_k=       2  E_k=      3.17  ratio=  0.63
+M6 k= 5  N_k=       0  E_k=      0.98  ratio=  0.00
+M6 k= 6  N_k=       2  E_k=      1.25  ratio=  1.60
+M6 k= 7  N_k=       0  E_k=      0.97  ratio=  0.00
+M6 k= 8  N_k=      10  E_k=     29.30  ratio=  0.34
+M6 k= 9  N_k=       0  E_k=      0.96  ratio=  0.00
+M7 k= 1  N_k=       0  E_k=      1.00  ratio=  0.00
+M7 k= 2  N_k=       0  E_k=      0.88  ratio=  0.00
+M7 k= 3  N_k=       0  E_k=      0.91  ratio=  0.00
+M7 k= 4  N_k=      16  E_k=     13.68  ratio=  1.17
+M7 k= 5  N_k=       0  E_k=      0.78  ratio=  0.00
+M7 k= 6  N_k=       6  E_k=      3.81  ratio=  1.57
+M7 k= 7  N_k=       0  E_k=      0.77  ratio=  0.00
+M7 k= 8  N_k=     432  E_k=    423.71  ratio=  1.02
+M7 k= 9  N_k=       0  E_k=      0.73  ratio=  0.00
+INT k= 1  N_k=       1  E_k=     2.000
+INT k= 2  N_k=       3  E_k=     2.533
+INT k= 3  N_k=       4  E_k=     3.795
+INT k= 4  N_k=       3  E_k=     1.611
+INT k= 5  N_k=       1  E_k=     2.746
+INT k= 6  N_k=       6  E_k=     1.845
+INT k= 7  N_k=       1  E_k=     1.526
+INT k= 8  N_k=       3  E_k=     5.165
+INT k= 9  N_k=       4  E_k=     1.435
+INT k=10  N_k=       3  E_k=     1.545
+INT k=11  N_k=      12  E_k=     3.302
+INT k=12  N_k=       6  E_k=     1.308
+INT k=13  N_k=       1  E_k=     1.669
+INT k=14  N_k=       3  E_k=     1.586
+INT k=15  N_k=       4  E_k=     1.271
+INT k=16  N_k=       3  E_k=     2.155
+INT k=17  N_k=       1  E_k=     1.287
+INT k=18  N_k=       6  E_k=     1.279

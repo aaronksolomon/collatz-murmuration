@@ -51,3 +51,21 @@ Limits as before. Expected cost: a few minutes.
 
 - (a) $w_j(1+y+y^2)=3,5,7,13,27,51,103,203,407,811$ ($j\le10$); $w_j(1+y)=2^{j-1}+1$ ($j\le10$). (b) $s_{x^2+x}(x^{2^k})=2,3,5,8,12,17,23,30,38,47,57$ over $\mathbb Z/4$, $k\le11$, equal to $2+k(k-1)/2$. (c) $T_1$: 16,383 periodic, 1 cycle; $T_2$: 16,383 periodic, 2 cycles. (d) 2,560 escaping, 62,975 periodic nonzero starts, 0 undecided, 4,303 distinct cycles, by degree 3, 5, 11, 35, 135, 431, 1359, 4303. Total under 5 s. All agree with CYGNUS1/01.
 - Runs used so far: 5 of 12.
+
+## Run 6 — recorded 2026-12-23, before it started (a test of CAIRN-2)
+
+**Domain.** Map M7: $h=x^2+x+1$; $g=x^3$ on $r=1$, $g=x^3+x$ on $r=x$, $g=x^2$ on $r=x+1$; drift 0. Every $\gamma_r$ has valuation 1, so CAIRN-2 predicts $2^{\lceil\log_2(m+1)\rceil}\mid k$; but $\gamma_1\gamma_x\equiv1\pmod{t^4}$, chosen to break it. Census as run 3 part b (degree $\le20$, same limits), then the CAIRN-2 test and the Theorem 2 test on every cycle with $m\le20$, as in run 4 part a. Expected cost: under two minutes.
+
+### Outcome of run 6
+
+M7: 25,473 cycles found, 3,486 with least degree at most 20; counts by least degree $n=12..20$: 14, 31, 60, 77, 84, 218, 426, 795, 1751. Theorem 2: 0 failures in 3,486. **CAIRN-2: 2,980 of 3,486 cycles violate it** (for example a cycle with $m=4$, $k=4$, counts $u_0,u_1,u_x,u_{x+1}=1,0,2,1$). At $m=16..20$ the typical length has $v_2(k)=3$, not 5. Wall time 2 min 55 s. Runs used: 6 of 12.
+
+## Run 7 — recorded 2026-12-23, before it started (rational cycles by word)
+
+**Question.** Is the abundance of cycles explained by Theorem 2's cheap top cancellation plus "random" divisibility of the low part?
+
+**Domain.** For every residue word $W$ of length $k$, the $k$-step map is $A\mapsto(G_WA+C_W)/h^k$ with $G_W=\prod g_{r_i}$, $C_W$ from the composition $(G,C)\mapsto(g_rG,\ g_rC+c_rh^j)$. The word's $h$-adic periodic point is $C_W/D_W$, $D_W=h^k+G_W$ (characteristic 2); it is a polynomial exactly when $D_W\mid C_W$. Count $N_k=\#\{W:D_W\mid C_W,\ C_W\ne0\}$ and compare with $E_k=\sum_W2^{-\deg D_W}$, for M0 with $k\le18$, and M5, M6 and M7 with $k\le9$. Control: the integer map, $D_W=2^k-3^u$, $C_W$ the usual sum, $N_k$ the number of parity words whose rational cycle is an integer (any sign), against $E_k=\sum_W1/|2^k-3^u|$. Python, exact integers ([words.py](words.py)). Expected cost: a few minutes.
+
+### Outcome of run 7
+
+Output in [words.out](words.out); 6 s wall time. Summary in the work file §12.3. Runs used: 7 of 12.

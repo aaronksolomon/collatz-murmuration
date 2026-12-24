@@ -11,7 +11,10 @@ MAPS = {  # h, {r: g_r}; g_0 = 1
     "M4": (0b1011, {r: (0b10000 if r <= 2 else 0b1000) for r in range(1, 8)}),
     "M5": (0b111, {1: 0b1000, 2: 0b1000, 3: 0b100}),
     "M6": (0b111, {1: 0b1000, 2: 0b100, 3: 0b100}),
+    "M7": (0b111, {1: 0b1000, 2: 0b1010, 3: 0b100}),
 }
+import sys as _s
+if len(_s.argv) > 1: MAPS = {k: MAPS[k] for k in _s.argv[1:]}
 def rev(p):  # t^deg p(1/t)
     return int(bin(p)[2:][::-1], 2)
 def mul(a, b, n):  # product mod t^n

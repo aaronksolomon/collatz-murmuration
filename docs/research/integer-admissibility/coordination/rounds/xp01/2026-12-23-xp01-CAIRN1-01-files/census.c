@@ -113,9 +113,10 @@ static int stepT(P *a, int *res) {
 static void setmap(const char *m) {
     memset(G, 0, sizeof G);
     if (!strcmp(m, "M0")) { H = 2; D = 1; G[1] = 7; }
-    else if (!strcmp(m, "M5") || !strcmp(m, "M6")) {
+    else if (!strcmp(m, "M5") || !strcmp(m, "M6") || !strcmp(m, "M7")) {
         H = 7; D = 2;
         if (!strcmp(m, "M5")) { G[1] = 8; G[2] = 8; G[3] = 4; }
+        else if (!strcmp(m, "M7")) { G[1] = 8; G[2] = 10; G[3] = 4; }
         else { G[1] = 8; G[2] = 4; G[3] = 4; }
     } else {
         H = 11; D = 3;
