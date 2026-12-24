@@ -1,0 +1,35 @@
+a: quadratic strip states in [0,512)^2: 617
+a: cycles (length, odd first coords): [(3, [1]), (8, [3, 5, 9]), (18, [11, 13, 19, 21, 33, 49, 57])]
+a: heads: 128  states on chains: 588  longest incl exit: 66
+a: (7,5) lies on chain with head (504, 356) after 20 steps
+a: (7,5) exits after 13 steps to (576, 408)
+a: next: (408, 288) in box: True  head: True
+a: second exit after 12 steps to (527, 373)
+a: after second exit, re-entry within 2048: False  bit length of first coord: 291
+a: exits returning within 2048: 77  distinct return heads: 77  latest step: 37 ((739, 523), (457, 323))
+a: heads on closed join components: 0
+b: w(4+4pi) = -0.7568284600108842  ring-strip predecessor: (1, 3, 1, -1)  even source in strip: False
+b: strip states in [0,16)^4: 3588
+b: cycles: [(5, (1, 1, 1, 1))]
+b: heads: 1419  longest incl exit: 29  heads with no native strip predecessor: 189  vertices on those chains: 676
+c: scalar starts tested: 208, unresolved: 0  max inverse steps: 59 at a = 247 ending (3899585, 130911, -114559, 2129807) ; a=1: (6, (-1, 1, 1, 0))
+c: forward orbit of 1 after 3000 steps has a0 bit length 964
+   cycle (3, 1) min point (1, 1)
+   cycle (8, 3) min point (3, 2)
+   cycle (18, 7) min point (11, 8)
+d: quadratic tower: (31042, {(3, 1): 1, (8, 3): 1, (18, 7): 1})
+   cycle (5, 1) min point (1, 1, 1, 1)
+d: fourth-root tower: (31042, {(5, 1): 1})
+d: 7x+1 cycles to 18: [(3, 1, 1)]
+d: 5x+1 cycles to 18: [(5, 2, 1), (7, 3, 13), (7, 3, 17)]  3x-1: [(1, 1, 1), (3, 2, 5), (11, 7, 17)]  3x+1: [(2, 1, 1)]
+e: B=30 depth 3 (3, 1) ([15, 150, 1500], [10, 100, 1000])
+e: B=30 depth 3 (3, -1) ([15, 150, 1500], [10, 100, 1000])
+e: B=30 depth 3 (5, 1) ([7, 45, 277], [6, 37, 221])
+e: B=30 depth 3 (5, -1) ([8, 45, 269], [6, 36, 216])
+e: B=30 depth 3 (7, 1) ([10, 50, 220], [5, 22, 95])
+e: B=30 depth 3 (7, -1) ([0, 0, 0], [0, 0, 0])
+e: sec 9 (3, 1, 5) accessible counts [2, 4, 7, 12, 20, 32, 53, 89, 148, 247, 410, 681]  within [1/2,2](B/q)^d: True
+e: sec 9 (3, -1, 5) accessible counts [2, 3, 4, 6, 10, 17, 30, 51, 86, 149, 252, 426]  within [1/2,2](B/q)^d: True
+e: sec 9 (5, 1, 19) accessible counts [4, 16, 61, 232, 883, 3356]  within [1/2,2](B/q)^d: True
+e: sec 9 (5, -1, 19) accessible counts [4, 15, 57, 216, 818, 3106]  within [1/2,2](B/q)^d: True
+e: sec 9 (7, 1, 20) accessible counts [3, 9, 26, 74, 212, 605, 1736]  within [1/2,2](B/q)^d: True

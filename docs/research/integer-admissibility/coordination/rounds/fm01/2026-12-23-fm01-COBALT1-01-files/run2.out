@@ -1,0 +1,35 @@
+a: quadratic H=2^8 exits 33 survive16 10 endpoint-above 29
+a: quadratic H=2^12 exits 513 survive16 206 endpoint-above 429
+a: quadratic H=2^16 exits 8193 survive16 3345 endpoint-above 6901
+a: 3x+1 H=2^16 exits 10923 survive16 540
+a: 3x-1 H=2^16 exits 10922 survive16 527
+a: 5x+1 H=2^16 exits 19661 survive16 6682
+a: 7x+1 H=2^16 exits 23406 survive16 11851
+b: F_16 quadratic = 0.409162281127046761999720820978510449499036457420283901661897  claimed closed form = 0.409162281127046761999720820978510449499036457420283901658630
+c: q=5 d=8 exits 77 survive d^2 21 quarter-pass True
+c: q=5 d=9 exits 154 survive d^2 36 quarter-pass False
+c: q=5 d=10 exits 307 survive d^2 77 quarter-pass True
+c: q=5 d=11 exits 614 survive d^2 162 quarter-pass True
+c: q=5 d=12 exits 1229 survive d^2 323 quarter-pass True
+c: q=5 d=13 exits 2458 survive d^2 643 quarter-pass True
+c: q=5 d=14 exits 4915 survive d^2 1269 quarter-pass True
+c: q=5 d=15 exits 9830 survive d^2 2535 quarter-pass True
+c: q=5 d=16 exits 19661 survive d^2 5096 quarter-pass True
+c: q=5 d=17 exits 39322 survive d^2 10186 quarter-pass True
+c: q=5 d=18 exits 78643 survive d^2 20385 quarter-pass True
+c: q=5 d=19 exits 157286 survive d^2 40807 quarter-pass True
+c: q=5 d=20 exits 314573 survive d^2 81362 quarter-pass True
+c: q=7 d=8 exits 91 survive d^2 46 quarter-pass True
+c: q=7 d=9 exits 183 survive d^2 84 quarter-pass True
+c: q=7 d=10 exits 366 survive d^2 173 quarter-pass True
+c: q=7 d=11 exits 731 survive d^2 354 quarter-pass True
+c: q=7 d=12 exits 1463 survive d^2 706 quarter-pass True
+c: q=7 d=13 exits 2926 survive d^2 1422 quarter-pass True
+c: q=7 d=14 exits 5851 survive d^2 2836 quarter-pass True
+c: q=7 d=15 exits 11703 survive d^2 5648 quarter-pass True
+c: q=7 d=16 exits 23406 survive d^2 11344 quarter-pass True
+c: q=7 d=17 exits 46811 survive d^2 22682 quarter-pass True
+c: q=7 d=18 exits 93623 survive d^2 45330 quarter-pass True
+c: q=7 d=19 exits 187246 survive d^2 90740 quarter-pass True
+c: q=7 d=20 exits 374491 survive d^2 181540 quarter-pass True
+d: lower 0.257760822144152 upper 0.25918114703487627  claimed [0.257760, 0.259182]
