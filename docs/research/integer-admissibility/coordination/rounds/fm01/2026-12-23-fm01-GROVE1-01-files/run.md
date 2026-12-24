@@ -28,3 +28,12 @@ print('{"kind":"usage","seconds":%d,"rss_bytes":%d}' % (time.monotonic()-start, 
 PY
 echo $? > working_data/GROVE1/exit1
 ```
+
+### Outcome, 2026-12-23
+
+Completed once, exit 0. The screen launch left no session or output. Started the registered launcher via the platform session (43248) after checking absence of the log. One start event, 101 lines including completion, no stderr. Elapsed 1 second truncated, peak RSS 22,200,320 bytes. [Full JSONL](run1.jsonl) committed at `a528cff21f6c3572e908da4bbef082749b8bbd4f`. Local stderr and exit sentinel retained in scratch. Counters and compact interpretation below.
+
+- Six signed comparisons at three caps. Held-out plus-seven 220, inside by one at the upper end. Controls plus-three and minus-three both 1,500 and plus-five 277. Minus-seven root inaccessible. The middle cap has exactly regular active levels on accessible roots. At the shorter cap the sign affects the finite counts.
+- Five gain scans complete through weight 32. Primitive representatives 31,042 per system through length 18. Positive gap counts 4,079, 6,623, 246 for plus-seven, rank two and rank four. Integral counts 1, 3, 1, all native. The hit tuple lists weight, absolute index, coordinates and word.
+- Rank two had 617 strip vertices and no missing native predecessor. Rank four had 3,588 strip vertices, 189 missing predecessors, 676 vertices on the resulting certified paths. Every recorded strip edge passed inversion, including exits. No claimed infinity follows from a finite exit by itself. Equality and interval arguments in the work file supply the proofs.
+- The signed inverse and cycle counts are candidate data. The strip lemma and density theorem do not depend on this run. No follow-up under this registration.
