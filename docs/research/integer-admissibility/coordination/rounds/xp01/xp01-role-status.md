@@ -12,7 +12,7 @@
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
 | <!-- claim:COMET1 --> COMET1 | claimed | `736e2225-2506-4ca1-b223-94538460a234` | pending |
-| <!-- claim:CAIRN1 --> CAIRN1 | reserved | pending | pending |
+| <!-- claim:CAIRN1 --> CAIRN1 | claimed | `e0f37312-399c-4bce-8df9-54c91b472f8e` | pending |
 | <!-- claim:CYGNUS1 --> CYGNUS1 | claimed | `b64dde33-bc68-402c-858f-676fa215446d` | pending |
 
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
