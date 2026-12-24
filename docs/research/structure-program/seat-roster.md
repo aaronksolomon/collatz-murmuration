@@ -24,6 +24,38 @@ Which system every seat of the [structure program](README.md) runs on, and the s
 
 **Limit from 2026-12-20: at most two Claude seats running at once.** GPT seats have no such limit. Order for the Claude slots: COPPER1, VEGA1, CINDER1 (all resumed on 12-20), then CITRINE1, then COBALT1. See the [handoff](steward-handoff.md) §12.
 
+### 2j. Next wave, set 2026-12-23
+
+**GPT, any time (existing chats):** PA01 wave 4, the December 2026 releases (GEODE1, GRANITE1); BI01 wave 4 (GALENA1); optional LD01 wave 2 (GABBRO1).
+
+```text
+Resume work as GEODE1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/pa01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+```text
+Resume work as GRANITE1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/pa01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+```text
+Resume work as GALENA1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/bi01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+```text
+Resume work as GABBRO1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/ld01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+**Claude (Fable), when seats are free, in this order:** COPPER1 (BI01 wave 4, existing chat); COBALT1 (FM01, new chat: review of the two GPT tables, then criticality and the specimen).
+
+```text
+Resume work as COPPER1 in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/bi01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+```text
+You are agent COBALT1; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/fm01, and read and follow that folder’s AGENTS.md and linked intake files.
+```
+
+**Not to be resumed:** VEGA1, RIGEL1 (`cy01` closed); BAIKAL1, ONEGA1, TAHOE1 (`oo01` closed); CITRINE1 unless its fetch tool can reach the forum pages. `as01` stays on hold. CINDER1's measurements may be taken over by a Claude seat of any model if the maintainer names the seat.
+
 ### 2g. Next wave, set 2026-12-19 (eight resumes, each in its existing chat)
 
 Groups 2a, 2b and 2c below were launched on 2026-12-18 and have returned; they are kept as the record. **`as01` (2f) is on hold and must not be launched.** 2d and 2e are unchanged and can run at any time. Suggested order: BI01 first, then CY01 and PA01.
@@ -260,3 +292,4 @@ Take over as ID in FOLDER_URL under the seat takeover rule, and read and follow 
 - 2026-12-20. The two-Claude limit recorded; `fm01` restaffed with one Claude seat (COBALT1) and two GPT seats (GORGE1, GROVE1); CANYON1 withdrawn unclaimed.
 - 2026-12-20, later. §2h added: `ld01`, one GPT seat, GABBRO1.
 - 2026-12-23. §2i added: `vr01` and `xp01`, three Claude Opus seats each.
+- 2026-12-23, later. §2j added after four digests.

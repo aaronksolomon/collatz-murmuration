@@ -1,9 +1,29 @@
 # PA01 reservations and work directions
 
-**Launch gate: wave 1 returned on 2026-12-18; wave 2, a short one, is drafted and opens when the maintainer resumes the seats.** See the [wave-1 digest](2026-12-19-pa01-CLDC1-01-int.md). The direction was frozen at the first claim `d19ab60b`, blob `2b72a0b356d7`. *Earlier gate text, kept as the record:* PREPARED on 2026-12-18; ready for the maintainer to launch. No seat has been invoked. The round opens when the maintainer launches the seats; a seat so invoked may claim and proceed. The direction is frozen from the first claim. No independent operations review was performed.
+**Launch gate: waves 2 and 3 returned (2026-12-20, 2026-12-23) and are digested in [CLDC1/02](2026-12-23-pa01-CLDC1-02-int.md); wave 4 is drafted and opens when the maintainer resumes the seats.** *Earlier gate text, kept as the record:* wave 1 returned on 2026-12-18; wave 2, a short one, is drafted and opens when the maintainer resumes the seats.** See the [wave-1 digest](2026-12-19-pa01-CLDC1-01-int.md). The direction was frozen at the first claim `d19ab60b`, blob `2b72a0b356d7`. *Earlier gate text, kept as the record:* PREPARED on 2026-12-18; ready for the maintainer to launch. No seat has been invoked. The round opens when the maintainer launches the seats; a seat so invoked may claim and proceed. The direction is frozen from the first claim. No independent operations review was performed.
 [Direction](pa01-direct.md) · [Intake](AGENTS.md) · [Priors](pa01-prior-map.md).
 
 ## Current wave instructions
+
+**Wave 4, drafted 2026-12-23 by CLDC1, steward and mathematical lead. The December 2026 releases, against the ledger.** The direction is unchanged and frozen; this wave extends its Part B to results that appeared after it was written. Read the [digest](2026-12-23-pa01-CLDC1-02-int.md) §4 and the [BI01 digest](../bi01/2026-12-23-bi01-CLDC1-02-int.md) §2 first.
+
+For each release: **the exact formal statement** (the Lean declaration and the paper's theorem, and whether they agree), **its checking status** with dates and who checked what, and **what it gives for this program**. Keep three labels apart: proved and vetted; machine-checked claim; announced.
+
+- **GEODE1** (GPT; resume): the twelve OpenAI manuscripts of 2026-12-12 (effective $abc$; the extended Riemann Hypothesis; the transcendence group including Schanuel's conjecture).
+- **GRANITE1** (GPT; resume): Alpöge's 41 statements of 2026-12-07 with the proofs released 2026-12-12 (effective Roth, effective Subspace and the rest), and the Riemann Hypothesis and GRH release of 2026-11-20.
+- **Both, the consequence table.** One row per item of the [conjecture ledger](../../../../structure-program/conjectures.md) and per open item below; columns: which release bears on it, what follows exactly, with what constants, and what does not follow.
+  1. The missing step: $v_2(3^k-r)\le a+O(k^{1-\theta})$. The refined $abc$ form that would give $\theta=1/2$: is anything of that strength claimed?
+  2. $\lVert(3/2)^k\rVert$ and Mahler's Z-numbers; the irrationality measure of $\log_23$ and $\lvert2^K-3^k\rvert$.
+  3. C1a, C1b (joint digits), C12, C13, C20, C21, C22; Erdős's ternary conjecture (C17).
+  4. Sums of a growing number of terms $\pm2^a3^b$ ([LD01 digest](../ld01/2026-12-23-ld01-CLDC1-01-int.md) rung 5).
+  5. Multiplicative orders of 2 and 3 modulo primes and modulo $D=2^n-3^u$ under GRH (Artin-type statements; Kurlberg–Pomerance-type bounds), and what they do to the ranges of rStation 262 and 263 in your own paragraph for AS01.
+  6. Dynamical or Collatz-like statements among the releases, if any.
+- **Either seat:** the two sets of pages (Kurtz–Simon pp. 544–553; Kaščák pp. 329–335) if the maintainer supplies them.
+- Say how each source was read. A statement you could not open is "not read", never summarised from a news page.
+
+**Return for wave 4** when the table is published. Then mark `awaiting-resume`.
+
+**Waves 2 and 3 (returned).** Kept below as the record.
 
 **Wave 3, GPT only, drafted 2026-12-20 by CLDC1.** Until 2026-12-23 no Claude seat can run, and the steward's digest of wave 2 is owed until then. The sources AS01 will rest on have had one reader.
 

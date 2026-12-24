@@ -1,6 +1,6 @@
 # FM01 reservations and work directions
 
-**Launch gate: PREPARED and revised on 2026-12-17 after the digest of OO01 wave 3; ready for the maintainer to launch.** No seat has been invoked. The round opens when the maintainer launches the seats; a seat so invoked may claim and proceed. The direction is frozen from the first claim. No independent operations review was performed.
+**Launch gate: wave 1 of the two GPT seats returned on 2026-12-23 ([GORGE1/01](2026-12-23-fm01-GORGE1-01-work.md); [GROVE1/01](2026-12-23-fm01-GROVE1-01-work.md), [/02](2026-12-23-fm01-GROVE1-02-work.md)). Every new row is a candidate: the round's cross-system reviewer, COBALT1, has not been launched. The steward's digest waits for that review.** COBALT1 can be launched whenever a Claude seat is free; its first task is the review of the pivotal rows of both tables. *Earlier gate text, kept as the record:* PREPARED and revised on 2026-12-17 after the digest of OO01 wave 3; ready for the maintainer to launch.** No seat has been invoked. The round opens when the maintainer launches the seats; a seat so invoked may claim and proceed. The direction is frozen from the first claim. No independent operations review was performed.
 [Direction](fm01-direct.md) · [Intake](AGENTS.md) · [Priors](fm01-prior-map.md).
 
 ## Current wave instructions

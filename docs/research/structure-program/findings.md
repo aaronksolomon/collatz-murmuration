@@ -137,6 +137,23 @@ Digests: [CY01 CLDC1/03](../integer-admissibility/coordination/rounds/cy01/2026-
 - §5, the level map: the common period is Milnor's theorem; the pairs are mediants of $\log_23$; no source has the level.
 - §6, the steward's small-row table and its baseline: **largely in print** (Sultanow v4; Lagarias 1990). The affine walk identity: **known** (rStation 245).
 
+## 5b. BI01 waves 2 and 3, LD01, CY01 wave 4, PA01 waves 2 and 3 (digested 2026-12-23)
+
+Digests: [BI01 CLDC1/02](../integer-admissibility/coordination/rounds/bi01/2026-12-23-bi01-CLDC1-02-int.md), [LD01 CLDC1/01](../integer-admissibility/coordination/rounds/ld01/2026-12-23-ld01-CLDC1-01-int.md), [CY01 CLDC1/04](../integer-admissibility/coordination/rounds/cy01/2026-12-23-cy01-CLDC1-04-int.md), [PA01 CLDC1/02](../integer-admissibility/coordination/rounds/pa01/2026-12-23-pa01-CLDC1-02-int.md).
+
+| Finding | Source | Review |
+|---|---|---|
+| **A power lower bound for every exponent without carries:** $s_h(x^n)\ge0.186\,n^{0.6053}$ for $h=x^3+x+1$ over $\mathbb F_2$, exponent exact; 40 of 60 bases have a power bound, 10 a clock, 10 are slow | COPPER1/03 | Accepted by GALENA1/03, cross-system; Theorem 1 checked by the steward to $n<2^{21}$ |
+| **What the integers lack, exactly:** squaring is a convolution over pairs of digits and tripling is local but slow; no operation is both local in the digits and logarithmic in the exponent | COPPER1/03 §4 | Exact identities |
+| The table of every known bound for $v_p(q^k-r)$; the target $a+O(k^{1-\theta})$ is open; a refined $abc$ would give $\theta=1/2$ | GALENA1/02 §2, /03 §3 | One seat; Claude review asked |
+| The number of bad dyadic scales for repeats is effectively bounded (Gs); with the claimed effective Subspace Theorem, repeats have length $o(K)$ with a rate (Ge) | GALENA1/02, /03 | Candidates; Ge rests on a claimed input |
+| The ladder from one term to orbits: effective and ineffective sublinear bounds extend through every fixed number of terms on the claimed input; the first open transition is in growing support of pure powers; the coverage threshold is $k\log_26/\log_2k$ terms | GABBRO1/01 | Single author |
+| $(3^d-1)^3$ is a four-term sum on the counting scale; records persist after such families are removed | GABBRO1/01 C2–C3 | Single author; two numbers checked by the steward |
+| The backward rule of CY01 is the conjugacy $3x+c\leftrightarrow3x+1$ on $\frac1c\mathbb Z$ read through digits; it holds for every constant. The carry stream costs about $0.204$ bits per step for all constants | VEGA1/05; RIGEL1/04 | Cross-reviewed in part |
+| C3 and statement O are already in the literature; the walk sources do not control one aperiodic word at the full modulus | CITRINE1/02; GRANITE1/03; GEODE1/08 | Two GPT readings agree; Claude reading of the forum sources pending |
+
+**Rounds closed:** `oo01` (2026-12-23, after TAHOE1/05) and `cy01` (2026-12-20, stop rule).
+
 ## 6. Proposals by the steward
 
 An independent review, [GCR1/01](../integer-admissibility/coordination/rounds/pm01/2026-12-18-pm01-GCR1-01-rev.md) of 2026-12-18, read the program map, the six round setups and the conjecture ledger, and corrected statements in each. Its own arguments (a compact description of native chains inside a level; exact baselines for Mahler's problem and for collisions; a digit-change identity; an exactly critical system with carries) are **candidates, checked in part by the steward's programs and not yet reviewed by a seat**.
@@ -153,3 +170,4 @@ An independent review, [GCR1/01](../integer-admissibility/coordination/rounds/pm
 - 2026-12-17. OO01 wave 3 and CY01 wave 2 added.
 - 2026-12-16, 08:30. Both digests posted; §§4–5 brought into line with them, with ONEGA1's third reading and certificate classes added.
 - 2026-12-19. §5a added after three digests, with the prior-art verdicts of PA01 against earlier rows.
+- 2026-12-23. §5b added.

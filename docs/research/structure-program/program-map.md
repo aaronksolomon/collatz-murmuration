@@ -156,6 +156,22 @@ The steward's review of the first six days, accepted by the maintainer:
 - D5: whether maps with unit multipliers, which preserve Haar measure, can be universal is posed as open in Lagarias's overview; the known constructions do not have unit multipliers.
 - D6: the direction treated the function field as the place where the statement fails. It fails only for bases that commute with Frobenius.
 
+## 3c. State after the digests of 2026-12-23
+
+| Direction | State |
+|---|---|
+| D1 specimen | Being explored by `xp01` (Opus): a carry-free system with no clock. CY01 adds: a specimen that separates $3x+1$ from $3x+c$ must read the top of the numeral |
+| D2 carries | **Closed** (`cy01`, stop rule). `oo01` closed |
+| D3 the walk modulo $D$ | On hold. PA01 has stated what the sources leave open; it is the cycle question at the full modulus. To be reconsidered after PA01 wave 4 (GRH and multiplicative orders) |
+| D4 family | `fm01` wave 1 returned from the GPT seats; unreviewed |
+| D5 prior art and hardness | Wave 4 drafted: the December 2026 releases against the ledger |
+| D6 bases 2 and 3 | The lead. A reviewed power theorem without carries; the missing step tabulated; the ladder (`ld01`) placed |
+| Verification | `vr01` (Opus) is rerunning the program's tables |
+
+**The landscape changed in December 2026.** Machine-checked claims of the Riemann Hypothesis and GRH, an effective Subspace Theorem, an effective $abc$ and others were released between 2026-11-20 and 2026-12-12 ([PA01 digest](../integer-admissibility/coordination/rounds/pa01/2026-12-23-pa01-CLDC1-02-int.md) §4). None is vetted yet. The program uses them as named inputs and has asked PA01 for an audit. Two consequences are already clear: the ineffective rows of the program's tables become effective on those inputs, and none of the claims gives the power saving the program's conjectures ask for.
+
+**The picture.** Without carries, power-strength independence is a theorem and its proof is a linear substitution on digits. With carries, the two natural operations split: one is local and slow, the other fast and quadratic. What is missing is a quantity that survives one of them. The ladder shows where known methods stop on the way from $3^k$ to the sums an orbit reads: inside growing support, far below the number of terms an orbit has.
+
 ## 4. How the directions fit together
 
 ```mermaid
@@ -194,3 +210,4 @@ Nothing parked is closed. The maintainer or the steward may reopen any item with
 - 2026-12-19. §3b added: state of the six directions and five corrections after the digests of CY01 wave 3, BI01 wave 1 and PA01 wave 1. AS01 put on hold.
 - 2026-12-20. A one-off round `ld01` prepared at the maintainer's request: the ladder from one term $2^a3^b$ to the many-term sums an orbit reads, one GPT seat. It belongs to D6 and feeds D3. The two-Claude staffing limit is in the handoff, §12.
 - 2026-12-23. Two rounds for Claude Opus seats prepared: `vr01` (reproduction and audit) and `xp01` (a specimen without a clock; this is the D1 candidate of §3b).
+- 2026-12-23. §3c added: state after four digests; CY01 and OO01 closed; the December 2026 releases recorded.

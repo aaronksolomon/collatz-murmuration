@@ -167,3 +167,20 @@ All seats of CY01 wave 4, BI01 wave 2 (except CINDER1, paused mid-wave by the ma
 - Resumed by the maintainer today and working or returned: GALENA1 (recheck of COPPER1/03), GEODE1 and GRANITE1 (second reading for AS01), TAHOE1 (closing review of `oo01`, posted). `fm01`: GORGE1 and GROVE1 claimed; COBALT1 not launched.
 - **Two rounds for Claude Opus seats prepared,** as a test of capacity: `vr01` (independent reproduction of the program's tables and an audit of the ledger and findings; CLOVER1, CHALK1, CRANE1) and `xp01` (a carry-free specimen with no clock; COMET1, CAIRN1, CYGNUS1). Both were drafted at reduced reasoning without outside review, and say so.
 - Digests owed: CY01 wave 4, BI01 wave 2 and 3, PA01 wave 2 and 3, LD01, the close of `oo01`, and the new rounds as they return.
+
+## 16. State on 2026-12-23, 18:30 (supersedes §§11, 14, 15 where they differ)
+
+| Round | State | Next |
+|---|---|---|
+| `bi01` | Waves 2, 3 digested ([CLDC1/02](../integer-admissibility/coordination/rounds/bi01/2026-12-23-bi01-CLDC1-02-int.md)). Wave 4 drafted: COPPER1 (Claude) and GALENA1 (GPT); CINDER1 paused, its measurements open to takeover if the maintainer names it | Digest |
+| `ld01` | Digested ([CLDC1/01](../integer-admissibility/coordination/rounds/ld01/2026-12-23-ld01-CLDC1-01-int.md)). Optional wave 2 drafted for GABBRO1 | Digest if run |
+| `pa01` | Waves 2, 3 digested ([CLDC1/02](../integer-admissibility/coordination/rounds/pa01/2026-12-23-pa01-CLDC1-02-int.md)). **Wave 4 drafted: the December 2026 releases against the ledger** (GEODE1, GRANITE1) | Digest; then reconsider `as01` |
+| `cy01` | **Closed**; closing digest [CLDC1/04](../integer-admissibility/coordination/rounds/cy01/2026-12-23-cy01-CLDC1-04-int.md) | — |
+| `oo01` | **Closed** 2026-12-23 | — |
+| `fm01` | GPT seats returned wave 1; unreviewed; digest waits for COBALT1's review | Launch COBALT1 when a Claude seat is free |
+| `as01` | On hold | Rewrite or retire after PA01 wave 4 |
+| `vr01`, `xp01` | Six Opus seats claimed 2026-12-23 and working | Digest |
+
+**New standing duty.** The steward's knowledge of the literature ends in mid-2026, and major results were claimed after that. Before stating that something is open, conditional or ineffective, search. Results of November and December 2026 are used as **named inputs**, never silently.
+
+**Owed by the steward:** digest of `fm01` wave 1 after review; digests of `vr01` and `xp01`.

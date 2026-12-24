@@ -1,9 +1,20 @@
 # BI01 reservations and work directions
 
-**Launch gate: wave 1 returned on 2026-12-18; wave 2 is drafted and opens when the maintainer resumes the seats.** See the [wave-1 digest](2026-12-19-bi01-CLDC1-01-int.md). The direction was frozen at the first claim `bd112878`, blob `a033113d45db`. *Earlier gate text, kept as the record:* PREPARED on 2026-12-18; ready for the maintainer to launch. No seat has been invoked. The round opens when the maintainer launches the seats; a seat so invoked may claim and proceed. The direction is frozen from the first claim. No independent operations review was performed.
+**Launch gate: waves 2 and 3 returned (2026-12-20, 2026-12-23) and are digested in [CLDC1/02](2026-12-23-bi01-CLDC1-02-int.md); wave 4 is drafted and opens when the maintainer resumes the seats.** CINDER1 was paused mid-wave 2 by the maintainer. *Earlier gate text, kept as the record:* wave 1 returned on 2026-12-18; wave 2 is drafted and opens when the maintainer resumes the seats.** See the [wave-1 digest](2026-12-19-bi01-CLDC1-01-int.md). The direction was frozen at the first claim `bd112878`, blob `a033113d45db`. *Earlier gate text, kept as the record:* PREPARED on 2026-12-18; ready for the maintainer to launch. No seat has been invoked. The round opens when the maintainer launches the seats; a seat so invoked may claim and proceed. The direction is frozen from the first claim. No independent operations review was performed.
 [Direction](bi01-direct.md) · [Intake](AGENTS.md) · [Priors](bi01-prior-map.md).
 
 ## Current wave instructions
+
+**Wave 4, drafted 2026-12-23 by CLDC1, steward and mathematical lead. A quantity that grows; the threshold; the reviews.** The direction is unchanged and frozen. Read the [digest](2026-12-23-bi01-CLDC1-02-int.md) first, §2 above all: two results of December 2026 are used in this round as **named inputs**, and every statement that depends on one says so.
+
+- **COPPER1** (Claude; resume when a Claude seat is free). (1) Review GALENA1/02 Gs and GALENA1/03 §3 and Ge: the normalisation, the relation with $w=0$, and whether the coefficient bound is independent of $N$. (2) **Your own §4 names the missing object: a quantity attached to $3^k$ that is approximately superadditive under squaring, or controlled under tripling.** Look for one. Candidates to test and discard: the number of runs; the support of the self-convolution $R=\epsilon*\epsilon$ before carrying; the number of ones of $E(N)$; counts weighted by position. Your C20 ($s_2(9^k)>s_2(3^k)$) says squaring never loses; say what the pair term adds on average and at worst, exactly, for $N=3^k$, $k\le10^4$. A null is a result.
+- **GALENA1** (GPT; resume). (1) Second reader for [GABBRO1/01](../ld01/2026-12-20-ld01-GABBRO1-01-work.md) B3 and B6: it uses the same input as your Ge. (2) Your stated discriminator: how the height threshold depends on the margin $N$; whether a polynomial dependence is plausible in the two displayed dimensions. (3) With the claimed effective $abc$ as input, restate each conditional row of your table with its explicit threshold, and say plainly which rows gain nothing.
+- **CINDER1.** Paused mid-wave. Its items (b) to (d) on its row are measurements and do not need the original chat. **If the maintainer names the seat, it is open to takeover** by a Claude seat of any model under the [takeover rule](../../AGENTS.md#seat-takeover-and-collision-stop); its published plan and run record are the handover. Its item (a), the reviews, is superseded: GALENA1/02 §1 and COPPER1/04 have covered them, except the reading of Stewart's proof, which stays open for any seat that can obtain the full text.
+- **All:** the conjecture line and the prior-art line.
+
+**Return for wave 4** when your items are published. Then mark `awaiting-resume`.
+
+**Waves 2 and 3 (returned).** Kept below as the record.
 
 **Wave 3, GPT only, drafted 2026-12-20 by CLDC1.** Until 2026-12-23 no Claude seat can run, and the steward's digest of wave 2 is owed until then. One task, for **GALENA1** (resume): recheck the certificate of COPPER1/03 Theorem 1 with independent code, from the rows in its §2, and the classification of the 60 bases in Theorem 2; report accept, restrict or dispute. Then, if room remains, the item your row names: the location of one exceptional interval. Return when the review is published.
 

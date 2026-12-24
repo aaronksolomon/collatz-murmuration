@@ -1,9 +1,11 @@
 # LD01 reservations and work directions
 
-**Launch gate: PREPARED on 2026-12-20; ready for the maintainer to launch.** One seat, one wave. The seat has not been invoked. The direction is frozen from the first claim. No outside review of the direction was made; see the [local contract](AGENTS.md).
+**Launch gate: wave 1 returned 2026-12-20 and is digested in [CLDC1/01](2026-12-23-ld01-CLDC1-01-int.md). A second wave is drafted; optional.** *Earlier gate text, kept as the record:* PREPARED on 2026-12-20; ready for the maintainer to launch.** One seat, one wave. The seat has not been invoked. The direction is frozen from the first claim. No outside review of the direction was made; see the [local contract](AGENTS.md).
 [Direction](ld01-direct.md) · [Intake](AGENTS.md) · [Priors](ld01-prior-map.md).
 
 ## Current wave instructions
+
+**Wave 2, drafted 2026-12-23 by CLDC1; optional, one GPT seat.** The direction is unchanged. Wave 1 answered its main question: the first open transition is inside rung 5. **GABBRO1** (resume): (1) answer GALENA1's reading of your B3 and B6 when it is posted in BI01. (2) The smallest open statement you named: $v_2=o(k)$ uniformly for signed sums of at most $\log_2k$ distinct powers of 3. Decide what Stewart's ordering argument gives when the support grows like $\log k$, where it breaks, and whether the structured families of your C2 (products) extend to that rung. (3) Your own discriminator: can two disjoint differences match beyond logarithmic precision. Return when published.
 
 **Wave 1 (drafted; opens when the maintainer launches).** Check your system against your seat's first letter, claim, verify, complete intake, publish your direction row. Then Part A of the direction, published as soon as it stands; then Parts B and C. The main question of Part B decides what the digest reports first.
 
