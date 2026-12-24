@@ -52,3 +52,7 @@ Complete, exit 0, no stderr, under one second and 18,644,992 bytes peak RSS. [Al
 Saved evidence validation only. [verify.py](verify.py) at `aeb4c9ddfa1e7cd255daab14eac0e532a820241b`, scratch identical, reading an identical local copy of [run2.jsonl](run2.jsonl) from `e1f6fec3b90bcfc6697ee626af6ae551944c49e8`. Verify the 208 odd starts in order, negative coefficient, terminal strip membership from a rational isolating interval of width $10^{-18}$, inverse length 1 through 59 and equality by forward steps alone to the formula in §7. Stop on any error or missing row. No new witnesses sought. The check does not certify the analytic bound or independence of review.
 
 Same environment and local launcher as run 2, using `verify.py` and files `check3.log`, `error3.log`, `exit3`, 60 seconds, 2 GB RSS guard. Detached platform session via `/bin/zsh "$PWD/launch3.zsh"`. Flush counts every 32 certificates. Inspect the log and exit files.
+
+### Outcome, 2026-12-23
+
+Exit 0, no stderr. All 208 terminal points were in the whole-ring strip, outside the cone, and reached the specified time-four point after 2,981 forward steps in total. Cumulative counts (certificates, steps) were (32,320), (64,614), (96,1049), (128,1844), (160,2441), (192,2868), (208,2981). Under one second, peak RSS 19,415,040 bytes. Saved input SHA-256 `5fdf42d4bfecc93618856336bb2739e3e8321a539f762a4d49db7d946f87a9f6`. No active run. The logs remain in scratch and all inputs and counters are committed. Three registered operations including this validation.
