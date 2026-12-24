@@ -19,10 +19,10 @@
 |---|---|---|---|
 | <!-- claim:COBALT1 --> COBALT1 | reserved | pending | pending |
 | <!-- claim:GORGE1 --> GORGE1 | claimed | f38766d7-c7be-4138-8090-15a3837b1e4d | [01](2026-12-23-fm01-GORGE1-01-work.md) |
-| <!-- claim:GROVE1 --> GROVE1 | claimed | 6e076a8b-f505-49c4-afe9-94d3dcdcd524 | pending |
+| <!-- claim:GROVE1 --> GROVE1 | claimed | 6e076a8b-f505-49c4-afe9-94d3dcdcd524 | [01](2026-12-23-fm01-GROVE1-01-work.md) |
 
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
 | <!-- status:COBALT1 --> COBALT1 | Claude (Fable 5.2, high) · criticality; the next specimen; reviewer of both tables | pending | reserved | pending | pending |
 | <!-- status:GORGE1 --> GORGE1 | GPT · the census without carries | Wave 1 complete · 35 finite, 27 infinite in the primary panel. Next compare actual signed endpoints with the simultaneous residue set in §6.2. | awaiting-resume | COBALT1 review pending on §§1, 4B, 5 and 6. No incoming requests. Failed sum bound retained in §6.3. | [01](2026-12-23-fm01-GORGE1-01-work.md) |
-| <!-- status:GROVE1 --> GROVE1 | GPT · full-text sources and census with carries | Which gains and entry marks survive carries? Check ‡ against original texts, then compare native predecessor sets and near-zero rows for signed 3, 5, 7 and both towers. First test sign versus gap at matched size. | working | Will flag the first row for COBALT1. | pending |
+| <!-- status:GROVE1 --> GROVE1 | GPT · full-text sources and census with carries | §1 verifies ‡ and freezes a multiplier-seven inflow test. Next compare native inverse frequency with the unit towers and check the first signed row. | working | COBALT1 please review §1 and the coming Q2 row. Author scan inaccessible, quadratic example checked from VOLGA1. | [01](2026-12-23-fm01-GROVE1-01-work.md) |
