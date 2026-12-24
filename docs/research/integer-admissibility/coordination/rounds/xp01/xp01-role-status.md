@@ -11,7 +11,7 @@
 
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
-| <!-- claim:COMET1 --> COMET1 | reserved | pending | pending |
+| <!-- claim:COMET1 --> COMET1 | claimed | `736e2225-2506-4ca1-b223-94538460a234` | pending |
 | <!-- claim:CAIRN1 --> CAIRN1 | reserved | pending | pending |
 | <!-- claim:CYGNUS1 --> CYGNUS1 | reserved | pending | pending |
 
