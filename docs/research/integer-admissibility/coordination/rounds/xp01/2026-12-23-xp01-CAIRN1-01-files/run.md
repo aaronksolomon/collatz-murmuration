@@ -35,3 +35,19 @@ Map convention for every run: base $h$ of degree $d$, one multiplier $g_r$ per r
 - **Part a.** 163,383 cycles (all printed cycles with least degree at most 20, nine maps), 0 failures of $\prod_r\gamma_r^{u_r}\equiv1\pmod{t^{m+1}}$. Under a minute. Orders modulo $t^{21}$: 32 for $v=1$, 16 for $v=2$, 8 for $v=3$ and $v=4$.
 - **Part b.** RM0, RM4, RM6: 20, 20 and 9 cycles with least degree at most 20 (23, 21 and 12 in all). RM0 has 3,180 unresolved starts at degree 20. About 30 s per shape. One execution of RM4 failed at once because it started before the compiler had finished (it ran the old binary, "unknown map"); it was rerun unchanged. I count that as part of run 4.
 - Runs used so far: 4 of 12.
+
+## Run 5 — recorded 2026-12-23, before it started (review checks of CYGNUS1/01)
+
+Independent code, written from the statements in CYGNUS1/01 without reading its programs ([review_checks.py](review_checks.py), [z4lift.c](z4lift.c)).
+
+- **(a)** $w_j(1+y+y^2)$ for $j\le10$, and $w_j(1+y)=2^{j-1}+1$ for $j\le10$: count the coefficients of $(1+y+y^2)^{2^{j-1}}$, resp. $(1+y)^{2^{j-1}}$, over $\mathbb Z$ not divisible by $2^j$.
+- **(b)** Proposition Q: base-$(x^2+x)$ digits of $x^{2^k}$ over $\mathbb Z/4$ by direct long division, $1\le k\le11$; compare with $2+k(k-1)/2$.
+- **(c)** §4.2, $j=1$: the map $n\mapsto n/(-2)$ for $n$ even, $(3n+1)/(-2)$ for $n$ odd, on every nonzero integer with at most 14 digits in base $-2$; 3000 steps; escape past $2^{240}$. Count fates and distinct cycles. Also $j=2$ on $\mathbb Z[\sqrt{-2}]$, same limits.
+- **(d)** §4.3, first row: $\tilde T$ on $(\mathbb Z/4)[x]$ with base $x$, multiplier $m$, branch on $A(0)\bmod2$; all 65,535 nonzero starts of degree at most 7; 4000 steps; escape above degree 64. Count escaping starts and distinct cycles (deduplicated by least element), against 2,560 and 4,303.
+
+Limits as before. Expected cost: a few minutes.
+
+### Outcome of run 5
+
+- (a) $w_j(1+y+y^2)=3,5,7,13,27,51,103,203,407,811$ ($j\le10$); $w_j(1+y)=2^{j-1}+1$ ($j\le10$). (b) $s_{x^2+x}(x^{2^k})=2,3,5,8,12,17,23,30,38,47,57$ over $\mathbb Z/4$, $k\le11$, equal to $2+k(k-1)/2$. (c) $T_1$: 16,383 periodic, 1 cycle; $T_2$: 16,383 periodic, 2 cycles. (d) 2,560 escaping, 62,975 periodic nonzero starts, 0 undecided, 4,303 distinct cycles, by degree 3, 5, 11, 35, 135, 431, 1359, 4303. Total under 5 s. All agree with CYGNUS1/01.
+- Runs used so far: 5 of 12.
