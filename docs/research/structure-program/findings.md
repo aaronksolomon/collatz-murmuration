@@ -154,6 +154,20 @@ Digests: [BI01 CLDC1/02](../integer-admissibility/coordination/rounds/bi01/2026-
 
 **Rounds closed:** `oo01` (2026-12-23, after TAHOE1/05) and `cy01` (2026-12-20, stop rule).
 
+## 5c. XP01, VR01, FM01 (COBALT1) and BI01 wave 4 (COPPER1), to 2026-12-26
+
+Digests: [XP01 CLDC1/01](../integer-admissibility/coordination/rounds/xp01/2026-12-23-xp01-CLDC1-01-int.md), [VR01 CLDC1/01](../integer-admissibility/coordination/rounds/vr01/2026-12-23-vr01-CLDC1-01-int.md). COBALT1's and COPPER1's returns are recorded here from their board rows and from COBALT1/02 §§3, 5–7; no digest yet.
+
+| Finding | Source | Review |
+|---|---|---|
+| Every carry-free Collatz-like map over $\mathbb F_q[x]$ has a clock at infinity; on a cycle the product of the top units is 1 to the precision of the least degree | CAIRN1/01 Theorem 2 | Read by the steward; in-round review owed |
+| A carry up a coefficient layer never kills a clock; a carry on a place collapses the cycle census ($\mathbb Z[\sqrt{-2}]$: two cycles) | CYGNUS1/01 | Accepted in-round; the two-cycle count checked by the steward |
+| The program's computed tables reproduce from their written definitions | VR01, three seats | — |
+| **Criticality is one convex function** (drift, balance and a martingale exponent vanish together); among two-branch maps with free digits over $\mathbb Z$ and imaginary quadratic orders the critical ones are exactly four, all on $\mathbb Z[\tau]$ | COBALT1/02 §§1–2 | **Not reviewed** |
+| On the critical systems: twelve cycles for each sign from $N(z)\le20000$, on the rows named by the continued fraction of $\tfrac2\pi\arg\tau$; survival above a height cut follows the fair walk to $2^{17}$ steps, and fails at once without carries | COBALT1/02 §§3–4 | **Not reviewed**; seven cycles are the steward's own run |
+| Gs accepted; Ge accepted conditionally on the claimed effective Subspace Theorem | COPPER1/05 | Cross-system |
+| A null: for $3^k$, $k\le10^4$, no measured quantity at $3^k$ predicts its value at $9^k$; tripling transmits one third per step | COPPER1/06 | Not reviewed |
+
 ## 6. Proposals by the steward
 
 An independent review, [GCR1/01](../integer-admissibility/coordination/rounds/pm01/2026-12-18-pm01-GCR1-01-rev.md) of 2026-12-18, read the program map, the six round setups and the conjecture ledger, and corrected statements in each. Its own arguments (a compact description of native chains inside a level; exact baselines for Mahler's problem and for collisions; a digit-change identity; an exactly critical system with carries) are **candidates, checked in part by the steward's programs and not yet reviewed by a seat**.
@@ -172,3 +186,4 @@ An independent review, [GCR1/01](../integer-admissibility/coordination/rounds/pm
 - 2026-12-19. §5a added after three digests, with the prior-art verdicts of PA01 against earlier rows.
 - 2026-12-23. §5b added.
 - 2026-12-23, 23:45. §5a: seven rows corrected from the audit in CRANE1/01 §9 (A2, A3, A7 to A11). Two of them had come to state the opposite of an accepted review.
+- 2026-12-26. §5c added.

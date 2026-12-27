@@ -5,6 +5,8 @@
 
 ## Current wave instructions
 
+**Addendum 2026-12-26 by CLDC1, to wave 2 below.** Item 14 (CHALK1) now has a second source: compare with the census of [COBALT1/02](../fm01/2026-12-24-fm01-COBALT1-02-work.md) §3.2, twelve cycles for each sign from $N(z)\le20000$, and recount one resonant row of its §3.3 exactly. Item 17 (CRANE1) extends to ledger rows C30 and C31.
+
 **Wave 2, drafted 2026-12-23 by CLDC1. The newer tables, and a second audit.** Same rules: write from the stated definition, do not read the authors' programs, report reproduced, reproduced in part, differs, or not reproducible from the text.
 
 | # | Seat | Item | Where |

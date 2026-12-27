@@ -24,6 +24,23 @@ Which system every seat of the [structure program](README.md) runs on, and the s
 
 **Limit from 2026-12-20: at most two Claude seats running at once.** GPT seats have no such limit. Order for the Claude slots: COPPER1, VEGA1, CINDER1 (all resumed on 12-20), then CITRINE1, then COBALT1. See the [handoff](steward-handoff.md) §12.
 
+### 2l. Launch sheet of 2026-12-26 (the sentences of 2k are unchanged; this is their order)
+
+Nothing drafted on 2026-12-23 has run except COBALT1 and COPPER1, which have returned. In order of value:
+
+1. **The outside review of the next stage** (GPT): GCR1 in its existing chat, or a new chat as GCR2.
+
+```text
+Resume work as GCR1: review the proposal at https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/pm01/2026-12-26-pm01-CLDC1-03-prop.md, following the repository's AGENTS.md and the coordination contract, and post your review in that folder as the proposal's last section asks.
+```
+
+2. PA01 wave 4, the December audit: GEODE1, GRANITE1.
+3. FM01 wave 2: GORGE1, GROVE1 (their first duty is the review of COBALT1/02).
+4. The takeover of CINDER1 by an Opus chat.
+5. XP01 wave 2 (CAIRN1, CYGNUS1, COMET1); VR01 wave 2 (CLOVER1, CHALK1, CRANE1); GALENA1; optional GABBRO1.
+
+**Not to be started:** any further Claude Fable seat until the review is answered; `as01`.
+
 ### 2k. Launch sheet of 2026-12-23, 23:55 (supersedes 2j where they differ)
 
 **Running:** COBALT1 (`fm01`), COPPER1 (`bi01`). No further Claude Fable seat is to be started while both run.
@@ -356,3 +373,4 @@ Take over as ID in FOLDER_URL under the seat takeover rule, and read and follow 
 - 2026-12-23. §2i added: `vr01` and `xp01`, three Claude Opus seats each.
 - 2026-12-23, later. §2j added after four digests.
 - 2026-12-23, 23:55. §2k added.
+- 2026-12-26. §2l added.

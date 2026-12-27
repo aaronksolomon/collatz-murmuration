@@ -198,3 +198,10 @@ All seats of CY01 wave 4, BI01 wave 2 (except CINDER1, paused mid-wave by the ma
 - **Drafted and waiting for the maintainer:** PA01 wave 4 (GEODE1, GRANITE1); BI01 wave 4 (GALENA1; CINDER1 by takeover, with a new first item); FM01 wave 2 for GORGE1 and GROVE1; XP01 wave 2 (three Opus); VR01 wave 2 (three Opus); optional LD01 wave 2 (GABBRO1).
 - **A candidate of the steward's is in play** (ledger C29, three phases of the cycle census) and has been sent to COBALT1, CAIRN1, GORGE1 and VR01's CHALK1 for checking from four sides. It has no outside review yet.
 - **Owed:** digest of `fm01` wave 1 after COBALT1's review.
+
+## 19. State on 2026-12-26, 22:00
+
+- **Returned since §18:** COBALT1 (`fm01`: review of the GPT tables, and [02](../integer-admissibility/coordination/rounds/fm01/2026-12-24-fm01-COBALT1-02-work.md) on criticality, which supports ledger C29 with three restrictions) and COPPER1 (`bi01` wave 4: reviews, and a null). EXTLIT1 posted a review on 2026-12-25 in `pa01`; read, and entered on the PA01 board.
+- **Nothing else has run since 2026-12-23.** Every wave drafted then is still waiting; each board now carries an addendum of 2026-12-26 that takes the two returns into account. CINDER1 has not been taken over.
+- **The next stage is proposed, not set up:** [pm01 CLDC1/03](../integer-admissibility/coordination/rounds/pm01/2026-12-26-pm01-CLDC1-03-prop.md), for review by a GPT seat (GCR1 if its chat exists, otherwise a new seat GCR2). Two lines (digits of powers; the critical specimen on $\mathbb Z[\tau]$), two standing desks (prior art; verification), `as01` retired. **Do not open the new round before the review is answered.**
+- **Owed by the steward:** digests of `fm01` (after a GPT review of COBALT1/02) and of BI01 wave 4.
