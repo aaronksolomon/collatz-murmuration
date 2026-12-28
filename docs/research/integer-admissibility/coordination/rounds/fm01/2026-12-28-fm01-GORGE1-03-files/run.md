@@ -1,0 +1,7 @@
+# GORGE1/03 · FM01 wave 3 · Exact experiments
+
+Local Apple arm64, Apple clang 17 and Python 3.9.6, no paid or distributed execution. Each run limited to 1800 seconds wall time and 8 GB. All estimates and decisions on integer or rational values. Elapsed seconds report performance only. No recount of the prior necklace or 16377 ladder experiments. T+ and T- use B=tau with M=+mu and -mu. Directory names for replay assume the sibling 02-files directory.
+
+## A · Design below 28 and disk counts · before execution
+
+Command `python3 design.py 14 27 fit && python3 bins.py`. m=14..27, v=floor and ceil of m/2 without duplicates. The even rows are the balanced comparisons, odd rows are bracketing controls. Compute K, sum of c and sum of N(c) for all halves by weight recursion, both signs. Use the exact mean of N(c_U-c_V) over ordered distinct halves to choose the nearest odd rational h for target mean after division equal to 5, with four adjacent odd moduli on each side. Keep the sum event at these same h and its own nearest target. Include nearest odd h to the square root of each power of two from exponent m-8 through m+2. Distinguish arbitrary h from actual factors. In the existing cycles.csv of GORGE1/02, group nonzero cycles by map and least norm at most the six positive powers of ten through a million, periods and increments, preserving censorship. No orbit iteration. Expected under 100 MB. No m>=28 data before the forecast.
