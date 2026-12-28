@@ -55,7 +55,16 @@ for D in (3, 4, 5, 6):
             print(pstr(h), "| NOT REACHED"); continue
         t = time.time()
         N = S.N
-        a = family_counts(S, 1, (0,), 2 * N + 4, cap=1 << 62)
+        # exact Python integers (the counts exceed int64 for degree 6)
+        M0 = S.mats[0].tocoo()
+        v = [int(u) for u in S.v1]
+        a = [sum(v)]
+        for _ in range(2 * N + 4):
+            w = [0] * N
+            for r_, c_, val in zip(M0.row, M0.col, M0.data):
+                w[r_] += int(val) * v[c_]
+            v = w
+            a.append(sum(v))
         C, L = berlekamp_massey(a)
         # BM convention: s[n] + sum_{i>=1} C[i] s[n-i] = 0, so the characteristic polynomial is t^L + sum C[i] t^(L-i)
         poly = sp_.Poly(sum(C[i] * x_ ** (L - i) for i in range(L + 1)), x_)
