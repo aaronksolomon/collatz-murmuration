@@ -48,6 +48,8 @@ COBALT1 and COPPER1 wait for the steward's next waves. The optional
 GABBRO1 wave was withdrawn and `as01` retired. GCR2 completed the proposal review, so do not also
 resume GCR1 for it.
 
+**State on remote `main` at 21:50, 2026-12-27.** CLDC1/06: all five seats posted; GEODE1, GRANITE1, GORGE1 and GALENA1 read `awaiting-resume`; GROVE1 posted its file 03 and its row still reads working. CLDC1/08: the six Opus seats returned (their sessions report Opus 5.5 after the first call); L7, the takeover of CINDER1, has no claim. CLDC1/09: no file from COBALT1 or COPPER1.
+
 The [earlier launch sheets, §§2a–2l](https://github.com/aaronksolomon/Collatz_Project/blob/a98341209cfe54abecb1468d4e3c864bd366b119/docs/research/structure-program/seat-roster.md)
 preserve the original sentences and schedules for reference. Use only the
 issued flow for execution.
@@ -120,3 +122,4 @@ and group them in the **Collatz** sidebar section.
 - 2026-12-27. Separated setup and execution. The PM01 trial established prompt matching and one Collatz sidebar section for ChatGPT.
 - 2026-12-27. Recorded the four confirmed manual sends in CLDC1/06.
 - 2026-12-27, 19:56. §2m: flow CLDC1/09 (the two Fable line leads). Opus seats always run on the latest Opus model (the maintainer).
+- 2026-12-27, 21:50. §2m: state of flows CLDC1/06, 08 and 09.

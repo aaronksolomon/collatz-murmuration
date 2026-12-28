@@ -124,6 +124,13 @@ for the next wave. Never silently substitute a model or level.
 (the maintainer, 2026-12-27). Today that is `Opus 5.6`. Write the model
 by name in each launch block, as for any other seat.
 
+Expect Opus seats of this program to answer on Opus 5.5 in practice. The
+safeguards of Opus 5.6 flag most research in number theory and hand the
+request to Opus 5.5, and the chat then stays on that model (the
+maintainer's report of the app's notice, 2026-12-27; the six Opus seats of
+flow CLDC1/08 report the same). Each seat records in its header the model
+its session reports.
+
 ## Validate and hand off
 
 Read the file back as the execution agent will. Check the whole file before
