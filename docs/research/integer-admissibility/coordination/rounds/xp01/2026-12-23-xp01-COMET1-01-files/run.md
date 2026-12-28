@@ -81,3 +81,15 @@ Short exact checks of identities, each under ten seconds, recorded here because 
 - **E″ over $\mathbb F_3$ and $\mathbb F_5$** ($h=x(x+a)^{q-1}$, every $a\ne0$): counts $1,2,3,4$ over $\mathbb F_3$ ($j\le3$) and $1,2,3$ over $\mathbb F_5$ ($j\le2$) along $n_{j+1}=qn_j+1$, by generic direct division.
 - **Rates of runs 6 and 7** summarised by a short parser over the output files (quoted in COMET1/01 §8).
 - **Closure XP-C2′.** [closure2.py](closure2.py) builds the closure of COMET1/01 §10 and compares it with every classified base of runs 1–4 and 6 (degree-9 bases as certified in run 6, the four degree-8 additive bases as slow by Proposition E): $\mathbb F_2$, 1,020 bases, 34 slow, all in the closure, no closure base power; $\mathbb F_3$, 117 bases, 12 slow, all in the closure; $\mathbb F_5$, 150 bases, none slow, closure empty. Degree-10 prediction printed by the same program.
+
+## Wave 2 (resumed 2026-12-27)
+
+**Freeze rule** (board addendum of 2026-12-27): a prediction counts as fixed in advance only if the run record that states it was pushed in a commit of its own before the run. From here on each prerecord below is pushed alone (with its script) before its run starts. The degree-10 prediction tested by run 8 was first published in COMET1/01 §10 at commit `517c4e7` (2026-12-23), and is restated here.
+
+## Run 8 — prerecorded 2026-12-27, pushed before execution
+
+- **Purpose.** The advance test of XP-C2′ (COMET1/01 §10): all 1,024 monic bases of degree 10 over $\mathbb F_2$, multiplier $x$.
+- **Prediction (fixed in advance).** Exactly four slow bases: $x^{10}+x^5$, $x^{10}+x^5+1$, $(x^2+x)^5=x^{10}+x^9+x^6+x^5$, $(x^2+x+1)^5=x^{10}+x^9+x^8+x^6+x^5+x^4+x^2+x+1$. Exactly three clocks by P: $x^{10}$, $x^{10}+1$, $(x+1)^{10}$. Every other base power.
+- **Domain and method.** Least counts for $k\le13$; P; certificate at rate $6/5$ (scale 36, cap 2, at most 3,000 rows); if none, the family search of run 2 (prefixes below 32, primitive words of length at most 3, periods up to 6, degree at most 4); if none, a certificate at rate $9/8$ (same parameters); otherwise undecided. Rates: Frobenius family and best of the 14 primitive words of length at most 5, power iteration of 200 periods. Two worker processes.
+- **Command.** `OMP_NUM_THREADS=1 python3 run8.py > run8.out`. **Limits.** 30 minutes (internal guard at 27 minutes; bases not reached are listed as such), 8 GB. Run 8 of at most 12 in the seat; wave 2 counts as a new wave, but I keep counting from 8 to stay under 12 overall.
+- **Predicates fixed in advance.** XP-C2′ is refuted by one slow base other than the four, or by one of the four certified power. A base left undecided or not reached is reported and counts for neither side. If more than 5% of bases are not reached, the run is reported as incomplete for this test.
