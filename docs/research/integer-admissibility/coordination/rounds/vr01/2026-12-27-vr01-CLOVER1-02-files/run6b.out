@@ -1,0 +1,6 @@
+x^12+x^10+x^8+x^6+1 rate 6/5: truncation floor 1/2: closed and exact True; nodes 527; constant 125/216
+x^9+x^8 rate 6/5: truncation floor 1/2: closed and exact False; nodes 3001; constant None
+x^9+x^8 rate 6/5: truncation floor 1/4: closed and exact False; nodes 3001; constant None
+x^9+x^8 rate 6/5: truncation floor 1/8: closed and exact False; nodes 3001; constant None
+x^9+x+1 rate 11/10: truncation floor 1/2: closed and exact True; nodes 71; constant 1000/1331
+x^9+x rate 11/10: truncation floor 1/2: closed and exact True; nodes 15; constant 1000/1331

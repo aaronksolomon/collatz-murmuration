@@ -6,7 +6,9 @@ Proposition P's test (own factorisation); a certificate at rate 6/5 (wave 1's co
 constant 25/36, else 23/36); otherwise a search for a family n = (prefix)(word)^j whose counts
 are annihilated by (E^p - 1)^d on at least 2^D - 1 consecutive terms (then for all j, by the
 order-(2^D - 1) recurrence), with prefix < 16, words of length <= 3, p <= 8, d <= 4.
-Usage: python3 -I item11.py SUBST_OUTPUT   (prints the sample when called with --sample)
+Usage: python3 -I item11.py SUBST_OUTPUT   (prints the sample when called with --sample;
+       --probe HEX NUM DEN MAXNODES certifies one base at rate NUM/DEN [TAUDEN: truncation 1/TAUDEN];
+       SUBST_OUTPUT family DEG tries the family search first, on the sampled bases of degree DEG)
 """
 
 import math
@@ -181,12 +183,12 @@ def family_search(h: int):
     return None
 
 
-def certify(h: int, claim: Fr, maxnodes: int = 3000):
+def certify(h: int, claim: Fr, maxnodes: int = 3000, rho_inv: Fr = Fr(5, 6), tau: Fr = Fr(1, 20)):
     D = deg(h)
     nd = (1 << D) - 1
     let = letters(h)
-    RHO_INV = Fr(5, 6)
-    TAU = Fr(1, 20)
+    RHO_INV = rho_inv
+    TAU = tau
 
     def image(y, b):
         z = [Fr(0)] * nd
@@ -276,10 +278,28 @@ def read_subst(path: str) -> dict[int, dict[int, int]]:
     return out
 
 
+ORDER = "certificate"
+
+
 def main() -> None:
+    global ORDER
     S = sample()
+    if len(sys.argv) > 2:
+        ORDER = sys.argv[2]
+        S = [h for h in S if deg(h) == int(sys.argv[3])] if len(sys.argv) > 3 else S
     if sys.argv[1] == "--sample":
         print(" ".join(hex(h) for h in S))
+        return
+    if sys.argv[1] == "--probe":
+        # certificate for one base at rate 1/rho_inv: --probe HEX NUM DEN MAXNODES
+        h = int(sys.argv[2], 16)
+        rinv = Fr(int(sys.argv[4]), int(sys.argv[3]))
+        tau = Fr(1, int(sys.argv[6])) if len(sys.argv) > 6 else Fr(1, 20)
+        for claim in (Fr(1, 2), Fr(1, 4), Fr(1, 8)):
+            ok, n, c = certify(h, claim, int(sys.argv[5]), rinv, tau)
+            print(f"{name(h)} rate {1 / rinv}, tau {tau}: truncation floor {claim}: closed and exact {ok}; nodes {n}; constant {c}", flush=True)
+            if ok:
+                break
         return
     least = read_subst(sys.argv[1])
     agree = 0
@@ -291,18 +311,24 @@ def main() -> None:
             mine = "clock" if max(mins) <= 3 else "clock by P, but least count reaches %d" % max(mins)
             detail = f"least counts <= {max(mins)}"
         else:
-            ok, n, c = certify(h, Fr(25, 36))
-            if not ok:
-                ok, n, c = certify(h, Fr(23, 36))
-            if ok:
-                mine, detail = "power", f"certificate {n} nodes, constant {c}"
+            # a proved polynomial family excludes a power bound, so it is tried first when ORDER=family
+            fam = family_search(h) if ORDER == "family" else None
+            if fam:
+                pre, w, p, dd, j0, ln = fam
+                mine, detail = "slow", f"family prefix {pre} word {w}: degree {dd} in log n, period {p}, from j={j0}, {ln} zero terms"
             else:
-                fam = family_search(h)
-                if fam:
-                    pre, w, p, dd, j0, ln = fam
-                    mine, detail = "slow", f"family prefix {pre} word {w}: degree {dd} in log n, period {p}, from j={j0}, {ln} zero terms"
+                ok, n, c = certify(h, Fr(25, 36))
+                if not ok:
+                    ok, n, c = certify(h, Fr(23, 36))
+                if ok:
+                    mine, detail = "power", f"certificate {n} nodes, constant {c}"
                 else:
-                    mine, detail = "undecided", "no certificate, no family"
+                    fam = family_search(h) if ORDER != "family" else None
+                    if fam:
+                        pre, w, p, dd, j0, ln = fam
+                        mine, detail = "slow", f"family prefix {pre} word {w}: degree {dd} in log n, period {p}, from j={j0}, {ln} zero terms"
+                    else:
+                        mine, detail = "undecided", "no certificate, no family"
         agree += mine == comet
         print(f"{name(h):34s} D={D} mine={mine:9s} COMET={comet:6s} | {detail} | least k=9..15 {mins[9:16]}", flush=True)
     print(f"agree on {agree} of {len(S)}")

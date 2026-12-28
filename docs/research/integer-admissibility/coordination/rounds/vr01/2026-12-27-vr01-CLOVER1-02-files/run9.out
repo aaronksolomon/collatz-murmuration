@@ -1,0 +1,2 @@
+x^8+x^7+x^6+x^4+x^3+x rate 6/5, tau 1/10: truncation floor 1/2: closed and exact True; nodes 423; constant 48828125/90699264
+x^9+x^8 rate 6/5, tau 1/10: truncation floor 1/2: closed and exact False; nodes 6001; constant None
