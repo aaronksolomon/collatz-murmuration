@@ -1,0 +1,48 @@
+eps=+1 m=18 v=9 F (sum) N=50575 samples=20000000 radius=0.25 mean N(xi)=30.536
+   total predicted with q != 0: 44997 ; weight the model would put at q = 0: 1710
+   total with matching valuations: 46071
+eps=+1 m=18 v=9 G (difference) N=998001 samples=20000000 radius=0.25 mean N(xi)=1.452
+   total predicted with q != 0: 1035 ; weight the model would put at q = 0: 2087
+   total with matching valuations: 828
+eps=-1 m=18 v=9 F (sum) N=998001 samples=20000000 radius=0.25 mean N(xi)=4.383
+   total predicted with q != 0: 1766 ; weight the model would put at q = 0: 581
+   total with matching valuations: 2200
+eps=-1 m=18 v=9 G (difference) N=50575 samples=20000000 radius=0.25 mean N(xi)=74.546
+   total predicted with q != 0: 45737 ; weight the model would put at q = 0: 1016
+   total with matching valuations: 42458
+eps=+1 m=20 v=10 F (sum) N=2751903 samples=20000000 radius=0.25 mean N(xi)=2.875
+   total predicted with q != 0: 8058 ; weight the model would put at q = 0: 4461
+   total with matching valuations: 9127
+eps=+1 m=20 v=10 G (difference) N=1442401 samples=20000000 radius=0.25 mean N(xi)=4.868
+   total predicted with q != 0: 17618 ; weight the model would put at q = 0: 6832
+   total with matching valuations: 14577
+eps=-1 m=20 v=10 F (sum) N=2751903 samples=20000000 radius=0.25 mean N(xi)=7.128
+   total predicted with q != 0: 9943 ; weight the model would put at q = 0: 2485
+   total with matching valuations: 11393
+eps=-1 m=20 v=10 G (difference) N=1442401 samples=20000000 radius=0.25 mean N(xi)=12.741
+   total predicted with q != 0: 20712 ; weight the model would put at q = 0: 3074
+   total with matching valuations: 17355
+eps=+1 m=22 v=11 F (sum) N=16622767 samples=20000000 radius=0.25 mean N(xi)=2.180
+   total predicted with q != 0: 15535 ; weight the model would put at q = 0: 15729
+   total with matching valuations: 18084
+eps=+1 m=22 v=11 G (difference) N=154449 samples=20000000 radius=0.25 mean N(xi)=218.227
+   total predicted with q != 0: 3200071 ; weight the model would put at q = 0: 22624
+   total with matching valuations: 3168173
+eps=-1 m=22 v=11 F (sum) N=154449 samples=20000000 radius=0.25 mean N(xi)=581.148
+   total predicted with q != 0: 3219456 ; weight the model would put at q = 0: 8006
+   total with matching valuations: 3238602
+eps=-1 m=22 v=11 G (difference) N=16622767 samples=20000000 radius=0.25 mean N(xi)=5.338
+   total predicted with q != 0: 22006 ; weight the model would put at q = 0: 9617
+   total with matching valuations: 17530
+eps=+1 m=24 v=12 F (sum) N=31312575 samples=20000000 radius=0.25 mean N(xi)=5.174
+   total predicted with q != 0: 171497 ; weight the model would put at q = 0: 62949
+   total with matching valuations: 201705
+eps=+1 m=24 v=12 G (difference) N=35796289 samples=20000000 radius=0.25 mean N(xi)=4.495
+   total predicted with q != 0: 140918 ; weight the model would put at q = 0: 72301
+   total with matching valuations: 104227
+eps=-1 m=24 v=12 F (sum) N=31312575 samples=20000000 radius=0.25 mean N(xi)=14.363
+   total predicted with q != 0: 211074 ; weight the model would put at q = 0: 22599
+   total with matching valuations: 236029
+eps=-1 m=24 v=12 G (difference) N=35796289 samples=20000000 radius=0.25 mean N(xi)=11.815
+   total predicted with q != 0: 175598 ; weight the model would put at q = 0: 32016
+   total with matching valuations: 143917
