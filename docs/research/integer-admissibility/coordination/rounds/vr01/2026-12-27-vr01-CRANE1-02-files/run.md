@@ -107,3 +107,26 @@ Completed; wall about 1 s. **No failure of C20 for $2\le k\le10^5$**; least marg
 ### Run 9 · outcome (2026-12-27)
 
 Completed; wall about 1 s each. Last counts agree with GROVE1/01 §9: 67661, 43297 ($q=3$, $d=21$); 184026, 170289 ($q=5$, $d=9$); 116117 ($q=7$, $+1$, $d=11$); 0 for the control $(7,-1)$ at every depth. **The window $[\tfrac12,2]$ holds at every depth for all five accessible series**; ratios $A_dq^d/B^d$: $1.200$–$1.555$, $0.778$–$1.200$, $1.053$–$1.115$, $1.031$–$1.053$, $1.050$–$1.121$. For $(3,+1)$ the ratio is $1.482$ at $d=12$ and dips to $1.476$ at $d=14,15$; for $(3,-1)$ it is $0.927$ at $d=12$. Nine of twelve runs used.
+
+## Item 15, first half · the primary chart panel (GORGE1/01 §§1, 3.1)
+
+Definitions used: §3's conjugated map $H(h)=b+M^{[b\ne-M_0]}\sigma h$; §1's cylinder record (a state $(j,\beta)$ for $h=KM^jA^q+\beta$, $q$ steps of $H$ on $c=\beta+KM^ja$, $u$ multiplying steps, $j+u=j'+qe$, the normal representative of §3); $K=1$, $q=p$, $0\le j<p$, root $(j,0)$; the panel is every positive-degree multiplier with $M(0)\ne0$ in §2.3: binary masks 3–15 odd, ternary masks 4, 5, 7, 8 and the twelve quadratics 10–26 prime to 3, so 62 charts. "Closed by 128 states": breadth-first search ends with at most 128 states. Program [`charts.py`](charts.py).
+
+### Run 10 · hand tables, then the panel (prerecorded)
+
+- Command: `python3 -I charts.py 128`.
+- Checks: first the two hand tables of §1 ($M=m$, $q=4$, $K=1$: states $(1,0),(3,7),(2,7),(0,6)$ with the listed edges; $M=t^2$, $q=2$, $K=t$: states $U=(0,0)$, $V=(1,0)$). Then: 35 closed, 27 overflowed; by §3.1's classes, closed exactly at $j=0$ for all 23 masks, at binary 3 and ternary 4, 5, 7, 8 for $0<j<p$, and at binary 5, 7, 15 with $j=1$; overflowing at binary 9, 11, 13 with $j=1$ and at the twelve ternary quadratics with $j=1,2$.
+- Limits: 30 minutes, under 2 GB. If the hand tables fail, the panel output is not used and the failure is reported as a definitional question.
+
+### Run 10 · outcome (2026-12-27)
+
+Completed; wall under 1 s. **Hand tables:** the $m$ chart reproduces all four states and eight edges of §1, with every $u$; the $t^2$ chart reproduces both states and all four destinations, but the edge from $U$ on digit 1 has $u=1$, where §1 prints $(3,0,0)$, i.e. $u=0$. With $j=0$ and $u=0$ the edge could not reach $V=(1,\cdot)$, so the printed $u$ is a misprint and the destination is right. **Panel: 62 charts, 35 closed by 128, 27 overflowed**, and the split is exactly §3.1's classes. After the run, compared with the author's data file `C.csv` (data, not code): every closed chart has the same state count, and every overflowing chart is recorded at 129 states.
+
+### Run 11 · the 27 open charts to 3,000 states (prerecorded; COBALT1/01's run 3c bound)
+
+- Command: `python3 -I charts.py 3000`.
+- Check: none of the 27 closes within 3,000 states (COBALT1/01 l. 63); the 35 closed charts unchanged. Limits: 30 minutes, under 4 GB.
+
+### Run 11 · outcome (2026-12-27)
+
+Completed; wall about 1 s. **None of the 27 open charts closes within 3,000 states**; the 35 closed charts unchanged. Eleven of twelve runs used.
