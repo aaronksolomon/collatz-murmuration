@@ -77,3 +77,24 @@ Definitions used: the quadratic strip $-1<a-\sqrt2b<1/\sqrt2$ on nonnegative $(a
 ### Run 6 · outcome (2026-12-27)
 
 Completed; wall under 2 s. Every check agrees: 617 strip states, no check failure (strip preserved, map injective); cycles 3, 8, 18; 128 chains, longest 65 steps; **77 joins at 77 distinct heads**, latest at step 37 from $(739,523)$ to $(457,323)$; 51 paths; no closed component. The mark: head $(504,356)$, 20 steps to $(7,5)$, 13 to exit $(576,408)$, one step back to the head $(408,288)$, 12 steps to exit $(527,373)$, no re-entry in 2048 steps, first coordinate of 291 bits at step 2048.
+
+## Item 17 · numerical checks inside the audit
+
+### Run 7 · ledger C31 (COPPER-6) to $k=10^5$ (prerecorded)
+
+- Command: `python3 -I copper6.py 100000` ([`copper6.py`](copper6.py)).
+- Checks against the ledger row and the steward's rerun in pm01 CLDC1/07 §1: no failure for $64\le k\le10^4$ (9937 parents) for either child; least doubled margins 6 and 30, both at $k=78$; at $k=33$ the counts 34, 45, 47 and both children fail. Mine: the range $10^4<k\le10^5$, and the largest failing $k$ below 64.
+- Limits: 30 minutes, under 2 GB.
+
+### Run 7 · outcome (2026-12-27)
+
+Completed; wall about 1 s. To $10^4$: 9937 parents, **no failure**, least doubled margins 6 (even child) and 30 (odd child), both at $k=78$; at $k=33$: 34, 45, 47 (both children fail). All as the ledger and the steward's rerun say. Mine: **no failure for $64\le k\le10^5$** (99937 parents), the least margins unchanged; the largest failing $k$ below 64 is 33.
+
+### Run 8 · ledger C20 (COPPER-5) to $k=10^5$ (prerecorded; mine)
+
+- Command: `python3 -I -c` one-liner recorded in the outcome: for $2\le k\le10^5$ test $s_2(3^{2k})\ge s_2(3^k)+1$ and report failures and the least margin $s_2(3^{2k})-s_2(3^k)$ with its $k$.
+- Check: the ledger's evidence ($2\le k\le10^4$, COPPER1/06). Limits: 30 minutes, under 2 GB.
+
+### Run 8 · outcome (2026-12-27)
+
+Completed; wall about 1 s. **No failure of C20 for $2\le k\le10^5$**; least margin 1 at $k=2$; least margin for $k>10^4$ is 7646 (at $k=10016$). Eight of twelve runs used.
