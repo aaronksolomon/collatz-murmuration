@@ -33,11 +33,12 @@ dependencies and returns on remote `main` before staging anything. The
 [setup guide](../integer-admissibility/coordination/flow-format.md#plan-the-launches)
 limits live Fable seats to two in addition to the steward CLDC1.
 
-| PM01 flow | Assignments | Status on 2026-12-27 |
+| PM01 flow | Assignments | Status on 2026-12-28 |
 |---|---|---|
-| [CLDC1/09](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-09-flow.md) | Two Fable resumes, one wave each. COBALT1 in `fm01` (wave 2), COPPER1 in `bi01` (wave 5). | Ready |
-| [CLDC1/06](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-06-flow.md) | Five GPT resumes. GEODE1 and GRANITE1 in `pa01`, GORGE1 and GROVE1 in `fm01`, GALENA1 in `bi01`. | Ready |
-| [CLDC1/08](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-08-flow.md) | Six Opus resumes. CAIRN1, CYGNUS1 and COMET1 in `xp01`, CLOVER1, CHALK1 and CRANE1 in `vr01`. Last comes the CINDER1 takeover in a fresh chat. | Ready |
+| [CLDC1/10](../integer-admissibility/coordination/rounds/pm01/2026-12-28-pm01-CLDC1-10-flow.md) | Six resumes in one wave. GPT: GEODE1 and GRANITE1 in `pa01` (wave 5), GROVE1 and GORGE1 in `fm01` (wave 3). Fable: COBALT1 in `fm01` (wave 3), COPPER1 in `bi01` (wave 6). | **Ready** |
+| [CLDC1/09](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-09-flow.md) | Two Fable resumes, one wave each. COBALT1 in `fm01` (wave 2), COPPER1 in `bi01` (wave 5). | Closed 2026-12-28. Both returned |
+| [CLDC1/06](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-06-flow.md) | Five GPT resumes. GEODE1 and GRANITE1 in `pa01`, GORGE1 and GROVE1 in `fm01`, GALENA1 in `bi01`. | Closed 2026-12-28. All five posted; GROVE1's row still reads working |
+| [CLDC1/08](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-08-flow.md) | Six Opus resumes. CAIRN1, CYGNUS1 and COMET1 in `xp01`, CLOVER1, CHALK1 and CRANE1 in `vr01`. Last comes the CINDER1 takeover in a fresh chat. | Closed 2026-12-28. All seven returned; CINDER1 is in its second generation |
 | [CLDC1/05](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-05-flow.md) | GCR2 reviewed the next-stage proposal, GCR3 reviewed COBALT1/02 and GCR4 reviewed COPPER1/06. | Closed. All three returned and were [answered in CLDC1/07](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-07-int.md). |
 | [CLDC1/04](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-04-flow.md) | Earlier version of the three reviews. | Superseded before use by CLDC1/05 |
 
@@ -49,6 +50,8 @@ GABBRO1 wave was withdrawn and `as01` retired. GCR2 completed the proposal revie
 resume GCR1 for it.
 
 **State on remote `main` at 21:50, 2026-12-27.** CLDC1/06: all five seats posted; GEODE1, GRANITE1, GORGE1 and GALENA1 read `awaiting-resume`; GROVE1 posted its file 03 and its row still reads working. CLDC1/08: the six Opus seats returned (their sessions report Opus 5.5 after the first call); L7, the takeover of CINDER1, has no claim. CLDC1/09: no file from COBALT1 or COPPER1.
+
+**State on remote `main` at 10:22, 2026-12-28.** Flows CLDC1/06, 08 and 09 are closed: every launch returned. COBALT1/03, COPPER1/07 and CINDER1/03 (second generation, Opus 5.5 by its session) are digested. **Only CLDC1/10 is open.** Its six launches are one wave with no order between them; the two Fable seats are the whole of the limit. Not resumed by it: GALENA1, CINDER1, the three seats of `vr01` (on hold) and COMET1 (its theme waits for GRANITE1). GROVE1's row still reads working from wave 2 although its file 03 is posted; check that its chat has stopped before sending its launch.
 
 The [earlier launch sheets, §§2a–2l](https://github.com/aaronksolomon/Collatz_Project/blob/a98341209cfe54abecb1468d4e3c864bd366b119/docs/research/structure-program/seat-roster.md)
 preserve the original sentences and schedules for reference. Use only the
@@ -124,3 +127,4 @@ and group them in the **Collatz** sidebar section.
 - 2026-12-27, 19:56. §2m: flow CLDC1/09 (the two Fable line leads). Opus seats always run on the latest Opus model (the maintainer).
 - 2026-12-27, 21:50. §2m: state of flows CLDC1/06, 08 and 09.
 - 2026-12-27, 22:07. `xp01` and `ld01` closed; VR01 wave 3 drafted on its board; flow CLDC1/09 launched by the maintainer at 21:58.
+- 2026-12-28, 10:22. Flows CLDC1/06, 08 and 09 closed. Flow CLDC1/10 issued: six resumes, one wave (GEODE1, GRANITE1, GROVE1, GORGE1 on GPT; COBALT1, COPPER1 on Fable).
