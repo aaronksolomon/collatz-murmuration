@@ -31,11 +31,14 @@ The maintainer now starts sessions with a launcher. Launch orders are issued as 
 | Flow | What it starts | State |
 |---|---|---|
 | [pm01 CLDC1/05](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-05-flow.md) | Three fresh ChatGPT chats, GCR2, GCR3 and GCR4, on `6.3 Astra` with `Pro`, one review each: the next-stage proposal, COBALT1/02, COPPER1/06 | Ready, 2026-12-27 |
-| [pm01 CLDC1/04](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-04-flow.md) | The same three launches in format 1 | Superseded by CLDC1/05 before any launch |
+| [pm01 CLDC1/06](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-06-flow.md) | Five GPT resumes in existing chats: GEODE1 and GRANITE1 (`pa01` wave 4), GORGE1 and GROVE1 (`fm01` wave 2), GALENA1 (`bi01` wave 4) | Ready, 2026-12-27 |
+| [pm01 CLDC1/04](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-04-flow.md) | The same three launches as CLDC1/05, in format 1 | Superseded by CLDC1/05 before any launch |
 
 Item 1 of §2l (GCR1 or GCR2 on the proposal) is the same task as launch L1 of this flow. Start one of the two, not both. The other items of §2l have not been issued as flows yet.
 
-**Chat titles are needed before any resume can be a flow launch.** The launcher finds an existing chat by its exact visible title, and no title is recorded here for any seat. The format recommends that each seat's chat be titled with its seat ID alone. Until a seat's title is known, its resume sentence in §2k is placed by hand.
+**Chat names (the maintainer's rule, 2026-12-27, 18:10): the name of a seat's chat is its agent ID, and every chat already used as an agent follows it.** So a resume is a flow launch with `title` equal to the seat ID. A new chat is renamed to its seat ID after its first message; before a takeover the predecessor's chat is renamed `ID g1`. Details in the [format](../integer-admissibility/coordination/flow-format.md), "Chat names".
+
+Not yet issued as flows: the six Opus resumes (`xp01`, `vr01`), the takeover of CINDER1, and the optional GABBRO1 wave. Their sentences are in §2k.
 
 ### 2l. Launch sheet of 2026-12-26 (the sentences of 2k are unchanged; this is their order)
 
@@ -390,3 +393,4 @@ Take over as ID in FOLDER_URL under the seat takeover rule, and read and follow 
 - 2026-12-26. §2l added.
 - 2026-12-27. §2m added: launch orders are now flow files; GCR2, GCR3 and GCR4 reserved.
 - 2026-12-27, later. §2m: flow CLDC1/05 replaces CLDC1/04 (format 2, fitted to the launcher); note on chat titles.
+- 2026-12-27, 18:15. §2m: chat names; flow CLDC1/06 (five GPT resumes).
