@@ -56,3 +56,5 @@ Command `python3 controls.py integer && ./control integer && python3 controls.py
 ## H · Final normalization and internal checks · before execution
 
 Command `python3 audit.py`. Saved tables A–G only. Export both ratios and both unconditional means on every scalar tag for m=14..28 and 30. Recompute ratios as exact fractions from raw counts, check the decision rule and interval predictions, verify F's direct zero checks and medians and G's bands. Reconcile the total and period counts with the stored bins. No new walk, necklace, pair generation or prior divisor recount. 1800 s, 8 GB, estimated under 100 MB.
+
+**H outcome.** Exit 0 in 0.14 s. [Checks](audit.py) on all 46 sign-weight cells and [966 normalized entries](ratios.csv), including shared tags. Frozen comparisons pass in three cells and all four lie in range. Counts by cut give 84 total, 49 distinct (map, period) pairs, 27 new 1504-cycles in the final interval. F and G checks passed. All eight wave slots accounted for, including the failed B reporting step repaired in C. No independent recount.
