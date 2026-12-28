@@ -57,3 +57,7 @@ All twelve systems finished, the slowest (M0 to $n=28$) in 8 s. Möbius check: 0
 ## Run W3 — recorded 2026-12-27, before it started (closing rate by determinant size)
 
 **Question.** Does a primitive necklace close with chance $1/\lvert D\rvert$, class by class? Same program, with `CLASSES=1` printing every weight class (length, $\log_2\lvert D\rvert$, Lyndon count, size-filter count, closes, stratum). Bounds: M0 to $n=30$; M5, M6, M7 to $n=14$; M1, M1b, M2, M3a, M3b, M4 to $n=9$; $5x+1$ and $T_2$ to $n=30$. **Pooling:** function field, balanced classes grouped by $\delta=\deg D$; $5x+1$ and $T_2$, all classes grouped by $\lfloor\log_2\lvert D\rvert\rfloor$. For each group: words $L$, closes $N$, expectation $\sum L\cdot\lvert D\rvert^{-1}$, and the ratio. Classes where $D$ is a unit (every word closes) are reported apart. Limit: 30 minutes per system.
+
+### Outcome of run W3
+
+All twelve systems finished, the slowest (M0 to $n=30$) in 34 s. Pooled table in the work file §3 ([pool.py](pool.py)). The comparison of row classes in the work file §4 uses W1's output and the model's $E(u)$ ([mult2.py](mult2.py)); it is analysis, not a run. Runs used in wave 2: 3 of 12.
