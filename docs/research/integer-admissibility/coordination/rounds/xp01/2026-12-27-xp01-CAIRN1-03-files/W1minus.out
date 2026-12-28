@@ -1,0 +1,53 @@
+cycle 1 sign -1 length 1 odd 1 balanced 0 least -1+0tau norm 1 maxnorm_bits 0.0 first_start -1+0tau
+cycle 2 sign -1 length 12358 odd 6179 balanced 1 least -17+32tau norm 1793 maxnorm_bits 172.8 first_start -7+5tau
+cycle 3 sign -1 length 126 odd 63 balanced 1 least 11-26tau norm 1187 maxnorm_bits 25.2 first_start -19+5tau
+cycle 4 sign -1 length 126 odd 63 balanced 1 least 7+24tau norm 1369 maxnorm_bits 18.5 first_start -15+13tau
+cycle 5 sign -1 length 3334 odd 1667 balanced 1 least 65-22tau norm 3763 maxnorm_bits 114.9 first_start 21+11tau
+cycle 6 sign -1 length 326 odd 163 balanced 1 least -109-66tau norm 27787 maxnorm_bits 44.8 first_start -39-23tau
+cycle 7 sign -1 length 1504 odd 752 balanced 1 least 135-32tau norm 15953 maxnorm_bits 58.0 first_start 37+28tau
+cycle 8 sign -1 length 10854 odd 5427 balanced 1 least -117-114tau norm 53019 maxnorm_bits 144.7 first_start 65+21tau
+cycle 9 sign -1 length 1178 odd 589 balanced 1 least 43+102tau norm 27043 maxnorm_bits 54.7 first_start 85-9tau
+cycle 10 sign -1 length 13862 odd 6931 balanced 1 least 229+40tau norm 64801 maxnorm_bits 111.0 first_start -75+59tau
+cycle 11 sign -1 length 13862 odd 6931 balanced 1 least 379-188tau norm 143077 maxnorm_bits 133.1 first_start 45-101tau
+cycle 12 sign -1 length 1504 odd 752 balanced 1 least -469+350tau norm 300811 maxnorm_bits 62.2 first_start -67-113tau
+cycle 13 sign -1 length 1504 odd 752 balanced 1 least 527+288tau norm 595393 maxnorm_bits 64.2 first_start 233+57tau
+cycle 14 sign -1 length 1504 odd 752 balanced 1 least 263+480tau norm 656209 maxnorm_bits 67.3 first_start 13+199tau
+cycle 15 sign -1 length 1504 odd 752 balanced 1 least -605+302tau norm 365723 maxnorm_bits 78.5 first_start 29+205tau
+cycle 16 sign -1 length 1504 odd 752 balanced 1 least -805+878tau norm 1483003 maxnorm_bits 62.5 first_start -307+3tau
+cycle 17 sign -1 length 10854 odd 5427 balanced 1 least -1101+342tau norm 1069587 maxnorm_bits 170.0 first_start 349+29tau
+cycle 18 sign -1 length 1504 odd 752 balanced 1 least 411+406tau norm 665459 maxnorm_bits 54.3 first_start 411-198tau
+cycle 19 sign -1 length 31058 odd 15529 balanced 1 least -13+788tau norm 1231813 maxnorm_bits 179.2 first_start -543-23tau
+cycle 20 sign -1 length 1504 odd 752 balanced 1 least 539+334tau norm 693659 maxnorm_bits 58.4 first_start 457+171tau
+cycle 21 sign -1 length 1504 odd 752 balanced 1 least 703+250tau norm 794959 maxnorm_bits 72.6 first_start -659+261tau
+cycle 22 sign -1 length 10854 odd 5427 balanced 1 least -341+694tau norm 842899 maxnorm_bits 147.7 first_start -395-279tau
+cycle 23 sign -1 length 1504 odd 752 balanced 1 least -209+1056tau norm 2053249 maxnorm_bits 65.0 first_start -311+541tau
+cycle 24 sign -1 length 1504 odd 752 balanced 1 least -1089+2tau norm 1183751 maxnorm_bits 73.2 first_start 375+390tau
+cycle 25 sign -1 length 20204 odd 10102 balanced 1 least -1269+1670tau norm 5068931 maxnorm_bits 134.3 first_start 543+297tau
+cycle 26 sign -1 length 18700 odd 9350 balanced 1 least 1045+672tau norm 2697433 maxnorm_bits 177.4 first_start 755+107tau
+sign -1: starts 2374758, cycles 26, unresolved walks 136468, last start norm 1000000, cpu 0.7 s
+starts_reaching cycle 1: 1723014
+starts_reaching cycle 2: 229052
+starts_reaching cycle 3: 36428
+starts_reaching cycle 4: 97902
+starts_reaching cycle 5: 28803
+starts_reaching cycle 6: 3908
+starts_reaching cycle 7: 4197
+starts_reaching cycle 8: 4400
+starts_reaching cycle 9: 3866
+starts_reaching cycle 10: 2812
+starts_reaching cycle 11: 908
+starts_reaching cycle 12: 297
+starts_reaching cycle 13: 119
+starts_reaching cycle 14: 92
+starts_reaching cycle 15: 145
+starts_reaching cycle 16: 79
+starts_reaching cycle 17: 36
+starts_reaching cycle 18: 125
+starts_reaching cycle 19: 11
+starts_reaching cycle 20: 29
+starts_reaching cycle 21: 8
+starts_reaching cycle 22: 16
+starts_reaching cycle 23: 2
+starts_reaching cycle 24: 5
+starts_reaching cycle 25: 4
+starts_reaching cycle 26: 9
