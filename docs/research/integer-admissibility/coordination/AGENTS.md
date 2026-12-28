@@ -28,9 +28,13 @@ except under [seat takeover](#seat-takeover-and-collision-stop).
 
 Use flat `rounds/TOPIC/YYYY-MM-DD-TOPIC-ID-NN-TYPE.md` and optional matching
 `YYYY-MM-DD-TOPIC-ID-NN-files/`. NN starts at 01, increases across dates/types
-within topic/ID and never wraps. Types: work/rev/prop/int. Use America/Los_Angeles
+within topic/ID and never wraps. Types: work/rev/prop/int/flow. Use America/Los_Angeles
 dates; headers record remit, source, status, next discriminator and return.
 No agent folders, empty artifact directories, separate queue or redundant manifest.
+
+**Maintainer instruction, 2026-12-27.** `flow` is a launch workflow: a signed,
+dated launch order issued by a round's steward in the [flow format](flow-format.md).
+A flow starts and approves nothing; the maintainer starts every session.
 
 ## Atomic claim and publication
 

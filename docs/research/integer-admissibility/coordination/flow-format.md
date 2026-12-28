@@ -14,7 +14,7 @@ A flow is a launch order for one piece of work. It says which chats to open or r
 
 ## Name and place
 
-`rounds/TOPIC/YYYY-MM-DD-TOPIC-ID-NN-flow.md`, under the usual naming rule. `NN` continues the issuer's count in that topic. A flow for one round lives in that round's folder. A flow that spans rounds, or starts seats outside every round, lives in `pm01`.
+`rounds/TOPIC/YYYY-MM-DD-TOPIC-ID-NN-flow.md`, under the usual naming rule; the [contract](AGENTS.md#authority-identity-and-owned-work) lists `flow` among the file types from 2026-12-27. `NN` continues the issuer's count in that topic. A flow for one round lives in that round's folder. A flow that spans rounds, or starts seats outside every round, lives in `pm01`.
 
 ## Structure
 
@@ -120,8 +120,10 @@ The names the launcher supports, copied from its instructions as the maintainer 
 
 How the program's older records map onto these names:
 
-- "GPT 6 Pro" in the roster and the handoff: flows write `6.3 Astra` with `Pro`, unless the maintainer names another pair.
+- "GPT 6 Pro" in the roster and the handoff: flows write `6.3 Astra` with `Pro`. The maintainer confirmed this on 2026-12-27 as the pair for GPT seats until there is a reason to do otherwise.
 - "Opus 5.5" for the Opus seats: flows write `Opus 5.6`, the only Opus the launcher offers.
+
+A resume names its pair like any other launch (the maintainer, 2026-12-27). The issuer may raise or lower the reasoning for a wave according to what the wave needs, and says so in the launch's remit when it differs from the seat's last wave.
 
 ## Changes
 
